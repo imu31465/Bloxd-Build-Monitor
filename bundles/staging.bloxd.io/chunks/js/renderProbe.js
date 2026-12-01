@@ -1,17 +1,17 @@
 export const id = 62;
 export const ids = [62];
 export const modules = {
-  56311: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      startRenderProbe: () => Ke
+  55854: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      startRenderProbe: () => Nr
     });
-    var Be = Pe(669),
-      fe = Pe(5332),
-      Ee = Pe(4115),
-      Ne = Pe(5504);
-    const Qe = 1e3,
-      Fe = 36e5,
-      ge = [{
+    var pr = tr(677),
+      sr = tr(5462),
+      Kr = tr(4217),
+      Cr = tr(5641);
+    const br = 1e3,
+      kr = 36e5,
+      Sr = [{
         field: "decodeProbe",
         name: "decode probe"
       }, {
@@ -19,32 +19,32 @@ export const modules = {
         name: "particle probe"
       }];
 
-    function Ue(ee, Me, Pe) {
-      var fe, Ee;
-      return `${ee}; ${Pe?`os ${Pe.os}, gpu ${null!==(fe=Pe.gpuFamily)&&void 0!==fe?fe:"unknown"} ${null!==(Ee=Pe.gpuModel)&&void 0!==Ee?Ee:"unknown"}`:"device unknown"}, version ${Be.d}; ${Me}`
+    function Rr(rr, Lr, tr) {
+      var sr, Kr;
+      return `${rr}; ${tr?`os ${tr.os}, gpu ${null!==(sr=tr.gpuFamily)&&void 0!==sr?sr:"unknown"} ${null!==(Kr=tr.gpuModel)&&void 0!==Kr?Kr:"unknown"}`:"device unknown"}, version ${pr.c}; ${Lr}`
     }
 
-    function Ke(ee) {
-      var Me;
-      const Pe = null !== (Me = null === ee || void 0 === ee ? void 0 : ee.backend) && void 0 !== Me ? Me : "none";
-      if ("webgl" !== Pe) {
-        const ee = (0, Ne.d)();
+    function Nr(rr) {
+      var Lr;
+      const tr = null !== (Lr = null === rr || void 0 === rr ? void 0 : rr.backend) && void 0 !== Lr ? Lr : "none";
+      if ("webgl" !== tr) {
+        const rr = (0, Cr.e)();
         for (const {
-            field: Me
+            field: Lr
           }
-          of ge) delete ee[Me];
-        return void(0, Ee.j)("renderprobe", `decode and particle probes not run: the renderer is ${Pe}, and they read WebGL2's draws`)
+          of Sr) delete rr[Lr];
+        return void(0, Kr.o)("renderprobe", `decode and particle probes not run: the renderer is ${tr}, and they read WebGL2's draws`)
       }
-      const Be = (0, Ne.d)();
+      const pr = (0, Cr.e)();
       for (const {
-          field: Ke,
-          name: ke
+          field: Nr,
+          name: yr
         }
-        of ge)(0, Ne.f)(Be, Ke, ["1", "pending"], Fe, Qe).then((ee => {
-        void 0 !== ee && (0, Ee.j)("renderprobe", Ue(ke, ee, (0, fe.e)(!1)))
+        of Sr)(0, Cr.f)(pr, Nr, ["1", "pending"], kr, br).then((rr => {
+        void 0 !== rr && (0, Kr.o)("renderprobe", Rr(yr, rr, (0, sr.e)(!1)))
       }))
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

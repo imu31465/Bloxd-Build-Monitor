@@ -1,292 +1,292 @@
 export const id = 639;
 export const ids = [639];
 export const modules = {
-  55391: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => Ee
+  54994: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Kr
     });
-    var Be = Pe(55381),
-      fe = Pe(55394);
+    var pr = tr(54981),
+      sr = tr(54999);
 
-    function Ee(ee) {
-      (0, fe.c)(ee), (0, Be.m)(ee);
-      const Me = ee._surfaces;
-      for (const Pe of Me) Pe._renderingContexts.length = 0, Pe._ro?.disconnect(), Pe._context.unconfigure();
-      Me.length = 0;
+    function Kr(rr) {
+      (0, sr.c)(rr), (0, pr.p)(rr);
+      const Lr = rr._surfaces;
+      for (const tr of Lr) tr._renderingContexts.length = 0, tr._ro?.disconnect(), tr._context.unconfigure();
+      Lr.length = 0;
       try {
-        ee._disposeManagedResources?.(), ee._disposeStorageBuffers?.()
+        rr._disposeManagedResources?.(), rr._disposeStorageBuffers?.()
       } finally {
-        ee._device.destroy()
+        rr._device.destroy()
       }
     }
   },
-  55381: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => ke,
-      f: () => Re,
-      h: () => ie,
-      i: () => de,
-      k: () => Se,
-      l: () => ue,
-      m: () => Ze
+  54981: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => yr,
+      f: () => Zr,
+      i: () => qr,
+      j: () => Br,
+      k: () => xr,
+      m: () => vr,
+      p: () => wr
     });
-    var Be = Pe(55336);
-    var fe = "Babylon Lite v1.32.0",
-      Ee = Pe(55387);
+    var pr = tr(54943);
+    var sr = "Babylon Lite v1.32.0",
+      Kr = tr(54985);
 
-    function Ne(ee) {
-      return "clientWidth" in ee
+    function Cr(rr) {
+      return "clientWidth" in rr
     }
-    var Qe = 1;
+    var br = 1;
 
-    function Fe(ee, Me, Pe) {
-      const Fe = Me.getContext("webgpu");
-      Fe || (0, Be.d)(54), Ne(Me) && Me.setAttribute("data-engine", fe);
-      const ge = Pe?.format ?? navigator.gpu.getPreferredCanvasFormat(),
-        Ue = Pe?.srgb ? (Ke = ge).endsWith("-srgb") ? Ke : `${Ke}-srgb` : ge;
-      var Ke;
-      const ke = Pe?.alphaMode ?? "opaque";
-      Fe.configure({
-        device: ee._device,
-        format: ge,
-        alphaMode: ke,
-        viewFormats: [Ue]
+    function kr(rr, Lr, tr) {
+      const kr = Lr.getContext("webgpu");
+      kr || (0, pr.e)(54), Cr(Lr) && Lr.setAttribute("data-engine", sr);
+      const Sr = tr?.format ?? navigator.gpu.getPreferredCanvasFormat(),
+        Rr = tr?.srgb ? (Nr = Sr).endsWith("-srgb") ? Nr : `${Nr}-srgb` : Sr;
+      var Nr;
+      const yr = tr?.alphaMode ?? "opaque";
+      kr.configure({
+        device: rr._device,
+        format: Sr,
+        alphaMode: yr,
+        viewFormats: [Rr]
       });
-      const ie = 1 === Pe?.msaaSamples ? 1 : 4,
-        de = (0, Ee.b)({
+      const qr = 1 === tr?.msaaSamples ? 1 : 4,
+        Br = (0, Kr.e)({
           lbl: "swapchain",
-          format: Ue,
+          format: Rr,
           samples: 1,
           size: {
             width: 0,
             height: 0
           }
         });
-      return de._eager = !0, {
-        engine: ee,
-        canvas: Me,
-        format: Ue,
-        msaaSamples: ie,
-        scRT: de,
-        maxDevicePixelRatio: Pe?.maxDevicePixelRatio ?? 1 / 0,
-        _uniqueId: Qe++,
-        _context: Fe,
-        _configureFormat: ge,
-        _alphaMode: ke,
+      return Br._eager = !0, {
+        engine: rr,
+        canvas: Lr,
+        format: Rr,
+        msaaSamples: qr,
+        scRT: Br,
+        maxDevicePixelRatio: tr?.maxDevicePixelRatio ?? 1 / 0,
+        _uniqueId: br++,
+        _context: kr,
+        _configureFormat: Sr,
+        _alphaMode: yr,
         _renderingContexts: []
       }
     }
 
-    function ge(ee) {
-      const Me = ee._context.getCurrentTexture(),
-        Pe = ee.scRT;
-      Pe._colorTexture = Me, Pe._colorView = Me.createView({
-        format: ee.format
-      }), Pe._width = Me.width, Pe._height = Me.height
+    function Sr(rr) {
+      const Lr = rr._context.getCurrentTexture(),
+        tr = rr.scRT;
+      tr._colorTexture = Lr, tr._colorView = Lr.createView({
+        format: rr.format
+      }), tr._width = Lr.width, tr._height = Lr.height
     }
 
-    function Ue(ee) {
-      const Me = ee.canvas;
-      if (!Ne(Me)) return;
-      const Pe = ee._w ?? Me.clientWidth,
-        Be = ee._h ?? Me.clientHeight;
-      if (!(Pe > 0 && Be > 0)) return;
-      const fe = Math.min(globalThis.devicePixelRatio || 1, ee.maxDevicePixelRatio);
-      Ke(ee, Pe * fe | 0, Be * fe | 0)
+    function Rr(rr) {
+      const Lr = rr.canvas;
+      if (!Cr(Lr)) return;
+      const tr = rr._w ?? Lr.clientWidth,
+        pr = rr._h ?? Lr.clientHeight;
+      if (!(tr > 0 && pr > 0)) return;
+      const sr = Math.min(globalThis.devicePixelRatio || 1, rr.maxDevicePixelRatio);
+      Nr(rr, tr * sr | 0, pr * sr | 0)
     }
 
-    function Ke(ee, Me, Pe) {
-      const Be = ee.canvas,
-        fe = 0 | Me,
-        Ee = 0 | Pe;
-      if (fe > 0 && Ee > 0 && (fe !== Be.width || Ee !== Be.height)) {
-        Be.width = fe, Be.height = Ee, ee.scRT._width = fe, ee.scRT._height = Ee;
-        for (const Me of ee._renderingContexts) Me._resize?.()
+    function Nr(rr, Lr, tr) {
+      const pr = rr.canvas,
+        sr = 0 | Lr,
+        Kr = 0 | tr;
+      if (sr > 0 && Kr > 0 && (sr !== pr.width || Kr !== pr.height)) {
+        pr.width = sr, pr.height = Kr, rr.scRT._width = sr, rr.scRT._height = Kr;
+        for (const Lr of rr._renderingContexts) Lr._resize?.()
       }
     }
-    var ke = 0;
+    var yr = 0;
 
-    function ie(ee, Me) {
-      return -1 !== ee._renderingContexts.indexOf(Me)
+    function qr(rr, Lr) {
+      return -1 !== rr._renderingContexts.indexOf(Lr)
     }
 
-    function de(ee, Me) {
-      return -1 === ee._renderingContexts.indexOf(Me) && (ee._renderingContexts.push(Me), !0)
+    function Br(rr, Lr) {
+      return -1 === rr._renderingContexts.indexOf(Lr) && (rr._renderingContexts.push(Lr), !0)
     }
-    var me = null;
-    var Oe = ["float32-filterable", "texture-compression-astc", "texture-compression-bc", "texture-compression-etc2", "texture-compression-unaligned", "timestamp-query", "primitive-index"];
-    async function Re(ee, Me) {
-      const Ee = await navigator.gpu.requestAdapter({
+    var ar = null;
+    var er = ["float32-filterable", "texture-compression-astc", "texture-compression-bc", "texture-compression-etc2", "texture-compression-unaligned", "timestamp-query", "primitive-index"];
+    async function Zr(rr, Lr) {
+      const Kr = await navigator.gpu.requestAdapter({
         powerPreference: "high-performance",
-        ...me ? me() : {}
+        ...ar ? ar() : {}
       });
-      Ee || (0, Be.d)(47);
-      const Ne = me?.deviceFeatures?.(Ee, Me) ?? function(ee) {
-          return Oe.filter((Me => ee.features.has(Me)))
-        }(Ee),
-        Qe = await Ee.requestDevice({
-          requiredFeatures: Ne,
-          requiredLimits: Me?.requiredLimits
+      Kr || (0, pr.e)(47);
+      const Cr = ar?.deviceFeatures?.(Kr, Lr) ?? function(rr) {
+          return er.filter((Lr => rr.features.has(Lr)))
+        }(Kr),
+        br = await Kr.requestDevice({
+          requiredFeatures: Cr,
+          requiredLimits: Lr?.requiredLimits
         });
-      console.log(`${fe} - WebGPU engine`);
-      const Ke = !!Me?.useHighPrecisionMatrix,
-        ke = !!Me?.useFloatingOrigin;
-      if (ke && !Ke && (0, Be.d)(48), Ke) {
+      console.log(`${sr} - WebGPU engine`);
+      const Nr = !!Lr?.useHighPrecisionMatrix,
+        yr = !!Lr?.useFloatingOrigin;
+      if (yr && !Nr && (0, pr.e)(48), Nr) {
         const {
-          allocateF64Mat4: ee
-        } = await Pe.e(690).then((() => Pe(66088)));
+          allocateF64Mat4: rr
+        } = await tr.e(690).then((() => tr(65587)));
         0
       }
-      let ie, de, Re, ue;
-      if (ke) {
+      let qr, Br, Zr, vr;
+      if (yr) {
         const [{
-          wrapRenderableForFO: ee,
-          lightFoVersion: Me,
-          applyLightFoOffset: Be
+          wrapRenderableForFO: rr,
+          lightFoVersion: Lr,
+          applyLightFoOffset: pr
         }, {
-          makePackMeshWorld: fe
-        }] = await Promise.all([Pe.e(691).then((() => Pe(66093))), Pe.e(692).then((() => Pe(66095)))]);
-        ie = ee, de = fe, Re = Me, ue = Be
+          makePackMeshWorld: sr
+        }] = await Promise.all([tr.e(691).then((() => tr(65590))), tr.e(692).then((() => tr(65592)))]);
+        qr = rr, Br = sr, Zr = Lr, vr = pr
       }
-      const Ze = {
-          _device: Qe
+      const wr = {
+          _device: br
         },
-        Se = [Ze];
-      return Object.assign(Ze, {
-        engine: Ze,
-        surfaces: Se,
-        _surfaces: Se,
-        _device: Qe,
-        _options: Me,
+        xr = [wr];
+      return Object.assign(wr, {
+        engine: wr,
+        surfaces: xr,
+        _surfaces: xr,
+        _device: br,
+        _options: Lr,
         drawCallCount: 0,
         gpuFrameTimeMs: 0,
-        useHighPrecisionMatrix: Ke,
-        useFloatingOrigin: ke,
+        useHighPrecisionMatrix: Nr,
+        useFloatingOrigin: yr,
         _animFrameId: 0,
         _renderFn: null,
         _currentEncoder: void 0,
         _currentDelta: 0,
         _cbs: [],
-        _wrapRenderableForFO: ie,
-        _makePackMeshWorld: de,
-        _lightFoVersion: Re,
-        _applyLightFoOffset: ue
-      }, Fe(Ze, ee, Me)), Ue(Ze), ge(Ze), Ze
+        _wrapRenderableForFO: qr,
+        _makePackMeshWorld: Br,
+        _lightFoVersion: Zr,
+        _applyLightFoOffset: vr
+      }, kr(wr, rr, Lr)), Rr(wr), Sr(wr), wr
     }
 
-    function ue(ee, Me, Pe) {
-      Ke(ee, Me, Pe)
+    function vr(rr, Lr, tr) {
+      Nr(rr, Lr, tr)
     }
 
-    function Ze(ee) {
-      ee._animFrameId && cancelAnimationFrame(ee._animFrameId), ee._animFrameId = 0, ee._renderFn = null, ee._flushGpuRetirements?.(ee)
+    function wr(rr) {
+      rr._animFrameId && cancelAnimationFrame(rr._animFrameId), rr._animFrameId = 0, rr._renderFn = null, rr._flushGpuRetirements?.(rr)
     }
 
-    function Se(ee, Me) {
-      let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ee.surfaces;
-      if (Pe !== ee.surfaces)
-        for (let fe = Pe.length; fe--;) Pe[fe].engine !== ee && (0, Be.d)(49);
-      re(ee, Me, Pe)
+    function xr(rr, Lr) {
+      let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : rr.surfaces;
+      if (tr !== rr.surfaces)
+        for (let sr = tr.length; sr--;) tr[sr].engine !== rr && (0, pr.e)(49);
+      jr(rr, Lr, tr)
     }
 
-    function re(ee, Me) {
-      let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ee._surfaces,
-        Be = 0;
-      for (let Ee = Pe.length; Ee--;) Be += Pe[Ee]._renderingContexts.length;
-      if (!Be) return ee.drawCallCount = 0, ee._flushGpuRetirements?.(ee);
-      const fe = ee._device.createCommandEncoder({
+    function jr(rr, Lr) {
+      let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : rr._surfaces,
+        pr = 0;
+      for (let Kr = tr.length; Kr--;) pr += tr[Kr]._renderingContexts.length;
+      if (!pr) return rr.drawCallCount = 0, rr._flushGpuRetirements?.(rr);
+      const sr = rr._device.createCommandEncoder({
         label: "frame"
       });
-      ee._currentEncoder = fe, ee._currentDelta = Me;
+      rr._currentEncoder = sr, rr._currentDelta = Lr;
       try {
-        ee._gpuTimerBegin?.(fe), Be = 0;
-        for (let ee = 0; ee < Pe.length; ee++) {
-          const Me = Pe[ee];
-          Me._capturePreFrame?.(Me), ge(Me);
-          const fe = Me._renderingContexts;
-          for (let ee = 0; ee < fe.length; ee++) {
-            const Me = fe[ee];
-            Me._update(), Be += Me._drawCallsPre + Me._record()
+        rr._gpuTimerBegin?.(sr), pr = 0;
+        for (let rr = 0; rr < tr.length; rr++) {
+          const Lr = tr[rr];
+          Lr._capturePreFrame?.(Lr), Sr(Lr);
+          const sr = Lr._renderingContexts;
+          for (let rr = 0; rr < sr.length; rr++) {
+            const Lr = sr[rr];
+            Lr._update(), pr += Lr._drawCallsPre + Lr._record()
           }
         }
-        const Me = ee._currentEncoder;
-        for (let ee = 0; ee < Pe.length; ee++) {
-          const Be = Pe[ee];
-          Be._captureService?.(Be, Me)
+        const Lr = rr._currentEncoder;
+        for (let rr = 0; rr < tr.length; rr++) {
+          const pr = tr[rr];
+          pr._captureService?.(pr, Lr)
         }
-        ee._gpuTimerEnd?.(Me), ee._cbs[0] = Me.finish(), ee._device.queue.submit(ee._cbs), ee._flushGpuRetirements?.(ee), ee.drawCallCount = Be, ee._gpuTimerResolve?.()
+        rr._gpuTimerEnd?.(Lr), rr._cbs[0] = Lr.finish(), rr._device.queue.submit(rr._cbs), rr._flushGpuRetirements?.(rr), rr.drawCallCount = pr, rr._gpuTimerResolve?.()
       } finally {
-        ee._currentEncoder = void 0
+        rr._currentEncoder = void 0
       }
     }
   },
-  55338: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => fe,
-      h: () => Ee,
-      k: () => Be
+  54946: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => sr,
+      g: () => Kr,
+      i: () => pr
     });
-    var Be = globalThis.GPUTextureUsage,
-      fe = globalThis.GPUBufferUsage,
-      Ee = globalThis.GPUShaderStage;
+    var pr = globalThis.GPUTextureUsage,
+      sr = globalThis.GPUBufferUsage,
+      Kr = globalThis.GPUShaderStage;
     globalThis.GPUColorWrite
   },
-  55394: (ee, Me, Pe) => {
-    function Be(ee) {
-      fe(ee.splice(0))
+  54999: (rr, Lr, tr) => {
+    function pr(rr) {
+      sr(rr.splice(0))
     }
 
-    function fe(ee) {
-      for (const Pe of ee) try {
-        Pe()
-      } catch (Me) {
-        console.error("GPU resource retirement failed.", Me)
+    function sr(rr) {
+      for (const tr of rr) try {
+        tr()
+      } catch (Lr) {
+        console.error("GPU resource retirement failed.", Lr)
       }
     }
 
-    function Ee(ee, Me) {
-      ee._flushGpuRetirements ??= Ne, (ee._retirements ??= []).push(Me)
+    function Kr(rr, Lr) {
+      rr._flushGpuRetirements ??= Cr, (rr._retirements ??= []).push(Lr)
     }
 
-    function Ne(ee) {
-      const Me = ee._retirements;
-      if (!Me) return;
-      ee._retirements = null;
-      const Pe = ee._retiring ??= new Set;
-      Pe.add(Me), queueMicrotask((() => {
-        ee._device.queue.onSubmittedWorkDone().then((() => {
-          Pe.delete(Me), Be(Me)
+    function Cr(rr) {
+      const Lr = rr._retirements;
+      if (!Lr) return;
+      rr._retirements = null;
+      const tr = rr._retiring ??= new Set;
+      tr.add(Lr), queueMicrotask((() => {
+        rr._device.queue.onSubmittedWorkDone().then((() => {
+          tr.delete(Lr), pr(Lr)
         })).catch((() => {}))
       }))
     }
 
-    function Qe(ee) {
-      const Me = ee._retirements,
-        Pe = ee._retiring;
-      ee._retirements = null, ee._retiring = null, Me && Be(Me), Pe?.forEach(Be)
+    function br(rr) {
+      const Lr = rr._retirements,
+        tr = rr._retiring;
+      rr._retirements = null, rr._retiring = null, Lr && pr(Lr), tr?.forEach(pr)
     }
-    Pe.d(Me, {
-      c: () => Qe,
-      f: () => Ee
+    tr.d(Lr, {
+      c: () => br,
+      f: () => Kr
     })
   },
-  55387: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ee,
-      f: () => Ne,
-      i: () => Qe
+  54985: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => Kr,
+      f: () => Cr,
+      i: () => br
     });
-    var Be = Pe(55338);
+    var pr = tr(54946);
 
-    function fe(ee) {
-      const Me = ee.size;
-      return "canvas" in Me ? Me.canvas : Me
+    function sr(rr) {
+      const Lr = rr.size;
+      return "canvas" in Lr ? Lr.canvas : Lr
     }
 
-    function Ee(ee) {
+    function Kr(rr) {
       return {
-        _descriptor: ee,
-        _resolveSize: fe,
+        _descriptor: rr,
+        _resolveSize: sr,
         _colorTexture: null,
         _colorView: null,
         _depthTexture: null,
@@ -296,609 +296,609 @@ export const modules = {
       }
     }
 
-    function Ne(ee, Me) {
-      if (ee._eager) return void ee._syncEager?.(Me);
-      Qe(ee);
-      const Pe = ee._descriptor,
+    function Cr(rr, Lr) {
+      if (rr._eager) return void rr._syncEager?.(Lr);
+      br(rr);
+      const tr = rr._descriptor,
         {
-          width: Ee,
-          height: Ne
-        } = (ee._resolveSize ?? fe)(Pe);
-      ee._width = Ee, ee._height = Ne;
-      const Fe = Me._device;
-      Pe.format && (ee._colorTexture = Fe.createTexture({
-        label: Pe.lbl,
+          width: Kr,
+          height: Cr
+        } = (rr._resolveSize ?? sr)(tr);
+      rr._width = Kr, rr._height = Cr;
+      const kr = Lr._device;
+      tr.format && (rr._colorTexture = kr.createTexture({
+        label: tr.lbl,
         size: {
-          width: Ee,
-          height: Ne
+          width: Kr,
+          height: Cr
         },
-        format: Pe.format,
-        sampleCount: Pe.samples,
-        usage: Be.k.RENDER_ATTACHMENT | Be.k.TEXTURE_BINDING | Be.k.COPY_SRC | Be.k.COPY_DST
-      }), ee._colorView = ee._colorTexture.createView()), Pe.dFormat && (ee._depthTexture = Fe.createTexture({
-        label: Pe.lbl,
+        format: tr.format,
+        sampleCount: tr.samples,
+        usage: pr.i.RENDER_ATTACHMENT | pr.i.TEXTURE_BINDING | pr.i.COPY_SRC | pr.i.COPY_DST
+      }), rr._colorView = rr._colorTexture.createView()), tr.dFormat && (rr._depthTexture = kr.createTexture({
+        label: tr.lbl,
         size: {
-          width: Ee,
-          height: Ne
+          width: Kr,
+          height: Cr
         },
-        format: Pe.dFormat,
-        sampleCount: Pe.samples,
-        usage: Be.k.RENDER_ATTACHMENT | Be.k.TEXTURE_BINDING
-      }), ee._depthView = ee._depthTexture.createView())
+        format: tr.dFormat,
+        sampleCount: tr.samples,
+        usage: pr.i.RENDER_ATTACHMENT | pr.i.TEXTURE_BINDING
+      }), rr._depthView = rr._depthTexture.createView())
     }
 
-    function Qe(ee) {
-      if (!ee || ee._eager && !ee._disposeAttachments) return;
-      const Me = ee._colorTexture,
-        Pe = ee._depthTexture;
-      if (ee._colorTexture = ee._depthTexture = null, ee._colorView = ee._depthView = null, ee._width = ee._height = 0, ee._disposeAttachments) ee._disposeAttachments(Me, Pe);
+    function br(rr) {
+      if (!rr || rr._eager && !rr._disposeAttachments) return;
+      const Lr = rr._colorTexture,
+        tr = rr._depthTexture;
+      if (rr._colorTexture = rr._depthTexture = null, rr._colorView = rr._depthView = null, rr._width = rr._height = 0, rr._disposeAttachments) rr._disposeAttachments(Lr, tr);
       else try {
-        Me?.destroy()
+        Lr?.destroy()
       } finally {
-        !1 !== ee._ownsDepthTexture && Pe?.destroy()
+        !1 !== rr._ownsDepthTexture && tr?.destroy()
       }
     }
   },
-  55403: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Be,
-      f: () => fe,
-      h: () => Ee
+  55013: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => pr,
+      e: () => sr,
+      h: () => Kr
     });
-    var Be = Float32Array,
-      fe = Float64Array,
-      Ee = Uint32Array
+    var pr = Float32Array,
+      sr = Float64Array,
+      Kr = Uint32Array
   },
-  55412: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Be
+  55017: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => pr
     });
-    var Be = 16
+    var pr = 16
   },
-  55336: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => fe
+  54943: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => sr
     });
-    var Be = null;
+    var pr = null;
 
-    function fe(ee) {
-      for (var Me = arguments.length, Pe = new Array(Me > 1 ? Me - 1 : 0), fe = 1; fe < Me; fe++) Pe[fe - 1] = arguments[fe];
-      const Ee = new Error(Be?.(ee, Pe) ?? `#${ee}`);
-      throw Ee.lite = Pe, Ee
+    function sr(rr) {
+      for (var Lr = arguments.length, tr = new Array(Lr > 1 ? Lr - 1 : 0), sr = 1; sr < Lr; sr++) tr[sr - 1] = arguments[sr];
+      const Kr = new Error(pr?.(rr, tr) ?? `#${rr}`);
+      throw Kr.lite = tr, Kr
     }
   },
-  55365: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => fe
+  54969: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => sr
     });
-    var Be = Pe(55350);
+    var pr = tr(54955);
 
-    function fe(ee) {
-      let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const Pe = Me.compare,
-        fe = Me.lodMinClamp ?? 0,
-        Ee = Me.lodMaxClamp ?? 32,
-        Ne = void 0 !== Pe || 0 !== fe || 32 !== Ee ? `${Pe??""}:${fe}:${Ee}` : "";
-      return (0, Be.d)(ee, Me, Ne)
+    function sr(rr) {
+      let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      const tr = Lr.compare,
+        sr = Lr.lodMinClamp ?? 0,
+        Kr = Lr.lodMaxClamp ?? 32,
+        Cr = void 0 !== tr || 0 !== sr || 32 !== Kr ? `${tr??""}:${sr}:${Kr}` : "";
+      return (0, pr.e)(rr, Lr, Cr)
     }
   },
-  55347: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ee
+  54953: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => Kr
     });
-    var Be = null;
+    var pr = null;
 
-    function fe(ee) {
-      const Me = Be ??= new WeakMap;
-      Me.set(ee, (Me.get(ee) ?? 0) + 1)
+    function sr(rr) {
+      const Lr = pr ??= new WeakMap;
+      Lr.set(rr, (Lr.get(rr) ?? 0) + 1)
     }
 
-    function Ee(ee) {
-      fe(ee.texture)
+    function Kr(rr) {
+      sr(rr.texture)
     }
   },
-  55350: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Qe
+  54955: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => br
     });
-    var Be = null,
-      fe = "nearest",
-      Ee = "clamp-to-edge",
-      Ne = {
-        minFilter: fe,
-        magFilter: fe,
-        mipmapFilter: fe,
-        addressModeU: Ee,
-        addressModeV: Ee,
-        addressModeW: Ee,
+    var pr = null,
+      sr = "nearest",
+      Kr = "clamp-to-edge",
+      Cr = {
+        minFilter: sr,
+        magFilter: sr,
+        mipmapFilter: sr,
+        addressModeU: Kr,
+        addressModeV: Kr,
+        addressModeW: Kr,
         maxAnisotropy: 1
       };
 
-    function Qe(ee) {
-      let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-      const fe = ee._device,
-        Ee = Be ??= new WeakMap;
-      let Qe = Ee.get(fe);
-      Qe || Ee.set(fe, Qe = new Map);
-      let Fe = Pe;
-      for (const Be in Ne) {
-        const ee = Be;
-        Fe += `:${Me[ee]??Ne[ee]}`
+    function br(rr) {
+      let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
+      const sr = rr._device,
+        Kr = pr ??= new WeakMap;
+      let br = Kr.get(sr);
+      br || Kr.set(sr, br = new Map);
+      let kr = tr;
+      for (const pr in Cr) {
+        const rr = pr;
+        kr += `:${Lr[rr]??Cr[rr]}`
       }
-      let ge = Qe.get(Fe);
-      return ge || Qe.set(Fe, ge = fe.createSampler(Me)), ge
+      let Sr = br.get(kr);
+      return Sr || br.set(kr, Sr = sr.createSampler(Lr)), Sr
     }
   },
-  55401: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => ye,
-      h: () => We
+  55007: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => Wr,
+      g: () => Or
     });
-    var Be = Pe(55387),
-      fe = Pe(55381);
+    var pr = tr(54985),
+      sr = tr(54981);
 
-    function Ee(ee, Me) {
-      Me._passes.length = 0, ee._currentProcessedTask = Me;
+    function Kr(rr, Lr) {
+      Lr._passes.length = 0, rr._currentProcessedTask = Lr;
       try {
-        Me.record()
+        Lr.record()
       } finally {
-        ee._currentProcessedTask = null
+        rr._currentProcessedTask = null
       }
     }
-    var Ne = Pe(55403);
+    var Cr = tr(55013);
 
-    function Qe(ee) {
-      const Me = ee.worldMatrixVersion;
-      if (ee._viewVer === Me) return ee._viewCache;
-      const Pe = ee._viewCache,
-        Be = ee.worldMatrix,
-        fe = ee._useFloatingOrigin,
-        Ee = fe ? 0 : Be[12],
-        Ne = fe ? 0 : Be[13],
-        Qe = fe ? 0 : Be[14];
-      return Pe[0] = Be[0], Pe[1] = Be[4], Pe[2] = Be[8], Pe[3] = 0, Pe[4] = Be[1], Pe[5] = Be[5], Pe[6] = Be[9], Pe[7] = 0, Pe[8] = Be[2], Pe[9] = Be[6], Pe[10] = Be[10], Pe[11] = 0, Pe[12] = -(Be[0] * Ee + Be[1] * Ne + Be[2] * Qe), Pe[13] = -(Be[4] * Ee + Be[5] * Ne + Be[6] * Qe), Pe[14] = -(Be[8] * Ee + Be[9] * Ne + Be[10] * Qe), Pe[15] = 1, ee._viewVer = Me, Pe
+    function br(rr) {
+      const Lr = rr.worldMatrixVersion;
+      if (rr._viewVer === Lr) return rr._viewCache;
+      const tr = rr._viewCache,
+        pr = rr.worldMatrix,
+        sr = rr._useFloatingOrigin,
+        Kr = sr ? 0 : pr[12],
+        Cr = sr ? 0 : pr[13],
+        br = sr ? 0 : pr[14];
+      return tr[0] = pr[0], tr[1] = pr[4], tr[2] = pr[8], tr[3] = 0, tr[4] = pr[1], tr[5] = pr[5], tr[6] = pr[9], tr[7] = 0, tr[8] = pr[2], tr[9] = pr[6], tr[10] = pr[10], tr[11] = 0, tr[12] = -(pr[0] * Kr + pr[1] * Cr + pr[2] * br), tr[13] = -(pr[4] * Kr + pr[5] * Cr + pr[6] * br), tr[14] = -(pr[8] * Kr + pr[9] * Cr + pr[10] * br), tr[15] = 1, rr._viewVer = Lr, tr
     }
-    var Fe = null;
+    var kr = null;
 
-    function ge(ee) {
-      return ee._projFov === ee.fov && ee._projNear === ee.nearPlane && ee._projFar === ee.farPlane || (ee._projFov = ee.fov, ee._projNear = ee.nearPlane, ee._projFar = ee.farPlane, ee._projRev = (ee._projRev ?? 0) + 1), ee.worldMatrixVersion + (ee._projRev ?? 0)
+    function Sr(rr) {
+      return rr._projFov === rr.fov && rr._projNear === rr.nearPlane && rr._projFar === rr.farPlane || (rr._projFov = rr.fov, rr._projNear = rr.nearPlane, rr._projFar = rr.farPlane, rr._projRev = (rr._projRev ?? 0) + 1), rr.worldMatrixVersion + (rr._projRev ?? 0)
     }
 
-    function Ue(ee, Me) {
-      const Pe = ge(ee);
-      if (ee._projVer === Pe && ee._projAspect === Me) return ee._projCache;
-      const Be = ee._projCache;
-      return null !== Fe && ee.ortho ? Fe(ee, Me, Be) : function(ee, Me, Pe, Be, fe) {
-        const Ee = 1 / Math.tan(.5 * Me),
-          Ne = fe - Be;
-        ee[0] = Ee / Pe, ee[5] = Ee, ee[10] = -Be / Ne, ee[11] = 1, ee[14] = fe * Be / Ne
-      }(Be, ee.fov, Me, ee.nearPlane, ee.farPlane), ee._projVer = Pe, ee._projAspect = Me, Be
+    function Rr(rr, Lr) {
+      const tr = Sr(rr);
+      if (rr._projVer === tr && rr._projAspect === Lr) return rr._projCache;
+      const pr = rr._projCache;
+      return null !== kr && rr.ortho ? kr(rr, Lr, pr) : function(rr, Lr, tr, pr, sr) {
+        const Kr = 1 / Math.tan(.5 * Lr),
+          Cr = sr - pr;
+        rr[0] = Kr / tr, rr[5] = Kr, rr[10] = -pr / Cr, rr[11] = 1, rr[14] = sr * pr / Cr
+      }(pr, rr.fov, Lr, rr.nearPlane, rr.farPlane), rr._projVer = tr, rr._projAspect = Lr, pr
     }
-    var Ke = Pe(55338);
+    var Nr = tr(54946);
 
-    function ke(ee, Me, Pe) {
-      return ee._device.createBuffer({
-        label: Pe,
-        size: (Be = Me, fe = 16, Math.ceil(Be / fe) * fe),
-        usage: Ke.d.UNIFORM | Ke.d.COPY_DST
+    function yr(rr, Lr, tr) {
+      return rr._device.createBuffer({
+        label: tr,
+        size: (pr = Lr, sr = 16, Math.ceil(pr / sr) * sr),
+        usage: Nr.d.UNIFORM | Nr.d.COPY_DST
       });
-      var Be, fe
+      var pr, sr
     }
-    var ie = Pe(55394),
-      de = null;
+    var qr = tr(54999),
+      Br = null;
 
-    function me(ee) {
-      const Me = ee._device,
-        Pe = de ??= new WeakMap;
-      let Be = Pe.get(Me);
-      return Be || (Be = Me.createBindGroupLayout({
-        label: "PO",
+    function ar(rr) {
+      const Lr = rr._device,
+        tr = Br ??= new WeakMap;
+      let pr = tr.get(Lr);
+      return pr || (pr = Lr.createBindGroupLayout({
+        label: "Se",
         entries: [{
           binding: 0,
-          visibility: Ke.h.VERTEX | Ke.h.FRAGMENT,
+          visibility: Nr.g.VERTEX | Nr.g.FRAGMENT,
           buffer: {
             type: "uniform"
           }
         }, {
           binding: 1,
-          visibility: Ke.h.FRAGMENT,
+          visibility: Nr.g.FRAGMENT,
           buffer: {
             type: "uniform"
           }
         }]
-      }), Pe.set(Me, Be)), Be
+      }), tr.set(Lr, pr)), pr
     }
 
-    function Oe(ee, Me, Pe) {
-      const Be = ee._device,
-        fe = ke(ee, Me.byteLength, Pe);
+    function er(rr, Lr, tr) {
+      const pr = rr._device,
+        sr = yr(rr, Lr.byteLength, tr);
       try {
-        Be.queue.writeBuffer(fe, 0, Me.buffer, Me.byteOffset, Me.byteLength)
-      } catch (Ee) {
-        throw fe.destroy(), Ee
+        pr.queue.writeBuffer(sr, 0, Lr.buffer, Lr.byteOffset, Lr.byteLength)
+      } catch (Kr) {
+        throw sr.destroy(), Kr
       }
-      return fe
+      return sr
     }
-    var Re = Pe(55412),
-      ue = new Ne.h(1),
-      Ze = new Ne.e(ue.buffer);
+    var Zr = tr(55017),
+      vr = new Cr.h(1),
+      wr = new Cr.b(vr.buffer);
 
-    function Se(ee) {
-      let Me = 0;
-      for (const Pe of ee) Me += Pe._lightVersion ?? 0;
-      return Me
+    function xr(rr) {
+      let Lr = 0;
+      for (const tr of rr) Lr += tr._lightVersion ?? 0;
+      return Lr
     }
 
-    function re(ee, Me) {
-      ee.fill(0);
-      let Pe = 0;
-      for (const Be of Me) {
-        if (Pe >= Re.b) break;
-        Be._writeLightUbo && (Be._writeLightUbo(ee, 4 + 16 * Pe), Pe++)
+    function jr(rr, Lr) {
+      rr.fill(0);
+      let tr = 0;
+      for (const pr of Lr) {
+        if (tr >= Zr.b) break;
+        pr._writeLightUbo && (pr._writeLightUbo(rr, 4 + 16 * tr), tr++)
       }
-      ue[0] = Pe, ee[0] = Ze[0]
+      vr[0] = tr, rr[0] = wr[0]
     }
 
-    function Ie(ee, Me) {
-      let Pe = Me._lightGpuState;
-      const Be = 16 + 16 * Re.b * 4;
-      if (Pe && Pe._byteSize === Be) return Pe;
-      const fe = !Pe;
-      Pe?._buffer.destroy();
-      const Ee = new Ne.e(Be / 4);
-      return re(Ee, Me.lights), ee._applyLightFoOffset?.(Ee, Me), Pe = {
-        _buffer: Oe(ee, Ee),
-        _scratch: Ee,
-        lq: Se(Me.lights) + (ee._lightFoVersion?.(Me) ?? 0),
-        _listVersion: Me._lightListVersion ?? 0,
-        _lightCount: Me.lights.length,
-        _byteSize: Be
-      }, Me._lightGpuState = Pe, fe && Me._disposables.push((() => {
-        Me._lightGpuState?._buffer.destroy(), Me._lightGpuState = void 0
-      })), Pe
+    function gr(rr, Lr) {
+      let tr = Lr._lightGpuState;
+      const pr = 16 + 16 * Zr.b * 4;
+      if (tr && tr._byteSize === pr) return tr;
+      const sr = !tr;
+      tr?._buffer.destroy();
+      const Kr = new Cr.b(pr / 4);
+      return jr(Kr, Lr.lights), rr._applyLightFoOffset?.(Kr, Lr), tr = {
+        _buffer: er(rr, Kr),
+        _scratch: Kr,
+        L_: xr(Lr.lights) + (rr._lightFoVersion?.(Lr) ?? 0),
+        _listVersion: Lr._lightListVersion ?? 0,
+        _lightCount: Lr.lights.length,
+        _byteSize: pr
+      }, Lr._lightGpuState = tr, sr && Lr._disposables.push((() => {
+        Lr._lightGpuState?._buffer.destroy(), Lr._lightGpuState = void 0
+      })), tr
     }
 
-    function De(ee, Me) {
-      let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        Be = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      const fe = Me;
-      if (0 === Be && 16 === fe.length) return void ee.set(fe, Pe);
-      const Ee = Be,
-        Ne = Pe;
-      ee[Ne + 0] = fe[Ee + 0], ee[Ne + 1] = fe[Ee + 1], ee[Ne + 2] = fe[Ee + 2], ee[Ne + 3] = fe[Ee + 3], ee[Ne + 4] = fe[Ee + 4], ee[Ne + 5] = fe[Ee + 5], ee[Ne + 6] = fe[Ee + 6], ee[Ne + 7] = fe[Ee + 7], ee[Ne + 8] = fe[Ee + 8], ee[Ne + 9] = fe[Ee + 9], ee[Ne + 10] = fe[Ee + 10], ee[Ne + 11] = fe[Ee + 11], ee[Ne + 12] = fe[Ee + 12], ee[Ne + 13] = fe[Ee + 13], ee[Ne + 14] = fe[Ee + 14], ee[Ne + 15] = fe[Ee + 15]
+    function cr(rr, Lr) {
+      let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        pr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      const sr = Lr;
+      if (0 === pr && 16 === sr.length) return void rr.set(sr, tr);
+      const Kr = pr,
+        Cr = tr;
+      rr[Cr + 0] = sr[Kr + 0], rr[Cr + 1] = sr[Kr + 1], rr[Cr + 2] = sr[Kr + 2], rr[Cr + 3] = sr[Kr + 3], rr[Cr + 4] = sr[Kr + 4], rr[Cr + 5] = sr[Kr + 5], rr[Cr + 6] = sr[Kr + 6], rr[Cr + 7] = sr[Kr + 7], rr[Cr + 8] = sr[Kr + 8], rr[Cr + 9] = sr[Kr + 9], rr[Cr + 10] = sr[Kr + 10], rr[Cr + 11] = sr[Kr + 11], rr[Cr + 12] = sr[Kr + 12], rr[Cr + 13] = sr[Kr + 13], rr[Cr + 14] = sr[Kr + 14], rr[Cr + 15] = sr[Kr + 15]
     }
 
-    function be(ee, Me, Pe, Be, fe) {
-      ee.fill(0);
-      const Ee = function(ee, Me) {
-          const Pe = ge(ee);
-          if (ee._vpVer === Pe && ee._vpAspect === Me) return ee._vpCache;
-          const Be = ee._vpCache;
-          return function(ee, Me, Pe, Be, fe, Ee) {
-            const Ne = Pe[Be],
-              Qe = Pe[Be + 1],
-              Fe = Pe[Be + 2],
-              ge = Pe[Be + 3],
-              Ue = Pe[Be + 4],
-              Ke = Pe[Be + 5],
-              ke = Pe[Be + 6],
-              ie = Pe[Be + 7],
-              de = Pe[Be + 8],
-              me = Pe[Be + 9],
-              Oe = Pe[Be + 10],
-              Re = Pe[Be + 11],
-              ue = Pe[Be + 12],
-              Ze = Pe[Be + 13],
-              Se = Pe[Be + 14],
-              re = Pe[Be + 15];
-            let Ie = fe[Ee],
-              De = fe[Ee + 1],
-              be = fe[Ee + 2],
-              ve = fe[Ee + 3];
-            ee[Me] = Ne * Ie + Ue * De + de * be + ue * ve, ee[Me + 1] = Qe * Ie + Ke * De + me * be + Ze * ve, ee[Me + 2] = Fe * Ie + ke * De + Oe * be + Se * ve, ee[Me + 3] = ge * Ie + ie * De + Re * be + re * ve, Ie = fe[Ee + 4], De = fe[Ee + 5], be = fe[Ee + 6], ve = fe[Ee + 7], ee[Me + 4] = Ne * Ie + Ue * De + de * be + ue * ve, ee[Me + 5] = Qe * Ie + Ke * De + me * be + Ze * ve, ee[Me + 6] = Fe * Ie + ke * De + Oe * be + Se * ve, ee[Me + 7] = ge * Ie + ie * De + Re * be + re * ve, Ie = fe[Ee + 8], De = fe[Ee + 9], be = fe[Ee + 10], ve = fe[Ee + 11], ee[Me + 8] = Ne * Ie + Ue * De + de * be + ue * ve, ee[Me + 9] = Qe * Ie + Ke * De + me * be + Ze * ve, ee[Me + 10] = Fe * Ie + ke * De + Oe * be + Se * ve, ee[Me + 11] = ge * Ie + ie * De + Re * be + re * ve, Ie = fe[Ee + 12], De = fe[Ee + 13], be = fe[Ee + 14], ve = fe[Ee + 15], ee[Me + 12] = Ne * Ie + Ue * De + de * be + ue * ve, ee[Me + 13] = Qe * Ie + Ke * De + me * be + Ze * ve, ee[Me + 14] = Fe * Ie + ke * De + Oe * be + Se * ve, ee[Me + 15] = ge * Ie + ie * De + Re * be + re * ve
-          }(Be, 0, Ue(ee, Me), 0, Qe(ee), 0), ee._vpVer = Pe, ee._vpAspect = Me, Be
-        }(Be, fe),
-        Ne = Qe(Be),
-        Fe = Be.worldMatrix;
-      De(ee, Ee, 0), De(ee, Ne, 16), Me.useFloatingOrigin ? (ee[32] = 0, ee[33] = 0, ee[34] = 0) : (ee[32] = Fe[12], ee[33] = Fe[13], ee[34] = Fe[14]), ee[87] = Me.canvas.width;
-      const Ke = Pe.imageProcessing;
-      ee[76] = Ke.exposure, ee[77] = Ke.contrast, ee[78] = Pe._envTextures?.lodGenerationScale ?? .8, ee[79] = +Ke.toneMappingEnabled, ee[37] = Me.canvas.height
+    function lr(rr, Lr, tr, pr, sr) {
+      rr.fill(0);
+      const Kr = function(rr, Lr) {
+          const tr = Sr(rr);
+          if (rr._vpVer === tr && rr._vpAspect === Lr) return rr._vpCache;
+          const pr = rr._vpCache;
+          return function(rr, Lr, tr, pr, sr, Kr) {
+            const Cr = tr[pr],
+              br = tr[pr + 1],
+              kr = tr[pr + 2],
+              Sr = tr[pr + 3],
+              Rr = tr[pr + 4],
+              Nr = tr[pr + 5],
+              yr = tr[pr + 6],
+              qr = tr[pr + 7],
+              Br = tr[pr + 8],
+              ar = tr[pr + 9],
+              er = tr[pr + 10],
+              Zr = tr[pr + 11],
+              vr = tr[pr + 12],
+              wr = tr[pr + 13],
+              xr = tr[pr + 14],
+              jr = tr[pr + 15];
+            let gr = sr[Kr],
+              cr = sr[Kr + 1],
+              lr = sr[Kr + 2],
+              fr = sr[Kr + 3];
+            rr[Lr] = Cr * gr + Rr * cr + Br * lr + vr * fr, rr[Lr + 1] = br * gr + Nr * cr + ar * lr + wr * fr, rr[Lr + 2] = kr * gr + yr * cr + er * lr + xr * fr, rr[Lr + 3] = Sr * gr + qr * cr + Zr * lr + jr * fr, gr = sr[Kr + 4], cr = sr[Kr + 5], lr = sr[Kr + 6], fr = sr[Kr + 7], rr[Lr + 4] = Cr * gr + Rr * cr + Br * lr + vr * fr, rr[Lr + 5] = br * gr + Nr * cr + ar * lr + wr * fr, rr[Lr + 6] = kr * gr + yr * cr + er * lr + xr * fr, rr[Lr + 7] = Sr * gr + qr * cr + Zr * lr + jr * fr, gr = sr[Kr + 8], cr = sr[Kr + 9], lr = sr[Kr + 10], fr = sr[Kr + 11], rr[Lr + 8] = Cr * gr + Rr * cr + Br * lr + vr * fr, rr[Lr + 9] = br * gr + Nr * cr + ar * lr + wr * fr, rr[Lr + 10] = kr * gr + yr * cr + er * lr + xr * fr, rr[Lr + 11] = Sr * gr + qr * cr + Zr * lr + jr * fr, gr = sr[Kr + 12], cr = sr[Kr + 13], lr = sr[Kr + 14], fr = sr[Kr + 15], rr[Lr + 12] = Cr * gr + Rr * cr + Br * lr + vr * fr, rr[Lr + 13] = br * gr + Nr * cr + ar * lr + wr * fr, rr[Lr + 14] = kr * gr + yr * cr + er * lr + xr * fr, rr[Lr + 15] = Sr * gr + qr * cr + Zr * lr + jr * fr
+          }(pr, 0, Rr(rr, Lr), 0, br(rr), 0), rr._vpVer = tr, rr._vpAspect = Lr, pr
+        }(pr, sr),
+        Cr = br(pr),
+        kr = pr.worldMatrix;
+      cr(rr, Kr, 0), cr(rr, Cr, 16), Lr.useFloatingOrigin ? (rr[32] = 0, rr[33] = 0, rr[34] = 0) : (rr[32] = kr[12], rr[33] = kr[13], rr[34] = kr[14]), rr[87] = Lr.canvas.width;
+      const Nr = tr.imageProcessing;
+      rr[76] = Nr.exposure, rr[77] = Nr.contrast, rr[78] = tr._envTextures?.lodGenerationScale ?? .8, rr[79] = +Nr.toneMappingEnabled, rr[37] = Lr.canvas.height
     }
 
-    function ve(ee, Me) {
+    function fr(rr, Lr) {
       return {
-        _renderables: ee,
+        _renderables: rr,
         _opaqueBindings: [],
         _directBindings: [],
         _transparentBindings: [],
         _ob: [],
-        _lastVersion: Me
+        _lastVersion: Lr
       }
     }
 
-    function ne(ee, Me, Pe) {
-      ee.clr ??= !0;
-      const fe = ee.rt._descriptor,
-        Ee = ee.depth?._descriptor,
-        Fe = {
-          _colorFormat: fe.format,
-          _depthStencilFormat: Ee?.dFormat ?? fe.dFormat,
-          _depthCompare: fe.depthCompare ?? Ee?.depthCompare,
-          _sampleCount: fe.samples
+    function ur(rr, Lr, tr) {
+      rr.clr ??= !0;
+      const sr = rr.rt._descriptor,
+        Kr = rr.depth?._descriptor,
+        kr = {
+          _colorFormat: sr.format,
+          _depthStencilFormat: Kr?.dFormat ?? sr.dFormat,
+          _depthCompare: sr.depthCompare ?? Kr?.depthCompare,
+          _sampleCount: sr.samples
         },
-        Ue = {
+        Rr = {
           loadOp: "clear",
           storeOp: "store"
         },
-        Ke = {
-          ...ve([], -1),
-          name: ee.name,
-          _config: ee,
-          _ownsTargets: !ee.sharedRt,
-          engine: Me,
-          PO: Pe,
+        Nr = {
+          ...fr([], -1),
+          name: rr.name,
+          _config: rr,
+          _ownsTargets: !rr.sharedRt,
+          engine: Lr,
+          Se: tr,
           _passes: [],
           _renderPassDescriptor: {
-            colorAttachments: [Ue]
+            colorAttachments: [Rr]
           },
-          _colorAttachment: Ue,
-          _sceneUBO: ke(Me, 368),
-          _suData: new Ne.e(92),
+          _colorAttachment: Rr,
+          _sceneUBO: yr(Lr, 368),
+          _suData: new Cr.b(92),
           _sceneUboCacheKey: [],
-          _targetSignature: Fe,
+          _targetSignature: kr,
           _updateContext: {
             targetWidth: 0,
             targetHeight: 0
           },
           record() {
-            if (Ke._disposed) throw new Error("RenderTask has been disposed.");
-            Ke._recordExplicit ? Ke._recordExplicit(Ke, !0) : oe(Ke, !1 !== ee.autoMirror ? Pe._renderables.slice() : Ke._renderables, !0)
+            if (Nr._disposed) throw new Error("RenderTask has been disposed.");
+            Nr._recordExplicit ? Nr._recordExplicit(Nr, !0) : Yr(Nr, !1 !== rr.autoMirror ? tr._renderables.slice() : Nr._renderables, !0)
           },
-          execute: () => function(ee, Me, Pe) {
-            if (!1 === ee.enabled) return 0;
-            const Be = ee.PO;
-            ! function(ee, Me, Pe) {
-              const Be = ee.PO;
-              !1 !== ee._config.autoMirror && ee._lastVersion !== Be._renderableVersion && oe(ee, Be._renderables.slice());
-              Je(ee, Me);
-              const fe = ee._updateContext,
-                Ee = ee._config.cam ?? Be.camera;
-              Pe._colorFormat && (ee._config._skipClusteredLights || Be._clusteredLightUpdater?.(Ee, fe.targetWidth, fe.targetHeight), function(ee, Me) {
-                const Pe = Ie(ee, Me),
-                  Be = Se(Me.lights) + (ee._lightFoVersion?.(Me) ?? 0),
-                  fe = Me._lightListVersion ?? 0;
-                Be === Pe.lq && fe === Pe._listVersion && Me.lights.length === Pe._lightCount || (Pe.lq = Be, Pe._listVersion = fe, Pe._lightCount = Me.lights.length, re(Pe._scratch, Me.lights), ee._applyLightFoOffset?.(Pe._scratch, Me), ee._device.queue.writeBuffer(Pe._buffer, 0, Pe._scratch)), Pe._buffer
-              }(Me, Be));
-              (function(ee, Me, Pe, Be) {
-                if (!Be) return;
-                const fe = Be.viewport,
-                  Ee = ee._config.rt,
-                  Ne = (ee._config.cs ? Me.canvas.width / Me.canvas.height : Ee._width / Ee._height) * (fe ? fe.width / fe.height : 1),
-                  Qe = Pe.fog,
-                  Fe = Pe.imageProcessing,
-                  Ue = ge(Be),
-                  Ke = Pe._envTextures,
-                  ke = ee._sceneUboCacheKey;
-                if (ke[0] === Be && ke[1] === Qe && ke[2] === Ue && ke[3] === Ne && ke[4] === Fe.exposure && ke[5] === Fe.contrast && ke[6] === Ke) return;
-                ke[0] = Be, ke[1] = Qe, ke[2] = Ue, ke[3] = Ne, ke[4] = Fe.exposure, ke[5] = Fe.contrast, ke[6] = Ke;
-                const ie = ee._suData;
-                be(ie, Me, Pe, Be, Ne);
-                const de = Pe._sceneUboContributors;
-                if (de)
-                  for (const ge of de) ge(ie, Pe);
-                Me._device.queue.writeBuffer(ee._sceneUBO, 0, ie)
-              })(ee, Me, Be, Ee), fe.Ree = Ee, ee._batchState?._reset(), Xe(ee._opaqueBindings, fe), Xe(ee._directBindings, fe), Xe(ee._transparentBindings, fe), ee._batchState?._flush(Me),
-                function(ee, Me) {
-                  const Pe = ee._transparentBindings;
-                  if (Pe.length <= 1 || !Me) return;
-                  const Be = Qe(Me);
-                  for (const fe of Pe) {
-                    const ee = fe.renderable._worldCenter;
-                    fe._sortDistance = ee ? ee[0] * Be[2] + ee[1] * Be[6] + ee[2] * Be[10] + Be[14] : 0
+          execute: () => function(rr, Lr, tr) {
+            if (!1 === rr.enabled) return 0;
+            const pr = rr.Se;
+            ! function(rr, Lr, tr) {
+              const pr = rr.Se;
+              !1 !== rr._config.autoMirror && rr._lastVersion !== pr._renderableVersion && Yr(rr, pr._renderables.slice());
+              ir(rr, Lr);
+              const sr = rr._updateContext,
+                Kr = rr._config.cam ?? pr.camera;
+              tr._colorFormat && (rr._config._skipClusteredLights || pr._clusteredLightUpdater?.(Kr, sr.targetWidth, sr.targetHeight), function(rr, Lr) {
+                const tr = gr(rr, Lr),
+                  pr = xr(Lr.lights) + (rr._lightFoVersion?.(Lr) ?? 0),
+                  sr = Lr._lightListVersion ?? 0;
+                pr === tr.L_ && sr === tr._listVersion && Lr.lights.length === tr._lightCount || (tr.L_ = pr, tr._listVersion = sr, tr._lightCount = Lr.lights.length, jr(tr._scratch, Lr.lights), rr._applyLightFoOffset?.(tr._scratch, Lr), rr._device.queue.writeBuffer(tr._buffer, 0, tr._scratch)), tr._buffer
+              }(Lr, pr));
+              (function(rr, Lr, tr, pr) {
+                if (!pr) return;
+                const sr = pr.viewport,
+                  Kr = rr._config.rt,
+                  Cr = (rr._config.cs ? Lr.canvas.width / Lr.canvas.height : Kr._width / Kr._height) * (sr ? sr.width / sr.height : 1),
+                  br = tr.fog,
+                  kr = tr.imageProcessing,
+                  Rr = Sr(pr),
+                  Nr = tr._envTextures,
+                  yr = rr._sceneUboCacheKey;
+                if (yr[0] === pr && yr[1] === br && yr[2] === Rr && yr[3] === Cr && yr[4] === kr.exposure && yr[5] === kr.contrast && yr[6] === Nr) return;
+                yr[0] = pr, yr[1] = br, yr[2] = Rr, yr[3] = Cr, yr[4] = kr.exposure, yr[5] = kr.contrast, yr[6] = Nr;
+                const qr = rr._suData;
+                lr(qr, Lr, tr, pr, Cr);
+                const Br = tr._sceneUboContributors;
+                if (Br)
+                  for (const Sr of Br) Sr(qr, tr);
+                Lr._device.queue.writeBuffer(rr._sceneUBO, 0, qr)
+              })(rr, Lr, pr, Kr), sr.Trr = Kr, rr._batchState?._reset(), nr(rr._opaqueBindings, sr), nr(rr._directBindings, sr), nr(rr._transparentBindings, sr), rr._batchState?._flush(Lr),
+                function(rr, Lr) {
+                  const tr = rr._transparentBindings;
+                  if (tr.length <= 1 || !Lr) return;
+                  const pr = br(Lr);
+                  for (const sr of tr) {
+                    const rr = sr.renderable._worldCenter;
+                    sr._sortDistance = rr ? rr[0] * pr[2] + rr[1] * pr[6] + rr[2] * pr[10] + pr[14] : 0
                   }
-                  Pe.sort(Ae)
-                }(ee, Ee)
-            }(ee, Me, Pe);
-            const fe = ee._colorAttachment,
-              Ee = ee._config;
-            Ee.rt._colorView && (Ee.rt === Be.surface.scRT && (fe.view = Ee.rt._colorView), fe.resolveTarget = Ee.rst?._colorView ?? void 0, fe.clearValue = Ee.clrColor ?? Be.clearColor, fe.loadOp = Ee.clr ? "clear" : "load");
-            if (ee._executeWithTransmission) return ee._executeWithTransmission(Pe._sampleCount);
-            const Ne = Me._currentEncoder.beginRenderPass(ee._renderPassDescriptor),
-              Fe = we(ee, Ne);
-            return Ne.end(), Fe
-          }(Ke, Me, Fe),
+                  tr.sort(Hr)
+                }(rr, Kr)
+            }(rr, Lr, tr);
+            const sr = rr._colorAttachment,
+              Kr = rr._config;
+            Kr.rt._colorView && (Kr.rt === pr.surface.scRT && (sr.view = Kr.rt._colorView), sr.resolveTarget = Kr.rst?._colorView ?? void 0, sr.clearValue = Kr.clrColor ?? pr.clearColor, sr.loadOp = Kr.clr ? "clear" : "load");
+            if (rr._executeWithTransmission) return rr._executeWithTransmission(tr._sampleCount);
+            const Cr = Lr._currentEncoder.beginRenderPass(rr._renderPassDescriptor),
+              kr = Fr(rr, Cr);
+            return Cr.end(), kr
+          }(Nr, Lr, kr),
           dispose() {
-            if (Ke._disposed) return;
-            Ke._disposed = !0;
-            const Me = Ke._pendingMeshes;
-            Me && (Me.length = 0);
-            for (const ee of Ke._renderables) Ke._retireRenderable?.(Ke.engine, ee);
-            Ke._passes.length = Ke._opaqueBindings.length = Ke._directBindings.length = 0, Ke._transparentBindings.length = Ke._renderables.length = Ke._ob.length = 0, Ke._ownsTargets && ((0, Be.i)(ee.rt), (0, Be.i)(ee.rst)), ee.depth?._eager || (0, Be.i)(ee.depth);
-            const Pe = Ke._sceneUBO;
-            (0, ie.f)(Ke.engine, (() => Pe.destroy())), Ke._batchState?._release(Ke.engine), Ke._batchState = void 0
+            if (Nr._disposed) return;
+            Nr._disposed = !0;
+            const Lr = Nr._pendingMeshes;
+            Lr && (Lr.length = 0);
+            for (const rr of Nr._renderables) Nr._retireRenderable?.(Nr.engine, rr);
+            Nr._passes.length = Nr._opaqueBindings.length = Nr._directBindings.length = 0, Nr._transparentBindings.length = Nr._renderables.length = Nr._ob.length = 0, Nr._ownsTargets && ((0, pr.i)(rr.rt), (0, pr.i)(rr.rst)), rr.depth?._eager || (0, pr.i)(rr.depth);
+            const tr = Nr._sceneUBO;
+            (0, qr.f)(Nr.engine, (() => tr.destroy())), Nr._batchState?._release(Nr.engine), Nr._batchState = void 0
           }
         };
-      return Ke
+      return Nr
     }
 
-    function Ae(ee, Me) {
-      return Me._sortDistance - ee._sortDistance || ee.renderable.order - Me.renderable.order
+    function Hr(rr, Lr) {
+      return Lr._sortDistance - rr._sortDistance || rr.renderable.order - Lr.renderable.order
     }
 
-    function ae(ee, Me) {
-      return ee.renderable.order - Me.renderable.order
+    function Er(rr, Lr) {
+      return rr.renderable.order - Lr.renderable.order
     }
 
-    function oe(ee) {
-      let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ee._renderables,
-        Pe = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        fe = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3],
-        Ee = arguments.length > 4 ? arguments[4] : void 0;
-      const Ne = ee._config,
-        Qe = Ne.rt,
-        Fe = ee._batchState,
-        ge = ve(Me, ee.PO._renderableVersion);
-      if (Pe) {
-        const Me = (Me, Pe) => {
-          Me && (Pe || ee._ownsTargets || Me._eager) && (0, Be.f)(Me, ee.engine)
+    function Yr(rr) {
+      let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rr._renderables,
+        tr = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        sr = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3],
+        Kr = arguments.length > 4 ? arguments[4] : void 0;
+      const Cr = rr._config,
+        br = Cr.rt,
+        kr = rr._batchState,
+        Sr = fr(Lr, rr.Se._renderableVersion);
+      if (tr) {
+        const Lr = (Lr, tr) => {
+          Lr && (tr || rr._ownsTargets || Lr._eager) && (0, pr.f)(Lr, rr.engine)
         };
-        Me(Qe), Qe._descriptor.samples > 1 && Me(Ne.rst), Me(Ne.depth, !0)
+        Lr(br), br._descriptor.samples > 1 && Lr(Cr.rst), Lr(Cr.depth, !0)
       }
       const {
-        _opaqueBindings: Ue,
-        _directBindings: Ke,
-        _transparentBindings: ke
-      } = ge;
+        _opaqueBindings: Rr,
+        _directBindings: Nr,
+        _transparentBindings: yr
+      } = Sr;
       try {
-        for (const Pe of Me) {
-          const Me = Pe.bind(ee.engine, ee._targetSignature);
-          ge._batchState = ee._targetSignature._collectBatches?.(ge._batchState, Me), Pe.isTransparent || Pe._transmissive ? ke.push(Me) : Pe._direct ? Ke.push(Me) : Ue.push(Me)
+        for (const tr of Lr) {
+          const Lr = tr.bind(rr.engine, rr._targetSignature);
+          Sr._batchState = rr._targetSignature._collectBatches?.(Sr._batchState, Lr), tr.isTransparent || tr._transmissive ? yr.push(Lr) : tr._direct ? Nr.push(Lr) : Rr.push(Lr)
         }
-        Ue.sort(ae), Ke.sort(ae), Pe && Je(ee, ee.engine, !1)
-      } catch (ie) {
-        throw ge._batchState?._release(void 0, Ee ?? [Fe]), ie
+        Rr.sort(Er), Nr.sort(Er), tr && ir(rr, rr.engine, !1)
+      } catch (qr) {
+        throw Sr._batchState?._release(void 0, Kr ?? [kr]), qr
       }
-      return Pe && (! function(ee, Me) {
-        const Pe = ee._config,
-          Be = ee._colorAttachment;
-        Be.view = Me._colorView, ee._renderPassDescriptor.colorAttachments = Me._colorView ? [Be] : [];
-        const fe = Pe.depth ?? Me,
-          Ee = fe._depthView;
-        let Ne;
-        if (Ee) {
-          const ee = fe._descriptor,
-            Me = (Pe.depth ? fe._eager : !1 === Pe.depthClear) ? "load" : "clear";
-          Ne = {
-            view: Ee,
-            depthClearValue: ee.depthClearValue ?? 0,
-            depthLoadOp: Me,
+      return tr && (! function(rr, Lr) {
+        const tr = rr._config,
+          pr = rr._colorAttachment;
+        pr.view = Lr._colorView, rr._renderPassDescriptor.colorAttachments = Lr._colorView ? [pr] : [];
+        const sr = tr.depth ?? Lr,
+          Kr = sr._depthView;
+        let Cr;
+        if (Kr) {
+          const rr = sr._descriptor,
+            Lr = (tr.depth ? sr._eager : !1 === tr.depthClear) ? "load" : "clear";
+          Cr = {
+            view: Kr,
+            depthClearValue: rr.depthClearValue ?? 0,
+            depthLoadOp: Lr,
             depthStoreOp: "store"
-          }, ee.dFormat?.includes("stencil") && (Ne.stencilClearValue = 0, Ne.stencilLoadOp = Me, Ne.stencilStoreOp = "store")
+          }, rr.dFormat?.includes("stencil") && (Cr.stencilClearValue = 0, Cr.stencilLoadOp = Lr, Cr.stencilStoreOp = "store")
         }
-        ee._renderPassDescriptor.depthStencilAttachment = Ne
-      }(ee, Qe), ee._updateContext.targetWidth = Qe._width, ee._updateContext.targetHeight = Qe._height), fe && (Object.assign(ee, ge), Fe?._release(ee.engine, [ge._batchState])), ge
+        rr._renderPassDescriptor.depthStencilAttachment = Cr
+      }(rr, br), rr._updateContext.targetWidth = br._width, rr._updateContext.targetHeight = br._height), sr && (Object.assign(rr, Sr), kr?._release(rr.engine, [Sr._batchState])), Sr
     }
 
-    function we(ee, Me) {
-      const Pe = ee.engine,
-        Be = ee._config,
-        Ee = Be.rt,
-        Ne = ee.PO,
-        Qe = ee._opaqueBindings,
-        Fe = ee._ob,
-        ge = ee._sceneBG;
-      if (function(ee, Me, Pe, Be) {
-          const fe = Me?.viewport;
-          if (!fe) return;
-          const Ee = Math.floor(fe.x * Pe),
-            Ne = Math.floor((1 - fe.y - fe.height) * Be),
-            Qe = Math.ceil((fe.x + fe.width) * Pe) - Ee,
-            Fe = Math.ceil((1 - fe.y) * Be) - Ne;
-          ee.setViewport(Ee, Ne, Qe, Fe, 0, 1), ee.setScissorRect(Ee, Ne, Qe, Fe)
-        }(Me, Be.cam ?? Ne.camera, Ee._width, Ee._height), Me.setBindGroup(0, ge), ee._lastVis !== fe.c || !Fe.length) {
-        const Me = Ee._descriptor,
-          Be = Pe._device.createRenderBundleEncoder({
-            colorFormats: Me.format ? [Me.format] : [],
-            depthStencilFormat: ee._targetSignature._depthStencilFormat,
-            sampleCount: Me.samples
+    function Fr(rr, Lr) {
+      const tr = rr.engine,
+        pr = rr._config,
+        Kr = pr.rt,
+        Cr = rr.Se,
+        br = rr._opaqueBindings,
+        kr = rr._ob,
+        Sr = rr._sceneBG;
+      if (function(rr, Lr, tr, pr) {
+          const sr = Lr?.viewport;
+          if (!sr) return;
+          const Kr = Math.floor(sr.x * tr),
+            Cr = Math.floor((1 - sr.y - sr.height) * pr),
+            br = Math.ceil((sr.x + sr.width) * tr) - Kr,
+            kr = Math.ceil((1 - sr.y) * pr) - Cr;
+          rr.setViewport(Kr, Cr, br, kr, 0, 1), rr.setScissorRect(Kr, Cr, br, kr)
+        }(Lr, pr.cam ?? Cr.camera, Kr._width, Kr._height), Lr.setBindGroup(0, Sr), rr._lastVis !== sr.d || !kr.length) {
+        const Lr = Kr._descriptor,
+          pr = tr._device.createRenderBundleEncoder({
+            colorFormats: Lr.format ? [Lr.format] : [],
+            depthStencilFormat: rr._targetSignature._depthStencilFormat,
+            sampleCount: Lr.samples
           });
-        Be.setBindGroup(0, ge), le(Be, Qe, Pe), Fe[0] = Be.finish(), ee._lastVis = fe.c
+        pr.setBindGroup(0, Sr), Dr(pr, br, tr), kr[0] = pr.finish(), rr._lastVis = sr.d
       }
-      let Ue = Qe.length;
-      return Me.executeBundles(Fe), Me.setBindGroup(0, ge), Ue += le(Me, ee._directBindings, Pe), Ue += le(Me, ee._transparentBindings, Pe), Ue
+      let Rr = br.length;
+      return Lr.executeBundles(kr), Lr.setBindGroup(0, Sr), Rr += Dr(Lr, rr._directBindings, tr), Rr += Dr(Lr, rr._transparentBindings, tr), Rr
     }
 
-    function Je(ee, Me) {
-      let Pe = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-      const Be = Ie(Me, ee.PO)._buffer;
-      if (Be === ee._lightsUBO) return;
-      const fe = Me._device.createBindGroup({
-        layout: me(Me),
+    function ir(rr, Lr) {
+      let tr = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+      const pr = gr(Lr, rr.Se)._buffer;
+      if (pr === rr._lightsUBO) return;
+      const sr = Lr._device.createBindGroup({
+        layout: ar(Lr),
         entries: [{
           binding: 0,
           resource: {
-            buffer: ee._sceneUBO
+            buffer: rr._sceneUBO
           }
         }, {
           binding: 1,
           resource: {
-            buffer: Be
+            buffer: pr
           }
         }]
       });
-      ee._lightsUBO = Be, ee._sceneBG = fe, Pe && (ee._ob = [])
+      rr._lightsUBO = pr, rr._sceneBG = sr, tr && (rr._ob = [])
     }
 
-    function Xe(ee, Me) {
-      for (const Pe of ee) Pe.update?.(Me)
+    function nr(rr, Lr) {
+      for (const tr of rr) tr.update?.(Lr)
     }
 
-    function le(ee, Me, Pe) {
-      let Be = null,
-        fe = 0;
-      for (const Ee of Me) {
-        const Me = Ee.renderable.mesh;
-        Me && !1 === Me.visible || (Ee.pipeline !== Be && (ee.setPipeline(Ee.pipeline), Be = Ee.pipeline), fe += Ee.draw(ee, Pe))
+    function Dr(rr, Lr, tr) {
+      let pr = null,
+        sr = 0;
+      for (const Kr of Lr) {
+        const Lr = Kr.renderable.mesh;
+        Lr && !1 === Lr.visible || (Kr.pipeline !== pr && (rr.setPipeline(Kr.pipeline), pr = Kr.pipeline), sr += Kr.draw(rr, tr))
       }
-      return fe
+      return sr
     }
 
-    function Ge(ee) {
-      const Me = ee._materialSwapQueue;
-      if (!Me[0] || ee._runtimeBuilds?.w) return;
-      let Be, fe, Ee;
-      const Ne = ee._renderables;
-      for (const Pe of Me) {
-        const Me = Pe.material;
-        if (!Me) continue;
-        const Qe = Pe._runtimeThinBuild;
-        if (Qe) {
-          fe = Qe(ee, Pe, fe);
+    function Tr(rr) {
+      const Lr = rr._materialSwapQueue;
+      if (!Lr[0] || rr._runtimeBuilds?.w) return;
+      let pr, sr, Kr;
+      const Cr = rr._renderables;
+      for (const tr of Lr) {
+        const Lr = tr.material;
+        if (!Lr) continue;
+        const br = tr._runtimeThinBuild;
+        if (br) {
+          sr = br(rr, tr, sr);
           continue
         }
-        const Fe = ee._groups.get(Me._buildGroup),
-          ge = Fe?.r;
-        if (!ge) {
-          (Ee ??= []).push(Pe);
+        const kr = rr._groups.get(Lr._buildGroup),
+          Sr = kr?.r;
+        if (!Sr) {
+          (Kr ??= []).push(tr);
           continue
         }
-        if (Fe._w?.(Pe)) {
-          (Ee ??= []).push([Pe, Me]);
+        if (kr._w?.(tr)) {
+          (Kr ??= []).push([tr, Lr]);
           continue
         }
-        const Ue = ee._meshDisposables.get(Pe);
-        Ue && (ee._meshDisposables.delete(Pe), (0, ie.f)(ee.surface.engine, (() => Ue.forEach((ee => ee())))));
-        const Ke = Fe.o;
-        let ke;
-        for (let ee = Ne.length; ee--;) Ne[ee].mesh === Pe && (ke = Ne.splice(ee, 1)[0]);
-        Me._csmGen = -~Me._csmGen;
-        const de = ge(ee, Pe);
-        if (Ke) {
-          const ee = Ke.indexOf(ke);
-          ee < 0 ? Ke.push(de) : Ke[ee] = de
+        const Rr = rr._meshDisposables.get(tr);
+        Rr && (rr._meshDisposables.delete(tr), (0, qr.f)(rr.surface.engine, (() => Rr.forEach((rr => rr())))));
+        const Nr = kr.o;
+        let yr;
+        for (let rr = Cr.length; rr--;) Cr[rr].mesh === tr && (yr = Cr.splice(rr, 1)[0]);
+        Lr._csmGen = -~Lr._csmGen;
+        const Br = Sr(rr, tr);
+        if (Nr) {
+          const rr = Nr.indexOf(yr);
+          rr < 0 ? Nr.push(Br) : Nr[rr] = Br
         }
-        Be = Ne.push(de)
+        pr = Cr.push(Br)
       }
-      if (Be && (Ne.sort(((ee, Me) => ee.order - Me.order)), ee._renderableVersion++, ee._materialEpoch++), Me.length = 0, !Ee) return fe;
-      const Qe = Ee;
-      return Pe.e(696).then((() => Pe(66117))).then((Me => {
+      if (pr && (Cr.sort(((rr, Lr) => rr.order - Lr.order)), rr._renderableVersion++, rr._materialEpoch++), Lr.length = 0, !Kr) return sr;
+      const br = Kr;
+      return tr.e(696).then((() => tr(65609))).then((Lr => {
         let {
-          C: Pe
-        } = Me;
-        return Pe(ee, Qe, fe)
-      }), (Me => {
-        const Pe = ee._runtimeBuilds;
-        Pe ? Pe._x(Me) : console.error(Me)
+          C: tr
+        } = Lr;
+        return tr(rr, br, sr)
+      }), (Lr => {
+        const tr = rr._runtimeBuilds;
+        tr ? tr._x(Lr) : console.error(Lr)
       }))
     }
-    var Ve = null;
+    var Jr = null;
 
-    function ye(ee, Me) {
-      const Pe = ee.engine,
-        fe = {
-          _kind: "PO",
-          surface: ee,
+    function Wr(rr, Lr) {
+      const tr = rr.engine,
+        sr = {
+          _kind: "Se",
+          surface: rr,
           clearColor: {
             r: .2,
             g: .2,
@@ -933,365 +933,365 @@ export const modules = {
           _built: !1,
           _drawCallsPre: 0,
           _update() {
-            Pe.useFloatingOrigin && fe.camera && !fe.camera._useFloatingOrigin && (fe.camera._useFloatingOrigin = !0, fe.camera._viewVer = -1, fe.camera._vpVer = -1);
-            const ee = fe.fixedDeltaMs > 0 ? fe.fixedDeltaMs : Pe._currentDelta,
-              Me = Pe._currentEncoder;
-            let Be = 0;
-            for (const Pe of fe._beforeRender) Pe(ee);
-            fe._materialSwapQueue.length && Ge(fe);
-            for (const Ee of fe._prePasses) Be += Ee.execute(Me, Pe);
-            for (const Ee of fe._uniformUpdaters) Ee.update(Pe);
-            fe._drawCallsPre = Be
+            tr.useFloatingOrigin && sr.camera && !sr.camera._useFloatingOrigin && (sr.camera._useFloatingOrigin = !0, sr.camera._viewVer = -1, sr.camera._vpVer = -1);
+            const rr = sr.fixedDeltaMs > 0 ? sr.fixedDeltaMs : tr._currentDelta,
+              Lr = tr._currentEncoder;
+            let pr = 0;
+            for (const tr of sr._beforeRender) tr(rr);
+            sr._materialSwapQueue.length && Tr(sr);
+            for (const Kr of sr._prePasses) pr += Kr.execute(Lr, tr);
+            for (const Kr of sr._uniformUpdaters) Kr.update(tr);
+            sr._drawCallsPre = pr
           },
-          _record: () => fe._frameGraph.execute(),
+          _record: () => sr._frameGraph.execute(),
           _resize() {
-            fe._frameGraph.build()
+            sr._frameGraph.build()
           }
         },
-        Ne = function() {
-          const ee = {
+        Cr = function() {
+          const rr = {
             _tasks: [],
             _currentProcessedTask: null,
             build() {
-              for (let Me = 0; Me < ee._tasks.length; Me++) Ee(ee, ee._tasks[Me]);
-              for (const Me of ee._tasks)
-                for (const ee of Me._passes) ee._initialize()
+              for (let Lr = 0; Lr < rr._tasks.length; Lr++) Kr(rr, rr._tasks[Lr]);
+              for (const Lr of rr._tasks)
+                for (const rr of Lr._passes) rr._initialize()
             },
             execute() {
-              let Me = 0;
-              for (const Pe of ee._tasks)
-                if (!1 !== Pe.executionEnabled)
-                  if (Pe.execute) Me += Pe.execute();
+              let Lr = 0;
+              for (const tr of rr._tasks)
+                if (!1 !== tr.executionEnabled)
+                  if (tr.execute) Lr += tr.execute();
                   else
-                    for (const ee of Pe._passes) Me += ee._execute();
-              return Me
+                    for (const rr of tr._passes) Lr += rr._execute();
+              return Lr
             },
             dispose() {
-              for (const Me of ee._tasks) Me.dispose();
-              ee._tasks.length = 0, ee._currentProcessedTask = null
+              for (const Lr of rr._tasks) Lr.dispose();
+              rr._tasks.length = 0, rr._currentProcessedTask = null
             }
           };
-          return ee
+          return rr
         }();
-      if (fe._frameGraph = Ne, !1 !== Me?.defaultRenderTask) {
-        const Me = ee.msaaSamples > 1,
-          Ee = Me ? (0, Be.b)({
+      if (sr._frameGraph = Cr, !1 !== Lr?.defaultRenderTask) {
+        const Lr = rr.msaaSamples > 1,
+          Kr = Lr ? (0, pr.e)({
             lbl: "scene-color",
-            format: ee.format,
+            format: rr.format,
             dFormat: "depth24plus-stencil8",
-            samples: ee.msaaSamples,
-            size: ee
-          }) : ee.scRT,
-          Qe = Me ? void 0 : (0, Be.b)({
+            samples: rr.msaaSamples,
+            size: rr
+          }) : rr.scRT,
+          br = Lr ? void 0 : (0, pr.e)({
             lbl: "scene-depth",
             dFormat: "depth24plus-stencil8",
             samples: 1,
-            size: ee
+            size: rr
           });
-        ! function(ee, Me) {
-          ee._tasks.push(Me)
-        }(Ne, ne({
-          name: "PO",
-          rt: Ee,
-          rst: Me ? ee.scRT : void 0,
-          depth: Qe
-        }, Pe, fe))
+        ! function(rr, Lr) {
+          rr._tasks.push(Lr)
+        }(Cr, ur({
+          name: "Se",
+          rt: Kr,
+          rst: Lr ? rr.scRT : void 0,
+          depth: br
+        }, tr, sr))
       }
-      return fe._disposables.push((() => Ne.dispose())), fe
+      return sr._disposables.push((() => Cr.dispose())), sr
     }
-    async function Le(ee) {
-      const Me = ee;
-      for (Me._built || (Me._materialSwapQueue.length = 0); Me._deferredBuilders.length;) {
-        const ee = Me._deferredBuilders.splice(0);
-        await Promise.all(ee.map((ee => ee())))
+    async function Pr(rr) {
+      const Lr = rr;
+      for (Lr._built || (Lr._materialSwapQueue.length = 0); Lr._deferredBuilders.length;) {
+        const rr = Lr._deferredBuilders.splice(0);
+        await Promise.all(rr.map((rr => rr())))
       }
-      await Ge(Me), Ve?.get(Me)?.() || (Me._runtimeBuilds?._e(), Me._renderableVersion++, Me._built = !0), await (Me._rebuildHook?.(Me))
+      await Tr(Lr), Jr?.get(Lr)?.() || (Lr._runtimeBuilds?._e(), Lr._renderableVersion++, Lr._built = !0), await (Lr._rebuildHook?.(Lr))
     }
-    var Ce = null;
-    async function We(ee) {
-      const Me = ee,
-        Be = Me.surface;
-      (0, fe.h)(Be, Me) || (await Le(ee), Me._renderables.sort(Ye), await Promise.all(Me._frameGraph._tasks.map((ee => ee._preload?.()))), Ce && await Ce(Me), Me._frameGraph.build(), Be._renderingContexts[0] && (await Pe.e(694).then((() => Pe(66101)))).configureSwapchainOverlayScene(Be, Me), Ve?.get(Me)?.() || (0, fe.i)(Be, Me))
+    var or = null;
+    async function Or(rr) {
+      const Lr = rr,
+        pr = Lr.surface;
+      (0, sr.i)(pr, Lr) || (await Pr(rr), Lr._renderables.sort(Ar), await Promise.all(Lr._frameGraph._tasks.map((rr => rr._preload?.()))), or && await or(Lr), Lr._frameGraph.build(), pr._renderingContexts[0] && (await tr.e(694).then((() => tr(65601)))).configureSwapchainOverlayScene(pr, Lr), Jr?.get(Lr)?.() || (0, sr.j)(pr, Lr))
     }
-    var Ye = (ee, Me) => ee.order - Me.order
+    var Ar = (rr, Lr) => rr.order - Lr.order
   },
-  55377: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => ge,
-      h: () => Ue
+  54977: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => Sr,
+      d: () => Rr
     });
-    var Be = Pe(55336),
-      fe = Pe(55338),
-      Ee = Pe(55347),
-      Ne = Pe(55350),
-      Qe = Pe(55355),
-      Fe = Pe(55363);
+    var pr = tr(54943),
+      sr = tr(54946),
+      Kr = tr(54953),
+      Cr = tr(54955),
+      br = tr(54959),
+      kr = tr(54962);
 
-    function ge(ee, Me, Pe) {
-      let Qe = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      (Me < 1 || Pe < 1) && (0, Be.d)(676, Me, Pe);
-      const ge = ee._device,
-        Ue = Qe.mipMaps ?? !1,
-        Ke = Qe.srgb ? "rgba8unorm-srgb" : "rgba8unorm",
-        ke = Ue ? (0, Fe.b)(Me, Pe) : 1,
-        ie = ge.createTexture({
+    function Sr(rr, Lr, tr) {
+      let br = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+      (Lr < 1 || tr < 1) && (0, pr.e)(676, Lr, tr);
+      const Sr = rr._device,
+        Rr = br.mipMaps ?? !1,
+        Nr = br.srgb ? "rgba8unorm-srgb" : "rgba8unorm",
+        yr = Rr ? (0, kr.c)(Lr, tr) : 1,
+        qr = Sr.createTexture({
           size: {
-            width: Me,
-            height: Pe
+            width: Lr,
+            height: tr
           },
-          format: Ke,
-          mipLevelCount: ke,
-          usage: fe.k.TEXTURE_BINDING | fe.k.COPY_DST | fe.k.RENDER_ATTACHMENT
+          format: Nr,
+          mipLevelCount: yr,
+          usage: sr.i.TEXTURE_BINDING | sr.i.COPY_DST | sr.i.RENDER_ATTACHMENT
         }),
-        de = {
-          addressModeU: Qe.addressModeU ?? "clamp-to-edge",
-          addressModeV: Qe.addressModeV ?? "clamp-to-edge",
-          minFilter: Qe.minFilter ?? "linear",
-          magFilter: Qe.magFilter ?? "linear",
-          mipmapFilter: Ue ? "linear" : "nearest"
+        Br = {
+          addressModeU: br.addressModeU ?? "clamp-to-edge",
+          addressModeV: br.addressModeV ?? "clamp-to-edge",
+          minFilter: br.minFilter ?? "linear",
+          magFilter: br.magFilter ?? "linear",
+          mipmapFilter: Rr ? "linear" : "nearest"
         },
-        me = (0, Ne.d)(ee, de),
-        Oe = {
-          texture: ie,
-          view: ie.createView(),
-          sampler: me,
-          width: Me,
-          height: Pe
+        ar = (0, Cr.e)(rr, Br),
+        er = {
+          texture: qr,
+          view: qr.createView(),
+          sampler: ar,
+          width: Lr,
+          height: tr
         };
-      return (0, Ee.b)(Oe), ee._dlr && ee._dlr.t(Oe, {
+      return (0, Kr.e)(er), rr._dlr && rr._dlr.t(er, {
         kind: "dynamic",
-        width: Me,
-        height: Pe,
-        format: Ke,
-        levels: ke,
-        samplerDesc: de,
+        width: Lr,
+        height: tr,
+        format: Nr,
+        levels: yr,
+        samplerDesc: Br,
         source: null,
         flipY: !0,
         premultipliedAlpha: !1
-      }), Oe
+      }), er
     }
 
-    function Ue(ee, Me, Pe) {
-      let Be = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const fe = Be.invertY ?? !0,
-        Ee = Be.premultiplyAlpha ?? !1;
-      ee._device.queue.copyExternalImageToTexture({
-        source: Pe,
-        flipY: fe
+    function Rr(rr, Lr, tr) {
+      let pr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+      const sr = pr.invertY ?? !0,
+        Kr = pr.premultiplyAlpha ?? !1;
+      rr._device.queue.copyExternalImageToTexture({
+        source: tr,
+        flipY: sr
       }, {
-        texture: Me.texture,
-        premultipliedAlpha: Ee
-      }, [Me.width, Me.height]);
-      const Ne = Me._recoverySource;
-      Ne && "dynamic" === Ne.kind && (Ne.source = Pe, Ne.flipY = fe, Ne.premultipliedAlpha = Ee), Me.texture.mipLevelCount > 1 && (0, Qe.generateMipmaps)(ee, Me.texture)
+        texture: Lr.texture,
+        premultipliedAlpha: Kr
+      }, [Lr.width, Lr.height]);
+      const Cr = Lr._recoverySource;
+      Cr && "dynamic" === Cr.kind && (Cr.source = tr, Cr.flipY = sr, Cr.premultipliedAlpha = Kr), Lr.texture.mipLevelCount > 1 && (0, br.generateMipmaps)(rr, Lr.texture)
     }
   },
-  55370: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Fe
+  54973: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => kr
     });
-    var Be = Pe(55336),
-      fe = Pe(55338),
-      Ee = Pe(55347),
-      Ne = Pe(55350),
-      Qe = Pe(55363);
-    async function Fe(ee, Me) {
-      let Fe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const [ge, Ue] = function(ee) {
-        const Me = ee,
-          Pe = [
-            [Me.displayWidth, Me.displayHeight],
-            [Me.videoWidth, Me.videoHeight],
-            [Me.naturalWidth, Me.naturalHeight],
-            [Me.width, Me.height]
+    var pr = tr(54943),
+      sr = tr(54946),
+      Kr = tr(54953),
+      Cr = tr(54955),
+      br = tr(54962);
+    async function kr(rr, Lr) {
+      let kr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const [Sr, Rr] = function(rr) {
+        const Lr = rr,
+          tr = [
+            [Lr.displayWidth, Lr.displayHeight],
+            [Lr.videoWidth, Lr.videoHeight],
+            [Lr.naturalWidth, Lr.naturalHeight],
+            [Lr.width, Lr.height]
           ];
-        for (const [Be, fe] of Pe)
-          if (void 0 !== Be && void 0 !== fe && Number.isInteger(Be) && Number.isInteger(fe) && Be > 0 && fe > 0) return [Be, fe];
+        for (const [pr, sr] of tr)
+          if (void 0 !== pr && void 0 !== sr && Number.isInteger(pr) && Number.isInteger(sr) && pr > 0 && sr > 0) return [pr, sr];
         throw new TypeError("createTexture2DFromExternalImage: source has no supported positive intrinsic dimensions")
-      }(Me), [Ke, ke] = function(ee, Me, Pe) {
-        if (void 0 === Pe) return [ee, Me];
-        if (!Number.isInteger(Pe) || Pe < 1) throw new TypeError(`createTexture2DFromExternalImage: maxDimension must be a positive integer (got ${Pe})`);
-        if (Math.max(ee, Me) <= Pe) return [ee, Me];
-        const Be = Pe / Math.max(ee, Me);
-        return ee >= Me ? [Pe, Math.max(1, Math.round(Me * Be))] : [Math.max(1, Math.round(ee * Be)), Pe]
-      }(ge, Ue, Fe.maxDimension), ie = Fe.mipMaps ?? !0, de = Fe.premultiplyAlpha ?? !1;
-      let me = Me,
-        Oe = null;
-      const Re = {
+      }(Lr), [Nr, yr] = function(rr, Lr, tr) {
+        if (void 0 === tr) return [rr, Lr];
+        if (!Number.isInteger(tr) || tr < 1) throw new TypeError(`createTexture2DFromExternalImage: maxDimension must be a positive integer (got ${tr})`);
+        if (Math.max(rr, Lr) <= tr) return [rr, Lr];
+        const pr = tr / Math.max(rr, Lr);
+        return rr >= Lr ? [tr, Math.max(1, Math.round(Lr * pr))] : [Math.max(1, Math.round(rr * pr)), tr]
+      }(Sr, Rr, kr.maxDimension), qr = kr.mipMaps ?? !0, Br = kr.premultiplyAlpha ?? !1;
+      let ar = Lr,
+        er = null;
+      const Zr = {
         texture: null
       };
       try {
-        Ke === ge && ke === Ue || (Oe = await createImageBitmap(Me, {
-          resizeWidth: Ke,
-          resizeHeight: ke,
+        Nr === Sr && yr === Rr || (er = await createImageBitmap(Lr, {
+          resizeWidth: Nr,
+          resizeHeight: yr,
           resizeQuality: "high",
-          premultiplyAlpha: de ? "premultiply" : "none",
+          premultiplyAlpha: Br ? "premultiply" : "none",
           colorSpaceConversion: "none"
-        }), me = Oe);
-        const ue = ee._device,
-          Ze = Fe.srgb ? "rgba8unorm-srgb" : "rgba8unorm",
-          Se = ie ? (0, Qe.b)(Ke, ke) : 1,
-          re = Se > 1 ? (await Promise.resolve().then((() => Pe(55355)))).generateMipmaps : null,
-          Ie = {
-            addressModeU: Fe.addressModeU ?? "repeat",
-            addressModeV: Fe.addressModeV ?? "repeat",
-            minFilter: Fe.minFilter ?? "linear",
-            magFilter: Fe.magFilter ?? "linear",
-            mipmapFilter: ie ? "linear" : "nearest"
+        }), ar = er);
+        const vr = rr._device,
+          wr = kr.srgb ? "rgba8unorm-srgb" : "rgba8unorm",
+          xr = qr ? (0, br.c)(Nr, yr) : 1,
+          jr = xr > 1 ? (await Promise.resolve().then((() => tr(54959)))).generateMipmaps : null,
+          gr = {
+            addressModeU: kr.addressModeU ?? "repeat",
+            addressModeV: kr.addressModeV ?? "repeat",
+            minFilter: kr.minFilter ?? "linear",
+            magFilter: kr.magFilter ?? "linear",
+            mipmapFilter: qr ? "linear" : "nearest"
           };
-        Ie.maxAnisotropy = "linear" === Ie.minFilter && "linear" === Ie.magFilter && "linear" === Ie.mipmapFilter ? 4 : 1;
-        const De = Fe.invertY ?? !0,
-          be = async Me => {
-            let Pe;
-            ue.pushErrorScope("validation"), ue.pushErrorScope("out-of-memory");
-            let Ee = null;
+        gr.maxAnisotropy = "linear" === gr.minFilter && "linear" === gr.magFilter && "linear" === gr.mipmapFilter ? 4 : 1;
+        const cr = kr.invertY ?? !0,
+          lr = async Lr => {
+            let tr;
+            vr.pushErrorScope("validation"), vr.pushErrorScope("out-of-memory");
+            let Kr = null;
             try {
-              const Pe = Re.texture = ue.createTexture({
+              const tr = Zr.texture = vr.createTexture({
                 size: {
-                  width: Ke,
-                  height: ke
+                  width: Nr,
+                  height: yr
                 },
-                format: Ze,
-                mipLevelCount: Se,
-                usage: fe.k.TEXTURE_BINDING | fe.k.COPY_DST | fe.k.RENDER_ATTACHMENT
+                format: wr,
+                mipLevelCount: xr,
+                usage: sr.i.TEXTURE_BINDING | sr.i.COPY_DST | sr.i.RENDER_ATTACHMENT
               });
-              ue.queue.copyExternalImageToTexture({
-                source: Me,
-                flipY: De
+              vr.queue.copyExternalImageToTexture({
+                source: Lr,
+                flipY: cr
               }, {
-                texture: Pe,
-                premultipliedAlpha: de
+                texture: tr,
+                premultipliedAlpha: Br
               }, {
-                width: Ke,
-                height: ke
-              }), re && re(ee, Pe), Ee = (0, Ne.d)(ee, Ie)
-            } catch (ie) {
-              Pe = ie
+                width: Nr,
+                height: yr
+              }), jr && jr(rr, tr), Kr = (0, Cr.e)(rr, gr)
+            } catch (qr) {
+              tr = qr
             }
-            const [Qe, Fe] = await Promise.all([ue.popErrorScope(), ue.popErrorScope()]);
-            if (Pe) throw Pe;
-            const ge = Fe ?? Qe;
-            if (ge) throw new Error(`createTexture2DFromExternalImage: GPU upload failed: ${ge.message}`, {
-              cause: ge
+            const [br, kr] = await Promise.all([vr.popErrorScope(), vr.popErrorScope()]);
+            if (tr) throw tr;
+            const Sr = kr ?? br;
+            if (Sr) throw new Error(`createTexture2DFromExternalImage: GPU upload failed: ${Sr.message}`, {
+              cause: Sr
             });
-            const Ue = Re.texture;
-            return Ue && Ee || (0, Be.d)(677), {
-              texture: Ue,
-              view: Ue.createView(),
-              sampler: Ee,
-              width: Ke,
-              height: ke
+            const Rr = Zr.texture;
+            return Rr && Kr || (0, pr.e)(677), {
+              texture: Rr,
+              view: Rr.createView(),
+              sampler: Kr,
+              width: Nr,
+              height: yr
             }
-          }, ve = await (ee._dlr?.x(me, Ke, ke, Ze, Se, Ie, De, de, be)) ?? await be(me);
-        return (0, Ee.b)(ve), ve
-      } catch (ue) {
-        throw Re.texture?.destroy(), ue
+          }, fr = await (rr._dlr?.x(ar, Nr, yr, wr, xr, gr, cr, Br, lr)) ?? await lr(ar);
+        return (0, Kr.e)(fr), fr
+      } catch (vr) {
+        throw Zr.texture?.destroy(), vr
       } finally {
-        Oe?.close()
+        er?.close()
       }
     }
   },
-  55355: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      generateMipmaps: () => ie,
-      recordMipmaps: () => de
+  54959: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      generateMipmaps: () => qr,
+      recordMipmaps: () => Br
     });
-    var Be = Pe(55338),
-      fe = Pe(55350),
-      Ee = {
+    var pr = tr(54946),
+      sr = tr(54955),
+      Kr = {
         magFilter: "linear",
         minFilter: "linear"
       };
-    var Ne = "@group(0)@binding(0)var t:texture_2d<f32>;@group(0)@binding(1)var s:sampler;struct V{@builtin(position)p:vec4f,@location(0)u:vec2f};@vertex fn vs(@builtin(vertex_index)i:u32)->V{let p=array<vec2f,3>(vec2f(-1,-1),vec2f(3,-1),vec2f(-1,3))[i];return V(vec4f(p,0,1),p*vec2f(.5,-.5)+.5);}@fragment fn fs(v:V)->@location(0)vec4f{return textureSample(t,s,v.u);}",
-      Qe = null,
-      Fe = null,
-      ge = null,
-      Ue = null,
-      Ke = null;
+    var Cr = "@group(0)@binding(0)var t:texture_2d<f32>;@group(0)@binding(1)var s:sampler;struct V{@builtin(position)p:vec4f,@location(0)u:vec2f};@vertex fn vs(@builtin(vertex_index)i:u32)->V{let p=array<vec2f,3>(vec2f(-1,-1),vec2f(3,-1),vec2f(-1,3))[i];return V(vec4f(p,0,1),p*vec2f(.5,-.5)+.5);}@fragment fn fs(v:V)->@location(0)vec4f{return textureSample(t,s,v.u);}",
+      br = null,
+      kr = null,
+      Sr = null,
+      Rr = null,
+      Nr = null;
 
-    function ke(ee) {
-      const Me = ee._device;
-      Me !== Ke && (Qe?.clear(), Qe = null, Fe = null, ge = null, Ue = null, Ke = null, Ke = Me), Fe ??= Me.createShaderModule({
-        code: Ne
-      }), ge ??= function(ee) {
-        return (0, fe.d)(ee, Ee)
-      }(ee), Ue ??= Me.createBindGroupLayout({
+    function yr(rr) {
+      const Lr = rr._device;
+      Lr !== Nr && (br?.clear(), br = null, kr = null, Sr = null, Rr = null, Nr = null, Nr = Lr), kr ??= Lr.createShaderModule({
+        code: Cr
+      }), Sr ??= function(rr) {
+        return (0, sr.e)(rr, Kr)
+      }(rr), Rr ??= Lr.createBindGroupLayout({
         entries: [{
           binding: 0,
-          visibility: Be.h.FRAGMENT,
+          visibility: pr.g.FRAGMENT,
           texture: {
             sampleType: "float"
           }
         }, {
           binding: 1,
-          visibility: Be.h.FRAGMENT,
+          visibility: pr.g.FRAGMENT,
           sampler: {}
         }]
       })
     }
 
-    function ie(ee, Me, Pe) {
-      const Be = ee._device,
-        fe = Be.createCommandEncoder();
-      de(ee, Me, fe, Pe), Be.queue.submit([fe.finish()])
+    function qr(rr, Lr, tr) {
+      const pr = rr._device,
+        sr = pr.createCommandEncoder();
+      Br(rr, Lr, sr, tr), pr.queue.submit([sr.finish()])
     }
 
-    function de(ee, Me, Pe, Be) {
-      if (Me.mipLevelCount <= 1) return;
-      const fe = ee._device,
-        Ee = function(ee, Me) {
-          const Pe = ee._device;
-          ke(ee), Qe ??= new Map;
-          let Be = Qe.get(Me);
-          return Be || (Be = Pe.createRenderPipeline({
-            layout: Pe.createPipelineLayout({
-              bindGroupLayouts: [Ue]
+    function Br(rr, Lr, tr, pr) {
+      if (Lr.mipLevelCount <= 1) return;
+      const sr = rr._device,
+        Kr = function(rr, Lr) {
+          const tr = rr._device;
+          yr(rr), br ??= new Map;
+          let pr = br.get(Lr);
+          return pr || (pr = tr.createRenderPipeline({
+            layout: tr.createPipelineLayout({
+              bindGroupLayouts: [Rr]
             }),
             vertex: {
-              module: Fe,
+              module: kr,
               entryPoint: "vs"
             },
             fragment: {
-              module: Fe,
+              module: kr,
               entryPoint: "fs",
               targets: [{
-                format: Me
+                format: Lr
               }]
             },
             primitive: {
               topology: "triangle-list"
             }
-          }), Qe.set(Me, Be)), Be
-        }(ee, Me.format),
-        Ne = null != Be ? {
+          }), br.set(Lr, pr)), pr
+        }(rr, Lr.format),
+        Cr = null != pr ? {
           dimension: "2d",
-          baseArrayLayer: Be,
+          baseArrayLayer: pr,
           arrayLayerCount: 1
         } : {};
-      for (let Qe = 1; Qe < Me.mipLevelCount; Qe++) {
-        const ee = Me.createView({
-            baseMipLevel: Qe - 1,
+      for (let br = 1; br < Lr.mipLevelCount; br++) {
+        const rr = Lr.createView({
+            baseMipLevel: br - 1,
             mipLevelCount: 1,
-            ...Ne
+            ...Cr
           }),
-          Be = Me.createView({
-            baseMipLevel: Qe,
+          pr = Lr.createView({
+            baseMipLevel: br,
             mipLevelCount: 1,
-            ...Ne
+            ...Cr
           }),
-          Fe = fe.createBindGroup({
-            layout: Ue,
+          kr = sr.createBindGroup({
+            layout: Rr,
             entries: [{
               binding: 0,
-              resource: ee
+              resource: rr
             }, {
               binding: 1,
-              resource: ge
+              resource: Sr
             }]
           }),
-          Ke = Pe.beginRenderPass({
+          Nr = tr.beginRenderPass({
             colorAttachments: [{
-              view: Be,
+              view: pr,
               loadOp: "clear",
               storeOp: "store",
               clearValue: {
@@ -1302,82 +1302,82 @@ export const modules = {
               }
             }]
           });
-        Ke.setPipeline(Ee), Ke.setBindGroup(0, Fe), Ke.draw(3), Ke.end()
+        Nr.setPipeline(Kr), Nr.setBindGroup(0, kr), Nr.draw(3), Nr.end()
       }
     }
   },
-  55363: (ee, Me, Pe) => {
-    function Be(ee, Me) {
-      return Math.floor(Math.log2(Math.max(ee, Me))) + 1
+  54962: (rr, Lr, tr) => {
+    function pr(rr, Lr) {
+      return Math.floor(Math.log2(Math.max(rr, Lr))) + 1
     }
-    Pe.d(Me, {
-      b: () => Be
+    tr.d(Lr, {
+      c: () => pr
     })
   },
-  55329: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => ge,
-      g: () => Ue
+  54940: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => Sr,
+      h: () => Rr
     });
-    var Be = Pe(55336),
-      fe = Pe(55338),
-      Ee = Pe(55347),
-      Ne = Pe(55350),
-      Qe = Pe(55355),
-      Fe = Pe(55363);
+    var pr = tr(54943),
+      sr = tr(54946),
+      Kr = tr(54953),
+      Cr = tr(54955),
+      br = tr(54959),
+      kr = tr(54962);
 
-    function ge(ee, Me, Pe, Qe) {
-      let ge = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
-      (Me < 1 || Pe < 1 || Qe < 1) && (0, Be.d)(722, Me, Pe, Qe);
-      const Ue = ee._device,
-        Ke = ge.mipMaps ?? !0,
-        ke = ge.srgb ? "rgba8unorm-srgb" : "rgba8unorm",
-        ie = Ue.createTexture({
+    function Sr(rr, Lr, tr, br) {
+      let Sr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+      (Lr < 1 || tr < 1 || br < 1) && (0, pr.e)(722, Lr, tr, br);
+      const Rr = rr._device,
+        Nr = Sr.mipMaps ?? !0,
+        yr = Sr.srgb ? "rgba8unorm-srgb" : "rgba8unorm",
+        qr = Rr.createTexture({
           size: {
-            width: Me,
-            height: Pe,
-            depthOrArrayLayers: Qe
+            width: Lr,
+            height: tr,
+            depthOrArrayLayers: br
           },
           dimension: "2d",
-          format: ke,
-          mipLevelCount: Ke ? (0, Fe.b)(Me, Pe) : 1,
-          usage: fe.k.TEXTURE_BINDING | fe.k.COPY_DST | fe.k.RENDER_ATTACHMENT
+          format: yr,
+          mipLevelCount: Nr ? (0, kr.c)(Lr, tr) : 1,
+          usage: sr.i.TEXTURE_BINDING | sr.i.COPY_DST | sr.i.RENDER_ATTACHMENT
         }),
-        de = (0, Ne.d)(ee, {
-          addressModeU: ge.addressModeU ?? "repeat",
-          addressModeV: ge.addressModeV ?? "repeat",
-          minFilter: ge.minFilter ?? "linear",
-          magFilter: ge.magFilter ?? "linear",
-          mipmapFilter: Ke ? "linear" : "nearest"
+        Br = (0, Cr.e)(rr, {
+          addressModeU: Sr.addressModeU ?? "repeat",
+          addressModeV: Sr.addressModeV ?? "repeat",
+          minFilter: Sr.minFilter ?? "linear",
+          magFilter: Sr.magFilter ?? "linear",
+          mipmapFilter: Nr ? "linear" : "nearest"
         }),
-        me = {
-          texture: ie,
-          view: ie.createView({
+        ar = {
+          texture: qr,
+          view: qr.createView({
             dimension: "2d-array"
           }),
-          sampler: de,
-          width: Me,
-          height: Pe,
-          layers: Qe
+          sampler: Br,
+          width: Lr,
+          height: tr,
+          layers: br
         };
-      return (0, Ee.b)(me), me
+      return (0, Kr.e)(ar), ar
     }
 
-    function Ue(ee, Me, Pe, fe) {
-      let Ee = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
-      (Pe < 0 || Pe >= Me.layers || (0 | Pe) !== Pe) && (0, Be.d)(723, Me.layers, Pe);
-      const Ne = Ee.invertY ?? !0,
-        Fe = Ee.premultiplyAlpha ?? !1;
-      ee._device.queue.copyExternalImageToTexture({
-        source: fe,
-        flipY: Ne
+    function Rr(rr, Lr, tr, sr) {
+      let Kr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+      (tr < 0 || tr >= Lr.layers || (0 | tr) !== tr) && (0, pr.e)(723, Lr.layers, tr);
+      const Cr = Kr.invertY ?? !0,
+        kr = Kr.premultiplyAlpha ?? !1;
+      rr._device.queue.copyExternalImageToTexture({
+        source: sr,
+        flipY: Cr
       }, {
-        texture: Me.texture,
-        origin: [0, 0, Pe],
-        premultipliedAlpha: Fe
-      }, [Me.width, Me.height, 1]), Me.texture.mipLevelCount > 1 && (0, Qe.generateMipmaps)(ee, Me.texture, Pe)
+        texture: Lr.texture,
+        origin: [0, 0, tr],
+        premultipliedAlpha: kr
+      }, [Lr.width, Lr.height, 1]), Lr.texture.mipLevelCount > 1 && (0, br.generateMipmaps)(rr, Lr.texture, tr)
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

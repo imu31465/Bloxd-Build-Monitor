@@ -1,117 +1,117 @@
 export const id = 121;
 export const ids = [121];
 export const modules = {
-  6053: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => ke
+  6169: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => yr
     });
-    var Be = Pe(1251),
-      fe = Pe.n(Be),
-      Ee = Pe(1585),
-      Ne = Pe(1576),
-      Qe = Pe(4969),
-      Fe = Pe(151),
-      ge = Pe(5024),
-      Ue = Pe(5001),
-      Ke = Pe(1456);
+    var pr = tr(1218),
+      sr = tr.n(pr),
+      Kr = tr(1554),
+      Cr = tr(1548),
+      br = tr(5098),
+      kr = tr(144),
+      Sr = tr(5142),
+      Rr = tr(5129),
+      Nr = tr(1423);
 
-    function ke(ee) {
+    function yr(rr) {
       let {
-        game: Me
-      } = ee;
-      const Pe = (0, Fe.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        Be = (0, ge.g)(Me, Pe),
-        ke = (0, Qe.f)(Be),
-        ie = void 0 !== ke.blurhash;
-      return (0, Ke.jsxs)("div", {
+        game: Lr
+      } = rr;
+      const tr = (0, kr.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        pr = (0, Sr.h)(Lr, tr),
+        yr = (0, br.g)(pr),
+        qr = void 0 !== yr.blurhash;
+      return (0, Nr.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [ke.isLoading && !ie && (0, Ke.jsx)(Ne.d, {
+        children: [yr.isLoading && !qr && (0, Nr.jsx)(Cr.e, {
           loaderType: "Secondary"
-        }), !ke.failed && (null !== ke.src || ie) && (0, Ke.jsx)("div", {
-          className: fe()("SchematicImage", Ue.h, {
-            SchematicImageFadeIn: ke.fadeIn && !ie
+        }), !yr.failed && (null !== yr.src || qr) && (0, Nr.jsx)("div", {
+          className: sr()("SchematicImage", Rr.i, {
+            SchematicImageFadeIn: yr.fadeIn && !qr
           }),
-          style: (0, Ue.f)(ke),
-          children: (0, Ke.jsx)(Ue.d, {
-            image: ke
+          style: (0, Rr.e)(yr),
+          children: (0, Nr.jsx)(Rr.d, {
+            image: yr
           })
-        }), ke.failed && (0, Ke.jsx)("div", {
+        }), yr.failed && (0, Nr.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, Ke.jsx)(Ee.c, {
+          children: (0, Nr.jsx)(Kr.d, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  6038: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      default: () => ve
+  6158: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      default: () => fr
     });
-    Pe(6046);
-    var Be = Pe(59),
-      fe = Pe(1251),
-      Ee = Pe.n(fe),
-      Ne = Pe(340),
-      Qe = Pe(1223),
-      Fe = Pe(1394),
-      ge = Pe(1355),
-      Ue = Pe(1272),
-      Ke = Pe(1754),
-      ke = Pe(6053),
-      ie = Pe(1702),
-      de = Pe(6061),
-      me = Pe(1576),
-      Oe = Pe(1769),
-      Re = Pe(5616),
-      ue = Pe(1585),
-      Ze = Pe(1203),
-      Se = Pe(3688),
-      re = Pe(6068),
-      Ie = Pe(1799),
-      De = Pe(1456);
+    tr(6160);
+    var pr = tr(72),
+      sr = tr(1218),
+      Kr = tr.n(sr),
+      Cr = tr(375),
+      br = tr(1201),
+      kr = tr(1362),
+      Sr = tr(1317),
+      Rr = tr(1239),
+      Nr = tr(1716),
+      yr = tr(6169),
+      qr = tr(1678),
+      Br = tr(6175),
+      ar = tr(1548),
+      er = tr(1735),
+      Zr = tr(5785),
+      vr = tr(1554),
+      wr = tr(1187),
+      xr = tr(3803),
+      jr = tr(6181),
+      gr = tr(1762),
+      cr = tr(1423);
 
-    function be() {
+    function lr() {
       const {
-        t: ee
-      } = (0, ge.A)(), Me = (0, Oe.useNavigatePreserveSearch)(), Pe = (0, Se.n)(), fe = (0, Be.useMemo)((() => [...Ze.d].sort(((Me, Be) => {
-        var fe, Ee;
-        const Ne = (null !== (fe = (0, Se.b)(Be, Pe)) && void 0 !== fe ? fe : 0) - (null !== (Ee = (0, Se.b)(Me, Pe)) && void 0 !== Ee ? Ee : 0);
-        return 0 !== Ne ? Ne : (0, Ie.v)(Me, ee).localeCompare((0, Ie.v)(Be, ee))
-      }))), [Pe, ee]);
-      return (0, De.jsxs)(De.Fragment, {
-        children: [(0, De.jsx)("div", {
+        t: rr
+      } = (0, Sr.z)(), Lr = (0, er.useNavigatePreserveSearch)(), tr = (0, xr.n)(), sr = (0, pr.useMemo)((() => [...wr.b].sort(((Lr, pr) => {
+        var sr, Kr;
+        const Cr = (null !== (sr = (0, xr.c)(pr, tr)) && void 0 !== sr ? sr : 0) - (null !== (Kr = (0, xr.c)(Lr, tr)) && void 0 !== Kr ? Kr : 0);
+        return 0 !== Cr ? Cr : (0, gr.s)(Lr, rr).localeCompare((0, gr.s)(pr, rr))
+      }))), [tr, rr]);
+      return (0, cr.jsxs)(cr.Fragment, {
+        children: [(0, cr.jsx)("div", {
           className: "StudioPageHeader",
-          children: (0, De.jsx)("h1", {
+          children: (0, cr.jsx)("h1", {
             className: "StudioPageTitle",
-            children: ee("studio:firstPartyGames")
+            children: rr("studio:firstPartyGames")
           })
-        }), (0, De.jsx)(de.c, {
+        }), (0, cr.jsx)(Br.b, {
           className: "StudioTable AnimFadeIn",
           columns: [{
             key: "game",
-            header: ee("general:game")
+            header: rr("general:game")
           }, {
             key: "ccu",
-            header: ee("studio:metricCcu")
+            header: rr("studio:metricCcu")
           }],
-          rows: fe,
-          getRowKey: ee => ee,
-          renderRow: Be => {
-            var fe;
-            return (0, De.jsxs)("tr", {
+          rows: sr,
+          getRowKey: rr => rr,
+          renderRow: pr => {
+            var sr;
+            return (0, cr.jsxs)("tr", {
               onClick: () => {
-                Me((0, Ie.x)((0, Qe.g)(Be, !0)))
+                Lr((0, gr.t)((0, br.d)(pr, !0)))
               },
-              children: [(0, De.jsx)("td", {
-                children: (0, De.jsx)(re.g, {
-                  thumbnail: (0, De.jsx)(re.e, {
-                    game: Be
+              children: [(0, cr.jsx)("td", {
+                children: (0, cr.jsx)(jr.e, {
+                  thumbnail: (0, cr.jsx)(jr.b, {
+                    game: pr
                   }),
-                  name: (0, Ie.v)(Be, ee)
+                  name: (0, gr.s)(pr, rr)
                 })
-              }), (0, De.jsx)("td", {
-                children: (0, Fe.F)(null !== (fe = (0, Se.b)(Be, Pe)) && void 0 !== fe ? fe : 0)
+              }), (0, cr.jsx)("td", {
+                children: (0, kr.M)(null !== (sr = (0, xr.c)(pr, tr)) && void 0 !== sr ? sr : 0)
               })]
             })
           }
@@ -119,18 +119,18 @@ export const modules = {
       })
     }
 
-    function ve() {
+    function fr() {
       const {
-        t: ee
-      } = (0, ge.A)(), Me = (0, Oe.useNavigatePreserveSearch)(), {
-        userContext: Pe,
-        isUserContextUpdating: fe
-      } = (0, Ue.c)(), {
-        isCreating: Ze,
-        create: Se
-      } = (0, Re.g)(), [ve, ne] = (0, Be.useState)(null), [Ae, ae] = (0, Be.useState)(null), [oe, we] = (0, Be.useState)(!1);
-      (0, Be.useEffect)((() => {
-        fe || (we(!1), Ke.e.getPublishedGamePreviews(Pe, {
+        t: rr
+      } = (0, Sr.z)(), Lr = (0, er.useNavigatePreserveSearch)(), {
+        userContext: tr,
+        isUserContextUpdating: sr
+      } = (0, Rr.b)(), {
+        isCreating: wr,
+        create: xr
+      } = (0, Zr.h)(), [fr, ur] = (0, pr.useState)(null), [Hr, Er] = (0, pr.useState)(null), [Yr, Fr] = (0, pr.useState)(!1);
+      (0, pr.useEffect)((() => {
+        sr || (Fr(!1), Nr.c.getPublishedGamePreviews(tr, {
           searchQuery: null,
           pageNumber: 1,
           pageSize: 50,
@@ -140,168 +140,168 @@ export const modules = {
           schematicIdsToExclude: [],
           gameCategories: [],
           upAndComing: !1
-        }).then((ee => {
-          ne({
-            ...ee,
-            results: (0, Ne.nb)(ee.results)
+        }).then((rr => {
+          ur({
+            ...rr,
+            results: (0, Cr.eb)(rr.results)
           })
-        })).catch((ee => {
-          console.error("Failed to get owned published games", ee), we(!0)
-        })), Ke.e.getOwnedUnpublishedGames(Pe).then((ee => {
-          ae(ee)
-        })).catch((ee => {
-          console.error("Failed to get owned unpublished games", ee), we(!0)
+        })).catch((rr => {
+          console.error("Failed to get owned published games", rr), Fr(!0)
+        })), Nr.c.getOwnedUnpublishedGames(tr).then((rr => {
+          Er(rr)
+        })).catch((rr => {
+          console.error("Failed to get owned unpublished games", rr), Fr(!0)
         })))
-      }), [fe, Pe]);
-      const Je = null !== ve && null !== Ae ? [...ve.results, ...Ae] : [],
-        Xe = !oe && (null === ve || null === Ae),
-        le = !Xe && !oe && 0 === Je.length,
-        Ge = !fe && Pe.playerHasRank("developer");
-      return (0, De.jsxs)("div", {
+      }), [sr, tr]);
+      const ir = null !== fr && null !== Hr ? [...fr.results, ...Hr] : [],
+        nr = !Yr && (null === fr || null === Hr),
+        Dr = !nr && !Yr && 0 === ir.length,
+        Tr = !sr && tr.playerHasRank("developer");
+      return (0, cr.jsxs)("div", {
         className: "StudioPage StudioGameList",
-        children: [(0, De.jsxs)("div", {
+        children: [(0, cr.jsxs)("div", {
           className: "StudioPageHeader",
-          children: [(0, De.jsx)("h1", {
+          children: [(0, cr.jsx)("h1", {
             className: "StudioPageTitle",
-            children: ee("studio:myGames")
-          }), (0, De.jsxs)(ie.o, {
-            onClick: Se,
-            loading: Ze,
-            children: [(0, De.jsx)(ue.c, {
+            children: rr("studio:myGames")
+          }), (0, cr.jsxs)(qr.j, {
+            onClick: xr,
+            loading: wr,
+            children: [(0, cr.jsx)(vr.d, {
               name: "plus"
-            }), " ", ee("homePage:createCustomGame")]
+            }), " ", rr("homePage:createCustomGame")]
           })]
-        }), Xe && (0, De.jsx)("div", {
+        }), nr && (0, cr.jsx)("div", {
           className: "StudioPageLoader AnimFadeIn",
-          children: (0, De.jsx)(me.d, {})
-        }), oe && (0, De.jsx)("div", {
+          children: (0, cr.jsx)(ar.e, {})
+        }), Yr && (0, cr.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: ee("studio:failedToLoadGames")
-        }), le && (0, De.jsx)("div", {
+          children: rr("studio:failedToLoadGames")
+        }), Dr && (0, cr.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: ee("studio:noGamesYet")
-        }), !Xe && !oe && !le && (0, De.jsx)(de.c, {
+          children: rr("studio:noGamesYet")
+        }), !nr && !Yr && !Dr && (0, cr.jsx)(Br.b, {
           className: "StudioTable AnimFadeIn",
           columns: [{
             key: "game",
-            header: ee("general:game")
+            header: rr("general:game")
           }, {
             key: "status",
-            header: ee("general:status")
+            header: rr("general:status")
           }, {
             key: "ccu",
-            header: ee("studio:metricCcu")
+            header: rr("studio:metricCcu")
           }, {
             key: "favourites",
-            header: ee("general:favourites")
+            header: rr("general:favourites")
           }],
-          rows: Je,
-          getRowKey: ee => ee.schematicId,
-          renderRow: Pe => {
-            const Be = function(ee) {
-              return (0, Ie.g)(ee.gamePublished, "takenDown" in ee && ee.takenDown)
-            }(Pe);
-            return (0, De.jsxs)("tr", {
+          rows: ir,
+          getRowKey: rr => rr.schematicId,
+          renderRow: tr => {
+            const pr = function(rr) {
+              return (0, gr.h)(rr.gamePublished, "takenDown" in rr && rr.takenDown)
+            }(tr);
+            return (0, cr.jsxs)("tr", {
               onClick: () => {
-                var ee;
-                ee = Pe.schematicId, Me((0, Ie.x)((0, Qe.d)(ee)))
+                var rr;
+                rr = tr.schematicId, Lr((0, gr.t)((0, br.b)(rr)))
               },
-              children: [(0, De.jsx)("td", {
-                children: (0, De.jsx)(re.g, {
-                  thumbnail: (0, De.jsx)(ke.b, {
-                    game: Pe
+              children: [(0, cr.jsx)("td", {
+                children: (0, cr.jsx)(jr.e, {
+                  thumbnail: (0, cr.jsx)(yr.b, {
+                    game: tr
                   }),
-                  name: Pe.name
+                  name: tr.name
                 })
-              }), (0, De.jsx)("td", {
-                children: (0, De.jsx)("span", {
-                  className: Ee()("StudioGameListStatusChip", {
-                    StudioGameListStatusChipPublished: "published" === Be,
-                    StudioGameListStatusChipTakenDown: "takenDown" === Be
+              }), (0, cr.jsx)("td", {
+                children: (0, cr.jsx)("span", {
+                  className: Kr()("StudioGameListStatusChip", {
+                    StudioGameListStatusChipPublished: "published" === pr,
+                    StudioGameListStatusChipTakenDown: "takenDown" === pr
                   }),
-                  children: (0, Ie.c)(ee, Be)
+                  children: (0, gr.d)(rr, pr)
                 })
-              }), (0, De.jsx)("td", {
-                children: (0, Fe.F)(Pe.ccu)
-              }), (0, De.jsx)("td", {
-                children: (0, Fe.F)(Pe.favourites)
+              }), (0, cr.jsx)("td", {
+                children: (0, kr.M)(tr.ccu)
+              }), (0, cr.jsx)("td", {
+                children: (0, kr.M)(tr.favourites)
               })]
             })
           }
-        }), Ge && (0, De.jsx)(be, {})]
+        }), Tr && (0, cr.jsx)(lr, {})]
       })
     }
   },
-  6068: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Ne,
-      g: () => Ee
+  6181: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => Cr,
+      e: () => Kr
     });
-    var Be = Pe(1799),
-      fe = Pe(1456);
+    var pr = tr(1762),
+      sr = tr(1423);
 
-    function Ee(ee) {
+    function Kr(rr) {
       let {
-        thumbnail: Me,
-        name: Pe
-      } = ee;
-      return (0, fe.jsxs)("div", {
+        thumbnail: Lr,
+        name: tr
+      } = rr;
+      return (0, sr.jsxs)("div", {
         className: "StudioTableGameCell",
-        children: [(0, fe.jsx)("div", {
+        children: [(0, sr.jsx)("div", {
           className: "StudioTableThumbnail",
-          children: Me
-        }), (0, fe.jsx)("span", {
+          children: Lr
+        }), (0, sr.jsx)("span", {
           className: "StudioTableGameName",
-          children: Pe
+          children: tr
         })]
       })
     }
 
-    function Ne(ee) {
+    function Cr(rr) {
       let {
-        game: Me
-      } = ee;
-      return (0, fe.jsx)("img", {
+        game: Lr
+      } = rr;
+      return (0, sr.jsx)("img", {
         className: "StudioTableThumbnailImage",
-        src: (0, Be.r)(Me),
+        src: (0, pr.o)(Lr),
         alt: ""
       })
     }
   },
-  6061: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => Qe
+  6175: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => br
     });
-    var Be = Pe(59),
-      fe = Pe(1251),
-      Ee = Pe.n(fe),
-      Ne = Pe(1456);
+    var pr = tr(72),
+      sr = tr(1218),
+      Kr = tr.n(sr),
+      Cr = tr(1423);
 
-    function Qe(ee) {
+    function br(rr) {
       let {
-        columns: Me,
-        rows: Pe,
-        getRowKey: fe,
-        renderRow: Qe,
-        className: Fe
-      } = ee;
-      return (0, Ne.jsxs)("table", {
-        className: Ee()("Table", Fe),
-        children: [(0, Ne.jsx)("thead", {
-          children: (0, Ne.jsx)("tr", {
-            children: Me.map((ee => (0, Ne.jsx)("th", {
-              children: ee.header
-            }, ee.key)))
+        columns: Lr,
+        rows: tr,
+        getRowKey: sr,
+        renderRow: br,
+        className: kr
+      } = rr;
+      return (0, Cr.jsxs)("table", {
+        className: Kr()("Table", kr),
+        children: [(0, Cr.jsx)("thead", {
+          children: (0, Cr.jsx)("tr", {
+            children: Lr.map((rr => (0, Cr.jsx)("th", {
+              children: rr.header
+            }, rr.key)))
           })
-        }), (0, Ne.jsx)("tbody", {
-          children: Pe.map(((ee, Me) => (0, Ne.jsx)(Be.Fragment, {
-            children: Qe(ee, Me)
-          }, fe(ee))))
+        }), (0, Cr.jsx)("tbody", {
+          children: tr.map(((rr, Lr) => (0, Cr.jsx)(pr.Fragment, {
+            children: br(rr, Lr)
+          }, sr(rr))))
         })]
       })
     }
   },
-  6046: () => {}
+  6160: () => {}
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

@@ -1,709 +1,709 @@
 export const id = 185;
 export const ids = [185];
 export const modules = {
-  10271: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Qe,
-      c: () => ge,
-      f: () => Ke,
-      g: () => Ue,
-      j: () => Fe,
-      k: () => ie
+  10244: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => br,
+      f: () => Sr,
+      i: () => Nr,
+      m: () => Rr,
+      q: () => kr,
+      r: () => qr
     });
-    var Be = Pe(26),
-      fe = Pe(2359),
-      Ee = Pe(1661),
-      Ne = Pe(1646);
-    const Qe = ee => {
-        var Me, Pe;
-        return (0, Ne.j)() && null !== (Me = null === (Pe = (0, Ee.f)()) || void 0 === Pe ? void 0 : Pe.getGlyphForNoaAction(ee)) && void 0 !== Me ? Me : null
+    var pr = tr(33),
+      sr = tr(2339),
+      Kr = tr(1638),
+      Cr = tr(1622);
+    const br = rr => {
+        var Lr, tr;
+        return (0, Cr.j)() && null !== (Lr = null === (tr = (0, Kr.f)()) || void 0 === tr ? void 0 : tr.getGlyphForNoaAction(rr)) && void 0 !== Lr ? Lr : null
       },
-      Fe = "controllerGlyph:",
-      ge = ee => {
-        var Me, Pe;
-        return null !== (Me = null === (Pe = (0, Ee.f)()) || void 0 === Pe ? void 0 : Pe.getPadGlyphIconName(ee)) && void 0 !== Me ? Me : `${Fe}xbox/${ee}`
+      kr = "controllerGlyph:",
+      Sr = rr => {
+        var Lr, tr;
+        return null !== (Lr = null === (tr = (0, Kr.f)()) || void 0 === tr ? void 0 : tr.getPadGlyphIconName(rr)) && void 0 !== Lr ? Lr : `${kr}xbox/${rr}`
       },
-      Ue = ee => ee.startsWith(Fe),
-      Ke = ee => {
-        var Me, Pe;
-        return Ue(ee) && null !== (Me = null === (Pe = (0, Ee.f)()) || void 0 === Pe ? void 0 : Pe.getPadGlyphIconUrl(ee)) && void 0 !== Me ? Me : null
+      Rr = rr => rr.startsWith(kr),
+      Nr = rr => {
+        var Lr, tr;
+        return Rr(rr) && null !== (Lr = null === (tr = (0, Kr.f)()) || void 0 === tr ? void 0 : tr.getPadGlyphIconUrl(rr)) && void 0 !== Lr ? Lr : null
       },
-      ke = ["customBindingsChanged", "appManagerUpdated|isTouchScreen", Ne.c, fe.f, fe.b],
-      ie = ee => {
-        const Me = ke.map((Me => Be.i.subscribe(Me, ee)));
+      yr = ["customBindingsChanged", "appManagerUpdated|isTouchScreen", Cr.c, sr.d, sr.c],
+      qr = rr => {
+        const Lr = yr.map((Lr => pr.l.subscribe(Lr, rr)));
         return () => {
-          for (const ee of Me) Be.i.unsubscribe(ee)
+          for (const rr of Lr) pr.l.unsubscribe(rr)
         }
       }
   },
-  43910: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => ie,
-      h: () => ge,
-      l: () => Ke,
-      p: () => Ue,
-      r: () => ke
+  43716: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => qr,
+      g: () => Sr,
+      h: () => Nr,
+      j: () => Rr,
+      l: () => yr
     });
-    var Be = Pe(1394),
-      fe = Pe(3248),
-      Ee = Pe(39635),
-      Ne = Pe(40002);
-    class Qe {
-      constructor(ee, Me) {
-        this.pose = ee, this.nodes = void 0, this.nodes = ee.boneNames.map((ee => Me.get(ee)))
+    var pr = tr(1362),
+      sr = tr(3299),
+      Kr = tr(39367),
+      Cr = tr(39759);
+    class br {
+      constructor(rr, Lr) {
+        this.pose = rr, this.nodes = void 0, this.nodes = rr.boneNames.map((rr => Lr.get(rr)))
       }
-      write(ee) {
-        this.pose.pose(ee), (0, Ne.r)(this.pose, this.nodes)
+      write(rr) {
+        this.pose.pose(rr), (0, Cr.q)(this.pose, this.nodes)
       }
     }
 
-    function Fe(ee) {
-      ee.unfreezeWorldMatrix();
-      for (const Me of ee.getChildren()) Fe(Me)
+    function kr(rr) {
+      rr.unfreezeWorldMatrix();
+      for (const Lr of rr.getChildren()) kr(Lr)
     }
-    async function ge(ee, Me, Pe, Be) {
+    async function Sr(rr, Lr, tr, pr) {
       let {
-        keepTransforms: fe,
-        backFaceCulling: Ne
-      } = Be;
-      const Qe = await (0, Ee.k)(Me, ee),
-        ge = (0, Ee.e)(null !== Pe && void 0 !== Pe ? Pe : Me, ee, void 0, Ne);
-      (0, Ee.m)(Qe, ge, {
-        keepTransforms: fe,
-        backFaceCulling: Ne,
-        onProcessedMesh: Me => {
-          ee.JEe(Me, !1), Me.isVisible = !1
+        keepTransforms: sr,
+        backFaceCulling: Cr
+      } = pr;
+      const br = await (0, Kr.n)(Lr, rr),
+        Sr = (0, Kr.g)(null !== tr && void 0 !== tr ? tr : Lr, rr, void 0, Cr);
+      (0, Kr.r)(br, Sr, {
+        keepTransforms: sr,
+        backFaceCulling: Cr,
+        onProcessedMesh: Lr => {
+          rr.mKr(Lr, !1), Lr.isVisible = !1
         }
       });
-      for (const Ee of Qe.rootNodes) Fe(Ee);
-      return Qe
+      for (const Kr of br.rootNodes) kr(Kr);
+      return br
     }
 
-    function Ue(ee, Me) {
-      for (const Pe of [ee, ...ee.getChildMeshes()]) "isVisible" in Pe && (Pe.isVisible = Me)
+    function Rr(rr, Lr) {
+      for (const tr of [rr, ...rr.getChildMeshes()]) "isVisible" in tr && (tr.isVisible = Lr)
     }
 
-    function Ke(ee) {
-      const Me = new Map;
-      for (const Pe of ee.getNodes()) Me.set(Pe.name, Pe);
-      return Me
+    function Nr(rr) {
+      const Lr = new Map;
+      for (const tr of rr.getNodes()) Lr.set(tr.name, tr);
+      return Lr
     }
 
-    function ke(ee, Me, Pe, Be) {
-      Ue(ee, !0), (0, Ee.q)(ee, Me.overlayColour), Pe.attachTransformNode(ee, Be, Pe.getNamedNode(Be, Me.destNode))
+    function yr(rr, Lr, tr, pr) {
+      Rr(rr, !0), (0, Kr.w)(rr, Lr.overlayColour), tr.attachTransformNode(rr, pr, tr.getNamedNode(pr, Lr.destNode))
     }
-    class ie {
-      constructor(ee, Me, Pe) {
-        this.PO = ee, this.thinInstMgr = Me, this.jW = Pe, this.modelCache = {}, this.attachmentsByType = {}, this.shownBones = [], this.cosmeticNames = {}
+    class qr {
+      constructor(rr, Lr, tr) {
+        this.Se = rr, this.thinInstMgr = Lr, this.XM = tr, this.modelCache = {}, this.attachmentsByType = {}, this.shownBones = [], this.cosmeticNames = {}
       }
-      loadModel(ee, Me, Pe) {
-        const Be = (0, Ee.i)(ee, Me);
-        return Be in this.modelCache || (this.modelCache[Be] = (async () => {
+      loadModel(rr, Lr, tr) {
+        const pr = (0, Kr.k)(rr, Lr);
+        return pr in this.modelCache || (this.modelCache[pr] = (async () => {
           try {
-            const Be = Ke(await ge(this.PO, ee, Me, {
-                keepTransforms: void 0 !== Pe,
+            const pr = Nr(await Sr(this.Se, rr, Lr, {
+                keepTransforms: void 0 !== tr,
                 backFaceCulling: !1
               })),
-              fe = void 0 === Pe ? null : (0, Ne.n)(Pe, (ee => {
-                const Me = Be.get(ee);
-                return Me ? (0, Ne.j)(Me) : null
+              sr = void 0 === tr ? null : (0, Cr.m)(tr, (rr => {
+                const Lr = pr.get(rr);
+                return Lr ? (0, Cr.j)(Lr) : null
               }));
             return {
-              nodesByName: Be,
-              bones: null === fe ? null : new Qe(fe, Be)
+              nodesByName: pr,
+              bones: null === sr ? null : new br(sr, pr)
             }
-          } catch (fe) {
-            throw delete this.modelCache[Be], console.error(`Failed to load preview attachment ${Be}:`, fe), fe
+          } catch (sr) {
+            throw delete this.modelCache[pr], console.error(`Failed to load preview attachment ${pr}:`, sr), sr
           }
-        })()), this.modelCache[Be]
+        })()), this.modelCache[pr]
       }
-      async update(ee, Me) {
-        var Pe;
+      async update(rr, Lr) {
+        var tr;
         const {
-          thinInstMgr: Ee,
-          jW: Ne
+          thinInstMgr: Kr,
+          XM: Cr
         } = this;
-        this.cosmeticNames[ee] = Me;
-        const Qe = this.attachmentsByType[ee];
-        if (Qe)
+        this.cosmeticNames[rr] = Lr;
+        const br = this.attachmentsByType[rr];
+        if (br)
           for (const {
-              mesh: fe,
-              destNode: ge,
-              bones: Ke
+              mesh: sr,
+              destNode: Sr,
+              bones: Nr
             }
-            of Qe) {
-            null !== Ke && (0, Be.fb)(this.shownBones, Ke), Ue(fe, !1);
-            const ee = Ee.getNamedNode(Ne, ge);
-            Ee.detachTransformNodeIfFound(fe, Ne, ee)
+            of br) {
+            null !== Nr && (0, pr.hb)(this.shownBones, Nr), Rr(sr, !1);
+            const rr = Kr.getNamedNode(Cr, Sr);
+            Kr.detachTransformNodeIfFound(sr, Cr, rr)
           }
-        this.attachmentsByType[ee] = [];
-        const Fe = (0, fe.p)(ee, Me);
-        if (null !== Fe && void 0 !== Fe && null !== (Pe = Fe.attachments) && void 0 !== Pe && Pe.length)
-          for (const Be of Fe.attachments) {
-            let Pe;
+        this.attachmentsByType[rr] = [];
+        const kr = (0, sr.j)(rr, Lr);
+        if (null !== kr && void 0 !== kr && null !== (tr = kr.attachments) && void 0 !== tr && tr.length)
+          for (const pr of kr.attachments) {
+            let tr;
             try {
-              Pe = await this.loadModel(Be.modelGlb, Be.texture, Be.animation)
+              tr = await this.loadModel(pr.modelGlb, pr.texture, pr.animation)
             } catch {
               continue
             }
-            if (this.cosmeticNames[ee] !== Me) return;
-            const fe = Pe.nodesByName.get(Be.modelNode);
-            fe ? (ke(fe, Be, Ee, Ne), this.attachmentsByType[ee].push({
-              mesh: fe,
-              destNode: Be.destNode,
-              bones: Pe.bones
-            }), null !== Pe.bones && this.shownBones.push(Pe.bones)) : console.error(`Preview attachment node ${Be.modelNode} not found in ${Be.modelGlb}`)
+            if (this.cosmeticNames[rr] !== Lr) return;
+            const sr = tr.nodesByName.get(pr.modelNode);
+            sr ? (yr(sr, pr, Kr, Cr), this.attachmentsByType[rr].push({
+              mesh: sr,
+              destNode: pr.destNode,
+              bones: tr.bones
+            }), null !== tr.bones && this.shownBones.push(tr.bones)) : console.error(`Preview attachment node ${pr.modelNode} not found in ${pr.modelGlb}`)
           }
       }
-      writePoses(ee) {
-        for (const Me of this.shownBones) Me.write(ee)
+      writePoses(rr) {
+        for (const Lr of this.shownBones) Lr.write(rr)
       }
     }
   },
-  43973: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      openCharacterPreview: () => vM
+  43782: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      openCharacterPreview: () => fL
     });
-    var Be = Pe(40615),
-      fe = Pe(2595),
-      Ee = Pe(651),
-      Ne = Pe(39621),
-      Qe = Pe(3252),
-      Fe = Pe(39608),
-      ge = Pe(42842),
-      Ue = Pe(43098),
-      Ke = Pe(43885),
-      ke = Pe(39545),
-      ie = Pe(43255),
-      de = Pe(39666),
-      me = Pe(43273),
-      Oe = Pe(43932),
-      Re = Pe(39537),
-      ue = Pe(43910),
-      Ze = Pe(43903),
-      Se = Pe(39734),
-      re = Pe(41337),
-      Ie = Pe(41714),
-      De = Pe(41743),
-      be = Pe(41747),
-      ve = Pe(41717),
-      ne = Pe(4601),
-      Ae = Pe(40002);
-    const ae = [0, 1, 0];
-    class oe {
-      constructor(ee) {
-        this.node = ee, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
-        for (const Me of ee.getChildTransformNodes()) this.nodesByName.set(Me.name, Me), this.rests.set(Me.name, (0, Ae.j)(Me))
+    var pr = tr(40324),
+      sr = tr(2600),
+      Kr = tr(655),
+      Cr = tr(39351),
+      br = tr(3304),
+      kr = tr(39341),
+      Sr = tr(42601),
+      Rr = tr(42860),
+      Nr = tr(43684),
+      yr = tr(39277),
+      qr = tr(43027),
+      Br = tr(39402),
+      ar = tr(43050),
+      er = tr(43740),
+      Zr = tr(39270),
+      vr = tr(43716),
+      wr = tr(43712),
+      xr = tr(39483),
+      jr = tr(41084),
+      gr = tr(41480),
+      cr = tr(41516),
+      lr = tr(41526),
+      fr = tr(41485),
+      ur = tr(4712),
+      Hr = tr(39759);
+    const Er = [0, 1, 0];
+    class Yr {
+      constructor(rr) {
+        this.node = rr, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
+        for (const Lr of rr.getChildTransformNodes()) this.nodesByName.set(Lr.name, Lr), this.rests.set(Lr.name, (0, Hr.j)(Lr))
       }
-      play(ee, Me) {
-        const Pe = this.clip(ee);
-        Pe && (Pe.pose.pose(Me), (0, Ae.r)(Pe.pose, Pe.nodes))
+      play(rr, Lr) {
+        const tr = this.clip(rr);
+        tr && (tr.pose.pose(Lr), (0, Hr.q)(tr.pose, tr.nodes))
       }
-      clip(ee) {
-        let Me = this.clips.get(ee);
-        if (void 0 === Me) {
-          const Pe = (0, Ae.n)(ee, (ee => {
-            var Me;
-            return null !== (Me = this.rests.get(ee)) && void 0 !== Me ? Me : null
+      clip(rr) {
+        let Lr = this.clips.get(rr);
+        if (void 0 === Lr) {
+          const tr = (0, Hr.m)(rr, (rr => {
+            var Lr;
+            return null !== (Lr = this.rests.get(rr)) && void 0 !== Lr ? Lr : null
           }));
-          Me = Pe && {
-            pose: Pe,
-            nodes: Pe.boneNames.map((ee => this.nodesByName.get(ee)))
-          }, this.clips.set(ee, Me)
+          Lr = tr && {
+            pose: tr,
+            nodes: tr.boneNames.map((rr => this.nodesByName.get(rr)))
+          }, this.clips.set(rr, Lr)
         }
-        return Me
+        return Lr
       }
     }
 
-    function we(ee) {
-      let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      return new ke.qd(ee[0] * Me, ee[1] * Me, ee[2] * Me)
+    function Fr(rr) {
+      let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      return new yr.ra(rr[0] * Lr, rr[1] * Lr, rr[2] * Lr)
     }
-    class Je {
-      constructor(ee, Me) {
-        this.PO = ee, this.scale = Me, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
+    class ir {
+      constructor(rr, Lr) {
+        this.Se = rr, this.scale = Lr, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
       }
-      async setPet(ee) {
-        var Me;
-        this.petName = ee, null === (Me = this.shownPet) || void 0 === Me || Me.node.qD(!1), this.shownPet = null;
-        const Pe = (0, Ie.j)(ee);
-        if (!Pe) return;
-        let Be;
+      async setPet(rr) {
+        var Lr;
+        this.petName = rr, null === (Lr = this.shownPet) || void 0 === Lr || Lr.node.UH(!1), this.shownPet = null;
+        const tr = (0, gr.h)(rr);
+        if (!tr) return;
+        let pr;
         try {
-          Be = await this.petNode(Pe.model)
+          pr = await this.petNode(tr.model)
         } catch {
           return
         }
-        this.petName === ee && (Be.node.qD(!0), this.shownPet = Be)
+        this.petName === rr && (pr.node.UH(!0), this.shownPet = pr)
       }
-      setAura(ee) {
-        const Me = (0, Ie.h)(ee);
-        return ee === this.auraName && Me === this.auraTuning || (this.auraName = ee, this.auraTuning = Me, this.auraDrawn = this.showAura(ee, Me)), this.auraDrawn
+      setAura(rr) {
+        const Lr = (0, gr.f)(rr);
+        return rr === this.auraName && Lr === this.auraTuning || (this.auraName = rr, this.auraTuning = Lr, this.auraDrawn = this.showAura(rr, Lr)), this.auraDrawn
       }
-      async showAura(ee, Me) {
-        var Pe, Be, fe;
-        const Ee = ++this.auraSeq;
-        if (null === (Pe = this.aura) || void 0 === Pe || Pe.dispose(!1), this.aura = null, !Me) return;
-        const Ne = await (0, re.g)().catch((Me => (console.error(`Couldn't load the preview's particles for ${ee}:`, Me), null)));
-        if (!Ne || Ee !== this.auraSeq) return;
+      async showAura(rr, Lr) {
+        var tr, pr, sr;
+        const Kr = ++this.auraSeq;
+        if (null === (tr = this.aura) || void 0 === tr || tr.dispose(!1), this.aura = null, !Lr) return;
+        const Cr = await (0, jr.f)().catch((Lr => (console.error(`Couldn't load the preview's particles for ${rr}:`, Lr), null)));
+        if (!Cr || Kr !== this.auraSeq) return;
         const {
-          scale: Qe
+          scale: br
         } = this, {
-          opts: Fe,
-          half: ge
-        } = (0, be.d)(Me), Ue = Ne(this.PO, `aura|${ee}`, Fe.TK), Ke = this.particleTexture(Me.particles.texture);
-        Ue.texture = Ke, (0, ve.c)(Ue, {
-          ...Fe,
-          minSize: Fe.minSize * Qe,
-          maxSize: Fe.maxSize * Qe,
-          minEmitPower: Fe.minEmitPower * Qe,
-          maxEmitPower: Fe.maxEmitPower * Qe,
-          gravity: Fe.gravity && [Fe.gravity[0] * Qe, Fe.gravity[1] * Qe, Fe.gravity[2] * Qe]
-        }), Ue.emitRate = Fe.emitRate, Ue.createBoxEmitter(we(null !== (Be = Fe.dir1) && void 0 !== Be ? Be : ae), we(null !== (fe = Fe.dir2) && void 0 !== fe ? fe : ae), we(ge, -Qe), we(ge, Qe));
-        const [ie, de, me] = Me.offset;
-        Ue.emitter = new ke.qd(ie * Qe, (de - 1) * Qe, me * Qe), Ue.start(), this.aura = Ue;
-        const Oe = Ke.mirror;
-        Oe.isReady() || Oe.loadingError || await new Promise((Me => {
-          Oe.onLoadObservable.addOnce((() => {
-            Me()
-          })), Oe.getInternalTexture().onErrorObservable.addOnce((Pe => {
+          opts: kr,
+          half: Sr
+        } = (0, lr.d)(Lr), Rr = Cr(this.Se, `aura|${rr}`, kr.Ky), Nr = this.particleTexture(Lr.particles.texture);
+        Rr.texture = Nr, (0, fr.e)(Rr, {
+          ...kr,
+          minSize: kr.minSize * br,
+          maxSize: kr.maxSize * br,
+          minEmitPower: kr.minEmitPower * br,
+          maxEmitPower: kr.maxEmitPower * br,
+          gravity: kr.gravity && [kr.gravity[0] * br, kr.gravity[1] * br, kr.gravity[2] * br]
+        }), Rr.emitRate = kr.emitRate, Rr.createBoxEmitter(Fr(null !== (pr = kr.dir1) && void 0 !== pr ? pr : Er), Fr(null !== (sr = kr.dir2) && void 0 !== sr ? sr : Er), Fr(Sr, -br), Fr(Sr, br));
+        const [qr, Br, ar] = Lr.offset;
+        Rr.emitter = new yr.ra(qr * br, (Br - 1) * br, ar * br), Rr.start(), this.aura = Rr;
+        const er = Nr.mirror;
+        er.isReady() || er.loadingError || await new Promise((Lr => {
+          er.onLoadObservable.addOnce((() => {
+            Lr()
+          })), er.getInternalTexture().onErrorObservable.addOnce((tr => {
             let {
-              message: Be
-            } = Pe;
-            console.error(`Preview aura ${ee}'s texture failed to load: ${Be}`), Me()
+              message: pr
+            } = tr;
+            console.error(`Preview aura ${rr}'s texture failed to load: ${pr}`), Lr()
           }))
         }))
       }
-      writePose(ee) {
-        var Me;
+      writePose(rr) {
+        var Lr;
         if (!this.shownPet) return;
-        const Pe = (0, Ie.j)(this.petName),
+        const tr = (0, gr.h)(this.petName),
           {
-            scale: Be
+            scale: pr
           } = this;
-        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, Pe);
-        const [fe, Ee, Ne] = Pe.followOffset, {
-          node: Qe
+        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, tr);
+        const [sr, Kr, Cr] = tr.followOffset, {
+          node: br
         } = this.shownPet;
-        Qe.position.set(fe * Be, (Ee + (0, De.g)(Pe, ee) - 1) * Be, Ne * Be), Qe.rotation.y = Pe.yawOffset, Qe.uK.XMe(Pe.scale * Be), null !== (Me = Pe.clips) && void 0 !== Me && Me.fly && this.shownPet.play(Pe.clips.fly, ee)
+        br.position.set(sr * pr, (Kr + (0, cr.k)(tr, rr) - 1) * pr, Cr * pr), br.rotation.y = tr.yawOffset, br.JN.ILr(tr.scale * pr), null !== (Lr = tr.clips) && void 0 !== Lr && Lr.fly && this.shownPet.play(tr.clips.fly, rr)
       }
       isolatePet() {
         this.petIsolated = !0
       }
-      writeIsolatedPose(ee, Me) {
-        var Pe, Be, fe;
+      writeIsolatedPose(rr, Lr) {
+        var tr, pr, sr;
         const {
-          node: Ee
-        } = ee;
-        Ee.position.XMe(0), Ee.rotation.y = Me.yawOffset, Ee.uK.XMe(1);
-        const Ne = null !== (Pe = null === (Be = Me.clips) || void 0 === Be ? void 0 : Be.perch) && void 0 !== Pe ? Pe : null === (fe = Me.clips) || void 0 === fe ? void 0 : fe.fly;
-        Ne && ee.play(Ne, 0);
+          node: Kr
+        } = rr;
+        Kr.position.ILr(0), Kr.rotation.y = Lr.yawOffset, Kr.JN.ILr(1);
+        const Cr = null !== (tr = null === (pr = Lr.clips) || void 0 === pr ? void 0 : pr.perch) && void 0 !== tr ? tr : null === (sr = Lr.clips) || void 0 === sr ? void 0 : sr.fly;
+        Cr && rr.play(Cr, 0);
         const {
-          min: Qe,
-          max: Fe
-        } = Ee.getHierarchyBoundingVectors(!0), ge = 2 * this.scale / (Fe.y - Qe.y);
-        Ee.uK.XMe(ge), Ee.position.set(-(Qe.x + Fe.x) / 2 * ge, -(Qe.y + Fe.y) / 2 * ge, -(Qe.z + Fe.z) / 2 * ge)
+          min: br,
+          max: kr
+        } = Kr.getHierarchyBoundingVectors(!0), Sr = 2 * this.scale / (kr.y - br.y);
+        Kr.JN.ILr(Sr), Kr.position.set(-(br.x + kr.x) / 2 * Sr, -(br.y + kr.y) / 2 * Sr, -(br.z + kr.z) / 2 * Sr)
       }
-      petNode(ee) {
-        let Me = this.petNodes.get(ee);
-        return Me || (Me = (0, ue.h)(this.PO, ee, void 0, {
+      petNode(rr) {
+        let Lr = this.petNodes.get(rr);
+        return Lr || (Lr = (0, vr.g)(this.Se, rr, void 0, {
           keepTransforms: !0,
           backFaceCulling: !0
-        }).then((Me => {
-          const Pe = new Ze.e(`pet|${ee}`, this.PO);
-          Pe.qD(!1);
-          for (const ee of Me.rootNodes) ee.parent = Pe, (0, ue.p)(ee, !0);
-          return new oe(Pe)
-        }), (Me => {
-          throw this.petNodes.delete(ee), console.error(`Failed to load preview pet ${ee}:`, Me), Me
-        })), this.petNodes.set(ee, Me)), Me
+        }).then((Lr => {
+          const tr = new wr.e(`pet|${rr}`, this.Se);
+          tr.UH(!1);
+          for (const rr of Lr.rootNodes) rr.parent = tr, (0, vr.j)(rr, !0);
+          return new Yr(tr)
+        }), (Lr => {
+          throw this.petNodes.delete(rr), console.error(`Failed to load preview pet ${rr}:`, Lr), Lr
+        })), this.petNodes.set(rr, Lr)), Lr
       }
-      particleTexture(ee) {
-        let Me = this.particleTextures.get(ee);
-        return Me || (Me = (0, Se.m)(this.PO, (0, ne.h)(ee)), this.particleTextures.set(ee, Me)), Me
+      particleTexture(rr) {
+        let Lr = this.particleTextures.get(rr);
+        return Lr || (Lr = (0, xr.q)(this.Se, (0, ur.d)(rr)), this.particleTextures.set(rr, Lr)), Lr
       }
     }
-    var Xe = Pe(43411),
-      le = Pe(43423),
-      Ge = Pe(43442);
+    var nr = tr(43186),
+      Dr = tr(43195),
+      Tr = tr(43212);
 
-    function Ve(ee) {
-      const Me = [],
-        Pe = [],
-        Be = [],
-        fe = [],
-        Ee = void 0 !== ee.width ? ee.width : void 0 !== ee.size ? ee.size : 1,
-        Ne = void 0 !== ee.height ? ee.height : void 0 !== ee.size ? ee.size : 1,
-        Qe = 0 === ee.sideOrientation ? 0 : ee.sideOrientation || le.c.DEFAULTSIDE,
-        Fe = Ee / 2,
-        ge = Ne / 2;
-      Pe.push(-Fe, -ge, 0), Be.push(0, 0, -1), fe.push(0, Ge.e ? 1 : 0), Pe.push(Fe, -ge, 0), Be.push(0, 0, -1), fe.push(1, Ge.e ? 1 : 0), Pe.push(Fe, ge, 0), Be.push(0, 0, -1), fe.push(1, Ge.e ? 0 : 1), Pe.push(-Fe, ge, 0), Be.push(0, 0, -1), fe.push(0, Ge.e ? 0 : 1), Me.push(0), Me.push(1), Me.push(2), Me.push(0), Me.push(2), Me.push(3), le.c._ComputeSides(Qe, Pe, Me, Be, fe, ee.frontUVs, ee.backUVs);
-      const Ue = new le.c;
-      return Ue.indices = Me, Ue.positions = Pe, Ue.normals = Be, Ue.uvs = fe, Ue
+    function Jr(rr) {
+      const Lr = [],
+        tr = [],
+        pr = [],
+        sr = [],
+        Kr = void 0 !== rr.width ? rr.width : void 0 !== rr.size ? rr.size : 1,
+        Cr = void 0 !== rr.height ? rr.height : void 0 !== rr.size ? rr.size : 1,
+        br = 0 === rr.sideOrientation ? 0 : rr.sideOrientation || Dr.b.DEFAULTSIDE,
+        kr = Kr / 2,
+        Sr = Cr / 2;
+      tr.push(-kr, -Sr, 0), pr.push(0, 0, -1), sr.push(0, Tr.b ? 1 : 0), tr.push(kr, -Sr, 0), pr.push(0, 0, -1), sr.push(1, Tr.b ? 1 : 0), tr.push(kr, Sr, 0), pr.push(0, 0, -1), sr.push(1, Tr.b ? 0 : 1), tr.push(-kr, Sr, 0), pr.push(0, 0, -1), sr.push(0, Tr.b ? 0 : 1), Lr.push(0), Lr.push(1), Lr.push(2), Lr.push(0), Lr.push(2), Lr.push(3), Dr.b._ComputeSides(br, tr, Lr, pr, sr, rr.frontUVs, rr.backUVs);
+      const Rr = new Dr.b;
+      return Rr.indices = Lr, Rr.positions = tr, Rr.normals = pr, Rr.uvs = sr, Rr
     }
 
-    function ye(ee) {
-      let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const Be = new Xe.c(ee, Pe);
-      Me.sideOrientation = Xe.c._GetDefaultSideOrientation(Me.sideOrientation), Be._originalBuilderSideOrientation = Me.sideOrientation;
-      return Ve(Me).applyToMesh(Be, Me.updatable), Me.sourcePlane && (Be.translate(Me.sourcePlane.normal, -Me.sourcePlane.d), Be.setDirection(Me.sourcePlane.normal.scale(-1))), Be
+    function Wr(rr) {
+      let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const pr = new nr.c(rr, tr);
+      Lr.sideOrientation = nr.c._GetDefaultSideOrientation(Lr.sideOrientation), pr._originalBuilderSideOrientation = Lr.sideOrientation;
+      return Jr(Lr).applyToMesh(pr, Lr.updatable), Lr.sourcePlane && (pr.translate(Lr.sourcePlane.normal, -Lr.sourcePlane.d), pr.setDirection(Lr.sourcePlane.normal.scale(-1))), pr
     }
-    let Le = !1;
-    Le || (Le = !0, le.c.CreatePlane = Ve, Xe.c.CreatePlane = (ee, Me, Pe, Be, fe) => ye(ee, {
-      size: Me,
-      width: Me,
-      height: Me,
-      sideOrientation: fe,
-      updatable: Be
-    }, Pe));
-    var Ce = Pe(43964),
-      We = Pe(43953),
-      Ye = Pe(38433),
-      Te = Pe(38454),
-      xe = Pe(38531),
-      He = Pe(41454),
-      qe = Pe(41471),
-      ze = Pe(41457);
-    class pe {
-      constructor(ee, Me) {
-        this.scale = Me, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new Ce.d("previewNametag", this.canvas, ee, !1, Oe.d.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0, this.texture.update(), this.texture.isBlocking = !1;
-        const Pe = new me.StandardMaterial("previewNametag", ee);
-        Pe.diffuseTexture = this.texture, Pe.useAlphaFromDiffuseTexture = !0, Pe.emissiveColor = de.Color3.White(), Pe.disableLighting = !0, this.plane = ye("previewNametag", {
+    let Pr = !1;
+    Pr || (Pr = !0, Dr.b.CreatePlane = Jr, nr.c.CreatePlane = (rr, Lr, tr, pr, sr) => Wr(rr, {
+      size: Lr,
+      width: Lr,
+      height: Lr,
+      sideOrientation: sr,
+      updatable: pr
+    }, tr));
+    var or = tr(43779),
+      Or = tr(43767),
+      Ar = tr(38138),
+      dr = tr(38156),
+      Ir = tr(38232),
+      Xr = tr(41205),
+      Mr = tr(41218),
+      hr = tr(41209);
+    class mr {
+      constructor(rr, Lr) {
+        this.scale = Lr, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new or.b("previewNametag", this.canvas, rr, !1, er.b.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0, this.texture.update(), this.texture.isBlocking = !1;
+        const tr = new ar.StandardMaterial("previewNametag", rr);
+        tr.diffuseTexture = this.texture, tr.useAlphaFromDiffuseTexture = !0, tr.emissiveColor = Br.Color3.White(), tr.disableLighting = !0, this.plane = Wr("previewNametag", {
           size: 1
-        }, ee), this.plane.material = Pe, this.plane.billboardMode = We.c.BILLBOARDMODE_ALL, this.plane.renderingGroupId = ze.b, this.plane.fO = !1, this.plane.qD(!1)
+        }, rr), this.plane.material = tr, this.plane.billboardMode = Or.c.BILLBOARDMODE_ALL, this.plane.renderingGroupId = hr.c, this.plane.ye = !1, this.plane.UH(!1)
       }
-      set(ee) {
-        var Me;
-        if (ee !== this.shown) {
-          if (this.shown = ee, null === (Me = this.stopRedrawing) || void 0 === Me || Me.call(this), this.stopRedrawing = null, null === ee || void 0 === ee || !ee.name) return this.heightPx = 0, void this.plane.qD(!1);
-          xe.m.untilLoadedFor(ee.name).then((() => {
-            this.shown === ee && (this.draw(ee), this.stopRedrawing = (0, xe.k)((() => {
-              this.draw(ee)
+      set(rr) {
+        var Lr;
+        if (rr !== this.shown) {
+          if (this.shown = rr, null === (Lr = this.stopRedrawing) || void 0 === Lr || Lr.call(this), this.stopRedrawing = null, null === rr || void 0 === rr || !rr.name) return this.heightPx = 0, void this.plane.UH(!1);
+          Ir.n.untilLoadedFor(rr.name).then((() => {
+            this.shown === rr && (this.draw(rr), this.stopRedrawing = (0, Ir.j)((() => {
+              this.draw(rr)
             })))
           }))
         }
       }
-      update(ee, Me) {
+      update(rr, Lr) {
         if (0 === this.heightPx) return;
-        const Pe = -this.scale,
-          Be = qe.d + Me,
-          fe = Be * this.scale + Pe,
-          Ee = ee.position,
-          Ne = Math.hypot(Ee.x, Ee.y - fe, Ee.z) / this.scale,
-          Qe = 2 * Ne * Math.tan(ee.fov / 2) * ee.xd().getAspectRatio(ee),
-          Fe = Math.min((0, qe.g)(Ne), .9 * Qe / (He.b.TEXT_PLANE_RATIO * this.widthPx)),
-          ge = Fe * He.b.TEXT_PLANE_RATIO * this.heightPx;
-        this.plane.position.set(0, Pe + (Be + .5 * ge - .05) * this.scale, 0);
-        const Ue = Fe * He.b.TEXT_PLANE_RATIO * this.scale;
-        this.plane.uK.set(Ue * this.widthPx, Ue * this.heightPx, 1)
+        const tr = -this.scale,
+          pr = Mr.e + Lr,
+          sr = pr * this.scale + tr,
+          Kr = rr.position,
+          Cr = Math.hypot(Kr.x, Kr.y - sr, Kr.z) / this.scale,
+          br = 2 * Cr * Math.tan(rr.fov / 2) * rr.zB().getAspectRatio(rr),
+          kr = Math.min((0, Mr.i)(Cr), .9 * br / (Xr.c.TEXT_PLANE_RATIO * this.widthPx)),
+          Sr = kr * Xr.c.TEXT_PLANE_RATIO * this.heightPx;
+        this.plane.position.set(0, tr + (pr + .5 * Sr - .05) * this.scale, 0);
+        const Rr = kr * Xr.c.TEXT_PLANE_RATIO * this.scale;
+        this.plane.JN.set(Rr * this.widthPx, Rr * this.heightPx, 1)
       }
-      draw(ee) {
-        const Me = (0, Ye.d)(this.canvas),
-          Pe = (0, Te.d)({
-            name: ee.name,
-            ranks: ee.ranks,
-            colour: ee.nameColour,
+      draw(rr) {
+        const Lr = (0, Ar.d)(this.canvas),
+          tr = (0, dr.e)({
+            name: rr.name,
+            ranks: rr.ranks,
+            colour: rr.nameColour,
             mesh: !0
-          }, Me, xe.q);
-        if (null === Pe) return this.heightPx = 0, void this.plane.qD(!1);
-        this.texture.scaleTo(Math.ceil(2 * Pe.width), Math.ceil(2 * Pe.height)), Me.scale(2, 2), Pe.draw(Me), this.texture.update(), this.widthPx = Pe.width, this.heightPx = Pe.height, this.plane.qD(!0)
+          }, Lr, Ir.v);
+        if (null === tr) return this.heightPx = 0, void this.plane.UH(!1);
+        this.texture.scaleTo(Math.ceil(2 * tr.width), Math.ceil(2 * tr.height)), Lr.scale(2, 2), tr.draw(Lr), this.texture.update(), this.widthPx = tr.width, this.heightPx = tr.height, this.plane.UH(!0)
       }
     }
-    var ce = Pe(228),
-      je = Pe(41745);
-    const se = qe.d - .05;
-    class he {
-      constructor(ee, Me, Pe) {
-        this.camera = ee, this.scale = Me, this.pitch = Pe, this.worn = new Map, this.fits = !1, this.nametagRise = 0, this.applied = 0
+    var Gr = tr(205),
+      Qr = tr(41520);
+    const Vr = Mr.e - .05;
+    class zr {
+      constructor(rr, Lr, tr) {
+        this.camera = rr, this.scale = Lr, this.pitch = tr, this.worn = new Map, this.fits = !1, this.nametagRise = 0, this.applied = 0
       }
       get rise() {
         return this.nametagRise
       }
-      wear(ee, Me) {
-        this.worn.set(ee, Me), this.raise()
+      wear(rr, Lr) {
+        this.worn.set(rr, Lr), this.raise()
       }
-      setFits(ee) {
-        this.fits = ee, this.raise()
+      setFits(rr) {
+        this.fits = rr, this.raise()
       }
-      orbit(ee) {
-        this.raiseTo(0), ee(), this.raise()
+      orbit(rr) {
+        this.raiseTo(0), rr(), this.raise()
       }
       raise() {
-        let ee = 0;
-        for (const [Pe, Be] of this.worn) {
-          var Me;
-          ee = Math.max(ee, null !== (Me = (0, ce.c)(je.e[Pe], Be)) && void 0 !== Me ? Me : 0)
+        let rr = 0;
+        for (const [tr, pr] of this.worn) {
+          var Lr;
+          rr = Math.max(rr, null !== (Lr = (0, Gr.c)(Qr.e[tr], pr)) && void 0 !== Lr ? Lr : 0)
         }
-        this.nametagRise = this.fits ? Math.max(0, ee / 64 + .1 - se) : 0, this.raiseTo(this.nametagRise * this.scale)
+        this.nametagRise = this.fits ? Math.max(0, rr / 64 + .1 - Vr) : 0, this.raiseTo(this.nametagRise * this.scale)
       }
-      raiseTo(ee) {
+      raiseTo(rr) {
         const {
-          fov: Me
-        } = this.camera, Pe = this.pitch, Be = ee => Math.cos(Pe) + Math.sin(Pe) * Math.tan(Pe - Math.PI / 2 + ee), fe = (ee - this.applied) / (Be(Me / 2) - Be(-Me / 2));
-        this.camera.radius += fe, this.camera.target.y -= fe * Be(-Me / 2), this.applied = ee
+          fov: Lr
+        } = this.camera, tr = this.pitch, pr = rr => Math.cos(tr) + Math.sin(tr) * Math.tan(tr - Math.PI / 2 + rr), sr = (rr - this.applied) / (pr(Lr / 2) - pr(-Lr / 2));
+        this.camera.radius += sr, this.camera.target.y -= sr * pr(-Lr / 2), this.applied = rr
       }
     }
-    var te = Pe(39631),
-      eM = (Pe(43913), Pe(43497), Pe(43916), Pe(36202)),
-      MM = Pe(38424),
-      PM = Pe(43978);
-    let BM, fM, EM, NM, QM, FM, gM, UM, KM, kM, iM, dM, mM;
-    const OM = 8.33,
-      RM = document.createElement("canvas");
-    async function uM() {
-      await new Promise((ee => {
+    var Ur = tr(39365),
+      rL = (tr(43720), tr(43258), tr(43723), tr(36017)),
+      LL = tr(38127),
+      tL = tr(43785);
+    let pL, sL, KL, CL, bL, kL, SL, RL, NL, yL, qL, BL, aL;
+    const eL = 8.33,
+      ZL = document.createElement("canvas");
+    async function vL() {
+      await new Promise((rr => {
         setTimeout((() => {
-          ee()
+          rr()
         }), 100)
       }))
     }
-    RM.classList.add("CharCustomisationPreviewCanvas");
-    const ZM = {};
+    ZL.classList.add("CharCustomisationPreviewCanvas");
+    const wL = {};
 
-    function SM(ee, Me) {
-      if (!NM) return;
-      const Ne = (0, fe.h)();
-      if (Ne.Wy(!1), Be.e.Player.meshApi.updatePlayerCosmetic(Ne.rW, gM, ee, Me, !0), dM.wear(ee, Me), "cape" === ee)
-        if (Me === Ee.d) QM.qD(!1);
+    function xL(rr, Lr) {
+      if (!CL) return;
+      const Cr = (0, sr.g)();
+      if (Cr.MJ(!1), pr.b.Player.meshApi.updatePlayerCosmetic(Cr.EX, SL, rr, Lr, !0), BL.wear(rr, Lr), "cape" === rr)
+        if (Lr === Kr.i) bL.UH(!1);
         else {
-          QM.qD(!0);
-          QM.material.diffuseTexture = new Oe.d(Pe(41399)(`./cape_${Me}.png`), QM.oW(), {
+          bL.UH(!0);
+          bL.material.diffuseTexture = new er.b(tr(41146)(`./cape_${Lr}.png`), bL.rM(), {
             invertY: !1,
-            samplingMode: Oe.d.NEAREST_NEAREST_MIPLINEAR
+            samplingMode: er.b.NEAREST_NEAREST_MIPLINEAR
           })
         }
-      "pet" === ee ? ZM.pet = kM.setPet(Me) : "aura" === ee ? ZM.aura = kM.setAura(Me) : ZM[ee] = KM.update(ee, Me)
+      "pet" === rr ? wL.pet = yL.setPet(Lr) : "aura" === rr ? wL.aura = yL.setAura(Lr) : wL[rr] = NL.update(rr, Lr)
     }
 
-    function rM(ee, Me) {
-      const [Pe, Be] = (0, MM.d)(ee, Me, window.devicePixelRatio);
-      BM.setSize(Math.max(Pe, Math.floor(ee)), Math.max(Be, Math.floor(Me)))
+    function jL(rr, Lr) {
+      const [tr, pr] = (0, LL.g)(rr, Lr, window.devicePixelRatio);
+      pL.setSize(Math.max(tr, Math.floor(rr)), Math.max(pr, Math.floor(Lr)))
     }
-    let IM = 0;
-    class DM {
-      constructor(ee, Me) {
-        var Pe;
-        this.framing = Me, this.ready = mM, this.dev = {
-          canvas: () => RM,
-          captureFrame: ee => (0, PM.b)((() => this.closed ? null : RM), (ee => {
-            const Me = EM.onAfterRenderObservable.addOnce(ee);
+    let gL = 0;
+    class cL {
+      constructor(rr, Lr) {
+        var tr;
+        this.framing = Lr, this.ready = aL, this.dev = {
+          canvas: () => ZL,
+          captureFrame: rr => (0, tL.d)((() => this.closed ? null : ZL), (rr => {
+            const Lr = KL.onAfterRenderObservable.addOnce(rr);
             return () => {
-              EM.onAfterRenderObservable.remove(Me)
+              KL.onAfterRenderObservable.remove(Lr)
             }
-          }), ee),
-          isolateHead(ee) {
-            const Me = FM.getNodeNames(gM);
-            for (let Pe = 0; Pe < Me.length; Pe++) "HeadMesh" !== Me[Pe] && "__root__" !== Me[Pe] && "TorsoNode" !== Me[Pe] && FM.setNodeEnabled(gM, Pe, !1);
-            if (ee) {
-              const ee = FM.getNamedNode(gM, "HeadMesh");
-              FM.setNodeDisableColorWrite(gM, ee, !0, (ee => {
-                const Me = new me.StandardMaterial(`${ee.name}_depthOnly`, ee.oW());
-                return Me.disableColorWrite = !0, Me
+          }), rr),
+          isolateHead(rr) {
+            const Lr = kL.getNodeNames(SL);
+            for (let tr = 0; tr < Lr.length; tr++) "HeadMesh" !== Lr[tr] && "__root__" !== Lr[tr] && "TorsoNode" !== Lr[tr] && kL.setNodeEnabled(SL, tr, !1);
+            if (rr) {
+              const rr = kL.getNamedNode(SL, "HeadMesh");
+              kL.setNodeDisableColorWrite(SL, rr, !0, (rr => {
+                const Lr = new ar.StandardMaterial(`${rr.name}_depthOnly`, rr.rM());
+                return Lr.disableColorWrite = !0, Lr
               }))
             }
-            FM.setPosition(gM, 0, -12, 0), iM.set(null), SM("pet", "pet_none"), SM("aura", "aura_none")
+            kL.setPosition(SL, 0, -12, 0), qL.set(null), xL("pet", "pet_none"), xL("aura", "aura_none")
           },
-          fitOutfit: ee => {
-            dM.setFits(ee && "player" === this.framing)
+          fitOutfit: rr => {
+            BL.setFits(rr && "player" === this.framing)
           },
           isolatePet() {
-            const ee = FM.getNodeNames(gM).length;
-            for (let Me = 0; Me < ee; Me++) FM.setNodeEnabled(gM, Me, !1);
-            QM.qD(!1), SM("aura", "aura_none"), iM.set(null), kM.isolatePet()
+            const rr = kL.getNodeNames(SL).length;
+            for (let Lr = 0; Lr < rr; Lr++) kL.setNodeEnabled(SL, Lr, !1);
+            bL.UH(!1), xL("aura", "aura_none"), qL.set(null), yL.isolatePet()
           }
-        }, this.closed = !1, this.resetCamera(), null === (Pe = iM) || void 0 === Pe || Pe.set(null);
-        const Be = ee.getBoundingClientRect();
-        rM(Be.width, Be.height), IM++, BM.stopRenderLoop(), BM.runRenderLoop((() => {
-          var ee, Me, Pe, Be;
-          null === (ee = UM) || void 0 === ee || ee.render(BM.getDeltaTime());
-          const fe = performance.now() / 1e3;
-          null === (Me = KM) || void 0 === Me || Me.writePoses(fe), null === (Pe = kM) || void 0 === Pe || Pe.writePose(fe), null === (Be = iM) || void 0 === Be || Be.update(fM, dM.rise), EM.render()
+        }, this.closed = !1, this.resetCamera(), null === (tr = qL) || void 0 === tr || tr.set(null);
+        const pr = rr.getBoundingClientRect();
+        jL(pr.width, pr.height), gL++, pL.stopRenderLoop(), pL.runRenderLoop((() => {
+          var rr, Lr, tr, pr;
+          null === (rr = RL) || void 0 === rr || rr.render(pL.getDeltaTime());
+          const sr = performance.now() / 1e3;
+          null === (Lr = NL) || void 0 === Lr || Lr.writePoses(sr), null === (tr = yL) || void 0 === tr || tr.writePose(sr), null === (pr = qL) || void 0 === pr || pr.update(sL, BL.rise), KL.render()
         }))
       }
       isReady() {
-        return !!NM
+        return !!CL
       }
-      setCosmetic(ee, Me) {
-        SM(ee, Me)
+      setCosmetic(rr, Lr) {
+        xL(rr, Lr)
       }
-      setNametag(ee) {
-        var Me;
-        null === (Me = iM) || void 0 === Me || Me.set(ee)
+      setNametag(rr) {
+        var Lr;
+        null === (Lr = qL) || void 0 === Lr || Lr.set(rr)
       }
-      playEmote(ee) {
-        if (!UM) return;
-        if (!ee) return void UM.stopAnimation(Fe.g.Emote);
-        const Me = (0, Ne.h)((0, Qe.f)(ee).animation);
-        UM.startAnimation(Me, Fe.g.Emote, 0, Qe.c)
+      playEmote(rr) {
+        if (!RL) return;
+        if (!rr) return void RL.stopAnimation(kr.f.Emote);
+        const Lr = (0, Cr.f)((0, br.i)(rr).animation);
+        RL.startAnimation(Lr, kr.f.Emote, 0, br.d)
       }
-      async untilDrawn(ee) {
-        if (await uM(), "cape" === ee && QM) {
-          const ee = QM.material,
-            Me = null === ee || void 0 === ee ? void 0 : ee.diffuseTexture;
-          Me && !Me.isReady() && (await new Promise((ee => {
-            Me.onLoadObservable.addOnce((() => {
-              ee()
+      async untilDrawn(rr) {
+        if (await vL(), "cape" === rr && bL) {
+          const rr = bL.material,
+            Lr = null === rr || void 0 === rr ? void 0 : rr.diffuseTexture;
+          Lr && !Lr.isReady() && (await new Promise((rr => {
+            Lr.onLoadObservable.addOnce((() => {
+              rr()
             }))
-          })), await uM())
+          })), await vL())
         }
-        ZM[ee] && (await ZM[ee], await uM()), await EM.whenReadyAsync(), await new Promise((ee => {
-          EM.onAfterRenderObservable.addOnce((() => {
-            ee()
+        wL[rr] && (await wL[rr], await vL()), await KL.whenReadyAsync(), await new Promise((rr => {
+          KL.onAfterRenderObservable.addOnce((() => {
+            rr()
           }))
         }))
       }
-      setOrbit(ee) {
-        bM(ee)
+      setOrbit(rr) {
+        lL(rr)
       }
       resetCamera() {
-        fM.inertialAlphaOffset = 0, fM.inertialBetaOffset = 0, fM.inertialRadiusOffset = 0, dM.setFits("player" === this.framing), bM(eM.e[this.framing])
+        sL.inertialAlphaOffset = 0, sL.inertialBetaOffset = 0, sL.inertialRadiusOffset = 0, BL.setFits("player" === this.framing), lL(rL.e[this.framing])
       }
-      resize(ee, Me) {
-        rM(ee, Me)
+      resize(rr, Lr) {
+        jL(rr, Lr)
       }
       close() {
-        var ee;
-        this.closed || (this.closed = !0, IM--, 0 === IM && (BM.stopRenderLoop(), null === (ee = iM) || void 0 === ee || ee.set(null)))
+        var rr;
+        this.closed || (this.closed = !0, gL--, 0 === gL && (pL.stopRenderLoop(), null === (rr = qL) || void 0 === rr || rr.set(null)))
       }
     }
 
-    function bM(ee) {
+    function lL(rr) {
       let {
-        yaw: Me,
-        pitch: Pe,
-        radius: Be,
-        target: fe
-      } = ee;
-      dM.orbit((() => {
-        fM.alpha = Me, fM.beta = Pe, Be && (fM.radius = Be), fe && fM.target.set(fe[0], fe[1], fe[2])
+        yaw: Lr,
+        pitch: tr,
+        radius: pr,
+        target: sr
+      } = rr;
+      BL.orbit((() => {
+        sL.alpha = Lr, sL.beta = tr, pr && (sL.radius = pr), sr && sL.target.set(sr[0], sr[1], sr[2])
       }))
     }
 
-    function vM(ee, Me) {
-      return ee.appendChild(RM), BM || function() {
-        BM = new ge.c(RM, !0, {
+    function fL(rr, Lr) {
+      return rr.appendChild(ZL), pL || function() {
+        pL = new Sr.e(ZL, !0, {
           preserveDrawingBuffer: !0
         });
-        const ee = (0, fe.h)();
-        BM.XEe = ee.SK.engine.XEe, EM = new Ue.d(BM), EM.clearColor = new de.d(0, 0, 0, 0), EM.ambientColor = new de.Color3(1, 1, 1), fM = new Ke.c("fR", 0, 0, 1, ke.qd.Zero(), EM), fM.attachControl(RM, !0), fM.panningSensibility = 0, dM = new he(fM, OM, eM.e.player.pitch), mM = (0, Be.s)("Player", EM, !0).then((Me => {
-          NM = Me.meshApi, QM = Me.capeMesh, FM = ee.SK.cW, gM = (0, Be.h)("Player", OM, !0, !0), FM.setPosition(gM, 0, -OM, 0);
-          const Pe = FM.getNamedNode(gM, "BodyMesh");
-          FM.attachTransformNode(QM, gM, Pe), FM.set(gM, "aOpacity", 1), FM.xY(gM, "aOpacity", 1), KM = new ue.d(EM, FM, gM), kM = new Je(EM, OM), iM = new pe(EM, OM), UM = new Re.AnimatorState, UM.Ik = ee, UM.thinInstMgr = FM, UM.jW = gM, UM.Tfe = FM.EEe(gM, 0), UM.modelLifeformType = "Player", UM.nodeNameAliases = (0, te.e)("Player").nodeNameAliases;
-          const fe = QM.TY().boundingBox;
-          QM.position.y = ((24 - fe.maximum.y + fe.minimum.y) / 2 - 1 / 32) / OM, QM.position.z = -1 / OM, QM.rotationQuaternion = null;
-          const Ee = Math.PI / 18,
-            Ne = fe.maximum.y / OM;
-          QM.rotation.x = Ee;
-          const Qe = Math.cos(Ee),
-            Fe = Math.sin(Ee);
-          QM.position.y += Ne * (1 - Qe) + 0 * Fe, QM.position.z -= Ne * Fe + 0 * (1 - Qe);
-          const ge = new me.StandardMaterial("capeMaterial", QM.oW());
-          QM.material = ge;
-          const Ue = new de.Color3(1, 1, 1);
-          ge.diffuseColor = new de.Color3, ge.specularColor = new de.Color3, ge.emissiveColor = new de.Color3, ge.ambientColor = new de.Color3, Ue.scaleToRef(.43, ge.diffuseColor), Ue.scaleToRef(1.75, ge.ambientColor), ge.freeze();
-          const Ke = new ie.e("light", new ke.qd(-.1, 1, -.3), EM);
-          Ke.diffuse = new de.Color3(1, 1, 1), Ke.specular = new de.Color3(1, 1, 1), Ke.groundColor = new de.Color3(.5, .5, .5)
+        const rr = (0, sr.g)();
+        pL.GKr = rr.PN.engine.GKr, KL = new Rr.d(pL), KL.clearColor = new Br.d(0, 0, 0, 0), KL.ambientColor = new Br.Color3(1, 1, 1), sL = new Nr.b("BZ", 0, 0, 1, yr.ra.Zero(), KL), sL.attachControl(ZL, !0), sL.panningSensibility = 0, BL = new zr(sL, eL, rL.e.player.pitch), aL = (0, pr.t)("Player", KL, !0).then((Lr => {
+          CL = Lr.meshApi, bL = Lr.capeMesh, kL = rr.PN.YM, SL = (0, pr.h)("Player", eL, !0, !0), kL.setPosition(SL, 0, -eL, 0);
+          const tr = kL.getNamedNode(SL, "BodyMesh");
+          kL.attachTransformNode(bL, SL, tr), kL.set(SL, "aOpacity", 1), kL.nG(SL, "aOpacity", 1), NL = new vr.c(KL, kL, SL), yL = new ir(KL, eL), qL = new mr(KL, eL), RL = new Zr.AnimatorState, RL.My = rr, RL.thinInstMgr = kL, RL.XM = SL, RL.RKr = kL.cKr(SL, 0), RL.modelLifeformType = "Player", RL.nodeNameAliases = (0, Ur.d)("Player").nodeNameAliases;
+          const sr = bL.YG().boundingBox;
+          bL.position.y = ((24 - sr.maximum.y + sr.minimum.y) / 2 - 1 / 32) / eL, bL.position.z = -1 / eL, bL.rotationQuaternion = null;
+          const Kr = Math.PI / 18,
+            Cr = sr.maximum.y / eL;
+          bL.rotation.x = Kr;
+          const br = Math.cos(Kr),
+            kr = Math.sin(Kr);
+          bL.position.y += Cr * (1 - br) + 0 * kr, bL.position.z -= Cr * kr + 0 * (1 - br);
+          const Sr = new ar.StandardMaterial("capeMaterial", bL.rM());
+          bL.material = Sr;
+          const Rr = new Br.Color3(1, 1, 1);
+          Sr.diffuseColor = new Br.Color3, Sr.specularColor = new Br.Color3, Sr.emissiveColor = new Br.Color3, Sr.ambientColor = new Br.Color3, Rr.scaleToRef(.43, Sr.diffuseColor), Rr.scaleToRef(1.75, Sr.ambientColor), Sr.freeze();
+          const Nr = new qr.e("light", new yr.ra(-.1, 1, -.3), KL);
+          Nr.diffuse = new Br.Color3(1, 1, 1), Nr.specular = new Br.Color3(1, 1, 1), Nr.groundColor = new Br.Color3(.5, .5, .5)
         }))
-      }(), new DM(ee, Me)
+      }(), new cL(rr, Lr)
     }
   },
-  43916: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      CapeMaterialPlugin: () => Se,
-      HueTintMaterialPlugin: () => re,
-      LifeformMaterialPlugin: () => Ie,
-      OverlayMaterialPlugin: () => De
+  43723: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      CapeMaterialPlugin: () => xr,
+      HueTintMaterialPlugin: () => jr,
+      LifeformMaterialPlugin: () => gr,
+      OverlayMaterialPlugin: () => cr
     });
-    var Be = Pe(43922),
-      fe = Pe(40521);
-    class Ee extends((0, Be.f)(fe.c)) {}(0, Be.j)(fe.c, Ee);
-    var Ne = Pe(39780);
-    class Qe extends((0, Be.f)(Ne.f)) {}(0, Be.j)(Ne.f, Qe);
-    var Fe = Pe(40331);
-    class ge extends((0, Be.f)(Fe.h)) {}(0, Be.j)(Fe.h, ge);
-    var Ue = Pe(39804),
-      Ke = Pe(43273),
-      ke = Pe(39795);
-    class ie extends((0, Be.f)(ke.h)) {
-      constructor(ee, Me, Pe) {
-        super(ee, Me, Pe), (0, Ue.g)(ee)
+    var pr = tr(43730),
+      sr = tr(40242);
+    class Kr extends((0, pr.i)(sr.c)) {}(0, pr.k)(sr.c, Kr);
+    var Cr = tr(39538);
+    class br extends((0, pr.i)(Cr.h)) {}(0, pr.k)(Cr.h, br);
+    var kr = tr(40086);
+    class Sr extends((0, pr.i)(kr.g)) {}(0, pr.k)(kr.g, Sr);
+    var Rr = tr(39559),
+      Nr = tr(43050),
+      yr = tr(39553);
+    class qr extends((0, pr.i)(yr.g)) {
+      constructor(rr, Lr, tr) {
+        super(rr, Lr, tr), (0, Rr.i)(rr)
       }
-      dispose(ee) {
-        (0, Ue.i)(this._material), super.dispose(ee)
+      dispose(rr) {
+        (0, Rr.l)(this._material), super.dispose(rr)
       }
-    }(0, Be.j)(ke.h, ie), (0, ke.k)({
-      disableUnusedSpecularTerm: Be.e,
-      isLightingDisabled: ee => ee instanceof Ke.StandardMaterial && ee.disableLighting
+    }(0, pr.k)(yr.g, qr), (0, yr.j)({
+      disableUnusedSpecularTerm: pr.e,
+      isLightingDisabled: rr => rr instanceof Nr.StandardMaterial && rr.disableLighting
     });
-    var de = Pe(41295);
-    class me extends((0, Be.f)(de.e)) {}(0, Be.j)(de.e, me);
-    var Oe = Pe(41396),
-      Re = Pe(39679),
-      ue = Pe(40653),
-      Ze = Pe(39792);
-    class Se extends((0, Be.f)(Oe.c)) {}(0, Be.j)(Oe.c, Se);
-    class re extends((0, Be.f)(Re.e)) {}(0, Be.j)(Re.e, re);
-    class Ie extends((0, Be.f)(ue.o)) {}(0, Be.j)(ue.o, Ie);
-    class De extends((0, Be.f)(Ze.c)) {}(0, Be.j)(Ze.c, De)
+    var Br = tr(41039);
+    class ar extends((0, pr.i)(Br.i)) {}(0, pr.k)(Br.i, ar);
+    var er = tr(41143),
+      Zr = tr(39415),
+      vr = tr(40357),
+      wr = tr(39547);
+    class xr extends((0, pr.i)(er.b)) {}(0, pr.k)(er.b, xr);
+    class jr extends((0, pr.i)(Zr.b)) {}(0, pr.k)(Zr.b, jr);
+    class gr extends((0, pr.i)(vr.k)) {}(0, pr.k)(vr.k, gr);
+    class cr extends((0, pr.i)(wr.b)) {}(0, pr.k)(wr.b, cr)
   },
-  38548: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Qe,
-      h: () => Ne
+  38248: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => br,
+      g: () => Cr
     });
-    var Be = Pe(4743);
-    let fe = null,
-      Ee = null;
+    var pr = tr(4853);
+    let sr = null,
+      Kr = null;
 
-    function Ne() {
-      return Ee ??= Pe.e(257).then((() => Pe(38405))).then((ee => {
+    function Cr() {
+      return Kr ??= tr.e(258).then((() => tr(38116))).then((rr => {
         let {
-          ITEM_SPRITES: Me,
-          ITEM_SPRITES_WITHOUT_FILE: Pe,
-          ITEM_FILES_WITHOUT_SPRITE: Ee
-        } = ee;
-        fe = function(ee, Me, Pe) {
-          const fe = new Set,
-            Ee = (0, Be.w)(Me);
-          let Ne = 0;
-          for (const [Be, Qe] of ee.entries()) Be === Ee[Ne] ? Ne++ : fe.add(Qe);
-          if ("" !== Pe)
-            for (const Qe of Pe.split(Be.r)) fe.add(Qe);
-          return fe
-        }(Me.split(Be.r), Pe, Ee)
-      }), (ee => {
-        throw Ee = null, ee
-      })), Ee
+          ITEM_SPRITES: Lr,
+          ITEM_SPRITES_WITHOUT_FILE: tr,
+          ITEM_FILES_WITHOUT_SPRITE: Kr
+        } = rr;
+        sr = function(rr, Lr, tr) {
+          const sr = new Set,
+            Kr = (0, pr.u)(Lr);
+          let Cr = 0;
+          for (const [pr, br] of rr.entries()) pr === Kr[Cr] ? Cr++ : sr.add(br);
+          if ("" !== tr)
+            for (const br of tr.split(pr.q)) sr.add(br);
+          return sr
+        }(Lr.split(pr.q), tr, Kr)
+      }), (rr => {
+        throw Kr = null, rr
+      })), Kr
     }
 
-    function Qe(ee) {
-      var Me, Pe;
-      return null !== (Me = null === (Pe = fe) || void 0 === Pe ? void 0 : Pe.has(ee)) && void 0 !== Me && Me
+    function br(rr) {
+      var Lr, tr;
+      return null !== (Lr = null === (tr = sr) || void 0 === tr ? void 0 : tr.has(rr)) && void 0 !== Lr && Lr
     }
   },
-  36035: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Ee
+  35871: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => Kr
     });
-    var Be = Pe(1478);
+    var pr = tr(1446);
 
-    function fe() {
-      var ee, Me;
-      return null !== (ee = null === (Me = screen.orientation) || void 0 === Me ? void 0 : Me.type) && void 0 !== ee ? ee : innerWidth > innerHeight ? "landscape" : "portrait"
+    function sr() {
+      var rr, Lr;
+      return null !== (rr = null === (Lr = screen.orientation) || void 0 === Lr ? void 0 : Lr.type) && void 0 !== rr ? rr : innerWidth > innerHeight ? "landscape" : "portrait"
     }
-    const Ee = new class {
+    const Kr = new class {
       constructor() {
         this.holding = !1, this.heldOrientation = "", this.releaseTimer = void 0, this.longHoldTimer = void 0, this.resizers = new Set, this.releaseWhenShown = () => {
           document.hidden || (document.removeEventListener("visibilitychange", this.releaseWhenShown), this.release())
         }
       }
       isHeld() {
-        return this.holding && fe() !== this.heldOrientation && (this.holding = !1), this.holding
+        return this.holding && sr() !== this.heldOrientation && (this.holding = !1), this.holding
       }
       hold() {
-        this.heldOrientation = fe(), this.holding = !0, clearTimeout(this.releaseTimer), document.removeEventListener("visibilitychange", this.releaseWhenShown), clearTimeout(this.longHoldTimer), this.longHoldTimer = setTimeout((() => {
-          this.holding && (0, Be.ym)(new Error("Game view size held for 60 s"))
+        this.heldOrientation = sr(), this.holding = !0, clearTimeout(this.releaseTimer), document.removeEventListener("visibilitychange", this.releaseWhenShown), clearTimeout(this.longHoldTimer), this.longHoldTimer = setTimeout((() => {
+          this.holding && (0, pr.Xa)(new Error("Game view size held for 60 s"))
         }), 6e4)
       }
       release() {
@@ -711,132 +711,132 @@ export const modules = {
           if (document.hidden) document.addEventListener("visibilitychange", this.releaseWhenShown);
           else {
             this.holding = !1;
-            for (const ee of this.resizers) ee()
+            for (const rr of this.resizers) rr()
           }
         }), 1e3)
       }
-      heldSizer(ee) {
-        let Me = !1;
+      heldSizer(rr) {
+        let Lr = !1;
         return () => {
-          if (Me && this.isHeld()) return null;
-          const Pe = ee();
-          return Me ||= null !== Pe, Pe
+          if (Lr && this.isHeld()) return null;
+          const tr = rr();
+          return Lr ||= null !== tr, tr
         }
       }
-      onRelease(ee) {
-        return this.resizers.add(ee), () => {
-          this.resizers.delete(ee)
+      onRelease(rr) {
+        return this.resizers.add(rr), () => {
+          this.resizers.delete(rr)
         }
       }
     }
   },
-  38433: (ee, Me, Pe) => {
-    function Be(ee, Me, Pe) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(ee, Me).getContext("2d", Pe);
-      const Be = document.createElement("canvas");
-      return Be.width = ee, Be.height = Me, Be.getContext("2d", Pe)
+  38138: (rr, Lr, tr) => {
+    function pr(rr, Lr, tr) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(rr, Lr).getContext("2d", tr);
+      const pr = document.createElement("canvas");
+      return pr.width = rr, pr.height = Lr, pr.getContext("2d", tr)
     }
 
-    function fe(ee, Me) {
-      return ee.getContext("2d", Me)
+    function sr(rr, Lr) {
+      return rr.getContext("2d", Lr)
     }
-    Pe.d(Me, {
-      d: () => fe,
-      f: () => Be
+    tr.d(Lr, {
+      d: () => sr,
+      g: () => pr
     })
   },
-  43978: (ee, Me, Pe) => {
-    function Be(ee, Me, Pe) {
-      return new Promise((Be => {
-        const fe = setTimeout((() => {
-            Ee(), Be(null)
-          }), Pe),
-          Ee = Me((() => {
-            clearTimeout(fe);
-            const Me = ee();
-            Be(null === Me ? null : function(ee) {
-              if (0 === ee.width || 0 === ee.height) return null;
-              const Me = document.createElement("canvas");
-              Me.width = ee.width, Me.height = ee.height;
-              const Pe = Me.getContext("2d");
-              return Pe ? (Pe.drawImage(ee, 0, 0), Me) : null
-            }(Me))
+  43785: (rr, Lr, tr) => {
+    function pr(rr, Lr, tr) {
+      return new Promise((pr => {
+        const sr = setTimeout((() => {
+            Kr(), pr(null)
+          }), tr),
+          Kr = Lr((() => {
+            clearTimeout(sr);
+            const Lr = rr();
+            pr(null === Lr ? null : function(rr) {
+              if (0 === rr.width || 0 === rr.height) return null;
+              const Lr = document.createElement("canvas");
+              Lr.width = rr.width, Lr.height = rr.height;
+              const tr = Lr.getContext("2d");
+              return tr ? (tr.drawImage(rr, 0, 0), Lr) : null
+            }(Lr))
           }))
       }))
     }
-    Pe.d(Me, {
-      b: () => Be
+    tr.d(Lr, {
+      d: () => pr
     })
   },
-  38424: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => Be,
-      d: () => Ee
+  38127: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => pr,
+      g: () => Kr
     });
-    const Be = 4e5,
-      fe = 2;
+    const pr = 4e5,
+      sr = 2;
 
-    function Ee(ee, Me, Pe) {
-      let [Ee, Ne] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [ee, Me], Qe = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Be, Fe = Math.min(Number.isFinite(Pe) && Pe > 0 ? Pe : 1, fe);
-      const ge = Math.max(0, Ee, ee) * Math.max(0, Ne, Me) * Fe * Fe;
-      return ge > Qe && (Fe *= Math.sqrt(Qe / ge)), [Math.max(1, Math.floor(Math.max(0, ee) * Fe)), Math.max(1, Math.floor(Math.max(0, Me) * Fe))]
+    function Kr(rr, Lr, tr) {
+      let [Kr, Cr] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [rr, Lr], br = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : pr, kr = Math.min(Number.isFinite(tr) && tr > 0 ? tr : 1, sr);
+      const Sr = Math.max(0, Kr, rr) * Math.max(0, Cr, Lr) * kr * kr;
+      return Sr > br && (kr *= Math.sqrt(br / Sr)), [Math.max(1, Math.floor(Math.max(0, rr) * kr)), Math.max(1, Math.floor(Math.max(0, Lr) * kr))]
     }
   },
-  38461: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ie,
-      c: () => Ae,
-      f: () => ae,
-      i: () => oe
+  38162: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => gr,
+      h: () => Hr,
+      i: () => Er,
+      l: () => Yr
     });
-    var Be = Pe(38468),
-      fe = Pe(8119),
-      Ee = Pe(8219),
-      Ne = Pe(38476),
-      Qe = Pe(38481),
-      Fe = Pe(38488),
-      ge = Pe(8546),
-      Ue = Pe(8685),
-      Ke = Pe(38495),
-      ke = Pe(8900),
-      ie = Pe(7970),
-      de = Pe(9159),
-      me = Pe(38504),
-      Oe = Pe(38508),
-      Re = Pe(9197),
-      ue = Pe(38514),
-      Ze = Pe(38520),
-      Se = Pe(349);
-    const re = {
-        redTeam: Ee.e,
-        blueTeam: Oe.h,
-        greenTeam: Ze.e,
-        yellowTeam: Re.f,
-        cyanTeam: Fe.d,
-        whiteTeam: ie.faPlus,
-        pinkTeam: Ue.g,
-        grayTeam: Ke.c,
-        blackTeam: me.f,
-        orangeTeam: ue.f,
-        lilacTeam: Ne.f,
-        purpleTeam: ke.f,
-        magentaTeam: Qe.h,
-        brownTeam: Be.f,
-        limeTeam: fe.faBolt,
-        lightGrayTeam: ge.f,
-        lightBlueTeam: de.g
+    var pr = tr(38170),
+      sr = tr(8210),
+      Kr = tr(8298),
+      Cr = tr(38176),
+      br = tr(38185),
+      kr = tr(38191),
+      Sr = tr(8599),
+      Rr = tr(8721),
+      Nr = tr(38200),
+      yr = tr(8928),
+      qr = tr(8069),
+      Br = tr(9181),
+      ar = tr(38203),
+      er = tr(38210),
+      Zr = tr(9208),
+      vr = tr(38213),
+      wr = tr(38217),
+      xr = tr(388);
+    const jr = {
+        redTeam: Kr.d,
+        blueTeam: er.e,
+        greenTeam: wr.f,
+        yellowTeam: Zr.i,
+        cyanTeam: kr.d,
+        whiteTeam: qr.faPlus,
+        pinkTeam: Rr.e,
+        grayTeam: Nr.g,
+        blackTeam: ar.e,
+        orangeTeam: vr.i,
+        lilacTeam: Cr.c,
+        purpleTeam: yr.g,
+        magentaTeam: br.f,
+        brownTeam: pr.d,
+        limeTeam: sr.faBolt,
+        lightGrayTeam: Sr.e,
+        lightBlueTeam: Br.f
       },
-      Ie = Object.fromEntries(Object.values(re).map((ee => [De(ee), ee])));
+      gr = Object.fromEntries(Object.values(jr).map((rr => [cr(rr), rr])));
 
-    function De(ee) {
-      return `team-${ee.iconName}`
+    function cr(rr) {
+      return `team-${rr.iconName}`
     }
-    const be = new Map;
-    for (const [we, Je] of Object.entries(re)) {
-      const ee = De(Je),
-        Me = Se.D[we];
-      Me && be.set(Me.toLowerCase(), {
-        icon: ee,
+    const lr = new Map;
+    for (const [Fr, ir] of Object.entries(jr)) {
+      const rr = cr(ir),
+        Lr = xr.P[Fr];
+      Lr && lr.set(Lr.toLowerCase(), {
+        icon: rr,
         mainRGB: "transparent",
         chatTag: [],
         nameTag: {
@@ -846,141 +846,141 @@ export const modules = {
         visible: !0
       })
     }
-    let ve = !1;
-    const ne = new Set;
+    let fr = !1;
+    const ur = new Set;
 
-    function Ae(ee) {
-      if (ee !== ve) {
-        ve = ee;
-        for (const ee of ne) ee()
+    function Hr(rr) {
+      if (rr !== fr) {
+        fr = rr;
+        for (const rr of ur) rr()
       }
     }
 
-    function ae(ee) {
-      var Me;
-      return "string" === typeof ee && ve && null !== (Me = be.get(ee.toLowerCase())) && void 0 !== Me ? Me : null
+    function Er(rr) {
+      var Lr;
+      return "string" === typeof rr && fr && null !== (Lr = lr.get(rr.toLowerCase())) && void 0 !== Lr ? Lr : null
     }
 
-    function oe(ee) {
-      return ne.add(ee), () => {
-        ne.delete(ee)
+    function Yr(rr) {
+      return ur.add(rr), () => {
+        ur.delete(rr)
       }
     }
   },
-  38450: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => fe,
-      i: () => Ne
+  38154: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => sr,
+      f: () => Cr
     });
-    var Be = Pe(9289);
+    var pr = tr(9279);
 
-    function fe(ee) {
-      const [Me, Pe, , , Be] = ee.icon;
+    function sr(rr) {
+      const [Lr, tr, , , pr] = rr.icon;
       return {
-        width: Me,
-        height: Pe,
-        path: "string" === typeof Be ? Be : Be.join(" ")
+        width: Lr,
+        height: tr,
+        path: "string" === typeof pr ? pr : pr.join(" ")
       }
     }
-    const Ee = new Map([
-      ["trophy", fe(Be.f)]
+    const Kr = new Map([
+      ["trophy", sr(pr.d)]
     ]);
 
-    function Ne(ee) {
-      var Me;
-      return null !== (Me = Ee.get(ee)) && void 0 !== Me ? Me : null
+    function Cr(rr) {
+      var Lr;
+      return null !== (Lr = Kr.get(rr)) && void 0 !== Lr ? Lr : null
     }
   },
-  10335: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => fe,
-      f: () => Ne,
-      i: () => Qe,
-      k: () => Fe
+  10293: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => sr,
+      f: () => Cr,
+      h: () => br,
+      j: () => kr
     });
-    var Be = Pe(26);
-    const fe = "touchSprintChanged";
-    let Ee = !0;
+    var pr = tr(33);
+    const sr = "touchSprintChanged";
+    let Kr = !0;
 
-    function Ne() {
-      return Ee
+    function Cr() {
+      return Kr
     }
 
-    function Qe(ee) {
-      ee !== Ee && (Ee = ee, Be.i.cU(fe, ee))
+    function br(rr) {
+      rr !== Kr && (Kr = rr, pr.l.qN(sr, rr))
     }
 
-    function Fe(ee, Me) {
-      return null !== ee && null !== Me && ee > Me
+    function kr(rr, Lr) {
+      return null !== rr && null !== Lr && rr > Lr
     }
   },
-  38534: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Ue,
-      e: () => Fe,
-      h: () => Qe,
-      l: () => ge
+  38235: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Rr,
+      e: () => kr,
+      h: () => br,
+      k: () => Sr
     });
-    var Be = Pe(2277);
-    let fe = null,
-      Ee = 0;
-    const Ne = new Set;
+    var pr = tr(2252);
+    let sr = null,
+      Kr = 0;
+    const Cr = new Set;
 
-    function Qe() {
-      return fe
+    function br() {
+      return sr
     }
 
-    function Fe() {
-      return Ee
+    function kr() {
+      return Kr
     }
 
-    function ge(ee) {
-      fe = ee, Ee++, (0, Be.c)();
-      for (const Me of Ne) Me()
+    function Sr(rr) {
+      sr = rr, Kr++, (0, pr.e)();
+      for (const Lr of Cr) Lr()
     }
 
-    function Ue(ee) {
-      Ne.add(ee)
+    function Rr(rr) {
+      Cr.add(rr)
     }
   },
-  38540: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Ne,
-      h: () => Qe
+  38242: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => Cr,
+      e: () => br
     });
-    var Be = Pe(38548);
-    let fe = null,
-      Ee = null;
+    var pr = tr(38248);
+    let sr = null,
+      Kr = null;
 
-    function Ne() {
-      return fe ??= Pe.e(78).then((() => Pe(43992))).catch((ee => {
-        throw fe = null, ee
-      })), fe
+    function Cr() {
+      return sr ??= tr.e(78).then((() => tr(43802))).catch((rr => {
+        throw sr = null, rr
+      })), sr
     }
 
-    function Qe() {
-      return Ee ??= Promise.all([Ne(), (0, Be.h)()]).then((ee => {
-        let [Me] = ee;
-        return Me
-      }), (ee => {
-        throw Ee = null, ee
-      })), Ee
+    function br() {
+      return Kr ??= Promise.all([Cr(), (0, pr.g)()]).then((rr => {
+        let [Lr] = rr;
+        return Lr
+      }), (rr => {
+        throw Kr = null, rr
+      })), Kr
     }
   },
-  38454: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => re
+  38156: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => jr
     });
-    var Be = Pe(5451),
-      fe = Pe(1433),
-      Ee = Pe(651),
-      Ne = Pe(2375),
-      Qe = Pe(38461),
-      Fe = Pe(38445);
-    const ge = 10,
-      Ue = 3,
-      Ke = 3,
-      ke = [{
+    var pr = tr(5598),
+      sr = tr(1407),
+      Kr = tr(655),
+      Cr = tr(2361),
+      br = tr(38162),
+      kr = tr(38150);
+    const Sr = 10,
+      Rr = 3,
+      Nr = 3,
+      yr = [{
         healthFraction: .25,
         colour: "#ff0000"
       }, {
@@ -990,194 +990,194 @@ export const modules = {
         healthFraction: 1,
         colour: "#00ff00"
       }],
-      ie = 64,
-      de = 69;
+      qr = 64,
+      Br = 69;
 
-    function me(ee) {
-      return "object" !== typeof ee || null === ee || Array.isArray(ee) ? void 0 : ee
+    function ar(rr) {
+      return "object" !== typeof rr || null === rr || Array.isArray(rr) ? void 0 : rr
     }
-    const Oe = new Set(Be.b);
+    const er = new Set(pr.e);
 
-    function Re(ee, Me) {
-      return "string" === typeof ee ? (0, Fe.o)(ee, Me) : Me
-    }
-
-    function ue(ee) {
-      return Re(ee.width, Ue)
+    function Zr(rr, Lr) {
+      return "string" === typeof rr ? (0, kr.r)(rr, Lr) : Lr
     }
 
-    function Ze(ee, Me) {
-      var Pe;
-      const Be = null !== (Pe = ee.applyTo) && void 0 !== Pe ? Pe : "both";
-      return "both" === Be || Be === Me
+    function vr(rr) {
+      return Zr(rr.width, Rr)
     }
 
-    function Se(ee) {
-      const Me = ue(ee);
-      return "glow" === ee.style ? Me * Ke : Math.ceil(Me / 2) + 1
+    function wr(rr, Lr) {
+      var tr;
+      const pr = null !== (tr = rr.applyTo) && void 0 !== tr ? tr : "both";
+      return "both" === pr || pr === Lr
     }
 
-    function re(ee, Me, Pe) {
-      var Be, Ue;
-      const re = null !== (Be = me(ee.info)) && void 0 !== Be ? Be : {},
-        Ie = "string" === typeof ee.name ? ee.name : "",
-        De = re.subtitle;
-      if (Array.isArray(re.content) && 0 === re.content.length && !(Array.isArray(De) && De.length > 0)) return null;
-      const be = "number" === typeof ee.hideNameSeed ? ee.hideNameSeed : null,
-        ve = "" === Ie || !0 === ee.mesh ? Ie : (0, fe.d)(Ie, !Pe.canSeeRealPlayerNames, be);
-      if (!ve && !re.content) return null;
-      const ne = "string" === typeof ee.colour ? ee.colour : "default",
-        Ae = Object.hasOwn(Ee.q, ne) ? Ee.q[ne] : void 0,
-        ae = re.content ? (0, Fe.i)(re.content, Fe.d.DEFAULT_FONT_SIZE, Pe, Ae) : [{
+    function xr(rr) {
+      const Lr = vr(rr);
+      return "glow" === rr.style ? Lr * Nr : Math.ceil(Lr / 2) + 1
+    }
+
+    function jr(rr, Lr, tr) {
+      var pr, Rr;
+      const jr = null !== (pr = ar(rr.info)) && void 0 !== pr ? pr : {},
+        gr = "string" === typeof rr.name ? rr.name : "",
+        cr = jr.subtitle;
+      if (Array.isArray(jr.content) && 0 === jr.content.length && !(Array.isArray(cr) && cr.length > 0)) return null;
+      const lr = "number" === typeof rr.hideNameSeed ? rr.hideNameSeed : null,
+        fr = "" === gr || !0 === rr.mesh ? gr : (0, sr.c)(gr, !tr.canSeeRealPlayerNames, lr);
+      if (!fr && !jr.content) return null;
+      const ur = "string" === typeof rr.colour ? rr.colour : "default",
+        Hr = Object.hasOwn(Kr.z, ur) ? Kr.z[ur] : void 0,
+        Er = jr.content ? (0, kr.h)(jr.content, kr.d.DEFAULT_FONT_SIZE, tr, Hr) : [{
           kind: "text",
-          text: ve,
-          size: Fe.d.DEFAULT_FONT_SIZE,
-          colour: Ae
+          text: fr,
+          size: kr.d.DEFAULT_FONT_SIZE,
+          colour: Hr
         }],
-        oe = [],
-        we = "boolean" === typeof ee.player ? ee.player : Array.isArray(ee.ranks),
-        Je = we ? (0, Qe.f)(re.backgroundColor) : null;
-      Je && oe.push({
+        Yr = [],
+        Fr = "boolean" === typeof rr.player ? rr.player : Array.isArray(rr.ranks),
+        ir = Fr ? (0, br.i)(jr.backgroundColor) : null;
+      ir && Yr.push({
         kind: "rank",
-        rank: Je
+        rank: ir
       });
-      for (const fe of Array.isArray(ee.ranks) ? ee.ranks : []) {
-        const ee = (0, Fe.q)(fe);
-        null !== ee && void 0 !== ee && ee.nameTag && ee.visible && oe.push({
+      for (const sr of Array.isArray(rr.ranks) ? rr.ranks : []) {
+        const rr = (0, kr.u)(sr);
+        null !== rr && void 0 !== rr && rr.nameTag && rr.visible && Yr.push({
           kind: "rank",
-          rank: ee
+          rank: rr
         })
       }
-      oe.push(...ae);
-      const Xe = we && "" !== Ie ? Pe.socialBadge(Ie) : null;
-      null !== Xe && oe.push({
+      Yr.push(...Er);
+      const nr = Fr && "" !== gr ? tr.socialBadge(gr) : null;
+      null !== nr && Yr.push({
         kind: "rank",
-        rank: Ne.g[Xe]
-      }), "number" === typeof ee.KQ && oe.push({
+        rank: Cr.k[nr]
+      }), "number" === typeof rr.gb && Yr.push({
         kind: "text",
-        text: ` ${ee.KQ}m`,
-        size: Fe.d.DEFAULT_FONT_SIZE,
+        text: ` ${rr.gb}m`,
+        size: kr.d.DEFAULT_FONT_SIZE,
         colour: "#cef3ff"
       });
-      const le = De ? (0, Fe.i)(De, Fe.d.DEFAULT_SUBTITLE_FONT_SIZE, Pe) : null,
-        Ge = "string" === typeof re.backgroundColor ? re.backgroundColor : "#22283b",
-        Ve = "string" === typeof re.subtitleBackgroundColor ? re.subtitleBackgroundColor : "#1a1e2d",
-        ye = me(re.healthbar),
-        Le = me(re.border),
-        Ce = Array.isArray(ee.effects) ? ee.effects.filter((ee => "string" === typeof ee && Oe.has(ee))) : [],
-        We = "number" === typeof ee.health ? Math.max(0, Math.min(1, ee.health)) : null,
-        Ye = (0, Fe.e)(oe, Me, Pe),
-        Te = (0, Fe.e)(null !== le && void 0 !== le ? le : [], Me, Pe),
-        xe = {
-          width: Fe.d.EFFECT_ICON_SIZE * Ce.length,
-          height: Ce.length > 0 ? Fe.d.EFFECT_ICON_SIZE : 0
+      const Dr = cr ? (0, kr.h)(cr, kr.d.DEFAULT_SUBTITLE_FONT_SIZE, tr) : null,
+        Tr = "string" === typeof jr.backgroundColor ? jr.backgroundColor : "#22283b",
+        Jr = "string" === typeof jr.subtitleBackgroundColor ? jr.subtitleBackgroundColor : "#1a1e2d",
+        Wr = ar(jr.healthbar),
+        Pr = ar(jr.border),
+        or = Array.isArray(rr.effects) ? rr.effects.filter((rr => "string" === typeof rr && er.has(rr))) : [],
+        Or = "number" === typeof rr.health ? Math.max(0, Math.min(1, rr.health)) : null,
+        Ar = (0, kr.e)(Yr, Lr, tr),
+        dr = (0, kr.e)(null !== Dr && void 0 !== Dr ? Dr : [], Lr, tr),
+        Ir = {
+          width: kr.d.EFFECT_ICON_SIZE * or.length,
+          height: or.length > 0 ? kr.d.EFFECT_ICON_SIZE : 0
         },
-        He = Le && Ze(Le, "nametag") ? Se(Le) : 0,
-        qe = Re(null === ye || void 0 === ye ? void 0 : ye.height, ge),
-        ze = Le && Ze(Le, "healthbar") ? Se(Le) : 0,
-        pe = "never" === (null !== (Ue = null === ye || void 0 === ye ? void 0 : ye.display) && void 0 !== Ue ? Ue : "onDamage") ? 0 : qe + ze,
-        ce = Math.max(xe.height, He),
-        je = Math.max(Fe.d.VERTICAL_PADDING, pe, He);
-      let se = Math.max(Ye.width, Te.width, xe.width);
-      if (Le) {
-        const ee = Se(Le) + Fe.d.HORIZONTAL_PADDING / 2;
-        se = Math.max(se, Math.max(Ye.width, Te.width) + Fe.d.HORIZONTAL_PADDING + 2 * ee)
+        Xr = Pr && wr(Pr, "nametag") ? xr(Pr) : 0,
+        Mr = Zr(null === Wr || void 0 === Wr ? void 0 : Wr.height, Sr),
+        hr = Pr && wr(Pr, "healthbar") ? xr(Pr) : 0,
+        mr = "never" === (null !== (Rr = null === Wr || void 0 === Wr ? void 0 : Wr.display) && void 0 !== Rr ? Rr : "onDamage") ? 0 : Mr + hr,
+        Gr = Math.max(Ir.height, Xr),
+        Qr = Math.max(kr.d.VERTICAL_PADDING, mr, Xr);
+      let Vr = Math.max(Ar.width, dr.width, Ir.width);
+      if (Pr) {
+        const rr = xr(Pr) + kr.d.HORIZONTAL_PADDING / 2;
+        Vr = Math.max(Vr, Math.max(Ar.width, dr.width) + kr.d.HORIZONTAL_PADDING + 2 * rr)
       }
-      const he = Ye.height + Te.height + ce + je,
-        te = Ye.width + Fe.d.HORIZONTAL_PADDING,
-        eM = Te.width + Fe.d.HORIZONTAL_PADDING,
-        MM = Math.max(te, eM),
-        PM = (se - MM) / 2,
-        BM = Math.max(xe.height, He);
+      const zr = Ar.height + dr.height + Gr + Qr,
+        Ur = Ar.width + kr.d.HORIZONTAL_PADDING,
+        rL = dr.width + kr.d.HORIZONTAL_PADDING,
+        LL = Math.max(Ur, rL),
+        tL = (Vr - LL) / 2,
+        pL = Math.max(Ir.height, Xr);
       return {
-        width: se,
-        height: he,
-        draw: ee => {
-          const Me = [];
-          if (ee.fillStyle = Ge, ee.fillRect(PM, BM, MM, Ye.height), (0, Fe.l)(oe, (se - te) / 2 + Fe.d.HORIZONTAL_PADDING / 2, BM, Ye.height, ee, Pe, Me), le) {
-            const Be = BM + Ye.height;
-            ee.fillStyle = Ve, ee.fillRect(PM, Be, MM, Te.height), (0, Fe.l)(le, (se - eM) / 2 + Fe.d.HORIZONTAL_PADDING / 2, Be, Te.height, ee, Pe, Me)
+        width: Vr,
+        height: zr,
+        draw: rr => {
+          const Lr = [];
+          if (rr.fillStyle = Tr, rr.fillRect(tL, pL, LL, Ar.height), (0, kr.o)(Yr, (Vr - Ur) / 2 + kr.d.HORIZONTAL_PADDING / 2, pL, Ar.height, rr, tr, Lr), Dr) {
+            const pr = pL + Ar.height;
+            rr.fillStyle = Jr, rr.fillRect(tL, pr, LL, dr.height), (0, kr.o)(Dr, (Vr - rL) / 2 + kr.d.HORIZONTAL_PADDING / 2, pr, dr.height, rr, tr, Lr)
           }
-          let Be = null;
-          if (null !== We) {
-            const Me = he - qe - ze;
-            null !== ye && void 0 !== ye && ye.backgroundColour && (ee.fillStyle = ye.backgroundColour, ee.fillRect(PM, Me, MM, qe)), ee.fillStyle = function(ee, Me) {
-              const Pe = null === ee || void 0 === ee ? void 0 : ee.foregroundColour;
-              if ("string" === typeof Pe) return Pe;
-              const Be = [...Array.isArray(Pe) && Pe.length > 0 ? Pe : ke].sort(((ee, Me) => ee.healthFraction - Me.healthFraction)),
-                fe = Be.find((ee => Me <= ee.healthFraction));
-              return (null !== fe && void 0 !== fe ? fe : Be[Be.length - 1]).colour
-            }(ye, We), ee.fillRect(PM, Me, Math.round(MM * We), qe), Be = {
-              x: PM,
-              y: Me,
-              width: MM,
-              height: qe
+          let pr = null;
+          if (null !== Or) {
+            const Lr = zr - Mr - hr;
+            null !== Wr && void 0 !== Wr && Wr.backgroundColour && (rr.fillStyle = Wr.backgroundColour, rr.fillRect(tL, Lr, LL, Mr)), rr.fillStyle = function(rr, Lr) {
+              const tr = null === rr || void 0 === rr ? void 0 : rr.foregroundColour;
+              if ("string" === typeof tr) return tr;
+              const pr = [...Array.isArray(tr) && tr.length > 0 ? tr : yr].sort(((rr, Lr) => rr.healthFraction - Lr.healthFraction)),
+                sr = pr.find((rr => Lr <= rr.healthFraction));
+              return (null !== sr && void 0 !== sr ? sr : pr[pr.length - 1]).colour
+            }(Wr, Or), rr.fillRect(tL, Lr, Math.round(LL * Or), Mr), pr = {
+              x: tL,
+              y: Lr,
+              width: LL,
+              height: Mr
             }
           }
-          if (Le) {
-            const Me = [];
-            Ze(Le, "nametag") && Me.push({
-              x: PM,
-              y: BM,
-              width: MM,
-              height: Ye.height + (le ? Te.height : 0)
-            }), Be && Ze(Le, "healthbar") && Me.push(Be), Me.length > 0 && function(ee, Me, Pe) {
-              const Be = ue(Me),
-                fe = Be / 2,
-                Ee = ee => ee.width > 0 && ee.height > 0,
-                Ne = Pe.map((ee => ({
-                  x: ee.x + fe,
-                  y: ee.y + fe,
-                  width: ee.width - Be,
-                  height: ee.height - Be
-                }))).filter(Ee);
-              if (0 === Ne.length) return;
-              const Qe = Me => {
-                const Pe = Me.filter(Ee);
-                if (0 !== Pe.length) {
-                  ee.beginPath();
-                  for (const Me of Pe) ee.rect(Me.x, Me.y, Me.width, Me.height);
-                  ee.stroke()
+          if (Pr) {
+            const Lr = [];
+            wr(Pr, "nametag") && Lr.push({
+              x: tL,
+              y: pL,
+              width: LL,
+              height: Ar.height + (Dr ? dr.height : 0)
+            }), pr && wr(Pr, "healthbar") && Lr.push(pr), Lr.length > 0 && function(rr, Lr, tr) {
+              const pr = vr(Lr),
+                sr = pr / 2,
+                Kr = rr => rr.width > 0 && rr.height > 0,
+                Cr = tr.map((rr => ({
+                  x: rr.x + sr,
+                  y: rr.y + sr,
+                  width: rr.width - pr,
+                  height: rr.height - pr
+                }))).filter(Kr);
+              if (0 === Cr.length) return;
+              const br = Lr => {
+                const tr = Lr.filter(Kr);
+                if (0 !== tr.length) {
+                  rr.beginPath();
+                  for (const Lr of tr) rr.rect(Lr.x, Lr.y, Lr.width, Lr.height);
+                  rr.stroke()
                 }
               };
-              if (ee.save(), ee.strokeStyle = Me.colour, ee.lineWidth = Be, ee.lineJoin = "round", "glow" === Me.style) ee.shadowColor = Me.colour, ee.shadowBlur = Be * Ke, Qe(Ne), Qe(Ne);
-              else if ("double" === Me.style) {
-                Qe(Ne);
-                const ee = Be + 2;
-                Qe(Ne.map((Me => ({
-                  x: Me.x + ee,
-                  y: Me.y + ee,
-                  width: Me.width - 2 * ee,
-                  height: Me.height - 2 * ee
+              if (rr.save(), rr.strokeStyle = Lr.colour, rr.lineWidth = pr, rr.lineJoin = "round", "glow" === Lr.style) rr.shadowColor = Lr.colour, rr.shadowBlur = pr * Nr, br(Cr), br(Cr);
+              else if ("double" === Lr.style) {
+                br(Cr);
+                const rr = pr + 2;
+                br(Cr.map((Lr => ({
+                  x: Lr.x + rr,
+                  y: Lr.y + rr,
+                  width: Lr.width - 2 * rr,
+                  height: Lr.height - 2 * rr
                 }))))
-              } else Qe(Ne);
-              ee.restore()
-            }(ee, Le, Me)
-          }(0, Fe.j)(Me, ee);
-          for (let fe = 0; fe < Ce.length; fe++) {
-            const Me = Pe.effectImage(Ce[fe]);
-            Me && (ee.imageSmoothingEnabled = !1, ee.drawImage(Me, 5 + de * fe, 5, ie, ie))
+              } else br(Cr);
+              rr.restore()
+            }(rr, Pr, Lr)
+          }(0, kr.i)(Lr, rr);
+          for (let sr = 0; sr < or.length; sr++) {
+            const Lr = tr.effectImage(or[sr]);
+            Lr && (rr.imageSmoothingEnabled = !1, rr.drawImage(Lr, 5 + Br * sr, 5, qr, qr))
           }
         }
       }
     }
   },
-  38445: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Qe,
-      e: () => re,
-      i: () => Oe,
-      j: () => be,
-      k: () => De,
-      l: () => Ie,
-      o: () => ke,
-      q: () => de
+  38150: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => br,
+      e: () => jr,
+      h: () => er,
+      i: () => lr,
+      k: () => cr,
+      o: () => gr,
+      r: () => yr,
+      u: () => Br
     });
-    var Be = Pe(651),
-      fe = Pe(340),
-      Ee = Pe(2389),
-      Ne = Pe(38450);
-    const Qe = {
+    var pr = tr(655),
+      sr = tr(375),
+      Kr = tr(2377),
+      Cr = tr(38154);
+    const br = {
         DEFAULT_FONT_SIZE: 47,
         DEFAULT_SUBTITLE_FONT_SIZE: 30,
         HORIZONTAL_PADDING: 30,
@@ -1186,625 +1186,625 @@ export const modules = {
         LINE_SPACING: 8,
         EFFECT_ICON_SIZE: 70
       },
-      Fe = 41,
-      ge = Qe.DEFAULT_FONT_SIZE + Qe.VERTICAL_PADDING / 2;
+      kr = 41,
+      Sr = br.DEFAULT_FONT_SIZE + br.VERTICAL_PADDING / 2;
 
-    function Ue(ee) {
-      return `bolder ${ee}px 'Jetbrains Mono'`
+    function Rr(rr) {
+      return `bolder ${rr}px 'Jetbrains Mono'`
     }
 
-    function Ke(ee) {
-      return "object" === typeof ee && null !== ee
+    function Nr(rr) {
+      return "object" === typeof rr && null !== rr
     }
 
-    function ke(ee, Me) {
-      const Pe = "number" === typeof ee ? ee : "string" === typeof ee ? Number(ee.replace("px", "")) : NaN;
-      return Number.isFinite(Pe) && Pe > 0 ? Pe : Me
+    function yr(rr, Lr) {
+      const tr = "number" === typeof rr ? rr : "string" === typeof rr ? Number(rr.replace("px", "")) : NaN;
+      return Number.isFinite(tr) && tr > 0 ? tr : Lr
     }
 
-    function ie(ee) {
-      return Ke(ee) ? ee : void 0
+    function qr(rr) {
+      return Nr(rr) ? rr : void 0
     }
 
-    function de(ee) {
-      const Me = "number" === typeof ee ? Be.r[ee] : ee;
-      return "string" === typeof Me && Object.hasOwn(Be.f, Me) ? Be.f[Me] : void 0
+    function Br(rr) {
+      const Lr = "number" === typeof rr ? pr.A[rr] : rr;
+      return "string" === typeof Lr && Object.hasOwn(pr.n, Lr) ? pr.n[Lr] : void 0
     }
 
-    function me(ee, Me) {
-      return "string" === typeof ee ? ee : Ke(ee) ? "string" === typeof ee.translationKey ? Me.translate(ee.translationKey, ee.params).map((ee => "string" === typeof ee ? ee : ee.icon)).join("") : "string" === typeof ee.entityName ? Me.shownPlayerName(ee.entityName) : "" : void 0 === ee || null === ee ? "" : String(ee)
+    function ar(rr, Lr) {
+      return "string" === typeof rr ? rr : Nr(rr) ? "string" === typeof rr.translationKey ? Lr.translate(rr.translationKey, rr.params).map((rr => "string" === typeof rr ? rr : rr.icon)).join("") : "string" === typeof rr.entityName ? Lr.shownPlayerName(rr.entityName) : "" : void 0 === rr || null === rr ? "" : String(rr)
     }
 
-    function Oe(ee, Me, Pe, Be) {
-      if (!Array.isArray(ee)) return [];
-      const Ee = [];
-      for (const ge of ee) {
-        var Ne, Fe;
-        if (Ke(ge) && "chatTag" in ge) {
-          Ee.push({
+    function er(rr, Lr, tr, pr) {
+      if (!Array.isArray(rr)) return [];
+      const Kr = [];
+      for (const Sr of rr) {
+        var Cr, kr;
+        if (Nr(Sr) && "chatTag" in Sr) {
+          Kr.push({
             kind: "rank",
-            rank: ge
+            rank: Sr
           });
           continue
         }
-        if (Ke(ge) && "icon" in ge && !("mainRGB" in ge)) {
-          const ee = ie(ge.style);
-          Ee.push({
+        if (Nr(Sr) && "icon" in Sr && !("mainRGB" in Sr)) {
+          const rr = qr(Sr.style);
+          Kr.push({
             kind: "icon",
-            icon: String(ge.icon),
-            size: ke(null === ee || void 0 === ee ? void 0 : ee.fontSize, Qe.DEFAULT_FONT_SIZE),
-            colour: (0, fe.rc)(ee)
+            icon: String(Sr.icon),
+            size: yr(null === rr || void 0 === rr ? void 0 : rr.fontSize, br.DEFAULT_FONT_SIZE),
+            colour: (0, sr.Tb)(rr)
           });
           continue
         }
-        if (Ke(ge) && (0, fe.Qb)(ge)) {
-          Ee.push({
+        if (Nr(Sr) && (0, sr.ub)(Sr)) {
+          Kr.push({
             kind: "text",
             text: "",
-            size: Me,
-            colour: Be
+            size: Lr,
+            colour: pr
           });
           continue
         }
-        let ee, Ue;
-        Ke(ge) && (0, fe.Nb)(ge) ? (ee = Pe.keyBindingText(String(ge.action)), Ue = ie(ge.style)) : Ke(ge) && "str" in ge ? (ee = ge.str, Ue = ie(ge.style)) : ee = ge;
-        const de = ke(null === (Ne = Ue) || void 0 === Ne ? void 0 : Ne.fontSize, Me),
-          Oe = null !== (Fe = (0, fe.rc)(Ue)) && void 0 !== Fe ? Fe : Be;
-        if (Ke(ee) && "string" === typeof ee.translationKey) {
-          const Me = Pe.translate(ee.translationKey, ee.params);
-          if (Me.some((ee => "string" !== typeof ee))) {
-            for (const ee of Me) Ee.push("string" === typeof ee ? {
+        let rr, Rr;
+        Nr(Sr) && (0, sr.tb)(Sr) ? (rr = tr.keyBindingText(String(Sr.action)), Rr = qr(Sr.style)) : Nr(Sr) && "str" in Sr ? (rr = Sr.str, Rr = qr(Sr.style)) : rr = Sr;
+        const Br = yr(null === (Cr = Rr) || void 0 === Cr ? void 0 : Cr.fontSize, Lr),
+          er = null !== (kr = (0, sr.Tb)(Rr)) && void 0 !== kr ? kr : pr;
+        if (Nr(rr) && "string" === typeof rr.translationKey) {
+          const Lr = tr.translate(rr.translationKey, rr.params);
+          if (Lr.some((rr => "string" !== typeof rr))) {
+            for (const rr of Lr) Kr.push("string" === typeof rr ? {
               kind: "text",
-              text: ee,
-              size: de,
-              colour: Oe
+              text: rr,
+              size: Br,
+              colour: er
             } : {
               kind: "icon",
-              icon: ee.icon,
-              size: de
+              icon: rr.icon,
+              size: Br
             });
             continue
           }
         }
-        Ee.push({
+        Kr.push({
           kind: "text",
-          text: me(ee, Pe),
-          size: de,
-          colour: Oe
+          text: ar(rr, tr),
+          size: Br,
+          colour: er
         })
       }
-      return Ee
+      return Kr
     }
 
-    function Re(ee) {
-      return void 0 !== ee && "rank" !== ee.kind
+    function Zr(rr) {
+      return void 0 !== rr && "rank" !== rr.kind
     }
 
-    function ue(ee, Me) {
-      const Pe = Re(ee),
-        Be = Re(Me);
-      return void 0 === ee && !Be || !Pe && void 0 === Me ? 0 : Pe !== Be ? .5 * Qe.HORIZONTAL_PADDING : 0
+    function vr(rr, Lr) {
+      const tr = Zr(rr),
+        pr = Zr(Lr);
+      return void 0 === rr && !pr || !tr && void 0 === Lr ? 0 : tr !== pr ? .5 * br.HORIZONTAL_PADDING : 0
     }
 
-    function Ze(ee) {
-      return "rank" === ee.kind ? Qe.DEFAULT_FONT_SIZE : ee.size
+    function wr(rr) {
+      return "rank" === rr.kind ? br.DEFAULT_FONT_SIZE : rr.size
     }
 
-    function Se(ee, Me, Pe) {
-      return "icon" === ee.kind ? ee.size : "rank" === ee.kind ? ee.rank.icon === Be.k ? ge * Ee.e : function(ee, Me) {
-        const Pe = Me.rankIcon(ee.rank.icon);
-        return Pe ? Fe * (Pe.width / Pe.height) : Fe
-      }(ee, Pe) + Qe.HORIZONTAL_PADDING : (Pe.glyphsShown(ee.text), Me.font = Ue(ee.size), Me.measureText(ee.text).width)
+    function xr(rr, Lr, tr) {
+      return "icon" === rr.kind ? rr.size : "rank" === rr.kind ? rr.rank.icon === pr.t ? Sr * Kr.d : function(rr, Lr) {
+        const tr = Lr.rankIcon(rr.rank.icon);
+        return tr ? kr * (tr.width / tr.height) : kr
+      }(rr, tr) + br.HORIZONTAL_PADDING : (tr.glyphsShown(rr.text), Lr.font = Rr(rr.size), Lr.measureText(rr.text).width)
     }
 
-    function re(ee, Me, Pe) {
-      if (0 === ee.length) return {
+    function jr(rr, Lr, tr) {
+      if (0 === rr.length) return {
         width: 0,
         height: 0,
         sizes: []
       };
-      let Be = 0;
-      for (const Ne of ee) Be = Math.max(Be, Ze(Ne));
-      const fe = [];
-      let Ee = ue(void 0, ee[0]);
-      for (let Ne = 0; Ne < ee.length; Ne++) {
-        const Be = Ee;
-        Ee += Se(ee[Ne], Me, Pe), Ee += ue(ee[Ne], ee[Ne + 1]), fe.push({
-          x: Be,
-          width: Ee - Be
+      let pr = 0;
+      for (const Cr of rr) pr = Math.max(pr, wr(Cr));
+      const sr = [];
+      let Kr = vr(void 0, rr[0]);
+      for (let Cr = 0; Cr < rr.length; Cr++) {
+        const pr = Kr;
+        Kr += xr(rr[Cr], Lr, tr), Kr += vr(rr[Cr], rr[Cr + 1]), sr.push({
+          x: pr,
+          width: Kr - pr
         })
       }
       return {
-        width: Ee,
-        height: Be + Qe.VERTICAL_PADDING,
-        sizes: fe
+        width: Kr,
+        height: pr + br.VERTICAL_PADDING,
+        sizes: sr
       }
     }
 
-    function Ie(ee, Me, Pe, Be, fe, Ee, Ne) {
-      Me += ue(void 0, ee[0]);
-      for (let Qe = 0; Qe < ee.length; Qe++) {
-        const Fe = De(ee[Qe], Me, Pe, Be, fe, Ee, Ne);
-        Me += 0 === Fe ? 0 : Fe + ue(ee[Qe], ee[Qe + 1])
+    function gr(rr, Lr, tr, pr, sr, Kr, Cr) {
+      Lr += vr(void 0, rr[0]);
+      for (let br = 0; br < rr.length; br++) {
+        const kr = cr(rr[br], Lr, tr, pr, sr, Kr, Cr);
+        Lr += 0 === kr ? 0 : kr + vr(rr[br], rr[br + 1])
       }
     }
 
-    function De(ee, Me, Pe, fe, Ke, ke, ie, de) {
-      var me;
-      if ("icon" === ee.kind) {
-        const Be = (0, Ne.i)(ee.icon);
-        var Oe;
-        if (Be) return function(ee, Me, Pe, Be, fe, Ee) {
-          const Ne = Be / Math.max(ee.width, ee.height);
-          ve(Ee, new Path2D(ee.path), Me + (Be - ee.width * Ne) / 2, Pe + (Be - ee.height * Ne) / 2, Ne, fe, "black")
-        }(Be, Me, Pe + Qe.VERTICAL_PADDING / 2, ee.size, null !== (Oe = ee.colour) && void 0 !== Oe ? Oe : "white", Ke), ee.size;
-        const fe = ke.iconImage(ee.icon);
-        return fe && ie.push({
-          image: fe,
-          x: Me,
-          y: Pe + Qe.VERTICAL_PADDING / 2,
-          size: ee.size
-        }), ee.size
+    function cr(rr, Lr, tr, sr, Nr, yr, qr, Br) {
+      var ar;
+      if ("icon" === rr.kind) {
+        const pr = (0, Cr.f)(rr.icon);
+        var er;
+        if (pr) return function(rr, Lr, tr, pr, sr, Kr) {
+          const Cr = pr / Math.max(rr.width, rr.height);
+          fr(Kr, new Path2D(rr.path), Lr + (pr - rr.width * Cr) / 2, tr + (pr - rr.height * Cr) / 2, Cr, sr, "black")
+        }(pr, Lr, tr + br.VERTICAL_PADDING / 2, rr.size, null !== (er = rr.colour) && void 0 !== er ? er : "white", Nr), rr.size;
+        const sr = yr.iconImage(rr.icon);
+        return sr && qr.push({
+          image: sr,
+          x: Lr,
+          y: tr + br.VERTICAL_PADDING / 2,
+          size: rr.size
+        }), rr.size
       }
-      if ("rank" === ee.kind) {
-        const Ne = null !== de && void 0 !== de ? de : Se(ee, Ke, ke);
-        return function(ee, Me, Pe, fe, Ne, Qe, Ue) {
-          var Ke, ke;
+      if ("rank" === rr.kind) {
+        const Cr = null !== Br && void 0 !== Br ? Br : xr(rr, Nr, yr);
+        return function(rr, Lr, tr, sr, Cr, br, Rr) {
+          var Nr, yr;
           const {
-            rank: ie
-          } = ee;
-          if (ie.icon === Be.k) return void(0, Ee.i)(Qe, Me, Pe + (Ne - ge) / 2, ge);
-          Qe.fillStyle = ie.mainRGB, Qe.fillRect(Me, Pe, fe, Ne);
-          const de = Ue.rankIcon(ie.icon);
-          if (!de) return;
-          const me = Fe / de.height,
-            Oe = Me + (fe - de.width * me) / 2,
-            Re = Pe + (Ne - Fe) / 2;
-          ve(Qe, new Path2D(de.path), Oe, Re, me, (null === (Ke = ie.nameTag) || void 0 === Ke ? void 0 : Ke.iconRGB) || "white", (null === (ke = ie.nameTag) || void 0 === ke ? void 0 : ke.iconShadowRGB) || "black")
-        }(ee, Me, Pe, Ne, fe, Ke, ke), Ne
+            rank: qr
+          } = rr;
+          if (qr.icon === pr.t) return void(0, Kr.g)(br, Lr, tr + (Cr - Sr) / 2, Sr);
+          br.fillStyle = qr.mainRGB, br.fillRect(Lr, tr, sr, Cr);
+          const Br = Rr.rankIcon(qr.icon);
+          if (!Br) return;
+          const ar = kr / Br.height,
+            er = Lr + (sr - Br.width * ar) / 2,
+            Zr = tr + (Cr - kr) / 2;
+          fr(br, new Path2D(Br.path), er, Zr, ar, (null === (Nr = qr.nameTag) || void 0 === Nr ? void 0 : Nr.iconRGB) || "white", (null === (yr = qr.nameTag) || void 0 === yr ? void 0 : yr.iconShadowRGB) || "black")
+        }(rr, Lr, tr, Cr, sr, Nr, yr), Cr
       }
-      if (0 === ee.text.length) return 0;
-      const Re = Ue(ee.size);
-      Ke.font = Re;
-      const ue = null !== de && void 0 !== de ? de : Ke.measureText(ee.text).width;
-      return function(ee, Me, Pe, Be, fe, Ee) {
-        const Ne = Qe.TEXT_SHADOW_WIDTH;
-        Ee.font = Be, Ee.fillStyle = "black";
-        for (const Qe of [-1, 1])
-          for (const Be of [-1, 1]) Ee.fillText(ee, Me + Ne * Qe, Pe + Ne * Be);
-        Ee.fillStyle = fe, Ee.fillText(ee, Me, Pe)
-      }(ee.text, Me, Pe + fe - Qe.VERTICAL_PADDING + 5, Re, null !== (me = ee.colour) && void 0 !== me ? me : "white", Ke), ue
+      if (0 === rr.text.length) return 0;
+      const Zr = Rr(rr.size);
+      Nr.font = Zr;
+      const vr = null !== Br && void 0 !== Br ? Br : Nr.measureText(rr.text).width;
+      return function(rr, Lr, tr, pr, sr, Kr) {
+        const Cr = br.TEXT_SHADOW_WIDTH;
+        Kr.font = pr, Kr.fillStyle = "black";
+        for (const br of [-1, 1])
+          for (const pr of [-1, 1]) Kr.fillText(rr, Lr + Cr * br, tr + Cr * pr);
+        Kr.fillStyle = sr, Kr.fillText(rr, Lr, tr)
+      }(rr.text, Lr, tr + sr - br.VERTICAL_PADDING + 5, Zr, null !== (ar = rr.colour) && void 0 !== ar ? ar : "white", Nr), vr
     }
 
-    function be(ee, Me) {
+    function lr(rr, Lr) {
       for (const {
-          image: Pe,
-          x: Be,
-          y: fe,
-          size: Ee
+          image: tr,
+          x: pr,
+          y: sr,
+          size: Kr
         }
-        of ee) Me.imageSmoothingEnabled = !1, Me.drawImage(Pe, Be, fe, Ee, Ee)
+        of rr) Lr.imageSmoothingEnabled = !1, Lr.drawImage(tr, pr, sr, Kr, Kr)
     }
 
-    function ve(ee, Me, Pe, Be, fe, Ee, Ne) {
-      const Fe = Qe.TEXT_SHADOW_WIDTH;
-      for (const Qe of [-1, 1])
-        for (const Ee of [-1, 1]) ne(ee, Me, Pe + Fe * Qe, Be + Fe * Ee, fe, Ne);
-      ne(ee, Me, Pe, Be, fe, Ee)
+    function fr(rr, Lr, tr, pr, sr, Kr, Cr) {
+      const kr = br.TEXT_SHADOW_WIDTH;
+      for (const br of [-1, 1])
+        for (const Kr of [-1, 1]) ur(rr, Lr, tr + kr * br, pr + kr * Kr, sr, Cr);
+      ur(rr, Lr, tr, pr, sr, Kr)
     }
 
-    function ne(ee, Me, Pe, Be, fe, Ee) {
-      ee.save(), ee.translate(Pe, Be), ee.scale(fe, fe), ee.fillStyle = Ee, ee.fill(Me), ee.restore()
+    function ur(rr, Lr, tr, pr, sr, Kr) {
+      rr.save(), rr.translate(tr, pr), rr.scale(sr, sr), rr.fillStyle = Kr, rr.fill(Lr), rr.restore()
     }
   },
-  38531: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => je,
-      g: () => PM,
-      k: () => He,
-      m: () => ze,
-      o: () => pe,
-      p: () => ce,
-      q: () => EM,
-      t: () => qe,
-      u: () => Te
+  38232: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => Qr,
+      i: () => tL,
+      j: () => Xr,
+      n: () => hr,
+      q: () => mr,
+      t: () => Gr,
+      v: () => KL,
+      y: () => Mr,
+      z: () => dr
     });
-    var Be = Pe(5451),
-      fe = Pe(5480),
-      Ee = Pe(36133),
-      Ne = Pe(4737),
-      Qe = Pe(4728),
-      Fe = Pe(1595),
-      ge = Pe(38433),
-      Ue = Pe(105),
-      Ke = Pe(1426),
-      ke = Pe(38461),
-      ie = Pe(38534),
-      de = Pe(38540),
-      me = Pe(9599),
-      Oe = Pe(8999),
-      Re = Pe(9176),
-      ue = Pe(9302),
-      Ze = Pe(9430),
-      Se = Pe(9452),
-      re = Pe(9472),
-      Ie = Pe(38450);
-    const De = {
-        youtube: me.h,
-        "person-military-pointing": Oe.d,
-        sparkle: Re.h,
-        user: ue.g,
-        wifi: Ze.faWifi,
-        wrench: Se.g,
-        zap: re.d,
-        ...ke.b
+    var pr = tr(5598),
+      sr = tr(5618),
+      Kr = tr(35955),
+      Cr = tr(4846),
+      br = tr(4839),
+      kr = tr(1571),
+      Sr = tr(38138),
+      Rr = tr(107),
+      Nr = tr(1399),
+      yr = tr(38162),
+      qr = tr(38235),
+      Br = tr(38242),
+      ar = tr(9587),
+      er = tr(9021),
+      Zr = tr(9198),
+      vr = tr(9290),
+      wr = tr(9423),
+      xr = tr(9444),
+      jr = tr(9455),
+      gr = tr(38154);
+    const cr = {
+        youtube: ar.f,
+        "person-military-pointing": er.e,
+        sparkle: Zr.e,
+        user: vr.f,
+        wifi: wr.faWifi,
+        wrench: xr.h,
+        zap: jr.h,
+        ...yr.e
       },
-      be = new Map(Object.entries(De).map((ee => {
-        let [Me, Pe] = ee;
-        return [Me, (0, Ie.e)(Pe)]
+      lr = new Map(Object.entries(cr).map((rr => {
+        let [Lr, tr] = rr;
+        return [Lr, (0, gr.b)(tr)]
       })));
-    let ve = !1;
-    const ne = new Set;
-    var Ae = Pe(38550);
-    const ae = "Jetbrains Mono",
-      oe = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
-      we = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
+    let fr = !1;
+    const ur = new Set;
+    var Hr = tr(38250);
+    const Er = "Jetbrains Mono",
+      Yr = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
+      Fr = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
 
-    function Je(ee) {
-      return ee.split(",").map((ee => {
-        const [Me, Pe = Me] = ee.slice(2).split("-");
-        return [parseInt(Me, 16), parseInt(Pe, 16)]
+    function ir(rr) {
+      return rr.split(",").map((rr => {
+        const [Lr, tr = Lr] = rr.slice(2).split("-");
+        return [parseInt(Lr, 16), parseInt(tr, 16)]
       }))
     }
-    const Xe = {
-        latin: Je(oe),
-        rest: Je(we)
+    const nr = {
+        latin: ir(Yr),
+        rest: ir(Fr)
       },
-      le = new RegExp(`[${Xe.rest.map((ee=>{let[Me,Pe]=ee;return`\\u{${Me.toString(16)}}-\\u{${Pe.toString(16)}}`})).join("")}]`, "u");
+      Dr = new RegExp(`[${nr.rest.map((rr=>{let[Lr,tr]=rr;return`\\u{${Lr.toString(16)}}-\\u{${tr.toString(16)}}`})).join("")}]`, "u");
 
-    function Ge(ee) {
-      return Me => {
-        console.warn(`[bloxd-wasm-client] the text font's ${ee} file did not load`, Me)
+    function Tr(rr) {
+      return Lr => {
+        console.warn(`[bloxd-wasm-client] the text font's ${rr} file did not load`, Lr)
       }
     }
-    const Ve = 397,
-      ye = 1,
-      Le = {
-        translate: ee => [ee],
-        keyBindingText: ee => ee,
+    const Jr = 397,
+      Wr = 1,
+      Pr = {
+        translate: rr => [rr],
+        keyBindingText: rr => rr,
         socialBadge: () => null,
         hiddenNames: {},
         loadsFontRest: !1
       };
-    let Ce = null,
-      We = 0,
-      Ye = "none";
+    let or = null,
+      Or = 0,
+      Ar = "none";
 
-    function Te() {
-      return We
+    function dr() {
+      return Or
     }
-    const xe = new Set;
+    const Ir = new Set;
 
-    function He(ee) {
-      return xe.add(ee), () => {
-        xe.delete(ee)
+    function Xr(rr) {
+      return Ir.add(rr), () => {
+        Ir.delete(rr)
       }
     }
 
-    function qe() {
-      We++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? Ye = "all" : "none" === Ye && (Ye = "notBoards");
-      for (const ee of xe) ee()
-    }(0, ke.i)((() => {
-      qe(!1)
-    })), (0, Fe.q)((() => {
+    function Mr() {
+      Or++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? Ar = "all" : "none" === Ar && (Ar = "notBoards");
+      for (const rr of Ir) rr()
+    }(0, yr.l)((() => {
+      Mr(!1)
+    })), (0, kr.r)((() => {
       (function() {
-        const ee = ve;
-        return ve = !1, ee
-      })() && qe(!1)
+        const rr = fr;
+        return fr = !1, rr
+      })() && Mr(!1)
     }));
-    const ze = new class {
-      constructor(ee) {
-        this.loaded = ee, this.latin = null, this.rest = null, this.restWanted = !1
+    const hr = new class {
+      constructor(rr) {
+        this.loaded = rr, this.latin = null, this.rest = null, this.restWanted = !1
       }
       load() {
         if (null === this.latin) {
-          this.latin = new FontFace(ae, `url(${(0,Ae.f)()}) format("woff2")`, {
-            unicodeRange: oe
-          }).load().then((ee => {
-            document.fonts.add(ee), this.loaded()
-          }), Ge("Latin"));
-          const ee = new FontFace(ae, `url(${(0,Ae.j)()}) format("woff2")`, {
-            unicodeRange: we,
+          this.latin = new FontFace(Er, `url(${(0,Hr.d)()}) format("woff2")`, {
+            unicodeRange: Yr
+          }).load().then((rr => {
+            document.fonts.add(rr), this.loaded()
+          }), Tr("Latin"));
+          const rr = new FontFace(Er, `url(${(0,Hr.g)()}) format("woff2")`, {
+            unicodeRange: Fr,
             display: "swap"
           });
-          document.fonts.add(ee), ee.loaded.then((() => {
+          document.fonts.add(rr), rr.loaded.then((() => {
             this.loaded()
-          }), Ge("rest")), this.rest = ee, this.restWanted && ee.load()
+          }), Tr("rest")), this.rest = rr, this.restWanted && rr.load()
         }
         return this.latin
       }
       loadRest() {
-        var ee;
-        this.restWanted || (this.restWanted = !0, null === (ee = this.rest) || void 0 === ee || ee.load())
+        var rr;
+        this.restWanted || (this.restWanted = !0, null === (rr = this.rest) || void 0 === rr || rr.load())
       }
-      async untilLoadedFor(ee) {
-        await this.load(), this.loadFor(ee), await document.fonts.load(`16px '${ae}'`, ee).catch((Me => {
-          console.warn("[bloxd-wasm-client] the text font did not load for", ee, Me)
+      async untilLoadedFor(rr) {
+        await this.load(), this.loadFor(rr), await document.fonts.load(`16px '${Er}'`, rr).catch((Lr => {
+          console.warn("[bloxd-wasm-client] the text font did not load for", rr, Lr)
         }))
       }
-      loadFor(ee) {
-        !this.restWanted && le.test(ee) && this.loadRest()
+      loadFor(rr) {
+        !this.restWanted && Dr.test(rr) && this.loadRest()
       }
-    }(qe);
+    }(Mr);
 
-    function pe(ee) {
-      Object.assign(Le, ee), Le.loadsFontRest && ze.loadRest(), qe(!1)
+    function mr(rr) {
+      Object.assign(Pr, rr), Pr.loadsFontRest && hr.loadRest(), Mr(!1)
     }
 
-    function ce(ee) {
-      ee !== Ce && (Ce = ee, qe())
+    function Gr(rr) {
+      rr !== or && (or = rr, Mr())
     }
 
-    function je(ee) {
-      if ("none" === Ye || null === ee) return;
-      ee(Ve, "all" === Ye ? 0 : ye, new Uint8Array(0)) && (Ye = "none")
+    function Qr(rr) {
+      if ("none" === Ar || null === rr) return;
+      rr(Jr, "all" === Ar ? 0 : Wr, new Uint8Array(0)) && (Ar = "none")
     }
-    const se = new Map,
-      he = new Map;
+    const Vr = new Map,
+      zr = new Map;
 
-    function te(ee, Me, Pe) {
-      var Be;
-      const fe = Pe ? `${ee}#${Pe.join(",")}` : ee,
-        Ee = se.get(fe);
-      if (Ee) return Ee.image;
-      const Ne = {
-        image: null !== (Be = he.get(fe)) && void 0 !== Be ? Be : null
+    function Ur(rr, Lr, tr) {
+      var pr;
+      const sr = tr ? `${rr}#${tr.join(",")}` : rr,
+        Kr = Vr.get(sr);
+      if (Kr) return Kr.image;
+      const Cr = {
+        image: null !== (pr = zr.get(sr)) && void 0 !== pr ? pr : null
       };
-      return se.set(fe, Ne), Me().then((async ee => {
-        if (null === ee) return null;
-        const Me = new Image;
-        Me.crossOrigin = "anonymous", Me.src = ee, await Me.decode();
-        const Be = await createImageBitmap(Me);
-        if (!Pe) return Be;
+      return Vr.set(sr, Cr), Lr().then((async rr => {
+        if (null === rr) return null;
+        const Lr = new Image;
+        Lr.crossOrigin = "anonymous", Lr.src = rr, await Lr.decode();
+        const pr = await createImageBitmap(Lr);
+        if (!tr) return pr;
         try {
-          return function(ee, Me) {
-            let [Pe, Be, fe] = Me;
-            const Ee = (0, ge.f)(ee.width, ee.height),
+          return function(rr, Lr) {
+            let [tr, pr, sr] = Lr;
+            const Kr = (0, Sr.g)(rr.width, rr.height),
               {
-                canvas: Ne
-              } = Ee;
-            return Ee.drawImage(ee, 0, 0), Ee.globalCompositeOperation = "multiply", Ee.fillStyle = `rgb(${Pe}, ${Be}, ${fe})`, Ee.fillRect(0, 0, Ne.width, Ne.height), Ee.globalCompositeOperation = "destination-in", Ee.drawImage(ee, 0, 0), Ne
-          }(Be, Pe)
+                canvas: Cr
+              } = Kr;
+            return Kr.drawImage(rr, 0, 0), Kr.globalCompositeOperation = "multiply", Kr.fillStyle = `rgb(${tr}, ${pr}, ${sr})`, Kr.fillRect(0, 0, Cr.width, Cr.height), Kr.globalCompositeOperation = "destination-in", Kr.drawImage(rr, 0, 0), Cr
+          }(pr, tr)
         } finally {
-          Be.close()
+          pr.close()
         }
-      })).then((ee => {
-        se.get(fe) === Ne && he.delete(fe), ee !== Ne.image && (Ne.image = ee, qe(!1))
-      }), (Me => {
-        console.warn(`[bloxd-wasm-client] text icon ${ee} did not load`, Me), se.get(fe) === Ne && (se.delete(fe), he.delete(fe), null !== Ne.image && qe(!1))
-      })), Ne.image
-    }(0, ie.d)((() => {
-      he.clear();
-      for (const [ee, {
-          image: Me
-        }] of se) null !== Me && he.set(ee, Me);
-      se.clear(), qe(!1)
+      })).then((rr => {
+        Vr.get(sr) === Cr && zr.delete(sr), rr !== Cr.image && (Cr.image = rr, Mr(!1))
+      }), (Lr => {
+        console.warn(`[bloxd-wasm-client] text icon ${rr} did not load`, Lr), Vr.get(sr) === Cr && (Vr.delete(sr), zr.delete(sr), null !== Cr.image && Mr(!1))
+      })), Cr.image
+    }(0, qr.d)((() => {
+      zr.clear();
+      for (const [rr, {
+          image: Lr
+        }] of Vr) null !== Lr && zr.set(rr, Lr);
+      Vr.clear(), Mr(!1)
     }));
-    const eM = new Set(Be.b),
-      MM = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
+    const rL = new Set(pr.e),
+      LL = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
 
-    function PM() {
-      (0, de.h)().catch((() => {}))
+    function tL() {
+      (0, Br.e)().catch((() => {}))
     }
 
-    function BM(ee) {
-      return eM.has(ee) ? te(`icon:${ee}`, (async () => {
-        var Me, Pe;
-        return null !== (Me = null === (Pe = (0, ie.h)()) || void 0 === Pe ? void 0 : Pe.textureUrl(ee)) && void 0 !== Me ? Me : (await (0, de.d)()).ingameIconUrl(ee)
+    function pL(rr) {
+      return rL.has(rr) ? Ur(`icon:${rr}`, (async () => {
+        var Lr, tr;
+        return null !== (Lr = null === (tr = (0, qr.h)()) || void 0 === tr ? void 0 : tr.textureUrl(rr)) && void 0 !== Lr ? Lr : (await (0, Br.b)()).ingameIconUrl(rr)
       })) : null
     }
-    let fM = "unasked";
-    const EM = {
+    let sL = "unasked";
+    const KL = {
       get canSeeRealPlayerNames() {
-        return Ue.featureFlags.canSeeRealPlayerNames
+        return Rr.featureFlags.canSeeRealPlayerNames
       },
       get canSeePlayerWrittenText() {
-        return Ue.featureFlags.canSeePlayerWrittenText
+        return Rr.featureFlags.canSeePlayerWrittenText
       },
       get localPlayerDbId() {
-        return Ce
+        return or
       },
-      shownPlayerName: ee => (0, Ke.g)(ee, Le.hiddenNames),
-      translate: (ee, Me) => {
-        const Pe = "object" === typeof Me && null !== Me ? Me : void 0;
-        return Le.translate(ee, (0, Ke.k)(Pe, Le.hiddenNames))
+      shownPlayerName: rr => (0, Nr.e)(rr, Pr.hiddenNames),
+      translate: (rr, Lr) => {
+        const tr = "object" === typeof Lr && null !== Lr ? Lr : void 0;
+        return Pr.translate(rr, (0, Nr.i)(tr, Pr.hiddenNames))
       },
-      keyBindingText: ee => Le.keyBindingText(ee),
-      socialBadge: ee => Le.socialBadge(ee, Le.hiddenNames),
-      iconImage: function(ee) {
-        if (eM.has(ee)) return BM(ee);
-        if ("unasked" === fM && (fM = "loading", (0, Qe.g)().then((() => {
-            fM = "in", qe(!1)
-          }), (ee => {
-            fM = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", ee)
-          }))), "in" !== fM) return null;
-        const Me = (0, Ne.e)(ee),
-          Pe = void 0 === Me ? void 0 : (0, Ee.itemTypeNameOf)(Me);
-        if ("Gun" === Pe) return null;
-        const Be = (0, Qe.e)(ee),
-          Fe = void 0 !== Pe && MM.has(Pe);
-        if (Fe && void 0 === Be) return null;
-        const ge = void 0 !== Me && "GrayscaleArmour" === (0, Ee.itemTypeOf)(Me) || Object.hasOwn(fe.d, ee),
-          Ue = null !== Be && void 0 !== Be ? Be : ee;
-        return te(Fe ? `block:${Ue}` : `item:${Ue}`, (async () => {
-          var ee, Me;
-          const Pe = (0, ie.h)(),
-            Be = await (0, de.h)();
-          return null !== (ee = null !== (Me = null === Pe || void 0 === Pe ? void 0 : Pe.textureUrl(Ue)) && void 0 !== Me ? Me : Be.itemSpriteUrl(Ue)) && void 0 !== ee ? ee : Fe ? null : Be.notFoundUrl()
-        }), ge ? (0, fe.h)(ee) : void 0)
+      keyBindingText: rr => Pr.keyBindingText(rr),
+      socialBadge: rr => Pr.socialBadge(rr, Pr.hiddenNames),
+      iconImage: function(rr) {
+        if (rL.has(rr)) return pL(rr);
+        if ("unasked" === sL && (sL = "loading", (0, br.f)().then((() => {
+            sL = "in", Mr(!1)
+          }), (rr => {
+            sL = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", rr)
+          }))), "in" !== sL) return null;
+        const Lr = (0, Cr.c)(rr),
+          tr = void 0 === Lr ? void 0 : (0, Kr.itemTypeNameOf)(Lr);
+        if ("Gun" === tr) return null;
+        const pr = (0, br.e)(rr),
+          kr = void 0 !== tr && LL.has(tr);
+        if (kr && void 0 === pr) return null;
+        const Sr = void 0 !== Lr && "GrayscaleArmour" === (0, Kr.itemTypeOf)(Lr) || Object.hasOwn(sr.e, rr),
+          Rr = null !== pr && void 0 !== pr ? pr : rr;
+        return Ur(kr ? `block:${Rr}` : `item:${Rr}`, (async () => {
+          var rr, Lr;
+          const tr = (0, qr.h)(),
+            pr = await (0, Br.e)();
+          return null !== (rr = null !== (Lr = null === tr || void 0 === tr ? void 0 : tr.textureUrl(Rr)) && void 0 !== Lr ? Lr : pr.itemSpriteUrl(Rr)) && void 0 !== rr ? rr : kr ? null : pr.notFoundUrl()
+        }), Sr ? (0, sr.g)(rr) : void 0)
       },
-      effectImage: BM,
-      rankIcon: function(ee) {
-        const Me = be.get(ee);
-        if (Me) return Me;
-        const Pe = (0, Fe.d)(ee, (0, Fe.k)(ee));
-        if (!Pe) return (0, Fe.h)("brands") && (0, Fe.h)("solid") ? ne.has(ee) || (ne.add(ee), console.warn(`[bloxd-wasm-client] unknown rank icon "${ee}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : ve = !0, null;
-        const Be = (0, Ie.e)(Pe);
-        return be.set(ee, Be), Be
+      effectImage: pL,
+      rankIcon: function(rr) {
+        const Lr = lr.get(rr);
+        if (Lr) return Lr;
+        const tr = (0, kr.e)(rr, (0, kr.g)(rr));
+        if (!tr) return (0, kr.f)("brands") && (0, kr.f)("solid") ? ur.has(rr) || (ur.add(rr), console.warn(`[bloxd-wasm-client] unknown rank icon "${rr}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : fr = !0, null;
+        const pr = (0, gr.b)(tr);
+        return lr.set(rr, pr), pr
       },
-      glyphsShown: ee => {
-        ze.loadFor(ee)
+      glyphsShown: rr => {
+        hr.loadFor(rr)
       }
     }
   },
-  38550: (ee, Me, Pe) => {
-    function Be() {
-      return Pe(38553)
+  38250: (rr, Lr, tr) => {
+    function pr() {
+      return tr(38254)
     }
 
-    function fe() {
-      return Pe(38562)
+    function sr() {
+      return tr(38259)
     }
 
-    function Ee(ee) {
-      return ["pl", "ru", "tr", "uk", "vi"].includes(ee)
+    function Kr(rr) {
+      return ["pl", "ru", "tr", "uk", "vi"].includes(rr)
     }
-    Pe.d(Me, {
-      d: () => Ee,
-      f: () => Be,
-      j: () => fe
+    tr.d(Lr, {
+      b: () => Kr,
+      d: () => pr,
+      g: () => sr
     })
   },
-  43922: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Te,
-      f: () => Ze,
-      j: () => je
+  43730: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => dr,
+      i: () => wr,
+      k: () => Qr
     });
-    var Be = Pe(43273),
-      fe = Pe(43926),
-      Ee = Pe(43964),
-      Ne = Pe(43932),
-      Qe = Pe(40303),
-      Fe = Pe(40307),
-      ge = Pe(40310),
-      Ue = Pe(40318),
-      Ke = Pe(39767),
-      ke = Pe(39730),
-      ie = Pe(39734),
-      de = Pe(43936),
-      me = Pe(39693),
-      Oe = Pe(39712),
-      Re = Pe(39686);
+    var pr = tr(43050),
+      sr = tr(43736),
+      Kr = tr(43779),
+      Cr = tr(43740),
+      br = tr(40057),
+      kr = tr(40065),
+      Sr = tr(40070),
+      Rr = tr(40075),
+      Nr = tr(39519),
+      yr = tr(39474),
+      qr = tr(39483),
+      Br = tr(43747),
+      ar = tr(39439),
+      er = tr(39457),
+      Zr = tr(39423);
 
-    function ue(ee, Me) {
-      return Object.assign((function(ee, Pe, Be, fe) {
-        return Me(this.featureState, ee, Pe, Be, fe)
+    function vr(rr, Lr) {
+      return Object.assign((function(rr, tr, pr, sr) {
+        return Lr(this.featureState, rr, tr, pr, sr)
       }), {
-        PK: ee
+        xN: rr
       })
     }
 
-    function Ze(ee) {
-      const Me = class extends de.b {
-          constructor(Me, Pe) {
-            const Be = (0, Oe.pb)(Me),
-              fe = Be && (0, Oe.E)(Be, ee.name);
-            for (var Ee = arguments.length, Ne = new Array(Ee > 2 ? Ee - 2 : 0), Qe = 2; Qe < Ee; Qe++) Ne[Qe - 2] = arguments[Qe];
-            super(Me, ee.name, ee.priority, fe ? fe.defines : ee.defines(...Ne), !1), this.featureState = void 0, this.featureState = Pe, this._pluginManager._addPlugin(this), this._enable(!0), (0, Oe.G)(this._material, ee, this.featureState, this._pluginDefineNames)
+    function wr(rr) {
+      const Lr = class extends Br.d {
+          constructor(Lr, tr) {
+            const pr = (0, er.db)(Lr),
+              sr = pr && (0, er.B)(pr, rr.name);
+            for (var Kr = arguments.length, Cr = new Array(Kr > 2 ? Kr - 2 : 0), br = 2; br < Kr; br++) Cr[br - 2] = arguments[br];
+            super(Lr, rr.name, rr.priority, sr ? sr.defines : rr.defines(...Cr), !1), this.featureState = void 0, this.featureState = tr, this._pluginManager._addPlugin(this), this._enable(!0), (0, er.E)(this._material, rr, this.featureState, this._pluginDefineNames)
           }
           getClassName() {
-            return ee.className
+            return rr.className
           }
-          isCompatible(ee) {
-            return ee === Re.d.GLSL || ee === Re.d.WGSL
+          isCompatible(rr) {
+            return rr === Zr.d.GLSL || rr === Zr.d.WGSL
           }
         },
-        Pe = (0, me.h)(ee);
-      for (const [Be, fe] of Object.entries(me.c)) {
-        const Ee = ee[Be];
-        if (Ee) {
-          const ee = Pe[Be];
-          Object.defineProperty(Me.prototype, fe, {
-            value: ue(Ee, ee),
+        tr = (0, ar.i)(rr);
+      for (const [pr, sr] of Object.entries(ar.d)) {
+        const Kr = rr[pr];
+        if (Kr) {
+          const rr = tr[pr];
+          Object.defineProperty(Lr.prototype, sr, {
+            value: vr(Kr, rr),
             writable: !0,
             configurable: !0
           })
         }
       }
-      return Me
+      return Lr
     }
-    class Se extends(Ze(Qe.c)) {}
-    var re = Pe(42842),
-      Ie = Pe(43939),
-      De = Pe(43944);
+    class xr extends(wr(br.c)) {}
+    var jr = tr(42601),
+      gr = tr(43750),
+      cr = tr(43759);
 
-    function be(ee, Me, Pe) {
-      return (0, De.f)(Pe, Me.urls, (() => async function(ee, Me, Pe) {
+    function lr(rr, Lr, tr) {
+      return (0, cr.i)(tr, Lr.urls, (() => async function(rr, Lr, tr) {
         const {
-          width: Be
-        } = ee[0].getSize(), fe = ee.map(((ee, Pe) => {
-          var fe;
-          const Ee = Math.round(ee.getSize().height / Be),
-            Ne = null === Me || void 0 === Me ? void 0 : Me[Pe];
+          width: pr
+        } = rr[0].getSize(), sr = rr.map(((rr, tr) => {
+          var sr;
+          const Kr = Math.round(rr.getSize().height / pr),
+            Cr = null === Lr || void 0 === Lr ? void 0 : Lr[tr];
           return {
-            pixels: Ne && Ne.byteLength === Be * Be * Ee * 4 ? Ne : null !== (fe = ve.get(ee.getInternalTexture())) && void 0 !== fe ? fe : ee._readPixelsSync(),
-            layers: Ee
+            pixels: Cr && Cr.byteLength === pr * pr * Kr * 4 ? Cr : null !== (sr = fr.get(rr.getInternalTexture())) && void 0 !== sr ? sr : rr._readPixelsSync(),
+            layers: Kr
           }
-        })), Ee = Math.min(Pe.xd().getCaps().texture2DArrayMaxLayerCount, 256), Qe = (0, De.c)(fe, Be, Ee).map((ee => {
+        })), Kr = Math.min(tr.zB().getCaps().texture2DArrayMaxLayerCount, 256), br = (0, cr.e)(sr, pr, Kr).map((rr => {
           let {
-            pixels: Me,
-            layers: fe
-          } = ee;
+            pixels: Lr,
+            layers: sr
+          } = rr;
           return {
-            atlas: new Ie.c(Me, Be, Be, fe, re.c.TEXTUREFORMAT_RGBA, Pe, !0, !1, Ne.d.NEAREST_NEAREST_MIPLINEAR),
-            layers: fe
+            atlas: new gr.e(Lr, pr, pr, sr, jr.e.TEXTUREFORMAT_RGBA, tr, !0, !1, Cr.b.NEAREST_NEAREST_MIPLINEAR),
+            layers: sr
           }
         }));
-        return ee.forEach(((ee, Me) => {
-          const Be = ee.getInternalTexture();
-          ve.has(Be) || (! function(ee, Me) {
-            const Pe = Me.createRawTexture(new Uint8Array(4), 1, 1, re.c.TEXTUREFORMAT_RGBA, !1, !1, Ne.d.NEAREST_SAMPLINGMODE);
-            ee._hardwareTexture.release(), Me.unbindAllTextures(), Pe._swapAndDie(ee, !1)
-          }(Be, Pe.xd()), ve.set(Be, fe[Me].pixels))
-        })), Qe
-      }(ee, Me.pixels, Pe)))
+        return rr.forEach(((rr, Lr) => {
+          const pr = rr.getInternalTexture();
+          fr.has(pr) || (! function(rr, Lr) {
+            const tr = Lr.createRawTexture(new Uint8Array(4), 1, 1, jr.e.TEXTUREFORMAT_RGBA, !1, !1, Cr.b.NEAREST_SAMPLINGMODE);
+            rr._hardwareTexture.release(), Lr.unbindAllTextures(), tr._swapAndDie(rr, !1)
+          }(pr, tr.zB()), fr.set(pr, sr[Lr].pixels))
+        })), br
+      }(rr, Lr.pixels, tr)))
     }
-    const ve = new WeakMap;
-    var ne = Pe(40327);
-    class Ae extends(Ze(Fe.k)) {
-      constructor(ee, Me) {
-        super(ee, Me), this.loaded = new Set, this.mirrors = void 0, this.mirrors = Me.textures.map((ee => ee.mirror)), Me.useWebGL2 && !Me.imagesPerAtlas.length && Me.textureAtlases.splice(0, Me.textureAtlases.length, ...this.mirrors.map((() => null))), this.mirrors.forEach(((ee, Me) => {
-          ee.onLoadObservable.add((ee => {
-            this.setTextureArrayData(ee, Me).catch((ee => {
-              console.error(`Failed to build the texture arrays, at atlas ${Me}`, ee)
+    const fr = new WeakMap;
+    var ur = tr(40080);
+    class Hr extends(wr(kr.i)) {
+      constructor(rr, Lr) {
+        super(rr, Lr), this.loaded = new Set, this.mirrors = void 0, this.mirrors = Lr.textures.map((rr => rr.mirror)), Lr.useWebGL2 && !Lr.imagesPerAtlas.length && Lr.textureAtlases.splice(0, Lr.textureAtlases.length, ...this.mirrors.map((() => null))), this.mirrors.forEach(((rr, Lr) => {
+          rr.onLoadObservable.add((rr => {
+            this.setTextureArrayData(rr, Lr).catch((rr => {
+              console.error(`Failed to build the texture arrays, at atlas ${Lr}`, rr)
             }))
           }))
-        })), (0, ne.i)(Me, ee.shaderLanguage)
+        })), (0, ur.h)(Lr, rr.shaderLanguage)
       }
-      async setTextureArrayData(ee, Me) {
-        const Pe = this.featureState,
+      async setTextureArrayData(rr, Lr) {
+        const tr = this.featureState,
           {
-            width: Be,
-            height: fe
-          } = ee.getSize(),
-          Ee = this._material.shaderLanguage;
-        if (!Pe.useWebGL2) return void(0, ne.f)(this._material, Pe, Me, Be, Math.round(fe / Be), Ee);
-        if (this.loaded.add(Me), this.loaded.size < this.mirrors.length) return;
-        const Ne = await be(this.mirrors, Pe.sources, this._material.oW());
-        (0, ne.e)(this._material, Pe, Ne, Be, Ee)
+            width: pr,
+            height: sr
+          } = rr.getSize(),
+          Kr = this._material.shaderLanguage;
+        if (!tr.useWebGL2) return void(0, ur.e)(this._material, tr, Lr, pr, Math.round(sr / pr), Kr);
+        if (this.loaded.add(Lr), this.loaded.size < this.mirrors.length) return;
+        const Cr = await lr(this.mirrors, tr.sources, this._material.rM());
+        (0, ur.d)(this._material, tr, Cr, pr, Kr)
       }
     }
-    var ae = Pe(43950),
-      oe = Pe(43307),
-      we = Pe(39545),
-      Je = Pe(43953),
-      Xe = Pe(43423),
-      le = Pe(43302),
-      Ge = Pe(43903),
-      Ve = Pe(39965),
-      ye = Pe(43955);
-    class Le extends ae.e {
+    var Er = tr(43761),
+      Yr = tr(43092),
+      Fr = tr(39277),
+      ir = tr(43767),
+      nr = tr(43195),
+      Dr = tr(43079),
+      Tr = tr(43712),
+      Jr = tr(39726),
+      Wr = tr(43774);
+    class Pr extends Er.e {
       getData() {
         return null
       }
@@ -1813,375 +1813,375 @@ export const modules = {
         super._rebuild()
       }
     }
-    const Ce = {
-      Mesh: Je.c,
-      TransformNode: Ge.e,
-      jU: ae.e,
-      VertexBuffer: ae.g,
-      BoundingInfo: oe.d,
-      qd: we.qd,
-      ArenaBuffer: Le,
-      SubMesh: le.e,
-      VertexData: Xe.c,
-      MirroredGeometry: ye.e,
-      meshFromArrays: ye.i,
-      plainMeshFromArrays: ye.k
+    const or = {
+      Mesh: ir.c,
+      TransformNode: Tr.e,
+      BN: Er.e,
+      VertexBuffer: Er.f,
+      BoundingInfo: Yr.b,
+      ra: Fr.ra,
+      ArenaBuffer: Pr,
+      SubMesh: Dr.e,
+      VertexData: nr.b,
+      MirroredGeometry: Wr.d,
+      meshFromArrays: Wr.h,
+      plainMeshFromArrays: Wr.i
     };
-    (0, Ve.g)(Ce);
-    var We = Pe(39804);
-    class Ye extends(Ze(Ue.i)) {
-      constructor(ee, Me) {
-        if (super(ee, Me), ee instanceof Be.StandardMaterial && Me.dirLightCount > 0) {
-          const Me = ee,
-            Pe = Me._blockDirtyMechanism;
-          Me._blockDirtyMechanism = !0, ee.disableLighting = !0, Me._blockDirtyMechanism = Pe;
-          const Be = (0, Oe.pb)(ee);
-          Be && (Be.disableLighting = !0, (0, Oe.mb)(Be))
-        }(0, We.g)(ee)
+    (0, Jr.i)(or);
+    var Or = tr(39559);
+    class Ar extends(wr(Rr.k)) {
+      constructor(rr, Lr) {
+        if (super(rr, Lr), rr instanceof pr.StandardMaterial && Lr.dirLightCount > 0) {
+          const Lr = rr,
+            tr = Lr._blockDirtyMechanism;
+          Lr._blockDirtyMechanism = !0, rr.disableLighting = !0, Lr._blockDirtyMechanism = tr;
+          const pr = (0, er.db)(rr);
+          pr && (pr.disableLighting = !0, (0, er.bb)(pr))
+        }(0, Or.i)(rr)
       }
-      dispose(ee) {
-        (0, We.i)(this._material), super.dispose(ee)
+      dispose(rr) {
+        (0, Or.l)(this._material), super.dispose(rr)
       }
     }
 
-    function Te(ee, Me) {
-      if (!(Me instanceof Be.StandardMaterial) || Me.specularTexture) return;
+    function dr(rr, Lr) {
+      if (!(Lr instanceof pr.StandardMaterial) || Lr.specularTexture) return;
       const {
-        r: Pe,
-        g: fe,
-        b: Ee
-      } = Me.specularColor;
-      0 === Pe && 0 === fe && 0 === Ee && (ee.SPECULARTERM = !1)
-    }(0, Ue.e)({
-      disableUnusedSpecularTerm: Te
+        r: tr,
+        g: sr,
+        b: Kr
+      } = Lr.specularColor;
+      0 === tr && 0 === sr && 0 === Kr && (rr.SPECULARTERM = !1)
+    }(0, Rr.g)({
+      disableUnusedSpecularTerm: dr
     });
-    var xe = Pe(39738),
-      He = Pe(39981);
-    const qe = new RegExp(`^#define ${ge.b}\\s*$`, "m");
-    class ze extends(Ze(ge.f)) {
-      constructor(ee, Me) {
-        super(ee, Me), this.Jd = !1, Me.ditherOnlyWhileFading && (He.g.add(ee), this.prewarmDitherTwins(ee))
+    var Ir = tr(39492),
+      Xr = tr(39742);
+    const Mr = new RegExp(`^#define ${Sr.c}\\s*$`, "m");
+    class hr extends(wr(Sr.h)) {
+      constructor(rr, Lr) {
+        super(rr, Lr), this.oB = !1, Lr.ditherOnlyWhileFading && (Xr.d.add(rr), this.prewarmDitherTwins(rr))
       }
-      prewarmDitherTwins(ee) {
-        const Me = new WeakSet;
-        ee.onEffectCreatedObservable.add((Pe => {
+      prewarmDitherTwins(rr) {
+        const Lr = new WeakSet;
+        rr.onEffectCreatedObservable.add((tr => {
           let {
-            effect: Be,
-            subMesh: fe
-          } = Pe;
-          if (this.featureState.prewarmingDither || Me.has(Be)) return;
-          Me.add(Be);
-          const Ee = null === fe || void 0 === fe ? void 0 : fe.getMesh();
-          Ee && !qe.test(Be.defines) && ee.oW().onAfterRenderObservable.addOnce((() => {
-            this.prewarmDither(Ee) || Me.delete(Be)
+            effect: pr,
+            subMesh: sr
+          } = tr;
+          if (this.featureState.prewarmingDither || Lr.has(pr)) return;
+          Lr.add(pr);
+          const Kr = null === sr || void 0 === sr ? void 0 : sr.getMesh();
+          Kr && !Mr.test(pr.defines) && rr.rM().onAfterRenderObservable.addOnce((() => {
+            this.prewarmDither(Kr) || Lr.delete(pr)
           }))
         }))
       }
-      prewarmDither(ee) {
-        if (this.Jd || ee.mG()) return !1;
-        const Me = new le.e(0, 0, 0, 0, 0, ee, void 0, !1, !1);
+      prewarmDither(rr) {
+        if (this.oB || rr.fn()) return !1;
+        const Lr = new Dr.e(0, 0, 0, 0, 0, rr, void 0, !1, !1);
         this.featureState.prewarmingDither = !0;
         try {
-          this._material.isReadyForSubMesh(ee, Me)
+          this._material.isReadyForSubMesh(rr, Lr)
         } finally {
           this.featureState.prewarmingDither = !1
         }
-        return null !== Me.effect
+        return null !== Lr.effect
       }
-      dispose(ee) {
-        this.Jd = !0, super.dispose(ee)
+      dispose(rr) {
+        this.oB = !0, super.dispose(rr)
       }
     }
-    class pe extends(Ze(Ke.d)) {}
-    const ce = new Map;
+    class mr extends(wr(Nr.b)) {}
+    const Gr = new Map;
 
-    function je(ee, Me) {
-      ce.set(ee, Me)
+    function Qr(rr, Lr) {
+      Gr.set(rr, Lr)
     }
-    je(Qe.c, Se), je(Fe.k, Ae), je(ge.f, ze), je(Ue.i, Ye), je(Ke.d, pe), (0, ke.c)({
-      create: (ee, Me) => {
-        const Pe = new Be.StandardMaterial(ee.name, Me);
-        return (0, xe.l)(ee, Pe), Pe.detailMap._pluginDefineNames
+    Qr(br.c, xr), Qr(kr.i, Hr), Qr(Sr.h, hr), Qr(Rr.k, Ar), Qr(Nr.b, mr), (0, yr.e)({
+      create: (rr, Lr) => {
+        const tr = new pr.StandardMaterial(rr.name, Lr);
+        return (0, Ir.l)(rr, tr), tr.detailMap._pluginDefineNames
       },
-      write: (ee, Me, Pe) => {
-        (0, xe.Q)(ee.mirror, Me, Pe)
+      write: (rr, Lr, tr) => {
+        (0, Ir.P)(rr.mirror, Lr, tr)
       },
-      addFeature: (ee, Me, Pe) => {
-        const Be = ce.get(Me.feature);
-        if (!Be) throw new Error(`${Me.feature.name} has no plugin class (registerPluginClass)`);
-        new Be(ee.mirror, Me.state, ...Pe)
+      addFeature: (rr, Lr, tr) => {
+        const pr = Gr.get(Lr.feature);
+        if (!pr) throw new Error(`${Lr.feature.name} has no plugin class (registerPluginClass)`);
+        new pr(rr.mirror, Lr.state, ...tr)
       },
-      texture: (ee, Me, Pe) => {
+      texture: (rr, Lr, tr) => {
         let {
-          url: Be,
-          noMipmap: fe,
-          invertY: Ee,
-          samplingMode: Qe,
-          data: Fe,
-          sets: ge
-        } = Pe;
-        if (!Fe) {
-          const Pe = new Ne.d(Be, Me, fe, Ee, Qe);
-          return Object.assign(Pe, ge), void(0, ie.A)(ee, Pe)
+          url: pr,
+          noMipmap: sr,
+          invertY: Kr,
+          samplingMode: br,
+          data: kr,
+          sets: Sr
+        } = tr;
+        if (!kr) {
+          const tr = new Cr.b(pr, Lr, sr, Kr, br);
+          return Object.assign(tr, Sr), void(0, qr.G)(rr, tr)
         }
-        const Ue = {},
-          Ke = new Promise(((ee, Me) => {
-            Ue.onLoad = ee, Ue.onError = (ee, Pe) => {
-              Me(new Error(`${Fe.context}: ${(null===Pe||void 0===Pe?void 0:Pe.message)||ee||"Failed to load texture"}`))
+        const Rr = {},
+          Nr = new Promise(((rr, Lr) => {
+            Rr.onLoad = rr, Rr.onError = (rr, tr) => {
+              Lr(new Error(`${kr.context}: ${(null===tr||void 0===tr?void 0:tr.message)||rr||"Failed to load texture"}`))
             }
           })),
           {
-            mimeType: ke,
-            bytes: de,
-            label: me
-          } = Fe,
-          Oe = {
-            noMipmap: fe,
+            mimeType: yr,
+            bytes: Br,
+            label: ar
+          } = kr,
+          er = {
+            noMipmap: sr,
             invertY: !1,
-            samplingMode: Qe,
-            ...Ue,
-            mimeType: ke,
+            samplingMode: br,
+            ...Rr,
+            mimeType: yr,
             loaderOptions: void 0,
             useSRGBBuffer: !1
           },
-          Re = new Ne.d(null, Me, Oe);
-        xe.o.set(Re, Ke), Object.assign(Re, ge), Re.updateURL(Be, de);
-        const ue = Re.getInternalTexture();
-        ue && (ue.label = me), ee.uvSet = Re.coordinatesIndex, ee.matrix.set((0, xe.J)(Re)), (0, ie.A)(ee, Re)
+          Zr = new Cr.b(null, Lr, er);
+        Ir.p.set(Zr, Nr), Object.assign(Zr, Sr), Zr.updateURL(pr, Br);
+        const vr = Zr.getInternalTexture();
+        vr && (vr.label = ar), rr.uvSet = Zr.coordinatesIndex, rr.matrix.set((0, Ir.G)(Zr)), (0, qr.G)(rr, Zr)
       },
-      cube: (ee, Me, Pe) => {
+      cube: (rr, Lr, tr) => {
         let {
-          rootUrl: Be,
-          files: Ee,
-          noMipmap: Qe,
-          luminance: Fe
-        } = Pe;
+          rootUrl: pr,
+          files: Kr,
+          noMipmap: br,
+          luminance: kr
+        } = tr;
         const {
-          samplingMode: ge
-        } = ee.sampler, Ue = ge === (0, ie.t)(Qe) ? null : () => {
-          (0, xe.F)(Ke, ge)
-        }, Ke = new fe.d(Be, Me, null, Qe, Ee, Ue, null, (0, ie.r)(Fe));
-        Ke.coordinatesMode = Ne.d.SKYBOX_MODE, (0, ie.A)(ee, Ke)
+          samplingMode: Sr
+        } = rr.sampler, Rr = Sr === (0, qr.w)(br) ? null : () => {
+          (0, Ir.F)(Nr, Sr)
+        }, Nr = new sr.b(pr, Lr, null, br, Kr, Rr, null, (0, qr.s)(kr));
+        Nr.coordinatesMode = Cr.b.SKYBOX_MODE, (0, qr.G)(rr, Nr)
       },
-      canvas: (ee, Me, Pe) => {
+      canvas: (rr, Lr, tr) => {
         let {
-          width: Be,
-          height: fe,
-          mipmaps: Qe,
-          samplingMode: Fe,
-          hasAlpha: ge = !1,
-          wrap: Ue = Ne.d.CLAMP_ADDRESSMODE
-        } = Pe;
-        const Ke = new Ee.d(Me, {
-          width: Be,
-          height: fe
-        }, ee, Qe, Fe);
-        Ke.hasAlpha = ge, Ke.wrapU = Ue, Ke.wrapV = Ue;
-        const ke = (0, xe.w)(Ke);
-        return (0, xe.x)(ke, Ke), ke
+          width: pr,
+          height: sr,
+          mipmaps: br,
+          samplingMode: kr,
+          hasAlpha: Sr = !1,
+          wrap: Rr = Cr.b.CLAMP_ADDRESSMODE
+        } = tr;
+        const Nr = new Kr.b(Lr, {
+          width: pr,
+          height: sr
+        }, rr, br, kr);
+        Nr.hasAlpha = Sr, Nr.wrapU = Rr, Nr.wrapV = Rr;
+        const yr = (0, Ir.u)(Nr);
+        return (0, Ir.x)(yr, Nr), yr
       }
     })
   },
-  43955: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Ue,
-      i: () => Ke,
-      k: () => ke
+  43774: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Rr,
+      h: () => Nr,
+      i: () => yr
     });
-    var Be = Pe(43950),
-      fe = Pe(43080),
-      Ee = Pe(43307),
-      Ne = Pe(43428),
-      Qe = Pe(43953),
-      Fe = Pe(43423),
-      ge = Pe(39849);
-    class Ue extends Ne.b {
+    var pr = tr(43761),
+      sr = tr(42830),
+      Kr = tr(43092),
+      Cr = tr(43197),
+      br = tr(43767),
+      kr = tr(43195),
+      Sr = tr(39610);
+    class Rr extends Cr.b {
       constructor() {
-        super(...arguments), this.model = null, this.onGeometryUpdated = (ee, Me) => {
-          this.releaseUnlessInstanced(Me)
+        super(...arguments), this.model = null, this.onGeometryUpdated = (rr, Lr) => {
+          this.releaseUnlessInstanced(Lr)
         }, this.onLinked = null
       }
-      link(ee) {
-        var Me;
-        (0, ge.m)(ee), this.model = ee, null === (Me = this.onLinked) || void 0 === Me || Me.call(this, ee)
+      link(rr) {
+        var Lr;
+        (0, Sr.r)(rr), this.model = rr, null === (Lr = this.onLinked) || void 0 === Lr || Lr.call(this, rr)
       }
       relink() {
         this.release();
-        const ee = [];
-        for (const fe of Object.values(this._vertexBuffers))
-          if (!fe.getIsInstanced()) {
+        const rr = [];
+        for (const sr of Object.values(this._vertexBuffers))
+          if (!sr.getIsInstanced()) {
             const {
-              byteOffset: Me,
-              byteStride: Pe,
-              type: Be,
-              normalized: Ee
-            } = fe;
-            ee.push({
-              kind: fe.getKind(),
-              data: fe.getData(),
-              offset: Me,
-              stride: Pe,
-              components: fe.getSize(),
-              glType: Be,
-              isNormalized: Ee
+              byteOffset: Lr,
+              byteStride: tr,
+              type: pr,
+              normalized: Kr
+            } = sr;
+            rr.push({
+              kind: sr.getKind(),
+              data: sr.getData(),
+              offset: Lr,
+              stride: tr,
+              components: sr.getSize(),
+              glType: pr,
+              isNormalized: Kr
             })
-          } const Me = this._indices.length ? this._indices : null,
+          } const Lr = this._indices.length ? this._indices : null,
           {
-            minimum: Pe,
-            maximum: Be
+            minimum: tr,
+            maximum: pr
           } = this.extend;
-        this.link(new ge.f(ee, Me, this.getTotalVertices(), new Float64Array(Pe.GEe()), new Float64Array(Be.GEe())))
+        this.link(new Sr.i(rr, Lr, this.getTotalVertices(), new Float64Array(tr.VKr()), new Float64Array(pr.VKr())))
       }
-      copy(ee) {
-        if (!this.model) return super.copy(ee);
-        const Me = new Ue(ee, this.oW()),
-          Pe = this.VEe(void 0, !0);
-        Pe && Me.setIndices(Pe);
-        let Ne = !1;
-        for (const Ee in this._vertexBuffers) {
-          const ee = this._vertexBuffers[Ee],
-            Pe = ee.getData();
-          if (!Pe) continue;
-          const Qe = ee.getSize(),
+      copy(rr) {
+        if (!this.model) return super.copy(rr);
+        const Lr = new Rr(rr, this.rM()),
+          tr = this.zKr(void 0, !0);
+        tr && Lr.setIndices(tr);
+        let Cr = !1;
+        for (const Kr in this._vertexBuffers) {
+          const rr = this._vertexBuffers[Kr],
+            tr = rr.getData();
+          if (!tr) continue;
+          const br = rr.getSize(),
             {
-              type: Fe,
-              byteOffset: ge,
-              byteStride: Ue,
-              normalized: Ke
-            } = ee;
-          Ne ||= ee.isUpdatable();
-          const ke = ee.getIsInstanced() ? (Pe instanceof Array ? 4 * Pe.length : Pe.byteLength) / Ue : this.getTotalVertices(),
-            ie = (0, fe.r)(Pe, Qe, Fe, ge, Ue, ke, !0),
-            de = {
-              updatable: ee.isUpdatable(),
-              stride: Qe,
-              type: Fe,
-              normalized: Ke,
+              type: kr,
+              byteOffset: Sr,
+              byteStride: Rr,
+              normalized: Nr
+            } = rr;
+          Cr ||= rr.isUpdatable();
+          const yr = rr.getIsInstanced() ? (tr instanceof Array ? 4 * tr.length : tr.byteLength) / Rr : this.getTotalVertices(),
+            qr = (0, sr.v)(tr, br, kr, Sr, Rr, yr, !0),
+            Br = {
+              updatable: rr.isUpdatable(),
+              stride: br,
+              type: kr,
+              normalized: Nr,
               takeBufferOwnership: !0,
-              instanced: ee.getIsInstanced()
+              instanced: rr.getIsInstanced()
             };
-          Me.setVerticesBuffer(new Be.g(this.xd(), ie, Ee, de), ke)
+          Lr.setVerticesBuffer(new pr.f(this.zB(), qr, Kr, Br), yr)
         }
-        return Me._updatable = Ne, Me._boundingInfo = new Ee.d(this.extend.minimum, this.extend.maximum), Me.relink(), Me
+        return Lr._updatable = Cr, Lr._boundingInfo = new Kr.b(this.extend.minimum, this.extend.maximum), Lr.relink(), Lr
       }
-      static mergeMeshes(ee, Me, Pe, Be, fe, Ee) {
-        const Fe = ee[0].oW(),
-          ge = new Qe.c(ee[0].name + "_merged", Fe),
-          Ke = new Ue(Ne.b.RandomId(), Fe, void 0, !1, ge);
+      static mergeMeshes(rr, Lr, tr, pr, sr, Kr) {
+        const kr = rr[0].rM(),
+          Sr = new br.c(rr[0].name + "_merged", kr),
+          Nr = new Rr(Cr.b.RandomId(), kr, void 0, !1, Sr);
         try {
-          if (!Qe.c.MergeMeshes(ee, Me, Pe, ge, fe, Ee)) return ge.dispose(), null
-        } catch (ke) {
-          throw ge.dispose(), ke
+          if (!br.c.MergeMeshes(rr, Lr, tr, Sr, sr, Kr)) return Sr.dispose(), null
+        } catch (yr) {
+          throw Sr.dispose(), yr
         }
-        return Ke.relink(), ge
+        return Nr.relink(), Sr
       }
-      removeVerticesData(ee) {
-        this.releaseUnlessInstanced(ee), super.removeVerticesData(ee)
+      removeVerticesData(rr) {
+        this.releaseUnlessInstanced(rr), super.removeVerticesData(rr)
       }
       dispose() {
         this.release(), super.dispose()
       }
-      releaseUnlessInstanced(ee) {
-        var Me;
-        ee && null !== (Me = this.getVertexBuffer(ee)) && void 0 !== Me && Me.getIsInstanced() || this.release()
+      releaseUnlessInstanced(rr) {
+        var Lr;
+        rr && null !== (Lr = this.getVertexBuffer(rr)) && void 0 !== Lr && Lr.getIsInstanced() || this.release()
       }
       release() {
-        this.model && ((0, ge.t)(this.model), this.model = null)
+        this.model && ((0, Sr.B)(this.model), this.model = null)
       }
     }
 
-    function Ke(ee, Me, Pe) {
-      let Be = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new Qe.c(ee, Pe);
-      const fe = (0, ge.k)(Me),
+    function Nr(rr, Lr, tr) {
+      let pr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new br.c(rr, tr);
+      const sr = (0, Sr.n)(Lr),
         {
-          positions: Ee,
-          normals: Ke,
-          uvs: ke,
-          indices: ie,
-          named: de = {}
-        } = Me,
-        me = new Fe.c;
-      me.positions = Ee, me.normals = null !== Ke && void 0 !== Ke ? Ke : null, me.uvs = null !== ke && void 0 !== ke ? ke : null, me.indices = ie;
-      const Oe = new Ue(Ne.b.RandomId(), Pe, me, !1, Be);
+          positions: Kr,
+          normals: Nr,
+          uvs: yr,
+          indices: qr,
+          named: Br = {}
+        } = Lr,
+        ar = new kr.b;
+      ar.positions = Kr, ar.normals = null !== Nr && void 0 !== Nr ? Nr : null, ar.uvs = null !== yr && void 0 !== yr ? yr : null, ar.indices = qr;
+      const er = new Rr(Cr.b.RandomId(), tr, ar, !1, pr);
       for (const {
-          kind: Ne,
-          components: Qe
+          kind: Cr,
+          components: br
         }
-        of fe.vertexAttributes) Ne in de && Be.setVerticesData(Ne, de[Ne], !1, Qe);
-      return Oe.link(fe), Be
+        of sr.vertexAttributes) Cr in Br && pr.setVerticesData(Cr, Br[Cr], !1, br);
+      return er.link(sr), pr
     }
 
-    function ke(ee, Me, Pe) {
-      let Be = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const fe = new Qe.c(ee, Pe),
+    function yr(rr, Lr, tr) {
+      let pr = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const sr = new br.c(rr, tr),
         {
-          positions: Ee,
-          normals: Ne,
-          uvs: ge,
-          indices: Ue
-        } = Me;
-      return Object.assign(new Fe.c, {
-        positions: Ee,
-        normals: Ne,
-        uvs: ge,
-        indices: Ue
-      }).applyToMesh(fe, Be), fe
+          positions: Kr,
+          normals: Cr,
+          uvs: Sr,
+          indices: Rr
+        } = Lr;
+      return Object.assign(new kr.b, {
+        positions: Kr,
+        normals: Cr,
+        uvs: Sr,
+        indices: Rr
+      }).applyToMesh(sr, pr), sr
     }
   },
-  43944: (ee, Me, Pe) => {
-    function Be(ee, Me, Pe) {
-      const Be = Me * Me * 4,
-        fe = ee[0].layers,
-        Ee = fe * (ee.length - 1) + ee[ee.length - 1].layers,
-        Ne = new Uint8Array(Ee * Be);
-      ee.forEach(((Me, Pe) => {
-        const Ee = Pe + 1 < ee.length ? Math.min(Me.layers, fe) : Me.layers;
-        Ne.set(new Uint8Array(Me.pixels.buffer, Me.pixels.byteOffset, Ee * Be), Pe * fe * Be)
+  43759: (rr, Lr, tr) => {
+    function pr(rr, Lr, tr) {
+      const pr = Lr * Lr * 4,
+        sr = rr[0].layers,
+        Kr = sr * (rr.length - 1) + rr[rr.length - 1].layers,
+        Cr = new Uint8Array(Kr * pr);
+      rr.forEach(((Lr, tr) => {
+        const Kr = tr + 1 < rr.length ? Math.min(Lr.layers, sr) : Lr.layers;
+        Cr.set(new Uint8Array(Lr.pixels.buffer, Lr.pixels.byteOffset, Kr * pr), tr * sr * pr)
       }));
-      const Qe = Math.max(1, Math.min(Ee, Pe || Ee));
-      if (Qe === Ee) return [{
-        pixels: Ne,
-        layers: Ee
+      const br = Math.max(1, Math.min(Kr, tr || Kr));
+      if (br === Kr) return [{
+        pixels: Cr,
+        layers: Kr
       }];
-      const Fe = [];
-      for (let ge = 0; ge < Ee; ge += Qe) {
-        const ee = Math.min(Ee, ge + Qe);
-        Fe.push({
-          pixels: Ne.slice(ge * Be, ee * Be),
-          layers: ee - ge
+      const kr = [];
+      for (let Sr = 0; Sr < Kr; Sr += br) {
+        const rr = Math.min(Kr, Sr + br);
+        kr.push({
+          pixels: Cr.slice(Sr * pr, rr * pr),
+          layers: rr - Sr
         })
       }
-      return Fe
+      return kr
     }
-    Pe.d(Me, {
-      c: () => Be,
-      f: () => Ee
+    tr.d(Lr, {
+      e: () => pr,
+      i: () => Kr
     });
-    const fe = new WeakMap;
+    const sr = new WeakMap;
 
-    function Ee(ee, Me, Pe) {
-      var Be, Ee;
-      const Ne = null !== (Be = fe.get(ee)) && void 0 !== Be ? Be : new Map;
-      fe.set(ee, Ne);
-      const Qe = null !== (Ee = Ne.get(Me[0])) && void 0 !== Ee ? Ee : [];
-      Ne.set(Me[0], Qe);
-      const Fe = Qe.find((ee => ee.urls.length === Me.length && ee.urls.every(((ee, Pe) => ee === Me[Pe]))));
-      if (Fe) return Fe.built;
-      const ge = {
-        urls: [...Me],
-        built: Pe()
+    function Kr(rr, Lr, tr) {
+      var pr, Kr;
+      const Cr = null !== (pr = sr.get(rr)) && void 0 !== pr ? pr : new Map;
+      sr.set(rr, Cr);
+      const br = null !== (Kr = Cr.get(Lr[0])) && void 0 !== Kr ? Kr : [];
+      Cr.set(Lr[0], br);
+      const kr = br.find((rr => rr.urls.length === Lr.length && rr.urls.every(((rr, tr) => rr === Lr[tr]))));
+      if (kr) return kr.built;
+      const Sr = {
+        urls: [...Lr],
+        built: tr()
       };
-      return Qe.push(ge), ge.built.catch((() => {
-        Qe.splice(Qe.indexOf(ge), 1)
-      })), ge.built
+      return br.push(Sr), Sr.built.catch((() => {
+        br.splice(br.indexOf(Sr), 1)
+      })), Sr.built
     }
   },
-  38553: (ee, Me, Pe) => {
-    ee.exports = Pe.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  38254: (rr, Lr, tr) => {
+    rr.exports = tr.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
   },
-  38562: (ee, Me, Pe) => {
-    ee.exports = Pe.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
+  38259: (rr, Lr, tr) => {
+    rr.exports = tr.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

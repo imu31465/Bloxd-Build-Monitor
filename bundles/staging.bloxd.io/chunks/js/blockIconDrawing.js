@@ -1,212 +1,212 @@
 export const id = 2;
 export const ids = [2];
 export const modules = {
-  38925: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      drawBlockIcon: () => Ze,
-      drawBlockIconUrl: () => Se,
-      getDrawnBlockIcon: () => ue,
-      resetBlockIconDrawingForTests: () => me
+  38649: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      drawBlockIcon: () => wr,
+      drawBlockIconUrl: () => xr,
+      getDrawnBlockIcon: () => vr,
+      resetBlockIconDrawingForTests: () => ar
     });
-    var Be = Pe(38929);
-    const fe = {
+    var pr = tr(38653);
+    const sr = {
         boxes: [
           [0, 0, 0, 1, 1, 1]
         ],
         cropFaces: !1
       },
-      Ee = {
+      Kr = {
         boxes: [
           [0, 0, 0, 1, .5, 1]
         ],
         cropFaces: !1
       },
-      Ne = {
+      Cr = {
         boxes: [
           [0, 0, 0, 1, .5, 1],
           [0, .5, 0, .5, 1, 1]
         ],
         cropFaces: !0
       };
-    const Qe = 1e-6;
+    const br = 1e-6;
 
-    function Fe(ee, Me, Pe, Be) {
+    function kr(rr, Lr, tr, pr) {
       let {
-        origin: fe,
-        across: Ee,
-        down: Ne,
-        texture: Fe,
-        rect: [ge, Ue, Ke, ke],
-        shade: ie
-      } = Be;
-      const de = Ee.x * Ne.y - Ee.y * Ne.x;
-      if (Math.abs(de) < 1e-9) return;
-      const me = [fe.x, fe.x + Ee.x, fe.x + Ne.x, fe.x + Ee.x + Ne.x],
-        Oe = [fe.y, fe.y + Ee.y, fe.y + Ne.y, fe.y + Ee.y + Ne.y],
-        Re = Math.max(0, Math.floor(Math.min(...me))),
-        ue = Math.min(Pe - 1, Math.ceil(Math.max(...me))),
-        Ze = Math.max(0, Math.floor(Math.min(...Oe))),
-        Se = Math.min(Pe - 1, Math.ceil(Math.max(...Oe)));
-      for (let re = Ze; re <= Se; re++)
-        for (let Be = Re; Be <= ue; Be++) {
-          const me = Be + .5 - fe.x,
-            Oe = re + .5 - fe.y,
-            Re = (me * Ne.y - Oe * Ne.x) / de,
-            ue = (Ee.x * Oe - Ee.y * me) / de;
-          if (Re < -Qe || Re > 1 + Qe || ue < -Qe || ue > 1 + Qe) continue;
-          const Ze = re * Pe + Be;
-          Me[Ze] = 1;
-          const Se = ge + Math.min(Math.max(Re, 0), 1) * (Ke - ge),
-            Ie = Ue + Math.min(Math.max(ue, 0), 1) * (ke - Ue),
-            De = Math.min(Fe.width - 1, Math.floor(Se * Fe.width)),
-            be = 4 * (Math.min(Fe.height - 1, Math.floor(Ie * Fe.height)) * Fe.width + De),
-            ve = Fe.pixels[be + 3] / 255;
-          if (0 === ve) continue;
-          const ne = 4 * Ze,
-            Ae = ee[ne + 3] / 255 * (1 - ve),
-            ae = ve + Ae;
-          for (let Me = 0; Me < 3; Me++) ee[ne + Me] = (Fe.pixels[be + Me] * ie * ve + ee[ne + Me] * Ae) / ae;
-          ee[ne + 3] = 255 * ae
+        origin: sr,
+        across: Kr,
+        down: Cr,
+        texture: kr,
+        rect: [Sr, Rr, Nr, yr],
+        shade: qr
+      } = pr;
+      const Br = Kr.x * Cr.y - Kr.y * Cr.x;
+      if (Math.abs(Br) < 1e-9) return;
+      const ar = [sr.x, sr.x + Kr.x, sr.x + Cr.x, sr.x + Kr.x + Cr.x],
+        er = [sr.y, sr.y + Kr.y, sr.y + Cr.y, sr.y + Kr.y + Cr.y],
+        Zr = Math.max(0, Math.floor(Math.min(...ar))),
+        vr = Math.min(tr - 1, Math.ceil(Math.max(...ar))),
+        wr = Math.max(0, Math.floor(Math.min(...er))),
+        xr = Math.min(tr - 1, Math.ceil(Math.max(...er)));
+      for (let jr = wr; jr <= xr; jr++)
+        for (let pr = Zr; pr <= vr; pr++) {
+          const ar = pr + .5 - sr.x,
+            er = jr + .5 - sr.y,
+            Zr = (ar * Cr.y - er * Cr.x) / Br,
+            vr = (Kr.x * er - Kr.y * ar) / Br;
+          if (Zr < -br || Zr > 1 + br || vr < -br || vr > 1 + br) continue;
+          const wr = jr * tr + pr;
+          Lr[wr] = 1;
+          const xr = Sr + Math.min(Math.max(Zr, 0), 1) * (Nr - Sr),
+            gr = Rr + Math.min(Math.max(vr, 0), 1) * (yr - Rr),
+            cr = Math.min(kr.width - 1, Math.floor(xr * kr.width)),
+            lr = 4 * (Math.min(kr.height - 1, Math.floor(gr * kr.height)) * kr.width + cr),
+            fr = kr.pixels[lr + 3] / 255;
+          if (0 === fr) continue;
+          const ur = 4 * wr,
+            Hr = rr[ur + 3] / 255 * (1 - fr),
+            Er = fr + Hr;
+          for (let Lr = 0; Lr < 3; Lr++) rr[ur + Lr] = (kr.pixels[lr + Lr] * qr * fr + rr[ur + Lr] * Hr) / Er;
+          rr[ur + 3] = 255 * Er
         }
     }
-    var ge = Pe(38933),
-      Ue = Pe(35948);
-    const Ke = new Map,
-      ke = new Map,
-      ie = new Map,
-      de = new Map;
+    var Sr = tr(38659),
+      Rr = tr(35794);
+    const Nr = new Map,
+      yr = new Map,
+      qr = new Map,
+      Br = new Map;
 
-    function me() {
-      Ke.clear(), ke.clear(), ie.clear(), de.clear()
+    function ar() {
+      Nr.clear(), yr.clear(), qr.clear(), Br.clear()
     }
 
-    function Oe(ee, Me, Pe) {
-      return `${Me}|${Pe}|${ee}`
+    function er(rr, Lr, tr) {
+      return `${Lr}|${tr}|${rr}`
     }
 
-    function Re(ee, Me, Pe) {
-      let Be = ee.get(Me);
-      return void 0 === Be && (Be = Pe().catch((Pe => {
-        throw ee.delete(Me), Pe
-      })), ee.set(Me, Be)), Be
+    function Zr(rr, Lr, tr) {
+      let pr = rr.get(Lr);
+      return void 0 === pr && (pr = tr().catch((tr => {
+        throw rr.delete(Lr), tr
+      })), rr.set(Lr, pr)), pr
     }
 
-    function ue(ee, Me) {
-      let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      return ke.get(Oe(ee, Me, Pe))
+    function vr(rr, Lr) {
+      let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return yr.get(er(rr, Lr, tr))
     }
 
-    function Ze(ee, Me, Pe, Be) {
-      const fe = Oe(ee, Me, Pe);
-      return Re(Ke, fe, (async () => {
-        const Ee = await re(Be(ee), Me, Pe);
-        return ke.set(fe, Ee), Ee
+    function wr(rr, Lr, tr, pr) {
+      const sr = er(rr, Lr, tr);
+      return Zr(Nr, sr, (async () => {
+        const Kr = await jr(pr(rr), Lr, tr);
+        return yr.set(sr, Kr), Kr
       }))
     }
 
-    function Se(ee, Me, Pe, Be) {
-      return Re(ie, Oe(ee, Me, Pe), (async () => {
-        const fe = Be(ee),
-          Ee = await (0, ge.d)(fe, Me, Pe);
-        if (null !== Ee) return Ee;
-        const Ne = await re(fe, Me, Pe);
-        return (0, Ue.p)("encodeMs", (() => Ne.toDataURL()))
+    function xr(rr, Lr, tr, pr) {
+      return Zr(qr, er(rr, Lr, tr), (async () => {
+        const sr = pr(rr),
+          Kr = await (0, Sr.b)(sr, Lr, tr);
+        if (null !== Kr) return Kr;
+        const Cr = await jr(sr, Lr, tr);
+        return (0, Rr.m)("encodeMs", (() => Cr.toDataURL()))
       }))
     }
-    async function re(ee, Me, Pe) {
+    async function jr(rr, Lr, tr) {
       let {
-        top: Qe,
-        left: ge,
-        right: Ke,
-        itemType: ke
-      } = ee;
-      const [ie, de, me] = await Promise.all([Ie(Qe), Ie(ge), Ie(Ke)]);
-      return (0, Ue.l)(!1), (0, Ue.p)("rasterMs", (() => {
-        const ee = function(ee, Me, Pe, fe) {
-            const Ee = (0, Be.i)(Pe, fe),
-              Ne = Ee * Be.d.across,
-              Qe = Ee * Be.d.down,
-              ge = Ee * Be.d.up,
-              Ue = Math.max(...Me.boxes.map((ee => ee[4]))),
-              Ke = Pe / 2,
-              ke = Qe + (Pe - Qe - Qe - Ue * ge) / 2,
-              ie = (ee, Me, Pe) => ({
-                x: Ke + (ee - Pe) * Ne,
-                y: ke - Qe + (ee + Pe) * Qe + (Ue - Me) * ge
+        top: br,
+        left: Sr,
+        right: Nr,
+        itemType: yr
+      } = rr;
+      const [qr, Br, ar] = await Promise.all([gr(br), gr(Sr), gr(Nr)]);
+      return (0, Rr.h)(!1), (0, Rr.m)("rasterMs", (() => {
+        const rr = function(rr, Lr, tr, sr) {
+            const Kr = (0, pr.g)(tr, sr),
+              Cr = Kr * pr.e.across,
+              br = Kr * pr.e.down,
+              Sr = Kr * pr.e.up,
+              Rr = Math.max(...Lr.boxes.map((rr => rr[4]))),
+              Nr = tr / 2,
+              yr = br + (tr - br - br - Rr * Sr) / 2,
+              qr = (rr, Lr, tr) => ({
+                x: Nr + (rr - tr) * Cr,
+                y: yr - br + (rr + tr) * br + (Rr - Lr) * Sr
               }),
-              de = (ee, Pe, Be, fe, Ee, Ne) => ({
-                origin: ee,
+              Br = (rr, tr, pr, sr, Kr, Cr) => ({
+                origin: rr,
                 across: {
-                  x: Pe.x - ee.x,
-                  y: Pe.y - ee.y
+                  x: tr.x - rr.x,
+                  y: tr.y - rr.y
                 },
                 down: {
-                  x: Be.x - ee.x,
-                  y: Be.y - ee.y
+                  x: pr.x - rr.x,
+                  y: pr.y - rr.y
                 },
-                texture: fe,
-                rect: Me.cropFaces ? Ee : [0, 0, 1, 1],
-                shade: Ne
+                texture: sr,
+                rect: Lr.cropFaces ? Kr : [0, 0, 1, 1],
+                shade: Cr
               }),
-              me = new Uint8ClampedArray(Pe * Pe * 4),
-              Oe = new Uint8Array(Pe * Pe),
-              Re = Be.e;
-            for (const [Be, ue, Ze, Se, re, Ie] of Me.boxes) {
-              const Me = de(ie(Se, re, Ie), ie(Se, re, Ze), ie(Se, ue, Ie), ee.right, [1 - Ie, 1 - re, 1 - Ze, 1 - ue], Re.right),
-                fe = de(ie(Be, re, Ie), ie(Se, re, Ie), ie(Be, ue, Ie), ee.left, [Be, 1 - re, Se, 1 - ue], Re.left),
-                Ee = de(ie(Be, re, Ze), ie(Se, re, Ze), ie(Be, re, Ie), ee.top, [Be, Ze, Se, Ie], Re.top);
-              for (const ee of [Me, fe, Ee]) Fe(me, Oe, Pe, ee)
+              ar = new Uint8ClampedArray(tr * tr * 4),
+              er = new Uint8Array(tr * tr),
+              Zr = pr.f;
+            for (const [pr, vr, wr, xr, jr, gr] of Lr.boxes) {
+              const Lr = Br(qr(xr, jr, gr), qr(xr, jr, wr), qr(xr, vr, gr), rr.right, [1 - gr, 1 - jr, 1 - wr, 1 - vr], Zr.right),
+                sr = Br(qr(pr, jr, gr), qr(xr, jr, gr), qr(pr, vr, gr), rr.left, [pr, 1 - jr, xr, 1 - vr], Zr.left),
+                Kr = Br(qr(pr, jr, wr), qr(xr, jr, wr), qr(pr, jr, gr), rr.top, [pr, wr, xr, gr], Zr.top);
+              for (const rr of [Lr, sr, Kr]) kr(ar, er, tr, rr)
             }
-            return (0, Be.l)(me, Pe, fe, (ee => 1 === Oe[ee])), me
+            return (0, pr.h)(ar, tr, sr, (rr => 1 === er[rr])), ar
           }({
-            top: ie,
-            left: de,
-            right: me
-          }, function(ee) {
-            return "SlabBlock" === ee ? Ee : "StairsBlock" === ee ? Ne : fe
-          }(ke), Me, Pe),
-          Qe = document.createElement("canvas");
-        Qe.width = Me, Qe.height = Me;
-        const ge = Qe.getContext("2d", {
+            top: qr,
+            left: Br,
+            right: ar
+          }, function(rr) {
+            return "SlabBlock" === rr ? Kr : "StairsBlock" === rr ? Cr : sr
+          }(yr), Lr, tr),
+          br = document.createElement("canvas");
+        br.width = Lr, br.height = Lr;
+        const Sr = br.getContext("2d", {
           willReadFrequently: !0
         });
-        if (!ge) throw new Error("Failed to get 2D context");
-        return ge.putImageData(new ImageData(ee, Me, Me), 0, 0), Qe
+        if (!Sr) throw new Error("Failed to get 2D context");
+        return Sr.putImageData(new ImageData(rr, Lr, Lr), 0, 0), br
       }))
     }
 
-    function Ie(ee) {
-      return Re(de, ee, (async () => {
-        const Me = await (0, ge.j)(ee);
-        return (0, Ue.p)("textureMs", (() => {
-          const ee = document.createElement("canvas");
-          ee.width = Me.width, ee.height = Me.height;
-          const Pe = ee.getContext("2d", {
+    function gr(rr) {
+      return Zr(Br, rr, (async () => {
+        const Lr = await (0, Sr.l)(rr);
+        return (0, Rr.m)("textureMs", (() => {
+          const rr = document.createElement("canvas");
+          rr.width = Lr.width, rr.height = Lr.height;
+          const tr = rr.getContext("2d", {
             willReadFrequently: !0
           });
-          if (!Pe) throw new Error("Failed to get 2D context");
-          return Pe.drawImage(Me, 0, 0), {
-            width: Me.width,
-            height: Me.height,
-            pixels: Pe.getImageData(0, 0, Me.width, Me.height).data
+          if (!tr) throw new Error("Failed to get 2D context");
+          return tr.drawImage(Lr, 0, 0), {
+            width: Lr.width,
+            height: Lr.height,
+            pixels: tr.getImageData(0, 0, Lr.width, Lr.height).data
           }
         }))
       }))
     }
   },
-  35948: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => de,
-      d: () => ie,
-      h: () => Ue,
-      k: () => Ke,
-      l: () => Fe,
-      m: () => ge,
-      p: () => Qe
+  35794: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => Br,
+      d: () => qr,
+      e: () => Rr,
+      f: () => Nr,
+      h: () => kr,
+      i: () => Sr,
+      m: () => br
     });
-    var Be = Pe(4115),
-      fe = Pe(26);
-    const Ee = {
+    var pr = tr(4217),
+      sr = tr(33);
+    const Kr = {
       pageDraws: 0,
       modelPageDraws: 0,
       textureMs: 0,
@@ -219,367 +219,367 @@ export const modules = {
       workerStartedMs: -1
     };
 
-    function Ne() {
-      return (0, Be.o)("frame")
+    function Cr() {
+      return (0, pr.t)("frame")
     }
 
-    function Qe(ee, Me) {
-      if (!Ne()) return Me();
-      const Pe = performance.now();
+    function br(rr, Lr) {
+      if (!Cr()) return Lr();
+      const tr = performance.now();
       try {
-        return Me()
+        return Lr()
       } finally {
-        const Me = performance.now() - Pe;
-        Ee[ee] += Me, Ee.maxMs = Math.max(Ee.maxMs, Me)
+        const Lr = performance.now() - tr;
+        Kr[rr] += Lr, Kr.maxMs = Math.max(Kr.maxMs, Lr)
       }
     }
 
-    function Fe(ee) {
-      Ne() && (ee ? Ee.modelPageDraws++ : Ee.pageDraws++)
+    function kr(rr) {
+      Cr() && (rr ? Kr.modelPageDraws++ : Kr.pageDraws++)
     }
 
-    function ge() {
-      Ne() && Ee.workerDraws++
+    function Sr() {
+      Cr() && Kr.workerDraws++
     }
 
-    function Ue() {
-      Ne() && Ee.workerAskedMs < 0 && (Ee.workerAskedMs = performance.now())
+    function Rr() {
+      Cr() && Kr.workerAskedMs < 0 && (Kr.workerAskedMs = performance.now())
     }
 
-    function Ke() {
-      Ne() && Ee.workerStartedMs < 0 && (Ee.workerStartedMs = performance.now())
+    function Nr() {
+      Cr() && Kr.workerStartedMs < 0 && (Kr.workerStartedMs = performance.now())
     }
-    let ke = null;
+    let yr = null;
 
-    function ie() {
-      return ke
+    function qr() {
+      return yr
     }
 
-    function de() {
+    function Br() {
       return {
-        ...Ee
+        ...Kr
       }
     }
-    fe.i.subscribe("gameJoined", (() => {
-      Ne() && (Ee.maxMs = 0, ke = {
-        atJoin: de(),
+    sr.l.subscribe("gameJoined", (() => {
+      Cr() && (Kr.maxMs = 0, yr = {
+        atJoin: Br(),
         joinedMs: performance.now()
       })
     }))
   },
-  38933: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => ae,
-      e: () => oe,
-      g: () => Ie,
-      j: () => Se,
-      l: () => De
+  38659: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => Er,
+      f: () => Yr,
+      i: () => gr,
+      l: () => xr,
+      n: () => cr
     });
-    var Be = Pe(282),
-      fe = Pe(105);
-    const Ee = new(Pe(38566).c)(new URL(Pe.p + Pe.u(3), Pe.b), {
+    var pr = tr(289),
+      sr = tr(107);
+    const Kr = new(tr(38263).e)(new URL(tr.p + tr.u(3), tr.b), {
       name: "blockIconWorker",
       type: "module"
     });
-    var Ne = Pe(1924),
-      Qe = Pe(2526),
-      Fe = Pe(35948);
-    const ge = 1e4,
-      Ue = 3e4;
-    let Ke = null,
-      ke = null,
-      ie = null,
-      de = !1,
-      me = 0;
-    const Oe = new Map;
-    let Re = null;
-    const ue = new Map,
-      Ze = new Map;
+    var Cr = tr(1894),
+      br = tr(2523),
+      kr = tr(35794);
+    const Sr = 1e4,
+      Rr = 3e4;
+    let Nr = null,
+      yr = null,
+      qr = null,
+      Br = !1,
+      ar = 0;
+    const er = new Map;
+    let Zr = null;
+    const vr = new Map,
+      wr = new Map;
 
-    function Se(ee) {
-      const Me = new Promise(((Me, Pe) => {
-        const Be = new Image;
-        Be.crossOrigin = "anonymous", Be.fetchPriority = "high", Be.onload = () => {
-          Me(Be)
-        }, Be.onerror = () => {
-          Pe(new Error(`A block icon's texture did not load: ${ee.slice(0,100)}`))
-        }, Be.src = ee
+    function xr(rr) {
+      const Lr = new Promise(((Lr, tr) => {
+        const pr = new Image;
+        pr.crossOrigin = "anonymous", pr.fetchPriority = "high", pr.onload = () => {
+          Lr(pr)
+        }, pr.onerror = () => {
+          tr(new Error(`A block icon's texture did not load: ${rr.slice(0,100)}`))
+        }, pr.src = rr
       }));
-      return (0, Qe.e)(Me)
+      return (0, br.d)(Lr)
     }
 
-    function re(ee) {
-      var Me, Pe;
-      de || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${ee}`), de = !0, null === (Me = Ke) || void 0 === Me || Me.terminate(), Ke = null, ke = null, ue.clear(), Ze.clear();
-      for (const Be of Oe.values()) Be(null);
-      Oe.clear(), null === (Pe = Re) || void 0 === Pe || Pe()
+    function jr(rr) {
+      var Lr, tr;
+      Br || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${rr}`), Br = !0, null === (Lr = Nr) || void 0 === Lr || Lr.terminate(), Nr = null, yr = null, vr.clear(), wr.clear();
+      for (const pr of er.values()) pr(null);
+      er.clear(), null === (tr = Zr) || void 0 === tr || tr()
     }
 
-    function Ie() {
-      return null !== ke
+    function gr() {
+      return null !== yr
     }
 
-    function De() {
-      return (0, Fe.h)(), ie ??= async function() {
+    function cr() {
+      return (0, kr.e)(), qr ??= async function() {
         if ("undefined" === typeof Worker || "undefined" === typeof OffscreenCanvas || "undefined" === typeof createImageBitmap) return;
-        if ("page" === Be.c.ios_icon_worker_v1 && (0, fe.isWebKit)()) return;
+        if ("page" === pr.e.ios_icon_worker_v1 && (0, sr.isWebKit)()) return;
         try {
-          Ke = await async function() {
-            return await Ee.ready(), Ee.start()
+          Nr = await async function() {
+            return await Kr.ready(), Kr.start()
           }()
-        } catch (Qe) {
-          return void re(`did not start (${String(Qe)})`)
+        } catch (br) {
+          return void jr(`did not start (${String(br)})`)
         }
-        let ee = () => {};
-        const Me = new Promise((Me => {
-          ee = Me
+        let rr = () => {};
+        const Lr = new Promise((Lr => {
+          rr = Lr
         }));
-        Ke.onmessage = Me => {
+        Nr.onmessage = Lr => {
           let {
-            data: Pe
-          } = Me;
-          if ("started" === Pe.type) ke = Ke, (0, Fe.k)(), ee();
-          else if ("failed" === Pe.type) re(`failed a draw (${Pe.message})`);
+            data: tr
+          } = Lr;
+          if ("started" === tr.type) yr = Nr, (0, kr.f)(), rr();
+          else if ("failed" === tr.type) jr(`failed a draw (${tr.message})`);
           else {
-            var Be;
-            const ee = Oe.get(Pe.id);
-            ee && ((0, Fe.m)(), ee(Pe.url), Oe.delete(Pe.id)), null === (Be = Re) || void 0 === Be || Be()
+            var pr;
+            const rr = er.get(tr.id);
+            rr && ((0, kr.i)(), rr(tr.url), er.delete(tr.id)), null === (pr = Zr) || void 0 === pr || pr()
           }
-        }, Ke.onerror = Me => {
-          Me.preventDefault(), re(`stopped (${Me.message||"its script did not load or run"})`), ee()
+        }, Nr.onerror = Lr => {
+          Lr.preventDefault(), jr(`stopped (${Lr.message||"its script did not load or run"})`), rr()
         };
-        const Pe = `did not start in ${Ue/1e3} s`;
-        await (0, Ne.n)(Me, Ue, Pe).catch((() => {
-          re(Pe)
+        const tr = `did not start in ${Rr/1e3} s`;
+        await (0, Cr.h)(Lr, Rr, tr).catch((() => {
+          jr(tr)
         }))
-      }(), ie
+      }(), qr
     }
 
-    function be() {
-      if (null !== Re || 0 === Oe.size) return;
-      const ee = new Promise((ee => {
-          Re = ee
+    function lr() {
+      if (null !== Zr || 0 === er.size) return;
+      const rr = new Promise((rr => {
+          Zr = rr
         })),
-        Me = `did not answer in ${ge/1e3} s`;
-      (0, Ne.n)(ee, ge, Me).then((() => {
-        Re = null, be()
+        Lr = `did not answer in ${Sr/1e3} s`;
+      (0, Cr.h)(rr, Sr, Lr).then((() => {
+        Zr = null, lr()
       }), (() => {
-        Re = null, re(Me)
+        Zr = null, jr(Lr)
       }))
     }
 
-    function ve(ee, Me) {
-      let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      ee.postMessage(Me, Pe)
+    function fr(rr, Lr) {
+      let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      rr.postMessage(Lr, tr)
     }
 
-    function ne(ee, Me, Pe, Be) {
-      let fe = Me.get(Pe);
-      return void 0 === fe && (fe = Be().then((async Me => {
+    function ur(rr, Lr, tr, pr) {
+      let sr = Lr.get(tr);
+      return void 0 === sr && (sr = pr().then((async Lr => {
         let {
-          image: Pe,
-          request: Be
-        } = Me;
+          image: tr,
+          request: pr
+        } = Lr;
         try {
-          const Me = await createImageBitmap(Pe);
-          ve(ee, Be(Me), [Me])
-        } catch (fe) {
-          re(`could not take an image (${String(fe)})`)
+          const Lr = await createImageBitmap(tr);
+          fr(rr, pr(Lr), [Lr])
+        } catch (sr) {
+          jr(`could not take an image (${String(sr)})`)
         }
-      })), fe.catch((() => {
-        Me.get(Pe) === fe && Me.delete(Pe)
-      })), Me.set(Pe, fe)), fe
+      })), sr.catch((() => {
+        Lr.get(tr) === sr && Lr.delete(tr)
+      })), Lr.set(tr, sr)), sr
     }
-    async function Ae(ee, Me) {
-      De();
-      const Pe = ke;
-      if (null === Pe) return null;
-      if (await ee(Pe), ke !== Pe) return null;
-      const Be = ++me;
-      return new Promise((ee => {
-        Oe.set(Be, ee), ve(Pe, Me(Be)), be()
+    async function Hr(rr, Lr) {
+      cr();
+      const tr = yr;
+      if (null === tr) return null;
+      if (await rr(tr), yr !== tr) return null;
+      const pr = ++ar;
+      return new Promise((rr => {
+        er.set(pr, rr), fr(tr, Lr(pr)), lr()
       }))
     }
 
-    function ae(ee, Me, Pe) {
-      return Ae((Me => Promise.all([ee.top, ee.left, ee.right].map((ee => function(ee, Me) {
-        return ne(ee, ue, Me, (async () => ({
-          image: await Se(Me),
-          request: ee => ({
+    function Er(rr, Lr, tr) {
+      return Hr((Lr => Promise.all([rr.top, rr.left, rr.right].map((rr => function(rr, Lr) {
+        return ur(rr, vr, Lr, (async () => ({
+          image: await xr(Lr),
+          request: rr => ({
             type: "texture",
-            url: Me,
-            bitmap: ee
+            url: Lr,
+            bitmap: rr
           })
         })))
-      }(Me, ee))))), (Be => ({
+      }(Lr, rr))))), (pr => ({
         type: "draw",
-        id: Be,
-        ...ee,
-        size: Me,
-        outlineWidth: Pe
+        id: pr,
+        ...rr,
+        size: Lr,
+        outlineWidth: tr
       })))
     }
 
-    function oe(ee, Me, Pe, Be) {
-      return Ae((Pe => function(ee, Me, Pe) {
-        return ne(ee, Ze, Me, (async () => {
+    function Yr(rr, Lr, tr, pr) {
+      return Hr((tr => function(rr, Lr, tr) {
+        return ur(rr, wr, Lr, (async () => {
           const {
-            texture: ee,
-            ...Be
-          } = await Pe();
+            texture: rr,
+            ...pr
+          } = await tr();
           return {
-            image: await Se(ee),
-            request: ee => ({
+            image: await xr(rr),
+            request: rr => ({
               type: "model",
-              name: Me,
-              bitmap: ee,
-              geometry: Be
+              name: Lr,
+              bitmap: rr,
+              geometry: pr
             })
           }
         }))
-      }(Pe, ee, Me)), (Me => ({
+      }(tr, rr, Lr)), (Lr => ({
         type: "drawModel",
-        id: Me,
-        name: ee,
-        size: Pe,
-        outlineWidth: Be
+        id: Lr,
+        name: rr,
+        size: tr,
+        outlineWidth: pr
       })))
     }
   },
-  38929: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Be,
-      e: () => Fe,
-      i: () => Ne,
-      l: () => ke,
-      p: () => ge
+  38653: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => pr,
+      f: () => kr,
+      g: () => Cr,
+      h: () => yr,
+      i: () => Sr
     });
-    const Be = {
+    const pr = {
         across: Math.SQRT1_2,
         down: Math.SQRT1_2 / 2,
         up: Math.sqrt(3) / 2
       },
-      fe = .6,
-      Ee = {
-        width: 2 * Be.across,
-        height: 2 * Be.down + Be.up
+      sr = .6,
+      Kr = {
+        width: 2 * pr.across,
+        height: 2 * pr.down + pr.up
       };
 
-    function Ne(ee, Me) {
-      const Pe = Me > 0 ? Me + 1 : 0,
-        Ne = ee * fe - Me / Be.across;
-      return Math.max(0, Math.min(Ne, (ee - 2 * Pe) / Ee.height))
+    function Cr(rr, Lr) {
+      const tr = Lr > 0 ? Lr + 1 : 0,
+        Cr = rr * sr - Lr / pr.across;
+      return Math.max(0, Math.min(Cr, (rr - 2 * tr) / Kr.height))
     }
-    const Qe = [15, 15, 15],
-      Fe = {
+    const br = [15, 15, 15],
+      kr = {
         top: 1,
         left: .85,
         right: .7
       };
 
-    function ge(ee, Me, Pe, Be) {
+    function Sr(rr, Lr, tr, pr) {
       const {
-        vertices: fe,
-        uvs: Qe,
-        indices: Fe,
-        shades: ge
-      } = ee, Ue = function(ee, Me) {
-        const Pe = Ne(ee, Me),
-          Be = Ee.width * Pe,
-          fe = Ee.height * Pe;
+        vertices: sr,
+        uvs: br,
+        indices: kr,
+        shades: Sr
+      } = rr, Rr = function(rr, Lr) {
+        const tr = Cr(rr, Lr),
+          pr = Kr.width * tr,
+          sr = Kr.height * tr;
         return {
-          left: (ee - Be) / 2,
-          top: (ee - fe) / 2,
-          width: Be,
-          height: fe
+          left: (rr - pr) / 2,
+          top: (rr - sr) / 2,
+          width: pr,
+          height: sr
         }
-      }(Pe, Be), Ke = new Float32Array(fe.length);
-      for (let Ee = 0; Ee < fe.length; Ee += 3) Ke[Ee] = Ue.left + fe[Ee] * Ue.width, Ke[Ee + 1] = Ue.top + fe[Ee + 1] * Ue.height, Ke[Ee + 2] = fe[Ee + 2];
-      const ie = new Float32Array(Pe * Pe).fill(-1 / 0),
-        de = new Uint8ClampedArray(Pe * Pe * 4),
-        me = 255 * ee.alphaCutoff;
-      for (let Ee = 0; Ee < Fe.length; Ee += 3) {
-        const [ee, Be, fe] = [Fe[Ee], Fe[Ee + 1], Fe[Ee + 2]], [Ne, Ue, ke] = [3 * ee, 3 * Be, 3 * fe], [Oe, Re, ue, Ze, Se, re] = [Ke[Ne], Ke[Ne + 1], Ke[Ue], Ke[Ue + 1], Ke[ke], Ke[ke + 1]], Ie = (ue - Oe) * (re - Re) - (Se - Oe) * (Ze - Re);
-        if (Math.abs(Ie) < 1e-9) continue;
-        const De = ge[Ee / 3],
-          [be, ve, ne, Ae, ae, oe] = [Qe[2 * ee], Qe[2 * ee + 1], Qe[2 * Be], Qe[2 * Be + 1], Qe[2 * fe], Qe[2 * fe + 1]],
-          we = Math.max(0, Math.floor(Math.min(Oe, ue, Se))),
-          Je = Math.min(Pe - 1, Math.ceil(Math.max(Oe, ue, Se))),
-          Xe = Math.max(0, Math.floor(Math.min(Re, Ze, re))),
-          le = Math.min(Pe - 1, Math.ceil(Math.max(Re, Ze, re)));
-        for (let Ee = Xe; Ee <= le; Ee++)
-          for (let ee = we; ee <= Je; ee++) {
-            const [Be, fe] = [ee + .5, Ee + .5], Qe = ((Be - Oe) * (re - Re) - (Se - Oe) * (fe - Re)) / Ie, Fe = ((ue - Oe) * (fe - Re) - (Be - Oe) * (Ze - Re)) / Ie, ge = 1 - Qe - Fe;
-            if (ge < 0 || Qe < 0 || Fe < 0) continue;
-            const we = ge * Ke[Ne + 2] + Qe * Ke[Ue + 2] + Fe * Ke[ke + 2],
-              Je = Ee * Pe + ee;
-            if (we <= ie[Je]) continue;
-            const Xe = Math.max(0, Math.min(Me.width - 1, Math.floor((ge * be + Qe * ne + Fe * ae) * Me.width))),
-              le = 4 * (Math.max(0, Math.min(Me.height - 1, Math.floor((ge * ve + Qe * Ae + Fe * oe) * Me.height))) * Me.width + Xe);
-            Me.pixels[le + 3] < me || (ie[Je] = we, de[4 * Je] = Me.pixels[le] * De, de[4 * Je + 1] = Me.pixels[le + 1] * De, de[4 * Je + 2] = Me.pixels[le + 2] * De, de[4 * Je + 3] = 255)
+      }(tr, pr), Nr = new Float32Array(sr.length);
+      for (let Kr = 0; Kr < sr.length; Kr += 3) Nr[Kr] = Rr.left + sr[Kr] * Rr.width, Nr[Kr + 1] = Rr.top + sr[Kr + 1] * Rr.height, Nr[Kr + 2] = sr[Kr + 2];
+      const qr = new Float32Array(tr * tr).fill(-1 / 0),
+        Br = new Uint8ClampedArray(tr * tr * 4),
+        ar = 255 * rr.alphaCutoff;
+      for (let Kr = 0; Kr < kr.length; Kr += 3) {
+        const [rr, pr, sr] = [kr[Kr], kr[Kr + 1], kr[Kr + 2]], [Cr, Rr, yr] = [3 * rr, 3 * pr, 3 * sr], [er, Zr, vr, wr, xr, jr] = [Nr[Cr], Nr[Cr + 1], Nr[Rr], Nr[Rr + 1], Nr[yr], Nr[yr + 1]], gr = (vr - er) * (jr - Zr) - (xr - er) * (wr - Zr);
+        if (Math.abs(gr) < 1e-9) continue;
+        const cr = Sr[Kr / 3],
+          [lr, fr, ur, Hr, Er, Yr] = [br[2 * rr], br[2 * rr + 1], br[2 * pr], br[2 * pr + 1], br[2 * sr], br[2 * sr + 1]],
+          Fr = Math.max(0, Math.floor(Math.min(er, vr, xr))),
+          ir = Math.min(tr - 1, Math.ceil(Math.max(er, vr, xr))),
+          nr = Math.max(0, Math.floor(Math.min(Zr, wr, jr))),
+          Dr = Math.min(tr - 1, Math.ceil(Math.max(Zr, wr, jr)));
+        for (let Kr = nr; Kr <= Dr; Kr++)
+          for (let rr = Fr; rr <= ir; rr++) {
+            const [pr, sr] = [rr + .5, Kr + .5], br = ((pr - er) * (jr - Zr) - (xr - er) * (sr - Zr)) / gr, kr = ((vr - er) * (sr - Zr) - (pr - er) * (wr - Zr)) / gr, Sr = 1 - br - kr;
+            if (Sr < 0 || br < 0 || kr < 0) continue;
+            const Fr = Sr * Nr[Cr + 2] + br * Nr[Rr + 2] + kr * Nr[yr + 2],
+              ir = Kr * tr + rr;
+            if (Fr <= qr[ir]) continue;
+            const nr = Math.max(0, Math.min(Lr.width - 1, Math.floor((Sr * lr + br * ur + kr * Er) * Lr.width))),
+              Dr = 4 * (Math.max(0, Math.min(Lr.height - 1, Math.floor((Sr * fr + br * Hr + kr * Yr) * Lr.height))) * Lr.width + nr);
+            Lr.pixels[Dr + 3] < ar || (qr[ir] = Fr, Br[4 * ir] = Lr.pixels[Dr] * cr, Br[4 * ir + 1] = Lr.pixels[Dr + 1] * cr, Br[4 * ir + 2] = Lr.pixels[Dr + 2] * cr, Br[4 * ir + 3] = 255)
           }
       }
-      return ke(de, Pe, Be), de
+      return yr(Br, tr, pr), Br
     }
-    let Ue = NaN,
-      Ke = new Int32Array(0);
+    let Rr = NaN,
+      Nr = new Int32Array(0);
 
-    function ke(ee, Me, Pe) {
-      let Be = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Me => 0 !== ee[4 * Me + 3];
-      const fe = new Uint8Array(Me * Me);
-      for (let Qe = 0; Qe < Me * Me; Qe++) fe[Qe] = Be(Qe) ? 1 : 0;
-      const Ee = (ee, Pe) => ee >= 0 && Pe >= 0 && ee < Me && Pe < Me && 0 === fe[Pe * Me + ee],
-        Ne = new Float32Array(Me * Me).fill(1 / 0),
-        Fe = function(ee) {
-          if (ee !== Ue) {
-            const Me = Math.ceil(ee + 1),
-              Pe = [];
-            for (let Be = -Me; Be <= Me; Be++)
-              for (let fe = -Me; fe <= Me; fe++) {
-                const Me = fe * fe + Be * Be;
-                Me > 0 && Me < (ee + 1) ** 2 && Pe.push(fe, Be, Me)
+    function yr(rr, Lr, tr) {
+      let pr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Lr => 0 !== rr[4 * Lr + 3];
+      const sr = new Uint8Array(Lr * Lr);
+      for (let br = 0; br < Lr * Lr; br++) sr[br] = pr(br) ? 1 : 0;
+      const Kr = (rr, tr) => rr >= 0 && tr >= 0 && rr < Lr && tr < Lr && 0 === sr[tr * Lr + rr],
+        Cr = new Float32Array(Lr * Lr).fill(1 / 0),
+        kr = function(rr) {
+          if (rr !== Rr) {
+            const Lr = Math.ceil(rr + 1),
+              tr = [];
+            for (let pr = -Lr; pr <= Lr; pr++)
+              for (let sr = -Lr; sr <= Lr; sr++) {
+                const Lr = sr * sr + pr * pr;
+                Lr > 0 && Lr < (rr + 1) ** 2 && tr.push(sr, pr, Lr)
               }
-            Ue = ee, Ke = Int32Array.from(Pe)
+            Rr = rr, Nr = Int32Array.from(tr)
           }
-          return Ke
-        }(Pe);
-      for (let Qe = 0; Qe < Me; Qe++)
-        for (let ee = 0; ee < Me; ee++) {
-          if (1 === fe[Qe * Me + ee] && (Ee(ee - 1, Qe) || Ee(ee + 1, Qe) || Ee(ee, Qe - 1) || Ee(ee, Qe + 1)))
-            for (let Pe = 0; Pe < Fe.length; Pe += 3) {
-              const Be = ee + Fe[Pe],
-                fe = Qe + Fe[Pe + 1];
-              if (Be >= 0 && fe >= 0 && Be < Me && fe < Me) {
-                const ee = fe * Me + Be;
-                Ne[ee] = Math.min(Ne[ee], Fe[Pe + 2])
+          return Nr
+        }(tr);
+      for (let br = 0; br < Lr; br++)
+        for (let rr = 0; rr < Lr; rr++) {
+          if (1 === sr[br * Lr + rr] && (Kr(rr - 1, br) || Kr(rr + 1, br) || Kr(rr, br - 1) || Kr(rr, br + 1)))
+            for (let tr = 0; tr < kr.length; tr += 3) {
+              const pr = rr + kr[tr],
+                sr = br + kr[tr + 1];
+              if (pr >= 0 && sr >= 0 && pr < Lr && sr < Lr) {
+                const rr = sr * Lr + pr;
+                Cr[rr] = Math.min(Cr[rr], kr[tr + 2])
               }
             }
         }
-      for (let ge = 0; ge < Me * Me; ge++) 1 !== fe[ge] && Ne[ge] !== 1 / 0 && (ee.set(Qe, 4 * ge), ee[4 * ge + 3] = Math.round(255 * Math.min(1, Pe + 1 - Math.sqrt(Ne[ge]))))
+      for (let Sr = 0; Sr < Lr * Lr; Sr++) 1 !== sr[Sr] && Cr[Sr] !== 1 / 0 && (rr.set(br, 4 * Sr), rr[4 * Sr + 3] = Math.round(255 * Math.min(1, tr + 1 - Math.sqrt(Cr[Sr]))))
     }
   },
-  38566: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => fe
+  38263: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => sr
     });
-    const Be = {
-      wait: function(ee) {
-        return new Promise((Me => {
-          setTimeout(Me, ee)
+    const pr = {
+      wait: function(rr) {
+        return new Promise((Lr => {
+          setTimeout(Lr, rr)
         }))
       },
       stallMs: 2e4
     };
-    class fe {
-      constructor(ee) {
-        let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Be;
-        this.url = ee, this.options = Me, this.timing = Pe, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = ee
+    class sr {
+      constructor(rr) {
+        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : pr;
+        this.url = rr, this.options = Lr, this.timing = tr, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = rr
       }
       ready() {
         if (null === this.fetched) {
-          const ee = new AbortController;
-          this.fetchAbort = ee, this.fetched = this.fetchWithRetries(ee.signal).then((Me => (this.fetchAbort === ee && (this.fetchAbort = null), Me)))
+          const rr = new AbortController;
+          this.fetchAbort = rr, this.fetched = this.fetchWithRetries(rr.signal).then((Lr => (this.fetchAbort === rr && (this.fetchAbort = null), Lr)))
         }
         return this.fetched
       }
@@ -595,51 +595,51 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(ee) {
-        for (let Me = 0;; Me++) {
-          const Pe = new URL(this.url);
-          if (Me > 0 && Pe.searchParams.set("cache-bust", `${Date.now()}-${Me}`), await this.fetchWhole(Pe, ee)) return this.scriptUrl = Pe, !0;
-          if (Me >= 3 || ee.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** Me), ee.aborted) return !1
+      async fetchWithRetries(rr) {
+        for (let Lr = 0;; Lr++) {
+          const tr = new URL(this.url);
+          if (Lr > 0 && tr.searchParams.set("cache-bust", `${Date.now()}-${Lr}`), await this.fetchWhole(tr, rr)) return this.scriptUrl = tr, !0;
+          if (Lr >= 3 || rr.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** Lr), rr.aborted) return !1
         }
       }
-      async fetchWhole(ee, Me) {
-        const Pe = new AbortController;
-        let Be;
-        const fe = () => {
-            clearTimeout(Be), Be = setTimeout((() => {
-              Pe.abort()
+      async fetchWhole(rr, Lr) {
+        const tr = new AbortController;
+        let pr;
+        const sr = () => {
+            clearTimeout(pr), pr = setTimeout((() => {
+              tr.abort()
             }), this.timing.stallMs)
           },
-          Ee = () => {
-            Pe.abort()
+          Kr = () => {
+            tr.abort()
           };
-        Me.addEventListener("abort", Ee, {
+        Lr.addEventListener("abort", Kr, {
           once: !0
-        }), fe();
+        }), sr();
         try {
-          var Ne;
-          const Me = await fetch(ee, {
-            signal: Pe.signal
+          var Cr;
+          const Lr = await fetch(rr, {
+            signal: tr.signal
           });
-          if (!Me.ok) return !1;
-          const Be = null === (Ne = Me.body) || void 0 === Ne ? void 0 : Ne.getReader();
-          if (!Be) return !1;
+          if (!Lr.ok) return !1;
+          const pr = null === (Cr = Lr.body) || void 0 === Cr ? void 0 : Cr.getReader();
+          if (!pr) return !1;
           for (;;) {
             const {
-              done: ee
-            } = await Be.read();
-            if (ee) return !0;
-            fe()
+              done: rr
+            } = await pr.read();
+            if (rr) return !0;
+            sr()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(Be), Me.removeEventListener("abort", Ee)
+          clearTimeout(pr), Lr.removeEventListener("abort", Kr)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

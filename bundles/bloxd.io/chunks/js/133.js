@@ -1,336 +1,336 @@
 export const id = 133;
 export const ids = [133];
 export const modules = {
-  6206: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ue,
-      d: () => ge
+  6305: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => Rr,
+      e: () => Sr
     });
-    var Be = Pe(59),
-      fe = Pe(1702),
-      Ee = Pe(1355),
-      Ne = Pe(105),
-      Qe = Pe(4574),
-      Fe = Pe(1456);
+    var pr = tr(72),
+      sr = tr(1678),
+      Kr = tr(1317),
+      Cr = tr(107),
+      br = tr(4686),
+      kr = tr(1423);
 
-    function ge() {
-      return !(0, Ne.isMobile)()
+    function Sr() {
+      return !(0, Cr.isMobile)()
     }
 
-    function Ue(ee) {
+    function Rr(rr) {
       let {
-        disabled: Me,
-        openFolderPicker: Pe,
-        onFiles: Ne
-      } = ee;
+        disabled: Lr,
+        openFolderPicker: tr,
+        onFiles: Cr
+      } = rr;
       const {
-        t: Ue
-      } = (0, Ee.A)(), Ke = (0, Be.useRef)(null);
-      return (0, Fe.jsxs)("div", {
+        t: Rr
+      } = (0, Kr.z)(), Nr = (0, pr.useRef)(null);
+      return (0, kr.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, Fe.jsx)("input", {
-          ref: Ke,
+        children: [(0, kr.jsx)("input", {
+          ref: Nr,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(ee) {
-            const Me = Array.from(ee.target.files);
-            ee.target.value = "", Ne(Me)
+          onChange: function(rr) {
+            const Lr = Array.from(rr.target.files);
+            rr.target.value = "", Cr(Lr)
           }
-        }), ge() && (0, Fe.jsx)(fe.h, {
-          disabled: Me,
-          onClick: Pe,
-          children: Ue("general:chooseFolder")
-        }), (0, Fe.jsx)(fe.h, {
-          disabled: Me,
+        }), Sr() && (0, kr.jsx)(sr.d, {
+          disabled: Lr,
+          onClick: tr,
+          children: Rr("general:chooseFolder")
+        }), (0, kr.jsx)(sr.d, {
+          disabled: Lr,
           onClick: () => {
-            (0, Qe.g)(Ke.current)
+            (0, br.f)(Nr.current)
           },
-          children: Ue("general:chooseZip")
+          children: Rr("general:chooseZip")
         })]
       })
     }
   },
-  6197: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Qe,
-      c: () => Ne,
-      d: () => Ee
+  6299: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => br,
+      h: () => Cr,
+      i: () => Kr
     });
-    var Be = Pe(4060);
-    const fe = [ee => ee.strict ? "strict" : "nonStrict", ee => ee.program];
+    var pr = tr(4163);
+    const sr = [rr => rr.strict ? "strict" : "nonStrict", rr => rr.program];
 
-    function Ee(ee, Me) {
-      let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const Be = {};
-      for (const fe in Pe) Be[fe] = `\0${fe}\0`;
-      return ee(Me, Be).replace(/\0(\w+)\0/g, ((ee, Me) => Pe[Me]))
+    function Kr(rr, Lr) {
+      let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const pr = {};
+      for (const sr in tr) pr[sr] = `\0${sr}\0`;
+      return rr(Lr, pr).replace(/\0(\w+)\0/g, ((rr, Lr) => tr[Lr]))
     }
 
-    function Ne(ee) {
-      return null === ee.file ? null : ee.line > 0 ? `${ee.file}:${ee.line}` : ee.file
+    function Cr(rr) {
+      return null === rr.file ? null : rr.line > 0 ? `${rr.file}:${rr.line}` : rr.file
     }
 
-    function Qe(ee) {
-      const Me = new Map(ee.map((ee => [Fe(ee).join("."), ee])));
-      if (0 === Me.size) return [];
-      const Pe = Ue([...Me.values()]);
-      return 0 === Pe[0].length ? [] : Pe
+    function br(rr) {
+      const Lr = new Map(rr.map((rr => [kr(rr).join("."), rr])));
+      if (0 === Lr.size) return [];
+      const tr = Rr([...Lr.values()]);
+      return 0 === tr[0].length ? [] : tr
     }
 
-    function Fe(ee) {
-      return fe.map((Me => Me(ee)))
+    function kr(rr) {
+      return sr.map((Lr => Lr(rr)))
     }
-    const ge = fe.map((ee => new Set(Be.e.map(ee)).size));
+    const Sr = sr.map((rr => new Set(pr.h.map(rr)).size));
 
-    function Ue(ee) {
-      const Me = fe.map((Me => new Set(ee.map(Me)))),
-        Pe = Me.reduce(((ee, Me) => ee * Me.size), 1),
-        Be = Me.every(((ee, Me) => 1 === ee.size || ee.size === ge[Me]));
-      if (Pe === ee.length && Be) return [fe.filter(((ee, Pe) => 1 === Me[Pe].size)).map((Me => Me(ee[0])))];
-      let Ee = null;
-      for (let Ne = 0; Ne < fe.length; Ne++) {
-        if (1 === Me[Ne].size) continue;
-        const Pe = Ke(ee, fe[Ne]).flatMap(Ue);
-        (null === Ee || Pe.length < Ee.length) && (Ee = Pe)
+    function Rr(rr) {
+      const Lr = sr.map((Lr => new Set(rr.map(Lr)))),
+        tr = Lr.reduce(((rr, Lr) => rr * Lr.size), 1),
+        pr = Lr.every(((rr, Lr) => 1 === rr.size || rr.size === Sr[Lr]));
+      if (tr === rr.length && pr) return [sr.filter(((rr, tr) => 1 === Lr[tr].size)).map((Lr => Lr(rr[0])))];
+      let Kr = null;
+      for (let Cr = 0; Cr < sr.length; Cr++) {
+        if (1 === Lr[Cr].size) continue;
+        const tr = Nr(rr, sr[Cr]).flatMap(Rr);
+        (null === Kr || tr.length < Kr.length) && (Kr = tr)
       }
-      return Ee
+      return Kr
     }
 
-    function Ke(ee, Me) {
-      const Pe = new Map;
-      for (const fe of ee) {
-        var Be;
-        const ee = Me(fe);
-        Pe.set(ee, [...null !== (Be = Pe.get(ee)) && void 0 !== Be ? Be : [], fe])
+    function Nr(rr, Lr) {
+      const tr = new Map;
+      for (const sr of rr) {
+        var pr;
+        const rr = Lr(sr);
+        tr.set(rr, [...null !== (pr = tr.get(rr)) && void 0 !== pr ? pr : [], sr])
       }
-      return [...Pe.values()]
+      return [...tr.values()]
     }
   },
-  7798: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      ShaderPackPublishForm: () => Ze
+  7878: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      ShaderPackPublishForm: () => wr
     });
-    var Be = Pe(59),
-      fe = Pe(7765),
-      Ee = Pe(224),
-      Ne = Pe(4064),
-      Qe = Pe(1585),
-      Fe = Pe(1702),
-      ge = Pe(1951),
-      Ue = Pe(1272),
-      Ke = Pe(7807),
-      ke = Pe(7812),
-      ie = Pe(1754),
-      de = Pe(1355),
-      me = Pe(7827),
-      Oe = Pe(7854),
-      Re = Pe(7763),
-      ue = Pe(1456);
+    var pr = tr(72),
+      sr = tr(7848),
+      Kr = tr(200),
+      Cr = tr(4168),
+      br = tr(1554),
+      kr = tr(1678),
+      Sr = tr(1920),
+      Rr = tr(1239),
+      Nr = tr(7884),
+      yr = tr(7888),
+      qr = tr(1716),
+      Br = tr(1317),
+      ar = tr(7898),
+      er = tr(7930),
+      Zr = tr(7840),
+      vr = tr(1423);
 
-    function Ze(ee) {
-      var Me, Pe, Ke;
+    function wr(rr) {
+      var Lr, tr, Nr;
       let {
-        existing: Ze,
-        onPublished: re
-      } = ee;
+        existing: wr,
+        onPublished: jr
+      } = rr;
       const {
-        t: De
-      } = (0, de.A)(), {
-        userContext: be,
-        isUserContextUpdating: ve
-      } = (0, Ue.c)(), [ne, Ae] = (0, Be.useState)(null), [ae, oe] = (0, Be.useState)(0), [we, Je] = (0, Be.useState)(null !== (Me = null === Ze || void 0 === Ze ? void 0 : Ze.name) && void 0 !== Me ? Me : ""), Xe = (0, Be.useRef)(we), le = (0, Be.useRef)(""), Ge = ee => {
-        Xe.current = ee, Je(ee)
-      }, [Ve, ye] = (0, Be.useState)(null !== (Pe = null === Ze || void 0 === Ze ? void 0 : Ze.description) && void 0 !== Pe ? Pe : ""), Le = (0, Be.useRef)(Ve), Ce = (0, Be.useRef)(""), We = ee => {
-        Le.current = ee, ye(ee)
-      }, [Ye, Te] = (0, Be.useState)(!1), {
-        loading: xe,
-        error: He,
-        setError: qe,
-        onFiles: ze
-      } = (0, ke.f)((async ee => {
-        const Me = await (0, me.loadPageShaderPackCompiler)();
-        if (!Me) return void qe(De("shaderPack:compilerUnavailable"));
-        const Pe = await (0, Oe.e)(Me, ee.files);
-        if (Ae({
-            pack: ee,
-            validation: Pe,
-            sourceBytes: (0, Ne.w)(ee.files)
-          }), !Ze) {
-          var Be;
-          if ("" !== Xe.current.trim() && Xe.current !== le.current || (le.current = (0, fe.Y)(ee.manifest.name.trim(), fe.F), Ge(le.current)), "" === Le.current.trim() || Le.current === Ce.current) Ce.current = (0, fe.Y)((null !== (Be = ee.manifest.description) && void 0 !== Be ? Be : "").trim(), fe.x), We(Ce.current);
-          oe((ee => ee + 1))
+        t: cr
+      } = (0, Br.z)(), {
+        userContext: lr,
+        isUserContextUpdating: fr
+      } = (0, Rr.b)(), [ur, Hr] = (0, pr.useState)(null), [Er, Yr] = (0, pr.useState)(0), [Fr, ir] = (0, pr.useState)(null !== (Lr = null === wr || void 0 === wr ? void 0 : wr.name) && void 0 !== Lr ? Lr : ""), nr = (0, pr.useRef)(Fr), Dr = (0, pr.useRef)(""), Tr = rr => {
+        nr.current = rr, ir(rr)
+      }, [Jr, Wr] = (0, pr.useState)(null !== (tr = null === wr || void 0 === wr ? void 0 : wr.description) && void 0 !== tr ? tr : ""), Pr = (0, pr.useRef)(Jr), or = (0, pr.useRef)(""), Or = rr => {
+        Pr.current = rr, Wr(rr)
+      }, [Ar, dr] = (0, pr.useState)(!1), {
+        loading: Ir,
+        error: Xr,
+        setError: Mr,
+        onFiles: hr
+      } = (0, yr.e)((async rr => {
+        const Lr = await (0, ar.loadPageShaderPackCompiler)();
+        if (!Lr) return void Mr(cr("shaderPack:compilerUnavailable"));
+        const tr = await (0, er.f)(Lr, rr.files);
+        if (Hr({
+            pack: rr,
+            validation: tr,
+            sourceBytes: (0, Cr.x)(rr.files)
+          }), !wr) {
+          var pr;
+          if ("" !== nr.current.trim() && nr.current !== Dr.current || (Dr.current = (0, sr.V)(rr.manifest.name.trim(), sr.z), Tr(Dr.current)), "" === Pr.current.trim() || Pr.current === or.current) or.current = (0, sr.V)((null !== (pr = rr.manifest.description) && void 0 !== pr ? pr : "").trim(), sr.q), Or(or.current);
+          Yr((rr => rr + 1))
         }
-      })), pe = !ve && !be.isLoggedIn() && !Ee.e.offlineMode, ce = we.trim(), je = ce.length < fe.I, se = null !== ne && !1 !== (null === (Ke = ne.validation) || void 0 === Ke ? void 0 : Ke.ok) && !xe && !je && !pe && !ve;
-      return (0, ue.jsxs)("div", {
+      })), mr = !fr && !lr.isLoggedIn() && !Kr.b.offlineMode, Gr = Fr.trim(), Qr = Gr.length < sr.C, Vr = null !== ur && !1 !== (null === (Nr = ur.validation) || void 0 === Nr ? void 0 : Nr.ok) && !Ir && !Qr && !mr && !fr;
+      return (0, vr.jsxs)("div", {
         className: "ShaderPackPublishForm",
-        children: [(0, ue.jsx)("p", {
+        children: [(0, vr.jsx)("p", {
           className: "ShaderPackPublishIntro",
-          children: Ze ? De("shaderPackListing:uploadIntro", {
-            minutes: String(fe.M / 6e4)
-          }) : De("shaderPackListing:publishIntro")
-        }), (0, ue.jsx)(Ie, {}), pe && (0, ue.jsx)("div", {
+          children: wr ? cr("shaderPackListing:uploadIntro", {
+            minutes: String(sr.J / 6e4)
+          }) : cr("shaderPackListing:publishIntro")
+        }), (0, vr.jsx)(gr, {}), mr && (0, vr.jsx)("div", {
           className: "ShaderPackPublishNote Warning",
-          children: De("shaderPackListing:publishNeedsLogin")
-        }), (0, ue.jsx)(ke.c, {
-          busy: xe,
-          disabled: xe || Ye,
-          onFiles: ee => {
-            Ae(null), ze(ee)
+          children: cr("shaderPackListing:publishNeedsLogin")
+        }), (0, vr.jsx)(yr.b, {
+          busy: Ir,
+          disabled: Ir || Ar,
+          onFiles: rr => {
+            Hr(null), hr(rr)
           }
-        }), ne && (0, ue.jsxs)("div", {
+        }), ur && (0, vr.jsxs)("div", {
           className: "ShaderPackPublishSummary",
-          children: [(0, ue.jsx)("div", {
+          children: [(0, vr.jsx)("div", {
             className: "ShaderPackPublishPackName",
-            children: ne.pack.manifest.name
-          }), (0, ue.jsxs)("div", {
+            children: ur.pack.manifest.name
+          }), (0, vr.jsxs)("div", {
             className: "ShaderPackPublishPackSize",
-            children: [De("shaderPackListing:sizeValue", {
-              kilobytes: String((0, Re.M)(ne.sourceBytes))
-            }), " \xb7", " ", De("shaderPackListing:filesValue", {
-              files: String(ne.pack.files.length)
+            children: [cr("shaderPackListing:sizeValue", {
+              kilobytes: String((0, Zr.M)(ur.sourceBytes))
+            }), " \xb7", " ", cr("shaderPackListing:filesValue", {
+              files: String(ur.pack.files.length)
             })]
-          }), (0, ue.jsx)(Se, {
-            picked: ne
+          }), (0, vr.jsx)(xr, {
+            picked: ur
           })]
-        }), !Ze && (0, ue.jsxs)(ue.Fragment, {
-          children: [(0, ue.jsxs)("label", {
+        }), !wr && (0, vr.jsxs)(vr.Fragment, {
+          children: [(0, vr.jsxs)("label", {
             className: "ShaderPackPublishField",
-            children: [(0, ue.jsx)("span", {
-              children: De("general:name")
-            }), (0, ue.jsx)(ge.d, {
+            children: [(0, vr.jsx)("span", {
+              children: cr("general:name")
+            }), (0, vr.jsx)(Sr.b, {
               className: "ShaderPackPublishInput",
-              defaultValue: we,
-              maxLength: fe.F,
-              onValueChange: Ge
-            }, ae), ne && je && (0, ue.jsx)("span", {
+              defaultValue: Fr,
+              maxLength: sr.z,
+              onValueChange: Tr
+            }, Er), ur && Qr && (0, vr.jsx)("span", {
               className: "ShaderPackPublishHint",
-              children: De("shaderPackListing:nameTooShort", {
-                min: String(fe.I)
+              children: cr("shaderPackListing:nameTooShort", {
+                min: String(sr.C)
               })
             })]
-          }), (0, ue.jsxs)("label", {
+          }), (0, vr.jsxs)("label", {
             className: "ShaderPackPublishField",
-            children: [(0, ue.jsx)("span", {
-              children: De("general:description")
-            }), (0, ue.jsx)(ge.d, {
+            children: [(0, vr.jsx)("span", {
+              children: cr("general:description")
+            }), (0, vr.jsx)(Sr.b, {
               className: "ShaderPackPublishInput ShaderPackPublishDescription",
-              defaultValue: Ve,
-              maxLength: fe.x,
-              onValueChange: We,
+              defaultValue: Jr,
+              maxLength: sr.q,
+              onValueChange: Or,
               useTextarea: !0
-            }, ae)]
+            }, Er)]
           })]
-        }), He && (0, ue.jsx)("div", {
+        }), Xr && (0, vr.jsx)("div", {
           className: "ShaderPackPublishNote Error",
-          children: He
-        }), (0, ue.jsxs)(Fe.o, {
+          children: Xr
+        }), (0, vr.jsxs)(kr.j, {
           className: "ShaderPackPublishButton",
-          disabled: !se,
-          loading: Ye,
+          disabled: !Vr,
+          loading: Ar,
           onClick: () => {
             !async function() {
-              var ee;
-              if (!ne) return;
+              var rr;
+              if (!ur) return;
               const {
-                name: Me,
-                description: Pe
-              } = null !== Ze && void 0 !== Ze ? Ze : {
-                name: ce,
-                description: Ve.trim()
-              }, Be = {
-                packId: null !== (ee = null === Ze || void 0 === Ze ? void 0 : Ze.packId) && void 0 !== ee ? ee : null,
-                name: Me,
-                description: Pe,
-                apiVersion: ne.pack.manifest.apiVersion,
-                files: (0, Ne.v)(ne.pack.files),
-                keepCircleShadows: !0 === ne.pack.manifest.keepCircleShadows
+                name: Lr,
+                description: tr
+              } = null !== wr && void 0 !== wr ? wr : {
+                name: Gr,
+                description: Jr.trim()
+              }, pr = {
+                packId: null !== (rr = null === wr || void 0 === wr ? void 0 : wr.packId) && void 0 !== rr ? rr : null,
+                name: Lr,
+                description: tr,
+                apiVersion: ur.pack.manifest.apiVersion,
+                files: (0, Cr.t)(ur.pack.files),
+                keepCircleShadows: !0 === ur.pack.manifest.keepCircleShadows
               };
-              if ((new TextEncoder).encode(JSON.stringify(Be)).byteLength > 1024 * fe.U) qe(De("shaderPackListing:publishTooBig", {
-                kilobytes: String(fe.U)
+              if ((new TextEncoder).encode(JSON.stringify(pr)).byteLength > 1024 * sr.R) Mr(cr("shaderPackListing:publishTooBig", {
+                kilobytes: String(sr.R)
               }));
               else {
-                Te(!0), qe(null);
+                dr(!0), Mr(null);
                 try {
-                  re(await ie.e.publishShaderPack(be, Be))
-                } catch (Ee) {
-                  console.error("Failed to publish the shader pack", Ee), qe((0, Re.u)(Ee, De, "shaderPackListing:publishFailed"))
+                  jr(await qr.c.publishShaderPack(lr, pr))
+                } catch (Kr) {
+                  console.error("Failed to publish the shader pack", Kr), Mr((0, Zr.v)(Kr, cr, "shaderPackListing:publishFailed"))
                 } finally {
-                  Te(!1)
+                  dr(!1)
                 }
               }
             }()
           },
-          children: [(0, ue.jsx)(Qe.c, {
+          children: [(0, vr.jsx)(br.d, {
             name: "upload"
-          }), " ", De(Ze ? "shaderPackListing:uploadButton" : "shaderPackListing:publishButton")]
+          }), " ", cr(wr ? "shaderPackListing:uploadButton" : "shaderPackListing:publishButton")]
         })]
       })
     }
 
-    function Se(ee) {
+    function xr(rr) {
       let {
-        picked: Me
-      } = ee;
+        picked: Lr
+      } = rr;
       const {
-        t: Pe
-      } = (0, de.A)(), {
-        validation: Be
-      } = Me;
-      return null === Be ? (0, ue.jsx)("div", {
+        t: tr
+      } = (0, Br.z)(), {
+        validation: pr
+      } = Lr;
+      return null === pr ? (0, vr.jsx)("div", {
         className: "ShaderPackPublishNote",
-        children: Pe("shaderPackListing:publishUnchecked")
-      }) : Be.ok ? (0, ue.jsxs)(ue.Fragment, {
-        children: [(0, ue.jsxs)("div", {
+        children: tr("shaderPackListing:publishUnchecked")
+      }) : pr.ok ? (0, vr.jsxs)(vr.Fragment, {
+        children: [(0, vr.jsxs)("div", {
           className: "ShaderPackPublishNote Ready",
-          children: [(0, ue.jsx)(Qe.c, {
+          children: [(0, vr.jsx)(br.d, {
             name: "circle-check"
-          }), " ", Pe("shaderPackListing:publishReady")]
-        }), Be.offInStrict.length > 0 && (0, ue.jsxs)(ue.Fragment, {
-          children: [(0, ue.jsxs)("div", {
+          }), " ", tr("shaderPackListing:publishReady")]
+        }), pr.offInStrict.length > 0 && (0, vr.jsxs)(vr.Fragment, {
+          children: [(0, vr.jsxs)("div", {
             className: "ShaderPackPublishNote Warning",
-            children: [(0, ue.jsx)(Qe.c, {
+            children: [(0, vr.jsx)(br.d, {
               name: "triangle-exclamation"
-            }), " ", Pe("shaderPack:offInStrict")]
-          }), (0, ue.jsx)(Ke.d, {
-            diagnostics: Be.offInStrict,
-            t: Pe
+            }), " ", tr("shaderPack:offInStrict")]
+          }), (0, vr.jsx)(Nr.c, {
+            diagnostics: pr.offInStrict,
+            t: tr
           })]
         })]
-      }) : (0, ue.jsxs)(ue.Fragment, {
-        children: [(0, ue.jsxs)("div", {
+      }) : (0, vr.jsxs)(vr.Fragment, {
+        children: [(0, vr.jsxs)("div", {
           className: "ShaderPackPublishNote Error",
-          children: [(0, ue.jsx)(Qe.c, {
+          children: [(0, vr.jsx)(br.d, {
             name: "triangle-exclamation"
-          }), " ", Pe("shaderPackListing:publishHasErrors")]
-        }), (0, ue.jsx)(Ke.d, {
-          diagnostics: Be.errors,
-          more: Be.moreErrors,
-          t: Pe
+          }), " ", tr("shaderPackListing:publishHasErrors")]
+        }), (0, vr.jsx)(Nr.c, {
+          diagnostics: pr.errors,
+          more: pr.moreErrors,
+          t: tr
         })]
       })
     }
-    const re = "\0";
+    const jr = "\0";
 
-    function Ie() {
+    function gr() {
       const {
-        t: ee
-      } = (0, de.A)(), [Me, Pe] = ee("shaderPackListing:bloxdhubHelp", {
-        site: re
-      }).split(re);
-      return (0, ue.jsxs)("p", {
+        t: rr
+      } = (0, Br.z)(), [Lr, tr] = rr("shaderPackListing:bloxdhubHelp", {
+        site: jr
+      }).split(jr);
+      return (0, vr.jsxs)("p", {
         className: "ShaderPackPublishIntro",
-        children: [Me, (0, ue.jsx)("a", {
+        children: [Lr, (0, vr.jsx)("a", {
           className: "ShaderPackPublishLink",
-          href: fe.l,
+          href: sr.i,
           target: "_blank",
           rel: "noopener noreferrer",
-          children: fe.e
-        }), Pe]
+          children: sr.c
+        }), tr]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

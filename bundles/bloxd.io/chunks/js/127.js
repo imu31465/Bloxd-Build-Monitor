@@ -1,173 +1,173 @@
 export const id = 127;
 export const ids = [127];
 export const modules = {
-  6167: (ee, Me, Pe) => {
-    function Be(ee) {
-      return Be = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(ee) {
-        return typeof ee
-      } : function(ee) {
-        return ee && "function" == typeof Symbol && ee.constructor === Symbol && ee !== Symbol.prototype ? "symbol" : typeof ee
-      }, Be(ee)
+  6271: (rr, Lr, tr) => {
+    function pr(rr) {
+      return pr = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(rr) {
+        return typeof rr
+      } : function(rr) {
+        return rr && "function" == typeof Symbol && rr.constructor === Symbol && rr !== Symbol.prototype ? "symbol" : typeof rr
+      }, pr(rr)
     }
-    Object.defineProperty(Me, "__esModule", {
+    Object.defineProperty(Lr, "__esModule", {
       value: !0
-    }), Me.default = void 0;
-    var fe = Ke(Pe(1251)),
-      Ee = function(ee, Me) {
-        if (!Me && ee && ee.__esModule) return ee;
-        if (null === ee || "object" !== Be(ee) && "function" !== typeof ee) return {
-          default: ee
+    }), Lr.default = void 0;
+    var sr = Nr(tr(1218)),
+      Kr = function(rr, Lr) {
+        if (!Lr && rr && rr.__esModule) return rr;
+        if (null === rr || "object" !== pr(rr) && "function" !== typeof rr) return {
+          default: rr
         };
-        var Pe = Ue(Me);
-        if (Pe && Pe.has(ee)) return Pe.get(ee);
-        var fe = {},
-          Ee = Object.defineProperty && Object.getOwnPropertyDescriptor;
-        for (var Ne in ee)
-          if ("default" !== Ne && Object.prototype.hasOwnProperty.call(ee, Ne)) {
-            var Qe = Ee ? Object.getOwnPropertyDescriptor(ee, Ne) : null;
-            Qe && (Qe.get || Qe.set) ? Object.defineProperty(fe, Ne, Qe) : fe[Ne] = ee[Ne]
-          } fe.default = ee, Pe && Pe.set(ee, fe);
-        return fe
-      }(Pe(59)),
-      Ne = Ke(Pe(6131)),
-      Qe = Ke(Pe(6176)),
-      Fe = Pe(6182),
-      ge = Pe(1456);
+        var tr = Rr(Lr);
+        if (tr && tr.has(rr)) return tr.get(rr);
+        var sr = {},
+          Kr = Object.defineProperty && Object.getOwnPropertyDescriptor;
+        for (var Cr in rr)
+          if ("default" !== Cr && Object.prototype.hasOwnProperty.call(rr, Cr)) {
+            var br = Kr ? Object.getOwnPropertyDescriptor(rr, Cr) : null;
+            br && (br.get || br.set) ? Object.defineProperty(sr, Cr, br) : sr[Cr] = rr[Cr]
+          } sr.default = rr, tr && tr.set(rr, sr);
+        return sr
+      }(tr(72)),
+      Cr = Nr(tr(6228)),
+      br = Nr(tr(6278)),
+      kr = tr(6285),
+      Sr = tr(1423);
 
-    function Ue(ee) {
+    function Rr(rr) {
       if ("function" !== typeof WeakMap) return null;
-      var Me = new WeakMap,
-        Pe = new WeakMap;
-      return (Ue = function(ee) {
-        return ee ? Pe : Me
-      })(ee)
+      var Lr = new WeakMap,
+        tr = new WeakMap;
+      return (Rr = function(rr) {
+        return rr ? tr : Lr
+      })(rr)
     }
 
-    function Ke(ee) {
-      return ee && ee.__esModule ? ee : {
-        default: ee
+    function Nr(rr) {
+      return rr && rr.__esModule ? rr : {
+        default: rr
       }
     }
 
-    function ke(ee, Me) {
-      var Pe = "undefined" !== typeof Symbol && ee[Symbol.iterator] || ee["@@iterator"];
-      if (!Pe) {
-        if (Array.isArray(ee) || (Pe = function(ee, Me) {
-            if (!ee) return;
-            if ("string" === typeof ee) return ie(ee, Me);
-            var Pe = Object.prototype.toString.call(ee).slice(8, -1);
-            "Object" === Pe && ee.constructor && (Pe = ee.constructor.name);
-            if ("Map" === Pe || "Set" === Pe) return Array.from(ee);
-            if ("Arguments" === Pe || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(Pe)) return ie(ee, Me)
-          }(ee)) || Me && ee && "number" === typeof ee.length) {
-          Pe && (ee = Pe);
-          var Be = 0,
-            fe = function() {};
+    function yr(rr, Lr) {
+      var tr = "undefined" !== typeof Symbol && rr[Symbol.iterator] || rr["@@iterator"];
+      if (!tr) {
+        if (Array.isArray(rr) || (tr = function(rr, Lr) {
+            if (!rr) return;
+            if ("string" === typeof rr) return qr(rr, Lr);
+            var tr = Object.prototype.toString.call(rr).slice(8, -1);
+            "Object" === tr && rr.constructor && (tr = rr.constructor.name);
+            if ("Map" === tr || "Set" === tr) return Array.from(rr);
+            if ("Arguments" === tr || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(tr)) return qr(rr, Lr)
+          }(rr)) || Lr && rr && "number" === typeof rr.length) {
+          tr && (rr = tr);
+          var pr = 0,
+            sr = function() {};
           return {
-            s: fe,
+            s: sr,
             n: function() {
-              return Be >= ee.length ? {
+              return pr >= rr.length ? {
                 done: !0
               } : {
                 done: !1,
-                value: ee[Be++]
+                value: rr[pr++]
               }
             },
-            e: function(ee) {
-              throw ee
+            e: function(rr) {
+              throw rr
             },
-            f: fe
+            f: sr
           }
         }
         throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
       }
-      var Ee, Ne = !0,
-        Qe = !1;
+      var Kr, Cr = !0,
+        br = !1;
       return {
         s: function() {
-          Pe = Pe.call(ee)
+          tr = tr.call(rr)
         },
         n: function() {
-          var ee = Pe.next();
-          return Ne = ee.done, ee
+          var rr = tr.next();
+          return Cr = rr.done, rr
         },
-        e: function(ee) {
-          Qe = !0, Ee = ee
+        e: function(rr) {
+          br = !0, Kr = rr
         },
         f: function() {
           try {
-            Ne || null == Pe.return || Pe.return()
+            Cr || null == tr.return || tr.return()
           } finally {
-            if (Qe) throw Ee
+            if (br) throw Kr
           }
         }
       }
     }
 
-    function ie(ee, Me) {
-      (null == Me || Me > ee.length) && (Me = ee.length);
-      for (var Pe = 0, Be = new Array(Me); Pe < Me; Pe++) Be[Pe] = ee[Pe];
-      return Be
+    function qr(rr, Lr) {
+      (null == Lr || Lr > rr.length) && (Lr = rr.length);
+      for (var tr = 0, pr = new Array(Lr); tr < Lr; tr++) pr[tr] = rr[tr];
+      return pr
     }
 
-    function de(ee, Me) {
-      for (var Pe = 0; Pe < Me.length; Pe++) {
-        var Be = Me[Pe];
-        Be.enumerable = Be.enumerable || !1, Be.configurable = !0, "value" in Be && (Be.writable = !0), Object.defineProperty(ee, Be.key, Be)
+    function Br(rr, Lr) {
+      for (var tr = 0; tr < Lr.length; tr++) {
+        var pr = Lr[tr];
+        pr.enumerable = pr.enumerable || !1, pr.configurable = !0, "value" in pr && (pr.writable = !0), Object.defineProperty(rr, pr.key, pr)
       }
     }
 
-    function me(ee, Me) {
-      return me = Object.setPrototypeOf || function(ee, Me) {
-        return ee.__proto__ = Me, ee
-      }, me(ee, Me)
+    function ar(rr, Lr) {
+      return ar = Object.setPrototypeOf || function(rr, Lr) {
+        return rr.__proto__ = Lr, rr
+      }, ar(rr, Lr)
     }
 
-    function Oe(ee) {
-      var Me = function() {
+    function er(rr) {
+      var Lr = function() {
         if ("undefined" === typeof Reflect || !Reflect.construct) return !1;
         if (Reflect.construct.sham) return !1;
         if ("function" === typeof Proxy) return !0;
         try {
           return Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], (function() {}))), !0
-        } catch (ee) {
+        } catch (rr) {
           return !1
         }
       }();
       return function() {
-        var Pe, fe = ue(ee);
-        if (Me) {
-          var Ee = ue(this).constructor;
-          Pe = Reflect.construct(fe, arguments, Ee)
-        } else Pe = fe.apply(this, arguments);
-        return function(ee, Me) {
-          if (Me && ("object" === Be(Me) || "function" === typeof Me)) return Me;
-          if (void 0 !== Me) throw new TypeError("Derived constructors may only return object or undefined");
-          return Re(ee)
-        }(this, Pe)
+        var tr, sr = vr(rr);
+        if (Lr) {
+          var Kr = vr(this).constructor;
+          tr = Reflect.construct(sr, arguments, Kr)
+        } else tr = sr.apply(this, arguments);
+        return function(rr, Lr) {
+          if (Lr && ("object" === pr(Lr) || "function" === typeof Lr)) return Lr;
+          if (void 0 !== Lr) throw new TypeError("Derived constructors may only return object or undefined");
+          return Zr(rr)
+        }(this, tr)
       }
     }
 
-    function Re(ee) {
-      if (void 0 === ee) throw new ReferenceError("this hasn't been initialised - super() hasn't been called");
-      return ee
+    function Zr(rr) {
+      if (void 0 === rr) throw new ReferenceError("this hasn't been initialised - super() hasn't been called");
+      return rr
     }
 
-    function ue(ee) {
-      return ue = Object.setPrototypeOf ? Object.getPrototypeOf : function(ee) {
-        return ee.__proto__ || Object.getPrototypeOf(ee)
-      }, ue(ee)
+    function vr(rr) {
+      return vr = Object.setPrototypeOf ? Object.getPrototypeOf : function(rr) {
+        return rr.__proto__ || Object.getPrototypeOf(rr)
+      }, vr(rr)
     }
 
-    function Ze(ee, Me, Pe) {
-      return Me in ee ? Object.defineProperty(ee, Me, {
-        value: Pe,
+    function wr(rr, Lr, tr) {
+      return Lr in rr ? Object.defineProperty(rr, Lr, {
+        value: tr,
         enumerable: !0,
         configurable: !0,
         writable: !0
-      }) : ee[Me] = Pe, ee
+      }) : rr[Lr] = tr, rr
     }
-    var Se = {
+    var xr = {
         orientation: {
           horizontal: {
             dimension: "width",
@@ -183,258 +183,258 @@ export const modules = {
           }
         }
       },
-      re = function(ee) {
-        ! function(ee, Me) {
-          if ("function" !== typeof Me && null !== Me) throw new TypeError("Super expression must either be null or a function");
-          Object.defineProperty(ee, "prototype", {
-            value: Object.create(Me && Me.prototype, {
+      jr = function(rr) {
+        ! function(rr, Lr) {
+          if ("function" !== typeof Lr && null !== Lr) throw new TypeError("Super expression must either be null or a function");
+          Object.defineProperty(rr, "prototype", {
+            value: Object.create(Lr && Lr.prototype, {
               constructor: {
-                value: ee,
+                value: rr,
                 writable: !0,
                 configurable: !0
               }
             }),
             writable: !1
-          }), Me && me(ee, Me)
-        }(Ne, ee);
-        var Me, Pe, Be, Ee = Oe(Ne);
+          }), Lr && ar(rr, Lr)
+        }(Cr, rr);
+        var Lr, tr, pr, Kr = er(Cr);
 
-        function Ne(ee, Me) {
-          var Pe;
-          return function(ee, Me) {
-            if (!(ee instanceof Me)) throw new TypeError("Cannot call a class as a function")
-          }(this, Ne), Ze(Re(Pe = Ee.call(this, ee, Me)), "handleFormat", (function(ee) {
-            var Me = Pe.props.format;
-            return Me ? Me(ee) : ee
-          })), Ze(Re(Pe), "handleUpdate", (function() {
-            if (Pe.slider) {
-              var ee = Pe.props.orientation,
-                Me = (0, Fe.capitalize)(Se.orientation[ee].dimension),
-                Be = Pe.slider["offset".concat(Me)],
-                fe = Pe.handle["offset".concat(Me)];
-              Pe.setState({
-                limit: Be - fe,
-                grab: fe / 2
+        function Cr(rr, Lr) {
+          var tr;
+          return function(rr, Lr) {
+            if (!(rr instanceof Lr)) throw new TypeError("Cannot call a class as a function")
+          }(this, Cr), wr(Zr(tr = Kr.call(this, rr, Lr)), "handleFormat", (function(rr) {
+            var Lr = tr.props.format;
+            return Lr ? Lr(rr) : rr
+          })), wr(Zr(tr), "handleUpdate", (function() {
+            if (tr.slider) {
+              var rr = tr.props.orientation,
+                Lr = (0, kr.capitalize)(xr.orientation[rr].dimension),
+                pr = tr.slider["offset".concat(Lr)],
+                sr = tr.handle["offset".concat(Lr)];
+              tr.setState({
+                limit: pr - sr,
+                grab: sr / 2
               })
             }
-          })), Ze(Re(Pe), "handleStart", (function(ee) {
-            var Me = Pe.props.onChangeStart;
-            document.addEventListener("mousemove", Pe.handleDrag), document.addEventListener("mouseup", Pe.handleEnd), Pe.setState({
+          })), wr(Zr(tr), "handleStart", (function(rr) {
+            var Lr = tr.props.onChangeStart;
+            document.addEventListener("mousemove", tr.handleDrag), document.addEventListener("mouseup", tr.handleEnd), tr.setState({
               active: !0
             }, (function() {
-              Me && Me(ee)
+              Lr && Lr(rr)
             }))
-          })), Ze(Re(Pe), "handleDrag", (function(ee) {
-            ee.stopPropagation();
-            var Me = Pe.props.onChange,
-              Be = ee.target,
-              fe = Be.className,
-              Ee = Be.classList,
-              Ne = Be.dataset;
-            if (Me && "rangeslider__labels" !== fe) {
-              var Qe = Pe.position(ee);
-              Ee && Ee.contains("rangeslider__label-item") && Ne.value && (Qe = parseFloat(Ne.value)), Me && Me(Qe, ee)
+          })), wr(Zr(tr), "handleDrag", (function(rr) {
+            rr.stopPropagation();
+            var Lr = tr.props.onChange,
+              pr = rr.target,
+              sr = pr.className,
+              Kr = pr.classList,
+              Cr = pr.dataset;
+            if (Lr && "rangeslider__labels" !== sr) {
+              var br = tr.position(rr);
+              Kr && Kr.contains("rangeslider__label-item") && Cr.value && (br = parseFloat(Cr.value)), Lr && Lr(br, rr)
             }
-          })), Ze(Re(Pe), "handleEnd", (function(ee) {
-            var Me = Pe.props.onChangeComplete;
-            Pe.setState({
+          })), wr(Zr(tr), "handleEnd", (function(rr) {
+            var Lr = tr.props.onChangeComplete;
+            tr.setState({
               active: !1
             }, (function() {
-              Me && Me(ee)
-            })), document.removeEventListener("mousemove", Pe.handleDrag), document.removeEventListener("mouseup", Pe.handleEnd)
-          })), Ze(Re(Pe), "handleKeyDown", (function(ee) {
-            ee.preventDefault();
-            var Me, Be = ee.keyCode,
-              fe = Pe.props,
-              Ee = fe.value,
-              Ne = fe.min,
-              Qe = fe.max,
-              Fe = fe.step,
-              ge = fe.onChange;
-            switch (Be) {
+              Lr && Lr(rr)
+            })), document.removeEventListener("mousemove", tr.handleDrag), document.removeEventListener("mouseup", tr.handleEnd)
+          })), wr(Zr(tr), "handleKeyDown", (function(rr) {
+            rr.preventDefault();
+            var Lr, pr = rr.keyCode,
+              sr = tr.props,
+              Kr = sr.value,
+              Cr = sr.min,
+              br = sr.max,
+              kr = sr.step,
+              Sr = sr.onChange;
+            switch (pr) {
               case 38:
               case 39:
-                Me = Ee + Fe > Qe ? Qe : Ee + Fe, ge && ge(Me, ee);
+                Lr = Kr + kr > br ? br : Kr + kr, Sr && Sr(Lr, rr);
                 break;
               case 37:
               case 40:
-                Me = Ee - Fe < Ne ? Ne : Ee - Fe, ge && ge(Me, ee)
+                Lr = Kr - kr < Cr ? Cr : Kr - kr, Sr && Sr(Lr, rr)
             }
-          })), Ze(Re(Pe), "getPositionFromValue", (function(ee) {
-            var Me = Pe.state.limit,
-              Be = Pe.props,
-              fe = Be.min,
-              Ee = (ee - fe) / (Be.max - fe);
-            return Math.round(Ee * Me)
-          })), Ze(Re(Pe), "getValueFromPosition", (function(ee) {
-            var Me = Pe.state.limit,
-              Be = Pe.props,
-              fe = Be.orientation,
-              Ee = Be.min,
-              Ne = Be.max,
-              Qe = Be.step,
-              ge = (0, Fe.clamp)(ee, 0, Me) / (Me || 1),
-              Ue = Qe * Math.round(ge * (Ne - Ee) / Qe),
-              Ke = "horizontal" === fe ? Ue + Ee : Ne - Ue;
-            return (0, Fe.clamp)(Ke, Ee, Ne)
-          })), Ze(Re(Pe), "position", (function(ee) {
-            var Me = Pe.state.grab,
-              Be = Pe.props,
-              fe = Be.orientation,
-              Ee = Be.reverse,
-              Ne = Pe.slider,
-              Qe = Se.orientation[fe].coordinate,
-              ge = Ee ? Se.orientation[fe].reverseDirection : Se.orientation[fe].direction,
-              Ue = "client".concat((0, Fe.capitalize)(Qe)),
-              Ke = ee.touches ? ee.touches[0][Ue] : ee[Ue],
-              ke = Ne.getBoundingClientRect()[ge],
-              ie = Ee ? ke - Ke - Me : Ke - ke - Me;
-            return Pe.getValueFromPosition(ie)
-          })), Ze(Re(Pe), "coordinates", (function(ee) {
-            var Me = Pe.state,
-              Be = Me.limit,
-              fe = Me.grab,
-              Ee = Pe.props.orientation,
-              Ne = Pe.getValueFromPosition(ee),
-              Qe = Pe.getPositionFromValue(Ne),
-              Fe = "horizontal" === Ee ? Qe + fe : Qe;
+          })), wr(Zr(tr), "getPositionFromValue", (function(rr) {
+            var Lr = tr.state.limit,
+              pr = tr.props,
+              sr = pr.min,
+              Kr = (rr - sr) / (pr.max - sr);
+            return Math.round(Kr * Lr)
+          })), wr(Zr(tr), "getValueFromPosition", (function(rr) {
+            var Lr = tr.state.limit,
+              pr = tr.props,
+              sr = pr.orientation,
+              Kr = pr.min,
+              Cr = pr.max,
+              br = pr.step,
+              Sr = (0, kr.clamp)(rr, 0, Lr) / (Lr || 1),
+              Rr = br * Math.round(Sr * (Cr - Kr) / br),
+              Nr = "horizontal" === sr ? Rr + Kr : Cr - Rr;
+            return (0, kr.clamp)(Nr, Kr, Cr)
+          })), wr(Zr(tr), "position", (function(rr) {
+            var Lr = tr.state.grab,
+              pr = tr.props,
+              sr = pr.orientation,
+              Kr = pr.reverse,
+              Cr = tr.slider,
+              br = xr.orientation[sr].coordinate,
+              Sr = Kr ? xr.orientation[sr].reverseDirection : xr.orientation[sr].direction,
+              Rr = "client".concat((0, kr.capitalize)(br)),
+              Nr = rr.touches ? rr.touches[0][Rr] : rr[Rr],
+              yr = Cr.getBoundingClientRect()[Sr],
+              qr = Kr ? yr - Nr - Lr : Nr - yr - Lr;
+            return tr.getValueFromPosition(qr)
+          })), wr(Zr(tr), "coordinates", (function(rr) {
+            var Lr = tr.state,
+              pr = Lr.limit,
+              sr = Lr.grab,
+              Kr = tr.props.orientation,
+              Cr = tr.getValueFromPosition(rr),
+              br = tr.getPositionFromValue(Cr),
+              kr = "horizontal" === Kr ? br + sr : br;
             return {
-              fill: "horizontal" === Ee ? Fe : Be - Fe,
-              handle: Fe,
-              label: Fe
+              fill: "horizontal" === Kr ? kr : pr - kr,
+              handle: kr,
+              label: kr
             }
-          })), Ze(Re(Pe), "renderLabels", (function(ee) {
-            return (0, ge.jsx)("ul", {
-              ref: function(ee) {
-                Pe.labels = ee
+          })), wr(Zr(tr), "renderLabels", (function(rr) {
+            return (0, Sr.jsx)("ul", {
+              ref: function(rr) {
+                tr.labels = rr
               },
-              className: (0, fe.default)("rangeslider__labels"),
-              children: ee
+              className: (0, sr.default)("rangeslider__labels"),
+              children: rr
             })
-          })), Pe.state = {
+          })), tr.state = {
             active: !1,
             limit: 0,
             grab: 0
-          }, Pe
+          }, tr
         }
-        return Me = Ne, (Pe = [{
+        return Lr = Cr, (tr = [{
           key: "componentDidMount",
           value: function() {
-            this.handleUpdate(), new Qe.default(this.handleUpdate).observe(this.slider)
+            this.handleUpdate(), new br.default(this.handleUpdate).observe(this.slider)
           }
         }, {
           key: "render",
           value: function() {
-            var ee = this,
-              Me = this.props,
-              Pe = Me.value,
-              Be = Me.orientation,
-              Ee = Me.className,
-              Ne = Me.tooltip,
-              Qe = Me.reverse,
-              Fe = Me.labels,
-              Ue = Me.min,
-              Ke = Me.max,
-              ie = Me.handleLabel,
-              de = this.state.active,
-              me = Se.orientation[Be].dimension,
-              Oe = Qe ? Se.orientation[Be].reverseDirection : Se.orientation[Be].direction,
-              Re = this.getPositionFromValue(Pe),
-              ue = this.coordinates(Re),
-              re = Ze({}, me, "".concat(ue.fill, "px")),
-              Ie = Ze({}, Oe, "".concat(ue.handle, "px")),
-              De = Ne && de,
-              be = [],
-              ve = Object.keys(Fe);
-            if (ve.length > 0) {
-              var ne, Ae = ke(ve = ve.sort((function(ee, Me) {
-                return Qe ? ee - Me : Me - ee
+            var rr = this,
+              Lr = this.props,
+              tr = Lr.value,
+              pr = Lr.orientation,
+              Kr = Lr.className,
+              Cr = Lr.tooltip,
+              br = Lr.reverse,
+              kr = Lr.labels,
+              Rr = Lr.min,
+              Nr = Lr.max,
+              qr = Lr.handleLabel,
+              Br = this.state.active,
+              ar = xr.orientation[pr].dimension,
+              er = br ? xr.orientation[pr].reverseDirection : xr.orientation[pr].direction,
+              Zr = this.getPositionFromValue(tr),
+              vr = this.coordinates(Zr),
+              jr = wr({}, ar, "".concat(vr.fill, "px")),
+              gr = wr({}, er, "".concat(vr.handle, "px")),
+              cr = Cr && Br,
+              lr = [],
+              fr = Object.keys(kr);
+            if (fr.length > 0) {
+              var ur, Hr = yr(fr = fr.sort((function(rr, Lr) {
+                return br ? rr - Lr : Lr - rr
               })));
               try {
-                for (Ae.s(); !(ne = Ae.n()).done;) {
-                  var ae = ne.value,
-                    oe = this.getPositionFromValue(ae),
-                    we = this.coordinates(oe),
-                    Je = Ze({}, Oe, "".concat(we.label, "px"));
-                  be.push((0, ge.jsx)("li", {
-                    className: (0, fe.default)("rangeslider__label-item"),
-                    "data-value": ae,
+                for (Hr.s(); !(ur = Hr.n()).done;) {
+                  var Er = ur.value,
+                    Yr = this.getPositionFromValue(Er),
+                    Fr = this.coordinates(Yr),
+                    ir = wr({}, er, "".concat(Fr.label, "px"));
+                  lr.push((0, Sr.jsx)("li", {
+                    className: (0, sr.default)("rangeslider__label-item"),
+                    "data-value": Er,
                     onMouseDown: this.handleDrag,
                     onTouchStart: this.handleStart,
                     onTouchEnd: this.handleEnd,
-                    style: Je,
-                    children: this.props.labels[ae]
-                  }, ae))
+                    style: ir,
+                    children: this.props.labels[Er]
+                  }, Er))
                 }
-              } catch (Xe) {
-                Ae.e(Xe)
+              } catch (nr) {
+                Hr.e(nr)
               } finally {
-                Ae.f()
+                Hr.f()
               }
             }
-            return (0, ge.jsxs)("div", {
-              ref: function(Me) {
-                ee.slider = Me
+            return (0, Sr.jsxs)("div", {
+              ref: function(Lr) {
+                rr.slider = Lr
               },
-              className: (0, fe.default)("rangeslider", "rangeslider-".concat(Be), {
-                "rangeslider-reverse": Qe
-              }, Ee),
+              className: (0, sr.default)("rangeslider", "rangeslider-".concat(pr), {
+                "rangeslider-reverse": br
+              }, Kr),
               onMouseDown: this.handleDrag,
               onMouseUp: this.handleEnd,
               onTouchStart: this.handleStart,
               onTouchEnd: this.handleEnd,
-              "aria-valuemin": Ue,
-              "aria-valuemax": Ke,
-              "aria-valuenow": Pe,
-              "aria-orientation": Be,
-              children: [(0, ge.jsx)("div", {
+              "aria-valuemin": Rr,
+              "aria-valuemax": Nr,
+              "aria-valuenow": tr,
+              "aria-orientation": pr,
+              children: [(0, Sr.jsx)("div", {
                 className: "rangeslider__fill",
-                style: re
-              }), (0, ge.jsxs)("div", {
-                ref: function(Me) {
-                  ee.handle = Me
+                style: jr
+              }), (0, Sr.jsxs)("div", {
+                ref: function(Lr) {
+                  rr.handle = Lr
                 },
                 className: "rangeslider__handle",
                 onMouseDown: this.handleStart,
                 onTouchMove: this.handleDrag,
                 onTouchEnd: this.handleEnd,
                 onKeyDown: this.handleKeyDown,
-                style: Ie,
+                style: gr,
                 tabIndex: 0,
-                children: [De && (0, ge.jsx)("div", {
-                  ref: function(Me) {
-                    ee.tooltip = Me
+                children: [cr && (0, Sr.jsx)("div", {
+                  ref: function(Lr) {
+                    rr.tooltip = Lr
                   },
                   className: "rangeslider__handle-tooltip",
-                  children: (0, ge.jsx)("span", {
-                    children: this.handleFormat(Pe)
+                  children: (0, Sr.jsx)("span", {
+                    children: this.handleFormat(tr)
                   })
-                }), (0, ge.jsx)("div", {
+                }), (0, Sr.jsx)("div", {
                   className: "rangeslider__handle-label",
-                  children: ie
+                  children: qr
                 })]
-              }), Fe && this.renderLabels(be)]
+              }), kr && this.renderLabels(lr)]
             })
           }
-        }]) && de(Me.prototype, Pe), Be && de(Me, Be), Object.defineProperty(Me, "prototype", {
+        }]) && Br(Lr.prototype, tr), pr && Br(Lr, pr), Object.defineProperty(Lr, "prototype", {
           writable: !1
-        }), Ne
-      }(Ee.Component);
-    Ze(re, "propTypes", {
-      min: Ne.default.number,
-      max: Ne.default.number,
-      step: Ne.default.number,
-      value: Ne.default.number,
-      orientation: Ne.default.string,
-      tooltip: Ne.default.bool,
-      reverse: Ne.default.bool,
-      labels: Ne.default.object,
-      handleLabel: Ne.default.string,
-      format: Ne.default.func,
-      onChangeStart: Ne.default.func,
-      onChange: Ne.default.func,
-      onChangeComplete: Ne.default.func
-    }), Ze(re, "defaultProps", {
+        }), Cr
+      }(Kr.Component);
+    wr(jr, "propTypes", {
+      min: Cr.default.number,
+      max: Cr.default.number,
+      step: Cr.default.number,
+      value: Cr.default.number,
+      orientation: Cr.default.string,
+      tooltip: Cr.default.bool,
+      reverse: Cr.default.bool,
+      labels: Cr.default.object,
+      handleLabel: Cr.default.string,
+      format: Cr.default.func,
+      onChangeStart: Cr.default.func,
+      onChange: Cr.default.func,
+      onChangeComplete: Cr.default.func
+    }), wr(jr, "defaultProps", {
       min: 0,
       max: 100,
       step: 1,
@@ -445,359 +445,359 @@ export const modules = {
       labels: {},
       handleLabel: ""
     });
-    var Ie = re;
-    Me.default = Ie
+    var gr = jr;
+    Lr.default = gr
   },
-  6164: (ee, Me, Pe) => {
-    var Be;
-    Me.c = void 0;
-    var fe = ((Be = Pe(6167)) && Be.__esModule ? Be : {
-      default: Be
+  6266: (rr, Lr, tr) => {
+    var pr;
+    Lr.b = void 0;
+    var sr = ((pr = tr(6271)) && pr.__esModule ? pr : {
+      default: pr
     }).default;
-    Me.c = fe
+    Lr.b = sr
   },
-  6182: (ee, Me) => {
-    Object.defineProperty(Me, "__esModule", {
+  6285: (rr, Lr) => {
+    Object.defineProperty(Lr, "__esModule", {
       value: !0
-    }), Me.capitalize = function(ee) {
-      return ee.charAt(0).toUpperCase() + ee.substr(1)
-    }, Me.clamp = function(ee, Me, Pe) {
-      return Math.min(Math.max(ee, Me), Pe)
+    }), Lr.capitalize = function(rr) {
+      return rr.charAt(0).toUpperCase() + rr.substr(1)
+    }, Lr.clamp = function(rr, Lr, tr) {
+      return Math.min(Math.max(rr, Lr), tr)
     }
   },
-  6138: (ee, Me, Pe) => {
-    var Be = Pe(6143);
+  6234: (rr, Lr, tr) => {
+    var pr = tr(6236);
 
-    function fe() {}
+    function sr() {}
 
-    function Ee() {}
-    Ee.resetWarningCache = fe, ee.exports = function() {
-      function ee(ee, Me, Pe, fe, Ee, Ne) {
-        if (Ne !== Be) {
-          var Qe = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw Qe.name = "Invariant Violation", Qe
+    function Kr() {}
+    Kr.resetWarningCache = sr, rr.exports = function() {
+      function rr(rr, Lr, tr, sr, Kr, Cr) {
+        if (Cr !== pr) {
+          var br = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw br.name = "Invariant Violation", br
         }
       }
 
-      function Me() {
-        return ee
+      function Lr() {
+        return rr
       }
-      ee.isRequired = ee;
-      var Pe = {
-        array: ee,
-        bigint: ee,
-        bool: ee,
-        func: ee,
-        number: ee,
-        object: ee,
-        string: ee,
-        symbol: ee,
-        any: ee,
-        arrayOf: Me,
-        element: ee,
-        elementType: ee,
-        instanceOf: Me,
-        node: ee,
-        objectOf: Me,
-        oneOf: Me,
-        oneOfType: Me,
-        shape: Me,
-        exact: Me,
-        checkPropTypes: Ee,
-        resetWarningCache: fe
+      rr.isRequired = rr;
+      var tr = {
+        array: rr,
+        bigint: rr,
+        bool: rr,
+        func: rr,
+        number: rr,
+        object: rr,
+        string: rr,
+        symbol: rr,
+        any: rr,
+        arrayOf: Lr,
+        element: rr,
+        elementType: rr,
+        instanceOf: Lr,
+        node: rr,
+        objectOf: Lr,
+        oneOf: Lr,
+        oneOfType: Lr,
+        shape: Lr,
+        exact: Lr,
+        checkPropTypes: Kr,
+        resetWarningCache: sr
       };
-      return Pe.PropTypes = Pe, Pe
+      return tr.PropTypes = tr, tr
     }
   },
-  6131: (ee, Me, Pe) => {
-    ee.exports = Pe(6138)()
+  6228: (rr, Lr, tr) => {
+    rr.exports = tr(6234)()
   },
-  6143: ee => {
-    ee.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  6236: rr => {
+    rr.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  6176: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      default: () => be
+  6278: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      default: () => lr
     });
-    var Be = function() {
+    var pr = function() {
         if ("undefined" !== typeof Map) return Map;
 
-        function ee(ee, Me) {
-          var Pe = -1;
-          return ee.some((function(ee, Be) {
-            return ee[0] === Me && (Pe = Be, !0)
-          })), Pe
+        function rr(rr, Lr) {
+          var tr = -1;
+          return rr.some((function(rr, pr) {
+            return rr[0] === Lr && (tr = pr, !0)
+          })), tr
         }
         return function() {
-          function Me() {
+          function Lr() {
             this.__entries__ = []
           }
-          return Object.defineProperty(Me.prototype, "size", {
+          return Object.defineProperty(Lr.prototype, "size", {
             get: function() {
               return this.__entries__.length
             },
             enumerable: !0,
             configurable: !0
-          }), Me.prototype.get = function(Me) {
-            var Pe = ee(this.__entries__, Me),
-              Be = this.__entries__[Pe];
-            return Be && Be[1]
-          }, Me.prototype.set = function(Me, Pe) {
-            var Be = ee(this.__entries__, Me);
-            ~Be ? this.__entries__[Be][1] = Pe : this.__entries__.push([Me, Pe])
-          }, Me.prototype.delete = function(Me) {
-            var Pe = this.__entries__,
-              Be = ee(Pe, Me);
-            ~Be && Pe.splice(Be, 1)
-          }, Me.prototype.has = function(Me) {
-            return !!~ee(this.__entries__, Me)
-          }, Me.prototype.clear = function() {
+          }), Lr.prototype.get = function(Lr) {
+            var tr = rr(this.__entries__, Lr),
+              pr = this.__entries__[tr];
+            return pr && pr[1]
+          }, Lr.prototype.set = function(Lr, tr) {
+            var pr = rr(this.__entries__, Lr);
+            ~pr ? this.__entries__[pr][1] = tr : this.__entries__.push([Lr, tr])
+          }, Lr.prototype.delete = function(Lr) {
+            var tr = this.__entries__,
+              pr = rr(tr, Lr);
+            ~pr && tr.splice(pr, 1)
+          }, Lr.prototype.has = function(Lr) {
+            return !!~rr(this.__entries__, Lr)
+          }, Lr.prototype.clear = function() {
             this.__entries__.splice(0)
-          }, Me.prototype.forEach = function(ee, Me) {
-            void 0 === Me && (Me = null);
-            for (var Pe = 0, Be = this.__entries__; Pe < Be.length; Pe++) {
-              var fe = Be[Pe];
-              ee.call(Me, fe[1], fe[0])
+          }, Lr.prototype.forEach = function(rr, Lr) {
+            void 0 === Lr && (Lr = null);
+            for (var tr = 0, pr = this.__entries__; tr < pr.length; tr++) {
+              var sr = pr[tr];
+              rr.call(Lr, sr[1], sr[0])
             }
-          }, Me
+          }, Lr
         }()
       }(),
-      fe = "undefined" !== typeof window && "undefined" !== typeof document && window.document === document,
-      Ee = "undefined" !== typeof Pe.g && Pe.g.Math === Math ? Pe.g : "undefined" !== typeof self && self.Math === Math ? self : "undefined" !== typeof window && window.Math === Math ? window : Function("return this")(),
-      Ne = "function" === typeof requestAnimationFrame ? requestAnimationFrame.bind(Ee) : function(ee) {
+      sr = "undefined" !== typeof window && "undefined" !== typeof document && window.document === document,
+      Kr = "undefined" !== typeof tr.g && tr.g.Math === Math ? tr.g : "undefined" !== typeof self && self.Math === Math ? self : "undefined" !== typeof window && window.Math === Math ? window : Function("return this")(),
+      Cr = "function" === typeof requestAnimationFrame ? requestAnimationFrame.bind(Kr) : function(rr) {
         return setTimeout((function() {
-          return ee(Date.now())
+          return rr(Date.now())
         }), 1e3 / 60)
       };
-    var Qe = ["top", "right", "bottom", "left", "width", "height", "size", "weight"],
-      Fe = "undefined" !== typeof MutationObserver,
-      ge = function() {
-        function ee() {
-          this.connected_ = !1, this.mutationEventsAdded_ = !1, this.mutationsObserver_ = null, this.observers_ = [], this.onTransitionEnd_ = this.onTransitionEnd_.bind(this), this.refresh = function(ee, Me) {
-            var Pe = !1,
-              Be = !1,
-              fe = 0;
+    var br = ["top", "right", "bottom", "left", "width", "height", "size", "weight"],
+      kr = "undefined" !== typeof MutationObserver,
+      Sr = function() {
+        function rr() {
+          this.connected_ = !1, this.mutationEventsAdded_ = !1, this.mutationsObserver_ = null, this.observers_ = [], this.onTransitionEnd_ = this.onTransitionEnd_.bind(this), this.refresh = function(rr, Lr) {
+            var tr = !1,
+              pr = !1,
+              sr = 0;
 
-            function Ee() {
-              Pe && (Pe = !1, ee()), Be && Fe()
+            function Kr() {
+              tr && (tr = !1, rr()), pr && kr()
             }
 
-            function Qe() {
-              Ne(Ee)
+            function br() {
+              Cr(Kr)
             }
 
-            function Fe() {
-              var ee = Date.now();
-              if (Pe) {
-                if (ee - fe < 2) return;
-                Be = !0
-              } else Pe = !0, Be = !1, setTimeout(Qe, Me);
-              fe = ee
+            function kr() {
+              var rr = Date.now();
+              if (tr) {
+                if (rr - sr < 2) return;
+                pr = !0
+              } else tr = !0, pr = !1, setTimeout(br, Lr);
+              sr = rr
             }
-            return Fe
+            return kr
           }(this.refresh.bind(this), 20)
         }
-        return ee.prototype.addObserver = function(ee) {
-          ~this.observers_.indexOf(ee) || this.observers_.push(ee), this.connected_ || this.connect_()
-        }, ee.prototype.removeObserver = function(ee) {
-          var Me = this.observers_,
-            Pe = Me.indexOf(ee);
-          ~Pe && Me.splice(Pe, 1), !Me.length && this.connected_ && this.disconnect_()
-        }, ee.prototype.refresh = function() {
+        return rr.prototype.addObserver = function(rr) {
+          ~this.observers_.indexOf(rr) || this.observers_.push(rr), this.connected_ || this.connect_()
+        }, rr.prototype.removeObserver = function(rr) {
+          var Lr = this.observers_,
+            tr = Lr.indexOf(rr);
+          ~tr && Lr.splice(tr, 1), !Lr.length && this.connected_ && this.disconnect_()
+        }, rr.prototype.refresh = function() {
           this.updateObservers_() && this.refresh()
-        }, ee.prototype.updateObservers_ = function() {
-          var ee = this.observers_.filter((function(ee) {
-            return ee.gatherActive(), ee.hasActive()
+        }, rr.prototype.updateObservers_ = function() {
+          var rr = this.observers_.filter((function(rr) {
+            return rr.gatherActive(), rr.hasActive()
           }));
-          return ee.forEach((function(ee) {
-            return ee.broadcastActive()
-          })), ee.length > 0
-        }, ee.prototype.connect_ = function() {
-          fe && !this.connected_ && (document.addEventListener("transitionend", this.onTransitionEnd_), window.addEventListener("resize", this.refresh), Fe ? (this.mutationsObserver_ = new MutationObserver(this.refresh), this.mutationsObserver_.observe(document, {
+          return rr.forEach((function(rr) {
+            return rr.broadcastActive()
+          })), rr.length > 0
+        }, rr.prototype.connect_ = function() {
+          sr && !this.connected_ && (document.addEventListener("transitionend", this.onTransitionEnd_), window.addEventListener("resize", this.refresh), kr ? (this.mutationsObserver_ = new MutationObserver(this.refresh), this.mutationsObserver_.observe(document, {
             attributes: !0,
             childList: !0,
             characterData: !0,
             subtree: !0
           })) : (document.addEventListener("DOMSubtreeModified", this.refresh), this.mutationEventsAdded_ = !0), this.connected_ = !0)
-        }, ee.prototype.disconnect_ = function() {
-          fe && this.connected_ && (document.removeEventListener("transitionend", this.onTransitionEnd_), window.removeEventListener("resize", this.refresh), this.mutationsObserver_ && this.mutationsObserver_.disconnect(), this.mutationEventsAdded_ && document.removeEventListener("DOMSubtreeModified", this.refresh), this.mutationsObserver_ = null, this.mutationEventsAdded_ = !1, this.connected_ = !1)
-        }, ee.prototype.onTransitionEnd_ = function(ee) {
-          var Me = ee.propertyName,
-            Pe = void 0 === Me ? "" : Me;
-          Qe.some((function(ee) {
-            return !!~Pe.indexOf(ee)
+        }, rr.prototype.disconnect_ = function() {
+          sr && this.connected_ && (document.removeEventListener("transitionend", this.onTransitionEnd_), window.removeEventListener("resize", this.refresh), this.mutationsObserver_ && this.mutationsObserver_.disconnect(), this.mutationEventsAdded_ && document.removeEventListener("DOMSubtreeModified", this.refresh), this.mutationsObserver_ = null, this.mutationEventsAdded_ = !1, this.connected_ = !1)
+        }, rr.prototype.onTransitionEnd_ = function(rr) {
+          var Lr = rr.propertyName,
+            tr = void 0 === Lr ? "" : Lr;
+          br.some((function(rr) {
+            return !!~tr.indexOf(rr)
           })) && this.refresh()
-        }, ee.getInstance = function() {
-          return this.instance_ || (this.instance_ = new ee), this.instance_
-        }, ee.instance_ = null, ee
+        }, rr.getInstance = function() {
+          return this.instance_ || (this.instance_ = new rr), this.instance_
+        }, rr.instance_ = null, rr
       }(),
-      Ue = function(ee, Me) {
-        for (var Pe = 0, Be = Object.keys(Me); Pe < Be.length; Pe++) {
-          var fe = Be[Pe];
-          Object.defineProperty(ee, fe, {
-            value: Me[fe],
+      Rr = function(rr, Lr) {
+        for (var tr = 0, pr = Object.keys(Lr); tr < pr.length; tr++) {
+          var sr = pr[tr];
+          Object.defineProperty(rr, sr, {
+            value: Lr[sr],
             enumerable: !1,
             writable: !1,
             configurable: !0
           })
         }
-        return ee
+        return rr
       },
-      Ke = function(ee) {
-        return ee && ee.ownerDocument && ee.ownerDocument.defaultView || Ee
+      Nr = function(rr) {
+        return rr && rr.ownerDocument && rr.ownerDocument.defaultView || Kr
       },
-      ke = ue(0, 0, 0, 0);
+      yr = vr(0, 0, 0, 0);
 
-    function ie(ee) {
-      return parseFloat(ee) || 0
+    function qr(rr) {
+      return parseFloat(rr) || 0
     }
 
-    function de(ee) {
-      for (var Me = [], Pe = 1; Pe < arguments.length; Pe++) Me[Pe - 1] = arguments[Pe];
-      return Me.reduce((function(Me, Pe) {
-        return Me + ie(ee["border-" + Pe + "-width"])
+    function Br(rr) {
+      for (var Lr = [], tr = 1; tr < arguments.length; tr++) Lr[tr - 1] = arguments[tr];
+      return Lr.reduce((function(Lr, tr) {
+        return Lr + qr(rr["border-" + tr + "-width"])
       }), 0)
     }
 
-    function me(ee) {
-      var Me = ee.clientWidth,
-        Pe = ee.clientHeight;
-      if (!Me && !Pe) return ke;
-      var Be = Ke(ee).getComputedStyle(ee),
-        fe = function(ee) {
-          for (var Me = {}, Pe = 0, Be = ["top", "right", "bottom", "left"]; Pe < Be.length; Pe++) {
-            var fe = Be[Pe],
-              Ee = ee["padding-" + fe];
-            Me[fe] = ie(Ee)
+    function ar(rr) {
+      var Lr = rr.clientWidth,
+        tr = rr.clientHeight;
+      if (!Lr && !tr) return yr;
+      var pr = Nr(rr).getComputedStyle(rr),
+        sr = function(rr) {
+          for (var Lr = {}, tr = 0, pr = ["top", "right", "bottom", "left"]; tr < pr.length; tr++) {
+            var sr = pr[tr],
+              Kr = rr["padding-" + sr];
+            Lr[sr] = qr(Kr)
           }
-          return Me
-        }(Be),
-        Ee = fe.left + fe.right,
-        Ne = fe.top + fe.bottom,
-        Qe = ie(Be.width),
-        Fe = ie(Be.height);
-      if ("border-box" === Be.boxSizing && (Math.round(Qe + Ee) !== Me && (Qe -= de(Be, "left", "right") + Ee), Math.round(Fe + Ne) !== Pe && (Fe -= de(Be, "top", "bottom") + Ne)), ! function(ee) {
-          return ee === Ke(ee).document.documentElement
-        }(ee)) {
-        var ge = Math.round(Qe + Ee) - Me,
-          Ue = Math.round(Fe + Ne) - Pe;
-        1 !== Math.abs(ge) && (Qe -= ge), 1 !== Math.abs(Ue) && (Fe -= Ue)
+          return Lr
+        }(pr),
+        Kr = sr.left + sr.right,
+        Cr = sr.top + sr.bottom,
+        br = qr(pr.width),
+        kr = qr(pr.height);
+      if ("border-box" === pr.boxSizing && (Math.round(br + Kr) !== Lr && (br -= Br(pr, "left", "right") + Kr), Math.round(kr + Cr) !== tr && (kr -= Br(pr, "top", "bottom") + Cr)), ! function(rr) {
+          return rr === Nr(rr).document.documentElement
+        }(rr)) {
+        var Sr = Math.round(br + Kr) - Lr,
+          Rr = Math.round(kr + Cr) - tr;
+        1 !== Math.abs(Sr) && (br -= Sr), 1 !== Math.abs(Rr) && (kr -= Rr)
       }
-      return ue(fe.left, fe.top, Qe, Fe)
+      return vr(sr.left, sr.top, br, kr)
     }
-    var Oe = "undefined" !== typeof SVGGraphicsElement ? function(ee) {
-      return ee instanceof Ke(ee).SVGGraphicsElement
-    } : function(ee) {
-      return ee instanceof Ke(ee).SVGElement && "function" === typeof ee.getBBox
+    var er = "undefined" !== typeof SVGGraphicsElement ? function(rr) {
+      return rr instanceof Nr(rr).SVGGraphicsElement
+    } : function(rr) {
+      return rr instanceof Nr(rr).SVGElement && "function" === typeof rr.getBBox
     };
 
-    function Re(ee) {
-      return fe ? Oe(ee) ? function(ee) {
-        var Me = ee.getBBox();
-        return ue(0, 0, Me.width, Me.height)
-      }(ee) : me(ee) : ke
+    function Zr(rr) {
+      return sr ? er(rr) ? function(rr) {
+        var Lr = rr.getBBox();
+        return vr(0, 0, Lr.width, Lr.height)
+      }(rr) : ar(rr) : yr
     }
 
-    function ue(ee, Me, Pe, Be) {
+    function vr(rr, Lr, tr, pr) {
       return {
-        x: ee,
-        y: Me,
-        width: Pe,
-        height: Be
+        x: rr,
+        y: Lr,
+        width: tr,
+        height: pr
       }
     }
-    var Ze = function() {
-        function ee(ee) {
-          this.broadcastWidth = 0, this.broadcastHeight = 0, this.contentRect_ = ue(0, 0, 0, 0), this.target = ee
+    var wr = function() {
+        function rr(rr) {
+          this.broadcastWidth = 0, this.broadcastHeight = 0, this.contentRect_ = vr(0, 0, 0, 0), this.target = rr
         }
-        return ee.prototype.isActive = function() {
-          var ee = Re(this.target);
-          return this.contentRect_ = ee, ee.width !== this.broadcastWidth || ee.height !== this.broadcastHeight
-        }, ee.prototype.broadcastRect = function() {
-          var ee = this.contentRect_;
-          return this.broadcastWidth = ee.width, this.broadcastHeight = ee.height, ee
-        }, ee
+        return rr.prototype.isActive = function() {
+          var rr = Zr(this.target);
+          return this.contentRect_ = rr, rr.width !== this.broadcastWidth || rr.height !== this.broadcastHeight
+        }, rr.prototype.broadcastRect = function() {
+          var rr = this.contentRect_;
+          return this.broadcastWidth = rr.width, this.broadcastHeight = rr.height, rr
+        }, rr
       }(),
-      Se = function(ee, Me) {
-        var Pe = function(ee) {
-          var Me = ee.x,
-            Pe = ee.y,
-            Be = ee.width,
-            fe = ee.height,
-            Ee = "undefined" !== typeof DOMRectReadOnly ? DOMRectReadOnly : Object,
-            Ne = Object.create(Ee.prototype);
-          return Ue(Ne, {
-            x: Me,
-            y: Pe,
-            width: Be,
-            height: fe,
-            top: Pe,
-            right: Me + Be,
-            bottom: fe + Pe,
-            left: Me
-          }), Ne
-        }(Me);
-        Ue(this, {
-          target: ee,
-          contentRect: Pe
+      xr = function(rr, Lr) {
+        var tr = function(rr) {
+          var Lr = rr.x,
+            tr = rr.y,
+            pr = rr.width,
+            sr = rr.height,
+            Kr = "undefined" !== typeof DOMRectReadOnly ? DOMRectReadOnly : Object,
+            Cr = Object.create(Kr.prototype);
+          return Rr(Cr, {
+            x: Lr,
+            y: tr,
+            width: pr,
+            height: sr,
+            top: tr,
+            right: Lr + pr,
+            bottom: sr + tr,
+            left: Lr
+          }), Cr
+        }(Lr);
+        Rr(this, {
+          target: rr,
+          contentRect: tr
         })
       },
-      re = function() {
-        function ee(ee, Me, Pe) {
-          if (this.activeObservations_ = [], this.observations_ = new Be, "function" !== typeof ee) throw new TypeError("The callback provided as parameter 1 is not a function.");
-          this.callback_ = ee, this.controller_ = Me, this.callbackCtx_ = Pe
+      jr = function() {
+        function rr(rr, Lr, tr) {
+          if (this.activeObservations_ = [], this.observations_ = new pr, "function" !== typeof rr) throw new TypeError("The callback provided as parameter 1 is not a function.");
+          this.callback_ = rr, this.controller_ = Lr, this.callbackCtx_ = tr
         }
-        return ee.prototype.observe = function(ee) {
+        return rr.prototype.observe = function(rr) {
           if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
           if ("undefined" !== typeof Element && Element instanceof Object) {
-            if (!(ee instanceof Ke(ee).Element)) throw new TypeError('parameter 1 is not of type "Element".');
-            var Me = this.observations_;
-            Me.has(ee) || (Me.set(ee, new Ze(ee)), this.controller_.addObserver(this), this.controller_.refresh())
+            if (!(rr instanceof Nr(rr).Element)) throw new TypeError('parameter 1 is not of type "Element".');
+            var Lr = this.observations_;
+            Lr.has(rr) || (Lr.set(rr, new wr(rr)), this.controller_.addObserver(this), this.controller_.refresh())
           }
-        }, ee.prototype.unobserve = function(ee) {
+        }, rr.prototype.unobserve = function(rr) {
           if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
           if ("undefined" !== typeof Element && Element instanceof Object) {
-            if (!(ee instanceof Ke(ee).Element)) throw new TypeError('parameter 1 is not of type "Element".');
-            var Me = this.observations_;
-            Me.has(ee) && (Me.delete(ee), Me.size || this.controller_.removeObserver(this))
+            if (!(rr instanceof Nr(rr).Element)) throw new TypeError('parameter 1 is not of type "Element".');
+            var Lr = this.observations_;
+            Lr.has(rr) && (Lr.delete(rr), Lr.size || this.controller_.removeObserver(this))
           }
-        }, ee.prototype.disconnect = function() {
+        }, rr.prototype.disconnect = function() {
           this.clearActive(), this.observations_.clear(), this.controller_.removeObserver(this)
-        }, ee.prototype.gatherActive = function() {
-          var ee = this;
-          this.clearActive(), this.observations_.forEach((function(Me) {
-            Me.isActive() && ee.activeObservations_.push(Me)
+        }, rr.prototype.gatherActive = function() {
+          var rr = this;
+          this.clearActive(), this.observations_.forEach((function(Lr) {
+            Lr.isActive() && rr.activeObservations_.push(Lr)
           }))
-        }, ee.prototype.broadcastActive = function() {
+        }, rr.prototype.broadcastActive = function() {
           if (this.hasActive()) {
-            var ee = this.callbackCtx_,
-              Me = this.activeObservations_.map((function(ee) {
-                return new Se(ee.target, ee.broadcastRect())
+            var rr = this.callbackCtx_,
+              Lr = this.activeObservations_.map((function(rr) {
+                return new xr(rr.target, rr.broadcastRect())
               }));
-            this.callback_.call(ee, Me, ee), this.clearActive()
+            this.callback_.call(rr, Lr, rr), this.clearActive()
           }
-        }, ee.prototype.clearActive = function() {
+        }, rr.prototype.clearActive = function() {
           this.activeObservations_.splice(0)
-        }, ee.prototype.hasActive = function() {
+        }, rr.prototype.hasActive = function() {
           return this.activeObservations_.length > 0
-        }, ee
+        }, rr
       }(),
-      Ie = "undefined" !== typeof WeakMap ? new WeakMap : new Be,
-      De = function ee(Me) {
-        if (!(this instanceof ee)) throw new TypeError("Cannot call a class as a function.");
+      gr = "undefined" !== typeof WeakMap ? new WeakMap : new pr,
+      cr = function rr(Lr) {
+        if (!(this instanceof rr)) throw new TypeError("Cannot call a class as a function.");
         if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
-        var Pe = ge.getInstance(),
-          Be = new re(Me, Pe, this);
-        Ie.set(this, Be)
+        var tr = Sr.getInstance(),
+          pr = new jr(Lr, tr, this);
+        gr.set(this, pr)
       };
-    ["observe", "unobserve", "disconnect"].forEach((function(ee) {
-      De.prototype[ee] = function() {
-        var Me;
-        return (Me = Ie.get(this))[ee].apply(Me, arguments)
+    ["observe", "unobserve", "disconnect"].forEach((function(rr) {
+      cr.prototype[rr] = function() {
+        var Lr;
+        return (Lr = gr.get(this))[rr].apply(Lr, arguments)
       }
     }));
-    const be = "undefined" !== typeof Ee.ResizeObserver ? Ee.ResizeObserver : De
+    const lr = "undefined" !== typeof Kr.ResizeObserver ? Kr.ResizeObserver : cr
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

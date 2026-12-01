@@ -1,1710 +1,2552 @@
 export const id = 294;
 export const ids = [294];
 export const modules = {
-  42315: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      default: () => rM
+  41681: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => sr
     });
-    const Be = 2.5,
-      fe = 1500,
-      Ee = {
-        jingle: 3,
-        scatter: 2,
-        reindeer: 0,
-        mistletoe: 0
-      };
-    var Ne = Pe(59),
-      Qe = Pe(3547),
-      Fe = Pe(1251),
-      ge = Pe.n(Fe),
-      Ue = Pe(39134),
-      Ke = Pe(1355),
-      ke = Pe(1697);
+    const pr = 1e3;
 
-    function ie(ee, Me) {
-      (0, Ne.useLayoutEffect)((() => {
-        if (!Me) return;
-        const Pe = document.documentElement.classList;
-        return Pe.add(ee), () => {
-          Pe.remove(ee)
+    function sr(rr, Lr) {
+      const tr = performance.now() + rr;
+      return 0 !== Lr && Math.abs(tr - Lr) < pr ? Lr : tr
+    }
+  },
+  41675: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => Kr,
+      i: () => Cr
+    });
+    var pr = tr(33),
+      sr = tr(1627);
+    class Kr {
+      constructor(rr, Lr) {
+        this.sliceEvent = rr, this.slices = Lr, this.seq = 0
+      }
+      get(rr) {
+        return this.slices[rr]
+      }
+      set(rr, Lr) {
+        this.slices[rr] = Lr, pr.l.qN(this.sliceEvent(rr), Lr, !0)
+      }
+      entry(rr) {
+        return {
+          seq: ++this.seq,
+          at: performance.now(),
+          wire: rr
         }
-      }), [ee, Me])
-    }
-    var de = Pe(39165),
-      me = Pe(26);
-    const Oe = "fortsRoundChanged",
-      Re = "fortsSelfChanged",
-      ue = "fortsToastChanged",
-      Ze = "fortsMarkersChanged",
-      Se = "fortsRoundEndChanged",
-      re = "fortsFrozenByChanged",
-      Ie = "fortsItemChanged",
-      De = "fortsBoardChanged";
-    class be {
-      constructor() {
-        this.round = {
-          wire: ["none"],
-          endsAt: 0
-        }, this.self = {
-          reloadEndsAt: 0,
-          reloadMs: 1,
-          frozenEndsAt: 0,
-          frozenMs: 1,
-          thawing: !1,
-          protectedEndsAt: 0,
-          frost: 0,
-          frostMax: 1
-        }, this.toasts = {
-          plate: null,
-          big: null,
-          intro: null
-        }, this.markers = [], this.markersAt = 0, this.roundEnd = {
-          wire: ["none"],
-          key: 0,
-          nextAt: 0
-        }, this.frozenBy = ["", 0, 0], this.item = {
-          item: "",
-          charges: 0,
-          endsAt: 0,
-          ms: 1
-        }, this.board = ["", []], this.toastKey = 0
       }
-      receiveRound(ee) {
-        let Me = "round" === ee[0] && "starting" !== ee[5] ? performance.now() + ee[4] : 0;
-        const Pe = this.round.endsAt;
-        0 !== Me && 0 !== Pe && Math.abs(Me - Pe) < 1e3 && (Me = Pe), this.round = {
-          wire: ee,
-          endsAt: Me
-        }, "round" === ee[0] && "none" !== this.roundEnd.wire[0] && this.receiveRoundEnd(["none"]), me.i.cU(Oe, this.round, !0)
-      }
-      receiveSelf(ee) {
-        let [Me, Pe, Be, fe, Ee, Ne, Qe] = ee;
-        const Fe = performance.now(),
-          ge = this.self.frozenEndsAt > Fe;
-        this.self = {
-          reloadEndsAt: Fe + Me,
-          reloadMs: Math.max(1, Pe),
-          frozenEndsAt: Be > 0 ? Fe + Be : 0,
-          frozenMs: Be > 0 ? ge ? this.self.frozenMs : Be : 1,
-          thawing: fe,
-          protectedEndsAt: Ee > 0 ? Fe + Ee : 0,
-          frost: Ne,
-          frostMax: Math.max(1, Qe)
-        }, me.i.cU(Re, this.self, !0)
-      }
-      receiveToast(ee) {
-        this.toasts = {
-          ...this.toasts,
-          [ee[0]]: {
-            wire: ee,
-            key: ++this.toastKey,
-            until: performance.now() + ee[4]
-          }
-        }, me.i.cU(ue, this.toasts, !0)
-      }
-      receiveMarkers(ee) {
-        this.markers = ee, this.markersAt = performance.now(), me.i.cU(Ze, this.markers, !0)
-      }
-      receiveRoundEnd(ee) {
-        const Me = "roundEnd" === ee[0] ? performance.now() + ee[6] : 0;
-        this.roundEnd = {
-          wire: ee,
-          key: this.roundEnd.key + 1,
-          nextAt: Me
-        }, me.i.cU(Se, this.roundEnd, !0)
-      }
-      receiveItem(ee) {
-        let [Me, Pe, Be, fe] = ee;
-        this.item = {
-          item: Me,
-          charges: Pe,
-          endsAt: performance.now() + Be,
-          ms: Math.max(1, fe)
-        }, me.i.cU(Ie, this.item, !0)
-      }
-      receiveBoard(ee) {
-        this.board = ee, me.i.cU(De, this.board, !0)
-      }
-      receiveFrozenBy(ee) {
-        this.frozenBy = ee, me.i.cU(re, this.frozenBy, !0)
-      }
-    }
-    var ve = Pe(1456);
-
-    function ne(ee) {
-      let {
-        className: Me
-      } = ee;
-      return (0, ve.jsx)("svg", {
-        className: Me,
-        viewBox: "-12 -12 24 24",
-        "aria-hidden": !0,
-        children: (0, ve.jsx)("g", {
-          stroke: "currentColor",
-          strokeWidth: "2.2",
-          strokeLinecap: "round",
-          fill: "none",
-          children: [0, 60, 120].map((ee => (0, ve.jsxs)("g", {
-            transform: `rotate(${ee})`,
-            children: [(0, ve.jsx)("line", {
-              x1: "0",
-              y1: "-10",
-              x2: "0",
-              y2: "10"
-            }), (0, ve.jsx)("polyline", {
-              points: "-3,-8 0,-5 3,-8"
-            }), (0, ve.jsx)("polyline", {
-              points: "-3,8 0,5 3,8"
-            })]
-          }, ee)))
-        })
-      })
     }
 
-    function Ae(ee) {
-      let {
-        className: Me
-      } = ee;
-      return (0, ve.jsxs)("svg", {
-        className: Me,
-        viewBox: "0 0 24 28",
-        "aria-hidden": !0,
-        children: [(0, ve.jsx)("circle", {
-          cx: "12",
-          cy: "19",
-          r: "7.5",
-          fill: "currentColor"
-        }), (0, ve.jsx)("circle", {
-          cx: "12",
-          cy: "8.5",
-          r: "5",
-          fill: "currentColor"
-        }), (0, ve.jsx)("rect", {
-          x: "7",
-          y: "1",
-          width: "10",
-          height: "3",
-          fill: "#2b2f3a"
-        }), (0, ve.jsx)("circle", {
-          cx: "10.2",
-          cy: "8",
-          r: "0.9",
-          fill: "#2b2f3a"
-        }), (0, ve.jsx)("circle", {
-          cx: "13.8",
-          cy: "8",
-          r: "0.9",
-          fill: "#2b2f3a"
-        }), (0, ve.jsx)("path", {
-          d: "M12 9.5 L16.5 10.6 L12 11.1 Z",
-          fill: "#f08a24"
-        }), (0, ve.jsx)("rect", {
-          x: "6.5",
-          y: "12.6",
-          width: "11",
-          height: "2.2",
-          fill: "#d7263d"
-        })]
-      })
+    function Cr(rr, Lr) {
+      return (0, sr.c)(rr.sliceEvent(Lr), (() => rr.get(Lr)))
+    }
+  },
+  42115: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      default: () => IL
+    });
+    var pr = tr(72);
+    const sr = "shootingLobby",
+      Kr = {
+        Red: "#fc6464",
+        Blue: "#4f94f1"
+      };
+    var Cr = tr(3672),
+      br = tr(41940),
+      kr = tr(41937),
+      Sr = tr(41648),
+      Rr = tr(1218),
+      Nr = tr.n(Rr),
+      yr = tr(1554),
+      qr = tr(38865),
+      Br = tr(1317),
+      ar = tr(41662),
+      er = tr(41671),
+      Zr = tr(388);
+    const vr = "shootingOverlays:";
+
+    function wr(rr, Lr) {
+      var tr;
+      return "tdm" === Lr && cr(rr) ? Kr[rr] : null !== (tr = (0, Zr.Eb)(rr)) && void 0 !== tr ? tr : "#ffffff"
     }
 
-    function ae(ee) {
-      let {
-        className: Me
-      } = ee;
-      return (0, ve.jsxs)("svg", {
-        className: Me,
-        viewBox: "0 0 24 24",
-        "aria-hidden": !0,
-        children: [(0, ve.jsx)("rect", {
-          x: "3",
-          y: "9",
-          width: "18",
-          height: "13",
-          fill: "#d7263d"
-        }), (0, ve.jsx)("rect", {
-          x: "2",
-          y: "6",
-          width: "20",
-          height: "4.5",
-          fill: "#e63b50"
-        }), (0, ve.jsx)("rect", {
-          x: "10.5",
-          y: "6",
-          width: "3",
-          height: "16",
-          fill: "#ffd34d"
-        }), (0, ve.jsx)("path", {
-          d: "M12 6 C9 1 4.5 3 7 6 Z M12 6 C15 1 19.5 3 17 6 Z",
-          fill: "#ffd34d"
-        })]
-      })
-    }
-
-    function oe(ee) {
-      let {
-        className: Me
-      } = ee;
-      return (0, ve.jsx)("svg", {
-        className: Me,
-        viewBox: "0 0 24 24",
-        "aria-hidden": !0,
-        children: (0, ve.jsx)("path", {
-          d: "M12 2 L14.9 8.6 L22 9.3 L16.6 14 L18.2 21 L12 17.3 L5.8 21 L7.4 14 L2 9.3 L9.1 8.6 Z",
-          fill: "#ffd23f",
-          stroke: "#12202e",
-          strokeWidth: "1.4",
-          strokeLinejoin: "round"
-        })
-      })
-    }
-    const we = {
-      gift: {
-        Icon: ae,
-        fill: "Gold"
-      },
-      crate: {
-        Icon: function(ee) {
-          let {
-            className: Me
-          } = ee;
-          return (0, ve.jsxs)("svg", {
-            className: Me,
-            viewBox: "0 0 24 24",
-            "aria-hidden": !0,
-            children: [(0, ve.jsx)("rect", {
-              x: "3",
-              y: "4",
-              width: "18",
-              height: "16",
-              fill: "#c98a4b",
-              stroke: "#12202e",
-              strokeWidth: "1.4"
-            }), (0, ve.jsx)("path", {
-              d: "M3 4 L21 20 M21 4 L3 20",
-              stroke: "#8a5428",
-              strokeWidth: "2"
-            }), (0, ve.jsx)("rect", {
-              x: "3",
-              y: "4",
-              width: "18",
-              height: "16",
-              fill: "none",
-              stroke: "#8a5428",
-              strokeWidth: "2.6",
-              transform: "scale(0.86) translate(1.95 1.95)"
-            }), (0, ve.jsx)("rect", {
-              x: "10.5",
-              y: "4",
-              width: "3",
-              height: "16",
-              fill: "#c8102e"
-            })]
-          })
-        },
-        fill: "Gold"
-      },
-      jingle: {
-        Icon: function(ee) {
-          let {
-            className: Me
-          } = ee;
-          return (0, ve.jsxs)("svg", {
-            className: Me,
-            viewBox: "0 0 24 24",
-            "aria-hidden": !0,
-            children: [(0, ve.jsx)("path", {
-              d: "M12 3 C7.5 3 6.5 7 6.5 11 L6 15.5 L4 18 L20 18 L18 15.5 L17.5 11 C17.5 7 16.5 3 12 3 Z",
-              fill: "#ffcc4d",
-              stroke: "#12202e",
-              strokeWidth: "1.4",
-              strokeLinejoin: "round"
-            }), (0, ve.jsx)("path", {
-              d: "M9 6.5 C8.4 8 8.3 10 8.3 12",
-              stroke: "#fff3c4",
-              strokeWidth: "1.4",
-              strokeLinecap: "round",
-              fill: "none"
-            }), (0, ve.jsx)("circle", {
-              cx: "12",
-              cy: "20",
-              r: "2",
-              fill: "#c8102e",
-              stroke: "#12202e",
-              strokeWidth: "1.2"
-            }), (0, ve.jsx)("path", {
-              d: "M8.5 3.5 L12 1.5 L15.5 3.5",
-              stroke: "#c8102e",
-              strokeWidth: "2",
-              strokeLinecap: "round",
-              fill: "none"
-            })]
-          })
-        },
-        fill: "Berry"
-      },
-      scatter: {
-        Icon: function(ee) {
-          let {
-            className: Me
-          } = ee;
-          return (0, ve.jsxs)("svg", {
-            className: Me,
-            viewBox: "0 0 24 24",
-            "aria-hidden": !0,
-            children: [(0, ve.jsx)("path", {
-              d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
-              stroke: "#12202e",
-              strokeWidth: "5.6",
-              strokeLinecap: "round",
-              fill: "none"
-            }), (0, ve.jsx)("path", {
-              d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
-              stroke: "#ffffff",
-              strokeWidth: "3.4",
-              strokeLinecap: "round",
-              fill: "none"
-            }), (0, ve.jsx)("path", {
-              d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
-              stroke: "#c8102e",
-              strokeWidth: "3.4",
-              strokeDasharray: "2.2 2.2",
-              fill: "none"
-            })]
-          })
-        },
-        fill: "Candy"
-      },
-      reindeer: {
-        Icon: function(ee) {
-          let {
-            className: Me
-          } = ee;
-          return (0, ve.jsxs)("svg", {
-            className: Me,
-            viewBox: "0 0 24 24",
-            "aria-hidden": !0,
-            children: [(0, ve.jsxs)("g", {
-              stroke: "#b9773e",
-              strokeWidth: "2.2",
-              strokeLinecap: "round",
-              fill: "none",
-              children: [(0, ve.jsx)("path", {
-                d: "M9 13 C7 10 5 8 4 3 M6.2 8.5 L2.5 7.5 M7.8 10.8 L4.5 11.5"
-              }), (0, ve.jsx)("path", {
-                d: "M15 13 C17 10 19 8 20 3 M17.8 8.5 L21.5 7.5 M16.2 10.8 L19.5 11.5"
-              })]
-            }), (0, ve.jsx)("ellipse", {
-              cx: "12",
-              cy: "16",
-              rx: "4.2",
-              ry: "5",
-              fill: "#9b5f2e",
-              stroke: "#12202e",
-              strokeWidth: "1.2"
-            }), (0, ve.jsx)("circle", {
-              cx: "12",
-              cy: "19.6",
-              r: "2.1",
-              fill: "#e0334d",
-              stroke: "#12202e",
-              strokeWidth: "1"
-            }), (0, ve.jsx)("circle", {
-              cx: "10.3",
-              cy: "14.8",
-              r: "0.9",
-              fill: "#12202e"
-            }), (0, ve.jsx)("circle", {
-              cx: "13.7",
-              cy: "14.8",
-              r: "0.9",
-              fill: "#12202e"
-            })]
-          })
-        },
-        fill: "Brown"
-      },
-      mistletoe: {
-        Icon: function(ee) {
-          let {
-            className: Me
-          } = ee;
-          return (0, ve.jsxs)("svg", {
-            className: Me,
-            viewBox: "0 0 24 24",
-            "aria-hidden": !0,
-            children: [(0, ve.jsx)("path", {
-              d: "M12 2 L12 8",
-              stroke: "#c8102e",
-              strokeWidth: "2",
-              strokeLinecap: "round"
-            }), (0, ve.jsx)("path", {
-              d: "M12 9 C7 6 3 8 2.5 12 C6.5 13 10 12 12 9 Z",
-              fill: "#3fae5a",
-              stroke: "#12202e",
-              strokeWidth: "1.2",
-              strokeLinejoin: "round"
-            }), (0, ve.jsx)("path", {
-              d: "M12 9 C17 6 21 8 21.5 12 C17.5 13 14 12 12 9 Z",
-              fill: "#2c8a4f",
-              stroke: "#12202e",
-              strokeWidth: "1.2",
-              strokeLinejoin: "round"
-            }), (0, ve.jsx)("path", {
-              d: "M12 10 C9 13 9 17 11 20 C13.5 17 14 13 12 10 Z",
-              fill: "#3fae5a",
-              stroke: "#12202e",
-              strokeWidth: "1.2",
-              strokeLinejoin: "round"
-            }), (0, ve.jsx)("circle", {
-              cx: "9.5",
-              cy: "12.8",
-              r: "1.7",
-              fill: "#ffffff",
-              stroke: "#12202e",
-              strokeWidth: "1"
-            }), (0, ve.jsx)("circle", {
-              cx: "14.5",
-              cy: "12.8",
-              r: "1.7",
-              fill: "#ffffff",
-              stroke: "#12202e",
-              strokeWidth: "1"
-            })]
-          })
-        },
-        fill: "Pine"
-      },
-      warm: {
-        Icon: function(ee) {
-          let {
-            className: Me
-          } = ee;
-          return (0, ve.jsxs)("svg", {
-            className: Me,
-            viewBox: "0 0 24 24",
-            "aria-hidden": !0,
-            children: [(0, ve.jsx)("path", {
-              d: "M12 2 C13 6 18 8 18 14 C18 18.5 15.3 22 12 22 C8.7 22 6 18.5 6 14 C6 11 7.5 9.5 8.5 8.5 C8.7 10.5 9.5 11.5 10.5 12 C10.5 8 11 5 12 2 Z",
-              fill: "#ff7a1a",
-              stroke: "#12202e",
-              strokeWidth: "1.4",
-              strokeLinejoin: "round"
-            }), (0, ve.jsx)("path", {
-              d: "M12 11 C13 13 15 14.5 15 17 C15 19 13.7 20.5 12 20.5 C10.3 20.5 9 19 9 17 C9 15 11 13.5 12 11 Z",
-              fill: "#ffd23f"
-            })]
-          })
-        },
-        fill: "Berry"
-      },
-      snowflake: {
-        Icon: ne,
-        fill: "Ice"
-      },
-      snowman: {
-        Icon: Ae,
-        fill: "Ice"
-      },
-      star: {
-        Icon: oe,
-        fill: "Pine"
-      },
-      wall: {
-        Icon: function(ee) {
-          let {
-            className: Me
-          } = ee;
-          return (0, ve.jsxs)("svg", {
-            className: Me,
-            viewBox: "0 0 24 24",
-            "aria-hidden": !0,
-            children: [(0, ve.jsx)("rect", {
-              x: "2",
-              y: "5",
-              width: "20",
-              height: "15",
-              fill: "#ffffff",
-              stroke: "#12202e",
-              strokeWidth: "1.4"
-            }), (0, ve.jsx)("path", {
-              d: "M2 10 H22 M2 15 H22 M9 5 V10 M16 5 V10 M5.5 10 V15 M12.5 10 V15 M19 10 V15 M9 15 V20 M16 15 V20",
-              stroke: "#8fb4d6",
-              strokeWidth: "1.4"
-            })]
-          })
-        },
-        fill: "Ice"
+    function xr(rr, Lr) {
+      return {
+        "--team": wr(rr, Lr)
       }
+    }
+    const jr = {
+        Red: `${vr}teamRed`,
+        Blue: `${vr}teamBlue`
+      },
+      gr = {
+        diamonds: `${vr}mutation_diamonds`,
+        explosives: `${vr}mutation_explosives`,
+        gungame: `${vr}mutation_gungame`
+      };
+
+    function cr(rr) {
+      return Object.hasOwn(Kr, rr)
+    }
+    const lr = {
+      normal: "streak",
+      explosives: "streak",
+      diamonds: "diamonds",
+      gungame: "kills"
     };
 
-    function Je(ee) {
-      let {
-        icon: Me,
-        className: Pe
-      } = ee;
-      if (!Me || !(Me in we)) return null;
-      const {
-        Icon: Be,
-        fill: fe
-      } = we[Me];
-      return (0, ve.jsx)("div", {
-        className: `FortsBadge Fill-${fe}${Pe?` ${Pe}`:""}`,
-        children: (0, ve.jsx)(Be, {})
-      })
+    function fr(rr) {
+      return lr[rr]
     }
-    var Xe = Pe(36302);
-
-    function le(ee) {
-      const [Me, Pe] = (0, Ne.useState)(null);
-      return (0, Ne.useLayoutEffect)((() => {
-        if (!ee) return;
-        const Me = [Xe.g, Xe.k].map((ee => document.querySelector(`.${ee}`))).filter((ee => null !== ee)),
-          Be = () => {
-            const Be = ee.getBoundingClientRect();
-            let fe = null;
-            for (const ee of Me) {
-              const Me = ee.getBoundingClientRect();
-              var Ee;
-              if (Me.width > 0 && Be.left < Me.right + Xe.e && Be.right > Me.left - Xe.e) fe = Math.max(null !== (Ee = fe) && void 0 !== Ee ? Ee : 0, Math.ceil(Me.bottom) + Xe.e / 2)
-            }
-            Pe(fe)
-          };
-        Be();
-        const fe = new ResizeObserver(Be);
-        fe.observe(ee);
-        for (const ee of Me) fe.observe(ee);
-        return window.addEventListener("resize", Be), () => {
-          fe.disconnect(), window.removeEventListener("resize", Be)
-        }
-      }), [ee]), Me
-    }
-    const Ge = {
-        victory: "snowballFortsHud:victory",
-        defeat: "snowballFortsHud:defeat",
-        draw: "snowballFortsHud:draw"
-      },
-      Ve = {
-        freezer: {
-          title: "snowballFortsHud:topFreezer",
-          count: "snowballFortsHud:freezes"
-        },
-        thawer: {
-          title: "snowballFortsHud:bestFriend",
-          count: "snowballFortsHud:thaws"
-        }
+    var ur = tr(41675),
+      Hr = tr(1423);
+    const Er = ["Red", "Blue"],
+      Yr = {
+        streak: `${vr}scoreIs_streak`,
+        diamonds: `${vr}scoreIs_diamonds`,
+        kills: `${vr}scoreIs_kills`
       };
 
-    function ye(ee) {
+    function Fr(rr) {
+      var Lr;
       let {
-        toast: Me,
-        team: Pe
-      } = ee;
+        store: tr,
+        variation: pr
+      } = rr;
       const {
-        t: Be
-      } = (0, Ke.A)(), fe = function(ee) {
-        const [, Me] = (0, Ne.useState)(0);
-        return (0, Ne.useEffect)((() => {
-          const Pe = ee ? ee.until - performance.now() : 0;
-          if (Pe <= 0) return;
-          const Be = window.setTimeout((() => {
-            Me((ee => ee + 1))
-          }), Pe);
-          return () => {
-            window.clearTimeout(Be)
-          }
-        }), [ee]), null !== ee && ee.until > performance.now()
-      }(Me), [Ee, Qe] = (0, Ne.useState)(null), Fe = le(Ee), Ue = Boolean(fe && Me);
-      return ie("FortsStateIntro", Ue), Ue && Me ? (0, ve.jsxs)("div", {
-        ref: Qe,
-        className: ge()("FortsIntro", `Team-${Pe}`),
-        style: null === Fe ? void 0 : {
-          top: Fe
-        },
-        children: [Me.wire[1] && (0, ve.jsx)("div", {
-          className: "FortsIntroMap",
-          children: Me.wire[1]
-        }), (0, ve.jsx)("div", {
-          className: "FortsIntroLead",
-          children: Be("snowballFortsHud:youreOn")
-        }), (0, ve.jsxs)("div", {
-          className: "FortsIntroTeam",
-          children: ["Ice" === Pe ? (0, ve.jsx)(ne, {
-            className: "FortsIntroCrest"
-          }) : (0, ve.jsx)(Ae, {
-            className: "FortsIntroCrest"
-          }), Be(ze[Pe])]
-        }), (0, ve.jsx)("div", {
-          className: "FortsIntroGoal",
-          children: Me.wire[2]
-        }), (0, ve.jsxs)("div", {
-          className: "FortsIntroSteps",
-          children: [(0, ve.jsx)(Le, {
-            icon: "snowflake",
-            text: Be("snowballFortsHud:stepThrow")
-          }), (0, ve.jsx)(Le, {
-            icon: "wall",
-            text: Be("snowballFortsHud:stepBuild")
-          }), (0, ve.jsx)(Le, {
-            icon: "snowman",
-            text: Be("snowballFortsHud:stepThaw")
-          })]
-        })]
-      }, Me.key) : null
-    }
-
-    function Le(ee) {
-      let {
-        icon: Me,
-        text: Pe
-      } = ee;
-      return (0, ve.jsxs)("div", {
-        className: "FortsStep",
-        children: [(0, ve.jsx)(Je, {
-          icon: Me,
-          className: "FortsStepBadge"
-        }), (0, ve.jsx)("span", {
-          children: Pe
-        })]
-      })
-    }
-    const Ce = (0, Ne.memo)((function(ee) {
-      let {
-        store: Me
-      } = ee;
-      const {
-        t: Pe
-      } = (0, Ke.A)(), Be = (0, ke.i)(Se, Me.roundEnd), fe = Math.max(0, Math.ceil((0, de.e)(Be.nextAt))), Ee = "roundEnd" === Be.wire[0];
-      if (ie("FortsStateRoundOver", Ee), !Ee) return null;
-      const [, Ne, Qe, Fe, Ue, me, , Oe] = Be.wire;
-      return (0, ve.jsxs)("div", {
-        className: ge()("FortsRoundEnd", `Result-${Ne}`, Qe && `Winner-${Qe}`),
-        children: [(0, ve.jsx)("div", {
-          className: "FortsRibbonWrap",
-          children: (0, ve.jsx)("div", {
-            className: "FortsRibbon",
-            children: (0, ve.jsx)("span", {
-              children: Pe(Ge[Ne])
-            })
-          })
-        }), Qe && (0, ve.jsx)("div", {
-          className: "FortsRoundEndSub",
-          children: Pe("snowballFortsHud:teamWins", {
-            team: Pe(ze[Qe])
-          })
-        }), (0, ve.jsxs)("div", {
-          className: "FortsRoundEndLine",
-          children: [(0, ve.jsx)(ne, {
-            className: "FortsRoundEndCrest Ice"
-          }), (0, ve.jsxs)("div", {
-            className: "FortsRoundEndTrack",
-            children: [(0, ve.jsx)("i", {
-              style: {
-                width: Fe / Ue * 100 + "%"
-              }
-            }), (0, ve.jsx)("b", {
-              style: {
-                left: Fe / Ue * 100 + "%"
-              }
-            })]
-          }), (0, ve.jsx)(Ae, {
-            className: "FortsRoundEndCrest Snow"
-          })]
-        }), me.length > 0 && (0, ve.jsx)("div", {
-          className: "FortsAwards",
-          children: me.map((ee => {
-            let [Me, Be, fe, Ee] = ee;
-            return (0, ve.jsxs)("div", {
-              className: ge()("FortsAward", `Team-${Ee}`),
-              children: [(0, ve.jsx)("div", {
-                className: "FortsAwardTitle",
-                children: Pe(Ve[Me].title)
-              }), (0, ve.jsx)("div", {
-                className: ge()("FortsAwardName", {
-                  Long: Be.length > 14
-                }),
-                children: Be
-              }), (0, ve.jsx)("div", {
-                className: "FortsAwardValue",
-                children: Pe(Ve[Me].count, {
-                  count: fe
-                })
-              })]
-            }, Me)
-          }))
-        }), (0, ve.jsxs)("div", {
-          className: "FortsNextRound",
-          children: [Pe("snowballFortsHud:nextRound", {
-            seconds: fe
-          }), Oe && (0, ve.jsx)("b", {
-            children: Pe("snowballFortsHud:nextMap", {
-              map: Oe
-            })
-          })]
-        })]
-      }, Be.key)
-    }));
-
-    function We(ee) {
-      let {
-        store: Me
-      } = ee;
-      const {
-        t: Pe
-      } = (0, Ke.A)(), [Be, fe] = (0, ke.i)(De, Me.board);
-      return Be || 0 !== fe.length ? (0, ve.jsxs)("div", {
-        className: "FortsStarBoard",
-        children: [Be && (0, ve.jsxs)("div", {
-          className: "FortsStarBoardNext",
-          children: [Pe("snowballFortsHud:nextMapLabel"), (0, ve.jsx)("b", {
-            children: Be
-          })]
-        }), fe.length > 0 && (0, ve.jsxs)("div", {
-          className: "FortsStarBoardTitle",
-          children: [(0, ve.jsx)(oe, {
-            className: "FortsStarBoardIcon"
-          }), Pe("snowballFortsHud:starBoard")]
-        }), fe.map(((ee, Me) => {
-          let [Pe, Be] = ee;
-          return (0, ve.jsxs)("div", {
-            className: "FortsStarBoardRow",
-            children: [(0, ve.jsx)("b", {
-              children: Me + 1
-            }), (0, ve.jsx)("span", {
-              children: Pe
-            }), (0, ve.jsxs)("em", {
-              children: ["\u2b50 ", Be]
-            })]
-          }, Pe)
-        })), fe.length > 0 && (0, ve.jsx)("div", {
-          className: "FortsStarBoardHint",
-          children: Pe("snowballFortsHud:starBoardHint")
-        })]
-      }) : null
-    }
-    const Ye = {
-        jingle: "snowballFortsHud:itemJingle",
-        reindeer: "snowballFortsHud:itemReindeer",
-        mistletoe: "snowballFortsHud:itemMistletoe",
-        scatter: "snowballFortsHud:itemScatter"
-      },
-      Te = {
-        jingle: "snowballFortsHud:itemJingleHint",
-        reindeer: "snowballFortsHud:itemReindeerHint",
-        mistletoe: "snowballFortsHud:itemMistletoeHint",
-        scatter: "snowballFortsHud:itemScatterHint"
-      };
-
-    function xe(ee) {
-      let {
-        store: Me
-      } = ee;
-      const {
-        t: Pe
-      } = (0, Ke.A)(), Be = (0, ke.i)(Ie, Me.item), fe = (0, de.e)(Be.endsAt);
-      if (!Be.item || fe <= 0) return null;
-      const Ne = Ee[Be.item];
-      return (0, ve.jsxs)("div", {
-        className: ge()("FortsItemChip", `Item-${Be.item}`),
-        children: [(0, ve.jsx)(Je, {
-          icon: Be.item,
-          className: "FortsItemBadge"
-        }), (0, ve.jsxs)("div", {
-          className: "FortsItemBody",
-          children: [(0, ve.jsxs)("div", {
-            className: "FortsItemName",
-            children: [Pe(Ye[Be.item]), Ne > 0 && (0, ve.jsx)("span", {
-              className: "FortsItemPips",
-              children: Array.from({
-                length: Ne
-              }, ((ee, Me) => (0, ve.jsx)("i", {
-                className: ge()({
-                  Spent: Me >= Be.charges
-                })
-              }, Me)))
-            })]
-          }), (0, ve.jsx)("div", {
-            className: "FortsItemHint",
-            children: Pe(Te[Be.item])
-          }), (0, ve.jsx)("div", {
-            className: "FortsItemTimer",
-            children: (0, ve.jsx)("i", {
-              style: {
-                animationDuration: `${Be.ms}ms`,
-                animationDelay: `${Math.round(1e3*fe-Be.ms)}ms`
-              }
-            })
-          })]
-        })]
-      }, `${Be.item}${Be.endsAt}`)
-    }
-    const He = (0, Ne.forwardRef)((function(ee, Me) {
-        let {
-          item: Pe
-        } = ee;
-        const {
-          t: Be
-        } = (0, Ke.A)(), {
-          Icon: fe,
-          fill: Ee
-        } = we[Pe && Pe in we ? Pe : "crate"];
-        return (0, ve.jsxs)("div", {
-          ref: Me,
-          className: "FortsMarker Kind-crate",
-          children: [(0, ve.jsx)("div", {
-            className: `FortsCrateBadge Fill-${Ee}`,
-            children: (0, ve.jsx)(fe, {
-              className: "FortsMarkerIcon"
-            })
-          }), (0, ve.jsx)("span", {
-            children: Be(Pe && Pe in Ye ? Ye[Pe] : "snowballFortsHud:grab")
-          })]
-        })
-      })),
-      qe = 2 * Math.PI * 15,
-      ze = {
-        Ice: "snowballFortsHud:teamIce",
-        Snow: "snowballFortsHud:teamSnow"
-      };
-
-    function pe(ee) {
-      let {
-        store: Me,
-        reticle: Pe,
-        markers: Be
-      } = ee;
-      const fe = (0, ke.i)(Oe, Me.round),
-        Ee = (0, ke.i)(Re, Me.self),
-        Ne = (0, ke.i)(ue, Me.toasts),
-        Qe = (0, ke.i)(Ze, Me.markers),
-        Fe = (0, ke.i)(re, Me.frozenBy),
-        ge = "roundEnd" === (0, ke.i)(Se, Me.roundEnd).wire[0],
-        Ke = "round" === fe.wire[0] ? fe.wire[1] : null;
-      return (0, ve.jsxs)(ve.Fragment, {
-        children: [(0, ve.jsx)(eM, {
-          wire: Qe,
-          markers: Be
-        }), (0, ve.jsx)(te, {
-          self: Ee,
-          frozenByName: Fe[0],
-          markers: Be
-        }), !ge && (0, ve.jsx)(ce, {
-          round: fe,
-          markers: Be
-        }), (0, ve.jsx)(se, {
-          reticle: Pe
-        }), (0, ve.jsx)(he, {
-          self: Ee
-        }), (0, ve.jsx)(PM, {
-          toast: Ne.big,
-          className: "FortsBig"
-        }), Ke && (0, ve.jsx)(ye, {
-          toast: Ne.intro,
-          team: Ke
-        }), (0, ve.jsx)(Ce, {
-          store: Me
-        }), !Ke && !ge && (0, ve.jsx)(We, {
-          store: Me
-        }), (0, ve.jsxs)(Ue.i, {
-          children: [(0, ve.jsx)(xe, {
-            store: Me
-          }), (0, ve.jsx)(PM, {
-            toast: Ne.plate,
-            className: "FortsPlate"
-          })]
-        })]
-      })
-    }
-    const ce = (0, Ne.memo)((function(ee) {
-      let {
-        round: Me,
-        markers: Pe
-      } = ee;
-      const {
-        t: Be
-      } = (0, Ke.A)(), [fe, Ee] = (0, Ne.useState)(null), Qe = le(fe), Fe = "round" === Me.wire[0] ? Me.wire[5] : null;
-      if ((0, Ne.useLayoutEffect)((() => {
-          if (!fe) return;
-          const ee = fe.querySelector(".FortsClock"),
-            Me = () => {
-              Pe.setTopBarBottom((null !== ee && void 0 !== ee ? ee : fe).getBoundingClientRect().bottom), Pe.refreshRootFont()
-            };
-          Me();
-          const Be = new ResizeObserver(Me);
-          return Be.observe(fe), ee && Be.observe(ee), () => {
-            Be.disconnect(), Pe.setTopBarBottom(0)
-          }
-        }), [fe, Qe, Fe, Pe]), "round" !== Me.wire[0]) return null;
-      const [, Ue, ke, ie, , de] = Me.wire, me = ke / ie * 100;
-      return (0, ve.jsxs)("div", {
-        ref: Ee,
-        className: ge()("FortsTopBar", `You-${Ue}`, `Phase-${de}`),
-        style: null === Qe ? void 0 : {
-          top: Qe
-        },
-        children: [(0, ve.jsxs)("div", {
-          className: "FortsCrest Ice",
-          children: [(0, ve.jsx)(ne, {
-            className: "FortsCrestIcon"
-          }), (0, ve.jsx)("span", {
-            children: Be("snowballFortsHud:ice")
-          }), "Ice" === Ue && (0, ve.jsx)("em", {
-            children: Be("snowballFortsHud:you")
-          })]
-        }), (0, ve.jsxs)("div", {
-          className: "FortsTrack",
-          children: [(0, ve.jsx)("div", {
-            className: "FortsTrackIce",
-            style: {
-              width: `${me}%`
-            }
-          }), (0, ve.jsx)("div", {
-            className: "FortsTrackLine",
-            style: {
-              left: `${me}%`
-            }
-          }, ke)]
-        }), (0, ve.jsxs)("div", {
-          className: "FortsCrest Snow",
-          children: [(0, ve.jsx)(Ae, {
-            className: "FortsCrestIcon"
-          }), (0, ve.jsx)("span", {
-            children: Be("snowballFortsHud:snow")
-          }), "Snow" === Ue && (0, ve.jsx)("em", {
-            children: Be("snowballFortsHud:you")
-          })]
-        }), (0, ve.jsx)(je, {
-          round: Me
-        })]
-      })
-    }));
-
-    function je(ee) {
-      let {
-        round: Me
-      } = ee;
-      const {
-        t: Pe
-      } = (0, Ke.A)(), Be = Math.max(0, Math.ceil((0, de.e)(Me.endsAt)));
-      if ("round" !== Me.wire[0]) return null;
-      const fe = Me.wire[5],
-        Ee = "starting" === fe ? Math.ceil(Me.wire[4] / 1e3) : Be;
-      return (0, ve.jsxs)("div", {
-        className: ge()("FortsClock", {
-          Urgent: "starting" !== fe && Be <= 10
+        t: sr
+      } = (0, Br.z)(), Kr = (0, ur.i)(tr, "leaderboard"), Cr = (0, ur.i)(tr, "hud"), [, br = "lobby", , kr = "normal", , , Sr = "", , , Rr = null] = null !== (Lr = Cr.wire) && void 0 !== Lr ? Lr : [], Zr = (0, qr.h)("match" === br ? Cr.endsAt : 0), wr = (0, er.h)(), xr = "tdm" === pr, cr = "normal" === kr ? null : gr[kr], lr = "Blue" === Sr ? [...Er].reverse() : Er, Fr = rr => "tdm" !== (null === Rr || void 0 === Rr ? void 0 : Rr[0]) ? 0 : "Red" === rr ? Rr[1] : Rr[2];
+      return (0, Hr.jsxs)(ar.i, {
+        titleId: "shootingBoardTitle",
+        title: sr(xr ? `${vr}teamDeathmatch` : `${vr}freeForAll`),
+        className: Nr()({
+          ShootingBoardFfa: !xr
         }),
-        children: ["blizzard" === fe && (0, ve.jsx)("span", {
-          className: "FortsClockTag",
-          children: Pe("snowballFortsHud:blizzard")
-        }), "suddenDeath" === fe && (0, ve.jsx)("span", {
-          className: "FortsClockTag",
-          children: Pe("snowballFortsHud:suddenDeath")
-        }), (0, ve.jsxs)("span", {
-          className: "FortsClockTime",
-          children: [Math.floor(Ee / 60), ":", String(Ee % 60).padStart(2, "0")]
-        })]
-      })
-    }
-    const se = (0, Ne.memo)((function(ee) {
-      let {
-        reticle: Me
-      } = ee;
-      return (0, ve.jsxs)("div", {
-        className: "FortsReticle",
-        ref: Me.bindElement,
-        children: [(0, ve.jsxs)("svg", {
-          viewBox: "-20 -20 40 40",
-          children: [(0, ve.jsx)("circle", {
-            className: "FortsReticleTrack",
-            r: 15
-          }), (0, ve.jsx)("circle", {
-            className: "FortsReticleFill",
-            r: 15,
-            style: {
-              strokeDasharray: qe
-            }
-          }), (0, ve.jsx)("circle", {
-            className: "FortsReticleDot",
-            r: "2.6"
-          }), (0, ve.jsx)("path", {
-            className: "FortsReticleTicks",
-            d: "M13 13 L20 20 M-13 13 L-20 20 M13 -13 L20 -20 M-13 -13 L-20 -20"
+        meta: (0, Hr.jsxs)(Hr.Fragment, {
+          children: [cr && (0, Hr.jsx)("span", {
+            children: sr(cr)
+          }), "match" === br && (0, Hr.jsxs)("span", {
+            children: [(0, Hr.jsx)(yr.d, {
+              name: "stopwatch"
+            }), " ", (0, qr.b)(Zr)]
           })]
-        }), (0, ve.jsx)(ne, {
-          className: "FortsReticleHit"
-        }), (0, ve.jsx)("div", {
-          className: "FortsReticleFrost",
-          ref: Me.bindFrost
-        })]
-      })
-    }));
-
-    function he(ee) {
-      let {
-        self: Me
-      } = ee;
-      const {
-        frost: Pe,
-        frostMax: Be,
-        frozenEndsAt: fe
-      } = Me;
-      return Pe <= 0 || 0 !== fe ? null : (0, ve.jsxs)(ve.Fragment, {
-        children: [(0, ve.jsx)("div", {
-          className: "FortsChill",
-          style: {
-            opacity: Pe / Be
-          }
-        }), (0, ve.jsx)("div", {
-          className: ge()("FortsFrostBar", {
-            Danger: Pe >= Be - 1
-          }),
-          children: Array.from({
-            length: Be
-          }, ((ee, Me) => (0, ve.jsx)("span", {
-            className: ge()({
-              Filled: Me < Pe
-            })
-          }, Me)))
-        })]
-      })
-    }
-
-    function te(ee) {
-      let {
-        self: Me,
-        frozenByName: Pe,
-        markers: Be
-      } = ee;
-      const {
-        t: fe
-      } = (0, Ke.A)(), Ee = (0, de.e)(Me.frozenEndsAt), Ne = 0 !== Me.frozenEndsAt && Ee > 0, Qe = (0, de.e)(Me.protectedEndsAt) > 0 && 0 !== Me.protectedEndsAt;
-      return ie("FortsStateFrozen", Ne), Ne ? (0, ve.jsxs)("div", {
-        className: ge()("FortsFrozen", {
-          Thawing: Me.thawing
         }),
-        children: [(0, ve.jsx)("div", {
-          className: "FortsFrost"
-        }), (0, ve.jsxs)("div", {
-          className: "FortsFrozenCard",
-          children: [(0, ve.jsxs)("div", {
-            className: "FortsFrozenTitle",
-            children: [(0, ve.jsx)(ne, {
-              className: "FortsFrozenIcon"
-            }), fe("snowballFortsHud:frozen")]
-          }), Pe && (0, ve.jsxs)("div", {
-            className: "FortsFrozenBy",
-            children: [(0, ve.jsx)("span", {
-              className: "FortsFrozenArrow",
-              ref: Be.bindArrow,
-              children: "\u25b2"
-            }), fe("snowballFortsHud:frozenBy", {
-              name: Pe
-            })]
-          }), (0, ve.jsxs)("div", {
-            className: "FortsFrozenMeterRow",
-            children: [(0, ve.jsx)("div", {
-              className: "FortsFrozenMeter",
-              children: (0, ve.jsx)("i", {
-                style: {
-                  animationDuration: `${Me.frozenMs}ms`,
-                  animationDelay: `${Math.round(1e3*Ee-Me.frozenMs)}ms`
-                }
-              }, Me.frozenEndsAt)
-            }), (0, ve.jsx)("b", {
-              className: "FortsFrozenSeconds",
-              children: Math.ceil(Ee)
-            })]
-          }), (0, ve.jsx)("div", {
-            className: "FortsFrozenHint",
-            children: Me.thawing ? fe("snowballFortsHud:thawing") : fe("snowballFortsHud:friendCanThawFaster")
+        footer: (0, Hr.jsxs)(Hr.Fragment, {
+          children: [(0, Hr.jsx)("span", {
+            children: sr(Yr[fr(kr)])
+          }), (0, Hr.jsx)("span", {
+            children: sr(`${vr}kdLegend`)
           })]
-        })]
-      }) : Qe ? (0, ve.jsx)("div", {
-        className: "FortsSafe",
-        children: fe("snowballFortsHud:safe")
-      }) : null
-    }
-    const eM = (0, Ne.memo)((function(ee) {
-        let {
-          wire: Me,
-          markers: Pe
-        } = ee;
-        const {
-          t: Be
-        } = (0, Ke.A)();
-        return (0, ve.jsxs)("div", {
-          ref: Pe.bindRoot,
-          className: "FortsMarkers",
-          children: [(0, ve.jsxs)("div", {
-            ref: Pe.bindThawBar,
-            className: "FortsThawBar",
-            children: [(0, ve.jsx)("span", {
-              children: Be("snowballFortsHud:thawingFriend")
-            }), (0, ve.jsx)("div", {
-              className: "FortsThawBarTrack",
-              children: (0, ve.jsx)("div", {
-                className: "FortsThawBarFill"
-              })
-            }), (0, ve.jsx)("b", {
-              className: "FortsThawBarSeconds"
-            })]
-          }), (0, ve.jsx)("svg", {
-            className: "FortsThawRings",
-            viewBox: "0 0 100 100",
-            preserveAspectRatio: "none",
-            children: Me.map(((ee, Me) => {
-              let [Be] = ee;
-              return "frozenFriend" === Be ? (0, ve.jsxs)("g", {
-                ref: Pe.bindRing(Me),
-                children: [(0, ve.jsx)("path", {
-                  className: "FortsRingShade",
-                  vectorEffect: "non-scaling-stroke"
-                }), (0, ve.jsx)("path", {
-                  className: "FortsRingLine",
-                  vectorEffect: "non-scaling-stroke"
-                })]
-              }, `${Be}${Me}`) : null
-            }))
-          }), Me.map(((ee, Me) => {
-            let [fe, , , , Ee, , Ne] = ee;
-            return "streak" === fe ? (0, ve.jsxs)("div", {
-              ref: Pe.bindMarker(Me),
-              className: "FortsMarker Kind-streak",
-              children: [(0, ve.jsx)(oe, {
-                className: "FortsMarkerIcon"
-              }), (0, ve.jsx)("span", {
-                children: Be("snowballFortsHud:streak", {
-                  count: Ee
-                })
-              })]
-            }, `${fe}${Me}`) : "crate" === fe ? (0, ve.jsx)(He, {
-              ref: Pe.bindMarker(Me),
-              item: null !== Ne && void 0 !== Ne ? Ne : ""
-            }, `${fe}${Me}`) : "present" === fe ? (0, ve.jsxs)("div", {
-              ref: Pe.bindMarker(Me),
-              className: "FortsMarker Kind-present",
-              children: [(0, ve.jsx)(ae, {
-                className: "FortsMarkerIcon"
-              }), (0, ve.jsx)("span", {
-                children: Be("snowballFortsHud:grab")
-              })]
-            }, `${fe}${Me}`) : (0, ve.jsxs)("div", {
-              ref: Pe.bindMarker(Me),
-              className: "FortsMarker Kind-frozenFriend",
-              children: [(0, ve.jsxs)("div", {
-                className: "FortsThawIcon",
-                children: [(0, ve.jsx)(ne, {
-                  className: "FortsMarkerIcon"
-                }), (0, ve.jsx)("svg", {
-                  className: "FortsThawMeter",
-                  viewBox: "0 0 40 40",
-                  children: (0, ve.jsx)("circle", {
-                    className: "FortsThawMeterFill",
-                    cx: "20",
-                    cy: "20",
-                    r: "18",
-                    pathLength: 100
-                  })
-                })]
-              }), (0, ve.jsx)("span", {
-                className: "FortsThawOut",
-                children: Be("snowballFortsHud:thaw")
-              }), (0, ve.jsx)("span", {
-                className: "FortsThawBlocked",
-                children: Be("snowballFortsHud:thawBlocked")
-              }), (0, ve.jsxs)("span", {
-                className: "FortsThawIn",
-                children: [Be("snowballFortsHud:thawStay"), " ", (0, ve.jsx)("b", {
-                  className: "FortsThawSeconds"
-                })]
-              })]
-            }, `${fe}${Me}`)
-          }))]
-        })
-      })),
-      MM = 180;
-
-    function PM(ee) {
-      let {
-        toast: Me,
-        className: Pe
-      } = ee;
-      const Be = function(ee) {
-        const [, Me] = (0, Ne.useState)(0);
-        (0, Ne.useEffect)((() => {
-          if (!ee) return;
-          const Pe = [ee.until, ee.until + MM].map((ee => window.setTimeout((() => {
-            Me((ee => ee + 1))
-          }), Math.max(0, ee - performance.now()))));
-          return () => {
-            for (const ee of Pe) window.clearTimeout(ee)
-          }
-        }), [ee]);
-        const Pe = performance.now();
-        if (!ee || Pe >= ee.until + MM) return "hidden";
-        return Pe >= ee.until ? "leaving" : "shown"
-      }(Me);
-      if ("hidden" === Be || !Me) return null;
-      const [, fe, Ee, Qe, , Fe] = Me.wire, Ue = (0, ve.jsxs)("div", {
-        className: ge()(Pe, `Tone-${Qe}`, {
-          Leaving: "leaving" === Be,
-          HasIcon: !!Fe
         }),
-        children: [(0, ve.jsx)(Je, {
-          icon: Fe,
-          className: `${Pe}Badge`
-        }), (0, ve.jsxs)("div", {
-          className: `${Pe}Text`,
-          children: [(0, ve.jsx)("div", {
-            className: `${Pe}Title`,
-            children: fe
-          }), Ee && (0, ve.jsx)("div", {
-            className: `${Pe}Detail`,
-            children: Ee
-          })]
-        })]
-      }, Me.key);
-      return "FortsPlate" === Pe ? (0, ve.jsx)("div", {
-        className: ge()("FortsPlateWrap", {
-          Leaving: "leaving" === Be
-        }),
-        children: Ue
-      }, Me.key) : Ue
-    }
-    var BM = Pe(41046),
-      fM = Pe(41108);
-    const EM = {
-      frozenFriend: 0,
-      crate: 1,
-      present: 2,
-      streak: 3
-    };
-    class NM {
-      constructor(ee, Me, Pe) {
-        this.api = ee, this.localPlayerId = Me, this.store = Pe, this.markers = new Map, this.rings = new Map, this.refs = new Map, this.ringRefs = new Map, this.thaw = new Map, this.arrow = null, this.root = null, this.shownSelfFrozen = !1, this.bar = null, this.barShownPct = -1, this.barSeconds = "", this.shownArrowDeg = NaN, this.viewport = {
-          width: window.innerWidth,
-          height: window.innerHeight
-        }, this.target = [0, 0, 0], this.shownMarkers = null, this.shownCount = 0, this.shownFlags = new Map, this.topBarBottom = 0, this.rootFontPx = QM(), this.touch = window.matchMedia("(pointer: coarse)").matches, this.bindThawBar = ee => {
-          this.bar = ee ? {
-            root: ee,
-            fill: ee.querySelector(".FortsThawBarFill"),
-            seconds: ee.querySelector(".FortsThawBarSeconds")
-          } : null, this.barShownPct = -1
-        }, this.bindRoot = ee => {
-          this.root = ee, this.shownSelfFrozen = !1
-        }, this.bindArrow = ee => {
-          this.arrow = ee, this.shownArrowDeg = NaN
-        }, this.shownMarkerEls = new Map, this.shownEdgeDeg = new Map, this.edgePlaced = [], this.screenPlaced = [], this.nS = () => {
-          this.viewport = {
-            width: window.innerWidth,
-            height: window.innerHeight
-          }, this.rootFontPx = QM()
-        }, window.addEventListener("resize", this.nS)
-      }
-      bindMarker(ee) {
-        let Me = this.refs.get(ee);
-        return Me || (Me = Me => {
-          this.shownFlags.delete(ee), this.shownEdgeDeg.delete(ee), Me ? this.markers.set(ee, {
-            marker: Me,
-            meter: Me.querySelector(".FortsThawMeterFill"),
-            seconds: Me.querySelector(".FortsThawSeconds")
-          }) : this.markers.delete(ee)
-        }, this.refs.set(ee, Me)), Me
-      }
-      bindRing(ee) {
-        let Me = this.ringRefs.get(ee);
-        return Me || (Me = Me => {
-          Me ? this.rings.set(ee, {
-            group: Me,
-            paths: [...Me.querySelectorAll("path")]
-          }) : this.rings.delete(ee)
-        }, this.ringRefs.set(ee, Me)), Me
-      }
-      setTopBarBottom(ee) {
-        this.topBarBottom = ee
-      }
-      refreshRootFont() {
-        this.rootFontPx = QM()
-      }
-      frame(ee) {
-        const Me = (50 - ee.screenBandPct.y) / 100 * this.viewport.height,
-          Pe = {
-            x: 30,
-            top: Math.max(30, this.topBarBottom + 22),
-            bottom: 22 + Me
+        children: [xr && lr.map((rr => (0, Hr.jsx)(ir, {
+          title: sr(jr[rr]),
+          team: {
+            id: rr,
+            score: Fr(rr),
+            mine: rr === Sr
           },
-          fe = this.api.checkValid(this.localPlayerId) ? this.api.pI(this.localPlayerId) : null,
-          Ee = performance.now(),
-          Ne = this.store.self.frozenEndsAt > Ee;
-        this.root && Ne !== this.shownSelfFrozen && (this.shownSelfFrozen = Ne, this.root.classList.toggle("SelfFrozen", Ne)), this.shownMarkers !== this.store.markers && (this.shownMarkers = this.store.markers, this.keepThawFor(this.store.markers.filter((ee => {
-          let [Me] = ee;
-          return "frozenFriend" === Me
-        })).length));
-        let Qe = -1;
-        this.edgePlaced.length = 0, this.screenPlaced.length = 0;
-        const Fe = (this.touch ? 3 : 2.5) * this.rootFontPx,
-          ge = this.store.markers.map(((ee, Me) => Me)).sort(((ee, Me) => {
-            var Pe, Be;
-            return (null !== (Pe = EM[this.store.markers[ee][0]]) && void 0 !== Pe ? Pe : 9) - (null !== (Be = EM[this.store.markers[Me][0]]) && void 0 !== Be ? Be : 9)
-          }));
-        for (const Ue of ge) {
-          const [Me, ge, Ke, ke, ie, de] = this.store.markers[Ue], me = this.markers.get(Ue);
-          if (!me) continue;
-          this.target[0] = ge, this.target[1] = Ke + 3.3, this.target[2] = ke;
-          const Oe = ee.projectWorldPosToViewport(this.target),
-            Re = null !== Oe && void 0 !== Oe ? Oe : ee.projectWorldPosToScreenPos(this.target),
-            ue = (0, fM.e)({
-              x: Re.x,
-              y: Re.y,
-              text: Oe
-            }, Pe, this.viewport),
-            Ze = !Oe || ue.x !== Re.x || ue.y !== Re.y;
-          if (Ze && this.touch && ue.y > 55 && (ue.x = Math.min(ue.x, 78)), Ze) {
-            this.spreadOnEdge(ue);
-            const ee = Math.round(180 * Math.atan2((ue.y - 50) / 100 * this.viewport.height, (ue.x - 50) / 100 * this.viewport.width) / Math.PI / 5);
-            this.shownEdgeDeg.get(Ue) !== ee && (this.shownEdgeDeg.set(Ue, ee), me.marker.style.setProperty("--edgeDeg", 5 * ee + "deg"))
-          }
-          Ze || this.spreadOnScreen(ue);
-          const Se = !Ze && Math.hypot((ue.x - 50) / 100 * this.viewport.width, (ue.y - 50) / 100 * this.viewport.height) < Fe;
-          if (this.showFlags(Ue, me.marker, Ze, Se), (0, BM.c)(me.marker, Math.round(100 * ue.x) / 100, Math.round(100 * ue.y) / 100), "frozenFriend" === Me) {
-            const Me = fe && !Ne ? Math.hypot(fe[0] - ge, fe[2] - ke) : 1 / 0,
-              Pe = this.runThaw(Ue, me, Me <= Be, ie, de, Ee);
-            Me <= Be && (Qe = Math.max(Qe, Pe)), this.drawRing(Ue, ee, ge, Ke, ke, Me)
-          }
+          rows: Kr.filter((Lr => Lr[2] === rr)),
+          localId: wr
+        }, rr))), !xr && (0, Hr.jsx)(ir, {
+          title: sr(`${vr}players`),
+          team: null,
+          rows: Kr,
+          localId: wr
+        })]
+      })
+    }
+
+    function ir(rr) {
+      let {
+        title: Lr,
+        team: tr,
+        rows: pr,
+        localId: sr
+      } = rr;
+      const {
+        t: Kr
+      } = (0, Br.z)(), Cr = (0, er.k)(), br = [{
+        key: "name",
+        header: (0, Hr.jsxs)("span", {
+          className: "MatchBoardTeam",
+          children: [(0, Hr.jsxs)("span", {
+            children: [Lr, (null === tr || void 0 === tr ? void 0 : tr.mine) && (0, Hr.jsxs)("span", {
+              className: "MatchBoardYou",
+              children: [" \xb7 ", Kr(`${vr}you`)]
+            })]
+          }), tr && (0, Hr.jsx)("b", {
+            children: tr.score
+          })]
+        })
+      }, {
+        key: "kills",
+        header: (0, Hr.jsx)("abbr", {
+          title: Kr(`${vr}kills`),
+          children: Kr(`${vr}killsShort`)
+        })
+      }, {
+        key: "deaths",
+        header: (0, Hr.jsx)("abbr", {
+          title: Kr(`${vr}deaths`),
+          children: Kr(`${vr}deathsShort`)
+        })
+      }, {
+        key: "score",
+        header: Kr(`${vr}score`)
+      }];
+      return (0, Hr.jsx)(ar.e, {
+        columns: br,
+        teamStyle: tr ? xr(tr.id, "tdm") : void 0,
+        rows: pr,
+        getRowKey: rr => rr[0],
+        renderRow: (rr, Lr) => {
+          const [pr, Kr, br, kr, Sr, Rr, yr] = rr, qr = Lr + 1;
+          return (0, Hr.jsx)(ar.c, {
+            playerId: pr,
+            name: Cr(Kr),
+            mine: pr === sr,
+            dead: !yr,
+            style: tr ? void 0 : xr(br, "ffa"),
+            lead: !tr && (0, Hr.jsx)("span", {
+              className: Nr()("ShootingBoardPlace", `Place${qr}`),
+              children: qr
+            }),
+            values: [kr, Sr, Rr]
+          })
         }
-        this.showBar(Qe), this.turnArrow(ee.cameraHeading)
-      }
-      dispose() {
-        window.removeEventListener("resize", this.nS), this.markers.clear(), this.rings.clear(), this.refs.clear(), this.ringRefs.clear(), this.thaw.clear(), this.shownFlags.clear(), this.shownMarkerEls.clear(), this.shownEdgeDeg.clear(), this.arrow = null, this.root = null, this.bar = null
-      }
-      runThaw(ee, Me, Pe, Be, Ee, Ne) {
-        let Qe = this.thaw.get(ee);
-        Qe || (Qe = {
-          shownPct: 0,
-          enteredAt: 0,
-          inRange: !1,
-          seconds: ""
-        }, this.thaw.set(ee, Qe)), Pe && !Qe.inRange && (Qe.enteredAt = Ne);
-        let Fe = 0;
-        var ge;
-        (Ee && (Fe = Be + (Ne - this.store.markersAt) / fe * 100), Pe && (Fe = Math.max(Fe, (Ne - Qe.enteredAt) / fe * 100)), Fe = Pe || Ee ? Math.min(100, Math.max(Fe, Qe.shownPct)) : 0, Pe !== Qe.inRange && (Qe.inRange = Pe, Me.marker.classList.toggle("InRange", Pe)), Math.round(Fe) !== Math.round(Qe.shownPct)) && (null === (ge = Me.meter) || void 0 === ge || ge.style.setProperty("stroke-dashoffset", String(100 - Math.round(Fe))));
-        Qe.shownPct = Fe;
-        const Ue = FM(Fe);
-        return Me.seconds && Ue !== Qe.seconds && (Qe.seconds = Ue, Me.seconds.textContent = Ue), Fe
-      }
-      showFlags(ee, Me, Pe, Be) {
-        const fe = (Pe ? 1 : 0) | (Be ? 2 : 0);
-        this.shownFlags.get(ee) === fe && this.shownMarkerEls.get(ee) === Me || (this.shownFlags.set(ee, fe), this.shownMarkerEls.set(ee, Me), Me.classList.toggle("AtEdge", Pe), Me.classList.toggle("NearCentre", Be))
-      }
-      spreadOnScreen(ee) {
-        const {
-          width: Me,
-          height: Pe
-        } = this.viewport;
-        for (let Be = 0; Be < 4; Be++) {
-          const Be = this.screenPlaced.find((Be => Math.hypot((Be.x - ee.x) / 100 * Me, (Be.y - ee.y) / 100 * Pe) < 52));
-          if (!Be) break;
-          const fe = ee.x >= Be.x ? 1 : -1;
-          ee.x = Math.max(2, Math.min(98, Be.x + fe * (60 / Me) * 100))
-        }
-        this.screenPlaced.push({
-          x: ee.x,
-          y: ee.y
+      })
+    }
+    var nr = tr(41681);
+
+    function Dr(rr) {
+      return `shooting:${rr}`
+    }
+    class Tr extends ur.e {
+      constructor() {
+        super(Dr, {
+          hud: {
+            wire: null,
+            endsAt: 0,
+            spawnProtectionEndsAt: 0
+          },
+          lobby: {
+            wire: ["none"],
+            startsAt: 0
+          },
+          roundEnd: {
+            wire: ["none"],
+            lobbyAt: 0
+          },
+          leaderboard: [],
+          killfeed: [],
+          kill: null,
+          tier: null,
+          death: null
         })
       }
-      spreadOnEdge(ee) {
-        const {
-          width: Me,
-          height: Pe
-        } = this.viewport, Be = Math.abs(ee.x - 50) / 100 >= Math.abs(ee.y - 50) / 100 - .001 && (ee.x < 10 || ee.x > 90);
-        for (let fe = 0; fe < 6; fe++) {
-          if (!this.edgePlaced.some((Be => Math.hypot((Be.x - ee.x) / 100 * Me, (Be.y - ee.y) / 100 * Pe) < 48))) break;
-          Be ? ee.y = Math.min(90, ee.y + 48 / Pe * 100) : ee.x = Math.min(90, ee.x + 48 / Me * 100)
+      WN(rr, Lr) {
+        switch (rr) {
+          case "shootingHud":
+            return this.receiveHud(Lr), !0;
+          case sr: {
+            const rr = Lr;
+            return this.set("lobby", {
+              wire: rr,
+              startsAt: "lobby" === rr[0] ? (0, nr.c)(rr[2], this.get("lobby").startsAt) : 0
+            }), !0
+          }
+          case "shootingRoundEnd": {
+            const rr = Lr;
+            return this.set("roundEnd", {
+              wire: rr,
+              lobbyAt: "roundEnd" === rr[0] ? performance.now() + rr[17] : 0
+            }), !0
+          }
+          case "shootingLeaderboard":
+            return this.set("leaderboard", Lr), !0;
+          case "shootingKillfeed":
+            return this.set("killfeed", [...this.get("killfeed").slice(-11), this.entry(Lr)]), !0;
+          case "shootingEvent":
+            return this.receiveEvent(Lr), !0;
+          default:
+            return !1
         }
-        this.edgePlaced.push({
-          x: ee.x,
-          y: ee.y
+      }
+      receiveHud(rr) {
+        var Lr;
+        const tr = this.get("hud"),
+          pr = (null === (Lr = tr.wire) || void 0 === Lr ? void 0 : Lr[1]) === rr[1];
+        tr.wire && !pr && (this.set("kill", null), this.set("tier", null), this.set("death", null)), this.set("hud", {
+          wire: rr,
+          endsAt: (0, nr.c)(rr[4], pr ? tr.endsAt : 0),
+          spawnProtectionEndsAt: 0 === rr[13] ? 0 : (0, nr.c)(rr[13], tr.spawnProtectionEndsAt)
         })
       }
-      showBar(ee) {
-        var Me;
-        if (!this.bar) return;
-        const Pe = Math.round(ee);
-        if (Pe === this.barShownPct) return;
-        const Be = Pe >= 0;
-        if (Be !== this.barShownPct >= 0 && this.bar.root.classList.toggle("Shown", Be), this.barShownPct = Pe, Pe < 0) return;
-        null === (Me = this.bar.fill) || void 0 === Me || Me.style.setProperty("transform", `scaleX(${Pe/100})`);
-        const fe = FM(ee);
-        this.bar.seconds && fe !== this.barSeconds && (this.barSeconds = fe, this.bar.seconds.textContent = fe)
-      }
-      keepThawFor(ee) {
-        ee !== this.shownCount && (this.shownCount = ee, this.thaw.clear())
-      }
-      drawRing(ee, Me, Pe, fe, Ee, Ne) {
-        var Qe;
-        const Fe = this.rings.get(ee);
-        if (!Fe) return;
-        const ge = Ne <= Be;
-        Fe.group.classList.contains("InRange") !== ge && Fe.group.classList.toggle("InRange", ge);
-        let Ue = "";
-        if (Ne <= 24) {
-          let ee = !1;
-          for (let Ne = 0; Ne <= 40; Ne++) {
-            const Qe = Ne / 40 * Math.PI * 2;
-            this.target[0] = Pe + Math.cos(Qe) * Be, this.target[1] = fe + .06, this.target[2] = Ee + Math.sin(Qe) * Be;
-            const Fe = Me.projectWorldPosToViewport(this.target);
-            Fe ? (Ue += `${ee?"L":"M"}${Fe.x.toFixed(2)} ${Fe.y.toFixed(2)}`, ee = !0) : ee = !1
-          }
+      receiveEvent(rr) {
+        switch (rr[0]) {
+          case "kill":
+            this.set("kill", this.entry(rr));
+            break;
+          case "tier":
+            this.set("tier", this.entry(rr));
+            break;
+          case "death":
+            this.set("death", this.entry(rr))
         }
-        if ((null === (Qe = Fe.paths[0]) || void 0 === Qe ? void 0 : Qe.getAttribute("d")) !== Ue)
-          for (const Be of Fe.paths) Be.setAttribute("d", Ue)
-      }
-      turnArrow(ee) {
-        const [Me, Pe, Be] = this.store.frozenBy;
-        if (!this.arrow || !Me || !this.api.checkValid(this.localPlayerId)) return;
-        const fe = this.api.pI(this.localPlayerId),
-          Ee = Math.round(180 * (Math.atan2(Pe - fe[0], Be - fe[2]) - ee) / Math.PI);
-        Ee !== this.shownArrowDeg && (this.shownArrowDeg = Ee, this.arrow.style.transform = `rotate(${Ee}deg)`)
       }
     }
-    const QM = () => parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
-      FM = ee => `${Math.max(0,(100-ee)/100*1.5).toFixed(1)}s`,
-      gM = "FortsHudActive";
-    class UM {
-      constructor(ee, Me, Pe) {
-        this.api = ee, this.localPlayerId = Me, this.store = Pe, this.element = null, this.frostElement = null, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.timers = new Map, this.bindElement = ee => {
-          this.element = ee, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null
-        }, this.bindFrost = ee => {
-          this.frostElement = ee
-        }, document.body.classList.add(gM)
-      }
-      frame() {
-        const ee = this.element;
-        if (!ee) return;
-        const Me = performance.now(),
-          {
-            reloadEndsAt: Pe,
-            reloadMs: Be,
-            frozenEndsAt: fe
-          } = this.store.self,
-          Ee = fe > Me,
-          Ne = Math.max(0, Pe - Me),
-          Qe = Math.round(48 * (1 - Math.min(1, Ne / Be))) / 48;
-        Qe !== this.shownFill && (this.shownFill = Qe, ee.style.setProperty("--fortsReload", String(Qe)));
-        const Fe = 0 === Ne;
-        Fe !== this.shownReady && (Fe && !1 === this.shownReady && !Ee && this.api.playSound(this.localPlayerId, "pickUp", .45, 1.6), this.shownReady = Fe, ee.classList.toggle("Ready", Fe)), Ee !== this.shownFrozen && (this.shownFrozen = Ee, ee.classList.toggle("Frozen", Ee))
-      }
-      hit(ee) {
-        let [, Me, Pe, Be] = ee;
-        if (this.flash("Chip", 250), Me) return this.flash("Hit", 450), void this.showTargetFrost(Be, Be);
-        this.api.playSound(this.localPlayerId, "exp_collect", .7, .9 + .3 * Pe), this.showTargetFrost(Pe, Be)
-      }
-      showTargetFrost(ee, Me) {
-        const Pe = this.frostElement;
-        Pe && (Pe.replaceChildren(...Array.from({
-          length: Me
-        }, ((Me, Pe) => {
-          const Be = document.createElement("span");
-          return Be.className = Pe < ee ? "Filled" : "", Be
-        }))), Pe.classList.toggle("Full", ee >= Me), this.flash("ShowFrost", 1200))
-      }
-      tapped() {
-        const {
-          reloadEndsAt: ee,
-          frozenEndsAt: Me
-        } = this.store.self, Pe = performance.now();
-        ee <= Pe || Me > Pe || "round" !== this.store.round.wire[0] || (this.flash("Denied", 300), this.api.playSound(this.localPlayerId, "step_snow1", .5, .7))
-      }
-      dispose() {
-        for (const ee of this.timers.values()) window.clearTimeout(ee);
-        document.body.classList.remove(gM), this.element = null
-      }
-      flash(ee, Me) {
-        const Pe = this.element;
-        Pe && (Pe.classList.remove(ee), Pe.offsetWidth, Pe.classList.add(ee), window.clearTimeout(this.timers.get(ee)), this.timers.set(ee, window.setTimeout((() => {
-          Pe.classList.remove(ee)
-        }), Me)))
+    var Jr = tr(41688),
+      Wr = tr(41696),
+      Pr = tr(41704);
+
+    function or(rr) {
+      var Lr;
+      let {
+        store: tr,
+        votes: pr,
+        variation: sr
+      } = rr;
+      const {
+        t: Kr
+      } = (0, Br.z)(), Cr = (0, ur.i)(tr, "lobby");
+      if ("lobby" !== Cr.wire[0]) return null;
+      const br = Cr.wire;
+      return (0, Hr.jsx)(Jr.b, {
+        status: (0, Hr.jsx)(Or, {
+          wire: br,
+          startsAt: Cr.startsAt,
+          variation: sr
+        }),
+        cards: br[9].length > 0 && (0, Hr.jsx)(Pr.d, {
+          maps: br[9],
+          myVoteWeight: null !== (Lr = br[10]) && void 0 !== Lr ? Lr : 1,
+          votes: pr,
+          imageDir: "shooting",
+          mutationLabel: rr => "normal" === rr ? null : Kr(gr[rr])
+        })
+      })
+    }
+    const Or = (0, pr.memo)((function(rr) {
+      let {
+        wire: Lr,
+        startsAt: tr,
+        variation: pr
+      } = rr;
+      const {
+        t: sr
+      } = (0, Br.z)(), [, Kr, , Cr, br, kr, Sr, Rr, Nr] = Lr;
+      return (0, Hr.jsxs)(Wr.j, {
+        waiting: "waiting" === Kr,
+        startsAt: tr,
+        children: ["tdm" === pr && (0, Hr.jsxs)(Hr.Fragment, {
+          children: [(0, Hr.jsx)(Wr.e, {
+            label: sr(jr.Blue),
+            count: Sr,
+            cap: Rr,
+            mine: "Blue" === Nr,
+            style: xr("Blue", "tdm")
+          }), (0, Hr.jsx)(Wr.n, {
+            onPad: "" !== Nr
+          }), (0, Hr.jsx)(Wr.e, {
+            label: sr(jr.Red),
+            count: kr,
+            cap: Rr,
+            mine: "Red" === Nr,
+            style: xr("Red", "tdm")
+          })]
+        }), "ffa" === pr && (0, Hr.jsx)(Wr.i, {
+          count: Cr,
+          max: br
+        })]
+      })
+    }));
+    var Ar = tr(26),
+      dr = tr(1669),
+      Ir = tr(38753),
+      Xr = tr(36100),
+      Mr = tr(2227),
+      hr = tr(41712);
+    const mr = (0, pr.memo)((function(rr) {
+      let {
+        wire: Lr,
+        endsAt: tr,
+        leaderboard: sr
+      } = rr;
+      const {
+        t: Kr
+      } = (0, Br.z)(), {
+        isTouchScreen: Cr
+      } = (0, Ar.q)(["isTouchScreen"]), [br, kr] = (0, pr.useState)(null), [Sr, Rr] = (0, pr.useState)(null), Nr = (0, Xr.o)(Sr, br, Cr);
+      (0, hr.e)(br, Nr);
+      const [, , yr, qr, , ar, er, Zr, vr, wr, xr] = Lr, jr = ar > 0 ? Kr("cubeWarfareHud:firstTo", {
+        target: ar
+      }) : Kr("cubeWarfareHud:timeLeft");
+      return (0, Hr.jsxs)("div", {
+        ref: kr,
+        className: "CubeWarfareScoreBarContainer",
+        style: null === Nr ? void 0 : {
+          top: Nr
+        },
+        children: [(0, Hr.jsxs)("div", {
+          ref: Rr,
+          className: "CubeWarfareScoreBar",
+          children: ["tdm" === wr[0] && (0, Hr.jsx)(Qr, {
+            myTeam: er,
+            redScore: wr[1],
+            blueScore: wr[2],
+            leaderboard: sr,
+            target: "diamonds" === qr ? ar : 0,
+            clock: (0, Hr.jsx)(Gr, {
+              endsAt: tr,
+              label: jr
+            })
+          }), "ffa" === wr[0] && (0, Hr.jsx)(Vr, {
+            myTeam: er,
+            myScore: vr,
+            myRank: wr[1],
+            playerCount: wr[2],
+            leader: wr[3],
+            second: wr[4],
+            spectating: Zr,
+            target: ar,
+            clock: (0, Hr.jsx)(Gr, {
+              endsAt: tr,
+              label: jr
+            })
+          })]
+        }), null !== xr && (0, Hr.jsxs)("div", {
+          className: "CubeWarfareScoreLine SmallTextBold",
+          children: [(0, Hr.jsx)("span", {
+            children: Kr("cubeWarfareHud:gungameKills", {
+              kills: xr[0],
+              target: ar
+            })
+          }), "" !== xr[2] && (0, Hr.jsxs)(Hr.Fragment, {
+            children: [(0, Hr.jsx)("span", {
+              "aria-hidden": !0,
+              children: "\xb7"
+            }), (0, Hr.jsx)("span", {
+              children: Kr("cubeWarfareHud:nextWeapon")
+            }), (0, Hr.jsx)("span", {
+              className: "CubeWarfareScoreLineItem",
+              children: (0, Hr.jsx)(Mr.b, {
+                itemName: xr[2],
+                amount: 0,
+                gunTransform: "none"
+              })
+            })]
+          })]
+        }), null === xr && "diamonds" === qr && (0, Hr.jsxs)("div", {
+          className: "CubeWarfareScoreLine SmallTextBold",
+          children: [(0, Hr.jsx)("span", {
+            className: "CubeWarfareScoreLineItem",
+            children: (0, Hr.jsx)(Mr.b, {
+              itemName: "Diamond",
+              amount: 0
+            })
+          }), (0, Hr.jsx)("span", {
+            children: Kr("cubeWarfareHud:collectDiamonds")
+          })]
+        }), null === xr && "diamonds" !== qr && "tdm" === yr && !Zr && (0, Hr.jsxs)("div", {
+          className: "CubeWarfareScoreLine SmallTextBold",
+          children: [(0, Hr.jsx)("span", {
+            children: Kr("cubeWarfareHud:yourScore")
+          }), (0, Hr.jsx)("b", {
+            children: vr
+          })]
+        })]
+      })
+    }));
+
+    function Gr(rr) {
+      let {
+        endsAt: Lr,
+        label: tr
+      } = rr;
+      const pr = (0, qr.h)(Lr);
+      return (0, Hr.jsxs)("div", {
+        className: "CubeWarfareClock",
+        children: [(0, Hr.jsx)("div", {
+          className: Nr()("CubeWarfareClockTime", {
+            Urgent: pr < 60
+          }),
+          children: (0, qr.b)(pr)
+        }), (0, Hr.jsx)("div", {
+          className: "CubeWarfareClockLabel",
+          children: tr
+        })]
+      })
+    }
+
+    function Qr(rr) {
+      const {
+        t: Lr
+      } = (0, Br.z)(), tr = Lr => rr.leaderboard.filter((rr => rr[2] === Lr)), pr = {
+        team: "Red",
+        name: Lr(jr.Red),
+        score: rr.redScore,
+        members: tr("Red")
+      }, sr = {
+        team: "Blue",
+        name: Lr(jr.Blue),
+        score: rr.blueScore,
+        members: tr("Blue")
+      }, [Kr, Cr] = "Blue" === rr.myTeam ? [sr, pr] : [pr, sr], br = (tr, pr) => (0, Hr.jsxs)("div", {
+        className: Nr()("CubeWarfareSide", pr, `Team-${tr.team}`, {
+          Mine: tr.team === rr.myTeam
+        }),
+        style: xr(tr.team, "tdm"),
+        children: [tr.team === rr.myTeam && (0, Hr.jsx)("span", {
+          className: "CubeWarfareYouTag",
+          children: Lr("shootingOverlays:you")
+        }), (0, Hr.jsx)("div", {
+          className: "CubeWarfareHeads",
+          children: tr.members.map((rr => {
+            let [Lr, , , , , , tr] = rr;
+            return (0, Hr.jsx)("span", {
+              className: Nr()("CubeWarfareHead", {
+                Dead: !tr
+              }),
+              children: (0, Hr.jsx)(er.b, {
+                playerId: Lr
+              })
+            }, Lr)
+          }))
+        }), (0, Hr.jsxs)("div", {
+          className: "CubeWarfareSideText",
+          children: [(0, Hr.jsx)("div", {
+            className: "CubeWarfareSideName",
+            children: (0, Hr.jsx)("span", {
+              className: "CubeWarfareSideLabel",
+              children: tr.name
+            })
+          }), (0, Hr.jsx)("div", {
+            className: "CubeWarfareSideScore SmallTextBold",
+            children: tr.score
+          })]
+        }), (0, Hr.jsx)(zr, {
+          score: tr.score,
+          target: rr.target
+        })]
+      });
+      return (0, Hr.jsxs)(Hr.Fragment, {
+        children: [br(Kr, "Left"), rr.clock, br(Cr, "Right")]
+      })
+    }
+
+    function Vr(rr) {
+      var Lr;
+      const {
+        t: tr
+      } = (0, Br.z)(), pr = (0, er.k)(), sr = null !== (Lr = rr.second) && void 0 !== Lr ? Lr : rr.spectating || rr.playerCount > 1 ? rr.leader : null;
+      return (0, Hr.jsxs)(Hr.Fragment, {
+        children: [!rr.spectating && (0, Hr.jsxs)("div", {
+          className: Nr()("CubeWarfareSide", "Left", "Mine", "Ffa"),
+          style: {
+            "--team": (0, Zr.Eb)(rr.myTeam)
+          },
+          children: [(0, Hr.jsx)("span", {
+            className: "CubeWarfareYouTag",
+            children: tr("shootingOverlays:you")
+          }), (0, Hr.jsxs)("div", {
+            className: "CubeWarfareSideText",
+            children: [(0, Hr.jsx)("div", {
+              className: "CubeWarfareSideName",
+              children: (0, Hr.jsx)("span", {
+                className: "CubeWarfareSideLabel",
+                children: tr("cubeWarfareHud:rank", {
+                  rank: rr.myRank
+                })
+              })
+            }), (0, Hr.jsx)("div", {
+              className: "CubeWarfareSideScore SmallTextBold",
+              children: rr.myScore
+            })]
+          }), (0, Hr.jsx)(zr, {
+            score: rr.myScore,
+            target: rr.target
+          })]
+        }), rr.clock, null !== sr && (0, Hr.jsxs)("div", {
+          className: Nr()("CubeWarfareSide", "Right", "Ffa"),
+          children: [(0, Hr.jsxs)("div", {
+            className: "CubeWarfareSideText",
+            children: [(0, Hr.jsxs)("div", {
+              className: "CubeWarfareSideName",
+              children: [(0, Hr.jsx)("span", {
+                className: "CubeWarfareSideLabel",
+                children: null !== rr.second ? tr("cubeWarfareHud:second") : tr("cubeWarfareHud:leader")
+              }), (0, Hr.jsx)("span", {
+                className: "CubeWarfareSideWho",
+                children: pr(sr[1])
+              })]
+            }), (0, Hr.jsx)("div", {
+              className: "CubeWarfareSideScore SmallTextBold",
+              children: sr[2]
+            })]
+          }), (0, Hr.jsx)(zr, {
+            score: sr[2],
+            target: rr.target
+          })]
+        })]
+      })
+    }
+
+    function zr(rr) {
+      let {
+        score: Lr,
+        target: tr
+      } = rr;
+      return (0, Hr.jsx)("div", {
+        className: Nr()("CubeWarfareStrip", {
+          Progress: tr > 0
+        }),
+        children: tr > 0 && (0, Hr.jsx)("i", {
+          style: {
+            transform: `scaleX(${Math.min(1,Lr/tr)})`
+          }
+        })
+      })
+    }
+    var Ur = tr(38839);
+    const rL = (0, pr.memo)((function(rr) {
+      let {
+        wire: Lr
+      } = rr;
+      const {
+        isTouchScreen: tr
+      } = (0, Ar.q)(["isTouchScreen"]);
+      return tr ? (0, Hr.jsx)("div", {
+        className: "CubeWarfarePerkColumnTouch",
+        children: (0, Hr.jsx)(LL, {
+          wire: Lr,
+          touch: !0
+        })
+      }) : (0, Hr.jsx)(Ur.g, {
+        placement: "bottomLeft",
+        children: (0, Hr.jsx)(LL, {
+          wire: Lr
+        })
+      })
+    }));
+
+    function LL(rr) {
+      let {
+        wire: Lr,
+        touch: tr = !1
+      } = rr;
+      const {
+        t: pr
+      } = (0, Br.z)(), sr = Lr[11], Kr = Lr[12], Cr = Kr.findIndex((rr => {
+        let [, Lr] = rr;
+        return sr < Lr
+      }));
+      return (0, Hr.jsxs)("div", {
+        className: "CubeWarfarePerkColumn",
+        children: [(0, Hr.jsxs)("div", {
+          className: "CubeWarfarePerkPoints SmallTextBold",
+          children: [(0, Hr.jsx)(yr.d, {
+            name: "crosshairs"
+          }), sr]
+        }), Kr.map(((rr, Lr) => {
+          let [br, kr, Sr, Rr, qr] = rr;
+          const Br = sr >= kr,
+            ar = 0 === Lr ? 0 : Kr[Lr - 1][1],
+            er = Br ? 1 : Lr === Cr ? Math.max(0, (sr - ar) / (kr - ar)) : 0;
+          return (0, Hr.jsxs)("div", {
+            className: Nr()("CubeWarfarePerk", {
+              Active: qr,
+              Reached: Br,
+              Next: Lr === Cr
+            }),
+            children: [(0, Hr.jsxs)("div", {
+              className: "CubeWarfarePerkTile",
+              children: [!Br && (0, Hr.jsx)("div", {
+                className: "CubeWarfarePerkFill",
+                style: {
+                  transform: `scaleY(${er})`
+                }
+              }), (0, Hr.jsx)(yr.d, {
+                name: Rr || "lock"
+              })]
+            }), (0, Hr.jsxs)("div", {
+              className: "CubeWarfarePerkText SmallTextBold",
+              children: [(0, Hr.jsx)("span", {
+                className: "CubeWarfarePerkName",
+                children: Sr || pr("cubeWarfareHud:tier", {
+                  tier: br
+                })
+              }), (0, Hr.jsxs)("small", {
+                children: [Br && pr(qr ? "cubeWarfareHud:active" : "cubeWarfareHud:noPerk"), !Br && !tr && pr("cubeWarfareHud:toGo", {
+                  count: kr - sr
+                }), !Br && tr && (0, Hr.jsxs)(Hr.Fragment, {
+                  children: [(0, Hr.jsx)(yr.d, {
+                    name: "crosshairs"
+                  }), " ", kr]
+                })]
+              })]
+            })]
+          }, br)
+        }))]
+      })
+    }
+    var tL = tr(41728);
+    const pL = ["", "", "cubeWarfareHud:doubleKill", "cubeWarfareHud:tripleKill", "cubeWarfareHud:quadKill", "cubeWarfareHud:rampage"];
+
+    function sL(rr) {
+      let {
+        store: Lr
+      } = rr;
+      const tr = kL((0, ur.i)(Lr, "kill"), 2500),
+        pr = (0, er.k)();
+      return tr ? (0, Hr.jsx)(CL, {
+        victimName: pr(tr.wire[2]),
+        headshot: tr.wire[4],
+        killsThisLife: tr.wire[5],
+        gold: tr.wire[6]
+      }, tr.seq) : null
+    }
+
+    function KL(rr) {
+      let {
+        store: Lr
+      } = rr;
+      const tr = kL((0, ur.i)(Lr, "tier"), 3500);
+      return tr ? (0, Hr.jsx)(bL, {
+        tier: tr.wire[1],
+        perk: tr.wire[2],
+        icon: tr.wire[3]
+      }, tr.seq) : null
+    }
+
+    function CL(rr) {
+      let {
+        victimName: Lr,
+        headshot: tr,
+        killsThisLife: pr,
+        gold: sr
+      } = rr;
+      const {
+        t: Kr
+      } = (0, Br.z)(), Cr = pL[Math.min(pr, pL.length - 1)];
+      return (0, Hr.jsxs)("div", {
+        className: "CubeWarfareKillPop",
+        children: [Cr && (0, Hr.jsx)("div", {
+          className: "CubeWarfareMultiKill SmallTextBold",
+          children: Kr(Cr)
+        }), (0, Hr.jsxs)("div", {
+          className: "CubeWarfareKillLine SmallTextBold",
+          children: [(0, Hr.jsx)("span", {
+            className: "CubeWarfareKillTag",
+            children: Kr("cubeWarfareHud:eliminated")
+          }), (0, Hr.jsx)("span", {
+            className: "CubeWarfareKillName",
+            children: Lr
+          })]
+        }), (0, Hr.jsxs)("div", {
+          className: "CubeWarfareKillRewards",
+          children: [sr > 0 && (0, Hr.jsxs)("span", {
+            className: "CubeWarfareReward Gold SmallTextBold",
+            children: [`+${sr}`, (0, Hr.jsx)(yr.d, {
+              name: "coins",
+              className: "CubeWarfareCoin"
+            })]
+          }), tr && (0, Hr.jsxs)("span", {
+            className: "CubeWarfareReward Headshot SmallTextBold",
+            children: [(0, Hr.jsx)(yr.d, {
+              name: "crosshairs"
+            }), Kr("shootingOverlays:headshot")]
+          })]
+        })]
+      })
+    }
+
+    function bL(rr) {
+      let {
+        tier: Lr,
+        perk: tr,
+        icon: pr
+      } = rr;
+      const {
+        t: sr
+      } = (0, Br.z)();
+      return (0, Hr.jsxs)("div", {
+        className: "CubeWarfareTierBanner",
+        children: [(0, Hr.jsx)("div", {
+          className: "CubeWarfareTierIcon",
+          children: (0, Hr.jsx)(yr.d, {
+            name: pr || "crosshairs"
+          })
+        }), (0, Hr.jsxs)("div", {
+          children: [(0, Hr.jsx)("div", {
+            className: "CubeWarfareTierTitle",
+            children: sr("cubeWarfareHud:tierReached", {
+              tier: Lr
+            })
+          }), (0, Hr.jsx)("div", {
+            className: "CubeWarfareTierPerk SmallTextBold",
+            children: tr ? sr("cubeWarfareHud:perkActive", {
+              perk: tr
+            }) : sr("cubeWarfareHud:noPerk")
+          })]
+        })]
+      })
+    }
+
+    function kL(rr, Lr) {
+      return (0, tL.b)(rr ? rr.at + Lr : 0), rr && performance.now() - rr.at < Lr ? rr : null
+    }
+    var SL = tr(3644);
+
+    function RL() {
+      var rr, Lr;
+      const tr = null === (rr = (0, SL.g)("currencyAmounts")) || void 0 === rr || null === (Lr = rr.gold) || void 0 === Lr ? void 0 : Lr.amount,
+        [sr, Kr] = (0, pr.useState)(0),
+        Cr = (0, pr.useRef)(tr);
+      return (0, pr.useEffect)((() => {
+        void 0 !== tr && void 0 !== Cr.current && tr > Cr.current && Kr((rr => rr + 1)), Cr.current = tr
+      }), [tr]), void 0 === tr ? null : (0, Hr.jsx)(Ur.g, {
+        placement: "statBars",
+        children: (0, Hr.jsxs)("div", {
+          className: Nr()("CubeWarfareWallet SmallTextBold", {
+            Bump: sr > 0
+          }),
+          children: [(0, Hr.jsx)(yr.d, {
+            name: "coins",
+            className: "CubeWarfareCoin"
+          }), tr]
+        }, sr)
+      })
+    }
+
+    function NL(rr) {
+      let {
+        endsAt: Lr
+      } = rr;
+      return 0 === Lr ? null : (0, Hr.jsx)(qL, {
+        endsAt: Lr
+      }, Lr)
+    }
+
+    function yL(rr) {
+      let {
+        endsAt: Lr
+      } = rr;
+      return (0, tL.b)(Lr), Lr <= performance.now() ? null : (0, Hr.jsx)("div", {
+        className: "CubeWarfareProtectionEdge"
+      })
+    }
+
+    function qL(rr) {
+      let {
+        endsAt: Lr
+      } = rr;
+      const {
+        t: tr
+      } = (0, Br.z)(), [sr] = (0, pr.useState)((() => Math.max(0, Lr - performance.now())));
+      return (0, tL.b)(Lr), Lr <= performance.now() ? null : (0, Hr.jsxs)("div", {
+        className: "CubeWarfareProtection",
+        children: [(0, Hr.jsx)(yr.d, {
+          name: "shield-halved",
+          className: "CubeWarfareProtectionIcon"
+        }), (0, Hr.jsxs)("div", {
+          className: "CubeWarfareProtectionText SmallTextBold",
+          children: [tr("cubeWarfareHud:spawnProtected"), (0, Hr.jsx)("small", {
+            children: tr("cubeWarfareHud:spawnProtectedHint")
+          })]
+        }), (0, Hr.jsx)("div", {
+          className: "CubeWarfareProtectionDrain",
+          style: {
+            "--cubeWarfareDrainMs": `${sr}ms`
+          }
+        })]
+      })
+    }
+    var BL = tr(41719),
+      aL = tr(2299);
+    const eL = rr => {
+      var Lr;
+      const tr = null === (Lr = rr.attributes.customAttributes) || void 0 === Lr ? void 0 : Lr.shotsLeft;
+      return "number" === typeof tr && rr.clipSize ? (0, Hr.jsx)(ZL, {
+        item: rr,
+        shotsLeft: tr,
+        clipSize: rr.clipSize
+      }) : null
+    };
+
+    function ZL(rr) {
+      let {
+        item: Lr,
+        shotsLeft: tr,
+        clipSize: sr
+      } = rr;
+      const {
+        t: Kr
+      } = (0, Br.z)(), Cr = function(rr, Lr, tr) {
+        const [sr, Kr] = (0, pr.useState)(null), Cr = (0, pr.useRef)(rr), br = (0, pr.useRef)(0);
+        return (0, dr.d)("middleScreenBarInitiate", (rr => {
+          let {
+            duration: tr
+          } = rr;
+          tr >= 400 && Cr.current < Lr && Kr({
+            key: ++br.current,
+            ms: tr
+          })
+        })), (0, dr.d)("middleScreenBarRemove", (() => {
+          Kr(null)
+        })), (0, pr.useEffect)((() => {
+          const Lr = rr > Cr.current;
+          Cr.current = rr, Lr && Kr(null)
+        }), [rr]), (0, pr.useEffect)((() => {
+          Kr(null)
+        }), [tr]), (0, pr.useEffect)((() => {
+          if (!sr) return;
+          const rr = window.setTimeout((() => {
+            Kr(null)
+          }), sr.ms);
+          return () => {
+            window.clearTimeout(rr)
+          }
+        }), [sr]), sr
+      }(tr, sr, Lr.instance), br = tr <= Math.ceil(.25 * sr);
+      return (0, Hr.jsx)(Ur.g, {
+        placement: "statBars",
+        children: (0, Hr.jsxs)("div", {
+          className: Nr()("CubeWarfareAmmo", {
+            Low: br,
+            Reloading: null !== Cr
+          }),
+          children: [null === Cr && (0, Hr.jsxs)(Hr.Fragment, {
+            children: [(0, Hr.jsx)("span", {
+              className: "CubeWarfareAmmoMag SmallTextBold",
+              children: tr
+            }), (0, Hr.jsx)("span", {
+              className: "CubeWarfareAmmoClip SmallTextBold",
+              children: `/ ${sr}`
+            })]
+          }), null !== Cr && (0, Hr.jsxs)("span", {
+            className: "CubeWarfareAmmoReloading SmallTextBold",
+            children: [Kr("cubeWarfareHud:reloading"), (0, Hr.jsx)("i", {
+              className: "CubeWarfareAmmoReloadBar",
+              style: {
+                "--cubeWarfareReloadMs": `${Cr.ms}ms`
+              }
+            }, Cr.key)]
+          }), (0, Hr.jsx)("span", {
+            className: "CubeWarfareAmmoGun",
+            children: (0, Hr.jsx)(Mr.b, {
+              itemName: Lr.name,
+              amount: 0,
+              gunTransform: "none"
+            })
+          }), br && null === Cr && (0, Hr.jsx)(aL.d, {
+            noaAction: "ReloadGun",
+            className: "CubeWarfareAmmoKey",
+            padHidesKey: !0
+          })]
+        })
+      })
+    }
+
+    function vL(rr) {
+      let {
+        store: Lr
+      } = rr;
+      const tr = (0, ur.i)(Lr, "hud"),
+        sr = (0, ur.i)(Lr, "leaderboard"),
+        Kr = (0, er.j)();
+      ! function(rr) {
+        (0, pr.useEffect)((() => {
+          const Lr = (0, Ir.q)({
+              headshot: (Lr, tr) => {
+                var pr;
+                const sr = performance.now(),
+                  Kr = rr.get("killfeed").findLast((rr => {
+                    let {
+                      at: pr,
+                      wire: Kr
+                    } = rr;
+                    return Kr[0] === Lr && Kr[1] === tr && sr - pr < 3e3
+                  }));
+                return null !== (pr = null === Kr || void 0 === Kr ? void 0 : Kr.wire[3]) && void 0 !== pr && pr
+              },
+              streakLabel: rr => `\xd7${rr}`
+            }),
+            tr = (0, Ir.n)(eL);
+          return () => {
+            Lr(), tr()
+          }
+        }), [rr])
+      }(Lr);
+      const Cr = tr.wire;
+      if (!Cr || "match" !== Cr[1] || Kr) return null;
+      const br = !Cr[7];
+      return (0, Hr.jsxs)("div", {
+        className: "CubeWarfareHud",
+        children: [(0, Hr.jsx)(mr, {
+          wire: Cr,
+          endsAt: tr.endsAt,
+          leaderboard: sr
+        }), br && (0, Hr.jsxs)(Hr.Fragment, {
+          children: [(0, Hr.jsx)(rL, {
+            wire: Cr
+          }), (0, Hr.jsx)(wL, {
+            store: Lr,
+            protectionEndsAt: tr.spawnProtectionEndsAt
+          }), (0, Hr.jsx)(RL, {}), (0, Hr.jsx)(yL, {
+            endsAt: tr.spawnProtectionEndsAt
+          })]
+        })]
+      })
+    }
+
+    function wL(rr) {
+      let {
+        store: Lr,
+        protectionEndsAt: tr
+      } = rr;
+      const {
+        isTouchScreen: pr
+      } = (0, Ar.q)(["isTouchScreen"]), sr = (0, dr.g)("aimingOverlay", "none"), Kr = (0, Hr.jsx)(NL, {
+        endsAt: tr
+      }), Cr = (0, Hr.jsx)(KL, {
+        store: Lr
+      }), br = (0, Hr.jsx)(sL, {
+        store: Lr
+      });
+      if (!pr) return (0, Hr.jsxs)(BL.d, {
+        place: "OverHotbar",
+        children: [Kr, Cr, br]
+      });
+      const kr = "sniper" === sr;
+      return (0, Hr.jsxs)(Hr.Fragment, {
+        children: [(0, Hr.jsxs)(BL.d, {
+          place: "AboveCrosshair",
+          hidden: kr,
+          children: [Kr, br]
+        }), (0, Hr.jsx)(BL.d, {
+          place: "BelowCrosshair",
+          hidden: kr,
+          children: Cr
+        })]
+      })
+    }
+    var xL = tr(41733),
+      jL = tr(375),
+      gL = tr(1678),
+      cL = tr(41739),
+      lL = tr(41748);
+
+    function fL(rr) {
+      var Lr;
+      let {
+        store: tr,
+        variation: pr,
+        state: sr
+      } = rr;
+      const {
+        t: Kr
+      } = (0, Br.z)(), Cr = (0, ur.i)(tr, "death"), br = (0, ur.i)(tr, "leaderboard"), kr = (0, er.k)(), Sr = (0, lL.b)(Cr, sr.alive), [, Rr, Nr, qr, ar, Zr, xr, jr, gr] = null !== Sr && void 0 !== Sr ? Sr : [], cr = "player" === Rr && "" !== Nr, lr = null === (Lr = br.find((rr => rr[0] === Nr))) || void 0 === Lr ? void 0 : Lr[2];
+      return (0, Hr.jsxs)("div", {
+        className: "ShootingDeathCard MatchDeathCard",
+        style: {
+          "--team": cr && lr ? wr(lr, pr) : void 0
+        },
+        children: [(0, Hr.jsx)(cL.b, {
+          killerId: cr && null !== Nr && void 0 !== Nr ? Nr : null,
+          eyebrow: cr && Kr(`${vr}killedBy`),
+          title: cr ? kr(null !== qr && void 0 !== qr ? qr : "") : Kr(uL(Rr)),
+          detail: ar && (0, Hr.jsxs)(Hr.Fragment, {
+            children: [(0, Hr.jsx)("span", {
+              className: "ShootingDeathGun",
+              children: (0, Hr.jsx)(Mr.b, {
+                itemName: ar,
+                amount: 0,
+                gunTransform: "none"
+              })
+            }), (0, Hr.jsx)("span", {
+              children: ar
+            }), Zr && (0, Hr.jsxs)("span", {
+              className: "ShootingDeathHeadshot",
+              children: [(0, Hr.jsx)(yr.d, {
+                name: "crosshairs"
+              }), " ", Kr(`${vr}headshot`)]
+            })]
+          }),
+          state: sr
+        }), Sr && (0, Hr.jsxs)("div", {
+          className: "ShootingDeathLife",
+          children: [(0, Hr.jsx)(er.d, {
+            value: String(xr),
+            label: Kr(`${vr}killsThisLife`)
+          }), (0, Hr.jsx)(er.d, {
+            icon: (0, Hr.jsx)(yr.d, {
+              name: "crosshairs"
+            }),
+            value: String(jr),
+            label: Kr(`${vr}streakPoints`)
+          }), (0, Hr.jsx)(er.d, {
+            icon: (0, Hr.jsx)(yr.d, {
+              name: "coins"
+            }),
+            value: `+${gr}`,
+            label: Kr(`${vr}goldEarned`),
+            gold: !0
+          })]
+        }), (0, Hr.jsxs)("div", {
+          className: "ShootingDeathActions",
+          children: [(0, Hr.jsx)(gL.d, {
+            className: "ShootingDeathLoadout",
+            onClick: () => {
+              Ar.d.set({
+                openEverythingMenuName: jL.o.SHOP
+              })
+            },
+            touchPressOn: "pointerup",
+            children: (0, Hr.jsxs)("span", {
+              className: "ShootingDeathLoadoutText",
+              children: [Kr(`${vr}changeLoadout`), (0, Hr.jsx)(aL.d, {
+                noaAction: "OpenShop",
+                padHidesKey: !0
+              })]
+            })
+          }), (0, Hr.jsx)("div", {
+            className: "ShootingDeathStatus FullyFancyText",
+            children: sr.status
+          })]
+        })]
+      })
+    }
+
+    function uL(rr) {
+      switch (rr) {
+        case "self":
+          return `${vr}diedSelf`;
+        case "void":
+          return `${vr}diedVoid`;
+        default:
+          return "respawnPage:youDied"
       }
     }
-    var KM = Pe(3133),
-      kM = Pe(105);
-    const iM = [22, 7, 22],
-      dM = [6, 8],
-      mM = .35,
-      OM = 1 / .6,
-      RM = {
-        light: 30,
-        heavy: 120
+    var HL = tr(2282);
+    const EL = [1, 0, 2],
+      YL = [`${vr}place1`, `${vr}place2`, `${vr}place3`],
+      FL = [`${vr}place1Short`, `${vr}place2Short`, `${vr}place3Short`],
+      iL = {
+        streak: `${vr}reasonTimeUp_streak`,
+        diamonds: `${vr}reasonTimeUp_diamonds`,
+        kills: `${vr}reasonTimeUp_kills`
       },
-      uM = {
-        light: 12,
-        heavy: 50
+      nL = {
+        streak: null,
+        diamonds: `${vr}reasonTarget_diamonds`,
+        kills: `${vr}reasonTarget_kills`
       };
-    class ZM {
-      constructor(ee) {
-        this.store = ee, this.tier = (0, kM.isMobile)() ? uM : RM, this.system = null, this.budget = 0, this.lastMs = 0, this.at = [0, 0, 0]
-      }
-      onAfterRender(ee, Me) {
-        var Pe;
-        const Be = performance.now(),
-          fe = 0 === this.lastMs ? 0 : Math.min(Be - this.lastMs, 250) / 1e3;
-        this.lastMs = Be;
-        const Ee = this.perS();
-        if (Ee <= 0 || !ee.particlesEnabled()) return void(this.budget = 0);
-        this.budget = Math.min(this.budget + Ee * fe, Ee / 4);
-        const Ne = Math.floor(this.budget);
-        if (Ne < 1) return;
-        this.budget -= Ne, this.at[0] = Me[0], this.at[1] = Me[1] + 10, this.at[2] = Me[2];
-        const Qe = null !== (Pe = this.system) && void 0 !== Pe ? Pe : this.create(ee);
-        Qe.moveTo(this.at, iM), Qe.emit(Ne)
-      }
-      dispose() {
-        var ee;
-        null === (ee = this.system) || void 0 === ee || ee.dispose(), this.system = null
-      }
-      perS() {
-        const ee = this.store.round.wire;
-        return "round" !== ee[0] ? 0 : "blizzard" === ee[5] || "suddenDeath" === ee[5] ? this.tier.heavy : this.tier.light
-      }
-      create(ee) {
-        return this.system = ee.createParticles({
-          texture: "square_particle",
-          TK: Math.ceil(this.tier.heavy * dM[1]),
-          minLifeTime: dM[0] / OM,
-          maxLifeTime: dM[1] / OM,
-          minEmitPower: 2 * OM,
-          maxEmitPower: 2 * OM * 1.3,
-          minSize: .07,
-          maxSize: .15,
-          emitRate: 0,
-          gravity: [0, 0, 0],
-          dir1: [-.35, -1, -.35],
-          dir2: [mM, -1, mM],
-          colorGradients: [{
-            timeFraction: 0,
-            minColor: [255, 255, 255, 0]
-          }, {
-            timeFraction: .15,
-            minColor: [255, 255, 255, .9]
-          }, {
-            timeFraction: .85,
-            minColor: [255, 255, 255, .9]
-          }, {
-            timeFraction: 1,
-            minColor: [255, 255, 255, 0]
-          }],
-          blendMode: KM.g.Standard
-        }, {
-          pos: this.at,
-          half: iM
-        }), this.system
+
+    function DL(rr) {
+      let {
+        store: Lr
+      } = rr;
+      const tr = (0, ur.i)(Lr, "roundEnd"),
+        pr = (0, ur.i)(Lr, "hud").wire,
+        sr = (0, HL.i)("localPlayerAlive"),
+        Kr = (0, qr.h)(tr.lobbyAt),
+        Cr = (0, er.j)();
+      return "roundEnd" !== tr.wire[0] || !pr || !sr || Kr <= 0 || Cr ? null : (0, Hr.jsx)(TL, {
+        wire: tr.wire,
+        hud: pr,
+        lobbyAt: tr.lobbyAt,
+        secondsLeft: Kr
+      }, tr.lobbyAt)
+    }
+    const TL = (0, pr.memo)((function(rr) {
+      let {
+        wire: Lr,
+        hud: tr,
+        lobbyAt: sr,
+        secondsLeft: Kr
+      } = rr;
+      const {
+        t: Cr
+      } = (0, Br.z)(), [br] = (0, pr.useState)((() => Math.max(0, sr - performance.now()))), kr = (0, er.k)(), [, Sr, Rr, qr, , ar, Zr, wr, gr, cr, , lr, ur, Er, Yr, Fr, ir, nr] = Lr, [, , Dr, Tr, , Jr, Wr, Pr] = tr, or = "tdm" === Dr, Or = rr => rr === Wr ? Cr(`${vr}teamYours`, {
+        team: Cr(jr[rr])
+      }) : Cr(jr[rr]);
+      return (0, Hr.jsxs)("div", {
+        className: Nr()("ShootingResults", "win" === Sr ? "Won" : "Lost"),
+        style: {
+          "--lobbyMs": `${nr}ms`,
+          "--lobbyElapsedMs": `${Math.max(0,nr-br)}ms`
+        },
+        children: [(0, Hr.jsx)(er.c, {
+          children: JL(Cr, Lr, or, Pr, kr)
+        }), (0, Hr.jsxs)("div", {
+          className: "ShootingResultsScore FullyFancyText",
+          children: [or && (0, Hr.jsxs)(Hr.Fragment, {
+            children: [(0, Hr.jsx)("span", {
+              className: "ShootingResultsTeam",
+              children: Or("Red")
+            }), (0, Hr.jsx)("b", {
+              style: xr("Red", "tdm"),
+              children: wr
+            }), (0, Hr.jsx)("span", {
+              className: "ShootingResultsDash",
+              children: "\u2013"
+            }), (0, Hr.jsx)("b", {
+              style: xr("Blue", "tdm"),
+              children: gr
+            }), (0, Hr.jsx)("span", {
+              className: "ShootingResultsTeam",
+              children: Or("Blue")
+            })]
+          }), !or && ("win" === Sr || "" !== ar) && (0, Hr.jsxs)(Hr.Fragment, {
+            children: [(0, Hr.jsx)("span", {
+              className: "ShootingResultsTeam",
+              children: "win" === Sr ? Cr(`${vr}youWonWith`) : Cr(`${vr}playerWonWith`, {
+                name: kr(ar)
+              })
+            }), (0, Hr.jsx)("b", {
+              style: xr(qr, "ffa"),
+              children: cr
+            })]
+          })]
+        }), (0, Hr.jsx)("div", {
+          className: "ShootingResultsWhy SmallTextBold",
+          children: WL(Cr, Zr, or, fr(Tr), Jr)
+        }), lr.length > 0 && (0, Hr.jsx)("div", {
+          className: "ShootingResultsPodium",
+          children: EL.filter((rr => rr < lr.length)).map((rr => (0, Hr.jsx)(PL, {
+            entry: lr[rr],
+            place: rr,
+            mvp: lr[rr][0] === ur,
+            tdm: or
+          }, rr)))
+        }), !Pr && (0, Hr.jsxs)("div", {
+          className: "ShootingResultsYou",
+          children: [(0, Hr.jsx)(er.d, {
+            value: String(Er),
+            label: Cr(`${vr}kills`)
+          }), (0, Hr.jsx)(er.d, {
+            value: String(Yr),
+            label: Cr(`${vr}deaths`)
+          }), (0, Hr.jsx)(er.d, {
+            icon: (0, Hr.jsx)(yr.d, {
+              name: "crosshairs"
+            }),
+            value: String(Fr),
+            label: Cr(`${vr}bestStreak`)
+          }), (0, Hr.jsx)(er.d, {
+            icon: (0, Hr.jsx)(yr.d, {
+              name: "coins"
+            }),
+            value: `+${ir}`,
+            label: Cr(`${vr}goldEarned`),
+            gold: !0
+          })]
+        }), (0, Hr.jsxs)("div", {
+          className: "ShootingResultsNext SmallTextBold",
+          children: [(0, Hr.jsx)("span", {
+            children: Cr(`${vr}backToLobby`, {
+              seconds: String(Kr)
+            })
+          }), (0, Hr.jsx)("span", {
+            className: "ShootingResultsBar",
+            children: (0, Hr.jsx)("i", {})
+          })]
+        })]
+      })
+    }));
+
+    function JL(rr, Lr, tr, pr, sr) {
+      const [, Kr, Cr, br, , kr] = Lr;
+      return pr && tr ? rr(`${vr}teamWins`, {
+        team: cr(br) ? rr(jr[br]) : br
+      }) : pr ? "" === kr ? rr(`${vr}matchOver`) : rr(`${vr}playerWins`, {
+        name: sr(kr)
+      }) : "win" === Kr ? rr(`${vr}victory`) : tr || 0 === Cr ? rr(`${vr}defeat`) : Cr <= YL.length ? rr(YL[Cr - 1]) : rr(`${vr}placeNth`, {
+        place: String(Cr)
+      })
+    }
+
+    function WL(rr, Lr, tr, pr, sr) {
+      switch (Lr) {
+        case "timeUp":
+          return rr(iL[pr]);
+        case "target": {
+          const Lr = nL[pr];
+          return Lr && sr > 0 ? rr(Lr, {
+            target: String(sr)
+          }) : rr(`${vr}reasonTarget`)
+        }
+        case "lastTeam":
+          return rr(tr ? `${vr}reasonLastTeam` : `${vr}reasonLastPlayer`)
       }
     }
-    class SM {
-      constructor(ee) {
-        this.api = ee, this.root = document.createElement("div"), this.splats = [], this.target = [0, 0, 0], this.root.className = "FortsSplats", document.body.append(this.root)
+
+    function PL(rr) {
+      let {
+        entry: Lr,
+        place: tr,
+        mvp: pr,
+        tdm: sr
+      } = rr;
+      const {
+        t: Kr
+      } = (0, Br.z)(), Cr = (0, er.k)(), [br, kr, Sr, Rr, qr] = Lr, ar = (0, er.h)();
+      return (0, Hr.jsxs)("div", {
+        className: Nr()("ShootingPodiumCard", `Place${tr+1}`, {
+          Mvp: pr,
+          Mine: br === ar,
+          Team: sr
+        }),
+        style: sr ? xr(Sr, "tdm") : void 0,
+        children: [pr && (0, Hr.jsx)("span", {
+          className: "ShootingPodiumCrown",
+          children: (0, Hr.jsx)(yr.d, {
+            name: "crown"
+          })
+        }), (0, Hr.jsx)("div", {
+          className: "ShootingPodiumHead",
+          children: (0, Hr.jsx)(er.b, {
+            playerId: br
+          })
+        }), (0, Hr.jsxs)("div", {
+          className: "ShootingPodiumPlace SmallTextBold",
+          children: [Kr(FL[tr]), pr && ` \xb7 ${Kr(`${vr}mvp`)}`]
+        }), (0, Hr.jsx)("div", {
+          className: "ShootingPodiumName SmallTextBold",
+          children: Cr(kr)
+        }), (0, Hr.jsx)("div", {
+          className: "ShootingPodiumStats SmallTextBold",
+          children: Kr(`${vr}podiumStats`, {
+            kills: String(Rr),
+            score: String(qr)
+          })
+        })]
+      })
+    }
+
+    function oL(rr) {
+      var Lr, tr;
+      let {
+        store: sr,
+        variation: Kr
+      } = rr;
+      const br = "lobby" !== (null !== (Lr = null === (tr = (0, ur.i)(sr, "hud").wire) || void 0 === tr ? void 0 : tr[1]) && void 0 !== Lr ? Lr : "lobby");
+      return (0, xL.d)(br), (0, pr.useEffect)((() => (0, Cr.N)((rr => (0, Hr.jsx)(fL, {
+        store: sr,
+        variation: Kr,
+        state: rr
+      })))), [sr, Kr]), (0, Hr.jsx)(DL, {
+        store: sr
+      })
+    }
+
+    function OL(rr) {
+      return (0, Hr.jsxs)(Hr.Fragment, {
+        children: [(0, Hr.jsx)(vL, {
+          ...rr
+        }), (0, Hr.jsx)(oL, {
+          ...rr
+        }), (0, Hr.jsx)(or, {
+          ...rr
+        })]
+      })
+    }
+    const AL = "CubeWarfareUi",
+      dL = "CubeWarfareFfa",
+      IL = function(rr, Lr, tr, Kr) {
+        let {
+          localPlayerId: Rr
+        } = Kr;
+        const Nr = new Tr,
+          yr = "tdm" === tr ? "tdm" : "ffa";
+        let qr = null,
+          Br = null,
+          ar = null;
+        return {
+          onCreate: rr => {
+            document.body.classList.add(AL), document.body.classList.toggle(dL, "ffa" === yr), Br = new kr.d(rr, Rr), ar = (0, Sr.h)(rr), qr = (0, Cr.P)((0, pr.createElement)(pr.Fragment, null, (0, pr.createElement)(br.b, {
+              controller: Br
+            }), (0, pr.createElement)(OL, {
+              store: Nr,
+              votes: ar,
+              variation: yr
+            })), {
+              content: (0, pr.createElement)(Fr, {
+                store: Nr,
+                variation: yr
+              })
+            })
+          },
+          onClose: () => {
+            var rr, Lr, tr;
+            document.body.classList.remove(AL, dL), null === (rr = qr) || void 0 === rr || rr(), qr = null, null === (Lr = Br) || void 0 === Lr || Lr.dispose(), Br = null, null === (tr = ar) || void 0 === tr || tr.dispose(), ar = null
+          },
+          onAfterRender: (rr, Lr) => {
+            var tr;
+            null === (tr = Br) || void 0 === tr || tr.frame(Lr.cameraHeading)
+          },
+          onReceivedMessageFromServer: (rr, Lr) => {
+            if (Nr.WN(rr, Lr), rr === sr) {
+              var tr;
+              const rr = Nr.get("lobby").wire;
+              null === (tr = ar) || void 0 === tr || tr.onCards("lobby" === rr[0] ? rr[9] : [])
+            }
+          }
+        }
       }
-      add(ee, Me, Pe) {
-        const Be = document.createElement("div");
-        Be.className = Pe ? "FortsSplat Froze" : "FortsSplat", Be.hidden = !0;
-        for (let fe = 0; fe < 8; fe++) {
-          const ee = document.createElement("i");
-          ee.style.rotate = 45 * fe + "deg", Be.append(ee)
-        }
-        if (Pe) {
-          const ee = document.createElement("b");
-          ee.textContent = "FROZEN!", Be.append(ee)
-        }
-        this.root.append(Be), this.splats.push({
-          element: Be,
-          victimId: ee,
-          feet: Me,
-          until: performance.now() + (Pe ? 800 : 450)
+  },
+  41719: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => br
+    });
+    var pr = tr(1218),
+      sr = tr.n(pr),
+      Kr = tr(38839),
+      Cr = tr(1423);
+
+    function br(rr) {
+      let {
+        place: Lr,
+        hidden: tr = !1,
+        children: pr
+      } = rr;
+      return "OverHotbar" !== Lr ? (0, Cr.jsx)("div", {
+        className: sr()("ClientGameCentreSlot", Lr, {
+          Hidden: tr
+        }),
+        children: pr
+      }) : (0, Cr.jsx)(Kr.g, {
+        children: (0, Cr.jsx)("div", {
+          className: "ClientGameOverHotbar",
+          children: (0, Cr.jsx)("div", {
+            className: "ClientGameCentreSlot OverHotbar",
+            children: pr
+          })
         })
+      })
+    }
+  },
+  41940: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => Kr
+    });
+    var pr = tr(72),
+      sr = tr(1423);
+    const Kr = (0, pr.memo)((function(rr) {
+      let {
+        controller: Lr
+      } = rr;
+      return (0, sr.jsxs)("div", {
+        className: "DamageFeedback",
+        ref: Lr.bindElement,
+        children: [(0, sr.jsx)("div", {
+          className: "DamageFeedbackLow",
+          children: (0, sr.jsx)("div", {
+            className: "DamageFeedbackShade"
+          })
+        }), (0, sr.jsx)("div", {
+          className: "DamageFeedbackArcs"
+        })]
+      })
+    }))
+  },
+  41937: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => br
+    });
+    var pr = tr(33);
+    const sr = "DamageFeedbackArcsShown",
+      Kr = .45,
+      Cr = .2;
+    class br {
+      constructor(rr, Lr) {
+        let {
+          arcs: tr = !0,
+          edgeGlow: sr = !0,
+          lowHealthShade: Kr = !0,
+          enabled: Cr = !0
+        } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        this.api = rr, this.localPlayerId = Lr, this.root = null, this.lowLayer = null, this.arcLayer = null, this.arcs = [], this.flashes = [], this.lastHealthPool = null, this.lastDrop = {
+          frac: 0,
+          at: -1 / 0
+        }, this.maxHealth = null, this.Xs = 1, this.dead = !1, this.enabled = void 0, this.parts = void 0, this.cameraHeading = 0, this.token = void 0, this.readHealth = NaN, this.readShield = NaN, this.readMaxHealth = NaN, this.bindElement = rr => {
+          var Lr, tr;
+          this.clearHits(), this.root = rr, this.lowLayer = null !== (Lr = null === rr || void 0 === rr ? void 0 : rr.querySelector(".DamageFeedbackLow")) && void 0 !== Lr ? Lr : null, this.arcLayer = null !== (tr = null === rr || void 0 === rr ? void 0 : rr.querySelector(".DamageFeedbackArcs")) && void 0 !== tr ? tr : null, this.showRoot(), this.drawLow()
+        }, this.parts = {
+          arcs: tr,
+          edgeGlow: sr,
+          lowHealthShade: Kr
+        }, this.enabled = Cr, this.token = pr.l.subscribe("damagedByOtherPlayer", (rr => {
+          let {
+            direction: Lr,
+            ds: tr
+          } = rr;
+          this.onHurt(Lr, tr)
+        })), this.syncHealth(), this.showCustomDamage()
       }
-      frame(ee) {
-        if (0 === this.splats.length) return;
-        const Me = performance.now();
-        this.splats = this.splats.filter((Pe => {
-          var Be;
-          if (Me >= Pe.until) return Pe.element.remove(), !1;
-          const fe = null !== (Be = this.api.getPositionView(Pe.victimId)) && void 0 !== Be ? Be : Pe.feet;
-          this.target[0] = fe[0], this.target[1] = fe[1] + 1.1, this.target[2] = fe[2];
-          const Ee = ee.projectWorldPosToViewport(this.target);
-          return (0, BM.g)(Pe.element, !Ee), Ee && (0, BM.c)(Pe.element, Ee.x, Ee.y), !0
+      UH(rr) {
+        rr !== this.enabled && (this.enabled = rr, this.showCustomDamage(), rr || this.clearHits(), this.showRoot())
+      }
+      frame(rr) {
+        this.syncHealth(), this.cameraHeading = rr;
+        for (const Lr of this.arcs) this.drawArcAngle(Lr)
+      }
+      dispose() {
+        pr.l.unsubscribe(this.token), this.clearHits(), document.body.classList.remove(sr)
+      }
+      showCustomDamage() {
+        document.body.classList.toggle(sr, this.enabled && this.parts.arcs)
+      }
+      showRoot() {
+        this.root && (this.root.style.display = this.enabled ? "" : "none")
+      }
+      syncHealth() {
+        const rr = this.api.getClientOption(this.localPlayerId, "_health"),
+          Lr = this.api.getClientOption(this.localPlayerId, "_shield"),
+          tr = this.api.getClientOption(this.localPlayerId, "_totalMaxHealth");
+        if (Object.is(rr, this.readHealth) && Object.is(Lr, this.readShield) && Object.is(tr, this.readMaxHealth)) return;
+        if (this.readHealth = rr, this.readShield = Lr, this.readMaxHealth = tr, null === rr || void 0 === rr || !tr) return this.lastHealthPool = null, this.maxHealth = null, this.Xs = 1, this.dead = !1, void this.drawLow();
+        const pr = rr + (null !== Lr && void 0 !== Lr ? Lr : 0);
+        if (null !== this.lastHealthPool && pr < this.lastHealthPool) {
+          const rr = performance.now(),
+            Lr = (this.lastHealthPool - pr) / tr;
+          this.lastDrop = rr - this.lastDrop.at < 300 ? {
+            frac: this.lastDrop.frac + Lr,
+            at: this.lastDrop.at
+          } : {
+            frac: Lr,
+            at: rr
+          }
+        }
+        this.dead = rr <= 0, this.dead && this.clearHits(), this.lastHealthPool = pr, this.maxHealth = tr, this.Xs = rr > 0 ? rr / tr : 1, this.drawLow()
+      }
+      onHurt(rr, Lr) {
+        if (this.syncHealth(), this.dead || !this.enabled) return;
+        const tr = Math.min(1, this.takeDamageFrac(Lr) / .3);
+        null !== rr && this.parts.arcs && this.showArc(rr, tr), this.parts.edgeGlow && this.flashEdge(null === rr ? null : rr - this.cameraHeading, .4 + .6 * tr)
+      }
+      takeDamageFrac(rr) {
+        if (void 0 !== rr && this.maxHealth) return rr / this.maxHealth;
+        if (performance.now() - this.lastDrop.at >= 300) return .12;
+        const {
+          frac: Lr
+        } = this.lastDrop;
+        return this.lastDrop = {
+          frac: 0,
+          at: -1 / 0
+        }, Lr
+      }
+      drawLow() {
+        if (!this.lowLayer || !this.parts.lowHealthShade) return;
+        const rr = Sr((Kr - this.Xs) / .25),
+          Lr = Sr((Cr - this.Xs) / .15000000000000002),
+          tr = this.Xs < Kr;
+        this.lowLayer.classList.toggle("Active", tr), this.lowLayer.classList.toggle("Critical", this.Xs < Cr), this.lowLayer.style.opacity = String(tr ? .55 + .3 * rr + .15 * Lr : 0)
+      }
+      showArc(rr, Lr) {
+        var tr, pr;
+        if (!this.arcLayer) return;
+        let sr = this.arcs.find((Lr => kr(Lr.direction, rr) < .6));
+        if (!sr) {
+          const Lr = document.createElement("div");
+          Lr.className = "DamageFeedbackArc", Lr.appendChild(document.createElement("div")).className = "DamageFeedbackArcBand", this.arcLayer.appendChild(Lr), sr = {
+            element: Lr,
+            direction: rr,
+            drawnAngle: null,
+            fade: null,
+            pop: null
+          }, this.arcs.push(sr)
+        }
+        sr.direction = rr, this.drawArcAngle(sr);
+        const Kr = sr.fade ? Number(getComputedStyle(sr.element).opacity) : 0;
+        null === (tr = sr.fade) || void 0 === tr || tr.cancel(), null === (pr = sr.pop) || void 0 === pr || pr.cancel(), sr.element.style.opacity = "1";
+        const Cr = sr.element.animate([{
+          opacity: Kr
+        }, {
+          opacity: 1
+        }], 144);
+        sr.fade = Cr, sr.pop = sr.element.animate([{
+          scale: 1.1 + (1.16 - 1.1) * Lr
+        }, {
+          scale: 1
+        }], {
+          duration: 160,
+          easing: "cubic-bezier(0.2, 0.7, 0.3, 1)"
+        });
+        const br = sr;
+        Cr.onfinish = () => {
+          if (br.fade !== Cr) return;
+          const rr = br.element.animate([{
+            opacity: 1
+          }, {
+            opacity: 0
+          }], {
+            delay: 936,
+            duration: 864,
+            easing: "cubic-bezier(0.4, 0, 0.7, 1)",
+            fill: "forwards"
+          });
+          rr.startTime = Cr.startTime, br.fade = rr, rr.onfinish = () => {
+            br.fade === rr && (br.element.remove(), Rr(this.arcs, br))
+          }
+        }
+      }
+      drawArcAngle(rr) {
+        const Lr = rr.direction - this.cameraHeading;
+        (null === rr.drawnAngle || Math.abs(Lr - rr.drawnAngle) > .005) && (rr.drawnAngle = Lr, rr.element.style.rotate = `${Lr}rad`)
+      }
+      flashEdge(rr, Lr) {
+        var tr, pr, sr;
+        if (!this.root) return;
+        let Kr = this.flashes.find((Lr => null === Lr.angle || null === rr ? Lr.angle === rr : kr(Lr.angle, rr) < .5));
+        if (!Kr) {
+          const Lr = document.createElement("div");
+          Lr.className = "DamageFeedbackFlash";
+          const tr = Lr.appendChild(document.createElement("div"));
+          tr.className = "DamageFeedbackFlashGlow", this.root.insertBefore(Lr, this.arcLayer), Kr = {
+            element: Lr,
+            glow: tr,
+            angle: rr,
+            level: 0,
+            animation: null
+          }, this.flashes.push(Kr)
+        }
+        const Cr = null === (tr = Kr.animation) || void 0 === tr || null === (pr = tr.effect) || void 0 === pr ? void 0 : pr.getComputedTiming().progress,
+          br = null === Cr || void 0 === Cr ? 0 : Kr.level * (1 - Cr);
+        Kr.level = Math.min(1, Math.max(Lr, br + .6 * Lr)), Kr.angle = rr;
+        const {
+          x: Sr,
+          y: Nr,
+          rx: yr,
+          ry: qr
+        } = function(rr, Lr) {
+          const tr = window.innerWidth,
+            pr = window.innerHeight;
+          if (null === rr) return {
+            x: tr / 2,
+            y: pr / 2,
+            rx: 0,
+            ry: 0
+          };
+          const sr = Math.sin(rr),
+            Kr = -Math.cos(rr),
+            Cr = tr / 2 / Math.max(1e-6, Math.abs(sr)),
+            br = pr / 2 / Math.max(1e-6, Math.abs(Kr)),
+            kr = Math.min(Cr, br),
+            Sr = Math.round(tr / 2 + sr * kr),
+            Rr = Math.round(pr / 2 + Kr * kr),
+            Nr = pr / 100 * (.85 + .25 * Lr),
+            yr = Cr <= br,
+            qr = Math.round((yr ? 30 : 74) * Nr),
+            Br = Math.round((yr ? 58 : 26) * Nr);
+          return {
+            x: Sr,
+            y: Rr,
+            rx: qr,
+            ry: Br
+          }
+        }(rr, Kr.level), {
+          style: Br
+        } = Kr.glow;
+        Kr.glow.classList.toggle("Everywhere", null === rr), Br.setProperty("--glowX", `${Sr}px`), Br.setProperty("--glowY", `${Nr}px`), Br.setProperty("--glowRx", `${yr}px`), Br.setProperty("--glowRy", `${qr}px`), Kr.element.style.transformOrigin = `${Sr}px ${Nr}px`, null === (sr = Kr.animation) || void 0 === sr || sr.cancel();
+        const ar = Kr.element.animate([{
+          opacity: 0,
+          scale: .82,
+          easing: "cubic-bezier(0.2, 0.8, 0.3, 1)"
+        }, {
+          opacity: Kr.level,
+          scale: 1,
+          offset: .12,
+          easing: "linear"
+        }, {
+          opacity: .8 * Kr.level,
+          offset: .38,
+          easing: "cubic-bezier(0.4, 0, 0.7, 1)"
+        }, {
+          opacity: 0,
+          scale: .92
+        }], {
+          duration: 520 + 180 * Kr.level
+        });
+        Kr.animation = ar;
+        const er = Kr;
+        ar.onfinish = () => {
+          er.animation === ar && (er.element.remove(), Rr(this.flashes, er))
+        }
+      }
+      clearHits() {
+        for (const pr of this.arcs) {
+          var rr, Lr;
+          null === (rr = pr.fade) || void 0 === rr || rr.cancel(), pr.fade = null, null === (Lr = pr.pop) || void 0 === Lr || Lr.cancel(), pr.element.remove()
+        }
+        this.arcs.length = 0;
+        for (const pr of this.flashes) {
+          var tr;
+          null === (tr = pr.animation) || void 0 === tr || tr.cancel(), pr.element.remove()
+        }
+        this.flashes.length = 0
+      }
+    }
+
+    function kr(rr, Lr) {
+      return Math.abs(Math.atan2(Math.sin(rr - Lr), Math.cos(rr - Lr)))
+    }
+
+    function Sr(rr) {
+      return Math.max(0, Math.min(1, rr))
+    }
+
+    function Rr(rr, Lr) {
+      const tr = rr.indexOf(Lr); - 1 !== tr && rr.splice(tr, 1)
+    }
+  },
+  41688: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => br
+    });
+    var pr = tr(38839),
+      sr = tr(2282),
+      Kr = tr(41671),
+      Cr = tr(1423);
+
+    function br(rr) {
+      let {
+        status: Lr,
+        cards: tr
+      } = rr;
+      const br = (0, sr.i)("localPlayerAlive");
+      return (0, Kr.j)() ? null : (0, Cr.jsxs)(Cr.Fragment, {
+        children: [Lr, br && tr && (0, Cr.jsx)(pr.g, {
+          children: tr
+        })]
+      })
+    }
+  },
+  41696: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => ar,
+      i: () => Zr,
+      j: () => qr,
+      n: () => er
+    });
+    var pr = tr(72),
+      sr = tr(1218),
+      Kr = tr.n(sr),
+      Cr = tr(1554),
+      br = tr(36100),
+      kr = tr(38865),
+      Sr = tr(26),
+      Rr = tr(1317),
+      Nr = tr(1423);
+    const yr = 10;
+
+    function qr(rr) {
+      let {
+        waiting: Lr,
+        startsAt: tr,
+        children: sr
+      } = rr;
+      const [Kr, Cr] = (0, pr.useState)(null), [kr, Sr] = (0, pr.useState)(null), Rr = (0, br.o)(Kr, kr);
+      return (0, Nr.jsx)("div", {
+        ref: Sr,
+        className: "LobbyStatusContainer",
+        style: null === Rr ? void 0 : {
+          top: Rr
+        },
+        children: (0, Nr.jsxs)("div", {
+          ref: Cr,
+          className: "LobbyStatus",
+          children: [(0, Nr.jsx)(Br, {
+            waiting: Lr,
+            startsAt: tr
+          }), void 0 !== sr && (0, Nr.jsx)("div", {
+            className: "LobbyStatusRow",
+            children: sr
+          })]
+        })
+      })
+    }
+
+    function Br(rr) {
+      let {
+        waiting: Lr,
+        startsAt: tr
+      } = rr;
+      const {
+        t: pr
+      } = (0, Rr.z)(), sr = (0, kr.h)(Lr ? 0 : tr);
+      return (0, Nr.jsxs)("div", {
+        className: "LobbyCountdown",
+        children: [Lr && (0, Nr.jsx)("span", {
+          className: "LobbyCountdownLabel",
+          children: pr("clientGameLobby:waiting")
+        }), !Lr && (0, Nr.jsxs)(Nr.Fragment, {
+          children: [(0, Nr.jsx)("span", {
+            className: "LobbyCountdownLabel",
+            children: pr("clientGameLobby:startingIn")
+          }), (0, Nr.jsx)("span", {
+            className: Kr()("LobbyCountdownTime", {
+              Soon: sr < yr
+            }),
+            children: (0, kr.b)(sr)
+          })]
+        })]
+      })
+    }
+
+    function ar(rr) {
+      let {
+        count: Lr,
+        cap: tr,
+        mine: pr,
+        style: sr,
+        label: Cr,
+        className: br,
+        title: kr
+      } = rr;
+      const {
+        t: Sr
+      } = (0, Rr.z)();
+      return (0, Nr.jsxs)("span", {
+        className: Kr()("LobbyPad", br, {
+          Mine: pr,
+          Full: Lr >= tr
+        }),
+        style: sr,
+        title: kr,
+        children: [Cr, (0, Nr.jsx)("span", {
+          className: "LobbyPadCount",
+          children: Sr("clientGameLobby:teamCount", {
+            count: Lr,
+            cap: tr
+          })
+        })]
+      })
+    }
+
+    function er(rr) {
+      let {
+        onPad: Lr
+      } = rr;
+      const {
+        t: tr
+      } = (0, Rr.z)(), {
+        isTouchScreen: pr
+      } = (0, Sr.q)(["isTouchScreen"]);
+      return (0, Nr.jsx)("span", {
+        className: "LobbyTeamHint",
+        children: tr(pr ? "clientGameLobby:teamHintTouch" : Lr ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
+      })
+    }
+
+    function Zr(rr) {
+      let {
+        count: Lr,
+        max: tr
+      } = rr;
+      const {
+        t: pr
+      } = (0, Rr.z)();
+      return (0, Nr.jsxs)("span", {
+        className: "LobbyPlayers",
+        children: [(0, Nr.jsx)(Cr.d, {
+          name: "user-group"
+        }), pr("clientGameLobby:players", {
+          count: Lr,
+          max: tr
+        })]
+      })
+    }
+  },
+  41648: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Cr,
+      h: () => kr
+    });
+    var pr = tr(41657),
+      sr = tr(33),
+      Kr = tr(40872);
+    const Cr = "clientGame:mapVote";
+    class br {
+      constructor(rr, Lr) {
+        let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Kr.c;
+        this.qN = rr, this.sendCommand = Lr, this.pacer = tr, this.view = {
+          hidden: !1,
+          pending: null
+        }, this.unsent = !1, this.cardsKey = "", this.pendingTimer = null, this.unsubscribePacer = void 0, this.vote = rr => {
+          this.unsent = !0, this.set({
+            ...this.view,
+            pending: rr
+          }), this.flush()
+        }, this.setHidden = rr => {
+          this.set({
+            ...this.view,
+            hidden: rr
+          })
+        }, this.flush = () => {
+          const rr = this.view.pending;
+          this.unsent && null !== rr && this.pacer.tryStart() && (this.unsent = !1, this.sendCommand(`${pr.c} ${rr}`), this.clearPendingTimer(), this.pendingTimer = setTimeout((() => {
+            this.pendingTimer = null, this.unsent || this.view.pending !== rr || this.set({
+              ...this.view,
+              pending: null
+            })
+          }), 5e3))
+        }, this.unsubscribePacer = tr.subscribe(this.flush)
+      }
+      getView() {
+        return this.view
+      }
+      onCards(rr) {
+        const Lr = rr.map((rr => rr[0])).join("\n");
+        if (Lr !== this.cardsKey) return this.cardsKey = Lr, this.unsent = !1, void this.set({
+          hidden: !1,
+          pending: null
+        });
+        const tr = this.view.pending;
+        if (null === tr) return;
+        const pr = rr.find((rr => rr[0] === tr));
+        (!pr || pr[6] && !this.unsent) && (this.unsent = !1, this.set({
+          ...this.view,
+          pending: null
         }))
       }
       dispose() {
-        this.root.remove(), this.splats = []
+        this.unsubscribePacer(), this.pacer.dispose(), this.clearPendingTimer()
+      }
+      clearPendingTimer() {
+        null !== this.pendingTimer && (clearTimeout(this.pendingTimer), this.pendingTimer = null)
+      }
+      set(rr) {
+        this.view = rr, this.qN(rr)
       }
     }
-    const rM = function(ee, Me, Pe, Be) {
+
+    function kr(rr) {
+      return new br((rr => {
+        sr.l.qN(Cr, rr, !0)
+      }), (Lr => {
+        rr.sendCommand(Lr)
+      }))
+    }
+  },
+  41704: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Er
+    });
+    var pr = tr(72),
+      sr = tr(1218),
+      Kr = tr.n(sr),
+      Cr = tr(3336),
+      br = tr(41657),
+      kr = tr(3215),
+      Sr = tr(1554),
+      Rr = tr(3230),
+      Nr = tr(2369),
+      yr = tr(3227),
+      qr = tr(1678),
+      Br = tr(6169),
+      ar = tr(3534),
+      er = tr(2299),
+      Zr = tr(5684),
+      vr = tr(3939),
+      wr = tr(1669),
+      xr = tr(26),
+      jr = tr(2282),
+      gr = tr(1317),
+      cr = tr(1696),
+      lr = tr(41648),
+      fr = tr(1423);
+    const ur = "MapVoteStripOpen",
+      Hr = 8;
+
+    function Er(rr) {
+      var Lr, tr, sr, Br, ar;
       let {
-        localPlayerId: fe
-      } = Be;
-      const Ee = new be;
-      let Fe = null,
-        ge = null,
-        Ue = null;
-      const Ke = new ZM(Ee);
-      let ke = null,
-        ie = null;
-      return {
-        onCreate: ee => {
-          ke = ee, Fe = new UM(ee, fe, Ee), ge = new NM(ee, fe, Ee), Ue = new SM(ee), ie = (0, Qe.S)((0, Ne.createElement)(pe, {
-            store: Ee,
-            reticle: Fe,
-            markers: ge
-          }))
-        },
-        onClose: () => {
-          var ee, Me, Pe, Be;
-          null === (ee = ie) || void 0 === ee || ee(), null === (Me = Fe) || void 0 === Me || Me.dispose(), Fe = null, null === (Pe = ge) || void 0 === Pe || Pe.dispose(), ge = null, null === (Be = Ue) || void 0 === Be || Be.dispose(), Ue = null, Ke.dispose(), ke = null
-        },
-        onAfterRender: (ee, Me) => {
-          var Pe, Be, Ee;
-          null === (Pe = Fe) || void 0 === Pe || Pe.frame(), null === (Be = ge) || void 0 === Be || Be.frame(Me), null === (Ee = Ue) || void 0 === Ee || Ee.frame(Me), ke && Ke.onAfterRender(ke, ke.getPositionView(fe))
-        },
-        onPlayerClick: ee => {
-          var Me;
-          ee === fe && (null === (Me = Fe) || void 0 === Me || Me.tapped())
-        },
-        onReceivedMessageFromServer: (ee, Me) => {
-          switch (ee) {
-            case "fortsRound":
-              Ee.receiveRound(Me);
-              break;
-            case "fortsSelf":
-              Ee.receiveSelf(Me);
-              break;
-            case "fortsToast":
-              Ee.receiveToast(Me);
-              break;
-            case "fortsHit": {
-              var Pe, Be;
-              const ee = Me;
-              null === (Pe = Fe) || void 0 === Pe || Pe.hit(ee), null === (Be = Ue) || void 0 === Be || Be.add(ee[4], [ee[5], ee[6], ee[7]], ee[1]);
-              break
-            }
-            case "fortsFrozenBy":
-              Ee.receiveFrozenBy(Me);
-              break;
-            case "fortsMarkers":
-              Ee.receiveMarkers(Me);
-              break;
-            case "fortsBoard":
-              Ee.receiveBoard(Me);
-              break;
-            case "fortsItem":
-              Ee.receiveItem(Me);
-              break;
-            case "fortsRoundEnd":
-              Ee.receiveRoundEnd(Me)
-          }
+        maps: jr,
+        myVoteWeight: Hr,
+        votes: Er,
+        imageDir: Fr,
+        mutationLabel: ir,
+        className: nr
+      } = rr;
+      const {
+        t: Dr
+      } = (0, gr.z)(), Tr = (0, kr.usePurchasesAllowed)(), Jr = Hr > 1, Wr = !Jr && Tr && (0, Rr.c)(Date.now()), Pr = (0, wr.g)(lr.d, Er.getView()), {
+        isTouchScreen: or,
+        openInGameMenuName: Or,
+        openEverythingMenuName: Ar
+      } = (0, xr.q)(["isTouchScreen", "openInGameMenuName", "openEverythingMenuName"]), dr = null !== Or || null !== Ar, Ir = (0, vr.d)();
+      (0, Zr.d)(!0, !or && !Pr.hidden && !dr && !Ir, "mapVoteStrip", !0), (0, pr.useEffect)((() => {
+        if (!Pr.hidden && !or) return document.body.classList.add(ur), () => {
+          document.body.classList.remove(ur)
         }
-      }
+      }), [Pr.hidden, or]);
+      const Xr = null !== (Lr = null !== (tr = Pr.pending) && void 0 !== tr ? tr : null === (sr = jr.find((rr => rr[6]))) || void 0 === sr ? void 0 : sr[0]) && void 0 !== Lr ? Lr : null,
+        Mr = null !== (Br = null === (ar = jr.find((rr => rr[0] === Xr))) || void 0 === ar ? void 0 : ar[1]) && void 0 !== Br ? Br : null;
+      return Pr.hidden ? (0, fr.jsxs)("button", {
+        type: "button",
+        className: "MapVoteChip",
+        "data-over-keys": "",
+        ...(0, cr.e)((() => {
+          Er.setHidden(!1)
+        }), "pointerup"),
+        children: [(0, fr.jsx)("span", {
+          className: "MapVoteChipLabel",
+          children: Dr("clientGameLobby:mapVote")
+        }), (0, fr.jsx)("span", {
+          className: "MapVoteChipVote",
+          children: null !== Mr && void 0 !== Mr ? Mr : Dr("clientGameLobby:notVoted")
+        }), !or && (0, fr.jsxs)("span", {
+          className: "MapVoteChipShop",
+          children: [Dr("clientGameLobby:voteInShop"), (0, fr.jsx)(er.d, {
+            noaAction: "OpenShop",
+            padHidesKey: !0
+          })]
+        }), (0, fr.jsx)(Sr.d, {
+          name: "angle-up"
+        })]
+      }) : (0, fr.jsxs)("div", {
+        className: Kr()("MapVoteStrip", nr, {
+          Touch: or
+        }),
+        "data-over-keys": "",
+        children: [(0, fr.jsxs)("div", {
+          className: "MapVoteHeader",
+          children: [(0, fr.jsx)("span", {
+            className: "MapVoteTitle",
+            children: Dr(or && Wr ? "clientGameLobby:mapVote" : "clientGameLobby:voteTitle")
+          }), (0, fr.jsx)("span", {
+            className: "MapVoteHint",
+            children: Dr("clientGameLobby:voteHint")
+          }), Wr && (0, fr.jsxs)(qr.r, {
+            className: "MapVoteHyper",
+            touchPressOn: "pointerup",
+            onClick: () => {
+              (0, yr.w)("mapVotes", "hyperLimit")
+            },
+            children: [(0, fr.jsx)(Nr.c, {}), Dr(or ? "clientGameLobby:hyperUpsellShort" : "clientGameLobby:hyperUpsell", {
+              weight: Cr.c
+            })]
+          }), (0, fr.jsxs)("button", {
+            type: "button",
+            className: "MapVoteHide",
+            ...(0, cr.e)((() => {
+              Er.setHidden(!0)
+            }), "pointerup"),
+            children: [Dr("clientGameLobby:hide"), (0, fr.jsx)(Sr.d, {
+              name: "angle-down"
+            })]
+          })]
+        }), (0, fr.jsx)("div", {
+          className: "MapVoteCards",
+          style: {
+            "--map-cards": jr.length
+          },
+          children: jr.map(((rr, Lr) => (0, fr.jsx)(Yr, {
+            map: rr,
+            chance: (0, br.f)(jr, Lr),
+            mine: Xr === rr[0],
+            doubleVote: Jr,
+            onVote: Er.vote,
+            showHeads: !or,
+            imageDir: Fr,
+            mutationLabel: ir(rr[3])
+          }, rr[0])))
+        })]
+      })
+    }
+
+    function Yr(rr) {
+      let {
+        map: Lr,
+        chance: tr,
+        mine: sr,
+        doubleVote: br,
+        onVote: kr,
+        showHeads: Rr,
+        imageDir: yr,
+        mutationLabel: qr
+      } = rr;
+      const {
+        t: ar
+      } = (0, gr.z)(), [er, Zr, vr, , wr, , , xr, jr] = Lr, [lr, ur] = (0, pr.useState)(!1);
+      return (0, fr.jsxs)("button", {
+        type: "button",
+        className: Kr()("MapVoteCard", {
+          Mine: sr
+        }),
+        "aria-pressed": sr,
+        ...(0, cr.e)((() => {
+          sr || kr(er)
+        }), "pointerup"),
+        children: [(0, fr.jsxs)("div", {
+          className: "MapVoteCardImage",
+          children: [null !== jr && (0, fr.jsx)(Br.b, {
+            game: {
+              schematicId: jr
+            }
+          }), null === jr && !lr && (0, fr.jsx)("img", {
+            alt: "",
+            src: `/textures/games/${yr}/${vr}`,
+            onError: () => {
+              ur(!0)
+            }
+          }), wr && (0, fr.jsx)("span", {
+            className: "MapVoteCardNew",
+            children: ar("clientGameLobby:new")
+          }), null !== qr && (0, fr.jsx)("span", {
+            className: "MapVoteCardMutation",
+            children: qr
+          }), sr && (0, fr.jsx)("span", {
+            className: "MapVoteCardCheck",
+            children: (0, fr.jsx)(Sr.d, {
+              name: "check"
+            })
+          })]
+        }), (0, fr.jsxs)("div", {
+          className: "MapVoteCardInfo",
+          children: [(0, fr.jsx)("span", {
+            className: "MapVoteCardName",
+            children: Zr
+          }), sr && br && (0, fr.jsxs)("span", {
+            className: "MapVoteCardHyper",
+            title: ar("clientGameLobby:hyperVote", {
+              weight: Cr.c
+            }),
+            children: [(0, fr.jsx)(Nr.c, {}), ar("clientGameLobby:hyperVoteMark", {
+              weight: Cr.c
+            })]
+          }), (0, fr.jsxs)("span", {
+            className: "MapVoteCardVotes",
+            children: [xr.length, (0, fr.jsx)(Sr.d, {
+              name: "user"
+            })]
+          })]
+        }), (0, fr.jsx)("div", {
+          className: "MapVoteCardBar",
+          children: (0, fr.jsx)("i", {
+            style: {
+              width: `${tr}%`
+            }
+          })
+        }), (0, fr.jsxs)("div", {
+          className: "MapVoteCardFooter",
+          children: [Rr && (0, fr.jsx)(Fr, {
+            voters: xr
+          }), (0, fr.jsx)("span", {
+            className: "MapVoteCardChance",
+            children: ar("clientGameLobby:chance", {
+              percent: tr
+            })
+          })]
+        })]
+      })
+    }
+
+    function Fr(rr) {
+      let {
+        voters: Lr
+      } = rr;
+      const tr = (0, jr.i)("players");
+      return (0, fr.jsx)("span", {
+        className: "MapVoteCardHeads",
+        children: Lr.slice(0, Hr).map((rr => {
+          var Lr;
+          const pr = null === (Lr = tr.byId[rr]) || void 0 === Lr ? void 0 : Lr.cosmetics;
+          return pr && (0, fr.jsx)(ar.d, {
+            cosmetics: pr
+          }, rr)
+        }))
+      })
+    }
+  },
+  41662: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      i: () => yr,
+      c: () => Br,
+      e: () => qr
+    });
+    var pr = tr(1218),
+      sr = tr.n(pr),
+      Kr = tr(1554),
+      Cr = tr(1678),
+      br = tr(5671),
+      kr = tr(6175),
+      Sr = tr(3672),
+      Rr = tr(41671),
+      Nr = tr(1423);
+
+    function yr(rr) {
+      let {
+        titleId: Lr,
+        title: tr,
+        meta: pr,
+        className: kr,
+        children: Rr,
+        footer: yr
+      } = rr;
+      return (0, Nr.jsx)(br.d, {
+        close: Sr.l,
+        togglePointerLock: !1,
+        className: "MatchBoardOverlay",
+        children: (0, Nr.jsxs)("section", {
+          className: sr()("MatchBoard", kr),
+          role: "dialog",
+          "aria-modal": "true",
+          "aria-labelledby": Lr,
+          children: [(0, Nr.jsxs)("header", {
+            className: "MatchBoardHeader",
+            children: [(0, Nr.jsxs)("h2", {
+              id: Lr,
+              className: "SmallTextBold",
+              children: [(0, Nr.jsx)(Kr.d, {
+                name: "list"
+              }), tr]
+            }), (0, Nr.jsx)("div", {
+              className: "MatchBoardMeta SmallTextBold",
+              children: pr
+            }), (0, Nr.jsx)(Cr.i, {
+              className: "MatchBoardClose",
+              onClick: Sr.l
+            })]
+          }), (0, Nr.jsx)("div", {
+            className: "MatchBoardColumns",
+            children: Rr
+          }), yr && (0, Nr.jsx)("footer", {
+            className: "MatchBoardFooter SmallTextBold",
+            children: yr
+          })]
+        })
+      })
+    }
+
+    function qr(rr) {
+      let {
+        columns: Lr,
+        teamStyle: tr,
+        rows: pr,
+        getRowKey: Kr,
+        renderRow: Cr,
+        className: br
+      } = rr;
+      return (0, Nr.jsx)("div", {
+        className: sr()("MatchBoardColumn", br),
+        style: tr,
+        children: (0, Nr.jsx)(kr.b, {
+          className: sr()("MatchBoardTable", {
+            Team: void 0 !== tr
+          }),
+          columns: Lr,
+          rows: pr,
+          getRowKey: Kr,
+          renderRow: Cr
+        })
+      })
+    }
+
+    function Br(rr) {
+      let {
+        playerId: Lr,
+        name: tr,
+        mine: pr,
+        dead: Kr,
+        values: Cr,
+        lead: br,
+        note: kr,
+        style: Sr
+      } = rr;
+      return (0, Nr.jsxs)("tr", {
+        className: sr()({
+          Mine: pr,
+          Dead: Kr
+        }),
+        style: Sr,
+        children: [(0, Nr.jsx)("td", {
+          children: (0, Nr.jsxs)("span", {
+            className: "MatchBoardName",
+            children: [br, (0, Nr.jsx)(Rr.b, {
+              playerId: Lr
+            }), (0, Nr.jsx)("span", {
+              className: "MatchBoardNameText",
+              children: tr
+            }), kr && (0, Nr.jsx)("small", {
+              className: "MatchBoardNote",
+              children: kr
+            })]
+          })
+        }), Cr.map(((rr, Lr) => (0, Nr.jsx)("td", {
+          children: rr
+        }, Lr)))]
+      })
+    }
+  },
+  41743: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => Sr
+    });
+    var pr = tr(1218),
+      sr = tr.n(pr),
+      Kr = tr(1554),
+      Cr = tr(1423);
+    const br = 19,
+      kr = 2 * Math.PI * br;
+
+    function Sr(rr) {
+      let {
+        secondsLeft: Lr,
+        totalSeconds: tr,
+        done: pr,
+        className: Sr
+      } = rr;
+      const Rr = tr > 0 ? Math.min(1, Lr / tr) : 0;
+      return (0, Cr.jsxs)("div", {
+        className: sr()("MatchCountdownRing", Sr),
+        children: [(0, Cr.jsxs)("svg", {
+          viewBox: "0 0 44 44",
+          children: [(0, Cr.jsx)("circle", {
+            className: "MatchCountdownRingTrack",
+            cx: "22",
+            cy: "22",
+            r: br
+          }), (0, Cr.jsx)("circle", {
+            className: "MatchCountdownRingFill",
+            cx: "22",
+            cy: "22",
+            r: br,
+            strokeDasharray: kr,
+            strokeDashoffset: kr * (1 - (pr ? 0 : Rr))
+          })]
+        }), (0, Cr.jsxs)("b", {
+          className: "FullyFancyText",
+          children: [pr && (0, Cr.jsx)(Kr.d, {
+            name: "check"
+          }), !pr && Lr]
+        })]
+      })
+    }
+  },
+  41739: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => br
+    });
+    var pr = tr(1554),
+      sr = tr(41743),
+      Kr = tr(41671),
+      Cr = tr(1423);
+
+    function br(rr) {
+      let {
+        killerId: Lr,
+        eyebrow: tr,
+        title: br,
+        detail: kr,
+        state: Sr
+      } = rr;
+      return (0, Cr.jsxs)("div", {
+        className: "MatchDeathKiller",
+        children: [null !== Lr && (0, Cr.jsx)("div", {
+          className: "MatchDeathHead",
+          children: (0, Cr.jsx)(Kr.b, {
+            playerId: Lr
+          })
+        }), null === Lr && (0, Cr.jsx)("div", {
+          className: "MatchDeathHead MatchDeathSkull",
+          children: (0, Cr.jsx)(pr.d, {
+            name: "skull"
+          })
+        }), (0, Cr.jsxs)("div", {
+          className: "MatchDeathWho",
+          children: [tr && (0, Cr.jsx)("div", {
+            className: "MatchDeathEyebrow SmallTextBold",
+            children: tr
+          }), (0, Cr.jsx)("div", {
+            className: "MatchDeathName FullyFancyText",
+            children: br
+          }), kr && (0, Cr.jsx)("div", {
+            className: "MatchDeathDetail SmallTextBold",
+            children: kr
+          })]
+        }), (0, Cr.jsx)(sr.e, {
+          secondsLeft: Sr.secondsLeft,
+          totalSeconds: Sr.totalSeconds,
+          done: Sr.alive || Sr.secondsLeft <= 0
+        })]
+      })
+    }
+  },
+  41671: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => Nr,
+      c: () => ar,
+      d: () => Br,
+      h: () => yr,
+      j: () => qr,
+      k: () => Rr
+    });
+    var pr = tr(72),
+      sr = tr(1218),
+      Kr = tr.n(sr),
+      Cr = tr(2282),
+      br = tr(3534),
+      kr = tr(1399),
+      Sr = tr(1423);
+
+    function Rr() {
+      const rr = (0, Cr.i)("hiddenPlayerNames");
+      return (0, pr.useCallback)((Lr => "" === Lr ? "" : (0, kr.e)(Lr, rr)), [rr])
+    }
+
+    function Nr(rr) {
+      var Lr;
+      let {
+        playerId: tr
+      } = rr;
+      const pr = null === (Lr = (0, Cr.i)("players").byId[tr]) || void 0 === Lr ? void 0 : Lr.cosmetics;
+      return (0, Sr.jsx)(br.d, {
+        cosmetics: null !== pr && void 0 !== pr ? pr : {}
+      })
+    }
+
+    function yr() {
+      return (0, Cr.g)("players", (rr => rr.localId))
+    }
+
+    function qr() {
+      return (0, Cr.g)("connectedGame", (rr => rr.replay))
+    }
+
+    function Br(rr) {
+      let {
+        icon: Lr,
+        value: tr,
+        label: pr,
+        gold: sr = !1
+      } = rr;
+      return (0, Sr.jsxs)("div", {
+        className: "MatchStat",
+        children: [(0, Sr.jsxs)("b", {
+          className: Kr()("FullyFancyText", {
+            Gold: sr
+          }),
+          children: [Lr, tr]
+        }), (0, Sr.jsx)("span", {
+          className: "SmallTextBold",
+          children: pr
+        })]
+      })
+    }
+
+    function ar(rr) {
+      let {
+        children: Lr
+      } = rr;
+      return (0, Sr.jsx)("div", {
+        className: "MatchResultsTitle FullyFancyText",
+        children: Lr
+      })
+    }
+  },
+  41733: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Kr
+    });
+    var pr = tr(72),
+      sr = tr(3672);
+
+    function Kr(rr) {
+      (0, pr.useEffect)((() => {
+        if (!rr) return;
+        const Lr = (0, sr.H)(sr.C);
+        return () => {
+          Lr(), (0, sr.i)()
+        }
+      }), [rr])
+    }
+  },
+  41748: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => Kr
+    });
+    var pr = tr(72);
+    const sr = 3e3;
+
+    function Kr(rr, Lr) {
+      var tr;
+      const Kr = (0, pr.useRef)(performance.now()),
+        Cr = (0, pr.useRef)(Lr);
+      !Lr && Cr.current && (Kr.current = performance.now()), Cr.current = Lr;
+      const br = (0, pr.useRef)(null);
+      return rr && rr.at >= Kr.current - sr && (br.current = {
+        diedAt: Kr.current,
+        wire: rr.wire
+      }), (null === (tr = br.current) || void 0 === tr ? void 0 : tr.diedAt) === Kr.current ? br.current.wire : null
+    }
+  },
+  41712: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => kr
+    });
+    var pr = tr(72),
+      sr = tr(36100),
+      Kr = tr(1995);
+    const Cr = "--clientGameKillfeedOffset",
+      br = .3;
+
+    function kr(rr, Lr) {
+      (0, pr.useLayoutEffect)((() => {
+        if (!rr || null === Lr) return;
+        let tr = null;
+        const pr = rr => {
+            tr = rr, null === rr ? document.body.style.removeProperty(Cr) : document.body.style.setProperty(Cr, `${rr}px`)
+          },
+          kr = () => {
+            var Lr;
+            const Cr = document.querySelector(".InGameUi .Killfeed");
+            if (!Cr) return void pr(null);
+            const kr = br * (0, Kr.getRemInPx)(),
+              Sr = Cr.getBoundingClientRect().top - (null !== (Lr = tr) && void 0 !== Lr ? Lr : kr);
+            pr(Math.max(Math.ceil(kr), Math.ceil(rr.getBoundingClientRect().bottom + sr.e - Sr)))
+          },
+          Sr = new ResizeObserver(kr);
+        Sr.observe(rr);
+        const Rr = document.querySelector(`.InGameUi .${sr.i}`);
+        return Rr && Sr.observe(Rr), kr(), window.addEventListener("resize", kr), () => {
+          Sr.disconnect(), window.removeEventListener("resize", kr), pr(null)
+        }
+      }), [rr, Lr])
+    }
+  },
+  41728: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => sr
+    });
+    var pr = tr(72);
+
+    function sr(rr) {
+      const [, Lr] = (0, pr.useReducer)((rr => rr + 1), 0);
+      (0, pr.useEffect)((() => {
+        const tr = rr - performance.now();
+        if (0 === rr || tr <= 0) return;
+        const pr = window.setTimeout(Lr, tr);
+        return () => {
+          window.clearTimeout(pr)
+        }
+      }), [rr])
+    }
+  },
+  41657: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => pr,
+      f: () => sr
+    });
+    const pr = "mapvote";
+
+    function sr(rr, Lr) {
+      const tr = rr.reduce(((rr, Lr) => rr + Lr[5]), 0);
+      return 0 === tr ? 0 === rr.length ? 0 : Math.round(100 / rr.length) : Math.round(rr[Lr][5] / tr * 100)
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

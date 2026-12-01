@@ -1,92 +1,92 @@
 export const id = 136;
 export const ids = [136];
 export const modules = {
-  39177: (ee, Me, Pe) => {
-    function Be(ee, Me, Pe, Be) {
-      return !(Pe && !ee.aimable) && (!Me || ee.gun && "head" !== Be)
+  38874: (rr, Lr, tr) => {
+    function pr(rr, Lr, tr, pr) {
+      return !(tr && !rr.aimable) && (!Lr || rr.gun && "head" !== pr)
     }
 
-    function fe(ee) {
-      return Math.max(.1 * ee, 1)
+    function sr(rr) {
+      return Math.max(.1 * rr, 1)
     }
 
-    function Ee(ee, Me) {
-      return !ee && Me
+    function Kr(rr, Lr) {
+      return !rr && Lr
     }
-    Pe.d(Me, {
-      e: () => Ee,
-      f: () => fe,
-      i: () => Be
+    tr.d(Lr, {
+      e: () => Kr,
+      h: () => sr,
+      l: () => pr
     })
   },
-  39180: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Qe,
-      g: () => Ne
+  38878: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => br,
+      f: () => Cr
     });
-    let Be = null;
-    const fe = {
+    let pr = null;
+    const sr = {
         crosshairAccuracy: [],
         turnDamageIndicators: [],
         turnSoundCues: []
       },
-      Ee = {
-        crosshairAccuracy: ee => {
-          const Me = fe.crosshairAccuracy.at(-1);
-          Me ? Me.hook(ee) : Be = ee
+      Kr = {
+        crosshairAccuracy: rr => {
+          const Lr = sr.crosshairAccuracy.at(-1);
+          Lr ? Lr.hook(rr) : pr = rr
         },
-        turnDamageIndicators: ee => {
-          var Me;
-          null === (Me = fe.turnDamageIndicators.at(-1)) || void 0 === Me || Me.hook(ee)
+        turnDamageIndicators: rr => {
+          var Lr;
+          null === (Lr = sr.turnDamageIndicators.at(-1)) || void 0 === Lr || Lr.hook(rr)
         },
-        turnSoundCues: ee => {
-          var Me;
-          null === (Me = fe.turnSoundCues.at(-1)) || void 0 === Me || Me.hook(ee)
+        turnSoundCues: rr => {
+          var Lr;
+          null === (Lr = sr.turnSoundCues.at(-1)) || void 0 === Lr || Lr.hook(rr)
         }
       };
 
-    function Ne(ee, Me) {
-      const Pe = {
-          hook: Me
+    function Cr(rr, Lr) {
+      const tr = {
+          hook: Lr
         },
-        Ne = fe[ee];
-      if (Ne.push(Pe), "crosshairAccuracy" === ee && null !== Be) {
-        const ee = Be;
-        Be = null, Ee.crosshairAccuracy(ee)
+        Cr = sr[rr];
+      if (Cr.push(tr), "crosshairAccuracy" === rr && null !== pr) {
+        const rr = pr;
+        pr = null, Kr.crosshairAccuracy(rr)
       }
       return () => {
-        const ee = Ne.indexOf(Pe); - 1 !== ee && Ne.splice(ee, 1)
+        const rr = Cr.indexOf(tr); - 1 !== rr && Cr.splice(rr, 1)
       }
     }
 
-    function Qe() {
-      return Ee
+    function br() {
+      return Kr
     }
   },
-  36055: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ee,
-      c: () => fe
+  35886: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Kr,
+      f: () => sr
     });
-    var Be = Pe(24);
+    var pr = tr(26);
 
-    function fe(ee, Me) {
-      return ee && !Me
+    function sr(rr, Lr) {
+      return rr && !Lr
     }
 
-    function Ee() {
-      return fe(Be.d.get("isTouchScreen"), Be.d.get("clientEscMenuOptions").touchActionButtons)
+    function Kr() {
+      return sr(pr.d.get("isTouchScreen"), pr.d.get("clientEscMenuOptions").touchActionButtons)
     }
   },
-  40292: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ke,
-      e: () => Ne
+  40049: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => Nr,
+      f: () => Cr
     });
-    var Be = Pe(10724),
-      fe = Pe(10699),
-      Ee = Pe(349);
-    const Ne = {
+    var pr = tr(10671),
+      sr = tr(10657),
+      Kr = tr(388);
+    const Cr = {
       "Maple Door": {
         positions: [{
           block: "Maple Door",
@@ -3025,52 +3025,52 @@ export const modules = {
           z: 0
         }]
       },
-      ...Qe("White"),
-      ...Qe("Orange"),
-      ...Qe("Magenta"),
-      ...Qe("Light Blue"),
-      ...Qe("Yellow"),
-      ...Qe("Lime"),
-      ...Qe("Pink"),
-      ...Qe("Gray"),
-      ...Qe("Light Gray"),
-      ...Qe("Cyan"),
-      ...Qe("Purple"),
-      ...Qe("Blue"),
-      ...Qe("Brown"),
-      ...Qe("Green"),
-      ...Qe("Red"),
-      ...Qe("Black"),
-      ...Qe("Draugr"),
-      ...Qe("Skull"),
-      ...Qe("Rainbow"),
-      ...Fe("Sheep"),
-      ...Fe("Cow"),
-      ...Fe("Pig"),
-      ...Fe("Horse"),
-      ...Fe("Camel"),
-      ...Fe("Wolf"),
-      ...Fe("Deer"),
-      ...Fe("Wildcat"),
-      ...ge("Radar"),
-      ...ge("Inactive Radar"),
-      ...ge("Active Radar"),
-      ...Ue("Magenta"),
-      ...Ue("Light Gray"),
-      ...Ue("Red"),
-      ...Ue("White"),
-      ...Ue("Orange"),
-      ...Ue("Light Blue"),
-      ...Ue("Yellow"),
-      ...Ue("Lime"),
-      ...Ue("Pink"),
-      ...Ue("Gray"),
-      ...Ue("Cyan"),
-      ...Ue("Purple"),
-      ...Ue("Blue"),
-      ...Ue("Brown"),
-      ...Ue("Green"),
-      ...Ue("Black"),
+      ...br("White"),
+      ...br("Orange"),
+      ...br("Magenta"),
+      ...br("Light Blue"),
+      ...br("Yellow"),
+      ...br("Lime"),
+      ...br("Pink"),
+      ...br("Gray"),
+      ...br("Light Gray"),
+      ...br("Cyan"),
+      ...br("Purple"),
+      ...br("Blue"),
+      ...br("Brown"),
+      ...br("Green"),
+      ...br("Red"),
+      ...br("Black"),
+      ...br("Draugr"),
+      ...br("Skull"),
+      ...br("Rainbow"),
+      ...kr("Sheep"),
+      ...kr("Cow"),
+      ...kr("Pig"),
+      ...kr("Horse"),
+      ...kr("Camel"),
+      ...kr("Wolf"),
+      ...kr("Deer"),
+      ...kr("Wildcat"),
+      ...Sr("Radar"),
+      ...Sr("Inactive Radar"),
+      ...Sr("Active Radar"),
+      ...Rr("Magenta"),
+      ...Rr("Light Gray"),
+      ...Rr("Red"),
+      ...Rr("White"),
+      ...Rr("Orange"),
+      ...Rr("Light Blue"),
+      ...Rr("Yellow"),
+      ...Rr("Lime"),
+      ...Rr("Pink"),
+      ...Rr("Gray"),
+      ...Rr("Cyan"),
+      ...Rr("Purple"),
+      ...Rr("Blue"),
+      ...Rr("Brown"),
+      ...Rr("Green"),
+      ...Rr("Black"),
       "Auto Miner": {
         positions: [{
           block: "Auto Miner",
@@ -3184,11 +3184,11 @@ export const modules = {
         }]
       },
       ... function() {
-        const ee = "Lunite Auto Miner";
+        const rr = "Lunite Auto Miner";
         return {
-          [ee]: {
+          [rr]: {
             positions: [{
-              block: ee,
+              block: rr,
               x: 0,
               y: 0,
               z: 0
@@ -3214,9 +3214,9 @@ export const modules = {
               z: -2
             }]
           },
-          [`${ee}|meta|rot2`]: {
+          [`${rr}|meta|rot2`]: {
             positions: [{
-              block: `${ee}|meta|rot2`,
+              block: `${rr}|meta|rot2`,
               x: 0,
               y: 0,
               z: 0
@@ -3242,9 +3242,9 @@ export const modules = {
               z: 0
             }]
           },
-          [`${ee}|meta|rot3`]: {
+          [`${rr}|meta|rot3`]: {
             positions: [{
-              block: `${ee}|meta|rot3`,
+              block: `${rr}|meta|rot3`,
               x: 0,
               y: 0,
               z: 0
@@ -3270,9 +3270,9 @@ export const modules = {
               z: 2
             }]
           },
-          [`${ee}|meta|rot4`]: {
+          [`${rr}|meta|rot4`]: {
             positions: [{
-              block: `${ee}|meta|rot4`,
+              block: `${rr}|meta|rot4`,
               x: 0,
               y: 0,
               z: 0
@@ -3301,74 +3301,74 @@ export const modules = {
         }
       }(),
       ... function() {
-        const ee = {
-            1: ee => ({
+        const rr = {
+            1: rr => ({
               x: 0,
-              z: ee
+              z: rr
             }),
-            2: ee => ({
-              x: ee,
+            2: rr => ({
+              x: rr,
               z: 0
             }),
-            3: ee => ({
+            3: rr => ({
               x: 0,
-              z: -ee
+              z: -rr
             }),
-            4: ee => ({
-              x: -ee,
+            4: rr => ({
+              x: -rr,
               z: 0
             })
           },
-          Me = {};
-        for (let Pe = 1; Pe <= 4; Pe++) {
-          const fe = 1 === Pe ? "" : `|meta|rot${Pe}`;
-          Me[`${Be.c[0].block}${fe}`] = {
-            positions: Be.c.map((Me => {
+          Lr = {};
+        for (let tr = 1; tr <= 4; tr++) {
+          const sr = 1 === tr ? "" : `|meta|rot${tr}`;
+          Lr[`${pr.c[0].block}${sr}`] = {
+            positions: pr.c.map((Lr => {
               let {
-                block: Be,
-                y: Ee,
-                z: Ne
-              } = Me;
+                block: pr,
+                y: Kr,
+                z: Cr
+              } = Lr;
               return {
-                block: `${Be}${fe}`,
-                y: Ee,
-                ...ee[Pe](Ne)
+                block: `${pr}${sr}`,
+                y: Kr,
+                ...rr[tr](Cr)
               }
             }))
           }
         }
-        return Me
+        return Lr
       }(),
       ... function() {
-        const ee = {};
-        for (let Me = 1; Me <= Be.l; Me++) {
-          const Pe = (0, Be.dc)(Me),
-            fe = Be.p[Me - 1],
-            Ee = [{
-              block: Pe,
+        const rr = {};
+        for (let Lr = 1; Lr <= pr.l; Lr++) {
+          const tr = (0, pr.mc)(Lr),
+            sr = pr.o[Lr - 1],
+            Kr = [{
+              block: tr,
               x: 0,
               y: 0,
               z: 0
             }];
-          for (const ee of Be.f)
-            for (let Me = 1; Me <= fe; Me++) {
-              if ("southwest" === ee && 1 === Me) continue;
+          for (const rr of pr.h)
+            for (let Lr = 1; Lr <= sr; Lr++) {
+              if ("southwest" === rr && 1 === Lr) continue;
               const {
-                x: Pe,
-                z: fe
-              } = Be.j[ee];
-              Ee.push({
-                block: (0, Be.bc)(ee, Me),
-                x: Pe,
-                y: Me - 1,
-                z: fe
+                x: tr,
+                z: sr
+              } = pr.i[rr];
+              Kr.push({
+                block: (0, pr.jc)(rr, Lr),
+                x: tr,
+                y: Lr - 1,
+                z: sr
               })
             }
-          ee[Pe] = {
-            positions: Ee
+          rr[tr] = {
+            positions: Kr
           }
         }
-        return ee
+        return rr
       }(),
       "Solar Panel": {
         positions: [{
@@ -3482,159 +3482,159 @@ export const modules = {
       }
     };
 
-    function Qe(ee) {
+    function br(rr) {
       return {
-        [`${ee} Banner`]: {
+        [`${rr} Banner`]: {
           positions: [{
-            block: `${ee} Banner`,
+            block: `${rr} Banner`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${ee} Banner Flag|meta|rot1|bot`,
+            block: `_${rr} Banner Flag|meta|rot1|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${ee} Banner|meta|rot2|bot`]: {
+        [`${rr} Banner|meta|rot2|bot`]: {
           positions: [{
-            block: `${ee} Banner|meta|rot2|bot`,
+            block: `${rr} Banner|meta|rot2|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${ee} Banner Flag|meta|rot2|bot`,
+            block: `_${rr} Banner Flag|meta|rot2|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${ee} Banner|meta|rot3|bot`]: {
+        [`${rr} Banner|meta|rot3|bot`]: {
           positions: [{
-            block: `${ee} Banner|meta|rot3|bot`,
+            block: `${rr} Banner|meta|rot3|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${ee} Banner Flag|meta|rot3|bot`,
+            block: `_${rr} Banner Flag|meta|rot3|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${ee} Banner|meta|rot4|bot`]: {
+        [`${rr} Banner|meta|rot4|bot`]: {
           positions: [{
-            block: `${ee} Banner|meta|rot4|bot`,
+            block: `${rr} Banner|meta|rot4|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${ee} Banner Flag|meta|rot4|bot`,
+            block: `_${rr} Banner Flag|meta|rot4|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${ee} Banner|meta|rot1|side`]: {
+        [`${rr} Banner|meta|rot1|side`]: {
           positions: [{
-            block: `${ee} Banner|meta|rot1|side`,
+            block: `${rr} Banner|meta|rot1|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${ee} Banner Flag|meta|rot1|side`,
+            block: `_${rr} Banner Flag|meta|rot1|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${ee} Banner|meta|rot2|side`]: {
+        [`${rr} Banner|meta|rot2|side`]: {
           positions: [{
-            block: `${ee} Banner|meta|rot2|side`,
+            block: `${rr} Banner|meta|rot2|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${ee} Banner Flag|meta|rot2|side`,
+            block: `_${rr} Banner Flag|meta|rot2|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${ee} Banner|meta|rot3|side`]: {
+        [`${rr} Banner|meta|rot3|side`]: {
           positions: [{
-            block: `${ee} Banner|meta|rot3|side`,
+            block: `${rr} Banner|meta|rot3|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${ee} Banner Flag|meta|rot3|side`,
+            block: `_${rr} Banner Flag|meta|rot3|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${ee} Banner|meta|rot4|side`]: {
+        [`${rr} Banner|meta|rot4|side`]: {
           positions: [{
-            block: `${ee} Banner|meta|rot4|side`,
+            block: `${rr} Banner|meta|rot4|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${ee} Banner Flag|meta|rot4|side`,
+            block: `_${rr} Banner Flag|meta|rot4|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${ee} Banner|meta|rot1|top`]: {
+        [`${rr} Banner|meta|rot1|top`]: {
           positions: [{
-            block: `${ee} Banner|meta|rot1|top`,
+            block: `${rr} Banner|meta|rot1|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${ee} Banner Flag`,
+            block: `_${rr} Banner Flag`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${ee} Banner|meta|rot2|top`]: {
+        [`${rr} Banner|meta|rot2|top`]: {
           positions: [{
-            block: `${ee} Banner|meta|rot2|top`,
+            block: `${rr} Banner|meta|rot2|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${ee} Banner Flag|meta|rot2|top`,
+            block: `_${rr} Banner Flag|meta|rot2|top`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${ee} Banner|meta|rot3|top`]: {
+        [`${rr} Banner|meta|rot3|top`]: {
           positions: [{
-            block: `${ee} Banner|meta|rot3|top`,
+            block: `${rr} Banner|meta|rot3|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${ee} Banner Flag|meta|rot3|top`,
+            block: `_${rr} Banner Flag|meta|rot3|top`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${ee} Banner|meta|rot4|top`]: {
+        [`${rr} Banner|meta|rot4|top`]: {
           positions: [{
-            block: `${ee} Banner|meta|rot4|top`,
+            block: `${rr} Banner|meta|rot4|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${ee} Banner Flag|meta|rot4|top`,
+            block: `_${rr} Banner Flag|meta|rot4|top`,
             x: 0,
             y: -1,
             z: 0
@@ -3643,96 +3643,96 @@ export const modules = {
       }
     }
 
-    function Fe(ee) {
-      const Me = (0, Ee.Yb)(ee);
+    function kr(rr) {
+      const Lr = (0, Kr.qc)(rr);
       return {
-        [Me]: {
+        [Lr]: {
           positions: [{
-            block: Me,
+            block: Lr,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${Me} Top Left`,
+            block: `_${Lr} Top Left`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${Me} Top Right`,
+            block: `_${Lr} Top Right`,
             x: -1,
             y: 1,
             z: 0
           }, {
-            block: `_${Me} Bottom Right`,
+            block: `_${Lr} Bottom Right`,
             x: -1,
             y: 0,
             z: 0
           }]
         },
-        [`${Me}|meta|rot2`]: {
+        [`${Lr}|meta|rot2`]: {
           positions: [{
-            block: `${Me}|meta|rot2`,
+            block: `${Lr}|meta|rot2`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${Me} Top Left|meta|rot2`,
+            block: `_${Lr} Top Left|meta|rot2`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${Me} Top Right|meta|rot2`,
+            block: `_${Lr} Top Right|meta|rot2`,
             x: 0,
             y: 1,
             z: 1
           }, {
-            block: `_${Me} Bottom Right|meta|rot2`,
+            block: `_${Lr} Bottom Right|meta|rot2`,
             x: 0,
             y: 0,
             z: 1
           }]
         },
-        [`${Me}|meta|rot3`]: {
+        [`${Lr}|meta|rot3`]: {
           positions: [{
-            block: `${Me}|meta|rot3`,
+            block: `${Lr}|meta|rot3`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${Me} Top Left|meta|rot3`,
+            block: `_${Lr} Top Left|meta|rot3`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${Me} Top Right|meta|rot3`,
+            block: `_${Lr} Top Right|meta|rot3`,
             x: 1,
             y: 1,
             z: 0
           }, {
-            block: `_${Me} Bottom Right|meta|rot3`,
+            block: `_${Lr} Bottom Right|meta|rot3`,
             x: 1,
             y: 0,
             z: 0
           }]
         },
-        [`${Me}|meta|rot4`]: {
+        [`${Lr}|meta|rot4`]: {
           positions: [{
-            block: `${Me}|meta|rot4`,
+            block: `${Lr}|meta|rot4`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${Me} Top Left|meta|rot4`,
+            block: `_${Lr} Top Left|meta|rot4`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${Me} Top Right|meta|rot4`,
+            block: `_${Lr} Top Right|meta|rot4`,
             x: 0,
             y: 1,
             z: -1
           }, {
-            block: `_${Me} Bottom Right|meta|rot4`,
+            block: `_${Lr} Bottom Right|meta|rot4`,
             x: 0,
             y: 0,
             z: -1
@@ -3741,77 +3741,77 @@ export const modules = {
       }
     }
 
-    function ge(ee) {
-      const Me = `_${ee} Back`,
-        Pe = `_${ee} Dish`;
+    function Sr(rr) {
+      const Lr = `_${rr} Back`,
+        tr = `_${rr} Dish`;
       return {
-        [ee]: {
+        [rr]: {
           positions: [{
-            block: ee,
+            block: rr,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: Me,
+            block: Lr,
             x: 0,
             y: 0,
             z: -1
           }, {
-            block: Pe,
+            block: tr,
             x: 0,
             y: 1,
             z: -1
           }]
         },
-        [`${ee}|meta|rot2`]: {
+        [`${rr}|meta|rot2`]: {
           positions: [{
-            block: `${ee}|meta|rot2`,
+            block: `${rr}|meta|rot2`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${Me}|meta|rot2`,
+            block: `${Lr}|meta|rot2`,
             x: -1,
             y: 0,
             z: 0
           }, {
-            block: `${Pe}|meta|rot2`,
+            block: `${tr}|meta|rot2`,
             x: -1,
             y: 1,
             z: 0
           }]
         },
-        [`${ee}|meta|rot3`]: {
+        [`${rr}|meta|rot3`]: {
           positions: [{
-            block: `${ee}|meta|rot3`,
+            block: `${rr}|meta|rot3`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${Me}|meta|rot3`,
+            block: `${Lr}|meta|rot3`,
             x: 0,
             y: 0,
             z: 1
           }, {
-            block: `${Pe}|meta|rot3`,
+            block: `${tr}|meta|rot3`,
             x: 0,
             y: 1,
             z: 1
           }]
         },
-        [`${ee}|meta|rot4`]: {
+        [`${rr}|meta|rot4`]: {
           positions: [{
-            block: `${ee}|meta|rot4`,
+            block: `${rr}|meta|rot4`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${Me}|meta|rot4`,
+            block: `${Lr}|meta|rot4`,
             x: 1,
             y: 0,
             z: 0
           }, {
-            block: `${Pe}|meta|rot4`,
+            block: `${tr}|meta|rot4`,
             x: 1,
             y: 1,
             z: 0
@@ -3820,22 +3820,22 @@ export const modules = {
       }
     }
 
-    function Ue(ee) {
-      const Me = `Small ${ee} Pod`;
+    function Rr(rr) {
+      const Lr = `Small ${rr} Pod`;
       return {
-        [Me]: {
+        [Lr]: {
           positions: [{
-            block: Me,
+            block: Lr,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_Small ${ee} Pod Mid`,
+            block: `_Small ${rr} Pod Mid`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_Small ${ee} Pod Top`,
+            block: `_Small ${rr} Pod Top`,
             x: 0,
             y: 2,
             z: 0
@@ -3843,286 +3843,286 @@ export const modules = {
         }
       }
     }
-    for (const ke in Ne) {
-      for (const ee of Ne[ke].positions)
-        if (ee.id = fe.h[ee.block].id, ke === ee.block && (0 !== ee.x || 0 !== ee.y || 0 !== ee.z)) throw new Error(`Multiblock "${ke}" has main block "${ee.block}" at non-origin position (${ee.x}, ${ee.y}, ${ee.z}) - if you need to do something like this, you'll need to rethink your approach: Banners are a good template to follow.`);
-      Ne[fe.h[ke].id] = Ne[ke]
+    for (const yr in Cr) {
+      for (const rr of Cr[yr].positions)
+        if (rr.id = sr.i[rr.block].id, yr === rr.block && (0 !== rr.x || 0 !== rr.y || 0 !== rr.z)) throw new Error(`Multiblock "${yr}" has main block "${rr.block}" at non-origin position (${rr.x}, ${rr.y}, ${rr.z}) - if you need to do something like this, you'll need to rethink your approach: Banners are a good template to follow.`);
+      Cr[sr.i[yr].id] = Cr[yr]
     }
-    const Ke = {};
-    for (const ke in Ne)
+    const Nr = {};
+    for (const yr in Cr)
       for (const {
-          block: ee,
-          x: Me,
-          y: Pe,
-          z: Be
+          block: rr,
+          x: Lr,
+          y: tr,
+          z: pr
         }
-        of Ne[ke].positions) {
-        const Ee = {
-          mainMultiblock: ke,
-          compX: Me,
-          compY: Pe,
-          compZ: Be
+        of Cr[yr].positions) {
+        const Kr = {
+          mainMultiblock: yr,
+          compX: Lr,
+          compY: tr,
+          compZ: pr
         };
-        Ke[ee] = Ee, Ke[fe.h[ee].id] = Ee
+        Nr[rr] = Kr, Nr[sr.i[rr].id] = Kr
       }
   },
-  40749: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Fe,
-      h: () => Qe
+  40460: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => kr,
+      c: () => br
     });
-    var Be = Pe(10699),
-      fe = Pe(10761),
-      Ee = Pe(10770);
-    const Ne = fe.p.map((ee => {
+    var pr = tr(10657),
+      sr = tr(10706),
+      Kr = tr(10709);
+    const Cr = sr.r.map((rr => {
       let {
-        dx: Me,
-        dz: Pe
-      } = ee;
-      return [Me, 0, Pe]
+        dx: Lr,
+        dz: tr
+      } = rr;
+      return [Lr, 0, tr]
     }));
 
-    function Qe(ee) {
-      const Me = Be.h[ee];
-      return !!Me && ee !== Be.e && !Me.model && !Me.Si && !1 !== Me.solid && !Me.RO
+    function br(rr) {
+      const Lr = pr.i[rr];
+      return !!Lr && rr !== pr.e && !Lr.model && !Lr.oq && !1 !== Lr.solid && !Lr.Fe
     }
-    class Fe {
-      constructor(ee) {
-        this.model = ee, this.reshapeOffsets = [...Ne, [0, -1, 0]]
+    class kr {
+      constructor(rr) {
+        this.model = rr, this.reshapeOffsets = [...Cr, [0, -1, 0]]
       }
-      handles(ee) {
-        const Me = Be.h[ee];
-        return (null === Me || void 0 === Me ? void 0 : Me.model) === this.model && void 0 !== Me.attachedTop
+      handles(rr) {
+        const Lr = pr.i[rr];
+        return (null === Lr || void 0 === Lr ? void 0 : Lr.model) === this.model && void 0 !== Lr.attachedTop
       }
-      affects(ee) {
-        return this.handles(ee) || Qe(ee) || (0, Ee.z)(Be.h[ee])
+      affects(rr) {
+        return this.handles(rr) || br(rr) || (0, Kr.t)(pr.i[rr])
       }
-      shape(ee, Me, Pe, Ne, Fe) {
-        let ge = this.handles(ee(Me, Pe + 1, Ne)) ? fe.j : 0;
-        return fe.p.forEach(((Fe, Ue) => {
+      shape(rr, Lr, tr, Cr, kr) {
+        let Sr = this.handles(rr(Lr, tr + 1, Cr)) ? sr.j : 0;
+        return sr.r.forEach(((kr, Rr) => {
           let {
-            dx: Ke,
-            dz: ke
-          } = Fe;
-          const ie = ee(Me + Ke, Pe, Ne + ke);
-          (this.handles(ie) || Qe(ie) || function(ee, Me) {
-            const Pe = Be.h[ee];
-            return (0, Ee.z)(Pe) && (0, Ee.t)(Pe.meta.rot) === (0 !== fe.p[Me].dx)
-          }(ie, Ue)) && (ge |= 1 << Ue)
-        })), (0, Be.j)((0, fe.k)(Be.h[Fe].meta.rootName, ge))
+            dx: Nr,
+            dz: yr
+          } = kr;
+          const qr = rr(Lr + Nr, tr, Cr + yr);
+          (this.handles(qr) || br(qr) || function(rr, Lr) {
+            const tr = pr.i[rr];
+            return (0, Kr.t)(tr) && (0, Kr.q)(tr.meta.rot) === (0 !== sr.r[Lr].dx)
+          }(qr, Rr)) && (Sr |= 1 << Rr)
+        })), (0, pr.m)((0, sr.l)(pr.i[kr].meta.rootName, Sr))
       }
     }
   },
-  40505: (ee, Me, Pe) => {
-    function Be(ee, Me) {
-      var Pe;
-      Me || (Me = {});
-      const Be = null !== (Pe = Me.customAttributes) && void 0 !== Pe ? Pe : {};
-      var fe, Ee, Ne;
-      "Gun" === (null === ee || void 0 === ee ? void 0 : ee.type) && (Be.shotsLeft = null !== (fe = null !== (Ee = Be.shotsLeft) && void 0 !== Ee ? Ee : null === (Ne = Be.gunStats) || void 0 === Ne ? void 0 : Ne.clipSize) && void 0 !== fe ? fe : ee.clipSize);
-      if (Be.enchantmentTier && (Be.enchantmentTier = Be.enchantmentTier.toString()), Be.enchantments)
-        for (const Ke in Be.enchantments) {
-          const ee = Be.enchantments[Ke];
-          if ("number" !== typeof ee) {
-            const Me = parseInt(ee);
-            isNaN(Me) || Me < 0 ? Be.enchantments[Ke] = void 0 : Be.enchantments[Ke] = Me > 1e9 ? 1e9 : Me
+  40234: (rr, Lr, tr) => {
+    function pr(rr, Lr) {
+      var tr;
+      Lr || (Lr = {});
+      const pr = null !== (tr = Lr.customAttributes) && void 0 !== tr ? tr : {};
+      var sr, Kr, Cr;
+      "Gun" === (null === rr || void 0 === rr ? void 0 : rr.type) && (pr.shotsLeft = null !== (sr = null !== (Kr = pr.shotsLeft) && void 0 !== Kr ? Kr : null === (Cr = pr.gunStats) || void 0 === Cr ? void 0 : Cr.clipSize) && void 0 !== sr ? sr : rr.clipSize);
+      if (pr.enchantmentTier && (pr.enchantmentTier = pr.enchantmentTier.toString()), pr.enchantments)
+        for (const Nr in pr.enchantments) {
+          const rr = pr.enchantments[Nr];
+          if ("number" !== typeof rr) {
+            const Lr = parseInt(rr);
+            isNaN(Lr) || Lr < 0 ? pr.enchantments[Nr] = void 0 : pr.enchantments[Nr] = Lr > 1e9 ? 1e9 : Lr
           }
         }
-      if (Be.enchantmentData)
-        for (const Ke in Be.enchantmentData) {
-          const ee = Be.enchantmentData[Ke];
-          if (!ee) continue;
-          if ("object" !== typeof ee) {
-            Be.enchantmentData[Ke] = void 0;
+      if (pr.enchantmentData)
+        for (const Nr in pr.enchantmentData) {
+          const rr = pr.enchantmentData[Nr];
+          if (!rr) continue;
+          if ("object" !== typeof rr) {
+            pr.enchantmentData[Nr] = void 0;
             continue
           }
-          const Me = ee.icon,
-            Pe = ee.description;
-          var Qe, Fe, ge, Ue;
-          if ("string" !== typeof Me) Be.enchantmentData[Ke].icon = null !== (Qe = null === Me || void 0 === Me || null === (Fe = Me.toString) || void 0 === Fe ? void 0 : Fe.call(Me)) && void 0 !== Qe ? Qe : void 0;
-          if ("string" !== typeof Pe) Be.enchantmentData[Ke].description = null !== (ge = null === Pe || void 0 === Pe || null === (Ue = Pe.toString) || void 0 === Ue ? void 0 : Ue.call(Pe)) && void 0 !== ge ? ge : void 0
+          const Lr = rr.icon,
+            tr = rr.description;
+          var br, kr, Sr, Rr;
+          if ("string" !== typeof Lr) pr.enchantmentData[Nr].icon = null !== (br = null === Lr || void 0 === Lr || null === (kr = Lr.toString) || void 0 === kr ? void 0 : kr.call(Lr)) && void 0 !== br ? br : void 0;
+          if ("string" !== typeof tr) pr.enchantmentData[Nr].description = null !== (Sr = null === tr || void 0 === tr || null === (Rr = tr.toString) || void 0 === Rr ? void 0 : Rr.call(tr)) && void 0 !== Sr ? Sr : void 0
         }
-      return Me.customAttributes = Be, Me
+      return Lr.customAttributes = pr, Lr
     }
-    Pe.d(Me, {
-      e: () => Be
+    tr.d(Lr, {
+      b: () => pr
     })
   },
-  40744: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => De,
-      h: () => Re,
-      l: () => Fe,
-      m: () => Ke,
-      p: () => be
+  40453: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => cr,
+      f: () => Zr,
+      j: () => kr,
+      k: () => Nr,
+      m: () => lr
     });
-    var Be = Pe(10699),
-      fe = Pe(10737),
-      Ee = Pe(40749);
-    const Ne = (0, Be.j)("Noticeboard"),
-      Qe = (0, Be.j)("Standing Noticeboard|meta|rot4|lrud");
+    var pr = tr(10657),
+      sr = tr(10687),
+      Kr = tr(40460);
+    const Cr = (0, pr.m)("Noticeboard"),
+      br = (0, pr.m)("Standing Noticeboard|meta|rot4|lrud");
 
-    function Fe(ee) {
-      return Ne <= ee && ee <= Qe
+    function kr(rr) {
+      return Cr <= rr && rr <= br
     }
-    const ge = new Uint8Array(Qe - Ne + 1);
-    for (let ve = Ne; ve <= Qe; ve++) ge[ve - Ne] = (0, fe.s)(Be.h[ve].meta.metaStr);
-    const Ue = 64,
-      Ke = Ue * Ue,
-      [ke, ie, de, me] = [0, 1, 2, 3];
+    const Sr = new Uint8Array(br - Cr + 1);
+    for (let fr = Cr; fr <= br; fr++) Sr[fr - Cr] = (0, sr.n)(pr.i[fr].meta.metaStr);
+    const Rr = 64,
+      Nr = Rr * Rr,
+      [yr, qr, Br, ar] = [0, 1, 2, 3];
 
-    function Oe(ee) {
-      var Me, Pe;
-      return "string" === typeof(null === ee || void 0 === ee || null === (Me = ee.persisted) || void 0 === Me || null === (Pe = Me.shared) || void 0 === Pe ? void 0 : Pe.text)
-    }
-
-    function Re(ee) {
-      return Oe(ee) && "" !== ee.persisted.shared.text.trim()
+    function er(rr) {
+      var Lr, tr;
+      return "string" === typeof(null === rr || void 0 === rr || null === (Lr = rr.persisted) || void 0 === Lr || null === (tr = Lr.shared) || void 0 === tr ? void 0 : tr.text)
     }
 
-    function ue(ee, Me) {
-      let [Pe, , Be] = Me;
-      const [Ee, , Ne] = fe.w[ee][ie];
-      return Pe * Ee + Be * Ne
+    function Zr(rr) {
+      return er(rr) && "" !== rr.persisted.shared.text.trim()
     }
 
-    function Ze(ee, Me, Pe) {
-      return Pe[1] - Me[1] || ue(ee, Me) - ue(ee, Pe)
+    function vr(rr, Lr) {
+      let [tr, , pr] = Lr;
+      const [Kr, , Cr] = sr.t[rr][qr];
+      return tr * Kr + pr * Cr
     }
 
-    function Se(ee, Me, Pe, Ee, Qe) {
-      var Fe;
-      let Ue = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : ee(Me[0], Me[1], Me[2]);
-      if (!(ge[Ue - Ne] & 1 << Pe)) return null;
-      const [Ke, ke, ie] = fe.w[Qe][Pe], de = [Me[0] + Ke, Me[1] + ke, Me[2] + ie], me = ee(de[0], de[1], de[2]), Oe = null === (Fe = Be.h[me]) || void 0 === Fe ? void 0 : Fe.meta;
-      return (null === Oe || void 0 === Oe ? void 0 : Oe.rootId) === Ee && Oe.rot === Qe && ge[me - Ne] & 1 << (1 ^ Pe) ? de : null
+    function wr(rr, Lr, tr) {
+      return tr[1] - Lr[1] || vr(rr, Lr) - vr(rr, tr)
     }
 
-    function re(ee, Me, Pe, Ee) {
-      const Ne = ee(Me, Pe, Ee);
-      if (!Fe(Ne)) return null;
+    function xr(rr, Lr, tr, Kr, br) {
+      var kr;
+      let Rr = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : rr(Lr[0], Lr[1], Lr[2]);
+      if (!(Sr[Rr - Cr] & 1 << tr)) return null;
+      const [Nr, yr, qr] = sr.t[br][tr], Br = [Lr[0] + Nr, Lr[1] + yr, Lr[2] + qr], ar = rr(Br[0], Br[1], Br[2]), er = null === (kr = pr.i[ar]) || void 0 === kr ? void 0 : kr.meta;
+      return (null === er || void 0 === er ? void 0 : er.rootId) === Kr && er.rot === br && Sr[ar - Cr] & 1 << (1 ^ tr) ? Br : null
+    }
+
+    function jr(rr, Lr, tr, Kr) {
+      const Cr = rr(Lr, tr, Kr);
+      if (!kr(Cr)) return null;
       const {
-        rootId: Qe,
-        rot: ge
-      } = Be.h[Ne].meta, Ke = (Me, Pe) => {
-        let Be = Me,
-          fe = 1;
-        for (let Ee = Se(ee, Be, Pe, Qe, ge); Ee && fe < Ue; Ee = Se(ee, Be, Pe, Qe, ge)) Be = Ee, fe++;
+        rootId: br,
+        rot: Sr
+      } = pr.i[Cr].meta, Nr = (Lr, tr) => {
+        let pr = Lr,
+          sr = 1;
+        for (let Kr = xr(rr, pr, tr, br, Sr); Kr && sr < Rr; Kr = xr(rr, pr, tr, br, Sr)) pr = Kr, sr++;
         return {
-          end: Be,
-          cells: fe
+          end: pr,
+          cells: sr
         }
-      }, Oe = Ke(Ke([Me, Pe, Ee], ke).end, de).end, Re = Ke(Oe, ie).cells, [ue, , Ze] = fe.w[ge][ie];
-      let re = 1;
-      ee: for (; re < Ue; re++)
-        for (let Me = 0; Me < Re; Me++)
-          if (!Se(ee, [Oe[0] + ue * Me, Oe[1] - re + 1, Oe[2] + Ze * Me], me, Qe, ge)) break ee;
+      }, er = Nr(Nr([Lr, tr, Kr], yr).end, Br).end, Zr = Nr(er, qr).cells, [vr, , wr] = sr.t[Sr][qr];
+      let jr = 1;
+      rr: for (; jr < Rr; jr++)
+        for (let Lr = 0; Lr < Zr; Lr++)
+          if (!xr(rr, [er[0] + vr * Lr, er[1] - jr + 1, er[2] + wr * Lr], ar, br, Sr)) break rr;
       return {
-        anchor: Oe,
-        rootId: Qe,
-        rot: ge,
-        width: Re,
-        height: re
+        anchor: er,
+        rootId: br,
+        rot: Sr,
+        width: Zr,
+        height: jr
       }
     }
 
-    function Ie(ee, Me) {
-      for (const Pe of function(ee) {
+    function gr(rr, Lr) {
+      for (const tr of function(rr) {
           let {
-            anchor: Me,
-            rot: Pe,
-            width: Be,
-            height: Ee
-          } = ee;
-          const [Ne, , Qe] = fe.w[Pe][ie], Fe = [];
-          for (let fe = 0; fe < Ee; fe++)
-            for (let ee = 0; ee < Be; ee++) Fe.push([Me[0] + Ne * ee, Me[1] - fe, Me[2] + Qe * ee]);
-          return Fe
-        }(ee))
-        if (Oe(Me(Pe[0], Pe[1], Pe[2]))) return Pe;
+            anchor: Lr,
+            rot: tr,
+            width: pr,
+            height: Kr
+          } = rr;
+          const [Cr, , br] = sr.t[tr][qr], kr = [];
+          for (let sr = 0; sr < Kr; sr++)
+            for (let rr = 0; rr < pr; rr++) kr.push([Lr[0] + Cr * rr, Lr[1] - sr, Lr[2] + br * rr]);
+          return kr
+        }(rr))
+        if (er(Lr(tr[0], tr[1], tr[2]))) return tr;
       return null
     }
 
-    function De(ee, Me, Pe, fe, Ee) {
-      const Ne = ee(Pe, fe, Ee);
-      if (!Fe(Ne)) return null;
+    function cr(rr, Lr, tr, sr, Kr) {
+      const Cr = rr(tr, sr, Kr);
+      if (!kr(Cr)) return null;
       const {
-        rootId: Qe,
-        rot: ge
-      } = Be.h[Ne].meta, Ue = [
-        [Pe, fe, Ee]
-      ], ke = new Set([Ue[0].join()]);
-      let ie = Ue[0],
-        de = null;
-      for (let Be = 0; Be < Ue.length; Be++) {
-        const Pe = Ue[Be];
-        if (Ze(ge, Pe, ie) < 0 && (ie = Pe), Oe(Me(Pe[0], Pe[1], Pe[2]))) {
-          const Me = re(ee, Pe[0], Pe[1], Pe[2]);
-          (!de || Ze(ge, Me.anchor, de.anchor) < 0) && (de = Me)
+        rootId: br,
+        rot: Sr
+      } = pr.i[Cr].meta, Rr = [
+        [tr, sr, Kr]
+      ], yr = new Set([Rr[0].join()]);
+      let qr = Rr[0],
+        Br = null;
+      for (let pr = 0; pr < Rr.length; pr++) {
+        const tr = Rr[pr];
+        if (wr(Sr, tr, qr) < 0 && (qr = tr), er(Lr(tr[0], tr[1], tr[2]))) {
+          const Lr = jr(rr, tr[0], tr[1], tr[2]);
+          (!Br || wr(Sr, Lr.anchor, Br.anchor) < 0) && (Br = Lr)
         }
-        for (let Me = 0; Me < 4 && Ue.length < Ke; Me++) {
-          const Be = Se(ee, Pe, Me, Qe, ge);
-          Be && !ke.has(Be.join()) && (ke.add(Be.join()), Ue.push(Be))
+        for (let Lr = 0; Lr < 4 && Rr.length < Nr; Lr++) {
+          const pr = xr(rr, tr, Lr, br, Sr);
+          pr && !yr.has(pr.join()) && (yr.add(pr.join()), Rr.push(pr))
         }
       }
-      return de ??= re(ee, ie[0], ie[1], ie[2]), {
-        cells: Ue,
-        topLeft: ie,
-        rect: de,
-        textCell: Ie(de, Me)
+      return Br ??= jr(rr, qr[0], qr[1], qr[2]), {
+        cells: Rr,
+        topLeft: qr,
+        rect: Br,
+        textCell: gr(Br, Lr)
       }
     }
 
-    function be(ee, Me, Pe, Ne, Qe) {
-      if (null !== Pe && Fe(Pe)) {
+    function lr(rr, Lr, tr, Cr, br) {
+      if (null !== tr && kr(tr)) {
         const {
-          rootName: ee,
-          rot: Me
-        } = Be.h[Pe].meta;
-        if (fe.w[Me].some((ee => {
-            let [Me, Pe, Be] = ee;
-            return Me === Ne[0] && Pe === Ne[1] && Be === Ne[2]
+          rootName: rr,
+          rot: Lr
+        } = pr.i[tr].meta;
+        if (sr.t[Lr].some((rr => {
+            let [Lr, tr, pr] = rr;
+            return Lr === Cr[0] && tr === Cr[1] && pr === Cr[2]
           }))) return {
-          root: ee,
-          rot: Me
+          root: rr,
+          rot: Lr
         }
       }
-      const [ge, Ue] = fe.p[Qe], Ke = ee(Me[0] - ge, Me[1], Me[2] - Ue);
+      const [Sr, Rr] = sr.j[br], Nr = rr(Lr[0] - Sr, Lr[1], Lr[2] - Rr);
       return {
-        root: (0, Ee.h)(Ke) ? fe.B : fe.y,
-        rot: Qe
+        root: (0, Kr.c)(Nr) ? sr.y : sr.u,
+        rot: br
       }
     }
   },
-  40737: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => Re,
-      e: () => Se,
-      i: () => De,
-      m: () => be,
-      n: () => de,
-      q: () => Ke,
-      u: () => ie,
-      v: () => ve,
-      w: () => ne,
-      x: () => ke
+  40446: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      A: () => yr,
+      c: () => Zr,
+      d: () => xr,
+      h: () => cr,
+      l: () => lr,
+      n: () => Br,
+      p: () => Nr,
+      t: () => qr,
+      w: () => fr,
+      y: () => ur
     });
-    var Be = Pe(7631),
-      fe = Pe(39514),
-      Ee = Pe(10699);
-    const Ne = (0, Ee.j)("Water"),
-      Qe = (0, Ee.j)("Lava"),
-      Fe = (0, Ee.j)("Air"),
-      ge = {
+    var pr = tr(7733),
+      sr = tr(39235),
+      Kr = tr(10657);
+    const Cr = (0, Kr.m)("Water"),
+      br = (0, Kr.m)("Lava"),
+      kr = (0, Kr.m)("Air"),
+      Sr = {
         physicsState: {
-          type: Be.o.CAR,
-          tier: Be.h.KART
+          type: pr.k.CAR,
+          tier: pr.f.KART
         },
         validBlockIds: "solidBlocks",
         meshSize: 4,
         placeSound: null
       },
-      Ue = {
+      Rr = {
         validBlockIds: "solidBlocks",
         meshSize: 4,
         placeSound: null,
@@ -4131,41 +4131,41 @@ export const modules = {
           localOffset: [0, .75, -.35]
         }]
       },
-      Ke = {
+      Nr = {
         Boat: {
           meshItemName: "INTERNAL_MESH_Boat",
           physicsState: {
-            type: Be.o.BOAT,
-            tier: Be.e.WOOD
+            type: pr.k.BOAT,
+            tier: pr.d.WOOD
           },
-          validBlockIds: [Ne, Qe],
+          validBlockIds: [Cr, br],
           meshSize: 1.2,
           placeSound: "splash1"
         },
         "Obsidian Boat": {
           meshItemName: "INTERNAL_MESH_Obsidian Boat",
           physicsState: {
-            type: Be.o.BOAT,
-            tier: Be.e.OBSIDIAN
+            type: pr.k.BOAT,
+            tier: pr.d.OBSIDIAN
           },
-          validBlockIds: [Ne, Qe],
+          validBlockIds: [Cr, br],
           meshSize: 1.2,
           placeSound: "splash1"
         },
         Speedboat: {
           meshItemName: "INTERNAL_MESH_Speedboat",
           physicsState: {
-            type: Be.o.BOAT,
-            tier: Be.e.SPEED
+            type: pr.k.BOAT,
+            tier: pr.d.SPEED
           },
-          validBlockIds: [Ne],
+          validBlockIds: [Cr],
           meshSize: 1.2,
           placeSound: "splash1"
         },
         Hovercraft: {
           meshItemName: "INTERNAL_MESH_Hovercraft",
           physicsState: {
-            type: Be.o.HOVERCRAFT,
+            type: pr.k.HOVERCRAFT,
             tier: null
           },
           validBlockIds: "solidBlocksOrFluid",
@@ -4173,74 +4173,74 @@ export const modules = {
           placeSound: null
         },
         "Yellow Kart": {
-          ...ge,
+          ...Sr,
           meshItemName: "INTERNAL_MESH_Yellow Kart"
         },
         "White Kart": {
-          ...ge,
+          ...Sr,
           meshItemName: "INTERNAL_MESH_White Kart"
         },
         "Red Kart": {
-          ...ge,
+          ...Sr,
           meshItemName: "INTERNAL_MESH_Red Kart"
         },
         "Purple Kart": {
-          ...ge,
+          ...Sr,
           meshItemName: "INTERNAL_MESH_Purple Kart"
         },
         "Pink Kart": {
-          ...ge,
+          ...Sr,
           meshItemName: "INTERNAL_MESH_Pink Kart"
         },
         "Orange Kart": {
-          ...ge,
+          ...Sr,
           meshItemName: "INTERNAL_MESH_Orange Kart"
         },
         "Magenta Kart": {
-          ...ge,
+          ...Sr,
           meshItemName: "INTERNAL_MESH_Magenta Kart"
         },
         "Lime Kart": {
-          ...ge,
+          ...Sr,
           meshItemName: "INTERNAL_MESH_Lime Kart"
         },
         "Light Gray Kart": {
-          ...ge,
+          ...Sr,
           meshItemName: "INTERNAL_MESH_Light Gray Kart"
         },
         "Light Blue Kart": {
-          ...ge,
+          ...Sr,
           meshItemName: "INTERNAL_MESH_Light Blue Kart"
         },
         "Green Kart": {
-          ...ge,
+          ...Sr,
           meshItemName: "INTERNAL_MESH_Green Kart"
         },
         "Gray Kart": {
-          ...ge,
+          ...Sr,
           meshItemName: "INTERNAL_MESH_Gray Kart"
         },
         "Cyan Kart": {
-          ...ge,
+          ...Sr,
           meshItemName: "INTERNAL_MESH_Cyan Kart"
         },
         "Brown Kart": {
-          ...ge,
+          ...Sr,
           meshItemName: "INTERNAL_MESH_Brown Kart"
         },
         "Blue Kart": {
-          ...ge,
+          ...Sr,
           meshItemName: "INTERNAL_MESH_Blue Kart"
         },
         "Black Kart": {
-          ...ge,
+          ...Sr,
           meshItemName: "INTERNAL_MESH_Black Kart"
         },
         "Off Roader": {
           meshItemName: "INTERNAL_MESH_Off Roader",
           physicsState: {
-            type: Be.o.CAR,
-            tier: Be.h.OFF_ROADER
+            type: pr.k.CAR,
+            tier: pr.f.OFF_ROADER
           },
           validBlockIds: "solidBlocks",
           meshSize: 4,
@@ -4254,42 +4254,42 @@ export const modules = {
           }]
         },
         "Gold Mining Drill": {
-          ...Ue,
+          ...Rr,
           meshItemName: "INTERNAL_MESH_Gold Mining Drill",
           physicsState: {
-            type: Be.o.CAR,
-            tier: Be.h.GOLD_MINING_DRILL
+            type: pr.k.CAR,
+            tier: pr.f.GOLD_MINING_DRILL
           }
         },
         "Iron Mining Drill": {
-          ...Ue,
+          ...Rr,
           meshItemName: "INTERNAL_MESH_Iron Mining Drill",
           physicsState: {
-            type: Be.o.CAR,
-            tier: Be.h.IRON_MINING_DRILL
+            type: pr.k.CAR,
+            tier: pr.f.IRON_MINING_DRILL
           }
         },
         "Diamond Mining Drill": {
-          ...Ue,
+          ...Rr,
           meshItemName: "INTERNAL_MESH_Diamond Mining Drill",
           physicsState: {
-            type: Be.o.CAR,
-            tier: Be.h.DIAMOND_MINING_DRILL
+            type: pr.k.CAR,
+            tier: pr.f.DIAMOND_MINING_DRILL
           }
         },
         "Moonstone Mining Drill": {
-          ...Ue,
+          ...Rr,
           meshItemName: "INTERNAL_MESH_Moonstone Mining Drill",
           physicsState: {
-            type: Be.o.CAR,
-            tier: Be.h.MOONSTONE_MINING_DRILL
+            type: pr.k.CAR,
+            tier: pr.f.MOONSTONE_MINING_DRILL
           }
         },
         "Armored Car": {
           meshItemName: "INTERNAL_MESH_Armored Car",
           physicsState: {
-            type: Be.o.CAR,
-            tier: Be.h.ARMORED_CAR
+            type: pr.k.CAR,
+            tier: pr.f.ARMORED_CAR
           },
           validBlockIds: "solidBlocks",
           meshSize: 4,
@@ -4305,275 +4305,275 @@ export const modules = {
         "Light Blue Car": {
           meshItemName: "INTERNAL_MESH_Car",
           physicsState: {
-            type: Be.o.CAR,
-            tier: Be.h.CAR
+            type: pr.k.CAR,
+            tier: pr.f.CAR
           },
           validBlockIds: "solidBlocks",
           meshSize: 4,
           placeSound: null
         }
       },
-      ke = Object.values(Ke).map((ee => ee.meshItemName));
+      yr = Object.values(Nr).map((rr => rr.meshItemName));
 
-    function ie(ee) {
-      for (const Me of fe.d)
-        if (Ke[Me].meshItemName === ee) return Me;
+    function qr(rr) {
+      for (const Lr of sr.e)
+        if (Nr[Lr].meshItemName === rr) return Lr;
       return null
     }
 
-    function de(ee, Me) {
-      const Pe = ee.validBlockIds;
-      if (Array.isArray(Pe)) return Pe.includes(Me);
-      if (Me === Fe) return !1;
-      if ("solidBlocks" === Pe) return !0 !== Ee.h[Me].Si;
-      if ("solidBlocksOrFluid" === Pe) return !0;
-      throw new Error(`Unsupported validBlockIds for ${Me}: ${JSON.stringify(Pe)}`)
+    function Br(rr, Lr) {
+      const tr = rr.validBlockIds;
+      if (Array.isArray(tr)) return tr.includes(Lr);
+      if (Lr === kr) return !1;
+      if ("solidBlocks" === tr) return !0 !== Kr.i[Lr].oq;
+      if ("solidBlocksOrFluid" === tr) return !0;
+      throw new Error(`Unsupported validBlockIds for ${Lr}: ${JSON.stringify(tr)}`)
     }
-    const me = {
+    const ar = {
         meshAttachment: {
           size: .12,
           offset: [0, 1.8, -.24],
           rotation: [0, 0, 0]
         }
       },
-      Oe = {
+      er = {
         "Yellow Balloon": {
-          ...me,
+          ...ar,
           physicsState: {
-            type: Be.o.BALLOON,
-            tier: Be.b.YELLOW
+            type: pr.k.BALLOON,
+            tier: pr.b.YELLOW
           }
         },
         "White Balloon": {
-          ...me,
+          ...ar,
           physicsState: {
-            type: Be.o.BALLOON,
-            tier: Be.b.WHITE
+            type: pr.k.BALLOON,
+            tier: pr.b.WHITE
           }
         },
         "Red Balloon": {
-          ...me,
+          ...ar,
           physicsState: {
-            type: Be.o.BALLOON,
-            tier: Be.b.RED
+            type: pr.k.BALLOON,
+            tier: pr.b.RED
           }
         },
         "Purple Balloon": {
-          ...me,
+          ...ar,
           physicsState: {
-            type: Be.o.BALLOON,
-            tier: Be.b.PURPLE
+            type: pr.k.BALLOON,
+            tier: pr.b.PURPLE
           }
         },
         "Pink Balloon": {
-          ...me,
+          ...ar,
           physicsState: {
-            type: Be.o.BALLOON,
-            tier: Be.b.PINK
+            type: pr.k.BALLOON,
+            tier: pr.b.PINK
           }
         },
         "Orange Balloon": {
-          ...me,
+          ...ar,
           physicsState: {
-            type: Be.o.BALLOON,
-            tier: Be.b.ORANGE
+            type: pr.k.BALLOON,
+            tier: pr.b.ORANGE
           }
         },
         "Magenta Balloon": {
-          ...me,
+          ...ar,
           physicsState: {
-            type: Be.o.BALLOON,
-            tier: Be.b.MAGENTA
+            type: pr.k.BALLOON,
+            tier: pr.b.MAGENTA
           }
         },
         "Lime Balloon": {
-          ...me,
+          ...ar,
           physicsState: {
-            type: Be.o.BALLOON,
-            tier: Be.b.LIME
+            type: pr.k.BALLOON,
+            tier: pr.b.LIME
           }
         },
         "Light Gray Balloon": {
-          ...me,
+          ...ar,
           physicsState: {
-            type: Be.o.BALLOON,
-            tier: Be.b.LIGHT_GRAY
+            type: pr.k.BALLOON,
+            tier: pr.b.LIGHT_GRAY
           }
         },
         "Light Blue Balloon": {
-          ...me,
+          ...ar,
           physicsState: {
-            type: Be.o.BALLOON,
-            tier: Be.b.LIGHT_BLUE
+            type: pr.k.BALLOON,
+            tier: pr.b.LIGHT_BLUE
           }
         },
         "Green Balloon": {
-          ...me,
+          ...ar,
           physicsState: {
-            type: Be.o.BALLOON,
-            tier: Be.b.GREEN
+            type: pr.k.BALLOON,
+            tier: pr.b.GREEN
           }
         },
         "Gray Balloon": {
-          ...me,
+          ...ar,
           physicsState: {
-            type: Be.o.BALLOON,
-            tier: Be.b.GRAY
+            type: pr.k.BALLOON,
+            tier: pr.b.GRAY
           }
         },
         "Cyan Balloon": {
-          ...me,
+          ...ar,
           physicsState: {
-            type: Be.o.BALLOON,
-            tier: Be.b.CYAN
+            type: pr.k.BALLOON,
+            tier: pr.b.CYAN
           }
         },
         "Brown Balloon": {
-          ...me,
+          ...ar,
           physicsState: {
-            type: Be.o.BALLOON,
-            tier: Be.b.BROWN
+            type: pr.k.BALLOON,
+            tier: pr.b.BROWN
           }
         },
         "Blue Balloon": {
-          ...me,
+          ...ar,
           physicsState: {
-            type: Be.o.BALLOON,
-            tier: Be.b.BLUE
+            type: pr.k.BALLOON,
+            tier: pr.b.BLUE
           }
         },
         "Black Balloon": {
-          ...me,
+          ...ar,
           physicsState: {
-            type: Be.o.BALLOON,
-            tier: Be.b.BLACK
+            type: pr.k.BALLOON,
+            tier: pr.b.BLACK
           }
         }
       };
 
-    function Re(ee) {
-      var Me;
-      return null === ee || void 0 === ee ? null : null !== (Me = Oe[ee]) && void 0 !== Me ? Me : null
+    function Zr(rr) {
+      var Lr;
+      return null === rr || void 0 === rr ? null : null !== (Lr = er[rr]) && void 0 !== Lr ? Lr : null
     }
-    const ue = {
+    const vr = {
         meshAttachment: {
           size: 3,
           offset: [0, .72, .3],
           rotation: [-Math.PI / 2, Math.PI, Math.PI]
         }
       },
-      Ze = {
+      wr = {
         "Wood Hang Glider": {
-          ...ue,
+          ...vr,
           physicsState: {
-            type: Be.o.GLIDER,
-            tier: Be.j.WOOD
+            type: pr.k.GLIDER,
+            tier: pr.g.WOOD
           }
         },
         "Iron Hang Glider": {
-          ...ue,
+          ...vr,
           physicsState: {
-            type: Be.o.GLIDER,
-            tier: Be.j.IRON
+            type: pr.k.GLIDER,
+            tier: pr.g.IRON
           }
         },
         "Gold Hang Glider": {
-          ...ue,
+          ...vr,
           physicsState: {
-            type: Be.o.GLIDER,
-            tier: Be.j.GOLD
+            type: pr.k.GLIDER,
+            tier: pr.g.GOLD
           }
         },
         "Diamond Hang Glider": {
-          ...ue,
+          ...vr,
           physicsState: {
-            type: Be.o.GLIDER,
-            tier: Be.j.DIAMOND
+            type: pr.k.GLIDER,
+            tier: pr.g.DIAMOND
           }
         }
       };
 
-    function Se(ee) {
-      var Me;
-      return null === ee || void 0 === ee ? null : null !== (Me = Ze[ee]) && void 0 !== Me ? Me : null
+    function xr(rr) {
+      var Lr;
+      return null === rr || void 0 === rr ? null : null !== (Lr = wr[rr]) && void 0 !== Lr ? Lr : null
     }
-    const re = new Set(Object.values(Oe).map((ee => ee.physicsState.type))),
-      Ie = new Set(Object.values(Ze).map((ee => ee.physicsState.type)));
+    const jr = new Set(Object.values(er).map((rr => rr.physicsState.type))),
+      gr = new Set(Object.values(wr).map((rr => rr.physicsState.type)));
 
-    function De(ee) {
-      return re.has(ee)
-    }
-
-    function be(ee) {
-      return Ie.has(ee)
+    function cr(rr) {
+      return jr.has(rr)
     }
 
-    function ve(ee) {
-      return ee === Be.o.DEFAULT || function(ee) {
-        return re.has(ee) || Ie.has(ee)
-      }(ee)
+    function lr(rr) {
+      return gr.has(rr)
     }
 
-    function ne(ee) {
-      return !ve(ee) && ee !== Be.o.SLEEPING
+    function fr(rr) {
+      return rr === pr.k.DEFAULT || function(rr) {
+        return jr.has(rr) || gr.has(rr)
+      }(rr)
+    }
+
+    function ur(rr) {
+      return !fr(rr) && rr !== pr.k.SLEEPING
     }
   },
-  7631: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ne,
-      e: () => fe,
-      h: () => Fe,
-      j: () => Ee,
-      n: () => ge,
-      o: () => Be,
-      r: () => Qe
+  7733: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => Cr,
+      d: () => sr,
+      f: () => kr,
+      g: () => Kr,
+      j: () => Sr,
+      k: () => pr,
+      l: () => br
     });
-    let Be = function(ee) {
-        return ee[ee.DEFAULT = 0] = "DEFAULT", ee[ee.BOAT = 1] = "BOAT", ee[ee.GLIDER = 2] = "GLIDER", ee[ee.BALLOON = 3] = "BALLOON", ee[ee.SLEEPING = 4] = "SLEEPING", ee[ee.RIDING_MOB = 5] = "RIDING_MOB", ee[ee.CAR = 6] = "CAR", ee[ee.HOVERCRAFT = 7] = "HOVERCRAFT", ee
+    let pr = function(rr) {
+        return rr[rr.DEFAULT = 0] = "DEFAULT", rr[rr.BOAT = 1] = "BOAT", rr[rr.GLIDER = 2] = "GLIDER", rr[rr.BALLOON = 3] = "BALLOON", rr[rr.SLEEPING = 4] = "SLEEPING", rr[rr.RIDING_MOB = 5] = "RIDING_MOB", rr[rr.CAR = 6] = "CAR", rr[rr.HOVERCRAFT = 7] = "HOVERCRAFT", rr
       }({}),
-      fe = function(ee) {
-        return ee[ee.WOOD = 0] = "WOOD", ee[ee.OBSIDIAN = 1] = "OBSIDIAN", ee[ee.SPEED = 2] = "SPEED", ee
+      sr = function(rr) {
+        return rr[rr.WOOD = 0] = "WOOD", rr[rr.OBSIDIAN = 1] = "OBSIDIAN", rr[rr.SPEED = 2] = "SPEED", rr
       }({}),
-      Ee = function(ee) {
-        return ee[ee.WOOD = 0] = "WOOD", ee[ee.IRON = 1] = "IRON", ee[ee.GOLD = 2] = "GOLD", ee[ee.DIAMOND = 3] = "DIAMOND", ee
+      Kr = function(rr) {
+        return rr[rr.WOOD = 0] = "WOOD", rr[rr.IRON = 1] = "IRON", rr[rr.GOLD = 2] = "GOLD", rr[rr.DIAMOND = 3] = "DIAMOND", rr
       }({}),
-      Ne = function(ee) {
-        return ee[ee.YELLOW = 0] = "YELLOW", ee[ee.WHITE = 1] = "WHITE", ee[ee.RED = 2] = "RED", ee[ee.PURPLE = 3] = "PURPLE", ee[ee.PINK = 4] = "PINK", ee[ee.ORANGE = 5] = "ORANGE", ee[ee.MAGENTA = 6] = "MAGENTA", ee[ee.LIME = 7] = "LIME", ee[ee.LIGHT_GRAY = 8] = "LIGHT_GRAY", ee[ee.LIGHT_BLUE = 9] = "LIGHT_BLUE", ee[ee.GREEN = 10] = "GREEN", ee[ee.GRAY = 11] = "GRAY", ee[ee.CYAN = 12] = "CYAN", ee[ee.BROWN = 13] = "BROWN", ee[ee.BLUE = 14] = "BLUE", ee[ee.BLACK = 15] = "BLACK", ee
+      Cr = function(rr) {
+        return rr[rr.YELLOW = 0] = "YELLOW", rr[rr.WHITE = 1] = "WHITE", rr[rr.RED = 2] = "RED", rr[rr.PURPLE = 3] = "PURPLE", rr[rr.PINK = 4] = "PINK", rr[rr.ORANGE = 5] = "ORANGE", rr[rr.MAGENTA = 6] = "MAGENTA", rr[rr.LIME = 7] = "LIME", rr[rr.LIGHT_GRAY = 8] = "LIGHT_GRAY", rr[rr.LIGHT_BLUE = 9] = "LIGHT_BLUE", rr[rr.GREEN = 10] = "GREEN", rr[rr.GRAY = 11] = "GRAY", rr[rr.CYAN = 12] = "CYAN", rr[rr.BROWN = 13] = "BROWN", rr[rr.BLUE = 14] = "BLUE", rr[rr.BLACK = 15] = "BLACK", rr
       }({}),
-      Qe = function(ee) {
-        return ee[ee.ROTATION_1 = 0] = "ROTATION_1", ee[ee.ROTATION_2 = 1] = "ROTATION_2", ee[ee.ROTATION_3 = 2] = "ROTATION_3", ee[ee.ROTATION_4 = 3] = "ROTATION_4", ee
+      br = function(rr) {
+        return rr[rr.ROTATION_1 = 0] = "ROTATION_1", rr[rr.ROTATION_2 = 1] = "ROTATION_2", rr[rr.ROTATION_3 = 2] = "ROTATION_3", rr[rr.ROTATION_4 = 3] = "ROTATION_4", rr
       }({}),
-      Fe = function(ee) {
-        return ee[ee.KART = 0] = "KART", ee[ee.OFF_ROADER = 1] = "OFF_ROADER", ee[ee.CAR = 2] = "CAR", ee[ee.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", ee[ee.ARMORED_CAR = 4] = "ARMORED_CAR", ee[ee.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", ee[ee.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", ee[ee.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", ee
+      kr = function(rr) {
+        return rr[rr.KART = 0] = "KART", rr[rr.OFF_ROADER = 1] = "OFF_ROADER", rr[rr.CAR = 2] = "CAR", rr[rr.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", rr[rr.ARMORED_CAR = 4] = "ARMORED_CAR", rr[rr.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", rr[rr.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", rr[rr.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", rr
       }({});
-    Be.DEFAULT, Be.BOAT, fe.SPEED, Be.GLIDER, Ee.DIAMOND, Be.BALLOON, Ne.BLACK, Be.SLEEPING, Qe.ROTATION_4, Be.RIDING_MOB, Be.CAR, Fe.MOONSTONE_MINING_DRILL, Be.HOVERCRAFT;
-    let ge = function(ee) {
-      return ee[ee.NORMAL = 0] = "NORMAL", ee[ee.GLIDING = 1] = "GLIDING", ee[ee.FLOATING = 2] = "FLOATING", ee
+    pr.DEFAULT, pr.BOAT, sr.SPEED, pr.GLIDER, Kr.DIAMOND, pr.BALLOON, Cr.BLACK, pr.SLEEPING, br.ROTATION_4, pr.RIDING_MOB, pr.CAR, kr.MOONSTONE_MINING_DRILL, pr.HOVERCRAFT;
+    let Sr = function(rr) {
+      return rr[rr.NORMAL = 0] = "NORMAL", rr[rr.GLIDING = 1] = "GLIDING", rr[rr.FLOATING = 2] = "FLOATING", rr
     }({})
   },
-  40758: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => Ee,
-      e: () => Ne,
-      h: () => fe,
-      l: () => Qe
+  40466: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => Kr,
+      i: () => Cr,
+      m: () => sr,
+      q: () => br
     });
-    var Be = Pe(352);
-    const fe = ["Snowball", "Snowball Launcher", "Pebble", "Reinforced Pebble", "Ball", "Reinforced Ball", "Mango", "Moonstone Orb", ...Pe(663).w.map((ee => `${ee} Spawn Orb`)), "Fireball", "RPG", "Obby RPG", "Super RPG", "Grenade Launcher", "Iceball", "Bouncy Bomb", "Coconut", "Splash Speed Potion", "Splash Speed Potion II", "Splash Defense Potion", "Splash Defense Potion II", "Splash Strength Potion", "Splash Strength Potion II", "Splash Invisibility Potion", "Splash Jump Potion", "Splash Jump Potion II", "Splash Knockback Potion", "Splash Knockback Potion II", "Splash Poison Potion", "Splash Poison Potion II", "Splash Slowness Potion", "Splash Slowness Potion II", "Splash Weakness Potion", "Splash Weakness Potion II", "Splash Milk Potion", "Splash Instant Damage Potion", "Splash Instant Damage Potion II", "Splash Regeneration Potion", "Splash Regeneration Potion II", "Splash Instant Healing Potion", "Splash Instant Healing Potion II", "Splash Haste Potion", "Splash Haste Potion II", "Splash Shield Potion", "Splash Shield Potion II", "Splash Double Jump Potion", "Splash Heat Resistance Potion", "Splash X-Ray Vision Potion", "Splash Mining Yield Potion", "Splash Mining Yield Potion II", "Splash Brain Rot Potion", "Yellow Paintball Gun", "White Paintball Gun", "Red Paintball Gun", "Purple Paintball Gun", "Pink Paintball Gun", "Orange Paintball Gun", "Magenta Paintball Gun", "Lime Paintball Gun", "Light Gray Paintball Gun", "Light Blue Paintball Gun", "Green Paintball Gun", "Gray Paintball Gun", "Cyan Paintball Gun", "Brown Paintball Gun", "Blue Paintball Gun", "Black Paintball Gun", "Yellow Heavy Paintball Gun", "White Heavy Paintball Gun", "Red Heavy Paintball Gun", "Purple Heavy Paintball Gun", "Pink Heavy Paintball Gun", "Orange Heavy Paintball Gun", "Magenta Heavy Paintball Gun", "Lime Heavy Paintball Gun", "Light Gray Heavy Paintball Gun", "Light Blue Heavy Paintball Gun", "Green Heavy Paintball Gun", "Gray Heavy Paintball Gun", "Cyan Heavy Paintball Gun", "Brown Heavy Paintball Gun", "Blue Heavy Paintball Gun", "Black Heavy Paintball Gun", "Toxin Ball", "Splash Aura XP Potion", "Splash Aura XP Potion II", "Firecracker", "Rainbow Firecracker", "White Firecracker", "Orange Firecracker", "Magenta Firecracker", "Light Blue Firecracker", "Yellow Firecracker", "Lime Firecracker", "Pink Firecracker", "Gray Firecracker", "Light Gray Firecracker", "Cyan Firecracker", "Purple Firecracker", "Blue Firecracker", "Brown Firecracker", "Green Firecracker", "Red Firecracker", "Black Firecracker", "Firecracker Pebble", "Rainbow Firecracker Pebble", "White Firecracker Pebble", "Orange Firecracker Pebble", "Magenta Firecracker Pebble", "Light Blue Firecracker Pebble", "Yellow Firecracker Pebble", "Lime Firecracker Pebble", "Pink Firecracker Pebble", "Gray Firecracker Pebble", "Light Gray Firecracker Pebble", "Cyan Firecracker Pebble", "Purple Firecracker Pebble", "Blue Firecracker Pebble", "Brown Firecracker Pebble", "Green Firecracker Pebble", "Red Firecracker Pebble", "Black Firecracker Pebble", "Blinding Pebble", "Poop", "Wood Boomerang", "Stone Boomerang", "Iron Boomerang", "Gold Boomerang", "Diamond Boomerang", "Moonstone Boomerang", ...Be.g, "67 Base Projectile", "67 Boosted Projectile", "Capitano Grenade", "Scatter Pellet", "Lucky Bomb", "Unlucky Bomb", "Swap Orb"],
-      Ee = ["Obby RPG"];
+    var pr = tr(391);
+    const sr = ["Snowball", "Snowball Launcher", "Pebble", "Reinforced Pebble", "Ball", "Reinforced Ball", "Mango", "Moonstone Orb", ...tr(667).r.map((rr => `${rr} Spawn Orb`)), "Fireball", "RPG", "Obby RPG", "Super RPG", "Grenade Launcher", "Iceball", "Bouncy Bomb", "Coconut", "Splash Speed Potion", "Splash Speed Potion II", "Splash Defense Potion", "Splash Defense Potion II", "Splash Strength Potion", "Splash Strength Potion II", "Splash Invisibility Potion", "Splash Jump Potion", "Splash Jump Potion II", "Splash Knockback Potion", "Splash Knockback Potion II", "Splash Poison Potion", "Splash Poison Potion II", "Splash Slowness Potion", "Splash Slowness Potion II", "Splash Weakness Potion", "Splash Weakness Potion II", "Splash Milk Potion", "Splash Instant Damage Potion", "Splash Instant Damage Potion II", "Splash Regeneration Potion", "Splash Regeneration Potion II", "Splash Instant Healing Potion", "Splash Instant Healing Potion II", "Splash Haste Potion", "Splash Haste Potion II", "Splash Shield Potion", "Splash Shield Potion II", "Splash Double Jump Potion", "Splash Heat Resistance Potion", "Splash X-Ray Vision Potion", "Splash Mining Yield Potion", "Splash Mining Yield Potion II", "Splash Brain Rot Potion", "Yellow Paintball Gun", "White Paintball Gun", "Red Paintball Gun", "Purple Paintball Gun", "Pink Paintball Gun", "Orange Paintball Gun", "Magenta Paintball Gun", "Lime Paintball Gun", "Light Gray Paintball Gun", "Light Blue Paintball Gun", "Green Paintball Gun", "Gray Paintball Gun", "Cyan Paintball Gun", "Brown Paintball Gun", "Blue Paintball Gun", "Black Paintball Gun", "Yellow Heavy Paintball Gun", "White Heavy Paintball Gun", "Red Heavy Paintball Gun", "Purple Heavy Paintball Gun", "Pink Heavy Paintball Gun", "Orange Heavy Paintball Gun", "Magenta Heavy Paintball Gun", "Lime Heavy Paintball Gun", "Light Gray Heavy Paintball Gun", "Light Blue Heavy Paintball Gun", "Green Heavy Paintball Gun", "Gray Heavy Paintball Gun", "Cyan Heavy Paintball Gun", "Brown Heavy Paintball Gun", "Blue Heavy Paintball Gun", "Black Heavy Paintball Gun", "Toxin Ball", "Splash Aura XP Potion", "Splash Aura XP Potion II", "Firecracker", "Rainbow Firecracker", "White Firecracker", "Orange Firecracker", "Magenta Firecracker", "Light Blue Firecracker", "Yellow Firecracker", "Lime Firecracker", "Pink Firecracker", "Gray Firecracker", "Light Gray Firecracker", "Cyan Firecracker", "Purple Firecracker", "Blue Firecracker", "Brown Firecracker", "Green Firecracker", "Red Firecracker", "Black Firecracker", "Firecracker Pebble", "Rainbow Firecracker Pebble", "White Firecracker Pebble", "Orange Firecracker Pebble", "Magenta Firecracker Pebble", "Light Blue Firecracker Pebble", "Yellow Firecracker Pebble", "Lime Firecracker Pebble", "Pink Firecracker Pebble", "Gray Firecracker Pebble", "Light Gray Firecracker Pebble", "Cyan Firecracker Pebble", "Purple Firecracker Pebble", "Blue Firecracker Pebble", "Brown Firecracker Pebble", "Green Firecracker Pebble", "Red Firecracker Pebble", "Black Firecracker Pebble", "Blinding Pebble", "Poop", "Wood Boomerang", "Stone Boomerang", "Iron Boomerang", "Gold Boomerang", "Diamond Boomerang", "Moonstone Boomerang", ...pr.i, "67 Base Projectile", "67 Boosted Projectile", "Capitano Grenade", "Scatter Pellet", "Lucky Bomb", "Unlucky Bomb", "Swap Orb"],
+      Kr = ["Obby RPG"];
 
-    function Ne(ee) {
-      const Me = ee.indexOf("|");
-      return -1 === Me ? {
-        item: ee,
+    function Cr(rr) {
+      const Lr = rr.indexOf("|");
+      return -1 === Lr ? {
+        item: rr,
         clientPredictedThrower: null
       } : {
-        item: ee.slice(0, Me),
-        clientPredictedThrower: ee.slice(Me + 1)
+        item: rr.slice(0, Lr),
+        clientPredictedThrower: rr.slice(Lr + 1)
       }
     }
-    const Qe = [...fe, "Arrow", "Arrow of Speed", "Arrow of Slowness", "Arrow of Poison", "Arrow of Weakness", "Arrow of Knockback", "Arrow of Strength", "Arrow of Defense", "Arrow of Invisibility", "Arrow of Jumping", "Arrow of Milk", "Arrow of Instant Damage", "Arrow of Regeneration", "Arrow of Instant Healing", "Arrow of Haste", "Arrow of Shield", "Arrow of Double Jump", "Arrow of Heat Resistance", "Arrow of X-Ray Vision", "Arrow of Mining Yield", "Arrow of Brain Rot", "Arrow of Aura XP", "Bullet"]
+    const br = [...sr, "Arrow", "Arrow of Speed", "Arrow of Slowness", "Arrow of Poison", "Arrow of Weakness", "Arrow of Knockback", "Arrow of Strength", "Arrow of Defense", "Arrow of Invisibility", "Arrow of Jumping", "Arrow of Milk", "Arrow of Instant Damage", "Arrow of Regeneration", "Arrow of Instant Healing", "Arrow of Haste", "Arrow of Shield", "Arrow of Double Jump", "Arrow of Heat Resistance", "Arrow of X-Ray Vision", "Arrow of Mining Yield", "Arrow of Brain Rot", "Arrow of Aura XP", "Bullet"]
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

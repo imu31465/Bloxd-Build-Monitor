@@ -1,267 +1,267 @@
 export const id = 234;
 export const ids = [234];
 export const modules = {
-  38833: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      isMoreOptionsInFooter: () => qe,
-      showOnboardingPopup: () => ze
+  38542: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      isMoreOptionsInFooter: () => Mr,
+      showOnboardingPopup: () => hr
     });
-    var Be = Pe(59),
-      fe = Pe(1355),
-      Ee = Pe(1605),
-      Ne = Pe(2499),
-      Qe = Pe(1702),
-      Fe = Pe(861),
-      ge = Pe(5230),
-      Ue = Pe(1820),
-      Ke = Pe(349),
-      ke = Pe(1814),
-      ie = Pe(3248),
-      de = Pe(1251),
-      me = Pe.n(de),
-      Oe = Pe(1276),
-      Re = Pe(36237),
-      ue = Pe(3448),
-      Ze = Pe(4956),
-      Se = Pe(1272),
-      re = Pe(1585),
-      Ie = Pe(1456);
-    const De = "OnboardingMorePanel";
+    var pr = tr(72),
+      sr = tr(1317),
+      Kr = tr(1583),
+      Cr = tr(2496),
+      br = tr(1678),
+      kr = tr(848),
+      Sr = tr(5357),
+      Rr = tr(1781),
+      Nr = tr(388),
+      yr = tr(1773),
+      qr = tr(3299),
+      Br = tr(1218),
+      ar = tr.n(Br),
+      er = tr(1244),
+      Zr = tr(36040),
+      vr = tr(3534),
+      wr = tr(5079),
+      xr = tr(1239),
+      jr = tr(1554),
+      gr = tr(1423);
+    const cr = "OnboardingMorePanel";
 
-    function be(ee) {
+    function lr(rr) {
       let {
-        open: Me,
-        onToggle: Pe
-      } = ee;
+        open: Lr,
+        onToggle: tr
+      } = rr;
       const {
-        t: Be
-      } = (0, fe.A)();
-      return (0, Ie.jsxs)("button", {
+        t: pr
+      } = (0, sr.z)();
+      return (0, gr.jsxs)("button", {
         type: "button",
         className: "OnboardingMoreOptions",
-        "aria-expanded": Me,
-        "aria-controls": Me ? De : void 0,
+        "aria-expanded": Lr,
+        "aria-controls": Lr ? cr : void 0,
         onClick: () => {
-          Me || (0, ge.h)("more"), Pe()
+          Lr || (0, Sr.l)("more"), tr()
         },
-        children: [Be("homePage:onboardingMoreOptions"), (0, Ie.jsx)(re.c, {
-          name: Me ? "caret-up" : "caret-down"
+        children: [pr("homePage:onboardingMoreOptions"), (0, gr.jsx)(jr.d, {
+          name: Lr ? "caret-up" : "caret-down"
         })]
       })
     }
-    const ve = Object.entries(Ue.e).filter((ee => {
-      let [, Me] = ee;
-      return "default" === Me.cosmeticPack
+    const fr = Object.entries(Rr.b).filter((rr => {
+      let [, Lr] = rr;
+      return "default" === Lr.cosmeticPack
     }));
 
-    function ne(ee) {
-      return ke.e.default.colourGroups[ee].colours.map(((ee, Me) => {
+    function ur(rr) {
+      return yr.b.default.colourGroups[rr].colours.map(((rr, Lr) => {
         let {
-          rbg: Pe,
-          order: Be
-        } = ee;
+          rbg: tr,
+          order: pr
+        } = rr;
         return {
-          rbg: Pe,
-          order: Be,
-          index: Me
+          rbg: tr,
+          order: pr,
+          index: Lr
         }
-      })).sort(((ee, Me) => ee.order - Me.order))
+      })).sort(((rr, Lr) => rr.order - Lr.order))
     }
-    const Ae = ne("eyes"),
-      ae = ne("skin");
+    const Hr = ur("eyes"),
+      Er = ur("skin");
 
-    function oe(ee, Me) {
-      var Pe;
-      if (void 0 === Me || "default" !== (null === (Pe = (0, ie.p)(ee, Me)) || void 0 === Pe ? void 0 : Pe.cosmeticPack)) return null;
-      const Be = (0, ie.l)(Me);
-      return Be && [Be[0], Number(Be[1])]
-    }
-
-    function we(ee, Me, Pe) {
-      return `${ee}_${Me}_${Pe}`
+    function Yr(rr, Lr) {
+      var tr;
+      if (void 0 === Lr || "default" !== (null === (tr = (0, qr.j)(rr, Lr)) || void 0 === tr ? void 0 : tr.cosmeticPack)) return null;
+      const pr = (0, qr.g)(Lr);
+      return pr && [pr[0], Number(pr[1])]
     }
 
-    function Je(ee) {
+    function Fr(rr, Lr, tr) {
+      return `${rr}_${Lr}_${tr}`
+    }
+
+    function ir(rr) {
       let {
-        label: Me,
-        colours: Pe,
-        picked: Be,
-        onPick: Ee
-      } = ee;
+        label: Lr,
+        colours: tr,
+        picked: pr,
+        onPick: Kr
+      } = rr;
       const {
-        t: Ne
-      } = (0, fe.A)();
-      return (0, Ie.jsxs)("div", {
+        t: Cr
+      } = (0, sr.z)();
+      return (0, gr.jsxs)("div", {
         className: "OnboardingColours",
-        children: [(0, Ie.jsx)("div", {
+        children: [(0, gr.jsx)("div", {
           className: "OnboardingColoursLabel",
-          children: Me
-        }), (0, Ie.jsx)("div", {
+          children: Lr
+        }), (0, gr.jsx)("div", {
           className: "OnboardingSwatches",
           role: "radiogroup",
-          "aria-label": Me,
-          children: Pe.map(((ee, Me) => {
+          "aria-label": Lr,
+          children: tr.map(((rr, Lr) => {
             let {
-              rbg: Pe,
-              index: fe
-            } = ee;
-            return (0, Ie.jsx)("button", {
+              rbg: tr,
+              index: sr
+            } = rr;
+            return (0, gr.jsx)("button", {
               type: "button",
-              className: me()("OnboardingSwatch", {
-                OnboardingSwatchSelected: fe === Be
+              className: ar()("OnboardingSwatch", {
+                OnboardingSwatchSelected: sr === pr
               }),
               style: {
-                backgroundColor: `rgb(${Pe.join(",")})`
+                backgroundColor: `rgb(${tr.join(",")})`
               },
               role: "radio",
-              "aria-checked": fe === Be,
-              "aria-label": Ne("homePage:onboardingColour", {
-                number: Me + 1
+              "aria-checked": sr === pr,
+              "aria-label": Cr("homePage:onboardingColour", {
+                number: Lr + 1
               }),
               onClick: () => {
-                Ee(fe)
+                Kr(sr)
               }
-            }, fe)
+            }, sr)
           }))
         })]
       })
     }
 
-    function Xe(ee) {
+    function nr(rr) {
       let {
-        moreOptions: Me,
-        onToggleMoreOptions: Pe,
-        moreOptionsBelowPresets: Ee
-      } = ee;
+        moreOptions: Lr,
+        onToggleMoreOptions: tr,
+        moreOptionsBelowPresets: Kr
+      } = rr;
       const {
-        t: Ne
-      } = (0, fe.A)(), {
-        userContext: Qe,
-        isUserContextUpdating: Fe
-      } = (0, Se.c)(), [, Ue] = (0, Be.useReducer)((ee => ee + 1), 0), ke = (0, Be.useRef)({}), ie = (0, Be.useRef)(null), de = (0, Be.useRef)({}), re = (0, Ze.b)(), ne = {
-        ...Qe.getPlayerCosmetics(),
-        ...ie.current
-      }, Xe = (0, Be.useRef)(null);
-      (0, Be.useEffect)((() => {
-        var ee;
-        Me && (null === (ee = Xe.current) || void 0 === ee || ee.scrollIntoView({
+        t: Cr
+      } = (0, sr.z)(), {
+        userContext: br,
+        isUserContextUpdating: kr
+      } = (0, xr.b)(), [, Rr] = (0, pr.useReducer)((rr => rr + 1), 0), yr = (0, pr.useRef)({}), qr = (0, pr.useRef)(null), Br = (0, pr.useRef)({}), jr = (0, wr.d)(), ur = {
+        ...br.getPlayerCosmetics(),
+        ...qr.current
+      }, nr = (0, pr.useRef)(null);
+      (0, pr.useEffect)((() => {
+        var rr;
+        Lr && (null === (rr = nr.current) || void 0 === rr || rr.scrollIntoView({
           block: "nearest"
         }))
-      }), [Me]);
-      const le = (ee, Me) => {
-          (0, Re.d)(ee, Object.entries(Me)), re.current ? Ue() : ee.publishUpdateIfCurrent()
+      }), [Lr]);
+      const Dr = (rr, Lr) => {
+          (0, Zr.e)(rr, Object.entries(Lr)), jr.current ? Rr() : rr.publishUpdateIfCurrent()
         },
-        Ge = function(ee) {
+        Tr = function(rr) {
           let {
-            isDefault: Me = !1
+            isDefault: Lr = !1
           } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          const Pe = {
-            ...!Fe && Qe.isLoggedIn() ? de.current : ie.current,
-            ...ee
+          const tr = {
+            ...!kr && br.isLoggedIn() ? Br.current : qr.current,
+            ...rr
           };
-          if (!Fe) return ie.current = null, de.current = {}, void le(Qe, Pe);
-          ie.current = Pe, Me || (de.current = {
-            ...de.current,
-            ...ee
-          }), Ue(), Oe.userContextManager.getCurrentUserContext().then((ee => {
-            if (ie.current !== Pe) return;
-            ie.current = null;
-            const Me = de.current;
-            de.current = {};
-            const Be = ee.isLoggedIn() ? Me : Pe;
-            0 !== Object.keys(Be).length ? le(ee, Be) : re.current && Ue()
-          })).catch((ee => {
-            console.warn("Couldn't put on the onboarding look held for the account", ee), ie.current === Pe && (ie.current = null, de.current = {}, re.current && Ue())
+          if (!kr) return qr.current = null, Br.current = {}, void Dr(br, tr);
+          qr.current = tr, Lr || (Br.current = {
+            ...Br.current,
+            ...rr
+          }), Rr(), er.userContextManager.getCurrentUserContext().then((rr => {
+            if (qr.current !== tr) return;
+            qr.current = null;
+            const Lr = Br.current;
+            Br.current = {};
+            const pr = rr.isLoggedIn() ? Lr : tr;
+            0 !== Object.keys(pr).length ? Dr(rr, pr) : jr.current && Rr()
+          })).catch((rr => {
+            console.warn("Couldn't put on the onboarding look held for the account", rr), qr.current === tr && (qr.current = null, Br.current = {}, jr.current && Rr())
           }))
         },
-        Ve = (0, Be.useRef)(!1);
-      (0, Be.useEffect)((() => {
-        Ve.current || (Ve.current = !0, !Fe && Qe.isLoggedIn() || Ge((0, Ke.dc)(ve)[1].cosmetics, {
+        Jr = (0, pr.useRef)(!1);
+      (0, pr.useEffect)((() => {
+        Jr.current || (Jr.current = !0, !kr && br.isLoggedIn() || Tr((0, Nr.wc)(fr)[1].cosmetics, {
           isDefault: !0
         }))
-      }), []), (0, Be.useEffect)((() => () => {
-        Qe.publishUpdateIfCurrent()
-      }), [Qe]);
-      const ye = oe("eyes", ne.eyes),
-        Le = oe("skin", ne.skin);
-      return (0, Ie.jsxs)(Ie.Fragment, {
-        children: [(0, Ie.jsx)("div", {
+      }), []), (0, pr.useEffect)((() => () => {
+        br.publishUpdateIfCurrent()
+      }), [br]);
+      const Wr = Yr("eyes", ur.eyes),
+        Pr = Yr("skin", ur.skin);
+      return (0, gr.jsxs)(gr.Fragment, {
+        children: [(0, gr.jsx)("div", {
           className: "OnboardingPresets",
-          children: ve.map(((ee, Me) => {
-            let [Pe, {
-              cosmetics: Be
-            }] = ee;
-            const fe = function(ee, Me) {
-              return Object.entries(Me).every((Me => {
-                let [Pe, Be] = Me;
-                return "skin" === Pe || ("eyes" === Pe ? (null === (fe = oe("eyes", ee.eyes)) || void 0 === fe ? void 0 : fe[0]) === (null === (Ee = oe("eyes", Be)) || void 0 === Ee ? void 0 : Ee[0]) : ee[Pe] === Be);
-                var fe, Ee
+          children: fr.map(((rr, Lr) => {
+            let [tr, {
+              cosmetics: pr
+            }] = rr;
+            const sr = function(rr, Lr) {
+              return Object.entries(Lr).every((Lr => {
+                let [tr, pr] = Lr;
+                return "skin" === tr || ("eyes" === tr ? (null === (sr = Yr("eyes", rr.eyes)) || void 0 === sr ? void 0 : sr[0]) === (null === (Kr = Yr("eyes", pr)) || void 0 === Kr ? void 0 : Kr[0]) : rr[tr] === pr);
+                var sr, Kr
               }))
-            }(ne, Be);
-            return (0, Ie.jsx)("button", {
+            }(ur, pr);
+            return (0, gr.jsx)("button", {
               type: "button",
-              className: me()("OnboardingPreset", {
-                OnboardingPresetSelected: fe
+              className: ar()("OnboardingPreset", {
+                OnboardingPresetSelected: sr
               }),
-              "aria-label": Ne("homePage:onboardingPreset", {
-                number: Me + 1
+              "aria-label": Cr("homePage:onboardingPreset", {
+                number: Lr + 1
               }),
-              "aria-pressed": fe,
+              "aria-pressed": sr,
               onClick: () => {
-                (0, ge.h)(`preset.${Pe}`);
+                (0, Sr.l)(`preset.${tr}`);
                 const {
-                  eyes: ee,
-                  skin: Me
-                } = ke.current;
-                Ge({
-                  ...Be,
-                  ...void 0 !== ee && {
-                    eyes: we("eyes", oe("eyes", Be.eyes)[0], ee)
+                  eyes: rr,
+                  skin: Lr
+                } = yr.current;
+                Tr({
+                  ...pr,
+                  ...void 0 !== rr && {
+                    eyes: Fr("eyes", Yr("eyes", pr.eyes)[0], rr)
                   },
-                  ...void 0 !== Me && {
-                    skin: we("skin", "0", Me)
+                  ...void 0 !== Lr && {
+                    skin: Fr("skin", "0", Lr)
                   }
                 })
               },
-              children: (0, Ie.jsx)("div", {
+              children: (0, gr.jsx)("div", {
                 className: "OnboardingPresetImage",
                 style: {
-                  backgroundImage: `url(/textures/charSkins/previews/character_${Pe}_preview.png)`
+                  backgroundImage: `url(/textures/charSkins/previews/character_${tr}_preview.png)`
                 }
               })
-            }, Pe)
+            }, tr)
           }))
-        }), Ee && (0, Ie.jsx)(be, {
-          open: Me,
-          onToggle: Pe
-        }), Me && (0, Ie.jsxs)("div", {
-          ref: Xe,
-          id: De,
+        }), Kr && (0, gr.jsx)(lr, {
+          open: Lr,
+          onToggle: tr
+        }), Lr && (0, gr.jsxs)("div", {
+          ref: nr,
+          id: cr,
           className: "OnboardingMore",
-          children: [(0, Ie.jsx)("div", {
+          children: [(0, gr.jsx)("div", {
             className: "OnboardingMorePreview",
-            children: (0, Ie.jsx)(ue.c, {
-              cosmetics: ne
+            children: (0, gr.jsx)(vr.d, {
+              cosmetics: ur
             })
-          }), (0, Ie.jsxs)("div", {
+          }), (0, gr.jsxs)("div", {
             className: "OnboardingMoreColours",
-            children: [(0, Ie.jsx)(Je, {
-              label: Ne("homePage:onboardingEyeColour"),
-              colours: Ae,
-              picked: null === ye || void 0 === ye ? void 0 : ye[1],
-              onPick: ee => {
-                var Me;
-                (0, ge.h)("eyes"), ke.current.eyes = ee, Ge({
-                  eyes: we("eyes", null !== (Me = null === ye || void 0 === ye ? void 0 : ye[0]) && void 0 !== Me ? Me : "0", ee)
+            children: [(0, gr.jsx)(ir, {
+              label: Cr("homePage:onboardingEyeColour"),
+              colours: Hr,
+              picked: null === Wr || void 0 === Wr ? void 0 : Wr[1],
+              onPick: rr => {
+                var Lr;
+                (0, Sr.l)("eyes"), yr.current.eyes = rr, Tr({
+                  eyes: Fr("eyes", null !== (Lr = null === Wr || void 0 === Wr ? void 0 : Wr[0]) && void 0 !== Lr ? Lr : "0", rr)
                 })
               }
-            }), (0, Ie.jsx)(Je, {
-              label: Ne("homePage:onboardingSkinColour"),
-              colours: ae,
-              picked: null === Le || void 0 === Le ? void 0 : Le[1],
-              onPick: ee => {
-                (0, ge.h)("skin"), ke.current.skin = ee, Ge({
-                  skin: we("skin", "0", ee)
+            }), (0, gr.jsx)(ir, {
+              label: Cr("homePage:onboardingSkinColour"),
+              colours: Er,
+              picked: null === Pr || void 0 === Pr ? void 0 : Pr[1],
+              onPick: rr => {
+                (0, Sr.l)("skin"), yr.current.skin = rr, Tr({
+                  skin: Fr("skin", "0", rr)
                 })
               }
             })]
@@ -269,468 +269,468 @@ export const modules = {
         })]
       })
     }
-    var le = Pe(282),
-      Ge = Pe(105),
-      Ve = Pe(2486);
+    var Dr = tr(289),
+      Tr = tr(107),
+      Jr = tr(2489);
 
-    function ye(ee) {
+    function Wr(rr) {
       let {
-        disabled: Me,
-        loading: Pe,
-        onPress: Be,
-        withIcon: Ee
-      } = ee;
+        disabled: Lr,
+        loading: tr,
+        onPress: pr,
+        withIcon: Kr
+      } = rr;
       const {
-        t: Ne
-      } = (0, fe.A)();
-      return (0, Ie.jsxs)(Qe.h, {
+        t: Cr
+      } = (0, sr.z)();
+      return (0, gr.jsxs)(br.d, {
         className: "OnboardingSignInButton",
-        disabled: Me,
-        loading: Pe,
-        onClick: Be,
-        children: [Ee && (0, Ie.jsx)(re.c, {
+        disabled: Lr,
+        loading: tr,
+        onClick: pr,
+        children: [Kr && (0, gr.jsx)(jr.d, {
           name: "user"
-        }), Ne("appPrompts:signInAction")]
+        }), Cr("appPrompts:signInAction")]
       })
     }
 
-    function Le(ee) {
+    function Pr(rr) {
       const {
-        t: Me
-      } = (0, fe.A)();
-      return (0, Ie.jsxs)("div", {
+        t: Lr
+      } = (0, sr.z)();
+      return (0, gr.jsxs)("div", {
         className: "OnboardingSignIn",
-        children: [(0, Ie.jsx)(re.c, {
+        children: [(0, gr.jsx)(jr.d, {
           className: "OnboardingSignInIcon",
           name: "user"
-        }), (0, Ie.jsxs)("div", {
+        }), (0, gr.jsxs)("div", {
           className: "OnboardingSignInText",
-          children: [(0, Ie.jsx)("span", {
-            children: Me("appPrompts:signInTitle")
-          }), (0, Ie.jsx)("span", {
+          children: [(0, gr.jsx)("span", {
+            children: Lr("appPrompts:signInTitle")
+          }), (0, gr.jsx)("span", {
             className: "OnboardingSignInOptional",
-            children: Me("appPrompts:optional")
+            children: Lr("appPrompts:optional")
           })]
-        }), (0, Ie.jsx)(ye, {
-          ...ee,
+        }), (0, gr.jsx)(Wr, {
+          ...rr,
           withIcon: !1
         })]
       })
     }
-    var Ce = Pe(1433),
-      We = Pe(24),
-      Ye = Pe(35986),
-      Te = Pe(1576),
-      xe = Pe(1951);
+    var or = tr(1407),
+      Or = tr(26),
+      Ar = tr(35814),
+      dr = tr(1548),
+      Ir = tr(1920);
 
-    function He(ee) {
+    function Xr(rr) {
       const {
-        t: Me
-      } = (0, fe.A)(), {
-        userContext: Pe,
-        isUserContextUpdating: Ee
-      } = (0, Se.c)(), Ne = Ee ? null : Pe.getPlayerName(), Fe = (0, Be.useRef)(null), [Ue, Ke] = (0, Be.useState)((() => null === Ne ? (0, Ce.e)() : null)), [ke, ie] = (0, Be.useState)(null), [de, me] = (0, Be.useState)(!1), Oe = (0, Be.useRef)("hU"), Re = (0, Ze.b)(), ue = (0, Be.useRef)(null !== Ue), De = (0, Be.useRef)(!1), be = (0, Be.useRef)(null), ve = null !== Ue && void 0 !== Ue ? Ue : Ne, ne = (0, Be.useRef)(null), Ae = ee => {
-        Fe.current && (Fe.current.value = ee), Ke(ee)
-      }, ae = (0, Be.useRef)(!1);
-      (0, Be.useEffect)((() => {
-        var ee, Me;
-        !de && ae.current && (ae.current = !1, null === (ee = Fe.current) || void 0 === ee || ee.focus(), null === (Me = Fe.current) || void 0 === Me || Me.select())
-      }), [de]);
-      const oe = (0, Be.useRef)(null);
-      (0, Be.useEffect)((() => {
-        var ee;
-        null !== ke && (null === (ee = oe.current) || void 0 === ee || ee.scrollIntoView({
+        t: Lr
+      } = (0, sr.z)(), {
+        userContext: tr,
+        isUserContextUpdating: Kr
+      } = (0, xr.b)(), Cr = Kr ? null : tr.getPlayerName(), kr = (0, pr.useRef)(null), [Rr, Nr] = (0, pr.useState)((() => null === Cr ? (0, or.d)() : null)), [yr, qr] = (0, pr.useState)(null), [Br, ar] = (0, pr.useState)(!1), er = (0, pr.useRef)("eN"), Zr = (0, wr.d)(), vr = (0, pr.useRef)(null !== Rr), cr = (0, pr.useRef)(!1), lr = (0, pr.useRef)(null), fr = null !== Rr && void 0 !== Rr ? Rr : Cr, ur = (0, pr.useRef)(null), Hr = rr => {
+        kr.current && (kr.current.value = rr), Nr(rr)
+      }, Er = (0, pr.useRef)(!1);
+      (0, pr.useEffect)((() => {
+        var rr, Lr;
+        !Br && Er.current && (Er.current = !1, null === (rr = kr.current) || void 0 === rr || rr.focus(), null === (Lr = kr.current) || void 0 === Lr || Lr.select())
+      }), [Br]);
+      const Yr = (0, pr.useRef)(null);
+      (0, pr.useEffect)((() => {
+        var rr;
+        null !== yr && (null === (rr = Yr.current) || void 0 === rr || rr.scrollIntoView({
           block: "nearest"
         }))
-      }), [ke]);
-      const we = (ee, Me) => {
-        const Pe = document.activeElement === Fe.current || ae.current;
-        me(!0), ie(null), ee.then((ee => {
-          Re.current && (me(!1), ae.current = Pe, Me(ee))
+      }), [yr]);
+      const Fr = (rr, Lr) => {
+        const tr = document.activeElement === kr.current || Er.current;
+        ar(!0), qr(null), rr.then((rr => {
+          Zr.current && (ar(!1), Er.current = tr, Lr(rr))
         }))
       };
-      (0, Be.useEffect)((() => {
-        var ee, Me;
-        We.d.get("isTouchScreen") || (null === (ee = Fe.current) || void 0 === ee || ee.focus(), null === (Me = Fe.current) || void 0 === Me || Me.select())
+      (0, pr.useEffect)((() => {
+        var rr, Lr;
+        Or.d.get("isTouchScreen") || (null === (rr = kr.current) || void 0 === rr || rr.focus(), null === (Lr = kr.current) || void 0 === Lr || Lr.select())
       }), []);
-      const Je = () => {
-          (0, ge.k)(Oe.current), ee()
+      const ir = () => {
+          (0, Sr.p)(er.current), rr()
         },
-        Xe = (ee, Me) => {
-          var Pe, Be;
-          if (be.current === ee) return Oe.current = null !== (Pe = null === (Be = ne.current) || void 0 === Be ? void 0 : Be.outcome) && void 0 !== Pe ? Pe : "hU", void Je();
-          be.current = ee, ie(Me)
+        nr = (rr, Lr) => {
+          var tr, pr;
+          if (lr.current === rr) return er.current = null !== (tr = null === (pr = ur.current) || void 0 === pr ? void 0 : pr.outcome) && void 0 !== tr ? tr : "eN", void ir();
+          lr.current = rr, qr(Lr)
         },
-        le = ee => "refused" === ee.outcome ? ee.message : Me((0, Ye.d)(ee.failure)),
-        Ge = ee => !(ee.length >= Ce.i) && (ie({
+        Dr = rr => "refused" === rr.outcome ? rr.message : Lr((0, Ar.g)(rr.failure)),
+        Tr = rr => !(rr.length >= or.h) && (qr({
           kind: "error",
-          message: Me("homePage:changeNameMinLengthError", {
-            length: Ce.i
+          message: Lr("homePage:changeNameMinLengthError", {
+            length: or.h
           })
         }), !0),
-        Ve = ee => {
-          var Be, fe, Ee;
-          ee.toLowerCase() !== (null === (Be = null !== (fe = null === (Ee = ne.current) || void 0 === Ee ? void 0 : Ee.name) && void 0 !== fe ? fe : Ne) || void 0 === Be ? void 0 : Be.toLowerCase()) ? Ge(ee) || we((0, Ye.c)(Pe, ee), (Pe => {
-            "taken" !== Pe.outcome ? "refused" !== Pe.outcome && "failed" !== Pe.outcome ? Pe.name !== ee ? (Oe.current = "suffixed", ne.current = {
-              name: Pe.name,
-              outcome: Oe.current
-            }, Ae(Pe.name), ie({
+        Jr = rr => {
+          var pr, sr, Kr;
+          rr.toLowerCase() !== (null === (pr = null !== (sr = null === (Kr = ur.current) || void 0 === Kr ? void 0 : Kr.name) && void 0 !== sr ? sr : Cr) || void 0 === pr ? void 0 : pr.toLowerCase()) ? Tr(rr) || Fr((0, Ar.e)(tr, rr), (tr => {
+            "taken" !== tr.outcome ? "refused" !== tr.outcome && "failed" !== tr.outcome ? tr.name !== rr ? (er.current = "suffixed", ur.current = {
+              name: tr.name,
+              outcome: er.current
+            }, Hr(tr.name), qr({
               kind: "suffixed",
-              taken: ee,
-              name: Pe.name
-            })) : Je() : Xe(ee, {
+              taken: rr,
+              name: tr.name
+            })) : ir() : nr(rr, {
               kind: "error",
-              message: le(Pe)
-            }) : Xe(ee, {
+              message: Dr(tr)
+            }) : nr(rr, {
               kind: "error",
-              message: Me("homePage:onboardingNameAllTaken")
+              message: Lr("homePage:onboardingNameAllTaken")
             })
-          })) : Je()
+          })) : ir()
         };
-      (0, Be.useEffect)((() => {
-        if (!de || null !== Ne || !De.current) return;
-        const ee = setTimeout((() => {
-          De.current = !1, me(!1), Xe(ve, {
+      (0, pr.useEffect)((() => {
+        if (!Br || null !== Cr || !cr.current) return;
+        const rr = setTimeout((() => {
+          cr.current = !1, ar(!1), nr(fr, {
             kind: "noAccount"
           })
         }), 2e4);
         return () => {
-          clearTimeout(ee)
+          clearTimeout(rr)
         }
-      }), [de, Ne]), (0, Be.useEffect)((() => {
-        if (null === Ne) return;
-        const ee = ue.current && "hU" === Oe.current && Pe.isLoggedIn();
-        ue.current = !1, be.current = null, "noAccount" === (null === ke || void 0 === ke ? void 0 : ke.kind) && ie(null), ee && Ae(Ne), De.current && (De.current = !1, me(!1), Ve(ee ? Ne : ve))
-      }), [Ne]);
-      const ye = "error" === (null === ke || void 0 === ke ? void 0 : ke.kind) ? ke.message : "noAccount" === (null === ke || void 0 === ke ? void 0 : ke.kind) ? Me("homePage:onboardingNameNoAccount") : null;
+      }), [Br, Cr]), (0, pr.useEffect)((() => {
+        if (null === Cr) return;
+        const rr = vr.current && "eN" === er.current && tr.isLoggedIn();
+        vr.current = !1, lr.current = null, "noAccount" === (null === yr || void 0 === yr ? void 0 : yr.kind) && qr(null), rr && Hr(Cr), cr.current && (cr.current = !1, ar(!1), Jr(rr ? Cr : fr))
+      }), [Cr]);
+      const Wr = "error" === (null === yr || void 0 === yr ? void 0 : yr.kind) ? yr.message : "noAccount" === (null === yr || void 0 === yr ? void 0 : yr.kind) ? Lr("homePage:onboardingNameNoAccount") : null;
       return {
-        field: (0, Ie.jsxs)("div", {
+        field: (0, gr.jsxs)("div", {
           className: "OnboardingNameField",
-          ref: oe,
-          children: [(0, Ie.jsx)("div", {
+          ref: Yr,
+          children: [(0, gr.jsx)("div", {
             className: "OnboardingSubtitle",
-            children: Me("general:name")
-          }), null === ve && (0, Ie.jsx)(Te.d, {}), null !== ve && (0, Ie.jsxs)("div", {
+            children: Lr("general:name")
+          }), null === fr && (0, gr.jsx)(dr.e, {}), null !== fr && (0, gr.jsxs)("div", {
             className: "OnboardingNameRow",
-            children: [(0, Ie.jsx)(xe.d, {
+            children: [(0, gr.jsx)(Ir.b, {
               className: "OnboardingNameInput",
-              ariaLabel: Me("general:name"),
-              maxLength: Ce.f,
-              defaultValue: ve,
-              domRef: Fe,
-              forcedText: de ? ve : null,
+              ariaLabel: Lr("general:name"),
+              maxLength: or.f,
+              defaultValue: fr,
+              domRef: kr,
+              forcedText: Br ? fr : null,
               onEnter: () => {
-                var ee;
-                null === (ee = Fe.current) || void 0 === ee || ee.blur()
+                var rr;
+                null === (rr = kr.current) || void 0 === rr || rr.blur()
               },
-              onValueChange: ee => {
-                const Pe = (0, Ce.p)(ee);
-                Pe !== ee && Fe.current && (Fe.current.value = Pe), ie(Pe !== ee ? {
+              onValueChange: rr => {
+                const tr = (0, or.m)(rr);
+                tr !== rr && kr.current && (kr.current.value = tr), qr(tr !== rr ? {
                   kind: "error",
-                  message: Me("homePage:nameCharacters")
-                } : null), Pe !== ve && (Oe.current = "changed"), Ke(Pe)
+                  message: Lr("homePage:nameCharacters")
+                } : null), tr !== fr && (er.current = "changed"), Nr(tr)
               }
-            }), (0, Ie.jsx)(Qe.h, {
+            }), (0, gr.jsx)(br.d, {
               className: "OnboardingRandomName",
-              ariaLabel: Me("homePage:onboardingRandomName"),
-              disabled: de,
+              ariaLabel: Lr("homePage:onboardingRandomName"),
+              disabled: Br,
               onClick: () => {
                 (() => {
-                  if (ie(null), null === Ne || Pe.isLoggedIn()) return Ae((0, Ce.e)()), void(Oe.current = "rolled");
-                  we((0, Ye.h)(Pe), (ee => {
-                    var Me, Be;
-                    if ("refused" === ee.outcome || "failed" === ee.outcome) return Ae(Pe.getPlayerName()), Oe.current = null !== (Me = null === (Be = ne.current) || void 0 === Be ? void 0 : Be.outcome) && void 0 !== Me ? Me : "hU", void ie({
+                  if (qr(null), null === Cr || tr.isLoggedIn()) return Hr((0, or.d)()), void(er.current = "rolled");
+                  Fr((0, Ar.k)(tr), (rr => {
+                    var Lr, pr;
+                    if ("refused" === rr.outcome || "failed" === rr.outcome) return Hr(tr.getPlayerName()), er.current = null !== (Lr = null === (pr = ur.current) || void 0 === pr ? void 0 : pr.outcome) && void 0 !== Lr ? Lr : "eN", void qr({
                       kind: "error",
-                      message: le(ee)
+                      message: Dr(rr)
                     });
-                    Oe.current = "rolled", ne.current = {
-                      name: ee.name,
+                    er.current = "rolled", ur.current = {
+                      name: rr.name,
                       outcome: "rolled"
-                    }, Ae(ee.name)
+                    }, Hr(rr.name)
                   }))
                 })()
               },
-              children: (0, Ie.jsx)(re.c, {
+              children: (0, gr.jsx)(jr.d, {
                 name: "dice"
               })
             })]
-          }), "suffixed" === (null === ke || void 0 === ke ? void 0 : ke.kind) && (0, Ie.jsx)("div", {
+          }), "suffixed" === (null === yr || void 0 === yr ? void 0 : yr.kind) && (0, gr.jsx)("div", {
             className: "OnboardingNameNote",
-            children: Me("homePage:onboardingNameSuffixed", {
-              taken: ke.taken,
-              name: ke.name
+            children: Lr("homePage:onboardingNameSuffixed", {
+              taken: yr.taken,
+              name: yr.name
             })
-          }), null !== ye && (0, Ie.jsx)("div", {
+          }), null !== Wr && (0, gr.jsx)("div", {
             className: "OnboardingNameNote OnboardingNameError",
-            children: ye
+            children: Wr
           })]
         }),
         submit: () => {
-          if (!de && null !== ve) {
-            if (null === Ne) {
-              if (Ge(ve)) return;
-              return ae.current = document.activeElement === Fe.current, De.current = !0, me(!0), void ie(null)
+          if (!Br && null !== fr) {
+            if (null === Cr) {
+              if (Tr(fr)) return;
+              return Er.current = document.activeElement === kr.current, cr.current = !0, ar(!0), void qr(null)
             }
-            Ve(ve)
+            Jr(fr)
           }
         },
-        busy: de,
-        ready: null !== ve
+        busy: Br,
+        ready: null !== fr
       }
     }
 
-    function qe(ee) {
-      return ee < 500
+    function Mr(rr) {
+      return rr < 500
     }
 
-    function ze() {
-      const ee = {
+    function hr() {
+      const rr = {
           finished: !1,
           signIn: !1
         },
-        Me = {
+        Lr = {
           press: null
         };
-      return Ee.NotificationProvider.showCustomPopup({
-        body: Pe => (0, Ie.jsx)(pe, {
-          onFinish: Me => {
-            ee.finished || ((0, ge.d)(), Me && (0, ge.t)(), ee.finished = !0, ee.signIn = Me, Pe())
+      return Kr.NotificationProvider.showCustomPopup({
+        body: tr => (0, gr.jsx)(mr, {
+          onFinish: Lr => {
+            rr.finished || ((0, Sr.h)(), Lr && (0, Sr.y)(), rr.finished = !0, rr.signIn = Lr, tr())
           },
-          doneRef: Me
+          doneRef: Lr
         }),
         middleScreenPopupClassName: "OnboardingPopup",
         disableExitButton: !0,
         ignoreBackgroundPress: !0,
         dismiss: () => {
-          var ee;
-          null === (ee = Me.press) || void 0 === ee || ee.call(Me)
+          var rr;
+          null === (rr = Lr.press) || void 0 === rr || rr.call(Lr)
         },
         onClose: () => {
-          ee.finished || (0, ge.c)(), ee.signIn && (0, Ne.e)()
+          rr.finished || (0, Sr.f)(), rr.signIn && (0, Cr.e)()
         }
       })
     }
 
-    function pe(ee) {
+    function mr(rr) {
       let {
-        onFinish: Me,
-        doneRef: Pe
-      } = ee;
+        onFinish: Lr,
+        doneRef: tr
+      } = rr;
       const {
-        t: Ee
-      } = (0, fe.A)(), [Ne, Ue] = (0, Be.useState)(!1), Ke = (0, Be.useRef)(!1), ke = He((() => {
-        Me(Ke.current)
-      })), ie = ee => {
-        Ke.current = ee, Ue(ee), ke.submit()
+        t: Kr
+      } = (0, sr.z)(), [Cr, Rr] = (0, pr.useState)(!1), Nr = (0, pr.useRef)(!1), yr = Xr((() => {
+        Lr(Nr.current)
+      })), qr = rr => {
+        Nr.current = rr, Rr(rr), yr.submit()
       };
-      (0, Be.useEffect)((() => {
-        !ke.busy && Ne && Ue(!1)
-      }), [ke.busy, Ne]);
-      const de = ke.busy ? Ne ? "signIn" : "done" : null,
-        me = ee => ({
-          loading: de === ee,
-          disabled: !ke.ready || null !== de && de !== ee
+      (0, pr.useEffect)((() => {
+        !yr.busy && Cr && Rr(!1)
+      }), [yr.busy, Cr]);
+      const Br = yr.busy ? Cr ? "signIn" : "done" : null,
+        ar = rr => ({
+          loading: Br === rr,
+          disabled: !yr.ready || null !== Br && Br !== rr
         }),
-        Oe = ke.ready && !ke.busy ? () => {
-          ie(!1)
+        er = yr.ready && !yr.busy ? () => {
+          qr(!1)
         } : null,
-        Re = function() {
-          const ee = "one_screen_signin" === le.c.onboarding_popup_v1 && (0, Ge.isMobileApp)(),
-            [Me, Pe] = (0, Be.useState)(!1),
-            fe = (0, Ze.b)();
-          (0, Be.useEffect)((() => {
-            ee && (0, Ve.g)().then((ee => {
-              fe.current && Pe(ee)
+        Zr = function() {
+          const rr = "one_screen_signin" === Dr.e.onboarding_popup_v1 && (0, Tr.isMobileApp)(),
+            [Lr, tr] = (0, pr.useState)(!1),
+            sr = (0, wr.d)();
+          (0, pr.useEffect)((() => {
+            rr && (0, Jr.e)().then((rr => {
+              sr.current && tr(rr)
             }))
-          }), [ee, fe]);
+          }), [rr, sr]);
           const {
-            userContext: Ee,
-            isUserContextUpdating: Ne
-          } = (0, Se.c)(), [Qe, Fe] = (0, Be.useState)(!Ne);
-          (0, Be.useEffect)((() => {
-            Ne || Fe(!0)
-          }), [Ne]);
-          const Ue = ee && Me && Qe && !Ee.isLoggedIn(),
-            Ke = (0, Be.useRef)(!1);
-          return (0, Be.useEffect)((() => {
-            Ue && !Ke.current && (Ke.current = !0, (0, ge.r)())
-          }), [Ue]), Ue
+            userContext: Kr,
+            isUserContextUpdating: Cr
+          } = (0, xr.b)(), [br, kr] = (0, pr.useState)(!Cr);
+          (0, pr.useEffect)((() => {
+            Cr || kr(!0)
+          }), [Cr]);
+          const Rr = rr && Lr && br && !Kr.isLoggedIn(),
+            Nr = (0, pr.useRef)(!1);
+          return (0, pr.useEffect)((() => {
+            Rr && !Nr.current && (Nr.current = !0, (0, Sr.u)())
+          }), [Rr]), Rr
         }(),
-        ue = () => {
-          ie(!0)
+        vr = () => {
+          qr(!0)
         };
-      (0, Be.useEffect)((() => (Pe.press = Oe, () => {
-        Pe.press = null
+      (0, pr.useEffect)((() => (tr.press = er, () => {
+        tr.press = null
       })));
-      const [re, De] = (0, Be.useState)(!1), ve = (0, Fe.p)(((ee, Me) => qe(Me))), ne = () => {
-        De(!re)
+      const [jr, cr] = (0, pr.useState)(!1), fr = (0, kr.j)(((rr, Lr) => Mr(Lr))), ur = () => {
+        cr(!jr)
       };
-      return (0, Be.useEffect)((() => {
-        (0, ge.n)()
-      }), []), (0, Ie.jsxs)("div", {
+      return (0, pr.useEffect)((() => {
+        (0, Sr.r)()
+      }), []), (0, gr.jsxs)("div", {
         className: "Onboarding",
-        children: [(0, Ie.jsx)("div", {
+        children: [(0, gr.jsx)("div", {
           className: "OnboardingTitle",
-          children: Ee("homePage:onboardingTitle")
-        }), (0, Ie.jsxs)("div", {
+          children: Kr("homePage:onboardingTitle")
+        }), (0, gr.jsxs)("div", {
           className: "OnboardingBody",
-          children: [ke.field, (0, Ie.jsx)(Xe, {
-            moreOptions: re,
-            onToggleMoreOptions: ne,
-            moreOptionsBelowPresets: !ve
+          children: [yr.field, (0, gr.jsx)(nr, {
+            moreOptions: jr,
+            onToggleMoreOptions: ur,
+            moreOptionsBelowPresets: !fr
           })]
-        }), Re && !ve && (0, Ie.jsx)(Le, {
-          ...me("signIn"),
-          onPress: ue
-        }), (0, Ie.jsxs)("div", {
+        }), Zr && !fr && (0, gr.jsx)(Pr, {
+          ...ar("signIn"),
+          onPress: vr
+        }), (0, gr.jsxs)("div", {
           className: "OnboardingFooter",
-          children: [ve && (0, Ie.jsx)(be, {
-            open: re,
-            onToggle: ne
-          }), Re && ve && (0, Ie.jsx)(ye, {
-            ...me("signIn"),
-            onPress: ue,
+          children: [fr && (0, gr.jsx)(lr, {
+            open: jr,
+            onToggle: ur
+          }), Zr && fr && (0, gr.jsx)(Wr, {
+            ...ar("signIn"),
+            onPress: vr,
             withIcon: !0
-          }), (0, Ie.jsx)(Qe.o, {
+          }), (0, gr.jsx)(br.j, {
             className: "OnboardingPrimaryButton",
             padDefaultFocus: !0,
-            ...me("done"),
+            ...ar("done"),
             onClick: () => {
-              ie(!1)
+              qr(!1)
             },
-            children: Ee("homePage:onboardingDone")
+            children: Kr("homePage:onboardingDone")
           })]
         })]
       })
     }
   },
-  36237: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Ne
+  36040: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => Cr
     });
-    var Be = Pe(2269),
-      fe = Pe(1754);
-    const Ee = new class {
+    var pr = tr(2237),
+      sr = tr(1716);
+    const Kr = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1
       }
-      save(ee, Me) {
-        ee !== this.userContext && this.sendHeld(), this.userContext = ee;
-        for (const [Be, fe] of Me) this.pending.set(Be, fe);
+      save(rr, Lr) {
+        rr !== this.userContext && this.sendHeld(), this.userContext = rr;
+        for (const [pr, sr] of Lr) this.pending.set(pr, sr);
         if (null !== this.timer) return;
-        const Pe = this.lastSentAt + 1100 - Date.now();
-        Pe <= 0 ? this.send(ee) : (this.timer = setTimeout((() => {
+        const tr = this.lastSentAt + 1100 - Date.now();
+        tr <= 0 ? this.send(rr) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), Pe), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), tr), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(ee) {
-        const Me = Array.from(this.pending, (ee => {
-          let [Me, Pe] = ee;
+      send(rr) {
+        const Lr = Array.from(this.pending, (rr => {
+          let [Lr, tr] = rr;
           return {
-            lE: Me,
-            GE: Pe
+            XK: Lr,
+            MK: tr
           }
         }));
-        this.pending.clear(), this.lastSentAt = Date.now(), fe.e.updateCosmetics(ee, Me).catch((ee => {
-          console.error("Failed to update cosmetics", ee)
+        this.pending.clear(), this.lastSentAt = Date.now(), sr.c.updateCosmetics(rr, Lr).catch((rr => {
+          console.error("Failed to update cosmetics", rr)
         }))
       }
     };
 
-    function Ne(ee, Me) {
-      for (const [Pe, Be] of Me) ee.setPlayerCosmetics(Pe, Be);
-      if (null === Be.gameBridge.latest("connectedGame").websocketUrl) Ee.save(ee, Me);
+    function Cr(rr, Lr) {
+      for (const [tr, pr] of Lr) rr.setPlayerCosmetics(tr, pr);
+      if (null === pr.gameBridge.latest("connectedGame").websocketUrl) Kr.save(rr, Lr);
       else
-        for (const [Pe, fe] of Me) Be.gameBridge.send("updateMyCosmetic", {
-          lE: Pe,
-          GE: fe
+        for (const [tr, sr] of Lr) pr.gameBridge.send("updateMyCosmetic", {
+          XK: tr,
+          MK: sr
         })
     }
   },
-  35986: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => ue,
-      d: () => ge,
-      g: () => me,
-      h: () => de
+  35814: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => vr,
+      g: () => Sr,
+      j: () => ar,
+      k: () => Br
     });
-    var Be = Pe(177),
-      fe = Pe(1433),
-      Ee = Pe(1363),
-      Ne = Pe(1276),
-      Qe = Pe(2025);
-    const Fe = {
+    var pr = tr(160),
+      sr = tr(1407),
+      Kr = tr(1330),
+      Cr = tr(1244),
+      br = tr(1987);
+    const kr = {
       offline: "homePage:onboardingNameNoAccount",
       outdated: "general:updatedReloading",
       busy: "homePage:changeNameTooFast",
       server: "homePage:changeNameFailed"
     };
 
-    function ge(ee) {
-      return Fe[ee]
+    function Sr(rr) {
+      return kr[rr]
     }
 
-    function Ue(ee) {
-      return (0, Qe.b)(ee) ? "outdated" : ee instanceof Be.e ? 429 === ee.httpCode ? "busy" : "server" : "offline"
+    function Rr(rr) {
+      return (0, br.b)(rr) ? "outdated" : rr instanceof pr.d ? 429 === rr.httpCode ? "busy" : "server" : "offline"
     }
 
-    function Ke(ee, Me, Pe) {
-      return (0, Ne.postJsonWithMetricsCookiesAndJsonResponse)(`${Ee.clientSideServerUrls.indexUrl}${Me}`, Pe, {
+    function Nr(rr, Lr, tr) {
+      return (0, Cr.postJsonWithMetricsCookiesAndJsonResponse)(`${Kr.clientSideServerUrls.indexUrl}${Lr}`, tr, {
         retries: 3
-      }, ee.getMetricsCookies()).catch((ee => (console.error("Bad response from the server when trying to change name:", Me, ee), {
+      }, rr.getMetricsCookies()).catch((rr => (console.error("Bad response from the server when trying to change name:", Lr, rr), {
         outcome: "failed",
-        failure: Ue(ee)
+        failure: Rr(rr)
       })))
     }
 
-    function ke(ee) {
-      return "outcome" in ee && "failed" === ee.outcome
+    function yr(rr) {
+      return "outcome" in rr && "failed" === rr.outcome
     }
 
-    function ie(ee) {
-      return console.error("Error when trying to get with new name from DB", ee), {
+    function qr(rr) {
+      return console.error("Error when trying to get with new name from DB", rr), {
         outcome: "refused",
-        message: ee
+        message: rr
       }
     }
-    async function de(ee) {
-      const Me = await Ke(ee, "/index/name/random", {});
-      return ke(Me) ? Me : "err" in Me ? ie(Me.err) : (ee.setPlayerName(Me.name), {
+    async function Br(rr) {
+      const Lr = await Nr(rr, "/index/name/random", {});
+      return yr(Lr) ? Lr : "err" in Lr ? qr(Lr.err) : (rr.setPlayerName(Lr.name), {
         outcome: "changed",
-        name: Me.name
+        name: Lr.name
       })
     }
-    async function me(ee, Me) {
-      const Pe = await Ke(ee, "/index/name/update", {
-        name: Me
+    async function ar(rr, Lr) {
+      const tr = await Nr(rr, "/index/name/update", {
+        name: Lr
       });
-      return ke(Pe) ? Pe : "err" in Pe ? ie(Pe.err) : Pe.nameExists ? {
+      return yr(tr) ? tr : "err" in tr ? qr(tr.err) : tr.nameExists ? {
         outcome: "taken"
-      } : (ee.setPlayerName(Me), {
+      } : (rr.setPlayerName(Lr), {
         outcome: "changed",
-        name: Me
+        name: Lr
       })
     }
 
-    function Oe(ee, Me) {
-      let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const Be = 1 === Me ? 1 : 10 ** (Me - 1),
-        Ee = String(Be + Math.floor(Pe() * (10 ** Me - Be)));
-      return `${ee.slice(0,fe.f-Me)}${Ee}`
+    function er(rr, Lr) {
+      let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const pr = 1 === Lr ? 1 : 10 ** (Lr - 1),
+        Kr = String(pr + Math.floor(tr() * (10 ** Lr - pr)));
+      return `${rr.slice(0,sr.f-Lr)}${Kr}`
     }
-    const Re = [1, 2, 3, 4];
-    async function ue(ee, Me) {
-      const Pe = await me(ee, Me);
-      if ("taken" !== Pe.outcome) return Pe;
-      for (const Be of Re) {
-        const Pe = Oe(Me, Be),
-          fe = await me(ee, Pe);
-        if ("taken" !== fe.outcome) return fe
+    const Zr = [1, 2, 3, 4];
+    async function vr(rr, Lr) {
+      const tr = await ar(rr, Lr);
+      if ("taken" !== tr.outcome) return tr;
+      for (const pr of Zr) {
+        const tr = er(Lr, pr),
+          sr = await ar(rr, tr);
+        if ("taken" !== sr.outcome) return sr
       }
       return {
         outcome: "taken"
@@ -739,4 +739,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

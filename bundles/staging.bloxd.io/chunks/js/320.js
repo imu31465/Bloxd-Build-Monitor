@@ -1,156 +1,1413 @@
 export const id = 320;
 export const ids = [320];
 export const modules = {
-  43861: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      BloxdInformation: () => ie
+  43357: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      $d: () => rL,
+      $f: () => Vt,
+      Ab: () => tt,
+      Ac: () => Mr,
+      Ad: () => nr,
+      Bb: () => Lt,
+      Bc: () => mL,
+      Be: () => qt,
+      Bf: () => Ht,
+      Bg: () => Bt,
+      C: () => hL,
+      Cb: () => qL,
+      D: () => yr,
+      Dd: () => Jr,
+      Eb: () => bL,
+      Ee: () => Gt,
+      Ef: () => Cp,
+      Fc: () => pL,
+      Fd: () => Tr,
+      G: () => sL,
+      Ge: () => ht,
+      Hb: () => sr,
+      Hd: () => BL,
+      Hf: () => Lp,
+      Ic: () => NL,
+      Id: () => kr,
+      Jb: () => Zr,
+      K: () => Hr,
+      Kd: () => Rr,
+      Ke: () => Dt,
+      Lc: () => ur,
+      Lf: () => pp,
+      M: () => Yr,
+      Mb: () => vL,
+      Md: () => eL,
+      Ne: () => Jt,
+      Nf: () => rp,
+      O: () => Er,
+      Oc: () => SL,
+      P: () => dL,
+      Pb: () => Qr,
+      Pf: () => tp,
+      Qd: () => ML,
+      Qe: () => Tt,
+      Rb: () => rt,
+      Sb: () => Fr,
+      Sc: () => kL,
+      Sd: () => Or,
+      Se: () => zt,
+      T: () => qr,
+      Td: () => yL,
+      Tf: () => sp,
+      Uc: () => tL,
+      Wb: () => zr,
+      We: () => nt,
+      Wf: () => Qt,
+      X: () => Ir,
+      Xb: () => Vr,
+      Xc: () => fr,
+      Xd: () => GL,
+      Y: () => kp,
+      Z: () => UL,
+      Zb: () => LL,
+      Zd: () => OL,
+      Zf: () => ct,
+      _c: () => xr,
+      _e: () => Ot,
+      _f: () => Zt,
+      ab: () => Gr,
+      bc: () => aL,
+      bd: () => pr,
+      be: () => Ur,
+      c: () => Kr,
+      cd: () => lr,
+      ce: () => dr,
+      cf: () => it,
+      cg: () => Pt,
+      db: () => VL,
+      dc: () => hr,
+      dd: () => CL,
+      dg: () => ot,
+      ef: () => It,
+      fb: () => zL,
+      fe: () => jr,
+      fg: () => xt,
+      g: () => Cr,
+      gf: () => dt,
+      h: () => cr,
+      hc: () => ir,
+      hd: () => er,
+      he: () => Nr,
+      ib: () => mr,
+      if: () => At,
+      jf: () => bp,
+      jg: () => et,
+      k: () => Wr,
+      kc: () => KL,
+      kd: () => ar,
+      ke: () => kt,
+      lc: () => vr,
+      le: () => Kp,
+      lg: () => Wt,
+      mb: () => QL,
+      md: () => Br,
+      me: () => Ut,
+      n: () => St,
+      nf: () => ft,
+      ng: () => lt,
+      o: () => bt,
+      og: () => jt,
+      pc: () => wr,
+      pd: () => Kt,
+      q: () => br,
+      qb: () => Pr,
+      qe: () => vt,
+      qf: () => Yt,
+      qg: () => mt,
+      r: () => AL,
+      rb: () => pt,
+      sc: () => RL,
+      tc: () => Sr,
+      td: () => Ct,
+      te: () => gt,
+      tf: () => ut,
+      tg: () => wt,
+      u: () => IL,
+      ub: () => st,
+      vg: () => Mt,
+      wc: () => XL,
+      wf: () => Ft,
+      xd: () => gr,
+      xe: () => Xt,
+      y: () => Xr,
+      yb: () => or,
+      yg: () => yt,
+      zc: () => Ar,
+      zd: () => Dr,
+      zf: () => Et
     });
-    var Be = Pe(1355),
-      fe = Pe(59),
-      Ee = Pe(105),
-      Ne = Pe(1702),
-      Qe = Pe(151),
-      Fe = Pe(1585),
-      ge = Pe(1456);
-    const Ue = (0, fe.lazy)((() => Promise.all([Pe.e(141), Pe.e(727)]).then((() => Pe(7706))))),
-      Ke = (0, fe.lazy)((() => Pe.e(144).then((() => Pe(7719)))));
+    const pr = -2147483648,
+      sr = 12,
+      Kr = 12,
+      Cr = 4095,
+      br = {
+        Lifeform: 1,
+        Throwable: 2,
+        Mesh: 3,
+        Audio: 4,
+        Item: 5
+      },
+      kr = {
+        Alive: 1,
+        Crouching: 2,
+        OnGround: 4,
+        InFluid: 8,
+        Spectating: 16,
+        AttemptingBreak: 32,
+        Aiming: 64,
+        FirstPerson: 128,
+        Replay: 256,
+        Breaking: 512,
+        CursorAim: 1024,
+        FreeCam: 2048,
+        ZoomFirstPerson: 4096,
+        JumpHeld: 8192,
+        Flying: 16384,
+        CanFly: 32768,
+        PadSneakToggled: 65536,
+        DropAhead: 131072,
+        FreeCamMoves: 262144
+      },
+      Sr = {
+        None: 0,
+        Entity: 1,
+        Open: 2,
+        Close: 3,
+        Milk: 4,
+        Shear: 5,
+        Tame: 6,
+        TameWith: 7,
+        Feed: 8,
+        Ride: 9
+      },
+      Rr = {
+        Off: 0,
+        Key: 1,
+        Touch: 2
+      },
+      Nr = {
+        Alive: 16
+      },
+      yr = 32,
+      qr = {
+        Stored: 1,
+        Unloaded: 2,
+        ResetAll: 4
+      },
+      Br = {
+        opacity: 0,
+        zIndex: 1,
+        overlayColour: 2,
+        canAttack: 3,
+        canSee: 4,
+        interactable: 5,
+        interactionPrompt: 6,
+        showDamageAmounts: 7,
+        lockHeadToBody: 8,
+        killfeedColour: 9,
+        meshScaling: 10,
+        colorInLobbyLeaderboard: 11,
+        lobbyLeaderboardValues: 12,
+        lobbyLeaderboardTags: 13,
+        nameTagInfo: 14,
+        hasPriorityNametag: 15,
+        alwaysInInterest: 16,
+        multilineTextBox: 17,
+        ranks: 18,
+        nameColour: 19,
+        hideNameSeed: 20,
+        _leaderboardAround: 21,
+        _invincible: 22,
+        _isAlive: 23,
+        _invisibleEffect: 24,
+        _glowingEffect: 25,
+        _armourReductionSum: 26,
+        _protectionEnchantSum: 27,
+        _receivingDamageMultiplier: 28
+      },
+      ar = 4294967295,
+      er = 0,
+      Zr = 4294967295,
+      vr = 4,
+      wr = 123,
+      xr = -2147483648,
+      jr = {
+        Off: 0,
+        All: 1,
+        Filter: 2
+      },
+      gr = 51,
+      cr = 5,
+      lr = 4294967295,
+      fr = 4294967295,
+      ur = 128,
+      Hr = ["Workbench", "Furnace", "Artisan Bench", "Potion Table", "Salvaging Table", "Enchanting Table"],
+      Er = 16,
+      Yr = 255,
+      Fr = {
+        Off: 0,
+        On: 1,
+        Keep: 2
+      },
+      ir = {
+        AltVeto: 1,
+        AltAction: 2,
+        Click: 3,
+        ChangeBlock: 4,
+        DropItem: 5,
+        Tick: 6,
+        Message: 7,
+        Create: 8,
+        Director: 11
+      },
+      nr = {
+        Hotbar: 256,
+        Drop: 257
+      },
+      Dr = {
+        Down: 1,
+        Next: 2,
+        Stack: 4,
+        Repeat: 8
+      },
+      Tr = {
+        Rate: 0,
+        Gyro: 1
+      },
+      Jr = {
+        Active: 1,
+        JumpHeld: 2,
+        JumpPressed: 4,
+        Running: 8,
+        SprintHeld: 16,
+        SneakHeld: 32,
+        SneakHoldMode: 64,
+        Peek: 128,
+        EndToggle: 256
+      },
+      Wr = {
+        Prevent: 0,
+        Allow: 1,
+        PreventPlacement: 2
+      },
+      Pr = {
+        None: 0,
+        Pose: 1,
+        FaceMovement: 2,
+        FaceCamera: 3,
+        FaceCursor: 4
+      },
+      or = {
+        LookPointed: 1,
+        Held: 2
+      },
+      Or = 3,
+      Ar = {
+        Synced: 0,
+        ChestOpened: 1,
+        ChestClosed: 2,
+        ChestRefreshed: 3,
+        EnchantingTable: 4,
+        HotbarRequest: 5,
+        Scrolled: 6,
+        NumberKey: 7,
+        DropRequested: 8
+      },
+      dr = {
+        ToggleMenu: 0,
+        EditBoard: 1,
+        EditCodeBlock: 2,
+        ViewCodeBlock: 3,
+        EditCustomLobbyBlock: 4,
+        OpenIronChest: 5,
+        EditNameTag: 6,
+        EditBook: 7,
+        CantChangeBlock: 8,
+        MiddleBarStart: 9,
+        MiddleBarStop: 10,
+        AimingOverlay: 11,
+        BottomMessage: 12,
+        Hitmarker: 13,
+        ShotsLeft: 14,
+        Crosshair: 15,
+        ChargeStage: 16,
+        EmoteWheelClose: 17,
+        BlockMined: 18
+      },
+      Ir = {
+        Alt: 1,
+        Up: 2,
+        HasPos: 4,
+        AttackOnly: 8
+      },
+      Xr = {
+        Solid: 1,
+        Fluid: 2,
+        PlaceOver: 4
+      },
+      Mr = {
+        Stackable: 1
+      },
+      hr = {
+        granule: 1,
+        wood: 2,
+        rock: 3,
+        cuttable: 4
+      },
+      mr = {
+        Detail: 1,
+        RoomForOne: 2
+      },
+      Gr = {
+        HaveIngredients: 1,
+        Listed: 2
+      },
+      Qr = {
+        HasOpts: 1
+      },
+      Vr = {
+        Flat: 0,
+        Chevrons: 1,
+        FurnaceFire: 2,
+        FlatOpaque: 3,
+        FlatOnTop: 4
+      },
+      zr = {
+        Up: 1,
+        Down: 2
+      },
+      Ur = {
+        TwoD: 1,
+        Loop: 2
+      },
+      rL = {
+        StopAfter: 1
+      },
+      LL = {
+        Anchor: 1,
+        Visible: 2,
+        UvOffset: 4,
+        Visibility: 8,
+        Scale: 16
+      },
+      tL = {
+        Pose: 1,
+        Visible: 2,
+        Clip: 4,
+        Perch: 8
+      },
+      pL = 255,
+      sL = 65535,
+      KL = 255,
+      CL = 65535,
+      bL = ["standing", "sitting", "zombie", "gliding", "driving", "sleeping", "riding"],
+      kL = ["", "Sheared", "Saddled", "Antlers", "skyblockHeldBoss"],
+      SL = ["Box", "BloxdBlock", "Person", "Leaderboard", "ParticleEmitter"],
+      RL = {
+        Bytes: 16,
+        Hidden: 2147483648,
+        Max: 262144
+      },
+      NL = 4294967295,
+      yL = 4294967295,
+      qL = 255,
+      BL = {
+        PresetNone: 65535,
+        HasBox: 1,
+        Anchored: 1,
+        MaxOpts: 4096,
+        MaxBurst: 2e3,
+        MaxPoints: 512,
+        PointBytes: 16,
+        MaxKey: 1073741823,
+        MaxLiveKeys: 256
+      },
+      aL = {
+        critical: 123
+      },
+      eL = 4294967295,
+      ZL = {
+        BYTES: 4,
+        ON: (rr, Lr) => rr.getUint32(Lr + 0, !0)
+      },
+      vL = {
+        BYTES: 12,
+        serverId: (rr, Lr) => rr.getInt32(Lr + 0, !0),
+        index: (rr, Lr) => rr.getUint32(Lr + 4, !0),
+        kind: (rr, Lr) => rr.getUint16(Lr + 8, !0)
+      },
+      wL = {
+        BYTES: 20,
+        pos: (rr, Lr, tr) => rr.getInt32(Lr + 0 + 4 * tr, !0),
+        actual: (rr, Lr) => rr.getUint32(Lr + 12, !0),
+        dataLen: (rr, Lr) => rr.getUint32(Lr + 16, !0)
+      },
+      xL = {
+        BYTES: 20,
+        what: (rr, Lr) => rr.getUint8(Lr + 0),
+        value: (rr, Lr) => rr.getInt16(Lr + 2, !0),
+        pos: (rr, Lr, tr) => rr.getInt32(Lr + 4 + 4 * tr, !0),
+        block: (rr, Lr) => rr.getUint32(Lr + 16, !0)
+      },
+      jL = {
+        BYTES: 4,
+        item: (rr, Lr) => rr.getUint16(Lr + 0, !0),
+        slot: (rr, Lr) => rr.getUint8(Lr + 2)
+      },
+      gL = {
+        BYTES: 16,
+        target: (rr, Lr) => rr.getInt32(Lr + 0, !0),
+        damage: (rr, Lr) => rr.getFloat32(Lr + 4, !0),
+        distance: (rr, Lr) => rr.getFloat32(Lr + 8, !0),
+        crit: (rr, Lr) => rr.getUint8(Lr + 12)
+      },
+      cL = {
+        BYTES: 4,
+        slot: (rr, Lr) => rr.getUint16(Lr + 0, !0)
+      },
+      lL = {
+        BYTES: 20,
+        what: (rr, Lr) => rr.getUint8(Lr + 0),
+        value: (rr, Lr) => rr.getInt16(Lr + 2, !0),
+        pos: (rr, Lr, tr) => rr.getInt32(Lr + 4 + 4 * tr, !0),
+        block: (rr, Lr) => rr.getUint32(Lr + 16, !0)
+      },
+      fL = {
+        BYTES: 12,
+        serverId: (rr, Lr) => rr.getInt32(Lr + 0, !0),
+        index: (rr, Lr) => rr.getUint32(Lr + 4, !0),
+        what: (rr, Lr) => rr.getUint16(Lr + 8, !0)
+      },
+      uL = {
+        BYTES: 24,
+        cx: (rr, Lr) => rr.getInt32(Lr + 0, !0),
+        cy: (rr, Lr) => rr.getInt32(Lr + 4, !0),
+        cz: (rr, Lr) => rr.getInt32(Lr + 8, !0),
+        slot: (rr, Lr) => rr.getUint32(Lr + 12, !0),
+        generation: (rr, Lr) => rr.getUint32(Lr + 16, !0),
+        flags: (rr, Lr) => rr.getUint32(Lr + 20, !0)
+      },
+      HL = {
+        BYTES: 44,
+        pos: (rr, Lr, tr) => rr.getFloat64(Lr + 0 + 8 * tr, !0),
+        sound: (rr, Lr) => rr.getUint16(Lr + 24, !0),
+        flags: (rr, Lr) => rr.getUint16(Lr + 26, !0),
+        handle: (rr, Lr) => rr.getUint32(Lr + 28, !0),
+        volume: (rr, Lr) => rr.getFloat32(Lr + 32, !0),
+        rate: (rr, Lr) => rr.getFloat32(Lr + 36, !0),
+        refDist: (rr, Lr) => rr.getFloat32(Lr + 40, !0)
+      },
+      EL = {
+        BYTES: 28,
+        pos: (rr, Lr, tr) => rr.getFloat64(Lr + 0 + 8 * tr, !0),
+        handle: (rr, Lr) => rr.getUint32(Lr + 24, !0)
+      },
+      YL = {
+        BYTES: 16,
+        handle: (rr, Lr) => rr.getUint32(Lr + 0, !0),
+        volume: (rr, Lr) => rr.getFloat32(Lr + 4, !0),
+        rate: (rr, Lr) => rr.getFloat32(Lr + 8, !0),
+        refDist: (rr, Lr) => rr.getFloat32(Lr + 12, !0)
+      },
+      FL = {
+        BYTES: 12,
+        handle: (rr, Lr) => rr.getUint32(Lr + 0, !0),
+        to: (rr, Lr) => rr.getFloat32(Lr + 4, !0),
+        ms: (rr, Lr) => rr.getUint16(Lr + 8, !0),
+        flags: (rr, Lr) => rr.getUint16(Lr + 10, !0)
+      },
+      iL = {
+        BYTES: 4,
+        handle: (rr, Lr) => rr.getUint32(Lr + 0, !0)
+      },
+      nL = {
+        BYTES: 8,
+        reason: (rr, Lr) => rr.getUint8(Lr + 0),
+        code: (rr, Lr) => rr.getUint8(Lr + 1),
+        version: (rr, Lr) => rr.getUint32(Lr + 4, !0)
+      },
+      DL = {
+        BYTES: 4,
+        key: (rr, Lr) => rr.getUint8(Lr + 0),
+        tag: (rr, Lr) => rr.getUint8(Lr + 1)
+      },
+      TL = {
+        BYTES: 16,
+        save: (rr, Lr) => rr.getUint32(Lr + 0, !0),
+        index: (rr, Lr) => rr.getUint32(Lr + 4, !0),
+        ptr: (rr, Lr) => rr.getUint32(Lr + 8, !0),
+        len: (rr, Lr) => rr.getUint32(Lr + 12, !0)
+      },
+      JL = {
+        BYTES: 16,
+        save: (rr, Lr) => rr.getUint32(Lr + 0, !0),
+        kind: (rr, Lr) => rr.getUint8(Lr + 4),
+        parts: (rr, Lr) => rr.getUint32(Lr + 8, !0),
+        bytes: (rr, Lr) => rr.getUint32(Lr + 12, !0)
+      },
+      WL = {
+        BYTES: 4,
+        totalTicks: (rr, Lr) => rr.getUint32(Lr + 0, !0)
+      },
+      PL = {
+        BYTES: 24,
+        what: (rr, Lr) => rr.getUint8(Lr + 0),
+        int: (rr, Lr) => rr.getInt32(Lr + 4, !0),
+        x: (rr, Lr) => rr.getFloat64(Lr + 8, !0),
+        y: (rr, Lr) => rr.getFloat64(Lr + 16, !0)
+      },
+      oL = {
+        BYTES: 8,
+        what: (rr, Lr) => rr.getUint8(Lr + 0),
+        kind: (rr, Lr) => rr.getUint8(Lr + 1),
+        save: (rr, Lr) => rr.getUint32(Lr + 4, !0)
+      },
+      OL = {
+        BYTES: 4,
+        XC: (rr, Lr) => rr.getUint16(Lr + 0, !0)
+      },
+      AL = {
+        BYTES: 360,
+        eye: (rr, Lr, tr) => rr.getFloat64(Lr + 0 + 8 * tr, !0),
+        localPos: (rr, Lr, tr) => rr.getFloat64(Lr + 24 + 8 * tr, !0),
+        epr: (rr, Lr, tr) => rr.getFloat64(Lr + 48 + 8 * tr, !0),
+        viewProj: (rr, Lr, tr) => rr.getFloat32(Lr + 72 + 4 * tr, !0),
+        origin: (rr, Lr, tr) => rr.getInt32(Lr + 136 + 4 * tr, !0),
+        heading: (rr, Lr) => rr.getFloat32(Lr + 148, !0),
+        pitch: (rr, Lr) => rr.getFloat32(Lr + 152, !0),
+        tanHalfFovX: (rr, Lr) => rr.getFloat32(Lr + 156, !0),
+        tanHalfFovY: (rr, Lr) => rr.getFloat32(Lr + 160, !0),
+        viewportCss: (rr, Lr, tr) => rr.getFloat32(Lr + 164 + 4 * tr, !0),
+        localVel: (rr, Lr, tr) => rr.getFloat32(Lr + 172 + 4 * tr, !0),
+        actionDir: (rr, Lr, tr) => rr.getFloat32(Lr + 184 + 4 * tr, !0),
+        localId: (rr, Lr) => rr.getInt32(Lr + 196, !0),
+        playerFlags: (rr, Lr) => rr.getUint32(Lr + 200, !0),
+        targetBlock: (rr, Lr, tr) => rr.getInt32(Lr + 204 + 4 * tr, !0),
+        targetAdjacent: (rr, Lr, tr) => rr.getInt32(Lr + 216 + 4 * tr, !0),
+        targetBlockId: (rr, Lr) => rr.getUint32(Lr + 228, !0),
+        targetNormal: (rr, Lr, tr) => rr.getInt8(Lr + 232 + 1 * tr),
+        targetFlags: (rr, Lr) => rr.getUint8(Lr + 235),
+        pickedEntity: (rr, Lr) => rr.getInt32(Lr + 236, !0),
+        breakingPos: (rr, Lr, tr) => rr.getInt32(Lr + 240 + 4 * tr, !0),
+        breakingProgress: (rr, Lr) => rr.getFloat32(Lr + 252, !0),
+        kY: (rr, Lr) => rr.getUint16(Lr + 256, !0),
+        selectedSlot: (rr, Lr) => rr.getUint8(Lr + 258),
+        heldFlags: (rr, Lr) => rr.getUint8(Lr + 259),
+        heldAttrVersion: (rr, Lr) => rr.getUint32(Lr + 260, !0),
+        inventoryVersion: (rr, Lr) => rr.getUint32(Lr + 264, !0),
+        effectsVersion: (rr, Lr) => rr.getUint32(Lr + 268, !0),
+        entitiesVersion: (rr, Lr) => rr.getUint32(Lr + 272, !0),
+        entRenderPtr: (rr, Lr) => rr.getUint32(Lr + 276, !0),
+        entCapacity: (rr, Lr) => rr.getUint32(Lr + 280, !0),
+        frameMs: (rr, Lr) => rr.getFloat32(Lr + 284, !0),
+        fps: (rr, Lr) => rr.getFloat32(Lr + 288, !0),
+        entVisPtr: (rr, Lr) => rr.getUint32(Lr + 292, !0),
+        momentumFrac: (rr, Lr) => rr.getFloat32(Lr + 296, !0),
+        chunkSlotsPtr: (rr, Lr) => rr.getUint32(Lr + 300, !0),
+        chunkSlotsLen: (rr, Lr) => rr.getUint32(Lr + 304, !0),
+        walkThroughPtr: (rr, Lr) => rr.getUint32(Lr + 308, !0),
+        walkThroughLen: (rr, Lr) => rr.getUint32(Lr + 312, !0),
+        audioViewPtr: (rr, Lr) => rr.getUint32(Lr + 316, !0),
+        inventoryViewPtr: (rr, Lr) => rr.getUint32(Lr + 320, !0),
+        eventOverflowGen: (rr, Lr) => rr.getUint32(Lr + 324, !0),
+        eventOverflowMask: (rr, Lr) => rr.getUint32(Lr + 328, !0),
+        promptEntity: (rr, Lr) => rr.getInt32(Lr + 332, !0),
+        replayViewPtr: (rr, Lr) => rr.getUint32(Lr + 336, !0),
+        slotIcon: (rr, Lr) => rr.getUint32(Lr + 340, !0),
+        localDeaths: (rr, Lr) => rr.getUint32(Lr + 344, !0),
+        cameraFar: (rr, Lr) => rr.getFloat32(Lr + 348, !0),
+        gliderBoostFuel: (rr, Lr) => rr.getUint32(Lr + 352, !0),
+        interactLabel: (rr, Lr) => rr.getUint16(Lr + 356, !0),
+        interactIcon: (rr, Lr) => rr.getUint16(Lr + 358, !0)
+      },
+      dL = {
+        BYTES: 16,
+        voxelsPtr: (rr, Lr) => rr.getUint32(Lr + 0, !0),
+        version: (rr, Lr) => rr.getUint32(Lr + 4, !0),
+        generation: (rr, Lr) => rr.getUint32(Lr + 8, !0),
+        QS: (rr, Lr) => rr.getUint32(Lr + 12, !0)
+      },
+      IL = {
+        BYTES: 64,
+        listener: (rr, Lr, tr) => rr.getFloat64(Lr + 0 + 8 * tr, !0),
+        forward: (rr, Lr, tr) => rr.getFloat32(Lr + 24 + 4 * tr, !0),
+        up: (rr, Lr, tr) => rr.getFloat32(Lr + 36 + 4 * tr, !0),
+        dropped: (rr, Lr) => rr.getUint32(Lr + 48, !0),
+        unfollowed: (rr, Lr) => rr.getUint32(Lr + 52, !0),
+        underwater: (rr, Lr) => rr.getUint32(Lr + 56, !0),
+        waterNear: (rr, Lr) => rr.getUint32(Lr + 60, !0)
+      },
+      XL = {
+        BYTES: 8,
+        item: (rr, Lr) => rr.getUint16(Lr + 0, !0),
+        amount: (rr, Lr) => rr.getUint16(Lr + 2, !0),
+        attrVersion: (rr, Lr) => rr.getUint32(Lr + 4, !0)
+      },
+      ML = {
+        BYTES: 76,
+        version: (rr, Lr) => rr.getUint32(Lr + 0, !0),
+        state: (rr, Lr) => rr.getUint8(Lr + 4),
+        cameraMode: (rr, Lr) => rr.getUint8(Lr + 5),
+        ON: (rr, Lr) => rr.getUint32(Lr + 8, !0),
+        totalTicks: (rr, Lr) => rr.getUint32(Lr + 12, !0),
+        speed: (rr, Lr) => rr.getFloat32(Lr + 16, !0),
+        markIn: (rr, Lr) => rr.getUint32(Lr + 20, !0),
+        markOut: (rr, Lr) => rr.getUint32(Lr + 24, !0),
+        editVersion: (rr, Lr) => rr.getUint32(Lr + 28, !0),
+        drops: (rr, Lr, tr) => rr.getUint32(Lr + 32 + 4 * tr, !0)
+      },
+      hL = {
+        BYTES: 6,
+        flags: (rr, Lr) => rr.getUint8(Lr + 0),
+        harvestType: (rr, Lr) => rr.getUint8(Lr + 1),
+        harvestLevel: (rr, Lr) => rr.getUint8(Lr + 2),
+        attachedTop: (rr, Lr) => rr.getUint16(Lr + 4, !0)
+      },
+      mL = {
+        BYTES: 3,
+        flags: (rr, Lr) => rr.getUint8(Lr + 0),
+        harvests: (rr, Lr) => rr.getUint8(Lr + 1),
+        level: (rr, Lr) => rr.getUint8(Lr + 2)
+      },
+      GL = {
+        BYTES: 12,
+        item: (rr, Lr) => rr.getUint32(Lr + 0, !0),
+        amount: (rr, Lr) => rr.getFloat64(Lr + 4, !0)
+      },
+      QL = {
+        BYTES: 16,
+        recipes: (rr, Lr) => rr.getUint32(Lr + 0, !0),
+        ingredients: (rr, Lr) => rr.getUint32(Lr + 4, !0),
+        craftAllTimes: (rr, Lr) => rr.getUint32(Lr + 8, !0),
+        flags: (rr, Lr) => rr.getUint32(Lr + 12, !0)
+      },
+      VL = {
+        BYTES: 10,
+        item: (rr, Lr) => rr.getUint16(Lr + 0, !0),
+        recipe: (rr, Lr) => rr.getUint16(Lr + 2, !0),
+        produces: (rr, Lr) => rr.getUint16(Lr + 4, !0),
+        requires: (rr, Lr) => rr.getUint16(Lr + 6, !0),
+        flags: (rr, Lr) => rr.getUint8(Lr + 8)
+      },
+      zL = {
+        BYTES: 4,
+        amount: (rr, Lr) => rr.getUint16(Lr + 0, !0),
+        items: (rr, Lr) => rr.getUint16(Lr + 2, !0)
+      },
+      UL = {
+        BYTES: 8,
+        amount: (rr, Lr) => rr.getUint32(Lr + 0, !0),
+        item: (rr, Lr) => rr.getUint16(Lr + 4, !0),
+        from: (rr, Lr) => rr.getUint16(Lr + 6, !0)
+      },
+      rt = {
+        BYTES: 16,
+        serverId: (rr, Lr) => rr.getInt32(Lr + 0, !0),
+        len: (rr, Lr) => rr.getUint32(Lr + 4, !0),
+        kind: (rr, Lr) => rr.getUint16(Lr + 8, !0),
+        variation: (rr, Lr) => rr.getUint16(Lr + 10, !0),
+        pose: (rr, Lr) => rr.getUint8(Lr + 12),
+        meta: (rr, Lr) => rr.getUint8(Lr + 13),
+        mesh: (rr, Lr) => rr.getUint8(Lr + 14),
+        flags: (rr, Lr) => rr.getUint8(Lr + 15)
+      },
+      Lt = {
+        BYTES: 104,
+        terrainOpaque: (rr, Lr) => rr.getUint32(Lr + 0, !0),
+        terrainTransparent: (rr, Lr) => rr.getUint32(Lr + 4, !0),
+        terrainPack: (rr, Lr) => rr.getUint32(Lr + 8, !0),
+        earthSky: (rr, Lr) => rr.getUint32(Lr + 12, !0),
+        skyMeshes: (rr, Lr) => rr.getUint32(Lr + 16, !0),
+        regular: (rr, Lr) => rr.getUint32(Lr + 20, !0),
+        thin: (rr, Lr) => rr.getUint32(Lr + 24, !0),
+        line: (rr, Lr) => rr.getUint32(Lr + 28, !0),
+        text: (rr, Lr) => rr.getUint32(Lr + 32, !0),
+        particles: (rr, Lr) => rr.getUint32(Lr + 36, !0),
+        terrainParts: (rr, Lr) => rr.getUint32(Lr + 40, !0),
+        terrainCompiling: (rr, Lr) => rr.getUint32(Lr + 44, !0),
+        ringCopiesMax: (rr, Lr) => rr.getUint32(Lr + 48, !0),
+        ringBusyWrites: (rr, Lr) => rr.getUint32(Lr + 52, !0),
+        glCalls: (rr, Lr) => rr.getUint32(Lr + 56, !0),
+        glDraws: (rr, Lr) => rr.getUint32(Lr + 60, !0),
+        glBufferBinds: (rr, Lr) => rr.getUint32(Lr + 64, !0),
+        glRangeBinds: (rr, Lr) => rr.getUint32(Lr + 68, !0),
+        glAttributes: (rr, Lr) => rr.getUint32(Lr + 72, !0),
+        glUniforms: (rr, Lr) => rr.getUint32(Lr + 76, !0),
+        glBufferWrites: (rr, Lr) => rr.getUint32(Lr + 80, !0),
+        glBufferBytes: (rr, Lr) => rr.getUint32(Lr + 84, !0),
+        glTextureUploads: (rr, Lr) => rr.getUint32(Lr + 88, !0),
+        glTextureBytes: (rr, Lr) => rr.getUint32(Lr + 92, !0),
+        glPrograms: (rr, Lr) => rr.getUint32(Lr + 96, !0),
+        glTextureBinds: (rr, Lr) => rr.getUint32(Lr + 100, !0)
+      },
+      tt = {
+        BYTES: 16,
+        fov: (rr, Lr) => rr.getFloat32(Lr + 0, !0),
+        baseFov: (rr, Lr) => rr.getFloat32(Lr + 4, !0),
+        aspect: (rr, Lr) => rr.getFloat32(Lr + 8, !0),
+        bodyHeading: (rr, Lr) => rr.getFloat32(Lr + 12, !0)
+      },
+      pt = {
+        BYTES: 32,
+        eye: (rr, Lr, tr) => rr.getFloat64(Lr + 0 + 8 * tr, !0),
+        heading: (rr, Lr) => rr.getFloat32(Lr + 24, !0),
+        pitch: (rr, Lr) => rr.getFloat32(Lr + 28, !0)
+      },
+      st = {
+        BYTES: 48,
+        feet: (rr, Lr, tr) => rr.getFloat64(Lr + 0 + 8 * tr, !0),
+        eyeHeight: (rr, Lr) => rr.getFloat32(Lr + 24, !0),
+        heading: (rr, Lr) => rr.getFloat32(Lr + 28, !0),
+        headingIsDrawn: (rr, Lr) => rr.getUint32(Lr + 32, !0),
+        pitch: (rr, Lr) => rr.getFloat32(Lr + 36, !0),
+        lookHeading: (rr, Lr) => rr.getFloat32(Lr + 40, !0),
+        armourWorn: (rr, Lr) => rr.getUint32(Lr + 44, !0)
+      },
+      Kt = 32,
+      Ct = 63,
+      bt = {
+        TickEnd: 32,
+        EntitySpawned: 33,
+        EntityDespawned: 34,
+        ChangeBlockFail: 39,
+        ChangeBlockFailEnd: 46,
+        InventoryEvent: 48,
+        HeldItemChanged: 49,
+        ShotDamage: 50,
+        EnchantOffer: 51,
+        UiEvent: 52,
+        EntityInfoChanged: 53,
+        ChunkSlot: 55,
+        PlaySound: 40,
+        SoundPos: 41,
+        SoundSet: 42,
+        SoundFade: 43,
+        SoundStop: 44,
+        SoundReset: 45,
+        ReplayFailed: 56,
+        ReplayOption: 57,
+        ReplayFilePart: 58,
+        ReplayFileReady: 59,
+        ReplayOpened: 60,
+        ReplayUiEvent: 61,
+        RecorderEvent: 62
+      };
 
-    function ke() {
-      return (0, ge.jsxs)("div", {
-        className: "LegalText",
-        children: [(0, ge.jsx)("div", {
-          className: "BloxdInformationHeader FullyFancyText",
-          children: "Security Exploit Bounty Program"
-        }), (0, ge.jsx)("p", {
-          children: "We have a program for reporting security exploits. Find an important security flaw in Bloxd? Report it through the process below. Please include steps to reproduce the exploit, including any relevant code if the exploit requires it. You will receive the reward if we verify and fix the exploit."
-        }), (0, ge.jsx)("h3", {
-          children: "1. How to Report"
-        }), (0, ge.jsxs)("p", {
-          children: ["Please follow the instructions on", " ", (0, ge.jsx)("a", {
-            href: "https://forms.gle/wUL8WiH3LbGiJBzF7",
-            target: "_blank",
-            rel: "noreferrer",
-            children: "this form"
-          }), " ", "to report the exploit."]
-        }), (0, ge.jsx)("h3", {
-          children: "2. Frequently Asked Questions"
-        }), (0, ge.jsx)("p", {
-          children: (0, ge.jsx)("b", {
-            children: "Q: When can I expect a response?"
-          })
-        }), (0, ge.jsx)("p", {
-          children: "A: If you've left any contact details, you will typically receive a response within two to four weeks, but we will try to respond as soon as possible."
-        }), (0, ge.jsx)("p", {
-          children: (0, ge.jsx)("b", {
-            children: "Q: Can I remain anonymous?"
-          })
-        }), (0, ge.jsx)("p", {
-          children: "A: Yes, but we will be unable to contact you for rewards if you do not leave any contact details."
-        }), (0, ge.jsx)("p", {
-          children: (0, ge.jsx)("b", {
-            children: "Q: What if multiple people report the same exploit, complete with repro steps?"
-          })
-        }), (0, ge.jsx)("p", {
-          children: "A: Typically, only the first reporter will receive the reward."
-        }), (0, ge.jsx)("p", {
-          children: (0, ge.jsx)("b", {
-            children: "Q: What is out of scope?"
-          })
-        }), (0, ge.jsxs)("p", {
-          children: ["A:", (0, ge.jsxs)("ul", {
-            children: [(0, ge.jsx)("li", {
-              children: "Social engineering / phishing"
-            }), (0, ge.jsx)("li", {
-              children: "DDoS attacks. If an attack requires a large number of computers to hit our servers with packets, it is out of scope. However, if a single computer/script can execute the attack, it is in scope of this programme."
-            }), (0, ge.jsx)("li", {
-              children: "Use of stolen credentials"
-            }), (0, ge.jsx)("li", {
-              children: "Data that is already public or user-supplied (e.g. usernames, chat, etc)"
-            }), (0, ge.jsx)("li", {
-              children: "Non-security related bugs - please report in #report-a-bug in our discord"
-            })]
-          })]
-        }), (0, ge.jsx)("p", {
-          children: (0, ge.jsx)("b", {
-            children: "Q: I'm banned in Bloxd, am I still eligible to submit exploits through this program?"
-          })
-        }), (0, ge.jsx)("p", {
-          children: "A: Yes, as long as you follow the rules laid out with respect to the exploit you are reporting. I.e. don't abuse or share the exploit, etc."
-        })]
-      })
+    function kt(rr, Lr, tr, pr, sr) {
+      var Kr, Cr, br, kr, Sr, Rr, Nr, yr, qr, Br, ar, er, Zr, vr, wr, xr, jr, gr, cr, lr, fr, ur, Hr, Er, Yr;
+      switch (rr) {
+        case 32:
+          return 4 === pr && (null === (Kr = sr.tickEnd) || void 0 === Kr || Kr.call(sr, ZL.ON(Lr, tr)), !0);
+        case 33:
+          return 12 === pr && (null === (Cr = sr.entitySpawned) || void 0 === Cr || Cr.call(sr, vL.serverId(Lr, tr), vL.index(Lr, tr), vL.kind(Lr, tr)), !0);
+        case 34:
+          return 12 === pr && (null === (br = sr.entityDespawned) || void 0 === br || br.call(sr, vL.serverId(Lr, tr), vL.index(Lr, tr), vL.kind(Lr, tr)), !0);
+        case 39:
+          return !(pr < 20) && (null === (kr = sr.changeBlockFail) || void 0 === kr || kr.call(sr, wL.pos(Lr, tr, 0), wL.pos(Lr, tr, 1), wL.pos(Lr, tr, 2), wL.actual(Lr, tr), wL.dataLen(Lr, tr), tr + 20, pr - 20), !0);
+        case 46:
+          return 0 === pr && (null === (Sr = sr.changeBlockFailEnd) || void 0 === Sr || Sr.call(sr), !0);
+        case 48:
+          return 20 === pr && (null === (Rr = sr.inventoryEvent) || void 0 === Rr || Rr.call(sr, xL.what(Lr, tr), xL.value(Lr, tr), xL.pos(Lr, tr, 0), xL.pos(Lr, tr, 1), xL.pos(Lr, tr, 2), xL.block(Lr, tr)), !0);
+        case 49:
+          return 4 === pr && (null === (Nr = sr.heldItemChanged) || void 0 === Nr || Nr.call(sr, jL.item(Lr, tr), jL.slot(Lr, tr)), !0);
+        case 50:
+          return 16 === pr && (null === (yr = sr.shotDamage) || void 0 === yr || yr.call(sr, gL.target(Lr, tr), gL.damage(Lr, tr), gL.distance(Lr, tr), gL.crit(Lr, tr)), !0);
+        case 51:
+          return !(pr < 4) && (null === (qr = sr.enchantOffer) || void 0 === qr || qr.call(sr, cL.slot(Lr, tr), tr + 4, pr - 4), !0);
+        case 52:
+          return !(pr < 20) && (null === (Br = sr.uiEvent) || void 0 === Br || Br.call(sr, lL.what(Lr, tr), lL.value(Lr, tr), lL.pos(Lr, tr, 0), lL.pos(Lr, tr, 1), lL.pos(Lr, tr, 2), lL.block(Lr, tr), tr + 20, pr - 20), !0);
+        case 53:
+          return 12 === pr && (null === (ar = sr.entityInfoChanged) || void 0 === ar || ar.call(sr, fL.serverId(Lr, tr), fL.index(Lr, tr), fL.what(Lr, tr)), !0);
+        case 55:
+          return 24 === pr && (null === (er = sr.chunkSlot) || void 0 === er || er.call(sr, uL.cx(Lr, tr), uL.cy(Lr, tr), uL.cz(Lr, tr), uL.slot(Lr, tr), uL.generation(Lr, tr), uL.flags(Lr, tr)), !0);
+        case 40:
+          return 44 === pr && (null === (Zr = sr.playSound) || void 0 === Zr || Zr.call(sr, HL.pos(Lr, tr, 0), HL.pos(Lr, tr, 1), HL.pos(Lr, tr, 2), HL.sound(Lr, tr), HL.flags(Lr, tr), HL.handle(Lr, tr), HL.volume(Lr, tr), HL.rate(Lr, tr), HL.refDist(Lr, tr)), !0);
+        case 41:
+          return 28 === pr && (null === (vr = sr.soundPos) || void 0 === vr || vr.call(sr, EL.pos(Lr, tr, 0), EL.pos(Lr, tr, 1), EL.pos(Lr, tr, 2), EL.handle(Lr, tr)), !0);
+        case 42:
+          return 16 === pr && (null === (wr = sr.soundSet) || void 0 === wr || wr.call(sr, YL.handle(Lr, tr), YL.volume(Lr, tr), YL.rate(Lr, tr), YL.refDist(Lr, tr)), !0);
+        case 43:
+          return 12 === pr && (null === (xr = sr.soundFade) || void 0 === xr || xr.call(sr, FL.handle(Lr, tr), FL.to(Lr, tr), FL.ms(Lr, tr), FL.flags(Lr, tr)), !0);
+        case 44:
+          return 4 === pr && (null === (jr = sr.soundStop) || void 0 === jr || jr.call(sr, iL.handle(Lr, tr)), !0);
+        case 45:
+          return 0 === pr && (null === (gr = sr.soundReset) || void 0 === gr || gr.call(sr), !0);
+        case 56:
+          return 8 === pr && (null === (cr = sr.replayFailed) || void 0 === cr || cr.call(sr, nL.reason(Lr, tr), nL.code(Lr, tr), nL.version(Lr, tr)), !0);
+        case 57:
+          return !(pr < 4) && (null === (lr = sr.replayOption) || void 0 === lr || lr.call(sr, DL.key(Lr, tr), DL.tag(Lr, tr), tr + 4, pr - 4), !0);
+        case 58:
+          return 16 === pr && (null === (fr = sr.replayFilePart) || void 0 === fr || fr.call(sr, TL.save(Lr, tr), TL.index(Lr, tr), TL.ptr(Lr, tr), TL.len(Lr, tr)), !0);
+        case 59:
+          return 16 === pr && (null === (ur = sr.replayFileReady) || void 0 === ur || ur.call(sr, JL.save(Lr, tr), JL.kind(Lr, tr), JL.parts(Lr, tr), JL.bytes(Lr, tr)), !0);
+        case 60:
+          return !(pr < 4) && (null === (Hr = sr.replayOpened) || void 0 === Hr || Hr.call(sr, WL.totalTicks(Lr, tr), tr + 4, pr - 4), !0);
+        case 61:
+          return !(pr < 24) && (null === (Er = sr.replayUiEvent) || void 0 === Er || Er.call(sr, PL.what(Lr, tr), PL.int(Lr, tr), PL.x(Lr, tr), PL.y(Lr, tr), tr + 24, pr - 24), !0);
+        case 62:
+          return 8 === pr && (null === (Yr = sr.recorderEvent) || void 0 === Yr || Yr.call(sr, oL.what(Lr, tr), oL.kind(Lr, tr), oL.save(Lr, tr)), !0);
+        default:
+          return !1
+      }
+    }
+    const St = {
+      SetChunkAddDistance: 2,
+      WatchEntityInfo: 66,
+      EventResync: 67,
+      WatchPromptPick: 68,
+      SetLocalDbId: 69,
+      SetAltVeto: 128,
+      EnchantOfferRequest: 130,
+      ClearPickupDelay: 131,
+      SyncOpMarker: 132,
+      SetHooks: 133,
+      SetPublicLobby: 144,
+      ClickCodeBlock: 145,
+      Send: 256,
+      Leave: 257,
+      SetPaused: 258,
+      ParticleBurst: 320,
+      ParticleStart: 321,
+      ParticleUpdate: 322,
+      ParticleStop: 323,
+      ParticleEmitPoints: 324,
+      ParticleStopAll: 325,
+      InstancePool: 384,
+      InstanceCommit: 385,
+      GameMeshCreate: 386,
+      GameMeshSet: 387,
+      GameMeshDispose: 388,
+      SetNametagOffset: 389,
+      SetFacingTolerance: 390,
+      SetGroundArrowStyle: 391,
+      InstancePoolDispose: 392,
+      MobModel: 393,
+      MobModelSet: 394,
+      MobModelDispose: 398,
+      CosmeticModel: 399,
+      ThirdPersonFor: 448,
+      FreecamMove: 450,
+      ScriptedRelease: 451,
+      SetZoom: 452,
+      SwapZoom: 453,
+      FreecamCmd: 454,
+      SecondCentres: 455,
+      SetCameraFar: 456,
+      HighlightCell: 457,
+      CameraTurn: 458,
+      RecorderOption: 530,
+      RecorderFlyingText: 531,
+      RecorderPlayerKilled: 532,
+      RecorderKillfeed: 533,
+      Respawn: 576,
+      BindCustomButtonKeys: 577,
+      PressCustomButton: 578,
+      PadMove: 579
+    };
+    let Rt = new Uint8Array(0);
+
+    function Nt(rr) {
+      return Rt.buffer !== rr.buffer && (Rt = new Uint8Array(rr.buffer)), Rt
     }
 
-    function ie() {
-      const {
-        t: ee
-      } = (0, Be.A)(), [Me, Pe] = (0, fe.useState)("partnersAndCredits"), ie = {
-        partnersAndCredits: {
-          title: Ee.featureFlags.usePartnerLinks ? ee("homePage:partnersAndCredits") : ee("homePage:credits"),
-          content: (0, ge.jsxs)(ge.Fragment, {
-            children: [(0, ge.jsx)("div", {
-              className: "BloxdInformationHeader FullyFancyText",
-              children: Ee.featureFlags.usePartnerLinks ? ee("homePage:partnersAndCredits") : ee("homePage:credits")
-            }), Ee.featureFlags.usePartnerLinks && "\n\t\t\t\t\tPartners:\n\n\t\t\t\t\tcrazygames.com - https://www.crazygames.com/c/io\n\t\t\t\t\tnow.gg - https://now.gg/\n\t\t\t\t\tminijuegos.com - https://www.minijuegos.com/\n\t\t\t\t\tkevin.games - https://kevin.games/\n\t\t\t\t\tsilvergames.com - https://www.silvergames.com/\n\t\t\t\t\tplay123.com - https://play123.com/\n\n\t\t\t\t\t", "\n\t\t\t\t\t\tCool sites:\n\n\t\t\t\t\t\tBloxd Youtube Videos - https://www.youtube.com/ (duh)\n\n\t\t\t\t\t", '\n\t\t\t\t\tCredits:\n\n\t\t\t\t\tMusic:\n\t\t\t\t\tSignificant amount of music by Adigold on envato elements. Titles by Adigold:\n\t\t\t\t\tA Place to be Free\n\t\t\t\t\tButterfly Effect\n\t\t\t\t\tDreamless Sleep\n\t\t\t\t\tFrozen Pulse\n\t\t\t\t\tFrozen Skies\n\t\t\t\t\tHealing Thoughts\n\t\t\t\t\tHere Forever\n\t\t\t\t\tJust a Little Hope\n\t\t\t\t\tJust Like Heaven\n\t\t\t\t\tMemories Remain\n\t\t\t\t\tPlace to be\n\t\t\t\t\tThe Riverside\n\t\t\t\t\tThe Wonder\n\t\t\t\t\tVetrar\n\t\t\t\t\tFurther titles:\n\t\t\t\t\thighway-1-retro-gaming-version: Accessible on lonepeakmusic\'s bandcamp\n\t\t\t\t\theroic-demise-updated-version: Accessible on opengameart\n\t\t\t\t\thappy-arcade-tune: Accessible on opengameart\n\t\t\t\t\ttown-theme-rpg: Accessible on opengameart\n\t\t\t\t\t5-chiptunes-action: Accessible on opengameart\n\t\t\t\t\tslow-motion: Accessible on bensound - royalty free music section\n\t\t\t\t\tI Have Often Told You Stories (guitar instrumental) by Ivan Chew (c) copyright 2013 Licensed under a Creative Commons Attribution (3.0) license. Accessible on ccmixter under "ramblinglibrarian"\n\t\t\t\t\tReverie (small theme) by _ghost (c) copyright 2010 Licensed under a Creative Commons Attribution (3.0) license. Ft: Pitx. Accessible on ccmixter under "_ghost"\n\t\t\t\t\tSilence Await by Analog By Nature (c) copyright 2008 Licensed under a Creative Commons Attribution (3.0) license. Ft: oldDog. Accessible on ccmixter under "cdk"\n\t\t\t\t\tEthereal Space by Snowflake (c) copyright 2011 Licensed under a Creative Commons Attribution (3.0) license. Ft: Zep Hurme. Accessible on ccmixter under "snowflake"\n\t\t\t\t\tbuild-up-scenes-battle-ship: By Hot_Dope. Accessible on pixabay\n\t\t\t\t\tRaise The Sails: By SergePavkinMusic. Accessible on pixabay\n\t\t\t\t\tThe Epic Adventure: By The_Mountain. Accessible on pixabay\n\t\t\t\t\tCorsairs: By StudioKolomna. Accessible on uppbeat\n\t\t\t\t\tI am the Sea - Epic Pirate Battle Music. Supported by #TheROOMnoCopyRMusic\n\t\t\t\t\tPirates by Mojo Productions\n\t\t\t\t\tSneaky Jazz by Mojo Productions\n\t\t\t\t\tThe Sneaky by Mojo Productions\n\t\t\t\t\tThe Sneaky Jazz by Mojo Productions\n\t\t\t\t\tSpooky Scary Skeletons - 3mp1r3 Orchestral Cover (Instrumental): By 3MP-The-Rook (c) copyright 2021 Licensed under a Creative Commons Attribution (3.0) license. Accessible on newgrounds\n\n\n\t\t\t\t\tSkybox:\n\t\t\t\t\tspace-skyboxes-0. By StumpyStrust. Accessible on opengameart\n\t\t\t\t\tinterstellar-skybox. By Jockum Skoglund (hipshot). Accessible on opengameart\n\t\t\t\t\tgloomy-skybox. By Spiney. Accessible on opengameart\n\n\n\t\t\t\t\tMap builds:\n\t\t\t\t\tjar9 - Medieval Castle\n\t\t\t\t\tjar9 - Iron Man\'s Mansion\n\t\t\t\t\tjar9 - Hawaiian pineapple resort\n\t\t\t\t\tNot_Tred - Pyrage and The Century\n\t\t\t\t\tBubblesAndSuch - Hide and Seek Office map\n\t\t\t\t\tWeark - Dinosaur Murder Mystery map\n\t\t\t\t\tMavers - Jungle Theme Skywars map\n\t\t\t\t\tPigiama-Party-Crew - Skywars Castle map\n\t\t\t\t\tPigiama-Party-Crew - Skywars frozen map\n\t\t\t\t\tPartyFinger - Skywars Mushroom map\n\t\t\t\t\tSadClown - Skywars Simple Lego map\n\t\t\t\t\tP2H - Hide and Seek Western map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Double Trouble pirates map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Stowaway Seas pirates map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Woesome Waters pirates map (made for bloxd)\n\t\t\t\t\tLadyHaley - Capture the Flag\n\n\n\t\t\t\t\tHome Screen Builds:\n\t\t\t\t\taxchitectmc (arch): valley town\n\t\t\t\t\tbush_man_ (B0ZO): Reactor Island / Elver\n\t\t\t\t\titz_parkour_queen (!Kat)\n\t\t\t\t\tthe_ccccc_83959 (the_ccccc)\n\t\t\t\t\tsnapshot0378 (AspectOfEntity)\n\t\t\t\t\tbanshee_61108 (Banshee)\n\t\t\t\t\tcreativeartisan856888 (L16_F51620)\n\t\t\t\t\tblazingcharlie (BlazingCharlie)\n\t\t\t\t\tkentaki65501 (\ud835\ude10\ud835\ude15\ud835\ude10\ud835\ude1b\ud835\ude10\ud835\ude08\ud835\ude13"\ud835\ude12")\n\n\n\t\t\t\t\tCharacter model:\n\t\t\t\t\tkenney bundle accessible on itch\n\n\n\t\t\t\t\tTextures:\n\t\t\t\t\tDronyazka\n\t\t\t\t\t1qayesy\n\t\t\t\t\tBlocd\n\t\t\t\t\tJanuaryBoy\n\t\t\t\t\tvinivieira\n\t\t\t\t\thttps://doughnutdev.itch.io/\n\t\t\t\t\tDigs - digs-simple-pack\n\t\t\t\t\thttps://dafluffypotato.itch.io/pixel-country-flags\n\n\n\t\t\t\t\tPet Paintings:\n\t\t\t\t\tJanuaryBoy\n\n\n\t\t\t\t\tSounds:\n\t\t\t\t\tgamemasteraudio\n\t\t\t\t\tSn0wShepherd - snowsong-total-sound-and-music-resource-pack\n\t\t\t\t\tFrawzy - enhanced-audio pack - accessible on curseforge\n\t\t\t\t\tOreCruncher (and sub contributors) - accessible on github via the OreCruncher/DynamicSurroundings repo\n\t\t\t\t\tWistanSound - pig, cow & sheep sounds pack\n\t\t\t\t\tKenney - rpg-audio pack - accessible on kenney.nl\n\n\n\t\t\t\t\tTranslations:\n\t\t\t\t\tArabic: GoldWaterMelon, MemeYou, faresaliahmed1234, Bloxd Builder, Toast123, Exinvity, Bruhbro, Coffee\n\t\t\t\t\tGerman: random, 1qayesy, LordDarknessYT, BRELJIS, Black_White, FJGaming, Tabby bee, Cougaran, SUPERJERRY, DigitalDragon\n\t\t\t\t\tSpanish: locomoco330, perky.11, mash_the_idiot, kilmepls, cisaa, Patata, MrT3, Sameiflovi, Monty Mole, MisterCasino\n\t\t\t\t\tFrench: .frenchgamer., ImBoop, Bloxd Builder, Elforeve, JaClol, lews123, LeVraiZouzou, Kontroleuh, kilmepls, _LightningStrike_, the_ccccc, ga\xeb, M.K, BearsBoi\n\t\t\t\t\tHindi: F22 Raptor, ObiloxYT, MucknDuck, SHUSH XD, __DUCK__\n\t\t\t\t\tIndonesian: zash, bool bola, kevin143, fedortam, Image\'s_MxD, THESECONDONE, Mozzy\n\t\t\t\t\tItalian: Star_mario, NAME VIOLTION4, Trespasser, Gabriel, Cougaran\n\t\t\t\t\tJapanese: tomoru1741, httpsnet, namu_namu, aaa_second, another_sky, pockymouse, Interactive\n\t\t\t\t\tDutch: brickswizard, Ryobagyatt-bloxd, MONKE, Thijssiee, Zethal_\n\t\t\t\t\tPortuguese: Da59Gigas, kilmepls, coding.cannoli\n\t\t\t\t\tPortuguese (Brazil): vinivieira, Muffinscott, pompom, kilmepls, noselastic, icyrlq, tokachiri\n\t\t\t\t\tRussian: Ryno2024, FOG_Batman17_WM, Bush, imlaggingbad, NahBro, Riddle, timofeycacti\n\t\t\t\t\tTamil: heheboi420, Tridentify\n\t\t\t\t\tTurkish: 1qayesy, iharqv, FOG_Batman17_WM, aryosta\n\t\t\t\t\tVietnamese: andye_da_Grass, that_asian_guy, ckn, Bready, Appa\n\t\t\t\t\tChinese (Simplified): AQLI, KHROTU, G2Lighter, Always yxZ, Baklava, Ender_, \u03c4Sean\ud83c\udde8\ud83c\uddf3\u03c4, ACreativeGoddess\n\t\t\t\t\tChinese (Traditional): AQLI, hkxd123, Jas_Mine_, Axolotl_Fox, happygamer, immortal, Idolized, Huh?\n\t\t\t\t\tUkrainian: xnutella, Ryno2024, shadow cat, Riddle\n\t\t\t\t\tPolish: PKcomander, ashxlek, tokachiri, LSVJ, 3ndii1337\n\t\t\t\t\tKorean: bobuk, Interactive\n\n\n\t\t\t\t\tMisc:\n\t\t\t\t\tMonogram font - https://datagoblin.itch.io/monogram\n\t\t\t\t\tTreasure Chests - DanSevenStar.xyz - treasure-chest-pixel-art-animation - accessible on opengameart\n\t\t\t\t\tTouch scroll icon created by Those Icons - accessible on Flaticon in the free-icons category under the "scroll" name\n\t\t\t\t\tThis product makes use of GeoLite2 data created by MaxMind, available from https://www.maxmind.com\n\t\t\t\t\t']
-          })
-        },
-        bloxdIngameRules: {
-          title: ee("homePage:bloxdIngameRules"),
-          content: (0, ge.jsxs)(ge.Fragment, {
-            children: [(0, ge.jsx)("div", {
-              className: "BloxdInformationHeader FullyFancyText",
-              children: ee("homePage:bloxdIngameRules")
-            }), "\n\t\t\t\t\t1. Be respectful of others.\n\n\t\t\t\t\t2. Don't harass or bully other players.\n\n\t\t\t\t\t3. Discriminatory jokes and hate speech (attacks on an individual or group based on their race, ethnicity, national origin, sex, gender, sexual orientation, religious affiliation, or disabilities) is not allowed.\n\n\t\t\t\t\t4. Cursing is not allowed, avoiding the swear filter is not allowed.\n\n\t\t\t\t\t5. Spamming is not allowed in any form.\n\n\t\t\t\t\t6. Don't post links.\n\n\t\t\t\t\t7. Don't do anything NSFW related or sexually suggestive.\n\n\t\t\t\t\t8. Online dating is not allowed.\n\n\t\t\t\t\t9. Don't use any offensive/inappropriate names.\n\n\t\t\t\t\t10. Don't impersonate staff or developers. This can include players if the player is clearly trying to impersonate you.\n\n\t\t\t\t\t11. No Hacking/Cheating/Autoclicking. Some clicking techniques such as drag clicking can be detected as autoclicking. Be careful using these techniques, if you are banned for autoclicking, you will not be unbanned.\n\n\t\t\t\t\t12. Creating, sharing, or using bloxd userscripts, extensions or other modifications is not allowed.\n\n\t\t\t\t\t13. Don't create boards/signs with inappropriate text.\n\n\t\t\t\t\t14. Don't create worlds lobbies for inappropriate purposes.\n\n\t\t\t\t\t15. Don't evade mutes or bans using alt accounts. Doing so will result in more action against your main account.\n\n\t\t\t\t\t16. Don't exploit duplication bugs. If you discover a serverside way to duplicate items, e.g.: the duped items stay when you leave and rejoin, then please carefully follow all the instructions in our Security Exploit Bounty Program.\n\n\t\t\t\t\t17. Don't trade ingame items for gift purchases (e.g. superrank).\n\t\t\t\t\t\n\t\t\t\t\t18. Advocating for or encouraging any of the above rule breaking is not allowed.\n\t\t\t\t"]
-          })
-        },
-        privacyPolicy: {
-          title: ee("homePage:privacyPolicy"),
-          content: (0, ge.jsx)(fe.Suspense, {
-            fallback: null,
-            children: (0, ge.jsx)(Ue, {})
-          })
-        },
-        termsOfService: {
-          title: ee("homePage:termsOfService"),
-          content: (0, ge.jsx)(fe.Suspense, {
-            fallback: null,
-            children: (0, ge.jsx)(Ke, {})
-          })
-        },
-        securityExploitBounties: {
-          title: ee("homePage:securityExploitBounties"),
-          content: (0, ge.jsx)(ke, {})
-        }
-      };
-      return (0, ge.jsxs)("div", {
-        className: "BloxdInformation",
-        children: [(0, ge.jsxs)("div", {
-          className: "BloxdInformationSectionList",
-          children: [Object.keys(ie).map((Be => (0, ge.jsx)(Ne.S, {
-            active: Me === Be,
-            onClick: () => {
-              Pe(Be)
-            },
-            children: ee(ie[Be].title)
-          }, Be))), Ee.featureFlags.usePartnerLinks && (0, ge.jsx)(ge.Fragment, {
-            children: (0, ge.jsxs)(Ne.S, {
-              onClick: () => {
-                window.open("https://www.crazygames.com/c/io")
-              },
-              children: [(0, ge.jsx)(Fe.c, {
-                name: "arrow-up-right-from-square"
-              }), " Crazy Games"]
-            })
-          })]
-        }), (0, ge.jsx)("div", {
-          className: "BloxdInformationContentWrapper",
-          children: ie[Me].content
-        }), (0, ge.jsxs)("div", {
-          className: "BloxdInformationText",
-          children: ["SiteUsed: ", Qe.siteUsed, " | SubSiteUsed: ", Qe.subsiteUsed]
-        })]
-      })
+    function yt(rr, Lr, tr) {
+      const pr = rr.FN(66, Lr, 4);
+      if (pr < 0) return !1;
+      return rr.view.setUint8(pr + 0, tr), !0
+    }
+
+    function qt(rr, Lr, tr) {
+      const pr = rr.FN(67, Lr, 4);
+      if (pr < 0) return !1;
+      return rr.view.setUint32(pr + 0, tr, !0), !0
+    }
+
+    function Bt(rr, Lr, tr) {
+      const pr = rr.FN(68, Lr, 4);
+      if (pr < 0) return !1;
+      return rr.view.setUint8(pr + 0, tr), !0
+    }
+
+    function et(rr, Lr, tr, pr) {
+      const sr = rr.FN(69, Lr, 4 + pr.length);
+      if (sr < 0) return !1;
+      const Kr = rr.view;
+      return Kr.setUint8(sr + 0, tr), Nt(Kr).set(pr, Kr.byteOffset + sr + 4), !0
+    }
+
+    function Zt(rr, Lr, tr, pr, sr) {
+      const Kr = rr.FN(128, Lr, 4 + sr.length);
+      if (Kr < 0) return !1;
+      const Cr = rr.view;
+      return Cr.setUint8(Kr + 0, tr), Cr.setUint16(Kr + 2, pr, !0), Nt(Cr).set(sr, Cr.byteOffset + Kr + 4), !0
+    }
+
+    function vt(rr, Lr, tr) {
+      const pr = rr.FN(131, Lr, 4);
+      if (pr < 0) return !1;
+      return rr.view.setInt32(pr + 0, tr, !0), !0
+    }
+
+    function wt(rr, Lr, tr) {
+      const pr = rr.FN(132, Lr, 4);
+      if (pr < 0) return !1;
+      return rr.view.setUint32(pr + 0, tr, !0), !0
+    }
+
+    function xt(rr, Lr, tr) {
+      const pr = rr.FN(133, Lr, 4);
+      if (pr < 0) return !1;
+      return rr.view.setUint32(pr + 0, tr, !0), !0
+    }
+
+    function jt(rr, Lr, tr) {
+      const pr = rr.FN(144, Lr, 4);
+      if (pr < 0) return !1;
+      return rr.view.setUint8(pr + 0, tr), !0
+    }
+
+    function gt(rr, Lr, tr, pr, sr) {
+      const Kr = rr.FN(145, Lr, 12);
+      if (Kr < 0) return !1;
+      const Cr = rr.view;
+      return Cr.setInt32(Kr + 0, tr, !0), Cr.setInt32(Kr + 4, pr, !0), Cr.setInt32(Kr + 8, sr, !0), !0
+    }
+
+    function ct(rr, Lr, tr, pr) {
+      const sr = rr.FN(256, Lr, 4 + pr.length);
+      if (sr < 0) return !1;
+      const Kr = rr.view;
+      return Kr.setUint16(sr + 0, tr, !0), Nt(Kr).set(pr, Kr.byteOffset + sr + 4), !0
+    }
+
+    function lt(rr, Lr, tr) {
+      const pr = rr.FN(258, Lr, 4);
+      if (pr < 0) return !1;
+      return rr.view.setUint8(pr + 0, tr), !0
+    }
+
+    function ft(rr, Lr, tr, pr, sr, Kr, Cr, br, kr) {
+      const Sr = rr.FN(320, Lr, 48 + kr.length);
+      if (Sr < 0) return !1;
+      const Rr = rr.view;
+      Rr.setUint32(Sr + 0, tr, !0), Rr.setUint16(Sr + 4, pr, !0), Rr.setUint16(Sr + 6, sr, !0), Rr.setUint32(Sr + 8, Kr, !0);
+      for (let Nr = 0; Nr < 3; Nr++) Rr.setFloat64(Sr + 12 + 8 * Nr, Cr[Nr], !0);
+      for (let Nr = 0; Nr < 3; Nr++) Rr.setFloat32(Sr + 36 + 4 * Nr, br[Nr], !0);
+      return Nt(Rr).set(kr, Rr.byteOffset + Sr + 48), !0
+    }
+
+    function ut(rr, Lr, tr, pr, sr, Kr, Cr, br, kr) {
+      const Sr = rr.FN(321, Lr, 48 + kr.length);
+      if (Sr < 0) return !1;
+      const Rr = rr.view;
+      Rr.setUint32(Sr + 0, tr, !0), Rr.setInt32(Sr + 4, pr, !0), Rr.setUint16(Sr + 8, sr, !0), Rr.setUint16(Sr + 10, Kr, !0);
+      for (let Nr = 0; Nr < 3; Nr++) Rr.setFloat64(Sr + 12 + 8 * Nr, Cr[Nr], !0);
+      for (let Nr = 0; Nr < 3; Nr++) Rr.setFloat32(Sr + 36 + 4 * Nr, br[Nr], !0);
+      return Nt(Rr).set(kr, Rr.byteOffset + Sr + 48), !0
+    }
+
+    function Ht(rr, Lr, tr, pr, sr, Kr, Cr) {
+      const br = rr.FN(322, Lr, 44 + Cr.length);
+      if (br < 0) return !1;
+      const kr = rr.view;
+      kr.setUint32(br + 0, tr, !0), kr.setUint32(br + 4, pr, !0);
+      for (let Sr = 0; Sr < 3; Sr++) kr.setFloat64(br + 8 + 8 * Sr, sr[Sr], !0);
+      for (let Sr = 0; Sr < 3; Sr++) kr.setFloat32(br + 32 + 4 * Sr, Kr[Sr], !0);
+      return Nt(kr).set(Cr, kr.byteOffset + br + 44), !0
+    }
+
+    function Et(rr, Lr, tr) {
+      const pr = rr.FN(323, Lr, 4);
+      if (pr < 0) return !1;
+      return rr.view.setUint32(pr + 0, tr, !0), !0
+    }
+
+    function Yt(rr, Lr, tr, pr, sr, Kr) {
+      const Cr = rr.FN(324, Lr, 32 + Kr.length);
+      if (Cr < 0) return !1;
+      const br = rr.view;
+      br.setUint32(Cr + 0, tr, !0), br.setUint32(Cr + 4, pr, !0);
+      for (let kr = 0; kr < 3; kr++) br.setFloat64(Cr + 8 + 8 * kr, sr[kr], !0);
+      return Nt(br).set(Kr, br.byteOffset + Cr + 32), !0
+    }
+
+    function Ft(rr, Lr) {
+      return !(rr.FN(325, Lr, 0) < 0)
+    }
+
+    function it(rr, Lr, tr, pr, sr, Kr) {
+      const Cr = rr.FN(384, Lr, 16);
+      if (Cr < 0) return !1;
+      const br = rr.view;
+      return br.setUint32(Cr + 0, tr, !0), br.setUint32(Cr + 4, pr, !0), br.setFloat32(Cr + 8, sr, !0), br.setFloat32(Cr + 12, Kr, !0), !0
+    }
+
+    function nt(rr, Lr, tr, pr, sr, Kr, Cr) {
+      const br = rr.FN(385, Lr, 36 + Cr.length);
+      if (br < 0) return !1;
+      const kr = rr.view;
+      kr.setUint32(br + 0, tr, !0), kr.setUint32(br + 4, pr, !0);
+      for (let Sr = 0; Sr < 3; Sr++) kr.setFloat64(br + 8 + 8 * Sr, sr[Sr], !0);
+      return kr.setUint32(br + 32, Kr, !0), Nt(kr).set(Cr, kr.byteOffset + br + 36), !0
+    }
+
+    function Dt(rr, Lr, tr, pr, sr, Kr, Cr, br, kr) {
+      const Sr = rr.FN(386, Lr, 56 + kr.length);
+      if (Sr < 0) return !1;
+      const Rr = rr.view;
+      Rr.setUint32(Sr + 0, tr, !0), Rr.setUint8(Sr + 4, pr);
+      for (let Nr = 0; Nr < 4; Nr++) Rr.setFloat32(Sr + 8 + 4 * Nr, sr[Nr], !0);
+      for (let Nr = 0; Nr < 3; Nr++) Rr.setFloat64(Sr + 24 + 8 * Nr, Kr[Nr], !0);
+      return Rr.setUint32(Sr + 48, Cr, !0), Rr.setUint32(Sr + 52, br, !0), Nt(Rr).set(kr, Rr.byteOffset + Sr + 56), !0
+    }
+
+    function Tt(rr, Lr, tr, pr, sr, Kr, Cr, br, kr) {
+      const Sr = rr.FN(387, Lr, 56);
+      if (Sr < 0) return !1;
+      const Rr = rr.view;
+      Rr.setUint32(Sr + 0, tr, !0), Rr.setUint16(Sr + 4, pr, !0), Rr.setUint8(Sr + 6, sr);
+      for (let Nr = 0; Nr < 3; Nr++) Rr.setFloat64(Sr + 8 + 8 * Nr, Kr[Nr], !0);
+      for (let Nr = 0; Nr < 2; Nr++) Rr.setFloat32(Sr + 32 + 4 * Nr, Cr[Nr], !0);
+      Rr.setFloat32(Sr + 40, br, !0);
+      for (let Nr = 0; Nr < 3; Nr++) Rr.setFloat32(Sr + 44 + 4 * Nr, kr[Nr], !0);
+      return !0
+    }
+
+    function Jt(rr, Lr, tr) {
+      const pr = rr.FN(388, Lr, 4);
+      if (pr < 0) return !1;
+      return rr.view.setUint32(pr + 0, tr, !0), !0
+    }
+
+    function Wt(rr, Lr, tr, pr) {
+      const sr = rr.FN(389, Lr, 8);
+      if (sr < 0) return !1;
+      const Kr = rr.view;
+      return Kr.setInt32(sr + 0, tr, !0), Kr.setFloat32(sr + 4, pr, !0), !0
+    }
+
+    function Pt(rr, Lr, tr, pr) {
+      const sr = rr.FN(390, Lr, 8);
+      if (sr < 0) return !1;
+      const Kr = rr.view;
+      return Kr.setInt32(sr + 0, tr, !0), Kr.setFloat32(sr + 4, pr, !0), !0
+    }
+
+    function ot(rr, Lr, tr, pr, sr, Kr) {
+      const Cr = rr.FN(391, Lr, 12);
+      if (Cr < 0) return !1;
+      const br = rr.view;
+      return br.setFloat32(Cr + 0, tr, !0), br.setFloat32(Cr + 4, pr, !0), br.setUint8(Cr + 8, sr), br.setUint8(Cr + 9, Kr), !0
+    }
+
+    function Ot(rr, Lr, tr) {
+      const pr = rr.FN(392, Lr, 4);
+      if (pr < 0) return !1;
+      return rr.view.setUint32(pr + 0, tr, !0), !0
+    }
+
+    function At(rr, Lr, tr, pr, sr) {
+      const Kr = rr.FN(393, Lr, 12);
+      if (Kr < 0) return !1;
+      const Cr = rr.view;
+      return Cr.setUint32(Kr + 0, tr, !0), Cr.setUint16(Kr + 4, pr, !0), Cr.setFloat32(Kr + 8, sr, !0), !0
+    }
+
+    function dt(rr, Lr, tr, pr, sr, Kr, Cr, br, kr, Sr, Rr, Nr) {
+      const yr = rr.FN(394, Lr, 56 + Nr.length);
+      if (yr < 0) return !1;
+      const qr = rr.view;
+      qr.setUint32(yr + 0, tr, !0), qr.setUint16(yr + 4, pr, !0), qr.setUint8(yr + 6, sr), qr.setUint8(yr + 7, Kr);
+      for (let Br = 0; Br < 3; Br++) qr.setFloat64(yr + 8 + 8 * Br, Cr[Br], !0);
+      qr.setFloat32(yr + 32, br, !0), qr.setInt32(yr + 36, kr, !0);
+      for (let Br = 0; Br < 3; Br++) qr.setFloat32(yr + 40 + 4 * Br, Sr[Br], !0);
+      return qr.setFloat32(yr + 52, Rr, !0), Nt(qr).set(Nr, qr.byteOffset + yr + 56), !0
+    }
+
+    function It(rr, Lr, tr) {
+      const pr = rr.FN(398, Lr, 4);
+      if (pr < 0) return !1;
+      return rr.view.setUint32(pr + 0, tr, !0), !0
+    }
+
+    function Xt(rr, Lr, tr, pr, sr) {
+      const Kr = rr.FN(399, Lr, 12);
+      if (Kr < 0) return !1;
+      const Cr = rr.view;
+      return Cr.setUint32(Kr + 0, tr, !0), Cr.setUint32(Kr + 4, pr, !0), Cr.setFloat32(Kr + 8, sr, !0), !0
+    }
+
+    function Mt(rr, Lr, tr) {
+      const pr = rr.FN(448, Lr, 4);
+      if (pr < 0) return !1;
+      return rr.view.setFloat32(pr + 0, tr, !0), !0
+    }
+
+    function ht(rr, Lr, tr, pr) {
+      const sr = rr.FN(450, Lr, 12);
+      if (sr < 0) return !1;
+      const Kr = rr.view;
+      for (let Cr = 0; Cr < 2; Cr++) Kr.setFloat32(sr + 0 + 4 * Cr, tr[Cr], !0);
+      return Kr.setUint8(sr + 8, pr), !0
+    }
+
+    function mt(rr, Lr, tr, pr) {
+      const sr = rr.FN(452, Lr, 8);
+      if (sr < 0) return !1;
+      const Kr = rr.view;
+      return Kr.setFloat32(sr + 0, tr, !0), Kr.setUint8(sr + 4, pr), !0
+    }
+
+    function Gt(rr, Lr, tr, pr, sr) {
+      const Kr = rr.FN(454, Lr, 4);
+      if (Kr < 0) return !1;
+      const Cr = rr.view;
+      return Cr.setUint8(Kr + 0, tr), Cr.setUint8(Kr + 1, pr), Cr.setUint8(Kr + 2, sr), !0
+    }
+
+    function Qt(rr, Lr, tr, pr) {
+      const sr = rr.FN(455, Lr, 40);
+      if (sr < 0) return !1;
+      const Kr = rr.view;
+      for (let Cr = 0; Cr < 9; Cr++) Kr.setInt32(sr + 0 + 4 * Cr, tr[Cr], !0);
+      return Kr.setUint32(sr + 36, pr, !0), !0
+    }
+
+    function Vt(rr, Lr, tr, pr) {
+      const sr = rr.FN(456, Lr, 8);
+      if (sr < 0) return !1;
+      const Kr = rr.view;
+      return Kr.setFloat32(sr + 0, tr, !0), Kr.setUint8(sr + 4, pr), !0
+    }
+
+    function zt(rr, Lr, tr, pr, sr) {
+      const Kr = rr.FN(457, Lr, 16);
+      if (Kr < 0) return !1;
+      const Cr = rr.view;
+      for (let br = 0; br < 3; br++) Cr.setInt32(Kr + 0 + 4 * br, tr[br], !0);
+      for (let br = 0; br < 3; br++) Cr.setInt8(Kr + 12 + 1 * br, pr[br]);
+      return Cr.setUint8(Kr + 15, sr), !0
+    }
+
+    function Ut(rr, Lr, tr, pr) {
+      const sr = rr.FN(458, Lr, 16);
+      if (sr < 0) return !1;
+      const Kr = rr.view;
+      for (let Cr = 0; Cr < 3; Cr++) Kr.setFloat32(sr + 0 + 4 * Cr, tr[Cr], !0);
+      return Kr.setFloat32(sr + 12, pr, !0), !0
+    }
+
+    function rp(rr, Lr, tr, pr) {
+      const sr = rr.FN(530, Lr, 4 + pr.length);
+      if (sr < 0) return !1;
+      const Kr = rr.view;
+      return Kr.setUint8(sr + 0, tr), Nt(Kr).set(pr, Kr.byteOffset + sr + 4), !0
+    }
+
+    function Lp(rr, Lr, tr, pr, sr, Kr) {
+      const Cr = rr.FN(531, Lr, 12 + Kr.length);
+      if (Cr < 0) return !1;
+      const br = rr.view;
+      return br.setFloat32(Cr + 0, tr, !0), br.setFloat32(Cr + 4, pr, !0), br.setUint32(Cr + 8, sr, !0), Nt(br).set(Kr, br.byteOffset + Cr + 12), !0
+    }
+
+    function tp(rr, Lr, tr, pr, sr, Kr) {
+      const Cr = rr.FN(532, Lr, 12 + Kr.length);
+      if (Cr < 0) return !1;
+      const br = rr.view;
+      return br.setInt32(Cr + 0, tr, !0), br.setInt32(Cr + 4, pr, !0), br.setUint32(Cr + 8, sr, !0), Nt(br).set(Kr, br.byteOffset + Cr + 12), !0
+    }
+
+    function pp(rr, Lr, tr, pr, sr) {
+      const Kr = rr.FN(533, Lr, 8 + sr.length);
+      if (Kr < 0) return !1;
+      const Cr = rr.view;
+      return Cr.setInt32(Kr + 0, tr, !0), Cr.setInt32(Kr + 4, pr, !0), Nt(Cr).set(sr, Cr.byteOffset + Kr + 8), !0
+    }
+
+    function sp(rr, Lr) {
+      return !(rr.FN(576, Lr, 0) < 0)
+    }
+
+    function Kp(rr, Lr, tr, pr, sr, Kr) {
+      const Cr = rr.FN(577, Lr, 36 + Kr.length);
+      if (Cr < 0) return !1;
+      const br = rr.view;
+      br.setUint8(Cr + 0, tr);
+      for (let kr = 0; kr < 16; kr++) br.setUint8(Cr + 4 + 1 * kr, pr[kr]);
+      for (let kr = 0; kr < 16; kr++) br.setUint8(Cr + 20 + 1 * kr, sr[kr]);
+      return Nt(br).set(Kr, br.byteOffset + Cr + 36), !0
+    }
+
+    function Cp(rr, Lr, tr, pr) {
+      const sr = rr.FN(578, Lr, 4 + pr.length);
+      if (sr < 0) return !1;
+      const Kr = rr.view;
+      return Kr.setUint8(sr + 0, tr), Nt(Kr).set(pr, Kr.byteOffset + sr + 4), !0
+    }
+
+    function bp(rr, Lr, tr, pr, sr, Kr, Cr, br) {
+      const kr = rr.FN(579, Lr, 36);
+      if (kr < 0) return !1;
+      const Sr = rr.view;
+      return Sr.setFloat64(kr + 0, tr, !0), Sr.setFloat64(kr + 8, pr, !0), Sr.setFloat64(kr + 16, sr, !0), Sr.setFloat64(kr + 24, Kr, !0), Sr.setUint16(kr + 32, Cr, !0), Sr.setUint8(kr + 34, br), !0
+    }
+    class kp {
+      constructor(rr, Lr) {
+        this.core = rr, this.afterCall = Lr
+      }
+      canModify(rr, Lr, tr) {
+        const pr = this.core.eCr(rr, Lr, tr);
+        return this.afterCall(), pr
+      }
+      terrainBlocked(rr, Lr, tr, pr, sr) {
+        const Kr = this.core.Wbr(rr, Lr, tr, pr, sr);
+        return this.afterCall(), Kr
+      }
+      rZ(rr, Lr, tr, pr) {
+        const sr = this.core.Wq(rr, Lr, tr, pr);
+        return this.afterCall(), sr
+      }
+      blockData(rr, Lr, tr) {
+        const pr = this.core.qCr(rr, Lr, tr);
+        return this.afterCall(), pr
+      }
+      cameraSweep(rr, Lr, tr, pr, sr, Kr, Cr) {
+        const br = this.core.aCr(rr, Lr, tr, pr, sr, Kr, Cr);
+        return this.afterCall(), br
+      }
+      hasServerTarget(rr) {
+        const Lr = this.core.WCr(rr);
+        return this.afterCall(), Lr
+      }
+      entityInteractable(rr) {
+        const Lr = this.core.FCr(rr);
+        return this.afterCall(), Lr
+      }
+      entityCrouching(rr) {
+        const Lr = this.core.HCr(rr);
+        return this.afterCall(), Lr
+      }
+      entityDrawn(rr) {
+        const Lr = this.core.ECr(rr);
+        return this.afterCall(), Lr
+      }
+      predictServerPosition(rr, Lr, tr, pr) {
+        const sr = this.core.Lbr(rr, Lr, tr, pr);
+        return this.afterCall(), sr
+      }
+      setOtherEntitySetting(rr, Lr, tr) {
+        const pr = this.core.lbr(rr, Lr, tr);
+        return this.afterCall(), pr
+      }
+      entityInfoBatch(rr) {
+        const Lr = this.core.YCr(rr);
+        return this.afterCall(), Lr
+      }
+      entityName(rr) {
+        const Lr = this.core.iCr(rr);
+        return this.afterCall(), Lr
+      }
+      hasEffect(rr, Lr) {
+        const tr = this.core.JCr(rr, Lr);
+        return this.afterCall(), tr
+      }
+      scratchPtr() {
+        const rr = this.core.abr();
+        return this.afterCall(), rr
+      }
+      invSwap(rr, Lr) {
+        const tr = this.core.XCr(rr, Lr);
+        return this.afterCall(), tr
+      }
+      invMove(rr, Lr, tr) {
+        const pr = this.core.ACr(rr, Lr, tr);
+        return this.afterCall(), pr
+      }
+      invQuickMove(rr, Lr, tr, pr) {
+        const sr = this.core.dCr(rr, Lr, tr, pr);
+        return this.afterCall(), sr
+      }
+      invRemove(rr, Lr, tr) {
+        const pr = this.core.ICr(rr, Lr, tr);
+        return this.afterCall(), pr
+      }
+      invEnchant(rr, Lr, tr, pr, sr) {
+        const Kr = this.core.OCr(rr, Lr, tr, pr, sr);
+        return this.afterCall(), Kr
+      }
+      craft(rr, Lr, tr) {
+        const pr = this.core.craft(rr, Lr, tr);
+        return this.afterCall(), pr
+      }
+      salvage(rr, Lr, tr) {
+        const pr = this.core.salvage(rr, Lr, tr);
+        return this.afterCall(), pr
+      }
+      selectSlot(rr) {
+        const Lr = this.core.ebr(rr);
+        return this.afterCall(), Lr
+      }
+      closeChest() {
+        const rr = this.core.ZCr();
+        return this.afterCall(), rr
+      }
+      itemAttributesBatch(rr) {
+        const Lr = this.core.MCr(rr);
+        return this.afterCall(), Lr
+      }
+      itemNames() {
+        const rr = this.core.OJ();
+        return this.afterCall(), rr
+      }
+      blockProps() {
+        const rr = this.core.BCr();
+        return this.afterCall(), rr
+      }
+      itemProps() {
+        const rr = this.core.hCr();
+        return this.afterCall(), rr
+      }
+      salvageRecipe(rr) {
+        const Lr = this.core.Bbr(rr);
+        return this.afterCall(), Lr
+      }
+      craftingView(rr, Lr, tr) {
+        const pr = this.core.jCr(rr, Lr, tr);
+        return this.afterCall(), pr
+      }
+      directorView() {
+        const rr = this.core.fCr();
+        return this.afterCall(), rr
+      }
+      directorDefaultPose() {
+        const rr = this.core.gCr();
+        return this.afterCall(), rr
+      }
+      directorEntity(rr) {
+        const Lr = this.core.cCr(rr);
+        return this.afterCall(), Lr
+      }
+      directorPose(rr, Lr, tr, pr, sr, Kr) {
+        const Cr = this.core.lCr(rr, Lr, tr, pr, sr, Kr);
+        return this.afterCall(), Cr
+      }
+      passTimings(rr) {
+        const Lr = this.core.VCr(rr);
+        return this.afterCall(), Lr
+      }
+      drawCensus() {
+        const rr = this.core.uCr();
+        return this.afterCall(), rr
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

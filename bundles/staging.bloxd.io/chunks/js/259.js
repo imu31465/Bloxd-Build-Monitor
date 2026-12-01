@@ -1,875 +1,905 @@
 export const id = 259;
 export const ids = [259];
 export const modules = {
-  42422: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Be,
-      h: () => fe
+  43579: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => Cr,
+      f: () => Kr
     });
-    const Be = "The world isn't loaded, so no blocks can be seen.",
-      fe = "The world isn't loaded, so nothing in it can be seen."
-  },
-  41683: (ee, Me, Pe) => {
-    function Be(ee) {
-      return !(!ee.lobbyLeaderboardInfo && !ee.lobbyManage)
-    }
-    Pe.d(Me, {
-      e: () => Be
-    })
-  },
-  39265: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => fe,
-      e: () => Be
-    });
-    const Be = 3,
-      fe = {
-        recording: !1,
-        clipping: !1,
-        hasClipBuffer: !1,
-        seconds: 0
-      }
-  },
-  39273: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ee,
-      c: () => fe
-    });
-    let Be = () => null;
+    var pr = tr(2531),
+      sr = tr(1190);
 
-    function fe(ee) {
-      Be = ee
+    function Kr(rr, Lr) {
+      return null !== rr.gameSource && (0, pr.l)(Lr, rr.gameSource)
     }
 
-    function Ee(ee, Me) {
-      return Be(ee, Me)
+    function Cr(rr, Lr) {
+      if (null === rr.gameSource || "" === rr.gameSource || null === Lr) return !0;
+      const tr = (0, sr.g)(Lr) ? (0, sr.m)(Lr) : null;
+      return null !== tr && Kr(rr, tr)
     }
   },
-  43599: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => me,
-      g: () => Ze,
-      j: () => ue,
-      l: () => Oe
+  43551: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => br
     });
-    var Be = Pe(26),
-      fe = Pe(43607),
-      Ee = Pe(38712),
-      Ne = Pe(43609),
-      Qe = Pe(43593),
-      Fe = Pe(43611),
-      ge = Pe(43622);
-
-    function Ue(ee) {
-      var Me, Pe;
-      const Be = (0, Ee.e)();
-      return Be ? null === (Me = (0, fe.b)(Be.api, ee[0], ee[1], ee[2])) || void 0 === Me || null === (Pe = Me.persisted) || void 0 === Pe ? void 0 : Pe.shared : void 0
-    }
-
-    function Ke(ee) {
-      return `${ee[0]},${ee[1]},${ee[2]}`
-    }
-    const ke = new Map;
-    let ie = null,
-      de = 0;
-
-    function me() {
-      return de
-    }
-
-    function Oe(ee) {
-      const Me = null !== ie && ie.key === Ke(ee.pos) ? ie.type : null;
-      if (null === Me) return ee;
-      let Pe = null;
-      if ("Iron" === Me) {
-        const {
-          cachedPasskey: Me,
-          ...Be
-        } = Re(ee.pos);
-        Pe = {
-          iQ: null !== Me && void 0 !== Me ? Me : [0, 0, 0, 0],
-          ...Be
-        }
-      }
-      return {
-        ...ee,
-        type: Me,
-        ironChest: Pe
+    var pr = tr(663),
+      sr = tr(43555),
+      Kr = tr(38473);
+    async function Cr(rr) {
+      const Lr = await (0, sr.i)({
+        Helmet: tr(40201),
+        Chestplate: tr(40203),
+        Gauntlets: tr(40219),
+        Leggings: tr(40212),
+        Boots: tr(40217)
+      } [pr.d[rr]]);
+      try {
+        return (0, Kr.q)(Lr)
+      } finally {
+        Lr.close()
       }
     }
-
-    function Re(ee) {
-      const Me = Ue(ee),
-        Pe = null === Me || void 0 === Me ? void 0 : Me.ownerDbId,
-        Be = function(ee) {
-          var Me;
-          let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ue(ee);
-          const Be = Ke(ee),
-            fe = ke.get(Be);
-          return fe ? fe.lastOpened < (null !== (Me = null === Pe || void 0 === Pe ? void 0 : Pe.passkeyLastUpdated) && void 0 !== Me ? Me : 0) ? (ke.delete(Be), null) : [...fe.iQ] : null
-        }(ee, Me);
-      return void 0 === Pe ? {
-        cachedPasskey: Be
-      } : {
-        ownerDbId: Pe,
-        cachedPasskey: Be
-      }
-    }(0, ge.j)(Ne.b, (ee => {
-      const Me = (0, Fe.g)(Ne.b, ee);
-      if (!(0, Fe.e)(Me) || Me.hB) return;
-      if (de++, !Me.zB || null === Me.jB) return void(ie = null);
-      const Pe = Ke(Me.jB);
-      ie = {
-        key: Pe,
-        type: Me.cB
-      }, null !== Me.sB && ke.set(Pe, {
-        iQ: [...Me.sB],
-        lastOpened: Date.now()
-      })
-    })), (0, ge.f)((() => {
-      ke.clear(), ie = null, de++
-    })), (0, ge.h)((() => {
-      null !== ie && (ie = null, de++, Be.i.cU("chestToggleFromServer", !1, !0))
-    }));
-    const ue = {
-        boardEditRequested: {
-          watch: ee => (0, Be.j)("EditBoard", (Me => {
-            let {
-              pos: Pe
-            } = Me;
-            if (null === Pe) return void ee(null);
-            const Be = (0, Ee.e)(),
-              fe = (0, Ee.k)();
-            Be && fe && ee(fe.readBoardToEdit(Be.api, Be.chunks, Pe))
-          }))
-        },
-        ironChestOpenRequested: {
-          watch: ee => (0, Be.j)("OpenIronChest", (Me => {
-            let {
-              pos: Pe
-            } = Me;
-            ee(function(ee) {
-              return {
-                pos: ee,
-                ...Re(ee)
-              }
-            }(Pe))
-          }))
-        }
-      },
-      Ze = {
-        writeOnBoard(ee) {
-          var Me;
-          let {
-            pos: Pe,
-            text: Be,
-            LN: fe,
-            textSize: Ne
-          } = ee;
-          null === (Me = (0, Ee.e)()) || void 0 === Me || Me.send(Qe.c.UpdateBoard, (0, Qe.Q)({
-            VN: Pe,
-            yN: Be,
-            LN: fe,
-            CN: Ne
-          }))
-        },
-        writeBook(ee) {
-          var Me;
-          let {
-            pages: Pe,
-            title: Be,
-            published: fe
-          } = ee;
-          null === (Me = (0, Ee.e)()) || void 0 === Me || Me.send(Qe.c.UpdateBook, (0, Qe.S)({
-            wN: Pe,
-            JN: Be,
-            XN: fe
-          }))
-        },
-        writeNameTag(ee) {
-          var Me;
-          null === (Me = (0, Ee.e)()) || void 0 === Me || Me.send(Qe.c.UpdateNameTag, ee)
-        },
-        setCustomLobbyBlock(ee) {
-          let {
-            pos: Me,
-            blockName: Pe
-          } = ee;
-          const Be = (0, Ee.k)(),
-            fe = (0, Ee.e)();
-          Be && fe && fe.send(Qe.c.SetCustomLobbyBlock, (0, Qe.A)({
-            bQ: Be.blockIdOf(Pe),
-            DQ: Me
-          }))
-        }
-      }
-  },
-  43627: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Fe,
-      f: () => Ne,
-      j: () => Qe
-    });
-    var Be = Pe(43585),
-      fe = Pe(5934),
-      Ee = Pe(38712);
-
-    function Ne() {
-      var ee;
-      const Me = null === (ee = (0, Ee.e)()) || void 0 === ee ? void 0 : ee.api.localId;
-      return void 0 === Me || Me === Be.Tc ? null : String(Me)
-    }
-
-    function Qe(ee) {
-      const Me = (0, Ee.e)();
-      if (null !== Me) return ee(Me);
-      let Pe = null;
-      const Be = (0, fe.o)((() => {
-        const Me = (0, Ee.e)();
-        null !== Me && null === Pe && (Be(), Pe = ee(Me))
-      }));
-      return () => {
-        var ee;
-        Be(), null === (ee = Pe) || void 0 === ee || ee()
-      }
-    }
-
-    function Fe(ee, Me, Pe) {
-      return {
-        current: () => {
-          const Pe = (0, Ee.e)();
-          return null === Pe ? Me : ee(Pe)()
-        },
-        watch: Me => Qe((Be => {
-          const fe = ee(Be);
-          let Ee = fe();
-          return Me(Ee), Pe((() => {
-            const ee = fe();
-            ee !== Ee && (Ee = ee, Me(ee))
-          }))
-        }))
-      }
-    }
-  },
-  43625: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => ge
-    });
-    var Be = Pe(38712),
-      fe = Pe(43627),
-      Ee = Pe(43634);
-
-    function Ne() {
-      var ee, Me;
-      return null !== (ee = null === (Me = (0, Be.e)()) || void 0 === Me ? void 0 : Me.itemBridgeSources) && void 0 !== ee ? ee : Ee.c
-    }
-
-    function Qe(ee) {
-      return {
-        current: () => Ne().states[ee].current(),
-        watch: Me => (0, fe.j)((Pe => {
-          const Be = Pe.itemBridgeSources.states[ee];
-          return Me(Be.current()), Be.watch(Me)
-        }))
-      }
-    }
-
-    function Fe(ee) {
-      return {
-        watch: Me => (0, fe.j)((Pe => Pe.itemBridgeSources.events[ee].watch(Me)))
-      }
-    }
-    const ge = {
-      states: {
-        inventory: Qe("inventory"),
-        hotbar: Qe("hotbar"),
-        crafting: Qe("crafting"),
-        heldItemAim: Qe("heldItemAim")
-      },
-      events: {
-        hotbarSlotRequested: Fe("hotbarSlotRequested"),
-        hotbarScrolled: Fe("hotbarScrolled"),
-        numberKeyPressed: Fe("numberKeyPressed"),
-        inventoryDropRequested: Fe("inventoryDropRequested"),
-        chestToggled: Fe("chestToggled"),
-        chestRefreshed: Fe("chestRefreshed"),
-        inventorySynced: Fe("inventorySynced"),
-        enchantingTableOpened: Fe("enchantingTableOpened")
-      },
-      commands: {
-        selectHotbarSlot: ee => Ne().commands.selectHotbarSlot(ee),
-        removeInventoryItem: ee => Ne().commands.removeInventoryItem(ee),
-        swapInventorySlots: ee => Ne().commands.swapInventorySlots(ee),
-        moveInventoryItem: ee => Ne().commands.moveInventoryItem(ee),
-        quickMoveInventoryItem: ee => Ne().commands.quickMoveInventoryItem(ee),
-        closeChest: ee => Ne().commands.closeChest(ee),
-        focusCrafting: ee => Ne().commands.focusCrafting(ee),
-        craftRecipe: ee => Ne().commands.craftRecipe(ee),
-        salvageItem: ee => Ne().commands.salvageItem(ee),
-        enchantItem: ee => Ne().commands.enchantItem(ee)
-      },
-      queries: {
-        enchantingOffer: ee => Ne().queries.enchantingOffer(ee)
-      }
-    }
-  },
-  43634: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => Fe
-    });
-    var Be = Pe(42422),
-      fe = Pe(39265);
-
-    function Ee(ee) {
-      return {
-        current: () => ee,
-        watch: () => () => {}
-      }
-    }
-
-    function Ne() {}
-    const Qe = Object.freeze([0, 0, 0]),
-      Fe = {
-        states: {
-          health: Ee({
-            health: null,
-            maxHealth: null,
-            shield: null,
-            maxShield: null
-          }),
-          inventory: Ee({
-            player: [],
-            chestOrCreative: [],
-            chest: null,
-            creative: !1,
-            selectedSlot: 0,
-            freeSlots: 0
-          }),
-          hotbar: Ee({
-            items: [],
-            ammo: 0,
-            selectedSlot: null
-          }),
-          stationItems: Ee({
-            enchantable: {},
-            salvageable: {}
-          }),
-          itemInfo: Ee({}),
-          creativeVisibility: Ee({
-            publicLobby: !1,
-            shownInGame: {}
-          }),
-          aura: Ee(null),
-          heldItemAim: Ee({
-            gun: !1,
-            aimable: !1,
-            chargeName: null
-          }),
-          crouching: Ee(!1),
-          gliderBoostFuel: Ee(0),
-          flight: Ee({
-            canFly: !1,
-            flying: !1
-          }),
-          crafting: Ee({
-            focus: null,
-            recipes: [],
-            detail: null
-          }),
-          players: Ee({
-            ids: [],
-            byId: {},
-            localId: null
-          }),
-          lobbyLeaderboardRows: Ee({}),
-          fullInventory: Ee(!1),
-          crosshairTarget: Ee({
-            interactPrompt: null,
-            blockText: null,
-            neededTool: null
-          }),
-          localPlayerAlive: Ee(!0),
-          freeCamera: Ee({
-            allowed: !1,
-            movesFly: !1
-          }),
-          replay: Ee(null),
-          replayEdits: Ee(null),
-          replayRecorder: Ee(fe.b),
-          replayVideoExporting: Ee(!1)
-        },
-        events: {
-          hotbarSlotRequested: {
-            watch: () => () => {}
-          },
-          hotbarScrolled: {
-            watch: () => () => {}
-          },
-          hotbarDropRequested: {
-            watch: () => () => {}
-          },
-          inventoryDropRequested: {
-            watch: () => () => {}
-          },
-          numberKeyPressed: {
-            watch: () => () => {}
-          },
-          chestToggled: {
-            watch: () => () => {}
-          },
-          chestRefreshed: {
-            watch: () => () => {}
-          },
-          inventorySynced: {
-            watch: () => () => {}
-          },
-          enchantingTableOpened: {
-            watch: () => () => {}
-          },
-          cosmeticsUpdated: {
-            watch: () => () => {}
-          },
-          shotDamageToShow: {
-            watch: () => () => {}
-          },
-          boardEditRequested: {
-            watch: () => () => {}
-          },
-          kill: {
-            watch: () => () => {}
-          },
-          chatReceived: {
-            watch: () => () => {}
-          },
-          chatRemoved: {
-            watch: () => () => {}
-          },
-          ironChestOpenRequested: {
-            watch: () => () => {}
-          },
-          localEffectUpdated: {
-            watch: () => () => {}
-          },
-          localPlayerAliveSet: {
-            watch: () => () => {}
-          },
-          replayUiActionRequested: {
-            watch: () => () => {}
-          },
-          replayViewerRequested: {
-            watch: () => () => {}
-          }
-        },
-        commands: {
-          selectHotbarSlot: Ne,
-          removeInventoryItem: () => !1,
-          swapInventorySlots: () => !1,
-          moveInventoryItem: () => !1,
-          quickMoveInventoryItem: () => null,
-          closeChest: Ne,
-          setInventoryOpen: Ne,
-          changeIronChestPasskey: Ne,
-          dragReplayCamera: Ne,
-          applyTemporaryThirdPerson: Ne,
-          holdEmoteWheel: Ne,
-          recordFlyingMiddleText: Ne,
-          focusCrafting: Ne,
-          craftRecipe: () => ({
-            JQ: 0,
-            dN: null,
-            amountAddedToSlot: 0
-          }),
-          salvageItem: () => !1,
-          enchantItem: Ne,
-          setShopOpen: Ne,
-          buyShopItem: Ne,
-          lobbyManage: Ne,
-          sendChatMessage: () => !1,
-          ignorePlayer: Ne,
-          reportPlayer: Ne,
-          reportWorldCodeChat: Ne,
-          requestDiscordReportKey: Ne,
-          reportLobbyOrGame: Ne,
-          playEmote: Ne,
-          updateMyCosmetic: Ne,
-          writeOnBoard: Ne,
-          writeBook: Ne,
-          writeNameTag: Ne,
-          setCustomLobbyBlock: Ne,
-          openIronChest: Ne,
-          sendCodeCollab: Ne,
-          clickCodeBlock: Ne,
-          bindCustomButtonKeys: Ne,
-          pressCustomButton: Ne,
-          moveReplayFreecam: Ne,
-          holdReplayFreecamVertical: Ne,
-          respawn: Ne,
-          wakeUp: Ne,
-          requestLeaderboard: Ne,
-          completeTask: Ne,
-          setServerCookie: Ne,
-          achievementRequest: Ne,
-          answerUiRequest: Ne,
-          chooseRewardedAd: Ne,
-          setCameraZoom: Ne,
-          setFreeCameraMovesFly: Ne,
-          setBlockHighlight: Ne,
-          setCrosshairInteractPrompt: Ne,
-          setLookSensitivity: Ne,
-          replayAction: Ne,
-          setReplayPlaying: Ne,
-          seekReplay: Ne,
-          setReplayCameraMode: Ne,
-          syncReplayCameraMode: Ne,
-          setReplayCameraKeyframe: Ne,
-          moveReplayCameraKeyframe: Ne,
-          deleteReplayCameraKeyframes: Ne,
-          setReplayPlaybackMark: Ne,
-          cropReplay: () => !1,
-          holdReplayForShaderPackFailure: Ne,
-          exportReplayVideo: Ne,
-          toggleRecording: Ne,
-          saveClip: Ne,
-          setRecorderPrefs: Ne,
-          setReplayViewerOpen: Ne
-        },
-        queries: {
-          enchantingOffer: () => ({
-            perks: [],
-            options: []
-          }),
-          worldCodeAiChunk: () => Be.d,
-          worldCodeAiGameState: () => Be.h
-        },
-        lookups: {
-          localPos: () => Qe,
-          targetedBlockPos: () => null,
-          blockAtViewPoint: () => null,
-          momentumFrac: () => 0,
-          screenPos: () => ({
-            x: 0,
-            y: 0
-          }),
-          cameraZoom: () => 0,
-          freeCameraPos: () => null,
-          blocksStandingOn: () => [],
-          dropAhead: () => !1,
-          replayCamera: () => null,
-          leaveGameReloadsPage: () => !1,
-          codeBlockClickable: () => !1
-        }
-      }
-  },
-  43587: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => ve,
-      g: () => be,
-      j: () => ne,
-      k: () => De,
-      l: () => re
-    });
-    var Be = Pe(41829),
-      fe = Pe(1394),
-      Ee = Pe(2293),
-      Ne = Pe(2300),
-      Qe = Pe(4737),
-      Fe = Pe(39273),
-      ge = Pe(1551),
-      Ue = Pe(38712),
-      Ke = Pe(5964),
-      ke = Pe(3501),
-      ie = Pe(43593),
-      de = Pe(43599),
-      me = Pe(43625);
-    let Oe = null;
-
-    function Re(ee) {
-      const Me = new Map,
-        Pe = Pe => {
-          if ("string" !== typeof Pe) return;
-          let Be = Me.get(Pe);
-          return void 0 === Be && (Be = ee(Pe), void 0 !== Be && Me.set(Pe, Be)), Be
-        };
-      return new Proxy({}, {
-        get: (ee, Me) => Pe(Me),
-        has: (ee, Me) => void 0 !== Pe(Me)
-      })
-    }
-
-    function ue(ee) {
-      const Me = (0, Qe.e)(ee);
-      return void 0 !== Me && (0, Qe.h)(Me) === ee
-    }
-
-    function Ze(ee) {
-      var Me;
-      const Pe = null === (Me = (0, Ue.e)()) || void 0 === Me ? void 0 : Me.tables;
-      if (void 0 === Pe || !ue(ee)) return;
-      const Be = {
-          displayName: Pe.getDisplayName(ee)
-        },
-        fe = Pe.getItemStat(ee, "description");
-      void 0 !== fe && null !== fe && (Be.description = fe);
-      const {
-        rootName: Ee
-      } = Pe.getMetaInfo(ee);
-      Ee !== ee && (Be.rootName = Ee);
-      const Ne = Pe.getItemStat(ee, "armourReduction");
-      return void 0 !== Ne && null !== Ne && (Be.armourReduction = Ne), Be
-    }(0, Ue.o)((ee => {
-      Oe = ee
-    }));
-    const Se = (0, Ne.g)("DisplayName", "Description");
-
-    function re() {
-      return Boolean(Ee.e.get("useInventory") && Ee.e.get("useFullInventory"))
-    }
-    let Ie = null;
-    const De = {
-        inventory: function() {
-          const ee = me.b.states.inventory;
-          let Me = null;
-          const Pe = ee => {
-            var Pe;
-            return null === ee.chest ? ee : ((null === (Pe = Me) || void 0 === Pe ? void 0 : Pe.from) === ee && Me.chestVersion === (0, de.e)() || (Me = {
-              from: ee,
-              chestVersion: (0, de.e)(),
-              view: {
-                ...ee,
-                chest: (0, de.l)(ee.chest)
-              }
-            }), Me.view)
-          };
-          return {
-            current: () => Pe(ee.current()),
-            watch: Me => ee.watch((ee => {
-              Me(Pe(ee))
-            }))
-          }
-        }(),
-        crafting: me.b.states.crafting,
-        stationItems: {
-          current() {
-            var ee;
-            return (null === (ee = Ie) || void 0 === ee ? void 0 : ee.namesVersion) !== (0, Qe.j)() && (Ie = {
-              namesVersion: (0, Qe.j)(),
-              items: {
-                enchantable: Re((ee => {
-                  const Me = (0, Qe.e)(ee);
-                  return void 0 !== Me && null !== Oe && Oe.enchantmentPerksOf(Me).length > 0 || void 0
-                })),
-                salvageable: Re((ee => !(!ue(ee) || null === (0, Fe.b)(ee)) || void 0))
-              }
-            }), Ie.items
-          },
-          watch: () => () => {}
-        },
-        itemInfo: function() {
-          let ee = null;
-          const Me = () => {
-            var Me;
-            return (null === (Me = ee) || void 0 === Me ? void 0 : Me.namesVersion) !== (0, Qe.j)() && (ee = {
-              namesVersion: (0, Qe.j)(),
-              infos: Re(Ze)
-            }), ee.infos
-          };
-          return {
-            current: Me,
-            watch: Pe => (0, Ne.s)((Be => {
-              Be.some(Se) && (ee = null, Pe(Me()))
-            }))
-          }
-        }(),
-        creativeVisibility: (0, Ne.n)((function() {
-          const ee = {};
-          for (const fe of null !== (Me = null === (Pe = Oe) || void 0 === Pe ? void 0 : Pe.creativeItemIds()) && void 0 !== Me ? Me : []) {
-            var Me, Pe, Ne, Fe;
-            const ge = (0, Qe.h)(fe);
-            if (void 0 === ge) continue;
-            const Ue = null !== (Ne = Ee.e.get((0, Be.e)(ge, "showInCreativeInven"))) && void 0 !== Ne ? Ne : null === (Fe = Oe) || void 0 === Fe ? void 0 : Fe.showInCreativeInvenOf(fe);
-            "boolean" === typeof Ue && (ee[ge] = Ue)
-          }
-          return {
-            publicLobby: (0, fe.C)((0, ge.c)().lobbyName),
-            shownInGame: ee
-          }
-        }), ["connectedGameChanged"], (0, Ne.g)("ShowInCreativeInven")),
-        fullInventory: (0, Ne.n)(re, [], (0, Ne.j)("useInventory", "useFullInventory"))
-      },
-      be = {
-        inventoryDropRequested: me.b.events.inventoryDropRequested,
-        chestToggled: me.b.events.chestToggled,
-        chestRefreshed: me.b.events.chestRefreshed,
-        inventorySynced: me.b.events.inventorySynced,
-        enchantingTableOpened: me.b.events.enchantingTableOpened
-      },
-      ve = {
-        removeInventoryItem: me.b.commands.removeInventoryItem,
-        swapInventorySlots: me.b.commands.swapInventorySlots,
-        moveInventoryItem: me.b.commands.moveInventoryItem,
-        quickMoveInventoryItem: me.b.commands.quickMoveInventoryItem,
-        closeChest: me.b.commands.closeChest,
-        setInventoryOpen(ee) {
-          (0, Ke.h)(ke.A.InventoryOpen, ee ? ke.A.InventoryOpen : 0)
-        },
-        focusCrafting: me.b.commands.focusCrafting,
-        craftRecipe: me.b.commands.craftRecipe,
-        salvageItem: me.b.commands.salvageItem,
-        enchantItem: me.b.commands.enchantItem,
-        changeIronChestPasskey(ee) {
-          var Me;
-          let {
-            pos: Pe,
-            iQ: Be
-          } = ee;
-          null === (Me = (0, Ue.e)()) || void 0 === Me || Me.send(ie.c.ChangeIronChestPasskey, (0, ie.h)({
-            jB: Pe,
-            iQ: Be
-          }))
-        },
-        openIronChest(ee) {
-          var Me;
-          let {
-            pos: Pe,
-            iQ: Be
-          } = ee;
-          null === (Me = (0, Ue.e)()) || void 0 === Me || Me.send(ie.c.OpenIronChest, (0, ie.v)({
-            jB: Pe,
-            iQ: Be
-          }))
-        }
-      },
-      ne = {
-        enchantingOffer: me.b.queries.enchantingOffer
-      }
-  },
-  38676: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Be,
-      g: () => Ue,
-      k: () => Ne,
-      m: () => fe,
-      o: () => Qe,
-      p: () => ge
-    });
-    class Be extends Error {
+    const br = new class {
       constructor() {
-        super(...arguments), this.name = "CoreCorruption"
+        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Cr,
+          Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sr.m;
+        this.decode = rr, this.register = Lr, this.decoded = new Map
       }
-    }
-
-    function fe(ee) {
-      return ee instanceof RangeError && /call stack/i.test(ee.message) || ee instanceof Error && "InternalError" === ee.name && /recursion/i.test(ee.message)
-    }
-    const Ee = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
-
-    function Ne(ee) {
-      var Me;
-      return ee instanceof WebAssembly.RuntimeError || ee instanceof Be || fe(ee) && Ee.test(null !== (Me = ee.stack) && void 0 !== Me ? Me : "")
-    }
-
-    function Qe(ee, Me) {
-      if (Ne(ee)) throw ee;
-      console.error(Me, ee)
-    }
-
-    function Fe(ee, Me, Pe, fe, Ee) {
-      if (Me % fe !== 0 || Me + Pe > ee.byteLength) throw new Be(`${Ee}: ${Pe} bytes at ${Me}, ${fe}-aligned, outside ${ee.byteLength} bytes of memory`)
-    }
-
-    function ge(ee, Me, Pe, Be, fe) {
-      return 0 === Pe ? null : (Fe(Me, Pe, Be * ee.BYTES_PER_ELEMENT, ee.BYTES_PER_ELEMENT, fe), new ee(Me, Pe, Be))
-    }
-
-    function Ue(ee, Me, Pe, Be, fe) {
-      return 0 === Me ? null : (Fe(ee, Me, Pe, Be, fe), new DataView(ee, Me, Pe))
+      warm() {
+        for (let rr = 0; rr < pr.d.length; rr++) this.part(rr).catch((Lr => {
+          console.warn(`The grayscale armour ${pr.d[rr]} image didn't decode ahead of use`, Lr)
+        }))
+      }
+      async load(rr, Lr) {
+        const {
+          width: tr,
+          height: Kr,
+          pixels: Cr
+        } = await this.part(rr), br = new ImageData(function(rr, Lr) {
+          const tr = new Uint8ClampedArray(rr.length);
+          for (let pr = 0; pr < rr.length; pr += 4) tr[pr] = Math.round(rr[pr] * Lr[0] / 255), tr[pr + 1] = Math.round(rr[pr + 1] * Lr[1] / 255), tr[pr + 2] = Math.round(rr[pr + 2] * Lr[2] / 255), tr[pr + 3] = rr[pr + 3];
+          return tr
+        }(Cr, function(rr) {
+          return [rr >>> 16 & 255, rr >>> 8 & 255, 255 & rr]
+        }(Lr)), tr, Kr);
+        let kr;
+        try {
+          kr = await createImageBitmap(br, {
+            premultiplyAlpha: "none",
+            colorSpaceConversion: "none"
+          })
+        } catch (Sr) {
+          throw new sr.e("decode", `grayscale armour ${pr.d[rr]}`, {
+            cause: Sr
+          })
+        }
+        return {
+          id: this.register(kr),
+          width: tr,
+          height: Kr
+        }
+      }
+      part(rr) {
+        const Lr = this.decoded.get(rr);
+        if (void 0 !== Lr) return Lr;
+        const tr = this.decode(rr).catch((Lr => {
+          throw this.decoded.delete(rr), Lr instanceof sr.e ? Lr : new sr.e("decode", `grayscale armour ${pr.d[rr]}`, {
+            cause: Lr
+          })
+        }));
+        return this.decoded.set(rr, tr), tr
+      }
     }
   },
-  38712: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Be,
-      d: () => Re,
-      e: () => me,
-      g: () => Oe,
-      i: () => ke,
-      j: () => ie,
-      k: () => Ue,
-      o: () => Ke,
-      s: () => de
+  43544: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => Cr,
+      g: () => er,
+      j: () => Rr,
+      m: () => Nr,
+      p: () => ar
     });
-    class Be extends Error {
-      constructor(ee) {
-        super(`the join's code did not load: ${ee instanceof Error?ee.message:String(ee)}`, {
-          cause: ee
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === ee || void 0 === ee ? void 0 : ee.request
+    var pr = tr(38463),
+      sr = tr(43551),
+      Kr = tr(43555);
+    const Cr = 396,
+      br = 1,
+      kr = 2,
+      Sr = 3,
+      Rr = {
+        Glb: 1,
+        LifeformAtlas: 2,
+        ArmourAtlas: 3,
+        Cape: 4,
+        GroupAtlas: 5,
+        Particle: 6,
+        AttachmentImage: 7,
+        BlockImage: 8,
+        GreyscaleArmour: 9
+      },
+      Nr = {
+        File: 0,
+        Item: 1
+      },
+      yr = 0,
+      qr = 1,
+      Br = 2;
+
+    function ar(rr) {
+      const Lr = (0, pr.m)();
+      Lr.catch((() => {}));
+      let sr = null;
+      return {
+        glbUrl: rr,
+        lifeformAtlasUrl: async rr => (await Lr).lifeformAtlasUrl(rr),
+        armourAtlasUrl: async () => (await tr.e(250).then((() => tr(36146)))).armourAtlasUrl,
+        capeUrl: async rr => (await Lr).capeUrl(rr),
+        attachmentImageUrl: async rr => (await Lr).attachmentImageUrl(rr),
+        blockImageUrl: async rr => (await Lr).blockImageUrl(rr),
+        groupAtlasUrl: async rr => (await Lr).groupAtlasUrl(rr),
+        particleTextureUrl: async rr => (await Lr).particleTextureUrl(rr),
+        particleItemUrl: async rr => (sr ??= tr.e(48).then((() => tr(55903))).catch((rr => {
+          throw sr = null, rr
+        })), (await sr).particleItemUrl(rr))
       }
     }
-    let fe = null,
-      Ee = null,
-      Ne = null;
-    const Qe = [];
-    let Fe = null;
+    class er {
+      constructor(rr, Lr) {
+        var tr, Cr, br, kr;
+        let Sr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        this.sources = rr, this.onFailure = Lr, this.loading = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.oB = !1, this.load = null !== (tr = Sr.load) && void 0 !== tr ? tr : (rr, Lr, tr) => (0, Kr.l)(rr, Sr.fetchImage, Lr, tr), this.release = null !== (Cr = Sr.release) && void 0 !== Cr ? Cr : Kr.n, this.fetchFile = null !== (br = Sr.fetchFile) && void 0 !== br ? br : rr => (0, pr.i)(rr), this.greyscaleArmour = null !== (kr = Sr.greyscaleArmour) && void 0 !== kr ? kr : sr.d
+      }
+      get waiting() {
+        return this.ready.length
+      }
+      get inFlight() {
+        return this.loading.size
+      }
+      glbWritten(rr, Lr) {
+        this.glbWrittenImages.set(rr, cr(Lr))
+      }
+      glbTaken(rr, Lr) {
+        const tr = this.glbWrittenImages.get(rr);
+        this.glbWrittenImages.delete(rr), Lr && this.setGlbImages(rr, void 0 !== tr && tr.length > 0 ? tr : void 0)
+      }
+      setGlbImages(rr, Lr) {
+        var tr;
+        this.glbTakenCount.set(rr, (null !== (tr = this.glbTakenCount.get(rr)) && void 0 !== tr ? tr : 0) + 1), void 0 === Lr ? this.glbImages.delete(rr) : this.glbImages.set(rr, Lr);
+        const pr = [];
+        for (const {
+            key: sr
+          }
+          of this.loading.values()) sr.kind === Rr.Glb && sr.word === rr && pr.push(sr);
+        for (let sr = this.ready.length - 1; sr >= 0; sr--) {
+          const {
+            key: Lr,
+            id: tr
+          } = this.ready[sr];
+          Lr.kind === Rr.Glb && Lr.word === rr && (this.ready.splice(sr, 1), null !== tr && (this.answered.delete(tr), this.release(tr)), pr.push(Lr))
+        }
+        this.loadAgain(pr)
+      }
+      onEvent(rr) {
+        if (this.oB) return;
+        const Lr = new DataView(rr.buffer, rr.byteOffset, rr.byteLength);
+        for (let tr = 0; tr + 8 <= rr.byteLength; tr += 8) {
+          const rr = Lr.getUint8(tr),
+            pr = Lr.getUint32(tr + 4, !0);
+          if (rr === Sr) {
+            this.answered.delete(pr), this.release(pr);
+            continue
+          }
+          const sr = {
+            kind: Lr.getUint8(tr + 1),
+            index: Lr.getUint8(tr + 2),
+            word: pr
+          };
+          rr === br ? this.want(sr) : rr === kr && this.loading.delete(Zr(sr))
+        }
+      }
+      reload(rr, Lr) {
+        const tr = tr => rr.includes(tr.kind) && (void 0 === Lr || Lr(tr)),
+          pr = new Map;
+        for (const sr of this.answered.values()) tr(sr) && pr.set(Zr(sr), sr);
+        for (const [sr, {
+            key: Kr
+          }] of this.loading) tr(Kr) && pr.set(sr, Kr);
+        this.loadAgain(pr.values())
+      }
+      loadAgain(rr) {
+        for (const Lr of rr) this.loading.delete(Zr(Lr)), this.want(Lr)
+      }
+      drain(rr) {
+        if (null !== rr)
+          for (; this.ready.length > 0;) {
+            if (!rr(Cr, 0, this.ready[0].record)) return;
+            this.ready.shift()
+          }
+      }
+      dispose() {
+        this.oB = !0, this.loading.clear(), this.ready.length = 0;
+        for (const rr of this.answered.keys()) this.release(rr);
+        this.answered.clear()
+      }
+      want(rr) {
+        const Lr = Zr(rr);
+        if (this.loading.has(Lr)) return;
+        const tr = {
+          key: rr
+        };
+        this.loading.set(Lr, tr), this.loadKey(rr).then((pr => {
+          this.oB || this.loading.get(Lr) !== tr ? this.release(pr.id) : (this.loading.delete(Lr), this.answered.set(pr.id, rr), this.ready.push({
+            record: wr(rr, yr, pr),
+            key: rr,
+            id: pr.id
+          }))
+        }), (pr => {
+          if (this.oB || this.loading.get(Lr) !== tr) return;
+          this.loading.delete(Lr), this.onFailure({
+            key: rr,
+            error: pr
+          });
+          const sr = pr instanceof Kr.e && "decode" === pr.stage ? qr : Br;
+          this.ready.push({
+            record: wr(rr, sr, null),
+            key: rr,
+            id: null
+          })
+        }))
+      }
+      async loadKey(rr) {
+        switch (rr.kind) {
+          case Rr.Glb:
+            return this.load(await this.glbImage(rr), "none");
+          case Rr.LifeformAtlas:
+            return this.load(vr(await this.sources.lifeformAtlasUrl(rr.word), rr), "none", !0);
+          case Rr.ArmourAtlas:
+            return this.load(vr(await this.sources.armourAtlasUrl(), rr), "none");
+          case Rr.Cape:
+            return this.load(vr(await this.sources.capeUrl(rr.word), rr), "none");
+          case Rr.AttachmentImage:
+            return this.load(vr(await this.sources.attachmentImageUrl(rr.word), rr), "none");
+          case Rr.GroupAtlas:
+            return this.load(vr(await this.sources.groupAtlasUrl(rr.word), rr), "none");
+          case Rr.BlockImage:
+            return this.load(vr(await this.sources.blockImageUrl(rr.word), rr), "none");
+          case Rr.Particle: {
+            const Lr = await (rr.index === Nr.Item ? this.sources.particleItemUrl(rr.word) : this.sources.particleTextureUrl(rr.word));
+            return this.load(vr(Lr, rr), "flipY")
+          }
+          case Rr.GreyscaleArmour:
+            return this.greyscaleArmour.load(rr.index, rr.word);
+          default:
+            throw new Kr.e("fetch", `image kind ${rr.kind}`, {
+              cause: null
+            })
+        }
+      }
+      async glbImage(rr) {
+        var Lr;
+        let tr = this.glbImages.get(rr.word);
+        if (void 0 === tr) {
+          const Lr = this.glbTakenCount.get(rr.word),
+            pr = vr(await this.sources.glbUrl(rr.word), rr);
+          try {
+            tr = cr(await this.fetchFile(pr))
+          } catch (sr) {
+            throw new Kr.e("fetch", pr, {
+              cause: sr
+            })
+          }
+          this.glbTakenCount.get(rr.word) === Lr && this.glbImages.set(rr.word, tr)
+        }
+        const pr = null === (Lr = tr) || void 0 === Lr ? void 0 : Lr[rr.index];
+        if (!pr) throw new Kr.e("decode", `image ${rr.index} of file ${2147483647&rr.word}`, {
+          cause: null
+        });
+        return pr
+      }
+    }
 
-    function ge(ee, Me) {
+    function Zr(rr) {
+      let {
+        kind: Lr,
+        index: tr,
+        word: pr
+      } = rr;
+      return `${Lr}:${tr}:${pr}`
+    }
+
+    function vr(rr, Lr) {
+      if (null === rr) throw new Kr.e("fetch", `no URL for image ${Zr(Lr)}`, {
+        cause: null
+      });
+      return rr
+    }
+
+    function wr(rr, Lr, tr) {
+      var pr, sr, Kr;
+      const Cr = new Uint8Array(16),
+        br = new DataView(Cr.buffer);
+      return br.setUint8(0, rr.kind), br.setUint8(1, rr.index), br.setUint8(2, Lr), br.setUint32(4, rr.word, !0), br.setUint32(8, null !== (pr = null === tr || void 0 === tr ? void 0 : tr.id) && void 0 !== pr ? pr : 0, !0), br.setUint16(12, Math.min(null !== (sr = null === tr || void 0 === tr ? void 0 : tr.width) && void 0 !== sr ? sr : 0, 65535), !0), br.setUint16(14, Math.min(null !== (Kr = null === tr || void 0 === tr ? void 0 : tr.height) && void 0 !== Kr ? Kr : 0, 65535), !0), Cr
+    }
+    const xr = 1179937895,
+      jr = 1313821514,
+      gr = 5130562;
+
+    function cr(rr) {
+      var Lr;
+      const tr = new DataView(rr.buffer, rr.byteOffset, rr.byteLength);
+      if (rr.byteLength < 20 || tr.getUint32(0, !0) !== xr || tr.getUint32(16, !0) !== jr) return [];
+      let pr, sr = 20 + tr.getUint32(12, !0);
       try {
-        ee(Me)
-      } catch (Pe) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", Pe)
+        pr = JSON.parse((new TextDecoder).decode(rr.subarray(20, sr)))
+      } catch {
+        return []
+      }
+      for (; sr + 8 <= rr.byteLength && tr.getUint32(sr + 4, !0) !== gr;) sr += 8 + tr.getUint32(sr, !0);
+      const Kr = null !== (Lr = pr.images) && void 0 !== Lr ? Lr : [];
+      if (0 === Kr.length || sr + 8 > rr.byteLength) return Kr.map((() => null));
+      const Cr = rr.subarray(sr + 8, Math.min(rr.byteLength, sr + 8 + tr.getUint32(sr, !0)));
+      return Kr.map((rr => {
+        var Lr, tr, sr;
+        const Kr = void 0 === rr.bufferView || null === (Lr = pr.bufferViews) || void 0 === Lr ? void 0 : Lr[rr.bufferView];
+        if (!Kr || 0 !== (null !== (tr = Kr.buffer) && void 0 !== tr ? tr : 0) || void 0 === Kr.byteLength) return null;
+        const br = null !== (sr = Kr.byteOffset) && void 0 !== sr ? sr : 0,
+          kr = br + Kr.byteLength;
+        return kr <= Cr.byteLength ? Cr.slice(br, kr) : null
+      }))
+    }
+  },
+  43563: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => Rr,
+      f: () => Kr,
+      i: () => Nr,
+      m: () => Cr
+    });
+    var pr = tr(43544),
+      sr = tr(38463);
+    const Kr = new class {
+      constructor() {
+        this.page = null, this.session = void 0, this.follower = null, this.isWanted = !1, this.listeners = new Set, this.pageListeners = new Set, this.wantedListeners = new Set
+      }
+      get current() {
+        return void 0 === this.session ? this.page : this.session
+      }
+      setPageFiles(rr) {
+        this.change((() => {
+          this.page = rr
+        }))
+      }
+      setSessionFiles(rr) {
+        const Lr = void 0 !== this.session && void 0 === rr;
+        if (this.change((() => {
+            this.session = rr
+          })), Lr)
+          for (const tr of [...this.pageListeners]) tr()
+      }
+      showsPage() {
+        return void 0 === this.session
+      }
+      onPageShown(rr) {
+        return this.pageListeners.add(rr), () => {
+          this.pageListeners.delete(rr)
+        }
+      }
+      setFollower(rr) {
+        this.follower = rr, this.startFollower()
+      }
+      wanted() {
+        this.isWanted = !0;
+        for (const rr of [...this.wantedListeners]) rr();
+        this.startFollower()
+      }
+      onWanted(rr) {
+        return this.wantedListeners.add(rr), () => {
+          this.wantedListeners.delete(rr)
+        }
+      }
+      onChange(rr) {
+        return this.listeners.add(rr), () => {
+          this.listeners.delete(rr)
+        }
+      }
+      startFollower() {
+        const rr = this.follower;
+        this.isWanted && null !== rr && (this.follower = null, rr((() => {
+          this.follower = rr
+        })))
+      }
+      change(rr) {
+        const Lr = this.current;
+        if (rr(), this.current !== Lr)
+          for (const tr of this.listeners) tr()
+      }
+    };
+
+    function Cr(rr, Lr) {
+      return {
+        ...rr,
+        armourAtlasUrl: () => {
+          var tr, pr;
+          return null !== (tr = null === (pr = Lr()) || void 0 === pr ? void 0 : pr.armourAtlasUrl()) && void 0 !== tr ? tr : rr.armourAtlasUrl()
+        },
+        lifeformAtlasUrl: tr => kr(Lr(), (rr => rr.LIFEFORM_ATLAS_PATHS[tr]), (() => rr.lifeformAtlasUrl(tr))),
+        groupAtlasUrl: tr => kr(Lr(), (rr => rr.GROUP_ATLAS_PATHS[tr]), (() => rr.groupAtlasUrl(tr))),
+        particleItemUrl: pr => Sr(Lr(), (async () => {
+          const rr = await tr.e(48).then((() => tr(55903))).catch((() => null));
+          return (null === rr || void 0 === rr ? void 0 : rr.particleItemSprite(pr)) || null
+        }), (() => rr.particleItemUrl(pr))),
+        blockImageUrl: tr => Sr(Lr(), (async () => {
+          var rr, Lr;
+          return null !== (rr = null === (Lr = await br()) || void 0 === Lr ? void 0 : Lr.blockImageName(tr)) && void 0 !== rr ? rr : null
+        }), (() => rr.blockImageUrl(tr)))
       }
     }
 
-    function Ue() {
-      return Fe
+    function br() {
+      return (0, sr.m)().catch((() => null))
     }
 
-    function Ke(ee) {
-      Qe.push(ee), null !== Fe && ge(ee, Fe)
+    function kr(rr, Lr, tr) {
+      return Sr(rr, (async () => {
+        var rr;
+        const tr = await br(),
+          pr = null === tr ? null : Lr(tr),
+          sr = null !== (rr = null === pr || void 0 === pr ? void 0 : pr.slice(pr.lastIndexOf("/") + 1)) && void 0 !== rr ? rr : null;
+        return "Player_Atlas" === sr ? null : sr
+      }), tr)
+    }
+    async function Sr(rr, Lr, tr) {
+      if (null !== rr) {
+        const tr = await Lr(),
+          pr = null === tr ? null : rr.textureUrl(tr);
+        if (null !== pr) return pr
+      }
+      return tr()
+    }
+    const Rr = 0;
+
+    function Nr(rr) {
+      const Lr = [pr.j.ArmourAtlas, pr.j.LifeformAtlas, pr.j.GroupAtlas, pr.j.BlockImage, pr.j.Particle];
+      rr.reload(Lr, (rr => {
+        switch (rr.kind) {
+          case pr.j.Particle:
+            return rr.index === pr.m.Item;
+          case pr.j.LifeformAtlas:
+            return rr.word !== Rr;
+          default:
+            return !0
+        }
+      }))
+    }
+  },
+  43490: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => pr,
+      c: () => br,
+      e: () => sr,
+      f: () => Kr
+    });
+    const pr = 1e3;
+
+    function sr() {
+      kr((() => {
+        window.location.reload()
+      }))
     }
 
-    function ke(ee) {
-      return fe ??= Promise.all([Pe.e(89), Pe.e(119), Pe.e(92), Pe.e(177), Pe.e(95), Pe.e(236), Pe.e(267), Pe.e(118), Pe.e(256), Pe.e(136), Pe.e(98), Pe.e(319), Pe.e(97), Pe.e(235), Pe.e(53), Pe.e(190), Pe.e(222), Pe.e(224), Pe.e(292), Pe.e(137), Pe.e(110), Pe.e(73)]).then((() => Pe(44674))).then((Me => {
-        Me.loadAudio(ee), Fe = Me;
-        for (const ee of Qe) ge(ee, Me);
-        return Me
-      })).catch((ee => {
-        throw fe = null, ee
-      })), fe
+    function Kr() {
+      return new Promise((() => {}))
     }
-    async function ie(ee, Me) {
+
+    function Cr(rr) {
+      kr((() => {
+        window.location.replace(rr(window.location.href))
+      }))
+    }
+
+    function br(rr) {
+      Promise.resolve().then((() => tr(120))).then((Lr => {
+        let {
+          currentUrl: tr
+        } = Lr;
+        Cr((() => tr.mergeSearchParamsInto(rr)))
+      }), (() => {
+        Cr((() => rr))
+      }))
+    }
+
+    function kr(rr) {
+      null !== window.onbeforeunload ? Promise.resolve().then((() => tr(1995))).then((Lr => {
+        let {
+          prepareForUnloadWithoutConfirmation: tr
+        } = Lr;
+        try {
+          tr()
+        } catch (pr) {
+          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", pr), window.onbeforeunload = null
+        }
+        rr()
+      }), (() => {
+        window.onbeforeunload = null, rr()
+      })) : rr()
+    }
+  },
+  43466: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => kr,
+      e: () => Sr
+    });
+    var pr = tr(38103),
+      sr = tr(43447),
+      Kr = tr(5491),
+      Cr = tr(346),
+      br = tr(38308);
+    async function kr(rr, Lr) {
+      return await Promise.all([(0, Kr.k)(void 0, !0), (0, Cr.l)()]), (0, pr.m)(rr, sr.c, {
+        ...Lr,
+        memoryMaximumBytes: (0, br.l)()
+      })
+    }
+    async function Sr() {
+      return await (0, Kr.k)(void 0, !0), (0, pr.p)((0, br.l)())
+    }
+  },
+  38125: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => er,
+      g: () => Rr,
+      k: () => qr,
+      l: () => Nr,
+      p: () => Zr,
+      q: () => Br,
+      t: () => ar,
+      w: () => yr
+    });
+    const pr = 30,
+      sr = 4;
+    let Kr = 0,
+      Cr = !1,
+      br = !1,
+      kr = Number.NEGATIVE_INFINITY,
+      Sr = [];
+
+    function Rr() {
+      0 === Kr && (Cr = !1, br = !1), Kr++;
+      let rr = !1;
+      return () => {
+        rr || (rr = !0, Kr--)
+      }
+    }
+
+    function Nr(rr) {
+      rr && (br = !0)
+    }
+
+    function yr() {
+      return br
+    }
+
+    function qr(rr) {
+      Cr = rr
+    }
+
+    function Br() {
+      return Kr > 0
+    }
+
+    function ar(rr) {
+      return !(Kr > 0 && (Cr || rr - kr < 1e3 / pr - sr)) && (kr = rr, !0)
+    }
+
+    function er(rr) {
+      return Sr.push(rr), () => {
+        Sr = Sr.filter((Lr => Lr !== rr))
+      }
+    }
+
+    function Zr() {
+      if (0 === Sr.length) return;
+      const rr = Sr;
+      Sr = [];
+      for (const tr of rr) try {
+        tr()
+      } catch (Lr) {
+        console.warn("[bloxd-previews] an after-draw callback threw", Lr)
+      }
+    }
+  },
+  43496: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => gr,
+      f: () => yr,
+      h: () => wr,
+      k: () => jr,
+      l: () => xr,
+      p: () => cr
+    });
+    var pr = tr(174),
+      sr = tr(26),
+      Kr = tr(33),
+      Cr = tr(4295),
+      br = tr(1437),
+      kr = tr(35855),
+      Sr = tr(314),
+      Rr = tr(107),
+      Nr = tr(170);
+
+    function yr() {
+      var rr;
+      const Lr = (0, Cr.I)(),
+        tr = function(rr, Lr) {
+          return {
+            sampleCount: rr.antiAliasing ? 4 : 1,
+            n: (0, Cr.x)(rr.pixelScale, Lr),
+            pixelated: (0, Cr.v)(rr.pixelSmoothing)
+          }
+        }(sr.d.get("clientEscMenuOptions"), Lr);
+      return tr.sampleCount > 1 && (0, kr.e)() && (tr.sampleCount = 1), tr.n = null !== (rr = (0, kr.r)()) && void 0 !== rr ? rr : tr.n, pr.j.includes((0, Rr.getSoftwareRenderer)()) && (tr.sampleCount = 1, tr.n = Math.max(tr.n, (0, Cr.x)(Nr.w.pixelScale, Lr))), tr
+    }
+    let qr = null,
+      Br = null;
+    const ar = new Set;
+    let er = null;
+
+    function Zr() {
+      for (const rr of ar) rr()
+    }
+
+    function vr() {
+      if (null === qr) {
+        const rr = document.createElement("div");
+        rr.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", rr.setAttribute("aria-hidden", "true"), document.body.append(rr), Br = rr, qr = new Cr.c(rr, Zr)
+      }
+      return qr
+    }
+
+    function wr(rr) {
+      const Lr = (0, Cr.k)(),
+        [tr, pr] = vr().size(Lr);
+      return (0, Cr.g)(tr, pr, Lr, rr.n)
+    }
+
+    function xr(rr) {
+      var Lr, tr, pr, sr;
+      const Kr = (0, Cr.k)(),
+        [kr, Sr] = vr().size(Kr);
+      if (kr <= 0 || Sr <= 0) return null;
+      const Rr = (0, Cr.g)(kr, Sr, Kr, yr().n);
+      return (0, Cr.f)(rr, Rr), rr.style.left = `${null!==(Lr=null===(tr=er)||void 0===tr?void 0:tr.rect.left)&&void 0!==Lr?Lr:0}px`, rr.style.top = `${null!==(pr=null===(sr=er)||void 0===sr?void 0:sr.rect.top)&&void 0!==pr?pr:0}px`, (0, br.ab)(rr.style, er), Rr
+    }
+
+    function jr(rr) {
+      er = rr, vr(), (0, br.X)(Br.style, rr, ""), Zr()
+    }
+
+    function gr(rr, Lr) {
+      rr.style.imageRendering = (0, Cr.M)(Lr.pixelated)
+    }
+
+    function cr(rr, Lr) {
+      const tr = (0, Kr.o)("appManagerUpdated|clientEscMenuOptions", (() => {
+          gr(rr, yr()), Lr()
+        })),
+        pr = (0, kr.A)(Lr),
+        sr = (0, Sr.p)(Lr);
+      return vr(), ar.add(Lr), () => {
+        tr(), pr(), sr(), ar.delete(Lr)
+      }
+    }
+  },
+  43572: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => Kr
+    });
+    var pr = tr(43579),
+      sr = tr(43563);
+    const Kr = new class {
+      constructor(rr) {
+        this.pack = rr, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, rr.onWanted((() => {
+          this.release()
+        }))
+      }
+      setGame(rr) {
+        if (void 0 === rr && null !== this.hold) return void(this.endedWhileHeld = !0);
+        this.hold = null, this.endedWhileHeld = !1;
+        const Lr = this.inGame();
+        if (this.game = rr, this.update(), this.inGame() !== Lr)
+          for (const tr of this.gameListeners) tr()
+      }
+      inGame() {
+        return void 0 !== this.game
+      }
+      onGameChange(rr) {
+        return this.gameListeners.add(rr), () => {
+          this.gameListeners.delete(rr)
+        }
+      }
+      unwantedLeave(rr) {
+        rr && void 0 !== this.game ? this.hold = {
+          game: this.game
+        } : this.release()
+      }
+      rejoinHold() {
+        return this.hold
+      }
+      releaseHold(rr) {
+        null !== rr && rr === this.hold && this.release()
+      }
+      release() {
+        if (null === this.hold) return;
+        const rr = this.endedWhileHeld;
+        this.hold = null, this.endedWhileHeld = !1, rr && this.setGame(void 0)
+      }
+      setSettled(rr) {
+        this.settle = rr, this.update()
+      }
+      update() {
+        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, pr.c)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
+      }
+    }(sr.f)
+  },
+  43555: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => br,
+      h: () => ar,
+      i: () => kr,
+      l: () => xr,
+      m: () => wr,
+      n: () => jr
+    });
+    var pr = tr(2627);
+    const sr = 8388608,
+      Kr = 1e3,
+      Cr = 3e4;
+    class br extends Error {
+      constructor(rr, Lr, tr) {
+        super(`${"fetch"===rr?"fetching":"decoding"} ${Lr} failed`, tr), this.stage = rr, this.source = Lr, this.name = "ShellImageError"
+      }
+    }
+    async function kr(rr) {
+      let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pr.E,
+        tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
+      return Rr(await Sr(rr, Lr), "string" === typeof rr ? rr : null, tr)
+    }
+    async function Sr(rr, Lr) {
+      if ("string" !== typeof rr) return rr;
       try {
-        const Pe = await ke(ee);
-        await Pe.loadClientGame(Me)
-      } catch (Pe) {
-        throw new Be(Pe)
+        return await Lr(rr)
+      } catch (tr) {
+        throw new br("fetch", rr, {
+          cause: tr
+        })
+      }
+    }
+    async function Rr(rr, Lr, tr) {
+      try {
+        const Lr = new Blob([rr.slice()], {
+          type: "image/png"
+        });
+        return await createImageBitmap(Lr, {
+          premultiplyAlpha: "none",
+          colorSpaceConversion: "none",
+          imageOrientation: tr
+        })
+      } catch (pr) {
+        throw new br("decode", null !== Lr && void 0 !== Lr ? Lr : `${rr.byteLength} bytes`, {
+          cause: pr
+        })
+      }
+    }
+    let Nr = null;
+    const yr = new Map;
+    let qr = 1;
+    const Br = new Map;
+
+    function ar(rr) {
+      var Lr;
+      if (Nr = rr, null !== rr) {
+        null === (Lr = rr.rCr) || void 0 === Lr || Lr.call(rr, vr);
+        for (const [Lr, tr] of yr) er(rr, Lr, tr);
+        yr.clear()
       }
     }
 
-    function de(ee, Me) {
-      Ee = {
-        running: ee,
-        shell: Me
+    function er(rr, Lr, tr) {
+      Br.has(Lr) && void 0 !== rr.sCr ? rr.sCr(Lr, tr) : rr.LCr(Lr, tr)
+    }
+
+    function Zr(rr, Lr) {
+      Nr ? er(Nr, rr, Lr) : yr.set(rr, Lr)
+    }
+
+    function vr(rr) {
+      const Lr = Br.get(rr);
+      void 0 === Lr || Lr.decoding || (Lr.decoding = !0, Rr(Lr.bytes, Lr.url, Lr.orientation).then((tr => {
+        Lr.decoding = !1, Br.get(rr) === Lr ? (Lr.failures = 0, Zr(rr, tr)) : tr.close()
+      }), (tr => {
+        Lr.decoding = !1, Lr.failures++, 1 === Lr.failures && console.warn(`shellImages: decoding image ${rr} again failed; trying again until it decodes`, tr), setTimeout((() => {
+          vr(rr)
+        }), Math.min(Kr * 2 ** (Lr.failures - 1), Cr))
+      })))
+    }
+
+    function wr(rr) {
+      const Lr = qr++;
+      return Zr(Lr, rr), Lr
+    }
+    async function xr(rr) {
+      let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pr.E,
+        tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none",
+        Kr = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const Cr = "string" === typeof rr ? rr : null,
+        br = await Sr(rr, Lr),
+        kr = await Rr(br, Cr, tr),
+        {
+          width: Nr,
+          height: yr
+        } = kr,
+        ar = qr++;
+      return Kr && Nr * yr * 4 >= sr && Br.set(ar, {
+        bytes: br.slice(),
+        url: Cr,
+        orientation: tr,
+        decoding: !1,
+        failures: 0
+      }), Zr(ar, kr), {
+        id: ar,
+        width: Nr,
+        height: yr
       }
     }
 
-    function me() {
-      return Ne
+    function jr(rr) {
+      var Lr;
+      Br.delete(rr);
+      const tr = yr.get(rr);
+      if (tr) return tr.close(), void yr.delete(rr);
+      null === (Lr = Nr) || void 0 === Lr || Lr.KCr(rr)
     }
-    async function Oe(ee) {
-      const Me = Ee;
-      if ((null === Me || void 0 === Me ? void 0 : Me.running) !== ee) throw new Error("the core's session has ended");
-      const Pe = await ke(Me.shell.audio).catch((ee => {
-        throw new Be(ee)
-      }));
-      if (null !== Ne) return Ne;
-      if (Ee !== Me || ee.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (Ne = Pe.startGameHost(ee, Me.shell), null === Ne) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return Ne
-    }
-
-    function Re() {
-      null !== Ne && (null !== Fe ? Fe.endGameHost(Ne) : Ne.closeGame()), Ne = null, Ee = null
+  },
+  43462: (rr, Lr, tr) => {
+    rr.exports = tr.p + "static/media/bloxd_wasm_models_bg.dad78c9774691eaa2d35.wasm"
+  },
+  43454: (rr, Lr, tr) => {
+    rr.exports = tr.p + "static/media/bloxd_wasm_workers_bg.112633cd7cdf091dfa47.wasm"
+  },
+  40217: rr => {
+    rr.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v+LFy8yvH//noGXl/ccuq8A/vQKd00yOdIAAAAASUVORK5CYII="
+  },
+  40203: rr => {
+    rr.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAALUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMnBzczN8/PjxHLLPAORwCnfkvOdNAAAAAElFTkSuQmCC"
+  },
+  40219: rr => {
+    rr.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  },
+  40201: rr => {
+    rr.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAANUlEQVQYGWM8CwQMeAATHjmw1JBQAHLp/wMHDvy/ePHi/4CAgP937tz5Ly6u+5/P3uw/KAgAgjwWhHm22JoAAAAASUVORK5CYII="
+  },
+  40212: rr => {
+    rr.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  },
+  43447: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => sr,
+      c: () => pr
+    });
+    const pr = {
+      name: "bloxd_wasm_workers",
+      url: function() {
+        return new tr.U(tr(43454))
+      }
+    };
+    const sr = {
+      name: "bloxd_wasm_models",
+      url: function() {
+        return new tr.U(tr(43462))
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

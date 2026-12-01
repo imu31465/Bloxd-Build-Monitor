@@ -1,20 +1,992 @@
 export const id = 257;
 export const ids = [257];
 export const modules = {
-  38405: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      ITEM_FILES_WITHOUT_SPRITE: () => Qe,
-      ITEM_SPRITES: () => Ee,
-      ITEM_SPRITES_WITHOUT_FILE: () => Ne,
-      ITEM_SPRITE_RUNS: () => fe,
-      MAX_SPRITE_ITEM_ID: () => Be
+  38138: (rr, Lr, tr) => {
+    function pr(rr, Lr, tr) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(rr, Lr).getContext("2d", tr);
+      const pr = document.createElement("canvas");
+      return pr.width = rr, pr.height = Lr, pr.getContext("2d", tr)
+    }
+
+    function sr(rr, Lr) {
+      return rr.getContext("2d", Lr)
+    }
+    tr.d(Lr, {
+      d: () => sr,
+      g: () => pr
+    })
+  },
+  38389: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => br
     });
-    const Be = 10117,
-      fe = "$######$################################################%=####################################################################################################################################################$########################################$##################################$##$###?##############################)#)#####$)c'$)#$)############+$&D&#E&#F&#G&######)#)##%)###################################$c$#################$&##R'#S'#T'#U'#V'#W'#X'#Y'#Z'#['#]'#^'#_'1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#$##$&###################################'########O*#P*#Q*#,#-#.#/#0%#######$)U*$)#$)V*$)#$)W*$)#$)X*$)#$)Y*$)#$)Z*$)#$)#$)#$)#$)#$)#$)#####%#.V(G'.:b)*@N(#P'#K($$#######$)H+$)#$)##E+#G+$)###########)###################$&##Z+$/##Z+$(###############################)#)#)#)#)#)#)#)#################################$F$############################################7#9#<#8#:#;#Y-#Z-######-C&-b%-a%-`%-_%-^%-]%-[%-U%-Z%-c%-T%-Y%-X%-W%-V%####%#####$(#$)C.$)#$)##`-#c-*(#$###]-############$####%####O.#P.####%#$&I'##$2###############################################################################################1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#%#$####$##$(Y0$)###$`%#$######$######################$(#########%#######$)S1$)#$)##O1#R1*(#)#)#)#)#)#$)#####$########)#)###)###################################################################-H2-I2-J2-K2-L2-M2-N2-O2-P2-Q2-R2-S2-T2-U2-V2-W22c%#$)#######%#######$)P3$)#$)##L3#O3*(#$$###$&#########################$4#########'#'###################################################'#%###$&#$#H4###I4$#C5Q$#Q$#Q$#Q$#Q$#Q$#Q$#Q$#Q$#Q$#Q$#Q$#Q$#Q$#Q$#Q$#Q$#############A#A#A#A#A#A#A##F5##)#**#**G6$*###)#'#'#'#$####'#'#'#'#'#'#'#'#'#'#'#'#'#Q$#Q$#########################$##############)#*##*##*##*##*3#)#)#)#)#)#)#)#)#)#)#)#)#)#)#)###)#$&#######.##-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-###########################################C$^&%%$$#####.##-#)#######N$##)#$3#*5`9N$####)#N$.#-#-#$######)#$4#####)Y9########$#####%,(#)###A#####24115131612141S*1F+1b-1Q11N31=1>1?1D'1`&1J)1E'1B1C$1J*1K*1@1A1H*1I*1D$1E$1L*1M*1F$1G'1H'1`)1G*1a)1b)1c)1C*1c*1_&1N*1C&1b%1a%1`%1_%1^%1]%1[%1U%1Z%1c%1T%1Y%1X%1W%1V%1H21I21J21K21L21M21N21O21P21Q21R21S21T21U21V21W21X21Y21Z21[21]21^21_21`21a21b21c21C31D31E31F31G3$$#c$#1b$5b$3b$6b$2b$4b$S*b$F+b$b-b$Q1b$N3b$=b$>b$?b$D'b$`&b$J)b$E'b$Bb$C$b$J*b$K*b$@b$Ab$H*b$I*b$D$b$E$b$L*b$M*b$F$b$G'b$H'b$`)b$G*b$a)b$b)b$c)b$C*b$c*b$_&b$N*b$C&b$b%b$a%b$`%b$_%b$^%b$]%b$[%b$U%b$Z%b$c%b$T%b$Y%b$X%b$W%b$V%b$H2b$I2b$J2b$K2b$L2b$M2b$N2b$O2b$P2b$Q2b$R2b$S2b$T2b$U2b$V2b$W2b$X2b$Y2b$Z2b$[2b$]2b$^2b$_2b$`2b$a2b$b2b$c2b$C3b$D3b$E3b$F3b$G3*&#)#)#)#)#)#)#)#)#)#)#)#)#)#)#)#)#)#)###b%#b%#b%#b%#b%#b%#b%#b%#b%#b%#b%#b*###########A#A#A#A#A#A#A#A#A#A#A#########$:#################$##$B#$I%#$O$#$#####Z<$L$###############$+#$0#########################$L$#$6#############$####$##$+#$U$###########c&*#c&*E>c*&E>$$W=#X=#Y=$&#)#########$=##############################################################################################################################P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?########################################################%#%#%#%#%#%#%#%##################################OA#PA#QA#RA#SA#TA#UA#VA#WA#XA#YA#ZA#[A#]A#^A#_A-###)`A#aA%#%#######################%##############CB###########################################################################################EB######################################################################################################################################%#%###%#%###%#%###%#%#########%#%###%#%###%#%#########%#%#####%###%#%###%#%###%#%###%#%#####################%#%###############%#%#%#%#)#%#%#%#%#%#%#%#%#%#%#%#%####################################################_H$#`H$#aH$#bH$#cH$#CI$#DI$#EI$#FI$#GI$#HI$#II$#JI$#KI$#LI$#MI$#################################################################################################################################################################V/#W/#X/#Y/#Z/#[/#]/#^/#_/#`/#a/#b/#c/#C0#D0#E0#F/#G/#H/#I/#J/#K/#L/#M/#N/#O/#P/#Q/#R/#S/#T/#U/#V.#W.#X.#Y.#Z.#[.#].#^.#_.#`.#a.#b.#c.#C/#D/#E/##########################################################################################################################################################################################################################A################################################################################################################bP$########/CQ$##############%#####)####################################################################################V0############%#%###############################################################################################################################################################################################################################################################################################################################################################################################################################################################################################+cE$##################################################+NB#####################################################################################################################################################################################################################################################################################################################################################################################################################################################E^$##############################################################################################-#########################################################################################################+TC%##################+#########",
-      Ee = "unloaded|dirt|coarse_dirt|sand|clay|gravel|snow|log_maple|log_pine|log_plum|log_cedar|log_aspen|log_jungle|planks_maple|planks_aspen|planks_plum|planks_jungle|planks_pine|planks_cedar|stripped_maple_log|stripped_aspen_log|stripped_plum_log|stripped_jungle_log|stripped_pine_log|stripped_cedar_log|messy_stone|stone|smooth_stone|stone_diorite|stone_diorite_smooth|stone_andesite|stone_andesite_smooth|stone_granite|stone_granite_smooth|sandstone_normal|end_stone|coal_ore|iron_ore|gold_ore|lapis_ore|emerald_ore|diamond_ore|coal_block|iron_block|gold_block|lapis_block|emerald_block|wool_colored_white|wool_colored_orange|wool_colored_magenta|wool_colored_light_blue|wool_colored_yellow|wool_colored_lime|wool_colored_pink|wool_colored_gray|wool_colored_light_grey|wool_colored_cyan|wool_colored_purple|wool_colored_blue|wool_colored_brown|wool_colored_green|wool_colored_red|wool_colored_black|hardened_clay|hardened_clay_stained_white|hardened_clay_stained_orange|hardened_clay_stained_magenta|hardened_clay_stained_light_blue|hardened_clay_stained_yellow|hardened_clay_stained_lime|hardened_clay_stained_pink|hardened_clay_stained_gray|hardened_clay_stained_silver|hardened_clay_stained_cyan|hardened_clay_stained_purple|hardened_clay_stained_blue|hardened_clay_stained_brown|hardened_clay_stained_green|hardened_clay_stained_red|hardened_clay_stained_black|gray_concrete|light_gray_concrete|black_concrete|blue_concrete|brown_concrete|cyan_concrete|light_blue_concrete|lime_concrete|magenta_concrete|orange_concrete|pink_concrete|purple_concrete|red_concrete|white_concrete|green_concrete|yellow_concrete|leaves_pine|leaves_aspen|leaves_maple|leaves_jungle|pumpkin_face_on|glass|glass_black|glass_blue|glass_brown|glass_cyan|glass_gray|glass_light_gray|glass_green|glass_light_blue|glass_lime|glass_magenta|glass_orange|glass_pink|glass_purple|glass_red|glass_white|glass_yellow|glass_silver|redstone_lamp_on|redstone_lamp_off|invisible_solid|brick|stonebrick|nether_brick|netherrack|quartz_block_side|quartz_block_chiseled|stonebrick_carved|stonebrick_mossy|stonebrick_cracked|sandstone_top|chiseled_sandstone|ice|obsidian|hay_block_side|sponge|beacon|glowstone|bedrock|small_cactus|tallgrass|dandelion|poppy|red_tulip|pink_tulip|white_tulip|orange_tulip|oxeye_daisy|blue_orchid|cornflower|allium|azure_bluet|lily_of_the_valley|shadow_rose|furnace|workbench|diamond_block|maple_door|maple_trapdoor|aspen_sapling|maple_sapling|jungle_sapling|plum_sapling|pine_sapling|cedar_sapling|protector|cactus_top|cactus_dry|ladder_maple|vine_coloured|iron_ladder|white_planks|orange_planks|magenta_planks|light_blue_planks|yellow_planks|lime_planks|pink_planks|gray_planks|light_gray_planks|cyan_planks|purple_planks|blue_planks|brown_planks|green_planks|red_planks|black_planks|artisan_bench|wheat_seeds|wheat_stage2|wheat_stage3|wheat_stage4|wheat_stage5|wheat_stage6|wheat|wheat_stage7|farmland|mossy_cobblestone|white_bed|orange_bed|magenta_bed|light_blue_bed|yellow_bed|lime_bed|pink_bed|gray_bed|light_gray_bed|cyan_bed|purple_bed|blue_bed|brown_bed|green_bed|red_bed|black_bed|moonstone_ore|moonstone_block|magma|podzol_top|cut_sandstone|red_sandstone|red_sandstone_top|chiseled_red_sandstone|cut_red_sandstone|green_stone|green_bricks|dark_green_bricks|sandstone_brick|engraved_diorite|diorite_brick|engraved_andesite|andesite_brick|engraved_granite|granite_brick|ice_brick|leaves_plum|leaves_cedar|leaves_palm|log_palm|planks_palm|palm_sapling|pine_door|plum_door|cedar_door|aspen_door|jungle_door|palm_door|pine_trapdoor|plum_trapdoor|cedar_trapdoor|aspen_trapdoor|jungle_trapdoor|palm_trapdoor|red_sand|red_sandstone_brick|rocky_dirt|leaves_maple_autumn|log_pear|planks_pear|leaves_pear|pear_door|pear_trapdoor|pear_sapling|compressed_messy_stone|extra_compressed_messy_stone|super_compressed_messy_stone|hyper_compressed_messy_stone|ultra_compressed_messy_stone|mega_compressed_messy_stone|board|net|cobweb|brown_mushroom_block|red_mushroom_block|mushroom_stem|fireball_block|iceball_block|watermelon_seeds|melon_stem|pumpkin_seeds|melon_seeds|patterned_glass_black|patterned_glass_blue|patterned_glass_brown|patterned_glass_cyan|patterned_glass_gray|patterned_glass_light_gray|patterned_glass_green|patterned_glass_light_blue|patterned_glass_lime|patterned_glass_magenta|patterned_glass_orange|patterned_glass_pink|patterned_glass_purple|patterned_glass_red|patterned_glass_white|patterned_glass_yellow|potion_table|ladder_pine|ladder_plum|ladder_cedar|ladder_aspen|ladder_jungle|ladder_palm|ladder_pear|carpet_black_icon|carpet_blue_icon|carpet_brown_icon|carpet_cyan_icon|carpet_gray_icon|carpet_light_gray_icon|carpet_green_icon|carpet_light_blue_icon|carpet_lime_icon|carpet_magenta_icon|carpet_orange_icon|carpet_pink_icon|carpet_purple_icon|carpet_red_icon|carpet_white_icon|carpet_yellow_icon|rice|rice_stage2|rice_stage3|rice_stage4|rice_stage5|rice_stage6|rice_stage7|cranberries|berry_bush_stage1|berry_bush_stage2|red_mushroom|brown_mushroom|cotton_seeds|cotton_plant_stage1|cotton_plant_stage2|cotton_plant_stage3|protector_tribe|tall_grass_bottom|tall_grass_top|protector_faction|stripped_palm_log|stripped_pear_log|mystery_block|rocket_block|super_rocket_block|grenade_block|log_cherry|stripped_cherry_log|planks_cherry|leaves_cherry|cherry_door|cherry_trapdoor|cherry_sapling|ladder_cherry|bouncy_bomb_block|spikes_wood|spikes_stone|spikes_iron|spikes_gold|spikes_diamond|spikes_kill|corn_seeds|corn_stage1|corn_stage2|corn_stage0|corn_stage3|corn_stage4|corn_stage5|melting_ice|explosive_paint_quick_yellow|explosive_paint_quick_white|explosive_paint_quick_red|explosive_paint_quick_purple|explosive_paint_quick_pink|explosive_paint_quick_orange|explosive_paint_quick_magenta|explosive_paint_quick_lime|explosive_paint_quick_light_gray|explosive_paint_quick_light_blue|explosive_paint_quick_green|explosive_paint_quick_gray|explosive_paint_quick_cyan|explosive_paint_quick_brown|explosive_paint_quick_blue|explosive_paint_quick_black|explosive_paint_seeking_yellow|explosive_paint_seeking_white|explosive_paint_seeking_red|explosive_paint_seeking_purple|explosive_paint_seeking_pink|explosive_paint_seeking_orange|explosive_paint_seeking_magenta|explosive_paint_seeking_lime|explosive_paint_seeking_light_gray|explosive_paint_seeking_light_blue|explosive_paint_seeking_green|explosive_paint_seeking_gray|explosive_paint_seeking_cyan|explosive_paint_seeking_brown|explosive_paint_seeking_blue|explosive_paint_seeking_black|explosive_paint_sticky_yellow|explosive_paint_sticky_white|explosive_paint_sticky_red|explosive_paint_sticky_purple|explosive_paint_sticky_pink|explosive_paint_sticky_orange|explosive_paint_sticky_magenta|explosive_paint_sticky_lime|explosive_paint_sticky_light_gray|explosive_paint_sticky_light_blue|explosive_paint_sticky_green|explosive_paint_sticky_gray|explosive_paint_sticky_cyan|explosive_paint_sticky_brown|explosive_paint_sticky_blue|explosive_paint_sticky_black|white_strongbed|orange_strongbed|magenta_strongbed|light_blue_strongbed|yellow_strongbed|lime_strongbed|pink_strongbed|gray_strongbed|light_gray_strongbed|cyan_strongbed|purple_strongbed|blue_strongbed|brown_strongbed|green_strongbed|red_strongbed|black_strongbed|timed_spike_bomb|fatBrownMushroom|fatRedMushroom|chili_pepper_seeds|code_block|toxin_ball_block|finish_block|obby_death_block|obby_absorb_block|obby_absorb_death_block|pig_spawner_block_icon|cow_spawner_block_icon|sheep_spawner_block_icon|cave_golem_spawner_block_icon|draugr_zombie_spawner_block_icon|draugr_skeleton_spawner_block_icon|empty_spawner_block_icon|frost_golem_spawner_block_icon|frost_zombie_spawner_block_icon|frost_skeleton_spawner_block_icon|snowy_messy_stone|draugr_knight_spawner_block_icon|packed_snow|carved_messy_stone|spectral_grass|log_spectral|stripped_spectral_log|planks_spectral|leaves_spectral|spectral_door|spectral_trapdoor|spectral_sapling|ladder_spectral|wood_enchanting_table|stone_enchanting_table|iron_enchanting_table|gold_enchanting_table|diamond_enchanting_table|pine_grass|pine_fern|fallen_pine_cone|wolf_spawner_block_icon|bear_spawner_block_icon|deer_spawner_block_icon|stag_spawner_block_icon|bone_antlers_icon|gold_antlers_icon|gold_watermelon_stag_spawner_block_icon|salvaging_table|chalk|chalk_yellow|chalk_white|chalk_red|chalk_purple|chalk_pink|chalk_orange|chalk_magenta|chalk_lime|chalk_light_gray|chalk_light_blue|chalk_green|chalk_gray|chalk_cyan|chalk_brown|chalk_blue|chalk_black|chalk_bricks_yellow|chalk_bricks_white|chalk_bricks_red|chalk_bricks_purple|chalk_bricks_pink|chalk_bricks_orange|chalk_bricks_magenta|chalk_bricks_lime|chalk_bricks_light_gray|chalk_bricks_light_blue|chalk_bricks_green|chalk_bricks_gray|chalk_bricks_cyan|chalk_bricks_brown|chalk_bricks_blue|chalk_bricks_black|leaf_bed|jungle_tall_grass_bottom|jungle_tall_grass_top|catnip|log_mango|stripped_mango_log|planks_mango|leaves_mango|mango_door|mango_trapdoor|mango_sapling|ladder_mango|banana_seeds|banana_stem|dangling_rope|dangling_vine|gorilla_spawner_block_icon|wildcat_spawner_block_icon|leaves_maple_fruity|leaves_pine_cone|leaves_plum_fruity|leaves_palm_fruity|leaves_pear_fruity|leaves_cherry_fruity|leaves_mango_fruity|draugr_huntress_spawner_block_icon|magma_golem_spawner_block_icon|horse_spawner_block_icon|tomato_plant_stage0|tomato_plant_stage1|tomato_plant_stage2|tomato_plant_stage2_top|carrot_seeds|potato_seeds|strawberry_bush_stage0|strawberry_bush_stage1|strawberry_bush_stage2|sugar_cane_plant_stage0|sugar_cane_plant_stage1|sugar_cane_plant_stage2|sugar_cane_plant_stage2_top|lettuce_plant_stage0|lettuce_plant_stage1|lettuce_plant_stage2|coffee_plant_stage0|coffee_plant_stage1|coffee_plant_stage2|cauliflower_plant_stage0|cauliflower_plant_stage1|cauliflower_plant_stage2|parsnip_plant_stage0|parsnip_plant_stage1|parsnip_plant_stage2|blueberry_bush_stage0|blueberry_bush_stage1|blueberry_bush_stage2|red_cabbage_stage0|red_cabbage_stage1|red_cabbage_stage2|beetroot_seeds|leaves_aspen_autumn|autumn_fern|crate|potato_block|banner_white|banner_orange|banner_magenta|banner_light_blue|banner_yellow|banner_lime|banner_pink|banner_gray|banner_light_gray|banner_cyan|banner_purple|banner_blue|banner_brown|banner_green|banner_red|banner_black|banner_draugr|spirit_golem_spawner_block_icon|spirit_wolf_spawner_block_icon|spirit_bear_spawner_block_icon|spirit_stag_spawner_block_icon|spirit_gorilla_spawner_block_icon|fertilised_soil|sheep_painting|cow_painting|pig_painting|horse_painting|wolf_painting|deer_painting|wildcat_painting|draugr_warper_spawner_block_icon|active_radar|inactive_radar|yellow_lucky_block|light_blue_lucky_block|gold_trophy|small_pod_magenta_icon|small_pod_light_gray_icon|small_pod_red_icon|frost_wraith_spawner_block_icon|draugr_reaver_spawner_block_icon|small_pod_white_icon|small_pod_orange_icon|small_pod_light_blue_icon|small_pod_yellow_icon|small_pod_lime_icon|small_pod_pink_icon|small_pod_gray_icon|small_pod_cyan_icon|small_pod_purple_icon|small_pod_blue_icon|small_pod_brown_icon|small_pod_green_icon|small_pod_black_icon|banner_skull|banner_rainbow|2_block|bebek_bebek_bebek|bobino_musculino|bobzilla|brra_brra_pachim|capitano_explovissimo|cappuccino_ninjino|chimpanzano_bananano|il_wizardini_del_porko|lucchia_blocchi|monsieur_bedwar|twirlina_cappucina|boiling_pot|chopping_board|frying_pan|hob_boiling|hob_frying|kitchen_worktop|slicing_board|wood_trophy|stone_trophy|iron_trophy|diamond_trophy|moonstone_trophy|white_directional_arrow|orange_directional_arrow|magenta_directional_arrow|light_blue_directional_arrow|yellow_directional_arrow|lime_directional_arrow|pink_directional_arrow|grey_directional_arrow|light_grey_directional_arrow|cyan_directional_arrow|purple_directional_arrow|blue_directional_arrow|brown_directional_arrow|green_directional_arrow|red_directional_arrow|black_directional_arrow|bin|vending_machine|job_application|john_beef|67|wheel|torch|torch_yellow|torch_white|torch_red|torch_purple|torch_pink|torch_orange|torch_magenta|torch_lime|torch_light_gray|torch_light_blue|torch_green|torch_gray|torch_cyan|torch_brown|torch_blue|torch_black|neon_yellow|neon_white|neon_red|neon_purple|neon_pink|neon_orange|neon_magenta|neon_lime|neon_light_gray|neon_light_blue|neon_green|neon_gray|neon_cyan|neon_brown|neon_blue|neon_black|landing_pad|jump_pad_weak|jump_pad|jump_pad_strong|jump_pad_super|ghost_lucky_block|ghost_mystery_block|football|glowing_mushroom|crystal|slime_trail|grass_top|pine_grass_block|jungle_grass_block|pipe|auto_miner|rocket|extractor_pipe|splitter_pipe|solar_panel|wire|filter_pipe|merger_pipe|stalker_spawner_block_icon|lunite_ore|lunite_block|autominer_lunite|bowling_alley_floor|crone_spawner_block_icon|slime_spawner_block_icon|iron_guardian_spawner_block_icon|gold_guardian_spawner_block_icon|diamond_guardian_spawner_block_icon|moonstone_guardian_spawner_block_icon|dry_grass_block|dead_bush|lantern|lily_pad|camel_spawner_block_icon|camel_painting|yellow_lucky_block_rare|yellow_lucky_block_super|log_ancient_maple|noticeboard_standing|noticeboard_standing_top|noticeboard_standing_bottom|noticeboard_standing_left|noticeboard_standing_right|noticeboard_standing_top_left|noticeboard_standing_top_right|noticeboard_standing_bottom_left|noticeboard_standing_bottom_right|noticeboard_standing_leg|noticeboard_wall|noticeboard_wall_top|noticeboard_wall_bottom|noticeboard_wall_left|noticeboard_wall_right|noticeboard_wall_top_left|noticeboard_wall_top_right|noticeboard_wall_bottom_left|noticeboard_wall_bottom_right|tiki_terror_spawner_block_icon|maple_fence|pine_fence|plum_fence|cedar_fence|aspen_fence|jungle_fence|palm_fence|pear_fence|cherry_fence|spectral_fence|mango_fence|noticeboard|pure_coal_ore|pure_iron_ore|pure_gold_ore|pure_diamond_ore|pure_moonstone_ore|maple_fence_gate|pine_fence_gate|plum_fence_gate|cedar_fence_gate|aspen_fence_gate|jungle_fence_gate|palm_fence_gate|pear_fence_gate|cherry_fence_gate|spectral_fence_gate|mango_fence_gate|iron_goofy_golem_spawner_block_icon|gold_goofy_golem_spawner_block_icon|diamond_goofy_golem_spawner_block_icon|moonstone_goofy_golem_spawner_block_icon|crystal_block|rope_block|ash|coal_deposit|iron_deposit|stone_deposit|copper_deposit|gold_deposit|homestead_core|copper_ore|voltite_ore|voltite_deposit|starframe|comet_ore|comet_heart|pure_copper_ore|pure_voltite_ore|darkstone|darkstone_bricks|darkstone_bricks_cracked|darkstone_bricks_lava|darkstone_engraved|darkstone_smooth|scorpion_eggs|showcase|pine_item_pedestal|plum_item_pedestal|cedar_item_pedestal|aspen_item_pedestal|jungle_item_pedestal|palm_item_pedestal|pear_item_pedestal|cherry_item_pedestal|spectral_item_pedestal|mango_item_pedestal|uranium_ore|uranium_deposit|fluid_tank|reactor_frame|reactor_casing|reactor_glass|fuel_port|water_port|output|fuel_rod0|graphite_block|coolant_channel0|reactor_slag|battery_casing|uranium_glass|glow_lamp|jetpack_back|atomic_spire|isotope_comet_ore|isotope_comet_heart|fluid_pipe|scaffolding|nova_trophy|uranium_block|pure_uranium_ore|copper_block|voltite_block|red_present|green_present|blue_present|yellow_present|wooden_pickaxe|stone_pickaxe|iron_pickaxe|golden_pickaxe|diamond_pickaxe|moonstone_pickaxe|golem_pickaxe|wooden_axe|stone_axe|iron_axe|golden_axe|diamond_axe|moonstone_axe|artisan_axe|wooden_shovel|stone_shovel|iron_shovel|golden_shovel|diamond_shovel|wooden_sword|stone_sword|iron_sword|golden_sword|diamond_sword|knight_sword|wooden_hoe|stone_hoe|iron_hoe|golden_hoe|diamond_hoe|flashlight|mining_helmet|wood_helmet|iron_helmet|golden_helmet|diamond_helmet|wood_chestplate|iron_chestplate|golden_chestplate|diamond_chestplate|fur_chestplate|wood_leggings|iron_leggings|golden_leggings|diamond_leggings|wood_boots|iron_boots|golden_boots|diamond_boots|spiked_boots|wood_gauntlets|iron_gauntlets|golden_gauntlets|diamond_gauntlets|military_helmet|military_chestplate|military_gauntlets|military_leggings|military_boots|shears|artisan_shears|stick|coal|raw_iron|iron_ingot|iron_fragment|raw_gold|gold_ingot|gold_fragment|diamond|diamond_fragment|moonstone|lunite|moonstone_fragment|bowl|bowl_of_cranberries_1|bowl_of_cranberries_2|bowl_of_cranberries_3|bowl_of_cranberries_4|mushroom_soup|glowing_soup|night_vision_soup|cotton|gold_crop|bucket|water_bucket|lava_bucket|oak_boat|obsidian_boat|speedboat|hang_glider|hang_glider_iron|hang_glider_gold|hang_glider_diamond|hovercraft|yellow_kart|white_kart|red_kart|purple_kart|pink_kart|orange_kart|magenta_kart|lime_kart|light_gray_kart|light_blue_kart|green_kart|gray_kart|cyan_kart|brown_kart|blue_kart|black_kart|off_roader|armored_car|light_blue_car|snowball|pebble|reinforced_pebble|arrow|ball|reinforced_ball|frag_grenade|mining_grenade|smoke_grenade|moonstone_orb|fireball|bouncy_bomb|rpg|super_rpg|grenade_launcher|iceball|67_projectile_base|67_projectile_boosted|moonstone_explosive_side|wood_bow|wood_bow_charging_2|wood_bow_charging_3|wood_bow_charging_4|stone_bow|stone_bow_charging_2|stone_bow_charging_3|stone_bow_charging_4|iron_bow|iron_bow_charging_2|iron_bow_charging_3|iron_bow_charging_4|gold_bow|gold_bow_charging_2|gold_bow_charging_3|gold_bow_charging_4|diamond_bow|diamond_bow_charging_2|diamond_bow_charging_3|diamond_bow_charging_4|wood_crossbow|wood_crossbow_charging_2|wood_crossbow_charging_3|wood_crossbow_charging_4|stone_crossbow|stone_crossbow_charging_2|stone_crossbow_charging_3|stone_crossbow_charging_4|iron_crossbow|iron_crossbow_charging_2|iron_crossbow_charging_3|iron_crossbow_charging_4|gold_crossbow|gold_crossbow_charging_2|gold_crossbow_charging_3|gold_crossbow_charging_4|diamond_crossbow|diamond_crossbow_charging_2|diamond_crossbow_charging_3|diamond_crossbow_charging_4|wood_crossbow_charged|stone_crossbow_charged|iron_crossbow_charged|gold_crossbow_charged|diamond_crossbow_charged|compass|compass_dir_2|compass_dir_3|compass_dir_4|compass_dir_5|compass_dir_6|compass_dir_7|compass_dir_8|compass_dir_9|compass_dir_10|compass_dir_11|compass_dir_12|chunk_map|bread|bowl_of_rice|apple|plum|coconut|cracked_coconut|pear|cherry|banana|watermelon_slice|glistering_watermelon_slice|melon_slice|glistering_melon_slice|pumpkin_pie|corn|cornbread|chili_pepper|mango|carrot|gold_carrot|raw_potato|baked_potato|beetroot|raw_porkchop|cooked_porkchop|raw_beef|steak|raw_mutton|cooked_mutton|raw_venison|cooked_venison|rotten_flesh|rotten_brain|bone|bone_meal|leather|saddle|spirit_saddle|fur|golem_eye|knight_heart|teleport_heart|frost_shard|molten_cog|choir_bell|siege_core|flywheel|radiant_spark|brood_sac|bandolier|name_tag|book|empty_bottle|water_bottle|slowness_potion|splash_slowness_potion|slowness_arrow|poison|splash_poison|poison_arrow|weakness_potion|splash_weakness_potion|weakness_arrow|instant_damage_potion|splash_instant_damage_potion|instant_damage_arrow|milk_potion|splash_milk_potion|milk_arrow|speed_potion|splash_speed_potion|speed_arrow|defense_potion|splash_defense_potion|defense_arrow|strength_potion|splash_strength_potion|strength_arrow|invisibility_potion|splash_invisibility_potion|invisibility_arrow|jump_potion|splash_jump_potion|jump_arrow|knockback_potion|splash_knockback_potion|knockback_arrow|regen_potion|splash_regen_potion|regen_arrow|heal_potion|splash_heal_potion|heal_arrow|haste_potion|splash_haste_potion|haste_arrow|shield_potion|splash_shield_potion|shield_arrow|double_jump_potion|splash_double_jump_potion|double_jump_arrow|heat_resistance_potion|splash_heat_resistance_potion|heat_resistance_arrow|x_ray_vision_potion|splash_x_ray_vision_potion|x_ray_vision_arrow|mining_yield_potion|splash_mining_yield_potion|mining_yield_arrow|brain_rot_potion|splash_brain_rot_potion|brain_rot_arrow|chaos_potion|teleportation_potion|ammo|AK-47|M16|MP40|TAR-21|M1911|Double-barreled|AWP|Deagle|Striker-12|VSR|DMR|Minigun|FMR|SKAR|Block-19|Mini Izu|GPMG|gold_coin|updraft|snowdash|floor_creator|moonstone_remote_explosive|moonstone_remote|ice_bridge|maple_planks_bridge|messy_stone_bridge|yellow_balloon|white_balloon|red_balloon|purple_balloon|pink_balloon|orange_balloon|magenta_balloon|lime_balloon|light_gray_balloon|light_blue_balloon|green_balloon|gray_balloon|cyan_balloon|brown_balloon|blue_balloon|black_balloon|yellow_popup_tower|white_popup_tower|red_popup_tower|purple_popup_tower|pink_popup_tower|orange_popup_tower|magenta_popup_tower|lime_popup_tower|light_gray_popup_tower|light_blue_popup_tower|green_popup_tower|gray_popup_tower|cyan_popup_tower|brown_popup_tower|blue_popup_tower|black_popup_tower|yellow_paintball_gun|white_paintball_gun|red_paintball_gun|purple_paintball_gun|pink_paintball_gun|orange_paintball_gun|magenta_paintball_gun|lime_paintball_gun|light_gray_paintball_gun|light_blue_paintball_gun|green_paintball_gun|gray_paintball_gun|cyan_paintball_gun|brown_paintball_gun|blue_paintball_gun|black_paintball_gun|yellow_paintball|white_paintball|red_paintball|purple_paintball|pink_paintball|orange_paintball|magenta_paintball|lime_paintball|light_gray_paintball|light_blue_paintball|green_paintball|gray_paintball|cyan_paintball|brown_paintball|blue_paintball|black_paintball|yellow_heavy_paintball_gun|white_heavy_paintball_gun|red_heavy_paintball_gun|purple_heavy_paintball_gun|pink_heavy_paintball_gun|orange_heavy_paintball_gun|magenta_heavy_paintball_gun|lime_heavy_paintball_gun|light_gray_heavy_paintball_gun|light_blue_heavy_paintball_gun|green_heavy_paintball_gun|gray_heavy_paintball_gun|cyan_heavy_paintball_gun|brown_heavy_paintball_gun|blue_heavy_paintball_gun|black_heavy_paintball_gun|explosive_paint_yellow|explosive_paint_white|explosive_paint_red|explosive_paint_purple|explosive_paint_pink|explosive_paint_orange|explosive_paint_magenta|explosive_paint_lime|explosive_paint_light_gray|explosive_paint_light_blue|explosive_paint_green|explosive_paint_gray|explosive_paint_cyan|explosive_paint_brown|explosive_paint_blue|explosive_paint_black|yellow_paint_bow|yellow_paint_bow_charging_2|yellow_paint_bow_charging_3|yellow_paint_bow_charging_4|white_paint_bow|white_paint_bow_charging_2|white_paint_bow_charging_3|white_paint_bow_charging_4|red_paint_bow|red_paint_bow_charging_2|red_paint_bow_charging_3|red_paint_bow_charging_4|purple_paint_bow|purple_paint_bow_charging_2|purple_paint_bow_charging_3|purple_paint_bow_charging_4|pink_paint_bow|pink_paint_bow_charging_2|pink_paint_bow_charging_3|pink_paint_bow_charging_4|orange_paint_bow|orange_paint_bow_charging_2|orange_paint_bow_charging_3|orange_paint_bow_charging_4|magenta_paint_bow|magenta_paint_bow_charging_2|magenta_paint_bow_charging_3|magenta_paint_bow_charging_4|lime_paint_bow|lime_paint_bow_charging_2|lime_paint_bow_charging_3|lime_paint_bow_charging_4|light_gray_paint_bow|light_gray_paint_bow_charging_2|light_gray_paint_bow_charging_3|light_gray_paint_bow_charging_4|light_blue_paint_bow|light_blue_paint_bow_charging_2|light_blue_paint_bow_charging_3|light_blue_paint_bow_charging_4|green_paint_bow|green_paint_bow_charging_2|green_paint_bow_charging_3|green_paint_bow_charging_4|gray_paint_bow|gray_paint_bow_charging_2|gray_paint_bow_charging_3|gray_paint_bow_charging_4|cyan_paint_bow|cyan_paint_bow_charging_2|cyan_paint_bow_charging_3|cyan_paint_bow_charging_4|brown_paint_bow|brown_paint_bow_charging_2|brown_paint_bow_charging_3|brown_paint_bow_charging_4|blue_paint_bow|blue_paint_bow_charging_2|blue_paint_bow_charging_3|blue_paint_bow_charging_4|black_paint_bow|black_paint_bow_charging_2|black_paint_bow_charging_3|black_paint_bow_charging_4|pig_spawn_orb|cow_spawn_orb|sheep_spawn_orb|horse_spawn_orb|camel_spawn_orb|iron_goofy_golem_spawn_orb|gold_goofy_golem_spawn_orb|diamond_goofy_golem_spawn_orb|moonstone_goofy_golem_spawn_orb|deer_spawn_orb|slime_spawn_orb|wolf_spawn_orb|wildcat_spawn_orb|spirit_golem_spawn_orb|spirit_wolf_spawn_orb|spirit_bear_spawn_orb|spirit_stag_spawn_orb|spirit_gorilla_spawn_orb|bear_spawn_orb|stag_spawn_orb|gold_watermelon_stag_spawn_orb|gorilla_spawn_orb|cave_golem_spawn_orb|draugr_zombie_spawn_orb|draugr_skeleton_spawn_orb|frost_golem_spawn_orb|frost_zombie_spawn_orb|frost_skeleton_spawn_orb|draugr_knight_spawn_orb|draugr_huntress_spawn_orb|magma_golem_spawn_orb|draugr_warper_spawn_orb|frost_wraith_spawn_orb|draugr_reaver_spawn_orb|stalker_spawn_orb|crone_spawn_orb|iron_guardian_spawn_orb|gold_guardian_spawn_orb|diamond_guardian_spawn_orb|moonstone_guardian_spawn_orb|tiki_terror_spawn_orb|mob_catcher|caught_pig_default|caught_cow_default|caught_cow_cream|caught_sheep_default|caught_horse_default|caught_horse_black|caught_horse_brown|caught_horse_cream|caught_camel_default|caught_camel_brown|caught_iron_goofy_golem_default|caught_iron_goofy_golem_flaking|caught_iron_goofy_golem_patchy|caught_iron_goofy_golem_shedding|caught_iron_goofy_golem_bare|caught_iron_goofy_golem_stone|caught_gold_goofy_golem_default|caught_gold_goofy_golem_flaking|caught_gold_goofy_golem_patchy|caught_gold_goofy_golem_shedding|caught_gold_goofy_golem_bare|caught_gold_goofy_golem_stone|caught_diamond_goofy_golem_default|caught_diamond_goofy_golem_flaking|caught_diamond_goofy_golem_patchy|caught_diamond_goofy_golem_shedding|caught_diamond_goofy_golem_bare|caught_diamond_goofy_golem_stone|caught_moonstone_goofy_golem_default|caught_moonstone_goofy_golem_flaking|caught_moonstone_goofy_golem_patchy|caught_moonstone_goofy_golem_shedding|caught_moonstone_goofy_golem_bare|caught_moonstone_goofy_golem_stone|caught_deer_default|caught_slime_default|caught_wolf_default|caught_wolf_white|caught_wolf_brown|caught_wolf_grey|caught_wolf_spectral|caught_wildcat_default|caught_wildcat_tabby|caught_wildcat_grey|caught_wildcat_black|caught_wildcat_calico|caught_wildcat_siamese|caught_wildcat_leopard|caught_spirit_golem_default|caught_spirit_wolf_default|caught_spirit_bear_default|caught_spirit_stag_default|caught_spirit_gorilla_default|caught_bear_default|caught_stag_default|caught_gold_watermelon_stag_default|caught_gorilla_default|caught_cave_golem_default|caught_cave_golem_iron|caught_draugr_zombie_default|caught_draugr_zombie_longHairChestplate|caught_draugr_zombie_longHairClothed|caught_draugr_zombie_shortHairClothed|caught_draugr_skeleton_default|caught_frost_golem_default|caught_frost_zombie_default|caught_frost_zombie_longHairChestplate|caught_frost_zombie_shortHairClothed|caught_frost_skeleton_default|caught_draugr_knight_default|caught_draugr_huntress_default|caught_magma_golem_default|caught_draugr_warper_default|caught_frost_wraith_default|caught_draugr_reaver_default|caught_stalker_default|caught_stalker_crimson|caught_stalker_frost|caught_stalker_void|caught_crone_default|caught_iron_guardian_default|caught_gold_guardian_default|caught_diamond_guardian_default|caught_moonstone_guardian_default|caught_tiki_terror_default|caught_tiki_terror_titan|caught_tiki_terror_tormentor|caught_tiki_terror_tyrant|caught_npc_default|caught_npc_emma|caught_npc_leo|caught_npc_isabel|caught_npc_sanjay|caught_npc_imara|caught_npc_enoch|caught_npc_sara|caught_npc_carmen|caught_npc_chef|caught_67_default|caught_bobino_musculino_default|caught_capitano_explovissimo_default|caught_desert_fennec_default|caught_armour_collector_default|caught_furnace_knight_default|caught_lil_knight_default|caught_glass_gremlin_default|caught_glass_bro_default|caught_lord_vulcan_default|caught_zombie_default|caught_skeleton_default|caught_mummy_default|caught_scorpion_default|caught_vulcanite_default|caught_evil_tome_default|caught_magma_toad_default|timed_spike_bomb_charging_2|timed_spike_bomb_charging_3|timed_spike_bomb_charging_4|toxin_ball|aura_xp_fragment|aura_xp_orb|aura_xp_potion|splash_aura_xp_potion|aura_xp_arrow|firecracker|firecracker_rainbow|firecracker_yellow|firecracker_white|firecracker_red|firecracker_purple|firecracker_pink|firecracker_orange|firecracker_magenta|firecracker_lime|firecracker_light_gray|firecracker_light_blue|firecracker_green|firecracker_gray|firecracker_cyan|firecracker_brown|firecracker_blue|firecracker_black|firecracker_pebble|firecracker_pebble_rainbow|firecracker_pebble_yellow|firecracker_pebble_white|firecracker_pebble_red|firecracker_pebble_purple|firecracker_pebble_pink|firecracker_pebble_orange|firecracker_pebble_magenta|firecracker_pebble_lime|firecracker_pebble_light_gray|firecracker_pebble_light_blue|firecracker_pebble_green|firecracker_pebble_gray|firecracker_pebble_cyan|firecracker_pebble_brown|firecracker_pebble_blue|firecracker_pebble_black|worldbuilder_wand|strongfish_red|strongfish_green|strongfish_moon|wheatfish|moonfish|bombfish|boomerang_fish|root_flounder|abyss_carp|boulder_bass|barnaclejaw|crystalized_wheatfish|darter|darter_shadow|electric_eel|grass_snapper|jungle_spinefish|mangler_catfish|mossback_arapaima|sandbelly_piranha|shadeback_ray|mudbelly_tilapia|mireback_carp|rotslab_eel|aether_minnow|murkborne_ray|eldertide_leviathan|oarfish|alpha_moon_strongfish|bamboo_catfish|blackwater_bream|blackwater_leviathan|boned_sturgeon|bull_shark|channel_sawfish|coastal_mullet|coelacanth|driftwood_catfish|eagle_ray|giant_grouper|giant_moray|giant_stingray|golden_mahseer|greenfin_loach|mangrove_herring|moonlit_boomerang_fish|moonstone_pupfish|mudline_perch|murk_stingray|needlefish|nomai_moray|pearlescent_moonfish|rainbow_guppy|red_snapper|reedglass_minnow|reef_sardine|root_perch|rust_scad|seahorse|snakehead|spined_stickleback|stone_grouper|sumpback_carp|sunset_minnow|tarpon|threadfin_bream|tri_pointed_needlefish|ellie_fish|armoured_searobin|ash_lionfish|barefrost_toothfish|blackfin_icefish|basalt_pipefish|brimstone_spikefish|cinder_leviathan|crowned_flame_angelfish|deepwater_lanternfish|driftice_capelin|ember_chub|embermark_wrasse|eviota_vader|frost_herring|frost_wolf_eel|frostpaint_notie|frozen_grenadier|giant_trevally|glacial_lanternfish|glacial_silverfish|heatwarp_flounder|hatchetfish|ice_spined_notothenia|iceshelf_skate|icy_sculpin|lavaflow_trout|lavawake_slopefish|magma_sardinella|magma_trout|marbled_moray_cod|molten_lotella_cod|northern_wolffish|paleice_rockcod|permafrost_halibut|pithead|polarflash_electron|pyroclast_eel|pyroscale_grouper|red_pyreside|rimesnouted_lancetfish|scorched_sunfish|scored_dace|silver_dragonfish|snow_haddock|volcanic_catfish|volcanic_semperi|rusty_rod|lucky_rod|sturdy_rod|jungle_rod|draugr_rod|cursed_rod|tangle_resistant_rod|speed_rod|carbon_rod|deep_sea_rod|master_rod|obsidian_rod|molten_magma_rod|frost_rod|black_ice_rod|mythic_rod|acorn|acorn_jelly|cows_milk|cheese|caught_fish|fish_fillet|meaty_bone|blinding_pebble|sheeps_milk|yoghurt_pot|truffle|truffle_oil|oats|porridge|dates|date_pudding|poop|fertiliser|medkit|wood_spear|stone_spear|iron_spear|gold_spear|diamond_spear|moonstone_spear|wood_dagger|stone_dagger|iron_dagger|gold_dagger|diamond_dagger|moonstone_dagger|wood_boomerang|stone_boomerang|iron_boomerang|gold_boomerang|diamond_boomerang|moonstone_boomerang|wood_club|stone_club|iron_club|gold_club|diamond_club|moonstone_club|wood_mace|stone_mace|iron_mace|gold_mace|diamond_mace|moonstone_mace|wood_whip|stone_whip|iron_whip|gold_whip|diamond_whip|moonstone_whip|beef_stew|chicken|coleslaw|egg|fish_n_chips|fried_rice|lettuce|omelette|onion|red_cabbage|roast_dinner|salad|stuffed_pepper|sushi|tomato|veg_soup|clock_wood_midday|clock_wood_midnight|clock_wood_late_night|clock_wood_sunrise|clock_wood_early_day|clock_wood_late_day|clock_wood_sunset|clock_wood_early_night|clock_gold_midday|clock_gold_midnight|clock_gold_late_night|clock_gold_sunrise|clock_gold_early_day|clock_gold_late_day|clock_gold_sunset|clock_gold_early_night|lucky_sword_upgrade|lucky_armour_upgrade|lucky_tools_upgrade|lucky_clover|void_net|lucky_bomb|unlucky_bomb|swap_orb|golden_lucky_clover|still_water_bucket|still_lava_bucket|amethite|amethite_fragment|amethite_pickaxe|amethite_axe|amethite_shovel|amethite_sword|amethite_hoe|amethite_helmet|amethite_chestplate|amethite_leggings|amethite_boots|amethite_gauntlets|amethite_bow|amethite_bow_charging_2|amethite_bow_charging_3|amethite_bow_charging_4|amethite_crossbow|amethite_crossbow_charging_2|amethite_crossbow_charging_3|amethite_crossbow_charging_4|amethite_crossbow_charged|amethite_spear|amethite_dagger|amethite_boomerang|amethite_club|amethite_mace|amethite_whip|magmasteel|magmasteel_fragment|magmasteel_pickaxe|magmasteel_axe|magmasteel_shovel|magmasteel_sword|magmasteel_hoe|magmasteel_helmet|magmasteel_chestplate|magmasteel_leggings|magmasteel_boots|magmasteel_gauntlets|magmasteel_bow|magmasteel_bow_charging_2|magmasteel_bow_charging_3|magmasteel_bow_charging_4|magmasteel_crossbow|magmasteel_crossbow_charging_2|magmasteel_crossbow_charging_3|magmasteel_crossbow_charging_4|magmasteel_crossbow_charged|magmasteel_spear|magmasteel_dagger|magmasteel_boomerang|magmasteel_club|magmasteel_mace|magmasteel_whip|rubellite|rubellite_fragment|rubellite_pickaxe|rubellite_axe|rubellite_shovel|rubellite_sword|rubellite_hoe|rubellite_helmet|rubellite_chestplate|rubellite_leggings|rubellite_boots|rubellite_gauntlets|rubellite_bow|rubellite_bow_charging_2|rubellite_bow_charging_3|rubellite_bow_charging_4|rubellite_crossbow|rubellite_crossbow_charging_2|rubellite_crossbow_charging_3|rubellite_crossbow_charging_4|rubellite_crossbow_charged|rubellite_spear|rubellite_dagger|rubellite_boomerang|rubellite_club|rubellite_mace|rubellite_whip|serpentite|serpentite_fragment|serpentite_pickaxe|serpentite_axe|serpentite_shovel|serpentite_sword|serpentite_hoe|serpentite_helmet|serpentite_chestplate|serpentite_leggings|serpentite_boots|serpentite_gauntlets|serpentite_bow|serpentite_bow_charging_2|serpentite_bow_charging_3|serpentite_bow_charging_4|serpentite_crossbow|serpentite_crossbow_charging_2|serpentite_crossbow_charging_3|serpentite_crossbow_charging_4|serpentite_crossbow_charged|serpentite_spear|serpentite_dagger|serpentite_boomerang|serpentite_club|serpentite_mace|serpentite_whip|cursemetal_helmet|cursemetal_chestplate|cursemetal_gauntlets|cursemetal_leggings|cursemetal_boots|kingly_amethite_helmet|kingly_amethite_chestplate|kingly_amethite_gauntlets|kingly_amethite_leggings|kingly_amethite_boots|kingly_diamond_helmet|kingly_diamond_chestplate|kingly_diamond_gauntlets|kingly_diamond_leggings|kingly_diamond_boots|sanguine_shard|sanguine_sword|sanguine_bow|sanguine_bow_charging_2|sanguine_bow_charging_3|sanguine_bow_charging_4|sanguine_crossbow|sanguine_crossbow_charging_2|sanguine_crossbow_charging_3|sanguine_crossbow_charging_4|sanguine_crossbow_charged|sanguine_spear|sanguine_dagger|sanguine_club|sanguine_mace|sanguine_whip|sanguine_staff|sanguine_helmet|sanguine_chestplate|sanguine_gauntlets|sanguine_leggings|sanguine_boots|spectral_shard|spectral_sword|spectral_bow|spectral_bow_charging_2|spectral_bow_charging_3|spectral_bow_charging_4|spectral_crossbow|spectral_crossbow_charging_2|spectral_crossbow_charging_3|spectral_crossbow_charging_4|spectral_crossbow_charged|spectral_spear|spectral_dagger|spectral_club|spectral_mace|spectral_whip|spectral_staff|spectral_helmet|spectral_chestplate|spectral_gauntlets|spectral_leggings|spectral_boots|geo_shard|geo_sword|geo_bow|geo_bow_charging_2|geo_bow_charging_3|geo_bow_charging_4|geo_crossbow|geo_crossbow_charging_2|geo_crossbow_charging_3|geo_crossbow_charging_4|geo_crossbow_charged|geo_spear|geo_dagger|geo_club|geo_mace|geo_whip|geo_staff|geo_helmet|geo_chestplate|geo_gauntlets|geo_leggings|geo_boots|astral_shard|astral_sword|astral_bow|astral_bow_charging_2|astral_bow_charging_3|astral_bow_charging_4|astral_crossbow|astral_crossbow_charging_2|astral_crossbow_charging_3|astral_crossbow_charging_4|astral_crossbow_charged|astral_spear|astral_dagger|astral_club|astral_mace|astral_whip|astral_staff|astral_helmet|astral_chestplate|astral_gauntlets|astral_leggings|astral_boots|wooden_key|stone_key|iron_key|gold_key|diamond_key|goldheart_engine|deepbite_drill_tip|empty_fuel_cell|blackfire_fuel_cell|doom_rivet|doom_crest|raw_copper|copper_bar|iron_grit|gold_grit|copper_grit|charcoal|recall_beacon|iron_hammer|iron_plate|copper_wire|motor|machine_parts|relay_coil|deposit_seed_copper|deposit_seed_gold|deposit_seed_voltite|deposit_seed_coal|deposit_seed_iron|deposit_seed_stone|steel_bar|gold_plate|logic_board|machine_hull|raw_voltite|power_coupler|ore_lens|homing_beacon|pull_charm|vein_breaker|voltite_dust|voltite_cell|sky_pack|dusk_moss|star_alloy|moonstone_dust|comet_shard|comet_core|starbore_drill|core_tier_2|core_tier_3|core_tier_4|core_tier_5|arc_caster|voltplate_helmet|voltplate_chestplate|voltplate_gauntlets|voltplate_leggings|voltplate_boots|wood_blade|wood_guard|wood_handle|stone_blade|stone_guard|stone_handle|iron_blade|iron_guard|iron_handle|gold_blade|gold_guard|gold_handle|diamond_blade|diamond_guard|diamond_handle|moonstone_blade|moonstone_guard|moonstone_handle|magmasteel_blade|magmasteel_guard|magmasteel_handle|sanguine_blade|sanguine_guard|sanguine_handle|astral_blade|astral_guard|astral_handle|moonstone_sword|magmaward_fuel|raw_uranium|uranium_grit|uranium_pellet|plutonium_pellet|spent_pellet|glow_dust|biomass|graphite|containment_plate|heat_exchanger|focus_lens|nova_matter|deposit_seed_uranium|reactor_blueprint|wrench|advanced_coupler|nova_upgrade|jetpack|nova_jetpack|nova_helmet|nova_chestplate|nova_gauntlets|nova_leggings|nova_boots|nova_blade|mob_cage|mob_cage_filled|nova_multitool|pocket_terminal|comet_beacon|nova_wrench",
-      Ne = "############################################################################################################################################4+##&###############%####$##3########################0######&#####&####$%###############<#####$#&###%##########'*######G%#####-$#$###7################################'###('######F$$#9-#8##################O$###############(#'##-#$)(##C$####2#######################.###################$$###K'N2##########################",
-      Qe = "amethite_armour_2|astral_armour_2|beetroot_plant_stage0|beetroot_plant_stage1|beetroot_plant_stage2|berry_bush_stage0|book_page|camel_painting_option2|carrot_plant_stage0|carrot_plant_stage1|carrot_plant_stage2|crimson_trapdoor|cursemetal_armour_2|date_pudding_option2|dates_option2|diamond_armour_2|empty_armor_slot_boots|empty_armor_slot_chestplate|empty_armor_slot_gauntlets|empty_armor_slot_helmet|empty_armor_slot_leggings|fur_armour_2|geo_armour_2|gold_armour_2|iron_armour_2|iron_trapdoor|jet_armour_2|kingly_amethite_armour_2|kingly_diamond_armour_2|magmasteel_armour_2|military_armour_2|mob_capsule|mob_capsule_filled|netherite_hoe|nova_armour_2|nova_jet_armour_2|placeholder|potato_plant_stage0|potato_plant_stage1|potato_plant_stage2|potion|rice_seeds|rubellite_armour_2|sanguine_armour_2|serpentite_armour_2|spectral_armour_2|string|vine|voltplate_armour_2|warped_trapdoor|wireless_terminal|wood_armour_2"
+    const pr = 1 << 20,
+      sr = 1 << 21,
+      Kr = 1024,
+      Cr = 2048;
+
+    function br(rr, Lr, tr) {
+      const br = rr + pr,
+        kr = Lr + Kr,
+        Sr = tr + pr;
+      return br < 0 || br >= sr || Sr < 0 || Sr >= sr || kr < 0 || kr >= Cr ? -1 : (br * sr + Sr) * Cr + kr
+    }
+  },
+  38385: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => pr,
+      e: () => Cr,
+      h: () => sr,
+      j: () => Kr,
+      n: () => Rr,
+      q: () => Sr,
+      t: () => kr,
+      w: () => br
+    });
+    tr(4161);
+    tr(38389);
+
+    function pr(rr) {}
+
+    function sr(rr) {}
+
+    function Kr(rr) {}
+
+    function Cr(rr) {}
+
+    function br(rr) {}
+
+    function kr(rr, Lr, tr) {}
+
+    function Sr(rr) {}
+
+    function Rr(rr) {}
+  },
+  38370: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => jr,
+      c: () => er,
+      f: () => Qr,
+      g: () => Yr,
+      i: () => hr,
+      j: () => nr,
+      n: () => Dr,
+      r: () => xr,
+      t: () => vr,
+      u: () => wr,
+      y: () => Er,
+      A: () => Ir,
+      C: () => lr,
+      G: () => or,
+      I: () => Gr,
+      M: () => Tr,
+      Q: () => Wr
+    });
+    var pr = tr(6077),
+      sr = tr(38376),
+      Kr = (tr(38385), tr(12));
+    class Cr {
+      constructor(rr, Lr) {
+        this.memory = rr, this.access = Lr, this.cursor = 0, this.dropped = 0, this.buffer = null, this.ptr = 0, this.Ky = 0, this.u32 = new Kr.l(0), this.f32 = new Kr.f(0), this.u8 = new Kr.b(0), this.dataView = new Kr.j(new ArrayBuffer(0)), this.refresh()
+      }
+      refresh() {
+        this.ptr = this.access.ptr(), this.Ky = this.access.Ky(), this.buffer = (0, Kr.G)(this.memory()), this.u32 = new Kr.l(this.buffer, this.ptr, this.Ky >>> 2), this.f32 = new Kr.f(this.buffer, this.ptr, this.Ky >>> 2), this.u8 = new Kr.b(this.buffer, this.ptr, this.Ky), this.dataView = new Kr.j(this.buffer, this.ptr, this.Ky)
+      }
+      ensureViews() {
+        (0, Kr.G)(this.memory()) !== this.buffer && this.refresh()
+      }
+      get view() {
+        return this.ensureViews(), this.dataView
+      }
+      room(rr) {
+        return !!this.fits(rr) || (this.dropped++, !1)
+      }
+      fits(rr) {
+        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.cursor;
+        this.ensureViews();
+        const tr = Lr + rr;
+        return tr <= this.Ky || tr <= pr.Vc && 0 !== this.access.reserve(tr) && (this.refresh(), tr <= this.Ky)
+      }
+      consume(rr) {
+        const Lr = this.cursor - rr;
+        Lr > 0 && rr > 0 && (this.ensureViews(), this.u8.copyWithin(0, rr, this.cursor)), this.cursor = Lr > 0 ? Lr : 0
+      }
+      writeRecord(rr, Lr, tr, sr, Kr) {
+        if (!this.room(pr.Cb)) return !1;
+        const Cr = this.cursor >>> 2;
+        return this.u32[Cr] = 65535 & rr | (65535 & Lr) << 16, this.f32[Cr + 1] = tr, this.f32[Cr + 2] = sr, this.u32[Cr + 3] = Kr >>> 0, this.cursor += pr.Cb, !0
+      }
+      writeOptions(rr, Lr) {
+        const tr = Lr.byteLength,
+          sr = pr.Cb + (0, pr.ve)(tr);
+        if (!this.fits(sr)) return !1;
+        const Kr = this.cursor,
+          Cr = Kr >>> 2;
+        this.u32[Cr] = pr.Gb.Options, this.u32[Cr + 1] = tr, this.u32[Cr + 2] = 0, this.u32[Cr + 3] = rr >>> 0;
+        const br = Kr + pr.Cb;
+        return this.u8.set(Lr, br), this.u8.fill(0, br + tr, Kr + sr), this.cursor += sr, !0
+      }
+      writeWorkerRecord(rr, Lr, tr, sr, Kr, Cr) {
+        const br = Cr.byteLength,
+          kr = pr.Xd + (0, pr.ve)(br);
+        if (br > pr.Ud) return this.dropped++, !1;
+        if (!this.room(kr)) return !1;
+        const Sr = this.cursor,
+          Rr = Sr >>> 2;
+        this.u32[Rr] = rr >>> 0, this.u32[Rr + 1] = 65535 & Lr | (65535 & tr) << 16, this.u32[Rr + 2] = sr >>> 0, this.u32[Rr + 3] = Kr >>> 0, this.u32[Rr + 4] = br;
+        const Nr = Sr + pr.Xd;
+        return this.u8.set(Cr, Nr), this.u8.fill(0, Nr + br, Sr + kr), this.cursor += kr, !0
+      }
+      written() {
+        return this.ensureViews(), this.u8.subarray(0, this.cursor)
+      }
+      writeFrame(rr, Lr) {
+        return this.writeNet(pr.nc.Frame, rr, Lr)
+      }
+      writeOpen(rr) {
+        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return this.writeNet(pr.nc.Open, rr, kr(Lr))
+      }
+      writeClose(rr) {
+        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return this.writeNet(pr.nc.Close, rr, kr(Lr))
+      }
+      writeNet(rr, Lr, tr) {
+        const sr = tr.byteLength,
+          Kr = pr.lc + (0, pr.ve)(sr);
+        if (sr > pr.gc) return this.dropped++, !1;
+        if (!this.room(Kr)) return !1;
+        const Cr = this.cursor;
+        this.u32[Cr >>> 2] = sr, this.u32[1 + (Cr >>> 2)] = (0, pr.se)(rr, Lr);
+        const br = Cr + pr.lc;
+        return this.u8.set(tr, br), this.u8.fill(0, br + sr, Cr + Kr), this.cursor += Kr, !0
+      }
+      FN(rr, Lr, tr) {
+        const sr = pr.t + (0, pr.ve)(tr);
+        if (!this.room(sr)) return -1;
+        const Kr = this.cursor;
+        this.u32[Kr >>> 2] = 65535 & rr | (65535 & Lr) << 16, this.u32[1 + (Kr >>> 2)] = tr;
+        const Cr = Kr + pr.t;
+        return this.u8.fill(0, Cr, Kr + sr), this.cursor += sr, Cr
+      }
+      growForCmd(rr) {
+        return this.fits(pr.t + (0, pr.ve)(rr), 0)
+      }
+      writeCmd(rr, Lr, tr) {
+        const pr = this.FN(rr, Lr, tr.byteLength);
+        return !(pr < 0) && (this.u8.set(tr, pr), !0)
+      }
+      copyWritten(rr, Lr) {
+        return this.ensureViews(), this.u8.slice(rr, rr + Lr)
+      }
+    }
+    const br = new Kr.b(0);
+
+    function kr(rr) {
+      if (0 === rr) return br;
+      const Lr = new Kr.b(pr.kc);
+      for (let tr = 0; tr < pr.kc; tr++) Lr[tr] = rr >>> 8 * tr & 255;
+      return Lr
+    }
+    class Sr {
+      constructor(rr, Lr) {
+        this.input = void 0, this.net = void 0, this.worker = void 0, this.cmd = void 0, this.input = new Cr(Lr, {
+          ptr: () => rr.jy(),
+          Ky: () => rr.PCr(),
+          reserve: Lr => rr.Nbr(Lr)
+        }), this.net = new Cr(Lr, {
+          ptr: () => rr.QCr(),
+          Ky: () => rr.GCr(),
+          reserve: Lr => rr.ybr(Lr)
+        }), this.worker = new Cr(Lr, {
+          ptr: () => rr.Obr(),
+          Ky: () => rr.obr(),
+          reserve: Lr => rr.qbr(Lr)
+        }), this.cmd = new Cr(Lr, {
+          ptr: () => rr.xCr(),
+          Ky: () => rr.vCr(),
+          reserve: Lr => rr.wCr(Lr)
+        })
+      }
+      reset(rr, Lr, tr) {
+        this.input.consume(rr), this.worker.consume(Lr), this.cmd.consume(tr)
+      }
+    }
+    var Rr = tr(4354),
+      Nr = tr(38070),
+      yr = tr(3617),
+      qr = tr(6074),
+      Br = tr(38397);
+    const ar = 1 << 24,
+      er = "coreFrame",
+      Zr = "fatalStatus",
+      vr = "otherCall",
+      wr = "coreRings",
+      xr = "netIn",
+      jr = "abi",
+      gr = "netOut",
+      cr = "workerOut",
+      lr = "worldgenHost",
+      fr = "eventWalker",
+      ur = "netEvent",
+      Hr = "envEvent",
+      Er = "sharedTables",
+      Yr = "inputAction",
+      Fr = "frameSends",
+      ir = new Set([fr, ur, Hr, Fr, Yr, Er]),
+      nr = "wasmMemory",
+      Dr = "meshHost";
+
+    function Tr(rr, Lr) {
+      rr.forEachWorkerOut(((tr, sr, Kr) => {
+        if ((0, pr.ne)(tr)) try {
+          var Cr;
+          null === (Cr = Lr.worldgen) || void 0 === Cr || Cr.take(tr, Kr)
+        } catch (kr) {
+          rr.crash(lr, kr)
+        } else try {
+          var br;
+          null === (br = Lr.mesh) || void 0 === br || br.take(tr, sr, Kr)
+        } catch (kr) {
+          rr.crash(Dr, kr)
+        }
+      }))
+    }
+    const Jr = 1048576;
+
+    function Wr(rr, Lr) {
+      let tr = !1;
+      const pr = () => {
+        tr = !1, Lr()
+      };
+      return () => {
+        !tr && rr.cursor >= Jr && (tr = !0, queueMicrotask(pr))
+      }
+    }
+    const Pr = new Set([Zr, vr, lr, Dr]);
+
+    function or(rr) {
+      return ir.has(rr.site) ? rr.error instanceof WebAssembly.RuntimeError || (0, sr.l)(rr.error) : !Pr.has(rr.site) && rr.error instanceof Error
+    }
+    const Or = "events",
+      Ar = [],
+      dr = "debugLog",
+      Ir = "terrainTextures",
+      Xr = "sunShadowTextures",
+      Mr = "joinWarm",
+      hr = {
+        Home: 0,
+        Play: 1,
+        Joined: 2
+      },
+      mr = new TextDecoder;
+
+    function Gr(rr, Lr) {
+      const {
+        site: tr,
+        error: sr,
+        header: Kr
+      } = rr, Cr = Kr ? (0, pr.ge)(Kr.lastError) : "noFrame", br = `CORE-${tr===Zr?Cr:tr}`, kr = null === sr || void 0 === sr ? "" : ` ${(0,Nr.n)(sr)}`, Sr = {
+        site: tr,
+        wasmBuild: Lr.wasm,
+        clientVersion: Lr.client
+      };
+      return Kr && (Sr.status = String(Kr.status), Sr.lastError = Cr, Sr.lastErrorCode = String(Kr.lastError), Sr.lastErrorDetail = String(Kr.lastErrorDetail), Sr.errorCount = String(Kr.errorCount), Sr.frameIndex = String(Kr.frameIndex), Sr.tickIndex = String(Kr.tickIndex)), {
+        code: br,
+        message: `core ${tr}, last error ${Cr};${kr}`,
+        details: Sr
+      }
+    }
+    class Qr {
+      constructor(rr, Lr, tr) {
+        let pr = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        this.core = rr, this.memory = Lr, this.handlers = tr, this.webGpu = pr, this.rings = void 0, this.lastHeader = null, this.lastFrameKind = "none", this.stopped = !1, this.netKept = 0, this.keptFrames = 0, this.headerBuffer = null, this.header = new Uint32Array(0), this.loadCountsBuffer = null, this.loadCounts = new Uint32Array(0), this.unsentUiPrefs = null, this.eventWalker = null, this.netOffsets = [], this.frameEvents = {
+          ptr: 0,
+          len: 0,
+          net: Ar,
+          netOffsets: this.netOffsets,
+          kind: "none"
+        }, this.unsentEnvPrefs = null, this.unsentLookPrefs = null, this.envEvents = [], this.graceEvents = [], this.unsentOptions = [], this.optionsDropped = 0, this.drawsHeld = !1, this.gameHost = null, this.atSendsStop = !1, this.rings = new Sr(rr, Lr)
+      }
+      get netKeptFrames() {
+        return this.keptFrames
+      }
+      get netWrittenSinceFrame() {
+        return this.rings.net.cursor - this.netKept
+      }
+      hasPendingCommands() {
+        return this.rings.cmd.cursor > 0
+      }
+      framePaces(rr) {
+        if (this.stopped || this.drawsHeld) return !1;
+        try {
+          return this.core.TCr(rr)
+        } catch (Lr) {
+          return this.crash(er, Lr), !1
+        }
+      }
+      renderMid(rr) {
+        if (this.stopped || this.drawsHeld || !this.writePendingInput()) return pr.$b.Refused;
+        try {
+          return this.core.SZ(rr, this.rings.input.cursor)
+        } catch (Lr) {
+          return this.crash(er, Lr), pr.$b.Refused
+        }
+      }
+      midRefusal(rr) {
+        if (this.stopped || this.drawsHeld || void 0 === this.core.mCr) return ar;
+        try {
+          return this.core.mCr(rr)
+        } catch (Lr) {
+          return this.crash(er, Lr), ar
+        }
+      }
+      get isStopped() {
+        return this.stopped
+      }
+      frame(rr, Lr) {
+        var tr;
+        let Kr = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        if (this.stopped) return !1;
+        if (!this.writePendingInput()) return !1;
+        const {
+          input: Cr,
+          net: br,
+          worker: kr,
+          cmd: Sr
+        } = this.rings, Rr = br.cursor, Nr = Lr && !this.drawsHeld;
+        let yr = pr.U.Fatal;
+        const ar = Cr.cursor,
+          vr = kr.cursor,
+          wr = Sr.cursor;
+        let jr, gr = null;
+        const cr = this.handlers.onSends;
+        try {
+          const Lr = (Nr ? pr.mb.Draws : 0) | (Kr ? pr.mb.NetAll : 0) | (cr ? pr.mb.StopForSends : 0);
+          yr = (0, Br.g)((() => {
+            let tr = this.core.frame(rr, ar, br.cursor, vr, Lr, wr);
+            for (; tr === pr.yd && cr;) {
+              var sr;
+              if (jr ??= null === (sr = this.gameHost) || void 0 === sr ? void 0 : sr.takeFault(), void 0 === jr && !this.takeSends(cr)) return pr.U.Fatal;
+              tr = this.core.eZ()
+            }
+            return tr
+          }))
+        } catch (Ir) {
+          gr = {
+            error: Ir
+          }
+        }
+        jr ??= null === (tr = this.gameHost) || void 0 === tr ? void 0 : tr.takeFault();
+        const lr = this.stopped || null !== gr || void 0 !== jr;
+        this.rings.reset(lr ? Cr.cursor : ar, lr ? kr.cursor : vr, lr ? Sr.cursor : wr);
+        const Hr = null === gr && void 0 === jr,
+          Er = Hr && !this.stopped && yr === pr.U.Fatal && 0 === this.core.zq(),
+          Yr = Hr && !Er ? this.headerView() : null,
+          Fr = Er ? {
+            ...null !== (ir = this.lastHeader) && void 0 !== ir ? ir : (0, pr.we)(new Uint32Array(pr.sb)),
+            status: pr.U.Fatal,
+            lastError: pr.R.CoreBusy,
+            lastErrorDetail: 0
+          } : null === Yr ? null : (0, pr.we)(Yr);
+        var ir;
+        null !== Fr && (this.lastHeader = Fr);
+        const nr = null !== Fr && yr !== pr.U.Fatal,
+          Dr = nr && null !== Yr ? Yr[pr.wb.NetInKept] : 0,
+          Tr = nr && Dr <= Rr && Dr % 4 === 0 ? Dr : null;
+        var Jr, Wr;
+        null !== Fr && null !== Tr && yr === pr.U.Errors && (null === (Jr = (Wr = this.handlers).onErrors) || void 0 === Jr || Jr.call(Wr, Fr));
+        const Pr = null === Tr ? Ar : this.readEvents(Rr);
+        if (br.consume(Rr - (null !== Tr && void 0 !== Tr ? Tr : 0)), this.netKept = null !== Tr && void 0 !== Tr ? Tr : 0, this.keptFrames = this.netKept > 0 ? this.keptFrames + 1 : 0, null !== gr) return this.crash(er, void 0 === jr || jr instanceof sr.d ? gr.error : jr), !1;
+        if (void 0 !== jr || null === Fr) return this.crashOn(er, jr), !1;
+        if (Er) return this.crash(Zr, null), !1;
+        const or = this.headerView()[pr.wb.FrameDraw];
+        if (this.lastFrameKind = (0, qr.d)(Nr, or), yr === pr.U.Fatal) return this.crash(Zr, null), !1;
+        if (null === Tr) return this.crash(xr, `the core kept ${Dr} of ${Rr} net-in bytes`), !1;
+        if (this.eventWalker) {
+          if (this.stopped) return !1;
+          const rr = this.frameEvents,
+            Lr = this.headerView();
+          rr.ptr = Lr[pr.wb.EventsPtr], rr.len = Lr[pr.wb.EventsLen], rr.net = Pr, rr.kind = this.lastFrameKind;
+          try {
+            this.eventWalker(rr)
+          } catch (Ir) {
+            return this.crashOn(fr, Ir), !1
+          }
+          return this.handEnvEvents()
+        }
+        for (const pr of Pr) {
+          if (this.stopped) return !1;
+          try {
+            var Or, dr;
+            null === (Or = (dr = this.handlers).onNetEvent) || void 0 === Or || Or.call(dr, pr)
+          } catch (Ir) {
+            return this.crashOn(ur, Ir), !1
+          }
+        }
+        return this.handEnvEvents()
+      }
+      handEnvEvents() {
+        for (const Kr of this.graceEvents) {
+          if (this.stopped) return !1;
+          try {
+            var rr, Lr;
+            null === (rr = (Lr = this.handlers).onReconnectGrace) || void 0 === rr || rr.call(Lr, Kr)
+          } catch (sr) {
+            return this.crashOn(ur, sr), !1
+          }
+        }
+        for (const Kr of this.envEvents) {
+          if (this.stopped) return !1;
+          try {
+            var tr, pr;
+            null === (tr = (pr = this.handlers).onEnvEvent) || void 0 === tr || tr.call(pr, Kr)
+          } catch (sr) {
+            return this.crashOn(Hr, sr), !1
+          }
+        }
+        return !this.stopped
+      }
+      setEventWalker(rr) {
+        this.eventWalker = rr
+      }
+      writePendingInput() {
+        if (this.stopped) return !1;
+        const {
+          input: rr
+        } = this.rings;
+        try {
+          const Lr = this.unsentUiPrefs;
+          Lr && rr.writeRecord(pr.Gb.UiPrefs, 0, Lr.nametagCutDistance, 0, (0, pr.ye)(Lr)) && (this.unsentUiPrefs = null);
+          const tr = this.unsentEnvPrefs;
+          tr && rr.writeRecord(pr.Gb.EnvPrefs, (0, pr.je)(tr), tr.fogChunks, 0, 0) && (this.unsentEnvPrefs = null);
+          const sr = this.unsentLookPrefs;
+          sr && rr.writeRecord(pr.Gb.Sensitivity, 0, sr.mouse, sr.touch, (0, yr.i)(sr.fovPercent)) && (this.unsentLookPrefs = null);
+          let Kr = 0;
+          for (const {
+              aux: pr,
+              payload: Cr
+            }
+            of this.unsentOptions) {
+            if (!rr.writeOptions(pr, Cr)) {
+              if (rr.cursor > 0) break;
+              this.optionsDropped++
+            }
+            Kr++
+          }
+          Kr > 0 && this.unsentOptions.splice(0, Kr)
+        } catch (Lr) {
+          return this.crash(wr, Lr), !1
+        }
+        return !0
+      }
+      setHoldDraws(rr) {
+        this.drawsHeld = rr
+      }
+      setUiPrefs(rr) {
+        this.unsentUiPrefs = {
+          ...rr
+        }
+      }
+      setEnvPrefs(rr) {
+        this.unsentEnvPrefs = {
+          ...rr
+        }
+      }
+      setLookPrefs(rr) {
+        this.unsentLookPrefs = {
+          ...rr
+        }
+      }
+      queueOptions(rr, Lr) {
+        return !this.isStopped && (Lr.byteLength > pr.sc.PayloadMaxBytes ? (this.optionsDropped++, !1) : (this.unsentOptions.push({
+          aux: rr,
+          payload: Lr
+        }), !0))
+      }
+      setChunkCap(rr) {
+        return this.callCore("setChunkCap", null, (Lr => Lr.gbr(rr)))
+      }
+      shedMemory(rr) {
+        const Lr = this.callCore("shedMemory", null, (Lr => Lr.nbr(rr)));
+        return 0 === Lr ? null : Lr
+      }
+      releaseLeftGame() {
+        this.callCore("releaseLeftGame", void 0, (rr => {
+          rr.sbr()
+        }))
+      }
+      addDistanceInUse() {
+        const rr = this.callCore("addDistanceInUse", null, (rr => rr.NCr()));
+        return 0 === rr ? null : rr
+      }
+      setChunkAddDistance(rr, Lr) {
+        return this.callCore("setChunkAddDistance", !1, (tr => tr.jbr(rr, Lr)))
+      }
+      setGameHost(rr) {
+        return this.callCore("setGameHost", !1, (Lr => (Lr.DCr(rr), this.gameHost = rr, !0)))
+      }
+      setAntiCheatProbes(rr) {
+        return this.callCore("setAntiCheatProbes", !1, (Lr => Lr.vbr(rr)))
+      }
+      setAmbientOcclusion(rr) {
+        this.callCore("setAmbientOcclusion", void 0, (Lr => {
+          Lr.Zbr(rr)
+        }))
+      }
+      setPoseLod(rr) {
+        this.callCore("setPoseLod", void 0, (Lr => {
+          Lr.ubr(rr)
+        }))
+      }
+      setDebugLog(rr, Lr) {
+        this.callCore(dr, void 0, (tr => {
+          tr.NZ(rr, Lr)
+        }))
+      }
+      takeDebugLog(rr) {
+        return this.callCore(dr, [], (Lr => Lr.yZ(rr)))
+      }
+      setTextureLayers(rr) {
+        return this.callCore("setTextureLayers", !1, (Lr => Lr.ibr(rr)))
+      }
+      setBlockColours(rr) {
+        let {
+          blocks: Lr,
+          counts: tr,
+          values: pr
+        } = rr;
+        return this.callCore("setBlockColours", !1, (rr => rr.FKr(Lr, tr, pr)))
+      }
+      terrainTextureNames() {
+        return this.callCore(Ir, [], (rr => rr.Pbr()))
+      }
+      setTerrainTextures(rr, Lr, tr, pr) {
+        return this.callCore(Ir, !1, (sr => sr.Fbr(rr, tr, Lr, pr)))
+      }
+      setShaderPack(rr, Lr, tr, pr, sr, Kr) {
+        return this.callCore("setShaderPack", !1, (Cr => {
+          var br, kr;
+          return null !== (br = null === (kr = Cr.Ebr) || void 0 === kr ? void 0 : kr.call(Cr, rr, Lr, tr, pr, sr, Kr)) && void 0 !== br && br
+        }))
+      }
+      warmBeforeJoin(rr, Lr) {
+        Lr !== hr.Joined && (0, Rr.g)(this.webGpu) || this.callCore(Mr, void 0, (tr => {
+          var pr;
+          null === (pr = tr.nCr) || void 0 === pr || pr.call(tr, rr, Lr)
+        }))
+      }
+      firstViewTerrainCodes() {
+        return this.callCore(Mr, null, (rr => {
+          var Lr, tr;
+          return null !== (Lr = null === (tr = rr.nKr) || void 0 === tr ? void 0 : tr.call(rr)) && void 0 !== Lr ? Lr : null
+        }))
+      }
+      sunShadowWantedTextures() {
+        return this.callCore(Xr, null, (rr => {
+          var Lr, tr;
+          return null !== (Lr = null === (tr = rr.Dbr) || void 0 === tr ? void 0 : tr.call(rr)) && void 0 !== Lr ? Lr : null
+        }))
+      }
+      setSunShadowTexture(rr, Lr, tr, pr, sr) {
+        this.callCore(Xr, void 0, (Kr => {
+          var Cr;
+          null === (Cr = Kr.Ybr) || void 0 === Cr || Cr.call(Kr, rr, Lr, tr, pr, sr)
+        }))
+      }
+      takeSunShadowWarnings() {
+        return this.callCore(Xr, [], (rr => {
+          var Lr, tr;
+          return null !== (Lr = null === (tr = rr.Jbr) || void 0 === tr ? void 0 : tr.call(rr)) && void 0 !== Lr ? Lr : []
+        }))
+      }
+      sunShadowsHeld() {
+        return this.callCore(Xr, null, (rr => {
+          var Lr, tr;
+          return null !== (Lr = null === (tr = rr.Tbr) || void 0 === tr ? void 0 : tr.call(rr)) && void 0 !== Lr ? Lr : null
+        }))
+      }
+      callCore(rr, Lr, tr) {
+        if (this.stopped) return Lr;
+        try {
+          return tr(this.core)
+        } catch (pr) {
+          return this.crash(rr, pr), Lr
+        }
+      }
+      readEvents(rr) {
+        this.netOffsets.length = 0;
+        const Lr = this.headerView(),
+          tr = Lr[pr.wb.EventsPtr],
+          sr = Lr[pr.wb.EventsLen];
+        if (this.envEvents.length = 0, this.graceEvents.length = 0, 0 === sr) return Ar;
+        const Kr = [],
+          Cr = this.memory().buffer;
+        if (tr % 4 !== 0 || tr + sr > Cr.byteLength) return this.crash(Or, `events of ${sr} bytes at ${tr} outside ${Cr.byteLength} bytes of memory`), Ar;
+        const br = new DataView(Cr, tr, sr),
+          kr = this.rings.net,
+          Sr = (Lr, tr) => Lr + tr <= rr ? kr.copyWritten(Lr, tr) : null;
+        let Rr = 0;
+        for (; Rr < sr;) {
+          const rr = Rr + pr.cb,
+            Lr = rr <= sr ? br.getUint32(Rr, !0) : -1,
+            kr = Lr >>> 16;
+          if (Lr < 0 || kr > sr - rr) return this.crash(Or, `event record at ${Rr} overruns its ${sr} bytes`), Ar;
+          const Hr = 65535 & Lr,
+            Er = Lr => br.getUint32(rr + 4 * Lr, !0);
+          if (Hr === pr.gb.RawMessage) {
+            const rr = kr >= pr.Wc.BYTES ? 65535 & Er(1) : -1,
+              Lr = rr === pr.Wc.STRING_TYPE,
+              tr = kr === (Lr ? pr.Wc.STRING_TYPE_BYTES : pr.Wc.BYTES) ? Sr(Er(2), Er(3)) : null,
+              sr = Lr && tr ? Sr(Er(4), Er(5)) : null;
+            if (!tr || Lr && !sr) return this.crash(Or, `RawMessage at ${Rr} of ${kr} bytes names bytes outside net-in`), Ar;
+            this.netOffsets.push(Rr), Kr.push({
+              type: "message",
+              conn: Er(0),
+              XC: rr,
+              payloadKind: Er(1) >>> 16,
+              payload: tr,
+              stringType: sr ? mr.decode(sr) : null
+            })
+          } else if (Hr === pr.gb.CoreErrors) {
+            var Nr, yr;
+            const rr = kr >= 4 ? Er(0) : -1;
+            if (rr < 0 || rr > pr.O.PAIRS_MAX || kr !== 4 * (pr.O.FIXED_WORDS + pr.O.PAIR_WORDS * rr)) return this.crash(Or, `CoreErrors at ${Rr} of ${kr} bytes`), Ar;
+            const Lr = [];
+            for (let tr = 0; tr < rr; tr++) Lr.push({
+              code: Er(1 + 2 * tr),
+              detail: Er(2 + 2 * tr)
+            });
+            null === (Nr = (yr = this.handlers).onCoreErrors) || void 0 === Nr || Nr.call(yr, Lr, Er(1 + 2 * rr))
+          } else if (Hr === pr.gb.RenderReload) {
+            var qr, Br;
+            if (kr !== pr.id.BYTES) return this.crash(Or, `RenderReload at ${Rr} of ${kr} bytes`), Ar;
+            null === (qr = (Br = this.handlers).onRenderReload) || void 0 === qr || qr.call(Br, Er(0), Er(1), Er(2))
+          } else if (Hr === pr.gb.JoinPreloadEnded) {
+            var ar, er;
+            if (kr !== pr.Nb.BYTES) return this.crash(Or, `JoinPreloadEnded at ${Rr} of ${kr} bytes`), Ar;
+            null === (ar = (er = this.handlers).onJoinPreloadEnded) || void 0 === ar || ar.call(er, {
+              chunks: Er(pr.Nb.CHUNKS),
+              bytes: Er(pr.Nb.BYTES_HELD),
+              asked: Er(pr.Nb.ASKED),
+              replaced: Er(pr.Nb.REPLACED),
+              dropped: Er(pr.Nb.DROPPED)
+            })
+          } else if (Hr === pr.gb.Images) {
+            var Zr, vr;
+            null === (Zr = (vr = this.handlers).onImages) || void 0 === Zr || Zr.call(vr, new Uint8Array(Cr.slice(tr + rr, tr + rr + kr)))
+          } else if (Hr === pr.gb.ModelRequests)
+            for (let tr = 0; tr < kr >>> 2; tr++) {
+              var wr, xr;
+              null === (wr = (xr = this.handlers).onModelRequest) || void 0 === wr || wr.call(xr, Er(tr))
+            } else if (Hr === pr.gb.ModelTaken) {
+              var jr, gr;
+              if (kr < 4) return this.crash(Or, `ModelTaken at ${Rr} of ${kr} bytes`), Ar;
+              const rr = new Uint32Array((kr >>> 2) - 1);
+              for (let Lr = 0; Lr < rr.length; Lr++) rr[Lr] = Er(1 + Lr);
+              null === (jr = (gr = this.handlers).onModelTaken) || void 0 === jr || jr.call(gr, Er(0), rr)
+            } else if (Hr === pr.gb.TerrainTexturesWanted) {
+            var cr, lr;
+            if (0 !== kr) return this.crash(Or, `TerrainTexturesWanted at ${Rr} of ${kr} bytes`), Ar;
+            null === (cr = (lr = this.handlers).onTerrainTexturesWanted) || void 0 === cr || cr.call(lr)
+          } else if (Hr === pr.gb.KeepAliveDue) {
+            var fr, ur;
+            if (kr > pr.Rb) return this.crash(Or, `KeepAliveDue at ${Rr} of ${kr} bytes`), Ar;
+            null === (fr = (ur = this.handlers).onKeepAlive) || void 0 === fr || fr.call(ur, new Uint8Array(Cr, tr + rr, kr).slice())
+          } else if (Hr === pr.gb.ConnectionState) {
+            if (kr !== pr.x) return this.crash(Or, `ConnectionState at ${Rr} of ${kr} bytes`), Ar;
+            this.netOffsets.push(Rr), Kr.push({
+              type: "connection",
+              conn: Er(0),
+              phase: Er(1),
+              code: 0 | Er(2)
+            })
+          } else if (Hr === pr.gb.EnvLighting || Hr === pr.gb.SkyImages) {
+            if (kr !== (Hr === pr.gb.EnvLighting ? pr._ : pr.Cd)) return this.crash(Or, `event ${Hr} at ${Rr} of ${kr} bytes`), Ar;
+            this.envEvents.push({
+              kind: Hr,
+              payload: new Uint8Array(Cr.slice(tr + rr, tr + rr + kr))
+            })
+          } else if (Hr === pr.gb.ReconnectGrace) {
+            if (kr !== pr.Ic) return this.crash(Or, `ReconnectGrace at ${Rr} of ${kr} bytes`), Ar;
+            const rr = Er(2);
+            this.graceEvents.push({
+              conn: Er(0),
+              graceMs: Er(1),
+              sessionBased: 0 !== (rr & pr._c.SessionBased),
+              replayOffer: 0 !== (rr & pr._c.ReplayOffer)
+            })
+          }
+          Rr = rr + (0, pr.ve)(kr)
+        }
+        return Kr
+      }
+      takeSends(rr) {
+        this.atSendsStop = !0;
+        try {
+          rr()
+        } catch (Lr) {
+          this.crashOn(Fr, Lr)
+        } finally {
+          this.atSendsStop = !1
+        }
+        return !this.stopped
+      }
+      forEachNetOut(rr) {
+        this.forEachOut(gr, "net-out", pr.wb.NetOutPtr, pr.wb.NetOutLen, pr.lc, 0, ((Lr, tr, sr, Kr) => {
+          const Cr = (0, pr.pe)(tr);
+          Cr === pr.nc.Frame ? rr((0, pr.oe)(tr), sr) : this.crash(gr, `net-out record at ${Kr} is kind ${Cr}, not a frame`)
+        }))
+      }
+      forEachWorkerOut(rr) {
+        this.forEachOut(cr, "worker-out", pr.wb.WorkerOutPtr, pr.wb.WorkerOutLen, pr.Sd, 4, ((Lr, tr, sr, Kr) => {
+          const Cr = 255 & Lr,
+            br = Cr === pr.de.Init ? this.initOf(sr, Kr) : sr;
+          null !== br && rr(Cr, Lr >>> 8 & 16777215, br)
+        }))
+      }
+      initOf(rr, Lr) {
+        const tr = this.memory().buffer;
+        if (rr.byteLength !== pr.xb) return this.crash(cr, `worker-out Init record at ${Lr} is ${rr.byteLength} bytes, not a view`), null;
+        const sr = new DataView(rr.buffer, rr.byteOffset, pr.xb),
+          Kr = sr.getUint32(0, !0),
+          Cr = sr.getUint32(4, !0);
+        return Kr + Cr > tr.byteLength ? (this.crash(cr, `worker-out Init record at ${Lr} names ${Cr} bytes at ${Kr} outside ${tr.byteLength} bytes of memory`), null) : new Uint8Array(tr, Kr, Cr)
+      }
+      forEachOut(rr, Lr, tr, sr, Kr, Cr, br) {
+        if (!this.headerReadable()) return;
+        const kr = this.headerView(),
+          Sr = kr[tr],
+          Rr = kr[sr];
+        if (0 === Rr) return;
+        const Nr = this.memory().buffer;
+        if (Sr % 4 !== 0 || Sr + Rr > Nr.byteLength) return void this.crash(rr, `${Lr} of ${Rr} bytes at ${Sr} outside ${Nr.byteLength} bytes of memory`);
+        const yr = new DataView(Nr, Sr, Rr);
+        let qr = 0;
+        for (; qr < Rr;) {
+          const tr = qr + Kr,
+            sr = tr <= Rr ? yr.getUint32(qr + Cr, !0) : -1;
+          if (sr < 0 || sr > Rr - tr) return void this.crash(rr, `${Lr} record at ${qr} overruns its ${Rr} bytes`);
+          if (br(yr.getUint32(qr, !0), yr.getUint32(qr + 4, !0), new Uint8Array(Nr, Sr + tr, sr), qr), this.stopped) return;
+          qr = tr + (0, pr.ve)(sr)
+        }
+      }
+      forEachEvent(rr) {
+        if (this.stopped || null === this.lastHeader) return;
+        const Lr = this.headerView(),
+          tr = Lr[pr.wb.EventsPtr],
+          sr = Lr[pr.wb.EventsLen];
+        if (0 === sr) return;
+        const Kr = this.memory().buffer;
+        if (tr % 4 !== 0 || tr + sr > Kr.byteLength) return void this.crash(Or, `events of ${sr} bytes at ${tr} outside ${Kr.byteLength} bytes of memory`);
+        const Cr = new DataView(Kr, tr, sr);
+        let br = 0;
+        for (; br < sr;) {
+          const Lr = br + pr.cb,
+            tr = Lr <= sr ? Cr.getUint32(br, !0) : -1,
+            Kr = tr >>> 16;
+          if (tr < 0 || Kr > sr - Lr) return void this.crash(Or, `event record at ${br} overruns its ${sr} bytes`);
+          rr(65535 & tr, Cr, Lr, Kr), br = Lr + (0, pr.ve)(Kr)
+        }
+      }
+      crashOn(rr, Lr) {
+        Lr instanceof sr.d ? this.crash(Or, Lr.message) : this.crash(rr, Lr)
+      }
+      crash(rr, Lr) {
+        this.stopped || (this.stopped = !0, this.handlers.onCrash({
+          site: rr,
+          error: Lr,
+          header: this.lastHeader
+        }))
+      }
+      headerWord(rr) {
+        return this.headerReadable() ? this.headerView()[rr] : 0
+      }
+      headerReadable() {
+        return !this.stopped && (null !== this.lastHeader || this.atSendsStop)
+      }
+      readLoadCounts(rr) {
+        const Lr = this.loadCountWords();
+        return null !== Lr && (rr.chunksReceived = Lr[pr.Yb.ChunksReceived], rr.chunksCancelled = this.headerView()[pr.wb.ChunksCancelled], rr.chunksStored = Lr[pr.Yb.ChunksStored], rr.jobsSent = Lr[pr.Yb.JobsSent], rr.jobsDone = Lr[pr.Yb.JobsDone], rr.jobsInFlight = Lr[pr.Yb.JobsInFlight], rr.workersLive = Lr[pr.Yb.WorkersLive], rr.workersRetired = Lr[pr.Yb.WorkersRetired], !0)
+      }
+      readViewQueuedPrograms() {
+        var rr, Lr;
+        const tr = null !== (rr = null === (Lr = this.loadCountWords()) || void 0 === Lr ? void 0 : Lr[pr.Yb.ViewQueuedPrograms]) && void 0 !== rr ? rr : 0;
+        return 0 === tr ? null : tr - 1
+      }
+      readFirstViewWait(rr, Lr) {
+        const tr = this.loadCountWords();
+        return null === tr ? null : [tr[pr.Yb.FirstViewLinkMs], tr[pr.Yb.FirstViewTerrainMs], tr[pr.Yb.FirstViewHeldMs], tr[pr.Yb.FirstViewOtherMs], tr[pr.Yb.FirstViewGaps], tr[pr.Yb.FirstViewGapMs], rr, Lr]
+      }
+      loadCountWords() {
+        if (this.stopped || null === this.lastHeader) return null;
+        const rr = this.core.RZ();
+        if (0 === rr) return null;
+        const Lr = this.memory().buffer;
+        return Lr !== this.loadCountsBuffer && (this.loadCountsBuffer = Lr, this.loadCounts = new Uint32Array(Lr, rr, pr.Sb)), this.loadCounts
+      }
+      headerView() {
+        const rr = this.memory().buffer;
+        return rr !== this.headerBuffer && (this.headerBuffer = rr, this.header = new Uint32Array(rr, this.core.zq(), pr.sb)), this.header
+      }
+    }
+  },
+  38397: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => Cr,
+      g: () => Kr
+    });
+    var pr = tr(5943);
+    let sr = null;
+
+    function Kr(rr) {
+      sr = {
+        scanned: !1
+      };
+      try {
+        return rr()
+      } finally {
+        sr = null
+      }
+    }
+
+    function Cr() {
+      const rr = sr;
+      if (null === rr) return (0, pr.f)();
+      const Lr = (0, pr.f)(!rr.scanned);
+      return rr.scanned = !0, Lr
+    }
+  },
+  38490: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => pr
+    });
+    const pr = {
+      webgpu: "rust_webgpu",
+      webgl: "rust_webgl2",
+      webgl1: "rust_webgl1"
+    }
+  },
+  38250: (rr, Lr, tr) => {
+    function pr() {
+      return tr(38254)
+    }
+
+    function sr() {
+      return tr(38259)
+    }
+
+    function Kr(rr) {
+      return ["pl", "ru", "tr", "uk", "vi"].includes(rr)
+    }
+    tr.d(Lr, {
+      b: () => Kr,
+      d: () => pr,
+      g: () => sr
+    })
+  },
+  38070: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => br,
+      f: () => Sr,
+      j: () => Cr,
+      n: () => Nr
+    });
+    var pr = tr(38057),
+      sr = tr(12);
+    const Kr = /wasm-function\[\d+\]|wasm:\/\/|\[wasm code\]/;
+
+    function Cr(rr) {
+      if (rr instanceof WebAssembly.RuntimeError) return !0;
+      const Lr = rr instanceof Error ? rr.stack : void 0;
+      return "string" === typeof Lr && Kr.test(Lr)
+    }
+
+    function br(rr, Lr, tr) {
+      var sr;
+      const Cr = rr instanceof Error ? rr.name : "thrown",
+        br = (rr instanceof Error && null !== (sr = rr.stack) && void 0 !== sr ? sr : "").split("\n").filter((rr => Kr.test(rr))).slice(0, 8).map((rr => rr.trim())),
+        kr = null === Lr ? "wasm memory unknown" : `wasm memory ${Math.round(Lr/2**20)} MB`,
+        Sr = null === tr.panic ? "" : `, panic: ${(0,pr.i)(tr.panic)}`,
+        Rr = `${Cr}: ${rr instanceof Error?rr.message:String(rr)}`;
+      return `${(0,pr.n)(tr.kind,tr.refusedBytes)} ${Rr} (${kr})${Sr}${br.length>0?` | ${br.join(" < ")}`:""}`
+    }
+    const kr = /on a detached ArrayBuffer|access detached ArrayBuffer|has been detached from the view/;
+
+    function Sr(rr) {
+      var Lr;
+      let tr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ArrayBuffer.prototype;
+      if (!(rr instanceof Error) || !kr.test(rr.message)) return {};
+      if (!("detached" in tr)) return {
+        arrayBufferDetached: "absent"
+      };
+      return {
+        arrayBufferDetached: (0, sr.S)(null === (Lr = (0, sr.J)(tr, "detached")) || void 0 === Lr ? void 0 : Lr.get, /^function (get )?detached\(\) \{\s*\[native code\]\s*\}$/) ? "native" : "script"
+      }
+    }
+    const Rr = 500;
+
+    function Nr(rr) {
+      let Lr = "[object Object]";
+      try {
+        Lr = String(rr)
+      } catch {}
+      if ("[object Object]" !== Lr) return Lr;
+      try {
+        var tr, pr;
+        return null !== (tr = null === (pr = JSON.stringify(rr)) || void 0 === pr ? void 0 : pr.slice(0, Rr)) && void 0 !== tr ? tr : Lr
+      } catch {
+        return Lr
+      }
+    }
+  },
+  38254: (rr, Lr, tr) => {
+    rr.exports = tr.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  },
+  38259: (rr, Lr, tr) => {
+    rr.exports = tr.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
+  },
+  38057: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => pr,
+      e: () => Kr,
+      i: () => kr,
+      j: () => Cr,
+      n: () => sr
+    });
+    const pr = /^alloc_failed (\d+) bytes$/;
+
+    function sr(rr, Lr) {
+      return Kr(rr, Lr) ? `trap=alloc_failed ${Lr} bytes` : `trap=${rr}`
+    }
+
+    function Kr(rr, Lr) {
+      return "unreachable" === rr && Lr > 0
+    }
+
+    function Cr(rr, Lr, tr) {
+      const pr = function(rr) {
+        return rr instanceof WebAssembly.RuntimeError ? /unreachable/i.test(rr.message) ? "unreachable" : /out of bounds/i.test(rr.message) ? "out_of_bounds" : "runtime_error" : (rr instanceof RangeError || rr instanceof Error && "InternalError" === rr.name) && /call stack|recursion/i.test(rr.message) ? "stack_overflow" : "js_error"
+      }(rr);
+      if ("unreachable" !== pr) return {
+        kind: pr,
+        panic: null,
+        refusedBytes: 0
+      };
+      const sr = Lr(),
+        Kr = tr();
+      return {
+        kind: pr,
+        panic: Kr > 0 ? null : sr,
+        refusedBytes: Kr
+      }
+    }
+    const br = 300;
+
+    function kr(rr) {
+      return rr.replace(/\s*\n\s*/g, " / ").slice(0, br)
+    }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

@@ -1,657 +1,657 @@
 export const id = 96;
 export const ids = [96];
 export const modules = {
-  36250: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => ke,
-      i: () => ge,
-      l: () => Ue,
-      o: () => Ke
+  36047: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => yr,
+      f: () => Sr,
+      g: () => Rr,
+      i: () => Nr
     });
-    var Be = Pe(3726),
-      fe = Pe(3731),
-      Ee = Pe(1617),
-      Ne = Pe(1355),
-      Qe = Pe(1272),
-      Fe = Pe(1456);
+    var pr = tr(3834),
+      sr = tr(3837),
+      Kr = tr(1595),
+      Cr = tr(1317),
+      br = tr(1239),
+      kr = tr(1423);
 
-    function ge(ee, Me) {
-      return null === ee ? null : {
-        collected: new Set(ee.collected),
-        ownedPacks: Me
+    function Sr(rr, Lr) {
+      return null === rr ? null : {
+        collected: new Set(rr.collected),
+        ownedPacks: Lr
       }
     }
 
-    function Ue(ee, Me, Pe) {
-      return null !== ee && !(0, Be.f)(fe.d, Me, Pe, ee.collected, ee.ownedPacks)
+    function Rr(rr, Lr, tr) {
+      return null !== rr && !(0, pr.f)(sr.e, Lr, tr, rr.collected, rr.ownedPacks)
     }
 
-    function Ke(ee, Me) {
-      return Object.entries(Me).some((Me => {
-        let [Pe, Be] = Me;
-        return Ue(ee, Pe, Be)
+    function Nr(rr, Lr) {
+      return Object.entries(Lr).some((Lr => {
+        let [tr, pr] = Lr;
+        return Rr(rr, tr, pr)
       }))
     }
 
-    function ke(ee) {
+    function yr(rr) {
       let {
-        locked: Me,
-        children: Pe
-      } = ee;
-      return Me ? (0, Fe.jsx)(ie, {
-        children: Pe
-      }) : Pe
+        locked: Lr,
+        children: tr
+      } = rr;
+      return Lr ? (0, kr.jsx)(qr, {
+        children: tr
+      }) : tr
     }
 
-    function ie(ee) {
-      var Me;
+    function qr(rr) {
+      var Lr;
       let {
-        children: Pe
-      } = ee;
+        children: tr
+      } = rr;
       const {
-        t: Be
-      } = (0, Ne.A)(), {
-        userContext: fe
-      } = (0, Qe.c)(), ge = null !== (Me = fe.dailyDrop) && void 0 !== Me && Me.hidden ? Be("dailyDrop:lockedFromHidden") : Be("dailyDrop:lockedFrom");
-      return (0, Fe.jsx)(Ee.g, {
-        tooltipInner: (0, Fe.jsx)(Fe.Fragment, {
-          children: ge
+        t: pr
+      } = (0, Cr.z)(), {
+        userContext: sr
+      } = (0, br.b)(), Sr = null !== (Lr = sr.dailyDrop) && void 0 !== Lr && Lr.hidden ? pr("dailyDrop:lockedFromHidden") : pr("dailyDrop:lockedFrom");
+      return (0, kr.jsx)(Kr.i, {
+        tooltipInner: (0, kr.jsx)(kr.Fragment, {
+          children: Sr
         }),
-        children: Pe
+        children: tr
       })
     }
   },
-  35964: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      EverythingMenu: () => dk
+  35802: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      EverythingMenu: () => ay
     });
-    var Be = Pe(59),
-      fe = Pe(80),
-      Ee = Pe(1251),
-      Ne = Pe.n(Ee),
-      Qe = Pe(1585),
-      Fe = Pe(1355),
-      ge = Pe(2435),
-      Ue = Pe(1702),
-      Ke = Pe(1266),
-      ke = Pe(1456);
+    var pr = tr(72),
+      sr = tr(88),
+      Kr = tr(1218),
+      Cr = tr.n(Kr),
+      br = tr(1554),
+      kr = tr(1317),
+      Sr = tr(2423),
+      Rr = tr(1678),
+      Nr = tr(1231),
+      yr = tr(1423);
 
-    function ie(ee) {
-      return !!ee.iconElement || !!ee.faIcon
+    function qr(rr) {
+      return !!rr.iconElement || !!rr.faIcon
     }
 
-    function de(ee) {
-      var Me;
+    function Br(rr) {
+      var Lr;
       let {
-        items: Pe,
-        link: Be,
-        onClick: fe,
-        selectedItemId: Ee,
-        className: de,
-        padStartsOnTab: me = !0
-      } = ee;
+        items: tr,
+        link: pr,
+        onClick: sr,
+        selectedItemId: Kr,
+        className: Br,
+        padStartsOnTab: ar = !0
+      } = rr;
       const {
-        t: Oe
-      } = (0, Fe.A)(), Re = (0, Ke.i)(), ue = [];
-      for (const Ne of Pe) {
-        var Ze;
-        const ee = ue[ue.length - 1];
-        var Se;
-        if (ee && ee.title === (null !== (Ze = Ne.section) && void 0 !== Ze ? Ze : null)) ee.items.push(Ne);
-        else ue.push({
-          title: null !== (Se = Ne.section) && void 0 !== Se ? Se : null,
-          items: [Ne]
+        t: er
+      } = (0, kr.z)(), Zr = (0, Nr.g)(), vr = [];
+      for (const Cr of tr) {
+        var wr;
+        const rr = vr[vr.length - 1];
+        var xr;
+        if (rr && rr.title === (null !== (wr = Cr.section) && void 0 !== wr ? wr : null)) rr.items.push(Cr);
+        else vr.push({
+          title: null !== (xr = Cr.section) && void 0 !== xr ? xr : null,
+          items: [Cr]
         })
       }
-      const re = Re && Pe.every(ie);
-      return (0, ke.jsxs)("div", {
-        className: Ne()("MenuSideBarBody", de),
+      const jr = Zr && tr.every(qr);
+      return (0, yr.jsxs)("div", {
+        className: Cr()("MenuSideBarBody", Br),
         "data-pad-tabs": "2",
-        children: [ue.map(((ee, Me) => {
-          var Pe;
-          return (0, ke.jsxs)("div", {
+        children: [vr.map(((rr, Lr) => {
+          var tr;
+          return (0, yr.jsxs)("div", {
             className: "MenuSideBarSection",
-            children: [ee.title && (0, ke.jsx)("div", {
+            children: [rr.title && (0, yr.jsx)("div", {
               className: "MenuSideBarSectionTitle",
-              children: Oe(ee.title)
-            }), ee.items.map((ee => {
-              var Me;
-              const Pe = ie(ee);
-              return (0, ke.jsxs)("div", {
+              children: er(rr.title)
+            }), rr.items.map((rr => {
+              var Lr;
+              const tr = qr(rr);
+              return (0, yr.jsxs)("div", {
                 "data-pad-tab": !0,
-                "data-pad-selected": Ee === ee.id ? "true" : void 0,
-                "data-pad-default-focus": me && Ee === ee.id || void 0,
-                className: Ne()("MenuSideBarBodyTab", {
-                  ActiveMenuSideBarBodyTab: Ee === ee.id
+                "data-pad-selected": Kr === rr.id ? "true" : void 0,
+                "data-pad-default-focus": ar && Kr === rr.id || void 0,
+                className: Cr()("MenuSideBarBodyTab", {
+                  ActiveMenuSideBarBodyTab: Kr === rr.id
                 }),
                 onClick: () => {
-                  fe(ee.id)
+                  sr(rr.id)
                 },
-                children: [Pe && (0, ke.jsx)("div", {
+                children: [tr && (0, yr.jsx)("div", {
                   className: "MenuSideBarBodyTabIcon",
-                  children: null !== (Me = ee.iconElement) && void 0 !== Me ? Me : (0, ke.jsx)(Qe.c, {
-                    name: ee.faIcon
+                  children: null !== (Lr = rr.iconElement) && void 0 !== Lr ? Lr : (0, yr.jsx)(br.d, {
+                    name: rr.faIcon
                   })
-                }), (!Re || !Pe) && (0, ke.jsx)("div", {
-                  children: Oe(ee.title)
-                }), ee.redDot && (0, ke.jsx)(ge.d, {
+                }), (!Zr || !tr) && (0, yr.jsx)("div", {
+                  children: er(rr.title)
+                }), rr.redDot && (0, yr.jsx)(Sr.d, {
                   top: "-0.2rem",
                   right: "-1rem"
                 })]
-              }, ee.id)
+              }, rr.id)
             }))]
-          }, null !== (Pe = ee.title) && void 0 !== Pe ? Pe : Me)
-        })), Be && (0, ke.jsxs)("div", {
-          ...(0, Ue.ab)(),
-          "data-pad-destructive": null === (Me = Be.padDestructive) || void 0 === Me || Me || void 0,
+          }, null !== (tr = rr.title) && void 0 !== tr ? tr : Lr)
+        })), pr && (0, yr.jsxs)("div", {
+          ...(0, Rr.P)(),
+          "data-pad-destructive": null === (Lr = pr.padDestructive) || void 0 === Lr || Lr || void 0,
           className: "MenuSideBarBodyTab MenuSideBarLink",
-          "aria-label": re ? Oe(Be.title) : void 0,
-          title: re ? Oe(Be.title) : void 0,
-          onClick: Be.onClick,
-          children: [(0, ke.jsx)("div", {
+          "aria-label": jr ? er(pr.title) : void 0,
+          title: jr ? er(pr.title) : void 0,
+          onClick: pr.onClick,
+          children: [(0, yr.jsx)("div", {
             className: "MenuSideBarBodyTabIcon",
-            children: (0, ke.jsx)(Qe.c, {
-              name: Be.faIcon
+            children: (0, yr.jsx)(br.d, {
+              name: pr.faIcon
             })
-          }), !re && (0, ke.jsx)("div", {
-            children: Oe(Be.title)
-          }), !re && (0, ke.jsx)(Qe.c, {
+          }), !jr && (0, yr.jsx)("div", {
+            children: er(pr.title)
+          }), !jr && (0, yr.jsx)(br.d, {
             name: "arrow-right",
             className: "MenuSideBarLinkArrow"
           })]
         })]
       })
     }
-    var me = Pe(5555);
+    var ar = tr(5728);
 
-    function Oe(ee) {
+    function er(rr) {
       let {
-        columnRef: Me,
-        shown: Pe = !0,
-        ...fe
-      } = ee;
-      const Ee = (0, Be.useRef)(null),
+        columnRef: Lr,
+        shown: tr = !0,
+        ...sr
+      } = rr;
+      const Kr = (0, pr.useRef)(null),
         {
-          before: Fe,
-          after: ge
-        } = (0, me.b)(Ee, "y");
-      return (0, Be.useLayoutEffect)((() => {
-        const ee = Ee.current,
-          Me = ee.querySelector(".ActiveMenuSideBarBodyTab");
-        if (!Me || 0 === ee.clientHeight) return;
-        const Pe = parseFloat(getComputedStyle(ee).scrollPaddingTop) || 0,
-          Be = ee.getBoundingClientRect(),
-          fe = Me.getBoundingClientRect();
-        fe.top < Be.top + Pe ? ee.scrollTop -= Be.top + Pe - fe.top : fe.bottom > Be.bottom - Pe && (ee.scrollTop += fe.bottom - (Be.bottom - Pe))
-      }), [fe.selectedItemId, Pe]), (0, ke.jsxs)("div", {
-        ref: Me,
+          before: kr,
+          after: Sr
+        } = (0, ar.b)(Kr, "y");
+      return (0, pr.useLayoutEffect)((() => {
+        const rr = Kr.current,
+          Lr = rr.querySelector(".ActiveMenuSideBarBodyTab");
+        if (!Lr || 0 === rr.clientHeight) return;
+        const tr = parseFloat(getComputedStyle(rr).scrollPaddingTop) || 0,
+          pr = rr.getBoundingClientRect(),
+          sr = Lr.getBoundingClientRect();
+        sr.top < pr.top + tr ? rr.scrollTop -= pr.top + tr - sr.top : sr.bottom > pr.bottom - tr && (rr.scrollTop += sr.bottom - (pr.bottom - tr))
+      }), [sr.selectedItemId, tr]), (0, yr.jsxs)("div", {
+        ref: Lr,
         className: "MenuSideBar MenuSidebarScrollColumn",
-        children: [(0, ke.jsx)("div", {
-          ref: Ee,
-          className: Ne()("MenuSideBarBody MenuSidebarScroll", {
-            MenuSidebarScrollMoreAbove: Fe,
-            MenuSidebarScrollMoreBelow: ge
+        children: [(0, yr.jsx)("div", {
+          ref: Kr,
+          className: Cr()("MenuSideBarBody MenuSidebarScroll", {
+            MenuSidebarScrollMoreAbove: kr,
+            MenuSidebarScrollMoreBelow: Sr
           }),
-          children: (0, ke.jsx)(de, {
-            ...fe
+          children: (0, yr.jsx)(Br, {
+            ...sr
           })
-        }), ge && (0, ke.jsx)("div", {
+        }), Sr && (0, yr.jsx)("div", {
           className: "MenuSidebarMoreBelowCue",
           "aria-hidden": "true",
-          children: (0, ke.jsx)(Qe.c, {
+          children: (0, yr.jsx)(br.d, {
             name: "angle-down"
           })
         })]
       })
     }
-    var Re = Pe(3159),
-      ue = Pe(1272),
-      Ze = Pe(3529),
-      Se = Pe(4539),
-      re = Pe(105),
-      Ie = Pe(2269),
-      De = Pe(3401),
-      be = Pe(3410),
-      ve = Pe(1951),
-      ne = Pe(1576),
-      Ae = Pe(6159),
-      ae = Pe(24),
-      oe = Pe(35973);
+    var Zr = tr(3212),
+      vr = tr(1239),
+      wr = tr(3644),
+      xr = tr(4643),
+      jr = tr(107),
+      gr = tr(2237),
+      cr = tr(3480),
+      lr = tr(3484),
+      fr = tr(1920),
+      ur = tr(1548),
+      Hr = tr(6259),
+      Er = tr(26),
+      Yr = tr(35808);
 
-    function we(ee) {
+    function Fr(rr) {
       let {
-        setApplySettingsCallback: Me
-      } = ee;
+        setApplySettingsCallback: Lr
+      } = rr;
       const {
-        clientEscMenuOptions: Pe
-      } = (0, ae.o)(["clientEscMenuOptions"]), [fe, Ee] = (0, Be.useState)(!1), [Ne, Qe] = (0, Be.useState)(!1), [Fe, ge] = (0, Be.useState)(6400), [Ke, ie] = (0, Be.useState)(3600), [de, me] = (0, Be.useState)(!1), [Oe, Re] = (0, Be.useState)(!1);
+        clientEscMenuOptions: tr
+      } = (0, Er.q)(["clientEscMenuOptions"]), [sr, Kr] = (0, pr.useState)(!1), [Cr, br] = (0, pr.useState)(!1), [kr, Sr] = (0, pr.useState)(6400), [Nr, qr] = (0, pr.useState)(3600), [Br, ar] = (0, pr.useState)(!1), [er, Zr] = (0, pr.useState)(!1);
 
-      function ue(ee) {
-        const Me = "screenshot" === ee ? Qe : Ee;
-        Me(!0);
-        const Pe = de ? "normals" : Oe ? "depth" : null;
-        oe.devTools.downloadScene(ee, {
-          width: Fe,
-          height: Ke,
-          colouring: Pe
-        }).catch((ee => {
-          console.error("Couldn't download the scene", ee)
+      function vr(rr) {
+        const Lr = "screenshot" === rr ? br : Kr;
+        Lr(!0);
+        const tr = Br ? "normals" : er ? "depth" : null;
+        Yr.devTools.downloadScene(rr, {
+          width: kr,
+          height: Nr,
+          colouring: tr
+        }).catch((rr => {
+          console.error("Couldn't download the scene", rr)
         })).finally((() => {
-          Me(!1)
+          Lr(!1)
         }))
       }
-      return (0, ke.jsxs)("div", {
+      return (0, yr.jsxs)("div", {
         className: "DeveloperToolsCategory",
-        children: [(0, ke.jsx)(Ae.d, {
+        children: [(0, yr.jsx)(Hr.c, {
           label: "Disable Ambient Occlusion",
-          checked: Pe.disableAmbientOcclusion,
-          onClick: ee => {
-            ae.d.setClientEscMenuOptions({
-              disableAmbientOcclusion: ee
-            }), Me((() => Ae.k))
+          checked: tr.disableAmbientOcclusion,
+          onClick: rr => {
+            Er.d.setClientEscMenuOptions({
+              disableAmbientOcclusion: rr
+            }), Lr((() => Hr.i))
           },
           circleInfoText: "Disables ambient occlusion which is the shadow effect that makes corners and crevices darker."
-        }), oe.devTools.supports("ambientLight") && (0, ke.jsx)(Ae.j, {
+        }), Yr.devTools.supports("ambientLight") && (0, yr.jsx)(Hr.g, {
           name: "Ambient Lighting Intensity",
           min: 0,
           max: 1,
           step: .01,
-          initValue: Pe.ambientLightIntensity,
-          onChange: ee => {
-            oe.devTools.setAmbientLightIntensity(ee).then((() => {
-              ae.d.setClientEscMenuOptions({
-                ambientLightIntensity: ee
+          initValue: tr.ambientLightIntensity,
+          onChange: rr => {
+            Yr.devTools.setAmbientLightIntensity(rr).then((() => {
+              Er.d.setClientEscMenuOptions({
+                ambientLightIntensity: rr
               })
-            })).catch((ee => {
-              console.error("Couldn't set the ambient light", ee)
+            })).catch((rr => {
+              console.error("Couldn't set the ambient light", rr)
             }))
           },
           circleInfoText: "Sets the intensity of the white ambient light in the scene. The default is 0.5."
-        }), oe.devTools.supports("weaponRaycasts") && (0, ke.jsx)(Ae.d, {
+        }), Yr.devTools.supports("weaponRaycasts") && (0, yr.jsx)(Hr.c, {
           label: "Show Weapon Raycasts",
-          checked: Pe.showWeaponRaycasts,
-          onClick: ee => {
-            ae.d.setClientEscMenuOptions({
-              showWeaponRaycasts: ee
+          checked: tr.showWeaponRaycasts,
+          onClick: rr => {
+            Er.d.setClientEscMenuOptions({
+              showWeaponRaycasts: rr
             })
           },
           circleInfoText: "Draws debug lines for the raw raycasts used by locally fired weapons."
-        }), oe.devTools.supports("sceneDownload") && (0, ke.jsxs)("div", {
+        }), Yr.devTools.supports("sceneDownload") && (0, yr.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, ke.jsxs)("div", {
+          children: [(0, yr.jsxs)("div", {
             className: "SettingBox WarningBorder",
-            children: [(0, ke.jsx)(Ae.d, {
+            children: [(0, yr.jsx)(Hr.c, {
               label: "Apply normal-based coloring",
-              checked: de,
-              onClick: ee => {
-                me(ee), ee && Re(!1)
+              checked: Br,
+              onClick: rr => {
+                ar(rr), rr && Zr(!1)
               },
               circleInfoText: "Colors faces based on their normal direction (red=X, green=Y, blue=Z)."
-            }), (0, ke.jsx)(Ae.d, {
+            }), (0, yr.jsx)(Hr.c, {
               label: "Apply depth-based coloring",
-              checked: Oe,
-              onClick: ee => {
-                Re(ee), ee && me(!1)
+              checked: er,
+              onClick: rr => {
+                Zr(rr), rr && ar(!1)
               },
               circleInfoText: "Colors from white (near) to black (far) based on distance from camera. Only works for screenshot export."
-            }), (0, ke.jsxs)("div", {
+            }), (0, yr.jsxs)("div", {
               className: "SettingBox DeveloperToolsCategoryScreenshotSettings",
-              children: [(0, ke.jsx)("div", {
+              children: [(0, yr.jsx)("div", {
                 className: "SettingLabel",
                 children: "Screenshot size in pixels (width x height)"
-              }), (0, ke.jsx)(ve.d, {
+              }), (0, yr.jsx)(fr.b, {
                 className: "SettingsTextInput SmallTextLight",
-                onValueChange: (ee, Me) => {
-                  const Pe = parseInt(ee) || 6400;
-                  ge(Pe)
+                onValueChange: (rr, Lr) => {
+                  const tr = parseInt(rr) || 6400;
+                  Sr(tr)
                 },
                 placeholderText: "width",
                 maxLength: 10,
-                defaultValue: Fe.toString()
-              }), (0, ke.jsx)("span", {
+                defaultValue: kr.toString()
+              }), (0, yr.jsx)("span", {
                 children: "X"
-              }), (0, ke.jsx)(ve.d, {
+              }), (0, yr.jsx)(fr.b, {
                 className: "SettingsTextInput SmallTextLight",
-                onValueChange: (ee, Me) => {
-                  const Pe = parseInt(ee) || 3600;
-                  ie(Pe)
+                onValueChange: (rr, Lr) => {
+                  const tr = parseInt(rr) || 3600;
+                  qr(tr)
                 },
                 placeholderText: "height",
                 maxLength: 10,
-                defaultValue: Ke.toString()
+                defaultValue: Nr.toString()
               })]
-            }), (0, ke.jsxs)("div", {
+            }), (0, yr.jsxs)("div", {
               className: "DeveloperToolsCategoryExportButtons",
-              children: [(0, ke.jsxs)(Ue.h, {
+              children: [(0, yr.jsxs)(Rr.d, {
                 onClick: () => {
-                  ue("screenshot")
+                  vr("screenshot")
                 },
-                disabled: Ne,
-                children: [Ne && (0, ke.jsx)(ne.d, {}), "Download Screenshot"]
-              }), (0, ke.jsxs)(Ue.h, {
+                disabled: Cr,
+                children: [Cr && (0, yr.jsx)(ur.e, {}), "Download Screenshot"]
+              }), (0, yr.jsxs)(Rr.d, {
                 onClick: () => {
-                  ue("glb")
+                  vr("glb")
                 },
-                disabled: fe,
-                children: [fe && (0, ke.jsx)(ne.d, {}), "Download GLB"]
+                disabled: sr,
+                children: [sr && (0, yr.jsx)(ur.e, {}), "Download GLB"]
               })]
             })]
-          }), (0, ke.jsx)("div", {
+          }), (0, yr.jsx)("div", {
             className: "SettingBox SettingsBoxWarning",
             children: 'To download GLB of scene with textures you need to "Disable Block Texture Atlas" in graphic settings first (you will need to reload the page to apply the setting).'
           })]
         })]
       })
     }
-    var Je = Pe(151),
-      Xe = Pe(1276),
-      le = Pe(5670),
-      Ge = Pe(35986),
-      Ve = Pe(4292),
-      ye = Pe(1769),
-      Le = Pe(1433),
-      Ce = Pe(1405),
-      We = Pe(2392),
-      Ye = Pe(1754),
-      Te = Pe(349),
-      xe = Pe(638),
-      He = Pe(3416),
-      qe = Pe(3191);
-    const ze = "store:retiredRankEnds";
+    var ir = tr(144),
+      nr = tr(1244),
+      Dr = tr(5841),
+      Tr = tr(35814),
+      Jr = tr(4448),
+      Wr = tr(1735),
+      Pr = tr(1407),
+      or = tr(1374),
+      Or = tr(2382),
+      Ar = tr(1716),
+      dr = tr(388),
+      Ir = tr(646),
+      Xr = tr(3489),
+      Mr = tr(3230);
+    const hr = "store:retiredRankEnds";
 
-    function pe(ee) {
+    function mr(rr) {
       let {
-        until: Me,
-        className: Pe
-      } = ee;
+        until: Lr,
+        className: tr
+      } = rr;
       const {
-        t: Be,
-        selectedLanguage: fe
-      } = (0, Fe.A)(), Ee = new Date(Me).toLocaleDateString((0, Fe.j)(fe.code, ze), {
+        t: pr,
+        selectedLanguage: sr
+      } = (0, kr.z)(), Kr = new Date(Lr).toLocaleDateString((0, kr.m)(sr.code, hr), {
         year: "numeric",
         month: "short",
         day: "numeric"
       });
-      return (0, ke.jsx)("span", {
-        className: Pe,
-        children: Be(ze, {
-          date: Ee
+      return (0, yr.jsx)("span", {
+        className: tr,
+        children: pr(hr, {
+          date: Kr
         })
       })
     }
-    var ce = Pe(4499),
-      je = Pe(3168),
-      se = Pe(4326),
-      he = Pe(3174),
-      te = Pe(1924),
-      eM = Pe(4321);
-    const MM = {
+    var Gr = tr(4610),
+      Qr = tr(3215),
+      Vr = tr(4480),
+      zr = tr(3217),
+      Ur = tr(1894),
+      rL = tr(4472);
+    const LL = {
       appStore: "App Store",
       googlePlay: "Google Play",
       discord: "Discord"
     };
 
-    function PM(ee, Me) {
-      return null !== Me && void 0 !== Me ? Me : se.m[ee]
+    function tL(rr, Lr) {
+      return null !== Lr && void 0 !== Lr ? Lr : Vr.k[rr]
     }
 
-    function BM(ee, Me) {
+    function pL(rr, Lr) {
       let {
-        store: Pe,
-        managementUrl: Be
-      } = ee;
-      if (!(0, se.h)(Pe)) return null;
+        store: tr,
+        managementUrl: pr
+      } = rr;
+      if (!(0, Vr.f)(tr)) return null;
       return {
-        store: Pe,
-        url: Pe === Me || !(0, he.d)(Me) ? PM(Pe, Be) : null
+        store: tr,
+        url: tr === Lr || !(0, zr.b)(Lr) ? tL(tr, pr) : null
       }
     }
-    async function fM() {
+    async function sL() {
       try {
-        return function(ee) {
-          const Me = new Map;
+        return function(rr) {
+          const Lr = new Map;
           for (const {
-              store: Pe,
-              status: Be,
-              autoRenewStatus: fe,
-              managementUrl: Ee
+              store: tr,
+              status: pr,
+              autoRenewStatus: sr,
+              managementUrl: Kr
             }
-            of Object.values(ee.subscriptions)) !(0, se.h)(Pe) || (0, se.l)(Be) || "willNotRenew" === fe || Me.has(Pe) || Me.set(Pe, PM(Pe, Ee));
-          return Array.from(Me, (ee => {
-            let [Me, Pe] = ee;
+            of Object.values(rr.subscriptions)) !(0, Vr.f)(tr) || (0, Vr.h)(pr) || "willNotRenew" === sr || Lr.has(tr) || Lr.set(tr, tL(tr, Kr));
+          return Array.from(Lr, (rr => {
+            let [Lr, tr] = rr;
             return {
-              store: Me,
-              managementUrl: Pe
+              store: Lr,
+              managementUrl: tr
             }
           }))
-        }(await (0, te.n)((0, eM.getBillingClient)().getCustomerInfo(), 5e3, "CustomerInfo got no answer in 5 s"))
-      } catch (ee) {
-        return console.error("Billing: loading CustomerInfo for the player's store subscriptions failed:", ee), null
+        }(await (0, Ur.h)((0, rL.getBillingClient)().getCustomerInfo(), 5e3, "CustomerInfo got no answer in 5 s"))
+      } catch (rr) {
+        return console.error("Billing: loading CustomerInfo for the player's store subscriptions failed:", rr), null
       }
     }
-    var EM = Pe(4328),
-      NM = Pe(228),
-      QM = Pe(1907),
-      FM = Pe(1415),
-      gM = Pe(4346);
+    var KL = tr(4487),
+      CL = tr(205),
+      bL = tr(1873),
+      kL = tr(1389),
+      SL = tr(4506);
 
-    function UM(ee, Me, Pe) {
-      const Be = xe.s[(0, xe.l)(xe.s, Me)],
-        fe = void 0 === Be ? void 0 : (0, NM.c)(ee.entitlements, Be.entitlementId);
-      return void 0 === fe || null === fe.expiresAt || (0, se.f)(fe) <= Pe ? null : fe.willRenew && null === fe.billingIssueDetectedAt ? {
+    function RL(rr, Lr, tr) {
+      const pr = Ir.p[(0, Ir.l)(Ir.p, Lr)],
+        sr = void 0 === pr ? void 0 : (0, CL.c)(rr.entitlements, pr.entitlementId);
+      return void 0 === sr || null === sr.expiresAt || (0, Vr.c)(sr) <= tr ? null : sr.willRenew && null === sr.billingIssueDetectedAt ? {
         renews: !0,
-        at: Math.max(fe.expiresAt, Pe)
+        at: Math.max(sr.expiresAt, tr)
       } : {
         renews: !1,
-        at: (0, se.f)(fe)
+        at: (0, Vr.c)(sr)
       }
     }
-    var KM = Pe(4315);
-    const kM = {
+    var NL = tr(4467);
+    const yL = {
       cancel: !1,
       resume: !1,
       manage: !1
     };
 
-    function iM(ee) {
-      return ee instanceof EM.c && "storeUnavailable" === ee.code ? (console.warn("Billing: the store didn't take a subscription change:", ee), "store:subscriptionStoreUnavailable") : ee instanceof EM.c && "subscriptionActionUnavailable" === ee.code ? (console.warn("Billing: a subscription action billing no longer offers:", ee), "store:subscriptionActionUnavailable") : (console.error("Billing: changing a subscription failed:", ee), "store:subscriptionChangeFailed")
+    function qL(rr) {
+      return rr instanceof KL.e && "storeUnavailable" === rr.code ? (console.warn("Billing: the store didn't take a subscription change:", rr), "store:subscriptionStoreUnavailable") : rr instanceof KL.e && "subscriptionActionUnavailable" === rr.code ? (console.warn("Billing: a subscription action billing no longer offers:", rr), "store:subscriptionActionUnavailable") : (console.error("Billing: changing a subscription failed:", rr), "store:subscriptionChangeFailed")
     }
-    async function dM() {
+    async function BL() {
       try {
-        var ee;
+        var rr;
         const {
-          offering: Me
-        } = await (0, eM.getBillingClient)().getOfferings((0, He.l)(xe.f.id).placementId);
-        return null !== (ee = null === Me || void 0 === Me ? void 0 : Me.packages.find(KM.isPricedPackage)) && void 0 !== ee ? ee : null
-      } catch (Me) {
-        return console.warn("Billing: loading the rank plan's price failed:", Me), null
+          offering: Lr
+        } = await (0, rL.getBillingClient)().getOfferings((0, Xr.l)(Ir.f.id).placementId);
+        return null !== (rr = null === Lr || void 0 === Lr ? void 0 : Lr.packages.find(NL.isPricedPackage)) && void 0 !== rr ? rr : null
+      } catch (Lr) {
+        return console.warn("Billing: loading the rank plan's price failed:", Lr), null
       }
     }
 
-    function mM(ee) {
+    function aL(rr) {
       const {
-        userContext: Me
-      } = (0, ue.c)(), {
-        superRankInfo: Pe
-      } = Me, fe = (0, je.usePurchasesAllowed)(), Ee = (0, Te.Dc)(Pe), Ne = ee && fe && (Ee || Me.ranksMayChange), [Qe, Fe] = (0, Be.useState)(null), [ge, Ue] = (0, Be.useState)(!1), [Ke, ke] = (0, Be.useState)(!1), [ie, de] = (0, Be.useState)(null);
-      (0, Be.useEffect)((() => {
-        if (!Ne) return;
-        let ee = !1;
-        const Pe = () => {
-          Promise.all([(0, eM.getBillingClient)().getSubscriptions(), dM()]).then((Pe => {
-            let [Be, fe] = Pe;
-            ee || (Fe({
-              for: Me,
-              answer: Be,
-              pkg: fe
-            }), Ue(!1))
-          }), (Me => {
-            console.error("Billing: loading the player's subscriptions failed:", Me), ee || Ue(!0)
+        userContext: Lr
+      } = (0, vr.b)(), {
+        superRankInfo: tr
+      } = Lr, sr = (0, Qr.usePurchasesAllowed)(), Kr = (0, dr.Wc)(tr), Cr = rr && sr && (Kr || Lr.ranksMayChange), [br, kr] = (0, pr.useState)(null), [Sr, Rr] = (0, pr.useState)(!1), [Nr, yr] = (0, pr.useState)(!1), [qr, Br] = (0, pr.useState)(null);
+      (0, pr.useEffect)((() => {
+        if (!Cr) return;
+        let rr = !1;
+        const tr = () => {
+          Promise.all([(0, rL.getBillingClient)().getSubscriptions(), BL()]).then((tr => {
+            let [pr, sr] = tr;
+            rr || (kr({
+              for: Lr,
+              answer: pr,
+              pkg: sr
+            }), Rr(!1))
+          }), (Lr => {
+            console.error("Billing: loading the player's subscriptions failed:", Lr), rr || Rr(!0)
           }))
         };
-        Pe();
-        const Be = QM.c.addRefetchListener("billing", Pe);
+        tr();
+        const pr = bL.b.addRefetchListener("billing", tr);
         return () => {
-          ee = !0, Be()
+          rr = !0, pr()
         }
-      }), [Ne, Me]);
-      const me = Ne && Ee && null !== Qe && Qe.for === Me ? function(ee, Me, Pe, Be) {
-        var fe;
+      }), [Cr, Lr]);
+      const ar = Cr && Kr && null !== br && br.for === Lr ? function(rr, Lr, tr, pr) {
+        var sr;
         const {
-          customerInfo: Ee,
-          actions: Ne
-        } = ee, Qe = xe.s[(0, xe.l)(xe.s, Me)], Fe = void 0 === Qe ? void 0 : (0, NM.c)(Ee.entitlements, Qe.entitlementId), ge = UM(Ee, Me, Be);
-        if (void 0 === Fe || null === ge) return null;
-        const Ue = Object.entries(Ee.subscriptions).find((ee => {
-          let [, Me] = ee;
-          return Me.productId === Fe.productId && Me.store === Fe.store && !(0, se.l)(Me.status)
+          customerInfo: Kr,
+          actions: Cr
+        } = rr, br = Ir.p[(0, Ir.l)(Ir.p, Lr)], kr = void 0 === br ? void 0 : (0, CL.c)(Kr.entitlements, br.entitlementId), Sr = RL(Kr, Lr, pr);
+        if (void 0 === kr || null === Sr) return null;
+        const Rr = Object.entries(Kr.subscriptions).find((rr => {
+          let [, Lr] = rr;
+          return Lr.productId === kr.productId && Lr.store === kr.store && !(0, Vr.h)(Lr.status)
         }));
-        if (void 0 === Ue) return null;
-        const [Ke, ke] = Ue, ie = (0, je.getBillingStore)(), de = (null === Pe || void 0 === Pe ? void 0 : Pe.productId) === ke.productId && ke.store === ie;
+        if (void 0 === Rr) return null;
+        const [Nr, yr] = Rr, qr = (0, Qr.getBillingStore)(), Br = (null === tr || void 0 === tr ? void 0 : tr.productId) === yr.productId && yr.store === qr;
         return {
-          key: Ke,
-          tierId: Me,
-          info: ke,
-          actions: null !== (fe = (0, NM.c)(Ne, Ke)) && void 0 !== fe ? fe : kM,
-          date: ge,
-          pkg: de ? Pe : null,
-          storePage: BM(ke, ie)
+          key: Nr,
+          tierId: Lr,
+          info: yr,
+          actions: null !== (sr = (0, CL.c)(Cr, Nr)) && void 0 !== sr ? sr : yL,
+          date: Sr,
+          pkg: Br ? tr : null,
+          storePage: pL(yr, qr)
         }
-      }(Qe.answer, Pe.tier, Qe.pkg, Date.now()) : null;
+      }(br.answer, tr.tier, br.pkg, Date.now()) : null;
       return {
-        subscription: me,
-        loadFailed: Ne && Ee && ge,
-        busy: Ke,
-        errorKey: ie,
-        change: async function(ee) {
-          if (null === me || Ke) return;
-          ke(!0), de(null);
-          const Pe = (0, eM.getBillingClient)();
+        subscription: ar,
+        loadFailed: Cr && Kr && Sr,
+        busy: Nr,
+        errorKey: qr,
+        change: async function(rr) {
+          if (null === ar || Nr) return;
+          yr(!0), Br(null);
+          const tr = (0, rL.getBillingClient)();
           try {
-            const Be = await ("cancel" === ee ? Pe.cancelSubscription(me.key) : Pe.resumeSubscription(me.key));
-            Fe({
-              for: Me,
-              answer: Be,
-              pkg: me.pkg
-            }), (0, gM.h)()
-          } catch (Be) {
-            de(iM(Be))
+            const pr = await ("cancel" === rr ? tr.cancelSubscription(ar.key) : tr.resumeSubscription(ar.key));
+            kr({
+              for: Lr,
+              answer: pr,
+              pkg: ar.pkg
+            }), (0, SL.d)()
+          } catch (pr) {
+            Br(qL(pr))
           } finally {
-            ke(!1)
+            yr(!1)
           }
         },
         openManagePage: async function() {
-          if (null === me || Ke) return;
-          const ee = window.open("", "_blank");
-          ke(!0), de(null);
+          if (null === ar || Nr) return;
+          const rr = window.open("", "_blank");
+          yr(!0), Br(null);
           try {
-            const Me = await (0, eM.getBillingClient)().subscriptionManagementUrl(me.key, FM.e.get().getCurrentLanguageCode());
-            null === ee ? window.open(Me, "_blank", "noopener") : (ee.opener = null, ee.location.href = Me)
-          } catch (Me) {
-            null === ee || void 0 === ee || ee.close(), de(iM(Me))
+            const Lr = await (0, rL.getBillingClient)().subscriptionManagementUrl(ar.key, kL.d.get().getCurrentLanguageCode());
+            null === rr ? window.open(Lr, "_blank", "noopener") : (rr.opener = null, rr.location.href = Lr)
+          } catch (Lr) {
+            null === rr || void 0 === rr || rr.close(), Br(qL(Lr))
           } finally {
-            ke(!1)
+            yr(!1)
           }
         }
       }
     }
-    var OM = Pe(1605),
-      RM = Pe(4375);
+    var eL = tr(1583),
+      ZL = tr(4527);
 
-    function uM(ee, Me) {
-      return new Date(ee).toLocaleDateString(Me, {
+    function vL(rr, Lr) {
+      return new Date(rr).toLocaleDateString(Lr, {
         year: "numeric",
         month: "short",
         day: "numeric"
       })
     }
 
-    function ZM(ee) {
-      var Me;
+    function wL(rr) {
+      var Lr;
       let {
-        showing: Pe,
-        className: Be
-      } = ee;
+        showing: tr,
+        className: pr
+      } = rr;
       const {
-        t: fe,
-        selectedLanguage: Ee
-      } = (0, Fe.A)(), {
-        subscription: ge,
-        loadFailed: Ke,
-        busy: ie,
-        errorKey: de,
-        change: me,
-        openManagePage: Oe
-      } = mM(Pe);
-      if (Ke) return (0, ke.jsx)("div", {
-        className: Ne()("RankSubscriptionManage SmallTextBold RankSubscriptionManageError", Be),
-        children: fe("store:subscriptionLoadFailed")
+        t: sr,
+        selectedLanguage: Kr
+      } = (0, kr.z)(), {
+        subscription: Sr,
+        loadFailed: Nr,
+        busy: qr,
+        errorKey: Br,
+        change: ar,
+        openManagePage: er
+      } = aL(tr);
+      if (Nr) return (0, yr.jsx)("div", {
+        className: Cr()("RankSubscriptionManage SmallTextBold RankSubscriptionManageError", pr),
+        children: sr("store:subscriptionLoadFailed")
       });
-      if (null === ge) return null;
+      if (null === Sr) return null;
       const {
-        date: Re,
-        info: ue,
-        actions: Ze,
-        pkg: Se,
-        storePage: re
-      } = ge, Ie = Re.renews ? "store:renewsOn" : "store:endsOn", De = uM(Re.at, (0, Fe.j)(Ee.code, Ie)), be = fe((0, He.l)(ge.tierId).nameKey), ve = null !== ue.billingIssueDetectedAt, ne = null === re ? null : fe("store:manageInStore", {
-        store: MM[re.store]
-      }), Ae = null !== (Me = null === re || void 0 === re ? void 0 : re.url) && void 0 !== Me ? Me : null;
-      return (0, ke.jsxs)("div", {
-        className: Ne()("RankSubscriptionManage", Be),
-        children: [(0, ke.jsxs)("div", {
+        date: Zr,
+        info: vr,
+        actions: wr,
+        pkg: xr,
+        storePage: jr
+      } = Sr, gr = Zr.renews ? "store:renewsOn" : "store:endsOn", cr = vL(Zr.at, (0, kr.m)(Kr.code, gr)), lr = sr((0, Xr.l)(Sr.tierId).nameKey), fr = null !== vr.billingIssueDetectedAt, ur = null === jr ? null : sr("store:manageInStore", {
+        store: LL[jr.store]
+      }), Hr = null !== (Lr = null === jr || void 0 === jr ? void 0 : jr.url) && void 0 !== Lr ? Lr : null;
+      return (0, yr.jsxs)("div", {
+        className: Cr()("RankSubscriptionManage", pr),
+        children: [(0, yr.jsxs)("div", {
           className: "RankSubscriptionManageStatus SmallTextBold",
-          children: [fe(Ie, {
-            date: De
-          }), Re.renews && null !== Se && (0, je.subscriptionsSold)() && (0, ke.jsxs)(ke.Fragment, {
-            children: [" \xb7 ", fe("store:pricePerMonth", {
-              price: (0, RM.d)(Se)
+          children: [sr(gr, {
+            date: cr
+          }), Zr.renews && null !== xr && (0, Qr.subscriptionsSold)() && (0, yr.jsxs)(yr.Fragment, {
+            children: [" \xb7 ", sr("store:pricePerMonth", {
+              price: (0, ZL.h)(xr)
             })]
           })]
-        }), ve && (0, ke.jsxs)("div", {
+        }), fr && (0, yr.jsxs)("div", {
           className: "RankSubscriptionManageWarning SmallTextBold",
-          children: [(0, ke.jsx)(Qe.c, {
+          children: [(0, yr.jsx)(br.d, {
             name: "triangle-exclamation"
-          }), " ", fe("store:paymentFailing", {
-            rank: be
+          }), " ", sr("store:paymentFailing", {
+            rank: lr
           })]
-        }), null !== ne && null === Ae && (0, ke.jsx)("div", {
+        }), null !== ur && null === Hr && (0, yr.jsx)("div", {
           className: "RankSubscriptionManageStatus SmallTextBold",
-          children: ne
-        }), (0, ke.jsxs)("div", {
+          children: ur
+        }), (0, yr.jsxs)("div", {
           className: "RankSubscriptionManageActions",
-          children: [null !== Ae && (0, ke.jsx)(Ue.k, {
+          children: [null !== Hr && (0, yr.jsx)(Rr.e, {
             onClick: () => {
-              window.open(Ae, "_blank", "noopener")
+              window.open(Hr, "_blank", "noopener")
             },
-            children: ne
-          }), Ze.manage && (0, ke.jsx)(Ue.k, {
-            disabled: ie,
+            children: ur
+          }), wr.manage && (0, yr.jsx)(Rr.e, {
+            disabled: qr,
             onClick: () => {
-              Oe()
+              er()
             },
-            children: fe(ve ? "store:updatePayment" : "payments:manageSubscription")
-          }), Ze.resume && (0, ke.jsx)(Ue.h, {
-            loading: ie,
+            children: sr(fr ? "store:updatePayment" : "payments:manageSubscription")
+          }), wr.resume && (0, yr.jsx)(Rr.d, {
+            loading: qr,
             onClick: () => {
-              me("resume")
+              ar("resume")
             },
-            children: fe("store:resumeSubscription")
-          }), Ze.cancel && (0, ke.jsx)(Ue.K, {
-            loading: ie,
+            children: sr("store:resumeSubscription")
+          }), wr.cancel && (0, yr.jsx)(Rr.F, {
+            loading: qr,
             onClick: () => {
-              (async function(ee, Me, Pe) {
-                const Be = Date.now() >= ee.info.currentPeriodEnd;
-                return !0 === await OM.NotificationProvider.showPromptPopup({
+              (async function(rr, Lr, tr) {
+                const pr = Date.now() >= rr.info.currentPeriodEnd;
+                return !0 === await eL.NotificationProvider.showPromptPopup({
                   title: "store:cancelSubscriptionTitle",
-                  subtitle: Be ? "store:cancelEndsNow" : "store:cancelKeepsUntil",
+                  subtitle: pr ? "store:cancelEndsNow" : "store:cancelKeepsUntil",
                   textOpts: {
                     title: {
-                      rank: Me
+                      rank: Lr
                     },
                     subtitle: {
-                      rank: Me,
-                      date: Pe
+                      rank: Lr,
+                      date: tr
                     }
                   },
                   confirmText: "store:cancelSubscription",
@@ -661,117 +661,117 @@ export const modules = {
                   destructive: !0,
                   unlockPointerKey: "rankSubscriptionCancel"
                 }).getResult()
-              })(ge, be, uM(ue.currentPeriodEnd, (0, Fe.j)(Ee.code, "store:cancelKeepsUntil"))).then((ee => {
-                ee && me("cancel")
+              })(Sr, lr, vL(vr.currentPeriodEnd, (0, kr.m)(Kr.code, "store:cancelKeepsUntil"))).then((rr => {
+                rr && ar("cancel")
               }))
             },
-            children: fe("store:cancelSubscription")
+            children: sr("store:cancelSubscription")
           })]
-        }), null !== de && (0, ke.jsx)("div", {
+        }), null !== Br && (0, yr.jsx)("div", {
           className: "RankSubscriptionManageError SmallTextBold",
-          children: fe(de)
+          children: sr(Br)
         })]
       })
     }
-    var SM = Pe(3194),
-      rM = Pe(3797);
+    var xL = tr(3232),
+      jL = tr(3915);
 
-    function IM(ee) {
+    function gL(rr) {
       const {
-        t: Me,
-        selectedLanguage: Pe
-      } = (0, Fe.A)(), {
-        userContext: fe
-      } = (0, ue.c)(), {
-        superRankInfo: Ee
-      } = fe, Ne = (0, je.usePurchasesAllowed)(), Qe = ee && ((0, Te.Dc)(Ee) || fe.ranksMayChange) && Ne, {
-        accountId: ge,
-        data: Ue
-      } = (0, rM.f)(gM.e, Qe);
-      if ((0, Be.useEffect)((() => {
-          if (Qe) return gM.e.watchAccount(), QM.c.addRefetchListener("billing", ((ee, Me) => {
-            "reconnected" === ee ? gM.e.refreshAfterReconnect(Me) : gM.e.refresh()
+        t: Lr,
+        selectedLanguage: tr
+      } = (0, kr.z)(), {
+        userContext: sr
+      } = (0, vr.b)(), {
+        superRankInfo: Kr
+      } = sr, Cr = (0, Qr.usePurchasesAllowed)(), br = rr && ((0, dr.Wc)(Kr) || sr.ranksMayChange) && Cr, {
+        accountId: Sr,
+        data: Rr
+      } = (0, jL.h)(SL.c, br);
+      if ((0, pr.useEffect)((() => {
+          if (br) return SL.c.watchAccount(), bL.b.addRefetchListener("billing", ((rr, Lr) => {
+            "reconnected" === rr ? SL.c.refreshAfterReconnect(Lr) : SL.c.refresh()
           }))
-        }), [Qe]), !Qe || !(0, Te.Dc)(Ee) || null === Ue || ge !== fe.whamm) return null;
-      const Ke = UM(Ue, Ee.tier, Date.now());
-      if (null === Ke) return null;
-      const ke = Ke.renews ? "store:renewsOn" : "store:endsOn",
-        ie = (0, Fe.e)(Pe.code, ke, Ke.at, {
+        }), [br]), !br || !(0, dr.Wc)(Kr) || null === Rr || Sr !== sr.whamm) return null;
+      const Nr = RL(Rr, Kr.tier, Date.now());
+      if (null === Nr) return null;
+      const yr = Nr.renews ? "store:renewsOn" : "store:endsOn",
+        qr = (0, kr.f)(tr.code, yr, Nr.at, {
           year: "numeric",
           month: "short",
           day: "numeric"
         }),
-        de = (0, je.getBillingStore)(),
-        me = null !== de && (0, se.h)(de) ? function(ee, Me) {
-          const Pe = Object.values(ee.subscriptions).find((ee => ee.store === Me && !(0, se.l)(ee.status)));
-          return void 0 === Pe ? null : PM(Me, Pe.managementUrl)
-        }(Ue, de) : null;
+        Br = (0, Qr.getBillingStore)(),
+        ar = null !== Br && (0, Vr.f)(Br) ? function(rr, Lr) {
+          const tr = Object.values(rr.subscriptions).find((rr => rr.store === Lr && !(0, Vr.h)(rr.status)));
+          return void 0 === tr ? null : tL(Lr, tr.managementUrl)
+        }(Rr, Br) : null;
       return {
-        text: Me(ke, {
-          date: ie
+        text: Lr(yr, {
+          date: qr
         }),
-        manageUrl: me
+        manageUrl: ar
       }
     }
-    var DM = Pe(1617),
-      bM = Pe(1384),
-      vM = Pe(35991),
-      nM = Pe(1729),
-      AM = Pe(5139),
-      aM = Pe(3489);
+    var cL = tr(1595),
+      lL = tr(1348),
+      fL = tr(35823),
+      uL = tr(1703),
+      HL = tr(5253),
+      EL = tr(3586);
 
-    function oM(ee) {
+    function YL(rr) {
       let {
-        showing: Me
-      } = ee;
+        showing: Lr
+      } = rr;
       const {
-        t: Pe
-      } = (0, Fe.A)(), {
-        data: Be,
-        failed: fe
-      } = (0, rM.f)(AM.h, Me);
-      return 0 === (null === Be || void 0 === Be ? void 0 : Be.length) || null === Be && !fe ? null : (0, ke.jsxs)("div", {
+        t: tr
+      } = (0, kr.z)(), {
+        data: pr,
+        failed: sr
+      } = (0, jL.h)(HL.e, Lr);
+      return 0 === (null === pr || void 0 === pr ? void 0 : pr.length) || null === pr && !sr ? null : (0, yr.jsxs)("div", {
         className: "SettingBox AccountSettingsPaymentHistory",
-        children: [(0, ke.jsx)("div", {
+        children: [(0, yr.jsx)("div", {
           className: "AccountSettingsLabel",
-          children: Pe("paymentHistory:title")
-        }), null === Be && fe && (0, ke.jsx)("div", {
+          children: tr("paymentHistory:title")
+        }), null === pr && sr && (0, yr.jsx)("div", {
           className: "AccountSettingsPaymentHistoryError",
-          children: Pe("paymentHistory:loadFailed")
-        }), null !== Be && (0, ke.jsx)("ul", {
+          children: tr("paymentHistory:loadFailed")
+        }), null !== pr && (0, yr.jsx)("ul", {
           className: "PaymentHistoryList",
-          children: Be.map((ee => (0, ke.jsxs)("li", {
+          children: pr.map((rr => (0, yr.jsxs)("li", {
             className: "PaymentHistoryEntry",
-            children: [(0, ke.jsx)(aM.c, {
-              entry: ee
-            }), (0, ke.jsxs)("div", {
+            children: [(0, yr.jsx)(EL.c, {
+              entry: rr
+            }), (0, yr.jsxs)("div", {
               className: "PaymentHistoryEntryText",
-              children: [(0, ke.jsx)("div", {
-                children: (0, aM.h)(Pe, ee)
-              }), (0, ke.jsxs)("div", {
+              children: [(0, yr.jsx)("div", {
+                children: (0, EL.g)(tr, rr)
+              }), (0, yr.jsxs)("div", {
                 className: "PaymentHistoryEntryDate",
-                children: [new Date(ee.at).toLocaleDateString(), "number" === typeof ee.orderId && ` \xb7 ${Pe("paymentHistory:order",{orderId:ee.orderId})}`]
+                children: [new Date(rr.at).toLocaleDateString(), "number" === typeof rr.orderId && ` \xb7 ${tr("paymentHistory:order",{orderId:rr.orderId})}`]
               })]
             })]
-          }, (0, AM.e)(ee))))
+          }, (0, HL.c)(rr))))
         })]
       })
     }
-    var wM = Pe(2499);
+    var FL = tr(2496);
 
-    function JM() {
-      (0, wM.e)({
+    function iL() {
+      (0, FL.e)({
         titleKey: "payments:logInToRestore"
       })
     }
 
-    function XM(ee) {
+    function nL(rr) {
       let {
-        status: Me
-      } = ee;
-      switch (Me) {
+        status: Lr
+      } = rr;
+      switch (Lr) {
         case "restored":
-          return (0, gM.h)(), {
+          return (0, SL.d)(), {
             key: "payments:purchasesRestored",
             failed: !1
           };
@@ -784,928 +784,928 @@ export const modules = {
       }
     }
 
-    function lM() {
-      const ee = (0, eM.usePageBillingClient)(),
+    function DL() {
+      const rr = (0, rL.usePageBillingClient)(),
         {
-          userContext: Me
-        } = (0, ue.c)(),
-        [Pe, fe] = (0, Be.useState)(!1),
-        [Ee, Ne] = (0, Be.useState)(null);
+          userContext: Lr
+        } = (0, vr.b)(),
+        [tr, sr] = (0, pr.useState)(!1),
+        [Kr, Cr] = (0, pr.useState)(null);
       return {
-        restoring: Pe,
-        notice: Ee,
+        restoring: tr,
+        notice: Kr,
         restore: () => {
-          Me.isLoggedIn() ? (fe(!0), Ne(null), ee.restorePurchases().then(XM, (ee => ee instanceof EM.c && "loginRequired" === ee.code ? (JM(), null) : function(ee) {
-            return ee instanceof EM.c && "storeBusy" === ee.code ? {
+          Lr.isLoggedIn() ? (sr(!0), Cr(null), rr.restorePurchases().then(nL, (rr => rr instanceof KL.e && "loginRequired" === rr.code ? (iL(), null) : function(rr) {
+            return rr instanceof KL.e && "storeBusy" === rr.code ? {
               key: "payments:storeBusy",
               failed: !0
-            } : (console.error("Billing: restoring purchases failed:", ee), (0, gM.h)(), {
+            } : (console.error("Billing: restoring purchases failed:", rr), (0, SL.d)(), {
               key: "payments:restoreFailed",
               failed: !0
             })
-          }(ee))).then(Ne).finally((() => {
-            fe(!1)
-          }))) : JM()
+          }(rr))).then(Cr).finally((() => {
+            sr(!1)
+          }))) : iL()
         }
       }
     }
 
-    function GM(ee) {
+    function TL(rr) {
       let {
-        restoring: Me,
-        notice: Pe,
-        restore: fe
-      } = ee;
+        restoring: Lr,
+        notice: tr,
+        restore: sr
+      } = rr;
       const {
-        t: Ee
-      } = (0, Fe.A)(), Qe = (0, je.usePurchasesAllowed)(), ge = (0, je.getBillingStore)(), Ke = (0, Be.useRef)(null);
-      return (0, Be.useEffect)((() => {
-        var ee;
-        null === (ee = Ke.current) || void 0 === ee || ee.scrollIntoView({
+        t: Kr
+      } = (0, kr.z)(), br = (0, Qr.usePurchasesAllowed)(), Sr = (0, Qr.getBillingStore)(), Nr = (0, pr.useRef)(null);
+      return (0, pr.useEffect)((() => {
+        var rr;
+        null === (rr = Nr.current) || void 0 === rr || rr.scrollIntoView({
           block: "nearest"
         })
-      }), [Pe]), Qe && (0, he.d)(ge) ? (0, ke.jsxs)("div", {
+      }), [tr]), br && (0, zr.b)(Sr) ? (0, yr.jsxs)("div", {
         className: "AccountSettingsRestorePurchases",
-        children: [(0, ke.jsx)(Ue.k, {
+        children: [(0, yr.jsx)(Rr.e, {
           className: "AccountSettingsRestorePurchasesButton",
-          loading: Me,
-          onClick: fe,
-          children: Ee("payments:restorePurchases")
-        }), null !== Pe && (0, ke.jsx)("div", {
-          ref: Ke,
-          className: Ne()("AccountSettingsRestorePurchasesNotice SmallTextBold", {
-            AccountSettingsRestorePurchasesFailed: Pe.failed
+          loading: Lr,
+          onClick: sr,
+          children: Kr("payments:restorePurchases")
+        }), null !== tr && (0, yr.jsx)("div", {
+          ref: Nr,
+          className: Cr()("AccountSettingsRestorePurchasesNotice SmallTextBold", {
+            AccountSettingsRestorePurchasesFailed: tr.failed
           }),
-          children: Ee(Pe.key)
+          children: Kr(tr.key)
         })]
       }) : null
     }
-    var VM = Pe(2235),
-      yM = Pe(1411),
-      LM = Pe(1363),
-      CM = Pe(1540),
-      WM = Pe(340),
-      YM = Pe(3661);
-    const TM = {
+    var JL = tr(2200),
+      WL = tr(1387),
+      PL = tr(1330),
+      oL = tr(1504),
+      OL = tr(375),
+      AL = tr(3776);
+    const dL = {
       appStore: {
-        name: MM.appStore,
-        ...WM.nc.appStore
+        name: LL.appStore,
+        ...OL.Qb.appStore
       },
       googlePlay: {
-        name: MM.googlePlay,
-        ...WM.nc.googlePlay
+        name: LL.googlePlay,
+        ...OL.Qb.googlePlay
       },
       discord: {
-        name: MM.discord,
-        ...WM.nc.discord
+        name: LL.discord,
+        ...OL.Qb.discord
       }
     };
 
-    function xM(ee) {
+    function IL(rr) {
       let {
-        warning: Me,
-        subscriptions: Pe
-      } = ee;
+        warning: Lr,
+        subscriptions: tr
+      } = rr;
       const {
-        t: Be
-      } = (0, Fe.A)();
-      return null !== Pe && 0 === Pe.length ? (0, ke.jsx)(ke.Fragment, {
-        children: Be(Me)
-      }) : (0, ke.jsxs)("div", {
+        t: pr
+      } = (0, kr.z)();
+      return null !== tr && 0 === tr.length ? (0, yr.jsx)(yr.Fragment, {
+        children: pr(Lr)
+      }) : (0, yr.jsxs)("div", {
         className: "DeleteAccountSubtitle",
-        children: [Be(Me), null === Pe && (0, ke.jsx)("div", {
+        children: [pr(Lr), null === tr && (0, yr.jsx)("div", {
           className: "DeleteAccountSubtitleNote",
-          children: Be("auth:deleteAccountSubscriptionsLoadFailed")
-        }), null !== Pe && (0, ke.jsxs)(ke.Fragment, {
-          children: [(0, ke.jsx)("div", {
+          children: pr("auth:deleteAccountSubscriptionsLoadFailed")
+        }), null !== tr && (0, yr.jsxs)(yr.Fragment, {
+          children: [(0, yr.jsx)("div", {
             className: "DeleteAccountSubtitleNote",
-            children: Be("auth:deleteAccountStoreSubscriptions")
-          }), (0, ke.jsx)(YM.e, {
+            children: pr("auth:deleteAccountStoreSubscriptions")
+          }), (0, yr.jsx)(AL.b, {
             className: "DeleteAccountSubtitleLinks",
-            links: Pe.map((ee => {
+            links: tr.map((rr => {
               let {
-                store: Me,
-                managementUrl: Pe
-              } = ee;
+                store: Lr,
+                managementUrl: tr
+              } = rr;
               return {
-                ...TM[Me],
-                url: Pe
+                ...dL[Lr],
+                url: tr
               }
             }))
           })]
         })]
       })
     }
-    var HM = Pe(5702);
+    var XL = tr(5865);
 
-    function qM(ee) {
+    function ML(rr) {
       let {
-        showing: Me
-      } = ee;
+        showing: Lr
+      } = rr;
       const {
-        userContext: Pe,
-        isUserContextUpdating: fe
-      } = (0, ue.c)(), {
-        t: Ee
-      } = (0, Fe.A)(), [Ne, Qe] = (0, Be.useState)(!1), [ge, Ke] = (0, Be.useState)(null), ie = (0, Be.useRef)(Me);
-      (0, Be.useEffect)((() => (ie.current = Me, () => {
-        ie.current = !1
-      })), [Me]);
-      const de = fe || Ne;
-      return (0, ke.jsxs)("div", {
+        userContext: tr,
+        isUserContextUpdating: sr
+      } = (0, vr.b)(), {
+        t: Kr
+      } = (0, kr.z)(), [Cr, br] = (0, pr.useState)(!1), [Sr, Nr] = (0, pr.useState)(null), qr = (0, pr.useRef)(Lr);
+      (0, pr.useEffect)((() => (qr.current = Lr, () => {
+        qr.current = !1
+      })), [Lr]);
+      const Br = sr || Cr;
+      return (0, yr.jsxs)("div", {
         className: "AccountSettingsDeleteAccountButtonContainer",
-        children: [(0, ke.jsxs)(Ue.K, {
+        children: [(0, yr.jsxs)(Rr.F, {
           onClick: async function() {
-            if (!Ne) {
-              Qe(!0);
+            if (!Cr) {
+              br(!0);
               try {
-                const ee = await async function() {
-                  const [ee, Me] = await Promise.all([(0, VM.c)(Pe.availableUserContextTypes) ? fM() : [], pM(Pe)]);
-                  if (!ie.current) return yM.e.ok();
-                  const Be = (0, Le.d)(Pe.getPlayerName(), !re.featureFlags.canSeeRealPlayerNames);
-                  if (!0 !== await OM.NotificationProvider.showPromptPopup({
+                const rr = await async function() {
+                  const [rr, Lr] = await Promise.all([(0, JL.e)(tr.availableUserContextTypes) ? sL() : [], mL(tr)]);
+                  if (!qr.current) return WL.b.ok();
+                  const pr = (0, Pr.c)(tr.getPlayerName(), !jr.featureFlags.canSeeRealPlayerNames);
+                  if (!0 !== await eL.NotificationProvider.showPromptPopup({
                       title: "auth:deleteAccountPopupTitleNamed",
                       textOpts: {
                         title: {
-                          playerName: Be
+                          playerName: pr
                         }
                       },
-                      subtitle: (0, ke.jsx)(xM, {
-                        warning: zM(Pe.isLoggedIn(), Me),
-                        subscriptions: ee
+                      subtitle: (0, yr.jsx)(IL, {
+                        warning: hL(tr.isLoggedIn(), Lr),
+                        subscriptions: rr
                       }),
                       confirmText: "auth:deleteAccount",
                       destructive: !0,
-                      typedConfirm: Me ? Ee("auth:deleteAccountTypedConfirm", {
-                        playerName: Be
+                      typedConfirm: Lr ? Kr("auth:deleteAccountTypedConfirm", {
+                        playerName: pr
                       }) : void 0,
                       confirmTooltip: "auth:deleteAccountPopupConfirmTooltip",
                       cancelText: "general:cancel",
                       cancelTooltip: "auth:deleteAccountPopupCancelTooltip"
-                    }).getResult()) return yM.e.ok();
-                  const fe = await (0, Xe.postJsonWithMetricsCookiesAndJsonResponse)(`${LM.clientSideServerUrls.indexUrl}/index/metrics/revoke-cookies`, {
-                    gameState: ae.d.get("gameState")
+                    }).getResult()) return WL.b.ok();
+                  const sr = await (0, nr.postJsonWithMetricsCookiesAndJsonResponse)(`${PL.clientSideServerUrls.indexUrl}/index/metrics/revoke-cookies`, {
+                    gameState: Er.d.get("gameState")
                   }, {
                     retries: 3
-                  }, Pe.getMetricsCookies());
-                  if (fe.error) return yM.e.error(fe.error);
-                  (0, Je.isDiscordClient)() && (await CM.h.discordActivity()).exit("User deleted their account");
-                  return HM.b.stopRecordingHere("the player deleted their account", {
+                  }, tr.getMetricsCookies());
+                  if (sr.error) return WL.b.error(sr.error);
+                  (0, ir.isDiscordClient)() && (await oL.h.discordActivity()).exit("User deleted their account");
+                  return XL.e.stopRecordingHere("the player deleted their account", {
                     forget: !0
-                  }), (0, le.g)(Pe.whamm), yM.e.ok()
-                }(), Me = ee.isError() ? ee.asError().message : null;
-                Ke(Me)
-              } catch (ee) {
-                console.error("Failed to delete account:", ee), Ke(Ee("auth:genericDeleteAccountError"))
+                  }), (0, Dr.g)(tr.whamm), WL.b.ok()
+                }(), Lr = rr.isError() ? rr.asError().message : null;
+                Nr(Lr)
+              } catch (rr) {
+                console.error("Failed to delete account:", rr), Nr(Kr("auth:genericDeleteAccountError"))
               }
-              Qe(!1)
+              br(!1)
             }
           },
           className: "AccountSettingsDeleteAccountButton",
-          disabled: de,
-          children: [de && (0, ke.jsx)("div", {
+          disabled: Br,
+          children: [Br && (0, yr.jsx)("div", {
             className: "DeletingAccountLoader",
-            children: (0, ke.jsx)(ne.d, {})
-          }), Ee("auth:deleteAccount")]
-        }), ge && (0, ke.jsx)("div", {
+            children: (0, yr.jsx)(ur.e, {})
+          }), Kr("auth:deleteAccount")]
+        }), Sr && (0, yr.jsx)("div", {
           className: "DeleteAccountError",
-          children: ge
+          children: Sr
         })]
       })
     }
 
-    function zM(ee, Me) {
-      return (0, Je.isDiscordClient)() ? "auth:discordActivityDeleteAccountLossWarning" : ee ? "auth:deleteAccountLossWarning" : Me ? "auth:deleteGuestAccountLossWarning" : "auth:deleteGuestAccountWarning"
+    function hL(rr, Lr) {
+      return (0, ir.isDiscordClient)() ? "auth:discordActivityDeleteAccountLossWarning" : rr ? "auth:deleteAccountLossWarning" : Lr ? "auth:deleteGuestAccountLossWarning" : "auth:deleteGuestAccountWarning"
     }
-    async function pM(ee) {
+    async function mL(rr) {
       try {
         const {
-          accountCreatedAt: Me
-        } = await (0, te.n)(Ye.e.getPlayerProfile(ee, {
-          lowerCaseName: ee.getPlayerName().toLowerCase()
+          accountCreatedAt: Lr
+        } = await (0, Ur.h)(Ar.c.getPlayerProfile(rr, {
+          lowerCaseName: rr.getPlayerName().toLowerCase()
         }), 5e3, "The player's profile got no answer in 5 s");
-        return null !== Me && Date.now() - Me >= 7 * Te.e
-      } catch (Me) {
-        return console.error("Delete Account: loading the account's age failed, so the prompt asks for its name:", Me), !0
+        return null !== Lr && Date.now() - Lr >= 7 * dr.l
+      } catch (Lr) {
+        return console.error("Delete Account: loading the account's age failed, so the prompt asks for its name:", Lr), !0
       }
     }
-    var cM = Pe(5057),
-      jM = Pe(5071),
-      sM = Pe(5067);
+    var GL = tr(5169),
+      QL = tr(5187),
+      VL = tr(5182);
 
-    function hM(ee) {
+    function zL(rr) {
       let {
-        showing: Me
-      } = ee;
+        showing: Lr
+      } = rr;
       const {
-        t: Pe
-      } = (0, Fe.A)(), {
-        data: Be,
-        failed: fe
-      } = (0, rM.f)(cM.c, Me), Ee = null === Be ? null : (0, cM.f)(Be);
-      return (0, ke.jsxs)("div", {
+        t: tr
+      } = (0, kr.z)(), {
+        data: pr,
+        failed: sr
+      } = (0, jL.h)(GL.d, Lr), Kr = null === pr ? null : (0, GL.h)(pr);
+      return (0, yr.jsxs)("div", {
         className: "SettingBox BlockedAndIgnoredPlayers",
-        children: [(0, ke.jsx)("div", {
+        children: [(0, yr.jsx)("div", {
           className: "AccountSettingsLabel",
-          children: Pe("settingsMenu:blockedAndIgnoredPlayers")
-        }), null === Ee && !fe && (0, ke.jsx)(ne.d, {}), null === Ee && fe && (0, ke.jsxs)("div", {
+          children: tr("settingsMenu:blockedAndIgnoredPlayers")
+        }), null === Kr && !sr && (0, yr.jsx)(ur.e, {}), null === Kr && sr && (0, yr.jsxs)("div", {
           className: "BlockedAndIgnoredPlayersError",
-          children: [Pe("settingsMenu:blockedAndIgnoredPlayersLoadFailed"), (0, ke.jsx)(Ue.h, {
+          children: [tr("settingsMenu:blockedAndIgnoredPlayersLoadFailed"), (0, yr.jsx)(Rr.d, {
             className: "SmallTextLight",
             onClick: () => {
-              cM.c.refresh()
+              GL.d.refresh()
             },
-            children: Pe("general:tryAgain")
+            children: tr("general:tryAgain")
           })]
-        }), 0 === (null === Ee || void 0 === Ee ? void 0 : Ee.length) && (0, ke.jsx)("div", {
+        }), 0 === (null === Kr || void 0 === Kr ? void 0 : Kr.length) && (0, yr.jsx)("div", {
           className: "BlockedAndIgnoredPlayersEmpty",
-          children: Pe("settingsMenu:noBlockedOrIgnoredPlayers")
-        }), null !== Ee && Ee.length > 0 && (0, ke.jsx)("ul", {
+          children: tr("settingsMenu:noBlockedOrIgnoredPlayers")
+        }), null !== Kr && Kr.length > 0 && (0, yr.jsx)("ul", {
           className: "BlockedAndIgnoredPlayersList",
-          children: Ee.map((ee => {
+          children: Kr.map((rr => {
             let {
-              name: Me,
-              exclusion: Be
-            } = ee;
-            const fe = sM.d[Be];
-            return (0, ke.jsxs)("li", {
+              name: Lr,
+              exclusion: pr
+            } = rr;
+            const sr = VL.e[pr];
+            return (0, yr.jsxs)("li", {
               className: "BlockedAndIgnoredPlayer",
-              children: [(0, ke.jsx)("div", {
+              children: [(0, yr.jsx)("div", {
                 className: "BlockedAndIgnoredPlayerName",
-                children: Me
-              }), (0, ke.jsx)(Ue.k, {
+                children: Lr
+              }), (0, yr.jsx)(Rr.e, {
                 className: "SmallTextLight",
                 onClick: () => {
-                  (0, jM.g)(fe, Me, {
+                  (0, QL.f)(sr, Lr, {
                     chatMessage: null
                   })
                 },
-                children: Pe(sM.g[fe].text)
+                children: tr(VL.h[sr].text)
               })]
-            }, Me)
+            }, Lr)
           }))
         })]
       })
     }
-    const tM = (0, Be.memo)((function(ee) {
-      var Me, Pe;
+    const UL = (0, pr.memo)((function(rr) {
+      var Lr, tr;
       let {
-        showing: fe,
-        inGame: Ee
-      } = ee;
+        showing: sr,
+        inGame: Kr
+      } = rr;
       const {
-        t: ge,
-        selectedLanguage: Ke
-      } = (0, Fe.A)(), {
-        hideSocialLocationFrom: ie
-      } = (0, ae.o)(["hideSocialLocationFrom"]), de = (0, je.usePurchasesAllowed)(), me = lM();
-      (0, ce.h)();
-      const Oe = (0, Re.c)(),
+        t: Sr,
+        selectedLanguage: Nr
+      } = (0, kr.z)(), {
+        hideSocialLocationFrom: qr
+      } = (0, Er.q)(["hideSocialLocationFrom"]), Br = (0, Qr.usePurchasesAllowed)(), ar = DL();
+      (0, Gr.i)();
+      const er = (0, Zr.c)(),
         {
-          userContext: Ze,
-          isUserContextUpdating: Se
-        } = (0, ue.c)(),
-        [Ie, De] = (0, Be.useState)(null !== (Me = Ze.getPlayerName()) && void 0 !== Me ? Me : ""),
-        [be, oe] = (0, Be.useState)(null),
-        we = (0, Te.jc)((0, Fe.j)(Ke.code, "general:timeLeft"), Ze.superRankInfo),
-        ze = null === (Pe = IM(fe)) || void 0 === Pe ? void 0 : Pe.text,
-        se = Date.now(),
-        he = (0, qe.h)(se),
-        te = (0, He.t)(se),
-        eM = (0, qe.e)(se),
-        MM = (0, He.l)(he.id),
+          userContext: wr,
+          isUserContextUpdating: xr
+        } = (0, vr.b)(),
+        [gr, cr] = (0, pr.useState)(null !== (Lr = wr.getPlayerName()) && void 0 !== Lr ? Lr : ""),
+        [lr, Yr] = (0, pr.useState)(null),
+        Fr = (0, dr.Cc)((0, kr.m)(Nr.code, "general:timeLeft"), wr.superRankInfo),
+        hr = null === (tr = gL(sr)) || void 0 === tr ? void 0 : tr.text,
+        Vr = Date.now(),
+        zr = (0, Mr.k)(Vr),
+        Ur = (0, Xr.x)(Vr),
+        rL = (0, Mr.g)(Vr),
+        LL = (0, Xr.l)(zr.id),
         {
-          purchasing: PM,
-          outcome: BM,
-          purchase: fM
-        } = (0, Ve.c)(MM.welcomePath),
-        EM = eM && (0, ke.jsxs)(Ue.o, {
+          purchasing: tL,
+          outcome: pL,
+          purchase: sL
+        } = (0, Jr.d)(LL.welcomePath),
+        KL = rL && (0, yr.jsxs)(Rr.j, {
           className: "AccountSettingsSuperRankProlong",
           onClick: () => {
-            (0, SM.n)({
+            (0, xL.o)({
               mode: "gift",
               source: "accountSettings",
               openItem: "superRank"
             })
           },
-          children: [(0, ke.jsx)(He.e, {}), ge(MM.giftKey)]
+          children: [(0, yr.jsx)(Xr.f, {}), Sr(LL.giftKey)]
         }),
-        NM = (0, He.i)(Ze.getPlayerRanks(), se),
-        QM = (0, He.p)(Ze.superRankInfo, se),
-        FM = he.id !== xe.w.id || (0, Te.Dc)(Ze.superRankInfo),
-        gM = FM && !NM && (0, Te.Dc)(Ze.superRankInfo) ? Ze.superRankInfo : null,
-        UM = we ? ge("general:timeLeft", {
-          time: we
-        }) : !(FM && de) && ze,
-        [KM, kM] = (0, Be.useState)(!1),
-        [iM, dM] = (0, Be.useState)(!1),
-        mM = (0, Be.useRef)(null),
-        OM = (0, Be.useRef)(null),
-        RM = (0, We.g)({
+        CL = (0, Xr.h)(wr.getPlayerRanks(), Vr),
+        bL = (0, Xr.p)(wr.superRankInfo, Vr),
+        kL = zr.id !== Ir.r.id || (0, dr.Wc)(wr.superRankInfo),
+        SL = kL && !CL && (0, dr.Wc)(wr.superRankInfo) ? wr.superRankInfo : null,
+        RL = Fr ? Sr("general:timeLeft", {
+          time: Fr
+        }) : !(kL && Br) && hr,
+        [NL, yL] = (0, pr.useState)(!1),
+        [qL, BL] = (0, pr.useState)(!1),
+        aL = (0, pr.useRef)(null),
+        eL = (0, pr.useRef)(null),
+        ZL = (0, Or.f)({
           showProgressUpdateMessage: !0,
           enabled: !0
         }),
-        uM = null === RM,
-        rM = null !== RM && void 0 !== RM ? RM : [],
-        AM = Ze !== Xe.NULL_USER_CONTEXT && !Ze.isLoggedIn(),
-        aM = AM && 0 !== (null === RM || void 0 === RM ? void 0 : RM.length),
-        [wM, JM] = (0, Be.useState)([]),
-        [XM, VM] = (0, Be.useState)(!1),
-        yM = Ze.playerHasRank("youtuber"),
-        LM = (0, Be.useCallback)((() => Ye.e.getPlayerProfile(Ze, {
-          lowerCaseName: Ze.getPlayerName().toLowerCase()
-        }).then((ee => {
-          JM(ee.socialLinks)
-        })).catch((ee => {
-          console.error("Failed to refresh social links", ee)
-        }))), [Ze]);
+        vL = null === ZL,
+        jL = null !== ZL && void 0 !== ZL ? ZL : [],
+        HL = wr !== nr.NULL_USER_CONTEXT && !wr.isLoggedIn(),
+        EL = HL && 0 !== (null === ZL || void 0 === ZL ? void 0 : ZL.length),
+        [FL, iL] = (0, pr.useState)([]),
+        [nL, JL] = (0, pr.useState)(!1),
+        WL = wr.playerHasRank("youtuber"),
+        PL = (0, pr.useCallback)((() => Ar.c.getPlayerProfile(wr, {
+          lowerCaseName: wr.getPlayerName().toLowerCase()
+        }).then((rr => {
+          iL(rr.socialLinks)
+        })).catch((rr => {
+          console.error("Failed to refresh social links", rr)
+        }))), [wr]);
 
-      function CM(ee) {
-        ee !== Ie && ((0, Le.m)(ee) ? (ee = (0, Le.p)(ee), oe(ge("homePage:nameCharacters"))) : oe(null), mM.current && (mM.current.value = ee), De(ee))
+      function oL(rr) {
+        rr !== gr && ((0, Pr.l)(rr) ? (rr = (0, Pr.m)(rr), Yr(Sr("homePage:nameCharacters"))) : Yr(null), aL.current && (aL.current.value = rr), cr(rr))
       }
-      return (0, Be.useEffect)((() => (!0 === fe ? (clearInterval(OM.current), OM.current = setInterval(Oe, 1e3)) : clearInterval(OM.current), () => {
-        clearInterval(OM.current)
-      })), [fe, Oe]), (0, Be.useEffect)((() => {
-        var ee;
-        De(null !== (ee = Ze.getPlayerName()) && void 0 !== ee ? ee : "")
-      }), [Ze]), (0, Be.useEffect)((() => {
-        if (!fe || !yM || Se) return;
-        let ee = !1;
-        return VM(!0), JM([]), Ye.e.getPlayerProfile(Ze, {
-          lowerCaseName: Ze.getPlayerName().toLowerCase()
-        }).then((Me => {
-          ee || JM(Me.socialLinks)
-        })).catch((ee => {
-          console.error("Failed to load social links", ee)
+      return (0, pr.useEffect)((() => (!0 === sr ? (clearInterval(eL.current), eL.current = setInterval(er, 1e3)) : clearInterval(eL.current), () => {
+        clearInterval(eL.current)
+      })), [sr, er]), (0, pr.useEffect)((() => {
+        var rr;
+        cr(null !== (rr = wr.getPlayerName()) && void 0 !== rr ? rr : "")
+      }), [wr]), (0, pr.useEffect)((() => {
+        if (!sr || !WL || xr) return;
+        let rr = !1;
+        return JL(!0), iL([]), Ar.c.getPlayerProfile(wr, {
+          lowerCaseName: wr.getPlayerName().toLowerCase()
+        }).then((Lr => {
+          rr || iL(Lr.socialLinks)
+        })).catch((rr => {
+          console.error("Failed to load social links", rr)
         })).finally((() => {
-          ee || VM(!1)
+          rr || JL(!1)
         })), () => {
-          ee = !0
+          rr = !0
         }
-      }), [fe, yM, Se, Ze]), (0, ke.jsxs)("div", {
-        className: Ne()("SettingsMenuRightInner AccountSettings", {
-          AccountSettingsLocked: Ee
+      }), [sr, WL, xr, wr]), (0, yr.jsxs)("div", {
+        className: Cr()("SettingsMenuRightInner AccountSettings", {
+          AccountSettingsLocked: Kr
         }),
-        children: [Ee && (0, ke.jsx)("div", {
+        children: [Kr && (0, yr.jsx)("div", {
           className: "AccountSettingsInGameWarning",
-          children: ge("settingsMenu:accountSettingsInGameWarning")
-        }), (0, ke.jsxs)("div", {
+          children: Sr("settingsMenu:accountSettingsInGameWarning")
+        }), (0, yr.jsxs)("div", {
           className: "SettingBox SetAccountNameDiv SmallTextLight",
-          children: [(0, ke.jsxs)("div", {
+          children: [(0, yr.jsxs)("div", {
             className: "AccountSettingsLabel AccountSettingsNameLabel",
-            children: [ge("homePage:discordNamePopupTitle"), (0, ke.jsxs)(ye.LinkPreserveSearch, {
+            children: [Sr("homePage:discordNamePopupTitle"), (0, yr.jsxs)(Wr.LinkPreserveSearch, {
               className: "AccountSettingsViewProfile",
-              to: (0, Ce.g)({
-                name: Ze.getPlayerName()
+              to: (0, or.l)({
+                name: wr.getPlayerName()
               }),
               onClick: () => {
-                ae.d.set({
+                Er.d.set({
                   openEverythingMenuName: null
                 })
               },
-              children: [(0, ke.jsx)(Qe.c, {
+              children: [(0, yr.jsx)(br.d, {
                 name: "arrow-up-right-from-square"
-              }), " ", ge("profileCard:viewProfile")]
+              }), " ", Sr("profileCard:viewProfile")]
             })]
-          }), (0, ke.jsxs)("div", {
+          }), (0, yr.jsxs)("div", {
             className: "EnterAccNameDivWrapper",
             "data-pad-initial-area": !0,
-            children: [(0, ke.jsxs)("div", {
+            children: [(0, yr.jsxs)("div", {
               className: "EnterAccNameInputRow",
-              children: [re.featureFlags.canChangeName && (0, ke.jsx)(ve.d, {
+              children: [jr.featureFlags.canChangeName && (0, yr.jsx)(fr.b, {
                 className: "EnterName",
-                placeholderText: ge("homePage:enterName"),
-                maxLength: Le.f,
-                defaultValue: Ie,
-                onValueChange: ee => {
-                  CM(ee)
+                placeholderText: Sr("homePage:enterName"),
+                maxLength: Pr.f,
+                defaultValue: gr,
+                onValueChange: rr => {
+                  oL(rr)
                 },
-                forcedText: KM || !re.featureFlags.canChangeName ? Ie : null,
+                forcedText: NL || !jr.featureFlags.canChangeName ? gr : null,
                 blurOnEnter: !0,
-                domRef: mM
-              }), (0, ke.jsx)(Ue.h, {
+                domRef: aL
+              }), (0, yr.jsx)(Rr.d, {
                 className: "ChooseRandomNameButton",
                 onClick: () => {
-                  CM((0, Le.e)())
+                  oL((0, Pr.d)())
                 },
-                children: (0, ke.jsx)(Qe.c, {
+                children: (0, yr.jsx)(br.d, {
                   name: "dice",
                   className: "ChooseRandomNameIcon"
                 })
-              }), !re.featureFlags.canChangeName && (0, ke.jsx)("div", {
+              }), !jr.featureFlags.canChangeName && (0, yr.jsx)("div", {
                 className: "EnterName NoInput",
-                children: (0, Le.d)(Ie, !re.featureFlags.canSeeRealPlayerNames)
+                children: (0, Pr.c)(gr, !jr.featureFlags.canSeeRealPlayerNames)
               })]
-            }), (0, ke.jsx)(Ue.h, {
+            }), (0, yr.jsx)(Rr.d, {
               className: "ChooseNameButton",
-              disabled: KM || Ie === Ze.getPlayerName(),
+              disabled: NL || gr === wr.getPlayerName(),
               onClick: () => {
-                Ie.length < Le.i ? oe(ge("homePage:changeNameMinLengthError", {
-                  length: Le.i
-                })) : Ie.length > Le.f ? oe(ge("homePage:changeNameMaxLengthError", {
-                  length: Le.f
-                })) : (kM(!0), oe(null), (0, Ge.g)(Ze, Ie).then((ee => {
-                  kM(!1), "taken" === ee.outcome ? oe(ge("homePage:nameTaken")) : "refused" === ee.outcome ? oe(ee.message) : "failed" === ee.outcome && oe(ge((0, Ge.d)(ee.failure)))
+                gr.length < Pr.h ? Yr(Sr("homePage:changeNameMinLengthError", {
+                  length: Pr.h
+                })) : gr.length > Pr.f ? Yr(Sr("homePage:changeNameMaxLengthError", {
+                  length: Pr.f
+                })) : (yL(!0), Yr(null), (0, Tr.j)(wr, gr).then((rr => {
+                  yL(!1), "taken" === rr.outcome ? Yr(Sr("homePage:nameTaken")) : "refused" === rr.outcome ? Yr(rr.message) : "failed" === rr.outcome && Yr(Sr((0, Tr.g)(rr.failure)))
                 })))
               },
-              children: ge("general:choose")
+              children: Sr("general:choose")
             })]
-          }), be && (0, ke.jsx)("div", {
+          }), lr && (0, yr.jsx)("div", {
             className: "ChooseAccNameError",
-            children: be
+            children: lr
           })]
-        }), (0, ke.jsx)(Ae.d, {
+        }), (0, yr.jsx)(Hr.c, {
           label: (() => {
-            if ((0, bM.p)(ie)) {
-              const ee = (0, Fe.j)(Ke.code, "general:timeLeft"),
-                Me = (0, Te.bb)(ee, Date.now(), ie + bM.o);
-              return `${ge("settingsMenu:hideSocialLocation")} (${ge("general:timeLeft",{time:Me})})`
+            if ((0, lL.n)(qr)) {
+              const rr = (0, kr.m)(Nr.code, "general:timeLeft"),
+                Lr = (0, dr.mb)(rr, Date.now(), qr + lL.j);
+              return `${Sr("settingsMenu:hideSocialLocation")} (${Sr("general:timeLeft",{time:Lr})})`
             }
-            return ge("settingsMenu:hideSocialLocation")
+            return Sr("settingsMenu:hideSocialLocation")
           })(),
           onClick: () => {
-            const ee = !(0, bM.p)(ie);
-            (0, nM.reportAnalyticsClick)({
+            const rr = !(0, lL.n)(qr);
+            (0, uL.reportAnalyticsClick)({
               id: "social.hide_location",
-              value: ee ? "on" : "off"
-            }), dM(!0), Ye.e.setHideSocialLocation(Ze, ee).then((() => {
-              ae.d.set({
-                hideSocialLocationFrom: ee ? Date.now() : null
+              value: rr ? "on" : "off"
+            }), BL(!0), Ar.c.setHideSocialLocation(wr, rr).then((() => {
+              Er.d.set({
+                hideSocialLocationFrom: rr ? Date.now() : null
               })
             })).finally((() => {
-              dM(!1)
+              BL(!1)
             }))
           },
-          checked: (0, bM.p)(ie),
-          disabled: iM
-        }), yM && (0, ke.jsxs)("div", {
+          checked: (0, lL.n)(qr),
+          disabled: qL
+        }), WL && (0, yr.jsxs)("div", {
           className: "SettingBox AccountSettingsSocialLinks",
-          children: [(0, ke.jsx)("div", {
+          children: [(0, yr.jsx)("div", {
             className: "AccountSettingsLabel",
-            children: ge("settingsMenu:socialLinks")
-          }), XM && (0, ke.jsx)(ne.d, {}), !XM && (0, ke.jsx)(vM.e, {
-            socialLinks: wM,
+            children: Sr("settingsMenu:socialLinks")
+          }), nL && (0, yr.jsx)(ur.e, {}), !nL && (0, yr.jsx)(fL.b, {
+            socialLinks: FL,
             editable: !0,
-            userContext: Ze,
-            onLinksUpdated: LM
+            userContext: wr,
+            onLinksUpdated: PL
           })]
-        }), (0, ke.jsxs)("div", {
+        }), (0, yr.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, ke.jsx)("div", {
+          children: [(0, yr.jsx)("div", {
             className: "AccountSettingsLabel",
-            children: ge(aM ? "auth:loginOrSwitchAccount" : "auth:login")
-          }), uM && (0, ke.jsx)(ne.d, {}), !uM && 0 === rM.length && (0, ke.jsx)("div", {
+            children: Sr(EL ? "auth:loginOrSwitchAccount" : "auth:login")
+          }), vL && (0, yr.jsx)(ur.e, {}), !vL && 0 === jL.length && (0, yr.jsx)("div", {
             className: "NoLoginOptions",
-            children: ge("auth:noLoginOptions")
-          }), !uM && rM.length > 0 && "crazygames" !== Je.siteUsed && (0, ke.jsx)("div", {
+            children: Sr("auth:noLoginOptions")
+          }), !vL && jL.length > 0 && "crazygames" !== ir.siteUsed && (0, yr.jsx)("div", {
             className: "AccountSettingsLoginButtons",
-            children: rM
-          }), !uM && rM.length > 0 && "crazygames" === Je.siteUsed && (0, ke.jsxs)("div", {
+            children: jL
+          }), !vL && jL.length > 0 && "crazygames" === ir.siteUsed && (0, yr.jsxs)("div", {
             className: "AccountSettingsLoginButtons",
-            children: [rM[0], rM.length > 1 && (0, ke.jsxs)(ke.Fragment, {
-              children: [(0, ke.jsxs)("div", {
+            children: [jL[0], jL.length > 1 && (0, yr.jsxs)(yr.Fragment, {
+              children: [(0, yr.jsxs)("div", {
                 className: "LegacyLoginOptionsHeader",
-                children: [(0, ke.jsx)("span", {
+                children: [(0, yr.jsx)("span", {
                   className: "LegacyLoginOptionsTitle",
-                  children: ge("auth:legacyLoginOptions")
-                }), (0, ke.jsx)(DM.d, {
+                  children: Sr("auth:legacyLoginOptions")
+                }), (0, yr.jsx)(cL.e, {
                   className: "LegacyLoginOptionsInfoIcon",
-                  hoverInfo: ge("auth:legacyLoginOptionsInfo")
+                  hoverInfo: Sr("auth:legacyLoginOptionsInfo")
                 })]
-              }), (0, ke.jsx)("div", {
+              }), (0, yr.jsx)("div", {
                 className: "LegacyAccountSettingsLoginButtons",
-                children: rM.slice(1)
+                children: jL.slice(1)
               })]
             })]
-          }), re.featureFlags.useLogin && (null !== Ze.loggedInInfo || Ze.isLoggedIn()) && (0, ke.jsxs)(ke.Fragment, {
-            children: [(0, ke.jsx)("div", {
+          }), jr.featureFlags.useLogin && (null !== wr.loggedInInfo || wr.isLoggedIn()) && (0, yr.jsxs)(yr.Fragment, {
+            children: [(0, yr.jsx)("div", {
               className: "AccountSettingsLoginDivider"
-            }), (0, ke.jsxs)(Ue.K, {
+            }), (0, yr.jsxs)(Rr.F, {
               onClick: () => {
-                (0, le.g)(Ze.whamm)
+                (0, Dr.g)(wr.whamm)
               },
               analyticsClick: {
                 id: "auth.sign_out",
-                value: Ze.type
+                value: wr.type
               },
               className: "AccountSettingsSignedInButton",
-              children: [(0, ke.jsx)(Qe.c, {
+              children: [(0, yr.jsx)(br.d, {
                 name: "right-from-bracket"
-              }), ge("auth:signOut")]
+              }), Sr("auth:signOut")]
             })]
           })]
-        }), null !== gM && (0, ke.jsxs)("div", {
+        }), null !== SL && (0, yr.jsxs)("div", {
           className: "SettingBox AccountSettingsSuperRank",
-          children: [(0, ke.jsx)("div", {
+          children: [(0, yr.jsx)("div", {
             className: "AccountSettingsLabel AccountSettingsLabelSuperRank",
-            children: (0, ke.jsx)(He.d, {
-              tierId: gM.tier
+            children: (0, yr.jsx)(Xr.e, {
+              tierId: SL.tier
             })
-          }), (0, ke.jsx)(ZM, {
-            showing: fe
+          }), (0, yr.jsx)(wL, {
+            showing: sr
           })]
-        }), !NM && de && (0, ke.jsxs)("div", {
+        }), !CL && Br && (0, yr.jsxs)("div", {
           className: "SettingBox AccountSettingsSuperRank",
-          children: [(0, ke.jsx)("div", {
+          children: [(0, yr.jsx)("div", {
             className: "AccountSettingsLabel AccountSettingsLabelSuperRank",
-            children: (0, ke.jsx)(He.d, {
-              tierId: he.id
+            children: (0, yr.jsx)(Xr.e, {
+              tierId: zr.id
             })
-          }), null !== QM && (0, ke.jsx)(pe, {
+          }), null !== bL && (0, yr.jsx)(mr, {
             className: "AccountSettingsSuperRankRetired SmallTextBold",
-            until: QM
-          }), (0, ke.jsxs)("div", {
+            until: bL
+          }), (0, yr.jsxs)("div", {
             className: "AccountSettingsSuperRankProlongContainer",
-            children: [(0, ke.jsxs)(Ue.o, {
+            children: [(0, yr.jsxs)(Rr.j, {
               className: "AccountSettingsSuperRankProlong",
               onClick: () => {
-                (0, SM.n)({
+                (0, xL.o)({
                   mode: "self",
                   source: "accountSettings",
                   openItem: "superRank"
                 })
               },
-              children: [(0, ke.jsx)(He.e, {}), ge(null !== QM ? "store:upgradeToHyperRank" : MM.getKey)]
-            }), EM]
-          }), (0, ke.jsx)(GM, {
-            ...me
+              children: [(0, yr.jsx)(Xr.f, {}), Sr(null !== bL ? "store:upgradeToHyperRank" : LL.getKey)]
+            }), KL]
+          }), (0, yr.jsx)(TL, {
+            ...ar
           })]
-        }), NM && (0, ke.jsxs)("div", {
+        }), CL && (0, yr.jsxs)("div", {
           className: "SettingBox AccountSettingsSuperRank",
-          children: [(0, ke.jsxs)("div", {
+          children: [(0, yr.jsxs)("div", {
             className: "AccountSettingsLabel AccountSettingsLabelSuperRank",
-            children: [(0, ke.jsx)(He.d, {
-              tierId: he.id
-            }), UM && (0, ke.jsxs)("div", {
+            children: [(0, yr.jsx)(Xr.e, {
+              tierId: zr.id
+            }), RL && (0, yr.jsxs)("div", {
               className: "AccountSettingsSuperRankTimeLeft",
-              children: ["(", UM, ")"]
+              children: ["(", RL, ")"]
             })]
-          }), FM && (0, ke.jsx)(ZM, {
-            showing: fe
-          }), de && eM && (0, ke.jsxs)("div", {
+          }), kL && (0, yr.jsx)(wL, {
+            showing: sr
+          }), Br && rL && (0, yr.jsxs)("div", {
             className: "AccountSettingsSuperRankProlongContainer",
-            children: [!(0, Te.Dc)(Ze.superRankInfo) && (0, ke.jsxs)(Ue.o, {
+            children: [!(0, dr.Wc)(wr.superRankInfo) && (0, yr.jsxs)(Rr.j, {
               className: "AccountSettingsSuperRankProlong",
-              loading: PM,
+              loading: tL,
               onClick: () => {
-                fM(te.id, null)
+                sL(Ur.id, null)
               },
-              children: [(0, ke.jsx)(He.e, {}), ge("settingsMenu:getSuperRankAdditionalDaysPremiumCurrency", {
-                days: te.product.days,
-                price: te.price
+              children: [(0, yr.jsx)(Xr.f, {}), Sr("settingsMenu:getSuperRankAdditionalDaysPremiumCurrency", {
+                days: Ur.product.days,
+                price: Ur.price
               })]
-            }), EM]
-          }), BM && (0, ke.jsx)("div", {
+            }), KL]
+          }), pL && (0, yr.jsx)("div", {
             className: "AccountSettingsSuperRankProlongError SmallTextBold",
-            children: ge(BM.translationKey)
-          }), (0, ke.jsx)(GM, {
-            ...me
+            children: Sr(pL.translationKey)
+          }), (0, yr.jsx)(TL, {
+            ...ar
           })]
-        }), (0, ke.jsx)(oM, {
-          showing: fe
-        }), re.featureFlags.useSocialFeatures && (0, ke.jsx)(hM, {
-          showing: fe
-        }), (0, ke.jsxs)("div", {
+        }), (0, yr.jsx)(YL, {
+          showing: sr
+        }), jr.featureFlags.useSocialFeatures && (0, yr.jsx)(zL, {
+          showing: sr
+        }), (0, yr.jsxs)("div", {
           className: "SettingBoxGroup AccountSettingsDeleteAccountGroup",
-          children: [(0, ke.jsxs)("div", {
+          children: [(0, yr.jsxs)("div", {
             className: "SettingBox AccountSettingsDeleteAccount SettingBoxWarning",
-            children: [(0, ke.jsx)("div", {
+            children: [(0, yr.jsx)("div", {
               className: "AccountSettingsDeleteAccountButtonTitle",
-              children: ge(eP(AM, aM))
-            }), (0, Je.isDiscordClient)() && (0, ke.jsx)("div", {
+              children: Sr(rt(HL, EL))
+            }), (0, ir.isDiscordClient)() && (0, yr.jsx)("div", {
               className: "AccountSettingsDeleteAccountButtonTitle",
-              children: ge("auth:discordActivityKickWarning")
-            }), (0, ke.jsx)(qM, {
-              showing: fe
+              children: Sr("auth:discordActivityKickWarning")
+            }), (0, yr.jsx)(ML, {
+              showing: sr
             })]
-          }), (0, ke.jsx)("div", {
+          }), (0, yr.jsx)("div", {
             className: "SettingBox SettingsBoxWarning",
-            children: ge(AM ? "auth:deleteGuestAccountWarning" : "auth:deleteAccountLossWarning")
+            children: Sr(HL ? "auth:deleteGuestAccountWarning" : "auth:deleteAccountLossWarning")
           })]
         })]
       })
     }));
 
-    function eP(ee, Me) {
-      return ee ? Me ? "auth:deleteGuestAccountButtonTitle" : "auth:deleteGuestAccountWarning" : "auth:deleteAccountButtonTitle"
+    function rt(rr, Lr) {
+      return rr ? Lr ? "auth:deleteGuestAccountButtonTitle" : "auth:deleteGuestAccountWarning" : "auth:deleteAccountButtonTitle"
     }
-    var MP = Pe(35996),
-      PP = Pe(4564),
-      BP = Pe(1692),
-      fP = Pe(2306),
-      EP = Pe(10346),
-      NP = Pe(36005);
+    var Lt = tr(35831),
+      tt = tr(4672),
+      pt = tr(1660),
+      st = tr(2282),
+      Kt = tr(10305),
+      Ct = tr(35834);
 
-    function QP() {
+    function bt() {
       const {
-        t: ee
-      } = (0, Fe.A)();
-      return (0, fP.h)("localPlayerAlive") ? (0, ke.jsx)(EP.b, {
+        t: rr
+      } = (0, kr.z)();
+      return (0, st.i)("localPlayerAlive") ? (0, yr.jsx)(Kt.c, {
         icon: "camera-alt",
-        title: ee("screenshotMode:title"),
-        sub: ee("screenshotMode:entrySub"),
-        onClick: NP.c
+        title: rr("screenshotMode:title"),
+        sub: rr("screenshotMode:entrySub"),
+        onClick: Ct.i
       }) : null
     }
-    var FP = Pe(36021);
-    const gP = (0, Be.memo)((function(ee) {
+    var kt = tr(35848);
+    const St = (0, pr.memo)((function(rr) {
         let {
-          inGame: Me
-        } = ee;
+          inGame: Lr
+        } = rr;
         const {
-          t: Pe,
-          selectedLanguage: Be
-        } = (0, Fe.A)(), {
-          clientEscMenuOptions: fe,
-          showDebugOverlay: Ee,
-          isTouchScreen: Ne
-        } = (0, ae.o)(["clientEscMenuOptions", "showDebugOverlay", "isTouchScreen"]), Qe = (0, Ze.k)("hideCoordinates");
-        let ge = "settingsMenu:showCoordinates",
-          Ue = "settingsMenu:showChunkCoordinates";
+          t: tr,
+          selectedLanguage: pr
+        } = (0, kr.z)(), {
+          clientEscMenuOptions: sr,
+          showDebugOverlay: Kr,
+          isTouchScreen: Cr
+        } = (0, Er.q)(["clientEscMenuOptions", "showDebugOverlay", "isTouchScreen"]), br = (0, wr.g)("hideCoordinates");
+        let Sr = "settingsMenu:showCoordinates",
+          Rr = "settingsMenu:showChunkCoordinates";
 
-        function Ke(ee) {
-          const Me = new Intl.DisplayNames([ee], {
+        function Nr(rr) {
+          const Lr = new Intl.DisplayNames([rr], {
             type: "language"
-          }).of(ee);
-          return Me.charAt(0).toUpperCase() + Me.slice(1)
+          }).of(rr);
+          return Lr.charAt(0).toUpperCase() + Lr.slice(1)
         }
-        return Qe && (ge = "settingsMenu:showCoordinatesHidden", Ue = "settingsMenu:showChunkCoordinatesHidden"), (0, ke.jsxs)("div", {
+        return br && (Sr = "settingsMenu:showCoordinatesHidden", Rr = "settingsMenu:showChunkCoordinatesHidden"), (0, yr.jsxs)("div", {
           className: "SettingsMenuRightInner",
-          children: [Me && re.featureFlags.canUseInviteLinks && (0, ke.jsxs)("div", {
+          children: [Lr && jr.featureFlags.canUseInviteLinks && (0, yr.jsxs)("div", {
             className: "SettingBox",
-            children: [(0, ke.jsx)("div", {
+            children: [(0, yr.jsx)("div", {
               className: "SettingsMenuInviteHeader",
-              children: Pe("settingsMenu:inviteLink")
-            }), (0, ke.jsx)(MP.g, {})]
-          }), (0, ke.jsxs)("div", {
+              children: tr("settingsMenu:inviteLink")
+            }), (0, yr.jsx)(Lt.g, {})]
+          }), (0, yr.jsxs)("div", {
             className: "SettingBox",
-            children: [(0, ke.jsx)("div", {
+            children: [(0, yr.jsx)("div", {
               className: "SliderText",
               style: {
                 marginBottom: "10px"
               },
-              children: Pe("settingsMenu:language")
-            }), (0, ke.jsx)(PP.c, {
-              options: Object.entries(Fe.g).map((ee => {
-                let [Me, Pe] = ee;
+              children: tr("settingsMenu:language")
+            }), (0, yr.jsx)(tt.b, {
+              options: Object.entries(kr.h).map((rr => {
+                let [Lr, tr] = rr;
                 return {
-                  label: (0, ke.jsxs)("div", {
+                  label: (0, yr.jsxs)("div", {
                     className: "SettingsMenuLanguageOption",
-                    children: [(0, ke.jsx)("img", {
-                      src: Pe.flagImg,
+                    children: [(0, yr.jsx)("img", {
+                      src: tr.flagImg,
                       alt: "flag"
-                    }), (0, ke.jsxs)("span", {
-                      children: [Ke(Me), " ", (0, ke.jsxs)("span", {
+                    }), (0, yr.jsxs)("span", {
+                      children: [Nr(Lr), " ", (0, yr.jsxs)("span", {
                         className: "SettingsMenuLanguageOptionCode",
-                        children: ["(", Me, ")"]
+                        children: ["(", Lr, ")"]
                       })]
                     })]
                   }),
-                  value: Me
+                  value: Lr
                 }
               })),
-              value: Be.code,
-              onChange: ee => {
-                FM.e.get().setCurrentLanguage(ee.value)
+              value: pr.code,
+              onChange: rr => {
+                kL.d.get().setCurrentLanguage(rr.value)
               }
             })]
-          }), Me && Ne && (0, FP.b)() && (0, ke.jsx)(QP, {}), !(0, re.isMobileApp)() && (0, BP.i)() && re.featureFlags.useForceRotateForceFullscreenOverlay && (0, ke.jsx)(Ae.d, {
-            label: Pe("settingsMenu:disableFullscreenMode"),
-            checked: fe.disableFullscreen,
-            onClick: ee => {
-              ae.d.setClientEscMenuOptions({
-                disableFullscreen: ee
+          }), Lr && Cr && (0, kt.b)() && (0, yr.jsx)(bt, {}), !(0, jr.isMobileApp)() && (0, pt.h)() && jr.featureFlags.useForceRotateForceFullscreenOverlay && (0, yr.jsx)(Hr.c, {
+            label: tr("settingsMenu:disableFullscreenMode"),
+            checked: sr.disableFullscreen,
+            onClick: rr => {
+              Er.d.setClientEscMenuOptions({
+                disableFullscreen: rr
               })
             }
-          }), (0, ke.jsx)(Ae.d, {
-            label: Pe(ge),
-            checked: fe.showCoordinates,
-            onClick: ee => {
-              ae.d.setClientEscMenuOptions({
-                showCoordinates: ee
+          }), (0, yr.jsx)(Hr.c, {
+            label: tr(Sr),
+            checked: sr.showCoordinates,
+            onClick: rr => {
+              Er.d.setClientEscMenuOptions({
+                showCoordinates: rr
               })
             },
-            disabled: Qe
-          }), (0, ke.jsx)(Ae.d, {
-            label: Pe(Ue),
-            checked: fe.showChunkCoordinates,
-            onClick: ee => {
-              ae.d.setClientEscMenuOptions({
-                showChunkCoordinates: ee
+            disabled: br
+          }), (0, yr.jsx)(Hr.c, {
+            label: tr(Rr),
+            checked: sr.showChunkCoordinates,
+            onClick: rr => {
+              Er.d.setClientEscMenuOptions({
+                showChunkCoordinates: rr
               })
             },
-            disabled: Qe
-          }), (0, ke.jsx)(Ae.d, {
-            label: Pe("settingsMenu:showFps"),
-            checked: fe.showFPS,
-            onClick: ee => {
-              ae.d.setClientEscMenuOptions({
-                showFPS: ee
+            disabled: br
+          }), (0, yr.jsx)(Hr.c, {
+            label: tr("settingsMenu:showFps"),
+            checked: sr.showFPS,
+            onClick: rr => {
+              Er.d.setClientEscMenuOptions({
+                showFPS: rr
               })
             }
-          }), (0, ke.jsx)(Ae.d, {
-            label: Pe("settingsMenu:disableBunnyHopping"),
-            checked: fe.disableBunnyHopping,
-            onClick: ee => {
-              ae.d.setClientEscMenuOptions({
-                disableBunnyHopping: ee
+          }), (0, yr.jsx)(Hr.c, {
+            label: tr("settingsMenu:disableBunnyHopping"),
+            checked: sr.disableBunnyHopping,
+            onClick: rr => {
+              Er.d.setClientEscMenuOptions({
+                disableBunnyHopping: rr
               })
             }
-          }), (0, CM.y)() && (0, ke.jsx)(Ae.d, {
-            label: Pe("settingsMenu:showChat"),
-            checked: fe.showChat,
-            onClick: ee => {
-              ae.d.setClientEscMenuOptions({
-                showChat: ee
+          }), (0, oL.s)() && (0, yr.jsx)(Hr.c, {
+            label: tr("settingsMenu:showChat"),
+            checked: sr.showChat,
+            onClick: rr => {
+              Er.d.setClientEscMenuOptions({
+                showChat: rr
               })
             }
-          }), (0, ke.jsx)(Ae.d, {
-            label: Pe("settingsMenu:showDebugOverlay"),
-            checked: Ee,
-            onClick: ee => {
-              ae.d.set({
-                showDebugOverlay: ee
+          }), (0, yr.jsx)(Hr.c, {
+            label: tr("settingsMenu:showDebugOverlay"),
+            checked: Kr,
+            onClick: rr => {
+              Er.d.set({
+                showDebugOverlay: rr
               })
             }
-          }), re.featureFlags.useSocialFeatures && (0, ke.jsx)(Ae.d, {
-            label: Pe("settingsMenu:showFriendOnlineToasts"),
-            checked: fe.showFriendOnlineToasts,
-            onClick: ee => {
-              ae.d.setClientEscMenuOptions({
-                showFriendOnlineToasts: ee
+          }), jr.featureFlags.useSocialFeatures && (0, yr.jsx)(Hr.c, {
+            label: tr("settingsMenu:showFriendOnlineToasts"),
+            checked: sr.showFriendOnlineToasts,
+            onClick: rr => {
+              Er.d.setClientEscMenuOptions({
+                showFriendOnlineToasts: rr
               })
             }
-          }), (0, ke.jsx)(Ae.d, {
-            label: Pe("settingsMenu:showNewItemIndicator"),
-            checked: fe.showNewItemIndicator,
-            onClick: ee => {
-              ae.d.setClientEscMenuOptions({
-                showNewItemIndicator: ee
+          }), (0, yr.jsx)(Hr.c, {
+            label: tr("settingsMenu:showNewItemIndicator"),
+            checked: sr.showNewItemIndicator,
+            onClick: rr => {
+              Er.d.setClientEscMenuOptions({
+                showNewItemIndicator: rr
               })
             }
-          }), (0, ke.jsx)(Ae.d, {
-            label: Pe("settingsMenu:showTeamSymbols"),
-            checked: fe.showTeamSymbols,
-            onClick: ee => {
-              ae.d.setClientEscMenuOptions({
-                showTeamSymbols: ee
+          }), (0, yr.jsx)(Hr.c, {
+            label: tr("settingsMenu:showTeamSymbols"),
+            checked: sr.showTeamSymbols,
+            onClick: rr => {
+              Er.d.setClientEscMenuOptions({
+                showTeamSymbols: rr
               })
             },
-            circleInfoText: Pe("settingsMenu:showTeamSymbolsInfo")
+            circleInfoText: tr("settingsMenu:showTeamSymbolsInfo")
           })]
         })
       })),
-      UP = (0, Be.memo)((function() {
+      Rt = (0, pr.memo)((function() {
         const {
-          t: ee
-        } = (0, Fe.A)(), {
-          soundVolume: Me,
-          musicVolume: Pe,
-          clientEscMenuOptions: Be
-        } = (0, ae.o)(["soundVolume", "musicVolume", "clientEscMenuOptions"]);
-        return (0, ke.jsxs)("div", {
+          t: rr
+        } = (0, kr.z)(), {
+          soundVolume: Lr,
+          musicVolume: tr,
+          clientEscMenuOptions: pr
+        } = (0, Er.q)(["soundVolume", "musicVolume", "clientEscMenuOptions"]);
+        return (0, yr.jsxs)("div", {
           className: "SettingsMenuRightInner",
-          children: [(0, ke.jsx)(Ae.j, {
-            name: ee("settingsMenu:musicVolume"),
+          children: [(0, yr.jsx)(Hr.g, {
+            name: rr("settingsMenu:musicVolume"),
             min: 0,
             max: 1,
             step: .01,
-            initValue: Pe,
-            onChange: ee => {
-              ae.d.set({
-                musicVolume: Math.round(100 * ee) / 100
+            initValue: tr,
+            onChange: rr => {
+              Er.d.set({
+                musicVolume: Math.round(100 * rr) / 100
               })
             },
-            format: ee => ee.toFixed(2)
-          }), (0, ke.jsx)(Ae.j, {
-            name: ee("settingsMenu:soundEffectsVolume"),
+            format: rr => rr.toFixed(2)
+          }), (0, yr.jsx)(Hr.g, {
+            name: rr("settingsMenu:soundEffectsVolume"),
             min: 0,
             max: 1,
             step: .01,
-            initValue: Me,
-            onChange: ee => {
-              ae.d.set({
-                soundVolume: Math.round(100 * ee) / 100
+            initValue: Lr,
+            onChange: rr => {
+              Er.d.set({
+                soundVolume: Math.round(100 * rr) / 100
               })
             },
-            format: ee => ee.toFixed(2)
-          }), (0, ke.jsx)(Ae.d, {
-            label: ee("settingsMenu:showSoundDirections"),
-            checked: Be.showSoundDirections,
-            onClick: ee => {
-              ae.d.setClientEscMenuOptions({
-                showSoundDirections: ee
+            format: rr => rr.toFixed(2)
+          }), (0, yr.jsx)(Hr.c, {
+            label: rr("settingsMenu:showSoundDirections"),
+            checked: pr.showSoundDirections,
+            onClick: rr => {
+              Er.d.setClientEscMenuOptions({
+                showSoundDirections: rr
               })
             },
-            circleInfoText: ee("settingsMenu:showSoundDirectionsInfo")
+            circleInfoText: rr("settingsMenu:showSoundDirectionsInfo")
           })]
         })
       }));
-    var KP = Pe(833),
-      kP = Pe(1697),
-      iP = Pe(3487),
-      dP = Pe(3474),
-      mP = Pe(4956);
-    const OP = {
+    var Nt = tr(824),
+      yt = tr(1669),
+      qt = tr(3581),
+      Bt = tr(3565),
+      et = tr(5079);
+    const Zt = {
       app: "notificationSettings:pushTargetsApp",
       browser: "notificationSettings:pushTargetsBrowser",
       msnPlay: "notificationSettings:pushTargetsMsnPlay"
     };
 
-    function RP() {
+    function vt() {
       const {
-        t: ee
-      } = (0, Fe.A)(), Me = (0, mP.b)(), {
-        mobilePushNotificationsCanAsk: Pe
-      } = (0, ae.o)(["mobilePushNotificationsCanAsk"]), [fe, Ee] = (0, Be.useState)(null), [Ne, Qe] = (0, Be.useState)(!1), [ge, Ke] = (0, Be.useState)(null), [ie, de] = (0, Be.useState)(!1), me = (0, Be.useCallback)((() => {
-        (0, iP.d)().then((ee => {
-          Me.current && (Ee(ee), Qe(!1))
-        })).catch((ee => {
-          console.error("Failed to load push notification targets:", ee), Me.current && Qe(!0)
+        t: rr
+      } = (0, kr.z)(), Lr = (0, et.d)(), {
+        mobilePushNotificationsCanAsk: tr
+      } = (0, Er.q)(["mobilePushNotificationsCanAsk"]), [sr, Kr] = (0, pr.useState)(null), [Cr, br] = (0, pr.useState)(!1), [Sr, Nr] = (0, pr.useState)(null), [qr, Br] = (0, pr.useState)(!1), ar = (0, pr.useCallback)((() => {
+        (0, qt.c)().then((rr => {
+          Lr.current && (Kr(rr), br(!1))
+        })).catch((rr => {
+          console.error("Failed to load push notification targets:", rr), Lr.current && br(!0)
         }))
-      }), [Me]), Oe = (0, Be.useCallback)((() => {
-        (0, dP.f)().then((ee => {
-          Me.current && Ke((() => ee))
+      }), [Lr]), er = (0, pr.useCallback)((() => {
+        (0, Bt.i)().then((rr => {
+          Lr.current && Nr((() => rr))
         }))
-      }), [Me]);
-      (0, Be.useEffect)((() => {
-        me()
-      }), [me]), (0, Be.useEffect)((() => {
-        Oe()
-      }), [Oe, Pe]), (0, kP.h)(iP.h, me);
-      const Re = null === fe ? [] : Object.keys(OP).filter((ee => fe[ee] > 0));
-      return (0, ke.jsxs)("div", {
+      }), [Lr]);
+      (0, pr.useEffect)((() => {
+        ar()
+      }), [ar]), (0, pr.useEffect)((() => {
+        er()
+      }), [er, tr]), (0, yt.d)(qt.e, ar);
+      const Zr = null === sr ? [] : Object.keys(Zt).filter((rr => sr[rr] > 0));
+      return (0, yr.jsxs)("div", {
         className: "SettingBox PushNotificationSettings",
-        children: [(0, ke.jsx)("div", {
+        children: [(0, yr.jsx)("div", {
           className: "SliderText",
-          children: ee("notificationSettings:pushNotifications")
-        }), null === fe && Ne && (0, ke.jsx)("div", {
+          children: rr("notificationSettings:pushNotifications")
+        }), null === sr && Cr && (0, yr.jsx)("div", {
           className: "PushNotificationSettingsText",
-          children: ee("notificationSettings:pushTargetsLoadFailed")
-        }), null !== fe && 0 === Re.length && (0, ke.jsx)("div", {
+          children: rr("notificationSettings:pushTargetsLoadFailed")
+        }), null !== sr && 0 === Zr.length && (0, yr.jsx)("div", {
           className: "PushNotificationSettingsText",
-          children: ee("notificationSettings:pushTargetsNone")
-        }), Re.length > 0 && (0, ke.jsx)("ul", {
+          children: rr("notificationSettings:pushTargetsNone")
+        }), Zr.length > 0 && (0, yr.jsx)("ul", {
           className: "PushNotificationSettingsTargets",
-          children: Re.map((Me => {
-            var Pe;
-            return (0, ke.jsx)("li", {
-              children: ee(OP[Me], {
-                count: null !== (Pe = null === fe || void 0 === fe ? void 0 : fe[Me]) && void 0 !== Pe ? Pe : 0
+          children: Zr.map((Lr => {
+            var tr;
+            return (0, yr.jsx)("li", {
+              children: rr(Zt[Lr], {
+                count: null !== (tr = null === sr || void 0 === sr ? void 0 : sr[Lr]) && void 0 !== tr ? tr : 0
               })
-            }, Me)
+            }, Lr)
           }))
-        }), null !== ge && (0, ke.jsx)(Ue.h, {
+        }), null !== Sr && (0, yr.jsx)(Rr.d, {
           className: "PushNotificationSettingsButton",
-          loading: ie,
+          loading: qr,
           onClick: () => {
-            de(!0), ge().catch((ee => {
-              console.error("Failed to turn on push notifications:", ee)
+            Br(!0), Sr().catch((rr => {
+              console.error("Failed to turn on push notifications:", rr)
             })).finally((() => {
-              Me.current && (de(!1), Oe())
+              Lr.current && (Br(!1), er())
             }))
           },
-          children: ee("notificationSettings:pushTurnOn")
+          children: rr("notificationSettings:pushTurnOn")
         })]
       })
     }
-    var uP = Pe(3721),
-      ZP = Pe(3460),
-      SP = Pe(2193),
-      rP = Pe(36);
-    async function IP() {
-      return "dailyDropReminderAsked_" + (await Xe.userContextManager.getCurrentUserContext()).whamm
+    var wt = tr(3831),
+      xt = tr(3552),
+      jt = tr(2157),
+      gt = tr(50);
+    async function ct() {
+      return "dailyDropReminderAsked_" + (await nr.userContextManager.getCurrentUserContext()).whamm
     }
 
-    function DP(ee) {
-      return async function(ee) {
-        if (ee.remindersOn || (0, ae.f)(ae.d.get("gameState"))) return null;
-        const Me = await IP();
-        if (null !== rP.k.getItem(Me)) return null;
-        const [Pe, Be] = await Promise.all([(0, dP.f)().catch((ee => (console.error("Couldn't tell whether this device can take push notifications:", ee), null))), bP()]);
-        if (null === Pe && !Be) return null;
-        if (null !== Pe && ((0, ZP.d)() || (0, dP.i)())) return null;
+    function lt(rr) {
+      return async function(rr) {
+        if (rr.remindersOn || (0, Er.g)(Er.d.get("gameState"))) return null;
+        const Lr = await ct();
+        if (null !== gt.h.getItem(Lr)) return null;
+        const [tr, pr] = await Promise.all([(0, Bt.i)().catch((rr => (console.error("Couldn't tell whether this device can take push notifications:", rr), null))), ft()]);
+        if (null === tr && !pr) return null;
+        if (null !== tr && ((0, xt.d)() || (0, Bt.l)())) return null;
         return {
-          askedKey: Me,
-          requester: Pe
+          askedKey: Lr,
+          requester: tr
         }
-      }(ee).catch((ee => (console.error("Failed to tell whether to ask about Lucky Skin Block reminders:", ee), null)))
+      }(rr).catch((rr => (console.error("Failed to tell whether to ask about Lucky Skin Block reminders:", rr), null)))
     }
 
-    function bP() {
-      return (0, iP.d)().then((ee => ee.app + ee.browser + ee.msnPlay > 0), (ee => (console.error("Couldn't tell where push notifications reach this account:", ee), !0)))
+    function ft() {
+      return (0, qt.c)().then((rr => rr.app + rr.browser + rr.msnPlay > 0), (rr => (console.error("Couldn't tell where push notifications reach this account:", rr), !0)))
     }
-    async function vP(ee) {
-      const Me = (0, uP.u)({
+    async function ut(rr) {
+      const Lr = (0, wt.s)({
           remindersOn: !0
         }),
-        Pe = null === ee ? Promise.resolve() : ee(),
-        [Be, fe] = await Promise.allSettled([Me, Pe]);
-      "rejected" === Be.status && console.error("Failed to turn on Lucky Skin Block reminders:", Be.reason), "rejected" === fe.status && console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", fe.reason), "rejected" !== Be.status && "rejected" !== fe.status || SP.h.showMessage({
+        tr = null === rr ? Promise.resolve() : rr(),
+        [pr, sr] = await Promise.allSettled([Lr, tr]);
+      "rejected" === pr.status && console.error("Failed to turn on Lucky Skin Block reminders:", pr.reason), "rejected" === sr.status && console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", sr.reason), "rejected" !== pr.status && "rejected" !== sr.status || jt.g.showMessage({
         translationKey: "dailyDrop:remindFailed"
       })
     }
-    const nP = {
+    const Ht = {
         toastAndTray: {
           label: "notificationSettings:friendRequestsAll",
           info: "notificationSettings:friendRequestsAllInfo"
@@ -1719,7 +1719,7 @@ export const modules = {
           info: "notificationSettings:friendRequestsOffInfo"
         }
       },
-      AP = {
+      Et = {
         remindersOn: {
           label: "dailyDrop:settingReminders",
           reportAs: "reminders"
@@ -1730,490 +1730,490 @@ export const modules = {
         }
       };
 
-    function aP(ee) {
+    function Yt(rr) {
       let {
-        setting: Me,
-        value: Pe
-      } = ee;
+        setting: Lr,
+        value: tr
+      } = rr;
       const {
-        t: fe
-      } = (0, Fe.A)(), Ee = (0, mP.b)(), [Qe, ge] = (0, Be.useState)(null), [Ue, Ke] = (0, Be.useState)(!1), [ie, de] = (0, Be.useState)(null);
-      return (0, Be.useEffect)((() => {
-        "remindersOn" === Me && (0, dP.f)().then((ee => {
-          Ee.current && de((() => ee))
-        }), (ee => {
-          console.error("Couldn't tell whether this device can take push notifications:", ee)
+        t: sr
+      } = (0, kr.z)(), Kr = (0, et.d)(), [br, Sr] = (0, pr.useState)(null), [Rr, Nr] = (0, pr.useState)(!1), [qr, Br] = (0, pr.useState)(null);
+      return (0, pr.useEffect)((() => {
+        "remindersOn" === Lr && (0, Bt.i)().then((rr => {
+          Kr.current && Br((() => rr))
+        }), (rr => {
+          console.error("Couldn't tell whether this device can take push notifications:", rr)
         }))
-      }), [Me, Ee]), (0, ke.jsx)(Ae.d, {
-        className: Ne()({
-          DailyDropSettingFailed: Ue
+      }), [Lr, Kr]), (0, yr.jsx)(Hr.c, {
+        className: Cr()({
+          DailyDropSettingFailed: Rr
         }),
-        label: fe(AP[Me].label),
-        checked: null !== Qe && void 0 !== Qe ? Qe : Pe,
-        note: Ue ? fe("dailyDrop:settingFailed") : void 0,
-        onClick: ee => {
-          null === Qe && (ge(ee), Ke(!1), ee && null !== ie && ie().catch((ee => {
-            console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", ee)
-          })), (0, uP.s)("daily_drop.setting", `${AP[Me].reportAs}_${ee?"on":"off"}`), "remindersOn" === Me && IP().then((ee => {
-            rP.k.setItem(ee, !0)
-          }), (ee => {
-            console.error("Failed to keep the Lucky Skin Block reminders choice:", ee)
-          })), (0, uP.u)("hidden" === Me ? {
-            hidden: ee
+        label: sr(Et[Lr].label),
+        checked: null !== br && void 0 !== br ? br : tr,
+        note: Rr ? sr("dailyDrop:settingFailed") : void 0,
+        onClick: rr => {
+          null === br && (Sr(rr), Nr(!1), rr && null !== qr && qr().catch((rr => {
+            console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", rr)
+          })), (0, wt.q)("daily_drop.setting", `${Et[Lr].reportAs}_${rr?"on":"off"}`), "remindersOn" === Lr && ct().then((rr => {
+            gt.h.setItem(rr, !0)
+          }), (rr => {
+            console.error("Failed to keep the Lucky Skin Block reminders choice:", rr)
+          })), (0, wt.s)("hidden" === Lr ? {
+            hidden: rr
           } : {
-            remindersOn: ee
-          }).catch((ee => {
-            console.error(`Failed to save the Lucky Skin Block's ${Me} setting:`, ee), Ee.current && Ke(!0)
+            remindersOn: rr
+          }).catch((rr => {
+            console.error(`Failed to save the Lucky Skin Block's ${Lr} setting:`, rr), Kr.current && Nr(!0)
           })).finally((() => {
-            Ee.current && ge(null)
+            Kr.current && Sr(null)
           })))
         }
       })
     }
-    const oP = (0, Be.memo)((function() {
+    const Ft = (0, pr.memo)((function() {
       const {
-        t: ee
-      } = (0, Fe.A)(), {
-        clientEscMenuOptions: Me
-      } = (0, ae.o)(["clientEscMenuOptions"]), {
-        userContext: Pe
-      } = (0, ue.c)(), Be = Pe.dailyDrop;
-      return (0, ke.jsxs)("div", {
+        t: rr
+      } = (0, kr.z)(), {
+        clientEscMenuOptions: Lr
+      } = (0, Er.q)(["clientEscMenuOptions"]), {
+        userContext: tr
+      } = (0, vr.b)(), pr = tr.dailyDrop;
+      return (0, yr.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [re.featureFlags.useSocialFeatures && (0, ke.jsx)(Ae.h, {
-          label: ee("notificationSettings:friendRequests"),
-          options: KP.d.map((Me => ({
-            value: Me,
-            label: ee(nP[Me].label)
+        children: [jr.featureFlags.useSocialFeatures && (0, yr.jsx)(Hr.e, {
+          label: rr("notificationSettings:friendRequests"),
+          options: Nt.d.map((Lr => ({
+            value: Lr,
+            label: rr(Ht[Lr].label)
           }))),
-          value: Me.friendRequestNotifications,
-          onChange: ee => {
-            ae.d.setClientEscMenuOptions({
-              friendRequestNotifications: ee
+          value: Lr.friendRequestNotifications,
+          onChange: rr => {
+            Er.d.setClientEscMenuOptions({
+              friendRequestNotifications: rr
             })
           },
-          circleInfoText: (0, ke.jsx)("div", {
+          circleInfoText: (0, yr.jsx)("div", {
             className: "NotificationSettingLevelsInfo",
-            children: KP.d.map((Me => (0, ke.jsxs)("div", {
-              children: [(0, ke.jsx)("b", {
-                children: ee(nP[Me].label)
-              }), ": ", ee(nP[Me].info)]
-            }, Me)))
+            children: Nt.d.map((Lr => (0, yr.jsxs)("div", {
+              children: [(0, yr.jsx)("b", {
+                children: rr(Ht[Lr].label)
+              }), ": ", rr(Ht[Lr].info)]
+            }, Lr)))
           })
-        }), null !== Be && (0, ke.jsxs)(ke.Fragment, {
-          children: [(0, ke.jsx)(aP, {
+        }), null !== pr && (0, yr.jsxs)(yr.Fragment, {
+          children: [(0, yr.jsx)(Yt, {
             setting: "remindersOn",
-            value: Be.remindersOn
-          }), (0, ke.jsx)(aP, {
+            value: pr.remindersOn
+          }), (0, yr.jsx)(Yt, {
             setting: "hidden",
-            value: Be.hidden
+            value: pr.hidden
           })]
-        }), (0, ke.jsx)(RP, {})]
+        }), (0, yr.jsx)(vt, {})]
       })
     }));
-    var wP = Pe(5495),
-      JP = Pe(219),
-      XP = Pe(333),
-      lP = Pe(4074),
-      GP = Pe(4067),
-      VP = Pe(36023),
-      yP = Pe(666),
-      LP = Pe(26),
-      CP = Pe(855),
-      WP = Pe(873),
-      YP = Pe(861);
+    var it = tr(5632),
+      nt = tr(192),
+      Dt = tr(359),
+      Tt = tr(4178),
+      Jt = tr(4176),
+      Wt = tr(35851),
+      Pt = tr(674),
+      ot = tr(33),
+      Ot = tr(846),
+      At = tr(858),
+      dt = tr(848);
 
-    function TP() {
+    function It() {
       const {
-        t: ee
-      } = (0, Fe.A)(), {
-        clientEscMenuOptions: Me
-      } = (0, ae.o)(["clientEscMenuOptions"]), Pe = (0, YP.p)(CP.x), fe = (0, Be.useRef)({
+        t: rr
+      } = (0, kr.z)(), {
+        clientEscMenuOptions: Lr
+      } = (0, Er.q)(["clientEscMenuOptions"]), tr = (0, dt.j)(Ot.y), sr = (0, pr.useRef)({
         landscape: !1,
         portrait: !1
       });
-      fe.current.landscape ||= (0, WP.b)(), fe.current.portrait ||= (0, WP.e)();
-      const Ee = function(ee, Me, Pe) {
-        return ee ? Me ? ["portrait", "landscape"] : ["portrait"] : Pe ? ["landscape", "portrait"] : ["landscape"]
-      }(Pe, fe.current.landscape, fe.current.portrait);
-      return (0, ke.jsx)(ke.Fragment, {
-        children: Ee.map((Pe => {
-          const Be = function(ee) {
-              return "portrait" === ee ? "cameraFOVPortrait" : "cameraFOV"
-            }(Pe),
-            fe = "portrait" === Pe || Ee.length > 1,
-            Ne = ee("portrait" === Pe ? "fovSettings:portrait" : "fovSettings:landscape");
-          return (0, ke.jsx)(Ae.j, {
-            name: fe ? `${ee("settingsMenu:fieldOfView")} (${Ne})` : ee("settingsMenu:fieldOfView"),
-            min: CP.h,
-            max: CP.d,
+      sr.current.landscape ||= (0, At.d)(), sr.current.portrait ||= (0, At.g)();
+      const Kr = function(rr, Lr, tr) {
+        return rr ? Lr ? ["portrait", "landscape"] : ["portrait"] : tr ? ["landscape", "portrait"] : ["landscape"]
+      }(tr, sr.current.landscape, sr.current.portrait);
+      return (0, yr.jsx)(yr.Fragment, {
+        children: Kr.map((tr => {
+          const pr = function(rr) {
+              return "portrait" === rr ? "cameraFOVPortrait" : "cameraFOV"
+            }(tr),
+            sr = "portrait" === tr || Kr.length > 1,
+            Cr = rr("portrait" === tr ? "fovSettings:portrait" : "fovSettings:landscape");
+          return (0, yr.jsx)(Hr.g, {
+            name: sr ? `${rr("settingsMenu:fieldOfView")} (${Cr})` : rr("settingsMenu:fieldOfView"),
+            min: Ot.j,
+            max: Ot.f,
             step: 1,
-            initValue: Me[Be],
-            onChange: ee => {
-              ae.d.setClientEscMenuOptions("cameraFOVPortrait" === Be ? {
-                cameraFOVPortrait: ee
+            initValue: Lr[pr],
+            onChange: rr => {
+              Er.d.setClientEscMenuOptions("cameraFOVPortrait" === pr ? {
+                cameraFOVPortrait: rr
               } : {
-                cameraFOV: ee
+                cameraFOV: rr
               })
             }
-          }, Pe)
+          }, tr)
         }))
       })
     }
-    var xP = Pe(696),
-      HP = Pe(5306);
-    const qP = new Map([
+    var Xt = tr(693),
+      Mt = tr(5431);
+    const ht = new Map([
       ["chunkHorizAddDist", "horizontal"],
       ["chunkVertAddDist", "vertical"]
     ]);
 
-    function zP(ee) {
-      return qP.has(ee) ? Ie.gameBridge.lookup("uD", null) : null
+    function mt(rr) {
+      return ht.has(rr) ? gr.gameBridge.lookup("iH", null) : null
     }
 
-    function pP(ee) {
-      if (!(0, yP.M)(ae.d.get("clientEscMenuOptions")[ee])) return ae.d.get("clientEscMenuOptions")[ee];
-      const Me = zP(ee);
-      return null !== Me ? Me[qP.get(ee)] : rP.k.getItem(ee)
+    function Gt(rr) {
+      if (!(0, Pt.R)(Er.d.get("clientEscMenuOptions")[rr])) return Er.d.get("clientEscMenuOptions")[rr];
+      const Lr = mt(rr);
+      return null !== Lr ? Lr[ht.get(rr)] : gt.h.getItem(rr)
     }
 
-    function cP(ee, Me) {
-      if ("useTouchControls" === ee) return void(0, HP.c)(Me);
-      ee in ae.d.get("clientEscMenuOptions") && ae.d.setClientEscMenuOptions({
-        [ee]: Me
+    function Qt(rr, Lr) {
+      if ("useTouchControls" === rr) return void(0, Mt.e)(Lr);
+      rr in Er.d.get("clientEscMenuOptions") && Er.d.setClientEscMenuOptions({
+        [rr]: Lr
       });
-      const Pe = zP(ee);
-      null !== Pe && Ie.gameBridge.send("setChunkAddDistance", {
-        ...Pe,
-        [qP.get(ee)]: Me
-      }), rP.k.setItem(ee, Me)
+      const tr = mt(rr);
+      null !== tr && gr.gameBridge.send("setChunkAddDistance", {
+        ...tr,
+        [ht.get(rr)]: Lr
+      }), gt.h.setItem(rr, Lr)
     }
-    var jP = Pe(5406),
-      sP = Pe(36029);
+    var Vt = tr(5550),
+      zt = tr(35855);
 
-    function hP() {
-      var ee;
+    function Ut() {
+      var rr;
       const {
-        t: Me
-      } = (0, Fe.A)(), {
-        clientEscMenuOptions: Pe
-      } = (0, ae.o)(["clientEscMenuOptions"]), [fe, Ee] = (0, Be.useState)(!1), [Ne, Qe] = (0, Be.useState)(!1), ge = () => {
-        Ee((0, sP.v)()), Qe((0, jP.d)("pixelScale"))
+        t: Lr
+      } = (0, kr.z)(), {
+        clientEscMenuOptions: tr
+      } = (0, Er.q)(["clientEscMenuOptions"]), [sr, Kr] = (0, pr.useState)(!1), [Cr, br] = (0, pr.useState)(!1), Sr = () => {
+        Kr((0, zt.v)()), br((0, Vt.f)("pixelScale"))
       };
-      let Ue;
-      if ((0, Be.useEffect)((() => (ge(), (0, sP.F)(ge))), []), (0, kP.h)("appManagerUpdated|clientEscMenuOptions", ge), xP.E) {
-        Ue = Pe.pixelSmoothing && (Ne || fe) ? (0, ke.jsx)(tP, {
-          on: !Ne
+      let Rr;
+      if ((0, pr.useEffect)((() => (Sr(), (0, zt.A)(Sr))), []), (0, yt.d)("appManagerUpdated|clientEscMenuOptions", Sr), Xt.E) {
+        Rr = tr.pixelSmoothing && (Cr || sr) ? (0, yr.jsx)(rp, {
+          on: !Cr
         }) : null
       }
-      return (0, ke.jsx)(Ae.j, {
-        name: Me("settingsMenu:pixelScale"),
+      return (0, yr.jsx)(Hr.g, {
+        name: Lr("settingsMenu:pixelScale"),
         min: 1,
         max: 8,
         step: 1,
-        initValue: null !== (ee = Pe.pixelScale) && void 0 !== ee ? ee : 1,
-        onChange: ee => {
-          const Me = ee !== ae.d.get("clientEscMenuOptions").pixelScale || (0, sP.r)();
-          Me && (0, jP.g)("pixelScale"), ae.d.setClientEscMenuOptions({
-            pixelScale: ee
-          }), Me && (0, sP.c)()
+        initValue: null !== (rr = tr.pixelScale) && void 0 !== rr ? rr : 1,
+        onChange: rr => {
+          const Lr = rr !== Er.d.get("clientEscMenuOptions").pixelScale || (0, zt.s)();
+          Lr && (0, Vt.h)("pixelScale"), Er.d.setClientEscMenuOptions({
+            pixelScale: rr
+          }), Lr && (0, zt.g)()
         },
-        circleInfoText: Me("settingsMenu:pixelScaleInfo"),
-        note: fe ? Me("settingsMenu:pixelScaleLowered") : void 0,
-        format: ee => `${ee}x`,
-        labelAction: Ue
+        circleInfoText: Lr("settingsMenu:pixelScaleInfo"),
+        note: sr ? Lr("settingsMenu:pixelScaleLowered") : void 0,
+        format: rr => `${rr}x`,
+        labelAction: Rr
       })
     }
 
-    function tP(ee) {
+    function rp(rr) {
       let {
-        on: Me
-      } = ee;
+        on: Lr
+      } = rr;
       const {
-        t: Pe
-      } = (0, Fe.A)();
-      return (0, ke.jsx)(Ue.S, {
-        ariaLabel: Pe("settingsMenu:pixelScaleAutoLabel"),
-        active: Me,
-        pressed: Me,
+        t: tr
+      } = (0, kr.z)();
+      return (0, yr.jsx)(Rr.I, {
+        ariaLabel: tr("settingsMenu:pixelScaleAutoLabel"),
+        active: Lr,
+        pressed: Lr,
         onClick: () => {
-          Me ? (0, jP.g)("pixelScale") : ((0, jP.c)("pixelScale"), ae.d.setClientEscMenuOptions({
-            pixelScale: (0, re.getDeviceDefaultPixelScale)()
-          })), (0, sP.c)()
+          Lr ? (0, Vt.h)("pixelScale") : ((0, Vt.d)("pixelScale"), Er.d.setClientEscMenuOptions({
+            pixelScale: (0, jr.getDeviceDefaultPixelScale)()
+          })), (0, zt.g)()
         },
-        children: Pe("settingsMenu:pixelScaleAuto")
+        children: tr("settingsMenu:pixelScaleAuto")
       })
     }
-    var eB = Pe(36044),
-      MB = Pe(5486),
-      PB = Pe(36053);
+    var Lp = tr(35873),
+      tp = tr(5626),
+      pp = tr(35879);
 
-    function BB(ee) {
+    function sp(rr) {
       let {
-        hitFreeze: Me,
-        hitFreezeFull: Pe
-      } = ee;
-      return Me ? Pe ? "full" : "light" : "off"
+        hitFreeze: Lr,
+        hitFreezeFull: tr
+      } = rr;
+      return Lr ? tr ? "full" : "light" : "off"
     }
 
-    function fB(ee) {
-      var Me, fe, Ee;
+    function Kp(rr) {
+      var Lr, sr, Kr;
       let {
-        minChunkAddDist: Qe,
-        getValue: ge,
-        onChange: Ue,
-        setApplySettingsCallback: Ke
-      } = ee;
+        minChunkAddDist: br,
+        getValue: Sr,
+        onChange: Rr,
+        setApplySettingsCallback: Nr
+      } = rr;
       const {
-        t: ie
-      } = (0, Fe.A)(), {
-        clientEscMenuOptions: de
-      } = (0, ae.o)(["clientEscMenuOptions", "showDistantNametags"]), me = (0, Be.useRef)(ge("showFog")), Oe = (0, Be.useRef)(de.antiAliasing), Re = (0, Be.useRef)(de.useWebGpu), [ue, Se] = (0, Be.useState)(null), [Ie, De] = (0, Be.useState)(!1), [be, ve] = (0, Be.useState)((() => (0, GP.d)(re.featureFlags.settings.canUseShaderPacks))), [ne] = (0, Be.useState)((() => ae.d.isWebGpuDefaultOff())), [we] = (0, Be.useState)(XP.k), [Je] = (0, Be.useState)((() => !0 === rP.k.getItem(WM.Bc))), [Xe] = (0, Be.useState)((() => ae.d.isWebGpuOnStored()));
-      (0, Be.useEffect)((() => {
-        let ee = !1;
-        return (0, re.hasUsableWebGpuAdapter)().then((async Me => {
-          const Pe = Je || Xe,
-            Be = !Me && xP.E && await (0, PB.g)(Pe);
-          ee || (Se(Me || Be), De(Be))
-        })), (0, GP.i)(re.featureFlags.settings.canUseShaderPacks) && (0, lP.g)().then((async Me => {
-          const Be = null !== Me && await async function(ee) {
+        t: qr
+      } = (0, kr.z)(), {
+        clientEscMenuOptions: Br
+      } = (0, Er.q)(["clientEscMenuOptions", "showDistantNametags"]), ar = (0, pr.useRef)(Sr("showFog")), er = (0, pr.useRef)(Br.antiAliasing), Zr = (0, pr.useRef)(Br.useWebGpu), [vr, xr] = (0, pr.useState)(null), [gr, cr] = (0, pr.useState)(!1), [lr, fr] = (0, pr.useState)((() => (0, Jt.e)(jr.featureFlags.settings.canUseShaderPacks))), [ur] = (0, pr.useState)((() => Er.d.isWebGpuDefaultOff())), [Fr] = (0, pr.useState)(Dt.m), [ir] = (0, pr.useState)((() => !0 === gt.h.getItem(OL.cc))), [nr] = (0, pr.useState)((() => Er.d.isWebGpuOnStored()));
+      (0, pr.useEffect)((() => {
+        let rr = !1;
+        return (0, jr.hasUsableWebGpuAdapter)().then((async Lr => {
+          const tr = ir || nr,
+            pr = !Lr && Xt.E && await (0, pp.d)(tr);
+          rr || (xr(Lr || pr), cr(pr))
+        })), (0, Jt.j)(jr.featureFlags.settings.canUseShaderPacks) && (0, Tt.h)().then((async Lr => {
+          const pr = null !== Lr && await async function(rr) {
             const [{
-              isShaderPackActive: Me
+              isShaderPackActive: Lr
             }, {
-              loadPageShaderPackCompiler: Be
-            }] = await Promise.all([Pe.e(163).then((() => Pe(7861))), Promise.all([Pe.e(95), Pe.e(158)]).then((() => Pe(7827)))]);
-            return Me(ee, await Be())
-          }(Me);
-          ee || ve(Be)
+              loadPageShaderPackCompiler: pr
+            }] = await Promise.all([tr.e(163).then((() => tr(7938))), Promise.all([tr.e(95), tr.e(158)]).then((() => tr(7898)))]);
+            return Lr(rr, await pr())
+          }(Lr);
+          rr || fr(pr)
         })), () => {
-          ee = !0
+          rr = !0
         }
-      }), [Je, Xe]);
-      const le = (!(be && !Je) || !Ie) && ue,
-        Ge = function(ee, Me, Pe, Be, fe) {
-          return (0, VP.c)(Pe, Be) && !0 === Me ? {
+      }), [ir, nr]);
+      const Dr = (!(lr && !ir) || !gr) && vr,
+        Tr = function(rr, Lr, tr, pr, sr) {
+          return (0, Wt.d)(tr, pr) && !0 === Lr ? {
             translationKey: "settingsMenu:newWebGpuForcedOnByShaderPack",
             checked: !0,
             disabled: !0
           } : {
-            translationKey: !1 !== Me ? "settingsMenu:newWebGpu" : fe ? "settingsMenu:newWebGpuDisabledUntilRestart" : "settingsMenu:newWebGpuUnsupported",
-            checked: ee && !1 !== Me,
-            disabled: !0 !== Me
+            translationKey: !1 !== Lr ? "settingsMenu:newWebGpu" : sr ? "settingsMenu:newWebGpuDisabledUntilRestart" : "settingsMenu:newWebGpuUnsupported",
+            checked: rr && !1 !== Lr,
+            disabled: !0 !== Lr
           }
-        }(de.useWebGpu, le, be, ne, we),
-        Ve = (de.useWebGpu || (0, VP.c)(be, ne)) && be && !0 === le,
-        ye = (0, Ze.k)("lightingOverride"),
-        Le = !(0, yP.M)(ye);
-      let Ce = "settingsMenu:enableLighting";
-      Le && (Ce = ye ? "settingsMenu:enableLightingForcedOn" : "settingsMenu:enableLightingForcedOff");
-      const We = ee => {
-          var Me, Pe, Be;
-          const fe = null !== (Me = ee.showFog) && void 0 !== Me ? Me : ge("showFog"),
-            Ee = null !== (Pe = ee.antiAliasing) && void 0 !== Pe ? Pe : de.antiAliasing,
-            Ne = null !== (Be = ee.useWebGpu) && void 0 !== Be ? Be : de.useWebGpu,
-            Qe = !xP.E && fe !== me.current || Ee !== Oe.current || Ne !== Re.current;
-          Ke(Qe ? () => Ae.k : null)
+        }(Br.useWebGpu, Dr, lr, ur, Fr),
+        Jr = (Br.useWebGpu || (0, Wt.d)(lr, ur)) && lr && !0 === Dr,
+        Wr = (0, wr.g)("lightingOverride"),
+        Pr = !(0, Pt.R)(Wr);
+      let or = "settingsMenu:enableLighting";
+      Pr && (or = Wr ? "settingsMenu:enableLightingForcedOn" : "settingsMenu:enableLightingForcedOff");
+      const Or = rr => {
+          var Lr, tr, pr;
+          const sr = null !== (Lr = rr.showFog) && void 0 !== Lr ? Lr : Sr("showFog"),
+            Kr = null !== (tr = rr.antiAliasing) && void 0 !== tr ? tr : Br.antiAliasing,
+            Cr = null !== (pr = rr.useWebGpu) && void 0 !== pr ? pr : Br.useWebGpu,
+            br = !Xt.E && sr !== ar.current || Kr !== er.current || Cr !== Zr.current;
+          Nr(br ? () => Hr.i : null)
         },
-        Ye = (0, Ze.k)("fogChunkDistanceOverride"),
-        Te = (0, Ze.k)("fogBlockDistanceOverride"),
-        xe = !(0, yP.M)(Ye) || !(0, yP.M)(Te),
-        He = xe ? "settingsMenu:showFogForcedOn" : "settingsMenu:showFog",
-        [qe, ze] = (0, wP.e)(Qe),
-        [pe, ce] = (0, MB.j)(Qe),
-        je = ie("settingsMenu:chunkLoadDistanceDeviceLimit"),
-        se = pe < qe,
-        he = Math.min(null !== (Me = ge("chunkHorizAddDist")) && void 0 !== Me ? Me : Qe[0], pe),
-        te = !xe && function(ee, Me) {
-          return !0 === ee.showFog && ee.fogChunkDistance > Me
-        }(de, he);
-      return (0, ke.jsxs)("div", {
+        Ar = (0, wr.g)("fogChunkDistanceOverride"),
+        dr = (0, wr.g)("fogBlockDistanceOverride"),
+        Ir = !(0, Pt.R)(Ar) || !(0, Pt.R)(dr),
+        Xr = Ir ? "settingsMenu:showFogForcedOn" : "settingsMenu:showFog",
+        [Mr, hr] = (0, it.c)(br),
+        [mr, Gr] = (0, tp.f)(br),
+        Qr = qr("settingsMenu:chunkLoadDistanceDeviceLimit"),
+        Vr = mr < Mr,
+        zr = Math.min(null !== (Lr = Sr("chunkHorizAddDist")) && void 0 !== Lr ? Lr : br[0], mr),
+        Ur = !Ir && function(rr, Lr) {
+          return !0 === rr.showFog && rr.fogChunkDistance > Lr
+        }(Br, zr);
+      return (0, yr.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [(0, ke.jsx)(Ae.j, {
-          name: ie("settingsMenu:horizontalChunkLoadDistance"),
-          min: Qe[0],
-          max: qe,
-          selectableMax: pe,
-          cappedNote: je,
+        children: [(0, yr.jsx)(Hr.g, {
+          name: qr("settingsMenu:horizontalChunkLoadDistance"),
+          min: br[0],
+          max: Mr,
+          selectableMax: mr,
+          cappedNote: Qr,
           step: 1,
-          initValue: he,
-          onChange: ee => {
-            !0 === ge("showFog") && ee < ge("fogChunkDistance") && Ue("fogChunkDistance", ee), Ue("chunkHorizAddDist", ee), LP.i.cU("updatedChunkLoadDist")
+          initValue: zr,
+          onChange: rr => {
+            !0 === Sr("showFog") && rr < Sr("fogChunkDistance") && Rr("fogChunkDistance", rr), Rr("chunkHorizAddDist", rr), ot.l.qN("updatedChunkLoadDist")
           },
-          circleInfoText: ie("settingsMenu:chunkLoadDistanceInfo")
-        }), (0, ke.jsx)(Ae.j, {
-          name: ie("settingsMenu:verticalChunkLoadDistance"),
-          min: Qe[1],
-          max: ze,
-          selectableMax: ce,
-          cappedNote: se ? void 0 : je,
+          circleInfoText: qr("settingsMenu:chunkLoadDistanceInfo")
+        }), (0, yr.jsx)(Hr.g, {
+          name: qr("settingsMenu:verticalChunkLoadDistance"),
+          min: br[1],
+          max: hr,
+          selectableMax: Gr,
+          cappedNote: Vr ? void 0 : Qr,
           step: 1,
-          initValue: Math.min(null !== (fe = ge("chunkVertAddDist")) && void 0 !== fe ? fe : Qe[1], ce),
-          onChange: ee => {
-            Ue("chunkVertAddDist", ee), LP.i.cU("updatedChunkLoadDist")
+          initValue: Math.min(null !== (sr = Sr("chunkVertAddDist")) && void 0 !== sr ? sr : br[1], Gr),
+          onChange: rr => {
+            Rr("chunkVertAddDist", rr), ot.l.qN("updatedChunkLoadDist")
           },
-          circleInfoText: ie("settingsMenu:chunkLoadDistanceInfo"),
+          circleInfoText: qr("settingsMenu:chunkLoadDistanceInfo"),
           className: "VerticalChunkLoadSlider"
-        }), (0, ke.jsx)(Ae.d, {
-          label: ie("settingsMenu:chunkFadeIn"),
-          checked: de.chunkFadeIn,
-          onClick: ee => {
-            ae.d.setClientEscMenuOptions({
-              chunkFadeIn: ee
+        }), (0, yr.jsx)(Hr.c, {
+          label: qr("settingsMenu:chunkFadeIn"),
+          checked: Br.chunkFadeIn,
+          onClick: rr => {
+            Er.d.setClientEscMenuOptions({
+              chunkFadeIn: rr
             })
           },
-          circleInfoText: ie("settingsMenu:chunkFadeInInfo")
-        }), oe.devTools.supports("chunkBorders") && (0, ke.jsx)(Ae.d, {
-          label: ie("settingsMenu:showChunkBorders"),
-          checked: de.showChunkBorders,
-          onClick: ee => {
-            ae.d.setClientEscMenuOptions({
-              showChunkBorders: ee
+          circleInfoText: qr("settingsMenu:chunkFadeInInfo")
+        }), Yr.devTools.supports("chunkBorders") && (0, yr.jsx)(Hr.c, {
+          label: qr("settingsMenu:showChunkBorders"),
+          checked: Br.showChunkBorders,
+          onClick: rr => {
+            Er.d.setClientEscMenuOptions({
+              showChunkBorders: rr
             })
           },
-          circleInfoText: ie("settingsMenu:showChunkBordersInfo")
-        }), (0, ke.jsx)(Ae.d, {
-          label: ie(Ce),
-          checked: de.enableLighting,
-          onClick: ee => {
-            ae.d.setClientEscMenuOptions({
-              enableLighting: ee
+          circleInfoText: qr("settingsMenu:showChunkBordersInfo")
+        }), (0, yr.jsx)(Hr.c, {
+          label: qr(or),
+          checked: Br.enableLighting,
+          onClick: rr => {
+            Er.d.setClientEscMenuOptions({
+              enableLighting: rr
             })
           },
-          disabled: Le
-        }), (0, ke.jsxs)("div", {
+          disabled: Pr
+        }), (0, yr.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, ke.jsx)(Ae.d, {
-            label: ie(He),
-            checked: de.showFog,
-            onClick: ee => {
-              We({
-                showFog: ee
-              }), ae.d.setClientEscMenuOptions({
-                showFog: ee
+          children: [(0, yr.jsx)(Hr.c, {
+            label: qr(Xr),
+            checked: Br.showFog,
+            onClick: rr => {
+              Or({
+                showFog: rr
+              }), Er.d.setClientEscMenuOptions({
+                showFog: rr
               })
             },
-            disabled: xe,
-            className: Ne()({
-              SettingBoxWarning: te
+            disabled: Ir,
+            className: Cr()({
+              SettingBoxWarning: Ur
             })
-          }), (0, ke.jsx)(Ae.j, {
-            name: ie("settingsMenu:fogChunkDistance"),
-            min: Qe[0],
-            max: JP.e.maxChunkHorizAddDistance,
+          }), (0, yr.jsx)(Hr.g, {
+            name: qr("settingsMenu:fogChunkDistance"),
+            min: br[0],
+            max: nt.i.maxChunkHorizAddDistance,
             step: 1,
-            initValue: null !== (Ee = de.fogChunkDistance) && void 0 !== Ee ? Ee : Qe[0],
-            onChange: ee => {
-              ae.d.setClientEscMenuOptions({
-                fogChunkDistance: ee
-              }), LP.i.cU("fogChunkDistanceChanged", ee)
+            initValue: null !== (Kr = Br.fogChunkDistance) && void 0 !== Kr ? Kr : br[0],
+            onChange: rr => {
+              Er.d.setClientEscMenuOptions({
+                fogChunkDistance: rr
+              }), ot.l.qN("fogChunkDistanceChanged", rr)
             },
-            circleInfoText: ie("settingsMenu:fogChunkDistanceInfo"),
-            disabled: xe || !1 === ge("showFog"),
-            className: Ne()({
-              SettingBoxWarning: te
+            circleInfoText: qr("settingsMenu:fogChunkDistanceInfo"),
+            disabled: Ir || !1 === Sr("showFog"),
+            className: Cr()({
+              SettingBoxWarning: Ur
             })
-          }), te && (0, ke.jsx)("div", {
+          }), Ur && (0, yr.jsx)("div", {
             className: "SettingBox SettingsBoxWarning",
-            children: ie("settingsMenu:fogChunkDistanceInfo")
+            children: qr("settingsMenu:fogChunkDistanceInfo")
           })]
-        }), !xP.E && (0, ke.jsx)(Ae.d, {
-          label: ie(Ve ? "settingsMenu:disableBlockTextureAtlasUnavailableWithShaderPack" : "settingsMenu:disableBlockTextureAtlas"),
-          checked: !Ve && de.disableTexAtlas,
-          onClick: ee => {
-            ae.d.setClientEscMenuOptions({
-              disableTexAtlas: ee
+        }), !Xt.E && (0, yr.jsx)(Hr.c, {
+          label: qr(Jr ? "settingsMenu:disableBlockTextureAtlasUnavailableWithShaderPack" : "settingsMenu:disableBlockTextureAtlas"),
+          checked: !Jr && Br.disableTexAtlas,
+          onClick: rr => {
+            Er.d.setClientEscMenuOptions({
+              disableTexAtlas: rr
             })
           },
-          circleInfoText: ie("settingsMenu:disableBlockTextureAtlasInfo"),
-          disabled: Ve
-        }), (0, ke.jsx)(TP, {}), (0, ke.jsx)(Ae.d, {
-          label: ie("settingsMenu:disableViewBobbing"),
-          checked: de.disableBobbing,
-          onClick: ee => {
-            ae.d.setClientEscMenuOptions({
-              disableBobbing: ee
+          circleInfoText: qr("settingsMenu:disableBlockTextureAtlasInfo"),
+          disabled: Jr
+        }), (0, yr.jsx)(It, {}), (0, yr.jsx)(Hr.c, {
+          label: qr("settingsMenu:disableViewBobbing"),
+          checked: Br.disableBobbing,
+          onClick: rr => {
+            Er.d.setClientEscMenuOptions({
+              disableBobbing: rr
             })
           },
-          circleInfoText: ie("settingsMenu:disableViewBobbingInfo")
-        }), xP.E && (0, ke.jsx)(Ae.h, {
-          label: ie("settingsMenu:hitFreeze"),
+          circleInfoText: qr("settingsMenu:disableViewBobbingInfo")
+        }), Xt.E && (0, yr.jsx)(Hr.e, {
+          label: qr("settingsMenu:hitFreeze"),
           options: [{
             value: "off",
-            label: ie("general:off")
+            label: qr("general:off")
           }, {
             value: "light",
-            label: ie("settingsMenu:hitFreezeLight")
+            label: qr("settingsMenu:hitFreezeLight")
           }, {
             value: "full",
-            label: ie("settingsMenu:hitFreezeFull")
+            label: qr("settingsMenu:hitFreezeFull")
           }],
-          value: BB(de),
-          onChange: ee => {
-            ae.d.setClientEscMenuOptions({
-              hitFreeze: "off" !== ee,
-              hitFreezeFull: "full" === ee
+          value: sp(Br),
+          onChange: rr => {
+            Er.d.setClientEscMenuOptions({
+              hitFreeze: "off" !== rr,
+              hitFreezeFull: "full" === rr
             })
           },
-          circleInfoText: ie("settingsMenu:hitFreezeInfo")
-        }), (0, ke.jsx)(Ae.d, {
-          label: ie("settingsMenu:antiAliasing"),
-          checked: de.antiAliasing,
-          onClick: ee => {
-            We({
-              antiAliasing: ee
-            }), (0, jP.g)("antiAliasing"), ae.d.setClientEscMenuOptions({
-              antiAliasing: ee
+          circleInfoText: qr("settingsMenu:hitFreezeInfo")
+        }), (0, yr.jsx)(Hr.c, {
+          label: qr("settingsMenu:antiAliasing"),
+          checked: Br.antiAliasing,
+          onClick: rr => {
+            Or({
+              antiAliasing: rr
+            }), (0, Vt.h)("antiAliasing"), Er.d.setClientEscMenuOptions({
+              antiAliasing: rr
             })
           },
-          circleInfoText: ie("settingsMenu:antiAliasingInfo")
-        }), (0, ke.jsx)(hP, {}), (0, ke.jsx)(Ae.d, {
-          label: ie("settingsMenu:pixelSmoothing"),
-          checked: de.pixelSmoothing,
-          onClick: ee => {
-            ae.d.setClientEscMenuOptions({
-              pixelSmoothing: ee
+          circleInfoText: qr("settingsMenu:antiAliasingInfo")
+        }), (0, yr.jsx)(Ut, {}), (0, yr.jsx)(Hr.c, {
+          label: qr("settingsMenu:pixelSmoothing"),
+          checked: Br.pixelSmoothing,
+          onClick: rr => {
+            Er.d.setClientEscMenuOptions({
+              pixelSmoothing: rr
             })
           },
-          circleInfoText: ie("settingsMenu:pixelSmoothingInfo")
-        }), xP.E && (0, ke.jsx)(Ae.d, {
-          label: ie("settingsMenu:distantNametags"),
-          checked: (0, eB.b)(),
-          onClick: ee => {
-            ae.d.set({
-              showDistantNametags: ee
+          circleInfoText: qr("settingsMenu:pixelSmoothingInfo")
+        }), Xt.E && (0, yr.jsx)(Hr.c, {
+          label: qr("settingsMenu:distantNametags"),
+          checked: (0, Lp.c)(),
+          onClick: rr => {
+            Er.d.set({
+              showDistantNametags: rr
             })
           },
-          circleInfoText: ie("settingsMenu:distantNametagsInfo")
-        }), (0, ke.jsx)(Ae.d, {
-          label: ie(Ge.translationKey),
-          checked: Ge.checked,
-          onClick: ee => {
-            We({
-              useWebGpu: ee
-            }), ae.d.setClientEscMenuOptions({
-              useWebGpu: ee
+          circleInfoText: qr("settingsMenu:distantNametagsInfo")
+        }), (0, yr.jsx)(Hr.c, {
+          label: qr(Tr.translationKey),
+          checked: Tr.checked,
+          onClick: rr => {
+            Or({
+              useWebGpu: rr
+            }), Er.d.setClientEscMenuOptions({
+              useWebGpu: rr
             })
           },
-          circleInfoText: ie("settingsMenu:newWebGpuInfo"),
-          disabled: Ge.disabled
+          circleInfoText: qr("settingsMenu:newWebGpuInfo"),
+          disabled: Tr.disabled
         })]
       })
     }
-    var EB = Pe(5401),
-      NB = Pe(10310),
-      QB = Pe(36055),
-      FB = Pe(10326),
-      gB = Pe(10382),
-      UB = Pe(36060);
-    const KB = {
+    var Cp = tr(5545),
+      bp = tr(10273),
+      kp = tr(35886),
+      Sp = tr(10285),
+      Rp = tr(10337),
+      Np = tr(35892);
+    const yp = {
         color: 16777215,
         name: "white"
       },
-      kB = {
+      qp = {
         color: 0,
         name: "black"
       },
-      iB = [KB, {
+      Bp = [yp, {
         color: 5046092,
         name: "green"
       }, {
@@ -2228,133 +2228,133 @@ export const modules = {
       }, {
         color: 16726843,
         name: "red"
-      }, kB],
-      dB = [kB, KB];
+      }, qp],
+      ap = [qp, yp];
 
-    function mB(ee) {
-      return `${ee} px`
+    function ep(rr) {
+      return `${rr} px`
     }
 
-    function OB(ee) {
-      return `${ee}%`
+    function Zp(rr) {
+      return `${rr}%`
     }
 
-    function RB(ee) {
+    function vp(rr) {
       let {
-        settings: Me,
-        onChange: Pe
-      } = ee;
+        settings: Lr,
+        onChange: tr
+      } = rr;
       const {
-        t: Be
-      } = (0, Fe.A)(), fe = (ee, Be) => {
-        Pe((0, UB.t)(Me, ee, Be))
-      }, Ee = function(ee, Pe) {
-        let Be = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : mB;
+        t: pr
+      } = (0, kr.z)(), sr = (rr, pr) => {
+        tr((0, Np.t)(Lr, rr, pr))
+      }, Kr = function(rr, tr) {
+        let pr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ep;
         const {
-          min: Ee,
-          max: Ne,
-          step: Qe
-        } = UB.c[ee];
-        return (0, ke.jsx)(Ae.j, {
-          name: Pe,
-          min: Ee,
-          max: Ne,
-          step: Qe,
-          initValue: Me[ee],
-          format: Be,
-          onChange: Me => {
-            fe(ee, Me)
+          min: Kr,
+          max: Cr,
+          step: br
+        } = Np.b[rr];
+        return (0, yr.jsx)(Hr.g, {
+          name: tr,
+          min: Kr,
+          max: Cr,
+          step: br,
+          initValue: Lr[rr],
+          format: pr,
+          onChange: Lr => {
+            sr(rr, Lr)
           }
-        }, ee)
-      }, Ne = (ee, Pe, Ee) => (0, ke.jsx)(gB.b, {
-        label: ee,
-        value: (0, UB.l)(Me[Pe]),
-        swatches: Ee.map((ee => {
+        }, rr)
+      }, Cr = (rr, tr, Kr) => (0, yr.jsx)(Rp.c, {
+        label: rr,
+        value: (0, Np.k)(Lr[tr]),
+        swatches: Kr.map((rr => {
           let {
-            color: Me,
-            name: Pe
-          } = ee;
+            color: Lr,
+            name: tr
+          } = rr;
           return {
-            colour: (0, UB.l)(Me),
-            label: Be(`crosshairSettings:color_${Pe}`)
+            colour: (0, Np.k)(Lr),
+            label: pr(`crosshairSettings:color_${tr}`)
           }
         })),
-        customLabel: Be("crosshairSettings:customColor"),
-        onChange: ee => {
-          const Me = (0, UB.o)(ee);
-          null !== Me && fe(Pe, Me)
+        customLabel: pr("crosshairSettings:customColor"),
+        onChange: rr => {
+          const Lr = (0, Np.m)(rr);
+          null !== Lr && sr(tr, Lr)
         }
-      }), Qe = ["lines", "dot", "circle"].filter((ee => Me[ee])), ge = (ee, Pe, Be) => (0, ke.jsx)(Ae.d, {
-        label: Pe,
-        checked: Me[ee],
-        disabled: 1 === Qe.length && Qe[0] === ee,
-        circleInfoText: Be,
-        onClick: Me => {
-          fe(ee, Me)
+      }), br = ["lines", "dot", "circle"].filter((rr => Lr[rr])), Sr = (rr, tr, pr) => (0, yr.jsx)(Hr.c, {
+        label: tr,
+        checked: Lr[rr],
+        disabled: 1 === br.length && br[0] === rr,
+        circleInfoText: pr,
+        onClick: Lr => {
+          sr(rr, Lr)
         }
-      }, ee), Ue = "shapes" === Me.style;
-      return (0, ke.jsxs)(ke.Fragment, {
-        children: [(0, ke.jsx)(Ae.h, {
-          label: Be("crosshairSettings:style"),
+      }, rr), Rr = "shapes" === Lr.style;
+      return (0, yr.jsxs)(yr.Fragment, {
+        children: [(0, yr.jsx)(Hr.e, {
+          label: pr("crosshairSettings:style"),
           options: [{
             value: "classic",
-            label: Be("crosshairSettings:styleClassic")
+            label: pr("crosshairSettings:styleClassic")
           }, {
             value: "shapes",
-            label: Be("crosshairSettings:styleShapes")
+            label: pr("crosshairSettings:styleShapes")
           }],
-          value: Me.style,
-          onChange: ee => {
-            fe("style", ee)
+          value: Lr.style,
+          onChange: rr => {
+            sr("style", rr)
           }
-        }), Ne(Be("crosshairSettings:color"), "color", iB), Ee("opacity", Be("crosshairSettings:opacity"), OB), !Ue && Ee("size", Be("crosshairSettings:size"), OB), Ue && (0, ke.jsxs)("div", {
+        }), Cr(pr("crosshairSettings:color"), "color", Bp), Kr("opacity", pr("crosshairSettings:opacity"), Zp), !Rr && Kr("size", pr("crosshairSettings:size"), Zp), Rr && (0, yr.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [ge("lines", Be("crosshairSettings:lines")), Me.lines && Ee("lineLength", Be("crosshairSettings:lineLength")), Me.lines && Ee("lineThickness", Be("crosshairSettings:lineThickness")), Me.lines && Ee("gap", Be("crosshairSettings:gap")), Me.lines && ge("tStyle", Be("crosshairSettings:tStyle"))]
-        }), Ue && (0, ke.jsxs)("div", {
+          children: [Sr("lines", pr("crosshairSettings:lines")), Lr.lines && Kr("lineLength", pr("crosshairSettings:lineLength")), Lr.lines && Kr("lineThickness", pr("crosshairSettings:lineThickness")), Lr.lines && Kr("gap", pr("crosshairSettings:gap")), Lr.lines && Sr("tStyle", pr("crosshairSettings:tStyle"))]
+        }), Rr && (0, yr.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [ge("dot", Be("crosshairSettings:dot")), Me.dot && Ee("dotSize", Be("crosshairSettings:dotSize"))]
-        }), Ue && (0, ke.jsxs)("div", {
+          children: [Sr("dot", pr("crosshairSettings:dot")), Lr.dot && Kr("dotSize", pr("crosshairSettings:dotSize"))]
+        }), Rr && (0, yr.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [ge("circle", Be("crosshairSettings:circle")), Me.circle && Ee("circleRadius", Be("crosshairSettings:circleRadius")), Me.circle && Ee("circleThickness", Be("crosshairSettings:circleThickness"))]
-        }), (0, ke.jsxs)("div", {
+          children: [Sr("circle", pr("crosshairSettings:circle")), Lr.circle && Kr("circleRadius", pr("crosshairSettings:circleRadius")), Lr.circle && Kr("circleThickness", pr("crosshairSettings:circleThickness"))]
+        }), (0, yr.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [Ee("outline", Be("crosshairSettings:outline"), (ee => ee > 0 ? mB(ee) : Be("crosshairSettings:off"))), Me.outline > 0 && Ne(Be("crosshairSettings:outlineColor"), "outlineColor", dB)]
-        }), ge("growOnClick", Be("crosshairSettings:growOnClick")), Ue && ge("forGuns", Be("crosshairSettings:forGuns"), Be("crosshairSettings:forGunsInfo"))]
+          children: [Kr("outline", pr("crosshairSettings:outline"), (rr => rr > 0 ? ep(rr) : pr("crosshairSettings:off"))), Lr.outline > 0 && Cr(pr("crosshairSettings:outlineColor"), "outlineColor", ap)]
+        }), Sr("growOnClick", pr("crosshairSettings:growOnClick")), Rr && Sr("forGuns", pr("crosshairSettings:forGuns"), pr("crosshairSettings:forGunsInfo"))]
       })
     }
-    var uB = Pe(1442),
-      ZB = Pe(14400),
-      SB = Pe(15509),
-      rB = Pe(16996),
-      IB = Pe(17514);
-    const DB = ["sky", "grass", "stone", "sand", "snow", "night"],
-      bB = "4rem";
+    var wp = tr(1415),
+      xp = tr(14283),
+      jp = tr(15421),
+      gp = tr(16879),
+      cp = tr(17404);
+    const lp = ["sky", "grass", "stone", "sand", "snow", "night"],
+      fp = "4rem";
 
-    function vB(ee) {
+    function Hp(rr) {
       return {
-        backgroundImage: `url(${ee})`,
-        backgroundSize: `${bB} ${bB}`,
+        backgroundImage: `url(${rr})`,
+        backgroundSize: `${fp} ${fp}`,
         backgroundRepeat: "repeat",
         imageRendering: "pixelated"
       }
     }
 
-    function nB(ee) {
+    function Ep(rr) {
       return {
         ...(() => {
-          switch (ee) {
+          switch (rr) {
             case "sky":
               return {
                 backgroundImage: "linear-gradient(#3d8fe0 0%, #8cc8f5 45%, #d6eefc 58%, #6fae4a 58.01%, #4f8a33 100%)", backgroundSize: "100vw 100vh", backgroundRepeat: "no-repeat"
               };
             case "grass":
-              return vB(ZB);
+              return Hp(xp);
             case "stone":
-              return vB(SB);
+              return Hp(jp);
             case "sand":
-              return vB(rB);
+              return Hp(gp);
             case "snow":
-              return vB(IB);
+              return Hp(cp);
             case "night":
               return {
                 backgroundImage: "radial-gradient(circle at 50% 50%, #1e2a4a 0%, #070b16 100vmax)", backgroundSize: "100vw 100vh", backgroundRepeat: "no-repeat"
@@ -2365,21 +2365,21 @@ export const modules = {
       }
     }
 
-    function AB(ee) {
+    function Yp(rr) {
       return Object.freeze({
-        ...UB.g,
+        ...Np.c,
         style: "shapes",
         outline: 1,
         lines: !1,
-        ...ee
+        ...rr
       })
     }
-    const aB = [{
+    const Fp = [{
         id: "default",
-        settings: UB.g
+        settings: Np.c
       }, {
         id: "cross",
-        settings: AB({
+        settings: Yp({
           color: 5046092,
           lines: !0,
           lineLength: 7,
@@ -2388,7 +2388,7 @@ export const modules = {
         })
       }, {
         id: "crossDot",
-        settings: AB({
+        settings: Yp({
           color: 65535,
           lines: !0,
           lineLength: 6,
@@ -2399,13 +2399,13 @@ export const modules = {
         })
       }, {
         id: "dot",
-        settings: AB({
+        settings: Yp({
           dot: !0,
           dotSize: 4
         })
       }, {
         id: "circle",
-        settings: AB({
+        settings: Yp({
           circle: !0,
           circleRadius: 12,
           circleThickness: 1.5,
@@ -2414,7 +2414,7 @@ export const modules = {
         })
       }, {
         id: "tShape",
-        settings: AB({
+        settings: Yp({
           color: 16731391,
           lines: !0,
           lineLength: 7,
@@ -2424,7 +2424,7 @@ export const modules = {
         })
       }, {
         id: "tiny",
-        settings: AB({
+        settings: Yp({
           color: 16776960,
           lines: !0,
           lineLength: 3,
@@ -2433,7 +2433,7 @@ export const modules = {
         })
       }, {
         id: "bold",
-        settings: AB({
+        settings: Yp({
           lines: !0,
           lineLength: 10,
           lineThickness: 3,
@@ -2441,570 +2441,570 @@ export const modules = {
           outline: 1.5
         })
       }],
-      oB = ["growOnClick", "forGuns"];
-    var wB = Pe(36065);
+      ip = ["growOnClick", "forGuns"];
+    var np = tr(35894);
 
-    function JB(ee) {
+    function Dp(rr) {
       let {
-        label: Me,
-        selected: Pe,
-        onClick: Be,
-        className: fe,
-        style: Ee,
-        children: Qe
-      } = ee;
-      return (0, ke.jsx)("button", {
+        label: Lr,
+        selected: tr,
+        onClick: pr,
+        className: sr,
+        style: Kr,
+        children: br
+      } = rr;
+      return (0, yr.jsx)("button", {
         type: "button",
         role: "radio",
-        "aria-checked": Pe,
-        title: Me,
-        "aria-label": Me,
+        "aria-checked": tr,
+        title: Lr,
+        "aria-label": Lr,
         "data-pad-focusable": !0,
-        className: Ne()("CrosshairBackdropSwatch", fe, {
-          Selected: Pe
+        className: Cr()("CrosshairBackdropSwatch", sr, {
+          Selected: tr
         }),
-        style: Ee,
-        onClick: Be,
-        children: Qe
+        style: Kr,
+        onClick: pr,
+        children: br
       })
     }
 
-    function XB(ee) {
+    function Tp(rr) {
       let {
-        backdrop: Me,
-        onChange: Pe,
-        game: Be
-      } = ee;
+        backdrop: Lr,
+        onChange: tr,
+        game: pr
+      } = rr;
       const {
-        t: fe
-      } = (0, Fe.A)();
-      return (0, ke.jsxs)("div", {
+        t: sr
+      } = (0, kr.z)();
+      return (0, yr.jsxs)("div", {
         className: "CrosshairBackdrops",
         role: "radiogroup",
-        "aria-label": fe("crosshairSettings:background"),
-        children: [Be && (0, ke.jsx)(JB, {
-          label: fe("crosshairSettings:bg_game"),
-          selected: Be.selected,
-          onClick: Be.onSelect,
+        "aria-label": sr("crosshairSettings:background"),
+        children: [pr && (0, yr.jsx)(Dp, {
+          label: sr("crosshairSettings:bg_game"),
+          selected: pr.selected,
+          onClick: pr.onSelect,
           className: "CrosshairGameSwatch",
-          children: (0, ke.jsx)(Qe.c, {
+          children: (0, yr.jsx)(br.d, {
             name: "cube"
           })
-        }), DB.map((ee => (0, ke.jsx)(JB, {
-          label: fe(`crosshairSettings:bg_${ee}`),
-          selected: !(null !== Be && void 0 !== Be && Be.selected) && ee === Me,
-          style: nB(ee),
+        }), lp.map((rr => (0, yr.jsx)(Dp, {
+          label: sr(`crosshairSettings:bg_${rr}`),
+          selected: !(null !== pr && void 0 !== pr && pr.selected) && rr === Lr,
+          style: Ep(rr),
           onClick: () => {
-            Pe(ee)
+            tr(rr)
           }
-        }, ee)))]
+        }, rr)))]
       })
     }
 
-    function lB(ee) {
+    function Jp(rr) {
       let {
-        settings: Me,
-        touch: Pe,
-        backdrop: Be,
-        onChange: fe
-      } = ee;
+        settings: Lr,
+        touch: tr,
+        backdrop: pr,
+        onChange: sr
+      } = rr;
       const {
-        t: Ee
-      } = (0, Fe.A)(), Qe = function(ee) {
-        var Me;
-        return null !== (Me = aB.find((Me => (0, UB.s)(Me.settings, ee, oB)))) && void 0 !== Me ? Me : null
-      }(Me);
-      return (0, ke.jsx)("div", {
+        t: Kr
+      } = (0, kr.z)(), br = function(rr) {
+        var Lr;
+        return null !== (Lr = Fp.find((Lr => (0, Np.q)(Lr.settings, rr, ip)))) && void 0 !== Lr ? Lr : null
+      }(Lr);
+      return (0, yr.jsx)("div", {
         className: "CrosshairPresets",
         role: "radiogroup",
-        "aria-label": Ee("crosshairSettings:presets"),
-        children: aB.map((ee => {
-          const Fe = (null === Qe || void 0 === Qe ? void 0 : Qe.id) === ee.id;
-          return (0, ke.jsxs)("button", {
+        "aria-label": Kr("crosshairSettings:presets"),
+        children: Fp.map((rr => {
+          const kr = (null === br || void 0 === br ? void 0 : br.id) === rr.id;
+          return (0, yr.jsxs)("button", {
             type: "button",
             role: "radio",
-            "aria-checked": Fe,
+            "aria-checked": kr,
             "data-pad-focusable": !0,
-            className: Ne()("CrosshairPreset", {
-              Selected: Fe
+            className: Cr()("CrosshairPreset", {
+              Selected: kr
             }),
             onClick: () => {
-              fe(function(ee, Me) {
+              sr(function(rr, Lr) {
                 return {
-                  ...Me.settings,
-                  growOnClick: ee.growOnClick,
-                  forGuns: ee.forGuns
+                  ...Lr.settings,
+                  growOnClick: rr.growOnClick,
+                  forGuns: rr.forGuns
                 }
-              }(Me, ee))
+              }(Lr, rr))
             },
-            children: [(0, ke.jsx)("div", {
+            children: [(0, yr.jsx)("div", {
               className: "CrosshairPresetStage",
-              style: nB(Be),
-              children: (0, ke.jsx)(wB.d, {
-                settings: ee.settings,
-                touch: Pe,
+              style: Ep(pr),
+              children: (0, yr.jsx)(np.b, {
+                settings: rr.settings,
+                touch: tr,
                 inPreview: !0
               })
-            }), (0, ke.jsx)("div", {
+            }), (0, yr.jsx)("div", {
               className: "CrosshairPresetName",
-              children: Ee(`crosshairSettings:preset_${ee.id}`)
+              children: Kr(`crosshairSettings:preset_${rr.id}`)
             })]
-          }, ee.id)
+          }, rr.id)
         }))
       })
     }
-    var GB = Pe(1945);
+    var Wp = tr(1918);
 
-    function VB(ee, Me) {
-      const [Pe, fe] = (0, Be.useState)(!1), Ee = () => {
-        fe(!1)
-      }, [Ne, Qe] = (0, Be.useState)(!1), Fe = (0, Be.useRef)({
-        growOnClick: ee.growOnClick,
-        forGuns: ee.forGuns
+    function Pp(rr, Lr) {
+      const [tr, sr] = (0, pr.useState)(!1), Kr = () => {
+        sr(!1)
+      }, [Cr, br] = (0, pr.useState)(!1), kr = (0, pr.useRef)({
+        growOnClick: rr.growOnClick,
+        forGuns: rr.forGuns
       });
-      (0, Be.useEffect)((() => {
-        const Me = Fe.current;
-        Fe.current = {
-          growOnClick: ee.growOnClick,
-          forGuns: ee.forGuns
-        }, (ee.growOnClick && !Me.growOnClick || ee.forGuns && !Me.forGuns) && Qe(!0)
-      }), [ee.growOnClick, ee.forGuns]), (0, Be.useEffect)((() => {
-        if (!Ne) return;
-        const ee = setTimeout((() => {
-          Qe(!1)
+      (0, pr.useEffect)((() => {
+        const Lr = kr.current;
+        kr.current = {
+          growOnClick: rr.growOnClick,
+          forGuns: rr.forGuns
+        }, (rr.growOnClick && !Lr.growOnClick || rr.forGuns && !Lr.forGuns) && br(!0)
+      }), [rr.growOnClick, rr.forGuns]), (0, pr.useEffect)((() => {
+        if (!Cr) return;
+        const rr = setTimeout((() => {
+          br(!1)
         }), 600);
         return () => {
-          clearTimeout(ee)
+          clearTimeout(rr)
         }
-      }), [Ne]);
-      const ge = Pe || Ne;
+      }), [Cr]);
+      const Sr = tr || Cr;
       return {
         view: {
-          pressed: ge,
-          spread: ge && ee.forGuns && !ee.growOnClick ? 6 : 0
+          pressed: Sr,
+          spread: Sr && rr.forGuns && !rr.growOnClick ? 6 : 0
         },
         handlers: {
-          onPointerDown: ee => {
-            !ee.target.closest(Me) && (0, GB.d)(ee.currentTarget, ee.pointerId) && fe(!0)
+          onPointerDown: rr => {
+            !rr.target.closest(Lr) && (0, Wp.e)(rr.currentTarget, rr.pointerId) && sr(!0)
           },
-          onPointerUp: Ee,
-          onPointerCancel: Ee,
-          onLostPointerCapture: Ee
+          onPointerUp: Kr,
+          onPointerCancel: Kr,
+          onLostPointerCapture: Kr
         }
       }
     }
 
-    function yB(ee) {
+    function op(rr) {
       let {
-        settings: Me,
-        touch: Pe,
-        backdrop: Be,
-        className: fe,
-        children: Ee,
-        label: Qe
-      } = ee;
-      const Fe = VB(Me, ".CrosshairStageControls");
-      return (0, ke.jsxs)("div", {
-        className: Ne()("CrosshairStage", fe),
-        style: nB(Be),
-        ...Fe.handlers,
-        children: [(0, ke.jsx)("div", {
+        settings: Lr,
+        touch: tr,
+        backdrop: pr,
+        className: sr,
+        children: Kr,
+        label: br
+      } = rr;
+      const kr = Pp(Lr, ".CrosshairStageControls");
+      return (0, yr.jsxs)("div", {
+        className: Cr()("CrosshairStage", sr),
+        style: Ep(pr),
+        ...kr.handlers,
+        children: [(0, yr.jsx)("div", {
           className: "CrosshairStageHold",
           role: "img",
-          "aria-label": Qe,
-          children: (0, ke.jsx)(wB.d, {
-            settings: Me,
-            touch: Pe,
+          "aria-label": br,
+          children: (0, yr.jsx)(np.b, {
+            settings: Lr,
+            touch: tr,
             inPreview: !0,
-            ...Fe.view
+            ...kr.view
           })
-        }), Ee]
+        }), Kr]
       })
     }
-    const LB = "crosshairFullScreen";
+    const Op = "crosshairFullScreen";
 
-    function CB(ee) {
+    function Ap(rr) {
       let {
-        settings: Me,
-        touch: Pe,
-        backdrop: Ee,
-        onBackdrop: ge,
-        inGame: Ke,
-        onChange: ie,
-        onClose: de
-      } = ee;
+        settings: Lr,
+        touch: tr,
+        backdrop: Kr,
+        onBackdrop: Sr,
+        inGame: Nr,
+        onChange: qr,
+        onClose: Br
+      } = rr;
       const {
-        t: me
-      } = (0, Fe.A)(), Oe = (0, Be.useRef)(null);
-      (0, uB.y)("popup", Oe, de),
-      function(ee) {
-        const Me = (0, Be.useRef)(ee);
-        Me.current = ee, (0, Be.useEffect)((() => {
+        t: ar
+      } = (0, kr.z)(), er = (0, pr.useRef)(null);
+      (0, wp.u)("popup", er, Br),
+      function(rr) {
+        const Lr = (0, pr.useRef)(rr);
+        Lr.current = rr, (0, pr.useEffect)((() => {
           window.history.pushState({
             ...window.history.state,
-            [LB]: !0
+            [Op]: !0
           }, "");
-          let ee = !1;
-          const Pe = () => {
-            ee = !0, Me.current()
+          let rr = !1;
+          const tr = () => {
+            rr = !0, Lr.current()
           };
-          return window.addEventListener("popstate", Pe), () => {
-            var Me;
-            window.removeEventListener("popstate", Pe), !ee && null !== (Me = window.history.state) && void 0 !== Me && Me[LB] && window.history.back()
+          return window.addEventListener("popstate", tr), () => {
+            var Lr;
+            window.removeEventListener("popstate", tr), !rr && null !== (Lr = window.history.state) && void 0 !== Lr && Lr[Op] && window.history.back()
           }
         }), [])
-      }(de);
-      const Re = (0, Be.useRef)(de);
-      Re.current = de, (0, Be.useEffect)((() => {
-        function ee(ee) {
-          "Escape" === ee.key && (ee.stopPropagation(), Re.current())
+      }(Br);
+      const Zr = (0, pr.useRef)(Br);
+      Zr.current = Br, (0, pr.useEffect)((() => {
+        function rr(rr) {
+          "Escape" === rr.key && (rr.stopPropagation(), Zr.current())
         }
-        return window.addEventListener("keydown", ee, !0), () => {
-          window.removeEventListener("keydown", ee, !0)
+        return window.addEventListener("keydown", rr, !0), () => {
+          window.removeEventListener("keydown", rr, !0)
         }
       }), []);
-      const ue = VB(Me, ".CrosshairFullScreenPanel"),
-        [Ze, Se] = (0, Be.useState)(!0),
-        re = Ze && Ke;
-      (0, Be.useEffect)((() => {
-        if (re) return ae.d.set({
+      const vr = Pp(Lr, ".CrosshairFullScreenPanel"),
+        [wr, xr] = (0, pr.useState)(!0),
+        jr = wr && Nr;
+      (0, pr.useEffect)((() => {
+        if (jr) return Er.d.set({
           crosshairGameView: !0
         }), () => {
-          ae.d.set({
+          Er.d.set({
             crosshairGameView: !1
           })
         }
-      }), [re]);
-      const [Ie, De] = (0, Be.useState)(!0);
-      return (0, fe.createPortal)((0, ke.jsxs)("div", {
-        ref: Oe,
+      }), [jr]);
+      const [gr, cr] = (0, pr.useState)(!0);
+      return (0, sr.createPortal)((0, yr.jsxs)("div", {
+        ref: er,
         className: "CrosshairFullScreen",
-        style: re ? void 0 : nB(Ee),
-        ...ue.handlers,
-        children: [(0, ke.jsx)(wB.d, {
-          settings: Me,
-          touch: Pe,
+        style: jr ? void 0 : Ep(Kr),
+        ...vr.handlers,
+        children: [(0, yr.jsx)(np.b, {
+          settings: Lr,
+          touch: tr,
           inEditor: !0,
-          ...ue.view
-        }), (0, ke.jsxs)("div", {
-          className: Ne()("CrosshairFullScreenPanel", {
-            Collapsed: !Ie
+          ...vr.view
+        }), (0, yr.jsxs)("div", {
+          className: Cr()("CrosshairFullScreenPanel", {
+            Collapsed: !gr
           }),
-          children: [(0, ke.jsxs)("div", {
+          children: [(0, yr.jsxs)("div", {
             className: "CrosshairFullScreenBar",
-            children: [(0, ke.jsx)(XB, {
-              backdrop: Ee,
-              onChange: ee => {
-                Se(!1), ge(ee)
+            children: [(0, yr.jsx)(Tp, {
+              backdrop: Kr,
+              onChange: rr => {
+                xr(!1), Sr(rr)
               },
-              game: Ke ? {
-                selected: re,
+              game: Nr ? {
+                selected: jr,
                 onSelect: () => {
-                  Se(!0)
+                  xr(!0)
                 }
               } : void 0
-            }), (0, ke.jsx)(Ue.S, {
+            }), (0, yr.jsx)(Rr.I, {
               className: "CrosshairPanelToggle",
-              ariaLabel: me(Ie ? "crosshairSettings:hideEditor" : "crosshairSettings:showEditor"),
+              ariaLabel: ar(gr ? "crosshairSettings:hideEditor" : "crosshairSettings:showEditor"),
               onClick: () => {
-                De(!Ie)
+                cr(!gr)
               },
-              children: (0, ke.jsx)(Qe.c, {
-                name: Ie ? "caret-up" : "pen"
+              children: (0, yr.jsx)(br.d, {
+                name: gr ? "caret-up" : "pen"
               })
-            }), (0, ke.jsx)(Ue.h, {
+            }), (0, yr.jsx)(Rr.d, {
               className: "CrosshairFullScreenDone",
-              onClick: de,
+              onClick: Br,
               padDefaultFocus: !0,
-              children: me("crosshairSettings:done")
+              children: ar("crosshairSettings:done")
             })]
-          }), Ie && (0, ke.jsxs)("div", {
+          }), gr && (0, yr.jsxs)("div", {
             className: "CrosshairFullScreenFields",
-            children: [(0, ke.jsx)(lB, {
-              settings: Me,
-              touch: Pe,
-              backdrop: Ee,
-              onChange: ie
-            }), (0, ke.jsx)(RB, {
-              settings: Me,
-              onChange: ie
+            children: [(0, yr.jsx)(Jp, {
+              settings: Lr,
+              touch: tr,
+              backdrop: Kr,
+              onChange: qr
+            }), (0, yr.jsx)(vp, {
+              settings: Lr,
+              onChange: qr
             })]
           })]
         })]
       }), document.body)
     }
-    var WB = Pe(3913),
-      YB = Pe(36073);
+    var dp = tr(4030),
+      Ip = tr(35903);
 
-    function TB(ee) {
+    function Xp(rr) {
       let {
-        settings: Me,
-        onChange: Pe
-      } = ee;
+        settings: Lr,
+        onChange: tr
+      } = rr;
       const {
-        t: fe
-      } = (0, Fe.A)(), Ee = (0, YB.i)(Me), [ge, Ke] = (0, WB.g)(), [ie, de] = (0, Be.useState)(!1), me = (0, Be.useRef)(null), [Oe, Re] = (0, WB.g)(), [ue, Ze] = (0, Be.useState)(!1);
-      return (0, ke.jsxs)("div", {
+        t: sr
+      } = (0, kr.z)(), Kr = (0, Ip.i)(Lr), [Sr, Nr] = (0, dp.j)(), [qr, Br] = (0, pr.useState)(!1), ar = (0, pr.useRef)(null), [er, Zr] = (0, dp.j)(), [vr, wr] = (0, pr.useState)(!1);
+      return (0, yr.jsxs)("div", {
         className: "SettingBox CrosshairShare",
-        children: [(0, ke.jsxs)("div", {
+        children: [(0, yr.jsxs)("div", {
           className: "CrosshairShareRow",
-          children: [(0, ke.jsxs)(Ue.S, {
-            className: Ne()("CrosshairCopy", {
-              ActiveSecondaryButton: ge
+          children: [(0, yr.jsxs)(Rr.I, {
+            className: Cr()("CrosshairCopy", {
+              ActiveSecondaryButton: Sr
             }),
             onClick: () => {
-              (0, WB.f)(Ee, {
+              (0, dp.h)(Kr, {
                 useShareSheet: !1,
-                onOutcome: ee => {
-                  de("failed" === ee), "copied" === ee && Ke()
+                onOutcome: rr => {
+                  Br("failed" === rr), "copied" === rr && Nr()
                 }
               })
             },
-            children: [(0, ke.jsx)(Qe.c, {
-              name: ge ? "check" : "copy"
-            }), " ", fe(ge ? "general:copied" : "crosshairSettings:copy")]
-          }), (0, ke.jsx)(ve.d, {
+            children: [(0, yr.jsx)(br.d, {
+              name: Sr ? "check" : "copy"
+            }), " ", sr(Sr ? "general:copied" : "crosshairSettings:copy")]
+          }), (0, yr.jsx)(fr.b, {
             className: "CrosshairPaste",
-            domRef: me,
-            ariaLabel: fe("crosshairSettings:paste"),
-            placeholderText: fe("crosshairSettings:paste"),
-            onValueChange: ee => {
-              const Me = (0, YB.f)(ee);
-              Ze(!Me && ee.trim().length >= YB.e), Me && (Pe(Me), me.current.value = "", Re())
+            domRef: ar,
+            ariaLabel: sr("crosshairSettings:paste"),
+            placeholderText: sr("crosshairSettings:paste"),
+            onValueChange: rr => {
+              const Lr = (0, Ip.e)(rr);
+              wr(!Lr && rr.trim().length >= Ip.d), Lr && (tr(Lr), ar.current.value = "", Zr())
             }
           })]
-        }), ie && (0, ke.jsx)("input", {
+        }), qr && (0, yr.jsx)("input", {
           className: "CrosshairCode",
           readOnly: !0,
-          value: Ee,
-          "aria-label": fe("crosshairSettings:copy"),
-          onFocus: ee => {
-            ee.currentTarget.select()
+          value: Kr,
+          "aria-label": sr("crosshairSettings:copy"),
+          onFocus: rr => {
+            rr.currentTarget.select()
           }
-        }), (0, ke.jsxs)("div", {
+        }), (0, yr.jsxs)("div", {
           "aria-live": "polite",
-          children: [ue && (0, ke.jsx)("div", {
+          children: [vr && (0, yr.jsx)("div", {
             className: "CrosshairShareNote Error",
-            children: fe("crosshairSettings:pasteInvalid")
-          }), Oe && !ue && (0, ke.jsx)("div", {
+            children: sr("crosshairSettings:pasteInvalid")
+          }), er && !vr && (0, yr.jsx)("div", {
             className: "CrosshairShareNote",
-            children: fe("crosshairSettings:applied")
+            children: sr("crosshairSettings:applied")
           })]
         })]
       })
     }
-    var xB = Pe(36078);
-    let HB = "sky";
+    var Mp = tr(35908);
+    let hp = "sky";
 
-    function qB(ee) {
+    function mp(rr) {
       let {
-        showing: Me
-      } = ee;
+        showing: Lr
+      } = rr;
       const {
-        t: Pe
-      } = (0, Fe.A)(), {
-        isTouchScreen: fe,
-        gameState: Ee,
-        clientEscMenuOptions: Ne
-      } = (0, ae.o)(["isTouchScreen", "gameState", "clientEscMenuOptions"]), ge = (0, xB.f)(), [Ke, ie] = (0, Be.useState)(HB), de = ee => {
-        HB = ee, ie(ee)
-      }, [me, Oe] = (0, Be.useState)(!1);
-      return (0, Be.useEffect)((() => {
-        Me || Oe(!1)
-      }), [Me]), (0, ke.jsxs)("div", {
+        t: tr
+      } = (0, kr.z)(), {
+        isTouchScreen: sr,
+        gameState: Kr,
+        clientEscMenuOptions: Cr
+      } = (0, Er.q)(["isTouchScreen", "gameState", "clientEscMenuOptions"]), Sr = (0, Mp.h)(), [Nr, qr] = (0, pr.useState)(hp), Br = rr => {
+        hp = rr, qr(rr)
+      }, [ar, er] = (0, pr.useState)(!1);
+      return (0, pr.useEffect)((() => {
+        Lr || er(!1)
+      }), [Lr]), (0, yr.jsxs)("div", {
         className: "SettingsMenuRightInner CrosshairCategory",
-        children: [(0, ke.jsx)("div", {
+        children: [(0, yr.jsx)("div", {
           className: "CrosshairPreviewSticky",
-          children: (0, ke.jsx)(yB, {
+          children: (0, yr.jsx)(op, {
             className: "CrosshairPreviewStage",
-            settings: ge,
-            touch: fe,
-            backdrop: Ke,
-            label: Pe("crosshairSettings:preview"),
-            children: (0, ke.jsxs)("div", {
+            settings: Sr,
+            touch: sr,
+            backdrop: Nr,
+            label: tr("crosshairSettings:preview"),
+            children: (0, yr.jsxs)("div", {
               className: "CrosshairPreviewBar CrosshairStageControls",
-              children: [(0, ke.jsx)(XB, {
-                backdrop: Ke,
-                onChange: de
-              }), (0, ke.jsxs)(Ue.S, {
+              children: [(0, yr.jsx)(Tp, {
+                backdrop: Nr,
+                onChange: Br
+              }), (0, yr.jsxs)(Rr.I, {
                 className: "CrosshairFullScreenButton",
                 onClick: () => {
-                  Oe(!0)
+                  er(!0)
                 },
-                children: [(0, ke.jsx)(Qe.c, {
+                children: [(0, yr.jsx)(br.d, {
                   name: "expand"
-                }), " ", Pe("crosshairSettings:fullScreen")]
+                }), " ", tr("crosshairSettings:fullScreen")]
               })]
             })
           })
-        }), (0, ke.jsx)("div", {
+        }), (0, yr.jsx)("div", {
           className: "SettingBox",
-          children: (0, ke.jsx)(lB, {
-            settings: ge,
-            touch: fe,
-            backdrop: Ke,
-            onChange: xB.b
+          children: (0, yr.jsx)(Jp, {
+            settings: Sr,
+            touch: sr,
+            backdrop: Nr,
+            onChange: Mp.d
           })
-        }), (0, ke.jsx)(TB, {
-          settings: ge,
-          onChange: xB.b
-        }), fe && (0, ke.jsx)(FB.b, {
-          note: (0, QB.c)(fe, Ne.touchActionButtons) ? Pe("crosshairSettings:touchNote") : void 0
-        }), (0, ke.jsx)(RB, {
-          settings: ge,
-          onChange: xB.b
-        }), me && (0, ke.jsx)(CB, {
-          settings: ge,
-          touch: fe,
-          backdrop: Ke,
-          onBackdrop: de,
-          inGame: "inGame" === Ee,
-          onChange: xB.b,
+        }), (0, yr.jsx)(Xp, {
+          settings: Sr,
+          onChange: Mp.d
+        }), sr && (0, yr.jsx)(Sp.b, {
+          note: (0, kp.f)(sr, Cr.touchActionButtons) ? tr("crosshairSettings:touchNote") : void 0
+        }), (0, yr.jsx)(vp, {
+          settings: Sr,
+          onChange: Mp.d
+        }), ar && (0, yr.jsx)(Ap, {
+          settings: Sr,
+          touch: sr,
+          backdrop: Nr,
+          onBackdrop: Br,
+          inGame: "inGame" === Kr,
+          onChange: Mp.d,
           onClose: () => {
-            Oe(!1)
+            er(!1)
           }
         })]
       })
     }
-    var zB = Pe(10318),
-      pB = Pe(1652),
-      cB = Pe(6157),
-      jB = Pe(36087),
-      sB = Pe(5148),
-      hB = Pe(2317),
-      tB = Pe(836);
-    const ef = (0, Be.memo)((function() {
+    var Gp = tr(10278),
+      Qp = tr(1630),
+      Vp = tr(6253),
+      zp = tr(35913),
+      Up = tr(5270),
+      rs = tr(2299),
+      Ls = tr(829);
+    const ts = (0, pr.memo)((function() {
       const {
-        clientEscMenuOptions: ee
-      } = (0, ae.o)(["clientEscMenuOptions"]), {
-        recording: Me,
-        clipping: Pe,
-        hasClipBuffer: fe
-      } = (0, fP.h)("replayRecorder"), Ee = (0, fP.e)("connectedGame", (ee => ee.replay)), Qe = (0, sB.h)(), Fe = !1 === (0, Ze.k)("canRecordReplays");
-      (0, Be.useEffect)((() => {
-        Ie.gameBridge.send("setRecorderPrefs", {
-          clipping: ee.enableClipping,
-          clipSeconds: ee.clipDurationSeconds
+        clientEscMenuOptions: rr
+      } = (0, Er.q)(["clientEscMenuOptions"]), {
+        recording: Lr,
+        clipping: tr,
+        hasClipBuffer: sr
+      } = (0, st.i)("replayRecorder"), Kr = (0, st.g)("connectedGame", (rr => rr.replay)), br = (0, Up.g)(), kr = !1 === (0, wr.g)("canRecordReplays");
+      (0, pr.useEffect)((() => {
+        gr.gameBridge.send("setRecorderPrefs", {
+          clipping: rr.enableClipping,
+          clipSeconds: rr.clipDurationSeconds
         })
-      }), [ee.enableClipping, ee.clipDurationSeconds]);
-      const ge = Qe || Ee,
-        Ke = !ge && !Fe,
-        ie = Me || Ke,
-        de = Ke,
-        me = de && Pe && !Me;
+      }), [rr.enableClipping, rr.clipDurationSeconds]);
+      const Sr = br || Kr,
+        Nr = !Sr && !kr,
+        qr = Lr || Nr,
+        Br = Nr,
+        ar = Br && tr && !Lr;
 
-      function Oe() {
-        ie && Ie.gameBridge.send("toggleRecording", null)
+      function er() {
+        qr && gr.gameBridge.send("toggleRecording", null)
       }
-      return (0, ke.jsxs)("div", {
+      return (0, yr.jsxs)("div", {
         className: "SettingsMenuRightInner ReplayViewerCategory",
-        children: [(0, ke.jsxs)("div", {
+        children: [(0, yr.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, ke.jsx)("div", {
+          children: [(0, yr.jsx)("div", {
             className: "ReplayViewerCategoryRecordingRow",
-            children: Me ? (0, ke.jsxs)(ke.Fragment, {
-              children: [(0, ke.jsxs)(Ue.K, {
+            children: Lr ? (0, yr.jsxs)(yr.Fragment, {
+              children: [(0, yr.jsxs)(Rr.F, {
                 className: "ReplayViewerCategoryButton",
-                onClick: Oe,
-                disabled: !ie,
-                children: [(0, ke.jsx)("span", {
+                onClick: er,
+                disabled: !qr,
+                children: [(0, yr.jsx)("span", {
                   children: "Stop Recording"
-                }), (0, ke.jsx)(hB.e, {
+                }), (0, yr.jsx)(rs.d, {
                   noaAction: "recordGame"
                 })]
-              }), (0, ke.jsx)(jB.d, {
+              }), (0, yr.jsx)(zp.e, {
                 className: "ReplayViewerCategoryRecordingIndicator"
               })]
-            }) : (0, ke.jsxs)(Ue.h, {
+            }) : (0, yr.jsxs)(Rr.d, {
               className: "ReplayViewerCategoryButton",
-              onClick: Oe,
-              disabled: !ie,
-              children: [(0, ke.jsx)("span", {
+              onClick: er,
+              disabled: !qr,
+              children: [(0, yr.jsx)("span", {
                 children: "Start Recording"
-              }), (0, ke.jsx)(hB.e, {
+              }), (0, yr.jsx)(rs.d, {
                 noaAction: "recordGame"
               })]
             })
-          }), Fe && (0, ke.jsx)("div", {
+          }), kr && (0, yr.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Recording is turned off in this game."
-          }), ge && !Me && (0, ke.jsx)("div", {
+          }), Sr && !Lr && (0, yr.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Close Replay Mode to start recording."
           })]
-        }), (0, ke.jsxs)("div", {
+        }), (0, yr.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, ke.jsx)(Ae.d, {
+          children: [(0, yr.jsx)(Hr.c, {
             label: "Enable clipping",
-            checked: ee.enableClipping,
-            disabled: !de,
-            onClick: function(ee) {
-              de && ae.d.setClientEscMenuOptions({
-                enableClipping: ee
+            checked: rr.enableClipping,
+            disabled: !Br,
+            onClick: function(rr) {
+              Br && Er.d.setClientEscMenuOptions({
+                enableClipping: rr
               })
             },
-            className: Ne()({
-              SettingBoxDisabled: !de
+            className: Cr()({
+              SettingBoxDisabled: !Br
             })
-          }), (0, ke.jsx)(Ae.j, {
+          }), (0, yr.jsx)(Hr.g, {
             name: "Clip duration (seconds)",
-            min: tB.k,
-            max: tB.i,
-            step: tB.d,
-            initValue: ee.clipDurationSeconds,
-            onChange: function(ee) {
-              ae.d.setClientEscMenuOptions({
-                clipDurationSeconds: ee
+            min: Ls.n,
+            max: Ls.l,
+            step: Ls.e,
+            initValue: rr.clipDurationSeconds,
+            onChange: function(rr) {
+              Er.d.setClientEscMenuOptions({
+                clipDurationSeconds: rr
               })
             },
             circleInfoText: "Longer clip durations use more memory and may affect performance.",
-            disabled: !de || !ee.enableClipping
+            disabled: !Br || !rr.enableClipping
           })]
-        }), (0, ke.jsxs)("div", {
+        }), (0, yr.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, ke.jsxs)(Ue.h, {
+          children: [(0, yr.jsxs)(Rr.d, {
             className: "ReplayViewerCategoryButton",
             onClick: function() {
-              me && Ie.gameBridge.send("saveClip", null)
+              ar && gr.gameBridge.send("saveClip", null)
             },
-            disabled: !me,
-            children: [(0, ke.jsx)("span", {
+            disabled: !ar,
+            children: [(0, yr.jsx)("span", {
               children: "Record clip"
-            }), (0, ke.jsx)(hB.e, {
+            }), (0, yr.jsx)(rs.d, {
               noaAction: "recordClip"
             })]
-          }), ee.enableClipping && !fe && de && !Me && (0, ke.jsx)("div", {
+          }), rr.enableClipping && !sr && Br && !Lr && (0, yr.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Clip buffer is filling \u2014 play for a moment, then save."
-          }), Me && (0, ke.jsx)("div", {
+          }), Lr && (0, yr.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Clipping pauses while a full recording is active."
           })]
-        }), (0, ke.jsxs)("div", {
+        }), (0, yr.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, ke.jsxs)(Ue.h, {
+          children: [(0, yr.jsxs)(Rr.d, {
             className: "ReplayViewerCategoryButton",
             onClick: function() {
-              (0, sB.f)(!0), ae.d.set({
+              (0, Up.e)(!0), Er.d.set({
                 openEverythingMenuName: null
               })
             },
-            disabled: Qe,
-            children: [(0, ke.jsx)("span", {
+            disabled: br,
+            children: [(0, yr.jsx)("span", {
               children: "Open Replay Mode"
-            }), (0, ke.jsx)(hB.e, {
+            }), (0, yr.jsx)(rs.d, {
               noaAction: "replayViewerOpen"
             })]
-          }), Qe && (0, ke.jsx)("div", {
+          }), br && (0, yr.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Replay Mode is already open."
           })]
-        }), (0, ke.jsxs)("div", {
+        }), (0, yr.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, ke.jsx)("div", {
+          children: [(0, yr.jsx)("div", {
             className: "ReplayViewerCategoryTutorialTitle",
             children: "How to use Replay Mode"
-          }), (0, ke.jsx)("iframe", {
+          }), (0, yr.jsx)("iframe", {
             className: "ReplayViewerCategoryTutorial",
             src: "https://www.youtube.com/embed/-FsT0rNSuYA?playsinline=1&rel=0",
             title: "How to use Replay Mode",
@@ -3015,8 +3015,8 @@ export const modules = {
         })]
       })
     }));
-    var Mf = Pe(2239);
-    const Pf = {
+    var ps = tr(2203);
+    const ss = {
       account: {
         icon: "fa-solid fa-user",
         displayName: "homePage:account"
@@ -3038,11 +3038,11 @@ export const modules = {
         displayName: "settingsMenu:graphics"
       },
       controls: {
-        icon: () => (0, ke.jsx)("svg", {
+        icon: () => (0, yr.jsx)("svg", {
           className: "svg-inline--fa",
           viewBox: "0 0 640 512",
           "aria-hidden": "true",
-          children: (0, ke.jsx)("path", {
+          children: (0, yr.jsx)("path", {
             fill: "currentColor",
             d: "M256 20H384A36 36 0 0 1 420 56V208A36 36 0 0 1 384 244H256A36 36 0 0 1 220 208V56A36 36 0 0 1 256 20ZM262 166L378 166L320 90ZM36 268H164A36 36 0 0 1 200 304V456A36 36 0 0 1 164 492H36A36 36 0 0 1 0 456V304A36 36 0 0 1 36 268ZM134 438L134 322L58 380ZM256 268H384A36 36 0 0 1 420 304V456A36 36 0 0 1 384 492H256A36 36 0 0 1 220 456V304A36 36 0 0 1 256 268ZM378 346L262 346L320 422ZM476 268H604A36 36 0 0 1 640 304V456A36 36 0 0 1 604 492H476A36 36 0 0 1 440 456V304A36 36 0 0 1 476 268ZM506 322L506 438L582 380Z"
           })
@@ -3061,7 +3061,7 @@ export const modules = {
         icon: "fa-solid fa-folder-image",
         displayName: "settingsMenu:texturePack"
       },
-      rd: {
+      FB: {
         icon: "fa-solid fa-sparkle",
         displayName: "settingsMenu:shaderPack"
       },
@@ -3087,118 +3087,118 @@ export const modules = {
       }
     };
 
-    function Bf() {
-      return Promise.all([Pe.e(95), Pe.e(158), Pe.e(155), Pe.e(151)]).then((() => Pe(43875))).then((ee => ({
-        default: ee.ShaderPackCategory
-      })), (ee => (console.error("Failed to load the shader pack settings", ee), {
-        default: ff
+    function Ks() {
+      return Promise.all([tr.e(95), tr.e(158), tr.e(155), tr.e(151)]).then((() => tr(43665))).then((rr => ({
+        default: rr.ShaderPackCategory
+      })), (rr => (console.error("Failed to load the shader pack settings", rr), {
+        default: Cs
       })))
     }
 
-    function ff() {
+    function Cs() {
       const {
-        t: ee
-      } = (0, Fe.A)();
-      return (0, ke.jsx)("div", {
+        t: rr
+      } = (0, kr.z)();
+      return (0, yr.jsx)("div", {
         className: "SettingsMenuRightInner",
-        children: ee("shaderPack:tabLoadFailed")
+        children: rr("shaderPack:tabLoadFailed")
       })
     }
-    var Ef = Pe(1646),
-      Nf = Pe(207);
-    const Qf = /party\s*voice/i;
-    let Ff = !1;
+    var bs = tr(1622),
+      ks = tr(183);
+    const Ss = /party\s*voice/i;
+    let Rs = !1;
 
-    function gf(ee) {
-      return Object.keys(ee).some((ee => ee.startsWith("__reactFiber$")))
+    function Ns(rr) {
+      return Object.keys(rr).some((rr => rr.startsWith("__reactFiber$")))
     }
-    const Uf = ".MenuSideBarBody, .MenuSideBarSection";
+    const ys = ".MenuSideBarBody, .MenuSideBarSection";
 
-    function Kf(ee) {
-      var Me;
-      return (null !== (Me = ee.textContent) && void 0 !== Me ? Me : "").replace(/\s+/g, " ").trim()
+    function qs(rr) {
+      var Lr;
+      return (null !== (Lr = rr.textContent) && void 0 !== Lr ? Lr : "").replace(/\s+/g, " ").trim()
     }
 
-    function kf(ee) {
-      for (const Me of function(ee) {
-          const Me = new Set;
-          for (const Pe of ee.querySelectorAll(".MenuSideBarBodyTab, [data-pad-tab]")) Me.add(Pe);
-          for (const Pe of [ee, ...ee.querySelectorAll(Uf)])
-            for (const ee of Pe.children) Me.add(ee);
-          return [...Me]
-        }(ee))
-        if (!gf(Me) || !Me.matches(Uf) && Qf.test(Kf(Me))) return Me;
+    function Bs(rr) {
+      for (const Lr of function(rr) {
+          const Lr = new Set;
+          for (const tr of rr.querySelectorAll(".MenuSideBarBodyTab, [data-pad-tab]")) Lr.add(tr);
+          for (const tr of [rr, ...rr.querySelectorAll(ys)])
+            for (const rr of tr.children) Lr.add(rr);
+          return [...Lr]
+        }(rr))
+        if (!Ns(Lr) || !Lr.matches(ys) && Ss.test(qs(Lr))) return Lr;
       return null
     }
 
-    function df(ee) {
-      return ee.replace(/[^A-Za-z0-9_.-]+/g, "_").replace(/^_+|_+$/g, "")
+    function as(rr) {
+      return rr.replace(/[^A-Za-z0-9_.-]+/g, "_").replace(/^_+|_+$/g, "")
     }
-    const mf = new Set(["STYLE", "SCRIPT", "TITLE"]);
+    const es = new Set(["STYLE", "SCRIPT", "TITLE"]);
 
-    function Of(ee) {
-      const Me = document.createTreeWalker(ee, NodeFilter.SHOW_TEXT, {
-        acceptNode: ee => {
-          var Me, Pe;
-          return mf.has(null !== (Me = null === (Pe = ee.parentElement) || void 0 === Pe ? void 0 : Pe.tagName.toUpperCase()) && void 0 !== Me ? Me : "") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
+    function Zs(rr) {
+      const Lr = document.createTreeWalker(rr, NodeFilter.SHOW_TEXT, {
+        acceptNode: rr => {
+          var Lr, tr;
+          return es.has(null !== (Lr = null === (tr = rr.parentElement) || void 0 === tr ? void 0 : tr.tagName.toUpperCase()) && void 0 !== Lr ? Lr : "") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
         }
       });
-      for (let Ee = Me.nextNode(); null !== Ee; Ee = Me.nextNode()) {
-        var Pe;
-        const ee = (null !== (Pe = Ee.textContent) && void 0 !== Pe ? Pe : "").normalize("NFC").replace(/^[^\p{L}]+/u, "");
-        if ("" !== ee) {
-          var Be, fe;
-          return (null !== (Be = null === (fe = ee.match(/^[\p{L}\p{M}\s]*/u)) || void 0 === fe ? void 0 : fe[0]) && void 0 !== Be ? Be : "").split(/\s+/).filter(Boolean).slice(0, 2).join(" ")
+      for (let Kr = Lr.nextNode(); null !== Kr; Kr = Lr.nextNode()) {
+        var tr;
+        const rr = (null !== (tr = Kr.textContent) && void 0 !== tr ? tr : "").normalize("NFC").replace(/^[^\p{L}]+/u, "");
+        if ("" !== rr) {
+          var pr, sr;
+          return (null !== (pr = null === (sr = rr.match(/^[\p{L}\p{M}\s]*/u)) || void 0 === sr ? void 0 : sr[0]) && void 0 !== pr ? pr : "").split(/\s+/).filter(Boolean).slice(0, 2).join(" ")
         }
       }
       return ""
     }
 
-    function Rf(ee, Me) {
-      const Pe = df(Me).slice(0, 40) || "blank";
-      return `${(df(ee.toLowerCase())||"none").slice(0,Math.max(23,Nf.eb-1-Pe.length))}:${Pe}`.slice(0, Nf.eb)
+    function vs(rr, Lr) {
+      const tr = as(Lr).slice(0, 40) || "blank";
+      return `${(as(rr.toLowerCase())||"none").slice(0,Math.max(23,ks.V-1-tr.length))}:${tr}`.slice(0, ks.V)
     }
 
-    function uf(ee, Me) {
-      const Pe = 10 ** Me;
-      return Math.round(ee * Pe) / Pe
+    function ws(rr, Lr) {
+      const tr = 10 ** Lr;
+      return Math.round(rr * tr) / tr
     }
 
-    function Zf(ee, Me) {
-      return `${uf(ee,1)}x${uf(Me,1)}`
+    function xs(rr, Lr) {
+      return `${ws(rr,1)}x${ws(Lr,1)}`
     }
 
-    function Sf(ee, Me, Pe, Be) {
-      return `${Zf(ee,Me)}+${uf(Pe,1)}+${uf(Be,1)}`
+    function gs(rr, Lr, tr, pr) {
+      return `${xs(rr,Lr)}+${ws(tr,1)}+${ws(pr,1)}`
     }
 
-    function rf() {
-      var ee, Me;
-      const Pe = [`inner ${Zf(window.innerWidth,window.innerHeight)}`, `screen ${Zf(window.screen.width,window.screen.height)}`],
-        Be = window.visualViewport;
-      Be && Pe.push(`visual ${Sf(Be.width,Be.height,Be.offsetLeft,Be.offsetTop)}@${uf(Be.scale,2)}`), Pe.push(`dpr ${uf(window.devicePixelRatio,2)}`, "fullscreen " + ((0, BP.q)() ? "yes" : "no"));
-      const fe = null === (ee = window.screen.orientation) || void 0 === ee ? void 0 : ee.type;
-      fe && Pe.push(`orientation ${fe}`);
-      const Ee = null !== (Me = document.getElementById("wasm-game-canvas")) && void 0 !== Me ? Me : document.getElementById("noa-canvas");
-      if (Ee) {
-        const ee = Ee.getBoundingClientRect(),
-          Me = "hidden" === getComputedStyle(Ee).visibility ? " hidden" : "";
-        Pe.push(`canvas ${Sf(ee.width,ee.height,ee.left,ee.top)}${Me}`)
-      } else Pe.push("canvas none");
-      return Pe.join(" ")
+    function cs() {
+      var rr, Lr;
+      const tr = [`inner ${xs(window.innerWidth,window.innerHeight)}`, `screen ${xs(window.screen.width,window.screen.height)}`],
+        pr = window.visualViewport;
+      pr && tr.push(`visual ${gs(pr.width,pr.height,pr.offsetLeft,pr.offsetTop)}@${ws(pr.scale,2)}`), tr.push(`dpr ${ws(window.devicePixelRatio,2)}`, "fullscreen " + ((0, pt.k)() ? "yes" : "no"));
+      const sr = null === (rr = window.screen.orientation) || void 0 === rr ? void 0 : rr.type;
+      sr && tr.push(`orientation ${sr}`);
+      const Kr = null !== (Lr = document.getElementById("wasm-game-canvas")) && void 0 !== Lr ? Lr : document.getElementById("noa-canvas");
+      if (Kr) {
+        const rr = Kr.getBoundingClientRect(),
+          Lr = "hidden" === getComputedStyle(Kr).visibility ? " hidden" : "";
+        tr.push(`canvas ${gs(rr.width,rr.height,rr.left,rr.top)}${Lr}`)
+      } else tr.push("canvas none");
+      return tr.join(" ")
     }
-    let If = null;
-    const Df = ["bug", "feedback"],
-      bf = ["performance", "connection", "gameplay", "controls", "graphics", "ui", "audio", "account", "shop", "worlds", "social", "other"],
-      vf = ["idea", "balance", "like", "dislike", "other"],
-      nf = {
-        bug: bf,
-        feedback: vf
+    let ls = null;
+    const fs = ["bug", "feedback"],
+      us = ["performance", "connection", "gameplay", "controls", "graphics", "ui", "audio", "account", "shop", "worlds", "social", "other"],
+      Hs = ["idea", "balance", "like", "dislike", "other"],
+      Es = {
+        bug: us,
+        feedback: Hs
       },
-      Af = ["minor", "moderate", "urgent"],
-      af = ["image/png", "image/jpeg", "image/webp"],
-      of = [...af, "video/mp4", "video/webm"];
-    const wf = {
+      Ys = ["minor", "moderate", "urgent"],
+      Fs = ["image/png", "image/jpeg", "image/webp"],
+      is = [...Fs, "video/mp4", "video/webm"];
+    const ns = {
         stringLength: 200,
         userAgentLength: 500,
         routeLength: 300,
@@ -3208,242 +3208,242 @@ export const modules = {
         recentErrorMessageLength: 300,
         recentErrorFieldLength: 100
       },
-      Jf = ["disabled", "rateLimited", "textTooShort", "textTooLong", "badCategory", "badSeverity", "tooManyAttachments", "attachmentTooLarge", "attachmentTypeNotAllowed", "invalid"];
-    var Xf = Pe(36096),
-      lf = Pe(177),
-      Gf = Pe(1378);
-    const Vf = 1024 * Number.parseInt("32KB", 10),
-      yf = ["recentErrors", "deviceLines"];
+      Ds = ["disabled", "rateLimited", "textTooShort", "textTooLong", "badCategory", "badSeverity", "tooManyAttachments", "attachmentTooLarge", "attachmentTypeNotAllowed", "invalid"];
+    var Ts = tr(35921),
+      Ws = tr(160),
+      Ps = tr(1344);
+    const os = 1024 * Number.parseInt("32KB", 10),
+      Os = ["recentErrors", "deviceLines"];
 
-    function Lf(ee) {
-      var Me;
-      return (new TextEncoder).encode(null !== (Me = JSON.stringify(ee)) && void 0 !== Me ? Me : "").length
+    function As(rr) {
+      var Lr;
+      return (new TextEncoder).encode(null !== (Lr = JSON.stringify(rr)) && void 0 !== Lr ? Lr : "").length
     }
 
-    function Cf(ee) {
-      let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function() {
-          var ee, Me;
-          const Pe = null !== (ee = null === (Me = Xe.userContextManager.peekCurrentUserContext()) || void 0 === Me ? void 0 : Me.getMetricsCookies()) && void 0 !== ee ? ee : null;
-          return Vf - (null === Pe ? 4096 : Lf(Pe) + 512)
+    function ds(rr) {
+      let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function() {
+          var rr, Lr;
+          const tr = null !== (rr = null === (Lr = nr.userContextManager.peekCurrentUserContext()) || void 0 === Lr ? void 0 : Lr.getMetricsCookies()) && void 0 !== rr ? rr : null;
+          return os - (null === tr ? 4096 : As(tr) + 512)
         }(),
-        Pe = ee;
-      for (const Be of yf) {
-        if (Lf(Pe) <= Me) break;
-        const ee = {
-          ...Pe.context
+        tr = rr;
+      for (const pr of Os) {
+        if (As(tr) <= Lr) break;
+        const rr = {
+          ...tr.context
         };
-        delete ee[Be], Pe = {
-          ...Pe,
-          context: ee
+        delete rr[pr], tr = {
+          ...tr,
+          context: rr
         }
       }
-      return Pe
+      return tr
     }
-    var Wf = Pe(669),
-      Yf = Pe(1394),
-      Tf = Pe(1735),
-      xf = Pe(1962),
-      Hf = Pe(4268),
-      qf = Pe(1551),
-      zf = Pe(728);
-    async function pf(ee, Me) {
-      let Pe;
-      const Be = new Promise((ee => {
-        Pe = setTimeout((() => {
-          ee(!1)
-        }), Me)
+    var Is = tr(677),
+      Xs = tr(1362),
+      Ms = tr(1705),
+      hs = tr(1928),
+      ms = tr(4418),
+      Gs = tr(1516),
+      Qs = tr(722);
+    async function Vs(rr, Lr) {
+      let tr;
+      const pr = new Promise((rr => {
+        tr = setTimeout((() => {
+          rr(!1)
+        }), Lr)
       }));
       try {
-        return await Promise.race([ee.then((() => !0)), Be])
+        return await Promise.race([rr.then((() => !0)), pr])
       } finally {
-        clearTimeout(Pe)
+        clearTimeout(tr)
       }
     }
-    var jf = Pe(712),
-      sf = Pe(1560),
-      hf = Pe(2099);
-    async function tf(ee) {
-      const Me = wf,
-        Be = (0, zf.g)(),
-        fe = {
-          build: "" === Be ? String(Wf.d) : `${Wf.d}+${Be}`,
-          client: xP.v.client,
-          site: Je.siteUsed,
-          userAgent: navigator.userAgent.slice(0, Me.userAgentLength),
-          language: FM.e.get().getCurrentLanguageCode()
+    var zs = tr(713),
+      Us = tr(1518),
+      rK = tr(2071);
+    async function LK(rr) {
+      const Lr = ns,
+        pr = (0, Qs.f)(),
+        sr = {
+          build: "" === pr ? String(Is.c) : `${Is.c}+${pr}`,
+          client: Xt.v.client,
+          site: ir.siteUsed,
+          userAgent: navigator.userAgent.slice(0, Lr.userAgentLength),
+          language: kL.d.get().getCurrentLanguageCode()
         },
-        Ee = (0, jf.peekVisitSessionId)();
-      null !== Ee && (fe.visitSessionId = Ee);
-      const Ne = (0, Tf.e)().route.slice(0, Me.routeLength);
-      "" !== Ne && (fe.route = Ne), fe.viewport = function() {
-        var ee;
-        return null !== (ee = If) && void 0 !== ee ? ee : rf()
-      }().slice(0, Me.stringLength);
-      const Qe = (0, Hf.i)();
-      null !== Qe && (fe.replayRecordingId = Qe);
-      const Fe = xf.e.appHello;
-      if (Fe) {
-        fe.app = {
-          platform: Fe.platform
+        Kr = (0, zs.peekVisitSessionId)();
+      null !== Kr && (sr.visitSessionId = Kr);
+      const Cr = (0, Ms.e)().route.slice(0, Lr.routeLength);
+      "" !== Cr && (sr.route = Cr), sr.viewport = function() {
+        var rr;
+        return null !== (rr = ls) && void 0 !== rr ? rr : cs()
+      }().slice(0, Lr.stringLength);
+      const br = (0, ms.i)();
+      null !== br && (sr.replayRecordingId = br);
+      const kr = hs.b.appHello;
+      if (kr) {
+        sr.app = {
+          platform: kr.platform
         };
-        const ee = [Fe.appVersion, "" === Fe.build ? "" : `(${Fe.build})`].filter(Boolean).join(" ");
-        "" !== ee && (fe.app.version = ee.slice(0, Me.stringLength))
+        const rr = [kr.appVersion, "" === kr.build ? "" : `(${kr.build})`].filter(Boolean).join(" ");
+        "" !== rr && (sr.app.version = rr.slice(0, Lr.stringLength))
       }
-      const ge = (0, sf.j)();
-      null !== ge.renderBackend && (fe.renderBackend = ge.renderBackend.slice(0, Me.stringLength));
-      const Ue = (0, qf.c)();
-      if (null !== Ue.gameNameWithVariation) {
-        fe.game = Ue.gameNameWithVariation, null !== Ue.lobbyName && (fe.lobby = (0, Yf.C)(Ue.lobbyName) ? String(Ue.lobbyName) : "private");
-        const ee = function(ee) {
-          if (null !== ee) try {
-            return new URL(ee).host || void 0
+      const Sr = (0, Us.n)();
+      null !== Sr.renderBackend && (sr.renderBackend = Sr.renderBackend.slice(0, Lr.stringLength));
+      const Rr = (0, Gs.b)();
+      if (null !== Rr.gameNameWithVariation) {
+        sr.game = Rr.gameNameWithVariation, null !== Rr.lobbyName && (sr.lobby = (0, Xs.J)(Rr.lobbyName) ? String(Rr.lobbyName) : "private");
+        const rr = function(rr) {
+          if (null !== rr) try {
+            return new URL(rr).host || void 0
           } catch {
             return
           }
-        }(Ue.websocketUrl);
-        void 0 !== ee && (fe.serverId = ee.slice(0, Me.stringLength)), null !== ge.fps && (fe.fps = Math.round(10 * ge.fps) / 10), null !== ge.pingMs && (fe.pingMs = Math.round(ge.pingMs))
-      } else void 0 !== ee && "" !== ee && (fe.game = ee.slice(0, Me.stringLength));
-      const Ke = function() {
-        const ee = wf.recentErrorFieldLength;
-        return (0, hf.l)().slice(-wf.recentErrors).map((Me => {
+        }(Rr.websocketUrl);
+        void 0 !== rr && (sr.serverId = rr.slice(0, Lr.stringLength)), null !== Sr.fps && (sr.fps = Math.round(10 * Sr.fps) / 10), null !== Sr.pingMs && (sr.pingMs = Math.round(Sr.pingMs))
+      } else void 0 !== rr && "" !== rr && (sr.game = rr.slice(0, Lr.stringLength));
+      const Nr = function() {
+        const rr = ns.recentErrorFieldLength;
+        return (0, rK.m)().slice(-ns.recentErrors).map((Lr => {
           let {
-            atMs: Pe,
-            kind: Be,
-            code: fe,
-            message: Ee,
-            fingerprint: Ne
-          } = Me;
-          const Qe = {
-            atMs: Math.round(Pe),
-            kind: Be.slice(0, ee),
-            code: fe.slice(0, ee),
-            message: Ee
+            atMs: tr,
+            kind: pr,
+            code: sr,
+            message: Kr,
+            fingerprint: Cr
+          } = Lr;
+          const br = {
+            atMs: Math.round(tr),
+            kind: pr.slice(0, rr),
+            code: sr.slice(0, rr),
+            message: Kr
           };
-          return null !== Ne && (Qe.fingerprint = Ne), Qe
+          return null !== Cr && (br.fingerprint = Cr), br
         }))
       }();
-      Ke.length > 0 && (fe.recentErrors = Ke);
-      const ke = await async function() {
-        let ee;
-        return await pf((async () => {
-          const Me = await Pe.e(37).then((() => Pe(35959)));
-          await pf(Me.clientHintsRead, 300), ee = Me.debugDeviceLines().slice(0, wf.deviceLines).map((ee => ee.slice(0, wf.deviceLineLength)))
-        })().catch((ee => {
-          console.warn("The player report's device lines didn't load", ee)
-        })), 1500), ee
+      Nr.length > 0 && (sr.recentErrors = Nr);
+      const yr = await async function() {
+        let rr;
+        return await Vs((async () => {
+          const Lr = await tr.e(37).then((() => tr(35800)));
+          await Vs(Lr.clientHintsRead, 300), rr = Lr.debugDeviceLines().slice(0, ns.deviceLines).map((rr => rr.slice(0, ns.deviceLineLength)))
+        })().catch((rr => {
+          console.warn("The player report's device lines didn't load", rr)
+        })), 1500), rr
       }();
-      return void 0 !== ke && (fe.deviceLines = ke), fe
+      return void 0 !== yr && (sr.deviceLines = yr), sr
     }
-    var eE = Pe(318),
-      ME = Pe(4505);
-    let PE = null,
-      BE = !1,
-      fE = null,
-      EE = 0;
-    const NE = new Set;
+    var tK = tr(340),
+      pK = tr(4617);
+    let sK = null,
+      KK = !1,
+      CK = null,
+      bK = 0;
+    const kK = new Set;
 
-    function QE() {
-      return !0 === PE && !BE
+    function SK() {
+      return !0 === sK && !KK
     }
 
-    function FE() {
-      for (const Me of [...NE]) try {
-        Me()
-      } catch (ee) {
-        console.warn("A player report listener threw", ee)
+    function RK() {
+      for (const Lr of [...kK]) try {
+        Lr()
+      } catch (rr) {
+        console.warn("A player report listener threw", rr)
       }
     }
 
-    function gE() {
-      return null !== fE || null !== PE || performance.now() < EE || (fE = (0, ME.g)(eE.r).catch((ee => (console.warn("The player reports flag couldn't be read", ee), null))).then((ee => {
-        if (fE = null, null === ee) return void(EE = performance.now() + 6e4);
-        const Me = QE();
-        PE = ee, QE() !== Me && FE()
-      }))), QE()
+    function NK() {
+      return null !== CK || null !== sK || performance.now() < bK || (CK = (0, pK.g)(tK.p).catch((rr => (console.warn("The player reports flag couldn't be read", rr), null))).then((rr => {
+        if (CK = null, null === rr) return void(bK = performance.now() + 6e4);
+        const Lr = SK();
+        sK = rr, SK() !== Lr && RK()
+      }))), SK()
     }
 
-    function UE(ee) {
+    function yK(rr) {
       const {
-        maxAttachments: Me,
-        contentTypes: Pe
-      } = function(ee) {
-        return ee ? {
+        maxAttachments: Lr,
+        contentTypes: tr
+      } = function(rr) {
+        return rr ? {
           maxAttachments: 2,
-          contentTypes: af
+          contentTypes: Fs
         } : {
           maxAttachments: 5,
-          contentTypes: of
+          contentTypes: is
         }
-      }(ee);
+      }(rr);
       return {
-        maxFiles: Me,
-        contentTypes: Pe,
+        maxFiles: Lr,
+        contentTypes: tr,
         maxFileBytes: 10485760,
         minTextLength: 10,
         maxTextLength: 1e3
       }
     }
 
-    function KE() {
-      return UE(function() {
-        var ee;
-        const Me = null === (ee = Xe.userContextManager.peekCurrentUserContext()) || void 0 === ee ? void 0 : ee.signedInAccountId();
-        return void 0 === Me || null === Me
+    function qK() {
+      return yK(function() {
+        var rr;
+        const Lr = null === (rr = nr.userContextManager.peekCurrentUserContext()) || void 0 === rr ? void 0 : rr.signedInAccountId();
+        return void 0 === Lr || null === Lr
       }())
     }
-    async function kE(ee, Me) {
-      const Pe = new Set,
-        Be = new Set;
-      return await Promise.all(ee.map((async ee => {
-        const fe = Me[ee.index];
-        void 0 === fe || Be.has(ee.index) || (Be.add(ee.index), await async function(ee, Me) {
+    async function BK(rr, Lr) {
+      const tr = new Set,
+        pr = new Set;
+      return await Promise.all(rr.map((async rr => {
+        const sr = Lr[rr.index];
+        void 0 === sr || pr.has(rr.index) || (pr.add(rr.index), await async function(rr, Lr) {
           try {
-            const Pe = await fetch(ee.uploadUrl, {
+            const tr = await fetch(rr.uploadUrl, {
                 method: "PUT",
-                headers: ee.headers,
-                body: Me,
+                headers: rr.headers,
+                body: Lr,
                 credentials: "omit",
                 referrerPolicy: "no-referrer",
-                signal: (0, Gf.w)(Xf.w + (0, Xf.z)(Me.size))
+                signal: (0, Ps.u)(Ts.q + (0, Ts.s)(Lr.size))
               }),
-              Be = Pe.ok || 412 === Pe.status;
-            return Be || console.warn(`A player report attachment's upload was answered ${Pe.status}`), Be
-          } catch (Pe) {
-            return console.warn("A player report attachment didn't upload", Pe instanceof Error ? Pe.name : ""), !1
+              pr = tr.ok || 412 === tr.status;
+            return pr || console.warn(`A player report attachment's upload was answered ${tr.status}`), pr
+          } catch (tr) {
+            return console.warn("A player report attachment didn't upload", tr instanceof Error ? tr.name : ""), !1
           }
-        }(ee, fe) && Pe.add(ee.index))
-      }))), Me.flatMap(((ee, Me) => Pe.has(Me) ? [] : [Me]))
+        }(rr, sr) && tr.add(rr.index))
+      }))), Lr.flatMap(((rr, Lr) => tr.has(Lr) ? [] : [Lr]))
     }
 
-    function iE(ee) {
-      if (!(ee instanceof lf.e)) return {
+    function aK(rr) {
+      if (!(rr instanceof Ws.d)) return {
         ok: !1,
         reason: "failed"
       };
-      if (435 === ee.httpCode) {
-        const Me = ee.responseBody,
-          Pe = function(ee) {
-            return "string" === typeof ee && Jf.includes(ee)
-          }(null === Me || void 0 === Me ? void 0 : Me.reason) ? Me.reason : "invalid";
-        return "disabled" === Pe ? (function() {
-          const ee = QE();
-          BE = !0, ee && FE()
+      if (435 === rr.httpCode) {
+        const Lr = rr.responseBody,
+          tr = function(rr) {
+            return "string" === typeof rr && Ds.includes(rr)
+          }(null === Lr || void 0 === Lr ? void 0 : Lr.reason) ? Lr.reason : "invalid";
+        return "disabled" === tr ? (function() {
+          const rr = SK();
+          KK = !0, rr && RK()
         }(), {
           ok: !1,
-          reason: Pe
-        }) : "rateLimited" === Pe ? {
+          reason: tr
+        }) : "rateLimited" === tr ? {
           ok: !1,
-          reason: Pe
+          reason: tr
         } : {
           ok: !1,
           reason: "refused",
-          refusal: Pe
+          refusal: tr
         }
       }
-      return 429 === ee.httpCode ? {
+      return 429 === rr.httpCode ? {
         ok: !1,
         reason: "rateLimited"
-      } : 413 === ee.httpCode || 400 === ee.httpCode ? {
+      } : 413 === rr.httpCode || 400 === rr.httpCode ? {
         ok: !1,
         reason: "refused",
         refusal: "invalid"
@@ -3453,94 +3453,94 @@ export const modules = {
       }
     }
 
-    function dE(ee) {
-      return (0, Xe.postJsonWithMetricsCookiesAndJsonResponse)(`${LM.clientSideServerUrls.indexUrl}/index/player-report/submit`, ee, {
+    function eK(rr) {
+      return (0, nr.postJsonWithMetricsCookiesAndJsonResponse)(`${PL.clientSideServerUrls.indexUrl}/index/player-report/submit`, rr, {
         retries: 0
       })
     }
-    async function mE(ee) {
+    async function ZK(rr) {
       try {
-        if (!1 === PE || BE) return {
+        if (!1 === sK || KK) return {
           ok: !1,
           reason: "disabled"
         };
-        const Pe = {
-            ...ee,
-            text: ee.text.trim(),
-            files: [...ee.files]
+        const tr = {
+            ...rr,
+            text: rr.text.trim(),
+            files: [...rr.files]
           },
-          Be = function(ee, Me) {
+          pr = function(rr, Lr) {
             let {
-              kind: Pe,
-              category: Be,
-              severity: fe,
-              text: Ee,
-              files: Ne
-            } = ee;
-            if (!(Pe in nf)) return "invalid";
-            if (!nf[Pe].includes(Be)) return "badCategory";
-            if ("bug" === Pe && (void 0 === fe || !Af.includes(fe))) return "badSeverity";
-            if (Ee.length < Me.minTextLength) return "textTooShort";
-            if (Ee.length > Me.maxTextLength) return "textTooLong";
-            if (Ne.length > Me.maxFiles) return "tooManyAttachments";
-            for (const Qe of Ne) {
-              if (!Me.contentTypes.includes(Qe.type)) return "attachmentTypeNotAllowed";
-              if (Qe.size < 1) return "invalid";
-              if (Qe.size > Me.maxFileBytes) return "attachmentTooLarge"
+              kind: tr,
+              category: pr,
+              severity: sr,
+              text: Kr,
+              files: Cr
+            } = rr;
+            if (!(tr in Es)) return "invalid";
+            if (!Es[tr].includes(pr)) return "badCategory";
+            if ("bug" === tr && (void 0 === sr || !Ys.includes(sr))) return "badSeverity";
+            if (Kr.length < Lr.minTextLength) return "textTooShort";
+            if (Kr.length > Lr.maxTextLength) return "textTooLong";
+            if (Cr.length > Lr.maxFiles) return "tooManyAttachments";
+            for (const br of Cr) {
+              if (!Lr.contentTypes.includes(br.type)) return "attachmentTypeNotAllowed";
+              if (br.size < 1) return "invalid";
+              if (br.size > Lr.maxFileBytes) return "attachmentTooLarge"
             }
             return null
-          }(Pe, KE());
-        if (null !== Be) return {
+          }(tr, qK());
+        if (null !== pr) return {
           ok: !1,
           reason: "refused",
-          refusal: Be
+          refusal: pr
         };
-        const fe = Pe.files.map((ee => ({
-            contentType: ee.type,
-            byteLength: ee.size
+        const sr = tr.files.map((rr => ({
+            contentType: rr.type,
+            byteLength: rr.size
           }))),
-          Ee = await tf(Pe.game).catch((ee => (console.warn("A player report's context couldn't be read", ee), {}))),
-          Ne = {
-            kind: Pe.kind,
-            category: Pe.category,
-            text: Pe.text,
-            attachments: fe,
-            context: Ee
+          Kr = await LK(tr.game).catch((rr => (console.warn("A player report's context couldn't be read", rr), {}))),
+          Cr = {
+            kind: tr.kind,
+            category: tr.category,
+            text: tr.text,
+            attachments: sr,
+            context: Kr
           };
-        let Qe;
-        "bug" === Pe.kind && (Ne.severity = Pe.severity);
+        let br;
+        "bug" === tr.kind && (Cr.severity = tr.severity);
         try {
-          Qe = await async function(ee) {
-            const Me = Cf(ee);
+          br = await async function(rr) {
+            const Lr = ds(rr);
             try {
-              return await dE(Me)
-            } catch (Pe) {
-              const Be = Cf(ee, 0);
-              if (!(Pe instanceof lf.e) || 413 !== Pe.httpCode || JSON.stringify(Be) === JSON.stringify(Me)) throw Pe;
-              return await dE(Be)
+              return await eK(Lr)
+            } catch (tr) {
+              const pr = ds(rr, 0);
+              if (!(tr instanceof Ws.d) || 413 !== tr.httpCode || JSON.stringify(pr) === JSON.stringify(Lr)) throw tr;
+              return await eK(pr)
             }
-          }(Ne)
-        } catch (Me) {
-          return iE(Me)
+          }(Cr)
+        } catch (Lr) {
+          return aK(Lr)
         }
-        const Fe = !0 === Qe.attachmentsRefused,
-          ge = Fe ? [] : await kE(Array.isArray(Qe.uploads) ? Qe.uploads : [], Pe.files);
+        const kr = !0 === br.attachmentsRefused,
+          Sr = kr ? [] : await BK(Array.isArray(br.uploads) ? br.uploads : [], tr.files);
         return {
           ok: !0,
-          reportId: String(Qe.reportId),
-          attachmentsFailed: ge.length,
-          attachmentsRefused: Fe
+          reportId: String(br.reportId),
+          attachmentsFailed: Sr.length,
+          attachmentsRefused: kr
         }
-      } catch (Pe) {
-        return console.warn("A player report couldn't be sent", Pe instanceof Error ? Pe.name : ""), {
+      } catch (tr) {
+        return console.warn("A player report couldn't be sent", tr instanceof Error ? tr.name : ""), {
           ok: !1,
           reason: "failed"
         }
       }
     }
-    var OE = Pe(1612),
-      RE = Pe(4410);
-    const uE = {
+    var vK = tr(1589),
+      wK = tr(4556);
+    const xK = {
       kind: "bug",
       categories: {
         bug: null,
@@ -3550,48 +3550,48 @@ export const modules = {
       text: "",
       game: ""
     };
-    let ZE = uE,
-      SE = null,
-      rE = 0;
+    let jK = xK,
+      gK = null,
+      cK = 0;
 
-    function IE() {
-      var ee;
-      const Me = Xe.userContextManager.peekCurrentUserContextOwner();
-      return null === Me ? null : null !== (ee = Me.signedInAccountId()) && void 0 !== ee ? ee : "guest"
+    function lK() {
+      var rr;
+      const Lr = nr.userContextManager.peekCurrentUserContextOwner();
+      return null === Lr ? null : null !== (rr = Lr.signedInAccountId()) && void 0 !== rr ? rr : "guest"
     }
 
-    function DE(ee, Me) {
-      return ee.kind === Me.kind && ee.categories.bug === Me.categories.bug && ee.categories.feedback === Me.categories.feedback && ee.severity === Me.severity && ee.text === Me.text && ee.game === Me.game
+    function fK(rr, Lr) {
+      return rr.kind === Lr.kind && rr.categories.bug === Lr.categories.bug && rr.categories.feedback === Lr.categories.feedback && rr.severity === Lr.severity && rr.text === Lr.text && rr.game === Lr.game
     }
 
-    function bE() {
-      const ee = IE();
-      return null !== ee && null !== SE && ee !== SE && nE(), {
-        opened: ZE,
-        owner: null !== ee && void 0 !== ee ? ee : SE,
-        confirmedSends: rE
+    function uK() {
+      const rr = lK();
+      return null !== rr && null !== gK && rr !== gK && EK(), {
+        opened: jK,
+        owner: null !== rr && void 0 !== rr ? rr : gK,
+        confirmedSends: cK
       }
     }
 
-    function vE(ee, Me) {
-      ZE = function(ee) {
+    function HK(rr, Lr) {
+      jK = function(rr) {
         let {
-          categories: Me,
-          text: Pe,
-          game: Be
-        } = ee;
-        return null === Me.bug && null === Me.feedback && "" === Pe && "" === Be
-      }(ee) ? uE : ee, SE = null !== Me && void 0 !== Me ? Me : IE()
+          categories: Lr,
+          text: tr,
+          game: pr
+        } = rr;
+        return null === Lr.bug && null === Lr.feedback && "" === tr && "" === pr
+      }(rr) ? xK : rr, gK = null !== Lr && void 0 !== Lr ? Lr : lK()
     }
 
-    function nE() {
-      ZE = uE, SE = null
+    function EK() {
+      jK = xK, gK = null
     }
-    const AE = {
+    const YK = {
         bug: "feedback:kindBug",
         feedback: "feedback:kindFeedback"
       },
-      aE = {
+      FK = {
         performance: "feedback:bugPerformance",
         connection: "feedback:bugConnection",
         gameplay: "feedback:bugGameplay",
@@ -3605,36 +3605,36 @@ export const modules = {
         social: "feedback:bugSocial",
         other: "feedback:other"
       },
-      oE = {
+      iK = {
         idea: "feedback:feedbackIdea",
         balance: "feedback:feedbackBalance",
         like: "feedback:feedbackLike",
         dislike: "feedback:feedbackDislike",
         other: "feedback:other"
       },
-      wE = {
+      nK = {
         minor: "feedback:severityMinor",
         moderate: "feedback:severityModerate",
         urgent: "feedback:severityUrgent"
       },
-      JE = {
+      DK = {
         bug: "feedback:describeBug",
         feedback: "feedback:describeFeedback"
       },
-      XE = 1048576;
+      TK = 1048576;
 
-    function lE(ee) {
-      return ee.contentTypes.some((ee => ee.startsWith("video/")))
+    function JK(rr) {
+      return rr.contentTypes.some((rr => rr.startsWith("video/")))
     }
 
-    function GE(ee) {
+    function WK(rr) {
       return {
-        min: String(ee.minTextLength),
-        max: String(ee.maxFiles),
-        size: String(Math.floor(ee.maxFileBytes / XE))
+        min: String(rr.minTextLength),
+        max: String(rr.maxFiles),
+        size: String(Math.floor(rr.maxFileBytes / TK))
       }
     }
-    const VE = {
+    const PK = {
       textTooShort: "feedback:tooShort",
       textTooLong: "feedback:invalid",
       badCategory: "feedback:invalid",
@@ -3645,11 +3645,11 @@ export const modules = {
       invalid: "feedback:invalid"
     };
 
-    function yE(ee, Me) {
-      return "attachmentTypeNotAllowed" !== ee || lE(Me) ? VE[ee] : "feedback:fileTypeImages"
+    function oK(rr, Lr) {
+      return "attachmentTypeNotAllowed" !== rr || JK(Lr) ? PK[rr] : "feedback:fileTypeImages"
     }
-    var LE = Pe(4574);
-    const CE = {
+    var OK = tr(4686);
+    const AK = {
       png: "image/png",
       jpg: "image/jpeg",
       jpeg: "image/jpeg",
@@ -3658,341 +3658,341 @@ export const modules = {
       webm: "video/webm"
     };
 
-    function WE(ee) {
-      var Me;
-      const Pe = null === (Me = /\.([a-z0-9]+)$/i.exec(ee.name)) || void 0 === Me ? void 0 : Me[1].toLowerCase(),
-        Be = "" === ee.type && void 0 !== Pe ? CE[Pe] : void 0;
-      return void 0 === Be ? ee : new File([ee], ee.name, {
-        type: Be,
-        lastModified: ee.lastModified
+    function dK(rr) {
+      var Lr;
+      const tr = null === (Lr = /\.([a-z0-9]+)$/i.exec(rr.name)) || void 0 === Lr ? void 0 : Lr[1].toLowerCase(),
+        pr = "" === rr.type && void 0 !== tr ? AK[tr] : void 0;
+      return void 0 === pr ? rr : new File([rr], rr.name, {
+        type: pr,
+        lastModified: rr.lastModified
       })
     }
 
-    function YE(ee, Me) {
-      return ee.contentTypes.some((ee => ee === Me))
+    function IK(rr, Lr) {
+      return rr.contentTypes.some((rr => rr === Lr))
     }
 
-    function TE(ee) {
+    function XK(rr) {
       let {
-        files: Me,
-        onChange: Pe,
-        limits: fe,
-        disabled: Ee
-      } = ee;
+        files: Lr,
+        onChange: tr,
+        limits: sr,
+        disabled: Kr
+      } = rr;
       const {
-        t: Ne
-      } = (0, Fe.A)(), ge = (0, Be.useRef)(null), [Ke, ie] = (0, Be.useState)(null), de = GE(fe);
-      return (0, ke.jsxs)("div", {
+        t: Cr
+      } = (0, kr.z)(), Sr = (0, pr.useRef)(null), [Nr, qr] = (0, pr.useState)(null), Br = WK(sr);
+      return (0, yr.jsxs)("div", {
         className: "PlayerFeedbackAttachments",
-        children: [(0, ke.jsxs)("div", {
+        children: [(0, yr.jsxs)("div", {
           className: "PlayerFeedbackAttachRow",
-          children: [(0, ke.jsxs)("div", {
+          children: [(0, yr.jsxs)("div", {
             className: "PlayerFeedbackHint",
-            children: [lE(fe) && Ne("feedback:attachHintClips", de), !lE(fe) && Ne("feedback:attachHintImages", de)]
-          }), (0, ke.jsx)("input", {
-            ref: ge,
+            children: [JK(sr) && Cr("feedback:attachHintClips", Br), !JK(sr) && Cr("feedback:attachHintImages", Br)]
+          }), (0, yr.jsx)("input", {
+            ref: Sr,
             type: "file",
-            accept: fe.contentTypes.join(","),
+            accept: sr.contentTypes.join(","),
             multiple: !0,
             hidden: !0,
-            onChange: ee => {
-              var Be;
-              const Ee = Array.from(null !== (Be = ee.target.files) && void 0 !== Be ? Be : []);
-              ee.target.value = "";
-              const Ne = function(ee, Me, Pe) {
-                const Be = [...ee];
-                let fe = null;
-                for (const Ee of Me.map(WE)) {
-                  let ee = null;
-                  YE(Pe, Ee.type) ? 0 === Ee.size ? ee = "invalid" : Ee.size > Pe.maxFileBytes ? ee = "attachmentTooLarge" : Be.length >= Pe.maxFiles && (ee = "tooManyAttachments") : ee = "attachmentTypeNotAllowed", null === ee ? Be.push(Ee) : fe ??= ee
+            onChange: rr => {
+              var pr;
+              const Kr = Array.from(null !== (pr = rr.target.files) && void 0 !== pr ? pr : []);
+              rr.target.value = "";
+              const Cr = function(rr, Lr, tr) {
+                const pr = [...rr];
+                let sr = null;
+                for (const Kr of Lr.map(dK)) {
+                  let rr = null;
+                  IK(tr, Kr.type) ? 0 === Kr.size ? rr = "invalid" : Kr.size > tr.maxFileBytes ? rr = "attachmentTooLarge" : pr.length >= tr.maxFiles && (rr = "tooManyAttachments") : rr = "attachmentTypeNotAllowed", null === rr ? pr.push(Kr) : sr ??= rr
                 }
                 return {
-                  files: Be,
-                  refusal: fe
+                  files: pr,
+                  refusal: sr
                 }
-              }(Me, Ee, fe);
-              ie(Ne.refusal), Pe(Ne.files)
+              }(Lr, Kr, sr);
+              qr(Cr.refusal), tr(Cr.files)
             }
-          }), (0, ke.jsx)(Ue.h, {
+          }), (0, yr.jsx)(Rr.d, {
             className: "PlayerFeedbackAttachButton",
-            disabled: Ee || Me.length >= fe.maxFiles,
+            disabled: Kr || Lr.length >= sr.maxFiles,
             padMouseOnly: !0,
             onClick: () => {
-              (0, LE.g)(ge.current)
+              (0, OK.f)(Sr.current)
             },
-            children: Ne("feedback:attach")
+            children: Cr("feedback:attach")
           })]
-        }), Me.length > 0 && (0, ke.jsx)("ul", {
+        }), Lr.length > 0 && (0, yr.jsx)("ul", {
           className: "PlayerFeedbackFiles",
           "data-replay-redact": !0,
-          children: Me.map(((ee, Be) => {
-            return (0, ke.jsxs)("li", {
+          children: Lr.map(((rr, pr) => {
+            return (0, yr.jsxs)("li", {
               className: "PlayerFeedbackFile",
-              children: [(0, ke.jsx)("span", {
+              children: [(0, yr.jsx)("span", {
                 className: "PlayerFeedbackFileName",
-                children: ee.name
-              }), (0, ke.jsx)("span", {
+                children: rr.name
+              }), (0, yr.jsx)("span", {
                 className: "PlayerFeedbackFileSize",
-                children: (fe = ee.size, fe >= XE ? `${(fe/XE).toFixed(1)} MB` : `${Math.max(1,Math.round(fe/1024))} KB`)
-              }), (0, ke.jsx)("button", {
+                children: (sr = rr.size, sr >= TK ? `${(sr/TK).toFixed(1)} MB` : `${Math.max(1,Math.round(sr/1024))} KB`)
+              }), (0, yr.jsx)("button", {
                 type: "button",
                 className: "PlayerFeedbackFileRemove",
-                "aria-label": Ne("feedback:removeFile", {
-                  name: ee.name
+                "aria-label": Cr("feedback:removeFile", {
+                  name: rr.name
                 }),
                 onClick: () => {
-                  ie(null), Pe(Me.filter(((ee, Me) => Me !== Be)))
+                  qr(null), tr(Lr.filter(((rr, Lr) => Lr !== pr)))
                 },
-                children: (0, ke.jsx)(Qe.c, {
+                children: (0, yr.jsx)(br.d, {
                   name: "xmark"
                 })
               })]
-            }, `${Be}:${ee.name}`);
-            var fe
+            }, `${pr}:${rr.name}`);
+            var sr
           }))
-        }), null !== Ke && (0, ke.jsx)("div", {
+        }), null !== Nr && (0, yr.jsx)("div", {
           className: "PlayerFeedbackFileRefusal",
           role: "alert",
-          children: Ne(yE(Ke, fe), de)
+          children: Cr(oK(Nr, sr), Br)
         })]
       })
     }
 
-    function xE(ee, Me) {
-      return ee.attachmentsRefused && Me > 0 ? "feedback:sentWithoutAttachments" : ee.attachmentsFailed > 0 ? "feedback:sentAttachmentFailed" : "feedback:sent"
+    function MK(rr, Lr) {
+      return rr.attachmentsRefused && Lr > 0 ? "feedback:sentWithoutAttachments" : rr.attachmentsFailed > 0 ? "feedback:sentAttachmentFailed" : "feedback:sent"
     }
 
-    function HE(ee) {
+    function hK(rr) {
       let {
-        close: Me
-      } = ee;
+        close: Lr
+      } = rr;
       const {
-        t: Pe
-      } = (0, Fe.A)(), {
-        gameState: fe
-      } = (0, ae.o)(["gameState"]), Ee = KE(), [Ne] = (0, Be.useState)(bE), {
-        opened: Qe
-      } = Ne, [ge, Ue] = (0, Be.useState)(Qe.kind), [Ke, ie] = (0, Be.useState)(Qe.categories), [de, me] = (0, Be.useState)(Qe.severity), [Oe, Re] = (0, Be.useState)(Qe.text), [ue, Ze] = (0, Be.useState)(Qe.game), [Se, Ie] = (0, Be.useState)([]), [De, be] = (0, Be.useState)(!1), [ne, Ae] = (0, Be.useState)(null), oe = (0, Be.useRef)(!0), we = (0, Be.useRef)(!1), Je = (0, Be.useRef)(Qe);
-      Je.current = {
-        kind: ge,
-        categories: Ke,
-        severity: de,
-        text: Oe,
-        game: ue
-      }, (0, Be.useEffect)((() => () => {
-        oe.current = !1, we.current || function(ee, Me) {
-          Me.confirmedSends !== rE && DE(ee, Me.opened) || vE(ee, Me.owner)
-        }(Je.current, Ne)
-      }), [Ne]);
-      const Xe = "bug" === ge,
-        le = Ke[ge],
-        Ge = Oe.trim(),
-        Ve = Ge.length >= Ee.minTextLength,
-        ye = null !== le && Ve && !De,
-        Le = "inGame" !== fe,
-        Ce = !(0, re.isMobileApp)(),
-        We = GE(Ee),
-        Ye = async () => {
-          if (null === le || !ye) return;
-          be(!0), Ae(null);
-          const ee = ue.trim(),
-            Pe = {
-              kind: ge,
-              category: le,
-              ...Xe ? {
-                severity: de
+        t: tr
+      } = (0, kr.z)(), {
+        gameState: sr
+      } = (0, Er.q)(["gameState"]), Kr = qK(), [Cr] = (0, pr.useState)(uK), {
+        opened: br
+      } = Cr, [Sr, Rr] = (0, pr.useState)(br.kind), [Nr, qr] = (0, pr.useState)(br.categories), [Br, ar] = (0, pr.useState)(br.severity), [er, Zr] = (0, pr.useState)(br.text), [vr, wr] = (0, pr.useState)(br.game), [xr, gr] = (0, pr.useState)([]), [cr, lr] = (0, pr.useState)(!1), [ur, Hr] = (0, pr.useState)(null), Yr = (0, pr.useRef)(!0), Fr = (0, pr.useRef)(!1), ir = (0, pr.useRef)(br);
+      ir.current = {
+        kind: Sr,
+        categories: Nr,
+        severity: Br,
+        text: er,
+        game: vr
+      }, (0, pr.useEffect)((() => () => {
+        Yr.current = !1, Fr.current || function(rr, Lr) {
+          Lr.confirmedSends !== cK && fK(rr, Lr.opened) || HK(rr, Lr.owner)
+        }(ir.current, Cr)
+      }), [Cr]);
+      const nr = "bug" === Sr,
+        Dr = Nr[Sr],
+        Tr = er.trim(),
+        Jr = Tr.length >= Kr.minTextLength,
+        Wr = null !== Dr && Jr && !cr,
+        Pr = "inGame" !== sr,
+        or = !(0, jr.isMobileApp)(),
+        Or = WK(Kr),
+        Ar = async () => {
+          if (null === Dr || !Wr) return;
+          lr(!0), Hr(null);
+          const rr = vr.trim(),
+            tr = {
+              kind: Sr,
+              category: Dr,
+              ...nr ? {
+                severity: Br
               } : {},
-              text: Ge,
-              files: Se,
-              ...Le && "" !== ee ? {
-                game: ee
+              text: Tr,
+              files: xr,
+              ...Pr && "" !== rr ? {
+                game: rr
               } : {}
             },
-            Be = Je.current;
-          let fe;
-          we.current = !0, vE(Be, Ne.owner);
+            pr = ir.current;
+          let sr;
+          Fr.current = !0, HK(pr, Cr.owner);
           try {
-            fe = await mE(Pe)
-          } catch (Fe) {
-            console.warn("The feedback form's report threw", Fe), fe = {
+            sr = await ZK(tr)
+          } catch (kr) {
+            console.warn("The feedback form's report threw", kr), sr = {
               ok: !1,
               reason: "failed"
             }
           }
-          if (!0 === fe.ok) return rE++, DE(ZE, Be) && nE(), SP.h.showMessage({
-            translationKey: xE(fe, Se.length)
-          }), void Me();
-          if (!oe.current) {
-            const ee = "disabled" === fe.reason ? "feedback:disabled" : function(ee) {
-              const Me = IE();
-              return DE(ZE, ee) && (null === Me || null === SE || Me === SE)
-            }(Be) ? "feedback:failedKept" : "feedback:failed";
-            return void SP.h.showMessage({
-              translationKey: ee
+          if (!0 === sr.ok) return cK++, fK(jK, pr) && EK(), jt.g.showMessage({
+            translationKey: MK(sr, xr.length)
+          }), void Lr();
+          if (!Yr.current) {
+            const rr = "disabled" === sr.reason ? "feedback:disabled" : function(rr) {
+              const Lr = lK();
+              return fK(jK, rr) && (null === Lr || null === gK || Lr === gK)
+            }(pr) ? "feedback:failedKept" : "feedback:failed";
+            return void jt.g.showMessage({
+              translationKey: rr
             })
           }
-          const Qe = function(ee, Me) {
-            switch (ee.reason) {
+          const br = function(rr, Lr) {
+            switch (rr.reason) {
               case "rateLimited":
                 return "feedback:rateLimited";
               case "disabled":
                 return "feedback:disabled";
               case "refused":
-                return yE(ee.refusal, Me);
+                return oK(rr.refusal, Lr);
               default:
                 return "feedback:failed"
             }
-          }(fe, Ee);
-          we.current = !1, be(!1), Ae(Qe)
-        }, Te = Xe ? bf.map((ee => ({
-          value: ee,
-          label: Pe(aE[ee])
-        }))) : vf.map((ee => ({
-          value: ee,
-          label: Pe(oE[ee])
+          }(sr, Kr);
+          Fr.current = !1, lr(!1), Hr(br)
+        }, dr = nr ? us.map((rr => ({
+          value: rr,
+          label: tr(FK[rr])
+        }))) : Hs.map((rr => ({
+          value: rr,
+          label: tr(iK[rr])
         })));
-      return (0, ke.jsxs)(OE.j, {
+      return (0, yr.jsxs)(vK.e, {
         className: "PlayerFeedbackForm",
         title: "feedback:title",
         confirm: {
           text: "feedback:send",
           onClick: () => {
-            Ye()
+            Ar()
           },
-          disabled: !ye,
-          loading: De
+          disabled: !Wr,
+          loading: cr
         },
         cancel: {
           text: "feedback:close",
-          onClick: Me
+          onClick: Lr
         },
         padStartsOn: "content",
-        children: [(0, ke.jsx)("fieldset", {
+        children: [(0, yr.jsx)("fieldset", {
           className: "PlayerFeedbackFieldset",
-          disabled: De,
-          children: (0, ke.jsxs)("div", {
+          disabled: cr,
+          children: (0, yr.jsxs)("div", {
             className: "PlayerFeedbackFields",
-            children: [(0, ke.jsx)("div", {
+            children: [(0, yr.jsx)("div", {
               className: "PlayerFeedbackRow",
-              children: (0, ke.jsx)(RE.d, {
+              children: (0, yr.jsx)(wK.b, {
                 className: "PlayerFeedbackKind",
-                ariaLabel: Pe("feedback:title"),
-                options: Df.map((ee => ({
-                  value: ee,
-                  label: Pe(AE[ee])
+                ariaLabel: tr("feedback:title"),
+                options: fs.map((rr => ({
+                  value: rr,
+                  label: tr(YK[rr])
                 }))),
-                value: ge,
-                onChange: Ue,
+                value: Sr,
+                onChange: Rr,
                 padTabs: "1"
               })
-            }), (0, ke.jsxs)("div", {
+            }), (0, yr.jsxs)("div", {
               className: "PlayerFeedbackRow",
-              children: [(0, ke.jsx)("div", {
+              children: [(0, yr.jsx)("div", {
                 className: "PlayerFeedbackLabel",
-                children: Pe("feedback:type")
-              }), (0, ke.jsx)(PP.c, {
-                options: Te,
-                value: null !== le && void 0 !== le ? le : "",
-                placeholder: Pe("feedback:chooseType"),
-                disabled: De,
+                children: tr("feedback:type")
+              }), (0, yr.jsx)(tt.b, {
+                options: dr,
+                value: null !== Dr && void 0 !== Dr ? Dr : "",
+                placeholder: tr("feedback:chooseType"),
+                disabled: cr,
                 revealOnOpen: !0,
                 keyboard: !0,
-                onChange: ee => {
-                  ie(Xe ? {
-                    ...Ke,
-                    bug: ee.value
+                onChange: rr => {
+                  qr(nr ? {
+                    ...Nr,
+                    bug: rr.value
                   } : {
-                    ...Ke,
-                    feedback: ee.value
+                    ...Nr,
+                    feedback: rr.value
                   })
                 }
-              }, ge)]
-            }), Xe && (0, ke.jsxs)("div", {
+              }, Sr)]
+            }), nr && (0, yr.jsxs)("div", {
               className: "PlayerFeedbackRow",
-              children: [(0, ke.jsx)("div", {
+              children: [(0, yr.jsx)("div", {
                 className: "PlayerFeedbackLabel",
-                children: Pe("feedback:howBad")
-              }), (0, ke.jsx)(RE.d, {
+                children: tr("feedback:howBad")
+              }), (0, yr.jsx)(wK.b, {
                 className: "PlayerFeedbackSeverity",
-                ariaLabel: Pe("feedback:howBad"),
-                options: Af.map((ee => ({
-                  value: ee,
-                  label: Pe(wE[ee])
+                ariaLabel: tr("feedback:howBad"),
+                options: Ys.map((rr => ({
+                  value: rr,
+                  label: tr(nK[rr])
                 }))),
-                value: de,
-                onChange: me
+                value: Br,
+                onChange: ar
               })]
-            }), Le && (0, ke.jsxs)("div", {
+            }), Pr && (0, yr.jsxs)("div", {
               className: "PlayerFeedbackRow",
-              children: [(0, ke.jsx)("div", {
+              children: [(0, yr.jsx)("div", {
                 className: "PlayerFeedbackLabel",
-                children: Pe("general:game")
-              }), (0, ke.jsx)(ve.d, {
+                children: tr("general:game")
+              }), (0, yr.jsx)(fr.b, {
                 className: "PlayerFeedbackGame",
                 maxLength: 40,
-                defaultValue: Qe.game,
-                placeholderText: Pe("feedback:gamePlaceholder"),
-                ariaLabel: Pe("feedback:gamePlaceholder"),
-                onValueChange: Ze
+                defaultValue: br.game,
+                placeholderText: tr("feedback:gamePlaceholder"),
+                ariaLabel: tr("feedback:gamePlaceholder"),
+                onValueChange: wr
               })]
-            }), (0, ke.jsx)(ve.d, {
+            }), (0, yr.jsx)(fr.b, {
               className: "PlayerFeedbackText",
               useTextarea: !0,
-              maxLength: Ee.maxTextLength,
-              defaultValue: Qe.text,
-              placeholderText: Pe(JE[ge]),
-              ariaLabel: Pe(JE[ge]),
-              onValueChange: Re
-            }), (0, ke.jsxs)("div", {
+              maxLength: Kr.maxTextLength,
+              defaultValue: br.text,
+              placeholderText: tr(DK[Sr]),
+              ariaLabel: tr(DK[Sr]),
+              onValueChange: Zr
+            }), (0, yr.jsxs)("div", {
               className: "PlayerFeedbackUnderText",
-              children: [(0, ke.jsxs)("div", {
+              children: [(0, yr.jsxs)("div", {
                 className: "PlayerFeedbackHint",
-                children: [!Ve && Pe("feedback:tooShort", We), Ve && null === le && Pe("feedback:chooseTypeToSend")]
-              }), (0, ke.jsx)("div", {
+                children: [!Jr && tr("feedback:tooShort", Or), Jr && null === Dr && tr("feedback:chooseTypeToSend")]
+              }), (0, yr.jsx)("div", {
                 className: "PlayerFeedbackCount",
-                children: `${Oe.length} / ${Ee.maxTextLength}`
+                children: `${er.length} / ${Kr.maxTextLength}`
               })]
-            }), Ce && (0, ke.jsx)(TE, {
-              files: Se,
-              onChange: Ie,
-              limits: Ee,
-              disabled: De
-            }), Xe && (0, ke.jsx)("div", {
+            }), or && (0, yr.jsx)(XK, {
+              files: xr,
+              onChange: gr,
+              limits: Kr,
+              disabled: cr
+            }), nr && (0, yr.jsx)("div", {
               className: "PlayerFeedbackHint",
-              children: Pe("feedback:playerReportNote")
+              children: tr("feedback:playerReportNote")
             })]
           })
-        }), null !== ne && (0, ke.jsx)("div", {
+        }), null !== ur && (0, yr.jsx)("div", {
           className: "PlayerFeedbackError",
           role: "alert",
-          children: Pe(ne, We)
+          children: tr(ur, Or)
         })]
       })
     }
 
-    function qE() {
-      const [ee, Me] = (0, Be.useState)(gE);
-      return (0, Be.useEffect)((() => {
-        const ee = () => {
-          Me(gE())
+    function mK() {
+      const [rr, Lr] = (0, pr.useState)(NK);
+      return (0, pr.useEffect)((() => {
+        const rr = () => {
+          Lr(NK())
         };
-        return ee(), Pe = ee, NE.add(Pe), () => {
-          NE.delete(Pe)
+        return rr(), tr = rr, kK.add(tr), () => {
+          kK.delete(tr)
         };
-        var Pe
-      }), []), ee
+        var tr
+      }), []), rr
     }
 
-    function zE() {
+    function GK() {
       ! function() {
         try {
-          If = rf()
-        } catch (ee) {
-          If = null, console.warn("The player report's viewport wasn't read", ee)
+          ls = cs()
+        } catch (rr) {
+          ls = null, console.warn("The player report's viewport wasn't read", rr)
         }
-      }(), OM.NotificationProvider.showCustomPopup({
-        body: ee => (0, ke.jsx)(HE, {
-          close: ee
+      }(), eL.NotificationProvider.showCustomPopup({
+        body: rr => (0, yr.jsx)(hK, {
+          close: rr
         }),
         middleScreenPopupClassName: "PlayerFeedbackPopup",
         disableExitButton: !0,
@@ -4001,374 +4001,374 @@ export const modules = {
         unlockPointerKey: "playerFeedbackForm"
       })
     }
-    const pE = (0, Be.lazy)((() => Pe.e(320).then((() => Pe(43861))).then((ee => ({
-        default: ee.BloxdInformation
+    const QK = (0, pr.lazy)((() => tr.e(321).then((() => tr(43648))).then((rr => ({
+        default: rr.BloxdInformation
       }))))),
-      cE = (0, Be.lazy)(Bf);
+      VK = (0, pr.lazy)(Ks);
 
-    function jE(ee) {
-      return ee ? "general" : "account"
+    function zK(rr) {
+      return rr ? "general" : "account"
     }
-    const sE = new Map,
-      hE = (0, Be.memo)((function(ee) {
+    const UK = new Map,
+      rC = (0, pr.memo)((function(rr) {
         let {
-          show: Me,
-          setBeforeResumeCallback: Pe
-        } = ee;
-        (0, Se.c)();
+          show: Lr,
+          setBeforeResumeCallback: tr
+        } = rr;
+        (0, xr.d)();
         const {
-          gameState: fe,
-          openSettingsCategory: Ee
-        } = (0, ae.o)(["gameState", "openSettingsCategory"]), {
-          userContext: Ne
-        } = (0, ue.c)(), {
-          t: ge
-        } = (0, Fe.A)(), Ke = (0, Re.c)(), ie = function() {
-          if (qE()) return {
+          gameState: sr,
+          openSettingsCategory: Kr
+        } = (0, Er.q)(["gameState", "openSettingsCategory"]), {
+          userContext: Cr
+        } = (0, vr.b)(), {
+          t: Sr
+        } = (0, kr.z)(), Nr = (0, Zr.c)(), qr = function() {
+          if (mK()) return {
             faIcon: "bug",
             title: "feedback:entry",
-            onClick: zE,
+            onClick: GK,
             padDestructive: !1
           }
-        }(), de = (0, Ze.k)("minChunkAddDist"), me = "inGame" === fe, [ve, ne] = (0, Be.useState)(jE(me)), [Ae, oe] = (0, Be.useState)(null), [Xe, le] = (0, Be.useState)([]), Ge = (0, Be.useRef)(function() {
-          const ee = new Date,
-            Me = 6 * (ee.getMonth() + ee.getDate()) % WM.A.length;
-          return [...WM.A, ...WM.A].slice(Me, Me + 6)
-        }()), Ve = (0, Be.useRef)(null), ye = (0, Be.useRef)(null), Le = (0, kP.i)(pB.j, (0, pB.b)()), Ce = Object.keys(Pf).filter((ee => {
-          switch (ee) {
+        }(), Br = (0, wr.g)("minChunkAddDist"), ar = "inGame" === sr, [fr, ur] = (0, pr.useState)(zK(ar)), [Hr, Yr] = (0, pr.useState)(null), [nr, Dr] = (0, pr.useState)([]), Tr = (0, pr.useRef)(function() {
+          const rr = new Date,
+            Lr = 6 * (rr.getMonth() + rr.getDate()) % OL.v.length;
+          return [...OL.v, ...OL.v].slice(Lr, Lr + 6)
+        }()), Jr = (0, pr.useRef)(null), Wr = (0, pr.useRef)(null), Pr = (0, yt.g)(Qp.h, (0, Qp.d)()), or = Object.keys(ss).filter((rr => {
+          switch (rr) {
             case "replayViewer":
-              return me;
+              return ar;
             case "developerTools":
-              return Ne.playerHasRank("developer") || !1;
+              return Cr.playerHasRank("developer") || !1;
             case "texturePack":
-              return re.featureFlags.settings.canChangeTexturePack;
-            case "rd":
-              return re.featureFlags.settings.canUseShaderPacks;
+              return jr.featureFlags.settings.canChangeTexturePack;
+            case "FB":
+              return jr.featureFlags.settings.canUseShaderPacks;
             case "notifications":
-              return re.featureFlags.useSocialFeatures || null !== Ne.dailyDrop;
+              return jr.featureFlags.useSocialFeatures || null !== Cr.dailyDrop;
             case "alternativeDomains":
-              return "crazygames" !== Je.siteUsed;
+              return "crazygames" !== ir.siteUsed;
             case "controller":
-              return re.featureFlags.useControllerSupport && (Le || "controller" === ve);
+              return jr.featureFlags.useControllerSupport && (Pr || "controller" === fr);
             default:
               return !0
           }
         }));
-        (0, kP.h)("toggleFullCoordinateOverlay", (() => {
-          const ee = pP("showCoordinates") && pP("showChunkCoordinates") && pP("showFPS");
-          cP("showCoordinates", !ee), cP("showChunkCoordinates", !ee), cP("showFPS", !ee), Ke()
-        })), (0, kP.h)("updatedChunkLoadDist", (() => {
-          Ke()
-        })), (0, Be.useEffect)((() => {
-          if (oe(null), null === ae.d.get("openSettingsCategory")) {
-            const ee = (0, Ef.j)() ? sE.get(me) : void 0;
-            ne(ee && Ce.includes(ee) ? ee : jE(me))
+        (0, yt.d)("toggleFullCoordinateOverlay", (() => {
+          const rr = Gt("showCoordinates") && Gt("showChunkCoordinates") && Gt("showFPS");
+          Qt("showCoordinates", !rr), Qt("showChunkCoordinates", !rr), Qt("showFPS", !rr), Nr()
+        })), (0, yt.d)("updatedChunkLoadDist", (() => {
+          Nr()
+        })), (0, pr.useEffect)((() => {
+          if (Yr(null), null === Er.d.get("openSettingsCategory")) {
+            const rr = (0, bs.j)() ? UK.get(ar) : void 0;
+            ur(rr && or.includes(rr) ? rr : zK(ar))
           }
-        }), [Me]), (0, Be.useEffect)((() => {
-          if (Me && ye.current) return function(ee) {
-            if (Ff) return () => {};
-            let Me = null,
-              Pe = null;
-            const Be = () => {
-                var ee;
-                null !== Pe && (clearTimeout(Pe), Pe = null), null === (ee = Me) || void 0 === ee || ee.disconnect(), Me = null
+        }), [Lr]), (0, pr.useEffect)((() => {
+          if (Lr && Wr.current) return function(rr) {
+            if (Rs) return () => {};
+            let Lr = null,
+              tr = null;
+            const pr = () => {
+                var rr;
+                null !== tr && (clearTimeout(tr), tr = null), null === (rr = Lr) || void 0 === rr || rr.disconnect(), Lr = null
               },
-              fe = () => {
-                const Me = kf(ee);
-                null !== Me && (Ff = !0, Be(), (0, nM.reportAnalyticsClick)({
+              sr = () => {
+                const Lr = Bs(rr);
+                null !== Lr && (Rs = !0, pr(), (0, uL.reportAnalyticsClick)({
                   id: "settings.unknown_tab_seen",
-                  value: Rf(window.location.hostname, Of(Me))
+                  value: vs(window.location.hostname, Zs(Lr))
                 }))
               };
-            return Pe = setTimeout((() => {
-              Pe = null, fe(), Ff || (Me = new MutationObserver(fe), Me.observe(ee, {
+            return tr = setTimeout((() => {
+              tr = null, sr(), Rs || (Lr = new MutationObserver(sr), Lr.observe(rr, {
                 childList: !0,
                 subtree: !0
               }))
-            }), 2e3), Be
-          }(ye.current)
-        }), [Me]), (0, Be.useEffect)((() => {
-          null !== Ee && (ne(Ee), sE.set(me, Ee), ae.d.set({
+            }), 2e3), pr
+          }(Wr.current)
+        }), [Lr]), (0, pr.useEffect)((() => {
+          null !== Kr && (ur(Kr), UK.set(ar, Kr), Er.d.set({
             openSettingsCategory: null
           }))
-        }), [Ee, me]), (0, Be.useLayoutEffect)((() => {
-          Ve.current && (Ve.current.scrollTop = 0)
-        }), [ve, Me]), (0, Be.useEffect)((() => {
-          "updateLog" === ve && (0, be.e)().then(le)
-        }), [ve]), (0, Be.useEffect)((() => {
-          if ((0, yP.M)(de)) return;
-          const [ee, Me] = (0, EB.e)(), [Pe, Be] = (0, wP.e)(de), fe = (0, Mf.f)(de[0], ee, Pe), Ee = (0, Mf.f)(de[1], Me, Be);
-          Ie.gameBridge.send("setChunkAddDistance", {
-            horizontal: fe,
-            vertical: Ee
+        }), [Kr, ar]), (0, pr.useLayoutEffect)((() => {
+          Jr.current && (Jr.current.scrollTop = 0)
+        }), [fr, Lr]), (0, pr.useEffect)((() => {
+          "updateLog" === fr && (0, lr.c)().then(Dr)
+        }), [fr]), (0, pr.useEffect)((() => {
+          if ((0, Pt.R)(Br)) return;
+          const [rr, Lr] = (0, Cp.g)(), [tr, pr] = (0, it.c)(Br), sr = (0, ps.g)(Br[0], rr, tr), Kr = (0, ps.g)(Br[1], Lr, pr);
+          gr.gameBridge.send("setChunkAddDistance", {
+            horizontal: sr,
+            vertical: Kr
           })
-        }), [de]);
-        const We = (0, Be.useCallback)((async () => {
-          Ae && (await Ae(), oe(null))
-        }), [Ae]);
+        }), [Br]);
+        const Or = (0, pr.useCallback)((async () => {
+          Hr && (await Hr(), Yr(null))
+        }), [Hr]);
 
-        function Ye() {
-          ae.d.set({
+        function Ar() {
+          Er.d.set({
             openEverythingMenuName: null
           })
         }
-        return (0, Be.useEffect)((() => {
-          Pe((() => We))
-        }), [We, Pe]), (0, ke.jsxs)("div", {
+        return (0, pr.useEffect)((() => {
+          tr((() => Or))
+        }), [Or, tr]), (0, yr.jsxs)("div", {
           className: "SettingsMenu Menu",
-          style: Me ? {} : {
+          style: Lr ? {} : {
             display: "none"
           },
-          children: [(0, ke.jsx)(Oe, {
-            columnRef: ye,
-            shown: Me,
-            items: Ce.map((ee => {
-              const Me = Pf[ee].icon;
+          children: [(0, yr.jsx)(er, {
+            columnRef: Wr,
+            shown: Lr,
+            items: or.map((rr => {
+              const Lr = ss[rr].icon;
               return {
-                id: ee,
-                faIcon: "string" === typeof Me ? Me : void 0,
-                iconElement: "string" === typeof Me ? void 0 : (0, ke.jsx)(Me, {}),
-                title: ge(Pf[ee].displayName),
+                id: rr,
+                faIcon: "string" === typeof Lr ? Lr : void 0,
+                iconElement: "string" === typeof Lr ? void 0 : (0, yr.jsx)(Lr, {}),
+                title: Sr(ss[rr].displayName),
                 redDot: !1
               }
             })),
-            link: ie,
-            selectedItemId: ve,
-            onClick: ee => {
-              !async function(ee) {
-                await We(), ne(ee), sE.set(me, ee)
-              }(ee)
+            link: qr,
+            selectedItemId: fr,
+            onClick: rr => {
+              !async function(rr) {
+                await Or(), ur(rr), UK.set(ar, rr)
+              }(rr)
             }
-          }), (0, ke.jsxs)("div", {
-            ref: Ve,
+          }), (0, yr.jsxs)("div", {
+            ref: Jr,
             className: "MenuBody SettingsMenuRight",
-            children: ["account" === ve && (0, ke.jsx)(tM, {
-              showing: Me,
-              inGame: me
-            }), "general" === ve && (0, ke.jsx)(gP, {
-              inGame: me
-            }), "audio" === ve && (0, ke.jsx)(UP, {}), "notifications" === ve && (0, ke.jsx)(oP, {}), "graphics" === ve && (0, ke.jsx)(fB, {
-              minChunkAddDist: null !== de && void 0 !== de ? de : [2, 2],
-              getValue: pP,
-              onChange: cP,
-              setApplySettingsCallback: oe
-            }), "controls" === ve && (0, ke.jsx)(NB.g, {}), "crosshair" === ve && (0, ke.jsx)(qB, {
-              showing: Me
-            }), "controller" === ve && re.featureFlags.useControllerSupport && (0, ke.jsx)(zB.e, {}), re.featureFlags.settings.canChangeTexturePack && "texturePack" === ve && (0, ke.jsx)(cB.e, {
-              setApplySettingsCallback: oe
-            }), re.featureFlags.settings.canUseShaderPacks && "rd" === ve && (0, ke.jsx)(Be.Suspense, {
+            children: ["account" === fr && (0, yr.jsx)(UL, {
+              showing: Lr,
+              inGame: ar
+            }), "general" === fr && (0, yr.jsx)(St, {
+              inGame: ar
+            }), "audio" === fr && (0, yr.jsx)(Rt, {}), "notifications" === fr && (0, yr.jsx)(Ft, {}), "graphics" === fr && (0, yr.jsx)(Kp, {
+              minChunkAddDist: null !== Br && void 0 !== Br ? Br : [2, 2],
+              getValue: Gt,
+              onChange: Qt,
+              setApplySettingsCallback: Yr
+            }), "controls" === fr && (0, yr.jsx)(bp.e, {}), "crosshair" === fr && (0, yr.jsx)(mp, {
+              showing: Lr
+            }), "controller" === fr && jr.featureFlags.useControllerSupport && (0, yr.jsx)(Gp.c, {}), jr.featureFlags.settings.canChangeTexturePack && "texturePack" === fr && (0, yr.jsx)(Vp.c, {
+              setApplySettingsCallback: Yr
+            }), jr.featureFlags.settings.canUseShaderPacks && "FB" === fr && (0, yr.jsx)(pr.Suspense, {
               fallback: null,
-              children: (0, ke.jsx)(cE, {
-                setApplySettingsCallback: oe
+              children: (0, yr.jsx)(VK, {
+                setApplySettingsCallback: Yr
               })
-            }), "updateLog" === ve && (0, ke.jsx)("div", {
+            }), "updateLog" === fr && (0, yr.jsx)("div", {
               className: "SettingsMenuRightInner",
-              children: (0, ke.jsx)("div", {
+              children: (0, yr.jsx)("div", {
                 className: "UpdateLogsContainer",
-                children: Xe.map(((ee, Me) => (0, ke.jsx)(De.d, {
-                  updateLog: ee,
-                  index: Me,
-                  close: Ye
-                }, Me)))
+                children: nr.map(((rr, Lr) => (0, yr.jsx)(cr.d, {
+                  updateLog: rr,
+                  index: Lr,
+                  close: Ar
+                }, Lr)))
               })
-            }), "information" === ve && (0, ke.jsx)("div", {
+            }), "information" === fr && (0, yr.jsx)("div", {
               className: "SettingsMenuRightInner",
-              children: (0, ke.jsx)(Be.Suspense, {
+              children: (0, yr.jsx)(pr.Suspense, {
                 fallback: null,
-                children: (0, ke.jsx)(pE, {})
+                children: (0, yr.jsx)(QK, {})
               })
-            }), "alternativeDomains" === ve && (0, ke.jsxs)("div", {
+            }), "alternativeDomains" === fr && (0, yr.jsxs)("div", {
               className: "SettingsMenuRightInner",
-              children: [(0, ke.jsx)("div", {
+              children: [(0, yr.jsx)("div", {
                 className: "AlternativeDomainsTitle",
-                children: ge("settingsMenu:unblockedDomainsDescription")
-              }), (0, ke.jsx)("div", {
+                children: Sr("settingsMenu:unblockedDomainsDescription")
+              }), (0, yr.jsx)("div", {
                 className: "AlternativeDomainsList",
-                children: Ge.current.map((ee => (0, ke.jsxs)(Ue.h, {
+                children: Tr.current.map((rr => (0, yr.jsxs)(Rr.d, {
                   onClick: () => {
-                    window.open(`https://${ee}`)
+                    window.open(`https://${rr}`)
                   },
-                  children: [(0, ke.jsx)(Qe.c, {
+                  children: [(0, yr.jsx)(br.d, {
                     name: "arrow-up-right-from-square"
-                  }), " ", ee]
-                }, ee)))
+                  }), " ", rr]
+                }, rr)))
               })]
-            }), "replayViewer" === ve && (0, ke.jsx)(ef, {}), "developerTools" === ve && (0, ke.jsx)("div", {
+            }), "replayViewer" === fr && (0, yr.jsx)(ts, {}), "developerTools" === fr && (0, yr.jsx)("div", {
               className: "SettingsMenuRightInner",
-              children: (0, ke.jsx)(we, {
-                setApplySettingsCallback: oe
+              children: (0, yr.jsx)(Fr, {
+                setApplySettingsCallback: Yr
               })
-            }), null !== Ae && (0, ke.jsx)("div", {
+            }), null !== Hr && (0, yr.jsx)("div", {
               className: "SettingsMenuRightFooter",
-              children: (0, ke.jsx)(Ue.h, {
+              children: (0, yr.jsx)(Rr.d, {
                 className: "SettingsMenuRightFooterButton",
-                onClick: We,
-                children: ge("general:apply")
+                onClick: Or,
+                children: Sr("general:apply")
               })
             })]
           })]
         })
       }));
-    var tE = Pe(3839),
-      eN = Pe(1826),
-      MN = Pe(3239),
-      PN = Pe(5285);
-    const BN = (0, Be.lazy)((() => Promise.resolve().then((() => Pe(5678))).then((ee => (ee.needGameClientAfterPaint(), (0, tE.d)((ee => ee.loadCharacterCustomisationUI()), (ee => ee.CharacterCustomisationUI))))))),
-      fN = "openCustomisationTab";
+    var LC = tr(3961),
+      tC = tr(1793),
+      pC = tr(3293),
+      sC = tr(5423);
+    const KC = (0, pr.lazy)((() => Promise.resolve().then((() => tr(5848))).then((rr => (rr.needGameClientAfterPaint(), (0, LC.c)((rr => rr.loadCharacterCustomisationUI()), (rr => rr.CharacterCustomisationUI))))))),
+      CC = "openCustomisationTab";
 
-    function EN(ee) {
-      var Me, Pe, fe;
+    function bC(rr) {
+      var Lr, tr, sr;
       let {
-        show: Ee
-      } = ee;
+        show: Kr
+      } = rr;
       const {
-        userContext: Ne
-      } = (0, ue.c)(), Qe = (0, je.usePurchasesAllowed)(), Fe = (0, Be.useRef)(null);
-      var ge, Ue;
-      Ne !== Xe.NULL_USER_CONTEXT && (null === (Me = Fe.current) || void 0 === Me ? void 0 : Me.whamm) !== Ne.whamm && (Fe.current = {
-        whamm: Ne.whamm,
-        mountKey: (null !== (ge = null === (Ue = Fe.current) || void 0 === Ue ? void 0 : Ue.mountKey) && void 0 !== ge ? ge : -1) + 1
+        userContext: Cr
+      } = (0, vr.b)(), br = (0, Qr.usePurchasesAllowed)(), kr = (0, pr.useRef)(null);
+      var Sr, Rr;
+      Cr !== nr.NULL_USER_CONTEXT && (null === (Lr = kr.current) || void 0 === Lr ? void 0 : Lr.whamm) !== Cr.whamm && (kr.current = {
+        whamm: Cr.whamm,
+        mountKey: (null !== (Sr = null === (Rr = kr.current) || void 0 === Rr ? void 0 : Rr.mountKey) && void 0 !== Sr ? Sr : -1) + 1
       });
-      const [Ke, ie] = (0, Be.useState)("characters");
-      if ((0, kP.h)(fN, ie), !Ee) return null;
-      const de = null !== (0, eN.f)(Date.now()),
-        me = Ne.getOwnedCosmeticPacks(),
-        Re = WM.ec.filter((ee => "pet" === ee || "aura" === ee || "hands" === ee ? de || (0, MN.l)(ee).some((Me => Me !== `${ee}_none` && (0, MN.A)(ee, Me, me))) : "cape" !== ee && "nameColour" !== ee || (0, xe.c)(Ne.getPlayerRanks()) || Qe)).map((ee => ({
-          id: ee,
-          faIcon: WM.J[ee],
-          title: WM.N[ee],
+      const [Nr, qr] = (0, pr.useState)("characters");
+      if ((0, yt.d)(CC, qr), !Kr) return null;
+      const Br = null !== (0, tC.f)(Date.now()),
+        ar = Cr.getOwnedCosmeticPacks(),
+        Zr = OL.Jb.filter((rr => "pet" === rr || "aura" === rr || "hands" === rr ? Br || (0, pC.q)(rr).some((Lr => Lr !== `${rr}_none` && (0, pC.y)(rr, Lr, ar))) : "cape" !== rr && "nameColour" !== rr || (0, Ir.b)(Cr.getPlayerRanks()) || br)).map((rr => ({
+          id: rr,
+          faIcon: OL.A[rr],
+          title: OL.D[rr],
           redDot: !1
         })));
-      return (0, ke.jsxs)("div", {
+      return (0, yr.jsxs)("div", {
         className: "Menu CharCustomisation",
-        children: [(0, ke.jsx)(Oe, {
-          items: Re,
-          selectedItemId: Ke,
-          onClick: ee => {
-            ie(ee)
+        children: [(0, yr.jsx)(er, {
+          items: Zr,
+          selectedItemId: Nr,
+          onClick: rr => {
+            qr(rr)
           }
-        }), (0, ke.jsx)("div", {
+        }), (0, yr.jsx)("div", {
           className: "MenuBody",
-          children: (0, ke.jsx)(Be.Suspense, {
-            fallback: (0, ke.jsx)("div", {
+          children: (0, yr.jsx)(pr.Suspense, {
+            fallback: (0, yr.jsx)("div", {
               className: "CharacterCustomisationLoading",
-              children: (0, ke.jsx)(ne.d, {})
+              children: (0, yr.jsx)(ur.e, {})
             }),
-            children: (0, ke.jsx)(BN, {
-              selectedTab: Ke,
-              noWebGlFallback: QN
-            }, null !== (Pe = null === (fe = Fe.current) || void 0 === fe ? void 0 : fe.mountKey) && void 0 !== Pe ? Pe : 0)
+            children: (0, yr.jsx)(KC, {
+              selectedTab: Nr,
+              noWebGlFallback: SC
+            }, null !== (tr = null === (sr = kr.current) || void 0 === sr ? void 0 : sr.mountKey) && void 0 !== tr ? tr : 0)
           })
         })]
       })
     }
 
-    function NN() {
+    function kC() {
       const {
-        t: ee
-      } = (0, Fe.A)();
-      return (0, ke.jsx)("div", {
+        t: rr
+      } = (0, kr.z)();
+      return (0, yr.jsx)("div", {
         className: "CharacterCustomisationNoWebGl SmallTextBold",
-        children: ee((0, PN.f)((0, PN.b)()))
+        children: rr((0, sC.e)((0, sC.b)()))
       })
     }
-    const QN = (0, ke.jsx)(NN, {});
-    var FN = Pe(1721),
-      gN = Pe(1727),
-      UN = Pe(36108),
-      KN = Pe(5522),
-      kN = Pe(4866),
-      iN = Pe(4943),
-      dN = Pe(10215),
-      mN = Pe(36113),
-      ON = Pe(36124),
-      RN = Pe(2261),
-      uN = Pe(6053);
+    const SC = (0, yr.jsx)(kC, {});
+    var RC = tr(1693),
+      NC = tr(1696),
+      yC = tr(35935),
+      qC = tr(5671),
+      BC = tr(4982),
+      aC = tr(5067),
+      eC = tr(10199),
+      ZC = tr(35938),
+      vC = tr(35949),
+      wC = tr(2227),
+      xC = tr(6169);
 
-    function ZN(ee) {
+    function jC(rr) {
       let {
-        item: Me,
-        size: Pe
-      } = ee;
+        item: Lr,
+        size: tr
+      } = rr;
       const {
-        image: Be,
-        schematicId: fe,
-        imageColour: Ee
-      } = Me;
-      if (fe) return (0, ke.jsx)("div", {
+        image: pr,
+        schematicId: sr,
+        imageColour: Kr
+      } = Lr;
+      if (sr) return (0, yr.jsx)("div", {
         className: "ShopSchematic",
-        style: Pe && {
-          width: `${Pe.width}rem`,
-          height: `${Pe.height}rem`
+        style: tr && {
+          width: `${tr.width}rem`,
+          height: `${tr.height}rem`
         },
-        children: (0, ke.jsx)(uN.b, {
+        children: (0, yr.jsx)(xC.b, {
           game: {
-            schematicId: fe
+            schematicId: sr
           }
         })
       });
-      var Ne, Fe, ge;
-      if ((0, RN.h)(Be)) return Pe ? (0, ke.jsx)("div", {
+      var Cr, kr, Sr;
+      if ((0, wC.d)(pr)) return tr ? (0, yr.jsx)("div", {
         className: "ShopBlock",
         style: {
-          minWidth: `${Pe.width}rem`,
+          minWidth: `${tr.width}rem`,
           height: "0",
-          minHeight: `${Pe.height}rem`
+          minHeight: `${tr.height}rem`
         },
-        children: (0, ke.jsx)(RN.d, {
-          itemName: Be,
-          amount: null !== (Ne = Me.amount) && void 0 !== Ne ? Ne : 0,
-          amountFontSize: Pe.height / 4 + "rem",
-          enchantmentTier: null === (Fe = Me.enchant) || void 0 === Fe ? void 0 : Fe.tier
+        children: (0, yr.jsx)(wC.b, {
+          itemName: pr,
+          amount: null !== (Cr = Lr.amount) && void 0 !== Cr ? Cr : 0,
+          amountFontSize: tr.height / 4 + "rem",
+          enchantmentTier: null === (kr = Lr.enchant) || void 0 === kr ? void 0 : kr.tier
         })
-      }) : (0, ke.jsx)(RN.d, {
-        itemName: Be,
+      }) : (0, yr.jsx)(wC.b, {
+        itemName: pr,
         amount: 0,
-        enchantmentTier: null === (ge = Me.enchant) || void 0 === ge ? void 0 : ge.tier
+        enchantmentTier: null === (Sr = Lr.enchant) || void 0 === Sr ? void 0 : Sr.tier
       });
-      const Ue = Be.slice(-4);
-      return ".jpg" === Ue || ".png" === Ue ? (0, ke.jsx)(SN, {
-        image: Be,
-        width: null === Pe || void 0 === Pe ? void 0 : Pe.width
-      }) : (0, ke.jsx)(Qe.c, {
-        name: Be,
+      const Rr = pr.slice(-4);
+      return ".jpg" === Rr || ".png" === Rr ? (0, yr.jsx)(gC, {
+        image: pr,
+        width: null === tr || void 0 === tr ? void 0 : tr.width
+      }) : (0, yr.jsx)(br.d, {
+        name: pr,
         className: "SelectedItemImage",
         style: {
-          color: Ee
+          color: Kr
         }
       })
     }
 
-    function SN(ee) {
+    function gC(rr) {
       let {
-        image: Me,
-        width: Pe
-      } = ee;
+        image: Lr,
+        width: tr
+      } = rr;
       const {
-        gameNameWithVariation: Be
-      } = (0, fP.h)("connectedGame"), fe = Me.endsWith(".jpg");
-      return (0, ke.jsx)("img", {
-        className: Ne()({
-          ShopPixelImage: !fe
+        gameNameWithVariation: pr
+      } = (0, st.i)("connectedGame"), sr = Lr.endsWith(".jpg");
+      return (0, yr.jsx)("img", {
+        className: Cr()({
+          ShopPixelImage: !sr
         }),
-        style: void 0 === Pe ? void 0 : {
-          width: `${fe?1.6*Pe:Pe}rem`,
+        style: void 0 === tr ? void 0 : {
+          width: `${sr?1.6*tr:tr}rem`,
           height: "auto",
           fontSize: "1.25rem"
         },
-        src: `/textures/games/${(0,Te.Sb)(Be)}/${Me}`,
-        alt: Me,
+        src: `/textures/games/${(0,dr.ic)(pr)}/${Lr}`,
+        alt: Lr,
         draggable: !1
       })
     }
-    var rN = Pe(2242),
-      IN = Pe(1426),
-      DN = Pe(1938),
-      bN = Pe(10294),
-      vN = Pe(3536),
-      nN = Pe(3538),
-      AN = Pe(36127);
-    const aN = [{
+    var cC = tr(2207),
+      lC = tr(1399),
+      fC = tr(1914),
+      uC = tr(10266),
+      HC = tr(3656),
+      EC = tr(3664),
+      YC = tr(35952);
+    const FC = [{
       threshold: 1e12,
       suffix: "T"
     }, {
@@ -4382,240 +4382,240 @@ export const modules = {
       suffix: "K"
     }];
 
-    function oN(ee) {
+    function iC(rr) {
       for (const {
-          threshold: Me,
-          suffix: Pe
+          threshold: Lr,
+          suffix: tr
         }
-        of aN)
-        if (ee >= Me) {
-          const Be = ee / Me;
-          return Be >= 100 ? `${Math.floor(Be)}${Pe}` : Be >= 10 ? `${Be.toFixed(1).replace(/\.0$/,"")}${Pe}` : `${Be.toFixed(2).replace(/\.?0+$/,"")}${Pe}`
-        } return String(ee)
+        of FC)
+        if (rr >= Lr) {
+          const pr = rr / Lr;
+          return pr >= 100 ? `${Math.floor(pr)}${tr}` : pr >= 10 ? `${pr.toFixed(1).replace(/\.0$/,"")}${tr}` : `${pr.toFixed(2).replace(/\.?0+$/,"")}${tr}`
+        } return String(rr)
     }
-    const wN = {
+    const nC = {
         normal: "0.8em",
         big: "1em"
       },
-      JN = (0, Be.memo)((function(ee) {
+      DC = (0, pr.memo)((function(rr) {
         let {
-          item: Me,
-          amount: Pe = 0,
-          size: Be = "normal",
-          tier: fe = null
-        } = ee;
-        return (0, ke.jsx)("div", {
-          className: Ne()("SmpSlot", `SmpSlot-${Be}`),
-          children: Me && (0, ke.jsx)(RN.d, {
-            itemName: Me,
-            amount: Pe > 1 ? Pe : 0,
-            amountFontSize: wN[Be],
-            enchantmentTier: fe
+          item: Lr,
+          amount: tr = 0,
+          size: pr = "normal",
+          tier: sr = null
+        } = rr;
+        return (0, yr.jsx)("div", {
+          className: Cr()("SmpSlot", `SmpSlot-${pr}`),
+          children: Lr && (0, yr.jsx)(wC.b, {
+            itemName: Lr,
+            amount: tr > 1 ? tr : 0,
+            amountFontSize: nC[pr],
+            enchantmentTier: sr
           })
         })
       }));
 
-    function XN(ee) {
+    function TC(rr) {
       let {
-        amount: Me,
-        exact: Pe = !1,
-        className: Be
-      } = ee;
-      return (0, ke.jsxs)("span", {
-        className: Ne()("SmpGold", Be),
-        children: [(0, ke.jsx)("span", {
+        amount: Lr,
+        exact: tr = !1,
+        className: pr
+      } = rr;
+      return (0, yr.jsxs)("span", {
+        className: Cr()("SmpGold", pr),
+        children: [(0, yr.jsx)("span", {
           className: "SmpCoin",
-          children: (0, ke.jsx)(RN.d, {
+          children: (0, yr.jsx)(wC.b, {
             itemName: "Gold Coin",
             amount: 0
           })
-        }), Pe ? Me.toLocaleString("en-US") : oN(Me)]
+        }), tr ? Lr.toLocaleString("en-US") : iC(Lr)]
       })
     }
 
-    function lN(ee) {
+    function JC(rr) {
       let {
-        count: Me = 5,
-        grid: Pe = !1
-      } = ee;
-      return (0, ke.jsx)("div", {
-        className: Pe ? "SmpCardGrid" : "SmpList",
+        count: Lr = 5,
+        grid: tr = !1
+      } = rr;
+      return (0, yr.jsx)("div", {
+        className: tr ? "SmpCardGrid" : "SmpList",
         "aria-hidden": "true",
         children: Array.from({
-          length: Me
-        }, ((ee, Me) => (0, ke.jsxs)("div", {
-          className: Ne()(Pe ? "SmpListingCard" : "SmpRow", "SmpSkeleton"),
-          children: [(0, ke.jsx)("div", {
-            className: Ne()("SmpSlot", Pe ? "SmpSlot-big" : "SmpSlot-normal")
-          }), (0, ke.jsxs)("div", {
+          length: Lr
+        }, ((rr, Lr) => (0, yr.jsxs)("div", {
+          className: Cr()(tr ? "SmpListingCard" : "SmpRow", "SmpSkeleton"),
+          children: [(0, yr.jsx)("div", {
+            className: Cr()("SmpSlot", tr ? "SmpSlot-big" : "SmpSlot-normal")
+          }), (0, yr.jsxs)("div", {
             className: "SmpRowText",
-            children: [(0, ke.jsx)("b", {}), (0, ke.jsx)("small", {})]
-          }), (0, ke.jsx)("div", {
+            children: [(0, yr.jsx)("b", {}), (0, yr.jsx)("small", {})]
+          }), (0, yr.jsx)("div", {
             className: "SmpSkeletonButton"
           })]
-        }, Me)))
+        }, Lr)))
       })
     }
 
-    function GN(ee) {
+    function WC(rr) {
       let {
-        title: Me,
-        children: Pe
-      } = ee;
-      return (0, ke.jsxs)("div", {
+        title: Lr,
+        children: tr
+      } = rr;
+      return (0, yr.jsxs)("div", {
         className: "SmpEmpty",
-        children: [(0, ke.jsx)("b", {
-          children: Me
-        }), Pe && (0, ke.jsx)("small", {
-          children: Pe
+        children: [(0, yr.jsx)("b", {
+          children: Lr
+        }), tr && (0, yr.jsx)("small", {
+          children: tr
         })]
       })
     }
 
-    function VN(ee) {
+    function PC(rr) {
       let {
-        entry: Me
-      } = ee;
-      return (0, ke.jsx)(GN, {
-        title: (0, ke.jsx)(rN.e, {
-          text: Me.item.customTitle
+        entry: Lr
+      } = rr;
+      return (0, yr.jsx)(WC, {
+        title: (0, yr.jsx)(cC.c, {
+          text: Lr.item.customTitle
         }),
-        children: (0, ke.jsx)(rN.e, {
-          text: Me.item.description
+        children: (0, yr.jsx)(cC.c, {
+          text: Lr.item.description
         })
       })
     }
 
-    function yN(ee) {
-      return (0, ke.jsx)(RE.d, {
-        ...ee,
-        className: Ne()("SmpChoice", ee.className),
+    function oC(rr) {
+      return (0, yr.jsx)(wK.b, {
+        ...rr,
+        className: Cr()("SmpChoice", rr.className),
         reselectable: !0
       })
     }
 
-    function LN() {
-      return (0, ke.jsx)("span", {
+    function OC() {
+      return (0, yr.jsx)("span", {
         className: "SmpLoader",
-        children: (0, ke.jsx)(ne.d, {})
+        children: (0, yr.jsx)(ur.e, {})
       })
     }
 
-    function CN(ee) {
+    function AC(rr) {
       let {
-        value: Me,
-        onChange: Pe,
-        min: fe = 1,
-        max: Ee,
-        step: Ne = 1,
-        label: Qe
-      } = ee;
-      const Fe = (0, Be.useRef)(null),
-        ge = (0, Be.useRef)(Me);
-      ge.current = Me;
-      const [Ue, Ke] = (0, Be.useState)(null), ie = ee => Math.max(fe, Math.min(Ee, Math.floor(ee))), de = ee => {
-        const Me = ge.current,
-          Be = "function" === typeof Ne ? Ne(Me, ee) : Ne,
-          fe = ie(Me + Be * ee);
-        ge.current = fe, Pe(fe)
+        value: Lr,
+        onChange: tr,
+        min: sr = 1,
+        max: Kr,
+        step: Cr = 1,
+        label: br
+      } = rr;
+      const kr = (0, pr.useRef)(null),
+        Sr = (0, pr.useRef)(Lr);
+      Sr.current = Lr;
+      const [Rr, Nr] = (0, pr.useState)(null), qr = rr => Math.max(sr, Math.min(Kr, Math.floor(rr))), Br = rr => {
+        const Lr = Sr.current,
+          pr = "function" === typeof Cr ? Cr(Lr, rr) : Cr,
+          sr = qr(Lr + pr * rr);
+        Sr.current = sr, tr(sr)
       };
-      (0, Be.useEffect)((() => {
-        if (null === Ue) return;
-        let ee;
-        const Me = () => {
-            Ke(null)
+      (0, pr.useEffect)((() => {
+        if (null === Rr) return;
+        let rr;
+        const Lr = () => {
+            Nr(null)
           },
-          Pe = setTimeout((() => {
-            ee = setInterval((() => {
-              de(Ue);
-              const ee = ge.current;
-              (Ue > 0 ? ee >= Ee : ee <= fe) && Me()
+          tr = setTimeout((() => {
+            rr = setInterval((() => {
+              Br(Rr);
+              const rr = Sr.current;
+              (Rr > 0 ? rr >= Kr : rr <= sr) && Lr()
             }), 70)
           }), 380);
-        return window.addEventListener("pointerup", Me), window.addEventListener("pointercancel", Me), window.addEventListener("blur", Me), () => {
-          clearTimeout(Pe), clearInterval(ee), window.removeEventListener("pointerup", Me), window.removeEventListener("pointercancel", Me), window.removeEventListener("blur", Me)
+        return window.addEventListener("pointerup", Lr), window.addEventListener("pointercancel", Lr), window.addEventListener("blur", Lr), () => {
+          clearTimeout(tr), clearInterval(rr), window.removeEventListener("pointerup", Lr), window.removeEventListener("pointercancel", Lr), window.removeEventListener("blur", Lr)
         }
-      }), [Ue]), (0, Be.useEffect)((() => {
-        const ee = Fe.current;
-        ee && document.activeElement !== ee && ee.value !== String(Me) && (ee.value = String(Me))
-      }), [Me]), (0, Be.useEffect)((() => {
-        const ee = Fe.current;
-        if (!ee) return;
-        const Me = () => {
-          ee.value = String(ge.current)
+      }), [Rr]), (0, pr.useEffect)((() => {
+        const rr = kr.current;
+        rr && document.activeElement !== rr && rr.value !== String(Lr) && (rr.value = String(Lr))
+      }), [Lr]), (0, pr.useEffect)((() => {
+        const rr = kr.current;
+        if (!rr) return;
+        const Lr = () => {
+          rr.value = String(Sr.current)
         };
-        return ee.addEventListener("blur", Me), () => {
-          ee.removeEventListener("blur", Me)
+        return rr.addEventListener("blur", Lr), () => {
+          rr.removeEventListener("blur", Lr)
         }
       }), []);
-      const me = ee => (0, ke.jsx)("button", {
+      const ar = rr => (0, yr.jsx)("button", {
         type: "button",
         className: "SmpStepButton",
-        "aria-label": `${ee>0?"More":"Less"} ${Qe}`,
-        disabled: ee > 0 ? Me >= Ee : Me <= fe,
-        onPointerDown: Me => {
-          0 === Me.button && (de(ee), Ke(ee))
+        "aria-label": `${rr>0?"More":"Less"} ${br}`,
+        disabled: rr > 0 ? Lr >= Kr : Lr <= sr,
+        onPointerDown: Lr => {
+          0 === Lr.button && (Br(rr), Nr(rr))
         },
-        onKeyDown: Me => {
-          "Enter" !== Me.key && " " !== Me.key || de(ee)
+        onKeyDown: Lr => {
+          "Enter" !== Lr.key && " " !== Lr.key || Br(rr)
         },
-        onContextMenu: ee => {
-          ee.preventDefault()
+        onContextMenu: rr => {
+          rr.preventDefault()
         },
-        children: ee > 0 ? "+" : "\u2212"
+        children: rr > 0 ? "+" : "\u2212"
       });
-      return (0, ke.jsxs)("div", {
+      return (0, yr.jsxs)("div", {
         className: "SmpStepper",
-        children: [me(-1), (0, ke.jsx)(ve.d, {
+        children: [ar(-1), (0, yr.jsx)(fr.b, {
           className: "SmpStepperInput",
-          domRef: Fe,
-          defaultValue: String(Me),
-          ariaLabel: Qe,
+          domRef: kr,
+          defaultValue: String(Lr),
+          ariaLabel: br,
           type: "text",
           blurOnEnter: !0,
-          onValueChange: ee => {
-            const Me = ee.replace(/[^\d]/g, "");
-            Fe.current && Me !== ee && (Fe.current.value = Me), "" !== Me && Pe(ie(Number(Me)))
+          onValueChange: rr => {
+            const Lr = rr.replace(/[^\d]/g, "");
+            kr.current && Lr !== rr && (kr.current.value = Lr), "" !== Lr && tr(qr(Number(Lr)))
           }
-        }), me(1)]
+        }), ar(1)]
       })
     }
 
-    function WN(ee) {
-      return Math.max(1, 10 ** Math.max(0, Math.floor(Math.log10(Math.max(1, ee))) - 1))
+    function dC(rr) {
+      return Math.max(1, 10 ** Math.max(0, Math.floor(Math.log10(Math.max(1, rr))) - 1))
     }
-    var YN = Pe(36133),
-      TN = Pe(1408);
-    const xN = ["building", "colours", "nature", "decoration", "utility", "tools", "combat", "food", "mobs", "materials", "worldTools"];
-    TN.x, Te.Gc.length;
+    var IC = tr(35955),
+      XC = tr(1378);
+    const MC = ["building", "colours", "nature", "decoration", "utility", "tools", "combat", "food", "mobs", "materials", "worldTools"];
+    XC.x, dr.bd.length;
     new Map;
-    var HN = Pe(4737);
+    var hC = tr(4846);
 
-    function qN(ee, Me) {
-      var Pe;
-      return Me && (null === (Pe = ee[Me]) || void 0 === Pe ? void 0 : Pe.smp) || null
+    function mC(rr, Lr) {
+      var tr;
+      return Lr && (null === (tr = rr[Lr]) || void 0 === tr ? void 0 : tr.smp) || null
     }
 
-    function zN(ee, Me) {
-      const Pe = [];
-      for (const fe of (0, AN.n)(ee)) {
-        var Be;
-        const Ee = ee[fe];
-        (null === (Be = Ee.smp) || void 0 === Be ? void 0 : Be.kind) === Me && Pe.push({
-          key: fe,
-          item: Ee,
-          meta: Ee.smp
+    function GC(rr, Lr) {
+      const tr = [];
+      for (const sr of (0, YC.o)(rr)) {
+        var pr;
+        const Kr = rr[sr];
+        (null === (pr = Kr.smp) || void 0 === pr ? void 0 : pr.kind) === Lr && tr.push({
+          key: sr,
+          item: Kr,
+          meta: Kr.smp
         })
       }
-      return Pe
+      return tr
     }
 
-    function pN(ee, Me) {
-      var Pe;
-      return null !== (Pe = zN(ee, Me)[0]) && void 0 !== Pe ? Pe : null
+    function QC(rr, Lr) {
+      var tr;
+      return null !== (tr = GC(rr, Lr)[0]) && void 0 !== tr ? tr : null
     }
-    const cN = "50% 0% 50% 0%",
-      jN = [{
+    const VC = "50% 0% 50% 0%",
+      zC = [{
         divisor: 864e5,
         suffix: "d"
       }, {
@@ -4629,746 +4629,746 @@ export const modules = {
         suffix: "s"
       }];
 
-    function sN(ee) {
-      const Me = ee - (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now());
+    function UC(rr) {
+      const Lr = rr - (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now());
       for (const {
-          divisor: Pe,
-          suffix: Be
+          divisor: tr,
+          suffix: pr
         }
-        of jN)
-        if (Me >= Pe) return `${Math.floor(Me/Pe)}${Be}`;
+        of zC)
+        if (Lr >= tr) return `${Math.floor(Lr/tr)}${pr}`;
       return "<1s"
     }
 
-    function hN(ee) {
-      const Me = ee.map(dN.f),
-        Pe = [];
-      return Me.forEach(((ee, Be) => {
-        const fe = function(ee) {
-            const Me = ee.match(/\d+/);
-            return Me ? Number(Me[0]) : 0
-          }(ee),
-          Ee = Be === Me.length - 1;
-        (Ee || 1 === fe || 10 === fe || 100 === fe) && Pe.push({
-          label: ee,
-          quantity: fe,
-          isAll: Ee
+    function rb(rr) {
+      const Lr = rr.map(eC.e),
+        tr = [];
+      return Lr.forEach(((rr, pr) => {
+        const sr = function(rr) {
+            const Lr = rr.match(/\d+/);
+            return Lr ? Number(Lr[0]) : 0
+          }(rr),
+          Kr = pr === Lr.length - 1;
+        (Kr || 1 === sr || 10 === sr || 100 === sr) && tr.push({
+          label: rr,
+          quantity: sr,
+          isAll: Kr
         })
-      })), Pe
+      })), tr
     }
-    let tN = null;
+    let Lb = null;
 
-    function eQ(ee, Me) {
-      const Pe = Me.trim().toLowerCase();
-      if (!Pe) return [];
-      const Be = ee => {
-          if (ee === Pe) return 0;
-          if (ee.startsWith(Pe)) return 1;
-          const Me = ee.indexOf(Pe);
-          return -1 === Me ? -1 : 2 + Me
+    function tb(rr, Lr) {
+      const tr = Lr.trim().toLowerCase();
+      if (!tr) return [];
+      const pr = rr => {
+          if (rr === tr) return 0;
+          if (rr.startsWith(tr)) return 1;
+          const Lr = rr.indexOf(tr);
+          return -1 === Lr ? -1 : 2 + Lr
         },
-        fe = [];
-      for (const Qe of ee) {
-        const ee = [Be(Qe.lowerLabel), Be(Qe.lowerName)].filter((ee => -1 !== ee));
-        ee.length && fe.push({
-          item: Qe,
-          rank: Math.min(...ee)
+        sr = [];
+      for (const br of rr) {
+        const rr = [pr(br.lowerLabel), pr(br.lowerName)].filter((rr => -1 !== rr));
+        rr.length && sr.push({
+          item: br,
+          rank: Math.min(...rr)
         })
       }
-      if (fe.length > 0) return fe.sort(((ee, Me) => ee.rank - Me.rank)).map((ee => ee.item));
-      const Ee = [...Pe],
-        Ne = ee => {
-          let Me = 0;
-          for (const Pe of Ee) {
-            if (Me = ee.indexOf(Pe, Me), -1 === Me) return !1;
-            Me++
+      if (sr.length > 0) return sr.sort(((rr, Lr) => rr.rank - Lr.rank)).map((rr => rr.item));
+      const Kr = [...tr],
+        Cr = rr => {
+          let Lr = 0;
+          for (const tr of Kr) {
+            if (Lr = rr.indexOf(tr, Lr), -1 === Lr) return !1;
+            Lr++
           }
           return !0
         };
-      return ee.filter((ee => Ne(ee.lowerLabel) || Ne(ee.lowerName)))
+      return rr.filter((rr => Cr(rr.lowerLabel) || Cr(rr.lowerName)))
     }
 
-    function MQ(ee, Me) {
-      var Pe;
-      return null !== (Pe = null === ee || void 0 === ee ? void 0 : ee[Me]) && void 0 !== Pe ? Pe : Me
+    function pb(rr, Lr) {
+      var tr;
+      return null !== (tr = null === rr || void 0 === rr ? void 0 : rr[Lr]) && void 0 !== tr ? tr : Lr
     }
 
-    function PQ(ee, Me) {
-      const Pe = ee.userInput;
-      return void 0 !== Me && "dropdown" === (null === Pe || void 0 === Pe ? void 0 : Pe.type) && Pe.dropdownOptions.map(dN.f).includes(Me) ? Me : function(ee) {
-        const Me = ee.userInput;
-        if ("dropdown" !== (null === Me || void 0 === Me ? void 0 : Me.type) || 0 === Me.dropdownOptions.length) return null;
-        const Pe = Me.dropdownOptions.map(dN.f);
-        return Me.initialValue && Pe.includes(Me.initialValue) ? Me.initialValue : Pe[Pe.length - 1]
-      }(ee)
+    function sb(rr, Lr) {
+      const tr = rr.userInput;
+      return void 0 !== Lr && "dropdown" === (null === tr || void 0 === tr ? void 0 : tr.type) && tr.dropdownOptions.map(eC.e).includes(Lr) ? Lr : function(rr) {
+        const Lr = rr.userInput;
+        if ("dropdown" !== (null === Lr || void 0 === Lr ? void 0 : Lr.type) || 0 === Lr.dropdownOptions.length) return null;
+        const tr = Lr.dropdownOptions.map(eC.e);
+        return Lr.initialValue && tr.includes(Lr.initialValue) ? Lr.initialValue : tr[tr.length - 1]
+      }(rr)
     }
 
-    function BQ(ee) {
-      return void 0 === ee ? "" : JSON.stringify(ee)
+    function Kb(rr) {
+      return void 0 === rr ? "" : JSON.stringify(rr)
     }
-    const fQ = (0, Be.createContext)(null);
+    const Cb = (0, pr.createContext)(null);
 
-    function EQ() {
-      return (0, Be.useContext)(fQ)
+    function bb() {
+      return (0, pr.useContext)(Cb)
     }
-    var NQ = Pe(3920);
-    const QQ = (0, Be.memo)((function(ee) {
+    var kb = tr(4033);
+    const Sb = (0, pr.memo)((function(rr) {
         let {
-          name: Me,
-          label: Pe,
-          onPick: Be
-        } = ee;
-        return (0, ke.jsxs)("button", {
+          name: Lr,
+          label: tr,
+          onPick: pr
+        } = rr;
+        return (0, yr.jsxs)("button", {
           type: "button",
           className: "SmpCatalogueTile",
-          title: Pe,
+          title: tr,
           onClick: () => {
-            Be(Me)
+            pr(Lr)
           },
-          children: [(0, ke.jsx)(JN, {
-            item: Me,
+          children: [(0, yr.jsx)(DC, {
+            item: Lr,
             size: "big"
-          }), (0, ke.jsx)("span", {
-            children: Pe
+          }), (0, yr.jsx)("span", {
+            children: tr
           })]
         })
       })),
-      FQ = (0, Be.memo)((function(ee) {
+      Rb = (0, pr.memo)((function(rr) {
         let {
-          items: Me,
-          query: Pe,
-          onPick: fe
-        } = ee;
+          items: Lr,
+          query: tr,
+          onPick: sr
+        } = rr;
         const {
-          t: Ee
-        } = (0, Fe.A)(), [Ne, Qe] = (0, Be.useState)(new Set), ge = (0, Be.useMemo)((() => function(ee) {
-          const Me = new Map;
-          for (const Pe of ee) {
-            let ee = Me.get(Pe.category);
-            ee || (ee = [], Me.set(Pe.category, ee)), ee.push(Pe)
+          t: Kr
+        } = (0, kr.z)(), [Cr, br] = (0, pr.useState)(new Set), Sr = (0, pr.useMemo)((() => function(rr) {
+          const Lr = new Map;
+          for (const tr of rr) {
+            let rr = Lr.get(tr.category);
+            rr || (rr = [], Lr.set(tr.category, rr)), rr.push(tr)
           }
-          return [...xN, "other"].filter((ee => Me.has(ee))).map((ee => ({
-            category: ee,
-            items: Me.get(ee)
+          return [...MC, "other"].filter((rr => Lr.has(rr))).map((rr => ({
+            category: rr,
+            items: Lr.get(rr)
           })))
-        }(Me)), [Me]), Ue = (0, Be.useMemo)((() => eQ(Me, Pe).slice(0, 60)), [Me, Pe]);
-        return Pe.trim() ? 0 === Ue.length ? (0, ke.jsx)(GN, {
-          title: Ee("smpShop:noItemsFound", {
-            query: Pe.trim()
+        }(Lr)), [Lr]), Rr = (0, pr.useMemo)((() => tb(Lr, tr).slice(0, 60)), [Lr, tr]);
+        return tr.trim() ? 0 === Rr.length ? (0, yr.jsx)(WC, {
+          title: Kr("smpShop:noItemsFound", {
+            query: tr.trim()
           }),
-          children: Ee("smpShop:tryShorterName")
-        }) : (0, ke.jsx)(NQ.c, {
+          children: Kr("smpShop:tryShorterName")
+        }) : (0, yr.jsx)(kb.c, {
           lazyLoadedClassName: "SmpCatalogueGrid",
           observerRoot: "SmpBody",
-          rootMargin: cN,
-          observerUpdateDeps: [Pe],
-          children: Ue.map((ee => (0, ke.jsx)(QQ, {
-            name: ee.name,
-            label: ee.label,
-            onPick: fe
-          }, ee.name)))
-        }) : (0, ke.jsx)(ke.Fragment, {
-          children: ge.map((ee => {
+          rootMargin: VC,
+          observerUpdateDeps: [tr],
+          children: Rr.map((rr => (0, yr.jsx)(Sb, {
+            name: rr.name,
+            label: rr.label,
+            onPick: sr
+          }, rr.name)))
+        }) : (0, yr.jsx)(yr.Fragment, {
+          children: Sr.map((rr => {
             let {
-              category: Me,
-              items: Pe
-            } = ee;
-            const Be = Ne.has(Me) || Pe.length <= 48,
-              Fe = Be ? Pe : Pe.slice(0, 48);
-            return (0, ke.jsxs)("section", {
+              category: Lr,
+              items: tr
+            } = rr;
+            const pr = Cr.has(Lr) || tr.length <= 48,
+              kr = pr ? tr : tr.slice(0, 48);
+            return (0, yr.jsxs)("section", {
               className: "SmpCatalogueSection",
-              children: [(0, ke.jsxs)("h4", {
-                children: [Ee("other" === Me ? "smpShop:otherItems" : `creativeInventory:${Me}`), !Be && (0, ke.jsx)("button", {
+              children: [(0, yr.jsxs)("h4", {
+                children: [Kr("other" === Lr ? "smpShop:otherItems" : `creativeInventory:${Lr}`), !pr && (0, yr.jsx)("button", {
                   type: "button",
                   className: "SmpLink",
                   onClick: () => {
-                    Qe(new Set([...Ne, Me]))
+                    br(new Set([...Cr, Lr]))
                   },
-                  children: Ee("smpShop:showAll", {
-                    count: Pe.length
+                  children: Kr("smpShop:showAll", {
+                    count: tr.length
                   })
                 })]
-              }), (0, ke.jsx)(NQ.c, {
+              }), (0, yr.jsx)(kb.c, {
                 lazyLoadedClassName: "SmpCatalogueGrid",
                 observerRoot: "SmpBody",
-                rootMargin: cN,
-                observerUpdateDeps: [Be],
-                children: Fe.map((ee => (0, ke.jsx)(QQ, {
-                  name: ee.name,
-                  label: ee.label,
-                  onPick: fe
-                }, ee.name)))
+                rootMargin: VC,
+                observerUpdateDeps: [pr],
+                children: kr.map((rr => (0, yr.jsx)(Sb, {
+                  name: rr.name,
+                  label: rr.label,
+                  onPick: sr
+                }, rr.name)))
               })]
-            }, Me)
+            }, Lr)
           }))
         })
       }));
 
-    function gQ(ee, Me) {
+    function Nb(rr, Lr) {
       const {
-        searched: Pe,
-        shown: fe,
-        searchFor: Ee,
-        loading: Ne
-      } = function(ee, Me) {
-        var Pe;
-        const fe = EQ(),
-          [Ee, Ne] = (0, Be.useState)(void 0),
-          Qe = (0, Be.useRef)(void 0),
-          Fe = (0, Be.useRef)(0),
-          ge = (0, Be.useRef)(void 0),
-          Ue = null !== (Pe = null === ee || void 0 === ee ? void 0 : ee.meta.item) && void 0 !== Pe ? Pe : null,
-          Ke = !!ee && fe.isPending(ee.key);
-        (0, Be.useEffect)((() => {
-          if (!ee || Ke || !Me || void 0 === Ee || Ee === Ue) return;
-          const Pe = Ee === Qe.current && fe.gaveUpAt(ee.key) > Fe.current && ge.current !== Ee;
-          (Ee !== Qe.current || Pe) && fe.act(ee.key, null !== Ee && void 0 !== Ee ? Ee : "*", Pe) && (Pe && (ge.current = Ee), Qe.current = Ee, Fe.current = Date.now())
-        }), [ee, Ke, Me, Ee, Ue, fe]);
-        const ke = (0, Be.useCallback)((ee => {
-            Qe.current = void 0, ge.current = void 0, Ne(ee)
+        searched: tr,
+        shown: sr,
+        searchFor: Kr,
+        loading: Cr
+      } = function(rr, Lr) {
+        var tr;
+        const sr = bb(),
+          [Kr, Cr] = (0, pr.useState)(void 0),
+          br = (0, pr.useRef)(void 0),
+          kr = (0, pr.useRef)(0),
+          Sr = (0, pr.useRef)(void 0),
+          Rr = null !== (tr = null === rr || void 0 === rr ? void 0 : rr.meta.item) && void 0 !== tr ? tr : null,
+          Nr = !!rr && sr.isPending(rr.key);
+        (0, pr.useEffect)((() => {
+          if (!rr || Nr || !Lr || void 0 === Kr || Kr === Rr) return;
+          const tr = Kr === br.current && sr.gaveUpAt(rr.key) > kr.current && Sr.current !== Kr;
+          (Kr !== br.current || tr) && sr.act(rr.key, null !== Kr && void 0 !== Kr ? Kr : "*", tr) && (tr && (Sr.current = Kr), br.current = Kr, kr.current = Date.now())
+        }), [rr, Nr, Lr, Kr, Rr, sr]);
+        const yr = (0, pr.useCallback)((rr => {
+            br.current = void 0, Sr.current = void 0, Cr(rr)
           }), []),
-          ie = void 0 !== Ee && Ee !== Ue && (Ke || Qe.current !== Ee);
+          qr = void 0 !== Kr && Kr !== Rr && (Nr || br.current !== Kr);
         return {
-          searched: Ue,
-          shown: ie ? Ee : Ue,
-          searchFor: ke,
-          loading: ie || Ke || null !== Ue && !Me
+          searched: Rr,
+          shown: qr ? Kr : Rr,
+          searchFor: yr,
+          loading: qr || Nr || null !== Rr && !Lr
         }
-      }(ee, Me), Qe = (0, Be.useMemo)((() => function() {
-        var ee;
-        let Me = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [],
-          Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [],
-          Be = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        const fe = `${(0,HN.j)()}\x1f${Me.join("\x1e")}\x1f${Pe.join("\x1e")}\x1f${JSON.stringify(Be)}`;
-        if ((null === (ee = tN) || void 0 === ee ? void 0 : ee.key) === fe) return tN.items;
-        const Ee = new Set(Pe),
-          Ne = new Set,
-          Qe = [],
-          Fe = (ee, Me) => {
-            var Pe;
-            if (!ee || Ne.has(ee) || Ee.has(ee)) return;
-            Ne.add(ee);
-            const fe = null !== (Pe = Be[ee]) && void 0 !== Pe ? Pe : ee;
-            Qe.push({
-              name: ee,
-              label: fe,
-              lowerLabel: fe.toLowerCase(),
-              lowerName: ee.toLowerCase(),
-              category: Me
+      }(rr, Lr), br = (0, pr.useMemo)((() => function() {
+        var rr;
+        let Lr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [],
+          tr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [],
+          pr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        const sr = `${(0,hC.e)()}\x1f${Lr.join("\x1e")}\x1f${tr.join("\x1e")}\x1f${JSON.stringify(pr)}`;
+        if ((null === (rr = Lb) || void 0 === rr ? void 0 : rr.key) === sr) return Lb.items;
+        const Kr = new Set(tr),
+          Cr = new Set,
+          br = [],
+          kr = (rr, Lr) => {
+            var tr;
+            if (!rr || Cr.has(rr) || Kr.has(rr)) return;
+            Cr.add(rr);
+            const sr = null !== (tr = pr[rr]) && void 0 !== tr ? tr : rr;
+            br.push({
+              name: rr,
+              label: sr,
+              lowerLabel: sr.toLowerCase(),
+              lowerName: rr.toLowerCase(),
+              category: Lr
             })
           };
-        for (const Ue of (0, YN.creativeItemIds)()) {
-          var ge;
-          (0, YN.itemIsDisabled)(Ue, !0, !0, !1) || (0, YN.showOnlyInCreativeSearch)(Ue) || Fe((0, HN.h)(Ue), null !== (ge = (0, YN.creativeCategoryOf)(Ue)) && void 0 !== ge ? ge : "other")
+        for (const Rr of (0, IC.creativeItemIds)()) {
+          var Sr;
+          (0, IC.itemIsDisabled)(Rr, !0, !0, !1) || (0, IC.showOnlyInCreativeSearch)(Rr) || kr((0, hC.d)(Rr), null !== (Sr = (0, IC.creativeCategoryOf)(Rr)) && void 0 !== Sr ? Sr : "other")
         }
-        for (const Ue of Me) Fe(Ue, "other");
-        return tN = {
-          key: fe,
-          items: Qe
-        }, Qe
-      }(null === ee || void 0 === ee ? void 0 : ee.meta.extra, null === ee || void 0 === ee ? void 0 : ee.meta.excluded, null === ee || void 0 === ee ? void 0 : ee.meta.names)), [null === ee || void 0 === ee ? void 0 : ee.meta.extra, null === ee || void 0 === ee ? void 0 : ee.meta.excluded, null === ee || void 0 === ee ? void 0 : ee.meta.names]), [Fe, ge] = (0, Be.useState)(""), [Ue, Ke] = (0, Be.useState)(0), [ke, ie] = (0, Be.useState)("recent"), de = (0, Be.useCallback)((ee => {
-        ge(""), Ke((ee => ee + 1)), Ee(ee)
-      }), [Ee]), me = "browse" === ke || "" !== Fe.trim();
+        for (const Rr of Lr) kr(Rr, "other");
+        return Lb = {
+          key: sr,
+          items: br
+        }, br
+      }(null === rr || void 0 === rr ? void 0 : rr.meta.extra, null === rr || void 0 === rr ? void 0 : rr.meta.excluded, null === rr || void 0 === rr ? void 0 : rr.meta.names)), [null === rr || void 0 === rr ? void 0 : rr.meta.extra, null === rr || void 0 === rr ? void 0 : rr.meta.excluded, null === rr || void 0 === rr ? void 0 : rr.meta.names]), [kr, Sr] = (0, pr.useState)(""), [Rr, Nr] = (0, pr.useState)(0), [yr, qr] = (0, pr.useState)("recent"), Br = (0, pr.useCallback)((rr => {
+        Sr(""), Nr((rr => rr + 1)), Kr(rr)
+      }), [Kr]), ar = "browse" === yr || "" !== kr.trim();
       return {
-        searched: Pe,
-        shown: fe,
-        searchFor: Ee,
-        loading: Ne,
-        catalogue: Qe,
-        names: null === ee || void 0 === ee ? void 0 : ee.meta.names,
-        query: Fe,
-        setQuery: ge,
-        searchBoxKey: Ue,
-        pickItem: de,
-        setView: ie,
-        browsing: me
+        searched: tr,
+        shown: sr,
+        searchFor: Kr,
+        loading: Cr,
+        catalogue: br,
+        names: null === rr || void 0 === rr ? void 0 : rr.meta.names,
+        query: kr,
+        setQuery: Sr,
+        searchBoxKey: Rr,
+        pickItem: Br,
+        setView: qr,
+        browsing: ar
       }
     }
 
-    function UQ(ee) {
+    function yb(rr) {
       let {
-        browser: Me,
-        children: Pe
-      } = ee;
+        browser: Lr,
+        children: tr
+      } = rr;
       const {
-        t: Be
-      } = (0, Fe.A)(), fe = EQ();
-      return (0, ke.jsxs)("div", {
+        t: pr
+      } = (0, kr.z)(), sr = bb();
+      return (0, yr.jsxs)("div", {
         className: "SmpTopBar",
-        children: [(0, ke.jsx)("div", {
+        children: [(0, yr.jsx)("div", {
           className: "SmpSearch",
-          children: (0, ke.jsx)(ve.d, {
+          children: (0, yr.jsx)(fr.b, {
             className: "SmpSearchInput",
-            placeholderText: Be("smpShop:searchPlaceholder"),
-            defaultValue: Me.query,
-            onValueChange: ee => {
-              Me.setQuery(ee), Me.searched && ee.trim() && Me.searchFor(null)
+            placeholderText: pr("smpShop:searchPlaceholder"),
+            defaultValue: Lr.query,
+            onValueChange: rr => {
+              Lr.setQuery(rr), Lr.searched && rr.trim() && Lr.searchFor(null)
             },
             blurOnEnter: !0,
             onEnter: () => {
-              const ee = eQ(Me.catalogue, Me.query)[0];
-              ee ? Me.pickItem(ee.name) : Me.query.trim() && fe.notify(Be("smpShop:noItemsFound", {
-                query: Me.query.trim()
+              const rr = tb(Lr.catalogue, Lr.query)[0];
+              rr ? Lr.pickItem(rr.name) : Lr.query.trim() && sr.notify(pr("smpShop:noItemsFound", {
+                query: Lr.query.trim()
               }))
             }
-          }, Me.searchBoxKey)
-        }), Pe]
+          }, Lr.searchBoxKey)
+        }), tr]
       })
     }
 
-    function KQ(ee) {
+    function qb(rr) {
       let {
-        browser: Me,
-        recentLabel: Pe,
-        children: Be
-      } = ee;
+        browser: Lr,
+        recentLabel: tr,
+        children: pr
+      } = rr;
       const {
-        t: fe
-      } = (0, Fe.A)();
-      return (0, ke.jsxs)("div", {
+        t: sr
+      } = (0, kr.z)();
+      return (0, yr.jsxs)("div", {
         className: "SmpViewBar",
-        children: [(0, ke.jsx)(yN, {
+        children: [(0, yr.jsx)(oC, {
           options: [{
             value: "recent",
-            label: Pe
+            label: tr
           }, {
             value: "browse",
-            label: fe("smpShop:browseItems")
+            label: sr("smpShop:browseItems")
           }],
-          value: Me.browsing ? "browse" : "recent",
-          onChange: Me.setView,
-          ariaLabel: fe("smpShop:show")
-        }), !Me.browsing && Be]
+          value: Lr.browsing ? "browse" : "recent",
+          onChange: Lr.setView,
+          ariaLabel: sr("smpShop:show")
+        }), !Lr.browsing && pr]
       })
     }
 
-    function kQ(ee) {
+    function Bb(rr) {
       let {
-        item: Me,
-        names: Pe,
-        summary: Be,
-        onBack: fe,
-        children: Ee
-      } = ee;
+        item: Lr,
+        names: tr,
+        summary: pr,
+        onBack: sr,
+        children: Kr
+      } = rr;
       const {
-        t: Ne
-      } = (0, Fe.A)();
-      return (0, ke.jsxs)("div", {
+        t: Cr
+      } = (0, kr.z)();
+      return (0, yr.jsxs)("div", {
         className: "SmpItemHeader",
-        children: [(0, ke.jsx)(Ue.e, {
+        children: [(0, yr.jsx)(Rr.b, {
           className: "SmpBackButton",
-          onClick: fe,
-          children: Ne("general:back")
-        }), (0, ke.jsx)(JN, {
-          item: Me,
+          onClick: sr,
+          children: Cr("general:back")
+        }), (0, yr.jsx)(DC, {
+          item: Lr,
           size: "big"
-        }), (0, ke.jsxs)("div", {
+        }), (0, yr.jsxs)("div", {
           className: "SmpItemHeaderText",
-          children: [(0, ke.jsx)("b", {
-            children: MQ(Pe, Me)
-          }), Be && (0, ke.jsx)("small", {
-            children: Be
+          children: [(0, yr.jsx)("b", {
+            children: pb(tr, Lr)
+          }), pr && (0, yr.jsx)("small", {
+            children: pr
           })]
-        }), Ee]
+        }), Kr]
       })
     }
 
-    function iQ(ee) {
+    function ab(rr) {
       let {
-        browser: Me,
-        className: Pe,
-        action: Be,
-        above: fe,
-        list: Ee,
-        summary: Qe,
-        recentLabel: Fe,
-        listControls: ge,
-        onBack: Ue
-      } = ee;
-      return (0, ke.jsxs)("div", {
-        className: Ne()("SmpScreen", Pe),
-        children: [(0, ke.jsx)(UQ, {
-          browser: Me,
-          children: Be
-        }), Me.shown && (0, ke.jsx)(kQ, {
-          item: Me.shown,
-          names: Me.names,
-          summary: !Me.loading && Qe,
+        browser: Lr,
+        className: tr,
+        action: pr,
+        above: sr,
+        list: Kr,
+        summary: br,
+        recentLabel: kr,
+        listControls: Sr,
+        onBack: Rr
+      } = rr;
+      return (0, yr.jsxs)("div", {
+        className: Cr()("SmpScreen", tr),
+        children: [(0, yr.jsx)(yb, {
+          browser: Lr,
+          children: pr
+        }), Lr.shown && (0, yr.jsx)(Bb, {
+          item: Lr.shown,
+          names: Lr.names,
+          summary: !Lr.loading && br,
           onBack: () => {
-            null === Ue || void 0 === Ue || Ue(), Me.searchFor(null)
+            null === Rr || void 0 === Rr || Rr(), Lr.searchFor(null)
           },
-          children: ge
-        }), fe, Me.shown ? Ee : (0, ke.jsxs)(ke.Fragment, {
-          children: [(0, ke.jsx)(KQ, {
-            browser: Me,
-            recentLabel: Fe,
-            children: ge
-          }), Me.browsing ? (0, ke.jsx)(FQ, {
-            items: Me.catalogue,
-            query: Me.query,
-            onPick: Me.pickItem
-          }) : Ee]
+          children: Sr
+        }), sr, Lr.shown ? Kr : (0, yr.jsxs)(yr.Fragment, {
+          children: [(0, yr.jsx)(qb, {
+            browser: Lr,
+            recentLabel: kr,
+            children: Sr
+          }), Lr.browsing ? (0, yr.jsx)(Rb, {
+            items: Lr.catalogue,
+            query: Lr.query,
+            onPick: Lr.pickItem
+          }) : Kr]
         })]
       })
     }
 
-    function dQ(ee, Me) {
-      const Pe = ee.map((ee => {
+    function eb(rr, Lr) {
+      const tr = rr.map((rr => {
         let {
-          meta: Me
-        } = ee;
-        return Me.pricePerItem
+          meta: Lr
+        } = rr;
+        return Lr.pricePerItem
       }));
-      return "min" === Me ? Math.min(...Pe) : Math.max(...Pe)
+      return "min" === Lr ? Math.min(...tr) : Math.max(...tr)
     }
-    var mQ = Pe(7783);
-    const OQ = (0, Be.memo)((function(ee) {
-      var Me;
+    var Zb = tr(7860);
+    const vb = (0, pr.memo)((function(rr) {
+      var Lr;
       const {
-        t: Pe
-      } = (0, Fe.A)(), Be = null === ee.seller, fe = ee.quantity * ee.pricePerItem;
-      return (0, ke.jsxs)("div", {
-        className: ee.grid ? "SmpListingCard" : "SmpRow SmpListingRow",
-        children: [(0, ke.jsx)(JN, {
-          item: ee.item,
-          amount: ee.quantity,
-          size: ee.grid ? "big" : "normal",
-          tier: ee.tier
-        }), (0, ke.jsxs)("div", {
+        t: tr
+      } = (0, kr.z)(), pr = null === rr.seller, sr = rr.quantity * rr.pricePerItem;
+      return (0, yr.jsxs)("div", {
+        className: rr.grid ? "SmpListingCard" : "SmpRow SmpListingRow",
+        children: [(0, yr.jsx)(DC, {
+          item: rr.item,
+          amount: rr.quantity,
+          size: rr.grid ? "big" : "normal",
+          tier: rr.tier
+        }), (0, yr.jsxs)("div", {
           className: "SmpRowText",
-          children: [(0, ke.jsx)("b", {
-            children: (0, ke.jsx)(rN.e, {
-              text: null !== (Me = ee.title) && void 0 !== Me ? Me : `${ee.quantity}x ${ee.item}`
+          children: [(0, yr.jsx)("b", {
+            children: (0, yr.jsx)(cC.c, {
+              text: null !== (Lr = rr.title) && void 0 !== Lr ? Lr : `${rr.quantity}x ${rr.item}`
             })
-          }), (0, ke.jsxs)("small", {
+          }), (0, yr.jsxs)("small", {
             className: "SmpListingFacts",
-            children: [(0, ke.jsx)("span", {
-              children: Be ? Pe("smpShop:you") : (0, ke.jsx)(rN.e, {
+            children: [(0, yr.jsx)("span", {
+              children: pr ? tr("smpShop:you") : (0, yr.jsx)(cC.c, {
                 text: [{
-                  entityName: ee.seller
+                  entityName: rr.seller
                 }]
               })
-            }), (0, ke.jsx)("span", {
-              children: Pe("smpShop:timeLeft", {
-                time: sN(ee.expiresAt)
+            }), (0, yr.jsx)("span", {
+              children: tr("smpShop:timeLeft", {
+                time: UC(rr.expiresAt)
               })
             })]
           })]
-        }), (0, ke.jsxs)("div", {
+        }), (0, yr.jsxs)("div", {
           className: "SmpRowPrice",
-          children: [(0, ke.jsx)(XN, {
-            amount: ee.pricePerItem
-          }), (0, ke.jsx)("small", {
-            children: Pe("smpShop:each")
+          children: [(0, yr.jsx)(TC, {
+            amount: rr.pricePerItem
+          }), (0, yr.jsx)("small", {
+            children: tr("smpShop:each")
           })]
-        }), (0, ke.jsx)(Ue.h, {
+        }), (0, yr.jsx)(Rr.d, {
           className: "SmpBuyButton",
-          disabled: Be || !ee.canAfford && !ee.busy,
-          loading: ee.busy,
+          disabled: pr || !rr.canAfford && !rr.busy,
+          loading: rr.busy,
           onClick: () => {
-            ee.onBuy(ee.itemKey)
+            rr.onBuy(rr.itemKey)
           },
-          children: Be ? Pe("smpShop:yours") : (0, ke.jsx)(XN, {
-            amount: fe
+          children: pr ? tr("smpShop:yours") : (0, yr.jsx)(TC, {
+            amount: sr
           })
         })]
       })
     }));
 
-    function RQ(ee) {
+    function wb(rr) {
       let {
-        view: Me,
-        onChange: Pe
-      } = ee;
+        view: Lr,
+        onChange: tr
+      } = rr;
       const {
-        t: Be
-      } = (0, Fe.A)();
-      return (0, ke.jsx)(RE.d, {
+        t: pr
+      } = (0, kr.z)();
+      return (0, yr.jsx)(wK.b, {
         className: "SmpChoice SmpViewToggle",
-        ariaLabel: Be("smpShop:layout"),
+        ariaLabel: pr("smpShop:layout"),
         options: [{
           value: "list",
-          label: (0, ke.jsx)(Qe.c, {
+          label: (0, yr.jsx)(br.d, {
             name: "list"
           }),
-          ariaLabel: Be("smpShop:listView")
+          ariaLabel: pr("smpShop:listView")
         }, {
           value: "grid",
-          label: (0, ke.jsx)(Qe.c, {
+          label: (0, yr.jsx)(br.d, {
             name: "grid-2"
           }),
-          ariaLabel: Be("smpShop:gridView")
+          ariaLabel: pr("smpShop:gridView")
         }],
-        value: Me,
-        onChange: Pe
+        value: Lr,
+        onChange: tr
       })
     }
 
-    function uQ(ee) {
+    function xb(rr) {
       let {
-        entries: Me,
-        view: Pe
-      } = ee;
+        entries: Lr,
+        view: tr
+      } = rr;
       const {
-        t: Be
-      } = (0, Fe.A)(), fe = EQ(), Ee = "grid" === Pe;
-      return (0, ke.jsxs)(ke.Fragment, {
-        children: [!Ee && (0, ke.jsxs)("div", {
+        t: pr
+      } = (0, kr.z)(), sr = bb(), Kr = "grid" === tr;
+      return (0, yr.jsxs)(yr.Fragment, {
+        children: [!Kr && (0, yr.jsxs)("div", {
           className: "SmpColumns",
           "aria-hidden": "true",
-          children: [(0, ke.jsx)("span", {}), (0, ke.jsx)("span", {
-            children: Be("smpShop:columnItem")
-          }), (0, ke.jsx)("span", {
-            children: Be("smpShop:columnPriceEach")
-          }), (0, ke.jsx)("span", {
-            children: Be("smpShop:columnTotal")
+          children: [(0, yr.jsx)("span", {}), (0, yr.jsx)("span", {
+            children: pr("smpShop:columnItem")
+          }), (0, yr.jsx)("span", {
+            children: pr("smpShop:columnPriceEach")
+          }), (0, yr.jsx)("span", {
+            children: pr("smpShop:columnTotal")
           })]
-        }), (0, ke.jsx)(NQ.c, {
-          lazyLoadedClassName: Ee ? "SmpCardGrid" : "SmpList",
+        }), (0, yr.jsx)(kb.c, {
+          lazyLoadedClassName: Kr ? "SmpCardGrid" : "SmpList",
           observerRoot: "SmpBody",
-          rootMargin: cN,
-          observerUpdateDeps: [Me.length],
-          children: Me.map((ee => {
-            var Me, Pe;
+          rootMargin: VC,
+          observerUpdateDeps: [Lr.length],
+          children: Lr.map((rr => {
+            var Lr, tr;
             let {
-              key: Be,
-              item: Ne,
-              meta: Qe
-            } = ee;
-            const Fe = Qe.quantity * Qe.pricePerItem;
-            return (0, ke.jsx)(OQ, {
-              itemKey: Be,
-              item: Qe.item,
-              title: Ne.customTitle,
-              quantity: Qe.quantity,
-              pricePerItem: Qe.pricePerItem,
-              seller: Qe.seller,
-              expiresAt: Qe.expiresAt,
-              tier: null !== (Me = null === (Pe = Ne.enchant) || void 0 === Pe ? void 0 : Pe.tier) && void 0 !== Me ? Me : null,
-              busy: fe.isPending(Be) || null !== Qe.seller && !1 === Ne.canBuy,
-              canAfford: fe.canAfford(Ne, Fe),
-              grid: Ee,
-              onBuy: fe.act
-            }, Be)
+              key: pr,
+              item: Cr,
+              meta: br
+            } = rr;
+            const kr = br.quantity * br.pricePerItem;
+            return (0, yr.jsx)(vb, {
+              itemKey: pr,
+              item: br.item,
+              title: Cr.customTitle,
+              quantity: br.quantity,
+              pricePerItem: br.pricePerItem,
+              seller: br.seller,
+              expiresAt: br.expiresAt,
+              tier: null !== (Lr = null === (tr = Cr.enchant) || void 0 === tr ? void 0 : tr.tier) && void 0 !== Lr ? Lr : null,
+              busy: sr.isPending(pr) || null !== br.seller && !1 === Cr.canBuy,
+              canAfford: sr.canAfford(Cr, kr),
+              grid: Kr,
+              onBuy: sr.act
+            }, pr)
           }))
-        }, Pe)]
+        }, tr)]
       })
     }
-    const ZQ = [1, 10, 100],
-      SQ = [1, 10, 100, 999];
+    const jb = [1, 10, 100],
+      gb = [1, 10, 100, 999];
 
-    function rQ(ee) {
-      var Me, Pe, fe, Ee, ge, Ke, ie, de, me, Oe;
+    function cb(rr) {
+      var Lr, tr, sr, Kr, Sr, Nr, qr, Br, ar, er;
       const {
-        t: Re
-      } = (0, Fe.A)(), ue = EQ(), {
-        creator: Ze,
-        mode: Se
-      } = ee, [re, Ie] = (0, Be.useState)(null !== (Me = null === Ze || void 0 === Ze ? void 0 : Ze.meta.item) && void 0 !== Me ? Me : null), [De, be] = (0, Be.useState)(1), [ne, Ae] = (0, Be.useState)(0), [ae, oe] = (0, Be.useState)(""), [we, Je] = (0, Be.useState)(0), Xe = (0, Be.useRef)(re), le = (0, Be.useRef)(!1), [Ge, Ve] = (0, Be.useState)(!1), ye = null !== (Pe = null === Ze || void 0 === Ze ? void 0 : Ze.meta.item) && void 0 !== Pe ? Pe : null, Le = null !== (fe = null === Ze || void 0 === Ze ? void 0 : Ze.meta.owned) && void 0 !== fe ? fe : 0;
-      (0, Be.useEffect)((() => {
-        ee.searching || null === ye || ye === Xe.current || (Xe.current = ye, le.current = !1, Ie(ye), Ae(0), be("list" === Se ? Math.max(1, Le) : 1))
-      }), [ye, ee.searching]);
-      const Ce = !!Ze && !!re && Ze.meta.item === re,
-        We = Ce ? Ze.meta.owned : null !== (Ee = null === (ge = ee.inventory) || void 0 === ge || null === (Ke = ge.find((ee => ee.item === re))) || void 0 === Ke ? void 0 : Ke.quantity) && void 0 !== Ee ? Ee : 0,
-        Ye = "list" === Se ? Math.max(1, We) : 45954,
-        Te = null !== (ie = ee.prices[0]) && void 0 !== ie ? ie : null,
-        xe = ee.prices.length ? Math.round(ee.prices.reduce(((ee, Me) => ee + Me), 0) / ee.prices.length) : null,
-        He = null === (de = ee.inventory) || void 0 === de || null === (me = de.find((ee => ee.item === re))) || void 0 === me ? void 0 : me.sellPrice;
-      (0, Be.useEffect)((() => {
-        var ee;
-        Ce && (be((ee => "list" === Se ? Math.min(Math.max(1, ee), Math.max(1, We)) : ee)), le.current || Ae(null !== (ee = null !== Te && void 0 !== Te ? Te : xe) && void 0 !== ee ? ee : Math.max(1, null !== He && void 0 !== He ? He : 1)))
-      }), [Ce, We, re, Te, xe]);
-      const qe = ee => {
-          le.current = !0, Ae(ee)
+        t: Zr
+      } = (0, kr.z)(), vr = bb(), {
+        creator: wr,
+        mode: xr
+      } = rr, [jr, gr] = (0, pr.useState)(null !== (Lr = null === wr || void 0 === wr ? void 0 : wr.meta.item) && void 0 !== Lr ? Lr : null), [cr, lr] = (0, pr.useState)(1), [ur, Hr] = (0, pr.useState)(0), [Er, Yr] = (0, pr.useState)(""), [Fr, ir] = (0, pr.useState)(0), nr = (0, pr.useRef)(jr), Dr = (0, pr.useRef)(!1), [Tr, Jr] = (0, pr.useState)(!1), Wr = null !== (tr = null === wr || void 0 === wr ? void 0 : wr.meta.item) && void 0 !== tr ? tr : null, Pr = null !== (sr = null === wr || void 0 === wr ? void 0 : wr.meta.owned) && void 0 !== sr ? sr : 0;
+      (0, pr.useEffect)((() => {
+        rr.searching || null === Wr || Wr === nr.current || (nr.current = Wr, Dr.current = !1, gr(Wr), Hr(0), lr("list" === xr ? Math.max(1, Pr) : 1))
+      }), [Wr, rr.searching]);
+      const or = !!wr && !!jr && wr.meta.item === jr,
+        Or = or ? wr.meta.owned : null !== (Kr = null === (Sr = rr.inventory) || void 0 === Sr || null === (Nr = Sr.find((rr => rr.item === jr))) || void 0 === Nr ? void 0 : Nr.quantity) && void 0 !== Kr ? Kr : 0,
+        Ar = "list" === xr ? Math.max(1, Or) : 45954,
+        dr = null !== (qr = rr.prices[0]) && void 0 !== qr ? qr : null,
+        Ir = rr.prices.length ? Math.round(rr.prices.reduce(((rr, Lr) => rr + Lr), 0) / rr.prices.length) : null,
+        Xr = null === (Br = rr.inventory) || void 0 === Br || null === (ar = Br.find((rr => rr.item === jr))) || void 0 === ar ? void 0 : ar.sellPrice;
+      (0, pr.useEffect)((() => {
+        var rr;
+        or && (lr((rr => "list" === xr ? Math.min(Math.max(1, rr), Math.max(1, Or)) : rr)), Dr.current || Hr(null !== (rr = null !== dr && void 0 !== dr ? dr : Ir) && void 0 !== rr ? rr : Math.max(1, null !== Xr && void 0 !== Xr ? Xr : 1)))
+      }), [or, Or, jr, dr, Ir]);
+      const Mr = rr => {
+          Dr.current = !0, Hr(rr)
         },
-        ze = Me => {
-          var Pe, Be, fe;
-          Xe.current = Me, le.current = !1, Ve(!1), oe(""), Je((ee => ee + 1)), Ie(Me), Ae(0), be("list" === Se && null !== (Pe = null === (Be = ee.inventory) || void 0 === Be || null === (fe = Be.find((ee => ee.item === Me))) || void 0 === fe ? void 0 : fe.quantity) && void 0 !== Pe ? Pe : 1), (null === Ze || void 0 === Ze ? void 0 : Ze.meta.item) !== Me && ee.onPickItem(Me)
+        hr = Lr => {
+          var tr, pr, sr;
+          nr.current = Lr, Dr.current = !1, Jr(!1), Yr(""), ir((rr => rr + 1)), gr(Lr), Hr(0), lr("list" === xr && null !== (tr = null === (pr = rr.inventory) || void 0 === pr || null === (sr = pr.find((rr => rr.item === Lr))) || void 0 === sr ? void 0 : sr.quantity) && void 0 !== tr ? tr : 1), (null === wr || void 0 === wr ? void 0 : wr.meta.item) !== Lr && rr.onPickItem(Lr)
         },
-        pe = De * ne,
-        ce = "list" === Se && null !== Ze && void 0 !== Ze && Ze.meta.fee ? function(ee, Me) {
-          const Pe = Math.max(0, Me - ee.taxFreeAllowance);
-          return Math.ceil(Math.round(Pe * ee.rate * 1e6) / 1e6)
-        }(Ze.meta.fee, pe) : 0,
-        je = !!Ze && ue.isPending(Ze.key),
-        se = Ce && !ee.searching && De >= 1 && ne >= 1 && ("order" === Se || We >= De) && !je,
-        he = !!re && !Ce && !ee.searching && De >= 1 && ne >= 1,
-        te = () => {
-          se ? ue.act(Ze.key, `${De}|${ne}`) : he && (ee.onPickItem(re), Ve(!0))
+        mr = cr * ur,
+        Gr = "list" === xr && null !== wr && void 0 !== wr && wr.meta.fee ? function(rr, Lr) {
+          const tr = Math.max(0, Lr - rr.taxFreeAllowance);
+          return Math.ceil(Math.round(tr * rr.rate * 1e6) / 1e6)
+        }(wr.meta.fee, mr) : 0,
+        Qr = !!wr && vr.isPending(wr.key),
+        Vr = or && !rr.searching && cr >= 1 && ur >= 1 && ("order" === xr || Or >= cr) && !Qr,
+        zr = !!jr && !or && !rr.searching && cr >= 1 && ur >= 1,
+        Ur = () => {
+          Vr ? vr.act(wr.key, `${cr}|${ur}`) : zr && (rr.onPickItem(jr), Jr(!0))
         };
-      (0, Be.useEffect)((() => {
-        Ge && Ce && !ee.searching && (Ve(!1), te())
-      }), [Ge, Ce, ee.searching]);
-      const eM = !!re && !Ce && (ee.searching || Ge),
-        MM = re ? MQ(ee.names, re) : "",
-        PM = (0, Be.useMemo)((() => eQ(ee.catalogue, ae).slice(0, 8)), [ee.catalogue, ae]),
-        BM = ("list" === Se ? ZQ.filter((ee => ee < We)) : SQ).map((ee => ({
-          value: ee,
-          label: String(ee)
+      (0, pr.useEffect)((() => {
+        Tr && or && !rr.searching && (Jr(!1), Ur())
+      }), [Tr, or, rr.searching]);
+      const rL = !!jr && !or && (rr.searching || Tr),
+        LL = jr ? pb(rr.names, jr) : "",
+        tL = (0, pr.useMemo)((() => tb(rr.catalogue, Er).slice(0, 8)), [rr.catalogue, Er]),
+        pL = ("list" === xr ? jb.filter((rr => rr < Or)) : gb).map((rr => ({
+          value: rr,
+          label: String(rr)
         })));
-      "list" === Se && We > 0 && BM.push({
-        value: We,
-        label: Re("smpShop:all", {
-          count: We
+      "list" === xr && Or > 0 && pL.push({
+        value: Or,
+        label: Zr("smpShop:all", {
+          count: Or
         })
       });
-      const fM = [];
-      return null !== Te && (Te > 1 && fM.push({
-        value: Te - 1,
-        label: Re("smpShop:undercut", {
-          price: oN(Te - 1)
+      const sL = [];
+      return null !== dr && (dr > 1 && sL.push({
+        value: dr - 1,
+        label: Zr("smpShop:undercut", {
+          price: iC(dr - 1)
         })
-      }), fM.push({
-        value: Te,
-        label: Re("smpShop:lowest", {
-          price: oN(Te)
+      }), sL.push({
+        value: dr,
+        label: Zr("smpShop:lowest", {
+          price: iC(dr)
         })
-      })), null !== xe && xe !== Te && fM.push({
-        value: xe,
-        label: Re("smpShop:average", {
-          price: oN(xe)
+      })), null !== Ir && Ir !== dr && sL.push({
+        value: Ir,
+        label: Zr("smpShop:average", {
+          price: iC(Ir)
         })
-      }), (0, ke.jsxs)("div", {
+      }), (0, yr.jsxs)("div", {
         className: "SmpTradeForm",
-        children: [(0, ke.jsxs)("div", {
+        children: [(0, yr.jsxs)("div", {
           className: "SmpTradeFormHead",
-          children: [(0, ke.jsx)("b", {
-            children: Re("list" === Se ? "smpShop:sellOnMarket" : "smpShop:createOrder")
-          }), (0, ke.jsx)("button", {
+          children: [(0, yr.jsx)("b", {
+            children: Zr("list" === xr ? "smpShop:sellOnMarket" : "smpShop:createOrder")
+          }), (0, yr.jsx)("button", {
             type: "button",
             className: "SmpIconButton",
-            "aria-label": Re("smpShop:close"),
-            onClick: ee.onClose,
-            children: (0, ke.jsx)(Qe.c, {
+            "aria-label": Zr("smpShop:close"),
+            onClick: rr.onClose,
+            children: (0, yr.jsx)(br.d, {
               name: "xmark"
             })
           })]
-        }), "list" === Se && (0, ke.jsx)("div", {
+        }), "list" === xr && (0, yr.jsx)("div", {
           className: "SmpPicker",
           role: "listbox",
-          children: null !== (Oe = ee.inventory) && void 0 !== Oe && Oe.length ? ee.inventory.map((ee => {
+          children: null !== (er = rr.inventory) && void 0 !== er && er.length ? rr.inventory.map((rr => {
             let {
-              item: Me,
-              quantity: Pe
-            } = ee;
-            return (0, ke.jsx)("button", {
+              item: Lr,
+              quantity: tr
+            } = rr;
+            return (0, yr.jsx)("button", {
               type: "button",
-              title: Me,
-              className: Ne()("SmpPickerSlot", {
-                SmpPickerSlotOn: Me === re
+              title: Lr,
+              className: Cr()("SmpPickerSlot", {
+                SmpPickerSlotOn: Lr === jr
               }),
               onClick: () => {
-                ze(Me)
+                hr(Lr)
               },
-              children: (0, ke.jsx)(JN, {
-                item: Me,
-                amount: Pe
+              children: (0, yr.jsx)(DC, {
+                item: Lr,
+                amount: tr
               })
-            }, Me)
-          })) : (0, ke.jsx)("span", {
+            }, Lr)
+          })) : (0, yr.jsx)("span", {
             className: "SmpMuted",
-            children: Re("smpShop:nothingToList")
+            children: Zr("smpShop:nothingToList")
           })
-        }), ("list" === Se || !re) && (0, ke.jsxs)("div", {
+        }), ("list" === xr || !jr) && (0, yr.jsxs)("div", {
           className: "SmpItemSearch",
-          children: [(0, ke.jsx)(ve.d, {
+          children: [(0, yr.jsx)(fr.b, {
             className: "SmpSearchInput",
-            placeholderText: Re("list" === Se ? "smpShop:listSearchPlaceholder" : "smpShop:orderSearchPlaceholder"),
-            defaultValue: ae,
-            onValueChange: oe,
+            placeholderText: Zr("list" === xr ? "smpShop:listSearchPlaceholder" : "smpShop:orderSearchPlaceholder"),
+            defaultValue: Er,
+            onValueChange: Yr,
             blurOnEnter: !0,
             onEnter: () => {
-              PM[0] && ze(PM[0].name)
+              tL[0] && hr(tL[0].name)
             }
-          }, we), PM.length > 0 && (0, ke.jsx)("div", {
+          }, Fr), tL.length > 0 && (0, yr.jsx)("div", {
             className: "SmpPicker",
-            children: PM.map((ee => {
+            children: tL.map((rr => {
               let {
-                name: Me
-              } = ee;
-              return (0, ke.jsx)("button", {
+                name: Lr
+              } = rr;
+              return (0, yr.jsx)("button", {
                 type: "button",
-                title: Me,
-                className: Ne()("SmpPickerSlot", {
-                  SmpPickerSlotOn: Me === re
+                title: Lr,
+                className: Cr()("SmpPickerSlot", {
+                  SmpPickerSlotOn: Lr === jr
                 }),
                 onClick: () => {
-                  ze(Me)
+                  hr(Lr)
                 },
-                children: (0, ke.jsx)(JN, {
-                  item: Me
+                children: (0, yr.jsx)(DC, {
+                  item: Lr
                 })
-              }, Me)
+              }, Lr)
             }))
           })]
-        }), re && (0, ke.jsxs)(ke.Fragment, {
-          children: [(0, ke.jsxs)("div", {
+        }), jr && (0, yr.jsxs)(yr.Fragment, {
+          children: [(0, yr.jsxs)("div", {
             className: "SmpPickedName",
-            children: [MM, eM && (0, ke.jsx)(LN, {})]
-          }), (0, ke.jsxs)("div", {
+            children: [LL, rL && (0, yr.jsx)(OC, {})]
+          }), (0, yr.jsxs)("div", {
             className: "SmpFormGrid",
-            children: [(0, ke.jsxs)("div", {
+            children: [(0, yr.jsxs)("div", {
               className: "SmpField",
-              children: [(0, ke.jsxs)("span", {
-                children: [Re("smpShop:quantity"), "list" === Se && Ce && (0, ke.jsx)("small", {
-                  children: Re("smpShop:youHave", {
-                    count: We
+              children: [(0, yr.jsxs)("span", {
+                children: [Zr("smpShop:quantity"), "list" === xr && or && (0, yr.jsx)("small", {
+                  children: Zr("smpShop:youHave", {
+                    count: Or
                   })
                 })]
-              }), (0, ke.jsx)(CN, {
-                value: De,
-                onChange: be,
-                max: Ye,
-                label: Re("smpShop:quantity")
-              }), (0, ke.jsx)(yN, {
-                options: BM,
-                value: De,
-                onChange: be,
-                ariaLabel: Re("smpShop:quantity")
+              }), (0, yr.jsx)(AC, {
+                value: cr,
+                onChange: lr,
+                max: Ar,
+                label: Zr("smpShop:quantity")
+              }), (0, yr.jsx)(oC, {
+                options: pL,
+                value: cr,
+                onChange: lr,
+                ariaLabel: Zr("smpShop:quantity")
               })]
-            }), (0, ke.jsxs)("div", {
+            }), (0, yr.jsxs)("div", {
               className: "SmpField",
-              children: [(0, ke.jsx)("span", {
-                children: Re("smpShop:pricePerItem")
-              }), (0, ke.jsx)(CN, {
-                value: Math.max(1, ne),
-                onChange: qe,
+              children: [(0, yr.jsx)("span", {
+                children: Zr("smpShop:pricePerItem")
+              }), (0, yr.jsx)(AC, {
+                value: Math.max(1, ur),
+                onChange: Mr,
                 max: 9999999,
-                step: WN,
-                label: Re("smpShop:pricePerItem")
-              }), (0, ke.jsx)(yN, {
-                options: fM,
-                value: ne,
-                onChange: qe,
-                ariaLabel: Re("smpShop:pricePerItem")
+                step: dC,
+                label: Zr("smpShop:pricePerItem")
+              }), (0, yr.jsx)(oC, {
+                options: sL,
+                value: ur,
+                onChange: Mr,
+                ariaLabel: Zr("smpShop:pricePerItem")
               })]
             })]
-          }), "list" === Se && (0, ke.jsxs)("div", {
+          }), "list" === xr && (0, yr.jsxs)("div", {
             className: "SmpTradeSummary",
-            children: [(0, ke.jsxs)("span", {
-              children: [Re("smpShop:youGet"), " ", (0, ke.jsx)(XN, {
-                amount: Math.max(0, pe - ce),
+            children: [(0, yr.jsxs)("span", {
+              children: [Zr("smpShop:youGet"), " ", (0, yr.jsx)(TC, {
+                amount: Math.max(0, mr - Gr),
                 exact: !0
               })]
-            }), (0, ke.jsx)("small", {
-              children: ce > 0 ? Re("smpShop:listingFee", {
-                fee: ce.toLocaleString("en-US")
-              }) : Re("smpShop:listingRules")
+            }), (0, yr.jsx)("small", {
+              children: Gr > 0 ? Zr("smpShop:listingFee", {
+                fee: Gr.toLocaleString("en-US")
+              }) : Zr("smpShop:listingRules")
             })]
-          }), (0, ke.jsx)(Ue.v, {
+          }), (0, yr.jsx)(Rr.n, {
             className: "SmpSubmit",
-            disabled: !se && !he && !je,
-            loading: je || eM || Ce && ee.searching,
-            onClick: te,
-            children: "list" === Se ? Re("smpShop:listButton", {
-              count: De,
-              item: MM
-            }) : (0, ke.jsxs)(ke.Fragment, {
-              children: [Re("smpShop:orderButton", {
-                count: De,
-                item: MM
-              }), " ", ne >= 1 && (0, ke.jsx)(XN, {
-                amount: pe
+            disabled: !Vr && !zr && !Qr,
+            loading: Qr || rL || or && rr.searching,
+            onClick: Ur,
+            children: "list" === xr ? Zr("smpShop:listButton", {
+              count: cr,
+              item: LL
+            }) : (0, yr.jsxs)(yr.Fragment, {
+              children: [Zr("smpShop:orderButton", {
+                count: cr,
+                item: LL
+              }), " ", ur >= 1 && (0, yr.jsx)(TC, {
+                amount: mr
               })]
             })
           })]
@@ -5376,653 +5376,653 @@ export const modules = {
       })
     }
 
-    function IQ() {
-      var ee;
+    function lb() {
+      var rr;
       const {
-        t: Me
-      } = (0, Fe.A)(), Pe = EQ(), fe = null === (ee = Pe.shopInfo[Pe.categoryKey]) || void 0 === ee ? void 0 : ee.items, Ee = pN(fe, "search"), Ne = pN(fe, "creator"), Qe = zN(fe, "enchantedCreator"), ge = zN(fe, "listing"), Ke = pN(fe, "empty"), ie = gQ(Ee, ge.length > 0 || null !== Ke), {
-        searched: de,
-        shown: me,
-        loading: Oe
-      } = ie, [Re, ue] = (0, Be.useState)(!1), [Ze, Se] = function() {
-        const [ee, Me] = (0, mQ.c)("smpMarketView", "list");
-        return ["grid" === ee ? "grid" : "list", Me]
-      }(), re = "grid" === Ze, Ie = (0, Be.useMemo)((() => ge.filter((ee => {
+        t: Lr
+      } = (0, kr.z)(), tr = bb(), sr = null === (rr = tr.shopInfo[tr.categoryKey]) || void 0 === rr ? void 0 : rr.items, Kr = QC(sr, "search"), Cr = QC(sr, "creator"), br = GC(sr, "enchantedCreator"), Sr = GC(sr, "listing"), Nr = QC(sr, "empty"), qr = Nb(Kr, Sr.length > 0 || null !== Nr), {
+        searched: Br,
+        shown: ar,
+        loading: er
+      } = qr, [Zr, vr] = (0, pr.useState)(!1), [wr, xr] = function() {
+        const [rr, Lr] = (0, Zb.d)("smpMarketView", "list");
+        return ["grid" === rr ? "grid" : "list", Lr]
+      }(), jr = "grid" === wr, gr = (0, pr.useMemo)((() => Sr.filter((rr => {
         let {
-          meta: Me
-        } = ee;
-        return null !== Me.seller && Me.item === de
-      })).map((ee => {
+          meta: Lr
+        } = rr;
+        return null !== Lr.seller && Lr.item === Br
+      })).map((rr => {
         let {
-          meta: Me
-        } = ee;
-        return Me.pricePerItem
-      })).sort(((ee, Me) => ee - Me))), [ge, de]), De = (0, Be.useMemo)((() => {
-        const ee = new Set(ie.catalogue.map((ee => {
+          meta: Lr
+        } = rr;
+        return Lr.pricePerItem
+      })).sort(((rr, Lr) => rr - Lr))), [Sr, Br]), cr = (0, pr.useMemo)((() => {
+        const rr = new Set(qr.catalogue.map((rr => {
           let {
-            name: Me
-          } = ee;
-          return Me
+            name: Lr
+          } = rr;
+          return Lr
         })));
-        return function(ee) {
-          for (const Me in ee)
-            if ("sell" === ee[Me].smp) return zN(ee[Me].items, "sell").filter((ee => {
+        return function(rr) {
+          for (const Lr in rr)
+            if ("sell" === rr[Lr].smp) return GC(rr[Lr].items, "sell").filter((rr => {
               let {
-                item: Me
-              } = ee;
-              return !Me.enchant
-            })).map((ee => {
+                item: Lr
+              } = rr;
+              return !Lr.enchant
+            })).map((rr => {
               let {
-                meta: Me
-              } = ee;
+                meta: Lr
+              } = rr;
               return {
-                item: Me.item,
-                quantity: Me.quantity,
-                sellPrice: Me.pricePerItem
+                item: Lr.item,
+                quantity: Lr.quantity,
+                sellPrice: Lr.pricePerItem
               }
             }));
           return []
-        }(Pe.shopInfo).filter((Me => {
+        }(tr.shopInfo).filter((Lr => {
           let {
-            item: Pe
-          } = Me;
-          return ee.has(Pe)
+            item: tr
+          } = Lr;
+          return rr.has(tr)
         }))
-      }), [Pe.shopInfo, ie.catalogue]);
-      return (0, ke.jsx)(iQ, {
-        browser: ie,
+      }), [tr.shopInfo, qr.catalogue]);
+      return (0, yr.jsx)(ab, {
+        browser: qr,
         className: "SmpMarketTab",
-        recentLabel: Me("smpShop:recentlyListed"),
-        action: (0, ke.jsx)(Ue.v, {
+        recentLabel: Lr("smpShop:recentlyListed"),
+        action: (0, yr.jsx)(Rr.n, {
           className: "SmpSellButton",
           onClick: () => {
-            ue((ee => !ee))
+            vr((rr => !rr))
           },
-          children: Me("smpShop:sell")
+          children: Lr("smpShop:sell")
         }),
-        above: Re && (0, ke.jsxs)(ke.Fragment, {
-          children: [(0, ke.jsx)(rQ, {
+        above: Zr && (0, yr.jsxs)(yr.Fragment, {
+          children: [(0, yr.jsx)(cb, {
             mode: "list",
-            creator: Ne,
-            inventory: De,
-            catalogue: ie.catalogue,
-            names: ie.names,
-            searching: Oe,
-            prices: Ie,
-            onPickItem: ie.searchFor,
+            creator: Cr,
+            inventory: cr,
+            catalogue: qr.catalogue,
+            names: qr.names,
+            searching: er,
+            prices: gr,
+            onPickItem: qr.searchFor,
             onClose: () => {
-              ue(!1)
+              vr(!1)
             }
-          }), Qe.length > 0 && (0, ke.jsx)(DQ, {
-            entries: Qe
+          }), br.length > 0 && (0, yr.jsx)(fb, {
+            entries: br
           })]
         }),
-        listControls: (0, ke.jsx)(RQ, {
-          view: Ze,
-          onChange: Se
+        listControls: (0, yr.jsx)(wb, {
+          view: wr,
+          onChange: xr
         }),
-        summary: me && (ge.length > 0 ? Me(1 === ge.length ? "smpShop:listingSummaryOne" : "smpShop:listingSummary", {
-          count: ge.length,
-          price: oN(dQ(ge, "min"))
-        }) : Me("smpShop:noOneSelling", {
-          item: MQ(ie.names, me)
+        summary: ar && (Sr.length > 0 ? Lr(1 === Sr.length ? "smpShop:listingSummaryOne" : "smpShop:listingSummary", {
+          count: Sr.length,
+          price: iC(eb(Sr, "min"))
+        }) : Lr("smpShop:noOneSelling", {
+          item: pb(qr.names, ar)
         })),
-        list: Oe ? (0, ke.jsx)(lN, {
-          grid: re
-        }) : ge.length > 0 ? (0, ke.jsx)(uQ, {
-          entries: ge,
-          view: Ze
-        }) : Ke ? (0, ke.jsx)(VN, {
-          entry: Ke
-        }) : (0, ke.jsx)(lN, {
+        list: er ? (0, yr.jsx)(JC, {
+          grid: jr
+        }) : Sr.length > 0 ? (0, yr.jsx)(xb, {
+          entries: Sr,
+          view: wr
+        }) : Nr ? (0, yr.jsx)(PC, {
+          entry: Nr
+        }) : (0, yr.jsx)(JC, {
           count: 3,
-          grid: re
+          grid: jr
         })
       })
     }
 
-    function DQ(ee) {
+    function fb(rr) {
       let {
-        entries: Me
-      } = ee;
+        entries: Lr
+      } = rr;
       const {
-        t: Pe
-      } = (0, Fe.A)(), fe = EQ(), [Ee, Ne] = (0, Be.useState)({});
-      return (0, ke.jsx)("div", {
+        t: tr
+      } = (0, kr.z)(), sr = bb(), [Kr, Cr] = (0, pr.useState)({});
+      return (0, yr.jsx)("div", {
         className: "SmpList",
-        children: Me.map((ee => {
-          var Me, Be, Qe;
+        children: Lr.map((rr => {
+          var Lr, pr, br;
           let {
-            key: Fe,
-            item: ge,
-            meta: Ke
-          } = ee;
-          const ie = null !== (Me = Ee[Fe]) && void 0 !== Me ? Me : 1;
-          return (0, ke.jsxs)("div", {
+            key: kr,
+            item: Sr,
+            meta: Nr
+          } = rr;
+          const qr = null !== (Lr = Kr[kr]) && void 0 !== Lr ? Lr : 1;
+          return (0, yr.jsxs)("div", {
             className: "SmpRow",
-            children: [(0, ke.jsx)(JN, {
-              item: Ke.item,
-              amount: Ke.quantity,
-              tier: null !== (Be = null === (Qe = ge.enchant) || void 0 === Qe ? void 0 : Qe.tier) && void 0 !== Be ? Be : null
-            }), (0, ke.jsxs)("div", {
+            children: [(0, yr.jsx)(DC, {
+              item: Nr.item,
+              amount: Nr.quantity,
+              tier: null !== (pr = null === (br = Sr.enchant) || void 0 === br ? void 0 : br.tier) && void 0 !== pr ? pr : null
+            }), (0, yr.jsxs)("div", {
               className: "SmpRowText",
-              children: [(0, ke.jsx)("b", {
-                children: (0, ke.jsx)(rN.e, {
-                  text: ge.customTitle
+              children: [(0, yr.jsx)("b", {
+                children: (0, yr.jsx)(cC.c, {
+                  text: Sr.customTitle
                 })
-              }), (0, ke.jsx)("small", {
-                children: Pe("smpShop:enchantedListing")
+              }), (0, yr.jsx)("small", {
+                children: tr("smpShop:enchantedListing")
               })]
-            }), (0, ke.jsx)(CN, {
-              value: ie,
-              onChange: ee => {
-                Ne({
-                  ...Ee,
-                  [Fe]: ee
+            }), (0, yr.jsx)(AC, {
+              value: qr,
+              onChange: rr => {
+                Cr({
+                  ...Kr,
+                  [kr]: rr
                 })
               },
               max: 9999999,
-              step: WN,
-              label: Pe("smpShop:pricePerItem")
-            }), (0, ke.jsxs)(Ue.v, {
-              loading: fe.isPending(Fe),
+              step: dC,
+              label: tr("smpShop:pricePerItem")
+            }), (0, yr.jsxs)(Rr.n, {
+              loading: sr.isPending(kr),
               onClick: () => {
-                fe.act(Fe, String(ie))
+                sr.act(kr, String(qr))
               },
-              children: [Pe("smpShop:list"), " ", (0, ke.jsx)(XN, {
-                amount: ie
+              children: [tr("smpShop:list"), " ", (0, yr.jsx)(TC, {
+                amount: qr
               })]
             })]
-          }, Fe)
+          }, kr)
         }))
       })
     }
-    const bQ = (0, Be.memo)((function(ee) {
+    const ub = (0, pr.memo)((function(rr) {
       let {
-        itemKey: Me,
-        item: Pe,
-        quantity: Be,
-        pricePerItem: fe,
-        tier: Ee,
-        selected: Qe,
-        onSelect: Fe
-      } = ee;
-      return (0, ke.jsxs)("button", {
+        itemKey: Lr,
+        item: tr,
+        quantity: pr,
+        pricePerItem: sr,
+        tier: Kr,
+        selected: br,
+        onSelect: kr
+      } = rr;
+      return (0, yr.jsxs)("button", {
         type: "button",
-        className: Ne()("SmpInventorySlot", {
-          SmpInventorySlotOn: Qe
+        className: Cr()("SmpInventorySlot", {
+          SmpInventorySlotOn: br
         }),
-        title: Pe,
+        title: tr,
         onClick: () => {
-          Fe(Me)
+          kr(Lr)
         },
-        children: [(0, ke.jsx)(JN, {
-          item: Pe,
-          amount: Be,
-          tier: Ee
-        }), (0, ke.jsx)(XN, {
-          amount: fe
+        children: [(0, yr.jsx)(DC, {
+          item: tr,
+          amount: pr,
+          tier: Kr
+        }), (0, yr.jsx)(TC, {
+          amount: sr
         })]
       })
     }));
 
-    function vQ() {
-      var ee;
+    function Hb() {
+      var rr;
       const {
-        t: Me
-      } = (0, Fe.A)(), Pe = EQ(), fe = null === (ee = Pe.shopInfo[Pe.categoryKey]) || void 0 === ee ? void 0 : ee.items, Ee = zN(fe, "sell"), Qe = pN(fe, "empty"), [ge, Ue] = (0, Be.useState)(null), [Ke, ie] = (0, Be.useState)({}), de = Ee.find((ee => {
+        t: Lr
+      } = (0, kr.z)(), tr = bb(), sr = null === (rr = tr.shopInfo[tr.categoryKey]) || void 0 === rr ? void 0 : rr.items, Kr = GC(sr, "sell"), br = QC(sr, "empty"), [Sr, Rr] = (0, pr.useState)(null), [Nr, qr] = (0, pr.useState)({}), Br = Kr.find((rr => {
         let {
-          key: Me
-        } = ee;
-        return Me === ge
+          key: Lr
+        } = rr;
+        return Lr === Sr
       }));
-      return 0 === Ee.length ? (0, ke.jsx)("div", {
+      return 0 === Kr.length ? (0, yr.jsx)("div", {
         className: "SmpScreen",
-        children: (0, ke.jsx)(GN, {
-          title: Qe ? (0, ke.jsx)(rN.e, {
-            text: Qe.item.customTitle
-          }) : Me("smpShop:nothingToSell"),
-          children: Qe && (0, ke.jsx)(rN.e, {
-            text: Qe.item.description
+        children: (0, yr.jsx)(WC, {
+          title: br ? (0, yr.jsx)(cC.c, {
+            text: br.item.customTitle
+          }) : Lr("smpShop:nothingToSell"),
+          children: br && (0, yr.jsx)(cC.c, {
+            text: br.item.description
           })
         })
-      }) : (0, ke.jsxs)("div", {
+      }) : (0, yr.jsxs)("div", {
         className: "SmpScreen SmpInstantSellTab",
-        children: [(0, ke.jsx)("div", {
+        children: [(0, yr.jsx)("div", {
           className: "SmpInventoryGrid",
-          children: Ee.map((ee => {
-            var Me, Pe;
+          children: Kr.map((rr => {
+            var Lr, tr;
             let {
-              key: Be,
-              item: fe,
-              meta: Ee
-            } = ee;
-            return (0, ke.jsx)(bQ, {
-              itemKey: Be,
-              item: Ee.item,
-              quantity: Ee.quantity,
-              pricePerItem: Ee.pricePerItem,
-              tier: null !== (Me = null === (Pe = fe.enchant) || void 0 === Pe ? void 0 : Pe.tier) && void 0 !== Me ? Me : null,
-              selected: Be === ge,
-              onSelect: Ue
-            }, Be)
+              key: pr,
+              item: sr,
+              meta: Kr
+            } = rr;
+            return (0, yr.jsx)(ub, {
+              itemKey: pr,
+              item: Kr.item,
+              quantity: Kr.quantity,
+              pricePerItem: Kr.pricePerItem,
+              tier: null !== (Lr = null === (tr = sr.enchant) || void 0 === tr ? void 0 : tr.tier) && void 0 !== Lr ? Lr : null,
+              selected: pr === Sr,
+              onSelect: Rr
+            }, pr)
           }))
-        }), (0, ke.jsx)("div", {
-          className: Ne()("SmpSellBar", {
-            SmpSellBarIdle: !de
+        }), (0, yr.jsx)("div", {
+          className: Cr()("SmpSellBar", {
+            SmpSellBarIdle: !Br
           }),
-          children: de ? (0, ke.jsx)(nQ, {
-            entry: de,
-            choice: PQ(de.item, Ke[de.key]),
-            onChoose: ee => {
-              ie({
-                ...Ke,
-                [de.key]: ee
+          children: Br ? (0, yr.jsx)(Eb, {
+            entry: Br,
+            choice: sb(Br.item, Nr[Br.key]),
+            onChoose: rr => {
+              qr({
+                ...Nr,
+                [Br.key]: rr
               })
             }
-          }) : (0, ke.jsx)("span", {
+          }) : (0, yr.jsx)("span", {
             className: "SmpMuted",
-            children: Me("smpShop:tapToSell")
+            children: Lr("smpShop:tapToSell")
           })
         })]
       })
     }
 
-    function nQ(ee) {
-      var Me, Pe, Be, fe;
+    function Eb(rr) {
+      var Lr, tr, pr, sr;
       let {
-        entry: Ee,
-        choice: Ne,
-        onChoose: Qe
-      } = ee;
+        entry: Kr,
+        choice: Cr,
+        onChoose: br
+      } = rr;
       const {
-        t: ge
-      } = (0, Fe.A)(), Ke = EQ(), {
-        key: ie,
-        item: de,
-        meta: me
-      } = Ee, Oe = hN("dropdown" === (null === (Me = de.userInput) || void 0 === Me ? void 0 : Me.type) ? de.userInput.dropdownOptions : []), Re = null === Ne ? 0 : -(0, dN.d)(de, Ne);
-      return (0, ke.jsxs)(ke.Fragment, {
-        children: [(0, ke.jsx)(JN, {
-          item: me.item,
-          amount: me.quantity,
-          tier: null !== (Pe = null === (Be = de.enchant) || void 0 === Be ? void 0 : Be.tier) && void 0 !== Pe ? Pe : null
-        }), (0, ke.jsxs)("div", {
+        t: Sr
+      } = (0, kr.z)(), Nr = bb(), {
+        key: qr,
+        item: Br,
+        meta: ar
+      } = Kr, er = rb("dropdown" === (null === (Lr = Br.userInput) || void 0 === Lr ? void 0 : Lr.type) ? Br.userInput.dropdownOptions : []), Zr = null === Cr ? 0 : -(0, eC.b)(Br, Cr);
+      return (0, yr.jsxs)(yr.Fragment, {
+        children: [(0, yr.jsx)(DC, {
+          item: ar.item,
+          amount: ar.quantity,
+          tier: null !== (tr = null === (pr = Br.enchant) || void 0 === pr ? void 0 : pr.tier) && void 0 !== tr ? tr : null
+        }), (0, yr.jsxs)("div", {
           className: "SmpRowText",
-          children: [(0, ke.jsx)("b", {
-            children: (0, ke.jsx)(rN.e, {
-              text: null !== (fe = de.customTitle) && void 0 !== fe ? fe : me.item
+          children: [(0, yr.jsx)("b", {
+            children: (0, yr.jsx)(cC.c, {
+              text: null !== (sr = Br.customTitle) && void 0 !== sr ? sr : ar.item
             })
-          }), (0, ke.jsx)("small", {
-            children: ge("smpShop:sellEach", {
-              count: me.quantity
+          }), (0, yr.jsx)("small", {
+            children: Sr("smpShop:sellEach", {
+              count: ar.quantity
             })
           })]
-        }), (0, ke.jsx)(yN, {
-          options: Oe.map((ee => {
+        }), (0, yr.jsx)(oC, {
+          options: er.map((rr => {
             let {
-              label: Me,
-              quantity: Pe,
-              isAll: Be
-            } = ee;
+              label: Lr,
+              quantity: tr,
+              isAll: pr
+            } = rr;
             return {
-              value: Me,
-              label: Be ? ge("smpShop:all", {
-                count: Pe
-              }) : String(Pe)
+              value: Lr,
+              label: pr ? Sr("smpShop:all", {
+                count: tr
+              }) : String(tr)
             }
           })),
-          value: Ne,
-          onChange: Qe,
-          ariaLabel: ge("smpShop:quantity")
-        }), (0, ke.jsxs)(Ue.v, {
-          loading: Ke.isPending(ie),
-          disabled: null === Ne,
+          value: Cr,
+          onChange: br,
+          ariaLabel: Sr("smpShop:quantity")
+        }), (0, yr.jsxs)(Rr.n, {
+          loading: Nr.isPending(qr),
+          disabled: null === Cr,
           onClick: () => {
-            Ke.act(ie, Ne)
+            Nr.act(qr, Cr)
           },
-          children: [ge("smpShop:sellButton"), " ", (0, ke.jsx)(XN, {
-            amount: Re
+          children: [Sr("smpShop:sellButton"), " ", (0, yr.jsx)(TC, {
+            amount: Zr
           })]
         })]
       })
     }
-    var AQ = Pe(3280),
-      aQ = Pe(2381),
-      oQ = Pe(36142),
-      wQ = Pe(3186);
+    var Yb = tr(3328),
+      Fb = tr(2369),
+      ib = tr(35958),
+      nb = tr(3227);
 
-    function JQ(ee) {
+    function Db(rr) {
       let {
-        count: Me
-      } = ee;
+        count: Lr
+      } = rr;
       const {
-        t: Pe
-      } = (0, Fe.A)(), Be = (0, ue.c)().userContext.getPlayerRanks().includes(xe.f.rank), fe = (0, oQ.g)(), Ee = Be ? AQ.n : AQ.h;
-      return (0, ke.jsxs)("h3", {
+        t: tr
+      } = (0, kr.z)(), pr = (0, vr.b)().userContext.getPlayerRanks().includes(Ir.f.rank), sr = (0, ib.h)(), Kr = pr ? Yb.j : Yb.e;
+      return (0, yr.jsxs)("h3", {
         className: "SmpSectionTitle SmpListingsTitle",
-        children: [Pe(Me > Ee ? "smpShop:listingsOverLimit" : "smpShop:activeListingsOfLimit", {
-          count: Me,
-          limit: Ee
-        }), !Be && fe && (0, ke.jsxs)("button", {
+        children: [tr(Lr > Kr ? "smpShop:listingsOverLimit" : "smpShop:activeListingsOfLimit", {
+          count: Lr,
+          limit: Kr
+        }), !pr && sr && (0, yr.jsxs)("button", {
           type: "button",
           className: "SmpLink SmpHyperLimit",
           onClick: () => {
-            (0, wQ.q)("smpListings", "hyperLimit")
+            (0, nb.w)("smpListings", "hyperLimit")
           },
-          children: [(0, ke.jsx)(aQ.c, {}), " ", Pe("smpShop:hyperRankUpTo", {
-            count: AQ.n
+          children: [(0, yr.jsx)(Fb.c, {}), " ", tr("smpShop:hyperRankUpTo", {
+            count: Yb.j
           })]
         })]
       })
     }
 
-    function XQ() {
-      var ee;
+    function Tb() {
+      var rr;
       const {
-        t: Me
-      } = (0, Fe.A)(), Pe = EQ(), Be = null === (ee = Pe.shopInfo[Pe.categoryKey]) || void 0 === ee ? void 0 : ee.items, fe = zN(Be, "collect"), Ee = zN(Be, "myListing"), Ne = (ee, Me) => Pe.isPending(ee) || !1 === Me.canBuy;
-      return (0, ke.jsxs)("div", {
+        t: Lr
+      } = (0, kr.z)(), tr = bb(), pr = null === (rr = tr.shopInfo[tr.categoryKey]) || void 0 === rr ? void 0 : rr.items, sr = GC(pr, "collect"), Kr = GC(pr, "myListing"), Cr = (rr, Lr) => tr.isPending(rr) || !1 === Lr.canBuy;
+      return (0, yr.jsxs)("div", {
         className: "SmpScreen",
-        children: [(0, ke.jsx)("h3", {
+        children: [(0, yr.jsx)("h3", {
           className: "SmpSectionTitle",
-          children: Me("smpShop:readyToCollect")
-        }), fe.length > 0 ? (0, ke.jsx)("div", {
+          children: Lr("smpShop:readyToCollect")
+        }), sr.length > 0 ? (0, yr.jsx)("div", {
           className: "SmpList",
-          children: fe.map((ee => {
-            var Be, fe;
+          children: sr.map((rr => {
+            var pr, sr;
             let {
-              key: Ee,
-              item: Qe,
-              meta: Fe
-            } = ee;
-            return (0, ke.jsxs)("div", {
+              key: Kr,
+              item: br,
+              meta: kr
+            } = rr;
+            return (0, yr.jsxs)("div", {
               className: "SmpRow",
-              children: [(0, ke.jsx)(JN, {
-                item: "sold" === Fe.type ? "Gold Coin" : Fe.item,
-                amount: "sold" === Fe.type ? 0 : Fe.quantity,
-                tier: null !== (Be = null === (fe = Qe.enchant) || void 0 === fe ? void 0 : fe.tier) && void 0 !== Be ? Be : null
-              }), (0, ke.jsxs)("div", {
+              children: [(0, yr.jsx)(DC, {
+                item: "sold" === kr.type ? "Gold Coin" : kr.item,
+                amount: "sold" === kr.type ? 0 : kr.quantity,
+                tier: null !== (pr = null === (sr = br.enchant) || void 0 === sr ? void 0 : sr.tier) && void 0 !== pr ? pr : null
+              }), (0, yr.jsxs)("div", {
                 className: "SmpRowText",
-                children: [(0, ke.jsx)("b", {
-                  children: (0, ke.jsx)(rN.e, {
-                    text: Qe.customTitle
+                children: [(0, yr.jsx)("b", {
+                  children: (0, yr.jsx)(cC.c, {
+                    text: br.customTitle
                   })
-                }), (0, ke.jsx)("small", {
-                  children: (0, ke.jsx)(rN.e, {
-                    text: Qe.description
+                }), (0, yr.jsx)("small", {
+                  children: (0, yr.jsx)(cC.c, {
+                    text: br.description
                   })
                 })]
-              }), (0, ke.jsx)(Ue.o, {
-                loading: Ne(Ee, Qe),
+              }), (0, yr.jsx)(Rr.j, {
+                loading: Cr(Kr, br),
                 onClick: () => {
-                  Pe.act(Ee)
+                  tr.act(Kr)
                 },
-                children: Me("smpShop:collect")
+                children: Lr("smpShop:collect")
               })]
-            }, Ee)
+            }, Kr)
           }))
-        }) : (0, ke.jsx)(GN, {
-          title: Me("smpShop:nothingToCollect"),
-          children: Me("smpShop:nothingToCollectHint")
-        }), (0, ke.jsx)(JQ, {
-          count: Ee.length
-        }), Ee.length > 0 ? (0, ke.jsx)("div", {
+        }) : (0, yr.jsx)(WC, {
+          title: Lr("smpShop:nothingToCollect"),
+          children: Lr("smpShop:nothingToCollectHint")
+        }), (0, yr.jsx)(Db, {
+          count: Kr.length
+        }), Kr.length > 0 ? (0, yr.jsx)("div", {
           className: "SmpList",
-          children: Ee.map((ee => {
-            var Be, fe;
+          children: Kr.map((rr => {
+            var pr, sr;
             let {
-              key: Ee,
-              item: Qe,
-              meta: Fe
-            } = ee;
-            return (0, ke.jsxs)("div", {
+              key: Kr,
+              item: br,
+              meta: kr
+            } = rr;
+            return (0, yr.jsxs)("div", {
               className: "SmpRow",
-              children: [(0, ke.jsx)(JN, {
-                item: Fe.item,
-                amount: Fe.quantity,
-                tier: null !== (Be = null === (fe = Qe.enchant) || void 0 === fe ? void 0 : fe.tier) && void 0 !== Be ? Be : null
-              }), (0, ke.jsxs)("div", {
+              children: [(0, yr.jsx)(DC, {
+                item: kr.item,
+                amount: kr.quantity,
+                tier: null !== (pr = null === (sr = br.enchant) || void 0 === sr ? void 0 : sr.tier) && void 0 !== pr ? pr : null
+              }), (0, yr.jsxs)("div", {
                 className: "SmpRowText",
-                children: [(0, ke.jsx)("b", {
-                  children: (0, ke.jsx)(rN.e, {
-                    text: Qe.customTitle
+                children: [(0, yr.jsx)("b", {
+                  children: (0, yr.jsx)(cC.c, {
+                    text: br.customTitle
                   })
-                }), (0, ke.jsx)("small", {
-                  children: Me("smpShop:timeLeft", {
-                    time: sN(Fe.expiresAt)
+                }), (0, yr.jsx)("small", {
+                  children: Lr("smpShop:timeLeft", {
+                    time: UC(kr.expiresAt)
                   })
                 })]
-              }), (0, ke.jsxs)("div", {
+              }), (0, yr.jsxs)("div", {
                 className: "SmpRowPrice",
-                children: [(0, ke.jsx)(XN, {
-                  amount: Fe.pricePerItem
-                }), (0, ke.jsx)("small", {
-                  children: Me("smpShop:each")
+                children: [(0, yr.jsx)(TC, {
+                  amount: kr.pricePerItem
+                }), (0, yr.jsx)("small", {
+                  children: Lr("smpShop:each")
                 })]
-              }), (0, ke.jsx)(Ue.K, {
-                loading: Ne(Ee, Qe),
+              }), (0, yr.jsx)(Rr.F, {
+                loading: Cr(Kr, br),
                 onClick: () => {
-                  Pe.act(Ee)
+                  tr.act(Kr)
                 },
-                children: Me("smpShop:cancel")
+                children: Lr("smpShop:cancel")
               })]
-            }, Ee)
+            }, Kr)
           }))
-        }) : (0, ke.jsx)(GN, {
-          title: Me("smpShop:noActiveListings"),
-          children: Me("smpShop:noActiveListingsHint")
+        }) : (0, yr.jsx)(WC, {
+          title: Lr("smpShop:noActiveListings"),
+          children: Lr("smpShop:noActiveListingsHint")
         })]
       })
     }
 
-    function lQ(ee) {
+    function Jb(rr) {
       let {
-        done: Me,
-        of: Pe
-      } = ee;
-      return (0, ke.jsx)("span", {
+        done: Lr,
+        of: tr
+      } = rr;
+      return (0, yr.jsx)("span", {
         className: "SmpProgress",
-        children: (0, ke.jsx)("i", {
+        children: (0, yr.jsx)("i", {
           style: {
-            width: `${Math.min(100,Me/Math.max(1,Pe)*100)}%`
+            width: `${Math.min(100,Lr/Math.max(1,tr)*100)}%`
           }
         })
       })
     }
 
-    function GQ(ee) {
-      var Me, Pe, Be;
+    function Wb(rr) {
+      var Lr, tr, pr;
       let {
-        entry: fe,
-        choice: Ee,
-        onChoose: Ne
-      } = ee;
+        entry: sr,
+        choice: Kr,
+        onChoose: Cr
+      } = rr;
       const {
-        t: Qe
-      } = (0, Fe.A)(), ge = EQ(), {
-        key: Ke,
-        item: ie,
-        meta: de
-      } = fe, me = "dropdown" === (null === (Me = ie.userInput) || void 0 === Me ? void 0 : Me.type) ? ie.userInput.dropdownOptions : [], Oe = !0 === de.processing, Re = null !== de.creator && (de.owned > 0 || Oe), ue = Re && de.owned > 0 ? hN(me) : [], Ze = null === Ee ? 0 : null !== (Pe = null === (Be = ue.find((ee => ee.label === Ee))) || void 0 === Be ? void 0 : Be.quantity) && void 0 !== Pe ? Pe : 0;
-      return (0, ke.jsxs)("div", {
+        t: br
+      } = (0, kr.z)(), Sr = bb(), {
+        key: Nr,
+        item: qr,
+        meta: Br
+      } = sr, ar = "dropdown" === (null === (Lr = qr.userInput) || void 0 === Lr ? void 0 : Lr.type) ? qr.userInput.dropdownOptions : [], er = !0 === Br.processing, Zr = null !== Br.creator && (Br.owned > 0 || er), vr = Zr && Br.owned > 0 ? rb(ar) : [], wr = null === Kr ? 0 : null !== (tr = null === (pr = vr.find((rr => rr.label === Kr))) || void 0 === pr ? void 0 : pr.quantity) && void 0 !== tr ? tr : 0;
+      return (0, yr.jsxs)("div", {
         className: "SmpRow SmpOrderRow",
-        children: [(0, ke.jsx)(JN, {
-          item: de.item
-        }), (0, ke.jsxs)("div", {
+        children: [(0, yr.jsx)(DC, {
+          item: Br.item
+        }), (0, yr.jsxs)("div", {
           className: "SmpRowText",
-          children: [(0, ke.jsx)("b", {
-            children: (0, ke.jsx)(rN.e, {
-              text: ie.customTitle
+          children: [(0, yr.jsx)("b", {
+            children: (0, yr.jsx)(cC.c, {
+              text: qr.customTitle
             })
-          }), (0, ke.jsxs)("small", {
-            children: [(0, ke.jsx)(XN, {
-              amount: de.pricePerItem
-            }), " ", Qe("smpShop:each"), " \xb7", " ", null === de.creator ? Qe("smpShop:you") : (0, ke.jsx)(rN.e, {
+          }), (0, yr.jsxs)("small", {
+            children: [(0, yr.jsx)(TC, {
+              amount: Br.pricePerItem
+            }), " ", br("smpShop:each"), " \xb7", " ", null === Br.creator ? br("smpShop:you") : (0, yr.jsx)(cC.c, {
               text: [{
-                entityName: de.creator
+                entityName: Br.creator
               }]
             })]
-          }), (0, ke.jsx)(lQ, {
-            done: de.delivered,
-            of: de.wanted
+          }), (0, yr.jsx)(Jb, {
+            done: Br.delivered,
+            of: Br.wanted
           })]
-        }), Re ? (0, ke.jsxs)(ke.Fragment, {
-          children: [(0, ke.jsx)(yN, {
-            options: ue.map((ee => {
+        }), Zr ? (0, yr.jsxs)(yr.Fragment, {
+          children: [(0, yr.jsx)(oC, {
+            options: vr.map((rr => {
               let {
-                label: Me,
-                quantity: Pe,
-                isAll: Be
-              } = ee;
+                label: Lr,
+                quantity: tr,
+                isAll: pr
+              } = rr;
               return {
-                value: Me,
-                label: Be ? Qe("smpShop:max", {
-                  count: Pe
-                }) : String(Pe)
+                value: Lr,
+                label: pr ? br("smpShop:max", {
+                  count: tr
+                }) : String(tr)
               }
             })),
-            value: Ee,
-            onChange: Ne,
-            ariaLabel: Qe("smpShop:quantity")
-          }), (0, ke.jsxs)(Ue.v, {
-            loading: ge.isPending(Ke) || Oe,
-            disabled: null === Ee,
+            value: Kr,
+            onChange: Cr,
+            ariaLabel: br("smpShop:quantity")
+          }), (0, yr.jsxs)(Rr.n, {
+            loading: Sr.isPending(Nr) || er,
+            disabled: null === Kr,
             onClick: () => {
-              ge.act(Ke, Ee)
+              Sr.act(Nr, Kr)
             },
-            children: [Qe("smpShop:deliver"), " ", (0, ke.jsx)(XN, {
-              amount: Ze * de.pricePerItem
+            children: [br("smpShop:deliver"), " ", (0, yr.jsx)(TC, {
+              amount: wr * Br.pricePerItem
             })]
           })]
-        }) : (0, ke.jsx)("span", {
+        }) : (0, yr.jsx)("span", {
           className: "SmpMuted SmpRowNote",
-          children: null === de.creator ? Qe("smpShop:yourOrder") : Qe("smpShop:youHave", {
+          children: null === Br.creator ? br("smpShop:yourOrder") : br("smpShop:youHave", {
             count: 0
           })
         })]
       })
     }
 
-    function VQ() {
-      var ee;
+    function Pb() {
+      var rr;
       const {
-        t: Me
-      } = (0, Fe.A)(), Pe = EQ(), fe = null === (ee = Pe.shopInfo[Pe.categoryKey]) || void 0 === ee ? void 0 : ee.items, Ee = pN(fe, "search"), Ne = pN(fe, "creator"), Qe = zN(fe, "order"), ge = pN(fe, "empty"), Ke = gQ(Ee, Qe.length > 0 || null !== ge), [ie, de] = (0, Be.useState)(!1), [me, Oe] = (0, Be.useState)({});
-      return (0, ke.jsx)(iQ, {
-        browser: Ke,
-        recentLabel: Me("smpShop:recentOrders"),
-        action: (0, ke.jsx)(Ue.v, {
+        t: Lr
+      } = (0, kr.z)(), tr = bb(), sr = null === (rr = tr.shopInfo[tr.categoryKey]) || void 0 === rr ? void 0 : rr.items, Kr = QC(sr, "search"), Cr = QC(sr, "creator"), br = GC(sr, "order"), Sr = QC(sr, "empty"), Nr = Nb(Kr, br.length > 0 || null !== Sr), [qr, Br] = (0, pr.useState)(!1), [ar, er] = (0, pr.useState)({});
+      return (0, yr.jsx)(ab, {
+        browser: Nr,
+        recentLabel: Lr("smpShop:recentOrders"),
+        action: (0, yr.jsx)(Rr.n, {
           onClick: () => {
-            de((ee => !ee))
+            Br((rr => !rr))
           },
-          children: Me("smpShop:createOrder")
+          children: Lr("smpShop:createOrder")
         }),
-        above: ie && (0, ke.jsx)(rQ, {
+        above: qr && (0, yr.jsx)(cb, {
           mode: "order",
-          creator: Ne,
-          catalogue: Ke.catalogue,
-          names: Ke.names,
-          searching: Ke.loading,
+          creator: Cr,
+          catalogue: Nr.catalogue,
+          names: Nr.names,
+          searching: Nr.loading,
           prices: [],
-          onPickItem: Ke.searchFor,
+          onPickItem: Nr.searchFor,
           onClose: () => {
-            de(!1)
+            Br(!1)
           }
         }),
         onBack: () => {
-          de(!1)
+          Br(!1)
         },
-        summary: Qe.length > 0 && Me(1 === Qe.length ? "smpShop:orderSummaryOne" : "smpShop:orderSummary", {
-          count: Qe.length,
-          price: oN(dQ(Qe, "max"))
+        summary: br.length > 0 && Lr(1 === br.length ? "smpShop:orderSummaryOne" : "smpShop:orderSummary", {
+          count: br.length,
+          price: iC(eb(br, "max"))
         }),
-        list: Ke.loading ? (0, ke.jsx)(lN, {}) : Qe.length > 0 ? (0, ke.jsx)(NQ.c, {
+        list: Nr.loading ? (0, yr.jsx)(JC, {}) : br.length > 0 ? (0, yr.jsx)(kb.c, {
           lazyLoadedClassName: "SmpList",
           observerRoot: "SmpBody",
-          rootMargin: cN,
-          observerUpdateDeps: [Qe.length],
-          children: Qe.map((ee => (0, ke.jsx)(GQ, {
-            entry: ee,
-            choice: PQ(ee.item, me[ee.key]),
-            onChoose: Me => {
-              Oe({
-                ...me,
-                [ee.key]: Me
+          rootMargin: VC,
+          observerUpdateDeps: [br.length],
+          children: br.map((rr => (0, yr.jsx)(Wb, {
+            entry: rr,
+            choice: sb(rr.item, ar[rr.key]),
+            onChoose: Lr => {
+              er({
+                ...ar,
+                [rr.key]: Lr
               })
             }
-          }, ee.key)))
-        }) : ge ? (0, ke.jsx)(VN, {
-          entry: ge
-        }) : (0, ke.jsx)(lN, {
+          }, rr.key)))
+        }) : Sr ? (0, yr.jsx)(PC, {
+          entry: Sr
+        }) : (0, yr.jsx)(JC, {
           count: 3
         })
       })
     }
 
-    function yQ() {
-      var ee;
+    function ob() {
+      var rr;
       const {
-        t: Me
-      } = (0, Fe.A)(), Pe = EQ(), Be = zN(null === (ee = Pe.shopInfo[Pe.categoryKey]) || void 0 === ee ? void 0 : ee.items, "myOrder");
-      return 0 === Be.length ? (0, ke.jsx)("div", {
+        t: Lr
+      } = (0, kr.z)(), tr = bb(), pr = GC(null === (rr = tr.shopInfo[tr.categoryKey]) || void 0 === rr ? void 0 : rr.items, "myOrder");
+      return 0 === pr.length ? (0, yr.jsx)("div", {
         className: "SmpScreen",
-        children: (0, ke.jsx)(GN, {
-          title: Me("smpShop:noOrders"),
-          children: Me("smpShop:noOrdersHint")
+        children: (0, yr.jsx)(WC, {
+          title: Lr("smpShop:noOrders"),
+          children: Lr("smpShop:noOrdersHint")
         })
-      }) : (0, ke.jsx)("div", {
+      }) : (0, yr.jsx)("div", {
         className: "SmpScreen",
-        children: (0, ke.jsx)("div", {
+        children: (0, yr.jsx)("div", {
           className: "SmpList",
-          children: Be.map((ee => {
+          children: pr.map((rr => {
             let {
-              key: Be,
-              item: fe,
-              meta: Ee
-            } = ee;
-            const Ne = Pe.isPending(Be) || !1 === fe.canBuy;
-            return (0, ke.jsxs)("div", {
+              key: pr,
+              item: sr,
+              meta: Kr
+            } = rr;
+            const Cr = tr.isPending(pr) || !1 === sr.canBuy;
+            return (0, yr.jsxs)("div", {
               className: "SmpRow",
-              children: [(0, ke.jsx)(JN, {
-                item: Ee.item,
-                amount: Ee.collectable
-              }), (0, ke.jsxs)("div", {
+              children: [(0, yr.jsx)(DC, {
+                item: Kr.item,
+                amount: Kr.collectable
+              }), (0, yr.jsxs)("div", {
                 className: "SmpRowText",
-                children: [(0, ke.jsx)("b", {
-                  children: (0, ke.jsx)(rN.e, {
-                    text: fe.customTitle
+                children: [(0, yr.jsx)("b", {
+                  children: (0, yr.jsx)(cC.c, {
+                    text: sr.customTitle
                   })
-                }), (0, ke.jsxs)("small", {
-                  children: [(0, ke.jsx)(XN, {
-                    amount: Ee.pricePerItem
-                  }), " ", Me("smpShop:each"), Ee.collectable > 0 && ` \xb7 ${Me("smpShop:readyCount",{count:Ee.collectable})}`]
-                }), (0, ke.jsx)(lQ, {
-                  done: Ee.delivered,
-                  of: Ee.wanted
+                }), (0, yr.jsxs)("small", {
+                  children: [(0, yr.jsx)(TC, {
+                    amount: Kr.pricePerItem
+                  }), " ", Lr("smpShop:each"), Kr.collectable > 0 && ` \xb7 ${Lr("smpShop:readyCount",{count:Kr.collectable})}`]
+                }), (0, yr.jsx)(Jb, {
+                  done: Kr.delivered,
+                  of: Kr.wanted
                 })]
-              }), Ee.collectable > 0 ? (0, ke.jsx)(Ue.o, {
-                loading: Ne,
+              }), Kr.collectable > 0 ? (0, yr.jsx)(Rr.j, {
+                loading: Cr,
                 onClick: () => {
-                  Pe.act(Be)
+                  tr.act(pr)
                 },
-                children: Me("smpShop:collectCount", {
-                  count: Ee.collectable
+                children: Lr("smpShop:collectCount", {
+                  count: Kr.collectable
                 })
-              }) : (0, ke.jsx)(Ue.K, {
-                loading: Ne,
+              }) : (0, yr.jsx)(Rr.F, {
+                loading: Cr,
                 onClick: () => {
-                  Pe.act(Be)
+                  tr.act(pr)
                 },
-                children: Me("smpShop:cancel")
+                children: Lr("smpShop:cancel")
               })]
-            }, Be)
+            }, pr)
           }))
         })
       })
     }
-    const LQ = new Set(["search", "creator", "enchantedCreator", "collect", "myOrder", "order"]),
-      CQ = {
+    const Ob = new Set(["search", "creator", "enchantedCreator", "collect", "myOrder", "order"]),
+      Ab = {
         sell: "coins",
         market: "store",
         collect: "backpack",
@@ -6030,311 +6030,311 @@ export const modules = {
         myOrders: "location-check"
       };
 
-    function WQ(ee, Me) {
-      let Pe = !1;
-      const Be = {};
-      for (const fe in ee) Me(fe, ee[fe]) ? Be[fe] = ee[fe] : Pe = !0;
-      return Pe ? Be : ee
+    function db(rr, Lr) {
+      let tr = !1;
+      const pr = {};
+      for (const sr in rr) Lr(sr, rr[sr]) ? pr[sr] = rr[sr] : tr = !0;
+      return tr ? pr : rr
     }
 
-    function YQ(ee) {
-      var Me, Pe, fe, Ee;
+    function Ib(rr) {
+      var Lr, tr, sr, Kr;
       const {
-        show: ge,
-        shopInfo: Ue,
-        selectedCategoryKey: Ke
-      } = ee, {
-        t: ie
-      } = (0, Fe.A)(), de = null !== Ke && void 0 !== Ke ? Ke : "", me = qN(Ue, de), Oe = null === (Me = Ue[de]) || void 0 === Me ? void 0 : Me.items, Re = null !== me, [ue, Ze] = (0, Be.useState)({}), [Se, re] = (0, Be.useState)([]), [Ie, De] = (0, Be.useState)(!1), [be, ve] = (0, Be.useState)(null), [, ne] = (0, Be.useState)(0), Ae = (0, Be.useRef)(0), ae = (0, Be.useRef)({}), oe = (0, Be.useRef)({
-        items: Oe,
-        pending: ue,
-        shopInfo: Ue,
-        active: Re,
-        show: ge,
-        canAfford: ee.canAfford,
-        buy: ee.buy
+        show: Sr,
+        shopInfo: Rr,
+        selectedCategoryKey: Nr
+      } = rr, {
+        t: qr
+      } = (0, kr.z)(), Br = null !== Nr && void 0 !== Nr ? Nr : "", ar = mC(Rr, Br), er = null === (Lr = Rr[Br]) || void 0 === Lr ? void 0 : Lr.items, Zr = null !== ar, [vr, wr] = (0, pr.useState)({}), [xr, jr] = (0, pr.useState)([]), [gr, cr] = (0, pr.useState)(!1), [lr, fr] = (0, pr.useState)(null), [, ur] = (0, pr.useState)(0), Hr = (0, pr.useRef)(0), Er = (0, pr.useRef)({}), Yr = (0, pr.useRef)({
+        items: er,
+        pending: vr,
+        shopInfo: Rr,
+        active: Zr,
+        show: Sr,
+        canAfford: rr.canAfford,
+        buy: rr.buy
       });
-      oe.current = {
-        items: Oe,
-        pending: ue,
-        shopInfo: Ue,
-        active: Re,
-        show: ge,
-        canAfford: ee.canAfford,
-        buy: ee.buy
+      Yr.current = {
+        items: er,
+        pending: vr,
+        shopInfo: Rr,
+        active: Zr,
+        show: Sr,
+        canAfford: rr.canAfford,
+        buy: rr.buy
       };
-      const we = (0, Be.useCallback)((ee => {
-        Ae.current++;
-        const Me = Ae.current;
-        re((Pe => [{
-          id: Me,
-          text: ee
-        }, ...Pe].slice(0, 8))), ve(Me)
+      const Fr = (0, pr.useCallback)((rr => {
+        Hr.current++;
+        const Lr = Hr.current;
+        jr((tr => [{
+          id: Lr,
+          text: rr
+        }, ...tr].slice(0, 8))), fr(Lr)
       }), []);
-      (0, Be.useEffect)((() => {
-        if (null === be) return;
-        const ee = setTimeout((() => {
-          ve(null)
-        }), AN.e);
+      (0, pr.useEffect)((() => {
+        if (null === lr) return;
+        const rr = setTimeout((() => {
+          fr(null)
+        }), YC.c);
         return () => {
-          clearTimeout(ee)
+          clearTimeout(rr)
         }
-      }), [be]), (0, Be.useEffect)((() => {
-        const Me = ee.message;
-        if (!Me) return;
+      }), [lr]), (0, pr.useEffect)((() => {
+        const Lr = rr.message;
+        if (!Lr) return;
         const {
-          shopInfo: Pe,
-          active: Be,
-          items: fe
-        } = oe.current, Ee = null !== Me.categoryKey ? null !== qN(Pe, Me.categoryKey) : Be;
-        (Ee || Be) && we(Me.text), Ee && Ze((ee => WQ(ee, (ee => {
-          var Me, Pe;
-          return !LQ.has(null === fe || void 0 === fe || null === (Me = fe[ee]) || void 0 === Me || null === (Pe = Me.smp) || void 0 === Pe ? void 0 : Pe.kind)
+          shopInfo: tr,
+          active: pr,
+          items: sr
+        } = Yr.current, Kr = null !== Lr.categoryKey ? null !== mC(tr, Lr.categoryKey) : pr;
+        (Kr || pr) && Fr(Lr.text), Kr && wr((rr => db(rr, (rr => {
+          var Lr, tr;
+          return !Ob.has(null === sr || void 0 === sr || null === (Lr = sr[rr]) || void 0 === Lr || null === (tr = Lr.smp) || void 0 === tr ? void 0 : tr.kind)
         }))))
-      }), [ee.message, we]), (0, Be.useEffect)((() => {
-        Ze((ee => WQ(ee, ((ee, Me) => BQ(null === Oe || void 0 === Oe ? void 0 : Oe[ee]) === Me.snapshot))))
-      }), [Ue, Oe]);
-      const Je = Object.keys(ue).length > 0;
-      (0, Be.useEffect)((() => {
-        if (!Je) return;
-        const ee = setInterval((() => {
+      }), [rr.message, Fr]), (0, pr.useEffect)((() => {
+        wr((rr => db(rr, ((rr, Lr) => Kb(null === er || void 0 === er ? void 0 : er[rr]) === Lr.snapshot))))
+      }), [Rr, er]);
+      const ir = Object.keys(vr).length > 0;
+      (0, pr.useEffect)((() => {
+        if (!ir) return;
+        const rr = setInterval((() => {
           const {
-            pending: ee,
-            items: Me,
-            show: Pe
-          } = oe.current;
-          if (!Pe) return;
-          ne((ee => ee + 1));
-          const Be = Date.now(),
-            fe = Object.keys(ee).filter((Pe => Be - ee[Pe].at >= 12e3 && BQ(null === Me || void 0 === Me ? void 0 : Me[Pe]) === ee[Pe].snapshot));
-          if (0 === fe.length) return;
-          const Ee = fe.some((Pe => {
-            var Be, fe;
-            return "search" !== (null === Me || void 0 === Me || null === (Be = Me[Pe]) || void 0 === Be || null === (fe = Be.smp) || void 0 === fe ? void 0 : fe.kind) || ee[Pe].resend
+            pending: rr,
+            items: Lr,
+            show: tr
+          } = Yr.current;
+          if (!tr) return;
+          ur((rr => rr + 1));
+          const pr = Date.now(),
+            sr = Object.keys(rr).filter((tr => pr - rr[tr].at >= 12e3 && Kb(null === Lr || void 0 === Lr ? void 0 : Lr[tr]) === rr[tr].snapshot));
+          if (0 === sr.length) return;
+          const Kr = sr.some((tr => {
+            var pr, sr;
+            return "search" !== (null === Lr || void 0 === Lr || null === (pr = Lr[tr]) || void 0 === pr || null === (sr = pr.smp) || void 0 === sr ? void 0 : sr.kind) || rr[tr].resend
           }));
-          for (const Ne of fe) ae.current[Ne] = Be;
-          Ze((ee => WQ(ee, (ee => !fe.includes(ee))))), Ee && we(ie("smpShop:noAnswer"))
+          for (const Cr of sr) Er.current[Cr] = pr;
+          wr((rr => db(rr, (rr => !sr.includes(rr))))), Kr && Fr(qr("smpShop:noAnswer"))
         }), 500);
         return () => {
-          clearInterval(ee)
+          clearInterval(rr)
         }
-      }), [Je]), (0, Be.useEffect)((() => {
-        Ze({})
-      }), [de]), (0, Be.useEffect)((() => {
-        ge || De(!1)
-      }), [ge]);
-      const Xe = (0, Be.useCallback)((function(ee, Me) {
-          let Pe = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      }), [ir]), (0, pr.useEffect)((() => {
+        wr({})
+      }), [Br]), (0, pr.useEffect)((() => {
+        Sr || cr(!1)
+      }), [Sr]);
+      const nr = (0, pr.useCallback)((function(rr, Lr) {
+          let tr = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
           const {
-            items: Be,
-            pending: fe,
-            canAfford: Ee,
-            buy: Ne
-          } = oe.current, Qe = null === Be || void 0 === Be ? void 0 : Be[ee];
-          if (!Qe || ee in fe || !1 === Qe.canBuy) return !1;
-          if (!Ee(Qe, (0, dN.d)(Qe, Me))) return !1;
-          Ne(ee, Qe, Me);
-          const Fe = {
-            snapshot: BQ(Qe),
+            items: pr,
+            pending: sr,
+            canAfford: Kr,
+            buy: Cr
+          } = Yr.current, br = null === pr || void 0 === pr ? void 0 : pr[rr];
+          if (!br || rr in sr || !1 === br.canBuy) return !1;
+          if (!Kr(br, (0, eC.b)(br, Lr))) return !1;
+          Cr(rr, br, Lr);
+          const kr = {
+            snapshot: Kb(br),
             at: Date.now(),
-            resend: Pe
+            resend: tr
           };
-          return oe.current.pending = {
-            ...oe.current.pending,
-            [ee]: Fe
-          }, Ze((Me => ({
-            ...Me,
-            [ee]: Fe
+          return Yr.current.pending = {
+            ...Yr.current.pending,
+            [rr]: kr
+          }, wr((Lr => ({
+            ...Lr,
+            [rr]: kr
           }))), !0
         }), []),
-        le = (0, Be.useMemo)((() => ({
-          shopInfo: Ue,
-          categoryKey: de,
-          canAfford: ee.canAfford,
-          isPending: ee => ee in ue,
-          gaveUpAt: ee => {
-            var Me;
-            return null !== (Me = ae.current[ee]) && void 0 !== Me ? Me : 0
+        Dr = (0, pr.useMemo)((() => ({
+          shopInfo: Rr,
+          categoryKey: Br,
+          canAfford: rr.canAfford,
+          isPending: rr => rr in vr,
+          gaveUpAt: rr => {
+            var Lr;
+            return null !== (Lr = Er.current[rr]) && void 0 !== Lr ? Lr : 0
           },
-          act: Xe,
-          notify: we
-        })), [Ue, de, ee.canAfford, ue, Xe, we]),
-        Ge = Math.min(...Object.values(ue).map((ee => ee.at))),
-        Ve = Je && Date.now() - Ge > 1500,
-        ye = Se.length > 1,
-        Le = null !== (Pe = null === (fe = Ue[de]) || void 0 === fe ? void 0 : fe.customTitle) && void 0 !== Pe ? Pe : de,
-        Ce = null === (Ee = Ue[de]) || void 0 === Ee ? void 0 : Ee.description;
-      let We = null;
-      return "market" === me ? We = (0, ke.jsx)(IQ, {}) : "sell" === me ? We = (0, ke.jsx)(vQ, {}) : "collect" === me ? We = (0, ke.jsx)(XQ, {}) : "orders" === me ? We = (0, ke.jsx)(VQ, {}) : "myOrders" === me && (We = (0, ke.jsx)(yQ, {})), (0, ke.jsx)(fQ.Provider, {
-        value: le,
-        children: (0, ke.jsx)("div", {
+          act: nr,
+          notify: Fr
+        })), [Rr, Br, rr.canAfford, vr, nr, Fr]),
+        Tr = Math.min(...Object.values(vr).map((rr => rr.at))),
+        Jr = ir && Date.now() - Tr > 1500,
+        Wr = xr.length > 1,
+        Pr = null !== (tr = null === (sr = Rr[Br]) || void 0 === sr ? void 0 : sr.customTitle) && void 0 !== tr ? tr : Br,
+        or = null === (Kr = Rr[Br]) || void 0 === Kr ? void 0 : Kr.description;
+      let Or = null;
+      return "market" === ar ? Or = (0, yr.jsx)(lb, {}) : "sell" === ar ? Or = (0, yr.jsx)(Hb, {}) : "collect" === ar ? Or = (0, yr.jsx)(Tb, {}) : "orders" === ar ? Or = (0, yr.jsx)(Pb, {}) : "myOrders" === ar && (Or = (0, yr.jsx)(ob, {})), (0, yr.jsx)(Cb.Provider, {
+        value: Dr,
+        children: (0, yr.jsx)("div", {
           className: "SmpShopHost",
-          hidden: !Re,
-          children: (0, ke.jsxs)("div", {
+          hidden: !Zr,
+          children: (0, yr.jsxs)("div", {
             className: "SmpShop",
-            children: [(0, ke.jsx)("header", {
+            children: [(0, yr.jsx)("header", {
               className: "SmpHeader",
-              children: (0, ke.jsxs)("div", {
+              children: (0, yr.jsxs)("div", {
                 className: "SmpHeaderTitle",
-                children: [(0, ke.jsxs)("h2", {
-                  children: [me && (0, ke.jsx)(Qe.c, {
-                    name: CQ[me]
-                  }), ie(Le)]
-                }), Ce && (0, ke.jsx)("p", {
-                  children: (0, ke.jsx)(rN.e, {
-                    text: Ce
+                children: [(0, yr.jsxs)("h2", {
+                  children: [ar && (0, yr.jsx)(br.d, {
+                    name: Ab[ar]
+                  }), qr(Pr)]
+                }), or && (0, yr.jsx)("p", {
+                  children: (0, yr.jsx)(cC.c, {
+                    text: or
                   })
                 })]
               })
-            }), (0, ke.jsx)("main", {
+            }), (0, yr.jsx)("main", {
               className: "SmpBody",
               "data-pad-initial-area": !0,
-              children: ge && We
-            }), (0, ke.jsxs)("button", {
+              children: Sr && Or
+            }), (0, yr.jsxs)("button", {
               type: "button",
-              className: Ne()("SmpStatus", {
-                SmpStatusWaiting: Je,
-                SmpStatusFresh: !Je && null !== be,
-                SmpStatusHasHistory: ye
+              className: Cr()("SmpStatus", {
+                SmpStatusWaiting: ir,
+                SmpStatusFresh: !ir && null !== lr,
+                SmpStatusHasHistory: Wr
               }),
               "aria-live": "polite",
-              "aria-expanded": ye ? Ie : void 0,
+              "aria-expanded": Wr ? gr : void 0,
               onClick: () => {
-                ye && De((ee => !ee))
+                Wr && cr((rr => !rr))
               },
-              children: [Je ? (0, ke.jsxs)("span", {
+              children: [ir ? (0, yr.jsxs)("span", {
                 className: "SmpStatusText",
-                children: [(0, ke.jsx)(LN, {}), ie(Ve ? "smpShop:slowConnection" : "smpShop:waiting")]
-              }) : Se[0] ? (0, ke.jsx)("span", {
+                children: [(0, yr.jsx)(OC, {}), qr(Jr ? "smpShop:slowConnection" : "smpShop:waiting")]
+              }) : xr[0] ? (0, yr.jsx)("span", {
                 className: "SmpStatusText",
-                children: (0, ke.jsx)(rN.e, {
-                  text: Se[0].text
+                children: (0, yr.jsx)(cC.c, {
+                  text: xr[0].text
                 })
-              }, Se[0].id) : (0, ke.jsx)("span", {
+              }, xr[0].id) : (0, yr.jsx)("span", {
                 className: "SmpStatusText SmpMuted",
-                children: ie("smpShop:ready")
-              }), ye && (0, ke.jsx)("small", {
-                children: ie("smpShop:recentMessages", {
-                  count: Se.length
+                children: qr("smpShop:ready")
+              }), Wr && (0, yr.jsx)("small", {
+                children: qr("smpShop:recentMessages", {
+                  count: xr.length
                 })
               })]
-            }), Ie && ye && (0, ke.jsx)("div", {
+            }), gr && Wr && (0, yr.jsx)("div", {
               className: "SmpStatusHistory",
-              children: Se.map((ee => (0, ke.jsx)("div", {
-                children: (0, ke.jsx)(rN.e, {
-                  text: ee.text
+              children: xr.map((rr => (0, yr.jsx)("div", {
+                children: (0, yr.jsx)(cC.c, {
+                  text: rr.text
                 })
-              }, ee.id)))
+              }, rr.id)))
             })]
           })
         })
       })
     }
-    var TQ = Pe(2293),
-      xQ = Pe(36146);
-    const HQ = "\x1floadout";
+    var Xb = tr(2266),
+      Mb = tr(35961);
+    const hb = "\x1floadout";
 
-    function qQ(ee) {
-      const Me = [];
-      for (const Pe in ee) {
-        const Be = ee[Pe].loadout;
-        Be && Me.push({
-          categoryKey: Pe,
-          config: Be
+    function mb(rr) {
+      const Lr = [];
+      for (const tr in rr) {
+        const pr = rr[tr].loadout;
+        pr && Lr.push({
+          categoryKey: tr,
+          config: pr
         })
       }
-      return Me.sort(((ee, Me) => zQ(ee.config) - zQ(Me.config)))
+      return Lr.sort(((rr, Lr) => Gb(rr.config) - Gb(Lr.config)))
     }
 
-    function zQ(ee) {
-      return "gun" === ee.slot ? 0 : ee.tier
+    function Gb(rr) {
+      return "gun" === rr.slot ? 0 : rr.tier
     }
 
-    function pQ(ee) {
-      const Me = [];
-      for (const Pe of (0, AN.n)(ee)) ee[Pe].loadout ? Me.includes(HQ) || Me.push(HQ) : Me.push(Pe);
-      return Me
+    function Qb(rr) {
+      const Lr = [];
+      for (const tr of (0, YC.o)(rr)) rr[tr].loadout ? Lr.includes(hb) || Lr.push(hb) : Lr.push(tr);
+      return Lr
     }
 
-    function cQ(ee, Me) {
-      const Pe = [];
-      for (const Be in ee) {
-        const fe = ee[Be].loadout;
-        (null === fe || void 0 === fe ? void 0 : fe.kind) === Me && Pe.push({
-          key: Be,
-          item: ee[Be],
-          meta: fe
+    function Vb(rr, Lr) {
+      const tr = [];
+      for (const pr in rr) {
+        const sr = rr[pr].loadout;
+        (null === sr || void 0 === sr ? void 0 : sr.kind) === Lr && tr.push({
+          key: pr,
+          item: rr[pr],
+          meta: sr
         })
       }
-      return Pe.sort(((ee, Me) => {
-        const Pe = sQ(ee.meta) - sQ(Me.meta);
-        return 0 !== Pe ? Pe : ee.meta.free !== Me.meta.free ? ee.meta.free ? -1 : 1 : ee.key.localeCompare(Me.key)
+      return tr.sort(((rr, Lr) => {
+        const tr = Ub(rr.meta) - Ub(Lr.meta);
+        return 0 !== tr ? tr : rr.meta.free !== Lr.meta.free ? rr.meta.free ? -1 : 1 : rr.key.localeCompare(Lr.key)
       }))
     }
-    const jQ = ["assaultRifle", "battleRifle", "smg", "shotgun", "marksman", "sniper", "machineGun", "pistol", "machinePistol"];
+    const zb = ["assaultRifle", "battleRifle", "smg", "shotgun", "marksman", "sniper", "machineGun", "pistol", "machinePistol"];
 
-    function sQ(ee) {
-      return "gun" === ee.kind ? jQ.indexOf(ee.gunClass) : 0
+    function Ub(rr) {
+      return "gun" === rr.kind ? zb.indexOf(rr.gunClass) : 0
     }
-    const hQ = ["damage", "fireRate", "accuracy"];
+    const rk = ["damage", "fireRate", "accuracy"];
 
-    function tQ(ee, Me) {
-      var Pe, Be, fe;
-      const Ee = xQ.e[ee];
-      if (!Ee) return null;
-      const Ne = {
-        ...Ee,
-        ...Me
+    function Lk(rr, Lr) {
+      var tr, pr, sr;
+      const Kr = Mb.c[rr];
+      if (!Kr) return null;
+      const Cr = {
+        ...Kr,
+        ...Lr
       };
       return {
-        damage: Ne.damage * (null !== (Pe = Ne.shotPelletCount) && void 0 !== Pe ? Pe : 1),
-        fireRate: eF(Ne.fireRate, null !== (Be = Ne.burstCount) && void 0 !== Be ? Be : 1, null !== (fe = Ne.burstDelay) && void 0 !== fe ? fe : 0),
-        accuracy: -(Ne.altInaccuracyStanding + Ne.altInaccuracyFromShot),
-        clipSize: Ne.clipSize
+        damage: Cr.damage * (null !== (tr = Cr.shotPelletCount) && void 0 !== tr ? tr : 1),
+        fireRate: tk(Cr.fireRate, null !== (pr = Cr.burstCount) && void 0 !== pr ? pr : 1, null !== (sr = Cr.burstDelay) && void 0 !== sr ? sr : 0),
+        accuracy: -(Cr.altInaccuracyStanding + Cr.altInaccuracyFromShot),
+        clipSize: Cr.clipSize
       }
     }
 
-    function eF(ee, Me, Pe) {
-      return 6e4 * Me / (6e4 / ee + (Me - 1) * Pe)
+    function tk(rr, Lr, tr) {
+      return 6e4 * Lr / (6e4 / rr + (Lr - 1) * tr)
     }
 
-    function MF(ee, Me, Pe, Be) {
-      if ("accuracy" !== ee) return Pe <= 0 ? 1 : Me / Pe;
-      const fe = Math.sqrt(-Be) - Math.sqrt(-Pe);
-      return fe <= 0 ? 1 : 1 - (Math.sqrt(-Me) - Math.sqrt(-Pe)) / fe * .94
+    function pk(rr, Lr, tr, pr) {
+      if ("accuracy" !== rr) return tr <= 0 ? 1 : Lr / tr;
+      const sr = Math.sqrt(-pr) - Math.sqrt(-tr);
+      return sr <= 0 ? 1 : 1 - (Math.sqrt(-Lr) - Math.sqrt(-tr)) / sr * .94
     }
 
-    function PF(ee) {
+    function sk(rr) {
       let {
-        iconName: Me
-      } = ee;
-      return Ie.gameBridge.lookup("isItemName", Me) ? (0, ke.jsx)(RN.d, {
-        itemName: Me,
+        iconName: Lr
+      } = rr;
+      return gr.gameBridge.lookup("isItemName", Lr) ? (0, yr.jsx)(wC.b, {
+        itemName: Lr,
         amount: 1
-      }) : (0, ke.jsx)(Qe.c, {
-        name: Me,
+      }) : (0, yr.jsx)(br.d, {
+        name: Lr,
         className: "2x"
       })
     }
 
-    function BF(ee) {
+    function Kk(rr) {
       let {
-        currency: Me,
-        className: Pe,
-        iconRef: Be
-      } = ee;
-      return (0, ke.jsx)("span", {
-        ref: Be,
-        className: Pe,
+        currency: Lr,
+        className: tr,
+        iconRef: pr
+      } = rr;
+      return (0, yr.jsx)("span", {
+        ref: pr,
+        className: tr,
         style: {
-          color: Me.iconColour
+          color: Lr.iconColour
         },
-        children: (0, ke.jsx)(PF, {
-          iconName: Me.icon
+        children: (0, yr.jsx)(sk, {
+          iconName: Lr.icon
         })
       })
     }
-    const fF = {
+    const Ck = {
       assaultRifle: "loadoutShop:classAssaultRifle",
       battleRifle: "loadoutShop:classBattleRifle",
       smg: "loadoutShop:classSmg",
@@ -6346,246 +6346,246 @@ export const modules = {
       machinePistol: "loadoutShop:classMachinePistol"
     };
 
-    function EF(ee) {
+    function bk(rr) {
       let {
-        entry: Me,
-        stats: Pe,
-        bars: Be,
-        compared: fe,
-        buy: Ee,
-        canAfford: ge,
-        currency: Ue
-      } = ee;
+        entry: Lr,
+        stats: tr,
+        bars: pr,
+        compared: sr,
+        buy: Kr,
+        canAfford: Sr,
+        currency: Rr
+      } = rr;
       const {
-        t: Ke
-      } = (0, Fe.A)(), {
-        meta: ie
-      } = Me;
-      return (0, ke.jsxs)("div", {
-        className: Ne()("LoadoutCard", "LoadoutGunCard", {
-          LoadoutCardEquipped: ie.equipped,
-          LoadoutCardLocked: !ie.unlocked
+        t: Nr
+      } = (0, kr.z)(), {
+        meta: qr
+      } = Lr;
+      return (0, yr.jsxs)("div", {
+        className: Cr()("LoadoutCard", "LoadoutGunCard", {
+          LoadoutCardEquipped: qr.equipped,
+          LoadoutCardLocked: !qr.unlocked
         }),
-        children: [!ie.unlocked && (0, ke.jsx)(Qe.c, {
+        children: [!qr.unlocked && (0, yr.jsx)(br.d, {
           name: "lock",
           className: "LoadoutCardLock"
-        }), (0, ke.jsx)("div", {
+        }), (0, yr.jsx)("div", {
           className: "LoadoutGunArt",
-          children: (0, ke.jsx)(RN.d, {
-            itemName: ie.gun,
+          children: (0, yr.jsx)(wC.b, {
+            itemName: qr.gun,
             amount: 0,
             gunTransform: "none"
           })
-        }), (0, ke.jsxs)("div", {
+        }), (0, yr.jsxs)("div", {
           className: "LoadoutCardTitle",
-          children: [(0, ke.jsx)("b", {
-            children: Me.key
-          }), (0, ke.jsxs)("small", {
-            children: [Ke(fF[ie.gunClass]), Pe && (0, ke.jsxs)(ke.Fragment, {
-              children: [" \xb7 ", Ke("loadoutShop:rounds", {
-                count: Pe.clipSize
+          children: [(0, yr.jsx)("b", {
+            children: Lr.key
+          }), (0, yr.jsxs)("small", {
+            children: [Nr(Ck[qr.gunClass]), tr && (0, yr.jsxs)(yr.Fragment, {
+              children: [" \xb7 ", Nr("loadoutShop:rounds", {
+                count: tr.clipSize
               })]
             })]
           })]
-        }), Pe && Be && (0, ke.jsx)("div", {
+        }), tr && pr && (0, yr.jsx)("div", {
           className: "LoadoutStats",
-          children: hQ.map((ee => {
-            const Me = fe ? function(ee, Me) {
-              const Pe = Math.max(Math.abs(ee), Math.abs(Me), 1);
-              return Math.abs(ee - Me) / Pe < .05 ? null : ee > Me ? "better" : "worse"
-            }(Pe[ee], fe[ee]) : null;
-            return (0, ke.jsxs)("div", {
+          children: rk.map((rr => {
+            const Lr = sr ? function(rr, Lr) {
+              const tr = Math.max(Math.abs(rr), Math.abs(Lr), 1);
+              return Math.abs(rr - Lr) / tr < .05 ? null : rr > Lr ? "better" : "worse"
+            }(tr[rr], sr[rr]) : null;
+            return (0, yr.jsxs)("div", {
               className: "LoadoutStat",
-              children: [(0, ke.jsx)("span", {
-                children: Ke(`loadoutShop:${ee}`)
-              }), (0, ke.jsx)("div", {
+              children: [(0, yr.jsx)("span", {
+                children: Nr(`loadoutShop:${rr}`)
+              }), (0, yr.jsx)("div", {
                 className: "LoadoutBar",
-                children: (0, ke.jsx)("i", {
-                  className: Ne()({
-                    LoadoutBarBetter: "better" === Me,
-                    LoadoutBarWorse: "worse" === Me
+                children: (0, yr.jsx)("i", {
+                  className: Cr()({
+                    LoadoutBarBetter: "better" === Lr,
+                    LoadoutBarWorse: "worse" === Lr
                   }),
                   style: {
-                    width: 100 * Be[ee] + "%"
+                    width: 100 * pr[rr] + "%"
                   }
                 })
               })]
-            }, ee)
+            }, rr)
           }))
-        }), (0, ke.jsx)(QF, {
-          entry: Me,
-          buy: Ee,
-          canAfford: ge,
-          currency: Ue
+        }), (0, yr.jsx)(Sk, {
+          entry: Lr,
+          buy: Kr,
+          canAfford: Sr,
+          currency: Rr
         })]
       })
     }
 
-    function NF(ee) {
+    function kk(rr) {
       let {
-        entry: Me,
-        buy: Pe,
-        canAfford: Be,
-        currency: fe
-      } = ee;
+        entry: Lr,
+        buy: tr,
+        canAfford: pr,
+        currency: sr
+      } = rr;
       const {
-        meta: Ee
-      } = Me;
-      return (0, ke.jsxs)("div", {
-        className: Ne()("LoadoutCard", "LoadoutPerkCard", {
-          LoadoutCardEquipped: Ee.equipped,
-          LoadoutCardLocked: !Ee.unlocked
+        meta: Kr
+      } = Lr;
+      return (0, yr.jsxs)("div", {
+        className: Cr()("LoadoutCard", "LoadoutPerkCard", {
+          LoadoutCardEquipped: Kr.equipped,
+          LoadoutCardLocked: !Kr.unlocked
         }),
-        children: [!Ee.unlocked && (0, ke.jsx)(Qe.c, {
+        children: [!Kr.unlocked && (0, yr.jsx)(br.d, {
           name: "lock",
           className: "LoadoutCardLock"
-        }), (0, ke.jsx)("div", {
+        }), (0, yr.jsx)("div", {
           className: "LoadoutPerkIcon",
-          children: (0, ke.jsx)(Qe.c, {
-            name: Ee.icon
+          children: (0, yr.jsx)(br.d, {
+            name: Kr.icon
           })
-        }), (0, ke.jsxs)("div", {
+        }), (0, yr.jsxs)("div", {
           className: "LoadoutCardTitle",
-          children: [(0, ke.jsx)("b", {
-            children: Me.key
-          }), (0, ke.jsx)("small", {
-            children: Ee.description
+          children: [(0, yr.jsx)("b", {
+            children: Lr.key
+          }), (0, yr.jsx)("small", {
+            children: Kr.description
           })]
-        }), (0, ke.jsx)(QF, {
-          entry: Me,
-          buy: Pe,
-          canAfford: Be,
-          currency: fe
+        }), (0, yr.jsx)(Sk, {
+          entry: Lr,
+          buy: tr,
+          canAfford: pr,
+          currency: sr
         })]
       })
     }
 
-    function QF(ee) {
+    function Sk(rr) {
       let {
-        entry: Me,
-        buy: Pe,
-        canAfford: Be,
-        currency: fe
-      } = ee;
+        entry: Lr,
+        buy: tr,
+        canAfford: pr,
+        currency: sr
+      } = rr;
       const {
-        t: Ee
-      } = (0, Fe.A)(), {
-        meta: ge,
-        item: Ke
-      } = Me, ie = () => {
-        Pe(Me.key, Ke)
+        t: Kr
+      } = (0, kr.z)(), {
+        meta: Sr,
+        item: Nr
+      } = Lr, qr = () => {
+        tr(Lr.key, Nr)
       };
-      return (0, ke.jsxs)("div", {
+      return (0, yr.jsxs)("div", {
         className: "LoadoutCardFoot",
-        children: [ge.equipped && (0, ke.jsxs)("span", {
+        children: [Sr.equipped && (0, yr.jsxs)("span", {
           className: "LoadoutCardState LoadoutCardStateEquipped",
-          children: [(0, ke.jsx)(Qe.c, {
+          children: [(0, yr.jsx)(br.d, {
             name: "check"
-          }), Ee("loadoutShop:equipped")]
-        }), ge.unlocked && !ge.equipped && (0, ke.jsxs)(ke.Fragment, {
-          children: [(0, ke.jsx)("span", {
+          }), Kr("loadoutShop:equipped")]
+        }), Sr.unlocked && !Sr.equipped && (0, yr.jsxs)(yr.Fragment, {
+          children: [(0, yr.jsx)("span", {
             className: "LoadoutCardState",
-            children: ge.free ? Ee("loadoutShop:free") : Ee("loadoutShop:owned")
-          }), (0, ke.jsx)(Ue.h, {
+            children: Sr.free ? Kr("loadoutShop:free") : Kr("loadoutShop:owned")
+          }), (0, yr.jsx)(Rr.d, {
             className: "LoadoutCardButton",
-            disabled: !Be,
-            onClick: ie,
-            children: Ee("loadoutShop:equip")
+            disabled: !pr,
+            onClick: qr,
+            children: Kr("loadoutShop:equip")
           })]
-        }), !ge.unlocked && (0, ke.jsxs)(ke.Fragment, {
-          children: [(0, ke.jsxs)("span", {
-            className: Ne()("LoadoutPrice", {
-              LoadoutPriceShort: !Be
+        }), !Sr.unlocked && (0, yr.jsxs)(yr.Fragment, {
+          children: [(0, yr.jsxs)("span", {
+            className: Cr()("LoadoutPrice", {
+              LoadoutPriceShort: !pr
             }),
-            children: [fe && (0, ke.jsx)(BF, {
-              currency: fe,
+            children: [sr && (0, yr.jsx)(Kk, {
+              currency: sr,
               className: "LoadoutPriceIcon"
-            }), Ke.cost]
-          }), (0, ke.jsx)(Ue.o, {
+            }), Nr.cost]
+          }), (0, yr.jsx)(Rr.j, {
             className: "LoadoutCardButton",
-            disabled: !Be,
-            onClick: ie,
-            children: Ee("loadoutShop:unlock")
+            disabled: !pr,
+            onClick: qr,
+            children: Kr("loadoutShop:unlock")
           })]
         })]
       })
     }
 
-    function FF(ee) {
+    function Rk(rr) {
       let {
-        shopInfo: Me,
-        selectedCategoryKey: Pe,
-        selectCategory: fe,
-        buy: Ee,
-        canAfford: Ne,
-        currencyAmounts: Qe
-      } = ee;
+        shopInfo: Lr,
+        selectedCategoryKey: tr,
+        selectCategory: sr,
+        buy: Kr,
+        canAfford: Cr,
+        currencyAmounts: br
+      } = rr;
       const {
-        t: ge
-      } = (0, Fe.A)(), Ue = qQ(Me), {
-        loadout: Ke,
-        items: ie
-      } = Me[Pe], de = ee => Ne(ee, (0, dN.d)(ee, null)), me = {
-        buy: (ee, Me) => {
-          de(Me) && Ee(ee, Me)
+        t: Sr
+      } = (0, kr.z)(), Rr = mb(Lr), {
+        loadout: Nr,
+        items: qr
+      } = Lr[tr], Br = rr => Cr(rr, (0, eC.b)(rr, null)), ar = {
+        buy: (rr, Lr) => {
+          Br(Lr) && Kr(rr, Lr)
         },
-        affordable: de,
-        currencyAmounts: Qe
+        affordable: Br,
+        currencyAmounts: br
       };
-      return (0, ke.jsx)("div", {
+      return (0, yr.jsx)("div", {
         className: "LoadoutShopHost",
-        children: (0, ke.jsxs)("div", {
+        children: (0, yr.jsxs)("div", {
           className: "LoadoutShop",
-          children: [(0, ke.jsxs)("header", {
+          children: [(0, yr.jsxs)("header", {
             className: "LoadoutHeader",
-            children: [(0, ke.jsx)("h2", {
-              children: ge("loadoutShop:title")
-            }), (0, ke.jsx)("p", {
-              children: ge("loadoutShop:subtitle")
+            children: [(0, yr.jsx)("h2", {
+              children: Sr("loadoutShop:title")
+            }), (0, yr.jsx)("p", {
+              children: Sr("loadoutShop:subtitle")
             })]
-          }), (0, ke.jsx)("nav", {
+          }), (0, yr.jsx)("nav", {
             className: "LoadoutSlots",
             "data-pad-tabs": "3",
-            children: Ue.map((ee => {
-              var Ee, Ne;
+            children: Rr.map((rr => {
+              var Kr, Cr;
               const {
-                config: Fe
-              } = ee;
-              return (0, ke.jsxs)(Be.Fragment, {
-                children: ["perk" === Fe.slot && (0, ke.jsx)(UF, {
-                  points: Fe.points,
-                  reached: (null !== (Ee = null === Qe || void 0 === Qe || null === (Ne = Qe[Fe.pointsCurrency]) || void 0 === Ne ? void 0 : Ne.amount) && void 0 !== Ee ? Ee : 0) >= Fe.points
-                }), (0, ke.jsx)(KF, {
-                  slot: ee,
-                  items: Me[ee.categoryKey].items,
-                  selected: ee.categoryKey === Pe,
+                config: kr
+              } = rr;
+              return (0, yr.jsxs)(pr.Fragment, {
+                children: ["perk" === kr.slot && (0, yr.jsx)(yk, {
+                  points: kr.points,
+                  reached: (null !== (Kr = null === br || void 0 === br || null === (Cr = br[kr.pointsCurrency]) || void 0 === Cr ? void 0 : Cr.amount) && void 0 !== Kr ? Kr : 0) >= kr.points
+                }), (0, yr.jsx)(qk, {
+                  slot: rr,
+                  items: Lr[rr.categoryKey].items,
+                  selected: rr.categoryKey === tr,
                   onClick: () => {
-                    fe(ee.categoryKey)
+                    sr(rr.categoryKey)
                   }
                 })]
-              }, ee.categoryKey)
+              }, rr.categoryKey)
             }))
-          }), (0, ke.jsxs)("main", {
+          }), (0, yr.jsxs)("main", {
             className: "LoadoutPicker",
             "data-pad-initial-area": !0,
-            children: ["gun" === (null === Ke || void 0 === Ke ? void 0 : Ke.slot) && (0, ke.jsx)(iF, {
-              items: ie,
-              ...me
-            }), "perk" === (null === Ke || void 0 === Ke ? void 0 : Ke.slot) && (0, ke.jsxs)(ke.Fragment, {
-              children: [(0, ke.jsx)("p", {
+            children: ["gun" === (null === Nr || void 0 === Nr ? void 0 : Nr.slot) && (0, yr.jsx)(ak, {
+              items: qr,
+              ...ar
+            }), "perk" === (null === Nr || void 0 === Nr ? void 0 : Nr.slot) && (0, yr.jsxs)(yr.Fragment, {
+              children: [(0, yr.jsx)("p", {
                 className: "LoadoutPickerNote",
-                children: ge("loadoutShop:tierPicker", {
-                  tier: Ke.tier,
-                  points: Ke.points
+                children: Sr("loadoutShop:tierPicker", {
+                  tier: Nr.tier,
+                  points: Nr.points
                 })
-              }), (0, ke.jsx)("div", {
+              }), (0, yr.jsx)("div", {
                 className: "LoadoutPerkGrid",
-                children: cQ(ie, "perk").map((ee => (0, ke.jsx)(NF, {
-                  entry: ee,
-                  buy: me.buy,
-                  canAfford: de(ee.item),
-                  currency: gF(Qe, ee.item)
-                }, ee.key)))
+                children: Vb(qr, "perk").map((rr => (0, yr.jsx)(kk, {
+                  entry: rr,
+                  buy: ar.buy,
+                  canAfford: Br(rr.item),
+                  currency: Nk(br, rr.item)
+                }, rr.key)))
               })]
             })]
           })]
@@ -6593,408 +6593,408 @@ export const modules = {
       })
     }
 
-    function gF(ee, Me) {
-      return Me.currency ? null === ee || void 0 === ee ? void 0 : ee[Me.currency] : void 0
+    function Nk(rr, Lr) {
+      return Lr.currency ? null === rr || void 0 === rr ? void 0 : rr[Lr.currency] : void 0
     }
 
-    function UF(ee) {
+    function yk(rr) {
       let {
-        points: Me,
-        reached: Pe
-      } = ee;
+        points: Lr,
+        reached: tr
+      } = rr;
       const {
-        t: Be
-      } = (0, Fe.A)();
-      return (0, ke.jsxs)("div", {
-        className: Ne()("LoadoutStep", {
-          LoadoutStepReached: Pe
+        t: pr
+      } = (0, kr.z)();
+      return (0, yr.jsxs)("div", {
+        className: Cr()("LoadoutStep", {
+          LoadoutStepReached: tr
         }),
-        title: Be("loadoutShop:pointsTooltip", {
-          points: Me
+        title: pr("loadoutShop:pointsTooltip", {
+          points: Lr
         }),
-        children: [(0, ke.jsx)(Qe.c, {
+        children: [(0, yr.jsx)(br.d, {
           name: "arrow-right",
           className: "LoadoutStepArrow"
-        }), (0, ke.jsxs)("span", {
-          children: [Pe && (0, ke.jsx)(Qe.c, {
+        }), (0, yr.jsxs)("span", {
+          children: [tr && (0, yr.jsx)(br.d, {
             name: "check"
-          }), Be("loadoutShop:points", {
-            points: Me
+          }), pr("loadoutShop:points", {
+            points: Lr
           })]
         })]
       })
     }
 
-    function KF(ee) {
+    function qk(rr) {
       let {
-        slot: Me,
-        items: Pe,
-        selected: Be,
-        onClick: fe
-      } = ee;
+        slot: Lr,
+        items: tr,
+        selected: pr,
+        onClick: sr
+      } = rr;
       const {
-        t: Ee
-      } = (0, Fe.A)(), {
-        config: ge
-      } = Me, Ue = "gun" === ge.slot ? kF(cQ(Pe, "gun")) : kF(cQ(Pe, "perk")), Ke = "gun" === ge.slot ? Ee("loadoutShop:gun") : Ee("loadoutShop:tier", {
-        tier: ge.tier
+        t: Kr
+      } = (0, kr.z)(), {
+        config: Sr
+      } = Lr, Rr = "gun" === Sr.slot ? Bk(Vb(tr, "gun")) : Bk(Vb(tr, "perk")), Nr = "gun" === Sr.slot ? Kr("loadoutShop:gun") : Kr("loadoutShop:tier", {
+        tier: Sr.tier
       });
-      return (0, ke.jsxs)("button", {
+      return (0, yr.jsxs)("button", {
         type: "button",
-        className: Ne()("LoadoutSlot", {
-          LoadoutSlotSelected: Be,
-          LoadoutSlotEmpty: !Ue
+        className: Cr()("LoadoutSlot", {
+          LoadoutSlotSelected: pr,
+          LoadoutSlotEmpty: !Rr
         }),
         "data-pad-tab": !0,
-        "data-pad-selected": Be ? "true" : void 0,
-        "aria-pressed": Be,
-        onClick: fe,
-        children: [(0, ke.jsxs)("span", {
+        "data-pad-selected": pr ? "true" : void 0,
+        "aria-pressed": pr,
+        onClick: sr,
+        children: [(0, yr.jsxs)("span", {
           className: "LoadoutSlotArt",
-          children: ["gun" === (null === Ue || void 0 === Ue ? void 0 : Ue.meta.kind) && (0, ke.jsx)(RN.d, {
-            itemName: Ue.meta.gun,
+          children: ["gun" === (null === Rr || void 0 === Rr ? void 0 : Rr.meta.kind) && (0, yr.jsx)(wC.b, {
+            itemName: Rr.meta.gun,
             amount: 0,
             gunTransform: "none"
-          }), "perk" === (null === Ue || void 0 === Ue ? void 0 : Ue.meta.kind) && (0, ke.jsx)(Qe.c, {
-            name: Ue.meta.icon
-          }), !Ue && (0, ke.jsx)(Qe.c, {
+          }), "perk" === (null === Rr || void 0 === Rr ? void 0 : Rr.meta.kind) && (0, yr.jsx)(br.d, {
+            name: Rr.meta.icon
+          }), !Rr && (0, yr.jsx)(br.d, {
             name: "plus"
           })]
-        }), (0, ke.jsxs)("span", {
+        }), (0, yr.jsxs)("span", {
           className: "LoadoutSlotText",
-          children: [(0, ke.jsx)("small", {
-            children: Ke
-          }), (0, ke.jsx)("b", {
-            children: Ue ? Ue.key : Ee("gun" === ge.slot ? "loadoutShop:noGun" : "loadoutShop:noPerk")
+          children: [(0, yr.jsx)("small", {
+            children: Nr
+          }), (0, yr.jsx)("b", {
+            children: Rr ? Rr.key : Kr("gun" === Sr.slot ? "loadoutShop:noGun" : "loadoutShop:noPerk")
           })]
         })]
       })
     }
 
-    function kF(ee) {
-      var Me;
-      return null !== (Me = ee.find((ee => ee.meta.equipped))) && void 0 !== Me ? Me : null
+    function Bk(rr) {
+      var Lr;
+      return null !== (Lr = rr.find((rr => rr.meta.equipped))) && void 0 !== Lr ? Lr : null
     }
 
-    function iF(ee) {
+    function ak(rr) {
       let {
-        items: Me,
-        buy: Pe,
-        affordable: Be,
-        currencyAmounts: fe
-      } = ee;
+        items: Lr,
+        buy: tr,
+        affordable: pr,
+        currencyAmounts: sr
+      } = rr;
       const {
-        t: Ee
-      } = (0, Fe.A)(), Ne = cQ(Me, "gun"), Qe = kF(Ne), ge = {};
+        t: Kr
+      } = (0, kr.z)(), Cr = Vb(Lr, "gun"), br = Bk(Cr), Sr = {};
       for (const {
-          meta: Fe
+          meta: kr
         }
-        of Ne) {
-        const ee = TQ.e.get(`${Fe.gun}GunStats`),
-          Me = tQ(Fe.gun, ee);
-        Me && (ge[Fe.gun] = Me)
+        of Cr) {
+        const rr = Xb.e.get(`${kr.gun}GunStats`),
+          Lr = Lk(kr.gun, rr);
+        Lr && (Sr[kr.gun] = Lr)
       }
-      const Ue = function(ee) {
-          const Me = {},
-            Pe = {};
-          for (const fe of hQ) {
-            Me[fe] = -1 / 0, Pe[fe] = 1 / 0;
-            for (const Be in ee) Me[fe] = Math.max(Me[fe], ee[Be][fe]), Pe[fe] = Math.min(Pe[fe], ee[Be][fe])
+      const Rr = function(rr) {
+          const Lr = {},
+            tr = {};
+          for (const sr of rk) {
+            Lr[sr] = -1 / 0, tr[sr] = 1 / 0;
+            for (const pr in rr) Lr[sr] = Math.max(Lr[sr], rr[pr][sr]), tr[sr] = Math.min(tr[sr], rr[pr][sr])
           }
-          const Be = {};
-          for (const fe in ee) {
-            Be[fe] = {};
-            for (const Ee of hQ) Be[fe][Ee] = Math.max(.06, MF(Ee, ee[fe][Ee], Me[Ee], Pe[Ee]))
+          const pr = {};
+          for (const sr in rr) {
+            pr[sr] = {};
+            for (const Kr of rk) pr[sr][Kr] = Math.max(.06, pk(Kr, rr[sr][Kr], Lr[Kr], tr[Kr]))
           }
-          return Be
-        }(ge),
-        Ke = Qe ? ge[Qe.meta.gun] : void 0,
-        [ie, de] = Ee("loadoutShop:comparing", {
+          return pr
+        }(Sr),
+        Nr = br ? Sr[br.meta.gun] : void 0,
+        [qr, Br] = Kr("loadoutShop:comparing", {
           gun: "\x01"
         }).split("\x01");
-      return (0, ke.jsxs)(ke.Fragment, {
-        children: [Qe && (0, ke.jsxs)("p", {
+      return (0, yr.jsxs)(yr.Fragment, {
+        children: [br && (0, yr.jsxs)("p", {
           className: "LoadoutPickerNote",
-          children: [ie, (0, ke.jsx)("b", {
+          children: [qr, (0, yr.jsx)("b", {
             className: "LoadoutGold",
-            children: Qe.key
-          }), de]
-        }), (0, ke.jsx)("div", {
+            children: br.key
+          }), Br]
+        }), (0, yr.jsx)("div", {
           className: "LoadoutGunGrid",
-          children: Ne.map((ee => (0, ke.jsx)(EF, {
-            entry: ee,
-            stats: ge[ee.meta.gun],
-            bars: Ue[ee.meta.gun],
-            compared: ee.meta.equipped ? void 0 : Ke,
-            buy: Pe,
-            canAfford: Be(ee.item),
-            currency: gF(fe, ee.item)
-          }, ee.key)))
+          children: Cr.map((rr => (0, yr.jsx)(bk, {
+            entry: rr,
+            stats: Sr[rr.meta.gun],
+            bars: Rr[rr.meta.gun],
+            compared: rr.meta.equipped ? void 0 : Nr,
+            buy: tr,
+            canAfford: pr(rr.item),
+            currency: Nk(sr, rr.item)
+          }, rr.key)))
         })]
       })
     }
-    const dF = (0, Be.createContext)((() => {
+    const ek = (0, pr.createContext)((() => {
       console.warn("MenuCloseSlotContext used outside EverythingMenu")
     }));
-    var mF = Pe(36149),
-      OF = Pe(36157);
+    var Zk = tr(35967),
+      vk = tr(35970);
 
-    function RF(ee) {
+    function wk(rr) {
       let {
-        scrollerRef: Me
-      } = ee;
-      const Pe = (0, Be.useRef)(null),
-        fe = (0, Be.useRef)(null);
-      (0, Be.useEffect)((() => {
-        const ee = Me.current,
-          Be = Pe.current,
-          Ee = fe.current;
-        if (!ee || !Be || !Ee) return;
-        const Ne = () => {
-          const Me = ee.clientHeight / Math.max(1, ee.scrollHeight);
-          Be.classList.toggle("BedwarsShopScrollbarIdle", ee.scrollHeight - ee.clientHeight <= 1);
-          const Pe = Math.max(28, Math.round(Be.clientHeight * Math.min(1, Me))),
-            fe = Math.max(1, ee.scrollHeight - ee.clientHeight);
-          Ee.style.height = `${Pe}px`, Ee.style.transform = `translateY(${Math.round((Be.clientHeight-Pe)*ee.scrollTop/fe)}px)`
+        scrollerRef: Lr
+      } = rr;
+      const tr = (0, pr.useRef)(null),
+        sr = (0, pr.useRef)(null);
+      (0, pr.useEffect)((() => {
+        const rr = Lr.current,
+          pr = tr.current,
+          Kr = sr.current;
+        if (!rr || !pr || !Kr) return;
+        const Cr = () => {
+          const Lr = rr.clientHeight / Math.max(1, rr.scrollHeight);
+          pr.classList.toggle("BedwarsShopScrollbarIdle", rr.scrollHeight - rr.clientHeight <= 1);
+          const tr = Math.max(28, Math.round(pr.clientHeight * Math.min(1, Lr))),
+            sr = Math.max(1, rr.scrollHeight - rr.clientHeight);
+          Kr.style.height = `${tr}px`, Kr.style.transform = `translateY(${Math.round((pr.clientHeight-tr)*rr.scrollTop/sr)}px)`
         };
-        Ne(), ee.addEventListener("scroll", Ne, {
+        Cr(), rr.addEventListener("scroll", Cr, {
           passive: !0
         });
-        const Qe = new ResizeObserver(Ne);
-        return Qe.observe(ee), ee.firstElementChild && Qe.observe(ee.firstElementChild), () => {
-          ee.removeEventListener("scroll", Ne), Qe.disconnect()
+        const br = new ResizeObserver(Cr);
+        return br.observe(rr), rr.firstElementChild && br.observe(rr.firstElementChild), () => {
+          rr.removeEventListener("scroll", Cr), br.disconnect()
         }
-      }), [Me]);
-      return (0, ke.jsx)("div", {
-        ref: Pe,
+      }), [Lr]);
+      return (0, yr.jsx)("div", {
+        ref: tr,
         className: "BedwarsShopScrollbar",
-        onPointerDown: ee => {
-          const Pe = Me.current,
-            Be = fe.current;
-          if (!Pe || !Be || ee.target !== ee.currentTarget) return;
-          const Ee = ee.clientY < Be.getBoundingClientRect().top;
-          Pe.scrollBy({
-            top: (Ee ? -1 : 1) * Pe.clientHeight * .8,
+        onPointerDown: rr => {
+          const tr = Lr.current,
+            pr = sr.current;
+          if (!tr || !pr || rr.target !== rr.currentTarget) return;
+          const Kr = rr.clientY < pr.getBoundingClientRect().top;
+          tr.scrollBy({
+            top: (Kr ? -1 : 1) * tr.clientHeight * .8,
             behavior: "smooth"
           })
         },
         "aria-hidden": !0,
-        children: (0, ke.jsx)("div", {
-          ref: fe,
+        children: (0, yr.jsx)("div", {
+          ref: sr,
           className: "BedwarsShopScrollbarThumb",
-          onPointerDown: ee => {
-            const Be = Me.current,
-              Ee = Pe.current,
-              Ne = fe.current;
-            if (!Be || !Ee || !Ne) return;
-            ee.preventDefault(), ee.stopPropagation(), Ne.setPointerCapture(ee.pointerId);
-            const Qe = ee.clientY,
-              Fe = Be.scrollTop,
-              ge = (Be.scrollHeight - Be.clientHeight) / Math.max(1, Ee.clientHeight - Ne.offsetHeight),
-              Ue = ee => {
-                Be.scrollTop = Fe + (ee.clientY - Qe) * ge
+          onPointerDown: rr => {
+            const pr = Lr.current,
+              Kr = tr.current,
+              Cr = sr.current;
+            if (!pr || !Kr || !Cr) return;
+            rr.preventDefault(), rr.stopPropagation(), Cr.setPointerCapture(rr.pointerId);
+            const br = rr.clientY,
+              kr = pr.scrollTop,
+              Sr = (pr.scrollHeight - pr.clientHeight) / Math.max(1, Kr.clientHeight - Cr.offsetHeight),
+              Rr = rr => {
+                pr.scrollTop = kr + (rr.clientY - br) * Sr
               },
-              Ke = () => {
-                Ne.removeEventListener("pointermove", Ue), Ne.removeEventListener("pointerup", Ke), Ne.removeEventListener("pointercancel", Ke)
+              Nr = () => {
+                Cr.removeEventListener("pointermove", Rr), Cr.removeEventListener("pointerup", Nr), Cr.removeEventListener("pointercancel", Nr)
               };
-            Ne.addEventListener("pointermove", Ue), Ne.addEventListener("pointerup", Ke), Ne.addEventListener("pointercancel", Ke)
+            Cr.addEventListener("pointermove", Rr), Cr.addEventListener("pointerup", Nr), Cr.addEventListener("pointercancel", Nr)
           }
         })
       })
     }
-    var uF = Pe(36159);
+    var xk = tr(35979);
 
-    function ZF(ee) {
+    function jk(rr) {
       let {
-        item: Me,
-        state: Pe,
-        currency: Be
-      } = ee;
+        item: Lr,
+        state: tr,
+        currency: pr
+      } = rr;
       const {
-        t: fe
-      } = (0, Fe.A)();
-      if ("done" === Pe || "lost" === Pe) {
-        var Ee;
-        const ee = null === (Ee = Me.bedwars) || void 0 === Ee ? void 0 : Ee.tiers,
-          Be = void 0 !== ee && ee.owned >= ee.total;
-        return (0, ke.jsxs)("span", {
+        t: sr
+      } = (0, kr.z)();
+      if ("done" === tr || "lost" === tr) {
+        var Kr;
+        const rr = null === (Kr = Lr.bedwars) || void 0 === Kr ? void 0 : Kr.tiers,
+          pr = void 0 !== rr && rr.owned >= rr.total;
+        return (0, yr.jsxs)("span", {
           className: "BedwarsTilePrice",
-          children: [(0, ke.jsx)(Qe.c, {
-            name: "done" === Pe ? "check" : "xmark"
-          }), Be && fe("bedwarsShop:max"), !Be && Me.buyButtonText && (0, ke.jsx)(rN.e, {
-            text: Me.buyButtonText
+          children: [(0, yr.jsx)(br.d, {
+            name: "done" === tr ? "check" : "xmark"
+          }), pr && sr("bedwarsShop:max"), !pr && Lr.buyButtonText && (0, yr.jsx)(cC.c, {
+            text: Lr.buyButtonText
           })]
         })
       }
-      return (0, ke.jsxs)("span", {
+      return (0, yr.jsxs)("span", {
         className: "BedwarsTilePrice",
-        children: [Be && (0, ke.jsx)(BF, {
-          currency: Be,
+        children: [pr && (0, yr.jsx)(Kk, {
+          currency: pr,
           className: "BedwarsTilePriceIcon"
-        }), (0, ke.jsx)("b", {
-          children: (0, dN.d)(Me, null)
-        }), "short" === Pe && (0, ke.jsx)(Qe.c, {
+        }), (0, yr.jsx)("b", {
+          children: (0, eC.b)(Lr, null)
+        }), "short" === tr && (0, yr.jsx)(br.d, {
           name: "lock"
         })]
       })
     }
 
-    function SF(ee) {
-      var Me, Pe, fe, Ee, Qe;
+    function gk(rr) {
+      var Lr, tr, sr, Kr, br;
       let {
-        itemKey: Fe,
-        item: ge,
-        state: Ue,
-        currency: Ke,
-        waiting: ie,
-        actions: de
-      } = ee;
-      const me = (0, Be.useRef)(null),
-        Oe = (0, Be.useRef)({
-          itemKey: Fe,
-          state: Ue,
-          actions: de
+        itemKey: kr,
+        item: Sr,
+        state: Rr,
+        currency: Nr,
+        waiting: qr,
+        actions: Br
+      } = rr;
+      const ar = (0, pr.useRef)(null),
+        er = (0, pr.useRef)({
+          itemKey: kr,
+          state: Rr,
+          actions: Br
         });
-      Oe.current = {
-        itemKey: Fe,
-        state: Ue,
-        actions: de
+      er.current = {
+        itemKey: kr,
+        state: Rr,
+        actions: Br
       };
-      const Re = (0, Be.useRef)(null),
-        ue = (0, Be.useRef)(0),
-        Ze = (0, Be.useRef)(0),
-        Se = (0, Be.useRef)(null),
-        re = (0, Be.useRef)(!1),
-        Ie = !0 === (null === (Me = ge.bedwars) || void 0 === Me ? void 0 : Me.stackable),
-        De = () => {
-          var ee, Me;
-          window.clearTimeout(ue.current), window.clearInterval(Ze.current), null === (ee = Se.current) || void 0 === ee || ee.abort(), Se.current = null, Re.current = null, null === (Me = me.current) || void 0 === Me || Me.classList.remove("BedwarsTileHolding")
+      const Zr = (0, pr.useRef)(null),
+        vr = (0, pr.useRef)(0),
+        wr = (0, pr.useRef)(0),
+        xr = (0, pr.useRef)(null),
+        jr = (0, pr.useRef)(!1),
+        gr = !0 === (null === (Lr = Sr.bedwars) || void 0 === Lr ? void 0 : Lr.stackable),
+        cr = () => {
+          var rr, Lr;
+          window.clearTimeout(vr.current), window.clearInterval(wr.current), null === (rr = xr.current) || void 0 === rr || rr.abort(), xr.current = null, Zr.current = null, null === (Lr = ar.current) || void 0 === Lr || Lr.classList.remove("BedwarsTileHolding")
         };
-      (0, Be.useEffect)((() => De), []);
-      return (0, ke.jsxs)("button", {
-        ref: me,
+      (0, pr.useEffect)((() => cr), []);
+      return (0, yr.jsxs)("button", {
+        ref: ar,
         type: "button",
-        className: Ne()("BedwarsTile", `BedwarsTile-${Ue}`),
-        "aria-disabled": "done" === Ue || "lost" === Ue || void 0,
-        "data-pad-repeat": null !== (Pe = (0, bN.d)(ge)) && void 0 !== Pe ? Pe : void 0,
-        "data-pad-repeat-wait": ie || void 0,
-        onPointerDown: ee => {
-          if (ee.button > 0 || (0, DN.u)(ee.nativeEvent)) return;
-          De(), re.current = !1, Re.current = {
-            x: ee.clientX,
-            y: ee.clientY
+        className: Cr()("BedwarsTile", `BedwarsTile-${Rr}`),
+        "aria-disabled": "done" === Rr || "lost" === Rr || void 0,
+        "data-pad-repeat": null !== (tr = (0, uC.d)(Sr)) && void 0 !== tr ? tr : void 0,
+        "data-pad-repeat-wait": qr || void 0,
+        onPointerDown: rr => {
+          if (rr.button > 0 || (0, fC.u)(rr.nativeEvent)) return;
+          cr(), jr.current = !1, Zr.current = {
+            x: rr.clientX,
+            y: rr.clientY
           };
-          const Me = "mouse" !== ee.pointerType;
-          ue.current = window.setTimeout((() => {
-            (ee => {
-              const Me = me.current;
-              if (!Re.current || !Me) return;
-              const Pe = Ie && "buy" === Oe.current.state;
-              if ((Pe || ee) && (re.current = !0, ee && Oe.current.actions.showTip(Oe.current.itemKey, Me), Pe && Oe.current.actions.attempt(Oe.current.itemKey, Me, !1))) {
-                Me.classList.add("BedwarsTileHolding");
-                const ee = new AbortController;
-                window.addEventListener("pointerdown", De, {
+          const Lr = "mouse" !== rr.pointerType;
+          vr.current = window.setTimeout((() => {
+            (rr => {
+              const Lr = ar.current;
+              if (!Zr.current || !Lr) return;
+              const tr = gr && "buy" === er.current.state;
+              if ((tr || rr) && (jr.current = !0, rr && er.current.actions.showTip(er.current.itemKey, Lr), tr && er.current.actions.attempt(er.current.itemKey, Lr, !1))) {
+                Lr.classList.add("BedwarsTileHolding");
+                const rr = new AbortController;
+                window.addEventListener("pointerdown", cr, {
                   capture: !0,
-                  signal: ee.signal
-                }), window.addEventListener("blur", De, {
-                  signal: ee.signal
-                }), document.addEventListener("visibilitychange", De, {
-                  signal: ee.signal
-                }), Se.current = ee;
-                let Pe = 0;
-                Ze.current = window.setInterval((() => {
-                  (++Pe > 16 || !Oe.current.actions.attempt(Oe.current.itemKey, Me, !0)) && De()
+                  signal: rr.signal
+                }), window.addEventListener("blur", cr, {
+                  signal: rr.signal
+                }), document.addEventListener("visibilitychange", cr, {
+                  signal: rr.signal
+                }), xr.current = rr;
+                let tr = 0;
+                wr.current = window.setInterval((() => {
+                  (++tr > 16 || !er.current.actions.attempt(er.current.itemKey, Lr, !0)) && cr()
                 }), 250)
               }
-            })(Me)
+            })(Lr)
           }), 380)
         },
-        onPointerMove: ee => {
-          const Me = Re.current;
-          !Me || re.current || (0, gN.c)(Me, ee) || window.clearTimeout(ue.current)
+        onPointerMove: rr => {
+          const Lr = Zr.current;
+          !Lr || jr.current || (0, NC.b)(Lr, rr) || window.clearTimeout(vr.current)
         },
-        onPointerUp: De,
-        onPointerCancel: De,
-        onPointerLeave: ee => {
-          De(), "mouse" === ee.pointerType && de.showTip(null, null)
+        onPointerUp: cr,
+        onPointerCancel: cr,
+        onPointerLeave: rr => {
+          cr(), "mouse" === rr.pointerType && Br.showTip(null, null)
         },
-        onPointerEnter: ee => {
-          "mouse" === ee.pointerType && me.current && de.showTip(Fe, me.current)
+        onPointerEnter: rr => {
+          "mouse" === rr.pointerType && ar.current && Br.showTip(kr, ar.current)
         },
-        onContextMenu: ee => {
-          ee.preventDefault()
+        onContextMenu: rr => {
+          rr.preventDefault()
         },
-        onClick: ee => {
-          const Me = re.current && ee.detail > 0;
-          re.current = !1, Me || me.current && de.attempt(Fe, me.current, !1)
+        onClick: rr => {
+          const Lr = jr.current && rr.detail > 0;
+          jr.current = !1, Lr || ar.current && Br.attempt(kr, ar.current, !1)
         },
-        children: [ge.badge && (0, ke.jsx)("span", {
+        children: [Sr.badge && (0, yr.jsx)("span", {
           className: "BedwarsTileBadge",
-          children: (0, ke.jsx)(rN.e, {
-            text: ge.badge.text
+          children: (0, yr.jsx)(cC.c, {
+            text: Sr.badge.text
           })
-        }), (null === (fe = ge.bedwars) || void 0 === fe ? void 0 : fe.tiers) && (0, ke.jsx)(uF.b, {
-          owned: ge.bedwars.tiers.owned,
-          total: ge.bedwars.tiers.total
-        }), (0, ke.jsxs)("span", {
+        }), (null === (sr = Sr.bedwars) || void 0 === sr ? void 0 : sr.tiers) && (0, yr.jsx)(xk.d, {
+          owned: Sr.bedwars.tiers.owned,
+          total: Sr.bedwars.tiers.total
+        }), (0, yr.jsxs)("span", {
           className: "BedwarsTileArt",
-          children: [ge.image && (0, ke.jsx)(ZN, {
-            item: ge
-          }), (null !== (Ee = ge.amount) && void 0 !== Ee ? Ee : 0) > 1 && (0, ke.jsx)("b", {
+          children: [Sr.image && (0, yr.jsx)(jC, {
+            item: Sr
+          }), (null !== (Kr = Sr.amount) && void 0 !== Kr ? Kr : 0) > 1 && (0, yr.jsx)("b", {
             className: "BedwarsTileAmount",
-            children: ge.amount
+            children: Sr.amount
           })]
-        }), (0, ke.jsx)("span", {
+        }), (0, yr.jsx)("span", {
           className: "BedwarsTileName",
-          children: (0, ke.jsx)(rN.e, {
-            text: null !== (Qe = ge.customTitle) && void 0 !== Qe ? Qe : Fe
+          children: (0, yr.jsx)(cC.c, {
+            text: null !== (br = Sr.customTitle) && void 0 !== br ? br : kr
           })
-        }), (0, ke.jsx)(ZF, {
-          item: ge,
-          state: Ue,
-          currency: Ke
+        }), (0, yr.jsx)(jk, {
+          item: Sr,
+          state: Rr,
+          currency: Nr
         })]
       })
     }
-    var rF = Pe(36171),
-      IF = Pe(36164);
+    var ck = tr(35988),
+      lk = tr(35981);
 
-    function DF(ee) {
+    function fk(rr) {
       let {
-        currencyAmounts: Me,
-        fx: Pe,
-        onFxEnd: Be
-      } = ee;
-      return (0, ke.jsx)("div", {
+        currencyAmounts: Lr,
+        fx: tr,
+        onFxEnd: pr
+      } = rr;
+      return (0, yr.jsx)("div", {
         className: "BedwarsShopWallet",
-        children: Me && Object.keys(Me).map((ee => {
-          const fe = Me[ee];
-          return fe.hidden ? null : (0, ke.jsx)(bF, {
-            currency: ee,
-            info: fe,
-            fx: Pe.filter((Me => Me.currency === ee)),
-            onFxEnd: Be
-          }, ee)
+        children: Lr && Object.keys(Lr).map((rr => {
+          const sr = Lr[rr];
+          return sr.hidden ? null : (0, yr.jsx)(uk, {
+            currency: rr,
+            info: sr,
+            fx: tr.filter((Lr => Lr.currency === rr)),
+            onFxEnd: pr
+          }, rr)
         }))
       })
     }
 
-    function bF(ee) {
-      var Me;
+    function uk(rr) {
+      var Lr;
       let {
-        currency: Pe,
-        info: fe,
-        fx: Ee,
-        onFxEnd: Qe
-      } = ee;
-      const Fe = (0, Be.useRef)(null),
-        ge = (0, Be.useRef)(null);
-      (0, IF.h)(Pe, ge);
-      const Ue = (0, IF.i)(Pe, fe.amount),
-        Ke = null === (Me = Ee.findLast((ee => null === ee.amount))) || void 0 === Me ? void 0 : Me.id;
-      return (0, Be.useEffect)((() => {
-        var ee;
-        void 0 !== Ke && (null === (ee = Fe.current) || void 0 === ee || ee.animate([{
+        currency: tr,
+        info: sr,
+        fx: Kr,
+        onFxEnd: br
+      } = rr;
+      const kr = (0, pr.useRef)(null),
+        Sr = (0, pr.useRef)(null);
+      (0, lk.g)(tr, Sr);
+      const Rr = (0, lk.k)(tr, sr.amount),
+        Nr = null === (Lr = Kr.findLast((rr => null === rr.amount))) || void 0 === Lr ? void 0 : Lr.id;
+      return (0, pr.useEffect)((() => {
+        var rr;
+        void 0 !== Nr && (null === (rr = kr.current) || void 0 === rr || rr.animate([{
           scale: "1"
         }, {
           scale: "1.12"
@@ -7007,100 +7007,100 @@ export const modules = {
         }], {
           duration: 700
         }))
-      }), [Ke]), (0, ke.jsxs)("span", {
-        ref: Fe,
-        className: Ne()("BedwarsShopChip", {
-          BedwarsShopChipEmpty: 0 === Ue
+      }), [Nr]), (0, yr.jsxs)("span", {
+        ref: kr,
+        className: Cr()("BedwarsShopChip", {
+          BedwarsShopChipEmpty: 0 === Rr
         }),
-        title: Pe,
-        children: [(0, ke.jsx)(BF, {
-          currency: fe,
+        title: tr,
+        children: [(0, yr.jsx)(Kk, {
+          currency: sr,
           className: "BedwarsShopChipIcon",
-          iconRef: ge
-        }), (0, ke.jsx)("b", {
-          children: (0, rF.b)(Ue, 4)
-        }), Ee.map((ee => (0, ke.jsx)("i", {
-          className: null === ee.amount ? "BedwarsShopChipPulse" : "BedwarsShopSpend",
+          iconRef: Sr
+        }), (0, yr.jsx)("b", {
+          children: (0, ck.e)(Rr, 4)
+        }), Kr.map((rr => (0, yr.jsx)("i", {
+          className: null === rr.amount ? "BedwarsShopChipPulse" : "BedwarsShopSpend",
           onAnimationEnd: () => {
-            Qe(ee.id)
+            br(rr.id)
           },
-          children: null !== ee.amount && `-${ee.amount}`
-        }, ee.id)))]
+          children: null !== rr.amount && `-${rr.amount}`
+        }, rr.id)))]
       })
     }
 
-    function vF(ee) {
+    function Hk(rr) {
       let {
-        entry: Me,
-        actions: Pe
-      } = ee;
+        entry: Lr,
+        actions: tr
+      } = rr;
       const {
-        t: Be
-      } = (0, Fe.A)(), {
-        stat: fe,
-        itemKey: Ee,
-        prices: ge,
-        owned: Ue,
-        item: Ke,
-        state: ie,
-        currency: de
-      } = Me;
-      return (0, ke.jsxs)("div", {
+        t: pr
+      } = (0, kr.z)(), {
+        stat: sr,
+        itemKey: Kr,
+        prices: Sr,
+        owned: Rr,
+        item: Nr,
+        state: qr,
+        currency: Br
+      } = Lr;
+      return (0, yr.jsxs)("div", {
         className: "BedwarsBoardStat",
-        children: [(0, ke.jsxs)("div", {
+        children: [(0, yr.jsxs)("div", {
           className: "BedwarsBoardStatHead",
-          children: [(0, ke.jsx)("span", {
+          children: [(0, yr.jsx)("span", {
             className: "BedwarsBoardStatArt",
-            children: Ke.image && (0, ke.jsx)(ZN, {
-              item: Ke
+            children: Nr.image && (0, yr.jsx)(jC, {
+              item: Nr
             })
-          }), (0, ke.jsx)("b", {
-            children: Be(`bedwarsShop:${fe}`)
-          }), "done" === ie && (0, ke.jsx)("em", {
-            children: Be("bedwarsShop:max")
+          }), (0, yr.jsx)("b", {
+            children: pr(`bedwarsShop:${sr}`)
+          }), "done" === qr && (0, yr.jsx)("em", {
+            children: pr("bedwarsShop:max")
           })]
-        }), (0, ke.jsx)("div", {
+        }), (0, yr.jsx)("div", {
           className: "BedwarsBoardSteps",
           style: {
-            "--bwSteps": ge.length
+            "--bwSteps": Sr.length
           },
-          children: ge.map(((ee, Me) => {
-            const Be = Me < Ue,
-              fe = Me === Ue;
-            return (0, ke.jsxs)("button", {
+          children: Sr.map(((rr, Lr) => {
+            const pr = Lr < Rr,
+              sr = Lr === Rr;
+            return (0, yr.jsxs)("button", {
               type: "button",
-              className: Ne()("BedwarsBoardStep", {
-                BedwarsBoardStepOwned: Be,
-                [`BedwarsBoardStep-${ie}`]: fe
+              className: Cr()("BedwarsBoardStep", {
+                BedwarsBoardStepOwned: pr,
+                [`BedwarsBoardStep-${qr}`]: sr
               }),
-              disabled: !fe,
-              onClick: ee => {
-                Pe.attempt(Ee, ee.currentTarget, !1)
+              disabled: !sr,
+              onClick: rr => {
+                tr.attempt(Kr, rr.currentTarget, !1)
               },
-              children: [(0, ke.jsx)("b", {
-                children: (0, Te.N)(Me + 1)
-              }), (0, ke.jsxs)("span", {
+              children: [(0, yr.jsx)("b", {
+                children: (0, dr.X)(Lr + 1)
+              }), (0, yr.jsxs)("span", {
                 className: "BedwarsBoardStepPrice",
-                children: [Be && (0, ke.jsx)(Qe.c, {
+                children: [pr && (0, yr.jsx)(br.d, {
                   name: "check"
-                }), !Be && de && (0, ke.jsx)(BF, {
-                  currency: de,
+                }), !pr && Br && (0, yr.jsx)(Kk, {
+                  currency: Br,
                   className: "BedwarsBoardStepIcon"
-                }), !Be && ee, fe && "short" === ie && (0, ke.jsx)(Qe.c, {
+                }), !pr && rr, sr && "short" === qr && (0, yr.jsx)(br.d, {
                   name: "lock"
                 })]
               })]
-            }, Me)
+            }, Lr)
           }))
-        }), (0, ke.jsx)("div", {
+        }), (0, yr.jsx)("div", {
           className: "BedwarsBoardStatText",
-          children: (0, ke.jsx)(rN.e, {
-            text: Ke.description
+          children: (0, yr.jsx)(cC.c, {
+            text: Nr.description
           })
         })]
       })
     }
-    const nF = {
+    const Ek = {
         quickBuy: "thumbs-up",
         blocks: "cubes",
         combat: "sword",
@@ -7109,53 +7109,53 @@ export const modules = {
         lucky: "clover",
         luckyUpgrades: "angles-up"
       },
-      AF = ["upgrades", "luckyUpgrades"];
+      Yk = ["upgrades", "luckyUpgrades"];
 
-    function aF(ee) {
-      var Me, Pe, fe;
+    function Fk(rr) {
+      var Lr, tr, sr;
       const {
-        shopInfo: Ee,
-        selectedCategoryKey: Ue,
-        selectCategory: ie,
-        canAfford: de,
-        currencyAmounts: me,
-        awaitingPurchase: Oe,
-        message: Re,
-        manageLobby: ue
-      } = ee, {
-        t: Ze
-      } = (0, Fe.A)(), {
-        isTouchScreen: Se
-      } = (0, ae.o)(["isTouchScreen"]), re = !0 === (null === (Me = (0, OF.h)()) || void 0 === Me ? void 0 : Me.goldDot), Ie = (0, Be.useContext)(dF), De = (0, YP.p)(Ke.e) ? mF.e : mF.i, be = (0, mF.r)(Ee, De), ve = be > De.maxRows, ne = (0, Be.useRef)(null), Ae = (0, Be.useRef)(0), [oe, we] = (0, Be.useState)(null), [Je, Xe] = (0, Be.useState)([]), [le, Ge] = (0, Be.useState)([]), Ve = (0, mF.m)(Ee), ye = null === (Pe = Ve.find((ee => ee.categoryKey === Ue))) || void 0 === Pe ? void 0 : Pe.tab, Le = Ee[Ue].items, Ce = (0, mF.p)(Le), We = ee => de(ee, (0, dN.d)(ee, null)), Ye = ee => ee.currency ? null === me || void 0 === me ? void 0 : me[ee.currency] : void 0, Te = (0, Be.useRef)({
-        props: ee,
-        items: Le,
-        selectedTab: ye
+        shopInfo: Kr,
+        selectedCategoryKey: Rr,
+        selectCategory: qr,
+        canAfford: Br,
+        currencyAmounts: ar,
+        awaitingPurchase: er,
+        message: Zr,
+        manageLobby: vr
+      } = rr, {
+        t: wr
+      } = (0, kr.z)(), {
+        isTouchScreen: xr
+      } = (0, Er.q)(["isTouchScreen"]), jr = !0 === (null === (Lr = (0, vk.e)()) || void 0 === Lr ? void 0 : Lr.goldDot), gr = (0, pr.useContext)(ek), cr = (0, dt.j)(Nr.e) ? Zk.e : Zk.h, lr = (0, Zk.s)(Kr, cr), fr = lr > cr.maxRows, ur = (0, pr.useRef)(null), Hr = (0, pr.useRef)(0), [Yr, Fr] = (0, pr.useState)(null), [ir, nr] = (0, pr.useState)([]), [Dr, Tr] = (0, pr.useState)([]), Jr = (0, Zk.j)(Kr), Wr = null === (tr = Jr.find((rr => rr.categoryKey === Rr))) || void 0 === tr ? void 0 : tr.tab, Pr = Kr[Rr].items, or = (0, Zk.n)(Pr), Or = rr => Br(rr, (0, eC.b)(rr, null)), Ar = rr => rr.currency ? null === ar || void 0 === ar ? void 0 : ar[rr.currency] : void 0, dr = (0, pr.useRef)({
+        props: rr,
+        items: Pr,
+        selectedTab: Wr
       });
-      Te.current = {
-        props: ee,
-        items: Le,
-        selectedTab: ye
-      }, (0, Be.useEffect)((() => {
-        var ee;
-        null === (ee = ne.current) || void 0 === ee || ee.scrollTo({
+      dr.current = {
+        props: rr,
+        items: Pr,
+        selectedTab: Wr
+      }, (0, pr.useEffect)((() => {
+        var rr;
+        null === (rr = ur.current) || void 0 === rr || rr.scrollTo({
           top: 0
-        }), we(null)
-      }), [Ue]);
-      const xe = ee => {
-          Xe((Me => [...Me, ee]))
+        }), Fr(null)
+      }), [Rr]);
+      const Ir = rr => {
+          nr((Lr => [...Lr, rr]))
         },
-        He = {
-          attempt: (ee, Me, Pe) => {
+        Xr = {
+          attempt: (rr, Lr, tr) => {
             const {
-              props: Be,
-              items: fe,
-              selectedTab: Ee
-            } = Te.current, Ne = fe[ee];
-            if (!Ne) return !1;
-            if (Pe && Be.awaitingPurchase) return !0;
-            const Qe = (0, dN.d)(Ne, null),
-              Fe = (0, mF.x)(Ne, Be.canAfford(Ne, Qe));
-            if ("buy" !== Fe) return Me.animate([{
+              props: pr,
+              items: sr,
+              selectedTab: Kr
+            } = dr.current, Cr = sr[rr];
+            if (!Cr) return !1;
+            if (tr && pr.awaitingPurchase) return !0;
+            const br = (0, eC.b)(Cr, null),
+              kr = (0, Zk.B)(Cr, pr.canAfford(Cr, br));
+            if ("buy" !== kr) return Lr.animate([{
               translate: "0"
             }, {
               translate: "-6px"
@@ -7169,898 +7169,898 @@ export const modules = {
               translate: "0"
             }], {
               duration: 420
-            }), "short" === Fe && Ne.currency && xe({
-              id: Ae.current++,
-              currency: Ne.currency,
+            }), "short" === kr && Cr.currency && Ir({
+              id: Hr.current++,
+              currency: Cr.currency,
               amount: null
             }), !1;
-            Be.buy(ee, Ne), Me.animate([{
+            pr.buy(rr, Cr), Lr.animate([{
               filter: "brightness(1.7)"
             }, {
               filter: "brightness(1)"
             }], {
               duration: 450
-            }), Ne.currency && Qe > 0 && xe({
-              id: Ae.current++,
-              currency: Ne.currency,
-              amount: Qe
+            }), Cr.currency && br > 0 && Ir({
+              id: Hr.current++,
+              currency: Cr.currency,
+              amount: br
             });
-            const ge = Me.querySelector(".BedwarsTileArt");
-            if (ge && Ee && !AF.includes(Ee)) {
-              const ee = ge.getBoundingClientRect(),
-                Me = Math.min(ee.width, ee.height),
-                Pe = {
-                  id: Ae.current++,
-                  item: Ne,
-                  left: ee.left + (ee.width - Me) / 2,
-                  top: ee.top + (ee.height - Me) / 2,
-                  size: Me,
-                  drop: window.innerHeight - ee.top
+            const Sr = Lr.querySelector(".BedwarsTileArt");
+            if (Sr && Kr && !Yk.includes(Kr)) {
+              const rr = Sr.getBoundingClientRect(),
+                Lr = Math.min(rr.width, rr.height),
+                tr = {
+                  id: Hr.current++,
+                  item: Cr,
+                  left: rr.left + (rr.width - Lr) / 2,
+                  top: rr.top + (rr.height - Lr) / 2,
+                  size: Lr,
+                  drop: window.innerHeight - rr.top
                 };
-              Ge((ee => [...ee, Pe]))
+              Tr((rr => [...rr, tr]))
             }
             return !0
           },
-          showTip: (ee, Me) => {
-            if (null === ee || null === Me) return void we(null);
-            const Pe = Me.getBoundingClientRect();
-            we({
-              itemKey: ee,
-              left: Pe.left + Pe.width / 2,
-              top: Pe.top,
-              bottom: Pe.bottom
+          showTip: (rr, Lr) => {
+            if (null === rr || null === Lr) return void Fr(null);
+            const tr = Lr.getBoundingClientRect();
+            Fr({
+              itemKey: rr,
+              left: tr.left + tr.width / 2,
+              top: tr.top,
+              bottom: tr.bottom
             })
           }
         },
-        qe = oe ? Le[oe.itemKey] : void 0,
-        ze = {
-          "--bwRows": Math.min(De.maxRows, be),
-          "--bwCols": De.columns,
+        Mr = Yr ? Pr[Yr.itemKey] : void 0,
+        hr = {
+          "--bwRows": Math.min(cr.maxRows, lr),
+          "--bwCols": cr.columns,
           "--bwRepeat": "250ms"
         };
-      return (0, ke.jsxs)("div", {
-        className: Ne()("BedwarsShopHost", {
-          BedwarsShopTouch: Se,
-          BedwarsShopScrolls: ve
+      return (0, yr.jsxs)("div", {
+        className: Cr()("BedwarsShopHost", {
+          BedwarsShopTouch: xr,
+          BedwarsShopScrolls: fr
         }),
-        style: ze,
+        style: hr,
         onPointerDownCapture: () => {
-          we(null)
+          Fr(null)
         },
-        children: [(0, ke.jsxs)("div", {
+        children: [(0, yr.jsxs)("div", {
           className: "BedwarsShop",
-          children: [(0, ke.jsx)("div", {
-            ref: Ie,
+          children: [(0, yr.jsx)("div", {
+            ref: gr,
             className: "BedwarsShopClose"
-          }), (0, ke.jsxs)("header", {
+          }), (0, yr.jsxs)("header", {
             className: "BedwarsShopHead",
-            children: [(0, ke.jsxs)("nav", {
+            children: [(0, yr.jsxs)("nav", {
               className: "BedwarsShopTabs",
               "data-pad-tabs": "2",
-              children: [Ve.map((ee => {
+              children: [Jr.map((rr => {
                 let {
-                  categoryKey: Me,
-                  tab: Pe
-                } = ee;
-                const Be = Me === Ue;
-                return (0, ke.jsxs)("button", {
+                  categoryKey: Lr,
+                  tab: tr
+                } = rr;
+                const pr = Lr === Rr;
+                return (0, yr.jsxs)("button", {
                   type: "button",
-                  className: Ne()("BedwarsShopTab", {
-                    BedwarsShopTabSelected: Be
+                  className: Cr()("BedwarsShopTab", {
+                    BedwarsShopTabSelected: pr
                   }),
-                  "aria-label": Ze(`bedwarsShop:${Pe}`),
-                  title: Ze(`bedwarsShop:${Pe}`),
-                  "aria-pressed": Be,
+                  "aria-label": wr(`bedwarsShop:${tr}`),
+                  title: wr(`bedwarsShop:${tr}`),
+                  "aria-pressed": pr,
                   "data-pad-tab": !0,
-                  "data-pad-selected": Be ? "true" : void 0,
+                  "data-pad-selected": pr ? "true" : void 0,
                   onClick: () => {
-                    ie(Me)
+                    qr(Lr)
                   },
-                  children: [(0, ke.jsx)(Qe.c, {
-                    name: nF[Pe]
-                  }), "quickBuy" === Pe && !Be && re && (0, ke.jsx)(ge.d, {
+                  children: [(0, yr.jsx)(br.d, {
+                    name: Ek[tr]
+                  }), "quickBuy" === tr && !pr && jr && (0, yr.jsx)(Sr.d, {
                     gold: !0,
                     top: "-6px",
                     right: "-6px"
                   })]
-                }, Me)
-              })), ue && (0, ke.jsx)("button", {
+                }, Lr)
+              })), vr && (0, yr.jsx)("button", {
                 type: "button",
                 className: "BedwarsShopTab",
-                "aria-label": Ze("lobbyManageEntry:manageLobby"),
-                title: Ze("lobbyManageEntry:manageLobby"),
-                onClick: ue,
+                "aria-label": wr("lobbyManageEntry:manageLobby"),
+                title: wr("lobbyManageEntry:manageLobby"),
+                onClick: vr,
                 "data-pad-destructive": !0,
-                children: (0, ke.jsx)(Qe.c, {
+                children: (0, yr.jsx)(br.d, {
                   name: "users-gear"
                 })
               })]
-            }), (0, ke.jsx)(DF, {
-              currencyAmounts: me,
-              fx: Je,
-              onFxEnd: ee => {
-                Xe((Me => Me.filter((Me => Me.id !== ee))))
+            }), (0, yr.jsx)(fk, {
+              currencyAmounts: ar,
+              fx: ir,
+              onFxEnd: rr => {
+                nr((Lr => Lr.filter((Lr => Lr.id !== rr))))
               }
             })]
-          }), (0, ke.jsxs)("div", {
+          }), (0, yr.jsxs)("div", {
             className: "BedwarsShopMain",
-            children: [(0, ke.jsx)("div", {
-              ref: ne,
+            children: [(0, yr.jsx)("div", {
+              ref: ur,
               className: "BedwarsShopWell",
               "data-pad-initial-area": !0,
               onScroll: () => {
-                we(null)
+                Fr(null)
               },
-              children: (0, ke.jsxs)("div", {
-                className: Ne()("BedwarsShopWellInner", {
-                  BedwarsShopWellInnerBoard: Ce.length > 0
+              children: (0, yr.jsxs)("div", {
+                className: Cr()("BedwarsShopWellInner", {
+                  BedwarsShopWellInnerBoard: or.length > 0
                 }),
-                children: [Ce.length > 0 && (0, ke.jsx)("div", {
+                children: [or.length > 0 && (0, yr.jsx)("div", {
                   className: "BedwarsBoard",
                   style: {
-                    "--bwStats": Ce.length
+                    "--bwStats": or.length
                   },
-                  children: Ce.map((ee => {
-                    const Me = Le[ee.itemKey];
-                    return (0, ke.jsx)(vF, {
+                  children: or.map((rr => {
+                    const Lr = Pr[rr.itemKey];
+                    return (0, yr.jsx)(Hk, {
                       entry: {
-                        ...ee,
-                        item: Me,
-                        state: (0, mF.x)(Me, We(Me)),
-                        currency: Ye(Me)
+                        ...rr,
+                        item: Lr,
+                        state: (0, Zk.B)(Lr, Or(Lr)),
+                        currency: Ar(Lr)
                       },
-                      actions: He
-                    }, ee.itemKey)
+                      actions: Xr
+                    }, rr.itemKey)
                   }))
-                }), Ce.length > 0 && (0, ke.jsx)("div", {
+                }), or.length > 0 && (0, yr.jsx)("div", {
                   className: "BedwarsBoardLabel",
-                  children: Ze("bedwarsShop:teamUpgrades")
-                }), (0, ke.jsx)("div", {
+                  children: wr("bedwarsShop:teamUpgrades")
+                }), (0, yr.jsx)("div", {
                   className: "BedwarsShopGrid",
-                  children: (0, mF.v)(Le).map((ee => {
-                    const Me = Le[ee];
-                    return (0, ke.jsx)(SF, {
-                      itemKey: ee,
-                      item: Me,
-                      state: (0, mF.x)(Me, We(Me)),
-                      currency: Ye(Me),
-                      waiting: Oe,
-                      actions: He
-                    }, ee)
+                  children: (0, Zk.A)(Pr).map((rr => {
+                    const Lr = Pr[rr];
+                    return (0, yr.jsx)(gk, {
+                      itemKey: rr,
+                      item: Lr,
+                      state: (0, Zk.B)(Lr, Or(Lr)),
+                      currency: Ar(Lr),
+                      waiting: er,
+                      actions: Xr
+                    }, rr)
                   }))
                 })]
               })
-            }), (0, ke.jsx)(RF, {
-              scrollerRef: ne
+            }), (0, yr.jsx)(wk, {
+              scrollerRef: ur
             })]
-          }), Re]
-        }), oe && qe && (0, ke.jsxs)("div", {
-          className: Ne()("BedwarsShopTip", {
-            BedwarsShopTipBelow: oe.top < 120
+          }), Zr]
+        }), Yr && Mr && (0, yr.jsxs)("div", {
+          className: Cr()("BedwarsShopTip", {
+            BedwarsShopTipBelow: Yr.top < 120
           }),
           style: {
-            left: oe.left,
-            top: oe.top < 120 ? oe.bottom : oe.top
+            left: Yr.left,
+            top: Yr.top < 120 ? Yr.bottom : Yr.top
           },
-          children: [(0, ke.jsx)("b", {
-            children: (0, ke.jsx)(rN.e, {
-              text: null !== (fe = qe.customTitle) && void 0 !== fe ? fe : oe.itemKey
+          children: [(0, yr.jsx)("b", {
+            children: (0, yr.jsx)(cC.c, {
+              text: null !== (sr = Mr.customTitle) && void 0 !== sr ? sr : Yr.itemKey
             })
-          }), (0, ke.jsx)(rN.e, {
-            text: qe.description
+          }), (0, yr.jsx)(cC.c, {
+            text: Mr.description
           })]
-        }), le.map((ee => (0, ke.jsx)("span", {
+        }), Dr.map((rr => (0, yr.jsx)("span", {
           className: "BedwarsShopFlyer",
           style: {
-            left: ee.left,
-            top: ee.top,
-            width: ee.size,
-            height: ee.size,
-            "--bwDrop": `${ee.drop}px`
+            left: rr.left,
+            top: rr.top,
+            width: rr.size,
+            height: rr.size,
+            "--bwDrop": `${rr.drop}px`
           },
           onAnimationEnd: () => {
-            Ge((Me => Me.filter((Me => Me.id !== ee.id))))
+            Tr((Lr => Lr.filter((Lr => Lr.id !== rr.id))))
           },
-          children: ee.item.image && (0, ke.jsx)(ZN, {
-            item: ee.item
+          children: rr.item.image && (0, yr.jsx)(jC, {
+            item: rr.item
           })
-        }, ee.id)))]
+        }, rr.id)))]
       })
     }
 
-    function oF(ee) {
+    function ik(rr) {
       let {
-        currency: Me,
-        info: Pe,
-        smaller: fe,
-        show: Ee
-      } = ee;
-      const Qe = (0, Be.useRef)(null);
-      (0, IF.h)(Me, Qe, Ee);
-      const Fe = (0, IF.i)(Me, Pe.amount);
-      return (0, ke.jsxs)("div", {
-        className: Ne()("ShopCurrencyDiv", {
-          SmallText: fe
+        currency: Lr,
+        info: tr,
+        smaller: sr,
+        show: Kr
+      } = rr;
+      const br = (0, pr.useRef)(null);
+      (0, lk.g)(Lr, br, Kr);
+      const kr = (0, lk.k)(Lr, tr.amount);
+      return (0, yr.jsxs)("div", {
+        className: Cr()("ShopCurrencyDiv", {
+          SmallText: sr
         }),
-        children: [(0, ke.jsxs)("div", {
+        children: [(0, yr.jsxs)("div", {
           className: "ShopCurrencyDetails",
-          children: [(0, ke.jsx)("div", {
-            ref: Qe,
+          children: [(0, yr.jsx)("div", {
+            ref: br,
             className: "ShopCurrencyAmtIcon",
             style: {
-              color: Pe.iconColour
+              color: tr.iconColour
             },
-            children: (0, ke.jsx)(PF, {
-              iconName: Pe.icon
+            children: (0, yr.jsx)(sk, {
+              iconName: tr.icon
             })
-          }), "\xa0", (0, rF.b)(Fe, 6)]
-        }), void 0 !== Pe.subtext && Pe.subtext.length > 0 && (0, ke.jsx)("div", {
+          }), "\xa0", (0, ck.e)(kr, 6)]
+        }), void 0 !== tr.subtext && tr.subtext.length > 0 && (0, yr.jsx)("div", {
           className: "ShopCurrencySubtext",
-          children: (0, ke.jsx)(rN.e, {
-            text: Pe.subtext
+          children: (0, yr.jsx)(cC.c, {
+            text: tr.subtext
           })
         })]
       })
     }
-    class wF {
-      constructor(ee) {
-        this.info = ee
+    class nk {
+      constructor(rr) {
+        this.info = rr
       }
-      static fromShopInfo(ee) {
-        const Me = {};
-        for (const Pe in ee) {
-          const Be = !0 === ee[Pe].redDot && !0 !== ee[Pe].forceRemoveRedDot;
-          Me[Pe] = {
-            redDot: Be,
+      static fromShopInfo(rr) {
+        const Lr = {};
+        for (const tr in rr) {
+          const pr = !0 === rr[tr].redDot && !0 !== rr[tr].forceRemoveRedDot;
+          Lr[tr] = {
+            redDot: pr,
             items: {}
           };
-          for (const fe in ee[Pe].items) {
-            const Be = ee[Pe].items[fe],
-              Ee = !0 === Be.redDot && !0 !== Be.forceRemoveRedDot;
-            Me[Pe].items[fe] = {
-              redDot: Ee
+          for (const sr in rr[tr].items) {
+            const pr = rr[tr].items[sr],
+              Kr = !0 === pr.redDot && !0 !== pr.forceRemoveRedDot;
+            Lr[tr].items[sr] = {
+              redDot: Kr
             }
           }
         }
-        return new wF(Me)
+        return new nk(Lr)
       }
       anyCategoryHasRedDots() {
-        for (const ee in this.info)
-          if (this.categoryHasRedDot(ee)) return !0;
+        for (const rr in this.info)
+          if (this.categoryHasRedDot(rr)) return !0;
         return !1
       }
-      doesCategoryExist(ee) {
-        return !(0, yP.M)(this.info[ee])
+      doesCategoryExist(rr) {
+        return !(0, Pt.R)(this.info[rr])
       }
-      categoryHasRedDot(ee) {
-        return !0 === this.info[ee].redDot
+      categoryHasRedDot(rr) {
+        return !0 === this.info[rr].redDot
       }
-      updateCategoryRedDot(ee, Me) {
-        this.info[ee].redDot = Me
+      updateCategoryRedDot(rr, Lr) {
+        this.info[rr].redDot = Lr
       }
-      doesItemExist(ee, Me) {
-        return this.doesCategoryExist(ee) && !(0, yP.M)(this.info[ee].items[Me])
+      doesItemExist(rr, Lr) {
+        return this.doesCategoryExist(rr) && !(0, Pt.R)(this.info[rr].items[Lr])
       }
-      itemHasRedDot(ee, Me) {
-        return !0 === this.info[ee].items[Me].redDot
+      itemHasRedDot(rr, Lr) {
+        return !0 === this.info[rr].items[Lr].redDot
       }
-      updateItemRedDot(ee, Me, Pe) {
-        this.info[ee].items[Me].redDot = Pe
+      updateItemRedDot(rr, Lr, tr) {
+        this.info[rr].items[Lr].redDot = tr
       }
       shallowCopy() {
-        return new wF(this.info)
+        return new nk(this.info)
       }
     }
 
-    function JF(ee, Me) {
-      return `${ee}\x1f${Me}`
+    function Dk(rr, Lr) {
+      return `${rr}\x1f${Lr}`
     }
 
-    function XF(ee, Me, Pe) {
-      const Be = wF.fromShopInfo(ee);
-      for (const Qe in ee) {
-        var fe;
-        if (Pe.doesCategoryExist(Qe)) {
-          (null === (fe = Me[Qe]) || void 0 === fe ? void 0 : fe.redDot) === ee[Qe].redDot && Be.updateCategoryRedDot(Qe, Pe.categoryHasRedDot(Qe));
-          for (const fe in ee[Qe].items) {
-            var Ee, Ne;
-            Pe.doesItemExist(Qe, fe) && ((null === (Ee = Me[Qe]) || void 0 === Ee || null === (Ne = Ee.items[fe]) || void 0 === Ne ? void 0 : Ne.redDot) === ee[Qe].items[fe].redDot && Be.updateItemRedDot(Qe, fe, Pe.itemHasRedDot(Qe, fe)))
+    function Tk(rr, Lr, tr) {
+      const pr = nk.fromShopInfo(rr);
+      for (const br in rr) {
+        var sr;
+        if (tr.doesCategoryExist(br)) {
+          (null === (sr = Lr[br]) || void 0 === sr ? void 0 : sr.redDot) === rr[br].redDot && pr.updateCategoryRedDot(br, tr.categoryHasRedDot(br));
+          for (const sr in rr[br].items) {
+            var Kr, Cr;
+            tr.doesItemExist(br, sr) && ((null === (Kr = Lr[br]) || void 0 === Kr || null === (Cr = Kr.items[sr]) || void 0 === Cr ? void 0 : Cr.redDot) === rr[br].items[sr].redDot && pr.updateItemRedDot(br, sr, tr.itemHasRedDot(br, sr)))
           }
         }
       }
-      return Be
+      return pr
     }
 
-    function lF(ee, Me, Pe, Be) {
-      if (null !== Me && !Be) return Me;
-      if (null === Pe || !ee[Pe]) {
-        const Me = (0, AN.n)(ee);
-        return Me.length > 0 ? Me[0] : null
+    function Jk(rr, Lr, tr, pr) {
+      if (null !== Lr && !pr) return Lr;
+      if (null === tr || !rr[tr]) {
+        const Lr = (0, YC.o)(rr);
+        return Lr.length > 0 ? Lr[0] : null
       }
-      return Pe
+      return tr
     }
 
-    function GF(ee, Me, Pe) {
-      if ((0, yP.M)(ee) || 0 === Object.keys(ee).length) return {
+    function Wk(rr, Lr, tr) {
+      if ((0, Pt.R)(rr) || 0 === Object.keys(rr).length) return {
         shopInfo: {},
-        redDotInfo: wF.fromShopInfo({}),
+        redDotInfo: nk.fromShopInfo({}),
         selectedCategoryKey: null
       };
       const {
-        shopInfo: Be,
-        autoSelectCategory: fe
-      } = function(ee) {
-        const Me = Je.siteUsedData[Je.siteUsed].adConfig.showRewardedAds,
-          Pe = {};
-        let Be = null;
-        for (const fe in ee) {
-          const Ee = ee[fe],
-            Ne = {};
-          let Qe = !1;
-          for (const ee in Ee.items) {
-            const Pe = Ee.items[ee];
-            (0, dN.j)(Pe, Me) && (Ne[ee] = Pe, Qe = !0)
+        shopInfo: pr,
+        autoSelectCategory: sr
+      } = function(rr) {
+        const Lr = ir.siteUsedData[ir.siteUsed].adConfig.showRewardedAds,
+          tr = {};
+        let pr = null;
+        for (const sr in rr) {
+          const Kr = rr[sr],
+            Cr = {};
+          let br = !1;
+          for (const rr in Kr.items) {
+            const tr = Kr.items[rr];
+            (0, eC.j)(tr, Lr) && (Cr[rr] = tr, br = !0)
           }
-          Qe && (Pe[fe] = {
-            ...Ee,
-            items: Ne
-          }, !0 === Ee.autoSelectCategory && (Be = fe))
+          br && (tr[sr] = {
+            ...Kr,
+            items: Cr
+          }, !0 === Kr.autoSelectCategory && (pr = sr))
         }
         return {
-          shopInfo: Pe,
-          autoSelectCategory: Be
+          shopInfo: tr,
+          autoSelectCategory: pr
         }
-      }(ee);
+      }(rr);
       return {
-        shopInfo: Be,
-        redDotInfo: XF(Be, Me.shopInfo, Me.redDotInfo),
-        selectedCategoryKey: lF(Be, fe, Me.selectedCategoryKey, Pe)
+        shopInfo: pr,
+        redDotInfo: Tk(pr, Lr.shopInfo, Lr.redDotInfo),
+        selectedCategoryKey: Jk(pr, sr, Lr.selectedCategoryKey, tr)
       }
     }
 
-    function VF(ee, Me, Pe, Be, fe) {
-      const Ee = {},
-        Ne = (ee, Me, Ne, Qe) => {
-          var Fe, ge;
-          const Ue = JF(ee, Me),
-            Ke = null !== (Fe = Pe[Ue]) && void 0 !== Fe ? Fe : Pe[Me];
-          if (null !== (ge = Qe.userInput) && void 0 !== ge && ge.type) switch (Qe.userInput.type) {
+    function Pk(rr, Lr, tr, pr, sr) {
+      const Kr = {},
+        Cr = (rr, Lr, Cr, br) => {
+          var kr, Sr;
+          const Rr = Dk(rr, Lr),
+            Nr = null !== (kr = tr[Rr]) && void 0 !== kr ? kr : tr[Lr];
+          if (null !== (Sr = br.userInput) && void 0 !== Sr && Sr.type) switch (br.userInput.type) {
             case "dropdown": {
-              var ke;
-              const ee = !Ke || !Qe.userInput.dropdownOptions.some((ee => (0, dN.f)(ee) === Ke)),
-                Me = Qe.userInput.shouldResetSelectionOnOptionsChange && ("dropdown" !== (null === Ne || void 0 === Ne || null === (ke = Ne.userInput) || void 0 === ke ? void 0 : ke.type) || JSON.stringify(Ne.userInput.dropdownOptions) !== JSON.stringify(Qe.userInput.dropdownOptions)),
-                Pe = Qe.userInput,
-                Be = !(0, yP.M)(Pe.initialValue) && Pe.dropdownOptions.some((ee => (0, dN.f)(ee) === Pe.initialValue));
-              var ie;
-              if (ee || Me)
-                if (Be) Ee[Ue] = null !== (ie = Qe.userInput.initialValue) && void 0 !== ie ? ie : null;
-                else Qe.userInput.dropdownOptions.length > 0 ? Ee[Ue] = (0, dN.f)(Qe.userInput.dropdownOptions[0]) : Ee[Ue] = null;
-              else Ee[Ue] = Ke;
+              var yr;
+              const rr = !Nr || !br.userInput.dropdownOptions.some((rr => (0, eC.e)(rr) === Nr)),
+                Lr = br.userInput.shouldResetSelectionOnOptionsChange && ("dropdown" !== (null === Cr || void 0 === Cr || null === (yr = Cr.userInput) || void 0 === yr ? void 0 : yr.type) || JSON.stringify(Cr.userInput.dropdownOptions) !== JSON.stringify(br.userInput.dropdownOptions)),
+                tr = br.userInput,
+                pr = !(0, Pt.R)(tr.initialValue) && tr.dropdownOptions.some((rr => (0, eC.e)(rr) === tr.initialValue));
+              var qr;
+              if (rr || Lr)
+                if (pr) Kr[Rr] = null !== (qr = br.userInput.initialValue) && void 0 !== qr ? qr : null;
+                else br.userInput.dropdownOptions.length > 0 ? Kr[Rr] = (0, eC.e)(br.userInput.dropdownOptions[0]) : Kr[Rr] = null;
+              else Kr[Rr] = Nr;
               return
             }
             case "text":
             case "number":
-              var de, me, Oe;
-              if ((null === Ne || void 0 === Ne ? void 0 : Ne.userInput) !== Qe.userInput) Ee[Ue] = null !== (de = null !== (me = Qe.userInput.initialValue) && void 0 !== me ? me : Ke) && void 0 !== de ? de : "";
-              else Ee[Ue] = null !== (Oe = null !== Ke && void 0 !== Ke ? Ke : Qe.userInput.initialValue) && void 0 !== Oe ? Oe : "";
+              var Br, ar, er;
+              if ((null === Cr || void 0 === Cr ? void 0 : Cr.userInput) !== br.userInput) Kr[Rr] = null !== (Br = null !== (ar = br.userInput.initialValue) && void 0 !== ar ? ar : Nr) && void 0 !== Br ? Br : "";
+              else Kr[Rr] = null !== (er = null !== Nr && void 0 !== Nr ? Nr : br.userInput.initialValue) && void 0 !== er ? er : "";
               return;
             case "color":
-              var Re, ue, Ze;
-              if ((null === Ne || void 0 === Ne ? void 0 : Ne.userInput) !== Qe.userInput) Ee[Ue] = null !== (Re = null !== (ue = Qe.userInput.initialValue) && void 0 !== ue ? ue : Ke) && void 0 !== Re ? Re : "#000000";
-              else Ee[Ue] = null !== (Ze = null !== Ke && void 0 !== Ke ? Ke : Qe.userInput.initialValue) && void 0 !== Ze ? Ze : "#000000";
+              var Zr, vr, wr;
+              if ((null === Cr || void 0 === Cr ? void 0 : Cr.userInput) !== br.userInput) Kr[Rr] = null !== (Zr = null !== (vr = br.userInput.initialValue) && void 0 !== vr ? vr : Nr) && void 0 !== Zr ? Zr : "#000000";
+              else Kr[Rr] = null !== (wr = null !== Nr && void 0 !== Nr ? Nr : br.userInput.initialValue) && void 0 !== wr ? wr : "#000000";
               return;
             case "player": {
-              const ee = (0, dN.i)(Be, fe, Qe.userInput);
-              return void(Ke && ee.includes(Ke) ? Ee[Ue] = Ke : Ee[Ue] = ee.length > 0 ? ee[0] : null)
+              const rr = (0, eC.h)(pr, sr, br.userInput);
+              return void(Nr && rr.includes(Nr) ? Kr[Rr] = Nr : Kr[Rr] = rr.length > 0 ? rr[0] : null)
             }
           }
         };
-      for (const Fe in ee)
-        for (const Pe in ee[Fe].items) {
-          var Qe;
-          const Be = ee[Fe].items[Pe];
-          Ne(Fe, Pe, null === (Qe = Me[Fe]) || void 0 === Qe ? void 0 : Qe.items[Pe], Be)
+      for (const kr in rr)
+        for (const tr in rr[kr].items) {
+          var br;
+          const pr = rr[kr].items[tr];
+          Cr(kr, tr, null === (br = Lr[kr]) || void 0 === br ? void 0 : br.items[tr], pr)
         }
-      return Ee
+      return Kr
     }
-    const yF = (0, Be.memo)((function(ee) {
-      var Me, Pe;
+    const Ok = (0, pr.memo)((function(rr) {
+      var Lr, tr;
       let {
-        show: fe
-      } = ee;
-      const Ee = (0, fP.e)("players", YF),
-        Qe = (0, fP.e)("players", TF),
-        Fe = (0, vN.d)(),
-        [Ke, ie] = (0, Be.useState)({
+        show: sr
+      } = rr;
+      const Kr = (0, st.g)("players", Xk),
+        br = (0, st.g)("players", Mk),
+        kr = (0, HC.e)(),
+        [Nr, qr] = (0, pr.useState)({
           shopInfo: {},
           userInputsPerItem: {},
-          redDotInfo: wF.fromShopInfo({}),
+          redDotInfo: nk.fromShopInfo({}),
           currencyAmounts: {},
           selectedCategoryKey: null,
           onBoughtInfo: null,
           awaitingPurchase: !1
         }),
-        me = (0, Be.useRef)(""),
-        Oe = (0, Be.useRef)(null),
-        Re = (0, Be.useRef)(null),
-        ue = (0, Be.useRef)(0),
-        Se = (0, Be.useRef)(void 0),
-        re = (0, Be.useRef)(null),
-        De = (0, Be.useRef)(Ke),
-        be = (0, Be.useRef)(null),
-        ve = Ke.redDotInfo.anyCategoryHasRedDots(),
-        [ne, Ae] = (0, Be.useState)(null),
-        oe = (0, Be.useRef)(!1);
-      let we = !1,
-        Je = 0,
-        Xe = 0;
-      if (Ke.currencyAmounts) {
-        for (const ee in Ke.currencyAmounts) {
-          var le;
-          const Me = Ke.currencyAmounts[ee];
-          Me.hidden || (Je++, (null === (le = Me.subtext) || void 0 === le ? void 0 : le.length) > 0 && Xe++)
+        ar = (0, pr.useRef)(""),
+        er = (0, pr.useRef)(null),
+        Zr = (0, pr.useRef)(null),
+        vr = (0, pr.useRef)(0),
+        xr = (0, pr.useRef)(void 0),
+        jr = (0, pr.useRef)(null),
+        cr = (0, pr.useRef)(Nr),
+        lr = (0, pr.useRef)(null),
+        fr = Nr.redDotInfo.anyCategoryHasRedDots(),
+        [ur, Hr] = (0, pr.useState)(null),
+        Yr = (0, pr.useRef)(!1);
+      let Fr = !1,
+        ir = 0,
+        nr = 0;
+      if (Nr.currencyAmounts) {
+        for (const rr in Nr.currencyAmounts) {
+          var Dr;
+          const Lr = Nr.currencyAmounts[rr];
+          Lr.hidden || (ir++, (null === (Dr = Lr.subtext) || void 0 === Dr ? void 0 : Dr.length) > 0 && nr++)
         }
-        we = Je + Xe > 4
-      }(0, Be.useEffect)((() => {
-        LP.i.cU("showShopIconRedDot", ve, !0)
-      }), [ve]), (0, Be.useEffect)((() => {
-        Ie.gameBridge.send("setShopOpen", fe), fe || (clearTimeout(Se.current), ie((ee => ee.awaitingPurchase ? {
-          ...ee,
+        Fr = ir + nr > 4
+      }(0, pr.useEffect)((() => {
+        ot.l.qN("showShopIconRedDot", fr, !0)
+      }), [fr]), (0, pr.useEffect)((() => {
+        gr.gameBridge.send("setShopOpen", sr), sr || (clearTimeout(xr.current), qr((rr => rr.awaitingPurchase ? {
+          ...rr,
           awaitingPurchase: !1
-        } : ee)))
-      }), [fe]), (0, Be.useEffect)((() => () => {
-        Ie.gameBridge.send("setShopOpen", !1), clearTimeout(Se.current)
-      }), []), (0, Be.useEffect)((() => {
-        var ee;
-        De.current = Ke, (0, OF.d)((null !== (ee = be.current) && void 0 !== ee ? ee : Ke).shopInfo, Ke.currencyAmounts)
-      }), [Ke]), (0, Be.useEffect)((() => {
-        if (null === ne) return;
-        return (0, DN.e)("pointerdown", (ee => {
-          const Me = ee.target;
-          null !== Me && void 0 !== Me && Me.closest(".ShopItem") || Ae(null)
+        } : rr)))
+      }), [sr]), (0, pr.useEffect)((() => () => {
+        gr.gameBridge.send("setShopOpen", !1), clearTimeout(xr.current)
+      }), []), (0, pr.useEffect)((() => {
+        var rr;
+        cr.current = Nr, (0, vk.c)((null !== (rr = lr.current) && void 0 !== rr ? rr : Nr).shopInfo, Nr.currencyAmounts)
+      }), [Nr]), (0, pr.useEffect)((() => {
+        if (null === ur) return;
+        return (0, fC.d)("pointerdown", (rr => {
+          const Lr = rr.target;
+          null !== Lr && void 0 !== Lr && Lr.closest(".ShopItem") || Hr(null)
         }))
-      }), [ne]);
-      const Ge = ee => {
-          ie((Me => ({
-            ...Me,
-            ...ee
+      }), [ur]);
+      const Tr = rr => {
+          qr((Lr => ({
+            ...Lr,
+            ...rr
           })))
         },
-        Ve = ee => {
-          var Me;
-          clearTimeout(null === (Me = Ke.onBoughtInfo) || void 0 === Me ? void 0 : Me.timeout);
-          const Pe = setTimeout((() => {
-            Ge({
+        Jr = rr => {
+          var Lr;
+          clearTimeout(null === (Lr = Nr.onBoughtInfo) || void 0 === Lr ? void 0 : Lr.timeout);
+          const tr = setTimeout((() => {
+            Tr({
               onBoughtInfo: null
             })
-          }), AN.e);
-          me.current = ee, Ge({
+          }), YC.c);
+          ar.current = rr, Tr({
             onBoughtInfo: {
-              text: ee,
-              timeout: Pe,
-              categoryKey: Oe.current
+              text: rr,
+              timeout: tr,
+              categoryKey: er.current
             }
           })
         },
-        ye = ee => {
-          const Me = GF(ee, Ke, !0);
-          return 0 === Object.keys(Me.shopInfo).length && ae.d.set({
+        Wr = rr => {
+          const Lr = Wk(rr, Nr, !0);
+          return 0 === Object.keys(Lr.shopInfo).length && Er.d.set({
             openEverythingMenuName: null
           }), {
-            ...Me,
-            userInputsPerItem: VF(Me.shopInfo, Ke.shopInfo, Ke.userInputsPerItem, Ee, Qe)
+            ...Lr,
+            userInputsPerItem: Pk(Lr.shopInfo, Nr.shopInfo, Nr.userInputsPerItem, Kr, br)
           }
         },
-        Le = () => {
-          var ee;
-          return null !== (ee = be.current) && void 0 !== ee ? ee : Ke
+        Pr = () => {
+          var rr;
+          return null !== (rr = lr.current) && void 0 !== rr ? rr : Nr
         },
-        Ce = ee => {
-          const Me = Le(),
-            Pe = GF(ee, Me, !1);
-          be.current = Pe, (0, OF.d)(Pe.shopInfo, De.current.currencyAmounts);
-          const Be = Pe.redDotInfo.anyCategoryHasRedDots();
-          Be !== Me.redDotInfo.anyCategoryHasRedDots() && LP.i.cU("showShopIconRedDot", Be, !0)
+        or = rr => {
+          const Lr = Pr(),
+            tr = Wk(rr, Lr, !1);
+          lr.current = tr, (0, vk.c)(tr.shopInfo, cr.current.currencyAmounts);
+          const pr = tr.redDotInfo.anyCategoryHasRedDots();
+          pr !== Lr.redDotInfo.anyCategoryHasRedDots() && ot.l.qN("showShopIconRedDot", pr, !0)
         },
-        We = () => {
-          const ee = be.current;
-          null !== ee && (be.current = null, ie((Me => {
-            const Pe = VF(ee.shopInfo, Me.shopInfo, Me.userInputsPerItem, Ee, Qe);
+        Or = () => {
+          const rr = lr.current;
+          null !== rr && (lr.current = null, qr((Lr => {
+            const tr = Pk(rr.shopInfo, Lr.shopInfo, Lr.userInputsPerItem, Kr, br);
             return {
-              ...Me,
-              ...ee,
-              userInputsPerItem: Pe
+              ...Lr,
+              ...rr,
+              userInputsPerItem: tr
             }
           })))
         },
-        Ye = (ee, Me, Pe) => {
-          const Be = Ke.selectedCategoryKey,
-            fe = JF(Be, ee),
-            Ee = null !== Pe && void 0 !== Pe ? Pe : Ke.userInputsPerItem[fe],
-            Ne = {
-              categoryKey: Be,
-              itemKey: ee,
-              userInput: Ee
+        Ar = (rr, Lr, tr) => {
+          const pr = Nr.selectedCategoryKey,
+            sr = Dk(pr, rr),
+            Kr = null !== tr && void 0 !== tr ? tr : Nr.userInputsPerItem[sr],
+            Cr = {
+              categoryKey: pr,
+              itemKey: rr,
+              userInput: Kr
             };
-          if (Oe.current = Be, Me.isRewardedAd) {
-            if (Date.now() - ue.current < 5e3) return;
-            (0, CM.W)((() => {
-              var Pe, Be, Ee;
+          if (er.current = pr, Lr.isRewardedAd) {
+            if (Date.now() - vr.current < 5e3) return;
+            (0, oL.X)((() => {
+              var tr, pr, Kr;
               console.log("bought rewarded ad");
-              const Qe = be.current,
-                Fe = (null !== Qe && void 0 !== Qe ? Qe : De.current).shopInfo,
-                ge = Ne.categoryKey ? null === (Pe = Fe[Ne.categoryKey]) || void 0 === Pe ? void 0 : Pe.items[ee] : null;
-              if (!ge || !ge.isRewardedAd) return void console.warn("Shop item no longer valid or a rewarded ad, early out");
-              if (!((null === (Be = Me.userInput) || void 0 === Be ? void 0 : Be.type) === (null === ge || void 0 === ge || null === (Ee = ge.userInput) || void 0 === Ee ? void 0 : Ee.type))) return void console.warn("Shop item input type changed, early out");
+              const br = lr.current,
+                kr = (null !== br && void 0 !== br ? br : cr.current).shopInfo,
+                Sr = Cr.categoryKey ? null === (tr = kr[Cr.categoryKey]) || void 0 === tr ? void 0 : tr.items[rr] : null;
+              if (!Sr || !Sr.isRewardedAd) return void console.warn("Shop item no longer valid or a rewarded ad, early out");
+              if (!((null === (pr = Lr.userInput) || void 0 === pr ? void 0 : pr.type) === (null === Sr || void 0 === Sr || null === (Kr = Sr.userInput) || void 0 === Kr ? void 0 : Kr.type))) return void console.warn("Shop item input type changed, early out");
               const {
-                shopInfo: Ue,
-                userInputsPerItem: Ke
-              } = De.current, ke = qe.current;
-              Ne.userInput = (null === Qe ? Ke : VF(Qe.shopInfo, Ue, Ke, ke.playerIds, ke.localPlayerId))[fe], Ie.gameBridge.send("buyShopItem", Ne), Me.onBoughtMessage && Ve(Me.onBoughtMessage)
-            })), ue.current = Date.now()
+                shopInfo: Rr,
+                userInputsPerItem: Nr
+              } = cr.current, yr = Mr.current;
+              Cr.userInput = (null === br ? Nr : Pk(br.shopInfo, Rr, Nr, yr.playerIds, yr.localPlayerId))[sr], gr.gameBridge.send("buyShopItem", Cr), Lr.onBoughtMessage && Jr(Lr.onBoughtMessage)
+            })), vr.current = Date.now()
           } else {
-            Ie.gameBridge.send("buyShopItem", Ne), Ge({
+            gr.gameBridge.send("buyShopItem", Cr), Tr({
               awaitingPurchase: !0
-            }), clearTimeout(Se.current), Se.current = setTimeout((() => {
-              re.current = null, Ge({
+            }), clearTimeout(xr.current), xr.current = setTimeout((() => {
+              jr.current = null, Tr({
                 awaitingPurchase: !1
               })
             }), 1e3);
-            const ee = (0, dN.d)(Me, Ee);
-            if (re.current = null, !isNaN(ee) && (0, AN.j)(Ke.currencyAmounts, Me.currency)) {
-              0 !== ee && (re.current = {
-                currency: Me.currency,
-                amountBefore: Ke.currencyAmounts[Me.currency].amount
+            const rr = (0, eC.b)(Lr, Kr);
+            if (jr.current = null, !isNaN(rr) && (0, YC.i)(Nr.currencyAmounts, Lr.currency)) {
+              0 !== rr && (jr.current = {
+                currency: Lr.currency,
+                amountBefore: Nr.currencyAmounts[Lr.currency].amount
               });
-              const Pe = {
-                ...Ke.currencyAmounts
+              const tr = {
+                ...Nr.currencyAmounts
               };
-              Pe[Me.currency].amount -= ee, Ge({
-                currencyAmounts: Pe
+              tr[Lr.currency].amount -= rr, Tr({
+                currencyAmounts: tr
               })
             }
-            Me.onBoughtMessage && Ve(Me.onBoughtMessage)
+            Lr.onBoughtMessage && Jr(Lr.onBoughtMessage)
           }
         },
-        xe = (ee, Me) => {
-          if (null === Me || !ee.shopInfo[Me]) return ee;
-          let Pe = ee.redDotInfo;
-          return Pe.categoryHasRedDot(Me) && (Pe.updateCategoryRedDot(Me, !1), Pe = Pe.shallowCopy()), {
-            ...ee,
-            selectedCategoryKey: Me,
-            redDotInfo: Pe
+        Ir = (rr, Lr) => {
+          if (null === Lr || !rr.shopInfo[Lr]) return rr;
+          let tr = rr.redDotInfo;
+          return tr.categoryHasRedDot(Lr) && (tr.updateCategoryRedDot(Lr, !1), tr = tr.shallowCopy()), {
+            ...rr,
+            selectedCategoryKey: Lr,
+            redDotInfo: tr
           }
         },
-        He = ee => {
-          We(), ie((Me => xe(Me, ee)))
+        Xr = rr => {
+          Or(), qr((Lr => Ir(Lr, rr)))
         };
-      (0, kP.h)(bN.h, (() => {
-        We(), ie((ee => {
-          const Me = (0, bN.j)((0, AN.n)(ee.shopInfo), ee.selectedCategoryKey, (Me => (0, bN.g)(ee.shopInfo[Me].items)));
-          return Me === ee.selectedCategoryKey ? ee : xe(ee, Me)
+      (0, yt.d)(uC.h, (() => {
+        Or(), qr((rr => {
+          const Lr = (0, uC.i)((0, YC.o)(rr.shopInfo), rr.selectedCategoryKey, (Lr => (0, uC.g)(rr.shopInfo[Lr].items)));
+          return Lr === rr.selectedCategoryKey ? rr : Ir(rr, Lr)
         }))
-      })), (0, kP.h)("showShopFromServer", (ee => {
+      })), (0, yt.d)("showShopFromServer", (rr => {
         let {
-          toggle: Me,
-          Ye: Pe
-        } = ee;
-        const Be = 0 !== Object.keys(Le().shopInfo).length;
-        Pe && He(Pe), !Be || Me && fe ? ae.d.set({
+          toggle: Lr,
+          Jr: tr
+        } = rr;
+        const pr = 0 !== Object.keys(Pr().shopInfo).length;
+        tr && Xr(tr), !pr || Lr && sr ? Er.d.set({
           openEverythingMenuName: null
-        }) : ae.d.set({
-          openEverythingMenuName: WM.r.SHOP
+        }) : Er.d.set({
+          openEverythingMenuName: OL.o.SHOP
         })
-      })), (0, kP.h)(AN.l, (ee => {
-        He(ee), ae.d.set({
-          openEverythingMenuName: WM.r.SHOP
+      })), (0, yt.d)(YC.k, (rr => {
+        Xr(rr), Er.d.set({
+          openEverythingMenuName: OL.o.SHOP
         })
-      })), (0, kP.h)("closeShopOnDamaged", (() => {
-        fe && ae.d.set({
+      })), (0, yt.d)("closeShopOnDamaged", (() => {
+        sr && Er.d.set({
           openEverythingMenuName: null
         })
-      })), (0, kP.h)("overShopInfo", (ee => {
-        Ve(ee)
-      })), (0, Ze.i)("currencyAmounts", (ee => {
-        var Me;
-        const Pe = re.current;
-        Pe && (null === ee || void 0 === ee || null === (Me = ee[Pe.currency]) || void 0 === Me ? void 0 : Me.amount) === Pe.amountBefore ? Ge({
-          currencyAmounts: ee
-        }) : (re.current = null, Ge({
-          currencyAmounts: ee,
+      })), (0, yt.d)("overShopInfo", (rr => {
+        Jr(rr)
+      })), (0, wr.f)("currencyAmounts", (rr => {
+        var Lr;
+        const tr = jr.current;
+        tr && (null === rr || void 0 === rr || null === (Lr = rr[tr.currency]) || void 0 === Lr ? void 0 : Lr.amount) === tr.amountBefore ? Tr({
+          currencyAmounts: rr
+        }) : (jr.current = null, Tr({
+          currencyAmounts: rr,
           awaitingPurchase: !1
         }))
-      })), (0, Ze.i)("shopInfo", (ee => {
-        fe ? Ge({
-          ...ye(ee),
+      })), (0, wr.f)("shopInfo", (rr => {
+        sr ? Tr({
+          ...Wr(rr),
           awaitingPurchase: !1
-        }) : Ce(ee)
-      })), (0, Be.useLayoutEffect)((() => {
-        fe && We()
-      }), [fe]);
-      const qe = (0, Be.useRef)({
-        playerIds: Ee,
-        localPlayerId: Qe
+        }) : or(rr)
+      })), (0, pr.useLayoutEffect)((() => {
+        sr && Or()
+      }), [sr]);
+      const Mr = (0, pr.useRef)({
+        playerIds: Kr,
+        localPlayerId: br
       });
-      (0, Be.useEffect)((() => {
-        qe.current.playerIds === Ee && qe.current.localPlayerId === Qe || (qe.current = {
-          playerIds: Ee,
-          localPlayerId: Qe
-        }, fe ? ie((ee => {
-          const Me = ye(ee.shopInfo);
+      (0, pr.useEffect)((() => {
+        Mr.current.playerIds === Kr && Mr.current.localPlayerId === br || (Mr.current = {
+          playerIds: Kr,
+          localPlayerId: br
+        }, sr ? qr((rr => {
+          const Lr = Wr(rr.shopInfo);
           return {
-            ...ee,
-            ...Me
+            ...rr,
+            ...Lr
           }
-        })) : Ce(Le().shopInfo))
-      }), [Ee, Qe]);
-      const ze = Ke.selectedCategoryKey,
-        pe = (0, oQ.g)(),
-        ce = (ee, Me) => (0, AN.g)(Ke.currencyAmounts, ee, Me),
-        je = (ee, Me) => {
-          var Pe, Be, fe;
-          const Ee = JF(ze, ee),
-            Qe = Ke.shopInfo[ze].items[ee],
-            Fe = pe ? Qe : function(ee) {
-              var Me, Pe, Be, fe, Ee;
-              const Ne = ee.ifHyperRankUnsold;
-              if (!Ne) return ee;
+        })) : or(Pr().shopInfo))
+      }), [Kr, br]);
+      const hr = Nr.selectedCategoryKey,
+        mr = (0, ib.h)(),
+        Gr = (rr, Lr) => (0, YC.f)(Nr.currencyAmounts, rr, Lr),
+        Qr = (rr, Lr) => {
+          var tr, pr, sr;
+          const Kr = Dk(hr, rr),
+            br = Nr.shopInfo[hr].items[rr],
+            kr = mr ? br : function(rr) {
+              var Lr, tr, pr, sr, Kr;
+              const Cr = rr.ifHyperRankUnsold;
+              if (!Cr) return rr;
               return {
-                ...ee,
-                canBuy: null !== (Me = Ne.canBuy) && void 0 !== Me ? Me : ee.canBuy,
-                buyButtonText: null !== (Pe = Ne.buyButtonText) && void 0 !== Pe ? Pe : ee.buyButtonText,
-                customTitle: null !== (Be = Ne.customTitle) && void 0 !== Be ? Be : ee.customTitle,
-                description: null !== (fe = Ne.description) && void 0 !== fe ? fe : ee.description,
-                hidden: null !== (Ee = Ne.hidden) && void 0 !== Ee ? Ee : ee.hidden
+                ...rr,
+                canBuy: null !== (Lr = Cr.canBuy) && void 0 !== Lr ? Lr : rr.canBuy,
+                buyButtonText: null !== (tr = Cr.buyButtonText) && void 0 !== tr ? tr : rr.buyButtonText,
+                customTitle: null !== (pr = Cr.customTitle) && void 0 !== pr ? pr : rr.customTitle,
+                description: null !== (sr = Cr.description) && void 0 !== sr ? sr : rr.description,
+                hidden: null !== (Kr = Cr.hidden) && void 0 !== Kr ? Kr : rr.hidden
               }
-            }(Qe);
-          if (Fe.hidden) return null;
-          const ie = Ke.userInputsPerItem[Ee],
-            de = (0, dN.d)(Fe, ie),
-            me = ce(Fe, de),
-            Oe = Fe.enchant,
-            Re = Oe ? (0, Te.rb)(null !== (Pe = Fe.customTitle) && void 0 !== Pe ? Pe : ee, {
-              colour: Te.nb[Oe.tier]
-            }) : null !== (Be = Fe.customTitle) && void 0 !== Be ? Be : ee,
-            ue = Me => {
-              const Pe = null !== Me && void 0 !== Me ? Me : ie,
-                Be = void 0 !== Me ? (0, dN.d)(Fe, Me) : de;
-              ce(Fe, Be) && null !== Pe && Ye(ee, Fe, Me);
-              let fe = Ke.redDotInfo;
-              fe.itemHasRedDot(ze, ee) && (fe.updateItemRedDot(ze, ee, !1), fe = fe.shallowCopy()), Ge({
-                redDotInfo: fe
+            }(br);
+          if (kr.hidden) return null;
+          const qr = Nr.userInputsPerItem[Kr],
+            Br = (0, eC.b)(kr, qr),
+            ar = Gr(kr, Br),
+            er = kr.enchant,
+            Zr = er ? (0, dr.Jb)(null !== (tr = kr.customTitle) && void 0 !== tr ? tr : rr, {
+              colour: dr.Bb[er.tier]
+            }) : null !== (pr = kr.customTitle) && void 0 !== pr ? pr : rr,
+            vr = Lr => {
+              const tr = null !== Lr && void 0 !== Lr ? Lr : qr,
+                pr = void 0 !== Lr ? (0, eC.b)(kr, Lr) : Br;
+              Gr(kr, pr) && null !== tr && Ar(rr, kr, Lr);
+              let sr = Nr.redDotInfo;
+              sr.itemHasRedDot(hr, rr) && (sr.updateItemRedDot(hr, rr, !1), sr = sr.shallowCopy()), Tr({
+                redDotInfo: sr
               })
             };
-          return (0, ke.jsxs)("div", {
-            className: Ne()("ShopItem", {
-              ShopItemNoInput: !Fe.userInput,
-              ShopItemNoInputCanBuy: !Fe.userInput && me,
-              ShopItemNoInputSelected: Fe.isSelected,
-              ShopItemEnchant: !!Oe
+          return (0, yr.jsxs)("div", {
+            className: Cr()("ShopItem", {
+              ShopItemNoInput: !kr.userInput,
+              ShopItemNoInputCanBuy: !kr.userInput && ar,
+              ShopItemNoInputSelected: kr.isSelected,
+              ShopItemEnchant: !!er
             }),
-            "data-pad-focusable": !Fe.userInput || void 0,
-            "data-pad-unavailable": !Fe.userInput && !me || void 0,
-            "data-pad-repeat": null !== (fe = (0, bN.d)(Fe)) && void 0 !== fe ? fe : void 0,
-            "data-pad-repeat-wait": Ke.awaitingPurchase || void 0,
+            "data-pad-focusable": !kr.userInput || void 0,
+            "data-pad-unavailable": !kr.userInput && !ar || void 0,
+            "data-pad-repeat": null !== (sr = (0, uC.d)(kr)) && void 0 !== sr ? sr : void 0,
+            "data-pad-repeat-wait": Nr.awaitingPurchase || void 0,
             onClick: () => {
-              if (Oe && oe.current) {
-                if (ne !== Ee) return void Ae(Ee);
-                Ae(null)
+              if (er && Yr.current) {
+                if (ur !== Kr) return void Hr(Kr);
+                Hr(null)
               }
-              Fe.userInput || ue()
+              kr.userInput || vr()
             },
-            onPointerDown: ee => {
-              Oe && (oe.current = (0, ON.t)(ee))
+            onPointerDown: rr => {
+              er && (Yr.current = (0, vC.s)(rr))
             },
-            onPointerEnter: ee => {
-              Oe && !(0, ON.t)(ee) && Ae(Ee)
+            onPointerEnter: rr => {
+              er && !(0, vC.s)(rr) && Hr(Kr)
             },
-            onPointerLeave: ee => {
-              Oe && !(0, ON.t)(ee) && Ae((ee => ee === Ee ? null : ee))
+            onPointerLeave: rr => {
+              er && !(0, vC.s)(rr) && Hr((rr => rr === Kr ? null : rr))
             },
             style: {
-              zIndex: Object.keys(Ke.shopInfo[ze].items).length - Me
+              zIndex: Object.keys(Nr.shopInfo[hr].items).length - Lr
             },
-            children: [Ke.redDotInfo.itemHasRedDot(ze, ee) && (0, ke.jsx)(ge.d, {
+            children: [Nr.redDotInfo.itemHasRedDot(hr, rr) && (0, yr.jsx)(Sr.d, {
               top: "-6px",
               right: "-6px"
-            }), Fe.badge && (0, ke.jsx)("div", {
+            }), kr.badge && (0, yr.jsx)("div", {
               className: "ShopBadgeContainer",
-              children: (0, ke.jsx)("div", {
-                className: Ne()("ShopBadgeMain", Fe.badge.type),
-                children: (0, ke.jsx)(rN.e, {
-                  text: Fe.badge.text
+              children: (0, yr.jsx)("div", {
+                className: Cr()("ShopBadgeMain", kr.badge.type),
+                children: (0, yr.jsx)(cC.c, {
+                  text: kr.badge.text
                 })
               })
-            }), (0, ke.jsx)("div", {
+            }), (0, yr.jsx)("div", {
               className: "ShopItemLeft",
-              children: Fe.image && (0, ke.jsx)(ZN, {
-                item: Fe,
+              children: kr.image && (0, yr.jsx)(jC, {
+                item: kr,
                 size: {
                   width: 5,
                   height: 4.8
                 }
               })
-            }), (0, ke.jsxs)("div", {
+            }), (0, yr.jsxs)("div", {
               className: "ShopItemRight",
-              children: [(0, ke.jsxs)("div", {
+              children: [(0, yr.jsxs)("div", {
                 className: "ShopItemHeader",
-                children: [(0, ke.jsx)("div", {
+                children: [(0, yr.jsx)("div", {
                   className: "ShopItemHeaderTitle",
-                  children: (0, ke.jsx)(rN.e, {
-                    text: Re
+                  children: (0, yr.jsx)(cC.c, {
+                    text: Zr
                   })
-                }), (0, ke.jsx)("div", {
+                }), (0, yr.jsx)("div", {
                   className: "ShopItemHeaderDescription",
-                  children: (0, ke.jsx)(rN.e, {
-                    text: Fe.description
+                  children: (0, yr.jsx)(cC.c, {
+                    text: kr.description
                   })
                 })]
-              }), Fe.userInput && (0, ke.jsxs)("div", {
+              }), kr.userInput && (0, yr.jsxs)("div", {
                 className: "ShopItemInputsContainer",
-                onClick: ee => {
-                  ee.stopPropagation()
+                onClick: rr => {
+                  rr.stopPropagation()
                 },
-                children: [(0, ke.jsx)(CF, {
-                  item: Fe,
-                  currInput: ie,
-                  updateInput: Me => {
-                    ((ee, Me, Pe) => {
-                      const Be = JF(ee, Me),
-                        fe = {
-                          ...Ke.userInputsPerItem
+                children: [(0, yr.jsx)(dk, {
+                  item: kr,
+                  currInput: qr,
+                  updateInput: Lr => {
+                    ((rr, Lr, tr) => {
+                      const pr = Dk(rr, Lr),
+                        sr = {
+                          ...Nr.userInputsPerItem
                         };
-                      fe[Be] = Pe, Ge({
-                        userInputsPerItem: fe
+                      sr[pr] = tr, Tr({
+                        userInputsPerItem: sr
                       })
-                    })(ze, ee, Me)
+                    })(hr, rr, Lr)
                   },
-                  onSubmit: ee => {
-                    ue(ee)
+                  onSubmit: rr => {
+                    vr(rr)
                   }
-                }), ("dropdown" !== Fe.userInput.type || !Fe.userInput.autoSubmit) && (0, ke.jsx)(Ue.h, {
+                }), ("dropdown" !== kr.userInput.type || !kr.userInput.autoSubmit) && (0, yr.jsx)(Rr.d, {
                   className: "ItemCostButton",
-                  disabled: !me && null !== ie,
+                  disabled: !ar && null !== qr,
                   onClick: () => {
-                    ue()
+                    vr()
                   },
-                  children: (0, ke.jsx)(LF, {
-                    item: Fe,
-                    cost: de,
-                    currencyAmounts: Ke.currencyAmounts
+                  children: (0, yr.jsx)(Ak, {
+                    item: kr,
+                    cost: Br,
+                    currencyAmounts: Nr.currencyAmounts
                   })
                 })]
               })]
-            }), !Fe.userInput && (0, ke.jsx)("div", {
+            }), !kr.userInput && (0, yr.jsx)("div", {
               className: "ShopItemNoInputCost",
-              children: (0, ke.jsx)(LF, {
-                item: Fe,
-                cost: de,
-                currencyAmounts: Ke.currencyAmounts
+              children: (0, yr.jsx)(Ak, {
+                item: kr,
+                cost: Br,
+                currencyAmounts: Nr.currencyAmounts
               })
-            }), Oe && ne === Ee && (0, ke.jsxs)("div", {
+            }), er && ur === Kr && (0, yr.jsxs)("div", {
               className: "ShopItemEnchantInfo SmallTextBold",
-              children: [(0, ke.jsx)(rN.e, {
-                text: Re
-              }), (0, ke.jsx)("div", {
+              children: [(0, yr.jsx)(cC.c, {
+                text: Zr
+              }), (0, yr.jsx)("div", {
                 className: "ShopItemEnchantInfoDescription",
-                children: (0, ke.jsx)(rN.e, {
-                  text: (0, mN.c)("", Oe.enchantments, Oe.enchantmentData)
+                children: (0, yr.jsx)(cC.c, {
+                  text: (0, ZC.c)("", er.enchantments, er.enchantmentData)
                 })
               })]
             })]
-          }, Ee)
+          }, Kr)
         },
-        se = function(ee) {
-          for (const Me in ee)
-            if (ee[Me].smp) return !0;
+        Vr = function(rr) {
+          for (const Lr in rr)
+            if (rr[Lr].smp) return !0;
           return !1
-        }(Ke.shopInfo),
-        he = qN(Ke.shopInfo, ze),
-        te = function(ee, Me) {
-          var Pe;
-          return !!Me && !(null === (Pe = ee[Me]) || void 0 === Pe || !Pe.loadout)
-        }(Ke.shopInfo, ze),
-        eM = () => {
-          (0, nN.d)({
-            page: (0, nN.c)(),
+        }(Nr.shopInfo),
+        zr = mC(Nr.shopInfo, hr),
+        Ur = function(rr, Lr) {
+          var tr;
+          return !!Lr && !(null === (tr = rr[Lr]) || void 0 === tr || !tr.loadout)
+        }(Nr.shopInfo, hr),
+        rL = () => {
+          (0, EC.g)({
+            page: (0, EC.d)(),
             source: "shop"
           })
         },
-        MM = (0, mF.q)(Ke.shopInfo),
-        PM = (0, ke.jsx)("div", {
-          className: Ne()("ShopOnBoughtInfo", {
-            ShopOnBoughtInfoShow: null !== Ke.onBoughtInfo
+        LL = (0, Zk.o)(Nr.shopInfo),
+        tL = (0, yr.jsx)("div", {
+          className: Cr()("ShopOnBoughtInfo", {
+            ShopOnBoughtInfoShow: null !== Nr.onBoughtInfo
           }),
-          children: (0, ke.jsx)(rN.e, {
-            text: me.current
+          children: (0, yr.jsx)(cC.c, {
+            text: ar.current
           })
         });
-      return (0, ke.jsxs)(kN.e, {
+      return (0, yr.jsxs)(BC.d, {
         className: "Menu ShopBody",
-        show: fe,
-        children: [MM && fe && Ke.shopInfo[ze] && (0, ke.jsx)(aF, {
-          shopInfo: Ke.shopInfo,
-          selectedCategoryKey: ze,
-          selectCategory: He,
-          buy: Ye,
-          canAfford: ce,
-          currencyAmounts: Ke.currencyAmounts,
-          awaitingPurchase: Ke.awaitingPurchase,
-          message: PM,
-          manageLobby: Fe ? eM : null
-        }), 0 !== Object.keys(Ke.shopInfo).length && !MM && (0, ke.jsxs)(ke.Fragment, {
-          children: [(0, ke.jsxs)("div", {
+        show: sr,
+        children: [LL && sr && Nr.shopInfo[hr] && (0, yr.jsx)(Fk, {
+          shopInfo: Nr.shopInfo,
+          selectedCategoryKey: hr,
+          selectCategory: Xr,
+          buy: Ar,
+          canAfford: Gr,
+          currencyAmounts: Nr.currencyAmounts,
+          awaitingPurchase: Nr.awaitingPurchase,
+          message: tL,
+          manageLobby: kr ? rL : null
+        }), 0 !== Object.keys(Nr.shopInfo).length && !LL && (0, yr.jsxs)(yr.Fragment, {
+          children: [(0, yr.jsxs)("div", {
             className: "MenuSideBar",
-            children: [(0, ke.jsx)(de, {
-              items: pQ(Ke.shopInfo).map((ee => {
-                var Me;
-                return ee === HQ ? {
-                  id: ee,
+            children: [(0, yr.jsx)(Br, {
+              items: Qb(Nr.shopInfo).map((rr => {
+                var Lr;
+                return rr === hb ? {
+                  id: rr,
                   title: "loadoutShop:title",
                   redDot: !1
                 } : {
-                  id: ee,
-                  title: null !== (Me = Ke.shopInfo[ee].customTitle) && void 0 !== Me ? Me : ee,
-                  redDot: Ke.redDotInfo.categoryHasRedDot(ee)
+                  id: rr,
+                  title: null !== (Lr = Nr.shopInfo[rr].customTitle) && void 0 !== Lr ? Lr : rr,
+                  redDot: Nr.redDotInfo.categoryHasRedDot(rr)
                 }
               })),
-              link: Fe ? {
+              link: kr ? {
                 faIcon: "users-gear",
                 title: "lobbyManageEntry:manageLobby",
-                onClick: eM
+                onClick: rL
               } : void 0,
-              selectedItemId: te ? HQ : ze,
-              onClick: ee => {
-                ee !== HQ ? He(ee) : te || He(qQ(Ke.shopInfo)[0].categoryKey)
+              selectedItemId: Ur ? hb : hr,
+              onClick: rr => {
+                rr !== hb ? Xr(rr) : Ur || Xr(mb(Nr.shopInfo)[0].categoryKey)
               },
-              padStartsOnTab: (0, bN.e)(ze)
-            }), (0, ke.jsx)("div", {
+              padStartsOnTab: (0, uC.f)(hr)
+            }), (0, yr.jsx)("div", {
               className: "MenuSideBarFooter",
-              children: Ke.currencyAmounts && Object.keys(Ke.currencyAmounts).map((ee => {
-                const Me = Ke.currencyAmounts[ee];
-                return Me.hidden ? null : (0, ke.jsx)(oF, {
-                  currency: ee,
-                  info: Me,
-                  smaller: we,
-                  show: fe
-                }, ee)
+              children: Nr.currencyAmounts && Object.keys(Nr.currencyAmounts).map((rr => {
+                const Lr = Nr.currencyAmounts[rr];
+                return Lr.hidden ? null : (0, yr.jsx)(ik, {
+                  currency: rr,
+                  info: Lr,
+                  smaller: Fr,
+                  show: sr
+                }, rr)
               }))
             })]
-          }), (0, ke.jsxs)("div", {
+          }), (0, yr.jsxs)("div", {
             className: "MenuBody ShopMenuBody",
-            children: [se && (0, ke.jsx)(YQ, {
-              show: fe,
-              shopInfo: Ke.shopInfo,
-              selectedCategoryKey: ze,
-              buy: (ee, Me, Pe) => {
-                Ye(ee, Me, Pe)
+            children: [Vr && (0, yr.jsx)(Ib, {
+              show: sr,
+              shopInfo: Nr.shopInfo,
+              selectedCategoryKey: hr,
+              buy: (rr, Lr, tr) => {
+                Ar(rr, Lr, tr)
               },
-              canAfford: ce,
-              message: Ke.onBoughtInfo
-            }), te && fe && (0, ke.jsxs)(ke.Fragment, {
-              children: [PM, (0, ke.jsx)(FF, {
-                shopInfo: Ke.shopInfo,
-                selectedCategoryKey: ze,
-                selectCategory: He,
-                buy: Ye,
-                canAfford: ce,
-                currencyAmounts: Ke.currencyAmounts
+              canAfford: Gr,
+              message: Nr.onBoughtInfo
+            }), Ur && sr && (0, yr.jsxs)(yr.Fragment, {
+              children: [tL, (0, yr.jsx)(Rk, {
+                shopInfo: Nr.shopInfo,
+                selectedCategoryKey: hr,
+                selectCategory: Xr,
+                buy: Ar,
+                canAfford: Gr,
+                currencyAmounts: Nr.currencyAmounts
               })]
-            }), null === he && !te && (0, ke.jsxs)(ke.Fragment, {
-              children: [PM, (0, ke.jsx)("div", {
+            }), null === zr && !Ur && (0, yr.jsxs)(yr.Fragment, {
+              children: [tL, (0, yr.jsx)("div", {
                 className: "ShopItemsWrapper",
-                children: (0, ke.jsxs)("div", {
+                children: (0, yr.jsxs)("div", {
                   className: "ShopItemsInner",
-                  children: [(null === (Me = Ke.shopInfo[ze]) || void 0 === Me ? void 0 : Me.description) && (0, ke.jsx)("div", {
+                  children: [(null === (Lr = Nr.shopInfo[hr]) || void 0 === Lr ? void 0 : Lr.description) && (0, yr.jsx)("div", {
                     className: "ShopCategoryDescription",
-                    children: (0, ke.jsx)(rN.e, {
-                      text: Ke.shopInfo[ze].description
+                    children: (0, yr.jsx)(cC.c, {
+                      text: Nr.shopInfo[hr].description
                     })
-                  }), fe && (0, ke.jsx)("div", {
+                  }), sr && (0, yr.jsx)("div", {
                     className: "ShopItems",
-                    ref: Re,
+                    ref: Zr,
                     "data-pad-initial-area": !0,
-                    children: (0, AN.n)(null === (Pe = Ke.shopInfo[ze]) || void 0 === Pe ? void 0 : Pe.items).map(((ee, Me) => je(ee, Me)))
+                    children: (0, YC.o)(null === (tr = Nr.shopInfo[hr]) || void 0 === tr ? void 0 : tr.items).map(((rr, Lr) => Qr(rr, Lr)))
                   })]
                 })
               })]
@@ -8070,750 +8070,750 @@ export const modules = {
       })
     }));
 
-    function LF(ee) {
+    function Ak(rr) {
       let {
-        item: Me,
-        cost: Pe,
-        currencyAmounts: Be
-      } = ee;
-      const fe = !isNaN(Pe) && 0 !== Pe && (0, AN.j)(Be, Me.currency);
-      let Ee = null;
-      return Me.buyButtonText ? Ee = Me.buyButtonText : fe ? (Ee = Pe, Me.sell && (Ee = -1 * Pe), Ee = Ee.toString()) : 0 === Pe ? Ee = "Free" : Me.isRewardedAd && (Ee = "Watch ad"), (0, yP.M)(Ee) || " " === Ee ? null : (0, ke.jsxs)("div", {
+        item: Lr,
+        cost: tr,
+        currencyAmounts: pr
+      } = rr;
+      const sr = !isNaN(tr) && 0 !== tr && (0, YC.i)(pr, Lr.currency);
+      let Kr = null;
+      return Lr.buyButtonText ? Kr = Lr.buyButtonText : sr ? (Kr = tr, Lr.sell && (Kr = -1 * tr), Kr = Kr.toString()) : 0 === tr ? Kr = "Free" : Lr.isRewardedAd && (Kr = "Watch ad"), (0, Pt.R)(Kr) || " " === Kr ? null : (0, yr.jsxs)("div", {
         className: "BuyItemCostAndIcon",
-        children: [fe && (0, ke.jsx)("div", {
+        children: [sr && (0, yr.jsx)("div", {
           style: {
-            color: Be[Me.currency].iconColour
+            color: pr[Lr.currency].iconColour
           },
           className: "BuyItemIcon",
-          children: (0, ke.jsx)(PF, {
-            iconName: Be[Me.currency].icon
+          children: (0, yr.jsx)(sk, {
+            iconName: pr[Lr.currency].icon
           })
-        }), (0, ke.jsx)("div", {
+        }), (0, yr.jsx)("div", {
           className: "BuyItemCost",
-          children: (0, ke.jsx)(rN.e, {
-            text: Ee
+          children: (0, yr.jsx)(cC.c, {
+            text: Kr
           })
         })]
       })
     }
 
-    function CF(ee) {
+    function dk(rr) {
       let {
-        item: Me,
-        currInput: Pe,
-        updateInput: fe,
-        onSubmit: Ee
-      } = ee;
+        item: Lr,
+        currInput: tr,
+        updateInput: sr,
+        onSubmit: Kr
+      } = rr;
       const {
-        t: Ne
-      } = (0, Fe.A)(), Qe = (0, Be.useRef)(null);
-      if ((0, Be.useEffect)((() => {
-          const ee = Qe.current;
-          ee && ee.value !== Pe && document.activeElement !== ee && (ee.value = null !== Pe && void 0 !== Pe ? Pe : "")
-        }), [Pe]), !Me.userInput) return null;
-      let ge = Me.userInput;
-      if (re.featureFlags.sanitizeShopInput && "text" === Me.userInput.type && (ge = {
+        t: Cr
+      } = (0, kr.z)(), br = (0, pr.useRef)(null);
+      if ((0, pr.useEffect)((() => {
+          const rr = br.current;
+          rr && rr.value !== tr && document.activeElement !== rr && (rr.value = null !== tr && void 0 !== tr ? tr : "")
+        }), [tr]), !Lr.userInput) return null;
+      let Sr = Lr.userInput;
+      if (jr.featureFlags.sanitizeShopInput && "text" === Lr.userInput.type && (Sr = {
           type: "number",
           placeholderText: "Numbers Only"
-        }), "text" === ge.type || "number" === ge.type) {
-        var Ue, Ke;
-        console.assert(void 0 !== Pe, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(Me)}`);
-        const ee = "text" === ge.type && ge.wordCharsOnly;
-        return (0, ke.jsx)("div", {
+        }), "text" === Sr.type || "number" === Sr.type) {
+        var Rr, Nr;
+        console.assert(void 0 !== tr, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(Lr)}`);
+        const rr = "text" === Sr.type && Sr.wordCharsOnly;
+        return (0, yr.jsx)("div", {
           className: "ShopItemUserInput ShopItemUserInputTextWrapper",
-          children: (0, ke.jsx)(ve.d, {
+          children: (0, yr.jsx)(fr.b, {
             className: "ShopItemUserInputText",
-            placeholderText: Ne(ge.placeholderText),
-            defaultValue: Pe,
-            domRef: Qe,
-            onValueChange: (Me, Pe) => {
-              !0 === ee && (Me = (0, Yf.db)(Me)), Qe.current.value = Me, fe(Me)
+            placeholderText: Cr(Sr.placeholderText),
+            defaultValue: tr,
+            domRef: br,
+            onValueChange: (Lr, tr) => {
+              !0 === rr && (Lr = (0, Xs.fb)(Lr)), br.current.value = Lr, sr(Lr)
             },
-            onEnter: Ee,
-            type: ge.type
-          }, (null !== (Ue = ge.initialValue) && void 0 !== Ue ? Ue : "") + (null !== (Ke = ge.placeholderText) && void 0 !== Ke ? Ke : ""))
+            onEnter: Kr,
+            type: Sr.type
+          }, (null !== (Rr = Sr.initialValue) && void 0 !== Rr ? Rr : "") + (null !== (Nr = Sr.placeholderText) && void 0 !== Nr ? Nr : ""))
         })
       }
-      if ("dropdown" === ge.type) {
-        console.assert(void 0 !== Pe, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(Me)}`);
-        const ee = ge.autoSubmit;
-        return (0, ke.jsx)("div", {
+      if ("dropdown" === Sr.type) {
+        console.assert(void 0 !== tr, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(Lr)}`);
+        const rr = Sr.autoSubmit;
+        return (0, yr.jsx)("div", {
           className: "ShopItemUserInput ShopItemUserInputDropdown",
-          children: (0, ke.jsx)(PP.c, {
-            options: ge.dropdownOptions.map((ee => (0, dN.f)(ee))),
-            value: Pe,
-            onChange: Me => {
+          children: (0, yr.jsx)(tt.b, {
+            options: Sr.dropdownOptions.map((rr => (0, eC.e)(rr))),
+            value: tr,
+            onChange: Lr => {
               let {
-                value: Pe
-              } = Me;
-              fe(Pe), ee && Ee(Pe)
+                value: tr
+              } = Lr;
+              sr(tr), rr && Kr(tr)
             }
           })
         })
       }
-      return "player" === ge.type ? (0, ke.jsx)(WF, {
-        userInput: ge,
-        currInput: Pe,
-        updateInput: fe
-      }) : "color" === ge.type ? (0, ke.jsx)("div", {
+      return "player" === Sr.type ? (0, yr.jsx)(Ik, {
+        userInput: Sr,
+        currInput: tr,
+        updateInput: sr
+      }) : "color" === Sr.type ? (0, yr.jsx)("div", {
         className: "ShopItemUserInput ShopItemUserInputColor",
-        children: (0, ke.jsx)("input", {
+        children: (0, yr.jsx)("input", {
           type: "color",
-          value: Pe,
-          onChange: ee => {
-            fe(ee.target.value)
+          value: tr,
+          onChange: rr => {
+            sr(rr.target.value)
           }
         })
       }) : null
     }
 
-    function WF(ee) {
+    function Ik(rr) {
       let {
-        userInput: Me,
-        currInput: Pe,
-        updateInput: Be
-      } = ee;
-      const fe = (0, fP.h)("players"),
-        Ee = (0, fP.h)("hiddenPlayerNames"),
-        Ne = (0, dN.i)(fe.ids, fe.localId, Me);
-      return (0, ke.jsx)("div", {
+        userInput: Lr,
+        currInput: tr,
+        updateInput: pr
+      } = rr;
+      const sr = (0, st.i)("players"),
+        Kr = (0, st.i)("hiddenPlayerNames"),
+        Cr = (0, eC.h)(sr.ids, sr.localId, Lr);
+      return (0, yr.jsx)("div", {
         className: "ShopItemUserInput ShopItemUserInputDropdown",
-        children: (0, ke.jsx)(PP.c, {
-          options: Ne.map((ee => {
+        children: (0, yr.jsx)(tt.b, {
+          options: Cr.map((rr => {
             const {
-              name: Me
-            } = fe.byId[ee];
+              name: Lr
+            } = sr.byId[rr];
             return {
-              value: ee,
-              label: null === Me ? "" : (0, IN.g)(Me, Ee)
+              value: rr,
+              label: null === Lr ? "" : (0, lC.e)(Lr, Kr)
             }
           })),
-          value: Pe,
-          onChange: ee => {
+          value: tr,
+          onChange: rr => {
             let {
-              value: Me
-            } = ee;
-            Be(Me)
+              value: Lr
+            } = rr;
+            pr(Lr)
           }
         })
       })
     }
 
-    function YF(ee) {
+    function Xk(rr) {
       let {
-        ids: Me
-      } = ee;
-      return Me
+        ids: Lr
+      } = rr;
+      return Lr
     }
 
-    function TF(ee) {
+    function Mk(rr) {
       let {
-        localId: Me
-      } = ee;
-      return Me
+        localId: Lr
+      } = rr;
+      return Lr
     }
-    var xF = Pe(1901);
-    const HF = (0, Pe(1661).j)((ee => ee.PadLobbyShortcuts)),
-      qF = (0, Be.lazy)((() => Promise.resolve().then((() => Pe(5678))).then((ee => ({
-        default: ee.Lobbyleaderboard
+    var hk = tr(1864);
+    const mk = (0, tr(1638).g)((rr => rr.PadLobbyShortcuts)),
+      Gk = (0, pr.lazy)((() => Promise.resolve().then((() => tr(5848))).then((rr => ({
+        default: rr.Lobbyleaderboard
       }))))),
-      zF = (0, Be.lazy)((() => Pe.e(269).then((() => Pe(43877))).then((ee => ({
-        default: ee.LobbyManageView
+      Qk = (0, pr.lazy)((() => tr.e(270).then((() => tr(43672))).then((rr => ({
+        default: rr.LobbyManageView
       })))));
 
-    function pF(ee) {
+    function Vk(rr) {
       let {
-        show: Me
-      } = ee;
-      return Me ? (0, ke.jsx)(cF, {}) : null
+        show: Lr
+      } = rr;
+      return Lr ? (0, yr.jsx)(zk, {}) : null
     }
 
-    function cF() {
-      const ee = (0, vN.d)();
-      return (0, ke.jsxs)(ke.Fragment, {
-        children: [(0, ke.jsx)(HF, {}), (0, ke.jsxs)(Be.Suspense, {
-          fallback: (0, ke.jsx)("div", {
+    function zk() {
+      const rr = (0, HC.e)();
+      return (0, yr.jsxs)(yr.Fragment, {
+        children: [(0, yr.jsx)(mk, {}), (0, yr.jsxs)(pr.Suspense, {
+          fallback: (0, yr.jsx)("div", {
             className: "CharacterCustomisationLoading",
-            children: (0, ke.jsx)(ne.d, {})
+            children: (0, yr.jsx)(ur.e, {})
           }),
-          children: [ee && (0, ke.jsx)(zF, {
-            leaderboard: (0, ke.jsx)(qF, {})
-          }), !ee && (0, ke.jsx)(qF, {})]
+          children: [rr && (0, yr.jsx)(Qk, {
+            leaderboard: (0, yr.jsx)(Gk, {})
+          }), !rr && (0, yr.jsx)(Gk, {})]
         })]
       })
     }
-    var jF = Pe(1814),
-      sF = Pe(3419),
-      hF = Pe(4370),
-      tF = Pe(2034),
-      eg = Pe(4362),
-      Mg = Pe(3795),
-      Pg = Pe(1745),
-      Bg = Pe(1709),
-      fg = Pe(4286),
-      Eg = Pe(4298),
-      Ng = Pe(4466),
-      Qg = Pe(3266);
-    const Fg = "storeRecentGiftRecipients",
-      gg = new Map;
+    var Uk = tr(1773),
+      rS = tr(3493),
+      LS = tr(4523),
+      tS = tr(1995),
+      pS = tr(4513),
+      sS = tr(3907),
+      KS = tr(1711),
+      CS = tr(1681),
+      bS = tr(4439),
+      kS = tr(4456),
+      SS = tr(4582),
+      RS = tr(3318);
+    const NS = "storeRecentGiftRecipients",
+      yS = new Map;
 
-    function Ug() {
+    function qS() {
       try {
-        const ee = rP.k.getItem(Fg);
-        return Array.isArray(ee) ? ee.filter((ee => "string" === typeof(null === ee || void 0 === ee ? void 0 : ee.name) && ee.name.length > 0)).map((ee => ({
-          name: ee.name,
-          cosmetics: ee.cosmetics && "object" === typeof ee.cosmetics ? ee.cosmetics : null
+        const rr = gt.h.getItem(NS);
+        return Array.isArray(rr) ? rr.filter((rr => "string" === typeof(null === rr || void 0 === rr ? void 0 : rr.name) && rr.name.length > 0)).map((rr => ({
+          name: rr.name,
+          cosmetics: rr.cosmetics && "object" === typeof rr.cosmetics ? rr.cosmetics : null
         }))) : []
       } catch {
         return []
       }
     }
 
-    function Kg(ee, Me) {
-      var Pe;
-      const [fe, Ee] = (0, Be.useState)(""), [Ne, Qe] = (0, Be.useState)("search"), [Fe, ge] = (0, Be.useState)(null), [Ue, Ke] = (0, Be.useState)(null), ke = (0, Be.useRef)(null), ie = (0, Be.useRef)(null);
-      (0, Be.useEffect)((() => () => {
-        ke.current && clearTimeout(ke.current)
-      }), []), (0, Be.useEffect)((() => {
-        Me || Oe()
-      }), [Me]);
-      const de = null !== (Pe = null === Fe || void 0 === Fe ? void 0 : Fe.name) && void 0 !== Pe ? Pe : null;
+    function BS(rr, Lr) {
+      var tr;
+      const [sr, Kr] = (0, pr.useState)(""), [Cr, br] = (0, pr.useState)("search"), [kr, Sr] = (0, pr.useState)(null), [Rr, Nr] = (0, pr.useState)(null), yr = (0, pr.useRef)(null), qr = (0, pr.useRef)(null);
+      (0, pr.useEffect)((() => () => {
+        yr.current && clearTimeout(yr.current)
+      }), []), (0, pr.useEffect)((() => {
+        Lr || er()
+      }), [Lr]);
+      const Br = null !== (tr = null === kr || void 0 === kr ? void 0 : kr.name) && void 0 !== tr ? tr : null;
 
-      function me() {
-        ke.current && (clearTimeout(ke.current), ke.current = null)
+      function ar() {
+        yr.current && (clearTimeout(yr.current), yr.current = null)
       }
 
-      function Oe() {
-        me(), Ee(""), Qe("search"), ge(null)
-      }(0, Be.useEffect)((() => {
-        if (null === de || ee === Xe.NULL_USER_CONTEXT) return;
-        const Me = de.toLowerCase();
-        if (Me === ee.getPlayerName().toLowerCase()) return void Ke({
-          name: de,
+      function er() {
+        ar(), Kr(""), br("search"), Sr(null)
+      }(0, pr.useEffect)((() => {
+        if (null === Br || rr === nr.NULL_USER_CONTEXT) return;
+        const Lr = Br.toLowerCase();
+        if (Lr === rr.getPlayerName().toLowerCase()) return void Nr({
+          name: Br,
           result: {
             giftRecipientFound: !1,
             giftRecipientError: "store:giftRecipientIsYou"
           }
         });
-        const Pe = gg.get(Me);
-        if (Pe) return void Ke({
-          name: de,
-          result: Pe
+        const tr = yS.get(Lr);
+        if (tr) return void Nr({
+          name: Br,
+          result: tr
         });
-        let Be = !1;
-        return async function(ee, Me) {
+        let pr = !1;
+        return async function(rr, Lr) {
           try {
-            const Pe = await (0, Xe.postJsonWithMetricsCookiesAndJsonResponse)(`${LM.clientSideServerUrls.indexUrl}/index/store/gift-recipient`, {
-              giftRecipientName: Me
+            const tr = await (0, nr.postJsonWithMetricsCookiesAndJsonResponse)(`${PL.clientSideServerUrls.indexUrl}/index/store/gift-recipient`, {
+              giftRecipientName: Lr
             }, {
               retries: 1
-            }, ee.getMetricsCookies());
-            if ("boolean" !== typeof(null === Pe || void 0 === Pe ? void 0 : Pe.giftRecipientFound)) throw new Error(`Unexpected gift recipient lookup response: ${JSON.stringify(Pe)}`);
-            return Pe
-          } catch (Pe) {
-            return console.error("Failed to look up gift recipient:", Pe), {
+            }, rr.getMetricsCookies());
+            if ("boolean" !== typeof(null === tr || void 0 === tr ? void 0 : tr.giftRecipientFound)) throw new Error(`Unexpected gift recipient lookup response: ${JSON.stringify(tr)}`);
+            return tr
+          } catch (tr) {
+            return console.error("Failed to look up gift recipient:", tr), {
               giftRecipientFound: !1,
               giftRecipientError: "store:giftRecipientLookupFailed"
             }
           }
-        }(ee, de).catch((ee => (console.error("Gift recipient lookup failed:", ee), {
+        }(rr, Br).catch((rr => (console.error("Gift recipient lookup failed:", rr), {
           giftRecipientFound: !1,
           giftRecipientError: "store:giftRecipientLookupFailed"
-        }))).then((ee => {
-          !0 !== ee.giftRecipientFound && "store:giftRecipientLookupFailed" === ee.giftRecipientError || gg.set(Me, ee), Be || Ke({
-            name: de,
-            result: ee
+        }))).then((rr => {
+          !0 !== rr.giftRecipientFound && "store:giftRecipientLookupFailed" === rr.giftRecipientError || yS.set(Lr, rr), pr || Nr({
+            name: Br,
+            result: rr
           })
         })), () => {
-          Be = !0
+          pr = !0
         }
-      }), [de, ee]);
-      const Re = (0, Be.useMemo)((() => {
-        const ee = fe.trim();
-        if (!ee) return {
+      }), [Br, rr]);
+      const Zr = (0, pr.useMemo)((() => {
+        const rr = sr.trim();
+        if (!rr) return {
           status: "none"
         };
-        if (!Fe || Fe.name !== ee || (null === Ue || void 0 === Ue ? void 0 : Ue.name) !== Fe.name) return {
+        if (!kr || kr.name !== rr || (null === Rr || void 0 === Rr ? void 0 : Rr.name) !== kr.name) return {
           status: "pending",
-          name: ee
+          name: rr
         };
-        const Me = Ue.result;
-        return !1 === Me.giftRecipientFound ? {
+        const Lr = Rr.result;
+        return !1 === Lr.giftRecipientFound ? {
           status: "error",
-          name: Fe.name,
-          error: Me.giftRecipientError
+          name: kr.name,
+          error: Lr.giftRecipientError
         } : {
           status: "found",
-          name: Me.giftRecipientName,
-          ownedPacks: Me.giftRecipientOwnedPacks,
-          hasSuperRank: Me.giftRecipientHasSuperRank,
-          isSubscriber: Me.giftRecipientIsSubscriber
+          name: Lr.giftRecipientName,
+          ownedPacks: Lr.giftRecipientOwnedPacks,
+          hasSuperRank: Lr.giftRecipientHasSuperRank,
+          isSubscriber: Lr.giftRecipientIsSubscriber
         }
-      }), [fe, Fe, Ue]);
-      (0, Be.useEffect)((() => {
-        "found" === Re.status && "typed" === (null === Fe || void 0 === Fe ? void 0 : Fe.source) && ie.current !== Re.name && (ie.current = Re.name, (0, nM.reportAnalyticsClick)({
+      }), [sr, kr, Rr]);
+      (0, pr.useEffect)((() => {
+        "found" === Zr.status && "typed" === (null === kr || void 0 === kr ? void 0 : kr.source) && qr.current !== Zr.name && (qr.current = Zr.name, (0, uL.reportAnalyticsClick)({
           id: "store.gift_recipient",
           value: "typed"
         }))
-      }), [Re, Fe]);
-      const ue = (null === Ue || void 0 === Ue ? void 0 : Ue.name) === (null === Fe || void 0 === Fe ? void 0 : Fe.name) ? null === Ue || void 0 === Ue ? void 0 : Ue.result : null,
-        Ze = !0 === (null === ue || void 0 === ue ? void 0 : ue.giftRecipientFound) ? ue.giftRecipientCosmetics : null;
+      }), [Zr, kr]);
+      const vr = (null === Rr || void 0 === Rr ? void 0 : Rr.name) === (null === kr || void 0 === kr ? void 0 : kr.name) ? null === Rr || void 0 === Rr ? void 0 : Rr.result : null,
+        wr = !0 === (null === vr || void 0 === vr ? void 0 : vr.giftRecipientFound) ? vr.giftRecipientCosmetics : null;
       return {
-        query: fe,
-        via: Ne,
-        recipient: Re,
-        recipientCosmetics: Ze,
-        type: function(ee) {
-          Ee(ee), Qe("search"), me();
-          const Me = ee.trim();
-          Me ? ke.current = setTimeout((() => {
-            ge({
-              name: Me,
+        query: sr,
+        via: Cr,
+        recipient: Zr,
+        recipientCosmetics: wr,
+        type: function(rr) {
+          Kr(rr), br("search"), ar();
+          const Lr = rr.trim();
+          Lr ? yr.current = setTimeout((() => {
+            Sr({
+              name: Lr,
               source: "typed"
             })
-          }), 400) : ge(null)
+          }), 400) : Sr(null)
         },
-        choose: function(ee, Me) {
-          me(), Ee(ee), Qe("typed" === Me ? "search" : "prefilled" === Me ? "prefilled" : "suggestion"), ge({
-            name: ee,
-            source: Me
-          }), "typed" !== Me && "prefilled" !== Me && (0, nM.reportAnalyticsClick)({
+        choose: function(rr, Lr) {
+          ar(), Kr(rr), br("typed" === Lr ? "search" : "prefilled" === Lr ? "prefilled" : "suggestion"), Sr({
+            name: rr,
+            source: Lr
+          }), "typed" !== Lr && "prefilled" !== Lr && (0, uL.reportAnalyticsClick)({
             id: "store.gift_recipient",
-            value: Me
+            value: Lr
           })
         },
-        clear: Oe,
-        recordGift: function(ee, Me) {
-          ! function(ee) {
-            gg.delete(ee.toLowerCase())
-          }(ee), Ke((Pe => {
-            if (!Pe || Pe.name.toLowerCase() !== ee.toLowerCase() || !0 !== Pe.result.giftRecipientFound || "superRank" === Me) return Pe;
-            const Be = Pe.result.giftRecipientOwnedPacks;
+        clear: er,
+        recordGift: function(rr, Lr) {
+          ! function(rr) {
+            yS.delete(rr.toLowerCase())
+          }(rr), Nr((tr => {
+            if (!tr || tr.name.toLowerCase() !== rr.toLowerCase() || !0 !== tr.result.giftRecipientFound || "superRank" === Lr) return tr;
+            const pr = tr.result.giftRecipientOwnedPacks;
             return {
-              ...Pe,
+              ...tr,
               result: {
-                ...Pe.result,
-                giftRecipientOwnedPacks: Be.includes(Me) ? Be : [...Be, Me]
+                ...tr.result,
+                giftRecipientOwnedPacks: pr.includes(Lr) ? pr : [...pr, Lr]
               }
             }
           }))
         }
       }
     }
-    var kg = Pe(3261),
-      ig = Pe(5693),
-      dg = Pe(258),
-      mg = Pe(4171);
-    const Og = ["pointerdown", "pointermove", "keydown", "wheel", "touchstart", "scroll", "blur", "focus"];
-    var Rg = Pe(3201),
-      ug = Pe(651),
-      Zg = Pe(3448),
-      Sg = Pe(3820);
+    var aS = tr(3313),
+      eS = tr(5859),
+      ZS = tr(258),
+      vS = tr(4306);
+    const wS = ["pointerdown", "pointermove", "keydown", "wheel", "touchstart", "scroll", "blur", "focus"];
+    var xS = tr(3241),
+      jS = tr(655),
+      gS = tr(3534),
+      cS = tr(3947);
 
-    function rg(ee) {
+    function lS(rr) {
       let {
-        cosmetics: Me
-      } = ee;
-      return (0, ke.jsx)("span", {
+        cosmetics: Lr
+      } = rr;
+      return (0, yr.jsx)("span", {
         className: "StoreRecipientAvatar",
-        children: (0, ke.jsx)(Zg.c, {
-          cosmetics: Me
+        children: (0, yr.jsx)(gS.d, {
+          cosmetics: Lr
         })
       })
     }
 
-    function Ig(ee, Me) {
-      var Pe, Be;
-      const fe = null !== (Pe = ee.friend) && void 0 !== Pe ? Pe : {
+    function fS(rr, Lr) {
+      var tr, pr;
+      const sr = null !== (tr = rr.friend) && void 0 !== tr ? tr : {
         isError: !1,
-        name: ee.name,
+        name: rr.name,
         ranks: [],
-        cosmetics: null !== (Be = ee.cosmetics) && void 0 !== Be ? Be : {},
-        nameColour: ug.c,
+        cosmetics: null !== (pr = rr.cosmetics) && void 0 !== pr ? pr : {},
+        nameColour: jS.e,
         location: {
           status: "noGamePlayed"
         }
       };
-      return Me ? {
-        ...fe,
-        cosmetics: Me
-      } : fe
+      return Lr ? {
+        ...sr,
+        cosmetics: Lr
+      } : sr
     }
 
-    function Dg(ee) {
+    function uS(rr) {
       let {
-        pending: Me
-      } = ee;
-      return (0, ke.jsx)("span", {
+        pending: Lr
+      } = rr;
+      return (0, yr.jsx)("span", {
         className: "StoreRecipientLoader",
-        children: Me && (0, ke.jsx)(ne.d, {})
+        children: Lr && (0, yr.jsx)(ur.e, {})
       })
     }
 
-    function bg(ee) {
-      var Me;
+    function HS(rr) {
+      var Lr;
       let {
-        selfName: Pe,
-        giftRecipient: fe,
-        suggestionsVersion: Ee,
-        pulseSignal: ge,
-        disabled: Ke
-      } = ee;
+        selfName: tr,
+        giftRecipient: sr,
+        suggestionsVersion: Kr,
+        pulseSignal: Sr,
+        disabled: Nr
+      } = rr;
       const {
-        t: ie
-      } = (0, Fe.A)(), de = (0, QM.l)(), me = (0, Be.useRef)(null), Oe = (0, Be.useRef)(null), {
-        query: Re,
-        via: ue,
-        recipient: Ze,
-        recipientCosmetics: Se
-      } = fe, Ie = (0, Qg.l)(Re), De = (0, Be.useMemo)((() => {
-        const ee = re.featureFlags.useSocialFeatures ? de.friends.filter((ee => !ee.isError)) : [];
-        return (0, Qg.h)({
-          onlineFriends: (0, QM.g)(ee),
-          recentRecipients: Ug(),
-          friends: ee,
-          selfName: Pe,
+        t: qr
+      } = (0, kr.z)(), Br = (0, bL.g)(), ar = (0, pr.useRef)(null), er = (0, pr.useRef)(null), {
+        query: Zr,
+        via: vr,
+        recipient: wr,
+        recipientCosmetics: xr
+      } = sr, gr = (0, RS.p)(Zr), cr = (0, pr.useMemo)((() => {
+        const rr = jr.featureFlags.useSocialFeatures ? Br.friends.filter((rr => !rr.isError)) : [];
+        return (0, RS.j)({
+          onlineFriends: (0, bL.c)(rr),
+          recentRecipients: qS(),
+          friends: rr,
+          selfName: tr,
           max: 8
         })
-      }), [de.friends, Pe, Ee]), be = Re.trim().toLowerCase(), ne = "search" !== ue && be ? De.find((ee => ee.name.toLowerCase() === be)) : void 0, Ae = ne && "prefilled" === ue ? [ne, ...De.filter((ee => ee !== ne))] : De, ae = "" !== be && !ne, oe = ae ? Re : "", we = Ae.length > 0;
-      (0, Be.useEffect)((() => {
-        me.current && me.current.value !== oe && (me.current.value = oe)
-      }), [oe]), (0, Be.useEffect)((() => {
-        me.current && (me.current.disabled = Ke)
-      }), [Ke, ge]);
-      const Je = (0, Be.useRef)(0);
+      }), [Br.friends, tr, Kr]), lr = Zr.trim().toLowerCase(), ur = "search" !== vr && lr ? cr.find((rr => rr.name.toLowerCase() === lr)) : void 0, Hr = ur && "prefilled" === vr ? [ur, ...cr.filter((rr => rr !== ur))] : cr, Er = "" !== lr && !ur, Yr = Er ? Zr : "", Fr = Hr.length > 0;
+      (0, pr.useEffect)((() => {
+        ar.current && ar.current.value !== Yr && (ar.current.value = Yr)
+      }), [Yr]), (0, pr.useEffect)((() => {
+        ar.current && (ar.current.disabled = Nr)
+      }), [Nr, Sr]);
+      const ir = (0, pr.useRef)(0);
 
-      function Xe() {
-        "self" !== Ie && (0, nM.reportAnalyticsClick)({
+      function nr() {
+        "self" !== gr && (0, uL.reportAnalyticsClick)({
           id: "store.mode",
           value: "self"
-        }), fe.clear()
+        }), sr.clear()
       }
 
-      function le(ee) {
-        var Me, Pe;
-        if (Ke) return;
-        if (" " === ee.key || "Enter" === ee.key) return ee.preventDefault(), void ee.currentTarget.click();
-        const Be = Array.from(null !== (Me = null === (Pe = Oe.current) || void 0 === Pe ? void 0 : Pe.querySelectorAll("[role=radio]")) && void 0 !== Me ? Me : []),
-          fe = Be.indexOf(ee.currentTarget);
-        let Ee;
-        "ArrowRight" === ee.key || "ArrowDown" === ee.key ? Ee = Be[(fe + 1) % Be.length] : "ArrowLeft" === ee.key || "ArrowUp" === ee.key ? Ee = Be[(fe - 1 + Be.length) % Be.length] : "Home" === ee.key ? Ee = Be[0] : "End" === ee.key && (Ee = Be[Be.length - 1]), Ee && (ee.preventDefault(), Ee.focus(), Ee.click())
-      }(0, Be.useEffect)((() => {
-        var ee;
-        ge > Je.current && !Ke && (Je.current = ge, null === (ee = me.current) || void 0 === ee || ee.focus())
-      }), [ge, Ke]);
-      const Ge = "self" === Ie,
-        Ve = null !== (Me = null === ne || void 0 === ne ? void 0 : ne.name) && void 0 !== Me ? Me : null,
-        ye = "error" === Ze.status ? Ze.error : null,
-        Ce = "store:giftRecipientLookupFailed" === ye;
-      return (0, ke.jsxs)("div", {
-        className: Ne()("StoreRecipientStrip", {
-          StoreRecipientStripDisabled: Ke,
-          StoreRecipientStripNoChips: !we
+      function Dr(rr) {
+        var Lr, tr;
+        if (Nr) return;
+        if (" " === rr.key || "Enter" === rr.key) return rr.preventDefault(), void rr.currentTarget.click();
+        const pr = Array.from(null !== (Lr = null === (tr = er.current) || void 0 === tr ? void 0 : tr.querySelectorAll("[role=radio]")) && void 0 !== Lr ? Lr : []),
+          sr = pr.indexOf(rr.currentTarget);
+        let Kr;
+        "ArrowRight" === rr.key || "ArrowDown" === rr.key ? Kr = pr[(sr + 1) % pr.length] : "ArrowLeft" === rr.key || "ArrowUp" === rr.key ? Kr = pr[(sr - 1 + pr.length) % pr.length] : "Home" === rr.key ? Kr = pr[0] : "End" === rr.key && (Kr = pr[pr.length - 1]), Kr && (rr.preventDefault(), Kr.focus(), Kr.click())
+      }(0, pr.useEffect)((() => {
+        var rr;
+        Sr > ir.current && !Nr && (ir.current = Sr, null === (rr = ar.current) || void 0 === rr || rr.focus())
+      }), [Sr, Nr]);
+      const Tr = "self" === gr,
+        Jr = null !== (Lr = null === ur || void 0 === ur ? void 0 : ur.name) && void 0 !== Lr ? Lr : null,
+        Wr = "error" === wr.status ? wr.error : null,
+        or = "store:giftRecipientLookupFailed" === Wr;
+      return (0, yr.jsxs)("div", {
+        className: Cr()("StoreRecipientStrip", {
+          StoreRecipientStripDisabled: Nr,
+          StoreRecipientStripNoChips: !Fr
         }),
-        children: [(0, ke.jsx)("span", {
+        children: [(0, yr.jsx)("span", {
           className: "StoreRecipientLabel",
           "aria-hidden": !0,
-          children: ie("store:buyingFor")
-        }), (0, ke.jsxs)("div", {
-          ref: Oe,
+          children: qr("store:buyingFor")
+        }), (0, yr.jsxs)("div", {
+          ref: er,
           className: "StoreRecipientRadios",
           role: "radiogroup",
-          "aria-label": ie("store:whoIsItFor"),
-          children: [(0, ke.jsxs)("div", {
+          "aria-label": qr("store:whoIsItFor"),
+          children: [(0, yr.jsxs)("div", {
             role: "radio",
             "data-pad-focusable": !0,
-            "aria-checked": Ge,
-            tabIndex: Ke || !Ge && null !== Ve ? -1 : 0,
-            className: Ne()("StoreRecipientMe", {
-              StoreRecipientChecked: Ge
+            "aria-checked": Tr,
+            tabIndex: Nr || !Tr && null !== Jr ? -1 : 0,
+            className: Cr()("StoreRecipientMe", {
+              StoreRecipientChecked: Tr
             }),
             onClick: () => {
-              Ke || Xe()
+              Nr || nr()
             },
-            onKeyDown: le,
-            children: [(0, ke.jsx)(Qe.c, {
+            onKeyDown: Dr,
+            children: [(0, yr.jsx)(br.d, {
               name: "user"
-            }), " ", ie("store:me")]
-          }), we && (0, ke.jsx)("div", {
+            }), " ", qr("store:me")]
+          }), Fr && (0, yr.jsx)("div", {
             className: "StoreRecipientChips",
-            children: Ae.map((ee => {
-              const Me = ee === ne;
-              return (0, ke.jsx)("div", {
+            children: Hr.map((rr => {
+              const Lr = rr === ur;
+              return (0, yr.jsx)("div", {
                 role: "radio",
                 "data-pad-focusable": !0,
-                "aria-checked": Me,
-                tabIndex: !Ke && Me ? 0 : -1,
-                title: ee.name,
-                className: Ne()("StoreRecipientChip", {
-                  StoreRecipientChecked: Me
+                "aria-checked": Lr,
+                tabIndex: !Nr && Lr ? 0 : -1,
+                title: rr.name,
+                className: Cr()("StoreRecipientChip", {
+                  StoreRecipientChecked: Lr
                 }),
                 onClick: () => {
-                  Ke || function(ee) {
-                    "gift" !== Ie && (0, nM.reportAnalyticsClick)({
+                  Nr || function(rr) {
+                    "gift" !== gr && (0, uL.reportAnalyticsClick)({
                       id: "store.mode",
                       value: "gift"
-                    }), fe.choose(ee.name, ee.kind)
-                  }(ee)
+                    }), sr.choose(rr.name, rr.kind)
+                  }(rr)
                 },
-                onKeyDown: le,
-                children: (0, ke.jsx)(Sg.f, {
-                  playerSocialPreview: Ig(ee, Me ? Se : null),
+                onKeyDown: Dr,
+                children: (0, yr.jsx)(cS.i, {
+                  playerSocialPreview: fS(rr, Lr ? xr : null),
                   opensProfileCard: !1,
-                  isFriend: null !== ee.friend,
+                  isFriend: null !== rr.friend,
                   hideFriendBadge: !0,
-                  showLocation: null !== ee.friend,
-                  status: null === ee.friend ? null : void 0,
-                  trailing: Me ? (0, ke.jsx)(Dg, {
-                    pending: "pending" === Ze.status
+                  showLocation: null !== rr.friend,
+                  status: null === rr.friend ? null : void 0,
+                  trailing: Lr ? (0, yr.jsx)(uS, {
+                    pending: "pending" === wr.status
                   }) : void 0
                 })
-              }, ee.name)
+              }, rr.name)
             }))
           })]
-        }), (0, ke.jsxs)("div", {
-          className: Ne()("StoreRecipientSearch", {
-            StoreRecipientChecked: ae,
-            StoreRecipientSearchPulse: ge > 0 && !ae,
-            StoreRecipientSearchError: null !== ye && !Ce
+        }), (0, yr.jsxs)("div", {
+          className: Cr()("StoreRecipientSearch", {
+            StoreRecipientChecked: Er,
+            StoreRecipientSearchPulse: Sr > 0 && !Er,
+            StoreRecipientSearchError: null !== Wr && !or
           }),
           onClick: () => {
-            var ee;
-            null === (ee = me.current) || void 0 === ee || ee.focus()
+            var rr;
+            null === (rr = ar.current) || void 0 === rr || rr.focus()
           },
-          children: [ae && "found" === Ze.status && Se && (0, ke.jsx)(rg, {
-            cosmetics: Se
-          }), !(ae && "found" === Ze.status && Se) && (0, ke.jsx)(Qe.c, {
+          children: [Er && "found" === wr.status && xr && (0, yr.jsx)(lS, {
+            cosmetics: xr
+          }), !(Er && "found" === wr.status && xr) && (0, yr.jsx)(br.d, {
             name: "magnifying-glass",
             className: "StoreRecipientSearchIcon"
-          }), (0, ke.jsx)(ve.d, {
+          }), (0, yr.jsx)(fr.b, {
             className: "StoreRecipientSearchInput",
-            domRef: me,
-            placeholderText: ie("store:searchName"),
-            defaultValue: oe,
-            maxLength: Le.f,
-            onValueChange: function(ee) {
-              "gift" !== Ie && ee.trim() && (0, nM.reportAnalyticsClick)({
+            domRef: ar,
+            placeholderText: qr("store:searchName"),
+            defaultValue: Yr,
+            maxLength: Pr.f,
+            onValueChange: function(rr) {
+              "gift" !== gr && rr.trim() && (0, uL.reportAnalyticsClick)({
                 id: "store.mode",
                 value: "gift"
-              }), fe.type(ee)
+              }), sr.type(rr)
             },
             onEnter: () => {
-              var ee;
-              const Me = null === (ee = me.current) || void 0 === ee ? void 0 : ee.value.trim();
-              Me && fe.choose(Me, "typed")
+              var rr;
+              const Lr = null === (rr = ar.current) || void 0 === rr ? void 0 : rr.value.trim();
+              Lr && sr.choose(Lr, "typed")
             },
             blurOnEnter: !0
-          }), ae && (0, ke.jsx)(Dg, {
-            pending: "pending" === Ze.status
-          }), ae && (0, ke.jsx)("div", {
-            ...(0, Ue.ab)({
-              disabled: Ke
+          }), Er && (0, yr.jsx)(uS, {
+            pending: "pending" === wr.status
+          }), Er && (0, yr.jsx)("div", {
+            ...(0, Rr.P)({
+              disabled: Nr
             }),
-            "aria-label": ie("store:clearRecipient"),
-            title: ie("store:clearRecipient"),
+            "aria-label": qr("store:clearRecipient"),
+            title: qr("store:clearRecipient"),
             className: "StoreRecipientClear",
-            onClick: ee => {
-              ee.stopPropagation(), Ke || Xe()
+            onClick: rr => {
+              rr.stopPropagation(), Nr || nr()
             },
-            children: (0, ke.jsx)(Qe.c, {
+            children: (0, yr.jsx)(br.d, {
               name: "xmark"
             })
           })]
-        }, ge), ye && (0, ke.jsx)("div", {
-          className: Ne()("StoreRecipientPopover", {
-            StoreRecipientPopoverSoft: Ce
+        }, Sr), Wr && (0, yr.jsx)("div", {
+          className: Cr()("StoreRecipientPopover", {
+            StoreRecipientPopoverSoft: or
           }),
           role: "status",
-          children: ie(ye)
+          children: qr(Wr)
         })]
       })
     }
-    var vg = Pe(7744),
-      ng = Pe(1824),
-      Ag = Pe(5053),
-      ag = Pe(4550),
-      og = Pe(36176),
-      wg = Pe(5074),
-      Jg = Pe(3832),
-      Xg = Pe(7748);
+    var ES = tr(7827),
+      YS = tr(1789),
+      FS = tr(5166),
+      iS = tr(4653),
+      nS = tr(35995),
+      DS = tr(5192),
+      TS = tr(3955),
+      JS = tr(7832);
 
-    function lg(ee) {
-      var Me, Pe;
+    function WS(rr) {
+      var Lr, tr;
       let {
-        wearer: fe,
-        active: Ee,
-        glow: Qe = !0,
-        turnable: ge = !1,
-        className: Ue
-      } = ee;
+        wearer: sr,
+        active: Kr,
+        glow: br = !0,
+        turnable: Sr = !1,
+        className: Rr
+      } = rr;
       const {
-        t: Ke
-      } = (0, Fe.A)(), ie = (0, Be.useRef)(null), [de] = (0, Be.useState)(mg.d), [me] = (0, Be.useState)(Xg.b), Oe = function(ee) {
-        const [Me, Pe] = (0, Be.useState)(!1);
-        return (0, Be.useEffect)((() => {
-          const Me = new IntersectionObserver((ee => {
-            Pe(ee[ee.length - 1].isIntersecting)
+        t: Nr
+      } = (0, kr.z)(), qr = (0, pr.useRef)(null), [Br] = (0, pr.useState)(vS.h), [ar] = (0, pr.useState)(JS.c), er = function(rr) {
+        const [Lr, tr] = (0, pr.useState)(!1);
+        return (0, pr.useEffect)((() => {
+          const Lr = new IntersectionObserver((rr => {
+            tr(rr[rr.length - 1].isIntersecting)
           }));
-          return Me.observe(ee.current), () => {
-            Me.disconnect()
+          return Lr.observe(rr.current), () => {
+            Lr.disconnect()
           }
-        }), [ee]), Me
-      }(ie), Re = (0, wg.g)("storeRank"), ue = null !== (Me = fe.name) && void 0 !== Me ? Me : Ke(fe.gift ? "store:hyperWearerFriend" : "store:hyperWearerYou"), Ze = null !== (Pe = fe.cosmetics) && void 0 !== Pe ? Pe : {}, Se = `${ue}|${JSON.stringify(Ze)}`, re = Ee && Oe && !de && !Re, [Ie, De] = (0, Be.useState)(null);
-      re || null === Ie || De(null);
-      const be = re && Ie === Se;
-      return (0, ke.jsxs)("div", {
-        ref: ie,
-        className: Ne()("HyperRankStage", Ue, {
-          HyperRankStageDrawn: be
+        }), [rr]), Lr
+      }(qr), Zr = (0, DS.e)("storeRank"), vr = null !== (Lr = sr.name) && void 0 !== Lr ? Lr : Nr(sr.gift ? "store:hyperWearerFriend" : "store:hyperWearerYou"), wr = null !== (tr = sr.cosmetics) && void 0 !== tr ? tr : {}, xr = `${vr}|${JSON.stringify(wr)}`, jr = Kr && er && !Br && !Zr, [gr, cr] = (0, pr.useState)(null);
+      jr || null === gr || cr(null);
+      const lr = jr && gr === xr;
+      return (0, yr.jsxs)("div", {
+        ref: qr,
+        className: Cr()("HyperRankStage", Rr, {
+          HyperRankStageDrawn: lr
         }),
-        children: [Qe && (0, ke.jsx)("div", {
+        children: [br && (0, yr.jsx)("div", {
           className: "HyperRankStageGlow"
-        }), (0, ke.jsx)(aQ.c, {
+        }), (0, yr.jsx)(Fb.c, {
           className: "HyperRankStageStandIn"
-        }), re && (0, ke.jsx)(Gg, {
-          name: ue,
-          cosmetics: Ze,
-          tryOn: me,
-          turnable: ge,
+        }), jr && (0, yr.jsx)(PS, {
+          name: vr,
+          cosmetics: wr,
+          tryOn: ar,
+          turnable: Sr,
           onDrawn: () => {
-            De(Se)
+            cr(xr)
           }
-        }, Se), (0, ke.jsx)("div", {
+        }, xr), (0, yr.jsx)("div", {
           className: "HyperRankStageFloor"
         })]
       })
     }
 
-    function Gg(ee) {
+    function PS(rr) {
       let {
-        name: Me,
-        cosmetics: Pe,
-        tryOn: fe,
-        turnable: Ee,
-        onDrawn: Qe
-      } = ee;
-      const Fe = (0, Be.useRef)(null),
-        ge = (0, Be.useRef)(0),
-        Ue = (0, Be.useRef)(null),
-        Ke = (0, Be.useMemo)((() => {
-          var ee;
+        name: Lr,
+        cosmetics: tr,
+        tryOn: sr,
+        turnable: Kr,
+        onDrawn: br
+      } = rr;
+      const kr = (0, pr.useRef)(null),
+        Sr = (0, pr.useRef)(0),
+        Rr = (0, pr.useRef)(null),
+        Nr = (0, pr.useMemo)((() => {
+          var rr;
           return {
-            name: Me,
-            ranks: [xe.f.rank],
-            nameColour: null !== (ee = Pe.nameColour) && void 0 !== ee ? ee : ug.c
+            name: Lr,
+            ranks: [Ir.f.rank],
+            nameColour: null !== (rr = tr.nameColour) && void 0 !== rr ? rr : jS.e
           }
-        }), [Me, Pe.nameColour]),
-        ie = ee => {
-          var Me;
-          (null === (Me = Ue.current) || void 0 === Me ? void 0 : Me.pointerId) === ee.pointerId && (Ue.current = null)
+        }), [Lr, tr.nameColour]),
+        qr = rr => {
+          var Lr;
+          (null === (Lr = Rr.current) || void 0 === Lr ? void 0 : Lr.pointerId) === rr.pointerId && (Rr.current = null)
         },
-        de = Ee ? {
-          onPointerDown: ee => {
-            0 === ee.button && (Ue.current = {
-              pointerId: ee.pointerId,
-              x: ee.clientX
-            }, ee.currentTarget.setPointerCapture(ee.pointerId))
+        Br = Kr ? {
+          onPointerDown: rr => {
+            0 === rr.button && (Rr.current = {
+              pointerId: rr.pointerId,
+              x: rr.clientX
+            }, rr.currentTarget.setPointerCapture(rr.pointerId))
           },
-          onPointerMove: ee => {
-            var Me;
-            const Pe = Ue.current;
-            (null === Pe || void 0 === Pe ? void 0 : Pe.pointerId) === ee.pointerId && (ge.current -= (ee.clientX - Pe.x) * og.c, Pe.x = ee.clientX, null === (Me = Fe.current) || void 0 === Me || Me.turnCamera(ge.current))
+          onPointerMove: rr => {
+            var Lr;
+            const tr = Rr.current;
+            (null === tr || void 0 === tr ? void 0 : tr.pointerId) === rr.pointerId && (Sr.current -= (rr.clientX - tr.x) * nS.b, tr.x = rr.clientX, null === (Lr = kr.current) || void 0 === Lr || Lr.turnCamera(Sr.current))
           },
-          onPointerUp: ie,
-          onPointerCancel: ie
+          onPointerUp: qr,
+          onPointerCancel: qr
         } : {};
-      return (0, ke.jsx)("div", {
-        className: Ne()("HyperRankStageLive", {
-          HyperRankStageTurnable: Ee
+      return (0, yr.jsx)("div", {
+        className: Cr()("HyperRankStageLive", {
+          HyperRankStageTurnable: Kr
         }),
-        ...de,
-        children: (0, ke.jsx)(Be.Suspense, {
+        ...Br,
+        children: (0, yr.jsx)(pr.Suspense, {
           fallback: null,
-          children: (0, ke.jsx)(Jg.b, {
-            ref: Fe,
+          children: (0, yr.jsx)(TS.b, {
+            ref: kr,
             owner: "storeRank",
             framing: "showcase",
-            forcedCosmetics: fe,
-            nametag: Ke,
+            forcedCosmetics: sr,
+            nametag: Nr,
             onReady: () => {
-              var ee;
-              null === (ee = Fe.current) || void 0 === ee || ee.setAllCosmetics(Pe)
+              var rr;
+              null === (rr = kr.current) || void 0 === rr || rr.setAllCosmetics(tr)
             },
-            onDrawn: Qe
+            onDrawn: br
           })
         })
       })
     }
 
-    function Vg(ee) {
+    function oS(rr) {
       let {
-        wearer: Me
-      } = ee;
-      return (0, ke.jsx)(lg, {
+        wearer: Lr
+      } = rr;
+      return (0, yr.jsx)(WS, {
         className: "HyperRankShowcase",
-        wearer: Me,
+        wearer: Lr,
         active: !0,
         glow: !1,
         turnable: !0
       })
     }
-    var yg = Pe(7736),
-      Lg = Pe(3206);
-    const Cg = Pe.p + "static/media/superRankPreviewPoster.e64783181b692cc31e08.webp";
+    var OS = tr(7820),
+      AS = tr(3247);
+    const dS = tr.p + "static/media/superRankPreviewPoster.e64783181b692cc31e08.webp";
 
-    function Wg() {
-      (0, Lg.g)(Cg, {
+    function IS() {
+      (0, AS.g)(dS, {
         lowPriority: !1
       })
     }
 
-    function Yg() {
+    function XS() {
       const {
-        t: ee
-      } = (0, Fe.A)(), [Me, Pe] = (0, Be.useState)("starting"), fe = (0, Be.useRef)(null), Ee = (0, mP.b)(), Ne = (0, Be.useRef)(null), ge = (0, Be.useCallback)((() => {
-        const ee = fe.current;
-        null !== ee.error && ee.load();
-        const Me = ee.play();
-        Ne.current = Me, Me.catch((ee => {
-          (0, Ag.b)("Failed to play Super Rank video", ee), Ee.current && Ne.current === Me && Pe("failed")
+        t: rr
+      } = (0, kr.z)(), [Lr, tr] = (0, pr.useState)("starting"), sr = (0, pr.useRef)(null), Kr = (0, et.d)(), Cr = (0, pr.useRef)(null), Sr = (0, pr.useCallback)((() => {
+        const rr = sr.current;
+        null !== rr.error && rr.load();
+        const Lr = rr.play();
+        Cr.current = Lr, Lr.catch((rr => {
+          (0, FS.c)("Failed to play Super Rank video", rr), Kr.current && Cr.current === Lr && tr("failed")
         }))
-      }), [Ee]);
-      return (0, Be.useEffect)((() => {
-        const ee = fe.current;
-        let Me;
+      }), [Kr]);
+      return (0, pr.useEffect)((() => {
+        const rr = sr.current;
+        let Lr;
 
-        function Pe() {
-          clearTimeout(Me), Me = setTimeout(ge, 3e3)
+        function tr() {
+          clearTimeout(Lr), Lr = setTimeout(Sr, 3e3)
         }
-        return ge(), ee.addEventListener("ended", Pe), () => {
-          clearTimeout(Me), ee.removeEventListener("ended", Pe)
+        return Sr(), rr.addEventListener("ended", tr), () => {
+          clearTimeout(Lr), rr.removeEventListener("ended", tr)
         }
-      }), [ge]), (0, ke.jsxs)("div", {
+      }), [Sr]), (0, yr.jsxs)("div", {
         className: "StoreSuperRankVideo",
-        children: [(0, ke.jsx)("video", {
-          ref: fe,
-          src: `${LM.clientSideServerUrls.staticUrl}/videos/SuperRankPreview.mp4`,
-          poster: Cg,
+        children: [(0, yr.jsx)("video", {
+          ref: sr,
+          src: `${PL.clientSideServerUrls.staticUrl}/videos/SuperRankPreview.mp4`,
+          poster: dS,
           muted: !0,
           playsInline: !0,
-          controls: "playing" === Me,
+          controls: "playing" === Lr,
           onPlaying: () => {
-            Pe("playing")
+            tr("playing")
           },
           onError: () => {
-            Pe("failed")
+            tr("failed")
           }
-        }), ("failed" === Me || "loading" === Me) && (0, ke.jsx)("div", {
+        }), ("failed" === Lr || "loading" === Lr) && (0, yr.jsx)("div", {
           className: "StoreSuperRankPlay",
-          children: (0, ke.jsx)(Ue.h, {
-            ariaLabel: ee("general:play"),
-            loading: "loading" === Me,
+          children: (0, yr.jsx)(Rr.d, {
+            ariaLabel: rr("general:play"),
+            loading: "loading" === Lr,
             onClick: () => {
-              Pe("loading"), ge()
+              tr("loading"), Sr()
             },
             touchPressOn: "pointerup",
-            children: (0, ke.jsx)(Qe.c, {
+            children: (0, yr.jsx)(br.d, {
               name: "play"
             })
           })
@@ -8821,266 +8821,266 @@ export const modules = {
       })
     }
 
-    function Tg(ee) {
+    function MS(rr) {
       let {
-        tierId: Me,
-        wearer: Pe,
-        onBack: Be,
-        cta: fe,
-        recipient: Ee,
-        afterCta: Qe
-      } = ee;
+        tierId: Lr,
+        wearer: tr,
+        onBack: pr,
+        cta: sr,
+        recipient: Kr,
+        afterCta: br
+      } = rr;
       const {
-        t: ge
-      } = (0, Fe.A)(), Ke = "hyper" === (0, He.l)(Me).look;
-      return (0, ke.jsxs)("div", {
-        className: Ne()("StoreSuperRankDetail", {
-          StoreHyperRankDetail: Ke
+        t: Sr
+      } = (0, kr.z)(), Nr = "hyper" === (0, Xr.l)(Lr).look;
+      return (0, yr.jsxs)("div", {
+        className: Cr()("StoreSuperRankDetail", {
+          StoreHyperRankDetail: Nr
         }),
-        children: [(0, ke.jsxs)("div", {
+        children: [(0, yr.jsxs)("div", {
           className: "StoreDetailHeader",
-          children: [(0, ke.jsx)(Ue.e, {
+          children: [(0, yr.jsx)(Rr.b, {
             className: "StoreDetailBackButton",
-            onClick: Be,
+            onClick: pr,
             padBack: !0,
-            children: ge("general:back")
-          }), (0, ke.jsx)("div", {
+            children: Sr("general:back")
+          }), (0, yr.jsx)("div", {
             className: "StoreTileTitle StoreSuperRankTitle",
-            children: (0, ke.jsx)(He.d, {
-              tierId: Me
+            children: (0, yr.jsx)(Xr.e, {
+              tierId: Lr
             })
-          }), Ee]
-        }), (0, ke.jsxs)("div", {
+          }), Kr]
+        }), (0, yr.jsxs)("div", {
           className: "StoreSuperRankDetailBody",
-          children: [Ke && (0, ke.jsx)(Vg, {
-            wearer: Pe
-          }), !Ke && (0, ke.jsx)(Yg, {}), (0, ke.jsxs)("div", {
+          children: [Nr && (0, yr.jsx)(oS, {
+            wearer: tr
+          }), !Nr && (0, yr.jsx)(XS, {}), (0, yr.jsxs)("div", {
             className: "StoreSuperRankDetailSide",
-            children: [Ke && (0, ke.jsx)(yg.e, {}), !Ke && (0, ke.jsx)("div", {
+            children: [Nr && (0, yr.jsx)(OS.c, {}), !Nr && (0, yr.jsx)("div", {
               className: "StoreSuperRankDetailTable",
-              children: (0, ke.jsx)(ag.c, {
-                tierId: Me
+              children: (0, yr.jsx)(iS.b, {
+                tierId: Lr
               })
-            }), (0, ke.jsxs)("div", {
+            }), (0, yr.jsxs)("div", {
               className: "StoreTileActions",
-              children: [fe, Qe]
+              children: [sr, br]
             })]
           })]
         })]
       })
     }
-    var xg = Pe(36192);
+    var hS = tr(36005);
 
-    function Hg() {
+    function mS() {
       const {
-        t: ee
-      } = (0, Fe.A)();
-      return (0, ke.jsxs)("ul", {
+        t: rr
+      } = (0, kr.z)();
+      return (0, yr.jsxs)("ul", {
         className: "StorePerks",
-        children: [(0, ke.jsxs)("li", {
-          children: [(0, ke.jsx)(Qe.c, {
+        children: [(0, yr.jsxs)("li", {
+          children: [(0, yr.jsx)(br.d, {
             name: "check"
-          }), (0, ke.jsx)(vg.f, {
-            text: ee("store:colourfulNames")
+          }), (0, yr.jsx)(ES.e, {
+            text: rr("store:colourfulNames")
           })]
-        }), (0, ke.jsxs)("li", {
-          children: [(0, ke.jsx)(Qe.c, {
+        }), (0, yr.jsxs)("li", {
+          children: [(0, yr.jsx)(br.d, {
             name: "check"
-          }), ee("store:perkCapes")]
-        }), (0, ke.jsxs)("li", {
-          children: [(0, ke.jsx)(Qe.c, {
+          }), rr("store:perkCapes")]
+        }), (0, yr.jsxs)("li", {
+          children: [(0, yr.jsx)(br.d, {
             name: "check"
-          }), ee("store:perkNoAdverts")]
-        }), (0, ke.jsxs)("li", {
-          children: [(0, ke.jsx)(Qe.c, {
+          }), rr("store:perkNoAdverts")]
+        }), (0, yr.jsxs)("li", {
+          children: [(0, yr.jsx)(br.d, {
             name: "check"
-          }), ee("store:perkFriends", {
-            count: (0, bM.e)(["super"])
+          }), rr("store:perkFriends", {
+            count: (0, lL.b)(["super"])
           })]
         })]
       })
     }
 
-    function qg(ee, Me) {
-      return 1 === Me ? ee("store:oneDayLeft") : ee("store:daysLeft", {
-        days: Me
+    function GS(rr, Lr) {
+      return 1 === Lr ? rr("store:oneDayLeft") : rr("store:daysLeft", {
+        days: Lr
       })
     }
 
-    function zg(ee) {
+    function QS(rr) {
       let {
-        daysLeft: Me,
-        totalDays: Pe,
-        urgent: Be
-      } = ee;
+        daysLeft: Lr,
+        totalDays: tr,
+        urgent: pr
+      } = rr;
       const {
-        t: fe
-      } = (0, Fe.A)(), Ee = Pe > 0 ? Math.min(1, Math.max(.03, Me / Pe)) : 1;
-      return (0, ke.jsxs)("div", {
-        className: Ne()("StoreSuperRankMeterArea", {
-          StoreSuperRankMeterUrgent: Be
+        t: sr
+      } = (0, kr.z)(), Kr = tr > 0 ? Math.min(1, Math.max(.03, Lr / tr)) : 1;
+      return (0, yr.jsxs)("div", {
+        className: Cr()("StoreSuperRankMeterArea", {
+          StoreSuperRankMeterUrgent: pr
         }),
-        children: [(0, ke.jsx)("span", {
+        children: [(0, yr.jsx)("span", {
           className: "StoreSuperRankDaysLeft",
-          children: qg(fe, Me)
-        }), (0, ke.jsx)("div", {
+          children: GS(sr, Lr)
+        }), (0, yr.jsx)("div", {
           className: "StoreSuperRankMeter",
-          children: (0, ke.jsx)("i", {
+          children: (0, yr.jsx)("i", {
             style: {
-              width: 100 * Ee + "%"
+              width: 100 * Kr + "%"
             }
           })
         })]
       })
     }
 
-    function pg(ee) {
-      var Me;
+    function VS(rr) {
+      var Lr;
       let {
-        state: Pe,
-        urgent: fe,
-        daysLeft: Ee,
-        totalDays: Qe,
-        recipientHasSuperRank: ge,
-        busy: Ue,
-        highlight: Ke,
-        onOpen: ie,
-        onAct: de,
-        onNeedRecipient: me,
-        onLogin: Oe,
-        wearer: Re,
-        live: ue
-      } = ee;
+        state: tr,
+        urgent: sr,
+        daysLeft: Kr,
+        totalDays: br,
+        recipientHasSuperRank: Sr,
+        busy: Rr,
+        highlight: Nr,
+        onOpen: qr,
+        onAct: Br,
+        onNeedRecipient: ar,
+        onLogin: er,
+        wearer: Zr,
+        live: vr
+      } = rr;
       const {
-        t: Ze
-      } = (0, Fe.A)(), Se = Date.now(), Ie = (0, He.s)(Se), De = "hyper" === Ie.look, be = De ? void 0 : Wg, ve = (0, vg.l)(Pe), ne = (0, He.t)(Se), {
-        days: Ae
-      } = ne.product, ae = Ze("store:recipientHasSuperRank", {
-        giftDays: Ae
-      }), oe = null === (Me = IM("subscribed" === Pe)) || void 0 === Me ? void 0 : Me.text, we = De && !ve && "subscribed" !== Pe && "pending" !== Pe && (0, je.subscriptionsSold)() && !(0, re.isMobileApp)(), [Je, Xe] = (0, Be.useState)(!0);
-      return (0, ke.jsxs)("div", {
-        className: Ne()("StoreTile StoreSuperRankTile", {
-          StoreTileGift: ve,
-          StoreSuperRankTileUrgent: "recharge" === Pe && fe,
-          StoreSuperRankTileWithChip: ge,
-          StoreSuperRankTileGiftReady: "gift" === Pe,
-          StoreHyperRankTile: De
+        t: wr
+      } = (0, kr.z)(), xr = Date.now(), gr = (0, Xr.t)(xr), cr = "hyper" === gr.look, lr = cr ? void 0 : IS, fr = (0, ES.m)(tr), ur = (0, Xr.x)(xr), {
+        days: Hr
+      } = ur.product, Er = wr("store:recipientHasSuperRank", {
+        giftDays: Hr
+      }), Yr = null === (Lr = gL("subscribed" === tr)) || void 0 === Lr ? void 0 : Lr.text, Fr = cr && !fr && "subscribed" !== tr && "pending" !== tr && (0, Qr.subscriptionsSold)() && !(0, jr.isMobileApp)(), [ir, nr] = (0, pr.useState)(!0);
+      return (0, yr.jsxs)("div", {
+        className: Cr()("StoreTile StoreSuperRankTile", {
+          StoreTileGift: fr,
+          StoreSuperRankTileUrgent: "recharge" === tr && sr,
+          StoreSuperRankTileWithChip: Sr,
+          StoreSuperRankTileGiftReady: "gift" === tr,
+          StoreHyperRankTile: cr
         }),
-        ...(0, vg.i)(Ze(Ie.nameKey)),
+        ...(0, ES.j)(wr(gr.nameKey)),
         "data-store-item": "superRank",
-        onPointerEnter: be,
-        onFocus: be,
-        onClick: ie,
-        children: [De && (0, ke.jsx)(lg, {
+        onPointerEnter: lr,
+        onFocus: lr,
+        onClick: qr,
+        children: [cr && (0, yr.jsx)(WS, {
           className: "StoreHyperRankTileStage",
-          wearer: Re,
-          active: ue
-        }), !De && (0, ke.jsx)("div", {
+          wearer: Zr,
+          active: vr
+        }), !cr && (0, yr.jsx)("div", {
           className: "StoreSuperRankArt",
           style: {
-            backgroundImage: `url(${Ie.artUrl})`
+            backgroundImage: `url(${gr.artUrl})`
           }
-        }), ve && (0, ke.jsx)("div", {
+        }), fr && (0, yr.jsx)("div", {
           className: "StoreGiftRibbon"
-        }), (0, ke.jsxs)("div", {
+        }), (0, yr.jsxs)("div", {
           className: "StoreTileContent",
-          children: [ge && (0, ke.jsx)("span", {
+          children: [Sr && (0, yr.jsx)("span", {
             className: "StoreChip StoreChipGift",
-            title: ae,
-            children: ae
-          }), (0, ke.jsx)("div", {
+            title: Er,
+            children: Er
+          }), (0, yr.jsx)("div", {
             className: "StoreTileTitle StoreSuperRankTitle",
-            children: (0, ke.jsx)(He.d, {
-              tierId: (0, qe.h)(Se).id
+            children: (0, yr.jsx)(Xr.e, {
+              tierId: (0, Mr.k)(xr).id
             })
-          }), ve && (0, ke.jsx)("div", {
+          }), fr && (0, yr.jsx)("div", {
             className: "StoreTilePitch",
-            children: Ze("store:giftPitch", {
-              days: Ae
+            children: wr("store:giftPitch", {
+              days: Hr
             })
-          }), "recharge" === Pe && (0, ke.jsx)(zg, {
-            daysLeft: Ee,
-            totalDays: Qe,
-            urgent: fe
-          }), oe && (0, ke.jsx)("div", {
+          }), "recharge" === tr && (0, yr.jsx)(QS, {
+            daysLeft: Kr,
+            totalDays: br,
+            urgent: sr
+          }), Yr && (0, yr.jsx)("div", {
             className: "StoreSuperRankMeterArea",
-            children: (0, ke.jsx)("span", {
+            children: (0, yr.jsx)("span", {
               className: "StoreSuperRankDaysLeft",
-              children: oe
+              children: Yr
             })
-          }), De && (0, ke.jsx)(yg.h, {}), !De && (0, ke.jsx)(Hg, {}), (0, ke.jsxs)("div", {
+          }), cr && (0, yr.jsx)(OS.g, {}), !cr && (0, yr.jsx)(mS, {}), (0, yr.jsxs)("div", {
             className: "StoreTileActions",
-            children: [we && (0, ke.jsx)(xg.e, {
-              onOfferedChange: Xe
-            }), (0, ng.k)(ne.product.tierId, Se) && (0, ke.jsx)(vg.h, {
-              state: Pe,
+            children: [Fr && (0, yr.jsx)(hS.d, {
+              onOfferedChange: nr
+            }), (0, YS.i)(ur.product.tierId, xr) && (0, yr.jsx)(ES.h, {
+              state: tr,
               item: "superRank",
-              price: ne.price,
-              busy: Ue,
-              highlight: Ke,
-              secondary: we && Je,
-              onAct: de,
-              onNeedRecipient: me,
-              onLogin: Oe
-            }), "needsRecipient" === Pe && (0, ke.jsx)("span", {
+              price: ur.price,
+              busy: Rr,
+              highlight: Nr,
+              secondary: Fr && ir,
+              onAct: Br,
+              onNeedRecipient: ar,
+              onLogin: er
+            }), "needsRecipient" === tr && (0, yr.jsx)("span", {
               className: "StoreTileNote StoreTileNoteGift",
-              children: Ze("store:pickRecipientFirst")
-            }), "recharge" === Pe && fe && (0, ke.jsx)("span", {
+              children: wr("store:pickRecipientFirst")
+            }), "recharge" === tr && sr && (0, yr.jsx)("span", {
               className: "StoreTileNote StoreSuperRankEnding",
-              children: 1 === Ee ? Ze("store:endsInOneDay") : Ze("store:endsInDays", {
-                days: Ee
+              children: 1 === Kr ? wr("store:endsInOneDay") : wr("store:endsInDays", {
+                days: Kr
               })
             })]
           })]
         })]
       })
     }
-    var cg = Pe(1809),
-      jg = Pe(1712),
-      sg = Pe(5159),
-      hg = Pe(5044);
+    var zS = tr(1771),
+      US = tr(1690),
+      rR = tr(5281),
+      LR = tr(5159);
 
-    function tg() {
-      return (0, ke.jsx)("span", {
+    function tR() {
+      return (0, yr.jsx)("span", {
         className: "NewBadge",
         children: "NEW"
       })
     }
-    var eU = Pe(1602),
-      MU = Pe(1820),
-      PU = Pe(36198);
+    var pR = tr(1580),
+      sR = tr(1781),
+      KR = tr(36010);
 
-    function BU(ee) {
+    function CR(rr) {
       let {
-        character: Me,
-        drawn: Pe,
-        onDrawn: fe
-      } = ee;
-      const Ee = (0, Be.useRef)(null),
-        Qe = (0, PU.g)(Me);
-      return (0, ke.jsx)("div", {
-        className: Ne()("StoreCharacterLive", {
-          StoreCharacterLiveDrawn: Pe
+        character: Lr,
+        drawn: tr,
+        onDrawn: sr
+      } = rr;
+      const Kr = (0, pr.useRef)(null),
+        br = (0, KR.g)(Lr);
+      return (0, yr.jsx)("div", {
+        className: Cr()("StoreCharacterLive", {
+          StoreCharacterLiveDrawn: tr
         }),
-        children: (0, ke.jsx)(Be.Suspense, {
+        children: (0, yr.jsx)(pr.Suspense, {
           fallback: null,
-          children: (0, ke.jsx)(Jg.b, {
-            ref: Ee,
+          children: (0, yr.jsx)(TS.b, {
+            ref: Kr,
             framing: "store",
-            turntableFromYaw: Pe ? Qe.yaw : null,
+            turntableFromYaw: tr ? br.yaw : null,
             onReady: () => {
-              var ee, Pe;
-              null === (ee = Ee.current) || void 0 === ee || ee.setOrbit(Qe), null === (Pe = Ee.current) || void 0 === Pe || Pe.setAllCosmetics(MU.e[Me].cosmetics)
+              var rr, tr;
+              null === (rr = Kr.current) || void 0 === rr || rr.setOrbit(br), null === (tr = Kr.current) || void 0 === tr || tr.setAllCosmetics(sR.b[Lr].cosmetics)
             },
-            onDrawn: fe
+            onDrawn: sr
           })
         })
       })
     }
-    var fU = Pe(4526),
-      EU = Pe(4470),
-      NU = Pe(4478);
-    const QU = {
+    var bR = tr(4630),
+      kR = tr(4586),
+      SR = tr(4590);
+    const RR = {
         common: "StoreCharacterCardCommon",
         uncommon: "StoreCharacterCardUncommon",
         rare: "StoreCharacterCardRare",
@@ -9088,311 +9088,311 @@ export const modules = {
         legendary: "StoreCharacterCardLegendary",
         mythic: "StoreCharacterCardMythic"
       },
-      FU = new Set(["seasonPass1SnowmanSet", "seasonPass1JollySweater"]);
+      NR = new Set(["seasonPass1SnowmanSet", "seasonPass1JollySweater"]);
 
-    function gU(ee) {
-      var Me;
+    function yR(rr) {
+      var Lr;
       let {
-        tile: Pe,
-        design: fe,
-        seasonPass: Ee,
-        canGoLive: ge,
-        live: Ue,
-        busy: Ke,
-        highlight: ie,
-        onLiveStart: de,
-        onLiveEnd: me,
-        onOpen: Oe,
-        onAct: Re,
-        onNeedRecipient: ue,
-        onLogin: Ze
-      } = ee;
+        tile: tr,
+        design: sr,
+        seasonPass: Kr,
+        canGoLive: Sr,
+        live: Rr,
+        busy: Nr,
+        highlight: qr,
+        onLiveStart: Br,
+        onLiveEnd: ar,
+        onOpen: er,
+        onAct: Zr,
+        onNeedRecipient: vr,
+        onLogin: wr
+      } = rr;
       const {
-        t: Se
-      } = (0, Fe.A)(), {
-        pack: re,
-        state: Ie
-      } = Pe, De = jF.e[re], be = (0, jF.h)(re), ve = (0, Rg.o)(re), ne = fg.j[ve], Ae = FU.has(ve), {
-        tier: ae
-      } = De, oe = (0, NU.g)(re), we = "legendary" === ae || "mythic" === ae, Je = (0, Be.useRef)(null);
-      (0, eU.d)(Je, "epic" === ae || we || Ae);
-      const [Xe, le] = (0, Be.useState)(!1);
-      return !Ue && Xe && le(!1), (0, ke.jsxs)("div", {
-        ref: Je,
-        className: Ne()("StoreCharacterCard", `StoreCharacterCard${fe}`, QU[ae], {
-          StoreCharacterCardOwned: "owned" === Ie || "recipientOwns" === Ie,
-          StoreCharacterCardGift: (0, vg.l)(Ie),
-          StoreCharacterCardItem: void 0 === be
+        t: xr
+      } = (0, kr.z)(), {
+        pack: jr,
+        state: gr
+      } = tr, cr = Uk.b[jr], lr = (0, Uk.c)(jr), fr = (0, xS.l)(jr), ur = bS.j[fr], Hr = NR.has(fr), {
+        tier: Er
+      } = cr, Yr = (0, SR.i)(jr), Fr = "legendary" === Er || "mythic" === Er, ir = (0, pr.useRef)(null);
+      (0, pR.b)(ir, "epic" === Er || Fr || Hr);
+      const [nr, Dr] = (0, pr.useState)(!1);
+      return !Rr && nr && Dr(!1), (0, yr.jsxs)("div", {
+        ref: ir,
+        className: Cr()("StoreCharacterCard", `StoreCharacterCard${sr}`, RR[Er], {
+          StoreCharacterCardOwned: "owned" === gr || "recipientOwns" === gr,
+          StoreCharacterCardGift: (0, ES.m)(gr),
+          StoreCharacterCardItem: void 0 === lr
         }),
-        onPointerMove: ee => {
-          "mouse" !== ee.pointerType || 0 === ee.movementX && 0 === ee.movementY || !ge || Ue || void 0 === be || de()
+        onPointerMove: rr => {
+          "mouse" !== rr.pointerType || 0 === rr.movementX && 0 === rr.movementY || !Sr || Rr || void 0 === lr || Br()
         },
-        onPointerLeave: me,
-        children: [(0, ke.jsx)("div", {
+        onPointerLeave: ar,
+        children: [(0, yr.jsx)("div", {
           className: "StoreCharacterBackdrop",
-          children: ne && (0, ke.jsx)(ne, {
+          children: ur && (0, yr.jsx)(ur, {
             simple: !0
           })
-        }), we && (0, ke.jsx)("div", {
+        }), Fr && (0, yr.jsx)("div", {
           className: "StoreCharacterRays"
-        }), (0, ke.jsxs)(ye.LinkPreserveSearch, {
+        }), (0, yr.jsxs)(Wr.LinkPreserveSearch, {
           className: "StoreCharacterLink",
-          to: (0, cg.f)({
+          to: (0, zS.d)({
             kind: "pack",
-            pack: re
+            pack: jr
           }, Date.now()),
-          "data-store-item": re,
-          onClick: ee => {
-            (0, jg.d)(ee) && (ee.preventDefault(), Oe())
+          "data-store-item": jr,
+          onClick: rr => {
+            (0, US.b)(rr) && (rr.preventDefault(), er())
           },
-          children: [(0, ke.jsxs)("div", {
+          children: [(0, yr.jsxs)("div", {
             className: "StoreCharacterStage",
-            children: [(0, ke.jsx)("div", {
+            children: [(0, yr.jsx)("div", {
               className: "StoreCharacterHalo"
-            }), (0, ke.jsx)("div", {
-              className: Ne()("StoreCharacterFigure", {
-                StoreCharacterFigureCovered: Xe
+            }), (0, yr.jsx)("div", {
+              className: Cr()("StoreCharacterFigure", {
+                StoreCharacterFigureCovered: nr
               }),
               style: {
-                backgroundImage: `url(${(0,Rg.y)(re)})`
+                backgroundImage: `url(${(0,xS.s)(jr)})`
               }
-            }), Ue && void 0 !== be && (0, ke.jsx)(BU, {
-              character: be,
-              drawn: Xe,
+            }), Rr && void 0 !== lr && (0, yr.jsx)(CR, {
+              character: lr,
+              drawn: nr,
               onDrawn: () => {
-                le(!0)
+                Dr(!0)
               }
             })]
-          }), (0, ke.jsx)("div", {
+          }), (0, yr.jsx)("div", {
             className: "StoreCharacterName",
-            children: null !== (Me = De.displayName) && void 0 !== Me ? Me : re
-          }), (0, ke.jsxs)("div", {
+            children: null !== (Lr = cr.displayName) && void 0 !== Lr ? Lr : jr
+          }), (0, yr.jsxs)("div", {
             className: "StoreCharacterTierLine",
-            children: [(0, ke.jsx)(fU.c, {
-              tier: ae
-            }), oe && (0, ke.jsxs)("span", {
+            children: [(0, yr.jsx)(bR.e, {
+              tier: Er
+            }), Yr && (0, yr.jsxs)("span", {
               className: "StoreTierLabel StoreCharacterAnimated",
-              children: [(0, ke.jsx)(Qe.c, {
+              children: [(0, yr.jsx)(br.d, {
                 name: "film"
-              }), Se("packPerks:badgeAnimated")]
-            }), null !== Ee && (0, sg.J)(Ee, re) && (0, ke.jsx)("span", {
+              }), xr("packPerks:badgeAnimated")]
+            }), null !== Kr && (0, rR.D)(Kr, jr) && (0, yr.jsx)("span", {
               className: "StoreTierLabel StoreCharacterInSeasonPass",
-              children: Se("store:inBlockPass", {
-                emoji: Ee.emoji
+              children: xr("store:inBlockPass", {
+                emoji: Kr.emoji
               })
             })]
           })]
-        }), (0, ke.jsx)("div", {
+        }), (0, yr.jsx)("div", {
           className: "StoreCharacterScrim"
-        }), Ae && (0, ke.jsx)("span", {
+        }), Hr && (0, yr.jsx)("span", {
           className: "StoreCharacterNew",
-          children: (0, ke.jsx)(tg, {})
-        }), (0, ke.jsx)(EU.d, {
-          pack: re,
+          children: (0, yr.jsx)(tR, {})
+        }), (0, yr.jsx)(kR.c, {
+          pack: jr,
           iconOnly: !0,
-          className: Ne()({
-            PackAnimatedBadgeBelowOwned: "owned" === Ie
+          className: Cr()({
+            PackAnimatedBadgeBelowOwned: "owned" === gr
           })
-        }), "owned" === Ie && (0, ke.jsx)("span", {
+        }), "owned" === gr && (0, yr.jsx)("span", {
           className: "StoreCharacterOwned",
-          title: Se("general:owned"),
-          "aria-label": Se("general:owned"),
-          children: (0, ke.jsx)(Qe.c, {
+          title: xr("general:owned"),
+          "aria-label": xr("general:owned"),
+          children: (0, yr.jsx)(br.d, {
             name: "check"
           })
-        }), (0, ke.jsx)("div", {
+        }), (0, yr.jsx)("div", {
           className: "StoreCharacterPlate",
-          children: (0, ke.jsx)(vg.h, {
-            state: Ie,
-            item: re,
-            price: (0, sF.f)(re),
-            busy: Ke,
-            highlight: ie,
-            onAct: Re,
-            onNeedRecipient: ue,
-            onLogin: Ze
+          children: (0, yr.jsx)(ES.h, {
+            state: gr,
+            item: jr,
+            price: (0, rS.i)(jr),
+            busy: Nr,
+            highlight: qr,
+            onAct: Zr,
+            onNeedRecipient: vr,
+            onLogin: wr
           })
         })]
       })
     }
 
-    function UU(ee) {
+    function qR(rr) {
       let {
-        tiles: Me,
-        busy: Pe,
-        highlightItem: fe,
-        onOpen: Ee,
-        onAct: Ne,
-        onNeedRecipient: Qe,
-        onLogin: Fe,
-        livePack: ge,
-        setLivePack: Ue
-      } = ee;
-      const Ke = (0, hg.t)("storeCharacterCardFoil"),
-        ie = (0, hg.t)("storeCharacterCardSpotlight"),
-        de = Ke ? "Foil" : ie ? "Spotlight" : "Showcase",
-        [me] = (0, Be.useState)(mg.d),
-        Oe = (0, eN.e)(Date.now());
-      return (0, ke.jsx)("div", {
+        tiles: Lr,
+        busy: tr,
+        highlightItem: sr,
+        onOpen: Kr,
+        onAct: Cr,
+        onNeedRecipient: br,
+        onLogin: kr,
+        livePack: Sr,
+        setLivePack: Rr
+      } = rr;
+      const Nr = (0, LR.w)("storeCharacterCardFoil"),
+        qr = (0, LR.w)("storeCharacterCardSpotlight"),
+        Br = Nr ? "Foil" : qr ? "Spotlight" : "Showcase",
+        [ar] = (0, pr.useState)(vS.h),
+        er = (0, tC.d)(Date.now());
+      return (0, yr.jsx)("div", {
         className: "StoreCharacterGrid",
-        children: Me.map((ee => (0, ke.jsx)(gU, {
-          tile: ee,
-          design: de,
-          seasonPass: Oe,
-          canGoLive: !me,
-          live: ge === ee.pack,
-          busy: Pe,
-          highlight: fe === ee.pack,
+        children: Lr.map((rr => (0, yr.jsx)(yR, {
+          tile: rr,
+          design: Br,
+          seasonPass: er,
+          canGoLive: !ar,
+          live: Sr === rr.pack,
+          busy: tr,
+          highlight: sr === rr.pack,
           onLiveStart: () => {
-            Ue(ee.pack)
+            Rr(rr.pack)
           },
           onLiveEnd: () => {
-            Ue((Me => Me === ee.pack ? null : Me))
+            Rr((Lr => Lr === rr.pack ? null : Lr))
           },
           onOpen: () => {
-            Ee(ee.pack)
+            Kr(rr.pack)
           },
           onAct: () => {
-            Ne(ee.pack)
+            Cr(rr.pack)
           },
-          onNeedRecipient: Qe,
+          onNeedRecipient: br,
           onLogin: () => {
-            Fe(ee.pack)
+            kr(rr.pack)
           }
-        }, ee.pack)))
+        }, rr.pack)))
       })
     }
-    var KU = Pe(36210);
+    var BR = tr(36024);
 
-    function kU(ee) {
+    function aR(rr) {
       let {
-        title: Me
-      } = ee;
-      return (0, ke.jsx)("h2", {
+        title: Lr
+      } = rr;
+      return (0, yr.jsx)("h2", {
         className: "StoreSectionDivider",
-        children: (0, ke.jsx)("span", {
+        children: (0, yr.jsx)("span", {
           className: "StoreSectionDividerTitle",
-          children: Me
+          children: Lr
         })
       })
     }
 
-    function iU(ee) {
+    function eR(rr) {
       let {
-        mountAtOnce: Me,
-        children: Pe
-      } = ee;
-      const fe = (0, Be.useRef)(null),
-        [Ee, Ne] = (0, Be.useState)(Me),
-        Qe = (0, KU.b)();
-      return (0, Be.useLayoutEffect)((() => {
-        const ee = fe.current;
-        ee && ee.getBoundingClientRect().top < ee.parentElement.getBoundingClientRect().bottom && Ne(!0)
-      }), []), Ee || Qe ? (0, ke.jsx)(ke.Fragment, {
-        children: Pe
-      }) : (0, ke.jsx)("div", {
-        ref: fe
+        mountAtOnce: Lr,
+        children: tr
+      } = rr;
+      const sr = (0, pr.useRef)(null),
+        [Kr, Cr] = (0, pr.useState)(Lr),
+        br = (0, BR.d)();
+      return (0, pr.useLayoutEffect)((() => {
+        const rr = sr.current;
+        rr && rr.getBoundingClientRect().top < rr.parentElement.getBoundingClientRect().bottom && Cr(!0)
+      }), []), Kr || br ? (0, yr.jsx)(yr.Fragment, {
+        children: tr
+      }) : (0, yr.jsx)("div", {
+        ref: sr
       })
     }
 
-    function dU(ee) {
+    function ZR(rr) {
       let {
-        layout: Me,
-        mountAtOnce: Pe,
-        bundleGift: fe,
-        superRankTotalDays: Ee,
-        busy: Ne,
-        highlightItem: Qe,
-        onOpen: ge,
-        onAct: Ue,
-        onNeedRecipient: Ke,
-        onLogin: ie,
-        dailyDropTile: de,
-        dealBanner: me,
-        rankWearer: Oe
-      } = ee;
+        layout: Lr,
+        mountAtOnce: tr,
+        bundleGift: sr,
+        superRankTotalDays: Kr,
+        busy: Cr,
+        highlightItem: br,
+        onOpen: Sr,
+        onAct: Rr,
+        onNeedRecipient: Nr,
+        onLogin: qr,
+        dailyDropTile: Br,
+        dealBanner: ar,
+        rankWearer: er
+      } = rr;
       const {
-        t: Re
-      } = (0, Fe.A)(), ue = Me.packs.filter((ee => void 0 === (0, jF.h)(ee.pack) && !(0, jF.m)(ee.pack))), Ze = Me.packs.filter((ee => void 0 !== (0, jF.h)(ee.pack))), Se = Me.packs.filter((ee => (0, jF.m)(ee.pack))), [re, Ie] = (0, Be.useState)(null), De = null === re;
-      return (0, ke.jsxs)(ke.Fragment, {
-        children: [(0, ke.jsx)(RM.c, {
+        t: Zr
+      } = (0, kr.z)(), vr = Lr.packs.filter((rr => void 0 === (0, Uk.c)(rr.pack) && !(0, Uk.h)(rr.pack))), wr = Lr.packs.filter((rr => void 0 !== (0, Uk.c)(rr.pack))), xr = Lr.packs.filter((rr => (0, Uk.h)(rr.pack))), [jr, gr] = (0, pr.useState)(null), cr = null === jr;
+      return (0, yr.jsxs)(yr.Fragment, {
+        children: [(0, yr.jsx)(ZL.e, {
           className: "StoreSuperGems",
-          gift: fe,
-          highlightSku: Qe,
-          leadingTile: de,
-          afterLeadingTile: me
-        }), null !== Me.superRank && (0, ke.jsxs)(ke.Fragment, {
-          children: [(0, ke.jsx)(kU, {
-            title: Re("store:rank")
-          }), (0, ke.jsx)(pg, {
-            state: Me.superRank.state,
-            urgent: Me.superRank.urgent,
-            daysLeft: Me.superRankDaysLeft,
-            totalDays: Ee,
-            recipientHasSuperRank: Me.recipientHasSuperRank,
-            wearer: Oe,
-            live: De,
-            busy: Ne,
-            highlight: "superRank" === Qe,
+          gift: sr,
+          highlightSku: br,
+          leadingTile: Br,
+          afterLeadingTile: ar
+        }), null !== Lr.superRank && (0, yr.jsxs)(yr.Fragment, {
+          children: [(0, yr.jsx)(aR, {
+            title: Zr("store:rank")
+          }), (0, yr.jsx)(VS, {
+            state: Lr.superRank.state,
+            urgent: Lr.superRank.urgent,
+            daysLeft: Lr.superRankDaysLeft,
+            totalDays: Kr,
+            recipientHasSuperRank: Lr.recipientHasSuperRank,
+            wearer: er,
+            live: cr,
+            busy: Cr,
+            highlight: "superRank" === br,
             onOpen: () => {
-              ge("superRank")
+              Sr("superRank")
             },
             onAct: () => {
-              Ue("superRank")
+              Rr("superRank")
             },
-            onNeedRecipient: Ke,
+            onNeedRecipient: Nr,
             onLogin: () => {
-              ie("superRank")
+              qr("superRank")
             }
           })]
-        }), (0, ke.jsxs)(iU, {
-          mountAtOnce: Pe,
-          children: [(0, ke.jsx)(kU, {
-            title: Re("store:bundles")
-          }), (0, ke.jsx)("div", {
+        }), (0, yr.jsxs)(eR, {
+          mountAtOnce: tr,
+          children: [(0, yr.jsx)(aR, {
+            title: Zr("store:bundles")
+          }), (0, yr.jsx)("div", {
             className: "StorePackGrid",
-            children: ue.map((ee => (0, ke.jsx)(vg.b, {
-              pack: ee.pack,
-              state: ee.state,
-              busy: Ne,
+            children: vr.map((rr => (0, yr.jsx)(ES.c, {
+              pack: rr.pack,
+              state: rr.state,
+              busy: Cr,
               onOpen: () => {
-                ge(ee.pack)
+                Sr(rr.pack)
               },
               onAct: () => {
-                Ue(ee.pack)
+                Rr(rr.pack)
               },
-              onNeedRecipient: Ke,
+              onNeedRecipient: Nr,
               onLogin: () => {
-                ie(ee.pack)
+                qr(rr.pack)
               }
-            }, ee.pack)))
-          }), (0, ke.jsxs)(iU, {
-            mountAtOnce: Pe,
-            children: [(0, ke.jsx)(kU, {
-              title: Re("store:characters")
-            }), (0, ke.jsx)(UU, {
-              tiles: Ze,
-              busy: Ne,
-              highlightItem: Qe,
-              onOpen: ge,
-              onAct: Ue,
-              onNeedRecipient: Ke,
-              onLogin: ie,
-              livePack: re,
-              setLivePack: Ie
-            }), Se.length > 0 && (0, ke.jsxs)(ke.Fragment, {
-              children: [(0, ke.jsx)(kU, {
-                title: Re("store:premiumItems")
-              }), (0, ke.jsx)(UU, {
-                tiles: Se,
-                busy: Ne,
-                highlightItem: Qe,
-                onOpen: ge,
-                onAct: Ue,
-                onNeedRecipient: Ke,
-                onLogin: ie,
-                livePack: re,
-                setLivePack: Ie
+            }, rr.pack)))
+          }), (0, yr.jsxs)(eR, {
+            mountAtOnce: tr,
+            children: [(0, yr.jsx)(aR, {
+              title: Zr("store:characters")
+            }), (0, yr.jsx)(qR, {
+              tiles: wr,
+              busy: Cr,
+              highlightItem: br,
+              onOpen: Sr,
+              onAct: Rr,
+              onNeedRecipient: Nr,
+              onLogin: qr,
+              livePack: jr,
+              setLivePack: gr
+            }), xr.length > 0 && (0, yr.jsxs)(yr.Fragment, {
+              children: [(0, yr.jsx)(aR, {
+                title: Zr("store:premiumItems")
+              }), (0, yr.jsx)(qR, {
+                tiles: xr,
+                busy: Cr,
+                highlightItem: br,
+                onOpen: Sr,
+                onAct: Rr,
+                onNeedRecipient: Nr,
+                onLogin: qr,
+                livePack: jr,
+                setLivePack: gr
               })]
             })]
           })]
@@ -9400,469 +9400,455 @@ export const modules = {
       })
     }
 
-    function mU(ee) {
+    function vR(rr) {
       let {
-        giftName: Me,
-        onChooseRecipient: Pe
-      } = ee;
+        giftName: Lr,
+        onChooseRecipient: tr
+      } = rr;
       const {
-        t: Be
-      } = (0, Fe.A)();
-      return Me ? (0, ke.jsxs)("span", {
+        t: pr
+      } = (0, kr.z)();
+      return Lr ? (0, yr.jsxs)("span", {
         className: "StoreDetailRecipient",
-        title: Be("store:giftFor", {
-          name: Me
+        title: pr("store:giftFor", {
+          name: Lr
         }),
-        children: [Qg.b, " ", Be("store:giftFor", {
-          name: Me
+        children: [RS.b, " ", pr("store:giftFor", {
+          name: Lr
         })]
-      }) : (0, ke.jsxs)("div", {
-        ...(0, Ue.ab)(),
+      }) : (0, yr.jsxs)("div", {
+        ...(0, Rr.P)(),
         className: "StoreDetailRecipient StoreDetailRecipientChoose",
-        onClick: Pe,
-        children: [Qg.b, " ", Be("store:chooseRecipient")]
+        onClick: tr,
+        children: [RS.b, " ", pr("store:chooseRecipient")]
       })
     }
 
-    function OU(ee) {
-      return (0, qe.b)(Date.now()) ? (0, ke.jsx)(uU, {
-        ...ee
-      }) : (0, ke.jsx)(RU, {
-        ...ee
+    function wR(rr) {
+      return (0, Mr.c)(Date.now()) ? (0, yr.jsx)(jR, {
+        ...rr
+      }) : (0, yr.jsx)(xR, {
+        ...rr
       })
     }
 
-    function RU(ee) {
+    function xR(rr) {
       let {
-        state: Me,
-        wearer: Pe,
-        mode: Be,
-        giftName: fe,
-        busy: Ee,
-        highlight: Ne,
-        purchaseError: Qe,
-        onBack: ge,
-        onChooseRecipient: Ue,
-        onAct: Ke,
-        onLogin: ie
-      } = ee;
+        state: Lr,
+        wearer: tr,
+        mode: pr,
+        giftName: sr,
+        busy: Kr,
+        highlight: Cr,
+        purchaseError: br,
+        onBack: Sr,
+        onChooseRecipient: Rr,
+        onAct: Nr,
+        onLogin: qr
+      } = rr;
       const {
-        t: de
-      } = (0, Fe.A)(), me = IM("gift" !== Be);
-      return (0, ke.jsx)(Tg, {
-        tierId: xe.w.id,
-        wearer: Pe,
-        onBack: ge,
-        recipient: "gift" === Be && (0, ke.jsx)(mU, {
-          giftName: fe,
-          onChooseRecipient: Ue
+        t: Br
+      } = (0, kr.z)(), ar = gL("gift" !== pr);
+      return (0, yr.jsx)(MS, {
+        tierId: Ir.r.id,
+        wearer: tr,
+        onBack: Sr,
+        recipient: "gift" === pr && (0, yr.jsx)(vR, {
+          giftName: sr,
+          onChooseRecipient: Rr
         }),
-        cta: (0, ke.jsx)(vg.h, {
-          state: Me,
+        cta: (0, yr.jsx)(ES.h, {
+          state: Lr,
           item: "superRank",
-          price: (0, He.t)(Date.now()).price,
-          busy: Ee,
-          highlight: Ne,
-          onAct: Ke,
-          onNeedRecipient: Ue,
-          onLogin: ie
+          price: (0, Xr.x)(Date.now()).price,
+          busy: Kr,
+          highlight: Cr,
+          onAct: Nr,
+          onNeedRecipient: Rr,
+          onLogin: qr
         }),
-        afterCta: (0, ke.jsxs)(ke.Fragment, {
-          children: [me && (0, ke.jsx)("span", {
+        afterCta: (0, yr.jsxs)(yr.Fragment, {
+          children: [ar && (0, yr.jsx)("span", {
             className: "StoreTileNote",
-            children: me.text
-          }), (null === me || void 0 === me ? void 0 : me.manageUrl) && (0, ke.jsx)("a", {
+            children: ar.text
+          }), (null === ar || void 0 === ar ? void 0 : ar.manageUrl) && (0, yr.jsx)("a", {
             className: "StoreTileNote StoreManageSubscription",
-            href: me.manageUrl,
+            href: ar.manageUrl,
             target: "_blank",
             rel: "noreferrer",
-            children: de("payments:manageSubscription")
-          }), Qe && (0, ke.jsx)("span", {
+            children: Br("payments:manageSubscription")
+          }), br && (0, yr.jsx)("span", {
             className: "StoreTileNote StoreTileNoteError",
-            children: de(Qe)
+            children: Br(br)
           })]
         })
       })
     }
 
-    function uU(ee) {
+    function jR(rr) {
       let {
-        state: Me,
-        daysLeft: Pe,
-        wearer: fe,
-        mode: Ee,
-        giftName: Ne,
-        busy: Qe,
-        highlight: ge,
-        purchaseError: Ue,
-        onBack: Ke,
-        onChooseRecipient: ie,
-        onAct: de,
-        onLogin: me
-      } = ee;
+        state: Lr,
+        daysLeft: tr,
+        wearer: sr,
+        mode: Kr,
+        giftName: Cr,
+        busy: br,
+        highlight: Sr,
+        purchaseError: Rr,
+        onBack: Nr,
+        onChooseRecipient: qr,
+        onAct: Br,
+        onLogin: ar
+      } = rr;
       const {
-        t: Oe
-      } = (0, Fe.A)(), Re = Date.now(), ue = "gift" !== Ee, Ze = ue && "subscribed" === Me, Se = ue && !Ze && "pending" !== Me && (0, je.subscriptionsSold)(), [re, Ie] = (0, Be.useState)(!0);
-      return (0, ke.jsx)(Tg, {
-        tierId: xe.f.id,
-        wearer: fe,
-        onBack: Ke,
-        recipient: !ue && (0, ke.jsx)(mU, {
-          giftName: Ne,
-          onChooseRecipient: ie
+        t: er
+      } = (0, kr.z)(), Zr = Date.now(), vr = "gift" !== Kr, wr = vr && "subscribed" === Lr, xr = vr && !wr && "pending" !== Lr && (0, Qr.subscriptionsSold)(), [jr, gr] = (0, pr.useState)(!0);
+      return (0, yr.jsx)(MS, {
+        tierId: Ir.f.id,
+        wearer: sr,
+        onBack: Nr,
+        recipient: !vr && (0, yr.jsx)(vR, {
+          giftName: Cr,
+          onChooseRecipient: qr
         }),
-        cta: (0, ke.jsxs)(ke.Fragment, {
-          children: ["recharge" === Me && Pe > 0 && (0, ke.jsx)("span", {
+        cta: (0, yr.jsxs)(yr.Fragment, {
+          children: ["recharge" === Lr && tr > 0 && (0, yr.jsx)("span", {
             className: "StoreTileNote StoreDetailNote",
-            children: qg(Oe, Pe)
-          }), Se && (0, ke.jsx)(xg.e, {
-            onOfferedChange: Ie
-          }), ue && (0, ke.jsx)(ZM, {
+            children: GS(er, tr)
+          }), xr && (0, yr.jsx)(hS.d, {
+            onOfferedChange: gr
+          }), vr && (0, yr.jsx)(wL, {
             showing: !0
-          }), !Ze && (0, ng.k)(xe.f.id, Re) && (0, ke.jsx)(vg.h, {
-            state: Me,
+          }), !wr && (0, YS.i)(Ir.f.id, Zr) && (0, yr.jsx)(ES.h, {
+            state: Lr,
             item: "superRank",
-            price: (0, He.t)(Re).price,
-            busy: Qe,
-            highlight: ge,
-            secondary: Se && re,
-            onAct: de,
-            onNeedRecipient: ie,
-            onLogin: me
+            price: (0, Xr.x)(Zr).price,
+            busy: br,
+            highlight: Sr,
+            secondary: xr && jr,
+            onAct: Br,
+            onNeedRecipient: qr,
+            onLogin: ar
           })]
         }),
-        afterCta: Ue && (0, ke.jsx)("span", {
+        afterCta: Rr && (0, yr.jsx)("span", {
           className: "StoreTileNote StoreDetailNote StoreTileNoteError",
-          children: Oe(Ue)
+          children: er(Rr)
         })
       })
     }
+    var gR = tr(3851);
 
-    function ZU() {}
-
-    function SU() {
-      const {
-        userContext: ee
-      } = (0, ue.c)();
-      return "true" === new URLSearchParams(window.location.search).get("tempSubscription") && ee.playerHasRank("developer") ? (0, ke.jsx)("div", {
-        className: "StoreTempSubscribe",
-        children: (0, ke.jsx)(xg.e, {
-          onOfferedChange: ZU
-        })
-      }) : null
-    }
-    var rU = Pe(3745);
-
-    function IU(ee) {
+    function cR(rr) {
       let {
-        state: Me,
-        view: Pe,
-        claiming: fe,
-        onOpen: Ee
-      } = ee;
+        state: Lr,
+        view: tr,
+        claiming: sr,
+        onOpen: Kr
+      } = rr;
       const {
-        t: Qe
-      } = (0, Fe.A)(), Ke = (0, Be.useRef)(null), ie = "ready" === Pe.kind;
-      return (0, eU.d)(Ke, ie), (0, ke.jsxs)("div", {
-        ref: Ke,
-        className: Ne()("DailyDropTile", {
-          DailyDropTileReady: ie
+        t: br
+      } = (0, kr.z)(), Nr = (0, pr.useRef)(null), qr = "ready" === tr.kind;
+      return (0, pR.b)(Nr, qr), (0, yr.jsxs)("div", {
+        ref: Nr,
+        className: Cr()("DailyDropTile", {
+          DailyDropTileReady: qr
         }),
-        children: [ie && (0, ke.jsx)(ge.d, {
+        children: [qr && (0, yr.jsx)(Sr.d, {
           top: "0.25rem",
           right: "0.25rem"
-        }), (0, ke.jsx)("div", {
+        }), (0, yr.jsx)("div", {
           className: "DailyDropTileTitle",
-          children: Qe("dailyDrop:name")
-        }), (0, ke.jsxs)("div", {
+          children: br("dailyDrop:name")
+        }), (0, yr.jsxs)("div", {
           className: "DailyDropTileArt",
-          children: [(0, ke.jsx)(rU.b, {
+          children: [(0, yr.jsx)(gR.e, {
             className: "DailyDropTileBlock"
-          }), (0, ke.jsxs)("div", {
+          }), (0, yr.jsxs)("div", {
             className: "DailyDropTileInfo SmallTextLight",
-            children: [(0, ke.jsx)("span", {
-              children: Qe("dailyDrop:basicItems")
-            }), " ", (0, ke.jsx)("span", {
-              children: Qe("dailyDrop:collected", {
-                count: Me.collected.length,
-                total: Me.total
+            children: [(0, yr.jsx)("span", {
+              children: br("dailyDrop:basicItems")
+            }), " ", (0, yr.jsx)("span", {
+              children: br("dailyDrop:collected", {
+                count: Lr.collected.length,
+                total: Lr.total
               })
             })]
           })]
-        }), "ready" === Pe.kind && (0, ke.jsx)(Ue.o, {
+        }), "ready" === tr.kind && (0, yr.jsx)(Rr.j, {
           className: "DailyDropTileOpen",
-          onClick: Ee,
-          loading: fe,
-          children: Qe("dailyDrop:open")
-        }), "waiting" === Pe.kind && (0, ke.jsx)("div", {
+          onClick: Kr,
+          loading: sr,
+          children: br("dailyDrop:open")
+        }), "waiting" === tr.kind && (0, yr.jsx)("div", {
           className: "DailyDropTileWait SmallTextBold",
-          children: Qe("dailyDrop:nextIn", {
-            count: Pe.hours
+          children: br("dailyDrop:nextIn", {
+            count: tr.hours
           })
         })]
       })
     }
-    var DU = Pe(3248);
-    const bU = Math.PI / 180;
+    var lR = tr(3299);
+    const fR = Math.PI / 180;
 
-    function vU(ee) {
-      return ee / (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 24) * 2 * Math.PI
+    function uR(rr) {
+      return rr / (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 24) * 2 * Math.PI
     }
 
-    function nU(ee, Me) {
-      let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24;
-      const Be = (ee / (2 * Math.PI / Pe) % Pe + Pe) % Pe;
-      let fe = null,
-        Ee = 1 / 0;
-      for (let Ne = 0; Ne < Pe; Ne++) {
-        if (!Me[Ne]) continue;
-        const ee = Math.abs(Ne - Be),
-          Qe = Math.min(ee, Pe - ee);
-        Qe < Ee && (fe = Ne, Ee = Qe)
+    function HR(rr, Lr) {
+      let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24;
+      const pr = (rr / (2 * Math.PI / tr) % tr + tr) % tr;
+      let sr = null,
+        Kr = 1 / 0;
+      for (let Cr = 0; Cr < tr; Cr++) {
+        if (!Lr[Cr]) continue;
+        const rr = Math.abs(Cr - pr),
+          br = Math.min(rr, tr - rr);
+        br < Kr && (sr = Cr, Kr = br)
       }
-      return fe
+      return sr
     }
 
-    function AU(ee, Me) {
-      let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24;
-      const Be = nU(ee, Me, Pe);
-      if (null === Be) return ee;
-      const fe = vU(Be, Pe) - ee;
-      return ee + fe - 2 * Math.PI * Math.round(fe / (2 * Math.PI))
+    function ER(rr, Lr) {
+      let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24;
+      const pr = HR(rr, Lr, tr);
+      if (null === pr) return rr;
+      const sr = uR(pr, tr) - rr;
+      return rr + sr - 2 * Math.PI * Math.round(sr / (2 * Math.PI))
     }
-    const aU = 32;
+    const YR = 32;
 
-    function oU(ee) {
-      if (0 === ee.width || 0 === ee.height) return !0;
-      const Me = document.createElement("canvas");
-      Me.width = aU, Me.height = aU;
-      const Pe = Me.getContext("2d", {
+    function FR(rr) {
+      if (0 === rr.width || 0 === rr.height) return !0;
+      const Lr = document.createElement("canvas");
+      Lr.width = YR, Lr.height = YR;
+      const tr = Lr.getContext("2d", {
         willReadFrequently: !0
       });
-      if (!Pe) return !0;
-      Pe.drawImage(ee, 0, 0, aU, aU);
+      if (!tr) return !0;
+      tr.drawImage(rr, 0, 0, YR, YR);
       const {
-        data: Be
-      } = Pe.getImageData(0, 0, aU, aU);
-      for (let fe = 3; fe < Be.length; fe += 4)
-        if (Be[fe] > 0) return !1;
+        data: pr
+      } = tr.getImageData(0, 0, YR, YR);
+      for (let sr = 3; sr < pr.length; sr += 4)
+        if (pr[sr] > 0) return !1;
       return !0
     }
 
-    function wU(ee) {
-      ee.width = 0, ee.height = 0
+    function iR(rr) {
+      rr.width = 0, rr.height = 0
     }
 
-    function JU() {
+    function nR() {
       return "hidden" === document.visibilityState
     }
-    async function XU(ee) {
-      let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => 1e3;
+    async function DR(rr) {
+      let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => 1e3;
       for (;;) {
-        await (JU() ? new Promise((ee => {
-          const Me = () => {
-            JU() || (document.removeEventListener("visibilitychange", Me), ee())
+        await (nR() ? new Promise((rr => {
+          const Lr = () => {
+            nR() || (document.removeEventListener("visibilitychange", Lr), rr())
           };
-          document.addEventListener("visibilitychange", Me)
+          document.addEventListener("visibilitychange", Lr)
         })) : Promise.resolve());
-        const Pe = Math.min(Me(), 1e3);
-        if (Pe <= 0) return null;
-        const Be = await ee.captureFrame(Pe);
-        if (null !== Be || !JU()) return null !== Be && oU(Be) ? (wU(Be), null) : Be
+        const tr = Math.min(Lr(), 1e3);
+        if (tr <= 0) return null;
+        const pr = await rr.captureFrame(tr);
+        if (null !== pr || !nR()) return null !== pr && FR(pr) ? (iR(pr), null) : pr
       }
     }
-    async function lU(ee, Me) {
-      const Pe = performance.now();
-      let Be = 0,
-        fe = JU() ? Pe : null;
-      const Ee = () => {
-          JU() ? fe ??= performance.now() : null !== fe && (Be += performance.now() - fe, fe = null)
+    async function TR(rr, Lr) {
+      const tr = performance.now();
+      let pr = 0,
+        sr = nR() ? tr : null;
+      const Kr = () => {
+          nR() ? sr ??= performance.now() : null !== sr && (pr += performance.now() - sr, sr = null)
         },
-        Ne = () => {
-          const ee = performance.now();
-          return 3e3 - (ee - Pe - Be - (null === fe ? 0 : ee - fe))
+        Cr = () => {
+          const rr = performance.now();
+          return 3e3 - (rr - tr - pr - (null === sr ? 0 : rr - sr))
         };
-      document.addEventListener("visibilitychange", Ee);
+      document.addEventListener("visibilitychange", Kr);
       try {
-        let Pe = await XU(ee);
-        for (; null === Pe && Me() && Ne() > 0;) Pe = await XU(ee, Ne);
-        return Pe
+        let tr = await DR(rr);
+        for (; null === tr && Lr() && Cr() > 0;) tr = await DR(rr, Cr);
+        return tr
       } finally {
-        document.removeEventListener("visibilitychange", Ee)
+        document.removeEventListener("visibilitychange", Kr)
       }
     }
 
-    function GU(ee) {
+    function JR(rr) {
       let {
-        cosmetics: Me
-      } = ee;
-      return (0, ke.jsx)("div", {
+        cosmetics: Lr
+      } = rr;
+      return (0, yr.jsx)("div", {
         className: "DailyDropRevealHead",
-        children: (0, ke.jsx)(Zg.c, {
-          cosmetics: Me
+        children: (0, yr.jsx)(gS.d, {
+          cosmetics: Lr
         })
       })
     }
 
-    function VU(ee) {
+    function WR(rr) {
       let {
-        worn: Me,
-        lE: Pe,
-        GE: fe,
-        prompting: Ee,
-        className: ge
-      } = ee;
+        worn: Lr,
+        XK: tr,
+        MK: sr,
+        prompting: Kr,
+        className: Sr
+      } = rr;
       const {
-        t: Ue
-      } = (0, Fe.A)(), Ke = (0, Be.useRef)(null), [ie, de] = (0, Be.useState)(null), [me, Oe] = (0, Be.useState)(!1), [Re, ue] = (0, Be.useState)(!1), Ze = (0, Be.useRef)([]), Se = (0, Be.useRef)(null), re = (0, Be.useRef)(0), Ie = (0, Be.useRef)(null), De = (0, Be.useRef)(!0), be = (0, Be.useCallback)((() => {
-        const ee = Se.current,
-          Me = Ze.current,
-          Pe = nU(re.current, Me),
-          Be = null === Pe ? null : Me[Pe],
-          fe = null === ee || void 0 === ee ? void 0 : ee.getContext("2d");
-        ee && Be && fe && (ee.width === Be.width && ee.height === Be.height || (ee.width = Be.width, ee.height = Be.height), fe.clearRect(0, 0, ee.width, ee.height), fe.drawImage(Be, 0, 0))
+        t: Rr
+      } = (0, kr.z)(), Nr = (0, pr.useRef)(null), [qr, Br] = (0, pr.useState)(null), [ar, er] = (0, pr.useState)(!1), [Zr, vr] = (0, pr.useState)(!1), wr = (0, pr.useRef)([]), xr = (0, pr.useRef)(null), jr = (0, pr.useRef)(0), gr = (0, pr.useRef)(null), cr = (0, pr.useRef)(!0), lr = (0, pr.useCallback)((() => {
+        const rr = xr.current,
+          Lr = wr.current,
+          tr = HR(jr.current, Lr),
+          pr = null === tr ? null : Lr[tr],
+          sr = null === rr || void 0 === rr ? void 0 : rr.getContext("2d");
+        rr && pr && sr && (rr.width === pr.width && rr.height === pr.height || (rr.width = pr.width, rr.height = pr.height), sr.clearRect(0, 0, rr.width, rr.height), sr.drawImage(pr, 0, 0))
       }), []);
-      async function ve(ee, Me) {
-        const Pe = performance.now(),
-          Be = () => Ke.current === ee;
-        let fe = 0;
-        for (const Ee of function() {
-            let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 24;
-            const Me = [],
-              Pe = new Set;
-            for (let Be = ee / 2; Be >= 1 && Number.isInteger(Be); Be /= 2)
-              for (let fe = 0; fe < ee; fe += Be) Pe.has(fe) || (Pe.add(fe), Me.push(fe));
-            for (let Be = 0; Be < ee; Be++) Pe.has(Be) || Me.push(Be);
-            return Me
+      async function fr(rr, Lr) {
+        const tr = performance.now(),
+          pr = () => Nr.current === rr;
+        let sr = 0;
+        for (const Kr of function() {
+            let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 24;
+            const Lr = [],
+              tr = new Set;
+            for (let pr = rr / 2; pr >= 1 && Number.isInteger(pr); pr /= 2)
+              for (let sr = 0; sr < rr; sr += pr) tr.has(sr) || (tr.add(sr), Lr.push(sr));
+            for (let pr = 0; pr < rr; pr++) tr.has(pr) || Lr.push(pr);
+            return Lr
           }()) {
-          if (!Be()) break;
-          ee.turnCamera(vU(Ee));
-          const Pe = 0 === Ee ? await lU(Me, Be) : await XU(Me);
-          if (!Be()) {
-            null !== Pe && wU(Pe);
+          if (!pr()) break;
+          rr.turnCamera(uR(Kr));
+          const tr = 0 === Kr ? await TR(Lr, pr) : await DR(Lr);
+          if (!pr()) {
+            null !== tr && iR(tr);
             break
           }
-          if (null !== Pe) Ze.current[Ee] = Pe, fe++, 0 === Ee && de("stills");
-          else if (0 === Ee) break
+          if (null !== tr) wr.current[Kr] = tr, sr++, 0 === Kr && Br("stills");
+          else if (0 === Kr) break
         }
-        fe > 0 && console.info(`Lucky Skin Block's Before: ${fe} stills in ${Math.round(performance.now()-Pe)} ms`)
+        sr > 0 && console.info(`Lucky Skin Block's Before: ${sr} stills in ${Math.round(performance.now()-tr)} ms`)
       }
 
-      function Ae(ee) {
-        var Me, Pe;
-        (null === (Me = Ie.current) || void 0 === Me ? void 0 : Me.pointerId) === ee.pointerId && (Ie.current = null, De.current || (re.current = AU(re.current, Ze.current), be(), null === (Pe = Ke.current) || void 0 === Pe || Pe.turnCamera(re.current)))
-      }(0, Be.useEffect)((() => {
-        "stills" === ie && be()
-      }), [ie, be]), (0, Be.useEffect)((() => () => {
-        for (const ee of Ze.current) ee && wU(ee);
-        Ze.current = []
+      function Hr(rr) {
+        var Lr, tr;
+        (null === (Lr = gr.current) || void 0 === Lr ? void 0 : Lr.pointerId) === rr.pointerId && (gr.current = null, cr.current || (jr.current = ER(jr.current, wr.current), lr(), null === (tr = Nr.current) || void 0 === tr || tr.turnCamera(jr.current)))
+      }(0, pr.useEffect)((() => {
+        "stills" === qr && lr()
+      }), [qr, lr]), (0, pr.useEffect)((() => () => {
+        for (const rr of wr.current) rr && iR(rr);
+        wr.current = []
       }), []);
-      const ae = Ee && !Re,
-        oe = ae ? {
-          onPointerDown: ee => {
-            null === Ie.current && (ee.currentTarget.setPointerCapture(ee.pointerId), Ie.current = {
-              pointerId: ee.pointerId,
-              startX: ee.clientX,
-              startTurn: re.current
+      const Er = Kr && !Zr,
+        Yr = Er ? {
+          onPointerDown: rr => {
+            null === gr.current && (rr.currentTarget.setPointerCapture(rr.pointerId), gr.current = {
+              pointerId: rr.pointerId,
+              startX: rr.clientX,
+              startTurn: jr.current
             })
           },
-          onPointerMove: ee => {
-            const Me = Ie.current;
-            var Pe;
-            null !== Me && Me.pointerId === ee.pointerId && (re.current = Me.startTurn - (ee.clientX - Me.startX) * bU, be(), De.current || null === (Pe = Ke.current) || void 0 === Pe || Pe.turnCamera(re.current))
+          onPointerMove: rr => {
+            const Lr = gr.current;
+            var tr;
+            null !== Lr && Lr.pointerId === rr.pointerId && (jr.current = Lr.startTurn - (rr.clientX - Lr.startX) * fR, lr(), cr.current || null === (tr = Nr.current) || void 0 === tr || tr.turnCamera(jr.current))
           },
-          onPointerUp: Ae,
-          onPointerCancel: Ae
+          onPointerUp: Hr,
+          onPointerCancel: Hr
         } : {};
-      return (0, ke.jsxs)("div", {
-        className: Ne()("DailyDropRevealFigures", {
-          DailyDropRevealFiguresTurnable: ae
-        }, ge),
-        children: [(0, ke.jsxs)("div", {
+      return (0, yr.jsxs)("div", {
+        className: Cr()("DailyDropRevealFigures", {
+          DailyDropRevealFiguresTurnable: Er
+        }, Sr),
+        children: [(0, yr.jsxs)("div", {
           className: "DailyDropRevealFigure",
-          children: [(0, ke.jsxs)("div", {
+          children: [(0, yr.jsxs)("div", {
             className: "DailyDropRevealFigureArt",
-            ...oe,
-            children: ["stills" === ie && (0, ke.jsx)("canvas", {
-              ref: Se,
+            ...Yr,
+            children: ["stills" === qr && (0, yr.jsx)("canvas", {
+              ref: xr,
               className: "DailyDropRevealBeforeStill"
-            }), "head" === ie && (0, ke.jsx)(GU, {
-              cosmetics: Me
-            }), null === ie && (0, ke.jsx)(ne.d, {})]
-          }), (0, ke.jsx)("span", {
+            }), "head" === qr && (0, yr.jsx)(JR, {
+              cosmetics: Lr
+            }), null === qr && (0, yr.jsx)(ur.e, {})]
+          }), (0, yr.jsx)("span", {
             className: "DailyDropRevealFigureLabel SmallTextBold",
-            children: Ue("dailyDrop:before")
+            children: Rr("dailyDrop:before")
           })]
-        }), (0, ke.jsx)(Qe.c, {
+        }), (0, yr.jsx)(br.d, {
           name: "arrow-right",
           className: "DailyDropRevealArrow"
-        }), (0, ke.jsxs)("div", {
+        }), (0, yr.jsxs)("div", {
           className: "DailyDropRevealFigure DailyDropRevealAfter",
-          children: [(0, ke.jsxs)("div", {
+          children: [(0, yr.jsxs)("div", {
             className: "DailyDropRevealFigureArt",
-            children: [(0, ke.jsx)("div", {
-              className: Ne()("DailyDropRevealLive", {
-                DailyDropRevealLiveDrawn: me
+            children: [(0, yr.jsx)("div", {
+              className: Cr()("DailyDropRevealLive", {
+                DailyDropRevealLiveDrawn: ar
               }),
-              children: (0, ke.jsx)(Be.Suspense, {
+              children: (0, yr.jsx)(pr.Suspense, {
                 fallback: null,
-                children: (0, ke.jsx)(Jg.b, {
+                children: (0, yr.jsx)(TS.b, {
                   onNoWebGl: () => {
-                    de("head"), ue(!0)
+                    Br("head"), vr(!0)
                   },
-                  ref: Ke,
+                  ref: Nr,
                   onReady: () => {
-                    var ee, Pe;
-                    null === (ee = Ke.current) || void 0 === ee || ee.resetCamera(), null === (Pe = Ke.current) || void 0 === Pe || Pe.setAllCosmetics(Me)
+                    var rr, tr;
+                    null === (rr = Nr.current) || void 0 === rr || rr.resetCamera(), null === (tr = Nr.current) || void 0 === tr || tr.setAllCosmetics(Lr)
                   },
                   onDrawn: () => {
                     requestAnimationFrame((() => {
                       !async function() {
-                        const ee = Ke.current;
-                        if (!ee) return;
-                        const Me = ee.getDevTools();
+                        const rr = Nr.current;
+                        if (!rr) return;
+                        const Lr = rr.getDevTools();
                         try {
-                          Me && await ve(ee, Me)
-                        } catch (Ee) {
-                          console.warn("Couldn't read the character preview for the Lucky Skin Block's Before", Ee)
+                          Lr && await fr(rr, Lr)
+                        } catch (Kr) {
+                          console.warn("Couldn't read the character preview for the Lucky Skin Block's Before", Kr)
                         } finally {
-                          De.current = !1
+                          cr.current = !1
                         }
-                        if (Ke.current !== ee) return;
-                        Ze.current[0] || (console.warn("The character preview gave no front still: the Lucky Skin Block's Before shows the head"), (0, uP.s)("daily_drop.before_head", "no_front_still"), de("head")), null === Ie.current && (re.current = AU(re.current, Ze.current)), ee.turnCamera(re.current), be(), ee.updateCosmetic(Pe, fe);
-                        const Be = new Promise((ee => {
-                          setTimeout(ee, 1e4)
+                        if (Nr.current !== rr) return;
+                        wr.current[0] || (console.warn("The character preview gave no front still: the Lucky Skin Block's Before shows the head"), (0, wt.q)("daily_drop.before_head", "no_front_still"), Br("head")), null === gr.current && (jr.current = ER(jr.current, wr.current)), rr.turnCamera(jr.current), lr(), rr.updateCosmetic(tr, sr);
+                        const pr = new Promise((rr => {
+                          setTimeout(rr, 1e4)
                         }));
-                        await Promise.race([ee.ensureReadyForCapture(Pe), Be]).catch((ee => {
-                          console.error("Failed to draw the Lucky Skin Block's piece on the character preview", ee)
-                        })), Ke.current === ee && Oe(!0)
+                        await Promise.race([rr.ensureReadyForCapture(tr), pr]).catch((rr => {
+                          console.error("Failed to draw the Lucky Skin Block's piece on the character preview", rr)
+                        })), Nr.current === rr && er(!0)
                       }()
                     }))
                   }
                 })
               })
-            }), Re && (TN.N.includes(Pe) ? (0, ke.jsx)(GU, {
+            }), Zr && (XC.P.includes(tr) ? (0, yr.jsx)(JR, {
               cosmetics: {
-                ...Me,
-                [Pe]: fe
+                ...Lr,
+                [tr]: sr
               }
-            }) : (0, ke.jsx)("img", {
+            }) : (0, yr.jsx)("img", {
               className: "DailyDropRevealAfterPiece",
-              src: `/textures/charSkins/previews/${(0,DU.p)(Pe,fe).previewTex}.png`,
+              src: `/textures/charSkins/previews/${(0,lR.j)(tr,sr).previewTex}.png`,
               alt: "",
               draggable: !1
-            })), !me && !Re && (0, ke.jsx)(ne.d, {}), (0, ke.jsx)("div", {
+            })), !ar && !Zr && (0, yr.jsx)(ur.e, {}), (0, yr.jsx)("div", {
               className: "DailyDropRevealTurn",
-              ...oe
+              ...Yr
             })]
-          }), (0, ke.jsx)("span", {
+          }), (0, yr.jsx)("span", {
             className: "DailyDropRevealFigureLabel SmallTextBold",
-            children: Ue("dailyDrop:after")
+            children: Rr("dailyDrop:after")
           })]
         })]
       })
     }
-    const yU = {
+    const PR = {
         closed: "opening",
         opening: "revealed",
         revealed: "shrinking",
@@ -9870,211 +9856,211 @@ export const modules = {
         equip: "equip",
         remind: "remind"
       },
-      LU = {
+      oR = {
         opening: 900,
         shrinking: 700
       };
 
-    function CU(ee) {
+    function OR(rr) {
       let {
-        drop: Me,
-        onClose: Pe
-      } = ee;
+        drop: Lr,
+        onClose: tr
+      } = rr;
       const {
-        t: fe
-      } = (0, Fe.A)(), {
-        userContext: Ee
-      } = (0, ue.c)(), {
-        state: ge,
-        view: Ke
-      } = (0, uP.x)(), [ie, de] = (0, Be.useState)("closed"), [me] = (0, Be.useState)((() => ({
-        ...Ee.getPlayerCosmetics()
-      }))), [Oe] = (0, Be.useState)((() => (0, uP.i)(Me, me))), [Re, Ze] = (0, Be.useState)(!1), [Se, re] = (0, Be.useState)(!1), [Ie] = (0, Be.useState)((() => null === ge ? Promise.resolve(null) : DP(ge))), [De, be] = (0, Be.useState)(null), ve = (0, mP.b)(), {
-        gameState: ne
-      } = (0, ae.o)(["gameState"]);
-      async function Ae() {
-        const ee = await Ie;
-        ve.current && (null === ee ? (Pe(), async function(ee) {
-          let Me = null;
+        t: sr
+      } = (0, kr.z)(), {
+        userContext: Kr
+      } = (0, vr.b)(), {
+        state: Sr,
+        view: Nr
+      } = (0, wt.w)(), [qr, Br] = (0, pr.useState)("closed"), [ar] = (0, pr.useState)((() => ({
+        ...Kr.getPlayerCosmetics()
+      }))), [er] = (0, pr.useState)((() => (0, wt.i)(Lr, ar))), [Zr, wr] = (0, pr.useState)(!1), [xr, jr] = (0, pr.useState)(!1), [gr] = (0, pr.useState)((() => null === Sr ? Promise.resolve(null) : lt(Sr))), [cr, lr] = (0, pr.useState)(null), fr = (0, et.d)(), {
+        gameState: ur
+      } = (0, Er.q)(["gameState"]);
+      async function Hr() {
+        const rr = await gr;
+        fr.current && (null === rr ? (tr(), async function(rr) {
+          let Lr = null;
           try {
-            const Pe = await IP();
-            null === ee || ee.remindersOn || null !== rP.k.getItem(Pe) || (Me = Pe)
-          } catch (Be) {
-            console.error("Failed to tell whether Lucky Skin Block reminders were ever chosen:", Be)
+            const tr = await ct();
+            null === rr || rr.remindersOn || null !== gt.h.getItem(tr) || (Lr = tr)
+          } catch (pr) {
+            console.error("Failed to tell whether Lucky Skin Block reminders were ever chosen:", pr)
           }
-          if (null === Me) return void await (0, ZP.j)("dailyDrop");
-          const Pe = Me;
-          await (0, ZP.j)("dailyDrop", {
+          if (null === Lr) return void await (0, xt.k)("dailyDrop");
+          const tr = Lr;
+          await (0, xt.k)("dailyDrop", {
             copy: {
               title: "mobilePushNotifications:optInTitle",
               subtitle: "mobilePushNotifications:offerSubtitleDailyDrop"
             },
             onAllow: () => {
-              rP.k.setItem(Pe, !0), vP(null)
+              gt.h.setItem(tr, !0), ut(null)
             }
           })
-        }(ge)) : ((0, ZP.g)(), be(ee), de("remind")))
+        }(Sr)) : ((0, xt.f)(), lr(rr), Br("remind")))
       }
 
-      function oe(ee) {
-        null !== De && function(ee, Me) {
-          rP.k.setItem(ee.askedKey, !0), (0, dP.k)(), (0, uP.s)("daily_drop.remind", Me ? "yes" : "no"), Me && vP(ee.requester)
-        }(De, ee), Pe()
-      }(0, Be.useEffect)((() => {
-        (0, uP.s)("daily_drop.reveal_step", ie)
-      }), [ie]), (0, Be.useEffect)((() => {
-        const ee = LU[ie];
-        if (void 0 === ee) return;
-        const Me = setTimeout((() => {
-          de(yU[ie])
-        }), ee);
+      function Yr(rr) {
+        null !== cr && function(rr, Lr) {
+          gt.h.setItem(rr.askedKey, !0), (0, Bt.o)(), (0, wt.q)("daily_drop.remind", Lr ? "yes" : "no"), Lr && ut(rr.requester)
+        }(cr, rr), tr()
+      }(0, pr.useEffect)((() => {
+        (0, wt.q)("daily_drop.reveal_step", qr)
+      }), [qr]), (0, pr.useEffect)((() => {
+        const rr = oR[qr];
+        if (void 0 === rr) return;
+        const Lr = setTimeout((() => {
+          Br(PR[qr])
+        }), rr);
         return () => {
-          clearTimeout(Me)
+          clearTimeout(Lr)
         }
-      }), [ie]);
-      const we = fe(`dailyDrop:kind_${Oe.lE}`),
-        Je = ge && fe("dailyDrop:collected", {
-          count: ge.collected.length,
-          total: ge.total
+      }), [qr]);
+      const Fr = sr(`dailyDrop:kind_${er.XK}`),
+        ir = Sr && sr("dailyDrop:collected", {
+          count: Sr.collected.length,
+          total: Sr.total
         }),
-        Xe = "revealed" === ie || "shrinking" === ie,
-        le = "equip" !== ie && "remind" !== ie;
-      return (0, ke.jsx)(KN.c, {
+        nr = "revealed" === qr || "shrinking" === qr,
+        Dr = "equip" !== qr && "remind" !== qr;
+      return (0, yr.jsx)(qC.d, {
         className: "DailyDropRevealScreen",
-        close: "remind" === ie ? () => {
-          oe(!1)
-        } : Pe,
+        close: "remind" === qr ? () => {
+          Yr(!1)
+        } : tr,
         togglePointerLock: !1,
         closeOnPressBackground: !1,
-        children: (0, ke.jsxs)("div", {
-          className: Ne()("DailyDropReveal", {
-            DailyDropRevealOpening: "opening" === ie,
-            DailyDropRevealShrinking: "shrinking" === ie,
-            DailyDropRevealFiguresShown: "shrinking" === ie || "equip" === ie || "remind" === ie
+        children: (0, yr.jsxs)("div", {
+          className: Cr()("DailyDropReveal", {
+            DailyDropRevealOpening: "opening" === qr,
+            DailyDropRevealShrinking: "shrinking" === qr,
+            DailyDropRevealFiguresShown: "shrinking" === qr || "equip" === qr || "remind" === qr
           }),
-          children: [(0, ke.jsxs)("div", {
+          children: [(0, yr.jsxs)("div", {
             className: "DailyDropRevealStage",
-            children: [(0, ke.jsx)(VU, {
+            children: [(0, yr.jsx)(WR, {
               className: "DailyDropRevealStageFigures",
-              worn: me,
-              lE: Oe.lE,
-              GE: Oe.GE,
-              prompting: !le
-            }), ("closed" === ie || "opening" === ie) && (0, ke.jsx)(rU.b, {
+              worn: ar,
+              XK: er.XK,
+              MK: er.MK,
+              prompting: !Dr
+            }), ("closed" === qr || "opening" === qr) && (0, yr.jsx)(gR.e, {
               className: "DailyDropRevealBlock",
-              open: "opening" === ie
-            }), Xe && (0, ke.jsx)("div", {
+              open: "opening" === qr
+            }), nr && (0, yr.jsx)("div", {
               className: "DailyDropRevealPiece",
-              children: (0, ke.jsx)("img", {
-                src: `/textures/charSkins/previews/${(0,DU.p)(Oe.lE,Oe.GE).previewTex}.png`,
-                alt: we,
+              children: (0, yr.jsx)("img", {
+                src: `/textures/charSkins/previews/${(0,lR.j)(er.XK,er.MK).previewTex}.png`,
+                alt: Fr,
                 draggable: !1
               })
             })]
-          }), le && (0, ke.jsxs)(ke.Fragment, {
-            children: [(0, ke.jsxs)("div", {
+          }), Dr && (0, yr.jsxs)(yr.Fragment, {
+            children: [(0, yr.jsxs)("div", {
               className: "DailyDropRevealCaption",
-              children: [(0, ke.jsx)("div", {
+              children: [(0, yr.jsx)("div", {
                 className: "DailyDropRevealTitle SmallTextBold",
-                children: Xe ? we : fe("dailyDrop:name")
-              }), "closed" === ie && (0, ke.jsx)("div", {
+                children: nr ? Fr : sr("dailyDrop:name")
+              }), "closed" === qr && (0, yr.jsx)("div", {
                 className: "DailyDropRevealHint SmallTextLight",
-                children: fe("dailyDrop:tapToOpen")
-              }), "revealed" === ie && (0, ke.jsx)("div", {
+                children: sr("dailyDrop:tapToOpen")
+              }), "revealed" === qr && (0, yr.jsx)("div", {
                 className: "DailyDropRevealHint SmallTextLight",
-                children: fe("dailyDrop:tapToContinue")
+                children: sr("dailyDrop:tapToContinue")
               })]
-            }), (0, ke.jsx)("button", {
+            }), (0, yr.jsx)("button", {
               type: "button",
               className: "DailyDropRevealTap",
               "data-pad-default-focus": !0,
-              "aria-label": fe("closed" === ie ? "dailyDrop:tapToOpen" : "dailyDrop:tapToContinue"),
+              "aria-label": sr("closed" === qr ? "dailyDrop:tapToOpen" : "dailyDrop:tapToContinue"),
               onClick: () => {
-                de(yU[ie])
+                Br(PR[qr])
               }
             })]
-          }), "equip" === ie && (0, ke.jsxs)("div", {
+          }), "equip" === qr && (0, yr.jsxs)("div", {
             className: "DailyDropRevealEquip",
-            children: [(0, ke.jsx)("div", {
+            children: [(0, yr.jsx)("div", {
               className: "DailyDropRevealKind SmallTextLight",
-              children: we
-            }), (0, ke.jsx)("div", {
+              children: Fr
+            }), (0, yr.jsx)("div", {
               className: "DailyDropRevealQuestion SmallTextBold",
-              children: fe("dailyDrop:equipQuestion")
-            }), (0, ke.jsxs)("div", {
+              children: sr("dailyDrop:equipQuestion")
+            }), (0, yr.jsxs)("div", {
               className: "DailyDropRevealButtons",
-              children: [(0, ke.jsx)(Ue.h, {
+              children: [(0, yr.jsx)(Rr.d, {
                 className: "DailyDropRevealButton",
-                disabled: Re,
+                disabled: Zr,
                 touchPressOn: "pointerup",
                 onClick: () => {
-                  (0, uP.s)("daily_drop.not_now", Me), Ae()
+                  (0, wt.q)("daily_drop.not_now", Lr), Hr()
                 },
-                children: fe("dailyDrop:notNow")
-              }), (0, ke.jsx)(Ue.h, {
+                children: sr("dailyDrop:notNow")
+              }), (0, yr.jsx)(Rr.d, {
                 className: "DailyDropRevealButton",
-                loading: Re,
+                loading: Zr,
                 padDefaultFocus: !0,
                 touchPressOn: "pointerup",
                 onClick: () => {
                   !async function() {
-                    (0, uP.s)("daily_drop.equip", Me), Ze(!0), re(!1);
+                    (0, wt.q)("daily_drop.equip", Lr), wr(!0), jr(!1);
                     try {
-                      await (0, uP.h)(Ee, Oe.lE, Oe.GE)
-                    } catch (ee) {
-                      return console.error("Failed to equip the Lucky Skin Block's piece", ee), Ze(!1), void re(!0)
+                      await (0, wt.h)(Kr, er.XK, er.MK)
+                    } catch (rr) {
+                      return console.error("Failed to equip the Lucky Skin Block's piece", rr), wr(!1), void jr(!0)
                     }
-                    await Ae()
+                    await Hr()
                   }()
                 },
-                children: fe("dailyDrop:equip")
+                children: sr("dailyDrop:equip")
               })]
-            }), Se && (0, ke.jsx)("div", {
+            }), xr && (0, yr.jsx)("div", {
               className: "DailyDropRevealError SmallTextBold",
-              children: fe("dailyDrop:equipFailed")
-            }), !(0, ae.f)(ne) && (0, ke.jsxs)("button", {
+              children: sr("dailyDrop:equipFailed")
+            }), !(0, Er.g)(ur) && (0, yr.jsxs)("button", {
               type: "button",
               className: "DailyDropRevealCustomise",
-              disabled: Re,
+              disabled: Zr,
               onClick: () => {
-                var ee;
-                (0, uP.s)("daily_drop.customise", Me), ee = Oe.lE, LP.i.cU(fN, ee), ae.d.set({
-                  openEverythingMenuName: WM.r.CUSTOMISATION
-                }), Pe()
+                var rr;
+                (0, wt.q)("daily_drop.customise", Lr), rr = er.XK, ot.l.qN(CC, rr), Er.d.set({
+                  openEverythingMenuName: OL.o.CUSTOMISATION
+                }), tr()
               },
-              children: [fe("dailyDrop:customise"), " ", (0, ke.jsx)(Qe.c, {
+              children: [sr("dailyDrop:customise"), " ", (0, yr.jsx)(br.d, {
                 name: "arrow-right",
                 className: "DailyDropRevealCustomiseArrow"
               })]
-            }), Je && (0, ke.jsxs)("div", {
+            }), ir && (0, yr.jsxs)("div", {
               className: "DailyDropRevealProgress SmallTextLight",
-              children: [Je, "waiting" === (null === Ke || void 0 === Ke ? void 0 : Ke.kind) && ` \xb7 ${fe("dailyDrop:nextInInline",{count:Ke.hours})}`]
+              children: [ir, "waiting" === (null === Nr || void 0 === Nr ? void 0 : Nr.kind) && ` \xb7 ${sr("dailyDrop:nextInInline",{count:Nr.hours})}`]
             })]
-          }), "remind" === ie && (0, ke.jsxs)("div", {
+          }), "remind" === qr && (0, yr.jsxs)("div", {
             className: "DailyDropRevealEquip",
-            children: [(0, ke.jsx)("div", {
+            children: [(0, yr.jsx)("div", {
               className: "DailyDropRevealQuestion SmallTextBold",
-              children: fe("dailyDrop:remindTitle")
-            }), (0, ke.jsx)("div", {
+              children: sr("dailyDrop:remindTitle")
+            }), (0, yr.jsx)("div", {
               className: "DailyDropRevealKind SmallTextLight",
-              children: fe("dailyDrop:remindSubtitle")
-            }), (0, ke.jsxs)("div", {
+              children: sr("dailyDrop:remindSubtitle")
+            }), (0, yr.jsxs)("div", {
               className: "DailyDropRevealButtons",
-              children: [(0, ke.jsx)(Ue.h, {
+              children: [(0, yr.jsx)(Rr.d, {
                 className: "DailyDropRevealButton",
                 padDefaultFocus: !0,
                 touchPressOn: "pointerup",
                 onClick: () => {
-                  oe(!1)
+                  Yr(!1)
                 },
-                children: fe("dailyDrop:remindNo")
-              }), (0, ke.jsx)(Ue.o, {
+                children: sr("dailyDrop:remindNo")
+              }), (0, yr.jsx)(Rr.j, {
                 className: "DailyDropRevealButton",
                 touchPressOn: "pointerup",
                 onClick: () => {
-                  oe(!0)
+                  Yr(!0)
                 },
-                children: fe("dailyDrop:remindYes")
+                children: sr("dailyDrop:remindYes")
               })]
             })]
           })]
@@ -10082,747 +10068,747 @@ export const modules = {
       })
     }
 
-    function WU(ee, Me) {
+    function AR(rr, Lr) {
       const {
-        t: Pe
-      } = (0, Fe.A)(), fe = function(ee, Me) {
+        t: tr
+      } = (0, kr.z)(), sr = function(rr, Lr) {
         const {
-          state: Pe,
-          view: fe
-        } = (0, uP.x)(), [Ee, Ne] = (0, Be.useState)(!1), [Qe, Fe] = (0, Be.useState)(!1), [ge, Ue] = (0, Be.useState)(null), Ke = (0, Be.useRef)(null), ke = (0, Be.useRef)(!1), ie = Me && "ready" === (null === fe || void 0 === fe ? void 0 : fe.kind);
-        (0, Be.useEffect)((() => {
-          ee ? ie && !ke.current && (ke.current = !0, (0, uP.s)("daily_drop.shown", "tile")) : ke.current = !1
-        }), [ee, ie]), (0, Be.useEffect)((() => {
-          ee || (Re(), Fe(!1))
-        }), [ee]);
-        const de = ee && null === ge && !(0, uP.o)(fe);
-        (0, Be.useEffect)((() => {
-          de && ae.d.set({
-            openEverythingMenuName: WM.r.CUSTOMISATION
+          state: tr,
+          view: sr
+        } = (0, wt.w)(), [Kr, Cr] = (0, pr.useState)(!1), [br, kr] = (0, pr.useState)(!1), [Sr, Rr] = (0, pr.useState)(null), Nr = (0, pr.useRef)(null), yr = (0, pr.useRef)(!1), qr = Lr && "ready" === (null === sr || void 0 === sr ? void 0 : sr.kind);
+        (0, pr.useEffect)((() => {
+          rr ? qr && !yr.current && (yr.current = !0, (0, wt.q)("daily_drop.shown", "tile")) : yr.current = !1
+        }), [rr, qr]), (0, pr.useEffect)((() => {
+          rr || (Zr(), kr(!1))
+        }), [rr]);
+        const Br = rr && null === Sr && !(0, wt.p)(sr);
+        (0, pr.useEffect)((() => {
+          Br && Er.d.set({
+            openEverythingMenuName: OL.o.CUSTOMISATION
           })
-        }), [de]);
-        const me = (0, Be.useRef)(!1),
-          Oe = (0, Be.useRef)(ee);
+        }), [Br]);
+        const ar = (0, pr.useRef)(!1),
+          er = (0, pr.useRef)(rr);
 
-        function Re() {
-          null !== Ke.current && (Ke.current = null, Ue(null))
+        function Zr() {
+          null !== Nr.current && (Nr.current = null, Rr(null))
         }
-        return Oe.current = ee, {
-          state: Pe,
-          view: fe,
-          claiming: Ee,
-          claimFailed: Qe,
-          reveal: ge,
+        return er.current = rr, {
+          state: tr,
+          view: sr,
+          claiming: Kr,
+          claimFailed: br,
+          reveal: Sr,
           open: async function() {
-            if (!me.current) {
-              me.current = !0, Ne(!0), Fe(!1);
+            if (!ar.current) {
+              ar.current = !0, Cr(!0), kr(!1);
               try {
                 const {
-                  state: ee,
-                  drop: Me
-                } = await (0, uP.d)();
-                if (null === ee || null === Me) return;
-                if (!Oe.current) return;
-                (0, uP.s)("daily_drop.open", Me), Ke.current = {
-                  state: ee,
-                  drop: Me
-                }, Ue(Ke.current)
-              } catch (ee) {
-                console.error("Failed to claim the Lucky Skin Block", ee), Oe.current && Fe(!0)
+                  state: rr,
+                  drop: Lr
+                } = await (0, wt.e)();
+                if (null === rr || null === Lr) return;
+                if (!er.current) return;
+                (0, wt.q)("daily_drop.open", Lr), Nr.current = {
+                  state: rr,
+                  drop: Lr
+                }, Rr(Nr.current)
+              } catch (rr) {
+                console.error("Failed to claim the Lucky Skin Block", rr), er.current && kr(!0)
               } finally {
-                me.current = !1, Ne(!1)
+                ar.current = !1, Cr(!1)
               }
             }
           },
-          closeReveal: Re
+          closeReveal: Zr
         }
-      }(ee, Me);
+      }(rr, Lr);
       return {
-        shown: (0, uP.o)(fe.view) || null !== fe.reveal,
-        tile: fe.state && fe.view && (0, ke.jsx)(IU, {
-          state: fe.state,
-          view: fe.view,
-          claiming: fe.claiming,
-          onOpen: fe.open
+        shown: (0, wt.p)(sr.view) || null !== sr.reveal,
+        tile: sr.state && sr.view && (0, yr.jsx)(cR, {
+          state: sr.state,
+          view: sr.view,
+          claiming: sr.claiming,
+          onOpen: sr.open
         }),
-        claimFailed: fe.claimFailed && (0, ke.jsx)("div", {
+        claimFailed: sr.claimFailed && (0, yr.jsx)("div", {
           className: "StoreNotice StoreNoticeError",
-          children: Pe("dailyDrop:claimFailed")
+          children: tr("dailyDrop:claimFailed")
         }),
-        reveal: fe.reveal && (0, ke.jsx)(CU, {
-          drop: fe.reveal.drop,
-          onClose: fe.closeReveal
+        reveal: sr.reveal && (0, yr.jsx)(OR, {
+          drop: sr.reveal.drop,
+          onClose: sr.closeReveal
         })
       }
     }
 
-    function YU(ee) {
+    function dR(rr) {
       let {
-        show: Me
-      } = ee;
-      const Pe = WU(Me, Me);
-      return (0, SM.D)(Me && Pe.shown, (0, SM.H)(), (ee => {
-        (0, uP.s)("daily_drop.store_only_open", ee)
-      })), Me && Pe.shown ? (0, ke.jsxs)("div", {
+        show: Lr
+      } = rr;
+      const tr = AR(Lr, Lr);
+      return (0, xL.F)(Lr && tr.shown, (0, xL.H)(), (rr => {
+        (0, wt.q)("daily_drop.store_only_open", rr)
+      })), Lr && tr.shown ? (0, yr.jsxs)("div", {
         className: "Store StoreDailyDropOnly",
-        children: [Pe.claimFailed, Pe.tile && (0, ke.jsx)("div", {
+        children: [tr.claimFailed, tr.tile && (0, yr.jsx)("div", {
           className: "StoreDailyDropOnlyTile",
-          children: Pe.tile
-        }), Pe.reveal]
+          children: tr.tile
+        }), tr.reveal]
       }) : null
     }
-    var TU = Pe(3752),
-      xU = Pe(4383),
-      HU = Pe(36219),
-      qU = Pe(36230);
+    var IR = tr(3867),
+      XR = tr(4530),
+      MR = tr(36027),
+      hR = tr(36037);
 
-    function zU(ee) {
+    function mR(rr) {
       let {
-        view: Me,
-        highlight: Pe,
-        scrollSignal: fe,
-        onScrolledIntoView: Ee
-      } = ee;
+        view: Lr,
+        highlight: tr,
+        scrollSignal: sr,
+        onScrolledIntoView: Kr
+      } = rr;
       const {
-        t: Ne
-      } = (0, Fe.A)(), {
-        purchaseUnderWay: Qe,
-        notice: ge,
-        needsLogin: Ue,
-        buyPack: Ke
-      } = (0, qU.f)("banner");
-      (0, TU.Z)(Me.arm, "banner");
-      const ie = (0, Be.useRef)(null);
-      return (0, Be.useEffect)((() => {
-        var ee;
-        fe > 0 && (null === (ee = ie.current) || void 0 === ee || ee.scrollIntoView({
+        t: Cr
+      } = (0, kr.z)(), {
+        purchaseUnderWay: br,
+        notice: Sr,
+        needsLogin: Rr,
+        buyPack: Nr
+      } = (0, hR.g)("banner");
+      (0, IR.Q)(Lr.arm, "banner");
+      const qr = (0, pr.useRef)(null);
+      return (0, pr.useEffect)((() => {
+        var rr;
+        sr > 0 && (null === (rr = qr.current) || void 0 === rr || rr.scrollIntoView({
           block: "nearest"
-        }), Ee())
-      }), [fe]), (0, ke.jsxs)("div", {
-        ref: ie,
+        }), Kr())
+      }), [sr]), (0, yr.jsxs)("div", {
+        ref: qr,
         className: "NewPlayerDealBanner",
-        children: [(0, ke.jsxs)("div", {
+        children: [(0, yr.jsxs)("div", {
           className: "NewPlayerDealBannerHead",
-          children: [(0, ke.jsx)("div", {
+          children: [(0, yr.jsx)("div", {
             className: "NewPlayerDealBannerTitle",
-            children: Ne("newPlayerDeal:title")
-          }), (0, ke.jsx)(HU.c, {
-            endsAt: Me.endsAt
+            children: Cr("newPlayerDeal:title")
+          }), (0, yr.jsx)(MR.b, {
+            endsAt: Lr.endsAt
           })]
-        }), (0, ke.jsx)(HU.f, {
-          view: Me,
-          needsLogin: Ue,
-          busy: Qe,
-          highlight: Pe,
-          onBuy: ee => {
-            Ke(Me, ee)
+        }), (0, yr.jsx)(MR.c, {
+          view: Lr,
+          needsLogin: Rr,
+          busy: br,
+          highlight: tr,
+          onBuy: rr => {
+            Nr(Lr, rr)
           }
-        }), (0, ke.jsx)(xU.e, {
-          notice: ge,
+        }), (0, yr.jsx)(XR.e, {
+          notice: Sr,
           className: "SmallTextBold NewPlayerDealNotice"
         })]
       })
     }
-    Pe(36221);
-    var pU = Pe(3491),
-      cU = Pe(3761);
+    tr(36035);
+    var GR = tr(3592),
+      QR = tr(3873);
 
-    function jU(ee) {
+    function VR(rr) {
       let {
-        wallet: Me,
-        close: Pe
-      } = ee;
+        wallet: Lr,
+        close: tr
+      } = rr;
       const {
-        t: Be
-      } = (0, Fe.A)();
-      return (0, ke.jsxs)("div", {
+        t: pr
+      } = (0, kr.z)();
+      return (0, yr.jsxs)("div", {
         className: "NewPlayerDealGiftNotice",
-        children: [(0, ke.jsxs)("div", {
+        children: [(0, yr.jsxs)("div", {
           className: "NewPlayerDealGiftNoticeRows",
-          children: [(0, ke.jsx)("span", {
-            children: Be("newPlayerDeal:giftable")
-          }), (0, ke.jsx)(pU.b, {
-            amount: (0, Mg.e)(Me)
-          }), (0, ke.jsx)("span", {
-            children: Be("newPlayerDeal:ungiftable")
-          }), (0, ke.jsx)(pU.b, {
-            amount: Me.ungiftable
+          children: [(0, yr.jsx)("span", {
+            children: pr("newPlayerDeal:giftable")
+          }), (0, yr.jsx)(GR.b, {
+            amount: (0, sS.d)(Lr)
+          }), (0, yr.jsx)("span", {
+            children: pr("newPlayerDeal:ungiftable")
+          }), (0, yr.jsx)(GR.b, {
+            amount: Lr.ungiftable
           })]
-        }), (0, ke.jsx)("div", {
+        }), (0, yr.jsx)("div", {
           className: "NewPlayerDealGiftNoticeWhy",
-          children: Be("newPlayerDeal:ungiftableWhy")
-        }), (0, ke.jsx)(Ue.o, {
+          children: pr("newPlayerDeal:ungiftableWhy")
+        }), (0, yr.jsx)(Rr.j, {
           className: "NewPlayerDealGiftNoticeOk",
-          onClick: Pe,
-          children: Be("general:ok")
+          onClick: tr,
+          children: pr("general:ok")
         })]
       })
     }
 
-    function sU(ee) {
-      OM.NotificationProvider.showCustomPopup({
-        body: Me => (0, ke.jsx)(jU, {
-          wallet: ee,
-          close: Me
+    function zR(rr) {
+      eL.NotificationProvider.showCustomPopup({
+        body: Lr => (0, yr.jsx)(VR, {
+          wallet: rr,
+          close: Lr
         }),
         middleScreenPopupClassName: "NewPlayerDealGiftNoticePopup",
         disableExitButton: !0
       })
     }
-    const hU = {
+    const UR = {
       kind: "board"
     };
-    let tU = !1;
+    let rN = !1;
 
-    function eK(ee) {
-      return "found" === ee.status || "error" === ee.status && "store:giftRecipientLookupFailed" === ee.error ? ee.name : null
-    }(0, SM.x)(KM.prefetchBillingOfferings);
-    const MK = (0, Be.memo)((function(ee) {
-      var Me;
+    function LN(rr) {
+      return "found" === rr.status || "error" === rr.status && "store:giftRecipientLookupFailed" === rr.error ? rr.name : null
+    }(0, xL.v)(NL.prefetchBillingOfferings);
+    const tN = (0, pr.memo)((function(rr) {
+      var Lr;
       let {
-        show: fe
-      } = ee;
+        show: sr
+      } = rr;
       const {
-        t: Ee
-      } = (0, Fe.A)(), {
-        userContext: Qe
-      } = (0, ue.c)(), ge = (0, je.usePurchasesAllowed)(), Ue = Qe !== Xe.NULL_USER_CONTEXT, Ke = Kg(Qe, fe), [ie, de] = (0, Se.c)(), {
-        page: me,
-        urlMode: Oe,
-        goTo: Re
-      } = (0, kg.g)(), Ze = function(ee) {
-        return "superRank" === ee.kind ? "superRank" : "pack" === ee.kind ? ee.pack : null
-      }(me), {
-        openEverythingMenuName: re,
-        gameState: Ie
-      } = (0, ae.o)(["openEverythingMenuName", "gameState"]), De = null !== re, be = "landingPage" === Ie;
-      ! function(ee, Me) {
-        const [fe] = (0, Be.useState)(mg.d), [Ee, Ne] = (0, Be.useState)(!1);
-        fe && Me && !Ee && Ne(!0);
-        const Qe = (0, Ef.u)(),
-          Fe = fe && Ee && ee && !Qe;
-        (0, Be.useEffect)((() => {
-          if (!Fe) return;
-          let ee = null,
-            Me = null,
-            Be = null;
-          const fe = () => !document.hasFocus() || document.activeElement instanceof HTMLIFrameElement || (0, eM.getBillingClient)().purchaseUnderWay,
-            Ee = () => {
-              var Pe;
-              null === (Pe = Be) || void 0 === Pe || Pe(), Be = null, null !== ee && (clearTimeout(ee), ee = null), null !== Me && (clearTimeout(Me), Me = null)
+        t: Kr
+      } = (0, kr.z)(), {
+        userContext: br
+      } = (0, vr.b)(), Sr = (0, Qr.usePurchasesAllowed)(), Rr = br !== nr.NULL_USER_CONTEXT, Nr = BS(br, sr), [qr, Br] = (0, xr.d)(), {
+        page: ar,
+        urlMode: er,
+        goTo: Zr
+      } = (0, aS.f)(), wr = function(rr) {
+        return "superRank" === rr.kind ? "superRank" : "pack" === rr.kind ? rr.pack : null
+      }(ar), {
+        openEverythingMenuName: jr,
+        gameState: gr
+      } = (0, Er.q)(["openEverythingMenuName", "gameState"]), cr = null !== jr, lr = "landingPage" === gr;
+      ! function(rr, Lr) {
+        const [sr] = (0, pr.useState)(vS.h), [Kr, Cr] = (0, pr.useState)(!1);
+        sr && Lr && !Kr && Cr(!0);
+        const br = (0, bs.v)(),
+          kr = sr && Kr && rr && !br;
+        (0, pr.useEffect)((() => {
+          if (!kr) return;
+          let rr = null,
+            Lr = null,
+            pr = null;
+          const sr = () => !document.hasFocus() || document.activeElement instanceof HTMLIFrameElement || (0, rL.getBillingClient)().purchaseUnderWay,
+            Kr = () => {
+              var tr;
+              null === (tr = pr) || void 0 === tr || tr(), pr = null, null !== rr && (clearTimeout(rr), rr = null), null !== Lr && (clearTimeout(Lr), Lr = null)
             },
-            Ne = () => {
-              (0, ig.q)(!1), (0, ig.m)(!1), Ee(), ee = setTimeout((() => {
-                ee = null, Be = (0, dg.b)((() => {
-                  Be = null, fe() ? Ne() : ((0, ig.q)(!0), Me = setTimeout((() => {
-                    Me = null, Be = (0, dg.b)((() => {
-                      Be = null, fe() ? Ne() : (0, ig.m)(!0)
+            Cr = () => {
+              (0, eS.r)(!1), (0, eS.n)(!1), Kr(), rr = setTimeout((() => {
+                rr = null, pr = (0, ZS.b)((() => {
+                  pr = null, sr() ? Cr() : ((0, eS.r)(!0), Lr = setTimeout((() => {
+                    Lr = null, pr = (0, ZS.b)((() => {
+                      pr = null, sr() ? Cr() : (0, eS.n)(!0)
                     }))
-                  }), 3e3), Promise.resolve().then((() => Pe(5678))).then((ee => {
-                    ee.startBackgroundGameSetup()
-                  }), (ee => {
-                    console.warn("Background game setup: its chunk failed to load", ee)
+                  }), 3e3), Promise.resolve().then((() => tr(5848))).then((rr => {
+                    rr.startBackgroundGameSetup()
+                  }), (rr => {
+                    console.warn("Background game setup: its chunk failed to load", rr)
                   })))
                 }))
               }), 2e3)
             };
-          for (const Pe of Og) window.addEventListener(Pe, Ne, {
+          for (const tr of wS) window.addEventListener(tr, Cr, {
             capture: !0,
             passive: !0
           });
-          return Ne(), () => {
-            for (const ee of Og) window.removeEventListener(ee, Ne, {
+          return Cr(), () => {
+            for (const rr of wS) window.removeEventListener(rr, Cr, {
               capture: !0
             });
-            Ee(), (0, ig.q)(!1), (0, ig.m)(!1)
+            Kr(), (0, eS.r)(!1), (0, eS.n)(!1)
           }
-        }), [Fe])
-      }(fe && De && be, "pack" === me.kind), (0, ce.h)(fe), (0, Be.useEffect)((() => {
-        De && (0, KM.prefetchBillingOfferings)()
-      }), [De]), (0, Be.useEffect)((() => {
-        De && !fe && be && (0, Rg.B)()
-      }), [De, fe, be]);
-      const [ve, ne] = (0, Be.useState)(0), [Ae, oe] = (0, Be.useState)(null), [we, Je] = (0, Be.useState)(null), [le, Ge] = (0, Be.useState)(null), [Ve, ye] = (0, Be.useState)(null), [Le, Ce] = (0, Be.useState)(0), We = (0, Be.useRef)(null), Ye = (0, Be.useRef)(null), Te = (0, Be.useRef)(null), xe = (0, Be.useRef)(!1), ze = (0, SM.H)(), pe = (0, Be.useRef)(0);
+        }), [kr])
+      }(sr && cr && lr, "pack" === ar.kind), (0, Gr.i)(sr), (0, pr.useEffect)((() => {
+        cr && (0, NL.prefetchBillingOfferings)()
+      }), [cr]), (0, pr.useEffect)((() => {
+        cr && !sr && lr && (0, xS.w)()
+      }), [cr, sr, lr]);
+      const [fr, ur] = (0, pr.useState)(0), [Hr, Yr] = (0, pr.useState)(null), [Fr, ir] = (0, pr.useState)(null), [Dr, Tr] = (0, pr.useState)(null), [Jr, Wr] = (0, pr.useState)(null), [Pr, or] = (0, pr.useState)(0), Or = (0, pr.useRef)(null), Ar = (0, pr.useRef)(null), dr = (0, pr.useRef)(null), Ir = (0, pr.useRef)(!1), Mr = (0, xL.H)(), hr = (0, pr.useRef)(0);
 
-      function se() {
-        ne((ee => ee + 1))
-      }(0, Be.useEffect)((() => {
-        if (fe) {
-          if (tU = !0, (0, SM.k)(), ze && ze.seq !== pe.current) {
-            var ee;
-            pe.current = ze.seq, "loginResume" !== ze.source && (0, SM.C)();
-            const Me = (0, SM.c)(ze);
-            Oe || Re(Me), ye(null !== (ee = ze.highlight) && void 0 !== ee ? ee : null);
-            const Pe = "newPlayerDeal" === ze.source || "loginResume" === ze.source && void 0 !== ze.highlight && (0, TU.i)(Qe).includes(ze.highlight);
-            Ce((ee => Pe ? ee + 1 : 0)), Je(null), "gift" === ze.mode && ze.giftRecipientName ? Ke.choose(ze.giftRecipientName, "prefilled") : Ke.clear(), "gift" !== ze.mode || ze.giftRecipientName || se()
+      function mr() {
+        ur((rr => rr + 1))
+      }(0, pr.useEffect)((() => {
+        if (sr) {
+          if (rN = !0, (0, xL.l)(), Mr && Mr.seq !== hr.current) {
+            var rr;
+            hr.current = Mr.seq, "loginResume" !== Mr.source && (0, xL.B)();
+            const Lr = (0, xL.d)(Mr);
+            er || Zr(Lr), Wr(null !== (rr = Mr.highlight) && void 0 !== rr ? rr : null);
+            const tr = "newPlayerDeal" === Mr.source || "loginResume" === Mr.source && void 0 !== Mr.highlight && (0, IR.h)(br).includes(Mr.highlight);
+            or((rr => tr ? rr + 1 : 0)), ir(null), "gift" === Mr.mode && Mr.giftRecipientName ? Nr.choose(Mr.giftRecipientName, "prefilled") : Nr.clear(), "gift" !== Mr.mode || Mr.giftRecipientName || mr()
           }
-        } else Ce(0)
-      }), [fe, ze]), (0, SM.D)(fe, ze, (ee => {
-        (0, nM.reportAnalyticsClick)({
+        } else or(0)
+      }), [sr, Mr]), (0, xL.F)(sr, Mr, (rr => {
+        (0, uL.reportAnalyticsClick)({
           id: "store.open",
-          value: ee
+          value: rr
         })
       }));
-      const he = (0, TU.W)(),
-        te = null !== Ve && null === he && null === (0, TU.m)((0, TU.e)(Qe)) && (0, TU.i)(Qe).includes(Ve);
-      (0, Be.useEffect)((() => {
-        if (!Ve) return;
-        const ee = setTimeout((() => {
-          ye(null)
-        }), te ? 15e3 : 4e3);
+      const Vr = (0, IR.N)(),
+        zr = null !== Jr && null === Vr && null === (0, IR.i)((0, IR.d)(br)) && (0, IR.h)(br).includes(Jr);
+      (0, pr.useEffect)((() => {
+        if (!Jr) return;
+        const rr = setTimeout((() => {
+          Wr(null)
+        }), zr ? 15e3 : 4e3);
         return () => {
-          clearTimeout(ee)
+          clearTimeout(rr)
         }
-      }), [Ve, te]), (0, Be.useLayoutEffect)((() => {
-        const ee = We.current;
-        if (!fe || !ee) return Ye.current = null, void(Te.current = null);
-        var Me;
-        if (Ze) Ye.current = Ze, null === (Me = ee.querySelector(".StoreDetailBackButton, .CosmeticShopDetailBackButton")) || void 0 === Me || Me.focus();
-        else if (Ye.current) {
-          const Me = Te.current;
-          null !== Me && (ee.scrollTop = Me);
-          const Pe = ee.querySelector(`[data-store-item="${Ye.current}"]`);
-          if (Pe) {
-            const Be = Pe.getBoundingClientRect(),
-              fe = ee.getBoundingClientRect();
-            Pe.focus({
-              preventScroll: null !== Me && Be.bottom > fe.top && Be.top < fe.bottom
+      }), [Jr, zr]), (0, pr.useLayoutEffect)((() => {
+        const rr = Or.current;
+        if (!sr || !rr) return Ar.current = null, void(dr.current = null);
+        var Lr;
+        if (wr) Ar.current = wr, null === (Lr = rr.querySelector(".StoreDetailBackButton, .CosmeticShopDetailBackButton")) || void 0 === Lr || Lr.focus();
+        else if (Ar.current) {
+          const Lr = dr.current;
+          null !== Lr && (rr.scrollTop = Lr);
+          const tr = rr.querySelector(`[data-store-item="${Ar.current}"]`);
+          if (tr) {
+            const pr = tr.getBoundingClientRect(),
+              sr = rr.getBoundingClientRect();
+            tr.focus({
+              preventScroll: null !== Lr && pr.bottom > sr.top && pr.top < sr.bottom
             })
           }
-          Ye.current = null
+          Ar.current = null
         }
-      }), [Ze, fe]), (0, Be.useEffect)((() => {
-        Je(null)
-      }), [Ke.query]), (0, Be.useEffect)((() => {
-        if (!le) return;
-        const ee = setTimeout((() => {
-          Ge(null)
+      }), [wr, sr]), (0, pr.useEffect)((() => {
+        ir(null)
+      }), [Nr.query]), (0, pr.useEffect)((() => {
+        if (!Dr) return;
+        const rr = setTimeout((() => {
+          Tr(null)
         }), 8e3);
         return () => {
-          clearTimeout(ee)
+          clearTimeout(rr)
         }
-      }), [le]);
-      const MM = Qe.superRankInfo,
-        PM = Qe.isLoggedIn() || (0, je.guestsMayBuy)(),
-        BM = Qe.getOwnedCosmeticPacks(),
-        fM = (0, Qg.l)(Ke.query),
-        EM = (0, Qg.f)({
-          mode: fM,
-          loggedIn: Ue ? PM : null,
-          superRankInfo: MM,
-          soldTierId: (0, He.t)(Date.now()).product.tierId,
+      }), [Dr]);
+      const Ur = br.superRankInfo,
+        LL = br.isLoggedIn() || (0, Qr.guestsMayBuy)(),
+        tL = br.getOwnedCosmeticPacks(),
+        pL = (0, RS.p)(Nr.query),
+        sL = (0, RS.f)({
+          mode: pL,
+          loggedIn: Rr ? LL : null,
+          superRankInfo: Ur,
+          soldTierId: (0, Xr.x)(Date.now()).product.tierId,
           now: Date.now(),
-          ownedPacks: BM,
-          packs: jF.p,
-          recipient: Ke.recipient
+          ownedPacks: tL,
+          packs: Uk.o,
+          recipient: Nr.recipient
         });
-      (0, Be.useEffect)((() => {
-        if (!PM || !fe) return;
-        const ee = (0, TU.i)(Qe),
-          Me = (0, SM.C)((Me => !0 !== Me.newPlayerDeal && !ee.includes(Me.item))),
-          Pe = Me && (0, Qg.k)(Me, jF.p);
-        Me && Pe && ((0, nM.reportAnalyticsClick)({
+      (0, pr.useEffect)((() => {
+        if (!LL || !sr) return;
+        const rr = (0, IR.h)(br),
+          Lr = (0, xL.B)((Lr => !0 !== Lr.newPlayerDeal && !rr.includes(Lr.item))),
+          tr = Lr && (0, RS.n)(Lr, Uk.o);
+        Lr && tr && ((0, uL.reportAnalyticsClick)({
           id: "store.login_resume",
-          value: Me.item
-        }), (0, SM.n)(Pe))
-      }), [PM, fe]);
-      const NM = fe && "gift" === fM,
-        QM = (0, Be.useRef)(NM);
-      QM.current = NM;
-      const FM = "none" !== Ke.recipient.status,
-        gM = (0, Be.useRef)(!1);
-      (0, Be.useEffect)((() => {
-        NM ? FM && !gM.current && (gM.current = !0, async function(ee) {
-          var Me;
-          if ("gift" === (null === (Me = (0, cU.k)()) || void 0 === Me ? void 0 : Me.show)) return void sU(cU.d);
-          const Pe = await (0, Mg.g)();
-          null !== Pe && Pe.ungiftable > 0 && ee() && sU(Pe)
-        }((() => QM.current))) : gM.current = !1
-      }), [NM, FM]);
-      const UM = (0, Qg.m)({
-        superRankDaysLeft: EM.superRankDaysLeft,
-        openedThisSession: tU || fe,
-        seenNewItems: (0, SM.h)()
+          value: Lr.item
+        }), (0, xL.o)(tr))
+      }), [LL, sr]);
+      const KL = sr && "gift" === pL,
+        CL = (0, pr.useRef)(KL);
+      CL.current = KL;
+      const bL = "none" !== Nr.recipient.status,
+        kL = (0, pr.useRef)(!1);
+      (0, pr.useEffect)((() => {
+        KL ? bL && !kL.current && (kL.current = !0, async function(rr) {
+          var Lr;
+          if ("gift" === (null === (Lr = (0, QR.l)()) || void 0 === Lr ? void 0 : Lr.show)) return void zR(QR.e);
+          const tr = await (0, sS.f)();
+          null !== tr && tr.ungiftable > 0 && rr() && zR(tr)
+        }((() => CL.current))) : kL.current = !1
+      }), [KL, bL]);
+      const SL = (0, RS.t)({
+        superRankDaysLeft: sL.superRankDaysLeft,
+        openedThisSession: rN || sr,
+        seenNewItems: (0, xL.j)()
       });
-      (0, Be.useEffect)((() => {
-        (0, SM.z)(UM)
-      }), [UM]);
-      const kM = "self" === fM,
-        iM = WU(fe, fe && kM && "board" === me.kind);
-      if (!fe || !ge) return null;
-      const dM = de > ie && ie <= 700,
-        mM = !dM && de <= 420,
-        OM = "gift" === fM ? eK(Ke.recipient) : null,
-        RM = null !== Ae,
-        uM = "gift" === fM ? {
-          name: OM,
-          cosmetics: Ke.recipientCosmetics,
+      (0, pr.useEffect)((() => {
+        (0, xL.x)(SL)
+      }), [SL]);
+      const RL = "self" === pL,
+        yL = AR(sr, sr && RL && "board" === ar.kind);
+      if (!sr || !Sr) return null;
+      const qL = Br > qr && qr <= 700,
+        BL = !qL && Br <= 420,
+        aL = "gift" === pL ? LN(Nr.recipient) : null,
+        eL = null !== Hr,
+        ZL = "gift" === pL ? {
+          name: aL,
+          cosmetics: Nr.recipientCosmetics,
           gift: !0
         } : {
-          name: Ue && Qe.getPlayerName() || null,
-          cosmetics: Qe.getPlayerCosmetics(),
+          name: Rr && br.getPlayerName() || null,
+          cosmetics: br.getPlayerCosmetics(),
           gift: !1
         };
 
-      function ZM(ee) {
-        (0, eg.b)(ee, "gift" === fM ? Ke.query.trim() : null)
+      function vL(rr) {
+        (0, pS.c)(rr, "gift" === pL ? Nr.query.trim() : null)
       }
 
-      function rM(ee, Me) {
-        (0, nM.reportAnalyticsClick)({
+      function wL(rr, Lr) {
+        (0, uL.reportAnalyticsClick)({
           id: "store.purchase_done",
-          value: `${Me?"gift":"self"}:${ee}`
-        }), Me && (Ke.recordGift(Me.name, ee), IM(Me))
+          value: `${Lr?"gift":"self"}:${rr}`
+        }), Lr && (Nr.recordGift(Lr.name, rr), jL(Lr))
       }
 
-      function IM(ee) {
-        ! function(ee) {
+      function jL(rr) {
+        ! function(rr) {
           try {
-            rP.k.setItem(Fg, (0, Qg.w)(Ug(), ee))
+            gt.h.setItem(NS, (0, RS.z)(qS(), rr))
           } catch {}
         }({
-          name: ee.name,
-          cosmetics: ee.cosmetics
-        }), Re(hU), Ge((Me => {
-          var Pe;
+          name: rr.name,
+          cosmetics: rr.cosmetics
+        }), Zr(UR), Tr((Lr => {
+          var tr;
           return {
-            name: ee.name,
-            seq: (null !== (Pe = null === Me || void 0 === Me ? void 0 : Me.seq) && void 0 !== Pe ? Pe : 0) + 1
+            name: rr.name,
+            seq: (null !== (tr = null === Lr || void 0 === Lr ? void 0 : Lr.seq) && void 0 !== tr ? tr : 0) + 1
           }
         }))
       }
-      async function DM(ee) {
-        var Me, Pe;
-        if (xe.current) return;
-        if (!PM) return void ZM(ee);
-        Je(null), ye(null);
-        const Be = "gift" === fM ? {
-          name: eK(Ke.recipient),
-          cosmetics: Ke.recipientCosmetics
+      async function gL(rr) {
+        var Lr, tr;
+        if (Ir.current) return;
+        if (!LL) return void vL(rr);
+        ir(null), Wr(null);
+        const pr = "gift" === pL ? {
+          name: LN(Nr.recipient),
+          cosmetics: Nr.recipientCosmetics
         } : null;
-        if (Be && !Be.name) return void se();
-        const fe = "superRank" === ee ? (0, He.t)(Date.now()).id : (0, sF.d)(ee);
-        xe.current = !0;
-        const Ee = await (0, Eg.c)(fe, null !== (Me = null === Be || void 0 === Be ? void 0 : Be.name) && void 0 !== Me ? Me : null);
-        if (xe.current = !1, !Ee) return;
-        oe(ee);
-        const Ne = await Mg.k.purchase(fe, null !== (Pe = null === Be || void 0 === Be ? void 0 : Be.name) && void 0 !== Pe ? Pe : null, Ee);
-        if (oe(null), Ne) return Ne === hF.d.rankTierNotSold && (0, ce.c)(fe), void Je(Ne);
-        if (rM(ee, Be), Be && (0, Ng.e)(fe, Ee, Be.name), !Be) {
-          await (0, Pg.flushClientAnalyticsEvents)();
-          const Me = (0, sF.q)(fe);
-          (0, tF.refreshWithoutConfirmation)("rankTime" === (null === Me || void 0 === Me ? void 0 : Me.kind) ? (0, He.l)(Me.tierId).welcomePath : `/pack-welcome/${ee}`)
+        if (pr && !pr.name) return void mr();
+        const sr = "superRank" === rr ? (0, Xr.x)(Date.now()).id : (0, rS.e)(rr);
+        Ir.current = !0;
+        const Kr = await (0, kS.e)(sr, null !== (Lr = null === pr || void 0 === pr ? void 0 : pr.name) && void 0 !== Lr ? Lr : null);
+        if (Ir.current = !1, !Kr) return;
+        Yr(rr);
+        const Cr = await sS.i.purchase(sr, null !== (tr = null === pr || void 0 === pr ? void 0 : pr.name) && void 0 !== tr ? tr : null, Kr);
+        if (Yr(null), Cr) return Cr === LS.b.rankTierNotSold && (0, Gr.c)(sr), void ir(Cr);
+        if (wL(rr, pr), pr && (0, SS.e)(sr, Kr, pr.name), !pr) {
+          await (0, KS.flushClientAnalyticsEvents)();
+          const Lr = (0, rS.t)(sr);
+          (0, tS.refreshWithoutConfirmation)("rankTime" === (null === Lr || void 0 === Lr ? void 0 : Lr.kind) ? (0, Xr.l)(Lr.tierId).welcomePath : `/pack-welcome/${rr}`)
         }
       }
-      const bM = Ne()("Store", {
-        StoreGift: "gift" === fM,
-        StorePortrait: dM,
-        StoreCompact: mM
+      const cL = Cr()("Store", {
+        StoreGift: "gift" === pL,
+        StorePortrait: qL,
+        StoreCompact: BL
       });
-      if ("pack" === me.kind) {
-        const ee = me.pack,
-          Me = EM.packs.find((Me => Me.pack === ee));
-        return (0, ke.jsx)("div", {
-          ref: We,
+      if ("pack" === ar.kind) {
+        const rr = ar.pack,
+          Lr = sL.packs.find((Lr => Lr.pack === rr));
+        return (0, yr.jsx)("div", {
+          ref: Or,
           className: "CosmeticShopContainer",
-          children: (0, ke.jsx)(fg.d, {
-            pack: ee,
+          children: (0, yr.jsx)(bS.f, {
+            pack: rr,
             onBack: () => {
-              Re(hU)
+              Zr(UR)
             },
-            onPurchased: Me => {
-              rM(ee, Me ? {
-                name: Me,
+            onPurchased: Lr => {
+              wL(rr, Lr ? {
+                name: Lr,
                 cosmetics: null
               } : null)
             },
-            giftCta: "gift" === fM && OM && Me && (0, ke.jsxs)(ke.Fragment, {
-              children: [(0, ke.jsx)(vg.h, {
-                state: Me.state,
-                item: ee,
-                price: (vM = ee, "superRank" === vM ? (0, He.t)(Date.now()).price : (0, sF.f)(vM)),
-                busy: RM,
+            giftCta: "gift" === pL && aL && Lr && (0, yr.jsxs)(yr.Fragment, {
+              children: [(0, yr.jsx)(ES.h, {
+                state: Lr.state,
+                item: rr,
+                price: (lL = rr, "superRank" === lL ? (0, Xr.x)(Date.now()).price : (0, rS.i)(lL)),
+                busy: eL,
                 onAct: () => {
-                  DM(ee)
+                  gL(rr)
                 },
                 onNeedRecipient: () => {
-                  Re(hU), se()
+                  Zr(UR), mr()
                 },
                 onLogin: () => {
-                  ZM(ee)
+                  vL(rr)
                 },
-                highlight: Ve === ee
-              }), we && (0, ke.jsx)("span", {
+                highlight: Jr === rr
+              }), Fr && (0, yr.jsx)("span", {
                 className: "CosmeticShopGiftError SmallTextBold",
-                children: Ee(we)
+                children: Kr(Fr)
               })]
             }),
-            ownedPacks: BM,
-            startAsGift: "gift" === fM,
-            initialGiftRecipient: "gift" === fM ? null !== OM && void 0 !== OM ? OM : Ke.query.trim() : "",
-            highlightCta: Ve === ee
-          }, ee)
+            ownedPacks: tL,
+            startAsGift: "gift" === pL,
+            initialGiftRecipient: "gift" === pL ? null !== aL && void 0 !== aL ? aL : Nr.query.trim() : "",
+            highlightCta: Jr === rr
+          }, rr)
         })
       }
-      var vM;
-      return "superRank" === me.kind && null !== EM.superRank ? (0, ke.jsx)("div", {
-        ref: We,
-        className: Ne()(bM, "StoreDetailView"),
-        children: (0, ke.jsx)(OU, {
-          state: EM.superRank.state,
-          daysLeft: EM.superRankDaysLeft,
-          wearer: uM,
-          mode: fM,
-          giftName: OM,
-          busy: RM,
-          highlight: "superRank" === Ve,
-          purchaseError: we,
+      var lL;
+      return "superRank" === ar.kind && null !== sL.superRank ? (0, yr.jsx)("div", {
+        ref: Or,
+        className: Cr()(cL, "StoreDetailView"),
+        children: (0, yr.jsx)(wR, {
+          state: sL.superRank.state,
+          daysLeft: sL.superRankDaysLeft,
+          wearer: ZL,
+          mode: pL,
+          giftName: aL,
+          busy: eL,
+          highlight: "superRank" === Jr,
+          purchaseError: Fr,
           onBack: () => {
-            Re(hU)
+            Zr(UR)
           },
           onChooseRecipient: () => {
-            Re(hU), se()
+            Zr(UR), mr()
           },
           onAct: () => {
-            DM("superRank")
+            gL("superRank")
           },
           onLogin: () => {
-            ZM("superRank")
+            vL("superRank")
           }
         })
-      }) : (0, ke.jsxs)("div", {
-        ref: We,
-        className: bM,
-        onScroll: ee => {
-          Te.current = ee.currentTarget.scrollTop
+      }) : (0, yr.jsxs)("div", {
+        ref: Or,
+        className: cL,
+        onScroll: rr => {
+          dr.current = rr.currentTarget.scrollTop
         },
-        children: [(0, ke.jsx)("div", {
+        children: [(0, yr.jsx)("div", {
           className: "StoreTopRow",
-          children: (0, ke.jsx)(bg, {
-            selfName: Ue ? Qe.getPlayerName() : "",
-            giftRecipient: Ke,
-            suggestionsVersion: null !== (Me = null === le || void 0 === le ? void 0 : le.seq) && void 0 !== Me ? Me : 0,
-            pulseSignal: ve,
-            disabled: RM || !Ue
+          children: (0, yr.jsx)(HS, {
+            selfName: Rr ? br.getPlayerName() : "",
+            giftRecipient: Nr,
+            suggestionsVersion: null !== (Lr = null === Dr || void 0 === Dr ? void 0 : Dr.seq) && void 0 !== Lr ? Lr : 0,
+            pulseSignal: fr,
+            disabled: eL || !Rr
           })
-        }), le && (0, ke.jsxs)("div", {
+        }), Dr && (0, yr.jsxs)("div", {
           className: "StoreNotice StoreNoticeGiftSent",
           onClick: () => {
-            Ge(null)
+            Tr(null)
           },
-          children: [(0, ke.jsx)(Bg.e, {
-            showSignal: le.seq
-          }), Qg.b, " ", Ee("store:giftSent", {
-            name: le.name
+          children: [(0, yr.jsx)(CS.d, {
+            showSignal: Dr.seq
+          }), RS.b, " ", Kr("store:giftSent", {
+            name: Dr.name
           })]
-        }, le.seq), !le && we && (0, ke.jsx)("div", {
+        }, Dr.seq), !Dr && Fr && (0, yr.jsx)("div", {
           className: "StoreNotice StoreNoticeError",
-          children: Ee(we)
-        }), kM && iM.claimFailed, (0, ke.jsx)(dU, {
-          layout: EM,
-          mountAtOnce: null !== Ye.current,
-          bundleGift: "gift" === fM ? {
-            recipientName: OM,
-            lookingUp: "pending" === Ke.recipient.status,
-            busy: RM,
-            onNeedRecipient: se,
-            onSent: ee => {
-              (0, nM.reportAnalyticsClick)({
+          children: Kr(Fr)
+        }), RL && yL.claimFailed, (0, yr.jsx)(ZR, {
+          layout: sL,
+          mountAtOnce: null !== Ar.current,
+          bundleGift: "gift" === pL ? {
+            recipientName: aL,
+            lookingUp: "pending" === Nr.recipient.status,
+            busy: eL,
+            onNeedRecipient: mr,
+            onSent: rr => {
+              (0, uL.reportAnalyticsClick)({
                 id: "store.purchase_done",
                 value: "gift:superGems"
-              }), IM({
-                name: ee,
-                cosmetics: Ke.recipientCosmetics
+              }), jL({
+                name: rr,
+                cosmetics: Nr.recipientCosmetics
               })
             }
           } : null,
-          superRankTotalDays: (0, Qg.p)(MM),
-          busy: RM,
-          highlightItem: Ve,
-          onOpen: function(ee) {
-            (0, nM.reportAnalyticsClick)({
+          superRankTotalDays: (0, RS.v)(Ur),
+          busy: eL,
+          highlightItem: Jr,
+          onOpen: function(rr) {
+            (0, uL.reportAnalyticsClick)({
               id: "store.item_open",
-              value: ee
-            }), Re((0, SM.d)(ee))
+              value: rr
+            }), Zr((0, xL.f)(rr))
           },
-          onAct: DM,
-          onNeedRecipient: se,
-          onLogin: ZM,
-          dailyDropTile: kM && iM.tile,
-          rankWearer: uM,
-          dealBanner: "self" === fM && null !== he && (0, ke.jsx)(zU, {
-            view: he,
-            highlight: Ve,
-            scrollSignal: Le,
+          onAct: gL,
+          onNeedRecipient: mr,
+          onLogin: vL,
+          dailyDropTile: RL && yL.tile,
+          rankWearer: ZL,
+          dealBanner: "self" === pL && null !== Vr && (0, yr.jsx)(mR, {
+            view: Vr,
+            highlight: Jr,
+            scrollSignal: Pr,
             onScrolledIntoView: () => {
-              Ce(0)
+              or(0)
             }
           })
-        }), "gift" !== fM && !(0, qe.b)(Date.now()) && (0, ke.jsx)(SU, {}), iM.reveal]
+        }), yL.reveal]
       })
     }));
-    var PK = Pe(3790),
-      BK = Pe(10287),
-      fK = Pe(10108),
-      EK = Pe(4003),
-      NK = Pe(3783),
-      QK = Pe(3866),
-      FK = Pe(3875),
-      gK = Pe(3881),
-      UK = Pe(3885),
-      KK = Pe(3950),
-      kK = Pe(3933),
-      iK = Pe(3434),
-      dK = Pe(3494),
-      mK = Pe(3453),
-      OK = Pe(2375),
-      RK = Pe(3896),
-      uK = Pe(4561),
-      ZK = Pe(3497),
-      SK = Pe(919);
+    var pN = tr(3900),
+      sN = tr(10259),
+      KN = tr(10101),
+      CN = tr(4118),
+      bN = tr(3893),
+      kN = tr(3979),
+      SN = tr(3994),
+      RN = tr(3996),
+      NN = tr(4005),
+      yN = tr(4065),
+      qN = tr(4051),
+      BN = tr(3510),
+      aN = tr(3595),
+      eN = tr(3539),
+      ZN = tr(2361),
+      vN = tr(4011),
+      wN = tr(4664),
+      xN = tr(3602),
+      jN = tr(900);
 
-    function rK(ee) {
+    function gN(rr) {
       let {
-        show: Me
-      } = ee;
-      return Me ? (0, ke.jsx)(IK, {}) : null
+        show: Lr
+      } = rr;
+      return Lr ? (0, yr.jsx)(cN, {}) : null
     }
 
-    function IK() {
+    function cN() {
       const {
-        t: ee
-      } = (0, Fe.A)(), {
-        followsLeader: Me
-      } = (0, NK.f)(), {
-        loading: Pe,
-        friends: fe,
-        requests: Ee,
-        invites: ge,
-        sameNetwork: Ke
-      } = (0, QM.l)(), {
-        userContext: ie
-      } = (0, ue.c)(), {
-        hideSocialLocationFrom: de
-      } = (0, ae.o)(["hideSocialLocationFrom"]), me = SK.m && (0, bM.p)(de), [Oe, Re] = (0, Be.useState)(ZK.l);
-      (0, Be.useEffect)((() => {
-        (0, ZK.c)()
+        t: rr
+      } = (0, kr.z)(), {
+        followsLeader: Lr
+      } = (0, bN.h)(), {
+        loading: tr,
+        friends: sr,
+        requests: Kr,
+        invites: Sr,
+        sameNetwork: Nr
+      } = (0, bL.g)(), {
+        userContext: qr
+      } = (0, vr.b)(), {
+        hideSocialLocationFrom: Br
+      } = (0, Er.q)(["hideSocialLocationFrom"]), ar = jN.m && (0, lL.n)(Br), [er, Zr] = (0, pr.useState)(xN.i);
+      (0, pr.useEffect)((() => {
+        (0, xN.b)()
       }), []);
-      const Ze = Ee.map((ee => ee.name)),
+      const wr = Kr.map((rr => rr.name)),
         {
-          state: Se,
-          recentRequesters: re
-        } = (0, kK.l)(),
-        Ie = new Map([...("loaded" === Se.status ? Se.recentPlayers : []).map((ee => [ee.preview.name, ee])), ...re.map((ee => [ee.name, ee]))]);
-      return (0, ke.jsx)("div", {
+          state: xr,
+          recentRequesters: jr
+        } = (0, qN.q)(),
+        gr = new Map([...("loaded" === xr.status ? xr.recentPlayers : []).map((rr => [rr.preview.name, rr])), ...jr.map((rr => [rr.name, rr]))]);
+      return (0, yr.jsx)("div", {
         className: "SocialMenu",
-        children: (0, ke.jsxs)("div", {
+        children: (0, yr.jsxs)("div", {
           className: "SocialMenuInner",
-          children: [(0, ke.jsxs)("div", {
+          children: [(0, yr.jsxs)("div", {
             className: "SocialMenuColumn",
-            children: [(0, ke.jsxs)("div", {
+            children: [(0, yr.jsxs)("div", {
               className: "SocialMenuBox SocialMenuAddFriend",
-              children: [(0, ke.jsx)(UK.e, {
-                label: ee("socialBar:addFriend")
-              }), (0, ke.jsx)(uK.b, {
+              children: [(0, yr.jsx)(NN.e, {
+                label: rr("socialBar:addFriend")
+              }), (0, yr.jsx)(wN.e, {
                 analyticsValue: "social_menu"
-              }), (0, ke.jsx)(RK.c, {
+              }), (0, yr.jsx)(vN.e, {
                 surface: "social_menu",
                 prefetchOnMount: !0
               })]
-            }), ge.length > 0 && (0, ke.jsxs)("div", {
+            }), Sr.length > 0 && (0, yr.jsxs)("div", {
               className: "SocialMenuBox SocialMenuInvites",
-              children: [(0, ke.jsx)(UK.e, {
-                label: ee("socialBar:invites"),
-                meta: ge.length
-              }), ge.map((Me => (0, ke.jsxs)("div", {
+              children: [(0, yr.jsx)(NN.e, {
+                label: rr("socialBar:invites"),
+                meta: Sr.length
+              }), Sr.map((Lr => (0, yr.jsxs)("div", {
                 className: "SocialMenuInvite",
-                children: [(0, ke.jsx)("div", {
+                children: [(0, yr.jsx)("div", {
                   className: "SocialMenuInviteIcon",
-                  children: (0, ke.jsx)(iK.d, {
-                    invite: Me
+                  children: (0, yr.jsx)(BN.e, {
+                    invite: Lr
                   })
-                }), (0, ke.jsx)("div", {
+                }), (0, yr.jsx)("div", {
                   className: "SocialMenuInviteText",
-                  children: (0, ke.jsx)(iK.g, {
-                    invite: Me
+                  children: (0, yr.jsx)(BN.h, {
+                    invite: Lr
                   })
-                }), (0, ke.jsx)(Ue.o, {
+                }), (0, yr.jsx)(Rr.j, {
                   className: "SocialMenuInviteJoin SmallTextLight",
                   onClick: () => {
-                    (0, dK.e)(Me)
+                    (0, aN.d)(Lr)
                   },
                   analyticsClick: {
                     id: "social.accept_invite",
-                    value: `social_menu:${Me.destination.kind}`
+                    value: `social_menu:${Lr.destination.kind}`
                   },
-                  children: ee("general:join")
-                }), (0, ke.jsx)(DM.g, {
-                  tooltipInner: (0, ke.jsx)(ke.Fragment, {
-                    children: ee("general:decline")
+                  children: rr("general:join")
+                }), (0, yr.jsx)(cL.i, {
+                  tooltipInner: (0, yr.jsx)(yr.Fragment, {
+                    children: rr("general:decline")
                   }),
                   delayShow: 0,
-                  children: (0, ke.jsx)(Ue.k, {
+                  children: (0, yr.jsx)(Rr.e, {
                     className: "SocialMenuInviteDecline",
-                    padDefaultFocus: "invite" === (null === Oe || void 0 === Oe ? void 0 : Oe.kind) && Oe.inviteId === Me.id,
+                    padDefaultFocus: "invite" === (null === er || void 0 === er ? void 0 : er.kind) && er.inviteId === Lr.id,
                     onClick: () => {
-                      QM.c.declineInvite(Me.id)
+                      bL.b.declineInvite(Lr.id)
                     },
                     analyticsClick: {
                       id: "social.decline_invite",
-                      value: `social_menu:${Me.destination.kind}`
+                      value: `social_menu:${Lr.destination.kind}`
                     },
-                    children: (0, ke.jsx)(Qe.c, {
+                    children: (0, yr.jsx)(br.d, {
                       name: "xmark"
                     })
                   })
                 })]
-              }, Me.id)))]
-            }), (0, ke.jsxs)("div", {
-              className: Ne()("SocialMenuBox SocialMenuRequests", {
-                SocialMenuBoxEmpty: !Pe && 0 === Ee.length
+              }, Lr.id)))]
+            }), (0, yr.jsxs)("div", {
+              className: Cr()("SocialMenuBox SocialMenuRequests", {
+                SocialMenuBoxEmpty: !tr && 0 === Kr.length
               }),
-              children: [(0, ke.jsx)(UK.e, {
-                label: (0, ke.jsxs)(ke.Fragment, {
-                  children: [(0, ke.jsx)(Qe.c, {
-                    name: OK.e
-                  }), " ", ee("socialBar:requests")]
+              children: [(0, yr.jsx)(NN.e, {
+                label: (0, yr.jsxs)(yr.Fragment, {
+                  children: [(0, yr.jsx)(br.d, {
+                    name: ZN.g
+                  }), " ", rr("socialBar:requests")]
                 }),
-                meta: (0, ke.jsxs)(ke.Fragment, {
-                  children: [Ee.length, Ee.length === bM.r && (0, ke.jsx)("span", {
+                meta: (0, yr.jsxs)(yr.Fragment, {
+                  children: [Kr.length, Kr.length === lL.o && (0, yr.jsx)("span", {
                     className: "SocialSectionTitleLimit",
-                    children: ee("socialBar:limitReached")
+                    children: rr("socialBar:limitReached")
                   })]
                 })
-              }), Pe && (0, ke.jsx)("div", {
+              }), tr && (0, yr.jsx)("div", {
                 className: "SocialMenuLoading",
-                children: (0, ke.jsx)(ne.d, {})
-              }), !Pe && 0 === Ee.length && (0, ke.jsx)("div", {
+                children: (0, yr.jsx)(ur.e, {})
+              }), !tr && 0 === Kr.length && (0, yr.jsx)("div", {
                 className: "SocialMenuEmpty",
-                children: ee("socialBar:noFriendRequests")
-              }), !Pe && Ee.length > 0 && (0, ke.jsx)("div", {
+                children: rr("socialBar:noFriendRequests")
+              }), !tr && Kr.length > 0 && (0, yr.jsx)("div", {
                 className: "PlayerRows",
-                children: (0, ke.jsx)(NQ.c, {
+                children: (0, yr.jsx)(kb.c, {
                   lazyLoadedClassName: "SocialMenuRequestsLazy",
-                  observerUpdateDeps: [Ee],
-                  children: Ee.map(((Me, Pe) => {
-                    const Be = Ie.get(Me.name);
-                    return (0, ke.jsxs)(FK.e, {
-                      playerSocialPreview: Me,
-                      zIndex: Ee.length - Pe,
-                      padDefaultFocus: (0, ZK.i)(Oe, Me.name, Pe),
-                      status: Be && (0, ke.jsx)(KK.d, {
-                        gameNameWithVariation: Be.gameNameWithVariation,
-                        isPrivateLobby: Be.isPrivateLobby
+                  observerUpdateDeps: [Kr],
+                  children: Kr.map(((Lr, tr) => {
+                    const pr = gr.get(Lr.name);
+                    return (0, yr.jsxs)(SN.g, {
+                      playerSocialPreview: Lr,
+                      zIndex: Kr.length - tr,
+                      padDefaultFocus: (0, xN.h)(er, Lr.name, tr),
+                      status: pr && (0, yr.jsx)(yN.d, {
+                        gameNameWithVariation: pr.gameNameWithVariation,
+                        isPrivateLobby: pr.isPrivateLobby
                       }),
-                      children: [(0, ke.jsx)(DM.g, {
-                        tooltipInner: (0, ke.jsx)(ke.Fragment, {
-                          children: ee("general:accept")
+                      children: [(0, yr.jsx)(cL.i, {
+                        tooltipInner: (0, yr.jsx)(yr.Fragment, {
+                          children: rr("general:accept")
                         }),
                         delayShow: 0,
-                        children: (0, ke.jsx)(Ue.h, {
+                        children: (0, yr.jsx)(Rr.d, {
                           className: "FriendRequestButton",
                           onClick: () => {
-                            Re((0, ZK.g)(Ze, Pe)), (0, mK.h)(Me.name, !0, {
+                            Zr((0, xN.d)(wr, tr)), (0, eN.c)(Lr.name, !0, {
                               source: "social_menu",
                               announceFriend: !1
                             })
@@ -10831,19 +10817,19 @@ export const modules = {
                             id: "social.accept_friend_request",
                             value: "social_menu"
                           },
-                          children: (0, ke.jsx)(Qe.c, {
+                          children: (0, yr.jsx)(br.d, {
                             name: "check"
                           })
                         })
-                      }), (0, ke.jsx)(DM.g, {
-                        tooltipInner: (0, ke.jsx)(ke.Fragment, {
-                          children: ee("general:decline")
+                      }), (0, yr.jsx)(cL.i, {
+                        tooltipInner: (0, yr.jsx)(yr.Fragment, {
+                          children: rr("general:decline")
                         }),
                         delayShow: 0,
-                        children: (0, ke.jsx)(Ue.k, {
+                        children: (0, yr.jsx)(Rr.e, {
                           className: "FriendRequestButton",
                           onClick: () => {
-                            Re((0, ZK.g)(Ze, Pe)), (0, mK.h)(Me.name, !1, {
+                            Zr((0, xN.d)(wr, tr)), (0, eN.c)(Lr.name, !1, {
                               source: "social_menu"
                             })
                           },
@@ -10851,87 +10837,87 @@ export const modules = {
                             id: "social.decline_friend_request",
                             value: "social_menu"
                           },
-                          children: (0, ke.jsx)(Qe.c, {
+                          children: (0, yr.jsx)(br.d, {
                             name: "xmark"
                           })
                         })
                       })]
-                    }, `${Me.name}_${Me.isError}`)
+                    }, `${Lr.name}_${Lr.isError}`)
                   }))
                 })
               })]
-            }), (0, ke.jsx)(KK.g, {})]
-          }), (0, ke.jsxs)("div", {
+            }), (0, yr.jsx)(yN.h, {})]
+          }), (0, yr.jsxs)("div", {
             className: "SocialMenuColumn",
-            children: [(0, ke.jsxs)("div", {
+            children: [(0, yr.jsxs)("div", {
               className: "SocialMenuBox SocialMenuParty",
-              children: [(0, ke.jsx)(UK.e, {
-                label: ee("socialBar:party")
-              }), (0, ke.jsx)(QK.e, {})]
-            }), SK.m && !Pe && Ke.length > 0 && (0, ke.jsxs)("div", {
+              children: [(0, yr.jsx)(NN.e, {
+                label: rr("socialBar:party")
+              }), (0, yr.jsx)(kN.d, {})]
+            }), jN.m && !tr && Nr.length > 0 && (0, yr.jsxs)("div", {
               className: "SocialMenuBox SocialMenuSameNetwork",
-              children: [(0, ke.jsx)(UK.e, {
-                label: (0, ke.jsxs)(ke.Fragment, {
-                  children: [(0, ke.jsx)(Qe.c, {
+              children: [(0, yr.jsx)(NN.e, {
+                label: (0, yr.jsxs)(yr.Fragment, {
+                  children: [(0, yr.jsx)(br.d, {
                     name: "wifi"
-                  }), " ", ee("socialBar:sameNetwork")]
+                  }), " ", rr("socialBar:sameNetwork")]
                 }),
-                meta: Ke.length
-              }), (0, ke.jsx)(gK.d, {
-                players: Ke,
-                friends: fe,
-                followsLeader: Me
+                meta: Nr.length
+              }), (0, yr.jsx)(RN.c, {
+                players: Nr,
+                friends: sr,
+                followsLeader: Lr
               })]
-            }), (0, ke.jsxs)("div", {
+            }), (0, yr.jsxs)("div", {
               className: "SocialMenuBox SocialMenuFriends",
-              children: [me && (0, ke.jsxs)("div", {
+              children: [ar && (0, yr.jsxs)("div", {
                 className: "SocialMenuHiddenLocationWarning",
-                children: [(0, ke.jsx)("div", {
+                children: [(0, yr.jsx)("div", {
                   className: "SocialMenuHiddenLocationWarningIcon",
-                  children: (0, ke.jsx)(Qe.c, {
+                  children: (0, yr.jsx)(br.d, {
                     name: "info-circle"
                   })
-                }), (0, ke.jsx)("div", {
+                }), (0, yr.jsx)("div", {
                   className: "SocialMenuHiddenLocationWarningText",
-                  children: ee("socialBar:locationIsHidden")
+                  children: rr("socialBar:locationIsHidden")
                 })]
-              }), (0, ke.jsx)(UK.e, {
-                label: (0, ke.jsxs)(ke.Fragment, {
-                  children: [(0, ke.jsx)(Qe.c, {
-                    name: OK.d
-                  }), " ", ee("socialBar:friends")]
+              }), (0, yr.jsx)(NN.e, {
+                label: (0, yr.jsxs)(yr.Fragment, {
+                  children: [(0, yr.jsx)(br.d, {
+                    name: ZN.d
+                  }), " ", rr("socialBar:friends")]
                 }),
-                meta: (0, ke.jsxs)(ke.Fragment, {
-                  children: [fe.length, fe.length >= (0, bM.e)(ie.getPlayerRanks()) && (0, ke.jsx)("span", {
+                meta: (0, yr.jsxs)(yr.Fragment, {
+                  children: [sr.length, sr.length >= (0, lL.b)(qr.getPlayerRanks()) && (0, yr.jsx)("span", {
                     className: "SocialSectionTitleLimit",
-                    children: ee("socialBar:limitReached")
+                    children: rr("socialBar:limitReached")
                   })]
                 })
-              }), Pe && (0, ke.jsx)("div", {
+              }), tr && (0, yr.jsx)("div", {
                 className: "SocialMenuLoading",
-                children: (0, ke.jsx)(ne.d, {})
-              }), !Pe && 0 === fe.length && (0, ke.jsx)("div", {
+                children: (0, yr.jsx)(ur.e, {})
+              }), !tr && 0 === sr.length && (0, yr.jsx)("div", {
                 className: "SocialMenuEmpty",
-                children: ee("socialBar:noFriends")
-              }), !Pe && fe.length > 0 && (0, ke.jsx)("div", {
+                children: rr("socialBar:noFriends")
+              }), !tr && sr.length > 0 && (0, yr.jsx)("div", {
                 className: "PlayerRows",
-                children: (0, ke.jsx)(NQ.c, {
+                children: (0, yr.jsx)(kb.c, {
                   lazyLoadedClassName: "SocialMenuFriendsLazy",
-                  observerUpdateDeps: [fe],
-                  children: fe.map(((ee, Pe) => (0, ke.jsx)(FK.e, {
-                    playerSocialPreview: ee,
+                  observerUpdateDeps: [sr],
+                  children: sr.map(((rr, tr) => (0, yr.jsx)(SN.g, {
+                    playerSocialPreview: rr,
                     isFriend: !0,
                     hideFriendBadge: !0,
-                    onFriendRemoved: ee => {
-                      QM.c.removeFriendFromState(ee)
+                    onFriendRemoved: rr => {
+                      bL.b.removeFriendFromState(rr)
                     },
-                    zIndex: fe.length - Pe,
-                    children: (0, ke.jsx)(FK.c, {
-                      friend: ee,
-                      followsLeader: Me,
+                    zIndex: sr.length - tr,
+                    children: (0, yr.jsx)(SN.c, {
+                      friend: rr,
+                      followsLeader: Lr,
                       analyticsSurface: "social_menu"
                     })
-                  }, `${ee.name}_${ee.isError}`)))
+                  }, `${rr.name}_${rr.isError}`)))
                 })
               })]
             })]
@@ -10939,259 +10925,259 @@ export const modules = {
         })
       })
     }
-    var DK = Pe(3705),
-      bK = Pe(5090),
-      vK = Pe(1342),
-      nK = Pe(5081),
-      AK = Pe(5095);
+    var lN = tr(3818),
+      fN = tr(5209),
+      uN = tr(1303),
+      HN = tr(5200),
+      EN = tr(5216);
 
-    function aK(ee) {
+    function YN(rr) {
       let {
-        count: Me,
-        claiming: Pe
-      } = ee;
+        count: Lr,
+        claiming: tr
+      } = rr;
       const {
-        t: Be
-      } = (0, Fe.A)();
-      return 0 === Me ? null : (0, ke.jsx)(Ue.o, {
+        t: pr
+      } = (0, kr.z)();
+      return 0 === Lr ? null : (0, yr.jsx)(Rr.j, {
         className: "SeasonPassClaimAllButton",
-        loading: Pe,
+        loading: tr,
         onClick: () => {
-          bK.e.claimAll().catch((ee => {
-            console.error("Failed to claim all season pass rewards", ee)
+          fN.f.claimAll().catch((rr => {
+            console.error("Failed to claim all season pass rewards", rr)
           }))
         },
-        children: Be("seasonPass:claimAll", {
-          count: Me
+        children: pr("seasonPass:claimAll", {
+          count: Lr
         })
       })
     }
 
-    function oK(ee) {
+    function FN(rr) {
       let {
-        view: Me,
-        claiming: Pe
-      } = ee;
+        view: Lr,
+        claiming: tr
+      } = rr;
       const {
-        t: Be
-      } = (0, Fe.A)(), {
-        userContext: fe
-      } = (0, ue.c)(), {
-        config: Ee,
-        state: Ne,
-        tier: ge,
-        xpIntoTier: Ue,
-        xpForNextTier: Ke
-      } = Me, ie = Date.now(), de = (0, AK.j)(Me, ie), me = ge >= Ee.tierCount, Oe = de && !me && Ke > 0, Re = Ke > 0 && !me ? Math.min(100, Ue / Ke * 100) : 100, Ze = null !== Me.xpBoost && Me.xpBoost.endsAtMs > ie ? Me.xpBoost : null;
-      return (0, ke.jsxs)("header", {
+        t: pr
+      } = (0, kr.z)(), {
+        userContext: sr
+      } = (0, vr.b)(), {
+        config: Kr,
+        state: Cr,
+        tier: Sr,
+        xpIntoTier: Rr,
+        xpForNextTier: Nr
+      } = Lr, qr = Date.now(), Br = (0, EN.j)(Lr, qr), ar = Sr >= Kr.tierCount, er = Br && !ar && Nr > 0, Zr = Nr > 0 && !ar ? Math.min(100, Rr / Nr * 100) : 100, wr = null !== Lr.xpBoost && Lr.xpBoost.endsAtMs > qr ? Lr.xpBoost : null;
+      return (0, yr.jsxs)("header", {
         className: "SeasonPassHeader",
-        children: [(0, ke.jsx)("div", {
+        children: [(0, yr.jsx)("div", {
           className: "SeasonPassHeaderTitleBlock",
-          children: (0, ke.jsx)("h1", {
+          children: (0, yr.jsx)("h1", {
             className: "SeasonPassHeaderTitle",
-            children: Be("seasonPass:titleSeason", {
-              season: (0, sg.D)(Be, Ne.seasonId)
+            children: pr("seasonPass:titleSeason", {
+              season: (0, rR.A)(pr, Cr.seasonId)
             })
           })
-        }), (0, ke.jsxs)("div", {
+        }), (0, yr.jsxs)("div", {
           className: "SeasonPassHeaderProgress",
-          children: [(0, ke.jsxs)("div", {
+          children: [(0, yr.jsxs)("div", {
             className: "SeasonPassHeaderProgressRow",
-            children: [(0, ke.jsx)("span", {
+            children: [(0, yr.jsx)("span", {
               className: "SeasonPassHeaderTierBadge",
-              title: Be("seasonPass:tier"),
-              "aria-label": `${Be("seasonPass:tier")} ${ge}`,
-              children: ge
-            }), (0, ke.jsxs)("div", {
+              title: pr("seasonPass:tier"),
+              "aria-label": `${pr("seasonPass:tier")} ${Sr}`,
+              children: Sr
+            }), (0, yr.jsxs)("div", {
               className: "SeasonPassHeaderBar",
               role: "progressbar",
               "aria-valuemin": 0,
               "aria-valuemax": 100,
-              "aria-valuenow": Math.round(Re),
-              children: [(0, ke.jsx)("div", {
+              "aria-valuenow": Math.round(Zr),
+              children: [(0, yr.jsx)("div", {
                 className: "SeasonPassHeaderBarFill",
                 style: {
-                  width: `${Re}%`
+                  width: `${Zr}%`
                 }
-              }), (0, ke.jsxs)("span", {
+              }), (0, yr.jsxs)("span", {
                 className: "SeasonPassHeaderBarText SmallTextBold",
-                children: [me && Be("seasonPass:passComplete"), Oe && Be("seasonPass:xpProgress", {
-                  xp: Ue,
-                  xpForNextTier: Ke
+                children: [ar && pr("seasonPass:passComplete"), er && pr("seasonPass:xpProgress", {
+                  xp: Rr,
+                  xpForNextTier: Nr
                 })]
               })]
-            }), Oe && (0, ke.jsxs)(ke.Fragment, {
-              children: [(0, ke.jsx)(Qe.c, {
+            }), er && (0, yr.jsxs)(yr.Fragment, {
+              children: [(0, yr.jsx)(br.d, {
                 className: "SeasonPassHeaderNextArrow",
                 name: "caret-right"
-              }), (0, ke.jsx)("span", {
+              }), (0, yr.jsx)("span", {
                 className: "SeasonPassHeaderNextTier",
-                children: ge + 1
+                children: Sr + 1
               })]
             })]
-          }), (0, ke.jsxs)("div", {
+          }), (0, yr.jsxs)("div", {
             className: "SeasonPassHeaderFootnotes",
-            children: [(0, ke.jsxs)("span", {
+            children: [(0, yr.jsxs)("span", {
               className: "SeasonPassHeaderTimeLeft",
-              children: [(0, ke.jsx)(Qe.c, {
+              children: [(0, yr.jsx)(br.d, {
                 name: "hourglass"
-              }), " ", de ? Be("seasonPass:endsIn", {
-                time: (0, nK.e)((Me.endsAtMs - ie) / 6e4)
-              }) : (0, sg.c)(Me.claimEndsAtMs, Be, ie)]
-            }), de && !me && Ze && (0, ke.jsxs)("span", {
+              }), " ", Br ? pr("seasonPass:endsIn", {
+                time: (0, HN.e)((Lr.endsAtMs - qr) / 6e4)
+              }) : (0, rR.e)(Lr.claimEndsAtMs, pr, qr)]
+            }), Br && !ar && wr && (0, yr.jsxs)("span", {
               className: "SeasonPassHeaderBoost",
-              children: [(0, ke.jsx)(Qe.c, {
+              children: [(0, yr.jsx)(br.d, {
                 name: "angles-up"
-              }), " ", Be("seasonPass:xpBoostActive", {
-                multiplier: Ze.multiplier,
-                time: (0, nK.e)(Math.ceil((Ze.endsAtMs - ie) / 6e4))
+              }), " ", pr("seasonPass:xpBoostActive", {
+                multiplier: wr.multiplier,
+                time: (0, HN.e)(Math.ceil((wr.endsAtMs - qr) / 6e4))
               })]
-            }), de && !me && !Ze && (0, ke.jsx)("span", {
+            }), Br && !ar && !wr && (0, yr.jsx)("span", {
               className: "SeasonPassHeaderHint",
-              children: Be("seasonPass:playToEarn")
-            }), fe.type === vK.d.ANONYMOUS && (0, ke.jsx)("span", {
+              children: pr("seasonPass:playToEarn")
+            }), sr.type === uN.b.ANONYMOUS && (0, yr.jsx)("span", {
               className: "SeasonPassHeaderGuest",
-              children: Be("seasonPass:logInToKeep")
+              children: pr("seasonPass:logInToKeep")
             })]
           })]
-        }), (0, ke.jsx)(aK, {
-          count: Me.claimable.length,
-          claiming: Pe
+        }), (0, yr.jsx)(YN, {
+          count: Lr.claimable.length,
+          claiming: tr
         })]
       })
     }
-    var wK = Pe(5166),
-      JK = Pe(4390),
-      XK = Pe(5113),
-      lK = Pe(4969),
-      GK = Pe(4511),
-      VK = Pe(4515),
-      yK = Pe(36237),
-      LK = Pe(36239),
-      CK = Pe(36250);
+    var iN = tr(5287),
+      nN = tr(4539),
+      DN = tr(5238),
+      TN = tr(5098),
+      JN = tr(4622),
+      WN = tr(4626),
+      PN = tr(36040),
+      oN = tr(36042),
+      ON = tr(36047);
 
-    function WK(ee) {
+    function AN(rr) {
       let {
-        reward: Me
-      } = ee;
+        reward: Lr
+      } = rr;
       const {
-        t: Pe
-      } = (0, Fe.A)(), {
-        userContext: Be
-      } = (0, ue.c)(), fe = (0, Re.c)(), Ee = Be.getOwnedCosmeticPacks(), Ne = (0, sg.u)(Me);
-      if ("cosmetic" !== Me.kind || null === Me.pack || !Ee.includes(Me.pack) || null === Ne) return null;
-      if (0 === Object.keys(Ne.cosmetics).length) return null;
-      const ge = (0, CK.i)(Be.dailyDrop, Ee),
-        Ke = (0, LK.j)(Ne.cosmetics, Be.getPlayerCosmetics(), Ee, ((ee, Me) => (0, CK.l)(ge, ee, Me))),
-        ie = 0 === Ke.length;
-      return (0, ke.jsxs)(Ue.h, {
+        t: tr
+      } = (0, kr.z)(), {
+        userContext: pr
+      } = (0, vr.b)(), sr = (0, Zr.c)(), Kr = pr.getOwnedCosmeticPacks(), Cr = (0, rR.q)(Lr);
+      if ("cosmetic" !== Lr.kind || null === Lr.pack || !Kr.includes(Lr.pack) || null === Cr) return null;
+      if (0 === Object.keys(Cr.cosmetics).length) return null;
+      const Sr = (0, ON.f)(pr.dailyDrop, Kr),
+        Nr = (0, oN.g)(Cr.cosmetics, pr.getPlayerCosmetics(), Kr, ((rr, Lr) => (0, ON.g)(Sr, rr, Lr))),
+        qr = 0 === Nr.length;
+      return (0, yr.jsxs)(Rr.d, {
         className: "SeasonPassRewardPreviewEquip",
-        disabled: ie,
+        disabled: qr,
         onClick: () => {
-          (0, yK.d)(Be, Ke), fe()
+          (0, PN.e)(pr, Nr), sr()
         },
-        children: [ie && (0, ke.jsx)(Qe.c, {
+        children: [qr && (0, yr.jsx)(br.d, {
           name: "check"
-        }), Pe(ie ? "seasonPass:equipped" : "seasonPass:equip")]
+        }), tr(qr ? "seasonPass:equipped" : "seasonPass:equip")]
       })
     }
 
-    function YK(ee, Me, Pe, Be) {
-      const fe = (0, ke.jsxs)(ke.Fragment, {
-        children: [(0, ke.jsx)("div", {
+    function dN(rr, Lr, tr, pr) {
+      const sr = (0, yr.jsxs)(yr.Fragment, {
+        children: [(0, yr.jsx)("div", {
           className: "PremiumCurrencyPurchaseIcon SeasonPassSkipCardIcon",
-          children: (0, ke.jsx)(wK.b, {
-            reward: Me
+          children: (0, yr.jsx)(iN.e, {
+            reward: Lr
           })
-        }), (0, ke.jsxs)("div", {
+        }), (0, yr.jsxs)("div", {
           className: "PremiumCurrencyPurchaseCardText",
-          children: [(0, ke.jsx)("b", {
-            children: ee("seasonPass:skipCardTitle", {
-              tier: Pe
+          children: [(0, yr.jsx)("b", {
+            children: rr("seasonPass:skipCardTitle", {
+              tier: tr
             })
-          }), (0, ke.jsx)("span", {
-            children: ee("seasonPass:skipCardDetail", {
-              reward: (0, sg.n)(Me, ee)
+          }), (0, yr.jsx)("span", {
+            children: rr("seasonPass:skipCardDetail", {
+              reward: (0, rR.i)(Lr, rr)
             })
           })]
         })]
       });
-      return (0, Eg.f)(ee("seasonPass:skipTitle"), fe, Be)
+      return (0, kS.g)(rr("seasonPass:skipTitle"), sr, pr)
     }
-    async function TK(ee, Me) {
-      const Pe = await bK.e.skipToTier(ee, Me);
-      return Mg.k.refresh(), null === Pe && (0, nM.reportAnalyticsClick)({
+    async function IN(rr, Lr) {
+      const tr = await fN.f.skipToTier(rr, Lr);
+      return sS.i.refresh(), null === tr && (0, uL.reportAnalyticsClick)({
         id: "season_pass.skip_done",
-        value: `${ee}:${Me}`
-      }), Pe
+        value: `${rr}:${Lr}`
+      }), tr
     }
 
-    function xK(ee) {
+    function XN(rr) {
       let {
-        reward: Me,
-        rewardKey: Pe,
-        tileState: fe,
-        claiming: Ee,
-        hasHyperRank: Ne,
-        skipPrice: ge,
-        confirmedSkipPrice: Ke,
-        onClaim: ie,
-        closePreview: de,
-        reopenPreview: me
-      } = ee;
+        reward: Lr,
+        rewardKey: tr,
+        tileState: sr,
+        claiming: Kr,
+        hasHyperRank: Cr,
+        skipPrice: Sr,
+        confirmedSkipPrice: Nr,
+        onClaim: qr,
+        closePreview: Br,
+        reopenPreview: ar
+      } = rr;
       const {
-        t: Oe
-      } = (0, Fe.A)(), Re = (0, je.usePurchasesAllowed)(), [ue, Ze] = (0, Be.useState)(!1), [Se, re] = (0, Be.useState)(null), Ie = (0, Be.useRef)(!1), De = (0, Be.useRef)(!0), {
-        tier: be
-      } = Pe;
-      (0, Be.useEffect)((() => (De.current = !0, () => {
-        De.current = !1
-      })), []), (0, Be.useEffect)((() => {
-        null === Ke || Ie.current || (Ie.current = !0, Ze(!0), TK(be, Ke).then((ee => {
-          De.current ? (Ze(!1), re(ee)) : null !== ee && SP.h.showMessage({
-            translationKey: ee
+        t: er
+      } = (0, kr.z)(), Zr = (0, Qr.usePurchasesAllowed)(), [vr, wr] = (0, pr.useState)(!1), [xr, jr] = (0, pr.useState)(null), gr = (0, pr.useRef)(!1), cr = (0, pr.useRef)(!0), {
+        tier: lr
+      } = tr;
+      (0, pr.useEffect)((() => (cr.current = !0, () => {
+        cr.current = !1
+      })), []), (0, pr.useEffect)((() => {
+        null === Nr || gr.current || (gr.current = !0, wr(!0), IN(lr, Nr).then((rr => {
+          cr.current ? (wr(!1), jr(rr)) : null !== rr && jt.g.showMessage({
+            translationKey: rr
           })
         })))
-      }), [Ke, be]);
-      return (0, ke.jsxs)(ke.Fragment, {
-        children: [(0, ke.jsxs)("div", {
+      }), [Nr, lr]);
+      return (0, yr.jsxs)(yr.Fragment, {
+        children: [(0, yr.jsxs)("div", {
           className: "SeasonPassRewardPreviewActions",
-          children: ["claimed" === fe && (0, ke.jsx)(WK, {
-            reward: Me
-          }), "claimable" === fe && (0, ke.jsx)(Ue.o, {
-            loading: Ee,
+          children: ["claimed" === sr && (0, yr.jsx)(AN, {
+            reward: Lr
+          }), "claimable" === sr && (0, yr.jsx)(Rr.j, {
+            loading: Kr,
             padDefaultFocus: !0,
-            onClick: ie,
-            children: Oe("seasonPass:claimShort")
-          }), (null !== ge || ue) && (0, ke.jsx)(Ue.o, {
+            onClick: qr,
+            children: er("seasonPass:claimShort")
+          }), (null !== Sr || vr) && (0, yr.jsx)(Rr.j, {
             className: "SeasonPassRewardPreviewSkip",
-            loading: ue,
+            loading: vr,
             padDefaultFocus: !0,
             onClick: () => {
-              null !== ge && (async ee => {
-                de();
-                const Pe = await YK(Oe, Me, be, ee);
-                me(Pe ? ee : null)
-              })(ge)
+              null !== Sr && (async rr => {
+                Br();
+                const tr = await dN(er, Lr, lr, rr);
+                ar(tr ? rr : null)
+              })(Sr)
             },
             analyticsClick: {
               id: "season_pass.skip",
-              value: `${be}:${ge}`
+              value: `${lr}:${Sr}`
             },
-            children: (0, ke.jsxs)("span", {
+            children: (0, yr.jsxs)("span", {
               className: "SeasonPassRewardPreviewSkipLabel",
-              children: [Oe("seasonPass:skipToTier", {
-                tier: be
-              }), (0, ke.jsx)("span", {
+              children: [er("seasonPass:skipToTier", {
+                tier: lr
+              }), (0, yr.jsx)("span", {
                 children: "\xb7"
-              }), (0, ke.jsx)(pU.b, {
-                amount: null !== ge && void 0 !== ge ? ge : Ke
+              }), (0, yr.jsx)(GR.b, {
+                amount: null !== Sr && void 0 !== Sr ? Sr : Nr
               })]
             })
-          }), !Ne && Re && (0, ke.jsxs)(Ue.y, {
+          }), !Cr && Zr && (0, yr.jsxs)(Rr.r, {
             className: "SeasonPassRewardPreviewHyper",
             onClick: () => {
-              de(), (0, SM.n)({
+              Br(), (0, xL.o)({
                 mode: "self",
                 source: "seasonPass",
                 openItem: "superRank"
@@ -11199,883 +11185,883 @@ export const modules = {
             },
             analyticsClick: {
               id: "season_pass.get_hyper",
-              value: "cosmetic" === Me.kind ? Me.id : Me.kind
+              value: "cosmetic" === Lr.kind ? Lr.id : Lr.kind
             },
-            children: [(0, ke.jsx)(aQ.c, {}), " ", Oe("homePage:getHyperRank")]
+            children: [(0, yr.jsx)(Fb.c, {}), " ", er("homePage:getHyperRank")]
           })]
-        }), null !== Se && (0, ke.jsxs)("div", {
+        }), null !== xr && (0, yr.jsxs)("div", {
           className: "SeasonPassRewardPreviewError SmallTextBold",
-          children: [(0, ke.jsx)(Qe.c, {
+          children: [(0, yr.jsx)(br.d, {
             name: "triangle-exclamation"
-          }), " ", Oe(Se)]
+          }), " ", er(xr)]
         })]
       })
     }
-    let HK = null;
+    let MN = null;
 
-    function qK(ee, Me) {
-      let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const Be = OM.NotificationProvider.showCustomPopup({
-        body: (0, ke.jsx)(cK, {
-          reward: ee,
-          rewardKey: Me,
-          confirmedSkipPrice: Pe
+    function hN(rr, Lr) {
+      let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const pr = eL.NotificationProvider.showCustomPopup({
+        body: (0, yr.jsx)(QN, {
+          reward: rr,
+          rewardKey: Lr,
+          confirmedSkipPrice: tr
         })
       });
-      HK = Be, Be.getResult().finally((() => {
-        HK === Be && (HK = null)
+      MN = pr, pr.getResult().finally((() => {
+        MN === pr && (MN = null)
       }))
     }
 
-    function zK() {
-      var ee;
-      null === (ee = HK) || void 0 === ee || ee.tearDownNotification()
+    function mN() {
+      var rr;
+      null === (rr = MN) || void 0 === rr || rr.tearDownNotification()
     }
-    const pK = {
+    const GN = {
       claimed: "check",
       claimable: "gift",
       needsHyper: "lock",
       locked: "lock"
     };
 
-    function cK(ee) {
-      var Me;
+    function QN(rr) {
+      var Lr;
       let {
-        reward: Pe,
-        rewardKey: Be,
-        confirmedSkipPrice: fe
-      } = ee;
+        reward: tr,
+        rewardKey: pr,
+        confirmedSkipPrice: sr
+      } = rr;
       const {
-        t: Ee
-      } = (0, Fe.A)(), {
-        userContext: ge
-      } = (0, ue.c)(), Ue = (0, bK.i)("listen"), Ke = "loaded" === Ue.status ? Ue.view : null, ie = (0, sg.z)(Pe), de = null === ie && null !== (0, sg.u)(Pe), {
-        tier: me,
-        track: Oe
-      } = Be, Re = null !== Ke && me === Ke.config.tierCount, Ze = null !== (Me = null === Ke || void 0 === Ke ? void 0 : Ke.tileState(Be)) && void 0 !== Me ? Me : null, Se = (0, lK.f)((0, sg.r)(Pe));
-      return (0, ke.jsxs)("div", {
-        className: Ne()("PromptGenericPopup SeasonPassRewardPreview", `SeasonPassRewardPreview-${Oe}`, {
-          SeasonPassRewardPreviewFinal: Re
+        t: Kr
+      } = (0, kr.z)(), {
+        userContext: Sr
+      } = (0, vr.b)(), Rr = (0, fN.g)("listen"), Nr = "loaded" === Rr.status ? Rr.view : null, qr = (0, rR.y)(tr), Br = null === qr && null !== (0, rR.q)(tr), {
+        tier: ar,
+        track: er
+      } = pr, Zr = null !== Nr && ar === Nr.config.tierCount, wr = null !== (Lr = null === Nr || void 0 === Nr ? void 0 : Nr.tileState(pr)) && void 0 !== Lr ? Lr : null, xr = (0, TN.g)((0, rR.k)(tr));
+      return (0, yr.jsxs)("div", {
+        className: Cr()("PromptGenericPopup SeasonPassRewardPreview", `SeasonPassRewardPreview-${er}`, {
+          SeasonPassRewardPreviewFinal: Zr
         }),
-        children: [(0, ke.jsxs)("div", {
+        children: [(0, yr.jsxs)("div", {
           className: "SeasonPassRewardPreviewHeader",
-          children: [(0, ke.jsx)("span", {
+          children: [(0, yr.jsx)("span", {
             className: "SeasonPassRewardPreviewTier SmallTextBold",
-            children: Ee("seasonPass:previewTier", {
-              tier: me
+            children: Kr("seasonPass:previewTier", {
+              tier: ar
             })
-          }), (0, ke.jsxs)("span", {
+          }), (0, yr.jsxs)("span", {
             className: "SeasonPassRewardPreviewTrack SmallTextBold",
-            children: ["hyper" === Oe ? (0, ke.jsx)(aQ.c, {}) : (0, ke.jsx)(Qe.c, {
+            children: ["hyper" === er ? (0, yr.jsx)(Fb.c, {}) : (0, yr.jsx)(br.d, {
               name: "star"
-            }), Ee("hyper" === Oe ? "seasonPass:hyperTrack" : "seasonPass:freeTrack")]
-          }), Re && (0, ke.jsx)("span", {
+            }), Kr("hyper" === er ? "seasonPass:hyperTrack" : "seasonPass:freeTrack")]
+          }), Zr && (0, yr.jsx)("span", {
             className: "SeasonPassRewardPreviewFinalTag SmallTextBold",
-            children: Ee("seasonPass:finalReward")
+            children: Kr("seasonPass:finalReward")
           })]
-        }), (0, ke.jsx)("div", {
+        }), (0, yr.jsx)("div", {
           className: "PromptGenericPopupTitle SmallTextBold",
-          children: (0, sg.n)(Pe, Ee)
-        }), (0, ke.jsxs)("div", {
-          className: Ne()("SeasonPassRewardPreviewStage", {
-            SeasonPassRewardPreviewStageGameArt: null !== Se.src
+          children: (0, rR.i)(tr, Kr)
+        }), (0, yr.jsxs)("div", {
+          className: Cr()("SeasonPassRewardPreviewStage", {
+            SeasonPassRewardPreviewStageGameArt: null !== xr.src
           }),
-          style: null !== Se.src ? {
-            "--previewGameArt": `url("${Se.src}")`
+          style: null !== xr.src ? {
+            "--previewGameArt": `url("${xr.src}")`
           } : void 0,
-          children: [null !== ie && (0, ke.jsx)("div", {
+          children: [null !== qr && (0, yr.jsx)("div", {
             className: "SeasonPassRewardPreviewProfileEffect",
-            children: (0, ke.jsx)(GK.e, {
-              profileEffect: ie,
-              name: ge.getPlayerName(),
-              cosmetics: ge.getPlayerCosmetics()
+            children: (0, yr.jsx)(JN.e, {
+              profileEffect: qr,
+              name: Sr.getPlayerName(),
+              cosmetics: Sr.getPlayerCosmetics()
             })
-          }), de && (0, ke.jsx)(sK, {
-            reward: Pe
-          }), null === ie && !de && (0, ke.jsx)("div", {
+          }), Br && (0, yr.jsx)(zN, {
+            reward: tr
+          }), null === qr && !Br && (0, yr.jsx)("div", {
             className: "SeasonPassRewardPreviewIcon",
-            children: (0, ke.jsx)(wK.b, {
-              reward: Pe
+            children: (0, yr.jsx)(iN.e, {
+              reward: tr
             })
           })]
-        }), null !== Ke && null !== Ze && "empty" !== Ze && (0, ke.jsxs)(ke.Fragment, {
-          children: [(0, ke.jsxs)("div", {
-            className: Ne()("SeasonPassRewardPreviewState SmallTextBold", `SeasonPassRewardPreviewState-${Ze}`),
-            children: [(0, ke.jsx)(Qe.c, {
-              name: pK[Ze]
-            }), jK(Ee, Ke, Be, Ze)]
-          }), (0, ke.jsx)(xK, {
-            reward: Pe,
-            rewardKey: Be,
-            tileState: Ze,
-            claiming: "loaded" === Ue.status && Ue.claimingKeys.has((0, AK.m)(Be)),
-            hasHyperRank: Ke.state.hasHyperRank,
-            skipPrice: (0, AK.j)(Ke) && ("free" === Oe || Ke.state.hasHyperRank) ? (0, XK.l)(Ke.config, Ke.state.xp, me) : null,
-            confirmedSkipPrice: fe,
+        }), null !== Nr && null !== wr && "empty" !== wr && (0, yr.jsxs)(yr.Fragment, {
+          children: [(0, yr.jsxs)("div", {
+            className: Cr()("SeasonPassRewardPreviewState SmallTextBold", `SeasonPassRewardPreviewState-${wr}`),
+            children: [(0, yr.jsx)(br.d, {
+              name: GN[wr]
+            }), VN(Kr, Nr, pr, wr)]
+          }), (0, yr.jsx)(XN, {
+            reward: tr,
+            rewardKey: pr,
+            tileState: wr,
+            claiming: "loaded" === Rr.status && Rr.claimingKeys.has((0, EN.k)(pr)),
+            hasHyperRank: Nr.state.hasHyperRank,
+            skipPrice: (0, EN.j)(Nr) && ("free" === er || Nr.state.hasHyperRank) ? (0, DN.h)(Nr.config, Nr.state.xp, ar) : null,
+            confirmedSkipPrice: sr,
             onClaim: () => {
-              bK.e.claim(Be)
+              fN.f.claim(pr)
             },
-            closePreview: zK,
-            reopenPreview: ee => {
-              qK(Pe, Be, ee)
+            closePreview: mN,
+            reopenPreview: rr => {
+              hN(tr, pr, rr)
             }
           })]
         })]
       })
     }
 
-    function jK(ee, Me, Pe, Be) {
+    function VN(rr, Lr, tr, pr) {
       let {
-        tier: fe,
-        track: Ee
-      } = Pe;
-      const Ne = "hyper" === Ee && !Me.state.hasHyperRank;
-      switch (Be) {
+        tier: sr,
+        track: Kr
+      } = tr;
+      const Cr = "hyper" === Kr && !Lr.state.hasHyperRank;
+      switch (pr) {
         case "claimed":
-          return ee("seasonPass:claimed");
+          return rr("seasonPass:claimed");
         case "claimable":
-          return ee("seasonPass:previewClaimable");
+          return rr("seasonPass:previewClaimable");
         case "needsHyper":
-          return ee("seasonPass:previewNeedsHyper");
+          return rr("seasonPass:previewNeedsHyper");
         default:
-          return (0, AK.j)(Me) ? ee(Ne ? "seasonPass:previewLockedHyper" : "seasonPass:previewLocked", {
-            tier: fe
-          }) : ee("seasonPass:seasonOver")
+          return (0, EN.j)(Lr) ? rr(Cr ? "seasonPass:previewLockedHyper" : "seasonPass:previewLocked", {
+            tier: sr
+          }) : rr("seasonPass:seasonOver")
       }
     }
 
-    function sK(ee) {
+    function zN(rr) {
       let {
-        reward: Me
-      } = ee;
+        reward: Lr
+      } = rr;
       const {
-        userContext: Pe
-      } = (0, ue.c)(), fe = (0, Be.useRef)(null), {
-        previewEmote: Ee,
-        playEmote: Ne
-      } = (0, VK.b)(), Qe = (0, Be.useMemo)((() => (0, sg.u)(Me)), [Me]), Fe = Qe.emote;
-      return (0, ke.jsx)("div", {
+        userContext: tr
+      } = (0, vr.b)(), sr = (0, pr.useRef)(null), {
+        previewEmote: Kr,
+        playEmote: Cr
+      } = (0, WN.e)(), br = (0, pr.useMemo)((() => (0, rR.q)(Lr)), [Lr]), kr = br.emote;
+      return (0, yr.jsx)("div", {
         className: "SeasonPassRewardPreviewCharacter",
-        children: (0, ke.jsx)(Be.Suspense, {
-          fallback: (0, ke.jsx)(ne.d, {}),
-          children: (0, ke.jsx)(Jg.b, {
-            ref: fe,
+        children: (0, yr.jsx)(pr.Suspense, {
+          fallback: (0, yr.jsx)(ur.e, {}),
+          children: (0, yr.jsx)(TS.b, {
+            ref: sr,
             framing: "showcase",
-            forcedCosmetics: Qe.cosmetics,
-            XU: Ee.id,
-            emotePlaySeq: Ee.seq,
+            forcedCosmetics: br.cosmetics,
+            zR: Kr.id,
+            emotePlaySeq: Kr.seq,
             onReady: () => {
-              var ee, Me;
-              null === (ee = fe.current) || void 0 === ee || ee.resetCamera(), null === (Me = fe.current) || void 0 === Me || Me.setAllCosmetics(Pe.getPlayerCosmetics())
+              var rr, Lr;
+              null === (rr = sr.current) || void 0 === rr || rr.resetCamera(), null === (Lr = sr.current) || void 0 === Lr || Lr.setAllCosmetics(tr.getPlayerCosmetics())
             },
             onDrawn: () => {
-              null !== Fe && Ne(Fe)
+              null !== kr && Cr(kr)
             }
           })
         })
       })
     }
 
-    function hK(ee) {
+    function UN(rr) {
       let {
-        waitingCount: Me
-      } = ee;
+        waitingCount: Lr
+      } = rr;
       const {
-        t: Pe
-      } = (0, Fe.A)();
-      return (0, je.usePurchasesAllowed)(), (0, ce.h)(), (0, wQ.k)() ? (0, ke.jsxs)("div", {
+        t: tr
+      } = (0, kr.z)();
+      return (0, Qr.usePurchasesAllowed)(), (0, Gr.i)(), (0, nb.o)() ? (0, yr.jsxs)("div", {
         className: "SeasonPassHyperUpsell",
-        children: [Me > 0 && (0, ke.jsx)("span", {
+        children: [Lr > 0 && (0, yr.jsx)("span", {
           className: "SeasonPassHyperUpsellText",
-          children: 1 === Me ? Pe("seasonPass:hyperRewardWaiting") : Pe("seasonPass:hyperRewardsWaiting", {
-            count: Me
+          children: 1 === Lr ? tr("seasonPass:hyperRewardWaiting") : tr("seasonPass:hyperRewardsWaiting", {
+            count: Lr
           })
-        }), (0, ke.jsxs)("span", {
+        }), (0, yr.jsxs)("span", {
           className: "SeasonPassHyperUpsellButtonWrapper",
-          children: [(0, ke.jsxs)(Ue.y, {
+          children: [(0, yr.jsxs)(Rr.r, {
             className: "SeasonPassHyperUpsellButton",
             onClick: () => {
-              (0, SM.n)({
+              (0, xL.o)({
                 mode: "self",
                 source: "seasonPass",
                 openItem: "superRank"
               })
             },
-            children: [(0, ke.jsx)(aQ.c, {}), " ", Pe("homePage:getHyperRank")]
-          }), Me > 0 && (0, ke.jsx)("span", {
+            children: [(0, yr.jsx)(Fb.c, {}), " ", tr("homePage:getHyperRank")]
+          }), Lr > 0 && (0, yr.jsx)("span", {
             className: "SeasonPassHyperUpsellCount",
-            children: Me
+            children: Lr
           })]
         })]
       }) : null
     }
 
-    function tK(ee) {
+    function ry(rr) {
       let {
-        view: Me
-      } = ee;
+        view: Lr
+      } = rr;
       const {
-        t: Pe
-      } = (0, Fe.A)(), {
-        config: fe,
-        state: Ee
-      } = Me, Ne = fe.tierCount, Qe = (0, AK.j)(Me) ? (0, XK.l)(fe, Ee.xp, Ne) : null, [ge, Ke] = (0, Be.useState)(null), ie = (0, Be.useRef)(!0);
-      if ((0, Be.useEffect)((() => (ie.current = !0, () => {
-          ie.current = !1
-        })), []), null === Qe && null === ge) return null;
-      return (0, ke.jsx)("div", {
+        t: tr
+      } = (0, kr.z)(), {
+        config: sr,
+        state: Kr
+      } = Lr, Cr = sr.tierCount, br = (0, EN.j)(Lr) ? (0, DN.h)(sr, Kr.xp, Cr) : null, [Sr, Nr] = (0, pr.useState)(null), qr = (0, pr.useRef)(!0);
+      if ((0, pr.useEffect)((() => (qr.current = !0, () => {
+          qr.current = !1
+        })), []), null === br && null === Sr) return null;
+      return (0, yr.jsx)("div", {
         className: "SeasonPassTrackUnlockAll",
-        children: (0, ke.jsx)(DM.g, {
-          tooltipInner: (0, ke.jsx)("div", {
+        children: (0, yr.jsx)(cL.i, {
+          tooltipInner: (0, yr.jsx)("div", {
             className: "CircleInfoTooltip",
-            children: Pe(Ee.hasHyperRank ? "seasonPass:unlockAllTooltipHyper" : "seasonPass:unlockAllTooltip")
+            children: tr(Kr.hasHyperRank ? "seasonPass:unlockAllTooltipHyper" : "seasonPass:unlockAllTooltip")
           }),
           placement: "top",
-          children: (0, ke.jsx)(Ue.o, {
-            loading: null !== ge,
+          children: (0, yr.jsx)(Rr.j, {
+            loading: null !== Sr,
             onClick: () => {
-              null !== Qe && null === ge && (async ee => {
-                const Me = (0, XK.h)(fe, {
-                  tier: Ne,
-                  track: Ee.hasHyperRank ? "hyper" : "free"
+              null !== br && null === Sr && (async rr => {
+                const Lr = (0, DN.g)(sr, {
+                  tier: Cr,
+                  track: Kr.hasHyperRank ? "hyper" : "free"
                 });
-                if (!await YK(Pe, Me, Ne, ee)) return;
-                Ke(ee);
-                const Be = await TK(Ne, ee);
-                ie.current && Ke(null), null !== Be && SP.h.showMessage({
-                  translationKey: Be
+                if (!await dN(tr, Lr, Cr, rr)) return;
+                Nr(rr);
+                const pr = await IN(Cr, rr);
+                qr.current && Nr(null), null !== pr && jt.g.showMessage({
+                  translationKey: pr
                 })
-              })(Qe)
+              })(br)
             },
             analyticsClick: {
               id: "season_pass.skip",
-              value: `${Ne}:${Qe}`
+              value: `${Cr}:${br}`
             },
-            children: (0, ke.jsxs)("span", {
+            children: (0, yr.jsxs)("span", {
               className: "SeasonPassTrackUnlockAllLabel",
-              children: [Pe("seasonPass:unlockAll"), (0, ke.jsx)("span", {
+              children: [tr("seasonPass:unlockAll"), (0, yr.jsx)("span", {
                 children: "\xb7"
-              }), (0, ke.jsx)(pU.b, {
-                amount: null !== Qe && void 0 !== Qe ? Qe : ge
+              }), (0, yr.jsx)(GR.b, {
+                amount: null !== br && void 0 !== br ? br : Sr
               })]
             })
           })
         })
       })
     }
-    var ek = Pe(36254);
+    var Ly = tr(36051);
 
-    function Mk(ee) {
-      var Me, Pe;
+    function ty(rr) {
+      var Lr, tr;
       let {
-        view: fe,
-        claimingKeys: Ee,
-        hyperWaitingCount: Qe,
-        onClaim: ge
-      } = ee;
+        view: sr,
+        claimingKeys: Kr,
+        hyperWaitingCount: br,
+        onClaim: Sr
+      } = rr;
       const {
-        t: Ue
-      } = (0, Fe.A)(), Ke = (0, Be.useRef)(null), ie = (0, Be.useRef)(null);
-      (0, eU.d)(ie);
+        t: Rr
+      } = (0, kr.z)(), Nr = (0, pr.useRef)(null), qr = (0, pr.useRef)(null);
+      (0, pR.b)(qr);
       const {
-        config: de,
-        tier: me,
-        xpIntoTier: Oe,
-        xpForNextTier: Re,
-        state: Ze
-      } = fe, Se = (0, ue.c)().userContext.getOwnedCosmeticPacks(), re = (0, AK.j)(fe), Ie = (0, Be.useRef)(!1), De = null !== (Me = null === (Pe = fe.claimable[0]) || void 0 === Pe ? void 0 : Pe.tier) && void 0 !== Me ? Me : Math.min(me + 1, de.tierCount);
-      (0, Be.useLayoutEffect)((() => {
-        if (Ie.current) return;
-        const ee = Ke.current,
-          Me = ee.querySelector(`[data-tier="${De}"]`).getBoundingClientRect(),
-          Pe = ee.getBoundingClientRect();
-        ee.scrollLeft += Me.left - Pe.left - .3 * ee.clientWidth, ee.scrollTop += Me.top - Pe.top - .3 * ee.clientHeight
-      }), [De]), (0, Be.useEffect)((() => {
-        const ee = Ke.current;
+        config: Br,
+        tier: ar,
+        xpIntoTier: er,
+        xpForNextTier: Zr,
+        state: wr
+      } = sr, xr = (0, vr.b)().userContext.getOwnedCosmeticPacks(), jr = (0, EN.j)(sr), gr = (0, pr.useRef)(!1), cr = null !== (Lr = null === (tr = sr.claimable[0]) || void 0 === tr ? void 0 : tr.tier) && void 0 !== Lr ? Lr : Math.min(ar + 1, Br.tierCount);
+      (0, pr.useLayoutEffect)((() => {
+        if (gr.current) return;
+        const rr = Nr.current,
+          Lr = rr.querySelector(`[data-tier="${cr}"]`).getBoundingClientRect(),
+          tr = rr.getBoundingClientRect();
+        rr.scrollLeft += Lr.left - tr.left - .3 * rr.clientWidth, rr.scrollTop += Lr.top - tr.top - .3 * rr.clientHeight
+      }), [cr]), (0, pr.useEffect)((() => {
+        const rr = Nr.current;
 
-        function Me(Me) {
-          Ie.current = !0, Math.abs(Me.deltaY) <= Math.abs(Me.deltaX) || ee.scrollWidth <= ee.clientWidth || (Me.preventDefault(), ee.scrollLeft += Me.deltaY)
+        function Lr(Lr) {
+          gr.current = !0, Math.abs(Lr.deltaY) <= Math.abs(Lr.deltaX) || rr.scrollWidth <= rr.clientWidth || (Lr.preventDefault(), rr.scrollLeft += Lr.deltaY)
         }
-        return ee.addEventListener("wheel", Me, {
+        return rr.addEventListener("wheel", Lr, {
           passive: !1
         }), () => {
-          ee.removeEventListener("wheel", Me)
+          rr.removeEventListener("wheel", Lr)
         }
       }), []);
-      const be = Re > 0 ? Oe / Re : 1;
-      return (0, ke.jsxs)("div", {
-        className: Ne()("SeasonPassTrack", {
-          SeasonPassTrackHyperLocked: !Ze.hasHyperRank
+      const lr = Zr > 0 ? er / Zr : 1;
+      return (0, yr.jsxs)("div", {
+        className: Cr()("SeasonPassTrack", {
+          SeasonPassTrackHyperLocked: !wr.hasHyperRank
         }),
-        children: [(0, ke.jsxs)("div", {
+        children: [(0, yr.jsxs)("div", {
           className: "SeasonPassTrackLabels",
-          children: [(0, ke.jsxs)("div", {
-            className: Ne()("SeasonPassTrackLabel SeasonPassTrackLabelHyper", {
-              SeasonPassTrackLabelWithUpsell: !Ze.hasHyperRank
+          children: [(0, yr.jsxs)("div", {
+            className: Cr()("SeasonPassTrackLabel SeasonPassTrackLabelHyper", {
+              SeasonPassTrackLabelWithUpsell: !wr.hasHyperRank
             }),
-            ref: ie,
-            children: [(0, ke.jsx)(JK.c, {
+            ref: qr,
+            children: [(0, yr.jsx)(nN.c, {
               track: "hyper",
-              kicker: Ue("seasonPass:trackTicketPass"),
-              name: Ue("seasonPass:hyperTrack"),
-              locked: !Ze.hasHyperRank
-            }), !Ze.hasHyperRank && (0, ke.jsx)(hK, {
-              waitingCount: Qe
+              kicker: Rr("seasonPass:trackTicketPass"),
+              name: Rr("seasonPass:hyperTrack"),
+              locked: !wr.hasHyperRank
+            }), !wr.hasHyperRank && (0, yr.jsx)(UN, {
+              waitingCount: br
             })]
-          }), (0, ke.jsx)("div", {
+          }), (0, yr.jsx)("div", {
             className: "SeasonPassTrackLabel SeasonPassTrackLabelFree",
-            children: (0, ke.jsx)(JK.c, {
+            children: (0, yr.jsx)(nN.c, {
               track: "free",
-              kicker: Ue("seasonPass:trackTicketPass"),
-              name: Ue("seasonPass:freeTrack")
+              kicker: Rr("seasonPass:trackTicketPass"),
+              name: Rr("seasonPass:freeTrack")
             })
           })]
-        }), (0, ke.jsx)("div", {
+        }), (0, yr.jsx)("div", {
           className: "SeasonPassTrackScroller",
-          ref: Ke,
+          ref: Nr,
           onPointerDown: () => {
-            Ie.current = !0
+            gr.current = !0
           },
-          children: (0, ke.jsxs)("div", {
+          children: (0, yr.jsxs)("div", {
             className: "SeasonPassTrackRow",
-            children: [de.tiers.map((ee => {
-              const Me = ee.tier,
-                Pe = function(ee, Me, Pe) {
-                  if (ee <= Me) return "reached";
-                  return Pe && ee === Me + 1 ? "earning" : "locked"
-                }(Me, me, re),
-                Be = "earning" === Pe;
-              return (0, ke.jsx)(Pk, {
-                tierRewards: ee,
-                final: Me === de.tierCount,
-                nodeState: Pe,
-                progress: Be ? be : 0,
-                freeState: fe.tileState({
-                  tier: Me,
+            children: [Br.tiers.map((rr => {
+              const Lr = rr.tier,
+                tr = function(rr, Lr, tr) {
+                  if (rr <= Lr) return "reached";
+                  return tr && rr === Lr + 1 ? "earning" : "locked"
+                }(Lr, ar, jr),
+                pr = "earning" === tr;
+              return (0, yr.jsx)(py, {
+                tierRewards: rr,
+                final: Lr === Br.tierCount,
+                nodeState: tr,
+                progress: pr ? lr : 0,
+                freeState: sr.tileState({
+                  tier: Lr,
                   track: "free"
                 }),
-                hyperState: fe.tileState({
-                  tier: Me,
+                hyperState: sr.tileState({
+                  tier: Lr,
                   track: "hyper"
                 }),
-                freeClaiming: Ee.has((0, AK.m)({
-                  tier: Me,
+                freeClaiming: Kr.has((0, EN.k)({
+                  tier: Lr,
                   track: "free"
                 })),
-                hyperClaiming: Ee.has((0, AK.m)({
-                  tier: Me,
+                hyperClaiming: Kr.has((0, EN.k)({
+                  tier: Lr,
                   track: "hyper"
                 })),
-                freeOwnedSuperGems: (0, sg.k)(de, {
-                  tier: Me,
+                freeOwnedSuperGems: (0, rR.h)(Br, {
+                  tier: Lr,
                   track: "free"
-                }, Se),
-                hyperOwnedSuperGems: (0, sg.k)(de, {
-                  tier: Me,
+                }, xr),
+                hyperOwnedSuperGems: (0, rR.h)(Br, {
+                  tier: Lr,
                   track: "hyper"
-                }, Se),
-                hasHyperRank: Ze.hasHyperRank,
-                onClaim: ge
-              }, Me)
-            })), (0, ke.jsx)(tK, {
-              view: fe
+                }, xr),
+                hasHyperRank: wr.hasHyperRank,
+                onClaim: Sr
+              }, Lr)
+            })), (0, yr.jsx)(ry, {
+              view: sr
             })]
           })
         })]
       })
     }
-    const Pk = (0, Be.memo)((function(ee) {
+    const py = (0, pr.memo)((function(rr) {
       let {
-        tierRewards: Me,
-        final: Pe,
-        nodeState: Be,
-        progress: fe,
-        freeState: Ee,
-        hyperState: Qe,
-        freeClaiming: Fe,
-        hyperClaiming: ge,
-        freeOwnedSuperGems: Ue,
-        hyperOwnedSuperGems: Ke,
-        hasHyperRank: ie,
-        onClaim: de
-      } = ee;
+        tierRewards: Lr,
+        final: tr,
+        nodeState: pr,
+        progress: sr,
+        freeState: Kr,
+        hyperState: br,
+        freeClaiming: kr,
+        hyperClaiming: Sr,
+        freeOwnedSuperGems: Rr,
+        hyperOwnedSuperGems: Nr,
+        hasHyperRank: qr,
+        onClaim: Br
+      } = rr;
       const {
-        tier: me
-      } = Me;
-      return (0, ke.jsxs)("div", {
-        className: Ne()("SeasonPassTrackColumn", {
-          SeasonPassTrackColumnFinal: Pe
+        tier: ar
+      } = Lr;
+      return (0, yr.jsxs)("div", {
+        className: Cr()("SeasonPassTrackColumn", {
+          SeasonPassTrackColumnFinal: tr
         }),
-        "data-tier": me,
-        children: [(0, ke.jsx)(fk, {
-          tier: me,
+        "data-tier": ar,
+        children: [(0, yr.jsx)(Ky, {
+          tier: ar,
           track: "hyper",
-          reward: Me.hyper,
-          tileState: Qe,
-          claiming: ge,
-          ownedSuperGems: Ke,
-          hyperMark: Bk(ie, Qe),
-          final: Pe,
-          onClaim: de
-        }), (0, ke.jsxs)("div", {
+          reward: Lr.hyper,
+          tileState: br,
+          claiming: Sr,
+          ownedSuperGems: Nr,
+          hyperMark: sy(qr, br),
+          final: tr,
+          onClaim: Br
+        }), (0, yr.jsxs)("div", {
           className: "SeasonPassTrackRoad",
-          children: [(0, ke.jsx)("span", {
-            className: Ne()("SeasonPassTrackRoadHalf SeasonPassTrackRoadLeft", {
-              SeasonPassTrackRoadFilled: "reached" === Be
+          children: [(0, yr.jsx)("span", {
+            className: Cr()("SeasonPassTrackRoadHalf SeasonPassTrackRoadLeft", {
+              SeasonPassTrackRoadFilled: "reached" === pr
             }),
-            children: "earning" === Be && (0, ke.jsx)("span", {
+            children: "earning" === pr && (0, yr.jsx)("span", {
               className: "SeasonPassTrackRoadProgress",
               style: {
-                "--seasonPassRoadProgress": 100 * fe + "%"
+                "--seasonPassRoadProgress": 100 * sr + "%"
               }
             })
-          }), (0, ke.jsx)("span", {
-            className: Ne()("SeasonPassTrackRoadHalf SeasonPassTrackRoadRight", {
-              SeasonPassTrackRoadFilled: "reached" === Be
+          }), (0, yr.jsx)("span", {
+            className: Cr()("SeasonPassTrackRoadHalf SeasonPassTrackRoadRight", {
+              SeasonPassTrackRoadFilled: "reached" === pr
             })
-          }), (0, ke.jsx)(ek.e, {
-            tier: me,
-            state: Be,
-            progress: fe
+          }), (0, yr.jsx)(Ly.b, {
+            tier: ar,
+            state: pr,
+            progress: sr
           })]
-        }), (0, ke.jsx)(fk, {
-          tier: me,
+        }), (0, yr.jsx)(Ky, {
+          tier: ar,
           track: "free",
-          reward: Me.free,
-          tileState: Ee,
-          claiming: Fe,
-          ownedSuperGems: Ue,
+          reward: Lr.free,
+          tileState: Kr,
+          claiming: kr,
+          ownedSuperGems: Rr,
           hyperMark: null,
-          final: Pe,
-          onClaim: de
+          final: tr,
+          onClaim: Br
         })]
       })
     }));
 
-    function Bk(ee, Me) {
-      return ee ? null : "claimed" === Me ? "bolt" : "padlock"
+    function sy(rr, Lr) {
+      return rr ? null : "claimed" === Lr ? "bolt" : "padlock"
     }
 
-    function fk(ee) {
+    function Ky(rr) {
       let {
-        tier: Me,
-        track: Pe,
-        reward: Be,
-        tileState: fe,
-        claiming: Ee,
-        ownedSuperGems: Ne,
-        hyperMark: Qe,
-        final: ge,
-        onClaim: Ue
-      } = ee;
+        tier: Lr,
+        track: tr,
+        reward: pr,
+        tileState: sr,
+        claiming: Kr,
+        ownedSuperGems: Cr,
+        hyperMark: br,
+        final: Sr,
+        onClaim: Rr
+      } = rr;
       const {
-        t: Ke
-      } = (0, Fe.A)();
-      return Be ? (0, ke.jsx)("div", {
-        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${Pe}`,
-        children: (0, ke.jsx)(wK.c, {
-          reward: Be,
-          tileState: fe,
-          track: Pe,
+        t: Nr
+      } = (0, kr.z)();
+      return pr ? (0, yr.jsx)("div", {
+        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${tr}`,
+        children: (0, yr.jsx)(iN.g, {
+          reward: pr,
+          tileState: sr,
+          track: tr,
           size: "large",
           onClaim: () => {
-            Ue({
-              tier: Me,
-              track: Pe
+            Rr({
+              tier: Lr,
+              track: tr
             })
           },
-          claiming: Ee,
-          hyperMark: Qe,
-          ownedSuperGems: Ne,
+          claiming: Kr,
+          hyperMark: br,
+          ownedSuperGems: Cr,
           onPreview: () => {
-            qK(Be, {
-              tier: Me,
-              track: Pe
+            hN(pr, {
+              tier: Lr,
+              track: tr
             })
           },
-          children: ge && (0, ke.jsx)("span", {
+          children: Sr && (0, yr.jsx)("span", {
             className: "SeasonPassTrackFinalRibbon",
-            children: Ke("seasonPass:finalReward")
+            children: Nr("seasonPass:finalReward")
           })
         })
-      }) : (0, ke.jsx)("div", {
-        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${Pe}`
+      }) : (0, yr.jsx)("div", {
+        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${tr}`
       })
     }
 
-    function Ek(ee) {
+    function Cy(rr) {
       let {
-        show: Me
-      } = ee;
-      return Me ? (0, ke.jsx)(Nk, {}) : null
+        show: Lr
+      } = rr;
+      return Lr ? (0, yr.jsx)(by, {}) : null
     }
 
-    function Nk() {
+    function by() {
       const {
-        t: ee
-      } = (0, Fe.A)(), Me = (0, bK.i)();
-      return (0, Be.useEffect)((() => zK), []), (0, ke.jsxs)("div", {
+        t: rr
+      } = (0, kr.z)(), Lr = (0, fN.g)();
+      return (0, pr.useEffect)((() => mN), []), (0, yr.jsxs)("div", {
         className: "SeasonPassScreen",
-        children: ["loading" === Me.status && (0, ke.jsx)(ne.d, {}), "error" === Me.status && (0, ke.jsxs)("div", {
+        children: ["loading" === Lr.status && (0, yr.jsx)(ur.e, {}), "error" === Lr.status && (0, yr.jsxs)("div", {
           className: "SeasonPassScreenNotice",
-          children: [(0, ke.jsx)("p", {
+          children: [(0, yr.jsx)("p", {
             className: "SeasonPassScreenMessage",
-            children: ee("seasonPass:errorLoad")
-          }), (0, ke.jsx)(Ue.h, {
+            children: rr("seasonPass:errorLoad")
+          }), (0, yr.jsx)(Rr.d, {
             className: "SeasonPassScreenRetry",
             onClick: () => {
-              bK.e.retry()
+              fN.f.retry()
             },
-            children: ee("seasonPass:retry")
+            children: rr("seasonPass:retry")
           })]
-        }), "noSeason" === Me.status && (0, ke.jsx)("div", {
+        }), "noSeason" === Lr.status && (0, yr.jsx)("div", {
           className: "SeasonPassScreenNotice",
-          children: (0, ke.jsx)("p", {
+          children: (0, yr.jsx)("p", {
             className: "SeasonPassScreenMessage",
-            children: (0, sg.g)(ee)
+            children: (0, rR.f)(rr)
           })
-        }), "loaded" === Me.status && (0, ke.jsx)(Qk, {
-          view: Me.view,
-          claimingKeys: Me.claimingKeys
+        }), "loaded" === Lr.status && (0, yr.jsx)(ky, {
+          view: Lr.view,
+          claimingKeys: Lr.claimingKeys
         })]
       })
     }
 
-    function Qk(ee) {
+    function ky(rr) {
       let {
-        view: Me,
-        claimingKeys: Pe
-      } = ee;
-      const Be = Me.config.tiers.filter((ee => "needsHyper" === Me.tileState({
-          tier: ee.tier,
+        view: Lr,
+        claimingKeys: tr
+      } = rr;
+      const pr = Lr.config.tiers.filter((rr => "needsHyper" === Lr.tileState({
+          tier: rr.tier,
           track: "hyper"
         }))).length,
-        fe = Pe.size > 0;
-      return (0, ke.jsxs)("div", {
+        sr = tr.size > 0;
+      return (0, yr.jsxs)("div", {
         className: "SeasonPassScreenLoaded",
-        children: [(0, ke.jsx)(oK, {
-          view: Me,
-          claiming: fe
-        }), (0, ke.jsx)(Mk, {
-          view: Me,
-          claimingKeys: Pe,
-          hyperWaitingCount: Be,
-          onClaim: Fk
-        }), (0, ke.jsxs)("div", {
+        children: [(0, yr.jsx)(FN, {
+          view: Lr,
+          claiming: sr
+        }), (0, yr.jsx)(ty, {
+          view: Lr,
+          claimingKeys: tr,
+          hyperWaitingCount: pr,
+          onClaim: Sy
+        }), (0, yr.jsxs)("div", {
           className: "SeasonPassScreenActions",
-          children: [(0, ke.jsx)(aK, {
-            count: Me.claimable.length,
-            claiming: fe
-          }), !Me.state.hasHyperRank && (0, ke.jsx)(hK, {
-            waitingCount: Be
+          children: [(0, yr.jsx)(YN, {
+            count: Lr.claimable.length,
+            claiming: sr
+          }), !Lr.state.hasHyperRank && (0, yr.jsx)(UN, {
+            waitingCount: pr
           })]
         })]
       })
     }
 
-    function Fk(ee) {
-      bK.e.claim(ee).catch((ee => {
-        console.error("Failed to claim season pass reward", ee)
+    function Sy(rr) {
+      fN.f.claim(rr).catch((rr => {
+        console.error("Failed to claim season pass reward", rr)
       }))
     }
-    var gk = Pe(3386),
-      Uk = Pe(5806);
-    var Kk = Pe(4211),
-      kk = Pe(36260);
-    const ik = ee => {
+    var Ry = tr(3462),
+      Ny = tr(5963);
+    var yy = tr(4359),
+      qy = tr(36060);
+    const By = rr => {
         let {
-          action: Me,
-          padAction: Pe
-        } = ee;
+          action: Lr,
+          padAction: tr
+        } = rr;
         const {
-          isTouchScreen: Be
-        } = (0, ae.o)(["isTouchScreen"]), fe = (0, Ef.u)();
-        return Be && !fe ? null : (0, ke.jsx)(hB.e, {
+          isTouchScreen: pr
+        } = (0, Er.q)(["isTouchScreen"]), sr = (0, bs.v)();
+        return pr && !sr ? null : (0, yr.jsx)(rs.d, {
           className: "EverythingMenuTabKey",
-          noaAction: Me,
+          noaAction: Lr,
           padHidesKey: !0,
-          padMenuShortcut: Pe
+          padMenuShortcut: tr
         })
       },
-      dk = (0, Be.memo)((function() {
+      ay = (0, pr.memo)((function() {
         const {
-          t: ee
-        } = (0, Fe.A)(), {
-          gameState: Me,
-          openEverythingMenuName: Pe,
-          crosshairGameView: Ee,
-          everythingMenuOverLoadingScreen: Qe
-        } = (0, ae.o)(["gameState", "openEverythingMenuName", "crosshairGameView", "everythingMenuOverLoadingScreen"]), {
-          userContext: ge
-        } = (0, ue.c)(), Ke = (0, eN.f)(Date.now()), ie = (0, je.usePurchasesAllowed)(), de = (0, SM.I)(), {
-          view: me
-        } = (0, uP.x)(), Oe = "dot" === de || null === de && "ready" === (null === me || void 0 === me ? void 0 : me.kind), Re = (ee, Me) => (0, ke.jsx)(ik, {
-          action: ee,
-          padAction: Me
-        }), [Ze, Se] = (0, Be.useState)(null), [Ie, De] = (0, Be.useState)(null), be = (0, Be.useRef)(null), ve = (0, Be.useRef)(null);
-        (0, Be.useEffect)((() => {
-          var ee;
-          const Me = null === (ee = ve.current) || void 0 === ee ? void 0 : ee.querySelector(".EverythingMenuTabActive");
-          null === Me || void 0 === Me || Me.scrollIntoView({
+          t: rr
+        } = (0, kr.z)(), {
+          gameState: Lr,
+          openEverythingMenuName: tr,
+          crosshairGameView: Kr,
+          everythingMenuOverLoadingScreen: br
+        } = (0, Er.q)(["gameState", "openEverythingMenuName", "crosshairGameView", "everythingMenuOverLoadingScreen"]), {
+          userContext: Sr
+        } = (0, vr.b)(), Nr = (0, tC.f)(Date.now()), qr = (0, Qr.usePurchasesAllowed)(), Br = (0, xL.I)(), {
+          view: ar
+        } = (0, wt.w)(), er = "dot" === Br || null === Br && "ready" === (null === ar || void 0 === ar ? void 0 : ar.kind), Zr = (rr, Lr) => (0, yr.jsx)(By, {
+          action: rr,
+          padAction: Lr
+        }), [wr, xr] = (0, pr.useState)(null), [gr, cr] = (0, pr.useState)(null), lr = (0, pr.useRef)(null), fr = (0, pr.useRef)(null);
+        (0, pr.useEffect)((() => {
+          var rr;
+          const Lr = null === (rr = fr.current) || void 0 === rr ? void 0 : rr.querySelector(".EverythingMenuTabActive");
+          null === Lr || void 0 === Lr || Lr.scrollIntoView({
             block: "nearest",
             inline: "nearest"
           })
-        }), [Pe]);
-        const ne = {
-            ..."inGame" === Me ? {} : (0, Ue.ab)({
+        }), [tr]);
+        const ur = {
+            ..."inGame" === Lr ? {} : (0, Rr.P)({
               focusOnClick: !1
             }),
-            ...FN.f
+            ...RC.h
           },
-          Ae = ee => {
-            const Me = (0, gN.d)((Me => {
-              (0, Ue.Y)(Me.currentTarget), ae.d.set({
-                openEverythingMenuName: ee
+          Hr = rr => {
+            const Lr = (0, NC.e)((Lr => {
+              (0, Rr.N)(Lr.currentTarget), Er.d.set({
+                openEverythingMenuName: rr
               })
             }), "pointerup");
             return {
-              ...ne,
-              onPointerDown: ee => {
-                ne.onPointerDown(ee), Me.onPointerDown(ee)
+              ...ur,
+              onPointerDown: rr => {
+                ur.onPointerDown(rr), Lr.onPointerDown(rr)
               },
-              onPointerUp: ee => {
-                ne.onPointerUp(ee), Me.onPointerUp(ee)
+              onPointerUp: rr => {
+                ur.onPointerUp(rr), Lr.onPointerUp(rr)
               },
-              onClick: Me.onClick
+              onClick: Lr.onClick
             }
           },
-          oe = !1,
-          we = null !== Pe;
-        (0, Be.useEffect)((() => {
-          Pe === WM.r.CUSTOMISATION ? (0, nM.reportAnalyticsClick)({
+          Yr = !1,
+          Fr = null !== tr;
+        (0, pr.useEffect)((() => {
+          tr === OL.o.CUSTOMISATION ? (0, uL.reportAnalyticsClick)({
             id: "customise.open",
-            value: (0, gk.h)()
-          }) : null === Pe && ae.d.get("everythingMenuOverLoadingScreen") && ae.d.set({
+            value: (0, Ry.g)()
+          }) : null === tr && Er.d.get("everythingMenuOverLoadingScreen") && Er.d.set({
             everythingMenuOverLoadingScreen: !1
           })
-        }), [Pe]);
-        const Xe = Pe !== WM.r.COSMETIC_SHOP && !Ee;
-        async function le() {
+        }), [tr]);
+        const nr = tr !== OL.o.COSMETIC_SHOP && !Kr;
+        async function Dr() {
           await async function() {
-            if (!Ze) return;
-            await Ze(), Se(null)
-          }(), ae.d.set({
+            if (!wr) return;
+            await wr(), xr(null)
+          }(), Er.d.set({
             openEverythingMenuName: null
           })
         }
-        const Ge = (0, Be.useRef)(null),
-          Ve = (0, Be.useCallback)((() => null !== Ge.current && (0, fK.c)(Ge.current)), []);
+        const Tr = (0, pr.useRef)(null),
+          Jr = (0, pr.useCallback)((() => null !== Tr.current && (0, KN.g)(Tr.current)), []);
 
-        function ye() {
-          Ve() || le()
-        }(0, Be.useEffect)((() => (0, xF.G)(Ve)), [Ve]);
-        const Le = (0, Be.useMemo)((() => "inGame" === Me ? {
-            text: ee("settingsMenu:exitGame"),
+        function Wr() {
+          Jr() || Dr()
+        }(0, pr.useEffect)((() => (0, hk.M)(Jr)), [Jr]);
+        const Pr = (0, pr.useMemo)((() => "inGame" === Lr ? {
+            text: rr("settingsMenu:exitGame"),
             onClick: () => {
-              (0, BK.d)()
+              (0, sN.e)()
             }
-          } : (0, Je.isDiscordClient)() ? {
-            text: ee("settingsMenu:exitGame"),
+          } : (0, ir.isDiscordClient)() ? {
+            text: rr("settingsMenu:exitGame"),
             onClick: () => {
-              CM.h.discordActivity().then((ee => {
-                ee.exit("User exited the game")
+              oL.h.discordActivity().then((rr => {
+                rr.exit("User exited the game")
               }))
             }
-          } : null), [Me, ee]),
-          Ce = we && !Ee,
-          We = "inGame" !== Me,
-          Ye = Ce && We,
-          Te = We || !1;
-        (0, Be.useLayoutEffect)((() => {
-          if (Ye) return ae.d.set({
+          } : null), [Lr, rr]),
+          or = Fr && !Kr,
+          Or = "inGame" !== Lr,
+          Ar = or && Or,
+          dr = Or || !1;
+        (0, pr.useLayoutEffect)((() => {
+          if (Ar) return Er.d.set({
             menuCoversPage: !0
           }), () => {
-            ae.d.set({
+            Er.d.set({
               menuCoversPage: !1
             })
           }
-        }), [Ye]);
-        const xe = (0, Be.useRef)(null);
-        ! function(ee, Me) {
-          (0, Be.useEffect)((() => {
-            var Pe;
-            const Be = (0, Uk.e)();
-            if (!Me || null === Be || !(0, Uk.b)({
-                site: Je.siteUsed,
-                isMobileApp: (0, re.isMobileApp)(),
-                isTouchScreen: ae.d.get("isTouchScreen")
+        }), [Ar]);
+        const Ir = (0, pr.useRef)(null);
+        ! function(rr, Lr) {
+          (0, pr.useEffect)((() => {
+            var tr;
+            const pr = (0, Ny.i)();
+            if (!Lr || null === pr || !(0, Ny.e)({
+                site: ir.siteUsed,
+                isMobileApp: (0, jr.isMobileApp)(),
+                isTouchScreen: Er.d.get("isTouchScreen")
               })) return;
-            const fe = null === (Pe = ee.current) || void 0 === Pe ? void 0 : Pe.querySelector(".EverythingMenuBackButton");
-            return fe ? Be(fe) : void 0
-          }), [ee, Me])
-        }(xe, Ce && !(0, xF.m)(Pe) && "inGame" === Me);
-        const He = (0, ke.jsx)("div", {
-          className: Ne()("EverythingMenuCloseButtonClickZone", {
-            EverythingMenuCloseButtonInSlot: null !== Ie
+            const sr = null === (tr = rr.current) || void 0 === tr ? void 0 : tr.querySelector(".EverythingMenuBackButton");
+            return sr ? pr(sr) : void 0
+          }), [rr, Lr])
+        }(Ir, or && !(0, hk.k)(tr) && "inGame" === Lr);
+        const Xr = (0, yr.jsx)("div", {
+          className: Cr()("EverythingMenuCloseButtonClickZone", {
+            EverythingMenuCloseButtonInSlot: null !== gr
           }),
-          onClick: ye,
-          children: (0, ke.jsx)(Ue.n, {
+          onClick: Wr,
+          children: (0, yr.jsx)(Rr.i, {
             className: "EverythingMenuCloseButton"
           })
         });
-        return (0, ke.jsx)(UN.d, {
-          showing: we,
+        return (0, yr.jsx)(yC.c, {
+          showing: Fr,
           globallyUniqueKey: "EverythingMenu",
           alwaysMountChildren: !0,
-          keepsMovement: Pe === WM.r.SHOP,
-          doGameplayStartStopOnShow: "inGame" === Me,
-          children: (0, ke.jsx)(kN.e, {
-            className: Ne()("EverythingMenuContainer", {
-              EverythingMenuOverLoadingScreen: Qe
+          keepsMovement: tr === OL.o.SHOP,
+          doGameplayStartStopOnShow: "inGame" === Lr,
+          children: (0, yr.jsx)(BC.d, {
+            className: Cr()("EverythingMenuContainer", {
+              EverythingMenuOverLoadingScreen: br
             }),
-            show: Ce,
-            children: (0, ke.jsx)(KN.c, {
-              close: ye,
+            show: or,
+            children: (0, yr.jsx)(qC.d, {
+              close: Wr,
               togglePointerLock: !1,
-              children: (0, ke.jsxs)("div", {
+              children: (0, yr.jsxs)("div", {
                 className: "EverythingMenu",
-                ref: xe,
-                children: [!(0, xF.m)(Pe) && (0, ke.jsxs)("div", {
+                ref: Ir,
+                children: [!(0, hk.k)(tr) && (0, yr.jsxs)("div", {
                   className: "EverythingMenuTabList",
-                  children: [(0, ke.jsxs)("div", {
+                  children: [(0, yr.jsxs)("div", {
                     className: "EverythingMenuTabListButtonContainer EverythingMenuTabListButtonContainerStart",
-                    children: [Le && (0, ke.jsx)(Ue.e, {
+                    children: [Pr && (0, yr.jsx)(Rr.b, {
                       className: "EverythingMenuBackButton",
                       padDestructive: !0,
                       onClick: () => {
-                        Le.onClick()
+                        Pr.onClick()
                       },
-                      children: Le.text
-                    }), we && ie && (0, ke.jsx)("div", {
-                      ...ne,
+                      children: Pr.text
+                    }), Fr && qr && (0, yr.jsx)("div", {
+                      ...ur,
                       className: "EverythingMenuWallet",
-                      title: ee("homePage:getPremiumCurrency"),
+                      title: rr("homePage:getPremiumCurrency"),
                       onClick: () => {
-                        (0, SM.n)({
+                        (0, xL.o)({
                           mode: "self",
                           source: "menuWallet"
                         })
                       },
-                      children: (0, ke.jsx)(PK.f, {})
+                      children: (0, yr.jsx)(pN.e, {})
                     })]
-                  }), (0, ke.jsxs)("div", {
+                  }), (0, yr.jsxs)("div", {
                     className: "EverythingMenuTabListInner",
-                    ref: ve,
+                    ref: fr,
                     "data-pad-tabs": "1",
-                    children: [(0, ke.jsxs)("div", {
-                      ...Ae(WM.r.SETTINGS),
+                    children: [(0, yr.jsxs)("div", {
+                      ...Hr(OL.o.SETTINGS),
                       "data-pad-tab": !0,
-                      "data-pad-selected": Pe === WM.r.SETTINGS ? "true" : void 0,
-                      className: Ne()("EverythingMenuTab", {
-                        EverythingMenuTabActive: Pe === WM.r.SETTINGS
+                      "data-pad-selected": tr === OL.o.SETTINGS ? "true" : void 0,
+                      className: Cr()("EverythingMenuTab", {
+                        EverythingMenuTabActive: tr === OL.o.SETTINGS
                       }),
-                      children: [ee("general:settings"), Re("OpenSettings", "pause")]
-                    }), (0, ke.jsxs)("div", {
-                      ...Ae(WM.r.CUSTOMISATION),
+                      children: [rr("general:settings"), Zr("OpenSettings", "pause")]
+                    }), (0, yr.jsxs)("div", {
+                      ...Hr(OL.o.CUSTOMISATION),
                       "data-pad-tab": !0,
-                      "data-pad-selected": Pe === WM.r.CUSTOMISATION ? "true" : void 0,
-                      className: Ne()("EverythingMenuTab", {
-                        EverythingMenuTabActive: Pe === WM.r.CUSTOMISATION
+                      "data-pad-selected": tr === OL.o.CUSTOMISATION ? "true" : void 0,
+                      className: Cr()("EverythingMenuTab", {
+                        EverythingMenuTabActive: tr === OL.o.CUSTOMISATION
                       }),
-                      children: [ee("general:player"), Re("OpenCharacterCustomization")]
-                    }), re.featureFlags.useSocialFeatures && (0, ke.jsxs)("div", {
-                      ...Ae(WM.r.SOCIAL),
+                      children: [rr("general:player"), Zr("OpenCharacterCustomization")]
+                    }), jr.featureFlags.useSocialFeatures && (0, yr.jsxs)("div", {
+                      ...Hr(OL.o.SOCIAL),
                       "data-pad-tab": !0,
-                      "data-pad-selected": Pe === WM.r.SOCIAL ? "true" : void 0,
-                      className: Ne()("EverythingMenuTab", {
-                        EverythingMenuTabActive: Pe === WM.r.SOCIAL
+                      "data-pad-selected": tr === OL.o.SOCIAL ? "true" : void 0,
+                      className: Cr()("EverythingMenuTab", {
+                        EverythingMenuTabActive: tr === OL.o.SOCIAL
                       }),
-                      ...(0, nM.getAnalyticsClickAttributes)({
+                      ...(0, uL.getAnalyticsClickAttributes)({
                         id: "social.open_menu",
                         value: "menu_tab"
-                      }, Pe === WM.r.SOCIAL),
-                      children: [ee("socialBar:social"), (0, ke.jsx)(DK.d, {})]
-                    }), Ke && (0, ke.jsxs)("div", {
-                      ...Ae(WM.r.SEASON_PASS),
+                      }, tr === OL.o.SOCIAL),
+                      children: [rr("socialBar:social"), (0, yr.jsx)(lN.c, {})]
+                    }), Nr && (0, yr.jsxs)("div", {
+                      ...Hr(OL.o.SEASON_PASS),
                       "data-pad-tab": !0,
-                      "data-pad-selected": Pe === WM.r.SEASON_PASS ? "true" : void 0,
-                      className: Ne()("EverythingMenuTab", {
-                        EverythingMenuTabActive: Pe === WM.r.SEASON_PASS
+                      "data-pad-selected": tr === OL.o.SEASON_PASS ? "true" : void 0,
+                      className: Cr()("EverythingMenuTab", {
+                        EverythingMenuTabActive: tr === OL.o.SEASON_PASS
                       }),
-                      children: [(0, ke.jsx)("span", {
-                        children: Ke.emoji
-                      }), ee("seasonPass:title")]
-                    }), oe, (0, uP.o)(me) && (0, ke.jsxs)("div", {
-                      ...Ae(WM.r.COSMETIC_SHOP),
+                      children: [(0, yr.jsx)("span", {
+                        children: Nr.emoji
+                      }), rr("seasonPass:title")]
+                    }), Yr, (0, wt.p)(ar) && (0, yr.jsxs)("div", {
+                      ...Hr(OL.o.COSMETIC_SHOP),
                       "data-pad-tab": !0,
-                      "data-pad-selected": Pe === WM.r.COSMETIC_SHOP ? "true" : void 0,
-                      className: Ne()("EverythingMenuTab EverythingMenuTabCosmeticShop", {
-                        EverythingMenuTabActive: Pe === WM.r.COSMETIC_SHOP
+                      "data-pad-selected": tr === OL.o.COSMETIC_SHOP ? "true" : void 0,
+                      className: Cr()("EverythingMenuTab EverythingMenuTabCosmeticShop", {
+                        EverythingMenuTabActive: tr === OL.o.COSMETIC_SHOP
                       }),
-                      children: [(0, ke.jsx)("span", {
+                      children: [(0, yr.jsx)("span", {
                         className: "EverythingMenuTabCosmeticShopText",
-                        children: ee("store:title")
-                      }), "new" === de && (0, ke.jsx)(tg, {}), Oe && (0, ke.jsx)("span", {
+                        children: rr("store:title")
+                      }), "new" === Br && (0, yr.jsx)(tR, {}), er && (0, yr.jsx)("span", {
                         className: "EverythingMenuTabStoreBadge EverythingMenuTabStoreDot"
                       })]
-                    }), "inGame" === Me && (0, ke.jsxs)("div", {
-                      ...Ae(WM.r.LOBBY_LEADERBOARD),
+                    }), "inGame" === Lr && (0, yr.jsxs)("div", {
+                      ...Hr(OL.o.LOBBY_LEADERBOARD),
                       "data-pad-tab": !0,
-                      "data-pad-selected": Pe === WM.r.LOBBY_LEADERBOARD ? "true" : void 0,
-                      className: Ne()("EverythingMenuTab", {
-                        EverythingMenuTabActive: Pe === WM.r.LOBBY_LEADERBOARD
+                      "data-pad-selected": tr === OL.o.LOBBY_LEADERBOARD ? "true" : void 0,
+                      className: Cr()("EverythingMenuTab", {
+                        EverythingMenuTabActive: tr === OL.o.LOBBY_LEADERBOARD
                       }),
-                      children: [ee("general:lobby"), Re("OpenLobbyLeaderboard", "leaderboard")]
+                      children: [rr("general:lobby"), Zr("OpenLobbyLeaderboard", "leaderboard")]
                     })]
-                  }), (0, ke.jsx)("div", {
+                  }), (0, yr.jsx)("div", {
                     className: "EverythingMenuTabListButtonContainer EverythingMenuTabListButtonContainerEnd",
-                    children: He
+                    children: Xr
                   })]
-                }), (0, xF.m)(Pe) && null === Ie && He, (0, xF.m)(Pe) && null !== Ie && (0, fe.createPortal)(He, Ie), (0, ke.jsxs)("div", {
-                  ref: Ge,
+                }), (0, hk.k)(tr) && null === gr && Xr, (0, hk.k)(tr) && null !== gr && (0, sr.createPortal)(Xr, gr), (0, yr.jsxs)("div", {
+                  ref: Tr,
                   className: "EverythingMenuBody",
                   "data-pad-initial-area": !0,
                   style: {
-                    "--everythingMenuBodyBackgroundOpacity": Te ? "1" : "0.85"
+                    "--everythingMenuBodyBackgroundOpacity": dr ? "1" : "0.85"
                   },
-                  children: [(0, ke.jsx)(hE, {
-                    show: Pe === WM.r.SETTINGS,
-                    setBeforeResumeCallback: Se
-                  }), (0, ke.jsx)(EN, {
-                    show: Pe === WM.r.CUSTOMISATION
-                  }), (0, ke.jsx)(dF.Provider, {
-                    value: De,
-                    children: (0, ke.jsx)(Be.Suspense, {
+                  children: [(0, yr.jsx)(rC, {
+                    show: tr === OL.o.SETTINGS,
+                    setBeforeResumeCallback: xr
+                  }), (0, yr.jsx)(bC, {
+                    show: tr === OL.o.CUSTOMISATION
+                  }), (0, yr.jsx)(ek.Provider, {
+                    value: cr,
+                    children: (0, yr.jsx)(pr.Suspense, {
                       fallback: null,
-                      children: (0, ke.jsx)(yF, {
-                        show: Pe === WM.r.SHOP
+                      children: (0, yr.jsx)(Ok, {
+                        show: tr === OL.o.SHOP
                       })
                     })
-                  }), (0, ke.jsx)(pF, {
-                    show: Pe === WM.r.LOBBY_LEADERBOARD
-                  }), ie && (0, ke.jsx)(MK, {
-                    show: Pe === WM.r.COSMETIC_SHOP
-                  }), !ie && (0, ke.jsx)(YU, {
-                    show: Pe === WM.r.COSMETIC_SHOP
-                  }), (0, ke.jsx)(rK, {
-                    show: Pe === WM.r.SOCIAL
-                  }), (0, ke.jsx)(Ek, {
-                    show: Pe === WM.r.SEASON_PASS
+                  }), (0, yr.jsx)(Vk, {
+                    show: tr === OL.o.LOBBY_LEADERBOARD
+                  }), qr && (0, yr.jsx)(tN, {
+                    show: tr === OL.o.COSMETIC_SHOP
+                  }), !qr && (0, yr.jsx)(dR, {
+                    show: tr === OL.o.COSMETIC_SHOP
+                  }), (0, yr.jsx)(gN, {
+                    show: tr === OL.o.SOCIAL
+                  }), (0, yr.jsx)(Cy, {
+                    show: tr === OL.o.SEASON_PASS
                   }), !1]
-                }), (0, ke.jsx)(Be.Suspense, {
+                }), (0, yr.jsx)(pr.Suspense, {
                   fallback: null,
-                  children: (0, ke.jsx)(kk.f, {})
-                }), !(0, re.isMobileApp)() && (0, Kk.l)() && (0, iN.f)(ge.getPlayerRanks()) && (0, ke.jsx)(kN.e, {
-                  ref: be,
+                  children: (0, yr.jsx)(qy.d, {})
+                }), !(0, jr.isMobileApp)() && (0, yy.m)() && (0, aC.f)(Sr.getPlayerRanks()) && (0, yr.jsx)(BC.d, {
+                  ref: lr,
                   className: "EverythingMenuBannerDiv",
-                  show: Xe,
+                  show: nr,
                   "data-pad-hint-bar-avoid": !0,
                   "data-pad-no-step-in": !0,
-                  children: (0, ke.jsx)(EK.d, {
+                  children: (0, yr.jsx)(CN.e, {
                     info: {
                       adId: 2,
                       adType: "leaderboard",
                       adAlias: "banner_shop"
                     },
                     sizeInfo: {
-                      parentRef: be
+                      parentRef: lr
                     },
-                    showing: we && Xe,
+                    showing: Fr && nr,
                     verticalAlign: "center",
                     horizontalAlign: "center",
                     noFillShowBloxdAdProbability: 1
@@ -12087,273 +12073,273 @@ export const modules = {
         })
       }))
   },
-  36219: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => de,
-      f: () => Oe
+  36027: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => Br,
+      c: () => er
     });
-    Pe(36221);
-    var Be = Pe(59),
-      fe = Pe(1251),
-      Ee = Pe.n(fe),
-      Ne = Pe(1355),
-      Qe = Pe(1702),
-      Fe = Pe(3775),
-      ge = Pe(1585),
-      Ue = Pe(3491),
-      Ke = Pe(4375),
-      ke = Pe(3201),
-      ie = Pe(1456);
+    tr(36035);
+    var pr = tr(72),
+      sr = tr(1218),
+      Kr = tr.n(sr),
+      Cr = tr(1317),
+      br = tr(1678),
+      kr = tr(3890),
+      Sr = tr(1554),
+      Rr = tr(3592),
+      Nr = tr(4527),
+      yr = tr(3241),
+      qr = tr(1423);
 
-    function de(ee) {
+    function Br(rr) {
       let {
-        endsAt: Me,
-        className: Pe
-      } = ee;
-      return (0, ie.jsxs)("span", {
-        className: Ee()("NewPlayerDealClock", Pe),
-        children: [(0, ie.jsx)(ge.c, {
+        endsAt: Lr,
+        className: tr
+      } = rr;
+      return (0, qr.jsxs)("span", {
+        className: Kr()("NewPlayerDealClock", tr),
+        children: [(0, qr.jsx)(Sr.d, {
           name: "hourglass"
-        }), (0, ie.jsx)(Fe.h, {
-          toTime: Me
+        }), (0, qr.jsx)(kr.g, {
+          toTime: Lr
         })]
       })
     }
 
-    function me(ee) {
+    function ar(rr) {
       let {
-        offered: Me,
-        needsLogin: Pe,
-        busy: Be,
-        highlight: fe,
-        onBuy: Fe
-      } = ee;
+        offered: Lr,
+        needsLogin: tr,
+        busy: pr,
+        highlight: sr,
+        onBuy: kr
+      } = rr;
       const {
-        t: ge
-      } = (0, Ne.A)(), {
-        pack: de
-      } = Me, me = (0, Ke.d)(Me.package);
-      return (0, ie.jsxs)("div", {
-        className: Ee()("NewPlayerDealPack", {
-          NewPlayerDealPackHighlight: fe
+        t: Sr
+      } = (0, Cr.z)(), {
+        pack: Br
+      } = Lr, ar = (0, Nr.h)(Lr.package);
+      return (0, qr.jsxs)("div", {
+        className: Kr()("NewPlayerDealPack", {
+          NewPlayerDealPackHighlight: sr
         }),
-        children: [(0, ie.jsxs)("div", {
+        children: [(0, qr.jsxs)("div", {
           className: "NewPlayerDealPackArt",
-          children: [(0, ie.jsx)("img", {
-            src: ke.e[Me.tier],
+          children: [(0, qr.jsx)("img", {
+            src: yr.d[Lr.tier],
             alt: "",
             draggable: !1
-          }), (0, ie.jsx)("span", {
+          }), (0, qr.jsx)("span", {
             className: "NewPlayerDealTag",
-            children: ge("newPlayerDeal:tag")
+            children: Sr("newPlayerDeal:tag")
           })]
-        }), (0, ie.jsxs)("div", {
+        }), (0, qr.jsxs)("div", {
           className: "NewPlayerDealPackText",
-          children: [(0, ie.jsx)(Ue.b, {
+          children: [(0, qr.jsx)(Rr.b, {
             className: "NewPlayerDealPackAmount",
-            amount: de.gems
-          }), (0, ie.jsx)("span", {
+            amount: Br.gems
+          }), (0, qr.jsx)("span", {
             className: "NewPlayerDealSplit",
-            children: ge("newPlayerDeal:split", {
-              usual: de.usualGems.toLocaleString(),
-              bonus: (de.gems - de.usualGems).toLocaleString()
+            children: Sr("newPlayerDeal:split", {
+              usual: Br.usualGems.toLocaleString(),
+              bonus: (Br.gems - Br.usualGems).toLocaleString()
             })
           })]
-        }), (0, ie.jsx)(Qe.o, {
+        }), (0, qr.jsx)(br.j, {
           className: "NewPlayerDealBuy",
-          loading: Be,
-          onClick: Fe,
-          ariaLabel: ge("newPlayerDeal:buyLabel", {
-            amount: de.gems.toLocaleString(),
-            price: me
+          loading: pr,
+          onClick: kr,
+          ariaLabel: Sr("newPlayerDeal:buyLabel", {
+            amount: Br.gems.toLocaleString(),
+            price: ar
           }),
-          children: ge(Pe ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
-            price: me
+          children: Sr(tr ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
+            price: ar
           })
         })]
       })
     }
 
-    function Oe(ee) {
+    function er(rr) {
       let {
-        view: Me,
-        needsLogin: Pe,
-        busy: fe,
-        highlight: Qe,
-        onBuy: Fe
-      } = ee;
+        view: Lr,
+        needsLogin: tr,
+        busy: sr,
+        highlight: br,
+        onBuy: kr
+      } = rr;
       const {
-        t: ge
-      } = (0, Ne.A)();
-      return (0, ie.jsxs)("div", {
-        className: Ee()("NewPlayerDealPacks", Me.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
-        children: [Me.packs.map(((ee, Me) => (0, ie.jsxs)(Be.Fragment, {
-          children: [Me > 0 && (0, ie.jsx)("div", {
+        t: Sr
+      } = (0, Cr.z)();
+      return (0, qr.jsxs)("div", {
+        className: Kr()("NewPlayerDealPacks", Lr.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
+        children: [Lr.packs.map(((rr, Lr) => (0, qr.jsxs)(pr.Fragment, {
+          children: [Lr > 0 && (0, qr.jsx)("div", {
             className: "NewPlayerDealDivider",
             "aria-hidden": !0,
-            children: (0, ie.jsx)("i", {})
-          }), (0, ie.jsx)(me, {
-            offered: ee,
-            needsLogin: Pe,
-            busy: fe,
-            highlight: Qe === ee.pack.packageId,
+            children: (0, qr.jsx)("i", {})
+          }), (0, qr.jsx)(ar, {
+            offered: rr,
+            needsLogin: tr,
+            busy: sr,
+            highlight: br === rr.pack.packageId,
             onBuy: () => {
-              Fe(ee)
+              kr(rr)
             }
           })]
-        }, ee.pack.packageId))), (0, ie.jsx)("div", {
+        }, rr.pack.packageId))), (0, qr.jsx)("div", {
           className: "NewPlayerDealUnder",
-          children: (0, ie.jsx)("span", {
+          children: (0, qr.jsx)("span", {
             className: "NewPlayerDealLimit",
-            children: ge("newPlayerDeal:limit")
+            children: Sr("newPlayerDeal:limit")
           })
         })]
       })
     }
   },
-  36230: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => ve,
-      f: () => Ae
+  36037: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => fr,
+      g: () => Hr
     });
-    Pe(36221);
-    var Be = Pe(4370),
-      fe = Pe(1729),
-      Ee = Pe(3168),
-      Ne = Pe(4362),
-      Qe = Pe(4332),
-      Fe = Pe(4365),
-      ge = Pe(4321),
-      Ue = Pe(1355),
-      Ke = Pe(1605),
-      ke = Pe(1272),
-      ie = Pe(1702),
-      de = Pe(1585),
-      me = Pe(3491),
-      Oe = Pe(3795),
-      Re = Pe(3752),
-      ue = Pe(3761),
-      Ze = Pe(3769),
-      Se = Pe(1456);
-    const re = new Fe.e(ge.getBillingClient, ge.addPurchaseRecordListener);
-    let Ie = !1;
+    tr(36035);
+    var pr = tr(4523),
+      sr = tr(1703),
+      Kr = tr(3215),
+      Cr = tr(4513),
+      br = tr(4496),
+      kr = tr(4515),
+      Sr = tr(4472),
+      Rr = tr(1317),
+      Nr = tr(1583),
+      yr = tr(1239),
+      qr = tr(1678),
+      Br = tr(1554),
+      ar = tr(3592),
+      er = tr(3907),
+      Zr = tr(3867),
+      vr = tr(3873),
+      wr = tr(3875),
+      xr = tr(1423);
+    const jr = new kr.c(Sr.getBillingClient, Sr.addPurchaseRecordListener);
+    let gr = !1;
 
-    function De(ee, Me) {
-      null !== ee && (0, Re.w)(ee) || ((0, fe.reportAnalyticsClick)({
+    function cr(rr, Lr) {
+      null !== rr && (0, Zr.p)(rr) || ((0, sr.reportAnalyticsClick)({
         id: "store.purchase_done",
-        value: `self:${Me.pack.packageId}`
-      }), null !== ee && (0, Re.A)(ee), ve(Me.pack.gems))
+        value: `self:${Lr.pack.packageId}`
+      }), null !== rr && (0, Zr.v)(rr), fr(Lr.pack.gems))
     }
 
-    function be(ee, Me, Pe) {
-      const fe = (0, Re.e)(Me);
-      switch (ee.kind) {
+    function lr(rr, Lr, tr) {
+      const sr = (0, Zr.d)(Lr);
+      switch (rr.kind) {
         case "completed":
-          De(fe, Pe);
+          cr(sr, tr);
           break;
         case "pending":
         case "blocked":
-          Ee = ee.intentId, Ne = () => {
-            Oe.k.refresh(), De(fe, Pe)
-          }, Ie || (Ie = !0, re.listen()), re.follow(Ee, Ne);
+          Kr = rr.intentId, Cr = () => {
+            er.i.refresh(), cr(sr, tr)
+          }, gr || (gr = !0, jr.listen()), jr.follow(Kr, Cr);
           break;
         case "unknownPackage":
-          (0, Re.S)(Me, null);
+          (0, Zr.J)(Lr, null);
           break;
         case "failed":
-          ee.errorKey === Be.d.newPlayerDealUnavailable && (0, Re.S)(Me, null)
+          rr.errorKey === pr.b.newPlayerDealUnavailable && (0, Zr.J)(Lr, null)
       }
-      var Ee, Ne
+      var Kr, Cr
     }
 
-    function ve(ee) {
-      Ke.NotificationProvider.showCustomPopup({
-        body: Me => (0, Se.jsx)(ne, {
-          gems: ee,
-          close: Me
+    function fr(rr) {
+      Nr.NotificationProvider.showCustomPopup({
+        body: Lr => (0, xr.jsx)(ur, {
+          gems: rr,
+          close: Lr
         }),
         middleScreenPopupClassName: "NewPlayerDealAddedPopup",
         disableExitButton: !0
       })
     }
 
-    function ne(ee) {
+    function ur(rr) {
       let {
-        gems: Me,
-        close: Pe
-      } = ee;
+        gems: Lr,
+        close: tr
+      } = rr;
       const {
-        t: Be
-      } = (0, Ue.A)();
-      return (0, Se.jsxs)("div", {
+        t: pr
+      } = (0, Rr.z)();
+      return (0, xr.jsxs)("div", {
         className: "NewPlayerDealAdded",
-        children: [(0, Se.jsxs)("div", {
+        children: [(0, xr.jsxs)("div", {
           className: "NewPlayerDealAddedHead",
-          children: [(0, Se.jsx)(de.c, {
+          children: [(0, xr.jsx)(Br.d, {
             name: "circle-check"
-          }), (0, Se.jsx)(me.b, {
-            amount: Me
-          }), (0, Se.jsx)("span", {
-            children: Be("newPlayerDeal:added")
+          }), (0, xr.jsx)(ar.b, {
+            amount: Lr
+          }), (0, xr.jsx)("span", {
+            children: pr("newPlayerDeal:added")
           })]
-        }), (0, Se.jsx)(ie.o, {
+        }), (0, xr.jsx)(qr.j, {
           className: "NewPlayerDealAddedOk",
-          onClick: Pe,
-          children: Be("general:ok")
+          onClick: tr,
+          children: pr("general:ok")
         })]
       })
     }
 
-    function Ae(ee) {
-      let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
+    function Hr(rr) {
+      let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
       const {
-        userContext: Pe
-      } = (0, ke.c)(), Be = (ee, Pe) => {
-        Me(), (0, Ne.b)(ee, Pe, {
+        userContext: tr
+      } = (0, yr.b)(), pr = (rr, tr) => {
+        Lr(), (0, Cr.c)(rr, tr, {
           newPlayerDeal: !0
         })
       }, {
-        purchaseUnderWay: fe,
-        notice: Fe,
-        buy: ge
-      } = (0, Qe.e)(Be), Ue = (0, ue.k)(), Ke = Pe.mayBuy() || (0, Ee.guestsMayBuy)(), ie = null === Ue ? !Ke : Ue.guest && !Pe.isLoggedIn();
+        purchaseUnderWay: sr,
+        notice: kr,
+        buy: Sr
+      } = (0, br.e)(pr), Rr = (0, vr.l)(), Nr = tr.mayBuy() || (0, Kr.guestsMayBuy)(), qr = null === Rr ? !Nr : Rr.guest && !tr.isLoggedIn();
       return {
-        purchaseUnderWay: fe,
-        notice: Fe,
-        needsLogin: ie,
-        buyPack: function(Me, fe) {
-          (0, Re.L)("new_player_deal.buy", (0, Ze.e)(Me.arm, ee, fe.pack.packageId)), null === Ue ? ge(function(ee) {
+        purchaseUnderWay: sr,
+        notice: kr,
+        needsLogin: qr,
+        buyPack: function(Lr, sr) {
+          (0, Zr.E)("new_player_deal.buy", (0, wr.d)(Lr.arm, rr, sr.pack.packageId)), null === Rr ? Sr(function(rr) {
             return {
-              sku: ee.pack.packageId,
-              tier: ee.tier,
-              amount: ee.pack.gems,
+              sku: rr.pack.packageId,
+              tier: rr.tier,
+              amount: rr.pack.gems,
               bonusPercent: 0,
-              package: ee.package
+              package: rr.package
             }
-          }(fe), null, {
+          }(sr), null, {
             followPending: !1
-          }).then((ee => {
-            be(ee, Pe, fe)
-          })) : ie ? Be(fe.pack.packageId, null) : De((0, Re.e)(Pe), fe)
+          }).then((rr => {
+            lr(rr, tr, sr)
+          })) : qr ? pr(sr.pack.packageId, null) : cr((0, Zr.d)(tr), sr)
         }
       }
     }
   },
-  35991: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Oe
+  35823: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => er
     });
-    var Be = Pe(1251),
-      fe = Pe.n(Be),
-      Ee = Pe(5623),
-      Ne = Pe(1355),
-      Qe = Pe(1585),
-      Fe = Pe(1702),
-      ge = Pe(1754),
-      Ue = Pe(1605),
-      Ke = Pe(3670),
-      ke = Pe(1456);
-    const ie = {
+    var pr = tr(1218),
+      sr = tr.n(pr),
+      Kr = tr(5791),
+      Cr = tr(1317),
+      br = tr(1554),
+      kr = tr(1678),
+      Sr = tr(1716),
+      Rr = tr(1583),
+      Nr = tr(3782),
+      yr = tr(1423);
+    const qr = {
       youtube: {
         icon: "youtube",
         color: "#FF0033",
@@ -12381,575 +12367,861 @@ export const modules = {
       }
     };
 
-    function de(ee) {
+    function Br(rr) {
       let {
-        platform: Me
-      } = ee;
-      const Pe = "youtube" === Me;
-      return (0, ke.jsxs)("span", {
-        className: fe()("PlayerProfileSocialLinkIcon", {
-          PlayerProfileSocialLinkIconYoutube: Pe
+        platform: Lr
+      } = rr;
+      const tr = "youtube" === Lr;
+      return (0, yr.jsxs)("span", {
+        className: sr()("PlayerProfileSocialLinkIcon", {
+          PlayerProfileSocialLinkIconYoutube: tr
         }),
-        children: [Pe && (0, ke.jsx)(Ke.e, {
+        children: [tr && (0, yr.jsx)(Nr.d, {
           variant: "white"
-        }), !Pe && (0, ke.jsx)(Qe.c, {
-          name: ie[Me].icon,
+        }), !tr && (0, yr.jsx)(br.d, {
+          name: qr[Lr].icon,
           kit: "brands"
         })]
       })
     }
 
-    function me(ee) {
+    function ar(rr) {
       let {
-        platform: Me,
-        link: Pe,
-        editable: Be,
-        userContext: fe,
-        onLinksUpdated: Ke
-      } = ee;
+        platform: Lr,
+        link: tr,
+        editable: pr,
+        userContext: sr,
+        onLinksUpdated: Nr
+      } = rr;
       const {
-        t: me
-      } = (0, Ne.A)(), Oe = ie[Me];
-      if (!Pe && !Be) return null;
+        t: ar
+      } = (0, Cr.z)(), er = qr[Lr];
+      if (!tr && !pr) return null;
 
-      function Re() {
-        var ee;
-        if (!fe || !Ke) return;
-        Ue.NotificationProvider.showInputPopup({
+      function Zr() {
+        var rr;
+        if (!sr || !Nr) return;
+        Rr.NotificationProvider.showInputPopup({
           title: "homePage:profileSocialLinkEditTitle",
           textOpts: {
             title: {
-              platform: Oe.name
+              platform: er.name
             }
           },
-          prefixText: Ee.q[Me],
+          prefixText: Kr.x[Lr],
           placeholderText: "playBloxd",
-          initialValue: null !== (ee = null === Pe || void 0 === Pe ? void 0 : Pe.handle) && void 0 !== ee ? ee : "",
+          initialValue: null !== (rr = null === tr || void 0 === tr ? void 0 : tr.handle) && void 0 !== rr ? rr : "",
           maxLength: 30,
           submitText: "general:save",
-          secondaryButtonText: Pe ? "general:remove" : void 0
-        }).getResult().then((async ee => {
-          if ("notificationTornDown" !== ee && null !== ee) try {
-            "submit" === ee.type ? await ge.e.setSocialLink(fe, Me, ee.value) : await ge.e.clearSocialLink(fe, Me), Ke()
-          } catch (Pe) {
-            console.error("Failed to update social link", Pe), Ue.NotificationProvider.showAlertPopup({
-              title: Pe.errorMessageForUser,
+          secondaryButtonText: tr ? "general:remove" : void 0
+        }).getResult().then((async rr => {
+          if ("notificationTornDown" !== rr && null !== rr) try {
+            "submit" === rr.type ? await Sr.c.setSocialLink(sr, Lr, rr.value) : await Sr.c.clearSocialLink(sr, Lr), Nr()
+          } catch (tr) {
+            console.error("Failed to update social link", tr), Rr.NotificationProvider.showAlertPopup({
+              title: tr.errorMessageForUser,
               confirmText: "general:ok"
             })
           }
         }))
       }
-      if (Pe) {
-        const ee = `@${Pe.handle}`;
-        return (0, ke.jsxs)("a", {
+      if (tr) {
+        const rr = `@${tr.handle}`;
+        return (0, yr.jsxs)("a", {
           className: "PlayerProfileSocialLink",
           style: {
-            background: Oe.color
+            background: er.color
           },
-          href: Pe.profileUrl,
+          href: tr.profileUrl,
           target: "_blank",
           rel: "noopener noreferrer",
-          children: [(0, ke.jsxs)("div", {
+          children: [(0, yr.jsxs)("div", {
             className: "PlayerProfileSocialLinkMain",
-            children: [(0, ke.jsx)(de, {
-              platform: Me
-            }), (0, ke.jsx)("span", {
+            children: [(0, yr.jsx)(Br, {
+              platform: Lr
+            }), (0, yr.jsx)("span", {
               className: "PlayerProfileSocialLinkText",
-              children: (0, ke.jsx)("span", {
+              children: (0, yr.jsx)("span", {
                 className: "PlayerProfileSocialLinkName SmallTextBold",
-                children: ee
+                children: rr
               })
             })]
-          }), Be && (0, ke.jsx)("button", {
+          }), pr && (0, yr.jsx)("button", {
             type: "button",
             className: "PlayerProfileSocialLinkEditButton",
-            ...(0, Fe.ab)({
+            ...(0, kr.P)({
               stopPropagation: !0
             }),
-            onClick: ee => {
-              ee.stopPropagation(), ee.preventDefault(), Re()
+            onClick: rr => {
+              rr.stopPropagation(), rr.preventDefault(), Zr()
             },
-            children: (0, ke.jsx)(Qe.c, {
+            children: (0, yr.jsx)(br.d, {
               name: "pen-to-square"
             })
-          }), !Be && (0, ke.jsx)("span", {
+          }), !pr && (0, yr.jsx)("span", {
             className: "PlayerProfileSocialLinkArrow",
-            children: (0, ke.jsx)(Qe.c, {
+            children: (0, yr.jsx)(br.d, {
               name: "arrow-up-right-from-square"
             })
           })]
         })
       }
-      return (0, ke.jsxs)("button", {
+      return (0, yr.jsxs)("button", {
         type: "button",
         className: "PlayerProfileSocialLink PlayerProfileSocialLinkUnlinked",
         style: {
-          background: Oe.color
+          background: er.color
         },
-        ...(0, Fe.ab)(),
+        ...(0, kr.P)(),
         onClick: () => {
-          Re()
+          Zr()
         },
-        children: [(0, ke.jsx)(de, {
-          platform: Me
-        }), (0, ke.jsxs)("span", {
+        children: [(0, yr.jsx)(Br, {
+          platform: Lr
+        }), (0, yr.jsxs)("span", {
           className: "PlayerProfileSocialLinkText",
-          children: [(0, ke.jsx)("span", {
+          children: [(0, yr.jsx)("span", {
             className: "PlayerProfileSocialLinkName SmallTextBold",
-            children: Oe.name
-          }), (0, ke.jsx)("span", {
+            children: er.name
+          }), (0, yr.jsx)("span", {
             className: "PlayerProfileSocialLinkCount SmallTextLight",
-            children: me("homePage:profileSocialLinkAdd")
+            children: ar("homePage:profileSocialLinkAdd")
           })]
-        }), (0, ke.jsx)("span", {
+        }), (0, yr.jsx)("span", {
           className: "PlayerProfileSocialLinkEditButton",
-          children: (0, ke.jsx)(Qe.c, {
+          children: (0, yr.jsx)(br.d, {
             name: "pen-to-square"
           })
         })]
       })
     }
 
-    function Oe(ee) {
+    function er(rr) {
       let {
-        socialLinks: Me,
-        editable: Pe = !1,
-        userContext: Be,
-        onLinksUpdated: fe
-      } = ee;
-      if (!Pe && 0 === Me.length) return null;
-      const Ne = new Map(Me.map((ee => [ee.platform, ee]))),
-        Qe = Pe ? Ee.o : Me.map((ee => ee.platform));
-      return (0, ke.jsx)("div", {
+        socialLinks: Lr,
+        editable: tr = !1,
+        userContext: pr,
+        onLinksUpdated: sr
+      } = rr;
+      if (!tr && 0 === Lr.length) return null;
+      const Cr = new Map(Lr.map((rr => [rr.platform, rr]))),
+        br = tr ? Kr.t : Lr.map((rr => rr.platform));
+      return (0, yr.jsx)("div", {
         className: "PlayerProfileSocialLinks",
-        children: (0, ke.jsx)("div", {
+        children: (0, yr.jsx)("div", {
           className: "PlayerProfileSocialLinksList",
-          children: Qe.map((ee => (0, ke.jsx)(me, {
-            platform: ee,
-            link: Ne.get(ee),
-            editable: Pe,
-            userContext: Be,
-            onLinksUpdated: fe
-          }, ee)))
+          children: br.map((rr => (0, yr.jsx)(ar, {
+            platform: rr,
+            link: Cr.get(rr),
+            editable: tr,
+            userContext: pr,
+            onLinksUpdated: sr
+          }, rr)))
         })
       })
     }
   },
-  36159: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ne
+  36005: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Jr
     });
-    var Be = Pe(1251),
-      fe = Pe.n(Be),
-      Ee = Pe(1456);
+    var pr = tr(72),
+      sr = tr(646),
+      Kr = tr(3215),
+      Cr = tr(4467),
+      br = tr(107),
+      kr = tr(1317),
+      Sr = tr(4527),
+      Rr = tr(4530),
+      Nr = tr(1678),
+      yr = tr(3966),
+      qr = tr(144),
+      Br = tr(1583),
+      ar = tr(1548),
+      er = tr(1423);
 
-    function Ne(ee) {
-      let {
-        owned: Me,
-        total: Pe
-      } = ee;
-      return Pe <= 1 ? null : (0, Ee.jsx)("span", {
-        className: "TierPips",
-        children: Array.from({
-          length: Pe
-        }, ((ee, Pe) => (0, Ee.jsx)("span", {
-          className: fe()("TierPip", {
-            Filled: Pe < Me
+    function Zr() {
+      const {
+        t: rr
+      } = (0, kr.z)();
+      return (0, er.jsx)("div", {
+        className: "SmallTextBold",
+        children: rr("payments:legalDocumentLoadFailed")
+      })
+    }
+    const vr = (0, pr.lazy)((() => (0, yr.b)(Promise.all([tr.e(141), tr.e(727)]).then((() => tr(7791))), (rr => rr.default), Zr))),
+      wr = (0, pr.lazy)((() => (0, yr.b)(tr.e(144).then((() => tr(7806))), (rr => rr.default), Zr))),
+      xr = "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/";
+
+    function jr(rr, Lr) {
+      rr.preventDefault(), Br.NotificationProvider.showCustomPopup({
+        body: (0, er.jsx)("div", {
+          className: "AppLegalDocument",
+          children: (0, er.jsx)(pr.Suspense, {
+            fallback: (0, er.jsx)(ar.e, {}),
+            children: (0, er.jsx)(Lr, {})
           })
-        }, Pe)))
+        }),
+        middleScreenPopupClassName: "AppLegalDocumentPopup",
+        unlockPointerKey: "appLegalDocument"
+      })
+    }
+
+    function gr(rr) {
+      let {
+        price: Lr,
+        perks: tr
+      } = rr;
+      const {
+        t: pr
+      } = (0, kr.z)();
+      return (0, er.jsxs)("div", {
+        className: "StoreSubscriptionTerms",
+        children: [tr, (0, er.jsx)("div", {
+          className: "SmallTextLight",
+          children: pr("payments:subscriptionRenewsMonthly", {
+            price: Lr
+          })
+        }), (0, er.jsxs)("div", {
+          className: "StoreSubscriptionTermsLinks SmallTextLight",
+          children: ["mobileIos" === qr.siteUsed && (0, er.jsx)("a", {
+            href: xr,
+            target: "_blank",
+            rel: "noreferrer",
+            children: pr("payments:appleTermsOfUse")
+          }), "mobileIos" !== qr.siteUsed && (0, er.jsx)("a", {
+            href: "/terms-of-service",
+            onClick: rr => {
+              jr(rr, wr)
+            },
+            children: pr("homePage:termsOfService")
+          }), (0, er.jsx)("a", {
+            href: "/privacy-policy",
+            onClick: rr => {
+              jr(rr, vr)
+            },
+            children: pr("homePage:privacyPolicy")
+          })]
+        })]
+      })
+    }
+    var cr = tr(7820),
+      lr = tr(3323);
+
+    function fr(rr) {
+      return null === rr.displayPrice ? rr.price : null
+    }
+    var ur = tr(4600),
+      Hr = tr(3489),
+      Er = tr(4604),
+      Yr = tr(4496),
+      Fr = tr(4472),
+      ir = tr(1244),
+      nr = tr(5079),
+      Dr = tr(1239);
+
+    function Tr(rr) {
+      const {
+        userContext: Lr
+      } = (0, Dr.b)(), {
+        purchaseUnderWay: tr,
+        notice: sr,
+        subscribe: br,
+        subscriptionsRecordedLater: kr
+      } = (0, Yr.e)(), [Sr, Rr] = (0, pr.useState)(null), [Nr, yr] = (0, pr.useState)(0), qr = (0, nr.d)(), Br = Lr !== ir.NULL_USER_CONTEXT, ar = Br && (Lr.mayBuy() || (0, Kr.guestsMayBuy)()), er = null !== Sr && Sr.loadedFor === Lr ? Sr.offer : null, Zr = null === sr || void 0 === sr ? void 0 : sr.pendingIntentId;
+      return (0, pr.useEffect)((() => {
+        if (!Br) return;
+        let tr = !1;
+        return async function(rr, Lr) {
+          const {
+            offering: tr
+          } = await (0, Fr.getBillingClient)().getOfferings(rr), pr = null === tr || void 0 === tr ? void 0 : tr.packages.find(Cr.isPricedPackage);
+          return void 0 === pr ? {
+            kind: "unavailable"
+          } : Lr ? {
+            kind: "loaded",
+            pkg: pr,
+            preview: await (0, Er.g)(pr.productId)
+          } : {
+            kind: "loaded",
+            pkg: pr,
+            preview: {
+              kind: "none"
+            }
+          }
+        }(rr, ar).catch((Lr => (console.error(`Billing: loading the ${rr} subscription or its preview failed:`, Lr), {
+          kind: "loadFailed"
+        }))).then((rr => {
+          tr || Rr((tr => "loadFailed" === rr.kind && (null === tr || void 0 === tr ? void 0 : tr.loadedFor) === Lr ? tr : {
+            loadedFor: Lr,
+            offer: rr
+          }))
+        })), () => {
+          tr = !0
+        }
+      }), [rr, Lr, Br, ar, Nr, kr]), {
+        offer: er,
+        purchaseUnderWay: tr,
+        notice: sr,
+        pendingIntentId: Zr,
+        mountedRef: qr,
+        checkOut: async function(rr) {
+          const tr = await br(rr);
+          qr.current && ("unknownPackage" === tr.kind && Rr({
+            loadedFor: Lr,
+            offer: {
+              kind: "unavailable"
+            }
+          }), yr((rr => rr + 1)))
+        }
+      }
+    }
+
+    function Jr(rr) {
+      let {
+        onOfferedChange: Lr,
+        labelKey: tr,
+        gold: pr
+      } = rr;
+      return (0, Kr.usePurchasesAllowed)() && (0, Kr.subscriptionsSold)() ? (0, er.jsx)(Wr, {
+        onOfferedChange: Lr,
+        labelKey: tr,
+        gold: pr
+      }) : null
+    }
+
+    function Wr(rr) {
+      let {
+        onOfferedChange: Lr,
+        labelKey: tr = "payments:subscribeContinue",
+        gold: Kr = !1
+      } = rr;
+      const {
+        t: yr
+      } = (0, kr.z)(), qr = Kr ? Nr.j : Nr.r, {
+        offer: Br,
+        purchaseUnderWay: ar,
+        notice: Zr,
+        pendingIntentId: vr,
+        mountedRef: wr,
+        checkOut: xr
+      } = Tr((0, Hr.l)(sr.f.id).placementId), [jr, Er] = (0, pr.useState)(!1), {
+        bundles: Yr
+      } = (0, Cr.useBillingOfferings)("gemShop"), Fr = null === Br || "loaded" === Br.kind && "refused" !== Br.preview.kind;
+      if ((0, pr.useEffect)((() => {
+          Lr(Fr)
+        }), [Fr]), null === Br || "unavailable" === Br.kind) return null;
+      if ("loadFailed" === Br.kind) return (0, er.jsx)(Rr.e, {
+        notice: {
+          kind: "error",
+          key: "payments:subscriptionLoadFailed"
+        },
+        className: "StoreSubscribe SmallTextBold"
+      });
+      const {
+        pkg: ir,
+        preview: nr
+      } = Br;
+      if ("refused" === nr.kind) return (0, er.jsx)(Rr.e, {
+        notice: {
+          kind: "error",
+          key: "payments:subscribeRefusedGemRank",
+          values: {
+            date: new Date(nr.until).toLocaleDateString()
+          }
+        },
+        className: "StoreSubscribe SmallTextBold"
+      });
+      const Dr = (0, Sr.h)(ir),
+        Jr = function(rr, Lr) {
+          const tr = null === Lr || void 0 === Lr ? void 0 : Lr.find((rr => rr.sku === lr.m[0].sku));
+          if (!tr) return 0;
+          const pr = fr(rr),
+            Kr = fr(tr.package);
+          if (!pr || !Kr || pr.currency !== Kr.currency) return 0;
+          const Cr = sr.f.premiumCurrencyPrice * Kr.amount / tr.amount;
+          return Math.max(0, Math.floor(100 * (1 - pr.amount / Cr) + 1e-9))
+        }(ir, Yr);
+      return (0, er.jsxs)("div", {
+        className: "StoreSubscribe",
+        onClick: rr => {
+          rr.stopPropagation()
+        },
+        children: [(0, er.jsx)(Rr.e, {
+          notice: Zr,
+          className: "SmallTextBold"
+        }), (0, er.jsxs)("div", {
+          className: "StoreCta StoreSubscribeCta",
+          children: [(0, er.jsx)(qr, {
+            className: "StoreSubscribeButton",
+            isShiny: Kr,
+            onClick: () => {
+              !async function(rr, Lr) {
+                if ("refund" === Lr.kind) {
+                  Er(!0);
+                  const rr = await (0, ur.b)(Lr, null);
+                  if (!wr.current) return;
+                  if (Er(!1), !rr) return
+                }
+                await xr(rr)
+              }(ir, nr)
+            },
+            disabled: void 0 !== vr,
+            loading: ar || jr,
+            analyticsClick: {
+              id: "store.buy",
+              value: "subscription"
+            },
+            children: (0, er.jsx)("span", {
+              className: "StoreCtaLabel",
+              children: yr(tr, {
+                price: Dr
+              })
+            })
+          }), Jr > 0 && (0, er.jsx)("span", {
+            className: "StoreSubscribeSave",
+            children: yr("payments:subscribeSave", {
+              percent: Jr
+            })
+          })]
+        }), (0, br.isMobileApp)() && (0, er.jsx)(gr, {
+          price: Dr,
+          perks: (0, er.jsx)(cr.g, {})
+        })]
       })
     }
   },
-  36210: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ee
+  35958: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Kr,
+      h: () => Cr
     });
-    var Be = Pe(59),
-      fe = Pe(4887);
+    var pr = tr(3215),
+      sr = tr(3230);
 
-    function Ee() {
-      const [ee, Me] = (0, Be.useState)(!1);
-      return (0, Be.useLayoutEffect)((() => {
-        let ee = !0;
-        return (0, fe.e)().then((() => {
-          ee && Me(!0)
-        })), () => {
-          ee = !1
-        }
-      }), []), ee
+    function Kr() {
+      return (0, pr.purchasesAllowed)() && (0, sr.c)(Date.now())
+    }
+
+    function Cr() {
+      return (0, pr.usePurchasesAllowed)(), Kr()
     }
   },
-  36237: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Ne
+  35979: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Cr
     });
-    var Be = Pe(2269),
-      fe = Pe(1754);
-    const Ee = new class {
+    var pr = tr(1218),
+      sr = tr.n(pr),
+      Kr = tr(1423);
+
+    function Cr(rr) {
+      let {
+        owned: Lr,
+        total: tr
+      } = rr;
+      return tr <= 1 ? null : (0, Kr.jsx)("span", {
+        className: "TierPips",
+        children: Array.from({
+          length: tr
+        }, ((rr, tr) => (0, Kr.jsx)("span", {
+          className: sr()("TierPip", {
+            Filled: tr < Lr
+          })
+        }, tr)))
+      })
+    }
+  },
+  36024: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Kr
+    });
+    var pr = tr(72),
+      sr = tr(5004);
+
+    function Kr() {
+      const [rr, Lr] = (0, pr.useState)(!1);
+      return (0, pr.useLayoutEffect)((() => {
+        let rr = !0;
+        return (0, sr.e)().then((() => {
+          rr && Lr(!0)
+        })), () => {
+          rr = !1
+        }
+      }), []), rr
+    }
+  },
+  36040: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => Cr
+    });
+    var pr = tr(2237),
+      sr = tr(1716);
+    const Kr = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1
       }
-      save(ee, Me) {
-        ee !== this.userContext && this.sendHeld(), this.userContext = ee;
-        for (const [Be, fe] of Me) this.pending.set(Be, fe);
+      save(rr, Lr) {
+        rr !== this.userContext && this.sendHeld(), this.userContext = rr;
+        for (const [pr, sr] of Lr) this.pending.set(pr, sr);
         if (null !== this.timer) return;
-        const Pe = this.lastSentAt + 1100 - Date.now();
-        Pe <= 0 ? this.send(ee) : (this.timer = setTimeout((() => {
+        const tr = this.lastSentAt + 1100 - Date.now();
+        tr <= 0 ? this.send(rr) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), Pe), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), tr), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(ee) {
-        const Me = Array.from(this.pending, (ee => {
-          let [Me, Pe] = ee;
+      send(rr) {
+        const Lr = Array.from(this.pending, (rr => {
+          let [Lr, tr] = rr;
           return {
-            lE: Me,
-            GE: Pe
+            XK: Lr,
+            MK: tr
           }
         }));
-        this.pending.clear(), this.lastSentAt = Date.now(), fe.e.updateCosmetics(ee, Me).catch((ee => {
-          console.error("Failed to update cosmetics", ee)
+        this.pending.clear(), this.lastSentAt = Date.now(), sr.c.updateCosmetics(rr, Lr).catch((rr => {
+          console.error("Failed to update cosmetics", rr)
         }))
       }
     };
 
-    function Ne(ee, Me) {
-      for (const [Pe, Be] of Me) ee.setPlayerCosmetics(Pe, Be);
-      if (null === Be.gameBridge.latest("connectedGame").websocketUrl) Ee.save(ee, Me);
+    function Cr(rr, Lr) {
+      for (const [tr, pr] of Lr) rr.setPlayerCosmetics(tr, pr);
+      if (null === pr.gameBridge.latest("connectedGame").websocketUrl) Kr.save(rr, Lr);
       else
-        for (const [Pe, fe] of Me) Be.gameBridge.send("updateMyCosmetic", {
-          lE: Pe,
-          GE: fe
+        for (const [tr, sr] of Lr) pr.gameBridge.send("updateMyCosmetic", {
+          XK: tr,
+          MK: sr
         })
     }
   },
-  36239: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => ke,
-      f: () => de,
-      j: () => Ue,
-      m: () => Re,
-      o: () => ge,
-      q: () => Ke,
-      t: () => me,
-      x: () => ie
+  36042: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => yr,
+      c: () => Br,
+      g: () => Rr,
+      i: () => Zr,
+      k: () => Sr,
+      m: () => Nr,
+      n: () => ar,
+      r: () => qr
     });
-    var Be = Pe(3239),
-      fe = Pe(1814),
-      Ee = Pe(3248),
-      Ne = Pe(1820),
-      Qe = Pe(36244),
-      Fe = Pe(1408);
+    var pr = tr(3293),
+      sr = tr(1773),
+      Kr = tr(3299),
+      Cr = tr(1781),
+      br = tr(36044),
+      kr = tr(1378);
 
-    function ge(ee, Me, Pe) {
-      return !(0, Be.q)(ee, Me) && !(0, Be.A)(ee, Me, Pe)
+    function Sr(rr, Lr, tr) {
+      return !(0, pr.s)(rr, Lr) && !(0, pr.y)(rr, Lr, tr)
     }
 
-    function Ue(ee, Me, Pe, Be) {
-      return Object.entries(ee).filter((ee => {
-        let [fe, Ee] = ee;
-        return Me[fe] !== Ee && !ge(fe, Ee, Pe) && !Be(fe, Ee)
+    function Rr(rr, Lr, tr, pr) {
+      return Object.entries(rr).filter((rr => {
+        let [sr, Kr] = rr;
+        return Lr[sr] !== Kr && !Sr(sr, Kr, tr) && !pr(sr, Kr)
       }))
     }
 
-    function Ke(ee, Me) {
-      return !(0, Be.x)(ee, Me)
+    function Nr(rr, Lr) {
+      return !(0, pr.v)(rr, Lr)
     }
 
-    function ke(ee) {
-      return Object.entries(ee).filter((ee => {
-        let [Me, Pe] = ee;
-        return !(0, Be.q)(Me, Pe)
+    function yr(rr) {
+      return Object.entries(rr).filter((rr => {
+        let [Lr, tr] = rr;
+        return !(0, pr.s)(Lr, tr)
       }))
     }
 
-    function ie(ee, Me) {
-      return Ke(ee, Me) && ke(ee).some((ee => {
-        let [Pe, fe] = ee;
-        return (0, Be.A)(Pe, fe, Me)
+    function qr(rr, Lr) {
+      return Nr(rr, Lr) && yr(rr).some((rr => {
+        let [tr, sr] = rr;
+        return (0, pr.y)(tr, sr, Lr)
       }))
     }
 
-    function de(ee) {
-      return fe.n.find((Me => (0, fe.h)(Me) === ee))
+    function Br(rr) {
+      return sr.j.find((Lr => (0, sr.c)(Lr) === rr))
     }
 
-    function me(ee, Me) {
-      return fe.p.includes(ee) && null === (0, Be.k)(ee, Me)
+    function ar(rr, Lr) {
+      return sr.o.includes(rr) && null === (0, pr.o)(rr, Lr)
     }
 
-    function Oe(ee, Me, Pe) {
-      var fe;
-      if (!ge(ee, Me, Pe)) return null;
-      const Ne = (0, Ee.p)(ee, Me).cosmeticPack;
-      return me(Ne, Pe) ? Ne : null !== (fe = (0, Be.d)(ee, Me).find((ee => me(ee, Pe)))) && void 0 !== fe ? fe : null
+    function er(rr, Lr, tr) {
+      var sr;
+      if (!Sr(rr, Lr, tr)) return null;
+      const Cr = (0, Kr.j)(rr, Lr).cosmeticPack;
+      return ar(Cr, tr) ? Cr : null !== (sr = (0, pr.i)(rr, Lr).find((rr => ar(rr, tr)))) && void 0 !== sr ? sr : null
     }
 
-    function Re(ee, Me, Pe) {
-      const Ee = function(ee, Me) {
-          for (const [fe, Ee] of Object.entries(Ne.e)) {
-            var Pe;
-            if (!(0, Qe.i)(Ee.cosmetics, ee) || !Ke(Ee.cosmetics, Me)) continue;
-            const Ne = null !== (Pe = de(fe)) && void 0 !== Pe ? Pe : Ee.cosmeticPack;
-            if (Object.entries(Ee.cosmetics).every((ee => {
-                let [Pe, fe] = ee;
-                return !ge(Pe, fe, Me) || (0, Be.c)(Ne, Pe, fe)
-              })) && me(Ne, Me)) return Ne
+    function Zr(rr, Lr, tr) {
+      const Kr = function(rr, Lr) {
+          for (const [sr, Kr] of Object.entries(Cr.b)) {
+            var tr;
+            if (!(0, br.e)(Kr.cosmetics, rr) || !Nr(Kr.cosmetics, Lr)) continue;
+            const Cr = null !== (tr = Br(sr)) && void 0 !== tr ? tr : Kr.cosmeticPack;
+            if (Object.entries(Kr.cosmetics).every((rr => {
+                let [tr, sr] = rr;
+                return !Sr(tr, sr, Lr) || (0, pr.e)(Cr, tr, sr)
+              })) && ar(Cr, Lr)) return Cr
           }
           return null
-        }(Me, Pe),
-        Ue = null === Ee ? [] : [{
+        }(Lr, tr),
+        Rr = null === Kr ? [] : [{
           kind: "characters",
-          pack: Ee
+          pack: Kr
         }],
-        ke = "characters" === ee ? Fe.u : [ee, ...Fe.u.filter((Me => Me !== ee))];
-      for (const Ne of ke) {
-        const ee = Me[Ne];
-        if (void 0 === ee || null !== Ee && (0, Be.c)(Ee, Ne, ee)) continue;
-        const Qe = Oe(Ne, ee, Pe);
-        if (null === Qe) continue;
-        const Fe = void 0 === (0, fe.h)(Qe) ? -1 : Ue.findIndex((ee => ee.pack === Qe)); - 1 === Fe ? Ue.push({
-          kind: Ne,
-          pack: Qe
-        }) : Ue[Fe] = {
+        yr = "characters" === rr ? kr.t : [rr, ...kr.t.filter((Lr => Lr !== rr))];
+      for (const Cr of yr) {
+        const rr = Lr[Cr];
+        if (void 0 === rr || null !== Kr && (0, pr.e)(Kr, Cr, rr)) continue;
+        const br = er(Cr, rr, tr);
+        if (null === br) continue;
+        const kr = void 0 === (0, sr.c)(br) ? -1 : Rr.findIndex((rr => rr.pack === br)); - 1 === kr ? Rr.push({
+          kind: Cr,
+          pack: br
+        }) : Rr[kr] = {
           kind: "characters",
-          pack: Qe
+          pack: br
         }
       }
-      return Ue
+      return Rr
     }
   },
-  36065: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => me,
-      e: () => de
+  35894: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => ar,
+      c: () => Br
     });
-    Pe(36068);
-    var Be = Pe(1251),
-      fe = Pe.n(Be),
-      Ee = Pe(59),
-      Ne = Pe(36060);
+    tr(35899);
+    var pr = tr(1218),
+      sr = tr.n(pr),
+      Kr = tr(72),
+      Cr = tr(35892);
 
-    function Qe(ee, Me) {
-      return Math.max(1, Math.round(ee * Me))
+    function br(rr, Lr) {
+      return Math.max(1, Math.round(rr * Lr))
     }
 
-    function Fe(ee, Me) {
-      const Pe = Me * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
-        Be = function(ee, Me) {
-          if (ee.lines) return Qe(ee.lineThickness, Me) % 2;
-          if (ee.dot) return Qe(ee.dotSize, Me) % 2;
-          return ge(ee, Me) % 2
-        }(ee, Me),
-        fe = Ue(ee.lineThickness * Pe, Be),
-        Ee = Qe(ee.lineLength, Pe),
-        Ne = Math.round(ee.gap * Pe),
-        Fe = ee.outline > 0 ? Qe(ee.outline, Pe) : 0,
-        ke = [];
-      if (ee.lines && (ke.push({
-          x: fe + Ne,
+    function kr(rr, Lr) {
+      const tr = Lr * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
+        pr = function(rr, Lr) {
+          if (rr.lines) return br(rr.lineThickness, Lr) % 2;
+          if (rr.dot) return br(rr.dotSize, Lr) % 2;
+          return Sr(rr, Lr) % 2
+        }(rr, Lr),
+        sr = Rr(rr.lineThickness * tr, pr),
+        Kr = br(rr.lineLength, tr),
+        Cr = Math.round(rr.gap * tr),
+        kr = rr.outline > 0 ? br(rr.outline, tr) : 0,
+        yr = [];
+      if (rr.lines && (yr.push({
+          x: sr + Cr,
           y: 0,
-          w: Ee,
-          h: fe,
+          w: Kr,
+          h: sr,
           arm: "right"
-        }), ke.push({
-          x: -Ne - Ee,
+        }), yr.push({
+          x: -Cr - Kr,
           y: 0,
-          w: Ee,
-          h: fe,
+          w: Kr,
+          h: sr,
           arm: "left"
-        }), ke.push({
+        }), yr.push({
           x: 0,
-          y: fe + Ne,
-          w: fe,
-          h: Ee,
+          y: sr + Cr,
+          w: sr,
+          h: Kr,
           arm: "down"
-        }), ee.tStyle || ke.push({
+        }), rr.tStyle || yr.push({
           x: 0,
-          y: -Ne - Ee,
-          w: fe,
-          h: Ee,
+          y: -Cr - Kr,
+          w: sr,
+          h: Kr,
           arm: "up"
-        }), 0 === Ne && ke.push({
+        }), 0 === Cr && yr.push({
           x: 0,
           y: 0,
-          w: fe,
-          h: fe
-        })), ee.dot) {
-        const Me = Ue(ee.dotSize * Pe, Be),
-          Ee = ee.lines && 0 === Ne && ee.dotSize > ee.lineThickness ? Math.max(Me, fe + 2) : Me,
-          Qe = (fe - Ee) / 2;
-        ke.push({
-          x: Qe,
-          y: Qe,
-          w: Ee,
-          h: Ee
+          w: sr,
+          h: sr
+        })), rr.dot) {
+        const Lr = Rr(rr.dotSize * tr, pr),
+          Kr = rr.lines && 0 === Cr && rr.dotSize > rr.lineThickness ? Math.max(Lr, sr + 2) : Lr,
+          br = (sr - Kr) / 2;
+        yr.push({
+          x: br,
+          y: br,
+          w: Kr,
+          h: Kr
         })
       }
-      const ie = ke.map((ee => ({
-        ...ee,
-        x: ee.x - Fe,
-        y: ee.y - Fe,
-        w: ee.w + 2 * Fe,
-        h: ee.h + 2 * Fe
+      const qr = yr.map((rr => ({
+        ...rr,
+        x: rr.x - kr,
+        y: rr.y - kr,
+        w: rr.w + 2 * kr,
+        h: rr.h + 2 * kr
       })));
-      let de = null,
-        me = null;
-      if (ee.circle) {
-        const Me = Qe(ee.circleThickness, Pe),
-          Ee = function(ee, Me) {
-            return ee + (ee % 2 === Me ? 0 : 1)
-          }(ge(ee, Pe), Be),
-          Ne = (fe - Ee) / 2;
-        de = Ke(Ne, Ee, Me), Fe > 0 && (me = Ke(Ne - Fe, Ee + 2 * Fe, Me + 2 * Fe))
+      let Br = null,
+        ar = null;
+      if (rr.circle) {
+        const Lr = br(rr.circleThickness, tr),
+          Kr = function(rr, Lr) {
+            return rr + (rr % 2 === Lr ? 0 : 1)
+          }(Sr(rr, tr), pr),
+          Cr = (sr - Kr) / 2;
+        Br = Nr(Cr, Kr, Lr), kr > 0 && (ar = Nr(Cr - kr, Kr + 2 * kr, Lr + 2 * kr))
       }
       return {
-        cell: fe,
-        fills: ke,
-        outlines: Fe > 0 ? ie : [],
-        ring: de,
-        ringOutline: me
+        cell: sr,
+        fills: yr,
+        outlines: kr > 0 ? qr : [],
+        ring: Br,
+        ringOutline: ar
       }
     }
 
-    function ge(ee, Me) {
-      return Math.round(ee.circleRadius * Me * 2 + Qe(ee.circleThickness, Me))
+    function Sr(rr, Lr) {
+      return Math.round(rr.circleRadius * Lr * 2 + br(rr.circleThickness, Lr))
     }
 
-    function Ue(ee, Me) {
-      return Math.max(2 - Me, 2 * Math.round((ee - Me) / 2) + Me)
+    function Rr(rr, Lr) {
+      return Math.max(2 - Lr, 2 * Math.round((rr - Lr) / 2) + Lr)
     }
 
-    function Ke(ee, Me, Pe) {
-      const Be = 2 * Pe >= Me - 1;
+    function Nr(rr, Lr, tr) {
+      const pr = 2 * tr >= Lr - 1;
       return {
-        x: ee,
-        y: ee,
-        size: Me,
-        border: Math.min(Pe, Math.floor(Me / 2)),
-        filled: Be
+        x: rr,
+        y: rr,
+        size: Lr,
+        border: Math.min(tr, Math.floor(Lr / 2)),
+        filled: pr
       }
     }
-    var ke = Pe(1456);
-    const ie = 1.4;
+    var yr = tr(1423);
+    const qr = 1.4;
 
-    function de(ee, Me) {
-      return ee && Me ? `scale(${ie})` : "scale(1)"
+    function Br(rr, Lr) {
+      return rr && Lr ? `scale(${qr})` : "scale(1)"
     }
 
-    function me(ee) {
-      return "classic" === ee.settings.style ? (0, ke.jsx)(ue, {
-        ...ee
-      }) : (0, ke.jsx)(ve, {
-        ...ee
+    function ar(rr) {
+      return "classic" === rr.settings.style ? (0, yr.jsx)(vr, {
+        ...rr
+      }) : (0, yr.jsx)(fr, {
+        ...rr
       })
     }
-    const Oe = .125;
+    const er = .125;
 
-    function Re(ee, Me) {
-      const Pe = {};
-      if (ee.color !== Ne.g.color && (Pe.color = (0, Ne.l)(ee.color)), ee.opacity !== Ne.g.opacity && (Pe.opacity = ee.opacity / 100), ee.outline !== Ne.g.outline || ee.outlineColor !== Ne.g.outlineColor) {
-        const Me = ee.outline,
-          Be = (0, Ne.l)(ee.outlineColor);
-        Pe.textShadow = Me > 0 ? `-${Me}px 0 ${Be}, 0 ${Me}px ${Be}, ${Me}px 0 ${Be}, 0 -${Me}px ${Be}` : "none"
+    function Zr(rr, Lr) {
+      const tr = {};
+      if (rr.color !== Cr.c.color && (tr.color = (0, Cr.k)(rr.color)), rr.opacity !== Cr.c.opacity && (tr.opacity = rr.opacity / 100), rr.outline !== Cr.c.outline || rr.outlineColor !== Cr.c.outlineColor) {
+        const Lr = rr.outline,
+          pr = (0, Cr.k)(rr.outlineColor);
+        tr.textShadow = Lr > 0 ? `-${Lr}px 0 ${pr}, 0 ${Lr}px ${pr}, ${Lr}px 0 ${pr}, 0 -${Lr}px ${pr}` : "none"
       }
-      if (ee.size !== Ne.g.size) {
-        const Be = ee.size / 100;
-        Pe.fontSize = Me ? `calc(max(1.3rem, 18px) * ${Be})` : `calc(1.3rem * ${Be})`, Pe.marginTop = `-${Oe}em`, Pe.transformOrigin = `50% calc(50% + ${Oe}em)`
+      if (rr.size !== Cr.c.size) {
+        const pr = rr.size / 100;
+        tr.fontSize = Lr ? `calc(max(1.3rem, 18px) * ${pr})` : `calc(1.3rem * ${pr})`, tr.marginTop = `-${er}em`, tr.transformOrigin = `50% calc(50% + ${er}em)`
       }
-      return Pe
+      return tr
     }
 
-    function ue(ee) {
+    function vr(rr) {
       let {
-        settings: Me,
-        touch: Pe,
-        inPreview: Be,
-        inEditor: Ee,
-        pressed: Ne = !1,
-        pressRef: Qe
-      } = ee;
-      return (0, ke.jsx)("div", {
-        className: fe()("Crosshair", {
-          Touch: Pe,
-          CrosshairInPreview: Be,
-          CrosshairInEditor: Ee || Be
+        settings: Lr,
+        touch: tr,
+        inPreview: pr,
+        inEditor: Kr,
+        pressed: Cr = !1,
+        pressRef: br
+      } = rr;
+      return (0, yr.jsx)("div", {
+        className: sr()("Crosshair", {
+          Touch: tr,
+          CrosshairInPreview: pr,
+          CrosshairInEditor: Kr || pr
         }),
-        ref: Qe,
+        ref: br,
         style: {
-          transform: de(Ne, Me.growOnClick),
-          ...Re(Me, Pe)
+          transform: Br(Cr, Lr.growOnClick),
+          ...Zr(Lr, tr)
         },
         children: "+"
       })
     }
 
-    function Ze(ee, Me) {
-      return ee / Me + "px"
+    function wr(rr, Lr) {
+      return rr / Lr + "px"
     }
 
-    function Se(ee, Me, Pe, Be) {
+    function xr(rr, Lr, tr, pr) {
       return {
-        ...De(ee, Me, Pe),
-        width: Ze(ee.w, Pe),
-        height: Ze(ee.h, Pe),
-        background: Be
+        ...cr(rr, Lr, tr),
+        width: wr(rr.w, tr),
+        height: wr(rr.h, tr),
+        background: pr
       }
     }
 
-    function re(ee, Me, Pe) {
+    function jr(rr, Lr, tr) {
       return {
-        left: Ze(ee.x, Me),
-        top: Ze(ee.y, Me),
-        width: Ze(ee.size, Me),
-        height: Ze(ee.size, Me),
-        borderWidth: Ze(ee.border, Me),
-        borderColor: Pe,
-        background: ee.filled ? Pe : void 0
+        left: wr(rr.x, Lr),
+        top: wr(rr.y, Lr),
+        width: wr(rr.size, Lr),
+        height: wr(rr.size, Lr),
+        borderWidth: wr(rr.border, Lr),
+        borderColor: tr,
+        background: rr.filled ? tr : void 0
       }
     }
-    const Ie = {
+    const gr = {
       left: [-1, 0],
       right: [1, 0],
       up: [0, -1],
       down: [0, 1]
     };
 
-    function De(ee, Me, Pe) {
-      const [Be, fe] = ee.arm ? Ie[ee.arm] : [0, 0], Ee = Math.round(Me * Pe);
+    function cr(rr, Lr, tr) {
+      const [pr, sr] = rr.arm ? gr[rr.arm] : [0, 0], Kr = Math.round(Lr * tr);
       return {
-        left: Ze(ee.x + Be * Ee, Pe),
-        top: Ze(ee.y + fe * Ee, Pe)
+        left: wr(rr.x + pr * Kr, tr),
+        top: wr(rr.y + sr * Kr, tr)
       }
     }
 
-    function be(ee) {
-      return ee.arm ? {
-        "data-arm": ee.arm,
-        "data-x": ee.x,
-        "data-y": ee.y
+    function lr(rr) {
+      return rr.arm ? {
+        "data-arm": rr.arm,
+        "data-x": rr.x,
+        "data-y": rr.y
       } : {}
     }
 
-    function ve(ee) {
+    function fr(rr) {
       let {
-        settings: Me,
-        inPreview: Pe,
-        inEditor: Be,
-        pressed: Qe = !1,
-        spread: ge,
-        spreadRef: Ue
-      } = ee;
-      const Ke = (0, Ee.useRef)(null),
+        settings: Lr,
+        inPreview: tr,
+        inEditor: pr,
+        pressed: br = !1,
+        spread: Sr,
+        spreadRef: Rr
+      } = rr;
+      const Nr = (0, Kr.useRef)(null),
         {
-          box: de,
-          dpr: me
-        } = function(ee) {
-          const [Me, Pe] = (0, Ee.useState)({
+          box: Br,
+          dpr: ar
+        } = function(rr) {
+          const [Lr, tr] = (0, Kr.useState)({
             box: {
               left: 0,
               top: 0,
@@ -12958,200 +13230,200 @@ export const modules = {
             },
             dpr: 1
           });
-          return (0, Ee.useLayoutEffect)((() => {
-            const Me = ee.current;
-            if (!Me) return;
-            const Be = () => {
-              const ee = Me.getBoundingClientRect(),
-                Be = window.devicePixelRatio || 1;
-              Pe((Me => Me.dpr === Be && Me.box.left === ee.left && Me.box.top === ee.top && Me.box.width === ee.width && Me.box.height === ee.height ? Me : {
+          return (0, Kr.useLayoutEffect)((() => {
+            const Lr = rr.current;
+            if (!Lr) return;
+            const pr = () => {
+              const rr = Lr.getBoundingClientRect(),
+                pr = window.devicePixelRatio || 1;
+              tr((Lr => Lr.dpr === pr && Lr.box.left === rr.left && Lr.box.top === rr.top && Lr.box.width === rr.width && Lr.box.height === rr.height ? Lr : {
                 box: {
-                  left: ee.left,
-                  top: ee.top,
-                  width: ee.width,
-                  height: ee.height
+                  left: rr.left,
+                  top: rr.top,
+                  width: rr.width,
+                  height: rr.height
                 },
-                dpr: Be
+                dpr: pr
               }))
             };
-            Be();
-            const fe = new ResizeObserver(Be);
-            return fe.observe(Me), window.addEventListener("resize", Be), window.addEventListener("scroll", Be, !0), () => {
-              fe.disconnect(), window.removeEventListener("resize", Be), window.removeEventListener("scroll", Be, !0)
+            pr();
+            const sr = new ResizeObserver(pr);
+            return sr.observe(Lr), window.addEventListener("resize", pr), window.addEventListener("scroll", pr, !0), () => {
+              sr.disconnect(), window.removeEventListener("resize", pr), window.removeEventListener("scroll", pr, !0)
             }
-          }), [ee]), Me
-        }(Ke),
-        Oe = (0, Ee.useRef)(me);
-      Oe.current = me;
-      const Re = Fe(Me, me, Qe && Me.growOnClick ? ie : 1),
-        ue = function(ee, Me, Pe) {
-          const Be = Math.round((ee.left + ee.width / 2) * Pe - Me / 2),
-            fe = Math.round((ee.top + ee.height / 2) * Pe - Me / 2);
+          }), [rr]), Lr
+        }(Nr),
+        er = (0, Kr.useRef)(ar);
+      er.current = ar;
+      const Zr = kr(Lr, ar, br && Lr.growOnClick ? qr : 1),
+        vr = function(rr, Lr, tr) {
+          const pr = Math.round((rr.left + rr.width / 2) * tr - Lr / 2),
+            sr = Math.round((rr.top + rr.height / 2) * tr - Lr / 2);
           return {
-            x: Be / Pe - ee.left,
-            y: fe / Pe - ee.top
+            x: pr / tr - rr.left,
+            y: sr / tr - rr.top
           }
-        }(de, Re.cell, me),
-        Ze = (0, Ne.l)(Me.color),
-        Ie = (0, Ne.l)(Me.outlineColor),
-        ve = (0, Ee.useRef)(0);
-      (0, Ee.useLayoutEffect)((() => {
-        if (Ue) return Ue.current = ee => {
-          var Me;
-          ve.current = ee, null === (Me = Ke.current) || void 0 === Me || Me.querySelectorAll("[data-arm]").forEach((Me => {
-            Object.assign(Me.style, De(function(ee) {
+        }(Br, Zr.cell, ar),
+        wr = (0, Cr.k)(Lr.color),
+        gr = (0, Cr.k)(Lr.outlineColor),
+        fr = (0, Kr.useRef)(0);
+      (0, Kr.useLayoutEffect)((() => {
+        if (Rr) return Rr.current = rr => {
+          var Lr;
+          fr.current = rr, null === (Lr = Nr.current) || void 0 === Lr || Lr.querySelectorAll("[data-arm]").forEach((Lr => {
+            Object.assign(Lr.style, cr(function(rr) {
               return {
-                x: Number(ee.dataset.x),
-                y: Number(ee.dataset.y),
-                arm: ee.dataset.arm
+                x: Number(rr.dataset.x),
+                y: Number(rr.dataset.y),
+                arm: rr.dataset.arm
               }
-            }(Me), ee, Oe.current))
+            }(Lr), rr, er.current))
           }))
         }, () => {
-          Ue.current = null
+          Rr.current = null
         }
-      }), [Ue]);
-      const ne = null !== ge && void 0 !== ge ? ge : ve.current;
-      return (0, ke.jsx)("div", {
-        ref: Ke,
-        className: fe()("CrosshairShapes", {
-          CrosshairInPreview: Pe,
-          CrosshairInEditor: Be || Pe,
-          CrosshairSpreads: void 0 !== Ue
+      }), [Rr]);
+      const ur = null !== Sr && void 0 !== Sr ? Sr : fr.current;
+      return (0, yr.jsx)("div", {
+        ref: Nr,
+        className: sr()("CrosshairShapes", {
+          CrosshairInPreview: tr,
+          CrosshairInEditor: pr || tr,
+          CrosshairSpreads: void 0 !== Rr
         }),
-        children: (0, ke.jsx)("div", {
+        children: (0, yr.jsx)("div", {
           className: "CrosshairShapesOrigin",
           style: {
-            left: ue.x,
-            top: ue.y,
-            opacity: Me.opacity / 100
+            left: vr.x,
+            top: vr.y,
+            opacity: Lr.opacity / 100
           },
-          children: (0, ke.jsxs)("div", {
+          children: (0, yr.jsxs)("div", {
             className: "CrosshairShapesPress",
-            children: [Re.ringOutline && (0, ke.jsx)("div", {
+            children: [Zr.ringOutline && (0, yr.jsx)("div", {
               className: "CrosshairRing",
-              style: re(Re.ringOutline, me, Ie)
-            }), Re.outlines.map(((ee, Me) => (0, ke.jsx)("div", {
+              style: jr(Zr.ringOutline, ar, gr)
+            }), Zr.outlines.map(((rr, Lr) => (0, yr.jsx)("div", {
               className: "CrosshairPart",
-              ...be(ee),
-              style: Se(ee, ne, me, Ie)
-            }, `o${Me}`))), Re.ring && (0, ke.jsx)("div", {
+              ...lr(rr),
+              style: xr(rr, ur, ar, gr)
+            }, `o${Lr}`))), Zr.ring && (0, yr.jsx)("div", {
               className: "CrosshairRing",
-              style: re(Re.ring, me, Ze)
-            }), Re.fills.map(((ee, Me) => (0, ke.jsx)("div", {
+              style: jr(Zr.ring, ar, wr)
+            }), Zr.fills.map(((rr, Lr) => (0, yr.jsx)("div", {
               className: "CrosshairPart",
-              ...be(ee),
-              style: Se(ee, ne, me, Ze)
-            }, `f${Me}`)))]
+              ...lr(rr),
+              style: xr(rr, ur, ar, wr)
+            }, `f${Lr}`)))]
           })
         })
       })
     }
   },
-  36073: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Ue,
-      f: () => Oe,
-      i: () => me
+  35903: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Rr,
+      e: () => er,
+      i: () => ar
     });
-    var Be = Pe(36060);
-    const fe = "XH1-",
-      Ee = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
-      Ne = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
-      Qe = ["color", "outlineColor"],
-      Fe = 1 + 3 * Qe.length + Ne.length + 1,
-      ge = Math.ceil(8 * Fe / Math.log2(62)),
-      Ue = fe.length + ge;
+    var pr = tr(35892);
+    const sr = "XH1-",
+      Kr = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
+      Cr = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
+      br = ["color", "outlineColor"],
+      kr = 1 + 3 * br.length + Cr.length + 1,
+      Sr = Math.ceil(8 * kr / Math.log2(62)),
+      Rr = sr.length + Sr;
 
-    function Ke(ee) {
-      let Me = 90;
-      for (const Pe of ee) Me = 31 * Me + Pe & 255;
-      return Me
+    function Nr(rr) {
+      let Lr = 90;
+      for (const tr of rr) Lr = 31 * Lr + tr & 255;
+      return Lr
     }
-    const ke = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
-      ie = BigInt(ke.length);
+    const yr = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      qr = BigInt(yr.length);
 
-    function de(ee, Me) {
-      let Pe = 0n;
-      for (const fe of ee) {
-        const ee = ke.indexOf(fe);
-        if (ee < 0) return null;
-        Pe = Pe * ie + BigInt(ee)
+    function Br(rr, Lr) {
+      let tr = 0n;
+      for (const sr of rr) {
+        const rr = yr.indexOf(sr);
+        if (rr < 0) return null;
+        tr = tr * qr + BigInt(rr)
       }
-      if (Pe >> BigInt(8 * Me) !== 0n) return null;
-      const Be = [];
-      for (let fe = 0; fe < Me; fe++) Be.unshift(Number(0xffn & Pe)), Pe >>= 8n;
-      return Be
+      if (tr >> BigInt(8 * Lr) !== 0n) return null;
+      const pr = [];
+      for (let sr = 0; sr < Lr; sr++) pr.unshift(Number(0xffn & tr)), tr >>= 8n;
+      return pr
     }
 
-    function me(ee) {
-      let Me = "shapes" === ee.style ? 1 : 0;
-      Ee.forEach(((Pe, Be) => {
-        ee[Pe] && (Me |= 1 << Be + 1)
+    function ar(rr) {
+      let Lr = "shapes" === rr.style ? 1 : 0;
+      Kr.forEach(((tr, pr) => {
+        rr[tr] && (Lr |= 1 << pr + 1)
       }));
-      const Pe = [Me];
-      for (const fe of Qe) {
-        const Me = (0, Be.h)(fe, ee[fe]);
-        Pe.push(Me >> 16 & 255, Me >> 8 & 255, 255 & Me)
+      const tr = [Lr];
+      for (const sr of br) {
+        const Lr = (0, pr.g)(sr, rr[sr]);
+        tr.push(Lr >> 16 & 255, Lr >> 8 & 255, 255 & Lr)
       }
-      for (const fe of Ne) {
+      for (const sr of Cr) {
         const {
-          min: Me,
-          step: Ee
-        } = Be.c[fe];
-        Pe.push(Math.round(((0, Be.h)(fe, ee[fe]) - Me) / Ee))
+          min: Lr,
+          step: Kr
+        } = pr.b[sr];
+        tr.push(Math.round(((0, pr.g)(sr, rr[sr]) - Lr) / Kr))
       }
-      return Pe.push(Ke(Pe)), fe + function(ee, Me) {
-        let Pe = 0n;
-        for (const fe of ee) Pe = Pe << 8n | BigInt(fe);
-        let Be = "";
-        for (let fe = 0; fe < Me; fe++) Be = ke[Number(Pe % ie)] + Be, Pe /= ie;
-        return Be
-      }(Pe, ge)
+      return tr.push(Nr(tr)), sr + function(rr, Lr) {
+        let tr = 0n;
+        for (const sr of rr) tr = tr << 8n | BigInt(sr);
+        let pr = "";
+        for (let sr = 0; sr < Lr; sr++) pr = yr[Number(tr % qr)] + pr, tr /= qr;
+        return pr
+      }(tr, Sr)
     }
 
-    function Oe(ee) {
-      for (const Me of ee.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${ge}})`, "gi"))) {
-        const ee = Re(de(Me[1], Fe));
-        if (ee) return ee
+    function er(rr) {
+      for (const Lr of rr.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${Sr}})`, "gi"))) {
+        const rr = Zr(Br(Lr[1], kr));
+        if (rr) return rr
       }
       return null
     }
 
-    function Re(ee) {
-      if (!ee || ee.length !== Fe || Ke(ee.slice(0, -1)) !== ee[ee.length - 1]) return null;
-      const Me = ee[0],
-        Pe = {
-          ...Be.g,
-          style: 1 & Me ? "shapes" : "classic"
+    function Zr(rr) {
+      if (!rr || rr.length !== kr || Nr(rr.slice(0, -1)) !== rr[rr.length - 1]) return null;
+      const Lr = rr[0],
+        tr = {
+          ...pr.c,
+          style: 1 & Lr ? "shapes" : "classic"
         };
-      Ee.forEach(((ee, Be) => {
-        Pe[ee] = 0 !== (Me & 1 << Be + 1)
+      Kr.forEach(((rr, pr) => {
+        tr[rr] = 0 !== (Lr & 1 << pr + 1)
       }));
-      let fe = 1;
-      for (const Be of Qe) Pe[Be] = ee[fe] << 16 | ee[fe + 1] << 8 | ee[fe + 2], fe += 3;
-      for (const Ee of Ne) {
+      let sr = 1;
+      for (const pr of br) tr[pr] = rr[sr] << 16 | rr[sr + 1] << 8 | rr[sr + 2], sr += 3;
+      for (const Kr of Cr) {
         const {
-          min: Me,
-          step: Ne
-        } = Be.c[Ee];
-        Pe[Ee] = (0, Be.h)(Ee, Me + ee[fe] * Ne), fe++
+          min: Lr,
+          step: Cr
+        } = pr.b[Kr];
+        tr[Kr] = (0, pr.g)(Kr, Lr + rr[sr] * Cr), sr++
       }
-      return Pe
+      return tr
     }
   },
-  36060: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => Be,
-      g: () => fe,
-      h: () => Ee,
-      l: () => ge,
-      n: () => Fe,
-      o: () => Ue,
-      s: () => Qe,
-      t: () => Ne
+  35892: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => pr,
+      c: () => sr,
+      g: () => Kr,
+      k: () => Sr,
+      l: () => kr,
+      m: () => Rr,
+      q: () => br,
+      t: () => Cr
     });
-    const Be = {
+    const pr = {
         opacity: {
           min: 5,
           max: 100,
@@ -13208,7 +13480,7 @@ export const modules = {
           step: 1
         }
       },
-      fe = Object.freeze({
+      sr = Object.freeze({
         style: "classic",
         color: 16777215,
         opacity: 100,
@@ -13229,154 +13501,154 @@ export const modules = {
         forGuns: !1
       });
 
-    function Ee(ee, Me) {
-      var Pe;
+    function Kr(rr, Lr) {
+      var tr;
       const {
-        min: Ee,
-        max: Ne,
-        step: Qe
-      } = Be[ee];
-      if (!Number.isFinite(Me)) return fe[ee];
-      const Fe = (null !== (Pe = String(Qe).split(".")[1]) && void 0 !== Pe ? Pe : "").length,
-        ge = Number((Math.round(Me / Qe) * Qe).toFixed(Fe));
-      return Math.min(Ne, Math.max(Ee, ge))
+        min: Kr,
+        max: Cr,
+        step: br
+      } = pr[rr];
+      if (!Number.isFinite(Lr)) return sr[rr];
+      const kr = (null !== (tr = String(br).split(".")[1]) && void 0 !== tr ? tr : "").length,
+        Sr = Number((Math.round(Lr / br) * br).toFixed(kr));
+      return Math.min(Cr, Math.max(Kr, Sr))
     }
 
-    function Ne(ee, Me, Pe) {
-      const Be = "number" === typeof Pe ? Ee(Me, Pe) : Pe;
+    function Cr(rr, Lr, tr) {
+      const pr = "number" === typeof tr ? Kr(Lr, tr) : tr;
       return {
-        ...ee,
-        [Me]: Be
+        ...rr,
+        [Lr]: pr
       }
     }
 
-    function Qe(ee, Me) {
-      let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      return Object.keys(fe).every((Be => Pe.includes(Be) || ee[Be] === Me[Be]))
+    function br(rr, Lr) {
+      let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      return Object.keys(sr).every((pr => tr.includes(pr) || rr[pr] === Lr[pr]))
     }
 
-    function Fe(ee) {
-      return Qe(ee, fe)
+    function kr(rr) {
+      return br(rr, sr)
     }
 
-    function ge(ee) {
-      return `#${ee.toString(16).padStart(6,"0")}`
+    function Sr(rr) {
+      return `#${rr.toString(16).padStart(6,"0")}`
     }
 
-    function Ue(ee) {
-      const Me = /^#?([0-9a-f]{6})$/i.exec(ee.trim());
-      return Me ? parseInt(Me[1], 16) : null
+    function Rr(rr) {
+      const Lr = /^#?([0-9a-f]{6})$/i.exec(rr.trim());
+      return Lr ? parseInt(Lr[1], 16) : null
     }
   },
-  36078: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ke,
-      f: () => ke
+  35908: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Nr,
+      h: () => yr
     });
-    var Be = Pe(59),
-      fe = Pe(36),
-      Ee = Pe(36073),
-      Ne = Pe(36060);
-    const Qe = "crosshairCode";
-    let Fe = null;
-    const ge = new Set;
+    var pr = tr(72),
+      sr = tr(50),
+      Kr = tr(35903),
+      Cr = tr(35892);
+    const br = "crosshairCode";
+    let kr = null;
+    const Sr = new Set;
 
-    function Ue() {
-      if (null === Fe) {
-        var ee;
-        const Me = fe.k.getItem(Qe);
-        Fe = null !== (ee = "string" === typeof Me ? (0, Ee.f)(Me) : null) && void 0 !== ee ? ee : Ne.g
+    function Rr() {
+      if (null === kr) {
+        var rr;
+        const Lr = sr.h.getItem(br);
+        kr = null !== (rr = "string" === typeof Lr ? (0, Kr.e)(Lr) : null) && void 0 !== rr ? rr : Cr.c
       }
-      return Fe
+      return kr
     }
 
-    function Ke(ee) {
-      Fe = ee, (0, Ne.n)(ee) ? fe.k.removeItem(Qe) : fe.k.setItem(Qe, (0, Ee.i)(ee));
-      for (const Me of ge) Me()
+    function Nr(rr) {
+      kr = rr, (0, Cr.l)(rr) ? sr.h.removeItem(br) : sr.h.setItem(br, (0, Kr.i)(rr));
+      for (const Lr of Sr) Lr()
     }
 
-    function ke() {
-      const [ee, Me] = (0, Be.useState)(Ue);
-      return (0, Be.useEffect)((() => {
-        const ee = () => {
-          Me(Ue())
+    function yr() {
+      const [rr, Lr] = (0, pr.useState)(Rr);
+      return (0, pr.useEffect)((() => {
+        const rr = () => {
+          Lr(Rr())
         };
-        return ee(), Pe = ee, ge.add(Pe), () => {
-          ge.delete(Pe)
+        return rr(), tr = rr, Sr.add(tr), () => {
+          Sr.delete(tr)
         };
-        var Pe
-      }), []), ee
+        var tr
+      }), []), rr
     }
   },
-  36164: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => fe,
-      h: () => Ne,
-      i: () => Ee
+  35981: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => sr,
+      g: () => Cr,
+      k: () => Kr
     });
-    var Be = Pe(59);
-    const fe = new class {
+    var pr = tr(72);
+    const sr = new class {
       constructor() {
         this.inFlight = new Map, this.landings = new Map, this.listeners = new Set
       }
-      getInFlight(ee) {
-        var Me;
-        return null !== (Me = this.inFlight.get(ee)) && void 0 !== Me ? Me : 0
+      getInFlight(rr) {
+        var Lr;
+        return null !== (Lr = this.inFlight.get(rr)) && void 0 !== Lr ? Lr : 0
       }
-      setInFlight(ee, Me) {
-        this.getInFlight(ee) !== Me && (this.inFlight.set(ee, Me), this.notify())
+      setInFlight(rr, Lr) {
+        this.getInFlight(rr) !== Lr && (this.inFlight.set(rr, Lr), this.notify())
       }
-      subscribe(ee) {
-        return this.listeners.add(ee), () => {
-          this.listeners.delete(ee)
+      subscribe(rr) {
+        return this.listeners.add(rr), () => {
+          this.listeners.delete(rr)
         }
       }
-      getLanding(ee) {
-        var Me, Pe;
-        return null !== (Me = null === (Pe = this.landings.get(ee)) || void 0 === Pe ? void 0 : Pe.at(-1)) && void 0 !== Me ? Me : null
+      getLanding(rr) {
+        var Lr, tr;
+        return null !== (Lr = null === (tr = this.landings.get(rr)) || void 0 === tr ? void 0 : tr.at(-1)) && void 0 !== Lr ? Lr : null
       }
-      hasLanding(ee, Me) {
-        var Pe, Be;
-        return null !== (Pe = null === (Be = this.landings.get(ee)) || void 0 === Be ? void 0 : Be.includes(Me)) && void 0 !== Pe && Pe
+      hasLanding(rr, Lr) {
+        var tr, pr;
+        return null !== (tr = null === (pr = this.landings.get(rr)) || void 0 === pr ? void 0 : pr.includes(Lr)) && void 0 !== tr && tr
       }
-      addLanding(ee, Me) {
-        var Pe;
-        const Be = null !== (Pe = this.landings.get(ee)) && void 0 !== Pe ? Pe : [];
-        return this.landings.set(ee, [...Be, Me]), this.notify(), () => {
-          this.landings.set(ee, this.landings.get(ee).filter((ee => ee !== Me))), this.notify()
+      addLanding(rr, Lr) {
+        var tr;
+        const pr = null !== (tr = this.landings.get(rr)) && void 0 !== tr ? tr : [];
+        return this.landings.set(rr, [...pr, Lr]), this.notify(), () => {
+          this.landings.set(rr, this.landings.get(rr).filter((rr => rr !== Lr))), this.notify()
         }
       }
       notify() {
-        for (const ee of this.listeners) ee()
+        for (const rr of this.listeners) rr()
       }
     };
 
-    function Ee(ee, Me) {
-      const [Pe, Ee] = (0, Be.useState)((() => fe.getInFlight(ee)));
-      return (0, Be.useLayoutEffect)((() => {
-        const Me = () => {
-          Ee(fe.getInFlight(ee))
+    function Kr(rr, Lr) {
+      const [tr, Kr] = (0, pr.useState)((() => sr.getInFlight(rr)));
+      return (0, pr.useLayoutEffect)((() => {
+        const Lr = () => {
+          Kr(sr.getInFlight(rr))
         };
-        return Me(), fe.subscribe(Me)
-      }), [ee]), Math.max(0, Me - Pe)
+        return Lr(), sr.subscribe(Lr)
+      }), [rr]), Math.max(0, Lr - tr)
     }
 
-    function Ne(ee, Me) {
-      let Pe = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-      (0, Be.useLayoutEffect)((() => {
-        if (Pe) return fe.addLanding(ee, Me.current)
-      }), [ee, Me, Pe])
+    function Cr(rr, Lr) {
+      let tr = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+      (0, pr.useLayoutEffect)((() => {
+        if (tr) return sr.addLanding(rr, Lr.current)
+      }), [rr, Lr, tr])
     }
   },
-  36271: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Ne,
-      f: () => Ee
+  36074: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => Cr,
+      g: () => Kr
     });
-    var Be = Pe(10410);
-    let fe = {
+    var pr = tr(10371);
+    let sr = {
       open: async () => {
-        throw new Error(Be.b.viewerLoadFailed.text)
+        throw new Error(pr.d.viewerLoadFailed.text)
       },
       replayKey: () => (console.warn("No game client has loaded to save a replay from"), null),
       encode: async () => null,
@@ -13384,25 +13656,25 @@ export const modules = {
       markSaved: () => {}
     };
 
-    function Ee(ee) {
-      fe = ee
+    function Kr(rr) {
+      sr = rr
     }
 
-    function Ne() {
-      return fe
+    function Cr() {
+      return sr
     }
   },
-  10410: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ne,
-      c: () => ge,
-      g: () => Ue,
-      j: () => Fe
+  10371: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Cr,
+      g: () => Sr,
+      h: () => Rr,
+      k: () => kr
     });
-    var Be = Pe(26);
-    const fe = 1500,
-      Ee = 1e3,
-      Ne = {
+    var pr = tr(33);
+    const sr = 1500,
+      Kr = 1e3,
+      Cr = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -13511,91 +13783,91 @@ export const modules = {
           type: "Error"
         }
       },
-      Qe = new Set(Object.values(Ne).filter((ee => "Error" === ee.type)).map((ee => ee.text)));
+      br = new Set(Object.values(Cr).filter((rr => "Error" === rr.type)).map((rr => rr.text)));
 
-    function Fe(ee) {
-      return ee instanceof Error && Qe.has(ee.message) ? ee.message : void 0
+    function kr(rr) {
+      return rr instanceof Error && br.has(rr.message) ? rr.message : void 0
     }
 
-    function ge(ee) {
-      Be.i.cU("hideBottomMessage", ee.text)
+    function Sr(rr) {
+      pr.l.qN("hideBottomMessage", rr.text)
     }
 
-    function Ue(ee) {
-      var Me;
-      const Pe = null !== (Me = ee.timeoutMs) && void 0 !== Me ? Me : "Error" === ee.type ? fe : Ee;
-      Be.i.cU("showBottomMessage", {
-        message: ee.text,
-        timeoutLength: Pe,
-        type: ee.type
+    function Rr(rr) {
+      var Lr;
+      const tr = null !== (Lr = rr.timeoutMs) && void 0 !== Lr ? Lr : "Error" === rr.type ? sr : Kr;
+      pr.l.qN("showBottomMessage", {
+        message: rr.text,
+        timeoutLength: tr,
+        type: rr.type
       })
     }
   },
-  36055: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ee,
-      c: () => fe
+  35886: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Kr,
+      f: () => sr
     });
-    var Be = Pe(24);
+    var pr = tr(26);
 
-    function fe(ee, Me) {
-      return ee && !Me
+    function sr(rr, Lr) {
+      return rr && !Lr
     }
 
-    function Ee() {
-      return fe(Be.d.get("isTouchScreen"), Be.d.get("clientEscMenuOptions").touchActionButtons)
+    function Kr() {
+      return sr(pr.d.get("isTouchScreen"), pr.d.get("clientEscMenuOptions").touchActionButtons)
     }
   },
-  5806: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ne,
-      e: () => Ee,
-      f: () => fe
+  5963: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => Cr,
+      i: () => Kr,
+      m: () => sr
     });
-    let Be = null;
+    let pr = null;
 
-    function fe(ee) {
-      Be = ee
+    function sr(rr) {
+      pr = rr
     }
 
-    function Ee() {
-      return Be
+    function Kr() {
+      return pr
     }
 
-    function Ne(ee) {
-      return "bloxd" === ee.site && !ee.isMobileApp && !ee.isTouchScreen
+    function Cr(rr) {
+      return "bloxd" === rr.site && !rr.isMobileApp && !rr.isTouchScreen
     }
   },
-  36023: (ee, Me, Pe) => {
-    function Be(ee, Me) {
-      return ee && !Me
+  35851: (rr, Lr, tr) => {
+    function pr(rr, Lr) {
+      return rr && !Lr
     }
-    Pe.d(Me, {
-      c: () => Be
+    tr.d(Lr, {
+      d: () => pr
     })
   },
-  36035: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Ee
+  35871: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => Kr
     });
-    var Be = Pe(1478);
+    var pr = tr(1446);
 
-    function fe() {
-      var ee, Me;
-      return null !== (ee = null === (Me = screen.orientation) || void 0 === Me ? void 0 : Me.type) && void 0 !== ee ? ee : innerWidth > innerHeight ? "landscape" : "portrait"
+    function sr() {
+      var rr, Lr;
+      return null !== (rr = null === (Lr = screen.orientation) || void 0 === Lr ? void 0 : Lr.type) && void 0 !== rr ? rr : innerWidth > innerHeight ? "landscape" : "portrait"
     }
-    const Ee = new class {
+    const Kr = new class {
       constructor() {
         this.holding = !1, this.heldOrientation = "", this.releaseTimer = void 0, this.longHoldTimer = void 0, this.resizers = new Set, this.releaseWhenShown = () => {
           document.hidden || (document.removeEventListener("visibilitychange", this.releaseWhenShown), this.release())
         }
       }
       isHeld() {
-        return this.holding && fe() !== this.heldOrientation && (this.holding = !1), this.holding
+        return this.holding && sr() !== this.heldOrientation && (this.holding = !1), this.holding
       }
       hold() {
-        this.heldOrientation = fe(), this.holding = !0, clearTimeout(this.releaseTimer), document.removeEventListener("visibilitychange", this.releaseWhenShown), clearTimeout(this.longHoldTimer), this.longHoldTimer = setTimeout((() => {
-          this.holding && (0, Be.ym)(new Error("Game view size held for 60 s"))
+        this.heldOrientation = sr(), this.holding = !0, clearTimeout(this.releaseTimer), document.removeEventListener("visibilitychange", this.releaseWhenShown), clearTimeout(this.longHoldTimer), this.longHoldTimer = setTimeout((() => {
+          this.holding && (0, pr.Xa)(new Error("Game view size held for 60 s"))
         }), 6e4)
       }
       release() {
@@ -13603,253 +13875,253 @@ export const modules = {
           if (document.hidden) document.addEventListener("visibilitychange", this.releaseWhenShown);
           else {
             this.holding = !1;
-            for (const ee of this.resizers) ee()
+            for (const rr of this.resizers) rr()
           }
         }), 1e3)
       }
-      heldSizer(ee) {
-        let Me = !1;
+      heldSizer(rr) {
+        let Lr = !1;
         return () => {
-          if (Me && this.isHeld()) return null;
-          const Pe = ee();
-          return Me ||= null !== Pe, Pe
+          if (Lr && this.isHeld()) return null;
+          const tr = rr();
+          return Lr ||= null !== tr, tr
         }
       }
-      onRelease(ee) {
-        return this.resizers.add(ee), () => {
-          this.resizers.delete(ee)
+      onRelease(rr) {
+        return this.resizers.add(rr), () => {
+          this.resizers.delete(rr)
         }
       }
     }
   },
-  35986: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => ue,
-      d: () => ge,
-      g: () => me,
-      h: () => de
+  35814: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => vr,
+      g: () => Sr,
+      j: () => ar,
+      k: () => Br
     });
-    var Be = Pe(177),
-      fe = Pe(1433),
-      Ee = Pe(1363),
-      Ne = Pe(1276),
-      Qe = Pe(2025);
-    const Fe = {
+    var pr = tr(160),
+      sr = tr(1407),
+      Kr = tr(1330),
+      Cr = tr(1244),
+      br = tr(1987);
+    const kr = {
       offline: "homePage:onboardingNameNoAccount",
       outdated: "general:updatedReloading",
       busy: "homePage:changeNameTooFast",
       server: "homePage:changeNameFailed"
     };
 
-    function ge(ee) {
-      return Fe[ee]
+    function Sr(rr) {
+      return kr[rr]
     }
 
-    function Ue(ee) {
-      return (0, Qe.b)(ee) ? "outdated" : ee instanceof Be.e ? 429 === ee.httpCode ? "busy" : "server" : "offline"
+    function Rr(rr) {
+      return (0, br.b)(rr) ? "outdated" : rr instanceof pr.d ? 429 === rr.httpCode ? "busy" : "server" : "offline"
     }
 
-    function Ke(ee, Me, Pe) {
-      return (0, Ne.postJsonWithMetricsCookiesAndJsonResponse)(`${Ee.clientSideServerUrls.indexUrl}${Me}`, Pe, {
+    function Nr(rr, Lr, tr) {
+      return (0, Cr.postJsonWithMetricsCookiesAndJsonResponse)(`${Kr.clientSideServerUrls.indexUrl}${Lr}`, tr, {
         retries: 3
-      }, ee.getMetricsCookies()).catch((ee => (console.error("Bad response from the server when trying to change name:", Me, ee), {
+      }, rr.getMetricsCookies()).catch((rr => (console.error("Bad response from the server when trying to change name:", Lr, rr), {
         outcome: "failed",
-        failure: Ue(ee)
+        failure: Rr(rr)
       })))
     }
 
-    function ke(ee) {
-      return "outcome" in ee && "failed" === ee.outcome
+    function yr(rr) {
+      return "outcome" in rr && "failed" === rr.outcome
     }
 
-    function ie(ee) {
-      return console.error("Error when trying to get with new name from DB", ee), {
+    function qr(rr) {
+      return console.error("Error when trying to get with new name from DB", rr), {
         outcome: "refused",
-        message: ee
+        message: rr
       }
     }
-    async function de(ee) {
-      const Me = await Ke(ee, "/index/name/random", {});
-      return ke(Me) ? Me : "err" in Me ? ie(Me.err) : (ee.setPlayerName(Me.name), {
+    async function Br(rr) {
+      const Lr = await Nr(rr, "/index/name/random", {});
+      return yr(Lr) ? Lr : "err" in Lr ? qr(Lr.err) : (rr.setPlayerName(Lr.name), {
         outcome: "changed",
-        name: Me.name
+        name: Lr.name
       })
     }
-    async function me(ee, Me) {
-      const Pe = await Ke(ee, "/index/name/update", {
-        name: Me
+    async function ar(rr, Lr) {
+      const tr = await Nr(rr, "/index/name/update", {
+        name: Lr
       });
-      return ke(Pe) ? Pe : "err" in Pe ? ie(Pe.err) : Pe.nameExists ? {
+      return yr(tr) ? tr : "err" in tr ? qr(tr.err) : tr.nameExists ? {
         outcome: "taken"
-      } : (ee.setPlayerName(Me), {
+      } : (rr.setPlayerName(Lr), {
         outcome: "changed",
-        name: Me
+        name: Lr
       })
     }
 
-    function Oe(ee, Me) {
-      let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const Be = 1 === Me ? 1 : 10 ** (Me - 1),
-        Ee = String(Be + Math.floor(Pe() * (10 ** Me - Be)));
-      return `${ee.slice(0,fe.f-Me)}${Ee}`
+    function er(rr, Lr) {
+      let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const pr = 1 === Lr ? 1 : 10 ** (Lr - 1),
+        Kr = String(pr + Math.floor(tr() * (10 ** Lr - pr)));
+      return `${rr.slice(0,sr.f-Lr)}${Kr}`
     }
-    const Re = [1, 2, 3, 4];
-    async function ue(ee, Me) {
-      const Pe = await me(ee, Me);
-      if ("taken" !== Pe.outcome) return Pe;
-      for (const Be of Re) {
-        const Pe = Oe(Me, Be),
-          fe = await me(ee, Pe);
-        if ("taken" !== fe.outcome) return fe
+    const Zr = [1, 2, 3, 4];
+    async function vr(rr, Lr) {
+      const tr = await ar(rr, Lr);
+      if ("taken" !== tr.outcome) return tr;
+      for (const pr of Zr) {
+        const tr = er(Lr, pr),
+          sr = await ar(rr, tr);
+        if ("taken" !== sr.outcome) return sr
       }
       return {
         outcome: "taken"
       }
     }
   },
-  36044: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Qe,
-      e: () => Fe
+  35873: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => br,
+      g: () => kr
     });
-    var Be = Pe(24);
-    const fe = 24,
-      Ee = "farNametags",
-      Ne = 1e5;
+    var pr = tr(26);
+    const sr = 24,
+      Kr = "farNametags",
+      Cr = 1e5;
 
-    function Qe() {
-      var ee;
-      return null === (ee = Be.d.get("showDistantNametags")) || void 0 === ee || ee
+    function br() {
+      var rr;
+      return null === (rr = pr.d.get("showDistantNametags")) || void 0 === rr || rr
     }
 
-    function Fe() {
-      var ee;
-      return null !== (ee = function() {
-        const ee = new URLSearchParams(window.location.search).get(Ee),
-          Me = null === ee || "" === ee ? NaN : Number(ee);
-        return Number.isFinite(Me) && Me >= 0 ? Math.min(Me, Ne) : null
-      }()) && void 0 !== ee ? ee : Qe() ? 0 : fe
+    function kr() {
+      var rr;
+      return null !== (rr = function() {
+        const rr = new URLSearchParams(window.location.search).get(Kr),
+          Lr = null === rr || "" === rr ? NaN : Number(rr);
+        return Number.isFinite(Lr) && Lr >= 0 ? Math.min(Lr, Cr) : null
+      }()) && void 0 !== rr ? rr : br() ? 0 : sr
     }
   },
-  36176: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => Be,
-      g: () => Ke,
-      h: () => Ue
+  35995: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => pr,
+      f: () => Nr,
+      i: () => Rr
     });
-    const Be = .01,
-      fe = .08,
-      Ee = .01,
-      Ne = 5,
-      Qe = 100,
-      Fe = 40,
-      ge = 800;
+    const pr = .01,
+      sr = .08,
+      Kr = .01,
+      Cr = 5,
+      br = 100,
+      kr = 40,
+      Sr = 800;
 
-    function Ue(ee, Me, Pe) {
+    function Rr(rr, Lr, tr) {
       return {
-        ...ee,
-        alpha: ee.alpha - Me * Be,
-        beta: Math.min(Math.PI - Ee, Math.max(Ee, ee.beta - Pe * Be))
+        ...rr,
+        alpha: rr.alpha - Lr * pr,
+        beta: Math.min(Math.PI - Kr, Math.max(Kr, rr.beta - tr * pr))
       }
     }
 
-    function Ke(ee) {
+    function Nr(rr) {
       const {
-        canvas: Me
-      } = ee;
-      let Pe = null;
-      const Be = ee => {
-          var Be;
-          Pe = {
-            pointer: ee.pointerId,
-            x: ee.clientX,
-            y: ee.clientY
-          }, null === (Be = Me.setPointerCapture) || void 0 === Be || Be.call(Me, ee.pointerId)
+        canvas: Lr
+      } = rr;
+      let tr = null;
+      const pr = rr => {
+          var pr;
+          tr = {
+            pointer: rr.pointerId,
+            x: rr.clientX,
+            y: rr.clientY
+          }, null === (pr = Lr.setPointerCapture) || void 0 === pr || pr.call(Lr, rr.pointerId)
         },
-        Ee = Me => {
-          var Be;
-          const fe = ee.orbit;
-          if ((null === (Be = Pe) || void 0 === Be ? void 0 : Be.pointer) !== Me.pointerId || null === fe) return;
-          const Ee = Me.clientX - Pe.x,
-            Ne = Me.clientY - Pe.y;
-          Pe = {
-            ...Pe,
-            x: Me.clientX,
-            y: Me.clientY
-          }, ee.setOrbit({
-            ...Ue(fe, Ee, Ne),
-            radius: fe.radius
+        Kr = Lr => {
+          var pr;
+          const sr = rr.orbit;
+          if ((null === (pr = tr) || void 0 === pr ? void 0 : pr.pointer) !== Lr.pointerId || null === sr) return;
+          const Kr = Lr.clientX - tr.x,
+            Cr = Lr.clientY - tr.y;
+          tr = {
+            ...tr,
+            x: Lr.clientX,
+            y: Lr.clientY
+          }, rr.setOrbit({
+            ...Rr(sr, Kr, Cr),
+            radius: sr.radius
           })
         },
-        Ke = ee => {
-          var Me;
-          (null === (Me = Pe) || void 0 === Me ? void 0 : Me.pointer) === ee.pointerId && (Pe = null)
+        Nr = rr => {
+          var Lr;
+          (null === (Lr = tr) || void 0 === Lr ? void 0 : Lr.pointer) === rr.pointerId && (tr = null)
         },
-        ke = Me => {
-          const Pe = ee.orbit;
-          if (null === Pe) return;
-          Me.preventDefault();
-          const Be = Me.deltaY * (Me.deltaMode === WheelEvent.DOM_DELTA_LINE ? Fe : Me.deltaMode === WheelEvent.DOM_DELTA_PAGE ? ge : 1),
-            Ee = Math.min(Qe, Math.max(Ne, Pe.radius + Be * fe));
-          ee.setOrbit({
-            ...Pe,
-            radius: Ee
+        yr = Lr => {
+          const tr = rr.orbit;
+          if (null === tr) return;
+          Lr.preventDefault();
+          const pr = Lr.deltaY * (Lr.deltaMode === WheelEvent.DOM_DELTA_LINE ? kr : Lr.deltaMode === WheelEvent.DOM_DELTA_PAGE ? Sr : 1),
+            Kr = Math.min(br, Math.max(Cr, tr.radius + pr * sr));
+          rr.setOrbit({
+            ...tr,
+            radius: Kr
           })
         };
-      return Me.style.touchAction = "none", Me.addEventListener("pointerdown", Be), Me.addEventListener("pointermove", Ee), Me.addEventListener("pointerup", Ke), Me.addEventListener("pointercancel", Ke), Me.addEventListener("wheel", ke, {
+      return Lr.style.touchAction = "none", Lr.addEventListener("pointerdown", pr), Lr.addEventListener("pointermove", Kr), Lr.addEventListener("pointerup", Nr), Lr.addEventListener("pointercancel", Nr), Lr.addEventListener("wheel", yr, {
         passive: !1
       }), () => {
-        Me.removeEventListener("pointerdown", Be), Me.removeEventListener("pointermove", Ee), Me.removeEventListener("pointerup", Ke), Me.removeEventListener("pointercancel", Ke), Me.removeEventListener("wheel", ke)
+        Lr.removeEventListener("pointerdown", pr), Lr.removeEventListener("pointermove", Kr), Lr.removeEventListener("pointerup", Nr), Lr.removeEventListener("pointercancel", Nr), Lr.removeEventListener("wheel", yr)
       }
     }
   },
-  36053: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => ge,
-      g: () => Ke,
-      j: () => Ue
+  35879: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => Sr,
+      d: () => Nr,
+      f: () => Rr
     });
-    var Be = Pe(270),
-      fe = Pe(105),
-      Ee = Pe(143),
-      Ne = Pe(137),
-      Qe = Pe(683);
-    const Fe = new Set(["mali_bifrost"]);
+    var pr = tr(278),
+      sr = tr(107),
+      Kr = tr(142),
+      Cr = tr(137),
+      br = tr(684);
+    const kr = new Set(["mali_bifrost"]);
 
-    function ge() {
-      if (Qe.f) return;
-      const ee = (0, fe.pageOperatingSystem)();
-      if ("android" !== ee && "windows" !== ee || (0, Qe.e)("webgl_default")) return;
-      if ("windows" === ee) return ee => "qualcomm" === (0, fe.normaliseGpuVendor)((0, Ne.e)(ee).vendor);
-      const Me = (0, Ee.s)(),
-        Pe = null === Me ? (0, Be.m)() : (0, Be.e)(Me.vendor, Me.renderer);
-      return null !== Pe && Fe.has(Pe) ? ee => (0, Be.j)((0, Ne.e)(ee).vendor, Pe) : void 0
+    function Sr() {
+      if (br.h) return;
+      const rr = (0, sr.pageOperatingSystem)();
+      if ("android" !== rr && "windows" !== rr || (0, br.e)("webgl_default")) return;
+      if ("windows" === rr) return rr => "qualcomm" === (0, sr.normaliseGpuVendor)((0, Cr.d)(rr).vendor);
+      const Lr = (0, Kr.p)(),
+        tr = null === Lr ? (0, pr.l)() : (0, pr.g)(Lr.vendor, Lr.renderer);
+      return null !== tr && kr.has(tr) ? rr => (0, pr.i)((0, Cr.d)(rr).vendor, tr) : void 0
     }
 
-    function Ue(ee, Me) {
-      return ee ? () => !0 : Me()
+    function Rr(rr, Lr) {
+      return rr ? () => !0 : Lr()
     }
-    async function Ke(ee) {
+    async function Nr(rr) {
       try {
-        const Me = Ue(ee, ge),
-          Pe = navigator.gpu;
-        if (void 0 === Me || void 0 === Pe) return !1;
-        const Be = await (0, Ne.p)(Pe, {
+        const Lr = Rr(rr, Sr),
+          tr = navigator.gpu;
+        if (void 0 === Lr || void 0 === tr) return !1;
+        const pr = await (0, Cr.q)(tr, {
           seed: !1,
-          compatibility: Me
+          compatibility: Lr
         });
-        return "string" !== typeof Be && Be.compatibility && !(0, Ne.k)(Be.adapter)
-      } catch (Me) {
-        return console.error("WebGPU compatibility-mode adapter request failed.", Me), !1
+        return "string" !== typeof pr && pr.compatibility && !(0, Cr.k)(pr.adapter)
+      } catch (Lr) {
+        return console.error("WebGPU compatibility-mode adapter request failed.", Lr), !1
       }
     }
   },
-  36171: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => fe,
-      e: () => Ne
+  35988: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => sr,
+      f: () => Cr
     });
-    const Be = [{
+    const pr = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -14031,79 +14303,79 @@ export const modules = {
       suffix: "K"
     }];
 
-    function fe(ee) {
-      let Me, Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof ee) {
-        if (!Number.isFinite(ee)) return "0";
-        if (Math.abs(ee) < 100) {
-          const Me = ee < 0 ? "-" : "",
-            Pe = Math.abs(ee);
-          return Pe >= 10 ? `${Me}${Pe.toFixed(1).replace(/\.0$/,"")}` : `${Me}${Pe.toFixed(2).replace(/\.?0+$/,"")}`
+    function sr(rr) {
+      let Lr, tr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof rr) {
+        if (!Number.isFinite(rr)) return "0";
+        if (Math.abs(rr) < 100) {
+          const Lr = rr < 0 ? "-" : "",
+            tr = Math.abs(rr);
+          return tr >= 10 ? `${Lr}${tr.toFixed(1).replace(/\.0$/,"")}` : `${Lr}${tr.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        Me = BigInt(Math.floor(ee))
-      } else Me = ee;
-      const fe = Me < 0n ? -Me : Me,
-        Ee = Me < 0n ? "-" : "",
-        Ne = fe.toString();
-      if (Ne.length <= Pe) return `${Ee}${Ne}`;
-      const Qe = 3 * Math.floor((Ne.length - 1) / 3);
-      if (Qe < 3) return `${Ee}${Ne}`;
-      if (Qe > 3 * Be.length) {
-        const ee = Ne[0],
-          Me = Ne.slice(1, 3).replace(/0+$/, "");
-        return `${Ee}${Me?`${ee}.${Me}`:ee}e${Ne.length-1}`
+        Lr = BigInt(Math.floor(rr))
+      } else Lr = rr;
+      const sr = Lr < 0n ? -Lr : Lr,
+        Kr = Lr < 0n ? "-" : "",
+        Cr = sr.toString();
+      if (Cr.length <= tr) return `${Kr}${Cr}`;
+      const br = 3 * Math.floor((Cr.length - 1) / 3);
+      if (br < 3) return `${Kr}${Cr}`;
+      if (br > 3 * pr.length) {
+        const rr = Cr[0],
+          Lr = Cr.slice(1, 3).replace(/0+$/, "");
+        return `${Kr}${Lr?`${rr}.${Lr}`:rr}e${Cr.length-1}`
       }
       const {
-        threshold: Fe,
-        suffix: ge
-      } = Be[Be.length - Qe / 3], Ue = fe / Fe, Ke = Number(1000n * (fe % Fe) / Fe), ke = Number(Ue) + Ke / 1e3;
-      let ie;
-      return ie = ke >= 100 ? Math.floor(ke).toString() : ke >= 10 ? ke.toFixed(1).replace(/\.0$/, "") : ke.toFixed(2).replace(/\.?0+$/, ""), `${Ee}${ie}${ge}`
+        threshold: kr,
+        suffix: Sr
+      } = pr[pr.length - br / 3], Rr = sr / kr, Nr = Number(1000n * (sr % kr) / kr), yr = Number(Rr) + Nr / 1e3;
+      let qr;
+      return qr = yr >= 100 ? Math.floor(yr).toString() : yr >= 10 ? yr.toFixed(1).replace(/\.0$/, "") : yr.toFixed(2).replace(/\.?0+$/, ""), `${Kr}${qr}${Sr}`
     }
-    const Ee = Be.map((ee => {
+    const Kr = pr.map((rr => {
       let {
-        threshold: Me,
-        suffix: Pe
-      } = ee;
+        threshold: Lr,
+        suffix: tr
+      } = rr;
       return {
-        threshold: Number(Me),
-        suffix: Pe
+        threshold: Number(Lr),
+        suffix: tr
       }
-    })).filter((ee => {
+    })).filter((rr => {
       let {
-        threshold: Me
-      } = ee;
-      return Number.isFinite(Me)
+        threshold: Lr
+      } = rr;
+      return Number.isFinite(Lr)
     }));
 
-    function Ne(ee) {
-      const Me = Math.abs(ee),
-        Pe = ee < 0 ? "-" : "";
+    function Cr(rr) {
+      const Lr = Math.abs(rr),
+        tr = rr < 0 ? "-" : "";
       for (const {
-          threshold: Be,
-          suffix: fe
+          threshold: pr,
+          suffix: sr
         }
-        of Ee)
-        if (Me >= Be) {
-          const ee = Me / Be;
-          if (ee >= 1e3) return `${Pe}${Me.toExponential(2).replace("e+","e")}`;
-          let Ee;
-          return Ee = ee >= 100 ? Math.floor(ee).toString() : ee >= 10 ? ee.toFixed(1).replace(/\.0$/, "") : ee.toFixed(2).replace(/\.?0+$/, ""), `${Pe}${Ee}${fe}`
-        } return `${Pe}${Me}`
+        of Kr)
+        if (Lr >= pr) {
+          const rr = Lr / pr;
+          if (rr >= 1e3) return `${tr}${Lr.toExponential(2).replace("e+","e")}`;
+          let Kr;
+          return Kr = rr >= 100 ? Math.floor(rr).toString() : rr >= 10 ? rr.toFixed(1).replace(/\.0$/, "") : rr.toFixed(2).replace(/\.?0+$/, ""), `${tr}${Kr}${sr}`
+        } return `${tr}${Lr}`
     }
   },
-  36120: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Ue,
-      h: () => ke,
-      j: () => Ke,
-      n: () => Ne,
-      r: () => ge,
-      v: () => Fe
+  35944: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Rr,
+      h: () => yr,
+      k: () => Nr,
+      m: () => Cr,
+      n: () => Sr,
+      q: () => kr
     });
-    var Be = Pe(349);
-    const fe = ["Wood Enchanting Table", "Stone Enchanting Table", "Iron Enchanting Table", "Gold Enchanting Table", "Diamond Enchanting Table"],
-      Ee = {
+    var pr = tr(388);
+    const sr = ["Wood Enchanting Table", "Stone Enchanting Table", "Iron Enchanting Table", "Gold Enchanting Table", "Diamond Enchanting Table"],
+      Kr = {
         Damage: {
           translationKey: "enchantments:damageDescription"
         },
@@ -14178,13 +14450,13 @@ export const modules = {
         }
       };
 
-    function Ne(ee) {
-      var Me;
-      return null !== (Me = Ee[ee]) && void 0 !== Me ? Me : {
+    function Cr(rr) {
+      var Lr;
+      return null !== (Lr = Kr[rr]) && void 0 !== Lr ? Lr : {
         translationKey: ""
       }
     }
-    const Qe = {
+    const br = {
       "Wood Enchanting Table": [{
         min: 1,
         max: 2
@@ -14237,115 +14509,115 @@ export const modules = {
       }]
     };
 
-    function Fe(ee) {
-      return fe.includes(ee)
+    function kr(rr) {
+      return sr.includes(rr)
     }
 
-    function ge(ee) {
-      var Me;
-      return !0 === (null === ee || void 0 === ee || null === (Me = ee.customAttributes) || void 0 === Me ? void 0 : Me.cannotEnchant)
+    function Sr(rr) {
+      var Lr;
+      return !0 === (null === rr || void 0 === rr || null === (Lr = rr.customAttributes) || void 0 === Lr ? void 0 : Lr.cannotEnchant)
     }
 
-    function Ue(ee, Me) {
+    function Rr(rr, Lr) {
       const {
-        max: Pe
-      } = Qe[ee].at(-1);
-      return Me <= Pe
+        max: tr
+      } = br[rr].at(-1);
+      return Lr <= tr
     }
 
-    function Ke(ee) {
-      const Me = Math.sin(ee / 80),
-        Pe = ee => {
-          if (ee <= 0) return 0;
-          if (ee > 1) return 1;
-          let Me = 0;
-          const Pe = [1, 7, 21, 35, 35, 21, 7, 1];
-          for (let Be = 0; Be < Pe.length; Be++) {
-            Me += (Be % 2 === 0 ? 1 : -1) * Pe[Be] * Math.pow(ee, 2 + Be) / (2 + Be)
+    function Nr(rr) {
+      const Lr = Math.sin(rr / 80),
+        tr = rr => {
+          if (rr <= 0) return 0;
+          if (rr > 1) return 1;
+          let Lr = 0;
+          const tr = [1, 7, 21, 35, 35, 21, 7, 1];
+          for (let pr = 0; pr < tr.length; pr++) {
+            Lr += (pr % 2 === 0 ? 1 : -1) * tr[pr] * Math.pow(rr, 2 + pr) / (2 + pr)
           }
-          return 72 * Me
+          return 72 * Lr
         },
-        Be = .3 - .78 * Me,
-        fe = .5 - .78 * Me,
-        Ee = .6 - .7 * Me,
-        Ne = .8 - .6 * Me;
-      let Qe = Pe(Be),
-        Fe = Pe(fe) - Qe,
-        ge = Pe(Ee) - Fe - Qe,
-        Ue = Pe(Ne) - ge - Fe - Qe;
-      Be < .041 && (Fe /= 1 - Qe, ge /= 1 - Qe, Ue /= 1 - Qe, Qe = 0), fe < .041 && (Qe /= 1 - Fe, ge /= 1 - Fe, Ue /= 1 - Fe, Fe = 0), Ee < .041 && (Qe /= 1 - ge, Fe /= 1 - ge, Ue /= 1 - ge, ge = 0), Ne < .041 && (Qe /= 1 - Ue, Fe /= 1 - Ue, ge /= 1 - Ue, Ue = 0);
+        pr = .3 - .78 * Lr,
+        sr = .5 - .78 * Lr,
+        Kr = .6 - .7 * Lr,
+        Cr = .8 - .6 * Lr;
+      let br = tr(pr),
+        kr = tr(sr) - br,
+        Sr = tr(Kr) - kr - br,
+        Rr = tr(Cr) - Sr - kr - br;
+      pr < .041 && (kr /= 1 - br, Sr /= 1 - br, Rr /= 1 - br, br = 0), sr < .041 && (br /= 1 - kr, Sr /= 1 - kr, Rr /= 1 - kr, kr = 0), Kr < .041 && (br /= 1 - Sr, kr /= 1 - Sr, Rr /= 1 - Sr, Sr = 0), Cr < .041 && (br /= 1 - Rr, kr /= 1 - Rr, Sr /= 1 - Rr, Rr = 0);
       return {
-        commonProb: Qe,
-        uncommonProb: Fe,
-        rareProb: ge,
-        epicProb: Ue,
-        legendaryProb: 1 - (Ue + ge + Fe + Qe)
+        commonProb: br,
+        uncommonProb: kr,
+        rareProb: Sr,
+        epicProb: Rr,
+        legendaryProb: 1 - (Rr + Sr + kr + br)
       }
     }
 
-    function ke(ee, Me) {
+    function yr(rr, Lr) {
       const {
-        min: Pe,
-        max: fe
-      } = Qe[ee][Me], Ee = Be.b.sampleUniformIntDistribution(Pe, fe, "includeMax");
+        min: tr,
+        max: sr
+      } = br[rr][Lr], Kr = pr.d.sampleUniformIntDistribution(tr, sr, "includeMax");
       return {
-        ...Ke(Ee),
-        level: Ee
+        ...Nr(Kr),
+        level: Kr
       }
     }
   },
-  36104: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Be,
-      i: () => fe,
-      l: () => Qe,
-      p: () => Ee,
-      t: () => Ne
+  35930: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => pr,
+      d: () => sr,
+      f: () => br,
+      j: () => Kr,
+      m: () => Cr
     });
-    const Be = 4194304,
-      fe = 16777216,
-      Ee = 25,
-      Ne = 4096,
-      Qe = 8192
+    const pr = 4194304,
+      sr = 16777216,
+      Kr = 25,
+      Cr = 4096,
+      br = 8192
   },
-  36096: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ee,
-      f: () => Fe,
-      j: () => fe,
-      n: () => Qe,
-      r: () => Ne,
-      v: () => Ue,
-      w: () => ge,
-      z: () => Ke
+  35921: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => Kr,
+      d: () => kr,
+      f: () => sr,
+      h: () => br,
+      l: () => Cr,
+      o: () => Rr,
+      q: () => Sr,
+      s: () => Nr
     });
-    var Be = Pe(36104);
-    const fe = "/v1/part",
-      Ee = "/v1/finish",
-      Ne = "/v1/release",
-      Qe = "/v1/relay",
-      Fe = Be.e,
-      ge = 6e4,
-      Ue = 15e3;
+    var pr = tr(35930);
+    const sr = "/v1/part",
+      Kr = "/v1/finish",
+      Cr = "/v1/release",
+      br = "/v1/relay",
+      kr = pr.b,
+      Sr = 6e4,
+      Rr = 15e3;
 
-    function Ke(ee) {
-      return Math.ceil(ee / 16384 * 1e3)
+    function Nr(rr) {
+      return Math.ceil(rr / 16384 * 1e3)
     }
   },
-  36068: () => {},
-  36221: () => {},
-  14400: ee => {
-    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAaUlEQVR4AWyOQQ6AIAwECwGNr/HkYzz4Hy9+WEkq01BDDCRDy3ZbGo9rU2c/V+1Bj9JOeW7RokaTBO0zpDxJXmYJKXjdohlwOqbWi4YaJFIgcYEIaGAT+JvHCDNQ8El9ziQz/BdzE00vAAAA//+cTXaSAAAABklEQVQDAHI9N5g1NM74AAAAAElFTkSuQmCC"
+  35899: () => {},
+  36035: () => {},
+  14283: rr => {
+    rr.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAaUlEQVR4AWyOQQ6AIAwECwGNr/HkYzz4Hy9+WEkq01BDDCRDy3ZbGo9rU2c/V+1Bj9JOeW7RokaTBO0zpDxJXmYJKXjdohlwOqbWi4YaJFIgcYEIaGAT+JvHCDNQ8El9ziQz/BdzE00vAAAA//+cTXaSAAAABklEQVQDAHI9N5g1NM74AAAAAElFTkSuQmCC"
   },
-  15509: ee => {
-    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAAAXNSR0IArs4c6QAAAGBJREFUGJVNjjEOxEAIA+dW22Rpk2+nSndPZFtMewU6FBdIjJHx536+ABARUl7XCbjvyV9mJqX7BtY6RkS0t9bRc0op5ZuaGTAqtPZCpfG+AqSs8FFlulh7s6j7rh9d9wclFjd0V4Z2HAAAAABJRU5ErkJggg=="
+  15421: rr => {
+    rr.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAAAXNSR0IArs4c6QAAAGBJREFUGJVNjjEOxEAIA+dW22Rpk2+nSndPZFtMewU6FBdIjJHx536+ABARUl7XCbjvyV9mJqX7BtY6RkS0t9bRc0op5ZuaGTAqtPZCpfG+AqSs8FFlulh7s6j7rh9d9wclFjd0V4Z2HAAAAABJRU5ErkJggg=="
   },
-  16996: ee => {
-    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAAbUlEQVR4nESOSwqAMAxEow0pive/gIcTBBdSsZh+NG20DlnkM8MLhnXuzHSnAwBaI8LIV2RXOiIkaGfMKfXGyByZparbyQZpGNUV/KaHGrWowZKVgSx8Qr8vzdXgAkYFCIn9mZP7E8pQ1Q9fzAMAAP//PTNTFgAAAAZJREFUAwAk1D9dXrbJngAAAABJRU5ErkJggg=="
+  16879: rr => {
+    rr.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAAbUlEQVR4nESOSwqAMAxEow0pive/gIcTBBdSsZh+NG20DlnkM8MLhnXuzHSnAwBaI8LIV2RXOiIkaGfMKfXGyByZparbyQZpGNUV/KaHGrWowZKVgSx8Qr8vzdXgAkYFCIn9mZP7E8pQ1Q9fzAMAAP//PTNTFgAAAAZJREFUAwAk1D9dXrbJngAAAABJRU5ErkJggg=="
   },
-  17514: ee => {
-    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAAAXNSR0IArs4c6QAAAE1JREFUGJVNjsEOwDAIQp/GZv3/j+xx5zVbsh0wZFxEImCsc88RRwHsB5OaI8SA636hjwosNXSUWuRTphxp5iahHX+pozQs+Yt0rU1SPg0CIfgDMgomAAAAAElFTkSuQmCC"
+  17404: rr => {
+    rr.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAAAXNSR0IArs4c6QAAAE1JREFUGJVNjsEOwDAIQp/GZv3/j+xx5zVbsh0wZFxEImCsc88RRwHsB5OaI8SA636hjwosNXSUWuRTphxp5iahHX+pozQs+Yt0rU1SPg0CIfgDMgomAAAAAElFTkSuQmCC"
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

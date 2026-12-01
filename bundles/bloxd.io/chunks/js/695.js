@@ -1,79 +1,79 @@
 export const id = 695;
 export const ids = [695];
 export const modules = {
-  66110: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      createShadowTask: () => Ee
+  65607: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      createShadowTask: () => Kr
     });
-    var Be = null;
+    var pr = null;
 
-    function fe(ee) {
-      return Be?.get(ee)
+    function sr(rr) {
+      return pr?.get(rr)
     }
 
-    function Ee(ee, Me) {
-      const Pe = new Set;
+    function Kr(rr, Lr) {
+      const tr = new Set;
       0;
-      const Be = {
-        name: "bK",
-        engine: ee,
-        PO: Me,
+      const pr = {
+        name: "XN",
+        engine: rr,
+        Se: Lr,
         _passes: [],
         async _preload() {
-          const ee = [];
-          for (const Pe of Me.lights) {
-            const Me = Pe.shadowGenerator,
-              Be = Me ? fe(Me) : null;
-            Me?._preloadShadowTask && Be && ee.push(Ne(Me, Be))
+          const rr = [];
+          for (const tr of Lr.lights) {
+            const Lr = tr.shadowGenerator,
+              pr = Lr ? sr(Lr) : null;
+            Lr?._preloadShadowTask && pr && rr.push(Cr(Lr, pr))
           }
-          await Promise.all(ee)
+          await Promise.all(rr)
         },
         record() {
-          Be._passes.length = 0;
-          for (const Be of Me.lights) {
-            const Ee = Be.shadowGenerator,
-              Ne = Ee ? fe(Ee) : null;
-            if (Ee?._ensureShadowTaskState && Ne && !Ee._preloadPending) {
-              Pe.add(Ee);
-              const Be = Ee._ensureShadowTaskState(ee, Me, Ne),
-                fe = Me._renderableVersion;
-              Be._task.record(), Be._recordedVersion = fe
+          pr._passes.length = 0;
+          for (const pr of Lr.lights) {
+            const Kr = pr.shadowGenerator,
+              Cr = Kr ? sr(Kr) : null;
+            if (Kr?._ensureShadowTaskState && Cr && !Kr._preloadPending) {
+              tr.add(Kr);
+              const pr = Kr._ensureShadowTaskState(rr, Lr, Cr),
+                sr = Lr._renderableVersion;
+              pr._task.record(), pr._recordedVersion = sr
             }
           }
         },
         execute() {
-          let Be = 0;
-          for (const Ee of Me.lights) {
-            const Ne = Ee.shadowGenerator,
-              Qe = Ne ? fe(Ne) : null;
-            if (Ne?._ensureShadowTaskState && Ne._renderShadowMap && Qe && !Ne._preloadPending) {
-              Pe.add(Ne);
-              const fe = Ne._shadowTaskState ?? null,
-                Ee = Ne._ensureShadowTaskState(ee, Me, Qe);
-              if (Ee !== fe || Ee._recordedVersion !== Me._renderableVersion) {
-                const ee = Me._renderableVersion;
-                Ee._task.record(), Ee._recordedVersion = ee
+          let pr = 0;
+          for (const Kr of Lr.lights) {
+            const Cr = Kr.shadowGenerator,
+              br = Cr ? sr(Cr) : null;
+            if (Cr?._ensureShadowTaskState && Cr._renderShadowMap && br && !Cr._preloadPending) {
+              tr.add(Cr);
+              const sr = Cr._shadowTaskState ?? null,
+                Kr = Cr._ensureShadowTaskState(rr, Lr, br);
+              if (Kr !== sr || Kr._recordedVersion !== Lr._renderableVersion) {
+                const rr = Lr._renderableVersion;
+                Kr._task.record(), Kr._recordedVersion = rr
               }
-              Be += Ne._renderShadowMap(ee, Ee)
+              pr += Cr._renderShadowMap(rr, Kr)
             }
           }
-          return Be
+          return pr
         },
         dispose() {
-          Be._passes.length = 0;
-          for (const ee of Pe) {
-            const Me = ee._shadowTaskState;
-            Me && (Me._task.dispose(), ee._shadowTaskState = void 0)
+          pr._passes.length = 0;
+          for (const rr of tr) {
+            const Lr = rr._shadowTaskState;
+            Lr && (Lr._task.dispose(), rr._shadowTaskState = void 0)
           }
-          Pe.clear()
+          tr.clear()
         }
       };
-      return Be
+      return pr
     }
-    async function Ne(ee, Me) {
-      ee._preloadPending = Me, await (ee._preloadShadowTask?.(Me)), ee._preloadPending === Me && (ee._preloadPending = void 0)
+    async function Cr(rr, Lr) {
+      rr._preloadPending = Lr, await (rr._preloadShadowTask?.(Lr)), rr._preloadPending === Lr && (rr._preloadPending = void 0)
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

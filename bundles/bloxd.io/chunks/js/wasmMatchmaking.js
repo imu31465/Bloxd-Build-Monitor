@@ -1,152 +1,152 @@
 export const id = 79;
 export const ids = [79, 191];
 export const modules = {
-  39134: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Oe,
-      i: () => Re,
-      l: () => ke,
-      o: () => Ke
+  38839: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => er,
+      g: () => Zr,
+      j: () => yr,
+      l: () => Nr
     });
-    var Be = Pe(36108),
-      fe = Pe(3547),
-      Ee = Pe(3551),
-      Ne = Pe(10155),
-      Qe = Pe(1697),
-      Fe = Pe(59),
-      ge = Pe(80),
-      Ue = Pe(1456);
+    var pr = tr(35935),
+      sr = tr(3672),
+      Kr = tr(3677),
+      Cr = tr(10141),
+      br = tr(1669),
+      kr = tr(72),
+      Sr = tr(88),
+      Rr = tr(1423);
 
-    function Ke() {
-      var ee;
-      return (0, Qe.i)(fe.g, (0, fe.F)()), (0, Ue.jsx)(Ue.Fragment, {
-        children: null === (ee = (0, fe.F)()) || void 0 === ee ? void 0 : ee.content
+    function Nr() {
+      var rr;
+      return (0, br.g)(sr.g, (0, sr.A)()), (0, Rr.jsx)(Rr.Fragment, {
+        children: null === (rr = (0, sr.A)()) || void 0 === rr ? void 0 : rr.content
       })
     }
 
-    function ke(ee) {
-      var Me;
+    function yr(rr) {
+      var Lr;
       let {
-        show: Pe
-      } = ee;
-      (0, Qe.i)(fe.g, (0, fe.F)());
-      const ge = null === (Me = (0, fe.F)()) || void 0 === Me ? void 0 : Me.menu;
-      return (0, Fe.useEffect)((() => {
-        var ee;
-        Pe || (null === ge || void 0 === ge || null === (ee = ge.onClose) || void 0 === ee || ee.call(ge), (0, Ee.r)())
-      }), [Pe, ge]), (0, Fe.useEffect)((() => Pe ? (0, Ne.f)(Ee.z, Ee.g) : void 0), [Pe]), (0, Ue.jsx)(Be.d, {
-        showing: Pe,
+        show: tr
+      } = rr;
+      (0, br.g)(sr.g, (0, sr.A)());
+      const Sr = null === (Lr = (0, sr.A)()) || void 0 === Lr ? void 0 : Lr.menu;
+      return (0, kr.useEffect)((() => {
+        var rr;
+        tr || (null === Sr || void 0 === Sr || null === (rr = Sr.onClose) || void 0 === rr || rr.call(Sr), (0, Kr.u)())
+      }), [tr, Sr]), (0, kr.useEffect)((() => tr ? (0, Cr.d)(Kr.x, Kr.h) : void 0), [tr]), (0, Rr.jsx)(pr.c, {
+        showing: tr,
         globallyUniqueKey: "clientGameMenu",
-        children: null === ge || void 0 === ge ? void 0 : ge.content
+        children: null === Sr || void 0 === Sr ? void 0 : Sr.content
       })
     }
-    const ie = new Map,
-      de = new Set;
+    const qr = new Map,
+      Br = new Set;
 
-    function me(ee, Me) {
-      Me ? ie.set(ee, Me) : ie.delete(ee);
-      for (const Pe of de) Pe()
+    function ar(rr, Lr) {
+      Lr ? qr.set(rr, Lr) : qr.delete(rr);
+      for (const tr of Br) tr()
     }
 
-    function Oe(ee) {
+    function er(rr) {
       let {
-        placement: Me = "bottom"
-      } = ee;
-      const Pe = (0, Fe.useRef)(null);
-      return (0, Fe.useLayoutEffect)((() => {
-        const ee = Pe.current;
-        return me(Me, ee), () => {
-          ie.get(Me) === ee && me(Me, null)
+        placement: Lr = "bottom"
+      } = rr;
+      const tr = (0, kr.useRef)(null);
+      return (0, kr.useLayoutEffect)((() => {
+        const rr = tr.current;
+        return ar(Lr, rr), () => {
+          qr.get(Lr) === rr && ar(Lr, null)
         }
-      }), [Me]), (0, Ue.jsx)("div", {
-        ref: Pe,
-        id: `clientGameHud-${Me}`,
+      }), [Lr]), (0, Rr.jsx)("div", {
+        ref: tr,
+        id: `clientGameHud-${Lr}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function Re(ee) {
+    function Zr(rr) {
       let {
-        children: Me,
-        placement: Pe = "bottom"
-      } = ee;
-      const [Be, fe] = (0, Fe.useState)((() => {
-        var ee;
-        return null !== (ee = ie.get(Pe)) && void 0 !== ee ? ee : null
+        children: Lr,
+        placement: tr = "bottom"
+      } = rr;
+      const [pr, sr] = (0, kr.useState)((() => {
+        var rr;
+        return null !== (rr = qr.get(tr)) && void 0 !== rr ? rr : null
       }));
-      return (0, Fe.useEffect)((() => {
-        const ee = () => {
-          var ee;
-          fe(null !== (ee = ie.get(Pe)) && void 0 !== ee ? ee : null)
+      return (0, kr.useEffect)((() => {
+        const rr = () => {
+          var rr;
+          sr(null !== (rr = qr.get(tr)) && void 0 !== rr ? rr : null)
         };
-        return de.add(ee), ee(), () => {
-          de.delete(ee)
+        return Br.add(rr), rr(), () => {
+          Br.delete(rr)
         }
-      }), [Pe]), Be ? (0, ge.createPortal)(Me, Be) : null
+      }), [tr]), pr ? (0, Sr.createPortal)(Lr, pr) : null
     }
   },
-  39174: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => me,
-      e: () => Ie
+  38869: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => ar,
+      g: () => gr
     });
-    Pe(36068);
-    var Be = Pe(59),
-      fe = Pe(1697),
-      Ee = Pe(2269),
-      Ne = Pe(2306),
-      Qe = Pe(24),
-      Fe = Pe(3529),
-      ge = Pe(39177),
-      Ue = Pe(39180),
-      Ke = Pe(36055),
-      ke = Pe(36065),
-      ie = Pe(36078),
-      de = Pe(1456);
-    const me = (0, Be.memo)((function() {
-      var ee;
+    tr(35899);
+    var pr = tr(72),
+      sr = tr(1669),
+      Kr = tr(2237),
+      Cr = tr(2282),
+      br = tr(26),
+      kr = tr(3644),
+      Sr = tr(38874),
+      Rr = tr(38878),
+      Nr = tr(35886),
+      yr = tr(35894),
+      qr = tr(35908),
+      Br = tr(1423);
+    const ar = (0, pr.memo)((function() {
+      var rr;
       const {
-        isTouchScreen: Me,
-        clientEscMenuOptions: Pe,
-        scriptedCameraFacing: Ee,
-        crosshairShownOverride: me,
-        crosshairGameView: Re
-      } = (0, Qe.o)(["isTouchScreen", "clientEscMenuOptions", "scriptedCameraFacing", "crosshairShownOverride", "crosshairGameView"]), ue = (0, Fe.k)("gunshotOrigin"), Ze = (0, Be.useRef)(null), Se = (0, Be.useRef)(!1), [re, De] = (0, Be.useState)(Oe);
-      (0, fe.h)("cameraZoomSet", De), (0, Be.useEffect)((() => {
-        De(Oe())
+        isTouchScreen: Lr,
+        clientEscMenuOptions: tr,
+        scriptedCameraFacing: Kr,
+        crosshairShownOverride: ar,
+        crosshairGameView: Zr
+      } = (0, br.q)(["isTouchScreen", "clientEscMenuOptions", "scriptedCameraFacing", "crosshairShownOverride", "crosshairGameView"]), vr = (0, kr.g)("gunshotOrigin"), wr = (0, pr.useRef)(null), xr = (0, pr.useRef)(!1), [jr, cr] = (0, pr.useState)(er);
+      (0, sr.d)("cameraZoomSet", cr), (0, pr.useEffect)((() => {
+        cr(er())
       }), []);
-      const be = (0, Ne.h)("heldItemAim"),
-        ne = be.gun,
-        Ae = (0, ie.f)(),
-        ae = (0, Be.useRef)(Ae);
-      ae.current = Ae;
-      const [oe, we] = (0, Be.useState)(!1);
-      (0, Be.useEffect)((() => (0, Ue.g)("crosshairAccuracy", Ie)), []), (0, fe.h)("mouseState", (ee => {
+      const lr = (0, Cr.i)("heldItemAim"),
+        ur = lr.gun,
+        Hr = (0, qr.h)(),
+        Er = (0, pr.useRef)(Hr);
+      Er.current = Hr;
+      const [Yr, Fr] = (0, pr.useState)(!1);
+      (0, pr.useEffect)((() => (0, Rr.f)("crosshairAccuracy", gr)), []), (0, sr.d)("mouseState", (rr => {
         let {
-          isDown: Me
-        } = ee;
-        Se.current = Me, Ze.current && (Ze.current.style.transform = (0, ke.e)(Me, ae.current.growOnClick)), "shapes" === ae.current.style && we(Me)
+          isDown: Lr
+        } = rr;
+        xr.current = Lr, wr.current && (wr.current.style.transform = (0, yr.c)(Lr, Er.current.growOnClick)), "shapes" === Er.current.style && Fr(Lr)
       }));
-      const Je = (0, Ke.c)(Me, Pe.touchActionButtons);
-      return (null !== (ee = (0, ge.e)(Re, me)) && void 0 !== ee ? ee : (0, ge.i)(be, re > 1, Je, ue)) ? "movement" === Ee || "cursor" === Ee ? null : (0, de.jsxs)(de.Fragment, {
-        children: [ne && (0, de.jsx)(ve, {
-          custom: Ae.forGuns && "shapes" === Ae.style ? Ae : null,
-          touch: Me
-        }), !ne && (0, de.jsx)(ke.d, {
-          settings: Ae,
-          touch: Me,
-          pressRef: Ze,
-          pressed: "shapes" === Ae.style ? oe : Se.current
+      const ir = (0, Nr.f)(Lr, tr.touchActionButtons);
+      return (null !== (rr = (0, Sr.e)(Zr, ar)) && void 0 !== rr ? rr : (0, Sr.l)(lr, jr > 1, ir, vr)) ? "movement" === Kr || "cursor" === Kr ? null : (0, Br.jsxs)(Br.Fragment, {
+        children: [ur && (0, Br.jsx)(fr, {
+          custom: Hr.forGuns && "shapes" === Hr.style ? Hr : null,
+          touch: Lr
+        }), !ur && (0, Br.jsx)(yr.b, {
+          settings: Hr,
+          touch: Lr,
+          pressRef: wr,
+          pressed: "shapes" === Hr.style ? Yr : xr.current
         })]
       }) : null
     }));
 
-    function Oe() {
-      return Ee.gameBridge.lookup("cameraZoom", null)
+    function er() {
+      return Kr.gameBridge.lookup("cameraZoom", null)
     }
-    const Re = [{
+    const Zr = [{
         current: null
       }, {
         current: null
@@ -155,340 +155,340 @@ export const modules = {
       }, {
         current: null
       }],
-      ue = {
+      vr = {
         current: null
       },
-      Ze = {
+      wr = {
         current: null
       };
-    let Se = 0,
-      re = 0;
+    let xr = 0,
+      jr = 0;
 
-    function Ie(ee) {
-      re = ee, Re[0].current || ue.current || Ze.current ? be(ee) : Se = ee
+    function gr(rr) {
+      jr = rr, Zr[0].current || vr.current || wr.current ? lr(rr) : xr = rr
     }
 
-    function De(ee) {
-      return ((0, ge.f)(ee) - (0, ge.f)(0)) * window.innerHeight / 100
+    function cr(rr) {
+      return ((0, Sr.h)(rr) - (0, Sr.h)(0)) * window.innerHeight / 100
     }
 
-    function be(ee) {
-      var Me;
-      if (null === (Me = Ze.current) || void 0 === Me || Me.call(Ze, De(ee)), Re[0].current) {
-        const Me = `${(0,ge.f)(ee)}vh`;
-        Re[0].current.style.transform = `translateX(calc(0px - ${Me}))`, Re[1].current.style.transform = `translateX(calc(0px + ${Me}))`, Re[2].current.style.transform = `translateY(calc(0px - ${Me}))`, Re[3].current.style.transform = `translateY(calc(0px + ${Me}))`
+    function lr(rr) {
+      var Lr;
+      if (null === (Lr = wr.current) || void 0 === Lr || Lr.call(wr, cr(rr)), Zr[0].current) {
+        const Lr = `${(0,Sr.h)(rr)}vh`;
+        Zr[0].current.style.transform = `translateX(calc(0px - ${Lr}))`, Zr[1].current.style.transform = `translateX(calc(0px + ${Lr}))`, Zr[2].current.style.transform = `translateY(calc(0px - ${Lr}))`, Zr[3].current.style.transform = `translateY(calc(0px + ${Lr}))`
       }
-      ue.current && (ue.current.style.filter = `blur(${Math.round(ee/10)}px)`)
+      vr.current && (vr.current.style.filter = `blur(${Math.round(rr/10)}px)`)
     }
 
-    function ve(ee) {
+    function fr(rr) {
       let {
-        custom: Me,
-        touch: Pe
-      } = ee;
-      const Ee = (0, fe.i)("aimingOverlay", "none"),
-        Ne = "1.2vh",
-        Qe = "0.3vh";
-      (0, Be.useEffect)((() => {
-        Se && be(Se)
+        custom: Lr,
+        touch: tr
+      } = rr;
+      const Kr = (0, sr.g)("aimingOverlay", "none"),
+        Cr = "1.2vh",
+        br = "0.3vh";
+      (0, pr.useEffect)((() => {
+        xr && lr(xr)
       }), []);
-      const Fe = (0, Be.useRef)(null !== Me);
-      return (0, Be.useLayoutEffect)((() => {
-        var ee;
-        Me ? null === (ee = Ze.current) || void 0 === ee || ee.call(Ze, De(re)) : Fe.current && be(re);
-        Fe.current = null !== Me
-      }), [Me]), (0, de.jsxs)(de.Fragment, {
-        children: ["sniper" === Ee && (0, de.jsxs)("div", {
-          ref: ue,
+      const kr = (0, pr.useRef)(null !== Lr);
+      return (0, pr.useLayoutEffect)((() => {
+        var rr;
+        Lr ? null === (rr = wr.current) || void 0 === rr || rr.call(wr, cr(jr)) : kr.current && lr(jr);
+        kr.current = null !== Lr
+      }), [Lr]), (0, Br.jsxs)(Br.Fragment, {
+        children: ["sniper" === Kr && (0, Br.jsxs)("div", {
+          ref: vr,
           className: "GunCrosshairOverlayWrapper",
-          children: [(0, de.jsx)("div", {
+          children: [(0, Br.jsx)("div", {
             className: "GunCrosshairOverlay"
-          }), (0, de.jsx)("div", {
+          }), (0, Br.jsx)("div", {
             className: "GunCrosshairOverlayLine1"
-          }), (0, de.jsx)("div", {
+          }), (0, Br.jsx)("div", {
             className: "GunCrosshairOverlayLine2"
-          }), (0, de.jsx)("div", {
+          }), (0, Br.jsx)("div", {
             className: "GunCrosshairOverlayDot"
           })]
-        }), (0, de.jsxs)("div", {
+        }), (0, Br.jsxs)("div", {
           className: "GunCrosshairWrapper",
           style: {
-            opacity: "sniper" === Ee ? 0 : 1
+            opacity: "sniper" === Kr ? 0 : 1
           },
-          children: [Me && (0, de.jsx)(ke.d, {
-            settings: Me,
-            touch: Pe,
-            spreadRef: Ze
-          }), !Me && (0, de.jsxs)(de.Fragment, {
-            children: [(0, de.jsx)("div", {
+          children: [Lr && (0, Br.jsx)(yr.b, {
+            settings: Lr,
+            touch: tr,
+            spreadRef: wr
+          }), !Lr && (0, Br.jsxs)(Br.Fragment, {
+            children: [(0, Br.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: Ne,
-                height: Qe,
+                width: Cr,
+                height: br,
                 top: "49.85vh",
                 left: "calc(50vw - 0.6vh)"
               },
-              ref: Re[0]
-            }), (0, de.jsx)("div", {
+              ref: Zr[0]
+            }), (0, Br.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: Ne,
-                height: Qe,
+                width: Cr,
+                height: br,
                 top: "49.85vh",
                 left: "calc(50vw - 0.6vh)"
               },
-              ref: Re[1]
-            }), (0, de.jsx)("div", {
+              ref: Zr[1]
+            }), (0, Br.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: Qe,
-                height: Ne,
+                width: br,
+                height: Cr,
                 top: "49.4vh",
                 left: "calc(50vw - 0.15vh)"
               },
-              ref: Re[2]
-            }), (0, de.jsx)("div", {
+              ref: Zr[2]
+            }), (0, Br.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: Qe,
-                height: Ne,
+                width: br,
+                height: Cr,
                 top: "49.4vh",
                 left: "calc(50vw - 0.15vh)"
               },
-              ref: Re[3]
+              ref: Zr[3]
             })]
           })]
         })]
       })
     }
   },
-  36065: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => me,
-      e: () => de
+  35894: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => ar,
+      c: () => Br
     });
-    Pe(36068);
-    var Be = Pe(1251),
-      fe = Pe.n(Be),
-      Ee = Pe(59),
-      Ne = Pe(36060);
+    tr(35899);
+    var pr = tr(1218),
+      sr = tr.n(pr),
+      Kr = tr(72),
+      Cr = tr(35892);
 
-    function Qe(ee, Me) {
-      return Math.max(1, Math.round(ee * Me))
+    function br(rr, Lr) {
+      return Math.max(1, Math.round(rr * Lr))
     }
 
-    function Fe(ee, Me) {
-      const Pe = Me * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
-        Be = function(ee, Me) {
-          if (ee.lines) return Qe(ee.lineThickness, Me) % 2;
-          if (ee.dot) return Qe(ee.dotSize, Me) % 2;
-          return ge(ee, Me) % 2
-        }(ee, Me),
-        fe = Ue(ee.lineThickness * Pe, Be),
-        Ee = Qe(ee.lineLength, Pe),
-        Ne = Math.round(ee.gap * Pe),
-        Fe = ee.outline > 0 ? Qe(ee.outline, Pe) : 0,
-        ke = [];
-      if (ee.lines && (ke.push({
-          x: fe + Ne,
+    function kr(rr, Lr) {
+      const tr = Lr * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
+        pr = function(rr, Lr) {
+          if (rr.lines) return br(rr.lineThickness, Lr) % 2;
+          if (rr.dot) return br(rr.dotSize, Lr) % 2;
+          return Sr(rr, Lr) % 2
+        }(rr, Lr),
+        sr = Rr(rr.lineThickness * tr, pr),
+        Kr = br(rr.lineLength, tr),
+        Cr = Math.round(rr.gap * tr),
+        kr = rr.outline > 0 ? br(rr.outline, tr) : 0,
+        yr = [];
+      if (rr.lines && (yr.push({
+          x: sr + Cr,
           y: 0,
-          w: Ee,
-          h: fe,
+          w: Kr,
+          h: sr,
           arm: "right"
-        }), ke.push({
-          x: -Ne - Ee,
+        }), yr.push({
+          x: -Cr - Kr,
           y: 0,
-          w: Ee,
-          h: fe,
+          w: Kr,
+          h: sr,
           arm: "left"
-        }), ke.push({
+        }), yr.push({
           x: 0,
-          y: fe + Ne,
-          w: fe,
-          h: Ee,
+          y: sr + Cr,
+          w: sr,
+          h: Kr,
           arm: "down"
-        }), ee.tStyle || ke.push({
+        }), rr.tStyle || yr.push({
           x: 0,
-          y: -Ne - Ee,
-          w: fe,
-          h: Ee,
+          y: -Cr - Kr,
+          w: sr,
+          h: Kr,
           arm: "up"
-        }), 0 === Ne && ke.push({
+        }), 0 === Cr && yr.push({
           x: 0,
           y: 0,
-          w: fe,
-          h: fe
-        })), ee.dot) {
-        const Me = Ue(ee.dotSize * Pe, Be),
-          Ee = ee.lines && 0 === Ne && ee.dotSize > ee.lineThickness ? Math.max(Me, fe + 2) : Me,
-          Qe = (fe - Ee) / 2;
-        ke.push({
-          x: Qe,
-          y: Qe,
-          w: Ee,
-          h: Ee
+          w: sr,
+          h: sr
+        })), rr.dot) {
+        const Lr = Rr(rr.dotSize * tr, pr),
+          Kr = rr.lines && 0 === Cr && rr.dotSize > rr.lineThickness ? Math.max(Lr, sr + 2) : Lr,
+          br = (sr - Kr) / 2;
+        yr.push({
+          x: br,
+          y: br,
+          w: Kr,
+          h: Kr
         })
       }
-      const ie = ke.map((ee => ({
-        ...ee,
-        x: ee.x - Fe,
-        y: ee.y - Fe,
-        w: ee.w + 2 * Fe,
-        h: ee.h + 2 * Fe
+      const qr = yr.map((rr => ({
+        ...rr,
+        x: rr.x - kr,
+        y: rr.y - kr,
+        w: rr.w + 2 * kr,
+        h: rr.h + 2 * kr
       })));
-      let de = null,
-        me = null;
-      if (ee.circle) {
-        const Me = Qe(ee.circleThickness, Pe),
-          Ee = function(ee, Me) {
-            return ee + (ee % 2 === Me ? 0 : 1)
-          }(ge(ee, Pe), Be),
-          Ne = (fe - Ee) / 2;
-        de = Ke(Ne, Ee, Me), Fe > 0 && (me = Ke(Ne - Fe, Ee + 2 * Fe, Me + 2 * Fe))
+      let Br = null,
+        ar = null;
+      if (rr.circle) {
+        const Lr = br(rr.circleThickness, tr),
+          Kr = function(rr, Lr) {
+            return rr + (rr % 2 === Lr ? 0 : 1)
+          }(Sr(rr, tr), pr),
+          Cr = (sr - Kr) / 2;
+        Br = Nr(Cr, Kr, Lr), kr > 0 && (ar = Nr(Cr - kr, Kr + 2 * kr, Lr + 2 * kr))
       }
       return {
-        cell: fe,
-        fills: ke,
-        outlines: Fe > 0 ? ie : [],
-        ring: de,
-        ringOutline: me
+        cell: sr,
+        fills: yr,
+        outlines: kr > 0 ? qr : [],
+        ring: Br,
+        ringOutline: ar
       }
     }
 
-    function ge(ee, Me) {
-      return Math.round(ee.circleRadius * Me * 2 + Qe(ee.circleThickness, Me))
+    function Sr(rr, Lr) {
+      return Math.round(rr.circleRadius * Lr * 2 + br(rr.circleThickness, Lr))
     }
 
-    function Ue(ee, Me) {
-      return Math.max(2 - Me, 2 * Math.round((ee - Me) / 2) + Me)
+    function Rr(rr, Lr) {
+      return Math.max(2 - Lr, 2 * Math.round((rr - Lr) / 2) + Lr)
     }
 
-    function Ke(ee, Me, Pe) {
-      const Be = 2 * Pe >= Me - 1;
+    function Nr(rr, Lr, tr) {
+      const pr = 2 * tr >= Lr - 1;
       return {
-        x: ee,
-        y: ee,
-        size: Me,
-        border: Math.min(Pe, Math.floor(Me / 2)),
-        filled: Be
+        x: rr,
+        y: rr,
+        size: Lr,
+        border: Math.min(tr, Math.floor(Lr / 2)),
+        filled: pr
       }
     }
-    var ke = Pe(1456);
-    const ie = 1.4;
+    var yr = tr(1423);
+    const qr = 1.4;
 
-    function de(ee, Me) {
-      return ee && Me ? `scale(${ie})` : "scale(1)"
+    function Br(rr, Lr) {
+      return rr && Lr ? `scale(${qr})` : "scale(1)"
     }
 
-    function me(ee) {
-      return "classic" === ee.settings.style ? (0, ke.jsx)(ue, {
-        ...ee
-      }) : (0, ke.jsx)(ve, {
-        ...ee
+    function ar(rr) {
+      return "classic" === rr.settings.style ? (0, yr.jsx)(vr, {
+        ...rr
+      }) : (0, yr.jsx)(fr, {
+        ...rr
       })
     }
-    const Oe = .125;
+    const er = .125;
 
-    function Re(ee, Me) {
-      const Pe = {};
-      if (ee.color !== Ne.g.color && (Pe.color = (0, Ne.l)(ee.color)), ee.opacity !== Ne.g.opacity && (Pe.opacity = ee.opacity / 100), ee.outline !== Ne.g.outline || ee.outlineColor !== Ne.g.outlineColor) {
-        const Me = ee.outline,
-          Be = (0, Ne.l)(ee.outlineColor);
-        Pe.textShadow = Me > 0 ? `-${Me}px 0 ${Be}, 0 ${Me}px ${Be}, ${Me}px 0 ${Be}, 0 -${Me}px ${Be}` : "none"
+    function Zr(rr, Lr) {
+      const tr = {};
+      if (rr.color !== Cr.c.color && (tr.color = (0, Cr.k)(rr.color)), rr.opacity !== Cr.c.opacity && (tr.opacity = rr.opacity / 100), rr.outline !== Cr.c.outline || rr.outlineColor !== Cr.c.outlineColor) {
+        const Lr = rr.outline,
+          pr = (0, Cr.k)(rr.outlineColor);
+        tr.textShadow = Lr > 0 ? `-${Lr}px 0 ${pr}, 0 ${Lr}px ${pr}, ${Lr}px 0 ${pr}, 0 -${Lr}px ${pr}` : "none"
       }
-      if (ee.size !== Ne.g.size) {
-        const Be = ee.size / 100;
-        Pe.fontSize = Me ? `calc(max(1.3rem, 18px) * ${Be})` : `calc(1.3rem * ${Be})`, Pe.marginTop = `-${Oe}em`, Pe.transformOrigin = `50% calc(50% + ${Oe}em)`
+      if (rr.size !== Cr.c.size) {
+        const pr = rr.size / 100;
+        tr.fontSize = Lr ? `calc(max(1.3rem, 18px) * ${pr})` : `calc(1.3rem * ${pr})`, tr.marginTop = `-${er}em`, tr.transformOrigin = `50% calc(50% + ${er}em)`
       }
-      return Pe
+      return tr
     }
 
-    function ue(ee) {
+    function vr(rr) {
       let {
-        settings: Me,
-        touch: Pe,
-        inPreview: Be,
-        inEditor: Ee,
-        pressed: Ne = !1,
-        pressRef: Qe
-      } = ee;
-      return (0, ke.jsx)("div", {
-        className: fe()("Crosshair", {
-          Touch: Pe,
-          CrosshairInPreview: Be,
-          CrosshairInEditor: Ee || Be
+        settings: Lr,
+        touch: tr,
+        inPreview: pr,
+        inEditor: Kr,
+        pressed: Cr = !1,
+        pressRef: br
+      } = rr;
+      return (0, yr.jsx)("div", {
+        className: sr()("Crosshair", {
+          Touch: tr,
+          CrosshairInPreview: pr,
+          CrosshairInEditor: Kr || pr
         }),
-        ref: Qe,
+        ref: br,
         style: {
-          transform: de(Ne, Me.growOnClick),
-          ...Re(Me, Pe)
+          transform: Br(Cr, Lr.growOnClick),
+          ...Zr(Lr, tr)
         },
         children: "+"
       })
     }
 
-    function Ze(ee, Me) {
-      return ee / Me + "px"
+    function wr(rr, Lr) {
+      return rr / Lr + "px"
     }
 
-    function Se(ee, Me, Pe, Be) {
+    function xr(rr, Lr, tr, pr) {
       return {
-        ...De(ee, Me, Pe),
-        width: Ze(ee.w, Pe),
-        height: Ze(ee.h, Pe),
-        background: Be
+        ...cr(rr, Lr, tr),
+        width: wr(rr.w, tr),
+        height: wr(rr.h, tr),
+        background: pr
       }
     }
 
-    function re(ee, Me, Pe) {
+    function jr(rr, Lr, tr) {
       return {
-        left: Ze(ee.x, Me),
-        top: Ze(ee.y, Me),
-        width: Ze(ee.size, Me),
-        height: Ze(ee.size, Me),
-        borderWidth: Ze(ee.border, Me),
-        borderColor: Pe,
-        background: ee.filled ? Pe : void 0
+        left: wr(rr.x, Lr),
+        top: wr(rr.y, Lr),
+        width: wr(rr.size, Lr),
+        height: wr(rr.size, Lr),
+        borderWidth: wr(rr.border, Lr),
+        borderColor: tr,
+        background: rr.filled ? tr : void 0
       }
     }
-    const Ie = {
+    const gr = {
       left: [-1, 0],
       right: [1, 0],
       up: [0, -1],
       down: [0, 1]
     };
 
-    function De(ee, Me, Pe) {
-      const [Be, fe] = ee.arm ? Ie[ee.arm] : [0, 0], Ee = Math.round(Me * Pe);
+    function cr(rr, Lr, tr) {
+      const [pr, sr] = rr.arm ? gr[rr.arm] : [0, 0], Kr = Math.round(Lr * tr);
       return {
-        left: Ze(ee.x + Be * Ee, Pe),
-        top: Ze(ee.y + fe * Ee, Pe)
+        left: wr(rr.x + pr * Kr, tr),
+        top: wr(rr.y + sr * Kr, tr)
       }
     }
 
-    function be(ee) {
-      return ee.arm ? {
-        "data-arm": ee.arm,
-        "data-x": ee.x,
-        "data-y": ee.y
+    function lr(rr) {
+      return rr.arm ? {
+        "data-arm": rr.arm,
+        "data-x": rr.x,
+        "data-y": rr.y
       } : {}
     }
 
-    function ve(ee) {
+    function fr(rr) {
       let {
-        settings: Me,
-        inPreview: Pe,
-        inEditor: Be,
-        pressed: Qe = !1,
-        spread: ge,
-        spreadRef: Ue
-      } = ee;
-      const Ke = (0, Ee.useRef)(null),
+        settings: Lr,
+        inPreview: tr,
+        inEditor: pr,
+        pressed: br = !1,
+        spread: Sr,
+        spreadRef: Rr
+      } = rr;
+      const Nr = (0, Kr.useRef)(null),
         {
-          box: de,
-          dpr: me
-        } = function(ee) {
-          const [Me, Pe] = (0, Ee.useState)({
+          box: Br,
+          dpr: ar
+        } = function(rr) {
+          const [Lr, tr] = (0, Kr.useState)({
             box: {
               left: 0,
               top: 0,
@@ -497,200 +497,200 @@ export const modules = {
             },
             dpr: 1
           });
-          return (0, Ee.useLayoutEffect)((() => {
-            const Me = ee.current;
-            if (!Me) return;
-            const Be = () => {
-              const ee = Me.getBoundingClientRect(),
-                Be = window.devicePixelRatio || 1;
-              Pe((Me => Me.dpr === Be && Me.box.left === ee.left && Me.box.top === ee.top && Me.box.width === ee.width && Me.box.height === ee.height ? Me : {
+          return (0, Kr.useLayoutEffect)((() => {
+            const Lr = rr.current;
+            if (!Lr) return;
+            const pr = () => {
+              const rr = Lr.getBoundingClientRect(),
+                pr = window.devicePixelRatio || 1;
+              tr((Lr => Lr.dpr === pr && Lr.box.left === rr.left && Lr.box.top === rr.top && Lr.box.width === rr.width && Lr.box.height === rr.height ? Lr : {
                 box: {
-                  left: ee.left,
-                  top: ee.top,
-                  width: ee.width,
-                  height: ee.height
+                  left: rr.left,
+                  top: rr.top,
+                  width: rr.width,
+                  height: rr.height
                 },
-                dpr: Be
+                dpr: pr
               }))
             };
-            Be();
-            const fe = new ResizeObserver(Be);
-            return fe.observe(Me), window.addEventListener("resize", Be), window.addEventListener("scroll", Be, !0), () => {
-              fe.disconnect(), window.removeEventListener("resize", Be), window.removeEventListener("scroll", Be, !0)
+            pr();
+            const sr = new ResizeObserver(pr);
+            return sr.observe(Lr), window.addEventListener("resize", pr), window.addEventListener("scroll", pr, !0), () => {
+              sr.disconnect(), window.removeEventListener("resize", pr), window.removeEventListener("scroll", pr, !0)
             }
-          }), [ee]), Me
-        }(Ke),
-        Oe = (0, Ee.useRef)(me);
-      Oe.current = me;
-      const Re = Fe(Me, me, Qe && Me.growOnClick ? ie : 1),
-        ue = function(ee, Me, Pe) {
-          const Be = Math.round((ee.left + ee.width / 2) * Pe - Me / 2),
-            fe = Math.round((ee.top + ee.height / 2) * Pe - Me / 2);
+          }), [rr]), Lr
+        }(Nr),
+        er = (0, Kr.useRef)(ar);
+      er.current = ar;
+      const Zr = kr(Lr, ar, br && Lr.growOnClick ? qr : 1),
+        vr = function(rr, Lr, tr) {
+          const pr = Math.round((rr.left + rr.width / 2) * tr - Lr / 2),
+            sr = Math.round((rr.top + rr.height / 2) * tr - Lr / 2);
           return {
-            x: Be / Pe - ee.left,
-            y: fe / Pe - ee.top
+            x: pr / tr - rr.left,
+            y: sr / tr - rr.top
           }
-        }(de, Re.cell, me),
-        Ze = (0, Ne.l)(Me.color),
-        Ie = (0, Ne.l)(Me.outlineColor),
-        ve = (0, Ee.useRef)(0);
-      (0, Ee.useLayoutEffect)((() => {
-        if (Ue) return Ue.current = ee => {
-          var Me;
-          ve.current = ee, null === (Me = Ke.current) || void 0 === Me || Me.querySelectorAll("[data-arm]").forEach((Me => {
-            Object.assign(Me.style, De(function(ee) {
+        }(Br, Zr.cell, ar),
+        wr = (0, Cr.k)(Lr.color),
+        gr = (0, Cr.k)(Lr.outlineColor),
+        fr = (0, Kr.useRef)(0);
+      (0, Kr.useLayoutEffect)((() => {
+        if (Rr) return Rr.current = rr => {
+          var Lr;
+          fr.current = rr, null === (Lr = Nr.current) || void 0 === Lr || Lr.querySelectorAll("[data-arm]").forEach((Lr => {
+            Object.assign(Lr.style, cr(function(rr) {
               return {
-                x: Number(ee.dataset.x),
-                y: Number(ee.dataset.y),
-                arm: ee.dataset.arm
+                x: Number(rr.dataset.x),
+                y: Number(rr.dataset.y),
+                arm: rr.dataset.arm
               }
-            }(Me), ee, Oe.current))
+            }(Lr), rr, er.current))
           }))
         }, () => {
-          Ue.current = null
+          Rr.current = null
         }
-      }), [Ue]);
-      const ne = null !== ge && void 0 !== ge ? ge : ve.current;
-      return (0, ke.jsx)("div", {
-        ref: Ke,
-        className: fe()("CrosshairShapes", {
-          CrosshairInPreview: Pe,
-          CrosshairInEditor: Be || Pe,
-          CrosshairSpreads: void 0 !== Ue
+      }), [Rr]);
+      const ur = null !== Sr && void 0 !== Sr ? Sr : fr.current;
+      return (0, yr.jsx)("div", {
+        ref: Nr,
+        className: sr()("CrosshairShapes", {
+          CrosshairInPreview: tr,
+          CrosshairInEditor: pr || tr,
+          CrosshairSpreads: void 0 !== Rr
         }),
-        children: (0, ke.jsx)("div", {
+        children: (0, yr.jsx)("div", {
           className: "CrosshairShapesOrigin",
           style: {
-            left: ue.x,
-            top: ue.y,
-            opacity: Me.opacity / 100
+            left: vr.x,
+            top: vr.y,
+            opacity: Lr.opacity / 100
           },
-          children: (0, ke.jsxs)("div", {
+          children: (0, yr.jsxs)("div", {
             className: "CrosshairShapesPress",
-            children: [Re.ringOutline && (0, ke.jsx)("div", {
+            children: [Zr.ringOutline && (0, yr.jsx)("div", {
               className: "CrosshairRing",
-              style: re(Re.ringOutline, me, Ie)
-            }), Re.outlines.map(((ee, Me) => (0, ke.jsx)("div", {
+              style: jr(Zr.ringOutline, ar, gr)
+            }), Zr.outlines.map(((rr, Lr) => (0, yr.jsx)("div", {
               className: "CrosshairPart",
-              ...be(ee),
-              style: Se(ee, ne, me, Ie)
-            }, `o${Me}`))), Re.ring && (0, ke.jsx)("div", {
+              ...lr(rr),
+              style: xr(rr, ur, ar, gr)
+            }, `o${Lr}`))), Zr.ring && (0, yr.jsx)("div", {
               className: "CrosshairRing",
-              style: re(Re.ring, me, Ze)
-            }), Re.fills.map(((ee, Me) => (0, ke.jsx)("div", {
+              style: jr(Zr.ring, ar, wr)
+            }), Zr.fills.map(((rr, Lr) => (0, yr.jsx)("div", {
               className: "CrosshairPart",
-              ...be(ee),
-              style: Se(ee, ne, me, Ze)
-            }, `f${Me}`)))]
+              ...lr(rr),
+              style: xr(rr, ur, ar, wr)
+            }, `f${Lr}`)))]
           })
         })
       })
     }
   },
-  36073: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Ue,
-      f: () => Oe,
-      i: () => me
+  35903: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Rr,
+      e: () => er,
+      i: () => ar
     });
-    var Be = Pe(36060);
-    const fe = "XH1-",
-      Ee = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
-      Ne = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
-      Qe = ["color", "outlineColor"],
-      Fe = 1 + 3 * Qe.length + Ne.length + 1,
-      ge = Math.ceil(8 * Fe / Math.log2(62)),
-      Ue = fe.length + ge;
+    var pr = tr(35892);
+    const sr = "XH1-",
+      Kr = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
+      Cr = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
+      br = ["color", "outlineColor"],
+      kr = 1 + 3 * br.length + Cr.length + 1,
+      Sr = Math.ceil(8 * kr / Math.log2(62)),
+      Rr = sr.length + Sr;
 
-    function Ke(ee) {
-      let Me = 90;
-      for (const Pe of ee) Me = 31 * Me + Pe & 255;
-      return Me
+    function Nr(rr) {
+      let Lr = 90;
+      for (const tr of rr) Lr = 31 * Lr + tr & 255;
+      return Lr
     }
-    const ke = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
-      ie = BigInt(ke.length);
+    const yr = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      qr = BigInt(yr.length);
 
-    function de(ee, Me) {
-      let Pe = 0n;
-      for (const fe of ee) {
-        const ee = ke.indexOf(fe);
-        if (ee < 0) return null;
-        Pe = Pe * ie + BigInt(ee)
+    function Br(rr, Lr) {
+      let tr = 0n;
+      for (const sr of rr) {
+        const rr = yr.indexOf(sr);
+        if (rr < 0) return null;
+        tr = tr * qr + BigInt(rr)
       }
-      if (Pe >> BigInt(8 * Me) !== 0n) return null;
-      const Be = [];
-      for (let fe = 0; fe < Me; fe++) Be.unshift(Number(0xffn & Pe)), Pe >>= 8n;
-      return Be
+      if (tr >> BigInt(8 * Lr) !== 0n) return null;
+      const pr = [];
+      for (let sr = 0; sr < Lr; sr++) pr.unshift(Number(0xffn & tr)), tr >>= 8n;
+      return pr
     }
 
-    function me(ee) {
-      let Me = "shapes" === ee.style ? 1 : 0;
-      Ee.forEach(((Pe, Be) => {
-        ee[Pe] && (Me |= 1 << Be + 1)
+    function ar(rr) {
+      let Lr = "shapes" === rr.style ? 1 : 0;
+      Kr.forEach(((tr, pr) => {
+        rr[tr] && (Lr |= 1 << pr + 1)
       }));
-      const Pe = [Me];
-      for (const fe of Qe) {
-        const Me = (0, Be.h)(fe, ee[fe]);
-        Pe.push(Me >> 16 & 255, Me >> 8 & 255, 255 & Me)
+      const tr = [Lr];
+      for (const sr of br) {
+        const Lr = (0, pr.g)(sr, rr[sr]);
+        tr.push(Lr >> 16 & 255, Lr >> 8 & 255, 255 & Lr)
       }
-      for (const fe of Ne) {
+      for (const sr of Cr) {
         const {
-          min: Me,
-          step: Ee
-        } = Be.c[fe];
-        Pe.push(Math.round(((0, Be.h)(fe, ee[fe]) - Me) / Ee))
+          min: Lr,
+          step: Kr
+        } = pr.b[sr];
+        tr.push(Math.round(((0, pr.g)(sr, rr[sr]) - Lr) / Kr))
       }
-      return Pe.push(Ke(Pe)), fe + function(ee, Me) {
-        let Pe = 0n;
-        for (const fe of ee) Pe = Pe << 8n | BigInt(fe);
-        let Be = "";
-        for (let fe = 0; fe < Me; fe++) Be = ke[Number(Pe % ie)] + Be, Pe /= ie;
-        return Be
-      }(Pe, ge)
+      return tr.push(Nr(tr)), sr + function(rr, Lr) {
+        let tr = 0n;
+        for (const sr of rr) tr = tr << 8n | BigInt(sr);
+        let pr = "";
+        for (let sr = 0; sr < Lr; sr++) pr = yr[Number(tr % qr)] + pr, tr /= qr;
+        return pr
+      }(tr, Sr)
     }
 
-    function Oe(ee) {
-      for (const Me of ee.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${ge}})`, "gi"))) {
-        const ee = Re(de(Me[1], Fe));
-        if (ee) return ee
+    function er(rr) {
+      for (const Lr of rr.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${Sr}})`, "gi"))) {
+        const rr = Zr(Br(Lr[1], kr));
+        if (rr) return rr
       }
       return null
     }
 
-    function Re(ee) {
-      if (!ee || ee.length !== Fe || Ke(ee.slice(0, -1)) !== ee[ee.length - 1]) return null;
-      const Me = ee[0],
-        Pe = {
-          ...Be.g,
-          style: 1 & Me ? "shapes" : "classic"
+    function Zr(rr) {
+      if (!rr || rr.length !== kr || Nr(rr.slice(0, -1)) !== rr[rr.length - 1]) return null;
+      const Lr = rr[0],
+        tr = {
+          ...pr.c,
+          style: 1 & Lr ? "shapes" : "classic"
         };
-      Ee.forEach(((ee, Be) => {
-        Pe[ee] = 0 !== (Me & 1 << Be + 1)
+      Kr.forEach(((rr, pr) => {
+        tr[rr] = 0 !== (Lr & 1 << pr + 1)
       }));
-      let fe = 1;
-      for (const Be of Qe) Pe[Be] = ee[fe] << 16 | ee[fe + 1] << 8 | ee[fe + 2], fe += 3;
-      for (const Ee of Ne) {
+      let sr = 1;
+      for (const pr of br) tr[pr] = rr[sr] << 16 | rr[sr + 1] << 8 | rr[sr + 2], sr += 3;
+      for (const Kr of Cr) {
         const {
-          min: Me,
-          step: Ne
-        } = Be.c[Ee];
-        Pe[Ee] = (0, Be.h)(Ee, Me + ee[fe] * Ne), fe++
+          min: Lr,
+          step: Cr
+        } = pr.b[Kr];
+        tr[Kr] = (0, pr.g)(Kr, Lr + rr[sr] * Cr), sr++
       }
-      return Pe
+      return tr
     }
   },
-  36060: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => Be,
-      g: () => fe,
-      h: () => Ee,
-      l: () => ge,
-      n: () => Fe,
-      o: () => Ue,
-      s: () => Qe,
-      t: () => Ne
+  35892: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => pr,
+      c: () => sr,
+      g: () => Kr,
+      k: () => Sr,
+      l: () => kr,
+      m: () => Rr,
+      q: () => br,
+      t: () => Cr
     });
-    const Be = {
+    const pr = {
         opacity: {
           min: 5,
           max: 100,
@@ -747,7 +747,7 @@ export const modules = {
           step: 1
         }
       },
-      fe = Object.freeze({
+      sr = Object.freeze({
         style: "classic",
         color: 16777215,
         opacity: 100,
@@ -768,687 +768,687 @@ export const modules = {
         forGuns: !1
       });
 
-    function Ee(ee, Me) {
-      var Pe;
+    function Kr(rr, Lr) {
+      var tr;
       const {
-        min: Ee,
-        max: Ne,
-        step: Qe
-      } = Be[ee];
-      if (!Number.isFinite(Me)) return fe[ee];
-      const Fe = (null !== (Pe = String(Qe).split(".")[1]) && void 0 !== Pe ? Pe : "").length,
-        ge = Number((Math.round(Me / Qe) * Qe).toFixed(Fe));
-      return Math.min(Ne, Math.max(Ee, ge))
+        min: Kr,
+        max: Cr,
+        step: br
+      } = pr[rr];
+      if (!Number.isFinite(Lr)) return sr[rr];
+      const kr = (null !== (tr = String(br).split(".")[1]) && void 0 !== tr ? tr : "").length,
+        Sr = Number((Math.round(Lr / br) * br).toFixed(kr));
+      return Math.min(Cr, Math.max(Kr, Sr))
     }
 
-    function Ne(ee, Me, Pe) {
-      const Be = "number" === typeof Pe ? Ee(Me, Pe) : Pe;
+    function Cr(rr, Lr, tr) {
+      const pr = "number" === typeof tr ? Kr(Lr, tr) : tr;
       return {
-        ...ee,
-        [Me]: Be
+        ...rr,
+        [Lr]: pr
       }
     }
 
-    function Qe(ee, Me) {
-      let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      return Object.keys(fe).every((Be => Pe.includes(Be) || ee[Be] === Me[Be]))
+    function br(rr, Lr) {
+      let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      return Object.keys(sr).every((pr => tr.includes(pr) || rr[pr] === Lr[pr]))
     }
 
-    function Fe(ee) {
-      return Qe(ee, fe)
+    function kr(rr) {
+      return br(rr, sr)
     }
 
-    function ge(ee) {
-      return `#${ee.toString(16).padStart(6,"0")}`
+    function Sr(rr) {
+      return `#${rr.toString(16).padStart(6,"0")}`
     }
 
-    function Ue(ee) {
-      const Me = /^#?([0-9a-f]{6})$/i.exec(ee.trim());
-      return Me ? parseInt(Me[1], 16) : null
+    function Rr(rr) {
+      const Lr = /^#?([0-9a-f]{6})$/i.exec(rr.trim());
+      return Lr ? parseInt(Lr[1], 16) : null
     }
   },
-  36078: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ke,
-      f: () => ke
+  35908: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Nr,
+      h: () => yr
     });
-    var Be = Pe(59),
-      fe = Pe(36),
-      Ee = Pe(36073),
-      Ne = Pe(36060);
-    const Qe = "crosshairCode";
-    let Fe = null;
-    const ge = new Set;
+    var pr = tr(72),
+      sr = tr(50),
+      Kr = tr(35903),
+      Cr = tr(35892);
+    const br = "crosshairCode";
+    let kr = null;
+    const Sr = new Set;
 
-    function Ue() {
-      if (null === Fe) {
-        var ee;
-        const Me = fe.k.getItem(Qe);
-        Fe = null !== (ee = "string" === typeof Me ? (0, Ee.f)(Me) : null) && void 0 !== ee ? ee : Ne.g
+    function Rr() {
+      if (null === kr) {
+        var rr;
+        const Lr = sr.h.getItem(br);
+        kr = null !== (rr = "string" === typeof Lr ? (0, Kr.e)(Lr) : null) && void 0 !== rr ? rr : Cr.c
       }
-      return Fe
+      return kr
     }
 
-    function Ke(ee) {
-      Fe = ee, (0, Ne.n)(ee) ? fe.k.removeItem(Qe) : fe.k.setItem(Qe, (0, Ee.i)(ee));
-      for (const Me of ge) Me()
+    function Nr(rr) {
+      kr = rr, (0, Cr.l)(rr) ? sr.h.removeItem(br) : sr.h.setItem(br, (0, Kr.i)(rr));
+      for (const Lr of Sr) Lr()
     }
 
-    function ke() {
-      const [ee, Me] = (0, Be.useState)(Ue);
-      return (0, Be.useEffect)((() => {
-        const ee = () => {
-          Me(Ue())
+    function yr() {
+      const [rr, Lr] = (0, pr.useState)(Rr);
+      return (0, pr.useEffect)((() => {
+        const rr = () => {
+          Lr(Rr())
         };
-        return ee(), Pe = ee, ge.add(Pe), () => {
-          ge.delete(Pe)
+        return rr(), tr = rr, Sr.add(tr), () => {
+          Sr.delete(tr)
         };
-        var Pe
-      }), []), ee
+        var tr
+      }), []), rr
     }
   },
-  10425: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => fe,
-      c: () => Ne
+  10378: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => sr,
+      c: () => Cr
     });
-    var Be = Pe(207);
-    class fe {
+    var pr = tr(183);
+    class sr {
       constructor() {
         this.marks = new Map, this.fromTap = !1
       }
-      mark(ee) {
-        let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        this.marks.has(ee) || this.marks.set(ee, Me)
+      mark(rr) {
+        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        this.marks.has(rr) || this.marks.set(rr, Lr)
       }
       marked() {
-        return Be.T.flatMap((ee => {
-          var Me;
-          const Pe = null !== (Me = this.marks.get(ee)) && void 0 !== Me ? Me : Ee.marks.get(ee);
-          return void 0 === Pe ? [] : [
-            [ee, Pe]
+        return pr.L.flatMap((rr => {
+          var Lr;
+          const tr = null !== (Lr = this.marks.get(rr)) && void 0 !== Lr ? Lr : Kr.marks.get(rr);
+          return void 0 === tr ? [] : [
+            [rr, tr]
           ]
         }))
       }
     }
-    const Ee = new fe;
+    const Kr = new sr;
 
-    function Ne(ee) {
-      Ee.mark(ee)
+    function Cr(rr) {
+      Kr.mark(rr)
     }
   },
-  39177: (ee, Me, Pe) => {
-    function Be(ee, Me, Pe, Be) {
-      return !(Pe && !ee.aimable) && (!Me || ee.gun && "head" !== Be)
+  38874: (rr, Lr, tr) => {
+    function pr(rr, Lr, tr, pr) {
+      return !(tr && !rr.aimable) && (!Lr || rr.gun && "head" !== pr)
     }
 
-    function fe(ee) {
-      return Math.max(.1 * ee, 1)
+    function sr(rr) {
+      return Math.max(.1 * rr, 1)
     }
 
-    function Ee(ee, Me) {
-      return !ee && Me
+    function Kr(rr, Lr) {
+      return !rr && Lr
     }
-    Pe.d(Me, {
-      e: () => Ee,
-      f: () => fe,
-      i: () => Be
+    tr.d(Lr, {
+      e: () => Kr,
+      h: () => sr,
+      l: () => pr
     })
   },
-  39180: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Qe,
-      g: () => Ne
+  38878: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => br,
+      f: () => Cr
     });
-    let Be = null;
-    const fe = {
+    let pr = null;
+    const sr = {
         crosshairAccuracy: [],
         turnDamageIndicators: [],
         turnSoundCues: []
       },
-      Ee = {
-        crosshairAccuracy: ee => {
-          const Me = fe.crosshairAccuracy.at(-1);
-          Me ? Me.hook(ee) : Be = ee
+      Kr = {
+        crosshairAccuracy: rr => {
+          const Lr = sr.crosshairAccuracy.at(-1);
+          Lr ? Lr.hook(rr) : pr = rr
         },
-        turnDamageIndicators: ee => {
-          var Me;
-          null === (Me = fe.turnDamageIndicators.at(-1)) || void 0 === Me || Me.hook(ee)
+        turnDamageIndicators: rr => {
+          var Lr;
+          null === (Lr = sr.turnDamageIndicators.at(-1)) || void 0 === Lr || Lr.hook(rr)
         },
-        turnSoundCues: ee => {
-          var Me;
-          null === (Me = fe.turnSoundCues.at(-1)) || void 0 === Me || Me.hook(ee)
+        turnSoundCues: rr => {
+          var Lr;
+          null === (Lr = sr.turnSoundCues.at(-1)) || void 0 === Lr || Lr.hook(rr)
         }
       };
 
-    function Ne(ee, Me) {
-      const Pe = {
-          hook: Me
+    function Cr(rr, Lr) {
+      const tr = {
+          hook: Lr
         },
-        Ne = fe[ee];
-      if (Ne.push(Pe), "crosshairAccuracy" === ee && null !== Be) {
-        const ee = Be;
-        Be = null, Ee.crosshairAccuracy(ee)
+        Cr = sr[rr];
+      if (Cr.push(tr), "crosshairAccuracy" === rr && null !== pr) {
+        const rr = pr;
+        pr = null, Kr.crosshairAccuracy(rr)
       }
       return () => {
-        const ee = Ne.indexOf(Pe); - 1 !== ee && Ne.splice(ee, 1)
+        const rr = Cr.indexOf(tr); - 1 !== rr && Cr.splice(rr, 1)
       }
     }
 
-    function Qe() {
-      return Ee
+    function br() {
+      return Kr
     }
   },
-  36055: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ee,
-      c: () => fe
+  35886: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Kr,
+      f: () => sr
     });
-    var Be = Pe(24);
+    var pr = tr(26);
 
-    function fe(ee, Me) {
-      return ee && !Me
+    function sr(rr, Lr) {
+      return rr && !Lr
     }
 
-    function Ee() {
-      return fe(Be.d.get("isTouchScreen"), Be.d.get("clientEscMenuOptions").touchActionButtons)
+    function Kr() {
+      return sr(pr.d.get("isTouchScreen"), pr.d.get("clientEscMenuOptions").touchActionButtons)
     }
   },
-  10155: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Ee,
-      f: () => fe
+  10141: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => Kr,
+      d: () => sr
     });
-    let Be = null;
-    const fe = function(ee) {
-        const Me = {
-          cycle: ee,
+    let pr = null;
+    const sr = function(rr) {
+        const Lr = {
+          cycle: rr,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Be = Me, () => {
-          Be === Me && (Be = null)
+        return pr = Lr, () => {
+          pr === Lr && (pr = null)
         }
       },
-      Ee = () => {
-        var ee;
-        return null !== (ee = Be) && void 0 !== ee && ee.canCycle() ? Be.cycle : null
+      Kr = () => {
+        var rr;
+        return null !== (rr = pr) && void 0 !== rr && rr.canCycle() ? pr.cycle : null
       }
   },
-  38867: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Ee,
-      h: () => ge,
-      i: () => Ne,
-      m: () => Qe
+  38581: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Kr,
+      e: () => Sr,
+      f: () => Cr,
+      i: () => br
     });
-    var Be = Pe(666),
-      fe = Pe(2595);
+    var pr = tr(674),
+      sr = tr(2600);
 
-    function Ee(ee) {
-      return ee === (0, fe.h)().OW ? (0, fe.h)().rW : ee
+    function Kr(rr) {
+      return rr === (0, sr.g)().BX ? (0, sr.g)().EX : rr
     }
 
-    function Ne(ee, Me) {
-      const Pe = Ee(Me);
-      return String(Pe) === String(ee.rW) ? ee.rW : Pe
+    function Cr(rr, Lr) {
+      const tr = Kr(Lr);
+      return String(tr) === String(rr.EX) ? rr.EX : tr
     }
 
-    function Qe(ee) {
-      return !(0, Be.M)(ee) && Ee(ee) === (0, fe.h)().rW
+    function br(rr) {
+      return !(0, pr.R)(rr) && Kr(rr) === (0, sr.g)().EX
     }
-    const Fe = "gravity";
+    const kr = "gravity";
 
-    function ge() {
-      return (0, fe.h)().physics[Fe][1]
+    function Sr() {
+      return (0, sr.g)().physics[kr][1]
     }
   },
-  38967: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      InGameUi: () => ve.d,
-      LobbyLeaderboard: () => we.e,
-      loadCharacterCustomisationUI: () => Je,
-      loadCharacterPreview: () => Xe,
-      loadGameAheadOfCode: () => oe,
-      matchmakeAndPlay: () => ye,
-      matchmakeForAhead: () => Qe.f,
-      setUpGame: () => le
+  38678: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      InGameUi: () => fr.e,
+      LobbyLeaderboard: () => Fr.b,
+      loadCharacterCustomisationUI: () => ir,
+      loadCharacterPreview: () => nr,
+      loadGameAheadOfCode: () => Yr,
+      matchmakeAndPlay: () => Wr,
+      matchmakeForAhead: () => br.e,
+      setUpGame: () => Dr
     });
-    var Be = Pe(1411),
-      fe = Pe(177),
-      Ee = Pe(24),
-      Ne = Pe(38973),
-      Qe = Pe(38980),
-      Fe = Pe(2293),
-      ge = Pe(39010);
+    var pr = tr(1387),
+      sr = tr(160),
+      Kr = tr(26),
+      Cr = tr(38682),
+      br = tr(38684),
+      kr = tr(2266),
+      Sr = tr(38701);
 
-    function Ue() {
-      return !1 !== Fe.e.get("canCustomiseChar")
+    function Rr() {
+      return !1 !== kr.e.get("canCustomiseChar")
     }
-    let Ke = !1;
-    var ke = Pe(1551),
-      ie = Pe(5693),
-      de = Pe(1415),
-      me = Pe(258),
-      Oe = Pe(5015),
-      Re = Pe(5685),
-      ue = Pe(10419);
+    let Nr = !1;
+    var yr = tr(1516),
+      qr = tr(5859),
+      Br = tr(1389),
+      ar = tr(258),
+      er = tr(5139),
+      Zr = tr(5850),
+      vr = tr(10376);
 
-    function Ze() {
-      return function(ee) {
-        var Me;
-        return !0 !== (null === ee || void 0 === ee ? void 0 : ee.saveData) && !/2g$/.test(null !== (Me = null === ee || void 0 === ee ? void 0 : ee.effectiveType) && void 0 !== Me ? Me : "")
+    function wr() {
+      return function(rr) {
+        var Lr;
+        return !0 !== (null === rr || void 0 === rr ? void 0 : rr.saveData) && !/2g$/.test(null !== (Lr = null === rr || void 0 === rr ? void 0 : rr.effectiveType) && void 0 !== Lr ? Lr : "")
       }(navigator.connection)
     }
 
-    function Se() {
+    function xr() {
       return {
-        joinStarted: Re.b,
-        language: de.e.get().getCurrentLanguageCode()
+        joinStarted: Zr.b,
+        language: Br.d.get().getCurrentLanguageCode()
       }
     }
 
-    function re() {
-      return new Promise((ee => {
-        (0, ie.v)(ee)
+    function jr() {
+      return new Promise((rr => {
+        (0, qr.y)(rr)
       }))
     }
 
-    function Ie() {
-      (0, Re.b)() || (0, ue.loadWasmPlayAhead)().catch((ee => {
-        console.warn("[bloxd-wasm-client] the play chunk did not load ahead of a join: the join loads it itself", ee)
+    function gr() {
+      (0, Zr.b)() || (0, vr.loadWasmPlayAhead)().catch((rr => {
+        console.warn("[bloxd-wasm-client] the play chunk did not load ahead of a join: the join loads it itself", rr)
       }))
     }
-    var De = Pe(4887),
-      be = Pe(910);
-    var ve = Pe(39021),
-      ne = Pe(318),
-      Ae = Pe(4505);
-    let ae = null;
+    var cr = tr(5004),
+      lr = tr(898);
+    var fr = tr(38713),
+      ur = tr(340),
+      Hr = tr(4617);
+    let Er = null;
 
-    function oe(ee, Me) {
-      (ae ??= (0, Ae.g)(ne.n).then((ee => !0 === ee), (() => !1)), ae).then((async Pe => {
-        if (!Pe || !Me()) return;
-        const Be = await (0, ue.loadWasmPlay)();
-        Me() && Be.loadGameAheadOfCode(ee, Me)
+    function Yr(rr, Lr) {
+      (Er ??= (0, Hr.g)(ur.l).then((rr => !0 === rr), (() => !1)), Er).then((async tr => {
+        if (!tr || !Lr()) return;
+        const pr = await (0, vr.loadWasmPlay)();
+        Lr() && pr.loadGameAheadOfCode(rr, Lr)
       })).catch((() => {}))
     }
-    var we = Pe(39475);
+    var Fr = tr(39189);
 
-    function Je() {
-      return Pe.e(244).then((() => Pe(54905)))
+    function ir() {
+      return tr.e(245).then((() => tr(54573)))
     }
 
-    function Xe() {
-      return Pe.e(625).then((() => Pe(54912)))
+    function nr() {
+      return tr.e(626).then((() => tr(54576)))
     }
-    async function le() {
+    async function Dr() {
       return await async function() {
-        if ((0, ie.g)()) {
-          if (Ze()) try {
-            await (0, ie.s)("wasm loads ahead");
-            const ee = await (0, ue.importClientLoad)();
-            await Promise.race([ee.startLoadAheadOfJoin(Se()), re()]), await (0, ie.s)("wasm previews");
+        if ((0, qr.f)()) {
+          if (wr()) try {
+            await (0, qr.u)("wasm loads ahead");
+            const rr = await (0, vr.importClientLoad)();
+            await Promise.race([rr.startLoadAheadOfJoin(xr()), jr()]), await (0, qr.u)("wasm previews");
             const {
-              pagePreviews: Me
-            } = await Promise.all([Pe.e(177), Pe.e(95), Pe.e(236), Pe.e(256), Pe.e(160), Pe.e(159), Pe.e(98), Pe.e(97), Pe.e(235), Pe.e(53), Pe.e(258), Pe.e(76)]).then((() => Pe(54928)));
-            Me().prefetch((0, ie.g)() ? ie.s : void 0)
-          } catch (ee) {
-            console.warn("[bloxd-wasm-client] the previews' loads ahead of need did not start: the open loads them itself", ee)
+              pagePreviews: Lr
+            } = await Promise.all([tr.e(177), tr.e(95), tr.e(236), tr.e(257), tr.e(160), tr.e(159), tr.e(98), tr.e(97), tr.e(235), tr.e(53), tr.e(259), tr.e(76)]).then((() => tr(54585)));
+            Lr().prefetch((0, qr.f)() ? qr.u : void 0)
+          } catch (rr) {
+            console.warn("[bloxd-wasm-client] the previews' loads ahead of need did not start: the open loads them itself", rr)
           }
-          await re()
+          await jr()
         }
-      }(), (0, ue.loadWasmPreviews)()
+      }(), (0, vr.loadWasmPreviews)()
     }
-    Ke || (Ke = !0, document.addEventListener("keydown", (ee => {
-      (0, ge.d)(ee, Ue)
-    }))), Ze() && (0, Oe.d)((() => {
-      (0, Re.b)() || (0, ue.importClientLoad)().then((async ee => {
-        if ((0, Re.b)()) return;
-        const Me = ee.startLoadAheadOfJoin(Se());
-        (0, me.b)((() => {
-          (0, Re.b)() || ee.probeWebgl2AheadOfJoin()
-        })), await Me, (0, me.b)(Ie)
-      }), (ee => {
-        console.warn("[bloxd-wasm-client] the loads ahead of a join did not start: the join loads the client itself", ee)
+    Nr || (Nr = !0, document.addEventListener("keydown", (rr => {
+      (0, Sr.c)(rr, Rr)
+    }))), wr() && (0, er.f)((() => {
+      (0, Zr.b)() || (0, vr.importClientLoad)().then((async rr => {
+        if ((0, Zr.b)()) return;
+        const Lr = rr.startLoadAheadOfJoin(xr());
+        (0, ar.b)((() => {
+          (0, Zr.b)() || rr.probeWebgl2AheadOfJoin()
+        })), await Lr, (0, ar.b)(gr)
+      }), (rr => {
+        console.warn("[bloxd-wasm-client] the loads ahead of a join did not start: the join loads the client itself", rr)
       }))
     }));
-    const Ge = Ee.d.get("router");
-    null === Ge ? console.warn("[bloxd-wasm-client] no router as the matchmaking chunk loads: the join's loads start with the join") : function ee(Me) {
-      if ((0, be.h)(Me.state.location.pathname)) return void(0, ue.loadWasmPlay)().catch((() => {}));
-      const Pe = Me.subscribe((Be => {
-        (0, be.h)(Be.location.pathname) && (Pe(), (0, De.e)().then((() => {
-          ee(Me)
+    const Tr = Kr.d.get("router");
+    null === Tr ? console.warn("[bloxd-wasm-client] no router as the matchmaking chunk loads: the join's loads start with the join") : function rr(Lr) {
+      if ((0, lr.f)(Lr.state.location.pathname)) return void(0, vr.loadWasmPlay)().catch((() => {}));
+      const tr = Lr.subscribe((pr => {
+        (0, lr.f)(pr.location.pathname) && (tr(), (0, cr.e)().then((() => {
+          rr(Lr)
         })))
       }))
-    }(Ge), (0, Ne.e)();
-    const Ve = (0, Qe.c)((async function(ee, Me) {
+    }(Tr), (0, Cr.c)();
+    const Jr = (0, br.b)((async function(rr, Lr) {
       let {
-        place: Pe,
-        userContext: Ee,
-        direct: Ne,
-        matchedAt: Qe,
-        rematch: Fe
-      } = ee;
-      const ge = Ne ? 1 / 0 : Qe;
-      let Ue;
+        place: tr,
+        userContext: Kr,
+        direct: Cr,
+        matchedAt: br,
+        rematch: kr
+      } = rr;
+      const Sr = Cr ? 1 / 0 : br;
+      let Rr;
       try {
-        Ue = await (0, ue.loadWasmPlay)()
-      } catch (Ke) {
-        return console.error("The wasm client did not load:", Ke), (0, ke.q)({
+        Rr = await (0, vr.loadWasmPlay)()
+      } catch (Nr) {
+        return console.error("The wasm client did not load:", Nr), (0, yr.o)({
           websocketUrl: null
-        }), Be.e.errorWithCode(String(Ke), fe.m.CONNECT_TO_GAME_SERVER, {
-          error: Ke,
-          severity: Me.aborted ? "low" : "medium",
-          Le: Me.aborted
+        }), pr.b.errorWithCode(String(Nr), sr.n.CONNECT_TO_GAME_SERVER, {
+          error: Nr,
+          severity: Lr.aborted ? "low" : "medium",
+          Dr: Lr.aborted
         })
       }
-      return Ue.playWasmGame({
-        userContext: Ee,
-        place: Pe,
-        matchedAt: ge,
-        rematch: Fe
-      }, Me)
+      return Rr.playWasmGame({
+        userContext: Kr,
+        place: tr,
+        matchedAt: Sr,
+        rematch: kr
+      }, Lr)
     }));
 
-    function ye() {
-      return (0, ue.loadWasmPlay)().catch((() => {})), Ve(...arguments)
+    function Wr() {
+      return (0, vr.loadWasmPlay)().catch((() => {})), Jr(...arguments)
     }
   },
-  10419: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      importClientLoad: () => Ke,
-      loadWasmPlay: () => de,
-      loadWasmPlayAhead: () => me,
-      loadWasmPreviews: () => Oe
+  10376: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      importClientLoad: () => Nr,
+      loadWasmPlay: () => Br,
+      loadWasmPlayAhead: () => ar,
+      loadWasmPreviews: () => er
     });
-    var Be = Pe(4601),
-      fe = Pe(3206),
-      Ee = Pe(2518),
-      Ne = Pe(5659),
-      Qe = Pe(4969),
-      Fe = Pe(5685),
-      ge = Pe(10425);
-    let Ue = null;
+    var pr = tr(4712),
+      sr = tr(3247),
+      Kr = tr(2520),
+      Cr = tr(5829),
+      br = tr(5098),
+      kr = tr(5850),
+      Sr = tr(10378);
+    let Rr = null;
 
-    function Ke() {
-      return Promise.all([Pe.e(95), Pe.e(112), Pe.e(138), Pe.e(256), Pe.e(160), Pe.e(159), Pe.e(261), Pe.e(75)]).then((() => Pe(43647)))
+    function Nr() {
+      return Promise.all([tr.e(95), tr.e(112), tr.e(138), tr.e(257), tr.e(160), tr.e(159), tr.e(262), tr.e(75)]).then((() => tr(43440)))
     }
 
-    function ke() {
-      return Promise.all([Pe.e(92), Pe.e(95), Pe.e(112), Pe.e(138), Pe.e(256), Pe.e(160), Pe.e(159), Pe.e(235), Pe.e(187), Pe.e(258), Pe.e(110), Pe.e(245), Pe.e(261), Pe.e(80)]).then((() => Pe(43680)))
+    function yr() {
+      return Promise.all([tr.e(92), tr.e(95), tr.e(112), tr.e(138), tr.e(257), tr.e(160), tr.e(159), tr.e(235), tr.e(187), tr.e(259), tr.e(110), tr.e(246), tr.e(262), tr.e(80)]).then((() => tr(43469)))
     }
 
-    function ie() {
-      Promise.all([Pe.e(89), Pe.e(93), Pe.e(90), Pe.e(91), Pe.e(92), Pe.e(112), Pe.e(109), Pe.e(319), Pe.e(222), Pe.e(292), Pe.e(259), Pe.e(245), Pe.e(58)]).then((() => Pe(43820))).catch((() => {}))
+    function qr() {
+      Promise.all([tr.e(89), tr.e(93), tr.e(90), tr.e(91), tr.e(92), tr.e(112), tr.e(109), tr.e(320), tr.e(222), tr.e(293), tr.e(260), tr.e(246), tr.e(58)]).then((() => tr(43611))).catch((() => {}))
     }
 
-    function de() {
-      return Ne.d.cancelDownloadForJoin(), (0, Qe.d)(), (0, fe.f)(), (0, Fe.f)(), (0, Ee.g)(), ie(), Ke().then((ee => {
+    function Br() {
+      return Cr.d.cancelDownloadForJoin(), (0, br.c)(), (0, sr.f)(), (0, kr.f)(), (0, Kr.g)(), qr(), Nr().then((rr => {
         let {
-          startJoinLoad: Me
-        } = ee;
-        Me()
-      }), (() => {})), Ue ??= ke().then((ee => ((0, ge.c)("phase_chunk"), ee.startWasmPlay(), (0, ge.c)("phase_start"), ee.followPageUiPack((ee => {
-        Be.e.showGamePack(ee)
-      })), ee)), (ee => {
-        throw Ue = null, ee
-      })), Ue
+          startJoinLoad: Lr
+        } = rr;
+        Lr()
+      }), (() => {})), Rr ??= yr().then((rr => ((0, Sr.c)("phase_chunk"), rr.startWasmPlay(), (0, Sr.c)("phase_start"), rr.followPageUiPack((rr => {
+        pr.c.showGamePack(rr)
+      })), rr)), (rr => {
+        throw Rr = null, rr
+      })), Rr
     }
 
-    function me() {
-      return ie(), Pe.e(131).then((() => Pe(43853))).catch((() => {})), ke().then((() => {
-        (0, ge.c)("phase_chunk")
+    function ar() {
+      return qr(), tr.e(131).then((() => tr(43646))).catch((() => {})), yr().then((() => {
+        (0, Sr.c)("phase_chunk")
       }))
     }
 
-    function Oe() {
-      return ke().then((ee => {
-        ee.startWasmPreviews(), ee.prefetchWasmPreviews()
+    function er() {
+      return yr().then((rr => {
+        rr.startWasmPreviews(), rr.prefetchWasmPreviews()
       }))
     }
   },
-  38992: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => ke,
-      f: () => Ue,
-      h: () => ie,
-      k: () => Ke
+  38690: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => yr,
+      f: () => Rr,
+      h: () => qr,
+      i: () => Nr
     });
-    var Be = Pe(349),
-      fe = Pe(704),
-      Ee = Pe(719),
-      Ne = Pe(36);
-    const Qe = {
+    var pr = tr(388),
+      sr = tr(708),
+      Kr = tr(719),
+      Cr = tr(50);
+    const br = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      Fe = "playSessionGameNameWithVariation",
-      ge = "wasMatchmakePlayer";
+      kr = "playSessionGameNameWithVariation",
+      Sr = "wasMatchmakePlayer";
 
-    function Ue() {
-      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ne.l;
-      (0, Ee.f)(ee, Qe)
+    function Rr() {
+      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Cr.l;
+      (0, Kr.m)(rr, br)
     }
 
-    function Ke() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ne.l).setItem(ge, !0)
+    function Nr() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Cr.l).setItem(Sr, !0)
     }
 
-    function ke() {
-      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ne.l;
-      return (0, Ee.c)(ee, Qe)
+    function yr() {
+      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Cr.l;
+      return (0, Kr.e)(rr, br)
     }
 
-    function ie(ee) {
-      let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ne.l;
-      const Pe = (0, Ee.c)(Me, Qe),
-        Ue = function(ee) {
-          const Me = ee.getItem(Fe);
-          return "string" !== typeof Me ? null : Me
-        }(Me),
-        Ke = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ne.l).getItem(ge)
-        }(Me);
-      let ke;
-      return ke = null !== Pe && null !== Ue && (0, Ee.d)(Me, Qe) && function(ee, Me, Pe) {
-          const fe = (0, Be.Sb)(ee),
-            Ee = (0, Be.Sb)(Me),
-            Ne = (0, Be.Mb)(ee),
-            Qe = (0, Be.Mb)(Me);
-          return !(fe !== Ee || !Pe) || fe === Ee && Ne === Qe
-        }(Ue, ee, Ke) ? Pe : (0, fe.d)(), (0, Ee.h)(Me, Qe, ke), Me.setItem(Fe, ee),
+    function qr(rr) {
+      let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Cr.l;
+      const tr = (0, Kr.e)(Lr, br),
+        Rr = function(rr) {
+          const Lr = rr.getItem(kr);
+          return "string" !== typeof Lr ? null : Lr
+        }(Lr),
+        Nr = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Cr.l).getItem(Sr)
+        }(Lr);
+      let yr;
+      return yr = null !== tr && null !== Rr && (0, Kr.i)(Lr, br) && function(rr, Lr, tr) {
+          const sr = (0, pr.ic)(rr),
+            Kr = (0, pr.ic)(Lr),
+            Cr = (0, pr.dc)(rr),
+            br = (0, pr.dc)(Lr);
+          return !(sr !== Kr || !tr) || sr === Kr && Cr === br
+        }(Rr, rr, Nr) ? tr : (0, sr.h)(), (0, Kr.n)(Lr, br, yr), Lr.setItem(kr, rr),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ne.l).removeItem(ge)
-        }(Me), ke
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Cr.l).removeItem(Sr)
+        }(Lr), yr
     }
   },
-  38984: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ie,
-      f: () => De
+  38686: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => gr,
+      e: () => cr
     });
-    var Be = Pe(1211),
-      fe = Pe(228),
-      Ee = Pe(347),
-      Ne = Pe(669),
-      Qe = Pe(3112),
-      Fe = Pe(349),
-      ge = Pe(1218),
-      Ue = Pe(696),
-      Ke = Pe(740),
-      ke = Pe(5509),
-      ie = Pe(105),
-      de = Pe(151),
-      me = Pe(2034),
-      Oe = Pe(126),
-      Re = Pe(38992),
-      ue = Pe(36),
-      Ze = Pe(712),
-      Se = Pe(675),
-      re = Pe(38601);
+    var pr = tr(1190),
+      sr = tr(205),
+      Kr = tr(384),
+      Cr = tr(677),
+      br = tr(3169),
+      kr = tr(388),
+      Sr = tr(1194),
+      Rr = tr(693),
+      Nr = tr(733),
+      yr = tr(5653),
+      qr = tr(107),
+      Br = tr(144),
+      ar = tr(1995),
+      er = tr(122),
+      Zr = tr(38690),
+      vr = tr(50),
+      wr = tr(713),
+      xr = tr(679),
+      jr = tr(38308);
 
-    function Ie() {
-      var ee, Me;
-      return [...null !== (ee = navigator.languages) && void 0 !== ee ? ee : [null !== (Me = navigator.language) && void 0 !== Me ? Me : "none"], "en-Gb"]
+    function gr() {
+      var rr, Lr;
+      return [...null !== (rr = navigator.languages) && void 0 !== rr ? rr : [null !== (Lr = navigator.language) && void 0 !== Lr ? Lr : "none"], "en-Gb"]
     }
 
-    function De(ee, Me, Pe, De, be) {
-      const ve = (0, Be.m)(Me) ? (0, Be.s)(Me) : null,
-        ne = ee.isLoggedIn() && void 0 !== (0, fe.c)(Ee.o, de.siteUsed) ? (0, Se.f)() : null,
-        Ae = {
-          cookies: (0, me.getAllCookiesForGameNameWithVariation)(Me),
-          isMobile: (0, ie.isMobile)(),
-          isUsingCustomGameTexturePack: null !== ve && be(ve),
+    function cr(rr, Lr, tr, cr, lr) {
+      const fr = (0, pr.g)(Lr) ? (0, pr.m)(Lr) : null,
+        ur = rr.isLoggedIn() && void 0 !== (0, sr.c)(Kr.q, Br.siteUsed) ? (0, xr.e)() : null,
+        Hr = {
+          cookies: (0, ar.getAllCookiesForGameNameWithVariation)(Lr),
+          isMobile: (0, qr.isMobile)(),
+          isUsingCustomGameTexturePack: null !== fr && lr(fr),
           generalCookies: {
-            joinDiscord: !!ue.k.getItem("DiscordPressed"),
-            newGo: ke.e,
-            ...ee.getMetricsCookies(),
-            trafficCode: De,
-            compliance: ie.compliance
+            joinDiscord: !!vr.h.getItem("DiscordPressed"),
+            newGo: yr.e,
+            ...rr.getMetricsCookies(),
+            trafficCode: cr,
+            compliance: qr.compliance
           },
           browserInfo: {
             ua: window.navigator.userAgent,
-            name: (0, ie.getBrowserName)(),
-            version: (0, ie.getBrowserVersion)(),
+            name: (0, qr.getBrowserName)(),
+            version: (0, qr.getBrowserVersion)(),
             platform: navigator.platform,
-            platformType: (0, ie.getPlatformType)(),
-            deviceType: (0, Oe.b)()
+            platformType: (0, qr.getPlatformType)(),
+            deviceType: (0, er.c)()
           },
-          isLoggedIn: ee.isLoggedIn(),
-          lobbyName: Pe,
-          languages: Ie(),
-          version: Ne.d,
-          siteUsed: de.siteUsed,
-          subsiteUsed: de.subsiteUsed,
-          playSessionId: (0, Re.h)(Me),
-          visitSessionId: (0, Ze.getVisitSessionId)(),
-          clientReason: Ue.v.reason,
-          budgetBasis: (0, re.f)(),
-          utcOffsetMinutes: (0, Qe.j)(),
-          ...null !== Ke.o && {
-            diagClaim: Ke.o.claimId
+          isLoggedIn: rr.isLoggedIn(),
+          lobbyName: tr,
+          languages: gr(),
+          version: Cr.c,
+          siteUsed: Br.siteUsed,
+          subsiteUsed: Br.subsiteUsed,
+          playSessionId: (0, Zr.h)(Lr),
+          visitSessionId: (0, wr.getVisitSessionId)(),
+          clientReason: Rr.v.reason,
+          budgetBasis: (0, jr.h)(),
+          utcOffsetMinutes: (0, br.j)(),
+          ...null !== Nr.w && {
+            diagClaim: Nr.w.claimId
           },
-          ...null !== ne && {
-            webGpuLoss: ne
+          ...null !== ur && {
+            webGpuLoss: ur
           }
         };
-      return null !== ve && (0, Fe.Fc)(ve) ? (Ae.lobbyName = (0, Be.i)(ve, (0, Be.p)(Me), Pe), {
-        roomName: `classic_${ge.f}`,
-        joinOptions: Ae
+      return null !== fr && (0, kr.ad)(fr) ? (Hr.lobbyName = (0, pr.e)(fr, (0, pr.j)(Lr), tr), {
+        roomName: `classic_${Sr.d}`,
+        joinOptions: Hr
       }) : {
-        roomName: Me,
-        joinOptions: Ae
+        roomName: Lr,
+        joinOptions: Hr
       }
     }
   },
-  38853: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => ve
+  38562: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => fr
     });
-    var Be = Pe(38855),
-      fe = Pe(219),
-      Ee = Pe(6016),
-      Ne = Pe(38859),
-      Qe = Pe(38862),
-      Fe = Pe(38921),
-      ge = Pe(38867),
-      Ue = Pe(359),
-      Ke = Pe.n(Ue),
-      ke = Pe(2595),
-      ie = Pe(38919),
-      de = Pe(26),
-      me = Pe(24),
-      Oe = Pe(38875),
-      Re = Pe(38883),
-      ue = Pe(38885),
-      Ze = Pe(38894),
-      Se = Pe(38903),
-      re = Pe(38910);
-    const Ie = new Set(["note"]);
-    const De = {
-      stop: () => De,
-      fade: () => De,
-      rate: () => De,
+    var pr = tr(38565),
+      sr = tr(192),
+      Kr = tr(6136),
+      Cr = tr(38573),
+      br = tr(38575),
+      kr = tr(38640),
+      Sr = tr(38581),
+      Rr = tr(397),
+      Nr = tr.n(Rr),
+      yr = tr(2600),
+      qr = tr(38635),
+      Br = tr(33),
+      ar = tr(26),
+      er = tr(38589),
+      Zr = tr(38596),
+      vr = tr(38603),
+      wr = tr(38612),
+      xr = tr(38625),
+      jr = tr(38629);
+    const gr = new Set(["note"]);
+    const cr = {
+      stop: () => cr,
+      fade: () => cr,
+      rate: () => cr,
       stopsAtOnce: () => !1,
       isAlive: () => !1,
       getDurationMs: () => 0,
       getVolume: () => 0,
       getRelativeVolume: () => 0,
-      setRelativeVolume: () => De,
-      setPannerAttr: () => De,
-      setPosition: () => De
+      setRelativeVolume: () => cr,
+      setPannerAttr: () => cr,
+      setPosition: () => cr
     };
-    class be {
-      constructor(ee) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new Fe.j, this._howl = (0, Qe.countDecodesAs)(new Ee.Howl({
-          src: [...(0, Be.y)(ee).src],
+    class lr {
+      constructor(rr) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new kr.k, this._howl = (0, br.countDecodesAs)(new Kr.Howl({
+          src: [...(0, pr.x)(rr).src],
           pool: 15
         }), "sound"), this._howl.once("loaderror", (() => {
           this._loadFailed = !0
         }))
       }
       play() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const Me = this._howl.play(Ne.b);
-        ee && this._howl.loop(!0, Me);
-        let Pe = 1;
-        this._howl.volume(this._volumeMultiplier.getTotalMultipliedVal(), Me);
-        const Be = {
+        let rr = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const Lr = this._howl.play(Cr.c);
+        rr && this._howl.loop(!0, Lr);
+        let tr = 1;
+        this._howl.volume(this._volumeMultiplier.getTotalMultipliedVal(), Lr);
+        const pr = {
           stop: () => {
-            var ee;
-            return null === (ee = this.liveHowl()) || void 0 === ee || ee.stop(Me), Be
+            var rr;
+            return null === (rr = this.liveHowl()) || void 0 === rr || rr.stop(Lr), pr
           },
-          fade: (ee, Pe, fe) => {
-            var Ee;
-            return null === (Ee = this.liveHowl()) || void 0 === Ee || Ee.fade(ee, Pe, fe, Me), Be
+          fade: (rr, tr, sr) => {
+            var Kr;
+            return null === (Kr = this.liveHowl()) || void 0 === Kr || Kr.fade(rr, tr, sr, Lr), pr
           },
-          rate: ee => {
-            var Pe;
-            return null === (Pe = this.liveHowl()) || void 0 === Pe || Pe.rate(ee, Me), Be
+          rate: rr => {
+            var tr;
+            return null === (tr = this.liveHowl()) || void 0 === tr || tr.rate(rr, Lr), pr
           },
-          stopsAtOnce: () => this._howl.playing(Me) && !this._howl._playLock,
+          stopsAtOnce: () => this._howl.playing(Lr) && !this._howl._playLock,
           isAlive: () => {
-            const ee = this._howl._soundById(Me);
-            return !this._loadFailed && !!ee && !ee._ended
+            const rr = this._howl._soundById(Lr);
+            return !this._loadFailed && !!rr && !rr._ended
           },
-          getDurationMs: () => this._howl._soundById(Me) ? 1e3 * this._howl.duration(Me) / this._howl.rate(Me) : 0,
-          getVolume: () => Pe * this._volumeMultiplier.getTotalMultipliedVal(),
-          getRelativeVolume: () => Pe,
-          setRelativeVolume: ee => {
-            var fe;
-            if (ee > 1) throw new Error("Volume should be <= 1");
-            return Pe = me.d.get("soundOnFromAd") ? ee : 0, null === (fe = this.liveHowl()) || void 0 === fe || fe.volume(Math.min(1, Pe * this._volumeMultiplier.getTotalMultipliedVal()), Me), Be
+          getDurationMs: () => this._howl._soundById(Lr) ? 1e3 * this._howl.duration(Lr) / this._howl.rate(Lr) : 0,
+          getVolume: () => tr * this._volumeMultiplier.getTotalMultipliedVal(),
+          getRelativeVolume: () => tr,
+          setRelativeVolume: rr => {
+            var sr;
+            if (rr > 1) throw new Error("Volume should be <= 1");
+            return tr = ar.d.get("soundOnFromAd") ? rr : 0, null === (sr = this.liveHowl()) || void 0 === sr || sr.volume(Math.min(1, tr * this._volumeMultiplier.getTotalMultipliedVal()), Lr), pr
           },
-          setPannerAttr: ee => {
+          setPannerAttr: rr => {
             let {
-              coneInnerAngle: Pe,
-              coneOuterAngle: fe = 360,
-              coneOuterGain: Ee,
-              distanceModel: Ne,
-              maxDistance: Qe,
-              panningModel: Fe,
-              refDistance: ge,
-              rolloffFactor: Ue
-            } = ee;
+              coneInnerAngle: tr,
+              coneOuterAngle: sr = 360,
+              coneOuterGain: Kr,
+              distanceModel: Cr,
+              maxDistance: br,
+              panningModel: kr,
+              refDistance: Sr,
+              rolloffFactor: Rr
+            } = rr;
             return this._setPannerAttr({
-              id: Me,
-              coneInnerAngle: Pe,
-              coneOuterAngle: fe,
-              coneOuterGain: Ee,
-              distanceModel: Ne,
-              maxDistance: Qe,
-              panningModel: Fe,
-              refDistance: ge,
-              rolloffFactor: Ue
-            }), Be
+              id: Lr,
+              coneInnerAngle: tr,
+              coneOuterAngle: sr,
+              coneOuterGain: Kr,
+              distanceModel: Cr,
+              maxDistance: br,
+              panningModel: kr,
+              refDistance: Sr,
+              rolloffFactor: Rr
+            }), pr
           },
-          setPosition: ee => {
-            var Pe;
-            return null === (Pe = this.liveHowl()) || void 0 === Pe || Pe.pos(ee[2], ee[1], ee[0], Me), Be
+          setPosition: rr => {
+            var tr;
+            return null === (tr = this.liveHowl()) || void 0 === tr || tr.pos(rr[2], rr[1], rr[0], Lr), pr
           }
         };
-        return Be
+        return pr
       }
       liveHowl() {
         return this._unloaded ? null : this._howl
@@ -1457,198 +1457,198 @@ export const modules = {
         return "loaded" === this._howl.state()
       }
       unloadOnceIdle() {
-        (0, Ne.c)(this._howl, (() => {
+        (0, Cr.d)(this._howl, (() => {
           this._unloaded = !0
         }))
       }
-      setGlobalVolume(ee) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", ee), this._howl.volume(ee)
+      setGlobalVolume(rr) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", rr), this._howl.volume(rr)
       }
-      _setPannerAttr(ee) {
+      _setPannerAttr(rr) {
         let {
-          id: Me,
-          coneInnerAngle: Pe = 360,
-          coneOuterAngle: Be = 360,
-          coneOuterGain: fe = 0,
-          distanceModel: Ee = "inverse",
-          maxDistance: Ne = 1e3,
-          panningModel: Qe = "HRTF",
-          refDistance: Fe = ie.h,
-          rolloffFactor: ge = 1
-        } = ee;
-        const Ue = this.liveHowl();
-        if (null === Ue) return;
-        Ue.pannerAttr({
-          coneOuterAngle: Be
-        }, Me);
-        const Ke = {
-          coneInnerAngle: Pe,
-          coneOuterAngle: Be,
-          coneOuterGain: fe,
-          distanceModel: Ee,
-          maxDistance: Ne,
-          panningModel: Qe,
-          refDistance: Fe,
-          rolloffFactor: ge
+          id: Lr,
+          coneInnerAngle: tr = 360,
+          coneOuterAngle: pr = 360,
+          coneOuterGain: sr = 0,
+          distanceModel: Kr = "inverse",
+          maxDistance: Cr = 1e3,
+          panningModel: br = "HRTF",
+          refDistance: kr = qr.g,
+          rolloffFactor: Sr = 1
+        } = rr;
+        const Rr = this.liveHowl();
+        if (null === Rr) return;
+        Rr.pannerAttr({
+          coneOuterAngle: pr
+        }, Lr);
+        const Nr = {
+          coneInnerAngle: tr,
+          coneOuterAngle: pr,
+          coneOuterGain: sr,
+          distanceModel: Kr,
+          maxDistance: Cr,
+          panningModel: br,
+          refDistance: kr,
+          rolloffFactor: Sr
         };
-        Ue.pannerAttr(Ke, Me)
+        Rr.pannerAttr(Nr, Lr)
       }
     }
-    const ve = new class {
+    const fr = new class {
       constructor() {
-        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new Oe.d, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, de.i.subscribe("appManagerUpdated|soundVolume", (ee => {
-          const Me = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
-          for (const Pe of Me) Pe.setGlobalVolume(ee)
+        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new er.b, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, Br.l.subscribe("appManagerUpdated|soundVolume", (rr => {
+          const Lr = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
+          for (const tr of Lr) tr.setGlobalVolume(rr)
         }))
       }
-      play(ee, Me) {
-        var Pe;
-        let Ee, Ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (Pe = (0, ke.h)()) || void 0 === Pe ? void 0 : Pe.rW,
-          Qe = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ie.g,
-          Fe = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : ie.h,
-          Ue = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        var de;
-        (0, ke.h)() ? Ee = !!Array.isArray(Ne) || (0, ge.e)(Ne) !== (null === (de = (0, ke.h)()) || void 0 === de ? void 0 : de.rW): Ee = !1;
-        const me = (0, Be.i)(ee),
-          Re = this.loadSound(Ee ? this.spatialSounds : this.stereoSounds, ee);
-        if (!Ee) {
-          const ee = Re.play(Ue);
-          return ee.setRelativeVolume(Me), ee
+      play(rr, Lr) {
+        var tr;
+        let Kr, Cr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (tr = (0, yr.g)()) || void 0 === tr ? void 0 : tr.EX,
+          br = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : qr.f,
+          kr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : qr.g,
+          Rr = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        var Br;
+        (0, yr.g)() ? Kr = !!Array.isArray(Cr) || (0, Sr.d)(Cr) !== (null === (Br = (0, yr.g)()) || void 0 === Br ? void 0 : Br.EX): Kr = !1;
+        const ar = (0, pr.l)(rr),
+          Zr = this.loadSound(Kr ? this.spatialSounds : this.stereoSounds, rr);
+        if (!Kr) {
+          const rr = Zr.play(Rr);
+          return rr.setRelativeVolume(Lr), rr
         }
-        const ue = (0, ke.h)(),
-          Ze = Array.isArray(Ne) ? Ne : ue.KJ.pI(Ne),
-          Se = ue.KJ.pI(ue.rW);
-        if (!Ze || Ke().sqrDist(Ze, Se) > Qe * Qe) return De;
-        let be;
-        if (!Ue) {
+        const vr = (0, yr.g)(),
+          wr = Array.isArray(Cr) ? Cr : vr.vY.ZH(Cr),
+          xr = vr.vY.ZH(vr.EX);
+        if (!wr || Nr().sqrDist(wr, xr) > br * br) return cr;
+        let lr;
+        if (!Rr) {
           if (!this.spatialVoices.admit({
-              group: Ie.has(me) ? null : (0, Oe.j)(ee),
-              loudness: (0, Oe.f)(Me, Ke().KQ(Ze, Se), Fe),
+              group: gr.has(ar) ? null : (0, er.d)(rr),
+              loudness: (0, er.c)(Lr, Nr().gb(wr, xr), kr),
               startMs: performance.now(),
               getDurationMs: () => {
-                var ee, Me;
-                return null !== (ee = null === (Me = be) || void 0 === Me ? void 0 : Me.getDurationMs()) && void 0 !== ee ? ee : 0
+                var rr, Lr;
+                return null !== (rr = null === (Lr = lr) || void 0 === Lr ? void 0 : Lr.getDurationMs()) && void 0 !== rr ? rr : 0
               },
               isAlive: () => {
-                var ee, Me;
-                return null !== (ee = null === (Me = be) || void 0 === Me ? void 0 : Me.isAlive()) && void 0 !== ee && ee
+                var rr, Lr;
+                return null !== (rr = null === (Lr = lr) || void 0 === Lr ? void 0 : Lr.isAlive()) && void 0 !== rr && rr
               },
               canStop: () => {
-                var ee, Me;
-                return null !== (ee = null === (Me = be) || void 0 === Me ? void 0 : Me.stopsAtOnce()) && void 0 !== ee && ee
+                var rr, Lr;
+                return null !== (rr = null === (Lr = lr) || void 0 === Lr ? void 0 : Lr.stopsAtOnce()) && void 0 !== rr && rr
               },
               stop: () => {
-                var ee;
-                null === (ee = be) || void 0 === ee || ee.stop()
+                var rr;
+                null === (rr = lr) || void 0 === rr || rr.stop()
               }
-            })) return De
+            })) return cr
         }
-        return be = Re.play(Ue), be.setRelativeVolume(Me), be.setPannerAttr({
-          refDistance: Fe
-        }), be.setPosition([Ze[0], Ze[1] + fe.e.UR * fe.e.playerEyeToHeightRatio, Ze[2]]), !Ue && (0, re.e)() && (0, re.d)(me, ee, Ze[0] - Se[0], Ze[2] - Se[2]), be
+        return lr = Zr.play(Rr), lr.setRelativeVolume(Lr), lr.setPannerAttr({
+          refDistance: kr
+        }), lr.setPosition([wr[0], wr[1] + sr.i.xZ * sr.i.playerEyeToHeightRatio, wr[2]]), !Rr && (0, jr.g)() && (0, jr.f)(ar, rr, wr[0] - xr[0], wr[2] - xr[2]), lr
       }
-      preload(ee) {
-        const Me = (0, Be.q)(ee) ? [ee] : (0, Be.C)(ee);
-        if (0 === Me.length) throw new Error(`Invalid sound name ${ee} (no sound has it or starts with it)`);
-        for (const Pe of Me) this.loadSound(this.stereoSounds, Pe)
+      preload(rr) {
+        const Lr = (0, pr.s)(rr) ? [rr] : (0, pr.y)(rr);
+        if (0 === Lr.length) throw new Error(`Invalid sound name ${rr} (no sound has it or starts with it)`);
+        for (const tr of Lr) this.loadSound(this.stereoSounds, tr)
       }
-      preloadAtIdle(ee) {
-        let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ze.d;
-        const Pe = ee.filter((ee => !this.idlePreloads.has(ee)));
-        for (const fe of Pe) this.idlePreloads.add(fe);
-        const Be = this.idlePreloadGeneration;
-        (0, ue.c)(Pe, {
-          ...Me,
-          Le: () => Be !== this.idlePreloadGeneration,
-          fetchFile: ee => {
-            this.idlePreloads.delete(ee);
+      preloadAtIdle(rr) {
+        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : wr.d;
+        const tr = rr.filter((rr => !this.idlePreloads.has(rr)));
+        for (const sr of tr) this.idlePreloads.add(sr);
+        const pr = this.idlePreloadGeneration;
+        (0, vr.b)(tr, {
+          ...Lr,
+          Dr: () => pr !== this.idlePreloadGeneration,
+          fetchFile: rr => {
+            this.idlePreloads.delete(rr);
             try {
-              return this.preload(ee), Promise.resolve()
-            } catch (Me) {
-              return Promise.reject(Me)
+              return this.preload(rr), Promise.resolve()
+            } catch (Lr) {
+              return Promise.reject(Lr)
             }
           }
         })
       }
-      loadSound(ee, Me) {
-        const Pe = ee[Me];
-        if (Pe) return Pe;
-        const fe = this.makeSound(ee, Me);
-        for (const Ne of null !== (Ee = (0, Be.u)(Me)) && void 0 !== Ee ? Ee : []) {
-          var Ee;
-          ee[Ne] || this.makeSound(ee, Ne)
+      loadSound(rr, Lr) {
+        const tr = rr[Lr];
+        if (tr) return tr;
+        const sr = this.makeSound(rr, Lr);
+        for (const Cr of null !== (Kr = (0, pr.u)(Lr)) && void 0 !== Kr ? Kr : []) {
+          var Kr;
+          rr[Cr] || this.makeSound(rr, Cr)
         }
-        return fe
+        return sr
       }
-      makeSound(ee, Me) {
-        (0, Ze.f)(Me);
-        const Pe = new be(Me);
-        return Pe.setGlobalVolume(me.d.get("soundVolume")), ee[Me] = Pe, Pe
+      makeSound(rr, Lr) {
+        (0, wr.e)(Lr);
+        const tr = new lr(Lr);
+        return tr.setGlobalVolume(ar.d.get("soundVolume")), rr[Lr] = tr, tr
       }
       freeSoundsAfterGame() {
-        (0, Se.b)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+        (0, xr.c)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
       freeSounds() {
-        for (const ee of [this.stereoSounds, this.spatialSounds])
-          for (const [Me, Pe] of Object.entries(ee)) !Re.c.has((0, Be.i)(Me)) && Pe.loaded() && (Pe.unloadOnceIdle(), delete ee[Me])
+        for (const rr of [this.stereoSounds, this.spatialSounds])
+          for (const [Lr, tr] of Object.entries(rr)) !Zr.e.has((0, pr.l)(Lr)) && tr.loaded() && (tr.unloadOnceIdle(), delete rr[Lr])
       }
     }
   },
-  38461: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ie,
-      c: () => Ae,
-      f: () => ae,
-      i: () => oe
+  38162: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => gr,
+      h: () => Hr,
+      i: () => Er,
+      l: () => Yr
     });
-    var Be = Pe(38468),
-      fe = Pe(8119),
-      Ee = Pe(8219),
-      Ne = Pe(38476),
-      Qe = Pe(38481),
-      Fe = Pe(38488),
-      ge = Pe(8546),
-      Ue = Pe(8685),
-      Ke = Pe(38495),
-      ke = Pe(8900),
-      ie = Pe(7970),
-      de = Pe(9159),
-      me = Pe(38504),
-      Oe = Pe(38508),
-      Re = Pe(9197),
-      ue = Pe(38514),
-      Ze = Pe(38520),
-      Se = Pe(349);
-    const re = {
-        redTeam: Ee.e,
-        blueTeam: Oe.h,
-        greenTeam: Ze.e,
-        yellowTeam: Re.f,
-        cyanTeam: Fe.d,
-        whiteTeam: ie.faPlus,
-        pinkTeam: Ue.g,
-        grayTeam: Ke.c,
-        blackTeam: me.f,
-        orangeTeam: ue.f,
-        lilacTeam: Ne.f,
-        purpleTeam: ke.f,
-        magentaTeam: Qe.h,
-        brownTeam: Be.f,
-        limeTeam: fe.faBolt,
-        lightGrayTeam: ge.f,
-        lightBlueTeam: de.g
+    var pr = tr(38170),
+      sr = tr(8210),
+      Kr = tr(8298),
+      Cr = tr(38176),
+      br = tr(38185),
+      kr = tr(38191),
+      Sr = tr(8599),
+      Rr = tr(8721),
+      Nr = tr(38200),
+      yr = tr(8928),
+      qr = tr(8069),
+      Br = tr(9181),
+      ar = tr(38203),
+      er = tr(38210),
+      Zr = tr(9208),
+      vr = tr(38213),
+      wr = tr(38217),
+      xr = tr(388);
+    const jr = {
+        redTeam: Kr.d,
+        blueTeam: er.e,
+        greenTeam: wr.f,
+        yellowTeam: Zr.i,
+        cyanTeam: kr.d,
+        whiteTeam: qr.faPlus,
+        pinkTeam: Rr.e,
+        grayTeam: Nr.g,
+        blackTeam: ar.e,
+        orangeTeam: vr.i,
+        lilacTeam: Cr.c,
+        purpleTeam: yr.g,
+        magentaTeam: br.f,
+        brownTeam: pr.d,
+        limeTeam: sr.faBolt,
+        lightGrayTeam: Sr.e,
+        lightBlueTeam: Br.f
       },
-      Ie = Object.fromEntries(Object.values(re).map((ee => [De(ee), ee])));
+      gr = Object.fromEntries(Object.values(jr).map((rr => [cr(rr), rr])));
 
-    function De(ee) {
-      return `team-${ee.iconName}`
+    function cr(rr) {
+      return `team-${rr.iconName}`
     }
-    const be = new Map;
-    for (const [we, Je] of Object.entries(re)) {
-      const ee = De(Je),
-        Me = Se.D[we];
-      Me && be.set(Me.toLowerCase(), {
-        icon: ee,
+    const lr = new Map;
+    for (const [Fr, ir] of Object.entries(jr)) {
+      const rr = cr(ir),
+        Lr = xr.P[Fr];
+      Lr && lr.set(Lr.toLowerCase(), {
+        icon: rr,
         mainRGB: "transparent",
         chatTag: [],
         nameTag: {
@@ -1658,46 +1658,46 @@ export const modules = {
         visible: !0
       })
     }
-    let ve = !1;
-    const ne = new Set;
+    let fr = !1;
+    const ur = new Set;
 
-    function Ae(ee) {
-      if (ee !== ve) {
-        ve = ee;
-        for (const ee of ne) ee()
+    function Hr(rr) {
+      if (rr !== fr) {
+        fr = rr;
+        for (const rr of ur) rr()
       }
     }
 
-    function ae(ee) {
-      var Me;
-      return "string" === typeof ee && ve && null !== (Me = be.get(ee.toLowerCase())) && void 0 !== Me ? Me : null
+    function Er(rr) {
+      var Lr;
+      return "string" === typeof rr && fr && null !== (Lr = lr.get(rr.toLowerCase())) && void 0 !== Lr ? Lr : null
     }
 
-    function oe(ee) {
-      return ne.add(ee), () => {
-        ne.delete(ee)
+    function Yr(rr) {
+      return ur.add(rr), () => {
+        ur.delete(rr)
       }
     }
   },
-  38529: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      A: () => me,
-      D: () => Oe,
-      H: () => Re,
-      K: () => Ze,
-      e: () => fe,
-      g: () => ie,
-      i: () => Ne,
-      j: () => de,
-      m: () => ue,
-      n: () => ke,
-      q: () => Se,
-      t: () => Ee,
-      x: () => Ue,
-      y: () => Ke
+  38227: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      C: () => ar,
+      D: () => er,
+      E: () => Zr,
+      G: () => wr,
+      d: () => sr,
+      g: () => qr,
+      i: () => Cr,
+      m: () => Br,
+      o: () => vr,
+      q: () => yr,
+      t: () => xr,
+      u: () => Kr,
+      v: () => Rr,
+      z: () => Nr
     });
-    var Be = Pe(2239);
-    const fe = [{
+    var pr = tr(2203);
+    const sr = [{
       numLines: 7,
       charsPerLine: 16,
       uiFontSize: 3.3,
@@ -1714,68 +1714,68 @@ export const modules = {
       ingameFontSize: 58
     }];
 
-    function Ee(ee) {
-      return (0, Be.w)(ee.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+    function Kr(rr) {
+      return (0, pr.u)(rr.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
     }
 
-    function Ne(ee, Me) {
+    function Cr(rr, Lr) {
       const {
-        numLines: Pe,
-        charsPerLine: Be
-      } = fe[Me];
-      return re(ee, Pe, Be, !1)
+        numLines: tr,
+        charsPerLine: pr
+      } = sr[Lr];
+      return jr(rr, tr, pr, !1)
     }
-    const Qe = 7 / 8,
-      Fe = .25,
-      ge = 8;
+    const br = 7 / 8,
+      kr = .25,
+      Sr = 8;
 
-    function Ue(ee, Me) {
+    function Rr(rr, Lr) {
       return {
-        width: Math.min(ee, ge) - 2 * Fe,
-        height: Math.min(Me, ge) - 2 * Fe
+        width: Math.min(rr, Sr) - 2 * kr,
+        height: Math.min(Lr, Sr) - 2 * kr
       }
     }
 
-    function Ke(ee, Me, Pe) {
-      const Be = Ue(ee, Me),
+    function Nr(rr, Lr, tr) {
+      const pr = Rr(rr, Lr),
         {
-          numLines: Ee,
-          charsPerLine: Ne
-        } = fe[Pe];
+          numLines: Kr,
+          charsPerLine: Cr
+        } = sr[tr];
       return {
-        numLines: Math.max(1, Math.floor(Ee / Qe * Be.height)),
-        charsPerLine: Math.max(1, Math.floor(Ne * Be.width))
+        numLines: Math.max(1, Math.floor(Kr / br * pr.height)),
+        charsPerLine: Math.max(1, Math.floor(Cr * pr.width))
       }
     }
 
-    function ke(ee, Me, Pe, Be) {
+    function yr(rr, Lr, tr, pr) {
       const {
-        numLines: fe,
-        charsPerLine: Ee
-      } = Ke(Pe, Be, Me);
-      return re(ee, fe, Ee, !1)
+        numLines: sr,
+        charsPerLine: Kr
+      } = Nr(tr, pr, Lr);
+      return jr(rr, sr, Kr, !1)
     }
-    const ie = 32e3;
+    const qr = 32e3;
 
-    function de(ee) {
-      return ee.slice(0, ie)
+    function Br(rr) {
+      return rr.slice(0, qr)
     }
-    const me = 512e3,
-      Oe = 64,
-      Re = me;
+    const ar = 512e3,
+      er = 64,
+      Zr = ar;
 
-    function ue(ee, Me) {
-      const Pe = Math.max(0, Re - Me),
-        Be = Math.min(me, Pe);
-      return ee.slice(0, Be)
+    function vr(rr, Lr) {
+      const tr = Math.max(0, Zr - Lr),
+        pr = Math.min(ar, tr);
+      return rr.slice(0, pr)
     }
-    const Ze = {
+    const wr = {
       book: {
         numLines: 13,
         charsPerLine: 19,
         uiFontSize: 1.95
       },
-      JN: {
+      dC: {
         numLines: 1,
         charsPerLine: 19,
         uiFontSize: 1.95
@@ -1787,120 +1787,120 @@ export const modules = {
       }
     };
 
-    function Se(ee, Me) {
+    function xr(rr, Lr) {
       const {
-        numLines: Pe,
-        charsPerLine: Be
-      } = Ze[Me];
-      return re(ee, Pe, Be, !1)
+        numLines: tr,
+        charsPerLine: pr
+      } = wr[Lr];
+      return jr(rr, tr, pr, !1)
     }
 
-    function re(ee, Me, Pe, Be, fe) {
-      (fe || Be) && (ee = ee.slice(0, null !== fe && void 0 !== fe ? fe : Me * Pe));
-      const Ee = ee.split("\n");
-      if (Ee.length > Me && Ee.splice(Me, Ee.length - Me), !Be)
-        for (let Ne = 0; Ne < Ee.length; Ne++) {
-          const ee = Ee[Ne];
-          ee.length > Pe && (Ee[Ne] = ee.substring(0, Pe), Ee.length < Me && Ee.splice(Ne + 1, 0, ee.substring(Pe)))
+    function jr(rr, Lr, tr, pr, sr) {
+      (sr || pr) && (rr = rr.slice(0, null !== sr && void 0 !== sr ? sr : Lr * tr));
+      const Kr = rr.split("\n");
+      if (Kr.length > Lr && Kr.splice(Lr, Kr.length - Lr), !pr)
+        for (let Cr = 0; Cr < Kr.length; Cr++) {
+          const rr = Kr[Cr];
+          rr.length > tr && (Kr[Cr] = rr.substring(0, tr), Kr.length < Lr && Kr.splice(Cr + 1, 0, rr.substring(tr)))
         }
-      return Ee.join("\n")
+      return Kr.join("\n")
     }
   },
-  39300: (ee, Me, Pe) => {
-    function Be(ee, Me) {
-      var Pe, Be, fe, Ee, Ne, Qe, Fe, ge;
-      return ee.name === Me.name && ((null === (Pe = ee.attributes) || void 0 === Pe || null === (Be = Pe.customAttributes) || void 0 === Be ? void 0 : Be.stackKey) === (null === (fe = Me.attributes) || void 0 === fe || null === (Ee = fe.customAttributes) || void 0 === Ee ? void 0 : Ee.stackKey) && (!0 !== (null === (Ne = ee.attributes) || void 0 === Ne || null === (Qe = Ne.customAttributes) || void 0 === Qe ? void 0 : Qe.unstackable) && !0 !== (null === (Fe = Me.attributes) || void 0 === Fe || null === (ge = Fe.customAttributes) || void 0 === ge ? void 0 : ge.unstackable)))
+  38991: (rr, Lr, tr) => {
+    function pr(rr, Lr) {
+      var tr, pr, sr, Kr, Cr, br, kr, Sr;
+      return rr.name === Lr.name && ((null === (tr = rr.attributes) || void 0 === tr || null === (pr = tr.customAttributes) || void 0 === pr ? void 0 : pr.stackKey) === (null === (sr = Lr.attributes) || void 0 === sr || null === (Kr = sr.customAttributes) || void 0 === Kr ? void 0 : Kr.stackKey) && (!0 !== (null === (Cr = rr.attributes) || void 0 === Cr || null === (br = Cr.customAttributes) || void 0 === br ? void 0 : br.unstackable) && !0 !== (null === (kr = Lr.attributes) || void 0 === kr || null === (Sr = kr.customAttributes) || void 0 === Sr ? void 0 : Sr.unstackable)))
     }
-    Pe.d(Me, {
-      c: () => Be
+    tr.d(Lr, {
+      e: () => pr
     })
   },
-  10812: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => fe,
-      h: () => Ee
+  10747: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => sr,
+      g: () => Kr
     });
-    var Be = Pe(10752);
-    const fe = "Air",
-      Ee = Object.freeze(new Be.f(fe, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var pr = tr(10699);
+    const sr = "Air",
+      Kr = Object.freeze(new pr.f(sr, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   },
-  39405: (ee, Me, Pe) => {
-    function Be(ee) {
-      return ee.includes("Leaf Bed")
+  39108: (rr, Lr, tr) => {
+    function pr(rr) {
+      return rr.includes("Leaf Bed")
     }
 
-    function fe(ee) {
-      return / Bed(?: Head)?(?:\||$)/.test(ee) && !Be(ee)
+    function sr(rr) {
+      return / Bed(?: Head)?(?:\||$)/.test(rr) && !pr(rr)
     }
 
-    function Ee(ee) {
-      return ee.includes(" Strongbed")
+    function Kr(rr) {
+      return rr.includes(" Strongbed")
     }
 
-    function Ne(ee) {
-      return Be(ee) || fe(ee) || Ee(ee)
+    function Cr(rr) {
+      return pr(rr) || sr(rr) || Kr(rr)
     }
-    Pe.d(Me, {
-      e: () => Ne,
-      g: () => Be,
-      h: () => Ee,
-      i: () => fe
+    tr.d(Lr, {
+      d: () => Cr,
+      h: () => pr,
+      l: () => Kr,
+      o: () => sr
     })
   },
-  39400: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => ge
+  39103: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => Sr
     });
-    var Be = Pe(39405),
-      fe = Pe(10699);
-    const Ee = [],
-      Ne = [],
-      Qe = [],
-      Fe = [];
-    for (const Ue of Object.keys(fe.n))(0, Be.g)(Ue) ? Ee.push(Ue) : (0, Be.i)(Ue) && Ne.push(Ue), (0, Be.h)(Ue) && Qe.push(Ue), (Ue.includes(" Bed Head") || Ue.includes(" Strongbed Head")) && Fe.push(Ue);
-    const ge = {
-      leafBeds: Ee,
-      woolBeds: Ne,
-      strongBeds: Qe,
-      beds: [...Ee, ...Ne, ...Qe],
-      bedHeads: Fe,
+    var pr = tr(39108),
+      sr = tr(10657);
+    const Kr = [],
+      Cr = [],
+      br = [],
+      kr = [];
+    for (const Rr of Object.keys(sr.p))(0, pr.h)(Rr) ? Kr.push(Rr) : (0, pr.o)(Rr) && Cr.push(Rr), (0, pr.l)(Rr) && br.push(Rr), (Rr.includes(" Bed Head") || Rr.includes(" Strongbed Head")) && kr.push(Rr);
+    const Sr = {
+      leafBeds: Kr,
+      woolBeds: Cr,
+      strongBeds: br,
+      beds: [...Kr, ...Cr, ...br],
+      bedHeads: kr,
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  7631: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ne,
-      e: () => fe,
-      h: () => Fe,
-      j: () => Ee,
-      n: () => ge,
-      o: () => Be,
-      r: () => Qe
+  7733: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => Cr,
+      d: () => sr,
+      f: () => kr,
+      g: () => Kr,
+      j: () => Sr,
+      k: () => pr,
+      l: () => br
     });
-    let Be = function(ee) {
-        return ee[ee.DEFAULT = 0] = "DEFAULT", ee[ee.BOAT = 1] = "BOAT", ee[ee.GLIDER = 2] = "GLIDER", ee[ee.BALLOON = 3] = "BALLOON", ee[ee.SLEEPING = 4] = "SLEEPING", ee[ee.RIDING_MOB = 5] = "RIDING_MOB", ee[ee.CAR = 6] = "CAR", ee[ee.HOVERCRAFT = 7] = "HOVERCRAFT", ee
+    let pr = function(rr) {
+        return rr[rr.DEFAULT = 0] = "DEFAULT", rr[rr.BOAT = 1] = "BOAT", rr[rr.GLIDER = 2] = "GLIDER", rr[rr.BALLOON = 3] = "BALLOON", rr[rr.SLEEPING = 4] = "SLEEPING", rr[rr.RIDING_MOB = 5] = "RIDING_MOB", rr[rr.CAR = 6] = "CAR", rr[rr.HOVERCRAFT = 7] = "HOVERCRAFT", rr
       }({}),
-      fe = function(ee) {
-        return ee[ee.WOOD = 0] = "WOOD", ee[ee.OBSIDIAN = 1] = "OBSIDIAN", ee[ee.SPEED = 2] = "SPEED", ee
+      sr = function(rr) {
+        return rr[rr.WOOD = 0] = "WOOD", rr[rr.OBSIDIAN = 1] = "OBSIDIAN", rr[rr.SPEED = 2] = "SPEED", rr
       }({}),
-      Ee = function(ee) {
-        return ee[ee.WOOD = 0] = "WOOD", ee[ee.IRON = 1] = "IRON", ee[ee.GOLD = 2] = "GOLD", ee[ee.DIAMOND = 3] = "DIAMOND", ee
+      Kr = function(rr) {
+        return rr[rr.WOOD = 0] = "WOOD", rr[rr.IRON = 1] = "IRON", rr[rr.GOLD = 2] = "GOLD", rr[rr.DIAMOND = 3] = "DIAMOND", rr
       }({}),
-      Ne = function(ee) {
-        return ee[ee.YELLOW = 0] = "YELLOW", ee[ee.WHITE = 1] = "WHITE", ee[ee.RED = 2] = "RED", ee[ee.PURPLE = 3] = "PURPLE", ee[ee.PINK = 4] = "PINK", ee[ee.ORANGE = 5] = "ORANGE", ee[ee.MAGENTA = 6] = "MAGENTA", ee[ee.LIME = 7] = "LIME", ee[ee.LIGHT_GRAY = 8] = "LIGHT_GRAY", ee[ee.LIGHT_BLUE = 9] = "LIGHT_BLUE", ee[ee.GREEN = 10] = "GREEN", ee[ee.GRAY = 11] = "GRAY", ee[ee.CYAN = 12] = "CYAN", ee[ee.BROWN = 13] = "BROWN", ee[ee.BLUE = 14] = "BLUE", ee[ee.BLACK = 15] = "BLACK", ee
+      Cr = function(rr) {
+        return rr[rr.YELLOW = 0] = "YELLOW", rr[rr.WHITE = 1] = "WHITE", rr[rr.RED = 2] = "RED", rr[rr.PURPLE = 3] = "PURPLE", rr[rr.PINK = 4] = "PINK", rr[rr.ORANGE = 5] = "ORANGE", rr[rr.MAGENTA = 6] = "MAGENTA", rr[rr.LIME = 7] = "LIME", rr[rr.LIGHT_GRAY = 8] = "LIGHT_GRAY", rr[rr.LIGHT_BLUE = 9] = "LIGHT_BLUE", rr[rr.GREEN = 10] = "GREEN", rr[rr.GRAY = 11] = "GRAY", rr[rr.CYAN = 12] = "CYAN", rr[rr.BROWN = 13] = "BROWN", rr[rr.BLUE = 14] = "BLUE", rr[rr.BLACK = 15] = "BLACK", rr
       }({}),
-      Qe = function(ee) {
-        return ee[ee.ROTATION_1 = 0] = "ROTATION_1", ee[ee.ROTATION_2 = 1] = "ROTATION_2", ee[ee.ROTATION_3 = 2] = "ROTATION_3", ee[ee.ROTATION_4 = 3] = "ROTATION_4", ee
+      br = function(rr) {
+        return rr[rr.ROTATION_1 = 0] = "ROTATION_1", rr[rr.ROTATION_2 = 1] = "ROTATION_2", rr[rr.ROTATION_3 = 2] = "ROTATION_3", rr[rr.ROTATION_4 = 3] = "ROTATION_4", rr
       }({}),
-      Fe = function(ee) {
-        return ee[ee.KART = 0] = "KART", ee[ee.OFF_ROADER = 1] = "OFF_ROADER", ee[ee.CAR = 2] = "CAR", ee[ee.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", ee[ee.ARMORED_CAR = 4] = "ARMORED_CAR", ee[ee.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", ee[ee.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", ee[ee.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", ee
+      kr = function(rr) {
+        return rr[rr.KART = 0] = "KART", rr[rr.OFF_ROADER = 1] = "OFF_ROADER", rr[rr.CAR = 2] = "CAR", rr[rr.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", rr[rr.ARMORED_CAR = 4] = "ARMORED_CAR", rr[rr.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", rr[rr.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", rr[rr.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", rr
       }({});
-    Be.DEFAULT, Be.BOAT, fe.SPEED, Be.GLIDER, Ee.DIAMOND, Be.BALLOON, Ne.BLACK, Be.SLEEPING, Qe.ROTATION_4, Be.RIDING_MOB, Be.CAR, Fe.MOONSTONE_MINING_DRILL, Be.HOVERCRAFT;
-    let ge = function(ee) {
-      return ee[ee.NORMAL = 0] = "NORMAL", ee[ee.GLIDING = 1] = "GLIDING", ee[ee.FLOATING = 2] = "FLOATING", ee
+    pr.DEFAULT, pr.BOAT, sr.SPEED, pr.GLIDER, Kr.DIAMOND, pr.BALLOON, Cr.BLACK, pr.SLEEPING, br.ROTATION_4, pr.RIDING_MOB, pr.CAR, kr.MOONSTONE_MINING_DRILL, pr.HOVERCRAFT;
+    let Sr = function(rr) {
+      return rr[rr.NORMAL = 0] = "NORMAL", rr[rr.GLIDING = 1] = "GLIDING", rr[rr.FLOATING = 2] = "FLOATING", rr
     }({})
   },
-  36068: () => {}
+  35899: () => {}
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

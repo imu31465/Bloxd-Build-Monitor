@@ -1,105 +1,105 @@
 export const id = 643;
 export const ids = [643];
 export const modules = {
-  55441: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      _IESTextureLoader: () => Qe
+  55043: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      _IESTextureLoader: () => br
     });
-    var Be = Pe(39582);
+    var pr = tr(39319);
 
-    function fe(ee) {
-      return ee.split(" ").filter((ee => "" !== ee)).map((ee => parseFloat(ee)))
+    function sr(rr) {
+      return rr.split(" ").filter((rr => "" !== rr)).map((rr => parseFloat(rr)))
     }
 
-    function Ee(ee, Me, Pe) {
-      for (; Pe.length !== Me;) {
-        const Me = fe(ee.lines[ee.index++]);
-        Pe.push(...Me)
+    function Kr(rr, Lr, tr) {
+      for (; tr.length !== Lr;) {
+        const Lr = sr(rr.lines[rr.index++]);
+        tr.push(...Lr)
       }
     }
 
-    function Ne(ee, Me, Pe) {
-      let fe = 0,
-        Ee = 0,
-        Ne = 0,
-        Qe = 0,
-        Fe = 0,
-        ge = 0;
-      for (let Be = 0; Be < ee.numberOfHorizontalAngles - 1; Be++)
-        if (Pe < ee.horizontalAngles[Be + 1] || Be === ee.numberOfHorizontalAngles - 2) {
-          Ee = Be, Ne = ee.horizontalAngles[Be], Qe = ee.horizontalAngles[Be + 1];
+    function Cr(rr, Lr, tr) {
+      let sr = 0,
+        Kr = 0,
+        Cr = 0,
+        br = 0,
+        kr = 0,
+        Sr = 0;
+      for (let pr = 0; pr < rr.numberOfHorizontalAngles - 1; pr++)
+        if (tr < rr.horizontalAngles[pr + 1] || pr === rr.numberOfHorizontalAngles - 2) {
+          Kr = pr, Cr = rr.horizontalAngles[pr], br = rr.horizontalAngles[pr + 1];
           break
-        } for (let Be = 0; Be < ee.numberOfVerticalAngles - 1; Be++)
-        if (Me < ee.verticalAngles[Be + 1] || Be === ee.numberOfVerticalAngles - 2) {
-          fe = Be, Fe = ee.verticalAngles[Be], ge = ee.verticalAngles[Be + 1];
+        } for (let pr = 0; pr < rr.numberOfVerticalAngles - 1; pr++)
+        if (Lr < rr.verticalAngles[pr + 1] || pr === rr.numberOfVerticalAngles - 2) {
+          sr = pr, kr = rr.verticalAngles[pr], Sr = rr.verticalAngles[pr + 1];
           break
-        } const Ue = Qe - Ne,
-        Ke = ge - Fe;
-      if (0 === Ke) return 0;
-      const ke = 0 === Ue ? 0 : (Pe - Ne) / Ue,
-        ie = (Me - Fe) / Ke,
-        de = 0 === Ue ? Ee : Ee + 1,
-        me = (0, Be.Lerp)(ee.candelaValues[Ee][fe], ee.candelaValues[de][fe], ke),
-        Oe = (0, Be.Lerp)(ee.candelaValues[Ee][fe + 1], ee.candelaValues[de][fe + 1], ke);
-      return (0, Be.Lerp)(me, Oe, ie)
+        } const Rr = br - Cr,
+        Nr = Sr - kr;
+      if (0 === Nr) return 0;
+      const yr = 0 === Rr ? 0 : (tr - Cr) / Rr,
+        qr = (Lr - kr) / Nr,
+        Br = 0 === Rr ? Kr : Kr + 1,
+        ar = (0, pr.Lerp)(rr.candelaValues[Kr][sr], rr.candelaValues[Br][sr], yr),
+        er = (0, pr.Lerp)(rr.candelaValues[Kr][sr + 1], rr.candelaValues[Br][sr + 1], yr);
+      return (0, pr.Lerp)(ar, er, qr)
     }
-    class Qe {
+    class br {
       constructor() {
         this.supportCascades = !1
       }
       loadCubeData() {
         throw ".ies not supported in Cube."
       }
-      loadData(ee, Me, Pe) {
-        const Be = function(ee) {
-          const Me = {
-              lines: new TextDecoder("utf-8").decode(ee).split("\n"),
+      loadData(rr, Lr, tr) {
+        const pr = function(rr) {
+          const Lr = {
+              lines: new TextDecoder("utf-8").decode(rr).split("\n"),
               index: 0
             },
-            Pe = {
-              version: Me.lines[0],
+            tr = {
+              version: Lr.lines[0],
               candelaValues: [],
               horizontalAngles: [],
               verticalAngles: [],
               numberOfHorizontalAngles: 0,
               numberOfVerticalAngles: 0
             };
-          for (Me.index = 1; Me.lines.length > 0 && !Me.lines[Me.index].includes("TILT=");) Me.index++;
-          Me.lines[Me.index].includes("INCLUDE"), Me.index++;
-          const Be = fe(Me.lines[Me.index++]);
-          Pe.numberOfLights = Be[0], Pe.lumensPerLamp = Be[1], Pe.numberOfVerticalAngles = Be[3], Pe.numberOfHorizontalAngles = Be[4], Pe.photometricType = Be[5], Pe.unitsType = Be[6], Pe.width = Be[7], Pe.length = Be[8], Pe.height = Be[9], Me.index++;
-          for (let fe = 0; fe < Pe.numberOfHorizontalAngles; fe++) Pe.candelaValues[fe] = [];
-          Ee(Me, Pe.numberOfVerticalAngles, Pe.verticalAngles), Ee(Me, Pe.numberOfHorizontalAngles, Pe.horizontalAngles);
-          for (let fe = 0; fe < Pe.numberOfHorizontalAngles; fe++) Ee(Me, Pe.numberOfVerticalAngles, Pe.candelaValues[fe]);
-          let Qe = -1;
-          for (let fe = 0; fe < Pe.numberOfHorizontalAngles; fe++)
-            for (let ee = 0; ee < Pe.numberOfVerticalAngles; ee++) Qe = Math.max(Qe, Pe.candelaValues[fe][ee]);
-          if (Qe > 0)
-            for (let fe = 0; fe < Pe.numberOfHorizontalAngles; fe++)
-              for (let ee = 0; ee < Pe.numberOfVerticalAngles; ee++) Pe.candelaValues[fe][ee] /= Qe;
-          const Fe = 180,
-            ge = 360,
-            Ue = new Float32Array(64800),
-            Ke = Pe.horizontalAngles[0],
-            ke = Pe.horizontalAngles[Pe.numberOfHorizontalAngles - 1];
-          for (let fe = 0; fe < 64800; fe++) {
-            let ee = fe % ge;
-            const Me = Math.floor(fe / ge);
-            ke - Ke !== 0 && (ee < Ke || ee >= ke) && (ee %= 2 * ke, ee > ke && (ee = 2 * ke - ee)), Ue[Me + ee * Fe] = Ne(Pe, Me, ee)
+          for (Lr.index = 1; Lr.lines.length > 0 && !Lr.lines[Lr.index].includes("TILT=");) Lr.index++;
+          Lr.lines[Lr.index].includes("INCLUDE"), Lr.index++;
+          const pr = sr(Lr.lines[Lr.index++]);
+          tr.numberOfLights = pr[0], tr.lumensPerLamp = pr[1], tr.numberOfVerticalAngles = pr[3], tr.numberOfHorizontalAngles = pr[4], tr.photometricType = pr[5], tr.unitsType = pr[6], tr.width = pr[7], tr.length = pr[8], tr.height = pr[9], Lr.index++;
+          for (let sr = 0; sr < tr.numberOfHorizontalAngles; sr++) tr.candelaValues[sr] = [];
+          Kr(Lr, tr.numberOfVerticalAngles, tr.verticalAngles), Kr(Lr, tr.numberOfHorizontalAngles, tr.horizontalAngles);
+          for (let sr = 0; sr < tr.numberOfHorizontalAngles; sr++) Kr(Lr, tr.numberOfVerticalAngles, tr.candelaValues[sr]);
+          let br = -1;
+          for (let sr = 0; sr < tr.numberOfHorizontalAngles; sr++)
+            for (let rr = 0; rr < tr.numberOfVerticalAngles; rr++) br = Math.max(br, tr.candelaValues[sr][rr]);
+          if (br > 0)
+            for (let sr = 0; sr < tr.numberOfHorizontalAngles; sr++)
+              for (let rr = 0; rr < tr.numberOfVerticalAngles; rr++) tr.candelaValues[sr][rr] /= br;
+          const kr = 180,
+            Sr = 360,
+            Rr = new Float32Array(64800),
+            Nr = tr.horizontalAngles[0],
+            yr = tr.horizontalAngles[tr.numberOfHorizontalAngles - 1];
+          for (let sr = 0; sr < 64800; sr++) {
+            let rr = sr % Sr;
+            const Lr = Math.floor(sr / Sr);
+            yr - Nr !== 0 && (rr < Nr || rr >= yr) && (rr %= 2 * yr, rr > yr && (rr = 2 * yr - rr)), Rr[Lr + rr * kr] = Cr(tr, Lr, rr)
           }
           return {
             width: 180,
             height: 1,
-            data: Ue
+            data: Rr
           }
-        }(new Uint8Array(ee.buffer, ee.byteOffset, ee.byteLength));
-        Pe(Be.width, Be.height, !!Me.useMipMaps, !1, (() => {
-          const ee = Me.xd();
-          Me.type = 1, Me.format = 6, Me._gammaSpace = !1, ee._uploadDataToTextureDirectly(Me, Be.data)
+        }(new Uint8Array(rr.buffer, rr.byteOffset, rr.byteLength));
+        tr(pr.width, pr.height, !!Lr.useMipMaps, !1, (() => {
+          const rr = Lr.zB();
+          Lr.type = 1, Lr.format = 6, Lr._gammaSpace = !1, rr._uploadDataToTextureDirectly(Lr, pr.data)
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

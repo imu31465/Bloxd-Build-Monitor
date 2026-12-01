@@ -1,80 +1,80 @@
 export const id = 51;
 export const ids = [51];
 export const modules = {
-  5834: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      startMemoryDebug: () => ie
+  5987: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      startMemoryDebug: () => qr
     });
-    var Be = Pe(2610),
-      fe = Pe(4115);
-    const Ee = 6e4,
-      Ne = 5,
-      Qe = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
-    const Fe = 900,
-      ge = 30;
-    var Ue = Pe(698);
-    const Ke = [];
-    let ke = 0;
+    var pr = tr(2622),
+      sr = tr(4217);
+    const Kr = 6e4,
+      Cr = 5,
+      br = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
+    const kr = 900,
+      Sr = 30;
+    var Rr = tr(702);
+    const Nr = [];
+    let yr = 0;
 
-    function ie() {
-      (0, fe.s)() && (0, fe.C)(me), de(), setInterval(de, Ee)
+    function qr() {
+      (0, sr.u)() && (0, sr.B)(ar), Br(), setInterval(Br, Kr)
     }
 
-    function de() {
-      var ee;
+    function Br() {
+      var rr;
       const {
-        client: Me,
-        playedS: Pe,
-        snapshot: Ee
-      } = (0, Ue.t)(), ie = null !== (ee = Ee.wasmMainMiB) && void 0 !== ee ? ee : function() {
+        client: Lr,
+        playedS: tr,
+        snapshot: Kr
+      } = (0, Rr.n)(), qr = null !== (rr = Kr.wasmMainMiB) && void 0 !== rr ? rr : function() {
         try {
-          return (0, Ue.Q)((0, Be.v)().buffer.byteLength)
+          return (0, Rr.P)((0, pr.z)().buffer.byteLength)
         } catch {
           return null
         }
-      }(), de = {
-        client: Me,
-        playedS: Pe,
+      }(), Br = {
+        client: Lr,
+        playedS: tr,
         hidden: document.hidden,
         snapshot: {
-          ...Ee,
-          wasmMainMiB: ie
+          ...Kr,
+          wasmMainMiB: qr
         }
-      }, Oe = function(ee) {
+      }, er = function(rr) {
         let {
-          client: Me,
-          playedS: Pe,
-          hidden: Be,
-          snapshot: fe
-        } = ee;
-        const Ee = [`client=${null!==Me&&void 0!==Me?Me:"none"}`];
-        null !== Pe && Ee.push(`playedS=${Pe}`);
-        const Ne = fe.pageAgeS;
-        "number" === typeof Ne && Ee.push(`pageAgeS=${Ne}`), Ee.push("hidden=" + (Be ? 1 : 0));
-        for (const Fe of Qe) {
-          const ee = fe[Fe];
-          "number" === typeof ee && Number.isFinite(ee) && Ee.push(`${Fe}=${ee}`)
+          client: Lr,
+          playedS: tr,
+          hidden: pr,
+          snapshot: sr
+        } = rr;
+        const Kr = [`client=${null!==Lr&&void 0!==Lr?Lr:"none"}`];
+        null !== tr && Kr.push(`playedS=${tr}`);
+        const Cr = sr.pageAgeS;
+        "number" === typeof Cr && Kr.push(`pageAgeS=${Cr}`), Kr.push("hidden=" + (pr ? 1 : 0));
+        for (const kr of br) {
+          const rr = sr[kr];
+          "number" === typeof rr && Number.isFinite(rr) && Kr.push(`${kr}=${rr}`)
         }
-        return Ee.join(" ")
-      }(de);
-      if (!(0, fe.s)()) return void(0, fe.j)("memory", Oe);
-      Ke.push(Oe);
-      const Re = ke < ge && function(ee) {
+        return Kr.join(" ")
+      }(Br);
+      if (!(0, sr.u)()) return void(0, sr.o)("memory", er);
+      Nr.push(er);
+      const Zr = yr < Sr && function(rr) {
         let {
-          client: Me,
-          playedS: Pe,
-          hidden: Be,
-          snapshot: fe
-        } = ee;
-        return "home" === Me && !0 === fe.afterJoin && !Be && null !== Pe && Pe < Fe
-      }(de);
-      Re && ke++, (Re || Ke.length >= Ne) && me()
+          client: Lr,
+          playedS: tr,
+          hidden: pr,
+          snapshot: sr
+        } = rr;
+        return "home" === Lr && !0 === sr.afterJoin && !pr && null !== tr && tr < kr
+      }(Br);
+      Zr && yr++, (Zr || Nr.length >= Cr) && ar()
     }
 
-    function me() {
-      for (const ee of Ke.splice(0))(0, fe.j)("memory", ee)
+    function ar() {
+      for (const rr of Nr.splice(0))(0, sr.o)("memory", rr)
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

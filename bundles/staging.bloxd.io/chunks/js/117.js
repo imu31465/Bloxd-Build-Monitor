@@ -1,217 +1,217 @@
 export const id = 117;
 export const ids = [116, 117];
 export const modules = {
-  38862: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      countDecodesAs: () => Ke,
-      decodedAudio: () => ke
+  38575: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      countDecodesAs: () => Nr,
+      decodedAudio: () => yr
     });
-    var Be = Pe(4240),
-      fe = Pe(6016);
-    const Ee = fe.Howler,
-      Ne = new Map;
-    let Qe = 0;
-    const Fe = {
+    var pr = tr(4395),
+      sr = tr(6136);
+    const Kr = sr.Howler,
+      Cr = new Map;
+    let br = 0;
+    const kr = {
         song: 0,
         sound: 0
       },
-      ge = new WeakMap,
-      Ue = new WeakSet;
+      Sr = new WeakMap,
+      Rr = new WeakSet;
 
-    function Ke(ee, Me) {
-      return ge.set(ee, Me), ee
+    function Nr(rr, Lr) {
+      return Sr.set(rr, Lr), rr
     }
 
-    function ke() {
+    function yr() {
       return {
-        bytes: Qe,
-        songsDecoded: Fe.song,
-        soundsDecoded: Fe.sound
+        bytes: br,
+        songsDecoded: kr.song,
+        soundsDecoded: kr.sound
       }
     }
 
-    function ie(ee) {
-      if (Ue.has(ee)) return;
-      Ue.add(ee);
-      const Me = 1 === ee.decodeAudioData.length,
-        Pe = ee.decodeAudioData.bind(ee);
-      ee.decodeAudioData = (ee, Be, fe) => {
-        const Ue = ee => {
-          const Me = Ee._howls.filter((ee => "loaded" !== ee._state));
+    function qr(rr) {
+      if (Rr.has(rr)) return;
+      Rr.add(rr);
+      const Lr = 1 === rr.decodeAudioData.length,
+        tr = rr.decodeAudioData.bind(rr);
+      rr.decodeAudioData = (rr, pr, sr) => {
+        const Rr = rr => {
+          const Lr = Kr._howls.filter((rr => "loaded" !== rr._state));
           try {
-            null === Be || void 0 === Be || Be(ee)
+            null === pr || void 0 === pr || pr(rr)
           } finally {
-            const Pe = Me.find((ee => "loaded" === ee._state));
-            void 0 !== Pe && "string" === typeof Pe._src && function(ee, Me, Pe) {
-              var Be;
-              Qe += Pe - (null !== (Be = Ne.get(Me)) && void 0 !== Be ? Be : 0), Ne.set(Me, Pe);
-              const fe = ge.get(ee);
-              void 0 !== fe && Fe[fe]++
-            }(Pe, Pe._src, ee.length * ee.numberOfChannels * Float32Array.BYTES_PER_ELEMENT)
+            const tr = Lr.find((rr => "loaded" === rr._state));
+            void 0 !== tr && "string" === typeof tr._src && function(rr, Lr, tr) {
+              var pr;
+              br += tr - (null !== (pr = Cr.get(Lr)) && void 0 !== pr ? pr : 0), Cr.set(Lr, tr);
+              const sr = Sr.get(rr);
+              void 0 !== sr && kr[sr]++
+            }(tr, tr._src, rr.length * rr.numberOfChannels * Float32Array.BYTES_PER_ELEMENT)
           }
-          return ee
+          return rr
         };
-        if (!Me) return Pe(ee, Ue, fe);
-        const Ke = Pe(ee).then(Ue);
-        return Ke.catch((ee => {
-          null === fe || void 0 === fe || fe(ee)
-        })), Ke
+        if (!Lr) return tr(rr, Rr, sr);
+        const Nr = tr(rr).then(Rr);
+        return Nr.catch((rr => {
+          null === sr || void 0 === sr || sr(rr)
+        })), Nr
       }
-    }(0, Be.d)(ke);
-    const de = fe.Howl.prototype,
-      me = de.init;
-    de.init = function(ee) {
-      return fe.Howler.volume(), Ee.ctx && ie(Ee.ctx), me.call(this, ee)
+    }(0, pr.e)(yr);
+    const Br = sr.Howl.prototype,
+      ar = Br.init;
+    Br.init = function(rr) {
+      return sr.Howler.volume(), Kr.ctx && qr(Kr.ctx), ar.call(this, rr)
     };
-    const Oe = de.unload;
-    de.unload = function() {
-      const ee = this._src,
-        Me = Oe.call(this);
-      if ("string" !== typeof ee) return Me;
-      const Pe = Ne.get(ee);
-      return void 0 !== Pe && function(ee) {
-        return !Ee._howls.some((Me => Me._src === ee || "string" === typeof Me._src && ee.indexOf(Me._src) >= 0))
-      }(ee) && (Ne.delete(ee), Qe -= Pe), Me
+    const er = Br.unload;
+    Br.unload = function() {
+      const rr = this._src,
+        Lr = er.call(this);
+      if ("string" !== typeof rr) return Lr;
+      const tr = Cr.get(rr);
+      return void 0 !== tr && function(rr) {
+        return !Kr._howls.some((Lr => Lr._src === rr || "string" === typeof Lr._src && rr.indexOf(Lr._src) >= 0))
+      }(rr) && (Cr.delete(rr), br -= tr), Lr
     }
   },
-  6016: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      Howl: () => fe.Howl,
-      Howler: () => fe.Howler,
-      musicOutput: () => Ze,
-      readyAudioContext: () => Se,
-      whenAudioOutput: () => me
+  6136: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      Howl: () => sr.Howl,
+      Howler: () => sr.Howler,
+      musicOutput: () => wr,
+      readyAudioContext: () => xr,
+      whenAudioOutput: () => ar
     });
-    var Be, fe = Pe(6021),
-      Ee = Pe(4887),
-      Ne = Pe(5662);
-    const Qe = fe.Howler;
+    var pr, sr = tr(6143),
+      Kr = tr(5004),
+      Cr = tr(5838);
+    const br = sr.Howler;
 
-    function Fe() {
-      var ee, Me;
-      if (Qe.ctx || !Qe.usingWebAudio || "undefined" === typeof AudioContext || !(0, Ne.f)()) return;
-      const Pe = navigator.audioSession;
-      let Be;
-      "auto" === (null === Pe || void 0 === Pe ? void 0 : Pe.type) && (Pe.type = "ambient");
+    function kr() {
+      var rr, Lr;
+      if (br.ctx || !br.usingWebAudio || "undefined" === typeof AudioContext || !(0, Cr.g)()) return;
+      const tr = navigator.audioSession;
+      let pr;
+      "auto" === (null === tr || void 0 === tr ? void 0 : tr.type) && (tr.type = "ambient");
       try {
-        Be = new AudioContext({
+        pr = new AudioContext({
           sampleRate: 44100
         })
       } catch {
         return
       }
-      const fe = Be.createGain();
-      fe.gain.setValueAtTime(Qe._muted ? 0 : null !== (ee = Qe._volume) && void 0 !== ee ? ee : 1, Be.currentTime), fe.connect(Be.destination), Qe.ctx = Be, Qe.masterGain = fe, null === (Me = Qe._setup) || void 0 === Me || Me.call(Qe)
+      const sr = pr.createGain();
+      sr.gain.setValueAtTime(br._muted ? 0 : null !== (rr = br._volume) && void 0 !== rr ? rr : 1, pr.currentTime), sr.connect(pr.destination), br.ctx = pr, br.masterGain = sr, null === (Lr = br._setup) || void 0 === Lr || Lr.call(br)
     }
-    Qe._mobileUnloaded = !0;
-    const ge = Qe.volume.bind(fe.Howler);
-    Qe.volume = function() {
-      return Fe(), ge(...arguments)
+    br._mobileUnloaded = !0;
+    const Sr = br.volume.bind(sr.Howler);
+    br.volume = function() {
+      return kr(), Sr(...arguments)
     };
-    const Ue = Qe.mute.bind(fe.Howler);
-    Qe.mute = ee => (Fe(), Ue(ee));
-    const Ke = fe.Howl.prototype,
-      ke = Ke.init;
-    Ke.init = function(ee) {
-      return Fe(), ke.call(this, ee)
+    const Rr = br.mute.bind(sr.Howler);
+    br.mute = rr => (kr(), Rr(rr));
+    const Nr = sr.Howl.prototype,
+      yr = Nr.init;
+    Nr.init = function(rr) {
+      return kr(), yr.call(this, rr)
     };
-    let ie = [];
-    const de = Qe._setup;
+    let qr = [];
+    const Br = br._setup;
 
-    function me(ee) {
-      Qe.ctx && Qe.masterGain ? ee() : ie.push(ee)
+    function ar(rr) {
+      br.ctx && br.masterGain ? rr() : qr.push(rr)
     }
 
-    function Oe() {
-      for (; Qe._html5AudioPool.length < Qe.html5PoolSize;) {
-        const ee = new Audio;
-        ee._unlocked = !0, Qe._releaseHtml5Audio(ee)
+    function er() {
+      for (; br._html5AudioPool.length < br.html5PoolSize;) {
+        const rr = new Audio;
+        rr._unlocked = !0, br._releaseHtml5Audio(rr)
       }
-      for (const Me of Qe._howls)
-        if (!Me._webAudio)
-          for (const Pe of Me._getSoundIds()) {
-            var ee;
-            const Be = null === (ee = Me._soundById(Pe)) || void 0 === ee ? void 0 : ee._node;
-            Be && !Be._unlocked && (Be._unlocked = !0, Be.load())
+      for (const Lr of br._howls)
+        if (!Lr._webAudio)
+          for (const tr of Lr._getSoundIds()) {
+            var rr;
+            const pr = null === (rr = Lr._soundById(tr)) || void 0 === rr ? void 0 : rr._node;
+            pr && !pr._unlocked && (pr._unlocked = !0, pr.load())
           }
     }
-    Qe._setup = function() {
-      if (null === de || void 0 === de || de.call(this), Qe.ctx && Qe.masterGain && ie.length > 0) {
-        const Me = ie;
-        ie = [];
-        for (const Pe of Me) try {
-          Pe()
-        } catch (ee) {
-          console.error("Audio output waiter failed", ee)
+    br._setup = function() {
+      if (null === Br || void 0 === Br || Br.call(this), br.ctx && br.masterGain && qr.length > 0) {
+        const Lr = qr;
+        qr = [];
+        for (const tr of Lr) try {
+          tr()
+        } catch (rr) {
+          console.error("Audio output waiter failed", rr)
         }
       }
-    }, (0, Ne.f)() && (Qe._unlockAudio = () => {
-      const ee = Qe.ctx;
-      if (Qe._audioUnlocked || !ee) return;
-      Qe.autoUnlock = !1;
-      const Me = ee.createBuffer(1, 1, 22050);
-      Qe._scratchBuffer = Me;
-      const Pe = new AbortController;
-      let Be = "afterPaint";
-      const fe = () => {
-          var Be;
-          if (Qe._audioUnlocked) return;
-          null === (Be = Qe._autoResume) || void 0 === Be || Be.call(Qe);
-          const fe = ee.createBufferSource();
-          fe.buffer = Me, fe.connect(ee.destination), fe.start(0), ee.resume().catch((() => {})), fe.onended = () => {
-            fe.disconnect(0), Qe._audioUnlocked = !0, Pe.abort();
-            for (const ee of Qe._howls) ee._emit("unlock")
+    }, (0, Cr.g)() && (br._unlockAudio = () => {
+      const rr = br.ctx;
+      if (br._audioUnlocked || !rr) return;
+      br.autoUnlock = !1;
+      const Lr = rr.createBuffer(1, 1, 22050);
+      br._scratchBuffer = Lr;
+      const tr = new AbortController;
+      let pr = "afterPaint";
+      const sr = () => {
+          var pr;
+          if (br._audioUnlocked) return;
+          null === (pr = br._autoResume) || void 0 === pr || pr.call(br);
+          const sr = rr.createBufferSource();
+          sr.buffer = Lr, sr.connect(rr.destination), sr.start(0), rr.resume().catch((() => {})), sr.onended = () => {
+            sr.disconnect(0), br._audioUnlocked = !0, tr.abort();
+            for (const rr of br._howls) rr._emit("unlock")
           }
         },
-        Fe = () => {
-          Oe(), fe()
+        kr = () => {
+          er(), sr()
         },
-        ge = Me => {
-          if (Oe(), "inTap" === Be) {
-            if ("running" === ee.state) return;
-            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), fe()
-          } else "afterPaint" === Be && (Be = "queued", (0, Ee.d)(Me.timeStamp, (() => {
-            Be = "inTap", fe()
+        Sr = Lr => {
+          if (er(), "inTap" === pr) {
+            if ("running" === rr.state) return;
+            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), sr()
+          } else "afterPaint" === pr && (pr = "queued", (0, Kr.b)(Lr.timeStamp, (() => {
+            pr = "inTap", sr()
           })))
         };
-      for (const Ee of ["touchstart", "touchend"]) document.addEventListener(Ee, Fe, {
+      for (const Kr of ["touchstart", "touchend"]) document.addEventListener(Kr, kr, {
         capture: !0,
-        signal: Pe.signal
+        signal: tr.signal
       });
-      for (const Ee of Ne.b) document.addEventListener(Ee, ge, {
+      for (const Kr of Cr.b) document.addEventListener(Kr, Sr, {
         capture: !0,
-        signal: Pe.signal
+        signal: tr.signal
       })
     });
-    let Re = 0;
-    const ue = null === (Be = Qe._autoSuspend) || void 0 === Be ? void 0 : Be.bind(fe.Howler);
+    let Zr = 0;
+    const vr = null === (pr = br._autoSuspend) || void 0 === pr ? void 0 : pr.bind(sr.Howler);
 
-    function Ze() {
-      Se();
+    function wr() {
+      xr();
       const {
-        ctx: ee,
-        masterGain: Me
-      } = Qe;
-      return ee && Me ? {
-        ctx: ee,
-        destination: Me,
-        holdAwake: ee => {
-          var Me, Pe;
-          (Re += ee ? 1 : -1, ee) ? null === (Me = Qe._autoResume) || void 0 === Me || Me.call(Qe): null === (Pe = Qe._autoSuspend) || void 0 === Pe || Pe.call(Qe)
+        ctx: rr,
+        masterGain: Lr
+      } = br;
+      return rr && Lr ? {
+        ctx: rr,
+        destination: Lr,
+        holdAwake: rr => {
+          var Lr, tr;
+          (Zr += rr ? 1 : -1, rr) ? null === (Lr = br._autoResume) || void 0 === Lr || Lr.call(br): null === (tr = br._autoSuspend) || void 0 === tr || tr.call(br)
         },
         wake: () => {
-          var Me;
-          "running" !== ee.state && (null === (Me = Qe._autoResume) || void 0 === Me || Me.call(Qe), ee.resume().catch((() => {})))
+          var Lr;
+          "running" !== rr.state && (null === (Lr = br._autoResume) || void 0 === Lr || Lr.call(br), rr.resume().catch((() => {})))
         }
       } : null
     }
 
-    function Se() {
-      var ee;
-      (Qe.volume(), Qe.ctx && Qe.autoUnlock) && (null === (ee = Qe._unlockAudio) || void 0 === ee || ee.call(Qe))
+    function xr() {
+      var rr;
+      (br.volume(), br.ctx && br.autoUnlock) && (null === (rr = br._unlockAudio) || void 0 === rr || rr.call(br))
     }
-    ue && (Qe._autoSuspend = () => Re > 0 ? fe.Howler : ue())
+    vr && (br._autoSuspend = () => Zr > 0 ? sr.Howler : vr())
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

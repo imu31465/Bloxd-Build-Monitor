@@ -1,84 +1,84 @@
 export const id = 229;
 export const ids = [229, 230];
 export const modules = {
-  35918: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      reportJsMainStall: () => Qe,
-      resetJsMainStallReport: () => Fe
+  35762: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      reportJsMainStall: () => br,
+      resetJsMainStallReport: () => kr
     });
-    var Be = Pe(35920),
-      fe = Pe(2070),
-      Ee = Pe(35929);
-    let Ne = !1;
+    var pr = tr(35768),
+      sr = tr(2039),
+      Kr = tr(35771);
+    let Cr = !1;
 
-    function Qe(ee, Me, Pe, Qe) {
-      Ne || (Ne = !0, (0, fe.reportClientError)("wasm_load", (0, Ee.d)(ee, Me, Pe, Qe, (0, Ee.f)()), "JS-mainStall", !0, Be.CAPPED_COUNTS_VISIT_CAP))
+    function br(rr, Lr, tr, br) {
+      Cr || (Cr = !0, (0, sr.reportClientError)("wasm_load", (0, Kr.d)(rr, Lr, tr, br, (0, Kr.h)()), "JS-mainStall", !0, pr.CAPPED_COUNTS_VISIT_CAP))
     }
 
-    function Fe() {
-      Ne = !1
+    function kr() {
+      Cr = !1
     }
   },
-  35929: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Qe,
-      f: () => Ne
+  35771: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => br,
+      h: () => Cr
     });
-    var Be = Pe(270),
-      fe = Pe(143),
-      Ee = Pe(35932);
+    var pr = tr(278),
+      sr = tr(142),
+      Kr = tr(35773);
 
-    function Ne() {
-      var ee, Me, Pe;
-      return null !== (ee = (0, Be.f)(null !== (Me = null === (Pe = (0, fe.s)()) || void 0 === Pe ? void 0 : Pe.renderer) && void 0 !== Me ? Me : null, (0, fe.o)())) && void 0 !== ee ? ee : "unknown"
+    function Cr() {
+      var rr, Lr, tr;
+      return null !== (rr = (0, pr.h)(null !== (Lr = null === (tr = (0, sr.p)()) || void 0 === tr ? void 0 : tr.renderer) && void 0 !== Lr ? Lr : null, (0, sr.n)())) && void 0 !== rr ? rr : "unknown"
     }
 
-    function Qe(ee, Me, Pe, Be, fe) {
-      const Ne = null === Me ? "untimed" : `${Math.round(Me)} ms`;
-      return `frames stalled, ${Pe}, gpu ${(0,Ee.e)(fe)}, blocking ${Ne}, drawn ${Math.round(ee)} ms apart, timers ${Be.timers}, timer gap ${Math.round(Be.longestGapMs)} ms`
+    function br(rr, Lr, tr, pr, sr) {
+      const Cr = null === Lr ? "untimed" : `${Math.round(Lr)} ms`;
+      return `frames stalled, ${tr}, gpu ${(0,Kr.d)(sr)}, blocking ${Cr}, drawn ${Math.round(rr)} ms apart, timers ${pr.timers}, timer gap ${Math.round(pr.longestGapMs)} ms`
     }
   },
-  35920: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      CAPPED_COUNTS_VISIT_CAP: () => Ee,
-      reportCappedWasmFailure: () => Fe,
-      reportUncappedWasmFailure: () => Qe,
-      reportWasmCrash: () => fe,
-      reportWasmFailure: () => Ne
+  35768: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      CAPPED_COUNTS_VISIT_CAP: () => Kr,
+      reportCappedWasmFailure: () => kr,
+      reportUncappedWasmFailure: () => br,
+      reportWasmCrash: () => sr,
+      reportWasmFailure: () => Cr
     });
-    var Be = Pe(2070);
+    var pr = tr(2039);
 
-    function fe(ee) {
-      (0, Be.reportClientError)("wasm_load", ee.message, ee.code)
+    function sr(rr) {
+      (0, pr.reportClientError)("wasm_load", rr.message, rr.code)
     }
-    const Ee = Be.MAX_ERRORS_PER_VISIT - 4;
+    const Kr = pr.MAX_ERRORS_PER_VISIT - 4;
 
-    function Ne(ee, Me, Pe, fe) {
-      (0, Be.reportClientError)(ee, Me, Pe, !1, Be.MAX_ERRORS_PER_VISIT, {
-        context: fe
+    function Cr(rr, Lr, tr, sr) {
+      (0, pr.reportClientError)(rr, Lr, tr, !1, pr.MAX_ERRORS_PER_VISIT, {
+        context: sr
       })
     }
 
-    function Qe(ee, Me, Pe, fe) {
-      (0, Be.reportClientError)(ee, Me, Pe, !1, 1 / 0, {
-        context: fe
+    function br(rr, Lr, tr, sr) {
+      (0, pr.reportClientError)(rr, Lr, tr, !1, 1 / 0, {
+        context: sr
       })
     }
 
-    function Fe(ee, Me, Pe, fe) {
-      (0, Be.reportClientError)(ee, Me, Pe, !1, Ee, {
-        context: fe
+    function kr(rr, Lr, tr, sr) {
+      (0, pr.reportClientError)(rr, Lr, tr, !1, Kr, {
+        context: sr
       })
     }
   },
-  35932: (ee, Me, Pe) => {
-    function Be(ee) {
-      return String(ee).replace(/\d/g, (ee => String.fromCharCode(97 + Number(ee))))
+  35773: (rr, Lr, tr) => {
+    function pr(rr) {
+      return String(rr).replace(/\d/g, (rr => String.fromCharCode(97 + Number(rr))))
     }
-    Pe.d(Me, {
-      e: () => Be
+    tr.d(Lr, {
+      d: () => pr
     })
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

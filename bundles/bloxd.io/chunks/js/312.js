@@ -1,573 +1,369 @@
 export const id = 312;
 export const ids = [312];
 export const modules = {
-  43480: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => De,
-      d: () => re,
-      g: () => Ze,
-      h: () => Se,
-      j: () => ue,
-      l: () => Re
+  54882: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => pr
     });
-    var Be = Pe(43032),
-      fe = Pe(43100),
-      Ee = Pe(39549),
-      Ne = Pe(43146),
-      Qe = Pe(43489),
-      Fe = Pe(43360),
-      ge = Pe(43062),
-      Ue = Pe(43356),
-      Ke = Pe(39574),
-      ke = Pe(43338),
-      ie = Pe(43331),
-      de = Pe(43371),
-      me = Pe(39593);
-    const Oe = {
-      effect: null,
-      subMesh: null
-    };
-    class Re extends Ue.e {
-      constructor(ee, Me, Pe) {
-        let Be = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-        super(ee, Me, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4]), this._textures = {}, this._internalTextures = {}, this._textureArrays = {}, this._externalTextures = {}, this._floats = {}, this._ints = {}, this._uints = {}, this._floatsArrays = {}, this._colors3 = {}, this._colors3Arrays = {}, this._colors4 = {}, this._colors4Arrays = {}, this._vectors2 = {}, this._vectors3 = {}, this._vectors4 = {}, this._quaternions = {}, this._quaternionsArrays = {}, this._matrices = {}, this._matrixArrays = {}, this._matrices3x3 = {}, this._matrices2x2 = {}, this._vectors2Arrays = {}, this._vectors3Arrays = {}, this._vectors4Arrays = {}, this._uniformBuffers = {}, this._textureSamplers = {}, this._storageBuffers = {}, this._cachedWorldViewMatrix = new Ee.e, this._cachedWorldViewProjectionMatrix = new Ee.e, this._multiview = !1, this._vertexPullingMetadata = null, this._materialHelperNeedsPreviousMatrices = !1, this._shaderPath = Pe, this._options = {
-          needAlphaBlending: !1,
-          needAlphaTesting: !1,
-          attributes: ["position", "normal", "uv"],
-          uniforms: ["worldViewProjection"],
-          uniformBuffers: [],
-          samplers: [],
-          externalTextures: [],
-          samplerObjects: [],
-          storageBuffers: [],
-          defines: [],
-          useClipPlane: !1,
-          ...Be
+    class pr {}
+    pr.AUTOSAMPLERSUFFIX = "Sampler", pr.DISABLEUA = "#define DISABLE_UNIFORMITY_ANALYSIS", pr.ALPHA_DISABLE = 0, pr.ALPHA_ADD = 1, pr.ALPHA_COMBINE = 2, pr.ALPHA_SUBTRACT = 3, pr.ALPHA_MULTIPLY = 4, pr.ALPHA_MAXIMIZED = 5, pr.ALPHA_ONEONE = 6, pr.ALPHA_PREMULTIPLIED = 7, pr.ALPHA_PREMULTIPLIED_PORTERDUFF = 8, pr.ALPHA_INTERPOLATE = 9, pr.ALPHA_SCREENMODE = 10, pr.ALPHA_ONEONE_ONEONE = 11, pr.ALPHA_ALPHATOCOLOR = 12, pr.ALPHA_REVERSEONEMINUS = 13, pr.ALPHA_SRC_DSTONEMINUSSRCALPHA = 14, pr.ALPHA_ONEONE_ONEZERO = 15, pr.ALPHA_EXCLUSION = 16, pr.ALPHA_LAYER_ACCUMULATE = 17, pr.ALPHA_MIN = 18, pr.ALPHA_MAX = 19, pr.ALPHA_DUAL_SRC0_ADD_SRC1xDST = 20, pr.ALPHA_REPLACE_COLOR = 21, pr.ALPHA_EQUATION_ADD = 0, pr.ALPHA_EQUATION_SUBSTRACT = 1, pr.ALPHA_EQUATION_REVERSE_SUBTRACT = 2, pr.ALPHA_EQUATION_MAX = 3, pr.ALPHA_EQUATION_MIN = 4, pr.ALPHA_EQUATION_DARKEN = 5, pr.DELAYLOADSTATE_NONE = 0, pr.DELAYLOADSTATE_LOADED = 1, pr.DELAYLOADSTATE_LOADING = 2, pr.DELAYLOADSTATE_NOTLOADED = 4, pr.NEVER = 512, pr.ALWAYS = 519, pr.LESS = 513, pr.EQUAL = 514, pr.LEQUAL = 515, pr.GREATER = 516, pr.GEQUAL = 518, pr.NOTEQUAL = 517, pr.KEEP = 7680, pr.ZERO = 0, pr.REPLACE = 7681, pr.INCR = 7682, pr.DECR = 7683, pr.INVERT = 5386, pr.INCR_WRAP = 34055, pr.DECR_WRAP = 34056, pr.TEXTURE_CLAMP_ADDRESSMODE = 0, pr.TEXTURE_WRAP_ADDRESSMODE = 1, pr.TEXTURE_MIRROR_ADDRESSMODE = 2, pr.TEXTURE_REPETITION_NONE = 0, pr.TEXTURE_REPETITION_NOISE_BLEND = 1, pr.TEXTURE_REPETITION_HEX_TILING = 2, pr.TEXTURE_REPETITION_TILE_RANDOMIZATION = 3, pr.TEXTURE_REPETITION_VORONOI_BOMBING = 4, pr.TEXTURE_CREATIONFLAG_STORAGE = 1, pr.TEXTUREFORMAT_ALPHA = 0, pr.TEXTUREFORMAT_LUMINANCE = 1, pr.TEXTUREFORMAT_LUMINANCE_ALPHA = 2, pr.TEXTUREFORMAT_RGB = 4, pr.TEXTUREFORMAT_RGBA = 5, pr.TEXTUREFORMAT_RED = 6, pr.TEXTUREFORMAT_R = 6, pr.TEXTUREFORMAT_R16_UNORM = 33322, pr.TEXTUREFORMAT_RG16_UNORM = 33324, pr.TEXTUREFORMAT_RGB16_UNORM = 32852, pr.TEXTUREFORMAT_RGBA16_UNORM = 32859, pr.TEXTUREFORMAT_R16_SNORM = 36760, pr.TEXTUREFORMAT_RG16_SNORM = 36761, pr.TEXTUREFORMAT_RGB16_SNORM = 36762, pr.TEXTUREFORMAT_RGBA16_SNORM = 36763, pr.TEXTUREFORMAT_RG = 7, pr.TEXTUREFORMAT_RED_INTEGER = 8, pr.TEXTUREFORMAT_R_INTEGER = 8, pr.TEXTUREFORMAT_RG_INTEGER = 9, pr.TEXTUREFORMAT_RGB_INTEGER = 10, pr.TEXTUREFORMAT_RGBA_INTEGER = 11, pr.TEXTUREFORMAT_BGRA = 12, pr.TEXTUREFORMAT_DEPTH24_STENCIL8 = 13, pr.TEXTUREFORMAT_DEPTH32_FLOAT = 14, pr.TEXTUREFORMAT_DEPTH16 = 15, pr.TEXTUREFORMAT_DEPTH24 = 16, pr.TEXTUREFORMAT_DEPTH24UNORM_STENCIL8 = 17, pr.TEXTUREFORMAT_DEPTH32FLOAT_STENCIL8 = 18, pr.TEXTUREFORMAT_STENCIL8 = 19, pr.TEXTUREFORMAT_UNDEFINED = 4294967295, pr.TEXTUREFORMAT_COMPRESSED_RGBA_BPTC_UNORM = 36492, pr.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_BPTC_UNORM = 36493, pr.TEXTUREFORMAT_COMPRESSED_RGB_BPTC_UNSIGNED_FLOAT = 36495, pr.TEXTUREFORMAT_COMPRESSED_RGB_BPTC_SIGNED_FLOAT = 36494, pr.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT5 = 33779, pr.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT5_EXT = 35919, pr.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT3 = 33778, pr.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT3_EXT = 35918, pr.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT1 = 33777, pr.TEXTUREFORMAT_COMPRESSED_RGB_S3TC_DXT1 = 33776, pr.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT1_EXT = 35917, pr.TEXTUREFORMAT_COMPRESSED_SRGB_S3TC_DXT1_EXT = 35916, pr.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_4x4 = 37808, pr.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_5x4 = 37809, pr.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_5x5 = 37810, pr.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_6x5 = 37811, pr.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_6x6 = 37812, pr.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x5 = 37813, pr.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x6 = 37814, pr.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x8 = 37815, pr.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x5 = 37816, pr.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x6 = 37817, pr.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x8 = 37818, pr.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x10 = 37819, pr.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_12x10 = 37820, pr.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_12x12 = 37821, pr.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_4x4_KHR = 37840, pr.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_5x4_KHR = 37841, pr.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_5x5_KHR = 37842, pr.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_6x5_KHR = 37843, pr.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_6x6_KHR = 37844, pr.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x5_KHR = 37845, pr.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x6_KHR = 37846, pr.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x8_KHR = 37847, pr.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x5_KHR = 37848, pr.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x6_KHR = 37849, pr.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x8_KHR = 37850, pr.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x10_KHR = 37851, pr.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_12x10_KHR = 37852, pr.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_12x12_KHR = 37853, pr.TEXTUREFORMAT_COMPRESSED_RGB_ETC1_WEBGL = 36196, pr.TEXTUREFORMAT_COMPRESSED_RGB8_ETC2 = 37492, pr.TEXTUREFORMAT_COMPRESSED_SRGB8_ETC2 = 37493, pr.TEXTUREFORMAT_COMPRESSED_RGB8_PUNCHTHROUGH_ALPHA1_ETC2 = 37494, pr.TEXTUREFORMAT_COMPRESSED_SRGB8_PUNCHTHROUGH_ALPHA1_ETC2 = 37495, pr.TEXTUREFORMAT_COMPRESSED_RGBA8_ETC2_EAC = 37496, pr.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ETC2_EAC = 37497, pr.TEXTURETYPE_UNSIGNED_BYTE = 0, pr.TEXTURETYPE_UNSIGNED_INT = 0, pr.TEXTURETYPE_FLOAT = 1, pr.TEXTURETYPE_HALF_FLOAT = 2, pr.TEXTURETYPE_BYTE = 3, pr.TEXTURETYPE_SHORT = 4, pr.TEXTURETYPE_UNSIGNED_SHORT = 5, pr.TEXTURETYPE_INT = 6, pr.TEXTURETYPE_UNSIGNED_INTEGER = 7, pr.TEXTURETYPE_UNSIGNED_SHORT_4_4_4_4 = 8, pr.TEXTURETYPE_UNSIGNED_SHORT_5_5_5_1 = 9, pr.TEXTURETYPE_UNSIGNED_SHORT_5_6_5 = 10, pr.TEXTURETYPE_UNSIGNED_INT_2_10_10_10_REV = 11, pr.TEXTURETYPE_UNSIGNED_INT_24_8 = 12, pr.TEXTURETYPE_UNSIGNED_INT_10F_11F_11F_REV = 13, pr.TEXTURETYPE_UNSIGNED_INT_5_9_9_9_REV = 14, pr.TEXTURETYPE_FLOAT_32_UNSIGNED_INT_24_8_REV = 15, pr.TEXTURETYPE_UNDEFINED = 16, pr.TEXTURE_2D = 3553, pr.TEXTURE_2D_ARRAY = 35866, pr.TEXTURE_CUBE_MAP = 34067, pr.TEXTURE_CUBE_MAP_ARRAY = 3735928559, pr.TEXTURE_3D = 32879, pr.TEXTURE_NEAREST_SAMPLINGMODE = 1, pr.TEXTURE_NEAREST_NEAREST = 1, pr.TEXTURE_BILINEAR_SAMPLINGMODE = 2, pr.TEXTURE_LINEAR_LINEAR = 2, pr.TEXTURE_TRILINEAR_SAMPLINGMODE = 3, pr.TEXTURE_LINEAR_LINEAR_MIPLINEAR = 3, pr.TEXTURE_NEAREST_NEAREST_MIPNEAREST = 4, pr.TEXTURE_NEAREST_LINEAR_MIPNEAREST = 5, pr.TEXTURE_NEAREST_LINEAR_MIPLINEAR = 6, pr.TEXTURE_NEAREST_LINEAR = 7, pr.TEXTURE_NEAREST_NEAREST_MIPLINEAR = 8, pr.TEXTURE_LINEAR_NEAREST_MIPNEAREST = 9, pr.TEXTURE_LINEAR_NEAREST_MIPLINEAR = 10, pr.TEXTURE_LINEAR_LINEAR_MIPNEAREST = 11, pr.TEXTURE_LINEAR_NEAREST = 12, pr.TEXTURE_EXPLICIT_MODE = 0, pr.TEXTURE_SPHERICAL_MODE = 1, pr.TEXTURE_PLANAR_MODE = 2, pr.TEXTURE_CUBIC_MODE = 3, pr.TEXTURE_PROJECTION_MODE = 4, pr.TEXTURE_SKYBOX_MODE = 5, pr.TEXTURE_INVCUBIC_MODE = 6, pr.TEXTURE_EQUIRECTANGULAR_MODE = 7, pr.TEXTURE_FIXED_EQUIRECTANGULAR_MODE = 8, pr.TEXTURE_FIXED_EQUIRECTANGULAR_MIRRORED_MODE = 9, pr.TEXTURE_FILTERING_QUALITY_OFFLINE = 4096, pr.TEXTURE_FILTERING_QUALITY_HIGH = 64, pr.TEXTURE_FILTERING_QUALITY_MEDIUM = 16, pr.TEXTURE_FILTERING_QUALITY_LOW = 8, pr.SCALEMODE_FLOOR = 1, pr.SCALEMODE_NEAREST = 2, pr.SCALEMODE_CEILING = 3, pr.MATERIAL_TextureDirtyFlag = 1, pr.MATERIAL_LightDirtyFlag = 2, pr.MATERIAL_FresnelDirtyFlag = 4, pr.MATERIAL_AttributesDirtyFlag = 8, pr.MATERIAL_MiscDirtyFlag = 16, pr.MATERIAL_PrePassDirtyFlag = 32, pr.MATERIAL_ImageProcessingDirtyFlag = 64, pr.MATERIAL_AllDirtyFlag = 127, pr.MATERIAL_TriangleFillMode = 0, pr.MATERIAL_WireFrameFillMode = 1, pr.MATERIAL_PointFillMode = 2, pr.MATERIAL_PointListDrawMode = 3, pr.MATERIAL_LineListDrawMode = 4, pr.MATERIAL_LineLoopDrawMode = 5, pr.MATERIAL_LineStripDrawMode = 6, pr.MATERIAL_TriangleStripDrawMode = 7, pr.MATERIAL_TriangleFanDrawMode = 8, pr.MATERIAL_ClockWiseSideOrientation = 0, pr.MATERIAL_CounterClockWiseSideOrientation = 1, pr.MATERIAL_DIFFUSE_MODEL_E_OREN_NAYAR = 0, pr.MATERIAL_DIFFUSE_MODEL_BURLEY = 1, pr.MATERIAL_DIFFUSE_MODEL_LAMBERT = 2, pr.MATERIAL_DIFFUSE_MODEL_LEGACY = 3, pr.MATERIAL_DIELECTRIC_SPECULAR_MODEL_GLTF = 0, pr.MATERIAL_DIELECTRIC_SPECULAR_MODEL_OPENPBR = 1, pr.MATERIAL_CONDUCTOR_SPECULAR_MODEL_GLTF = 0, pr.MATERIAL_CONDUCTOR_SPECULAR_MODEL_OPENPBR = 1, pr.ACTION_NothingTrigger = 0, pr.ACTION_OnPickTrigger = 1, pr.ACTION_OnLeftPickTrigger = 2, pr.ACTION_OnRightPickTrigger = 3, pr.ACTION_OnCenterPickTrigger = 4, pr.ACTION_OnPickDownTrigger = 5, pr.ACTION_OnDoublePickTrigger = 6, pr.ACTION_OnPickUpTrigger = 7, pr.ACTION_OnPickOutTrigger = 16, pr.ACTION_OnLongPressTrigger = 8, pr.ACTION_OnPointerOverTrigger = 9, pr.ACTION_OnPointerOutTrigger = 10, pr.ACTION_OnEveryFrameTrigger = 11, pr.ACTION_OnIntersectionEnterTrigger = 12, pr.ACTION_OnIntersectionExitTrigger = 13, pr.ACTION_OnKeyDownTrigger = 14, pr.ACTION_OnKeyUpTrigger = 15, pr.PARTICLES_BILLBOARDMODE_Y = 2, pr.PARTICLES_BILLBOARDMODE_ALL = 7, pr.PARTICLES_BILLBOARDMODE_STRETCHED = 8, pr.PARTICLES_BILLBOARDMODE_STRETCHED_LOCAL = 9, pr.MESHES_CULLINGSTRATEGY_STANDARD = 0, pr.MESHES_CULLINGSTRATEGY_BOUNDINGSPHERE_ONLY = 1, pr.MESHES_CULLINGSTRATEGY_OPTIMISTIC_INCLUSION = 2, pr.MESHES_CULLINGSTRATEGY_OPTIMISTIC_INCLUSION_THEN_BSPHERE_ONLY = 3, pr.SCENELOADER_NO_LOGGING = 0, pr.SCENELOADER_MINIMAL_LOGGING = 1, pr.SCENELOADER_SUMMARY_LOGGING = 2, pr.SCENELOADER_DETAILED_LOGGING = 3, pr.PREPASS_IRRADIANCE_LEGACY_TEXTURE_TYPE = 0, pr.PREPASS_POSITION_TEXTURE_TYPE = 1, pr.PREPASS_VELOCITY_TEXTURE_TYPE = 2, pr.PREPASS_REFLECTIVITY_TEXTURE_TYPE = 3, pr.PREPASS_COLOR_TEXTURE_TYPE = 4, pr.PREPASS_DEPTH_TEXTURE_TYPE = 5, pr.PREPASS_NORMAL_TEXTURE_TYPE = 6, pr.PREPASS_ALBEDO_SQRT_TEXTURE_TYPE = 7, pr.PREPASS_WORLD_NORMAL_TEXTURE_TYPE = 8, pr.PREPASS_LOCAL_POSITION_TEXTURE_TYPE = 9, pr.PREPASS_SCREENSPACE_DEPTH_TEXTURE_TYPE = 10, pr.PREPASS_VELOCITY_LINEAR_TEXTURE_TYPE = 11, pr.PREPASS_ALBEDO_TEXTURE_TYPE = 12, pr.PREPASS_NORMALIZED_VIEW_DEPTH_TEXTURE_TYPE = 13, pr.PREPASS_IRRADIANCE_TEXTURE_TYPE = 14, pr.PREPASS_OBJECT_ID_TEXTURE_TYPE = 15, pr.PREPASS_MESH_BLEND_TAG_TEXTURE_TYPE = 16, pr.BUFFER_CREATIONFLAG_READ = 1, pr.BUFFER_CREATIONFLAG_WRITE = 2, pr.BUFFER_CREATIONFLAG_READWRITE = 3, pr.BUFFER_CREATIONFLAG_UNIFORM = 4, pr.BUFFER_CREATIONFLAG_VERTEX = 8, pr.BUFFER_CREATIONFLAG_INDEX = 16, pr.BUFFER_CREATIONFLAG_STORAGE = 32, pr.BUFFER_CREATIONFLAG_INDIRECT = 64, pr.RENDERPASS_MAIN = 0, pr.INPUT_ALT_KEY = 18, pr.INPUT_CTRL_KEY = 17, pr.INPUT_META_KEY1 = 91, pr.INPUT_META_KEY2 = 92, pr.INPUT_META_KEY3 = 93, pr.INPUT_SHIFT_KEY = 16, pr.SNAPSHOTRENDERING_STANDARD = 0, pr.SNAPSHOTRENDERING_FAST = 1, pr.PERSPECTIVE_CAMERA = 0, pr.ORTHOGRAPHIC_CAMERA = 1, pr.FOVMODE_VERTICAL_FIXED = 0, pr.FOVMODE_HORIZONTAL_FIXED = 1, pr.RIG_MODE_NONE = 0, pr.RIG_MODE_STEREOSCOPIC_ANAGLYPH = 10, pr.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL = 11, pr.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED = 12, pr.RIG_MODE_STEREOSCOPIC_OVERUNDER = 13, pr.RIG_MODE_STEREOSCOPIC_INTERLACED = 14, pr.RIG_MODE_VR = 20, pr.RIG_MODE_CUSTOM = 22, pr.MAX_SUPPORTED_UV_SETS = 6, pr.GL_ALPHA_EQUATION_ADD = 32774, pr.GL_ALPHA_EQUATION_MIN = 32775, pr.GL_ALPHA_EQUATION_MAX = 32776, pr.GL_ALPHA_EQUATION_SUBTRACT = 32778, pr.GL_ALPHA_EQUATION_REVERSE_SUBTRACT = 32779, pr.GL_ALPHA_FUNCTION_SRC = 768, pr.GL_ALPHA_FUNCTION_ONE_MINUS_SRC_COLOR = 769, pr.GL_ALPHA_FUNCTION_SRC_ALPHA = 770, pr.GL_ALPHA_FUNCTION_ONE_MINUS_SRC_ALPHA = 771, pr.GL_ALPHA_FUNCTION_DST_ALPHA = 772, pr.GL_ALPHA_FUNCTION_ONE_MINUS_DST_ALPHA = 773, pr.GL_ALPHA_FUNCTION_DST_COLOR = 774, pr.GL_ALPHA_FUNCTION_ONE_MINUS_DST_COLOR = 775, pr.GL_ALPHA_FUNCTION_SRC_ALPHA_SATURATED = 776, pr.GL_ALPHA_FUNCTION_CONSTANT_COLOR = 32769, pr.GL_ALPHA_FUNCTION_ONE_MINUS_CONSTANT_COLOR = 32770, pr.GL_ALPHA_FUNCTION_CONSTANT_ALPHA = 32771, pr.GL_ALPHA_FUNCTION_ONE_MINUS_CONSTANT_ALPHA = 32772, pr.GL_ALPHA_FUNCTION_SRC1_COLOR = 35065, pr.GL_ALPHA_FUNCTION_ONE_MINUS_SRC1_COLOR = 35066, pr.GL_ALPHA_FUNCTION_SRC1_ALPHA = 34185, pr.GL_ALPHA_FUNCTION_ONE_MINUS_SRC1_ALPHA = 35067, pr.SnippetUrl = "https://snippet.babylonjs.com", pr.FOGMODE_NONE = 0, pr.FOGMODE_EXP = 1, pr.FOGMODE_EXP2 = 2, pr.FOGMODE_LINEAR = 3, pr.BYTE = 5120, pr.UNSIGNED_BYTE = 5121, pr.SHORT = 5122, pr.UNSIGNED_SHORT = 5123, pr.INT = 5124, pr.UNSIGNED_INT = 5125, pr.FLOAT = 5126, pr.HALF_FLOAT = 5131, pr.PositionKind = "position", pr.NormalKind = "normal", pr.TangentKind = "tangent", pr.UVKind = "uv", pr.UV2Kind = "uv2", pr.UV3Kind = "uv3", pr.UV4Kind = "uv4", pr.UV5Kind = "uv5", pr.UV6Kind = "uv6", pr.ColorKind = "color", pr.ColorInstanceKind = "instanceColor", pr.MatricesIndicesKind = "matricesIndices", pr.MatricesWeightsKind = "matricesWeights", pr.MatricesIndicesExtraKind = "matricesIndicesExtra", pr.MatricesWeightsExtraKind = "matricesWeightsExtra", pr.ANIMATIONTYPE_FLOAT = 0, pr.ANIMATIONTYPE_VECTOR3 = 1, pr.ANIMATIONTYPE_QUATERNION = 2, pr.ANIMATIONTYPE_MATRIX = 3, pr.ANIMATIONTYPE_COLOR3 = 4, pr.ANIMATIONTYPE_COLOR4 = 7, pr.ANIMATIONTYPE_VECTOR2 = 5, pr.ANIMATIONTYPE_SIZE = 6, pr.ShadowMinZ = 0, pr.ShadowMaxZ = 1e4, pr.OUTLINELAYER_SAMPLING_TRIDIRECTIONAL = 0, pr.OUTLINELAYER_SAMPLING_OCTADIRECTIONAL = 1
+  },
+  54862: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => kr
+    });
+    var pr = tr(42778),
+      sr = tr(42784),
+      Kr = tr(39282),
+      Cr = tr(43042),
+      br = tr(42997);
+    let kr = (() => {
+      var rr;
+      let Lr, tr, kr, Sr, Rr = Cr.e,
+        Nr = [];
+      return rr = class extends Rr {
+        constructor() {
+          super(...arguments), this._position = (0, pr.j)(this, Nr), this._needProjectionMatrixCompute = !0, this._viewMatrix = Kr.c.Identity(), this._projectionMatrix = Kr.c.Identity()
         }
+        _setPosition(rr) {
+          this._position = rr
+        }
+        get position() {
+          return this._position
+        }
+        set position(rr) {
+          this._setPosition(rr)
+        }
+        _setDirection(rr) {
+          this._direction = rr
+        }
+        get direction() {
+          return this._direction
+        }
+        set direction(rr) {
+          this._setDirection(rr)
+        }
+        get shadowMinZ() {
+          return this._shadowMinZ
+        }
+        set shadowMinZ(rr) {
+          this._shadowMinZ = rr, this.forceProjectionMatrixCompute()
+        }
+        get shadowMaxZ() {
+          return this._shadowMaxZ
+        }
+        set shadowMaxZ(rr) {
+          this._shadowMaxZ = rr, this.forceProjectionMatrixCompute()
+        }
+        computeTransformedInformation() {
+          return !(!this.parent || !this.parent.getWorldMatrix) && (this.transformedPosition || (this.transformedPosition = Kr.r.Zero()), Kr.r.TransformCoordinatesToRef(this.position, this.parent.getWorldMatrix(), this.transformedPosition), this.direction && (this.transformedDirection || (this.transformedDirection = Kr.r.Zero()), Kr.r.TransformNormalToRef(this.direction, this.parent.getWorldMatrix(), this.transformedDirection)), !0)
+        }
+        getDepthScale() {
+          return 50
+        }
+        getShadowDirection(rr) {
+          return this.transformedDirection ? this.transformedDirection : this.direction
+        }
+        getAbsolutePosition() {
+          return this.transformedPosition ? this.transformedPosition : this.position
+        }
+        setDirectionToTarget(rr) {
+          return this.direction = Kr.r.Normalize(rr.subtract(this.position)), this.direction
+        }
+        getRotation() {
+          this.direction.normalize();
+          const rr = Kr.r.Cross(this.direction, br.d.Y),
+            Lr = Kr.r.Cross(rr, this.direction);
+          return Kr.r.RotationFromAxis(rr, Lr, this.direction)
+        }
+        needCube() {
+          return !1
+        }
+        needProjectionMatrixCompute() {
+          return this._needProjectionMatrixCompute
+        }
+        forceProjectionMatrixCompute() {
+          this._needProjectionMatrixCompute = !0
+        }
+        _initCache() {
+          super._initCache(), this._cache.position = Kr.r.Zero()
+        }
+        _isSynchronized() {
+          return !!this._cache.position.equals(this.position)
+        }
+        computeWorldMatrix(rr) {
+          return !rr && this.isSynchronized() ? (this._currentRenderId = this.rM().getRenderId(), this._worldMatrix) : (this._updateCache(), this._cache.position.gJ(this.position), this._worldMatrix || (this._worldMatrix = Kr.c.Identity()), Kr.c.TranslationToRef(this.position.x, this.position.y, this.position.z, this._worldMatrix), this.parent && this.parent.getWorldMatrix && (this._worldMatrix.multiplyToRef(this.parent.getWorldMatrix(), this._worldMatrix), this._markSyncedWithParent()), this._worldMatrixDeterminantIsDirty = !0, this._worldMatrix)
+        }
+        getDepthMinZ(rr) {
+          return void 0 !== this.shadowMinZ ? this.shadowMinZ : rr?.minZ || 0
+        }
+        getDepthMaxZ(rr) {
+          return void 0 !== this.shadowMaxZ ? this.shadowMaxZ : rr?.maxZ || 1e4
+        }
+        setShadowProjectionMatrix(rr, Lr, tr) {
+          return this.customProjectionMatrixBuilder ? this.customProjectionMatrixBuilder(Lr, tr, rr) : this._setDefaultShadowProjectionMatrix(rr, Lr, tr), this
+        }
+        _syncParentEnabledState() {
+          super._syncParentEnabledState(), this.parent && this.parent.getWorldMatrix || (this.transformedPosition = null, this.transformedDirection = null)
+        }
+        getViewMatrix(rr) {
+          const Lr = Kr.k.ra[0];
+          let tr = this.position;
+          this.computeTransformedInformation() && (tr = this.transformedPosition), Kr.r.NormalizeToRef(this.getShadowDirection(rr), Lr), 1 === Math.abs(Kr.r.Dot(Lr, Kr.r.Up())) && (Lr.z = 1e-13);
+          const pr = Kr.k.ra[1];
+          return tr.addToRef(Lr, pr), Kr.c.LookAtLHToRef(tr, pr, Kr.r.Up(), this._viewMatrix), this._viewMatrix
+        }
+        getProjectionMatrix(rr, Lr) {
+          return this.setShadowProjectionMatrix(this._projectionMatrix, rr ?? this._viewMatrix, Lr ?? []), this._projectionMatrix
+        }
+      }, (() => {
+        const Kr = "function" === typeof Symbol && Symbol.metadata ? Object.create(Rr[Symbol.metadata] ?? null) : void 0;
+        Lr = [(0, sr.P)()], tr = [(0, sr.P)()], kr = [(0, sr.T)()], Sr = [(0, sr.T)()], (0, pr.h)(rr, null, Lr, {
+          kind: "getter",
+          name: "position",
+          static: !1,
+          private: !1,
+          access: {
+            has: rr => "position" in rr,
+            get: rr => rr.position
+          },
+          metadata: Kr
+        }, null, Nr), (0, pr.h)(rr, null, tr, {
+          kind: "getter",
+          name: "direction",
+          static: !1,
+          private: !1,
+          access: {
+            has: rr => "direction" in rr,
+            get: rr => rr.direction
+          },
+          metadata: Kr
+        }, null, Nr), (0, pr.h)(rr, null, kr, {
+          kind: "getter",
+          name: "shadowMinZ",
+          static: !1,
+          private: !1,
+          access: {
+            has: rr => "shadowMinZ" in rr,
+            get: rr => rr.shadowMinZ
+          },
+          metadata: Kr
+        }, null, Nr), (0, pr.h)(rr, null, Sr, {
+          kind: "getter",
+          name: "shadowMaxZ",
+          static: !1,
+          private: !1,
+          access: {
+            has: rr => "shadowMaxZ" in rr,
+            get: rr => rr.shadowMaxZ
+          },
+          metadata: Kr
+        }, null, Nr), Kr && Object.defineProperty(rr, Symbol.metadata, {
+          enumerable: !0,
+          configurable: !0,
+          writable: !0,
+          value: Kr
+        })
+      })(), rr
+    })()
+  },
+  54880: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => sr
+    });
+    var pr = tr(43254);
+    class sr extends pr.f {
+      constructor(rr, Lr, tr, sr, Kr) {
+        let Cr = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          br = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+          kr = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 3,
+          Sr = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0,
+          Rr = arguments.length > 9 ? arguments[9] : void 0,
+          Nr = arguments.length > 10 ? arguments[10] : void 0,
+          yr = arguments.length > 11 ? arguments[11] : void 0,
+          qr = arguments.length > 12 ? arguments[12] : void 0;
+        super(null, Kr, !Cr, br, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, Rr), this.format = sr, this._engine && (this._engine._caps.textureFloatLinearFiltering || 1 !== Sr || (kr = 1), this._engine._caps.textureHalfFloatLinearFiltering || 2 !== Sr || (kr = 1), this._texture = this._engine.createRawTexture(rr, Lr, tr, sr, Cr, br, kr, null, Sr, Rr ?? 0, Nr ?? !1, qr), this.wrapU = pr.f.CLAMP_ADDRESSMODE, this.wrapV = pr.f.CLAMP_ADDRESSMODE, this._waitingForData = !!yr && !rr)
       }
-      get shaderPath() {
-        return this._shaderPath
+      update(rr) {
+        this.updateMipLevel(rr, 0)
       }
-      set shaderPath(ee) {
-        this._shaderPath = ee
+      updateMipLevel(rr, Lr) {
+        this._getEngine().updateRawTexture(this._texture, rr, this._texture.format, this._texture.invertY, null, this._texture.type, this._texture._useSRGBBuffer, Lr), this._waitingForData = !1
       }
-      get options() {
-        return this._options
+      clone() {
+        if (!this._texture) return super.clone();
+        const rr = new sr(null, this.getSize().width, this.getSize().height, this.format, this.rM(), this._texture.generateMipMaps, this._invertY, this.samplingMode, this._texture.type, this._texture._creationFlags, this._useSRGBBuffer);
+        return rr._texture = this._texture, this._texture.incrementReferences(), rr
       }
-      get isMultiview() {
-        return this._multiview
+      isReady() {
+        return super.isReady() && !this._waitingForData
+      }
+      static CreateLuminanceTexture(rr, Lr, tr, pr) {
+        return new sr(rr, Lr, tr, 1, pr, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
+      }
+      static CreateLuminanceAlphaTexture(rr, Lr, tr, pr) {
+        return new sr(rr, Lr, tr, 2, pr, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
+      }
+      static CreateAlphaTexture(rr, Lr, tr, pr) {
+        return new sr(rr, Lr, tr, 0, pr, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
+      }
+      static CreateRGBTexture(rr, Lr, tr, pr) {
+        return new sr(rr, Lr, tr, 4, pr, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0, arguments.length > 9 && void 0 !== arguments[9] && arguments[9])
+      }
+      static CreateRGBATexture(rr, Lr, tr, pr) {
+        return new sr(rr, Lr, tr, 5, pr, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0, arguments.length > 9 && void 0 !== arguments[9] && arguments[9], arguments.length > 10 && void 0 !== arguments[10] && arguments[10])
+      }
+      static CreateRGBAStorageTexture(rr, Lr, tr, pr) {
+        return new sr(rr, Lr, tr, 5, pr, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, 1, arguments.length > 8 && void 0 !== arguments[8] && arguments[8])
+      }
+      static CreateRTexture(rr, Lr, tr, Kr) {
+        let Cr = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+          br = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+          kr = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : pr.f.TRILINEAR_SAMPLINGMODE;
+        return new sr(rr, Lr, tr, 6, Kr, Cr, br, kr, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 1)
+      }
+      static CreateRStorageTexture(rr, Lr, tr, Kr) {
+        let Cr = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+          br = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+          kr = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : pr.f.TRILINEAR_SAMPLINGMODE;
+        return new sr(rr, Lr, tr, 6, Kr, Cr, br, kr, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 1, 1)
+      }
+    }
+  },
+  54913: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => pr.b
+    });
+    var pr = tr(43219);
+    (0, pr.c)()
+  },
+  54865: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => pr.b
+    });
+    var pr = tr(43239);
+    (0, pr.f)()
+  },
+  43239: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => yr,
+      f: () => ar
+    });
+    var pr, sr, Kr = tr(39406),
+      Cr = tr(42911),
+      br = tr(43186),
+      kr = tr(43242),
+      Sr = tr(43077),
+      Rr = tr(43248),
+      Nr = tr(42666);
+    class yr extends br.c {
+      _isShaderMaterial(rr) {
+        return !!rr && "ShaderMaterial" === rr.getClassName()
+      }
+      constructor(rr) {
+        let Lr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          pr = arguments.length > 5 ? arguments[5] : void 0,
+          sr = arguments.length > 6 ? arguments[6] : void 0,
+          br = arguments.length > 7 ? arguments[7] : void 0;
+        super(rr, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null, Lr, arguments.length > 4 ? arguments[4] : void 0), this.useVertexColor = pr, this.useVertexAlpha = sr, this.color = new Kr.d(1, 1, 1), this.alpha = 1, this._shaderLanguage = 0, this._ownsMaterial = !1, Lr && (this.color = Lr.color.clone(), this.alpha = Lr.alpha, this.useVertexColor = Lr.useVertexColor, this.useVertexAlpha = Lr.useVertexAlpha), this.intersectionThreshold = .1;
+        const kr = {
+          attributes: [Cr.m.PositionKind],
+          uniforms: ["world", "viewProjection"],
+          needAlphaBlending: !0,
+          defines: [],
+          useClipPlane: null,
+          shaderLanguage: 0
+        };
+        if (this.useVertexAlpha ? kr.defines.push("#define VERTEXALPHA") : kr.needAlphaBlending = !1, this.useVertexColor ? (kr.defines.push("#define VERTEXCOLOR"), kr.attributes.push(Cr.m.ColorKind)) : (kr.uniforms.push("color"), this._color4 = new Kr.f), br) this.material = br;
+        else {
+          this.rM().zB().isWebGPU && !yr.ForceGLSL && (this._shaderLanguage = 1), kr.shaderLanguage = this._shaderLanguage, kr.extraInitializationsAsync = async () => {
+            1 === this._shaderLanguage ? await Promise.all([tr.e(678).then((() => tr(55816))), tr.e(684).then((() => tr(55819)))]) : await Promise.all([tr.e(660).then((() => tr(55823))), tr.e(666).then((() => tr(55826)))])
+          };
+          const rr = new Rr.s("colorShader", this.rM(), "color", kr, !1);
+          rr.doNotSerialize = !0, this._ownsMaterial = !0, this._setInternalMaterial(rr)
+        }
       }
       getClassName() {
-        return "ShaderMaterial"
+        return "LinesMesh"
       }
-      needAlphaBlending() {
-        return this.alpha < 1 || this._options.needAlphaBlending
+      get material() {
+        return this._internalAbstractMeshDataInfo._material
       }
-      needAlphaTesting() {
-        return this._options.needAlphaTesting
+      set material(rr) {
+        const Lr = this.material;
+        if (Lr === rr) return;
+        const tr = Lr && this._ownsMaterial;
+        this._ownsMaterial = !1, this._setInternalMaterial(rr), tr && Lr?.dispose()
       }
-      _checkUniform(ee) {
-        -1 === this._options.uniforms.indexOf(ee) && this._options.uniforms.push(ee)
+      _setInternalMaterial(rr) {
+        this._setMaterial(rr), this.material && (this.material.fillMode = Sr.c.LineListDrawMode, this.material.disableLighting = !0)
       }
-      setTexture(ee, Me) {
-        return -1 === this._options.samplers.indexOf(ee) && this._options.samplers.push(ee), this._textures[ee] = Me, this
-      }
-      setInternalTexture(ee, Me) {
-        return -1 === this._options.samplers.indexOf(ee) && this._options.samplers.push(ee), this._internalTextures[ee] = Me, this
-      }
-      removeTexture(ee) {
-        delete this._textures[ee]
-      }
-      setTextureArray(ee, Me) {
-        return -1 === this._options.samplers.indexOf(ee) && this._options.samplers.push(ee), this._checkUniform(ee), this._textureArrays[ee] = Me, this
-      }
-      setExternalTexture(ee, Me) {
-        return -1 === this._options.externalTextures.indexOf(ee) && this._options.externalTextures.push(ee), this._externalTextures[ee] = Me, this
-      }
-      setFloat(ee, Me) {
-        return this._checkUniform(ee), this._floats[ee] = Me, this
-      }
-      setInt(ee, Me) {
-        return this._checkUniform(ee), this._ints[ee] = Me, this
-      }
-      setUInt(ee, Me) {
-        return this._checkUniform(ee), this._uints[ee] = Me, this
-      }
-      setFloats(ee, Me) {
-        return this._checkUniform(ee), this._floatsArrays[ee] = Me, this
-      }
-      setColor3(ee, Me) {
-        return this._checkUniform(ee), this._colors3[ee] = Me, this
-      }
-      setColor3Array(ee, Me) {
-        return this._checkUniform(ee), this._colors3Arrays[ee] = Me.reduce(((ee, Me) => (ee.push(Me.r, Me.g, Me.b), ee)), []), this
-      }
-      setColor4(ee, Me) {
-        return this._checkUniform(ee), this._colors4[ee] = Me, this
-      }
-      setColor4Array(ee, Me) {
-        return this._checkUniform(ee), this._colors4Arrays[ee] = Me.reduce(((ee, Me) => (ee.push(Me.r, Me.g, Me.b, Me.a), ee)), []), this
-      }
-      setVector2(ee, Me) {
-        return this._checkUniform(ee), this._vectors2[ee] = Me, this
-      }
-      setVector3(ee, Me) {
-        return this._checkUniform(ee), this._vectors3[ee] = Me, this
-      }
-      setVector4(ee, Me) {
-        return this._checkUniform(ee), this._vectors4[ee] = Me, this
-      }
-      setQuaternion(ee, Me) {
-        return this._checkUniform(ee), this._quaternions[ee] = Me, this
-      }
-      setQuaternionArray(ee, Me) {
-        return this._checkUniform(ee), this._quaternionsArrays[ee] = Me.reduce(((ee, Me) => (Me.toArray(ee, ee.length), ee)), []), this
-      }
-      setMatrix(ee, Me) {
-        return this._checkUniform(ee), this._matrices[ee] = Me, this
-      }
-      setMatrices(ee, Me) {
-        this._checkUniform(ee);
-        const Pe = new Float32Array(16 * Me.length);
-        for (let Be = 0; Be < Me.length; Be++) {
-          Me[Be].copyToArray(Pe, 16 * Be)
-        }
-        return this._matrixArrays[ee] = Pe, this
-      }
-      setMatrix3x3(ee, Me) {
-        return this._checkUniform(ee), this._matrices3x3[ee] = Me, this
-      }
-      setMatrix2x2(ee, Me) {
-        return this._checkUniform(ee), this._matrices2x2[ee] = Me, this
-      }
-      setArray2(ee, Me) {
-        return this._checkUniform(ee), this._vectors2Arrays[ee] = Me, this
-      }
-      setArray3(ee, Me) {
-        return this._checkUniform(ee), this._vectors3Arrays[ee] = Me, this
-      }
-      setArray4(ee, Me) {
-        return this._checkUniform(ee), this._vectors4Arrays[ee] = Me, this
-      }
-      setUniformBuffer(ee, Me) {
-        return -1 === this._options.uniformBuffers.indexOf(ee) && this._options.uniformBuffers.push(ee), this._uniformBuffers[ee] = Me, this
-      }
-      setTextureSampler(ee, Me) {
-        return -1 === this._options.samplerObjects.indexOf(ee) && this._options.samplerObjects.push(ee), this._textureSamplers[ee] = Me, this
-      }
-      setStorageBuffer(ee, Me) {
-        return -1 === this._options.storageBuffers.indexOf(ee) && this._options.storageBuffers.push(ee), this._storageBuffers[ee] = Me, this
-      }
-      setDefine(ee, Me) {
-        const Pe = ee.trimEnd() + " ",
-          Be = this.options.defines.findIndex((Me => Me === ee || Me.startsWith(Pe)));
-        return Be >= 0 && this.options.defines.splice(Be, 1), ("boolean" !== typeof Me || Me) && this.options.defines.push(Pe + Me), this
-      }
-      isReadyForSubMesh(ee, Me, Pe) {
-        return this.isReady(ee, Pe, Me)
-      }
-      isReady(ee, Me, Pe) {
-        const Be = Pe && this._storeEffectOnSubMeshes;
-        if (this.isFrozen) {
-          const ee = Be ? Pe._drawWrapper : this._drawWrapper;
-          if (ee.effect && ee._wasPreviouslyReady && ee._wasPreviouslyUsingInstances === Me) return !0
-        }
-        const Ee = this.oW(),
-          Qe = Ee.xd(),
-          ge = [],
-          Ue = [];
-        let Ke = null,
-          me = this._shaderPath,
-          Re = this._options.uniforms,
-          ue = this._options.uniformBuffers,
-          Ze = this._options.samplers;
-        Qe.getCaps().multiview && Ee.activeCamera && Ee.activeCamera.outputRenderTarget && Ee.activeCamera.outputRenderTarget.getViewCount() > 1 && (this._multiview = !0, ge.push("#define MULTIVIEW"), -1 !== Re.indexOf("viewProjection") && -1 === Re.indexOf("viewProjectionR") && Re.push("viewProjectionR"));
-        for (let fe = 0; fe < this._options.defines.length; fe++) {
-          const ee = 0 === this._options.defines[fe].indexOf("#define") ? this._options.defines[fe] : `#define ${this._options.defines[fe]}`;
-          ge.push(ee)
-        }
-        for (let fe = 0; fe < this._options.attributes.length; fe++) Ue.push(this._options.attributes[fe]);
-        if (ee && ee.isVerticesDataPresent(Ne.k.ColorKind) && (-1 === Ue.indexOf(Ne.k.ColorKind) && Ue.push(Ne.k.ColorKind), ge.push("#define VERTEXCOLOR")), Me && (ge.push("#define INSTANCES"), (0, ie.vb)(Ue, this._materialHelperNeedsPreviousMatrices), ee?.hasThinInstances && (ge.push("#define THIN_INSTANCES"), ee && ee.isVerticesDataPresent(Ne.k.ColorInstanceKind) && (Ue.push(Ne.k.ColorInstanceKind), ge.push("#define INSTANCESCOLOR")))), ee && ee.useBones && ee.computeBonesUsingShaders && ee.skeleton) {
-          Ue.push(Ne.k.MatricesIndicesKind), Ue.push(Ne.k.MatricesWeightsKind), ee.numBoneInfluencers > 4 && (Ue.push(Ne.k.MatricesIndicesExtraKind), Ue.push(Ne.k.MatricesWeightsExtraKind));
-          const Me = ee.skeleton;
-          ge.push("#define NUM_BONE_INFLUENCERS " + ee.numBoneInfluencers), Ke = new Fe.d, Ke.addCPUSkinningFallback(0, ee), Me.isUsingTextureForMatrices ? (ge.push("#define BONETEXTURE"), -1 === Re.indexOf("boneTextureInfo") && Re.push("boneTextureInfo"), -1 === this._options.samplers.indexOf("boneSampler") && this._options.samplers.push("boneSampler")) : (ge.push("#define BonesPerMesh " + (Me.bones.length + 1)), -1 === Re.indexOf("mBones") && Re.push("mBones"))
-        } else ge.push("#define NUM_BONE_INFLUENCERS 0");
-        let Se = 0;
-        const re = ee ? ee.morphTargetManager : null;
-        if (re) {
-          const Me = -1 !== ge.indexOf("#define UV1"),
-            Pe = -1 !== ge.indexOf("#define UV2"),
-            Be = -1 !== ge.indexOf("#define TANGENT"),
-            fe = -1 !== ge.indexOf("#define NORMAL"),
-            Ee = -1 !== ge.indexOf("#define VERTEXCOLOR");
-          Se = (0, ie.N)(re, ge, Ue, ee, !0, fe, Be, Me, Pe, Ee), re.isUsingTextureForTargets && (-1 === Re.indexOf("morphTargetTextureIndices") && Re.push("morphTargetTextureIndices"), -1 === this._options.samplers.indexOf("morphTargets") && this._options.samplers.push("morphTargets")), Se > 0 && (Re = Re.slice(), Re.push("morphTargetInfluences"), Re.push("morphTargetCount"), Re.push("morphTargetTextureInfo"), Re.push("morphTargetTextureIndices"))
-        } else ge.push("#define NUM_MORPH_INFLUENCERS 0");
-        if (ee) {
-          const Pe = ee.bakedVertexAnimationManager;
-          Pe && Pe.isEnabled && (ge.push("#define BAKED_VERTEX_ANIMATION_TEXTURE"), -1 === Re.indexOf("bakedVertexAnimationSettings") && Re.push("bakedVertexAnimationSettings"), -1 === Re.indexOf("bakedVertexAnimationTextureSizeInverted") && Re.push("bakedVertexAnimationTextureSizeInverted"), -1 === Re.indexOf("bakedVertexAnimationTime") && Re.push("bakedVertexAnimationTime"), -1 === this._options.samplers.indexOf("bakedVertexAnimationTexture") && this._options.samplers.push("bakedVertexAnimationTexture"), Me && Ue.push("bakedVertexAnimationSettingsInstanced"))
-        }
-        for (const fe in this._textures)
-          if (!this._textures[fe].isReady()) return !1;
-        for (const fe in this._internalTextures)
-          if (!this._internalTextures[fe].isReady) return !1;
-        ee && this.needAlphaTestingForMesh(ee) && ge.push("#define ALPHATEST"), !1 !== this._options.useClipPlane && ((0, ke.d)(Re), (0, ke.k)(this, Ee, ge)), Ee.fogEnabled && ee?.applyFog && Ee.fogMode !== fe.d.FOGMODE_NONE && (ge.push("#define FOG"), -1 === Re.indexOf("view") && Re.push("view"), -1 === Re.indexOf("vFogInfos") && Re.push("vFogInfos"), -1 === Re.indexOf("vFogColor") && Re.push("vFogColor")), this._useLogarithmicDepth && (ge.push("#define LOGARITHMICDEPTH"), -1 === Re.indexOf("logarithmicDepthConstant") && Re.push("logarithmicDepthConstant"));
-        const Ie = Pe ? Pe.getRenderingMesh() : ee;
-        if (Ie && this.useVertexPulling) {
-          const ee = Ie.geometry;
-          ee && (this._vertexPullingMetadata = (0, de.c)(ee), this._vertexPullingMetadata && this._vertexPullingMetadata.forEach(((ee, Me) => {
-            Re.push(`vp_${Me}_info`)
-          }))), ge.push("#define USE_VERTEX_PULLING");
-          const Me = Ie.geometry?.getIndexBuffer();
-          Me && !Ie.isUnIndexed && (ge.push("#define VERTEX_PULLING_USE_INDEX_BUFFER"), Me.is32Bits && ge.push("#define VERTEX_PULLING_INDEX_BUFFER_32BITS"))
-        }
-        this.customShaderNameResolve && (Re = Re.slice(), ue = ue.slice(), Ze = Ze.slice(), me = this.customShaderNameResolve(this.name, Re, ue, Ze, ge, Ue));
-        const De = Be ? Pe._getDrawWrapper(void 0, !0) : this._drawWrapper,
-          be = De?.effect ?? null,
-          ve = De?.defines ?? null,
-          ne = ge.join("\n");
-        let Ae = be;
-        return ve !== ne && (Ae = Qe.createEffect(me, {
-          attributes: Ue,
-          uniformsNames: Re,
-          uniformBuffersNames: ue,
-          samplers: Ze,
-          defines: ne,
-          fallbacks: Ke,
-          onCompiled: this.onCompiled,
-          onError: this.onError,
-          indexParameters: {
-            maxSimultaneousMorphTargets: Se
-          },
-          shaderLanguage: this._options.shaderLanguage,
-          extraInitializationsAsync: this._options.extraInitializationsAsync
-        }, Qe), Be ? Pe.setEffect(Ae, ne, this._materialContext) : De && De.setEffect(Ae, ne), this._onEffectCreatedObservable && (Oe.effect = Ae, Oe.subMesh = Pe ?? ee?.aJ[0] ?? null, this._onEffectCreatedObservable.notifyObservers(Oe))), De._wasPreviouslyUsingInstances = !!Me, !!Ae?.isReady() && (be !== Ae && Ee.resetCachedMaterial(), De._wasPreviouslyReady = !0, !0)
-      }
-      bindOnlyWorldMatrix(ee, Me) {
-        const Pe = Me ?? this.getEffect();
-        if (!Pe) return;
-        const Be = this._options.uniforms; - 1 !== Be.indexOf("world") && Pe.setMatrix("world", ee);
-        const fe = this.oW(); - 1 !== Be.indexOf("worldView") && (ee.multiplyToRef(fe.getViewMatrix(), this._cachedWorldViewMatrix), Pe.setMatrix("worldView", this._cachedWorldViewMatrix)), -1 !== Be.indexOf("worldViewProjection") && (ee.multiplyToRef(fe.getTransformMatrix(), this._cachedWorldViewProjectionMatrix), Pe.setMatrix("worldViewProjection", this._cachedWorldViewProjectionMatrix)), -1 !== Be.indexOf("view") && Pe.setMatrix("view", fe.getViewMatrix())
-      }
-      bindForSubMesh(ee, Me, Pe) {
-        this.bind(ee, Me, Pe._drawWrapperOverride?.effect, Pe)
-      }
-      bind(ee, Me, Pe, Be) {
-        const fe = Be && this._storeEffectOnSubMeshes,
-          Ee = Pe ?? (fe ? Be.effect : this.getEffect());
-        if (!Ee) return;
-        const Ne = this.oW();
-        this._activeEffect = Ee, this.bindOnlyWorldMatrix(ee, Pe);
-        const Qe = this._options.uniformBuffers;
-        let Fe = !1;
-        if (Ee && Qe && Qe.length > 0 && Ne.xd().supportsUniformBuffers)
-          for (let Ue = 0; Ue < Qe.length; ++Ue) {
-            switch (Qe[Ue]) {
-              case "Mesh":
-                Me && (Me.getMeshUniformBuffer().bindToEffect(Ee, "Mesh"), Me.transferToEffect(ee));
-                break;
-              case "Scene":
-                (0, ie.v)(Ee, Ne.getSceneUniformBuffer()), Ne.finalizeSceneUbo(), Fe = !0
-            }
-          }
-        const ge = Me && fe ? this._mustRebind(Ne, Ee, Be, Me.visibility) : Ne.getCachedMaterial() !== this;
-        if (Ee && ge) {
-          let ee;
-          for (ee in Fe || -1 === this._options.uniforms.indexOf("view") || Ee.setMatrix("view", Ne.getViewMatrix()), Fe || -1 === this._options.uniforms.indexOf("projection") || Ee.setMatrix("projection", Ne.getProjectionMatrix()), Fe || -1 === this._options.uniforms.indexOf("viewProjection") || (Ee.setMatrix("viewProjection", Ne.getTransformMatrix()), this._multiview && Ee.setMatrix("viewProjectionR", Ne._transformMatrixR)), Ne.activeCamera && -1 !== this._options.uniforms.indexOf("cameraPosition") && Ee.setVector3("cameraPosition", Ne.activeCamera.globalPosition), (0, ie.h)(Me, Ee), (0, ke.e)(Ee, this, Ne), this._vertexPullingMetadata && (0, de.b)(Ee, this._vertexPullingMetadata), this._useLogarithmicDepth && (0, ie.r)(fe ? Be.materialDefines : Ee.defines, Ee, Ne), Me && (0, ie.j)(Ne, Me, Ee), this._textures) Ee.setTexture(ee, this._textures[ee]);
-          for (ee in this._internalTextures) Ee._bindTexture(ee, this._internalTextures[ee]);
-          for (ee in this._textureArrays) Ee.setTextureArray(ee, this._textureArrays[ee]);
-          for (ee in this._ints) Ee.setInt(ee, this._ints[ee]);
-          for (ee in this._uints) Ee.setUInt(ee, this._uints[ee]);
-          for (ee in this._floats) Ee.setFloat(ee, this._floats[ee]);
-          for (ee in this._floatsArrays) Ee.setArray(ee, this._floatsArrays[ee]);
-          for (ee in this._colors3) Ee.setColor3(ee, this._colors3[ee]);
-          for (ee in this._colors3Arrays) Ee.setArray3(ee, this._colors3Arrays[ee]);
-          for (ee in this._colors4) {
-            const Me = this._colors4[ee];
-            Ee.setFloat4(ee, Me.r, Me.g, Me.b, Me.a)
-          }
-          for (ee in this._colors4Arrays) Ee.setArray4(ee, this._colors4Arrays[ee]);
-          for (ee in this._vectors2) Ee.setVector2(ee, this._vectors2[ee]);
-          for (ee in this._vectors3) Ee.setVector3(ee, this._vectors3[ee]);
-          for (ee in this._vectors4) Ee.setVector4(ee, this._vectors4[ee]);
-          for (ee in this._quaternions) Ee.setQuaternion(ee, this._quaternions[ee]);
-          for (ee in this._matrices) Ee.setMatrix(ee, this._matrices[ee]);
-          for (ee in this._matrixArrays) Ee.setMatrices(ee, this._matrixArrays[ee]);
-          for (ee in this._matrices3x3) Ee.setMatrix3x3(ee, this._matrices3x3[ee]);
-          for (ee in this._matrices2x2) Ee.setMatrix2x2(ee, this._matrices2x2[ee]);
-          for (ee in this._vectors2Arrays) Ee.setArray2(ee, this._vectors2Arrays[ee]);
-          for (ee in this._vectors3Arrays) Ee.setArray3(ee, this._vectors3Arrays[ee]);
-          for (ee in this._vectors4Arrays) Ee.setArray4(ee, this._vectors4Arrays[ee]);
-          for (ee in this._quaternionsArrays) Ee.setArray4(ee, this._quaternionsArrays[ee]);
-          for (ee in this._uniformBuffers) {
-            const Me = this._uniformBuffers[ee].getBuffer();
-            Me && Ee.bindUniformBuffer(Me, ee)
-          }
-          const Pe = Ne.xd(),
-            Qe = Pe.setExternalTexture;
-          if (Qe)
-            for (ee in this._externalTextures) Qe.call(Pe, ee, this._externalTextures[ee]);
-          const ge = Pe.setTextureSampler;
-          if (ge)
-            for (ee in this._textureSamplers) ge.call(Pe, ee, this._textureSamplers[ee]);
-          const Ue = Pe.setStorageBuffer;
-          if (Ue)
-            for (ee in this._storageBuffers) Ue.call(Pe, ee, this._storageBuffers[ee])
-        }
-        if (Ee && Me && (ge || !this.isFrozen)) {
-          (0, ie.t)(Me, Ee), Me.morphTargetManager && Me.morphTargetManager.isUsingTextureForTargets && Me.morphTargetManager._bind(Ee);
-          const ee = Me.bakedVertexAnimationManager;
-          if (ee && ee.isEnabled) {
-            const ee = fe ? Be._drawWrapper : this._drawWrapper;
-            Me.bakedVertexAnimationManager?.bind(Ee, !!ee._wasPreviouslyUsingInstances)
-          }
-        }
-        this._afterBind(Me, Ee, Be)
-      }
-      getActiveTextures() {
-        const ee = super.getActiveTextures();
-        for (const Me in this._textures) ee.push(this._textures[Me]);
-        for (const Me in this._textureArrays) {
-          const Pe = this._textureArrays[Me];
-          for (let Me = 0; Me < Pe.length; Me++) ee.push(Pe[Me])
-        }
-        return ee
-      }
-      hasTexture(ee) {
-        if (super.hasTexture(ee)) return !0;
-        for (const Pe in this._textures)
-          if (this._textures[Pe] === ee) return !0;
-        const Me = ee.getInternalTexture();
-        for (const Pe in this._internalTextures)
-          if (this._internalTextures[Pe] === Me) return !0;
-        for (const Pe in this._textureArrays) {
-          const Me = this._textureArrays[Pe];
-          for (let Pe = 0; Pe < Me.length; Pe++)
-            if (Me[Pe] === ee) return !0
-        }
+      get checkCollisions() {
         return !1
       }
-      clone(ee) {
-        const Me = Be.e.Clone((() => new Re(ee, this.oW(), this._shaderPath, this._options, this._storeEffectOnSubMeshes)), this);
-        Me.name = ee, Me.id = ee, "object" === typeof Me._shaderPath && (Me._shaderPath = {
-          ...Me._shaderPath
-        }), this._options = {
-          ...this._options
-        };
-        const Pe = Object.keys(this._options);
-        for (const Be of Pe) {
-          const ee = this._options[Be];
-          Array.isArray(ee) && (this._options[Be] = ee.slice(0))
+      set checkCollisions(rr) {}
+      _bind(rr, Lr) {
+        if (!this._geometry) return this;
+        const tr = this.isUnIndexed ? null : this._geometry.getIndexBuffer();
+        if (!this._userInstancedBuffersStorage || this.hasThinInstances ? this._geometry._bind(Lr, tr) : this._geometry._bind(Lr, tr, this._userInstancedBuffersStorage.vertexBuffers, this._userInstancedBuffersStorage.vertexArrayObjects), !this.useVertexColor && this._isShaderMaterial(this.material)) {
+          const {
+            r: rr,
+            g: Lr,
+            b: tr
+          } = this.color;
+          this._color4.set(rr, Lr, tr, this.alpha), this.material.setColor4("color", this._color4)
         }
-        this.stencil.copyTo(Me.stencil);
-        for (const Be in this._textures) Me.setTexture(Be, this._textures[Be]);
-        for (const Be in this._internalTextures) Me.setInternalTexture(Be, this._internalTextures[Be]);
-        for (const Be in this._textureArrays) Me.setTextureArray(Be, this._textureArrays[Be]);
-        for (const Be in this._externalTextures) Me.setExternalTexture(Be, this._externalTextures[Be]);
-        for (const Be in this._ints) Me.setInt(Be, this._ints[Be]);
-        for (const Be in this._uints) Me.setUInt(Be, this._uints[Be]);
-        for (const Be in this._floats) Me.setFloat(Be, this._floats[Be]);
-        for (const Be in this._floatsArrays) Me.setFloats(Be, this._floatsArrays[Be]);
-        for (const Be in this._colors3) Me.setColor3(Be, this._colors3[Be]);
-        for (const Be in this._colors3Arrays) Me._colors3Arrays[Be] = this._colors3Arrays[Be];
-        for (const Be in this._colors4) Me.setColor4(Be, this._colors4[Be]);
-        for (const Be in this._colors4Arrays) Me._colors4Arrays[Be] = this._colors4Arrays[Be];
-        for (const Be in this._vectors2) Me.setVector2(Be, this._vectors2[Be]);
-        for (const Be in this._vectors3) Me.setVector3(Be, this._vectors3[Be]);
-        for (const Be in this._vectors4) Me.setVector4(Be, this._vectors4[Be]);
-        for (const Be in this._quaternions) Me.setQuaternion(Be, this._quaternions[Be]);
-        for (const Be in this._quaternionsArrays) Me._quaternionsArrays[Be] = this._quaternionsArrays[Be];
-        for (const Be in this._matrices) Me.setMatrix(Be, this._matrices[Be]);
-        for (const Be in this._matrixArrays) Me._matrixArrays[Be] = this._matrixArrays[Be].slice();
-        for (const Be in this._matrices3x3) Me.setMatrix3x3(Be, this._matrices3x3[Be]);
-        for (const Be in this._matrices2x2) Me.setMatrix2x2(Be, this._matrices2x2[Be]);
-        for (const Be in this._vectors2Arrays) Me.setArray2(Be, this._vectors2Arrays[Be]);
-        for (const Be in this._vectors3Arrays) Me.setArray3(Be, this._vectors3Arrays[Be]);
-        for (const Be in this._vectors4Arrays) Me.setArray4(Be, this._vectors4Arrays[Be]);
-        for (const Be in this._uniformBuffers) Me.setUniformBuffer(Be, this._uniformBuffers[Be]);
-        for (const Be in this._textureSamplers) Me.setTextureSampler(Be, this._textureSamplers[Be]);
-        for (const Be in this._storageBuffers) Me.setStorageBuffer(Be, this._storageBuffers[Be]);
-        return Me
+        return this
       }
-      dispose(ee, Me, Pe) {
-        if (Me) {
-          let ee;
-          for (ee in this._textures) this._textures[ee].dispose();
-          for (ee in this._internalTextures) this._internalTextures[ee].dispose();
-          for (ee in this._textureArrays) {
-            const Me = this._textureArrays[ee];
-            for (let ee = 0; ee < Me.length; ee++) Me[ee].dispose()
-          }
-        }
-        this._textures = {}, this._internalTextures = {}, super.dispose(ee, Me, Pe)
+      _draw(rr, Lr, tr) {
+        if (!this._geometry || !this._geometry.getVertexBuffers() || !this._unIndexed && !this._geometry.getIndexBuffer()) return this;
+        const pr = this.rM().zB();
+        return this._unIndexed ? pr.drawArraysType(Sr.c.LineListDrawMode, rr.verticesStart, rr.verticesCount, tr) : pr.drawElementsType(Sr.c.LineListDrawMode, rr.indexStart, rr.indexCount, tr), this
       }
-      serialize() {
-        const ee = Be.e.Serialize(this);
-        let Me;
-        for (Me in ee.customType = "BABYLON.ShaderMaterial", ee.uniqueId = this.uniqueId, ee.options = this._options, ee.shaderPath = this._shaderPath, ee.storeEffectOnSubMeshes = this._storeEffectOnSubMeshes, ee.stencil = this.stencil.serialize(), ee.textures = {}, this._textures) ee.textures[Me] = this._textures[Me].serialize();
-        for (Me in ee.textureArrays = {}, this._textureArrays) {
-          ee.textureArrays[Me] = [];
-          const Pe = this._textureArrays[Me];
-          for (let Be = 0; Be < Pe.length; Be++) ee.textureArrays[Me].push(Pe[Be].serialize())
+      dispose(rr) {
+        let Lr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        (arguments.length > 2 ? arguments[2] : void 0) || (this._ownsMaterial || Lr) && this.material?.dispose(!1, !1, !0), super.dispose(rr)
+      }
+      clone(rr) {
+        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          tr = arguments.length > 2 ? arguments[2] : void 0;
+        if (Lr && void 0 === Lr._addToSceneRootNodes) {
+          const tr = Lr;
+          return tr.source = this, new yr(rr, this.rM(), tr.parent, tr.source, tr.doNotCloneChildren)
         }
-        for (Me in ee.ints = {}, this._ints) ee.ints[Me] = this._ints[Me];
-        for (Me in ee.uints = {}, this._uints) ee.uints[Me] = this._uints[Me];
-        for (Me in ee.floats = {}, this._floats) ee.floats[Me] = this._floats[Me];
-        for (Me in ee.floatsArrays = {}, this._floatsArrays) ee.floatsArrays[Me] = this._floatsArrays[Me];
-        for (Me in ee.colors3 = {}, this._colors3) {
-          const Pe = this._colors3[Me];
-          ee.colors3[Me] = [Pe.r, Pe.g, Pe.b]
+        return new yr(rr, this.rM(), Lr, this, tr)
+      }
+      createInstance(rr) {
+        const Lr = new qr(rr, this);
+        if (this.xG) {
+          Lr.xG = {};
+          for (const rr in this.xG) Lr.xG[rr] = this.xG[rr]
         }
-        for (Me in ee.colors3Arrays = {}, this._colors3Arrays) ee.colors3Arrays[Me] = this._colors3Arrays[Me];
-        for (Me in ee.colors4 = {}, this._colors4) {
-          const Pe = this._colors4[Me];
-          ee.colors4[Me] = [Pe.r, Pe.g, Pe.b, Pe.a]
-        }
-        for (Me in ee.colors4Arrays = {}, this._colors4Arrays) ee.colors4Arrays[Me] = this._colors4Arrays[Me];
-        for (Me in ee.vectors2 = {}, this._vectors2) {
-          const Pe = this._vectors2[Me];
-          ee.vectors2[Me] = [Pe.x, Pe.y]
-        }
-        for (Me in ee.vectors3 = {}, this._vectors3) {
-          const Pe = this._vectors3[Me];
-          ee.vectors3[Me] = [Pe.x, Pe.y, Pe.z]
-        }
-        for (Me in ee.vectors4 = {}, this._vectors4) {
-          const Pe = this._vectors4[Me];
-          ee.vectors4[Me] = [Pe.x, Pe.y, Pe.z, Pe.w]
-        }
-        for (Me in ee.quaternions = {}, this._quaternions) ee.quaternions[Me] = this._quaternions[Me].GEe();
-        for (Me in ee.matrices = {}, this._matrices) ee.matrices[Me] = this._matrices[Me].GEe();
-        for (Me in ee.matrixArray = {}, this._matrixArrays) ee.matrixArray[Me] = this._matrixArrays[Me];
-        for (Me in ee.matrices3x3 = {}, this._matrices3x3) ee.matrices3x3[Me] = this._matrices3x3[Me];
-        for (Me in ee.matrices2x2 = {}, this._matrices2x2) ee.matrices2x2[Me] = this._matrices2x2[Me];
-        for (Me in ee.vectors2Arrays = {}, this._vectors2Arrays) ee.vectors2Arrays[Me] = this._vectors2Arrays[Me];
-        for (Me in ee.vectors3Arrays = {}, this._vectors3Arrays) ee.vectors3Arrays[Me] = this._vectors3Arrays[Me];
-        for (Me in ee.vectors4Arrays = {}, this._vectors4Arrays) ee.vectors4Arrays[Me] = this._vectors4Arrays[Me];
-        for (Me in ee.quaternionsArrays = {}, this._quaternionsArrays) ee.quaternionsArrays[Me] = this._quaternionsArrays[Me];
-        return ee
+        return Lr
+      }
+      serialize(rr) {
+        super.serialize(rr), rr.color = this.color.VKr(), rr.alpha = this.alpha
+      }
+      static Parse(rr, Lr) {
+        const tr = new yr(rr.name, Lr);
+        return tr.color = Kr.d.FromArray(rr.color), tr.alpha = rr.alpha, tr
       }
     }
+    yr.ForceGLSL = !1;
+    class qr extends kr.c {
+      constructor(rr, Lr) {
+        super(rr, Lr), this.intersectionThreshold = Lr.intersectionThreshold
+      }
+      getClassName() {
+        return "InstancedLinesMesh"
+      }
+    }
+    let Br = !1;
 
-    function ue(ee, Me, Pe) {
-      const fe = Be.e.Parse((() => new Re(ee.name, Me, ee.shaderPath, ee.options, ee.storeEffectOnSubMeshes)), ee, Me, Pe);
-      let Ne;
-      for (Ne in ee.stencil && fe.stencil.parse(ee.stencil, Me, Pe), ee.textures) fe.setTexture(Ne, Qe.d.Parse(ee.textures[Ne], Me, Pe));
-      for (Ne in ee.textureArrays) {
-        const Be = ee.textureArrays[Ne],
-          Ee = [];
-        for (let ee = 0; ee < Be.length; ee++) Ee.push(Qe.d.Parse(Be[ee], Me, Pe));
-        fe.setTextureArray(Ne, Ee)
-      }
-      for (Ne in ee.ints) fe.setInt(Ne, ee.ints[Ne]);
-      for (Ne in ee.uints) fe.setUInt(Ne, ee.uints[Ne]);
-      for (Ne in ee.floats) fe.setFloat(Ne, ee.floats[Ne]);
-      for (Ne in ee.floatsArrays) fe.setFloats(Ne, ee.floatsArrays[Ne]);
-      for (Ne in ee.colors3) {
-        const Me = ee.colors3[Ne];
-        fe.setColor3(Ne, {
-          r: Me[0],
-          g: Me[1],
-          b: Me[2]
-        })
-      }
-      for (Ne in ee.colors3Arrays) {
-        const Me = ee.colors3Arrays[Ne].reduce(((ee, Me, Pe) => (Pe % 3 === 0 ? ee.push([Me]) : ee[ee.length - 1].push(Me), ee)), []).map((ee => ({
-          r: ee[0],
-          g: ee[1],
-          b: ee[2]
-        })));
-        fe.setColor3Array(Ne, Me)
-      }
-      for (Ne in ee.colors4) {
-        const Me = ee.colors4[Ne];
-        fe.setColor4(Ne, {
-          r: Me[0],
-          g: Me[1],
-          b: Me[2],
-          a: Me[3]
-        })
-      }
-      for (Ne in ee.colors4Arrays) {
-        const Me = ee.colors4Arrays[Ne].reduce(((ee, Me, Pe) => (Pe % 4 === 0 ? ee.push([Me]) : ee[ee.length - 1].push(Me), ee)), []).map((ee => ({
-          r: ee[0],
-          g: ee[1],
-          b: ee[2],
-          a: ee[3]
-        })));
-        fe.setColor4Array(Ne, Me)
-      }
-      for (Ne in ee.vectors2) {
-        const Me = ee.vectors2[Ne];
-        fe.setVector2(Ne, {
-          x: Me[0],
-          y: Me[1]
-        })
-      }
-      for (Ne in ee.vectors3) {
-        const Me = ee.vectors3[Ne];
-        fe.setVector3(Ne, {
-          x: Me[0],
-          y: Me[1],
-          z: Me[2]
-        })
-      }
-      for (Ne in ee.vectors4) {
-        const Me = ee.vectors4[Ne];
-        fe.setVector4(Ne, {
-          x: Me[0],
-          y: Me[1],
-          z: Me[2],
-          w: Me[3]
-        })
-      }
-      for (Ne in ee.quaternions) fe.setQuaternion(Ne, Ee.g.FromArray(ee.quaternions[Ne]));
-      for (Ne in ee.matrices) fe.setMatrix(Ne, Ee.e.FromArray(ee.matrices[Ne]));
-      const Fe = fe;
-      for (Ne in ee.matrixArray) Fe._matrixArrays[Ne] = new Float32Array(ee.matrixArray[Ne]);
-      for (Ne in ee.matrices3x3) fe.setMatrix3x3(Ne, ee.matrices3x3[Ne]);
-      for (Ne in ee.matrices2x2) fe.setMatrix2x2(Ne, ee.matrices2x2[Ne]);
-      for (Ne in ee.vectors2Arrays) fe.setArray2(Ne, ee.vectors2Arrays[Ne]);
-      for (Ne in ee.vectors3Arrays) fe.setArray3(Ne, ee.vectors3Arrays[Ne]);
-      for (Ne in ee.vectors4Arrays) fe.setArray4(Ne, ee.vectors4Arrays[Ne]);
-      for (Ne in ee.quaternionsArrays) fe.setArray4(Ne, ee.quaternionsArrays[Ne]);
-      return fe
-    }
-    async function Ze(ee, Me, Pe) {
-      let Be = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "";
-      return await new Promise(((fe, Ee) => {
-        const Ne = new ge.b;
-        Ne.addEventListener("readystatechange", (() => {
-          if (4 == Ne.readyState)
-            if (200 == Ne.status) {
-              const Me = ue(JSON.parse(Ne.responseText), Pe || Ke.c.LastCreatedScene, Be);
-              ee && (Me.name = ee), fe(Me)
-            } else Ee("Unable to load the ShaderMaterial")
-        })), Ne.open("GET", Me), Ne.send()
-      }))
-    }
-    async function Se(ee, Me) {
-      let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-      const Be = this?.SnippetUrl ?? Re.SnippetUrl;
-      return await new Promise(((fe, Ee) => {
-        const Ne = new ge.b;
-        Ne.addEventListener("readystatechange", (() => {
-          if (4 == Ne.readyState)
-            if (200 == Ne.status) {
-              const Be = JSON.parse(JSON.parse(Ne.responseText).jsonPayload),
-                Ee = ue(JSON.parse(Be.shaderMaterial), Me || Ke.c.LastCreatedScene, Pe);
-              Ee.snippetId = ee, fe(Ee)
-            } else Ee("Unable to load the snippet " + ee)
-        })), Ne.open("GET", Be + "/" + ee.replace(/#/g, "/")), Ne.send()
-      }))
-    }
-    Re.SnippetUrl = "https://snippet.babylonjs.com";
-    const re = Se;
-    let Ie = !1;
-
-    function De() {
-      Ie || (Ie = !0, Re.Parse = ue, Re.ParseFromFileAsync = Ze, Re.ParseFromSnippetAsync = Se, Re.CreateFromSnippetAsync = re, (0, me.h)("BABYLON.ShaderMaterial", Re))
-    }
+    function ar() {
+      Br || (Br = !0, br.c._LinesMeshParser = (rr, Lr) => yr.Parse(rr, Lr))
+    }(pr = yr.prototype).enableEdgesRendering ?? (pr.enableEdgesRendering = (0, Nr.h)("LinesMesh", "enableEdgesRendering")), (sr = qr.prototype).enableEdgesRendering ?? (sr.enableEdgesRendering = (0, Nr.h)("InstancedLinesMesh", "enableEdgesRendering"))
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

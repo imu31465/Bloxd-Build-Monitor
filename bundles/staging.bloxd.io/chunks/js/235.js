@@ -1,242 +1,242 @@
 export const id = 235;
 export const ids = [235];
 export const modules = {
-  36029: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => he,
-      c: () => ZM,
-      d: () => JM,
-      h: () => wM,
-      k: () => lM,
-      o: () => mM,
-      r: () => RM,
-      v: () => uM,
-      z: () => rM,
-      D: () => XM,
-      F: () => SM
+  35855: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => zr,
+      g: () => wL,
+      j: () => iL,
+      n: () => FL,
+      p: () => DL,
+      r: () => aL,
+      s: () => ZL,
+      v: () => vL,
+      w: () => jL,
+      z: () => nL,
+      A: () => xL
     });
-    var Be = Pe(270),
-      fe = Pe(24),
-      Ee = Pe(105),
-      Ne = Pe(1901),
-      Qe = Pe(5406),
-      Fe = Pe(4166),
-      ge = Pe(4169),
-      Ue = Pe(36);
+    var pr = tr(278),
+      sr = tr(26),
+      Kr = tr(107),
+      Cr = tr(1864),
+      br = tr(5550),
+      kr = tr(4295),
+      Sr = tr(4297),
+      Rr = tr(50);
     const {
-      windows: Ke,
-      target: ke,
-      stepDown: ie,
-      stepUp: de,
-      noGain: me,
-      probe: Oe
-    } = ge.c, Re = 1e3 / 60 * 1.08, ue = 1e3 / 55, Ze = 1e3 / 45, Se = 1e3 / 30 * .92, re = 1e3 / 30 * 1.08;
-    class Ie {
+      windows: Nr,
+      target: yr,
+      stepDown: qr,
+      stepUp: Br,
+      noGain: ar,
+      probe: er
+    } = Sr.d, Zr = 1e3 / 60 * 1.08, vr = 1e3 / 55, wr = 1e3 / 45, xr = 1e3 / 30 * .92, jr = 1e3 / 30 * 1.08;
+    class gr {
       constructor() {
         this.lastMs = -1, this.runBand = -1, this.runLength = 0, this.votes60 = 0, this.votesMid = 0, this.sumMidMs = 0, this.votes30 = 0, this.steadyVotes30 = 0, this.steadyFastAfter30 = 0, this.capRuledOut = !1
       }
-      frame(ee, Me) {
-        const Pe = ee - this.lastMs;
-        this.lastMs = ee;
-        const Be = function(ee) {
-          if (ee <= 0 || ee > 100) return -1;
-          if (ee <= Re) return 0;
-          if (ee >= ue && ee <= Ze) return 1;
-          return ee >= Se && ee <= re ? 2 : -1
-        }(Pe);
-        0 === Be && 2 === this.runBand && Me && (this.steadyFastAfter30++, this.capRuledOut ||= this.steadyVotes30 >= 60 && this.steadyFastAfter30 >= .1 * this.steadyVotes30), Be !== this.runBand && (this.runBand = Be, this.runLength = 0), Be < 0 || ++this.runLength < 3 || (0 === Be ? this.votes60++ : 1 === Be ? (this.votesMid++, this.sumMidMs += Pe) : (this.votes30++, Me && this.steadyVotes30++))
+      frame(rr, Lr) {
+        const tr = rr - this.lastMs;
+        this.lastMs = rr;
+        const pr = function(rr) {
+          if (rr <= 0 || rr > 100) return -1;
+          if (rr <= Zr) return 0;
+          if (rr >= vr && rr <= wr) return 1;
+          return rr >= xr && rr <= jr ? 2 : -1
+        }(tr);
+        0 === pr && 2 === this.runBand && Lr && (this.steadyFastAfter30++, this.capRuledOut ||= this.steadyVotes30 >= 60 && this.steadyFastAfter30 >= .1 * this.steadyVotes30), pr !== this.runBand && (this.runBand = pr, this.runLength = 0), pr < 0 || ++this.runLength < 3 || (0 === pr ? this.votes60++ : 1 === pr ? (this.votesMid++, this.sumMidMs += tr) : (this.votes30++, Lr && this.steadyVotes30++))
       }
       hz() {
         return this.votes60 >= 60 ? 60 : this.votesMid >= 60 ? 1e3 * this.votesMid / this.sumMidMs : this.votes30 >= 60 && !this.capRuledOut ? 30 : 60
       }
     }
 
-    function De(ee, Me, Pe) {
+    function cr(rr, Lr, tr) {
       const {
-        fast: Be,
-        masked: fe,
-        longFrame: Ee,
-        paced: Ne
-      } = ee;
-      return !Ee && (Be && !Ne || Me) ? fe && !Pe ? "hold" : "rise" : fe ? ee.dropping ? "break" : "hold" : (Ee ? Be || Me : Be && !Pe) ? "hold" : "break"
+        fast: pr,
+        masked: sr,
+        longFrame: Kr,
+        paced: Cr
+      } = rr;
+      return !Kr && (pr && !Cr || Lr) ? sr && !tr ? "hold" : "rise" : sr ? rr.dropping ? "break" : "hold" : (Kr ? pr || Lr : pr && !tr) ? "hold" : "break"
     }
-    const be = Ke.windowMs,
-      ve = Ke.settleMs,
-      ne = Ke.graceMs,
-      Ae = Ke.minIntervals,
-      ae = 1e3 * Ae / be,
-      oe = Math.floor(1e4 / be),
-      we = me.backoffMs,
-      Je = me.maxMs;
-    class Xe {
-      constructor(ee, Me) {
+    const lr = Nr.windowMs,
+      fr = Nr.settleMs,
+      ur = Nr.graceMs,
+      Hr = Nr.minIntervals,
+      Er = 1e3 * Hr / lr,
+      Yr = Math.floor(1e4 / lr),
+      Fr = ar.backoffMs,
+      ir = ar.maxMs;
+    class nr {
+      constructor(rr, Lr) {
         let {
-          lowest: Pe,
-          startStep: Be = 0,
-          noGain: fe = null,
-          upWait: Ee = null,
-          probeShare: Ne = 0
-        } = Me;
-        this.hooks = ee, this.step = void 0, this.lowest = void 0, this.phase = {
+          lowest: tr,
+          startStep: pr = 0,
+          noGain: sr = null,
+          upWait: Kr = null,
+          probeShare: Cr = 0
+        } = Lr;
+        this.hooks = rr, this.step = void 0, this.lowest = void 0, this.phase = {
           kind: "watch"
-        }, this.noGain = void 0, this.downUntilMs = void 0, this.downBackoffMs = void 0, this.noGainFps = void 0, this.keptFps = void 0, this.lenientUpFps = void 0, this.lenientUpAtMs = void 0, this.upFailures = void 0, this.upUntilMs = void 0, this.probeFailures = void 0, this.probeUntilMs = void 0, this.climbing = void 0, this.climbed = null, this.cleanRun = 0, this.dropRun = 0, this.dropRunMasked = !1, this.dropRunFpsSum = 0, this.dropRunClean = 0, this.dropRunCleanFpsSum = 0, this.probeShare = void 0, this.probeQuiet = 0, this.baseFps = new Float64Array(Oe.baseWindows), this.baseCount = 0, this.baseNext = 0, this.refresh = new Ie, this.wasMeasuring = !1, this.lastFrameMs = -1, this.resizedMs = Number.NEGATIVE_INFINITY, this.quietUntilMs = 0, this.graceUntilMs = 0, this.windowStartMs = -1, this.lastDrawnMs = 0, this.windowIntervals = 0, this.windowHeld = 0, this.windowMaxIntervalMs = 0, this.windowMasked = !1, this.slowStartMs = -1, this.slowIntervals = 0, this.slowMasked = !1, this.log = [], this.windows = [], this.lastTargetFps = ke.maxFps, this.lowest = Pe, this.probeShare = Ne, this.step = Math.min(Be, Pe), this.noGain = fe, this.climbing = this.step > 0;
-        const Qe = Pe + 1;
-        this.downUntilMs = new Array(Qe).fill(0), this.downBackoffMs = new Array(Qe).fill(0), this.noGainFps = new Array(Qe).fill(0), this.noGainFps[0] = null === fe ? 0 : fe.fps, this.keptFps = new Array(Qe).fill(0), this.lenientUpFps = new Array(Qe).fill(0), this.lenientUpAtMs = new Array(Qe).fill(0), this.upFailures = new Array(Qe).fill(0), this.upUntilMs = new Array(Qe).fill(0), this.probeFailures = new Array(Qe).fill(0), this.probeUntilMs = new Array(Qe).fill(0), null !== Ee && Ee.step >= 0 && Ee.step < Qe && (this.upUntilMs[Ee.step] = Ee.untilMs)
+        }, this.noGain = void 0, this.downUntilMs = void 0, this.downBackoffMs = void 0, this.noGainFps = void 0, this.keptFps = void 0, this.lenientUpFps = void 0, this.lenientUpAtMs = void 0, this.upFailures = void 0, this.upUntilMs = void 0, this.probeFailures = void 0, this.probeUntilMs = void 0, this.climbing = void 0, this.climbed = null, this.cleanRun = 0, this.dropRun = 0, this.dropRunMasked = !1, this.dropRunFpsSum = 0, this.dropRunClean = 0, this.dropRunCleanFpsSum = 0, this.probeShare = void 0, this.probeQuiet = 0, this.baseFps = new Float64Array(er.baseWindows), this.baseCount = 0, this.baseNext = 0, this.refresh = new gr, this.wasMeasuring = !1, this.lastFrameMs = -1, this.resizedMs = Number.NEGATIVE_INFINITY, this.quietUntilMs = 0, this.graceUntilMs = 0, this.windowStartMs = -1, this.lastDrawnMs = 0, this.windowIntervals = 0, this.windowHeld = 0, this.windowMaxIntervalMs = 0, this.windowMasked = !1, this.slowStartMs = -1, this.slowIntervals = 0, this.slowMasked = !1, this.log = [], this.windows = [], this.lastTargetFps = yr.maxFps, this.lowest = tr, this.probeShare = Cr, this.step = Math.min(pr, tr), this.noGain = sr, this.climbing = this.step > 0;
+        const br = tr + 1;
+        this.downUntilMs = new Array(br).fill(0), this.downBackoffMs = new Array(br).fill(0), this.noGainFps = new Array(br).fill(0), this.noGainFps[0] = null === sr ? 0 : sr.fps, this.keptFps = new Array(br).fill(0), this.lenientUpFps = new Array(br).fill(0), this.lenientUpAtMs = new Array(br).fill(0), this.upFailures = new Array(br).fill(0), this.upUntilMs = new Array(br).fill(0), this.probeFailures = new Array(br).fill(0), this.probeUntilMs = new Array(br).fill(0), null !== Kr && Kr.step >= 0 && Kr.step < br && (this.upUntilMs[Kr.step] = Kr.untilMs)
       }
       currentStep() {
         return this.step
       }
-      frame(ee, Me, Pe) {
-        let Be = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        if (this.refresh.frame(ee, Pe && !Be), !Pe) return void this.leave(ee);
-        const fe = ee - this.lastFrameMs,
-          Ee = this.resizeStall(ee);
-        if (fe > 2e3 && !Ee && this.leave(this.lastFrameMs), !this.wasMeasuring) return this.wasMeasuring = !0, this.lastFrameMs = ee, this.quietUntilMs = Math.max(this.quietUntilMs, ee + ne), this.graceUntilMs = ee + ne, this.windowStartMs = -1, void(this.slowStartMs = -1);
-        fe > 500 && (this.hitch(ee), Ee && (this.slowStartMs = -1)), this.lastFrameMs = ee, ee >= this.quietUntilMs && this.countWindow(ee, Me, Be) || Me && ee >= this.graceUntilMs && this.countSlow(ee, Be)
+      frame(rr, Lr, tr) {
+        let pr = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        if (this.refresh.frame(rr, tr && !pr), !tr) return void this.leave(rr);
+        const sr = rr - this.lastFrameMs,
+          Kr = this.resizeStall(rr);
+        if (sr > 2e3 && !Kr && this.leave(this.lastFrameMs), !this.wasMeasuring) return this.wasMeasuring = !0, this.lastFrameMs = rr, this.quietUntilMs = Math.max(this.quietUntilMs, rr + ur), this.graceUntilMs = rr + ur, this.windowStartMs = -1, void(this.slowStartMs = -1);
+        sr > 500 && (this.hitch(rr), Kr && (this.slowStartMs = -1)), this.lastFrameMs = rr, rr >= this.quietUntilMs && this.countWindow(rr, Lr, pr) || Lr && rr >= this.graceUntilMs && this.countSlow(rr, pr)
       }
-      countWindow(ee, Me, Pe) {
-        if (this.windowStartMs < 0) return !!Me && (this.windowStartMs = ee, this.lastDrawnMs = ee, this.windowIntervals = 0, this.windowHeld = 0, this.windowMaxIntervalMs = 0, this.windowMasked = Pe, !1);
-        if (this.windowMasked ||= Pe, !Me) return this.windowHeld++, !1;
-        this.windowIntervals++, this.windowMaxIntervalMs = Math.max(this.windowMaxIntervalMs, ee - this.lastDrawnMs), this.lastDrawnMs = ee;
-        const Be = ee - this.windowStartMs;
-        if (Be < be) return !1;
-        const fe = this.windowIntervals,
-          Ee = 1e3 * fe / Be,
-          Ne = this.windowHeld,
-          Qe = this.windowMaxIntervalMs,
-          Fe = this.windowMasked;
-        if (this.windowStartMs = -1, fe < Ae) return !1;
+      countWindow(rr, Lr, tr) {
+        if (this.windowStartMs < 0) return !!Lr && (this.windowStartMs = rr, this.lastDrawnMs = rr, this.windowIntervals = 0, this.windowHeld = 0, this.windowMaxIntervalMs = 0, this.windowMasked = tr, !1);
+        if (this.windowMasked ||= tr, !Lr) return this.windowHeld++, !1;
+        this.windowIntervals++, this.windowMaxIntervalMs = Math.max(this.windowMaxIntervalMs, rr - this.lastDrawnMs), this.lastDrawnMs = rr;
+        const pr = rr - this.windowStartMs;
+        if (pr < lr) return !1;
+        const sr = this.windowIntervals,
+          Kr = 1e3 * sr / pr,
+          Cr = this.windowHeld,
+          br = this.windowMaxIntervalMs,
+          kr = this.windowMasked;
+        if (this.windowStartMs = -1, sr < Hr) return !1;
         this.slowStartMs = -1;
-        const ge = this.targetFps();
-        return this.decide(Ee, 1, {
-          fast: Ee >= ge * ke.cleanShare,
-          dropping: Ee < ge * ke.dropShare,
-          masked: Fe,
-          longFrame: Qe > ke.cleanMaxIntervalMs,
-          paced: Ne > ke.maxHeldFrames && Ee < .999 * ge
-        }, ee), !0
+        const Sr = this.targetFps();
+        return this.decide(Kr, 1, {
+          fast: Kr >= Sr * yr.cleanShare,
+          dropping: Kr < Sr * yr.dropShare,
+          masked: kr,
+          longFrame: br > yr.cleanMaxIntervalMs,
+          paced: Cr > yr.maxHeldFrames && Kr < .999 * Sr
+        }, rr), !0
       }
       targetFps() {
-        return this.lastTargetFps = Math.min(ke.maxFps, this.refresh.hz()), this.lastTargetFps
+        return this.lastTargetFps = Math.min(yr.maxFps, this.refresh.hz()), this.lastTargetFps
       }
-      countSlow(ee, Me) {
-        if (this.slowStartMs < 0) return this.slowStartMs = ee, this.slowIntervals = 0, void(this.slowMasked = Me);
-        this.slowMasked ||= Me, this.slowIntervals++;
-        const Pe = ee - this.slowStartMs;
-        if (Pe < 1e4) return;
-        const Be = 1e3 * this.slowIntervals / Pe,
-          fe = this.slowMasked;
-        this.slowStartMs = -1, this.countSlow(ee, Me), Be < ae && (this.windowStartMs = -1, this.decide(Be, oe, {
+      countSlow(rr, Lr) {
+        if (this.slowStartMs < 0) return this.slowStartMs = rr, this.slowIntervals = 0, void(this.slowMasked = Lr);
+        this.slowMasked ||= Lr, this.slowIntervals++;
+        const tr = rr - this.slowStartMs;
+        if (tr < 1e4) return;
+        const pr = 1e3 * this.slowIntervals / tr,
+          sr = this.slowMasked;
+        this.slowStartMs = -1, this.countSlow(rr, Lr), pr < Er && (this.windowStartMs = -1, this.decide(pr, Yr, {
           fast: !1,
           dropping: !0,
-          masked: fe,
+          masked: sr,
           longFrame: !1,
           paced: !1
-        }, ee))
+        }, rr))
       }
-      resizeStall(ee) {
-        return this.lastFrameMs - this.resizedMs <= ve && ee - this.lastFrameMs <= 15e3
+      resizeStall(rr) {
+        return this.lastFrameMs - this.resizedMs <= fr && rr - this.lastFrameMs <= 15e3
       }
-      paused(ee) {
-        this.refresh.frame(ee, !1), ee - this.lastFrameMs > 2e3 && (this.quietUntilMs = Math.max(this.quietUntilMs, ee + ne), this.graceUntilMs = ee + ne), this.lastFrameMs = ee, this.slowStartMs = -1, this.hitch(ee)
+      paused(rr) {
+        this.refresh.frame(rr, !1), rr - this.lastFrameMs > 2e3 && (this.quietUntilMs = Math.max(this.quietUntilMs, rr + ur), this.graceUntilMs = rr + ur), this.lastFrameMs = rr, this.slowStartMs = -1, this.hitch(rr)
       }
-      resized(ee) {
-        this.resizedMs = ee, this.hitch(ee)
+      resized(rr) {
+        this.resizedMs = rr, this.hitch(rr)
       }
       hidden() {
         this.leave(this.lastFrameMs)
       }
-      leave(ee) {
-        this.wasMeasuring && (this.wasMeasuring = !1, this.left(ee))
+      leave(rr) {
+        this.wasMeasuring && (this.wasMeasuring = !1, this.left(rr))
       }
-      hitch(ee) {
-        this.windowStartMs = -1, this.quietUntilMs = Math.max(this.quietUntilMs, ee + ve)
+      hitch(rr) {
+        this.windowStartMs = -1, this.quietUntilMs = Math.max(this.quietUntilMs, rr + fr)
       }
-      left(ee) {
+      left(rr) {
         this.windowStartMs = -1, this.slowStartMs = -1, this.cleanRun = 0, this.probeQuiet = 0, this.resetDropRun();
-        const Me = this.phase;
-        "watch" !== Me.kind && (this.phase = {
+        const Lr = this.phase;
+        "watch" !== Lr.kind && (this.phase = {
           kind: "watch"
-        }, "down" === Me.kind && (this.downUntilMs[Me.from] = ee + we, this.noGainFps[Me.from] = 0, 0 === Me.from && null !== this.noGain && (this.noGain = {
+        }, "down" === Lr.kind && (this.downUntilMs[Lr.from] = rr + Fr, this.noGainFps[Lr.from] = 0, 0 === Lr.from && null !== this.noGain && (this.noGain = {
           ...this.noGain,
-          untilMs: Math.min(this.noGain.untilMs, ee + we)
-        })), this.setStep(Me.from, 0, ee, "left"), "up" === Me.kind && (this.climbed = Me.fromClimbed))
+          untilMs: Math.min(this.noGain.untilMs, rr + Fr)
+        })), this.setStep(Lr.from, 0, rr, "left"), "up" === Lr.kind && (this.climbed = Lr.fromClimbed))
       }
-      decide(ee, Me, Pe, Be) {
+      decide(rr, Lr, tr, pr) {
         const {
-          dropping: fe,
-          masked: Ee
-        } = Pe;
+          dropping: sr,
+          masked: Kr
+        } = tr;
         128 === this.windows.length && this.windows.shift(), this.windows.push({
-          atMs: Be,
+          atMs: pr,
           step: this.step,
-          fps: Math.round(10 * ee) / 10,
-          windows: Me,
-          masked: Ee,
-          dropping: fe
+          fps: Math.round(10 * rr) / 10,
+          windows: Lr,
+          masked: Kr,
+          dropping: sr
         });
-        const Ne = this.phase;
-        switch (Ne.kind) {
+        const Cr = this.phase;
+        switch (Cr.kind) {
           case "watch": {
-            Ee || 1 !== Me || (this.baseFps[this.baseNext] = ee, this.baseNext = (this.baseNext + 1) % this.baseFps.length, this.baseCount = Math.min(this.baseCount + 1, this.baseFps.length));
-            const Ne = !fe && this.keptAfterDip(this.step) && ee >= this.keptFps[this.step] * de.recoverGain;
-            return void this.watch(ee, Me, De(Pe, Ne, !1), fe, Ee, Be)
+            Kr || 1 !== Lr || (this.baseFps[this.baseNext] = rr, this.baseNext = (this.baseNext + 1) % this.baseFps.length, this.baseCount = Math.min(this.baseCount + 1, this.baseFps.length));
+            const Cr = !sr && this.keptAfterDip(this.step) && rr >= this.keptFps[this.step] * Br.recoverGain;
+            return void this.watch(rr, Lr, cr(tr, Cr, !1), sr, Kr, pr)
           }
           case "down": {
-            if (Ne.judged += Me, Ne.fpsSum += ee * Me, Ne.minFps = Math.min(Ne.minFps, ee), Ee || (Ne.clean += Me, Ne.cleanFpsSum += ee * Me, Ne.cleanMinFps = Math.min(Ne.cleanMinFps, ee)), Ne.judged < ie.judgeWindows) return;
-            const Pe = Ne.clean > 0 ? Ne.cleanFpsSum / Ne.clean : Ne.fpsSum / Ne.judged;
-            if (Pe >= Ne.fromFps * ie.keepGain) {
-              const ee = Ne.clean > 0 ? Ne.cleanMinFps : Ne.minFps;
-              this.keepDown(Ne.from, Ne.fromFps, Pe, Math.min(ee, Ne.fromFps * ie.keepGain), Be)
-            } else this.noGainFrom(Ne, Pe, Be);
+            if (Cr.judged += Lr, Cr.fpsSum += rr * Lr, Cr.minFps = Math.min(Cr.minFps, rr), Kr || (Cr.clean += Lr, Cr.cleanFpsSum += rr * Lr, Cr.cleanMinFps = Math.min(Cr.cleanMinFps, rr)), Cr.judged < qr.judgeWindows) return;
+            const tr = Cr.clean > 0 ? Cr.cleanFpsSum / Cr.clean : Cr.fpsSum / Cr.judged;
+            if (tr >= Cr.fromFps * qr.keepGain) {
+              const rr = Cr.clean > 0 ? Cr.cleanMinFps : Cr.minFps;
+              this.keepDown(Cr.from, Cr.fromFps, tr, Math.min(rr, Cr.fromFps * qr.keepGain), pr)
+            } else this.noGainFrom(Cr, tr, pr);
             return
           }
           case "up": {
-            const Me = this.keptAfterDip(Ne.from),
-              Qe = De(Pe, Me && !fe, !0);
-            if ("hold" === Qe && (Ne.maskedHolds += Ee ? 1 : 0, ++Ne.holds <= de.trialHoldWindows)) return;
-            if ("rise" !== Qe) return Ee || "hold" === Qe && Ne.maskedHolds > 0 ? this.spoilTrial(Ne, ee, Be) : this.failTrialOf(Ne, ee, Be), void(this.climbed = Ne.fromClimbed);
-            if (Ne.fpsSum += ee, Ee || (Ne.cleanJudged++, Ne.cleanFpsSum += ee), ++Ne.judged >= de.trialWindows) {
-              const Pe = Ne.cleanJudged > 0,
-                fe = Pe ? Ne.cleanFpsSum / Ne.cleanJudged : Ne.fpsSum / Ne.judged;
-              if (Me && !this.probeBarMet(fe, Ne.baseFps)) return Pe ? this.failTrialOf(Ne, ee, Be) : this.spoilTrial(Ne, ee, Be), void(this.climbed = Ne.fromClimbed);
+            const Lr = this.keptAfterDip(Cr.from),
+              br = cr(tr, Lr && !sr, !0);
+            if ("hold" === br && (Cr.maskedHolds += Kr ? 1 : 0, ++Cr.holds <= Br.trialHoldWindows)) return;
+            if ("rise" !== br) return Kr || "hold" === br && Cr.maskedHolds > 0 ? this.spoilTrial(Cr, rr, pr) : this.failTrialOf(Cr, rr, pr), void(this.climbed = Cr.fromClimbed);
+            if (Cr.fpsSum += rr, Kr || (Cr.cleanJudged++, Cr.cleanFpsSum += rr), ++Cr.judged >= Br.trialWindows) {
+              const tr = Cr.cleanJudged > 0,
+                sr = tr ? Cr.cleanFpsSum / Cr.cleanJudged : Cr.fpsSum / Cr.judged;
+              if (Lr && !this.probeBarMet(sr, Cr.baseFps)) return tr ? this.failTrialOf(Cr, rr, pr) : this.spoilTrial(Cr, rr, pr), void(this.climbed = Cr.fromClimbed);
               this.watchAt(this.step), this.climbed = {
-                from: Ne.from,
+                from: Cr.from,
                 heldWindows: 0,
-                below: Ne.fromClimbed
-              }, this.lenientUpFps[this.step] = Me ? Ne.fpsSum / Ne.judged : 0, this.lenientUpAtMs[this.step] = Be, this.record(Be, ee, "up_kept")
+                below: Cr.fromClimbed
+              }, this.lenientUpFps[this.step] = Lr ? Cr.fpsSum / Cr.judged : 0, this.lenientUpAtMs[this.step] = pr, this.record(pr, rr, "up_kept")
             }
             return
           }
         }
       }
-      watch(ee, Me, Pe, Be, fe, Ee) {
-        const Ne = this.climbed;
-        null !== Ne && !Be && !fe && ++Ne.heldWindows >= de.heldWindows && (this.climbed = null, this.record(Ee, ee, "Gg"), this.hooks.Gg(this.step)), Be ? (this.dropRun += Me, this.dropRunFpsSum += ee * Me, this.dropRunMasked ||= fe, fe || (this.dropRunClean += Me, this.dropRunCleanFpsSum += ee * Me)) : this.resetDropRun(), "hold" !== Pe && (this.cleanRun = "rise" === Pe ? this.cleanRun + 1 : 0), Be ? this.probeQuiet = 0 : fe || this.probeQuiet++;
-        const Qe = null !== this.climbed ? de : ie;
-        if (this.dropRun >= (this.dropRunMasked ? Qe.maskedWindows : Qe.dropWindows)) {
-          const Me = this.dropRunClean > 0 ? this.dropRunCleanFpsSum / this.dropRunClean : this.dropRunFpsSum / this.dropRun,
-            Pe = this.dropRunClean >= ie.dropWindows && Me < this.noGainFps[this.step] * me.heavierShare;
+      watch(rr, Lr, tr, pr, sr, Kr) {
+        const Cr = this.climbed;
+        null !== Cr && !pr && !sr && ++Cr.heldWindows >= Br.heldWindows && (this.climbed = null, this.record(Kr, rr, "QS"), this.hooks.QS(this.step)), pr ? (this.dropRun += Lr, this.dropRunFpsSum += rr * Lr, this.dropRunMasked ||= sr, sr || (this.dropRunClean += Lr, this.dropRunCleanFpsSum += rr * Lr)) : this.resetDropRun(), "hold" !== tr && (this.cleanRun = "rise" === tr ? this.cleanRun + 1 : 0), pr ? this.probeQuiet = 0 : sr || this.probeQuiet++;
+        const br = null !== this.climbed ? Br : qr;
+        if (this.dropRun >= (this.dropRunMasked ? br.maskedWindows : br.dropWindows)) {
+          const Lr = this.dropRunClean > 0 ? this.dropRunCleanFpsSum / this.dropRunClean : this.dropRunFpsSum / this.dropRun,
+            tr = this.dropRunClean >= qr.dropWindows && Lr < this.noGainFps[this.step] * ar.heavierShare;
           this.resetDropRun();
-          const Be = this.climbed;
-          return void(null !== Be ? (this.failUp(this.step, Be.from, ee, Ee), this.climbed = Be.below) : this.step < this.lowest && (Pe || this.waitOver(Ee)) && (this.climbing = !1, this.phase = {
+          const pr = this.climbed;
+          return void(null !== pr ? (this.failUp(this.step, pr.from, rr, Kr), this.climbed = pr.below) : this.step < this.lowest && (tr || this.waitOver(Kr)) && (this.climbing = !1, this.phase = {
             kind: "down",
             from: this.step,
-            fromFps: Me,
-            early: !this.waitOver(Ee),
+            fromFps: Lr,
+            early: !this.waitOver(Kr),
             judged: 0,
             fpsSum: 0,
             minFps: 1 / 0,
             clean: 0,
             cleanFpsSum: 0,
             cleanMinFps: 1 / 0
-          }, this.setStep(this.step + 1, Me, Ee, "down")))
+          }, this.setStep(this.step + 1, Lr, Kr, "down")))
         }
-        const Fe = this.step - 1;
-        Fe < 0 || Ee < this.upUntilMs[Fe] || (this.cleanRun >= (this.climbing ? de.climbWindows : de.cleanWindows) ? this.tryUp(ee, Ee, "up") : this.probeShare > 0 && this.keptAfterDip(this.step) && this.probeQuiet >= Oe.windows && this.baseCount > 0 && Ee >= this.probeUntilMs[Fe] && this.tryUp(ee, Ee, "probe"))
+        const kr = this.step - 1;
+        kr < 0 || Kr < this.upUntilMs[kr] || (this.cleanRun >= (this.climbing ? Br.climbWindows : Br.cleanWindows) ? this.tryUp(rr, Kr, "up") : this.probeShare > 0 && this.keptAfterDip(this.step) && this.probeQuiet >= er.windows && this.baseCount > 0 && Kr >= this.probeUntilMs[kr] && this.tryUp(rr, Kr, "probe"))
       }
-      tryUp(ee, Me, Pe) {
-        const Be = this.probeShare > 0 ? this.baseMedian() : 0;
+      tryUp(rr, Lr, tr) {
+        const pr = this.probeShare > 0 ? this.baseMedian() : 0;
         this.phase = {
           kind: "up",
           from: this.step,
@@ -245,410 +245,410 @@ export const modules = {
           holds: 0,
           maskedHolds: 0,
           fromClimbed: this.climbed,
-          baseFps: Be,
-          probe: "probe" === Pe,
+          baseFps: pr,
+          probe: "probe" === tr,
           cleanJudged: 0,
           cleanFpsSum: 0
-        }, this.setStep(this.step - 1, ee, Me, Pe)
+        }, this.setStep(this.step - 1, rr, Lr, tr)
       }
-      probeBarMet(ee, Me) {
-        return 0 === this.probeShare || 0 === Me || ee >= Math.min(Me, this.lastTargetFps) * this.probeShare
+      probeBarMet(rr, Lr) {
+        return 0 === this.probeShare || 0 === Lr || rr >= Math.min(Lr, this.lastTargetFps) * this.probeShare
       }
       baseMedian() {
-        const ee = Array.from(this.baseFps.subarray(0, this.baseCount)).sort(((ee, Me) => ee - Me)),
-          Me = ee.length >> 1;
-        return 0 === ee.length ? 0 : ee.length % 2 === 1 ? ee[Me] : (ee[Me - 1] + ee[Me]) / 2
+        const rr = Array.from(this.baseFps.subarray(0, this.baseCount)).sort(((rr, Lr) => rr - Lr)),
+          Lr = rr.length >> 1;
+        return 0 === rr.length ? 0 : rr.length % 2 === 1 ? rr[Lr] : (rr[Lr - 1] + rr[Lr]) / 2
       }
-      waitOver(ee) {
-        return !(0 === this.step && null !== this.noGain && ee < this.noGain.untilMs) && ee >= this.downUntilMs[this.step]
+      waitOver(rr) {
+        return !(0 === this.step && null !== this.noGain && rr < this.noGain.untilMs) && rr >= this.downUntilMs[this.step]
       }
-      keptAfterDip(ee) {
-        return this.keptFps[ee] > 0
+      keptAfterDip(rr) {
+        return this.keptFps[rr] > 0
       }
-      keepDown(ee, Me, Pe, Be, fe) {
-        this.watchAt(this.step), this.keptFps[this.step] = Be;
-        const Ee = this.lenientUpFps[ee];
-        Ee > 0 && fe - this.lenientUpAtMs[ee] < de.lenientFailMs && Me * de.recoverGain >= Ee && this.failTrial(ee, fe), this.downBackoffMs[ee] = 0, this.noGainFps[ee] = 0, this.record(fe, Pe, "down_kept"), 0 === ee && null !== this.noGain && (this.noGain = null, this.hooks.noGain(null)), this.hooks.hU(this.step)
+      keepDown(rr, Lr, tr, pr, sr) {
+        this.watchAt(this.step), this.keptFps[this.step] = pr;
+        const Kr = this.lenientUpFps[rr];
+        Kr > 0 && sr - this.lenientUpAtMs[rr] < Br.lenientFailMs && Lr * Br.recoverGain >= Kr && this.failTrial(rr, sr), this.downBackoffMs[rr] = 0, this.noGainFps[rr] = 0, this.record(sr, tr, "down_kept"), 0 === rr && null !== this.noGain && (this.noGain = null, this.hooks.noGain(null)), this.hooks.eN(this.step)
       }
-      noGainFrom(ee, Me, Pe) {
-        var Be, fe;
+      noGainFrom(rr, Lr, tr) {
+        var pr, sr;
         let {
-          from: Ee,
-          fromFps: Ne,
-          early: Qe
-        } = ee;
-        const Fe = 0 === Ee ? null !== (Be = null === (fe = this.noGain) || void 0 === fe ? void 0 : fe.backoffMs) && void 0 !== Be ? Be : 0 : this.downBackoffMs[Ee],
-          ge = 0 === Fe ? we : Qe ? Fe : Math.min(2 * Fe, Je),
-          Ue = Math.max(Ne, Me);
-        this.downBackoffMs[Ee] = ge, this.downUntilMs[Ee] = Pe + ge, this.noGainFps[Ee] = Ue, 0 === Ee && (this.noGain = {
-          untilMs: Pe + ge,
-          backoffMs: ge,
-          fps: Ue
-        }, this.hooks.noGain(this.noGain)), this.watchAt(Ee), this.setStep(Ee, Me, Pe, "no_gain")
+          from: Kr,
+          fromFps: Cr,
+          early: br
+        } = rr;
+        const kr = 0 === Kr ? null !== (pr = null === (sr = this.noGain) || void 0 === sr ? void 0 : sr.backoffMs) && void 0 !== pr ? pr : 0 : this.downBackoffMs[Kr],
+          Sr = 0 === kr ? Fr : br ? kr : Math.min(2 * kr, ir),
+          Rr = Math.max(Cr, Lr);
+        this.downBackoffMs[Kr] = Sr, this.downUntilMs[Kr] = tr + Sr, this.noGainFps[Kr] = Rr, 0 === Kr && (this.noGain = {
+          untilMs: tr + Sr,
+          backoffMs: Sr,
+          fps: Rr
+        }, this.hooks.noGain(this.noGain)), this.watchAt(Kr), this.setStep(Kr, Lr, tr, "no_gain")
       }
-      spoilTrial(ee, Me, Pe) {
-        ee.probe && (this.probeUntilMs[this.step] = Pe + de.failWaitsMs[0]), this.watchAt(ee.from), this.setStep(ee.from, Me, Pe, "spoiled")
+      spoilTrial(rr, Lr, tr) {
+        rr.probe && (this.probeUntilMs[this.step] = tr + Br.failWaitsMs[0]), this.watchAt(rr.from), this.setStep(rr.from, Lr, tr, "spoiled")
       }
-      failTrialOf(ee, Me, Pe) {
-        if (!ee.probe) return void this.failUp(this.step, ee.from, Me, Pe);
-        const Be = de.failWaitsMs;
-        this.climbing = !1, this.lenientUpFps[this.step] = 0, this.probeUntilMs[this.step] = Pe + Be[Math.min(++this.probeFailures[this.step], Be.length) - 1], this.watchAt(ee.from), this.setStep(ee.from, Me, Pe, "up_failed")
+      failTrialOf(rr, Lr, tr) {
+        if (!rr.probe) return void this.failUp(this.step, rr.from, Lr, tr);
+        const pr = Br.failWaitsMs;
+        this.climbing = !1, this.lenientUpFps[this.step] = 0, this.probeUntilMs[this.step] = tr + pr[Math.min(++this.probeFailures[this.step], pr.length) - 1], this.watchAt(rr.from), this.setStep(rr.from, Lr, tr, "up_failed")
       }
-      failUp(ee, Me, Pe, Be) {
-        this.failTrial(ee, Be), this.watchAt(Me), this.setStep(Me, Pe, Be, "up_failed")
+      failUp(rr, Lr, tr, pr) {
+        this.failTrial(rr, pr), this.watchAt(Lr), this.setStep(Lr, tr, pr, "up_failed")
       }
-      failTrial(ee, Me) {
-        this.climbing = !1, this.lenientUpFps[ee] = 0;
-        const Pe = de.failWaitsMs;
-        this.upUntilMs[ee] = Me + Pe[Math.min(++this.upFailures[ee], Pe.length) - 1], this.hooks.upFailed(ee)
+      failTrial(rr, Lr) {
+        this.climbing = !1, this.lenientUpFps[rr] = 0;
+        const tr = Br.failWaitsMs;
+        this.upUntilMs[rr] = Lr + tr[Math.min(++this.upFailures[rr], tr.length) - 1], this.hooks.upFailed(rr)
       }
-      watchAt(ee) {
+      watchAt(rr) {
         this.phase = {
           kind: "watch"
-        }, this.climbed = ee === this.step ? this.climbed : null, this.cleanRun = 0, this.probeQuiet = 0, this.resetDropRun()
+        }, this.climbed = rr === this.step ? this.climbed : null, this.cleanRun = 0, this.probeQuiet = 0, this.resetDropRun()
       }
       resetDropRun() {
         this.dropRun = 0, this.dropRunFpsSum = 0, this.dropRunMasked = !1, this.dropRunClean = 0, this.dropRunCleanFpsSum = 0
       }
-      setStep(ee, Me, Pe, Be) {
-        const fe = ee !== this.step;
-        fe && (this.climbed = null, this.baseCount = 0, this.baseNext = 0), this.step = ee, this.record(Pe, Me, Be), fe && (this.slowStartMs = -1, this.resized(Pe), this.hooks.changed(ee))
+      setStep(rr, Lr, tr, pr) {
+        const sr = rr !== this.step;
+        sr && (this.climbed = null, this.baseCount = 0, this.baseNext = 0), this.step = rr, this.record(tr, Lr, pr), sr && (this.slowStartMs = -1, this.resized(tr), this.hooks.changed(rr))
       }
-      record(ee, Me, Pe) {
+      record(rr, Lr, tr) {
         64 === this.log.length && this.log.shift(), this.log.push({
-          atMs: ee,
+          atMs: rr,
           step: this.step,
-          fps: Math.round(10 * Me) / 10,
+          fps: Math.round(10 * Lr) / 10,
           targetFps: Math.round(10 * this.lastTargetFps) / 10,
-          why: Pe
+          why: tr
         })
       }
     }
-    var le = Pe(36032),
-      Ge = Pe(4171),
-      Ve = Pe(4582),
-      ye = Pe(36035);
-    const Le = "autoGraphics",
-      Ce = "autoGraphicsProbe",
-      We = 6048e5,
-      Ye = "startScale";
+    var Dr = tr(35864),
+      Tr = tr(4306),
+      Jr = tr(4697),
+      Wr = tr(35871);
+    const Pr = "autoGraphics",
+      or = "autoGraphicsProbe",
+      Or = 6048e5,
+      Ar = "startScale";
 
-    function Te() {
-      return (0, Fe.M)(fe.d.get("clientEscMenuOptions").pixelScale) * (0, Fe.J)()
+    function dr() {
+      return (0, kr.N)(sr.d.get("clientEscMenuOptions").pixelScale) * (0, kr.I)()
     }
 
-    function xe() {
-      return (0, Fe.r)(Te())
+    function Ir() {
+      return (0, kr.t)(dr())
     }
-    let He = null;
+    let Xr = null;
 
-    function qe() {
-      if (null === He) {
-        const ee = new URLSearchParams(window.location.search).get("stepProbe"),
-          Me = Number(null !== ee && void 0 !== ee ? ee : ""),
+    function Mr() {
+      if (null === Xr) {
+        const rr = new URLSearchParams(window.location.search).get("stepProbe"),
+          Lr = Number(null !== rr && void 0 !== rr ? rr : ""),
           {
-            keepShare: Pe,
-            weakKeepShare: Be
-          } = ge.c.probe;
-        He = 1 === Me ? (0, Ge.c)() ? Be : Pe : Me > .5 && Me < 1 ? Me : 0, null !== ee && 0 !== Me && 0 === He && console.warn(`?stepProbe=${ee} is not 0, 1 or a share over 0.5 and under 1: the probe is off`)
+            keepShare: tr,
+            weakKeepShare: pr
+          } = Sr.d.probe;
+        Xr = 1 === Lr ? (0, Tr.g)() ? pr : tr : Lr > .5 && Lr < 1 ? Lr : 0, null !== rr && 0 !== Lr && 0 === Xr && console.warn(`?stepProbe=${rr} is not 0, 1 or a share over 0.5 and under 1: the probe is off`)
       }
-      return He
+      return Xr
     }
 
-    function ze() {
-      return qe() > 0 ? Ce : Le
+    function hr() {
+      return Mr() > 0 ? or : Pr
     }
 
-    function pe() {
-      const ee = Ue.k.getItem(ze());
-      return "object" !== typeof ee || null === ee || "string" !== typeof ee.gpu ? null : ee
+    function mr() {
+      const rr = Rr.h.getItem(hr());
+      return "object" !== typeof rr || null === rr || "string" !== typeof rr.gpu ? null : rr
     }
 
-    function ce(ee) {
+    function Gr(rr) {
       return {
-        untilEpochMs: Date.now() + (ee.untilMs - performance.now()),
-        backoffMs: ee.backoffMs,
-        fps: ee.fps
+        untilEpochMs: Date.now() + (rr.untilMs - performance.now()),
+        backoffMs: rr.backoffMs,
+        fps: rr.fps
       }
     }
 
-    function je(ee) {
-      return void 0 === ee || "number" !== typeof ee.fps ? null : {
-        untilMs: performance.now() + (ee.untilEpochMs - Date.now()),
-        backoffMs: ee.backoffMs,
-        fps: ee.fps
+    function Qr(rr) {
+      return void 0 === rr || "number" !== typeof rr.fps ? null : {
+        untilMs: performance.now() + (rr.untilEpochMs - Date.now()),
+        backoffMs: rr.backoffMs,
+        fps: rr.fps
       }
     }
-    let se = null;
+    let Vr = null;
 
-    function he() {
-      if (null === se) {
-        const ee = new URLSearchParams(window.location.search).get("msaa");
-        se = fe.d.get("clientEscMenuOptions").antiAliasing && ("0" === ee || "1" !== ee && !(0, Qe.d)("antiAliasing") && (0, Ge.c)())
+    function zr() {
+      if (null === Vr) {
+        const rr = new URLSearchParams(window.location.search).get("msaa");
+        Vr = sr.d.get("clientEscMenuOptions").antiAliasing && ("0" === rr || "1" !== rr && !(0, br.f)("antiAliasing") && (0, Tr.g)())
       }
-      return se
+      return Vr
     }
 
-    function te(ee) {
-      const Me = "number" === typeof ee ? Date.now() - ee : -1;
-      return Me >= 0 && Me < We
+    function Ur(rr) {
+      const Lr = "number" === typeof rr ? Date.now() - rr : -1;
+      return Lr >= 0 && Lr < Or
     }
-    let eM = null;
+    let rL = null;
 
-    function MM() {
-      return eM ??= (0, Ee.getDeviceDefaultPixelScale)(), PM(eM)
+    function LL() {
+      return rL ??= (0, Kr.getDeviceDefaultPixelScale)(), tL(rL)
     }
 
-    function PM(ee) {
-      const Me = fe.d.get("clientEscMenuOptions");
-      return Me.pixelSmoothing && !(0, Qe.d)("pixelScale") && Me.pixelScale === ee
+    function tL(rr) {
+      const Lr = sr.d.get("clientEscMenuOptions");
+      return Lr.pixelSmoothing && !(0, br.f)("pixelScale") && Lr.pixelScale === rr
     }
-    let BM = null,
-      fM = 0;
+    let pL = null,
+      sL = 0;
 
-    function EM() {
-      if (null === BM || fM !== Te()) {
-        var ee;
-        fM = Te();
-        const Me = Number(null !== (ee = new URLSearchParams(window.location.search).get(Ye)) && void 0 !== ee ? ee : ""),
-          Pe = xe();
-        if (Me > 0 && Me <= 1) BM = (0, Fe.D)(Pe, Pe[0] / Me);
+    function KL() {
+      if (null === pL || sL !== dr()) {
+        var rr;
+        sL = dr();
+        const Lr = Number(null !== (rr = new URLSearchParams(window.location.search).get(Ar)) && void 0 !== rr ? rr : ""),
+          tr = Ir();
+        if (Lr > 0 && Lr <= 1) pL = (0, kr.E)(tr, tr[0] / Lr);
         else {
-          const ee = pe(),
-            Me = NM(Pe, Te()),
-            Be = !(0, Ge.g)() && te(null === ee || void 0 === ee ? void 0 : ee.heldAt) && (null === ee || void 0 === ee ? void 0 : ee.heldTarget) === Te() ? null === ee || void 0 === ee ? void 0 : ee.heldN : void 0;
-          BM = "number" === typeof Be ? Math.min(Me, (0, Fe.D)(Pe, Be)) : Me
+          const rr = mr(),
+            Lr = CL(tr, dr()),
+            pr = !(0, Tr.i)() && Ur(null === rr || void 0 === rr ? void 0 : rr.heldAt) && (null === rr || void 0 === rr ? void 0 : rr.heldTarget) === dr() ? null === rr || void 0 === rr ? void 0 : rr.heldN : void 0;
+          pL = "number" === typeof pr ? Math.min(Lr, (0, kr.E)(tr, pr)) : Lr
         }
       }
-      return BM
+      return pL
     }
 
-    function NM(ee, Me) {
-      return (0, Fe.D)(ee, (0, Fe.F)(Me))
+    function CL(rr, Lr) {
+      return (0, kr.E)(rr, (0, kr.F)(Lr))
     }
 
-    function QM(ee, Me, Pe) {
-      const Be = ee.length - 1;
-      return !(0, Ee.isMobile)() || qe() > 0 && (0, Ge.c)() ? Be : Math.min(Be, Math.max(Pe, NM(ee, Me) + ge.c.pixels.mobileRungsBelowStart))
+    function bL(rr, Lr, tr) {
+      const pr = rr.length - 1;
+      return !(0, Kr.isMobile)() || Mr() > 0 && (0, Tr.g)() ? pr : Math.min(pr, Math.max(tr, CL(rr, Lr) + Sr.d.pixels.mobileRungsBelowStart))
     }
 
-    function FM(ee, Me) {
-      var Pe;
-      const Be = Me.indexOf(null !== (Pe = ee.failedUpN) && void 0 !== Pe ? Pe : -1);
-      return Be >= 0 && te(ee.failedUpAt) ? {
-        step: Be,
-        untilMs: performance.now() + ge.c.stepUp.failWaitsMs[0]
+    function kL(rr, Lr) {
+      var tr;
+      const pr = Lr.indexOf(null !== (tr = rr.failedUpN) && void 0 !== tr ? tr : -1);
+      return pr >= 0 && Ur(rr.failedUpAt) ? {
+        step: pr,
+        untilMs: performance.now() + Sr.d.stepUp.failWaitsMs[0]
       } : null
     }
-    let gM = null,
-      UM = !1,
-      KM = "";
-    const kM = new Set;
+    let SL = null,
+      RL = !1,
+      NL = "";
+    const yL = new Set;
 
-    function iM() {
-      for (const ee of kM) ee()
+    function qL() {
+      for (const rr of yL) rr()
     }
 
-    function dM() {
-      return UM ? null : (bM(), null === gM ? (null !== eM || null !== (0, Ee.peekGpuVendor)() ? MM() : PM(1)) ? EM() : null : MM() ? gM.currentStep() : null)
+    function BL() {
+      return RL ? null : (lL(), null === SL ? (null !== rL || null !== (0, Kr.peekGpuVendor)() ? LL() : tL(1)) ? KL() : null : LL() ? SL.currentStep() : null)
     }
 
-    function mM() {
-      const ee = dM();
-      if (null === ee) return null;
-      const Me = xe(),
-        Pe = Me[Math.min(ee, Me.length - 1)];
-      return Pe === OM() ? null : Pe
+    function aL() {
+      const rr = BL();
+      if (null === rr) return null;
+      const Lr = Ir(),
+        tr = Lr[Math.min(rr, Lr.length - 1)];
+      return tr === eL() ? null : tr
     }
 
-    function OM() {
-      return (0, Fe.y)(fe.d.get("clientEscMenuOptions").pixelScale, (0, Fe.J)())
+    function eL() {
+      return (0, kr.x)(sr.d.get("clientEscMenuOptions").pixelScale, (0, kr.I)())
     }
 
-    function RM() {
-      return null !== gM && null !== mM()
+    function ZL() {
+      return null !== SL && null !== aL()
     }
 
-    function uM() {
-      if (null === gM) return !1;
-      const ee = mM();
-      return null !== ee && ee > OM()
+    function vL() {
+      if (null === SL) return !1;
+      const rr = aL();
+      return null !== rr && rr > eL()
     }
 
-    function ZM() {
-      iM()
+    function wL() {
+      qL()
     }
 
-    function SM(ee) {
-      return kM.add(ee), () => {
-        kM.delete(ee)
+    function xL(rr) {
+      return yL.add(rr), () => {
+        yL.delete(rr)
       }
     }
 
-    function rM(ee, Me, Pe) {
-      var fe;
-      if (null !== gM || UM || (0, Ge.g)()) return;
-      const Ee = (0, le.c)(ee, Me, Pe);
-      null !== Ee && ((0, Ge.h)(Ee.vendor), "" !== Ee.renderer && (0, Be.l)(Ee.vendor, Ee.renderer)), KM = `${ee}:${(null===Ee||void 0===Ee?void 0:Ee.renderer)||(null===Ee||void 0===Ee?void 0:Ee.vendor)||""}`, (null === (fe = pe()) || void 0 === fe ? void 0 : fe.gpu) !== KM && (Ue.k.setItem(ze(), {
-        gpu: KM
-      }), BM = null), DM(), document.addEventListener("visibilitychange", (() => {
+    function jL(rr, Lr, tr) {
+      var sr;
+      if (null !== SL || RL || (0, Tr.i)()) return;
+      const Kr = (0, Dr.d)(rr, Lr, tr);
+      null !== Kr && ((0, Tr.m)(Kr.vendor), "" !== Kr.renderer && (0, pr.k)(Kr.vendor, Kr.renderer)), NL = `${rr}:${(null===Kr||void 0===Kr?void 0:Kr.renderer)||(null===Kr||void 0===Kr?void 0:Kr.vendor)||""}`, (null === (sr = mr()) || void 0 === sr ? void 0 : sr.gpu) !== NL && (Rr.h.setItem(hr(), {
+        gpu: NL
+      }), pL = null), cL(), document.addEventListener("visibilitychange", (() => {
         if (document.hidden) try {
-          var ee;
-          null === (ee = gM) || void 0 === ee || ee.hidden()
-        } catch (Me) {
-          XM(), console.error("The quality steps stopped", Me)
+          var rr;
+          null === (rr = SL) || void 0 === rr || rr.hidden()
+        } catch (Lr) {
+          nL(), console.error("The quality steps stopped", Lr)
         }
       }))
     }
-    let IM = 0;
+    let gL = 0;
 
-    function DM() {
-      var ee;
-      const Me = null !== (ee = pe()) && void 0 !== ee ? ee : {
-          gpu: KM
+    function cL() {
+      var rr;
+      const Lr = null !== (rr = mr()) && void 0 !== rr ? rr : {
+          gpu: NL
         },
-        Pe = xe();
-      IM = Te();
-      const Be = EM();
-      gM = new Xe({
-          changed: iM,
-          hU: () => {
-            vM({
+        tr = Ir();
+      gL = dr();
+      const pr = KL();
+      SL = new nr({
+          changed: qL,
+          eN: () => {
+            fL({
               heldN: void 0
             })
           },
-          Gg: ee => {
-            var Me;
-            const Pe = xe()[ee],
-              Be = {
-                heldN: Pe,
+          QS: rr => {
+            var Lr;
+            const tr = Ir()[rr],
+              pr = {
+                heldN: tr,
                 heldAt: Date.now(),
-                heldTarget: Te()
+                heldTarget: dr()
               };
-            (null === (Me = pe()) || void 0 === Me ? void 0 : Me.failedUpN) === Pe && (Be.failedUpN = void 0), vM(Be)
+            (null === (Lr = mr()) || void 0 === Lr ? void 0 : Lr.failedUpN) === tr && (pr.failedUpN = void 0), fL(pr)
           },
-          upFailed: ee => {
-            vM({
-              failedUpN: xe()[ee],
+          upFailed: rr => {
+            fL({
+              failedUpN: Ir()[rr],
               failedUpAt: Date.now()
             })
           },
-          noGain: ee => {
-            vM({
-              noGain: null === ee ? void 0 : ce(ee)
+          noGain: rr => {
+            fL({
+              noGain: null === rr ? void 0 : Gr(rr)
             })
           }
         }, {
-          lowest: QM(Pe, IM, Be),
-          startStep: Be,
-          noGain: je(Me.noGain),
-          upWait: FM(Me, Pe),
-          probeShare: qe()
+          lowest: bL(tr, gL, pr),
+          startStep: pr,
+          noGain: Qr(Lr.noGain),
+          upWait: kL(Lr, tr),
+          probeShare: Mr()
         }),
-        function(ee) {
-          const Me = {
+        function(rr) {
+          const Lr = {
             get step() {
-              return ee.currentStep()
+              return rr.currentStep()
             },
             get n() {
-              var ee;
-              return null !== (ee = mM()) && void 0 !== ee ? ee : OM()
+              var rr;
+              return null !== (rr = aL()) && void 0 !== rr ? rr : eL()
             },
             get scale() {
-              var ee;
-              return xe()[0] / (null !== (ee = mM()) && void 0 !== ee ? ee : OM())
+              var rr;
+              return Ir()[0] / (null !== (rr = aL()) && void 0 !== rr ? rr : eL())
             },
             get msaaOff() {
-              return he()
+              return zr()
             },
             get probeShare() {
-              return qe()
+              return Mr()
             },
-            log: ee.log,
-            windows: ee.windows
+            log: rr.log,
+            windows: rr.windows
           };
           Object.defineProperty(window, "__qualitySteps", {
-            value: Me,
+            value: Lr,
             configurable: !0
           })
-        }(gM), iM()
+        }(SL), qL()
     }
 
-    function bM() {
-      null !== gM && Te() !== IM && (BM = null, DM())
+    function lL() {
+      null !== SL && dr() !== gL && (pL = null, cL())
     }
 
-    function vM(ee) {
-      Ue.k.setItem(ze(), {
-        ...pe(),
-        ...ee,
-        gpu: KM
+    function fL(rr) {
+      Rr.h.setItem(hr(), {
+        ...mr(),
+        ...rr,
+        gpu: NL
       })
     }
-    let nM = 0,
-      AM = 0,
-      aM = 0,
-      oM = !1;
+    let uL = 0,
+      HL = 0,
+      EL = 0,
+      YL = !1;
 
-    function wM() {
-      nM++
+    function FL() {
+      uL++
     }
 
-    function JM(ee, Me, Pe) {
-      let Be = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      bM(), null !== gM && (ee - aM >= 1e3 && (oM = nM - AM > ge.c.sceneChange.meshesPerSecond, AM = nM, aM = ee), ye.e.isHeld() || Ve.c.isHeld() ? gM.paused(ee) : gM.frame(ee, Me, Pe && !document.hidden && MM(), oM || Be > 0 || (0, Ne.s)()))
+    function iL(rr, Lr, tr) {
+      let pr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      lL(), null !== SL && (rr - EL >= 1e3 && (YL = uL - HL > Sr.d.sceneChange.meshesPerSecond, HL = uL, EL = rr), Wr.b.isHeld() || Jr.c.isHeld() ? SL.paused(rr) : SL.frame(rr, Lr, tr && !document.hidden && LL(), YL || pr > 0 || (0, Cr.s)()))
     }
 
-    function XM() {
-      if (!UM) {
-        UM = !0, null !== gM && (gM = null, vM({
+    function nL() {
+      if (!RL) {
+        RL = !0, null !== SL && (SL = null, fL({
           noGain: void 0
         }));
         try {
-          iM()
-        } catch (ee) {
-          console.error("The quality steps' resize to the player's n failed", ee)
+          qL()
+        } catch (rr) {
+          console.error("The quality steps' resize to the player's n failed", rr)
         }
       }
     }
 
-    function lM() {
-      var ee;
-      null === (ee = gM) || void 0 === ee || ee.resized(performance.now())
+    function DL() {
+      var rr;
+      null === (rr = SL) || void 0 === rr || rr.resized(performance.now())
     }
   },
-  36032: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => Ee
+  35864: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Kr
     });
-    var Be = Pe(105),
-      fe = Pe(143);
+    var pr = tr(107),
+      sr = tr(142);
 
-    function Ee(ee, Me, Pe) {
-      if ("webgpu" === ee) return Pe ? ((0, Be.seedGpuVendor)(Pe), {
-        vendor: Pe,
+    function Kr(rr, Lr, tr) {
+      if ("webgpu" === rr) return tr ? ((0, pr.seedGpuVendor)(tr), {
+        vendor: tr,
         renderer: ""
       }) : null;
       try {
-        const Pe = function(ee, Me) {
-          if ("transferControlToOffscreen" in Me) return "webgl" === ee ? Me.getContext("webgl2") : Me.getContext("webgl");
-          return Me.getContext("webgl2")
-        }(ee, Me);
-        "webgl" === ee && Pe && (0, fe.J)(Pe);
-        const Ee = null === Pe || void 0 === Pe ? void 0 : Pe.getExtension("WEBGL_debug_renderer_info");
-        if (Pe && Ee) {
-          const ee = String(Pe.getParameter(Ee.UNMASKED_VENDOR_WEBGL)),
-            Me = String(Pe.getParameter(Ee.UNMASKED_RENDERER_WEBGL));
-          return (0, Be.seedGpuVendor)(ee), (0, fe.O)(ee, Me), {
-            vendor: ee,
-            renderer: Me
+        const tr = function(rr, Lr) {
+          if ("transferControlToOffscreen" in Lr) return "webgl" === rr ? Lr.getContext("webgl2") : Lr.getContext("webgl");
+          return Lr.getContext("webgl2")
+        }(rr, Lr);
+        "webgl" === rr && tr && (0, sr.G)(tr);
+        const Kr = null === tr || void 0 === tr ? void 0 : tr.getExtension("WEBGL_debug_renderer_info");
+        if (tr && Kr) {
+          const rr = String(tr.getParameter(Kr.UNMASKED_VENDOR_WEBGL)),
+            Lr = String(tr.getParameter(Kr.UNMASKED_RENDERER_WEBGL));
+          return (0, pr.seedGpuVendor)(rr), (0, sr.L)(rr, Lr), {
+            vendor: rr,
+            renderer: Lr
           }
         }
-        Pe && (0, fe.O)(String(Pe.getParameter(Pe.VENDOR)), String(Pe.getParameter(Pe.RENDERER)))
+        tr && (0, sr.L)(String(tr.getParameter(tr.VENDOR)), String(tr.getParameter(tr.RENDERER)))
       } catch {}
       return null
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

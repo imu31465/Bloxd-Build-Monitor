@@ -1,46 +1,46 @@
 export const id = 224;
 export const ids = [224];
 export const modules = {
-  41272: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Ee,
-      f: () => fe
+  41008: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => Kr,
+      g: () => sr
     });
-    const Be = new Map;
+    const pr = new Map;
 
-    function fe(ee, Me) {
-      Be.set(ee, Me)
+    function sr(rr, Lr) {
+      pr.set(rr, Lr)
     }
 
-    function Ee(ee) {
-      return ee ? Be.get(ee) : void 0
+    function Kr(rr) {
+      return rr ? pr.get(rr) : void 0
     }
   },
-  42391: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => fe
+  42194: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => sr
     });
-    var Be = Pe(40744);
+    var pr = tr(40453);
 
-    function fe(ee, Me, Pe) {
-      var fe, Ee, Ne, Qe, Fe, ge, Ue;
-      const Ke = (0, Be.e)(ee, Me, Pe[0], Pe[1], Pe[2]),
-        ke = Ke ? null !== (fe = Ke.textCell) && void 0 !== fe ? fe : Ke.rect.anchor : Pe,
-        ie = Me(ke[0], ke[1], ke[2]);
+    function sr(rr, Lr, tr) {
+      var sr, Kr, Cr, br, kr, Sr, Rr;
+      const Nr = (0, pr.e)(rr, Lr, tr[0], tr[1], tr[2]),
+        yr = Nr ? null !== (sr = Nr.textCell) && void 0 !== sr ? sr : Nr.rect.anchor : tr,
+        qr = Lr(yr[0], yr[1], yr[2]);
       return {
-        pos: [Pe[0], Pe[1], Pe[2]],
-        noticeboardSpan: Ke && {
-          width: Ke.rect.width,
-          height: Ke.rect.height
+        pos: [tr[0], tr[1], tr[2]],
+        noticeboardSpan: Nr && {
+          width: Nr.rect.width,
+          height: Nr.rect.height
         },
-        text: null !== (Ee = null === ie || void 0 === ie || null === (Ne = ie.persisted) || void 0 === Ne || null === (Qe = Ne.shared) || void 0 === Qe ? void 0 : Qe.text) && void 0 !== Ee ? Ee : "",
-        textSize: null !== (Fe = null === ie || void 0 === ie || null === (ge = ie.persisted) || void 0 === ge || null === (Ue = ge.shared) || void 0 === Ue ? void 0 : Ue.textSize) && void 0 !== Fe ? Fe : null
+        text: null !== (Kr = null === qr || void 0 === qr || null === (Cr = qr.persisted) || void 0 === Cr || null === (br = Cr.shared) || void 0 === br ? void 0 : br.text) && void 0 !== Kr ? Kr : "",
+        textSize: null !== (kr = null === qr || void 0 === qr || null === (Sr = qr.persisted) || void 0 === Sr || null === (Rr = Sr.shared) || void 0 === Rr ? void 0 : Rr.textSize) && void 0 !== kr ? kr : null
       }
     }
   },
-  41067: (ee, Me, Pe) => {
-    function Be(ee) {
-      switch (ee.kind) {
+  40787: (rr, Lr, tr) => {
+    function pr(rr) {
+      switch (rr.kind) {
         case void 0:
         case "flatEmissive":
           return !1;
@@ -49,401 +49,401 @@ export const modules = {
           return !0
       }
     }
-    Pe.d(Me, {
-      e: () => fe,
-      h: () => Ee,
-      k: () => Be
+    tr.d(Lr, {
+      d: () => sr,
+      f: () => Kr,
+      j: () => pr
     });
-    const fe = 4,
-      Ee = 3
+    const sr = 4,
+      Kr = 3
   },
-  41757: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => fe,
-      h: () => Ee
+  41538: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => sr,
+      g: () => Kr
     });
-    var Be = Pe(349);
-    const fe = new Set(["bedwars", "bridgeBattle", "buildAFactory2", "classic", "clutch", "containmentBreach", "cooking", "defusal", "frontline", "goalRush", "greenville", "hideseek", "luckyBedwars", "murderMystery", "ninetyNineNights", "oneBlock", "plots", "pvpCiv", "secretSanta", "shooting", "skyIslands", "skyblock", "snowballForts", "tsunami"]);
-    class Ee {
-      constructor(ee) {
-        this.importGame = ee, this.loads = new Map, this.loaded = new Map
+    var pr = tr(388);
+    const sr = new Set(["bedwars", "bridgeBattle", "buildAFactory2", "classic", "clutch", "containmentBreach", "cooking", "defusal", "frontline", "goalRush", "greenville", "hideseek", "luckyBedwars", "murderMystery", "ninetyNineNights", "oneBlock", "plots", "pvpCiv", "secretSanta", "shooting", "skyIslands", "skyblock", "snowballForts", "tsunami"]);
+    class Kr {
+      constructor(rr) {
+        this.importGame = rr, this.loads = new Map, this.loaded = new Map
       }
-      load(ee) {
-        const Me = (0, Be.Sb)(ee);
-        if (!fe.has(Me)) return Promise.resolve(void 0);
-        let Pe = this.loads.get(Me);
-        return Pe || (Pe = this.importGame(Me).then((ee => {
-          const Pe = ee.default;
-          if ("function" !== typeof Pe) throw new Error(`${Me}'s client code has no default-exported factory`);
-          return this.loaded.set(Me, Pe), Pe
-        })).catch((ee => {
-          throw this.loads.delete(Me), ee
-        })), this.loads.set(Me, Pe)), Pe
+      load(rr) {
+        const Lr = (0, pr.ic)(rr);
+        if (!sr.has(Lr)) return Promise.resolve(void 0);
+        let tr = this.loads.get(Lr);
+        return tr || (tr = this.importGame(Lr).then((rr => {
+          const tr = rr.default;
+          if ("function" !== typeof tr) throw new Error(`${Lr}'s client code has no default-exported factory`);
+          return this.loaded.set(Lr, tr), tr
+        })).catch((rr => {
+          throw this.loads.delete(Lr), rr
+        })), this.loads.set(Lr, tr)), tr
       }
-      loadedFactory(ee) {
-        const Me = (0, Be.Sb)(ee);
-        if (!fe.has(Me)) return;
-        const Pe = this.loaded.get(Me);
-        if (!Pe) throw new Error(`${Me}'s client code started before it loaded`);
-        return Pe
+      loadedFactory(rr) {
+        const Lr = (0, pr.ic)(rr);
+        if (!sr.has(Lr)) return;
+        const tr = this.loaded.get(Lr);
+        if (!tr) throw new Error(`${Lr}'s client code started before it loaded`);
+        return tr
       }
     }
   },
-  41753: (ee, Me, Pe) => {
-    function Be(ee, Me) {
+  41533: (rr, Lr, tr) => {
+    function pr(rr, Lr) {
       return Object.values({
-        ...ee,
-        ...Me
-      }).filter((ee => null !== ee))
+        ...rr,
+        ...Lr
+      }).filter((rr => null !== rr))
     }
-    Pe.d(Me, {
-      e: () => Be
+    tr.d(Lr, {
+      c: () => pr
     })
   },
-  42400: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Ne
+  42197: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Cr
     });
-    var Be = Pe(10812),
-      fe = Pe(36133),
-      Ee = Pe(4737);
+    var pr = tr(10747),
+      sr = tr(35955),
+      Kr = tr(4846);
 
-    function Ne(ee) {
-      if (ee === Be.e) return 0;
-      const Me = (0, Ee.e)(ee);
-      if (void 0 !== Me && Me <= fe.MAX_BLOCK_ID) return Me;
-      const Pe = (0, Ee.e)(ee.split("|")[0]);
-      if (void 0 !== Pe && Pe <= fe.MAX_BLOCK_ID && (0, fe.rootMetaDescOf)(Pe) === ee) return Pe;
-      throw new Error(`Invalid block name. You sent ${ee}. The only valid block names are 'Air' and those contained within the blockMetadata.ts file`)
+    function Cr(rr) {
+      if (rr === pr.e) return 0;
+      const Lr = (0, Kr.c)(rr);
+      if (void 0 !== Lr && Lr <= sr.MAX_BLOCK_ID) return Lr;
+      const tr = (0, Kr.c)(rr.split("|")[0]);
+      if (void 0 !== tr && tr <= sr.MAX_BLOCK_ID && (0, sr.rootMetaDescOf)(tr) === rr) return tr;
+      throw new Error(`Invalid block name. You sent ${rr}. The only valid block names are 'Air' and those contained within the blockMetadata.ts file`)
     }
   },
-  41804: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => fe
+  41584: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => sr
     });
-    var Be = Pe(24);
-    class fe {
-      constructor(ee) {
-        this.screen = ee, this.hidesHud = !1
+    var pr = tr(26);
+    class sr {
+      constructor(rr) {
+        this.screen = rr, this.hidesHud = !1
       }
-      show(ee, Me) {
-        this.screen.setFade(ee.colour, ee.alpha), this.screen.setLetterbox(!0 === Me.letterbox, ee.alpha < 1), this.setHudHidden(!0 === Me.hideHud)
+      show(rr, Lr) {
+        this.screen.setFade(rr.colour, rr.alpha), this.screen.setLetterbox(!0 === Lr.letterbox, rr.alpha < 1), this.setHudHidden(!0 === Lr.hideHud)
       }
       clear() {
         this.screen.clear(), this.setHudHidden(!1)
       }
-      setHudHidden(ee) {
-        this.hidesHud !== ee && (this.hidesHud = ee, Be.d.set({
-          isUiHiddenByCamera: ee
+      setHudHidden(rr) {
+        this.hidesHud !== rr && (this.hidesHud = rr, pr.d.set({
+          isUiHiddenByCamera: rr
         }))
       }
     }
   },
-  41795: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => Ee,
-      e: () => fe
+  41580: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => Kr,
+      c: () => sr
     });
-    var Be = Pe(39198);
+    var pr = tr(38897);
 
-    function fe(ee) {
-      var Me;
-      const Pe = "default" === ee.mode ? "movement" : null !== (Me = ee.playerFacing) && void 0 !== Me ? Me : "movement";
-      return "cursor" === Pe ? {
-        facing: Pe,
+    function sr(rr) {
+      var Lr;
+      const tr = "default" === rr.mode ? "movement" : null !== (Lr = rr.playerFacing) && void 0 !== Lr ? Lr : "movement";
+      return "cursor" === tr ? {
+        facing: tr,
         mouseTurns: null
       } : {
-        facing: Pe,
-        mouseTurns: "default" !== ee.mode && void 0 !== ee.playerLook ? "look" : "view"
+        facing: tr,
+        mouseTurns: "default" !== rr.mode && void 0 !== rr.playerLook ? "look" : "view"
       }
     }
 
-    function Ee(ee, Me, Pe, fe, Ee, Ne) {
-      return Ne.fC = 0, Ne.gC = 0, Ne.pointedAt = void 0, void 0 !== fe ? Ee ? (Ne.pointedAt = fe, ee) : (0, Be.A)(fe.heading) : Ee ? (Ne.fC = Me, Ne.gC = Pe, ee) : (0, Be.A)(ee + Me)
+    function Kr(rr, Lr, tr, sr, Kr, Cr) {
+      return Cr.oW = 0, Cr.OW = 0, Cr.pointedAt = void 0, void 0 !== sr ? Kr ? (Cr.pointedAt = sr, rr) : (0, pr.E)(sr.heading) : Kr ? (Cr.oW = Lr, Cr.OW = tr, rr) : (0, pr.E)(rr + Lr)
     }
   },
-  41776: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => ze
+  41556: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => hr
     });
-    var Be = Pe(41783),
-      fe = Pe(39198),
-      Ee = Pe(39448);
+    var pr = tr(41562),
+      sr = tr(38897),
+      Kr = tr(39168);
 
-    function Ne(ee, Me, Pe, Be) {
-      if (!(Be > 0)) return Me;
-      const fe = Me > ee ? Math.min(Me, ee + Pe / Be) : Math.max(Me, ee - Pe / Be);
-      return Math.abs(Me - fe) < 1e-9 ? Me : fe
+    function Cr(rr, Lr, tr, pr) {
+      if (!(pr > 0)) return Lr;
+      const sr = Lr > rr ? Math.min(Lr, rr + tr / pr) : Math.max(Lr, rr - tr / pr);
+      return Math.abs(Lr - sr) < 1e-9 ? Lr : sr
     }
-    class Qe {
+    class br {
       constructor() {
-        this.phase = null, this.outMs = 0, this.holdMs = 0, this.inMs = 0, this.mC = 0, this.sinceTurnMs = 1 / 0, this.clearMs = 1 / 0, this.waiting = null, this.screen = {
-          colour: Be.f,
+        this.phase = null, this.outMs = 0, this.holdMs = 0, this.inMs = 0, this.dW = 0, this.sinceTurnMs = 1 / 0, this.clearMs = 1 / 0, this.waiting = null, this.screen = {
+          colour: pr.g,
           alpha: 0
         }
       }
       getScreen() {
         return this.screen
       }
-      fadeOut(ee) {
-        !this.isGoingOut() && this.sinceTurnMs < Be.m.minFadeTurnMs ? this.waiting = {
+      fadeOut(rr) {
+        !this.isGoingOut() && this.sinceTurnMs < pr.o.minFadeTurnMs ? this.waiting = {
           turn: "out",
-          transition: ee
-        } : (this.waiting = null, this.startOut(ee))
+          transition: rr
+        } : (this.waiting = null, this.startOut(rr))
       }
-      fadeIn(ee) {
-        this.isGoingOut() ? this.sinceTurnMs < Be.m.minFadeTurnMs ? this.waiting = {
+      fadeIn(rr) {
+        this.isGoingOut() ? this.sinceTurnMs < pr.o.minFadeTurnMs ? this.waiting = {
           turn: "in",
-          minMs: ee
-        } : (this.waiting = null, this.startIn(ee)) : this.waiting = null
+          minMs: rr
+        } : (this.waiting = null, this.startIn(rr)) : this.waiting = null
       }
-      advance(ee) {
-        const Me = this.waiting;
-        if (null === Me) return this.step(ee);
-        const Pe = Be.m.minFadeTurnMs - this.sinceTurnMs;
-        if (Pe > ee) return this.step(ee);
-        const fe = this.step(Pe);
-        return this.waiting = null, "out" === Me.turn ? this.startOut(Me.transition) : this.startIn(Me.minMs), this.step(ee - Pe) || fe
+      advance(rr) {
+        const Lr = this.waiting;
+        if (null === Lr) return this.step(rr);
+        const tr = pr.o.minFadeTurnMs - this.sinceTurnMs;
+        if (tr > rr) return this.step(rr);
+        const sr = this.step(tr);
+        return this.waiting = null, "out" === Lr.turn ? this.startOut(Lr.transition) : this.startIn(Lr.minMs), this.step(rr - tr) || sr
       }
       isGoingOut() {
         return "out" === this.phase || "hold" === this.phase
       }
-      startOut(ee) {
-        ("in" === this.phase || null === this.phase && this.clearMs < Be.m.minFadeTurnMs) && (this.sinceTurnMs = 0), this.phase = "out", 0 === this.screen.alpha && (this.screen.colour = ee.colour), this.outMs = ee.outMs, this.holdMs = ee.holdMs, this.inMs = ee.inMs
+      startOut(rr) {
+        ("in" === this.phase || null === this.phase && this.clearMs < pr.o.minFadeTurnMs) && (this.sinceTurnMs = 0), this.phase = "out", 0 === this.screen.alpha && (this.screen.colour = rr.colour), this.outMs = rr.outMs, this.holdMs = rr.holdMs, this.inMs = rr.inMs
       }
-      startIn(ee) {
-        this.isGoingOut() && (this.sinceTurnMs = 0), this.phase = "in", this.inMs = Math.max(ee, this.inMs)
+      startIn(rr) {
+        this.isGoingOut() && (this.sinceTurnMs = 0), this.phase = "in", this.inMs = Math.max(rr, this.inMs)
       }
-      step(ee) {
-        const Me = this.screen;
-        this.sinceTurnMs += ee, null === this.phase && (this.clearMs += ee);
-        let Pe = !1,
-          fe = ee;
+      step(rr) {
+        const Lr = this.screen;
+        this.sinceTurnMs += rr, null === this.phase && (this.clearMs += rr);
+        let tr = !1,
+          sr = rr;
         if ("out" === this.phase) {
-          const Be = (1 - Me.alpha) * this.outMs;
-          if (Me.alpha = Ne(Me.alpha, 1, ee, this.outMs), Me.alpha < 1) return !1;
-          this.phase = "hold", this.mC = 0, fe = Math.max(0, ee - Be), Pe = !0
+          const pr = (1 - Lr.alpha) * this.outMs;
+          if (Lr.alpha = Cr(Lr.alpha, 1, rr, this.outMs), Lr.alpha < 1) return !1;
+          this.phase = "hold", this.dW = 0, sr = Math.max(0, rr - pr), tr = !0
         }
-        let Ee = ee;
+        let Kr = rr;
         if ("hold" === this.phase) {
-          this.mC += fe;
-          const ee = Math.min(this.mC - this.holdMs, this.sinceTurnMs - Be.m.minFadeTurnMs);
-          if (ee < 0 || Pe) return Pe;
-          this.phase = "in", this.sinceTurnMs = ee, Ee = ee
+          this.dW += sr;
+          const rr = Math.min(this.dW - this.holdMs, this.sinceTurnMs - pr.o.minFadeTurnMs);
+          if (rr < 0 || tr) return tr;
+          this.phase = "in", this.sinceTurnMs = rr, Kr = rr
         }
-        return "in" === this.phase && (Me.alpha = Ne(Me.alpha, 0, Ee, this.inMs), Me.alpha <= 0 && (this.phase = null, this.clearMs = 0)), Pe
+        return "in" === this.phase && (Lr.alpha = Cr(Lr.alpha, 0, Kr, this.inMs), Lr.alpha <= 0 && (this.phase = null, this.clearMs = 0)), tr
       }
     }
-    var Fe = Pe(41763),
-      ge = Pe(41788),
-      Ue = Pe(2239),
-      Ke = Pe(39110);
+    var kr = tr(41545),
+      Sr = tr(41571),
+      Rr = tr(2203),
+      Nr = tr(38810);
 
-    function ke(ee, Me) {
-      for (let Pe = 0; Pe < Me.length; Pe++) Me[Pe] = ee[Pe]
+    function yr(rr, Lr) {
+      for (let tr = 0; tr < Lr.length; tr++) Lr[tr] = rr[tr]
     }
 
-    function ie(ee, Me) {
-      var Pe;
-      return null !== (Pe = ee.fov) && void 0 !== Pe ? Pe : Me.getDefaultFov()
+    function qr(rr, Lr) {
+      var tr;
+      return null !== (tr = rr.fov) && void 0 !== tr ? tr : Lr.getDefaultFov()
     }
 
-    function de(ee, Me, Pe, Be, fe) {
-      const Ee = 2 / Be,
-        Ne = Math.exp(-Ee * fe);
-      for (let Qe = 0; Qe < ee.length; Qe++) {
-        const Be = ee[Qe] - Pe[Qe],
-          Fe = (Me[Qe] + Ee * Be) * fe;
-        ee[Qe] = Pe[Qe] + (Be + Fe) * Ne, Me[Qe] = (Me[Qe] - Ee * Fe) * Ne
+    function Br(rr, Lr, tr, pr, sr) {
+      const Kr = 2 / pr,
+        Cr = Math.exp(-Kr * sr);
+      for (let br = 0; br < rr.length; br++) {
+        const pr = rr[br] - tr[br],
+          kr = (Lr[br] + Kr * pr) * sr;
+        rr[br] = tr[br] + (pr + kr) * Cr, Lr[br] = (Lr[br] - Kr * kr) * Cr
       }
     }
-    class me {
-      constructor(ee, Me, Pe, Be) {
-        var Ee, Ne, Qe, Fe, ge;
-        this.settings = ee, this.nK = Me, this.targets = Pe, this.base = void 0, this.closestDistance = void 0, this.furthestDistance = void 0, this.goal = void 0, this.framedTargets = !1, this.smoothed = [0, 0, 0, 0, 0, 0], this.SO = [0, 0, 0, 0, 0, 0], this.started = !1, this.angles = {
+    class ar {
+      constructor(rr, Lr, tr, pr) {
+        var Kr, Cr, br, kr, Sr;
+        this.settings = rr, this.hN = Lr, this.targets = tr, this.base = void 0, this.closestDistance = void 0, this.furthestDistance = void 0, this.goal = void 0, this.framedTargets = !1, this.smoothed = [0, 0, 0, 0, 0, 0], this.De = [0, 0, 0, 0, 0, 0], this.started = !1, this.angles = {
           heading: 0,
           pitch: 0
         }, this.points = [], this.forward = [0, 0, 0], this.base = {
-          heading: (0, fe.A)((0, Ue.l)(null !== (Ee = ee.viewHeading) && void 0 !== Ee ? Ee : 0)),
-          pitch: (0, fe.i)((0, Ue.l)(null !== (Ne = ee.viewElevation) && void 0 !== Ne ? Ne : 45))
-        }, this.closestDistance = null !== (Qe = ee.closestDistance) && void 0 !== Qe ? Qe : Math.min(6, null !== (Fe = ee.furthestDistance) && void 0 !== Fe ? Fe : 1 / 0), this.furthestDistance = null !== (ge = ee.furthestDistance) && void 0 !== ge ? ge : Math.max(64, this.closestDistance);
-        const Ke = (0, fe.f)(this.base.heading, this.base.pitch, this.forward),
-          ke = Be.position,
-          ie = this.closestDistance;
-        this.goal = [ke[0] + Ke[0] * ie, ke[1] + Ke[1] * ie, ke[2] + Ke[2] * ie, ie, this.base.heading, this.base.pitch]
+          heading: (0, sr.E)((0, Rr.n)(null !== (Kr = rr.viewHeading) && void 0 !== Kr ? Kr : 0)),
+          pitch: (0, sr.l)((0, Rr.n)(null !== (Cr = rr.viewElevation) && void 0 !== Cr ? Cr : 45))
+        }, this.closestDistance = null !== (br = rr.closestDistance) && void 0 !== br ? br : Math.min(6, null !== (kr = rr.furthestDistance) && void 0 !== kr ? kr : 1 / 0), this.furthestDistance = null !== (Sr = rr.furthestDistance) && void 0 !== Sr ? Sr : Math.max(64, this.closestDistance);
+        const Nr = (0, sr.i)(this.base.heading, this.base.pitch, this.forward),
+          yr = pr.position,
+          qr = this.closestDistance;
+        this.goal = [yr[0] + Nr[0] * qr, yr[1] + Nr[1] * qr, yr[2] + Nr[2] * qr, qr, this.base.heading, this.base.pitch]
       }
-      update(ee, Me, Pe) {
-        var Be, Ee;
-        this.placeGoal(null !== (Be = this.settings.fov) && void 0 !== Be ? Be : this.nK.getBaseFov()), this.goal[4] = (0, fe.G)(this.smoothed[4], this.base.heading), this.goal[5] = this.base.pitch;
-        const Ne = null !== (Ee = this.settings.smoothMs) && void 0 !== Ee ? Ee : 400;
-        !this.started || Ne < 1 ? (ke(this.goal, this.smoothed), this.SO.fill(0), this.started = !0) : de(this.smoothed, this.SO, this.goal, Ne, ee), this.angles.heading = this.smoothed[4], this.angles.pitch = (0, fe.i)(this.smoothed[5]), Me.apply(this.angles, Pe);
-        const Qe = (0, fe.f)(Pe.heading, Pe.pitch, this.forward);
-        for (let fe = 0; fe < 3; fe++) Pe.position[fe] = this.smoothed[fe] - Qe[fe] * this.smoothed[3];
-        Pe.fov = ie(this.settings, this.nK)
+      update(rr, Lr, tr) {
+        var pr, Kr;
+        this.placeGoal(null !== (pr = this.settings.fov) && void 0 !== pr ? pr : this.hN.getBaseFov()), this.goal[4] = (0, sr.M)(this.smoothed[4], this.base.heading), this.goal[5] = this.base.pitch;
+        const Cr = null !== (Kr = this.settings.smoothMs) && void 0 !== Kr ? Kr : 400;
+        !this.started || Cr < 1 ? (yr(this.goal, this.smoothed), this.De.fill(0), this.started = !0) : Br(this.smoothed, this.De, this.goal, Cr, rr), this.angles.heading = this.smoothed[4], this.angles.pitch = (0, sr.l)(this.smoothed[5]), Lr.apply(this.angles, tr);
+        const br = (0, sr.i)(tr.heading, tr.pitch, this.forward);
+        for (let sr = 0; sr < 3; sr++) tr.position[sr] = this.smoothed[sr] - br[sr] * this.smoothed[3];
+        tr.fov = qr(this.settings, this.hN)
       }
-      continueFrom(ee) {
-        ee instanceof me && (ke(ee.goal, this.goal), ke(ee.smoothed, this.smoothed), ke(ee.SO, this.SO), this.framedTargets = ee.framedTargets, this.started = ee.started)
+      continueFrom(rr) {
+        rr instanceof ar && (yr(rr.goal, this.goal), yr(rr.smoothed, this.smoothed), yr(rr.De, this.De), this.framedTargets = rr.framedTargets, this.started = rr.started)
       }
       reset() {
-        this.SO.fill(0), this.started = !1
+        this.De.fill(0), this.started = !1
       }
-      placeGoal(ee) {
-        var Me;
-        let Pe = 0;
-        for (const Ue of this.settings.targets) {
-          const ee = this.targets.currentAimPoint(Ue);
-          ee && (0, Fe.j)(ee, this.pointAt(Pe++))
+      placeGoal(rr) {
+        var Lr;
+        let tr = 0;
+        for (const Rr of this.settings.targets) {
+          const rr = this.targets.currentAimPoint(Rr);
+          rr && (0, kr.j)(rr, this.pointAt(tr++))
         }
-        if (Pe > 0) this.framedTargets = !0;
+        if (tr > 0) this.framedTargets = !0;
         else if (!this.framedTargets) {
-          const ee = this.targets.aimPoint(this.nK.localPlayerId);
-          ee && (0, Fe.j)(ee, this.pointAt(Pe++))
+          const rr = this.targets.aimPoint(this.hN.localPlayerId);
+          rr && (0, kr.j)(rr, this.pointAt(tr++))
         }
-        const Be = this.goal;
-        if (0 === Pe) return void(Be[3] = this.withinDistances(Be[3]));
-        for (let Fe = 0; Fe < 3; Fe++) {
-          let ee = 1 / 0,
-            Me = -1 / 0;
-          for (let Be = 0; Be < Pe; Be++) ee = Math.min(ee, this.points[Be][Fe]), Me = Math.max(Me, this.points[Be][Fe]);
-          Be[Fe] = (ee + Me) / 2
+        const pr = this.goal;
+        if (0 === tr) return void(pr[3] = this.withinDistances(pr[3]));
+        for (let kr = 0; kr < 3; kr++) {
+          let rr = 1 / 0,
+            Lr = -1 / 0;
+          for (let pr = 0; pr < tr; pr++) rr = Math.min(rr, this.points[pr][kr]), Lr = Math.max(Lr, this.points[pr][kr]);
+          pr[kr] = (rr + Lr) / 2
         }
-        let fe = 0;
-        for (let Fe = 0; Fe < Pe; Fe++) {
-          const ee = this.points[Fe];
-          fe = Math.max(fe, Math.hypot(ee[0] - Be[0], ee[1] - Be[1], ee[2] - Be[2]))
+        let sr = 0;
+        for (let kr = 0; kr < tr; kr++) {
+          const rr = this.points[kr];
+          sr = Math.max(sr, Math.hypot(rr[0] - pr[0], rr[1] - pr[1], rr[2] - pr[2]))
         }
-        const Ee = Math.tan((0, Ue.l)(ee) / 2),
-          Ne = Math.atan(Ee * (!0 === this.settings.letterbox ? Ke.e : 1)),
-          Qe = Math.atan(Ee * this.nK.getAspectRatio()),
-          ge = (fe + (null !== (Me = this.settings.padding) && void 0 !== Me ? Me : 2)) / Math.sin(Math.min(Ne, Qe));
-        Be[3] = this.withinDistances(ge)
+        const Kr = Math.tan((0, Rr.n)(rr) / 2),
+          Cr = Math.atan(Kr * (!0 === this.settings.letterbox ? Nr.f : 1)),
+          br = Math.atan(Kr * this.hN.getAspectRatio()),
+          Sr = (sr + (null !== (Lr = this.settings.padding) && void 0 !== Lr ? Lr : 2)) / Math.sin(Math.min(Cr, br));
+        pr[3] = this.withinDistances(Sr)
       }
-      withinDistances(ee) {
-        return Math.min(this.furthestDistance, Math.max(this.closestDistance, ee))
+      withinDistances(rr) {
+        return Math.min(this.furthestDistance, Math.max(this.closestDistance, rr))
       }
-      pointAt(ee) {
-        return ee === this.points.length && this.points.push([0, 0, 0]), this.points[ee]
+      pointAt(rr) {
+        return rr === this.points.length && this.points.push([0, 0, 0]), this.points[rr]
       }
     }
-    class Oe {
-      constructor(ee) {
-        this.limits = ee, this.yawOffset = 0, this.pitchOffset = 0, this.gd = 0, this.pointedAt = null
+    class er {
+      constructor(rr) {
+        this.limits = rr, this.yawOffset = 0, this.pitchOffset = 0, this.ce = 0, this.pointedAt = null
       }
-      continueFrom(ee) {
-        this.limits && (this.yawOffset = ee.yawOffset, this.pitchOffset = ee.pitchOffset, this.gd = ee.gd)
+      continueFrom(rr) {
+        this.limits && (this.yawOffset = rr.yawOffset, this.pitchOffset = rr.pitchOffset, this.ce = rr.ce)
       }
-      update(ee, Me) {
-        const Pe = this.limits;
-        if (!Pe) return;
-        const Be = Number.isFinite(Me.fC) ? Me.fC : 0,
-          fe = Number.isFinite(Me.gC) ? Me.gC : 0;
-        if (Me.pointedAt) this.gd = 0, this.pointedAt = {
-          heading: Me.pointedAt.heading,
-          pitch: Me.pointedAt.pitch
+      update(rr, Lr) {
+        const tr = this.limits;
+        if (!tr) return;
+        const pr = Number.isFinite(Lr.oW) ? Lr.oW : 0,
+          sr = Number.isFinite(Lr.OW) ? Lr.OW : 0;
+        if (Lr.pointedAt) this.ce = 0, this.pointedAt = {
+          heading: Lr.pointedAt.heading,
+          pitch: Lr.pointedAt.pitch
         };
-        else if (0 !== Be || 0 !== fe) this.gd = 0, this.yawOffset += Be, this.pitchOffset += fe;
+        else if (0 !== pr || 0 !== sr) this.ce = 0, this.yawOffset += pr, this.pitchOffset += sr;
         else {
-          const Me = Math.max(0, this.gd + ee - 200) - Math.max(0, this.gd - 200);
-          if (this.gd += ee, void 0 !== Pe.returnMs && Me > 0) {
-            const ee = Pe.returnMs > 0 ? Math.exp(-3 * Me / Pe.returnMs) : 0;
-            this.yawOffset *= ee, this.pitchOffset *= ee
+          const Lr = Math.max(0, this.ce + rr - 200) - Math.max(0, this.ce - 200);
+          if (this.ce += rr, void 0 !== tr.returnMs && Lr > 0) {
+            const rr = tr.returnMs > 0 ? Math.exp(-3 * Lr / tr.returnMs) : 0;
+            this.yawOffset *= rr, this.pitchOffset *= rr
           }
         }
-        this.clampOffsets(Pe)
+        this.clampOffsets(tr)
       }
-      clampOffsets(ee) {
-        if (ee.maxYaw >= 180) this.yawOffset = (0, fe.D)(0, this.yawOffset);
+      clampOffsets(rr) {
+        if (rr.maxYaw >= 180) this.yawOffset = (0, sr.I)(0, this.yawOffset);
         else {
-          const Me = (0, Ue.l)(ee.maxYaw);
-          this.yawOffset = Math.max(-Me, Math.min(Me, this.yawOffset))
+          const Lr = (0, Rr.n)(rr.maxYaw);
+          this.yawOffset = Math.max(-Lr, Math.min(Lr, this.yawOffset))
         }
-        const Me = (0, Ue.l)(ee.maxPitch);
-        this.pitchOffset = Math.max(-Me, Math.min(Me, this.pitchOffset))
+        const Lr = (0, Rr.n)(rr.maxPitch);
+        this.pitchOffset = Math.max(-Lr, Math.min(Lr, this.pitchOffset))
       }
-      apply(ee, Me) {
-        this.pointedAt && this.limits && (this.yawOffset = (0, fe.D)(ee.heading, this.pointedAt.heading), this.pitchOffset = this.pointedAt.pitch - ee.pitch, this.pointedAt = null, this.clampOffsets(this.limits));
-        const Pe = (0, fe.i)(ee.pitch + this.pitchOffset);
-        this.pitchOffset = Pe - ee.pitch, Me.heading = (0, fe.A)(ee.heading + this.yawOffset), Me.pitch = Pe
+      apply(rr, Lr) {
+        this.pointedAt && this.limits && (this.yawOffset = (0, sr.I)(rr.heading, this.pointedAt.heading), this.pitchOffset = this.pointedAt.pitch - rr.pitch, this.pointedAt = null, this.clampOffsets(this.limits));
+        const tr = (0, sr.l)(rr.pitch + this.pitchOffset);
+        this.pitchOffset = tr - rr.pitch, Lr.heading = (0, sr.E)(rr.heading + this.yawOffset), Lr.pitch = tr
       }
-      unapply(ee, Me) {
-        Me.heading = (0, fe.A)(ee.heading - this.yawOffset), Me.pitch = (0, fe.i)(ee.pitch - this.pitchOffset)
+      unapply(rr, Lr) {
+        Lr.heading = (0, sr.E)(rr.heading - this.yawOffset), Lr.pitch = (0, sr.l)(rr.pitch - this.pitchOffset)
       }
     }
-    const Re = 1e-6;
+    const Zr = 1e-6;
 
-    function ue(ee) {
-      return Math.sqrt(ee[0] * ee[0] + ee[1] * ee[1] + ee[2] * ee[2])
+    function vr(rr) {
+      return Math.sqrt(rr[0] * rr[0] + rr[1] * rr[1] + rr[2] * rr[2])
     }
 
-    function Ze(ee, Me, Pe, Be, fe) {
-      const Ee = fe * fe,
-        Ne = Ee * fe;
-      return (2 * Ne - 3 * Ee + 1) * ee + (Ne - 2 * Ee + fe) * Me + (-2 * Ne + 3 * Ee) * Pe + (Ne - Ee) * Be
+    function wr(rr, Lr, tr, pr, sr) {
+      const Kr = sr * sr,
+        Cr = Kr * sr;
+      return (2 * Cr - 3 * Kr + 1) * rr + (Cr - 2 * Kr + sr) * Lr + (-2 * Cr + 3 * Kr) * tr + (Cr - Kr) * pr
     }
 
-    function Se(ee, Me, Pe, Be, fe) {
-      const Ee = fe * fe;
-      return (6 * Ee - 6 * fe) * ee + (3 * Ee - 4 * fe + 1) * Me + (-6 * Ee + 6 * fe) * Pe + (3 * Ee - 2 * fe) * Be
+    function xr(rr, Lr, tr, pr, sr) {
+      const Kr = sr * sr;
+      return (6 * Kr - 6 * sr) * rr + (3 * Kr - 4 * sr + 1) * Lr + (-6 * Kr + 6 * sr) * tr + (3 * Kr - 2 * sr) * pr
     }
 
-    function re(ee, Me) {
-      const Pe = Me[0] - ee[0],
-        Be = Me[1] - ee[1],
-        fe = Me[2] - ee[2];
-      return Math.sqrt(Pe * Pe + Be * Be + fe * fe)
+    function jr(rr, Lr) {
+      const tr = Lr[0] - rr[0],
+        pr = Lr[1] - rr[1],
+        sr = Lr[2] - rr[2];
+      return Math.sqrt(tr * tr + pr * pr + sr * sr)
     }
 
-    function Ie(ee, Me, Pe, Be, fe, Ee) {
-      for (let Ne = 0; Ne < 3; Ne++) Ee[Ne] = fe ? ee[Ne] * Be : Pe[Ne] - Me[Ne];
-      return fe && function(ee, Me) {
-        const Pe = ue(ee);
-        if (Pe > Me) {
-          const Be = Me / Pe;
-          ee[0] *= Be, ee[1] *= Be, ee[2] *= Be
+    function gr(rr, Lr, tr, pr, sr, Kr) {
+      for (let Cr = 0; Cr < 3; Cr++) Kr[Cr] = sr ? rr[Cr] * pr : tr[Cr] - Lr[Cr];
+      return sr && function(rr, Lr) {
+        const tr = vr(rr);
+        if (tr > Lr) {
+          const pr = Lr / tr;
+          rr[0] *= pr, rr[1] *= pr, rr[2] *= pr
         }
-      }(Ee, 3 * re(Me, Pe)), Ee
+      }(Kr, 3 * jr(Lr, tr)), Kr
     }
 
-    function De(ee, Me, Pe, Be) {
-      for (let fe = 0; fe < 3; fe++) Be[fe] = 6 * (Me[fe] - ee[fe]) - 2 * Pe[fe];
-      if (ue(Be) < Re)
-        for (let fe = 0; fe < 3; fe++) Be[fe] = Me[fe] - ee[fe];
-      return Be
+    function cr(rr, Lr, tr, pr) {
+      for (let sr = 0; sr < 3; sr++) pr[sr] = 6 * (Lr[sr] - rr[sr]) - 2 * tr[sr];
+      if (vr(pr) < Zr)
+        for (let sr = 0; sr < 3; sr++) pr[sr] = Lr[sr] - rr[sr];
+      return pr
     }
 
-    function be(ee, Me) {
-      return [2 * Me[0] - ee[0], 2 * Me[1] - ee[1], 2 * Me[2] - ee[2]]
+    function lr(rr, Lr) {
+      return [2 * Lr[0] - rr[0], 2 * Lr[1] - rr[1], 2 * Lr[2] - rr[2]]
     }
 
-    function ve(ee, Me, Pe, Be, fe, Ee, Ne) {
-      if (!Ee && !Ne) return 0;
-      const Qe = Ee ? ee : 2 * Me - Pe,
-        Fe = Ne ? Pe : 2 * Me - ee,
-        ge = Ee ? Be : fe,
-        Ue = Ne ? fe : Be,
-        Ke = (Me - Qe) / ge,
-        ke = (Fe - Me) / Ue;
-      if (Ke * ke <= 0) return 0;
-      const ie = (Fe - Qe) / (ge + Ue),
-        de = 3 * Math.min(Math.abs(Ke), Math.abs(ke));
-      return Math.max(-de, Math.min(de, ie))
+    function fr(rr, Lr, tr, pr, sr, Kr, Cr) {
+      if (!Kr && !Cr) return 0;
+      const br = Kr ? rr : 2 * Lr - tr,
+        kr = Cr ? tr : 2 * Lr - rr,
+        Sr = Kr ? pr : sr,
+        Rr = Cr ? sr : pr,
+        Nr = (Lr - br) / Sr,
+        yr = (kr - Lr) / Rr;
+      if (Nr * yr <= 0) return 0;
+      const qr = (kr - br) / (Sr + Rr),
+        Br = 3 * Math.min(Math.abs(Nr), Math.abs(yr));
+      return Math.max(-Br, Math.min(Br, qr))
     }
 
-    function ne(ee, Me, Pe, Be, fe, Ee, Ne) {
+    function ur(rr, Lr, tr, pr, sr, Kr, Cr) {
       const {
-        u: Qe,
-        segmentMs: Fe
-      } = ee;
-      if (!ee.curved) return Pe + (Be - Pe) * Qe;
-      return Ze(Pe, ve(Me, Pe, Be, ee.beforeMs, Fe, Ee, !0) * Fe, Be, ve(Pe, Be, fe, Fe, ee.afterMs, !0, Ne) * Fe, Qe)
+        u: br,
+        segmentMs: kr
+      } = rr;
+      if (!rr.curved) return tr + (pr - tr) * br;
+      return wr(tr, fr(Lr, tr, pr, rr.beforeMs, kr, Kr, !0) * kr, pr, fr(tr, pr, sr, kr, rr.afterMs, !0, Cr) * kr, br)
     }
 
-    function Ae(ee) {
-      return Math.abs(ee.pitch) >= fe.d
+    function Hr(rr) {
+      return Math.abs(rr.pitch) >= sr.e
     }
-    class ae {
-      constructor(ee, Me, Pe, Be, fe) {
-        this.nodes = ee, this.prevNodes = Pe, this.nextNodes = Be, this.tangents = void 0, this.derivative = [0, 0, 0], this.beforeAngles = {
+    class Er {
+      constructor(rr, Lr, tr, pr, sr) {
+        this.nodes = rr, this.prevNodes = tr, this.nextNodes = pr, this.tangents = void 0, this.derivative = [0, 0, 0], this.beforeAngles = {
           heading: 0,
           pitch: 0
         }, this.fromAngles = {
@@ -458,84 +458,84 @@ export const modules = {
         }, this.borrowedAngles = {
           heading: 0,
           pitch: 0
-        }, this.tangents = ee.map(((ee, Pe) => this.nodeTangent(Me, fe, Pe)))
+        }, this.tangents = rr.map(((rr, tr) => this.nodeTangent(Lr, sr, tr)))
       }
-      sample(ee, Me, Pe) {
+      sample(rr, Lr, tr) {
         const {
-          index: Be,
-          toIndex: Ee,
-          segmentMs: Ne,
-          curved: Qe
-        } = ee, Fe = this.fromAngles, ge = this.toAngles, Ue = this.nodeAngles(Be, Pe.position, Me, Fe), Ke = this.nodeAngles(Ee, Pe.position, Me, ge);
-        if (Ne > 0 && "aim" !== Ue && "aim" !== Ke && this.liveTangent(ee, Fe)) return Pe.heading = (0, fe.A)(Fe.heading), void(Pe.pitch = Fe.pitch);
-        if ("none" === Ue && "none" === Ke) return;
-        !Qe && Ne > 0 && ("tangent" === Ue && this.liveTangent(ee, Fe), "tangent" === Ke && this.liveTangent(ee, ge)), "none" === Ue ? (0, fe.l)(ge, Fe) : "none" === Ke && (0, fe.l)(Fe, ge);
-        const ke = Qe && ee.beforeIndex >= 0 && "none" !== this.nodeAngles(ee.beforeIndex, Pe.position, Me, this.beforeAngles),
-          ie = Qe && ee.afterIndex >= 0 && "none" !== this.nodeAngles(ee.afterIndex, Pe.position, Me, this.afterAngles),
-          de = (0, fe.G)(Fe.heading, ge.heading),
-          me = ne(ee, ke ? (0, fe.G)(Fe.heading, this.beforeAngles.heading) : 0, Fe.heading, de, ie ? (0, fe.G)(de, this.afterAngles.heading) : 0, ke, ie);
-        Pe.heading = (0, fe.A)(me), Pe.pitch = (0, fe.i)(ne(ee, this.beforeAngles.pitch, Fe.pitch, ge.pitch, this.afterAngles.pitch, ke, ie))
+          index: pr,
+          toIndex: Kr,
+          segmentMs: Cr,
+          curved: br
+        } = rr, kr = this.fromAngles, Sr = this.toAngles, Rr = this.nodeAngles(pr, tr.position, Lr, kr), Nr = this.nodeAngles(Kr, tr.position, Lr, Sr);
+        if (Cr > 0 && "aim" !== Rr && "aim" !== Nr && this.liveTangent(rr, kr)) return tr.heading = (0, sr.E)(kr.heading), void(tr.pitch = kr.pitch);
+        if ("none" === Rr && "none" === Nr) return;
+        !br && Cr > 0 && ("tangent" === Rr && this.liveTangent(rr, kr), "tangent" === Nr && this.liveTangent(rr, Sr)), "none" === Rr ? (0, sr.p)(Sr, kr) : "none" === Nr && (0, sr.p)(kr, Sr);
+        const yr = br && rr.beforeIndex >= 0 && "none" !== this.nodeAngles(rr.beforeIndex, tr.position, Lr, this.beforeAngles),
+          qr = br && rr.afterIndex >= 0 && "none" !== this.nodeAngles(rr.afterIndex, tr.position, Lr, this.afterAngles),
+          Br = (0, sr.M)(kr.heading, Sr.heading),
+          ar = ur(rr, yr ? (0, sr.M)(kr.heading, this.beforeAngles.heading) : 0, kr.heading, Br, qr ? (0, sr.M)(Br, this.afterAngles.heading) : 0, yr, qr);
+        tr.heading = (0, sr.E)(ar), tr.pitch = (0, sr.l)(ur(rr, this.beforeAngles.pitch, kr.pitch, Sr.pitch, this.afterAngles.pitch, yr, qr))
       }
-      nodeAngles(ee, Me, Pe, Be) {
-        const fe = this.rawNodeAngles(ee, Me, Pe, Be);
-        return "none" !== fe && Ae(Be) && !this.borrowHeading(this.prevNodes[ee], Me, Pe, Be) && this.borrowHeading(this.nextNodes[ee], Me, Pe, Be), fe
+      nodeAngles(rr, Lr, tr, pr) {
+        const sr = this.rawNodeAngles(rr, Lr, tr, pr);
+        return "none" !== sr && Hr(pr) && !this.borrowHeading(this.prevNodes[rr], Lr, tr, pr) && this.borrowHeading(this.nextNodes[rr], Lr, tr, pr), sr
       }
-      borrowHeading(ee, Me, Pe, Be) {
-        const fe = this.borrowedAngles;
-        return !(ee < 0 || "none" === this.rawNodeAngles(ee, Me, Pe, fe) || Ae(fe)) && (Be.heading = fe.heading, !0)
+      borrowHeading(rr, Lr, tr, pr) {
+        const sr = this.borrowedAngles;
+        return !(rr < 0 || "none" === this.rawNodeAngles(rr, Lr, tr, sr) || Hr(sr)) && (pr.heading = sr.heading, !0)
       }
-      rawNodeAngles(ee, Me, Pe, Be) {
-        const Ee = this.nodes[ee].keyframe;
-        if (Ee.lookDirection) return (0, fe.o)(Ee.lookDirection, Be), "aim";
-        if (void 0 !== Ee.lookAt) {
-          const ee = Pe(Ee.lookAt);
-          if (ee) return (0, fe.x)(Me, ee, Be), "aim"
+      rawNodeAngles(rr, Lr, tr, pr) {
+        const Kr = this.nodes[rr].keyframe;
+        if (Kr.lookDirection) return (0, sr.r)(Kr.lookDirection, pr), "aim";
+        if (void 0 !== Kr.lookAt) {
+          const rr = tr(Kr.lookAt);
+          if (rr) return (0, sr.B)(Lr, rr, pr), "aim"
         }
-        const Ne = this.tangents[ee];
-        return Ne ? ((0, fe.l)(Ne, Be), "tangent") : "none"
+        const Cr = this.tangents[rr];
+        return Cr ? ((0, sr.p)(Cr, pr), "tangent") : "none"
       }
-      liveTangent(ee, Me) {
-        const Pe = this.nodes[ee.index].position,
-          Be = this.nodes[ee.toIndex].position,
-          Ee = this.derivative;
-        for (let fe = 0; fe < 3; fe++) Ee[fe] = Se(Pe[fe], ee.fromTangent[fe], Be[fe], ee.toTangent[fe], ee.u);
-        return ue(Ee) > 1e-9 ? ((0, fe.o)(Ee, Me), !0) : !(re(Pe, Be) < Re) && ((0, fe.o)(De(Pe, Be, ee.u < .5 ? ee.toTangent : ee.fromTangent, Ee), Me), !0)
+      liveTangent(rr, Lr) {
+        const tr = this.nodes[rr.index].position,
+          pr = this.nodes[rr.toIndex].position,
+          Kr = this.derivative;
+        for (let sr = 0; sr < 3; sr++) Kr[sr] = xr(tr[sr], rr.fromTangent[sr], pr[sr], rr.toTangent[sr], rr.u);
+        return vr(Kr) > 1e-9 ? ((0, sr.r)(Kr, Lr), !0) : !(jr(tr, pr) < Zr) && ((0, sr.r)(cr(tr, pr, rr.u < .5 ? rr.toTangent : rr.fromTangent, Kr), Lr), !0)
       }
-      nodeTangent(ee, Me, Pe) {
-        var Be;
-        const Ee = ee[Pe];
-        if (ue(Ee) > 1e-9) return (0, fe.o)(Ee, {
+      nodeTangent(rr, Lr, tr) {
+        var pr;
+        const Kr = rr[tr];
+        if (vr(Kr) > 1e-9) return (0, sr.r)(Kr, {
           heading: 0,
           pitch: 0
         });
-        const Ne = null !== (Be = this.restDirectionTo(Pe, Pe + 1, ee, Me)) && void 0 !== Be ? Be : this.restDirectionTo(Pe, Pe - 1, ee, Me);
-        return Ne ? (0, fe.o)(Ne, {
+        const Cr = null !== (pr = this.restDirectionTo(tr, tr + 1, rr, Lr)) && void 0 !== pr ? pr : this.restDirectionTo(tr, tr - 1, rr, Lr);
+        return Cr ? (0, sr.r)(Cr, {
           heading: 0,
           pitch: 0
         }) : null
       }
-      restDirectionTo(ee, Me, Pe, Be) {
-        const fe = this.nodes[ee],
-          Ee = this.nodes[Me];
-        if (!Ee || re(fe.position, Ee.position) < Re) return null;
-        const [Ne, Qe] = Me > ee ? [fe, Ee] : [Ee, fe], Fe = Ie(Pe[Me], Ne.position, Qe.position, Qe.timeMs - Ne.timeMs, Be, [0, 0, 0]);
-        return De(Ne.position, Qe.position, Fe, [0, 0, 0])
+      restDirectionTo(rr, Lr, tr, pr) {
+        const sr = this.nodes[rr],
+          Kr = this.nodes[Lr];
+        if (!Kr || jr(sr.position, Kr.position) < Zr) return null;
+        const [Cr, br] = Lr > rr ? [sr, Kr] : [Kr, sr], kr = gr(tr[Lr], Cr.position, br.position, br.timeMs - Cr.timeMs, pr, [0, 0, 0]);
+        return cr(Cr.position, br.position, kr, [0, 0, 0])
       }
     }
 
-    function oe(ee, Me) {
-      const Pe = ee.lookDirection || Me.lookDirection ? function(ee, Me) {
-        if (!ee || !Me) return ee === Me;
-        const Pe = ue(ee),
-          Be = ue(Me);
-        return Math.hypot(ee[0] / Pe - Me[0] / Be, ee[1] / Pe - Me[1] / Be, ee[2] / Pe - Me[2] / Be) < Re
-      }(ee.lookDirection, Me.lookDirection) : (Be = ee.lookAt, fe = Me.lookAt, "object" !== typeof Be || "object" !== typeof fe ? Be === fe : re(Be, fe) < Re);
-      var Be, fe;
-      return re(ee.position, Me.position) < Re && ee.fov === Me.fov && Pe
+    function Yr(rr, Lr) {
+      const tr = rr.lookDirection || Lr.lookDirection ? function(rr, Lr) {
+        if (!rr || !Lr) return rr === Lr;
+        const tr = vr(rr),
+          pr = vr(Lr);
+        return Math.hypot(rr[0] / tr - Lr[0] / pr, rr[1] / tr - Lr[1] / pr, rr[2] / tr - Lr[2] / pr) < Zr
+      }(rr.lookDirection, Lr.lookDirection) : (pr = rr.lookAt, sr = Lr.lookAt, "object" !== typeof pr || "object" !== typeof sr ? pr === sr : jr(pr, sr) < Zr);
+      var pr, sr;
+      return jr(rr.position, Lr.position) < Zr && rr.fov === Lr.fov && tr
     }
-    class we {
-      constructor(ee, Me, Pe) {
-        if (this.smooth = Me, this.nodes = void 0, this.velocities = void 0, this.prevNodes = void 0, this.nextNodes = void 0, this.prevGaps = void 0, this.nextGaps = void 0, this.loopMs = void 0, this.aim = void 0, this.segment = {
+    class Fr {
+      constructor(rr, Lr, tr) {
+        if (this.smooth = Lr, this.nodes = void 0, this.velocities = void 0, this.prevNodes = void 0, this.nextNodes = void 0, this.prevGaps = void 0, this.nextGaps = void 0, this.loopMs = void 0, this.aim = void 0, this.segment = {
             index: 0,
             toIndex: 0,
             u: 0,
@@ -547,361 +547,361 @@ export const modules = {
             afterMs: 0,
             fromTangent: [0, 0, 0],
             toTangent: [0, 0, 0]
-          }, 0 === ee.length) throw new Error("A camera path needs at least one keyframe");
-        for (let Ee = 1; Ee < ee.length; Ee++)
-          if (!(ee[Ee].timeMs > ee[Ee - 1].timeMs)) throw new Error("Camera path keyframe times must strictly increase");
-        this.nodes = ee.map((ee => {
-          var Me;
+          }, 0 === rr.length) throw new Error("A camera path needs at least one keyframe");
+        for (let Kr = 1; Kr < rr.length; Kr++)
+          if (!(rr[Kr].timeMs > rr[Kr - 1].timeMs)) throw new Error("Camera path keyframe times must strictly increase");
+        this.nodes = rr.map((rr => {
+          var Lr;
           return {
-            timeMs: ee.timeMs,
-            position: [...ee.position],
-            keyframe: ee,
-            easing: (0, Ee.o)(null !== (Me = ee.easing) && void 0 !== Me ? Me : "linear")
+            timeMs: rr.timeMs,
+            position: [...rr.position],
+            keyframe: rr,
+            easing: (0, Kr.s)(null !== (Lr = rr.easing) && void 0 !== Lr ? Lr : "linear")
           }
         }));
-        const Be = this.nodes[0],
-          fe = this.nodes[this.nodes.length - 1],
-          Ne = Pe && this.nodes.length > 1;
-        Ne && !oe(Be.keyframe, fe.keyframe) && this.nodes.push({
-          ...Be,
-          timeMs: fe.timeMs + (fe.timeMs - Be.timeMs) / (this.nodes.length - 1)
-        }), this.loopMs = Ne ? this.nodes[this.nodes.length - 1].timeMs - Be.timeMs : 0, this.prevNodes = this.nodes.map(((ee, Me) => this.neighbour(Me, -1))), this.nextNodes = this.nodes.map(((ee, Me) => this.neighbour(Me, 1))), this.prevGaps = this.prevNodes.map(((ee, Me) => ee >= 0 ? this.gapMs(Me, -1) : 0)), this.nextGaps = this.nextNodes.map(((ee, Me) => ee >= 0 ? this.gapMs(Me, 1) : 0)), this.velocities = this.nodes.map(((ee, Me) => {
-          const Pe = this.prevNodes[Me],
-            Be = this.nextNodes[Me];
-          return function(ee, Me, Pe, Be, fe, Ee) {
-            if (Ee[0] = 0, Ee[1] = 0, Ee[2] = 0, !ee && !Pe) return Ee;
-            const Ne = null !== ee && void 0 !== ee ? ee : be(null !== Pe && void 0 !== Pe ? Pe : Me, Me),
-              Qe = null !== Pe && void 0 !== Pe ? Pe : be(null !== ee && void 0 !== ee ? ee : Me, Me),
-              Fe = ee ? Be : fe,
-              ge = Pe ? fe : Be,
-              Ue = re(Ne, Me),
-              Ke = re(Me, Qe);
-            if (Ue < Re || Ke < Re) return Ee;
-            const ke = Math.sqrt(Ue),
-              ie = Math.sqrt(Ke),
-              de = (ke + ie) / (Fe + ge);
-            for (let me = 0; me < 3; me++) {
-              const ee = (Me[me] - Ne[me]) / ke - (Qe[me] - Ne[me]) / (ke + ie) + (Qe[me] - Me[me]) / ie;
-              Ee[me] = ee * de
+        const pr = this.nodes[0],
+          sr = this.nodes[this.nodes.length - 1],
+          Cr = tr && this.nodes.length > 1;
+        Cr && !Yr(pr.keyframe, sr.keyframe) && this.nodes.push({
+          ...pr,
+          timeMs: sr.timeMs + (sr.timeMs - pr.timeMs) / (this.nodes.length - 1)
+        }), this.loopMs = Cr ? this.nodes[this.nodes.length - 1].timeMs - pr.timeMs : 0, this.prevNodes = this.nodes.map(((rr, Lr) => this.neighbour(Lr, -1))), this.nextNodes = this.nodes.map(((rr, Lr) => this.neighbour(Lr, 1))), this.prevGaps = this.prevNodes.map(((rr, Lr) => rr >= 0 ? this.gapMs(Lr, -1) : 0)), this.nextGaps = this.nextNodes.map(((rr, Lr) => rr >= 0 ? this.gapMs(Lr, 1) : 0)), this.velocities = this.nodes.map(((rr, Lr) => {
+          const tr = this.prevNodes[Lr],
+            pr = this.nextNodes[Lr];
+          return function(rr, Lr, tr, pr, sr, Kr) {
+            if (Kr[0] = 0, Kr[1] = 0, Kr[2] = 0, !rr && !tr) return Kr;
+            const Cr = null !== rr && void 0 !== rr ? rr : lr(null !== tr && void 0 !== tr ? tr : Lr, Lr),
+              br = null !== tr && void 0 !== tr ? tr : lr(null !== rr && void 0 !== rr ? rr : Lr, Lr),
+              kr = rr ? pr : sr,
+              Sr = tr ? sr : pr,
+              Rr = jr(Cr, Lr),
+              Nr = jr(Lr, br);
+            if (Rr < Zr || Nr < Zr) return Kr;
+            const yr = Math.sqrt(Rr),
+              qr = Math.sqrt(Nr),
+              Br = (yr + qr) / (kr + Sr);
+            for (let ar = 0; ar < 3; ar++) {
+              const rr = (Lr[ar] - Cr[ar]) / yr - (br[ar] - Cr[ar]) / (yr + qr) + (br[ar] - Lr[ar]) / qr;
+              Kr[ar] = rr * Br
             }
-            return Ee
-          }(Pe >= 0 ? this.nodes[Pe].position : null, ee.position, Be >= 0 ? this.nodes[Be].position : null, this.prevGaps[Me], this.nextGaps[Me], [0, 0, 0])
-        })), this.aim = new ae(this.nodes, this.velocities, this.prevNodes, this.nextNodes, Me)
+            return Kr
+          }(tr >= 0 ? this.nodes[tr].position : null, rr.position, pr >= 0 ? this.nodes[pr].position : null, this.prevGaps[Lr], this.nextGaps[Lr], [0, 0, 0])
+        })), this.aim = new Er(this.nodes, this.velocities, this.prevNodes, this.nextNodes, Lr)
       }
-      sample(ee, Me, Pe, Be) {
-        const fe = this.findSegment(this.pathTime(ee));
-        this.samplePosition(fe, Be.position), this.aim.sample(fe, Me, Be);
+      sample(rr, Lr, tr, pr) {
+        const sr = this.findSegment(this.pathTime(rr));
+        this.samplePosition(sr, pr.position), this.aim.sample(sr, Lr, pr);
         const {
-          beforeIndex: Ee,
-          afterIndex: Ne
-        } = fe;
-        Be.fov = ne(fe, Ee >= 0 ? this.fovAt(Ee, Pe) : 0, this.fovAt(fe.index, Pe), this.fovAt(fe.toIndex, Pe), Ne >= 0 ? this.fovAt(Ne, Pe) : 0, Ee >= 0, Ne >= 0)
+          beforeIndex: Kr,
+          afterIndex: Cr
+        } = sr;
+        pr.fov = ur(sr, Kr >= 0 ? this.fovAt(Kr, tr) : 0, this.fovAt(sr.index, tr), this.fovAt(sr.toIndex, tr), Cr >= 0 ? this.fovAt(Cr, tr) : 0, Kr >= 0, Cr >= 0)
       }
-      pathTime(ee) {
-        const Me = this.nodes[0].timeMs;
-        if (this.loopMs <= 0 || ee <= Me) return ee;
-        const Pe = ee - Me;
-        return Me + Pe - this.loopMs * Math.floor(Pe / this.loopMs)
+      pathTime(rr) {
+        const Lr = this.nodes[0].timeMs;
+        if (this.loopMs <= 0 || rr <= Lr) return rr;
+        const tr = rr - Lr;
+        return Lr + tr - this.loopMs * Math.floor(tr / this.loopMs)
       }
-      findSegment(ee) {
-        const Me = this.nodes,
-          Pe = this.segment;
-        let Be = Pe.index;
-        for (ee < Me[Be].timeMs && (Be = 0); Be < Me.length - 2 && Me[Be + 1].timeMs <= ee;) Be++;
-        const fe = Math.min(Be + 1, Me.length - 1),
-          Ne = Me[fe].timeMs - Me[Be].timeMs;
-        return Pe.index = Be, Pe.toIndex = fe, Pe.segmentMs = Ne, Pe.u = Ne > 0 ? (0, Ee.n)((ee - Me[Be].timeMs) / Ne, Me[Be].easing) : 1, Pe.curved = this.smooth && Ne > 0, Pe.beforeIndex = this.prevNodes[Be], Pe.afterIndex = this.nextNodes[fe], Pe.beforeMs = this.prevGaps[Be], Pe.afterMs = this.nextGaps[fe], Pe
+      findSegment(rr) {
+        const Lr = this.nodes,
+          tr = this.segment;
+        let pr = tr.index;
+        for (rr < Lr[pr].timeMs && (pr = 0); pr < Lr.length - 2 && Lr[pr + 1].timeMs <= rr;) pr++;
+        const sr = Math.min(pr + 1, Lr.length - 1),
+          Cr = Lr[sr].timeMs - Lr[pr].timeMs;
+        return tr.index = pr, tr.toIndex = sr, tr.segmentMs = Cr, tr.u = Cr > 0 ? (0, Kr.r)((rr - Lr[pr].timeMs) / Cr, Lr[pr].easing) : 1, tr.curved = this.smooth && Cr > 0, tr.beforeIndex = this.prevNodes[pr], tr.afterIndex = this.nextNodes[sr], tr.beforeMs = this.prevGaps[pr], tr.afterMs = this.nextGaps[sr], tr
       }
-      samplePosition(ee, Me) {
+      samplePosition(rr, Lr) {
         const {
-          fromTangent: Pe,
-          toTangent: Be,
-          curved: fe
-        } = ee, Ee = this.nodes[ee.index].position, Ne = this.nodes[ee.toIndex].position;
-        Ie(this.velocities[ee.index], Ee, Ne, ee.segmentMs, fe, Pe), Ie(this.velocities[ee.toIndex], Ee, Ne, ee.segmentMs, fe, Be);
-        const Qe = ee.u;
-        for (let Fe = 0; Fe < 3; Fe++) Me[Fe] = fe ? Ze(Ee[Fe], Pe[Fe], Ne[Fe], Be[Fe], Qe) : Ee[Fe] + (Ne[Fe] - Ee[Fe]) * Qe
+          fromTangent: tr,
+          toTangent: pr,
+          curved: sr
+        } = rr, Kr = this.nodes[rr.index].position, Cr = this.nodes[rr.toIndex].position;
+        gr(this.velocities[rr.index], Kr, Cr, rr.segmentMs, sr, tr), gr(this.velocities[rr.toIndex], Kr, Cr, rr.segmentMs, sr, pr);
+        const br = rr.u;
+        for (let kr = 0; kr < 3; kr++) Lr[kr] = sr ? wr(Kr[kr], tr[kr], Cr[kr], pr[kr], br) : Kr[kr] + (Cr[kr] - Kr[kr]) * br
       }
-      fovAt(ee, Me) {
-        var Pe;
-        return null !== (Pe = this.nodes[ee].keyframe.fov) && void 0 !== Pe ? Pe : Me
+      fovAt(rr, Lr) {
+        var tr;
+        return null !== (tr = this.nodes[rr].keyframe.fov) && void 0 !== tr ? tr : Lr
       }
-      neighbour(ee, Me) {
-        const Pe = this.nodes.length - 1,
-          Be = ee + Me;
-        return Be >= 0 && Be <= Pe ? Be : this.loopMs <= 0 || Pe < 2 ? -1 : Be < 0 ? Pe - 1 : 1
+      neighbour(rr, Lr) {
+        const tr = this.nodes.length - 1,
+          pr = rr + Lr;
+        return pr >= 0 && pr <= tr ? pr : this.loopMs <= 0 || tr < 2 ? -1 : pr < 0 ? tr - 1 : 1
       }
-      gapMs(ee, Me) {
-        const Pe = this.nodes.length - 1;
-        if (1 === Me) {
-          const Me = ee === Pe ? 0 : ee;
-          return this.nodes[Me + 1].timeMs - this.nodes[Me].timeMs
+      gapMs(rr, Lr) {
+        const tr = this.nodes.length - 1;
+        if (1 === Lr) {
+          const Lr = rr === tr ? 0 : rr;
+          return this.nodes[Lr + 1].timeMs - this.nodes[Lr].timeMs
         }
-        const Be = 0 === ee ? Pe : ee;
-        return this.nodes[Be].timeMs - this.nodes[Be - 1].timeMs
+        const pr = 0 === rr ? tr : rr;
+        return this.nodes[pr].timeMs - this.nodes[pr - 1].timeMs
       }
     }
 
-    function Je(ee, Me, Pe) {
-      return null !== Pe && Number.isFinite(Pe) ? (ee.set(Me, Pe), Pe) : ee.get(Me)
+    function ir(rr, Lr, tr) {
+      return null !== tr && Number.isFinite(tr) ? (rr.set(Lr, tr), tr) : rr.get(Lr)
     }
-    class Xe {
-      constructor(ee) {
-        this.nK = ee, this.lastFeet = new Map, this.lastAimPoints = new Map, this.lastHeadings = new Map, this.lastPitches = new Map, this.lastLookHeadings = new Map, this.readFeet = void 0, this.readAimPoint = void 0, this.readFeet = Me => ee.getEntityPosition(Me), this.readAimPoint = Me => ee.getEntityAimPoint(Me)
+    class nr {
+      constructor(rr) {
+        this.hN = rr, this.lastFeet = new Map, this.lastAimPoints = new Map, this.lastHeadings = new Map, this.lastPitches = new Map, this.lastLookHeadings = new Map, this.readFeet = void 0, this.readAimPoint = void 0, this.readFeet = Lr => rr.getEntityPosition(Lr), this.readAimPoint = Lr => rr.getEntityAimPoint(Lr)
       }
-      aimPoint(ee) {
-        return "string" !== typeof ee ? (0, Fe.r)(ee, 3) ? ee : null : this.resolve(ee, this.readAimPoint, this.lastAimPoints)
+      aimPoint(rr) {
+        return "string" !== typeof rr ? (0, kr.n)(rr, 3) ? rr : null : this.resolve(rr, this.readAimPoint, this.lastAimPoints)
       }
-      currentAimPoint(ee) {
-        const Me = "string" === typeof ee ? this.nK.getEntityAimPoint(ee) : ee;
-        return Me && (0, Fe.r)(Me, 3) ? Me : null
+      currentAimPoint(rr) {
+        const Lr = "string" === typeof rr ? this.hN.getEntityAimPoint(rr) : rr;
+        return Lr && (0, kr.n)(Lr, 3) ? Lr : null
       }
-      feetPosition(ee) {
-        return this.resolve(ee, this.readFeet, this.lastFeet)
+      feetPosition(rr) {
+        return this.resolve(rr, this.readFeet, this.lastFeet)
       }
-      heading(ee) {
-        const Me = Je(this.lastHeadings, ee, this.nK.getEntityHeading(ee));
-        return void 0 !== Me ? Me : ee === this.nK.localPlayerId ? 0 : this.heading(this.nK.localPlayerId)
+      heading(rr) {
+        const Lr = ir(this.lastHeadings, rr, this.hN.getEntityHeading(rr));
+        return void 0 !== Lr ? Lr : rr === this.hN.localPlayerId ? 0 : this.heading(this.hN.localPlayerId)
       }
-      pitch(ee) {
-        var Me;
-        return null !== (Me = Je(this.lastPitches, ee, this.nK.getEntityPitch(ee))) && void 0 !== Me ? Me : 0
+      pitch(rr) {
+        var Lr;
+        return null !== (Lr = ir(this.lastPitches, rr, this.hN.getEntityPitch(rr))) && void 0 !== Lr ? Lr : 0
       }
-      lookHeading(ee) {
-        var Me;
-        return null !== (Me = Je(this.lastLookHeadings, ee, this.nK.getEntityLookHeading(ee))) && void 0 !== Me ? Me : this.heading(ee)
+      lookHeading(rr) {
+        var Lr;
+        return null !== (Lr = ir(this.lastLookHeadings, rr, this.hN.getEntityLookHeading(rr))) && void 0 !== Lr ? Lr : this.heading(rr)
       }
-      resolve(ee, Me, Pe) {
-        const Be = Me(ee);
-        let fe = Pe.get(ee);
-        return Be && (0, Fe.r)(Be, 3) ? (fe || (fe = [0, 0, 0], Pe.set(ee, fe)), fe[0] = Be[0], fe[1] = Be[1], fe[2] = Be[2], fe) : fe || (ee === this.nK.localPlayerId ? null : this.resolve(this.nK.localPlayerId, Me, Pe))
+      resolve(rr, Lr, tr) {
+        const pr = Lr(rr);
+        let sr = tr.get(rr);
+        return pr && (0, kr.n)(pr, 3) ? (sr || (sr = [0, 0, 0], tr.set(rr, sr)), sr[0] = pr[0], sr[1] = pr[1], sr[2] = pr[2], sr) : sr || (rr === this.hN.localPlayerId ? null : this.resolve(this.hN.localPlayerId, Lr, tr))
       }
     }
-    const le = 20 * Math.PI / 180,
-      Ge = Math.cos(le);
-    class Ve {
+    const Dr = 20 * Math.PI / 180,
+      Tr = Math.cos(Dr);
+    class Jr {
       constructor() {
         this.distance = -1, this.nearest = new Float64Array(8).fill(1 / 0), this.nearestDir = new Float64Array(24), this.slice = 0, this.sliceLeftMs = 50
       }
-      update(ee, Me, Pe, Be) {
-        this.advance(Be);
-        const fe = this.slice;
-        ee < Me && (ee < this.nearest[fe] || !this.holdsAlong(fe, Pe)) && (this.nearest[fe] = ee, this.nearestDir.set(Pe, 3 * fe));
-        let Ee = Math.min(ee, Me);
-        for (let Fe = 0; Fe < 8; Fe++) this.nearest[Fe] < Ee && this.holdsAlong(Fe, Pe) && (Ee = this.nearest[Fe]);
-        const Ne = this.distance,
-          Qe = Ne < 0 || Ee <= Ne ? Ee : Ee + (Ne - Ee) * Math.exp(-Be / 150);
-        return Me - Qe < .001 ? (this.reset(), Me) : (this.distance = Qe, Qe)
+      update(rr, Lr, tr, pr) {
+        this.advance(pr);
+        const sr = this.slice;
+        rr < Lr && (rr < this.nearest[sr] || !this.holdsAlong(sr, tr)) && (this.nearest[sr] = rr, this.nearestDir.set(tr, 3 * sr));
+        let Kr = Math.min(rr, Lr);
+        for (let kr = 0; kr < 8; kr++) this.nearest[kr] < Kr && this.holdsAlong(kr, tr) && (Kr = this.nearest[kr]);
+        const Cr = this.distance,
+          br = Cr < 0 || Kr <= Cr ? Kr : Kr + (Cr - Kr) * Math.exp(-pr / 150);
+        return Lr - br < .001 ? (this.reset(), Lr) : (this.distance = br, br)
       }
       reset() {
         this.distance = -1, this.clearHold()
       }
-      tV(ee) {
-        this.distance = ee.distance, this.nearest.set(ee.nearest), this.nearestDir.set(ee.nearestDir), this.slice = ee.slice, this.sliceLeftMs = ee.sliceLeftMs
+      gJ(rr) {
+        this.distance = rr.distance, this.nearest.set(rr.nearest), this.nearestDir.set(rr.nearestDir), this.slice = rr.slice, this.sliceLeftMs = rr.sliceLeftMs
       }
       clearHold() {
         this.nearest.fill(1 / 0), this.slice = 0, this.sliceLeftMs = 50
       }
-      holdsAlong(ee, Me) {
-        const Pe = 3 * ee;
-        return Me[0] * this.nearestDir[Pe] + Me[1] * this.nearestDir[Pe + 1] + Me[2] * this.nearestDir[Pe + 2] >= Ge
+      holdsAlong(rr, Lr) {
+        const tr = 3 * rr;
+        return Lr[0] * this.nearestDir[tr] + Lr[1] * this.nearestDir[tr + 1] + Lr[2] * this.nearestDir[tr + 2] >= Tr
       }
-      advance(ee) {
-        if (ee >= 400) this.clearHold();
+      advance(rr) {
+        if (rr >= 400) this.clearHold();
         else
-          for (this.sliceLeftMs -= ee; this.sliceLeftMs <= 0;) this.slice = (this.slice + 1) % 8, this.nearest[this.slice] = 1 / 0, this.sliceLeftMs += 50
+          for (this.sliceLeftMs -= rr; this.sliceLeftMs <= 0;) this.slice = (this.slice + 1) % 8, this.nearest[this.slice] = 1 / 0, this.sliceLeftMs += 50
       }
     }
 
-    function ye(ee) {
+    function Wr(rr) {
       return {
-        heading: ee.heading,
-        pitch: ee.pitch
+        heading: rr.heading,
+        pitch: rr.pitch
       }
     }
 
-    function Le(ee, Me) {
-      Number.isFinite(ee.heading) && Number.isFinite(ee.pitch) || (0, fe.l)(Me, ee)
+    function Pr(rr, Lr) {
+      Number.isFinite(rr.heading) && Number.isFinite(rr.pitch) || (0, sr.p)(Lr, rr)
     }
 
-    function Ce(ee, Me, Pe, Be, Ee) {
-      if (Me) return void(0, fe.o)(Me, Ee);
-      const Ne = Be.aimPoint(Pe);
-      Ne && (0, fe.x)(ee, Ne, Ee)
+    function or(rr, Lr, tr, pr, Kr) {
+      if (Lr) return void(0, sr.r)(Lr, Kr);
+      const Cr = pr.aimPoint(tr);
+      Cr && (0, sr.B)(rr, Cr, Kr)
     }
-    class We {
-      constructor(ee, Me, Pe, Be) {
-        this.settings = ee, this.nK = Me, this.targets = Pe, this.base = void 0, this.base = ye(Be)
+    class Or {
+      constructor(rr, Lr, tr, pr) {
+        this.settings = rr, this.hN = Lr, this.targets = tr, this.base = void 0, this.base = Wr(pr)
       }
-      update(ee, Me, Pe) {
-        var Be;
-        const fe = this.settings;
-        (0, Fe.j)(fe.position, Pe.position), Ce(fe.position, fe.lookDirection, null !== (Be = fe.lookAt) && void 0 !== Be ? Be : this.nK.localPlayerId, this.targets, this.base), Me.apply(this.base, Pe), Pe.fov = ie(fe, this.nK)
+      update(rr, Lr, tr) {
+        var pr;
+        const sr = this.settings;
+        (0, kr.j)(sr.position, tr.position), or(sr.position, sr.lookDirection, null !== (pr = sr.lookAt) && void 0 !== pr ? pr : this.hN.localPlayerId, this.targets, this.base), Lr.apply(this.base, tr), tr.fov = qr(sr, this.hN)
       }
-      continueFrom(ee) {
-        ee instanceof We && (0, fe.l)(ee.base, this.base)
+      continueFrom(rr) {
+        rr instanceof Or && (0, sr.p)(rr.base, this.base)
       }
-      reset(ee) {
-        Le(this.base, ee)
+      reset(rr) {
+        Pr(this.base, rr)
       }
     }
-    class Ye {
-      constructor(ee, Me, Pe, Be) {
-        this.settings = ee, this.nK = Me, this.targets = Pe, this.base = void 0, this.goal = void 0, this.lastFeet = [0, 0, 0], this.foundFeet = !1, this.smoothed = [0, 0, 0], this.SO = [0, 0, 0], this.started = !1, this.pull = new Ve, this.toCamera = [0, 0, 0], this.aimOrigin = [0, 0, 0], this.eyeHeading = NaN, this.eyePitch = NaN, this.base = ye(Be), this.goal = [...Be.position]
+    class Ar {
+      constructor(rr, Lr, tr, pr) {
+        this.settings = rr, this.hN = Lr, this.targets = tr, this.base = void 0, this.goal = void 0, this.lastFeet = [0, 0, 0], this.foundFeet = !1, this.smoothed = [0, 0, 0], this.De = [0, 0, 0], this.started = !1, this.pull = new Jr, this.toCamera = [0, 0, 0], this.aimOrigin = [0, 0, 0], this.eyeHeading = NaN, this.eyePitch = NaN, this.base = Wr(pr), this.goal = [...pr.position]
       }
-      update(ee, Me, Pe) {
-        var Be, Ee;
-        const Ne = this.settings,
-          Qe = null !== (Be = Ne.target) && void 0 !== Be ? Be : this.nK.localPlayerId,
-          ge = this.targets.feetPosition(Qe),
-          Ue = "eye" === Ne.anchor;
-        let Ke = !1;
-        var ke;
-        ge && (Ke = this.foundFeet && re(this.lastFeet, ge) > 32 + .1 * ee, (0, Fe.j)(ge, this.lastFeet), this.foundFeet = !0, this.placeGoal(null !== (ke = Ue ? this.targets.aimPoint(Qe) : null) && void 0 !== ke ? ke : ge, Qe));
-        const me = null !== (Ee = Ne.smoothMs) && void 0 !== Ee ? Ee : 0;
-        !this.started || me < 1 || Ke ? ((0, Fe.j)(this.goal, this.smoothed), this.SO.fill(0), this.started = !0) : de(this.smoothed, this.SO, this.goal, me, ee), Ke && this.pull.reset(), (0, Fe.j)(this.smoothed, Pe.position);
-        const Oe = !0 === Ne.avoidTerrain ? this.pullIn(Qe, ee, Pe) : 1;
-        let Re = this.goal;
-        if ("target" === Ne.offsetSpace) Re = Pe.position;
-        else if (Oe < 1) {
-          Re = this.aimOrigin;
-          for (let ee = 0; ee < 3; ee++) Re[ee] = Pe.position[ee] + (this.goal[ee] - this.smoothed[ee]) * Oe
+      update(rr, Lr, tr) {
+        var pr, Kr;
+        const Cr = this.settings,
+          br = null !== (pr = Cr.target) && void 0 !== pr ? pr : this.hN.localPlayerId,
+          Sr = this.targets.feetPosition(br),
+          Rr = "eye" === Cr.anchor;
+        let Nr = !1;
+        var yr;
+        Sr && (Nr = this.foundFeet && jr(this.lastFeet, Sr) > 32 + .1 * rr, (0, kr.j)(Sr, this.lastFeet), this.foundFeet = !0, this.placeGoal(null !== (yr = Rr ? this.targets.aimPoint(br) : null) && void 0 !== yr ? yr : Sr, br));
+        const ar = null !== (Kr = Cr.smoothMs) && void 0 !== Kr ? Kr : 0;
+        !this.started || ar < 1 || Nr ? ((0, kr.j)(this.goal, this.smoothed), this.De.fill(0), this.started = !0) : Br(this.smoothed, this.De, this.goal, ar, rr), Nr && this.pull.reset(), (0, kr.j)(this.smoothed, tr.position);
+        const er = !0 === Cr.avoidTerrain ? this.pullIn(br, rr, tr) : 1;
+        let Zr = this.goal;
+        if ("target" === Cr.offsetSpace) Zr = tr.position;
+        else if (er < 1) {
+          Zr = this.aimOrigin;
+          for (let rr = 0; rr < 3; rr++) Zr[rr] = tr.position[rr] + (this.goal[rr] - this.smoothed[rr]) * er
         }
-        if (Ue && !Ne.lookDirection && void 0 === Ne.lookAt) {
-          const Me = this.targets.lookHeading(Qe),
-            Pe = this.targets.pitch(Qe),
-            Be = 1 - Math.exp(-ee / 50),
-            Ee = (0, fe.A)(this.eyeHeading + (0, fe.D)(this.eyeHeading, Me) * Be),
-            Ne = this.eyePitch + (Pe - this.eyePitch) * Be,
-            Fe = Qe !== this.nK.localPlayerId && Number.isFinite(Ee) && Number.isFinite(Ne) && !Ke;
-          this.eyeHeading = Fe ? Ee : (0, fe.A)(Me), this.eyePitch = Fe ? Ne : Pe, this.base.heading = this.eyeHeading, this.base.pitch = this.eyePitch
+        if (Rr && !Cr.lookDirection && void 0 === Cr.lookAt) {
+          const Lr = this.targets.lookHeading(br),
+            tr = this.targets.pitch(br),
+            pr = 1 - Math.exp(-rr / 50),
+            Kr = (0, sr.E)(this.eyeHeading + (0, sr.I)(this.eyeHeading, Lr) * pr),
+            Cr = this.eyePitch + (tr - this.eyePitch) * pr,
+            kr = br !== this.hN.localPlayerId && Number.isFinite(Kr) && Number.isFinite(Cr) && !Nr;
+          this.eyeHeading = kr ? Kr : (0, sr.E)(Lr), this.eyePitch = kr ? Cr : tr, this.base.heading = this.eyeHeading, this.base.pitch = this.eyePitch
         } else {
-          var ue;
-          this.eyeHeading = NaN, this.eyePitch = NaN, Ce(Re, Ne.lookDirection, null !== (ue = Ne.lookAt) && void 0 !== ue ? ue : Qe, this.targets, this.base)
+          var vr;
+          this.eyeHeading = NaN, this.eyePitch = NaN, or(Zr, Cr.lookDirection, null !== (vr = Cr.lookAt) && void 0 !== vr ? vr : br, this.targets, this.base)
         }
-        Me.apply(this.base, Pe), Pe.fov = ie(Ne, this.nK)
+        Lr.apply(this.base, tr), tr.fov = qr(Cr, this.hN)
       }
-      continueFrom(ee) {
-        ee instanceof Ye && (0, Be.t)(ee.settings.target, this.settings.target) && ((0, fe.l)(ee.base, this.base), (0, Fe.j)(ee.goal, this.goal), (0, Fe.j)(ee.lastFeet, this.lastFeet), this.foundFeet = ee.foundFeet, (0, Fe.j)(ee.smoothed, this.smoothed), (0, Fe.j)(ee.SO, this.SO), this.started = ee.started, this.eyeHeading = ee.eyeHeading, this.eyePitch = ee.eyePitch, !0 === ee.settings.avoidTerrain && this.pull.tV(ee.pull))
+      continueFrom(rr) {
+        rr instanceof Ar && (0, pr.v)(rr.settings.target, this.settings.target) && ((0, sr.p)(rr.base, this.base), (0, kr.j)(rr.goal, this.goal), (0, kr.j)(rr.lastFeet, this.lastFeet), this.foundFeet = rr.foundFeet, (0, kr.j)(rr.smoothed, this.smoothed), (0, kr.j)(rr.De, this.De), this.started = rr.started, this.eyeHeading = rr.eyeHeading, this.eyePitch = rr.eyePitch, !0 === rr.settings.avoidTerrain && this.pull.gJ(rr.pull))
       }
-      reset(ee) {
-        Le(this.base, ee), this.SO.fill(0), this.started = !1, this.pull.reset(), this.eyeHeading = NaN, this.eyePitch = NaN
+      reset(rr) {
+        Pr(this.base, rr), this.De.fill(0), this.started = !1, this.pull.reset(), this.eyeHeading = NaN, this.eyePitch = NaN
       }
-      pullIn(ee, Me, Pe) {
-        const Be = this.targets.aimPoint(ee),
-          fe = Pe.position,
-          Ee = Be ? re(Be, fe) : NaN;
-        if (!Be || !(Ee > 0)) return this.pull.reset(), 1;
-        const Ne = this.toCamera;
-        for (let Fe = 0; Fe < 3; Fe++) Ne[Fe] = (fe[Fe] - Be[Fe]) / Ee;
-        const Qe = this.pull.update(function(ee, Me, Pe, Be) {
-          const fe = ee.raycastTerrain(Me, Pe, Be);
-          return null !== fe && Number.isFinite(fe) ? Math.min(Be, Math.max(0, fe - .2)) : Be
-        }(this.nK, Be, Ne, Ee), Ee, Ne, Me);
-        if (Qe >= Ee) return 1;
-        for (let Fe = 0; Fe < 3; Fe++) fe[Fe] = Be[Fe] + Ne[Fe] * Qe;
-        return Qe / Ee
+      pullIn(rr, Lr, tr) {
+        const pr = this.targets.aimPoint(rr),
+          sr = tr.position,
+          Kr = pr ? jr(pr, sr) : NaN;
+        if (!pr || !(Kr > 0)) return this.pull.reset(), 1;
+        const Cr = this.toCamera;
+        for (let kr = 0; kr < 3; kr++) Cr[kr] = (sr[kr] - pr[kr]) / Kr;
+        const br = this.pull.update(function(rr, Lr, tr, pr) {
+          const sr = rr.raycastTerrain(Lr, tr, pr);
+          return null !== sr && Number.isFinite(sr) ? Math.min(pr, Math.max(0, sr - .2)) : pr
+        }(this.hN, pr, Cr, Kr), Kr, Cr, Lr);
+        if (br >= Kr) return 1;
+        for (let kr = 0; kr < 3; kr++) sr[kr] = pr[kr] + Cr[kr] * br;
+        return br / Kr
       }
-      placeGoal(ee, Me) {
-        const Pe = this.settings.offset;
-        let Be = Pe[0],
-          fe = Pe[2];
+      placeGoal(rr, Lr) {
+        const tr = this.settings.offset;
+        let pr = tr[0],
+          sr = tr[2];
         if ("target" === this.settings.offsetSpace) {
-          const ee = this.targets.heading(Me),
-            Ee = Math.cos(ee),
-            Ne = Math.sin(ee);
-          Be = Pe[0] * Ee + Pe[2] * Ne, fe = -Pe[0] * Ne + Pe[2] * Ee
+          const rr = this.targets.heading(Lr),
+            Kr = Math.cos(rr),
+            Cr = Math.sin(rr);
+          pr = tr[0] * Kr + tr[2] * Cr, sr = -tr[0] * Cr + tr[2] * Kr
         }
-        this.goal[0] = ee[0] + Be, this.goal[1] = ee[1] + Pe[1], this.goal[2] = ee[2] + fe
+        this.goal[0] = rr[0] + pr, this.goal[1] = rr[1] + tr[1], this.goal[2] = rr[2] + sr
       }
     }
-    class Te {
-      constructor(ee, Me, Pe, Be) {
-        var fe, Ee;
-        this.settings = ee, this.nK = Me, this.sampler = void 0, this.base = void 0, this.resolveTarget = void 0, this.elapsedMs = 0, this.sampler = ee.keyframes.length > 0 ? new we(ee.keyframes, null === (fe = ee.smooth) || void 0 === fe || fe, null !== (Ee = ee.loop) && void 0 !== Ee && Ee) : null, this.base = (0, Fe.f)(Be, (0, Fe.k)()), this.resolveTarget = ee => Pe.aimPoint(ee)
+    class dr {
+      constructor(rr, Lr, tr, pr) {
+        var sr, Kr;
+        this.settings = rr, this.hN = Lr, this.sampler = void 0, this.base = void 0, this.resolveTarget = void 0, this.elapsedMs = 0, this.sampler = rr.keyframes.length > 0 ? new Fr(rr.keyframes, null === (sr = rr.smooth) || void 0 === sr || sr, null !== (Kr = rr.loop) && void 0 !== Kr && Kr) : null, this.base = (0, kr.h)(pr, (0, kr.l)()), this.resolveTarget = rr => tr.aimPoint(rr)
       }
-      update(ee, Me, Pe) {
-        this.elapsedMs += ee;
-        const Be = ie(this.settings, this.nK);
-        this.sampler ? this.sampler.sample(this.elapsedMs, this.resolveTarget, Be, this.base) : this.base.fov = Be, (0, Fe.j)(this.base.position, Pe.position), Pe.fov = this.base.fov, Me.apply(this.base, Pe)
+      update(rr, Lr, tr) {
+        this.elapsedMs += rr;
+        const pr = qr(this.settings, this.hN);
+        this.sampler ? this.sampler.sample(this.elapsedMs, this.resolveTarget, pr, this.base) : this.base.fov = pr, (0, kr.j)(this.base.position, tr.position), tr.fov = this.base.fov, Lr.apply(this.base, tr)
       }
-      continueFrom(ee) {
-        ee instanceof Te && (0, Be.t)(ee.settings.keyframes, this.settings.keyframes) && (this.elapsedMs = ee.elapsedMs, (0, Fe.f)(ee.base, this.base))
+      continueFrom(rr) {
+        rr instanceof dr && (0, pr.v)(rr.settings.keyframes, this.settings.keyframes) && (this.elapsedMs = rr.elapsedMs, (0, kr.h)(rr.base, this.base))
       }
-      reset(ee) {
-        Le(this.base, ee), Number.isFinite(this.elapsedMs) || (this.elapsedMs = 0)
+      reset(rr) {
+        Pr(this.base, rr), Number.isFinite(this.elapsedMs) || (this.elapsedMs = 0)
       }
     }
 
-    function xe(ee, Me) {
-      return (0, Be.v)(ee, Me)
+    function Ir(rr, Lr) {
+      return (0, pr.y)(rr, Lr)
     }
-    class He {
-      constructor(ee, Me, Pe) {
-        var Be;
-        this.settings = ee, this.nK = Me, this.pose = void 0, this.lastGoodPose = void 0, this.look = void 0, this.targets = void 0, this.mode = void 0, this.warnedNonFinite = !1;
-        const fe = null !== Pe && Pe.settings.mode === ee.mode,
-          Ee = fe ? Pe.pose : Me.getDefaultPose();
-        this.pose = (0, Fe.f)(Ee, (0, Fe.k)()), this.lastGoodPose = (0, Fe.f)(fe ? Pe.lastGoodPose : Ee, (0, Fe.k)()), this.look = new Oe(ee.playerLook), this.targets = null !== (Be = null === Pe || void 0 === Pe ? void 0 : Pe.targets) && void 0 !== Be ? Be : new Xe(Me);
-        const Ne = (0, Fe.f)(Ee, (0, Fe.k)());
-        fe && Pe.look.unapply(Ne, Ne), this.mode = function(ee, Me, Pe, Be) {
-          switch (ee.mode) {
+    class Xr {
+      constructor(rr, Lr, tr) {
+        var pr;
+        this.settings = rr, this.hN = Lr, this.pose = void 0, this.lastGoodPose = void 0, this.look = void 0, this.targets = void 0, this.mode = void 0, this.warnedNonFinite = !1;
+        const sr = null !== tr && tr.settings.mode === rr.mode,
+          Kr = sr ? tr.pose : Lr.getDefaultPose();
+        this.pose = (0, kr.h)(Kr, (0, kr.l)()), this.lastGoodPose = (0, kr.h)(sr ? tr.lastGoodPose : Kr, (0, kr.l)()), this.look = new er(rr.playerLook), this.targets = null !== (pr = null === tr || void 0 === tr ? void 0 : tr.targets) && void 0 !== pr ? pr : new nr(Lr);
+        const Cr = (0, kr.h)(Kr, (0, kr.l)());
+        sr && tr.look.unapply(Cr, Cr), this.mode = function(rr, Lr, tr, pr) {
+          switch (rr.mode) {
             case "fixed":
-              return new We(ee, Me, Pe, Be);
+              return new Or(rr, Lr, tr, pr);
             case "follow":
-              return new Ye(ee, Me, Pe, Be);
+              return new Ar(rr, Lr, tr, pr);
             case "path":
-              return new Te(ee, Me, Pe, Be);
+              return new dr(rr, Lr, tr, pr);
             case "frame":
-              return new me(ee, Me, Pe, Be)
+              return new ar(rr, Lr, tr, pr)
           }
-        }(ee, Me, this.targets, Ne), fe && (this.look.continueFrom(Pe.look), this.mode.continueFrom(Pe.mode))
+        }(rr, Lr, this.targets, Cr), sr && (this.look.continueFrom(tr.look), this.mode.continueFrom(tr.mode))
       }
-      update(ee, Me) {
-        return this.look.update(ee, Me), this.mode.update(ee, this.look, this.pose), (0, Fe.n)(this.pose) ? (0, Fe.f)(this.pose, this.lastGoodPose) : (this.warnedNonFinite || (console.warn("Scripted camera produced a non-finite pose; holding the last good one"), this.warnedNonFinite = !0), (0, Fe.f)(this.lastGoodPose, this.pose), this.mode.reset((0, Fe.n)(this.lastGoodPose) ? this.lastGoodPose : this.nK.getDefaultPose())), this.pose
+      update(rr, Lr) {
+        return this.look.update(rr, Lr), this.mode.update(rr, this.look, this.pose), (0, kr.m)(this.pose) ? (0, kr.h)(this.pose, this.lastGoodPose) : (this.warnedNonFinite || (console.warn("Scripted camera produced a non-finite pose; holding the last good one"), this.warnedNonFinite = !0), (0, kr.h)(this.lastGoodPose, this.pose), this.mode.reset((0, kr.m)(this.lastGoodPose) ? this.lastGoodPose : this.hN.getDefaultPose())), this.pose
       }
     }
 
-    function qe(ee) {
-      return [0, 0, ee[2], ee[3]]
+    function Mr(rr) {
+      return [0, 0, rr[2], rr[3]]
     }
-    class ze {
-      constructor(ee) {
-        this.nK = ee, this.settings = {
+    class hr {
+      constructor(rr) {
+        this.hN = rr, this.settings = {
           mode: "default"
-        }, this.pending = null, this.fade = new Qe, this.shot = null, this.blend = null, this.mixed = (0, Fe.k)(), this.output = (0, Fe.k)(), this.hasOutput = !1, this.loadingPositions = [], this.loadingSlots = Array.from({
+        }, this.pending = null, this.fade = new br, this.shot = null, this.blend = null, this.mixed = (0, kr.l)(), this.output = (0, kr.l)(), this.hasOutput = !1, this.loadingPositions = [], this.loadingSlots = Array.from({
           length: 3
         }, (() => [0, 0, 0]))
       }
-      setSettings(ee) {
-        const Me = (0, ge.b)(ee);
-        if ((0, Be.t)(Me, this.pending ? this.pending.settings : this.settings)) return;
-        const Pe = xe(this.settings, Me);
-        if (void 0 !== Me.transition && !Pe) return this.pending = {
-          settings: Me,
-          shot: "default" === Me.mode ? null : new He(Me, this.nK, null)
-        }, void this.fade.fadeOut(Me.transition);
-        const fe = null !== this.pending;
-        this.pending = null, !fe && Pe || this.fade.fadeIn(Be.m.minTransitionFadeMs), this.show(Me, !1)
+      setSettings(rr) {
+        const Lr = (0, Sr.b)(rr);
+        if ((0, pr.v)(Lr, this.pending ? this.pending.settings : this.settings)) return;
+        const tr = Ir(this.settings, Lr);
+        if (void 0 !== Lr.transition && !tr) return this.pending = {
+          settings: Lr,
+          shot: "default" === Lr.mode ? null : new Xr(Lr, this.hN, null)
+        }, void this.fade.fadeOut(Lr.transition);
+        const sr = null !== this.pending;
+        this.pending = null, !sr && tr || this.fade.fadeIn(pr.o.minTransitionFadeMs), this.show(Lr, !1)
       }
-      show(ee, Me) {
-        var Pe, fe;
-        if ((0, Be.t)(ee, this.settings)) return;
-        const Ne = !Me && xe(this.settings, ee);
-        this.settings = ee;
-        const Qe = null !== this.blend && this.blend.elapsedMs > 0,
-          ge = (0, Fe.f)(this.hasOutput ? this.output : this.nK.getDefaultPose(), (0, Fe.k)());
-        if (this.shot = "default" === ee.mode ? null : new He(ee, this.nK, Me ? null : this.shot), Ne) return;
-        const Ue = Me || !this.shot && !this.hasOutput ? 0 : null !== (Pe = ee.blendInMs) && void 0 !== Pe ? Pe : 0;
-        if (Ue <= 0) return void(this.blend = null);
-        const Ke = (0, Ee.o)(null !== (fe = ee.blendEasing) && void 0 !== fe ? fe : "easeInOut");
+      show(rr, Lr) {
+        var tr, sr;
+        if ((0, pr.v)(rr, this.settings)) return;
+        const Cr = !Lr && Ir(this.settings, rr);
+        this.settings = rr;
+        const br = null !== this.blend && this.blend.elapsedMs > 0,
+          Sr = (0, kr.h)(this.hasOutput ? this.output : this.hN.getDefaultPose(), (0, kr.l)());
+        if (this.shot = "default" === rr.mode ? null : new Xr(rr, this.hN, Lr ? null : this.shot), Cr) return;
+        const Rr = Lr || !this.shot && !this.hasOutput ? 0 : null !== (tr = rr.blendInMs) && void 0 !== tr ? tr : 0;
+        if (Rr <= 0) return void(this.blend = null);
+        const Nr = (0, Kr.s)(null !== (sr = rr.blendEasing) && void 0 !== sr ? sr : "easeInOut");
         this.blend = {
-          from: ge,
+          from: Sr,
           fromScripted: this.hasOutput,
           headingDelta: NaN,
           elapsedMs: 0,
-          durationMs: Ue,
-          easing: Qe ? qe(Ke) : Ke
+          durationMs: Rr,
+          easing: br ? Mr(Nr) : Nr
         }
       }
       getSettings() {
@@ -916,66 +916,66 @@ export const modules = {
       isActive() {
         return null !== this.shot || null !== this.blend
       }
-      update(ee, Me) {
-        const Pe = Number.isFinite(ee) && ee > 0 ? ee : 0;
-        if (this.fade.advance(Pe) && null !== this.pending) {
+      update(rr, Lr) {
+        const tr = Number.isFinite(rr) && rr > 0 ? rr : 0;
+        if (this.fade.advance(tr) && null !== this.pending) {
           const {
-            settings: ee
+            settings: rr
           } = this.pending;
-          this.pending = null, this.show(ee, !0)
+          this.pending = null, this.show(rr, !0)
         }
         this.loadingPositions.length = 0;
-        const Be = this.pending;
-        if (null !== Be && void 0 !== Be && Be.shot) {
-          const ee = "path" === Be.settings.mode ? 0 : Pe;
-          this.noteLoadingPosition(Be.shot.update(ee, Fe.d).position)
+        const pr = this.pending;
+        if (null !== pr && void 0 !== pr && pr.shot) {
+          const rr = "path" === pr.settings.mode ? 0 : tr;
+          this.noteLoadingPosition(pr.shot.update(rr, kr.d).position)
         }
         if (!this.isActive()) return this.hasOutput = !1, null;
-        const Ne = this.shot ? this.shot.update(Pe, Me) : this.nK.getDefaultPose();
-        this.shot && this.noteLoadingPosition(Ne.position);
-        const Qe = this.blend;
-        if (!Qe) return this.writeOutput(Ne);
-        Qe.elapsedMs += Pe;
-        const ge = Math.min(1, Qe.elapsedMs / Qe.durationMs);
-        if (Qe.headingDelta = Number.isFinite(Qe.headingDelta) ? (0, fe.G)(Qe.headingDelta, Ne.heading - Qe.from.heading) : (0, fe.D)(Qe.from.heading, Ne.heading), (0, Fe.t)(Qe.from, Ne, Qe.headingDelta, (0, Ee.n)(ge, Qe.easing), this.mixed), ge >= 1) {
+        const Cr = this.shot ? this.shot.update(tr, Lr) : this.hN.getDefaultPose();
+        this.shot && this.noteLoadingPosition(Cr.position);
+        const br = this.blend;
+        if (!br) return this.writeOutput(Cr);
+        br.elapsedMs += tr;
+        const Sr = Math.min(1, br.elapsedMs / br.durationMs);
+        if (br.headingDelta = Number.isFinite(br.headingDelta) ? (0, sr.M)(br.headingDelta, Cr.heading - br.from.heading) : (0, sr.I)(br.from.heading, Cr.heading), (0, kr.o)(br.from, Cr, br.headingDelta, (0, Kr.r)(Sr, br.easing), this.mixed), Sr >= 1) {
           if (this.blend = null, !this.shot) return this.hasOutput = !1, null
-        } else Qe.fromScripted && this.noteLoadingPosition(Qe.from.position);
+        } else br.fromScripted && this.noteLoadingPosition(br.from.position);
         return this.writeOutput(this.mixed)
       }
-      noteLoadingPosition(ee) {
-        if (ee.every(Number.isFinite)) {
-          const Me = this.loadingPositions;
-          Me.push((0, Fe.j)(ee, this.loadingSlots[Me.length]))
+      noteLoadingPosition(rr) {
+        if (rr.every(Number.isFinite)) {
+          const Lr = this.loadingPositions;
+          Lr.push((0, kr.j)(rr, this.loadingSlots[Lr.length]))
         }
       }
-      writeOutput(ee) {
-        const Me = this.output;
-        (0, Fe.n)(ee) ? (0, Fe.f)(ee, Me) : this.hasOutput || (0, Fe.f)(this.nK.getDefaultPose(), Me), Me.pitch = (0, fe.i)(Me.pitch);
-        const Pe = this.nK.getDefaultFov(),
-          Ee = Number.isFinite(Pe) && Pe > 0 && Pe < 180,
-          Ne = Ee ? Math.min(Be.m.minFov, Pe) : Be.m.minFov,
-          Qe = Ee ? Math.max(Be.m.maxFov, Pe) : Be.m.maxFov;
-        return Me.fov = Number.isFinite(Me.fov) ? Math.min(Qe, Math.max(Ne, Me.fov)) : Qe, this.hasOutput = !0, Me
+      writeOutput(rr) {
+        const Lr = this.output;
+        (0, kr.m)(rr) ? (0, kr.h)(rr, Lr) : this.hasOutput || (0, kr.h)(this.hN.getDefaultPose(), Lr), Lr.pitch = (0, sr.l)(Lr.pitch);
+        const tr = this.hN.getDefaultFov(),
+          Kr = Number.isFinite(tr) && tr > 0 && tr < 180,
+          Cr = Kr ? Math.min(pr.o.minFov, tr) : pr.o.minFov,
+          br = Kr ? Math.max(pr.o.maxFov, tr) : pr.o.maxFov;
+        return Lr.fov = Number.isFinite(Lr.fov) ? Math.min(br, Math.max(Cr, Lr.fov)) : br, this.hasOutput = !0, Lr
       }
     }
   },
-  41763: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => fe,
-      f: () => Qe,
-      j: () => Ne,
-      k: () => Ee,
-      n: () => ge,
-      r: () => Fe,
-      t: () => Ue
+  41545: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => sr,
+      h: () => br,
+      j: () => Cr,
+      l: () => Kr,
+      m: () => Sr,
+      n: () => kr,
+      o: () => Rr
     });
-    var Be = Pe(39198);
-    const fe = {
-      fC: 0,
-      gC: 0
+    var pr = tr(38897);
+    const sr = {
+      oW: 0,
+      OW: 0
     };
 
-    function Ee() {
+    function Kr() {
       return {
         position: [0, 0, 0],
         heading: 0,
@@ -984,186 +984,186 @@ export const modules = {
       }
     }
 
-    function Ne(ee, Me) {
-      return Me[0] = ee[0], Me[1] = ee[1], Me[2] = ee[2], Me
+    function Cr(rr, Lr) {
+      return Lr[0] = rr[0], Lr[1] = rr[1], Lr[2] = rr[2], Lr
     }
 
-    function Qe(ee, Me) {
-      return Ne(ee.position, Me.position), Me.heading = ee.heading, Me.pitch = ee.pitch, Me.fov = ee.fov, Me
+    function br(rr, Lr) {
+      return Cr(rr.position, Lr.position), Lr.heading = rr.heading, Lr.pitch = rr.pitch, Lr.fov = rr.fov, Lr
     }
 
-    function Fe(ee, Me) {
-      return Array.isArray(ee) && ee.length === Me && ee.every(Number.isFinite)
+    function kr(rr, Lr) {
+      return Array.isArray(rr) && rr.length === Lr && rr.every(Number.isFinite)
     }
 
-    function ge(ee) {
-      return Fe(ee.position, 3) && Number.isFinite(ee.heading) && Number.isFinite(ee.pitch) && Number.isFinite(ee.fov)
+    function Sr(rr) {
+      return kr(rr.position, 3) && Number.isFinite(rr.heading) && Number.isFinite(rr.pitch) && Number.isFinite(rr.fov)
     }
 
-    function Ue(ee, Me, Pe, fe, Ee) {
-      for (let Be = 0; Be < 3; Be++) Ee.position[Be] = ee.position[Be] + (Me.position[Be] - ee.position[Be]) * fe;
-      return Ee.heading = (0, Be.A)(ee.heading + Pe * fe), Ee.pitch = ee.pitch + (Me.pitch - ee.pitch) * fe, Ee.fov = ee.fov + (Me.fov - ee.fov) * fe, Ee
+    function Rr(rr, Lr, tr, sr, Kr) {
+      for (let pr = 0; pr < 3; pr++) Kr.position[pr] = rr.position[pr] + (Lr.position[pr] - rr.position[pr]) * sr;
+      return Kr.heading = (0, pr.E)(rr.heading + tr * sr), Kr.pitch = rr.pitch + (Lr.pitch - rr.pitch) * sr, Kr.fov = rr.fov + (Lr.fov - rr.fov) * sr, Kr
     }
   },
-  41788: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => be,
-      e: () => ie
+  41571: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => lr,
+      d: () => qr
     });
-    var Be = Pe(41783),
-      fe = Pe(41763);
-    const Ee = Be.i,
-      Ne = Be.p,
-      Qe = Be.k;
+    var pr = tr(41562),
+      sr = tr(41545);
+    const Kr = pr.j,
+      Cr = pr.s,
+      br = pr.m;
 
-    function Fe(ee, Me, Pe, Be) {
-      return Number.isFinite(ee) ? Math.min(Pe, Math.max(Me, ee)) : Be
+    function kr(rr, Lr, tr, pr) {
+      return Number.isFinite(rr) ? Math.min(tr, Math.max(Lr, rr)) : pr
     }
 
-    function ge(ee, Me, Pe) {
-      return void 0 !== ee && Number.isFinite(ee) ? Math.min(Pe, Math.max(Me, ee)) : void 0
+    function Sr(rr, Lr, tr) {
+      return void 0 !== rr && Number.isFinite(rr) ? Math.min(tr, Math.max(Lr, rr)) : void 0
     }
 
-    function Ue(ee) {
-      const Me = Be.m.maxCoordinate;
-      return [Math.min(Me, Math.max(-Me, ee[0])), Math.min(Me, Math.max(-Me, ee[1])), Math.min(Me, Math.max(-Me, ee[2]))]
+    function Rr(rr) {
+      const Lr = pr.o.maxCoordinate;
+      return [Math.min(Lr, Math.max(-Lr, rr[0])), Math.min(Lr, Math.max(-Lr, rr[1])), Math.min(Lr, Math.max(-Lr, rr[2]))]
     }
 
-    function Ke(ee) {
-      return "string" === typeof ee ? ee : (0, fe.r)(ee, 3) ? Ue(ee) : void 0
+    function Nr(rr) {
+      return "string" === typeof rr ? rr : (0, sr.n)(rr, 3) ? Rr(rr) : void 0
     }
-    const ke = new RegExp(Be.s);
+    const yr = new RegExp(pr.t);
 
-    function ie(ee) {
-      return "string" === typeof ee && ke.test(ee)
+    function qr(rr) {
+      return "string" === typeof rr && yr.test(rr)
     }
 
-    function de(ee) {
-      const Me = [];
-      if (!Array.isArray(ee)) return Me;
-      for (const Pe of ee.slice(0, Be.m.maxFrameTargets)) {
-        const ee = Ke(Pe);
-        void 0 === ee || "string" === typeof ee && !ie(ee) || Me.push(ee)
+    function Br(rr) {
+      const Lr = [];
+      if (!Array.isArray(rr)) return Lr;
+      for (const tr of rr.slice(0, pr.o.maxFrameTargets)) {
+        const rr = Nr(tr);
+        void 0 === rr || "string" === typeof rr && !qr(rr) || Lr.push(rr)
       }
-      return Me
+      return Lr
     }
 
-    function me(ee) {
-      if (!(0, fe.r)(ee, 3)) return;
-      const Me = Math.max(Math.abs(ee[0]), Math.abs(ee[1]), Math.abs(ee[2])),
-        Pe = Math.hypot(ee[0] / Me, ee[1] / Me, ee[2] / Me);
-      return 0 === Me || Me * Pe < Be.m.minDirectionLength ? void 0 : [ee[0] / Me / Pe, ee[1] / Me / Pe, ee[2] / Me / Pe]
+    function ar(rr) {
+      if (!(0, sr.n)(rr, 3)) return;
+      const Lr = Math.max(Math.abs(rr[0]), Math.abs(rr[1]), Math.abs(rr[2])),
+        tr = Math.hypot(rr[0] / Lr, rr[1] / Lr, rr[2] / Lr);
+      return 0 === Lr || Lr * tr < pr.o.minDirectionLength ? void 0 : [rr[0] / Lr / tr, rr[1] / Lr / tr, rr[2] / Lr / tr]
     }
 
-    function Oe(ee) {
-      if (void 0 !== ee) return "string" === typeof ee ? Ee.includes(ee) ? ee : void 0 : (0, fe.r)(ee, 4) ? [Fe(ee[0], 0, 1, 0), Fe(ee[1], Be.m.minEasingY, Be.m.maxEasingY, 0), Fe(ee[2], 0, 1, 1), Fe(ee[3], Be.m.minEasingY, Be.m.maxEasingY, 1)] : "linear"
+    function er(rr) {
+      if (void 0 !== rr) return "string" === typeof rr ? Kr.includes(rr) ? rr : void 0 : (0, sr.n)(rr, 4) ? [kr(rr[0], 0, 1, 0), kr(rr[1], pr.o.minEasingY, pr.o.maxEasingY, 0), kr(rr[2], 0, 1, 1), kr(rr[3], pr.o.minEasingY, pr.o.maxEasingY, 1)] : "linear"
     }
 
-    function Re(ee) {
-      if (ee) return {
-        maxYaw: Fe(ee.maxYaw, 0, Be.m.maxPlayerLook, 0),
-        maxPitch: Fe(ee.maxPitch, 0, Be.m.maxPlayerLook, 0),
-        returnMs: ge(ee.returnMs, 0, Be.m.maxReturnMs)
+    function Zr(rr) {
+      if (rr) return {
+        maxYaw: kr(rr.maxYaw, 0, pr.o.maxPlayerLook, 0),
+        maxPitch: kr(rr.maxPitch, 0, pr.o.maxPlayerLook, 0),
+        returnMs: Sr(rr.returnMs, 0, pr.o.maxReturnMs)
       }
     }
-    const ue = new RegExp(Be.c);
+    const vr = new RegExp(pr.d);
 
-    function Ze(ee) {
-      var Me;
-      if ("object" !== typeof ee || null === ee) return;
-      const Pe = Be.m.maxTransitionMs,
-        fe = Be.m.minTransitionFadeMs;
+    function wr(rr) {
+      var Lr;
+      if ("object" !== typeof rr || null === rr) return;
+      const tr = pr.o.maxTransitionMs,
+        sr = pr.o.minTransitionFadeMs;
       return {
-        colour: "string" === typeof ee.colour && ue.test(ee.colour) ? ee.colour : Be.f,
-        outMs: Fe(ee.outMs, fe, Pe, fe),
-        holdMs: Fe(null !== (Me = ee.holdMs) && void 0 !== Me ? Me : 0, 0, Pe, 0),
-        inMs: Fe(ee.inMs, fe, Pe, fe)
+        colour: "string" === typeof rr.colour && vr.test(rr.colour) ? rr.colour : pr.g,
+        outMs: kr(rr.outMs, sr, tr, sr),
+        holdMs: kr(null !== (Lr = rr.holdMs) && void 0 !== Lr ? Lr : 0, 0, tr, 0),
+        inMs: kr(rr.inMs, sr, tr, sr)
       }
     }
 
-    function Se(ee) {
-      return !0 === ee || void 0
+    function xr(rr) {
+      return !0 === rr || void 0
     }
 
-    function re(ee) {
-      if ("object" !== typeof ee || null === ee) return !1;
-      const Me = ee.lookAt;
-      return Number.isFinite(ee.timeMs) && (0, fe.r)(ee.position, 3) && (void 0 === Me || "string" === typeof Me || (0, fe.r)(Me, 3))
+    function jr(rr) {
+      if ("object" !== typeof rr || null === rr) return !1;
+      const Lr = rr.lookAt;
+      return Number.isFinite(rr.timeMs) && (0, sr.n)(rr.position, 3) && (void 0 === Lr || "string" === typeof Lr || (0, sr.n)(Lr, 3))
     }
 
-    function Ie(ee) {
+    function gr(rr) {
       return {
-        ...ee,
-        timeMs: Fe(ee.timeMs, 0, Be.m.maxPathMs, 0),
-        position: Ue(ee.position),
-        lookAt: Ke(ee.lookAt),
-        lookDirection: me(ee.lookDirection),
-        fov: ge(ee.fov, Be.m.minFov, Be.m.maxFov),
-        easing: Oe(ee.easing)
+        ...rr,
+        timeMs: kr(rr.timeMs, 0, pr.o.maxPathMs, 0),
+        position: Rr(rr.position),
+        lookAt: Nr(rr.lookAt),
+        lookDirection: ar(rr.lookDirection),
+        fov: Sr(rr.fov, pr.o.minFov, pr.o.maxFov),
+        easing: er(rr.easing)
       }
     }
 
-    function De(ee) {
-      const Me = [];
-      if (!Array.isArray(ee)) return Me;
-      for (const Pe of ee.slice(0, Be.m.maxKeyframes)) {
-        if (!re(Pe)) continue;
-        const ee = Ie(Pe);
-        (0 === Me.length || ee.timeMs > Me[Me.length - 1].timeMs) && Me.push(ee)
+    function cr(rr) {
+      const Lr = [];
+      if (!Array.isArray(rr)) return Lr;
+      for (const tr of rr.slice(0, pr.o.maxKeyframes)) {
+        if (!jr(tr)) continue;
+        const rr = gr(tr);
+        (0 === Lr.length || rr.timeMs > Lr[Lr.length - 1].timeMs) && Lr.push(rr)
       }
-      return Me
+      return Lr
     }
 
-    function be(ee) {
-      if ("object" !== typeof ee || null === ee) return {
+    function lr(rr) {
+      if ("object" !== typeof rr || null === rr) return {
         mode: "default"
       };
-      const Me = {
-          blendInMs: ge(ee.blendInMs, 0, Be.m.maxBlendInMs),
-          blendEasing: Oe(ee.blendEasing),
-          transition: Ze(ee.transition),
-          letterbox: Se(ee.letterbox),
-          hideHud: Se(ee.hideHud)
+      const Lr = {
+          blendInMs: Sr(rr.blendInMs, 0, pr.o.maxBlendInMs),
+          blendEasing: er(rr.blendEasing),
+          transition: wr(rr.transition),
+          letterbox: xr(rr.letterbox),
+          hideHud: xr(rr.hideHud)
         },
-        Pe = {
+        tr = {
           mode: "default",
-          ...Me
+          ...Lr
         };
-      if ("default" === ee.mode || "fixed" === ee.mode && !(0, fe.r)(ee.position, 3)) return Pe;
-      const Ee = {
-        ...Me,
-        fov: ge(ee.fov, Be.m.minFov, Be.m.maxFov),
-        playerFacing: (ke = ee.playerFacing, Ne.includes(ke) ? ke : void 0),
-        playerLook: Re(ee.playerLook)
+      if ("default" === rr.mode || "fixed" === rr.mode && !(0, sr.n)(rr.position, 3)) return tr;
+      const Kr = {
+        ...Lr,
+        fov: Sr(rr.fov, pr.o.minFov, pr.o.maxFov),
+        playerFacing: (yr = rr.playerFacing, Cr.includes(yr) ? yr : void 0),
+        playerLook: Zr(rr.playerLook)
       };
-      var ke, ie, ue;
-      switch (ee.mode) {
+      var yr, qr, vr;
+      switch (rr.mode) {
         case "fixed":
           return {
-            ...ee, ...Ee, position: Ue(ee.position), lookAt: Ke(ee.lookAt), lookDirection: me(ee.lookDirection)
+            ...rr, ...Kr, position: Rr(rr.position), lookAt: Nr(rr.lookAt), lookDirection: ar(rr.lookDirection)
           };
         case "follow":
           return {
-            ...ee, ...Ee, target: "string" === typeof ee.target ? ee.target : void 0, anchor: (ue = ee.anchor, Qe.includes(ue) ? ue : void 0), lookAt: Ke(ee.lookAt), offset: (ie = ee.offset, Array.isArray(ie) ? [Fe(ie[0], -Be.m.maxOffset, Be.m.maxOffset, 0), Fe(ie[1], -Be.m.maxOffset, Be.m.maxOffset, 0), Fe(ie[2], -Be.m.maxOffset, Be.m.maxOffset, 0)] : [0, 0, 0]), lookDirection: me(ee.lookDirection), smoothMs: ge(ee.smoothMs, 0, Be.m.maxSmoothMs)
+            ...rr, ...Kr, target: "string" === typeof rr.target ? rr.target : void 0, anchor: (vr = rr.anchor, br.includes(vr) ? vr : void 0), lookAt: Nr(rr.lookAt), offset: (qr = rr.offset, Array.isArray(qr) ? [kr(qr[0], -pr.o.maxOffset, pr.o.maxOffset, 0), kr(qr[1], -pr.o.maxOffset, pr.o.maxOffset, 0), kr(qr[2], -pr.o.maxOffset, pr.o.maxOffset, 0)] : [0, 0, 0]), lookDirection: ar(rr.lookDirection), smoothMs: Sr(rr.smoothMs, 0, pr.o.maxSmoothMs)
           };
         case "path":
           return {
-            ...ee, ...Ee, keyframes: De(ee.keyframes)
+            ...rr, ...Kr, keyframes: cr(rr.keyframes)
           };
         case "frame":
           return {
-            ...ee, ...Ee, targets: de(ee.targets), viewHeading: ge(ee.viewHeading, -Be.m.maxFrameHeading, Be.m.maxFrameHeading), viewElevation: ge(ee.viewElevation, 0, Be.m.maxFrameElevation), padding: ge(ee.padding, 0, Be.m.maxFrameDistance), closestDistance: ge(ee.closestDistance, 0, Be.m.maxFrameDistance), furthestDistance: ge(ee.furthestDistance, 0, Be.m.maxFrameDistance), smoothMs: ge(ee.smoothMs, 0, Be.m.maxSmoothMs)
+            ...rr, ...Kr, targets: Br(rr.targets), viewHeading: Sr(rr.viewHeading, -pr.o.maxFrameHeading, pr.o.maxFrameHeading), viewElevation: Sr(rr.viewElevation, 0, pr.o.maxFrameElevation), padding: Sr(rr.padding, 0, pr.o.maxFrameDistance), closestDistance: Sr(rr.closestDistance, 0, pr.o.maxFrameDistance), furthestDistance: Sr(rr.furthestDistance, 0, pr.o.maxFrameDistance), smoothMs: Sr(rr.smoothMs, 0, pr.o.maxSmoothMs)
           };
         default:
-          return Pe
+          return tr
       }
     }
   },
-  41814: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Be
+  41601: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => pr
     });
-    const Be = {
+    const pr = {
       message: [{
         translationKey: "general:bunnyHoppingDisabled"
       }],
@@ -1171,142 +1171,142 @@ export const modules = {
       type: "Error"
     }
   },
-  41710: (ee, Me, Pe) => {
-    function Be(ee, Me) {
-      return Me.set(ee), Me
+  41472: (rr, Lr, tr) => {
+    function pr(rr, Lr) {
+      return Lr.set(rr), Lr
     }
-    Pe.d(Me, {
-      e: () => Be
+    tr.d(Lr, {
+      e: () => pr
     })
   },
-  41706: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ne
+  41469: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Cr
     });
-    var Be = Pe(3574),
-      fe = Pe.n(Be);
-    const Ee = [1, 1, 1];
+    var pr = tr(3696),
+      sr = tr.n(pr);
+    const Kr = [1, 1, 1];
 
-    function Ne(ee) {
-      if (!ee) return [...Ee];
+    function Cr(rr) {
+      if (!rr) return [...Kr];
       try {
-        const [Me, Pe, Be] = fe()(ee).rgb().array();
-        return [Me / 255, Pe / 255, Be / 255]
-      } catch (Me) {
-        return console.warn(`Invalid groundArrowPath colour "${ee}":`, Me), [...Ee]
+        const [Lr, tr, pr] = sr()(rr).rgb().array();
+        return [Lr / 255, tr / 255, pr / 255]
+      } catch (Lr) {
+        return console.warn(`Invalid groundArrowPath colour "${rr}":`, Lr), [...Kr]
       }
     }
   },
-  41809: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => Qe,
-      f: () => ge,
-      h: () => Fe
+  41592: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => br,
+      e: () => Sr,
+      g: () => kr
     });
-    var Be = Pe(296),
-      fe = Pe(4166);
-    const Ee = /\/textures\/skyBoxes\/(space_blue|space_lightblue|space_red_2|space_white)\/(_[np][xyz]\.jpg)$/,
-      Ne = 512;
+    var pr = tr(314),
+      sr = tr(4295);
+    const Kr = /\/textures\/skyBoxes\/(space_blue|space_lightblue|space_red_2|space_white)\/(_[np][xyz]\.jpg)$/,
+      Cr = 512;
 
-    function Qe(ee) {
-      var Me;
-      const Pe = Math.min(screen.width, screen.height) * (null !== (Me = (0, Be.c)()) && void 0 !== Me ? Me : (0, fe.o)());
-      return Math.max(window.innerHeight * (0, fe.o)(), Pe) / (0, fe.p)(ee)
+    function br(rr) {
+      var Lr;
+      const tr = Math.min(screen.width, screen.height) * (null !== (Lr = (0, pr.b)()) && void 0 !== Lr ? Lr : (0, sr.k)());
+      return Math.max(window.innerHeight * (0, sr.k)(), tr) / (0, sr.o)(rr)
     }
 
-    function Fe(ee, Me, Pe) {
-      return Me / (2 * Math.tan(Pe / 2)) > Ne ? ee : ge(ee)
+    function kr(rr, Lr, tr) {
+      return Lr / (2 * Math.tan(tr / 2)) > Cr ? rr : Sr(rr)
     }
 
-    function ge(ee) {
-      return ee.map((ee => ee.replace(Ee, "/textures/skyBoxes/$1/1024/$2")))
+    function Sr(rr) {
+      return rr.map((rr => rr.replace(Kr, "/textures/skyBoxes/$1/1024/$2")))
     }
   },
-  41550: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ne,
-      d: () => Qe,
-      h: () => Fe
+  41312: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => Cr,
+      i: () => br,
+      l: () => kr
     });
-    const Be = "waterEnter",
-      fe = "waterDive",
-      Ee = "waterSwim",
-      Ne = "waterUnder",
-      Qe = [Be, fe, Ee, Ne];
-    class Fe {
-      constructor(ee) {
-        this.host = ee, this.primed = !1, this.bodyIn = !1, this.eyeIn = !1, this.outSinceMs = -1 / 0, this.lastSplashMs = -1 / 0, this.swum = 0, this.eyeOutSinceMs = -1 / 0, this.eyeInSinceMs = 1 / 0, this.looping = !1, this.loopQuietSinceMs = 1 / 0, this.prevHspeed = 0
+    const pr = "waterEnter",
+      sr = "waterDive",
+      Kr = "waterSwim",
+      Cr = "waterUnder",
+      br = [pr, sr, Kr, Cr];
+    class kr {
+      constructor(rr) {
+        this.host = rr, this.primed = !1, this.bodyIn = !1, this.eyeIn = !1, this.outSinceMs = -1 / 0, this.lastSplashMs = -1 / 0, this.swum = 0, this.eyeOutSinceMs = -1 / 0, this.eyeInSinceMs = 1 / 0, this.looping = !1, this.loopQuietSinceMs = 1 / 0, this.prevHspeed = 0
       }
-      IK(ee) {
-        const Me = ee.eligible && ee.bodyInWater,
-          Pe = ee.eligible && ee.eyeInWater;
-        this.primed || (this.primed = !0, this.bodyIn = Me, this.outSinceMs = Me ? 1 / 0 : -1 / 0), Me !== this.bodyIn && (this.bodyIn = Me, Me ? this.enter(ee) : this.outSinceMs = ee.nowMs), Me && !ee.onGround && ee.hspeed >= 1 && ee.KQ > 0 && (this.swum += ee.KQ, this.swum >= 3 && (this.swum = 0, this.host.play(Ee, .1, .9 + .2 * this.host.random()))), this.eye(Pe, Me, ee.nowMs), this.prevHspeed = Number.isFinite(ee.hspeed) ? ee.hspeed : 0
+      ON(rr) {
+        const Lr = rr.eligible && rr.bodyInWater,
+          tr = rr.eligible && rr.eyeInWater;
+        this.primed || (this.primed = !0, this.bodyIn = Lr, this.outSinceMs = Lr ? 1 / 0 : -1 / 0), Lr !== this.bodyIn && (this.bodyIn = Lr, Lr ? this.enter(rr) : this.outSinceMs = rr.nowMs), Lr && !rr.onGround && rr.hspeed >= 1 && rr.gb > 0 && (this.swum += rr.gb, this.swum >= 3 && (this.swum = 0, this.host.play(Kr, .1, .9 + .2 * this.host.random()))), this.eye(tr, Lr, rr.nowMs), this.prevHspeed = Number.isFinite(rr.hspeed) ? rr.hspeed : 0
       }
       reset() {
         this.looping && (this.host.stopLoop(), this.looping = !1), this.eyeIn = !1, this.host.muffle(!1), this.primed = !1, this.bodyIn = !1, this.swum = 0, this.loopQuietSinceMs = 1 / 0, this.eyeOutSinceMs = -1 / 0, this.eyeInSinceMs = 1 / 0, this.prevHspeed = 0
       }
-      enter(ee) {
-        const Me = ee.nowMs - this.outSinceMs;
-        if (this.outSinceMs = 1 / 0, Me >= 1e3 && (this.swum = 0), ee.jumped || Me < 1e3 || ee.nowMs - this.lastSplashMs < 1e3) return;
-        const Pe = Math.min(.5 * Math.max(ee.hspeed, this.prevHspeed), 14),
-          Ee = Math.max(-Math.min(ee.uR, ee.prevVy), Pe);
-        if (!(Ee >= 2)) return;
-        this.lastSplashMs = ee.nowMs;
-        const Ne = this.host.random();
-        Ee >= 15 ? this.host.play(fe, .35 + .25 * Math.min(1, (Ee - 15) / 9), .92 + .08 * Ne) : this.host.play(Be, .1 + (Ee - 2) / 13 * .3, .95 + .15 * Ne)
+      enter(rr) {
+        const Lr = rr.nowMs - this.outSinceMs;
+        if (this.outSinceMs = 1 / 0, Lr >= 1e3 && (this.swum = 0), rr.jumped || Lr < 1e3 || rr.nowMs - this.lastSplashMs < 1e3) return;
+        const tr = Math.min(.5 * Math.max(rr.hspeed, this.prevHspeed), 14),
+          Kr = Math.max(-Math.min(rr.vy, rr.prevVy), tr);
+        if (!(Kr >= 2)) return;
+        this.lastSplashMs = rr.nowMs;
+        const Cr = this.host.random();
+        Kr >= 15 ? this.host.play(sr, .35 + .25 * Math.min(1, (Kr - 15) / 9), .92 + .08 * Cr) : this.host.play(pr, .1 + (Kr - 2) / 13 * .3, .95 + .15 * Cr)
       }
-      eye(ee, Me, Pe) {
-        if (ee) {
+      eye(rr, Lr, tr) {
+        if (rr) {
           if (this.eyeOutSinceMs = -1 / 0, !this.eyeIn) {
-            if (this.eyeInSinceMs === 1 / 0 && (this.eyeInSinceMs = Pe), !(Pe - this.eyeInSinceMs >= 200)) return;
-            this.eyeIn = !0, this.host.muffle(!0), this.looping || (this.host.startLoop(Ne), this.looping = !0), this.host.fadeLoop(.35, 300), this.loopQuietSinceMs = 1 / 0
+            if (this.eyeInSinceMs === 1 / 0 && (this.eyeInSinceMs = tr), !(tr - this.eyeInSinceMs >= 200)) return;
+            this.eyeIn = !0, this.host.muffle(!0), this.looping || (this.host.startLoop(Cr), this.looping = !0), this.host.fadeLoop(.35, 300), this.loopQuietSinceMs = 1 / 0
           }
         } else {
-          if (this.eyeInSinceMs = 1 / 0, this.eyeIn) return this.eyeOutSinceMs === -1 / 0 && (this.eyeOutSinceMs = Pe), void(Pe - this.eyeOutSinceMs >= (Me ? 1e3 : 150) && (this.eyeIn = !1, this.host.muffle(!1), this.host.fadeLoop(0, 250), this.loopQuietSinceMs = Pe));
-          this.looping && Pe - this.loopQuietSinceMs >= 3e3 && (this.host.stopLoop(), this.looping = !1, this.loopQuietSinceMs = 1 / 0)
+          if (this.eyeInSinceMs = 1 / 0, this.eyeIn) return this.eyeOutSinceMs === -1 / 0 && (this.eyeOutSinceMs = tr), void(tr - this.eyeOutSinceMs >= (Lr ? 1e3 : 150) && (this.eyeIn = !1, this.host.muffle(!1), this.host.fadeLoop(0, 250), this.loopQuietSinceMs = tr));
+          this.looping && tr - this.loopQuietSinceMs >= 3e3 && (this.host.stopLoop(), this.looping = !1, this.loopQuietSinceMs = 1 / 0)
         }
       }
     }
   },
-  41703: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => fe
+  41461: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => sr
     });
-    var Be = Pe(219);
+    var pr = tr(192);
 
-    function fe(ee, Me, Pe, fe, Ee, Ne, Qe, Fe, ge, Ue, Ke) {
-      const ke = Be.e.UK,
-        ie = Ee - Pe;
-      let de = ie * (Ne - fe);
-      Ue.fill(0, 0, de);
-      for (let Be = Math.floor((Fe - 1) / ke);
-        (Be + 1) * ke > Qe; Be--) {
-        const me = Be * ke;
-        for (let Oe = Math.floor(Pe / ke); Oe * ke < Ee; Oe++) {
-          const Re = Oe * ke,
-            ue = Math.max(Pe - Re, 0),
-            Ze = Math.min(Ee - Re, ke);
-          for (let Ee = Math.floor(fe / ke); Ee * ke < Ne; Ee++) {
-            const Se = ee(Oe, Be, Ee);
-            if (!Se) continue;
-            const re = Ee * ke,
-              Ie = Math.max(fe - re, 0),
-              De = Math.min(Ne - re, ke),
-              be = Se.qi,
-              ve = Se.Hk,
-              ne = ve.data;
-            for (let ee = Math.min(Fe - 1 - me, ke - 1); ee >= Math.max(Qe - me, 0); ee--) {
-              const Be = be[ee],
-                Ee = Be === Me;
-              if (Ee || 0 !== ge[Be]) {
-                for (let Me = ue; Me < Ze; Me++)
-                  for (let Ne = Ie; Ne < De; Ne++) {
-                    const Qe = (re + Ne - fe) * ie + Re + Me - Pe;
-                    if (0 !== Ue[Qe]) continue;
-                    const Fe = Ee ? ne[ve.index(Me, ee, Ne)] : Be;
-                    0 !== ge[Fe] && (Ue[Qe] = Fe, Ke[Qe] = me + ee, de--)
+    function sr(rr, Lr, tr, sr, Kr, Cr, br, kr, Sr, Rr, Nr) {
+      const yr = pr.i.EN,
+        qr = Kr - tr;
+      let Br = qr * (Cr - sr);
+      Rr.fill(0, 0, Br);
+      for (let pr = Math.floor((kr - 1) / yr);
+        (pr + 1) * yr > br; pr--) {
+        const ar = pr * yr;
+        for (let er = Math.floor(tr / yr); er * yr < Kr; er++) {
+          const Zr = er * yr,
+            vr = Math.max(tr - Zr, 0),
+            wr = Math.min(Kr - Zr, yr);
+          for (let Kr = Math.floor(sr / yr); Kr * yr < Cr; Kr++) {
+            const xr = rr(er, pr, Kr);
+            if (!xr) continue;
+            const jr = Kr * yr,
+              gr = Math.max(sr - jr, 0),
+              cr = Math.min(Cr - jr, yr),
+              lr = xr.SB,
+              fr = xr.qq,
+              ur = fr.data;
+            for (let rr = Math.min(kr - 1 - ar, yr - 1); rr >= Math.max(br - ar, 0); rr--) {
+              const pr = lr[rr],
+                Kr = pr === Lr;
+              if (Kr || 0 !== Sr[pr]) {
+                for (let Lr = vr; Lr < wr; Lr++)
+                  for (let Cr = gr; Cr < cr; Cr++) {
+                    const br = (jr + Cr - sr) * qr + Zr + Lr - tr;
+                    if (0 !== Rr[br]) continue;
+                    const kr = Kr ? ur[fr.index(Lr, rr, Cr)] : pr;
+                    0 !== Sr[kr] && (Rr[br] = kr, Nr[br] = ar + rr, Br--)
                   }
-                if (0 === de) return
+                if (0 === Br) return
               }
             }
           }
@@ -1314,15 +1314,15 @@ export const modules = {
       }
     }
   },
-  35864: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Ee,
-      h: () => Qe,
-      j: () => Ne,
-      m: () => fe,
-      q: () => Be
+  35713: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Kr,
+      h: () => br,
+      j: () => Cr,
+      l: () => sr,
+      m: () => pr
     });
-    const Be = {
+    const pr = {
         default: {
           type: "earth",
           vertexTint: [137, 207, 240]
@@ -1409,43 +1409,43 @@ export const modules = {
           pz: "/textures/skyBoxes/space_white/_pz.jpg"
         }
       },
-      fe = "/textures/dayNight/sun.png",
-      Ee = "/textures/dayNight/moon.png",
-      Ne = "/textures/dayNight/stars",
-      Qe = ["_px.png", "_py.png", "_pz.png", "_nx.png", "_ny.png", "_nz.png"]
+      sr = "/textures/dayNight/sun.png",
+      Kr = "/textures/dayNight/moon.png",
+      Cr = "/textures/dayNight/stars",
+      br = ["_px.png", "_py.png", "_pz.png", "_nx.png", "_ny.png", "_nz.png"]
   },
-  41783: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => Ke,
-      f: () => ke,
-      i: () => Be,
-      k: () => fe,
-      m: () => ge,
-      p: () => Ee,
-      s: () => Ue,
-      t: () => Fe,
-      v: () => Qe
+  41562: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Nr,
+      g: () => yr,
+      j: () => pr,
+      m: () => sr,
+      o: () => Sr,
+      s: () => Kr,
+      t: () => Rr,
+      v: () => kr,
+      y: () => br
     });
-    const Be = ["linear", "easeIn", "easeOut", "easeInOut"],
-      fe = ["feet", "eye"],
-      Ee = ["movement", "camera", "cursor"],
-      Ne = ["targets", "playerFacing", "blendInMs", "blendEasing", "transition", "letterbox", "hideHud"];
+    const pr = ["linear", "easeIn", "easeOut", "easeInOut"],
+      sr = ["feet", "eye"],
+      Kr = ["movement", "camera", "cursor"],
+      Cr = ["targets", "playerFacing", "blendInMs", "blendEasing", "transition", "letterbox", "hideHud"];
 
-    function Qe(ee, Me) {
-      return Fe(ee, Me, Ne)
+    function br(rr, Lr) {
+      return kr(rr, Lr, Cr)
     }
 
-    function Fe(ee, Me) {
-      let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      if (ee === Me || Number.isNaN(ee) && Number.isNaN(Me)) return !0;
-      if ("object" !== typeof ee || "object" !== typeof Me || null === ee || null === Me || Array.isArray(ee) !== Array.isArray(Me)) return !1;
-      const Be = ee,
-        fe = Me;
-      for (const Ee of new Set([...Object.keys(Be), ...Object.keys(fe)]))
-        if (!Pe.includes(Ee) && !Fe(Be[Ee], fe[Ee])) return !1;
+    function kr(rr, Lr) {
+      let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      if (rr === Lr || Number.isNaN(rr) && Number.isNaN(Lr)) return !0;
+      if ("object" !== typeof rr || "object" !== typeof Lr || null === rr || null === Lr || Array.isArray(rr) !== Array.isArray(Lr)) return !1;
+      const pr = rr,
+        sr = Lr;
+      for (const Kr of new Set([...Object.keys(pr), ...Object.keys(sr)]))
+        if (!tr.includes(Kr) && !kr(pr[Kr], sr[Kr])) return !1;
       return !0
     }
-    const ge = {
+    const Sr = {
         maxBlendInMs: 1e4,
         minFov: 10,
         maxFov: 120,
@@ -1467,10 +1467,10 @@ export const modules = {
         minEasingY: -1,
         maxEasingY: 2
       },
-      Ue = "^-[1-9][0-9]*$",
-      Ke = "^#[0-9a-fA-F]{6}$",
-      ke = "#000000"
+      Rr = "^-[1-9][0-9]*$",
+      Nr = "^#[0-9a-fA-F]{6}$",
+      yr = "#000000"
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

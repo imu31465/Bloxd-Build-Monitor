@@ -1,506 +1,506 @@
 export const id = 123;
 export const ids = [123];
 export const modules = {
-  6053: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => ke
+  6169: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => yr
     });
-    var Be = Pe(1251),
-      fe = Pe.n(Be),
-      Ee = Pe(1585),
-      Ne = Pe(1576),
-      Qe = Pe(4969),
-      Fe = Pe(151),
-      ge = Pe(5024),
-      Ue = Pe(5001),
-      Ke = Pe(1456);
+    var pr = tr(1218),
+      sr = tr.n(pr),
+      Kr = tr(1554),
+      Cr = tr(1548),
+      br = tr(5098),
+      kr = tr(144),
+      Sr = tr(5142),
+      Rr = tr(5129),
+      Nr = tr(1423);
 
-    function ke(ee) {
+    function yr(rr) {
       let {
-        game: Me
-      } = ee;
-      const Pe = (0, Fe.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        Be = (0, ge.g)(Me, Pe),
-        ke = (0, Qe.f)(Be),
-        ie = void 0 !== ke.blurhash;
-      return (0, Ke.jsxs)("div", {
+        game: Lr
+      } = rr;
+      const tr = (0, kr.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        pr = (0, Sr.h)(Lr, tr),
+        yr = (0, br.g)(pr),
+        qr = void 0 !== yr.blurhash;
+      return (0, Nr.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [ke.isLoading && !ie && (0, Ke.jsx)(Ne.d, {
+        children: [yr.isLoading && !qr && (0, Nr.jsx)(Cr.e, {
           loaderType: "Secondary"
-        }), !ke.failed && (null !== ke.src || ie) && (0, Ke.jsx)("div", {
-          className: fe()("SchematicImage", Ue.h, {
-            SchematicImageFadeIn: ke.fadeIn && !ie
+        }), !yr.failed && (null !== yr.src || qr) && (0, Nr.jsx)("div", {
+          className: sr()("SchematicImage", Rr.i, {
+            SchematicImageFadeIn: yr.fadeIn && !qr
           }),
-          style: (0, Ue.f)(ke),
-          children: (0, Ke.jsx)(Ue.d, {
-            image: ke
+          style: (0, Rr.e)(yr),
+          children: (0, Nr.jsx)(Rr.d, {
+            image: yr
           })
-        }), ke.failed && (0, Ke.jsx)("div", {
+        }), yr.failed && (0, Nr.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, Ke.jsx)(Ee.c, {
+          children: (0, Nr.jsx)(Kr.d, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  6195: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Oe
+  6293: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => er
     });
-    var Be = Pe(59),
-      fe = Pe(1251),
-      Ee = Pe.n(fe),
-      Ne = Pe(6122),
-      Qe = Pe(1576),
-      Fe = Pe(1355),
-      ge = Pe(4603),
-      Ue = Pe(4751),
-      Ke = Pe(1585),
-      ke = Pe(4612),
-      ie = Pe(6197),
-      de = Pe(6206),
-      me = Pe(1456);
+    var pr = tr(72),
+      sr = tr(1218),
+      Kr = tr.n(sr),
+      Cr = tr(6224),
+      br = tr(1548),
+      kr = tr(1317),
+      Sr = tr(4715),
+      Rr = tr(4857),
+      Nr = tr(1554),
+      yr = tr(4721),
+      qr = tr(6299),
+      Br = tr(6305),
+      ar = tr(1423);
 
-    function Oe(ee) {
+    function er(rr) {
       let {
-        folderName: Me,
-        onTexturePackUpdated: fe,
-        disabled: Oe = !1,
-        maxFileSizeMb: Re,
-        packOwner: ue
-      } = ee;
+        folderName: Lr,
+        onTexturePackUpdated: sr,
+        disabled: er = !1,
+        maxFileSizeMb: Zr,
+        packOwner: vr
+      } = rr;
       const {
-        t: Ze
-      } = (0, Fe.A)(), [Se, re] = (0, Be.useState)(!1), [Ie, De] = (0, Be.useState)(null), [be, ve] = (0, Be.useState)(null), ne = (0, Be.useRef)(null);
-      async function Ae(ee) {
-        re(!0);
+        t: wr
+      } = (0, kr.z)(), [xr, jr] = (0, pr.useState)(!1), [gr, cr] = (0, pr.useState)(null), [lr, fr] = (0, pr.useState)(null), ur = (0, pr.useRef)(null);
+      async function Hr(rr) {
+        jr(!0);
         try {
-          const Me = await (0, ge.o)(ee);
-          if ("customGame" === ue && (0, Ue.k)(Me)) return void De(Ze(Ue.b));
-          if (void 0 !== Re) {
-            const ee = JSON.stringify(Me).length / 1048576;
-            if (ee > Re) return void De(Ze("customTexturePack:packTooBig", {
-              size: ee.toFixed(1),
-              max: Re
+          const Lr = await (0, Sr.o)(rr);
+          if ("customGame" === vr && (0, Rr.h)(Lr)) return void cr(wr(Rr.c));
+          if (void 0 !== Zr) {
+            const rr = JSON.stringify(Lr).length / 1048576;
+            if (rr > Zr) return void cr(wr("customTexturePack:packTooBig", {
+              size: rr.toFixed(1),
+              max: Zr
             }))
           }
-          De(null), ve(null), fe(Me), ne.current = Me,
-            function(ee, Me) {
-              const Be = ee.modelOverrides;
-              Be && Promise.all([Pe.e(248), Pe.e(247)]).then((() => Pe(36315))).then((Pe => {
+          cr(null), fr(null), sr(Lr), ur.current = Lr,
+            function(rr, Lr) {
+              const pr = rr.modelOverrides;
+              pr && Promise.all([tr.e(249), tr.e(248)]).then((() => tr(36123))).then((tr => {
                 let {
-                  packDisplayName: fe,
-                  refusedPackModels: Ee,
-                  packModelSummary: Ne
-                } = Pe;
-                const Qe = fe(ee.metaData);
-                Me(Ne(Qe, Ee(Qe, Be, !1)))
-              })).catch((ee => {
-                console.error("Checking the texture pack's models failed:", ee)
+                  packDisplayName: sr,
+                  refusedPackModels: Kr,
+                  packModelSummary: Cr
+                } = tr;
+                const br = sr(rr.metaData);
+                Lr(Cr(br, Kr(br, pr, !1)))
+              })).catch((rr => {
+                console.error("Checking the texture pack's models failed:", rr)
               }))
-            }(Me, (ee => {
-              ne.current === Me && ve(ee)
+            }(Lr, (rr => {
+              ur.current === Lr && fr(rr)
             }))
-        } catch (Me) {
-          if (Me instanceof ke.d) {
-            const ee = "customTexturePack:invalidPack" !== Me.translationKey || (0, de.d)() ? Me.translationKey : "customTexturePack:invalidPackZip";
-            De((0, ie.d)(Ze, ee, Me.params))
-          } else console.error("Couldn't read the texture pack", Me), De(Ze("customTexturePack:errorTitle"))
+        } catch (Lr) {
+          if (Lr instanceof yr.b) {
+            const rr = "customTexturePack:invalidPack" !== Lr.translationKey || (0, Br.e)() ? Lr.translationKey : "customTexturePack:invalidPackZip";
+            cr((0, qr.i)(wr, rr, Lr.params))
+          } else console.error("Couldn't read the texture pack", Lr), cr(wr("customTexturePack:errorTitle"))
         } finally {
-          re(!1)
+          jr(!1)
         }
       }
       const {
-        getRootProps: ae,
-        getInputProps: oe,
-        isDragActive: we,
-        open: Je
-      } = (0, Ne.e)({
-        onDrop: Ae,
+        getRootProps: Er,
+        getInputProps: Yr,
+        isDragActive: Fr,
+        open: ir
+      } = (0, Cr.e)({
+        onDrop: Hr,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: Oe
+        disabled: er
       });
-      return (0, me.jsxs)("div", {
+      return (0, ar.jsxs)("div", {
         className: "CustomTexturePackContainer",
-        children: [(0, me.jsxs)("div", {
+        children: [(0, ar.jsxs)("div", {
           className: "CustomTextureWarning",
-          children: [Ze("settingsMenu:customTextureWarning"), ".", (0, me.jsx)("br", {}), Ze("settingsMenu:viewDocumentation"), ":", " ", (0, me.jsx)("a", {
+          children: [wr("settingsMenu:customTextureWarning"), ".", (0, ar.jsx)("br", {}), wr("settingsMenu:viewDocumentation"), ":", " ", (0, ar.jsx)("a", {
             href: "https://github.com/Bloxdy/texturePacks",
             target: "_blank",
             rel: "noreferrer",
             children: "github.com/Bloxdy/texturePacks"
           })]
-        }), Ie && (0, me.jsxs)("div", {
+        }), gr && (0, ar.jsxs)("div", {
           className: "CustomTextureError",
-          children: [Ze("general:error"), ": ", Ie]
-        }), be && (0, me.jsx)("div", {
+          children: [wr("general:error"), ": ", gr]
+        }), lr && (0, ar.jsx)("div", {
           className: "CustomTextureError",
-          children: be
-        }), (0, me.jsxs)("div", {
-          ...ae({
-            className: Ee()("CustomTextureFolderUpload", {
-              ActiveDrag: we,
-              Disabled: Oe
+          children: lr
+        }), (0, ar.jsxs)("div", {
+          ...Er({
+            className: Kr()("CustomTextureFolderUpload", {
+              ActiveDrag: Fr,
+              Disabled: er
             })
           }),
-          children: [(0, me.jsx)("input", {
-            ...oe({
+          children: [(0, ar.jsx)("input", {
+            ...Yr({
               webkitdirectory: "true"
             })
-          }), Se && (0, me.jsx)("div", {
+          }), xr && (0, ar.jsx)("div", {
             className: "CustomTextureFolderUploadLoading",
-            children: (0, me.jsx)(Qe.d, {})
-          }), !Se && !we && Me && (0, me.jsxs)(me.Fragment, {
-            children: [(0, me.jsx)("div", {
+            children: (0, ar.jsx)(br.e, {})
+          }), !xr && !Fr && Lr && (0, ar.jsxs)(ar.Fragment, {
+            children: [(0, ar.jsx)("div", {
               className: "CustomTextureFolderUploadIcon Active",
-              children: (0, me.jsx)(Ke.c, {
+              children: (0, ar.jsx)(Nr.d, {
                 name: "folder-image"
               })
-            }), (0, me.jsx)("div", {
+            }), (0, ar.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions Active",
-              children: Me
+              children: Lr
             })]
-          }), !Se && (we || !Me) && (0, me.jsxs)(me.Fragment, {
-            children: [(0, me.jsx)("div", {
+          }), !xr && (Fr || !Lr) && (0, ar.jsxs)(ar.Fragment, {
+            children: [(0, ar.jsx)("div", {
               className: "CustomTextureFolderUploadIcon",
-              children: (0, me.jsx)(Ke.c, {
+              children: (0, ar.jsx)(Nr.d, {
                 name: "up-from-bracket"
               })
-            }), (0, me.jsx)("div", {
+            }), (0, ar.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions",
-              children: Ze((0, de.d)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+              children: wr((0, Br.e)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
             })]
-          }), !Se && (0, me.jsx)(de.b, {
-            disabled: Oe,
-            openFolderPicker: Je,
-            onFiles: ee => {
-              Ae(ee)
+          }), !xr && (0, ar.jsx)(Br.c, {
+            disabled: er,
+            openFolderPicker: ir,
+            onFiles: rr => {
+              Hr(rr)
             }
           })]
         })]
       })
     }
   },
-  6206: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ue,
-      d: () => ge
+  6305: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => Rr,
+      e: () => Sr
     });
-    var Be = Pe(59),
-      fe = Pe(1702),
-      Ee = Pe(1355),
-      Ne = Pe(105),
-      Qe = Pe(4574),
-      Fe = Pe(1456);
+    var pr = tr(72),
+      sr = tr(1678),
+      Kr = tr(1317),
+      Cr = tr(107),
+      br = tr(4686),
+      kr = tr(1423);
 
-    function ge() {
-      return !(0, Ne.isMobile)()
+    function Sr() {
+      return !(0, Cr.isMobile)()
     }
 
-    function Ue(ee) {
+    function Rr(rr) {
       let {
-        disabled: Me,
-        openFolderPicker: Pe,
-        onFiles: Ne
-      } = ee;
+        disabled: Lr,
+        openFolderPicker: tr,
+        onFiles: Cr
+      } = rr;
       const {
-        t: Ue
-      } = (0, Ee.A)(), Ke = (0, Be.useRef)(null);
-      return (0, Fe.jsxs)("div", {
+        t: Rr
+      } = (0, Kr.z)(), Nr = (0, pr.useRef)(null);
+      return (0, kr.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, Fe.jsx)("input", {
-          ref: Ke,
+        children: [(0, kr.jsx)("input", {
+          ref: Nr,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(ee) {
-            const Me = Array.from(ee.target.files);
-            ee.target.value = "", Ne(Me)
+          onChange: function(rr) {
+            const Lr = Array.from(rr.target.files);
+            rr.target.value = "", Cr(Lr)
           }
-        }), ge() && (0, Fe.jsx)(fe.h, {
-          disabled: Me,
-          onClick: Pe,
-          children: Ue("general:chooseFolder")
-        }), (0, Fe.jsx)(fe.h, {
-          disabled: Me,
+        }), Sr() && (0, kr.jsx)(sr.d, {
+          disabled: Lr,
+          onClick: tr,
+          children: Rr("general:chooseFolder")
+        }), (0, kr.jsx)(sr.d, {
+          disabled: Lr,
           onClick: () => {
-            (0, Qe.g)(Ke.current)
+            (0, br.f)(Nr.current)
           },
-          children: Ue("general:chooseZip")
+          children: Rr("general:chooseZip")
         })]
       })
     }
   },
-  6159: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => de,
-      h: () => Se,
-      j: () => me,
-      k: () => Ze
+  6259: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => Br,
+      e: () => xr,
+      g: () => ar,
+      i: () => wr
     });
-    var Be = Pe(59),
-      fe = Pe(6164),
-      Ee = Pe(5298),
-      Ne = Pe(1617),
-      Qe = Pe(4410),
-      Fe = Pe(1251),
-      ge = Pe.n(Fe),
-      Ue = Pe(1605),
-      Ke = Pe(2034),
-      ke = Pe(6189),
-      ie = Pe(1456);
+    var pr = tr(72),
+      sr = tr(6266),
+      Kr = tr(5429),
+      Cr = tr(1595),
+      br = tr(4556),
+      kr = tr(1218),
+      Sr = tr.n(kr),
+      Rr = tr(1583),
+      Nr = tr(1995),
+      yr = tr(6289),
+      qr = tr(1423);
 
-    function de(ee) {
+    function Br(rr) {
       let {
-        label: Me,
-        onClick: Pe,
-        checked: Be,
-        circleInfoText: fe,
-        className: Qe,
-        disabled: Fe,
-        note: Ue
-      } = ee;
-      return (0, ie.jsxs)("div", {
-        "aria-disabled": Fe || void 0,
+        label: Lr,
+        onClick: tr,
+        checked: pr,
+        circleInfoText: sr,
+        className: br,
+        disabled: kr,
+        note: Rr
+      } = rr;
+      return (0, qr.jsxs)("div", {
+        "aria-disabled": kr || void 0,
         "data-pad-focusable": !0,
-        className: ge()("SettingBox CheckboxContainer", {
-          [Qe]: Qe,
-          SettingBoxDisabled: Fe
+        className: Sr()("SettingBox CheckboxContainer", {
+          [br]: br,
+          SettingBoxDisabled: kr
         }),
         onClick: () => {
-          Fe || Pe(!Be)
+          kr || tr(!pr)
         },
-        children: [(0, ie.jsxs)("div", {
+        children: [(0, qr.jsxs)("div", {
           className: "CheckboxInputAndText",
-          children: [(0, ie.jsx)("label", {
+          children: [(0, qr.jsx)("label", {
             className: "CheckboxClickableLabel",
-            children: (0, ie.jsx)(Ee.b, {
+            children: (0, qr.jsx)(Kr.b, {
               className: "SettingsCheckbox",
-              checked: Be,
-              disabled: Fe,
+              checked: pr,
+              disabled: kr,
               onChange: () => {}
             })
-          }), (0, ie.jsxs)("div", {
+          }), (0, qr.jsxs)("div", {
             className: "CheckboxText",
-            children: [Me, fe && (0, ie.jsx)("span", {
-              onClick: ee => ee.stopPropagation(),
-              children: (0, ie.jsx)(Ne.d, {
+            children: [Lr, sr && (0, qr.jsx)("span", {
+              onClick: rr => rr.stopPropagation(),
+              children: (0, qr.jsx)(Cr.e, {
                 className: "SettingsTextInputCircleInfo",
-                hoverInfo: fe
+                hoverInfo: sr
               })
             })]
           })]
-        }), Ue && (0, ie.jsx)("div", {
+        }), Rr && (0, qr.jsx)("div", {
           className: "SettingNote",
-          children: Ue
+          children: Rr
         })]
       })
     }
 
-    function me(ee) {
+    function ar(rr) {
       let {
-        name: Me,
-        onChange: Pe,
-        min: fe,
-        max: Ee,
-        step: Qe,
-        initValue: Fe,
-        circleInfoText: Ue,
-        format: Ke,
-        className: ke,
-        padStep: de,
-        disabled: me = !1,
-        selectableMax: Oe,
-        cappedNote: Re,
-        note: Ze,
-        onChangeComplete: Se,
-        labelAction: re
-      } = ee;
-      const [Ie, De] = (0, Be.useState)(Fe), be = (0, Be.useRef)(Fe);
-      (0, Be.useEffect)((() => {
-        be.current = Fe, De(Fe)
-      }), [Fe]);
-      const ve = void 0 !== Oe && Oe < Ee,
-        ne = ve ? {
-          "--slider-selectable": (Oe - fe) / (Ee - fe)
+        name: Lr,
+        onChange: tr,
+        min: sr,
+        max: Kr,
+        step: br,
+        initValue: kr,
+        circleInfoText: Rr,
+        format: Nr,
+        className: yr,
+        padStep: Br,
+        disabled: ar = !1,
+        selectableMax: er,
+        cappedNote: Zr,
+        note: wr,
+        onChangeComplete: xr,
+        labelAction: jr
+      } = rr;
+      const [gr, cr] = (0, pr.useState)(kr), lr = (0, pr.useRef)(kr);
+      (0, pr.useEffect)((() => {
+        lr.current = kr, cr(kr)
+      }), [kr]);
+      const fr = void 0 !== er && er < Kr,
+        ur = fr ? {
+          "--slider-selectable": (er - sr) / (Kr - sr)
         } : void 0,
-        Ae = ve && Re ? Re : Ze,
-        ae = (0, ie.jsxs)("div", {
+        Hr = fr && Zr ? Zr : wr,
+        Er = (0, qr.jsxs)("div", {
           className: "SliderText",
-          children: [`${Me}: ${Ke?Ke(Ie):Ie}`, Ue && (0, ie.jsx)(Ne.d, {
+          children: [`${Lr}: ${Nr?Nr(gr):gr}`, Rr && (0, qr.jsx)(Cr.e, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: Ue
+            hoverInfo: Rr
           })]
         });
-      return (0, ie.jsxs)("div", {
-        className: ge()("SettingBox SettingsSliderDiv", {
-          [ke]: ke,
-          SettingBoxDisabled: me,
-          SliderCapped: ve
+      return (0, qr.jsxs)("div", {
+        className: Sr()("SettingBox SettingsSliderDiv", {
+          [yr]: yr,
+          SettingBoxDisabled: ar,
+          SliderCapped: fr
         }),
-        style: ne,
-        children: [void 0 === re && ae, void 0 !== re && (0, ie.jsxs)("div", {
+        style: ur,
+        children: [void 0 === jr && Er, void 0 !== jr && (0, qr.jsxs)("div", {
           className: "SliderHeader",
-          children: [ae, re]
-        }), (0, ie.jsx)("div", {
+          children: [Er, jr]
+        }), (0, qr.jsx)("div", {
           className: "SliderDiv",
-          children: (0, ie.jsx)(ue, {
-            value: Ie,
-            min: fe,
-            max: Ee,
-            step: Qe,
-            onChange: ee => {
-              if (ve && ee >= Oe && Ie === Oe) return;
-              const Me = ve ? Math.min(ee, Oe) : ee;
-              be.current = Me, De(Me), Pe(Me)
+          children: (0, qr.jsx)(vr, {
+            value: gr,
+            min: sr,
+            max: Kr,
+            step: br,
+            onChange: rr => {
+              if (fr && rr >= er && gr === er) return;
+              const Lr = fr ? Math.min(rr, er) : rr;
+              lr.current = Lr, cr(Lr), tr(Lr)
             },
-            onChangeComplete: Se && (() => {
-              Se(be.current)
+            onChangeComplete: xr && (() => {
+              xr(lr.current)
             }),
-            format: Ke,
-            padStep: de,
-            disabled: me
+            format: Nr,
+            padStep: Br,
+            disabled: ar
           })
-        }), Ae && (0, ie.jsx)("div", {
+        }), Hr && (0, qr.jsx)("div", {
           className: "SettingNote",
-          children: Ae
+          children: Hr
         })]
       })
     }
-    const Oe = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
+    const er = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
 
-    function Re(ee) {
-      var Me;
-      return (null !== (Me = String(ee).split(".")[1]) && void 0 !== Me ? Me : "").length
+    function Zr(rr) {
+      var Lr;
+      return (null !== (Lr = String(rr).split(".")[1]) && void 0 !== Lr ? Lr : "").length
     }
 
-    function ue(ee) {
+    function vr(rr) {
       let {
-        value: Me,
-        min: Pe,
-        max: Ee,
-        step: Ne,
-        onChange: Qe,
-        orientation: Fe,
-        reverse: ge,
-        setIsChanging: Ue,
-        tooltip: Ke,
-        labels: de,
-        handleLabel: me,
-        format: ue,
-        onChangeStart: Ze,
-        onChangeComplete: Se,
-        padStep: re,
-        disabled: Ie = !1
-      } = ee;
-      const De = (0, Be.useRef)(null),
-        be = (0, Be.useRef)(null);
-      (0, Be.useLayoutEffect)((() => {
-        var ee, Me, Pe;
-        const Be = null !== (ee = null === (Me = De.current) || void 0 === Me ? void 0 : Me.querySelector(".rangeslider")) && void 0 !== ee ? ee : null;
-        null === Be || void 0 === Be || Be.setAttribute("data-pad-slider", ""), null === Be || void 0 === Be || Be.setAttribute("data-pad-focusable", ""), null === Be || void 0 === Be || null === (Pe = Be.querySelector(".rangeslider__handle")) || void 0 === Pe || Pe.setAttribute("data-pad-slider-handle", ""), be.current = Be
-      }), []), (0, Be.useLayoutEffect)((() => {
-        var ee, Me;
-        Ie ? null === (ee = be.current) || void 0 === ee || ee.setAttribute("aria-disabled", "true") : null === (Me = be.current) || void 0 === Me || Me.removeAttribute("aria-disabled")
-      }), [Ie]);
-      const ve = Math.max(Re(Ne), Re(Pe)),
-        ne = ee => {
-          if (ee >= Ee) return Ee;
-          if (ee <= Pe) return Pe;
-          const Me = Number((Math.round((ee - Pe) / Ne) * Ne + Pe).toFixed(ve));
-          return Math.min(Ee, Math.max(Pe, Me))
+        value: Lr,
+        min: tr,
+        max: Kr,
+        step: Cr,
+        onChange: br,
+        orientation: kr,
+        reverse: Sr,
+        setIsChanging: Rr,
+        tooltip: Nr,
+        labels: Br,
+        handleLabel: ar,
+        format: vr,
+        onChangeStart: wr,
+        onChangeComplete: xr,
+        padStep: jr,
+        disabled: gr = !1
+      } = rr;
+      const cr = (0, pr.useRef)(null),
+        lr = (0, pr.useRef)(null);
+      (0, pr.useLayoutEffect)((() => {
+        var rr, Lr, tr;
+        const pr = null !== (rr = null === (Lr = cr.current) || void 0 === Lr ? void 0 : Lr.querySelector(".rangeslider")) && void 0 !== rr ? rr : null;
+        null === pr || void 0 === pr || pr.setAttribute("data-pad-slider", ""), null === pr || void 0 === pr || pr.setAttribute("data-pad-focusable", ""), null === pr || void 0 === pr || null === (tr = pr.querySelector(".rangeslider__handle")) || void 0 === tr || tr.setAttribute("data-pad-slider-handle", ""), lr.current = pr
+      }), []), (0, pr.useLayoutEffect)((() => {
+        var rr, Lr;
+        gr ? null === (rr = lr.current) || void 0 === rr || rr.setAttribute("aria-disabled", "true") : null === (Lr = lr.current) || void 0 === Lr || Lr.removeAttribute("aria-disabled")
+      }), [gr]);
+      const fr = Math.max(Zr(Cr), Zr(tr)),
+        ur = rr => {
+          if (rr >= Kr) return Kr;
+          if (rr <= tr) return tr;
+          const Lr = Number((Math.round((rr - tr) / Cr) * Cr + tr).toFixed(fr));
+          return Math.min(Kr, Math.max(tr, Lr))
         },
-        Ae = (0, Be.useRef)(Se);
-      Ae.current = Se, (0, Be.useEffect)((() => {
-        const ee = De.current;
-        if (!ee) return;
-        const Me = ee => {
-          var Me;
-          Oe.has(ee.key) && (null === (Me = Ae.current) || void 0 === Me || Me.call(Ae))
+        Hr = (0, pr.useRef)(xr);
+      Hr.current = xr, (0, pr.useEffect)((() => {
+        const rr = cr.current;
+        if (!rr) return;
+        const Lr = rr => {
+          var Lr;
+          er.has(rr.key) && (null === (Lr = Hr.current) || void 0 === Lr || Lr.call(Hr))
         };
-        return ee.addEventListener("keyup", Me), () => {
-          ee.removeEventListener("keyup", Me)
+        return rr.addEventListener("keyup", Lr), () => {
+          rr.removeEventListener("keyup", Lr)
         }
       }), []);
-      const ae = (0, Be.useRef)(null),
-        oe = (0, Be.useRef)((() => {}));
-      oe.current = () => {
-        null === Ue || void 0 === Ue || Ue(!1), null === Se || void 0 === Se || Se()
-      }, (0, Be.useLayoutEffect)((() => {
-        const ee = ae.current,
-          Me = De.current;
-        let Pe = !1;
-        const Be = () => {
-            ee.state.active && ee.handleEnd()
+      const Er = (0, pr.useRef)(null),
+        Yr = (0, pr.useRef)((() => {}));
+      Yr.current = () => {
+        null === Rr || void 0 === Rr || Rr(!1), null === xr || void 0 === xr || xr()
+      }, (0, pr.useLayoutEffect)((() => {
+        const rr = Er.current,
+          Lr = cr.current;
+        let tr = !1;
+        const pr = () => {
+            rr.state.active && rr.handleEnd()
           },
-          fe = ee => {
-            Pe = Array.from(ee.touches).some((ee => ee.target instanceof Node && Me.contains(ee.target))), "touchcancel" !== ee.type || Pe || Be()
+          sr = rr => {
+            tr = Array.from(rr.touches).some((rr => rr.target instanceof Node && Lr.contains(rr.target))), "touchcancel" !== rr.type || tr || pr()
           },
-          Ee = () => {
-            Pe || document.hasFocus() || Be()
+          Kr = () => {
+            tr || document.hasFocus() || pr()
           },
-          Ne = ee => {
-            Pe || ee.buttons !== 1 << [0, 2, 1][ee.button] || Be()
+          Cr = rr => {
+            tr || rr.buttons !== 1 << [0, 2, 1][rr.button] || pr()
           };
-        return Me.addEventListener("touchstart", fe, !0), Me.addEventListener("touchend", fe, !0), Me.addEventListener("touchcancel", fe, !0), window.addEventListener("blur", Ee), document.addEventListener("mousedown", Ne, !0), () => {
-          Me.removeEventListener("touchstart", fe, !0), Me.removeEventListener("touchend", fe, !0), Me.removeEventListener("touchcancel", fe, !0), window.removeEventListener("blur", Ee), document.removeEventListener("mousedown", Ne, !0), document.removeEventListener("mousemove", ee.handleDrag), document.removeEventListener("mouseup", ee.handleEnd), ee.state.active && oe.current()
+        return Lr.addEventListener("touchstart", sr, !0), Lr.addEventListener("touchend", sr, !0), Lr.addEventListener("touchcancel", sr, !0), window.addEventListener("blur", Kr), document.addEventListener("mousedown", Cr, !0), () => {
+          Lr.removeEventListener("touchstart", sr, !0), Lr.removeEventListener("touchend", sr, !0), Lr.removeEventListener("touchcancel", sr, !0), window.removeEventListener("blur", Kr), document.removeEventListener("mousedown", Cr, !0), document.removeEventListener("mousemove", rr.handleDrag), document.removeEventListener("mouseup", rr.handleEnd), rr.state.active && Yr.current()
         }
       }), []);
-      const we = (0, Be.useRef)(!1);
-      return (0, ke.g)(be, {
-        adjust: ee => {
-          if (Ie) return;
-          const Be = null !== re && void 0 !== re ? re : Math.max(Ne, Math.round((Ee - Pe) / 20 / Ne) * Ne),
-            fe = ne(Me + ee * Be * (ge ? -1 : 1));
-          fe !== Me && (null === Ze || void 0 === Ze || Ze(), Qe(fe), null === Se || void 0 === Se || Se())
+      const Fr = (0, pr.useRef)(!1);
+      return (0, yr.f)(lr, {
+        adjust: rr => {
+          if (gr) return;
+          const pr = null !== jr && void 0 !== jr ? jr : Math.max(Cr, Math.round((Kr - tr) / 20 / Cr) * Cr),
+            sr = ur(Lr + rr * pr * (Sr ? -1 : 1));
+          sr !== Lr && (null === wr || void 0 === wr || wr(), br(sr), null === xr || void 0 === xr || xr())
         },
-        setFraction: ee => {
-          if (Ie) return;
-          const Be = ne(Pe + (ge ? 1 - ee : ee) * (Ee - Pe));
-          Be !== Me && (we.current || (we.current = !0, null === Ze || void 0 === Ze || Ze()), Qe(Be))
+        setFraction: rr => {
+          if (gr) return;
+          const pr = ur(tr + (Sr ? 1 - rr : rr) * (Kr - tr));
+          pr !== Lr && (Fr.current || (Fr.current = !0, null === wr || void 0 === wr || wr()), br(pr))
         },
         endDrag: () => {
-          we.current && (we.current = !1, null === Se || void 0 === Se || Se())
+          Fr.current && (Fr.current = !1, null === xr || void 0 === xr || xr())
         }
-      }), (0, ie.jsx)("div", {
-        ref: De,
+      }), (0, qr.jsx)("div", {
+        ref: cr,
         style: {
           display: "contents"
         },
-        children: (0, ie.jsx)(fe.c, {
-          ref: ae,
-          value: Me,
-          min: Pe,
-          max: Ee,
-          step: Ne,
-          onChange: (ee, Me) => {
-            if ("keydown" !== Me.type) {
-              if ("mousemove" === Me.type && 0 === Me.buttons) return void ae.current.handleEnd();
-              if (ae.current.state.limit <= 0) return
+        children: (0, qr.jsx)(sr.b, {
+          ref: Er,
+          value: Lr,
+          min: tr,
+          max: Kr,
+          step: Cr,
+          onChange: (rr, Lr) => {
+            if ("keydown" !== Lr.type) {
+              if ("mousemove" === Lr.type && 0 === Lr.buttons) return void Er.current.handleEnd();
+              if (Er.current.state.limit <= 0) return
             }
-            Qe(ne(ee))
+            br(ur(rr))
           },
-          orientation: Fe,
-          reverse: ge,
-          tooltip: Ke,
-          labels: de,
-          handleLabel: me,
-          format: ue,
+          orientation: kr,
+          reverse: Sr,
+          tooltip: Nr,
+          labels: Br,
+          handleLabel: ar,
+          format: vr,
           onChangeStart: () => {
-            null === Ze || void 0 === Ze || Ze(), null === Ue || void 0 === Ue || Ue(!0)
+            null === wr || void 0 === wr || wr(), null === Rr || void 0 === Rr || Rr(!0)
           },
           onChangeComplete: () => {
-            oe.current()
+            Yr.current()
           }
         })
       })
     }
-    async function Ze() {
-      const ee = Ue.NotificationProvider.showPromptPopup({
+    async function wr() {
+      const rr = Rr.NotificationProvider.showPromptPopup({
         title: "settingsMenu:reloadPagePopupTitle",
         subtitle: "settingsMenu:reloadPagePopupSubtitle",
         confirmText: "settingsMenu:reloadPagePopupConfirm",
@@ -508,75 +508,75 @@ export const modules = {
         cancelText: "general:cancel",
         cancelTooltip: ""
       });
-      !0 === await ee.getResult() && (0, Ke.reloadBloxd)()
+      !0 === await rr.getResult() && (0, Nr.reloadBloxd)()
     }
 
-    function Se(ee) {
+    function xr(rr) {
       let {
-        label: Me,
-        options: Pe,
-        value: Be,
-        onChange: fe,
-        circleInfoText: Ee
-      } = ee;
-      return (0, ie.jsxs)("div", {
+        label: Lr,
+        options: tr,
+        value: pr,
+        onChange: sr,
+        circleInfoText: Kr
+      } = rr;
+      return (0, qr.jsxs)("div", {
         className: "SettingBox SegmentedSettingRow",
-        children: [(0, ie.jsxs)("div", {
+        children: [(0, qr.jsxs)("div", {
           className: "SliderText",
-          children: [Me, Ee && (0, ie.jsx)(Ne.d, {
+          children: [Lr, Kr && (0, qr.jsx)(Cr.e, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: Ee
+            hoverInfo: Kr
           })]
-        }), (0, ie.jsx)(Qe.d, {
-          ariaLabel: Me,
-          options: Pe,
-          value: Be,
-          onChange: fe
+        }), (0, qr.jsx)(br.b, {
+          ariaLabel: Lr,
+          options: tr,
+          value: pr,
+          onChange: sr
         })]
       })
     }
   },
-  6157: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Oe,
-      g: () => Re
+  6253: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => er,
+      g: () => Zr
     });
-    var Be = Pe(4603),
-      fe = Pe(2535),
-      Ee = Pe(59),
-      Ne = Pe(1251),
-      Qe = Pe.n(Ne),
-      Fe = Pe(1576),
-      ge = Pe(4601),
-      Ue = Pe(1605),
-      Ke = Pe(6159),
-      ke = Pe(6195),
-      ie = Pe(696),
-      de = Pe(6211),
-      me = Pe(1456);
+    var pr = tr(4715),
+      sr = tr(2531),
+      Kr = tr(72),
+      Cr = tr(1218),
+      br = tr.n(Cr),
+      kr = tr(1548),
+      Sr = tr(4712),
+      Rr = tr(1583),
+      Nr = tr(6259),
+      yr = tr(6293),
+      qr = tr(693),
+      Br = tr(6307),
+      ar = tr(1423);
 
-    function Oe(ee) {
-      var Me;
+    function er(rr) {
+      var Lr;
       let {
-        setApplySettingsCallback: Pe
-      } = ee;
-      const [, Ne] = (0, Ee.useReducer)((ee => ee + 1), 0), Qe = (0, Ee.useRef)(!1), Fe = (0, Ee.useRef)(null);
+        setApplySettingsCallback: tr
+      } = rr;
+      const [, Cr] = (0, Kr.useReducer)((rr => rr + 1), 0), br = (0, Kr.useRef)(!1), kr = (0, Kr.useRef)(null);
 
-      function Oe(ee, Me) {
-        ge.e.setFromJson(ee, "player");
-        const Be = ge.e.saveTexturePack();
-        if (ie.E) {
-          const ee = ge.e.toJson();
-          Be.then((Me => {
-            Me && (0, de.d)(ee)
+      function er(rr, Lr) {
+        Sr.c.setFromJson(rr, "player");
+        const pr = Sr.c.saveTexturePack();
+        if (qr.E) {
+          const rr = Sr.c.toJson();
+          pr.then((Lr => {
+            Lr && (0, Br.e)(rr)
           }))
-        } else Qe.current ||= Me, Fe.current !== ge.e.getId() || ge.e.getId() === fe.o.CUSTOM && Qe.current ? Pe((() => Ke.k)) : Pe(null);
-        Ne()
+        } else br.current ||= Lr, kr.current !== Sr.c.getId() || Sr.c.getId() === sr.n.CUSTOM && br.current ? tr((() => Nr.i)) : tr(null);
+        Cr()
       }
-      async function ue(ee) {
-        if (ge.e.getId() !== ee.metaData.id) {
-          if (ge.e.getId() === fe.o.CUSTOM && ge.e.getFromFolderName()) {
-            const ee = Ue.NotificationProvider.showPromptPopup({
+      async function vr(rr) {
+        if (Sr.c.getId() !== rr.metaData.id) {
+          if (Sr.c.getId() === sr.n.CUSTOM && Sr.c.getFromFolderName()) {
+            const rr = Rr.NotificationProvider.showPromptPopup({
               title: "settingsMenu:loseChangesTitle",
               subtitle: "settingsMenu:loseChangesSubtitle",
               confirmText: "general:continue",
@@ -585,29 +585,29 @@ export const modules = {
               cancelText: "general:cancel",
               cancelTooltip: ""
             });
-            if (!0 !== await ee.getResult()) return
+            if (!0 !== await rr.getResult()) return
           }
-          Oe(ee, !1)
+          er(rr, !1)
         }
-      }(0, Ee.useEffect)((() => {
-        Fe.current = ge.e.getId()
+      }(0, Kr.useEffect)((() => {
+        kr.current = Sr.c.getId()
       }), []);
-      const Ze = Be.d,
-        Se = [Ze, ...Object.values(fe.o).filter((ee => ee !== Ze))];
-      return (0, me.jsx)(me.Fragment, {
-        children: (0, me.jsxs)("div", {
+      const wr = pr.c,
+        xr = [wr, ...Object.values(sr.n).filter((rr => rr !== wr))];
+      return (0, ar.jsx)(ar.Fragment, {
+        children: (0, ar.jsxs)("div", {
           className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, me.jsx)("div", {
+          children: [(0, ar.jsx)("div", {
             className: "TexturePackList",
-            children: Se.map((ee => (0, me.jsx)(Re, {
-              id: ee,
-              isSelected: ee === ge.e.getId(),
-              setSelected: ue
-            }, ee)))
-          }), ge.e.getId() === fe.o.CUSTOM && (0, me.jsx)(ke.b, {
-            folderName: null !== (Me = ge.e.getFromFolderName()) && void 0 !== Me ? Me : null,
-            onTexturePackUpdated: function(ee) {
-              Oe(ee, !0)
+            children: xr.map((rr => (0, ar.jsx)(Zr, {
+              id: rr,
+              isSelected: rr === Sr.c.getId(),
+              setSelected: vr
+            }, rr)))
+          }), Sr.c.getId() === sr.n.CUSTOM && (0, ar.jsx)(yr.e, {
+            folderName: null !== (Lr = Sr.c.getFromFolderName()) && void 0 !== Lr ? Lr : null,
+            onTexturePackUpdated: function(rr) {
+              er(rr, !0)
             },
             packOwner: "player"
           })]
@@ -615,192 +615,192 @@ export const modules = {
       })
     }
 
-    function Re(ee) {
+    function Zr(rr) {
       let {
-        id: Me,
-        isSelected: Pe,
-        setSelected: Ne,
-        disabled: ge = !1
-      } = ee;
-      const [Ue, Ke] = (0, Ee.useState)(!0), [ke, ie] = (0, Ee.useState)(""), [de, Oe] = (0, Ee.useState)(""), [Re, ue] = (0, Ee.useState)(""), Ze = (0, Ee.useRef)({});
-      return (0, Ee.useEffect)((() => {
-        (0, Be.m)(Me).then((ee => {
-          var Me;
-          ee && (Ze.current = ee, Ke(!1), ie(Ze.current.metaData.name), Oe(Ze.current.metaData.author), ue(null !== (Me = Ze.current.metaData.previewImage) && void 0 !== Me ? Me : ""))
-        })).catch((ee => {
-          console.warn(`Failed to fetch texture pack ${Me}`, ee)
+        id: Lr,
+        isSelected: tr,
+        setSelected: Cr,
+        disabled: Sr = !1
+      } = rr;
+      const [Rr, Nr] = (0, Kr.useState)(!0), [yr, qr] = (0, Kr.useState)(""), [Br, er] = (0, Kr.useState)(""), [Zr, vr] = (0, Kr.useState)(""), wr = (0, Kr.useRef)({});
+      return (0, Kr.useEffect)((() => {
+        (0, pr.n)(Lr).then((rr => {
+          var Lr;
+          rr && (wr.current = rr, Nr(!1), qr(wr.current.metaData.name), er(wr.current.metaData.author), vr(null !== (Lr = wr.current.metaData.previewImage) && void 0 !== Lr ? Lr : ""))
+        })).catch((rr => {
+          console.warn(`Failed to fetch texture pack ${Lr}`, rr)
         }))
-      }), [Me]), (0, me.jsxs)("div", {
+      }), [Lr]), (0, ar.jsxs)("div", {
         "data-pad-focusable": !0,
-        "aria-disabled": ge || void 0,
-        className: Qe()("TexturePack", {
-          Selected: Pe,
-          Custom: Me === fe.o.CUSTOM,
-          Disabled: ge
+        "aria-disabled": Sr || void 0,
+        className: br()("TexturePack", {
+          Selected: tr,
+          Custom: Lr === sr.n.CUSTOM,
+          Disabled: Sr
         }),
         onClick: () => {
-          Ue || ge || Ne(Ze.current)
+          Rr || Sr || Cr(wr.current)
         },
-        children: [(0, me.jsx)("div", {
+        children: [(0, ar.jsx)("div", {
           className: "TexturePackBg",
           style: {
-            backgroundImage: Re ? `url(${Re})` : void 0
+            backgroundImage: Zr ? `url(${Zr})` : void 0
           }
-        }), Ue && (0, me.jsx)("div", {
+        }), Rr && (0, ar.jsx)("div", {
           className: "TexturePackName",
-          children: (0, me.jsx)(Fe.d, {})
-        }), !Ue && ke && (0, me.jsx)("div", {
+          children: (0, ar.jsx)(kr.e, {})
+        }), !Rr && yr && (0, ar.jsx)("div", {
           className: "TexturePackName",
-          children: ke
-        }), !Ue && de && (0, me.jsx)("div", {
+          children: yr
+        }), !Rr && Br && (0, ar.jsx)("div", {
           className: "TexturePackAuthor",
-          children: de
+          children: Br
         })]
       })
     }
   },
-  6197: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Qe,
-      c: () => Ne,
-      d: () => Ee
+  6299: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => br,
+      h: () => Cr,
+      i: () => Kr
     });
-    var Be = Pe(4060);
-    const fe = [ee => ee.strict ? "strict" : "nonStrict", ee => ee.program];
+    var pr = tr(4163);
+    const sr = [rr => rr.strict ? "strict" : "nonStrict", rr => rr.program];
 
-    function Ee(ee, Me) {
-      let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const Be = {};
-      for (const fe in Pe) Be[fe] = `\0${fe}\0`;
-      return ee(Me, Be).replace(/\0(\w+)\0/g, ((ee, Me) => Pe[Me]))
+    function Kr(rr, Lr) {
+      let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const pr = {};
+      for (const sr in tr) pr[sr] = `\0${sr}\0`;
+      return rr(Lr, pr).replace(/\0(\w+)\0/g, ((rr, Lr) => tr[Lr]))
     }
 
-    function Ne(ee) {
-      return null === ee.file ? null : ee.line > 0 ? `${ee.file}:${ee.line}` : ee.file
+    function Cr(rr) {
+      return null === rr.file ? null : rr.line > 0 ? `${rr.file}:${rr.line}` : rr.file
     }
 
-    function Qe(ee) {
-      const Me = new Map(ee.map((ee => [Fe(ee).join("."), ee])));
-      if (0 === Me.size) return [];
-      const Pe = Ue([...Me.values()]);
-      return 0 === Pe[0].length ? [] : Pe
+    function br(rr) {
+      const Lr = new Map(rr.map((rr => [kr(rr).join("."), rr])));
+      if (0 === Lr.size) return [];
+      const tr = Rr([...Lr.values()]);
+      return 0 === tr[0].length ? [] : tr
     }
 
-    function Fe(ee) {
-      return fe.map((Me => Me(ee)))
+    function kr(rr) {
+      return sr.map((Lr => Lr(rr)))
     }
-    const ge = fe.map((ee => new Set(Be.e.map(ee)).size));
+    const Sr = sr.map((rr => new Set(pr.h.map(rr)).size));
 
-    function Ue(ee) {
-      const Me = fe.map((Me => new Set(ee.map(Me)))),
-        Pe = Me.reduce(((ee, Me) => ee * Me.size), 1),
-        Be = Me.every(((ee, Me) => 1 === ee.size || ee.size === ge[Me]));
-      if (Pe === ee.length && Be) return [fe.filter(((ee, Pe) => 1 === Me[Pe].size)).map((Me => Me(ee[0])))];
-      let Ee = null;
-      for (let Ne = 0; Ne < fe.length; Ne++) {
-        if (1 === Me[Ne].size) continue;
-        const Pe = Ke(ee, fe[Ne]).flatMap(Ue);
-        (null === Ee || Pe.length < Ee.length) && (Ee = Pe)
+    function Rr(rr) {
+      const Lr = sr.map((Lr => new Set(rr.map(Lr)))),
+        tr = Lr.reduce(((rr, Lr) => rr * Lr.size), 1),
+        pr = Lr.every(((rr, Lr) => 1 === rr.size || rr.size === Sr[Lr]));
+      if (tr === rr.length && pr) return [sr.filter(((rr, tr) => 1 === Lr[tr].size)).map((Lr => Lr(rr[0])))];
+      let Kr = null;
+      for (let Cr = 0; Cr < sr.length; Cr++) {
+        if (1 === Lr[Cr].size) continue;
+        const tr = Nr(rr, sr[Cr]).flatMap(Rr);
+        (null === Kr || tr.length < Kr.length) && (Kr = tr)
       }
-      return Ee
+      return Kr
     }
 
-    function Ke(ee, Me) {
-      const Pe = new Map;
-      for (const fe of ee) {
-        var Be;
-        const ee = Me(fe);
-        Pe.set(ee, [...null !== (Be = Pe.get(ee)) && void 0 !== Be ? Be : [], fe])
+    function Nr(rr, Lr) {
+      const tr = new Map;
+      for (const sr of rr) {
+        var pr;
+        const rr = Lr(sr);
+        tr.set(rr, [...null !== (pr = tr.get(rr)) && void 0 !== pr ? pr : [], sr])
       }
-      return [...Pe.values()]
+      return [...tr.values()]
     }
   },
-  6189: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => Ee,
-      g: () => Ne
+  6289: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Kr,
+      f: () => Cr
     });
-    var Be = Pe(59);
-    const fe = new WeakMap,
-      Ee = ee => {
-        var Me;
-        const Pe = ee.closest("[data-pad-slider]");
-        return Pe && null !== (Me = fe.get(Pe)) && void 0 !== Me ? Me : null
+    var pr = tr(72);
+    const sr = new WeakMap,
+      Kr = rr => {
+        var Lr;
+        const tr = rr.closest("[data-pad-slider]");
+        return tr && null !== (Lr = sr.get(tr)) && void 0 !== Lr ? Lr : null
       },
-      Ne = (ee, Me) => {
-        const Pe = (0, Be.useRef)(Me);
-        Pe.current = Me, (0, Be.useEffect)((() => {
-          if (ee.current) return ((ee, Me) => (fe.set(ee, Me), () => {
-            fe.get(ee) === Me && fe.delete(ee)
-          }))(ee.current, {
-            adjust: ee => {
-              Pe.current.adjust(ee)
+      Cr = (rr, Lr) => {
+        const tr = (0, pr.useRef)(Lr);
+        tr.current = Lr, (0, pr.useEffect)((() => {
+          if (rr.current) return ((rr, Lr) => (sr.set(rr, Lr), () => {
+            sr.get(rr) === Lr && sr.delete(rr)
+          }))(rr.current, {
+            adjust: rr => {
+              tr.current.adjust(rr)
             },
-            setFraction: ee => {
-              Pe.current.setFraction(ee)
+            setFraction: rr => {
+              tr.current.setFraction(rr)
             },
             endDrag: () => {
-              Pe.current.endDrag()
+              tr.current.endDrag()
             }
           })
-        }), [ee])
+        }), [rr])
       }
   },
-  6220: (ee, Me, Pe) => {
-    function Be(ee, Me) {
-      return Ne(ee, Me)
+  6316: (rr, Lr, tr) => {
+    function pr(rr, Lr) {
+      return Cr(rr, Lr)
     }
 
-    function fe(ee, Me) {
-      return Ne(Ee(ee), Ee(Me))
+    function sr(rr, Lr) {
+      return Cr(Kr(rr), Kr(Lr))
     }
 
-    function Ee(ee) {
-      var Me, Pe, Be, fe, Ee;
+    function Kr(rr) {
+      var Lr, tr, pr, sr, Kr;
       return {
-        textureOverrides: null !== (Me = ee.textureOverrides) && void 0 !== Me ? Me : {},
-        modelOverrides: null !== (Pe = ee.modelOverrides) && void 0 !== Pe ? Pe : {},
-        skyBoxes: null !== (Be = ee.skyBoxes) && void 0 !== Be ? Be : {},
-        customCss: null !== (fe = ee.customCss) && void 0 !== fe ? fe : {
+        textureOverrides: null !== (Lr = rr.textureOverrides) && void 0 !== Lr ? Lr : {},
+        modelOverrides: null !== (tr = rr.modelOverrides) && void 0 !== tr ? tr : {},
+        skyBoxes: null !== (pr = rr.skyBoxes) && void 0 !== pr ? pr : {},
+        customCss: null !== (sr = rr.customCss) && void 0 !== sr ? sr : {
           fontFaces: [],
           classStyles: {}
         },
-        animations: null !== (Ee = ee.animations) && void 0 !== Ee ? Ee : {}
+        animations: null !== (Kr = rr.animations) && void 0 !== Kr ? Kr : {}
       }
     }
 
-    function Ne(ee, Me) {
-      if (ee === Me) return !0;
-      if ("object" !== typeof ee || "object" !== typeof Me || null === ee || null === Me || Array.isArray(ee) !== Array.isArray(Me)) return !1;
-      const Pe = ee,
-        Be = Me,
-        fe = Object.keys(Pe);
-      return fe.length === Object.keys(Be).length && fe.every((ee => Object.prototype.hasOwnProperty.call(Be, ee) && Ne(Pe[ee], Be[ee])))
+    function Cr(rr, Lr) {
+      if (rr === Lr) return !0;
+      if ("object" !== typeof rr || "object" !== typeof Lr || null === rr || null === Lr || Array.isArray(rr) !== Array.isArray(Lr)) return !1;
+      const tr = rr,
+        pr = Lr,
+        sr = Object.keys(tr);
+      return sr.length === Object.keys(pr).length && sr.every((rr => Object.prototype.hasOwnProperty.call(pr, rr) && Cr(tr[rr], pr[rr])))
     }
-    Pe.d(Me, {
-      d: () => fe,
-      e: () => Be
+    tr.d(Lr, {
+      b: () => sr,
+      c: () => pr
     })
   },
-  6211: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Ne,
-      g: () => Qe
+  6307: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => Cr,
+      i: () => br
     });
-    var Be = Pe(2535),
-      fe = Pe(6220);
-    let Ee = null;
+    var pr = tr(2531),
+      sr = tr(6316);
+    let Kr = null;
 
-    function Ne(ee) {
-      Ee = {
-        pack: ee.metaData.id === Be.b ? null : ee
+    function Cr(rr) {
+      Kr = {
+        pack: rr.metaData.id === pr.e ? null : rr
       }
     }
 
-    function Qe(ee) {
-      return !(null === Ee || !(0, fe.e)(Ee.pack, ee)) && (Ee = null, !0)
+    function br(rr) {
+      return !(null === Kr || !(0, sr.c)(Kr.pack, rr)) && (Kr = null, !0)
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

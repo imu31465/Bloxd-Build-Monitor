@@ -1,250 +1,250 @@
 export const id = 179;
 export const ids = [179];
 export const modules = {
-  9289: (ee, Me) => {
-    var Pe = "trophy",
-      Be = [127942],
-      fe = "f091",
-      Ee = "M144.3 0l224 0c26.5 0 48.1 21.8 47.1 48.2-.2 5.3-.4 10.6-.7 15.8l49.6 0c26.1 0 49.1 21.6 47.1 49.8-7.5 103.7-60.5 160.7-118 190.5-15.8 8.2-31.9 14.3-47.2 18.8-20.2 28.6-41.2 43.7-57.9 51.8l0 73.1 64 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-192 0c-17.7 0-32-14.3-32-32s14.3-32 32-32l64 0 0-73.1c-16-7.7-35.9-22-55.3-48.3-18.4-4.8-38.4-12.1-57.9-23.1-54.1-30.3-102.9-87.4-109.9-189.9-1.9-28.1 21-49.7 47.1-49.7l49.6 0c-.3-5.2-.5-10.4-.7-15.8-1-26.5 20.6-48.2 47.1-48.2zM101.5 112l-52.4 0c6.2 84.7 45.1 127.1 85.2 149.6-14.4-37.3-26.3-86-32.8-149.6zM380 256.8c40.5-23.8 77.1-66.1 83.3-144.8L411 112c-6.2 60.9-17.4 108.2-31 144.8z";
-    Me.c = {
+  9279: (rr, Lr) => {
+    var tr = "trophy",
+      pr = [127942],
+      sr = "f091",
+      Kr = "M144.3 0l224 0c26.5 0 48.1 21.8 47.1 48.2-.2 5.3-.4 10.6-.7 15.8l49.6 0c26.1 0 49.1 21.6 47.1 49.8-7.5 103.7-60.5 160.7-118 190.5-15.8 8.2-31.9 14.3-47.2 18.8-20.2 28.6-41.2 43.7-57.9 51.8l0 73.1 64 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-192 0c-17.7 0-32-14.3-32-32s14.3-32 32-32l64 0 0-73.1c-16-7.7-35.9-22-55.3-48.3-18.4-4.8-38.4-12.1-57.9-23.1-54.1-30.3-102.9-87.4-109.9-189.9-1.9-28.1 21-49.7 47.1-49.7l49.6 0c-.3-5.2-.5-10.4-.7-15.8-1-26.5 20.6-48.2 47.1-48.2zM101.5 112l-52.4 0c6.2 84.7 45.1 127.1 85.2 149.6-14.4-37.3-26.3-86-32.8-149.6zM380 256.8c40.5-23.8 77.1-66.1 83.3-144.8L411 112c-6.2 60.9-17.4 108.2-31 144.8z";
+    Lr.c = {
       prefix: "fas",
-      iconName: Pe,
-      icon: [512, 512, Be, fe, Ee]
-    }, Me.f = Me.c
+      iconName: tr,
+      icon: [512, 512, pr, sr, Kr]
+    }, Lr.d = Lr.c
   },
-  42345: (ee, Me, Pe) => {
-    ee.exports = fe;
-    var Be = Pe(359);
+  42157: (rr, Lr, tr) => {
+    rr.exports = sr;
+    var pr = tr(397);
 
-    function fe(ee, Me) {
-      if (!(this instanceof fe)) return new fe(ee, Me);
-      var Pe = Be.create();
-      Be.add(Pe, ee, Me), this.base = Be.min(Be.create(), ee, Pe), this.vec = Be.clone(Me), this.max = Be.max(Be.create(), ee, Pe), this.mag = Be.length(this.vec)
+    function sr(rr, Lr) {
+      if (!(this instanceof sr)) return new sr(rr, Lr);
+      var tr = pr.create();
+      pr.add(tr, rr, Lr), this.base = pr.min(pr.create(), rr, tr), this.vec = pr.clone(Lr), this.max = pr.max(pr.create(), rr, tr), this.mag = pr.length(this.vec)
     }
-    var Ee = fe.prototype;
-    Ee.width = function() {
+    var Kr = sr.prototype;
+    Kr.width = function() {
       return this.vec[0]
-    }, Ee.height = function() {
+    }, Kr.height = function() {
       return this.vec[1]
-    }, Ee.depth = function() {
+    }, Kr.depth = function() {
       return this.vec[2]
-    }, Ee.x0 = function() {
+    }, Kr.x0 = function() {
       return this.base[0]
-    }, Ee.y0 = function() {
+    }, Kr.y0 = function() {
       return this.base[1]
-    }, Ee.z0 = function() {
+    }, Kr.z0 = function() {
       return this.base[2]
-    }, Ee.x1 = function() {
+    }, Kr.x1 = function() {
       return this.max[0]
-    }, Ee.y1 = function() {
+    }, Kr.y1 = function() {
       return this.max[1]
-    }, Ee.z1 = function() {
+    }, Kr.z1 = function() {
       return this.max[2]
-    }, Ee.translate = function(ee) {
-      return Be.add(this.max, this.max, ee), Be.add(this.base, this.base, ee), this
-    }, Ee.setPosition = function(ee) {
-      return Be.add(this.max, ee, this.vec), Be.copy(this.base, ee), this
-    }, Ee.expand = function(ee) {
-      var Me = Be.create(),
-        Pe = Be.create();
-      return Be.max(Me, ee.max, this.max), Be.min(Pe, ee.base, this.base), Be.subtract(Me, Me, Pe), new fe(Pe, Me)
-    }, Ee.intersects = function(ee) {
-      return !(ee.base[0] > this.max[0]) && (!(ee.base[1] > this.max[1]) && (!(ee.base[2] > this.max[2]) && (!(ee.max[0] < this.base[0]) && (!(ee.max[1] < this.base[1]) && !(ee.max[2] < this.base[2])))))
-    }, Ee.touches = function(ee) {
-      var Me = this.union(ee);
-      return null !== Me && (0 == Me.width() || 0 == Me.height() || 0 == Me.depth())
-    }, Ee.union = function(ee) {
-      if (!this.intersects(ee)) return null;
-      var Me = Math.max(ee.base[0], this.base[0]),
-        Pe = Math.max(ee.base[1], this.base[1]),
-        Be = Math.max(ee.base[2], this.base[2]);
-      return new fe([Me, Pe, Be], [Math.min(ee.max[0], this.max[0]) - Me, Math.min(ee.max[1], this.max[1]) - Pe, Math.min(ee.max[2], this.max[2]) - Be])
+    }, Kr.translate = function(rr) {
+      return pr.add(this.max, this.max, rr), pr.add(this.base, this.base, rr), this
+    }, Kr.setPosition = function(rr) {
+      return pr.add(this.max, rr, this.vec), pr.copy(this.base, rr), this
+    }, Kr.expand = function(rr) {
+      var Lr = pr.create(),
+        tr = pr.create();
+      return pr.max(Lr, rr.max, this.max), pr.min(tr, rr.base, this.base), pr.subtract(Lr, Lr, tr), new sr(tr, Lr)
+    }, Kr.intersects = function(rr) {
+      return !(rr.base[0] > this.max[0]) && (!(rr.base[1] > this.max[1]) && (!(rr.base[2] > this.max[2]) && (!(rr.max[0] < this.base[0]) && (!(rr.max[1] < this.base[1]) && !(rr.max[2] < this.base[2])))))
+    }, Kr.touches = function(rr) {
+      var Lr = this.union(rr);
+      return null !== Lr && (0 == Lr.width() || 0 == Lr.height() || 0 == Lr.depth())
+    }, Kr.union = function(rr) {
+      if (!this.intersects(rr)) return null;
+      var Lr = Math.max(rr.base[0], this.base[0]),
+        tr = Math.max(rr.base[1], this.base[1]),
+        pr = Math.max(rr.base[2], this.base[2]);
+      return new sr([Lr, tr, pr], [Math.min(rr.max[0], this.max[0]) - Lr, Math.min(rr.max[1], this.max[1]) - tr, Math.min(rr.max[2], this.max[2]) - pr])
     }
   },
-  42342: ee => {
-    ee.exports = function(ee, Me, Pe, Be, fe, Ee) {
-      var Ne = +Me[0],
-        Qe = +Me[1],
-        Fe = +Me[2],
-        ge = +Pe[0],
-        Ue = +Pe[1],
-        Ke = +Pe[2],
-        ke = Math.sqrt(ge * ge + Ue * Ue + Ke * Ke);
-      if (0 === ke) throw new Error("Can't raycast along a zero vector");
-      return function(ee, Me, Pe, Be, fe, Ee, Ne, Qe, Fe, ge) {
-        for (var Ue = 0, Ke = Math.floor, ke = 0 | Ke(Me), ie = 0 | Ke(Pe), de = 0 | Ke(Be), me = fe > 0 ? 1 : -1, Oe = Ee > 0 ? 1 : -1, Re = Ne > 0 ? 1 : -1, ue = Math.abs(1 / fe), Ze = Math.abs(1 / Ee), Se = Math.abs(1 / Ne), re = ue < 1 / 0 ? ue * (me > 0 ? ke + 1 - Me : Me - ke) : 1 / 0, Ie = Ze < 1 / 0 ? Ze * (Oe > 0 ? ie + 1 - Pe : Pe - ie) : 1 / 0, De = Se < 1 / 0 ? Se * (Re > 0 ? de + 1 - Be : Be - de) : 1 / 0, be = -1; Ue <= Qe;) {
-          var ve = ee(ke, ie, de);
-          if (ve) return Fe && (Fe[0] = Me + Ue * fe, Fe[1] = Pe + Ue * Ee, Fe[2] = Be + Ue * Ne), ge && (ge[0] = ge[1] = ge[2] = 0, 0 === be && (ge[0] = -me), 1 === be && (ge[1] = -Oe), 2 === be && (ge[2] = -Re)), ve;
-          re < Ie ? re < De ? (ke += me, Ue = re, re += ue, be = 0) : (de += Re, Ue = De, De += Se, be = 2) : Ie < De ? (ie += Oe, Ue = Ie, Ie += Ze, be = 1) : (de += Re, Ue = De, De += Se, be = 2)
+  42149: rr => {
+    rr.exports = function(rr, Lr, tr, pr, sr, Kr) {
+      var Cr = +Lr[0],
+        br = +Lr[1],
+        kr = +Lr[2],
+        Sr = +tr[0],
+        Rr = +tr[1],
+        Nr = +tr[2],
+        yr = Math.sqrt(Sr * Sr + Rr * Rr + Nr * Nr);
+      if (0 === yr) throw new Error("Can't raycast along a zero vector");
+      return function(rr, Lr, tr, pr, sr, Kr, Cr, br, kr, Sr) {
+        for (var Rr = 0, Nr = Math.floor, yr = 0 | Nr(Lr), qr = 0 | Nr(tr), Br = 0 | Nr(pr), ar = sr > 0 ? 1 : -1, er = Kr > 0 ? 1 : -1, Zr = Cr > 0 ? 1 : -1, vr = Math.abs(1 / sr), wr = Math.abs(1 / Kr), xr = Math.abs(1 / Cr), jr = vr < 1 / 0 ? vr * (ar > 0 ? yr + 1 - Lr : Lr - yr) : 1 / 0, gr = wr < 1 / 0 ? wr * (er > 0 ? qr + 1 - tr : tr - qr) : 1 / 0, cr = xr < 1 / 0 ? xr * (Zr > 0 ? Br + 1 - pr : pr - Br) : 1 / 0, lr = -1; Rr <= br;) {
+          var fr = rr(yr, qr, Br);
+          if (fr) return kr && (kr[0] = Lr + Rr * sr, kr[1] = tr + Rr * Kr, kr[2] = pr + Rr * Cr), Sr && (Sr[0] = Sr[1] = Sr[2] = 0, 0 === lr && (Sr[0] = -ar), 1 === lr && (Sr[1] = -er), 2 === lr && (Sr[2] = -Zr)), fr;
+          jr < gr ? jr < cr ? (yr += ar, Rr = jr, jr += vr, lr = 0) : (Br += Zr, Rr = cr, cr += xr, lr = 2) : gr < cr ? (qr += er, Rr = gr, gr += wr, lr = 1) : (Br += Zr, Rr = cr, cr += xr, lr = 2)
         }
-        return Fe && (Fe[0] = Me + Ue * fe, Fe[1] = Pe + Ue * Ee, Fe[2] = Be + Ue * Ne), ge && (ge[0] = ge[1] = ge[2] = 0), 0
-      }(ee, Ne, Qe, Fe, ge /= ke, Ue /= ke, Ke /= ke, Be = "undefined" === typeof Be ? 64 : +Be, fe, Ee)
+        return kr && (kr[0] = Lr + Rr * sr, kr[1] = tr + Rr * Kr, kr[2] = pr + Rr * Cr), Sr && (Sr[0] = Sr[1] = Sr[2] = 0), 0
+      }(rr, Cr, br, kr, Sr /= yr, Rr /= yr, Nr /= yr, pr = "undefined" === typeof pr ? 64 : +pr, sr, Kr)
     }
   },
-  41687: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Qe,
-      d: () => Ee
+  41452: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => br,
+      h: () => Kr
     });
-    var Be = Pe(2977);
-    let fe = null;
+    var pr = tr(3034);
+    let sr = null;
 
-    function Ee(ee) {
-      return null !== fe && ee === fe
+    function Kr(rr) {
+      return null !== sr && rr === sr
     }
 
-    function Ne() {
-      this.U_ = !1, this.stopPropagation = !1, this.k_ = !1, this.disabled = !1
+    function Cr() {
+      this.Q_ = !1, this.stopPropagation = !1, this.U_ = !1, this.disabled = !1
     }
-    class Qe {
-      constructor(ee, Me) {
+    class br {
+      constructor(rr, Lr) {
         this.version = "0.7.0";
-        var Pe = Object.assign({}, new Ne, Me || {});
-        this.element = ee || document, this.U_ = !!Pe.U_, this.stopPropagation = !!Pe.stopPropagation, this.k_ = !!Pe.k_, this.disabled = !!Pe.disabled, this.filterEvents = (ee, Me) => !0, this.ignoreEvent = ee => !1, this.down = new Be.EventEmitter, this.up = new Be.EventEmitter, this.state = {}, this.i_ = {
+        var tr = Object.assign({}, new Cr, Lr || {});
+        this.element = rr || document, this.Q_ = !!tr.Q_, this.stopPropagation = !!tr.stopPropagation, this.U_ = !!tr.U_, this.disabled = !!tr.disabled, this.filterEvents = (rr, Lr) => !0, this.ignoreEvent = rr => !1, this.down = new pr.EventEmitter, this.up = new pr.EventEmitter, this.state = {}, this.K9 = {
           dx: 0,
           dy: 0,
-          RBe: 0,
-          uBe: 0,
-          ZBe: 0
+          Jpr: 0,
+          Wpr: 0,
+          Ppr: 0
         }, this.pressCount = {}, this.releaseCount = {}, this._keyBindmap = {}, this._keyStates = {}, this._bindPressCount = {}, this._touches = {
           lastX: 0,
           lastY: 0,
           currID: null
-        }, "loading" !== document.readyState ? ge(this) : document.addEventListener("DOMContentLoaded", (ee => {
-          ge(this)
+        }, "loading" !== document.readyState ? Sr(this) : document.addEventListener("DOMContentLoaded", (rr => {
+          Sr(this)
         }), {
           once: !0
         })
       }
-      bind(ee) {
-        for (var Me = arguments.length, Pe = new Array(Me > 1 ? Me - 1 : 0), Be = 1; Be < Me; Be++) Pe[Be - 1] = arguments[Be];
-        Pe.forEach((Me => {
-          var Pe = this._keyBindmap[Me] || [];
-          Pe.includes(ee) || (Pe.push(ee), this._keyBindmap[Me] = Pe)
-        })), this.state[ee] = !!this.state[ee], this.pressCount[ee] = this.pressCount[ee] || 0, this.releaseCount[ee] = this.releaseCount[ee] || 0
+      bind(rr) {
+        for (var Lr = arguments.length, tr = new Array(Lr > 1 ? Lr - 1 : 0), pr = 1; pr < Lr; pr++) tr[pr - 1] = arguments[pr];
+        tr.forEach((Lr => {
+          var tr = this._keyBindmap[Lr] || [];
+          tr.includes(rr) || (tr.push(rr), this._keyBindmap[Lr] = tr)
+        })), this.state[rr] = !!this.state[rr], this.pressCount[rr] = this.pressCount[rr] || 0, this.releaseCount[rr] = this.releaseCount[rr] || 0
       }
-      unbind(ee) {
-        for (var Me in this._keyBindmap) {
-          var Pe = this._keyBindmap[Me],
-            Be = Pe.indexOf(ee);
-          Be > -1 && Pe.splice(Be, 1)
+      unbind(rr) {
+        for (var Lr in this._keyBindmap) {
+          var tr = this._keyBindmap[Lr],
+            pr = tr.indexOf(rr);
+          pr > -1 && tr.splice(pr, 1)
         }
       }
       getBindings() {
-        var ee = {};
-        for (var Me in this._keyBindmap) {
-          this._keyBindmap[Me].forEach((Pe => {
-            ee[Pe] = ee[Pe] || [], ee[Pe].push(Me)
+        var rr = {};
+        for (var Lr in this._keyBindmap) {
+          this._keyBindmap[Lr].forEach((tr => {
+            rr[tr] = rr[tr] || [], rr[tr].push(Lr)
           }))
         }
-        return ee
+        return rr
       }
-      IK() {
-        Fe(this.i_), Fe(this.pressCount), Fe(this.releaseCount)
+      ON() {
+        kr(this.K9), kr(this.pressCount), kr(this.releaseCount)
       }
     }
 
-    function Fe(ee) {
-      for (var Me in ee) ee[Me] = 0
+    function kr(rr) {
+      for (var Lr in rr) rr[Lr] = 0
     }
 
-    function ge(ee) {
-      window.addEventListener("keydown", Oe.bind(null, ee, !0), !1), window.addEventListener("keyup", Oe.bind(null, ee, !1), !1);
-      var Me = {
+    function Sr(rr) {
+      window.addEventListener("keydown", er.bind(null, rr, !0), !1), window.addEventListener("keyup", er.bind(null, rr, !1), !1);
+      var Lr = {
         passive: !0
       };
-      ee.element.addEventListener("touchstart", ie.bind(void 0, ee), {
+      rr.element.addEventListener("touchstart", qr.bind(void 0, rr), {
         passive: !1
-      }), ee.element.addEventListener("touchend", me.bind(void 0, ee), Me), ee.element.addEventListener("mousedown", Re.bind(null, ee, !0), Me), window.document.addEventListener("mouseup", Re.bind(null, ee, !1), Me), ee.element.addEventListener("touchmove", ue.bind(null, ee), Me), ee.element.addEventListener("mousemove", ue.bind(null, ee), Me), window.PointerEvent, ee.element.addEventListener("wheel", Ze.bind(null, ee), Me), ee.element.addEventListener("contextmenu", Se.bind(null, ee), !1), window.addEventListener("blur", De.bind(null, ee), !1)
+      }), rr.element.addEventListener("touchend", ar.bind(void 0, rr), Lr), rr.element.addEventListener("mousedown", Zr.bind(null, rr, !0), Lr), window.document.addEventListener("mouseup", Zr.bind(null, rr, !1), Lr), rr.element.addEventListener("touchmove", vr.bind(null, rr), Lr), rr.element.addEventListener("mousemove", vr.bind(null, rr), Lr), window.PointerEvent, rr.element.addEventListener("wheel", wr.bind(null, rr), Lr), rr.element.addEventListener("contextmenu", xr.bind(null, rr), !1), window.addEventListener("blur", cr.bind(null, rr), !1)
     }
-    var Ue = 0,
-      Ke = 0,
-      ke = null;
+    var Rr = 0,
+      Nr = 0,
+      yr = null;
 
-    function ie(ee, Me) {
-      Me.preventDefault(), de(Me)
+    function qr(rr, Lr) {
+      Lr.preventDefault(), Br(Lr)
     }
 
-    function de(ee) {
-      let Me = !1;
-      for (let Pe = 0; Pe < ee.touches.length; ++Pe)
-        if (ee.touches[Pe].identifier === ke) {
-          Me = !0;
+    function Br(rr) {
+      let Lr = !1;
+      for (let tr = 0; tr < rr.touches.length; ++tr)
+        if (rr.touches[tr].identifier === yr) {
+          Lr = !0;
           break
-        } if (!Me) {
-        const Me = ee.changedTouches[0];
-        Ue = Me.clientX, Ke = Me.clientY, ke = Me.identifier
+        } if (!Lr) {
+        const Lr = rr.changedTouches[0];
+        Rr = Lr.clientX, Nr = Lr.clientY, yr = Lr.identifier
       }
     }
 
-    function me(ee, Me) {
-      for (var Pe = Me.changedTouches, Be = 0; Be < Pe.length; ++Be) Pe[Be].identifier === ke && (ke = null)
+    function ar(rr, Lr) {
+      for (var tr = Lr.changedTouches, pr = 0; pr < tr.length; ++pr) tr[pr].identifier === yr && (yr = null)
     }
 
-    function Oe(ee, Me, Pe) {
-      if (!ee.ignoreEvent(Pe)) try {
-        be(ee, Pe), Me && Pe.isTrusted && !Pe.repeat && ee._keyStates[Pe.code] && ve(ee, Pe.code)
+    function er(rr, Lr, tr) {
+      if (!rr.ignoreEvent(tr)) try {
+        lr(rr, tr), Lr && tr.isTrusted && !tr.repeat && rr._keyStates[tr.code] && fr(rr, tr.code)
       } finally {
-        ne(Pe.code, Me, ee, Pe)
+        ur(tr.code, Lr, rr, tr)
       }
     }
 
-    function Re(ee, Me, Pe) {
-      if (!ee.ignoreEvent(Pe)) try {
-        be(ee, Pe)
+    function Zr(rr, Lr, tr) {
+      if (!rr.ignoreEvent(tr)) try {
+        lr(rr, tr)
       } finally {
-        ! function(ee, Me, Pe) {
-          if ("pointerId" in Pe)
-            if (Me) {
-              if (null !== ee._touches.currID) return;
-              ee._touches.currID = Pe.pointerId
+        ! function(rr, Lr, tr) {
+          if ("pointerId" in tr)
+            if (Lr) {
+              if (null !== rr._touches.currID) return;
+              rr._touches.currID = tr.pointerId
             } else {
-              if (ee._touches.currID !== Pe.pointerId) return;
-              ee._touches.currID = null
-            } var Be = "button" in Pe ? Pe.button + 1 : 1;
-          ne("Mouse" + Be, Me, ee, Pe)
-        }(ee, Me, Pe)
+              if (rr._touches.currID !== tr.pointerId) return;
+              rr._touches.currID = null
+            } var pr = "button" in tr ? tr.button + 1 : 1;
+          ur("Mouse" + pr, Lr, rr, tr)
+        }(rr, Lr, tr)
       }
     }
 
-    function ue(ee, Me) {
-      var Pe = Me.movementX || Me.mozMovementX || 0,
-        Be = Me.movementY || Me.mozMovementY || 0;
-      if (Me.touches && 0 === (Pe | Be)) {
-        var fe = function(ee) {
-          de(ee);
-          for (let Me = 0; Me < ee.changedTouches.length; ++Me)
-            if (ee.changedTouches[Me].identifier == ke) {
-              const Pe = ee.changedTouches[Me],
-                Be = [Pe.clientX - Ue, Pe.clientY - Ke];
-              return Ue = Pe.clientX, Ke = Pe.clientY, Be
-            } return console.error(`Did not find touch id ${ke}`), [0, 0]
-        }(Me);
-        Pe = fe[0], Be = fe[1]
+    function vr(rr, Lr) {
+      var tr = Lr.movementX || Lr.mozMovementX || 0,
+        pr = Lr.movementY || Lr.mozMovementY || 0;
+      if (Lr.touches && 0 === (tr | pr)) {
+        var sr = function(rr) {
+          Br(rr);
+          for (let Lr = 0; Lr < rr.changedTouches.length; ++Lr)
+            if (rr.changedTouches[Lr].identifier == yr) {
+              const tr = rr.changedTouches[Lr],
+                pr = [tr.clientX - Rr, tr.clientY - Nr];
+              return Rr = tr.clientX, Nr = tr.clientY, pr
+            } return console.error(`Did not find touch id ${yr}`), [0, 0]
+        }(Lr);
+        tr = sr[0], pr = sr[1]
       }
-      ee.i_.dx += Pe, ee.i_.dy += Be
+      rr.K9.dx += tr, rr.K9.dy += pr
     }
 
-    function Ze(ee, Me) {
-      be(ee, Me);
-      var Pe = 1;
-      switch (Me.deltaMode) {
+    function wr(rr, Lr) {
+      lr(rr, Lr);
+      var tr = 1;
+      switch (Lr.deltaMode) {
         case 0:
-          Pe = 1;
+          tr = 1;
           break;
         case 1:
-          Pe = 12;
+          tr = 12;
           break;
         case 2:
-          Pe = ee.element.clientHeight || window.innerHeight
+          tr = rr.element.clientHeight || window.innerHeight
       }
-      ee.i_.RBe += (Me.deltaX || 0) * Pe, ee.i_.uBe += (Me.deltaY || 0) * Pe, ee.i_.ZBe += (Me.deltaZ || 0) * Pe
+      rr.K9.Jpr += (Lr.deltaX || 0) * tr, rr.K9.Wpr += (Lr.deltaY || 0) * tr, rr.K9.Ppr += (Lr.deltaZ || 0) * tr
     }
 
-    function Se(ee, Me) {
-      if (!ee.k_) return Me.preventDefault(), !1
+    function xr(rr, Lr) {
+      if (!rr.U_) return Lr.preventDefault(), !1
     }
-    var re = {
+    var jr = {
       AltLeft: "altKey",
       AltRight: "altKey",
       ControlLeft: "ctrlKey",
@@ -255,331 +255,331 @@ export const modules = {
       MetaRight: "metaKey"
     };
 
-    function Ie(ee, Me) {
-      return !!ee[re[Me]] || ("AltRight" === Me || "ControlLeft" === Me) && "function" === typeof ee.getModifierState && !0 === ee.getModifierState("AltGraph")
+    function gr(rr, Lr) {
+      return !!rr[jr[Lr]] || ("AltRight" === Lr || "ControlLeft" === Lr) && "function" === typeof rr.getModifierState && !0 === rr.getModifierState("AltGraph")
     }
 
-    function De(ee, Me) {
-      for (var Pe in ee._modifiersHeldThroughBlur = {}, re) ee._keyStates[Pe] && (ee._modifiersHeldThroughBlur[Pe] = !0);
-      Me && Me.isTrusted && function() {
+    function cr(rr, Lr) {
+      for (var tr in rr._modifiersHeldThroughBlur = {}, jr) rr._keyStates[tr] && (rr._modifiersHeldThroughBlur[tr] = !0);
+      Lr && Lr.isTrusted && function() {
         try {
           return window.self !== window.top
-        } catch (ee) {
+        } catch (rr) {
           return !0
         }
-      }() && (clearTimeout(ee._blurRelease), ee._blurRelease = setTimeout((function() {
+      }() && (clearTimeout(rr._blurRelease), rr._blurRelease = setTimeout((function() {
         if (!document.hasFocus())
-          for (var Me in ee._modifiersHeldThroughBlur = {}, ee._keyStates) ee._keyStates[Me] && !/^Mouse\d/.test(Me) && ve(ee, Me)
+          for (var Lr in rr._modifiersHeldThroughBlur = {}, rr._keyStates) rr._keyStates[Lr] && !/^Mouse\d/.test(Lr) && fr(rr, Lr)
       }), 0))
     }
 
-    function be(ee, Me) {
-      var Pe = ee._modifiersHeldThroughBlur;
-      if (Pe && Me.isTrusted && document.hasFocus())
-        for (var Be in Pe) delete Pe[Be], ee._keyStates[Be] && Be !== Me.code && (Ie(Me, Be) || ve(ee, Be))
+    function lr(rr, Lr) {
+      var tr = rr._modifiersHeldThroughBlur;
+      if (tr && Lr.isTrusted && document.hasFocus())
+        for (var pr in tr) delete tr[pr], rr._keyStates[pr] && pr !== Lr.code && (gr(Lr, pr) || fr(rr, pr))
     }
 
-    function ve(ee, Me) {
-      const Pe = {
-          code: Me,
+    function fr(rr, Lr) {
+      const tr = {
+          code: Lr,
           preventDefault: () => {},
           stopPropagation: () => {}
         },
-        Be = fe;
-      fe = Pe;
+        pr = sr;
+      sr = tr;
       try {
-        ne(Me, !1, ee, Pe)
+        ur(Lr, !1, rr, tr)
       } finally {
-        fe = Be
+        sr = pr
       }
     }
 
-    function ne(ee, Me, Pe, Be) {
-      var fe = Pe._keyBindmap[ee];
-      fe && (Ae(Pe._keyStates[ee], Me) && (Pe._keyStates[ee] = Me, fe.forEach((ee => {
-        (!Pe.filterEvents || Pe.filterEvents(Be, ee)) && function(ee, Me, Pe, Be) {
-          var fe = Me ? Pe.pressCount : Pe.releaseCount;
-          fe[ee] = (fe[ee] || 0) + 1;
-          var Ee = Pe._bindPressCount[ee] || 0;
-          (Ee += Me ? 1 : -1) < 0 && (Ee = 0);
-          Pe._bindPressCount[ee] = Ee;
-          var Ne = Pe.state[ee];
-          if (Ae(Ne, Ee)) {
-            Pe.state[ee] = Ee > 0;
-            var Qe = Me ? Pe.down : Pe.up;
-            Pe.disabled || Qe.emit(ee, Be)
+    function ur(rr, Lr, tr, pr) {
+      var sr = tr._keyBindmap[rr];
+      sr && (Hr(tr._keyStates[rr], Lr) && (tr._keyStates[rr] = Lr, sr.forEach((rr => {
+        (!tr.filterEvents || tr.filterEvents(pr, rr)) && function(rr, Lr, tr, pr) {
+          var sr = Lr ? tr.pressCount : tr.releaseCount;
+          sr[rr] = (sr[rr] || 0) + 1;
+          var Kr = tr._bindPressCount[rr] || 0;
+          (Kr += Lr ? 1 : -1) < 0 && (Kr = 0);
+          tr._bindPressCount[rr] = Kr;
+          var Cr = tr.state[rr];
+          if (Hr(Cr, Kr)) {
+            tr.state[rr] = Kr > 0;
+            var br = Lr ? tr.down : tr.up;
+            tr.disabled || br.emit(rr, pr)
           }
-        }(ee, Me, Pe, Be)
-      }))), "button" in Be || (Pe.U_ && !Be.defaultPrevented && Be.preventDefault(), Pe.stopPropagation && Be.stopPropagation()))
+        }(rr, Lr, tr, pr)
+      }))), "button" in pr || (tr.Q_ && !pr.defaultPrevented && pr.preventDefault(), tr.stopPropagation && pr.stopPropagation()))
     }
 
-    function Ae(ee, Me) {
-      return ee ? !Me : Me
+    function Hr(rr, Lr) {
+      return rr ? !Lr : Lr
     }
   },
-  42326: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Be
+  42138: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => pr
     });
-    class Be {
+    class pr {
       constructor() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-          Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 10;
-        this.vx = !1, this.Hx = !1, this.qO = 30, this.qT = 0, this.UH = 100, this.ER = !1, this.fullscreen = !1, this.JI = function(ee) {}, this.kH = function(ee, Me, Pe) {}, this.vK = function() {}, this.nS = function() {}, this.iH = function() {}, this.onFullscreenChanged = function() {}, this.onPointerLockError = function(ee) {}, this._data = new fe(Me),
-          function(ee) {
+        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+          Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 10;
+        this.cV = !1, this.lV = !1, this.LZ = 30, this.rV = 0, this.YV = 100, this.aZ = !1, this.fullscreen = !1, this.sH = function(rr) {}, this.JV = function(rr, Lr, tr) {}, this.MN = function() {}, this.vx = function() {}, this.oV = function() {}, this.onFullscreenChanged = function() {}, this.onPointerLockError = function(rr) {}, this._data = new sr(Lr),
+          function(rr) {
             if ("loading" === document.readyState) {
-              var Me = () => {
-                document.removeEventListener("readystatechange", Me), ee()
+              var Lr = () => {
+                document.removeEventListener("readystatechange", Lr), rr()
               };
-              document.addEventListener("readystatechange", Me)
-            } else setTimeout(ee, 0)
+              document.addEventListener("readystatechange", Lr)
+            } else setTimeout(rr, 0)
           }((() => {
-            ! function(ee) {
-              var Me = ee._data,
-                Pe = Me.nowObject.now();
-              Me.lastTickStarted = Pe, Me.lastFrameStarted = Pe, Me.lastRenderStarted = Pe, Me.frameCB = () => function(ee) {
-                var Me = ee._data;
-                requestAnimationFrame(Me.frameCB), Qe(ee);
-                var Pe = Me.nowObject.now(),
-                  Be = Pe - Me.lastFrameStarted;
-                if (Me.lastFrameStarted = Pe, ee.qT > 0) {
-                  Me.renderAccum += Be;
-                  var fe = 1e3 / ee.qT;
-                  if (Me.renderAccum < fe) return;
-                  Me.renderAccum -= fe, Me.renderAccum > fe && (Me.renderAccum = fe)
+            ! function(rr) {
+              var Lr = rr._data,
+                tr = Lr.nowObject.now();
+              Lr.lastTickStarted = tr, Lr.lastFrameStarted = tr, Lr.lastRenderStarted = tr, Lr.frameCB = () => function(rr) {
+                var Lr = rr._data;
+                requestAnimationFrame(Lr.frameCB), br(rr);
+                var tr = Lr.nowObject.now(),
+                  pr = tr - Lr.lastFrameStarted;
+                if (Lr.lastFrameStarted = tr, rr.rV > 0) {
+                  Lr.renderAccum += pr;
+                  var sr = 1e3 / rr.rV;
+                  if (Lr.renderAccum < sr) return;
+                  Lr.renderAccum -= sr, Lr.renderAccum > sr && (Lr.renderAccum = sr)
                 }
-                var Ee = Pe - Me.lastRenderStarted;
-                Me.lastRenderStarted = Pe;
-                var Ne = 1e3 / ee.qO,
-                  Fe = (Pe - Me.lastTickStarted) / Ne;
-                Fe < 0 && (Fe = 0);
-                ee.kH(Ee, Fe, Ne), setTimeout(Qe, 0, ee, !0)
-              }(ee), Me.intervalCB = () => Qe(ee), requestAnimationFrame(Me.frameCB), Me.pollTime > 0 && (Me.intervalID = setInterval(Me.intervalCB, Math.max(Me.pollTime, 1e3 / ee.qO / 2)))
+                var Kr = tr - Lr.lastRenderStarted;
+                Lr.lastRenderStarted = tr;
+                var Cr = 1e3 / rr.LZ,
+                  kr = (tr - Lr.lastTickStarted) / Cr;
+                kr < 0 && (kr = 0);
+                rr.JV(Kr, kr, Cr), setTimeout(br, 0, rr, !0)
+              }(rr), Lr.intervalCB = () => br(rr), requestAnimationFrame(Lr.frameCB), Lr.pollTime > 0 && (Lr.intervalID = setInterval(Lr.intervalCB, Math.max(Lr.pollTime, 1e3 / rr.LZ / 2)))
             }(this),
-            function(ee, Me) {
-              if (!Me) return;
-              var Pe = !1,
-                Be = !1,
-                fe = ee => {
-                  if (!!ee !== (Pe = Me === document.pointerLockElement))
-                    if (ee) {
-                      var Be = Me.requestPointerLock();
-                      Be && Be.catch && Be.catch((ee => {}))
+            function(rr, Lr) {
+              if (!Lr) return;
+              var tr = !1,
+                pr = !1,
+                sr = rr => {
+                  if (!!rr !== (tr = Lr === document.pointerLockElement))
+                    if (rr) {
+                      var pr = Lr.requestPointerLock();
+                      pr && pr.catch && pr.catch((rr => {}))
                     } else document.exitPointerLock()
                 },
-                Ee = ee => {
-                  !!ee !== (Be = Me === document.fullscreenElement) && (ee ? Me.requestFullscreen ? Me.requestFullscreen() : Me.webkitRequestFullscreen && Me.webkitRequestFullscreen() : document.exitFullscreen ? document.exitFullscreen() : document.webkitExitFullscreen && document.webkitExitFullscreen())
+                Kr = rr => {
+                  !!rr !== (pr = Lr === document.fullscreenElement) && (rr ? Lr.requestFullscreen ? Lr.requestFullscreen() : Lr.webkitRequestFullscreen && Lr.webkitRequestFullscreen() : document.exitFullscreen ? document.exitFullscreen() : document.webkitExitFullscreen && document.webkitExitFullscreen())
                 };
-              document.addEventListener("pointerlockchange", (Be => {
-                Pe = Me === document.pointerLockElement, ee.iH(Pe)
-              })), document.addEventListener("fullscreenchange", (Pe => {
-                Be = Me === document.fullscreenElement, ee.onFullscreenChanged(Be)
-              })), document.addEventListener("pointerlockerror", (Be => {
-                Pe = Me === document.pointerLockElement, ee.onPointerLockError(Be)
-              })), Object.defineProperty(ee, "ER", {
-                get: () => Pe,
-                set: fe
-              }), Object.defineProperty(ee, "fullscreen", {
-                get: () => Be,
-                set: Ee
-              }), Me.addEventListener("click", (Me => {
-                ee.vx && fe(!0), ee.Hx && Ee(!0)
+              document.addEventListener("pointerlockchange", (pr => {
+                tr = Lr === document.pointerLockElement, rr.oV(tr)
+              })), document.addEventListener("fullscreenchange", (tr => {
+                pr = Lr === document.fullscreenElement, rr.onFullscreenChanged(pr)
+              })), document.addEventListener("pointerlockerror", (pr => {
+                tr = Lr === document.pointerLockElement, rr.onPointerLockError(pr)
+              })), Object.defineProperty(rr, "aZ", {
+                get: () => tr,
+                set: sr
+              }), Object.defineProperty(rr, "fullscreen", {
+                get: () => pr,
+                set: Kr
+              }), Lr.addEventListener("click", (Lr => {
+                rr.cV && sr(!0), rr.lV && Kr(!0)
               }));
-              var Ne = () => ee.nS();
+              var Cr = () => rr.vx();
               if (window.ResizeObserver) {
-                new ResizeObserver(Ne).observe(Me)
-              } else window.addEventListener("resize", Ne)
-            }(this, ee), this.vK()
+                new ResizeObserver(Cr).observe(Lr)
+              } else window.addEventListener("resize", Cr)
+            }(this, rr), this.MN()
           }))
       }
     }
 
-    function fe() {
-      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 10;
-      this.nowObject = performance || Date, this.pollTime = ee, this.renderAccum = 0, this.lastTickStarted = 0, this.lastFrameStarted = 0, this.lastRenderStarted = 0, this.avgTickTime = 2, this.frameCB = null, this.intervalCB = null, this.intervalID = -1
+    function sr() {
+      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 10;
+      this.nowObject = performance || Date, this.pollTime = rr, this.renderAccum = 0, this.lastTickStarted = 0, this.lastFrameStarted = 0, this.lastRenderStarted = 0, this.avgTickTime = 2, this.frameCB = null, this.intervalCB = null, this.intervalID = -1
     }
-    var Ee = 3,
-      Ne = 20;
+    var Kr = 3,
+      Cr = 20;
 
-    function Qe(ee) {
-      for (var Me = ee._data, Pe = 1e3 / ee.qO, Be = Me.nowObject.now() + Ne, fe = 0; Me.nowObject.now() >= Me.lastTickStarted + Pe && Me.nowObject.now() < Be && ++fe <= Ee;) ee.JI(Pe), Me.lastTickStarted += Pe;
-      var Qe = 5 * (Pe + 5),
-        Fe = Me.nowObject.now();
-      if (Fe - Me.lastTickStarted > Qe)
-        for (; Fe >= Me.lastTickStarted + Pe;) Me.lastTickStarted += Pe
+    function br(rr) {
+      for (var Lr = rr._data, tr = 1e3 / rr.LZ, pr = Lr.nowObject.now() + Cr, sr = 0; Lr.nowObject.now() >= Lr.lastTickStarted + tr && Lr.nowObject.now() < pr && ++sr <= Kr;) rr.sH(tr), Lr.lastTickStarted += tr;
+      var br = 5 * (tr + 5),
+        kr = Lr.nowObject.now();
+      if (kr - Lr.lastTickStarted > br)
+        for (; kr >= Lr.lastTickStarted + tr;) Lr.lastTickStarted += tr
     }
   },
-  41574: (ee, Me, Pe) => {
-    function Be(ee, Me, Pe, Be, fe) {
-      var Ee = {};
-      return Object.keys(Be).forEach((function(ee) {
-        Ee[ee] = Be[ee]
-      })), Ee.enumerable = !!Ee.enumerable, Ee.configurable = !!Ee.configurable, ("value" in Ee || Ee.initializer) && (Ee.writable = !0), Ee = Pe.slice().reverse().reduce((function(Pe, Be) {
-        return Be(ee, Me, Pe) || Pe
-      }), Ee), fe && void 0 !== Ee.initializer && (Ee.value = Ee.initializer ? Ee.initializer.call(fe) : void 0, Ee.initializer = void 0), void 0 === Ee.initializer && (Object.defineProperty(ee, Me, Ee), Ee = null), Ee
+  41338: (rr, Lr, tr) => {
+    function pr(rr, Lr, tr, pr, sr) {
+      var Kr = {};
+      return Object.keys(pr).forEach((function(rr) {
+        Kr[rr] = pr[rr]
+      })), Kr.enumerable = !!Kr.enumerable, Kr.configurable = !!Kr.configurable, ("value" in Kr || Kr.initializer) && (Kr.writable = !0), Kr = tr.slice().reverse().reduce((function(tr, pr) {
+        return pr(rr, Lr, tr) || tr
+      }), Kr), sr && void 0 !== Kr.initializer && (Kr.value = Kr.initializer ? Kr.initializer.call(sr) : void 0, Kr.initializer = void 0), void 0 === Kr.initializer && (Object.defineProperty(rr, Lr, Kr), Kr = null), Kr
     }
-    Pe.d(Me, {
-      c: () => Be
+    tr.d(Lr, {
+      d: () => pr
     })
   },
-  41568: (ee, Me, Pe) => {
-    function Be(ee, Me, Pe, Be) {
-      Pe && Object.defineProperty(ee, Me, {
-        enumerable: Pe.enumerable,
-        configurable: Pe.configurable,
-        writable: Pe.writable,
-        value: Pe.initializer ? Pe.initializer.call(Be) : void 0
+  41336: (rr, Lr, tr) => {
+    function pr(rr, Lr, tr, pr) {
+      tr && Object.defineProperty(rr, Lr, {
+        enumerable: tr.enumerable,
+        configurable: tr.configurable,
+        writable: tr.writable,
+        value: tr.initializer ? tr.initializer.call(pr) : void 0
       })
     }
-    Pe.d(Me, {
-      e: () => Be
+    tr.d(Lr, {
+      c: () => pr
     })
   },
-  41285: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => Ee
+  41024: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => Kr
     });
-    var Be = Pe(41287);
-    const fe = (ee, Me, Pe) => ee ? ee.getClassName && "Mesh" === ee.getClassName() ? null : !ee.getClassName || "SubMesh" !== ee.getClassName() && "PhysicsBody" !== ee.getClassName() ? ee.clone ? ee.clone() : Array.isArray(ee) ? ee.slice() : Pe && "object" === typeof ee ? {
-      ...ee
-    } : null : ee.clone(Me) : null;
-    class Ee {
-      static DeepCopy(ee, Me, Pe, Ee) {
-        let Ne = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const Qe = function(ee) {
-          const Me = [];
+    var pr = tr(41029);
+    const sr = (rr, Lr, tr) => rr ? rr.getClassName && "Mesh" === rr.getClassName() ? null : !rr.getClassName || "SubMesh" !== rr.getClassName() && "PhysicsBody" !== rr.getClassName() ? rr.clone ? rr.clone() : Array.isArray(rr) ? rr.slice() : tr && "object" === typeof rr ? {
+      ...rr
+    } : null : rr.clone(Lr) : null;
+    class Kr {
+      static DeepCopy(rr, Lr, tr, Kr) {
+        let Cr = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const br = function(rr) {
+          const Lr = [];
           do {
-            const Pe = Object.getOwnPropertyNames(ee);
-            for (const ee of Pe) - 1 === Me.indexOf(ee) && Me.push(ee)
-          } while (ee = Object.getPrototypeOf(ee));
-          return Me
-        }(ee);
-        for (const ge of Qe) {
-          if ("_" === ge[0] && (!Ee || -1 === Ee.indexOf(ge))) continue;
-          if (ge.endsWith("Observable")) continue;
-          if (Pe && -1 !== Pe.indexOf(ge)) continue;
-          const Qe = ee[ge],
-            Ue = typeof Qe;
-          if ("function" !== Ue) try {
-            if ("object" === Ue)
-              if (Qe instanceof Uint8Array) Me[ge] = Uint8Array.from(Qe);
-              else if (Qe instanceof Array) {
-              if (Me[ge] = [], Qe.length > 0)
-                if ("object" == typeof Qe[0])
-                  for (let ee = 0; ee < Qe.length; ee++) {
-                    const Pe = fe(Qe[ee], Me, Ne); - 1 === Me[ge].indexOf(Pe) && Me[ge].push(Pe)
-                  } else Me[ge] = Qe.slice(0)
-            } else Me[ge] = fe(Qe, Me, Ne);
-            else Me[ge] = Qe
-          } catch (Fe) {
-            Be.d.Warn(Fe.message)
+            const tr = Object.getOwnPropertyNames(rr);
+            for (const rr of tr) - 1 === Lr.indexOf(rr) && Lr.push(rr)
+          } while (rr = Object.getPrototypeOf(rr));
+          return Lr
+        }(rr);
+        for (const Sr of br) {
+          if ("_" === Sr[0] && (!Kr || -1 === Kr.indexOf(Sr))) continue;
+          if (Sr.endsWith("Observable")) continue;
+          if (tr && -1 !== tr.indexOf(Sr)) continue;
+          const br = rr[Sr],
+            Rr = typeof br;
+          if ("function" !== Rr) try {
+            if ("object" === Rr)
+              if (br instanceof Uint8Array) Lr[Sr] = Uint8Array.from(br);
+              else if (br instanceof Array) {
+              if (Lr[Sr] = [], br.length > 0)
+                if ("object" == typeof br[0])
+                  for (let rr = 0; rr < br.length; rr++) {
+                    const tr = sr(br[rr], Lr, Cr); - 1 === Lr[Sr].indexOf(tr) && Lr[Sr].push(tr)
+                  } else Lr[Sr] = br.slice(0)
+            } else Lr[Sr] = sr(br, Lr, Cr);
+            else Lr[Sr] = br
+          } catch (kr) {
+            pr.b.Warn(kr.message)
           }
         }
       }
     }
   },
-  41314: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => fe,
-      f: () => Ee,
-      g: () => Ne,
-      i: () => Qe
+  41056: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => sr,
+      c: () => Kr,
+      e: () => Cr,
+      g: () => br
     });
-    var Be = Pe(39674);
-    class fe {
-      constructor(ee, Me, Pe) {
-        this.gradient = ee, this.color1 = Me, this.color2 = Pe
+    var pr = tr(39406);
+    class sr {
+      constructor(rr, Lr, tr) {
+        this.gradient = rr, this.color1 = Lr, this.color2 = tr
       }
-      getColorToRef(ee) {
-        this.color2 ? Be.c.LerpToRef(this.color1, this.color2, Math.random(), ee) : ee.tV(this.color1)
-      }
-    }
-    class Ee {
-      constructor(ee, Me) {
-        this.gradient = ee, this.color = Me
+      getColorToRef(rr) {
+        this.color2 ? pr.f.LerpToRef(this.color1, this.color2, Math.random(), rr) : rr.gJ(this.color1)
       }
     }
-    class Ne {
-      constructor(ee, Me, Pe) {
-        this.gradient = ee, this.factor1 = Me, this.factor2 = Pe
+    class Kr {
+      constructor(rr, Lr) {
+        this.gradient = rr, this.color = Lr
+      }
+    }
+    class Cr {
+      constructor(rr, Lr, tr) {
+        this.gradient = rr, this.factor1 = Lr, this.factor2 = tr
       }
       getFactor() {
         return void 0 === this.factor2 || this.factor2 === this.factor1 ? this.factor1 : this.factor1 + (this.factor2 - this.factor1) * Math.random()
       }
     }
-    class Qe {
-      static GetCurrentGradient(ee, Me, Pe) {
-        if (Me[0].gradient > ee) return void Pe(Me[0], Me[0], 1);
-        for (let fe = 0; fe < Me.length - 1; fe++) {
-          const Be = Me[fe],
-            Ee = Me[fe + 1];
-          if (ee >= Be.gradient && ee <= Ee.gradient) {
-            return void Pe(Be, Ee, (ee - Be.gradient) / (Ee.gradient - Be.gradient))
+    class br {
+      static GetCurrentGradient(rr, Lr, tr) {
+        if (Lr[0].gradient > rr) return void tr(Lr[0], Lr[0], 1);
+        for (let sr = 0; sr < Lr.length - 1; sr++) {
+          const pr = Lr[sr],
+            Kr = Lr[sr + 1];
+          if (rr >= pr.gradient && rr <= Kr.gradient) {
+            return void tr(pr, Kr, (rr - pr.gradient) / (Kr.gradient - pr.gradient))
           }
         }
-        const Be = Me.length - 1;
-        Pe(Me[Be], Me[Be], 1)
+        const pr = Lr.length - 1;
+        tr(Lr[pr], Lr[pr], 1)
       }
     }
   },
-  41287: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Be
+  41029: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => pr
     });
-    class Be {
-      static _CheckLimit(ee, Me) {
-        let Pe = Be._LogLimitOutputs[ee];
-        return Pe ? Pe.current++ : (Pe = {
-          limit: Me,
+    class pr {
+      static _CheckLimit(rr, Lr) {
+        let tr = pr._LogLimitOutputs[rr];
+        return tr ? tr.current++ : (tr = {
+          limit: Lr,
           current: 1
-        }, Be._LogLimitOutputs[ee] = Pe), Pe.current <= Pe.limit
+        }, pr._LogLimitOutputs[rr] = tr), tr.current <= tr.limit
       }
-      static _GenerateLimitMessage(ee) {
-        let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const Pe = Be._LogLimitOutputs[ee];
-        if (!Pe || !Be.MessageLimitReached) return;
-        const fe = this._Levels[Me];
-        Pe.current === Pe.limit && Be[fe.name](Be.MessageLimitReached.replace(/%LIMIT%/g, "" + Pe.limit).replace(/%TYPE%/g, fe.name ?? ""))
+      static _GenerateLimitMessage(rr) {
+        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const tr = pr._LogLimitOutputs[rr];
+        if (!tr || !pr.MessageLimitReached) return;
+        const sr = this._Levels[Lr];
+        tr.current === tr.limit && pr[sr.name](pr.MessageLimitReached.replace(/%LIMIT%/g, "" + tr.limit).replace(/%TYPE%/g, sr.name ?? ""))
       }
-      static _AddLogEntry(ee) {
-        Be._LogCache = ee + Be._LogCache, Be.OnNewCacheEntry && Be.OnNewCacheEntry(ee)
+      static _AddLogEntry(rr) {
+        pr._LogCache = rr + pr._LogCache, pr.OnNewCacheEntry && pr.OnNewCacheEntry(rr)
       }
-      static _FormatMessage(ee) {
-        const Me = ee => ee < 10 ? "0" + ee : "" + ee,
-          Pe = new Date;
-        return "[" + Me(Pe.getHours()) + ":" + Me(Pe.getMinutes()) + ":" + Me(Pe.getSeconds()) + "]: " + ee
+      static _FormatMessage(rr) {
+        const Lr = rr => rr < 10 ? "0" + rr : "" + rr,
+          tr = new Date;
+        return "[" + Lr(tr.getHours()) + ":" + Lr(tr.getMinutes()) + ":" + Lr(tr.getSeconds()) + "]: " + rr
       }
-      static _LogDisabled(ee, Me) {}
+      static _LogDisabled(rr, Lr) {}
       static _LogEnabled() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          Me = arguments.length > 1 ? arguments[1] : void 0,
-          Pe = arguments.length > 2 ? arguments[2] : void 0;
-        const fe = Array.isArray(Me) ? Me[0] : Me;
-        if (void 0 !== Pe && !Be._CheckLimit(fe, Pe)) return;
-        const Ee = Be._FormatMessage(fe),
-          Ne = this._Levels[ee],
-          Qe = Array.isArray(Me) ? Me.slice(1) : [];
-        Ne.logFunc && Ne.logFunc("BJS - " + Ee, ...Qe);
-        const Fe = `<div style='color:${Ne.color}'>${Ee}</div><br>`;
-        Be._AddLogEntry(Fe), Be._GenerateLimitMessage(fe, ee)
+        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          Lr = arguments.length > 1 ? arguments[1] : void 0,
+          tr = arguments.length > 2 ? arguments[2] : void 0;
+        const sr = Array.isArray(Lr) ? Lr[0] : Lr;
+        if (void 0 !== tr && !pr._CheckLimit(sr, tr)) return;
+        const Kr = pr._FormatMessage(sr),
+          Cr = this._Levels[rr],
+          br = Array.isArray(Lr) ? Lr.slice(1) : [];
+        Cr.logFunc && Cr.logFunc("BJS - " + Kr, ...br);
+        const kr = `<div style='color:${Cr.color}'>${Kr}</div><br>`;
+        pr._AddLogEntry(kr), pr._GenerateLimitMessage(sr, rr)
       }
       static get LogCache() {
-        return Be._LogCache
+        return pr._LogCache
       }
       static ClearLogCache() {
-        Be._LogCache = "", Be._LogLimitOutputs = {}, Be.errorsCount = 0
+        pr._LogCache = "", pr._LogLimitOutputs = {}, pr.errorsCount = 0
       }
-      static set LogLevels(ee) {
-        Be.Log = Be._LogDisabled, Be.Warn = Be._LogDisabled, Be.Error = Be._LogDisabled;
-        const Me = [Be.MessageLogLevel, Be.WarningLogLevel, Be.ErrorLogLevel];
-        for (const Pe of Me)
-          if ((ee & Pe) === Pe) {
-            const ee = this._Levels[Pe];
-            Be[ee.name] = Be._LogEnabled.bind(Be, Pe)
+      static set LogLevels(rr) {
+        pr.Log = pr._LogDisabled, pr.Warn = pr._LogDisabled, pr.Error = pr._LogDisabled;
+        const Lr = [pr.MessageLogLevel, pr.WarningLogLevel, pr.ErrorLogLevel];
+        for (const tr of Lr)
+          if ((rr & tr) === tr) {
+            const rr = this._Levels[tr];
+            pr[rr.name] = pr._LogEnabled.bind(pr, tr)
           }
       }
     }
-    Be.NoneLogLevel = 0, Be.MessageLogLevel = 1, Be.WarningLogLevel = 2, Be.ErrorLogLevel = 4, Be.AllLogLevel = 7, Be.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", Be._LogCache = "", Be._LogLimitOutputs = {}, Be._Levels = [{}, {
+    pr.NoneLogLevel = 0, pr.MessageLogLevel = 1, pr.WarningLogLevel = 2, pr.ErrorLogLevel = 4, pr.AllLogLevel = 7, pr.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", pr._LogCache = "", pr._LogLimitOutputs = {}, pr._Levels = [{}, {
       color: "white",
       logFunc: console.log,
       name: "Log"
@@ -591,42 +591,42 @@ export const modules = {
       color: "red",
       logFunc: console.error,
       name: "Error"
-    }], Be.errorsCount = 0, Be.Log = Be._LogEnabled.bind(Be, Be.MessageLogLevel), Be.Warn = Be._LogEnabled.bind(Be, Be.WarningLogLevel), Be.Error = Be._LogEnabled.bind(Be, Be.ErrorLogLevel)
+    }], pr.errorsCount = 0, pr.Log = pr._LogEnabled.bind(pr, pr.MessageLogLevel), pr.Warn = pr._LogEnabled.bind(pr, pr.WarningLogLevel), pr.Error = pr._LogEnabled.bind(pr, pr.ErrorLogLevel)
   },
-  41322: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => Ne
+  41064: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => Cr
     });
-    var Be = Pe(39549),
-      fe = Pe(39582),
-      Ee = Pe(41285);
-    class Ne {
+    var pr = tr(39282),
+      sr = tr(39319),
+      Kr = tr(41024);
+    class Cr {
       constructor() {
-        this.direction1 = new Be.v(0, 1, 0), this.direction2 = new Be.v(0, 1, 0), this.minEmitBox = new Be.v(-.5, -.5, -.5), this.maxEmitBox = new Be.v(.5, .5, .5)
+        this.direction1 = new pr.r(0, 1, 0), this.direction2 = new pr.r(0, 1, 0), this.minEmitBox = new pr.r(-.5, -.5, -.5), this.maxEmitBox = new pr.r(.5, .5, .5)
       }
-      startDirectionFunction(ee, Me, Pe, Ee) {
-        const Ne = (0, fe.RandomRange)(this.direction1.x, this.direction2.x),
-          Qe = (0, fe.RandomRange)(this.direction1.y, this.direction2.y),
-          Fe = (0, fe.RandomRange)(this.direction1.z, this.direction2.z);
-        if (Ee) return Me.x = Ne, Me.y = Qe, void(Me.z = Fe);
-        Be.v.TransformNormalFromFloatsToRef(Ne, Qe, Fe, ee, Me)
+      startDirectionFunction(rr, Lr, tr, Kr) {
+        const Cr = (0, sr.RandomRange)(this.direction1.x, this.direction2.x),
+          br = (0, sr.RandomRange)(this.direction1.y, this.direction2.y),
+          kr = (0, sr.RandomRange)(this.direction1.z, this.direction2.z);
+        if (Kr) return Lr.x = Cr, Lr.y = br, void(Lr.z = kr);
+        pr.r.TransformNormalFromFloatsToRef(Cr, br, kr, rr, Lr)
       }
-      startPositionFunction(ee, Me, Pe, Ee) {
-        const Ne = (0, fe.RandomRange)(this.minEmitBox.x, this.maxEmitBox.x),
-          Qe = (0, fe.RandomRange)(this.minEmitBox.y, this.maxEmitBox.y),
-          Fe = (0, fe.RandomRange)(this.minEmitBox.z, this.maxEmitBox.z);
-        if (Ee) return Me.x = Ne, Me.y = Qe, void(Me.z = Fe);
-        Be.v.TransformCoordinatesFromFloatsToRef(Ne, Qe, Fe, ee, Me)
+      startPositionFunction(rr, Lr, tr, Kr) {
+        const Cr = (0, sr.RandomRange)(this.minEmitBox.x, this.maxEmitBox.x),
+          br = (0, sr.RandomRange)(this.minEmitBox.y, this.maxEmitBox.y),
+          kr = (0, sr.RandomRange)(this.minEmitBox.z, this.maxEmitBox.z);
+        if (Kr) return Lr.x = Cr, Lr.y = br, void(Lr.z = kr);
+        pr.r.TransformCoordinatesFromFloatsToRef(Cr, br, kr, rr, Lr)
       }
       clone() {
-        const ee = new Ne;
-        return Ee.c.DeepCopy(this, ee), ee
+        const rr = new Cr;
+        return Kr.e.DeepCopy(this, rr), rr
       }
-      applyToShader(ee) {
-        ee.setVector3("direction1", this.direction1), ee.setVector3("direction2", this.direction2), ee.setVector3("minEmitBox", this.minEmitBox), ee.setVector3("maxEmitBox", this.maxEmitBox)
+      applyToShader(rr) {
+        rr.setVector3("direction1", this.direction1), rr.setVector3("direction2", this.direction2), rr.setVector3("minEmitBox", this.minEmitBox), rr.setVector3("maxEmitBox", this.maxEmitBox)
       }
-      buildUniformLayout(ee) {
-        ee.addUniform("direction1", 3), ee.addUniform("direction2", 3), ee.addUniform("minEmitBox", 3), ee.addUniform("maxEmitBox", 3)
+      buildUniformLayout(rr) {
+        rr.addUniform("direction1", 3), rr.addUniform("direction2", 3), rr.addUniform("minEmitBox", 3), rr.addUniform("maxEmitBox", 3)
       }
       getEffectDefines() {
         return "#define BOXEMITTER"
@@ -635,54 +635,54 @@ export const modules = {
         return "BoxParticleEmitter"
       }
       serialize() {
-        const ee = {};
-        return ee.type = this.getClassName(), ee.direction1 = this.direction1.GEe(), ee.direction2 = this.direction2.GEe(), ee.minEmitBox = this.minEmitBox.GEe(), ee.maxEmitBox = this.maxEmitBox.GEe(), ee
+        const rr = {};
+        return rr.type = this.getClassName(), rr.direction1 = this.direction1.VKr(), rr.direction2 = this.direction2.VKr(), rr.minEmitBox = this.minEmitBox.VKr(), rr.maxEmitBox = this.maxEmitBox.VKr(), rr
       }
-      parse(ee) {
-        Be.v.FromArrayToRef(ee.direction1, 0, this.direction1), Be.v.FromArrayToRef(ee.direction2, 0, this.direction2), Be.v.FromArrayToRef(ee.minEmitBox, 0, this.minEmitBox), Be.v.FromArrayToRef(ee.maxEmitBox, 0, this.maxEmitBox)
+      parse(rr) {
+        pr.r.FromArrayToRef(rr.direction1, 0, this.direction1), pr.r.FromArrayToRef(rr.direction2, 0, this.direction2), pr.r.FromArrayToRef(rr.minEmitBox, 0, this.minEmitBox), pr.r.FromArrayToRef(rr.maxEmitBox, 0, this.maxEmitBox)
       }
     }
   },
-  41280: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Qe,
-      c: () => Ne
+  41020: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => br,
+      g: () => Cr
     });
-    var Be = Pe(39549),
-      fe = Pe(39582),
-      Ee = Pe(41285);
-    class Ne {
+    var pr = tr(39282),
+      sr = tr(39319),
+      Kr = tr(41024);
+    class Cr {
       constructor() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-          fe = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this.radius = ee, this.height = Me, this.radiusRange = Pe, this.directionRandomizer = fe, this._tempVector = Be.v.Zero()
+        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+          sr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this.radius = rr, this.height = Lr, this.radiusRange = tr, this.directionRandomizer = sr, this._tempVector = pr.r.Zero()
       }
-      startDirectionFunction(ee, Me, Pe, Ee, Ne) {
-        Pe.position.subtractToRef(ee.getTranslation(), this._tempVector), this._tempVector.normalize(), Be.v.TransformNormalToRef(this._tempVector, Ne, this._tempVector);
-        const Qe = (0, fe.RandomRange)(-this.directionRandomizer / 2, this.directionRandomizer / 2);
-        let Fe = Math.atan2(this._tempVector.x, this._tempVector.z);
-        Fe += (0, fe.RandomRange)(-Math.PI / 2, Math.PI / 2) * this.directionRandomizer, this._tempVector.y = Qe, this._tempVector.x = Math.sin(Fe), this._tempVector.z = Math.cos(Fe), this._tempVector.normalize(), Ee ? Me.tV(this._tempVector) : Be.v.TransformNormalFromFloatsToRef(this._tempVector.x, this._tempVector.y, this._tempVector.z, ee, Me)
+      startDirectionFunction(rr, Lr, tr, Kr, Cr) {
+        tr.position.subtractToRef(rr.getTranslation(), this._tempVector), this._tempVector.normalize(), pr.r.TransformNormalToRef(this._tempVector, Cr, this._tempVector);
+        const br = (0, sr.RandomRange)(-this.directionRandomizer / 2, this.directionRandomizer / 2);
+        let kr = Math.atan2(this._tempVector.x, this._tempVector.z);
+        kr += (0, sr.RandomRange)(-Math.PI / 2, Math.PI / 2) * this.directionRandomizer, this._tempVector.y = br, this._tempVector.x = Math.sin(kr), this._tempVector.z = Math.cos(kr), this._tempVector.normalize(), Kr ? Lr.gJ(this._tempVector) : pr.r.TransformNormalFromFloatsToRef(this._tempVector.x, this._tempVector.y, this._tempVector.z, rr, Lr)
       }
-      startPositionFunction(ee, Me, Pe, Ee) {
-        const Ne = (0, fe.RandomRange)(-this.height / 2, this.height / 2),
-          Qe = (0, fe.RandomRange)(0, 2 * Math.PI),
-          Fe = (0, fe.RandomRange)((1 - this.radiusRange) * (1 - this.radiusRange), 1),
-          ge = Math.sqrt(Fe) * this.radius,
-          Ue = ge * Math.cos(Qe),
-          Ke = ge * Math.sin(Qe);
-        Ee ? Me.FPe(Ue, Ne, Ke) : Be.v.TransformCoordinatesFromFloatsToRef(Ue, Ne, Ke, ee, Me)
+      startPositionFunction(rr, Lr, tr, Kr) {
+        const Cr = (0, sr.RandomRange)(-this.height / 2, this.height / 2),
+          br = (0, sr.RandomRange)(0, 2 * Math.PI),
+          kr = (0, sr.RandomRange)((1 - this.radiusRange) * (1 - this.radiusRange), 1),
+          Sr = Math.sqrt(kr) * this.radius,
+          Rr = Sr * Math.cos(br),
+          Nr = Sr * Math.sin(br);
+        Kr ? Lr.jtr(Rr, Cr, Nr) : pr.r.TransformCoordinatesFromFloatsToRef(Rr, Cr, Nr, rr, Lr)
       }
       clone() {
-        const ee = new Ne(this.radius, this.directionRandomizer);
-        return Ee.c.DeepCopy(this, ee), ee
+        const rr = new Cr(this.radius, this.directionRandomizer);
+        return Kr.e.DeepCopy(this, rr), rr
       }
-      applyToShader(ee) {
-        ee.setFloat("radius", this.radius), ee.setFloat("height", this.height), ee.setFloat("radiusRange", this.radiusRange), ee.setFloat("directionRandomizer", this.directionRandomizer)
+      applyToShader(rr) {
+        rr.setFloat("radius", this.radius), rr.setFloat("height", this.height), rr.setFloat("radiusRange", this.radiusRange), rr.setFloat("directionRandomizer", this.directionRandomizer)
       }
-      buildUniformLayout(ee) {
-        ee.addUniform("radius", 1), ee.addUniform("height", 1), ee.addUniform("radiusRange", 1), ee.addUniform("directionRandomizer", 1)
+      buildUniformLayout(rr) {
+        rr.addUniform("radius", 1), rr.addUniform("height", 1), rr.addUniform("radiusRange", 1), rr.addUniform("directionRandomizer", 1)
       }
       getEffectDefines() {
         return "#define CYLINDEREMITTER"
@@ -691,37 +691,37 @@ export const modules = {
         return "CylinderParticleEmitter"
       }
       serialize() {
-        const ee = {};
-        return ee.type = this.getClassName(), ee.radius = this.radius, ee.height = this.height, ee.radiusRange = this.radiusRange, ee.directionRandomizer = this.directionRandomizer, ee
+        const rr = {};
+        return rr.type = this.getClassName(), rr.radius = this.radius, rr.height = this.height, rr.radiusRange = this.radiusRange, rr.directionRandomizer = this.directionRandomizer, rr
       }
-      parse(ee) {
-        this.radius = ee.radius, this.height = ee.height, this.radiusRange = ee.radiusRange, this.directionRandomizer = ee.directionRandomizer
+      parse(rr) {
+        this.radius = rr.radius, this.height = rr.height, this.radiusRange = rr.radiusRange, this.directionRandomizer = rr.directionRandomizer
       }
     }
-    class Qe extends Ne {
+    class br extends Cr {
       constructor() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-          fe = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new Be.v(0, 1, 0),
-          Ee = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new Be.v(0, 1, 0);
-        super(ee, Me, Pe), this.direction1 = fe, this.direction2 = Ee
+        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+          sr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new pr.r(0, 1, 0),
+          Kr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new pr.r(0, 1, 0);
+        super(rr, Lr, tr), this.direction1 = sr, this.direction2 = Kr
       }
-      startDirectionFunction(ee, Me, Pe, Ee) {
-        const Ne = (0, fe.RandomRange)(this.direction1.x, this.direction2.x),
-          Qe = (0, fe.RandomRange)(this.direction1.y, this.direction2.y),
-          Fe = (0, fe.RandomRange)(this.direction1.z, this.direction2.z);
-        Ee ? Me.FPe(Ne, Qe, Fe) : Be.v.TransformNormalFromFloatsToRef(Ne, Qe, Fe, ee, Me)
+      startDirectionFunction(rr, Lr, tr, Kr) {
+        const Cr = (0, sr.RandomRange)(this.direction1.x, this.direction2.x),
+          br = (0, sr.RandomRange)(this.direction1.y, this.direction2.y),
+          kr = (0, sr.RandomRange)(this.direction1.z, this.direction2.z);
+        Kr ? Lr.jtr(Cr, br, kr) : pr.r.TransformNormalFromFloatsToRef(Cr, br, kr, rr, Lr)
       }
       clone() {
-        const ee = new Qe(this.radius, this.height, this.radiusRange, this.direction1, this.direction2);
-        return Ee.c.DeepCopy(this, ee), ee
+        const rr = new br(this.radius, this.height, this.radiusRange, this.direction1, this.direction2);
+        return Kr.e.DeepCopy(this, rr), rr
       }
-      applyToShader(ee) {
-        ee.setFloat("radius", this.radius), ee.setFloat("height", this.height), ee.setFloat("radiusRange", this.radiusRange), ee.setVector3("direction1", this.direction1), ee.setVector3("direction2", this.direction2)
+      applyToShader(rr) {
+        rr.setFloat("radius", this.radius), rr.setFloat("height", this.height), rr.setFloat("radiusRange", this.radiusRange), rr.setVector3("direction1", this.direction1), rr.setVector3("direction2", this.direction2)
       }
-      buildUniformLayout(ee) {
-        ee.addUniform("radius", 1), ee.addUniform("height", 1), ee.addUniform("radiusRange", 1), ee.addUniform("direction1", 3), ee.addUniform("direction2", 3)
+      buildUniformLayout(rr) {
+        rr.addUniform("radius", 1), rr.addUniform("height", 1), rr.addUniform("radiusRange", 1), rr.addUniform("direction1", 3), rr.addUniform("direction2", 3)
       }
       getEffectDefines() {
         return "#define CYLINDEREMITTER\n#define DIRECTEDCYLINDEREMITTER"
@@ -730,239 +730,239 @@ export const modules = {
         return "CylinderDirectedParticleEmitter"
       }
       serialize() {
-        const ee = super.serialize();
-        return ee.direction1 = this.direction1.GEe(), ee.direction2 = this.direction2.GEe(), ee
+        const rr = super.serialize();
+        return rr.direction1 = this.direction1.VKr(), rr.direction2 = this.direction2.VKr(), rr
       }
-      parse(ee) {
-        super.parse(ee), Be.v.FromArrayToRef(ee.direction1, 0, this.direction1), Be.v.FromArrayToRef(ee.direction2, 0, this.direction2)
+      parse(rr) {
+        super.parse(rr), pr.r.FromArrayToRef(rr.direction1, 0, this.direction1), pr.r.FromArrayToRef(rr.direction2, 0, this.direction2)
       }
     }
   },
-  41390: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Ke
+  41141: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => Nr
     });
-    const Be = .5 * (Math.sqrt(3) - 1),
-      fe = (3 - Math.sqrt(3)) / 6,
-      Ee = 1 / 3,
-      Ne = 1 / 6,
-      Qe = (Math.sqrt(5) - 1) / 4,
-      Fe = (5 - Math.sqrt(5)) / 20,
-      ge = new Float32Array([1, 1, 0, -1, 1, 0, 1, -1, 0, -1, -1, 0, 1, 0, 1, -1, 0, 1, 1, 0, -1, -1, 0, -1, 0, 1, 1, 0, -1, 1, 0, 1, -1, 0, -1, -1]),
-      Ue = new Float32Array([0, 1, 1, 1, 0, 1, 1, -1, 0, 1, -1, 1, 0, 1, -1, -1, 0, -1, 1, 1, 0, -1, 1, -1, 0, -1, -1, 1, 0, -1, -1, -1, 1, 0, 1, 1, 1, 0, 1, -1, 1, 0, -1, 1, 1, 0, -1, -1, -1, 0, 1, 1, -1, 0, 1, -1, -1, 0, -1, 1, -1, 0, -1, -1, 1, 1, 0, 1, 1, 1, 0, -1, 1, -1, 0, 1, 1, -1, 0, -1, -1, 1, 0, 1, -1, 1, 0, -1, -1, -1, 0, 1, -1, -1, 0, -1, 1, 1, 1, 0, 1, 1, -1, 0, 1, -1, 1, 0, 1, -1, -1, 0, -1, 1, 1, 0, -1, 1, -1, 0, -1, -1, 1, 0, -1, -1, -1, 0]);
-    const Ke = class {
+    const pr = .5 * (Math.sqrt(3) - 1),
+      sr = (3 - Math.sqrt(3)) / 6,
+      Kr = 1 / 3,
+      Cr = 1 / 6,
+      br = (Math.sqrt(5) - 1) / 4,
+      kr = (5 - Math.sqrt(5)) / 20,
+      Sr = new Float32Array([1, 1, 0, -1, 1, 0, 1, -1, 0, -1, -1, 0, 1, 0, 1, -1, 0, 1, 1, 0, -1, -1, 0, -1, 0, 1, 1, 0, -1, 1, 0, 1, -1, 0, -1, -1]),
+      Rr = new Float32Array([0, 1, 1, 1, 0, 1, 1, -1, 0, 1, -1, 1, 0, 1, -1, -1, 0, -1, 1, 1, 0, -1, 1, -1, 0, -1, -1, 1, 0, -1, -1, -1, 1, 0, 1, 1, 1, 0, 1, -1, 1, 0, -1, 1, 1, 0, -1, -1, -1, 0, 1, 1, -1, 0, 1, -1, -1, 0, -1, 1, -1, 0, -1, -1, 1, 1, 0, 1, 1, 1, 0, -1, 1, -1, 0, 1, 1, -1, 0, -1, -1, 1, 0, 1, -1, 1, 0, -1, -1, -1, 0, 1, -1, -1, 0, -1, 1, 1, 1, 0, 1, 1, -1, 0, 1, -1, 1, 0, 1, -1, -1, 0, -1, 1, 1, 0, -1, 1, -1, 0, -1, -1, 1, 0, -1, -1, -1, 0]);
+    const Nr = class {
       constructor() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        const Me = "function" == typeof ee ? ee : function(ee) {
-          let Me = 0,
-            Pe = 0,
-            Be = 0,
-            fe = 1;
-          const Ee = function() {
-            let ee = 4022871197;
-            return function(Me) {
-              Me = Me.toString();
-              for (let Pe = 0; Pe < Me.length; Pe++) {
-                ee += Me.charCodeAt(Pe);
-                let Be = .02519603282416938 * ee;
-                ee = Be >>> 0, Be -= ee, Be *= ee, ee = Be >>> 0, Be -= ee, ee += 4294967296 * Be
+        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        const Lr = "function" == typeof rr ? rr : function(rr) {
+          let Lr = 0,
+            tr = 0,
+            pr = 0,
+            sr = 1;
+          const Kr = function() {
+            let rr = 4022871197;
+            return function(Lr) {
+              Lr = Lr.toString();
+              for (let tr = 0; tr < Lr.length; tr++) {
+                rr += Lr.charCodeAt(tr);
+                let pr = .02519603282416938 * rr;
+                rr = pr >>> 0, pr -= rr, pr *= rr, rr = pr >>> 0, pr -= rr, rr += 4294967296 * pr
               }
-              return 2.3283064365386963e-10 * (ee >>> 0)
+              return 2.3283064365386963e-10 * (rr >>> 0)
             }
           }();
-          Me = Ee(" "), Pe = Ee(" "), Be = Ee(" "), Me -= Ee(ee), Me < 0 && (Me += 1);
-          Pe -= Ee(ee), Pe < 0 && (Pe += 1);
-          Be -= Ee(ee), Be < 0 && (Be += 1);
+          Lr = Kr(" "), tr = Kr(" "), pr = Kr(" "), Lr -= Kr(rr), Lr < 0 && (Lr += 1);
+          tr -= Kr(rr), tr < 0 && (tr += 1);
+          pr -= Kr(rr), pr < 0 && (pr += 1);
           return function() {
-            const ee = 2091639 * Me + 2.3283064365386963e-10 * fe;
-            return Me = Pe, Pe = Be, Be = ee - (fe = 0 | ee)
+            const rr = 2091639 * Lr + 2.3283064365386963e-10 * sr;
+            return Lr = tr, tr = pr, pr = rr - (sr = 0 | rr)
           }
-        }(ee);
-        this.p = function(ee) {
-          const Me = new Uint8Array(256);
-          for (let Pe = 0; Pe < 256; Pe++) Me[Pe] = Pe;
-          for (let Pe = 0; Pe < 255; Pe++) {
-            const Be = Pe + ~~(ee() * (256 - Pe)),
-              fe = Me[Pe];
-            Me[Pe] = Me[Be], Me[Be] = fe
+        }(rr);
+        this.p = function(rr) {
+          const Lr = new Uint8Array(256);
+          for (let tr = 0; tr < 256; tr++) Lr[tr] = tr;
+          for (let tr = 0; tr < 255; tr++) {
+            const pr = tr + ~~(rr() * (256 - tr)),
+              sr = Lr[tr];
+            Lr[tr] = Lr[pr], Lr[pr] = sr
           }
-          return Me
-        }(Me), this.perm = new Uint8Array(512), this.permMod12 = new Uint8Array(512);
-        for (let Pe = 0; Pe < 512; Pe++) this.perm[Pe] = this.p[255 & Pe], this.permMod12[Pe] = this.perm[Pe] % 12
+          return Lr
+        }(Lr), this.perm = new Uint8Array(512), this.permMod12 = new Uint8Array(512);
+        for (let tr = 0; tr < 512; tr++) this.perm[tr] = this.p[255 & tr], this.permMod12[tr] = this.perm[tr] % 12
       }
-      noise2D(ee, Me) {
-        const Pe = this.permMod12,
-          Ee = this.perm;
-        let Ne = 0,
-          Qe = 0,
-          Fe = 0;
-        const Ue = (ee + Me) * Be,
-          Ke = Math.floor(ee + Ue),
-          ke = Math.floor(Me + Ue),
-          ie = (Ke + ke) * fe,
-          de = ee - (Ke - ie),
-          me = Me - (ke - ie);
-        let Oe, Re;
-        de > me ? (Oe = 1, Re = 0) : (Oe = 0, Re = 1);
-        const ue = de - Oe + fe,
-          Ze = me - Re + fe,
-          Se = de - 1 + 2 * fe,
-          re = me - 1 + 2 * fe,
-          Ie = 255 & Ke,
-          De = 255 & ke;
-        let be = .5 - de * de - me * me;
-        if (be >= 0) {
-          const ee = 3 * Pe[Ie + Ee[De]];
-          be *= be, Ne = be * be * (ge[ee] * de + ge[ee + 1] * me)
+      noise2D(rr, Lr) {
+        const tr = this.permMod12,
+          Kr = this.perm;
+        let Cr = 0,
+          br = 0,
+          kr = 0;
+        const Rr = (rr + Lr) * pr,
+          Nr = Math.floor(rr + Rr),
+          yr = Math.floor(Lr + Rr),
+          qr = (Nr + yr) * sr,
+          Br = rr - (Nr - qr),
+          ar = Lr - (yr - qr);
+        let er, Zr;
+        Br > ar ? (er = 1, Zr = 0) : (er = 0, Zr = 1);
+        const vr = Br - er + sr,
+          wr = ar - Zr + sr,
+          xr = Br - 1 + 2 * sr,
+          jr = ar - 1 + 2 * sr,
+          gr = 255 & Nr,
+          cr = 255 & yr;
+        let lr = .5 - Br * Br - ar * ar;
+        if (lr >= 0) {
+          const rr = 3 * tr[gr + Kr[cr]];
+          lr *= lr, Cr = lr * lr * (Sr[rr] * Br + Sr[rr + 1] * ar)
         }
-        let ve = .5 - ue * ue - Ze * Ze;
-        if (ve >= 0) {
-          const ee = 3 * Pe[Ie + Oe + Ee[De + Re]];
-          ve *= ve, Qe = ve * ve * (ge[ee] * ue + ge[ee + 1] * Ze)
+        let fr = .5 - vr * vr - wr * wr;
+        if (fr >= 0) {
+          const rr = 3 * tr[gr + er + Kr[cr + Zr]];
+          fr *= fr, br = fr * fr * (Sr[rr] * vr + Sr[rr + 1] * wr)
         }
-        let ne = .5 - Se * Se - re * re;
-        if (ne >= 0) {
-          const ee = 3 * Pe[Ie + 1 + Ee[De + 1]];
-          ne *= ne, Fe = ne * ne * (ge[ee] * Se + ge[ee + 1] * re)
+        let ur = .5 - xr * xr - jr * jr;
+        if (ur >= 0) {
+          const rr = 3 * tr[gr + 1 + Kr[cr + 1]];
+          ur *= ur, kr = ur * ur * (Sr[rr] * xr + Sr[rr + 1] * jr)
         }
-        return 70 * (Ne + Qe + Fe)
+        return 70 * (Cr + br + kr)
       }
-      noise3D(ee, Me, Pe) {
-        const Be = this.permMod12,
-          fe = this.perm;
-        let Qe, Fe, Ue, Ke;
-        const ke = (ee + Me + Pe) * Ee,
-          ie = Math.floor(ee + ke),
-          de = Math.floor(Me + ke),
-          me = Math.floor(Pe + ke),
-          Oe = (ie + de + me) * Ne,
-          Re = ee - (ie - Oe),
-          ue = Me - (de - Oe),
-          Ze = Pe - (me - Oe);
-        let Se, re, Ie, De, be, ve;
-        Re >= ue ? ue >= Ze ? (Se = 1, re = 0, Ie = 0, De = 1, be = 1, ve = 0) : Re >= Ze ? (Se = 1, re = 0, Ie = 0, De = 1, be = 0, ve = 1) : (Se = 0, re = 0, Ie = 1, De = 1, be = 0, ve = 1) : ue < Ze ? (Se = 0, re = 0, Ie = 1, De = 0, be = 1, ve = 1) : Re < Ze ? (Se = 0, re = 1, Ie = 0, De = 0, be = 1, ve = 1) : (Se = 0, re = 1, Ie = 0, De = 1, be = 1, ve = 0);
-        const ne = Re - Se + Ne,
-          Ae = ue - re + Ne,
-          ae = Ze - Ie + Ne,
-          oe = Re - De + 2 * Ne,
-          we = ue - be + 2 * Ne,
-          Je = Ze - ve + 2 * Ne,
-          Xe = Re - 1 + .5,
-          le = ue - 1 + .5,
-          Ge = Ze - 1 + .5,
-          Ve = 255 & ie,
-          ye = 255 & de,
-          Le = 255 & me;
-        let Ce = .6 - Re * Re - ue * ue - Ze * Ze;
-        if (Ce < 0) Qe = 0;
+      noise3D(rr, Lr, tr) {
+        const pr = this.permMod12,
+          sr = this.perm;
+        let br, kr, Rr, Nr;
+        const yr = (rr + Lr + tr) * Kr,
+          qr = Math.floor(rr + yr),
+          Br = Math.floor(Lr + yr),
+          ar = Math.floor(tr + yr),
+          er = (qr + Br + ar) * Cr,
+          Zr = rr - (qr - er),
+          vr = Lr - (Br - er),
+          wr = tr - (ar - er);
+        let xr, jr, gr, cr, lr, fr;
+        Zr >= vr ? vr >= wr ? (xr = 1, jr = 0, gr = 0, cr = 1, lr = 1, fr = 0) : Zr >= wr ? (xr = 1, jr = 0, gr = 0, cr = 1, lr = 0, fr = 1) : (xr = 0, jr = 0, gr = 1, cr = 1, lr = 0, fr = 1) : vr < wr ? (xr = 0, jr = 0, gr = 1, cr = 0, lr = 1, fr = 1) : Zr < wr ? (xr = 0, jr = 1, gr = 0, cr = 0, lr = 1, fr = 1) : (xr = 0, jr = 1, gr = 0, cr = 1, lr = 1, fr = 0);
+        const ur = Zr - xr + Cr,
+          Hr = vr - jr + Cr,
+          Er = wr - gr + Cr,
+          Yr = Zr - cr + 2 * Cr,
+          Fr = vr - lr + 2 * Cr,
+          ir = wr - fr + 2 * Cr,
+          nr = Zr - 1 + .5,
+          Dr = vr - 1 + .5,
+          Tr = wr - 1 + .5,
+          Jr = 255 & qr,
+          Wr = 255 & Br,
+          Pr = 255 & ar;
+        let or = .6 - Zr * Zr - vr * vr - wr * wr;
+        if (or < 0) br = 0;
         else {
-          const ee = 3 * Be[Ve + fe[ye + fe[Le]]];
-          Ce *= Ce, Qe = Ce * Ce * (ge[ee] * Re + ge[ee + 1] * ue + ge[ee + 2] * Ze)
+          const rr = 3 * pr[Jr + sr[Wr + sr[Pr]]];
+          or *= or, br = or * or * (Sr[rr] * Zr + Sr[rr + 1] * vr + Sr[rr + 2] * wr)
         }
-        let We = .6 - ne * ne - Ae * Ae - ae * ae;
-        if (We < 0) Fe = 0;
+        let Or = .6 - ur * ur - Hr * Hr - Er * Er;
+        if (Or < 0) kr = 0;
         else {
-          const ee = 3 * Be[Ve + Se + fe[ye + re + fe[Le + Ie]]];
-          We *= We, Fe = We * We * (ge[ee] * ne + ge[ee + 1] * Ae + ge[ee + 2] * ae)
+          const rr = 3 * pr[Jr + xr + sr[Wr + jr + sr[Pr + gr]]];
+          Or *= Or, kr = Or * Or * (Sr[rr] * ur + Sr[rr + 1] * Hr + Sr[rr + 2] * Er)
         }
-        let Ye = .6 - oe * oe - we * we - Je * Je;
-        if (Ye < 0) Ue = 0;
+        let Ar = .6 - Yr * Yr - Fr * Fr - ir * ir;
+        if (Ar < 0) Rr = 0;
         else {
-          const ee = 3 * Be[Ve + De + fe[ye + be + fe[Le + ve]]];
-          Ye *= Ye, Ue = Ye * Ye * (ge[ee] * oe + ge[ee + 1] * we + ge[ee + 2] * Je)
+          const rr = 3 * pr[Jr + cr + sr[Wr + lr + sr[Pr + fr]]];
+          Ar *= Ar, Rr = Ar * Ar * (Sr[rr] * Yr + Sr[rr + 1] * Fr + Sr[rr + 2] * ir)
         }
-        let Te = .6 - Xe * Xe - le * le - Ge * Ge;
-        if (Te < 0) Ke = 0;
+        let dr = .6 - nr * nr - Dr * Dr - Tr * Tr;
+        if (dr < 0) Nr = 0;
         else {
-          const ee = 3 * Be[Ve + 1 + fe[ye + 1 + fe[Le + 1]]];
-          Te *= Te, Ke = Te * Te * (ge[ee] * Xe + ge[ee + 1] * le + ge[ee + 2] * Ge)
+          const rr = 3 * pr[Jr + 1 + sr[Wr + 1 + sr[Pr + 1]]];
+          dr *= dr, Nr = dr * dr * (Sr[rr] * nr + Sr[rr + 1] * Dr + Sr[rr + 2] * Tr)
         }
-        return 32 * (Qe + Fe + Ue + Ke)
+        return 32 * (br + kr + Rr + Nr)
       }
-      noise4D(ee, Me, Pe, Be) {
-        const fe = this.perm;
-        let Ee, Ne, ge, Ke, ke;
-        const ie = (ee + Me + Pe + Be) * Qe,
-          de = Math.floor(ee + ie),
-          me = Math.floor(Me + ie),
-          Oe = Math.floor(Pe + ie),
-          Re = Math.floor(Be + ie),
-          ue = (de + me + Oe + Re) * Fe,
-          Ze = ee - (de - ue),
-          Se = Me - (me - ue),
-          re = Pe - (Oe - ue),
-          Ie = Be - (Re - ue);
-        let De = 0,
-          be = 0,
-          ve = 0,
-          ne = 0;
-        Ze > Se ? De++ : be++, Ze > re ? De++ : ve++, Ze > Ie ? De++ : ne++, Se > re ? be++ : ve++, Se > Ie ? be++ : ne++, re > Ie ? ve++ : ne++;
-        const Ae = De >= 3 ? 1 : 0,
-          ae = be >= 3 ? 1 : 0,
-          oe = ve >= 3 ? 1 : 0,
-          we = ne >= 3 ? 1 : 0,
-          Je = De >= 2 ? 1 : 0,
-          Xe = be >= 2 ? 1 : 0,
-          le = ve >= 2 ? 1 : 0,
-          Ge = ne >= 2 ? 1 : 0,
-          Ve = De >= 1 ? 1 : 0,
-          ye = be >= 1 ? 1 : 0,
-          Le = ve >= 1 ? 1 : 0,
-          Ce = ne >= 1 ? 1 : 0,
-          We = Ze - Ae + Fe,
-          Ye = Se - ae + Fe,
-          Te = re - oe + Fe,
-          xe = Ie - we + Fe,
-          He = Ze - Je + 2 * Fe,
-          qe = Se - Xe + 2 * Fe,
-          ze = re - le + 2 * Fe,
-          pe = Ie - Ge + 2 * Fe,
-          ce = Ze - Ve + 3 * Fe,
-          je = Se - ye + 3 * Fe,
-          se = re - Le + 3 * Fe,
-          he = Ie - Ce + 3 * Fe,
-          te = Ze - 1 + 4 * Fe,
-          eM = Se - 1 + 4 * Fe,
-          MM = re - 1 + 4 * Fe,
-          PM = Ie - 1 + 4 * Fe,
-          BM = 255 & de,
-          fM = 255 & me,
-          EM = 255 & Oe,
-          NM = 255 & Re;
-        let QM = .6 - Ze * Ze - Se * Se - re * re - Ie * Ie;
-        if (QM < 0) Ee = 0;
+      noise4D(rr, Lr, tr, pr) {
+        const sr = this.perm;
+        let Kr, Cr, Sr, Nr, yr;
+        const qr = (rr + Lr + tr + pr) * br,
+          Br = Math.floor(rr + qr),
+          ar = Math.floor(Lr + qr),
+          er = Math.floor(tr + qr),
+          Zr = Math.floor(pr + qr),
+          vr = (Br + ar + er + Zr) * kr,
+          wr = rr - (Br - vr),
+          xr = Lr - (ar - vr),
+          jr = tr - (er - vr),
+          gr = pr - (Zr - vr);
+        let cr = 0,
+          lr = 0,
+          fr = 0,
+          ur = 0;
+        wr > xr ? cr++ : lr++, wr > jr ? cr++ : fr++, wr > gr ? cr++ : ur++, xr > jr ? lr++ : fr++, xr > gr ? lr++ : ur++, jr > gr ? fr++ : ur++;
+        const Hr = cr >= 3 ? 1 : 0,
+          Er = lr >= 3 ? 1 : 0,
+          Yr = fr >= 3 ? 1 : 0,
+          Fr = ur >= 3 ? 1 : 0,
+          ir = cr >= 2 ? 1 : 0,
+          nr = lr >= 2 ? 1 : 0,
+          Dr = fr >= 2 ? 1 : 0,
+          Tr = ur >= 2 ? 1 : 0,
+          Jr = cr >= 1 ? 1 : 0,
+          Wr = lr >= 1 ? 1 : 0,
+          Pr = fr >= 1 ? 1 : 0,
+          or = ur >= 1 ? 1 : 0,
+          Or = wr - Hr + kr,
+          Ar = xr - Er + kr,
+          dr = jr - Yr + kr,
+          Ir = gr - Fr + kr,
+          Xr = wr - ir + 2 * kr,
+          Mr = xr - nr + 2 * kr,
+          hr = jr - Dr + 2 * kr,
+          mr = gr - Tr + 2 * kr,
+          Gr = wr - Jr + 3 * kr,
+          Qr = xr - Wr + 3 * kr,
+          Vr = jr - Pr + 3 * kr,
+          zr = gr - or + 3 * kr,
+          Ur = wr - 1 + 4 * kr,
+          rL = xr - 1 + 4 * kr,
+          LL = jr - 1 + 4 * kr,
+          tL = gr - 1 + 4 * kr,
+          pL = 255 & Br,
+          sL = 255 & ar,
+          KL = 255 & er,
+          CL = 255 & Zr;
+        let bL = .6 - wr * wr - xr * xr - jr * jr - gr * gr;
+        if (bL < 0) Kr = 0;
         else {
-          const ee = fe[BM + fe[fM + fe[EM + fe[NM]]]] % 32 * 4;
-          QM *= QM, Ee = QM * QM * (Ue[ee] * Ze + Ue[ee + 1] * Se + Ue[ee + 2] * re + Ue[ee + 3] * Ie)
+          const rr = sr[pL + sr[sL + sr[KL + sr[CL]]]] % 32 * 4;
+          bL *= bL, Kr = bL * bL * (Rr[rr] * wr + Rr[rr + 1] * xr + Rr[rr + 2] * jr + Rr[rr + 3] * gr)
         }
-        let FM = .6 - We * We - Ye * Ye - Te * Te - xe * xe;
-        if (FM < 0) Ne = 0;
+        let kL = .6 - Or * Or - Ar * Ar - dr * dr - Ir * Ir;
+        if (kL < 0) Cr = 0;
         else {
-          const ee = fe[BM + Ae + fe[fM + ae + fe[EM + oe + fe[NM + we]]]] % 32 * 4;
-          FM *= FM, Ne = FM * FM * (Ue[ee] * We + Ue[ee + 1] * Ye + Ue[ee + 2] * Te + Ue[ee + 3] * xe)
+          const rr = sr[pL + Hr + sr[sL + Er + sr[KL + Yr + sr[CL + Fr]]]] % 32 * 4;
+          kL *= kL, Cr = kL * kL * (Rr[rr] * Or + Rr[rr + 1] * Ar + Rr[rr + 2] * dr + Rr[rr + 3] * Ir)
         }
-        let gM = .6 - He * He - qe * qe - ze * ze - pe * pe;
-        if (gM < 0) ge = 0;
+        let SL = .6 - Xr * Xr - Mr * Mr - hr * hr - mr * mr;
+        if (SL < 0) Sr = 0;
         else {
-          const ee = fe[BM + Je + fe[fM + Xe + fe[EM + le + fe[NM + Ge]]]] % 32 * 4;
-          gM *= gM, ge = gM * gM * (Ue[ee] * He + Ue[ee + 1] * qe + Ue[ee + 2] * ze + Ue[ee + 3] * pe)
+          const rr = sr[pL + ir + sr[sL + nr + sr[KL + Dr + sr[CL + Tr]]]] % 32 * 4;
+          SL *= SL, Sr = SL * SL * (Rr[rr] * Xr + Rr[rr + 1] * Mr + Rr[rr + 2] * hr + Rr[rr + 3] * mr)
         }
-        let UM = .6 - ce * ce - je * je - se * se - he * he;
-        if (UM < 0) Ke = 0;
+        let RL = .6 - Gr * Gr - Qr * Qr - Vr * Vr - zr * zr;
+        if (RL < 0) Nr = 0;
         else {
-          const ee = fe[BM + Ve + fe[fM + ye + fe[EM + Le + fe[NM + Ce]]]] % 32 * 4;
-          UM *= UM, Ke = UM * UM * (Ue[ee] * ce + Ue[ee + 1] * je + Ue[ee + 2] * se + Ue[ee + 3] * he)
+          const rr = sr[pL + Jr + sr[sL + Wr + sr[KL + Pr + sr[CL + or]]]] % 32 * 4;
+          RL *= RL, Nr = RL * RL * (Rr[rr] * Gr + Rr[rr + 1] * Qr + Rr[rr + 2] * Vr + Rr[rr + 3] * zr)
         }
-        let KM = .6 - te * te - eM * eM - MM * MM - PM * PM;
-        if (KM < 0) ke = 0;
+        let NL = .6 - Ur * Ur - rL * rL - LL * LL - tL * tL;
+        if (NL < 0) yr = 0;
         else {
-          const ee = fe[BM + 1 + fe[fM + 1 + fe[EM + 1 + fe[NM + 1]]]] % 32 * 4;
-          KM *= KM, ke = KM * KM * (Ue[ee] * te + Ue[ee + 1] * eM + Ue[ee + 2] * MM + Ue[ee + 3] * PM)
+          const rr = sr[pL + 1 + sr[sL + 1 + sr[KL + 1 + sr[CL + 1]]]] % 32 * 4;
+          NL *= NL, yr = NL * NL * (Rr[rr] * Ur + Rr[rr + 1] * rL + Rr[rr + 2] * LL + Rr[rr + 3] * tL)
         }
-        return 27 * (Ee + Ne + ge + Ke + ke)
+        return 27 * (Kr + Cr + Sr + Nr + yr)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

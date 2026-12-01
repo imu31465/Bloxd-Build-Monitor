@@ -1,378 +1,378 @@
 export const id = 111;
 export const ids = [111];
 export const modules = {
-  43547: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      startWasmPadGameplay: () => Ce
+  43309: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      startWasmPadGameplay: () => or
     });
-    Pe(43551);
-    var Be = Pe(43560),
-      fe = Pe(43573),
-      Ee = Pe(2293),
-      Ne = Pe(43585),
-      Qe = Pe(5949),
-      Fe = Pe(5934),
-      ge = Pe(43587),
-      Ue = Pe(38712),
-      Ke = Pe(5959),
-      ke = Pe(43636),
-      ie = Pe(3506),
-      de = Pe(10302),
-      me = Pe(43569),
-      Oe = Pe(10273),
-      Re = Pe(41683);
-    const ue = ee => {
-        const Me = Ke.e.indexOf(ee);
-        if (Me < 0) throw new Error(`No core action "${ee}"`);
-        return Me
+    tr(43318);
+    var pr = tr(43326),
+      sr = tr(43344),
+      Kr = tr(2266),
+      Cr = tr(43357),
+      br = tr(6082),
+      kr = tr(6067),
+      Sr = tr(43361),
+      Rr = tr(38416),
+      Nr = tr(6093),
+      yr = tr(43427),
+      qr = tr(3617),
+      Br = tr(10268),
+      ar = tr(43333),
+      er = tr(10249),
+      Zr = tr(41445);
+    const vr = rr => {
+        const Lr = Nr.e.indexOf(rr);
+        if (Lr < 0) throw new Error(`No core action "${rr}"`);
+        return Lr
       },
-      Ze = ue("primary-fire"),
-      Se = ue("alt-fire"),
-      re = ue("mid-fire"),
-      Ie = ue("jump"),
-      De = ue("ReloadGun"),
-      be = ue("SwapCameraZoom"),
-      ve = ue("Zoom"),
-      ne = ue("TouchAction1"),
-      Ae = {
-        SpecialAction1: ue("SpecialAction1"),
-        SpecialAction2: ue("SpecialAction2")
+      wr = vr("primary-fire"),
+      xr = vr("alt-fire"),
+      jr = vr("mid-fire"),
+      gr = vr("jump"),
+      cr = vr("ReloadGun"),
+      lr = vr("SwapCameraZoom"),
+      fr = vr("Zoom"),
+      ur = vr("TouchAction1"),
+      Hr = {
+        SpecialAction1: vr("SpecialAction1"),
+        SpecialAction2: vr("SpecialAction2")
       },
-      ae = (ee, Me) => {
-        (0, ie.u)(Qe.G.PadAction, ee, 0, 0, (0, ie.q)(Me, performance.now()))
+      Er = (rr, Lr) => {
+        (0, qr.u)(br.M.PadAction, rr, 0, 0, (0, qr.r)(Lr, performance.now()))
       },
-      oe = ee => {
-        ae(ee, Ne.rd.Down)
+      Yr = rr => {
+        Er(rr, Cr.zd.Down)
       },
-      we = ee => {
-        ae(ee, 0)
+      Fr = rr => {
+        Er(rr, 0)
       },
-      Je = ee => {
-        oe(ee), we(ee)
+      ir = rr => {
+        Yr(rr), Fr(rr)
       },
-      Xe = () => {
-        const ee = (0, Ue.e)();
-        return null !== ee && void 0 !== ee && ee.isCoreRunning ? ee : null
+      nr = () => {
+        const rr = (0, Rr.g)();
+        return null !== rr && void 0 !== rr && rr.isCoreRunning ? rr : null
       },
-      le = ee => Ne.y.playerFlags(ee.api.apiView, 0),
-      Ge = ee => null !== ee && Ne.y.targetBlockId(ee.api.apiView, 0) !== Ne.Vc,
-      Ve = () => {
-        const ee = (0, de.d)(),
-          Me = new me.d;
-        let Pe = !1;
-        const Be = (ee, Me) => {
-            (0, ie.u)(Qe.G.PadLook, Ne.Bd.Rate, ee, Me, 0)
+      Dr = rr => Cr.r.playerFlags(rr.api.apiView, 0),
+      Tr = rr => null !== rr && Cr.r.targetBlockId(rr.api.apiView, 0) !== Cr.cd,
+      Jr = () => {
+        const rr = (0, Br.d)(),
+          Lr = new ar.c;
+        let tr = !1;
+        const pr = (rr, Lr) => {
+            (0, qr.u)(br.M.PadLook, Cr.Fd.Rate, rr, Lr, 0)
           },
-          fe = () => {
-            Pe = !1, Me.reset(), Be(0, 0)
+          sr = () => {
+            tr = !1, Lr.reset(), pr(0, 0)
           };
         return {
-          update: (fe, Ee, Fe) => {
-            Pe || (ee.discardPending(), Pe = !0);
-            const ge = (0, me.o)(Me, fe, Ee, Fe, performance.now());
-            Be(ge.yawRadPerSec, ge.pitchRadPerSec);
-            const Ue = ee.drainLookDelta();
-            0 === Ue.fC && 0 === Ue.gC || (0, ie.u)(Qe.G.PadLook, Ne.Bd.Gyro, Ue.fC, Ue.gC, 0)
+          update: (sr, Kr, kr) => {
+            tr || (rr.discardPending(), tr = !0);
+            const Sr = (0, ar.l)(Lr, sr, Kr, kr, performance.now());
+            pr(Sr.yawRadPerSec, Sr.pitchRadPerSec);
+            const Rr = rr.drainLookDelta();
+            0 === Rr.oW && 0 === Rr.OW || (0, qr.u)(br.M.PadLook, Cr.Fd.Gyro, Rr.oW, Rr.OW, 0)
           },
-          release: fe,
-          uninstall: fe
+          release: sr,
+          uninstall: sr
         }
       },
-      ye = () => {
-        const ee = Xe();
-        return null !== ee && 0 !== (le(ee) & Ne.Gd.PadSneakToggled)
+      Wr = () => {
+        const rr = nr();
+        return null !== rr && 0 !== (Dr(rr) & Cr.Id.PadSneakToggled)
       },
-      Le = () => {
-        const ee = (ee => {
-          const Me = ee => function() {
-            return (0, ke.d)(), ee(...arguments)
+      Pr = () => {
+        const rr = (rr => {
+          const Lr = rr => function() {
+            return (0, yr.d)(), rr(...arguments)
           };
           return {
-            primaryFireDown: Me((ee => (ae(Ze, Ne.rd.Down | (ee ? Ne.rd.Repeat : 0)), 0))),
-            primaryFireUp: Me((() => {
-              we(Ze)
+            primaryFireDown: Lr((rr => (Er(wr, Cr.zd.Down | (rr ? Cr.zd.Repeat : 0)), 0))),
+            primaryFireUp: Lr((() => {
+              Fr(wr)
             })),
-            altFireDown: Me((() => (oe(Se), 0))),
-            altFireUp: Me((() => {
-              we(Se)
+            altFireDown: Lr((() => (Yr(xr), 0))),
+            altFireUp: Lr((() => {
+              Fr(xr)
             })),
-            jumpDown: Me((() => {
-              Je(Ie)
+            jumpDown: Lr((() => {
+              ir(gr)
             })),
-            specialActionDown: Me((ee => {
-              oe(Ae[ee])
+            specialActionDown: Lr((rr => {
+              Yr(Hr[rr])
             })),
-            specialActionUp: Me((ee => {
-              we(Ae[ee])
+            specialActionUp: Lr((rr => {
+              Fr(Hr[rr])
             })),
-            reloadGun: Me((() => {
-              Je(De)
+            reloadGun: Lr((() => {
+              ir(cr)
             })),
-            dropItem: Me((ee => {
-              ae(Ne.vd.Drop, Ne.rd.Down | (ee ? Ne.rd.Stack : 0))
+            dropItem: Lr((rr => {
+              Er(Cr.Ad.Drop, Cr.zd.Down | (rr ? Cr.zd.Stack : 0))
             })),
-            swapCameraZoom: Me((() => {
-              Je(be)
+            swapCameraZoom: Lr((() => {
+              ir(lr)
             })),
-            zoom: Me((ee => {
-              ee ? oe(ve) : we(ve)
+            zoom: Lr((rr => {
+              rr ? Yr(fr) : Fr(fr)
             })),
-            pickBlock: Me((() => (Je(re), Ge(ee()))))
+            pickBlock: Lr((() => (ir(jr), Tr(rr()))))
           }
-        })(Xe);
-        let Me = !1,
-          Pe = null;
-        const Be = () => {
-          var ee;
-          null === (ee = Pe) || void 0 === ee || ee(), Pe = null
+        })(nr);
+        let Lr = !1,
+          tr = null;
+        const pr = () => {
+          var rr;
+          null === (rr = tr) || void 0 === rr || rr(), tr = null
         };
         return {
-          bodies: () => ee,
-          look: Ve(),
-          move: (ee, Pe) => {
-            var fe;
-            Be();
+          bodies: () => rr,
+          look: Jr(),
+          move: (rr, tr) => {
+            var sr;
+            pr();
             const {
-              bits: Ee,
-              flips: Qe
-            } = (ee => {
-              if (null === ee) return {
-                bits: Ne.yd.Peek,
+              bits: Kr,
+              flips: br
+            } = (rr => {
+              if (null === rr) return {
+                bits: Cr.Dd.Peek,
                 flips: 0
               };
-              const Me = ee.sneakHeld ? Ne.yd.SneakHeld : 0;
-              return "hold" === ee.mode ? {
-                bits: Me | Ne.yd.SneakHoldMode,
-                flips: ee.sneakTogglePressed ? 1 : 0
+              const Lr = rr.sneakHeld ? Cr.Dd.SneakHeld : 0;
+              return "hold" === rr.mode ? {
+                bits: Lr | Cr.Dd.SneakHoldMode,
+                flips: rr.sneakTogglePressed ? 1 : 0
               } : {
-                bits: Me,
-                flips: ee.sneakPressed || ee.sneakTogglePressed ? 1 : 0
+                bits: Lr,
+                flips: rr.sneakPressed || rr.sneakTogglePressed ? 1 : 0
               }
-            })(Pe);
-            null !== (fe = Xe()) && void 0 !== fe && fe.padMove(ee.x, ee.y, ee.magnitude, ee.headingOffset, (ee => Ne.yd.Active | (ee.jumpHeld ? Ne.yd.JumpHeld : 0) | (ee.jumpPressed ? Ne.yd.JumpPressed : 0) | (ee.running ? Ne.yd.Running : 0) | (ee.sprintHeld ? Ne.yd.SprintHeld : 0))(ee) | Ee, Qe) && (Me = !0), (0, Oe.i)(ye())
+            })(tr);
+            null !== (sr = nr()) && void 0 !== sr && sr.padMove(rr.x, rr.y, rr.magnitude, rr.headingOffset, (rr => Cr.Dd.Active | (rr.jumpHeld ? Cr.Dd.JumpHeld : 0) | (rr.jumpPressed ? Cr.Dd.JumpPressed : 0) | (rr.running ? Cr.Dd.Running : 0) | (rr.sprintHeld ? Cr.Dd.SprintHeld : 0))(rr) | Kr, br) && (Lr = !0), (0, er.d)(Wr())
           },
           stopMoving: () => {
-            var ee;
-            Me && (Me = !(null !== (ee = Xe()) && void 0 !== ee && ee.padMove(0, 0, 0, 0, 0, 0)), Be(), Pe = (0, Fe.r)((() => {
-              Be(), (0, Oe.i)(ye())
+            var rr;
+            Lr && (Lr = !(null !== (rr = nr()) && void 0 !== rr && rr.padMove(0, 0, 0, 0, 0, 0)), pr(), tr = (0, kr.y)((() => {
+              pr(), (0, er.d)(Wr())
             })))
           },
-          uninstall: Be,
-          deviceChanged: ee => {
-            var Pe;
-            "touch" === ee ? ((0, Oe.i)(!1), null !== (Pe = Xe()) && void 0 !== Pe && Pe.padMove(0, 0, 0, 0, Ne.yd.EndToggle, 0) && (Me = !1)) : "gamepad" === ee && (0, Oe.i)(ye())
+          uninstall: pr,
+          deviceChanged: rr => {
+            var tr;
+            "touch" === rr ? ((0, er.d)(!1), null !== (tr = nr()) && void 0 !== tr && tr.padMove(0, 0, 0, 0, Cr.Dd.EndToggle, 0) && (Lr = !1)) : "gamepad" === rr && (0, er.d)(Wr())
           },
-          hasPlayer: () => null !== Xe(),
+          hasPlayer: () => null !== nr(),
           isPlayerDead: () => {
-            var ee;
-            return !1 === (null === (ee = Xe()) || void 0 === ee ? void 0 : ee.localPlayerAlive())
+            var rr;
+            return !1 === (null === (rr = nr()) || void 0 === rr ? void 0 : rr.localPlayerAlive())
           },
           isReplayMode: () => {
-            const ee = Xe();
-            return null !== ee && 0 !== (le(ee) & Ne.Gd.Replay)
+            const rr = nr();
+            return null !== rr && 0 !== (Dr(rr) & Cr.Id.Replay)
           },
           isFreeCameraOn: () => {
-            const ee = Xe();
-            return null !== ee && 0 !== (le(ee) & Ne.Gd.FreeCam)
+            const rr = nr();
+            return null !== rr && 0 !== (Dr(rr) & Cr.Id.FreeCam)
           },
-          targetsBlock: () => Ge(Xe()),
+          targetsBlock: () => Tr(nr()),
           selectedSlotEmpty: () => {
-            var ee;
-            return !(null !== (ee = Xe()) && void 0 !== ee && ee.items.Gg())
+            var rr;
+            return !(null !== (rr = nr()) && void 0 !== rr && rr.items.QS())
           },
-          pickBlockAllowed: () => !!Ee.e.get("creative") && !!Ee.e.get("canPickBlocks"),
-          zoomAllowed: () => !!Ee.e.get("canUseZoomKey"),
-          scrollHotbar: ee => {
-            ae(Ne.vd.Hotbar, Ne.rd.Down | (ee > 0 ? Ne.rd.Next : 0))
+          pickBlockAllowed: () => !!Kr.e.get("creative") && !!Kr.e.get("canPickBlocks"),
+          zoomAllowed: () => !!Kr.e.get("canUseZoomKey"),
+          scrollHotbar: rr => {
+            Er(Cr.Ad.Hotbar, Cr.zd.Down | (rr > 0 ? Cr.zd.Next : 0))
           },
-          hasFullInventory: ge.l,
-          hasLobbyTab: () => (0, Re.e)({
-            lobbyLeaderboardInfo: Ee.e.get("lobbyLeaderboardInfo"),
-            lobbyManage: Ee.e.get("lobbyManage")
+          hasFullInventory: Sr.q,
+          hasLobbyTab: () => (0, Zr.d)({
+            lobbyLeaderboardInfo: Kr.e.get("lobbyLeaderboardInfo"),
+            lobbyManage: Kr.e.get("lobbyManage")
           }),
           contextActionInputs: () => {
-            var ee, Me, Pe, Be;
-            const fe = Xe();
+            var rr, Lr, tr, pr;
+            const sr = nr();
             return {
-              holdingGun: !1 !== (null === fe || void 0 === fe ? void 0 : fe.localPlayerAlive()) && "Gun" === (null === fe || void 0 === fe || null === (ee = fe.items.Gg()) || void 0 === ee || null === (Me = ee.typeObj) || void 0 === Me ? void 0 : Me.type),
-              customButtons: null !== (Pe = Ee.e.get("customButtons")) && void 0 !== Pe ? Pe : null,
-              touchscreenActionButton: null !== (Be = Ee.e.get("touchscreenActionButton")) && void 0 !== Be ? Be : null
+              holdingGun: !1 !== (null === sr || void 0 === sr ? void 0 : sr.localPlayerAlive()) && "Gun" === (null === sr || void 0 === sr || null === (rr = sr.items.QS()) || void 0 === rr || null === (Lr = rr.typeObj) || void 0 === Lr ? void 0 : Lr.type),
+              customButtons: null !== (tr = Kr.e.get("customButtons")) && void 0 !== tr ? tr : null,
+              touchscreenActionButton: null !== (pr = Kr.e.get("touchscreenActionButton")) && void 0 !== pr ? pr : null
             }
           },
-          pressTouchButton: ee => {
-            ee ? oe(ne) : we(ne)
+          pressTouchButton: rr => {
+            rr ? Yr(ur) : Fr(ur)
           }
         }
       },
-      Ce = () => {
-        const ee = (0, fe.c)(Le()),
-          Me = (0, Be.e)(),
-          Pe = null;
+      or = () => {
+        const rr = (0, sr.d)(Pr()),
+          Lr = (0, pr.d)(),
+          tr = null;
         return () => {
-          ee(), Me(), null === Pe || void 0 === Pe || Pe()
+          rr(), Lr(), null === tr || void 0 === tr || tr()
         }
       }
   },
-  5934: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      C: () => ue,
-      D: () => Ne,
-      G: () => Qe,
-      K: () => ve,
-      b: () => be,
-      c: () => Se,
-      f: () => we,
-      h: () => oe,
-      k: () => Re,
-      l: () => Ie,
-      m: () => Ze,
-      o: () => re,
-      r: () => ne,
-      u: () => Ae,
-      y: () => ae
+  6067: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      A: () => Hr,
+      C: () => Er,
+      D: () => vr,
+      E: () => Cr,
+      H: () => br,
+      L: () => fr,
+      d: () => lr,
+      h: () => xr,
+      k: () => Fr,
+      o: () => Yr,
+      q: () => Zr,
+      t: () => gr,
+      v: () => wr,
+      w: () => jr,
+      y: () => ur
     });
-    var Be = Pe(5936);
-    const fe = {
+    var pr = tr(6074);
+    const sr = {
       lockPointer: () => !1,
       unlockPointer: () => {},
       leaveGame: () => {}
     };
-    let Ee = fe;
+    let Kr = sr;
 
-    function Ne(ee) {
-      Ee = null !== ee && void 0 !== ee ? ee : fe
+    function Cr(rr) {
+      Kr = null !== rr && void 0 !== rr ? rr : sr
     }
 
-    function Qe() {
-      return Ee
+    function br() {
+      return Kr
     }
-    const Fe = new Set,
-      ge = new Set;
-    let Ue = -1;
-    const Ke = new Set,
-      ke = new Set;
-    let ie = 0,
-      de = 0;
-    const me = new Set,
-      Oe = new Set;
+    const kr = new Set,
+      Sr = new Set;
+    let Rr = -1;
+    const Nr = new Set,
+      yr = new Set;
+    let qr = 0,
+      Br = 0;
+    const ar = new Set,
+      er = new Set;
 
-    function Re(ee) {
-      return Fe.add(ee), () => {
-        Fe.delete(ee)
+    function Zr(rr) {
+      return kr.add(rr), () => {
+        kr.delete(rr)
       }
     }
 
-    function ue(ee, Me) {
-      for (const Be of Fe) try {
-        Be(ee)
-      } catch (Pe) {
-        Me(Pe)
+    function vr(rr, Lr) {
+      for (const pr of kr) try {
+        pr(rr)
+      } catch (tr) {
+        Lr(tr)
       }
     }
 
-    function Ze(ee) {
-      return ge.add(ee), () => {
-        ge.delete(ee)
+    function wr(rr) {
+      return Sr.add(rr), () => {
+        Sr.delete(rr)
       }
     }
 
-    function Se(ee, Me) {
-      const Pe = Ue < 0 ? 0 : ee - Ue;
-      Ue = ee;
-      for (const fe of ge) try {
-        fe(Pe)
-      } catch (Be) {
-        Me(Be)
+    function xr(rr, Lr) {
+      const tr = Rr < 0 ? 0 : rr - Rr;
+      Rr = rr;
+      for (const sr of Sr) try {
+        sr(tr)
+      } catch (pr) {
+        Lr(pr)
       }
     }
 
-    function re(ee) {
-      return Ke.add(ee), () => {
-        Ke.delete(ee)
+    function jr(rr) {
+      return Nr.add(rr), () => {
+        Nr.delete(rr)
       }
     }
 
-    function Ie(ee) {
-      return ke.add(ee), () => {
-        ke.delete(ee)
+    function gr(rr) {
+      return yr.add(rr), () => {
+        yr.delete(rr)
       }
     }
-    let De = 0;
+    let cr = 0;
 
-    function be(ee) {
-      De += ee
+    function lr(rr) {
+      cr += rr
     }
 
-    function ve() {
-      const ee = De;
-      return De = 0, ee
+    function fr() {
+      const rr = cr;
+      return cr = 0, rr
     }
 
-    function ne(ee) {
-      return me.add(ee), () => {
-        me.delete(ee)
-      }
-    }
-
-    function Ae(ee) {
-      return Oe.add(ee), () => {
-        Oe.delete(ee)
+    function ur(rr) {
+      return ar.add(rr), () => {
+        ar.delete(rr)
       }
     }
 
-    function ae() {
-      ie = 0, de = 0, Ue = -1
+    function Hr(rr) {
+      return er.add(rr), () => {
+        er.delete(rr)
+      }
     }
 
-    function oe(ee, Me) {
-      if ("paced" === ee) return de += Me, null;
-      if ("drawn" !== ee && "skipped" !== ee) return null;
-      const Pe = Me + de;
-      return de = 0, Pe
+    function Er() {
+      qr = 0, Br = 0, Rr = -1
     }
 
-    function we(ee, Me, Pe, fe) {
-      const Ee = (0, Be.d)(Me),
-        Ne = ee > 0 ? performance.now() : 0;
-      for (let Be = 0; Be < ee; Be++)
-        for (const ee of me) try {
-          ee()
-        } catch (Qe) {
-          fe(Qe)
+    function Yr(rr, Lr) {
+      if ("paced" === rr) return Br += Lr, null;
+      if ("drawn" !== rr && "skipped" !== rr) return null;
+      const tr = Lr + Br;
+      return Br = 0, tr
+    }
+
+    function Fr(rr, Lr, tr, sr) {
+      const Kr = (0, pr.e)(Lr),
+        Cr = rr > 0 ? performance.now() : 0;
+      for (let pr = 0; pr < rr; pr++)
+        for (const rr of ar) try {
+          rr()
+        } catch (br) {
+          sr(br)
         }
-      if (ee > 0 && be(performance.now() - Ne), null !== Pe) {
-        for (const ee of Ke) try {
-          ee(Pe)
-        } catch (Qe) {
-          fe(Qe)
+      if (rr > 0 && lr(performance.now() - Cr), null !== tr) {
+        for (const rr of Nr) try {
+          rr(tr)
+        } catch (br) {
+          sr(br)
         }
-        ie += Pe
+        qr += tr
       }
-      if ("drawn" === Me) {
-        const ee = ie;
-        ie = 0;
-        for (const Me of ke) try {
-          Me(ee)
-        } catch (Qe) {
-          fe(Qe)
+      if ("drawn" === Lr) {
+        const rr = qr;
+        qr = 0;
+        for (const Lr of yr) try {
+          Lr(rr)
+        } catch (br) {
+          sr(br)
         }
       }
-      for (const Be of Oe) try {
-        Be(ee, Ee)
-      } catch (Qe) {
-        fe(Qe)
+      for (const pr of er) try {
+        pr(rr, Kr)
+      } catch (br) {
+        sr(br)
       }
     }
   },
-  5959: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => fe,
-      f: () => Ee,
-      j: () => Ne,
-      n: () => Be,
-      o: () => Qe
+  6093: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => sr,
+      f: () => Kr,
+      i: () => Cr,
+      l: () => pr,
+      o: () => br
     });
-    const Be = {
+    const pr = {
         Mouse1: 1,
         Mouse2: 2,
         Mouse3: 3,
@@ -570,8 +570,8 @@ export const modules = {
         TouchAttack: 195,
         TouchUse: 196
       },
-      fe = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
-      Ee = {
+      sr = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
+      Kr = {
         forward: [21, 46],
         backward: [31, 49],
         left: [30, 47],
@@ -634,7 +634,7 @@ export const modules = {
         replayRecordKeyframe: [24],
         replayExportVideo: [40]
       },
-      Ne = {
+      Cr = {
         jump: [188],
         crouch: [189],
         SwapCameraZoom: [190],
@@ -642,153 +642,153 @@ export const modules = {
         "primary-fire": [195],
         "alt-fire": [196]
       },
-      Qe = [16]
+      br = [16]
   },
-  43636: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Ne,
-      g: () => Ee,
-      k: () => fe
+  43427: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Cr,
+      f: () => Kr,
+      i: () => sr
     });
-    let Be = null;
+    let pr = null;
 
-    function fe(ee) {
-      Be = ee
+    function sr(rr) {
+      pr = rr
     }
 
-    function Ee(ee) {
-      Be === ee && (Be = null)
+    function Kr(rr) {
+      pr === rr && (pr = null)
     }
 
-    function Ne() {
-      var ee;
-      null === (ee = Be) || void 0 === ee || ee()
+    function Cr() {
+      var rr;
+      null === (rr = pr) || void 0 === rr || rr()
     }
   },
-  5964: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Qe,
-      f: () => Ne,
-      h: () => ge
+  6096: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => br,
+      g: () => Cr,
+      i: () => Sr
     });
-    var Be = Pe(3501),
-      fe = Pe(3506);
-    const Ee = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
+    var pr = tr(3609),
+      sr = tr(3617);
+    const Kr = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
 
-    function Ne(ee) {
-      return ee instanceof HTMLElement && (!!(ee.isContentEditable || ee instanceof HTMLTextAreaElement || ee instanceof HTMLSelectElement) || ee instanceof HTMLInputElement && !Ee.has(ee.type))
+    function Cr(rr) {
+      return rr instanceof HTMLElement && (!!(rr.isContentEditable || rr instanceof HTMLTextAreaElement || rr instanceof HTMLSelectElement) || rr instanceof HTMLInputElement && !Kr.has(rr.type))
     }
 
-    function Qe(ee) {
-      let Me = null;
-      const Pe = Pe => {
-          const fe = Ne(Pe);
-          fe !== Me && (Me = fe, ee(Be.g.UiCapture, Be.A.Keyboard, 0, 0, fe ? Be.A.Keyboard : 0))
+    function br(rr) {
+      let Lr = null;
+      const tr = tr => {
+          const sr = Cr(tr);
+          sr !== Lr && (Lr = sr, rr(pr.f.UiCapture, pr.v.Keyboard, 0, 0, sr ? pr.v.Keyboard : 0))
         },
-        fe = ee => {
-          Pe(ee.target)
+        sr = rr => {
+          tr(rr.target)
         },
-        Ee = ee => {
-          Pe(ee.relatedTarget)
+        Kr = rr => {
+          tr(rr.relatedTarget)
         },
-        Qe = () => {
-          Pe(document.activeElement)
+        br = () => {
+          tr(document.activeElement)
         },
-        Fe = {
+        kr = {
           capture: !0,
           passive: !0
         };
-      return document.addEventListener("focusin", fe, Fe), document.addEventListener("focusout", Ee, Fe), document.addEventListener("keydown", Qe, Fe), Pe(document.activeElement), () => {
-        document.removeEventListener("focusin", fe, Fe), document.removeEventListener("focusout", Ee, Fe), document.removeEventListener("keydown", Qe, Fe)
+      return document.addEventListener("focusin", sr, kr), document.addEventListener("focusout", Kr, kr), document.addEventListener("keydown", br, kr), tr(document.activeElement), () => {
+        document.removeEventListener("focusin", sr, kr), document.removeEventListener("focusout", Kr, kr), document.removeEventListener("keydown", br, kr)
       }
     }
-    const Fe = new Map;
+    const kr = new Map;
 
-    function ge(ee, Me) {
-      var Pe;
-      let Be = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
-      Fe.set(Be, (null !== (Pe = Fe.get(Be)) && void 0 !== Pe ? Pe : 0) & ~ee | Me & ee);
-      let Ee = 0;
-      for (const fe of Fe.values()) Ee |= fe;
-      return (0, fe.B)(ee, Ee & ee)
+    function Sr(rr, Lr) {
+      var tr;
+      let pr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
+      kr.set(pr, (null !== (tr = kr.get(pr)) && void 0 !== tr ? tr : 0) & ~rr | Lr & rr);
+      let Kr = 0;
+      for (const sr of kr.values()) Kr |= sr;
+      return (0, sr.D)(rr, Kr & rr)
     }
   },
-  39405: (ee, Me, Pe) => {
-    function Be(ee) {
-      return ee.includes("Leaf Bed")
+  39108: (rr, Lr, tr) => {
+    function pr(rr) {
+      return rr.includes("Leaf Bed")
     }
 
-    function fe(ee) {
-      return / Bed(?: Head)?(?:\||$)/.test(ee) && !Be(ee)
+    function sr(rr) {
+      return / Bed(?: Head)?(?:\||$)/.test(rr) && !pr(rr)
     }
 
-    function Ee(ee) {
-      return ee.includes(" Strongbed")
+    function Kr(rr) {
+      return rr.includes(" Strongbed")
     }
 
-    function Ne(ee) {
-      return Be(ee) || fe(ee) || Ee(ee)
+    function Cr(rr) {
+      return pr(rr) || sr(rr) || Kr(rr)
     }
-    Pe.d(Me, {
-      e: () => Ne,
-      g: () => Be,
-      h: () => Ee,
-      i: () => fe
+    tr.d(Lr, {
+      d: () => Cr,
+      h: () => pr,
+      l: () => Kr,
+      o: () => sr
     })
   },
-  39400: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => ge
+  39103: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => Sr
     });
-    var Be = Pe(39405),
-      fe = Pe(10699);
-    const Ee = [],
-      Ne = [],
-      Qe = [],
-      Fe = [];
-    for (const Ue of Object.keys(fe.n))(0, Be.g)(Ue) ? Ee.push(Ue) : (0, Be.i)(Ue) && Ne.push(Ue), (0, Be.h)(Ue) && Qe.push(Ue), (Ue.includes(" Bed Head") || Ue.includes(" Strongbed Head")) && Fe.push(Ue);
-    const ge = {
-      leafBeds: Ee,
-      woolBeds: Ne,
-      strongBeds: Qe,
-      beds: [...Ee, ...Ne, ...Qe],
-      bedHeads: Fe,
+    var pr = tr(39108),
+      sr = tr(10657);
+    const Kr = [],
+      Cr = [],
+      br = [],
+      kr = [];
+    for (const Rr of Object.keys(sr.p))(0, pr.h)(Rr) ? Kr.push(Rr) : (0, pr.o)(Rr) && Cr.push(Rr), (0, pr.l)(Rr) && br.push(Rr), (Rr.includes(" Bed Head") || Rr.includes(" Strongbed Head")) && kr.push(Rr);
+    const Sr = {
+      leafBeds: Kr,
+      woolBeds: Cr,
+      strongBeds: br,
+      beds: [...Kr, ...Cr, ...br],
+      bedHeads: kr,
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  7631: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ne,
-      e: () => fe,
-      h: () => Fe,
-      j: () => Ee,
-      n: () => ge,
-      o: () => Be,
-      r: () => Qe
+  7733: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => Cr,
+      d: () => sr,
+      f: () => kr,
+      g: () => Kr,
+      j: () => Sr,
+      k: () => pr,
+      l: () => br
     });
-    let Be = function(ee) {
-        return ee[ee.DEFAULT = 0] = "DEFAULT", ee[ee.BOAT = 1] = "BOAT", ee[ee.GLIDER = 2] = "GLIDER", ee[ee.BALLOON = 3] = "BALLOON", ee[ee.SLEEPING = 4] = "SLEEPING", ee[ee.RIDING_MOB = 5] = "RIDING_MOB", ee[ee.CAR = 6] = "CAR", ee[ee.HOVERCRAFT = 7] = "HOVERCRAFT", ee
+    let pr = function(rr) {
+        return rr[rr.DEFAULT = 0] = "DEFAULT", rr[rr.BOAT = 1] = "BOAT", rr[rr.GLIDER = 2] = "GLIDER", rr[rr.BALLOON = 3] = "BALLOON", rr[rr.SLEEPING = 4] = "SLEEPING", rr[rr.RIDING_MOB = 5] = "RIDING_MOB", rr[rr.CAR = 6] = "CAR", rr[rr.HOVERCRAFT = 7] = "HOVERCRAFT", rr
       }({}),
-      fe = function(ee) {
-        return ee[ee.WOOD = 0] = "WOOD", ee[ee.OBSIDIAN = 1] = "OBSIDIAN", ee[ee.SPEED = 2] = "SPEED", ee
+      sr = function(rr) {
+        return rr[rr.WOOD = 0] = "WOOD", rr[rr.OBSIDIAN = 1] = "OBSIDIAN", rr[rr.SPEED = 2] = "SPEED", rr
       }({}),
-      Ee = function(ee) {
-        return ee[ee.WOOD = 0] = "WOOD", ee[ee.IRON = 1] = "IRON", ee[ee.GOLD = 2] = "GOLD", ee[ee.DIAMOND = 3] = "DIAMOND", ee
+      Kr = function(rr) {
+        return rr[rr.WOOD = 0] = "WOOD", rr[rr.IRON = 1] = "IRON", rr[rr.GOLD = 2] = "GOLD", rr[rr.DIAMOND = 3] = "DIAMOND", rr
       }({}),
-      Ne = function(ee) {
-        return ee[ee.YELLOW = 0] = "YELLOW", ee[ee.WHITE = 1] = "WHITE", ee[ee.RED = 2] = "RED", ee[ee.PURPLE = 3] = "PURPLE", ee[ee.PINK = 4] = "PINK", ee[ee.ORANGE = 5] = "ORANGE", ee[ee.MAGENTA = 6] = "MAGENTA", ee[ee.LIME = 7] = "LIME", ee[ee.LIGHT_GRAY = 8] = "LIGHT_GRAY", ee[ee.LIGHT_BLUE = 9] = "LIGHT_BLUE", ee[ee.GREEN = 10] = "GREEN", ee[ee.GRAY = 11] = "GRAY", ee[ee.CYAN = 12] = "CYAN", ee[ee.BROWN = 13] = "BROWN", ee[ee.BLUE = 14] = "BLUE", ee[ee.BLACK = 15] = "BLACK", ee
+      Cr = function(rr) {
+        return rr[rr.YELLOW = 0] = "YELLOW", rr[rr.WHITE = 1] = "WHITE", rr[rr.RED = 2] = "RED", rr[rr.PURPLE = 3] = "PURPLE", rr[rr.PINK = 4] = "PINK", rr[rr.ORANGE = 5] = "ORANGE", rr[rr.MAGENTA = 6] = "MAGENTA", rr[rr.LIME = 7] = "LIME", rr[rr.LIGHT_GRAY = 8] = "LIGHT_GRAY", rr[rr.LIGHT_BLUE = 9] = "LIGHT_BLUE", rr[rr.GREEN = 10] = "GREEN", rr[rr.GRAY = 11] = "GRAY", rr[rr.CYAN = 12] = "CYAN", rr[rr.BROWN = 13] = "BROWN", rr[rr.BLUE = 14] = "BLUE", rr[rr.BLACK = 15] = "BLACK", rr
       }({}),
-      Qe = function(ee) {
-        return ee[ee.ROTATION_1 = 0] = "ROTATION_1", ee[ee.ROTATION_2 = 1] = "ROTATION_2", ee[ee.ROTATION_3 = 2] = "ROTATION_3", ee[ee.ROTATION_4 = 3] = "ROTATION_4", ee
+      br = function(rr) {
+        return rr[rr.ROTATION_1 = 0] = "ROTATION_1", rr[rr.ROTATION_2 = 1] = "ROTATION_2", rr[rr.ROTATION_3 = 2] = "ROTATION_3", rr[rr.ROTATION_4 = 3] = "ROTATION_4", rr
       }({}),
-      Fe = function(ee) {
-        return ee[ee.KART = 0] = "KART", ee[ee.OFF_ROADER = 1] = "OFF_ROADER", ee[ee.CAR = 2] = "CAR", ee[ee.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", ee[ee.ARMORED_CAR = 4] = "ARMORED_CAR", ee[ee.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", ee[ee.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", ee[ee.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", ee
+      kr = function(rr) {
+        return rr[rr.KART = 0] = "KART", rr[rr.OFF_ROADER = 1] = "OFF_ROADER", rr[rr.CAR = 2] = "CAR", rr[rr.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", rr[rr.ARMORED_CAR = 4] = "ARMORED_CAR", rr[rr.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", rr[rr.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", rr[rr.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", rr
       }({});
-    Be.DEFAULT, Be.BOAT, fe.SPEED, Be.GLIDER, Ee.DIAMOND, Be.BALLOON, Ne.BLACK, Be.SLEEPING, Qe.ROTATION_4, Be.RIDING_MOB, Be.CAR, Fe.MOONSTONE_MINING_DRILL, Be.HOVERCRAFT;
-    let ge = function(ee) {
-      return ee[ee.NORMAL = 0] = "NORMAL", ee[ee.GLIDING = 1] = "GLIDING", ee[ee.FLOATING = 2] = "FLOATING", ee
+    pr.DEFAULT, pr.BOAT, sr.SPEED, pr.GLIDER, Kr.DIAMOND, pr.BALLOON, Cr.BLACK, pr.SLEEPING, br.ROTATION_4, pr.RIDING_MOB, pr.CAR, kr.MOONSTONE_MINING_DRILL, pr.HOVERCRAFT;
+    let Sr = function(rr) {
+      return rr[rr.NORMAL = 0] = "NORMAL", rr[rr.GLIDING = 1] = "GLIDING", rr[rr.FLOATING = 2] = "FLOATING", rr
     }({})
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

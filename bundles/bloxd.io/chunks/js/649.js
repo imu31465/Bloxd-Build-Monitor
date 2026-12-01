@@ -1,582 +1,582 @@
 export const id = 649;
 export const ids = [649];
 export const modules = {
-  55530: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      ReadExrDataAsync: () => KM,
-      _ExrTextureLoader: () => UM
+  55125: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      ReadExrDataAsync: () => NL,
+      _ExrTextureLoader: () => RL
     });
-    var Be = Pe(41287),
-      fe = Pe(39582),
-      Ee = Pe(43083);
-    const Ne = 4,
-      Qe = 4,
-      Fe = 1,
-      ge = 2,
-      Ue = 8,
-      Ke = 65536,
-      ke = Ke >> 3,
-      ie = 14,
-      de = 65537,
-      me = 1 << ie,
-      Oe = me - 1,
-      Re = 59,
-      ue = 63,
-      Ze = 2 + ue - Re;
-    var Se, re;
+    var pr = tr(41029),
+      sr = tr(39319),
+      Kr = tr(42839);
+    const Cr = 4,
+      br = 4,
+      kr = 1,
+      Sr = 2,
+      Rr = 8,
+      Nr = 65536,
+      yr = Nr >> 3,
+      qr = 14,
+      Br = 65537,
+      ar = 1 << qr,
+      er = ar - 1,
+      Zr = 59,
+      vr = 63,
+      wr = 2 + vr - Zr;
+    var xr, jr;
 
-    function Ie(ee, Me) {
-      const Pe = new Uint8Array(ee);
-      let Be = 0;
-      for (; 0 != Pe[Me.value + Be];) Be += 1;
-      const fe = (new TextDecoder).decode(Pe.slice(Me.value, Me.value + Be));
-      return Me.value = Me.value + Be + 1, fe
+    function gr(rr, Lr) {
+      const tr = new Uint8Array(rr);
+      let pr = 0;
+      for (; 0 != tr[Lr.value + pr];) pr += 1;
+      const sr = (new TextDecoder).decode(tr.slice(Lr.value, Lr.value + pr));
+      return Lr.value = Lr.value + pr + 1, sr
     }
 
-    function De(ee, Me) {
-      const Pe = ee.getInt32(Me.value, !0);
-      return Me.value += Ne, Pe
+    function cr(rr, Lr) {
+      const tr = rr.getInt32(Lr.value, !0);
+      return Lr.value += Cr, tr
     }
 
-    function be(ee, Me) {
-      const Pe = ee.getUint32(Me.value, !0);
-      return Me.value += Ne, Pe
+    function lr(rr, Lr) {
+      const tr = rr.getUint32(Lr.value, !0);
+      return Lr.value += Cr, tr
     }
 
-    function ve(ee, Me) {
-      const Pe = ee.getUint8(Me.value);
-      return Me.value += Fe, Pe
+    function fr(rr, Lr) {
+      const tr = rr.getUint8(Lr.value);
+      return Lr.value += kr, tr
     }
 
-    function ne(ee, Me) {
-      const Pe = ee.getUint16(Me.value, !0);
-      return Me.value += ge, Pe
+    function ur(rr, Lr) {
+      const tr = rr.getUint16(Lr.value, !0);
+      return Lr.value += Sr, tr
     }
 
-    function Ae(ee, Me) {
-      const Pe = ee[Me.value];
-      return Me.value += Fe, Pe
+    function Hr(rr, Lr) {
+      const tr = rr[Lr.value];
+      return Lr.value += kr, tr
     }
 
-    function ae(ee, Me) {
-      let Pe;
-      return Pe = "getBigInt64" in DataView.prototype ? Number(ee.getBigInt64(Me.value, !0)) : ee.getUint32(Me.value + 4, !0) + Number(ee.getUint32(Me.value, !0) << 32), Me.value += Ue, Pe
+    function Er(rr, Lr) {
+      let tr;
+      return tr = "getBigInt64" in DataView.prototype ? Number(rr.getBigInt64(Lr.value, !0)) : rr.getUint32(Lr.value + 4, !0) + Number(rr.getUint32(Lr.value, !0) << 32), Lr.value += Rr, tr
     }
 
-    function oe(ee, Me) {
-      const Pe = ee.getFloat32(Me.value, !0);
-      return Me.value += Qe, Pe
+    function Yr(rr, Lr) {
+      const tr = rr.getFloat32(Lr.value, !0);
+      return Lr.value += br, tr
     }
 
-    function we(ee, Me) {
-      return (0, Ee.c)(ne(ee, Me))
+    function Fr(rr, Lr) {
+      return (0, Kr.c)(ur(rr, Lr))
     }
 
-    function Je(ee, Me) {
-      return (0, Ee.h)((0, fe.Clamp)(oe(ee, Me), -Ee.g, Ee.g))
+    function ir(rr, Lr) {
+      return (0, Kr.i)((0, sr.Clamp)(Yr(rr, Lr), -Kr.e, Kr.e))
     }
 
-    function Xe(ee, Me, Pe, Be) {
-      switch (Pe) {
+    function nr(rr, Lr, tr, pr) {
+      switch (tr) {
         case "string":
         case "stringvector":
         case "iccProfile":
-          return function(ee, Me, Pe) {
-            const Be = (new TextDecoder).decode(new Uint8Array(ee).slice(Me.value, Me.value + Pe));
-            return Me.value = Me.value + Pe, Be
-          }(ee.buffer, Me, Be);
+          return function(rr, Lr, tr) {
+            const pr = (new TextDecoder).decode(new Uint8Array(rr).slice(Lr.value, Lr.value + tr));
+            return Lr.value = Lr.value + tr, pr
+          }(rr.buffer, Lr, pr);
         case "chlist":
-          return function(ee, Me, Pe) {
-            const Be = Me.value,
-              fe = [];
-            for (; Me.value < Be + Pe - 1;) {
-              const Pe = Ie(ee.buffer, Me),
-                Be = De(ee, Me),
-                Ee = ve(ee, Me);
-              Me.value += 3;
-              const Ne = De(ee, Me),
-                Qe = De(ee, Me);
-              fe.push({
-                name: Pe,
-                pixelType: Be,
-                pLinear: Ee,
-                xSampling: Ne,
-                ySampling: Qe
+          return function(rr, Lr, tr) {
+            const pr = Lr.value,
+              sr = [];
+            for (; Lr.value < pr + tr - 1;) {
+              const tr = gr(rr.buffer, Lr),
+                pr = cr(rr, Lr),
+                Kr = fr(rr, Lr);
+              Lr.value += 3;
+              const Cr = cr(rr, Lr),
+                br = cr(rr, Lr);
+              sr.push({
+                name: tr,
+                pixelType: pr,
+                pLinear: Kr,
+                xSampling: Cr,
+                ySampling: br
               })
             }
-            return Me.value += 1, fe
-          }(ee, Me, Be);
+            return Lr.value += 1, sr
+          }(rr, Lr, pr);
         case "chromaticities":
-          return function(ee, Me) {
+          return function(rr, Lr) {
             return {
-              redX: oe(ee, Me),
-              redY: oe(ee, Me),
-              greenX: oe(ee, Me),
-              greenY: oe(ee, Me),
-              blueX: oe(ee, Me),
-              blueY: oe(ee, Me),
-              whiteX: oe(ee, Me),
-              whiteY: oe(ee, Me)
+              redX: Yr(rr, Lr),
+              redY: Yr(rr, Lr),
+              greenX: Yr(rr, Lr),
+              greenY: Yr(rr, Lr),
+              blueX: Yr(rr, Lr),
+              blueY: Yr(rr, Lr),
+              whiteX: Yr(rr, Lr),
+              whiteY: Yr(rr, Lr)
             }
-          }(ee, Me);
+          }(rr, Lr);
         case "compression":
-          return function(ee, Me) {
-            return ve(ee, Me)
-          }(ee, Me);
+          return function(rr, Lr) {
+            return fr(rr, Lr)
+          }(rr, Lr);
         case "box2i":
-          return function(ee, Me) {
+          return function(rr, Lr) {
             return {
-              xMin: De(ee, Me),
-              yMin: De(ee, Me),
-              xMax: De(ee, Me),
-              yMax: De(ee, Me)
+              xMin: cr(rr, Lr),
+              yMin: cr(rr, Lr),
+              xMax: cr(rr, Lr),
+              yMax: cr(rr, Lr)
             }
-          }(ee, Me);
+          }(rr, Lr);
         case "lineOrder":
-          return function(ee, Me) {
-            const Pe = ve(ee, Me);
-            return re[Pe]
-          }(ee, Me);
+          return function(rr, Lr) {
+            const tr = fr(rr, Lr);
+            return jr[tr]
+          }(rr, Lr);
         case "float":
-          return oe(ee, Me);
+          return Yr(rr, Lr);
         case "v2f":
-          return function(ee, Me) {
-            return [oe(ee, Me), oe(ee, Me)]
-          }(ee, Me);
+          return function(rr, Lr) {
+            return [Yr(rr, Lr), Yr(rr, Lr)]
+          }(rr, Lr);
         case "v3f":
-          return function(ee, Me) {
-            return [oe(ee, Me), oe(ee, Me), oe(ee, Me)]
-          }(ee, Me);
+          return function(rr, Lr) {
+            return [Yr(rr, Lr), Yr(rr, Lr), Yr(rr, Lr)]
+          }(rr, Lr);
         case "int":
-          return De(ee, Me);
+          return cr(rr, Lr);
         case "rational":
-          return function(ee, Me) {
-            return [De(ee, Me), be(ee, Me)]
-          }(ee, Me);
+          return function(rr, Lr) {
+            return [cr(rr, Lr), lr(rr, Lr)]
+          }(rr, Lr);
         case "timecode":
-          return function(ee, Me) {
-            return [be(ee, Me), be(ee, Me)]
-          }(ee, Me);
+          return function(rr, Lr) {
+            return [lr(rr, Lr), lr(rr, Lr)]
+          }(rr, Lr);
         case "preview":
-          return Me.value += Be, "skipped";
+          return Lr.value += pr, "skipped";
         default:
-          return void(Me.value += Be)
+          return void(Lr.value += pr)
       }
     }
 
-    function le(ee) {
-      for (let Me = 1; Me < ee.length; Me++) {
-        const Pe = ee[Me - 1] + ee[Me] - 128;
-        ee[Me] = Pe
+    function Dr(rr) {
+      for (let Lr = 1; Lr < rr.length; Lr++) {
+        const tr = rr[Lr - 1] + rr[Lr] - 128;
+        rr[Lr] = tr
       }
     }
 
-    function Ge(ee, Me) {
-      let Pe = 0,
-        Be = Math.floor((ee.length + 1) / 2),
-        fe = 0;
-      const Ee = ee.length - 1;
-      for (; !(fe > Ee) && (Me[fe++] = ee[Pe++], !(fe > Ee));) Me[fe++] = ee[Be++]
-    }! function(ee) {
-      ee[ee.NO_COMPRESSION = 0] = "NO_COMPRESSION", ee[ee.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", ee[ee.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", ee[ee.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", ee[ee.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", ee[ee.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
-    }(Se || (Se = {})),
-    function(ee) {
-      ee[ee.INCREASING_Y = 0] = "INCREASING_Y", ee[ee.DECREASING_Y = 1] = "DECREASING_Y"
-    }(re || (re = {}));
-    const Ve = 20000630;
+    function Tr(rr, Lr) {
+      let tr = 0,
+        pr = Math.floor((rr.length + 1) / 2),
+        sr = 0;
+      const Kr = rr.length - 1;
+      for (; !(sr > Kr) && (Lr[sr++] = rr[tr++], !(sr > Kr));) Lr[sr++] = rr[pr++]
+    }! function(rr) {
+      rr[rr.NO_COMPRESSION = 0] = "NO_COMPRESSION", rr[rr.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", rr[rr.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", rr[rr.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", rr[rr.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", rr[rr.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
+    }(xr || (xr = {})),
+    function(rr) {
+      rr[rr.INCREASING_Y = 0] = "INCREASING_Y", rr[rr.DECREASING_Y = 1] = "DECREASING_Y"
+    }(jr || (jr = {}));
+    const Jr = 20000630;
 
-    function ye(ee, Me) {
-      if (ee.getUint32(0, !0) != Ve) throw new Error("Incorrect OpenEXR format");
-      const Pe = ee.getUint8(4),
-        fe = ee.getUint8(5),
-        Ee = {
-          singleTile: !!(2 & fe),
-          longName: !!(4 & fe),
-          deepFormat: !!(8 & fe),
-          multiPart: !!(16 & fe)
+    function Wr(rr, Lr) {
+      if (rr.getUint32(0, !0) != Jr) throw new Error("Incorrect OpenEXR format");
+      const tr = rr.getUint8(4),
+        sr = rr.getUint8(5),
+        Kr = {
+          singleTile: !!(2 & sr),
+          longName: !!(4 & sr),
+          deepFormat: !!(8 & sr),
+          multiPart: !!(16 & sr)
         };
-      Me.value = 8;
-      const Ne = {};
-      let Qe = !0;
-      for (; Qe;) {
-        const Pe = Ie(ee.buffer, Me);
-        if (Pe) {
-          const fe = Ie(ee.buffer, Me),
-            Ee = Xe(ee, Me, fe, be(ee, Me));
-          void 0 === Ee ? Be.d.Warn(`Unknown header attribute type ${fe}'.`) : Ne[Pe] = Ee
-        } else Qe = !1
+      Lr.value = 8;
+      const Cr = {};
+      let br = !0;
+      for (; br;) {
+        const tr = gr(rr.buffer, Lr);
+        if (tr) {
+          const sr = gr(rr.buffer, Lr),
+            Kr = nr(rr, Lr, sr, lr(rr, Lr));
+          void 0 === Kr ? pr.b.Warn(`Unknown header attribute type ${sr}'.`) : Cr[tr] = Kr
+        } else br = !1
       }
-      if (0 != (-5 & fe)) throw new Error("Unsupported file format");
+      if (0 != (-5 & sr)) throw new Error("Unsupported file format");
       return {
-        version: Pe,
-        spec: Ee,
-        ...Ne
-      }
-    }
-    const Le = 32768,
-      Ce = 65535;
-
-    function We(ee, Me, Pe, Be, fe) {
-      for (; Pe < ee;) Me = Me << 8 | Ae(Be, fe), Pe += 8;
-      return {
-        l: Me >> (Pe -= ee) & (1 << ee) - 1,
-        c: Me,
-        lc: Pe
+        version: tr,
+        spec: Kr,
+        ...Cr
       }
     }
+    const Pr = 32768,
+      or = 65535;
 
-    function Ye(ee, Me, Pe, Be) {
+    function Or(rr, Lr, tr, pr, sr) {
+      for (; tr < rr;) Lr = Lr << 8 | Hr(pr, sr), tr += 8;
       return {
-        c: ee = ee << 8 | Ae(Pe, Be),
-        lc: Me += 8
+        l: Lr >> (tr -= rr) & (1 << rr) - 1,
+        c: Lr,
+        lc: tr
       }
     }
 
-    function Te(ee, Me, Pe, Be, fe, Ee, Ne, Qe, Fe) {
-      if (ee == Me) {
-        if (Be < 8) {
-          const ee = Ye(Pe, Be, fe, Ee);
-          Pe = ee.c, Be = ee.lc
+    function Ar(rr, Lr, tr, pr) {
+      return {
+        c: rr = rr << 8 | Hr(tr, pr),
+        lc: Lr += 8
+      }
+    }
+
+    function dr(rr, Lr, tr, pr, sr, Kr, Cr, br, kr) {
+      if (rr == Lr) {
+        if (pr < 8) {
+          const rr = Ar(tr, pr, sr, Kr);
+          tr = rr.c, pr = rr.lc
         }
-        let ee = Pe >> (Be -= 8);
-        if (ee = new Uint8Array([ee])[0], Qe.value + ee > Fe) return null;
-        const Me = Ne[Qe.value - 1];
-        for (; ee-- > 0;) Ne[Qe.value++] = Me
+        let rr = tr >> (pr -= 8);
+        if (rr = new Uint8Array([rr])[0], br.value + rr > kr) return null;
+        const Lr = Cr[br.value - 1];
+        for (; rr-- > 0;) Cr[br.value++] = Lr
       } else {
-        if (!(Qe.value < Fe)) return null;
-        Ne[Qe.value++] = ee
+        if (!(br.value < kr)) return null;
+        Cr[br.value++] = rr
       }
       return {
-        c: Pe,
-        lc: Be
+        c: tr,
+        lc: pr
       }
     }
-    const xe = new Array(59);
+    const Ir = new Array(59);
 
-    function He(ee, Me, Pe, Be, fe, Ee) {
-      const Ne = Me;
-      let Qe = 0,
-        Fe = 0;
-      for (; Be <= fe; Be++) {
-        if (Ne.value - Me.value > Pe) return;
-        let ge = We(6, Qe, Fe, ee, Ne);
-        const Ue = ge.l;
-        if (Qe = ge.c, Fe = ge.lc, Ee[Be] = Ue, Ue == ue) {
-          if (Ne.value - Me.value > Pe) throw new Error("Error in HufUnpackEncTable");
-          ge = We(8, Qe, Fe, ee, Ne);
-          let Ue = ge.l + Ze;
-          if (Qe = ge.c, Fe = ge.lc, Be + Ue > fe + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; Ue--;) Ee[Be++] = 0;
-          Be--
-        } else if (Ue >= Re) {
-          let ee = Ue - Re + 2;
-          if (Be + ee > fe + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; ee--;) Ee[Be++] = 0;
-          Be--
+    function Xr(rr, Lr, tr, pr, sr, Kr) {
+      const Cr = Lr;
+      let br = 0,
+        kr = 0;
+      for (; pr <= sr; pr++) {
+        if (Cr.value - Lr.value > tr) return;
+        let Sr = Or(6, br, kr, rr, Cr);
+        const Rr = Sr.l;
+        if (br = Sr.c, kr = Sr.lc, Kr[pr] = Rr, Rr == vr) {
+          if (Cr.value - Lr.value > tr) throw new Error("Error in HufUnpackEncTable");
+          Sr = Or(8, br, kr, rr, Cr);
+          let Rr = Sr.l + wr;
+          if (br = Sr.c, kr = Sr.lc, pr + Rr > sr + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; Rr--;) Kr[pr++] = 0;
+          pr--
+        } else if (Rr >= Zr) {
+          let rr = Rr - Zr + 2;
+          if (pr + rr > sr + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; rr--;) Kr[pr++] = 0;
+          pr--
         }
-      }! function(ee) {
-        for (let Pe = 0; Pe <= 58; ++Pe) xe[Pe] = 0;
-        for (let Pe = 0; Pe < de; ++Pe) xe[ee[Pe]] += 1;
-        let Me = 0;
-        for (let Pe = 58; Pe > 0; --Pe) {
-          const ee = Me + xe[Pe] >> 1;
-          xe[Pe] = Me, Me = ee
+      }! function(rr) {
+        for (let tr = 0; tr <= 58; ++tr) Ir[tr] = 0;
+        for (let tr = 0; tr < Br; ++tr) Ir[rr[tr]] += 1;
+        let Lr = 0;
+        for (let tr = 58; tr > 0; --tr) {
+          const rr = Lr + Ir[tr] >> 1;
+          Ir[tr] = Lr, Lr = rr
         }
-        for (let Pe = 0; Pe < de; ++Pe) {
-          const Me = ee[Pe];
-          Me > 0 && (ee[Pe] = Me | xe[Me]++ << 6)
+        for (let tr = 0; tr < Br; ++tr) {
+          const Lr = rr[tr];
+          Lr > 0 && (rr[tr] = Lr | Ir[Lr]++ << 6)
         }
-      }(Ee)
+      }(Kr)
     }
 
-    function qe(ee) {
-      return 63 & ee
+    function Mr(rr) {
+      return 63 & rr
     }
 
-    function ze(ee) {
-      return ee >> 6
+    function hr(rr) {
+      return rr >> 6
     }
 
-    function pe(ee, Me, Pe, Be, fe, Ee) {
-      const Ne = Pe.value,
-        Qe = be(Me, Pe),
-        Fe = be(Me, Pe);
-      Pe.value += 4;
-      const ge = be(Me, Pe);
-      if (Pe.value += 4, Qe < 0 || Qe >= de || Fe < 0 || Fe >= de) throw new Error("Wrong HUF_ENCSIZE");
-      const Ue = new Array(de),
-        Ke = new Array(me);
-      ! function(ee) {
-        for (let Me = 0; Me < me; Me++) ee[Me] = {}, ee[Me].len = 0, ee[Me].lit = 0, ee[Me].p = null
-      }(Ke);
-      if (He(ee, Pe, Be - (Pe.value - Ne), Qe, Fe, Ue), ge > 8 * (Be - (Pe.value - Ne))) throw new Error("Wrong hufUncompress");
-      ! function(ee, Me, Pe, Be) {
-        for (; Me <= Pe; Me++) {
-          const Pe = ze(ee[Me]),
-            fe = qe(ee[Me]);
-          if (Pe >> fe) throw new Error("Invalid table entry");
-          if (fe > ie) {
-            const ee = Be[Pe >> fe - ie];
-            if (ee.len) throw new Error("Invalid table entry");
-            if (ee.lit++, ee.p) {
-              const Me = ee.p;
-              ee.p = new Array(ee.lit);
-              for (let Pe = 0; Pe < ee.lit - 1; ++Pe) ee.p[Pe] = Me[Pe]
-            } else ee.p = new Array(1);
-            ee.p[ee.lit - 1] = Me
-          } else if (fe) {
-            let ee = 0;
-            for (let Ee = 1 << ie - fe; Ee > 0; Ee--) {
-              const Ee = Be[(Pe << ie - fe) + ee];
-              if (Ee.len || Ee.p) throw new Error("Invalid table entry");
-              Ee.len = fe, Ee.lit = Me, ee++
+    function mr(rr, Lr, tr, pr, sr, Kr) {
+      const Cr = tr.value,
+        br = lr(Lr, tr),
+        kr = lr(Lr, tr);
+      tr.value += 4;
+      const Sr = lr(Lr, tr);
+      if (tr.value += 4, br < 0 || br >= Br || kr < 0 || kr >= Br) throw new Error("Wrong HUF_ENCSIZE");
+      const Rr = new Array(Br),
+        Nr = new Array(ar);
+      ! function(rr) {
+        for (let Lr = 0; Lr < ar; Lr++) rr[Lr] = {}, rr[Lr].len = 0, rr[Lr].lit = 0, rr[Lr].p = null
+      }(Nr);
+      if (Xr(rr, tr, pr - (tr.value - Cr), br, kr, Rr), Sr > 8 * (pr - (tr.value - Cr))) throw new Error("Wrong hufUncompress");
+      ! function(rr, Lr, tr, pr) {
+        for (; Lr <= tr; Lr++) {
+          const tr = hr(rr[Lr]),
+            sr = Mr(rr[Lr]);
+          if (tr >> sr) throw new Error("Invalid table entry");
+          if (sr > qr) {
+            const rr = pr[tr >> sr - qr];
+            if (rr.len) throw new Error("Invalid table entry");
+            if (rr.lit++, rr.p) {
+              const Lr = rr.p;
+              rr.p = new Array(rr.lit);
+              for (let tr = 0; tr < rr.lit - 1; ++tr) rr.p[tr] = Lr[tr]
+            } else rr.p = new Array(1);
+            rr.p[rr.lit - 1] = Lr
+          } else if (sr) {
+            let rr = 0;
+            for (let Kr = 1 << qr - sr; Kr > 0; Kr--) {
+              const Kr = pr[(tr << qr - sr) + rr];
+              if (Kr.len || Kr.p) throw new Error("Invalid table entry");
+              Kr.len = sr, Kr.lit = Lr, rr++
             }
           }
         }
-      }(Ue, Qe, Fe, Ke),
-      function(ee, Me, Pe, Be, fe, Ee, Ne, Qe, Fe) {
-        let ge = 0,
-          Ue = 0;
-        const Ke = Ne,
-          ke = Math.trunc(Be.value + (fe + 7) / 8);
-        for (; Be.value < ke;) {
-          let fe = Ye(ge, Ue, Pe, Be);
-          for (ge = fe.c, Ue = fe.lc; Ue >= ie;) {
-            const Ne = Me[ge >> Ue - ie & Oe];
-            if (Ne.len) {
-              Ue -= Ne.len;
-              const ee = Te(Ne.lit, Ee, ge, Ue, Pe, Be, Qe, Fe, Ke);
-              ee && (ge = ee.c, Ue = ee.lc)
+      }(Rr, br, kr, Nr),
+      function(rr, Lr, tr, pr, sr, Kr, Cr, br, kr) {
+        let Sr = 0,
+          Rr = 0;
+        const Nr = Cr,
+          yr = Math.trunc(pr.value + (sr + 7) / 8);
+        for (; pr.value < yr;) {
+          let sr = Ar(Sr, Rr, tr, pr);
+          for (Sr = sr.c, Rr = sr.lc; Rr >= qr;) {
+            const Cr = Lr[Sr >> Rr - qr & er];
+            if (Cr.len) {
+              Rr -= Cr.len;
+              const rr = dr(Cr.lit, Kr, Sr, Rr, tr, pr, br, kr, Nr);
+              rr && (Sr = rr.c, Rr = rr.lc)
             } else {
-              if (!Ne.p) throw new Error("hufDecode issues");
-              let Me;
-              for (Me = 0; Me < Ne.lit; Me++) {
-                const ie = qe(ee[Ne.p[Me]]);
-                for (; Ue < ie && Be.value < ke;) fe = Ye(ge, Ue, Pe, Be), ge = fe.c, Ue = fe.lc;
-                if (Ue >= ie && ze(ee[Ne.p[Me]]) == (ge >> Ue - ie & (1 << ie) - 1)) {
-                  Ue -= ie;
-                  const ee = Te(Ne.p[Me], Ee, ge, Ue, Pe, Be, Qe, Fe, Ke);
-                  ee && (ge = ee.c, Ue = ee.lc);
+              if (!Cr.p) throw new Error("hufDecode issues");
+              let Lr;
+              for (Lr = 0; Lr < Cr.lit; Lr++) {
+                const qr = Mr(rr[Cr.p[Lr]]);
+                for (; Rr < qr && pr.value < yr;) sr = Ar(Sr, Rr, tr, pr), Sr = sr.c, Rr = sr.lc;
+                if (Rr >= qr && hr(rr[Cr.p[Lr]]) == (Sr >> Rr - qr & (1 << qr) - 1)) {
+                  Rr -= qr;
+                  const rr = dr(Cr.p[Lr], Kr, Sr, Rr, tr, pr, br, kr, Nr);
+                  rr && (Sr = rr.c, Rr = rr.lc);
                   break
                 }
               }
-              if (Me == Ne.lit) throw new Error("HufDecode issues")
+              if (Lr == Cr.lit) throw new Error("HufDecode issues")
             }
           }
         }
-        const de = 8 - fe & 7;
-        for (ge >>= de, Ue -= de; Ue > 0;) {
-          const ee = Me[ge << ie - Ue & Oe];
-          if (!ee.len) throw new Error("HufDecode issues");
+        const Br = 8 - sr & 7;
+        for (Sr >>= Br, Rr -= Br; Rr > 0;) {
+          const rr = Lr[Sr << qr - Rr & er];
+          if (!rr.len) throw new Error("HufDecode issues");
           {
-            Ue -= ee.len;
-            const Me = Te(ee.lit, Ee, ge, Ue, Pe, Be, Qe, Fe, Ke);
-            Me && (ge = Me.c, Ue = Me.lc)
+            Rr -= rr.len;
+            const Lr = dr(rr.lit, Kr, Sr, Rr, tr, pr, br, kr, Nr);
+            Lr && (Sr = Lr.c, Rr = Lr.lc)
           }
         }
-      }(Ue, Ke, ee, Pe, ge, Fe, Ee, fe, {
+      }(Rr, Nr, rr, tr, Sr, kr, Kr, sr, {
         value: 0
       })
     }
 
-    function ce(ee) {
-      return 65535 & ee
+    function Gr(rr) {
+      return 65535 & rr
     }
 
-    function je(ee) {
-      const Me = ce(ee);
-      return Me > 32767 ? Me - 65536 : Me
+    function Qr(rr) {
+      const Lr = Gr(rr);
+      return Lr > 32767 ? Lr - 65536 : Lr
     }
 
-    function se(ee, Me) {
-      const Pe = je(ee),
-        Be = je(Me),
-        fe = Pe + (1 & Be) + (Be >> 1);
+    function Vr(rr, Lr) {
+      const tr = Qr(rr),
+        pr = Qr(Lr),
+        sr = tr + (1 & pr) + (pr >> 1);
       return {
-        a: fe,
-        b: fe - Be
+        a: sr,
+        b: sr - pr
       }
     }
 
-    function he(ee, Me) {
-      const Pe = ce(ee),
-        Be = ce(Me),
-        fe = Pe - (Be >> 1) & Ce;
+    function zr(rr, Lr) {
+      const tr = Gr(rr),
+        pr = Gr(Lr),
+        sr = tr - (pr >> 1) & or;
       return {
-        a: Be + fe - Le & Ce,
-        b: fe
+        a: pr + sr - Pr & or,
+        b: sr
       }
     }
 
-    function te(ee, Me, Pe, Be, fe, Ee, Ne) {
-      const Qe = Ne < 16384,
-        Fe = Pe > fe ? fe : Pe;
-      let ge, Ue, Ke = 1;
-      for (; Ke <= Fe;) Ke <<= 1;
-      for (Ke >>= 1, ge = Ke, Ke >>= 1; Ke >= 1;) {
-        Ue = 0;
-        const Ne = Ue + Ee * (fe - ge),
-          Fe = Ee * Ke,
-          ke = Ee * ge,
-          ie = Be * Ke,
-          de = Be * ge;
-        let me, Oe, Re, ue;
-        for (; Ue <= Ne; Ue += ke) {
-          let fe = Ue;
-          const Ee = Ue + Be * (Pe - ge);
-          for (; fe <= Ee; fe += de) {
-            const Pe = fe + ie,
-              Be = fe + Fe,
-              Ee = Be + ie;
-            if (Qe) {
-              let Ne = se(ee[fe + Me], ee[Be + Me]);
-              me = Ne.a, Re = Ne.b, Ne = se(ee[Pe + Me], ee[Ee + Me]), Oe = Ne.a, ue = Ne.b, Ne = se(me, Oe), ee[fe + Me] = Ne.a, ee[Pe + Me] = Ne.b, Ne = se(Re, ue), ee[Be + Me] = Ne.a, ee[Ee + Me] = Ne.b
+    function Ur(rr, Lr, tr, pr, sr, Kr, Cr) {
+      const br = Cr < 16384,
+        kr = tr > sr ? sr : tr;
+      let Sr, Rr, Nr = 1;
+      for (; Nr <= kr;) Nr <<= 1;
+      for (Nr >>= 1, Sr = Nr, Nr >>= 1; Nr >= 1;) {
+        Rr = 0;
+        const Cr = Rr + Kr * (sr - Sr),
+          kr = Kr * Nr,
+          yr = Kr * Sr,
+          qr = pr * Nr,
+          Br = pr * Sr;
+        let ar, er, Zr, vr;
+        for (; Rr <= Cr; Rr += yr) {
+          let sr = Rr;
+          const Kr = Rr + pr * (tr - Sr);
+          for (; sr <= Kr; sr += Br) {
+            const tr = sr + qr,
+              pr = sr + kr,
+              Kr = pr + qr;
+            if (br) {
+              let Cr = Vr(rr[sr + Lr], rr[pr + Lr]);
+              ar = Cr.a, Zr = Cr.b, Cr = Vr(rr[tr + Lr], rr[Kr + Lr]), er = Cr.a, vr = Cr.b, Cr = Vr(ar, er), rr[sr + Lr] = Cr.a, rr[tr + Lr] = Cr.b, Cr = Vr(Zr, vr), rr[pr + Lr] = Cr.a, rr[Kr + Lr] = Cr.b
             } else {
-              let Ne = he(ee[fe + Me], ee[Be + Me]);
-              me = Ne.a, Re = Ne.b, Ne = he(ee[Pe + Me], ee[Ee + Me]), Oe = Ne.a, ue = Ne.b, Ne = he(me, Oe), ee[fe + Me] = Ne.a, ee[Pe + Me] = Ne.b, Ne = he(Re, ue), ee[Be + Me] = Ne.a, ee[Ee + Me] = Ne.b
+              let Cr = zr(rr[sr + Lr], rr[pr + Lr]);
+              ar = Cr.a, Zr = Cr.b, Cr = zr(rr[tr + Lr], rr[Kr + Lr]), er = Cr.a, vr = Cr.b, Cr = zr(ar, er), rr[sr + Lr] = Cr.a, rr[tr + Lr] = Cr.b, Cr = zr(Zr, vr), rr[pr + Lr] = Cr.a, rr[Kr + Lr] = Cr.b
             }
           }
-          if (Pe & Ke) {
-            const Pe = fe + Fe;
-            let Be;
-            Be = Qe ? se(ee[fe + Me], ee[Pe + Me]) : he(ee[fe + Me], ee[Pe + Me]), me = Be.a, ee[Pe + Me] = Be.b, ee[fe + Me] = me
+          if (tr & Nr) {
+            const tr = sr + kr;
+            let pr;
+            pr = br ? Vr(rr[sr + Lr], rr[tr + Lr]) : zr(rr[sr + Lr], rr[tr + Lr]), ar = pr.a, rr[tr + Lr] = pr.b, rr[sr + Lr] = ar
           }
         }
-        if (fe & Ke) {
-          let fe = Ue;
-          const Ee = Ue + Be * (Pe - ge);
-          for (; fe <= Ee; fe += de) {
-            const Pe = fe + ie;
-            let Be;
-            Be = Qe ? se(ee[fe + Me], ee[Pe + Me]) : he(ee[fe + Me], ee[Pe + Me]), me = Be.a, ee[Pe + Me] = Be.b, ee[fe + Me] = me
+        if (sr & Nr) {
+          let sr = Rr;
+          const Kr = Rr + pr * (tr - Sr);
+          for (; sr <= Kr; sr += Br) {
+            const tr = sr + qr;
+            let pr;
+            pr = br ? Vr(rr[sr + Lr], rr[tr + Lr]) : zr(rr[sr + Lr], rr[tr + Lr]), ar = pr.a, rr[tr + Lr] = pr.b, rr[sr + Lr] = ar
           }
         }
-        ge = Ke, Ke >>= 1
+        Sr = Nr, Nr >>= 1
       }
-      return Ue
+      return Rr
     }
 
-    function eM(ee) {
-      return new DataView(ee.array.buffer, ee.offset.value, ee.size)
+    function rL(rr) {
+      return new DataView(rr.array.buffer, rr.offset.value, rr.size)
     }
 
-    function MM(ee) {
-      const Me = ee.viewer.buffer.slice(ee.offset.value, ee.offset.value + ee.size),
-        Pe = new Uint8Array(function(ee) {
-          let Me = ee.byteLength;
-          const Pe = [];
-          let Be = 0;
-          const fe = new DataView(ee);
-          for (; Me > 0;) {
-            const ee = fe.getInt8(Be++);
-            if (ee < 0) {
-              const Ee = -ee;
-              Me -= Ee + 1;
-              for (let ee = 0; ee < Ee; ee++) Pe.push(fe.getUint8(Be++))
+    function LL(rr) {
+      const Lr = rr.viewer.buffer.slice(rr.offset.value, rr.offset.value + rr.size),
+        tr = new Uint8Array(function(rr) {
+          let Lr = rr.byteLength;
+          const tr = [];
+          let pr = 0;
+          const sr = new DataView(rr);
+          for (; Lr > 0;) {
+            const rr = sr.getInt8(pr++);
+            if (rr < 0) {
+              const Kr = -rr;
+              Lr -= Kr + 1;
+              for (let rr = 0; rr < Kr; rr++) tr.push(sr.getUint8(pr++))
             } else {
-              const Ee = ee;
-              Me -= 2;
-              const Ne = fe.getUint8(Be++);
-              for (let ee = 0; ee < Ee + 1; ee++) Pe.push(Ne)
+              const Kr = rr;
+              Lr -= 2;
+              const Cr = sr.getUint8(pr++);
+              for (let rr = 0; rr < Kr + 1; rr++) tr.push(Cr)
             }
           }
-          return Pe
-        }(Me)),
-        Be = new Uint8Array(Pe.length);
-      return le(Pe), Ge(Pe, Be), new DataView(Be.buffer)
+          return tr
+        }(Lr)),
+        pr = new Uint8Array(tr.length);
+      return Dr(tr), Tr(tr, pr), new DataView(pr.buffer)
     }
 
-    function PM(ee) {
-      const Me = ee.array.slice(ee.offset.value, ee.offset.value + ee.size),
-        Pe = fflate.unzlibSync(Me),
-        Be = new Uint8Array(Pe.length);
-      return le(Pe), Ge(Pe, Be), new DataView(Be.buffer)
+    function tL(rr) {
+      const Lr = rr.array.slice(rr.offset.value, rr.offset.value + rr.size),
+        tr = fflate.unzlibSync(Lr),
+        pr = new Uint8Array(tr.length);
+      return Dr(tr), Tr(tr, pr), new DataView(pr.buffer)
     }
 
-    function BM(ee) {
-      const Me = ee.array.slice(ee.offset.value, ee.offset.value + ee.size),
-        Pe = fflate.unzlibSync(Me),
-        Be = ee.lines * ee.channels * ee.width,
-        fe = 1 == ee.type ? new Uint16Array(Be) : new Uint32Array(Be);
-      let Ee = 0,
-        Ne = 0;
-      const Qe = new Array(4);
-      for (let Fe = 0; Fe < ee.lines; Fe++)
-        for (let Me = 0; Me < ee.channels; Me++) {
-          let Me = 0;
-          switch (ee.type) {
+    function pL(rr) {
+      const Lr = rr.array.slice(rr.offset.value, rr.offset.value + rr.size),
+        tr = fflate.unzlibSync(Lr),
+        pr = rr.lines * rr.channels * rr.width,
+        sr = 1 == rr.type ? new Uint16Array(pr) : new Uint32Array(pr);
+      let Kr = 0,
+        Cr = 0;
+      const br = new Array(4);
+      for (let kr = 0; kr < rr.lines; kr++)
+        for (let Lr = 0; Lr < rr.channels; Lr++) {
+          let Lr = 0;
+          switch (rr.type) {
             case 1:
-              Qe[0] = Ee, Qe[1] = Qe[0] + ee.width, Ee = Qe[1] + ee.width;
-              for (let Be = 0; Be < ee.width; ++Be) {
-                Me += Pe[Qe[0]++] << 8 | Pe[Qe[1]++], fe[Ne] = Me, Ne++
+              br[0] = Kr, br[1] = br[0] + rr.width, Kr = br[1] + rr.width;
+              for (let pr = 0; pr < rr.width; ++pr) {
+                Lr += tr[br[0]++] << 8 | tr[br[1]++], sr[Cr] = Lr, Cr++
               }
               break;
             case 2:
-              Qe[0] = Ee, Qe[1] = Qe[0] + ee.width, Qe[2] = Qe[1] + ee.width, Ee = Qe[2] + ee.width;
-              for (let Be = 0; Be < ee.width; ++Be) {
-                Me += Pe[Qe[0]++] << 24 | Pe[Qe[1]++] << 16 | Pe[Qe[2]++] << 8, fe[Ne] = Me, Ne++
+              br[0] = Kr, br[1] = br[0] + rr.width, br[2] = br[1] + rr.width, Kr = br[2] + rr.width;
+              for (let pr = 0; pr < rr.width; ++pr) {
+                Lr += tr[br[0]++] << 24 | tr[br[1]++] << 16 | tr[br[2]++] << 8, sr[Cr] = Lr, Cr++
               }
           }
         }
-      return new DataView(fe.buffer)
+      return new DataView(sr.buffer)
     }
 
-    function fM(ee) {
-      const Me = ee.viewer,
-        Pe = {
-          value: ee.offset.value
+    function sL(rr) {
+      const Lr = rr.viewer,
+        tr = {
+          value: rr.offset.value
         },
-        Be = new Uint16Array(ee.width * ee.scanlineBlockSize * (ee.channels * ee.type)),
-        fe = new Uint8Array(ke);
-      let Ee = 0;
-      const Ne = new Array(ee.channels);
-      for (let ge = 0; ge < ee.channels; ge++) Ne[ge] = {}, Ne[ge].start = Ee, Ne[ge].end = Ne[ge].start, Ne[ge].nx = ee.width, Ne[ge].ny = ee.lines, Ne[ge].size = ee.type, Ee += Ne[ge].nx * Ne[ge].ny * Ne[ge].size;
-      const Qe = ne(Me, Pe),
-        Fe = ne(Me, Pe);
-      if (Fe >= ke) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
-      if (Qe <= Fe)
-        for (let ge = 0; ge < Fe - Qe + 1; ge++) fe[ge + Qe] = ve(Me, Pe);
-      const Ue = new Uint16Array(Ke),
-        ie = function(ee, Me) {
-          let Pe = 0;
-          for (let fe = 0; fe < Ke; ++fe)(0 == fe || ee[fe >> 3] & 1 << (7 & fe)) && (Me[Pe++] = fe);
-          const Be = Pe - 1;
-          for (; Pe < Ke;) Me[Pe++] = 0;
-          return Be
-        }(fe, Ue),
-        de = be(Me, Pe);
-      pe(ee.array, Me, Pe, de, Be, Ee);
-      for (let ge = 0; ge < ee.channels; ++ge) {
-        const ee = Ne[ge];
-        for (let Me = 0; Me < Ne[ge].size; ++Me) te(Be, ee.start + Me, ee.nx, ee.size, ee.ny, ee.nx * ee.size, ie)
-      }! function(ee, Me, Pe) {
-        for (let Be = 0; Be < Pe; ++Be) Me[Be] = ee[Me[Be]]
-      }(Ue, Be, Ee);
-      let me = 0;
-      const Oe = new Uint8Array(Be.buffer.byteLength);
-      for (let Ke = 0; Ke < ee.lines; Ke++)
-        for (let Me = 0; Me < ee.channels; Me++) {
-          const ee = Ne[Me],
-            Pe = ee.nx * ee.size,
-            fe = new Uint8Array(Be.buffer, ee.end * ge, Pe * ge);
-          Oe.set(fe, me), me += Pe * ge, ee.end += Pe
+        pr = new Uint16Array(rr.width * rr.scanlineBlockSize * (rr.channels * rr.type)),
+        sr = new Uint8Array(yr);
+      let Kr = 0;
+      const Cr = new Array(rr.channels);
+      for (let Sr = 0; Sr < rr.channels; Sr++) Cr[Sr] = {}, Cr[Sr].start = Kr, Cr[Sr].end = Cr[Sr].start, Cr[Sr].nx = rr.width, Cr[Sr].ny = rr.lines, Cr[Sr].size = rr.type, Kr += Cr[Sr].nx * Cr[Sr].ny * Cr[Sr].size;
+      const br = ur(Lr, tr),
+        kr = ur(Lr, tr);
+      if (kr >= yr) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
+      if (br <= kr)
+        for (let Sr = 0; Sr < kr - br + 1; Sr++) sr[Sr + br] = fr(Lr, tr);
+      const Rr = new Uint16Array(Nr),
+        qr = function(rr, Lr) {
+          let tr = 0;
+          for (let sr = 0; sr < Nr; ++sr)(0 == sr || rr[sr >> 3] & 1 << (7 & sr)) && (Lr[tr++] = sr);
+          const pr = tr - 1;
+          for (; tr < Nr;) Lr[tr++] = 0;
+          return pr
+        }(sr, Rr),
+        Br = lr(Lr, tr);
+      mr(rr.array, Lr, tr, Br, pr, Kr);
+      for (let Sr = 0; Sr < rr.channels; ++Sr) {
+        const rr = Cr[Sr];
+        for (let Lr = 0; Lr < Cr[Sr].size; ++Lr) Ur(pr, rr.start + Lr, rr.nx, rr.size, rr.ny, rr.nx * rr.size, qr)
+      }! function(rr, Lr, tr) {
+        for (let pr = 0; pr < tr; ++pr) Lr[pr] = rr[Lr[pr]]
+      }(Rr, pr, Kr);
+      let ar = 0;
+      const er = new Uint8Array(pr.buffer.byteLength);
+      for (let Nr = 0; Nr < rr.lines; Nr++)
+        for (let Lr = 0; Lr < rr.channels; Lr++) {
+          const rr = Cr[Lr],
+            tr = rr.nx * rr.size,
+            sr = new Uint8Array(pr.buffer, rr.end * Sr, tr * Sr);
+          er.set(sr, ar), ar += tr * Sr, rr.end += tr
         }
-      return new DataView(Oe.buffer)
+      return new DataView(er.buffer)
     }
-    var EM, NM = Pe(43104);
-    ! function(ee) {
-      ee[ee.Float = 0] = "Float", ee[ee.HalfFloat = 1] = "HalfFloat"
-    }(EM || (EM = {}));
-    class QM {}
-    async function FM(ee, Me, Pe, Be) {
-      const fe = {
+    var KL, CL = tr(42866);
+    ! function(rr) {
+      rr[rr.Float = 0] = "Float", rr[rr.HalfFloat = 1] = "HalfFloat"
+    }(KL || (KL = {}));
+    class bL {}
+    async function kL(rr, Lr, tr, pr) {
+      const sr = {
         size: 0,
-        viewer: Me,
-        array: new Uint8Array(Me.buffer),
-        offset: Pe,
-        width: ee.dataWindow.xMax - ee.dataWindow.xMin + 1,
-        height: ee.dataWindow.yMax - ee.dataWindow.yMin + 1,
-        channels: ee.channels.length,
+        viewer: Lr,
+        array: new Uint8Array(Lr.buffer),
+        offset: tr,
+        width: rr.dataWindow.xMax - rr.dataWindow.xMin + 1,
+        height: rr.dataWindow.yMax - rr.dataWindow.yMin + 1,
+        channels: rr.channels.length,
         channelLineOffsets: {},
         scanOrder: () => 0,
         bytesPerLine: 0,
@@ -595,174 +595,174 @@ export const modules = {
         linearSpace: !1,
         textureType: 0
       };
-      switch (ee.compression) {
-        case Se.NO_COMPRESSION:
-          fe.lines = 1, fe.uncompress = eM;
+      switch (rr.compression) {
+        case xr.NO_COMPRESSION:
+          sr.lines = 1, sr.uncompress = rL;
           break;
-        case Se.RLE_COMPRESSION:
-          fe.lines = 1, fe.uncompress = MM;
+        case xr.RLE_COMPRESSION:
+          sr.lines = 1, sr.uncompress = LL;
           break;
-        case Se.ZIPS_COMPRESSION:
-          fe.lines = 1, fe.uncompress = PM, await NM.f.LoadScriptAsync(QM.FFLATEUrl);
+        case xr.ZIPS_COMPRESSION:
+          sr.lines = 1, sr.uncompress = tL, await CL.j.LoadScriptAsync(bL.FFLATEUrl);
           break;
-        case Se.ZIP_COMPRESSION:
-          fe.lines = 16, fe.uncompress = PM, await NM.f.LoadScriptAsync(QM.FFLATEUrl);
+        case xr.ZIP_COMPRESSION:
+          sr.lines = 16, sr.uncompress = tL, await CL.j.LoadScriptAsync(bL.FFLATEUrl);
           break;
-        case Se.PIZ_COMPRESSION:
-          fe.lines = 32, fe.uncompress = fM;
+        case xr.PIZ_COMPRESSION:
+          sr.lines = 32, sr.uncompress = sL;
           break;
-        case Se.PXR24_COMPRESSION:
-          fe.lines = 16, fe.uncompress = BM, await NM.f.LoadScriptAsync(QM.FFLATEUrl);
+        case xr.PXR24_COMPRESSION:
+          sr.lines = 16, sr.uncompress = pL, await CL.j.LoadScriptAsync(bL.FFLATEUrl);
           break;
         default:
-          throw new Error(Se[ee.compression] + " is unsupported")
+          throw new Error(xr[rr.compression] + " is unsupported")
       }
-      fe.scanlineBlockSize = fe.lines;
-      const Ee = {};
-      for (const Qe of ee.channels) switch (Qe.name) {
+      sr.scanlineBlockSize = sr.lines;
+      const Kr = {};
+      for (const br of rr.channels) switch (br.name) {
         case "R":
         case "G":
         case "B":
         case "A":
         case "Y":
-          Ee[Qe.name] = !0, fe.type = Qe.pixelType
+          Kr[br.name] = !0, sr.type = br.pixelType
       }
-      let Ne = !1;
-      if (Ee.R && Ee.G && Ee.B && Ee.A) fe.outputChannels = 4, fe.decodeChannels = {
+      let Cr = !1;
+      if (Kr.R && Kr.G && Kr.B && Kr.A) sr.outputChannels = 4, sr.decodeChannels = {
         R: 0,
         G: 1,
         B: 2,
         A: 3
       };
-      else if (Ee.R && Ee.G && Ee.B) Ne = !0, fe.outputChannels = 4, fe.decodeChannels = {
+      else if (Kr.R && Kr.G && Kr.B) Cr = !0, sr.outputChannels = 4, sr.decodeChannels = {
         R: 0,
         G: 1,
         B: 2,
         A: 3
       };
-      else if (Ee.R && Ee.G) fe.outputChannels = 2, fe.decodeChannels = {
+      else if (Kr.R && Kr.G) sr.outputChannels = 2, sr.decodeChannels = {
         R: 0,
         G: 1
       };
-      else if (Ee.R) fe.outputChannels = 1, fe.decodeChannels = {
+      else if (Kr.R) sr.outputChannels = 1, sr.decodeChannels = {
         R: 0
       };
       else {
-        if (!Ee.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
-        fe.outputChannels = 1, fe.decodeChannels = {
+        if (!Kr.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
+        sr.outputChannels = 1, sr.decodeChannels = {
           Y: 0
         }
       }
-      if (1 === fe.type) switch (Be) {
-        case EM.Float:
-          fe.getter = we, fe.inputSize = ge;
+      if (1 === sr.type) switch (pr) {
+        case KL.Float:
+          sr.getter = Fr, sr.inputSize = Sr;
           break;
-        case EM.HalfFloat:
-          fe.getter = ne, fe.inputSize = ge
+        case KL.HalfFloat:
+          sr.getter = ur, sr.inputSize = Sr
       } else {
-        if (2 !== fe.type) throw new Error("Unsupported pixelType " + fe.type + " for " + ee.compression);
-        switch (Be) {
-          case EM.Float:
-            fe.getter = oe, fe.inputSize = Qe;
+        if (2 !== sr.type) throw new Error("Unsupported pixelType " + sr.type + " for " + rr.compression);
+        switch (pr) {
+          case KL.Float:
+            sr.getter = Yr, sr.inputSize = br;
             break;
-          case EM.HalfFloat:
-            fe.getter = Je, fe.inputSize = Qe
+          case KL.HalfFloat:
+            sr.getter = ir, sr.inputSize = br
         }
       }
-      fe.blockCount = fe.height / fe.scanlineBlockSize;
-      for (let Qe = 0; Qe < fe.blockCount; Qe++) ae(Me, Pe);
-      const Fe = fe.width * fe.height * fe.outputChannels;
-      switch (Be) {
-        case EM.Float:
-          fe.byteArray = new Float32Array(Fe), fe.textureType = 1, Ne && fe.byteArray.fill(1, 0, Fe);
+      sr.blockCount = sr.height / sr.scanlineBlockSize;
+      for (let br = 0; br < sr.blockCount; br++) Er(Lr, tr);
+      const kr = sr.width * sr.height * sr.outputChannels;
+      switch (pr) {
+        case KL.Float:
+          sr.byteArray = new Float32Array(kr), sr.textureType = 1, Cr && sr.byteArray.fill(1, 0, kr);
           break;
-        case EM.HalfFloat:
-          fe.byteArray = new Uint16Array(Fe), fe.textureType = 2, Ne && fe.byteArray.fill(15360, 0, Fe);
+        case KL.HalfFloat:
+          sr.byteArray = new Uint16Array(kr), sr.textureType = 2, Cr && sr.byteArray.fill(15360, 0, kr);
           break;
         default:
-          throw new Error("Unsupported type: " + Be)
+          throw new Error("Unsupported type: " + pr)
       }
-      let Ue = 0;
-      for (const Qe of ee.channels) void 0 !== fe.decodeChannels[Qe.name] && (fe.channelLineOffsets[Qe.name] = Ue * fe.width), Ue += 2 * Qe.pixelType;
-      return fe.bytesPerLine = fe.width * Ue, fe.outLineWidth = fe.width * fe.outputChannels, "INCREASING_Y" === ee.lineOrder ? fe.scanOrder = ee => ee : fe.scanOrder = ee => fe.height - 1 - ee, 4 == fe.outputChannels ? (fe.format = 5, fe.linearSpace = !0) : (fe.format = 6, fe.linearSpace = !1), fe
+      let Rr = 0;
+      for (const br of rr.channels) void 0 !== sr.decodeChannels[br.name] && (sr.channelLineOffsets[br.name] = Rr * sr.width), Rr += 2 * br.pixelType;
+      return sr.bytesPerLine = sr.width * Rr, sr.outLineWidth = sr.width * sr.outputChannels, "INCREASING_Y" === rr.lineOrder ? sr.scanOrder = rr => rr : sr.scanOrder = rr => sr.height - 1 - rr, 4 == sr.outputChannels ? (sr.format = 5, sr.linearSpace = !0) : (sr.format = 6, sr.linearSpace = !1), sr
     }
 
-    function gM(ee, Me, Pe, Be) {
-      const fe = {
+    function SL(rr, Lr, tr, pr) {
+      const sr = {
         value: 0
       };
-      for (let Ee = 0; Ee < ee.height / ee.scanlineBlockSize; Ee++) {
-        const Ne = De(Pe, Be) - Me.dataWindow.yMin;
-        ee.size = be(Pe, Be), ee.lines = Ne + ee.scanlineBlockSize > ee.height ? ee.height - Ne : ee.scanlineBlockSize;
-        const Qe = ee.size < ee.lines * ee.bytesPerLine && ee.uncompress ? ee.uncompress(ee) : eM(ee);
-        Be.value += ee.size;
-        for (let Pe = 0; Pe < ee.scanlineBlockSize; Pe++) {
-          const Be = Ee * ee.scanlineBlockSize,
-            Ne = Pe + ee.scanOrder(Be);
-          if (Ne >= ee.height) continue;
-          const Fe = Pe * ee.bytesPerLine,
-            ge = (ee.height - 1 - Ne) * ee.outLineWidth;
-          for (let Pe = 0; Pe < ee.channels; Pe++) {
-            const Be = Me.channels[Pe].name,
-              Ee = ee.channelLineOffsets[Be],
-              Ne = ee.decodeChannels[Be];
-            if (void 0 !== Ne) {
-              fe.value = Fe + Ee;
-              for (let Me = 0; Me < ee.width; Me++) {
-                const Pe = ge + Me * ee.outputChannels + Ne;
-                ee.byteArray && (ee.byteArray[Pe] = ee.getter(Qe, fe))
+      for (let Kr = 0; Kr < rr.height / rr.scanlineBlockSize; Kr++) {
+        const Cr = cr(tr, pr) - Lr.dataWindow.yMin;
+        rr.size = lr(tr, pr), rr.lines = Cr + rr.scanlineBlockSize > rr.height ? rr.height - Cr : rr.scanlineBlockSize;
+        const br = rr.size < rr.lines * rr.bytesPerLine && rr.uncompress ? rr.uncompress(rr) : rL(rr);
+        pr.value += rr.size;
+        for (let tr = 0; tr < rr.scanlineBlockSize; tr++) {
+          const pr = Kr * rr.scanlineBlockSize,
+            Cr = tr + rr.scanOrder(pr);
+          if (Cr >= rr.height) continue;
+          const kr = tr * rr.bytesPerLine,
+            Sr = (rr.height - 1 - Cr) * rr.outLineWidth;
+          for (let tr = 0; tr < rr.channels; tr++) {
+            const pr = Lr.channels[tr].name,
+              Kr = rr.channelLineOffsets[pr],
+              Cr = rr.decodeChannels[pr];
+            if (void 0 !== Cr) {
+              sr.value = kr + Kr;
+              for (let Lr = 0; Lr < rr.width; Lr++) {
+                const tr = Sr + Lr * rr.outputChannels + Cr;
+                rr.byteArray && (rr.byteArray[tr] = rr.getter(br, sr))
               }
             }
           }
         }
       }
     }
-    QM.DefaultOutputType = EM.HalfFloat, QM.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
-    class UM {
+    bL.DefaultOutputType = KL.HalfFloat, bL.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
+    class RL {
       constructor() {
         this.supportCascades = !1
       }
-      loadCubeData(ee, Me, Pe, Be, fe) {
+      loadCubeData(rr, Lr, tr, pr, sr) {
         throw ".exr not supported in Cube."
       }
-      loadData(ee, Me, Pe) {
-        const fe = new DataView(ee.buffer),
-          Ee = {
+      loadData(rr, Lr, tr) {
+        const sr = new DataView(rr.buffer),
+          Kr = {
             value: 0
           },
-          Ne = ye(fe, Ee);
-        FM(Ne, fe, Ee, QM.DefaultOutputType).then((ee => {
-          gM(ee, Ne, fe, Ee);
-          const Be = Ne.dataWindow.xMax - Ne.dataWindow.xMin + 1,
-            Qe = Ne.dataWindow.yMax - Ne.dataWindow.yMin + 1;
-          Pe(Be, Qe, Me.generateMipMaps, !1, (() => {
-            const Pe = Me.xd();
-            Me.format = Ne.format, Me.type = ee.textureType, Me.invertY = !1, Me._gammaSpace = !Ne.linearSpace, ee.byteArray && Pe._uploadDataToTextureDirectly(Me, ee.byteArray, 0, 0, void 0, !0)
+          Cr = Wr(sr, Kr);
+        kL(Cr, sr, Kr, bL.DefaultOutputType).then((rr => {
+          SL(rr, Cr, sr, Kr);
+          const pr = Cr.dataWindow.xMax - Cr.dataWindow.xMin + 1,
+            br = Cr.dataWindow.yMax - Cr.dataWindow.yMin + 1;
+          tr(pr, br, Lr.generateMipMaps, !1, (() => {
+            const tr = Lr.zB();
+            Lr.format = Cr.format, Lr.type = rr.textureType, Lr.invertY = !1, Lr._gammaSpace = !Cr.linearSpace, rr.byteArray && tr._uploadDataToTextureDirectly(Lr, rr.byteArray, 0, 0, void 0, !0)
           }))
-        })).catch((ee => {
-          Be.d.Error("Failed to load EXR texture: ", ee)
+        })).catch((rr => {
+          pr.b.Error("Failed to load EXR texture: ", rr)
         }))
       }
     }
-    async function KM(ee) {
-      const Me = new DataView(ee),
-        Pe = {
+    async function NL(rr) {
+      const Lr = new DataView(rr),
+        tr = {
           value: 0
         },
-        fe = ye(Me, Pe);
+        sr = Wr(Lr, tr);
       try {
-        const ee = await FM(fe, Me, Pe, EM.Float);
-        return gM(ee, fe, Me, Pe), ee.byteArray ? {
-          width: fe.dataWindow.xMax - fe.dataWindow.xMin + 1,
-          height: fe.dataWindow.yMax - fe.dataWindow.yMin + 1,
-          data: new Float32Array(ee.byteArray)
-        } : (Be.d.Error("Failed to decode EXR data: No byte array available."), {
+        const rr = await kL(sr, Lr, tr, KL.Float);
+        return SL(rr, sr, Lr, tr), rr.byteArray ? {
+          width: sr.dataWindow.xMax - sr.dataWindow.xMin + 1,
+          height: sr.dataWindow.yMax - sr.dataWindow.yMin + 1,
+          data: new Float32Array(rr.byteArray)
+        } : (pr.b.Error("Failed to decode EXR data: No byte array available."), {
           width: 0,
           height: 0,
           data: null
         })
-      } catch (Ee) {
-        Be.d.Error("Failed to load EXR data: ", Ee)
+      } catch (Kr) {
+        pr.b.Error("Failed to load EXR data: ", Kr)
       }
       return {
         width: 0,
@@ -773,4 +773,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

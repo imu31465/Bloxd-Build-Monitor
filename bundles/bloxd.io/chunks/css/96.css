@@ -2615,6 +2615,12 @@
   width: 13rem
 }
 
+@media(orientation:portrait)and (max-width:600px) {
+  .ShopBody.Menu .MenuSideBar {
+    width: 11rem
+  }
+}
+
 .ShopBody .ShopResumeButton {
   font-size: 1.5rem;
   margin: .8rem;
@@ -2722,6 +2728,13 @@
   z-index: 0
 }
 
+@media(orientation:portrait)and (max-width:600px) {
+  .ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems {
+    box-sizing: border-box;
+    grid-template-columns: minmax(0, 1fr)
+  }
+}
+
 .ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem {
   align-items: center;
   animation-delay: .2s;
@@ -2733,6 +2746,12 @@
   padding: 1rem;
   position: relative;
   transition: transform .1s, background-color .1s
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem {
+    flex-wrap: wrap
+  }
 }
 
 .ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem:first-child {
@@ -2845,6 +2864,14 @@
   gap: .75rem
 }
 
+@media(orientation:portrait)and (max-width:600px) {
+  .ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem .ShopItemRight {
+    flex: 1 1 8rem;
+    min-width: 0;
+    overflow-wrap: anywhere
+  }
+}
+
 .ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem .ShopItemRight .ShopItemHeader {
   align-items: flex-start;
   display: flex;
@@ -2871,9 +2898,22 @@
   justify-content: flex-start
 }
 
+@media(orientation:portrait)and (max-width:600px) {
+  .ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem .ShopItemRight .ShopItemInputsContainer .ShopItemUserInput {
+    min-width: 0
+  }
+}
+
 .ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem .ShopItemRight .ShopItemInputsContainer .ShopItemUserInput .ShopItemUserInputText {
   font-size: 1em;
   padding: .4rem 0
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem .ShopItemRight .ShopItemInputsContainer .ShopItemUserInput .ShopItemUserInputText {
+    box-sizing: border-box;
+    max-width: 100%
+  }
 }
 
 .ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem .ShopItemRight .ShopItemInputsContainer .ShopItemUserInput .ShopItemUserInputDropdown {
@@ -4054,23 +4094,27 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   flex-wrap: wrap
 }
 
-.SmpHyperLimit {
+.SmpLink.SmpHyperLimit {
   align-items: center;
+  background-color: rgba(46, 128, 238, .25);
+  border: 1px solid rgba(79, 148, 241, .6);
   display: inline-flex;
   font: inherit;
+  font-size: max(1em, 13px);
   gap: .3em;
+  padding: .3em .7em;
   position: relative
 }
 
 @media(pointer:coarse) {
-  .SmpHyperLimit:before {
+  .SmpLink.SmpHyperLimit:before {
     content: "";
     inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
 
-.SmpHyperLimit .HyperRankLogo {
+.SmpLink.SmpHyperLimit .HyperRankLogo {
   height: 1.2em
 }
 
@@ -4553,6 +4597,33 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
 
   .LoadoutShop .LoadoutStep .LoadoutStepArrow {
     rotate: none
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .LoadoutShop {
+    grid-template: "head" auto "slots" auto "picker" 1fr/minmax(0, 1fr)
+  }
+
+  .LoadoutShop .LoadoutSlots {
+    flex-direction: column;
+    max-height: 15em;
+    overflow-y: auto
+  }
+
+  .LoadoutShop .LoadoutSlot {
+    flex: none
+  }
+
+  .LoadoutShop .LoadoutStep {
+    flex-direction: row;
+    gap: .5em;
+    justify-content: flex-start;
+    padding: .3em 0 .3em 1.1em
+  }
+
+  .LoadoutShop .LoadoutStep .LoadoutStepArrow {
+    rotate: 90deg
   }
 }
 
@@ -5741,13 +5812,6 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
 
 .Store.StoreGift {
   background: radial-gradient(circle at 100% 0, rgba(243, 138, 182, .16), transparent 45%)
-}
-
-.Store .StoreTempSubscribe {
-  align-items: center;
-  display: flex;
-  flex-direction: column;
-  flex-shrink: 0
 }
 
 .Store .StoreSubscribe {
@@ -7733,14 +7797,52 @@ html[data-app-covered] .WholeAppWrapper .StoreCta .StoreCtaLabelPending:after {
   font-weight: 900
 }
 
-.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits ul {
+.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroups {
+  grid-gap: .6rem 1.2rem;
+  display: grid;
+  gap: .6rem 1.2rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr))
+}
+
+.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroup {
+  display: flex;
+  flex-direction: column;
+  gap: .2rem;
+  min-width: 0
+}
+
+.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroup ul {
   grid-gap: .4rem 1.2rem;
   display: grid;
   gap: .4rem 1.2rem;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   list-style: none;
   margin: 0;
   padding: 0
+}
+
+.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroup.HyperRankGameBenefitGroupWide {
+  border-top: .1rem solid hsla(0, 0%, 95%, .1);
+  grid-column: 1/-1;
+  padding-top: .4rem
+}
+
+.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroup.HyperRankGameBenefitGroupWide ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr))
+}
+
+.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroupTitle {
+  font-size: 1.15rem;
+  font-weight: 900;
+  margin: 0;
+  padding: 0 .3rem
+}
+
+.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroupTitle small {
+  color: #cfcfcf;
+  font-size: 1rem;
+  font-weight: 800;
+  margin-left: .5em
 }
 
 .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefit {
@@ -7778,7 +7880,8 @@ html[data-app-covered] .WholeAppWrapper .StoreCta .StoreCtaLabelPending:after {
 .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitText small {
   color: #cfcfcf;
   font-size: 1.05rem;
-  font-weight: 800
+  font-weight: 800;
+  white-space: normal
 }
 
 .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitFree {
@@ -7822,8 +7925,14 @@ html[data-app-covered] .WholeAppWrapper .StoreCta .StoreCtaLabelPending:after {
   }
 }
 
-.StorePortrait .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits ul {
+.StorePortrait .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroup.HyperRankGameBenefitGroupWide ul,
+.StorePortrait .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroups {
   grid-template-columns: minmax(0, 1fr)
+}
+
+.StorePortrait .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroup+.HyperRankGameBenefitGroup {
+  border-top: .1rem solid hsla(0, 0%, 95%, .1);
+  padding-top: .4rem
 }
 
 .StorePortrait .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankPerkIcon {

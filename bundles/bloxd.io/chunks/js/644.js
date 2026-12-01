@@ -1,289 +1,289 @@
 export const id = 644;
 export const ids = [644];
 export const modules = {
-  55453: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      _BasisTextureLoader: () => ue
+  55049: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      _BasisTextureLoader: () => vr
     });
-    var Be, fe = Pe(43104),
-      Ee = Pe(41287),
-      Ne = Pe(43489),
-      Qe = Pe(42853);
+    var pr, sr = tr(42866),
+      Kr = tr(41029),
+      Cr = tr(43254),
+      br = tr(42611);
 
-    function Fe() {
-      const ee = 0,
-        Me = 1,
-        Pe = 2,
-        Be = 3,
-        fe = 6,
-        Ee = 8,
-        Ne = 9,
-        Qe = 10,
-        Fe = 14;
-      let ge = null;
+    function kr() {
+      const rr = 0,
+        Lr = 1,
+        tr = 2,
+        pr = 3,
+        sr = 6,
+        Kr = 8,
+        Cr = 9,
+        br = 10,
+        kr = 14;
+      let Sr = null;
 
-      function Ue(ee, Me, Pe, Be, fe) {
-        const Ee = ee.getImageTranscodedSizeInBytes(Me, Pe, Be);
-        let Ne = new Uint8Array(Ee);
-        if (!ee.transcodeImage(Ne, Me, Pe, Be, 1, 0)) return null;
-        if (fe) {
-          Ne = function(ee, Me, Pe, Be) {
-            const fe = new Uint16Array(4),
-              Ee = new Uint16Array(Pe * Be),
-              Ne = Pe / 4,
-              Qe = Be / 4;
-            for (let Fe = 0; Fe < Qe; Fe++)
-              for (let Be = 0; Be < Ne; Be++) {
-                const Qe = Me + 8 * (Fe * Ne + Be);
-                fe[0] = ee[Qe] | ee[Qe + 1] << 8, fe[1] = ee[Qe + 2] | ee[Qe + 3] << 8, fe[2] = (2 * (31 & fe[0]) + 1 * (31 & fe[1])) / 3 | (2 * (2016 & fe[0]) + 1 * (2016 & fe[1])) / 3 & 2016 | (2 * (63488 & fe[0]) + 1 * (63488 & fe[1])) / 3 & 63488, fe[3] = (2 * (31 & fe[1]) + 1 * (31 & fe[0])) / 3 | (2 * (2016 & fe[1]) + 1 * (2016 & fe[0])) / 3 & 2016 | (2 * (63488 & fe[1]) + 1 * (63488 & fe[0])) / 3 & 63488;
-                for (let Me = 0; Me < 4; Me++) {
-                  const Ne = ee[Qe + 4 + Me];
-                  let ge = (4 * Fe + Me) * Pe + 4 * Be;
-                  Ee[ge++] = fe[3 & Ne], Ee[ge++] = fe[Ne >> 2 & 3], Ee[ge++] = fe[Ne >> 4 & 3], Ee[ge] = fe[Ne >> 6 & 3]
+      function Rr(rr, Lr, tr, pr, sr) {
+        const Kr = rr.getImageTranscodedSizeInBytes(Lr, tr, pr);
+        let Cr = new Uint8Array(Kr);
+        if (!rr.transcodeImage(Cr, Lr, tr, pr, 1, 0)) return null;
+        if (sr) {
+          Cr = function(rr, Lr, tr, pr) {
+            const sr = new Uint16Array(4),
+              Kr = new Uint16Array(tr * pr),
+              Cr = tr / 4,
+              br = pr / 4;
+            for (let kr = 0; kr < br; kr++)
+              for (let pr = 0; pr < Cr; pr++) {
+                const br = Lr + 8 * (kr * Cr + pr);
+                sr[0] = rr[br] | rr[br + 1] << 8, sr[1] = rr[br + 2] | rr[br + 3] << 8, sr[2] = (2 * (31 & sr[0]) + 1 * (31 & sr[1])) / 3 | (2 * (2016 & sr[0]) + 1 * (2016 & sr[1])) / 3 & 2016 | (2 * (63488 & sr[0]) + 1 * (63488 & sr[1])) / 3 & 63488, sr[3] = (2 * (31 & sr[1]) + 1 * (31 & sr[0])) / 3 | (2 * (2016 & sr[1]) + 1 * (2016 & sr[0])) / 3 & 2016 | (2 * (63488 & sr[1]) + 1 * (63488 & sr[0])) / 3 & 63488;
+                for (let Lr = 0; Lr < 4; Lr++) {
+                  const Cr = rr[br + 4 + Lr];
+                  let Sr = (4 * kr + Lr) * tr + 4 * pr;
+                  Kr[Sr++] = sr[3 & Cr], Kr[Sr++] = sr[Cr >> 2 & 3], Kr[Sr++] = sr[Cr >> 4 & 3], Kr[Sr] = sr[Cr >> 6 & 3]
                 }
               }
-            return Ee
-          }(Ne, 0, ee.getImageWidth(Me, Pe) + 3 & -4, ee.getImageHeight(Me, Pe) + 3 & -4)
+            return Kr
+          }(Cr, 0, rr.getImageWidth(Lr, tr) + 3 & -4, rr.getImageHeight(Lr, tr) + 3 & -4)
         }
-        return Ne
+        return Cr
       }
-      onmessage = Ke => {
-        if ("init" === Ke.data.action) {
-          if (Ke.data.url) try {
-            importScripts(Ke.data.url)
-          } catch (ke) {
+      onmessage = Nr => {
+        if ("init" === Nr.data.action) {
+          if (Nr.data.url) try {
+            importScripts(Nr.data.url)
+          } catch (yr) {
             postMessage({
               action: "error",
-              error: ke
+              error: yr
             })
           }
-          ge || (ge = BASIS({
-            wasmBinary: Ke.data.wasmBinary
-          })), null !== ge && ge.then((ee => {
-            BASIS = ee, ee.initializeBasis(), postMessage({
+          Sr || (Sr = BASIS({
+            wasmBinary: Nr.data.wasmBinary
+          })), null !== Sr && Sr.then((rr => {
+            BASIS = rr, rr.initializeBasis(), postMessage({
               action: "init"
             })
           }))
-        } else if ("transcode" === Ke.data.action) {
-          const ge = Ke.data.config,
-            ke = Ke.data.imageData,
-            ie = new BASIS.BasisFile(ke),
-            de = function(ee) {
-              const Me = ee.getHasAlpha(),
-                Pe = ee.getNumImages(),
-                Be = [];
-              for (let fe = 0; fe < Pe; fe++) {
-                const Me = {
+        } else if ("transcode" === Nr.data.action) {
+          const Sr = Nr.data.config,
+            yr = Nr.data.imageData,
+            qr = new BASIS.BasisFile(yr),
+            Br = function(rr) {
+              const Lr = rr.getHasAlpha(),
+                tr = rr.getNumImages(),
+                pr = [];
+              for (let sr = 0; sr < tr; sr++) {
+                const Lr = {
                     levels: []
                   },
-                  Pe = ee.getNumLevels(fe);
-                for (let Be = 0; Be < Pe; Be++) {
-                  const Pe = {
-                    width: ee.getImageWidth(fe, Be),
-                    height: ee.getImageHeight(fe, Be)
+                  tr = rr.getNumLevels(sr);
+                for (let pr = 0; pr < tr; pr++) {
+                  const tr = {
+                    width: rr.getImageWidth(sr, pr),
+                    height: rr.getImageHeight(sr, pr)
                   };
-                  Me.levels.push(Pe)
+                  Lr.levels.push(tr)
                 }
-                Be.push(Me)
+                pr.push(Lr)
               }
               return {
-                hasAlpha: Me,
-                images: Be
+                hasAlpha: Lr,
+                images: pr
               }
-            }(ie);
-          let me = Ke.data.ignoreSupportedFormats ? null : function(ge, Ue) {
-              let Ke = null;
-              ge.supportedCompressionFormats && (Ke = ge.supportedCompressionFormats.astc ? Qe : ge.supportedCompressionFormats.bc7 ? fe : ge.supportedCompressionFormats.s3tc ? Ue.hasAlpha ? Be : Pe : ge.supportedCompressionFormats.pvrtc ? Ue.hasAlpha ? Ne : Ee : ge.supportedCompressionFormats.etc2 ? Me : ge.supportedCompressionFormats.etc1 ? ee : Fe);
-              return Ke
-            }(Ke.data.config, de),
-            Oe = !1;
-          null === me && (Oe = !0, me = de.hasAlpha ? Be : Pe);
-          let Re = !0;
-          ie.startTranscoding() || (Re = !1);
-          const ue = [];
-          for (let ee = 0; ee < de.images.length && Re; ee++) {
-            const Me = de.images[ee];
-            if (void 0 === ge.loadSingleImage || ge.loadSingleImage === ee) {
-              let Pe = Me.levels.length;
-              !1 === ge.loadMipmapLevels && (Pe = 1);
-              for (let Be = 0; Be < Pe; Be++) {
-                const Pe = Me.levels[Be],
-                  fe = Ue(ie, ee, Be, me, Oe);
-                if (!fe) {
-                  Re = !1;
+            }(qr);
+          let ar = Nr.data.ignoreSupportedFormats ? null : function(Sr, Rr) {
+              let Nr = null;
+              Sr.supportedCompressionFormats && (Nr = Sr.supportedCompressionFormats.astc ? br : Sr.supportedCompressionFormats.bc7 ? sr : Sr.supportedCompressionFormats.s3tc ? Rr.hasAlpha ? pr : tr : Sr.supportedCompressionFormats.pvrtc ? Rr.hasAlpha ? Cr : Kr : Sr.supportedCompressionFormats.etc2 ? Lr : Sr.supportedCompressionFormats.etc1 ? rr : kr);
+              return Nr
+            }(Nr.data.config, Br),
+            er = !1;
+          null === ar && (er = !0, ar = Br.hasAlpha ? pr : tr);
+          let Zr = !0;
+          qr.startTranscoding() || (Zr = !1);
+          const vr = [];
+          for (let rr = 0; rr < Br.images.length && Zr; rr++) {
+            const Lr = Br.images[rr];
+            if (void 0 === Sr.loadSingleImage || Sr.loadSingleImage === rr) {
+              let tr = Lr.levels.length;
+              !1 === Sr.loadMipmapLevels && (tr = 1);
+              for (let pr = 0; pr < tr; pr++) {
+                const tr = Lr.levels[pr],
+                  sr = Rr(qr, rr, pr, ar, er);
+                if (!sr) {
+                  Zr = !1;
                   break
                 }
-                Pe.transcodedPixels = fe, ue.push(Pe.transcodedPixels.buffer)
+                tr.transcodedPixels = sr, vr.push(tr.transcodedPixels.buffer)
               }
             }
           }
-          ie.close(), ie.delete(), Oe && (me = -1), Re ? postMessage({
+          qr.close(), qr.delete(), er && (ar = -1), Zr ? postMessage({
             action: "transcode",
-            success: Re,
-            id: Ke.data.id,
-            fileInfo: de,
-            format: me
-          }, ue) : postMessage({
+            success: Zr,
+            id: Nr.data.id,
+            fileInfo: Br,
+            format: ar
+          }, vr) : postMessage({
             action: "transcode",
-            success: Re,
-            id: Ke.data.id
+            success: Zr,
+            id: Nr.data.id
           })
         }
       }
-    }! function(ee) {
-      ee[ee.cTFETC1 = 0] = "cTFETC1", ee[ee.cTFETC2 = 1] = "cTFETC2", ee[ee.cTFBC1 = 2] = "cTFBC1", ee[ee.cTFBC3 = 3] = "cTFBC3", ee[ee.cTFBC4 = 4] = "cTFBC4", ee[ee.cTFBC5 = 5] = "cTFBC5", ee[ee.cTFBC7 = 6] = "cTFBC7", ee[ee.cTFPVRTC1_4_RGB = 8] = "cTFPVRTC1_4_RGB", ee[ee.cTFPVRTC1_4_RGBA = 9] = "cTFPVRTC1_4_RGBA", ee[ee.cTFASTC_4x4 = 10] = "cTFASTC_4x4", ee[ee.cTFATC_RGB = 11] = "cTFATC_RGB", ee[ee.cTFATC_RGBA_INTERPOLATED_ALPHA = 12] = "cTFATC_RGBA_INTERPOLATED_ALPHA", ee[ee.cTFRGBA32 = 13] = "cTFRGBA32", ee[ee.cTFRGB565 = 14] = "cTFRGB565", ee[ee.cTFBGR565 = 15] = "cTFBGR565", ee[ee.cTFRGBA4444 = 16] = "cTFRGBA4444", ee[ee.cTFFXT1_RGB = 17] = "cTFFXT1_RGB", ee[ee.cTFPVRTC2_4_RGB = 18] = "cTFPVRTC2_4_RGB", ee[ee.cTFPVRTC2_4_RGBA = 19] = "cTFPVRTC2_4_RGBA", ee[ee.cTFETC2_EAC_R11 = 20] = "cTFETC2_EAC_R11", ee[ee.cTFETC2_EAC_RG11 = 21] = "cTFETC2_EAC_RG11"
-    }(Be || (Be = {}));
-    const ge = {
-      JSModuleURL: `${fe.f._DefaultCdnUrl}/basisTranscoder/1/basis_transcoder.js`,
-      WasmModuleURL: `${fe.f._DefaultCdnUrl}/basisTranscoder/1/basis_transcoder.wasm`
+    }! function(rr) {
+      rr[rr.cTFETC1 = 0] = "cTFETC1", rr[rr.cTFETC2 = 1] = "cTFETC2", rr[rr.cTFBC1 = 2] = "cTFBC1", rr[rr.cTFBC3 = 3] = "cTFBC3", rr[rr.cTFBC4 = 4] = "cTFBC4", rr[rr.cTFBC5 = 5] = "cTFBC5", rr[rr.cTFBC7 = 6] = "cTFBC7", rr[rr.cTFPVRTC1_4_RGB = 8] = "cTFPVRTC1_4_RGB", rr[rr.cTFPVRTC1_4_RGBA = 9] = "cTFPVRTC1_4_RGBA", rr[rr.cTFASTC_4x4 = 10] = "cTFASTC_4x4", rr[rr.cTFATC_RGB = 11] = "cTFATC_RGB", rr[rr.cTFATC_RGBA_INTERPOLATED_ALPHA = 12] = "cTFATC_RGBA_INTERPOLATED_ALPHA", rr[rr.cTFRGBA32 = 13] = "cTFRGBA32", rr[rr.cTFRGB565 = 14] = "cTFRGB565", rr[rr.cTFBGR565 = 15] = "cTFBGR565", rr[rr.cTFRGBA4444 = 16] = "cTFRGBA4444", rr[rr.cTFFXT1_RGB = 17] = "cTFFXT1_RGB", rr[rr.cTFPVRTC2_4_RGB = 18] = "cTFPVRTC2_4_RGB", rr[rr.cTFPVRTC2_4_RGBA = 19] = "cTFPVRTC2_4_RGBA", rr[rr.cTFETC2_EAC_R11 = 20] = "cTFETC2_EAC_R11", rr[rr.cTFETC2_EAC_RG11 = 21] = "cTFETC2_EAC_RG11"
+    }(pr || (pr = {}));
+    const Sr = {
+      JSModuleURL: `${sr.j._DefaultCdnUrl}/basisTranscoder/1/basis_transcoder.js`,
+      WasmModuleURL: `${sr.j._DefaultCdnUrl}/basisTranscoder/1/basis_transcoder.wasm`
     };
-    let Ue = null,
-      Ke = null,
-      ke = 0;
-    const ie = async () => (Ue || (Ue = new Promise(((ee, Me) => {
-      Ke ? ee(Ke) : fe.f.LoadFileAsync(fe.f.GetBabylonScriptURL(ge.WasmModuleURL)).then((Pe => {
-        if ("function" !== typeof URL) return Me("Basis transcoder requires an environment with a URL constructor");
-        const Be = URL.createObjectURL(new Blob([`(${Fe})()`], {
+    let Rr = null,
+      Nr = null,
+      yr = 0;
+    const qr = async () => (Rr || (Rr = new Promise(((rr, Lr) => {
+      Nr ? rr(Nr) : sr.j.LoadFileAsync(sr.j.GetBabylonScriptURL(Sr.WasmModuleURL)).then((tr => {
+        if ("function" !== typeof URL) return Lr("Basis transcoder requires an environment with a URL constructor");
+        const pr = URL.createObjectURL(new Blob([`(${kr})()`], {
           type: "application/javascript"
         }));
-        Ke = new Worker(Be), async function(ee, Me, Pe) {
-          return await new Promise(((Be, Ee) => {
-            const Ne = Me => {
-              "init" === Me.data.action ? (ee.removeEventListener("message", Ne), Be(ee)) : "error" === Me.data.action && Ee(Me.data.error || "error initializing worker")
+        Nr = new Worker(pr), async function(rr, Lr, tr) {
+          return await new Promise(((pr, Kr) => {
+            const Cr = Lr => {
+              "init" === Lr.data.action ? (rr.removeEventListener("message", Cr), pr(rr)) : "error" === Lr.data.action && Kr(Lr.data.error || "error initializing worker")
             };
-            ee.addEventListener("message", Ne), ee.postMessage({
+            rr.addEventListener("message", Cr), rr.postMessage({
               action: "init",
-              url: Pe ? fe.f.GetBabylonScriptURL(Pe) : void 0,
-              wasmBinary: Me
-            }, [Me])
+              url: tr ? sr.j.GetBabylonScriptURL(tr) : void 0,
+              wasmBinary: Lr
+            }, [Lr])
           }))
-        }(Ke, Pe, ge.JSModuleURL).then(ee, Me)
-      })).catch(Me)
-    }))), await Ue), de = async (ee, Me) => {
-      const Pe = ee instanceof ArrayBuffer ? new Uint8Array(ee) : ee;
-      return await new Promise(((ee, Be) => {
-        ie().then((() => {
-          const fe = ke++,
-            Ee = Me => {
-              "transcode" === Me.data.action && Me.data.id === fe && (Ke.removeEventListener("message", Ee), Me.data.success ? ee(Me.data) : Be("Transcode is not supported on this device"))
+        }(Nr, tr, Sr.JSModuleURL).then(rr, Lr)
+      })).catch(Lr)
+    }))), await Rr), Br = async (rr, Lr) => {
+      const tr = rr instanceof ArrayBuffer ? new Uint8Array(rr) : rr;
+      return await new Promise(((rr, pr) => {
+        qr().then((() => {
+          const sr = yr++,
+            Kr = Lr => {
+              "transcode" === Lr.data.action && Lr.data.id === sr && (Nr.removeEventListener("message", Kr), Lr.data.success ? rr(Lr.data) : pr("Transcode is not supported on this device"))
             };
-          Ke.addEventListener("message", Ee);
-          const Ne = new Uint8Array(Pe.byteLength);
-          Ne.set(new Uint8Array(Pe.buffer, Pe.byteOffset, Pe.byteLength)), Ke.postMessage({
+          Nr.addEventListener("message", Kr);
+          const Cr = new Uint8Array(tr.byteLength);
+          Cr.set(new Uint8Array(tr.buffer, tr.byteOffset, tr.byteLength)), Nr.postMessage({
             action: "transcode",
-            id: fe,
-            imageData: Ne,
-            config: Me,
+            id: sr,
+            imageData: Cr,
+            config: Lr,
             ignoreSupportedFormats: false
-          }, [Ne.buffer])
-        }), (ee => {
-          Be(ee)
+          }, [Cr.buffer])
+        }), (rr => {
+          pr(rr)
         }))
       }))
-    }, me = (ee, Me) => {
-      let Pe = Me._gl?.TEXTURE_2D;
-      ee.isCube && (Pe = Me._gl?.TEXTURE_CUBE_MAP), Me._bindTextureDirectly(Pe, ee, !0)
-    }, Oe = (ee, Me) => {
-      const Pe = ee.xd();
-      for (let fe = 0; fe < Me.fileInfo.images.length; fe++) {
-        const Fe = Me.fileInfo.images[fe].levels[0];
-        if (ee._invertVScale = ee.invertY, -1 === Me.format || Me.format === Be.cTFRGB565)
-          if (ee.type = 10, ee.format = 4, !Pe._features.basisNeedsPOT || Math.log2(Fe.width) % 1 === 0 && Math.log2(Fe.height) % 1 === 0) ee._invertVScale = !ee.invertY, ee.width = Fe.width + 3 & -4, ee.height = Fe.height + 3 & -4, ee.samplingMode = 2, me(ee, Pe), Pe._uploadDataToTextureDirectly(ee, new Uint16Array(Fe.transcodedPixels.buffer), fe, 0, 4, !0);
+    }, ar = (rr, Lr) => {
+      let tr = Lr._gl?.TEXTURE_2D;
+      rr.isCube && (tr = Lr._gl?.TEXTURE_CUBE_MAP), Lr._bindTextureDirectly(tr, rr, !0)
+    }, er = (rr, Lr) => {
+      const tr = rr.zB();
+      for (let sr = 0; sr < Lr.fileInfo.images.length; sr++) {
+        const kr = Lr.fileInfo.images[sr].levels[0];
+        if (rr._invertVScale = rr.invertY, -1 === Lr.format || Lr.format === pr.cTFRGB565)
+          if (rr.type = 10, rr.format = 4, !tr._features.basisNeedsPOT || Math.log2(kr.width) % 1 === 0 && Math.log2(kr.height) % 1 === 0) rr._invertVScale = !rr.invertY, rr.width = kr.width + 3 & -4, rr.height = kr.height + 3 & -4, rr.samplingMode = 2, ar(rr, tr), tr._uploadDataToTextureDirectly(rr, new Uint16Array(kr.transcodedPixels.buffer), sr, 0, 4, !0);
           else {
-            const Me = new Qe.b(Pe, 2);
-            ee._invertVScale = ee.invertY, Me.type = 10, Me.format = 4, Me.width = Fe.width + 3 & -4, Me.height = Fe.height + 3 & -4, me(Me, Pe), Pe._uploadDataToTextureDirectly(Me, new Uint16Array(Fe.transcodedPixels.buffer), fe, 0, 4, !0), Pe._rescaleTexture(Me, ee, Pe.scenes[0], Pe._getInternalFormat(4), (() => {
-              Pe._releaseTexture(Me), me(ee, Pe)
+            const Lr = new br.b(tr, 2);
+            rr._invertVScale = rr.invertY, Lr.type = 10, Lr.format = 4, Lr.width = kr.width + 3 & -4, Lr.height = kr.height + 3 & -4, ar(Lr, tr), tr._uploadDataToTextureDirectly(Lr, new Uint16Array(kr.transcodedPixels.buffer), sr, 0, 4, !0), tr._rescaleTexture(Lr, rr, tr.scenes[0], tr._getInternalFormat(4), (() => {
+              tr._releaseTexture(Lr), ar(rr, tr)
             }))
           }
         else {
-          ee.width = Fe.width, ee.height = Fe.height, ee.generateMipMaps = Me.fileInfo.images[fe].levels.length > 1;
-          const Be = Re.GetInternalFormatFromBasisFormat(Me.format, Pe);
-          ee.format = Be, me(ee, Pe);
-          const Qe = Me.fileInfo.images[fe].levels;
-          for (let Me = 0; Me < Qe.length; Me++) {
-            const Ee = Qe[Me];
-            Pe._uploadCompressedDataToTextureDirectly(ee, Be, Ee.width, Ee.height, Ee.transcodedPixels, fe, Me)
-          }!Pe._features.basisNeedsPOT || Math.log2(ee.width) % 1 === 0 && Math.log2(ee.height) % 1 === 0 || (Ee.d.Warn("Loaded .basis texture width and height are not a power of two. Texture wrapping will be set to Texture.CLAMP_ADDRESSMODE as other modes are not supported with non power of two dimensions in webGL 1."), ee._cachedWrapU = Ne.d.CLAMP_ADDRESSMODE, ee._cachedWrapV = Ne.d.CLAMP_ADDRESSMODE)
+          rr.width = kr.width, rr.height = kr.height, rr.generateMipMaps = Lr.fileInfo.images[sr].levels.length > 1;
+          const pr = Zr.GetInternalFormatFromBasisFormat(Lr.format, tr);
+          rr.format = pr, ar(rr, tr);
+          const br = Lr.fileInfo.images[sr].levels;
+          for (let Lr = 0; Lr < br.length; Lr++) {
+            const Kr = br[Lr];
+            tr._uploadCompressedDataToTextureDirectly(rr, pr, Kr.width, Kr.height, Kr.transcodedPixels, sr, Lr)
+          }!tr._features.basisNeedsPOT || Math.log2(rr.width) % 1 === 0 && Math.log2(rr.height) % 1 === 0 || (Kr.b.Warn("Loaded .basis texture width and height are not a power of two. Texture wrapping will be set to Texture.CLAMP_ADDRESSMODE as other modes are not supported with non power of two dimensions in webGL 1."), rr._cachedWrapU = Cr.f.CLAMP_ADDRESSMODE, rr._cachedWrapV = Cr.f.CLAMP_ADDRESSMODE)
         }
       }
-    }, Re = {
-      JSModuleURL: ge.JSModuleURL,
-      WasmModuleURL: ge.WasmModuleURL,
-      GetInternalFormatFromBasisFormat: (ee, Me) => {
-        let Pe;
-        switch (ee) {
-          case Be.cTFETC1:
-            Pe = 36196;
+    }, Zr = {
+      JSModuleURL: Sr.JSModuleURL,
+      WasmModuleURL: Sr.WasmModuleURL,
+      GetInternalFormatFromBasisFormat: (rr, Lr) => {
+        let tr;
+        switch (rr) {
+          case pr.cTFETC1:
+            tr = 36196;
             break;
-          case Be.cTFBC1:
-            Pe = 33776;
+          case pr.cTFBC1:
+            tr = 33776;
             break;
-          case Be.cTFBC4:
-            Pe = 33779;
+          case pr.cTFBC4:
+            tr = 33779;
             break;
-          case Be.cTFASTC_4x4:
-            Pe = 37808;
+          case pr.cTFASTC_4x4:
+            tr = 37808;
             break;
-          case Be.cTFETC2:
-            Pe = 37496;
+          case pr.cTFETC2:
+            tr = 37496;
             break;
-          case Be.cTFBC7:
-            Pe = 36492
+          case pr.cTFBC7:
+            tr = 36492
         }
-        if (void 0 === Pe) throw "The chosen Basis transcoder format is not currently supported";
-        return Pe
+        if (void 0 === tr) throw "The chosen Basis transcoder format is not currently supported";
+        return tr
       },
-      TranscodeAsync: de,
-      LoadTextureFromTranscodeResult: Oe
+      TranscodeAsync: Br,
+      LoadTextureFromTranscodeResult: er
     };
-    class ue {
+    class vr {
       constructor() {
         this.supportCascades = !1
       }
-      loadCubeData(ee, Me, Pe, Be, Ee) {
-        if (Array.isArray(ee)) return;
-        const Ne = Me.xd().getCaps(),
-          Qe = {
+      loadCubeData(rr, Lr, tr, pr, Kr) {
+        if (Array.isArray(rr)) return;
+        const Cr = Lr.zB().getCaps(),
+          br = {
             supportedCompressionFormats: {
-              etc1: !!Ne.etc1,
-              s3tc: !!Ne.s3tc,
-              pvrtc: !!Ne.pvrtc,
-              etc2: !!Ne.etc2,
-              astc: !!Ne.astc,
-              bc7: !!Ne.bptc
+              etc1: !!Cr.etc1,
+              s3tc: !!Cr.s3tc,
+              pvrtc: !!Cr.pvrtc,
+              etc2: !!Cr.etc2,
+              astc: !!Cr.astc,
+              bc7: !!Cr.bptc
             }
           };
-        de(ee, Qe).then((ee => {
-          const Pe = ee.fileInfo.images[0].levels.length > 1 && Me.generateMipMaps;
-          Oe(Me, ee), Me.xd()._setCubeMapTextureParams(Me, Pe), Me.isReady = !0, Me.onLoadedObservable.notifyObservers(Me), Me.onLoadedObservable.clear(), Be && Be()
-        })).catch((ee => {
-          fe.f.Warn("Failed to transcode Basis file, transcoding may not be supported on this device"), Me.isReady = !0, Ee && Ee(ee)
+        Br(rr, br).then((rr => {
+          const tr = rr.fileInfo.images[0].levels.length > 1 && Lr.generateMipMaps;
+          er(Lr, rr), Lr.zB()._setCubeMapTextureParams(Lr, tr), Lr.isReady = !0, Lr.onLoadedObservable.notifyObservers(Lr), Lr.onLoadedObservable.clear(), pr && pr()
+        })).catch((rr => {
+          sr.j.Warn("Failed to transcode Basis file, transcoding may not be supported on this device"), Lr.isReady = !0, Kr && Kr(rr)
         }))
       }
-      loadData(ee, Me, Pe) {
-        const Be = Me.xd().getCaps(),
-          Ee = {
+      loadData(rr, Lr, tr) {
+        const pr = Lr.zB().getCaps(),
+          Kr = {
             supportedCompressionFormats: {
-              etc1: !!Be.etc1,
-              s3tc: !!Be.s3tc,
-              pvrtc: !!Be.pvrtc,
-              etc2: !!Be.etc2,
-              astc: !!Be.astc,
-              bc7: !!Be.bptc
+              etc1: !!pr.etc1,
+              s3tc: !!pr.s3tc,
+              pvrtc: !!pr.pvrtc,
+              etc2: !!pr.etc2,
+              astc: !!pr.astc,
+              bc7: !!pr.bptc
             }
           };
-        de(ee, Ee).then((ee => {
-          const Be = ee.fileInfo.images[0].levels[0],
-            fe = ee.fileInfo.images[0].levels.length > 1 && Me.generateMipMaps;
-          Pe(Be.width, Be.height, fe, -1 !== ee.format, (() => {
-            Oe(Me, ee)
+        Br(rr, Kr).then((rr => {
+          const pr = rr.fileInfo.images[0].levels[0],
+            sr = rr.fileInfo.images[0].levels.length > 1 && Lr.generateMipMaps;
+          tr(pr.width, pr.height, sr, -1 !== rr.format, (() => {
+            er(Lr, rr)
           }))
-        })).catch((ee => {
-          fe.f.Warn("Failed to transcode Basis file, transcoding may not be supported on this device"), fe.f.Warn(`Failed to transcode Basis file: ${ee}`), Pe(0, 0, !1, !1, (() => {}), !0)
+        })).catch((rr => {
+          sr.j.Warn("Failed to transcode Basis file, transcoding may not be supported on this device"), sr.j.Warn(`Failed to transcode Basis file: ${rr}`), tr(0, 0, !1, !1, (() => {}), !0)
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

@@ -1,187 +1,187 @@
 export const id = 12;
 export const ids = [12];
 export const modules = {
-  39134: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Oe,
-      i: () => Re,
-      l: () => ke,
-      o: () => Ke
+  38839: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => er,
+      g: () => Zr,
+      j: () => yr,
+      l: () => Nr
     });
-    var Be = Pe(36108),
-      fe = Pe(3547),
-      Ee = Pe(3551),
-      Ne = Pe(10155),
-      Qe = Pe(1697),
-      Fe = Pe(59),
-      ge = Pe(80),
-      Ue = Pe(1456);
+    var pr = tr(35935),
+      sr = tr(3672),
+      Kr = tr(3677),
+      Cr = tr(10141),
+      br = tr(1669),
+      kr = tr(72),
+      Sr = tr(88),
+      Rr = tr(1423);
 
-    function Ke() {
-      var ee;
-      return (0, Qe.i)(fe.g, (0, fe.F)()), (0, Ue.jsx)(Ue.Fragment, {
-        children: null === (ee = (0, fe.F)()) || void 0 === ee ? void 0 : ee.content
+    function Nr() {
+      var rr;
+      return (0, br.g)(sr.g, (0, sr.A)()), (0, Rr.jsx)(Rr.Fragment, {
+        children: null === (rr = (0, sr.A)()) || void 0 === rr ? void 0 : rr.content
       })
     }
 
-    function ke(ee) {
-      var Me;
+    function yr(rr) {
+      var Lr;
       let {
-        show: Pe
-      } = ee;
-      (0, Qe.i)(fe.g, (0, fe.F)());
-      const ge = null === (Me = (0, fe.F)()) || void 0 === Me ? void 0 : Me.menu;
-      return (0, Fe.useEffect)((() => {
-        var ee;
-        Pe || (null === ge || void 0 === ge || null === (ee = ge.onClose) || void 0 === ee || ee.call(ge), (0, Ee.r)())
-      }), [Pe, ge]), (0, Fe.useEffect)((() => Pe ? (0, Ne.f)(Ee.z, Ee.g) : void 0), [Pe]), (0, Ue.jsx)(Be.d, {
-        showing: Pe,
+        show: tr
+      } = rr;
+      (0, br.g)(sr.g, (0, sr.A)());
+      const Sr = null === (Lr = (0, sr.A)()) || void 0 === Lr ? void 0 : Lr.menu;
+      return (0, kr.useEffect)((() => {
+        var rr;
+        tr || (null === Sr || void 0 === Sr || null === (rr = Sr.onClose) || void 0 === rr || rr.call(Sr), (0, Kr.u)())
+      }), [tr, Sr]), (0, kr.useEffect)((() => tr ? (0, Cr.d)(Kr.x, Kr.h) : void 0), [tr]), (0, Rr.jsx)(pr.c, {
+        showing: tr,
         globallyUniqueKey: "clientGameMenu",
-        children: null === ge || void 0 === ge ? void 0 : ge.content
+        children: null === Sr || void 0 === Sr ? void 0 : Sr.content
       })
     }
-    const ie = new Map,
-      de = new Set;
+    const qr = new Map,
+      Br = new Set;
 
-    function me(ee, Me) {
-      Me ? ie.set(ee, Me) : ie.delete(ee);
-      for (const Pe of de) Pe()
+    function ar(rr, Lr) {
+      Lr ? qr.set(rr, Lr) : qr.delete(rr);
+      for (const tr of Br) tr()
     }
 
-    function Oe(ee) {
+    function er(rr) {
       let {
-        placement: Me = "bottom"
-      } = ee;
-      const Pe = (0, Fe.useRef)(null);
-      return (0, Fe.useLayoutEffect)((() => {
-        const ee = Pe.current;
-        return me(Me, ee), () => {
-          ie.get(Me) === ee && me(Me, null)
+        placement: Lr = "bottom"
+      } = rr;
+      const tr = (0, kr.useRef)(null);
+      return (0, kr.useLayoutEffect)((() => {
+        const rr = tr.current;
+        return ar(Lr, rr), () => {
+          qr.get(Lr) === rr && ar(Lr, null)
         }
-      }), [Me]), (0, Ue.jsx)("div", {
-        ref: Pe,
-        id: `clientGameHud-${Me}`,
+      }), [Lr]), (0, Rr.jsx)("div", {
+        ref: tr,
+        id: `clientGameHud-${Lr}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function Re(ee) {
+    function Zr(rr) {
       let {
-        children: Me,
-        placement: Pe = "bottom"
-      } = ee;
-      const [Be, fe] = (0, Fe.useState)((() => {
-        var ee;
-        return null !== (ee = ie.get(Pe)) && void 0 !== ee ? ee : null
+        children: Lr,
+        placement: tr = "bottom"
+      } = rr;
+      const [pr, sr] = (0, kr.useState)((() => {
+        var rr;
+        return null !== (rr = qr.get(tr)) && void 0 !== rr ? rr : null
       }));
-      return (0, Fe.useEffect)((() => {
-        const ee = () => {
-          var ee;
-          fe(null !== (ee = ie.get(Pe)) && void 0 !== ee ? ee : null)
+      return (0, kr.useEffect)((() => {
+        const rr = () => {
+          var rr;
+          sr(null !== (rr = qr.get(tr)) && void 0 !== rr ? rr : null)
         };
-        return de.add(ee), ee(), () => {
-          de.delete(ee)
+        return Br.add(rr), rr(), () => {
+          Br.delete(rr)
         }
-      }), [Pe]), Be ? (0, ge.createPortal)(Me, Be) : null
+      }), [tr]), pr ? (0, Sr.createPortal)(Lr, pr) : null
     }
   },
-  36108: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Ee
+  35935: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => Kr
     });
-    var Be = Pe(5525),
-      fe = Pe(5533);
+    var pr = tr(5678),
+      sr = tr(5684);
 
-    function Ee(ee) {
+    function Kr(rr) {
       let {
-        children: Me,
-        showing: Pe,
-        globallyUniqueKey: Ee,
-        alwaysMountChildren: Ne = !1,
-        doGameplayStartStopOnShow: Qe = !0,
-        keepsMovement: Fe = !1
-      } = ee;
-      return (0, fe.b)(!0, Pe, Ee, Fe), (0, Be.b)(Qe, Pe), Pe || Ne ? Me : null
+        children: Lr,
+        showing: tr,
+        globallyUniqueKey: Kr,
+        alwaysMountChildren: Cr = !1,
+        doGameplayStartStopOnShow: br = !0,
+        keepsMovement: kr = !1
+      } = rr;
+      return (0, sr.d)(!0, tr, Kr, kr), (0, pr.c)(br, tr), tr || Cr ? Lr : null
     }
   },
-  10155: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Ee,
-      f: () => fe
+  10141: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => Kr,
+      d: () => sr
     });
-    let Be = null;
-    const fe = function(ee) {
-        const Me = {
-          cycle: ee,
+    let pr = null;
+    const sr = function(rr) {
+        const Lr = {
+          cycle: rr,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Be = Me, () => {
-          Be === Me && (Be = null)
+        return pr = Lr, () => {
+          pr === Lr && (pr = null)
         }
       },
-      Ee = () => {
-        var ee;
-        return null !== (ee = Be) && void 0 !== ee && ee.canCycle() ? Be.cycle : null
+      Kr = () => {
+        var rr;
+        return null !== (rr = pr) && void 0 !== rr && rr.canCycle() ? pr.cycle : null
       }
   },
-  39290: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => fe,
-      d: () => Ee
+  38979: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => sr,
+      g: () => Kr
     });
-    const Be = new Map;
+    const pr = new Map;
 
-    function fe(ee) {
-      var Me;
-      return null === ee ? null : null !== (Me = Be.get(ee)) && void 0 !== Me ? Me : null
+    function sr(rr) {
+      var Lr;
+      return null === rr ? null : null !== (Lr = pr.get(rr)) && void 0 !== Lr ? Lr : null
     }
 
-    function Ee(ee, Me) {
-      return Be.set(ee, Me), () => {
-        Be.get(ee) === Me && Be.delete(ee)
+    function Kr(rr, Lr) {
+      return pr.set(rr, Lr), () => {
+        pr.get(rr) === Lr && pr.delete(rr)
       }
     }
   },
-  40971: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      D: () => Ie,
-      G: () => be,
-      K: () => re,
-      O: () => Se,
-      R: () => ke,
-      V: () => me,
-      Y: () => Re,
-      _: () => fe,
-      e: () => Ue,
-      g: () => Fe,
-      k: () => Ze,
-      o: () => ge,
-      r: () => Qe,
-      s: () => Ne,
-      v: () => Ee,
-      y: () => De,
-      z: () => ie
+  40681: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      C: () => gr,
+      D: () => lr,
+      H: () => jr,
+      J: () => xr,
+      L: () => yr,
+      O: () => ar,
+      R: () => Zr,
+      U: () => sr,
+      d: () => Rr,
+      g: () => kr,
+      j: () => wr,
+      l: () => Sr,
+      p: () => br,
+      s: () => Cr,
+      w: () => Kr,
+      x: () => cr,
+      z: () => qr
     });
-    var Be = Pe(10795);
+    var pr = tr(10728);
 
-    function fe(ee) {
-      return Math.floor(ee).toLocaleString("en-US")
+    function sr(rr) {
+      return Math.floor(rr).toLocaleString("en-US")
     }
-    const Ee = 2e3,
-      Ne = .005,
-      Qe = .001,
-      Fe = 2,
-      ge = "Fluid Tank",
-      Ue = "Coolant Mixer",
-      Ke = 144;
+    const Kr = 2e3,
+      Cr = .005,
+      br = .001,
+      kr = 2,
+      Sr = "Fluid Tank",
+      Rr = "Coolant Mixer",
+      Nr = 144;
 
-    function ke(ee) {
-      const Me = ee.split("|")[0];
-      return (0, Be.k)(Me) ? Me === Be.d ? "cryo" : "water" : null
+    function yr(rr) {
+      const Lr = rr.split("|")[0];
+      return (0, pr.i)(Lr) ? Lr === pr.e ? "cryo" : "water" : null
     }
-    const ie = [
+    const qr = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 1, 0],
@@ -189,43 +189,43 @@ export const modules = {
         [0, 0, 1],
         [0, 0, -1]
       ],
-      de = 63;
+      Br = 63;
 
-    function me(ee) {
-      let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const Pe = Me ? function(ee, Me, Pe) {
-        const Be = ie.findIndex((Be => {
-          let [fe, Ee, Ne] = Be;
-          return fe === ee && Ee === Me && Ne === Pe
+    function ar(rr) {
+      let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const tr = Lr ? function(rr, Lr, tr) {
+        const pr = qr.findIndex((pr => {
+          let [sr, Kr, Cr] = pr;
+          return sr === rr && Kr === Lr && Cr === tr
         }));
-        return Be < 0 ? 0 : 1 << Be
-      }(Me[0], Me[1], Me[2]) : 0;
-      return "maker" === ee ? {
-        kind: ee,
-        faces: Pe
-      } : "user" === ee ? {
-        kind: ee,
-        faces: de & ~Pe
+        return pr < 0 ? 0 : 1 << pr
+      }(Lr[0], Lr[1], Lr[2]) : 0;
+      return "maker" === rr ? {
+        kind: rr,
+        faces: tr
+      } : "user" === rr ? {
+        kind: rr,
+        faces: Br & ~tr
       } : {
-        kind: ee,
-        faces: de
+        kind: rr,
+        faces: Br
       }
     }
 
-    function Oe(ee) {
-      return "pipe" === ee || "tank" === ee || "maker" === ee
+    function er(rr) {
+      return "pipe" === rr || "tank" === rr || "maker" === rr
     }
 
-    function Re(ee, Me, Pe) {
-      return 0 !== (ee.faces & 1 << Pe) && 0 !== (Me.faces & 1 << (1 ^ Pe)) && (Oe(ee.kind) || Oe(Me.kind))
+    function Zr(rr, Lr, tr) {
+      return 0 !== (rr.faces & 1 << tr) && 0 !== (Lr.faces & 1 << (1 ^ tr)) && (er(rr.kind) || er(Lr.kind))
     }
-    const ue = (ee, Me, Pe, Be) => ({
-        input: ee,
-        inputAmount: Be,
-        output: Me,
-        outputAmount: Pe
+    const vr = (rr, Lr, tr, pr) => ({
+        input: rr,
+        inputAmount: pr,
+        output: Lr,
+        outputAmount: tr
       }),
-      Ze = {
+      wr = {
         Condenser: {
           kind: "Condenser",
           opMs: 2e3,
@@ -244,7 +244,7 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [1, 2, 3],
-          recipes: [ue("Uranium Grit", "Uranium Pellet", 1, 12), ue("Spent Pellet", "Plutonium Pellet", 1, 4)],
+          recipes: [vr("Uranium Grit", "Uranium Pellet", 1, 12), vr("Spent Pellet", "Plutonium Pellet", 1, 4)],
           powerPerOp: 600,
           waterPerOp: 24
         },
@@ -265,57 +265,57 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [],
-          recipes: [ue("Biomass", "", 0, 1)],
+          recipes: [vr("Biomass", "", 0, 1)],
           powerPerOp: 720,
           waterPerOp: 144,
-          cryoMade: Ke,
+          cryoMade: Nr,
           couplable: !0,
           couplerSlot: 1
         }
       };
 
-    function Se(ee, Me) {
-      return 1e3 * (null !== Me && void 0 !== Me ? Me : 0) / ee.opMs
+    function xr(rr, Lr) {
+      return 1e3 * (null !== Lr && void 0 !== Lr ? Lr : 0) / rr.opMs
     }
 
-    function re(ee) {
-      let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const Pe = Se(Ze["Coolant Mixer"], Ke) * Me;
-      return ee <= 0 ? 0 : Math.ceil(ee / Pe - 1e-9)
+    function jr(rr) {
+      let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const tr = xr(wr["Coolant Mixer"], Nr) * Lr;
+      return rr <= 0 ? 0 : Math.ceil(rr / tr - 1e-9)
     }
-    const Ie = "baf2Water",
-      De = "baf2waterclose",
-      be = "baf2wateropen"
+    const gr = "baf2Water",
+      cr = "baf2waterclose",
+      lr = "baf2wateropen"
   },
-  40968: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => ve,
-      d: () => Se,
-      e: () => Ze
+  40676: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => fr,
+      f: () => xr,
+      g: () => wr
     });
-    var Be = Pe(10699),
-      fe = Pe(10724),
-      Ee = Pe(10795),
-      Ne = Pe(40971),
-      Qe = Pe(10793);
-    const Fe = (0, Ne.V)("pipe"),
-      ge = (0, Ne.V)("tank"),
-      Ue = (0, Ne.V)("port"),
-      Ke = "Reactor Port";
+    var pr = tr(10657),
+      sr = tr(10671),
+      Kr = tr(10728),
+      Cr = tr(40681),
+      br = tr(10720);
+    const kr = (0, Cr.O)("pipe"),
+      Sr = (0, Cr.O)("tank"),
+      Rr = (0, Cr.O)("port"),
+      Nr = "Reactor Port";
 
-    function ke(ee, Me, Pe) {
-      const Be = new Set([Ee.g, Ee.d, Ke, ...Me, ...Pe, ...ee ? [Ne.o] : []]);
+    function yr(rr, Lr, tr) {
+      const pr = new Set([Kr.g, Kr.e, Nr, ...Lr, ...tr, ...rr ? [Cr.l] : []]);
       return {
-        makers: new Set(Me),
-        roots: Be
+        makers: new Set(Lr),
+        roots: pr
       }
     }
-    const ie = {
-        water: ke(!0, ["Condenser"], ["Centrifuge", "Synthesizer", Ne.e]),
-        cryo: ke(!1, [Ne.e], [])
+    const qr = {
+        water: yr(!0, ["Condenser"], ["Centrifuge", "Synthesizer", Cr.d]),
+        cryo: yr(!1, [Cr.d], [])
       },
-      de = new Set([...ie.water.roots, ...ie.cryo.roots]),
-      me = {
+      Br = new Set([...qr.water.roots, ...qr.cryo.roots]),
+      ar = {
         nx: [-1, 0, 0],
         ny: [0, -1, 0],
         nz: [0, 0, -1],
@@ -323,120 +323,120 @@ export const modules = {
         py: [0, 1, 0],
         pz: [0, 0, 1]
       },
-      Oe = fe.e.map((ee => me[ee])),
-      Re = Oe.map((ee => {
-        let [Me, Pe, Be] = ee;
-        return Ne.z.findIndex((ee => {
-          let [fe, Ee, Ne] = ee;
-          return fe === Me && Ee === Pe && Ne === Be
+      er = sr.f.map((rr => ar[rr])),
+      Zr = er.map((rr => {
+        let [Lr, tr, pr] = rr;
+        return Cr.z.findIndex((rr => {
+          let [sr, Kr, Cr] = rr;
+          return sr === Lr && Kr === tr && Cr === pr
         }))
       }));
 
-    function ue(ee) {
-      let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
-      const Pe = Be.h[ee],
-        fe = null === Pe || void 0 === Pe ? void 0 : Pe.meta.rootName,
-        ke = ie[Me];
-      if (!fe || !ke.roots.has(fe)) return null;
-      if ((0, Ee.k)(fe)) return (0, Ne.R)(Pe.name) === Me ? Fe : null;
-      if (fe === Ne.o) return ge;
-      if (fe === Ke) return Pe.name.endsWith("|Water") ? Ue : null;
-      const [de, me] = Qe.f[(Pe.meta.rot || 1) - 1];
-      return (0, Ne.V)(ke.makers.has(fe) ? "maker" : "user", [-de, 0, -me])
+    function vr(rr) {
+      let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
+      const tr = pr.i[rr],
+        sr = null === tr || void 0 === tr ? void 0 : tr.meta.rootName,
+        yr = qr[Lr];
+      if (!sr || !yr.roots.has(sr)) return null;
+      if ((0, Kr.i)(sr)) return (0, Cr.L)(tr.name) === Lr ? kr : null;
+      if (sr === Cr.l) return Sr;
+      if (sr === Nr) return tr.name.endsWith("|Water") ? Rr : null;
+      const [Br, ar] = br.f[(tr.meta.rot || 1) - 1];
+      return (0, Cr.O)(yr.makers.has(sr) ? "maker" : "user", [-Br, 0, -ar])
     }
 
-    function Ze(ee, Me, Pe, fe) {
-      let Ee = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
+    function wr(rr, Lr, tr, sr) {
+      let Kr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
       const {
-        makers: Qe
-      } = ie[Ee];
-      return Oe.some(((ge, Ue) => {
-        var Ke, ke;
-        let [ie, de, me] = ge;
-        const Oe = ee(Me + ie, Pe + de, fe + me),
-          Ze = ue(Oe, Ee);
-        return null !== Ze && Qe.has(null !== (Ke = null === (ke = Be.h[Oe]) || void 0 === ke ? void 0 : ke.meta.rootName) && void 0 !== Ke ? Ke : "") && !(0, Ne.Y)(Fe, Ze, Re[Ue])
+        makers: br
+      } = qr[Kr];
+      return er.some(((Sr, Rr) => {
+        var Nr, yr;
+        let [qr, Br, ar] = Sr;
+        const er = rr(Lr + qr, tr + Br, sr + ar),
+          wr = vr(er, Kr);
+        return null !== wr && br.has(null !== (Nr = null === (yr = pr.i[er]) || void 0 === yr ? void 0 : yr.meta.rootName) && void 0 !== Nr ? Nr : "") && !(0, Cr.R)(kr, wr, Zr[Rr])
       }))
     }
 
-    function Se(ee) {
-      const Me = Be.h[ee];
-      return Me ? (0, Ne.R)(Me.name) : null
+    function xr(rr) {
+      const Lr = pr.i[rr];
+      return Lr ? (0, Cr.L)(Lr.name) : null
     }
-    let re = null;
+    let jr = null;
 
-    function Ie(ee) {
-      if (!re) {
-        re = new Map;
-        for (const ee of ["water", "cryo"])
-          for (let Me = 0; Me < 64; Me++)
-            for (const Pe of [!1, !0]) re.set((0, Ee.m)(ee, Me, Pe), {
-              Si: ee,
-              mask: Me,
-              full: Pe
+    function gr(rr) {
+      if (!jr) {
+        jr = new Map;
+        for (const rr of ["water", "cryo"])
+          for (let Lr = 0; Lr < 64; Lr++)
+            for (const tr of [!1, !0]) jr.set((0, Kr.j)(rr, Lr, tr), {
+              oq: rr,
+              mask: Lr,
+              full: tr
             })
       }
-      return re.get(ee)
+      return jr.get(rr)
     }
-    const De = new Map(Array.from({
-      length: Ee.i + 1
-    }, ((ee, Me) => [(0, Ee.n)(Me), Me])));
+    const cr = new Map(Array.from({
+      length: Kr.h + 1
+    }, ((rr, Lr) => [(0, Kr.l)(Lr), Lr])));
 
-    function be(ee, Me, Pe, fe, Ee, Ne) {
-      return Oe.some(((Qe, Fe) => {
-        var ge, Ue, Ke;
-        let [ke, ie, de] = Qe;
-        if (0 === (Ne >> Fe & 1)) return !1;
-        const me = null !== (ge = null === (Ue = Be.h[ee(Me + ke, Pe + ie, fe + de)]) || void 0 === Ue ? void 0 : Ue.name) && void 0 !== ge ? ge : "",
-          Oe = Ie(me);
-        return Oe ? Oe.Si === Ee && Oe.full : (null !== (Ke = function(ee) {
-          var Me;
-          return null !== (Me = De.get(ee)) && void 0 !== Me ? Me : null
-        }(me)) && void 0 !== Ke ? Ke : 0) > 0
+    function lr(rr, Lr, tr, sr, Kr, Cr) {
+      return er.some(((br, kr) => {
+        var Sr, Rr, Nr;
+        let [yr, qr, Br] = br;
+        if (0 === (Cr >> kr & 1)) return !1;
+        const ar = null !== (Sr = null === (Rr = pr.i[rr(Lr + yr, tr + qr, sr + Br)]) || void 0 === Rr ? void 0 : Rr.name) && void 0 !== Sr ? Sr : "",
+          er = gr(ar);
+        return er ? er.oq === Kr && er.full : (null !== (Nr = function(rr) {
+          var Lr;
+          return null !== (Lr = cr.get(rr)) && void 0 !== Lr ? Lr : null
+        }(ar)) && void 0 !== Nr ? Nr : 0) > 0
       }))
     }
-    class ve {
+    class fr {
       constructor() {
-        this.reshapeOffsets = Oe
+        this.reshapeOffsets = er
       }
-      handles(ee) {
-        return null !== Se(ee)
+      handles(rr) {
+        return null !== xr(rr)
       }
-      affects(ee) {
-        var Me, Pe;
-        return de.has(null !== (Me = null === (Pe = Be.h[ee]) || void 0 === Pe ? void 0 : Pe.meta.rootName) && void 0 !== Me ? Me : "")
+      affects(rr) {
+        var Lr, tr;
+        return Br.has(null !== (Lr = null === (tr = pr.i[rr]) || void 0 === tr ? void 0 : tr.meta.rootName) && void 0 !== Lr ? Lr : "")
       }
-      placedBy(ee) {
-        var Me;
-        return (null === (Me = Be.h[ee]) || void 0 === Me ? void 0 : Me.meta.rootName) === Ee.d ? Ee.g : null
+      placedBy(rr) {
+        var Lr;
+        return (null === (Lr = pr.i[rr]) || void 0 === Lr ? void 0 : Lr.meta.rootName) === Kr.e ? Kr.g : null
       }
-      shape(ee, Me, Pe, fe, Qe, ge) {
-        var Ue, Ke, ke;
-        const ie = null !== (Ue = null === (Ke = Be.h[Qe]) || void 0 === Ke ? void 0 : Ke.name) && void 0 !== Ue ? Ue : "",
-          de = ge || ie !== Ee.g ? null !== (ke = (0, Ne.R)(ie)) && void 0 !== ke ? ke : "water" : function(ee, Me, Pe, Be) {
-            return Oe.some(((fe, Ee) => {
-              let [Qe, ge, Ue] = fe;
-              const Ke = ue(ee(Me + Qe, Pe + ge, Be + Ue), "cryo");
-              return null !== Ke && "port" !== Ke.kind && (0, Ne.Y)(Fe, Ke, Re[Ee])
+      shape(rr, Lr, tr, sr, br, Sr) {
+        var Rr, Nr, yr;
+        const qr = null !== (Rr = null === (Nr = pr.i[br]) || void 0 === Nr ? void 0 : Nr.name) && void 0 !== Rr ? Rr : "",
+          Br = Sr || qr !== Kr.g ? null !== (yr = (0, Cr.L)(qr)) && void 0 !== yr ? yr : "water" : function(rr, Lr, tr, pr) {
+            return er.some(((sr, Kr) => {
+              let [br, Sr, Rr] = sr;
+              const Nr = vr(rr(Lr + br, tr + Sr, pr + Rr), "cryo");
+              return null !== Nr && "port" !== Nr.kind && (0, Cr.R)(kr, Nr, Zr[Kr])
             })) ? "cryo" : "water"
-          }(ee, Me, Pe, fe),
-          me = function(ee, Me, Pe, Be) {
-            let fe = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
-              Ee = 0;
-            return Oe.forEach(((Qe, ge) => {
-              let [Ue, Ke, ke] = Qe;
-              const ie = ue(ee(Me + Ue, Pe + Ke, Be + ke), fe);
-              ie && (0, Ne.Y)(Fe, ie, Re[ge]) && (Ee |= 1 << ge)
-            })), Ee
-          }(ee, Me, Pe, fe, de),
-          Ze = ge ? function(ee) {
-            var Me;
-            return !0 === (null === (Me = Ie(ee)) || void 0 === Me ? void 0 : Me.full)
-          }(ie) : be(ee, Me, Pe, fe, de, me);
-        return (0, Be.j)((0, Ee.m)(de, me, Ze))
+          }(rr, Lr, tr, sr),
+          ar = function(rr, Lr, tr, pr) {
+            let sr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
+              Kr = 0;
+            return er.forEach(((br, Sr) => {
+              let [Rr, Nr, yr] = br;
+              const qr = vr(rr(Lr + Rr, tr + Nr, pr + yr), sr);
+              qr && (0, Cr.R)(kr, qr, Zr[Sr]) && (Kr |= 1 << Sr)
+            })), Kr
+          }(rr, Lr, tr, sr, Br),
+          wr = Sr ? function(rr) {
+            var Lr;
+            return !0 === (null === (Lr = gr(rr)) || void 0 === Lr ? void 0 : Lr.full)
+          }(qr) : lr(rr, Lr, tr, sr, Br, ar);
+        return (0, pr.m)((0, Kr.j)(Br, ar, wr))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

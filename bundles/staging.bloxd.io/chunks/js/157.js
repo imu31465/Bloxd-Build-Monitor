@@ -1,368 +1,368 @@
 export const id = 157;
 export const ids = [157, 163];
 export const modules = {
-  35887: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      SHADER_PACK_PRESETS: () => Ee,
-      isShaderPackPreset: () => Ne,
-      loadShaderPackPreset: () => Qe,
-      toStoredPreset: () => Fe,
-      withCurrentPreset: () => ge
+  35730: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      SHADER_PACK_PRESETS: () => Kr,
+      isShaderPackPreset: () => Cr,
+      loadShaderPackPreset: () => br,
+      toStoredPreset: () => kr,
+      withCurrentPreset: () => Sr
     });
-    var Be = Pe(7821),
-      fe = Pe(7861);
-    const Ee = ["low", "high", "ultra"];
+    var pr = tr(7892),
+      sr = tr(7938);
+    const Kr = ["low", "high", "ultra"];
 
-    function Ne(ee) {
-      return Ee.includes(ee)
+    function Cr(rr) {
+      return Kr.includes(rr)
     }
-    async function Qe(ee) {
+    async function br(rr) {
       const {
-        PRESET_SOURCES: Me
-      } = await Pe.e(227).then((() => Pe(35891)));
-      return (0, Be.g)(Me[ee])
+        PRESET_SOURCES: Lr
+      } = await tr.e(227).then((() => tr(35738)));
+      return (0, pr.g)(Lr[rr])
     }
 
-    function Fe(ee, Me, Pe) {
+    function kr(rr, Lr, tr) {
       return {
-        ...(0, fe.toStoredShaderPack)(ee, Me),
-        preset: Pe
+        ...(0, sr.toStoredShaderPack)(rr, Lr),
+        preset: tr
       }
     }
-    async function ge(ee, Me) {
-      if (!Ne(ee.preset)) return ee;
-      let Pe;
+    async function Sr(rr, Lr) {
+      if (!Cr(rr.preset)) return rr;
+      let tr;
       try {
-        Pe = Fe(await Qe(ee.preset), null, ee.preset)
-      } catch (Be) {
-        return console.error(`Failed to load shader pack preset ${ee.preset}`, Be), ee
+        tr = kr(await br(rr.preset), null, rr.preset)
+      } catch (pr) {
+        return console.error(`Failed to load shader pack preset ${rr.preset}`, pr), rr
       }
-      return function(ee, Me) {
-        const Pe = Object.keys(ee.files);
-        return JSON.stringify(ee.manifest) === JSON.stringify(Me.manifest) && Pe.length === Object.keys(Me.files).length && Pe.every((Pe => Object.hasOwn(Me.files, Pe) && ee.files[Pe] === Me.files[Pe]))
-      }(ee, Pe) ? ee : await (0, fe.replaceShaderPack)(ee, Pe, Me) ? Pe : (console.warn("Didn't update the shader pack preset: the stored pack changed or couldn't be written"), ee)
+      return function(rr, Lr) {
+        const tr = Object.keys(rr.files);
+        return JSON.stringify(rr.manifest) === JSON.stringify(Lr.manifest) && tr.length === Object.keys(Lr.files).length && tr.every((tr => Object.hasOwn(Lr.files, tr) && rr.files[tr] === Lr.files[tr]))
+      }(rr, tr) ? rr : await (0, sr.replaceShaderPack)(rr, tr, Lr) ? tr : (console.warn("Didn't update the shader pack preset: the stored pack changed or couldn't be written"), rr)
     }
   },
-  7821: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => ge,
-      g: () => Ue
+  7892: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => Sr,
+      g: () => Rr
     });
-    var Be = Pe(4064),
-      fe = Pe(4060),
-      Ee = Pe(4612);
-    const Ne = 33554432,
-      Qe = 1024,
-      Fe = 65536;
-    async function ge(ee) {
-      const Me = (0, Ee.r)(ee);
-      if (Me) {
-        if (Me.size > Ne) throw new Ee.d("shaderPack:loadZipTooBig", {
-          megabytes: String(Ne / 1048576)
+    var pr = tr(4168),
+      sr = tr(4163),
+      Kr = tr(4721);
+    const Cr = 33554432,
+      br = 1024,
+      kr = 65536;
+    async function Sr(rr) {
+      const Lr = (0, Kr.s)(rr);
+      if (Lr) {
+        if (Lr.size > Cr) throw new Kr.b("shaderPack:loadZipTooBig", {
+          megabytes: String(Cr / 1048576)
         });
-        return async function(ee) {
-          return Ke((0, Ee.h)(ee, Qe).map((Me => ({
-            path: Me.path,
-            read: Pe => (0, Ee.n)(ee, Me, Pe)
+        return async function(rr) {
+          return Nr((0, Kr.i)(rr, br).map((Lr => ({
+            path: Lr.path,
+            read: tr => (0, Kr.o)(rr, Lr, tr)
           }))))
-        }(new Uint8Array(await Me.arrayBuffer()))
+        }(new Uint8Array(await Lr.arrayBuffer()))
       }
-      return Ke(ee.map((ee => ({
-        path: (0, Ee.j)(ee),
-        read: Me => async function(ee, Me) {
-          return ee.size > Me ? null : new Uint8Array(await ee.arrayBuffer())
-        }(ee, Me)
+      return Nr(rr.map((rr => ({
+        path: (0, Kr.l)(rr),
+        read: Lr => async function(rr, Lr) {
+          return rr.size > Lr ? null : new Uint8Array(await rr.arrayBuffer())
+        }(rr, Lr)
       }))))
     }
-    async function Ue(ee) {
-      return Ke(Object.keys(ee).map((Me => {
-        const Pe = (new TextEncoder).encode(ee[Me]);
+    async function Rr(rr) {
+      return Nr(Object.keys(rr).map((Lr => {
+        const tr = (new TextEncoder).encode(rr[Lr]);
         return {
-          path: Me,
-          read: async ee => Pe.byteLength > ee ? null : Pe
+          path: Lr,
+          read: async rr => tr.byteLength > rr ? null : tr
         }
       })))
     }
-    async function Ke(ee) {
-      const Me = function(ee) {
-          const Me = ee.length > 0 ? ee[0].path.indexOf("/") : -1;
-          if (-1 === Me) return ee;
-          const Pe = ee[0].path.slice(0, Me + 1);
-          if (!ee.every((ee => ee.path.startsWith(Pe)))) return ee;
-          return ee.map((ee => ({
-            ...ee,
-            path: ee.path.slice(Pe.length)
+    async function Nr(rr) {
+      const Lr = function(rr) {
+          const Lr = rr.length > 0 ? rr[0].path.indexOf("/") : -1;
+          if (-1 === Lr) return rr;
+          const tr = rr[0].path.slice(0, Lr + 1);
+          if (!rr.every((rr => rr.path.startsWith(tr)))) return rr;
+          return rr.map((rr => ({
+            ...rr,
+            path: rr.path.slice(tr.length)
           })))
-        }(ee.filter((ee => !(0, Ee.e)(ee.path)))),
-        Pe = Me.filter((ee => "pack.json" === ee.path.toLowerCase()));
-      if (0 === Pe.length) throw new Ee.d("shaderPack:loadNoManifest");
-      if (Pe.length > 1) throw new Ee.d("shaderPack:loadDuplicateManifest");
-      const Ne = Pe[0],
-        Qe = await Ne.read(Fe);
-      if (null === Qe) throw new Ee.d("shaderPack:loadManifestTooBig", {
-        kilobytes: String(Fe / 1024)
+        }(rr.filter((rr => !(0, Kr.f)(rr.path)))),
+        tr = Lr.filter((rr => "pack.json" === rr.path.toLowerCase()));
+      if (0 === tr.length) throw new Kr.b("shaderPack:loadNoManifest");
+      if (tr.length > 1) throw new Kr.b("shaderPack:loadDuplicateManifest");
+      const Cr = tr[0],
+        br = await Cr.read(kr);
+      if (null === br) throw new Kr.b("shaderPack:loadManifestTooBig", {
+        kilobytes: String(kr / 1024)
       });
-      const ge = function(ee) {
-          let Me;
+      const Sr = function(rr) {
+          let Lr;
           try {
-            Me = JSON.parse(ee)
-          } catch (ge) {
-            throw new Ee.d("shaderPack:loadManifestNotJson", {
-              error: ge.message
+            Lr = JSON.parse(rr)
+          } catch (Sr) {
+            throw new Kr.b("shaderPack:loadManifestNotJson", {
+              error: Sr.message
             }, {
-              cause: ge
+              cause: Sr
             })
           }
-          if ("object" !== typeof Me || null === Me || Array.isArray(Me)) throw new Ee.d("shaderPack:loadManifestNotObject");
+          if ("object" !== typeof Lr || null === Lr || Array.isArray(Lr)) throw new Kr.b("shaderPack:loadManifestNotObject");
           const {
-            apiVersion: Pe,
-            name: Be,
-            author: Ne,
-            description: Qe,
-            keepCircleShadows: Fe
-          } = Me;
-          if (void 0 === Pe) throw new Ee.d("shaderPack:loadNoApiVersion", {
-            version: String(fe.b)
+            apiVersion: tr,
+            name: pr,
+            author: Cr,
+            description: br,
+            keepCircleShadows: kr
+          } = Lr;
+          if (void 0 === tr) throw new Kr.b("shaderPack:loadNoApiVersion", {
+            version: String(sr.e)
           });
-          if (!(0, fe.h)(Pe)) throw new Ee.d("shaderPack:loadWrongApiVersion", {
-            packVersion: JSON.stringify(Pe),
-            version: String(fe.b)
+          if (!(0, sr.k)(tr)) throw new Kr.b("shaderPack:loadWrongApiVersion", {
+            packVersion: JSON.stringify(tr),
+            version: String(sr.e)
           });
-          if ("string" !== typeof Be || "" === Be.trim()) throw new Ee.d("shaderPack:loadNoName");
-          if (void 0 !== Ne && null !== Ne && "string" !== typeof Ne) throw new Ee.d("shaderPack:loadAuthorNotString");
-          if (void 0 !== Qe && null !== Qe && "string" !== typeof Qe) throw new Ee.d("shaderPack:loadDescriptionNotString");
-          if (void 0 !== Fe && "boolean" !== typeof Fe) throw new Ee.d("shaderPack:loadKeepCircleShadowsNotBoolean");
+          if ("string" !== typeof pr || "" === pr.trim()) throw new Kr.b("shaderPack:loadNoName");
+          if (void 0 !== Cr && null !== Cr && "string" !== typeof Cr) throw new Kr.b("shaderPack:loadAuthorNotString");
+          if (void 0 !== br && null !== br && "string" !== typeof br) throw new Kr.b("shaderPack:loadDescriptionNotString");
+          if (void 0 !== kr && "boolean" !== typeof kr) throw new Kr.b("shaderPack:loadKeepCircleShadowsNotBoolean");
           return {
-            apiVersion: Pe,
-            name: Be,
-            author: "string" === typeof Ne ? Ne : null,
-            description: "string" === typeof Qe && "" !== Qe.trim() ? Qe : null,
-            keepCircleShadows: !0 === Fe
+            apiVersion: tr,
+            name: pr,
+            author: "string" === typeof Cr ? Cr : null,
+            description: "string" === typeof br && "" !== br.trim() ? br : null,
+            keepCircleShadows: !0 === kr
           }
-        }(ke(Qe, Ne.path)),
-        Ue = Me.filter((ee => ee.path.toLowerCase().endsWith(".wgsl"))).sort(((ee, Me) => (0, Be.m)(ee.path, Me.path)));
-      if (0 === Ue.length) throw new Ee.d("shaderPack:loadNoWgsl");
-      if (Ue.length > Be.e) throw new Ee.d("shaderPack:loadTooManyWgsl", {
-        count: String(Be.e)
+        }(yr(br, Cr.path)),
+        Rr = Lr.filter((rr => rr.path.toLowerCase().endsWith(".wgsl"))).sort(((rr, Lr) => (0, pr.k)(rr.path, Lr.path)));
+      if (0 === Rr.length) throw new Kr.b("shaderPack:loadNoWgsl");
+      if (Rr.length > pr.b) throw new Kr.b("shaderPack:loadTooManyWgsl", {
+        count: String(pr.b)
       });
-      const Ke = Ue.find(((ee, Me) => Me > 0 && ee.path === Ue[Me - 1].path));
-      if (Ke) throw new Ee.d("shaderPack:loadDuplicatePath", {
-        path: Ke.path
+      const Nr = Rr.find(((rr, Lr) => Lr > 0 && rr.path === Rr[Lr - 1].path));
+      if (Nr) throw new Kr.b("shaderPack:loadDuplicatePath", {
+        path: Nr.path
       });
-      const ie = [];
-      let de = Be.g;
-      for (const fe of Ue) {
-        const ee = await fe.read(de);
-        if (null === ee) throw new Ee.d("shaderPack:loadSourceTooBig", {
-          kilobytes: String(Be.g / 1024)
+      const qr = [];
+      let Br = pr.f;
+      for (const sr of Rr) {
+        const rr = await sr.read(Br);
+        if (null === rr) throw new Kr.b("shaderPack:loadSourceTooBig", {
+          kilobytes: String(pr.f / 1024)
         });
-        de -= ee.byteLength, ie.push({
-          path: fe.path,
-          source: ke(ee, fe.path)
+        Br -= rr.byteLength, qr.push({
+          path: sr.path,
+          source: yr(rr, sr.path)
         })
       }
       return {
-        manifest: ge,
-        files: ie
+        manifest: Sr,
+        files: qr
       }
     }
 
-    function ke(ee, Me) {
+    function yr(rr, Lr) {
       try {
         return new TextDecoder("utf-8", {
           fatal: !0
-        }).decode(ee)
-      } catch (Pe) {
-        throw new Ee.d("shaderPack:loadNotUtf8", {
-          path: Me
+        }).decode(rr)
+      } catch (tr) {
+        throw new Kr.b("shaderPack:loadNotUtf8", {
+          path: Lr
         }, {
-          cause: Pe
+          cause: tr
         })
       }
     }
   },
-  7861: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      forgetOwnShaderPack: () => re,
-      forgetShaderPackActiveHint: () => Ve,
-      isOtherApiVersion: () => Je,
-      isShaderPackActive: () => Ae,
-      isShaderPackChangePending: () => we,
-      loadOwnShaderPack: () => Se,
-      markShaderPackChangePending: () => oe,
-      pageShaderPackValidationVersion: () => Xe,
-      reconcileStoredShaderPackHint: () => Ge,
-      removeShaderPack: () => ne,
-      replaceShaderPack: () => De,
-      restoreOwnShaderPack: () => Ze,
-      saveShaderPack: () => Re,
-      saveShaderPackIfNone: () => Ie,
-      shaderPackNeedsCheck: () => le,
-      storedPackOutcome: () => ae,
-      storedShaderPackFiles: () => de,
-      switchShaderPack: () => ue,
-      toStoredShaderPack: () => ie
+  7938: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      forgetOwnShaderPack: () => jr,
+      forgetShaderPackActiveHint: () => Jr,
+      isOtherApiVersion: () => ir,
+      isShaderPackActive: () => Hr,
+      isShaderPackChangePending: () => Fr,
+      loadOwnShaderPack: () => xr,
+      markShaderPackChangePending: () => Yr,
+      pageShaderPackValidationVersion: () => nr,
+      reconcileStoredShaderPackHint: () => Tr,
+      removeShaderPack: () => ur,
+      replaceShaderPack: () => cr,
+      restoreOwnShaderPack: () => wr,
+      saveShaderPack: () => Zr,
+      saveShaderPackIfNone: () => gr,
+      shaderPackNeedsCheck: () => Dr,
+      storedPackOutcome: () => Er,
+      storedShaderPackFiles: () => Br,
+      switchShaderPack: () => vr,
+      toStoredShaderPack: () => qr
     });
-    var Be = Pe(4064),
-      fe = Pe(4060),
-      Ee = Pe(36),
-      Ne = Pe(812),
-      Qe = Pe(4074),
-      Fe = Pe(4086),
-      ge = Pe(803);
-    const Ue = "shaderPackChangePending",
-      Ke = "shaderPackOwn";
-    let ke = null;
+    var pr = tr(4168),
+      sr = tr(4163),
+      Kr = tr(50),
+      Cr = tr(808),
+      br = tr(4178),
+      kr = tr(4186),
+      Sr = tr(806);
+    const Rr = "shaderPackChangePending",
+      Nr = "shaderPackOwn";
+    let yr = null;
 
-    function ie(ee, Me, Pe) {
+    function qr(rr, Lr, tr) {
       return {
-        manifest: ee.manifest,
-        files: (0, Be.v)(ee.files),
-        validation: Me,
-        ...Pe && {
-          listing: Pe
+        manifest: rr.manifest,
+        files: (0, pr.t)(rr.files),
+        validation: Lr,
+        ...tr && {
+          listing: tr
         }
       }
     }
 
-    function de(ee) {
-      return Object.keys(ee.files).map((Me => ({
-        path: Me,
-        source: ee.files[Me]
+    function Br(rr) {
+      return Object.keys(rr.files).map((Lr => ({
+        path: Lr,
+        source: rr.files[Lr]
       })))
     }
-    let me = Promise.resolve();
+    let ar = Promise.resolve();
 
-    function Oe(ee) {
-      const Me = me.then(ee);
-      return me = Me.catch((() => {})), Me
+    function er(rr) {
+      const Lr = ar.then(rr);
+      return ar = Lr.catch((() => {})), Lr
     }
 
-    function Re(ee, Me) {
-      return Oe((async () => {
-        const Pe = await be(ee, Me);
-        return Pe && (0, ge.m)(), Pe && void 0 === ee.preset && await Ee.g.removeItem(Ke), Pe
+    function Zr(rr, Lr) {
+      return er((async () => {
+        const tr = await lr(rr, Lr);
+        return tr && (0, Sr.q)(), tr && void 0 === rr.preset && await Kr.e.removeItem(Nr), tr
       }))
     }
 
-    function ue(ee, Me) {
-      return Oe((async () => {
-        const Pe = await (0, Qe.g)(!0);
-        if (null !== Pe && void 0 === Pe.preset && !await Ee.g.setItem(Ke, Pe)) return !1;
-        if (null === ee) return await ve(), !0;
-        const Be = await be(ee, Me);
-        return Be && (0, ge.m)(), Be
+    function vr(rr, Lr) {
+      return er((async () => {
+        const tr = await (0, br.h)(!0);
+        if (null !== tr && void 0 === tr.preset && !await Kr.e.setItem(Nr, tr)) return !1;
+        if (null === rr) return await fr(), !0;
+        const pr = await lr(rr, Lr);
+        return pr && (0, Sr.q)(), pr
       }))
     }
 
-    function Ze(ee) {
-      return Oe((async () => {
-        var Me;
-        const Pe = null !== (Me = await Ee.g.getItem(Ke)) && void 0 !== Me ? Me : null;
-        return null !== Pe && await be(Pe, ee) ? (await Ee.g.removeItem(Ke), (0, ge.m)(), Pe) : null
+    function wr(rr) {
+      return er((async () => {
+        var Lr;
+        const tr = null !== (Lr = await Kr.e.getItem(Nr)) && void 0 !== Lr ? Lr : null;
+        return null !== tr && await lr(tr, rr) ? (await Kr.e.removeItem(Nr), (0, Sr.q)(), tr) : null
       }))
     }
-    async function Se() {
-      var ee;
-      return null !== (ee = await Ee.g.getItem(Ke)) && void 0 !== ee ? ee : null
+    async function xr() {
+      var rr;
+      return null !== (rr = await Kr.e.getItem(Nr)) && void 0 !== rr ? rr : null
     }
 
-    function re() {
-      return Oe((async () => {
-        await Ee.g.removeItem(Ke)
+    function jr() {
+      return er((async () => {
+        await Kr.e.removeItem(Nr)
       }))
     }
 
-    function Ie(ee, Me) {
-      return Oe((async () => null === await (0, Qe.g)(!0) && be(ee, Me)))
+    function gr(rr, Lr) {
+      return er((async () => null === await (0, br.h)(!0) && lr(rr, Lr)))
     }
 
-    function De(ee, Me, Pe) {
-      return Oe((async () => JSON.stringify(await (0, Qe.g)()) === JSON.stringify(ee) && (null === Me ? (await ve(), !0) : be(Me, Pe))))
+    function cr(rr, Lr, tr) {
+      return er((async () => JSON.stringify(await (0, br.h)()) === JSON.stringify(rr) && (null === Lr ? (await fr(), !0) : lr(Lr, tr))))
     }
-    async function be(ee, Me) {
-      const Pe = await Ee.g.setItem(Qe.d, ee);
-      return Pe && ye(ee, Me), Pe
+    async function lr(rr, Lr) {
+      const tr = await Kr.e.setItem(br.e, rr);
+      return tr && Wr(rr, Lr), tr
     }
-    async function ve() {
-      await Ee.g.removeItem(Qe.d), Ee.k.removeItem(Ne.e)
-    }
-
-    function ne() {
-      return Oe(ve)
+    async function fr() {
+      await Kr.e.removeItem(br.e), Kr.h.removeItem(Cr.d)
     }
 
-    function Ae(ee, Me) {
-      return "active" === ae(ee, Me).kind
+    function ur() {
+      return er(fr)
     }
 
-    function ae(ee, Me) {
-      var Pe;
-      if (null === ee) return {
+    function Hr(rr, Lr) {
+      return "active" === Er(rr, Lr).kind
+    }
+
+    function Er(rr, Lr) {
+      var tr;
+      if (null === rr) return {
         kind: "none",
         reason: "nothingStored"
       };
-      if (Je(ee)) return {
+      if (ir(rr)) return {
         kind: "none",
         reason: "otherApiVersion"
       };
-      if (!1 === (null === (Pe = ee.validation) || void 0 === Pe ? void 0 : Pe.ok) && !ee.validation.fromRecheck) return {
+      if (!1 === (null === (tr = rr.validation) || void 0 === tr ? void 0 : tr.ok) && !rr.validation.fromRecheck) return {
         kind: "none",
         reason: "failedWhenLoaded"
       };
-      if (null === Me) return {
+      if (null === Lr) return {
         kind: "none",
         reason: "noCompiler"
       };
-      const Be = le(ee, Me);
-      return !Be && ee.validation.ok ? {
+      const pr = Dr(rr, Lr);
+      return !pr && rr.validation.ok ? {
         kind: "active"
-      } : void 0 !== ee.preset ? {
+      } : void 0 !== rr.preset ? {
         kind: "none",
         reason: "presetOff"
       } : {
         kind: "blocked",
-        messageKey: Be ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+        messageKey: pr ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
       }
     }
 
-    function oe() {
-      Ee.l.setItem(Ue, performance.timeOrigin)
+    function Yr() {
+      Kr.l.setItem(Rr, performance.timeOrigin)
     }
 
-    function we() {
-      return Ee.l.getItem(Ue) === performance.timeOrigin
+    function Fr() {
+      return Kr.l.getItem(Rr) === performance.timeOrigin
     }
 
-    function Je(ee) {
-      return !(0, fe.h)(ee.manifest.apiVersion)
+    function ir(rr) {
+      return !(0, sr.k)(rr.manifest.apiVersion)
     }
 
-    function Xe(ee) {
-      return ke ??= ee.JC((0, Fe.shaderPackTextures)()), ke
+    function nr(rr) {
+      return yr ??= rr.HO((0, kr.shaderPackTextures)()), yr
     }
 
-    function le(ee, Me) {
-      var Pe;
-      return (null === (Pe = ee.validation) || void 0 === Pe ? void 0 : Pe.headerVersion) !== Xe(Me)
+    function Dr(rr, Lr) {
+      var tr;
+      return (null === (tr = rr.validation) || void 0 === tr ? void 0 : tr.headerVersion) !== nr(Lr)
     }
 
-    function Ge(ee) {
-      return Oe((async () => {
-        ye(await (0, Qe.g)(!0), ee)
+    function Tr(rr) {
+      return er((async () => {
+        Wr(await (0, br.h)(!0), rr)
       }))
     }
 
-    function Ve() {
-      return Oe((async () => {
-        Ee.k.removeItem(Ne.e)
+    function Jr() {
+      return er((async () => {
+        Kr.h.removeItem(Cr.d)
       }))
     }
 
-    function ye(ee, Me) {
-      Ae(ee, Me) ? Ee.k.setItem(Ne.e, !0) : Ee.k.removeItem(Ne.e)
+    function Wr(rr, Lr) {
+      Hr(rr, Lr) ? Kr.h.setItem(Cr.d, !0) : Kr.h.removeItem(Cr.d)
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

@@ -1,722 +1,722 @@
 export const id = 27;
 export const ids = [27];
 export const modules = {
-  39134: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Oe,
-      i: () => Re,
-      l: () => ke,
-      o: () => Ke
+  38839: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => er,
+      g: () => Zr,
+      j: () => yr,
+      l: () => Nr
     });
-    var Be = Pe(36108),
-      fe = Pe(3547),
-      Ee = Pe(3551),
-      Ne = Pe(10155),
-      Qe = Pe(1697),
-      Fe = Pe(59),
-      ge = Pe(80),
-      Ue = Pe(1456);
+    var pr = tr(35935),
+      sr = tr(3672),
+      Kr = tr(3677),
+      Cr = tr(10141),
+      br = tr(1669),
+      kr = tr(72),
+      Sr = tr(88),
+      Rr = tr(1423);
 
-    function Ke() {
-      var ee;
-      return (0, Qe.i)(fe.g, (0, fe.F)()), (0, Ue.jsx)(Ue.Fragment, {
-        children: null === (ee = (0, fe.F)()) || void 0 === ee ? void 0 : ee.content
+    function Nr() {
+      var rr;
+      return (0, br.g)(sr.g, (0, sr.A)()), (0, Rr.jsx)(Rr.Fragment, {
+        children: null === (rr = (0, sr.A)()) || void 0 === rr ? void 0 : rr.content
       })
     }
 
-    function ke(ee) {
-      var Me;
+    function yr(rr) {
+      var Lr;
       let {
-        show: Pe
-      } = ee;
-      (0, Qe.i)(fe.g, (0, fe.F)());
-      const ge = null === (Me = (0, fe.F)()) || void 0 === Me ? void 0 : Me.menu;
-      return (0, Fe.useEffect)((() => {
-        var ee;
-        Pe || (null === ge || void 0 === ge || null === (ee = ge.onClose) || void 0 === ee || ee.call(ge), (0, Ee.r)())
-      }), [Pe, ge]), (0, Fe.useEffect)((() => Pe ? (0, Ne.f)(Ee.z, Ee.g) : void 0), [Pe]), (0, Ue.jsx)(Be.d, {
-        showing: Pe,
+        show: tr
+      } = rr;
+      (0, br.g)(sr.g, (0, sr.A)());
+      const Sr = null === (Lr = (0, sr.A)()) || void 0 === Lr ? void 0 : Lr.menu;
+      return (0, kr.useEffect)((() => {
+        var rr;
+        tr || (null === Sr || void 0 === Sr || null === (rr = Sr.onClose) || void 0 === rr || rr.call(Sr), (0, Kr.u)())
+      }), [tr, Sr]), (0, kr.useEffect)((() => tr ? (0, Cr.d)(Kr.x, Kr.h) : void 0), [tr]), (0, Rr.jsx)(pr.c, {
+        showing: tr,
         globallyUniqueKey: "clientGameMenu",
-        children: null === ge || void 0 === ge ? void 0 : ge.content
+        children: null === Sr || void 0 === Sr ? void 0 : Sr.content
       })
     }
-    const ie = new Map,
-      de = new Set;
+    const qr = new Map,
+      Br = new Set;
 
-    function me(ee, Me) {
-      Me ? ie.set(ee, Me) : ie.delete(ee);
-      for (const Pe of de) Pe()
+    function ar(rr, Lr) {
+      Lr ? qr.set(rr, Lr) : qr.delete(rr);
+      for (const tr of Br) tr()
     }
 
-    function Oe(ee) {
+    function er(rr) {
       let {
-        placement: Me = "bottom"
-      } = ee;
-      const Pe = (0, Fe.useRef)(null);
-      return (0, Fe.useLayoutEffect)((() => {
-        const ee = Pe.current;
-        return me(Me, ee), () => {
-          ie.get(Me) === ee && me(Me, null)
+        placement: Lr = "bottom"
+      } = rr;
+      const tr = (0, kr.useRef)(null);
+      return (0, kr.useLayoutEffect)((() => {
+        const rr = tr.current;
+        return ar(Lr, rr), () => {
+          qr.get(Lr) === rr && ar(Lr, null)
         }
-      }), [Me]), (0, Ue.jsx)("div", {
-        ref: Pe,
-        id: `clientGameHud-${Me}`,
+      }), [Lr]), (0, Rr.jsx)("div", {
+        ref: tr,
+        id: `clientGameHud-${Lr}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function Re(ee) {
+    function Zr(rr) {
       let {
-        children: Me,
-        placement: Pe = "bottom"
-      } = ee;
-      const [Be, fe] = (0, Fe.useState)((() => {
-        var ee;
-        return null !== (ee = ie.get(Pe)) && void 0 !== ee ? ee : null
+        children: Lr,
+        placement: tr = "bottom"
+      } = rr;
+      const [pr, sr] = (0, kr.useState)((() => {
+        var rr;
+        return null !== (rr = qr.get(tr)) && void 0 !== rr ? rr : null
       }));
-      return (0, Fe.useEffect)((() => {
-        const ee = () => {
-          var ee;
-          fe(null !== (ee = ie.get(Pe)) && void 0 !== ee ? ee : null)
+      return (0, kr.useEffect)((() => {
+        const rr = () => {
+          var rr;
+          sr(null !== (rr = qr.get(tr)) && void 0 !== rr ? rr : null)
         };
-        return de.add(ee), ee(), () => {
-          de.delete(ee)
+        return Br.add(rr), rr(), () => {
+          Br.delete(rr)
         }
-      }), [Pe]), Be ? (0, ge.createPortal)(Me, Be) : null
+      }), [tr]), pr ? (0, Sr.createPortal)(Lr, pr) : null
     }
   },
-  36108: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Ee
+  35935: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => Kr
     });
-    var Be = Pe(5525),
-      fe = Pe(5533);
+    var pr = tr(5678),
+      sr = tr(5684);
 
-    function Ee(ee) {
+    function Kr(rr) {
       let {
-        children: Me,
-        showing: Pe,
-        globallyUniqueKey: Ee,
-        alwaysMountChildren: Ne = !1,
-        doGameplayStartStopOnShow: Qe = !0,
-        keepsMovement: Fe = !1
-      } = ee;
-      return (0, fe.b)(!0, Pe, Ee, Fe), (0, Be.b)(Qe, Pe), Pe || Ne ? Me : null
+        children: Lr,
+        showing: tr,
+        globallyUniqueKey: Kr,
+        alwaysMountChildren: Cr = !1,
+        doGameplayStartStopOnShow: br = !0,
+        keepsMovement: kr = !1
+      } = rr;
+      return (0, sr.d)(!0, tr, Kr, kr), (0, pr.c)(br, tr), tr || Cr ? Lr : null
     }
   },
-  39368: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => be,
-      d: () => Ie,
-      e: () => De,
-      g: () => de
+  39067: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => lr,
+      h: () => gr,
+      l: () => cr,
+      o: () => Br
     });
-    var Be = Pe(1251),
-      fe = Pe.n(Be),
-      Ee = Pe(59),
-      Ne = Pe(80),
-      Qe = Pe(1623),
-      Fe = Pe(1702),
-      ge = Pe(1617),
-      Ue = Pe(1442),
-      Ke = Pe(1355),
-      ke = Pe(39374),
-      ie = Pe(1456);
+    var pr = tr(1218),
+      sr = tr.n(pr),
+      Kr = tr(72),
+      Cr = tr(88),
+      br = tr(1601),
+      kr = tr(1678),
+      Sr = tr(1595),
+      Rr = tr(1415),
+      Nr = tr(1317),
+      yr = tr(39072),
+      qr = tr(1423);
 
-    function de(ee) {
-      const [Me, Pe] = (0, Ee.useState)((() => (0, ke.o)(ee)));
-      return (0, Ee.useEffect)((() => (Pe((0, ke.o)(ee)), (0, ke.O)((() => {
-        Pe((0, ke.o)(ee))
-      })))), [ee]), Me
+    function Br(rr) {
+      const [Lr, tr] = (0, Kr.useState)((() => (0, yr.p)(rr)));
+      return (0, Kr.useEffect)((() => (tr((0, yr.p)(rr)), (0, yr.J)((() => {
+        tr((0, yr.p)(rr))
+      })))), [rr]), Lr
     }
 
-    function me(ee, Me) {
-      "function" === typeof ee ? ee(Me) : ee && (ee.current = Me)
+    function ar(rr, Lr) {
+      "function" === typeof rr ? rr(Lr) : rr && (rr.current = Lr)
     }
 
-    function Oe(ee) {
+    function er(rr) {
       let {
-        tutorial: Me,
-        step: Pe,
-        enabled: Be = !0
-      } = ee;
-      const fe = de(Me);
-      return Be && fe === Pe
+        tutorial: Lr,
+        step: tr,
+        enabled: pr = !0
+      } = rr;
+      const sr = Br(Lr);
+      return pr && sr === tr
     }
 
-    function Re(ee, Me) {
-      const Pe = (0, ke.r)(ee),
-        Be = Pe.indexOf(Me);
-      return !Pe.slice(Be + 1).some((Me => (0, ke.A)(ee, Me)))
+    function Zr(rr, Lr) {
+      const tr = (0, yr.q)(rr),
+        pr = tr.indexOf(Lr);
+      return !tr.slice(pr + 1).some((Lr => (0, yr.z)(rr, Lr)))
     }
 
-    function ue(ee, Me, Pe, Be) {
+    function vr(rr, Lr, tr, pr) {
       let {
-        tutorial: fe,
-        step: Ee,
-        waitForClick: Ne = !1,
-        onPrevious: Qe
-      } = ee;
-      const Fe = Me && (0, ke.x)(fe, Ee),
-        ge = Me && !Re(fe, Ee),
-        Ke = Ne ? Be : Pe;
-      let ie = null;
-      Fe ? ie = () => {
-        null === Qe || void 0 === Qe || Qe(), (0, ke.t)(fe, Ee)
-      } : ge && (ie = () => {
-        (0, ke.n)(fe)
-      }), (0, Ue.y)("popup", null !== Ke && void 0 !== Ke ? Ke : Pe, ie, Me && null !== Ke, null, Fe ? void 0 : "controller:menusSkipTutorial")
+        tutorial: sr,
+        step: Kr,
+        waitForClick: Cr = !1,
+        onPrevious: br
+      } = rr;
+      const kr = Lr && (0, yr.v)(sr, Kr),
+        Sr = Lr && !Zr(sr, Kr),
+        Nr = Cr ? pr : tr;
+      let qr = null;
+      kr ? qr = () => {
+        null === br || void 0 === br || br(), (0, yr.s)(sr, Kr)
+      } : Sr && (qr = () => {
+        (0, yr.n)(sr)
+      }), (0, Rr.u)("popup", null !== Nr && void 0 !== Nr ? Nr : tr, qr, Lr && null !== Nr, null, kr ? void 0 : "controller:menusSkipTutorial")
     }
 
-    function Ze(ee) {
+    function wr(rr) {
       let {
-        tutorial: Me,
-        step: Pe,
-        text: Be,
-        waitForClick: fe = !1,
-        onPrevious: Ee
-      } = ee;
+        tutorial: Lr,
+        step: tr,
+        text: pr,
+        waitForClick: sr = !1,
+        onPrevious: Kr
+      } = rr;
       const {
-        t: Ne
-      } = (0, Ke.A)(), Qe = Re(Me, Pe);
-      return (0, ie.jsxs)(ie.Fragment, {
-        children: [(0, ie.jsx)("div", {
+        t: Cr
+      } = (0, Nr.z)(), br = Zr(Lr, tr);
+      return (0, qr.jsxs)(qr.Fragment, {
+        children: [(0, qr.jsx)("div", {
           className: "TutorialStepText",
-          children: Be
-        }), (0, ie.jsxs)("div", {
+          children: pr
+        }), (0, qr.jsxs)("div", {
           className: "TutorialStepButtons",
-          children: [(0, ke.x)(Me, Pe) && (0, ie.jsx)(Fe.k, {
+          children: [(0, yr.v)(Lr, tr) && (0, qr.jsx)(kr.e, {
             className: "TutorialStepButton",
             onClick: () => {
-              null === Ee || void 0 === Ee || Ee(), (0, ke.t)(Me, Pe)
+              null === Kr || void 0 === Kr || Kr(), (0, yr.s)(Lr, tr)
             },
-            children: Ne("tutorial:back")
-          }), !fe && (0, ie.jsx)(Fe.h, {
+            children: Cr("tutorial:back")
+          }), !sr && (0, qr.jsx)(kr.d, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, ke.h)(Pe)
+              (0, yr.f)(tr)
             },
             padDefaultFocus: !0,
-            children: Ne(Qe ? "tutorial:done" : "tutorial:next")
-          }), !Qe && (0, ie.jsx)(Fe.k, {
+            children: Cr(br ? "tutorial:done" : "tutorial:next")
+          }), !br && (0, qr.jsx)(kr.e, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, ke.n)(Me)
+              (0, yr.n)(Lr)
             },
-            children: Ne("tutorial:skip")
+            children: Cr("tutorial:skip")
           })]
         })]
       })
     }
-    const Se = 6;
+    const xr = 6;
 
-    function re(ee) {
+    function jr(rr) {
       let {
-        rect: Me,
-        margin: Pe
-      } = ee;
-      const Be = Math.max(0, Me.top - Pe),
-        fe = Me.bottom + Pe,
-        Ee = Math.max(0, Me.left - Pe),
-        Ne = Me.right + Pe;
-      return (0, ie.jsxs)(ie.Fragment, {
-        children: [(0, ie.jsx)("div", {
+        rect: Lr,
+        margin: tr
+      } = rr;
+      const pr = Math.max(0, Lr.top - tr),
+        sr = Lr.bottom + tr,
+        Kr = Math.max(0, Lr.left - tr),
+        Cr = Lr.right + tr;
+      return (0, qr.jsxs)(qr.Fragment, {
+        children: [(0, qr.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
             top: 0,
             left: 0,
             right: 0,
-            height: Be
+            height: pr
           }
-        }), (0, ie.jsx)("div", {
+        }), (0, qr.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: fe,
+            top: sr,
             left: 0,
             right: 0,
             bottom: 0
           }
-        }), (0, ie.jsx)("div", {
+        }), (0, qr.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: Be,
+            top: pr,
             left: 0,
-            width: Ee,
-            height: fe - Be
+            width: Kr,
+            height: sr - pr
           }
-        }), (0, ie.jsx)("div", {
+        }), (0, qr.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: Be,
-            left: Ne,
+            top: pr,
+            left: Cr,
             right: 0,
-            height: fe - Be
+            height: sr - pr
           }
         })]
       })
     }
 
-    function Ie(ee) {
+    function gr(rr) {
       let {
-        target: Me,
-        placement: Pe,
-        boxRef: Be,
-        className: Fe,
-        spotlight: Ue = !0,
-        spotlightMargin: Ke = Se,
-        children: ke
-      } = ee;
+        target: Lr,
+        placement: tr,
+        boxRef: pr,
+        className: kr,
+        spotlight: Rr = !0,
+        spotlightMargin: Nr = xr,
+        children: yr
+      } = rr;
       const {
-        getArrowProps: de,
-        getTooltipProps: me,
-        setTooltipRef: Oe,
-        setTriggerRef: Re,
-        update: ue
-      } = (0, Qe.b)({
-        placement: Pe,
+        getArrowProps: Br,
+        getTooltipProps: ar,
+        setTooltipRef: er,
+        setTriggerRef: Zr,
+        update: vr
+      } = (0, br.e)({
+        placement: tr,
         trigger: null,
         visible: !0,
         interactive: !0,
         closeOnOutsideClick: !1,
-        offset: [0, Ke]
+        offset: [0, Nr]
       });
-      (0, Ee.useLayoutEffect)((() => {
-        Re(Me)
-      }), [Me, Re]);
-      const Ze = function(ee, Me) {
-        const [Pe, Be] = (0, Ee.useState)(null);
-        return (0, Ee.useEffect)((() => {
-          if (!Me || !ee) return void Be(null);
-          let Pe = 0,
-            fe = null;
-          const Ee = () => {
-            const Me = ee.getBoundingClientRect();
-            fe && Me.left === fe.left && Me.top === fe.top && Me.width === fe.width && Me.height === fe.height || (fe = Me, Be(Me)), Pe = requestAnimationFrame(Ee)
+      (0, Kr.useLayoutEffect)((() => {
+        Zr(Lr)
+      }), [Lr, Zr]);
+      const wr = function(rr, Lr) {
+        const [tr, pr] = (0, Kr.useState)(null);
+        return (0, Kr.useEffect)((() => {
+          if (!Lr || !rr) return void pr(null);
+          let tr = 0,
+            sr = null;
+          const Kr = () => {
+            const Lr = rr.getBoundingClientRect();
+            sr && Lr.left === sr.left && Lr.top === sr.top && Lr.width === sr.width && Lr.height === sr.height || (sr = Lr, pr(Lr)), tr = requestAnimationFrame(Kr)
           };
-          return Ee(), () => {
-            cancelAnimationFrame(Pe)
+          return Kr(), () => {
+            cancelAnimationFrame(tr)
           }
-        }), [ee, Me]), Pe
-      }(Me, Ue);
-      (0, Ee.useEffect)((() => {
-        null === ue || void 0 === ue || ue()
-      }), [Ze, ue]), (0, Ee.useEffect)((() => {
-        if (Ue || !Me || !ue) return;
-        const ee = new ResizeObserver((() => {
-          ue()
+        }), [rr, Lr]), tr
+      }(Lr, Rr);
+      (0, Kr.useEffect)((() => {
+        null === vr || void 0 === vr || vr()
+      }), [wr, vr]), (0, Kr.useEffect)((() => {
+        if (Rr || !Lr || !vr) return;
+        const rr = new ResizeObserver((() => {
+          vr()
         }));
-        return ee.observe(Me), Me.parentElement && ee.observe(Me.parentElement), () => {
-          ee.disconnect()
+        return rr.observe(Lr), Lr.parentElement && rr.observe(Lr.parentElement), () => {
+          rr.disconnect()
         }
-      }), [Me, Ue, ue]), (0, Ee.useEffect)((() => {
-        Ue && (null === Me || void 0 === Me || Me.scrollIntoView({
+      }), [Lr, Rr, vr]), (0, Kr.useEffect)((() => {
+        Rr && (null === Lr || void 0 === Lr || Lr.scrollIntoView({
           block: "nearest",
           inline: "nearest"
         }))
-      }), [Me, Ue]);
-      const Ie = (0, Ee.useCallback)((ee => {
-        Oe(ee), Be && (Be.current = ee)
-      }), [Oe, Be]);
-      return (0, Ne.createPortal)((0, ie.jsxs)(ie.Fragment, {
-        children: [Ze && (0, ie.jsx)(re, {
-          rect: Ze,
-          margin: Ke
-        }), (0, ie.jsxs)("div", {
-          ref: Ie,
-          ...me({
-            className: fe()("tooltip-container SmallTextLight TutorialStep", Fe)
+      }), [Lr, Rr]);
+      const gr = (0, Kr.useCallback)((rr => {
+        er(rr), pr && (pr.current = rr)
+      }), [er, pr]);
+      return (0, Cr.createPortal)((0, qr.jsxs)(qr.Fragment, {
+        children: [wr && (0, qr.jsx)(jr, {
+          rect: wr,
+          margin: Nr
+        }), (0, qr.jsxs)("div", {
+          ref: gr,
+          ...ar({
+            className: sr()("tooltip-container SmallTextLight TutorialStep", kr)
           }),
-          children: [ke, (0, ie.jsx)("div", {
-            ...de({
+          children: [yr, (0, qr.jsx)("div", {
+            ...Br({
               className: "tooltip-arrow"
             })
           })]
         })]
-      }), (0, ge.j)())
+      }), (0, Sr.q)())
     }
-    const De = (0, Ee.forwardRef)((function(ee, Me) {
+    const cr = (0, Kr.forwardRef)((function(rr, Lr) {
       let {
-        placement: Pe = "right",
-        children: Be,
-        ...fe
-      } = ee;
-      const Ne = Oe(fe),
-        Qe = (0, Ee.useRef)(null),
-        Fe = (0, Ee.useRef)(null);
-      ue(fe, Ne, Qe, Fe);
-      const [ge, Ue] = (0, Ee.useState)(null), Ke = Be.ref, ke = (0, Ee.useCallback)((ee => {
-        Fe.current = ee, Ue(ee), me(Me, ee), me(Ke, ee)
-      }), [Me, Ke]);
-      return (0, ie.jsxs)(ie.Fragment, {
-        children: [(0, Ee.cloneElement)(Be, {
-          ref: ke
-        }), Ne && (0, ie.jsx)(Ie, {
-          target: ge,
-          placement: Pe,
-          boxRef: Qe,
-          children: (0, ie.jsx)(Ze, {
-            ...fe
+        placement: tr = "right",
+        children: pr,
+        ...sr
+      } = rr;
+      const Cr = er(sr),
+        br = (0, Kr.useRef)(null),
+        kr = (0, Kr.useRef)(null);
+      vr(sr, Cr, br, kr);
+      const [Sr, Rr] = (0, Kr.useState)(null), Nr = pr.ref, yr = (0, Kr.useCallback)((rr => {
+        kr.current = rr, Rr(rr), ar(Lr, rr), ar(Nr, rr)
+      }), [Lr, Nr]);
+      return (0, qr.jsxs)(qr.Fragment, {
+        children: [(0, Kr.cloneElement)(pr, {
+          ref: yr
+        }), Cr && (0, qr.jsx)(gr, {
+          target: Sr,
+          placement: tr,
+          boxRef: br,
+          children: (0, qr.jsx)(wr, {
+            ...sr
           })
         })]
       })
     }));
 
-    function be(ee) {
-      const Me = Oe(ee),
-        Pe = (0, Ee.useRef)(null);
-      return ue(ee, Me, Pe, null), Me ? (0, Ne.createPortal)((0, ie.jsx)("div", {
+    function lr(rr) {
+      const Lr = er(rr),
+        tr = (0, Kr.useRef)(null);
+      return vr(rr, Lr, tr, null), Lr ? (0, Cr.createPortal)((0, qr.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, ie.jsx)("div", {
-          ref: Pe,
+        children: (0, qr.jsx)("div", {
+          ref: tr,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, ie.jsx)(Ze, {
-            ...ee
+          children: (0, qr.jsx)(wr, {
+            ...rr
           })
         })
-      }), (0, ge.j)()) : null
+      }), (0, Sr.q)()) : null
     }
   },
-  36302: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Fe,
-      g: () => ge,
-      k: () => Ue,
-      n: () => Ke,
-      p: () => me
+  36100: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => kr,
+      g: () => Sr,
+      i: () => Rr,
+      k: () => Nr,
+      o: () => ar
     });
-    var Be = Pe(59),
-      fe = Pe(4539),
-      Ee = Pe(2452),
-      Ne = Pe(3645),
-      Qe = Pe(26);
-    const Fe = 8,
-      ge = "InGameHeaderContainer",
-      Ue = "TopRightElements";
+    var pr = tr(72),
+      sr = tr(4643),
+      Kr = tr(2441),
+      Cr = tr(3754),
+      br = tr(33);
+    const kr = 8,
+      Sr = "InGameHeaderContainer",
+      Rr = "TopRightElements";
 
-    function Ke(ee) {
-      const [Me] = (0, fe.c)(), [Pe, Ne] = (0, Be.useState)(!1);
-      return (0, Be.useLayoutEffect)((() => {
-        if (!ee) return;
-        const Me = document.querySelector(`.${ge}`),
-          Pe = document.querySelector(`.${Ue}`),
-          Be = () => {
-            const Be = ee.getBoundingClientRect(),
-              fe = Me ? Me.getBoundingClientRect().right : 0,
-              Ee = Pe ? Pe.getBoundingClientRect().left : window.innerWidth,
-              Qe = Be.left < fe + Fe,
-              ge = Be.right > Ee - Fe;
-            Ne(Qe || ge)
+    function Nr(rr) {
+      const [Lr] = (0, sr.d)(), [tr, Cr] = (0, pr.useState)(!1);
+      return (0, pr.useLayoutEffect)((() => {
+        if (!rr) return;
+        const Lr = document.querySelector(`.${Sr}`),
+          tr = document.querySelector(`.${Rr}`),
+          pr = () => {
+            const pr = rr.getBoundingClientRect(),
+              sr = Lr ? Lr.getBoundingClientRect().right : 0,
+              Kr = tr ? tr.getBoundingClientRect().left : window.innerWidth,
+              br = pr.left < sr + kr,
+              Sr = pr.right > Kr - kr;
+            Cr(br || Sr)
           };
-        Be();
-        const fe = new ResizeObserver(Be);
-        return fe.observe(ee), Me && fe.observe(Me), Pe && fe.observe(Pe), () => {
-          fe.disconnect()
+        pr();
+        const sr = new ResizeObserver(pr);
+        return sr.observe(rr), Lr && sr.observe(Lr), tr && sr.observe(tr), () => {
+          sr.disconnect()
         }
-      }), [ee, Me]), (0, Ee.f)(ee, {
-        placement: Pe
-      }), Pe
+      }), [rr, Lr]), (0, Kr.f)(rr, {
+        placement: tr
+      }), tr
     }
-    const ke = `.InGameUi .${ge}`,
-      ie = [ke, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      de = 1e3;
+    const yr = `.InGameUi .${Sr}`,
+      qr = [yr, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      Br = 1e3;
 
-    function me(ee) {
-      let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ee,
-        Pe = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const [fe, ge] = (0, Be.useState)(null);
-      return (0, Be.useLayoutEffect)((() => {
-        if (!ee) return;
-        const Be = new ResizeObserver((() => {
-          Ee()
+    function ar(rr) {
+      let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rr,
+        tr = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const [sr, Sr] = (0, pr.useState)(null);
+      return (0, pr.useLayoutEffect)((() => {
+        if (!rr) return;
+        const pr = new ResizeObserver((() => {
+          Kr()
         }));
-        Be.observe(ee), Me && Me !== ee && Be.observe(Me);
-        let fe = [];
+        pr.observe(rr), Lr && Lr !== rr && pr.observe(Lr);
+        let sr = [];
 
-        function Ee() {
-          var Ee, Ne, Qe;
-          const Ue = ee.getBoundingClientRect(),
-            Ke = function() {
-              const ee = ie.map((ee => document.querySelector(ee))).filter((ee => null !== ee));
-              for (const Me of ee) fe.includes(Me) || Be.observe(Me);
-              for (const Me of fe) ee.includes(Me) || Be.unobserve(Me);
-              return fe = ee, ee
+        function Kr() {
+          var Kr, Cr, br;
+          const Rr = rr.getBoundingClientRect(),
+            Nr = function() {
+              const rr = qr.map((rr => document.querySelector(rr))).filter((rr => null !== rr));
+              for (const Lr of rr) sr.includes(Lr) || pr.observe(Lr);
+              for (const Lr of sr) rr.includes(Lr) || pr.unobserve(Lr);
+              return sr = rr, rr
             }(),
-            de = Ke.filter((ee => {
-              const Me = ee.getBoundingClientRect();
-              return Me.width > 0 && Me.height > 0 && Ue.left < Me.right + Fe && Ue.right > Me.left - Fe
+            Br = Nr.filter((rr => {
+              const Lr = rr.getBoundingClientRect();
+              return Lr.width > 0 && Lr.height > 0 && Rr.left < Lr.right + kr && Rr.right > Lr.left - kr
             }));
-          if (0 === de.length && !Pe) return void ge(null);
-          const me = Ke.find((ee => ee.matches(ke))),
-            Oe = Math.max(null !== (Ee = null === me || void 0 === me ? void 0 : me.getBoundingClientRect().bottom) && void 0 !== Ee ? Ee : 0, ...de.map((ee => ee.getBoundingClientRect().bottom))),
-            Re = null !== (Ne = null === Me || void 0 === Me || null === (Qe = Me.offsetParent) || void 0 === Qe ? void 0 : Qe.getBoundingClientRect().top) && void 0 !== Ne ? Ne : 0;
-          ge(Math.ceil(Oe + Fe / 2) - Math.round(Re))
+          if (0 === Br.length && !tr) return void Sr(null);
+          const ar = Nr.find((rr => rr.matches(yr))),
+            er = Math.max(null !== (Kr = null === ar || void 0 === ar ? void 0 : ar.getBoundingClientRect().bottom) && void 0 !== Kr ? Kr : 0, ...Br.map((rr => rr.getBoundingClientRect().bottom))),
+            Zr = null !== (Cr = null === Lr || void 0 === Lr || null === (br = Lr.offsetParent) || void 0 === br ? void 0 : br.getBoundingClientRect().top) && void 0 !== Cr ? Cr : 0;
+          Sr(Math.ceil(er + kr / 2) - Math.round(Zr))
         }
-        const Ue = setInterval(Ee, de);
-        Ee(), window.addEventListener("resize", Ee);
-        const Ke = (0, Qe.j)(Ne.h, Ee);
+        const Rr = setInterval(Kr, Br);
+        Kr(), window.addEventListener("resize", Kr);
+        const Nr = (0, br.o)(Cr.g, Kr);
         return () => {
-          Be.disconnect(), clearInterval(Ue), window.removeEventListener("resize", Ee), Ke()
+          pr.disconnect(), clearInterval(Rr), window.removeEventListener("resize", Kr), Nr()
         }
-      }), [ee, Me, Pe]), (0, Ee.f)(ee, {
-        placement: fe
-      }), fe
+      }), [rr, Lr, tr]), (0, Kr.f)(rr, {
+        placement: sr
+      }), sr
     }
   },
-  40575: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => ge,
-      g: () => Be,
-      h: () => Qe,
-      k: () => fe,
-      l: () => Ne,
-      m: () => Ee
+  40288: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => Sr,
+      i: () => pr,
+      m: () => br,
+      q: () => sr,
+      s: () => Cr,
+      u: () => Kr
     });
-    const Be = 1.001,
-      fe = .501,
-      Ee = .025,
-      Ne = .75,
-      Qe = .08,
-      Fe = 4;
+    const pr = 1.001,
+      sr = .501,
+      Kr = .025,
+      Cr = .75,
+      br = .08,
+      kr = 4;
 
-    function ge() {
-      const ee = fe,
-        Me = Ee,
-        Pe = ee - Me / 2,
-        Be = (2 * ee - 2 * Me) / (2 * Fe - 1),
-        Ne = [];
-      for (const fe of [-Pe, Pe])
-        for (const Ee of [-Pe, Pe])
-          for (let Pe = 0; Pe < Fe; Pe++) {
-            const Qe = -ee + Me + Be * (2 * Pe + .5);
-            Ne.push([Be, Me, Me, Qe, fe, Ee]), Ne.push([Me, Be, Me, fe, Qe, Ee]), Ne.push([Me, Me, Be, fe, Ee, Qe])
+    function Sr() {
+      const rr = sr,
+        Lr = Kr,
+        tr = rr - Lr / 2,
+        pr = (2 * rr - 2 * Lr) / (2 * kr - 1),
+        Cr = [];
+      for (const sr of [-tr, tr])
+        for (const Kr of [-tr, tr])
+          for (let tr = 0; tr < kr; tr++) {
+            const br = -rr + Lr + pr * (2 * tr + .5);
+            Cr.push([pr, Lr, Lr, br, sr, Kr]), Cr.push([Lr, pr, Lr, sr, br, Kr]), Cr.push([Lr, Lr, pr, sr, Kr, br])
           }
-      for (const fe of [-Pe, Pe])
-        for (const ee of [-Pe, Pe])
-          for (const Be of [-Pe, Pe]) Ne.push([Me, Me, Me, fe, ee, Be]);
-      return Ne
+      for (const sr of [-tr, tr])
+        for (const rr of [-tr, tr])
+          for (const pr of [-tr, tr]) Cr.push([Lr, Lr, Lr, sr, rr, pr]);
+      return Cr
     }
   },
-  10155: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Ee,
-      f: () => fe
+  10141: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => Kr,
+      d: () => sr
     });
-    let Be = null;
-    const fe = function(ee) {
-        const Me = {
-          cycle: ee,
+    let pr = null;
+    const sr = function(rr) {
+        const Lr = {
+          cycle: rr,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Be = Me, () => {
-          Be === Me && (Be = null)
+        return pr = Lr, () => {
+          pr === Lr && (pr = null)
         }
       },
-      Ee = () => {
-        var ee;
-        return null !== (ee = Be) && void 0 !== ee && ee.canCycle() ? Be.cycle : null
+      Kr = () => {
+        var rr;
+        return null !== (rr = pr) && void 0 !== rr && rr.canCycle() ? pr.cycle : null
       }
   },
-  41082: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Ne,
-      g: () => Qe,
-      h: () => Fe
+  40800: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => Cr,
+      g: () => br,
+      h: () => kr
     });
-    const Be = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      fe = [0, 1, 2, 0, 2, 3],
-      Ee = [4, 5];
+    const pr = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      sr = [0, 1, 2, 0, 2, 3],
+      Kr = [4, 5];
 
-    function Ne(ee, Me, Pe, Be, fe) {
-      for (let Ne = 0; Ne < 6; Ne++) Ee.includes(Ne) === fe && ge(ee, Me, Pe, Be, Ne)
+    function Cr(rr, Lr, tr, pr, sr) {
+      for (let Cr = 0; Cr < 6; Cr++) Kr.includes(Cr) === sr && Sr(rr, Lr, tr, pr, Cr)
     }
 
-    function Qe(ee, Me, Pe, Be) {
-      for (let fe = 0; fe < 6; fe++) ge(ee, Me, Pe, Be, fe)
+    function br(rr, Lr, tr, pr) {
+      for (let sr = 0; sr < 6; sr++) Sr(rr, Lr, tr, pr, sr)
     }
 
-    function Fe(ee, Me, Pe, Ee, Ne) {
-      for (let Qe = 0; Qe < 6; Qe++)
-        for (const Fe of [0, 1]) {
-          const [ge, Ue, Ke] = [Fe + 2, Fe + 1, (Fe + 3) % 4], ke = ee.length / 3;
-          for (const [Me, fe] of [
-              [Fe, Ue],
-              [ge, Ue],
-              [ge, Ke],
-              [Fe, Ke]
+    function kr(rr, Lr, tr, Kr, Cr) {
+      for (let br = 0; br < 6; br++)
+        for (const kr of [0, 1]) {
+          const [Sr, Rr, Nr] = [kr + 2, kr + 1, (kr + 3) % 4], yr = rr.length / 3;
+          for (const [Lr, sr] of [
+              [kr, Rr],
+              [Sr, Rr],
+              [Sr, Nr],
+              [kr, Nr]
             ])
-            for (let Fe = 0; Fe < 3; Fe++) {
-              const ge = Be[3 * (4 * Qe + Me) + Fe],
-                Ue = Be[3 * (4 * Qe + fe) + Fe];
-              ee.push((ge + (Ue - ge) * Ne) * Ee / 2 + Pe[Fe])
+            for (let kr = 0; kr < 3; kr++) {
+              const Sr = pr[3 * (4 * br + Lr) + kr],
+                Rr = pr[3 * (4 * br + sr) + kr];
+              rr.push((Sr + (Rr - Sr) * Cr) * Kr / 2 + tr[kr])
             }
-          for (const ee of fe) Me.push(ke + ee)
+          for (const rr of sr) Lr.push(yr + rr)
         }
     }
 
-    function ge(ee, Me, Pe, Ee, Ne) {
-      let [Qe, Fe, ge] = Pe, [Ue, Ke, ke] = Ee;
-      const ie = ee.length / 3;
-      for (let fe = 4 * Ne; fe < 4 * Ne + 4; fe++) ee.push(Be[3 * fe] * Ue / 2 + Qe, Be[3 * fe + 1] * Ke / 2 + Fe, Be[3 * fe + 2] * ke / 2 + ge);
-      for (const Be of fe) Me.push(ie + Be)
+    function Sr(rr, Lr, tr, Kr, Cr) {
+      let [br, kr, Sr] = tr, [Rr, Nr, yr] = Kr;
+      const qr = rr.length / 3;
+      for (let sr = 4 * Cr; sr < 4 * Cr + 4; sr++) rr.push(pr[3 * sr] * Rr / 2 + br, pr[3 * sr + 1] * Nr / 2 + kr, pr[3 * sr + 2] * yr / 2 + Sr);
+      for (const pr of sr) Lr.push(qr + pr)
     }
   },
-  42206: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Qe,
-      e: () => Fe,
-      h: () => Ne,
-      l: () => ge,
-      n: () => Ue
+  42029: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => br,
+      e: () => kr,
+      i: () => Cr,
+      k: () => Sr,
+      n: () => Rr
     });
-    var Be = Pe(42209),
-      fe = Pe(41082);
-    const Ee = .35,
-      Ne = {
+    var pr = tr(42038),
+      sr = tr(40800);
+    const Kr = .35,
+      Cr = {
         size: .9,
         alpha: .35,
         crossed: !1
       },
-      Qe = {
+      br = {
         size: 1.04,
         alpha: .45,
         crossed: !0
       },
-      Fe = [.95, .2, .15];
-    class ge {
+      kr = [.95, .2, .15];
+    class Sr {
       constructor() {
         this.groups = []
       }
-      add(ee, Me, Pe, fe, Ee) {
-        let Ne = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Be.e;
-        for (const Be of this.groups)
-          if (ke(Be, fe, Ee)) return Be.cells.push(ee, Me, Pe), void Be.boxes.push(Ne);
+      add(rr, Lr, tr, sr, Kr) {
+        let Cr = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : pr.c;
+        for (const pr of this.groups)
+          if (yr(pr, sr, Kr)) return pr.cells.push(rr, Lr, tr), void pr.boxes.push(Cr);
         this.groups.push({
-          rgb: fe,
-          look: Ee,
-          cells: [ee, Me, Pe],
-          boxes: [Ne]
+          rgb: sr,
+          look: Kr,
+          cells: [rr, Lr, tr],
+          boxes: [Cr]
         })
       }
       toArray() {
         return this.groups
       }
     }
-    class Ue {
-      constructor(ee) {
-        this.api = ee, this.shown = []
+    class Rr {
+      constructor(rr) {
+        this.api = rr, this.shown = []
       }
-      show(ee) {
-        const Me = [];
-        for (const Pe of ee) {
-          const ee = this.shown.findIndex((ee => {
+      show(rr) {
+        const Lr = [];
+        for (const tr of rr) {
+          const rr = this.shown.findIndex((rr => {
             let {
-              group: Me
-            } = ee;
-            return ke(Me, Pe.rgb, Pe.look) && ie(Me, Pe)
-          })); - 1 === ee ? Me.push(this.build(Pe)) : (Me.push(this.shown[ee]), this.shown.splice(ee, 1))
+              group: Lr
+            } = rr;
+            return yr(Lr, tr.rgb, tr.look) && qr(Lr, tr)
+          })); - 1 === rr ? Lr.push(this.build(tr)) : (Lr.push(this.shown[rr]), this.shown.splice(rr, 1))
         }
-        this.dispose(), this.shown = Me
+        this.dispose(), this.shown = Lr
       }
       dispose() {
         for (const {
-            meshes: ee
+            meshes: rr
           }
           of this.shown)
-          for (const Me of ee) this.api.disposeGameMesh(Me);
+          for (const Lr of rr) this.api.disposeGameMesh(Lr);
         this.shown = []
       }
-      build(ee) {
+      build(rr) {
         const {
-          rgb: Me,
-          look: Pe,
-          boxes: Be
-        } = ee, Ne = [Me[0] + (1 - Me[0]) * Ee, Me[1] + (1 - Me[1]) * Ee, Me[2] + (1 - Me[2]) * Ee], Qe = [this.buildMesh(ee.cells, Me, Pe.alpha, ((ee, Me, fe, Ee) => {
-          Ke(ee, Me, fe, Be[Ee], Pe.size, !1)
-        })), this.buildMesh(ee.cells, Ne, Pe.alpha, ((ee, Me, fe, Ee) => {
-          Ke(ee, Me, fe, Be[Ee], Pe.size, !0)
+          rgb: Lr,
+          look: tr,
+          boxes: pr
+        } = rr, Cr = [Lr[0] + (1 - Lr[0]) * Kr, Lr[1] + (1 - Lr[1]) * Kr, Lr[2] + (1 - Lr[2]) * Kr], br = [this.buildMesh(rr.cells, Lr, tr.alpha, ((rr, Lr, sr, Kr) => {
+          Nr(rr, Lr, sr, pr[Kr], tr.size, !1)
+        })), this.buildMesh(rr.cells, Cr, tr.alpha, ((rr, Lr, sr, Kr) => {
+          Nr(rr, Lr, sr, pr[Kr], tr.size, !0)
         }))];
-        return Pe.crossed && Qe.push(this.buildMesh(ee.cells, Me, .9, ((ee, Me, Be) => {
-          (0, fe.h)(ee, Me, Be, Pe.size + .01, .12)
+        return tr.crossed && br.push(this.buildMesh(rr.cells, Lr, .9, ((rr, Lr, pr) => {
+          (0, sr.h)(rr, Lr, pr, tr.size + .01, .12)
         }))), {
-          group: ee,
-          meshes: Qe
+          group: rr,
+          meshes: br
         }
       }
-      buildMesh(ee, Me, Pe, Be) {
-        const fe = [ee[0], ee[1], ee[2]],
-          Ee = [],
-          Ne = [];
-        for (let Qe = 0; Qe < ee.length; Qe += 3) Be(Ee, Ne, [ee[Qe] - fe[0] + .5, ee[Qe + 1] - fe[1] + .5, ee[Qe + 2] - fe[2] + .5], Qe / 3);
+      buildMesh(rr, Lr, tr, pr) {
+        const sr = [rr[0], rr[1], rr[2]],
+          Kr = [],
+          Cr = [];
+        for (let br = 0; br < rr.length; br += 3) pr(Kr, Cr, [rr[br] - sr[0] + .5, rr[br + 1] - sr[1] + .5, rr[br + 2] - sr[2] + .5], br / 3);
         return this.api.createGameMesh({
-          positions: Ee,
-          indices: Ne
+          positions: Kr,
+          indices: Cr
         }, {
-          rgb: [Me[0], Me[1], Me[2]],
-          alpha: Pe
-        }, fe)
+          rgb: [Lr[0], Lr[1], Lr[2]],
+          alpha: tr
+        }, sr)
       }
     }
 
-    function Ke(ee, Me, Pe, Be, Ee, Ne) {
-      for (let Qe = 0; Qe < Be.length; Qe += 6) {
-        const Fe = [0, 0, 0],
-          ge = [0, 0, 0];
-        for (let ee = 0; ee < 3; ee++) Fe[ee] = Pe[ee] + ((Be[Qe + ee] + Be[Qe + ee + 3]) / 2 - .5) * Ee, ge[ee] = (Be[Qe + ee + 3] - Be[Qe + ee]) * Ee;
-        (0, fe.e)(ee, Me, Fe, ge, Ne)
+    function Nr(rr, Lr, tr, pr, Kr, Cr) {
+      for (let br = 0; br < pr.length; br += 6) {
+        const kr = [0, 0, 0],
+          Sr = [0, 0, 0];
+        for (let rr = 0; rr < 3; rr++) kr[rr] = tr[rr] + ((pr[br + rr] + pr[br + rr + 3]) / 2 - .5) * Kr, Sr[rr] = (pr[br + rr + 3] - pr[br + rr]) * Kr;
+        (0, sr.e)(rr, Lr, kr, Sr, Cr)
       }
     }
 
-    function ke(ee, Me, Pe) {
-      return ee.rgb[0] === Me[0] && ee.rgb[1] === Me[1] && ee.rgb[2] === Me[2] && ee.look === Pe
+    function yr(rr, Lr, tr) {
+      return rr.rgb[0] === Lr[0] && rr.rgb[1] === Lr[1] && rr.rgb[2] === Lr[2] && rr.look === tr
     }
 
-    function ie(ee, Me) {
-      if (ee.cells.length !== Me.cells.length) return !1;
-      for (let Pe = 0; Pe < ee.cells.length; Pe++)
-        if (ee.cells[Pe] !== Me.cells[Pe]) return !1;
-      return ee.boxes.every(((ee, Pe) => ee === Me.boxes[Pe]))
+    function qr(rr, Lr) {
+      if (rr.cells.length !== Lr.cells.length) return !1;
+      for (let tr = 0; tr < rr.cells.length; tr++)
+        if (rr.cells[tr] !== Lr.cells[tr]) return !1;
+      return rr.boxes.every(((rr, tr) => rr === Lr.boxes[tr]))
     }
   },
-  42214: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      default: () => kB
+  42041: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      default: () => qp
     });
-    const Be = [0, 90, 180, 270],
-      fe = "plotsblueprint";
-    var Ee = Pe(59),
-      Ne = Pe(3547),
-      Qe = Pe(24),
-      Fe = Pe(1697),
-      ge = Pe(2329),
-      Ue = Pe(1355),
-      Ke = Pe(1251),
-      ke = Pe.n(Ke),
-      ie = Pe(1901),
-      de = Pe(42217),
-      me = Pe(39134),
-      Oe = Pe(1585),
-      Re = Pe(2261),
-      ue = Pe(2317),
-      Ze = Pe(4860),
-      Se = Pe(2034);
+    const pr = [0, 90, 180, 270],
+      sr = "plotsblueprint";
+    var Kr = tr(72),
+      Cr = tr(3672),
+      br = tr(26),
+      kr = tr(1669),
+      Sr = tr(2309),
+      Rr = tr(1317),
+      Nr = tr(1218),
+      yr = tr.n(Nr),
+      qr = tr(1864),
+      Br = tr(42050),
+      ar = tr(38839),
+      er = tr(1554),
+      Zr = tr(2227),
+      vr = tr(2299),
+      wr = tr(4978),
+      xr = tr(1995);
 
-    function re() {}
-    const Ie = (0, Ee.createContext)({
+    function jr() {}
+    const gr = (0, Kr.createContext)({
       hint: null,
-      journalRef: re,
-      placementCardRef: re,
-      buildRef: re
+      journalRef: jr,
+      placementCardRef: jr,
+      buildRef: jr
     });
-    var De = Pe(26);
-    const be = [
+    var cr = tr(33);
+    const lr = [
         ["farm_hut", "farm_house", "farm_barn"],
         ["rusticHome_tent", "rusticHome_cabin", "rusticHome_house"],
         ["market_stand", "market_stall", "market_shop"],
         ["castle_wall", "castle_gate", "castle_tower"]
       ],
-      ve = {
+      fr = {
         farm_hut: {
           displayName: {
             translationKey: "plotsGame:blueprintFarmHut"
@@ -790,18 +790,18 @@ export const modules = {
           tier: "large"
         }
       },
-      ne = ["small", "medium", "large"].flatMap((ee => be.flat().filter((Me => ve[Me].tier === ee))));
+      ur = ["small", "medium", "large"].flatMap((rr => lr.flat().filter((Lr => fr[Lr].tier === rr))));
 
-    function Ae(ee) {
-      return ve[ee]
+    function Hr(rr) {
+      return fr[rr]
     }
-    const ae = new Map(be.flatMap((ee => ee.slice(1).map(((Me, Pe) => [Me, ee[Pe]])))));
+    const Er = new Map(lr.flatMap((rr => rr.slice(1).map(((Lr, tr) => [Lr, rr[tr]])))));
 
-    function oe(ee) {
-      var Me;
-      return null !== (Me = ae.get(ee)) && void 0 !== Me ? Me : null
+    function Yr(rr) {
+      var Lr;
+      return null !== (Lr = Er.get(rr)) && void 0 !== Lr ? Lr : null
     }
-    const we = {
+    const Fr = {
       farm_hut: {
         key: "plotsGame:journalNoteFarmHut",
         firstBuild: !0
@@ -824,110 +824,110 @@ export const modules = {
       }
     };
 
-    function Je(ee, Me) {
-      const Pe = new Set(ee),
-        Be = function(ee) {
-          const Me = new Set(ee);
-          return new Set(ne.filter((ee => {
-            const Pe = oe(ee);
-            return null === Pe || Me.has(Pe)
+    function ir(rr, Lr) {
+      const tr = new Set(rr),
+        pr = function(rr) {
+          const Lr = new Set(rr);
+          return new Set(ur.filter((rr => {
+            const tr = Yr(rr);
+            return null === tr || Lr.has(tr)
           })))
-        }(Pe);
-      return ne.map((ee => {
-        const fe = ee === Me;
-        if (Pe.has(ee)) return {
-          id: ee,
-          active: fe,
+        }(tr);
+      return ur.map((rr => {
+        const sr = rr === Lr;
+        if (tr.has(rr)) return {
+          id: rr,
+          active: sr,
           note: null,
           state: "completed",
           unlockedBy: null
         };
-        const Ee = we[ee],
-          Ne = void 0 === Ee || Ee.firstBuild && Pe.size > 0 ? null : Ee.key;
-        return Be.has(ee) ? {
-          id: ee,
-          active: fe,
-          note: Ne,
+        const Kr = Fr[rr],
+          Cr = void 0 === Kr || Kr.firstBuild && tr.size > 0 ? null : Kr.key;
+        return pr.has(rr) ? {
+          id: rr,
+          active: sr,
+          note: Cr,
           state: "open",
           unlockedBy: null
         } : {
-          id: ee,
-          active: fe,
-          note: Ne,
+          id: rr,
+          active: sr,
+          note: Cr,
           state: "locked",
-          unlockedBy: oe(ee)
+          unlockedBy: Yr(rr)
         }
       }))
     }
-    const Xe = "plotsJournalChanged";
-    class le {
-      constructor(ee, Me) {
-        this.api = ee, this.placement = Me, this.pages = null, this.openRequested = null, this.openedOffered = !1, this.reported = new Set, this.onOpened = () => {
-          this.placement.stop(), this.BK(this.openedOffered ? "journal_offered" : "journal_opened"), this.openedOffered = !1
-        }, this.build = ee => {
-          this.placement.start(ee), (0, Ne.n)()
+    const nr = "plotsJournalChanged";
+    class Dr {
+      constructor(rr, Lr) {
+        this.api = rr, this.placement = Lr, this.pages = null, this.openRequested = null, this.openedOffered = !1, this.reported = new Set, this.onOpened = () => {
+          this.placement.stop(), this.jN(this.openedOffered ? "journal_offered" : "journal_opened"), this.openedOffered = !1
+        }, this.build = rr => {
+          this.placement.start(rr), (0, Cr.i)()
         }, this.putAway = () => {
-          this.api.sendCommand(`${fe} cancel`)
+          this.api.sendCommand(`${sr} cancel`)
         }
       }
       getPages() {
         return this.pages
       }
-      ZK(ee) {
-        let [, Me, Pe] = ee;
-        this.pages = Je(Me, Pe), De.i.cU(Xe, this.pages, !0)
+      WN(rr) {
+        let [, Lr, tr] = rr;
+        this.pages = ir(Lr, tr), cr.l.qN(nr, this.pages, !0)
       }
-      openFromServer(ee) {
-        let [, Me] = ee;
-        this.openRequested = Me, this.IK()
+      openFromServer(rr) {
+        let [, Lr] = rr;
+        this.openRequested = Lr, this.ON()
       }
-      IK() {
-        const ee = this.openRequested;
-        null === ee || Qe.d.get("loadingOverlayVisible") || (this.openRequested = null, null === this.pages || (0, ie.s)() || (0, Se.isTypingInInput)() || null !== this.placement.getView() || (this.openedOffered = ee, (0, Ne.I)()))
+      ON() {
+        const rr = this.openRequested;
+        null === rr || br.d.get("loadingOverlayVisible") || (this.openRequested = null, null === this.pages || (0, qr.s)() || (0, xr.isTypingInInput)() || null !== this.placement.getView() || (this.openedOffered = rr, (0, Cr.C)()))
       }
-      BK(ee) {
-        this.reported.has(ee) || (this.reported.add(ee), this.api.sendCommand(`${fe} report ${ee}`))
+      jN(rr) {
+        this.reported.has(rr) || (this.reported.add(rr), this.api.sendCommand(`${sr} report ${rr}`))
       }
     }
-    var Ge = Pe(1456);
-    const Ve = "KeyJ";
+    var Tr = tr(1423);
+    const Jr = "KeyJ";
 
-    function ye(ee) {
+    function Wr(rr) {
       let {
-        journal: Me
-      } = ee;
-      const Pe = (0, Fe.i)(Xe, Me.getPages()),
+        journal: Lr
+      } = rr;
+      const tr = (0, kr.g)(nr, Lr.getPages()),
         {
-          isTouchScreen: Be
-        } = (0, Qe.o)(["isTouchScreen"]),
+          isTouchScreen: pr
+        } = (0, br.q)(["isTouchScreen"]),
         {
-          t: fe
-        } = (0, Ue.A)(),
-        ge = (0, Ee.useContext)(Ie),
-        Ke = null !== Pe;
-      return (0, Ee.useEffect)((() => Ke ? (0, de.d)(Ve) : void 0), [Ke]), (0, Ze.e)((ee => Ke && ee.code === Ve && !ee.repeat && !(0, Se.isTypingInInput)()), (ee => {
-        (0, ie.T)(ee, !0, Ne.I)
-      })), null === Pe ? null : (0, Ge.jsx)(me.i, {
+          t: sr
+        } = (0, Rr.z)(),
+        Sr = (0, Kr.useContext)(gr),
+        Nr = null !== tr;
+      return (0, Kr.useEffect)((() => Nr ? (0, Br.b)(Jr) : void 0), [Nr]), (0, wr.e)((rr => Nr && rr.code === Jr && !rr.repeat && !(0, xr.isTypingInInput)()), (rr => {
+        (0, qr.V)(rr, !0, Cr.C)
+      })), null === tr ? null : (0, Tr.jsx)(ar.g, {
         placement: "topRight",
-        children: (0, Ge.jsx)("div", {
+        children: (0, Tr.jsx)("div", {
           className: "PlotsJournalButtonContainer",
-          children: (0, Ge.jsxs)("button", {
-            ref: ge.journalRef,
+          children: (0, Tr.jsxs)("button", {
+            ref: Sr.journalRef,
             type: "button",
-            className: ke()("PlotsJournalButton SmallTextBold", {
-              Touch: Be
+            className: yr()("PlotsJournalButton SmallTextBold", {
+              Touch: pr
             }),
-            onClick: Ne.I,
-            children: [(0, Ge.jsx)("span", {
+            onClick: Cr.C,
+            children: [(0, Tr.jsx)("span", {
               className: "PlotsJournalButtonIcon",
-              children: (0, Ge.jsx)(Re.d, {
+              children: (0, Tr.jsx)(Zr.b, {
                 itemName: "Book",
                 amount: 0
               })
-            }), fe("plotsGame:journalButton"), !Be && (0, Ge.jsx)(ue.e, {
+            }), sr("plotsGame:journalButton"), !pr && (0, Tr.jsx)(vr.d, {
               className: "PlotsJournalButtonKey",
-              keyCode: Ve
-            }), "openJournal" === ge.hint && (0, Ge.jsx)(Oe.c, {
+              keyCode: Jr
+            }), "openJournal" === Sr.hint && (0, Tr.jsx)(er.d, {
               name: "hand-point-left",
               className: "SmallTextBold TouchTutorialIcon HandLeftAnim PlotsJournalButtonHand"
             })]
@@ -935,114 +935,114 @@ export const modules = {
         })
       })
     }
-    var Le = Pe(10699);
-    const Ce = [0, 90, 180, 270],
-      We = /^(meta\|rot\d)\|([lrud]+)$/,
-      Ye = "nesw",
-      Te = /^meta\|([nesw]*)\|?(Stacked)?$/,
-      xe = function(ee) {
-        const Me = new WeakMap;
-        return (Pe, Be) => {
-          let fe = Me.get(Pe);
-          return void 0 === fe && (fe = ee(Pe, Be), Me.set(Pe, fe)), fe
+    var Pr = tr(10657);
+    const or = [0, 90, 180, 270],
+      Or = /^(meta\|rot\d)\|([lrud]+)$/,
+      Ar = "nesw",
+      dr = /^meta\|([nesw]*)\|?(Stacked)?$/,
+      Ir = function(rr) {
+        const Lr = new WeakMap;
+        return (tr, pr) => {
+          let sr = Lr.get(tr);
+          return void 0 === sr && (sr = rr(tr, pr), Lr.set(tr, sr)), sr
         }
-      }((ee => new He(ee)));
-    class He {
-      constructor(ee) {
-        this.blockMetadata = ee, this.blockIdMappings = new Map, this.maxBlockId = void 0;
-        const Me = new Set(Object.keys(ee).map((Me => ee[Me].id)));
-        Me.add(0), this.maxBlockId = Math.max(...Me)
+      }((rr => new Xr(rr)));
+    class Xr {
+      constructor(rr) {
+        this.blockMetadata = rr, this.blockIdMappings = new Map, this.maxBlockId = void 0;
+        const Lr = new Set(Object.keys(rr).map((Lr => rr[Lr].id)));
+        Lr.add(0), this.maxBlockId = Math.max(...Lr)
       }
       static
-      for (ee) {
-        return xe(ee)
+      for (rr) {
+        return Ir(rr)
       }
-      getBlockIdMapping(ee, Me) {
-        const Pe = this.getBlockIdMappingKey(ee, Me);
-        let Be = this.blockIdMappings.get(Pe);
-        return void 0 === Be && Ce.includes(ee) && (Be = this.createBlockIdMapping(this.blockMetadata, this.maxBlockId, ee, Me), this.blockIdMappings.set(Pe, Be)), Be
+      getBlockIdMapping(rr, Lr) {
+        const tr = this.getBlockIdMappingKey(rr, Lr);
+        let pr = this.blockIdMappings.get(tr);
+        return void 0 === pr && or.includes(rr) && (pr = this.createBlockIdMapping(this.blockMetadata, this.maxBlockId, rr, Lr), this.blockIdMappings.set(tr, pr)), pr
       }
-      turnBlockId(ee, Me, Pe) {
-        return this.mapBlockId(this.blockMetadata[ee], Me, this.getRotationMapping(Me, Pe), Pe)
+      turnBlockId(rr, Lr, tr) {
+        return this.mapBlockId(this.blockMetadata[rr], Lr, this.getRotationMapping(Lr, tr), tr)
       }
-      getBlockIdMappingKey(ee, Me) {
-        return `r${ee}|m${Number(Me)}`
+      getBlockIdMappingKey(rr, Lr) {
+        return `r${rr}|m${Number(Lr)}`
       }
-      createBlockIdMapping(ee, Me, Pe, Be) {
-        const fe = new Uint16Array(Me + 1),
-          Ee = this.getRotationMapping(Pe, Be);
-        for (const Ne in ee) {
-          const Me = ee[Ne];
-          fe[Me.id] = this.mapBlockId(Me, Pe, Ee, Be)
+      createBlockIdMapping(rr, Lr, tr, pr) {
+        const sr = new Uint16Array(Lr + 1),
+          Kr = this.getRotationMapping(tr, pr);
+        for (const Cr in rr) {
+          const Lr = rr[Cr];
+          sr[Lr.id] = this.mapBlockId(Lr, tr, Kr, pr)
         }
-        return fe
+        return sr
       }
-      getRotationMapping(ee, Me) {
-        const Pe = Math.round(ee / 90),
-          Be = new Uint8Array(4);
-        for (let fe = 0; fe < 4; fe++) Be[fe] = (4 + fe - Pe) % 4;
-        if (Me) {
-          let ee = Be[0];
-          Be[0] = Be[1], Be[1] = ee, ee = Be[2], Be[2] = Be[3], Be[3] = ee
+      getRotationMapping(rr, Lr) {
+        const tr = Math.round(rr / 90),
+          pr = new Uint8Array(4);
+        for (let sr = 0; sr < 4; sr++) pr[sr] = (4 + sr - tr) % 4;
+        if (Lr) {
+          let rr = pr[0];
+          pr[0] = pr[1], pr[1] = rr, rr = pr[2], pr[2] = pr[3], pr[3] = rr
         }
-        return Be
+        return pr
       }
-      mapBlockId(ee, Me, Pe, Be) {
-        var fe;
+      mapBlockId(rr, Lr, tr, pr) {
+        var sr;
         const {
-          blockMetadata: Ee
-        } = this, Ne = Math.round(Me / 90), {
-          id: Qe,
-          meta: Fe
-        } = ee, {
-          rot: ge,
-          rootName: Ue,
-          metaStr: Ke
-        } = Fe;
-        let ke;
-        const [, ie, de] = null !== (fe = Te.exec(Ke)) && void 0 !== fe ? fe : [];
-        if (void 0 !== ie) {
-          var me, Oe;
-          ke = null !== (me = null === (Oe = Ee[`${Ue}|meta|${[Ye.split("").filter(((ee,Me)=>ie.split("").some((ee=>{const Pe=Ye.indexOf(ee);return((Be?3-Pe:Pe)+Ne)%4===Me})))).join(""),de].filter(Boolean).join("|")}`]) || void 0 === Oe ? void 0 : Oe.id) && void 0 !== me ? me : Qe
-        } else if (null === ge) ke = Qe;
+          blockMetadata: Kr
+        } = this, Cr = Math.round(Lr / 90), {
+          id: br,
+          meta: kr
+        } = rr, {
+          rot: Sr,
+          rootName: Rr,
+          metaStr: Nr
+        } = kr;
+        let yr;
+        const [, qr, Br] = null !== (sr = dr.exec(Nr)) && void 0 !== sr ? sr : [];
+        if (void 0 !== qr) {
+          var ar, er;
+          yr = null !== (ar = null === (er = Kr[`${Rr}|meta|${[Ar.split("").filter(((rr,Lr)=>qr.split("").some((rr=>{const tr=Ar.indexOf(rr);return((pr?3-tr:tr)+Cr)%4===Lr})))).join(""),Br].filter(Boolean).join("|")}`]) || void 0 === er ? void 0 : er.id) && void 0 !== ar ? ar : br
+        } else if (null === Sr) yr = br;
         else {
-          var Re, ue;
-          const ee = Pe[ge - 1] + 1;
-          let Me = Ke.replace(`rot${ge}`, `rot${ee}`);
-          Be && Fe.stairsCorner && (Me = Me.replace(/(Left|Right)$/, (ee => "Left" === ee ? "Right" : "Left"))), Be && "Chest" === Ue && (Me = Me.replace(/\|(left|right)$/, ((ee, Me) => "left" === Me ? "|right" : "|left")));
-          const fe = We.exec(Me);
-          if (Be && null !== fe) {
-            const ee = "lrud".split("").filter((ee => fe[2].includes("l" === ee ? "r" : "r" === ee ? "l" : ee)));
-            Me = `${fe[1]}|${ee.join("")}`
+          var Zr, vr;
+          const rr = tr[Sr - 1] + 1;
+          let Lr = Nr.replace(`rot${Sr}`, `rot${rr}`);
+          pr && kr.stairsCorner && (Lr = Lr.replace(/(Left|Right)$/, (rr => "Left" === rr ? "Right" : "Left"))), pr && "Chest" === Rr && (Lr = Lr.replace(/\|(left|right)$/, ((rr, Lr) => "left" === Lr ? "|right" : "|left")));
+          const sr = Or.exec(Lr);
+          if (pr && null !== sr) {
+            const rr = "lrud".split("").filter((rr => sr[2].includes("l" === rr ? "r" : "r" === rr ? "l" : rr)));
+            Lr = `${sr[1]}|${rr.join("")}`
           }
-          const Ne = `${Ue}|${Me}`;
-          if (ke = null !== (Re = null === (ue = Ee[Ne]) || void 0 === ue ? void 0 : ue.id) && void 0 !== Re ? Re : null, null === ke) {
-            const ee = Ee[Ue];
-            ke = ee.rootMetaDesc === Ne ? ee.id : Qe
+          const Cr = `${Rr}|${Lr}`;
+          if (yr = null !== (Zr = null === (vr = Kr[Cr]) || void 0 === vr ? void 0 : vr.id) && void 0 !== Zr ? Zr : null, null === yr) {
+            const rr = Kr[Rr];
+            yr = rr.rootMetaDesc === Cr ? rr.id : br
           }
         }
-        return ke
+        return yr
       }
     }
 
-    function qe(ee, Me, Pe) {
+    function Mr(rr, Lr, tr) {
       let {
-        xRotationMappedOrigin: Be,
-        shouldSwapXZ: fe
-      } = Pe;
-      const Ee = fe ? Me : ee;
-      return null === Be ? Ee : Be - Ee
+        xRotationMappedOrigin: pr,
+        shouldSwapXZ: sr
+      } = tr;
+      const Kr = sr ? Lr : rr;
+      return null === pr ? Kr : pr - Kr
     }
 
-    function ze(ee, Me, Pe) {
+    function hr(rr, Lr, tr) {
       let {
-        zRotationMappedOrigin: Be,
-        shouldSwapXZ: fe
-      } = Pe;
-      const Ee = fe ? ee : Me;
-      return null === Be ? Ee : Be - Ee
+        zRotationMappedOrigin: pr,
+        shouldSwapXZ: sr
+      } = tr;
+      const Kr = sr ? rr : Lr;
+      return null === pr ? Kr : pr - Kr
     }
-    const pe = {
+    const mr = {
         farm_hut: {
           size: [7, 7, 7],
           palette: ["Aspen Wood Planks", "Messy Stone", "Barkless Aspen Log", "Red Planks", "Glass", "Barkless Pine Log", "Maple Wood Planks", "Smooth Stone"],
@@ -1104,305 +1104,305 @@ export const modules = {
           layers: ["aaaaaaaaa accccccca accccccca accccccca accccccca accccccca accccccca accccccca aaaaaaaaa", "bbbb.bbbb b.......b b.......b b.......b b.......b b.......b b.......b b.....f.b bbbbbbbbb", "abbb.bbba b.......b b.......b b.......b b.......b b.......b b.......b b.....f.b abbbbbbba", "bbbbabbbb b.......b b.......b b.......b b.......b b.......b b.......b b.....f.b bbbbbbbbb", "abbbbbbba bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccfcb abbbbbbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbb.bbba b.......b b.......b b.......b ......... b.......b b.......b b.....f.b abbb.bbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbbbbbba bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccfcb abbbbbbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbb.bbba b.......b b.......b b.......b ......... b.......b b.......b b.....f.b abbb.bbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbbbbbba bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccfcb abbbbbbba", "bbbbbbbbb b.......b b.......b b.......b b...d...b b.......b b.......b b.......b bbbbbbbbb", "ab.bbb.ba b.......b ......... b.......b b...d...b b.......b ......... b.......b ab.bbb.ba", "......... ......... ......... ......... ....d.... ......... ......... ......... .........", "......... ......... ......... ......... ....d.... ......... ......... ......... .........", "......... ......... ......... ......... ....deee. ......... ......... ......... .........", "......... ......... ......... ......... ....deee. ......... ......... ......... .........", "......... ......... ......... ......... ....a.... ......... ......... ......... ........."]
         }
       },
-      ce = new Map;
+      Gr = new Map;
 
-    function je(ee, Me) {
-      const Pe = `${ee}|${Me}`;
-      let Be = ce.get(Pe);
-      if (void 0 === Be) {
+    function Qr(rr, Lr) {
+      const tr = `${rr}|${Lr}`;
+      let pr = Gr.get(tr);
+      if (void 0 === pr) {
         const {
-          size: fe,
-          palette: Ee,
-          layers: Ne
-        } = pe[ee], Qe = 90 === Me || 270 === Me, [Fe, ge] = Qe ? [fe[2], fe[0]] : [fe[0], fe[2]], Ue = function(ee, Me, Pe) {
-          let Be = null,
-            fe = null,
-            Ee = !1;
-          switch (ee) {
+          size: sr,
+          palette: Kr,
+          layers: Cr
+        } = mr[rr], br = 90 === Lr || 270 === Lr, [kr, Sr] = br ? [sr[2], sr[0]] : [sr[0], sr[2]], Rr = function(rr, Lr, tr) {
+          let pr = null,
+            sr = null,
+            Kr = !1;
+          switch (rr) {
             case 0:
               break;
             case 90:
-              Be = Me - 1, Ee = !0;
+              pr = Lr - 1, Kr = !0;
               break;
             case 180:
-              Be = Me - 1, fe = Pe - 1;
+              pr = Lr - 1, sr = tr - 1;
               break;
             case 270:
-              fe = Pe - 1, Ee = !0;
+              sr = tr - 1, Kr = !0;
               break;
             default:
-              throw new Error(`Invalid rotation: ${ee}`)
+              throw new Error(`Invalid rotation: ${rr}`)
           }
           return {
-            xRotationMappedOrigin: Be,
-            zRotationMappedOrigin: fe,
-            shouldSwapXZ: Ee
+            xRotationMappedOrigin: pr,
+            zRotationMappedOrigin: sr,
+            shouldSwapXZ: Kr
           }
-        }(Me, Fe, ge), Ke = He.for(Le.h), ke = Ee.map((ee => (0, Le.f)(Ke.turnBlockId((0, Le.j)(ee), Me, !1)))), ie = [];
-        Ne.forEach(((ee, Me) => {
-          ee.split(" ").forEach(((ee, Pe) => {
-            for (let Be = 0; Be < ee.length; Be++)
-              if ("." !== ee[Be]) {
-                const fe = [qe(Be, Pe, Ue), Me, ze(Be, Pe, Ue)];
-                ie.push({
-                  offset: fe,
-                  block: ke[ee.charCodeAt(Be) - "a".charCodeAt(0)]
+        }(Lr, kr, Sr), Nr = Xr.for(Pr.i), yr = Kr.map((rr => (0, Pr.f)(Nr.turnBlockId((0, Pr.m)(rr), Lr, !1)))), qr = [];
+        Cr.forEach(((rr, Lr) => {
+          rr.split(" ").forEach(((rr, tr) => {
+            for (let pr = 0; pr < rr.length; pr++)
+              if ("." !== rr[pr]) {
+                const sr = [Mr(pr, tr, Rr), Lr, hr(pr, tr, Rr)];
+                qr.push({
+                  offset: sr,
+                  block: yr[rr.charCodeAt(pr) - "a".charCodeAt(0)]
                 })
               }
           }))
-        })), Be = {
-          size: [Fe, fe[1], ge],
-          cells: ie
-        }, ce.set(Pe, Be)
+        })), pr = {
+          size: [kr, sr[1], Sr],
+          cells: qr
+        }, Gr.set(tr, pr)
       }
-      return Be
+      return pr
     }
-    const se = "plotsBuildProgressChanged",
-      he = new Map;
+    const Vr = "plotsBuildProgressChanged",
+      zr = new Map;
 
-    function te(ee, Me, Pe) {
-      let Be = 0,
-        fe = 0;
-      return function(ee) {
-        let Me = he.get(ee);
-        if (void 0 === Me) {
-          const Be = [];
+    function Ur(rr, Lr, tr) {
+      let pr = 0,
+        sr = 0;
+      return function(rr) {
+        let Lr = zr.get(rr);
+        if (void 0 === Lr) {
+          const pr = [];
           for (const {
-              offset: Me
+              offset: Lr
             }
-            of je(ee, 0).cells) {
-            var Pe;
-            Be[Me[1]] = (null !== (Pe = Be[Me[1]]) && void 0 !== Pe ? Pe : 0) + 1
+            of Qr(rr, 0).cells) {
+            var tr;
+            pr[Lr[1]] = (null !== (tr = pr[Lr[1]]) && void 0 !== tr ? tr : 0) + 1
           }
-          Me = Be, he.set(ee, Me)
+          Lr = pr, zr.set(rr, Lr)
         }
-        return Me
-      }(ee).forEach(((ee, Pe) => {
-        Be += ee, Pe > Me && (fe += ee)
+        return Lr
+      }(rr).forEach(((rr, tr) => {
+        pr += rr, tr > Lr && (sr += rr)
       })), {
-        id: ee,
-        filled: Be - fe - Pe,
-        total: Be
+        id: rr,
+        filled: pr - sr - tr,
+        total: pr
       }
     }
-    class eM {
+    class rL {
       constructor() {
         this.shown = null, this.topOpen = 0, this.progress = null
       }
       get() {
         return this.progress
       }
-      show(ee) {
-        this.shown = ee, this.topOpen = 0, null === ee && this.cU(null)
+      show(rr) {
+        this.shown = rr, this.topOpen = 0, null === rr && this.qN(null)
       }
-      update(ee, Me, Pe) {
-        const Be = this.shown;
-        null !== Be && (ee >= Me && (this.topOpen = Pe), this.cU(te(Be.id, Me - Be.y, ee >= Me ? Pe : this.topOpen + Pe)))
+      update(rr, Lr, tr) {
+        const pr = this.shown;
+        null !== pr && (rr >= Lr && (this.topOpen = tr), this.qN(Ur(pr.id, Lr - pr.y, rr >= Lr ? tr : this.topOpen + tr)))
       }
-      cU(ee) {
-        const Me = this.progress;
-        (null === ee || void 0 === ee ? void 0 : ee.id) === (null === Me || void 0 === Me ? void 0 : Me.id) && (null === ee || void 0 === ee ? void 0 : ee.filled) === (null === Me || void 0 === Me ? void 0 : Me.filled) && (null === ee || void 0 === ee ? void 0 : ee.total) === (null === Me || void 0 === Me ? void 0 : Me.total) || (this.progress = ee, De.i.cU(se, ee, !0))
+      qN(rr) {
+        const Lr = this.progress;
+        (null === rr || void 0 === rr ? void 0 : rr.id) === (null === Lr || void 0 === Lr ? void 0 : Lr.id) && (null === rr || void 0 === rr ? void 0 : rr.filled) === (null === Lr || void 0 === Lr ? void 0 : Lr.filled) && (null === rr || void 0 === rr ? void 0 : rr.total) === (null === Lr || void 0 === Lr ? void 0 : Lr.total) || (this.progress = rr, cr.l.qN(Vr, rr, !0))
       }
     }
-    const MM = "plotsPlotChanged",
-      PM = "plotsGuideChanged",
-      BM = "plotsGuideDone";
-    class fM {
+    const LL = "plotsPlotChanged",
+      tL = "plotsGuideChanged",
+      pL = "plotsGuideDone";
+    class sL {
       constructor() {
         this.plot = ["none"], this.guide = ["none"]
       }
       getPlot() {
         return this.plot
       }
-      receivePlot(ee) {
-        this.plot = ee, De.i.cU(MM, ee, !0)
+      receivePlot(rr) {
+        this.plot = rr, cr.l.qN(LL, rr, !0)
       }
       getGuide() {
         return this.guide
       }
-      receiveGuide(ee) {
-        this.guide = ee, De.i.cU(PM, ee, !0)
+      receiveGuide(rr) {
+        this.guide = rr, cr.l.qN(tL, rr, !0)
       }
       receiveGuideDone() {
-        De.i.cU(BM, void 0, !0)
+        cr.l.qN(pL, void 0, !0)
       }
     }
-    var EM = Pe(1442),
-      NM = Pe(41129),
-      QM = Pe(39368),
-      FM = Pe(1727);
+    var KL = tr(1415),
+      CL = tr(40850),
+      bL = tr(39067),
+      kL = tr(1696);
 
-    function gM(ee) {
+    function SL(rr) {
       let {
-        onSkip: Me,
-        className: Pe
-      } = ee;
+        onSkip: Lr,
+        className: tr
+      } = rr;
       const {
-        t: Be
-      } = (0, Ue.A)();
-      return (0, Ge.jsx)("button", {
+        t: pr
+      } = (0, Rr.z)();
+      return (0, Tr.jsx)("button", {
         type: "button",
-        className: ke()("PlotsGuideSkipButton", Pe),
-        ...(0, FM.d)(Me, "pointerup"),
-        children: Be("tutorial:skip")
+        className: yr()("PlotsGuideSkipButton", tr),
+        ...(0, kL.e)(Lr, "pointerup"),
+        children: pr("tutorial:skip")
       })
     }
 
-    function UM(ee) {
+    function RL(rr) {
       let {
-        target: Me,
-        placement: Pe,
-        spotlight: Be = null,
-        children: fe
-      } = ee;
+        target: Lr,
+        placement: tr,
+        spotlight: pr = null,
+        children: sr
+      } = rr;
       const {
-        t: Ne
-      } = (0, Ue.A)(), Qe = (0, Ee.useRef)(Me);
-      return Qe.current = Me, (0, EM.y)("popup", Qe, null === Be ? null : Be.onSkip, null !== Be, null, "controller:menusSkipTutorial"), (0, Ge.jsxs)(QM.d, {
-        target: Me,
-        placement: Pe,
-        className: ke()("PlotsGuideBubble", {
-          Passive: null === Be
+        t: Cr
+      } = (0, Rr.z)(), br = (0, Kr.useRef)(Lr);
+      return br.current = Lr, (0, KL.u)("popup", br, null === pr ? null : pr.onSkip, null !== pr, null, "controller:menusSkipTutorial"), (0, Tr.jsxs)(bL.h, {
+        target: Lr,
+        placement: tr,
+        className: yr()("PlotsGuideBubble", {
+          Passive: null === pr
         }),
-        spotlight: null !== Be,
+        spotlight: null !== pr,
         spotlightMargin: 30,
-        children: [(0, Ge.jsxs)("div", {
+        children: [(0, Tr.jsxs)("div", {
           className: "PlotsGuideBubbleHeader",
-          children: [(0, Ge.jsx)("img", {
+          children: [(0, Tr.jsx)("img", {
             className: "PlotsGuideBubblePortrait",
-            src: NM,
+            src: CL,
             alt: "",
             draggable: !1
-          }), (0, Ge.jsx)("span", {
+          }), (0, Tr.jsx)("span", {
             className: "PlotsGuideBubbleSpeaker",
-            children: Ne("plotsGame:maverickName")
-          }), null !== Be && (0, Ge.jsx)(gM, {
-            onSkip: Be.onSkip
+            children: Cr("plotsGame:maverickName")
+          }), null !== pr && (0, Tr.jsx)(SL, {
+            onSkip: pr.onSkip
           })]
-        }), (0, Ge.jsx)("p", {
+        }), (0, Tr.jsx)("p", {
           className: "PlotsGuideBubbleText",
-          children: fe
+          children: sr
         })]
       })
     }
 
-    function KM(ee) {
+    function NL(rr) {
       let {
-        className: Me,
-        icon: Pe,
-        title: Be,
-        children: fe
-      } = ee;
-      return (0, Ge.jsxs)("div", {
-        className: ke()("PlotsCard", Me),
+        className: Lr,
+        icon: tr,
+        title: pr,
+        children: sr
+      } = rr;
+      return (0, Tr.jsxs)("div", {
+        className: yr()("PlotsCard", Lr),
         role: "status",
         "data-passing-over-row": "",
-        children: [(0, Ge.jsx)("span", {
+        children: [(0, Tr.jsx)("span", {
           className: "PlotsCardIcon",
-          children: (0, Ge.jsx)(Oe.c, {
-            name: Pe
+          children: (0, Tr.jsx)(er.d, {
+            name: tr
           })
-        }), (0, Ge.jsxs)("div", {
+        }), (0, Tr.jsxs)("div", {
           className: "PlotsCardBody",
-          children: [(0, Ge.jsx)("div", {
+          children: [(0, Tr.jsx)("div", {
             className: "PlotsCardTitle SmallTextBold",
-            children: Be
-          }), fe]
+            children: pr
+          }), sr]
         })]
       })
     }
 
-    function kM(ee) {
+    function yL(rr) {
       let {
-        progress: Me,
-        goal: Pe
-      } = ee;
-      const Be = Math.min(Me, Pe);
-      return (0, Ge.jsxs)("div", {
+        progress: Lr,
+        goal: tr
+      } = rr;
+      const pr = Math.min(Lr, tr);
+      return (0, Tr.jsxs)("div", {
         className: "PlotsProgress",
-        children: [(0, Ge.jsx)("div", {
+        children: [(0, Tr.jsx)("div", {
           className: "PlotsProgressBar",
           role: "progressbar",
           "aria-valuemin": 0,
-          "aria-valuemax": Pe,
-          "aria-valuenow": Be,
-          children: (0, Ge.jsx)("div", {
+          "aria-valuemax": tr,
+          "aria-valuenow": pr,
+          children: (0, Tr.jsx)("div", {
             className: "PlotsProgressBarFill",
             style: {
-              transform: `scaleX(${Be/Pe})`
+              transform: `scaleX(${pr/tr})`
             }
           })
-        }), (0, Ge.jsxs)("span", {
+        }), (0, Tr.jsxs)("span", {
           className: "PlotsProgressCount",
-          children: [Be, "/", Pe]
+          children: [pr, "/", tr]
         })]
       })
     }
 
-    function iM(ee) {
+    function qL(rr) {
       let {
-        progress: Me,
-        guide: Pe
-      } = ee;
+        progress: Lr,
+        guide: tr
+      } = rr;
       const {
-        t: Be
-      } = (0, Ue.A)(), {
-        isTouchScreen: fe
-      } = (0, Qe.o)(["isTouchScreen"]), Ee = Me.filled < 5;
-      return (0, Ge.jsxs)(Ge.Fragment, {
-        children: [(Ee || Me.total - Me.filled <= 5) && (0, Ge.jsx)("div", {
+        t: pr
+      } = (0, Rr.z)(), {
+        isTouchScreen: sr
+      } = (0, br.q)(["isTouchScreen"]), Kr = Lr.filled < 5;
+      return (0, Tr.jsxs)(Tr.Fragment, {
+        children: [(Kr || Lr.total - Lr.filled <= 5) && (0, Tr.jsx)("div", {
           className: "PlotsGuideHandLayer",
-          children: (0, Ge.jsx)("div", {
-            ref: Pe.bindHand,
+          children: (0, Tr.jsx)("div", {
+            ref: tr.bindHand,
             className: "PlotsGuideHand",
-            children: (0, Ge.jsx)(Oe.c, {
+            children: (0, Tr.jsx)(er.d, {
               name: "hand-point-left",
               className: "SmallTextBold TouchTutorialIcon"
             })
           })
-        }), (0, Ge.jsx)(me.i, {
+        }), (0, Tr.jsx)(ar.g, {
           placement: "bottom",
-          children: (0, Ge.jsxs)(KM, {
+          children: (0, Tr.jsxs)(NL, {
             icon: "hammer",
-            title: Be(Ae(Me.id).displayName.translationKey),
-            children: [Ee && (0, Ge.jsx)("div", {
+            title: pr(Hr(Lr.id).displayName.translationKey),
+            children: [Kr && (0, Tr.jsx)("div", {
               className: "PlotsCardHint SmallTextLight",
-              children: fe ? Be("plotsGame:guideBuildTouch") : dM(Be)
-            }), (0, Ge.jsx)(kM, {
-              progress: Me.filled,
-              goal: Me.total
+              children: sr ? pr("plotsGame:guideBuildTouch") : BL(pr)
+            }), (0, Tr.jsx)(yL, {
+              progress: Lr.filled,
+              goal: Lr.total
             })]
           })
         })]
       })
     }
 
-    function dM(ee) {
-      const Me = ge.s["alt-fire"][0];
-      return "Mouse3" === Me ? ee("plotsGame:guideBuildRightClick") : ee("plotsGame:guideBuildKeys", {
-        key: (0, ge.m)(Me)
+    function BL(rr) {
+      const Lr = Sr.u["alt-fire"][0];
+      return "Mouse3" === Lr ? rr("plotsGame:guideBuildRightClick") : rr("plotsGame:guideBuildKeys", {
+        key: (0, Sr.m)(Lr)
       })
     }
 
-    function mM() {
-      return (0, Ge.jsx)("div", {
+    function aL() {
+      return (0, Tr.jsx)("div", {
         className: "PlotsGuideDragHand",
-        children: (0, Ge.jsx)(Oe.c, {
+        children: (0, Tr.jsx)(er.d, {
           name: "hand-back-point-up",
           className: "SmallTextBold TouchTutorialIcon"
         })
       })
     }
-    var OM = Pe(1465),
-      RM = Pe(3817),
-      uM = Pe(40961),
-      ZM = Pe(40699),
-      SM = Pe(39400),
-      rM = Pe(10737),
-      IM = Pe(10761),
-      DM = Pe(349),
-      bM = Pe(40292);
-    const vM = new Map([
+    var eL = tr(1429),
+      ZL = tr(3939),
+      vL = tr(40668),
+      wL = tr(40401),
+      xL = tr(39103),
+      jL = tr(10687),
+      gL = tr(10706),
+      cL = tr(388),
+      lL = tr(40049);
+    const fL = new Map([
         ["Aspen Wood Planks", [.78, .706, .502]],
         ["Barkless Aspen Log", [.792, .718, .518]],
         ["Barkless Pine Log", [.49, .353, .275]],
@@ -1422,320 +1422,320 @@ export const modules = {
         ["Stone Bricks", [.522, .545, .573]],
         ["White Wool", [.98, .98, .98]]
       ]),
-      nM = [...SM.b.blockRemoveActionRoots, ...ZM.d, ...rM.i, "Board", "Code Block", "Custom Lobby Block"],
-      AM = /^(open|closed|(inner|outer)(Left|Right)|Stacked|books\d+|Roots|\w*GrassRoots|Growing|FreshlyGrown|empty|full)$/;
-    let aM = null;
+      uL = [...xL.c.blockRemoveActionRoots, ...wL.e, ...jL.f, "Board", "Code Block", "Custom Lobby Block"],
+      HL = /^(open|closed|(inner|outer)(Left|Right)|Stacked|books\d+|Roots|\w*GrassRoots|Growing|FreshlyGrown|empty|full)$/;
+    let EL = null;
 
-    function oM() {
-      return aM ??= function() {
-        const ee = wM(),
-          Me = Math.max(...ee.map((ee => Le.h[ee].id))) + 1,
-          Pe = new Int32Array(Me),
-          Be = new Int32Array(Me),
-          fe = new Uint8Array(Me).fill(1),
-          Ee = new Uint8Array(Me),
-          Ne = new Uint8Array(Me),
-          Qe = new Array(Me).fill("Air"),
-          Fe = new Map,
-          ge = ee => {
-            let Me = Fe.get(ee);
-            return void 0 === Me && (Me = Fe.size + 1, Fe.set(ee, Me)), Me
+    function YL() {
+      return EL ??= function() {
+        const rr = FL(),
+          Lr = Math.max(...rr.map((rr => Pr.i[rr].id))) + 1,
+          tr = new Int32Array(Lr),
+          pr = new Int32Array(Lr),
+          sr = new Uint8Array(Lr).fill(1),
+          Kr = new Uint8Array(Lr),
+          Cr = new Uint8Array(Lr),
+          br = new Array(Lr).fill("Air"),
+          kr = new Map,
+          Sr = rr => {
+            let Lr = kr.get(rr);
+            return void 0 === Lr && (Lr = kr.size + 1, kr.set(rr, Lr)), Lr
           },
-          Ue = new Set(nM);
-        for (const ke of ee) {
-          var Ke;
+          Rr = new Set(uL);
+        for (const yr of rr) {
+          var Nr;
           const {
-            id: ee,
-            meta: Me,
-            altActionable: Fe,
-            canBePlacedOver: ie
-          } = Le.h[ke];
-          Pe[ee] = ge(JM(ke));
-          const de = Me.stairsCorner;
-          if (null === de) Be[ee] = Pe[ee];
+            id: rr,
+            meta: Lr,
+            altActionable: kr,
+            canBePlacedOver: qr
+          } = Pr.i[yr];
+          tr[rr] = Sr(iL(yr));
+          const Br = Lr.stairsCorner;
+          if (null === Br) pr[rr] = tr[rr];
           else {
-            const Pe = de.endsWith("Right");
-            Be[ee] = ge(`${Me.rootName}|rot${Pe?Me.rot%4+1:Me.rot}|${Me.halfblockPlacement}|${de.replace("Right","Left")}`)
+            const tr = Br.endsWith("Right");
+            pr[rr] = Sr(`${Lr.rootName}|rot${tr?Lr.rot%4+1:Lr.rot}|${Lr.halfblockPlacement}|${Br.replace("Right","Left")}`)
           }
-          fe[ee] = ie ? 1 : 0, Ee[ee] = Fe || null !== Me.open || ke in bM.b || Ue.has(Me.rootName) || void 0 !== (0, ZM.f)(Me.rootName) ? 1 : 0;
+          sr[rr] = qr ? 1 : 0, Kr[rr] = kr || null !== Lr.open || yr in lL.e || Rr.has(Lr.rootName) || void 0 !== (0, wL.g)(Lr.rootName) ? 1 : 0;
           const {
-            rootName: me
-          } = Me;
-          Ne[ee] = null !== Me.open || ZM.d.includes(me) || me.includes("Bookshelf") || me.includes("Mailbox") ? 1 : 0, Qe[ee] = null !== (Ke = (0, uM.g)(ee)) && void 0 !== Ke ? Ke : me
+            rootName: ar
+          } = Lr;
+          Cr[rr] = null !== Lr.open || wL.e.includes(ar) || ar.includes("Bookshelf") || ar.includes("Mailbox") ? 1 : 0, br[rr] = null !== (Nr = (0, vL.g)(rr)) && void 0 !== Nr ? Nr : ar
         }
         return {
-          kinds: Pe,
-          shapes: Be,
-          empty: fe,
-          inUse: Ee,
-          ownAltActionMessage: Ne,
-          placingItems: Qe
+          kinds: tr,
+          shapes: pr,
+          empty: sr,
+          inUse: Kr,
+          ownAltActionMessage: Cr,
+          placingItems: br
         }
-      }(), aM
+      }(), EL
     }
 
-    function wM() {
-      return Object.keys(Le.h).filter((ee => Le.h[ee].name === ee))
+    function FL() {
+      return Object.keys(Pr.i).filter((rr => Pr.i[rr].name === rr))
     }
 
-    function JM(ee) {
-      var Me;
-      const Pe = Le.h[ee],
+    function iL(rr) {
+      var Lr;
+      const tr = Pr.i[rr],
         {
-          rootName: Be,
-          rot: fe
-        } = Pe.meta,
-        [, ...Ee] = (null !== (Me = Pe.rootMetaDesc) && void 0 !== Me ? Me : ee).split("|"),
-        Ne = Ee.filter((ee => !("meta" === ee || AM.test(ee) || (0, IM.z)(Pe) && /^[nesw]+$/.test(ee) || rM.i.includes(Be) && /^[lrud]+$/.test(ee) || DM.A.includes(Be) && /^(left|right)$/.test(ee))));
-      return [Be, ...Ne].map((ee => "fenceGate" === Pe.model && ee === `rot${fe}` ? "rot" + ((fe - 1) % 2 + 1) : ee)).join("|")
+          rootName: pr,
+          rot: sr
+        } = tr.meta,
+        [, ...Kr] = (null !== (Lr = tr.rootMetaDesc) && void 0 !== Lr ? Lr : rr).split("|"),
+        Cr = Kr.filter((rr => !("meta" === rr || HL.test(rr) || (0, gL.E)(tr) && /^[nesw]+$/.test(rr) || jL.f.includes(pr) && /^[lrud]+$/.test(rr) || cL.O.includes(pr) && /^(left|right)$/.test(rr))));
+      return [pr, ...Cr].map((rr => "fenceGate" === tr.model && rr === `rot${sr}` ? "rot" + ((sr - 1) % 2 + 1) : rr)).join("|")
     }
 
-    function XM(ee, Me) {
+    function nL(rr, Lr) {
       const {
-        kinds: Pe,
-        shapes: Be
-      } = oM();
-      return Pe[ee] === Pe[Me] || Be[ee] === Be[Me]
+        kinds: tr,
+        shapes: pr
+      } = YL();
+      return tr[rr] === tr[Lr] || pr[rr] === pr[Lr]
     }
 
-    function lM(ee) {
-      return 1 === oM().empty[ee]
+    function DL(rr) {
+      return 1 === YL().empty[rr]
     }
 
-    function GM(ee) {
-      return oM().placingItems[ee]
+    function TL(rr) {
+      return YL().placingItems[rr]
     }
 
-    function VM(ee) {
-      return vM.get(Le.h[ee].meta.rootName)
+    function JL(rr) {
+      return fL.get(Pr.i[rr].meta.rootName)
     }
-    var yM = Pe(42209),
-      LM = Pe(219);
-    class CM {
-      constructor(ee) {
-        this.api = ee, this.chunks = [], this.versions = [], this.lastCheckMs = -1 / 0
+    var WL = tr(42038),
+      PL = tr(192);
+    class oL {
+      constructor(rr) {
+        this.api = rr, this.chunks = [], this.versions = [], this.lastCheckMs = -1 / 0
       }
-      watch(ee) {
-        const Me = LM.e.UK;
+      watch(rr) {
+        const Lr = PL.i.EN;
         this.chunks = [];
-        for (let Pe = 0; Pe < ee.length; Pe += 3) {
-          const Be = Math.floor(ee[Pe] / Me),
-            fe = Math.floor(ee[Pe + 1] / Me),
-            Ee = Math.floor(ee[Pe + 2] / Me);
-          this.watches(Be, fe, Ee) || this.chunks.push(Be, fe, Ee)
+        for (let tr = 0; tr < rr.length; tr += 3) {
+          const pr = Math.floor(rr[tr] / Lr),
+            sr = Math.floor(rr[tr + 1] / Lr),
+            Kr = Math.floor(rr[tr + 2] / Lr);
+          this.watches(pr, sr, Kr) || this.chunks.push(pr, sr, Kr)
         }
         this.versions = [], this.lastCheckMs = -1 / 0, this.changed()
       }
       changed() {
-        const ee = performance.now();
-        if (ee - this.lastCheckMs < 100) return !1;
-        this.lastCheckMs = ee;
-        let Me = !1;
-        for (let Pe = 0; Pe < this.chunks.length; Pe += 3) {
-          const ee = this.api.getChunkVersion(this.chunks[Pe], this.chunks[Pe + 1], this.chunks[Pe + 2]);
-          this.versions[Pe / 3] !== ee && (this.versions[Pe / 3] = ee, Me = !0)
+        const rr = performance.now();
+        if (rr - this.lastCheckMs < 100) return !1;
+        this.lastCheckMs = rr;
+        let Lr = !1;
+        for (let tr = 0; tr < this.chunks.length; tr += 3) {
+          const rr = this.api.getChunkVersion(this.chunks[tr], this.chunks[tr + 1], this.chunks[tr + 2]);
+          this.versions[tr / 3] !== rr && (this.versions[tr / 3] = rr, Lr = !0)
         }
-        return Me
+        return Lr
       }
-      watches(ee, Me, Pe) {
-        for (let Be = 0; Be < this.chunks.length; Be += 3)
-          if (this.chunks[Be] === ee && this.chunks[Be + 1] === Me && this.chunks[Be + 2] === Pe) return !0;
+      watches(rr, Lr, tr) {
+        for (let pr = 0; pr < this.chunks.length; pr += 3)
+          if (this.chunks[pr] === rr && this.chunks[pr + 1] === Lr && this.chunks[pr + 2] === tr) return !0;
         return !1
       }
     }
-    var WM = Pe(42206);
+    var OL = tr(42029);
 
-    function YM(ee, Me, Pe, Be, fe) {
-      if (!ee.isBlockInLoadedChunk(Me, Be - 6, Pe) || !ee.isBlockInLoadedChunk(Me, Be + 6 + fe, Pe) || !ee.canModifyBlockAt(Me, Be, Pe)) return NaN;
-      let Ee = Be - 1;
-      if (0 !== ee.getBlockId(Me, Ee, Pe)) {
-        for (; Ee < Be + 6 && 0 !== ee.getBlockId(Me, Ee + 1, Pe);) Ee++;
-        return Ee
+    function AL(rr, Lr, tr, pr, sr) {
+      if (!rr.isBlockInLoadedChunk(Lr, pr - 6, tr) || !rr.isBlockInLoadedChunk(Lr, pr + 6 + sr, tr) || !rr.canModifyBlockAt(Lr, pr, tr)) return NaN;
+      let Kr = pr - 1;
+      if (0 !== rr.getBlockId(Lr, Kr, tr)) {
+        for (; Kr < pr + 6 && 0 !== rr.getBlockId(Lr, Kr + 1, tr);) Kr++;
+        return Kr
       }
-      for (; Ee > Be - 6;)
-        if (Ee--, 0 !== ee.getBlockId(Me, Ee, Pe)) return Ee;
+      for (; Kr > pr - 6;)
+        if (Kr--, 0 !== rr.getBlockId(Lr, Kr, tr)) return Kr;
       return NaN
     }
 
-    function TM(ee, Me, Pe, Be, fe) {
-      let Ee = 0;
-      for (let Ne = Be + 1; Ne <= Be + fe; Ne++) 0 !== ee.getBlockId(Me, Ne, Pe) && Ee++;
-      return Ee
+    function dL(rr, Lr, tr, pr, sr) {
+      let Kr = 0;
+      for (let Cr = pr + 1; Cr <= pr + sr; Cr++) 0 !== rr.getBlockId(Lr, Cr, tr) && Kr++;
+      return Kr
     }
 
-    function xM(ee) {
-      const Me = new Map;
-      for (const Ne of ee) {
-        var Pe;
-        if (Number.isNaN(Ne)) return null;
-        Me.set(Ne, (null !== (Pe = Me.get(Ne)) && void 0 !== Pe ? Pe : 0) + 1)
+    function IL(rr) {
+      const Lr = new Map;
+      for (const Cr of rr) {
+        var tr;
+        if (Number.isNaN(Cr)) return null;
+        Lr.set(Cr, (null !== (tr = Lr.get(Cr)) && void 0 !== tr ? tr : 0) + 1)
       }
-      let Be = NaN,
-        fe = 0;
-      for (const [Ne, Qe] of Me)(Qe > fe || Qe === fe && Ne < Be) && (Be = Ne, fe = Qe);
-      let Ee = 0;
-      for (const Ne of ee) Ee += Math.abs(Ne - Be);
-      return Ee
+      let pr = NaN,
+        sr = 0;
+      for (const [Cr, br] of Lr)(br > sr || br === sr && Cr < pr) && (pr = Cr, sr = br);
+      let Kr = 0;
+      for (const Cr of rr) Kr += Math.abs(Cr - pr);
+      return Kr
     }
 
-    function HM(ee, Me, Pe, Be) {
+    function XL(rr, Lr, tr, pr) {
       const {
-        eye: fe,
-        forward: Ee,
-        tanHalfFovX: Ne,
-        tanHalfFovY: Qe
-      } = ee, [Fe, ge] = function(ee) {
-        let [Me, Pe, Be] = ee;
-        const fe = Math.hypot(Me, Be),
-          [Ee, Ne] = [Be / fe, -Me / fe];
+        eye: sr,
+        forward: Kr,
+        tanHalfFovX: Cr,
+        tanHalfFovY: br
+      } = rr, [kr, Sr] = function(rr) {
+        let [Lr, tr, pr] = rr;
+        const sr = Math.hypot(Lr, pr),
+          [Kr, Cr] = [pr / sr, -Lr / sr];
         return [
-          [Ee, 0, Ne],
-          [Pe * Ne, Be * Ee - Me * Ne, -Pe * Ee]
+          [Kr, 0, Cr],
+          [tr * Cr, pr * Kr - Lr * Cr, -tr * Kr]
         ]
-      }(Ee), [Ue, Ke] = [Me * Ne, Pe * Qe], ke = Ee[0] + Ue * Fe[0] + Ke * ge[0], ie = Ee[1] + Ke * ge[1], de = Ee[2] + Ue * Fe[2] + Ke * ge[2], me = (Be - fe[1]) / ie;
-      return me > 0 && me < 1 / 0 ? [fe[0] + me * ke, fe[2] + me * de] : null
+      }(Kr), [Rr, Nr] = [Lr * Cr, tr * br], yr = Kr[0] + Rr * kr[0] + Nr * Sr[0], qr = Kr[1] + Nr * Sr[1], Br = Kr[2] + Rr * kr[2] + Nr * Sr[2], ar = (pr - sr[1]) / qr;
+      return ar > 0 && ar < 1 / 0 ? [sr[0] + ar * yr, sr[2] + ar * Br] : null
     }
-    const qM = "plotsBlueprintPlacementChanged",
-      zM = {
+    const ML = "plotsBlueprintPlacementChanged",
+      hL = {
         size: .9,
         alpha: .2,
         crossed: !1
       };
-    class pM {
-      constructor(ee, Me) {
-        this.api = ee, this.localPlayerId = Me, this.placing = null, this.view = null, this.camera = {
+    class mL {
+      constructor(rr, Lr) {
+        this.api = rr, this.localPlayerId = Lr, this.placing = null, this.view = null, this.camera = {
           eye: [0, 0, 0],
           forward: [0, 0, 1],
           tanHalfFovX: 1,
           tanHalfFovY: 1
-        }, this.chunkWatch = void 0, this.meshes = void 0, this.start = ee => {
-          var Me, Pe, Be, Ee;
-          const Ne = null !== (Me = null === (Pe = this.placing) || void 0 === Pe ? void 0 : Pe.rotation) && void 0 !== Me ? Me : 0,
+        }, this.chunkWatch = void 0, this.meshes = void 0, this.start = rr => {
+          var Lr, tr, pr, Kr;
+          const Cr = null !== (Lr = null === (tr = this.placing) || void 0 === tr ? void 0 : tr.rotation) && void 0 !== Lr ? Lr : 0,
             {
-              size: Qe
-            } = je(ee, Ne),
-            Fe = this.api.pI(this.localPlayerId),
-            [ge, Ue] = null !== (Be = null !== (Ee = function(ee, Me, Pe, Be) {
-              const [fe, Ee, Ne] = Me, [Qe, Fe, ge] = [Math.floor(Pe[0]), Math.floor(Pe[1]), Math.floor(Pe[2])], Ue = 6 + Math.max(fe, Ne) / 2, [Ke, ke] = [Math.ceil(Ue + fe / 2), Math.ceil(Ue + Ne / 2)], [ie, de] = [Qe - Ke, ge - ke], [me, Oe] = [2 * Ke + 1, 2 * ke + 1], Re = new Float64Array(me * Oe), ue = new Uint16Array(me * Oe);
-              for (let De = 0; De < me; De++)
-                for (let Me = 0; Me < Oe; Me++) {
-                  const Pe = YM(ee, ie + De, de + Me, Fe, Ee);
-                  Re[De * Oe + Me] = Pe, Number.isNaN(Pe) || (ue[De * Oe + Me] = TM(ee, ie + De, de + Me, Pe, Ee))
+              size: br
+            } = Qr(rr, Cr),
+            kr = this.api.ZH(this.localPlayerId),
+            [Sr, Rr] = null !== (pr = null !== (Kr = function(rr, Lr, tr, pr) {
+              const [sr, Kr, Cr] = Lr, [br, kr, Sr] = [Math.floor(tr[0]), Math.floor(tr[1]), Math.floor(tr[2])], Rr = 6 + Math.max(sr, Cr) / 2, [Nr, yr] = [Math.ceil(Rr + sr / 2), Math.ceil(Rr + Cr / 2)], [qr, Br] = [br - Nr, Sr - yr], [ar, er] = [2 * Nr + 1, 2 * yr + 1], Zr = new Float64Array(ar * er), vr = new Uint16Array(ar * er);
+              for (let cr = 0; cr < ar; cr++)
+                for (let Lr = 0; Lr < er; Lr++) {
+                  const tr = AL(rr, qr + cr, Br + Lr, kr, Kr);
+                  Zr[cr * er + Lr] = tr, Number.isNaN(tr) || (vr[cr * er + Lr] = dL(rr, qr + cr, Br + Lr, tr, Kr))
                 }
-              const Ze = Math.hypot(Be[0], Be[2]),
-                Se = [];
-              let re = null,
-                Ie = 1 / 0;
-              for (let De = 0; De + fe <= me; De++)
-                for (let ee = 0; ee + Ne <= Oe; ee++) {
-                  const [Me, Ee] = [ie + De, de + ee], [Fe, Ke] = [Me + fe / 2 - Pe[0], Ee + Ne / 2 - Pe[2]], ke = Math.hypot(Fe, Ke);
-                  if (ke > Ue || Qe >= Me - 2 && Qe < Me + fe + 2 && ge >= Ee - 2 && ge < Ee + Ne + 2) continue;
-                  Se.length = 0;
-                  let me = 0;
-                  for (let Pe = 0; Pe < fe; Pe++)
-                    for (let Me = 0; Me < Ne; Me++) Se.push(Re[(De + Pe) * Oe + ee + Me]), me += ue[(De + Pe) * Oe + ee + Me];
-                  const be = xM(Se);
-                  if (null === be) continue;
-                  const ve = ke + 3 * (be + me) + (1 - (0 === Ze ? 1 : (Fe * Be[0] + Ke * Be[2]) / (ke * Ze))) / 2 * 6;
-                  ve < Ie && (Ie = ve, re = [Me, Ee])
+              const wr = Math.hypot(pr[0], pr[2]),
+                xr = [];
+              let jr = null,
+                gr = 1 / 0;
+              for (let cr = 0; cr + sr <= ar; cr++)
+                for (let rr = 0; rr + Cr <= er; rr++) {
+                  const [Lr, Kr] = [qr + cr, Br + rr], [kr, Nr] = [Lr + sr / 2 - tr[0], Kr + Cr / 2 - tr[2]], yr = Math.hypot(kr, Nr);
+                  if (yr > Rr || br >= Lr - 2 && br < Lr + sr + 2 && Sr >= Kr - 2 && Sr < Kr + Cr + 2) continue;
+                  xr.length = 0;
+                  let ar = 0;
+                  for (let tr = 0; tr < sr; tr++)
+                    for (let Lr = 0; Lr < Cr; Lr++) xr.push(Zr[(cr + tr) * er + rr + Lr]), ar += vr[(cr + tr) * er + rr + Lr];
+                  const lr = IL(xr);
+                  if (null === lr) continue;
+                  const fr = yr + 3 * (lr + ar) + (1 - (0 === wr ? 1 : (kr * pr[0] + Nr * pr[2]) / (yr * wr))) / 2 * 6;
+                  fr < gr && (gr = fr, jr = [Lr, Kr])
                 }
-              return re
-            }(this.api, Qe, Fe, this.camera.forward)) && void 0 !== Ee ? Ee : this.cornerOnTarget(Qe)) && void 0 !== Be ? Be : [Math.floor(Fe[0]) + 2, Math.floor(Fe[2])];
+              return jr
+            }(this.api, br, kr, this.camera.forward)) && void 0 !== Kr ? Kr : this.cornerOnTarget(br)) && void 0 !== pr ? pr : [Math.floor(kr[0]) + 2, Math.floor(kr[2])];
           this.placing = {
-            id: ee,
-            rotation: Ne,
-            corner: [ge, this.playerLevel(), Ue],
+            id: rr,
+            rotation: Cr,
+            corner: [Sr, this.playerLevel(), Rr],
             sent: null,
             refusals: 0,
             hover: null,
             drag: null,
             moved: !1,
             stillSinceMs: performance.now()
-          }, this.update(), this.api.sendCommand(`${fe} preview`)
+          }, this.update(), this.api.sendCommand(`${sr} preview`)
         }, this.rotate = () => {
           const {
-            id: ee,
-            rotation: Me,
-            corner: Pe
-          } = this.placing, fe = Be[(Be.indexOf(Me) + 1) % Be.length], [Ee, , Ne] = je(ee, Me).size, [Qe, , Fe] = je(ee, fe).size;
-          this.moveTo(Pe[0] + Math.floor(Ee / 2) - Math.floor(Qe / 2), Pe[2] + Math.floor(Ne / 2) - Math.floor(Fe / 2), fe)
-        }, this.hoverAt = (ee, Me) => {
-          this.placing.hover = [ee, Me], this.moveCentreTo(this.camera, ee, Me)
+            id: rr,
+            rotation: Lr,
+            corner: tr
+          } = this.placing, sr = pr[(pr.indexOf(Lr) + 1) % pr.length], [Kr, , Cr] = Qr(rr, Lr).size, [br, , kr] = Qr(rr, sr).size;
+          this.moveTo(tr[0] + Math.floor(Kr / 2) - Math.floor(br / 2), tr[2] + Math.floor(Cr / 2) - Math.floor(kr / 2), sr)
+        }, this.hoverAt = (rr, Lr) => {
+          this.placing.hover = [rr, Lr], this.moveCentreTo(this.camera, rr, Lr)
         }, this.endHover = () => {
           this.placing.hover = null
-        }, this.beginDrag = (ee, Me) => {
-          const Pe = this.placing,
+        }, this.beginDrag = (rr, Lr) => {
+          const tr = this.placing,
             {
-              eye: Be,
-              forward: fe,
-              tanHalfFovX: Ee,
-              tanHalfFovY: Ne
+              eye: pr,
+              forward: sr,
+              tanHalfFovX: Kr,
+              tanHalfFovY: Cr
             } = this.camera,
-            Qe = {
-              eye: [Be[0], Be[1], Be[2]],
-              forward: [fe[0], fe[1], fe[2]],
-              tanHalfFovX: Ee,
-              tanHalfFovY: Ne
+            br = {
+              eye: [pr[0], pr[1], pr[2]],
+              forward: [sr[0], sr[1], sr[2]],
+              tanHalfFovX: Kr,
+              tanHalfFovY: Cr
             },
-            Fe = Pe.corner[1],
-            ge = HM(Qe, ee, Me, Fe);
-          Pe.hover = null, Pe.drag = ge && {
-            view: Qe,
-            ground: ge,
-            corner: [Pe.corner[0], Pe.corner[2]],
-            level: Fe
+            kr = tr.corner[1],
+            Sr = XL(br, rr, Lr, kr);
+          tr.hover = null, tr.drag = Sr && {
+            view: br,
+            ground: Sr,
+            corner: [tr.corner[0], tr.corner[2]],
+            level: kr
           }
-        }, this.dragTo = (ee, Me) => {
-          const Pe = this.placing.drag,
-            Be = Pe && HM(Pe.view, ee, Me, Pe.level);
-          null !== Pe && null !== Be && this.moveTo(Pe.corner[0] + Math.round(Be[0] - Pe.ground[0]), Pe.corner[1] + Math.round(Be[1] - Pe.ground[1]))
+        }, this.dragTo = (rr, Lr) => {
+          const tr = this.placing.drag,
+            pr = tr && XL(tr.view, rr, Lr, tr.level);
+          null !== tr && null !== pr && this.moveTo(tr.corner[0] + Math.round(pr[0] - tr.ground[0]), tr.corner[1] + Math.round(pr[1] - tr.ground[1]))
         }, this.endDrag = () => {
           this.placing.drag = null
         }, this.tap = () => {
-          const ee = this.view;
-          ee.waiting || (ee.blocked ? this.cU({
-            ...ee,
+          const rr = this.view;
+          rr.waiting || (rr.blocked ? this.qN({
+            ...rr,
             refusals: ++this.placing.refusals
           }) : this.build())
         }, this.build = () => {
-          const ee = this.placing,
+          const rr = this.placing,
             {
-              id: Me,
-              rotation: Pe,
-              corner: Be
-            } = ee;
-          this.api.sendCommand(`${fe} place ${Me} ${Be.join(" ")} ${Pe}`), ee.sent = {
+              id: Lr,
+              rotation: tr,
+              corner: pr
+            } = rr;
+          this.api.sendCommand(`${sr} place ${Lr} ${pr.join(" ")} ${tr}`), rr.sent = {
             atMs: performance.now(),
-            corner: [...Be],
-            rotation: Pe,
+            corner: [...pr],
+            rotation: tr,
             timedOut: !1
           }, this.update()
         }, this.stop = () => {
-          null !== this.placing && (this.close(), this.api.sendCommand(`${fe} preview off`))
-        }, this.chunkWatch = new CM(ee), this.meshes = new WM.n(ee)
+          null !== this.placing && (this.close(), this.api.sendCommand(`${sr} preview off`))
+        }, this.chunkWatch = new oL(rr), this.meshes = new OL.n(rr)
       }
       getView() {
         return this.view
       }
-      IK() {
-        const ee = this.placing;
-        null !== ee && (null !== ee.sent && !ee.sent.timedOut && performance.now() - ee.sent.atMs > 3e3 ? (ee.sent.timedOut = !0, this.update()) : (this.followPlayerLevel(ee) || this.chunkWatch.changed() || this.view.settled !== cM(ee, this.view.blocked)) && this.update())
+      ON() {
+        const rr = this.placing;
+        null !== rr && (null !== rr.sent && !rr.sent.timedOut && performance.now() - rr.sent.atMs > 3e3 ? (rr.sent.timedOut = !0, this.update()) : (this.followPlayerLevel(rr) || this.chunkWatch.changed() || this.view.settled !== GL(rr, this.view.blocked)) && this.update())
       }
-      afterRender(ee) {
-        ! function(ee, Me) {
-          for (let Pe = 0; Pe < 3; Pe++) Me.eye[Pe] = ee.cameraPosition[Pe], Me.forward[Pe] = ee.cameraDirection[Pe];
-          Me.tanHalfFovX = ee.tanHalfFovX, Me.tanHalfFovY = ee.tanHalfFovY
-        }(ee, this.camera);
-        const Me = this.placing;
-        null !== Me && null !== Me.hover && this.moveCentreTo(this.camera, Me.hover[0], Me.hover[1])
+      afterRender(rr) {
+        ! function(rr, Lr) {
+          for (let tr = 0; tr < 3; tr++) Lr.eye[tr] = rr.cameraPosition[tr], Lr.forward[tr] = rr.cameraDirection[tr];
+          Lr.tanHalfFovX = rr.tanHalfFovX, Lr.tanHalfFovY = rr.tanHalfFovY
+        }(rr, this.camera);
+        const Lr = this.placing;
+        null !== Lr && null !== Lr.hover && this.moveCentreTo(this.camera, Lr.hover[0], Lr.hover[1])
       }
-      ZK(ee) {
-        const Me = this.placing;
-        if (null === Me || null === Me.sent || "active" !== ee[0]) return;
+      WN(rr) {
+        const Lr = this.placing;
+        if (null === Lr || null === Lr.sent || "active" !== rr[0]) return;
         const {
-          sent: Pe
-        } = Me, [, Be, fe, Ee, Ne, Qe, Fe] = ee;
-        fe && Be === Me.id && Fe === Pe.rotation && Ee === Pe.corner[0] && Ne === Pe.corner[1] && Qe === Pe.corner[2] && this.close()
+          sent: tr
+        } = Lr, [, pr, sr, Kr, Cr, br, kr] = rr;
+        sr && pr === Lr.id && kr === tr.rotation && Kr === tr.corner[0] && Cr === tr.corner[1] && br === tr.corner[2] && this.close()
       }
       endFromServer() {
         null !== this.placing && this.close()
@@ -1743,1239 +1743,1239 @@ export const modules = {
       dispose() {
         this.meshes.dispose()
       }
-      cornerOnTarget(ee) {
-        let [Me, , Pe] = ee;
-        const Be = this.api.getTargetedBlock();
-        if (null === Be) return null;
-        const [fe, , Ee] = Be.position;
-        return [fe - Math.floor(Me / 2), Ee - Math.floor(Pe / 2)]
+      cornerOnTarget(rr) {
+        let [Lr, , tr] = rr;
+        const pr = this.api.getTargetedBlock();
+        if (null === pr) return null;
+        const [sr, , Kr] = pr.position;
+        return [sr - Math.floor(Lr / 2), Kr - Math.floor(tr / 2)]
       }
       playerLevel() {
-        var ee;
-        const [Me, Pe, Be] = this.api.pI(this.localPlayerId);
-        if (null !== (ee = this.api.getLocalPlayerMovement()) && void 0 !== ee && ee.onGround) return Math.ceil(Pe - .01);
-        const [fe, Ee, Ne] = [Math.floor(Me), Math.floor(Pe), Math.floor(Be)];
-        for (let Qe = Ee; Qe >= Ee - 2; Qe--)
-          if (this.api.isSolidToPlayerBlockId(this.api.getBlockId(fe, Qe, Ne))) return Qe + 1;
-        return Ee
+        var rr;
+        const [Lr, tr, pr] = this.api.ZH(this.localPlayerId);
+        if (null !== (rr = this.api.getLocalPlayerMovement()) && void 0 !== rr && rr.onGround) return Math.ceil(tr - .01);
+        const [sr, Kr, Cr] = [Math.floor(Lr), Math.floor(tr), Math.floor(pr)];
+        for (let br = Kr; br >= Kr - 2; br--)
+          if (this.api.isSolidToPlayerBlockId(this.api.getBlockId(sr, br, Cr))) return br + 1;
+        return Kr
       }
-      followPlayerLevel(ee) {
-        if (jM(ee)) return !1;
-        const Me = this.playerLevel();
-        return Me !== ee.corner[1] && (ee.corner[1] = Me, !0)
+      followPlayerLevel(rr) {
+        if (QL(rr)) return !1;
+        const Lr = this.playerLevel();
+        return Lr !== rr.corner[1] && (rr.corner[1] = Lr, !0)
       }
-      moveCentreTo(ee, Me, Pe) {
-        const Be = this.placing,
-          fe = HM(ee, Me, Pe, Be.corner[1]);
-        if (null !== fe) {
-          const [ee, , Me] = je(Be.id, Be.rotation).size;
-          this.moveTo(Math.round(fe[0] - ee / 2), Math.round(fe[1] - Me / 2))
+      moveCentreTo(rr, Lr, tr) {
+        const pr = this.placing,
+          sr = XL(rr, Lr, tr, pr.corner[1]);
+        if (null !== sr) {
+          const [rr, , Lr] = Qr(pr.id, pr.rotation).size;
+          this.moveTo(Math.round(sr[0] - rr / 2), Math.round(sr[1] - Lr / 2))
         }
       }
-      moveTo(ee, Me) {
-        let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
-        const Be = this.placing;
-        if (jM(Be)) return;
-        const [fe, Ee, Ne] = Be.corner;
-        if (this.centreOnPlot(fe, Ne) && !this.centreOnPlot(ee, Me, Pe))
-          if (this.centreOnPlot(ee, Ne, Pe)) Me = Ne;
+      moveTo(rr, Lr) {
+        let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
+        const pr = this.placing;
+        if (QL(pr)) return;
+        const [sr, Kr, Cr] = pr.corner;
+        if (this.centreOnPlot(sr, Cr) && !this.centreOnPlot(rr, Lr, tr))
+          if (this.centreOnPlot(rr, Cr, tr)) Lr = Cr;
           else {
-            if (!this.centreOnPlot(fe, Me, Pe)) return;
-            ee = fe
-          } ee === fe && Me === Ne && Pe === Be.rotation || (Be.rotation = Pe, Be.corner = [ee, Ee, Me], Be.moved = !0, Be.stillSinceMs = performance.now(), this.update())
+            if (!this.centreOnPlot(sr, Lr, tr)) return;
+            rr = sr
+          } rr === sr && Lr === Cr && tr === pr.rotation || (pr.rotation = tr, pr.corner = [rr, Kr, Lr], pr.moved = !0, pr.stillSinceMs = performance.now(), this.update())
       }
-      centreOnPlot(ee, Me) {
-        let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
+      centreOnPlot(rr, Lr) {
+        let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
         const {
-          id: Be,
-          corner: fe
-        } = this.placing, [Ee, , Ne] = je(Be, Pe).size;
-        return this.api.canModifyBlockAt(ee + Math.floor(Ee / 2), fe[1], Me + Math.floor(Ne / 2))
+          id: pr,
+          corner: sr
+        } = this.placing, [Kr, , Cr] = Qr(pr, tr).size;
+        return this.api.canModifyBlockAt(rr + Math.floor(Kr / 2), sr[1], Lr + Math.floor(Cr / 2))
       }
       close() {
-        this.placing = null, this.meshes.dispose(), this.cU(null)
+        this.placing = null, this.meshes.dispose(), this.qN(null)
       }
       update() {
         const {
-          id: ee,
-          rotation: Me,
-          corner: Pe,
-          refusals: Be
-        } = this.placing, fe = new WM.l, Ee = [];
-        let Ne = !1,
-          Qe = 0;
+          id: rr,
+          rotation: Lr,
+          corner: tr,
+          refusals: pr
+        } = this.placing, sr = new OL.k, Kr = [];
+        let Cr = !1,
+          br = 0;
         for (const {
-            offset: Ke,
-            block: ke
+            offset: Nr,
+            block: yr
           }
-          of je(ee, Me).cells) {
-          const [ee, Me, Be] = [Pe[0] + Ke[0], Pe[1] + Ke[1], Pe[2] + Ke[2]];
-          Ee.push(ee, Me, Be);
-          const Fe = !this.api.canModifyBlockAt(ee, Me, Be),
-            ge = this.api.getBlockId(ee, Me, Be),
-            Ue = !lM(ge) && !XM(this.api.blockNameToBlockId(ke), ge);
-          Ne ||= Fe, Qe += Ue ? 1 : 0, Fe || Ue ? fe.add(ee, Me, Be, WM.e, WM.b) : fe.add(ee, Me, Be, VM(ke), zM, (0, yM.g)(ke))
+          of Qr(rr, Lr).cells) {
+          const [rr, Lr, pr] = [tr[0] + Nr[0], tr[1] + Nr[1], tr[2] + Nr[2]];
+          Kr.push(rr, Lr, pr);
+          const kr = !this.api.canModifyBlockAt(rr, Lr, pr),
+            Sr = this.api.getBlockId(rr, Lr, pr),
+            Rr = !DL(Sr) && !nL(this.api.blockNameToBlockId(yr), Sr);
+          Cr ||= kr, br += Rr ? 1 : 0, kr || Rr ? sr.add(rr, Lr, pr, OL.e, OL.c) : sr.add(rr, Lr, pr, JL(yr), hL, (0, WL.g)(yr))
         }
-        this.chunkWatch.watch(Ee), this.meshes.show(fe.toArray());
-        const Fe = this.view,
-          ge = jM(this.placing),
-          Ue = cM(this.placing, Ne);
-        (null === Fe || void 0 === Fe ? void 0 : Fe.id) === ee && Fe.blocked === Ne && Fe.toClear === Qe && Fe.waiting === ge && Fe.refusals === Be && Fe.settled === Ue || this.cU({
-          id: ee,
-          blocked: Ne,
-          toClear: Qe,
-          waiting: ge,
-          refusals: Be,
-          settled: Ue
+        this.chunkWatch.watch(Kr), this.meshes.show(sr.toArray());
+        const kr = this.view,
+          Sr = QL(this.placing),
+          Rr = GL(this.placing, Cr);
+        (null === kr || void 0 === kr ? void 0 : kr.id) === rr && kr.blocked === Cr && kr.toClear === br && kr.waiting === Sr && kr.refusals === pr && kr.settled === Rr || this.qN({
+          id: rr,
+          blocked: Cr,
+          toClear: br,
+          waiting: Sr,
+          refusals: pr,
+          settled: Rr
         })
       }
-      cU(ee) {
-        this.view = ee, De.i.cU(qM, ee, !0)
+      qN(rr) {
+        this.view = rr, cr.l.qN(ML, rr, !0)
       }
     }
 
-    function cM(ee, Me) {
+    function GL(rr, Lr) {
       let {
-        moved: Pe,
-        stillSinceMs: Be
-      } = ee;
-      return !Me && performance.now() - Be >= (Pe ? 1500 : 6e3)
+        moved: tr,
+        stillSinceMs: pr
+      } = rr;
+      return !Lr && performance.now() - pr >= (tr ? 1500 : 6e3)
     }
 
-    function jM(ee) {
+    function QL(rr) {
       let {
-        sent: Me
-      } = ee;
-      return null !== Me && !Me.timedOut
+        sent: Lr
+      } = rr;
+      return null !== Lr && !Lr.timedOut
     }
-    var sM = Pe(5533);
-    class hM {
-      constructor(ee) {
-        this.placement = ee, this.press = null
+    var VL = tr(5684);
+    class zL {
+      constructor(rr) {
+        this.placement = rr, this.press = null
       }
-      down(ee) {
+      down(rr) {
         if (null !== this.press) return !1;
         const {
-          id: Me,
-          mouse: Pe,
-          x: Be,
-          y: fe,
-          atMs: Ee
-        } = ee;
+          id: Lr,
+          mouse: tr,
+          x: pr,
+          y: sr,
+          atMs: Kr
+        } = rr;
         return this.press = {
-          id: Me,
-          mouse: Pe,
-          x: Be,
-          y: fe,
-          atMs: Ee,
+          id: Lr,
+          mouse: tr,
+          x: pr,
+          y: sr,
+          atMs: Kr,
           moved: !1
-        }, Pe || this.placement.beginDrag(ee.ndcX, ee.ndcY), !0
+        }, tr || this.placement.beginDrag(rr.ndcX, rr.ndcY), !0
       }
-      move(ee) {
-        const Me = this.press;
-        null !== Me && Me.id === ee.id && (Me.moved ||= Math.hypot(ee.x - Me.x, ee.y - Me.y) > 8), ee.mouse ? this.placement.hoverAt(ee.ndcX, ee.ndcY) : (null === Me || void 0 === Me ? void 0 : Me.id) === ee.id && this.placement.dragTo(ee.ndcX, ee.ndcY)
+      move(rr) {
+        const Lr = this.press;
+        null !== Lr && Lr.id === rr.id && (Lr.moved ||= Math.hypot(rr.x - Lr.x, rr.y - Lr.y) > 8), rr.mouse ? this.placement.hoverAt(rr.ndcX, rr.ndcY) : (null === Lr || void 0 === Lr ? void 0 : Lr.id) === rr.id && this.placement.dragTo(rr.ndcX, rr.ndcY)
       }
-      up(ee) {
-        const Me = this.press;
-        (null === Me || void 0 === Me ? void 0 : Me.id) === ee.id && (this.move(ee), this.end(), !Me.moved && (Me.mouse || ee.atMs - Me.atMs <= 250) && this.placement.tap())
+      up(rr) {
+        const Lr = this.press;
+        (null === Lr || void 0 === Lr ? void 0 : Lr.id) === rr.id && (this.move(rr), this.end(), !Lr.moved && (Lr.mouse || rr.atMs - Lr.atMs <= 250) && this.placement.tap())
       }
-      cancel(ee) {
-        var Me;
-        (null === (Me = this.press) || void 0 === Me ? void 0 : Me.id) === ee && this.end()
+      cancel(rr) {
+        var Lr;
+        (null === (Lr = this.press) || void 0 === Lr ? void 0 : Lr.id) === rr && this.end()
       }
-      leave(ee) {
+      leave(rr) {
         let {
-          id: Me,
-          mouse: Pe
-        } = ee;
-        Pe && this.placement.endHover(), this.cancel(Me)
+          id: Lr,
+          mouse: tr
+        } = rr;
+        tr && this.placement.endHover(), this.cancel(Lr)
       }
       end() {
         this.press.mouse || this.placement.endDrag(), this.press = null
       }
     }
-    const tM = "PlotsPlacementLayer";
+    const UL = "PlotsPlacementLayer";
 
-    function eP(ee) {
+    function rt(rr) {
       let {
-        placement: Me
-      } = ee;
-      return null === (0, Fe.i)(qM, Me.getView()) ? null : (0, Ge.jsx)(MP, {
-        placement: Me
+        placement: Lr
+      } = rr;
+      return null === (0, kr.g)(ML, Lr.getView()) ? null : (0, Tr.jsx)(Lt, {
+        placement: Lr
       })
     }
 
-    function MP(ee) {
+    function Lt(rr) {
       let {
-        placement: Me
-      } = ee;
-      (0, sM.b)(!0, !0, tM);
-      const Pe = (0, Ee.useMemo)((() => new hM(Me)), [Me]);
-      return (0, Ge.jsx)("div", {
+        placement: Lr
+      } = rr;
+      (0, VL.d)(!0, !0, UL);
+      const tr = (0, Kr.useMemo)((() => new zL(Lr)), [Lr]);
+      return (0, Tr.jsx)("div", {
         className: "PlotsPlacementLayer",
-        onPointerDown: ee => {
-          "mouse" === ee.pointerType && 0 !== ee.button || !Pe.down(PP(ee)) || ee.currentTarget.setPointerCapture(ee.pointerId)
+        onPointerDown: rr => {
+          "mouse" === rr.pointerType && 0 !== rr.button || !tr.down(tt(rr)) || rr.currentTarget.setPointerCapture(rr.pointerId)
         },
-        onPointerMove: ee => {
-          Pe.move(PP(ee))
+        onPointerMove: rr => {
+          tr.move(tt(rr))
         },
-        onPointerUp: ee => {
-          Pe.up(PP(ee))
+        onPointerUp: rr => {
+          tr.up(tt(rr))
         },
-        onPointerCancel: ee => {
-          Pe.cancel(ee.pointerId)
+        onPointerCancel: rr => {
+          tr.cancel(rr.pointerId)
         },
-        onLostPointerCapture: ee => {
-          Pe.cancel(ee.pointerId)
+        onLostPointerCapture: rr => {
+          tr.cancel(rr.pointerId)
         },
-        onPointerLeave: ee => {
-          Pe.leave(PP(ee))
+        onPointerLeave: rr => {
+          tr.leave(tt(rr))
         },
         "aria-hidden": !0
       })
     }
 
-    function PP(ee) {
+    function tt(rr) {
       const {
-        left: Me,
-        top: Pe,
-        width: Be,
-        height: fe
-      } = ee.currentTarget.getBoundingClientRect();
+        left: Lr,
+        top: tr,
+        width: pr,
+        height: sr
+      } = rr.currentTarget.getBoundingClientRect();
       return {
-        id: ee.pointerId,
-        mouse: "mouse" === ee.pointerType,
-        x: ee.clientX,
-        y: ee.clientY,
-        ndcX: (ee.clientX - Me) / Be * 2 - 1,
-        ndcY: 1 - (ee.clientY - Pe) / fe * 2,
-        atMs: ee.timeStamp
+        id: rr.pointerId,
+        mouse: "mouse" === rr.pointerType,
+        x: rr.clientX,
+        y: rr.clientY,
+        ndcX: (rr.clientX - Lr) / pr * 2 - 1,
+        ndcY: 1 - (rr.clientY - tr) / sr * 2,
+        atMs: rr.timeStamp
       }
     }
 
-    function BP() {
-      return (0, OM.s)().some((ee => ee !== OM.d && ee !== tM))
+    function pt() {
+      return (0, eL.p)().some((rr => rr !== eL.d && rr !== UL))
     }
-    const fP = 2500;
+    const st = 2500;
 
-    function EP(ee) {
+    function Kt(rr) {
       let {
-        hud: Me,
-        guide: Pe,
-        tracker: Be,
-        placement: fe,
-        children: Ne
-      } = ee;
+        hud: Lr,
+        guide: tr,
+        tracker: pr,
+        placement: sr,
+        children: Cr
+      } = rr;
       const {
-        t: Ke
-      } = (0, Ue.A)(), {
-        isTouchScreen: ke
-      } = (0, Qe.o)(["isTouchScreen"]), ie = (0, Fe.i)(PM, Me.getGuide()), de = (0, Fe.i)(MM, Me.getPlot()), me = (0, Fe.i)(se, Be.get()), Oe = function(ee) {
+        t: Nr
+      } = (0, Rr.z)(), {
+        isTouchScreen: yr
+      } = (0, br.q)(["isTouchScreen"]), qr = (0, kr.g)(tL, Lr.getGuide()), Br = (0, kr.g)(LL, Lr.getPlot()), ar = (0, kr.g)(Vr, pr.get()), er = function(rr) {
         const {
-          openInGameMenuName: Me,
-          openEverythingMenuName: Pe,
-          loadingOverlayVisible: Be
-        } = (0, Qe.o)(["openInGameMenuName", "openEverythingMenuName", "loadingOverlayVisible"]), fe = (0, RM.e)(), [Ne, ge] = (0, Ee.useState)(BP);
-        (0, Ee.useEffect)((() => {
-          const ee = () => {
-            ge(BP())
+          openInGameMenuName: Lr,
+          openEverythingMenuName: tr,
+          loadingOverlayVisible: pr
+        } = (0, br.q)(["openInGameMenuName", "openEverythingMenuName", "loadingOverlayVisible"]), sr = (0, ZL.d)(), [Cr, Sr] = (0, Kr.useState)(pt);
+        (0, Kr.useEffect)((() => {
+          const rr = () => {
+            Sr(pt())
           };
-          ee();
-          const Me = (0, OM.o)(ee),
-            Pe = (0, OM.k)(ee);
+          rr();
+          const Lr = (0, eL.n)(rr),
+            tr = (0, eL.k)(rr);
           return () => {
-            Me(), Pe()
+            Lr(), tr()
           }
         }), []);
-        const Ue = (0, Fe.i)(qM, ee.getView()),
-          Ke = "clientGame" === Me;
+        const Rr = (0, kr.g)(ML, rr.getView()),
+          Nr = "clientGame" === Lr;
         return {
-          hudHidden: fe || Be,
-          journalOpen: Ke,
-          covered: Ne || null !== Pe || null !== Me && !Ke,
-          placing: null === Ue ? null : Ue.settled ? "placeBuild" : "placeSpot"
+          hudHidden: sr || pr,
+          journalOpen: Nr,
+          covered: Cr || null !== tr || null !== Lr && !Nr,
+          placing: null === Rr ? null : Rr.settled ? "placeBuild" : "placeSpot"
         }
-      }(fe), Re = function(ee, Me, Pe) {
-        return "none" === ee[0] || Pe.hudHidden || Pe.journalOpen || Pe.covered ? null : null !== Pe.placing ? Pe.placing : null !== Me ? "build" : "choose" === ee[1] ? "openJournal" : null
-      }(ie, null === me ? null : me.id, Oe), ue = function() {
-        const [ee, Me] = (0, Ee.useState)(null), [Pe, Be] = (0, Ee.useState)(!1);
-        return (0, Fe.h)(BM, (() => {
-          Me(performance.now())
-        })), (0, Ee.useEffect)((() => {
-          if (null === ee) return;
-          const Me = window.setTimeout((() => {
-              Be(!0)
-            }), fP),
-            Pe = window.setTimeout((() => {
-              Be(!1)
+      }(sr), Zr = function(rr, Lr, tr) {
+        return "none" === rr[0] || tr.hudHidden || tr.journalOpen || tr.covered ? null : null !== tr.placing ? tr.placing : null !== Lr ? "build" : "choose" === rr[1] ? "openJournal" : null
+      }(qr, null === ar ? null : ar.id, er), vr = function() {
+        const [rr, Lr] = (0, Kr.useState)(null), [tr, pr] = (0, Kr.useState)(!1);
+        return (0, kr.d)(pL, (() => {
+          Lr(performance.now())
+        })), (0, Kr.useEffect)((() => {
+          if (null === rr) return;
+          const Lr = window.setTimeout((() => {
+              pr(!0)
+            }), st),
+            tr = window.setTimeout((() => {
+              pr(!1)
             }), 7500);
           return () => {
-            window.clearTimeout(Me), window.clearTimeout(Pe)
+            window.clearTimeout(Lr), window.clearTimeout(tr)
           }
-        }), [ee]), Pe
-      }() && !Oe.hudHidden && !Oe.covered && !Oe.journalOpen && null === Oe.placing, [Ze, Se] = (0, Ee.useState)(!1);
-      (0, Ee.useEffect)((() => {
-        Oe.journalOpen && Se(!0)
-      }), [Oe.journalOpen]);
-      const [re, De] = (0, Ee.useState)(null), [be, ve] = (0, Ee.useState)(null), [ne, Ae] = (0, Ee.useState)(null), ae = (0, Ee.useMemo)((() => ({
-        hint: Re,
-        journalRef: De,
-        placementCardRef: ve,
-        buildRef: Ae
-      })), [Re]), oe = "plot" === de[0] && "own" === de[5], we = ke && !Ze && oe ? {
-        onSkip: Pe.skip
+        }), [rr]), tr
+      }() && !er.hudHidden && !er.covered && !er.journalOpen && null === er.placing, [wr, xr] = (0, Kr.useState)(!1);
+      (0, Kr.useEffect)((() => {
+        er.journalOpen && xr(!0)
+      }), [er.journalOpen]);
+      const [jr, cr] = (0, Kr.useState)(null), [lr, fr] = (0, Kr.useState)(null), [ur, Hr] = (0, Kr.useState)(null), Er = (0, Kr.useMemo)((() => ({
+        hint: Zr,
+        journalRef: cr,
+        placementCardRef: fr,
+        buildRef: Hr
+      })), [Zr]), Yr = "plot" === Br[0] && "own" === Br[5], Fr = yr && !wr && Yr ? {
+        onSkip: tr.skip
       } : null;
-      return (0, Ge.jsxs)(Ie.Provider, {
-        value: ae,
-        children: [Ne, "openJournal" === Re && null !== re && (0, Ge.jsx)(UM, {
-          target: re,
+      return (0, Tr.jsxs)(gr.Provider, {
+        value: Er,
+        children: [Cr, "openJournal" === Zr && null !== jr && (0, Tr.jsx)(RL, {
+          target: jr,
           placement: "left",
-          spotlight: we,
-          children: ke ? Ke("plotsGame:guideOpenJournal") : Ke("plotsGame:guideOpenJournalKeys", {
-            key: (0, ge.m)(Ve)
+          spotlight: Fr,
+          children: yr ? Nr("plotsGame:guideOpenJournal") : Nr("plotsGame:guideOpenJournalKeys", {
+            key: (0, Sr.m)(Jr)
           })
-        }), "placeSpot" === Re && null !== be && (0, Ge.jsxs)(Ge.Fragment, {
-          children: [ke && (0, Ge.jsx)(mM, {}), (0, Ge.jsx)(UM, {
-            target: be,
+        }), "placeSpot" === Zr && null !== lr && (0, Tr.jsxs)(Tr.Fragment, {
+          children: [yr && (0, Tr.jsx)(aL, {}), (0, Tr.jsx)(RL, {
+            target: lr,
             placement: "top",
-            children: Ke(ke ? "plotsGame:guidePlaceSpotTouch" : "plotsGame:guidePlaceSpotMouse")
+            children: Nr(yr ? "plotsGame:guidePlaceSpotTouch" : "plotsGame:guidePlaceSpotMouse")
           })]
-        }), "placeBuild" === Re && null !== ne && null !== be && (0, Ge.jsx)(UM, {
-          target: ke ? ne : be,
+        }), "placeBuild" === Zr && null !== ur && null !== lr && (0, Tr.jsx)(RL, {
+          target: yr ? ur : lr,
           placement: "top",
-          children: Ke(ke ? "plotsGame:guidePlaceBuildTouch" : "plotsGame:guidePlaceBuildMouse")
-        }), "build" === Re && null !== me && (0, Ge.jsx)(iM, {
-          progress: me,
-          guide: Pe
-        }), ue && null !== re && (0, Ge.jsx)(UM, {
-          target: re,
+          children: Nr(yr ? "plotsGame:guidePlaceBuildTouch" : "plotsGame:guidePlaceBuildMouse")
+        }), "build" === Zr && null !== ar && (0, Tr.jsx)(qL, {
+          progress: ar,
+          guide: tr
+        }), vr && null !== jr && (0, Tr.jsx)(RL, {
+          target: jr,
           placement: "left",
-          children: Ke("plotsGame:guideMoreBuilds")
+          children: Nr("plotsGame:guideMoreBuilds")
         })]
       })
     }
-    var NP = Pe(41046),
-      QP = Pe(41053);
-    class FP {
-      constructor(ee, Me, Pe) {
-        this.api = ee, this.localPlayerId = Me, this.nextCell = Pe, this.hand = null, this.skip = () => {
+    var Ct = tr(40768),
+      bt = tr(40773);
+    class kt {
+      constructor(rr, Lr, tr) {
+        this.api = rr, this.localPlayerId = Lr, this.nextCell = tr, this.hand = null, this.skip = () => {
           this.api.sendCommand("plotsguide skip")
-        }, this.bindHand = ee => {
-          this.hand = ee
+        }, this.bindHand = rr => {
+          this.hand = rr
         }
       }
-      afterRender(ee) {
-        const Me = this.hand;
-        if (null === Me) return;
-        const Pe = this.nextCell.get();
-        if (null === Pe) return void(0, NP.g)(Me, !0);
-        const Be = (0, QP.d)(Me, ee, this.api.getPositionView(this.localPlayerId), Pe, 1, 40);
-        null !== Be && (0, NP.c)(Me, Math.round(100 * Be.x) / 100, Math.round(100 * Be.y) / 100)
+      afterRender(rr) {
+        const Lr = this.hand;
+        if (null === Lr) return;
+        const tr = this.nextCell.get();
+        if (null === tr) return void(0, Ct.c)(Lr, !0);
+        const pr = (0, bt.d)(Lr, rr, this.api.getPositionView(this.localPlayerId), tr, 1, 40);
+        null !== pr && (0, Ct.b)(Lr, Math.round(100 * pr.x) / 100, Math.round(100 * pr.y) / 100)
       }
     }
-    var gP = Pe(1702),
-      UP = Pe(5522),
-      KP = Pe(861);
-    const kP = {
-        farm_hut: Pe.p + "static/media/farm_hut.6896d8a2c96c4aa7f2fd.webp",
-        farm_house: Pe.p + "static/media/farm_house.cec7df65d0fe7e2bda7f.webp",
-        farm_barn: Pe.p + "static/media/farm_barn.be0d2b53d8dee46c2a20.webp",
-        rusticHome_tent: Pe.p + "static/media/rusticHome_tent.e0c857b94eb15660ffce.webp",
-        rusticHome_cabin: Pe.p + "static/media/rusticHome_cabin.d6d2030fc12c0f2f3bdd.webp",
-        rusticHome_house: Pe.p + "static/media/rusticHome_house.4e3af79cf97326dfd0f6.webp",
-        market_stand: Pe.p + "static/media/market_stand.945ed55a5fced389f3f2.webp",
-        market_stall: Pe.p + "static/media/market_stall.9a562807f9dff591618a.webp",
-        market_shop: Pe.p + "static/media/market_shop.190d8a0a0ea37a0db19e.webp",
-        castle_wall: Pe.p + "static/media/castle_wall.a836dd2c0361ad566caa.webp",
-        castle_gate: Pe.p + "static/media/castle_gate.84f01ebbd69b2fa991ce.webp",
-        castle_tower: Pe.p + "static/media/castle_tower.f93382e3a0eeb3089817.webp"
+    var St = tr(1678),
+      Rt = tr(5671),
+      Nt = tr(848);
+    const yt = {
+        farm_hut: tr.p + "static/media/farm_hut.6896d8a2c96c4aa7f2fd.webp",
+        farm_house: tr.p + "static/media/farm_house.cec7df65d0fe7e2bda7f.webp",
+        farm_barn: tr.p + "static/media/farm_barn.be0d2b53d8dee46c2a20.webp",
+        rusticHome_tent: tr.p + "static/media/rusticHome_tent.e0c857b94eb15660ffce.webp",
+        rusticHome_cabin: tr.p + "static/media/rusticHome_cabin.d6d2030fc12c0f2f3bdd.webp",
+        rusticHome_house: tr.p + "static/media/rusticHome_house.4e3af79cf97326dfd0f6.webp",
+        market_stand: tr.p + "static/media/market_stand.945ed55a5fced389f3f2.webp",
+        market_stall: tr.p + "static/media/market_stall.9a562807f9dff591618a.webp",
+        market_shop: tr.p + "static/media/market_shop.190d8a0a0ea37a0db19e.webp",
+        castle_wall: tr.p + "static/media/castle_wall.a836dd2c0361ad566caa.webp",
+        castle_gate: tr.p + "static/media/castle_gate.84f01ebbd69b2fa991ce.webp",
+        castle_tower: tr.p + "static/media/castle_tower.f93382e3a0eeb3089817.webp"
       },
-      iP = ["plotsGame:guideEffortQuick", "plotsGame:guideEffortMedium", "plotsGame:guideEffortBigger"],
-      dP = ["market_stand", "rusticHome_tent", "farm_hut"].map((ee => ({
-        id: ee,
-        blocks: je(ee, 0).cells.length
-      }))).sort(((ee, Me) => ee.blocks - Me.blocks)).map(((ee, Me) => ({
-        ...ee,
-        effortKey: iP[Me]
+      qt = ["plotsGame:guideEffortQuick", "plotsGame:guideEffortMedium", "plotsGame:guideEffortBigger"],
+      Bt = ["market_stand", "rusticHome_tent", "farm_hut"].map((rr => ({
+        id: rr,
+        blocks: Qr(rr, 0).cells.length
+      }))).sort(((rr, Lr) => rr.blocks - Lr.blocks)).map(((rr, Lr) => ({
+        ...rr,
+        effortKey: qt[Lr]
       })));
 
-    function mP(ee) {
+    function et(rr) {
       let {
-        onBuild: Me
-      } = ee;
+        onBuild: Lr
+      } = rr;
       const {
-        t: Pe
-      } = (0, Ue.A)();
-      return (0, Ge.jsx)("div", {
+        t: tr
+      } = (0, Rr.z)();
+      return (0, Tr.jsx)("div", {
         className: "PlotsJournalBookPages PlotsGuideChooserCover",
-        children: (0, Ge.jsxs)("div", {
+        children: (0, Tr.jsxs)("div", {
           className: "PlotsGuideChooser",
-          children: [(0, Ge.jsx)("h3", {
+          children: [(0, Tr.jsx)("h3", {
             className: "PlotsGuideChooserTitle",
-            children: Pe("plotsGame:guidePickTitle")
-          }), (0, Ge.jsxs)("p", {
+            children: tr("plotsGame:guidePickTitle")
+          }), (0, Tr.jsxs)("p", {
             className: "PlotsGuideChooserNote",
-            children: [(0, Ge.jsx)("img", {
-              src: NM,
+            children: [(0, Tr.jsx)("img", {
+              src: CL,
               alt: "",
               draggable: !1
-            }), Pe("plotsGame:guidePickNote")]
-          }), (0, Ge.jsx)("div", {
+            }), tr("plotsGame:guidePickNote")]
+          }), (0, Tr.jsx)("div", {
             className: "PlotsGuideChooserStarters",
-            children: dP.map((ee => {
+            children: Bt.map((rr => {
               let {
-                id: Be,
-                blocks: fe,
-                effortKey: Ee
-              } = ee;
-              return (0, Ge.jsxs)("article", {
+                id: pr,
+                blocks: sr,
+                effortKey: Kr
+              } = rr;
+              return (0, Tr.jsxs)("article", {
                 className: "PlotsGuideStarter",
-                children: [(0, Ge.jsx)("button", {
+                children: [(0, Tr.jsx)("button", {
                   type: "button",
                   className: "PlotsGuideStarterSketch",
                   tabIndex: -1,
                   "aria-hidden": !0,
                   "data-pad-ignore": !0,
                   onClick: () => {
-                    Me(Be)
+                    Lr(pr)
                   },
-                  children: (0, Ge.jsx)("img", {
-                    src: kP[Be],
+                  children: (0, Tr.jsx)("img", {
+                    src: yt[pr],
                     alt: "",
                     draggable: !1
                   })
-                }), (0, Ge.jsxs)("div", {
+                }), (0, Tr.jsxs)("div", {
                   className: "PlotsGuideStarterInfo",
-                  children: [(0, Ge.jsxs)("span", {
+                  children: [(0, Tr.jsxs)("span", {
                     className: "PlotsGuideStarterText",
-                    children: [(0, Ge.jsx)("span", {
+                    children: [(0, Tr.jsx)("span", {
                       className: "PlotsGuideStarterName",
-                      children: Pe(Ae(Be).displayName.translationKey)
-                    }), (0, Ge.jsx)("span", {
+                      children: tr(Hr(pr).displayName.translationKey)
+                    }), (0, Tr.jsx)("span", {
                       className: "PlotsGuideStarterEffort",
-                      children: Pe(Ee)
-                    }), (0, Ge.jsx)("span", {
+                      children: tr(Kr)
+                    }), (0, Tr.jsx)("span", {
                       className: "PlotsGuideStarterBlocks",
-                      children: Pe("plotsGame:journalBlocks", {
-                        blocks: String(fe)
+                      children: tr("plotsGame:journalBlocks", {
+                        blocks: String(sr)
                       })
                     })]
-                  }), (0, Ge.jsx)(gP.o, {
+                  }), (0, Tr.jsx)(St.j, {
                     onClick: () => {
-                      Me(Be)
+                      Lr(pr)
                     },
-                    children: Pe("plotsGame:placementBuild")
+                    children: tr("plotsGame:placementBuild")
                   })]
                 })]
-              }, Be)
+              }, pr)
             }))
           })]
         })
       })
     }
 
-    function OP(ee) {
+    function Zt(rr) {
       let {
-        direction: Me,
-        disabled: Pe,
-        onTurn: Be
-      } = ee;
+        direction: Lr,
+        disabled: tr,
+        onTurn: pr
+      } = rr;
       const {
-        t: fe
-      } = (0, Ue.A)();
-      return (0, Ge.jsx)("div", {
-        className: ke()("PlotsJournalArrow", Me),
-        children: (0, Ge.jsx)(gP.h, {
-          disabled: Pe,
-          ariaLabel: fe("Forward" === Me ? "plotsGame:journalNextPage" : "plotsGame:journalPreviousPage"),
+        t: sr
+      } = (0, Rr.z)();
+      return (0, Tr.jsx)("div", {
+        className: yr()("PlotsJournalArrow", Lr),
+        children: (0, Tr.jsx)(St.d, {
+          disabled: tr,
+          ariaLabel: sr("Forward" === Lr ? "plotsGame:journalNextPage" : "plotsGame:journalPreviousPage"),
           onClick: () => {
-            Be(Me)
+            pr(Lr)
           },
-          children: (0, Ge.jsx)(Oe.c, {
+          children: (0, Tr.jsx)(er.d, {
             name: "angle-up"
           })
         })
       })
     }
-    const RP = {
+    const vt = {
       small: "plotsGame:journalTierSmall",
       medium: "plotsGame:journalTierMedium",
       large: "plotsGame:journalTierLarge"
     };
 
-    function uP(ee) {
+    function wt(rr) {
       let {
-        page: Me,
-        building: Pe,
-        onBuild: Be,
-        onPutAway: fe
-      } = ee;
+        page: Lr,
+        building: tr,
+        onBuild: pr,
+        onPutAway: sr
+      } = rr;
       const {
-        t: Ee
-      } = (0, Ue.A)(), {
-        displayName: Ne,
-        tier: Qe
-      } = Ae(Me.id), Fe = je(Me.id, 0).cells.length, ge = "locked" === Me.state, Ke = Pe ? gP.h : gP.o;
-      return (0, Ge.jsxs)("article", {
-        className: ke()("PlotsJournalPage", {
-          Locked: ge
+        t: Kr
+      } = (0, Rr.z)(), {
+        displayName: Cr,
+        tier: br
+      } = Hr(Lr.id), kr = Qr(Lr.id, 0).cells.length, Sr = "locked" === Lr.state, Nr = tr ? St.d : St.j;
+      return (0, Tr.jsxs)("article", {
+        className: yr()("PlotsJournalPage", {
+          Locked: Sr
         }),
-        children: [(0, Ge.jsx)("h3", {
+        children: [(0, Tr.jsx)("h3", {
           className: "PlotsJournalPageName",
-          children: Ee(Ne.translationKey)
-        }), (0, Ge.jsxs)("div", {
+          children: Kr(Cr.translationKey)
+        }), (0, Tr.jsxs)("div", {
           className: "PlotsJournalPageMeta",
-          children: [Ee(RP[Qe]), " \xb7 ", Ee("plotsGame:journalBlocks", {
-            blocks: String(Fe)
+          children: [Kr(vt[br]), " \xb7 ", Kr("plotsGame:journalBlocks", {
+            blocks: String(kr)
           })]
-        }), (0, Ge.jsxs)("div", {
+        }), (0, Tr.jsxs)("div", {
           className: "PlotsJournalSketch",
-          children: [ne.map((ee => (0, Ge.jsx)("img", {
-            className: ke()({
-              Shown: ee === Me.id
+          children: [ur.map((rr => (0, Tr.jsx)("img", {
+            className: yr()({
+              Shown: rr === Lr.id
             }),
-            src: kP[ee],
+            src: yt[rr],
             alt: "",
             draggable: !1
-          }, ee))), "completed" === Me.state && (0, Ge.jsx)("span", {
+          }, rr))), "completed" === Lr.state && (0, Tr.jsx)("span", {
             className: "PlotsJournalStamp",
-            children: Ee("plotsGame:journalBuilt")
-          }), ge && (0, Ge.jsx)("span", {
+            children: Kr("plotsGame:journalBuilt")
+          }), Sr && (0, Tr.jsx)("span", {
             className: "PlotsJournalLock",
-            children: (0, Ge.jsx)(Oe.c, {
+            children: (0, Tr.jsx)(er.d, {
               name: "lock"
             })
           })]
-        }), null !== Me.note && (0, Ge.jsx)("p", {
+        }), null !== Lr.note && (0, Tr.jsx)("p", {
           className: "PlotsJournalNote",
-          children: Ee(Me.note)
-        }), (0, Ge.jsxs)("div", {
+          children: Kr(Lr.note)
+        }), (0, Tr.jsxs)("div", {
           className: "PlotsJournalPageAction",
-          children: ["locked" === Me.state && (0, Ge.jsx)("p", {
+          children: ["locked" === Lr.state && (0, Tr.jsx)("p", {
             className: "PlotsJournalHint",
-            children: Ee("plotsGame:journalLocked", {
-              name: Ee(Ae(Me.unlockedBy).displayName.translationKey)
+            children: Kr("plotsGame:journalLocked", {
+              name: Kr(Hr(Lr.unlockedBy).displayName.translationKey)
             })
-          }), Me.active && (0, Ge.jsxs)(Ge.Fragment, {
-            children: [(0, Ge.jsx)("p", {
+          }), Lr.active && (0, Tr.jsxs)(Tr.Fragment, {
+            children: [(0, Tr.jsx)("p", {
               className: "PlotsJournalHint Building",
-              children: Ee("plotsGame:journalBuilding")
-            }), (0, Ge.jsx)(gP.k, {
-              onClick: fe,
-              children: Ee("plotsGame:journalPutAway")
+              children: Kr("plotsGame:journalBuilding")
+            }), (0, Tr.jsx)(St.e, {
+              onClick: sr,
+              children: Kr("plotsGame:journalPutAway")
             })]
-          }), !ge && !Me.active && (0, Ge.jsx)(Ke, {
+          }), !Sr && !Lr.active && (0, Tr.jsx)(Nr, {
             onClick: () => {
-              Be(Me.id)
+              pr(Lr.id)
             },
-            children: Ee("plotsGame:placementBuild")
+            children: Kr("plotsGame:placementBuild")
           })]
         })]
       })
     }
 
-    function ZP(ee) {
+    function xt(rr) {
       let {
-        className: Me,
-        page: Pe,
-        hidden: Be,
-        building: fe,
-        journal: Ee
-      } = ee;
-      return (0, Ge.jsxs)("div", {
-        ref: ee => {
-          null !== ee && (ee.inert = Be)
+        className: Lr,
+        page: tr,
+        hidden: pr,
+        building: sr,
+        journal: Kr
+      } = rr;
+      return (0, Tr.jsxs)("div", {
+        ref: rr => {
+          null !== rr && (rr.inert = pr)
         },
-        className: ke()("PlotsJournalSide", Me),
-        children: [void 0 !== Pe && (0, Ge.jsx)(uP, {
-          page: Pe,
-          building: fe,
-          onBuild: Ee.build,
-          onPutAway: Ee.putAway
-        }), void 0 === Pe && (0, Ge.jsx)("div", {
+        className: yr()("PlotsJournalSide", Lr),
+        children: [void 0 !== tr && (0, Tr.jsx)(wt, {
+          page: tr,
+          building: sr,
+          onBuild: Kr.build,
+          onPutAway: Kr.putAway
+        }), void 0 === tr && (0, Tr.jsx)("div", {
           className: "PlotsJournalPage"
         })]
       })
     }
-    var SP = Pe(2239);
+    var jt = tr(2203);
 
-    function rP(ee) {
-      return Math.cos((0, SP.l)(ee))
+    function gt(rr) {
+      return Math.cos((0, jt.n)(rr))
     }
 
-    function IP(ee) {
-      return (0, SP.F)(Math.acos(DM.b.clamp(ee, -1, 1)))
+    function ct(rr) {
+      return (0, jt.B)(Math.acos(cL.d.clamp(rr, -1, 1)))
     }
 
-    function DP(ee, Me, Pe, Be, fe) {
-      const Ee = Math.abs(Me - ee),
-        Ne = (0, SP.F)(fe / (Pe * Math.abs(Math.sin((0, SP.l)(ee))))),
-        Qe = 450 * Math.min(1, Ee / Be),
-        Fe = Ne > 0 ? 3 * Ee / Ne : 1 / 0;
-      return Math.round(Math.max(120, Math.min(Qe, Fe)))
+    function lt(rr, Lr, tr, pr, sr) {
+      const Kr = Math.abs(Lr - rr),
+        Cr = (0, jt.B)(sr / (tr * Math.abs(Math.sin((0, jt.n)(rr))))),
+        br = 450 * Math.min(1, Kr / pr),
+        kr = Cr > 0 ? 3 * Kr / Cr : 1 / 0;
+      return Math.round(Math.max(120, Math.min(br, kr)))
     }
-    class bP {
+    class ft {
       constructor() {
         this.samples = []
       }
-      add(ee, Me) {
+      add(rr, Lr) {
         for (this.samples.push({
-            x: ee,
-            at: Me
-          }); Me - this.samples[0].at > 100;) this.samples.shift()
+            x: rr,
+            at: Lr
+          }); Lr - this.samples[0].at > 100;) this.samples.shift()
       }
       get() {
-        const ee = this.samples[0],
-          Me = this.samples[this.samples.length - 1];
-        return Me.at > ee.at ? (Me.x - ee.x) / (Me.at - ee.at) : 0
+        const rr = this.samples[0],
+          Lr = this.samples[this.samples.length - 1];
+        return Lr.at > rr.at ? (Lr.x - rr.x) / (Lr.at - rr.at) : 0
       }
     }
-    var vP = Pe(4545);
+    var ut = tr(4648);
 
-    function nP(ee) {
-      return IP(new DOMMatrixReadOnly(getComputedStyle(ee).transform).m11)
+    function Ht(rr) {
+      return ct(new DOMMatrixReadOnly(getComputedStyle(rr).transform).m11)
     }
 
-    function AP(ee, Me) {
-      ee.style.transform = `rotateY(${-Me}deg)`, ee.classList.add("Turning")
+    function Et(rr, Lr) {
+      rr.style.transform = `rotateY(${-Lr}deg)`, rr.classList.add("Turning")
     }
 
-    function aP(ee, Me, Pe) {
-      const [Be, fe] = (0, Ee.useState)(Pe), Ne = (0, Ee.useRef)(null), Qe = (0, Ee.useRef)(null), Fe = (0, Ee.useRef)({
+    function Yt(rr, Lr, tr) {
+      const [pr, sr] = (0, Kr.useState)(tr), Cr = (0, Kr.useRef)(null), br = (0, Kr.useRef)(null), kr = (0, Kr.useRef)({
         Forward: null,
         Back: null
-      }), ge = Me ? 2 : 1, Ue = Me ? 180 : 90, Ke = Be - Be % ge, ke = Ke > 0, ie = Ke + ge < ee, de = (0, Ee.useCallback)((() => {
-        const ee = Qe.current;
-        return null === ee ? Ke : (Qe.current = null, ee.animation.cancel(), (Me = Fe.current[ee.direction]).style.transform = "", Me.classList.remove("Turning"), null === ee.next ? Ke : (fe(ee.next), ee.next));
-        var Me
-      }), [Ke]), me = (0, Ee.useCallback)(((ee, Me, Pe, Be) => {
-        const fe = Fe.current[ee],
-          Ee = nP(fe),
-          Ne = Me === ("Forward" === ee) ? Ue : 0;
-        AP(fe, Ne);
-        const Ke = fe.animate([{
-          transform: `rotateY(${-Ee}deg)`
+      }), Sr = Lr ? 2 : 1, Rr = Lr ? 180 : 90, Nr = pr - pr % Sr, yr = Nr > 0, qr = Nr + Sr < rr, Br = (0, Kr.useCallback)((() => {
+        const rr = br.current;
+        return null === rr ? Nr : (br.current = null, rr.animation.cancel(), (Lr = kr.current[rr.direction]).style.transform = "", Lr.classList.remove("Turning"), null === rr.next ? Nr : (sr(rr.next), rr.next));
+        var Lr
+      }), [Nr]), ar = (0, Kr.useCallback)(((rr, Lr, tr, pr) => {
+        const sr = kr.current[rr],
+          Kr = Ht(sr),
+          Cr = Lr === ("Forward" === rr) ? Rr : 0;
+        Et(sr, Cr);
+        const Nr = sr.animate([{
+          transform: `rotateY(${-Kr}deg)`
         }, {
-          transform: `rotateY(${-Ne}deg)`
+          transform: `rotateY(${-Cr}deg)`
         }], {
-          duration: (0, vP.d)() ? 0 : DP(Ee, Ne, fe.offsetWidth, Ue, Ne > Ee ? -Pe : Pe),
+          duration: (0, ut.e)() ? 0 : lt(Kr, Cr, sr.offsetWidth, Rr, Cr > Kr ? -tr : tr),
           easing: "cubic-bezier(0.25, 0.75, 0.5, 1)"
         });
-        Qe.current = {
-          direction: ee,
-          animation: Ke,
-          next: Me ? Be + ("Forward" === ee ? ge : -ge) : null
-        }, Ke.onfinish = () => {
-          var ee;
-          (null === (ee = Qe.current) || void 0 === ee ? void 0 : ee.animation) === Ke && de()
+        br.current = {
+          direction: rr,
+          animation: Nr,
+          next: Lr ? pr + ("Forward" === rr ? Sr : -Sr) : null
+        }, Nr.onfinish = () => {
+          var rr;
+          (null === (rr = br.current) || void 0 === rr ? void 0 : rr.animation) === Nr && Br()
         }
-      }), [ge, Ue, de]), Oe = (0, Ee.useCallback)((Me => {
-        if (null !== Ne.current) return;
-        const Pe = de();
-        ("Forward" === Me ? Pe + ge < ee : Pe > 0) && me(Me, !0, 0, Pe)
-      }), [de, me, ge, ee]);
-      (0, Ee.useEffect)((() => () => {
-        var ee;
-        null === (ee = Qe.current) || void 0 === ee || ee.animation.cancel()
-      }), []), (0, Ee.useEffect)((() => {
-        const ee = ee => {
-          var Me;
-          ee.pointerId !== (null === (Me = Ne.current) || void 0 === Me ? void 0 : Me.pointerId) || Ne.current.following || (Ne.current = null)
+      }), [Sr, Rr, Br]), er = (0, Kr.useCallback)((Lr => {
+        if (null !== Cr.current) return;
+        const tr = Br();
+        ("Forward" === Lr ? tr + Sr < rr : tr > 0) && ar(Lr, !0, 0, tr)
+      }), [Br, ar, Sr, rr]);
+      (0, Kr.useEffect)((() => () => {
+        var rr;
+        null === (rr = br.current) || void 0 === rr || rr.animation.cancel()
+      }), []), (0, Kr.useEffect)((() => {
+        const rr = rr => {
+          var Lr;
+          rr.pointerId !== (null === (Lr = Cr.current) || void 0 === Lr ? void 0 : Lr.pointerId) || Cr.current.following || (Cr.current = null)
         };
-        return window.addEventListener("pointerup", ee), () => {
-          window.removeEventListener("pointerup", ee)
+        return window.addEventListener("pointerup", rr), () => {
+          window.removeEventListener("pointerup", rr)
         }
       }), []);
-      const Re = (ee, Me, Pe) => {
-          const Be = function(ee, Me, Pe, Be) {
-            return (ee < 0 ? Pe : Be) ? DM.b.clampAbs(ee, Me) : Math.sign(ee) * Me * (1 - 1 / (.55 * Math.abs(ee) / Me + 1))
-          }(ee.base + Pe, ge * ee.width, ie, ke);
-          return "Forward" === Me ? Math.min(Be, 0) : Math.max(Be, 0)
+      const Zr = (rr, Lr, tr) => {
+          const pr = function(rr, Lr, tr, pr) {
+            return (rr < 0 ? tr : pr) ? cL.d.clampAbs(rr, Lr) : Math.sign(rr) * Lr * (1 - 1 / (.55 * Math.abs(rr) / Lr + 1))
+          }(rr.base + tr, Sr * rr.width, qr, yr);
+          return "Forward" === Lr ? Math.min(pr, 0) : Math.max(pr, 0)
         },
-        ue = (ee, Me) => {
-          const Pe = Ne.current;
-          if (Ne.current = null, null === Pe.direction) return;
-          Pe.speed.add(ee, Me);
-          const Be = Pe.speed.get(),
-            fe = Re(Pe, Pe.direction, ee - Pe.x);
-          me(Pe.direction, null !== function(ee, Me, Pe, Be, fe) {
-            if (Math.abs(Me) >= .3 ? Math.sign(Me) !== Math.sign(ee) : Math.abs(ee) < .5 * Pe) return null;
-            const Ee = ee < 0 ? "Forward" : "Back";
-            return ("Forward" === Ee ? Be : fe) ? Ee : null
-          }(fe, Be, ge * Pe.width, ie, ke), Be, Ke)
+        vr = (rr, Lr) => {
+          const tr = Cr.current;
+          if (Cr.current = null, null === tr.direction) return;
+          tr.speed.add(rr, Lr);
+          const pr = tr.speed.get(),
+            sr = Zr(tr, tr.direction, rr - tr.x);
+          ar(tr.direction, null !== function(rr, Lr, tr, pr, sr) {
+            if (Math.abs(Lr) >= .3 ? Math.sign(Lr) !== Math.sign(rr) : Math.abs(rr) < .5 * tr) return null;
+            const Kr = rr < 0 ? "Forward" : "Back";
+            return ("Forward" === Kr ? pr : sr) ? Kr : null
+          }(sr, pr, Sr * tr.width, qr, yr), pr, Nr)
         },
-        Ze = {
-          onPointerDown: ee => {
-            var Me;
-            if (!ee.isPrimary || 0 !== ee.button || null !== Qe.current && null !== ee.target.closest("button")) return;
-            const Pe = new bP;
-            Pe.add(ee.clientX, ee.timeStamp);
-            const Be = Fe.current.Forward.offsetWidth,
-              fe = Qe.current;
-            Qe.current = null;
-            let Ee = 0;
-            if (null !== fe) {
-              const Me = Fe.current[fe.direction],
-                Pe = nP(Me);
-              fe.animation.cancel(), AP(Me, Pe), Ee = function(ee, Me, Pe, Be) {
-                return (ee < 0 ? Pe : Be) ? ee : Math.sign(ee) * Me * (1 / (1 - Math.min(Math.abs(ee) / Me, .99)) - 1) / .55
-              }(function(ee, Me, Pe, Be) {
-                return Pe * (rP(Me) - rP("Forward" === ee ? 0 : Be))
-              }(fe.direction, Pe, Be, Ue), ge * Be, ie, ke), ee.currentTarget.setPointerCapture(ee.pointerId)
+        wr = {
+          onPointerDown: rr => {
+            var Lr;
+            if (!rr.isPrimary || 0 !== rr.button || null !== br.current && null !== rr.target.closest("button")) return;
+            const tr = new ft;
+            tr.add(rr.clientX, rr.timeStamp);
+            const pr = kr.current.Forward.offsetWidth,
+              sr = br.current;
+            br.current = null;
+            let Kr = 0;
+            if (null !== sr) {
+              const Lr = kr.current[sr.direction],
+                tr = Ht(Lr);
+              sr.animation.cancel(), Et(Lr, tr), Kr = function(rr, Lr, tr, pr) {
+                return (rr < 0 ? tr : pr) ? rr : Math.sign(rr) * Lr * (1 / (1 - Math.min(Math.abs(rr) / Lr, .99)) - 1) / .55
+              }(function(rr, Lr, tr, pr) {
+                return tr * (gt(Lr) - gt("Forward" === rr ? 0 : pr))
+              }(sr.direction, tr, pr, Rr), Sr * pr, qr, yr), rr.currentTarget.setPointerCapture(rr.pointerId)
             }
-            Ne.current = {
-              pointerId: ee.pointerId,
-              x: ee.clientX,
-              y: ee.clientY,
-              base: Ee,
-              width: Be,
-              following: null !== fe,
-              direction: null !== (Me = null === fe || void 0 === fe ? void 0 : fe.direction) && void 0 !== Me ? Me : null,
-              speed: Pe
+            Cr.current = {
+              pointerId: rr.pointerId,
+              x: rr.clientX,
+              y: rr.clientY,
+              base: Kr,
+              width: pr,
+              following: null !== sr,
+              direction: null !== (Lr = null === sr || void 0 === sr ? void 0 : sr.direction) && void 0 !== Lr ? Lr : null,
+              speed: tr
             }
           },
-          onPointerMove: ee => {
-            const Me = Ne.current;
-            if (null === Me || ee.pointerId !== Me.pointerId) return;
-            if (0 === ee.buttons) return void ue(ee.clientX, ee.timeStamp);
-            const Pe = ee.clientX - Me.x;
-            !Me.following && function(ee, Me) {
-              return Math.abs(ee) > 8 && Math.abs(ee) > Math.abs(Me)
-            }(Pe, ee.clientY - Me.y) && (Me.following = !0, Me.direction = Pe < 0 ? "Forward" : "Back", ee.currentTarget.setPointerCapture(ee.pointerId)), null !== Me.direction && (Me.speed.add(ee.clientX, ee.timeStamp), AP(Fe.current[Me.direction], function(ee, Me, Pe, Be) {
-              const fe = Pe * rP("Forward" === ee ? 0 : Be) + Me;
-              return DM.b.clamp(IP(fe / Pe), 0, Be)
-            }(Me.direction, Re(Me, Me.direction, Pe), Me.width, Ue)))
+          onPointerMove: rr => {
+            const Lr = Cr.current;
+            if (null === Lr || rr.pointerId !== Lr.pointerId) return;
+            if (0 === rr.buttons) return void vr(rr.clientX, rr.timeStamp);
+            const tr = rr.clientX - Lr.x;
+            !Lr.following && function(rr, Lr) {
+              return Math.abs(rr) > 8 && Math.abs(rr) > Math.abs(Lr)
+            }(tr, rr.clientY - Lr.y) && (Lr.following = !0, Lr.direction = tr < 0 ? "Forward" : "Back", rr.currentTarget.setPointerCapture(rr.pointerId)), null !== Lr.direction && (Lr.speed.add(rr.clientX, rr.timeStamp), Et(kr.current[Lr.direction], function(rr, Lr, tr, pr) {
+              const sr = tr * gt("Forward" === rr ? 0 : pr) + Lr;
+              return cL.d.clamp(ct(sr / tr), 0, pr)
+            }(Lr.direction, Zr(Lr, Lr.direction, tr), Lr.width, Rr)))
           },
-          onPointerUp: ee => {
-            var Me;
-            ee.pointerId === (null === (Me = Ne.current) || void 0 === Me ? void 0 : Me.pointerId) && ue(ee.clientX, ee.timeStamp)
+          onPointerUp: rr => {
+            var Lr;
+            rr.pointerId === (null === (Lr = Cr.current) || void 0 === Lr ? void 0 : Lr.pointerId) && vr(rr.clientX, rr.timeStamp)
           },
-          onPointerCancel: ee => {
-            const Me = Ne.current;
-            ee.pointerId === (null === Me || void 0 === Me ? void 0 : Me.pointerId) && (Ne.current = null, null !== Me.direction && me(Me.direction, !1, 0, Ke))
+          onPointerCancel: rr => {
+            const Lr = Cr.current;
+            rr.pointerId === (null === Lr || void 0 === Lr ? void 0 : Lr.pointerId) && (Cr.current = null, null !== Lr.direction && ar(Lr.direction, !1, 0, Nr))
           }
         };
       return {
-        first: Ke,
-        step: ge,
-        canGoBack: ke,
-        canGoForward: ie,
-        turnPage: Oe,
-        leaves: Fe,
-        pagesHandlers: Ze
+        first: Nr,
+        step: Sr,
+        canGoBack: yr,
+        canGoForward: qr,
+        turnPage: er,
+        leaves: kr,
+        pagesHandlers: wr
       }
     }
 
-    function oP(ee, Me) {
-      return ee > Me && ee >= 600
+    function Ft(rr, Lr) {
+      return rr > Lr && rr >= 600
     }
 
-    function wP(ee) {
+    function it(rr) {
       let {
-        journal: Me,
-        hud: Pe,
-        guide: Be
-      } = ee;
+        journal: Lr,
+        hud: tr,
+        guide: pr
+      } = rr;
       const {
-        t: fe
-      } = (0, Ue.A)(), Qe = (0, Fe.i)(Xe, Me.getPages()), ge = (0, Fe.i)(PM, Pe.getGuide()), Ke = Qe.find((ee => ee.active)), ie = (de = ge, me = void 0 === Ke ? null : Ke.id, "active" === de[0] && null === me);
-      var de, me;
-      const Oe = (0, KP.p)(oP),
+        t: sr
+      } = (0, Rr.z)(), br = (0, kr.g)(nr, Lr.getPages()), Sr = (0, kr.g)(tL, tr.getGuide()), Nr = br.find((rr => rr.active)), qr = (Br = Sr, ar = void 0 === Nr ? null : Nr.id, "active" === Br[0] && null === ar);
+      var Br, ar;
+      const er = (0, Nt.j)(Ft),
         {
-          first: Re,
-          step: ue,
-          canGoBack: re,
-          canGoForward: Ie,
-          turnPage: De,
-          leaves: be,
-          pagesHandlers: ve
-        } = aP(Qe.length, Oe, (() => function(ee) {
-          const Me = ee.findIndex((ee => ee.active));
-          return -1 !== Me ? Me : Math.max(0, ee.findIndex((ee => "open" === ee.state)))
-        }(Qe)));
-      (0, Ee.useEffect)((() => {
-        Me.onOpened()
-      }), [Me]), (0, Ze.e)((ee => !ie && ("ArrowLeft" === ee.code || "ArrowRight" === ee.code) && !(0, Se.isTypingInInput)()), (ee => {
-        ee.stopPropagation(), De("ArrowLeft" === ee.code ? "Back" : "Forward")
+          first: Zr,
+          step: vr,
+          canGoBack: jr,
+          canGoForward: gr,
+          turnPage: cr,
+          leaves: lr,
+          pagesHandlers: fr
+        } = Yt(br.length, er, (() => function(rr) {
+          const Lr = rr.findIndex((rr => rr.active));
+          return -1 !== Lr ? Lr : Math.max(0, rr.findIndex((rr => "open" === rr.state)))
+        }(br)));
+      (0, Kr.useEffect)((() => {
+        Lr.onOpened()
+      }), [Lr]), (0, wr.e)((rr => !qr && ("ArrowLeft" === rr.code || "ArrowRight" === rr.code) && !(0, xr.isTypingInInput)()), (rr => {
+        rr.stopPropagation(), cr("ArrowLeft" === rr.code ? "Back" : "Forward")
       }));
-      const ne = void 0 !== Ke,
-        Ae = (ee, Pe, Be) => (0, Ge.jsx)(ZP, {
-          className: ee,
-          page: Pe >= 0 && Pe < Qe.length ? Qe[Pe] : void 0,
-          hidden: Be,
-          building: ne,
-          journal: Me
+      const ur = void 0 !== Nr,
+        Hr = (rr, tr, pr) => (0, Tr.jsx)(xt, {
+          className: rr,
+          page: tr >= 0 && tr < br.length ? br[tr] : void 0,
+          hidden: pr,
+          building: ur,
+          journal: Lr
         });
-      return (0, Ge.jsx)(UP.c, {
-        close: Ne.r,
+      return (0, Tr.jsx)(Rt.d, {
+        close: Cr.l,
         togglePointerLock: !1,
         className: "PlotsJournalOverlay",
-        children: (0, Ge.jsxs)("section", {
-          className: ke()("PlotsJournal", {
-            Spread: Oe
+        children: (0, Tr.jsxs)("section", {
+          className: yr()("PlotsJournal", {
+            Spread: er
           }),
           role: "dialog",
           "aria-modal": "true",
-          "aria-label": fe("plotsGame:journalTitle"),
-          children: [(0, Ge.jsx)(gP.n, {
+          "aria-label": sr("plotsGame:journalTitle"),
+          children: [(0, Tr.jsx)(St.i, {
             className: "PlotsJournalClose",
-            onClick: Ne.r
-          }), "active" === ge[0] && (0, Ge.jsx)(gM, {
+            onClick: Cr.l
+          }), "active" === Sr[0] && (0, Tr.jsx)(SL, {
             className: "PlotsJournalGuideSkip",
-            onSkip: Be.skip
-          }), ie && (0, Ge.jsx)(mP, {
-            onBuild: Me.build
-          }), !ie && (0, Ge.jsx)(OP, {
+            onSkip: pr.skip
+          }), qr && (0, Tr.jsx)(et, {
+            onBuild: Lr.build
+          }), !qr && (0, Tr.jsx)(Zt, {
             direction: "Back",
-            disabled: !re,
-            onTurn: De
-          }), (0, Ge.jsx)("div", {
-            hidden: ie,
+            disabled: !jr,
+            onTurn: cr
+          }), (0, Tr.jsx)("div", {
+            hidden: qr,
             className: "PlotsJournalBookPages",
-            ...ve,
-            children: (0, Ge.jsxs)("div", {
+            ...fr,
+            children: (0, Tr.jsxs)("div", {
               className: "PlotsJournalSheet",
-              children: [Oe && Ae("Left", Re - 2, !0), Ae("Right", Re + 2 * ue - 1, !0), (0, Ge.jsxs)("div", {
-                ref: ee => {
-                  be.current.Back = ee
+              children: [er && Hr("Left", Zr - 2, !0), Hr("Right", Zr + 2 * vr - 1, !0), (0, Tr.jsxs)("div", {
+                ref: rr => {
+                  lr.current.Back = rr
                 },
                 className: "PlotsJournalLeaf Back",
-                children: [Ae("Recto", Re - 1, !0), Oe && Ae("Verso", Re, !1)]
-              }), (0, Ge.jsxs)("div", {
-                ref: ee => {
-                  be.current.Forward = ee
+                children: [Hr("Recto", Zr - 1, !0), er && Hr("Verso", Zr, !1)]
+              }), (0, Tr.jsxs)("div", {
+                ref: rr => {
+                  lr.current.Forward = rr
                 },
                 className: "PlotsJournalLeaf Forward",
-                children: [Ae("Recto", Re + ue - 1, !1), Oe && Ae("Verso", Re + ue, !0)]
+                children: [Hr("Recto", Zr + vr - 1, !1), er && Hr("Verso", Zr + vr, !0)]
               })]
             })
-          }), !ie && (0, Ge.jsx)(OP, {
+          }), !qr && (0, Tr.jsx)(Zt, {
             direction: "Forward",
-            disabled: !Ie,
-            onTurn: De
+            disabled: !gr,
+            onTurn: cr
           })]
         })
       })
     }
 
-    function JP(ee, Me, Pe, Be, fe) {
-      const Ee = Math.hypot(...Me.dir);
-      if (!Number.isFinite(Ee) || 0 === Ee) return -1;
+    function nt(rr, Lr, tr, pr, sr) {
+      const Kr = Math.hypot(...Lr.dir);
+      if (!Number.isFinite(Kr) || 0 === Kr) return -1;
       const {
-        from: Ne,
-        reach: Qe,
-        solid: Fe
-      } = Me, ge = [Me.dir[0] / Ee, Me.dir[1] / Ee, Me.dir[2] / Ee], Ue = null === Fe ? Qe : Math.min(Qe, function(ee, Me, Pe) {
-        const Be = XP(ee, Me, Pe);
-        if (Be !== 1 / 0) return Be;
-        return (Pe[0] + .5 - ee[0]) * Me[0] + (Pe[1] + .5 - ee[1]) * Me[1] + (Pe[2] + .5 - ee[2]) * Me[2]
-      }(Ne, ge, Fe) + .75);
-      let Ke = -1,
-        ke = 1 / 0,
-        ie = 1 / 0;
-      for (let de = 0; de < ee.length; de += 4) {
-        const Me = [ee[de], ee[de + 1], ee[de + 2]],
-          Ee = fe(de) ? Qe : Ue;
-        let Fe = -1,
-          me = XP(Ne, ge, Me);
-        if (me > Ee) {
-          const ee = [Me[0] + .5 - Ne[0], Me[1] + .5 - Ne[1], Me[2] + .5 - Ne[2]];
-          if (me = ee[0] * ge[0] + ee[1] * ge[1] + ee[2] * ge[2], me <= 0 || me > Ee) continue;
-          if (Fe = Math.hypot(ee[0] - me * ge[0], ee[1] - me * ge[1], ee[2] - me * ge[2]), Fe > .7 || !Be(de)) continue
-        }(Fe < ke || Fe === ke && me < ie) && Pe(de) && (Ke = de, ke = Fe, ie = me)
+        from: Cr,
+        reach: br,
+        solid: kr
+      } = Lr, Sr = [Lr.dir[0] / Kr, Lr.dir[1] / Kr, Lr.dir[2] / Kr], Rr = null === kr ? br : Math.min(br, function(rr, Lr, tr) {
+        const pr = Dt(rr, Lr, tr);
+        if (pr !== 1 / 0) return pr;
+        return (tr[0] + .5 - rr[0]) * Lr[0] + (tr[1] + .5 - rr[1]) * Lr[1] + (tr[2] + .5 - rr[2]) * Lr[2]
+      }(Cr, Sr, kr) + .75);
+      let Nr = -1,
+        yr = 1 / 0,
+        qr = 1 / 0;
+      for (let Br = 0; Br < rr.length; Br += 4) {
+        const Lr = [rr[Br], rr[Br + 1], rr[Br + 2]],
+          Kr = sr(Br) ? br : Rr;
+        let kr = -1,
+          ar = Dt(Cr, Sr, Lr);
+        if (ar > Kr) {
+          const rr = [Lr[0] + .5 - Cr[0], Lr[1] + .5 - Cr[1], Lr[2] + .5 - Cr[2]];
+          if (ar = rr[0] * Sr[0] + rr[1] * Sr[1] + rr[2] * Sr[2], ar <= 0 || ar > Kr) continue;
+          if (kr = Math.hypot(rr[0] - ar * Sr[0], rr[1] - ar * Sr[1], rr[2] - ar * Sr[2]), kr > .7 || !pr(Br)) continue
+        }(kr < yr || kr === yr && ar < qr) && tr(Br) && (Nr = Br, yr = kr, qr = ar)
       }
-      return Ke
+      return Nr
     }
 
-    function XP(ee, Me, Pe) {
-      let Be = 0,
-        fe = 1 / 0;
-      for (let Ee = 0; Ee < 3; Ee++) {
-        const Ne = Pe[Ee] - ee[Ee];
-        if (0 === Me[Ee]) {
-          if (Ne > 0 || Ne + 1 < 0) return 1 / 0;
+    function Dt(rr, Lr, tr) {
+      let pr = 0,
+        sr = 1 / 0;
+      for (let Kr = 0; Kr < 3; Kr++) {
+        const Cr = tr[Kr] - rr[Kr];
+        if (0 === Lr[Kr]) {
+          if (Cr > 0 || Cr + 1 < 0) return 1 / 0;
           continue
         }
-        const Qe = Ne / Me[Ee],
-          Fe = (Ne + 1) / Me[Ee];
-        Be = Math.max(Be, Math.min(Qe, Fe)), fe = Math.min(fe, Math.max(Qe, Fe))
+        const br = Cr / Lr[Kr],
+          kr = (Cr + 1) / Lr[Kr];
+        pr = Math.max(pr, Math.min(br, kr)), sr = Math.min(sr, Math.max(br, kr))
       }
-      return Be <= fe ? Be : 1 / 0
+      return pr <= sr ? pr : 1 / 0
     }
-    var lP = Pe(39381),
-      GP = Pe(40575),
-      VP = Pe(41082);
-    const yP = [1, 1, 1];
-    class LP {
-      constructor(ee) {
-        this.api = ee, this.meshes = null, this.shown = null
+    var Tt = tr(39074),
+      Jt = tr(40288),
+      Wt = tr(40800);
+    const Pt = [1, 1, 1];
+    class ot {
+      constructor(rr) {
+        this.api = rr, this.meshes = null, this.shown = null
       }
-      show(ee) {
-        if (!(0, lP.e)(ee, this.shown))
-          if (this.shown = null === ee ? null : [ee[0], ee[1], ee[2]], null !== this.meshes)
-            for (const Me of this.meshes) this.api.setGameMesh(Me, null === ee ? {
+      show(rr) {
+        if (!(0, Tt.i)(rr, this.shown))
+          if (this.shown = null === rr ? null : [rr[0], rr[1], rr[2]], null !== this.meshes)
+            for (const Lr of this.meshes) this.api.setGameMesh(Lr, null === rr ? {
               visible: !1
             } : {
-              anchor: ee,
+              anchor: rr,
               visible: !0
             });
-          else if (null !== ee) {
-          const Me = [GP.g, GP.g, GP.g, 0, 0, 0];
-          this.meshes = [this.build([Me], GP.h, ee), this.build((0, GP.e)(), GP.l, ee)]
+          else if (null !== rr) {
+          const Lr = [Jt.i, Jt.i, Jt.i, 0, 0, 0];
+          this.meshes = [this.build([Lr], Jt.m, rr), this.build((0, Jt.e)(), Jt.s, rr)]
         }
       }
       dispose() {
-        for (const Me of null !== (ee = this.meshes) && void 0 !== ee ? ee : []) {
-          var ee;
-          this.api.disposeGameMesh(Me)
+        for (const Lr of null !== (rr = this.meshes) && void 0 !== rr ? rr : []) {
+          var rr;
+          this.api.disposeGameMesh(Lr)
         }
         this.meshes = null, this.shown = null
       }
-      build(ee, Me, Pe) {
-        const Be = [],
-          fe = [];
-        for (const [Ee, Ne, Qe, Fe, ge, Ue] of ee)(0, VP.g)(Be, fe, [Fe + .5, ge + .5, Ue + .5], [Ee, Ne, Qe]);
+      build(rr, Lr, tr) {
+        const pr = [],
+          sr = [];
+        for (const [Kr, Cr, br, kr, Sr, Rr] of rr)(0, Wt.g)(pr, sr, [kr + .5, Sr + .5, Rr + .5], [Kr, Cr, br]);
         return this.api.createGameMesh({
-          positions: Be,
-          indices: fe
+          positions: pr,
+          indices: sr
         }, {
-          rgb: yP,
-          alpha: Me,
+          rgb: Pt,
+          alpha: Lr,
           onTop: !0
-        }, Pe)
+        }, tr)
       }
     }
 
-    function CP(ee, Me) {
-      const Pe = LM.e.gR / 2;
-      return ee[0] < Me[0] + Pe && ee[0] + 1 > Me[0] - Pe && ee[1] < Me[1] + LM.e.UR && ee[1] + 1 > Me[1] && ee[2] < Me[2] + Pe && ee[2] + 1 > Me[2] - Pe
+    function Ot(rr, Lr) {
+      const tr = PL.i.wZ / 2;
+      return rr[0] < Lr[0] + tr && rr[0] + 1 > Lr[0] - tr && rr[1] < Lr[1] + PL.i.xZ && rr[1] + 1 > Lr[1] && rr[2] < Lr[2] + tr && rr[2] + 1 > Lr[2] - tr
     }
 
-    function WP(ee, Me) {
-      return ee.getClientOption(Me, "blockReach") + 1
+    function At(rr, Lr) {
+      return rr.getClientOption(Lr, "blockReach") + 1
     }
-    class YP {
-      constructor(ee, Me, Pe) {
-        this.api = ee, this.localPlayerId = Me, this.foreseen = Pe, this.cells = [], this.playerCells = [], this.next = null
+    class dt {
+      constructor(rr, Lr, tr) {
+        this.api = rr, this.localPlayerId = Lr, this.foreseen = tr, this.cells = [], this.playerCells = [], this.next = null
       }
       get() {
         return this.next
       }
-      setCells(ee) {
-        this.cells = ee
+      setCells(rr) {
+        this.cells = rr
       }
       playerMoved() {
-        return TP(this.api.getPositionView(this.localPlayerId)).some(((ee, Me) => ee !== this.playerCells[Me]))
+        return It(this.api.getPositionView(this.localPlayerId)).some(((rr, Lr) => rr !== this.playerCells[Lr]))
       }
-      ki(ee) {
-        const Me = this.api.getPositionView(this.localPlayerId);
-        return this.playerCells.splice(0, 1 / 0, ...TP(Me)), this.next = this.pickFrom(null === ee ? [Me[0], Me[1] + 1, Me[2]] : (0, lP.c)(ee), (() => !1)), this.next
+      iq(rr) {
+        const Lr = this.api.getPositionView(this.localPlayerId);
+        return this.playerCells.splice(0, 1 / 0, ...It(Lr)), this.next = this.pickFrom(null === rr ? [Lr[0], Lr[1] + 1, Lr[2]] : (0, Tt.e)(rr), (() => !1)), this.next
       }
-      pickFrom(ee, Me) {
-        const Pe = this.api.getPositionView(this.localPlayerId),
-          Be = [Pe[0], Pe[1] + LM.e.UR * LM.e.playerEyeToHeightRatio, Pe[2]],
-          fe = WP(this.api, this.localPlayerId),
+      pickFrom(rr, Lr) {
+        const tr = this.api.getPositionView(this.localPlayerId),
+          pr = [tr[0], tr[1] + PL.i.xZ * PL.i.playerEyeToHeightRatio, tr[2]],
+          sr = At(this.api, this.localPlayerId),
           {
-            cells: Ee
+            cells: Kr
           } = this,
-          Ne = ee => [Ee[ee], Ee[ee + 1], Ee[ee + 2]],
-          Qe = function(ee, Me, Pe, Be, fe, Ee) {
-            let Ne = -1,
-              Qe = -1,
-              Fe = 1 / 0;
-            for (let ge = 0; ge < ee.length; ge += Me) {
-              const Me = (Ee(ge) ? 2 : 0) + (Be(ge) ? 1 : 0);
-              if (Me < Qe || fe(ge)) continue;
-              const Ue = (ee[ge] + .5 - Pe[0]) ** 2 + (ee[ge + 1] + .5 - Pe[1]) ** 2 + (ee[ge + 2] + .5 - Pe[2]) ** 2;
-              (Me > Qe || Ue < Fe) && (Ne = ge, Qe = Me, Fe = Ue)
+          Cr = rr => [Kr[rr], Kr[rr + 1], Kr[rr + 2]],
+          br = function(rr, Lr, tr, pr, sr, Kr) {
+            let Cr = -1,
+              br = -1,
+              kr = 1 / 0;
+            for (let Sr = 0; Sr < rr.length; Sr += Lr) {
+              const Lr = (Kr(Sr) ? 2 : 0) + (pr(Sr) ? 1 : 0);
+              if (Lr < br || sr(Sr)) continue;
+              const Rr = (rr[Sr] + .5 - tr[0]) ** 2 + (rr[Sr + 1] + .5 - tr[1]) ** 2 + (rr[Sr + 2] + .5 - tr[2]) ** 2;
+              (Lr > br || Rr < kr) && (Cr = Sr, br = Lr, kr = Rr)
             }
-            return Ne
-          }(Ee, 4, ee, (ee => 1 === Ee[ee + 3]), (ee => {
-            const Be = Ne(ee);
-            return CP(Be, Pe) || this.foreseen.has(Be.join()) || Me(Be)
-          }), (ee => function(ee, Me, Pe) {
-            return (Me[0] + .5 - ee[0]) ** 2 + (Me[1] + .5 - ee[1]) ** 2 + (Me[2] + .5 - ee[2]) ** 2 <= Pe ** 2
-          }(Be, Ne(ee), fe)));
-        return -1 === Qe ? null : Ne(Qe)
+            return Cr
+          }(Kr, 4, rr, (rr => 1 === Kr[rr + 3]), (rr => {
+            const pr = Cr(rr);
+            return Ot(pr, tr) || this.foreseen.has(pr.join()) || Lr(pr)
+          }), (rr => function(rr, Lr, tr) {
+            return (Lr[0] + .5 - rr[0]) ** 2 + (Lr[1] + .5 - rr[1]) ** 2 + (Lr[2] + .5 - rr[2]) ** 2 <= tr ** 2
+          }(pr, Cr(rr), sr)));
+        return -1 === br ? null : Cr(br)
       }
     }
 
-    function TP(ee) {
-      let [Me, Pe, Be] = ee;
-      const fe = LM.e.gR / 2;
-      return [Math.floor(Me), Math.floor(Pe), Math.floor(Be), Math.floor(Me - fe), Math.floor(Me + fe), Math.floor(Pe + LM.e.UR), Math.floor(Be - fe), Math.floor(Be + fe)]
+    function It(rr) {
+      let [Lr, tr, pr] = rr;
+      const sr = PL.i.wZ / 2;
+      return [Math.floor(Lr), Math.floor(tr), Math.floor(pr), Math.floor(Lr - sr), Math.floor(Lr + sr), Math.floor(tr + PL.i.xZ), Math.floor(pr - sr), Math.floor(pr + sr)]
     }
-    class xP {
-      constructor(ee, Me, Pe) {
-        this.api = ee, this.localPlayerId = Me, this.pickNext = Pe, this.turning = null, this.pending = null, this.lastFillMs = -1 / 0, this.tap = null, this.heading = [0, 1]
+    class Xt {
+      constructor(rr, Lr, tr) {
+        this.api = rr, this.localPlayerId = Lr, this.pickNext = tr, this.turning = null, this.pending = null, this.lastFillMs = -1 / 0, this.tap = null, this.heading = [0, 1]
       }
-      look(ee) {
-        const [Me, , Pe] = ee.cameraDirection, Be = Math.hypot(Me, Pe);
-        Be > .001 && (this.heading = [Me / Be, Pe / Be])
+      look(rr) {
+        const [Lr, , tr] = rr.cameraDirection, pr = Math.hypot(Lr, tr);
+        pr > .001 && (this.heading = [Lr / pr, tr / pr])
       }
-      tapped(ee, Me, Pe) {
-        const Be = WP(this.api, this.localPlayerId),
+      tapped(rr, Lr, tr) {
+        const pr = At(this.api, this.localPlayerId),
           {
-            origin: fe,
-            direction: Ee
+            origin: sr,
+            direction: Kr
           } = this.api.getActionRay(),
-          Ne = [...fe],
-          Qe = [
-            [Ne, [Ne[0] + Ee[0] * Be, Ne[1] + Ee[1] * Be, Ne[2] + Ee[2] * Be]]
+          Cr = [...sr],
+          br = [
+            [Cr, [Cr[0] + Kr[0] * pr, Cr[1] + Kr[1] * pr, Cr[2] + Kr[2] * pr]]
           ];
-        null !== ee && Qe.push([Ne, (0, lP.c)(ee)]), this.tap = {
-          lines: Qe,
-          next: Me,
-          ms: Pe
+        null !== rr && br.push([Cr, (0, Tt.e)(rr)]), this.tap = {
+          lines: br,
+          next: Lr,
+          ms: tr
         }
       }
-      filled(ee, Me) {
-        this.tap = null, this.turnFrom(ee, Me), this.retry(Me)
+      filled(rr, Lr) {
+        this.tap = null, this.turnFrom(rr, Lr), this.retry(Lr)
       }
-      arrived(ee, Me) {
+      arrived(rr, Lr) {
         const {
-          tap: Pe
+          tap: tr
         } = this;
-        if (null === Pe || Me - Pe.ms > 1500) return null;
-        const Be = (0, lP.c)(ee);
-        return (0, lP.e)(Pe.next, ee) || Pe.lines.some((ee => {
-          let [Me, Pe] = ee;
-          return function(ee, Me, Pe) {
-            const Be = [Pe[0] - Me[0], Pe[1] - Me[1], Pe[2] - Me[2]],
-              fe = [ee[0] - Me[0], ee[1] - Me[1], ee[2] - Me[2]],
-              Ee = Be[0] ** 2 + Be[1] ** 2 + Be[2] ** 2,
-              Ne = 0 === Ee ? 0 : Math.min(1, Math.max(0, (fe[0] * Be[0] + fe[1] * Be[1] + fe[2] * Be[2]) / Ee));
-            return Math.hypot(fe[0] - Be[0] * Ne, fe[1] - Be[1] * Ne, fe[2] - Be[2] * Ne)
-          }(Be, Me, Pe) <= .9
-        })) ? (this.tap = null, this.turnFrom(ee, Me), Pe.ms) : null
+        if (null === tr || Lr - tr.ms > 1500) return null;
+        const pr = (0, Tt.e)(rr);
+        return (0, Tt.i)(tr.next, rr) || tr.lines.some((rr => {
+          let [Lr, tr] = rr;
+          return function(rr, Lr, tr) {
+            const pr = [tr[0] - Lr[0], tr[1] - Lr[1], tr[2] - Lr[2]],
+              sr = [rr[0] - Lr[0], rr[1] - Lr[1], rr[2] - Lr[2]],
+              Kr = pr[0] ** 2 + pr[1] ** 2 + pr[2] ** 2,
+              Cr = 0 === Kr ? 0 : Math.min(1, Math.max(0, (sr[0] * pr[0] + sr[1] * pr[1] + sr[2] * pr[2]) / Kr));
+            return Math.hypot(sr[0] - pr[0] * Cr, sr[1] - pr[1] * Cr, sr[2] - pr[2] * Cr)
+          }(pr, Lr, tr) <= .9
+        })) ? (this.tap = null, this.turnFrom(rr, Lr), tr.ms) : null
       }
-      turnFrom(ee, Me) {
+      turnFrom(rr, Lr) {
         this.pending = {
-          from: ee,
-          ms: Me,
-          turnMs: Math.max(50, Math.min(250, Me - this.lastFillMs))
-        }, this.lastFillMs = Me
+          from: rr,
+          ms: Lr,
+          turnMs: Math.max(50, Math.min(250, Lr - this.lastFillMs))
+        }, this.lastFillMs = Lr
       }
-      retry(ee) {
+      retry(rr) {
         const {
-          pending: Me
+          pending: Lr
         } = this;
-        if (null === Me) return;
-        if (ee - Me.ms > 1500) return void(this.pending = null);
-        const Pe = this.pickNext((0, lP.c)(Me.from), (ee => (0, lP.e)(ee, Me.from)));
-        if (null === Pe) return;
+        if (null === Lr) return;
+        if (rr - Lr.ms > 1500) return void(this.pending = null);
+        const tr = this.pickNext((0, Tt.e)(Lr.from), (rr => (0, Tt.i)(rr, Lr.from)));
+        if (null === tr) return;
         this.pending = null;
         const {
-          turning: Be
+          turning: pr
         } = this;
-        if (null !== Be && ee < Be.endMs && (0, lP.e)(Be.to, Pe)) return;
-        const fe = this.api.getActionRay().origin,
-          Ee = [Pe[0] + .5 - fe[0], Pe[1] + .5 - fe[1], Pe[2] + .5 - fe[2]],
-          Ne = Math.hypot(Ee[0], Ee[2]);
-        if (Ne < .3) {
-          const ee = Math.max(Ne, .001);
-          Ee[0] = this.heading[0] * ee, Ee[2] = this.heading[1] * ee
+        if (null !== pr && rr < pr.endMs && (0, Tt.i)(pr.to, tr)) return;
+        const sr = this.api.getActionRay().origin,
+          Kr = [tr[0] + .5 - sr[0], tr[1] + .5 - sr[1], tr[2] + .5 - sr[2]],
+          Cr = Math.hypot(Kr[0], Kr[2]);
+        if (Cr < .3) {
+          const rr = Math.max(Cr, .001);
+          Kr[0] = this.heading[0] * rr, Kr[2] = this.heading[1] * rr
         }
-        this.api.turnCamera(Ee, Me.turnMs), this.turning = {
-          to: Pe,
-          endMs: ee + Me.turnMs
+        this.api.turnCamera(Kr, Lr.turnMs), this.turning = {
+          to: tr,
+          endMs: rr + Lr.turnMs
         }
       }
     }
-    class HP {
-      constructor(ee, Me, Pe, Be) {
-        this.api = ee, this.localPlayerId = Me, this.juice = Pe, this.tracker = Be, this.ghostCells = [], this.palette = [], this.blockIds = [], this.occupiedCells = [], this.blueprint = "", this.layerY = 0, this.topLayerY = 0, this.layerCells = new Map, this.open = new Set, this.lastFilled = null, this.lastSeenFilled = null, this.aimed = null, this.altMs = null, this.pressFilled = !1, this.foreseen = new Map, this.turn = void 0, this.nextCell = void 0, this.chunkWatch = void 0, this.meshes = void 0, this.outline = void 0, this.chunkWatch = new CM(ee), this.meshes = new WM.n(ee), this.outline = new LP(ee), this.nextCell = new YP(ee, Me, this.foreseen), this.turn = new xP(ee, Me, ((ee, Me) => this.nextCell.pickFrom(ee, Me)))
+    class Mt {
+      constructor(rr, Lr, tr, pr) {
+        this.api = rr, this.localPlayerId = Lr, this.juice = tr, this.tracker = pr, this.ghostCells = [], this.palette = [], this.blockIds = [], this.occupiedCells = [], this.blueprint = "", this.layerY = 0, this.topLayerY = 0, this.layerCells = new Map, this.open = new Set, this.lastFilled = null, this.lastSeenFilled = null, this.aimed = null, this.altMs = null, this.pressFilled = !1, this.foreseen = new Map, this.turn = void 0, this.nextCell = void 0, this.chunkWatch = void 0, this.meshes = void 0, this.outline = void 0, this.chunkWatch = new oL(rr), this.meshes = new OL.n(rr), this.outline = new ot(rr), this.nextCell = new dt(rr, Lr, this.foreseen), this.turn = new Xt(rr, Lr, ((rr, Lr) => this.nextCell.pickFrom(rr, Lr)))
       }
-      ZK(ee) {
-        const Me = "active" === ee[0] ? `${ee[1]}|${ee[3]}|${ee[4]}|${ee[5]}|${ee[6]}` : "";
-        if ("active" !== ee[0]) "built" === ee[0] && "" !== this.blueprint && this.finishLayer(1 / 0), this.ghostCells = [], this.palette = [], this.occupiedCells = [];
+      WN(rr) {
+        const Lr = "active" === rr[0] ? `${rr[1]}|${rr[3]}|${rr[4]}|${rr[5]}|${rr[6]}` : "";
+        if ("active" !== rr[0]) "built" === rr[0] && "" !== this.blueprint && this.finishLayer(1 / 0), this.ghostCells = [], this.palette = [], this.occupiedCells = [];
         else {
-          const [, , , , , , , Pe, Be, fe, Ee] = ee;
-          Me !== this.blueprint ? (this.layerCells.clear(), this.topLayerY = Pe) : Pe === this.layerY ? this.burstUnlisted(Be) : Pe > this.layerY && this.finishLayer(Pe), this.layerY = Pe, this.layerCells.has(Pe) || this.layerCells.set(Pe, Be.filter(qP)), this.ghostCells = Be, this.palette = fe, this.occupiedCells = Ee
+          const [, , , , , , , tr, pr, sr, Kr] = rr;
+          Lr !== this.blueprint ? (this.layerCells.clear(), this.topLayerY = tr) : tr === this.layerY ? this.burstUnlisted(pr) : tr > this.layerY && this.finishLayer(tr), this.layerY = tr, this.layerCells.has(tr) || this.layerCells.set(tr, pr.filter(ht)), this.ghostCells = pr, this.palette = sr, this.occupiedCells = Kr
         }
-        Me !== this.blueprint && (this.tracker.show("active" === ee[0] && ee[2] ? {
-          id: ee[1],
-          y: ee[4]
-        } : null), this.blueprint = Me, this.open.clear(), this.foreseen.clear(), this.lastFilled = null, this.lastSeenFilled = null), this.blockIds = this.palette.map((ee => this.api.blockNameToBlockId(ee))), this.chunkWatch.watch([...this.ghostCells.filter(qP), ...this.occupiedCells]), this.refresh()
+        Lr !== this.blueprint && (this.tracker.show("active" === rr[0] && rr[2] ? {
+          id: rr[1],
+          y: rr[4]
+        } : null), this.blueprint = Lr, this.open.clear(), this.foreseen.clear(), this.lastFilled = null, this.lastSeenFilled = null), this.blockIds = this.palette.map((rr => this.api.blockNameToBlockId(rr))), this.chunkWatch.watch([...this.ghostCells.filter(ht), ...this.occupiedCells]), this.refresh()
       }
-      finishLayer(ee) {
-        this.burstUnlisted([]), ee > this.topLayerY && (this.juice.layerDone(this.layerCells.get(this.topLayerY)), this.topLayerY = ee)
+      finishLayer(rr) {
+        this.burstUnlisted([]), rr > this.topLayerY && (this.juice.layerDone(this.layerCells.get(this.topLayerY)), this.topLayerY = rr)
       }
-      IK() {
+      ON() {
         if (this.chunkWatch.changed()) return void this.refresh();
-        const ee = performance.now();
-        let Me = !1;
-        for (const [Be, fe] of this.foreseen) {
-          var Pe;
-          if (ee - fe > 1e3) this.foreseen.delete(Be), Me = !0, (null === (Pe = this.lastFilled) || void 0 === Pe ? void 0 : Pe.join()) === Be && (this.lastFilled = this.lastSeenFilled)
-        }(Me || this.nextCell.playerMoved()) && this.showNext()
+        const rr = performance.now();
+        let Lr = !1;
+        for (const [pr, sr] of this.foreseen) {
+          var tr;
+          if (rr - sr > 1e3) this.foreseen.delete(pr), Lr = !0, (null === (tr = this.lastFilled) || void 0 === tr ? void 0 : tr.join()) === pr && (this.lastFilled = this.lastSeenFilled)
+        }(Lr || this.nextCell.playerMoved()) && this.showNext()
       }
       dispose() {
         this.meshes.dispose(), this.outline.dispose()
       }
-      burstUnlisted(ee) {
-        const Me = new Set;
-        for (let fe = 0; fe < ee.length; fe += 4) Me.add(`${ee[fe]},${ee[fe+1]},${ee[fe+2]}`);
-        const Pe = [],
+      burstUnlisted(rr) {
+        const Lr = new Set;
+        for (let sr = 0; sr < rr.length; sr += 4) Lr.add(`${rr[sr]},${rr[sr+1]},${rr[sr+2]}`);
+        const tr = [],
           {
-            ghostCells: Be
+            ghostCells: pr
           } = this;
-        for (let fe = 0; fe < Be.length; fe += 4) {
-          const ee = `${Be[fe]},${Be[fe+1]},${Be[fe+2]}`;
-          !Me.has(ee) && this.open.delete(ee) && Pe.push(this.filledCell(fe))
+        for (let sr = 0; sr < pr.length; sr += 4) {
+          const rr = `${pr[sr]},${pr[sr+1]},${pr[sr+2]}`;
+          !Lr.has(rr) && this.open.delete(rr) && tr.push(this.filledCell(sr))
         }
-        this.burst(Pe)
+        this.burst(tr)
       }
       refresh() {
         const {
-          ghostCells: ee,
-          palette: Me,
-          occupiedCells: Pe
-        } = this, Be = new WM.l, fe = new Set, Ee = [], Ne = [];
-        let Qe = 0;
-        for (let Fe = 0; Fe < ee.length; Fe += 4) {
-          const [Pe, ge, Ue, Ke] = [ee[Fe], ee[Fe + 1], ee[Fe + 2], ee[Fe + 3]], ke = this.api.getBlockId(Pe, ge, Ue), ie = `${Pe},${ge},${Ue}`, de = XM(this.blockIds[Ke], ke);
-          !de && lM(ke) ? Be.add(Pe, ge, Ue, VM(Me[Ke]), WM.h, (0, yM.g)(Me[Ke])) : de ? this.open.has(ie) && Ee.push(this.filledCell(Fe)) : Be.add(Pe, ge, Ue, WM.e, WM.b), de || Qe++, !de && this.api.isBlockInLoadedChunk(Pe, ge, Ue) && (fe.add(ie), Ne.push(Pe, ge, Ue, lM(ke) ? 0 : 1))
+          ghostCells: rr,
+          palette: Lr,
+          occupiedCells: tr
+        } = this, pr = new OL.k, sr = new Set, Kr = [], Cr = [];
+        let br = 0;
+        for (let kr = 0; kr < rr.length; kr += 4) {
+          const [tr, Sr, Rr, Nr] = [rr[kr], rr[kr + 1], rr[kr + 2], rr[kr + 3]], yr = this.api.getBlockId(tr, Sr, Rr), qr = `${tr},${Sr},${Rr}`, Br = nL(this.blockIds[Nr], yr);
+          !Br && DL(yr) ? pr.add(tr, Sr, Rr, JL(Lr[Nr]), OL.i, (0, WL.g)(Lr[Nr])) : Br ? this.open.has(qr) && Kr.push(this.filledCell(kr)) : pr.add(tr, Sr, Rr, OL.e, OL.c), Br || br++, !Br && this.api.isBlockInLoadedChunk(tr, Sr, Rr) && (sr.add(qr), Cr.push(tr, Sr, Rr, DL(yr) ? 0 : 1))
         }
-        this.open = fe, this.nextCell.setCells(Ne), this.tracker.update(this.layerY, this.topLayerY, Qe);
-        for (let Fe = 0; Fe < Pe.length; Fe += 3) {
-          const [ee, Me, fe] = [Pe[Fe], Pe[Fe + 1], Pe[Fe + 2]];
-          lM(this.api.getBlockId(ee, Me, fe)) || Be.add(ee, Me, fe, WM.e, WM.b)
+        this.open = sr, this.nextCell.setCells(Cr), this.tracker.update(this.layerY, this.topLayerY, br);
+        for (let kr = 0; kr < tr.length; kr += 3) {
+          const [rr, Lr, sr] = [tr[kr], tr[kr + 1], tr[kr + 2]];
+          DL(this.api.getBlockId(rr, Lr, sr)) || pr.add(rr, Lr, sr, OL.e, OL.c)
         }
-        this.meshes.show(Be.toArray()), this.burst(Ee), this.showNext(), this.turn.retry(performance.now())
+        this.meshes.show(pr.toArray()), this.burst(Kr), this.showNext(), this.turn.retry(performance.now())
       }
-      burst(ee) {
-        const Me = performance.now(),
-          Pe = [];
-        for (const [fe, Ee, Ne] of ee) {
-          const ee = [fe, Ee, Ne];
-          this.lastSeenFilled = ee, this.foreseen.delete(ee.join()) || Pe.push(ee)
+      burst(rr) {
+        const Lr = performance.now(),
+          tr = [];
+        for (const [sr, Kr, Cr] of rr) {
+          const rr = [sr, Kr, Cr];
+          this.lastSeenFilled = rr, this.foreseen.delete(rr.join()) || tr.push(rr)
         }
-        const Be = this.isHolding(Me);
-        for (const fe of Pe) {
-          if (this.lastFilled = fe, Be && this.pressFilled) {
-            this.turn.filled(fe, Me);
+        const pr = this.isHolding(Lr);
+        for (const sr of tr) {
+          if (this.lastFilled = sr, pr && this.pressFilled) {
+            this.turn.filled(sr, Lr);
             continue
           }
-          const ee = this.turn.arrived(fe, Me);
-          if (null !== ee) {
-            this.pressFilled = Be;
-            for (const [Me, Pe] of this.foreseen) Pe <= ee && this.foreseen.delete(Me)
+          const rr = this.turn.arrived(sr, Lr);
+          if (null !== rr) {
+            this.pressFilled = pr;
+            for (const [Lr, tr] of this.foreseen) tr <= rr && this.foreseen.delete(Lr)
           }
         }
-        this.juice.filled(ee)
+        this.juice.filled(rr)
       }
       showNext() {
-        var ee;
-        this.outline.show(null !== (ee = this.aimed) && void 0 !== ee ? ee : this.nextCell.ki(this.lastFilled))
+        var rr;
+        this.outline.show(null !== (rr = this.aimed) && void 0 !== rr ? rr : this.nextCell.iq(this.lastFilled))
       }
-      afterRender(ee) {
-        var Me;
-        this.turn.look(ee);
-        const Pe = this.api.getTargetedBlock();
-        this.aimed = this.pressFilled && this.isHolding(performance.now()) ? null : this.findAimed(null === Pe ? null : Pe.position), this.outline.show(null !== (Me = this.aimed) && void 0 !== Me ? Me : this.nextCell.get())
+      afterRender(rr) {
+        var Lr;
+        this.turn.look(rr);
+        const tr = this.api.getTargetedBlock();
+        this.aimed = this.pressFilled && this.isHolding(performance.now()) ? null : this.findAimed(null === tr ? null : tr.position), this.outline.show(null !== (Lr = this.aimed) && void 0 !== Lr ? Lr : this.nextCell.get())
       }
-      isHolding(ee) {
-        return null !== this.altMs && ee - this.altMs <= 500
+      isHolding(rr) {
+        return null !== this.altMs && rr - this.altMs <= 500
       }
-      attemptAltAction(ee) {
-        const Me = performance.now();
-        if (this.isHolding(Me) || (this.pressFilled = !1), this.altMs = Me, this.pressFilled) return "preventPlacement";
-        const Pe = this.findAimed(ee);
-        if (null !== Pe) return this.foreseen.set(Pe.join(), Me), this.lastFilled = Pe, this.aimed = null, this.showNext(), this.turn.filled(Pe, Me), this.pressFilled = !0, "preventPlacement";
+      attemptAltAction(rr) {
+        const Lr = performance.now();
+        if (this.isHolding(Lr) || (this.pressFilled = !1), this.altMs = Lr, this.pressFilled) return "preventPlacement";
+        const tr = this.findAimed(rr);
+        if (null !== tr) return this.foreseen.set(tr.join(), Lr), this.lastFilled = tr, this.aimed = null, this.showNext(), this.turn.filled(tr, Lr), this.pressFilled = !0, "preventPlacement";
         {
-          const Pe = this.nextCell.get();
-          null !== Pe && this.turn.tapped(ee, Pe, Me)
+          const tr = this.nextCell.get();
+          null !== tr && this.turn.tapped(rr, tr, Lr)
         }
       }
       holdPressOnEntity() {
-        const ee = performance.now();
-        this.pressFilled && this.isHolding(ee) && (this.altMs = ee)
+        const rr = performance.now();
+        this.pressFilled && this.isHolding(rr) && (this.altMs = rr)
       }
-      findAimed(ee) {
-        return function(ee, Me, Pe, Be, fe, Ee, Ne) {
-          const Qe = ee.Pfe(Me),
-            Fe = null === Qe || null === ee.blockNameToBlockId(Qe.name, !0) ? null : Qe.name,
-            ge = ee.getPositionView(Me),
+      findAimed(rr) {
+        return function(rr, Lr, tr, pr, sr, Kr, Cr) {
+          const br = rr.csr(Lr),
+            kr = null === br || null === rr.blockNameToBlockId(br.name, !0) ? null : br.name,
+            Sr = rr.getPositionView(Lr),
             {
-              origin: Ue,
-              direction: Ke
-            } = ee.getActionRay(),
-            ke = JP(Be, {
-              from: Ue,
-              dir: Ke,
-              reach: WP(ee, Me),
-              solid: Pe
-            }, (Me => {
-              const Pe = [Be[Me], Be[Me + 1], Be[Me + 2]];
-              return !XM(fe[Be[Me + 3]], ee.getBlockId(...Pe)) && !Ne.has(Pe.join()) && ee.isBlockInLoadedChunk(...Pe) && !CP(Pe, ge)
-            }), (ee => null === Fe || Fe === GM(fe[Be[ee + 3]])), (ee => null !== Ee && Be[ee] === Ee[0] && Be[ee + 1] === Ee[1] && Be[ee + 2] === Ee[2]));
-          return -1 === ke ? null : [Be[ke], Be[ke + 1], Be[ke + 2]]
-        }(this.api, this.localPlayerId, ee, this.ghostCells, this.blockIds, this.nextCell.get(), this.foreseen)
+              origin: Rr,
+              direction: Nr
+            } = rr.getActionRay(),
+            yr = nt(pr, {
+              from: Rr,
+              dir: Nr,
+              reach: At(rr, Lr),
+              solid: tr
+            }, (Lr => {
+              const tr = [pr[Lr], pr[Lr + 1], pr[Lr + 2]];
+              return !nL(sr[pr[Lr + 3]], rr.getBlockId(...tr)) && !Cr.has(tr.join()) && rr.isBlockInLoadedChunk(...tr) && !Ot(tr, Sr)
+            }), (rr => null === kr || kr === TL(sr[pr[rr + 3]])), (rr => null !== Kr && pr[rr] === Kr[0] && pr[rr + 1] === Kr[1] && pr[rr + 2] === Kr[2]));
+          return -1 === yr ? null : [pr[yr], pr[yr + 1], pr[yr + 2]]
+        }(this.api, this.localPlayerId, rr, this.ghostCells, this.blockIds, this.nextCell.get(), this.foreseen)
       }
       endPress() {
         this.altMs = null, this.pressFilled = !1
       }
-      filledCell(ee) {
+      filledCell(rr) {
         const {
-          ghostCells: Me
-        } = this, [Pe, Be, fe] = VM(this.palette[Me[ee + 3]]);
-        return [Me[ee], Me[ee + 1], Me[ee + 2], Pe, Be, fe]
+          ghostCells: Lr
+        } = this, [tr, pr, sr] = JL(this.palette[Lr[rr + 3]]);
+        return [Lr[rr], Lr[rr + 1], Lr[rr + 2], tr, pr, sr]
       }
     }
 
-    function qP(ee, Me) {
-      return Me % 4 !== 3
+    function ht(rr, Lr) {
+      return Lr % 4 !== 3
     }
-    class zP {
-      constructor(ee) {
-        this.api = ee, this.sent = !1
+    class mt {
+      constructor(rr) {
+        this.api = rr, this.sent = !1
       }
-      IK() {
-        this.sent || Qe.d.get("loadingOverlayVisible") || (this.sent = !0, this.api.sendCommand("plotsentered"))
+      ON() {
+        this.sent || br.d.get("loadingOverlayVisible") || (this.sent = !0, this.api.sendCommand("plotsentered"))
       }
     }
-    var pP = Pe(3133),
-      cP = Pe(41740);
+    var Gt = tr(3190),
+      Qt = tr(41508);
 
-    function jP(ee, Me, Pe) {
-      const Be = [255 * ee, 255 * Me, 255 * Pe],
-        [fe, Ee, Ne] = Be.map((ee => ee + .4 * (255 - ee)));
+    function Vt(rr, Lr, tr) {
+      const pr = [255 * rr, 255 * Lr, 255 * tr],
+        [sr, Kr, Cr] = pr.map((rr => rr + .4 * (255 - rr)));
       return {
         texture: "square_particle",
-        TK: 48,
-        minLifeTime: .3 / cP.e,
-        maxLifeTime: .55 / cP.e,
+        Ky: 48,
+        minLifeTime: .3 / Qt.d,
+        maxLifeTime: .55 / Qt.d,
         minSize: .07,
         maxSize: .14,
         minEmitPower: 1,
         maxEmitPower: 1,
         emitRate: 0,
-        gravity: [0, -14 * cP.e * cP.e, 0],
+        gravity: [0, -14 * Qt.d * Qt.d, 0],
         colorGradients: [{
           timeFraction: 0,
-          minColor: [...Be, 1],
-          maxColor: [fe, Ee, Ne, 1]
+          minColor: [...pr, 1],
+          maxColor: [sr, Kr, Cr, 1]
         }, {
           timeFraction: 1,
-          minColor: [...Be, 0],
-          maxColor: [fe, Ee, Ne, 0]
+          minColor: [...pr, 0],
+          maxColor: [sr, Kr, Cr, 0]
         }],
-        blendMode: pP.g.Standard
+        blendMode: Gt.f.Standard
       }
     }
-    const sP = {
+    const zt = {
       texture: "glint",
       mipmaps: !1,
-      TK: 96,
-      minLifeTime: .5 / cP.e,
-      maxLifeTime: .9 / cP.e,
+      Ky: 96,
+      minLifeTime: .5 / Qt.d,
+      maxLifeTime: .9 / Qt.d,
       minSize: .15,
       maxSize: .3,
       minEmitPower: 1,
       maxEmitPower: 1,
       emitRate: 0,
-      gravity: [0, 2 * cP.e * cP.e, 0],
+      gravity: [0, 2 * Qt.d * Qt.d, 0],
       colorGradients: [{
         timeFraction: 0,
         minColor: [255, 224, 97, 1],
@@ -2984,112 +2984,112 @@ export const modules = {
         timeFraction: 1,
         minColor: [0, 0, 0, 1]
       }],
-      blendMode: pP.g.OneOne
+      blendMode: Gt.f.OneOne
     };
-    class hP {
-      constructor(ee, Me) {
-        this.api = ee, this.localPlayerId = Me, this.chips = new Map, this.sparkles = null, this.points = new Float32Array(384)
+    class Ut {
+      constructor(rr, Lr) {
+        this.api = rr, this.localPlayerId = Lr, this.chips = new Map, this.sparkles = null, this.points = new Float32Array(384)
       }
-      filled(ee) {
+      filled(rr) {
         if (this.api.particlesEnabled())
-          for (const [Me, Pe, Be, fe, Ee, Ne] of ee.slice(0, 3)) {
-            const ee = `${fe},${Ee},${Ne}`;
-            let Qe = this.chips.get(ee);
-            void 0 === Qe && (Qe = this.api.createParticles(jP(fe, Ee, Ne), {
-              pos: [Me + .5, Pe + .5, Be + .5]
-            }), this.chips.set(ee, Qe));
-            for (let Me = 0; Me < 8; Me++) this.setPoint(Me, .9 * (Math.random() - .5), .9 * (Math.random() - .5), .9 * (Math.random() - .5), 1.5 + 1.5 * Math.random());
-            Qe.emitPoints([Me + .5, Pe + .5, Be + .5], this.points, 8)
+          for (const [Lr, tr, pr, sr, Kr, Cr] of rr.slice(0, 3)) {
+            const rr = `${sr},${Kr},${Cr}`;
+            let br = this.chips.get(rr);
+            void 0 === br && (br = this.api.createParticles(Vt(sr, Kr, Cr), {
+              pos: [Lr + .5, tr + .5, pr + .5]
+            }), this.chips.set(rr, br));
+            for (let Lr = 0; Lr < 8; Lr++) this.setPoint(Lr, .9 * (Math.random() - .5), .9 * (Math.random() - .5), .9 * (Math.random() - .5), 1.5 + 1.5 * Math.random());
+            br.emitPoints([Lr + .5, tr + .5, pr + .5], this.points, 8)
           }
       }
-      layerDone(ee) {
+      layerDone(rr) {
         this.api.playSound(this.localPlayerId, "magicAccent2", .7, 1.1);
-        const Me = ee.length / 3;
-        if (0 === Me || !this.api.particlesEnabled()) return;
-        const Pe = Math.min(Me, 48),
-          [Be, fe, Ee] = [ee[0] + .5, ee[1] + 1, ee[2] + .5];
-        let Ne = 0;
-        for (let Qe = 0; Qe < Pe; Qe++) {
-          const Fe = 3 * Math.floor(Qe * Me / Pe);
-          for (let Me = 0; Me < 2; Me++) this.setPoint(Ne++, ee[Fe] + Math.random() - Be, ee[Fe + 1] + 1 - fe, ee[Fe + 2] + Math.random() - Ee, .6 + .8 * Math.random())
+        const Lr = rr.length / 3;
+        if (0 === Lr || !this.api.particlesEnabled()) return;
+        const tr = Math.min(Lr, 48),
+          [pr, sr, Kr] = [rr[0] + .5, rr[1] + 1, rr[2] + .5];
+        let Cr = 0;
+        for (let br = 0; br < tr; br++) {
+          const kr = 3 * Math.floor(br * Lr / tr);
+          for (let Lr = 0; Lr < 2; Lr++) this.setPoint(Cr++, rr[kr] + Math.random() - pr, rr[kr + 1] + 1 - sr, rr[kr + 2] + Math.random() - Kr, .6 + .8 * Math.random())
         }
-        this.sparkles ??= this.api.createParticles(sP, {
-          pos: [Be, fe, Ee]
-        }), this.sparkles.emitPoints([Be, fe, Ee], this.points, Ne)
+        this.sparkles ??= this.api.createParticles(zt, {
+          pos: [pr, sr, Kr]
+        }), this.sparkles.emitPoints([pr, sr, Kr], this.points, Cr)
       }
       dispose() {
-        var ee;
-        for (const Me of this.chips.values()) Me.stop();
-        this.chips.clear(), null === (ee = this.sparkles) || void 0 === ee || ee.stop(), this.sparkles = null
+        var rr;
+        for (const Lr of this.chips.values()) Lr.stop();
+        this.chips.clear(), null === (rr = this.sparkles) || void 0 === rr || rr.stop(), this.sparkles = null
       }
-      setPoint(ee, Me, Pe, Be, fe) {
-        const Ee = 4 * ee;
-        this.points[Ee] = Me, this.points[Ee + 1] = Pe, this.points[Ee + 2] = Be, this.points[Ee + 3] = fe
+      setPoint(rr, Lr, tr, pr, sr) {
+        const Kr = 4 * rr;
+        this.points[Kr] = Lr, this.points[Kr + 1] = tr, this.points[Kr + 2] = pr, this.points[Kr + 3] = sr
       }
     }
-    const tP = "SpecialAction1",
-      eB = "KeyY",
-      MB = "KeyX";
+    const rp = "SpecialAction1",
+      Lp = "KeyY",
+      tp = "KeyX";
 
-    function PB(ee) {
+    function pp(rr) {
       let {
-        placement: Me
-      } = ee;
-      const Pe = (0, Fe.i)(qM, Me.getView()),
+        placement: Lr
+      } = rr;
+      const tr = (0, kr.g)(ML, Lr.getView()),
         {
-          t: Be
-        } = (0, Ue.A)(),
+          t: pr
+        } = (0, Rr.z)(),
         {
-          isTouchScreen: fe
-        } = (0, Qe.o)(["isTouchScreen"]),
-        Ne = (0, Ee.useContext)(Ie),
-        Ke = null !== Pe,
-        de = Ke && !Pe.blocked && !Pe.waiting;
-      if ((0, Ze.e)((ee => Ke && !ee.repeat && !(0, Se.isTypingInInput)() && !(0, ie.s)() && !fe), (ee => {
-          const Pe = function(ee, Me, Pe) {
-            if (ee === MB) return Me.stop;
-            if (ee === eB) return Pe ? Me.build : fB;
-            return ge.s[tP].includes(ee) ? Me.rotate : null
-          }(ee.code, Me, de);
-          null !== Pe && (ee.stopPropagation(), Pe())
-        })), !Ke) return null;
-      let Oe = fe ? "plotsGame:placementHintTouch" : "plotsGame:placementHint";
-      return Pe.blocked ? Oe = "plotsGame:placementOffPlot" : Pe.toClear > 0 ? Oe = "plotsGame:placementClear" : "placeSpot" !== Ne.hint && "placeBuild" !== Ne.hint || (Oe = null), (0, Ge.jsx)(me.i, {
+          isTouchScreen: sr
+        } = (0, br.q)(["isTouchScreen"]),
+        Cr = (0, Kr.useContext)(gr),
+        Nr = null !== tr,
+        Br = Nr && !tr.blocked && !tr.waiting;
+      if ((0, wr.e)((rr => Nr && !rr.repeat && !(0, xr.isTypingInInput)() && !(0, qr.s)() && !sr), (rr => {
+          const tr = function(rr, Lr, tr) {
+            if (rr === tp) return Lr.stop;
+            if (rr === Lp) return tr ? Lr.build : Kp;
+            return Sr.u[rp].includes(rr) ? Lr.rotate : null
+          }(rr.code, Lr, Br);
+          null !== tr && (rr.stopPropagation(), tr())
+        })), !Nr) return null;
+      let er = sr ? "plotsGame:placementHintTouch" : "plotsGame:placementHint";
+      return tr.blocked ? er = "plotsGame:placementOffPlot" : tr.toClear > 0 ? er = "plotsGame:placementClear" : "placeSpot" !== Cr.hint && "placeBuild" !== Cr.hint || (er = null), (0, Tr.jsx)(ar.g, {
         placement: "bottom",
-        children: (0, Ge.jsxs)("div", {
-          ref: Ne.placementCardRef,
+        children: (0, Tr.jsxs)("div", {
+          ref: Cr.placementCardRef,
           className: "PlotsPlacementCard",
-          children: [(0, Ge.jsx)("div", {
+          children: [(0, Tr.jsx)("div", {
             className: "PlotsPlacementCardTitle SmallTextBold",
-            children: Be(Ae(Pe.id).displayName.translationKey)
-          }), null !== Oe && (0, Ge.jsx)("div", {
-            className: ke()("PlotsPlacementCardHint SmallTextLight", {
-              Nudge: Pe.refusals > 0
+            children: pr(Hr(tr.id).displayName.translationKey)
+          }), null !== er && (0, Tr.jsx)("div", {
+            className: yr()("PlotsPlacementCardHint SmallTextLight", {
+              Nudge: tr.refusals > 0
             }),
-            children: Be(Oe)
-          }, Pe.refusals), (0, Ge.jsxs)("div", {
+            children: pr(er)
+          }, tr.refusals), (0, Tr.jsxs)("div", {
             className: "PlotsPlacementCardButtons",
-            children: [(0, Ge.jsxs)(gP.h, {
-              onClick: Me.rotate,
-              children: [(0, Ge.jsx)(BB, {
-                noaAction: tP
-              }), Be("plotsGame:placementRotate")]
-            }), (0, Ge.jsxs)(gP.K, {
-              onClick: Me.stop,
-              children: [(0, Ge.jsx)(BB, {
-                keyCode: MB
-              }), Be("general:cancel")]
-            }), (0, Ge.jsx)("span", {
-              ref: Ne.buildRef,
-              className: ke()("PlotsPlacementBuild", {
-                Pulse: "placeBuild" === Ne.hint && de && fe
+            children: [(0, Tr.jsxs)(St.d, {
+              onClick: Lr.rotate,
+              children: [(0, Tr.jsx)(sp, {
+                noaAction: rp
+              }), pr("plotsGame:placementRotate")]
+            }), (0, Tr.jsxs)(St.F, {
+              onClick: Lr.stop,
+              children: [(0, Tr.jsx)(sp, {
+                keyCode: tp
+              }), pr("general:cancel")]
+            }), (0, Tr.jsx)("span", {
+              ref: Cr.buildRef,
+              className: yr()("PlotsPlacementBuild", {
+                Pulse: "placeBuild" === Cr.hint && Br && sr
               }),
-              children: (0, Ge.jsxs)(gP.o, {
-                disabled: !de,
-                onClick: Me.build,
-                children: [(0, Ge.jsx)(BB, {
-                  keyCode: eB
-                }), Be("plotsGame:placementBuild")]
+              children: (0, Tr.jsxs)(St.j, {
+                disabled: !Br,
+                onClick: Lr.build,
+                children: [(0, Tr.jsx)(sp, {
+                  keyCode: Lp
+                }), pr("plotsGame:placementBuild")]
               })
             })]
           })]
@@ -3097,495 +3097,495 @@ export const modules = {
       })
     }
 
-    function BB(ee) {
-      return (0, Ge.jsx)(ue.e, {
+    function sp(rr) {
+      return (0, Tr.jsx)(vr.d, {
         className: "PlotsPlacementKey",
-        ...ee
+        ...rr
       })
     }
 
-    function fB() {}
-    var EB = Pe(3448),
-      NB = Pe(36302),
-      QB = Pe(2306),
-      FB = Pe(1426);
-    const gB = {
+    function Kp() {}
+    var Cp = tr(3534),
+      bp = tr(36100),
+      kp = tr(2282),
+      Sp = tr(1399);
+    const Rp = {
       own: "crown",
       shared: "user-group",
       other: "house"
     };
 
-    function UB(ee) {
+    function Np(rr) {
       let {
-        hud: Me
-      } = ee;
-      const Pe = (0, Fe.i)(MM, Me.getPlot()),
-        [Be, fe] = (0, Ee.useState)(null),
-        Ne = (0, NB.n)(Be);
-      if ("none" === Pe[0]) return null;
-      const [, Qe, ge, Ue, Ke, ie] = Pe;
-      return (0, Ge.jsx)("div", {
-        className: ke()("PlotsPlotBannerContainer", {
-          Below: Ne
+        hud: Lr
+      } = rr;
+      const tr = (0, kr.g)(LL, Lr.getPlot()),
+        [pr, sr] = (0, Kr.useState)(null),
+        Cr = (0, bp.k)(pr);
+      if ("none" === tr[0]) return null;
+      const [, br, Sr, Rr, Nr, qr] = tr;
+      return (0, Tr.jsx)("div", {
+        className: yr()("PlotsPlotBannerContainer", {
+          Below: Cr
         }),
-        children: (0, Ge.jsx)(KB, {
-          plotX: Qe,
-          plotZ: ge,
-          ownerName: Ue,
-          ownerId: Ke,
-          relation: ie,
-          plaqueRef: fe
-        }, `${Qe},${ge}`)
+        children: (0, Tr.jsx)(yp, {
+          plotX: br,
+          plotZ: Sr,
+          ownerName: Rr,
+          ownerId: Nr,
+          relation: qr,
+          plaqueRef: sr
+        }, `${br},${Sr}`)
       })
     }
 
-    function KB(ee) {
-      var Me, Pe;
+    function yp(rr) {
+      var Lr, tr;
       let {
-        plotX: Be,
-        plotZ: fe,
-        ownerName: Ee,
-        ownerId: Ne,
-        relation: Qe,
-        plaqueRef: Fe
-      } = ee;
+        plotX: pr,
+        plotZ: sr,
+        ownerName: Kr,
+        ownerId: Cr,
+        relation: br,
+        plaqueRef: kr
+      } = rr;
       const {
-        t: ge
-      } = (0, Ue.A)(), Ke = (0, QB.h)("hiddenPlayerNames"), ie = (0, QB.h)("players"), de = null === Ne ? null : null !== (Me = null === (Pe = ie.byId[Ne]) || void 0 === Pe ? void 0 : Pe.cosmetics) && void 0 !== Me ? Me : null, me = ge("plotsGame:plotBannerCoords", {
-        x: Be,
-        z: fe
-      }), Re = "own" === Qe || null !== Ee;
-      return (0, Ge.jsxs)("div", {
-        ref: Fe,
-        className: ke()("PlotsPlotBanner", {
-          Own: "own" === Qe,
-          Shared: "shared" === Qe
+        t: Sr
+      } = (0, Rr.z)(), Nr = (0, kp.i)("hiddenPlayerNames"), qr = (0, kp.i)("players"), Br = null === Cr ? null : null !== (Lr = null === (tr = qr.byId[Cr]) || void 0 === tr ? void 0 : tr.cosmetics) && void 0 !== Lr ? Lr : null, ar = Sr("plotsGame:plotBannerCoords", {
+        x: pr,
+        z: sr
+      }), Zr = "own" === br || null !== Kr;
+      return (0, Tr.jsxs)("div", {
+        ref: kr,
+        className: yr()("PlotsPlotBanner", {
+          Own: "own" === br,
+          Shared: "shared" === br
         }),
         role: "status",
-        children: [(0, Ge.jsxs)("span", {
-          className: ke()("PlotsPlotBannerSeal", {
-            Face: null !== de
+        children: [(0, Tr.jsxs)("span", {
+          className: yr()("PlotsPlotBannerSeal", {
+            Face: null !== Br
           }),
-          children: [null !== de && (0, Ge.jsx)(EB.c, {
-            cosmetics: de
-          }), null === de && (0, Ge.jsx)(Oe.c, {
-            name: gB[Qe]
+          children: [null !== Br && (0, Tr.jsx)(Cp.d, {
+            cosmetics: Br
+          }), null === Br && (0, Tr.jsx)(er.d, {
+            name: Rp[br]
           })]
-        }), (0, Ge.jsxs)("div", {
+        }), (0, Tr.jsxs)("div", {
           className: "PlotsPlotBannerText",
-          children: [(0, Ge.jsxs)("div", {
+          children: [(0, Tr.jsxs)("div", {
             className: "PlotsPlotBannerTitle SmallTextBold",
-            children: ["own" === Qe && ge("plotsGame:plotBannerYours"), "own" !== Qe && null !== Ee && ge("plotsGame:plotBannerOwner", {
-              name: (0, FB.g)(Ee, Ke)
-            }), !Re && me]
-          }), Re && (0, Ge.jsxs)("div", {
+            children: ["own" === br && Sr("plotsGame:plotBannerYours"), "own" !== br && null !== Kr && Sr("plotsGame:plotBannerOwner", {
+              name: (0, Sp.e)(Kr, Nr)
+            }), !Zr && ar]
+          }), Zr && (0, Tr.jsxs)("div", {
             className: "PlotsPlotBannerCoords SmallTextLight",
-            children: [me, "shared" === Qe && (0, Ge.jsx)("span", {
+            children: [ar, "shared" === br && (0, Tr.jsx)("span", {
               className: "PlotsPlotBannerBadge",
-              children: ge("plotsGame:plotBannerShared")
+              children: Sr("plotsGame:plotBannerShared")
             })]
           })]
         })]
       })
     }
-    const kB = function(ee, Me, Pe, Be) {
+    const qp = function(rr, Lr, tr, pr) {
       let {
-        localPlayerId: fe
-      } = Be;
-      const Qe = new fM;
-      let Fe = null,
-        ge = null,
-        Ue = null,
-        Ke = null,
-        ke = null,
-        ie = null;
-      const de = [];
+        localPlayerId: sr
+      } = pr;
+      const br = new sL;
+      let kr = null,
+        Sr = null,
+        Rr = null,
+        Nr = null,
+        yr = null,
+        qr = null;
+      const Br = [];
       return {
-        onCreate: ee => {
-          Fe = new hP(ee, fe);
-          const Me = new eM;
-          ge = new HP(ee, fe, Fe, Me), Ue = new pM(ee, fe), Ke = new le(ee, Ue), ke = new FP(ee, fe, ge.nextCell), ie = new zP(ee), de.push((0, Ne.S)((0, Ee.createElement)(EP, {
-            hud: Qe,
-            guide: ke,
-            tracker: Me,
-            placement: Ue
-          }, (0, Ee.createElement)(UB, {
-            hud: Qe
-          }), (0, Ee.createElement)(ye, {
-            journal: Ke
-          }), (0, Ee.createElement)(eP, {
-            placement: Ue
-          }), (0, Ee.createElement)(PB, {
-            placement: Ue
+        onCreate: rr => {
+          kr = new Ut(rr, sr);
+          const Lr = new rL;
+          Sr = new Mt(rr, sr, kr, Lr), Rr = new mL(rr, sr), Nr = new Dr(rr, Rr), yr = new kt(rr, sr, Sr.nextCell), qr = new mt(rr), Br.push((0, Cr.P)((0, Kr.createElement)(Kt, {
+            hud: br,
+            guide: yr,
+            tracker: Lr,
+            placement: Rr
+          }, (0, Kr.createElement)(Np, {
+            hud: br
+          }), (0, Kr.createElement)(Wr, {
+            journal: Nr
+          }), (0, Kr.createElement)(rt, {
+            placement: Rr
+          }), (0, Kr.createElement)(pp, {
+            placement: Rr
           })), {
-            content: (0, Ee.createElement)(wP, {
-              journal: Ke,
-              hud: Qe,
-              guide: ke
+            content: (0, Kr.createElement)(it, {
+              journal: Nr,
+              hud: br,
+              guide: yr
             })
           }))
         },
-        IK: () => {
-          ie.IK(), ge.IK(), Ue.IK(), Ke.IK()
+        ON: () => {
+          qr.ON(), Sr.ON(), Rr.ON(), Nr.ON()
         },
-        onPlayerAttemptAltAction: (ee, Me, Pe, Be, fe, Ee) => {
-          if (null !== Ee) return void ge.holdPressOnEntity();
-          const Ne = void 0 === Me ? null : [Me, Pe, Be];
-          return ge.attemptAltAction(Ne)
+        onPlayerAttemptAltAction: (rr, Lr, tr, pr, sr, Kr) => {
+          if (null !== Kr) return void Sr.holdPressOnEntity();
+          const Cr = void 0 === Lr ? null : [Lr, tr, pr];
+          return Sr.attemptAltAction(Cr)
         },
         onPlayerClickUp: () => {
-          ge.endPress()
+          Sr.endPress()
         },
-        onAfterRender: (ee, Me) => {
-          Ue.afterRender(Me), ge.afterRender(Me), ke.afterRender(Me)
+        onAfterRender: (rr, Lr) => {
+          Rr.afterRender(Lr), Sr.afterRender(Lr), yr.afterRender(Lr)
         },
         onClose: () => {
-          for (const ee of de) ee();
-          Fe.dispose(), ge.dispose(), Ue.dispose(), Fe = null, ge = null, Ue = null, Ke = null, ke = null, ie = null
+          for (const rr of Br) rr();
+          kr.dispose(), Sr.dispose(), Rr.dispose(), kr = null, Sr = null, Rr = null, Nr = null, yr = null, qr = null
         },
-        onReceivedMessageFromServer: (ee, Me) => {
-          if ("plotsPlot" === ee) Qe.receivePlot(Me);
-          else if ("plotsBlueprint" === ee) {
-            const ee = Me;
-            ge.ZK(ee), Ue.ZK(ee)
-          } else "plotsJournal" === ee ? Ke.ZK(Me) : "plotsJournalOpen" === ee ? Ke.openFromServer(Me) : "plotsPreviewEnd" === ee ? Ue.endFromServer() : "plotsGuide" === ee ? Qe.receiveGuide(Me) : "plotsGuideDone" === ee && Qe.receiveGuideDone()
+        onReceivedMessageFromServer: (rr, Lr) => {
+          if ("plotsPlot" === rr) br.receivePlot(Lr);
+          else if ("plotsBlueprint" === rr) {
+            const rr = Lr;
+            Sr.WN(rr), Rr.WN(rr)
+          } else "plotsJournal" === rr ? Nr.WN(Lr) : "plotsJournalOpen" === rr ? Nr.openFromServer(Lr) : "plotsPreviewEnd" === rr ? Rr.endFromServer() : "plotsGuide" === rr ? br.receiveGuide(Lr) : "plotsGuideDone" === rr && br.receiveGuideDone()
         }
       }
     }
   },
-  41053: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Qe
+  40773: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => br
     });
-    var Be = Pe(41046);
-    const fe = 5,
-      Ee = [0, 0, 0],
-      Ne = {
+    var pr = tr(40768);
+    const sr = 5,
+      Kr = [0, 0, 0],
+      Cr = {
         x: 0,
         y: 0,
         distSq: 0
       };
 
-    function Qe(ee, Me, Pe, Qe, Fe, ge) {
-      let [Ue, Ke, ke] = Qe;
-      const ie = (Ue + .5 - Pe[0]) ** 2 + (Ke - Pe[1]) ** 2 + (ke + .5 - Pe[2]) ** 2;
-      let de = null;
-      ie <= ge ** 2 && (Ee[0] = Ue + .5, Ee[1] = Ke + Fe, Ee[2] = ke + .5, de = Me.projectWorldPosToViewport(Ee));
-      const me = null !== de && de.x > -fe && de.x < 100 + fe && de.y > -fe && de.y < 100 + fe;
-      return (0, Be.g)(ee, !me), me ? (Ne.x = de.x, Ne.y = de.y, Ne.distSq = ie, Ne) : null
+    function br(rr, Lr, tr, br, kr, Sr) {
+      let [Rr, Nr, yr] = br;
+      const qr = (Rr + .5 - tr[0]) ** 2 + (Nr - tr[1]) ** 2 + (yr + .5 - tr[2]) ** 2;
+      let Br = null;
+      qr <= Sr ** 2 && (Kr[0] = Rr + .5, Kr[1] = Nr + kr, Kr[2] = yr + .5, Br = Lr.projectWorldPosToViewport(Kr));
+      const ar = null !== Br && Br.x > -sr && Br.x < 100 + sr && Br.y > -sr && Br.y < 100 + sr;
+      return (0, pr.c)(rr, !ar), ar ? (Cr.x = Br.x, Cr.y = Br.y, Cr.distSq = qr, Cr) : null
     }
   },
-  41740: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Be,
-      i: () => Ee
+  41508: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => pr,
+      f: () => Kr
     });
-    const Be = 1 / .6,
-      fe = {
+    const pr = 1 / .6,
+      sr = {
         kind: "smokePuff"
       };
-    class Ee {
-      constructor(ee, Me, Pe) {
-        this.style = ee, this.TK = Me, this.half = Pe, this.particles = null, this.lastFrame = -1
+    class Kr {
+      constructor(rr, Lr, tr) {
+        this.style = rr, this.Ky = Lr, this.half = tr, this.particles = null, this.lastFrame = -1
       }
-      emit(ee, Me, Pe) {
-        let Ee = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        return Pe !== this.lastFrame && (this.lastFrame = Pe, this.particles || (this.particles = ee.createParticles(function(ee, Me) {
+      emit(rr, Lr, tr) {
+        let Kr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        return tr !== this.lastFrame && (this.lastFrame = tr, this.particles || (this.particles = rr.createParticles(function(rr, Lr) {
           const [
-            [Pe, Ee, Ne],
-            [Qe, Fe, ge]
-          ] = ee.colours;
+            [tr, Kr, Cr],
+            [br, kr, Sr]
+          ] = rr.colours;
           return {
-            texture: ee.soft ? fe : "square_particle",
-            TK: Me,
-            minLifeTime: ee.life[0] / Be,
-            maxLifeTime: ee.life[1] / Be,
-            minEmitPower: ee.power[0] * Be,
-            maxEmitPower: ee.power[1] * Be,
-            minSize: ee.size[0],
-            maxSize: ee.size[1],
+            texture: rr.soft ? sr : "square_particle",
+            Ky: Lr,
+            minLifeTime: rr.life[0] / pr,
+            maxLifeTime: rr.life[1] / pr,
+            minEmitPower: rr.power[0] * pr,
+            maxEmitPower: rr.power[1] * pr,
+            minSize: rr.size[0],
+            maxSize: rr.size[1],
             emitRate: 0,
-            gravity: [0, ee.lift * Be * Be, 0],
-            dir1: [-ee.spread, 1, -ee.spread],
-            dir2: [ee.spread, 1, ee.spread],
+            gravity: [0, rr.lift * pr * pr, 0],
+            dir1: [-rr.spread, 1, -rr.spread],
+            dir2: [rr.spread, 1, rr.spread],
             colorGradients: [{
               timeFraction: 0,
-              minColor: [Pe, Ee, Ne, ee.alpha],
-              maxColor: [Qe, Fe, ge, ee.alpha]
+              minColor: [tr, Kr, Cr, rr.alpha],
+              maxColor: [br, kr, Sr, rr.alpha]
             }, {
               timeFraction: 1,
-              minColor: [Pe, Ee, Ne, 0],
-              maxColor: [Qe, Fe, ge, 0]
+              minColor: [tr, Kr, Cr, 0],
+              maxColor: [br, kr, Sr, 0]
             }],
-            blendMode: ee.blendMode
+            blendMode: rr.blendMode
           }
-        }(this.style, this.TK), {
-          pos: Me,
+        }(this.style, this.Ky), {
+          pos: Lr,
           half: this.half
-        })), this.particles.moveTo(Me, this.half), this.particles.emit(Ee), !0)
+        })), this.particles.moveTo(Lr, this.half), this.particles.emit(Kr), !0)
       }
       dispose() {
-        var ee;
-        null === (ee = this.particles) || void 0 === ee || ee.stop(), this.particles = null
+        var rr;
+        null === (rr = this.particles) || void 0 === rr || rr.stop(), this.particles = null
       }
     }
   },
-  42217: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Ne,
-      h: () => Qe,
-      l: () => Fe
+  42050: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => Cr,
+      d: () => br,
+      e: () => kr
     });
-    const Be = new Map,
-      fe = [];
+    const pr = new Map,
+      sr = [];
 
-    function Ee() {
-      for (const ee of fe) ee()
+    function Kr() {
+      for (const rr of sr) rr()
     }
 
-    function Ne(ee) {
-      var Me;
-      return Be.set(ee, (null !== (Me = Be.get(ee)) && void 0 !== Me ? Me : 0) + 1), Ee(), () => {
-        const Me = Be.get(ee) - 1;
-        0 === Me ? Be.delete(ee) : Be.set(ee, Me), Ee()
+    function Cr(rr) {
+      var Lr;
+      return pr.set(rr, (null !== (Lr = pr.get(rr)) && void 0 !== Lr ? Lr : 0) + 1), Kr(), () => {
+        const Lr = pr.get(rr) - 1;
+        0 === Lr ? pr.delete(rr) : pr.set(rr, Lr), Kr()
       }
     }
 
-    function Qe() {
-      return [...Be.keys()]
+    function br() {
+      return [...pr.keys()]
     }
 
-    function Fe(ee) {
-      fe.push(ee)
+    function kr(rr) {
+      sr.push(rr)
     }
   },
-  39374: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      A: () => ve,
-      D: () => Ge,
-      G: () => Ve,
-      J: () => ye,
-      M: () => le,
-      O: () => Le,
-      d: () => Fe,
-      h: () => ae,
-      j: () => Qe,
-      n: () => Xe,
-      o: () => ne,
-      r: () => Ie,
-      t: () => Je,
-      x: () => we
+  39072: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      C: () => Tr,
+      E: () => Jr,
+      F: () => Wr,
+      H: () => Dr,
+      J: () => Pr,
+      d: () => kr,
+      f: () => Er,
+      j: () => br,
+      n: () => nr,
+      p: () => ur,
+      q: () => gr,
+      s: () => ir,
+      v: () => Fr,
+      z: () => fr
     });
-    var Be = Pe(36);
-    const fe = {
+    var pr = tr(50);
+    const sr = {
         codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
         worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
       },
-      Ee = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      Ne = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      Qe = Ee.filter((ee => "docsButton" !== ee)),
-      Fe = Ne.filter((ee => "aiHelperButton" !== ee)),
-      ge = "codeEditorTutorials",
-      Ue = {
+      Kr = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      Cr = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      br = Kr.filter((rr => "docsButton" !== rr)),
+      kr = Cr.filter((rr => "aiHelperButton" !== rr)),
+      Sr = "codeEditorTutorials",
+      Rr = {
         codeBlockIntro: "codeBlockIntroShown",
         worldCodeIntro: "worldCodeIntroShown"
       },
-      Ke = {
+      Nr = {
         welcome: "welcomeComplete",
         docsOverview: "docsOverviewComplete",
         aiHelperOverview: "aiHelperOverviewComplete"
       };
-    let ke = null,
-      ie = null;
-    const de = new Set,
-      me = new Set;
-    let Oe = null;
-    const Re = new Set,
-      ue = new Set;
+    let yr = null,
+      qr = null;
+    const Br = new Set,
+      ar = new Set;
+    let er = null;
+    const Zr = new Set,
+      vr = new Set;
 
-    function Ze() {
-      ue.forEach((ee => {
-        ee()
+    function wr() {
+      vr.forEach((rr => {
+        rr()
       }))
     }
 
-    function Se() {
-      if (!ke) {
-        const ee = Be.k.getItem(ge);
-        ke = {
+    function xr() {
+      if (!yr) {
+        const rr = pr.h.getItem(Sr);
+        yr = {
           codeBlockIntroShown: !1,
           worldCodeIntroShown: !1,
           welcomeComplete: !1,
           docsOverviewComplete: !1,
           aiHelperOverviewComplete: !1,
-          ..."object" === typeof ee && null !== ee ? ee : {}
+          ..."object" === typeof rr && null !== rr ? rr : {}
         }
       }
-      return ke
+      return yr
     }
 
-    function re(ee) {
-      const Me = Se();
-      Me[ee] || (ke = {
-        ...Me,
-        [ee]: !0
-      }, Be.k.setItem(ge, ke))
+    function jr(rr) {
+      const Lr = xr();
+      Lr[rr] || (yr = {
+        ...Lr,
+        [rr]: !0
+      }, pr.h.setItem(Sr, yr))
     }
 
-    function Ie(ee) {
-      return "docsOverview" === ee ? Ee : "aiHelperOverview" === ee ? Ne : ie ? fe[ie] : []
+    function gr(rr) {
+      return "docsOverview" === rr ? Kr : "aiHelperOverview" === rr ? Cr : qr ? sr[qr] : []
     }
 
-    function De(ee) {
-      return ("worldCodeButton" !== ee || !Se().worldCodeIntroShown) && !Re.has(ee)
+    function cr(rr) {
+      return ("worldCodeButton" !== rr || !xr().worldCodeIntroShown) && !Zr.has(rr)
     }
 
-    function be(ee) {
-      var Me;
-      return (null === (Me = Oe) || void 0 === Me ? void 0 : Me.name) === ee ? Oe.stepsDone : de
+    function lr(rr) {
+      var Lr;
+      return (null === (Lr = er) || void 0 === Lr ? void 0 : Lr.name) === rr ? er.stepsDone : Br
     }
 
-    function ve(ee, Me) {
-      if (! function(ee) {
-          return Oe ? Oe.name === ee : "welcome" === ee
-        }(ee) || !De(Me) || be(ee).has(Me)) return !1;
-      if (Oe) return !0;
-      const Pe = Ue[Me];
-      return Pe ? !Se()[Pe] || me.has(Me) : !Se()[Ke[ee]]
+    function fr(rr, Lr) {
+      if (! function(rr) {
+          return er ? er.name === rr : "welcome" === rr
+        }(rr) || !cr(Lr) || lr(rr).has(Lr)) return !1;
+      if (er) return !0;
+      const tr = Rr[Lr];
+      return tr ? !xr()[tr] || ar.has(Lr) : !xr()[Nr[rr]]
     }
 
-    function ne(ee) {
-      var Me;
-      return null !== (Me = Ie(ee).find((Me => ve(ee, Me)))) && void 0 !== Me ? Me : null
+    function ur(rr) {
+      var Lr;
+      return null !== (Lr = gr(rr).find((Lr => fr(rr, Lr)))) && void 0 !== Lr ? Lr : null
     }
 
-    function Ae(ee) {
-      var Me;
-      re(Ke[ee]), (null === (Me = Oe) || void 0 === Me ? void 0 : Me.name) === ee && (Oe = null)
+    function Hr(rr) {
+      var Lr;
+      jr(Nr[rr]), (null === (Lr = er) || void 0 === Lr ? void 0 : Lr.name) === rr && (er = null)
     }
 
-    function ae(ee) {
-      const Me = (Oe ? [Oe.name] : ["welcome", "docsOverview"]).find((Me => ne(Me) === ee));
-      if (!Me) return;
-      be(Me).add(ee);
-      const Pe = Ue[ee];
-      Pe && (re(Pe), Oe || me.add(ee)), null === ne(Me) && Ae(Me), Ze()
+    function Er(rr) {
+      const Lr = (er ? [er.name] : ["welcome", "docsOverview"]).find((Lr => ur(Lr) === rr));
+      if (!Lr) return;
+      lr(Lr).add(rr);
+      const tr = Rr[rr];
+      tr && (jr(tr), er || ar.add(rr)), null === ur(Lr) && Hr(Lr), wr()
     }
 
-    function oe(ee, Me) {
-      const Pe = Ie(ee),
-        Be = be(ee);
-      for (let fe = Pe.indexOf(Me) - 1; fe >= 0; fe--)
-        if (Be.has(Pe[fe]) && De(Pe[fe])) return Pe[fe];
+    function Yr(rr, Lr) {
+      const tr = gr(rr),
+        pr = lr(rr);
+      for (let sr = tr.indexOf(Lr) - 1; sr >= 0; sr--)
+        if (pr.has(tr[sr]) && cr(tr[sr])) return tr[sr];
       return null
     }
 
-    function we(ee, Me) {
-      return null !== oe(ee, Me)
+    function Fr(rr, Lr) {
+      return null !== Yr(rr, Lr)
     }
 
-    function Je(ee, Me) {
-      const Pe = oe(ee, Me);
-      Pe && (be(ee).delete(Pe), Ze())
+    function ir(rr, Lr) {
+      const tr = Yr(rr, Lr);
+      tr && (lr(rr).delete(tr), wr())
     }
 
-    function Xe(ee) {
-      Ae(ee), "welcome" === ee && Ie("welcome").forEach((ee => {
-        const Me = Ue[ee];
-        Me && re(Me)
-      })), Ze()
+    function nr(rr) {
+      Hr(rr), "welcome" === rr && gr("welcome").forEach((rr => {
+        const Lr = Rr[rr];
+        Lr && jr(Lr)
+      })), wr()
     }
 
-    function le(ee) {
-      Oe = {
-        name: ee,
+    function Dr(rr) {
+      er = {
+        name: rr,
         stepsDone: new Set
-      }, Ze()
+      }, wr()
     }
 
-    function Ge() {
-      (Oe || 0 !== de.size || 0 !== me.size) && (Oe = null, de.clear(), me.clear(), Ze())
+    function Tr() {
+      (er || 0 !== Br.size || 0 !== ar.size) && (er = null, Br.clear(), ar.clear(), wr())
     }
 
-    function Ve(ee, Me) {
-      const Pe = Me ? ee : ie === ee ? null : ie;
-      Pe !== ie && (ie = Pe, Ze())
+    function Jr(rr, Lr) {
+      const tr = Lr ? rr : qr === rr ? null : qr;
+      tr !== qr && (qr = tr, wr())
     }
 
-    function ye(ee, Me) {
-      Re.has(ee) === Me && (Me ? Re.delete(ee) : Re.add(ee), Ze())
+    function Wr(rr, Lr) {
+      Zr.has(rr) === Lr && (Lr ? Zr.delete(rr) : Zr.add(rr), wr())
     }
 
-    function Le(ee) {
-      return ue.add(ee), () => {
-        ue.delete(ee)
+    function Pr(rr) {
+      return vr.add(rr), () => {
+        vr.delete(rr)
       }
     }
   },
-  41046: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => Ne,
-      g: () => Ee
+  40768: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => Cr,
+      c: () => Kr
     });
-    const Be = new WeakMap;
+    const pr = new WeakMap;
 
-    function fe(ee) {
-      let Me = Be.get(ee);
-      return Me || (Me = {
-        hidden: ee.hidden,
+    function sr(rr) {
+      let Lr = pr.get(rr);
+      return Lr || (Lr = {
+        hidden: rr.hidden,
         x: NaN,
         y: NaN
-      }, Be.set(ee, Me)), Me
+      }, pr.set(rr, Lr)), Lr
     }
 
-    function Ee(ee, Me) {
-      const Pe = fe(ee);
-      Pe.hidden !== Me && (Pe.hidden = Me, ee.hidden = Me)
+    function Kr(rr, Lr) {
+      const tr = sr(rr);
+      tr.hidden !== Lr && (tr.hidden = Lr, rr.hidden = Lr)
     }
 
-    function Ne(ee, Me, Pe) {
-      const Be = fe(ee);
-      Be.x === Me && Be.y === Pe || (Be.x = Me, Be.y = Pe, ee.style.translate = `${Me}vw ${Pe}vh`)
+    function Cr(rr, Lr, tr) {
+      const pr = sr(rr);
+      pr.x === Lr && pr.y === tr || (pr.x = Lr, pr.y = tr, rr.style.translate = `${Lr}vw ${tr}vh`)
     }
   },
-  40971: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      D: () => Ie,
-      G: () => be,
-      K: () => re,
-      O: () => Se,
-      R: () => ke,
-      V: () => me,
-      Y: () => Re,
-      _: () => fe,
-      e: () => Ue,
-      g: () => Fe,
-      k: () => Ze,
-      o: () => ge,
-      r: () => Qe,
-      s: () => Ne,
-      v: () => Ee,
-      y: () => De,
-      z: () => ie
+  40681: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      C: () => gr,
+      D: () => lr,
+      H: () => jr,
+      J: () => xr,
+      L: () => yr,
+      O: () => ar,
+      R: () => Zr,
+      U: () => sr,
+      d: () => Rr,
+      g: () => kr,
+      j: () => wr,
+      l: () => Sr,
+      p: () => br,
+      s: () => Cr,
+      w: () => Kr,
+      x: () => cr,
+      z: () => qr
     });
-    var Be = Pe(10795);
+    var pr = tr(10728);
 
-    function fe(ee) {
-      return Math.floor(ee).toLocaleString("en-US")
+    function sr(rr) {
+      return Math.floor(rr).toLocaleString("en-US")
     }
-    const Ee = 2e3,
-      Ne = .005,
-      Qe = .001,
-      Fe = 2,
-      ge = "Fluid Tank",
-      Ue = "Coolant Mixer",
-      Ke = 144;
+    const Kr = 2e3,
+      Cr = .005,
+      br = .001,
+      kr = 2,
+      Sr = "Fluid Tank",
+      Rr = "Coolant Mixer",
+      Nr = 144;
 
-    function ke(ee) {
-      const Me = ee.split("|")[0];
-      return (0, Be.k)(Me) ? Me === Be.d ? "cryo" : "water" : null
+    function yr(rr) {
+      const Lr = rr.split("|")[0];
+      return (0, pr.i)(Lr) ? Lr === pr.e ? "cryo" : "water" : null
     }
-    const ie = [
+    const qr = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 1, 0],
@@ -3593,43 +3593,43 @@ export const modules = {
         [0, 0, 1],
         [0, 0, -1]
       ],
-      de = 63;
+      Br = 63;
 
-    function me(ee) {
-      let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const Pe = Me ? function(ee, Me, Pe) {
-        const Be = ie.findIndex((Be => {
-          let [fe, Ee, Ne] = Be;
-          return fe === ee && Ee === Me && Ne === Pe
+    function ar(rr) {
+      let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const tr = Lr ? function(rr, Lr, tr) {
+        const pr = qr.findIndex((pr => {
+          let [sr, Kr, Cr] = pr;
+          return sr === rr && Kr === Lr && Cr === tr
         }));
-        return Be < 0 ? 0 : 1 << Be
-      }(Me[0], Me[1], Me[2]) : 0;
-      return "maker" === ee ? {
-        kind: ee,
-        faces: Pe
-      } : "user" === ee ? {
-        kind: ee,
-        faces: de & ~Pe
+        return pr < 0 ? 0 : 1 << pr
+      }(Lr[0], Lr[1], Lr[2]) : 0;
+      return "maker" === rr ? {
+        kind: rr,
+        faces: tr
+      } : "user" === rr ? {
+        kind: rr,
+        faces: Br & ~tr
       } : {
-        kind: ee,
-        faces: de
+        kind: rr,
+        faces: Br
       }
     }
 
-    function Oe(ee) {
-      return "pipe" === ee || "tank" === ee || "maker" === ee
+    function er(rr) {
+      return "pipe" === rr || "tank" === rr || "maker" === rr
     }
 
-    function Re(ee, Me, Pe) {
-      return 0 !== (ee.faces & 1 << Pe) && 0 !== (Me.faces & 1 << (1 ^ Pe)) && (Oe(ee.kind) || Oe(Me.kind))
+    function Zr(rr, Lr, tr) {
+      return 0 !== (rr.faces & 1 << tr) && 0 !== (Lr.faces & 1 << (1 ^ tr)) && (er(rr.kind) || er(Lr.kind))
     }
-    const ue = (ee, Me, Pe, Be) => ({
-        input: ee,
-        inputAmount: Be,
-        output: Me,
-        outputAmount: Pe
+    const vr = (rr, Lr, tr, pr) => ({
+        input: rr,
+        inputAmount: pr,
+        output: Lr,
+        outputAmount: tr
       }),
-      Ze = {
+      wr = {
         Condenser: {
           kind: "Condenser",
           opMs: 2e3,
@@ -3648,7 +3648,7 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [1, 2, 3],
-          recipes: [ue("Uranium Grit", "Uranium Pellet", 1, 12), ue("Spent Pellet", "Plutonium Pellet", 1, 4)],
+          recipes: [vr("Uranium Grit", "Uranium Pellet", 1, 12), vr("Spent Pellet", "Plutonium Pellet", 1, 4)],
           powerPerOp: 600,
           waterPerOp: 24
         },
@@ -3669,68 +3669,68 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [],
-          recipes: [ue("Biomass", "", 0, 1)],
+          recipes: [vr("Biomass", "", 0, 1)],
           powerPerOp: 720,
           waterPerOp: 144,
-          cryoMade: Ke,
+          cryoMade: Nr,
           couplable: !0,
           couplerSlot: 1
         }
       };
 
-    function Se(ee, Me) {
-      return 1e3 * (null !== Me && void 0 !== Me ? Me : 0) / ee.opMs
+    function xr(rr, Lr) {
+      return 1e3 * (null !== Lr && void 0 !== Lr ? Lr : 0) / rr.opMs
     }
 
-    function re(ee) {
-      let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const Pe = Se(Ze["Coolant Mixer"], Ke) * Me;
-      return ee <= 0 ? 0 : Math.ceil(ee / Pe - 1e-9)
+    function jr(rr) {
+      let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const tr = xr(wr["Coolant Mixer"], Nr) * Lr;
+      return rr <= 0 ? 0 : Math.ceil(rr / tr - 1e-9)
     }
-    const Ie = "baf2Water",
-      De = "baf2waterclose",
-      be = "baf2wateropen"
+    const gr = "baf2Water",
+      cr = "baf2waterclose",
+      lr = "baf2wateropen"
   },
-  42209: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Ne,
-      g: () => Ke
+  42038: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => Cr,
+      g: () => Nr
     });
-    var Be = Pe(10699),
-      fe = Pe(10729),
-      Ee = Pe(10752);
-    const Ne = [0, 0, 0, 1, 1, 1],
-      Qe = (0, fe.e)([
+    var pr = tr(10657),
+      sr = tr(10678),
+      Kr = tr(10699);
+    const Cr = [0, 0, 0, 1, 1, 1],
+      br = (0, sr.b)([
         [2, 0, 2, 6, 6, 6]
       ]),
-      Fe = (0, fe.e)([
+      kr = (0, sr.b)([
         [3, 0, 3, 5, 5, 5]
       ]),
-      ge = (0, fe.e)([
+      Sr = (0, sr.b)([
         [3, 3, 3, 5, 8, 5]
       ]),
-      Ue = [0, 1, 2, 3].map((ee => (0, fe.e)((0, fe.p)([
+      Rr = [0, 1, 2, 3].map((rr => (0, sr.b)((0, sr.n)([
         [3, 2, 0, 5, 7, 3]
-      ], ee))));
+      ], rr))));
 
-    function Ke(ee) {
+    function Nr(rr) {
       const {
-        RO: Me,
-        model: Pe,
-        blockModel: fe,
-        meta: Ke
-      } = Be.h[ee];
-      return void 0 !== Me ? Me : "CentreCross" === Pe ? Qe : null !== fe && void 0 !== fe && fe.startsWith("torch") ? Ke.halfblockPlacement === Ee.e.side ? Ue[Ke.rot - 1] : Ke.halfblockPlacement === Ee.e.top ? ge : Fe : Ne
+        Fe: Lr,
+        model: tr,
+        blockModel: sr,
+        meta: Nr
+      } = pr.i[rr];
+      return void 0 !== Lr ? Lr : "CentreCross" === tr ? br : null !== sr && void 0 !== sr && sr.startsWith("torch") ? Nr.halfblockPlacement === Kr.e.side ? Rr[Nr.rot - 1] : Nr.halfblockPlacement === Kr.e.top ? Sr : kr : Cr
     }
   },
-  40961: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => Xe,
-      g: () => le
+  40668: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => nr,
+      g: () => Dr
     });
-    var Be = Pe(10699),
-      fe = Pe(10737);
-    const Ee = [
+    var pr = tr(10657),
+      sr = tr(10687);
+    const Kr = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
@@ -3738,45 +3738,45 @@ export const modules = {
       [0, 1, 0],
       [0, -1, 0]
     ];
-    var Ne = Pe(10761),
-      Qe = Pe(40749),
-      Fe = Pe(10752);
-    const ge = {
+    var Cr = tr(10706),
+      br = tr(40460),
+      kr = tr(10699);
+    const Sr = {
       1: [0, -1],
       2: [-1, 0],
       3: [0, 1],
       4: [1, 0]
     };
 
-    function Ue(ee) {
-      let [Me, Pe] = ee;
-      return [-Pe, Me]
+    function Rr(rr) {
+      let [Lr, tr] = rr;
+      return [-tr, Lr]
     }
 
-    function Ke(ee, Me) {
-      return ee[0] === Me[0] && ee[1] === Me[1]
+    function Nr(rr, Lr) {
+      return rr[0] === Lr[0] && rr[1] === Lr[1]
     }
 
-    function ke(ee, Me) {
-      return ee[0] * Me[0] + ee[1] * Me[1] === 0
+    function yr(rr, Lr) {
+      return rr[0] * Lr[0] + rr[1] * Lr[1] === 0
     }
-    const ie = [
+    const qr = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
       [0, 0, -1]
     ];
-    var de = Pe(10793);
+    var Br = tr(10720);
 
-    function me(ee, Me, Pe, Be, fe) {
-      return Me < de.p || Me >= de.p + de.q || Math.floor(ee / de.t) === Math.floor(Be / de.t) && Math.floor(Pe / de.t) === Math.floor(fe / de.t)
+    function ar(rr, Lr, tr, pr, sr) {
+      return Lr < Br.u || Lr >= Br.u + Br.x || Math.floor(rr / Br.E) === Math.floor(pr / Br.E) && Math.floor(tr / Br.E) === Math.floor(sr / Br.E)
     }
-    const Oe = "Splitter",
-      Re = "Sorting Gate",
-      ue = new Set(de.B),
-      Ze = new Set([...de.B, "Belt Loader", "Fast Loader", Re]),
-      Se = new Set(de.s),
-      re = [
+    const er = "Splitter",
+      Zr = "Sorting Gate",
+      vr = new Set(Br.Q),
+      wr = new Set([...Br.Q, "Belt Loader", "Fast Loader", Zr]),
+      xr = new Set(Br.B),
+      jr = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 0, 1],
@@ -3785,259 +3785,259 @@ export const modules = {
         [0, -1, 0]
       ];
 
-    function Ie(ee) {
-      var Me, Pe;
-      return null !== (Me = null === (Pe = Be.h[ee]) || void 0 === Pe ? void 0 : Pe.meta.rootName) && void 0 !== Me ? Me : ""
+    function gr(rr) {
+      var Lr, tr;
+      return null !== (Lr = null === (tr = pr.i[rr]) || void 0 === tr ? void 0 : tr.meta.rootName) && void 0 !== Lr ? Lr : ""
     }
 
-    function De(ee) {
-      return Ie(ee) === de.h && (0, de.P)(Be.h[ee].name)
+    function cr(rr) {
+      return gr(rr) === Br.j && (0, Br._)(pr.i[rr].name)
     }
-    var be = Pe(10745),
-      ve = Pe(10777);
-    const ne = [
+    var lr = tr(10694),
+      fr = tr(10711);
+    const ur = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
       [0, 0, -1]
     ];
 
-    function Ae(ee) {
-      var Me, Pe;
-      const fe = null === (Me = Be.h[ee]) || void 0 === Me ? void 0 : Me.meta;
-      return (null === fe || void 0 === fe ? void 0 : fe.rootName) !== ve.m ? null : {
-        rot: null !== (Pe = fe.rot) && void 0 !== Pe ? Pe : 1,
-        half: (0, ve.d)(fe.rootName, fe.metaStr)
+    function Hr(rr) {
+      var Lr, tr;
+      const sr = null === (Lr = pr.i[rr]) || void 0 === Lr ? void 0 : Lr.meta;
+      return (null === sr || void 0 === sr ? void 0 : sr.rootName) !== fr.i ? null : {
+        rot: null !== (tr = sr.rot) && void 0 !== tr ? tr : 1,
+        half: (0, fr.c)(sr.rootName, sr.metaStr)
       }
     }
 
-    function ae(ee, Me, Pe, Be) {
-      return Ae(ee(Me, Pe, Be))
+    function Er(rr, Lr, tr, pr) {
+      return Hr(rr(Lr, tr, pr))
     }
 
-    function oe(ee, Me, Pe, Be, fe) {
+    function Yr(rr, Lr, tr, pr, sr) {
       let {
-        rot: Ee,
-        half: Ne
-      } = fe;
-      const [Qe, Fe] = (0, ve.j)(Ee, Ne), ge = ae(ee, Me + Qe, Pe, Be + Fe);
-      return null !== ge && ge.rot === Ee && ge.half === ve.o[Ne]
+        rot: Kr,
+        half: Cr
+      } = sr;
+      const [br, kr] = (0, fr.g)(Kr, Cr), Sr = Er(rr, Lr + br, tr, pr + kr);
+      return null !== Sr && Sr.rot === Kr && Sr.half === fr.m[Cr]
     }
-    var we = Pe(40968);
-    const Je = [new class {
+    var Fr = tr(40676);
+    const ir = [new class {
       constructor() {
-        this.reshapeOffsets = ie
+        this.reshapeOffsets = qr
       }
-      handles(ee) {
-        var Me;
-        return "Stairs" === (null === (Me = Be.h[ee]) || void 0 === Me ? void 0 : Me.model)
+      handles(rr) {
+        var Lr;
+        return "Stairs" === (null === (Lr = pr.i[rr]) || void 0 === Lr ? void 0 : Lr.model)
       }
-      affects(ee) {
-        return this.handles(ee)
+      affects(rr) {
+        return this.handles(rr)
       }
-      shape(ee, Me, Pe, fe, Ee) {
-        const Ne = this.stairsOf(Ee),
-          Qe = this.cornerAt(ee, Me, Pe, fe, Ne),
-          ge = Ne.half === Fe.e.top ? "top" : "bot";
-        return (0, Be.j)(`${Be.h[Ee].meta.rootName}|meta|rot${Ne.rot}|${ge}${null===Qe?"":`|${Qe}`}`)
+      shape(rr, Lr, tr, sr, Kr) {
+        const Cr = this.stairsOf(Kr),
+          br = this.cornerAt(rr, Lr, tr, sr, Cr),
+          Sr = Cr.half === kr.e.top ? "top" : "bot";
+        return (0, pr.m)(`${pr.i[Kr].meta.rootName}|meta|rot${Cr.rot}|${Sr}${null===br?"":`|${br}`}`)
       }
-      stairsOf(ee) {
+      stairsOf(rr) {
         const {
-          rot: Me,
-          halfblockPlacement: Pe
-        } = Be.h[ee].meta;
+          rot: Lr,
+          halfblockPlacement: tr
+        } = pr.i[rr].meta;
         return {
-          rot: Me,
-          half: Pe
+          rot: Lr,
+          half: tr
         }
       }
-      stairsAt(ee, Me, Pe, Be) {
-        const fe = ee(Me, Pe, Be);
-        return this.handles(fe) ? this.stairsOf(fe) : null
+      stairsAt(rr, Lr, tr, pr) {
+        const sr = rr(Lr, tr, pr);
+        return this.handles(sr) ? this.stairsOf(sr) : null
       }
-      cornerAt(ee, Me, Pe, Be, fe) {
+      cornerAt(rr, Lr, tr, pr, sr) {
         let {
-          rot: Ee,
-          half: Ne
-        } = fe;
-        const Qe = ge[Ee],
-          Fe = fe => {
-            let [Qe, Fe] = fe;
-            const ge = this.stairsAt(ee, Me + Qe, Pe, Be + Fe);
-            return null !== ge && ge.rot === Ee && ge.half === Ne
+          rot: Kr,
+          half: Cr
+        } = sr;
+        const br = Sr[Kr],
+          kr = sr => {
+            let [br, kr] = sr;
+            const Sr = this.stairsAt(rr, Lr + br, tr, pr + kr);
+            return null !== Sr && Sr.rot === Kr && Sr.half === Cr
           },
-          ie = this.stairsAt(ee, Me + Qe[0], Pe, Be + Qe[1]);
-        if (null !== ie && ie.half === Ne) {
-          const ee = ge[ie.rot];
-          if (ke(Qe, ee) && !Fe([-ee[0], -ee[1]])) return Ke(ee, Ue(Qe)) ? "outerLeft" : "outerRight"
+          qr = this.stairsAt(rr, Lr + br[0], tr, pr + br[1]);
+        if (null !== qr && qr.half === Cr) {
+          const rr = Sr[qr.rot];
+          if (yr(br, rr) && !kr([-rr[0], -rr[1]])) return Nr(rr, Rr(br)) ? "outerLeft" : "outerRight"
         }
-        const de = this.stairsAt(ee, Me - Qe[0], Pe, Be - Qe[1]);
-        if (null !== de && de.half === Ne) {
-          const ee = ge[de.rot];
-          if (ke(Qe, ee) && !Fe(ee)) return Ke(ee, Ue(Qe)) ? "innerLeft" : "innerRight"
+        const Br = this.stairsAt(rr, Lr - br[0], tr, pr - br[1]);
+        if (null !== Br && Br.half === Cr) {
+          const rr = Sr[Br.rot];
+          if (yr(br, rr) && !kr(rr)) return Nr(rr, Rr(br)) ? "innerLeft" : "innerRight"
         }
         return null
       }
     }, new class {
       constructor() {
-        this.reshapeOffsets = Ee, this.rootIds = new Set(fe.i.map((ee => (0, Be.j)(ee))))
+        this.reshapeOffsets = Kr, this.rootIds = new Set(sr.f.map((rr => (0, pr.m)(rr))))
       }
-      handles(ee) {
-        var Me;
-        const Pe = null === (Me = Be.h[ee]) || void 0 === Me ? void 0 : Me.meta;
-        return void 0 !== Pe && this.rootIds.has(Pe.rootId)
+      handles(rr) {
+        var Lr;
+        const tr = null === (Lr = pr.i[rr]) || void 0 === Lr ? void 0 : Lr.meta;
+        return void 0 !== tr && this.rootIds.has(tr.rootId)
       }
-      affects(ee) {
-        return this.handles(ee)
+      affects(rr) {
+        return this.handles(rr)
       }
-      placedBy(ee) {
-        return Be.h[ee].meta.rootName === fe.q ? null : fe.q
+      placedBy(rr) {
+        return pr.i[rr].meta.rootName === sr.m ? null : sr.m
       }
-      shape(ee, Me, Pe, Ee, Ne) {
+      shape(rr, Lr, tr, Kr, Cr) {
         const {
-          rootId: Qe,
-          rootName: Fe,
-          rot: ge
-        } = Be.h[Ne].meta;
-        let Ue = 0;
-        return fe.w[ge].forEach(((fe, Ne) => {
-          var Fe;
-          let [Ke, ke, ie] = fe;
-          const de = null === (Fe = Be.h[ee(Me + Ke, Pe + ke, Ee + ie)]) || void 0 === Fe ? void 0 : Fe.meta;
-          (null === de || void 0 === de ? void 0 : de.rootId) === Qe && de.rot === ge && (Ue |= 1 << Ne)
-        })), (0, Be.j)((0, fe.g)(Fe, ge, Ue))
+          rootId: br,
+          rootName: kr,
+          rot: Sr
+        } = pr.i[Cr].meta;
+        let Rr = 0;
+        return sr.t[Sr].forEach(((sr, Cr) => {
+          var kr;
+          let [Nr, yr, qr] = sr;
+          const Br = null === (kr = pr.i[rr(Lr + Nr, tr + yr, Kr + qr)]) || void 0 === kr ? void 0 : kr.meta;
+          (null === Br || void 0 === Br ? void 0 : Br.rootId) === br && Br.rot === Sr && (Rr |= 1 << Cr)
+        })), (0, pr.m)((0, sr.c)(kr, Sr, Rr))
       }
-    }, ...Ne.d.map((ee => new Qe.d(ee))), new class {
+    }, ...Cr.d.map((rr => new br.b(rr))), new class {
       constructor() {
-        this.reshapeOffsets = re
+        this.reshapeOffsets = jr
       }
-      handles(ee) {
-        const Me = Ie(ee);
-        return ue.has(Me) || Me === de.h
+      handles(rr) {
+        const Lr = gr(rr);
+        return vr.has(Lr) || Lr === Br.j
       }
-      affects(ee) {
-        const Me = Ie(ee);
-        return Ze.has(Me) || Se.has(Me) || Me === Oe || Me === de.h || void 0 !== de.e[Me]
+      affects(rr) {
+        const Lr = gr(rr);
+        return wr.has(Lr) || xr.has(Lr) || Lr === er || Lr === Br.j || void 0 !== Br.d[Lr]
       }
-      shape(ee, Me, Pe, fe, Ee, Ne) {
+      shape(rr, Lr, tr, sr, Kr, Cr) {
         const {
-          rootName: Qe,
-          rot: Fe
-        } = Be.h[Ee].meta;
-        return Qe === de.h ? Ne ? Ee : function(ee, Me, Pe, fe, Ee) {
-          const [Ne, Qe] = de.f[Ee - 1];
-          for (let Fe = 1; Fe <= de.A; Fe++) {
-            const [ge, Ue] = [Me - Ne * Fe, fe - Qe * Fe], Ke = ee(ge, Pe, Ue);
-            if (Ie(Ke) === de.h && Be.h[Ke].meta.rot === Ee && me(Me, Pe, fe, ge, Ue)) return (0, Be.j)((0, de.Y)(Ee, !De(Ke)))
+          rootName: br,
+          rot: kr
+        } = pr.i[Kr].meta;
+        return br === Br.j ? Cr ? Kr : function(rr, Lr, tr, sr, Kr) {
+          const [Cr, br] = Br.f[Kr - 1];
+          for (let kr = 1; kr <= Br.P; kr++) {
+            const [Sr, Rr] = [Lr - Cr * kr, sr - br * kr], Nr = rr(Sr, tr, Rr);
+            if (gr(Nr) === Br.j && pr.i[Nr].meta.rot === Kr && ar(Lr, tr, sr, Sr, Rr)) return (0, pr.m)((0, Br.hb)(Kr, !cr(Nr)))
           }
-          return (0, Be.j)((0, de.Y)(Ee, !1))
-        }(ee, Me, Pe, fe, Fe) : (0, Be.j)((0, de.F)(Qe, Fe, function(ee, Me, Pe, fe, Ee) {
-          const [Ne, Qe] = de.f[Ee - 1], Fe = (Ee, Ne) => function(ee, Me, Pe) {
-            var fe;
-            const Ee = null === (fe = Be.h[ee]) || void 0 === fe ? void 0 : fe.meta;
-            if (!Ee) return !1;
-            const Ne = Ee.rootName,
-              Qe = Ze.has(Ne) || De(ee);
-            if (!Qe && !Se.has(Ne) && Ne !== Oe) return !1;
-            const [Fe, ge] = de.f[Ee.rot - 1];
-            if (Qe && Fe === -Me && ge === -Pe) return !0;
-            if (Se.has(Ne)) return Fe === Me && ge === Pe;
-            const Ue = Be.h[ee].name;
-            return (Ne === Oe ? (0, de.V)(Ue, Fe, ge) : Ne === Re ? [(0, de.H)(Ue, Fe, ge)] : []).some((ee => {
-              let [Be, fe] = ee;
-              return Be === -Me && fe === -Pe
+          return (0, pr.m)((0, Br.hb)(Kr, !1))
+        }(rr, Lr, tr, sr, kr) : (0, pr.m)((0, Br.S)(br, kr, function(rr, Lr, tr, sr, Kr) {
+          const [Cr, br] = Br.f[Kr - 1], kr = (Kr, Cr) => function(rr, Lr, tr) {
+            var sr;
+            const Kr = null === (sr = pr.i[rr]) || void 0 === sr ? void 0 : sr.meta;
+            if (!Kr) return !1;
+            const Cr = Kr.rootName,
+              br = wr.has(Cr) || cr(rr);
+            if (!br && !xr.has(Cr) && Cr !== er) return !1;
+            const [kr, Sr] = Br.f[Kr.rot - 1];
+            if (br && kr === -Lr && Sr === -tr) return !0;
+            if (xr.has(Cr)) return kr === Lr && Sr === tr;
+            const Rr = pr.i[rr].name;
+            return (Cr === er ? (0, Br.db)(Rr, kr, Sr) : Cr === Zr ? [(0, Br.U)(Rr, kr, Sr)] : []).some((rr => {
+              let [pr, sr] = rr;
+              return pr === -Lr && sr === -tr
             }))
-          }(ee(Me + Ee, Pe, fe + Ne), Ee, Ne), ge = ee(Me - Ne, Pe, fe - Qe), Ue = Ie(ge) === Oe && Be.h[ge].meta.rot === Ee, Ke = 1 === de.e[Ie(ee(Me, Pe - 1, fe))] || -1 === de.e[Ie(ee(Me, Pe + 1, fe))];
-          if (Ke || Ue || Fe(-Ne, -Qe)) return null;
-          const ke = Fe(-Qe, Ne),
-            ie = Fe(Qe, -Ne);
-          if (ke === ie) return null;
-          return ke ? "turnLeft" : "turnRight"
-        }(ee, Me, Pe, fe, Fe)))
+          }(rr(Lr + Kr, tr, sr + Cr), Kr, Cr), Sr = rr(Lr - Cr, tr, sr - br), Rr = gr(Sr) === er && pr.i[Sr].meta.rot === Kr, Nr = 1 === Br.d[gr(rr(Lr, tr - 1, sr))] || -1 === Br.d[gr(rr(Lr, tr + 1, sr))];
+          if (Nr || Rr || kr(-Cr, -br)) return null;
+          const yr = kr(-br, Cr),
+            qr = kr(br, -Cr);
+          if (yr === qr) return null;
+          return yr ? "turnLeft" : "turnRight"
+        }(rr, Lr, tr, sr, kr)))
       }
     }, new class {
       constructor() {
-        this.reshapeOffsets = ne, this.rootId = (0, Be.j)(ve.m)
+        this.reshapeOffsets = ur, this.rootId = (0, pr.m)(fr.i)
       }
-      handles(ee) {
-        var Me;
-        return (null === (Me = Be.h[ee]) || void 0 === Me ? void 0 : Me.meta.rootId) === this.rootId
+      handles(rr) {
+        var Lr;
+        return (null === (Lr = pr.i[rr]) || void 0 === Lr ? void 0 : Lr.meta.rootId) === this.rootId
       }
-      affects(ee) {
-        return this.handles(ee)
+      affects(rr) {
+        return this.handles(rr)
       }
-      shape(ee, Me, Pe, fe, Ee, Ne) {
-        const Qe = Ae(Ee);
-        return (0, Be.j)((Fe = Qe.rot, null !== (ge = Ne ? this.reshapedHalf(ee, Me, Pe, fe, Qe) : this.placedHalf(ee, Me, Pe, fe, Qe.rot)) ? (0, ve.b)(ve.m, Fe, ge) : 1 === Fe ? ve.m : `${ve.m}|meta|rot${Fe}`));
-        var Fe, ge
+      shape(rr, Lr, tr, sr, Kr, Cr) {
+        const br = Hr(Kr);
+        return (0, pr.m)((kr = br.rot, null !== (Sr = Cr ? this.reshapedHalf(rr, Lr, tr, sr, br) : this.placedHalf(rr, Lr, tr, sr, br.rot)) ? (0, fr.b)(fr.i, kr, Sr) : 1 === kr ? fr.i : `${fr.i}|meta|rot${kr}`));
+        var kr, Sr
       }
-      placedHalf(ee, Me, Pe, Be, fe) {
-        const [Ee, Ne] = be.e[fe];
-        for (const [Qe, Fe] of [
+      placedHalf(rr, Lr, tr, pr, sr) {
+        const [Kr, Cr] = lr.c[sr];
+        for (const [br, kr] of [
             ["right", 1],
             ["left", -1]
           ]) {
-          const ge = Me + Fe * Ee,
-            Ue = Be + Fe * Ne,
-            Ke = ae(ee, ge, Pe, Ue);
-          if (null !== Ke && Ke.rot === fe && (null === Ke.half || !oe(ee, ge, Pe, Ue, Ke))) return Qe
+          const Sr = Lr + kr * Kr,
+            Rr = pr + kr * Cr,
+            Nr = Er(rr, Sr, tr, Rr);
+          if (null !== Nr && Nr.rot === sr && (null === Nr.half || !Yr(rr, Sr, tr, Rr, Nr))) return br
         }
         return null
       }
-      reshapedHalf(ee, Me, Pe, Be, fe) {
-        if (null !== fe.half && oe(ee, Me, Pe, Be, fe)) return fe.half;
-        for (const Ee of ["right", "left"]) {
-          const [Ne, Qe] = (0, ve.j)(fe.rot, Ee), Fe = ae(ee, Me + Ne, Pe, Be + Qe);
-          if (null !== Fe && Fe.rot === fe.rot && Fe.half === ve.o[Ee]) return Ee
+      reshapedHalf(rr, Lr, tr, pr, sr) {
+        if (null !== sr.half && Yr(rr, Lr, tr, pr, sr)) return sr.half;
+        for (const Kr of ["right", "left"]) {
+          const [Cr, br] = (0, fr.g)(sr.rot, Kr), kr = Er(rr, Lr + Cr, tr, pr + br);
+          if (null !== kr && kr.rot === sr.rot && kr.half === fr.m[Kr]) return Kr
         }
         return null
       }
-    }, new we.c];
+    }, new Fr.c];
 
-    function Xe(ee, Me, Pe, Be, fe) {
-      let Ee = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-      for (const Ne of Je)
-        if (Ne.handles(fe)) return Ne.shape(ee, Me, Pe, Be, fe, Ee);
-      return fe
+    function nr(rr, Lr, tr, pr, sr) {
+      let Kr = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+      for (const Cr of ir)
+        if (Cr.handles(sr)) return Cr.shape(rr, Lr, tr, pr, sr, Kr);
+      return sr
     }
 
-    function le(ee) {
-      for (const Be of Je) {
-        var Me, Pe;
-        if (Be.handles(ee)) return null !== (Me = null === (Pe = Be.placedBy) || void 0 === Pe ? void 0 : Pe.call(Be, ee)) && void 0 !== Me ? Me : null
+    function Dr(rr) {
+      for (const pr of ir) {
+        var Lr, tr;
+        if (pr.handles(rr)) return null !== (Lr = null === (tr = pr.placedBy) || void 0 === tr ? void 0 : tr.call(pr, rr)) && void 0 !== Lr ? Lr : null
       }
       return null
     }
   },
-  40968: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => ve,
-      d: () => Se,
-      e: () => Ze
+  40676: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => fr,
+      f: () => xr,
+      g: () => wr
     });
-    var Be = Pe(10699),
-      fe = Pe(10724),
-      Ee = Pe(10795),
-      Ne = Pe(40971),
-      Qe = Pe(10793);
-    const Fe = (0, Ne.V)("pipe"),
-      ge = (0, Ne.V)("tank"),
-      Ue = (0, Ne.V)("port"),
-      Ke = "Reactor Port";
+    var pr = tr(10657),
+      sr = tr(10671),
+      Kr = tr(10728),
+      Cr = tr(40681),
+      br = tr(10720);
+    const kr = (0, Cr.O)("pipe"),
+      Sr = (0, Cr.O)("tank"),
+      Rr = (0, Cr.O)("port"),
+      Nr = "Reactor Port";
 
-    function ke(ee, Me, Pe) {
-      const Be = new Set([Ee.g, Ee.d, Ke, ...Me, ...Pe, ...ee ? [Ne.o] : []]);
+    function yr(rr, Lr, tr) {
+      const pr = new Set([Kr.g, Kr.e, Nr, ...Lr, ...tr, ...rr ? [Cr.l] : []]);
       return {
-        makers: new Set(Me),
-        roots: Be
+        makers: new Set(Lr),
+        roots: pr
       }
     }
-    const ie = {
-        water: ke(!0, ["Condenser"], ["Centrifuge", "Synthesizer", Ne.e]),
-        cryo: ke(!1, [Ne.e], [])
+    const qr = {
+        water: yr(!0, ["Condenser"], ["Centrifuge", "Synthesizer", Cr.d]),
+        cryo: yr(!1, [Cr.d], [])
       },
-      de = new Set([...ie.water.roots, ...ie.cryo.roots]),
-      me = {
+      Br = new Set([...qr.water.roots, ...qr.cryo.roots]),
+      ar = {
         nx: [-1, 0, 0],
         ny: [0, -1, 0],
         nz: [0, 0, -1],
@@ -4045,140 +4045,140 @@ export const modules = {
         py: [0, 1, 0],
         pz: [0, 0, 1]
       },
-      Oe = fe.e.map((ee => me[ee])),
-      Re = Oe.map((ee => {
-        let [Me, Pe, Be] = ee;
-        return Ne.z.findIndex((ee => {
-          let [fe, Ee, Ne] = ee;
-          return fe === Me && Ee === Pe && Ne === Be
+      er = sr.f.map((rr => ar[rr])),
+      Zr = er.map((rr => {
+        let [Lr, tr, pr] = rr;
+        return Cr.z.findIndex((rr => {
+          let [sr, Kr, Cr] = rr;
+          return sr === Lr && Kr === tr && Cr === pr
         }))
       }));
 
-    function ue(ee) {
-      let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
-      const Pe = Be.h[ee],
-        fe = null === Pe || void 0 === Pe ? void 0 : Pe.meta.rootName,
-        ke = ie[Me];
-      if (!fe || !ke.roots.has(fe)) return null;
-      if ((0, Ee.k)(fe)) return (0, Ne.R)(Pe.name) === Me ? Fe : null;
-      if (fe === Ne.o) return ge;
-      if (fe === Ke) return Pe.name.endsWith("|Water") ? Ue : null;
-      const [de, me] = Qe.f[(Pe.meta.rot || 1) - 1];
-      return (0, Ne.V)(ke.makers.has(fe) ? "maker" : "user", [-de, 0, -me])
+    function vr(rr) {
+      let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
+      const tr = pr.i[rr],
+        sr = null === tr || void 0 === tr ? void 0 : tr.meta.rootName,
+        yr = qr[Lr];
+      if (!sr || !yr.roots.has(sr)) return null;
+      if ((0, Kr.i)(sr)) return (0, Cr.L)(tr.name) === Lr ? kr : null;
+      if (sr === Cr.l) return Sr;
+      if (sr === Nr) return tr.name.endsWith("|Water") ? Rr : null;
+      const [Br, ar] = br.f[(tr.meta.rot || 1) - 1];
+      return (0, Cr.O)(yr.makers.has(sr) ? "maker" : "user", [-Br, 0, -ar])
     }
 
-    function Ze(ee, Me, Pe, fe) {
-      let Ee = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
+    function wr(rr, Lr, tr, sr) {
+      let Kr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
       const {
-        makers: Qe
-      } = ie[Ee];
-      return Oe.some(((ge, Ue) => {
-        var Ke, ke;
-        let [ie, de, me] = ge;
-        const Oe = ee(Me + ie, Pe + de, fe + me),
-          Ze = ue(Oe, Ee);
-        return null !== Ze && Qe.has(null !== (Ke = null === (ke = Be.h[Oe]) || void 0 === ke ? void 0 : ke.meta.rootName) && void 0 !== Ke ? Ke : "") && !(0, Ne.Y)(Fe, Ze, Re[Ue])
+        makers: br
+      } = qr[Kr];
+      return er.some(((Sr, Rr) => {
+        var Nr, yr;
+        let [qr, Br, ar] = Sr;
+        const er = rr(Lr + qr, tr + Br, sr + ar),
+          wr = vr(er, Kr);
+        return null !== wr && br.has(null !== (Nr = null === (yr = pr.i[er]) || void 0 === yr ? void 0 : yr.meta.rootName) && void 0 !== Nr ? Nr : "") && !(0, Cr.R)(kr, wr, Zr[Rr])
       }))
     }
 
-    function Se(ee) {
-      const Me = Be.h[ee];
-      return Me ? (0, Ne.R)(Me.name) : null
+    function xr(rr) {
+      const Lr = pr.i[rr];
+      return Lr ? (0, Cr.L)(Lr.name) : null
     }
-    let re = null;
+    let jr = null;
 
-    function Ie(ee) {
-      if (!re) {
-        re = new Map;
-        for (const ee of ["water", "cryo"])
-          for (let Me = 0; Me < 64; Me++)
-            for (const Pe of [!1, !0]) re.set((0, Ee.m)(ee, Me, Pe), {
-              Si: ee,
-              mask: Me,
-              full: Pe
+    function gr(rr) {
+      if (!jr) {
+        jr = new Map;
+        for (const rr of ["water", "cryo"])
+          for (let Lr = 0; Lr < 64; Lr++)
+            for (const tr of [!1, !0]) jr.set((0, Kr.j)(rr, Lr, tr), {
+              oq: rr,
+              mask: Lr,
+              full: tr
             })
       }
-      return re.get(ee)
+      return jr.get(rr)
     }
-    const De = new Map(Array.from({
-      length: Ee.i + 1
-    }, ((ee, Me) => [(0, Ee.n)(Me), Me])));
+    const cr = new Map(Array.from({
+      length: Kr.h + 1
+    }, ((rr, Lr) => [(0, Kr.l)(Lr), Lr])));
 
-    function be(ee, Me, Pe, fe, Ee, Ne) {
-      return Oe.some(((Qe, Fe) => {
-        var ge, Ue, Ke;
-        let [ke, ie, de] = Qe;
-        if (0 === (Ne >> Fe & 1)) return !1;
-        const me = null !== (ge = null === (Ue = Be.h[ee(Me + ke, Pe + ie, fe + de)]) || void 0 === Ue ? void 0 : Ue.name) && void 0 !== ge ? ge : "",
-          Oe = Ie(me);
-        return Oe ? Oe.Si === Ee && Oe.full : (null !== (Ke = function(ee) {
-          var Me;
-          return null !== (Me = De.get(ee)) && void 0 !== Me ? Me : null
-        }(me)) && void 0 !== Ke ? Ke : 0) > 0
+    function lr(rr, Lr, tr, sr, Kr, Cr) {
+      return er.some(((br, kr) => {
+        var Sr, Rr, Nr;
+        let [yr, qr, Br] = br;
+        if (0 === (Cr >> kr & 1)) return !1;
+        const ar = null !== (Sr = null === (Rr = pr.i[rr(Lr + yr, tr + qr, sr + Br)]) || void 0 === Rr ? void 0 : Rr.name) && void 0 !== Sr ? Sr : "",
+          er = gr(ar);
+        return er ? er.oq === Kr && er.full : (null !== (Nr = function(rr) {
+          var Lr;
+          return null !== (Lr = cr.get(rr)) && void 0 !== Lr ? Lr : null
+        }(ar)) && void 0 !== Nr ? Nr : 0) > 0
       }))
     }
-    class ve {
+    class fr {
       constructor() {
-        this.reshapeOffsets = Oe
+        this.reshapeOffsets = er
       }
-      handles(ee) {
-        return null !== Se(ee)
+      handles(rr) {
+        return null !== xr(rr)
       }
-      affects(ee) {
-        var Me, Pe;
-        return de.has(null !== (Me = null === (Pe = Be.h[ee]) || void 0 === Pe ? void 0 : Pe.meta.rootName) && void 0 !== Me ? Me : "")
+      affects(rr) {
+        var Lr, tr;
+        return Br.has(null !== (Lr = null === (tr = pr.i[rr]) || void 0 === tr ? void 0 : tr.meta.rootName) && void 0 !== Lr ? Lr : "")
       }
-      placedBy(ee) {
-        var Me;
-        return (null === (Me = Be.h[ee]) || void 0 === Me ? void 0 : Me.meta.rootName) === Ee.d ? Ee.g : null
+      placedBy(rr) {
+        var Lr;
+        return (null === (Lr = pr.i[rr]) || void 0 === Lr ? void 0 : Lr.meta.rootName) === Kr.e ? Kr.g : null
       }
-      shape(ee, Me, Pe, fe, Qe, ge) {
-        var Ue, Ke, ke;
-        const ie = null !== (Ue = null === (Ke = Be.h[Qe]) || void 0 === Ke ? void 0 : Ke.name) && void 0 !== Ue ? Ue : "",
-          de = ge || ie !== Ee.g ? null !== (ke = (0, Ne.R)(ie)) && void 0 !== ke ? ke : "water" : function(ee, Me, Pe, Be) {
-            return Oe.some(((fe, Ee) => {
-              let [Qe, ge, Ue] = fe;
-              const Ke = ue(ee(Me + Qe, Pe + ge, Be + Ue), "cryo");
-              return null !== Ke && "port" !== Ke.kind && (0, Ne.Y)(Fe, Ke, Re[Ee])
+      shape(rr, Lr, tr, sr, br, Sr) {
+        var Rr, Nr, yr;
+        const qr = null !== (Rr = null === (Nr = pr.i[br]) || void 0 === Nr ? void 0 : Nr.name) && void 0 !== Rr ? Rr : "",
+          Br = Sr || qr !== Kr.g ? null !== (yr = (0, Cr.L)(qr)) && void 0 !== yr ? yr : "water" : function(rr, Lr, tr, pr) {
+            return er.some(((sr, Kr) => {
+              let [br, Sr, Rr] = sr;
+              const Nr = vr(rr(Lr + br, tr + Sr, pr + Rr), "cryo");
+              return null !== Nr && "port" !== Nr.kind && (0, Cr.R)(kr, Nr, Zr[Kr])
             })) ? "cryo" : "water"
-          }(ee, Me, Pe, fe),
-          me = function(ee, Me, Pe, Be) {
-            let fe = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
-              Ee = 0;
-            return Oe.forEach(((Qe, ge) => {
-              let [Ue, Ke, ke] = Qe;
-              const ie = ue(ee(Me + Ue, Pe + Ke, Be + ke), fe);
-              ie && (0, Ne.Y)(Fe, ie, Re[ge]) && (Ee |= 1 << ge)
-            })), Ee
-          }(ee, Me, Pe, fe, de),
-          Ze = ge ? function(ee) {
-            var Me;
-            return !0 === (null === (Me = Ie(ee)) || void 0 === Me ? void 0 : Me.full)
-          }(ie) : be(ee, Me, Pe, fe, de, me);
-        return (0, Be.j)((0, Ee.m)(de, me, Ze))
+          }(rr, Lr, tr, sr),
+          ar = function(rr, Lr, tr, pr) {
+            let sr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
+              Kr = 0;
+            return er.forEach(((br, Sr) => {
+              let [Rr, Nr, yr] = br;
+              const qr = vr(rr(Lr + Rr, tr + Nr, pr + yr), sr);
+              qr && (0, Cr.R)(kr, qr, Zr[Sr]) && (Kr |= 1 << Sr)
+            })), Kr
+          }(rr, Lr, tr, sr, Br),
+          wr = Sr ? function(rr) {
+            var Lr;
+            return !0 === (null === (Lr = gr(rr)) || void 0 === Lr ? void 0 : Lr.full)
+          }(qr) : lr(rr, Lr, tr, sr, Br, ar);
+        return (0, pr.m)((0, Kr.j)(Br, ar, wr))
       }
     }
   },
-  39381: (ee, Me, Pe) => {
-    function Be(ee, Me) {
-      return null === ee || null === Me ? ee === Me : ee[0] === Me[0] && ee[1] === Me[1] && ee[2] === Me[2]
+  39074: (rr, Lr, tr) => {
+    function pr(rr, Lr) {
+      return null === rr || null === Lr ? rr === Lr : rr[0] === Lr[0] && rr[1] === Lr[1] && rr[2] === Lr[2]
     }
 
-    function fe(ee) {
-      return [ee[0] + .5, ee[1] + .5, ee[2] + .5]
+    function sr(rr) {
+      return [rr[0] + .5, rr[1] + .5, rr[2] + .5]
     }
-    Pe.d(Me, {
-      c: () => fe,
-      e: () => Be
+    tr.d(Lr, {
+      e: () => sr,
+      i: () => pr
     })
   },
-  40699: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Be,
-      f: () => Ee
+  40401: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => pr,
+      g: () => Kr
     });
-    const Be = ["Chest", "Loot Chest", "Moonstone Chest"],
-      fe = [{
+    const pr = ["Chest", "Loot Chest", "Moonstone Chest"],
+      sr = [{
         name: "Workbench",
         exactMatch: !0
       }, {
@@ -4198,56 +4198,56 @@ export const modules = {
         exactMatch: !1
       }];
 
-    function Ee(ee) {
-      return fe.find((Me => Me.exactMatch ? ee === Me.name : ee.includes(Me.name)))
+    function Kr(rr) {
+      return sr.find((Lr => Lr.exactMatch ? rr === Lr.name : rr.includes(Lr.name)))
     }
   },
-  39405: (ee, Me, Pe) => {
-    function Be(ee) {
-      return ee.includes("Leaf Bed")
+  39108: (rr, Lr, tr) => {
+    function pr(rr) {
+      return rr.includes("Leaf Bed")
     }
 
-    function fe(ee) {
-      return / Bed(?: Head)?(?:\||$)/.test(ee) && !Be(ee)
+    function sr(rr) {
+      return / Bed(?: Head)?(?:\||$)/.test(rr) && !pr(rr)
     }
 
-    function Ee(ee) {
-      return ee.includes(" Strongbed")
+    function Kr(rr) {
+      return rr.includes(" Strongbed")
     }
 
-    function Ne(ee) {
-      return Be(ee) || fe(ee) || Ee(ee)
+    function Cr(rr) {
+      return pr(rr) || sr(rr) || Kr(rr)
     }
-    Pe.d(Me, {
-      e: () => Ne,
-      g: () => Be,
-      h: () => Ee,
-      i: () => fe
+    tr.d(Lr, {
+      d: () => Cr,
+      h: () => pr,
+      l: () => Kr,
+      o: () => sr
     })
   },
-  39400: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => ge
+  39103: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => Sr
     });
-    var Be = Pe(39405),
-      fe = Pe(10699);
-    const Ee = [],
-      Ne = [],
-      Qe = [],
-      Fe = [];
-    for (const Ue of Object.keys(fe.n))(0, Be.g)(Ue) ? Ee.push(Ue) : (0, Be.i)(Ue) && Ne.push(Ue), (0, Be.h)(Ue) && Qe.push(Ue), (Ue.includes(" Bed Head") || Ue.includes(" Strongbed Head")) && Fe.push(Ue);
-    const ge = {
-      leafBeds: Ee,
-      woolBeds: Ne,
-      strongBeds: Qe,
-      beds: [...Ee, ...Ne, ...Qe],
-      bedHeads: Fe,
+    var pr = tr(39108),
+      sr = tr(10657);
+    const Kr = [],
+      Cr = [],
+      br = [],
+      kr = [];
+    for (const Rr of Object.keys(sr.p))(0, pr.h)(Rr) ? Kr.push(Rr) : (0, pr.o)(Rr) && Cr.push(Rr), (0, pr.l)(Rr) && br.push(Rr), (Rr.includes(" Bed Head") || Rr.includes(" Strongbed Head")) && kr.push(Rr);
+    const Sr = {
+      leafBeds: Kr,
+      woolBeds: Cr,
+      strongBeds: br,
+      beds: [...Kr, ...Cr, ...br],
+      bedHeads: kr,
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  41129: ee => {
-    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
+  40850: rr => {
+    rr.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

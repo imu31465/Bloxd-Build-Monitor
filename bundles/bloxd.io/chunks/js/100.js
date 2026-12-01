@@ -1,272 +1,272 @@
 export const id = 100;
 export const ids = [100, 116];
 export const modules = {
-    5987: (ee, Me, Pe) => {
-      Pe.d(Me, {
-        b: () => Oe,
-        c: () => Re
+    6105: (rr, Lr, tr) => {
+      tr.d(Lr, {
+        d: () => er,
+        f: () => Zr
       });
-      var Be = Pe(1251),
-        fe = Pe.n(Be),
-        Ee = Pe(59),
-        Ne = Pe(1355),
-        Qe = Pe(5994),
-        Fe = Pe(2242),
-        ge = Pe(3529),
-        Ue = Pe(6e3),
-        Ke = Pe(1456);
-      const ke = new WeakMap;
-      let ie = 0;
+      var pr = tr(1218),
+        sr = tr.n(pr),
+        Kr = tr(72),
+        Cr = tr(1317),
+        br = tr(6111),
+        kr = tr(2207),
+        Sr = tr(3644),
+        Rr = tr(6116),
+        Nr = tr(1423);
+      const yr = new WeakMap;
+      let qr = 0;
 
-      function de(ee) {
-        let Me = ke.get(ee);
-        return void 0 === Me && (Me = ie++, ke.set(ee, Me)), Me
+      function Br(rr) {
+        let Lr = yr.get(rr);
+        return void 0 === Lr && (Lr = qr++, yr.set(rr, Lr)), Lr
       }
 
-      function me(ee) {
+      function ar(rr) {
         let {
-          piece: Me
-        } = ee;
-        return "space" === Me.kind ? (0, Ke.jsx)(Ke.Fragment, {
-          children: Me.text
-        }) : (0, Ke.jsx)("span", {
+          piece: Lr
+        } = rr;
+        return "space" === Lr.kind ? (0, Nr.jsx)(Nr.Fragment, {
+          children: Lr.text
+        }) : (0, Nr.jsx)("span", {
           className: "DialogueWord",
           style: {
-            "--word-delay": `${Me.delayMs}ms`
+            "--word-delay": `${Lr.delayMs}ms`
           },
-          children: (0, Ke.jsx)(Qe.b, {
-            text: "icon" === Me.kind ? `[[${Me.icon}]]` : Me.text
+          children: (0, Nr.jsx)(br.d, {
+            text: "icon" === Lr.kind ? `[[${Lr.icon}]]` : Lr.text
           })
         })
       }
 
-      function Oe(ee) {
+      function er(rr) {
         let {
-          display: Me
-        } = ee;
+          display: Lr
+        } = rr;
         const {
-          selectedLanguage: Pe
-        } = (0, Ne.A)(), Be = (0, Ee.useMemo)((() => (0, Ue.b)((0, Ue.e)(Me).plan.pieces)), [Me, Pe.code]);
-        return (0, Ke.jsxs)("div", {
-          className: fe()("Dialogue", {
-            DialogueAnimateIn: !1 !== Me.animateIn
+          selectedLanguage: tr
+        } = (0, Cr.z)(), pr = (0, Kr.useMemo)((() => (0, Rr.c)((0, Rr.g)(Lr).plan.pieces)), [Lr, tr.code]);
+        return (0, Nr.jsxs)("div", {
+          className: sr()("Dialogue", {
+            DialogueAnimateIn: !1 !== Lr.animateIn
           }),
-          children: [Me.speakerName && (0, Ke.jsx)(Fe.e, {
-            text: Me.speakerName,
+          children: [Lr.speakerName && (0, Nr.jsx)(kr.c, {
+            text: Lr.speakerName,
             className: "DialogueSpeaker"
-          }), (0, Ke.jsx)("p", {
+          }), (0, Nr.jsx)("p", {
             className: "DialogueLine",
-            children: Be.map(((ee, Me) => 1 === ee.length && "space" === ee[0].kind ? ee[0].text : (0, Ke.jsx)("span", {
+            children: pr.map(((rr, Lr) => 1 === rr.length && "space" === rr[0].kind ? rr[0].text : (0, Nr.jsx)("span", {
               className: "DialogueGlue",
-              children: ee.map(((ee, Me) => (0, Ke.jsx)(me, {
-                piece: ee
-              }, Me)))
-            }, Me)))
+              children: rr.map(((rr, Lr) => (0, Nr.jsx)(ar, {
+                piece: rr
+              }, Lr)))
+            }, Lr)))
           })]
         })
       }
-      const Re = (0, Ee.memo)((function() {
-        const ee = (0, ge.k)("dialogue");
-        return (0, Ke.jsx)("div", {
+      const Zr = (0, Kr.memo)((function() {
+        const rr = (0, Sr.g)("dialogue");
+        return (0, Nr.jsx)("div", {
           className: "DialogueAnchor",
           "data-camera-keeper": "",
           role: "status",
           "aria-live": "polite",
           "aria-atomic": "true",
-          children: ee && (0, Ke.jsx)(Oe, {
-            display: ee
-          }, de(ee))
+          children: rr && (0, Nr.jsx)(er, {
+            display: rr
+          }, Br(rr))
         })
       }))
     },
-    5843: (ee, Me, Pe) => {
-        Pe.r(Me), Pe.d(Me, {
-          default: () => MN
+    5992: (rr, Lr, tr) => {
+        tr.r(Lr), tr.d(Lr, {
+          default: () => pC
         });
-        var Be = Pe(59),
-          fe = Pe(1251),
-          Ee = Pe.n(fe),
-          Ne = Pe(1778),
-          Qe = Pe(1780),
-          Fe = Pe(24),
-          ge = Pe(80),
-          Ue = Pe(5847),
-          Ke = Pe(5856),
-          ke = Pe(5864),
-          ie = Pe(5289),
-          de = Pe(1456);
-        const me = "/textures/docs/icons";
+        var pr = tr(72),
+          sr = tr(1218),
+          Kr = tr.n(sr),
+          Cr = tr(1739),
+          br = tr(1746),
+          kr = tr(26),
+          Sr = tr(88),
+          Rr = tr(5995),
+          Nr = tr(6006),
+          yr = tr(6010),
+          qr = tr(5427),
+          Br = tr(1423);
+        const ar = "/textures/docs/icons";
 
-        function Oe(ee) {
+        function er(rr) {
           let {
-            name: Me,
-            isTinted: Pe,
-            className: Be,
-            style: fe
-          } = ee;
-          const Ne = `${me}/${Me}.png`;
-          return Pe ? (0, de.jsxs)("span", {
-            className: Ee()("DocsPixelIcon", "Tinted", Be),
+            name: Lr,
+            isTinted: tr,
+            className: pr,
+            style: sr
+          } = rr;
+          const Cr = `${ar}/${Lr}.png`;
+          return tr ? (0, Br.jsxs)("span", {
+            className: Kr()("DocsPixelIcon", "Tinted", pr),
             "aria-hidden": "true",
-            style: fe,
-            children: [(0, de.jsx)("span", {
+            style: sr,
+            children: [(0, Br.jsx)("span", {
               className: "DocsPixelIconTint",
               style: {
-                maskImage: `url("${Ne}")`,
-                WebkitMaskImage: `url("${Ne}")`
+                maskImage: `url("${Cr}")`,
+                WebkitMaskImage: `url("${Cr}")`
               }
-            }), (0, de.jsx)("img", {
-              src: Ne,
+            }), (0, Br.jsx)("img", {
+              src: Cr,
               alt: ""
             })]
-          }) : (0, de.jsx)("img", {
-            className: Ee()("DocsPixelIcon", Be),
-            src: Ne,
+          }) : (0, Br.jsx)("img", {
+            className: Kr()("DocsPixelIcon", pr),
+            src: Cr,
             alt: "",
             "aria-hidden": "true",
-            style: fe
+            style: sr
           })
         }
-        const Re = 1500;
+        const Zr = 1500;
 
-        function ue() {
-          const [ee, Me] = (0, Be.useState)(null);
-          (0, Be.useEffect)((() => {
-            if (null === ee) return;
-            const Pe = setTimeout((() => {
-              Me(null)
-            }), Re);
+        function vr() {
+          const [rr, Lr] = (0, pr.useState)(null);
+          (0, pr.useEffect)((() => {
+            if (null === rr) return;
+            const tr = setTimeout((() => {
+              Lr(null)
+            }), Zr);
             return () => {
-              clearTimeout(Pe)
+              clearTimeout(tr)
             }
-          }), [ee]);
-          return [ee, ee => {
-            (0, ie.d)(ee).then((() => {
-              Me({
-                text: ee,
+          }), [rr]);
+          return [rr, rr => {
+            (0, qr.c)(rr).then((() => {
+              Lr({
+                text: rr,
                 failed: !1
               })
-            }), (Pe => {
-              console.error("Could not copy to the clipboard", Pe), Me({
-                text: ee,
+            }), (tr => {
+              console.error("Could not copy to the clipboard", tr), Lr({
+                text: rr,
                 failed: !0
               })
             }))
           }]
         }
 
-        function Ze(ee) {
+        function wr(rr) {
           let {
-            text: Me,
-            label: Pe,
-            className: Be
-          } = ee;
-          const [fe, Ne] = ue(), Qe = !1 === (null === fe || void 0 === fe ? void 0 : fe.failed);
-          return (0, de.jsxs)("button", {
+            text: Lr,
+            label: tr,
+            className: pr
+          } = rr;
+          const [sr, Cr] = vr(), br = !1 === (null === sr || void 0 === sr ? void 0 : sr.failed);
+          return (0, Br.jsxs)("button", {
             type: "button",
-            className: Ee()("DocsCopyButton", Be, {
-              Copied: Qe
+            className: Kr()("DocsCopyButton", pr, {
+              Copied: br
             }),
             title: "Copy to clipboard",
-            "aria-label": Pe ? void 0 : `Copy ${Me}`,
-            onClick: ee => {
-              ee.stopPropagation(), Ne(Me)
+            "aria-label": tr ? void 0 : `Copy ${Lr}`,
+            onClick: rr => {
+              rr.stopPropagation(), Cr(Lr)
             },
-            children: [(0, de.jsx)(Oe, {
-              name: Qe ? "check" : "copy"
-            }), Pe && (0, de.jsx)("span", {
-              children: Qe ? "Copied" : null !== fe && void 0 !== fe && fe.failed ? "Copy failed" : Pe
+            children: [(0, Br.jsx)(er, {
+              name: br ? "check" : "copy"
+            }), tr && (0, Br.jsx)("span", {
+              children: br ? "Copied" : null !== sr && void 0 !== sr && sr.failed ? "Copy failed" : tr
             })]
           })
         }
-        Ue.d.registerLanguage("javascript", Ke.b), Ue.d.registerLanguage("typescript", ke.c);
-        const Se = {
+        Rr.e.registerLanguage("javascript", Nr.c), Rr.e.registerLanguage("typescript", yr.c);
+        const xr = {
             js: "javascript",
             ts: "typescript",
             javascript: "javascript",
             typescript: "typescript"
           },
-          re = {
+          jr = {
             javascript: "JavaScript",
             typescript: "TypeScript"
           },
-          Ie = 24;
+          gr = 24;
 
-        function De(ee) {
+        function cr(rr) {
           let {
-            code: Me,
-            lang: Pe,
-            compact: fe = !1
-          } = ee;
-          const Ne = (0, Be.useMemo)((() => function(ee, Me) {
-              const Pe = Se[Me];
-              return Pe ? Ue.d.highlight(ee, {
-                language: Pe
-              }).value : ee.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
-            }(Me, Pe)), [Me, Pe]),
-            Qe = Me.split("\n").length,
-            Fe = !fe && Qe > Ie + 6,
-            [ge, Ke] = (0, Be.useState)(!1),
-            ke = Se[Pe];
-          return (0, de.jsxs)("div", {
-            className: Ee()("DocsCodeBlock", {
-              Compact: fe,
-              Collapsed: Fe && !ge
+            code: Lr,
+            lang: tr,
+            compact: sr = !1
+          } = rr;
+          const Cr = (0, pr.useMemo)((() => function(rr, Lr) {
+              const tr = xr[Lr];
+              return tr ? Rr.e.highlight(rr, {
+                language: tr
+              }).value : rr.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+            }(Lr, tr)), [Lr, tr]),
+            br = Lr.split("\n").length,
+            kr = !sr && br > gr + 6,
+            [Sr, Nr] = (0, pr.useState)(!1),
+            yr = xr[tr];
+          return (0, Br.jsxs)("div", {
+            className: Kr()("DocsCodeBlock", {
+              Compact: sr,
+              Collapsed: kr && !Sr
             }),
-            children: [!fe && (0, de.jsxs)("div", {
+            children: [!sr && (0, Br.jsxs)("div", {
               className: "DocsCodeBlockHeader",
-              children: [(0, de.jsx)("span", {
+              children: [(0, Br.jsx)("span", {
                 className: "DocsCodeBlockLanguage",
-                children: ke ? re[ke] : "Text"
-              }), (0, de.jsx)(Ze, {
-                text: Me,
+                children: yr ? jr[yr] : "Text"
+              }), (0, Br.jsx)(wr, {
+                text: Lr,
                 label: "Copy"
               })]
-            }), (0, de.jsx)("pre", {
-              children: (0, de.jsx)("code", {
+            }), (0, Br.jsx)("pre", {
+              children: (0, Br.jsx)("code", {
                 className: "hljs",
                 dangerouslySetInnerHTML: {
-                  __html: Ne
+                  __html: Cr
                 }
               })
-            }), Fe && (0, de.jsxs)("button", {
+            }), kr && (0, Br.jsxs)("button", {
               type: "button",
               className: "DocsCodeBlockExpand",
-              "aria-expanded": ge,
+              "aria-expanded": Sr,
               onClick: () => {
-                Ke(!ge)
+                Nr(!Sr)
               },
-              children: [(0, de.jsx)(Oe, {
-                name: ge ? "chevron-up" : "chevron-down"
-              }), ge ? "Show less" : `Show all ${Qe} lines`]
+              children: [(0, Br.jsx)(er, {
+                name: Sr ? "chevron-up" : "chevron-down"
+              }), Sr ? "Show less" : `Show all ${br} lines`]
             })]
           })
         }
-        var be = Pe(5895);
-        var ve = Pe(5871);
-        const ne = /^(?:export\s+)?(?:declare\s+)?(?:type|interface|enum|const enum)\s+([A-Za-z_$][\w$]*)/;
+        var lr = tr(6036);
+        var fr = tr(6017);
+        const ur = /^(?:export\s+)?(?:declare\s+)?(?:type|interface|enum|const enum)\s+([A-Za-z_$][\w$]*)/;
 
-        function Ae(ee) {
-          const Me = new Map;
-          let Pe, Be = [],
-            fe = !1;
-          const Ee = () => {
-            Pe && Me.set(Pe.name, Pe.lines.join("\n").trimEnd())
+        function Hr(rr) {
+          const Lr = new Map;
+          let tr, pr = [],
+            sr = !1;
+          const Kr = () => {
+            tr && Lr.set(tr.name, tr.lines.join("\n").trimEnd())
           };
-          for (const Ne of ee.split("\n")) {
-            const ee = Ne.match(ne);
-            fe || Ne.startsWith("/*") ? (fe || (Ee(), Pe = void 0), Be.push(Ne), fe = !Ne.includes("*/")) : ee ? (Ee(), Pe = {
-              name: ee[1],
-              lines: [...Be, Ne]
-            }, Be = []) : Pe && (Ne.startsWith(" ") || Ne.startsWith("\t") || /^[}\])|]/.test(Ne)) ? Pe.lines.push(Ne) : Pe && "" !== Ne.trim() && (Ee(), Pe = void 0)
+          for (const Cr of rr.split("\n")) {
+            const rr = Cr.match(ur);
+            sr || Cr.startsWith("/*") ? (sr || (Kr(), tr = void 0), pr.push(Cr), sr = !Cr.includes("*/")) : rr ? (Kr(), tr = {
+              name: rr[1],
+              lines: [...pr, Cr]
+            }, pr = []) : tr && (Cr.startsWith(" ") || Cr.startsWith("\t") || /^[}\])|]/.test(Cr)) ? tr.lines.push(Cr) : tr && "" !== Cr.trim() && (Kr(), tr = void 0)
           }
-          return Ee(), Me
+          return Kr(), Lr
         }
 
-        function ae(ee) {
-          return "methods" === ee || "callbacks" === ee || "settings" === ee
+        function Er(rr) {
+          return "methods" === rr || "callbacks" === rr || "settings" === rr
         }
-        const oe = {
+        const Yr = {
             readme: {
               icon: "code-block",
               summary: "Code blocks, boards and World Code, and the globals your code can use.",
@@ -302,25 +302,25 @@ export const modules = {
               icon: "player",
               summary: "Per-player options such as speed, health and camera.",
               layout: "settings",
-              setterSnippet: (ee, Me) => `api.setClientOption(playerId, "${ee}", ${Me})`
+              setterSnippet: (rr, Lr) => `api.setClientOption(playerId, "${rr}", ${Lr})`
             },
             entitySettings: {
               icon: "eye",
               summary: "How one player sees and interacts with another entity.",
               layout: "settings",
-              setterSnippet: (ee, Me) => `api.setOtherEntitySetting(playerId, targetedEntityId, "${ee}", ${Me})`
+              setterSnippet: (rr, Lr) => `api.setOtherEntitySetting(playerId, targetedEntityId, "${rr}", ${Lr})`
             },
             mobSettings: {
               icon: "mob",
               summary: "Health, movement, combat and AI settings for mobs.",
               layout: "settings",
-              setterSnippet: (ee, Me) => `api.setMobSetting(mobId, "${ee}", ${Me})`
+              setterSnippet: (rr, Lr) => `api.setMobSetting(mobId, "${rr}", ${Lr})`
             },
             vehicleSettings: {
               icon: "car",
               summary: "Movement, physics and camera settings for vehicles.",
               layout: "settings",
-              setterSnippet: (ee, Me) => `api.setVehicleSetting(vehicleId, "${ee}", ${Me})`
+              setterSnippet: (rr, Lr) => `api.setVehicleSetting(vehicleId, "${rr}", ${Lr})`
             },
             meshEntities: {
               icon: "mesh",
@@ -377,7 +377,7 @@ export const modules = {
               gallery: "items"
             }
           },
-          we = {
+          Fr = {
             Variations: {
               icon: "layers",
               summary: "Alternate versions of a custom game, and matchmaking players between them."
@@ -404,20 +404,20 @@ export const modules = {
             }
           };
 
-        function Je(ee) {
-          return ee.replace(/([a-z])([A-Z])/g, "$1-$2").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "")
+        function ir(rr) {
+          return rr.replace(/([a-z])([A-Z])/g, "$1-$2").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "")
         }
 
-        function Xe(ee) {
-          let Me = !1;
-          return ee.split("\n").map((ee => (ee.startsWith("```") && (Me = !Me), !Me && /^#{3,} /.test(ee) ? ee.slice(1) : ee))).join("\n")
+        function nr(rr) {
+          let Lr = !1;
+          return rr.split("\n").map((rr => (rr.startsWith("```") && (Lr = !Lr), !Lr && /^#{3,} /.test(rr) ? rr.slice(1) : rr))).join("\n")
         }
 
-        function le(ee) {
-          return "readme" === ee ? "getting-started" : Je(ee)
+        function Dr(rr) {
+          return "readme" === rr ? "getting-started" : ir(rr)
         }
-        const Ge = "## Glossary of Referenced Types";
-        const Ve = [{
+        const Tr = "## Glossary of Referenced Types";
+        const Jr = [{
             id: "welcome",
             slug: "",
             title: "Welcome",
@@ -425,28 +425,28 @@ export const modules = {
             summary: "Run JavaScript in Bloxd, from a single block to a whole custom game.",
             layout: "article",
             markdown: "# Welcome to the Bloxd Code API\n\nWrite JavaScript that runs inside Bloxd: make a block launch players into the sky, give your world its own shop, or build a whole custom game with rounds, teams and a winner.\n\n## New to coding in Bloxd?\n\nStart with [Getting started](#readme), which explains code blocks, boards and World Code, and where each one runs. Then copy something from [Snippets](#snippets) into a code block and change it to see what happens.\n\n## Building a game\n\n[Callbacks](#callbacks) let your World Code react to players joining, chatting, breaking blocks and more. The [How-Tos](#howTo) walk through bigger features step by step, from plugins to a complete team game.\n\n## Looking something up\n\nThe [API Reference](#apiReference) lists every method on `api`. Settings for players, entities, mobs and vehicles each have their own page, and the Assets pages list every block, item, sound, particle, icon and skin name you can use. Press Ctrl K, or \u2318 K on a Mac, to search all of it.\n\n## What's new\n\nThe [Changelog](#changelog) lists what has changed in the Code API, newest first.\n\n## Get help\n\nAsk questions, report problems and suggest features on [our Discord](https://discord.gg/playbloxd)."
-          }, ...ve.b.flatMap((ee => {
-            const Me = {
-              id: ee.id,
-              slug: le(ee.id),
-              title: ee.title,
-              markdown: ee.content,
-              ...oe[ee.id]
+          }, ...fr.d.flatMap((rr => {
+            const Lr = {
+              id: rr.id,
+              slug: Dr(rr.id),
+              title: rr.title,
+              markdown: rr.content,
+              ...Yr[rr.id]
             };
-            if ("readme" === ee.id) return function(ee) {
-              const Me = ee.markdown.indexOf(Ge),
-                Pe = ee.markdown.indexOf("\n```", Me),
-                Be = ee.markdown.indexOf("\n```", Pe + 1);
-              if (-1 === Me || -1 === Pe || -1 === Be) throw new Error(`Getting started has no "${Ge}" section with a code block`);
-              const fe = ee.markdown.slice(Me + 31, Pe).trim(),
-                Ee = [...Ae(ee.markdown.slice(ee.markdown.indexOf("\n", Pe + 1) + 1, Be))].map((ee => {
-                  let [Me, Pe] = ee;
-                  return `## ${Me}\n\n\`\`\`ts\n${Pe}\n\`\`\`\n`
+            if ("readme" === rr.id) return function(rr) {
+              const Lr = rr.markdown.indexOf(Tr),
+                tr = rr.markdown.indexOf("\n```", Lr),
+                pr = rr.markdown.indexOf("\n```", tr + 1);
+              if (-1 === Lr || -1 === tr || -1 === pr) throw new Error(`Getting started has no "${Tr}" section with a code block`);
+              const sr = rr.markdown.slice(Lr + 31, tr).trim(),
+                Kr = [...Hr(rr.markdown.slice(rr.markdown.indexOf("\n", tr + 1) + 1, pr))].map((rr => {
+                  let [Lr, tr] = rr;
+                  return `## ${Lr}\n\n\`\`\`ts\n${tr}\n\`\`\`\n`
                 })),
-                Ne = ee.markdown.slice(ee.markdown.indexOf("\n", Be + 1) + 1);
+                Cr = rr.markdown.slice(rr.markdown.indexOf("\n", pr + 1) + 1);
               return [{
-                ...ee,
-                markdown: `${ee.markdown.slice(0,Me)}${Ne}`
+                ...rr,
+                markdown: `${rr.markdown.slice(0,Lr)}${Cr}`
               }, {
                 id: "types",
                 slug: "types",
@@ -454,57 +454,57 @@ export const modules = {
                 icon: "tag",
                 summary: "The types the API Reference's parameters and return values refer to.",
                 layout: "article",
-                markdown: `# Types\n\n${fe}\n\n${Ee.join("\n")}`
+                markdown: `# Types\n\n${sr}\n\n${Kr.join("\n")}`
               }]
-            }(Me);
-            if ("howTo" === ee.id) {
+            }(Lr);
+            if ("howTo" === rr.id) {
               const {
-                parent: ee,
-                guides: Pe
-              } = function(ee) {
-                const [Me, ...Pe] = ee.markdown.split(/^(?=## )/m), Be = [Me], fe = [];
-                for (const Ne of Pe) {
-                  var Ee;
-                  const Me = Ne.indexOf("\n"),
-                    Pe = Ne.slice(3, Me).trim(),
-                    Qe = Ne.slice(Me + 1);
-                  if (!Qe.includes("```")) {
-                    Be.push(Ne);
+                parent: rr,
+                guides: tr
+              } = function(rr) {
+                const [Lr, ...tr] = rr.markdown.split(/^(?=## )/m), pr = [Lr], sr = [];
+                for (const Cr of tr) {
+                  var Kr;
+                  const Lr = Cr.indexOf("\n"),
+                    tr = Cr.slice(3, Lr).trim(),
+                    br = Cr.slice(Lr + 1);
+                  if (!br.includes("```")) {
+                    pr.push(Cr);
                     continue
                   }
-                  const Fe = null !== (Ee = we[Pe]) && void 0 !== Ee ? Ee : {
+                  const kr = null !== (Kr = Fr[tr]) && void 0 !== Kr ? Kr : {
                     icon: "lightbulb",
-                    summary: `How to use ${Pe.toLowerCase()} in World Code.`
+                    summary: `How to use ${tr.toLowerCase()} in World Code.`
                   };
-                  fe.push({
-                    id: `${ee.id}${Pe.split(/[^A-Za-z0-9]+/).map((ee=>ee.charAt(0).toUpperCase()+ee.slice(1))).join("")}`,
-                    slug: `${ee.slug}-${Je(Pe)}`,
-                    title: Pe,
+                  sr.push({
+                    id: `${rr.id}${tr.split(/[^A-Za-z0-9]+/).map((rr=>rr.charAt(0).toUpperCase()+rr.slice(1))).join("")}`,
+                    slug: `${rr.slug}-${ir(tr)}`,
+                    title: tr,
                     layout: "article",
-                    sourceAnchor: (0, be.r)(Pe),
-                    markdown: `# ${Pe}\n\n${Xe(Qe)}`,
-                    ...Fe
+                    sourceAnchor: (0, lr.v)(tr),
+                    markdown: `# ${tr}\n\n${nr(br)}`,
+                    ...kr
                   })
                 }
                 return {
                   parent: {
-                    ...ee,
-                    markdown: Be.join(""),
-                    childPageIds: fe.map((ee => ee.id))
+                    ...rr,
+                    markdown: pr.join(""),
+                    childPageIds: sr.map((rr => rr.id))
                   },
-                  guides: fe
+                  guides: sr
                 }
-              }(Me);
-              return [ee, ...Pe]
+              }(Lr);
+              return [rr, ...tr]
             }
-            return [Me]
+            return [Lr]
           }))],
-          ye = [{
+          Wr = [{
             title: "Get started",
             pageIds: ["welcome", "readme", "snippets", "changelog"]
           }, {
             title: "How-Tos",
-            pageIds: ["howTo", ...Ve.filter((ee => void 0 !== ee.sourceAnchor)).map((ee => ee.id))]
+            pageIds: ["howTo", ...Jr.filter((rr => void 0 !== rr.sourceAnchor)).map((rr => rr.id))]
           }, {
             title: "Reference",
             pageIds: ["apiReference", "callbacks", "clientOptions", "types"]
@@ -519,42 +519,42 @@ export const modules = {
             pageIds: ["particles", "sounds", "icons", "skins", "blockNames", "itemNames"]
           }];
 
-        function Le(ee) {
-          return Ve.find((Me => Me.id === ee))
+        function Pr(rr) {
+          return Jr.find((Lr => Lr.id === rr))
         }
-        const Ce = new Map;
+        const or = new Map;
 
-        function We(ee) {
-          let Me = Ce.get(ee.id);
-          return Me || (Me = (0, be.w)(ee.markdown, "changelog" === ee.layout ? 3 : 2), Ce.set(ee.id, Me)), Me
-        }
-
-        function Ye(ee, Me) {
-          return We(ee).sections.some((ee => ee.heading.anchor === Me || ee.blocks.some((ee => "heading" === ee.kind && ee.anchor === Me))))
+        function Or(rr) {
+          let Lr = or.get(rr.id);
+          return Lr || (Lr = (0, lr.y)(rr.markdown, "changelog" === rr.layout ? 3 : 2), or.set(rr.id, Lr)), Lr
         }
 
-        function Te(ee) {
-          const [Me, ...Pe] = ee.replace(/^#/, "").split("-"), Be = Ve.find((ee => ee.id === Me));
-          if (!Be) return null;
-          const fe = Pe.length > 0 ? (0, be.r)(Pe.join("-")) : "";
-          for (const Ne of null !== (Ee = Be.childPageIds) && void 0 !== Ee ? Ee : []) {
-            var Ee;
-            const ee = Le(Ne);
-            if (ee.sourceAnchor === fe) return {
-              page: ee,
+        function Ar(rr, Lr) {
+          return Or(rr).sections.some((rr => rr.heading.anchor === Lr || rr.blocks.some((rr => "heading" === rr.kind && rr.anchor === Lr))))
+        }
+
+        function dr(rr) {
+          const [Lr, ...tr] = rr.replace(/^#/, "").split("-"), pr = Jr.find((rr => rr.id === Lr));
+          if (!pr) return null;
+          const sr = tr.length > 0 ? (0, lr.v)(tr.join("-")) : "";
+          for (const Cr of null !== (Kr = pr.childPageIds) && void 0 !== Kr ? Kr : []) {
+            var Kr;
+            const rr = Pr(Cr);
+            if (rr.sourceAnchor === sr) return {
+              page: rr,
               anchor: ""
             };
-            if (Ye(ee, fe)) return {
-              page: ee,
-              anchor: fe
+            if (Ar(rr, sr)) return {
+              page: rr,
+              anchor: sr
             }
           }
           return {
-            page: Be,
-            anchor: fe
+            page: pr,
+            anchor: sr
           }
         }
-        const xe = {
+        const Ir = {
           Examples: {
             pageId: "snippets",
             anchor: ""
@@ -569,182 +569,182 @@ export const modules = {
           }
         };
 
-        function He(ee, Me) {
-          let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-          const Be = Me.slug ? `${ee}/${Me.slug}` : ee;
-          return Pe ? `${Be}#${Pe}` : Be
+        function Xr(rr, Lr) {
+          let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
+          const pr = Lr.slug ? `${rr}/${Lr.slug}` : rr;
+          return tr ? `${pr}#${tr}` : pr
         }
-        var qe = Pe(5899);
-        const ze = /^export\s+(?:declare\s+)?(?:type|interface|enum|const enum|class)\s+([A-Za-z_$][\w$]*)/,
-          pe = new Set(["GameApi", "Console", "_TypeOf"]),
-          ce = 4;
+        var Mr = tr(6042);
+        const hr = /^export\s+(?:declare\s+)?(?:type|interface|enum|const enum|class)\s+([A-Za-z_$][\w$]*)/,
+          mr = new Set(["GameApi", "Console", "_TypeOf"]),
+          Gr = 4;
 
-        function je(ee) {
-          let Me = ee.length;
-          for (; Me > 0 && "" === ee[Me - 1].trim();) Me--;
-          return ee.slice(0, Me)
+        function Qr(rr) {
+          let Lr = rr.length;
+          for (; Lr > 0 && "" === rr[Lr - 1].trim();) Lr--;
+          return rr.slice(0, Lr)
         }
 
-        function se(ee) {
-          var Me;
-          const Pe = je(ee);
-          if (null === (Me = Pe.at(-1)) || void 0 === Me || !Me.trimEnd().endsWith("*/")) return {
-            lines: Pe,
+        function Vr(rr) {
+          var Lr;
+          const tr = Qr(rr);
+          if (null === (Lr = tr.at(-1)) || void 0 === Lr || !Lr.trimEnd().endsWith("*/")) return {
+            lines: tr,
             doc: ""
           };
-          const Be = Pe.findLastIndex((ee => ee.startsWith("/**")));
-          return -1 === Be ? {
-            lines: Pe,
+          const pr = tr.findLastIndex((rr => rr.startsWith("/**")));
+          return -1 === pr ? {
+            lines: tr,
             doc: ""
           } : {
-            lines: je(Pe.slice(0, Be)),
-            doc: Pe.slice(Be).join("\n")
+            lines: Qr(tr.slice(0, pr)),
+            doc: tr.slice(pr).join("\n")
           }
         }
 
-        function he(ee) {
-          var Me;
-          const Pe = ee.split("\n"),
-            Be = Pe.flatMap(((ee, Me) => ze.test(ee) ? [Me] : []));
-          let fe = se(Pe.slice(0, null !== (Me = Be[0]) && void 0 !== Me ? Me : Pe.length)).doc;
-          return Be.map(((ee, Me) => {
-            var Ee;
-            const Ne = se(Pe.slice(ee, null !== (Ee = Be[Me + 1]) && void 0 !== Ee ? Ee : Pe.length)),
-              Qe = {
-                name: Pe[ee].match(ze)[1],
-                doc: fe,
-                lines: Ne.lines
+        function zr(rr) {
+          var Lr;
+          const tr = rr.split("\n"),
+            pr = tr.flatMap(((rr, Lr) => hr.test(rr) ? [Lr] : []));
+          let sr = Vr(tr.slice(0, null !== (Lr = pr[0]) && void 0 !== Lr ? Lr : tr.length)).doc;
+          return pr.map(((rr, Lr) => {
+            var Kr;
+            const Cr = Vr(tr.slice(rr, null !== (Kr = pr[Lr + 1]) && void 0 !== Kr ? Kr : tr.length)),
+              br = {
+                name: tr[rr].match(hr)[1],
+                doc: sr,
+                lines: Cr.lines
               };
-            return fe = Ne.doc, Qe
+            return sr = Cr.doc, br
           }))
         }
 
-        function te(ee) {
-          var Me;
-          const Pe = ee.match(/^readonly \[([\s\S]*)\]$/);
-          return Pe ? null !== (Me = Pe[1].match(/"(?:[^"\\]|\\.)*"/g)) && void 0 !== Me ? Me : [] : null
+        function Ur(rr) {
+          var Lr;
+          const tr = rr.match(/^readonly \[([\s\S]*)\]$/);
+          return tr ? null !== (Lr = tr[1].match(/"(?:[^"\\]|\\.)*"/g)) && void 0 !== Lr ? Lr : [] : null
         }
 
-        function eM(ee) {
-          if (!ee.startsWith("{") || !ee.endsWith("}")) return null;
-          const Me = {
+        function rL(rr) {
+          if (!rr.startsWith("{") || !rr.endsWith("}")) return null;
+          const Lr = {
               keys: [],
               values: []
             },
-            Pe = ee => {
-              const Pe = ee.trim().match(/^(?:readonly\s+)?("[^"]*"|[\w$]+)\??:\s*([\s\S]*)$/);
-              Pe && (Me.keys.push(Pe[1].startsWith('"') ? Pe[1] : `"${Pe[1]}"`), Me.values.push(Pe[2].trim()))
+            tr = rr => {
+              const tr = rr.trim().match(/^(?:readonly\s+)?("[^"]*"|[\w$]+)\??:\s*([\s\S]*)$/);
+              tr && (Lr.keys.push(tr[1].startsWith('"') ? tr[1] : `"${tr[1]}"`), Lr.values.push(tr[2].trim()))
             };
-          let Be = 0,
-            fe = "";
-          for (const Ee of ee.slice(1, -1)) "{[(".includes(Ee) ? Be++ : "}])".includes(Ee) && Be--, ";" === Ee && 0 === Be ? (Pe(fe), fe = "") : fe += Ee;
-          return Pe(fe), Me
+          let pr = 0,
+            sr = "";
+          for (const Kr of rr.slice(1, -1)) "{[(".includes(Kr) ? pr++ : "}])".includes(Kr) && pr--, ";" === Kr && 0 === pr ? (tr(sr), sr = "") : sr += Kr;
+          return tr(sr), Lr
         }
 
-        function MM(ee) {
-          return ee.length > ce ? `\n\t| ${ee.join("\n\t| ")}` : ee.join(" | ")
+        function LL(rr) {
+          return rr.length > Gr ? `\n\t| ${rr.join("\n\t| ")}` : rr.join(" | ")
         }
 
-        function PM(ee, Me) {
-          const Pe = function(ee, Me) {
-            return ee.replace(/\(_TypeOf\["([\w$]+)"\]\)\[keyof _TypeOf\["\1"\]\]/g, ((ee, Pe) => {
-              var Be;
-              const fe = null === (Be = Me.get(Pe)) || void 0 === Be ? void 0 : Be.object;
-              return fe ? MM(fe.values) : ee
-            })).replace(/\(_TypeOf\["([\w$]+)"\]\)\[[A-Za-z_$][\w$]*\]\[number\]/g, ((ee, Pe) => {
-              var Be, fe;
-              const Ee = null === (Be = Me.get(Pe)) || void 0 === Be || null === (fe = Be.object) || void 0 === fe ? void 0 : fe.values.map(te);
-              return null !== Ee && void 0 !== Ee && Ee.every((ee => null !== ee)) ? MM([...new Set(Ee.flat())]) : ee
-            })).replace(/\(_TypeOf\["([\w$]+)"\]\)\[number\]/g, ((ee, Pe) => {
-              var Be;
-              const fe = null === (Be = Me.get(Pe)) || void 0 === Be ? void 0 : Be.members;
-              return fe ? MM(fe) : ee
-            })).replace(/keyof _TypeOf\["([\w$]+)"\]/g, ((ee, Pe) => {
-              var Be;
-              const fe = null === (Be = Me.get(Pe)) || void 0 === Be ? void 0 : Be.object;
-              return fe ? MM(fe.keys) : ee
-            })).replace(/_TypeOf\["([\w$]+)"\]/g, ((ee, Pe) => {
-              var Be, fe;
-              return null !== (Be = null === (fe = Me.get(Pe)) || void 0 === fe ? void 0 : fe.text) && void 0 !== Be ? Be : ee
+        function tL(rr, Lr) {
+          const tr = function(rr, Lr) {
+            return rr.replace(/\(_TypeOf\["([\w$]+)"\]\)\[keyof _TypeOf\["\1"\]\]/g, ((rr, tr) => {
+              var pr;
+              const sr = null === (pr = Lr.get(tr)) || void 0 === pr ? void 0 : pr.object;
+              return sr ? LL(sr.values) : rr
+            })).replace(/\(_TypeOf\["([\w$]+)"\]\)\[[A-Za-z_$][\w$]*\]\[number\]/g, ((rr, tr) => {
+              var pr, sr;
+              const Kr = null === (pr = Lr.get(tr)) || void 0 === pr || null === (sr = pr.object) || void 0 === sr ? void 0 : sr.values.map(Ur);
+              return null !== Kr && void 0 !== Kr && Kr.every((rr => null !== rr)) ? LL([...new Set(Kr.flat())]) : rr
+            })).replace(/\(_TypeOf\["([\w$]+)"\]\)\[number\]/g, ((rr, tr) => {
+              var pr;
+              const sr = null === (pr = Lr.get(tr)) || void 0 === pr ? void 0 : pr.members;
+              return sr ? LL(sr) : rr
+            })).replace(/keyof _TypeOf\["([\w$]+)"\]/g, ((rr, tr) => {
+              var pr;
+              const sr = null === (pr = Lr.get(tr)) || void 0 === pr ? void 0 : pr.object;
+              return sr ? LL(sr.keys) : rr
+            })).replace(/_TypeOf\["([\w$]+)"\]/g, ((rr, tr) => {
+              var pr, sr;
+              return null !== (pr = null === (sr = Lr.get(tr)) || void 0 === sr ? void 0 : sr.text) && void 0 !== pr ? pr : rr
             }))
-          }(ee.lines.join("\n").replace(/^export\s+(?:declare\s+)?/, ""), Me);
-          return [ee.doc, Pe].filter(Boolean).join("\n").replace(/\\(`|\$\{)/g, "$1").replace(/ +\n/g, "\n")
+          }(rr.lines.join("\n").replace(/^export\s+(?:declare\s+)?/, ""), Lr);
+          return [rr.doc, tr].filter(Boolean).join("\n").replace(/\\(`|\$\{)/g, "$1").replace(/ +\n/g, "\n")
         }
 
-        function BM(ee) {
-          const Me = he(ee),
-            Pe = function(ee) {
-              const Me = new Map,
-                Pe = ee.find((ee => "_TypeOf" === ee.name));
-              let Be = null;
-              const fe = () => {
-                if (Be) {
-                  const ee = Be.lines.join("\n");
-                  Me.set(Be.name, {
-                    text: ee,
-                    members: te(ee),
-                    object: eM(ee)
+        function pL(rr) {
+          const Lr = zr(rr),
+            tr = function(rr) {
+              const Lr = new Map,
+                tr = rr.find((rr => "_TypeOf" === rr.name));
+              let pr = null;
+              const sr = () => {
+                if (pr) {
+                  const rr = pr.lines.join("\n");
+                  Lr.set(pr.name, {
+                    text: rr,
+                    members: Ur(rr),
+                    object: rL(rr)
                   })
                 }
               };
-              for (const Ee of Pe.lines.slice(1, -1)) {
-                const ee = Ee.match(/^\t([\w$]+): (.+)$/);
-                ee ? (fe(), Be = {
-                  name: ee[1],
-                  lines: [ee[2]]
-                }) : Be && Be.lines.push(Ee.replace(/^\t/, ""))
+              for (const Kr of tr.lines.slice(1, -1)) {
+                const rr = Kr.match(/^\t([\w$]+): (.+)$/);
+                rr ? (sr(), pr = {
+                  name: rr[1],
+                  lines: [rr[2]]
+                }) : pr && pr.lines.push(Kr.replace(/^\t/, ""))
               }
-              return fe(), Me
-            }(Me),
-            Be = new Map;
-          for (const fe of Me) pe.has(fe.name) || Be.has(fe.name) || Be.set(fe.name, PM(fe, Pe));
-          return Be
+              return sr(), Lr
+            }(Lr),
+            pr = new Map;
+          for (const sr of Lr) mr.has(sr.name) || pr.has(sr.name) || pr.set(sr.name, tL(sr, tr));
+          return pr
         }
-        let fM, EM, NM;
+        let sL, KL, CL;
 
-        function QM() {
-          return EM ??= function(ee) {
-            const Me = he(ee).find((ee => "GameApi" === ee.name)),
-              Pe = new Map,
-              Be = Me.lines;
-            for (let Ee = 0; Ee < Be.length; Ee++) {
-              var fe;
-              if (!Be[Ee].trimStart().startsWith("/**")) continue;
-              const ee = Ee;
-              for (; Ee < Be.length && !Be[Ee].includes("*/");) Ee++;
-              const Me = null === (fe = Be[Ee + 1]) || void 0 === fe ? void 0 : fe.match(/^\s*([A-Za-z_$][\w$]*)\s*[<(]/);
-              if (!Me) continue;
-              let Ne = null;
-              const Qe = [];
-              let Fe = "description",
-                ge = !1;
-              for (const Pe of Be.slice(ee, Ee + 1).join("\n").split("\n").map((ee => ee.replace(/^\s*\/\*\*\s?/, "").replace(/\s*\*\/\s*$/, "").replace(/^\s*\*\s?/, "").replace(/\\(`|\$\{)/g, "$1")))) {
-                const ee = Pe.match(/^@deprecated\s*(?:-\s*)?(.*)$/);
-                ee ? (Ne = ee[1].trim(), Fe = "deprecation") : Pe.startsWith("@") ? (Fe = "otherTag", ge = !0) : "" === Pe.trim() ? ge || (Fe = "description", Qe.push(Pe)) : "deprecation" !== Fe || /^[A-Z]/.test(Pe.trim()) ? "otherTag" !== Fe && (Fe = "description", Qe.push(Pe)) : Ne = `${Ne} ${Pe.trim()}`.trim()
+        function bL() {
+          return KL ??= function(rr) {
+            const Lr = zr(rr).find((rr => "GameApi" === rr.name)),
+              tr = new Map,
+              pr = Lr.lines;
+            for (let Kr = 0; Kr < pr.length; Kr++) {
+              var sr;
+              if (!pr[Kr].trimStart().startsWith("/**")) continue;
+              const rr = Kr;
+              for (; Kr < pr.length && !pr[Kr].includes("*/");) Kr++;
+              const Lr = null === (sr = pr[Kr + 1]) || void 0 === sr ? void 0 : sr.match(/^\s*([A-Za-z_$][\w$]*)\s*[<(]/);
+              if (!Lr) continue;
+              let Cr = null;
+              const br = [];
+              let kr = "description",
+                Sr = !1;
+              for (const tr of pr.slice(rr, Kr + 1).join("\n").split("\n").map((rr => rr.replace(/^\s*\/\*\*\s?/, "").replace(/\s*\*\/\s*$/, "").replace(/^\s*\*\s?/, "").replace(/\\(`|\$\{)/g, "$1")))) {
+                const rr = tr.match(/^@deprecated\s*(?:-\s*)?(.*)$/);
+                rr ? (Cr = rr[1].trim(), kr = "deprecation") : tr.startsWith("@") ? (kr = "otherTag", Sr = !0) : "" === tr.trim() ? Sr || (kr = "description", br.push(tr)) : "deprecation" !== kr || /^[A-Z]/.test(tr.trim()) ? "otherTag" !== kr && (kr = "description", br.push(tr)) : Cr = `${Cr} ${tr.trim()}`.trim()
               }
-              Pe.set(Me[1], {
-                deprecation: Ne,
-                description: Qe.join("\n").trim()
+              tr.set(Lr[1], {
+                deprecation: Cr,
+                description: br.join("\n").trim()
               })
             }
-            return Pe
-          }(qe.default), EM
+            return tr
+          }(Mr.default), KL
         }
 
-        function FM() {
-          if (!NM) {
-            NM = new Map;
-            for (const ee of Ve) {
-              const Me = (0, be.t)(We(ee)).flatMap((ee => ee.blocks));
-              for (const ee of (0, be.j)(Me))
-                if ("ts" === ee.lang || "typescript" === ee.lang)
-                  for (const [Me, Pe] of Ae(ee.code)) NM.set(Me, Pe)
+        function kL() {
+          if (!CL) {
+            CL = new Map;
+            for (const rr of Jr) {
+              const Lr = (0, lr.w)(Or(rr)).flatMap((rr => rr.blocks));
+              for (const rr of (0, lr.m)(Lr))
+                if ("ts" === rr.lang || "typescript" === rr.lang)
+                  for (const [Lr, tr] of Hr(rr.code)) CL.set(Lr, tr)
             }
-            for (const [ee, Me] of(fM ??= BM(qe.default), fM)) NM.has(ee) || NM.set(ee, Me)
+            for (const [rr, Lr] of(sL ??= pL(Mr.default), sL)) CL.has(rr) || CL.set(rr, Lr)
           }
-          return NM
+          return CL
         }
-        const gM = {
+        const SL = {
           BlockName: "blockNames",
           BlockNameOrId: "blockNames",
           ItemName: "itemNames",
@@ -761,332 +761,332 @@ export const modules = {
           VehicleSetting: "vehicleSettings",
           SettableVehicleSetting: "vehicleSettings"
         };
-        let UM;
+        let RL;
 
-        function KM() {
-          if (!UM) {
-            UM = new Map;
-            for (const ee of Ve)
-              if (ae(ee.layout))
-                for (const Me of We(ee).sections) UM.has(Me.heading.text) || UM.set(Me.heading.text, {
-                  pageId: ee.id,
-                  anchor: Me.heading.anchor
+        function NL() {
+          if (!RL) {
+            RL = new Map;
+            for (const rr of Jr)
+              if (Er(rr.layout))
+                for (const Lr of Or(rr).sections) RL.has(Lr.heading.text) || RL.set(Lr.heading.text, {
+                  pageId: rr.id,
+                  anchor: Lr.heading.anchor
                 })
           }
-          return UM
+          return RL
         }
 
-        function kM(ee) {
-          const Me = ee.trim().match(/^(?:api\.)?([A-Za-z_$][\w$]*)(?:\(.*\))?$/);
-          return Me ? KM().get(Me[1]) : void 0
+        function yL(rr) {
+          const Lr = rr.trim().match(/^(?:api\.)?([A-Za-z_$][\w$]*)(?:\(.*\))?$/);
+          return Lr ? NL().get(Lr[1]) : void 0
         }
-        var iM = Pe(1449);
-        const dM = (0, Be.createContext)("/docs"),
-          mM = (0, Be.createContext)(null),
-          OM = (0, Be.createContext)(!1),
-          RM = /#(?=\d*[a-fA-F])[0-9a-fA-F]{6}\b/g;
+        var qL = tr(1420);
+        const BL = (0, pr.createContext)("/docs"),
+          aL = (0, pr.createContext)(null),
+          eL = (0, pr.createContext)(!1),
+          ZL = /#(?=\d*[a-fA-F])[0-9a-fA-F]{6}\b/g;
 
-        function uM(ee) {
-          const Me = ee.match(/^["']?(#[0-9a-fA-F]{6})["']?$/);
-          return Me ? Me[1] : null
+        function vL(rr) {
+          const Lr = rr.match(/^["']?(#[0-9a-fA-F]{6})["']?$/);
+          return Lr ? Lr[1] : null
         }
 
-        function ZM(ee) {
+        function wL(rr) {
           let {
-            colour: Me
-          } = ee;
-          return (0, de.jsx)("span", {
+            colour: Lr
+          } = rr;
+          return (0, Br.jsx)("span", {
             className: "DocsColourSwatch",
             style: {
-              background: Me
+              background: Lr
             },
             "aria-hidden": "true"
           })
         }
 
-        function SM(ee) {
-          const Me = [];
-          let Pe = 0;
-          for (const Be of ee.matchAll(RM)) Me.push(ee.slice(Pe, Be.index), (0, de.jsx)(ZM, {
-            colour: Be[0]
-          }), Be[0]), Pe = Be.index + Be[0].length;
-          return Me.push(ee.slice(Pe)), Me
+        function xL(rr) {
+          const Lr = [];
+          let tr = 0;
+          for (const pr of rr.matchAll(ZL)) Lr.push(rr.slice(tr, pr.index), (0, Br.jsx)(wL, {
+            colour: pr[0]
+          }), pr[0]), tr = pr.index + pr[0].length;
+          return Lr.push(rr.slice(tr)), Lr
         }
 
-        function rM(ee) {
+        function jL(rr) {
           let {
-            href: Me,
-            children: Pe
-          } = ee;
-          const fe = (0, Be.useContext)(dM);
-          if (Me.startsWith("#")) {
-            const ee = Te(Me);
-            if (ee) return (0, de.jsx)(Ne.d, {
-              to: He(fe, ee.page, ee.anchor),
-              children: (0, de.jsx)(OM.Provider, {
+            href: Lr,
+            children: tr
+          } = rr;
+          const sr = (0, pr.useContext)(BL);
+          if (Lr.startsWith("#")) {
+            const rr = dr(Lr);
+            if (rr) return (0, Br.jsx)(Cr.c, {
+              to: Xr(sr, rr.page, rr.anchor),
+              children: (0, Br.jsx)(eL.Provider, {
                 value: !0,
-                children: Pe
+                children: tr
               })
             })
           }
-          return (0, de.jsx)("a", {
-            href: Me,
+          return (0, Br.jsx)("a", {
+            href: Lr,
             target: "_blank",
             rel: "noopener noreferrer",
-            children: (0, de.jsx)(OM.Provider, {
+            children: (0, Br.jsx)(eL.Provider, {
               value: !0,
-              children: Pe
+              children: tr
             })
           })
         }
 
-        function IM(ee) {
+        function gL(rr) {
           let {
-            code: Me
-          } = ee;
-          const Pe = (0, Be.useContext)(dM);
-          if ((0, Be.useContext)(OM)) return (0, de.jsx)("code", {
+            code: Lr
+          } = rr;
+          const tr = (0, pr.useContext)(BL);
+          if ((0, pr.useContext)(eL)) return (0, Br.jsx)("code", {
             className: "DocsInlineCode",
-            children: Me
+            children: Lr
           });
-          if (FM().has(Me)) return (0, de.jsx)(nM, {
-            type: Me
+          if (kL().has(Lr)) return (0, Br.jsx)(uL, {
+            type: Lr
           });
-          const fe = kM(Me);
-          if (fe) return (0, de.jsx)(Ne.d, {
+          const sr = yL(Lr);
+          if (sr) return (0, Br.jsx)(Cr.c, {
             className: "DocsInlineCode DocsSymbolLink",
-            to: He(Pe, Le(fe.pageId), fe.anchor),
-            children: Me
+            to: Xr(tr, Pr(sr.pageId), sr.anchor),
+            children: Lr
           });
-          const Ee = uM(Me);
-          return (0, de.jsxs)("code", {
+          const Kr = vL(Lr);
+          return (0, Br.jsxs)("code", {
             className: "DocsInlineCode",
-            children: [Ee && (0, de.jsx)(ZM, {
-              colour: Ee
-            }), Me]
+            children: [Kr && (0, Br.jsx)(wL, {
+              colour: Kr
+            }), Lr]
           })
         }
 
-        function DM(ee) {
+        function cL(rr) {
           let {
-            text: Me
-          } = ee;
-          const Pe = [];
-          let fe = 0;
-          for (const Be of Me.matchAll(be.e)) {
-            Be.index > fe && Pe.push(...SM(Me.slice(fe, Be.index)));
-            const [, ee, Ee, Ne, Qe, Fe] = Be;
-            ee ? Pe.push((0, de.jsx)(IM, {
-              code: (0, be.l)(ee, Ee)
-            })) : Ne ? Pe.push((0, de.jsx)("strong", {
-              children: (0, de.jsx)(DM, {
-                text: Ne
+            text: Lr
+          } = rr;
+          const tr = [];
+          let sr = 0;
+          for (const pr of Lr.matchAll(lr.f)) {
+            pr.index > sr && tr.push(...xL(Lr.slice(sr, pr.index)));
+            const [, rr, Kr, Cr, br, kr] = pr;
+            rr ? tr.push((0, Br.jsx)(gL, {
+              code: (0, lr.q)(rr, Kr)
+            })) : Cr ? tr.push((0, Br.jsx)("strong", {
+              children: (0, Br.jsx)(cL, {
+                text: Cr
               })
-            })) : Pe.push((0, de.jsx)(rM, {
-              href: Fe,
-              children: (0, de.jsx)(DM, {
-                text: Qe
+            })) : tr.push((0, Br.jsx)(jL, {
+              href: kr,
+              children: (0, Br.jsx)(cL, {
+                text: br
               })
-            })), fe = Be.index + Be[0].length
+            })), sr = pr.index + pr[0].length
           }
-          return fe < Me.length && Pe.push(...SM(Me.slice(fe))), (0, de.jsx)(de.Fragment, {
-            children: Pe.map(((ee, Me) => (0, de.jsx)(Be.Fragment, {
-              children: ee
-            }, Me)))
+          return sr < Lr.length && tr.push(...xL(Lr.slice(sr))), (0, Br.jsx)(Br.Fragment, {
+            children: tr.map(((rr, Lr) => (0, Br.jsx)(pr.Fragment, {
+              children: rr
+            }, Lr)))
           })
         }
-        const bM = /("[^"]*"|'[^']*'|`[^`]*`)|([A-Za-z_$][\w$]*)|(\d+(?:\.\d+)?)|(\s+)|([^\w\s"'`$]+)/g,
-          vM = new Set(["string", "number", "boolean", "null", "undefined", "void", "any", "unknown", "never", "object", "true", "false", "keyof", "typeof", "in", "extends", "readonly"]);
+        const lL = /("[^"]*"|'[^']*'|`[^`]*`)|([A-Za-z_$][\w$]*)|(\d+(?:\.\d+)?)|(\s+)|([^\w\s"'`$]+)/g,
+          fL = new Set(["string", "number", "boolean", "null", "undefined", "void", "any", "unknown", "never", "object", "true", "false", "keyof", "typeof", "in", "extends", "readonly"]);
 
-        function nM(ee) {
+        function uL(rr) {
           let {
-            type: Me
-          } = ee;
-          const Pe = FM(),
-            fe = [];
-          for (const Be of Me.trim().matchAll(bM)) {
-            const [ee, Me, Ee, Ne, Qe] = Be;
-            Me ? fe.push((0, de.jsx)("span", {
+            type: Lr
+          } = rr;
+          const tr = kL(),
+            sr = [];
+          for (const pr of Lr.trim().matchAll(lL)) {
+            const [rr, Lr, Kr, Cr, br] = pr;
+            Lr ? sr.push((0, Br.jsx)("span", {
               className: "DocsTypeString",
-              children: ee
-            })) : Ee && Pe.has(Ee) ? fe.push((0, de.jsx)(wM, {
-              name: Ee,
-              definition: Pe.get(Ee)
-            })) : Ee ? fe.push((0, de.jsx)("span", {
-              className: vM.has(Ee) ? "DocsTypeKeyword" : "DocsTypeName",
-              children: ee
-            })) : Ne ? fe.push((0, de.jsx)("span", {
+              children: rr
+            })) : Kr && tr.has(Kr) ? sr.push((0, Br.jsx)(FL, {
+              name: Kr,
+              definition: tr.get(Kr)
+            })) : Kr ? sr.push((0, Br.jsx)("span", {
+              className: fL.has(Kr) ? "DocsTypeKeyword" : "DocsTypeName",
+              children: rr
+            })) : Cr ? sr.push((0, Br.jsx)("span", {
               className: "DocsTypeNumber",
-              children: ee
-            })) : Qe ? fe.push(" ") : fe.push((0, de.jsx)("span", {
+              children: rr
+            })) : br ? sr.push(" ") : sr.push((0, Br.jsx)("span", {
               className: "DocsTypePunctuation",
-              children: ee
+              children: rr
             }))
           }
-          return (0, de.jsx)("code", {
+          return (0, Br.jsx)("code", {
             className: "DocsInlineCode DocsTypeText",
-            children: fe.map(((ee, Me) => (0, de.jsx)(Be.Fragment, {
-              children: ee
-            }, Me)))
+            children: sr.map(((rr, Lr) => (0, Br.jsx)(pr.Fragment, {
+              children: rr
+            }, Lr)))
           })
         }
-        const AM = 480,
-          aM = 6;
-        let oM = 0;
+        const HL = 480,
+          EL = 6;
+        let YL = 0;
 
-        function wM(ee) {
+        function FL(rr) {
           let {
-            name: Me,
-            definition: Pe
-          } = ee;
-          const fe = (0, Be.useContext)(dM),
-            Ee = gM[Me],
-            Qe = (0, Be.useRef)(null),
-            Fe = (0, Be.useRef)(null),
-            Ue = (0, Be.useRef)(null),
-            [Ke, ke] = (0, Be.useState)(!1),
-            [ie, me] = (0, Be.useState)(null),
-            Re = (0, Be.useRef)(),
-            ue = (0, Be.useContext)(mM),
-            [Ze] = (0, Be.useState)((() => "DocsTypePopover-" + oM++)),
-            Se = () => {
-              clearTimeout(Re.current), ke(!0)
+            name: Lr,
+            definition: tr
+          } = rr;
+          const sr = (0, pr.useContext)(BL),
+            Kr = SL[Lr],
+            br = (0, pr.useRef)(null),
+            kr = (0, pr.useRef)(null),
+            Rr = (0, pr.useRef)(null),
+            [Nr, yr] = (0, pr.useState)(!1),
+            [qr, ar] = (0, pr.useState)(null),
+            Zr = (0, pr.useRef)(),
+            vr = (0, pr.useContext)(aL),
+            [wr] = (0, pr.useState)((() => "DocsTypePopover-" + YL++)),
+            xr = () => {
+              clearTimeout(Zr.current), yr(!0)
             },
-            re = () => {
-              clearTimeout(Re.current), Re.current = setTimeout((() => {
-                ke(!1)
+            jr = () => {
+              clearTimeout(Zr.current), Zr.current = setTimeout((() => {
+                yr(!1)
               }), 120)
             };
-          return (0, Be.useEffect)((() => {
-            if (!Ke) return;
-            const ee = ee => {
-              if ("Escape" === ee.key) {
-                var Me, Pe;
-                if (null !== (Me = Fe.current) && void 0 !== Me && Me.contains(document.activeElement)) null === (Pe = Qe.current) || void 0 === Pe || Pe.focus();
-                ke(!1)
+          return (0, pr.useEffect)((() => {
+            if (!Nr) return;
+            const rr = rr => {
+              if ("Escape" === rr.key) {
+                var Lr, tr;
+                if (null !== (Lr = kr.current) && void 0 !== Lr && Lr.contains(document.activeElement)) null === (tr = br.current) || void 0 === tr || tr.focus();
+                yr(!1)
               }
             };
-            return document.addEventListener("keydown", ee), () => {
-              document.removeEventListener("keydown", ee)
+            return document.addEventListener("keydown", rr), () => {
+              document.removeEventListener("keydown", rr)
             }
-          }), [Ke]), (0, Be.useEffect)((() => () => {
-            clearTimeout(Re.current)
-          }), []), (0, Be.useLayoutEffect)((() => {
-            if (!Ke || !Qe.current || !Fe.current) return void me(null);
-            const ee = Qe.current.getBoundingClientRect(),
-              Me = Fe.current.offsetHeight,
-              Pe = Math.min(AM, window.innerWidth - 32),
-              Be = Math.min(Math.max(16, ee.left), window.innerWidth - Pe - 16),
-              fe = ee.bottom + aM + Me < window.innerHeight;
-            me({
-              left: Be,
-              top: fe ? ee.bottom + aM : Math.max(16, ee.top - aM - Me)
+          }), [Nr]), (0, pr.useEffect)((() => () => {
+            clearTimeout(Zr.current)
+          }), []), (0, pr.useLayoutEffect)((() => {
+            if (!Nr || !br.current || !kr.current) return void ar(null);
+            const rr = br.current.getBoundingClientRect(),
+              Lr = kr.current.offsetHeight,
+              tr = Math.min(HL, window.innerWidth - 32),
+              pr = Math.min(Math.max(16, rr.left), window.innerWidth - tr - 16),
+              sr = rr.bottom + EL + Lr < window.innerHeight;
+            ar({
+              left: pr,
+              top: sr ? rr.bottom + EL : Math.max(16, rr.top - EL - Lr)
             })
-          }), [Ke]), (0, de.jsxs)(de.Fragment, {
-            children: [(0, de.jsx)("button", {
+          }), [Nr]), (0, Br.jsxs)(Br.Fragment, {
+            children: [(0, Br.jsx)("button", {
               type: "button",
-              ref: Qe,
+              ref: br,
               className: "DocsTypeLink",
-              "aria-expanded": Ke,
-              "aria-describedby": Ke ? Ze : void 0,
-              onMouseEnter: Se,
-              onMouseLeave: re,
-              onFocus: Se,
-              onBlur: re,
-              onKeyDown: ee => {
-                "Tab" === ee.key && !ee.shiftKey && Ue.current && (ee.preventDefault(), Ue.current.focus())
+              "aria-expanded": Nr,
+              "aria-describedby": Nr ? wr : void 0,
+              onMouseEnter: xr,
+              onMouseLeave: jr,
+              onFocus: xr,
+              onBlur: jr,
+              onKeyDown: rr => {
+                "Tab" === rr.key && !rr.shiftKey && Rr.current && (rr.preventDefault(), Rr.current.focus())
               },
-              onClick: Se,
-              children: Me
-            }), Ke && (0, ge.createPortal)((0, de.jsxs)("span", {
-              ref: Fe,
-              id: Ze,
+              onClick: xr,
+              children: Lr
+            }), Nr && (0, Sr.createPortal)((0, Br.jsxs)("span", {
+              ref: kr,
+              id: wr,
               className: "DocsTypePopover",
               role: "tooltip",
-              style: ie ? {
-                left: ie.left,
-                top: ie.top,
-                maxWidth: AM
+              style: qr ? {
+                left: qr.left,
+                top: qr.top,
+                maxWidth: HL
               } : {
                 visibility: "hidden"
               },
-              onMouseEnter: Se,
-              onMouseLeave: re,
-              onFocus: Se,
-              onBlur: re,
-              children: [(0, de.jsxs)("span", {
+              onMouseEnter: xr,
+              onMouseLeave: jr,
+              onFocus: xr,
+              onBlur: jr,
+              children: [(0, Br.jsxs)("span", {
                 className: "DocsTypePopoverHeader",
-                children: [(0, de.jsx)("span", {
+                children: [(0, Br.jsx)("span", {
                   className: "DocsTypePopoverTitle",
-                  children: Me
-                }), Ee && (0, de.jsxs)(Ne.d, {
-                  ref: Ue,
+                  children: Lr
+                }), Kr && (0, Br.jsxs)(Cr.c, {
+                  ref: Rr,
                   className: "DocsTypePopoverLink",
-                  to: He(fe, Le(Ee)),
+                  to: Xr(sr, Pr(Kr)),
                   onClick: () => {
-                    ke(!1)
+                    yr(!1)
                   },
-                  onKeyDown: ee => {
-                    if ("Tab" === ee.key) {
-                      var Me;
-                      if (ee.preventDefault(), ee.shiftKey || !Qe.current || ! function(ee, Me) {
-                          const Pe = [...document.querySelectorAll(iM.c)],
-                            Be = Pe.slice(Pe.indexOf(ee) + 1).find((ee => ee.getClientRects().length > 0 && !(null !== Me && void 0 !== Me && Me.contains(ee))));
-                          return null === Be || void 0 === Be || Be.focus(), void 0 !== Be
-                        }(Qe.current, Fe.current)) null === (Me = Qe.current) || void 0 === Me || Me.focus();
-                      ee.shiftKey || ke(!1)
+                  onKeyDown: rr => {
+                    if ("Tab" === rr.key) {
+                      var Lr;
+                      if (rr.preventDefault(), rr.shiftKey || !br.current || ! function(rr, Lr) {
+                          const tr = [...document.querySelectorAll(qL.c)],
+                            pr = tr.slice(tr.indexOf(rr) + 1).find((rr => rr.getClientRects().length > 0 && !(null !== Lr && void 0 !== Lr && Lr.contains(rr))));
+                          return null === pr || void 0 === pr || pr.focus(), void 0 !== pr
+                        }(br.current, kr.current)) null === (Lr = br.current) || void 0 === Lr || Lr.focus();
+                      rr.shiftKey || yr(!1)
                     }
                   },
-                  children: [Le(Ee).title, (0, de.jsx)(Oe, {
+                  children: [Pr(Kr).title, (0, Br.jsx)(er, {
                     name: "arrow-right"
                   })]
                 })]
-              }), (0, de.jsx)(De, {
+              }), (0, Br.jsx)(cr, {
                 lang: "ts",
-                code: Pe,
+                code: tr,
                 compact: !0
               })]
-            }), null !== ue && void 0 !== ue ? ue : document.body)]
+            }), null !== vr && void 0 !== vr ? vr : document.body)]
           })
         }
-        var JM = Pe(219),
-          XM = Pe(5906),
-          lM = Pe(5919),
-          GM = Pe(5928);
-        const VM = {
+        var iL = tr(192),
+          nL = tr(6045),
+          DL = tr(6055),
+          TL = tr(6062);
+        const JL = {
           progressBar: {
-            IB: 30,
-            DB: .075,
-            bB: 5,
-            vB: !1,
+            lp: 30,
+            fp: .075,
+            Hp: 5,
+            Ep: !1,
             description: [{
               str: "Click repeatedly to complete!"
             }],
-            nB: "fa-solid fa-computer-mouse",
+            Yp: "fa-solid fa-computer-mouse",
             scale: 3,
             rotation: 15
           },
           timedClick: {
-            aB: 3e3,
+            np: 3e3,
             icon: "fa-solid fa-computer-mouse",
             label: [{
               str: "Click to complete the QTE!"
             }],
-            oB: !0,
+            Dp: !0,
             scale: 3,
             rotation: 15,
-            wB: !1
+            Tp: !1
           },
           gravityBar: {
-            IB: 30,
-            XB: .25,
-            lB: 3,
-            GB: .8,
+            lp: 30,
+            Wp: .25,
+            Pp: 3,
+            Op: .8,
             gravity: 1,
-            VB: 1.5,
-            yB: 8,
-            LB: 4,
-            vB: !1,
+            Ap: 1.5,
+            dp: 8,
+            Ip: 4,
+            Ep: !1,
             description: [{
               str: "Hold to catch!"
             }],
@@ -1094,7 +1094,7 @@ export const modules = {
           },
           precisionBar: {
             speed: .5,
-            WB: .15,
+            Mp: .15,
             label: [{
               str: "Click when the marker is within the green zone."
             }],
@@ -1103,30 +1103,30 @@ export const modules = {
             rotation: 0
           },
           rhythmClick: {
-            TB: 5,
-            xB: 1200,
-            HB: .15,
-            qB: 3,
+            mp: 5,
+            Gp: 1200,
+            Qp: .15,
+            Vp: 3,
             label: [{
               str: "Click when the circles align!"
             }],
             icon: ""
           }
         };
-        var yM = Pe(340),
-          LM = Pe(2341);
+        var WL = tr(375),
+          PL = tr(2318);
 
-        function CM(ee) {
-          return ee.startsWith("fa-")
+        function oL(rr) {
+          return rr.startsWith("fa-")
         }
-        const WM = {
+        const OL = {
             text: "Text",
             icon: "Icon",
             progressBar: "Progress bar",
             keyBinding: "Key binding",
             other: "Other"
           },
-          YM = {
+          AL = {
             text: "Text",
             icon: {
               icon: "Pixelated Heart"
@@ -1141,10 +1141,10 @@ export const modules = {
             }
           };
 
-        function TM(ee) {
-          return "string" === typeof ee ? "text" : "entityName" in ee || "translationKey" in ee ? "other" : (0, yM.Qb)(ee) ? "progressBar" : (0, yM.Nb)(ee) ? "keyBinding" : "icon" in ee ? "icon" : "str" in ee && "string" === typeof ee.str ? "text" : "other"
+        function dL(rr) {
+          return "string" === typeof rr ? "text" : "entityName" in rr || "translationKey" in rr ? "other" : (0, WL.ub)(rr) ? "progressBar" : (0, WL.tb)(rr) ? "keyBinding" : "icon" in rr ? "icon" : "str" in rr && "string" === typeof rr.str ? "text" : "other"
         }
-        const xM = [{
+        const IL = [{
             path: ["style", "color"],
             label: "Colour",
             field: {
@@ -1182,7 +1182,7 @@ export const modules = {
             },
             defaultText: "1"
           }],
-          HM = {
+          XL = {
             text: [{
               path: ["str"],
               label: "Text",
@@ -1191,7 +1191,7 @@ export const modules = {
                 multiline: !0
               },
               isRequired: !0
-            }, ...xM],
+            }, ...IL],
             icon: [{
               path: ["icon"],
               label: "Icon",
@@ -1262,360 +1262,360 @@ export const modules = {
               label: "Action",
               field: {
                 kind: "choice",
-                options: LM.o
+                options: PL.m
               },
               isRequired: !0
-            }, ...xM],
+            }, ...IL],
             other: []
           };
 
-        function qM(ee) {
-          return "string" === typeof ee ? {
-            str: ee
-          } : ee
+        function ML(rr) {
+          return "string" === typeof rr ? {
+            str: rr
+          } : rr
         }
 
-        function zM(ee, Me) {
-          let Pe = qM(ee);
-          for (const Be of Me) Pe = Pe && "object" === typeof Pe ? Pe[Be] : void 0;
-          return Pe
+        function hL(rr, Lr) {
+          let tr = ML(rr);
+          for (const pr of Lr) tr = tr && "object" === typeof tr ? tr[pr] : void 0;
+          return tr
         }
 
-        function pM(ee, Me, Pe) {
-          const Be = (ee, fe) => {
-            var Ee;
-            const Ne = Me[fe],
-              Qe = {
-                ...ee
+        function mL(rr, Lr, tr) {
+          const pr = (rr, sr) => {
+            var Kr;
+            const Cr = Lr[sr],
+              br = {
+                ...rr
               };
-            if (fe === Me.length - 1) return void 0 === Pe ? delete Qe[Ne] : Qe[Ne] = Pe, Qe;
-            const Fe = Be(null !== (Ee = ee[Ne]) && void 0 !== Ee ? Ee : {}, fe + 1);
-            return 0 === Object.keys(Fe).length ? delete Qe[Ne] : Qe[Ne] = Fe, Qe
+            if (sr === Lr.length - 1) return void 0 === tr ? delete br[Cr] : br[Cr] = tr, br;
+            const kr = pr(null !== (Kr = rr[Cr]) && void 0 !== Kr ? Kr : {}, sr + 1);
+            return 0 === Object.keys(kr).length ? delete br[Cr] : br[Cr] = kr, br
           };
-          return function(ee) {
-            const Me = Object.keys(ee);
-            return "string" === typeof ee.str && 1 === Me.length ? ee.str : ee
-          }(Be(qM(ee), 0))
+          return function(rr) {
+            const Lr = Object.keys(rr);
+            return "string" === typeof rr.str && 1 === Lr.length ? rr.str : rr
+          }(pr(ML(rr), 0))
         }
 
-        function cM(ee, Me) {
-          const Pe = TM(ee),
-            Be = HM[Pe].find((ee => ee.path.join(".") === Me.join("."))),
-            fe = null !== Be && void 0 !== Be && Be.isRequired && "other" !== Pe ? zM(YM[Pe], Me) : void 0;
-          return pM(ee, Me, fe)
+        function GL(rr, Lr) {
+          const tr = dL(rr),
+            pr = XL[tr].find((rr => rr.path.join(".") === Lr.join("."))),
+            sr = null !== pr && void 0 !== pr && pr.isRequired && "other" !== tr ? hL(AL[tr], Lr) : void 0;
+          return mL(rr, Lr, sr)
         }
 
-        function jM(ee) {
-          switch (TM(ee)) {
+        function QL(rr) {
+          switch (dL(rr)) {
             case "text":
-              return String(zM(ee, ["str"]));
+              return String(hL(rr, ["str"]));
             case "icon":
-              return String(zM(ee, ["icon"]));
+              return String(hL(rr, ["icon"]));
             case "progressBar":
-              return `${Math.round(100*Number(zM(ee,["progress"])))}%`;
+              return `${Math.round(100*Number(hL(rr,["progress"])))}%`;
             case "keyBinding":
-              return String(zM(ee, ["action"]));
+              return String(hL(rr, ["action"]));
             case "other":
-              return JSON.stringify(ee)
+              return JSON.stringify(rr)
           }
         }
-        const sM = /^[A-Za-z_$][\w$]*$/;
+        const VL = /^[A-Za-z_$][\w$]*$/;
 
-        function hM(ee) {
-          if (Array.isArray(ee)) return `[${ee.map(hM).join(", ")}]`;
-          if (ee && "object" === typeof ee) {
-            const Me = Object.entries(ee).map((ee => {
-              let [Me, Pe] = ee;
-              return `${sM.test(Me)?Me:JSON.stringify(Me)}: ${hM(Pe)}`
+        function zL(rr) {
+          if (Array.isArray(rr)) return `[${rr.map(zL).join(", ")}]`;
+          if (rr && "object" === typeof rr) {
+            const Lr = Object.entries(rr).map((rr => {
+              let [Lr, tr] = rr;
+              return `${VL.test(Lr)?Lr:JSON.stringify(Lr)}: ${zL(tr)}`
             }));
-            return 0 === Me.length ? "{}" : `{ ${Me.join(", ")} }`
+            return 0 === Lr.length ? "{}" : `{ ${Lr.join(", ")} }`
           }
-          return JSON.stringify(ee)
+          return JSON.stringify(rr)
         }
 
-        function tM(ee) {
-          const Me = ee.map(hM),
-            Pe = `[${Me.join(", ")}]`;
-          return Pe.length <= 60 ? Pe : `[\n${Me.map((ee=>`    ${ee},`)).join("\n")}\n]`
+        function UL(rr) {
+          const Lr = rr.map(zL),
+            tr = `[${Lr.join(", ")}]`;
+          return tr.length <= 60 ? tr : `[\n${Lr.map((rr=>`    ${rr},`)).join("\n")}\n]`
         }
-        const eP = {
+        const rt = {
           "\n": "\\n",
           "\r": "\\r",
           "\t": "\\t"
         };
 
-        function MP(ee) {
-          let Me = "";
-          for (let fe = 0; fe < ee.length; fe++) {
-            const Ee = ee[fe];
-            if ("\\" === Ee) {
-              var Pe;
-              const Be = null !== (Pe = ee[fe + 1]) && void 0 !== Pe ? Pe : "";
-              Me += "'" === Be ? "'" : Ee + Be, fe++
-            } else if ('"' === Ee) Me += '\\"';
+        function Lt(rr) {
+          let Lr = "";
+          for (let sr = 0; sr < rr.length; sr++) {
+            const Kr = rr[sr];
+            if ("\\" === Kr) {
+              var tr;
+              const pr = null !== (tr = rr[sr + 1]) && void 0 !== tr ? tr : "";
+              Lr += "'" === pr ? "'" : Kr + pr, sr++
+            } else if ('"' === Kr) Lr += '\\"';
             else {
-              var Be;
-              Me += null !== (Be = eP[Ee]) && void 0 !== Be ? Be : Ee
+              var pr;
+              Lr += null !== (pr = rt[Kr]) && void 0 !== pr ? pr : Kr
             }
           }
-          return `"${Me}"`
+          return `"${Lr}"`
         }
 
-        function PP(ee) {
-          if ("string" === typeof ee) return !0;
-          if (!ee || "object" !== typeof ee || Array.isArray(ee)) return !1;
-          const Me = ee;
-          return "ProgressBar" === Me.type ? "number" === typeof Me.progress : "StyledKeyBinding" === Me.type ? LM.o.includes(Me.action) : "string" === typeof Me.icon || "string" === typeof Me.str || "string" === typeof Me.entityName || "string" === typeof Me.translationKey
+        function tt(rr) {
+          if ("string" === typeof rr) return !0;
+          if (!rr || "object" !== typeof rr || Array.isArray(rr)) return !1;
+          const Lr = rr;
+          return "ProgressBar" === Lr.type ? "number" === typeof Lr.progress : "StyledKeyBinding" === Lr.type ? PL.m.includes(Lr.action) : "string" === typeof Lr.icon || "string" === typeof Lr.str || "string" === typeof Lr.entityName || "string" === typeof Lr.translationKey
         }
 
-        function BP(ee) {
-          let Me;
+        function pt(rr) {
+          let Lr;
           try {
-            Me = function(ee) {
-              let Me = "",
-                Pe = "",
-                Be = 0;
-              const fe = () => {
-                Me += Pe.replace(/([A-Za-z_$][\w$]*)\s*:/g, '"$1":').replace(/,(\s*[\]}])/g, "$1"), Pe = ""
+            Lr = function(rr) {
+              let Lr = "",
+                tr = "",
+                pr = 0;
+              const sr = () => {
+                Lr += tr.replace(/([A-Za-z_$][\w$]*)\s*:/g, '"$1":').replace(/,(\s*[\]}])/g, "$1"), tr = ""
               };
-              for (; Be < ee.length;) {
-                const Ee = ee.slice(Be).search(/["'`]|\/\//);
-                if (-1 === Ee) {
-                  Pe += ee.slice(Be);
+              for (; pr < rr.length;) {
+                const Kr = rr.slice(pr).search(/["'`]|\/\//);
+                if (-1 === Kr) {
+                  tr += rr.slice(pr);
                   break
                 }
-                Pe += ee.slice(Be, Be + Ee);
-                const Ne = Be + Ee,
-                  Qe = ee[Ne];
-                if ("/" === Qe) {
-                  const Me = ee.indexOf("\n", Ne);
-                  Be = -1 === Me ? ee.length : Me;
+                tr += rr.slice(pr, pr + Kr);
+                const Cr = pr + Kr,
+                  br = rr[Cr];
+                if ("/" === br) {
+                  const Lr = rr.indexOf("\n", Cr);
+                  pr = -1 === Lr ? rr.length : Lr;
                   continue
                 }
-                if (fe(), "`" === Qe) throw new Error("Use quotes rather than template strings.");
-                let Fe = Ne + 1;
-                for (; Fe < ee.length && ee[Fe] !== Qe;) Fe += "\\" === ee[Fe] ? 2 : 1;
-                if (Fe >= ee.length) throw new Error("A string is missing its closing quote.");
-                const ge = ee.slice(Ne + 1, Fe);
-                Me += MP(ge), Be = Fe + 1
+                if (sr(), "`" === br) throw new Error("Use quotes rather than template strings.");
+                let kr = Cr + 1;
+                for (; kr < rr.length && rr[kr] !== br;) kr += "\\" === rr[kr] ? 2 : 1;
+                if (kr >= rr.length) throw new Error("A string is missing its closing quote.");
+                const Sr = rr.slice(Cr + 1, kr);
+                Lr += Lt(Sr), pr = kr + 1
               }
-              return fe(), JSON.parse(Me)
-            }(ee.trim())
-          } catch (Be) {
+              return sr(), JSON.parse(Lr)
+            }(rr.trim())
+          } catch (pr) {
             return {
               parts: null,
-              error: Be instanceof SyntaxError ? "This isn't a valid array yet." : Be.message
+              error: pr instanceof SyntaxError ? "This isn't a valid array yet." : pr.message
             }
           }
-          if (!Array.isArray(Me)) return {
+          if (!Array.isArray(Lr)) return {
             parts: null,
             error: 'Styled text is an array, e.g. ["Hello ", { str: "world" }]'
           };
-          const Pe = Me.findIndex((ee => !PP(ee)));
-          return -1 !== Pe ? {
+          const tr = Lr.findIndex((rr => !tt(rr)));
+          return -1 !== tr ? {
             parts: null,
-            error: `Part ${Pe+1} isn't one Bloxd draws: use a string, { str }, { icon }, a ProgressBar or a StyledKeyBinding.`
+            error: `Part ${tr+1} isn't one Bloxd draws: use a string, { str }, { icon }, a ProgressBar or a StyledKeyBinding.`
           } : {
-            parts: Me,
+            parts: Lr,
             error: null
           }
         }
-        const fP = 1 / JM.e.clientTicksPerSecond,
-          EP = 700,
-          NP = {
+        const st = 1 / iL.i.clientTicksPerSecond,
+          Kt = 700,
+          Ct = {
             type: null,
             parameters: null,
             state: null,
             isActive: !1
           },
-          QP = {
-            progressBar: VM.progressBar.nB,
-            timedClick: VM.timedClick.icon,
-            gravityBar: VM.gravityBar.icon,
-            precisionBar: VM.precisionBar.icon,
-            rhythmClick: VM.rhythmClick.icon
+          bt = {
+            progressBar: JL.progressBar.Yp,
+            timedClick: JL.timedClick.icon,
+            gravityBar: JL.gravityBar.icon,
+            precisionBar: JL.precisionBar.icon,
+            rhythmClick: JL.rhythmClick.icon
           };
 
-        function FP(ee) {
+        function kt(rr) {
           let {
-            type: Me
-          } = ee;
-          const [Pe, fe] = (0, Be.useState)("ready"), [Ne, Qe] = (0, Be.useState)(1), [Fe, ge] = (0, Be.useState)(!0), Ue = (0, Be.useRef)(null), Ke = (0, Be.useRef)(null), ke = (0, Be.useRef)(null), ie = (0, Be.useRef)(new Set), me = (0, Be.useRef)(!1), Re = QP[Me], ue = (0, Be.useMemo)((() => ({
+            type: Lr
+          } = rr;
+          const [tr, sr] = (0, pr.useState)("ready"), [Cr, br] = (0, pr.useState)(1), [kr, Sr] = (0, pr.useState)(!0), Rr = (0, pr.useRef)(null), Nr = (0, pr.useRef)(null), yr = (0, pr.useRef)(null), qr = (0, pr.useRef)(new Set), ar = (0, pr.useRef)(!1), Zr = bt[Lr], vr = (0, pr.useMemo)((() => ({
             getState: () => {
-              var ee, Me;
-              return null !== (ee = null === (Me = ke.current) || void 0 === Me ? void 0 : Me.getState()) && void 0 !== ee ? ee : NP
+              var rr, Lr;
+              return null !== (rr = null === (Lr = yr.current) || void 0 === Lr ? void 0 : Lr.getState()) && void 0 !== rr ? rr : Ct
             },
-            onFrame: ee => (ie.current.add(ee), () => {
-              ie.current.delete(ee)
+            onFrame: rr => (qr.current.add(rr), () => {
+              qr.current.delete(rr)
             })
           })), []);
-          (0, Be.useEffect)((() => {
-            const ee = Ue.current,
-              Me = Ke.current;
-            if (!ee || !Me) return;
-            const Pe = new ResizeObserver((() => {
-              Qe(ee.clientWidth / Math.max(1, Me.offsetWidth))
+          (0, pr.useEffect)((() => {
+            const rr = Rr.current,
+              Lr = Nr.current;
+            if (!rr || !Lr) return;
+            const tr = new ResizeObserver((() => {
+              br(rr.clientWidth / Math.max(1, Lr.offsetWidth))
             }));
-            return Pe.observe(ee), () => {
-              Pe.disconnect()
+            return tr.observe(rr), () => {
+              tr.disconnect()
             }
-          }), []), (0, Be.useEffect)((() => {
-            var ee;
-            if ("playing" !== Pe) return;
-            let Be = !1;
-            const Ee = new GM.h[Me](VM[Me], (ee => {
-              Be = !0, ge(!1), fe(ee ? "succeeded" : "failed")
+          }), []), (0, pr.useEffect)((() => {
+            var rr;
+            if ("playing" !== tr) return;
+            let pr = !1;
+            const Kr = new TL.c[Lr](JL[Lr], (rr => {
+              pr = !0, Sr(!1), sr(rr ? "succeeded" : "failed")
             }), (() => {}));
-            ke.current = Ee;
-            let Ne = 0,
-              Qe = performance.now(),
-              Fe = requestAnimationFrame((function ee(Me) {
-                for (Ne += Math.min(.25, (Me - Qe) / 1e3), Qe = Me; Ne >= fP && !Be;) Ne -= fP, Ee.handleTick(fP);
-                for (const Pe of ie.current) Pe();
-                Be || (Fe = requestAnimationFrame(ee))
+            yr.current = Kr;
+            let Cr = 0,
+              br = performance.now(),
+              kr = requestAnimationFrame((function rr(Lr) {
+                for (Cr += Math.min(.25, (Lr - br) / 1e3), br = Lr; Cr >= st && !pr;) Cr -= st, Kr.handleTick(st);
+                for (const tr of qr.current) tr();
+                pr || (kr = requestAnimationFrame(rr))
               }));
-            return null === (ee = Ue.current) || void 0 === ee || ee.focus({
+            return null === (rr = Rr.current) || void 0 === rr || rr.focus({
               preventScroll: !0
             }), () => {
-              cancelAnimationFrame(Fe), Ee.tearDown(), ke.current = null, me.current = !1
+              cancelAnimationFrame(kr), Kr.tearDown(), yr.current = null, ar.current = !1
             }
-          }), [Pe, Me]), (0, Be.useEffect)((() => {
-            if (Fe) return;
-            const ee = setTimeout((() => {
-              ge(!0)
-            }), EP);
+          }), [tr, Lr]), (0, pr.useEffect)((() => {
+            if (kr) return;
+            const rr = setTimeout((() => {
+              Sr(!0)
+            }), Kt);
             return () => {
-              clearTimeout(ee)
+              clearTimeout(rr)
             }
-          }), [Fe]);
-          const Ze = ee => {
-            var Me;
-            "playing" === Pe && me.current !== ee && (me.current = ee, null === (Me = ke.current) || void 0 === Me || Me.handleMouseInput(ee))
+          }), [kr]);
+          const wr = rr => {
+            var Lr;
+            "playing" === tr && ar.current !== rr && (ar.current = rr, null === (Lr = yr.current) || void 0 === Lr || Lr.handleMouseInput(rr))
           };
-          return (0, de.jsxs)("div", {
+          return (0, Br.jsxs)("div", {
             className: "DocsQteDemo",
-            children: [(0, de.jsxs)("div", {
-              ref: Ue,
-              className: Ee()("DocsQteStage", {
-                Playing: "playing" === Pe
+            children: [(0, Br.jsxs)("div", {
+              ref: Rr,
+              className: Kr()("DocsQteStage", {
+                Playing: "playing" === tr
               }),
-              tabIndex: "playing" === Pe ? 0 : -1,
-              role: "playing" === Pe ? "button" : void 0,
-              "aria-label": "playing" === Pe ? `${Me} quick time event: click or press Space` : void 0,
-              onPointerDown: ee => {
-                0 === ee.button && Ze(!0)
+              tabIndex: "playing" === tr ? 0 : -1,
+              role: "playing" === tr ? "button" : void 0,
+              "aria-label": "playing" === tr ? `${Lr} quick time event: click or press Space` : void 0,
+              onPointerDown: rr => {
+                0 === rr.button && wr(!0)
               },
               onPointerUp: () => {
-                Ze(!1)
+                wr(!1)
               },
               onPointerLeave: () => {
-                Ze(!1)
+                wr(!1)
               },
               onPointerCancel: () => {
-                Ze(!1)
+                wr(!1)
               },
-              onKeyDown: ee => {
-                "playing" !== Pe || " " !== ee.key && "Enter" !== ee.key || (ee.preventDefault(), Ze(!0))
+              onKeyDown: rr => {
+                "playing" !== tr || " " !== rr.key && "Enter" !== rr.key || (rr.preventDefault(), wr(!0))
               },
-              onKeyUp: ee => {
-                "playing" !== Pe || " " !== ee.key && "Enter" !== ee.key || Ze(!1)
+              onKeyUp: rr => {
+                "playing" !== tr || " " !== rr.key && "Enter" !== rr.key || wr(!1)
               },
-              children: [(0, de.jsx)("div", {
-                ref: Ke,
+              children: [(0, Br.jsx)("div", {
+                ref: Nr,
                 className: "DocsQteScreen",
                 style: {
-                  transform: `scale(${Ne})`
+                  transform: `scale(${Cr})`
                 },
-                children: "playing" === Pe && (0, de.jsx)(lM.c.Provider, {
-                  value: ue,
-                  children: (0, de.jsx)(XM.d, {
+                children: "playing" === tr && (0, Br.jsx)(DL.c.Provider, {
+                  value: vr,
+                  children: (0, Br.jsx)(nL.c, {
                     qte: {
-                      type: Me,
-                      parameters: VM[Me]
+                      type: Lr,
+                      parameters: JL[Lr]
                     }
                   })
                 })
-              }), "playing" !== Pe && (0, de.jsxs)("div", {
+              }), "playing" !== tr && (0, Br.jsxs)("div", {
                 className: "DocsQteOverlay",
-                children: ["ready" !== Pe && (0, de.jsxs)("div", {
-                  className: Ee()("DocsQteResult", "succeeded" === Pe ? "Succeeded" : "Failed"),
-                  children: [(0, de.jsx)(Oe, {
-                    name: "succeeded" === Pe ? "check" : "cross",
+                children: ["ready" !== tr && (0, Br.jsxs)("div", {
+                  className: Kr()("DocsQteResult", "succeeded" === tr ? "Succeeded" : "Failed"),
+                  children: [(0, Br.jsx)(er, {
+                    name: "succeeded" === tr ? "check" : "cross",
                     isTinted: !0
-                  }), (0, de.jsx)("span", {
-                    children: "succeeded" === Pe ? "Succeeded: onPlayerFinishQTE gets true" : "Failed: onPlayerFinishQTE gets false"
+                  }), (0, Br.jsx)("span", {
+                    children: "succeeded" === tr ? "Succeeded: onPlayerFinishQTE gets true" : "Failed: onPlayerFinishQTE gets false"
                   })]
-                }), (0, de.jsxs)("button", {
+                }), (0, Br.jsxs)("button", {
                   type: "button",
                   className: "DocsQtePlay",
-                  disabled: !Fe,
+                  disabled: !kr,
                   onClick: () => {
-                    fe("playing")
+                    sr("playing")
                   },
-                  children: [(0, de.jsx)(Oe, {
-                    name: "ready" === Pe ? "play" : "replay"
-                  }), (0, de.jsx)("span", {
-                    children: "ready" === Pe ? `Try ${Me}` : "Play again"
+                  children: [(0, Br.jsx)(er, {
+                    name: "ready" === tr ? "play" : "replay"
+                  }), (0, Br.jsx)("span", {
+                    children: "ready" === tr ? `Try ${Lr}` : "Play again"
                   })]
                 })]
               })]
-            }), Re && !CM(Re) && (0, de.jsxs)("p", {
+            }), Zr && !oL(Zr) && (0, Br.jsxs)("p", {
               className: "DocsQteCaption",
-              children: ["The ", (0, de.jsx)("code", {
-                children: Re
+              children: ["The ", (0, Br.jsx)("code", {
+                children: Zr
               }), " icon is a Bloxd item, so it shows in game only."]
             })]
           })
         }
 
-        function gP(ee) {
+        function St(rr) {
           let {
-            level: Me,
-            text: Pe,
-            anchor: Be,
-            className: fe
-          } = ee;
-          const Ne = `h${Math.min(Me,6)}`;
-          return (0, de.jsxs)(Ne, {
-                id: Be,
-                className: Ee()("DocsHeading", fe),
-                children: [(0, de.jsx)(DM, {
-                      text: Pe
-                    }), (0, de.jsx)("a", {
+            level: Lr,
+            text: tr,
+            anchor: pr,
+            className: sr
+          } = rr;
+          const Cr = `h${Math.min(Lr,6)}`;
+          return (0, Br.jsxs)(Cr, {
+                id: pr,
+                className: Kr()("DocsHeading", sr),
+                children: [(0, Br.jsx)(cL, {
+                      text: tr
+                    }), (0, Br.jsx)("a", {
                         className: "DocsHeadingAnchor",
-                        href: `#${Be}`,
-                        "aria-label": `Link to ${Pe.replace(/`/g,"")}`,children:"#"})]})}function UP(ee){let{items:Me,ordered:Pe}=ee;const Be=Pe?"ol":"ul";return(0,de.jsx)(Be,{className:"DocsList",children:Me.map(((ee,Me)=>(0,de.jsxs)("li",{children:[(0,de.jsx)(DM,{text:ee.text}),ee.children.length>0&&(0,de.jsx)(UP,{items:ee.children,ordered:Pe})]},Me)))})}function KP(ee){const Me=ee[0],Pe="paragraph"===(null===Me||void 0===Me?void 0:Me.kind)?Me.text.toLowerCase():"";return/^\*\*(warning|important|caution)/.test(Pe)?"warning":/^\*\*(tip|prefer)/.test(Pe)?"tip":"note"}function kP(ee){let{block:Me}=ee;switch(Me.kind){case"heading":return(0,de.jsx)(gP,{level:Me.level,text:Me.text,anchor:Me.anchor});case"paragraph":return(0,de.jsx)("p",{children:(0,de.jsx)(DM,{text:Me.text})});case"code":{const ee="ts"===Me.lang?function(ee){const Me=ee.match(/^api\.addQTE\(playerId, \{\s*type: "(\w+)"/);return Me&&Object.hasOwn(VM,Me[1])?Me[1]:null}(Me.code):null;return(0,de.jsxs)(de.Fragment,{children:[(0,de.jsx)(De,{code:Me.code,lang:Me.lang}),ee&&(0,de.jsx)(FP,{type:ee})]})}case"table":return(0,de.jsx)("div",{className:"DocsTableScroll",children:(0,de.jsxs)("table",{className:"DocsTable",children:[(0,de.jsx)("thead",{children:(0,de.jsx)("tr",{children:Me.header.map(((ee,Me)=>(0,de.jsx)("th",{children:(0,de.jsx)(DM,{text:ee})},Me)))})}),(0,de.jsx)("tbody",{children:Me.rows.map(((ee,Me)=>(0,de.jsx)("tr",{children:ee.map(((ee,Me)=>(0,de.jsx)("td",{children:(0,de.jsx)(DM,{text:ee})},Me)))},Me)))})]})});case"list":return(0,de.jsx)(UP,{items:Me.items,ordered:Me.ordered});case"quote":return(0,de.jsx)("aside",{className:Ee()("DocsCallout",KP(Me.blocks)),children:(0,de.jsx)(iP,{blocks:Me.blocks})});case"rule":return(0,de.jsx)("hr",{className:"DocsRule"})}}function iP(ee){let{blocks:Me}=ee;return(0,de.jsx)(de.Fragment,{children:Me.map(((ee,Me)=>(0,de.jsx)(kP,{block:ee},Me)))})}var dP=Pe(5878),mP=Pe(5887);function OP(ee){return"blocks"===ee||"items"===ee}const RP=new Map;function uP(ee){let Me=RP.get(ee);return Me||(Me=function(ee){const Me={entries:[],legend:[],notes:[],examples:[]};let Pe=!1;for(const Ee of ee.split(/\r?\n/).slice(1)){if(Ee.startsWith("#")){const ee=Ee.replace(/^# ?/,""),Be=ee.match(/^\s+([A-Z]+)\s+=\s+(\w+)\s+->\s+(.+)$/);Be?Me.legend.push({code:Be[1],meaning:Be[2],usage:Be[3].trim()}):/^Examples:/.test(ee.trim())?Pe=!0:Pe&&ee.trim()?Me.examples.push(ee.trim()):ee.trim()&&!/^\s/.test(ee)&&Me.notes.push(ee.trim());continue}const ee=Ee.trim().match(/^(.+?)(?:\s+\[([A-Z,]+)\])?$/);var Be,fe;ee&&Me.entries.push({name:ee[1],variants:null!==(Be=null===(fe=ee[2])||void 0===fe?void 0:fe.split(","))&&void 0!==Be?Be:[]})}return Me}("blocks"===ee?dP:mP),RP.set(ee,Me)),Me}function ZP(ee){let{className:Me,value:Pe,placeholder:Be,label:fe,onChange:Ee,count:Ne,children:Qe}=ee;return(0,de.jsxs)("div",{className:Me,children:[(0,de.jsx)(Oe,{name:"magnifying-glass"}),(0,de.jsx)("input",{type:"search",value:Pe,placeholder:Be,"aria-label":fe,onChange:ee=>{Ee(ee.target.value)}}),Qe,Ne&&(0,de.jsxs)("span",{className:"DocsFilterCount",children:[Ne.visible," of ",Ne.total]})]})}var SP=Pe(1585);function rP(ee){const Me=ee.trim().match(/^(` {
+                        href: `#${pr}`,
+                        "aria-label": `Link to ${tr.replace(/`/g,"")}`,children:"#"})]})}function Rt(rr){let{items:Lr,ordered:tr}=rr;const pr=tr?"ol":"ul";return(0,Br.jsx)(pr,{className:"DocsList",children:Lr.map(((rr,Lr)=>(0,Br.jsxs)("li",{children:[(0,Br.jsx)(cL,{text:rr.text}),rr.children.length>0&&(0,Br.jsx)(Rt,{items:rr.children,ordered:tr})]},Lr)))})}function Nt(rr){const Lr=rr[0],tr="paragraph"===(null===Lr||void 0===Lr?void 0:Lr.kind)?Lr.text.toLowerCase():"";return/^\*\*(warning|important|caution)/.test(tr)?"warning":/^\*\*(tip|prefer)/.test(tr)?"tip":"note"}function yt(rr){let{block:Lr}=rr;switch(Lr.kind){case"heading":return(0,Br.jsx)(St,{level:Lr.level,text:Lr.text,anchor:Lr.anchor});case"paragraph":return(0,Br.jsx)("p",{children:(0,Br.jsx)(cL,{text:Lr.text})});case"code":{const rr="ts"===Lr.lang?function(rr){const Lr=rr.match(/^api\.addQTE\(playerId, \{\s*type: "(\w+)"/);return Lr&&Object.hasOwn(JL,Lr[1])?Lr[1]:null}(Lr.code):null;return(0,Br.jsxs)(Br.Fragment,{children:[(0,Br.jsx)(cr,{code:Lr.code,lang:Lr.lang}),rr&&(0,Br.jsx)(kt,{type:rr})]})}case"table":return(0,Br.jsx)("div",{className:"DocsTableScroll",children:(0,Br.jsxs)("table",{className:"DocsTable",children:[(0,Br.jsx)("thead",{children:(0,Br.jsx)("tr",{children:Lr.header.map(((rr,Lr)=>(0,Br.jsx)("th",{children:(0,Br.jsx)(cL,{text:rr})},Lr)))})}),(0,Br.jsx)("tbody",{children:Lr.rows.map(((rr,Lr)=>(0,Br.jsx)("tr",{children:rr.map(((rr,Lr)=>(0,Br.jsx)("td",{children:(0,Br.jsx)(cL,{text:rr})},Lr)))},Lr)))})]})});case"list":return(0,Br.jsx)(Rt,{items:Lr.items,ordered:Lr.ordered});case"quote":return(0,Br.jsx)("aside",{className:Kr()("DocsCallout",Nt(Lr.blocks)),children:(0,Br.jsx)(qt,{blocks:Lr.blocks})});case"rule":return(0,Br.jsx)("hr",{className:"DocsRule"})}}function qt(rr){let{blocks:Lr}=rr;return(0,Br.jsx)(Br.Fragment,{children:Lr.map(((rr,Lr)=>(0,Br.jsx)(yt,{block:rr},Lr)))})}var Bt=tr(6022),et=tr(6029);function Zt(rr){return"blocks"===rr||"items"===rr}const vt=new Map;function wt(rr){let Lr=vt.get(rr);return Lr||(Lr=function(rr){const Lr={entries:[],legend:[],notes:[],examples:[]};let tr=!1;for(const Kr of rr.split(/\r?\n/).slice(1)){if(Kr.startsWith("#")){const rr=Kr.replace(/^# ?/,""),pr=rr.match(/^\s+([A-Z]+)\s+=\s+(\w+)\s+->\s+(.+)$/);pr?Lr.legend.push({code:pr[1],meaning:pr[2],usage:pr[3].trim()}):/^Examples:/.test(rr.trim())?tr=!0:tr&&rr.trim()?Lr.examples.push(rr.trim()):rr.trim()&&!/^\s/.test(rr)&&Lr.notes.push(rr.trim());continue}const rr=Kr.trim().match(/^(.+?)(?:\s+\[([A-Z,]+)\])?$/);var pr,sr;rr&&Lr.entries.push({name:rr[1],variants:null!==(pr=null===(sr=rr[2])||void 0===sr?void 0:sr.split(","))&&void 0!==pr?pr:[]})}return Lr}("blocks"===rr?Bt:et),vt.set(rr,Lr)),Lr}function xt(rr){let{className:Lr,value:tr,placeholder:pr,label:sr,onChange:Kr,count:Cr,children:br}=rr;return(0,Br.jsxs)("div",{className:Lr,children:[(0,Br.jsx)(er,{name:"magnifying-glass"}),(0,Br.jsx)("input",{type:"search",value:tr,placeholder:pr,"aria-label":sr,onChange:rr=>{Kr(rr.target.value)}}),br,Cr&&(0,Br.jsxs)("span",{className:"DocsFilterCount",children:[Cr.visible," of ",Cr.total]})]})}var jt=tr(1554);function gt(rr){const Lr=rr.trim().match(/^(` {
                           1,
                           2
-                        })\ s * ([ ^ `]+?)\s*\1$/);return Me?Me[2]:null}function IP(ee){return"paragraph"===ee.kind&&""===ee.text.trim()}function DP(ee){const Me={name:ee.heading.text,description:[],params:[],returns:null};let Pe="description";for(const fe of ee.blocks)if(!IP(fe))if("heading"===fe.kind&&/^Parameters:?$/.test(fe.text))Pe="params";else if("heading"===fe.kind&&/^Returns:?$/.test(fe.text))Pe="returns",Me.returns={type:"",description:[]};else if("params"!==Pe||"table"!==fe.kind){if("returns"===Pe&&"paragraph"===fe.kind&&""===Me.returns.type){const ee=rP(fe.text);if(null!==ee){Me.returns.type=ee.replaceAll("\\|","|");continue}}"returns"===Pe?Me.returns.description.push(fe):Me.description.push(fe)}else for(const[ee,Pe,Ee]of fe.rows){var Be;Me.params.push({name:ee,type:null!==(Be=rP(Pe))&&void 0!==Be?Be:Pe,description:null!==Ee&&void 0!==Ee?Ee:""})}return Me}const bP=/^\*\*(Type|Default|Example):\*\*\s*(.*)$/;function vP(ee){return ee.filter((ee=>!IP(ee)))}const nP=/^[\w][\w .'&!:()-]*$/,AP=/^` [ ^ `]+`( ? : [\s, ] * `[^`] + `)*$/;function aP(ee){var Me;if("code"===ee.kind&&"text"===ee.lang){const Me=ee.code.split("\n").map((ee=>ee.trim())).filter(Boolean);return Me.length>0&&Me.every((ee=>nP.test(ee)))?Me.map((ee=>({name:ee}))):null}return"paragraph"===ee.kind&&AP.test(ee.text.trim())?[...ee.text.matchAll(/`([ ^ `]+)` / g)].flatMap((ee => ee[1].split(/,\s*/).map((ee => ({
-                              name: ee.trim()
-                            }))))): "table" === ee.kind && null !== (Me = ee.header[0]) && void 0 !== Me && Me.startsWith("Song") ? ee.rows.map((ee => {
-                              let [Me, Pe] = ee;
+                        })\ s * ([ ^ `]+?)\s*\1$/);return Lr?Lr[2]:null}function ct(rr){return"paragraph"===rr.kind&&""===rr.text.trim()}function lt(rr){const Lr={name:rr.heading.text,description:[],params:[],returns:null};let tr="description";for(const sr of rr.blocks)if(!ct(sr))if("heading"===sr.kind&&/^Parameters:?$/.test(sr.text))tr="params";else if("heading"===sr.kind&&/^Returns:?$/.test(sr.text))tr="returns",Lr.returns={type:"",description:[]};else if("params"!==tr||"table"!==sr.kind){if("returns"===tr&&"paragraph"===sr.kind&&""===Lr.returns.type){const rr=gt(sr.text);if(null!==rr){Lr.returns.type=rr.replaceAll("\\|","|");continue}}"returns"===tr?Lr.returns.description.push(sr):Lr.description.push(sr)}else for(const[rr,tr,Kr]of sr.rows){var pr;Lr.params.push({name:rr,type:null!==(pr=gt(tr))&&void 0!==pr?pr:tr,description:null!==Kr&&void 0!==Kr?Kr:""})}return Lr}const ft=/^\*\*(Type|Default|Example):\*\*\s*(.*)$/;function ut(rr){return rr.filter((rr=>!ct(rr)))}const Ht=/^[\w][\w .'&!:()-]*$/,Et=/^` [ ^ `]+`( ? : [\s, ] * `[^`] + `)*$/;function Yt(rr){var Lr;if("code"===rr.kind&&"text"===rr.lang){const Lr=rr.code.split("\n").map((rr=>rr.trim())).filter(Boolean);return Lr.length>0&&Lr.every((rr=>Ht.test(rr)))?Lr.map((rr=>({name:rr}))):null}return"paragraph"===rr.kind&&Et.test(rr.text.trim())?[...rr.text.matchAll(/`([ ^ `]+)` / g)].flatMap((rr => rr[1].split(/,\s*/).map((rr => ({
+                              name: rr.trim()
+                            }))))): "table" === rr.kind && null !== (Lr = rr.header[0]) && void 0 !== Lr && Lr.startsWith("Song") ? rr.rows.map((rr => {
+                              let [Lr, tr] = rr;
                               return {
-                                name: Me.replace(/`/g, ""),
-                                caption: Pe
+                                name: Lr.replace(/`/g, ""),
+                                caption: tr
                               }
                             })) : null
                           }
 
-                          function oP(ee) {
-                            const Me = [];
-                            for (const Pe of ee) {
-                              const ee = aP(Pe),
-                                Be = Me.at(-1),
-                                fe = "table" === Pe.kind;
-                              ee ? "names" === (null === Be || void 0 === Be ? void 0 : Be.kind) && Be.isSongs === fe ? Be.names.push(...ee) : Me.push({
+                          function Ft(rr) {
+                            const Lr = [];
+                            for (const tr of rr) {
+                              const rr = Yt(tr),
+                                pr = Lr.at(-1),
+                                sr = "table" === tr.kind;
+                              rr ? "names" === (null === pr || void 0 === pr ? void 0 : pr.kind) && pr.isSongs === sr ? pr.names.push(...rr) : Lr.push({
                                 kind: "names",
-                                names: ee,
-                                isSongs: fe
-                              }) : Me.push({
+                                names: rr,
+                                isSongs: sr
+                              }) : Lr.push({
                                 kind: "block",
-                                block: Pe
+                                block: tr
                               })
                             }
-                            return Me
+                            return Lr
                           }
-                          const wP = {
+                          const it = {
                             icons: "icon",
                             particles: "particle",
                             sounds: "sound",
@@ -1624,58 +1624,58 @@ export const modules = {
                             items: "item"
                           };
 
-                          function JP(ee, Me) {
-                            return `${wP[ee]}-${(0,be.r)(Me)}`
+                          function nt(rr, Lr) {
+                            return `${it[rr]}-${(0,lr.v)(Lr)}`
                           }
-                          const XP = new WeakMap;
+                          const Dt = new WeakMap;
 
-                          function lP(ee, Me, Pe) {
-                            let Be = XP.get(Me);
-                            if (!Be) {
-                              Be = new Map;
-                              const Pe = new Set;
-                              for (const fe of (0, be.t)(Me)) {
-                                const Me = oP(vP(fe.blocks)).map((Me => {
-                                  if ("block" === Me.kind) return Me;
+                          function Tt(rr, Lr, tr) {
+                            let pr = Dt.get(Lr);
+                            if (!pr) {
+                              pr = new Map;
+                              const tr = new Set;
+                              for (const sr of (0, lr.w)(Lr)) {
+                                const Lr = Ft(ut(sr.blocks)).map((Lr => {
+                                  if ("block" === Lr.kind) return Lr;
                                   return {
                                     kind: "names",
-                                    names: Me.names.map((Me => {
-                                      var Be, Ee;
-                                      const Ne = JP(ee, Me.name);
-                                      let Qe = Ne;
-                                      for (let ee = 2; Pe.has(Qe); ee++) Qe = `${Ne}-${ee}`;
-                                      return Pe.add(Qe), {
-                                        ...Me,
-                                        anchor: Qe,
-                                        heading: null !== (Be = null === (Ee = fe.heading) || void 0 === Ee ? void 0 : Ee.text) && void 0 !== Be ? Be : ""
+                                    names: Lr.names.map((Lr => {
+                                      var pr, Kr;
+                                      const Cr = nt(rr, Lr.name);
+                                      let br = Cr;
+                                      for (let rr = 2; tr.has(br); rr++) br = `${Cr}-${rr}`;
+                                      return tr.add(br), {
+                                        ...Lr,
+                                        anchor: br,
+                                        heading: null !== (pr = null === (Kr = sr.heading) || void 0 === Kr ? void 0 : Kr.text) && void 0 !== pr ? pr : ""
                                       }
                                     })),
-                                    isSongs: Me.isSongs
+                                    isSongs: Lr.isSongs
                                   }
                                 }));
-                                Be.set(fe.blocks, Me)
+                                pr.set(sr.blocks, Lr)
                               }
-                              XP.set(Me, Be)
+                              Dt.set(Lr, pr)
                             }
-                            const fe = Be.get(Pe);
-                            if (!fe) throw new Error("Gallery blocks must be the page's intro or one of its sections");
-                            return fe
+                            const sr = pr.get(tr);
+                            if (!sr) throw new Error("Gallery blocks must be the page's intro or one of its sections");
+                            return sr
                           }
-                          const GP = "/textures/docs/skinPreviews",
-                            VP = [{
+                          const Jt = "/textures/docs/skinPreviews",
+                            Wt = [{
                               heading: "NPC Skins",
                               prefix: "npc"
                             }, {
                               heading: "Poses",
                               prefix: "pose"
                             }];
-                          var yP = Pe(3118),
-                            LP = Pe(3133);
+                          var Pt = tr(3175),
+                            ot = tr(3190);
 
-                          function CP(ee) {
-                            return Object.hasOwn(yP.h, ee) ? yP.h[ee] : null
+                          function Ot(rr) {
+                            return Object.hasOwn(Pt.e, rr) ? Pt.e[rr] : null
                           }
-                          const WP = {
+                          const At = {
                             dir1: [-1, -1, -1],
                             dir2: [1, 1, 1],
                             texture: "bubble",
@@ -1697,453 +1697,453 @@ export const modules = {
                               factor: 1,
                               factor2: 1
                             }],
-                            blendMode: LP.g.Standard
+                            blendMode: ot.f.Standard
                           };
 
-                          function YP(ee, Me, Pe) {
-                            return Me + (Pe - Me) * ee()
+                          function dt(rr, Lr, tr) {
+                            return Lr + (tr - Lr) * rr()
                           }
 
-                          function TP(ee, Me, Pe) {
-                            return ee + (Me - ee) * Pe
+                          function It(rr, Lr, tr) {
+                            return rr + (Lr - rr) * tr
                           }
 
-                          function xP(ee) {
-                            return ee.length > 0 && "timeFraction" in ee[0]
+                          function Xt(rr) {
+                            return rr.length > 0 && "timeFraction" in rr[0]
                           }
 
-                          function HP(ee, Me) {
-                            if (0 === ee.colorGradients.length) return [{
+                          function Mt(rr, Lr) {
+                            if (0 === rr.colorGradients.length) return [{
                               at: 0,
                               colour: [1, 1, 1, 1]
                             }];
-                            if (!xP(ee.colorGradients)) {
-                              const Pe = ee.colorGradients,
+                            if (!Xt(rr.colorGradients)) {
+                              const tr = rr.colorGradients,
                                 {
-                                  color: Be
-                                } = Pe[Math.floor(Me() * Pe.length) % Pe.length];
+                                  color: pr
+                                } = tr[Math.floor(Lr() * tr.length) % tr.length];
                               return [{
                                 at: 0,
-                                colour: [Be[0] / 255, Be[1] / 255, Be[2] / 255, 1]
+                                colour: [pr[0] / 255, pr[1] / 255, pr[2] / 255, 1]
                               }]
                             }
-                            return [...ee.colorGradients].sort(((ee, Me) => ee.timeFraction - Me.timeFraction)).map((ee => {
-                              var Pe, Be, fe;
-                              const Ee = ee.minColor,
-                                Ne = null !== (Pe = ee.maxColor) && void 0 !== Pe ? Pe : Ee,
-                                Qe = Me(),
-                                Fe = [TP(Ee[0], Ne[0], Qe) / 255, TP(Ee[1], Ne[1], Qe) / 255, TP(Ee[2], Ne[2], Qe) / 255, TP(null !== (Be = Ee[3]) && void 0 !== Be ? Be : 1, null !== (fe = Ne[3]) && void 0 !== fe ? fe : 1, Qe)];
+                            return [...rr.colorGradients].sort(((rr, Lr) => rr.timeFraction - Lr.timeFraction)).map((rr => {
+                              var tr, pr, sr;
+                              const Kr = rr.minColor,
+                                Cr = null !== (tr = rr.maxColor) && void 0 !== tr ? tr : Kr,
+                                br = Lr(),
+                                kr = [It(Kr[0], Cr[0], br) / 255, It(Kr[1], Cr[1], br) / 255, It(Kr[2], Cr[2], br) / 255, It(null !== (pr = Kr[3]) && void 0 !== pr ? pr : 1, null !== (sr = Cr[3]) && void 0 !== sr ? sr : 1, br)];
                               return {
-                                at: ee.timeFraction,
-                                colour: Fe
+                                at: rr.timeFraction,
+                                colour: kr
                               }
                             }))
                           }
 
-                          function qP(ee, Me, Pe, Be) {
-                            const fe = YP(Be, ee.minEmitPower, ee.maxEmitPower),
-                              Ee = Me => YP(Be, Math.min(ee.dir1[Me], ee.dir2[Me]), Math.max(ee.dir1[Me], ee.dir2[Me])) * fe,
-                              Ne = [...ee.velocityGradients].sort(((ee, Me) => ee.timeFraction - Me.timeFraction)).map((ee => ({
-                                at: ee.timeFraction,
-                                factor: YP(Be, ee.factor, ee.factor2)
+                          function ht(rr, Lr, tr, pr) {
+                            const sr = dt(pr, rr.minEmitPower, rr.maxEmitPower),
+                              Kr = Lr => dt(pr, Math.min(rr.dir1[Lr], rr.dir2[Lr]), Math.max(rr.dir1[Lr], rr.dir2[Lr])) * sr,
+                              Cr = [...rr.velocityGradients].sort(((rr, Lr) => rr.timeFraction - Lr.timeFraction)).map((rr => ({
+                                at: rr.timeFraction,
+                                factor: dt(pr, rr.factor, rr.factor2)
                               })));
                             return {
-                              pos: [YP(Be, Me[0], Pe[0]), YP(Be, Me[1], Pe[1]), YP(Be, Me[2], Pe[2])],
-                              dir: [Ee(0), Ee(1), Ee(2)],
+                              pos: [dt(pr, Lr[0], tr[0]), dt(pr, Lr[1], tr[1]), dt(pr, Lr[2], tr[2])],
+                              dir: [Kr(0), Kr(1), Kr(2)],
                               age: 0,
-                              life: YP(Be, ee.minLifeTime, ee.maxLifeTime),
-                              size: YP(Be, ee.minSize, ee.maxSize),
-                              colours: HP(ee, Be),
-                              velocityFactors: Ne
+                              life: dt(pr, rr.minLifeTime, rr.maxLifeTime),
+                              size: dt(pr, rr.minSize, rr.maxSize),
+                              colours: Mt(rr, pr),
+                              velocityFactors: Cr
                             }
                           }
 
-                          function zP(ee, Me, Pe, Be) {
-                            if (Me < ee[0].at) return Pe(Math.min(1, ee.length - 1));
-                            for (let fe = 0; fe < ee.length - 1; fe++)
-                              if (Me <= ee[fe + 1].at) {
-                                const Ee = ee[fe + 1].at - ee[fe].at;
-                                return Be(Pe(fe), Pe(fe + 1), Ee > 0 ? (Me - ee[fe].at) / Ee : 1)
-                              } return Pe(ee.length - 1)
+                          function mt(rr, Lr, tr, pr) {
+                            if (Lr < rr[0].at) return tr(Math.min(1, rr.length - 1));
+                            for (let sr = 0; sr < rr.length - 1; sr++)
+                              if (Lr <= rr[sr + 1].at) {
+                                const Kr = rr[sr + 1].at - rr[sr].at;
+                                return pr(tr(sr), tr(sr + 1), Kr > 0 ? (Lr - rr[sr].at) / Kr : 1)
+                              } return tr(rr.length - 1)
                           }
 
-                          function pP(ee) {
-                            return zP(ee.colours, ee.age / ee.life, (Me => ee.colours[Me].colour), ((ee, Me, Pe) => [TP(ee[0], Me[0], Pe), TP(ee[1], Me[1], Pe), TP(ee[2], Me[2], Pe), TP(ee[3], Me[3], Pe)]))
+                          function Gt(rr) {
+                            return mt(rr.colours, rr.age / rr.life, (Lr => rr.colours[Lr].colour), ((rr, Lr, tr) => [It(rr[0], Lr[0], tr), It(rr[1], Lr[1], tr), It(rr[2], Lr[2], tr), It(rr[3], Lr[3], tr)]))
                           }
 
-                          function cP(ee, Me, Pe) {
-                            if (ee.age += Pe, ee.age >= ee.life) return !1;
-                            const Be = function(ee) {
-                              return 0 === ee.velocityFactors.length ? 1 : zP(ee.velocityFactors, ee.age / ee.life, (Me => ee.velocityFactors[Me].factor), TP)
-                            }(ee) * Pe;
-                            for (let Ee = 0; Ee < 3; Ee++) {
-                              var fe;
-                              ee.pos[Ee] += ee.dir[Ee] * Be, ee.dir[Ee] += (null !== (fe = Me[Ee]) && void 0 !== fe ? fe : 0) * Pe
+                          function Qt(rr, Lr, tr) {
+                            if (rr.age += tr, rr.age >= rr.life) return !1;
+                            const pr = function(rr) {
+                              return 0 === rr.velocityFactors.length ? 1 : mt(rr.velocityFactors, rr.age / rr.life, (Lr => rr.velocityFactors[Lr].factor), It)
+                            }(rr) * tr;
+                            for (let Kr = 0; Kr < 3; Kr++) {
+                              var sr;
+                              rr.pos[Kr] += rr.dir[Kr] * pr, rr.dir[Kr] += (null !== (sr = Lr[Kr]) && void 0 !== sr ? sr : 0) * tr
                             }
                             return !0
                           }
 
-                          function jP(ee) {
-                            return String(Math.round(1e6 * ee) / 1e6)
+                          function Vt(rr) {
+                            return String(Math.round(1e6 * rr) / 1e6)
                           }
 
-                          function sP(ee) {
-                            return `[${ee.map(jP).join(", ")}]`
+                          function zt(rr) {
+                            return `[${rr.map(Vt).join(", ")}]`
                           }
 
-                          function hP(ee, Me) {
-                            const Pe = `${Me}    `;
-                            return `[\n${(xP(ee)?ee.map((ee=>{const Me=[`${Pe}    timeFraction: ${jP(ee.timeFraction)},`,`${Pe}    minColor: ${sP(ee.minColor)},`];return ee.maxColor&&Me.push(`${Pe}    maxColor: ${sP(ee.maxColor)},`),`${Pe}{\n${Me.join("\n")}\n${Pe}},`})):ee.map((ee=>`
+                          function Ut(rr, Lr) {
+                            const tr = `${Lr}    `;
+                            return `[\n${(Xt(rr)?rr.map((rr=>{const Lr=[`${tr}    timeFraction: ${Vt(rr.timeFraction)},`,`${tr}    minColor: ${zt(rr.minColor)},`];return rr.maxColor&&Lr.push(`${tr}    maxColor: ${zt(rr.maxColor)},`),`${tr}{\n${Lr.join("\n")}\n${tr}},`})):rr.map((rr=>`
                             $ {
-                              Pe
+                              tr
                             } {
                               color: $ {
-                                sP(ee.color)
+                                zt(rr.color)
                               }
-                            }, `))).join("\n")}\n${Me}]`
+                            }, `))).join("\n")}\n${Lr}]`
                           }
-                          const tP = "let [x, y, z] = thisPos\ny += 1\napi.playParticleEffect({\n",
-                            eB = "    pos1: [x, y, z],\n    pos2: [x + 1, y + 1, z + 1],";
-                          const MB = .6;
+                          const rp = "let [x, y, z] = thisPos\ny += 1\napi.playParticleEffect({\n",
+                            Lp = "    pos1: [x, y, z],\n    pos2: [x + 1, y + 1, z + 1],";
+                          const tp = .6;
 
-                          function PB(ee, Me) {
-                            return `${Me?"song":"sound"}:${ee}`
+                          function pp(rr, Lr) {
+                            return `${Lr?"song":"sound"}:${rr}`
                           }
-                          let BB = {
+                          let sp = {
                               track: null,
-                              volume: MB
+                              volume: tp
                             },
-                            fB = null,
-                            EB = 0,
-                            NB = 0;
-                          const QB = new Set;
+                            Kp = null,
+                            Cp = 0,
+                            bp = 0;
+                          const kp = new Set;
 
-                          function FB(ee) {
-                            BB = {
-                              ...BB,
-                              ...ee
-                            }, QB.forEach((ee => {
-                              ee()
+                          function Sp(rr) {
+                            sp = {
+                              ...sp,
+                              ...rr
+                            }, kp.forEach((rr => {
+                              rr()
                             }))
                           }
 
-                          function gB(ee) {
-                            BB.track && FB({
+                          function Rp(rr) {
+                            sp.track && Sp({
                               track: {
-                                ...BB.track,
-                                ...ee
+                                ...sp.track,
+                                ...rr
                               }
                             })
                           }
 
-                          function UB(ee) {
-                            const [Me, Pe] = (0, Be.useState)((() => ee(BB))), fe = (0, Be.useRef)(ee);
-                            return fe.current = ee, (0, Be.useEffect)((() => {
-                              const ee = () => {
-                                Pe((() => fe.current(BB)))
+                          function Np(rr) {
+                            const [Lr, tr] = (0, pr.useState)((() => rr(sp))), sr = (0, pr.useRef)(rr);
+                            return sr.current = rr, (0, pr.useEffect)((() => {
+                              const rr = () => {
+                                tr((() => sr.current(sp)))
                               };
-                              return QB.add(ee), ee(), () => {
-                                QB.delete(ee)
+                              return kp.add(rr), rr(), () => {
+                                kp.delete(rr)
                               }
-                            }), []), Me
+                            }), []), Lr
                           }
 
-                          function KB() {
-                            EB++;
-                            const ee = fB;
-                            fB = null, null === ee || void 0 === ee || ee.stop()
+                          function yp() {
+                            Cp++;
+                            const rr = Kp;
+                            Kp = null, null === rr || void 0 === rr || rr.stop()
                           }
 
-                          function kB(ee, Me) {
-                            let Be = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-                            KB();
-                            const fe = EB,
+                          function qp(rr, Lr) {
+                            let pr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+                            yp();
+                            const sr = Cp,
                               {
-                                track: Ee
-                              } = BB,
-                              Ne = Ee && Ee.name === ee && Ee.isSong === Me ? Ee.duration : 0;
-                            NB = Be, FB({
+                                track: Kr
+                              } = sp,
+                              Cr = Kr && Kr.name === rr && Kr.isSong === Lr ? Kr.duration : 0;
+                            bp = pr, Sp({
                               track: {
-                                name: ee,
-                                isSong: Me,
+                                name: rr,
+                                isSong: Lr,
                                 status: "loading",
-                                duration: Ne
+                                duration: Cr
                               }
-                            }), Promise.all([Pe.e(267), Pe.e(297)]).then((() => Pe(42832))).then((Pe => {
+                            }), Promise.all([tr.e(268), tr.e(298)]).then((() => tr(42578))).then((tr => {
                               let {
-                                playDocsSound: Ee
-                              } = Pe;
-                              fe === EB && (fB = Ee(ee, Me, BB.volume, Be, {
-                                onPlay: ee => {
-                                  fe === EB && gB({
+                                playDocsSound: Kr
+                              } = tr;
+                              sr === Cp && (Kp = Kr(rr, Lr, sp.volume, pr, {
+                                onPlay: rr => {
+                                  sr === Cp && Rp({
                                     status: "playing",
-                                    duration: ee
+                                    duration: rr
                                   })
                                 },
-                                onEnd: ee => {
-                                  var Me, Pe;
-                                  fe === EB && (fB = null, ee ? FB({
+                                onEnd: rr => {
+                                  var Lr, tr;
+                                  sr === Cp && (Kp = null, rr ? Sp({
                                     track: null
-                                  }) : (NB = null !== (Me = null === (Pe = BB.track) || void 0 === Pe ? void 0 : Pe.duration) && void 0 !== Me ? Me : 0, gB({
+                                  }) : (bp = null !== (Lr = null === (tr = sp.track) || void 0 === tr ? void 0 : tr.duration) && void 0 !== Lr ? Lr : 0, Rp({
                                     status: "paused"
                                   })))
                                 }
                               }))
-                            })).catch((Me => {
-                              console.error(`Could not play docs sound ${ee}`, Me), fe === EB && FB({
+                            })).catch((Lr => {
+                              console.error(`Could not play docs sound ${rr}`, Lr), sr === Cp && Sp({
                                 track: null
                               })
                             }))
                           }
 
-                          function iB() {
+                          function Bp() {
                             const {
-                              track: ee
-                            } = BB;
-                            if (!ee) return;
-                            if ("playing" === ee.status && fB) return NB = fB.pI(), fB.pause(), void gB({
+                              track: rr
+                            } = sp;
+                            if (!rr) return;
+                            if ("playing" === rr.status && Kp) return bp = Kp.ZH(), Kp.pause(), void Rp({
                               status: "paused"
                             });
-                            if ("loading" === ee.status) return KB(), void gB({
+                            if ("loading" === rr.status) return yp(), void Rp({
                               status: "paused"
                             });
-                            if (fB) return void fB.resume();
-                            const Me = ee.duration > 0 && NB >= ee.duration - .05;
-                            kB(ee.name, ee.isSong, Me ? 0 : NB)
+                            if (Kp) return void Kp.resume();
+                            const Lr = rr.duration > 0 && bp >= rr.duration - .05;
+                            qp(rr.name, rr.isSong, Lr ? 0 : bp)
                           }
 
-                          function dB() {
-                            var ee;
-                            return fB && "playing" === (null === (ee = BB.track) || void 0 === ee ? void 0 : ee.status) ? fB.pI() : NB
+                          function ap() {
+                            var rr;
+                            return Kp && "playing" === (null === (rr = sp.track) || void 0 === rr ? void 0 : rr.status) ? Kp.ZH() : bp
                           }
 
-                          function mB(ee) {
-                            var Me;
-                            null === (Me = fB) || void 0 === Me || Me.setVolume(ee), FB({
-                              volume: ee
+                          function ep(rr) {
+                            var Lr;
+                            null === (Lr = Kp) || void 0 === Lr || Lr.setVolume(rr), Sp({
+                              volume: rr
                             })
                           }
 
-                          function OB() {
-                            KB(), NB = 0, FB({
+                          function Zp() {
+                            yp(), bp = 0, Sp({
                               track: null
                             })
                           }
-                          const RB = (0, Be.createContext)(null);
-                          let uB = null;
+                          const vp = (0, pr.createContext)(null);
+                          let wp = null;
 
-                          function ZB() {
-                            const [ee, Me] = (0, Be.useState)(null);
-                            return (0, Be.useEffect)((() => {
-                              let ee = !1;
-                              return uB ??= Promise.all([Pe.e(89), Pe.e(93), Pe.e(90), Pe.e(91), Pe.e(92), Pe.e(219), Pe.e(38), Pe.e(272)]).then((() => Pe(42825))), uB.then((Pe => {
-                                ee || Me(Pe)
-                              }), (ee => {
-                                console.error("Could not load the docs gallery's textures", ee), uB = null
+                          function xp() {
+                            const [rr, Lr] = (0, pr.useState)(null);
+                            return (0, pr.useEffect)((() => {
+                              let rr = !1;
+                              return wp ??= Promise.all([tr.e(89), tr.e(93), tr.e(90), tr.e(91), tr.e(92), tr.e(219), tr.e(38), tr.e(273)]).then((() => tr(42576))), wp.then((tr => {
+                                rr || Lr(tr)
+                              }), (rr => {
+                                console.error("Could not load the docs gallery's textures", rr), wp = null
                               })), () => {
-                                ee = !0
+                                rr = !0
                               }
-                            }), []), ee
+                            }), []), rr
                           }
-                          const SB = 24,
-                            rB = /^[a-z]+_(\d+(_\d+)?|none)$/;
+                          const jp = 24,
+                            gp = /^[a-z]+_(\d+(_\d+)?|none)$/;
 
-                          function IB(ee, Me) {
-                            const Pe = "skins" === ee ? function(ee, Me) {
-                              const Pe = VP.find((Me => ee.startsWith(Me.heading)));
-                              return Pe ? function(ee, Me) {
-                                return `${ee}-${Me}`
-                              }(Pe.prefix, Me) : null
-                            }(Me.heading, Me.name) : null;
-                            return null === Pe ? null : `${GP}/${Pe}.webp`
+                          function cp(rr, Lr) {
+                            const tr = "skins" === rr ? function(rr, Lr) {
+                              const tr = Wt.find((Lr => rr.startsWith(Lr.heading)));
+                              return tr ? function(rr, Lr) {
+                                return `${rr}-${Lr}`
+                              }(tr.prefix, Lr) : null
+                            }(Lr.heading, Lr.name) : null;
+                            return null === tr ? null : `${Jt}/${tr}.webp`
                           }
 
-                          function DB(ee) {
+                          function lp(rr) {
                             let {
-                              kind: Me,
-                              entry: Pe,
-                              assets: fe,
-                              renderedUrl: Ne
-                            } = ee;
+                              kind: Lr,
+                              entry: tr,
+                              assets: sr,
+                              renderedUrl: Cr
+                            } = rr;
                             const {
-                              name: Qe
-                            } = Pe, [Fe, ge] = (0, Be.useState)(!1);
-                            if ("icons" === Me && CM(Qe)) return (0, de.jsx)(SP.c, {
+                              name: br
+                            } = tr, [kr, Sr] = (0, pr.useState)(!1);
+                            if ("icons" === Lr && oL(br)) return (0, Br.jsx)(jt.d, {
                               className: "DocsTileIcon",
-                              name: Qe
+                              name: br
                             });
-                            let Ue = null;
-                            var Ke;
-                            if ("icons" === Me) Ue = null !== (Ke = null === fe || void 0 === fe ? void 0 : fe.getIngameIconUrl(Qe)) && void 0 !== Ke ? Ke : null;
-                            else if ("particles" === Me) {
-                              var ke, ie, me;
-                              Ue = null !== (ke = null === fe || void 0 === fe ? void 0 : fe.getParticleTextureUrl(null !== (ie = null === (me = CP(Qe)) || void 0 === me ? void 0 : me.texture) && void 0 !== ie ? ie : Qe)) && void 0 !== ke ? ke : null
-                            } else "skins" === Me && (Ue = null !== Ne && void 0 !== Ne ? Ne : rB.test(Qe) ? `/textures/charSkins/previews/${Qe}_preview.png` : null);
-                            return !Ue || Fe ? (0, de.jsx)(Oe, {
+                            let Rr = null;
+                            var Nr;
+                            if ("icons" === Lr) Rr = null !== (Nr = null === sr || void 0 === sr ? void 0 : sr.getIngameIconUrl(br)) && void 0 !== Nr ? Nr : null;
+                            else if ("particles" === Lr) {
+                              var yr, qr, ar;
+                              Rr = null !== (yr = null === sr || void 0 === sr ? void 0 : sr.getParticleTextureUrl(null !== (qr = null === (ar = Ot(br)) || void 0 === ar ? void 0 : ar.texture) && void 0 !== qr ? qr : br)) && void 0 !== yr ? yr : null
+                            } else "skins" === Lr && (Rr = null !== Cr && void 0 !== Cr ? Cr : gp.test(br) ? `/textures/charSkins/previews/${br}_preview.png` : null);
+                            return !Rr || kr ? (0, Br.jsx)(er, {
                               className: "DocsTileIcon Placeholder",
-                              name: "skins" === Me ? "person" : "image"
-                            }) : (0, de.jsx)("img", {
-                              className: Ee()("DocsTileImage", {
-                                Pixelated: "skins" !== Me
+                              name: "skins" === Lr ? "person" : "image"
+                            }) : (0, Br.jsx)("img", {
+                              className: Kr()("DocsTileImage", {
+                                Pixelated: "skins" !== Lr
                               }),
-                              src: Ue,
-                              srcSet: Ue === Ne ? `${Ue} 2x` : void 0,
+                              src: Rr,
+                              srcSet: Rr === Cr ? `${Rr} 2x` : void 0,
                               alt: "",
                               loading: "lazy",
                               onError: () => {
-                                console.warn(`Docs gallery: could not load ${Ue}`), ge(!0)
+                                console.warn(`Docs gallery: could not load ${Rr}`), Sr(!0)
                               }
                             })
                           }
 
-                          function bB(ee) {
+                          function fp(rr) {
                             let {
-                              entry: Me,
-                              isSong: Pe
-                            } = ee;
-                            const Be = UB((ee => {
+                              entry: Lr,
+                              isSong: tr
+                            } = rr;
+                            const pr = Np((rr => {
                                 let {
-                                  track: Be
-                                } = ee;
-                                return (null === Be || void 0 === Be ? void 0 : Be.name) === Me.name && Be.isSong === Pe ? Be.status : null
+                                  track: pr
+                                } = rr;
+                                return (null === pr || void 0 === pr ? void 0 : pr.name) === Lr.name && pr.isSong === tr ? pr.status : null
                               })),
-                              fe = null !== Be && "paused" !== Be;
-                            return (0, de.jsxs)("button", {
+                              sr = null !== pr && "paused" !== pr;
+                            return (0, Br.jsxs)("button", {
                               type: "button",
-                              id: Me.anchor,
-                              className: Ee()("DocsSoundTile", {
-                                Playing: fe
+                              id: Lr.anchor,
+                              className: Kr()("DocsSoundTile", {
+                                Playing: sr
                               }),
-                              "data-docs-track": PB(Me.name, Pe),
-                              "aria-label": fe ? `Pause ${Me.name}` : `Play ${Me.name}`,
+                              "data-docs-track": pp(Lr.name, tr),
+                              "aria-label": sr ? `Pause ${Lr.name}` : `Play ${Lr.name}`,
                               onClick: () => {
-                                null !== Be ? iB() : kB(Me.name, Pe)
+                                null !== pr ? Bp() : qp(Lr.name, tr)
                               },
-                              children: [(0, de.jsx)("span", {
+                              children: [(0, Br.jsx)("span", {
                                 className: "DocsSoundPlay",
-                                children: (0, de.jsx)(Oe, {
-                                  name: fe ? "pause" : "play"
+                                children: (0, Br.jsx)(er, {
+                                  name: sr ? "pause" : "play"
                                 })
-                              }), (0, de.jsx)("code", {
+                              }), (0, Br.jsx)("code", {
                                 className: "DocsSoundName",
-                                children: Me.name
-                              }), Me.caption && (0, de.jsx)("span", {
+                                children: Lr.name
+                              }), Lr.caption && (0, Br.jsx)("span", {
                                 className: "DocsSoundCaption",
-                                children: Me.caption
+                                children: Lr.caption
                               })]
                             })
                           }
 
-                          function vB(ee) {
+                          function Hp(rr) {
                             let {
-                              kind: Me,
-                              names: Pe,
-                              isSongs: fe
-                            } = ee;
-                            const Ne = ZB(),
-                              [Qe, Fe] = ue(),
-                              ge = !1 === (null === Qe || void 0 === Qe ? void 0 : Qe.failed) ? Qe.text : null,
-                              Ue = (0, Be.useContext)(RB),
-                              [Ke, ke] = (0, Be.useState)(""),
-                              ie = Ke.trim().toLowerCase(),
-                              me = ie ? Pe.filter((ee => ee.name.toLowerCase().includes(ie))) : Pe;
-                            return (0, de.jsxs)("div", {
+                              kind: Lr,
+                              names: tr,
+                              isSongs: sr
+                            } = rr;
+                            const Cr = xp(),
+                              [br, kr] = vr(),
+                              Sr = !1 === (null === br || void 0 === br ? void 0 : br.failed) ? br.text : null,
+                              Rr = (0, pr.useContext)(vp),
+                              [Nr, yr] = (0, pr.useState)(""),
+                              qr = Nr.trim().toLowerCase(),
+                              ar = qr ? tr.filter((rr => rr.name.toLowerCase().includes(qr))) : tr;
+                            return (0, Br.jsxs)("div", {
                               className: "DocsGallery",
-                              children: [Pe.length > SB && (0, de.jsx)(ZP, {
+                              children: [tr.length > jp && (0, Br.jsx)(xt, {
                                 className: "DocsGalleryFilter",
-                                value: Ke,
-                                placeholder: `Filter ${Pe.length} names\u2026`,
+                                value: Nr,
+                                placeholder: `Filter ${tr.length} names\u2026`,
                                 label: "Filter names",
-                                onChange: ke,
-                                count: ie ? {
-                                  visible: me.length,
-                                  total: Pe.length
+                                onChange: yr,
+                                count: qr ? {
+                                  visible: ar.length,
+                                  total: tr.length
                                 } : null
-                              }), (0, de.jsx)("div", {
-                                className: Ee()("DocsGalleryGrid", `Kind-${Me}`, {
-                                  Songs: fe
+                              }), (0, Br.jsx)("div", {
+                                className: Kr()("DocsGalleryGrid", `Kind-${Lr}`, {
+                                  Songs: sr
                                 }),
-                                children: me.map((ee => {
-                                  if ("sounds" === Me) return (0, de.jsx)(bB, {
-                                    entry: ee,
-                                    isSong: fe
-                                  }, ee.anchor);
-                                  if (Ue && "particles" === Me && CP(ee.name)) return (0, de.jsxs)("button", {
+                                children: ar.map((rr => {
+                                  if ("sounds" === Lr) return (0, Br.jsx)(fp, {
+                                    entry: rr,
+                                    isSong: sr
+                                  }, rr.anchor);
+                                  if (Rr && "particles" === Lr && Ot(rr.name)) return (0, Br.jsxs)("button", {
                                     type: "button",
-                                    id: ee.anchor,
-                                    className: Ee()("DocsTile Previewable", {
-                                      Copied: ge === ee.name
+                                    id: rr.anchor,
+                                    className: Kr()("DocsTile Previewable", {
+                                      Copied: Sr === rr.name
                                     }),
-                                    title: `Play "${ee.name}" in the playground and copy its name`,
+                                    title: `Play "${rr.name}" in the playground and copy its name`,
                                     onClick: () => {
-                                      Ue(ee.name), Fe(ee.name)
+                                      Rr(rr.name), kr(rr.name)
                                     },
-                                    children: [(0, de.jsxs)("span", {
+                                    children: [(0, Br.jsxs)("span", {
                                       className: "DocsTilePreview",
-                                      children: [(0, de.jsx)(DB, {
-                                        kind: Me,
-                                        entry: ee,
-                                        assets: Ne,
+                                      children: [(0, Br.jsx)(lp, {
+                                        kind: Lr,
+                                        entry: rr,
+                                        assets: Cr,
                                         renderedUrl: null
-                                      }), (0, de.jsx)("span", {
+                                      }), (0, Br.jsx)("span", {
                                         className: "DocsTilePlayBadge",
-                                        children: (0, de.jsx)(Oe, {
+                                        children: (0, Br.jsx)(er, {
                                           name: "play"
                                         })
                                       })]
-                                    }), (0, de.jsx)("span", {
+                                    }), (0, Br.jsx)("span", {
                                       className: "DocsTileName",
-                                      children: ge === ee.name ? "Copied!" : ee.name
+                                      children: Sr === rr.name ? "Copied!" : rr.name
                                     })]
-                                  }, ee.anchor);
-                                  const Pe = IB(Me, ee);
-                                  return (0, de.jsxs)("button", {
+                                  }, rr.anchor);
+                                  const tr = cp(Lr, rr);
+                                  return (0, Br.jsxs)("button", {
                                     type: "button",
-                                    id: ee.anchor,
-                                    className: Ee()("DocsTile", {
-                                      Copied: ge === ee.name
+                                    id: rr.anchor,
+                                    className: Kr()("DocsTile", {
+                                      Copied: Sr === rr.name
                                     }),
-                                    title: `Copy "${ee.name}"`,
+                                    title: `Copy "${rr.name}"`,
                                     onClick: () => {
-                                      Fe(ee.name)
+                                      kr(rr.name)
                                     },
-                                    children: [(0, de.jsx)("span", {
-                                      className: Ee()("DocsTilePreview", {
-                                        Rendered: null !== Pe
+                                    children: [(0, Br.jsx)("span", {
+                                      className: Kr()("DocsTilePreview", {
+                                        Rendered: null !== tr
                                       }),
-                                      children: (0, de.jsx)(DB, {
-                                        kind: Me,
-                                        entry: ee,
-                                        assets: Ne,
-                                        renderedUrl: Pe
+                                      children: (0, Br.jsx)(lp, {
+                                        kind: Lr,
+                                        entry: rr,
+                                        assets: Cr,
+                                        renderedUrl: tr
                                       })
-                                    }), (0, de.jsx)("span", {
+                                    }), (0, Br.jsx)("span", {
                                       className: "DocsTileName",
-                                      children: ge === ee.name ? "Copied!" : ee.name
+                                      children: Sr === rr.name ? "Copied!" : rr.name
                                     })]
-                                  }, ee.anchor)
+                                  }, rr.anchor)
                                 }))
                               })]
                             })
                           }
 
-                          function nB(ee) {
+                          function Ep(rr) {
                             let {
-                              kind: Me,
-                              content: Pe,
-                              blocks: Be
-                            } = ee;
-                            return (0, de.jsx)(de.Fragment, {
-                              children: lP(Me, Pe, Be).map(((ee, Pe) => "block" === ee.kind ? (0, de.jsx)(kP, {
-                                block: ee.block
-                              }, Pe) : (0, de.jsx)(vB, {
-                                kind: Me,
-                                names: ee.names,
-                                isSongs: ee.isSongs
-                              }, Pe)))
+                              kind: Lr,
+                              content: tr,
+                              blocks: pr
+                            } = rr;
+                            return (0, Br.jsx)(Br.Fragment, {
+                              children: Tt(Lr, tr, pr).map(((rr, tr) => "block" === rr.kind ? (0, Br.jsx)(yt, {
+                                block: rr.block
+                              }, tr) : (0, Br.jsx)(Hp, {
+                                kind: Lr,
+                                names: rr.names,
+                                isSongs: rr.isSongs
+                              }, tr)))
                             })
                           }
-                          const AB = [{
+                          const Yp = [{
                             pageId: "readme"
                           }, {
                             pageId: "snippets",
@@ -2161,789 +2161,789 @@ export const modules = {
                             countNoun: "options"
                           }];
 
-                          function aB(ee) {
+                          function Fp(rr) {
                             let {
-                              cards: Me = AB,
-                              label: Pe = "Start here"
-                            } = ee;
-                            const fe = (0, Be.useContext)(dM);
-                            return (0, de.jsx)("nav", {
+                              cards: Lr = Yp,
+                              label: tr = "Start here"
+                            } = rr;
+                            const sr = (0, pr.useContext)(BL);
+                            return (0, Br.jsx)("nav", {
                               className: "DocsLandingCards",
-                              "aria-label": Pe,
-                              children: Me.map((ee => {
+                              "aria-label": tr,
+                              children: Lr.map((rr => {
                                 let {
-                                  pageId: Me,
-                                  countNoun: Pe
-                                } = ee;
-                                const Be = Le(Me);
-                                return (0, de.jsxs)(Ne.d, {
-                                  to: He(fe, Be),
+                                  pageId: Lr,
+                                  countNoun: tr
+                                } = rr;
+                                const pr = Pr(Lr);
+                                return (0, Br.jsxs)(Cr.c, {
+                                  to: Xr(sr, pr),
                                   className: "DocsLandingCard",
-                                  children: [(0, de.jsx)("span", {
+                                  children: [(0, Br.jsx)("span", {
                                     className: "DocsLandingCardIcon",
-                                    children: (0, de.jsx)(Oe, {
-                                      name: Be.icon
+                                    children: (0, Br.jsx)(er, {
+                                      name: pr.icon
                                     })
-                                  }), (0, de.jsx)("span", {
+                                  }), (0, Br.jsx)("span", {
                                     className: "DocsLandingCardTitle",
-                                    children: Be.title
-                                  }), (0, de.jsx)("span", {
+                                    children: pr.title
+                                  }), (0, Br.jsx)("span", {
                                     className: "DocsLandingCardSummary",
-                                    children: Be.summary
-                                  }), Pe && (0, de.jsxs)("span", {
+                                    children: pr.summary
+                                  }), tr && (0, Br.jsxs)("span", {
                                     className: "DocsLandingCardCount",
-                                    children: [We(Be).sections.length, " ", Pe]
+                                    children: [Or(pr).sections.length, " ", tr]
                                   })]
-                                }, Me)
+                                }, Lr)
                               }))
                             })
                           }
-                          const oB = 240;
+                          const ip = 240;
 
-                          function wB(ee) {
+                          function np(rr) {
                             let {
-                              faces: Me
-                            } = ee;
-                            return (0, de.jsxs)("span", {
+                              faces: Lr
+                            } = rr;
+                            return (0, Br.jsxs)("span", {
                               className: "DocsCube",
                               "aria-hidden": "true",
-                              children: [(0, de.jsx)("span", {
+                              children: [(0, Br.jsx)("span", {
                                 className: "DocsCubeFace Top",
                                 style: {
-                                  backgroundImage: `url("${Me.top}")`
+                                  backgroundImage: `url("${Lr.top}")`
                                 }
-                              }), (0, de.jsx)("span", {
+                              }), (0, Br.jsx)("span", {
                                 className: "DocsCubeFace Left",
                                 style: {
-                                  backgroundImage: `url("${Me.left}")`
+                                  backgroundImage: `url("${Lr.left}")`
                                 }
-                              }), (0, de.jsx)("span", {
+                              }), (0, Br.jsx)("span", {
                                 className: "DocsCubeFace Right",
                                 style: {
-                                  backgroundImage: `url("${Me.right}")`
+                                  backgroundImage: `url("${Lr.right}")`
                                 }
                               })]
                             })
                           }
 
-                          function JB(ee) {
+                          function Dp(rr) {
                             let {
-                              src: Me
-                            } = ee;
-                            const [Pe, fe] = (0, Be.useState)(!1);
-                            return Pe ? null : (0, de.jsx)("img", {
-                              src: Me,
+                              src: Lr
+                            } = rr;
+                            const [tr, sr] = (0, pr.useState)(!1);
+                            return tr ? null : (0, Br.jsx)("img", {
+                              src: Lr,
                               alt: "",
                               loading: "lazy",
                               onError: () => {
-                                console.warn(`Docs catalogue: could not load ${Me}`), fe(!0)
+                                console.warn(`Docs catalogue: could not load ${Lr}`), sr(!0)
                               }
                             })
                           }
 
-                          function XB(ee) {
+                          function Tp(rr) {
                             let {
-                              kind: Me
-                            } = ee;
-                            const Pe = uP(Me),
-                              fe = ZB(),
-                              Ne = (0, Qe.r)(),
-                              [Fe, ge] = (0, Be.useState)(""),
-                              [Ue, Ke] = (0, Be.useState)(null),
-                              [ke, ie] = (0, Be.useState)(oB),
-                              [me, Re] = (0, Be.useState)(null),
-                              ue = (0, Be.useRef)(null),
-                              Se = Fe.trim().toLowerCase();
-                            (0, Be.useEffect)((() => {
-                              const ee = (0, be.n)(Ne.hash),
-                                Be = Pe.entries.find((Pe => JP(Me, Pe.name) === ee));
-                              if (Be) ue.current = Be.name, ge(Be.name), Ke(null), Re(Be.name);
-                              else if (null !== ue.current) {
-                                const ee = ue.current;
-                                ue.current = null, ge((Me => Me === ee ? "" : Me)), Re(null)
+                              kind: Lr
+                            } = rr;
+                            const tr = wt(Lr),
+                              sr = xp(),
+                              Cr = (0, br.p)(),
+                              [kr, Sr] = (0, pr.useState)(""),
+                              [Rr, Nr] = (0, pr.useState)(null),
+                              [yr, qr] = (0, pr.useState)(ip),
+                              [ar, Zr] = (0, pr.useState)(null),
+                              vr = (0, pr.useRef)(null),
+                              xr = kr.trim().toLowerCase();
+                            (0, pr.useEffect)((() => {
+                              const rr = (0, lr.u)(Cr.hash),
+                                pr = tr.entries.find((tr => nt(Lr, tr.name) === rr));
+                              if (pr) vr.current = pr.name, Sr(pr.name), Nr(null), Zr(pr.name);
+                              else if (null !== vr.current) {
+                                const rr = vr.current;
+                                vr.current = null, Sr((Lr => Lr === rr ? "" : Lr)), Zr(null)
                               }
-                            }), [Pe, Me, Ne.hash, Ne.key]), (0, Be.useEffect)((() => {
-                              var ee;
-                              null !== me && (null === (ee = document.getElementById(JP(Me, me))) || void 0 === ee || ee.scrollIntoView({
+                            }), [tr, Lr, Cr.hash, Cr.key]), (0, pr.useEffect)((() => {
+                              var rr;
+                              null !== ar && (null === (rr = document.getElementById(nt(Lr, ar))) || void 0 === rr || rr.scrollIntoView({
                                 block: "center"
                               }))
-                            }), [Me, me]);
-                            const re = Pe.entries.filter((ee => (!Se || ee.name.toLowerCase().includes(Se)) && (!Ue || ee.variants.includes(Ue))));
-                            return (0, de.jsxs)("div", {
+                            }), [Lr, ar]);
+                            const jr = tr.entries.filter((rr => (!xr || rr.name.toLowerCase().includes(xr)) && (!Rr || rr.variants.includes(Rr))));
+                            return (0, Br.jsxs)("div", {
                               className: "DocsCatalogue",
-                              children: [Pe.notes.length > 0 && (0, de.jsx)("div", {
+                              children: [tr.notes.length > 0 && (0, Br.jsx)("div", {
                                 className: "DocsProse",
-                                children: Pe.notes.map((ee => (0, de.jsx)("p", {
-                                  children: ee
-                                }, ee)))
-                              }), Pe.legend.length > 0 && (0, de.jsx)("div", {
+                                children: tr.notes.map((rr => (0, Br.jsx)("p", {
+                                  children: rr
+                                }, rr)))
+                              }), tr.legend.length > 0 && (0, Br.jsx)("div", {
                                 className: "DocsTableScroll",
-                                children: (0, de.jsxs)("table", {
+                                children: (0, Br.jsxs)("table", {
                                   className: "DocsTable DocsVariantLegend",
-                                  children: [(0, de.jsx)("thead", {
-                                    children: (0, de.jsxs)("tr", {
-                                      children: [(0, de.jsx)("th", {
+                                  children: [(0, Br.jsx)("thead", {
+                                    children: (0, Br.jsxs)("tr", {
+                                      children: [(0, Br.jsx)("th", {
                                         children: "Code"
-                                      }), (0, de.jsx)("th", {
+                                      }), (0, Br.jsx)("th", {
                                         children: "Variant"
-                                      }), (0, de.jsx)("th", {
+                                      }), (0, Br.jsx)("th", {
                                         children: "Name to use"
                                       })]
                                     })
-                                  }), (0, de.jsx)("tbody", {
-                                    children: Pe.legend.map((ee => (0, de.jsxs)("tr", {
-                                      children: [(0, de.jsx)("td", {
-                                        children: (0, de.jsx)("button", {
+                                  }), (0, Br.jsx)("tbody", {
+                                    children: tr.legend.map((rr => (0, Br.jsxs)("tr", {
+                                      children: [(0, Br.jsx)("td", {
+                                        children: (0, Br.jsx)("button", {
                                           type: "button",
-                                          className: Ee()("DocsVariantChip", {
-                                            Active: Ue === ee.code
+                                          className: Kr()("DocsVariantChip", {
+                                            Active: Rr === rr.code
                                           }),
-                                          "aria-pressed": Ue === ee.code,
-                                          title: `Show only ${Me} with ${ee.meaning} variants`,
+                                          "aria-pressed": Rr === rr.code,
+                                          title: `Show only ${Lr} with ${rr.meaning} variants`,
                                           onClick: () => {
-                                            Ke(Ue === ee.code ? null : ee.code)
+                                            Nr(Rr === rr.code ? null : rr.code)
                                           },
-                                          children: ee.code
+                                          children: rr.code
                                         })
-                                      }), (0, de.jsx)("td", {
-                                        children: ee.meaning
-                                      }), (0, de.jsx)("td", {
-                                        children: (0, de.jsx)("code", {
+                                      }), (0, Br.jsx)("td", {
+                                        children: rr.meaning
+                                      }), (0, Br.jsx)("td", {
+                                        children: (0, Br.jsx)("code", {
                                           className: "DocsInlineCode",
-                                          children: ee.usage
+                                          children: rr.usage
                                         })
                                       })]
-                                    }, ee.code)))
+                                    }, rr.code)))
                                   })]
                                 })
-                              }), Pe.examples.length > 0 && (0, de.jsx)(De, {
+                              }), tr.examples.length > 0 && (0, Br.jsx)(cr, {
                                 lang: "text",
-                                code: Pe.examples.join("\n")
-                              }), (0, de.jsx)(ZP, {
+                                code: tr.examples.join("\n")
+                              }), (0, Br.jsx)(xt, {
                                 className: "DocsFilterBar",
-                                value: Fe,
-                                placeholder: `Search ${Pe.entries.length} ${Me}\u2026`,
-                                label: `Search ${Me}`,
-                                onChange: ee => {
-                                  ge(ee), ie(oB)
+                                value: kr,
+                                placeholder: `Search ${tr.entries.length} ${Lr}\u2026`,
+                                label: `Search ${Lr}`,
+                                onChange: rr => {
+                                  Sr(rr), qr(ip)
                                 },
-                                count: Se || Ue ? {
-                                  visible: re.length,
-                                  total: Pe.entries.length
+                                count: xr || Rr ? {
+                                  visible: jr.length,
+                                  total: tr.entries.length
                                 } : null,
-                                children: Ue && (0, de.jsxs)("button", {
+                                children: Rr && (0, Br.jsxs)("button", {
                                   type: "button",
                                   className: "DocsVariantChip Active",
                                   onClick: () => {
-                                    Ke(null)
+                                    Nr(null)
                                   },
-                                  children: [Ue, " ", (0, de.jsx)(Oe, {
+                                  children: [Rr, " ", (0, Br.jsx)(er, {
                                     name: "cross"
                                   })]
                                 })
-                              }), (0, de.jsx)("div", {
+                              }), (0, Br.jsx)("div", {
                                 className: "DocsCatalogueGrid",
-                                children: re.slice(0, ke).map((ee => {
-                                  const Pe = "blocks" === Me ? null === fe || void 0 === fe ? void 0 : fe.getBlockFaces(ee.name) : null,
-                                    Be = fe && !Pe ? fe.getItemTextureUrl(ee.name) : null;
-                                  return (0, de.jsxs)("div", {
-                                    id: JP(Me, ee.name),
-                                    className: Ee()("DocsCatalogueTile", {
-                                      Linked: ee.name === me
+                                children: jr.slice(0, yr).map((rr => {
+                                  const tr = "blocks" === Lr ? null === sr || void 0 === sr ? void 0 : sr.getBlockFaces(rr.name) : null,
+                                    pr = sr && !tr ? sr.getItemTextureUrl(rr.name) : null;
+                                  return (0, Br.jsxs)("div", {
+                                    id: nt(Lr, rr.name),
+                                    className: Kr()("DocsCatalogueTile", {
+                                      Linked: rr.name === ar
                                     }),
-                                    children: [(0, de.jsxs)("span", {
+                                    children: [(0, Br.jsxs)("span", {
                                       className: "DocsCatalogueTexture",
-                                      children: [Pe && (0, de.jsx)(wB, {
-                                        faces: Pe
-                                      }), Be && (0, de.jsx)(JB, {
-                                        src: Be
+                                      children: [tr && (0, Br.jsx)(np, {
+                                        faces: tr
+                                      }), pr && (0, Br.jsx)(Dp, {
+                                        src: pr
                                       })]
-                                    }), (0, de.jsx)("span", {
+                                    }), (0, Br.jsx)("span", {
                                       className: "DocsCatalogueName",
-                                      children: ee.name
-                                    }), ee.variants.length > 0 && (0, de.jsx)("span", {
+                                      children: rr.name
+                                    }), rr.variants.length > 0 && (0, Br.jsx)("span", {
                                       className: "DocsCatalogueVariants",
-                                      children: ee.variants.map((ee => (0, de.jsx)("span", {
-                                        children: ee
-                                      }, ee)))
-                                    }), (0, de.jsx)(Ze, {
-                                      text: ee.name,
+                                      children: rr.variants.map((rr => (0, Br.jsx)("span", {
+                                        children: rr
+                                      }, rr)))
+                                    }), (0, Br.jsx)(wr, {
+                                      text: rr.name,
                                       className: "DocsCatalogueCopy"
                                     })]
-                                  }, ee.name)
+                                  }, rr.name)
                                 }))
-                              }), re.length > ke && (0, de.jsxs)("button", {
+                              }), jr.length > yr && (0, Br.jsxs)("button", {
                                 type: "button",
                                 className: "DocsShowMore",
                                 onClick: () => {
-                                  ie(re.length)
+                                  qr(jr.length)
                                 },
-                                children: ["Show all ", re.length]
-                              }), 0 === re.length && (0, de.jsxs)("p", {
+                                children: ["Show all ", jr.length]
+                              }), 0 === jr.length && (0, Br.jsxs)("p", {
                                 className: "DocsEmpty",
-                                children: ["No ", Me, " match."]
+                                children: ["No ", Lr, " match."]
                               })]
                             })
                           }
-                          var lB = Pe(5972),
-                            GB = Pe(1851);
-                          const VB = .95 * lB.c;
+                          var Jp = tr(6098),
+                            Wp = tr(1807);
+                          const Pp = .95 * Jp.e;
 
-                          function yB(ee) {
-                            return /^\s*```/.test(ee)
+                          function op(rr) {
+                            return /^\s*```/.test(rr)
                           }
 
-                          function LB(ee, Me) {
-                            const Pe = [
+                          function Op(rr, Lr) {
+                            const tr = [
                               []
                             ];
-                            let Be = !1;
-                            for (const fe of ee.split("\n")) !Be && Me(fe) && Pe.at(-1).length > 0 && Pe.push([]), yB(fe) && (Be = !Be), Pe.at(-1).push(fe);
-                            return Pe.map((ee => ee.join("\n").trim())).filter(Boolean)
+                            let pr = !1;
+                            for (const sr of rr.split("\n")) !pr && Lr(sr) && tr.at(-1).length > 0 && tr.push([]), op(sr) && (pr = !pr), tr.at(-1).push(sr);
+                            return tr.map((rr => rr.join("\n").trim())).filter(Boolean)
                           }
 
-                          function CB(ee, Me) {
-                            const Pe = `${"#".repeat(Me)} `,
-                              Be = [];
-                            let fe = !1;
-                            for (const Ee of ee.split("\n")) yB(Ee) ? fe = !fe : !fe && Ee.startsWith(Pe) && Be.push(Ee.slice(Pe.length).trim());
-                            return Be
+                          function Ap(rr, Lr) {
+                            const tr = `${"#".repeat(Lr)} `,
+                              pr = [];
+                            let sr = !1;
+                            for (const Kr of rr.split("\n")) op(Kr) ? sr = !sr : !sr && Kr.startsWith(tr) && pr.push(Kr.slice(tr.length).trim());
+                            return pr
                           }
 
-                          function WB(ee) {
-                            return ee.markdown.replace(/^\s*# .*\n/, "").trim()
+                          function dp(rr) {
+                            return rr.markdown.replace(/^\s*# .*\n/, "").trim()
                           }
-                          class YB {
-                            constructor(ee, Me) {
-                              this.origin = Me, this.pages = void 0, this.partPaths = new Map;
-                              const Pe = ee.map((ee => {
-                                const Me = Me => this.resolveLinks(ee, Me).length,
-                                  Pe = function(ee, Me) {
-                                    const Pe = ee.map((ee => Me(ee.markdown) + 2)),
-                                      Be = Pe.reduce(((ee, Me) => ee + Me), 0),
-                                      fe = Be / Math.ceil(Be / VB),
-                                      Ee = [];
-                                    let Ne = 0;
-                                    return ee.forEach(((ee, Me) => {
-                                      const Be = Pe[Me];
-                                      (0 === Ee.length || Ne + Be > VB || Ne + Be / 2 > fe) && (Ee.push([]), Ne = 0), Ee.at(-1).push(ee), Ne += Be
-                                    })), Ee
-                                  }(function(ee, Me) {
-                                    return LB(ee, (ee => ee.startsWith("## "))).flatMap((ee => {
-                                      var Pe;
-                                      const Be = null !== (Pe = CB(ee, 2)[0]) && void 0 !== Pe ? Pe : "";
-                                      if (Me(ee) <= VB) return [{
-                                        markdown: ee,
-                                        section: Be
+                          class Ip {
+                            constructor(rr, Lr) {
+                              this.origin = Lr, this.pages = void 0, this.partPaths = new Map;
+                              const tr = rr.map((rr => {
+                                const Lr = Lr => this.resolveLinks(rr, Lr).length,
+                                  tr = function(rr, Lr) {
+                                    const tr = rr.map((rr => Lr(rr.markdown) + 2)),
+                                      pr = tr.reduce(((rr, Lr) => rr + Lr), 0),
+                                      sr = pr / Math.ceil(pr / Pp),
+                                      Kr = [];
+                                    let Cr = 0;
+                                    return rr.forEach(((rr, Lr) => {
+                                      const pr = tr[Lr];
+                                      (0 === Kr.length || Cr + pr > Pp || Cr + pr / 2 > sr) && (Kr.push([]), Cr = 0), Kr.at(-1).push(rr), Cr += pr
+                                    })), Kr
+                                  }(function(rr, Lr) {
+                                    return Op(rr, (rr => rr.startsWith("## "))).flatMap((rr => {
+                                      var tr;
+                                      const pr = null !== (tr = Ap(rr, 2)[0]) && void 0 !== tr ? tr : "";
+                                      if (Lr(rr) <= Pp) return [{
+                                        markdown: rr,
+                                        section: pr
                                       }];
-                                      let fe = !1,
-                                        Ee = "";
-                                      return LB(ee, (ee => {
-                                        const Me = fe && "" !== ee.trim();
-                                        return fe = "" === ee.trim(), Me
-                                      })).map((ee => {
-                                        var Me;
-                                        const Pe = CB(ee, 3),
-                                          fe = ee.startsWith("### ") ? Pe[0] : Ee;
-                                        return Ee = null !== (Me = Pe.at(-1)) && void 0 !== Me ? Me : Ee, {
-                                          markdown: ee,
-                                          section: Be || fe
+                                      let sr = !1,
+                                        Kr = "";
+                                      return Op(rr, (rr => {
+                                        const Lr = sr && "" !== rr.trim();
+                                        return sr = "" === rr.trim(), Lr
+                                      })).map((rr => {
+                                        var Lr;
+                                        const tr = Ap(rr, 3),
+                                          sr = rr.startsWith("### ") ? tr[0] : Kr;
+                                        return Kr = null !== (Lr = tr.at(-1)) && void 0 !== Lr ? Lr : Kr, {
+                                          markdown: rr,
+                                          section: pr || sr
                                         }
                                       }))
                                     }))
-                                  }(WB(ee), Me), Me);
+                                  }(dp(rr), Lr), Lr);
                                 return {
-                                  page: ee,
-                                  groups: Pe.length > 1 ? Pe : []
+                                  page: rr,
+                                  groups: tr.length > 1 ? tr : []
                                 }
                               }));
                               for (const {
-                                  page: Be,
-                                  groups: fe
+                                  page: pr,
+                                  groups: sr
                                 }
-                                of Pe) fe.forEach(((ee, Me) => {
-                                const Pe = (0, lB.v)(Be.slug, Me);
-                                for (const fe of ee.flatMap((ee => [...CB(ee.markdown, 2), ...CB(ee.markdown, 3)]))) {
-                                  const ee = `${Be.id}#${(0,be.r)(fe)}`;
-                                  this.partPaths.has(ee) || this.partPaths.set(ee, Pe)
+                                of tr) sr.forEach(((rr, Lr) => {
+                                const tr = (0, Jp.t)(pr.slug, Lr);
+                                for (const sr of rr.flatMap((rr => [...Ap(rr.markdown, 2), ...Ap(rr.markdown, 3)]))) {
+                                  const rr = `${pr.id}#${(0,lr.v)(sr)}`;
+                                  this.partPaths.has(rr) || this.partPaths.set(rr, tr)
                                 }
                               }));
-                              this.pages = Pe.map((ee => {
+                              this.pages = tr.map((rr => {
                                 let {
-                                  page: Me,
-                                  groups: Pe
-                                } = ee;
+                                  page: Lr,
+                                  groups: tr
+                                } = rr;
                                 return {
-                                  page: Me,
-                                  path: (0, lB.r)(Me.slug),
-                                  markdown: `# ${Me.title}\n\n${this.resolveLinks(Me,WB(Me))}\n`,
-                                  parts: Pe.map(((ee, Be) => this.renderPart(Me, ee, Be, Pe.length)))
+                                  page: Lr,
+                                  path: (0, Jp.p)(Lr.slug),
+                                  markdown: `# ${Lr.title}\n\n${this.resolveLinks(Lr,dp(Lr))}\n`,
+                                  parts: tr.map(((rr, pr) => this.renderPart(Lr, rr, pr, tr.length)))
                                 }
                               }))
                             }
-                            url(ee) {
-                              return `${this.origin}${ee}`
+                            url(rr) {
+                              return `${this.origin}${rr}`
                             }
-                            getPage(ee) {
-                              return this.pages.find((Me => Me.page.id === ee))
+                            getPage(rr) {
+                              return this.pages.find((Lr => Lr.page.id === rr))
                             }
                             oversizedFiles() {
-                              return this.pages.flatMap((ee => (ee.parts.length > 0 ? ee.parts : [{
-                                path: ee.path,
+                              return this.pages.flatMap((rr => (rr.parts.length > 0 ? rr.parts : [{
+                                path: rr.path,
                                 label: "",
-                                markdown: ee.markdown
-                              }]).filter((ee => ee.markdown.length > lB.c))))
+                                markdown: rr.markdown
+                              }]).filter((rr => rr.markdown.length > Jp.e))))
                             }
-                            markdownUrl(ee, Me) {
-                              const Pe = Me && this.partPaths.get(`${ee.id}#${Me}`) || (0, lB.r)(ee.slug);
-                              return this.url(Me ? `${Pe}#${Me}` : Pe)
+                            markdownUrl(rr, Lr) {
+                              const tr = Lr && this.partPaths.get(`${rr.id}#${Lr}`) || (0, Jp.p)(rr.slug);
+                              return this.url(Lr ? `${tr}#${Lr}` : tr)
                             }
-                            resolveLinks(ee, Me) {
-                              return Me.replace(/\]\((#[^)]+)\)/g, ((Me, Pe) => {
-                                var Be;
-                                const fe = null !== (Be = Te(Pe)) && void 0 !== Be ? Be : this.samePageTarget(ee, Pe);
-                                return fe ? `](${this.markdownUrl(fe.page,fe.anchor)})` : Me
+                            resolveLinks(rr, Lr) {
+                              return Lr.replace(/\]\((#[^)]+)\)/g, ((Lr, tr) => {
+                                var pr;
+                                const sr = null !== (pr = dr(tr)) && void 0 !== pr ? pr : this.samePageTarget(rr, tr);
+                                return sr ? `](${this.markdownUrl(sr.page,sr.anchor)})` : Lr
                               }))
                             }
-                            samePageTarget(ee, Me) {
-                              const Pe = (0, be.r)(Me.slice(1));
-                              return Ye(ee, Pe) ? {
-                                page: ee,
-                                anchor: Pe
+                            samePageTarget(rr, Lr) {
+                              const tr = (0, lr.v)(Lr.slice(1));
+                              return Ar(rr, tr) ? {
+                                page: rr,
+                                anchor: tr
                               } : null
                             }
-                            renderPart(ee, Me, Pe, Be) {
-                              const fe = function(ee) {
-                                  const Me = ee.map((ee => ee.section)).filter(Boolean);
-                                  if (0 === Me.length) return "";
-                                  const Pe = Me[0],
-                                    Be = Me.at(-1);
-                                  return Pe === Be ? Pe : `${Pe} to ${Be}`
-                                }(Me),
-                                Ee = Me.map((ee => ee.markdown)).join("\n\n"),
-                                Ne = fe ? `It covers ${fe}. ` : "",
-                                Qe = `Part ${Pe+1} of ${Be} of [${ee.title}](${this.url((0,lB.r)(ee.slug))}). ${Ne}[llms.txt](${this.url(lB.i)}) lists every part.`;
+                            renderPart(rr, Lr, tr, pr) {
+                              const sr = function(rr) {
+                                  const Lr = rr.map((rr => rr.section)).filter(Boolean);
+                                  if (0 === Lr.length) return "";
+                                  const tr = Lr[0],
+                                    pr = Lr.at(-1);
+                                  return tr === pr ? tr : `${tr} to ${pr}`
+                                }(Lr),
+                                Kr = Lr.map((rr => rr.markdown)).join("\n\n"),
+                                Cr = sr ? `It covers ${sr}. ` : "",
+                                br = `Part ${tr+1} of ${pr} of [${rr.title}](${this.url((0,Jp.p)(rr.slug))}). ${Cr}[llms.txt](${this.url(Jp.l)}) lists every part.`;
                               return {
-                                path: (0, lB.v)(ee.slug, Pe),
-                                label: fe,
-                                markdown: `# ${ee.title}, part ${Pe+1} of ${Be}\n\n${Qe}\n\n${this.resolveLinks(ee,Ee)}\n`
+                                path: (0, Jp.t)(rr.slug, tr),
+                                label: sr,
+                                markdown: `# ${rr.title}, part ${tr+1} of ${pr}\n\n${br}\n\n${this.resolveLinks(rr,Kr)}\n`
                               }
                             }
-                            llmsTxt(ee) {
-                              const Me = ["# Bloxd Code API", "", "> JavaScript that runs inside Bloxd, in code blocks, boards and World Code: from a block that launches players into the sky to a whole custom game. Code calls methods on the `api` object and defines callbacks that react to game events.", "", `Each link is a page of the docs as Markdown. A page longer than about ${TB(lB.c)} tokens is also split into parts, listed under it, so that each fits a small context window. People read the same docs at ${this.url("/docs")}.`];
-                              for (const Pe of ye) {
-                                Me.push("", `## ${Pe.title}`, "");
-                                for (const ee of Pe.pageIds) {
-                                  const Pe = this.getPage(ee),
+                            llmsTxt(rr) {
+                              const Lr = ["# Bloxd Code API", "", "> JavaScript that runs inside Bloxd, in code blocks, boards and World Code: from a block that launches players into the sky to a whole custom game. Code calls methods on the `api` object and defines callbacks that react to game events.", "", `Each link is a page of the docs as Markdown. A page longer than about ${Xp(Jp.e)} tokens is also split into parts, listed under it, so that each fits a small context window. People read the same docs at ${this.url("/docs")}.`];
+                              for (const tr of Wr) {
+                                Lr.push("", `## ${tr.title}`, "");
+                                for (const rr of tr.pageIds) {
+                                  const tr = this.getPage(rr),
                                     {
-                                      page: Be,
-                                      parts: fe
-                                    } = Pe,
-                                    Ee = `About ${TB(Pe.markdown.length)} tokens${fe.length>0?`, in ${fe.length} parts:`:"."}`;
-                                  Me.push(`- [${Be.title}](${this.url(Pe.path)}): ${Be.summary} ${Ee}`), fe.forEach(((ee, Pe) => {
-                                    Me.push(`  - [Part ${Pe+1}${ee.label?`: ${ee.label}`:""}](${this.url(ee.path)})`)
+                                      page: pr,
+                                      parts: sr
+                                    } = tr,
+                                    Kr = `About ${Xp(tr.markdown.length)} tokens${sr.length>0?`, in ${sr.length} parts:`:"."}`;
+                                  Lr.push(`- [${pr.title}](${this.url(tr.path)}): ${pr.summary} ${Kr}`), sr.forEach(((rr, tr) => {
+                                    Lr.push(`  - [Part ${tr+1}${rr.label?`: ${rr.label}`:""}](${this.url(rr.path)})`)
                                   }))
                                 }
                               }
-                              return Me.push("", "## Optional", "", `- [Every page in one file](${this.url(lB.f)}): About ${TB(ee.length)} tokens, for a model with a large context window.`, ""), Me.join("\n")
+                              return Lr.push("", "## Optional", "", `- [Every page in one file](${this.url(Jp.i)}): About ${Xp(rr.length)} tokens, for a model with a large context window.`, ""), Lr.join("\n")
                             }
                             llmsFullTxt() {
-                              return ye.flatMap((ee => ee.pageIds.map((ee => this.getPage(ee).markdown)))).join("\n---\n\n")
+                              return Wr.flatMap((rr => rr.pageIds.map((rr => this.getPage(rr).markdown)))).join("\n---\n\n")
                             }
                             files() {
-                              const ee = this.llmsFullTxt(),
-                                Me = this.llmsTxt(ee),
-                                Pe = new Map([
-                                  [lB.k, Me],
-                                  [lB.i, Me],
-                                  [lB.f, ee]
+                              const rr = this.llmsFullTxt(),
+                                Lr = this.llmsTxt(rr),
+                                tr = new Map([
+                                  [Jp.n, Lr],
+                                  [Jp.l, Lr],
+                                  [Jp.i, rr]
                                 ]);
-                              for (const Be of this.pages) {
-                                Pe.set(Be.path, Be.markdown);
-                                for (const ee of Be.parts) Pe.set(ee.path, ee.markdown)
+                              for (const pr of this.pages) {
+                                tr.set(pr.path, pr.markdown);
+                                for (const rr of pr.parts) tr.set(rr.path, rr.markdown)
                               }
-                              return Pe
+                              return tr
                             }
                           }
 
-                          function TB(ee) {
-                            return `${Math.max(1,Math.round(ee/4e3))}K`
+                          function Xp(rr) {
+                            return `${Math.max(1,Math.round(rr/4e3))}K`
                           }
-                          let xB = null;
+                          let Mp = null;
 
-                          function HB() {
-                            return xB ??= new YB(Ve, GB.d), xB
+                          function hp() {
+                            return Mp ??= new Ip(Jr, Wp.b), Mp
                           }
-                          var qB = Pe(5978);
-                          const zB = [qB.c, qB.f];
+                          var mp = tr(6100);
+                          const Gp = [mp.f, mp.m];
 
-                          function pB(ee) {
-                            return HB().getPage(ee.id).parts.length > 0 ? `Read ${lB.j}, then the parts of the Bloxd Code API's ${ee.title} page it lists, so I can ask questions about it.` : `Read ${GB.d}${(0,lB.r)(ee.slug)} so I can ask questions about it. ${qB.e}`
+                          function Qp(rr) {
+                            return hp().getPage(rr.id).parts.length > 0 ? `Read ${Jp.m}, then the parts of the Bloxd Code API's ${rr.title} page it lists, so I can ask questions about it.` : `Read ${Wp.b}${(0,Jp.p)(rr.slug)} so I can ask questions about it. ${mp.l}`
                           }
 
-                          function cB(ee) {
+                          function Vp(rr) {
                             let {
-                              page: Me
-                            } = ee;
-                            const [Pe, Be] = ue();
-                            return (0, de.jsxs)("div", {
+                              page: Lr
+                            } = rr;
+                            const [tr, pr] = vr();
+                            return (0, Br.jsxs)("div", {
                               className: "DocsPageAgentActions",
-                              children: [(0, de.jsxs)("button", {
+                              children: [(0, Br.jsxs)("button", {
                                 type: "button",
                                 className: "DocsPageAgentAction",
                                 onClick: () => {
-                                  Be(HB().getPage(Me.id).markdown)
+                                  pr(hp().getPage(Lr.id).markdown)
                                 },
-                                children: [(0, de.jsx)(Oe, {
-                                  name: !1 === (null === Pe || void 0 === Pe ? void 0 : Pe.failed) ? "check" : "copy"
-                                }), (0, de.jsx)("span", {
-                                  children: Pe ? Pe.failed ? "Copy failed" : "Copied" : "Copy page"
+                                children: [(0, Br.jsx)(er, {
+                                  name: !1 === (null === tr || void 0 === tr ? void 0 : tr.failed) ? "check" : "copy"
+                                }), (0, Br.jsx)("span", {
+                                  children: tr ? tr.failed ? "Copy failed" : "Copied" : "Copy page"
                                 })]
-                              }), zB.map((ee => (0, de.jsxs)("a", {
+                              }), Gp.map((rr => (0, Br.jsxs)("a", {
                                 className: "DocsPageAgentAction",
-                                href: (0, qB.b)(ee, pB(Me)),
+                                href: (0, mp.c)(rr, Qp(Lr)),
                                 target: "_blank",
                                 rel: "noreferrer",
-                                children: [(0, de.jsx)(Oe, {
+                                children: [(0, Br.jsx)(er, {
                                   name: "external-link"
-                                }), (0, de.jsxs)("span", {
-                                  children: ["Open in ", ee.name]
+                                }), (0, Br.jsxs)("span", {
+                                  children: ["Open in ", rr.name]
                                 })]
-                              }, ee.name)))]
+                              }, rr.name)))]
                             })
                           }
 
-                          function jB(ee) {
-                            return `#${[0,1,2].map((Me=>Math.round(Math.min(255,Math.max(0,ee[Me]))).toString(16).padStart(2,"0"))).join("")}`
+                          function zp(rr) {
+                            return `#${[0,1,2].map((Lr=>Math.round(Math.min(255,Math.max(0,rr[Lr]))).toString(16).padStart(2,"0"))).join("")}`
                           }
 
-                          function sB(ee) {
-                            return [parseInt(ee.slice(1, 3), 16), parseInt(ee.slice(3, 5), 16), parseInt(ee.slice(5, 7), 16)]
+                          function Up(rr) {
+                            return [parseInt(rr.slice(1, 3), 16), parseInt(rr.slice(3, 5), 16), parseInt(rr.slice(5, 7), 16)]
                           }
 
-                          function hB(ee) {
+                          function rs(rr) {
                             let {
-                              label: Me,
-                              min: Pe,
-                              max: Be,
-                              step: fe,
-                              low: Ee,
-                              high: Ne,
-                              onChange: Qe
-                            } = ee;
-                            return (0, de.jsxs)("div", {
+                              label: Lr,
+                              min: tr,
+                              max: pr,
+                              step: sr,
+                              low: Kr,
+                              high: Cr,
+                              onChange: br
+                            } = rr;
+                            return (0, Br.jsxs)("div", {
                               className: "DocsControl",
-                              children: [(0, de.jsxs)("div", {
+                              children: [(0, Br.jsxs)("div", {
                                 className: "DocsControlLabel",
-                                children: [(0, de.jsx)("span", {
-                                  children: Me
-                                }), (0, de.jsx)("span", {
+                                children: [(0, Br.jsx)("span", {
+                                  children: Lr
+                                }), (0, Br.jsx)("span", {
                                   className: "DocsControlValue",
-                                  children: Ee === Ne ? Ee : `${Ee}\u2013${Ne}`
+                                  children: Kr === Cr ? Kr : `${Kr}\u2013${Cr}`
                                 })]
-                              }), (0, de.jsxs)("div", {
+                              }), (0, Br.jsxs)("div", {
                                 className: "DocsParticleRange",
-                                children: [(0, de.jsx)("input", {
+                                children: [(0, Br.jsx)("input", {
                                   type: "range",
-                                  min: Pe,
-                                  max: Be,
-                                  step: fe,
-                                  value: Math.min(Be, Ee),
-                                  "aria-label": `Minimum ${Me.toLowerCase()}`,
-                                  onChange: ee => {
-                                    const Me = Number(ee.target.value);
-                                    Qe(Me, Math.max(Me, Ne))
+                                  min: tr,
+                                  max: pr,
+                                  step: sr,
+                                  value: Math.min(pr, Kr),
+                                  "aria-label": `Minimum ${Lr.toLowerCase()}`,
+                                  onChange: rr => {
+                                    const Lr = Number(rr.target.value);
+                                    br(Lr, Math.max(Lr, Cr))
                                   }
-                                }), (0, de.jsx)("input", {
+                                }), (0, Br.jsx)("input", {
                                   type: "range",
-                                  min: Pe,
-                                  max: Be,
-                                  step: fe,
-                                  value: Math.min(Be, Ne),
-                                  "aria-label": `Maximum ${Me.toLowerCase()}`,
-                                  onChange: ee => {
-                                    const Me = Number(ee.target.value);
-                                    Qe(Math.min(Me, Ee), Me)
+                                  min: tr,
+                                  max: pr,
+                                  step: sr,
+                                  value: Math.min(pr, Cr),
+                                  "aria-label": `Maximum ${Lr.toLowerCase()}`,
+                                  onChange: rr => {
+                                    const Lr = Number(rr.target.value);
+                                    br(Math.min(Lr, Kr), Lr)
                                   }
                                 })]
                               })]
                             })
                           }
 
-                          function tB(ee) {
+                          function Ls(rr) {
                             let {
-                              label: Me,
-                              min: Pe,
-                              max: Be,
-                              step: fe,
-                              value: Ee,
-                              onChange: Ne,
-                              format: Qe = String
-                            } = ee;
-                            return (0, de.jsxs)("div", {
+                              label: Lr,
+                              min: tr,
+                              max: pr,
+                              step: sr,
+                              value: Kr,
+                              onChange: Cr,
+                              format: br = String
+                            } = rr;
+                            return (0, Br.jsxs)("div", {
                               className: "DocsControl",
-                              children: [(0, de.jsxs)("div", {
+                              children: [(0, Br.jsxs)("div", {
                                 className: "DocsControlLabel",
-                                children: [(0, de.jsx)("span", {
-                                  children: Me
-                                }), (0, de.jsx)("span", {
+                                children: [(0, Br.jsx)("span", {
+                                  children: Lr
+                                }), (0, Br.jsx)("span", {
                                   className: "DocsControlValue",
-                                  children: Qe(Ee)
+                                  children: br(Kr)
                                 })]
-                              }), (0, de.jsx)("input", {
+                              }), (0, Br.jsx)("input", {
                                 type: "range",
-                                min: Pe,
-                                max: Be,
-                                step: fe,
-                                value: Math.min(Be, Math.max(Pe, Ee)),
-                                "aria-label": Me,
-                                onChange: ee => {
-                                  Ne(Number(ee.target.value))
+                                min: tr,
+                                max: pr,
+                                step: sr,
+                                value: Math.min(pr, Math.max(tr, Kr)),
+                                "aria-label": Lr,
+                                onChange: rr => {
+                                  Cr(Number(rr.target.value))
                                 }
                               })]
                             })
                           }
 
-                          function ef(ee) {
+                          function ts(rr) {
                             let {
-                              opts: Me,
-                              onChange: Pe
-                            } = ee;
-                            const Be = Me.colorGradients;
-                            if (!xP(Be)) return (0, de.jsxs)("div", {
+                              opts: Lr,
+                              onChange: tr
+                            } = rr;
+                            const pr = Lr.colorGradients;
+                            if (!Xt(pr)) return (0, Br.jsxs)("div", {
                               className: "DocsControl",
-                              children: [(0, de.jsx)("div", {
+                              children: [(0, Br.jsx)("div", {
                                 className: "DocsControlLabel",
-                                children: (0, de.jsx)("span", {
+                                children: (0, Br.jsx)("span", {
                                   children: "Colours, one per particle"
                                 })
-                              }), (0, de.jsx)("div", {
+                              }), (0, Br.jsx)("div", {
                                 className: "DocsParticleSwatches",
-                                children: Be.map(((ee, Me) => (0, de.jsx)("input", {
+                                children: pr.map(((rr, Lr) => (0, Br.jsx)("input", {
                                   type: "color",
-                                  value: jB(ee.color),
-                                  "aria-label": `Colour ${Me+1}`,
-                                  onChange: ee => {
-                                    const fe = [...Be];
-                                    fe[Me] = {
-                                      color: sB(ee.target.value)
-                                    }, Pe(fe)
+                                  value: zp(rr.color),
+                                  "aria-label": `Colour ${Lr+1}`,
+                                  onChange: rr => {
+                                    const sr = [...pr];
+                                    sr[Lr] = {
+                                      color: Up(rr.target.value)
+                                    }, tr(sr)
                                   }
-                                }, Me)))
+                                }, Lr)))
                               })]
                             });
-                            const fe = (ee, Me) => {
-                              const fe = [...Be];
-                              fe[ee] = Me, Pe(fe)
+                            const sr = (rr, Lr) => {
+                              const sr = [...pr];
+                              sr[rr] = Lr, tr(sr)
                             };
-                            return (0, de.jsxs)("div", {
+                            return (0, Br.jsxs)("div", {
                               className: "DocsControl",
-                              children: [(0, de.jsxs)("div", {
+                              children: [(0, Br.jsxs)("div", {
                                 className: "DocsControlLabel",
-                                children: [(0, de.jsx)("span", {
+                                children: [(0, Br.jsx)("span", {
                                   children: "Colour over lifetime"
-                                }), (0, de.jsx)("span", {
+                                }), (0, Br.jsx)("span", {
                                   className: "DocsControlValue",
                                   children: "min \xb7 max"
                                 })]
-                              }), Be.map(((ee, Me) => {
-                                var Pe;
-                                const Be = null !== (Pe = ee.maxColor) && void 0 !== Pe ? Pe : ee.minColor;
-                                return (0, de.jsxs)("div", {
+                              }), pr.map(((rr, Lr) => {
+                                var tr;
+                                const pr = null !== (tr = rr.maxColor) && void 0 !== tr ? tr : rr.minColor;
+                                return (0, Br.jsxs)("div", {
                                   className: "DocsParticleStop",
-                                  children: [(0, de.jsxs)("span", {
+                                  children: [(0, Br.jsxs)("span", {
                                     className: "DocsParticleStopTime",
-                                    children: [Math.round(100 * ee.timeFraction), "%"]
-                                  }), (0, de.jsx)("span", {
+                                    children: [Math.round(100 * rr.timeFraction), "%"]
+                                  }), (0, Br.jsx)("span", {
                                     className: "DocsParticleStopBar",
                                     style: {
-                                      background: `linear-gradient(90deg, ${jB(ee.minColor)}, ${jB(Be)})`
+                                      background: `linear-gradient(90deg, ${zp(rr.minColor)}, ${zp(pr)})`
                                     }
-                                  }), (0, de.jsx)("input", {
+                                  }), (0, Br.jsx)("input", {
                                     type: "color",
-                                    value: jB(ee.minColor),
-                                    "aria-label": `Minimum colour at ${Math.round(100*ee.timeFraction)}%`,
-                                    onChange: Pe => {
-                                      fe(Me, {
-                                        ...ee,
-                                        minColor: [...sB(Pe.target.value), ee.minColor[3]]
+                                    value: zp(rr.minColor),
+                                    "aria-label": `Minimum colour at ${Math.round(100*rr.timeFraction)}%`,
+                                    onChange: tr => {
+                                      sr(Lr, {
+                                        ...rr,
+                                        minColor: [...Up(tr.target.value), rr.minColor[3]]
                                       })
                                     }
-                                  }), (0, de.jsx)("input", {
+                                  }), (0, Br.jsx)("input", {
                                     type: "color",
-                                    value: jB(Be),
-                                    "aria-label": `Maximum colour at ${Math.round(100*ee.timeFraction)}%`,
-                                    onChange: Pe => {
-                                      fe(Me, {
-                                        ...ee,
-                                        maxColor: [...sB(Pe.target.value), Be[3]]
+                                    value: zp(pr),
+                                    "aria-label": `Maximum colour at ${Math.round(100*rr.timeFraction)}%`,
+                                    onChange: tr => {
+                                      sr(Lr, {
+                                        ...rr,
+                                        maxColor: [...Up(tr.target.value), pr[3]]
                                       })
                                     }
                                   })]
-                                }, Me)
+                                }, Lr)
                               }))]
                             })
                           }
-                          const Mf = [-.5, -.5, -.5],
-                            Pf = [.5, .5, .5],
-                            Bf = [0, 1, 2, 3, 4, 5, 6, 7].map((ee => [1 & ee ? Pf[0] : Mf[0], 2 & ee ? Pf[1] : Mf[1], 4 & ee ? Pf[2] : Mf[2]]));class ff {
+                          const ps = [-.5, -.5, -.5],
+                            ss = [.5, .5, .5],
+                            Ks = [0, 1, 2, 3, 4, 5, 6, 7].map((rr => [1 & rr ? ss[0] : ps[0], 2 & rr ? ss[1] : ps[1], 4 & rr ? ss[2] : ps[2]]));class Cs {
                             constructor() {
                               this.tints = new WeakMap
                             }
-                            get(ee, Me, Pe, Be) {
-                              const fe = Math.round(31 * Me),
-                                Ee = Math.round(31 * Pe),
-                                Ne = Math.round(31 * Be),
-                                Qe = `${fe}|${Ee}|${Ne}`;
-                              let Fe = this.tints.get(ee);
-                              (!Fe || Fe.size > 2e3) && (Fe = new Map, this.tints.set(ee, Fe));
-                              let ge = Fe.get(Qe);
-                              if (ge) return ge;
-                              ge = document.createElement("canvas"), ge.width = ee.naturalWidth || 16, ge.height = ee.naturalHeight || 16;
-                              const Ue = ge.getContext("2d");
-                              return Ue ? (Ue.imageSmoothingEnabled = !1, Ue.drawImage(ee, 0, 0, ge.width, ge.height), Ue.globalCompositeOperation = "multiply", Ue.fillStyle = `rgb(${fe/31*255}, ${Ee/31*255}, ${Ne/31*255})`, Ue.fillRect(0, 0, ge.width, ge.height), Ue.globalCompositeOperation = "destination-in", Ue.drawImage(ee, 0, 0, ge.width, ge.height)) : console.warn("Particle preview: no 2D canvas context to tint a texture with"), Fe.set(Qe, ge), ge
+                            get(rr, Lr, tr, pr) {
+                              const sr = Math.round(31 * Lr),
+                                Kr = Math.round(31 * tr),
+                                Cr = Math.round(31 * pr),
+                                br = `${sr}|${Kr}|${Cr}`;
+                              let kr = this.tints.get(rr);
+                              (!kr || kr.size > 2e3) && (kr = new Map, this.tints.set(rr, kr));
+                              let Sr = kr.get(br);
+                              if (Sr) return Sr;
+                              Sr = document.createElement("canvas"), Sr.width = rr.naturalWidth || 16, Sr.height = rr.naturalHeight || 16;
+                              const Rr = Sr.getContext("2d");
+                              return Rr ? (Rr.imageSmoothingEnabled = !1, Rr.drawImage(rr, 0, 0, Sr.width, Sr.height), Rr.globalCompositeOperation = "multiply", Rr.fillStyle = `rgb(${sr/31*255}, ${Kr/31*255}, ${Cr/31*255})`, Rr.fillRect(0, 0, Sr.width, Sr.height), Rr.globalCompositeOperation = "destination-in", Rr.drawImage(rr, 0, 0, Sr.width, Sr.height)) : console.warn("Particle preview: no 2D canvas context to tint a texture with"), kr.set(br, Sr), Sr
                             }
                           }
 
-                          function Ef(ee) {
+                          function bs(rr) {
                             let {
-                              opts: Me,
-                              textureUrl: Pe,
-                              burst: fe,
-                              paused: Ee
-                            } = ee;
-                            const Ne = (0, Be.useRef)(null),
-                              Qe = (0, Be.useRef)(Me);
-                            Qe.current = Me;
-                            const Fe = (0, Be.useRef)(Ee);
-                            Fe.current = Ee;
-                            const ge = (0, Be.useRef)(null),
-                              Ue = (0, Be.useRef)(null),
-                              Ke = (0, Be.useMemo)((() => Math.min(16, Math.max(1.6, 1.05 * function(ee) {
-                                let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.random;
-                                const Pe = [-.5, -.5, -.5],
-                                  Be = [.5, .5, .5];
-                                let fe = .5;
-                                for (let Ee = 0; Ee < 40; Ee++) {
-                                  const Ee = qP(ee, Pe, Be, Me),
-                                    Ne = Math.max(Ee.life / 30, .001);
-                                  for (; cP(Ee, ee.gravity, Ne);) fe = Math.max(fe, Math.hypot(Ee.pos[0], Ee.pos[1], Ee.pos[2]) + Ee.size / 2)
+                              opts: Lr,
+                              textureUrl: tr,
+                              burst: sr,
+                              paused: Kr
+                            } = rr;
+                            const Cr = (0, pr.useRef)(null),
+                              br = (0, pr.useRef)(Lr);
+                            br.current = Lr;
+                            const kr = (0, pr.useRef)(Kr);
+                            kr.current = Kr;
+                            const Sr = (0, pr.useRef)(null),
+                              Rr = (0, pr.useRef)(null),
+                              Nr = (0, pr.useMemo)((() => Math.min(16, Math.max(1.6, 1.05 * function(rr) {
+                                let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.random;
+                                const tr = [-.5, -.5, -.5],
+                                  pr = [.5, .5, .5];
+                                let sr = .5;
+                                for (let Kr = 0; Kr < 40; Kr++) {
+                                  const Kr = ht(rr, tr, pr, Lr),
+                                    Cr = Math.max(Kr.life / 30, .001);
+                                  for (; Qt(Kr, rr.gravity, Cr);) sr = Math.max(sr, Math.hypot(Kr.pos[0], Kr.pos[1], Kr.pos[2]) + Kr.size / 2)
                                 }
-                                return fe
-                              }(Me)))), [Me]),
-                              ke = (0, Be.useRef)(Ke);
-                            return ke.current = Ke, (0, Be.useEffect)((() => {
-                              if (ge.current = null, !Pe) return;
-                              const ee = new Image;
-                              let Me = !1;
-                              return ee.onload = () => {
-                                Me || (ge.current = ee)
-                              }, ee.onerror = () => {
-                                console.warn(`Particle preview: could not load the texture ${Pe}`)
-                              }, ee.src = Pe, () => {
-                                Me = !0
+                                return sr
+                              }(Lr)))), [Lr]),
+                              yr = (0, pr.useRef)(Nr);
+                            return yr.current = Nr, (0, pr.useEffect)((() => {
+                              if (Sr.current = null, !tr) return;
+                              const rr = new Image;
+                              let Lr = !1;
+                              return rr.onload = () => {
+                                Lr || (Sr.current = rr)
+                              }, rr.onerror = () => {
+                                console.warn(`Particle preview: could not load the texture ${tr}`)
+                              }, rr.src = tr, () => {
+                                Lr = !0
                               }
-                            }), [Pe]), (0, Be.useEffect)((() => {
-                              var ee;
-                              null === (ee = Ue.current) || void 0 === ee || ee.call(Ue)
-                            }), [Me, fe]), (0, Be.useEffect)((() => {
-                              const ee = Ne.current,
-                                Me = null === ee || void 0 === ee ? void 0 : ee.getContext("2d");
-                              if (!ee || !Me) return void console.warn("Particle preview: no 2D canvas context to draw on");
-                              const Pe = new ff;
-                              let Be = [],
-                                fe = 0,
-                                Ee = -.7,
-                                Ke = ke.current,
-                                ie = performance.now(),
-                                de = 0,
-                                me = !0,
-                                Oe = null;
-                              const Re = () => {
-                                const ee = Qe.current,
-                                  Me = Math.min(400, Math.max(0, Math.ceil(ee.manualEmitCount)));
-                                Be = [];
-                                for (let Pe = 0; Pe < Me; Pe++) Be.push(qP(ee, Mf, Pf, Math.random));
-                                fe = 0
+                            }), [tr]), (0, pr.useEffect)((() => {
+                              var rr;
+                              null === (rr = Rr.current) || void 0 === rr || rr.call(Rr)
+                            }), [Lr, sr]), (0, pr.useEffect)((() => {
+                              const rr = Cr.current,
+                                Lr = null === rr || void 0 === rr ? void 0 : rr.getContext("2d");
+                              if (!rr || !Lr) return void console.warn("Particle preview: no 2D canvas context to draw on");
+                              const tr = new Cs;
+                              let pr = [],
+                                sr = 0,
+                                Kr = -.7,
+                                Nr = yr.current,
+                                qr = performance.now(),
+                                Br = 0,
+                                ar = !0,
+                                er = null;
+                              const Zr = () => {
+                                const rr = br.current,
+                                  Lr = Math.min(400, Math.max(0, Math.ceil(rr.manualEmitCount)));
+                                pr = [];
+                                for (let tr = 0; tr < Lr; tr++) pr.push(ht(rr, ps, ss, Math.random));
+                                sr = 0
                               };
-                              Ue.current = Re, Re();
-                              const ue = Ne => {
-                                de = requestAnimationFrame(ue);
-                                const Ue = Math.min(.05, (Ne - ie) / 1e3);
-                                if (ie = Ne, !me) return;
-                                const Ze = window.devicePixelRatio || 1,
-                                  Se = Math.round(ee.clientWidth * Ze),
-                                  re = Math.round(ee.clientHeight * Ze);
-                                if (0 === Se || 0 === re) return;
-                                ee.width === Se && ee.height === re || (ee.width = Se, ee.height = re);
-                                const Ie = Qe.current;
-                                null === Oe && (Ee += .18 * Ue), Ke += (ke.current - Ke) * Math.min(1, 4 * Ue);
-                                const De = .6 * Ue;
-                                Be = Be.filter((ee => cP(ee, Ie.gravity, De))), 0 !== Be.length || Fe.current || (fe += Ue, fe > .6 && Re());
-                                const be = function(ee, Me, Pe, Be) {
-                                  const fe = 3.2 * Be,
-                                    Ee = .44 * Math.min(ee, Me) * fe / Be,
-                                    Ne = Math.cos(Pe),
-                                    Qe = Math.sin(Pe),
-                                    Fe = Math.cos(.42),
-                                    ge = Math.sin(.42);
-                                  return (Pe, Be, Ue) => {
-                                    const Ke = Pe * Qe + Ue * Ne,
-                                      ke = fe - (Be * ge + Ke * Fe);
-                                    if (ke < .05) return null;
-                                    const ie = Ee / ke;
+                              Rr.current = Zr, Zr();
+                              const vr = Cr => {
+                                Br = requestAnimationFrame(vr);
+                                const Rr = Math.min(.05, (Cr - qr) / 1e3);
+                                if (qr = Cr, !ar) return;
+                                const wr = window.devicePixelRatio || 1,
+                                  xr = Math.round(rr.clientWidth * wr),
+                                  jr = Math.round(rr.clientHeight * wr);
+                                if (0 === xr || 0 === jr) return;
+                                rr.width === xr && rr.height === jr || (rr.width = xr, rr.height = jr);
+                                const gr = br.current;
+                                null === er && (Kr += .18 * Rr), Nr += (yr.current - Nr) * Math.min(1, 4 * Rr);
+                                const cr = .6 * Rr;
+                                pr = pr.filter((rr => Qt(rr, gr.gravity, cr))), 0 !== pr.length || kr.current || (sr += Rr, sr > .6 && Zr());
+                                const lr = function(rr, Lr, tr, pr) {
+                                  const sr = 3.2 * pr,
+                                    Kr = .44 * Math.min(rr, Lr) * sr / pr,
+                                    Cr = Math.cos(tr),
+                                    br = Math.sin(tr),
+                                    kr = Math.cos(.42),
+                                    Sr = Math.sin(.42);
+                                  return (tr, pr, Rr) => {
+                                    const Nr = tr * br + Rr * Cr,
+                                      yr = sr - (pr * Sr + Nr * kr);
+                                    if (yr < .05) return null;
+                                    const qr = Kr / yr;
                                     return {
-                                      x: ee / 2 + (Pe * Ne - Ue * Qe) * ie,
-                                      y: Me / 2 - (Be * Fe - Ke * ge) * ie,
-                                      scale: ie,
-                                      depth: ke
+                                      x: rr / 2 + (tr * Cr - Rr * br) * qr,
+                                      y: Lr / 2 - (pr * kr - Nr * Sr) * qr,
+                                      scale: qr,
+                                      depth: yr
                                     }
                                   }
-                                }(Se, re, Ee, Ke);
-                                ! function(ee, Me, Pe, Be, fe) {
-                                  const Ee = ee.createLinearGradient(0, 0, 0, Pe);
-                                  Ee.addColorStop(0, "#23262d"), Ee.addColorStop(1, "#16181c"), ee.globalCompositeOperation = "source-over", ee.globalAlpha = 1, ee.fillStyle = Ee, ee.fillRect(0, 0, Me, Pe);
-                                  const Ne = (Me, Pe) => {
-                                      const fe = Be(Me[0], Me[1], Me[2]),
-                                        Ee = Be(Pe[0], Pe[1], Pe[2]);
-                                      fe && Ee && (ee.beginPath(), ee.moveTo(fe.x, fe.y), ee.lineTo(Ee.x, Ee.y), ee.stroke())
+                                }(xr, jr, Kr, Nr);
+                                ! function(rr, Lr, tr, pr, sr) {
+                                  const Kr = rr.createLinearGradient(0, 0, 0, tr);
+                                  Kr.addColorStop(0, "#23262d"), Kr.addColorStop(1, "#16181c"), rr.globalCompositeOperation = "source-over", rr.globalAlpha = 1, rr.fillStyle = Kr, rr.fillRect(0, 0, Lr, tr);
+                                  const Cr = (Lr, tr) => {
+                                      const sr = pr(Lr[0], Lr[1], Lr[2]),
+                                        Kr = pr(tr[0], tr[1], tr[2]);
+                                      sr && Kr && (rr.beginPath(), rr.moveTo(sr.x, sr.y), rr.lineTo(Kr.x, Kr.y), rr.stroke())
                                     },
-                                    Qe = Math.ceil(fe) + 1,
-                                    Fe = Mf[1];
-                                  ee.lineWidth = 1, ee.strokeStyle = "rgba(255, 255, 255, 0.07)";
-                                  for (let ge = -Qe; ge <= Qe; ge++) Ne([ge + .5, Fe, .5 - Qe], [ge + .5, Fe, Qe + .5]), Ne([.5 - Qe, Fe, ge + .5], [Qe + .5, Fe, ge + .5]);
-                                  ee.strokeStyle = "rgba(255, 255, 255, 0.28)", ee.setLineDash([4, 4]);
-                                  for (const ge of Bf)
-                                    for (const ee of Bf) {
-                                      const Me = [0, 1, 2].filter((Me => ge[Me] !== ee[Me]));
-                                      1 === Me.length && ge[Me[0]] < ee[Me[0]] && Ne(ge, ee)
+                                    br = Math.ceil(sr) + 1,
+                                    kr = ps[1];
+                                  rr.lineWidth = 1, rr.strokeStyle = "rgba(255, 255, 255, 0.07)";
+                                  for (let Sr = -br; Sr <= br; Sr++) Cr([Sr + .5, kr, .5 - br], [Sr + .5, kr, br + .5]), Cr([.5 - br, kr, Sr + .5], [br + .5, kr, Sr + .5]);
+                                  rr.strokeStyle = "rgba(255, 255, 255, 0.28)", rr.setLineDash([4, 4]);
+                                  for (const Sr of Ks)
+                                    for (const rr of Ks) {
+                                      const Lr = [0, 1, 2].filter((Lr => Sr[Lr] !== rr[Lr]));
+                                      1 === Lr.length && Sr[Lr[0]] < rr[Lr[0]] && Cr(Sr, rr)
                                     }
-                                  ee.setLineDash([])
-                                }(Me, Se, re, be, Ke);
-                                const ve = ge.current,
-                                  ne = Be.map((ee => ({
-                                    particle: ee,
-                                    at: be(ee.pos[0], ee.pos[1], ee.pos[2])
-                                  }))).filter((ee => null !== ee.at)).sort(((ee, Me) => Me.at.depth - ee.at.depth));
-                                Me.imageSmoothingEnabled = !1;
-                                for (const ee of function(ee) {
-                                    switch (ee) {
-                                      case LP.g.OneOne:
+                                  rr.setLineDash([])
+                                }(Lr, xr, jr, lr, Nr);
+                                const fr = Sr.current,
+                                  ur = pr.map((rr => ({
+                                    particle: rr,
+                                    at: lr(rr.pos[0], rr.pos[1], rr.pos[2])
+                                  }))).filter((rr => null !== rr.at)).sort(((rr, Lr) => Lr.at.depth - rr.at.depth));
+                                Lr.imageSmoothingEnabled = !1;
+                                for (const rr of function(rr) {
+                                    switch (rr) {
+                                      case ot.f.OneOne:
                                         return [{
                                           operation: "lighter",
                                           usesAlpha: !1
                                         }];
-                                      case LP.g.Add:
+                                      case ot.f.Add:
                                         return [{
                                           operation: "lighter",
                                           usesAlpha: !0
                                         }];
-                                      case LP.g.Multiply:
+                                      case ot.f.Multiply:
                                         return [{
                                           operation: "multiply",
                                           usesAlpha: !0
                                         }];
-                                      case LP.g.MultiplyAdd:
+                                      case ot.f.MultiplyAdd:
                                         return [{
                                           operation: "multiply",
                                           usesAlpha: !0
@@ -2957,665 +2957,665 @@ export const modules = {
                                           usesAlpha: !0
                                         }]
                                     }
-                                  }(Ie.blendMode)) {
-                                  Me.globalCompositeOperation = ee.operation;
+                                  }(gr.blendMode)) {
+                                  Lr.globalCompositeOperation = rr.operation;
                                   for (const {
-                                      particle: Be,
-                                      at: fe
+                                      particle: pr,
+                                      at: sr
                                     }
-                                    of ne) {
-                                    const [Ee, Ne, Qe, Fe] = pP(Be), ge = Math.max(1, Be.size * fe.scale);
-                                    Me.globalAlpha = ee.usesAlpha ? Math.min(1, Math.max(0, Fe)) : 1, ve ? Me.drawImage(Pe.get(ve, Ee, Ne, Qe), fe.x - ge / 2, fe.y - ge / 2, ge, ge) : (Me.fillStyle = `rgb(${255*Ee}, ${255*Ne}, ${255*Qe})`, Me.fillRect(fe.x - ge / 2, fe.y - ge / 2, ge, ge))
+                                    of ur) {
+                                    const [Kr, Cr, br, kr] = Gt(pr), Sr = Math.max(1, pr.size * sr.scale);
+                                    Lr.globalAlpha = rr.usesAlpha ? Math.min(1, Math.max(0, kr)) : 1, fr ? Lr.drawImage(tr.get(fr, Kr, Cr, br), sr.x - Sr / 2, sr.y - Sr / 2, Sr, Sr) : (Lr.fillStyle = `rgb(${255*Kr}, ${255*Cr}, ${255*br})`, Lr.fillRect(sr.x - Sr / 2, sr.y - Sr / 2, Sr, Sr))
                                   }
                                 }
-                                Me.globalCompositeOperation = "source-over", Me.globalAlpha = 1
+                                Lr.globalCompositeOperation = "source-over", Lr.globalAlpha = 1
                               };
-                              de = requestAnimationFrame(ue);
-                              const Ze = new IntersectionObserver((ee => {
-                                let [Me] = ee;
-                                me = Me.isIntersecting
+                              Br = requestAnimationFrame(vr);
+                              const wr = new IntersectionObserver((rr => {
+                                let [Lr] = rr;
+                                ar = Lr.isIntersecting
                               }));
-                              Ze.observe(ee);
-                              const Se = Me => {
-                                  Oe = Me.clientX, ee.setPointerCapture(Me.pointerId)
+                              wr.observe(rr);
+                              const xr = Lr => {
+                                  er = Lr.clientX, rr.setPointerCapture(Lr.pointerId)
                                 },
-                                re = ee => {
-                                  null !== Oe && (Ee += .01 * (ee.clientX - Oe), Oe = ee.clientX)
+                                jr = rr => {
+                                  null !== er && (Kr += .01 * (rr.clientX - er), er = rr.clientX)
                                 },
-                                Ie = () => {
-                                  Oe = null
+                                gr = () => {
+                                  er = null
                                 };
-                              return ee.addEventListener("pointerdown", Se), ee.addEventListener("pointermove", re), ee.addEventListener("pointerup", Ie), ee.addEventListener("pointercancel", Ie), () => {
-                                cancelAnimationFrame(de), Ze.disconnect(), Ue.current = null, ee.removeEventListener("pointerdown", Se), ee.removeEventListener("pointermove", re), ee.removeEventListener("pointerup", Ie), ee.removeEventListener("pointercancel", Ie)
+                              return rr.addEventListener("pointerdown", xr), rr.addEventListener("pointermove", jr), rr.addEventListener("pointerup", gr), rr.addEventListener("pointercancel", gr), () => {
+                                cancelAnimationFrame(Br), wr.disconnect(), Rr.current = null, rr.removeEventListener("pointerdown", xr), rr.removeEventListener("pointermove", jr), rr.removeEventListener("pointerup", gr), rr.removeEventListener("pointercancel", gr)
                               }
-                            }), []), (0, de.jsx)("canvas", {
-                              ref: Ne,
+                            }), []), (0, Br.jsx)("canvas", {
+                              ref: Cr,
                               className: "DocsParticleCanvas",
                               role: "img",
-                              "aria-label": `Preview of a ${Me.texture} particle effect. Drag to turn the view.`
+                              "aria-label": `Preview of a ${Lr.texture} particle effect. Drag to turn the view.`
                             })
                           }
-                          const Nf = ["aura", "stomp", "brainRot", "mobTameSuccess", "mango", "redFirecrackerLarge"],
-                            Qf = [{
-                              mode: LP.g.OneOne,
+                          const ks = ["aura", "stomp", "brainRot", "mobTameSuccess", "mango", "redFirecrackerLarge"],
+                            Ss = [{
+                              mode: ot.f.OneOne,
                               label: "0 \xb7 OneOne (glow)"
                             }, {
-                              mode: LP.g.Standard,
+                              mode: ot.f.Standard,
                               label: "1 \xb7 Standard"
                             }, {
-                              mode: LP.g.Add,
+                              mode: ot.f.Add,
                               label: "2 \xb7 Add"
                             }, {
-                              mode: LP.g.Multiply,
+                              mode: ot.f.Multiply,
                               label: "3 \xb7 Multiply"
                             }, {
-                              mode: LP.g.MultiplyAdd,
+                              mode: ot.f.MultiplyAdd,
                               label: "4 \xb7 MultiplyAdd"
                             }],
-                            Ff = (0, Be.forwardRef)((function(ee, Me) {
-                              var Pe, fe;
+                            Rs = (0, pr.forwardRef)((function(rr, Lr) {
+                              var tr, sr;
                               let {
-                                textures: Ne
-                              } = ee;
-                              const Qe = ZB(),
-                                Fe = (0, Be.useRef)(null),
-                                [ge, Ue] = (0, Be.useState)(WP),
-                                [Ke, ke] = (0, Be.useState)("example"),
-                                [ie, me] = (0, Be.useState)(0),
-                                [Re, ue] = (0, Be.useState)(!1),
-                                Se = ee => {
-                                  const Me = "example" === ee ? WP : CP(ee);
-                                  Me && (Ue(Me), ke(ee))
+                                textures: Cr
+                              } = rr;
+                              const br = xp(),
+                                kr = (0, pr.useRef)(null),
+                                [Sr, Rr] = (0, pr.useState)(At),
+                                [Nr, yr] = (0, pr.useState)("example"),
+                                [qr, ar] = (0, pr.useState)(0),
+                                [Zr, vr] = (0, pr.useState)(!1),
+                                xr = rr => {
+                                  const Lr = "example" === rr ? At : Ot(rr);
+                                  Lr && (Rr(Lr), yr(rr))
                                 };
-                              (0, Be.useImperativeHandle)(Me, (() => ({
-                                preview: ee => {
-                                  var Me;
-                                  Se(ee), null === (Me = Fe.current) || void 0 === Me || Me.scrollIntoView({
+                              (0, pr.useImperativeHandle)(Lr, (() => ({
+                                preview: rr => {
+                                  var Lr;
+                                  xr(rr), null === (Lr = kr.current) || void 0 === Lr || Lr.scrollIntoView({
                                     behavior: "smooth",
                                     block: "start"
                                   })
                                 }
                               })));
-                              const re = ee => {
-                                  Ue({
-                                    ...ge,
-                                    ...ee
-                                  }), ke(null)
+                              const jr = rr => {
+                                  Rr({
+                                    ...Sr,
+                                    ...rr
+                                  }), yr(null)
                                 },
-                                Ie = function(ee, Me) {
-                                  if (null !== Me) return `${tP}    presetId: "${Me}",\n${eB}\n})`;
-                                  const Pe = ee.velocityGradients.map((ee => `        {\n            timeFraction: ${jP(ee.timeFraction)},\n            factor: ${jP(ee.factor)},\n            factor2: ${jP(ee.factor2)},\n        },`)),
-                                    Be = [`    dir1: ${sP(ee.dir1)},`, `    dir2: ${sP(ee.dir2)},`, eB, `    texture: "${ee.texture}",`, `    minLifeTime: ${jP(ee.minLifeTime)},`, `    maxLifeTime: ${jP(ee.maxLifeTime)},`, `    minEmitPower: ${jP(ee.minEmitPower)},`, `    maxEmitPower: ${jP(ee.maxEmitPower)},`, `    minSize: ${jP(ee.minSize)},`, `    maxSize: ${jP(ee.maxSize)},`, `    manualEmitCount: ${jP(ee.manualEmitCount)},`, `    gravity: ${sP(ee.gravity)},`, `    colorGradients: ${hP(ee.colorGradients,"    ")},`, `    velocityGradients: ${Pe.length>0?`[\n${Pe.join("\n")}\n    ]`:"[]"},`, `    blendMode: ${jP(ee.blendMode)},`];
-                                  return void 0 !== ee.hideDist && Be.push(`    hideDist: ${jP(ee.hideDist)},`), `${tP}${Be.join("\n")}\n})`
-                                }(ge, null === Ke || "example" === Ke ? null : Ke),
-                                be = Ne.includes(ge.texture) ? Ne : [...Ne, ge.texture];
-                              return (0, de.jsxs)("section", {
-                                ref: Fe,
+                                gr = function(rr, Lr) {
+                                  if (null !== Lr) return `${rp}    presetId: "${Lr}",\n${Lp}\n})`;
+                                  const tr = rr.velocityGradients.map((rr => `        {\n            timeFraction: ${Vt(rr.timeFraction)},\n            factor: ${Vt(rr.factor)},\n            factor2: ${Vt(rr.factor2)},\n        },`)),
+                                    pr = [`    dir1: ${zt(rr.dir1)},`, `    dir2: ${zt(rr.dir2)},`, Lp, `    texture: "${rr.texture}",`, `    minLifeTime: ${Vt(rr.minLifeTime)},`, `    maxLifeTime: ${Vt(rr.maxLifeTime)},`, `    minEmitPower: ${Vt(rr.minEmitPower)},`, `    maxEmitPower: ${Vt(rr.maxEmitPower)},`, `    minSize: ${Vt(rr.minSize)},`, `    maxSize: ${Vt(rr.maxSize)},`, `    manualEmitCount: ${Vt(rr.manualEmitCount)},`, `    gravity: ${zt(rr.gravity)},`, `    colorGradients: ${Ut(rr.colorGradients,"    ")},`, `    velocityGradients: ${tr.length>0?`[\n${tr.join("\n")}\n    ]`:"[]"},`, `    blendMode: ${Vt(rr.blendMode)},`];
+                                  return void 0 !== rr.hideDist && pr.push(`    hideDist: ${Vt(rr.hideDist)},`), `${rp}${pr.join("\n")}\n})`
+                                }(Sr, null === Nr || "example" === Nr ? null : Nr),
+                                lr = Cr.includes(Sr.texture) ? Cr : [...Cr, Sr.texture];
+                              return (0, Br.jsxs)("section", {
+                                ref: kr,
                                 className: "DocsPlayground DocsParticlePlayground",
                                 "aria-label": "Particle effect playground",
-                                children: [(0, de.jsxs)("header", {
+                                children: [(0, Br.jsxs)("header", {
                                   className: "DocsPlaygroundHeader",
-                                  children: [(0, de.jsxs)("div", {
-                                    children: [(0, de.jsx)("div", {
+                                  children: [(0, Br.jsxs)("div", {
+                                    children: [(0, Br.jsx)("div", {
                                       className: "DocsPlaygroundTitle",
                                       children: "Try it: particle effects"
-                                    }), (0, de.jsx)("div", {
+                                    }), (0, Br.jsx)("div", {
                                       className: "DocsPlaygroundHint",
                                       children: "Pick a preset or change the settings, and the burst replays. Drag the preview to turn it."
                                     })]
-                                  }), (0, de.jsx)(Ze, {
-                                    text: Ie,
+                                  }), (0, Br.jsx)(wr, {
+                                    text: gr,
                                     label: "Copy code"
                                   })]
-                                }), (0, de.jsxs)("div", {
+                                }), (0, Br.jsxs)("div", {
                                   className: "DocsPlaygroundPresets",
-                                  children: [(0, de.jsx)("button", {
+                                  children: [(0, Br.jsx)("button", {
                                     type: "button",
-                                    className: Ee()("DocsVariantChip", {
-                                      Active: "example" === Ke
+                                    className: Kr()("DocsVariantChip", {
+                                      Active: "example" === Nr
                                     }),
                                     onClick: () => {
-                                      Se("example")
+                                      xr("example")
                                     },
                                     children: "Example"
-                                  }), Nf.filter((ee => null !== CP(ee))).map((ee => (0, de.jsx)("button", {
+                                  }), ks.filter((rr => null !== Ot(rr))).map((rr => (0, Br.jsx)("button", {
                                     type: "button",
-                                    className: Ee()("DocsVariantChip", {
-                                      Active: Ke === ee
+                                    className: Kr()("DocsVariantChip", {
+                                      Active: Nr === rr
                                     }),
                                     onClick: () => {
-                                      Se(ee)
+                                      xr(rr)
                                     },
-                                    children: ee
-                                  }, ee))), (0, de.jsxs)("select", {
+                                    children: rr
+                                  }, rr))), (0, Br.jsxs)("select", {
                                     className: "DocsParticleSelect",
-                                    value: null !== Ke && void 0 !== Ke ? Ke : "custom",
+                                    value: null !== Nr && void 0 !== Nr ? Nr : "custom",
                                     "aria-label": "Preset",
-                                    onChange: ee => {
-                                      Se(ee.target.value)
+                                    onChange: rr => {
+                                      xr(rr.target.value)
                                     },
-                                    children: [(0, de.jsx)("option", {
+                                    children: [(0, Br.jsx)("option", {
                                       value: "example",
                                       children: "Example effect"
-                                    }), null === Ke && (0, de.jsx)("option", {
+                                    }), null === Nr && (0, Br.jsx)("option", {
                                       value: "custom",
                                       children: "Custom"
-                                    }), yP.e.map((ee => (0, de.jsx)("option", {
-                                      value: ee,
-                                      children: ee
-                                    }, ee)))]
+                                    }), Pt.d.map((rr => (0, Br.jsx)("option", {
+                                      value: rr,
+                                      children: rr
+                                    }, rr)))]
                                   })]
-                                }), (0, de.jsxs)("div", {
+                                }), (0, Br.jsxs)("div", {
                                   className: "DocsParticleBody",
-                                  children: [(0, de.jsxs)("div", {
+                                  children: [(0, Br.jsxs)("div", {
                                     className: "DocsParticleStageWrap",
-                                    children: [(0, de.jsx)(Ef, {
-                                      opts: ge,
-                                      textureUrl: null !== (Pe = null === Qe || void 0 === Qe ? void 0 : Qe.getParticleTextureUrl(ge.texture)) && void 0 !== Pe ? Pe : null,
-                                      burst: ie,
-                                      paused: Re
-                                    }), (0, de.jsxs)("div", {
+                                    children: [(0, Br.jsx)(bs, {
+                                      opts: Sr,
+                                      textureUrl: null !== (tr = null === br || void 0 === br ? void 0 : br.getParticleTextureUrl(Sr.texture)) && void 0 !== tr ? tr : null,
+                                      burst: qr,
+                                      paused: Zr
+                                    }), (0, Br.jsxs)("div", {
                                       className: "DocsParticleStageButtons",
-                                      children: [(0, de.jsxs)("button", {
+                                      children: [(0, Br.jsxs)("button", {
                                         type: "button",
                                         className: "DocsParticleStageButton",
                                         onClick: () => {
-                                          me(ie + 1)
+                                          ar(qr + 1)
                                         },
-                                        children: [(0, de.jsx)(Oe, {
+                                        children: [(0, Br.jsx)(er, {
                                           name: "replay"
-                                        }), (0, de.jsx)("span", {
+                                        }), (0, Br.jsx)("span", {
                                           children: "Replay"
                                         })]
-                                      }), (0, de.jsxs)("button", {
+                                      }), (0, Br.jsxs)("button", {
                                         type: "button",
                                         className: "DocsParticleStageButton",
-                                        "aria-pressed": Re,
+                                        "aria-pressed": Zr,
                                         onClick: () => {
-                                          ue(!Re)
+                                          vr(!Zr)
                                         },
-                                        children: [(0, de.jsx)(Oe, {
-                                          name: Re ? "play" : "pause"
-                                        }), (0, de.jsx)("span", {
-                                          children: Re ? "Loop" : "Stop looping"
+                                        children: [(0, Br.jsx)(er, {
+                                          name: Zr ? "play" : "pause"
+                                        }), (0, Br.jsx)("span", {
+                                          children: Zr ? "Loop" : "Stop looping"
                                         })]
                                       })]
                                     })]
-                                  }), (0, de.jsxs)("div", {
+                                  }), (0, Br.jsxs)("div", {
                                     className: "DocsParticleControls",
-                                    children: [(0, de.jsxs)("div", {
+                                    children: [(0, Br.jsxs)("div", {
                                       className: "DocsControl",
-                                      children: [(0, de.jsxs)("div", {
+                                      children: [(0, Br.jsxs)("div", {
                                         className: "DocsControlLabel",
-                                        children: [(0, de.jsx)("span", {
+                                        children: [(0, Br.jsx)("span", {
                                           children: "Texture"
-                                        }), (0, de.jsx)("code", {
+                                        }), (0, Br.jsx)("code", {
                                           className: "DocsControlValue",
-                                          children: ge.texture
+                                          children: Sr.texture
                                         })]
-                                      }), (0, de.jsx)("div", {
+                                      }), (0, Br.jsx)("div", {
                                         className: "DocsParticleTextures",
-                                        children: be.map((ee => {
-                                          var Me;
-                                          const Pe = null !== (Me = null === Qe || void 0 === Qe ? void 0 : Qe.getParticleTextureUrl(ee)) && void 0 !== Me ? Me : null;
-                                          return (0, de.jsx)("button", {
+                                        children: lr.map((rr => {
+                                          var Lr;
+                                          const tr = null !== (Lr = null === br || void 0 === br ? void 0 : br.getParticleTextureUrl(rr)) && void 0 !== Lr ? Lr : null;
+                                          return (0, Br.jsx)("button", {
                                             type: "button",
-                                            className: Ee()("DocsParticleTexture", {
-                                              Active: ge.texture === ee
+                                            className: Kr()("DocsParticleTexture", {
+                                              Active: Sr.texture === rr
                                             }),
-                                            title: ee,
-                                            "aria-label": ee,
-                                            "aria-pressed": ge.texture === ee,
+                                            title: rr,
+                                            "aria-label": rr,
+                                            "aria-pressed": Sr.texture === rr,
                                             onClick: () => {
-                                              re({
-                                                texture: ee
+                                              jr({
+                                                texture: rr
                                               })
                                             },
-                                            children: Pe ? (0, de.jsx)("img", {
-                                              src: Pe,
+                                            children: tr ? (0, Br.jsx)("img", {
+                                              src: tr,
                                               alt: ""
-                                            }) : (0, de.jsx)(Oe, {
+                                            }) : (0, Br.jsx)(er, {
                                               name: "image"
                                             })
-                                          }, ee)
+                                          }, rr)
                                         }))
                                       })]
-                                    }), (0, de.jsx)(tB, {
+                                    }), (0, Br.jsx)(Ls, {
                                       label: "Particles",
                                       min: 1,
                                       max: 400,
                                       step: 1,
-                                      value: ge.manualEmitCount,
-                                      onChange: ee => {
-                                        re({
-                                          manualEmitCount: ee
+                                      value: Sr.manualEmitCount,
+                                      onChange: rr => {
+                                        jr({
+                                          manualEmitCount: rr
                                         })
                                       }
-                                    }), (0, de.jsx)(hB, {
+                                    }), (0, Br.jsx)(rs, {
                                       label: "Lifetime",
                                       min: .05,
                                       max: 3,
                                       step: .05,
-                                      low: ge.minLifeTime,
-                                      high: ge.maxLifeTime,
-                                      onChange: (ee, Me) => {
-                                        re({
-                                          minLifeTime: ee,
-                                          maxLifeTime: Me
+                                      low: Sr.minLifeTime,
+                                      high: Sr.maxLifeTime,
+                                      onChange: (rr, Lr) => {
+                                        jr({
+                                          minLifeTime: rr,
+                                          maxLifeTime: Lr
                                         })
                                       }
-                                    }), (0, de.jsx)(hB, {
+                                    }), (0, Br.jsx)(rs, {
                                       label: "Emit power",
                                       min: 0,
                                       max: 40,
                                       step: .5,
-                                      low: ge.minEmitPower,
-                                      high: ge.maxEmitPower,
-                                      onChange: (ee, Me) => {
-                                        re({
-                                          minEmitPower: ee,
-                                          maxEmitPower: Me
+                                      low: Sr.minEmitPower,
+                                      high: Sr.maxEmitPower,
+                                      onChange: (rr, Lr) => {
+                                        jr({
+                                          minEmitPower: rr,
+                                          maxEmitPower: Lr
                                         })
                                       }
-                                    }), (0, de.jsx)(hB, {
+                                    }), (0, Br.jsx)(rs, {
                                       label: "Size",
                                       min: .05,
                                       max: 2,
                                       step: .05,
-                                      low: ge.minSize,
-                                      high: ge.maxSize,
-                                      onChange: (ee, Me) => {
-                                        re({
-                                          minSize: ee,
-                                          maxSize: Me
+                                      low: Sr.minSize,
+                                      high: Sr.maxSize,
+                                      onChange: (rr, Lr) => {
+                                        jr({
+                                          minSize: rr,
+                                          maxSize: Lr
                                         })
                                       }
-                                    }), (0, de.jsx)(tB, {
+                                    }), (0, Br.jsx)(Ls, {
                                       label: "Gravity (up)",
                                       min: -40,
                                       max: 40,
                                       step: 1,
-                                      value: null !== (fe = ge.gravity[1]) && void 0 !== fe ? fe : 0,
-                                      onChange: ee => {
-                                        var Me, Pe;
-                                        re({
-                                          gravity: [null !== (Me = ge.gravity[0]) && void 0 !== Me ? Me : 0, ee, null !== (Pe = ge.gravity[2]) && void 0 !== Pe ? Pe : 0]
+                                      value: null !== (sr = Sr.gravity[1]) && void 0 !== sr ? sr : 0,
+                                      onChange: rr => {
+                                        var Lr, tr;
+                                        jr({
+                                          gravity: [null !== (Lr = Sr.gravity[0]) && void 0 !== Lr ? Lr : 0, rr, null !== (tr = Sr.gravity[2]) && void 0 !== tr ? tr : 0]
                                         })
                                       }
-                                    }), (0, de.jsxs)("div", {
+                                    }), (0, Br.jsxs)("div", {
                                       className: "DocsControl",
-                                      children: [(0, de.jsx)("div", {
+                                      children: [(0, Br.jsx)("div", {
                                         className: "DocsControlLabel",
-                                        children: (0, de.jsx)("span", {
+                                        children: (0, Br.jsx)("span", {
                                           children: "Blend mode"
                                         })
-                                      }), (0, de.jsx)("select", {
+                                      }), (0, Br.jsx)("select", {
                                         className: "DocsParticleSelect",
-                                        value: ge.blendMode,
+                                        value: Sr.blendMode,
                                         "aria-label": "Blend mode",
-                                        onChange: ee => {
-                                          re({
-                                            blendMode: Number(ee.target.value)
+                                        onChange: rr => {
+                                          jr({
+                                            blendMode: Number(rr.target.value)
                                           })
                                         },
-                                        children: Qf.map((ee => {
+                                        children: Ss.map((rr => {
                                           let {
-                                            mode: Me,
-                                            label: Pe
-                                          } = ee;
-                                          return (0, de.jsx)("option", {
-                                            value: Me,
-                                            children: Pe
-                                          }, Me)
+                                            mode: Lr,
+                                            label: tr
+                                          } = rr;
+                                          return (0, Br.jsx)("option", {
+                                            value: Lr,
+                                            children: tr
+                                          }, Lr)
                                         }))
                                       })]
-                                    }), (0, de.jsx)(ef, {
-                                      opts: ge,
-                                      onChange: ee => {
-                                        re({
-                                          colorGradients: ee
+                                    }), (0, Br.jsx)(ts, {
+                                      opts: Sr,
+                                      onChange: rr => {
+                                        jr({
+                                          colorGradients: rr
                                         })
                                       }
                                     })]
                                   })]
-                                }), (0, de.jsx)(De, {
-                                  code: Ie,
+                                }), (0, Br.jsx)(cr, {
+                                  code: gr,
                                   lang: "ts"
                                 })]
                               })
                             }));
-                          var gf = Pe(5451),
-                            Uf = Pe(2242);
+                          var Ns = tr(5598),
+                            ys = tr(2207);
 
-                          function Kf(ee, Me) {
-                            return ee ? gf.b.includes(Me) ? ee.getIngameIconUrl(Me) : ee.getItemIconUrl(Me) : null
+                          function qs(rr, Lr) {
+                            return rr ? Ns.e.includes(Lr) ? rr.getIngameIconUrl(Lr) : rr.getItemIconUrl(Lr) : null
                           }
 
-                          function kf(ee) {
-                            var Me, Pe, Be;
+                          function Bs(rr) {
+                            var Lr, tr, pr;
                             let {
-                              part: fe,
-                              assets: Ne
-                            } = ee;
-                            const Qe = Kf(Ne, fe.icon),
-                              Fe = null !== (Me = null === (Pe = fe.style) || void 0 === Pe ? void 0 : Pe.fontSize) && void 0 !== Me ? Me : "1.8em",
-                              ge = (0, yM.rc)(fe.style);
-                            return (0, de.jsxs)("span", {
-                              className: Ee()("DocsBloxdTextIcon", {
-                                Missing: !Qe
+                              part: sr,
+                              assets: Cr
+                            } = rr;
+                            const br = qs(Cr, sr.icon),
+                              kr = null !== (Lr = null === (tr = sr.style) || void 0 === tr ? void 0 : tr.fontSize) && void 0 !== Lr ? Lr : "1.8em",
+                              Sr = (0, WL.Tb)(sr.style);
+                            return (0, Br.jsxs)("span", {
+                              className: Kr()("DocsBloxdTextIcon", {
+                                Missing: !br
                               }),
                               style: {
-                                width: Fe,
-                                height: Fe,
-                                opacity: null === (Be = fe.style) || void 0 === Be ? void 0 : Be.opacity
+                                width: kr,
+                                height: kr,
+                                opacity: null === (pr = sr.style) || void 0 === pr ? void 0 : pr.opacity
                               },
-                              title: Qe ? void 0 : "No Bloxd icon, item or block has this name",
-                              children: [Qe && ge && (0, de.jsx)("span", {
+                              title: br ? void 0 : "No Bloxd icon, item or block has this name",
+                              children: [br && Sr && (0, Br.jsx)("span", {
                                 className: "DocsBloxdTextIconTint",
                                 style: {
-                                  background: ge,
-                                  maskImage: `url("${Qe}")`,
-                                  WebkitMaskImage: `url("${Qe}")`
+                                  background: Sr,
+                                  maskImage: `url("${br}")`,
+                                  WebkitMaskImage: `url("${br}")`
                                 }
-                              }), Qe ? (0, de.jsx)("img", {
-                                src: Qe,
+                              }), br ? (0, Br.jsx)("img", {
+                                src: br,
                                 alt: "",
-                                className: Ee()({
-                                  Tinted: ge
+                                className: Kr()({
+                                  Tinted: Sr
                                 })
-                              }) : (0, de.jsx)(Oe, {
+                              }) : (0, Br.jsx)(er, {
                                 name: "image"
                               })]
                             })
                           }
 
-                          function df(ee) {
+                          function as(rr) {
                             let {
-                              parts: Me,
-                              className: Pe
-                            } = ee;
-                            const Be = ZB(),
-                              fe = [];
-                            let Ne = [];
-                            const Qe = ee => {
-                              Ne.length > 0 && (fe.push((0, de.jsx)(Uf.e, {
-                                text: Ne
-                              }, `run-${ee}`)), Ne = [])
+                              parts: Lr,
+                              className: tr
+                            } = rr;
+                            const pr = xp(),
+                              sr = [];
+                            let Cr = [];
+                            const br = rr => {
+                              Cr.length > 0 && (sr.push((0, Br.jsx)(ys.c, {
+                                text: Cr
+                              }, `run-${rr}`)), Cr = [])
                             };
-                            return Me.forEach(((ee, Me) => {
-                              "icon" !== TM(ee) || CM(ee.icon) ? Ne.push(ee) : (Qe(Me), fe.push((0, de.jsx)(kf, {
-                                part: ee,
-                                assets: Be
-                              }, `icon-${Me}`)))
-                            })), Qe(Me.length), (0, de.jsx)("div", {
-                              className: Ee()("DocsStyledTextPreview", Pe),
-                              children: fe
+                            return Lr.forEach(((rr, Lr) => {
+                              "icon" !== dL(rr) || oL(rr.icon) ? Cr.push(rr) : (br(Lr), sr.push((0, Br.jsx)(Bs, {
+                                part: rr,
+                                assets: pr
+                              }, `icon-${Lr}`)))
+                            })), br(Lr.length), (0, Br.jsx)("div", {
+                              className: Kr()("DocsStyledTextPreview", tr),
+                              children: sr
                             })
                           }
-                          const mf = ["0.75em", "1em", "1.25em", "1.5em", "2em", "3em"];
-                          let Of = null;
+                          const es = ["0.75em", "1em", "1.25em", "1.5em", "2em", "3em"];
+                          let Zs = null;
 
-                          function Rf(ee) {
-                            if (Of ??= document.createElement("canvas").getContext("2d"), !Of) return "#000000";
-                            Of.fillStyle = "#000000", Of.fillStyle = ee;
-                            const Me = Of.fillStyle;
-                            return Me.startsWith("#") ? Me : "#000000"
+                          function vs(rr) {
+                            if (Zs ??= document.createElement("canvas").getContext("2d"), !Zs) return "#000000";
+                            Zs.fillStyle = "#000000", Zs.fillStyle = rr;
+                            const Lr = Zs.fillStyle;
+                            return Lr.startsWith("#") ? Lr : "#000000"
                           }
 
-                          function uf(ee) {
+                          function ws(rr) {
                             let {
-                              value: Me,
-                              label: Pe,
-                              onChange: Be
-                            } = ee;
-                            return (0, de.jsxs)("span", {
+                              value: Lr,
+                              label: tr,
+                              onChange: pr
+                            } = rr;
+                            return (0, Br.jsxs)("span", {
                               className: "DocsColourInput",
-                              children: [(0, de.jsx)("input", {
+                              children: [(0, Br.jsx)("input", {
                                 type: "color",
-                                value: Rf(Me),
-                                "aria-label": `${Pe} picker`,
-                                onChange: ee => {
-                                  Be(ee.target.value)
+                                value: vs(Lr),
+                                "aria-label": `${tr} picker`,
+                                onChange: rr => {
+                                  pr(rr.target.value)
                                 }
-                              }), (0, de.jsx)("input", {
+                              }), (0, Br.jsx)("input", {
                                 type: "text",
-                                value: Me,
+                                value: Lr,
                                 placeholder: "#ffb914 or gold",
-                                "aria-label": Pe,
+                                "aria-label": tr,
                                 spellCheck: !1,
-                                onChange: ee => {
-                                  Be(ee.target.value)
+                                onChange: rr => {
+                                  pr(rr.target.value)
                                 }
                               })]
                             })
                           }
 
-                          function Zf(ee) {
+                          function xs(rr) {
                             let {
-                              value: Me,
-                              fontAwesomeIcons: Pe,
-                              onChange: fe
-                            } = ee;
-                            const Ne = ZB(),
-                              [Qe, Fe] = (0, Be.useState)(CM(Me) ? "fontAwesome" : "bloxd"),
-                              [ge, Ue] = (0, Be.useState)(""),
-                              Ke = ge.trim().toLowerCase(),
-                              ke = "bloxd" === Qe ? gf.b : Pe,
-                              ie = Ke ? ke.filter((ee => ee.toLowerCase().includes(Ke))) : ke;
-                            return (0, de.jsxs)("div", {
+                              value: Lr,
+                              fontAwesomeIcons: tr,
+                              onChange: sr
+                            } = rr;
+                            const Cr = xp(),
+                              [br, kr] = (0, pr.useState)(oL(Lr) ? "fontAwesome" : "bloxd"),
+                              [Sr, Rr] = (0, pr.useState)(""),
+                              Nr = Sr.trim().toLowerCase(),
+                              yr = "bloxd" === br ? Ns.e : tr,
+                              qr = Nr ? yr.filter((rr => rr.toLowerCase().includes(Nr))) : yr;
+                            return (0, Br.jsxs)("div", {
                               className: "DocsIconPicker",
-                              children: [(0, de.jsx)("input", {
+                              children: [(0, Br.jsx)("input", {
                                 type: "text",
-                                value: Me,
+                                value: Lr,
                                 "aria-label": "Icon name",
                                 spellCheck: !1,
-                                onChange: ee => {
-                                  fe(ee.target.value)
+                                onChange: rr => {
+                                  sr(rr.target.value)
                                 }
-                              }), (0, de.jsx)("p", {
+                              }), (0, Br.jsx)("p", {
                                 className: "DocsTextFieldHint",
                                 children: "Pick one below, or type any item or block name."
-                              }), (0, de.jsxs)("div", {
+                              }), (0, Br.jsxs)("div", {
                                 className: "DocsIconPickerTabs",
                                 role: "tablist",
                                 children: [
-                                  ["bloxd", "fontAwesome"].map((ee => (0, de.jsx)("button", {
+                                  ["bloxd", "fontAwesome"].map((rr => (0, Br.jsx)("button", {
                                     type: "button",
                                     role: "tab",
-                                    "aria-selected": Qe === ee,
-                                    className: Ee()("DocsVariantChip", {
-                                      Active: Qe === ee
+                                    "aria-selected": br === rr,
+                                    className: Kr()("DocsVariantChip", {
+                                      Active: br === rr
                                     }),
                                     onClick: () => {
-                                      Fe(ee)
+                                      kr(rr)
                                     },
-                                    children: "bloxd" === ee ? `Bloxd icons (${gf.b.length})` : `Font Awesome (${Pe.length})`
-                                  }, ee))), (0, de.jsx)("input", {
+                                    children: "bloxd" === rr ? `Bloxd icons (${Ns.e.length})` : `Font Awesome (${tr.length})`
+                                  }, rr))), (0, Br.jsx)("input", {
                                     type: "search",
-                                    value: ge,
+                                    value: Sr,
                                     placeholder: "Filter\u2026",
                                     "aria-label": "Filter icons",
-                                    onChange: ee => {
-                                      Ue(ee.target.value)
+                                    onChange: rr => {
+                                      Rr(rr.target.value)
                                     }
                                   })
                                 ]
-                              }), (0, de.jsxs)("div", {
+                              }), (0, Br.jsxs)("div", {
                                 className: "DocsIconPickerGrid",
                                 role: "tabpanel",
-                                children: [ie.map((ee => {
-                                  const Pe = "bloxd" === Qe ? Kf(Ne, ee) : null;
-                                  return (0, de.jsx)("button", {
+                                children: [qr.map((rr => {
+                                  const tr = "bloxd" === br ? qs(Cr, rr) : null;
+                                  return (0, Br.jsx)("button", {
                                     type: "button",
-                                    title: ee,
-                                    "aria-label": ee,
-                                    "aria-pressed": ee === Me,
-                                    className: Ee()("DocsIconPickerOption", {
-                                      Active: ee === Me
+                                    title: rr,
+                                    "aria-label": rr,
+                                    "aria-pressed": rr === Lr,
+                                    className: Kr()("DocsIconPickerOption", {
+                                      Active: rr === Lr
                                     }),
                                     onClick: () => {
-                                      fe(ee)
+                                      sr(rr)
                                     },
-                                    children: "fontAwesome" === Qe ? (0, de.jsx)(SP.c, {
-                                      name: ee
-                                    }) : Pe ? (0, de.jsx)("img", {
-                                      src: Pe,
+                                    children: "fontAwesome" === br ? (0, Br.jsx)(jt.d, {
+                                      name: rr
+                                    }) : tr ? (0, Br.jsx)("img", {
+                                      src: tr,
                                       alt: ""
-                                    }) : (0, de.jsx)(Oe, {
+                                    }) : (0, Br.jsx)(er, {
                                       name: "image"
                                     })
-                                  }, ee)
-                                })), 0 === ie.length && (0, de.jsxs)("p", {
+                                  }, rr)
+                                })), 0 === qr.length && (0, Br.jsxs)("p", {
                                   className: "DocsTextFieldHint",
-                                  children: ["No icons match \u201c", ge, "\u201d."]
+                                  children: ["No icons match \u201c", Sr, "\u201d."]
                                 })]
                               })]
                             })
                           }
 
-                          function Sf(ee) {
+                          function gs(rr) {
                             let {
-                              property: Me,
-                              value: Pe,
-                              fontAwesomeIcons: Be,
-                              onChange: fe
-                            } = ee;
+                              property: Lr,
+                              value: tr,
+                              fontAwesomeIcons: pr,
+                              onChange: sr
+                            } = rr;
                             const {
-                              field: Ee,
-                              label: Ne
-                            } = Me, Qe = ee => "" !== ee || Me.isRequired ? ee : void 0;
-                            switch (Ee.kind) {
+                              field: Kr,
+                              label: Cr
+                            } = Lr, br = rr => "" !== rr || Lr.isRequired ? rr : void 0;
+                            switch (Kr.kind) {
                               case "text":
-                                return Ee.multiline ? (0, de.jsx)("textarea", {
-                                  value: String(null !== Pe && void 0 !== Pe ? Pe : ""),
+                                return Kr.multiline ? (0, Br.jsx)("textarea", {
+                                  value: String(null !== tr && void 0 !== tr ? tr : ""),
                                   rows: 2,
-                                  "aria-label": Ne,
-                                  onChange: ee => {
-                                    fe(ee.target.value)
+                                  "aria-label": Cr,
+                                  onChange: rr => {
+                                    sr(rr.target.value)
                                   }
-                                }) : (0, de.jsx)("input", {
+                                }) : (0, Br.jsx)("input", {
                                   type: "text",
-                                  value: String(null !== Pe && void 0 !== Pe ? Pe : ""),
-                                  "aria-label": Ne,
-                                  onChange: ee => {
-                                    fe(Qe(ee.target.value))
+                                  value: String(null !== tr && void 0 !== tr ? tr : ""),
+                                  "aria-label": Cr,
+                                  onChange: rr => {
+                                    sr(br(rr.target.value))
                                   }
                                 });
                               case "size":
-                                return (0, de.jsx)("input", {
+                                return (0, Br.jsx)("input", {
                                   type: "text",
-                                  value: String(null !== Pe && void 0 !== Pe ? Pe : ""),
-                                  placeholder: Me.defaultText,
+                                  value: String(null !== tr && void 0 !== tr ? tr : ""),
+                                  placeholder: Lr.defaultText,
                                   list: "DocsTextSizeSuggestions",
-                                  "aria-label": Ne,
+                                  "aria-label": Cr,
                                   spellCheck: !1,
-                                  onChange: ee => {
-                                    fe(Qe(ee.target.value.trim()))
+                                  onChange: rr => {
+                                    sr(br(rr.target.value.trim()))
                                   }
                                 });
                               case "colour":
-                                return (0, de.jsx)(uf, {
-                                  value: String(null !== Pe && void 0 !== Pe ? Pe : ""),
-                                  label: Ne,
-                                  onChange: ee => {
-                                    fe(Qe(ee))
+                                return (0, Br.jsx)(ws, {
+                                  value: String(null !== tr && void 0 !== tr ? tr : ""),
+                                  label: Cr,
+                                  onChange: rr => {
+                                    sr(br(rr))
                                   }
                                 });
                               case "colours": {
-                                const ee = Array.isArray(Pe) ? Pe : [],
-                                  Me = ee => {
-                                    fe(ee.length > 0 ? ee : void 0)
+                                const rr = Array.isArray(tr) ? tr : [],
+                                  Lr = rr => {
+                                    sr(rr.length > 0 ? rr : void 0)
                                   };
-                                return (0, de.jsxs)("div", {
+                                return (0, Br.jsxs)("div", {
                                   className: "DocsColourList",
-                                  children: [ee.map(((Pe, Be) => (0, de.jsxs)("span", {
+                                  children: [rr.map(((tr, pr) => (0, Br.jsxs)("span", {
                                     className: "DocsColourListRow",
-                                    children: [(0, de.jsx)(uf, {
-                                      value: Pe,
-                                      label: `${Ne} ${Be+1}`,
-                                      onChange: Pe => {
-                                        Me(ee.map(((ee, Me) => Me === Be ? Pe : ee)))
+                                    children: [(0, Br.jsx)(ws, {
+                                      value: tr,
+                                      label: `${Cr} ${pr+1}`,
+                                      onChange: tr => {
+                                        Lr(rr.map(((rr, Lr) => Lr === pr ? tr : rr)))
                                       }
-                                    }), (0, de.jsx)("button", {
+                                    }), (0, Br.jsx)("button", {
                                       type: "button",
                                       className: "DocsTextIconButton",
-                                      "aria-label": `Remove colour ${Be+1}`,
+                                      "aria-label": `Remove colour ${pr+1}`,
                                       onClick: () => {
-                                        Me(ee.filter(((ee, Me) => Me !== Be)))
+                                        Lr(rr.filter(((rr, Lr) => Lr !== pr)))
                                       },
-                                      children: (0, de.jsx)(Oe, {
+                                      children: (0, Br.jsx)(er, {
                                         name: "cross"
                                       })
                                     })]
-                                  }, Be))), (0, de.jsxs)("button", {
+                                  }, pr))), (0, Br.jsxs)("button", {
                                     type: "button",
                                     className: "DocsTextAddButton",
                                     onClick: () => {
-                                      var Pe;
-                                      Me([...ee, null !== (Pe = ee.at(-1)) && void 0 !== Pe ? Pe : "#ffffff"])
+                                      var tr;
+                                      Lr([...rr, null !== (tr = rr.at(-1)) && void 0 !== tr ? tr : "#ffffff"])
                                     },
-                                    children: [(0, de.jsx)(Oe, {
+                                    children: [(0, Br.jsx)(er, {
                                       name: "plus"
-                                    }), 0 === ee.length ? "Add a colour" : "Add a colour to the gradient"]
+                                    }), 0 === rr.length ? "Add a colour" : "Add a colour to the gradient"]
                                   })]
                                 })
                               }
                               case "fraction": {
-                                var Fe;
-                                const ee = "number" === typeof Pe ? Pe : Number(null !== (Fe = Me.defaultText) && void 0 !== Fe ? Fe : 0);
-                                return (0, de.jsxs)("span", {
+                                var kr;
+                                const rr = "number" === typeof tr ? tr : Number(null !== (kr = Lr.defaultText) && void 0 !== kr ? kr : 0);
+                                return (0, Br.jsxs)("span", {
                                   className: "DocsFractionInput",
-                                  children: [(0, de.jsx)("input", {
+                                  children: [(0, Br.jsx)("input", {
                                     type: "range",
                                     min: 0,
                                     max: 1,
                                     step: .01,
-                                    value: ee,
-                                    "aria-label": Ne,
-                                    onChange: ee => {
-                                      fe(Number(ee.target.value))
+                                    value: rr,
+                                    "aria-label": Cr,
+                                    onChange: rr => {
+                                      sr(Number(rr.target.value))
                                     }
-                                  }), (0, de.jsx)("output", {
-                                    children: ee.toFixed(2)
+                                  }), (0, Br.jsx)("output", {
+                                    children: rr.toFixed(2)
                                   })]
                                 })
                               }
                               case "choice":
-                                return (0, de.jsxs)("select", {
-                                  value: String(null !== Pe && void 0 !== Pe ? Pe : ""),
-                                  "aria-label": Ne,
-                                  onChange: ee => {
-                                    fe(Qe(ee.target.value))
+                                return (0, Br.jsxs)("select", {
+                                  value: String(null !== tr && void 0 !== tr ? tr : ""),
+                                  "aria-label": Cr,
+                                  onChange: rr => {
+                                    sr(br(rr.target.value))
                                   },
-                                  children: [!Me.isRequired && (0, de.jsxs)("option", {
+                                  children: [!Lr.isRequired && (0, Br.jsxs)("option", {
                                     value: "",
-                                    children: ["Default (", Me.defaultText, ")"]
-                                  }), Ee.options.map((ee => (0, de.jsx)("option", {
-                                    value: ee,
-                                    children: ee
-                                  }, ee)))]
+                                    children: ["Default (", Lr.defaultText, ")"]
+                                  }), Kr.options.map((rr => (0, Br.jsx)("option", {
+                                    value: rr,
+                                    children: rr
+                                  }, rr)))]
                                 });
                               case "icon":
-                                return (0, de.jsx)(Zf, {
-                                  value: String(null !== Pe && void 0 !== Pe ? Pe : ""),
-                                  fontAwesomeIcons: Be,
-                                  onChange: fe
+                                return (0, Br.jsx)(xs, {
+                                  value: String(null !== tr && void 0 !== tr ? tr : ""),
+                                  fontAwesomeIcons: pr,
+                                  onChange: sr
                                 })
                             }
                           }
 
-                          function rf(ee) {
-                            let Me;
+                          function cs(rr) {
+                            let Lr;
                             try {
-                              Me = JSON.parse(ee)
-                            } catch (Pe) {
+                              Lr = JSON.parse(rr)
+                            } catch (tr) {
                               return {
                                 part: null,
-                                error: `Not valid JSON yet: ${Pe.message}`
+                                error: `Not valid JSON yet: ${tr.message}`
                               }
                             }
-                            return PP(Me) ? {
-                              part: Me,
+                            return tt(Lr) ? {
+                              part: Lr,
                               error: null
                             } : {
                               part: null,
@@ -3623,150 +3623,150 @@ export const modules = {
                             }
                           }
 
-                          function If(ee) {
+                          function ls(rr) {
                             let {
-                              parts: Me,
-                              index: Pe,
-                              fontAwesomeIcons: fe,
-                              onChange: Ee,
-                              sL: Ne,
-                              onClose: Qe
-                            } = ee;
-                            const Fe = (0, Be.useContext)(mM),
-                              Ue = (0, Be.useRef)(null),
-                              Ke = Me[Pe],
-                              ke = TM(Ke),
-                              [ie, me] = (0, Be.useState)((() => JSON.stringify(Ke, null, 2))),
-                              Re = (0, Be.useMemo)((() => "other" === ke ? rf(ie).error : null), [ke, ie]);
-                            (0, Be.useEffect)((() => {
-                              var ee;
-                              null === (ee = Ue.current) || void 0 === ee || ee.focus()
+                              parts: Lr,
+                              index: tr,
+                              fontAwesomeIcons: sr,
+                              onChange: Kr,
+                              FW: Cr,
+                              onClose: br
+                            } = rr;
+                            const kr = (0, pr.useContext)(aL),
+                              Rr = (0, pr.useRef)(null),
+                              Nr = Lr[tr],
+                              yr = dL(Nr),
+                              [qr, ar] = (0, pr.useState)((() => JSON.stringify(Nr, null, 2))),
+                              Zr = (0, pr.useMemo)((() => "other" === yr ? cs(qr).error : null), [yr, qr]);
+                            (0, pr.useEffect)((() => {
+                              var rr;
+                              null === (rr = Rr.current) || void 0 === rr || rr.focus()
                             }), []);
-                            const ue = (0, de.jsx)("div", {
+                            const vr = (0, Br.jsx)("div", {
                               className: "DocsTextDialogOverlay",
-                              onMouseDown: ee => {
-                                ee.target === ee.currentTarget && Qe()
+                              onMouseDown: rr => {
+                                rr.target === rr.currentTarget && br()
                               },
-                              children: (0, de.jsxs)("div", {
-                                ref: Ue,
+                              children: (0, Br.jsxs)("div", {
+                                ref: Rr,
                                 className: "DocsTextDialog",
                                 role: "dialog",
                                 "aria-modal": "true",
-                                "aria-label": `Edit part ${Pe+1}: ${WM[ke]}`,
+                                "aria-label": `Edit part ${tr+1}: ${OL[yr]}`,
                                 tabIndex: -1,
-                                onKeyDown: ee => {
-                                  "Escape" === ee.key ? (ee.stopPropagation(), Qe()) : "Tab" === ee.key && Ue.current && function(ee, Me) {
-                                    const Pe = Array.from(ee.querySelectorAll(iM.c)),
-                                      Be = Pe[0],
-                                      fe = Pe.at(-1);
-                                    if (!Be || !fe) return;
-                                    const Ee = document.activeElement;
-                                    !Me.shiftKey || Ee !== Be && Ee !== ee ? Me.shiftKey || Ee !== fe || (Me.preventDefault(), Be.focus()) : (Me.preventDefault(), fe.focus())
-                                  }(Ue.current, ee)
+                                onKeyDown: rr => {
+                                  "Escape" === rr.key ? (rr.stopPropagation(), br()) : "Tab" === rr.key && Rr.current && function(rr, Lr) {
+                                    const tr = Array.from(rr.querySelectorAll(qL.c)),
+                                      pr = tr[0],
+                                      sr = tr.at(-1);
+                                    if (!pr || !sr) return;
+                                    const Kr = document.activeElement;
+                                    !Lr.shiftKey || Kr !== pr && Kr !== rr ? Lr.shiftKey || Kr !== sr || (Lr.preventDefault(), pr.focus()) : (Lr.preventDefault(), sr.focus())
+                                  }(Rr.current, rr)
                                 },
-                                children: [(0, de.jsxs)("header", {
+                                children: [(0, Br.jsxs)("header", {
                                   className: "DocsTextDialogHeader",
-                                  children: [(0, de.jsxs)("div", {
-                                    children: [(0, de.jsxs)("div", {
+                                  children: [(0, Br.jsxs)("div", {
+                                    children: [(0, Br.jsxs)("div", {
                                       className: "DocsTextDialogKind",
-                                      children: ["Part ", Pe + 1]
-                                    }), (0, de.jsx)("div", {
+                                      children: ["Part ", tr + 1]
+                                    }), (0, Br.jsx)("div", {
                                       className: "DocsTextDialogTitle",
-                                      children: WM[ke]
+                                      children: OL[yr]
                                     })]
-                                  }), (0, de.jsx)("button", {
+                                  }), (0, Br.jsx)("button", {
                                     type: "button",
                                     className: "DocsTextIconButton",
                                     "aria-label": "Close",
-                                    onClick: Qe,
-                                    children: (0, de.jsx)(Oe, {
+                                    onClick: br,
+                                    children: (0, Br.jsx)(er, {
                                       name: "cross"
                                     })
                                   })]
-                                }), (0, de.jsx)(df, {
-                                  parts: Me,
+                                }), (0, Br.jsx)(as, {
+                                  parts: Lr,
                                   className: "DocsTextDialogPreview"
-                                }), (0, de.jsx)("div", {
+                                }), (0, Br.jsx)("div", {
                                   className: "DocsTextDialogFields",
-                                  children: "other" === ke ? (0, de.jsxs)("label", {
+                                  children: "other" === yr ? (0, Br.jsxs)("label", {
                                     className: "DocsTextField",
-                                    children: [(0, de.jsx)("span", {
+                                    children: [(0, Br.jsx)("span", {
                                       className: "DocsTextFieldLabel",
                                       children: "JSON"
-                                    }), (0, de.jsx)("textarea", {
+                                    }), (0, Br.jsx)("textarea", {
                                       className: "DocsTextJson",
-                                      value: ie,
+                                      value: qr,
                                       rows: 6,
                                       spellCheck: !1,
-                                      onChange: ee => {
-                                        me(ee.target.value);
-                                        const Me = rf(ee.target.value);
-                                        null !== Me.part && Ee(Me.part)
+                                      onChange: rr => {
+                                        ar(rr.target.value);
+                                        const Lr = cs(rr.target.value);
+                                        null !== Lr.part && Kr(Lr.part)
                                       }
-                                    }), Re && (0, de.jsx)("span", {
+                                    }), Zr && (0, Br.jsx)("span", {
                                       className: "DocsTextFieldError",
-                                      children: Re
+                                      children: Zr
                                     })]
-                                  }) : HM[ke].map((ee => {
-                                    const Me = zM(Ke, ee.path),
-                                      Pe = ee.isRequired ? JSON.stringify(cM(Ke, ee.path)) === JSON.stringify(Ke) : void 0 === Me;
-                                    return (0, de.jsxs)("div", {
+                                  }) : XL[yr].map((rr => {
+                                    const Lr = hL(Nr, rr.path),
+                                      tr = rr.isRequired ? JSON.stringify(GL(Nr, rr.path)) === JSON.stringify(Nr) : void 0 === Lr;
+                                    return (0, Br.jsxs)("div", {
                                       className: "DocsTextField",
-                                      children: [(0, de.jsxs)("div", {
+                                      children: [(0, Br.jsxs)("div", {
                                         className: "DocsTextFieldLabel",
-                                        children: [(0, de.jsx)("span", {
-                                          children: ee.label
-                                        }), (0, de.jsxs)("button", {
+                                        children: [(0, Br.jsx)("span", {
+                                          children: rr.label
+                                        }), (0, Br.jsxs)("button", {
                                           type: "button",
                                           className: "DocsTextResetButton",
-                                          disabled: Pe,
-                                          "aria-label": `Reset ${ee.label.toLowerCase()} to default`,
+                                          disabled: tr,
+                                          "aria-label": `Reset ${rr.label.toLowerCase()} to default`,
                                           onClick: () => {
-                                            Ee(cM(Ke, ee.path))
+                                            Kr(GL(Nr, rr.path))
                                           },
-                                          children: [(0, de.jsx)(Oe, {
+                                          children: [(0, Br.jsx)(er, {
                                             name: "replay"
                                           }), "Reset"]
                                         })]
-                                      }), (0, de.jsx)(Sf, {
-                                        property: ee,
-                                        value: Me,
-                                        fontAwesomeIcons: fe,
-                                        onChange: Me => {
-                                          Ee(pM(Ke, ee.path, Me))
+                                      }), (0, Br.jsx)(gs, {
+                                        property: rr,
+                                        value: Lr,
+                                        fontAwesomeIcons: sr,
+                                        onChange: Lr => {
+                                          Kr(mL(Nr, rr.path, Lr))
                                         }
-                                      }), !ee.isRequired && (0, de.jsxs)("span", {
+                                      }), !rr.isRequired && (0, Br.jsxs)("span", {
                                         className: "DocsTextFieldHint",
-                                        children: ["Default: ", ee.defaultText]
+                                        children: ["Default: ", rr.defaultText]
                                       })]
-                                    }, ee.path.join("."))
+                                    }, rr.path.join("."))
                                   }))
-                                }), (0, de.jsxs)("footer", {
+                                }), (0, Br.jsxs)("footer", {
                                   className: "DocsTextDialogFooter",
-                                  children: [(0, de.jsxs)("button", {
+                                  children: [(0, Br.jsxs)("button", {
                                     type: "button",
                                     className: "DocsTextRemoveButton",
-                                    onClick: Ne,
-                                    children: [(0, de.jsx)(Oe, {
+                                    onClick: Cr,
+                                    children: [(0, Br.jsx)(er, {
                                       name: "trash"
                                     }), "Remove part"]
-                                  }), (0, de.jsx)("button", {
+                                  }), (0, Br.jsx)("button", {
                                     type: "button",
                                     className: "DocsTextDoneButton",
-                                    onClick: Qe,
+                                    onClick: br,
                                     children: "Done"
                                   })]
-                                }), (0, de.jsx)("datalist", {
+                                }), (0, Br.jsx)("datalist", {
                                   id: "DocsTextSizeSuggestions",
-                                  children: mf.map((ee => (0, de.jsx)("option", {
-                                    value: ee
-                                  }, ee)))
+                                  children: es.map((rr => (0, Br.jsx)("option", {
+                                    value: rr
+                                  }, rr)))
                                 })]
                               })
                             });
-                            return Fe ? (0, ge.createPortal)(ue, Fe) : ue
+                            return kr ? (0, Sr.createPortal)(vr, kr) : vr
                           }
-                          const Df = [{
+                          const fs = [{
                               label: "Icon and text",
                               parts: [{
                                 icon: "Pixelated Heart"
@@ -3810,265 +3810,265 @@ export const modules = {
                                 action: "jump"
                               }]
                             }],
-                            bf = Object.keys(YM);
+                            us = Object.keys(AL);
 
-                          function vf(ee) {
+                          function Hs(rr) {
                             let {
-                              fontAwesomeIcons: Me
-                            } = ee;
-                            const [Pe, fe] = (0, Be.useState)(Df[0].parts), [Ne, Qe] = (0, Be.useState)((() => tM(Df[0].parts))), [Fe, ge] = (0, Be.useState)(null), [Ue, Ke] = (0, Be.useState)(!1), [ke, ie] = (0, Be.useState)(null), [me, Re] = (0, Be.useState)(!1), [ue, Ze] = (0, Be.useState)(null), Se = (0, Be.useRef)(null), re = tM(Pe);
-                            (0, Be.useLayoutEffect)((() => {
-                              var ee;
-                              if (!ue) return;
-                              const Me = ee => {
-                                  var Me;
-                                  return null === (Me = Se.current) || void 0 === Me ? void 0 : Me.querySelector(`[data-focus-key="${ee}"]`)
+                              fontAwesomeIcons: Lr
+                            } = rr;
+                            const [tr, sr] = (0, pr.useState)(fs[0].parts), [Cr, br] = (0, pr.useState)((() => UL(fs[0].parts))), [kr, Sr] = (0, pr.useState)(null), [Rr, Nr] = (0, pr.useState)(!1), [yr, qr] = (0, pr.useState)(null), [ar, Zr] = (0, pr.useState)(!1), [vr, wr] = (0, pr.useState)(null), xr = (0, pr.useRef)(null), jr = UL(tr);
+                            (0, pr.useLayoutEffect)((() => {
+                              var rr;
+                              if (!vr) return;
+                              const Lr = rr => {
+                                  var Lr;
+                                  return null === (Lr = xr.current) || void 0 === Lr ? void 0 : Lr.querySelector(`[data-focus-key="${rr}"]`)
                                 },
-                                Pe = Me(ue.key);
-                              null === (ee = Pe && !Pe.disabled ? Pe : Me(ue.fallback)) || void 0 === ee || ee.focus(), Ze(null)
-                            }), [ue]);
-                            const Ie = ee => {
-                                fe(ee), Qe(tM(ee)), ge(null)
+                                tr = Lr(vr.key);
+                              null === (rr = tr && !tr.disabled ? tr : Lr(vr.fallback)) || void 0 === rr || rr.focus(), wr(null)
+                            }), [vr]);
+                            const gr = rr => {
+                                sr(rr), br(UL(rr)), Sr(null)
                               },
-                              be = ee => {
-                                Ie(Pe.filter(((Me, Pe) => Pe !== ee))), Ze({
-                                  key: `edit-${Math.min(ee,Pe.length-2)}`,
+                              lr = rr => {
+                                gr(tr.filter(((Lr, tr) => tr !== rr))), wr({
+                                  key: `edit-${Math.min(rr,tr.length-2)}`,
                                   fallback: "add"
                                 })
                               },
-                              ve = (ee, Me) => {
-                                const Be = [...Pe],
-                                  [fe] = Be.splice(ee, 1);
-                                Be.splice(ee + Me, 0, fe), Ie(Be);
-                                Ze({
-                                  key: `${Me<0?"up":"down"}-${ee+Me}`,
-                                  fallback: `edit-${ee+Me}`
+                              fr = (rr, Lr) => {
+                                const pr = [...tr],
+                                  [sr] = pr.splice(rr, 1);
+                                pr.splice(rr + Lr, 0, sr), gr(pr);
+                                wr({
+                                  key: `${Lr<0?"up":"down"}-${rr+Lr}`,
+                                  fallback: `edit-${rr+Lr}`
                                 })
                               };
-                            return (0, de.jsxs)("section", {
-                              ref: Se,
+                            return (0, Br.jsxs)("section", {
+                              ref: xr,
                               className: "DocsPlayground DocsTextEditor",
                               "aria-label": "Styled text editor",
-                              children: [(0, de.jsx)("header", {
+                              children: [(0, Br.jsx)("header", {
                                 className: "DocsPlaygroundHeader",
-                                children: (0, de.jsxs)("div", {
-                                  children: [(0, de.jsx)("div", {
+                                children: (0, Br.jsxs)("div", {
+                                  children: [(0, Br.jsx)("div", {
                                     className: "DocsPlaygroundTitle",
                                     children: "Styled text editor"
-                                  }), (0, de.jsx)("div", {
+                                  }), (0, Br.jsx)("div", {
                                     className: "DocsPlaygroundHint",
                                     children: "Add parts, click one to style it, and copy the code. The preview draws it as the game does."
                                   })]
                                 })
-                              }), (0, de.jsx)("div", {
+                              }), (0, Br.jsx)("div", {
                                 className: "DocsPlaygroundPresets",
-                                children: Df.map((ee => (0, de.jsx)("button", {
+                                children: fs.map((rr => (0, Br.jsx)("button", {
                                   type: "button",
-                                  className: Ee()("DocsVariantChip", {
-                                    Active: re === tM(ee.parts)
+                                  className: Kr()("DocsVariantChip", {
+                                    Active: jr === UL(rr.parts)
                                   }),
                                   onClick: () => {
-                                    Ie(ee.parts)
+                                    gr(rr.parts)
                                   },
-                                  children: ee.label
-                                }, ee.label)))
-                              }), (0, de.jsx)(df, {
-                                parts: Pe,
+                                  children: rr.label
+                                }, rr.label)))
+                              }), (0, Br.jsx)(as, {
+                                parts: tr,
                                 className: "DocsTextEditorPreview"
-                              }), (0, de.jsxs)("div", {
+                              }), (0, Br.jsxs)("div", {
                                 className: "DocsTextEditorBody",
-                                children: [(0, de.jsxs)("div", {
+                                children: [(0, Br.jsxs)("div", {
                                   className: "DocsTextEditorPanel",
-                                  children: [(0, de.jsx)("div", {
+                                  children: [(0, Br.jsx)("div", {
                                     className: "DocsTextEditorPanelTitle",
                                     children: "Parts"
-                                  }), (0, de.jsxs)("ol", {
+                                  }), (0, Br.jsxs)("ol", {
                                     className: "DocsTextParts",
-                                    children: [Pe.map(((ee, Me) => {
-                                      const Be = TM(ee);
-                                      return (0, de.jsxs)("li", {
+                                    children: [tr.map(((rr, Lr) => {
+                                      const pr = dL(rr);
+                                      return (0, Br.jsxs)("li", {
                                         className: "DocsTextPart",
-                                        children: [(0, de.jsxs)("button", {
+                                        children: [(0, Br.jsxs)("button", {
                                           type: "button",
                                           className: "DocsTextPartMain",
-                                          "data-focus-key": `edit-${Me}`,
-                                          "aria-label": `Edit part ${Me+1}, ${WM[Be]}`,
+                                          "data-focus-key": `edit-${Lr}`,
+                                          "aria-label": `Edit part ${Lr+1}, ${OL[pr]}`,
                                           onClick: () => {
-                                            ie(Me)
+                                            qr(Lr)
                                           },
-                                          children: [(0, de.jsx)("span", {
+                                          children: [(0, Br.jsx)("span", {
                                             className: "DocsTextPartKind",
-                                            children: WM[Be]
-                                          }), (0, de.jsx)(df, {
-                                            parts: [ee],
+                                            children: OL[pr]
+                                          }), (0, Br.jsx)(as, {
+                                            parts: [rr],
                                             className: "DocsTextPartPreview"
-                                          }), "text" !== Be && (0, de.jsx)("code", {
+                                          }), "text" !== pr && (0, Br.jsx)("code", {
                                             className: "DocsTextPartName",
-                                            children: jM(ee)
+                                            children: QL(rr)
                                           })]
-                                        }), (0, de.jsxs)("span", {
+                                        }), (0, Br.jsxs)("span", {
                                           className: "DocsTextPartActions",
-                                          children: [(0, de.jsx)("button", {
+                                          children: [(0, Br.jsx)("button", {
                                             type: "button",
                                             className: "DocsTextIconButton",
-                                            "aria-label": `Move part ${Me+1} up`,
-                                            "data-focus-key": `up-${Me}`,
-                                            disabled: 0 === Me,
+                                            "aria-label": `Move part ${Lr+1} up`,
+                                            "data-focus-key": `up-${Lr}`,
+                                            disabled: 0 === Lr,
                                             onClick: () => {
-                                              ve(Me, -1)
+                                              fr(Lr, -1)
                                             },
-                                            children: (0, de.jsx)(Oe, {
+                                            children: (0, Br.jsx)(er, {
                                               name: "chevron-up"
                                             })
-                                          }), (0, de.jsx)("button", {
+                                          }), (0, Br.jsx)("button", {
                                             type: "button",
                                             className: "DocsTextIconButton",
-                                            "aria-label": `Move part ${Me+1} down`,
-                                            "data-focus-key": `down-${Me}`,
-                                            disabled: Me === Pe.length - 1,
+                                            "aria-label": `Move part ${Lr+1} down`,
+                                            "data-focus-key": `down-${Lr}`,
+                                            disabled: Lr === tr.length - 1,
                                             onClick: () => {
-                                              ve(Me, 1)
+                                              fr(Lr, 1)
                                             },
-                                            children: (0, de.jsx)(Oe, {
+                                            children: (0, Br.jsx)(er, {
                                               name: "chevron-down"
                                             })
-                                          }), (0, de.jsx)("button", {
+                                          }), (0, Br.jsx)("button", {
                                             type: "button",
                                             className: "DocsTextIconButton",
-                                            "aria-label": `Remove part ${Me+1}`,
+                                            "aria-label": `Remove part ${Lr+1}`,
                                             onClick: () => {
-                                              be(Me)
+                                              lr(Lr)
                                             },
-                                            children: (0, de.jsx)(Oe, {
+                                            children: (0, Br.jsx)(er, {
                                               name: "cross"
                                             })
                                           })]
                                         })]
-                                      }, Me)
-                                    })), 0 === Pe.length && (0, de.jsx)("li", {
+                                      }, Lr)
+                                    })), 0 === tr.length && (0, Br.jsx)("li", {
                                       className: "DocsTextPartsEmpty",
                                       children: "No parts yet. Add one below."
                                     })]
-                                  }), (0, de.jsxs)("div", {
+                                  }), (0, Br.jsxs)("div", {
                                     className: "DocsTextAddPart",
-                                    onKeyDown: ee => {
-                                      "Escape" === ee.key && me && (ee.stopPropagation(), Re(!1), Ze({
+                                    onKeyDown: rr => {
+                                      "Escape" === rr.key && ar && (rr.stopPropagation(), Zr(!1), wr({
                                         key: "add",
                                         fallback: "add"
                                       }))
                                     },
-                                    children: [(0, de.jsxs)("button", {
+                                    children: [(0, Br.jsxs)("button", {
                                       type: "button",
                                       className: "DocsTextAddPartButton",
                                       "data-focus-key": "add",
-                                      "aria-expanded": me,
+                                      "aria-expanded": ar,
                                       "aria-controls": "DocsTextAddPartMenu",
                                       onClick: () => {
-                                        Re(!me)
+                                        Zr(!ar)
                                       },
-                                      children: [(0, de.jsx)(Oe, {
+                                      children: [(0, Br.jsx)(er, {
                                         name: "plus"
-                                      }), "Add a part", (0, de.jsx)(Oe, {
-                                        name: me ? "chevron-up" : "chevron-down"
+                                      }), "Add a part", (0, Br.jsx)(er, {
+                                        name: ar ? "chevron-up" : "chevron-down"
                                       })]
-                                    }), me && (0, de.jsx)("ul", {
+                                    }), ar && (0, Br.jsx)("ul", {
                                       id: "DocsTextAddPartMenu",
                                       className: "DocsTextAddPartMenu",
-                                      children: bf.map((ee => (0, de.jsx)("li", {
-                                        children: (0, de.jsx)("button", {
+                                      children: us.map((rr => (0, Br.jsx)("li", {
+                                        children: (0, Br.jsx)("button", {
                                           type: "button",
                                           onClick: () => {
-                                            (ee => {
-                                              Ie([...Pe, YM[ee]]), Re(!1), ie(Pe.length)
-                                            })(ee)
+                                            (rr => {
+                                              gr([...tr, AL[rr]]), Zr(!1), qr(tr.length)
+                                            })(rr)
                                           },
-                                          children: WM[ee]
+                                          children: OL[rr]
                                         })
-                                      }, ee)))
+                                      }, rr)))
                                     })]
                                   })]
-                                }), (0, de.jsxs)("div", {
+                                }), (0, Br.jsxs)("div", {
                                   className: "DocsTextEditorPanel",
-                                  children: [(0, de.jsxs)("div", {
+                                  children: [(0, Br.jsxs)("div", {
                                     className: "DocsTextEditorPanelTitle",
-                                    children: ["Code", (0, de.jsxs)("button", {
+                                    children: ["Code", (0, Br.jsxs)("button", {
                                       type: "button",
                                       className: "DocsTextEditCodeButton",
-                                      "aria-pressed": Ue,
+                                      "aria-pressed": Rr,
                                       onClick: () => {
-                                        Ke(!Ue)
+                                        Nr(!Rr)
                                       },
-                                      children: [(0, de.jsx)(Oe, {
-                                        name: Ue ? "check" : "pencil"
-                                      }), Ue ? "Done" : "Edit"]
+                                      children: [(0, Br.jsx)(er, {
+                                        name: Rr ? "check" : "pencil"
+                                      }), Rr ? "Done" : "Edit"]
                                     })]
-                                  }), Ue ? (0, de.jsxs)(de.Fragment, {
-                                    children: [(0, de.jsx)("textarea", {
+                                  }), Rr ? (0, Br.jsxs)(Br.Fragment, {
+                                    children: [(0, Br.jsx)("textarea", {
                                       className: "DocsPlaygroundInput",
-                                      value: Ne,
+                                      value: Cr,
                                       spellCheck: !1,
                                       "aria-label": "Styled text as code",
-                                      onChange: ee => {
-                                        Qe(ee.target.value);
-                                        const Me = BP(ee.target.value);
-                                        ge(Me.error), Me.parts && fe(Me.parts)
+                                      onChange: rr => {
+                                        br(rr.target.value);
+                                        const Lr = pt(rr.target.value);
+                                        Sr(Lr.error), Lr.parts && sr(Lr.parts)
                                       }
-                                    }), Fe && (0, de.jsx)("p", {
+                                    }), kr && (0, Br.jsx)("p", {
                                       className: "DocsPlaygroundError",
-                                      children: Fe
+                                      children: kr
                                     })]
-                                  }) : (0, de.jsx)(De, {
+                                  }) : (0, Br.jsx)(cr, {
                                     lang: "js",
-                                    code: `api.sendMessage(playerId, ${re})`
+                                    code: `api.sendMessage(playerId, ${jr})`
                                   })]
                                 })]
-                              }), null !== ke && ke < Pe.length && (0, de.jsx)(If, {
-                                parts: Pe,
-                                index: ke,
-                                fontAwesomeIcons: Me,
-                                onChange: ee => {
-                                  ((ee, Me) => {
-                                    Ie(Pe.map(((Pe, Be) => Be === ee ? Me : Pe)))
-                                  })(ke, ee)
+                              }), null !== yr && yr < tr.length && (0, Br.jsx)(ls, {
+                                parts: tr,
+                                index: yr,
+                                fontAwesomeIcons: Lr,
+                                onChange: rr => {
+                                  ((rr, Lr) => {
+                                    gr(tr.map(((tr, pr) => pr === rr ? Lr : tr)))
+                                  })(yr, rr)
                                 },
-                                sL: () => {
-                                  be(ke), ie(null)
+                                FW: () => {
+                                  lr(yr), qr(null)
                                 },
                                 onClose: () => {
-                                  ie(null), Ze({
-                                    key: `edit-${ke}`,
+                                  qr(null), wr({
+                                    key: `edit-${yr}`,
                                     fallback: "add"
                                   })
                                 }
                               })]
                             })
                           }
-                          var nf = Pe(6002),
-                            Af = Pe(5987),
-                            af = Pe(6e3),
-                            of = Pe(6008);
-                          const wf = 40,
-                            Jf = 800,
-                            Xf = 150,
-                            lf = 8e3,
-                            Gf = 2e3;
+                          var Es = tr(6122),
+                            Ys = tr(6105),
+                            Fs = tr(6116),
+                            is = tr(6131);
+                          const ns = 40,
+                            Ds = 800,
+                            Ts = 150,
+                            Ws = 8e3,
+                            Ps = 2e3;
 
-                          function Vf(ee, Me) {
-                            return 12 * Math.log2(Me / ee)
+                          function os(rr, Lr) {
+                            return 12 * Math.log2(Lr / rr)
                           }
 
-                          function yf(ee, Me) {
-                            return Math.round(ee * 2 ** (Me / 12) * 10) / 10
+                          function Os(rr, Lr) {
+                            return Math.round(rr * 2 ** (Lr / 12) * 10) / 10
                           }
 
-                          function Lf(ee) {
-                            return `${ee} ms`
+                          function As(rr) {
+                            return `${rr} ms`
                           }
 
-                          function Cf(ee) {
-                            return `${ee} st`
+                          function ds(rr) {
+                            return `${rr} st`
                           }
-                          const Wf = [{
+                          const Is = [{
                             key: "variationSemitones",
                             label: "Word variation",
                             max: 6
@@ -4086,769 +4086,769 @@ export const modules = {
                             max: 12
                           }];
 
-                          function Yf(ee) {
+                          function Xs(rr) {
                             let {
-                              synth: Me,
-                              onChange: Pe
-                            } = ee;
-                            const Be = (0, nf.l)(Me);
-                            return (0, de.jsxs)("div", {
+                              synth: Lr,
+                              onChange: tr
+                            } = rr;
+                            const pr = (0, Es.k)(Lr);
+                            return (0, Br.jsxs)("div", {
                               className: "DocsVoiceControls",
-                              children: [(0, de.jsxs)("div", {
+                              children: [(0, Br.jsxs)("div", {
                                 className: "DocsVoiceGroup",
-                                children: [(0, de.jsx)("div", {
+                                children: [(0, Br.jsx)("div", {
                                   className: "DocsVoiceGroupTitle",
                                   children: "Voice"
-                                }), (0, de.jsxs)("div", {
+                                }), (0, Br.jsxs)("div", {
                                   className: "DocsControl",
-                                  children: [(0, de.jsx)("div", {
+                                  children: [(0, Br.jsx)("div", {
                                     className: "DocsControlLabel",
-                                    children: (0, de.jsx)("span", {
+                                    children: (0, Br.jsx)("span", {
                                       children: "Tone"
                                     })
-                                  }), (0, de.jsx)("div", {
+                                  }), (0, Br.jsx)("div", {
                                     className: "DocsVoiceWaveforms",
-                                    children: nf.i.map((ee => (0, de.jsx)("button", {
+                                    children: Es.f.map((rr => (0, Br.jsx)("button", {
                                       type: "button",
-                                      className: Ee()("DocsVariantChip", {
-                                        Active: Me.waveform === ee
+                                      className: Kr()("DocsVariantChip", {
+                                        Active: Lr.waveform === rr
                                       }),
-                                      "aria-pressed": Me.waveform === ee,
+                                      "aria-pressed": Lr.waveform === rr,
                                       onClick: () => {
-                                        Pe({
-                                          waveform: ee
+                                        tr({
+                                          waveform: rr
                                         })
                                       },
-                                      children: ee
-                                    }, ee)))
+                                      children: rr
+                                    }, rr)))
                                   })]
-                                }), (0, de.jsx)(tB, {
+                                }), (0, Br.jsx)(Ls, {
                                   label: "Pitch",
                                   min: 0,
-                                  max: Vf(wf, Jf),
+                                  max: os(ns, Ds),
                                   step: .1,
-                                  value: Vf(wf, Me.pitchHz),
-                                  format: () => `${Me.pitchHz} Hz`,
-                                  onChange: ee => {
-                                    Pe({
-                                      pitchHz: yf(wf, ee)
+                                  value: os(ns, Lr.pitchHz),
+                                  format: () => `${Lr.pitchHz} Hz`,
+                                  onChange: rr => {
+                                    tr({
+                                      pitchHz: Os(ns, rr)
                                     })
                                   }
-                                }), (0, de.jsx)(tB, {
+                                }), (0, Br.jsx)(Ls, {
                                   label: "Time per syllable",
                                   min: 25,
                                   max: 200,
                                   step: 1,
-                                  value: Me.syllableMs,
-                                  format: Lf,
-                                  onChange: ee => {
-                                    Pe({
-                                      syllableMs: ee
+                                  value: Lr.syllableMs,
+                                  format: As,
+                                  onChange: rr => {
+                                    tr({
+                                      syllableMs: rr
                                     })
                                   }
-                                }), (0, de.jsx)(tB, {
+                                }), (0, Br.jsx)(Ls, {
                                   label: "Volume",
                                   min: 0,
                                   max: 2,
                                   step: .05,
-                                  value: Me.volume,
-                                  onChange: ee => {
-                                    Pe({
-                                      volume: ee
+                                  value: Lr.volume,
+                                  onChange: rr => {
+                                    tr({
+                                      volume: rr
                                     })
                                   }
                                 })]
-                              }), (0, de.jsxs)("div", {
+                              }), (0, Br.jsxs)("div", {
                                 className: "DocsVoiceGroup",
-                                children: [(0, de.jsx)("div", {
+                                children: [(0, Br.jsx)("div", {
                                   className: "DocsVoiceGroupTitle",
                                   children: "Each blip"
-                                }), (0, de.jsx)(tB, {
+                                }), (0, Br.jsx)(Ls, {
                                   label: "Length",
                                   min: 10,
                                   max: 300,
                                   step: 1,
-                                  value: Me.durationMs,
-                                  format: Lf,
-                                  onChange: ee => {
-                                    Pe({
-                                      durationMs: ee
+                                  value: Lr.durationMs,
+                                  format: As,
+                                  onChange: rr => {
+                                    tr({
+                                      durationMs: rr
                                     })
                                   }
-                                }), (0, de.jsx)(tB, {
+                                }), (0, Br.jsx)(Ls, {
                                   label: "Fade in",
                                   min: 0,
-                                  max: Be.durationMs,
+                                  max: pr.durationMs,
                                   step: 1,
-                                  value: Be.attackMs,
-                                  format: Lf,
-                                  onChange: ee => {
-                                    Pe({
-                                      attackMs: ee
+                                  value: pr.attackMs,
+                                  format: As,
+                                  onChange: rr => {
+                                    tr({
+                                      attackMs: rr
                                     })
                                   }
-                                }), (0, de.jsx)(tB, {
+                                }), (0, Br.jsx)(Ls, {
                                   label: "Fade out",
                                   min: 0,
-                                  max: Be.durationMs - Be.attackMs,
+                                  max: pr.durationMs - pr.attackMs,
                                   step: 1,
-                                  value: Be.releaseMs,
-                                  format: Lf,
-                                  onChange: ee => {
-                                    Pe({
-                                      releaseMs: ee
+                                  value: pr.releaseMs,
+                                  format: As,
+                                  onChange: rr => {
+                                    tr({
+                                      releaseMs: rr
                                     })
                                   }
-                                }), (0, de.jsx)(tB, {
+                                }), (0, Br.jsx)(Ls, {
                                   label: "Glide",
                                   min: -12,
                                   max: 12,
                                   step: .1,
-                                  value: Me.glideSemitones,
-                                  format: Cf,
-                                  onChange: ee => {
-                                    Pe({
-                                      glideSemitones: ee
+                                  value: Lr.glideSemitones,
+                                  format: ds,
+                                  onChange: rr => {
+                                    tr({
+                                      glideSemitones: rr
                                     })
                                   }
-                                }), (0, de.jsxs)("label", {
+                                }), (0, Br.jsxs)("label", {
                                   className: "DocsVoiceToggle",
-                                  children: [(0, de.jsx)("input", {
+                                  children: [(0, Br.jsx)("input", {
                                     type: "checkbox",
-                                    checked: null !== Me.lowpassHz,
-                                    onChange: ee => {
-                                      Pe({
-                                        lowpassHz: ee.target.checked ? Gf : null
+                                    checked: null !== Lr.lowpassHz,
+                                    onChange: rr => {
+                                      tr({
+                                        lowpassHz: rr.target.checked ? Ps : null
                                       })
                                     }
-                                  }), (0, de.jsx)("span", {
+                                  }), (0, Br.jsx)("span", {
                                     children: "Muffle with a filter"
                                   })]
-                                }), null !== Me.lowpassHz && (0, de.jsx)(tB, {
+                                }), null !== Lr.lowpassHz && (0, Br.jsx)(Ls, {
                                   label: "Filter",
                                   min: 0,
-                                  max: Vf(Xf, lf),
+                                  max: os(Ts, Ws),
                                   step: .1,
-                                  value: Vf(Xf, Me.lowpassHz),
-                                  format: () => `${Me.lowpassHz} Hz`,
-                                  onChange: ee => {
-                                    Pe({
-                                      lowpassHz: yf(Xf, ee)
+                                  value: os(Ts, Lr.lowpassHz),
+                                  format: () => `${Lr.lowpassHz} Hz`,
+                                  onChange: rr => {
+                                    tr({
+                                      lowpassHz: Os(Ts, rr)
                                     })
                                   }
                                 })]
-                              }), (0, de.jsxs)("div", {
+                              }), (0, Br.jsxs)("div", {
                                 className: "DocsVoiceGroup",
-                                children: [(0, de.jsx)("div", {
+                                children: [(0, Br.jsx)("div", {
                                   className: "DocsVoiceGroupTitle",
                                   children: "Intonation"
-                                }), Wf.map((ee => {
+                                }), Is.map((rr => {
                                   let {
-                                    key: Be,
-                                    label: fe,
-                                    max: Ee
-                                  } = ee;
-                                  return (0, de.jsx)(tB, {
-                                    label: fe,
+                                    key: pr,
+                                    label: sr,
+                                    max: Kr
+                                  } = rr;
+                                  return (0, Br.jsx)(Ls, {
+                                    label: sr,
                                     min: 0,
-                                    max: Ee,
+                                    max: Kr,
                                     step: .1,
-                                    value: Me.intonation[Be],
-                                    format: Cf,
-                                    onChange: ee => {
-                                      Pe({
+                                    value: Lr.intonation[pr],
+                                    format: ds,
+                                    onChange: rr => {
+                                      tr({
                                         intonation: {
-                                          ...Me.intonation,
-                                          [Be]: ee
+                                          ...Lr.intonation,
+                                          [pr]: rr
                                         }
                                       })
                                     }
-                                  }, Be)
+                                  }, pr)
                                 }))]
                               })]
                             })
                           }
-                          const Tf = Object.keys(nf.k),
-                            xf = ["Welcome, traveller. The road ahead is long.", "Have you seen my lost sheep anywhere?", "Watch out, the bridge is about to collapse!"];
+                          const Ms = Object.keys(Es.j),
+                            hs = ["Welcome, traveller. The road ahead is long.", "Have you seen my lost sheep anywhere?", "Watch out, the bridge is about to collapse!"];
 
-                          function Hf(ee) {
-                            var Me;
-                            const Pe = JSON.stringify((0, nf.l)(ee));
-                            return null !== (Me = Tf.find((ee => JSON.stringify((0, nf.l)(nf.k[ee])) === Pe))) && void 0 !== Me ? Me : null
+                          function ms(rr) {
+                            var Lr;
+                            const tr = JSON.stringify((0, Es.k)(rr));
+                            return null !== (Lr = Ms.find((rr => JSON.stringify((0, Es.k)(Es.j[rr])) === tr))) && void 0 !== Lr ? Lr : null
                           }
 
-                          function qf(ee) {
-                            let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
-                            if ("object" !== typeof ee || null === ee) return JSON.stringify(ee);
-                            return `{\n${Object.entries(ee).map((ee=>{let[Pe,Be]=ee;return`${Me}    ${Pe}: ${qf(Be,`${Me}    `)},`})).join("\n")}\n${Me}}`
+                          function Gs(rr) {
+                            let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
+                            if ("object" !== typeof rr || null === rr) return JSON.stringify(rr);
+                            return `{\n${Object.entries(rr).map((rr=>{let[tr,pr]=rr;return`${Lr}    ${tr}: ${Gs(pr,`${Lr}    `)},`})).join("\n")}\n${Lr}}`
                           }
 
-                          function zf(ee, Me, Pe) {
-                            const Be = Hf(ee),
-                              fe = [`    line: ${JSON.stringify(Me)},`];
-                            return Pe && fe.push(`    speakerName: ${JSON.stringify(Pe)},`), fe.push("    voice,"), `const voice = ${Be?JSON.stringify(Be):qf((0,nf.l)(ee))}\n\napi.setClientOption(playerId, "dialogue", {\n${fe.join("\n")}\n})`
+                          function Qs(rr, Lr, tr) {
+                            const pr = ms(rr),
+                              sr = [`    line: ${JSON.stringify(Lr)},`];
+                            return tr && sr.push(`    speakerName: ${JSON.stringify(tr)},`), sr.push("    voice,"), `const voice = ${pr?JSON.stringify(pr):Gs((0,Es.k)(rr))}\n\napi.setClientOption(playerId, "dialogue", {\n${sr.join("\n")}\n})`
                           }
-                          const pf = 400,
-                            jf = 90;
-                          let sf = null;
+                          const Vs = 400,
+                            zs = 90;
+                          let Us = null;
 
-                          function hf(ee, Me, Pe) {
-                            return sf ??= new AudioContext, sf.resume(), (0, of.b)(sf, sf.destination, ee, Me, Pe, (() => {}))
+                          function rK(rr, Lr, tr) {
+                            return Us ??= new AudioContext, Us.resume(), (0, is.e)(Us, Us.destination, rr, Lr, tr, (() => {}))
                           }
 
-                          function tf() {
-                            const [ee, Me] = (0, Be.useState)(nf.k.regular), [Pe, fe] = (0, Be.useState)(xf[0]), [Ne, Qe] = (0, Be.useState)("Innkeeper"), [Fe, ge] = (0, Be.useState)(0), Ue = UB((ee => ee.volume)), Ke = (0, Be.useRef)(null), ke = (0, Be.useRef)(0), ie = (0, Be.useRef)(0), me = () => {
-                              var ee;
-                              null === (ee = Ke.current) || void 0 === ee || ee.call(Ke), Ke.current = null
+                          function LK() {
+                            const [rr, Lr] = (0, pr.useState)(Es.j.regular), [tr, sr] = (0, pr.useState)(hs[0]), [Cr, br] = (0, pr.useState)("Innkeeper"), [kr, Sr] = (0, pr.useState)(0), Rr = Np((rr => rr.volume)), Nr = (0, pr.useRef)(null), yr = (0, pr.useRef)(0), qr = (0, pr.useRef)(0), ar = () => {
+                              var rr;
+                              null === (rr = Nr.current) || void 0 === rr || rr.call(Nr), Nr.current = null
                             };
-                            (0, Be.useEffect)((() => () => {
-                              var ee;
-                              null === (ee = Ke.current) || void 0 === ee || ee.call(Ke), window.clearTimeout(ke.current)
+                            (0, pr.useEffect)((() => () => {
+                              var rr;
+                              null === (rr = Nr.current) || void 0 === rr || rr.call(Nr), window.clearTimeout(yr.current)
                             }), []);
-                            const Re = (0, Be.useMemo)((() => ({
-                                line: Pe,
-                                speakerName: Ne || void 0,
-                                voice: ee
-                              })), [Pe, Ne, ee]),
-                              ue = (0, Be.useRef)(Re);
-                            ue.current = Re;
-                            const Se = Hf(ee),
-                              re = ee => {
-                                window.clearTimeout(ke.current), me();
+                            const Zr = (0, pr.useMemo)((() => ({
+                                line: tr,
+                                speakerName: Cr || void 0,
+                                voice: rr
+                              })), [tr, Cr, rr]),
+                              vr = (0, pr.useRef)(Zr);
+                            vr.current = Zr;
+                            const xr = ms(rr),
+                              jr = rr => {
+                                window.clearTimeout(yr.current), ar();
                                 const {
-                                  plan: Me,
-                                  synth: Pe
-                                } = (0, af.e)(ee);
-                                Pe && (Ke.current = hf(Pe, Me.blips, Ue)), ge((ee => ee + 1))
+                                  plan: Lr,
+                                  synth: tr
+                                } = (0, Fs.g)(rr);
+                                tr && (Nr.current = rK(tr, Lr.blips, Rr)), Sr((rr => rr + 1))
                               },
-                              Ie = zf(ee, Pe, Ne);
-                            return (0, de.jsxs)("section", {
+                              gr = Qs(rr, tr, Cr);
+                            return (0, Br.jsxs)("section", {
                               className: "DocsPlayground DocsVoicePlayground",
                               "aria-label": "Voice playground",
-                              children: [(0, de.jsxs)("header", {
+                              children: [(0, Br.jsxs)("header", {
                                 className: "DocsPlaygroundHeader",
-                                children: [(0, de.jsxs)("div", {
-                                  children: [(0, de.jsx)("div", {
+                                children: [(0, Br.jsxs)("div", {
+                                  children: [(0, Br.jsx)("div", {
                                     className: "DocsPlaygroundTitle",
                                     children: "Try it: voices"
-                                  }), (0, de.jsx)("div", {
+                                  }), (0, Br.jsx)("div", {
                                     className: "DocsPlaygroundHint",
                                     children: "Start from a preset and change it to suit your character. The line replays as you go."
                                   })]
-                                }), (0, de.jsx)(Ze, {
-                                  text: Ie,
+                                }), (0, Br.jsx)(wr, {
+                                  text: gr,
                                   label: "Copy code"
                                 })]
-                              }), (0, de.jsxs)("div", {
+                              }), (0, Br.jsxs)("div", {
                                 className: "DocsPlaygroundPresets",
-                                children: [Tf.map((ee => (0, de.jsx)("button", {
+                                children: [Ms.map((rr => (0, Br.jsx)("button", {
                                   type: "button",
-                                  className: Ee()("DocsVariantChip", {
-                                    Active: Se === ee
+                                  className: Kr()("DocsVariantChip", {
+                                    Active: xr === rr
                                   }),
-                                  "aria-pressed": Se === ee,
+                                  "aria-pressed": xr === rr,
                                   onClick: () => {
-                                    (ee => {
-                                      const Pe = nf.k[ee];
-                                      Me(Pe), re({
-                                        ...Re,
-                                        voice: Pe
+                                    (rr => {
+                                      const tr = Es.j[rr];
+                                      Lr(tr), jr({
+                                        ...Zr,
+                                        voice: tr
                                       })
-                                    })(ee)
+                                    })(rr)
                                   },
-                                  children: ee
-                                }, ee))), !Se && (0, de.jsx)("span", {
+                                  children: rr
+                                }, rr))), !xr && (0, Br.jsx)("span", {
                                   className: "DocsVariantChip Active DocsVoiceCustomChip",
                                   children: "custom"
                                 })]
-                              }), (0, de.jsxs)("div", {
+                              }), (0, Br.jsxs)("div", {
                                 className: "DocsVoiceBody",
-                                children: [(0, de.jsxs)("div", {
+                                children: [(0, Br.jsxs)("div", {
                                   className: "DocsVoiceScene",
-                                  children: [(0, de.jsx)("div", {
+                                  children: [(0, Br.jsx)("div", {
                                     className: "DocsVoiceStage",
-                                    children: (0, de.jsx)(Af.b, {
-                                      display: Re
-                                    }, Fe)
-                                  }), (0, de.jsxs)("form", {
+                                    children: (0, Br.jsx)(Ys.d, {
+                                      display: Zr
+                                    }, kr)
+                                  }), (0, Br.jsxs)("form", {
                                     className: "DocsVoiceLineRow",
-                                    onSubmit: ee => {
-                                      ee.preventDefault(), re(Re)
+                                    onSubmit: rr => {
+                                      rr.preventDefault(), jr(Zr)
                                     },
-                                    children: [(0, de.jsx)("input", {
-                                      value: Pe,
+                                    children: [(0, Br.jsx)("input", {
+                                      value: tr,
                                       "aria-label": "Line",
                                       placeholder: "Type a line to hear it",
-                                      onChange: ee => {
-                                        fe(ee.target.value)
+                                      onChange: rr => {
+                                        sr(rr.target.value)
                                       }
-                                    }), (0, de.jsxs)("button", {
+                                    }), (0, Br.jsxs)("button", {
                                       type: "submit",
                                       className: "DocsVoiceSpeakButton",
-                                      children: [(0, de.jsx)(Oe, {
+                                      children: [(0, Br.jsx)(er, {
                                         name: "play"
-                                      }), (0, de.jsx)("span", {
+                                      }), (0, Br.jsx)("span", {
                                         children: "Speak"
                                       })]
                                     })]
-                                  }), (0, de.jsx)("div", {
+                                  }), (0, Br.jsx)("div", {
                                     className: "DocsVoiceSamples",
-                                    children: xf.map((ee => (0, de.jsx)("button", {
+                                    children: hs.map((rr => (0, Br.jsx)("button", {
                                       type: "button",
-                                      className: Ee()("DocsVariantChip", {
-                                        Active: Pe === ee
+                                      className: Kr()("DocsVariantChip", {
+                                        Active: tr === rr
                                       }),
                                       onClick: () => {
-                                        var Me;
-                                        fe(Me = ee), re({
-                                          ...Re,
-                                          line: Me
+                                        var Lr;
+                                        sr(Lr = rr), jr({
+                                          ...Zr,
+                                          line: Lr
                                         })
                                       },
-                                      children: ee
-                                    }, ee)))
-                                  }), (0, de.jsxs)("label", {
+                                      children: rr
+                                    }, rr)))
+                                  }), (0, Br.jsxs)("label", {
                                     className: "DocsVoiceSpeaker",
-                                    children: [(0, de.jsx)("span", {
+                                    children: [(0, Br.jsx)("span", {
                                       children: "Speaker"
-                                    }), (0, de.jsx)("input", {
-                                      value: Ne,
+                                    }), (0, Br.jsx)("input", {
+                                      value: Cr,
                                       placeholder: "No name",
-                                      onChange: ee => {
-                                        Qe(ee.target.value)
+                                      onChange: rr => {
+                                        br(rr.target.value)
                                       }
                                     })]
                                   })]
-                                }), (0, de.jsx)(Yf, {
-                                  synth: ee,
-                                  onChange: Pe => {
-                                    const Be = {
-                                      ...ee,
-                                      ...Pe
+                                }), (0, Br.jsx)(Xs, {
+                                  synth: rr,
+                                  onChange: tr => {
+                                    const pr = {
+                                      ...rr,
+                                      ...tr
                                     };
-                                    Me(Be);
-                                    const fe = {
-                                        ...Re,
-                                        voice: Be
+                                    Lr(pr);
+                                    const sr = {
+                                        ...Zr,
+                                        voice: pr
                                       },
-                                      Ee = performance.now();
-                                    if (Ee - ie.current >= jf) {
-                                      ie.current = Ee, me();
-                                      const ee = (0, af.e)(fe).plan.blips[0];
-                                      ee && (Ke.current = hf((0, nf.l)(Be), [{
-                                        ...ee,
+                                      Kr = performance.now();
+                                    if (Kr - qr.current >= zs) {
+                                      qr.current = Kr, ar();
+                                      const rr = (0, Fs.g)(sr).plan.blips[0];
+                                      rr && (Nr.current = rK((0, Es.k)(pr), [{
+                                        ...rr,
                                         atMs: 0
-                                      }], Ue))
+                                      }], Rr))
                                     }
-                                    window.clearTimeout(ke.current), ke.current = window.setTimeout((() => {
-                                      re(ue.current)
-                                    }), pf)
+                                    window.clearTimeout(yr.current), yr.current = window.setTimeout((() => {
+                                      jr(vr.current)
+                                    }), Vs)
                                   }
                                 })]
-                              }), (0, de.jsx)(De, {
-                                code: Ie,
+                              }), (0, Br.jsx)(cr, {
+                                code: gr,
                                 lang: "ts"
                               })]
                             })
                           }
-                          var eE = Pe(6027);
-                          const ME = /(`{1,2})\s*(.+?)\s*\1(?!`)/g,
-                            PE = String.raw`(?:async\s+)?(?:function\b|\(|[A-Za-z_$][\w$]*\s*=>)`,
-                            BE = [
-                              [new RegExp(String.raw`([A-Za-z_$][\w$]*)\s*(?:=(?![=>])|:)\s*${PE}`, "g"), eE.i],
+                          var tK = tr(6148);
+                          const pK = /(`{1,2})\s*(.+?)\s*\1(?!`)/g,
+                            sK = String.raw`(?:async\s+)?(?:function\b|\(|[A-Za-z_$][\w$]*\s*=>)`,
+                            KK = [
+                              [new RegExp(String.raw`([A-Za-z_$][\w$]*)\s*(?:=(?![=>])|:)\s*${sK}`, "g"), tK.o],
                               [/\bfunction\s+([A-Za-z_$][\w$]*)\s*\(/g],
-                              [/([A-Za-z_$][\w$]*)\s*\([^()]*\)\s*\{/g, eE.i]
+                              [/([A-Za-z_$][\w$]*)\s*\([^()]*\)\s*\{/g, tK.o]
                             ];
 
-                          function fE(ee) {
-                            return `${ee.pageId}#${ee.anchor}`
+                          function CK(rr) {
+                            return `${rr.pageId}#${rr.anchor}`
                           }
-                          let EE, NE, QE;
+                          let bK, kK, SK;
 
-                          function FE(ee) {
-                            const Me = (0, be.g)(ee),
-                              Pe = new Set;
-                            for (const [, , Be] of Me.matchAll(be.b)) {
-                              const ee = Be.startsWith("#") ? Te(Be) : null,
-                                Me = ee ? fE({
-                                  pageId: ee.page.id,
-                                  anchor: ee.anchor
+                          function RK(rr) {
+                            const Lr = (0, lr.j)(rr),
+                              tr = new Set;
+                            for (const [, , pr] of Lr.matchAll(lr.c)) {
+                              const rr = pr.startsWith("#") ? dr(pr) : null,
+                                Lr = rr ? CK({
+                                  pageId: rr.page.id,
+                                  anchor: rr.anchor
                                 }) : null;
-                              null !== Me && (EE || (EE = new Set(Ve.flatMap((ee => ae(ee.layout) ? We(ee).sections.map((Me => fE({
-                                pageId: ee.id,
-                                anchor: Me.heading.anchor
-                              }))) : [])))), EE).has(Me) && Pe.add(Me)
+                              null !== Lr && (bK || (bK = new Set(Jr.flatMap((rr => Er(rr.layout) ? Or(rr).sections.map((Lr => CK({
+                                pageId: rr.id,
+                                anchor: Lr.heading.anchor
+                              }))) : [])))), bK).has(Lr) && tr.add(Lr)
                             }
-                            for (const [, , Be] of Me.matchAll(ME)) {
-                              const ee = kM(Be);
-                              ee && Pe.add(fE(ee))
+                            for (const [, , pr] of Lr.matchAll(pK)) {
+                              const rr = yL(pr);
+                              rr && tr.add(CK(rr))
                             }
-                            return Pe
+                            return tr
                           }
 
-                          function gE(ee, Me) {
-                            const Pe = new Set,
-                              Be = function(ee) {
-                                return ee.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\/\/.*$/gm, "").replace(/"(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)*'/g, '""')
-                              }(ee);
-                            for (const [, fe] of Be.matchAll(/\bapi\.([A-Za-z_$][\w$]*)/g)) Pe.add(fe);
-                            for (const [fe, Ee] of BE)
-                              for (const [, ee] of(0, eE.c)(Be, fe, Ee)) Me.has(ee) && Pe.add(ee);
-                            return Pe
+                          function NK(rr, Lr) {
+                            const tr = new Set,
+                              pr = function(rr) {
+                                return rr.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\/\/.*$/gm, "").replace(/"(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)*'/g, '""')
+                              }(rr);
+                            for (const [, sr] of pr.matchAll(/\bapi\.([A-Za-z_$][\w$]*)/g)) tr.add(sr);
+                            for (const [sr, Kr] of KK)
+                              for (const [, rr] of(0, tK.e)(pr, sr, Kr)) Lr.has(rr) && tr.add(rr);
+                            return tr
                           }
 
-                          function UE(ee, Me, Pe, Be) {
-                            const fe = ee.get(Me);
-                            fe ? !Be && fe.some((ee => ee.pageId === Pe.pageId)) || fe.push(Pe) : ee.set(Me, [Pe])
+                          function yK(rr, Lr, tr, pr) {
+                            const sr = rr.get(Lr);
+                            sr ? !pr && sr.some((rr => rr.pageId === tr.pageId)) || sr.push(tr) : rr.set(Lr, [tr])
                           }
-                          const KE = /^[A-Za-z_$][\w$]*$/;
+                          const qK = /^[A-Za-z_$][\w$]*$/;
 
-                          function kE(ee) {
-                            return KE.test(ee.name) ? ee.name : "options"
-                          }
-
-                          function iE(ee, Me) {
-                            const Pe = ee.params.map(kE).join(", ");
-                            return Me ? `${ee.name} = (${Pe}) => {\n\t\n}` : `api.${ee.name}(${Pe})`
+                          function BK(rr) {
+                            return qK.test(rr.name) ? rr.name : "options"
                           }
 
-                          function dE(ee) {
+                          function aK(rr, Lr) {
+                            const tr = rr.params.map(BK).join(", ");
+                            return Lr ? `${rr.name} = (${tr}) => {\n\t\n}` : `api.${rr.name}(${tr})`
+                          }
+
+                          function eK(rr) {
                             let {
-                              method: Me,
-                              isCallback: Pe
-                            } = ee;
-                            return (0, de.jsxs)("div", {
+                              method: Lr,
+                              isCallback: tr
+                            } = rr;
+                            return (0, Br.jsxs)("div", {
                               className: "DocsSignature",
-                              children: [(0, de.jsxs)("span", {
+                              children: [(0, Br.jsxs)("span", {
                                 className: "DocsSignatureCode",
-                                children: [Pe ? (0, de.jsxs)(de.Fragment, {
-                                  children: [(0, de.jsx)("span", {
+                                children: [tr ? (0, Br.jsxs)(Br.Fragment, {
+                                  children: [(0, Br.jsx)("span", {
                                     className: "DocsSignatureName",
-                                    children: Me.name
-                                  }), (0, de.jsx)("span", {
+                                    children: Lr.name
+                                  }), (0, Br.jsx)("span", {
                                     className: "DocsTypePunctuation",
                                     children: " = ("
                                   })]
-                                }) : (0, de.jsxs)(de.Fragment, {
-                                  children: [(0, de.jsx)("span", {
+                                }) : (0, Br.jsxs)(Br.Fragment, {
+                                  children: [(0, Br.jsx)("span", {
                                     className: "DocsSignatureObject",
                                     children: "api."
-                                  }), (0, de.jsx)("span", {
+                                  }), (0, Br.jsx)("span", {
                                     className: "DocsSignatureName",
-                                    children: Me.name
-                                  }), (0, de.jsx)("span", {
+                                    children: Lr.name
+                                  }), (0, Br.jsx)("span", {
                                     className: "DocsTypePunctuation",
                                     children: "("
                                   })]
-                                }), Me.params.map(((ee, Pe) => (0, de.jsxs)(Be.Fragment, {
-                                  children: [Pe > 0 && (0, de.jsx)("span", {
+                                }), Lr.params.map(((rr, tr) => (0, Br.jsxs)(pr.Fragment, {
+                                  children: [tr > 0 && (0, Br.jsx)("span", {
                                     className: "DocsTypePunctuation",
                                     children: ", "
-                                  }), (0, de.jsx)("a", {
+                                  }), (0, Br.jsx)("a", {
                                     className: "DocsSignatureParam",
-                                    href: `#${Me.name}-${kE(ee)}`,
-                                    children: ee.name
+                                    href: `#${Lr.name}-${BK(rr)}`,
+                                    children: rr.name
                                   })]
-                                }, ee.name))), (0, de.jsx)("span", {
+                                }, rr.name))), (0, Br.jsx)("span", {
                                   className: "DocsTypePunctuation",
-                                  children: Pe ? ") => " : ")"
-                                }), Pe && !Me.returns && (0, de.jsx)("span", {
+                                  children: tr ? ") => " : ")"
+                                }), tr && !Lr.returns && (0, Br.jsx)("span", {
                                   className: "DocsTypeKeyword",
                                   children: "void"
                                 })]
-                              }), Me.returns && Me.returns.type && (0, de.jsxs)("span", {
+                              }), Lr.returns && Lr.returns.type && (0, Br.jsxs)("span", {
                                 className: "DocsSignatureReturns",
-                                children: [!Pe && (0, de.jsx)("span", {
+                                children: [!tr && (0, Br.jsx)("span", {
                                   className: "DocsSignatureArrow",
                                   children: "\u2192"
-                                }), (0, de.jsx)(nM, {
-                                  type: Me.returns.type
+                                }), (0, Br.jsx)(uL, {
+                                  type: Lr.returns.type
                                 })]
                               })]
                             })
                           }
 
-                          function mE(ee) {
+                          function ZK(rr) {
                             let {
-                              title: Me,
-                              references: Pe
-                            } = ee;
-                            const fe = (0, Be.useContext)(dM);
-                            return (0, de.jsxs)("div", {
+                              title: Lr,
+                              references: tr
+                            } = rr;
+                            const sr = (0, pr.useContext)(BL);
+                            return (0, Br.jsxs)("div", {
                               className: "DocsCardReferences",
-                              children: [(0, de.jsx)("span", {
+                              children: [(0, Br.jsx)("span", {
                                 className: "DocsCardReferencesTitle",
-                                children: Me
-                              }), Pe.map((ee => (0, de.jsx)(Ne.d, {
-                                to: He(fe, Le(ee.pageId), ee.anchor),
-                                children: ee.label
-                              }, `${ee.pageId}#${ee.anchor}`)))]
+                                children: Lr
+                              }), tr.map((rr => (0, Br.jsx)(Cr.c, {
+                                to: Xr(sr, Pr(rr.pageId), rr.anchor),
+                                children: rr.label
+                              }, `${rr.pageId}#${rr.anchor}`)))]
                             })
                           }
 
-                          function OE(ee) {
-                            var Me, Pe;
+                          function vK(rr) {
+                            var Lr, tr;
                             let {
-                              pageId: Be,
-                              anchor: fe
-                            } = ee;
-                            const Ee = fE({
-                                pageId: Be,
-                                anchor: fe
+                              pageId: pr,
+                              anchor: sr
+                            } = rr;
+                            const Kr = CK({
+                                pageId: pr,
+                                anchor: sr
                               }),
-                              Ne = null !== (Me = function() {
-                                if (!QE) {
-                                  QE = new Map;
-                                  const Be = new Set(Ve.filter((ee => "callbacks" === ee.layout)).flatMap((ee => We(ee).sections.map((ee => ee.heading.text)))));
-                                  for (const fe of Ve)
-                                    if ("article" === fe.layout || "snippets" === fe.layout)
-                                      for (const Ee of (0, be.t)(We(fe)))
+                              Cr = null !== (Lr = function() {
+                                if (!SK) {
+                                  SK = new Map;
+                                  const pr = new Set(Jr.filter((rr => "callbacks" === rr.layout)).flatMap((rr => Or(rr).sections.map((rr => rr.heading.text)))));
+                                  for (const sr of Jr)
+                                    if ("article" === sr.layout || "snippets" === sr.layout)
+                                      for (const Kr of (0, lr.w)(Or(sr)))
                                         for (const {
-                                            code: Ne
+                                            code: Cr
                                           }
-                                          of(0, be.j)(Ee.blocks))
-                                          for (const Qe of gE(Ne, Be)) {
-                                            const Be = KM().get(Qe);
-                                            if (Be) {
-                                              var ee, Me, Pe;
-                                              const Ne = {
-                                                pageId: fe.id,
-                                                anchor: null !== (ee = null === (Me = Ee.heading) || void 0 === Me ? void 0 : Me.anchor) && void 0 !== ee ? ee : "",
-                                                label: null !== (Pe = fe.navTitle) && void 0 !== Pe ? Pe : fe.title
+                                          of(0, lr.m)(Kr.blocks))
+                                          for (const br of NK(Cr, pr)) {
+                                            const pr = NL().get(br);
+                                            if (pr) {
+                                              var rr, Lr, tr;
+                                              const Cr = {
+                                                pageId: sr.id,
+                                                anchor: null !== (rr = null === (Lr = Kr.heading) || void 0 === Lr ? void 0 : Lr.anchor) && void 0 !== rr ? rr : "",
+                                                label: null !== (tr = sr.navTitle) && void 0 !== tr ? tr : sr.title
                                               };
-                                              UE(QE, fE(Be), Ne, !1)
+                                              yK(SK, CK(pr), Cr, !1)
                                             }
                                           }
                                 }
-                                return QE
-                              }().get(Ee)) && void 0 !== Me ? Me : [],
-                              Qe = null !== (Pe = function() {
-                                if (!NE) {
-                                  NE = new Map;
-                                  const ee = Le("changelog");
-                                  for (const Me of We(ee).sections) {
-                                    const Pe = new Set(Me.blocks.flatMap((ee => [...FE(ee)])));
-                                    for (const Be of Pe) {
-                                      const Pe = {
-                                        pageId: ee.id,
-                                        anchor: Me.heading.anchor,
-                                        label: Me.heading.text
+                                return SK
+                              }().get(Kr)) && void 0 !== Lr ? Lr : [],
+                              br = null !== (tr = function() {
+                                if (!kK) {
+                                  kK = new Map;
+                                  const rr = Pr("changelog");
+                                  for (const Lr of Or(rr).sections) {
+                                    const tr = new Set(Lr.blocks.flatMap((rr => [...RK(rr)])));
+                                    for (const pr of tr) {
+                                      const tr = {
+                                        pageId: rr.id,
+                                        anchor: Lr.heading.anchor,
+                                        label: Lr.heading.text
                                       };
-                                      UE(NE, Be, Pe, !0)
+                                      yK(kK, pr, tr, !0)
                                     }
                                   }
                                 }
-                                return NE
-                              }().get(Ee)) && void 0 !== Pe ? Pe : [];
-                            return 0 === Ne.length && 0 === Qe.length ? null : (0, de.jsxs)("footer", {
+                                return kK
+                              }().get(Kr)) && void 0 !== tr ? tr : [];
+                            return 0 === Cr.length && 0 === br.length ? null : (0, Br.jsxs)("footer", {
                               className: "DocsCardFooter",
-                              children: [Ne.length > 0 && (0, de.jsx)(mE, {
+                              children: [Cr.length > 0 && (0, Br.jsx)(ZK, {
                                 title: "Used in",
-                                references: Ne
-                              }), Qe.length > 0 && (0, de.jsx)(mE, {
+                                references: Cr
+                              }), br.length > 0 && (0, Br.jsx)(ZK, {
                                 title: "Changelog",
-                                references: Qe
+                                references: br
                               })]
                             })
                           }
 
-                          function RE(ee) {
+                          function wK(rr) {
                             let {
-                              method: Me,
-                              pageId: Pe,
-                              anchor: Be,
-                              isCallback: fe
-                            } = ee;
-                            const Ee = fe ? void 0 : QM().get(Me.name),
-                              Ne = Me.description.length > 0 || null === Ee || void 0 === Ee || !Ee.description ? Me.description : (0, be.x)(Ee.description);
-                            return (0, de.jsxs)("article", {
+                              method: Lr,
+                              pageId: tr,
+                              anchor: pr,
+                              isCallback: sr
+                            } = rr;
+                            const Kr = sr ? void 0 : bL().get(Lr.name),
+                              Cr = Lr.description.length > 0 || null === Kr || void 0 === Kr || !Kr.description ? Lr.description : (0, lr.C)(Kr.description);
+                            return (0, Br.jsxs)("article", {
                               className: "DocsCard DocsMethodCard",
-                              children: [(0, de.jsxs)("header", {
+                              children: [(0, Br.jsxs)("header", {
                                 className: "DocsCardHeader",
-                                children: [(0, de.jsx)(gP, {
+                                children: [(0, Br.jsx)(St, {
                                   level: 2,
-                                  text: Me.name,
-                                  anchor: Be,
+                                  text: Lr.name,
+                                  anchor: pr,
                                   className: "DocsCardTitle"
-                                }), (0, de.jsx)(Ze, {
-                                  text: iE(Me, fe),
-                                  label: fe ? "Copy handler" : "Copy call",
+                                }), (0, Br.jsx)(wr, {
+                                  text: aK(Lr, sr),
+                                  label: sr ? "Copy handler" : "Copy call",
                                   className: "DocsCardCopy"
                                 })]
-                              }), (0, de.jsx)(dE, {
-                                method: Me,
-                                isCallback: fe
-                              }), Ee && null !== Ee.deprecation && (0, de.jsxs)("aside", {
+                              }), (0, Br.jsx)(eK, {
+                                method: Lr,
+                                isCallback: sr
+                              }), Kr && null !== Kr.deprecation && (0, Br.jsxs)("aside", {
                                 className: "DocsCallout warning DocsDeprecation",
-                                children: [(0, de.jsx)("strong", {
+                                children: [(0, Br.jsx)("strong", {
                                   children: "Deprecated"
-                                }), Ee.deprecation && (0, de.jsxs)(de.Fragment, {
-                                  children: [": ", (0, de.jsx)(DM, {
-                                    text: (Qe = Ee.deprecation, (0, eE.q)(Qe, /[a-z][\w$]*[A-Z][\w$]*\b/g, (0, eE.e)("`\\w"), (ee => {
-                                      let [Me] = ee;
-                                      return KM().has(Me) ? `\`${Me}\`` : Me
+                                }), Kr.deprecation && (0, Br.jsxs)(Br.Fragment, {
+                                  children: [": ", (0, Br.jsx)(cL, {
+                                    text: (br = Kr.deprecation, (0, tK.x)(br, /[a-z][\w$]*[A-Z][\w$]*\b/g, (0, tK.l)("`\\w"), (rr => {
+                                      let [Lr] = rr;
+                                      return NL().has(Lr) ? `\`${Lr}\`` : Lr
                                     })))
                                   })]
                                 })]
-                              }), Ne.length > 0 && (0, de.jsx)("div", {
+                              }), Cr.length > 0 && (0, Br.jsx)("div", {
                                 className: "DocsProse DocsCardBody",
-                                children: (0, de.jsx)(iP, {
-                                  blocks: Ne
+                                children: (0, Br.jsx)(qt, {
+                                  blocks: Cr
                                 })
-                              }), Me.params.length > 0 && (0, de.jsxs)("section", {
+                              }), Lr.params.length > 0 && (0, Br.jsxs)("section", {
                                 className: "DocsCardPart",
-                                children: [(0, de.jsx)("h3", {
+                                children: [(0, Br.jsx)("h3", {
                                   className: "DocsCardPartTitle",
                                   children: "Parameters"
-                                }), (0, de.jsx)("dl", {
+                                }), (0, Br.jsx)("dl", {
                                   className: "DocsParamList",
-                                  children: Me.params.map((ee => (0, de.jsxs)("div", {
-                                    id: `${Me.name}-${kE(ee)}`,
+                                  children: Lr.params.map((rr => (0, Br.jsxs)("div", {
+                                    id: `${Lr.name}-${BK(rr)}`,
                                     className: "DocsParam",
-                                    children: [(0, de.jsxs)("dt", {
-                                      children: [(0, de.jsx)("code", {
+                                    children: [(0, Br.jsxs)("dt", {
+                                      children: [(0, Br.jsx)("code", {
                                         className: "DocsParamName",
-                                        children: ee.name
-                                      }), (0, de.jsx)(nM, {
-                                        type: ee.type
+                                        children: rr.name
+                                      }), (0, Br.jsx)(uL, {
+                                        type: rr.type
                                       })]
-                                    }), ee.description && (0, de.jsx)("dd", {
-                                      children: (0, de.jsx)(DM, {
-                                        text: ee.description
+                                    }), rr.description && (0, Br.jsx)("dd", {
+                                      children: (0, Br.jsx)(cL, {
+                                        text: rr.description
                                       })
                                     })]
-                                  }, ee.name)))
+                                  }, rr.name)))
                                 })]
-                              }), Me.returns && (Me.returns.type || Me.returns.description.length > 0) && (0, de.jsxs)("section", {
+                              }), Lr.returns && (Lr.returns.type || Lr.returns.description.length > 0) && (0, Br.jsxs)("section", {
                                 className: "DocsCardPart",
-                                children: [(0, de.jsx)("h3", {
+                                children: [(0, Br.jsx)("h3", {
                                   className: "DocsCardPartTitle",
                                   children: "Returns"
-                                }), (0, de.jsxs)("div", {
+                                }), (0, Br.jsxs)("div", {
                                   className: "DocsReturns",
-                                  children: [Me.returns.type && (0, de.jsx)(nM, {
-                                    type: Me.returns.type
-                                  }), Me.returns.description.length > 0 && (0, de.jsx)("div", {
+                                  children: [Lr.returns.type && (0, Br.jsx)(uL, {
+                                    type: Lr.returns.type
+                                  }), Lr.returns.description.length > 0 && (0, Br.jsx)("div", {
                                     className: "DocsProse",
-                                    children: (0, de.jsx)(iP, {
-                                      blocks: Me.returns.description
+                                    children: (0, Br.jsx)(qt, {
+                                      blocks: Lr.returns.description
                                     })
                                   })]
                                 })]
-                              }), (0, de.jsx)(OE, {
-                                pageId: Pe,
-                                anchor: Be
+                              }), (0, Br.jsx)(vK, {
+                                pageId: tr,
+                                anchor: pr
                               })]
                             });
-                            var Qe
+                            var br
                           }
 
-                          function uE(ee) {
-                            var Me;
-                            return null !== ee.defaultValue && "undefined" !== ee.defaultValue ? ee.defaultValue : null !== (Me = ee.example) && void 0 !== Me ? Me : "value"
+                          function xK(rr) {
+                            var Lr;
+                            return null !== rr.defaultValue && "undefined" !== rr.defaultValue ? rr.defaultValue : null !== (Lr = rr.example) && void 0 !== Lr ? Lr : "value"
                           }
 
-                          function ZE(ee) {
+                          function jK(rr) {
                             let {
-                              setting: Me,
-                              pageId: Pe,
-                              anchor: Be,
-                              setterSnippet: fe
-                            } = ee;
-                            const Ee = null === Me.defaultValue ? null : uM(Me.defaultValue);
-                            return (0, de.jsxs)("article", {
+                              setting: Lr,
+                              pageId: tr,
+                              anchor: pr,
+                              setterSnippet: sr
+                            } = rr;
+                            const Kr = null === Lr.defaultValue ? null : vL(Lr.defaultValue);
+                            return (0, Br.jsxs)("article", {
                               className: "DocsCard DocsSettingCard",
-                              children: [(0, de.jsxs)("header", {
+                              children: [(0, Br.jsxs)("header", {
                                 className: "DocsCardHeader",
-                                children: [(0, de.jsx)(gP, {
+                                children: [(0, Br.jsx)(St, {
                                   level: 2,
-                                  text: Me.name,
-                                  anchor: Be,
+                                  text: Lr.name,
+                                  anchor: pr,
                                   className: "DocsCardTitle"
-                                }), (0, de.jsx)(Ze, {
-                                  text: fe(Me.name, uE(Me)),
+                                }), (0, Br.jsx)(wr, {
+                                  text: sr(Lr.name, xK(Lr)),
                                   label: "Copy setter",
                                   className: "DocsCardCopy"
                                 })]
-                              }), (0, de.jsxs)("dl", {
+                              }), (0, Br.jsxs)("dl", {
                                 className: "DocsSettingFacts",
-                                children: [(0, de.jsxs)("div", {
-                                  children: [(0, de.jsx)("dt", {
+                                children: [(0, Br.jsxs)("div", {
+                                  children: [(0, Br.jsx)("dt", {
                                     children: "Type"
-                                  }), (0, de.jsx)("dd", {
-                                    children: (0, de.jsx)(nM, {
-                                      type: Me.type
+                                  }), (0, Br.jsx)("dd", {
+                                    children: (0, Br.jsx)(uL, {
+                                      type: Lr.type
                                     })
                                   })]
-                                }), null !== Me.defaultValue && (0, de.jsxs)("div", {
-                                  children: [(0, de.jsx)("dt", {
+                                }), null !== Lr.defaultValue && (0, Br.jsxs)("div", {
+                                  children: [(0, Br.jsx)("dt", {
                                     children: "Default"
-                                  }), (0, de.jsx)("dd", {
-                                    children: (0, de.jsxs)("code", {
+                                  }), (0, Br.jsx)("dd", {
+                                    children: (0, Br.jsxs)("code", {
                                       className: "DocsInlineCode DocsDefaultValue",
-                                      children: [Ee && (0, de.jsx)(ZM, {
-                                        colour: Ee
-                                      }), Me.defaultValue]
+                                      children: [Kr && (0, Br.jsx)(wL, {
+                                        colour: Kr
+                                      }), Lr.defaultValue]
                                     })
                                   })]
-                                }), null !== Me.example && (0, de.jsxs)("div", {
-                                  children: [(0, de.jsx)("dt", {
+                                }), null !== Lr.example && (0, Br.jsxs)("div", {
+                                  children: [(0, Br.jsx)("dt", {
                                     children: "Example"
-                                  }), (0, de.jsx)("dd", {
-                                    children: (0, de.jsx)("code", {
+                                  }), (0, Br.jsx)("dd", {
+                                    children: (0, Br.jsx)("code", {
                                       className: "DocsInlineCode",
-                                      children: Me.example
+                                      children: Lr.example
                                     })
                                   })]
                                 })]
-                              }), Me.description.length > 0 && (0, de.jsx)("div", {
+                              }), Lr.description.length > 0 && (0, Br.jsx)("div", {
                                 className: "DocsProse DocsCardBody",
-                                children: (0, de.jsx)(iP, {
-                                  blocks: Me.description
+                                children: (0, Br.jsx)(qt, {
+                                  blocks: Lr.description
                                 })
-                              }), (0, de.jsx)(OE, {
-                                pageId: Pe,
-                                anchor: Be
+                              }), (0, Br.jsx)(vK, {
+                                pageId: tr,
+                                anchor: pr
                               })]
                             })
                           }
 
-                          function SE(ee) {
+                          function gK(rr) {
                             let {
-                              section: Me
-                            } = ee;
-                            return (0, de.jsxs)("article", {
+                              section: Lr
+                            } = rr;
+                            return (0, Br.jsxs)("article", {
                               className: "DocsCard DocsSnippetCard",
-                              children: [(0, de.jsx)(gP, {
+                              children: [(0, Br.jsx)(St, {
                                 level: 2,
-                                text: Me.heading.text,
-                                anchor: Me.heading.anchor,
+                                text: Lr.heading.text,
+                                anchor: Lr.heading.anchor,
                                 className: "DocsCardTitle"
-                              }), (0, de.jsx)("div", {
+                              }), (0, Br.jsx)("div", {
                                 className: "DocsProse",
-                                children: (0, de.jsx)(iP, {
-                                  blocks: Me.blocks
+                                children: (0, Br.jsx)(qt, {
+                                  blocks: Lr.blocks
                                 })
                               })]
                             })
                           }
 
-                          function rE(ee) {
+                          function cK(rr) {
                             let {
-                              section: Me
-                            } = ee;
-                            return (0, de.jsxs)("section", {
+                              section: Lr
+                            } = rr;
+                            return (0, Br.jsxs)("section", {
                               className: "DocsProse DocsArticleSection",
-                              children: [(0, de.jsx)(gP, {
-                                level: Me.heading.level,
-                                text: Me.heading.text,
-                                anchor: Me.heading.anchor
-                              }), (0, de.jsx)(iP, {
-                                blocks: Me.blocks
+                              children: [(0, Br.jsx)(St, {
+                                level: Lr.heading.level,
+                                text: Lr.heading.text,
+                                anchor: Lr.heading.anchor
+                              }), (0, Br.jsx)(qt, {
+                                blocks: Lr.blocks
                               })]
                             })
                           }
-                          const IE = {
+                          const lK = {
                             methods: "methods",
                             callbacks: "callbacks",
                             settings: "settings",
@@ -4857,337 +4857,337 @@ export const modules = {
                             article: "sections"
                           };
 
-                          function DE(ee) {
+                          function fK(rr) {
                             let {
-                              page: Me,
-                              section: Pe
-                            } = ee;
-                            if ("methods" === Me.layout || "callbacks" === Me.layout) return (0, de.jsx)(RE, {
-                              method: DP(Pe),
-                              pageId: Me.id,
-                              anchor: Pe.heading.anchor,
-                              isCallback: "callbacks" === Me.layout
+                              page: Lr,
+                              section: tr
+                            } = rr;
+                            if ("methods" === Lr.layout || "callbacks" === Lr.layout) return (0, Br.jsx)(wK, {
+                              method: lt(tr),
+                              pageId: Lr.id,
+                              anchor: tr.heading.anchor,
+                              isCallback: "callbacks" === Lr.layout
                             });
-                            if ("settings" === Me.layout) {
-                              const ee = function(ee) {
-                                const Me = {
-                                  name: ee.heading.text,
+                            if ("settings" === Lr.layout) {
+                              const rr = function(rr) {
+                                const Lr = {
+                                  name: rr.heading.text,
                                   type: "",
                                   defaultValue: null,
                                   example: null,
                                   description: []
                                 };
-                                for (const Be of ee.blocks) {
-                                  var Pe;
-                                  if (IP(Be)) continue;
-                                  const ee = "paragraph" === Be.kind ? Be.text.match(bP) : null;
-                                  if (!ee) {
-                                    Me.description.push(Be);
+                                for (const pr of rr.blocks) {
+                                  var tr;
+                                  if (ct(pr)) continue;
+                                  const rr = "paragraph" === pr.kind ? pr.text.match(ft) : null;
+                                  if (!rr) {
+                                    Lr.description.push(pr);
                                     continue
                                   }
-                                  const fe = null !== (Pe = rP(ee[2])) && void 0 !== Pe ? Pe : ee[2];
-                                  "Type" === ee[1] ? Me.type = fe : "Default" === ee[1] ? Me.defaultValue = fe : "" !== fe && (Me.example = fe)
+                                  const sr = null !== (tr = gt(rr[2])) && void 0 !== tr ? tr : rr[2];
+                                  "Type" === rr[1] ? Lr.type = sr : "Default" === rr[1] ? Lr.defaultValue = sr : "" !== sr && (Lr.example = sr)
                                 }
-                                return Me.type ? Me : null
-                              }(Pe);
-                              if (ee) return (0, de.jsx)(ZE, {
-                                setting: ee,
-                                pageId: Me.id,
-                                anchor: Pe.heading.anchor,
-                                setterSnippet: Me.setterSnippet
+                                return Lr.type ? Lr : null
+                              }(tr);
+                              if (rr) return (0, Br.jsx)(jK, {
+                                setting: rr,
+                                pageId: Lr.id,
+                                anchor: tr.heading.anchor,
+                                setterSnippet: Lr.setterSnippet
                               })
                             }
-                            return "snippets" === Me.layout ? (0, de.jsx)(SE, {
-                              section: Pe
-                            }) : "changelog" === Me.layout ? (0, de.jsxs)("section", {
+                            return "snippets" === Lr.layout ? (0, Br.jsx)(gK, {
+                              section: tr
+                            }) : "changelog" === Lr.layout ? (0, Br.jsxs)("section", {
                               className: "DocsChangelogEntry",
-                              children: [(0, de.jsx)("div", {
+                              children: [(0, Br.jsx)("div", {
                                 className: "DocsChangelogDate",
-                                children: (0, de.jsx)(gP, {
+                                children: (0, Br.jsx)(St, {
                                   level: 2,
-                                  text: Pe.heading.text,
-                                  anchor: Pe.heading.anchor
+                                  text: tr.heading.text,
+                                  anchor: tr.heading.anchor
                                 })
-                              }), (0, de.jsx)("div", {
+                              }), (0, Br.jsx)("div", {
                                 className: "DocsProse DocsChangelogBody",
-                                children: (0, de.jsx)(iP, {
-                                  blocks: vP(Pe.blocks)
+                                children: (0, Br.jsx)(qt, {
+                                  blocks: ut(tr.blocks)
                                 })
                               })]
-                            }) : Me.gallery ? (0, de.jsxs)("section", {
+                            }) : Lr.gallery ? (0, Br.jsxs)("section", {
                               className: "DocsProse DocsArticleSection",
-                              children: [(0, de.jsx)(gP, {
-                                level: Pe.heading.level,
-                                text: Pe.heading.text,
-                                anchor: Pe.heading.anchor
-                              }), (0, de.jsx)(nB, {
-                                kind: Me.gallery,
-                                content: We(Me),
-                                blocks: Pe.blocks
+                              children: [(0, Br.jsx)(St, {
+                                level: tr.heading.level,
+                                text: tr.heading.text,
+                                anchor: tr.heading.anchor
+                              }), (0, Br.jsx)(Ep, {
+                                kind: Lr.gallery,
+                                content: Or(Lr),
+                                blocks: tr.blocks
                               })]
-                            }) : (0, de.jsx)(rE, {
-                              section: Pe
+                            }) : (0, Br.jsx)(cK, {
+                              section: tr
                             })
                           }
 
-                          function bE(ee) {
+                          function uK(rr) {
                             let {
-                              page: Me,
-                              onTocChange: Pe
-                            } = ee;
-                            const fe = We(Me),
-                              [Ee, Ne] = (0, Be.useState)(""),
-                              Qe = "article" !== Me.layout,
-                              Fe = OP(Me.gallery) ? Me.gallery : null,
-                              ge = null !== Fe,
-                              Ue = Ee.trim().toLowerCase(),
-                              Ke = (0, Be.useRef)(null),
-                              ke = (0, Be.useCallback)((ee => {
-                                var Me;
-                                null === (Me = Ke.current) || void 0 === Me || Me.preview(ee)
+                              page: Lr,
+                              onTocChange: tr
+                            } = rr;
+                            const sr = Or(Lr),
+                              [Kr, Cr] = (0, pr.useState)(""),
+                              br = "article" !== Lr.layout,
+                              kr = Zt(Lr.gallery) ? Lr.gallery : null,
+                              Sr = null !== kr,
+                              Rr = Kr.trim().toLowerCase(),
+                              Nr = (0, pr.useRef)(null),
+                              yr = (0, pr.useCallback)((rr => {
+                                var Lr;
+                                null === (Lr = Nr.current) || void 0 === Lr || Lr.preview(rr)
                               }), []),
-                              ie = (0, Be.useMemo)((() => {
-                                if (!Me.hasParticlePlayground) return [];
-                                const ee = oP(fe.intro).find((ee => "names" === ee.kind && !ee.names.some((ee => null !== CP(ee.name)))));
-                                return "names" === (null === ee || void 0 === ee ? void 0 : ee.kind) ? ee.names.map((ee => ee.name)) : []
-                              }), [Me, fe]),
-                              me = (0, Be.useMemo)((() => {
-                                if (!Me.hasTextPlayground) return [];
-                                const ee = fe.sections.flatMap((ee => ee.blocks.flatMap((ee => {
-                                  var Me;
-                                  return (null !== (Me = aP(ee)) && void 0 !== Me ? Me : []).flatMap((ee => CM(ee.name) ? [ee.name] : []))
+                              qr = (0, pr.useMemo)((() => {
+                                if (!Lr.hasParticlePlayground) return [];
+                                const rr = Ft(sr.intro).find((rr => "names" === rr.kind && !rr.names.some((rr => null !== Ot(rr.name)))));
+                                return "names" === (null === rr || void 0 === rr ? void 0 : rr.kind) ? rr.names.map((rr => rr.name)) : []
+                              }), [Lr, sr]),
+                              ar = (0, pr.useMemo)((() => {
+                                if (!Lr.hasTextPlayground) return [];
+                                const rr = sr.sections.flatMap((rr => rr.blocks.flatMap((rr => {
+                                  var Lr;
+                                  return (null !== (Lr = Yt(rr)) && void 0 !== Lr ? Lr : []).flatMap((rr => oL(rr.name) ? [rr.name] : []))
                                 }))));
-                                return [...new Set(ee)]
-                              }), [Me, fe]),
-                              Oe = (0, Be.useMemo)((() => Ue ? fe.sections.filter((ee => function(ee, Me) {
-                                return !!ee.heading.text.toLowerCase().includes(Me) || ee.blocks.some((ee => (0, be.g)(ee).toLowerCase().includes(Me)))
-                              }(ee, Ue))) : fe.sections), [fe, Ue]),
-                              Re = (0, Be.useMemo)((() => function(ee, Me) {
-                                return "article" !== ee.layout ? Me.map((ee => ({
-                                  anchor: ee.heading.anchor,
-                                  text: ee.heading.text,
+                                return [...new Set(rr)]
+                              }), [Lr, sr]),
+                              er = (0, pr.useMemo)((() => Rr ? sr.sections.filter((rr => function(rr, Lr) {
+                                return !!rr.heading.text.toLowerCase().includes(Lr) || rr.blocks.some((rr => (0, lr.j)(rr).toLowerCase().includes(Lr)))
+                              }(rr, Rr))) : sr.sections), [sr, Rr]),
+                              Zr = (0, pr.useMemo)((() => function(rr, Lr) {
+                                return "article" !== rr.layout ? Lr.map((rr => ({
+                                  anchor: rr.heading.anchor,
+                                  text: rr.heading.text,
                                   level: 2
-                                }))) : Me.flatMap((ee => {
-                                  const Me = ee.blocks.flatMap((ee => "heading" === ee.kind && 3 === ee.level ? [{
-                                    anchor: ee.anchor,
-                                    text: ee.text,
+                                }))) : Lr.flatMap((rr => {
+                                  const Lr = rr.blocks.flatMap((rr => "heading" === rr.kind && 3 === rr.level ? [{
+                                    anchor: rr.anchor,
+                                    text: rr.text,
                                     level: 3
                                   }] : []));
                                   return [{
-                                    anchor: ee.heading.anchor,
-                                    text: ee.heading.text,
+                                    anchor: rr.heading.anchor,
+                                    text: rr.heading.text,
                                     level: 2
-                                  }, ...Me]
+                                  }, ...Lr]
                                 }))
-                              }(Me, Oe)), [Me, Oe]);
-                            return (0, Be.useEffect)((() => {
-                              Pe(Re)
-                            }), [Re, Pe]), (0, de.jsxs)("article", {
+                              }(Lr, er)), [Lr, er]);
+                            return (0, pr.useEffect)((() => {
+                              tr(Zr)
+                            }), [Zr, tr]), (0, Br.jsxs)("article", {
                               className: "DocsPage",
-                              children: [(0, de.jsxs)("header", {
+                              children: [(0, Br.jsxs)("header", {
                                 className: "DocsPageHeader",
-                                children: [(0, de.jsx)("h1", {
+                                children: [(0, Br.jsx)("h1", {
                                   className: "DocsPageTitle",
-                                  children: fe.title || Me.title
-                                }), (0, de.jsx)("p", {
+                                  children: sr.title || Lr.title
+                                }), (0, Br.jsx)("p", {
                                   className: "DocsPageSummary",
-                                  children: Me.summary
-                                }), (0, de.jsx)(cB, {
-                                  page: Me
-                                }), Qe && (0, de.jsx)("div", {
+                                  children: Lr.summary
+                                }), (0, Br.jsx)(Vp, {
+                                  page: Lr
+                                }), br && (0, Br.jsx)("div", {
                                   className: "DocsPageStats",
-                                  children: (0, de.jsxs)("span", {
-                                    children: [(0, de.jsx)("strong", {
-                                      children: fe.sections.length
-                                    }), " ", IE[Me.layout]]
+                                  children: (0, Br.jsxs)("span", {
+                                    children: [(0, Br.jsx)("strong", {
+                                      children: sr.sections.length
+                                    }), " ", lK[Lr.layout]]
                                   })
                                 })]
-                              }), "" === Me.slug && (0, de.jsx)(aB, {}), Fe && (0, de.jsx)(XB, {
-                                kind: Fe
-                              }, Fe), Me.hasParticlePlayground && (0, de.jsx)(Ff, {
-                                ref: Ke,
-                                textures: ie
-                              }), !ge && fe.intro.length > 0 && (0, de.jsx)("div", {
+                              }), "" === Lr.slug && (0, Br.jsx)(Fp, {}), kr && (0, Br.jsx)(Tp, {
+                                kind: kr
+                              }, kr), Lr.hasParticlePlayground && (0, Br.jsx)(Rs, {
+                                ref: Nr,
+                                textures: qr
+                              }), !Sr && sr.intro.length > 0 && (0, Br.jsx)("div", {
                                 className: "DocsProse DocsPageIntro",
-                                children: Me.gallery ? (0, de.jsx)(RB.Provider, {
-                                  value: Me.hasParticlePlayground ? ke : null,
-                                  children: (0, de.jsx)(nB, {
-                                    kind: Me.gallery,
-                                    content: fe,
-                                    blocks: fe.intro
+                                children: Lr.gallery ? (0, Br.jsx)(vp.Provider, {
+                                  value: Lr.hasParticlePlayground ? yr : null,
+                                  children: (0, Br.jsx)(Ep, {
+                                    kind: Lr.gallery,
+                                    content: sr,
+                                    blocks: sr.intro
                                   })
-                                }) : (0, de.jsx)(iP, {
-                                  blocks: vP(fe.intro)
+                                }) : (0, Br.jsx)(qt, {
+                                  blocks: ut(sr.intro)
                                 })
-                              }), Me.hasTextPlayground && (0, de.jsx)(vf, {
-                                fontAwesomeIcons: me
-                              }), Me.hasVoicePlayground && (0, de.jsx)(tf, {}), Me.childPageIds && (0, de.jsx)(aB, {
-                                cards: Me.childPageIds.map((ee => ({
-                                  pageId: ee
+                              }), Lr.hasTextPlayground && (0, Br.jsx)(Hs, {
+                                fontAwesomeIcons: ar
+                              }), Lr.hasVoicePlayground && (0, Br.jsx)(LK, {}), Lr.childPageIds && (0, Br.jsx)(Fp, {
+                                cards: Lr.childPageIds.map((rr => ({
+                                  pageId: rr
                                 }))),
-                                label: Me.title
-                              }), Qe && (0, de.jsx)(ZP, {
+                                label: Lr.title
+                              }), br && (0, Br.jsx)(xt, {
                                 className: "DocsFilterBar",
-                                value: Ee,
-                                placeholder: `Filter ${fe.sections.length} ${IE[Me.layout]}\u2026`,
-                                label: `Filter ${IE[Me.layout]}`,
-                                onChange: Ne,
-                                count: Ue ? {
-                                  visible: Oe.length,
-                                  total: fe.sections.length
+                                value: Kr,
+                                placeholder: `Filter ${sr.sections.length} ${lK[Lr.layout]}\u2026`,
+                                label: `Filter ${lK[Lr.layout]}`,
+                                onChange: Cr,
+                                count: Rr ? {
+                                  visible: er.length,
+                                  total: sr.sections.length
                                 } : null
-                              }), !ge && (0, de.jsxs)("div", {
-                                className: `DocsSections Layout-${Me.layout}`,
-                                children: [Oe.map((ee => (0, de.jsx)(DE, {
-                                  page: Me,
-                                  section: ee
-                                }, ee.heading.anchor))), 0 === Oe.length && (0, de.jsxs)("p", {
+                              }), !Sr && (0, Br.jsxs)("div", {
+                                className: `DocsSections Layout-${Lr.layout}`,
+                                children: [er.map((rr => (0, Br.jsx)(fK, {
+                                  page: Lr,
+                                  section: rr
+                                }, rr.heading.anchor))), 0 === er.length && (0, Br.jsxs)("p", {
                                   className: "DocsEmpty",
-                                  children: ["No ", IE[Me.layout], " match \u201c", Ee, "\u201d."]
+                                  children: ["No ", lK[Lr.layout], " match \u201c", Kr, "\u201d."]
                                 })]
                               })]
                             })
                           }
-                          const vE = /^(\d+)(?:st|nd|rd|th)?\s+([A-Za-z]+)\s+(\d{4})$/;
+                          const HK = /^(\d+)(?:st|nd|rd|th)?\s+([A-Za-z]+)\s+(\d{4})$/;
 
-                          function nE(ee) {
+                          function EK(rr) {
                             let {
-                              entry: Me,
-                              isActive: Pe,
-                              onNavigate: Be,
-                              label: fe,
-                              children: Ne
-                            } = ee;
-                            return (0, de.jsx)("a", {
-                              href: `#${Me.anchor}`,
-                              "aria-label": fe,
-                              className: Ee()(`Level${Me.level}`, {
-                                Active: Pe
+                              entry: Lr,
+                              isActive: tr,
+                              onNavigate: pr,
+                              label: sr,
+                              children: Cr
+                            } = rr;
+                            return (0, Br.jsx)("a", {
+                              href: `#${Lr.anchor}`,
+                              "aria-label": sr,
+                              className: Kr()(`Level${Lr.level}`, {
+                                Active: tr
                               }),
-                              "aria-current": Pe ? "location" : void 0,
-                              onClick: ee => {
-                                ee.preventDefault(), Be(Me.anchor)
+                              "aria-current": tr ? "location" : void 0,
+                              onClick: rr => {
+                                rr.preventDefault(), pr(Lr.anchor)
                               },
-                              children: Ne
+                              children: Cr
                             })
                           }
 
-                          function AE(ee) {
+                          function YK(rr) {
                             let {
-                              toc: Me,
-                              activeAnchor: Pe,
-                              onNavigate: fe
-                            } = ee;
-                            const Ne = Math.max(0, Me.findIndex((ee => ee.anchor === Pe))),
-                              Qe = (0, Be.useRef)(null),
-                              Fe = (0, Be.useRef)(!1);
-                            (0, Be.useEffect)((() => {
-                              var ee, Pe;
-                              const Be = null === (ee = Qe.current) || void 0 === ee ? void 0 : ee.closest(".DocsToc"),
-                                fe = null === (Pe = Qe.current) || void 0 === Pe ? void 0 : Pe.querySelector(".DocsTimelineNotch.Active");
-                              if (!Be || !fe) return;
-                              let Ee = 0;
-                              if (Ne === Me.length - 1) Ee = Be.scrollHeight;
-                              else if (Ne > 0) {
-                                const ee = Be.getBoundingClientRect(),
-                                  Me = fe.getBoundingClientRect();
-                                Ee = Be.scrollTop + Me.top + Me.height / 2 - (ee.top + Be.clientHeight / 2)
+                              toc: Lr,
+                              activeAnchor: tr,
+                              onNavigate: sr
+                            } = rr;
+                            const Cr = Math.max(0, Lr.findIndex((rr => rr.anchor === tr))),
+                              br = (0, pr.useRef)(null),
+                              kr = (0, pr.useRef)(!1);
+                            (0, pr.useEffect)((() => {
+                              var rr, tr;
+                              const pr = null === (rr = br.current) || void 0 === rr ? void 0 : rr.closest(".DocsToc"),
+                                sr = null === (tr = br.current) || void 0 === tr ? void 0 : tr.querySelector(".DocsTimelineNotch.Active");
+                              if (!pr || !sr) return;
+                              let Kr = 0;
+                              if (Cr === Lr.length - 1) Kr = pr.scrollHeight;
+                              else if (Cr > 0) {
+                                const rr = pr.getBoundingClientRect(),
+                                  Lr = sr.getBoundingClientRect();
+                                Kr = pr.scrollTop + Lr.top + Lr.height / 2 - (rr.top + pr.clientHeight / 2)
                               }
-                              Be.scrollTo({
-                                top: Ee,
-                                behavior: Fe.current ? "smooth" : "auto"
-                              }), Fe.current = !0
-                            }), [Ne, Me.length]);
-                            const ge = [];
-                            return Me.forEach(((ee, Me) => {
-                              var Pe, Be, fe;
-                              const Ee = function(ee) {
-                                  const Me = ee.trim().match(vE);
-                                  return Me ? {
-                                    day: Me[1],
-                                    month: `${Me[2]} ${Me[3]}`
+                              pr.scrollTo({
+                                top: Kr,
+                                behavior: kr.current ? "smooth" : "auto"
+                              }), kr.current = !0
+                            }), [Cr, Lr.length]);
+                            const Sr = [];
+                            return Lr.forEach(((rr, Lr) => {
+                              var tr, pr, sr;
+                              const Kr = function(rr) {
+                                  const Lr = rr.trim().match(HK);
+                                  return Lr ? {
+                                    day: Lr[1],
+                                    month: `${Lr[2]} ${Lr[3]}`
                                   } : null
-                                }(ee.text),
-                                Ne = null !== (Pe = null === Ee || void 0 === Ee ? void 0 : Ee.month) && void 0 !== Pe ? Pe : null;
-                              null !== Ne && (null === (Be = ge.at(-1)) || void 0 === Be ? void 0 : Be.month) === Ne || ge.push({
-                                month: Ne,
+                                }(rr.text),
+                                Cr = null !== (tr = null === Kr || void 0 === Kr ? void 0 : Kr.month) && void 0 !== tr ? tr : null;
+                              null !== Cr && (null === (pr = Sr.at(-1)) || void 0 === pr ? void 0 : pr.month) === Cr || Sr.push({
+                                month: Cr,
                                 entries: []
-                              }), ge.at(-1).entries.push({
-                                entry: ee,
-                                day: null !== (fe = null === Ee || void 0 === Ee ? void 0 : Ee.day) && void 0 !== fe ? fe : null,
-                                index: Me
+                              }), Sr.at(-1).entries.push({
+                                entry: rr,
+                                day: null !== (sr = null === Kr || void 0 === Kr ? void 0 : Kr.day) && void 0 !== sr ? sr : null,
+                                index: Lr
                               })
-                            })), (0, de.jsx)("ol", {
-                              ref: Qe,
+                            })), (0, Br.jsx)("ol", {
+                              ref: br,
                               className: "DocsTimeline",
-                              children: ge.map((ee => {
+                              children: Sr.map((rr => {
                                 let {
-                                  month: Me,
-                                  entries: Pe
-                                } = ee;
-                                return (0, de.jsxs)("li", {
+                                  month: Lr,
+                                  entries: tr
+                                } = rr;
+                                return (0, Br.jsxs)("li", {
                                   className: "DocsTimelineMonth",
-                                  children: [Me && (0, de.jsx)("span", {
+                                  children: [Lr && (0, Br.jsx)("span", {
                                     className: "DocsTimelineMonthName",
-                                    children: Me
-                                  }), (0, de.jsx)("ol", {
-                                    children: Pe.map((ee => {
+                                    children: Lr
+                                  }), (0, Br.jsx)("ol", {
+                                    children: tr.map((rr => {
                                       let {
-                                        entry: Me,
-                                        day: Pe,
-                                        index: Be
-                                      } = ee;
-                                      return (0, de.jsx)("li", {
-                                        className: Ee()("DocsTimelineNotch", {
-                                          Passed: Be < Ne,
-                                          Active: Be === Ne
+                                        entry: Lr,
+                                        day: tr,
+                                        index: pr
+                                      } = rr;
+                                      return (0, Br.jsx)("li", {
+                                        className: Kr()("DocsTimelineNotch", {
+                                          Passed: pr < Cr,
+                                          Active: pr === Cr
                                         }),
-                                        children: (0, de.jsx)(nE, {
-                                          entry: Me,
-                                          isActive: Be === Ne,
-                                          onNavigate: fe,
-                                          label: Me.text,
-                                          children: (0, de.jsx)("span", {
+                                        children: (0, Br.jsx)(EK, {
+                                          entry: Lr,
+                                          isActive: pr === Cr,
+                                          onNavigate: sr,
+                                          label: Lr.text,
+                                          children: (0, Br.jsx)("span", {
                                             className: "DocsTimelineDay",
-                                            children: null !== Pe && void 0 !== Pe ? Pe : Me.text
+                                            children: null !== tr && void 0 !== tr ? tr : Lr.text
                                           })
                                         })
-                                      }, Me.anchor)
+                                      }, Lr.anchor)
                                     }))
                                   })]
-                                }, Pe[0].entry.anchor)
+                                }, tr[0].entry.anchor)
                               }))
                             })
                           }
 
-                          function aE(ee) {
+                          function FK(rr) {
                             let {
-                              isChangelog: Me,
-                              toc: Pe,
-                              activeAnchor: Be,
-                              onNavigate: fe
-                            } = ee;
-                            return 0 === Pe.length ? null : (0, de.jsxs)(de.Fragment, {
-                              children: [(0, de.jsx)("div", {
+                              isChangelog: Lr,
+                              toc: tr,
+                              activeAnchor: pr,
+                              onNavigate: sr
+                            } = rr;
+                            return 0 === tr.length ? null : (0, Br.jsxs)(Br.Fragment, {
+                              children: [(0, Br.jsx)("div", {
                                 className: "DocsTocTitle",
-                                children: Me ? "Updates" : "On this page"
-                              }), Me ? (0, de.jsx)(AE, {
-                                toc: Pe,
-                                activeAnchor: Be,
-                                onNavigate: fe
-                              }) : (0, de.jsx)("ul", {
-                                children: Pe.map((ee => (0, de.jsx)("li", {
-                                  children: (0, de.jsx)(nE, {
-                                    entry: ee,
-                                    isActive: ee.anchor === Be,
-                                    onNavigate: fe,
-                                    children: ee.text.replace(/`/g, "")
+                                children: Lr ? "Updates" : "On this page"
+                              }), Lr ? (0, Br.jsx)(YK, {
+                                toc: tr,
+                                activeAnchor: pr,
+                                onNavigate: sr
+                              }) : (0, Br.jsx)("ul", {
+                                children: tr.map((rr => (0, Br.jsx)("li", {
+                                  children: (0, Br.jsx)(EK, {
+                                    entry: rr,
+                                    isActive: rr.anchor === pr,
+                                    onNavigate: sr,
+                                    children: rr.text.replace(/`/g, "")
                                   })
-                                }, ee.anchor)))
+                                }, rr.anchor)))
                               })]
                             })
                           }
-                          const oE = {
+                          const iK = {
                               methods: "Method",
                               callbacks: "Callback",
                               settings: "Setting",
@@ -5195,7 +5195,7 @@ export const modules = {
                               snippets: "Snippet",
                               article: "Section"
                             },
-                            wE = {
+                            nK = {
                               icons: "Icon",
                               particles: "Particle",
                               sounds: "Sound",
@@ -5203,863 +5203,863 @@ export const modules = {
                               blocks: "Block",
                               items: "Item"
                             },
-                            JE = 20,
-                            XE = 10,
-                            lE = 40,
-                            GE = 120;
-                          let VE;
+                            DK = 20,
+                            TK = 10,
+                            JK = 40,
+                            WK = 120;
+                          let PK;
 
-                          function yE(ee) {
-                            const Me = ee.gallery;
-                            if (!Me) return [];
-                            if (OP(Me)) return function(ee) {
-                              return uP(ee).entries.map((ee => ee.name))
-                            }(Me).map((Pe => ({
-                              page: ee,
-                              anchor: JP(Me, Pe),
-                              title: Pe,
-                              kind: wE[Me],
+                          function oK(rr) {
+                            const Lr = rr.gallery;
+                            if (!Lr) return [];
+                            if (Zt(Lr)) return function(rr) {
+                              return wt(rr).entries.map((rr => rr.name))
+                            }(Lr).map((tr => ({
+                              page: rr,
+                              anchor: nt(Lr, tr),
+                              title: tr,
+                              kind: nK[Lr],
                               text: "",
-                              listedUnder: ee.title
+                              listedUnder: rr.title
                             })));
-                            const Pe = We(ee);
-                            return (0, be.t)(Pe).flatMap((Be => {
-                              const fe = Be.heading ? `${ee.title} \u203a ${Be.heading.text.replace(/\s*\(\d+[^)]*\)$/,"")}` : ee.title;
-                              return lP(Me, Pe, Be.blocks).flatMap((Pe => "names" !== Pe.kind ? [] : Pe.names.map((Be => {
-                                const Ee = Pe.isSongs ? "Song" : wE[Me];
+                            const tr = Or(rr);
+                            return (0, lr.w)(tr).flatMap((pr => {
+                              const sr = pr.heading ? `${rr.title} \u203a ${pr.heading.text.replace(/\s*\(\d+[^)]*\)$/,"")}` : rr.title;
+                              return Tt(Lr, tr, pr.blocks).flatMap((tr => "names" !== tr.kind ? [] : tr.names.map((pr => {
+                                const Kr = tr.isSongs ? "Song" : nK[Lr];
                                 return {
-                                  page: ee,
-                                  anchor: Be.anchor,
-                                  title: Be.name,
-                                  kind: Ee,
+                                  page: rr,
+                                  anchor: pr.anchor,
+                                  title: pr.name,
+                                  kind: Kr,
                                   text: "",
-                                  listedUnder: fe
+                                  listedUnder: sr
                                 }
                               }))))
                             }))
                           }
 
-                          function LE(ee, Me, Pe) {
-                            const Be = ee.title.toLowerCase();
-                            let fe = 0;
-                            if (Be === Me) fe = 100;
-                            else if (Be.startsWith(Me)) fe = 80;
-                            else if (Be.includes(Me)) fe = 60;
-                            else if (Pe.every((ee => Be.includes(ee)))) fe = 45;
+                          function OK(rr, Lr, tr) {
+                            const pr = rr.title.toLowerCase();
+                            let sr = 0;
+                            if (pr === Lr) sr = 100;
+                            else if (pr.startsWith(Lr)) sr = 80;
+                            else if (pr.includes(Lr)) sr = 60;
+                            else if (tr.every((rr => pr.includes(rr)))) sr = 45;
                             else {
-                              if (!ee.text.toLowerCase().includes(Me)) return 0;
-                              fe = 20
+                              if (!rr.text.toLowerCase().includes(Lr)) return 0;
+                              sr = 20
                             }
-                            return fe - Math.min(Be.length / 10, 9) + ("Page" === ee.kind ? 8 : "Method" === ee.kind ? 3 : 0) - (ee.listedUnder ? JE : 0)
+                            return sr - Math.min(pr.length / 10, 9) + ("Page" === rr.kind ? 8 : "Method" === rr.kind ? 3 : 0) - (rr.listedUnder ? DK : 0)
                           }
 
-                          function CE(ee, Me) {
-                            const Pe = ee.toLowerCase().indexOf(Me),
-                              Be = Math.max(0, Pe - GE / 3);
-                            return `${Be>0?"\u2026":""}${ee.slice(Be,Be+GE)}${Be+GE<ee.length?"\u2026":""}`
+                          function AK(rr, Lr) {
+                            const tr = rr.toLowerCase().indexOf(Lr),
+                              pr = Math.max(0, tr - WK / 3);
+                            return `${pr>0?"\u2026":""}${rr.slice(pr,pr+WK)}${pr+WK<rr.length?"\u2026":""}`
                           }
 
-                          function WE(ee) {
+                          function dK(rr) {
                             let {
-                              text: Me,
-                              query: Pe
-                            } = ee;
-                            const Be = Pe ? Me.toLowerCase().indexOf(Pe) : -1;
-                            return -1 === Be ? (0, de.jsx)(de.Fragment, {
-                              children: Me
-                            }) : (0, de.jsxs)(de.Fragment, {
-                              children: [Me.slice(0, Be), (0, de.jsx)("mark", {
-                                children: Me.slice(Be, Be + Pe.length)
-                              }), Me.slice(Be + Pe.length)]
+                              text: Lr,
+                              query: tr
+                            } = rr;
+                            const pr = tr ? Lr.toLowerCase().indexOf(tr) : -1;
+                            return -1 === pr ? (0, Br.jsx)(Br.Fragment, {
+                              children: Lr
+                            }) : (0, Br.jsxs)(Br.Fragment, {
+                              children: [Lr.slice(0, pr), (0, Br.jsx)("mark", {
+                                children: Lr.slice(pr, pr + tr.length)
+                              }), Lr.slice(pr + tr.length)]
                             })
                           }
 
-                          function YE(ee) {
+                          function IK(rr) {
                             let {
-                              basePath: Me,
-                              onClose: Pe
-                            } = ee;
-                            const fe = (0, Qe.t)(),
-                              [Ne, Fe] = (0, Be.useState)(""),
-                              [ge, Ue] = (0, Be.useState)(0),
-                              Ke = (0, Be.useRef)(null),
-                              ke = (0, Be.useRef)(null),
-                              ie = Ne.trim().toLowerCase(),
-                              me = (0, Be.useMemo)((() => {
-                                const ee = (VE || (VE = Ve.flatMap((ee => {
-                                  const Me = We(ee);
+                              basePath: Lr,
+                              onClose: tr
+                            } = rr;
+                            const sr = (0, br.s)(),
+                              [Cr, kr] = (0, pr.useState)(""),
+                              [Sr, Rr] = (0, pr.useState)(0),
+                              Nr = (0, pr.useRef)(null),
+                              yr = (0, pr.useRef)(null),
+                              qr = Cr.trim().toLowerCase(),
+                              ar = (0, pr.useMemo)((() => {
+                                const rr = (PK || (PK = Jr.flatMap((rr => {
+                                  const Lr = Or(rr);
                                   return [{
-                                    page: ee,
+                                    page: rr,
                                     anchor: "",
-                                    title: ee.title,
+                                    title: rr.title,
                                     kind: "Page",
-                                    text: ee.summary
-                                  }, ...Me.sections.flatMap((Me => {
-                                    const Pe = Me.blocks.filter((ee => "paragraph" === ee.kind)).map(be.g).join(" ").replace(/[`*]/g, ""),
-                                      Be = {
-                                        page: ee,
-                                        anchor: Me.heading.anchor,
-                                        title: Me.heading.text.replace(/`/g, ""),
-                                        kind: oE[ee.layout],
-                                        text: Pe
+                                    text: rr.summary
+                                  }, ...Lr.sections.flatMap((Lr => {
+                                    const tr = Lr.blocks.filter((rr => "paragraph" === rr.kind)).map(lr.j).join(" ").replace(/[`*]/g, ""),
+                                      pr = {
+                                        page: rr,
+                                        anchor: Lr.heading.anchor,
+                                        title: Lr.heading.text.replace(/`/g, ""),
+                                        kind: iK[rr.layout],
+                                        text: tr
                                       },
-                                      fe = Me.blocks.flatMap((Me => "article" === ee.layout && "heading" === Me.kind && 3 === Me.level ? [{
-                                        page: ee,
-                                        anchor: Me.anchor,
-                                        title: Me.text.replace(/`/g, ""),
+                                      sr = Lr.blocks.flatMap((Lr => "article" === rr.layout && "heading" === Lr.kind && 3 === Lr.level ? [{
+                                        page: rr,
+                                        anchor: Lr.anchor,
+                                        title: Lr.text.replace(/`/g, ""),
                                         kind: "Section",
-                                        text: Be.title
+                                        text: pr.title
                                       }] : []));
-                                    return [Be, ...fe]
-                                  })), ...yE(ee)]
-                                }))), VE);
-                                if (!ie) return ee.filter((ee => "Page" === ee.kind));
-                                const Me = ie.split(/\s+/);
-                                let Pe = 0;
-                                return ee.map((ee => ({
-                                  entry: ee,
-                                  score: LE(ee, ie, Me)
-                                }))).filter((ee => ee.score > 0)).sort(((ee, Me) => Me.score - ee.score)).filter((ee => !ee.entry.listedUnder || (Pe++, Pe <= XE))).slice(0, lE).map((ee => ee.entry))
-                              }), [ie]);
-                            (0, Be.useEffect)((() => {
-                              Ue(0)
-                            }), [ie]), (0, Be.useEffect)((() => {
-                              const ee = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+                                    return [pr, ...sr]
+                                  })), ...oK(rr)]
+                                }))), PK);
+                                if (!qr) return rr.filter((rr => "Page" === rr.kind));
+                                const Lr = qr.split(/\s+/);
+                                let tr = 0;
+                                return rr.map((rr => ({
+                                  entry: rr,
+                                  score: OK(rr, qr, Lr)
+                                }))).filter((rr => rr.score > 0)).sort(((rr, Lr) => Lr.score - rr.score)).filter((rr => !rr.entry.listedUnder || (tr++, tr <= TK))).slice(0, JK).map((rr => rr.entry))
+                              }), [qr]);
+                            (0, pr.useEffect)((() => {
+                              Rr(0)
+                            }), [qr]), (0, pr.useEffect)((() => {
+                              const rr = document.activeElement instanceof HTMLElement ? document.activeElement : null;
                               return () => {
-                                null === ee || void 0 === ee || ee.focus()
+                                null === rr || void 0 === rr || rr.focus()
                               }
-                            }), []), (0, Be.useEffect)((() => {
-                              var ee, Me;
-                              null === (ee = Ke.current) || void 0 === ee || null === (Me = ee.querySelector(".Active")) || void 0 === Me || Me.scrollIntoView({
+                            }), []), (0, pr.useEffect)((() => {
+                              var rr, Lr;
+                              null === (rr = Nr.current) || void 0 === rr || null === (Lr = rr.querySelector(".Active")) || void 0 === Lr || Lr.scrollIntoView({
                                 block: "nearest"
                               })
-                            }), [ge]);
-                            const Re = ee => {
-                              fe(He(Me, ee.page, ee.anchor)), Pe()
+                            }), [Sr]);
+                            const Zr = rr => {
+                              sr(Xr(Lr, rr.page, rr.anchor)), tr()
                             };
-                            return (0, de.jsx)("div", {
+                            return (0, Br.jsx)("div", {
                               className: "DocsSearchOverlay",
-                              onMouseDown: ee => {
-                                ee.target === ee.currentTarget && Pe()
+                              onMouseDown: rr => {
+                                rr.target === rr.currentTarget && tr()
                               },
-                              children: (0, de.jsxs)("div", {
+                              children: (0, Br.jsxs)("div", {
                                 className: "DocsSearchDialog",
                                 role: "dialog",
                                 "aria-modal": "true",
                                 "aria-label": "Search the docs",
-                                onMouseDown: ee => {
-                                  ee.target !== ke.current && ee.preventDefault()
+                                onMouseDown: rr => {
+                                  rr.target !== yr.current && rr.preventDefault()
                                 },
-                                onKeyDown: ee => {
-                                  if ("Escape" === ee.key) Pe();
-                                  else if ("Tab" === ee.key) {
-                                    var Me;
-                                    ee.preventDefault(), null === (Me = ke.current) || void 0 === Me || Me.focus()
+                                onKeyDown: rr => {
+                                  if ("Escape" === rr.key) tr();
+                                  else if ("Tab" === rr.key) {
+                                    var Lr;
+                                    rr.preventDefault(), null === (Lr = yr.current) || void 0 === Lr || Lr.focus()
                                   }
                                 },
-                                children: [(0, de.jsxs)("div", {
+                                children: [(0, Br.jsxs)("div", {
                                   className: "DocsSearchInputRow",
-                                  children: [(0, de.jsx)(Oe, {
+                                  children: [(0, Br.jsx)(er, {
                                     name: "magnifying-glass"
-                                  }), (0, de.jsx)("input", {
-                                    ref: ke,
+                                  }), (0, Br.jsx)("input", {
+                                    ref: yr,
                                     autoFocus: !0,
-                                    value: Ne,
+                                    value: Cr,
                                     placeholder: "Search methods, callbacks, settings and guides\u2026",
                                     "aria-label": "Search the docs",
                                     "aria-controls": "DocsSearchResults",
-                                    "aria-activedescendant": me.length > 0 ? `DocsSearchResult-${ge}` : void 0,
-                                    onChange: ee => {
-                                      Fe(ee.target.value)
+                                    "aria-activedescendant": ar.length > 0 ? `DocsSearchResult-${Sr}` : void 0,
+                                    onChange: rr => {
+                                      kr(rr.target.value)
                                     },
-                                    onKeyDown: ee => {
-                                      if ("ArrowDown" === ee.key || "ArrowUp" === ee.key) {
-                                        ee.preventDefault();
-                                        const Me = "ArrowDown" === ee.key ? 1 : -1;
-                                        Ue((ge + Me + me.length) % Math.max(me.length, 1))
-                                      } else "Enter" === ee.key && me[ge] && Re(me[ge])
+                                    onKeyDown: rr => {
+                                      if ("ArrowDown" === rr.key || "ArrowUp" === rr.key) {
+                                        rr.preventDefault();
+                                        const Lr = "ArrowDown" === rr.key ? 1 : -1;
+                                        Rr((Sr + Lr + ar.length) % Math.max(ar.length, 1))
+                                      } else "Enter" === rr.key && ar[Sr] && Zr(ar[Sr])
                                     }
-                                  }), (0, de.jsx)("kbd", {
+                                  }), (0, Br.jsx)("kbd", {
                                     children: "Esc"
                                   })]
-                                }), (0, de.jsxs)("ul", {
+                                }), (0, Br.jsxs)("ul", {
                                   id: "DocsSearchResults",
-                                  ref: Ke,
+                                  ref: Nr,
                                   className: "DocsSearchResults",
                                   role: "listbox",
-                                  children: [!ie && (0, de.jsx)("li", {
+                                  children: [!qr && (0, Br.jsx)("li", {
                                     className: "DocsSearchHint",
                                     children: "Jump to a page"
-                                  }), me.map(((ee, Me) => {
-                                    var Pe;
-                                    return (0, de.jsxs)("li", {
-                                      id: `DocsSearchResult-${Me}`,
+                                  }), ar.map(((rr, Lr) => {
+                                    var tr;
+                                    return (0, Br.jsxs)("li", {
+                                      id: `DocsSearchResult-${Lr}`,
                                       role: "option",
-                                      "aria-selected": Me === ge,
-                                      className: Ee()("DocsSearchResult", {
-                                        Active: Me === ge
+                                      "aria-selected": Lr === Sr,
+                                      className: Kr()("DocsSearchResult", {
+                                        Active: Lr === Sr
                                       }),
                                       onMouseMove: () => {
-                                        Ue(Me)
+                                        Rr(Lr)
                                       },
                                       onClick: () => {
-                                        Re(ee)
+                                        Zr(rr)
                                       },
-                                      children: [(0, de.jsx)(Oe, {
-                                        name: ee.page.icon
-                                      }), (0, de.jsxs)("div", {
+                                      children: [(0, Br.jsx)(er, {
+                                        name: rr.page.icon
+                                      }), (0, Br.jsxs)("div", {
                                         className: "DocsSearchResultText",
-                                        children: [(0, de.jsx)("div", {
+                                        children: [(0, Br.jsx)("div", {
                                           className: "DocsSearchResultTitle",
-                                          children: (0, de.jsx)(WE, {
-                                            text: ee.title,
-                                            query: ie
+                                          children: (0, Br.jsx)(dK, {
+                                            text: rr.title,
+                                            query: qr
                                           })
-                                        }), ee.text && (0, de.jsx)("div", {
+                                        }), rr.text && (0, Br.jsx)("div", {
                                           className: "DocsSearchResultSnippet",
-                                          children: (0, de.jsx)(WE, {
-                                            text: CE(ee.text, ie),
-                                            query: ie
+                                          children: (0, Br.jsx)(dK, {
+                                            text: AK(rr.text, qr),
+                                            query: qr
                                           })
                                         })]
-                                      }), (0, de.jsx)("span", {
+                                      }), (0, Br.jsx)("span", {
                                         className: "DocsSearchResultMeta",
-                                        children: "Page" === ee.kind ? "Page" : null !== (Pe = ee.listedUnder) && void 0 !== Pe ? Pe : `${ee.kind} \xb7 ${ee.page.title}`
+                                        children: "Page" === rr.kind ? "Page" : null !== (tr = rr.listedUnder) && void 0 !== tr ? tr : `${rr.kind} \xb7 ${rr.page.title}`
                                       })]
-                                    }, `${ee.page.id}#${ee.anchor}`)
-                                  })), ie && 0 === me.length && (0, de.jsxs)("li", {
+                                    }, `${rr.page.id}#${rr.anchor}`)
+                                  })), qr && 0 === ar.length && (0, Br.jsxs)("li", {
                                     className: "DocsSearchHint",
-                                    children: ["Nothing matches \u201c", Ne, "\u201d."]
+                                    children: ["Nothing matches \u201c", Cr, "\u201d."]
                                   })]
                                 })]
                               })
                             })
                           }
 
-                          function TE(ee, Me) {
-                            if (Me < 10) return `${ee.toFixed(1)}s`;
-                            const Pe = Math.floor(ee);
-                            return `${Math.floor(Pe/60)}:${String(Pe%60).padStart(2,"0")}`
+                          function XK(rr, Lr) {
+                            if (Lr < 10) return `${rr.toFixed(1)}s`;
+                            const tr = Math.floor(rr);
+                            return `${Math.floor(tr/60)}:${String(tr%60).padStart(2,"0")}`
                           }
 
-                          function xE() {
-                            const ee = UB((ee => ee.track)),
-                              Me = UB((ee => ee.volume)),
-                              [Pe, fe] = (0, Be.useState)(0),
-                              Ne = (0, Be.useRef)(MB);
-                            if ((0, Be.useEffect)((() => {
-                                if (!ee) return;
-                                if (fe(dB()), "playing" !== ee.status) return;
-                                let Me = 0;
-                                const Pe = () => {
-                                  fe(dB()), Me = requestAnimationFrame(Pe)
+                          function MK() {
+                            const rr = Np((rr => rr.track)),
+                              Lr = Np((rr => rr.volume)),
+                              [tr, sr] = (0, pr.useState)(0),
+                              Cr = (0, pr.useRef)(tp);
+                            if ((0, pr.useEffect)((() => {
+                                if (!rr) return;
+                                if (sr(ap()), "playing" !== rr.status) return;
+                                let Lr = 0;
+                                const tr = () => {
+                                  sr(ap()), Lr = requestAnimationFrame(tr)
                                 };
-                                return Me = requestAnimationFrame(Pe), () => {
-                                  cancelAnimationFrame(Me)
+                                return Lr = requestAnimationFrame(tr), () => {
+                                  cancelAnimationFrame(Lr)
                                 }
-                              }), [ee]), !ee) return null;
-                            const Qe = "paused" !== ee.status,
-                              Fe = Math.min(Pe, ee.duration);
-                            return (0, de.jsx)("div", {
+                              }), [rr]), !rr) return null;
+                            const br = "paused" !== rr.status,
+                              kr = Math.min(tr, rr.duration);
+                            return (0, Br.jsx)("div", {
                               className: "DocsSoundPlayerDock",
-                              children: (0, de.jsxs)("section", {
+                              children: (0, Br.jsxs)("section", {
                                 className: "DocsSoundPlayer",
                                 "aria-label": "Sound player",
-                                children: [(0, de.jsx)("button", {
+                                children: [(0, Br.jsx)("button", {
                                   type: "button",
                                   className: "DocsSoundPlayerToggle",
-                                  "aria-label": Qe ? `Pause ${ee.name}` : `Play ${ee.name}`,
-                                  onClick: iB,
-                                  children: (0, de.jsx)(Oe, {
-                                    name: Qe ? "pause" : "play"
+                                  "aria-label": br ? `Pause ${rr.name}` : `Play ${rr.name}`,
+                                  onClick: Bp,
+                                  children: (0, Br.jsx)(er, {
+                                    name: br ? "pause" : "play"
                                   })
-                                }), (0, de.jsxs)("div", {
+                                }), (0, Br.jsxs)("div", {
                                   className: "DocsSoundPlayerTrack",
-                                  children: [(0, de.jsxs)("div", {
+                                  children: [(0, Br.jsxs)("div", {
                                     className: "DocsSoundPlayerTitle",
-                                    children: [(0, de.jsx)("code", {
-                                      children: ee.name
-                                    }), (0, de.jsx)("span", {
-                                      children: ee.isSong ? "Song" : "Sound"
+                                    children: [(0, Br.jsx)("code", {
+                                      children: rr.name
+                                    }), (0, Br.jsx)("span", {
+                                      children: rr.isSong ? "Song" : "Sound"
                                     })]
-                                  }), (0, de.jsxs)("div", {
+                                  }), (0, Br.jsxs)("div", {
                                     className: "DocsSoundPlayerScrubber",
-                                    children: [(0, de.jsx)("span", {
-                                      children: TE(Fe, ee.duration)
-                                    }), (0, de.jsx)("input", {
+                                    children: [(0, Br.jsx)("span", {
+                                      children: XK(kr, rr.duration)
+                                    }), (0, Br.jsx)("input", {
                                       type: "range",
                                       min: 0,
-                                      max: ee.duration || 1,
+                                      max: rr.duration || 1,
                                       step: .01,
-                                      value: Fe,
-                                      disabled: 0 === ee.duration,
+                                      value: kr,
+                                      disabled: 0 === rr.duration,
                                       "aria-label": "Position",
-                                      "aria-valuetext": `${TE(Fe,ee.duration)} of ${TE(ee.duration,ee.duration)}`,
-                                      onChange: ee => {
-                                        const Me = Number(ee.target.value);
-                                        ! function(ee) {
-                                          var Me;
-                                          NB = ee, null === (Me = fB) || void 0 === Me || Me.seek(ee)
-                                        }(Me), fe(Me)
+                                      "aria-valuetext": `${XK(kr,rr.duration)} of ${XK(rr.duration,rr.duration)}`,
+                                      onChange: rr => {
+                                        const Lr = Number(rr.target.value);
+                                        ! function(rr) {
+                                          var Lr;
+                                          bp = rr, null === (Lr = Kp) || void 0 === Lr || Lr.seek(rr)
+                                        }(Lr), sr(Lr)
                                       }
-                                    }), (0, de.jsx)("span", {
-                                      children: ee.duration > 0 ? TE(ee.duration, ee.duration) : "\u2013"
+                                    }), (0, Br.jsx)("span", {
+                                      children: rr.duration > 0 ? XK(rr.duration, rr.duration) : "\u2013"
                                     })]
                                   })]
-                                }), (0, de.jsxs)("div", {
+                                }), (0, Br.jsxs)("div", {
                                   className: "DocsSoundPlayerVolume",
-                                  children: [(0, de.jsx)("button", {
+                                  children: [(0, Br.jsx)("button", {
                                     type: "button",
-                                    "aria-label": 0 === Me ? "Unmute" : "Mute",
+                                    "aria-label": 0 === Lr ? "Unmute" : "Mute",
                                     onClick: () => {
-                                      0 === Me ? mB(Ne.current) : (Ne.current = Me, mB(0))
+                                      0 === Lr ? ep(Cr.current) : (Cr.current = Lr, ep(0))
                                     },
-                                    children: (0, de.jsx)(Oe, {
+                                    children: (0, Br.jsx)(er, {
                                       name: "volume",
-                                      className: Ee()({
-                                        Muted: 0 === Me
+                                      className: Kr()({
+                                        Muted: 0 === Lr
                                       })
                                     })
-                                  }), (0, de.jsx)("input", {
+                                  }), (0, Br.jsx)("input", {
                                     type: "range",
                                     min: 0,
                                     max: 1,
                                     step: .01,
-                                    value: Me,
+                                    value: Lr,
                                     "aria-label": "Volume",
-                                    onChange: ee => {
-                                      mB(Number(ee.target.value))
+                                    onChange: rr => {
+                                      ep(Number(rr.target.value))
                                     }
                                   })]
-                                }), (0, de.jsx)("button", {
+                                }), (0, Br.jsx)("button", {
                                   type: "button",
                                   className: "DocsSoundPlayerClose",
                                   "aria-label": "Close the player",
                                   onClick: () => {
-                                    var Me;
-                                    null === (Me = document.querySelector(`[data-docs-track="${CSS.escape(PB(ee.name,ee.isSong))}"]`)) || void 0 === Me || Me.focus(), OB()
+                                    var Lr;
+                                    null === (Lr = document.querySelector(`[data-docs-track="${CSS.escape(pp(rr.name,rr.isSong))}"]`)) || void 0 === Lr || Lr.focus(), Zp()
                                   },
-                                  children: (0, de.jsx)(Oe, {
+                                  children: (0, Br.jsx)(er, {
                                     name: "cross"
                                   })
                                 })]
                               })
                             })
                           }
-                          var HE = Pe(36);
-                          const qE = "docsTheme",
-                            zE = window.matchMedia("(prefers-color-scheme: light)");
+                          var hK = tr(50);
+                          const mK = "docsTheme",
+                            GK = window.matchMedia("(prefers-color-scheme: light)");
 
-                          function pE(ee) {
+                          function QK(rr) {
                             let {
-                              theme: Me,
-                              onChange: Pe
-                            } = ee;
-                            const Be = "dark" === Me ? "light" : "dark";
-                            return (0, de.jsx)("button", {
+                              theme: Lr,
+                              onChange: tr
+                            } = rr;
+                            const pr = "dark" === Lr ? "light" : "dark";
+                            return (0, Br.jsx)("button", {
                               type: "button",
                               className: "DocsIconButton DocsThemeToggle",
-                              "aria-label": `Switch to ${Be} theme`,
-                              title: `Switch to ${Be} theme`,
+                              "aria-label": `Switch to ${pr} theme`,
+                              title: `Switch to ${pr} theme`,
                               onClick: () => {
-                                Pe(Be)
+                                tr(pr)
                               },
-                              children: (0, de.jsx)(Oe, {
-                                name: "dark" === Me ? "moon" : "sun"
+                              children: (0, Br.jsx)(er, {
+                                name: "dark" === Lr ? "moon" : "sun"
                               })
                             })
                           }
-                          const cE = "https://github.com/Bloxdy/code-api",
-                            jE = "https://discord.gg/playbloxd",
-                            sE = 180,
-                            hE = /Mac|iPhone|iPad/.test(navigator.userAgent);
+                          const VK = "https://github.com/Bloxdy/code-api",
+                            zK = "https://discord.gg/playbloxd",
+                            UK = 180,
+                            rC = /Mac|iPhone|iPad/.test(navigator.userAgent);
 
-                          function tE(ee) {
+                          function LC(rr) {
                             let {
-                              basePath: Me,
-                              activePageId: Pe,
-                              onNavigate: Be
-                            } = ee;
-                            return (0, de.jsx)("nav", {
+                              basePath: Lr,
+                              activePageId: tr,
+                              onNavigate: pr
+                            } = rr;
+                            return (0, Br.jsx)("nav", {
                               className: "DocsNav",
                               "aria-label": "Documentation",
-                              children: ye.map((ee => (0, de.jsxs)("div", {
+                              children: Wr.map((rr => (0, Br.jsxs)("div", {
                                 className: "DocsNavGroup",
-                                children: [(0, de.jsx)("div", {
+                                children: [(0, Br.jsx)("div", {
                                   className: "DocsNavGroupTitle",
-                                  children: ee.title
-                                }), ee.pageIds.map((ee => {
-                                  var fe;
-                                  const Qe = Le(ee);
-                                  return (0, de.jsxs)(Ne.d, {
-                                    to: He(Me, Qe),
-                                    className: Ee()("DocsNavLink", {
-                                      Active: Qe.id === Pe
+                                  children: rr.title
+                                }), rr.pageIds.map((rr => {
+                                  var sr;
+                                  const br = Pr(rr);
+                                  return (0, Br.jsxs)(Cr.c, {
+                                    to: Xr(Lr, br),
+                                    className: Kr()("DocsNavLink", {
+                                      Active: br.id === tr
                                     }),
-                                    "aria-current": Qe.id === Pe ? "page" : void 0,
-                                    onClick: Be,
-                                    children: [(0, de.jsx)(Oe, {
-                                      name: Qe.icon
-                                    }), (0, de.jsx)("span", {
-                                      children: null !== (fe = Qe.navTitle) && void 0 !== fe ? fe : Qe.title
+                                    "aria-current": br.id === tr ? "page" : void 0,
+                                    onClick: pr,
+                                    children: [(0, Br.jsx)(er, {
+                                      name: br.icon
+                                    }), (0, Br.jsx)("span", {
+                                      children: null !== (sr = br.navTitle) && void 0 !== sr ? sr : br.title
                                     })]
-                                  }, Qe.id)
+                                  }, br.id)
                                 }))]
-                              }, ee.title)))
+                              }, rr.title)))
                             })
                           }
 
-                          function eN(ee) {
+                          function tC(rr) {
                             let {
-                              basePath: Me,
-                              pageId: Pe
-                            } = ee;
-                            const Be = ye.flatMap((ee => ee.pageIds)),
-                              fe = Be.indexOf(Pe),
-                              Ee = fe > 0 ? Le(Be[fe - 1]) : null,
-                              Qe = fe < Be.length - 1 ? Le(Be[fe + 1]) : null;
-                            return (0, de.jsxs)("nav", {
+                              basePath: Lr,
+                              pageId: tr
+                            } = rr;
+                            const pr = Wr.flatMap((rr => rr.pageIds)),
+                              sr = pr.indexOf(tr),
+                              Kr = sr > 0 ? Pr(pr[sr - 1]) : null,
+                              br = sr < pr.length - 1 ? Pr(pr[sr + 1]) : null;
+                            return (0, Br.jsxs)("nav", {
                               className: "DocsPager",
                               "aria-label": "Pages",
-                              children: [Ee ? (0, de.jsxs)(Ne.d, {
+                              children: [Kr ? (0, Br.jsxs)(Cr.c, {
                                 className: "DocsPagerLink Previous",
-                                to: He(Me, Ee),
-                                children: [(0, de.jsx)("span", {
+                                to: Xr(Lr, Kr),
+                                children: [(0, Br.jsx)("span", {
                                   className: "DocsPagerLabel",
                                   children: "Previous"
-                                }), (0, de.jsx)("span", {
+                                }), (0, Br.jsx)("span", {
                                   className: "DocsPagerTitle",
-                                  children: Ee.title
+                                  children: Kr.title
                                 })]
-                              }) : (0, de.jsx)("span", {}), Qe && (0, de.jsxs)(Ne.d, {
+                              }) : (0, Br.jsx)("span", {}), br && (0, Br.jsxs)(Cr.c, {
                                 className: "DocsPagerLink Next",
-                                to: He(Me, Qe),
-                                children: [(0, de.jsx)("span", {
+                                to: Xr(Lr, br),
+                                children: [(0, Br.jsx)("span", {
                                   className: "DocsPagerLabel",
                                   children: "Next"
-                                }), (0, de.jsx)("span", {
+                                }), (0, Br.jsx)("span", {
                                   className: "DocsPagerTitle",
-                                  children: Qe.title
+                                  children: br.title
                                 })]
                               })]
                             })
                           }
 
-                          function MN(ee) {
+                          function pC(rr) {
                             let {
-                              basePath: Me,
-                              embedded: Pe = !1
-                            } = ee;
+                              basePath: Lr,
+                              embedded: tr = !1
+                            } = rr;
                             const {
-                              pageSlug: fe = ""
-                            } = (0, Qe.A)(), ge = (0, Qe.r)(), Ue = (0, Qe.t)(), Ke = (ke = fe, Ve.find((ee => ee.slug === ke)));
-                            var ke;
-                            const [ie, me] = function() {
-                              const [ee, Me] = (0, Be.useState)((() => {
-                                const ee = HE.k.getItem(qE);
-                                return "dark" === ee || "light" === ee ? ee : null
-                              })), [Pe, fe] = (0, Be.useState)(zE.matches ? "light" : "dark");
-                              return (0, Be.useEffect)((() => {
-                                const ee = () => {
-                                  fe(zE.matches ? "light" : "dark")
+                              pageSlug: sr = ""
+                            } = (0, br.x)(), Sr = (0, br.p)(), Rr = (0, br.s)(), Nr = (yr = sr, Jr.find((rr => rr.slug === yr)));
+                            var yr;
+                            const [qr, ar] = function() {
+                              const [rr, Lr] = (0, pr.useState)((() => {
+                                const rr = hK.h.getItem(mK);
+                                return "dark" === rr || "light" === rr ? rr : null
+                              })), [tr, sr] = (0, pr.useState)(GK.matches ? "light" : "dark");
+                              return (0, pr.useEffect)((() => {
+                                const rr = () => {
+                                  sr(GK.matches ? "light" : "dark")
                                 };
-                                return zE.addEventListener("change", ee), () => {
-                                  zE.removeEventListener("change", ee)
+                                return GK.addEventListener("change", rr), () => {
+                                  GK.removeEventListener("change", rr)
                                 }
-                              }), []), [null !== ee && void 0 !== ee ? ee : Pe, ee => {
-                                HE.k.setItem(qE, ee), Me(ee)
+                              }), []), [null !== rr && void 0 !== rr ? rr : tr, rr => {
+                                hK.h.setItem(mK, rr), Lr(rr)
                               }]
-                            }(), [Re, ue] = (0, Be.useState)(null), [Ze, Se] = (0, Be.useState)(!1), [re, Ie] = (0, Be.useState)(!1), [De, ve] = (0, Be.useState)([]), ne = function(ee, Me) {
-                              const [Pe, fe] = (0, Be.useState)("");
-                              return (0, Be.useEffect)((() => {
-                                if (!Me) return;
-                                let Pe = 0;
-                                const Be = () => {
-                                    var Be, Ee;
-                                    Pe = 0;
-                                    const Ne = Me.getBoundingClientRect().top + sE;
-                                    let Qe = null !== (Be = null === (Ee = ee[0]) || void 0 === Ee ? void 0 : Ee.anchor) && void 0 !== Be ? Be : "";
-                                    for (const Me of ee) {
-                                      const ee = document.getElementById(Me.anchor);
-                                      ee && ee.getBoundingClientRect().top <= Ne && (Qe = Me.anchor)
+                            }(), [Zr, vr] = (0, pr.useState)(null), [wr, xr] = (0, pr.useState)(!1), [jr, gr] = (0, pr.useState)(!1), [cr, fr] = (0, pr.useState)([]), ur = function(rr, Lr) {
+                              const [tr, sr] = (0, pr.useState)("");
+                              return (0, pr.useEffect)((() => {
+                                if (!Lr) return;
+                                let tr = 0;
+                                const pr = () => {
+                                    var pr, Kr;
+                                    tr = 0;
+                                    const Cr = Lr.getBoundingClientRect().top + UK;
+                                    let br = null !== (pr = null === (Kr = rr[0]) || void 0 === Kr ? void 0 : Kr.anchor) && void 0 !== pr ? pr : "";
+                                    for (const Lr of rr) {
+                                      const rr = document.getElementById(Lr.anchor);
+                                      rr && rr.getBoundingClientRect().top <= Cr && (br = Lr.anchor)
                                     }
-                                    Me.scrollTop + Me.clientHeight >= Me.scrollHeight - 2 && Me.scrollTop > 0 && ee.length > 0 && (Qe = ee[ee.length - 1].anchor), fe(Qe)
+                                    Lr.scrollTop + Lr.clientHeight >= Lr.scrollHeight - 2 && Lr.scrollTop > 0 && rr.length > 0 && (br = rr[rr.length - 1].anchor), sr(br)
                                   },
-                                  Ee = () => {
-                                    Pe || (Pe = requestAnimationFrame(Be))
+                                  Kr = () => {
+                                    tr || (tr = requestAnimationFrame(pr))
                                   };
-                                return Be(), Me.addEventListener("scroll", Ee, {
+                                return pr(), Lr.addEventListener("scroll", Kr, {
                                   passive: !0
                                 }), () => {
-                                  cancelAnimationFrame(Pe), Me.removeEventListener("scroll", Ee)
+                                  cancelAnimationFrame(tr), Lr.removeEventListener("scroll", Kr)
                                 }
-                              }), [ee, Me]), Pe
-                            }(De, Re), Ae = "" === fe && ge.hash ? function(ee) {
-                              const Me = (0, be.n)(ee);
-                              if (Ye(Le("welcome"), Me)) return null;
-                              const Pe = Object.hasOwn(xe, Me) ? xe[Me] : null;
-                              if (Pe) return {
-                                page: Le(Pe.pageId),
-                                anchor: Pe.anchor
+                              }), [rr, Lr]), tr
+                            }(cr, Zr), Hr = "" === sr && Sr.hash ? function(rr) {
+                              const Lr = (0, lr.u)(rr);
+                              if (Ar(Pr("welcome"), Lr)) return null;
+                              const tr = Object.hasOwn(Ir, Lr) ? Ir[Lr] : null;
+                              if (tr) return {
+                                page: Pr(tr.pageId),
+                                anchor: tr.anchor
                               };
-                              const Be = Le("readme");
-                              return Ye(Be, Me) ? {
-                                page: Be,
-                                anchor: Me
-                              } : Te(`#${Me}`)
-                            }(ge.hash) : null;
-                            (0, Be.useEffect)((() => (Fe.d.set({
+                              const pr = Pr("readme");
+                              return Ar(pr, Lr) ? {
+                                page: pr,
+                                anchor: Lr
+                              } : dr(`#${Lr}`)
+                            }(Sr.hash) : null;
+                            (0, pr.useEffect)((() => (kr.d.set({
                               musicOnFromPage: !1
                             }), () => {
-                              Fe.d.set({
+                              kr.d.set({
                                 musicOnFromPage: !0
-                              }), OB()
-                            })), []), (0, Be.useEffect)((() => {
-                              const ee = ee => {
-                                const Me = ee.target;
-                                if (Me.closest(".DocsTextDialog")) return;
-                                const Pe = Me.isContentEditable || ["INPUT", "TEXTAREA", "SELECT"].includes(Me.tagName);
-                                "k" === ee.key && (ee.metaKey || ee.ctrlKey) || "/" === ee.key && !Pe ? (ee.preventDefault(), Ie(!0)) : "Escape" === ee.key && Se(!1)
+                              }), Zp()
+                            })), []), (0, pr.useEffect)((() => {
+                              const rr = rr => {
+                                const Lr = rr.target;
+                                if (Lr.closest(".DocsTextDialog")) return;
+                                const tr = Lr.isContentEditable || ["INPUT", "TEXTAREA", "SELECT"].includes(Lr.tagName);
+                                "k" === rr.key && (rr.metaKey || rr.ctrlKey) || "/" === rr.key && !tr ? (rr.preventDefault(), gr(!0)) : "Escape" === rr.key && xr(!1)
                               };
-                              return window.addEventListener("keydown", ee), () => {
-                                window.removeEventListener("keydown", ee)
+                              return window.addEventListener("keydown", rr), () => {
+                                window.removeEventListener("keydown", rr)
                               }
                             }), []);
-                            const ae = (0, Be.useRef)(null);
-                            (0, Be.useLayoutEffect)((() => {
-                              var ee, Me;
-                              if (!Re) return;
-                              const Pe = ae.current === ge.pathname;
-                              ae.current = ge.pathname;
-                              const Be = (0, be.n)(ge.hash),
-                                fe = Be ? document.getElementById(Be) : null;
-                              if (null === (ee = Re.querySelector(".DocsTargeted")) || void 0 === ee || ee.classList.remove("DocsTargeted"), null === fe || void 0 === fe || null === (Me = fe.closest(".DocsCard, .DocsParam, .DocsTile, .DocsSoundTile")) || void 0 === Me || Me.classList.add("DocsTargeted"), fe) {
-                                var Ee;
-                                const ee = fe.matches(".DocsTile, .DocsSoundTile, .DocsCatalogueTile");
-                                (null !== (Ee = fe.closest(".DocsChangelogEntry")) && void 0 !== Ee ? Ee : fe).scrollIntoView({
-                                  block: ee ? "center" : "start",
-                                  behavior: Pe ? "smooth" : "auto"
+                            const Er = (0, pr.useRef)(null);
+                            (0, pr.useLayoutEffect)((() => {
+                              var rr, Lr;
+                              if (!Zr) return;
+                              const tr = Er.current === Sr.pathname;
+                              Er.current = Sr.pathname;
+                              const pr = (0, lr.u)(Sr.hash),
+                                sr = pr ? document.getElementById(pr) : null;
+                              if (null === (rr = Zr.querySelector(".DocsTargeted")) || void 0 === rr || rr.classList.remove("DocsTargeted"), null === sr || void 0 === sr || null === (Lr = sr.closest(".DocsCard, .DocsParam, .DocsTile, .DocsSoundTile")) || void 0 === Lr || Lr.classList.add("DocsTargeted"), sr) {
+                                var Kr;
+                                const rr = sr.matches(".DocsTile, .DocsSoundTile, .DocsCatalogueTile");
+                                (null !== (Kr = sr.closest(".DocsChangelogEntry")) && void 0 !== Kr ? Kr : sr).scrollIntoView({
+                                  block: rr ? "center" : "start",
+                                  behavior: tr ? "smooth" : "auto"
                                 })
-                              } else Pe || Re.scrollTo({
+                              } else tr || Zr.scrollTo({
                                 top: 0
                               })
-                            }), [Re, ge.pathname, ge.hash, ge.key]);
-                            const oe = (0, Be.useCallback)((() => {
-                                Se(!1)
+                            }), [Zr, Sr.pathname, Sr.hash, Sr.key]);
+                            const Yr = (0, pr.useCallback)((() => {
+                                xr(!1)
                               }), []),
-                              we = (0, Be.useCallback)((ee => {
-                                Ue({
-                                  hash: ee
+                              Fr = (0, pr.useCallback)((rr => {
+                                Rr({
+                                  hash: rr
                                 })
-                              }), [Ue]);
-                            if (Ae) return (0, de.jsx)(Qe.c, {
+                              }), [Rr]);
+                            if (Hr) return (0, Br.jsx)(br.c, {
                               replace: !0,
-                              to: He(Me, Ae.page, Ae.anchor)
+                              to: Xr(Lr, Hr.page, Hr.anchor)
                             });
-                            if (!Ke) return (0, de.jsx)(Qe.c, {
+                            if (!Nr) return (0, Br.jsx)(br.c, {
                               replace: !0,
-                              to: Me
+                              to: Lr
                             });
-                            const Je = Pe ? "div" : "main";
-                            return (0, de.jsx)(dM.Provider, {
-                              value: Me,
-                              children: (0, de.jsx)(mM.Provider, {
-                                value: Re,
-                                children: (0, de.jsxs)("div", {
-                                  ref: ue,
-                                  className: Ee()("DocsSite", {
-                                    Embedded: Pe,
-                                    NavOpen: Ze
+                            const ir = tr ? "div" : "main";
+                            return (0, Br.jsx)(BL.Provider, {
+                              value: Lr,
+                              children: (0, Br.jsx)(aL.Provider, {
+                                value: Zr,
+                                children: (0, Br.jsxs)("div", {
+                                  ref: vr,
+                                  className: Kr()("DocsSite", {
+                                    Embedded: tr,
+                                    NavOpen: wr
                                   }),
-                                  "data-theme": ie,
-                                  children: [(0, de.jsxs)("header", {
+                                  "data-theme": qr,
+                                  children: [(0, Br.jsxs)("header", {
                                     className: "DocsTopBar",
-                                    children: [(0, de.jsx)("button", {
+                                    children: [(0, Br.jsx)("button", {
                                       type: "button",
                                       className: "DocsIconButton DocsMenuButton",
-                                      "aria-label": Ze ? "Close menu" : "Open menu",
-                                      "aria-expanded": Ze,
+                                      "aria-label": wr ? "Close menu" : "Open menu",
+                                      "aria-expanded": wr,
                                       onClick: () => {
-                                        Se(!Ze)
+                                        xr(!wr)
                                       },
-                                      children: (0, de.jsx)(Oe, {
-                                        name: Ze ? "cross" : "menu"
+                                      children: (0, Br.jsx)(er, {
+                                        name: wr ? "cross" : "menu"
                                       })
-                                    }), (0, de.jsxs)(Ne.d, {
-                                      to: Me,
+                                    }), (0, Br.jsxs)(Cr.c, {
+                                      to: Lr,
                                       className: "DocsBrand",
-                                      children: [(0, de.jsx)("img", {
+                                      children: [(0, Br.jsx)("img", {
                                         src: "/favicon.svg",
                                         alt: "",
                                         width: 28,
                                         height: 28
-                                      }), (0, de.jsx)("span", {
+                                      }), (0, Br.jsx)("span", {
                                         className: "DocsBrandName",
                                         children: "Bloxd"
-                                      }), (0, de.jsx)("span", {
+                                      }), (0, Br.jsx)("span", {
                                         className: "DocsBrandTag",
                                         children: "Code API"
                                       })]
-                                    }), (0, de.jsxs)("button", {
+                                    }), (0, Br.jsxs)("button", {
                                       type: "button",
                                       className: "DocsSearchTrigger",
                                       onClick: () => {
-                                        Ie(!0)
+                                        gr(!0)
                                       },
-                                      children: [(0, de.jsx)(Oe, {
+                                      children: [(0, Br.jsx)(er, {
                                         name: "magnifying-glass"
-                                      }), (0, de.jsx)("span", {
+                                      }), (0, Br.jsx)("span", {
                                         className: "DocsSearchTriggerLabel",
                                         children: "Search docs"
-                                      }), (0, de.jsxs)("kbd", {
-                                        children: [hE ? "\u2318" : "Ctrl", " K"]
+                                      }), (0, Br.jsxs)("kbd", {
+                                        children: [rC ? "\u2318" : "Ctrl", " K"]
                                       })]
-                                    }), (0, de.jsxs)("div", {
+                                    }), (0, Br.jsxs)("div", {
                                       className: "DocsTopBarLinks",
-                                      children: [(0, de.jsxs)("a", {
-                                        href: jE,
+                                      children: [(0, Br.jsxs)("a", {
+                                        href: zK,
                                         target: "_blank",
                                         rel: "noopener noreferrer",
                                         className: "DocsTopBarLink",
-                                        children: [(0, de.jsx)(Oe, {
+                                        children: [(0, Br.jsx)(er, {
                                           name: "discord"
-                                        }), (0, de.jsx)("span", {
+                                        }), (0, Br.jsx)("span", {
                                           children: "Discord"
                                         })]
-                                      }), (0, de.jsxs)("a", {
-                                        href: cE,
+                                      }), (0, Br.jsxs)("a", {
+                                        href: VK,
                                         target: "_blank",
                                         rel: "noopener noreferrer",
                                         className: "DocsTopBarLink",
-                                        children: [(0, de.jsx)(Oe, {
+                                        children: [(0, Br.jsx)(er, {
                                           name: "external-link"
-                                        }), (0, de.jsx)("span", {
+                                        }), (0, Br.jsx)("span", {
                                           children: "GitHub"
                                         })]
-                                      }), !Pe && (0, de.jsxs)(Ne.d, {
+                                      }), !tr && (0, Br.jsxs)(Cr.c, {
                                         to: "/",
                                         className: "DocsTopBarLink DocsPlayLink",
-                                        children: [(0, de.jsx)(Oe, {
+                                        children: [(0, Br.jsx)(er, {
                                           name: "play"
-                                        }), (0, de.jsx)("span", {
+                                        }), (0, Br.jsx)("span", {
                                           children: "Play Bloxd"
                                         })]
-                                      }), (0, de.jsx)(pE, {
-                                        theme: ie,
-                                        onChange: me
+                                      }), (0, Br.jsx)(QK, {
+                                        theme: qr,
+                                        onChange: ar
                                       })]
                                     })]
-                                  }), (0, de.jsxs)("div", {
+                                  }), (0, Br.jsxs)("div", {
                                     className: "DocsSiteBody",
-                                    children: [(0, de.jsx)("aside", {
+                                    children: [(0, Br.jsx)("aside", {
                                       className: "DocsSidebar",
-                                      children: (0, de.jsx)(tE, {
-                                        basePath: Me,
-                                        activePageId: Ke.id,
-                                        onNavigate: oe
+                                      children: (0, Br.jsx)(LC, {
+                                        basePath: Lr,
+                                        activePageId: Nr.id,
+                                        onNavigate: Yr
                                       })
-                                    }), (0, de.jsx)("div", {
+                                    }), (0, Br.jsx)("div", {
                                       className: "DocsNavScrim",
-                                      onClick: oe
-                                    }), (0, de.jsxs)(Je, {
+                                      onClick: Yr
+                                    }), (0, Br.jsxs)(ir, {
                                       className: "DocsMain",
-                                      children: [(0, de.jsx)(bE, {
-                                        page: Ke,
-                                        onTocChange: ve
-                                      }, Ke.id), (0, de.jsx)(eN, {
-                                        basePath: Me,
-                                        pageId: Ke.id
+                                      children: [(0, Br.jsx)(uK, {
+                                        page: Nr,
+                                        onTocChange: fr
+                                      }, Nr.id), (0, Br.jsx)(tC, {
+                                        basePath: Lr,
+                                        pageId: Nr.id
                                       })]
-                                    }), (0, de.jsx)("aside", {
-                                      className: Ee()("DocsToc", {
-                                        Timeline: "changelog" === Ke.layout
+                                    }), (0, Br.jsx)("aside", {
+                                      className: Kr()("DocsToc", {
+                                        Timeline: "changelog" === Nr.layout
                                       }),
                                       "aria-label": "On this page",
-                                      children: (0, de.jsx)(aE, {
-                                        isChangelog: "changelog" === Ke.layout,
-                                        toc: De,
-                                        activeAnchor: ne,
-                                        onNavigate: we
+                                      children: (0, Br.jsx)(FK, {
+                                        isChangelog: "changelog" === Nr.layout,
+                                        toc: cr,
+                                        activeAnchor: ur,
+                                        onNavigate: Fr
                                       })
                                     })]
-                                  }), (0, de.jsx)(xE, {}), re && (0, de.jsx)(YE, {
-                                    basePath: Me,
+                                  }), (0, Br.jsx)(MK, {}), jr && (0, Br.jsx)(IK, {
+                                    basePath: Lr,
                                     onClose: () => {
-                                      Ie(!1)
+                                      gr(!1)
                                     }
                                   })]
                                 })
                               })
                             })
                           }
-                        }, 5994: (ee, Me, Pe) => {
-                          Pe.d(Me, {
-                            b: () => Qe
+                        }, 6111: (rr, Lr, tr) => {
+                          tr.d(Lr, {
+                            d: () => br
                           });
-                          var Be = Pe(59),
-                            fe = Pe(340),
-                            Ee = Pe(2261),
-                            Ne = Pe(1456);
+                          var pr = tr(72),
+                            sr = tr(375),
+                            Kr = tr(2227),
+                            Cr = tr(1423);
 
-                          function Qe(ee) {
+                          function br(rr) {
                             let {
-                              text: Me
-                            } = ee;
-                            const Pe = [];
-                            let Qe = "";
-                            return (0, fe.xc)(Me).forEach(((ee, Me) => {
-                              if ("string" === typeof ee || !(0, Ee.h)(ee.icon)) return void(Qe += "string" === typeof ee ? ee : ee.icon);
-                              const fe = Math.max(0, Qe.trimEnd().search(/\S{1,12}$/));
-                              Pe.push((0, Ne.jsxs)(Be.Fragment, {
-                                children: [Qe.slice(0, fe), (0, Ne.jsxs)("span", {
+                              text: Lr
+                            } = rr;
+                            const tr = [];
+                            let br = "";
+                            return (0, sr._b)(Lr).forEach(((rr, Lr) => {
+                              if ("string" === typeof rr || !(0, Kr.d)(rr.icon)) return void(br += "string" === typeof rr ? rr : rr.icon);
+                              const sr = Math.max(0, br.trimEnd().search(/\S{1,12}$/));
+                              tr.push((0, Cr.jsxs)(pr.Fragment, {
+                                children: [br.slice(0, sr), (0, Cr.jsxs)("span", {
                                   className: "InlineIconTextGlue",
-                                  children: [Qe.slice(fe), (0, Ne.jsx)("span", {
+                                  children: [br.slice(sr), (0, Cr.jsx)("span", {
                                     className: "InlineIconTextIcon",
                                     role: "img",
-                                    "aria-label": ee.icon,
-                                    children: (0, Ne.jsx)(Ee.d, {
-                                      itemName: ee.icon,
+                                    "aria-label": rr.icon,
+                                    children: (0, Cr.jsx)(Kr.b, {
+                                      itemName: rr.icon,
                                       amount: 0
                                     })
                                   })]
                                 })]
-                              }, Me)), Qe = ""
-                            })), Pe.push(Qe), (0, Ne.jsx)(Ne.Fragment, {
-                              children: Pe
+                              }, Lr)), br = ""
+                            })), tr.push(br), (0, Cr.jsx)(Cr.Fragment, {
+                              children: tr
                             })
                           }
-                        }, 5906: (ee, Me, Pe) => {
-                          Pe.d(Me, {
-                            e: () => Ze,
-                            d: () => ue
+                        }, 6045: (rr, Lr, tr) => {
+                          tr.d(Lr, {
+                            d: () => wr,
+                            c: () => vr
                           });
-                          var Be = Pe(59),
-                            fe = Pe(1697),
-                            Ee = Pe(5913),
-                            Ne = Pe(2242),
-                            Qe = Pe(5919),
-                            Fe = Pe(1456);
-                          const ge = (0, Be.memo)((function(ee) {
+                          var pr = tr(72),
+                            sr = tr(1669),
+                            Kr = tr(6049),
+                            Cr = tr(2207),
+                            br = tr(6055),
+                            kr = tr(1423);
+                          const Sr = (0, pr.memo)((function(rr) {
                             let {
-                              initialParameters: Me
-                            } = ee;
-                            const Pe = (0, Be.useRef)(null),
-                              fe = (0, Be.useRef)(null),
-                              Ee = (0, Be.useRef)(0),
-                              ge = (0, Be.useRef)(null),
-                              Ue = Me.description,
-                              Ke = Me.nB,
+                              initialParameters: Lr
+                            } = rr;
+                            const tr = (0, pr.useRef)(null),
+                              sr = (0, pr.useRef)(null),
+                              Kr = (0, pr.useRef)(0),
+                              Sr = (0, pr.useRef)(null),
+                              Rr = Lr.description,
+                              Nr = Lr.Yp,
                               {
-                                scale: ke,
-                                rotation: ie
-                              } = null !== Me && void 0 !== Me ? Me : {},
-                              de = (0, Qe.d)();
-                            return (0, Be.useEffect)((() => {
-                              const ee = de.onFrame((() => {
-                                const ee = de.getState();
-                                if (!ee.isActive || !Pe.current || !fe.current) return;
-                                const Me = ee.state;
-                                if (Pe.current.value = Me.progress, Me.clickCount > Ee.current) {
-                                  Ee.current = Me.clickCount;
-                                  const ee = fe.current;
-                                  ee.classList.add("pulse"), ge.current = setTimeout((() => {
-                                    ee.classList.remove("pulse")
+                                scale: yr,
+                                rotation: qr
+                              } = null !== Lr && void 0 !== Lr ? Lr : {},
+                              Br = (0, br.g)();
+                            return (0, pr.useEffect)((() => {
+                              const rr = Br.onFrame((() => {
+                                const rr = Br.getState();
+                                if (!rr.isActive || !tr.current || !sr.current) return;
+                                const Lr = rr.state;
+                                if (tr.current.value = Lr.progress, Lr.clickCount > Kr.current) {
+                                  Kr.current = Lr.clickCount;
+                                  const rr = sr.current;
+                                  rr.classList.add("pulse"), Sr.current = setTimeout((() => {
+                                    rr.classList.remove("pulse")
                                   }), 100)
                                 }
                               }));
                               return () => {
-                                clearTimeout(ge.current), ee()
+                                clearTimeout(Sr.current), rr()
                               }
-                            }), [de]), (0, Fe.jsx)(Fe.Fragment, {
-                              children: (0, Fe.jsxs)("div", {
+                            }), [Br]), (0, kr.jsx)(kr.Fragment, {
+                              children: (0, kr.jsxs)("div", {
                                 className: "QTEProgressBarWrapper",
                                 style: {
-                                  ...null !== ke && {
-                                    "--scale": ke
+                                  ...null !== yr && {
+                                    "--scale": yr
                                   },
-                                  ...null !== ie && {
-                                    "--rotation": `${ie}deg`
+                                  ...null !== qr && {
+                                    "--rotation": `${qr}deg`
                                   }
                                 },
-                                children: [(0, Fe.jsx)("progress", {
+                                children: [(0, kr.jsx)("progress", {
                                   id: "catch",
                                   max: 100,
                                   className: "QTEProgressBar",
-                                  ref: Pe
-                                }), (0, Fe.jsx)("span", {
+                                  ref: tr
+                                }), (0, kr.jsx)("span", {
                                   className: "QTEProgressBarInteractionIndicator",
-                                  ref: fe,
-                                  children: (0, Fe.jsx)(Ne.e, {
+                                  ref: sr,
+                                  children: (0, kr.jsx)(Cr.c, {
                                     text: [{
-                                      icon: Ke
+                                      icon: Nr
                                     }]
                                   })
-                                }), (0, Fe.jsx)("div", {
+                                }), (0, kr.jsx)("div", {
                                   className: "QTEProgressBarDescription",
-                                  children: (0, Fe.jsx)(Ne.e, {
-                                    text: Ue
+                                  children: (0, kr.jsx)(Cr.c, {
+                                    text: Rr
                                   })
                                 })]
                               })
                             })
                           }));
-                          var Ue = Pe(1251),
-                            Ke = Pe.n(Ue);
-                          const ke = 2 * Math.PI * 90,
-                            ie = (0, Be.memo)((function(ee) {
+                          var Rr = tr(1218),
+                            Nr = tr.n(Rr);
+                          const yr = 2 * Math.PI * 90,
+                            qr = (0, pr.memo)((function(rr) {
                               let {
-                                initialParameters: Me
-                              } = ee;
-                              const Pe = (0, Be.useRef)(null),
-                                fe = (0, Be.useRef)(null),
-                                Ee = (0, Be.useRef)(null),
-                                ge = Me.label,
-                                Ue = Me.icon,
-                                ie = Me.oB,
+                                initialParameters: Lr
+                              } = rr;
+                              const tr = (0, pr.useRef)(null),
+                                sr = (0, pr.useRef)(null),
+                                Kr = (0, pr.useRef)(null),
+                                Sr = Lr.label,
+                                Rr = Lr.icon,
+                                qr = Lr.Dp,
                                 {
-                                  scale: de,
-                                  rotation: me,
-                                  wB: Oe
-                                } = null !== Me && void 0 !== Me ? Me : {},
-                                Re = (0, Qe.d)();
-                              return (0, Be.useEffect)((() => {
-                                const ee = Re.onFrame((() => {
-                                  var ee, Me;
-                                  const Be = Re.getState();
-                                  if (!Be.isActive || !fe.current) return;
-                                  const Ne = Be.state,
-                                    Qe = null !== (ee = Ne.timeRemaining) && void 0 !== ee ? ee : 0,
-                                    Fe = null !== (Me = Ne.aB) && void 0 !== Me ? Me : 1,
-                                    ge = ke * (1 - Qe / Fe);
-                                  fe.current.style.strokeDashoffset = `${ge}`, Pe.current && (Pe.current.style.opacity = Qe > 0 ? "1" : "0"), Ee.current && ie && (Ee.current.textContent = `${(Qe/1e3).toFixed(1)}s`)
+                                  scale: Br,
+                                  rotation: ar,
+                                  Tp: er
+                                } = null !== Lr && void 0 !== Lr ? Lr : {},
+                                Zr = (0, br.g)();
+                              return (0, pr.useEffect)((() => {
+                                const rr = Zr.onFrame((() => {
+                                  var rr, Lr;
+                                  const pr = Zr.getState();
+                                  if (!pr.isActive || !sr.current) return;
+                                  const Cr = pr.state,
+                                    br = null !== (rr = Cr.timeRemaining) && void 0 !== rr ? rr : 0,
+                                    kr = null !== (Lr = Cr.np) && void 0 !== Lr ? Lr : 1,
+                                    Sr = yr * (1 - br / kr);
+                                  sr.current.style.strokeDashoffset = `${Sr}`, tr.current && (tr.current.style.opacity = br > 0 ? "1" : "0"), Kr.current && qr && (Kr.current.textContent = `${(br/1e3).toFixed(1)}s`)
                                 }));
                                 return () => {
-                                  ee()
+                                  rr()
                                 }
-                              }), [Re, ie]), (0, Fe.jsxs)("div", {
+                              }), [Zr, qr]), (0, kr.jsxs)("div", {
                                 className: "QTETimedClick",
-                                ref: Pe,
+                                ref: tr,
                                 style: {
-                                  ...null !== de && {
-                                    "--scale": de
+                                  ...null !== Br && {
+                                    "--scale": Br
                                   },
-                                  ...null !== me && {
-                                    "--rotation": `${me}deg`
+                                  ...null !== ar && {
+                                    "--rotation": `${ar}deg`
                                   }
                                 },
-                                children: [(0, Fe.jsxs)("div", {
+                                children: [(0, kr.jsxs)("div", {
                                   className: "QTETimedClickCircleContainer",
-                                  children: [(0, Fe.jsxs)("svg", {
+                                  children: [(0, kr.jsxs)("svg", {
                                     className: "QTETimedClickCircularProgress",
                                     viewBox: "0 0 200 200",
-                                    children: [(0, Fe.jsx)("circle", {
+                                    children: [(0, kr.jsx)("circle", {
                                       className: "QTETimedClickProgressTrack",
                                       cx: "100",
                                       cy: "100",
                                       r: 90,
                                       fill: "none",
                                       strokeWidth: "12"
-                                    }), (0, Fe.jsx)("circle", {
+                                    }), (0, kr.jsx)("circle", {
                                       className: "QTETimedClickProgressArc",
                                       cx: "100",
                                       cy: "100",
@@ -6067,80 +6067,80 @@ export const modules = {
                                       fill: "none",
                                       strokeWidth: "12",
                                       strokeLinecap: "square",
-                                      strokeDasharray: ke,
-                                      ref: fe
+                                      strokeDasharray: yr,
+                                      ref: sr
                                     })]
-                                  }), (0, Fe.jsx)("div", {
+                                  }), (0, kr.jsx)("div", {
                                     className: "QTETimedClickCenterContent",
-                                    children: (0, Fe.jsx)(Ne.e, {
+                                    children: (0, kr.jsx)(Cr.c, {
                                       text: [{
-                                        icon: Ue
+                                        icon: Rr
                                       }],
-                                      className: Ke()("QTETimedClickInnerText", {
-                                        QTETimedClickBreathe: Oe
+                                      className: Nr()("QTETimedClickInnerText", {
+                                        QTETimedClickBreathe: er
                                       })
                                     })
                                   })]
-                                }), (0, Fe.jsxs)("div", {
+                                }), (0, kr.jsxs)("div", {
                                   className: "QTETimedClickRightTextContainer",
-                                  children: [(0, Fe.jsx)(Ne.e, {
-                                    text: ge,
+                                  children: [(0, kr.jsx)(Cr.c, {
+                                    text: Sr,
                                     className: "QTETimedClickLabelText"
-                                  }), ie && (0, Fe.jsx)("span", {
+                                  }), qr && (0, kr.jsx)("span", {
                                     className: "QTETimedClickTimeText",
-                                    ref: Ee
+                                    ref: Kr
                                   })]
                                 })]
                               })
                             })),
-                            de = (0, Be.memo)((function(ee) {
+                            Br = (0, pr.memo)((function(rr) {
                               let {
-                                initialParameters: Me
-                              } = ee;
-                              const Pe = (0, Be.useRef)(null),
-                                fe = (0, Be.useRef)(null),
-                                Ee = (0, Be.useRef)(null),
-                                ge = (0, Be.useRef)(!1),
-                                Ue = Me.description,
-                                Ke = null === Me || void 0 === Me ? void 0 : Me.icon,
-                                ke = (0, Qe.d)();
-                              return (0, Be.useEffect)((() => {
-                                const ee = ke.onFrame((() => {
-                                  const ee = ke.getState();
-                                  if (!ee.isActive) return;
-                                  const Me = ee.state;
-                                  if (Pe.current) {
-                                    const ee = 100 * (Me.catchZonePosition - Me.XB / 2);
-                                    Pe.current.style.left = `${ee}%`, Pe.current.style.width = 100 * Me.XB + "%", Me.isCatching !== ge.current && (ge.current = Me.isCatching, Me.isCatching ? Pe.current.classList.add("catching") : Pe.current.classList.remove("catching"))
+                                initialParameters: Lr
+                              } = rr;
+                              const tr = (0, pr.useRef)(null),
+                                sr = (0, pr.useRef)(null),
+                                Kr = (0, pr.useRef)(null),
+                                Sr = (0, pr.useRef)(!1),
+                                Rr = Lr.description,
+                                Nr = null === Lr || void 0 === Lr ? void 0 : Lr.icon,
+                                yr = (0, br.g)();
+                              return (0, pr.useEffect)((() => {
+                                const rr = yr.onFrame((() => {
+                                  const rr = yr.getState();
+                                  if (!rr.isActive) return;
+                                  const Lr = rr.state;
+                                  if (tr.current) {
+                                    const rr = 100 * (Lr.catchZonePosition - Lr.Wp / 2);
+                                    tr.current.style.left = `${rr}%`, tr.current.style.width = 100 * Lr.Wp + "%", Lr.isCatching !== Sr.current && (Sr.current = Lr.isCatching, Lr.isCatching ? tr.current.classList.add("catching") : tr.current.classList.remove("catching"))
                                   }
-                                  fe.current && (fe.current.style.left = 100 * Me.moverPosition + "%"), Ee.current && (Ee.current.value = Me.progress)
+                                  sr.current && (sr.current.style.left = 100 * Lr.moverPosition + "%"), Kr.current && (Kr.current.value = Lr.progress)
                                 }));
                                 return () => {
-                                  ee()
+                                  rr()
                                 }
-                              }), [ke]), (0, Fe.jsxs)("div", {
+                              }), [yr]), (0, kr.jsxs)("div", {
                                 className: "QTEGravityBar",
-                                children: [(0, Fe.jsx)("div", {
+                                children: [(0, kr.jsx)("div", {
                                   className: "QTEGravityBarDescription",
-                                  children: (0, Fe.jsx)(Ne.e, {
-                                    text: Ue
+                                  children: (0, kr.jsx)(Cr.c, {
+                                    text: Rr
                                   })
-                                }), (0, Fe.jsx)("progress", {
+                                }), (0, kr.jsx)("progress", {
                                   max: 100,
                                   className: "QTEGravityBarProgress",
-                                  ref: Ee
-                                }), (0, Fe.jsxs)("div", {
+                                  ref: Kr
+                                }), (0, kr.jsxs)("div", {
                                   className: "QTEGravityBarTrack",
-                                  children: [(0, Fe.jsx)("div", {
+                                  children: [(0, kr.jsx)("div", {
                                     className: "QTEGravityBarCatchZone",
-                                    ref: Pe
-                                  }), (0, Fe.jsx)("div", {
+                                    ref: tr
+                                  }), (0, kr.jsx)("div", {
                                     className: "QTEGravityBarMover",
-                                    ref: fe,
-                                    children: (0, Fe.jsx)("span", {
-                                      children: Ke && (0, Fe.jsx)(Ne.e, {
+                                    ref: sr,
+                                    children: (0, kr.jsx)("span", {
+                                      children: Nr && (0, kr.jsx)(Cr.c, {
                                         text: [{
-                                          icon: Ke,
+                                          icon: Nr,
                                           style: {
                                             fontSize: "4rem"
                                           }
@@ -6151,1051 +6151,1051 @@ export const modules = {
                                 })]
                               })
                             }));
-                          var me = Pe(666);
-                          const Oe = (0, Be.memo)((function(ee) {
+                          var ar = tr(674);
+                          const er = (0, pr.memo)((function(rr) {
                               let {
-                                initialParameters: Me
-                              } = ee;
-                              const Pe = (0, Be.useRef)(null),
-                                fe = Me.label,
-                                Ee = Me.WB,
+                                initialParameters: Lr
+                              } = rr;
+                              const tr = (0, pr.useRef)(null),
+                                sr = Lr.label,
+                                Kr = Lr.Mp,
                                 {
-                                  icon: ge,
-                                  scale: Ue,
-                                  rotation: Ke
-                                } = null !== Me && void 0 !== Me ? Me : {},
-                                ke = 100 * (.5 - Ee / 2),
-                                ie = 100 * Ee,
-                                de = (0, Qe.d)();
-                              return (0, Be.useEffect)((() => {
-                                const ee = de.onFrame((() => {
-                                  const ee = de.getState();
-                                  if (!ee.isActive || !Pe.current) return;
-                                  const Me = ee.state;
-                                  Pe.current.style.left = 100 * Me.markerPosition + "%"
+                                  icon: Sr,
+                                  scale: Rr,
+                                  rotation: Nr
+                                } = null !== Lr && void 0 !== Lr ? Lr : {},
+                                yr = 100 * (.5 - Kr / 2),
+                                qr = 100 * Kr,
+                                Br = (0, br.g)();
+                              return (0, pr.useEffect)((() => {
+                                const rr = Br.onFrame((() => {
+                                  const rr = Br.getState();
+                                  if (!rr.isActive || !tr.current) return;
+                                  const Lr = rr.state;
+                                  tr.current.style.left = 100 * Lr.markerPosition + "%"
                                 }));
                                 return () => {
-                                  ee()
+                                  rr()
                                 }
-                              }), [de]), (0, Fe.jsxs)("div", {
+                              }), [Br]), (0, kr.jsxs)("div", {
                                 className: "QTEPrecisionBarWrapper",
                                 style: {
-                                  ...!(0, me.M)(Ue) && {
-                                    "--scale": Ue
+                                  ...!(0, ar.R)(Rr) && {
+                                    "--scale": Rr
                                   },
-                                  ...!(0, me.M)(Ke) && {
-                                    "--rotation": `${Ke}deg`
+                                  ...!(0, ar.R)(Nr) && {
+                                    "--rotation": `${Nr}deg`
                                   }
                                 },
-                                children: [ge && (0, Fe.jsx)(Ne.e, {
+                                children: [Sr && (0, kr.jsx)(Cr.c, {
                                   text: [{
-                                    icon: ge
+                                    icon: Sr
                                   }],
                                   className: "QTEPrecisionBarIcon"
-                                }), (0, Fe.jsxs)("div", {
+                                }), (0, kr.jsxs)("div", {
                                   className: "QTEPrecisionBarTrack",
-                                  children: [(0, Fe.jsx)("div", {
+                                  children: [(0, kr.jsx)("div", {
                                     className: "QTEPrecisionBarSuccessZone",
                                     style: {
-                                      left: `${ke}%`,
-                                      width: `${ie}%`
+                                      left: `${yr}%`,
+                                      width: `${qr}%`
                                     }
-                                  }), (0, Fe.jsx)("div", {
+                                  }), (0, kr.jsx)("div", {
                                     className: "QTEPrecisionBarMarker",
-                                    ref: Pe
+                                    ref: tr
                                   })]
-                                }), (0, Fe.jsx)("div", {
+                                }), (0, kr.jsx)("div", {
                                   className: "QTEPrecisionBarLabel",
-                                  children: (0, Fe.jsx)(Ne.e, {
-                                    text: fe
+                                  children: (0, kr.jsx)(Cr.c, {
+                                    text: sr
                                   })
                                 })]
                               })
                             })),
-                            Re = (0, Be.memo)((function(ee) {
+                            Zr = (0, pr.memo)((function(rr) {
                               let {
-                                initialParameters: Me
-                              } = ee;
-                              const Pe = (0, Be.useRef)(null),
-                                [fe, Ee] = (0, Be.useState)((() => new Array(Me.TB).fill("pending"))),
-                                [ge, Ue] = (0, Be.useState)((() => {
-                                  const ee = Me.qB;
-                                  return (0, me.M)(ee) || ee <= 0 ? [] : new Array(ee).fill("pending")
+                                initialParameters: Lr
+                              } = rr;
+                              const tr = (0, pr.useRef)(null),
+                                [sr, Kr] = (0, pr.useState)((() => new Array(Lr.mp).fill("pending"))),
+                                [Sr, Rr] = (0, pr.useState)((() => {
+                                  const rr = Lr.Vp;
+                                  return (0, ar.R)(rr) || rr <= 0 ? [] : new Array(rr).fill("pending")
                                 })),
-                                Ke = Me.label,
+                                Nr = Lr.label,
                                 {
-                                  icon: ke
-                                } = Me,
-                                ie = (0, Be.useRef)(0),
-                                de = (0, Be.useRef)(0),
-                                Oe = (0, Be.useRef)([]),
-                                Re = (0, Qe.d)();
-                              return (0, Be.useEffect)((() => {
-                                const ee = Re.onFrame((() => {
-                                  const ee = Re.getState();
-                                  if (!ee.isActive || !Pe.current) return;
-                                  const Me = ee.state,
-                                    Be = 30 + 60 * Me.outerCircleProgress;
-                                  if (Pe.current.setAttribute("r", String(Be)), !0 === Me.lastClickResult && Me.successes > ie.current) {
-                                    Pe.current.classList.remove("QTERhythmClickOuterCircle--miss"), Pe.current.classList.add("QTERhythmClickOuterCircle--hit");
-                                    const ee = setTimeout((() => {
-                                      var ee;
-                                      null === (ee = Pe.current) || void 0 === ee || ee.classList.remove("QTERhythmClickOuterCircle--hit")
+                                  icon: yr
+                                } = Lr,
+                                qr = (0, pr.useRef)(0),
+                                Br = (0, pr.useRef)(0),
+                                er = (0, pr.useRef)([]),
+                                Zr = (0, br.g)();
+                              return (0, pr.useEffect)((() => {
+                                const rr = Zr.onFrame((() => {
+                                  const rr = Zr.getState();
+                                  if (!rr.isActive || !tr.current) return;
+                                  const Lr = rr.state,
+                                    pr = 30 + 60 * Lr.outerCircleProgress;
+                                  if (tr.current.setAttribute("r", String(pr)), !0 === Lr.lastClickResult && Lr.successes > qr.current) {
+                                    tr.current.classList.remove("QTERhythmClickOuterCircle--miss"), tr.current.classList.add("QTERhythmClickOuterCircle--hit");
+                                    const rr = setTimeout((() => {
+                                      var rr;
+                                      null === (rr = tr.current) || void 0 === rr || rr.classList.remove("QTERhythmClickOuterCircle--hit")
                                     }), 200);
-                                    Oe.current.push(ee)
-                                  } else if (!1 === Me.lastClickResult && Me.misses > de.current) {
-                                    Pe.current.classList.remove("QTERhythmClickOuterCircle--hit"), Pe.current.classList.add("QTERhythmClickOuterCircle--miss");
-                                    const ee = setTimeout((() => {
-                                      var ee;
-                                      null === (ee = Pe.current) || void 0 === ee || ee.classList.remove("QTERhythmClickOuterCircle--miss")
+                                    er.current.push(rr)
+                                  } else if (!1 === Lr.lastClickResult && Lr.misses > Br.current) {
+                                    tr.current.classList.remove("QTERhythmClickOuterCircle--hit"), tr.current.classList.add("QTERhythmClickOuterCircle--miss");
+                                    const rr = setTimeout((() => {
+                                      var rr;
+                                      null === (rr = tr.current) || void 0 === rr || rr.classList.remove("QTERhythmClickOuterCircle--miss")
                                     }), 200);
-                                    Oe.current.push(ee)
+                                    er.current.push(rr)
                                   }
-                                  Me.successes === ie.current && Me.misses === de.current || (ie.current = Me.successes, de.current = Me.misses, Ee((ee => {
-                                    const Pe = [...ee];
-                                    for (let Be = 0; Be < Me.TB; Be++) Pe[Be] = Be < Me.successes ? "success" : "pending";
-                                    return Pe
-                                  })), Ue((ee => {
-                                    if (0 === ee.length) return ee;
-                                    const Pe = [...ee];
-                                    for (let Be = 0; Be < Pe.length; Be++) Pe[Be] = Be < Me.misses ? "miss" : "pending";
-                                    return Pe
+                                  Lr.successes === qr.current && Lr.misses === Br.current || (qr.current = Lr.successes, Br.current = Lr.misses, Kr((rr => {
+                                    const tr = [...rr];
+                                    for (let pr = 0; pr < Lr.mp; pr++) tr[pr] = pr < Lr.successes ? "success" : "pending";
+                                    return tr
+                                  })), Rr((rr => {
+                                    if (0 === rr.length) return rr;
+                                    const tr = [...rr];
+                                    for (let pr = 0; pr < tr.length; pr++) tr[pr] = pr < Lr.misses ? "miss" : "pending";
+                                    return tr
                                   })))
                                 }));
                                 return () => {
-                                  ee();
-                                  for (const ee of Oe.current) clearTimeout(ee);
-                                  Oe.current = []
+                                  rr();
+                                  for (const rr of er.current) clearTimeout(rr);
+                                  er.current = []
                                 }
-                              }), [Re]), (0, Fe.jsxs)("div", {
+                              }), [Zr]), (0, kr.jsxs)("div", {
                                 className: "QTERhythmClickWrapper",
-                                children: [(0, Fe.jsx)("div", {
+                                children: [(0, kr.jsx)("div", {
                                   className: "QTERhythmClickProgress",
-                                  children: fe.map(((ee, Me) => (0, Fe.jsx)("div", {
-                                    className: "QTERhythmClickDot" + ("success" === ee ? " QTERhythmClickDot--success" : " QTERhythmClickDot--pendingSuccess")
-                                  }, Me)))
-                                }), (0, Fe.jsxs)("div", {
+                                  children: sr.map(((rr, Lr) => (0, kr.jsx)("div", {
+                                    className: "QTERhythmClickDot" + ("success" === rr ? " QTERhythmClickDot--success" : " QTERhythmClickDot--pendingSuccess")
+                                  }, Lr)))
+                                }), (0, kr.jsxs)("div", {
                                   className: "QTERhythmClickCircleContainer",
-                                  children: [(0, Fe.jsxs)("svg", {
+                                  children: [(0, kr.jsxs)("svg", {
                                     className: "QTERhythmClickSvg",
                                     viewBox: "0 0 200 200",
-                                    children: [(0, Fe.jsx)("circle", {
+                                    children: [(0, kr.jsx)("circle", {
                                       className: "QTERhythmClickInnerCircle",
                                       cx: "100",
                                       cy: "100",
                                       r: 30
-                                    }), (0, Fe.jsx)("circle", {
+                                    }), (0, kr.jsx)("circle", {
                                       className: "QTERhythmClickOuterCircle",
                                       cx: "100",
                                       cy: "100",
                                       r: 90,
-                                      ref: Pe
+                                      ref: tr
                                     })]
-                                  }), ke && (0, Fe.jsx)("div", {
+                                  }), yr && (0, kr.jsx)("div", {
                                     className: "QTERhythmClickCenterContent",
-                                    children: (0, Fe.jsx)(Ne.e, {
+                                    children: (0, kr.jsx)(Cr.c, {
                                       text: [{
-                                        icon: ke
+                                        icon: yr
                                       }],
                                       className: "QTERhythmClickIcon"
                                     })
                                   })]
-                                }), ge.length > 0 && (0, Fe.jsx)("div", {
+                                }), Sr.length > 0 && (0, kr.jsx)("div", {
                                   className: "QTERhythmClickProgress",
-                                  children: ge.map(((ee, Me) => (0, Fe.jsx)("div", {
-                                    className: "QTERhythmClickDot" + ("miss" === ee ? " QTERhythmClickDot--miss" : " QTERhythmClickDot--pendingMiss")
-                                  }, Me)))
-                                }), (0, Fe.jsx)("div", {
+                                  children: Sr.map(((rr, Lr) => (0, kr.jsx)("div", {
+                                    className: "QTERhythmClickDot" + ("miss" === rr ? " QTERhythmClickDot--miss" : " QTERhythmClickDot--pendingMiss")
+                                  }, Lr)))
+                                }), (0, kr.jsx)("div", {
                                   className: "QTERhythmClickLabel",
-                                  children: (0, Fe.jsx)(Ne.e, {
-                                    text: Ke
+                                  children: (0, kr.jsx)(Cr.c, {
+                                    text: Nr
                                   })
                                 })]
                               })
                             }));
 
-                          function ue(ee) {
+                          function vr(rr) {
                             let {
-                              qte: Me
-                            } = ee;
-                            switch (Me.type) {
+                              qte: Lr
+                            } = rr;
+                            switch (Lr.type) {
                               case "progressBar":
-                                return (0, Fe.jsx)(ge, {
-                                  initialParameters: Me.parameters
+                                return (0, kr.jsx)(Sr, {
+                                  initialParameters: Lr.parameters
                                 });
                               case "timedClick":
-                                return (0, Fe.jsx)(ie, {
-                                  initialParameters: Me.parameters
+                                return (0, kr.jsx)(qr, {
+                                  initialParameters: Lr.parameters
                                 });
                               case "gravityBar":
-                                return (0, Fe.jsx)(de, {
-                                  initialParameters: Me.parameters
+                                return (0, kr.jsx)(Br, {
+                                  initialParameters: Lr.parameters
                                 });
                               case "precisionBar":
-                                return (0, Fe.jsx)(Oe, {
-                                  initialParameters: Me.parameters
+                                return (0, kr.jsx)(er, {
+                                  initialParameters: Lr.parameters
                                 });
                               case "rhythmClick":
-                                return (0, Fe.jsx)(Re, {
-                                  initialParameters: Me.parameters
+                                return (0, kr.jsx)(Zr, {
+                                  initialParameters: Lr.parameters
                                 });
                               default:
                                 return console.warn("Unknown QTE type"), null
                             }
                           }
-                          const Ze = (0, Be.memo)((function() {
-                            const [ee, Me] = (0, Be.useState)({
+                          const wr = (0, pr.memo)((function() {
+                            const [rr, Lr] = (0, pr.useState)({
                               type: null,
                               parameters: null,
                               state: null,
                               isActive: !1
                             });
-                            return (0, fe.h)("qteStateUpdated", (ee => {
-                              Me(ee)
-                            })), (0, Ee.b)(ee.isActive && null !== ee.type), ee.isActive && ee.type ? (0, Fe.jsx)("div", {
+                            return (0, sr.d)("qteStateUpdated", (rr => {
+                              Lr(rr)
+                            })), (0, Kr.b)(rr.isActive && null !== rr.type), rr.isActive && rr.type ? (0, kr.jsx)("div", {
                               className: "QTE",
                               "data-camera-keeper": "",
-                              children: (0, Fe.jsx)(ue, {
-                                qte: ee
+                              children: (0, kr.jsx)(vr, {
+                                qte: rr
                               })
                             }) : null
                           }))
-                        }, 5919: (ee, Me, Pe) => {
-                          Pe.d(Me, {
-                            c: () => Qe,
-                            d: () => Fe
+                        }, 6055: (rr, Lr, tr) => {
+                          tr.d(Lr, {
+                            c: () => br,
+                            g: () => kr
                           });
-                          var Be = Pe(59),
-                            fe = Pe(1471),
-                            Ee = Pe(5928);
-                          const Ne = {
-                              getState: () => Ee.e.getCurrentState(),
-                              onFrame: fe.K
+                          var pr = tr(72),
+                            sr = tr(1437),
+                            Kr = tr(6062);
+                          const Cr = {
+                              getState: () => Kr.b.getCurrentState(),
+                              onFrame: sr.J
                             },
-                            Qe = (0, Be.createContext)(Ne);
+                            br = (0, pr.createContext)(Cr);
 
-                          function Fe() {
-                            return (0, Be.useContext)(Qe)
+                          function kr() {
+                            return (0, pr.useContext)(br)
                           }
-                        }, 5913: (ee, Me, Pe) => {
-                          Pe.d(Me, {
-                            b: () => Qe
+                        }, 6049: (rr, Lr, tr) => {
+                          tr.d(Lr, {
+                            b: () => br
                           });
-                          var Be = Pe(59);
-                          const fe = {
+                          var pr = tr(72);
+                          const sr = {
                               open: 0,
                               interrupting: 0
                             },
-                            Ee = new Set;
+                            Kr = new Set;
 
-                          function Ne() {
-                            for (const ee of Ee) ee()
+                          function Cr() {
+                            for (const rr of Kr) rr()
                           }
 
-                          function Qe(ee) {
+                          function br(rr) {
                             let {
-                              interrupts: Me = !1
+                              interrupts: Lr = !1
                             } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-                            (0, Be.useLayoutEffect)((() => {
-                              if (!ee) return;
-                              const Pe = Me ? "interrupting" : "open";
-                              return fe[Pe]++, Ne(), () => {
-                                fe[Pe]--, Ne()
+                            (0, pr.useLayoutEffect)((() => {
+                              if (!rr) return;
+                              const tr = Lr ? "interrupting" : "open";
+                              return sr[tr]++, Cr(), () => {
+                                sr[tr]--, Cr()
                               }
-                            }), [ee, Me])
+                            }), [rr, Lr])
                           }
-                        }, 6e3: (ee, Me, Pe) => {
-                          Pe.d(Me, {
-                            b: () => le,
-                            e: () => Xe
+                        }, 6116: (rr, Lr, tr) => {
+                          tr.d(Lr, {
+                            c: () => Dr,
+                            g: () => nr
                           });
-                          var Be = Pe(6002),
-                            fe = Pe(340);
-                          const Ee = 120,
-                            Ne = 260,
-                            Qe = 1.15,
-                            Fe = 1.2,
-                            ge = 2,
-                            Ue = 1.08,
-                            Ke = .8,
-                            ke = .95,
-                            ie = 8,
-                            de = "[\"')\\]\u300d\u300f\uff09]*",
-                            me = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${de}$`),
-                            Oe = new RegExp(`[?\uff1f]${de}$`),
-                            Re = new RegExp(`[!\uff01]${de}$`),
-                            ue = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
-                            Ze = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
-                            Se = new RegExp(`[${Ze}]`),
-                            re = new RegExp(`[${Ze}]|[^${Ze}]+`, "g"),
-                            Ie = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
+                          var pr = tr(6122),
+                            sr = tr(375);
+                          const Kr = 120,
+                            Cr = 260,
+                            br = 1.15,
+                            kr = 1.2,
+                            Sr = 2,
+                            Rr = 1.08,
+                            Nr = .8,
+                            yr = .95,
+                            qr = 8,
+                            Br = "[\"')\\]\u300d\u300f\uff09]*",
+                            ar = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${Br}$`),
+                            er = new RegExp(`[?\uff1f]${Br}$`),
+                            Zr = new RegExp(`[!\uff01]${Br}$`),
+                            vr = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
+                            wr = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
+                            xr = new RegExp(`[${wr}]`),
+                            jr = new RegExp(`[${wr}]|[^${wr}]+`, "g"),
+                            gr = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
 
-                          function De(ee) {
-                            let Me = 2166136261;
-                            for (let Pe = 0; Pe < ee.length; Pe++) Me ^= ee.charCodeAt(Pe), Me = Math.imul(Me, 16777619);
-                            return (Me >>> 0) / 4294967295 * 2 - 1
+                          function cr(rr) {
+                            let Lr = 2166136261;
+                            for (let tr = 0; tr < rr.length; tr++) Lr ^= rr.charCodeAt(tr), Lr = Math.imul(Lr, 16777619);
+                            return (Lr >>> 0) / 4294967295 * 2 - 1
                           }
 
-                          function be(ee) {
-                            var Me;
-                            if (Se.test(ee)) return 1;
-                            const Pe = ee.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
-                              Be = Pe.replace(/[^0-9]/g, "");
-                            if (Be.length > 0 && !/\p{L}/u.test(Pe)) return Math.min(Be.length, 4);
-                            const fe = null !== (Me = Pe.match(Ie)) && void 0 !== Me ? Me : [];
-                            if (0 === fe.length) {
-                              var Ee, Ne;
-                              const ee = null !== (Ee = null === (Ne = Pe.match(/\p{L}/gu)) || void 0 === Ne ? void 0 : Ne.length) && void 0 !== Ee ? Ee : 0;
-                              return 0 === ee ? 0 : Math.min(Math.max(1, Math.round(ee / 2.5)), ie)
+                          function lr(rr) {
+                            var Lr;
+                            if (xr.test(rr)) return 1;
+                            const tr = rr.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
+                              pr = tr.replace(/[^0-9]/g, "");
+                            if (pr.length > 0 && !/\p{L}/u.test(tr)) return Math.min(pr.length, 4);
+                            const sr = null !== (Lr = tr.match(gr)) && void 0 !== Lr ? Lr : [];
+                            if (0 === sr.length) {
+                              var Kr, Cr;
+                              const rr = null !== (Kr = null === (Cr = tr.match(/\p{L}/gu)) || void 0 === Cr ? void 0 : Cr.length) && void 0 !== Kr ? Kr : 0;
+                              return 0 === rr ? 0 : Math.min(Math.max(1, Math.round(rr / 2.5)), qr)
                             }
-                            const Qe = Pe.replace(/[^\p{L}]/gu, ""),
-                              Fe = fe.length > 1 && "e" === fe.at(-1) && Qe.endsWith("e") && !Qe.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(ee.replace(/[^\p{L}]/gu, ""));
-                            return Math.min(fe.length - (Fe ? 1 : 0), ie)
+                            const br = tr.replace(/[^\p{L}]/gu, ""),
+                              kr = sr.length > 1 && "e" === sr.at(-1) && br.endsWith("e") && !br.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(rr.replace(/[^\p{L}]/gu, ""));
+                            return Math.min(sr.length - (kr ? 1 : 0), qr)
                           }
 
-                          function ve(ee) {
-                            return ee.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
+                          function fr(rr) {
+                            return rr.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
                           }
 
-                          function ne(ee) {
-                            const Me = ee.replace(/[^\p{L}]/gu, "");
-                            return Me.length >= 2 && Me === Me.toUpperCase() && Me !== Me.toLowerCase()
+                          function ur(rr) {
+                            const Lr = rr.replace(/[^\p{L}]/gu, "");
+                            return Lr.length >= 2 && Lr === Lr.toUpperCase() && Lr !== Lr.toLowerCase()
                           }
 
-                          function Ae(ee, Me) {
-                            var Pe;
-                            const ie = Me && (0, Be.l)(Me),
-                              de = null !== (Pe = null === ie || void 0 === ie ? void 0 : ie.syllableMs) && void 0 !== Pe ? Pe : Be.e,
-                              Ze = function(ee) {
-                                const Me = [];
-                                for (const Be of (0, fe.xc)(ee))
-                                  if ("string" === typeof Be)
-                                    for (const ee of Be.split(/(\s+)/)) {
-                                      if ("" === ee) continue;
-                                      if (/^\s+$/.test(ee)) {
-                                        Me.push({
+                          function Hr(rr, Lr) {
+                            var tr;
+                            const qr = Lr && (0, pr.k)(Lr),
+                              Br = null !== (tr = null === qr || void 0 === qr ? void 0 : qr.syllableMs) && void 0 !== tr ? tr : pr.b,
+                              wr = function(rr) {
+                                const Lr = [];
+                                for (const pr of (0, sr._b)(rr))
+                                  if ("string" === typeof pr)
+                                    for (const rr of pr.split(/(\s+)/)) {
+                                      if ("" === rr) continue;
+                                      if (/^\s+$/.test(rr)) {
+                                        Lr.push({
                                           kind: "space",
-                                          text: ee
+                                          text: rr
                                         });
                                         continue
                                       }
-                                      if (!Se.test(ee)) {
-                                        Me.push({
+                                      if (!xr.test(rr)) {
+                                        Lr.push({
                                           kind: "word",
-                                          text: ee,
+                                          text: rr,
                                           delayMs: 0
                                         });
                                         continue
                                       }
-                                      let Be = !0;
-                                      for (const fe of null !== (Pe = ee.match(re)) && void 0 !== Pe ? Pe : []) {
-                                        var Pe;
-                                        const ee = Me.at(-1);
-                                        Be || "word" !== (null === ee || void 0 === ee ? void 0 : ee.kind) || Se.test(fe) || /[\p{L}\p{N}]/u.test(fe) ? (Be || Me.push({
+                                      let pr = !0;
+                                      for (const sr of null !== (tr = rr.match(jr)) && void 0 !== tr ? tr : []) {
+                                        var tr;
+                                        const rr = Lr.at(-1);
+                                        pr || "word" !== (null === rr || void 0 === rr ? void 0 : rr.kind) || xr.test(sr) || /[\p{L}\p{N}]/u.test(sr) ? (pr || Lr.push({
                                           kind: "space",
                                           text: "\u200b"
-                                        }), Me.push({
+                                        }), Lr.push({
                                           kind: "word",
-                                          text: fe,
+                                          text: sr,
                                           delayMs: 0
-                                        }), Be = !1) : ee.text += fe
+                                        }), pr = !1) : rr.text += sr
                                       }
-                                    } else Me.push({
+                                    } else Lr.push({
                                       kind: "icon",
-                                      text: Be.icon,
+                                      text: pr.icon,
                                       delayMs: 0
                                     });
-                                return Me
-                              }(ee),
-                              Ie = [];
-                            let Ae = [];
-                            for (const Be of Ze) "space" !== Be.kind && (Ae.push(Be), me.test(Be.text) && (Ie.push(Ae), Ae = []));
-                            Ie.push(Ae);
-                            const ae = [];
-                            let oe = 0;
-                            for (const Be of Ie) {
-                              var we, Je;
-                              const ee = null !== (we = null === (Je = Be.at(-1)) || void 0 === Je ? void 0 : Je.text) && void 0 !== we ? we : "",
-                                Me = Oe.test(ee),
-                                Pe = Re.test(ee),
-                                fe = Be.map((ee => "word" === ee.kind ? be(ee.text) : 1)),
-                                Ze = fe.findLastIndex((ee => ee > 0));
-                              for (const [Oe, Re] of Be.entries()) {
-                                const ee = "word" === Re.kind,
-                                  Be = fe[Oe];
-                                Re.delayMs = oe;
-                                for (let fe = 0; ie && fe < Be; fe++) {
+                                return Lr
+                              }(rr),
+                              gr = [];
+                            let Hr = [];
+                            for (const pr of wr) "space" !== pr.kind && (Hr.push(pr), ar.test(pr.text) && (gr.push(Hr), Hr = []));
+                            gr.push(Hr);
+                            const Er = [];
+                            let Yr = 0;
+                            for (const pr of gr) {
+                              var Fr, ir;
+                              const rr = null !== (Fr = null === (ir = pr.at(-1)) || void 0 === ir ? void 0 : ir.text) && void 0 !== Fr ? Fr : "",
+                                Lr = er.test(rr),
+                                tr = Zr.test(rr),
+                                sr = pr.map((rr => "word" === rr.kind ? lr(rr.text) : 1)),
+                                wr = sr.findLastIndex((rr => rr > 0));
+                              for (const [er, Zr] of pr.entries()) {
+                                const rr = "word" === Zr.kind,
+                                  pr = sr[er];
+                                Zr.delayMs = Yr;
+                                for (let sr = 0; qr && sr < pr; sr++) {
                                   const {
-                                    intonation: Ee
-                                  } = ie;
-                                  let Ne = Ze > 0 ? -Ee.declineSemitones * (Oe / Ze) : 0;
-                                  Ne += De(`${ve(Re.text)}|${fe}`) * Ee.variationSemitones;
-                                  const me = Math.min(1, Ee.variationSemitones);
-                                  let ue = ie.glideSemitones,
-                                    Se = 1;
-                                  Pe && (Ne += Ee.exclaimLiftSemitones, Se *= Qe), Me && Oe === Ze && (Ne += Ee.questionRiseSemitones * (Be > 1 ? .5 + .5 * fe / (Be - 1) : 1), fe === Be - 1 && (ue = Math.abs(ue) + Ee.questionRiseSemitones / 2)), ee && ne(Re.text) && (Ne += ge * me, Se *= Fe), Be > 1 && 0 === fe && (Ne += Ke * me, Se *= Ue), ae.push({
-                                    atMs: oe + fe * de,
-                                    semitones: Ne,
-                                    glideSemitones: ue,
-                                    durationMs: fe < Be - 1 ? Math.min(ie.durationMs, de * ke) : ie.durationMs,
-                                    level: Se
+                                    intonation: Kr
+                                  } = qr;
+                                  let Cr = wr > 0 ? -Kr.declineSemitones * (er / wr) : 0;
+                                  Cr += cr(`${fr(Zr.text)}|${sr}`) * Kr.variationSemitones;
+                                  const ar = Math.min(1, Kr.variationSemitones);
+                                  let vr = qr.glideSemitones,
+                                    xr = 1;
+                                  tr && (Cr += Kr.exclaimLiftSemitones, xr *= br), Lr && er === wr && (Cr += Kr.questionRiseSemitones * (pr > 1 ? .5 + .5 * sr / (pr - 1) : 1), sr === pr - 1 && (vr = Math.abs(vr) + Kr.questionRiseSemitones / 2)), rr && ur(Zr.text) && (Cr += Sr * ar, xr *= kr), pr > 1 && 0 === sr && (Cr += Nr * ar, xr *= Rr), Er.push({
+                                    atMs: Yr + sr * Br,
+                                    semitones: Cr,
+                                    glideSemitones: vr,
+                                    durationMs: sr < pr - 1 ? Math.min(qr.durationMs, Br * yr) : qr.durationMs,
+                                    level: xr
                                   })
                                 }
-                                oe += Be * de + (me.test(Re.text) ? Ne : ue.test(Re.text) ? Ee : 0)
+                                Yr += pr * Br + (ar.test(Zr.text) ? Cr : vr.test(Zr.text) ? Kr : 0)
                               }
                             }
                             return {
-                              pieces: Ze.map((ee => "space" === ee.kind ? ee : "icon" === ee.kind ? {
+                              pieces: wr.map((rr => "space" === rr.kind ? rr : "icon" === rr.kind ? {
                                 kind: "icon",
-                                icon: ee.text,
-                                delayMs: ee.delayMs
+                                icon: rr.text,
+                                delayMs: rr.delayMs
                               } : {
                                 kind: "word",
-                                text: ee.text,
-                                delayMs: ee.delayMs
+                                text: rr.text,
+                                delayMs: rr.delayMs
                               })),
-                              blips: ae
+                              blips: Er
                             }
                           }
-                          var ae = Pe(1355),
-                            oe = Pe(1415),
-                            we = Pe(2273);
+                          var Er = tr(1317),
+                            Yr = tr(1389),
+                            Fr = tr(2246);
 
-                          function Je(ee) {
-                            if ("string" === typeof ee) return ee;
-                            const Me = oe.e.get().getCurrentLanguageCode();
-                            return (0, ae.q)(Me, ee.translationKey, (0, ae.m)(ee.params, we.c.shown))
+                          function ir(rr) {
+                            if ("string" === typeof rr) return rr;
+                            const Lr = Yr.d.get().getCurrentLanguageCode();
+                            return (0, Er.q)(Lr, rr.translationKey, (0, Er.n)(rr.params, Fr.e.shown))
                           }
 
-                          function Xe(ee) {
-                            const Me = void 0 === ee.voice ? null : (0, Be.o)(ee.voice),
-                              Pe = Me && (0, Be.l)(Me);
+                          function nr(rr) {
+                            const Lr = void 0 === rr.voice ? null : (0, pr.o)(rr.voice),
+                              tr = Lr && (0, pr.k)(Lr);
                             return {
-                              plan: Ae(Je(ee.line), Pe),
-                              synth: Pe
+                              plan: Hr(ir(rr.line), tr),
+                              synth: tr
                             }
                           }
 
-                          function le(ee) {
-                            const Me = [];
-                            let Pe = [];
-                            for (const [fe, Ee] of ee.entries()) {
-                              var Be;
-                              "space" === Ee.kind && (" " !== Ee.text || "icon" !== (null === (Be = ee[fe + 1]) || void 0 === Be ? void 0 : Be.kind)) ? (Pe.length > 0 && Me.push(Pe), Me.push([Ee]), Pe = []) : Pe.push(Ee)
+                          function Dr(rr) {
+                            const Lr = [];
+                            let tr = [];
+                            for (const [sr, Kr] of rr.entries()) {
+                              var pr;
+                              "space" === Kr.kind && (" " !== Kr.text || "icon" !== (null === (pr = rr[sr + 1]) || void 0 === pr ? void 0 : pr.kind)) ? (tr.length > 0 && Lr.push(tr), Lr.push([Kr]), tr = []) : tr.push(Kr)
                             }
-                            return Pe.length > 0 && Me.push(Pe), Me
+                            return tr.length > 0 && Lr.push(tr), Lr
                           }
-                        }, 6008: (ee, Me, Pe) => {
-                          Pe.d(Me, {
-                            b: () => Ue,
-                            e: () => Ke
+                        }, 6131: (rr, Lr, tr) => {
+                          tr.d(Lr, {
+                            e: () => Rr,
+                            i: () => Nr
                           });
-                          var Be = Pe(6016),
-                            fe = Pe(24);
-                          const Ee = .25,
-                            Ne = .85,
-                            Qe = .02,
-                            Fe = .01;
+                          var pr = tr(6136),
+                            sr = tr(26);
+                          const Kr = .25,
+                            Cr = .85,
+                            br = .02,
+                            kr = .01;
 
-                          function ge(ee, Me, Pe, Be, fe, Ee, Qe) {
+                          function Sr(rr, Lr, tr, pr, sr, Kr, br) {
                             const {
-                              waveform: Fe,
-                              pitchHz: ge,
-                              attackMs: Ue,
-                              releaseMs: Ke,
-                              lowpassHz: ke
-                            } = Pe, ie = fe + Be.durationMs / 1e3, de = ge * 2 ** (Be.semitones / 12), me = ee.createOscillator();
-                            me.type = Fe, me.frequency.setValueAtTime(de, fe), me.frequency.exponentialRampToValueAtTime(de * 2 ** (Be.glideSemitones / 12), ie);
-                            const Oe = fe + Math.min(Ue, Be.durationMs) / 1e3,
-                              Re = ee.createGain();
-                            Re.gain.setValueAtTime(0, fe), Re.gain.linearRampToValueAtTime(Ee, Oe), Re.gain.linearRampToValueAtTime(Ee * Ne, Math.max(Oe, ie - Ke / 1e3)), Re.gain.linearRampToValueAtTime(0, ie);
-                            const ue = [me];
-                            if (null !== ke) {
-                              const Me = ee.createBiquadFilter();
-                              Me.type = "lowpass", Me.frequency.value = ke, ue.push(Me)
+                              waveform: kr,
+                              pitchHz: Sr,
+                              attackMs: Rr,
+                              releaseMs: Nr,
+                              lowpassHz: yr
+                            } = tr, qr = sr + pr.durationMs / 1e3, Br = Sr * 2 ** (pr.semitones / 12), ar = rr.createOscillator();
+                            ar.type = kr, ar.frequency.setValueAtTime(Br, sr), ar.frequency.exponentialRampToValueAtTime(Br * 2 ** (pr.glideSemitones / 12), qr);
+                            const er = sr + Math.min(Rr, pr.durationMs) / 1e3,
+                              Zr = rr.createGain();
+                            Zr.gain.setValueAtTime(0, sr), Zr.gain.linearRampToValueAtTime(Kr, er), Zr.gain.linearRampToValueAtTime(Kr * Cr, Math.max(er, qr - Nr / 1e3)), Zr.gain.linearRampToValueAtTime(0, qr);
+                            const vr = [ar];
+                            if (null !== yr) {
+                              const Lr = rr.createBiquadFilter();
+                              Lr.type = "lowpass", Lr.frequency.value = yr, vr.push(Lr)
                             }
-                            ue.push(Re, Me);
-                            for (let Ne = 1; Ne < ue.length; Ne++) ue[Ne - 1].connect(ue[Ne]);
-                            return me.onended = () => {
-                              for (const ee of ue.slice(0, -1)) ee.disconnect();
-                              Qe()
-                            }, me.start(fe), me.stop(ie), me
+                            vr.push(Zr, Lr);
+                            for (let Cr = 1; Cr < vr.length; Cr++) vr[Cr - 1].connect(vr[Cr]);
+                            return ar.onended = () => {
+                              for (const rr of vr.slice(0, -1)) rr.disconnect();
+                              br()
+                            }, ar.start(sr), ar.stop(qr), ar
                           }
 
-                          function Ue(ee, Me, Pe, Be, fe, Ne) {
-                            if (0 === Be.length) return Ne(), () => {};
-                            const Ue = Ee * Pe.volume * fe,
-                              Ke = ee.createGain();
-                            Ke.connect(Me);
-                            const ke = ee.currentTime + Qe,
-                              ie = new Set;
-                            for (const Ee of Be) {
-                              const Me = ge(ee, Ke, Pe, Ee, ke + Ee.atMs / 1e3, Ue * Ee.level, (() => {
-                                ie.delete(Me), 0 === ie.size && (Ke.disconnect(), Ne())
+                          function Rr(rr, Lr, tr, pr, sr, Cr) {
+                            if (0 === pr.length) return Cr(), () => {};
+                            const Rr = Kr * tr.volume * sr,
+                              Nr = rr.createGain();
+                            Nr.connect(Lr);
+                            const yr = rr.currentTime + br,
+                              qr = new Set;
+                            for (const Kr of pr) {
+                              const Lr = Sr(rr, Nr, tr, Kr, yr + Kr.atMs / 1e3, Rr * Kr.level, (() => {
+                                qr.delete(Lr), 0 === qr.size && (Nr.disconnect(), Cr())
                               }));
-                              ie.add(Me)
+                              qr.add(Lr)
                             }
                             return () => {
-                              const Me = ee.currentTime;
-                              Ke.gain.setTargetAtTime(0, Me, Fe);
-                              for (const ee of ie) try {
-                                ee.stop(Me + 5 * Fe)
+                              const Lr = rr.currentTime;
+                              Nr.gain.setTargetAtTime(0, Lr, kr);
+                              for (const rr of qr) try {
+                                rr.stop(Lr + 5 * kr)
                               } catch {}
                             }
                           }
 
-                          function Ke(ee, Me) {
-                            var Pe;
-                            const Ee = Be.Howler.ctx,
-                              Ne = Be.Howler.masterGain;
-                            if (!Ee || !Ne || !fe.d.get("soundOnFromAd")) return () => {};
-                            const Qe = Be.Howler;
-                            return null === (Pe = Qe._autoResume) || void 0 === Pe || Pe.call(Qe), Ue(Ee, Ne, ee, Me, fe.d.get("soundVolume"), (() => {
-                              var ee;
-                              null === (ee = Qe._autoSuspend) || void 0 === ee || ee.call(Qe)
+                          function Nr(rr, Lr) {
+                            var tr;
+                            const Kr = pr.Howler.ctx,
+                              Cr = pr.Howler.masterGain;
+                            if (!Kr || !Cr || !sr.d.get("soundOnFromAd")) return () => {};
+                            const br = pr.Howler;
+                            return null === (tr = br._autoResume) || void 0 === tr || tr.call(br), Rr(Kr, Cr, rr, Lr, sr.d.get("soundVolume"), (() => {
+                              var rr;
+                              null === (rr = br._autoSuspend) || void 0 === rr || rr.call(br)
                             }))
                           }
-                        }, 5978: (ee, Me, Pe) => {
-                          Pe.d(Me, {
-                            b: () => Qe,
-                            c: () => fe,
-                            d: () => Fe,
-                            e: () => Ne,
-                            f: () => Ee
+                        }, 6100: (rr, Lr, tr) => {
+                          tr.d(Lr, {
+                            c: () => br,
+                            f: () => sr,
+                            i: () => kr,
+                            l: () => Cr,
+                            m: () => Kr
                           });
-                          var Be = Pe(5972);
-                          const fe = {
+                          var pr = tr(6098);
+                          const sr = {
                               name: "ChatGPT",
                               url: "https://chatgpt.com/?hints=search&q="
                             },
-                            Ee = {
+                            Kr = {
                               name: "Claude",
                               url: "https://claude.ai/new?q="
                             },
-                            Ne = `${Be.j} lists every page of the Bloxd Code API docs.`;
+                            Cr = `${pr.m} lists every page of the Bloxd Code API docs.`;
 
-                          function Qe(ee, Me) {
-                            return `${ee.url}${encodeURIComponent(Me.toWellFormed())}`
+                          function br(rr, Lr) {
+                            return `${rr.url}${encodeURIComponent(Lr.toWellFormed())}`
                           }
 
-                          function Fe(ee) {
-                            const Me = Qe(fe, ee);
-                            return Me.length <= 3e4 ? {
-                              url: Me,
+                          function kr(rr) {
+                            const Lr = br(sr, rr);
+                            return Lr.length <= 3e4 ? {
+                              url: Lr,
                               sendsPrompt: !0
                             } : {
-                              url: new URL(fe.url).origin,
+                              url: new URL(sr.url).origin,
                               sendsPrompt: !1
                             }
                           }
-                        }, 6016: (ee, Me, Pe) => {
-                          Pe.r(Me), Pe.d(Me, {
-                            Howl: () => fe.Howl,
-                            Howler: () => fe.Howler,
-                            musicOutput: () => Ze,
-                            readyAudioContext: () => Se,
-                            whenAudioOutput: () => me
+                        }, 6136: (rr, Lr, tr) => {
+                          tr.r(Lr), tr.d(Lr, {
+                            Howl: () => sr.Howl,
+                            Howler: () => sr.Howler,
+                            musicOutput: () => wr,
+                            readyAudioContext: () => xr,
+                            whenAudioOutput: () => ar
                           });
-                          var Be, fe = Pe(6021),
-                            Ee = Pe(4887),
-                            Ne = Pe(5662);
-                          const Qe = fe.Howler;
+                          var pr, sr = tr(6143),
+                            Kr = tr(5004),
+                            Cr = tr(5838);
+                          const br = sr.Howler;
 
-                          function Fe() {
-                            var ee, Me;
-                            if (Qe.ctx || !Qe.usingWebAudio || "undefined" === typeof AudioContext || !(0, Ne.f)()) return;
-                            const Pe = navigator.audioSession;
-                            let Be;
-                            "auto" === (null === Pe || void 0 === Pe ? void 0 : Pe.type) && (Pe.type = "ambient");
+                          function kr() {
+                            var rr, Lr;
+                            if (br.ctx || !br.usingWebAudio || "undefined" === typeof AudioContext || !(0, Cr.g)()) return;
+                            const tr = navigator.audioSession;
+                            let pr;
+                            "auto" === (null === tr || void 0 === tr ? void 0 : tr.type) && (tr.type = "ambient");
                             try {
-                              Be = new AudioContext({
+                              pr = new AudioContext({
                                 sampleRate: 44100
                               })
                             } catch {
                               return
                             }
-                            const fe = Be.createGain();
-                            fe.gain.setValueAtTime(Qe._muted ? 0 : null !== (ee = Qe._volume) && void 0 !== ee ? ee : 1, Be.currentTime), fe.connect(Be.destination), Qe.ctx = Be, Qe.masterGain = fe, null === (Me = Qe._setup) || void 0 === Me || Me.call(Qe)
+                            const sr = pr.createGain();
+                            sr.gain.setValueAtTime(br._muted ? 0 : null !== (rr = br._volume) && void 0 !== rr ? rr : 1, pr.currentTime), sr.connect(pr.destination), br.ctx = pr, br.masterGain = sr, null === (Lr = br._setup) || void 0 === Lr || Lr.call(br)
                           }
-                          Qe._mobileUnloaded = !0;
-                          const ge = Qe.volume.bind(fe.Howler);
-                          Qe.volume = function() {
-                            return Fe(), ge(...arguments)
+                          br._mobileUnloaded = !0;
+                          const Sr = br.volume.bind(sr.Howler);
+                          br.volume = function() {
+                            return kr(), Sr(...arguments)
                           };
-                          const Ue = Qe.mute.bind(fe.Howler);
-                          Qe.mute = ee => (Fe(), Ue(ee));
-                          const Ke = fe.Howl.prototype,
-                            ke = Ke.init;
-                          Ke.init = function(ee) {
-                            return Fe(), ke.call(this, ee)
+                          const Rr = br.mute.bind(sr.Howler);
+                          br.mute = rr => (kr(), Rr(rr));
+                          const Nr = sr.Howl.prototype,
+                            yr = Nr.init;
+                          Nr.init = function(rr) {
+                            return kr(), yr.call(this, rr)
                           };
-                          let ie = [];
-                          const de = Qe._setup;
+                          let qr = [];
+                          const Br = br._setup;
 
-                          function me(ee) {
-                            Qe.ctx && Qe.masterGain ? ee() : ie.push(ee)
+                          function ar(rr) {
+                            br.ctx && br.masterGain ? rr() : qr.push(rr)
                           }
 
-                          function Oe() {
-                            for (; Qe._html5AudioPool.length < Qe.html5PoolSize;) {
-                              const ee = new Audio;
-                              ee._unlocked = !0, Qe._releaseHtml5Audio(ee)
+                          function er() {
+                            for (; br._html5AudioPool.length < br.html5PoolSize;) {
+                              const rr = new Audio;
+                              rr._unlocked = !0, br._releaseHtml5Audio(rr)
                             }
-                            for (const Me of Qe._howls)
-                              if (!Me._webAudio)
-                                for (const Pe of Me._getSoundIds()) {
-                                  var ee;
-                                  const Be = null === (ee = Me._soundById(Pe)) || void 0 === ee ? void 0 : ee._node;
-                                  Be && !Be._unlocked && (Be._unlocked = !0, Be.load())
+                            for (const Lr of br._howls)
+                              if (!Lr._webAudio)
+                                for (const tr of Lr._getSoundIds()) {
+                                  var rr;
+                                  const pr = null === (rr = Lr._soundById(tr)) || void 0 === rr ? void 0 : rr._node;
+                                  pr && !pr._unlocked && (pr._unlocked = !0, pr.load())
                                 }
                           }
-                          Qe._setup = function() {
-                            if (null === de || void 0 === de || de.call(this), Qe.ctx && Qe.masterGain && ie.length > 0) {
-                              const Me = ie;
-                              ie = [];
-                              for (const Pe of Me) try {
-                                Pe()
-                              } catch (ee) {
-                                console.error("Audio output waiter failed", ee)
+                          br._setup = function() {
+                            if (null === Br || void 0 === Br || Br.call(this), br.ctx && br.masterGain && qr.length > 0) {
+                              const Lr = qr;
+                              qr = [];
+                              for (const tr of Lr) try {
+                                tr()
+                              } catch (rr) {
+                                console.error("Audio output waiter failed", rr)
                               }
                             }
-                          }, (0, Ne.f)() && (Qe._unlockAudio = () => {
-                            const ee = Qe.ctx;
-                            if (Qe._audioUnlocked || !ee) return;
-                            Qe.autoUnlock = !1;
-                            const Me = ee.createBuffer(1, 1, 22050);
-                            Qe._scratchBuffer = Me;
-                            const Pe = new AbortController;
-                            let Be = "afterPaint";
-                            const fe = () => {
-                                var Be;
-                                if (Qe._audioUnlocked) return;
-                                null === (Be = Qe._autoResume) || void 0 === Be || Be.call(Qe);
-                                const fe = ee.createBufferSource();
-                                fe.buffer = Me, fe.connect(ee.destination), fe.start(0), ee.resume().catch((() => {})), fe.onended = () => {
-                                  fe.disconnect(0), Qe._audioUnlocked = !0, Pe.abort();
-                                  for (const ee of Qe._howls) ee._emit("unlock")
+                          }, (0, Cr.g)() && (br._unlockAudio = () => {
+                            const rr = br.ctx;
+                            if (br._audioUnlocked || !rr) return;
+                            br.autoUnlock = !1;
+                            const Lr = rr.createBuffer(1, 1, 22050);
+                            br._scratchBuffer = Lr;
+                            const tr = new AbortController;
+                            let pr = "afterPaint";
+                            const sr = () => {
+                                var pr;
+                                if (br._audioUnlocked) return;
+                                null === (pr = br._autoResume) || void 0 === pr || pr.call(br);
+                                const sr = rr.createBufferSource();
+                                sr.buffer = Lr, sr.connect(rr.destination), sr.start(0), rr.resume().catch((() => {})), sr.onended = () => {
+                                  sr.disconnect(0), br._audioUnlocked = !0, tr.abort();
+                                  for (const rr of br._howls) rr._emit("unlock")
                                 }
                               },
-                              Fe = () => {
-                                Oe(), fe()
+                              kr = () => {
+                                er(), sr()
                               },
-                              ge = Me => {
-                                if (Oe(), "inTap" === Be) {
-                                  if ("running" === ee.state) return;
-                                  console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), fe()
-                                } else "afterPaint" === Be && (Be = "queued", (0, Ee.d)(Me.timeStamp, (() => {
-                                  Be = "inTap", fe()
+                              Sr = Lr => {
+                                if (er(), "inTap" === pr) {
+                                  if ("running" === rr.state) return;
+                                  console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), sr()
+                                } else "afterPaint" === pr && (pr = "queued", (0, Kr.b)(Lr.timeStamp, (() => {
+                                  pr = "inTap", sr()
                                 })))
                               };
-                            for (const Ee of ["touchstart", "touchend"]) document.addEventListener(Ee, Fe, {
+                            for (const Kr of ["touchstart", "touchend"]) document.addEventListener(Kr, kr, {
                               capture: !0,
-                              signal: Pe.signal
+                              signal: tr.signal
                             });
-                            for (const Ee of Ne.b) document.addEventListener(Ee, ge, {
+                            for (const Kr of Cr.b) document.addEventListener(Kr, Sr, {
                               capture: !0,
-                              signal: Pe.signal
+                              signal: tr.signal
                             })
                           });
-                          let Re = 0;
-                          const ue = null === (Be = Qe._autoSuspend) || void 0 === Be ? void 0 : Be.bind(fe.Howler);
+                          let Zr = 0;
+                          const vr = null === (pr = br._autoSuspend) || void 0 === pr ? void 0 : pr.bind(sr.Howler);
 
-                          function Ze() {
-                            Se();
+                          function wr() {
+                            xr();
                             const {
-                              ctx: ee,
-                              masterGain: Me
-                            } = Qe;
-                            return ee && Me ? {
-                              ctx: ee,
-                              destination: Me,
-                              holdAwake: ee => {
-                                var Me, Pe;
-                                (Re += ee ? 1 : -1, ee) ? null === (Me = Qe._autoResume) || void 0 === Me || Me.call(Qe): null === (Pe = Qe._autoSuspend) || void 0 === Pe || Pe.call(Qe)
+                              ctx: rr,
+                              masterGain: Lr
+                            } = br;
+                            return rr && Lr ? {
+                              ctx: rr,
+                              destination: Lr,
+                              holdAwake: rr => {
+                                var Lr, tr;
+                                (Zr += rr ? 1 : -1, rr) ? null === (Lr = br._autoResume) || void 0 === Lr || Lr.call(br): null === (tr = br._autoSuspend) || void 0 === tr || tr.call(br)
                               },
                               wake: () => {
-                                var Me;
-                                "running" !== ee.state && (null === (Me = Qe._autoResume) || void 0 === Me || Me.call(Qe), ee.resume().catch((() => {})))
+                                var Lr;
+                                "running" !== rr.state && (null === (Lr = br._autoResume) || void 0 === Lr || Lr.call(br), rr.resume().catch((() => {})))
                               }
                             } : null
                           }
 
-                          function Se() {
-                            var ee;
-                            (Qe.volume(), Qe.ctx && Qe.autoUnlock) && (null === (ee = Qe._unlockAudio) || void 0 === ee || ee.call(Qe))
+                          function xr() {
+                            var rr;
+                            (br.volume(), br.ctx && br.autoUnlock) && (null === (rr = br._unlockAudio) || void 0 === rr || rr.call(br))
                           }
-                          ue && (Qe._autoSuspend = () => Re > 0 ? fe.Howler : ue())
-                        }, 5895: (ee, Me, Pe) => {
-                          Pe.d(Me, {
-                            b: () => Be,
-                            e: () => Ne,
-                            g: () => Oe,
-                            j: () => me,
-                            l: () => Qe,
-                            n: () => fe,
-                            r: () => Ee,
-                            t: () => de,
-                            w: () => ie,
-                            x: () => ke
+                          vr && (br._autoSuspend = () => Zr > 0 ? sr.Howler : vr())
+                        }, 6036: (rr, Lr, tr) => {
+                          tr.d(Lr, {
+                            C: () => yr,
+                            c: () => pr,
+                            f: () => Cr,
+                            j: () => er,
+                            m: () => ar,
+                            q: () => br,
+                            u: () => sr,
+                            v: () => Kr,
+                            w: () => Br,
+                            y: () => qr
                           });
-                          const Be = /\[([^\]]+)\]\((#[^)]+|[^)\s]+)\)/g;
+                          const pr = /\[([^\]]+)\]\((#[^)]+|[^)\s]+)\)/g;
 
-                          function fe(ee) {
+                          function sr(rr) {
                             try {
-                              return decodeURIComponent(ee.slice(1))
+                              return decodeURIComponent(rr.slice(1))
                             } catch {
-                              return ee.slice(1)
+                              return rr.slice(1)
                             }
                           }
 
-                          function Ee(ee) {
-                            return ee.replace(/`/g, "").trim().replace(/[^\w{}$-]+/g, "-").replace(/^-+|-+$/g, "")
+                          function Kr(rr) {
+                            return rr.replace(/`/g, "").trim().replace(/[^\w{}$-]+/g, "-").replace(/^-+|-+$/g, "")
                           }
-                          const Ne = new RegExp(`${/(`{1,2})(.+?)\1(?!`)|\*\*(.+?)\*\*|/.source}${Be.source}`, "g");
+                          const Cr = new RegExp(`${/(`{1,2})(.+?)\1(?!`)|\*\*(.+?)\*\*|/.source}${pr.source}`, "g");
 
-                          function Qe(ee, Me) {
-                            return 2 === ee.length ? Me.replace(/^ (.*) $/, "$1") : Me
-                          }
-
-                          function Fe(ee) {
-                            return "" === ee.trim()
+                          function br(rr, Lr) {
+                            return 2 === rr.length ? Lr.replace(/^ (.*) $/, "$1") : Lr
                           }
 
-                          function ge(ee) {
-                            const Me = [];
-                            for (const Pe of ee.trim().replace(/^\|/, "").replace(/\|$/, "").split("|")) Me.length > 0 && Me[Me.length - 1].endsWith("\\") ? Me[Me.length - 1] += `|${Pe}` : Me.push(Pe);
-                            return Me.map((ee => ee.trim().replaceAll("\\|", "|")))
+                          function kr(rr) {
+                            return "" === rr.trim()
                           }
-                          const Ue = /^([ \t]*)([-*]|\d+\.)[ \t]+(.*)$/;
 
-                          function Ke(ee) {
-                            const Me = [],
-                              Pe = [{
+                          function Sr(rr) {
+                            const Lr = [];
+                            for (const tr of rr.trim().replace(/^\|/, "").replace(/\|$/, "").split("|")) Lr.length > 0 && Lr[Lr.length - 1].endsWith("\\") ? Lr[Lr.length - 1] += `|${tr}` : Lr.push(tr);
+                            return Lr.map((rr => rr.trim().replaceAll("\\|", "|")))
+                          }
+                          const Rr = /^([ \t]*)([-*]|\d+\.)[ \t]+(.*)$/;
+
+                          function Nr(rr) {
+                            const Lr = [],
+                              tr = [{
                                 indent: -1,
-                                items: Me
+                                items: Lr
                               }];
-                            let Be = null;
-                            for (const fe of ee) {
-                              const ee = fe.match(Ue);
-                              if (!ee) {
-                                Be && (Be.text += ` ${fe.trim()}`);
+                            let pr = null;
+                            for (const sr of rr) {
+                              const rr = sr.match(Rr);
+                              if (!rr) {
+                                pr && (pr.text += ` ${sr.trim()}`);
                                 continue
                               }
-                              const Me = ee[1].replace(/\t/g, "  ").length;
-                              for (; Me <= Pe[Pe.length - 1].indent;) Pe.pop();
-                              Be = {
-                                text: ee[3].trim(),
+                              const Lr = rr[1].replace(/\t/g, "  ").length;
+                              for (; Lr <= tr[tr.length - 1].indent;) tr.pop();
+                              pr = {
+                                text: rr[3].trim(),
                                 children: []
-                              }, Pe[Pe.length - 1].items.push(Be), Pe.push({
-                                indent: Me,
-                                items: Be.children
+                              }, tr[tr.length - 1].items.push(pr), tr.push({
+                                indent: Lr,
+                                items: pr.children
                               })
                             }
-                            return Me
+                            return Lr
                           }
 
-                          function ke(ee) {
-                            const Me = ee.replace(/\r\n/g, "\n").split("\n"),
-                              Pe = [];
-                            let Be = 0;
-                            for (; Be < Me.length;) {
-                              const ee = Me[Be];
-                              if (Fe(ee)) {
-                                Be++;
+                          function yr(rr) {
+                            const Lr = rr.replace(/\r\n/g, "\n").split("\n"),
+                              tr = [];
+                            let pr = 0;
+                            for (; pr < Lr.length;) {
+                              const rr = Lr[pr];
+                              if (kr(rr)) {
+                                pr++;
                                 continue
                               }
-                              const fe = ee.match(/^\s*```\s*(\w*)\s*$/);
-                              if (fe) {
-                                const ee = [];
-                                for (Be++; Be < Me.length && !/^\s*```\s*$/.test(Me[Be]);) ee.push(Me[Be]), Be++;
-                                Be++, Pe.push({
+                              const sr = rr.match(/^\s*```\s*(\w*)\s*$/);
+                              if (sr) {
+                                const rr = [];
+                                for (pr++; pr < Lr.length && !/^\s*```\s*$/.test(Lr[pr]);) rr.push(Lr[pr]), pr++;
+                                pr++, tr.push({
                                   kind: "code",
-                                  lang: fe[1] || "text",
-                                  code: ee.join("\n").replace(/\s+$/, "")
+                                  lang: sr[1] || "text",
+                                  code: rr.join("\n").replace(/\s+$/, "")
                                 });
                                 continue
                               }
-                              const Ne = ee.match(/^(#{1,6})\s+(.+?)\s*#*$/);
-                              if (Ne) {
-                                const ee = Ne[2].trim();
-                                Pe.push({
+                              const Cr = rr.match(/^(#{1,6})\s+(.+?)\s*#*$/);
+                              if (Cr) {
+                                const rr = Cr[2].trim();
+                                tr.push({
                                   kind: "heading",
-                                  level: Ne[1].length,
-                                  text: ee,
-                                  anchor: Ee(ee)
-                                }), Be++;
+                                  level: Cr[1].length,
+                                  text: rr,
+                                  anchor: Kr(rr)
+                                }), pr++;
                                 continue
                               }
-                              if (/^\s*(-{3,}|\*{3,})\s*$/.test(ee)) {
-                                Pe.push({
+                              if (/^\s*(-{3,}|\*{3,})\s*$/.test(rr)) {
+                                tr.push({
                                   kind: "rule"
-                                }), Be++;
+                                }), pr++;
                                 continue
                               }
-                              if (ee.trim().startsWith("|") && Be + 1 < Me.length && /^\s*\|[\s:|-]+\|\s*$/.test(Me[Be + 1])) {
-                                const fe = ge(ee),
-                                  Ee = [];
-                                for (Be += 2; Be < Me.length && Me[Be].trim().startsWith("|");) Ee.push(ge(Me[Be])), Be++;
-                                Pe.push({
+                              if (rr.trim().startsWith("|") && pr + 1 < Lr.length && /^\s*\|[\s:|-]+\|\s*$/.test(Lr[pr + 1])) {
+                                const sr = Sr(rr),
+                                  Kr = [];
+                                for (pr += 2; pr < Lr.length && Lr[pr].trim().startsWith("|");) Kr.push(Sr(Lr[pr])), pr++;
+                                tr.push({
                                   kind: "table",
-                                  header: fe,
-                                  rows: Ee
+                                  header: sr,
+                                  rows: Kr
                                 });
                                 continue
                               }
-                              if (ee.startsWith(">")) {
-                                const ee = [];
-                                for (; Be < Me.length && Me[Be].startsWith(">");) ee.push(Me[Be].replace(/^>\s?/, "")), Be++;
-                                Pe.push({
+                              if (rr.startsWith(">")) {
+                                const rr = [];
+                                for (; pr < Lr.length && Lr[pr].startsWith(">");) rr.push(Lr[pr].replace(/^>\s?/, "")), pr++;
+                                tr.push({
                                   kind: "quote",
-                                  blocks: ke(ee.join("\n"))
+                                  blocks: yr(rr.join("\n"))
                                 });
                                 continue
                               }
-                              if (Ue.test(ee)) {
-                                const fe = [],
-                                  Ee = /^\s*\d+\./.test(ee);
-                                for (; Be < Me.length && !Fe(Me[Be]) && (Ue.test(Me[Be]) || /^\s+\S/.test(Me[Be]));) fe.push(Me[Be]), Be++;
-                                Pe.push({
+                              if (Rr.test(rr)) {
+                                const sr = [],
+                                  Kr = /^\s*\d+\./.test(rr);
+                                for (; pr < Lr.length && !kr(Lr[pr]) && (Rr.test(Lr[pr]) || /^\s+\S/.test(Lr[pr]));) sr.push(Lr[pr]), pr++;
+                                tr.push({
                                   kind: "list",
-                                  ordered: Ee,
-                                  items: Ke(fe)
+                                  ordered: Kr,
+                                  items: Nr(sr)
                                 });
                                 continue
                               }
-                              const Qe = [];
-                              for (; Be < Me.length && !Fe(Me[Be]) && !/^\s*```/.test(Me[Be]) && !/^#{1,6}\s/.test(Me[Be]) && !Me[Be].startsWith(">") && !Ue.test(Me[Be]) && (!Me[Be].trim().startsWith("|") || 0 !== Qe.length);) Qe.push(Me[Be].trim()), Be++;
-                              0 === Qe.length && (Qe.push(Me[Be].trim()), Be++), Pe.push({
+                              const br = [];
+                              for (; pr < Lr.length && !kr(Lr[pr]) && !/^\s*```/.test(Lr[pr]) && !/^#{1,6}\s/.test(Lr[pr]) && !Lr[pr].startsWith(">") && !Rr.test(Lr[pr]) && (!Lr[pr].trim().startsWith("|") || 0 !== br.length);) br.push(Lr[pr].trim()), pr++;
+                              0 === br.length && (br.push(Lr[pr].trim()), pr++), tr.push({
                                 kind: "paragraph",
-                                text: Qe.join(" ")
+                                text: br.join(" ")
                               })
                             }
-                            return Pe
+                            return tr
                           }
 
-                          function ie(ee) {
-                            let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
-                            const Pe = ke(ee);
-                            let Be = "";
-                            const fe = [],
-                              Ee = [],
-                              Ne = new Map;
-                            for (const ge of Pe) {
-                              if ("heading" === ge.kind) {
-                                var Qe;
-                                const ee = (null !== (Qe = Ne.get(ge.anchor)) && void 0 !== Qe ? Qe : 0) + 1;
-                                Ne.set(ge.anchor, ee), ee > 1 && (ge.anchor = `${ge.anchor}-${ee}`)
+                          function qr(rr) {
+                            let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
+                            const tr = yr(rr);
+                            let pr = "";
+                            const sr = [],
+                              Kr = [],
+                              Cr = new Map;
+                            for (const Sr of tr) {
+                              if ("heading" === Sr.kind) {
+                                var br;
+                                const rr = (null !== (br = Cr.get(Sr.anchor)) && void 0 !== br ? br : 0) + 1;
+                                Cr.set(Sr.anchor, rr), rr > 1 && (Sr.anchor = `${Sr.anchor}-${rr}`)
                               }
-                              if ("heading" === ge.kind && 1 === ge.level && !Be) {
-                                Be = ge.text;
+                              if ("heading" === Sr.kind && 1 === Sr.level && !pr) {
+                                pr = Sr.text;
                                 continue
                               }
-                              if ("heading" === ge.kind && ge.level <= Me) {
-                                Ee.push({
-                                  heading: ge,
+                              if ("heading" === Sr.kind && Sr.level <= Lr) {
+                                Kr.push({
+                                  heading: Sr,
                                   blocks: []
                                 });
                                 continue
                               }
-                              const ee = Ee.at(-1);
-                              ee ? ee.blocks.push(ge) : fe.push(ge)
+                              const rr = Kr.at(-1);
+                              rr ? rr.blocks.push(Sr) : sr.push(Sr)
                             }
-                            const Fe = ee => {
+                            const kr = rr => {
                               for (;
-                                "rule" === (null === (Me = ee.at(-1)) || void 0 === Me ? void 0 : Me.kind);) {
-                                var Me;
-                                ee.pop()
+                                "rule" === (null === (Lr = rr.at(-1)) || void 0 === Lr ? void 0 : Lr.kind);) {
+                                var Lr;
+                                rr.pop()
                               }
                             };
-                            Fe(fe);
-                            for (const ge of Ee) Fe(ge.blocks);
+                            kr(sr);
+                            for (const Sr of Kr) kr(Sr.blocks);
                             return {
-                              title: Be,
-                              intro: fe,
-                              sections: Ee
+                              title: pr,
+                              intro: sr,
+                              sections: Kr
                             }
                           }
 
-                          function de(ee) {
+                          function Br(rr) {
                             return [{
                               heading: null,
-                              blocks: ee.intro
-                            }, ...ee.sections.map((ee => ({
-                              heading: ee.heading,
-                              blocks: ee.blocks
+                              blocks: rr.intro
+                            }, ...rr.sections.map((rr => ({
+                              heading: rr.heading,
+                              blocks: rr.blocks
                             })))]
                           }
 
-                          function me(ee) {
-                            return ee.flatMap((ee => "code" === ee.kind ? [ee] : "quote" === ee.kind ? me(ee.blocks) : []))
+                          function ar(rr) {
+                            return rr.flatMap((rr => "code" === rr.kind ? [rr] : "quote" === rr.kind ? ar(rr.blocks) : []))
                           }
 
-                          function Oe(ee) {
-                            switch (ee.kind) {
+                          function er(rr) {
+                            switch (rr.kind) {
                               case "heading":
                               case "paragraph":
-                                return ee.text;
+                                return rr.text;
                               case "code":
-                                return ee.code;
+                                return rr.code;
                               case "table":
-                                return [ee.header, ...ee.rows].map((ee => ee.join(" "))).join(" ");
+                                return [rr.header, ...rr.rows].map((rr => rr.join(" "))).join(" ");
                               case "list": {
-                                const Me = ee => ee.map((ee => `${ee.text} ${Me(ee.children)}`)).join(" ");
-                                return Me(ee.items)
+                                const Lr = rr => rr.map((rr => `${rr.text} ${Lr(rr.children)}`)).join(" ");
+                                return Lr(rr.items)
                               }
                               case "quote":
-                                return ee.blocks.map(Oe).join(" ");
+                                return rr.blocks.map(er).join(" ");
                               case "rule":
                                 return ""
                             }
                           }
-                        }, 5972: (ee, Me, Pe) => {
-                          Pe.d(Me, {
-                            A: () => ie,
-                            c: () => fe,
-                            f: () => Fe,
-                            i: () => Ee,
-                            j: () => Ne,
-                            k: () => Qe,
-                            n: () => Oe,
-                            r: () => Ue,
-                            v: () => Ke,
-                            y: () => me
+                        }, 6098: (rr, Lr, tr) => {
+                          tr.d(Lr, {
+                            e: () => sr,
+                            i: () => kr,
+                            l: () => Kr,
+                            m: () => Cr,
+                            n: () => br,
+                            o: () => er,
+                            p: () => Rr,
+                            t: () => Nr,
+                            w: () => ar,
+                            y: () => qr
                           });
-                          var Be = Pe(1851);
-                          const fe = 24e3,
-                            Ee = "/docs/llms.txt",
-                            Ne = `${Be.d}${Ee}`,
-                            Qe = "/llms.txt",
-                            Fe = "/docs/llms-full.txt";
+                          var pr = tr(1807);
+                          const sr = 24e3,
+                            Kr = "/docs/llms.txt",
+                            Cr = `${pr.b}${Kr}`,
+                            br = "/llms.txt",
+                            kr = "/docs/llms-full.txt";
 
-                          function ge(ee) {
-                            return ee || "index"
+                          function Sr(rr) {
+                            return rr || "index"
                           }
 
-                          function Ue(ee) {
-                            return `/docs/${ge(ee)}.md`
+                          function Rr(rr) {
+                            return `/docs/${Sr(rr)}.md`
                           }
 
-                          function Ke(ee, Me) {
-                            return `/docs/${ge(ee)}/${Me+1}.md`
+                          function Nr(rr, Lr) {
+                            return `/docs/${Sr(rr)}/${Lr+1}.md`
                           }
-                          const ke = /^\/docs\/([a-z0-9-]+)(?:\/(\d+))?\.md$/;
+                          const yr = /^\/docs\/([a-z0-9-]+)(?:\/(\d+))?\.md$/;
 
-                          function ie(ee) {
-                            const Me = ke.exec(ee);
-                            return null === Me ? null : {
-                              name: Me[1],
-                              part: void 0 === Me[2] ? null : Number(Me[2])
+                          function qr(rr) {
+                            const Lr = yr.exec(rr);
+                            return null === Lr ? null : {
+                              name: Lr[1],
+                              part: void 0 === Lr[2] ? null : Number(Lr[2])
                             }
                           }
-                          const de = /^(?:\/studio)?\/docs(?:\/([a-z0-9-]+)(?:\/(\d+))?)?\/?$/;
+                          const Br = /^(?:\/studio)?\/docs(?:\/([a-z0-9-]+)(?:\/(\d+))?)?\/?$/;
 
-                          function me(ee) {
-                            const Me = de.exec(ee);
-                            if (null === Me) return null;
-                            const [, Pe = "", Be] = Me;
-                            return void 0 === Be ? Ue(Pe) : Ke(Pe, Number(Be) - 1)
+                          function ar(rr) {
+                            const Lr = Br.exec(rr);
+                            if (null === Lr) return null;
+                            const [, tr = "", pr] = Lr;
+                            return void 0 === pr ? Rr(tr) : Nr(tr, Number(pr) - 1)
                           }
 
-                          function Oe(ee) {
-                            return `/docsHtml/${ge(ee)}.html`
+                          function er(rr) {
+                            return `/docsHtml/${Sr(rr)}.html`
                           }
-                        }, 6027: (ee, Me, Pe) => {
-                          function Be(ee) {
+                        }, 6148: (rr, Lr, tr) => {
+                          function pr(rr) {
                             return {
-                              notAfter: ee
+                              notAfter: rr
                             }
                           }
-                          Pe.d(Me, {
-                            b: () => Fe,
-                            c: () => ge,
-                            d: () => Qe,
-                            e: () => Be,
-                            i: () => fe,
-                            k: () => Ee,
-                            o: () => Ne,
-                            q: () => Ue,
-                            u: () => Ke
+                          tr.d(Lr, {
+                            d: () => kr,
+                            e: () => Sr,
+                            h: () => br,
+                            l: () => pr,
+                            o: () => sr,
+                            q: () => Kr,
+                            u: () => Cr,
+                            x: () => Rr,
+                            z: () => Nr
                           });
-                          const fe = Be("\\w$."),
-                            Ee = Be("\\w.,");
+                          const sr = pr("\\w$."),
+                            Kr = pr("\\w.,");
 
-                          function Ne(ee) {
-                            return Me => Fe(Me, ee)
+                          function Cr(rr) {
+                            return Lr => kr(Lr, rr)
                           }
 
-                          function Qe(ee) {
-                            return Me => !ee.test(Me.input.slice(0, Me.index))
+                          function br(rr) {
+                            return Lr => !rr.test(Lr.input.slice(0, Lr.index))
                           }
 
-                          function Fe(ee, Me) {
-                            return ee.index > 0 && new RegExp(`[${Me}]`).test(ee.input[ee.index - 1])
+                          function kr(rr, Lr) {
+                            return rr.index > 0 && new RegExp(`[${Lr}]`).test(rr.input[rr.index - 1])
                           }
 
-                          function ge(ee, Me, Pe) {
-                            return function(ee) {
-                              return void 0 !== ee && "function" !== typeof ee
-                            }(Pe) ? function(ee, Me, Pe) {
-                              const Be = Me.flags.replace(/[gy]/g, ""),
-                                fe = new RegExp(`[^${Pe}](?:${Me.source})`, `${Be}g`),
-                                Ee = [],
-                                Ne = Pe => {
-                                  const Be = Pe.index + Pe[0].length;
-                                  return ("" === Pe[0] ? ke(ee, Me, Be) : Be) - 1
+                          function Sr(rr, Lr, tr) {
+                            return function(rr) {
+                              return void 0 !== rr && "function" !== typeof rr
+                            }(tr) ? function(rr, Lr, tr) {
+                              const pr = Lr.flags.replace(/[gy]/g, ""),
+                                sr = new RegExp(`[^${tr}](?:${Lr.source})`, `${pr}g`),
+                                Kr = [],
+                                Cr = tr => {
+                                  const pr = tr.index + tr[0].length;
+                                  return ("" === tr[0] ? yr(rr, Lr, pr) : pr) - 1
                                 },
-                                Qe = new RegExp(`(?:${Me.source})`, `${Be}y`).exec(ee);
-                              if (Qe) {
-                                if (Ee.push(Qe), !Me.global) return Ee;
-                                fe.lastIndex = Ne(Qe)
+                                br = new RegExp(`(?:${Lr.source})`, `${pr}y`).exec(rr);
+                              if (br) {
+                                if (Kr.push(br), !Lr.global) return Kr;
+                                sr.lastIndex = Cr(br)
                               }
-                              for (let Fe = fe.exec(ee); Fe; Fe = fe.exec(ee)) {
-                                const Pe = ke(ee, Me, Fe.index) - Fe.index;
-                                if (Fe[0] = Fe[0].slice(Pe), Fe.index += Pe, Ee.push(Fe), !Me.global) break;
-                                fe.lastIndex = Ne(Fe)
+                              for (let kr = sr.exec(rr); kr; kr = sr.exec(rr)) {
+                                const tr = yr(rr, Lr, kr.index) - kr.index;
+                                if (kr[0] = kr[0].slice(tr), kr.index += tr, Kr.push(kr), !Lr.global) break;
+                                sr.lastIndex = Cr(kr)
                               }
-                              return Ee
-                            }(ee, Me, Pe.notAfter) : function(ee, Me, Pe) {
-                              const Be = new RegExp(Me.source, `${Me.flags.replace(/[gy]/g,"")}g`),
-                                fe = [];
-                              for (let Ee = Be.exec(ee); Ee; Ee = Be.exec(ee))
-                                if (!Pe || Pe(Ee)) {
-                                  if (fe.push(Ee), !Me.global) break;
-                                  "" === Ee[0] && (Be.lastIndex = ke(ee, Me, Be.lastIndex))
-                                } else Be.lastIndex = ke(ee, Me, Ee.index);
-                              return fe
-                            }(ee, Me, Pe)
+                              return Kr
+                            }(rr, Lr, tr.notAfter) : function(rr, Lr, tr) {
+                              const pr = new RegExp(Lr.source, `${Lr.flags.replace(/[gy]/g,"")}g`),
+                                sr = [];
+                              for (let Kr = pr.exec(rr); Kr; Kr = pr.exec(rr))
+                                if (!tr || tr(Kr)) {
+                                  if (sr.push(Kr), !Lr.global) break;
+                                  "" === Kr[0] && (pr.lastIndex = yr(rr, Lr, pr.lastIndex))
+                                } else pr.lastIndex = yr(rr, Lr, Kr.index);
+                              return sr
+                            }(rr, Lr, tr)
                           }
 
-                          function Ue(ee, Me, Pe, Be) {
-                            let fe = "",
-                              Ee = 0;
-                            for (const Ne of ge(ee, Me, Pe)) fe += ee.slice(Ee, Ne.index) + Be(Ne), Ee = Ne.index + Ne[0].length;
-                            return fe + ee.slice(Ee)
+                          function Rr(rr, Lr, tr, pr) {
+                            let sr = "",
+                              Kr = 0;
+                            for (const Cr of Sr(rr, Lr, tr)) sr += rr.slice(Kr, Cr.index) + pr(Cr), Kr = Cr.index + Cr[0].length;
+                            return sr + rr.slice(Kr)
                           }
 
-                          function Ke(ee, Me, Pe) {
-                            const Be = [];
-                            let fe = 0;
-                            for (const Ee of ge(ee, Me, Pe)) Be.push(ee.slice(fe, Ee.index)), fe = Ee.index + Ee[0].length;
-                            return [...Be, ee.slice(fe)]
+                          function Nr(rr, Lr, tr) {
+                            const pr = [];
+                            let sr = 0;
+                            for (const Kr of Sr(rr, Lr, tr)) pr.push(rr.slice(sr, Kr.index)), sr = Kr.index + Kr[0].length;
+                            return [...pr, rr.slice(sr)]
                           }
 
-                          function ke(ee, Me, Pe) {
-                            var Be;
-                            return Pe + (Me.unicode && (null !== (Be = ee.codePointAt(Pe)) && void 0 !== Be ? Be : 0) > 65535 ? 2 : 1)
+                          function yr(rr, Lr, tr) {
+                            var pr;
+                            return tr + (Lr.unicode && (null !== (pr = rr.codePointAt(tr)) && void 0 !== pr ? pr : 0) > 65535 ? 2 : 1)
                           }
-                        }, 6002: (ee, Me, Pe) => {
-                          Pe.d(Me, {
-                            e: () => fe,
-                            i: () => Be,
-                            k: () => Ee,
-                            l: () => Fe,
-                            o: () => Ne
+                        }, 6122: (rr, Lr, tr) => {
+                          tr.d(Lr, {
+                            b: () => sr,
+                            f: () => pr,
+                            j: () => Kr,
+                            k: () => kr,
+                            o: () => Cr
                           });
-                          const Be = ["sine", "triangle", "square", "sawtooth"],
-                            fe = 55,
-                            Ee = {
+                          const pr = ["sine", "triangle", "square", "sawtooth"],
+                            sr = 55,
+                            Kr = {
                               soft: {
                                 waveform: "sine",
                                 pitchHz: 300,
@@ -7334,38 +7334,38 @@ export const modules = {
                               }
                             };
 
-                          function Ne(ee) {
-                            return "string" !== typeof ee ? ee : Object.hasOwn(Ee, ee) ? Ee[ee] : null
+                          function Cr(rr) {
+                            return "string" !== typeof rr ? rr : Object.hasOwn(Kr, rr) ? Kr[rr] : null
                           }
 
-                          function Qe(ee, Me, Pe) {
-                            return Math.min(Pe, Math.max(Me, ee))
+                          function br(rr, Lr, tr) {
+                            return Math.min(tr, Math.max(Lr, rr))
                           }
 
-                          function Fe(ee) {
-                            const Me = Qe(ee.durationMs, 10, 500),
-                              Pe = Qe(ee.attackMs, 0, Me),
+                          function kr(rr) {
+                            const Lr = br(rr.durationMs, 10, 500),
+                              tr = br(rr.attackMs, 0, Lr),
                               {
-                                intonation: fe
-                              } = ee;
+                                intonation: sr
+                              } = rr;
                             return {
-                              waveform: Be.includes(ee.waveform) ? ee.waveform : "sine",
-                              pitchHz: Qe(ee.pitchHz, 20, 4e3),
-                              glideSemitones: Qe(ee.glideSemitones, -24, 24),
-                              durationMs: Me,
-                              attackMs: Pe,
-                              releaseMs: Qe(ee.releaseMs, 0, Me - Pe),
-                              lowpassHz: null === ee.lowpassHz ? null : Qe(ee.lowpassHz, 20, 2e4),
-                              volume: Qe(ee.volume, 0, 2),
+                              waveform: pr.includes(rr.waveform) ? rr.waveform : "sine",
+                              pitchHz: br(rr.pitchHz, 20, 4e3),
+                              glideSemitones: br(rr.glideSemitones, -24, 24),
+                              durationMs: Lr,
+                              attackMs: tr,
+                              releaseMs: br(rr.releaseMs, 0, Lr - tr),
+                              lowpassHz: null === rr.lowpassHz ? null : br(rr.lowpassHz, 20, 2e4),
+                              volume: br(rr.volume, 0, 2),
                               intonation: {
-                                variationSemitones: Qe(fe.variationSemitones, 0, 6),
-                                declineSemitones: Qe(fe.declineSemitones, 0, 12),
-                                questionRiseSemitones: Qe(fe.questionRiseSemitones, 0, 12),
-                                exclaimLiftSemitones: Qe(fe.exclaimLiftSemitones, 0, 12)
+                                variationSemitones: br(sr.variationSemitones, 0, 6),
+                                declineSemitones: br(sr.declineSemitones, 0, 12),
+                                questionRiseSemitones: br(sr.questionRiseSemitones, 0, 12),
+                                exclaimLiftSemitones: br(sr.exclaimLiftSemitones, 0, 12)
                               },
-                              syllableMs: Qe(ee.syllableMs, 25, 200)
+                              syllableMs: br(rr.syllableMs, 25, 200)
                             }
                           }
                         }
                       }; Object.freeze(modules);
-                      for (const ee in modules) Object.freeze(modules[ee]);
+                      for (const rr in modules) Object.freeze(modules[rr]);

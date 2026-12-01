@@ -1,75 +1,75 @@
 export const id = 91;
 export const ids = [91];
 export const modules = {
-  39511: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Ne,
-      h: () => Fe,
-      j: () => ge,
-      l: () => Ue,
-      m: () => Qe,
-      p: () => Oe
+  39227: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => Cr,
+      h: () => kr,
+      j: () => Sr,
+      n: () => Rr,
+      r: () => br,
+      u: () => er
     });
-    var Be = Pe(349),
-      fe = Pe(659),
-      Ee = Pe(352);
-    const Ne = ["", "|meta|charging2", "|meta|charging3", "|meta|charging4"];
+    var pr = tr(388),
+      sr = tr(663),
+      Kr = tr(391);
+    const Cr = ["", "|meta|charging2", "|meta|charging3", "|meta|charging4"];
 
-    function Qe(ee, Me) {
-      return "" === Me ? ee : `${ee} ${Me}`
+    function br(rr, Lr) {
+      return "" === Lr ? rr : `${rr} ${Lr}`
     }
 
-    function Fe(ee, Me, Pe, fe) {
-      const Ee = ee.replace((0, Be.He)(Me.material), (0, Be.He)(Pe));
-      if (Me.kind === fe || "" === Me.kind) return Ee;
-      const Ne = (0, Be.He)(Me.kind);
-      if (!Ee.includes(Ne)) throw new Error(`Cannot name assets for "${Qe(Pe,fe)}": "${Ee}" has no "${Ne}" to replace`);
-      return Ee.replace(Ne, (0, Be.He)(fe))
+    function kr(rr, Lr, tr, sr) {
+      const Kr = rr.replace((0, pr.Xe)(Lr.material), (0, pr.Xe)(tr));
+      if (Lr.kind === sr || "" === Lr.kind) return Kr;
+      const Cr = (0, pr.Xe)(Lr.kind);
+      if (!Kr.includes(Cr)) throw new Error(`Cannot name assets for "${br(tr,sr)}": "${Kr}" has no "${Cr}" to replace`);
+      return Kr.replace(Cr, (0, pr.Xe)(sr))
     }
 
-    function ge(ee) {
-      return ee.creativeKinds ? ee.creativeKinds.flatMap((Me => ee.materials.map((ee => Qe(ee, Me))))) : ee.materials.flatMap((Me => ee.kinds.filter((Me => {
-        var Pe;
-        return !(null !== (Pe = ee.hiddenKinds) && void 0 !== Pe && Pe.includes(Me))
-      })).map((ee => Qe(Me, ee)))))
+    function Sr(rr) {
+      return rr.creativeKinds ? rr.creativeKinds.flatMap((Lr => rr.materials.map((rr => br(rr, Lr))))) : rr.materials.flatMap((Lr => rr.kinds.filter((Lr => {
+        var tr;
+        return !(null !== (tr = rr.hiddenKinds) && void 0 !== tr && tr.includes(Lr))
+      })).map((rr => br(Lr, rr)))))
     }
 
-    function Ue(ee, Me) {
-      return ee.flatMap((ee => ee.kinds.includes(Me) ? ee.materials.map((ee => Qe(ee, Me))) : []))
+    function Rr(rr, Lr) {
+      return rr.flatMap((rr => rr.kinds.includes(Lr) ? rr.materials.map((rr => br(rr, Lr))) : []))
     }
-    const Ke = {
+    const Nr = {
       name: "diamondVariants",
-      materials: Ee.j,
-      kinds: Ee.h.map((ee => ee.trimStart())),
-      inheritsFrom: ee => ({
+      materials: Kr.o,
+      kinds: Kr.k.map((rr => rr.trimStart())),
+      inheritsFrom: rr => ({
         material: "Diamond",
-        kind: ee
+        kind: rr
       }),
       hiddenKinds: ["Crossbow Charged"],
       creativeKinds: ["", "Fragment", "Pickaxe", "Axe", "Spade", "Hoe", "Sword", "Bow", "Crossbow", "Spear", "Dagger", "Club", "Mace", "Whip", "Boomerang", "Helmet", "Chestplate", "Gauntlets", "Leggings", "Boots"],
-      description: (ee, Me) => {
-        if ("Fragment" === Me) return {
-          translationKey: "Magmasteel" === ee ? "item:forgeFragmentDescription" : "item:elementalShardDescription"
+      description: (rr, Lr) => {
+        if ("Fragment" === Lr) return {
+          translationKey: "Magmasteel" === rr ? "item:forgeFragmentDescription" : "item:elementalShardDescription"
         }
       }
     };
 
-    function ke(ee) {
+    function yr(rr) {
       return {
-        translationKey: `item:${(0,Be.De)(ee)}`
+        translationKey: `item:${(0,pr.Te)(rr)}`
       }
     }
-    const ie = {
+    const qr = {
         name: "decorativeArmour",
-        materials: Ee.f,
-        kinds: fe.c,
-        inheritsFrom: ee => ({
+        materials: Kr.h,
+        kinds: sr.d,
+        inheritsFrom: rr => ({
           material: "Diamond",
-          kind: ee
+          kind: rr
         }),
-        displayName: ke
+        displayName: yr
       },
-      de = {
+      Br = {
         name: "keys",
         materials: ["Wooden", "Stone", "Iron", "Gold", "Diamond"],
         kinds: ["Key"],
@@ -79,58 +79,58 @@ export const modules = {
           heldItemScale: 1,
           stackable: !0
         }),
-        displayName: ke
+        displayName: yr
       },
-      me = {
+      ar = {
         Staff: "Club",
         Shard: "Fragment"
       },
-      Oe = [Ke, ie, {
+      er = [Nr, qr, {
         name: "elemental",
-        materials: Ee.n,
-        kinds: ["Shard", "Sword", "Bow", "Crossbow", "Crossbow Charged", "Spear", "Dagger", "Club", "Mace", "Whip", "Staff", ...fe.c],
-        inheritsFrom: ee => {
-          var Me;
+        materials: Kr.q,
+        kinds: ["Shard", "Sword", "Bow", "Crossbow", "Crossbow Charged", "Spear", "Dagger", "Club", "Mace", "Whip", "Staff", ...sr.d],
+        inheritsFrom: rr => {
+          var Lr;
           return {
             material: "Diamond",
-            kind: null !== (Me = me[ee]) && void 0 !== Me ? Me : ee
+            kind: null !== (Lr = ar[rr]) && void 0 !== Lr ? Lr : rr
           }
         },
         hiddenKinds: ["Crossbow Charged"],
-        displayName: ke,
-        description: (ee, Me) => {
-          if ("Shard" === Me) return {
-            translationKey: "Sanguine" === ee || "Astral" === ee ? "item:forgeFragmentDescription" : "item:elementalShardDescription"
+        displayName: yr,
+        description: (rr, Lr) => {
+          if ("Shard" === Lr) return {
+            translationKey: "Sanguine" === rr || "Astral" === rr ? "item:forgeFragmentDescription" : "item:elementalShardDescription"
           }
         }
-      }, de]
+      }, Br]
   },
-  39497: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => ke,
-      g: () => Se,
-      h: () => re,
-      j: () => Ze,
-      k: () => ve,
-      m: () => Ae,
-      o: () => De
+  39212: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => yr,
+      e: () => xr,
+      i: () => jr,
+      l: () => wr,
+      p: () => fr,
+      t: () => Hr,
+      u: () => cr
     });
-    var Be = Pe(349),
-      fe = Pe(10752),
-      Ee = Pe(5440),
-      Ne = Pe(10699),
-      Qe = Pe(10724),
-      Fe = Pe(39502),
-      ge = Pe(39511),
-      Ue = Pe(39514),
-      Ke = Pe(39516);
-    const ke = 16,
-      ie = {
+    var pr = tr(388),
+      sr = tr(10699),
+      Kr = tr(5587),
+      Cr = tr(10657),
+      br = tr(10671),
+      kr = tr(39219),
+      Sr = tr(39227),
+      Rr = tr(39235),
+      Nr = tr(39244);
+    const yr = 16,
+      qr = {
         comboWindowMs: 800,
         comboMultipliers: [.5, 2 / 3, 5 / 6, 1],
         backstabAngle: 2 * Math.PI / 3
       },
-      de = {
+      Br = {
         "Wood Pickaxe": {
           displayName: {
             translationKey: "item:woodPickaxe"
@@ -653,7 +653,7 @@ export const modules = {
           weight: 1,
           heldItemScale: 1,
           stackable: !1,
-          yd: [15, 15, 15],
+          XB: [15, 15, 15],
           spotlightRange: 20,
           spotlightConeAngle: 60,
           firstPersonHeldRotationOffset: [-.34, -.014, .081],
@@ -672,7 +672,7 @@ export const modules = {
           heldItemScale: 1,
           stackable: !1,
           armourReduction: .07,
-          yd: [15, 14, 11],
+          XB: [15, 14, 11],
           spotlightRange: 12,
           spotlightConeAngle: 90
         },
@@ -2054,7 +2054,7 @@ export const modules = {
           heldItemScale: 1,
           stackable: !0
         },
-        ...(0, Fe.b)("Bowl of Cranberries", {
+        ...(0, kr.e)("Bowl of Cranberries", {
           displayName: {
             translationKey: "item:bowlOfCranberries"
           },
@@ -2106,7 +2106,7 @@ export const modules = {
           description: {
             translationKey: "item:glowingSoupDescription"
           },
-          yd: [4, 11, 11],
+          XB: [4, 11, 11],
           rootMetaDesc: "Glowing Soup|meta|charging1"
         },
         "Night Vision Soup": {
@@ -2181,7 +2181,7 @@ export const modules = {
           weight: 1,
           heldItemScale: 1,
           stackable: !1,
-          yd: [12, 7, 2]
+          XB: [12, 7, 2]
         },
         Boat: {
           displayName: {
@@ -2338,20 +2338,20 @@ export const modules = {
           heldItemScale: 1,
           stackable: !1
         },
-        ...(0, Qe.F)((ee => `${ee} Kart`), {
-          displayName: ee => ({
-            translationKey: `item:${(0,Be.De)(ee)}Kart`
+        ...(0, br.C)((rr => `${rr} Kart`), {
+          displayName: rr => ({
+            translationKey: `item:${(0,pr.Te)(rr)}Kart`
           }),
-          textureInfo: ee => `${(0,Be.He)(ee)}_kart`,
-          heldItemGlb: ee => `${ee} Kart Item`,
+          textureInfo: rr => `${(0,pr.Xe)(rr)}_kart`,
+          heldItemGlb: rr => `${rr} Kart Item`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
           stackable: !1
         }),
-        ...(0, Qe.F)((ee => `INTERNAL_MESH_${ee} Kart`), {
-          textureInfo: ee => `${(0,Be.He)(ee)}_kart`,
-          heldItemGlb: ee => `${ee} Kart`,
+        ...(0, br.C)((rr => `INTERNAL_MESH_${rr} Kart`), {
+          textureInfo: rr => `${(0,pr.Xe)(rr)}_kart`,
+          heldItemGlb: rr => `${rr} Kart`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -2778,7 +2778,7 @@ export const modules = {
           description: "Primary spread shot from Scatter in Heroes v Brainrots",
           secondaryDamage: 8
         },
-        ...(0, Fe.f)("Wood Bow", {
+        ...(0, kr.j)("Wood Bow", {
           displayName: {
             translationKey: "item:woodBow"
           },
@@ -2797,7 +2797,7 @@ export const modules = {
           },
           requiresArrow: !0
         }),
-        ...(0, Fe.f)("Stone Bow", {
+        ...(0, kr.j)("Stone Bow", {
           displayName: {
             translationKey: "item:stoneBow"
           },
@@ -2816,7 +2816,7 @@ export const modules = {
           },
           requiresArrow: !0
         }),
-        ...(0, Fe.f)("Iron Bow", {
+        ...(0, kr.j)("Iron Bow", {
           displayName: {
             translationKey: "item:ironBow"
           },
@@ -2835,7 +2835,7 @@ export const modules = {
           },
           requiresArrow: !0
         }),
-        ...(0, Fe.f)("Gold Bow", {
+        ...(0, kr.j)("Gold Bow", {
           displayName: {
             translationKey: "item:goldBow"
           },
@@ -2854,7 +2854,7 @@ export const modules = {
           },
           requiresArrow: !0
         }),
-        ...(0, Fe.f)("Diamond Bow", {
+        ...(0, kr.j)("Diamond Bow", {
           displayName: {
             translationKey: "item:diamondBow"
           },
@@ -2873,7 +2873,7 @@ export const modules = {
           },
           requiresArrow: !0
         }),
-        ...(0, Fe.f)("Wood Crossbow", {
+        ...(0, kr.j)("Wood Crossbow", {
           displayName: {
             translationKey: "item:woodCrossbow"
           },
@@ -2891,7 +2891,7 @@ export const modules = {
           },
           requiresArrow: !0
         }),
-        ...(0, Fe.f)("Stone Crossbow", {
+        ...(0, kr.j)("Stone Crossbow", {
           displayName: {
             translationKey: "item:stoneCrossbow"
           },
@@ -2909,7 +2909,7 @@ export const modules = {
           },
           requiresArrow: !0
         }),
-        ...(0, Fe.f)("Iron Crossbow", {
+        ...(0, kr.j)("Iron Crossbow", {
           displayName: {
             translationKey: "item:ironCrossbow"
           },
@@ -2927,7 +2927,7 @@ export const modules = {
           },
           requiresArrow: !0
         }),
-        ...(0, Fe.f)("Gold Crossbow", {
+        ...(0, kr.j)("Gold Crossbow", {
           displayName: {
             translationKey: "item:goldCrossbow"
           },
@@ -2945,7 +2945,7 @@ export const modules = {
           },
           requiresArrow: !0
         }),
-        ...(0, Fe.f)("Diamond Crossbow", {
+        ...(0, kr.j)("Diamond Crossbow", {
           displayName: {
             translationKey: "item:diamondCrossbow"
           },
@@ -3049,7 +3049,7 @@ export const modules = {
           stackable: !0,
           secondaryDamage: 1
         },
-        ...(0, Fe.r)("Compass", {
+        ...(0, kr.p)("Compass", {
           displayName: {
             translationKey: "item:compass"
           },
@@ -5279,61 +5279,61 @@ export const modules = {
           heldItemScale: 1,
           stackable: !0
         },
-        ...(0, Fe.v)("AK-47", {
+        ...(0, kr.s)("AK-47", {
           heldItemScale: 2
         }),
-        ...(0, Fe.v)("M16", {
+        ...(0, kr.s)("M16", {
           heldItemScale: 2
         }),
-        ...(0, Fe.v)("MP40", {
+        ...(0, kr.s)("MP40", {
           heldItemScale: 2.5
         }),
-        ...(0, Fe.v)("TAR-21", {
+        ...(0, kr.s)("TAR-21", {
           heldItemScale: 2.5
         }),
-        ...(0, Fe.v)("M1911", {
+        ...(0, kr.s)("M1911", {
           heldItemScale: 2
         }),
-        ...(0, Fe.v)("One Shot Pistol", {
+        ...(0, kr.s)("One Shot Pistol", {
           heldItemScale: 2,
           heldItemGlb: "M1911",
           textureInfo: "M1911"
         }),
-        ...(0, Fe.v)("Double Barrel", {
+        ...(0, kr.s)("Double Barrel", {
           heldItemScale: 2.5,
           textureInfo: "Double-barreled"
         }),
-        ...(0, Fe.v)("AWP", {
+        ...(0, kr.s)("AWP", {
           heldItemScale: 3
         }),
-        ...(0, Fe.v)("Deagle", {
+        ...(0, kr.s)("Deagle", {
           heldItemScale: 2
         }),
-        ...(0, Fe.v)("Striker-12", {
+        ...(0, kr.s)("Striker-12", {
           heldItemScale: 2.5
         }),
-        ...(0, Fe.v)("VSR", {
+        ...(0, kr.s)("VSR", {
           heldItemScale: 2.5
         }),
-        ...(0, Fe.v)("DMR", {
+        ...(0, kr.s)("DMR", {
           heldItemScale: 2.5
         }),
-        ...(0, Fe.v)("Minigun", {
+        ...(0, kr.s)("Minigun", {
           heldItemScale: 3
         }),
-        ...(0, Fe.v)("FMR", {
+        ...(0, kr.s)("FMR", {
           heldItemScale: 2
         }),
-        ...(0, Fe.v)("SKAR", {
+        ...(0, kr.s)("SKAR", {
           heldItemScale: 2.5
         }),
-        ...(0, Fe.v)("Block-19", {
+        ...(0, kr.s)("Block-19", {
           heldItemScale: 2.5
         }),
-        ...(0, Fe.v)("Mini Izu", {
+        ...(0, kr.s)("Mini Izu", {
           heldItemScale: 2
         }),
-        ...(0, Fe.v)("GPMG", {
+        ...(0, kr.s)("GPMG", {
           heldItemScale: 2.8
         }),
         "Gold Coin": {
@@ -5426,7 +5426,7 @@ export const modules = {
           description: {
             translationKey: "item:iceBridgeDescription"
           },
-          bridgeLength: ke
+          bridgeLength: yr
         },
         "Maple Planks Bridge": {
           displayName: {
@@ -5440,7 +5440,7 @@ export const modules = {
           description: {
             translationKey: "item:maplePlanksBridgeDescription"
           },
-          bridgeLength: ke
+          bridgeLength: yr
         },
         "Messy Stone Bridge": {
           displayName: {
@@ -5454,14 +5454,14 @@ export const modules = {
           description: {
             translationKey: "item:messyStoneBridgeDescription"
           },
-          bridgeLength: ke
+          bridgeLength: yr
         },
-        ...(0, Qe.F)((ee => `${ee} Balloon`), {
-          displayName: ee => ({
-            translationKey: `item:${(0,Be.De)(ee)}Balloon`
+        ...(0, br.C)((rr => `${rr} Balloon`), {
+          displayName: rr => ({
+            translationKey: `item:${(0,pr.Te)(rr)}Balloon`
           }),
-          textureInfo: ee => `${(0,Be.He)(ee)}_balloon`,
-          heldItemGlb: ee => `${ee} Balloon Item`,
+          textureInfo: rr => `${(0,pr.Xe)(rr)}_balloon`,
+          heldItemGlb: rr => `${rr} Balloon Item`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -5470,19 +5470,19 @@ export const modules = {
             translationKey: "item:balloonDescription"
           }
         }),
-        ...(0, Qe.F)((ee => `INTERNAL_MESH_${ee} Balloon`), {
-          textureInfo: ee => `${(0,Be.He)(ee)}_balloon`,
-          heldItemGlb: ee => `${ee} Balloon`,
+        ...(0, br.C)((rr => `INTERNAL_MESH_${rr} Balloon`), {
+          textureInfo: rr => `${(0,pr.Xe)(rr)}_balloon`,
+          heldItemGlb: rr => `${rr} Balloon`,
           type: "Item",
           weight: 1,
           heldItemScale: 4,
           stackable: !1
         }),
-        ...(0, Qe.F)((ee => `${ee} Popup Tower`), {
-          displayName: ee => ({
-            translationKey: `item:${(0,Be.De)(ee)}PopupTower`
+        ...(0, br.C)((rr => `${rr} Popup Tower`), {
+          displayName: rr => ({
+            translationKey: `item:${(0,pr.Te)(rr)}PopupTower`
           }),
-          textureInfo: ee => `${(0,Be.He)(ee)}_popup_tower`,
+          textureInfo: rr => `${(0,pr.Xe)(rr)}_popup_tower`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -5491,11 +5491,11 @@ export const modules = {
             translationKey: "item:popupTowerDescription"
           }
         }),
-        ...(0, Qe.F)((ee => `${ee} Paintball Gun`), {
-          displayName: ee => ({
-            translationKey: `item:${(0,Be.De)(ee)}PaintballGun`
+        ...(0, br.C)((rr => `${rr} Paintball Gun`), {
+          displayName: rr => ({
+            translationKey: `item:${(0,pr.Te)(rr)}PaintballGun`
           }),
-          textureInfo: ee => `${(0,Be.He)(ee)}_paintball_gun`,
+          textureInfo: rr => `${(0,pr.Xe)(rr)}_paintball_gun`,
           type: "FullAuto",
           weight: 1,
           heldItemScale: .5,
@@ -5508,11 +5508,11 @@ export const modules = {
           holdAsAiming: !0,
           hideAimingUI: !0
         }),
-        ...(0, Qe.F)((ee => `${ee} Paintball`), {
-          displayName: ee => ({
-            translationKey: `item:${(0,Be.De)(ee)}Paintball`
+        ...(0, br.C)((rr => `${rr} Paintball`), {
+          displayName: rr => ({
+            translationKey: `item:${(0,pr.Te)(rr)}Paintball`
           }),
-          textureInfo: ee => `${(0,Be.He)(ee)}_paintball`,
+          textureInfo: rr => `${(0,pr.Xe)(rr)}_paintball`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -5521,11 +5521,11 @@ export const modules = {
             translationKey: "item:paintballDescription"
           }
         }),
-        ...(0, Qe.F)((ee => `${ee} Heavy Paintball Gun`), {
-          displayName: ee => ({
-            translationKey: `item:${(0,Be.De)(ee)}HeavyPaintballGun`
+        ...(0, br.C)((rr => `${rr} Heavy Paintball Gun`), {
+          displayName: rr => ({
+            translationKey: `item:${(0,pr.Te)(rr)}HeavyPaintballGun`
           }),
-          textureInfo: ee => `${(0,Be.He)(ee)}_heavy_paintball_gun`,
+          textureInfo: rr => `${(0,pr.Xe)(rr)}_heavy_paintball_gun`,
           type: "FullAuto",
           weight: 1,
           heldItemScale: 1,
@@ -5538,11 +5538,11 @@ export const modules = {
           holdAsAiming: !0,
           hideAimingUI: !0
         }),
-        ...(0, Qe.F)((ee => `${ee} Paintball Explosive Item`), {
-          displayName: ee => ({
-            translationKey: `item:${(0,Be.De)(ee)}PaintballExplosive`
+        ...(0, br.C)((rr => `${rr} Paintball Explosive Item`), {
+          displayName: rr => ({
+            translationKey: `item:${(0,pr.Te)(rr)}PaintballExplosive`
           }),
-          textureInfo: ee => `explosive_paint_${(0,Be.He)(ee)}`,
+          textureInfo: rr => `explosive_paint_${(0,pr.Xe)(rr)}`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -5551,11 +5551,11 @@ export const modules = {
             translationKey: "item:paintballExplosiveDescription"
           }
         }),
-        ...(0, Qe.F)((ee => `${ee} Sticky Paintball Explosive Item`), {
-          displayName: ee => ({
-            translationKey: `item:${(0,Be.De)(ee)}StickyPaintballExplosive`
+        ...(0, br.C)((rr => `${rr} Sticky Paintball Explosive Item`), {
+          displayName: rr => ({
+            translationKey: `item:${(0,pr.Te)(rr)}StickyPaintballExplosive`
           }),
-          textureInfo: ee => `explosive_paint_sticky_${(0,Be.He)(ee)}`,
+          textureInfo: rr => `explosive_paint_sticky_${(0,pr.Xe)(rr)}`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -5564,11 +5564,11 @@ export const modules = {
             translationKey: "item:stickyPaintballExplosiveDescription"
           }
         }),
-        ...(0, Qe.F)((ee => `${ee} Seeking Paintball Explosive Item`), {
-          displayName: ee => ({
-            translationKey: `item:${(0,Be.De)(ee)}SeekingPaintballExplosive`
+        ...(0, br.C)((rr => `${rr} Seeking Paintball Explosive Item`), {
+          displayName: rr => ({
+            translationKey: `item:${(0,pr.Te)(rr)}SeekingPaintballExplosive`
           }),
-          textureInfo: ee => `explosive_paint_seeking_${(0,Be.He)(ee)}`,
+          textureInfo: rr => `explosive_paint_seeking_${(0,pr.Xe)(rr)}`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -5577,11 +5577,11 @@ export const modules = {
             translationKey: "item:seekingPaintballExplosiveDescription"
           }
         }),
-        ...(0, Qe.F)((ee => `${ee} Quick Paintball Explosive Item`), {
-          displayName: ee => ({
-            translationKey: `item:${(0,Be.De)(ee)}QuickPaintballExplosive`
+        ...(0, br.C)((rr => `${rr} Quick Paintball Explosive Item`), {
+          displayName: rr => ({
+            translationKey: `item:${(0,pr.Te)(rr)}QuickPaintballExplosive`
           }),
-          textureInfo: ee => `explosive_paint_quick_${(0,Be.He)(ee)}`,
+          textureInfo: rr => `explosive_paint_quick_${(0,pr.Xe)(rr)}`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -5590,12 +5590,12 @@ export const modules = {
             translationKey: "item:quickPaintballExplosiveDescription"
           }
         }),
-        ...(0, Fe.n)((ee => `${ee} Paint Bow`), {
-          displayName: ee => ({
-            translationKey: `item:${(0,Be.De)(ee)}PaintBow`
+        ...(0, kr.n)((rr => `${rr} Paint Bow`), {
+          displayName: rr => ({
+            translationKey: `item:${(0,pr.Te)(rr)}PaintBow`
           }),
-          textureName: ee => `${(0,Be.He)(ee)}_paint_bow`,
-          rootMetaDesc: ee => `${ee} Paint Bow|meta|charging1`,
+          textureName: rr => `${(0,pr.Xe)(rr)}_paint_bow`,
+          rootMetaDesc: rr => `${rr} Paint Bow|meta|charging1`,
           type: "Chargeable",
           weight: 1,
           heldItemScale: 1.25,
@@ -5608,7 +5608,7 @@ export const modules = {
           },
           minChargeStateToUse: 0
         }),
-        ...(0, Fe.x)(),
+        ...(0, kr.v)(),
         "Mob Catcher": {
           displayName: {
             translationKey: "item:mobCatcher"
@@ -5622,8 +5622,8 @@ export const modules = {
             translationKey: "item:mobCatcherDescription"
           }
         },
-        ...(0, Fe.d)(),
-        ...(0, Fe.f)("Timed Spike Bomb", {
+        ...(0, kr.f)(),
+        ...(0, kr.j)("Timed Spike Bomb", {
           displayName: {
             translationKey: "item:timedSpikeBomb"
           },
@@ -5793,11 +5793,11 @@ export const modules = {
           },
           secondaryDamage: 15
         },
-        ...(0, Qe.F)((ee => `${ee} Firecracker`), {
-          displayName: ee => ({
-            translationKey: `item:${(0,Be.De)(ee)}Firecracker`
+        ...(0, br.C)((rr => `${rr} Firecracker`), {
+          displayName: rr => ({
+            translationKey: `item:${(0,pr.Te)(rr)}Firecracker`
           }),
-          textureInfo: ee => `firecracker_${(0,Be.He)(ee)}`,
+          textureInfo: rr => `firecracker_${(0,pr.Xe)(rr)}`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -5835,11 +5835,11 @@ export const modules = {
           },
           secondaryDamage: 15
         },
-        ...(0, Qe.F)((ee => `${ee} Firecracker Pebble`), {
-          displayName: ee => ({
-            translationKey: `item:${(0,Be.De)(ee)}FirecrackerPebble`
+        ...(0, br.C)((rr => `${rr} Firecracker Pebble`), {
+          displayName: rr => ({
+            translationKey: `item:${(0,pr.Te)(rr)}FirecrackerPebble`
           }),
-          textureInfo: ee => `firecracker_pebble_${(0,Be.He)(ee)}`,
+          textureInfo: rr => `firecracker_pebble_${(0,pr.Xe)(rr)}`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -7732,7 +7732,7 @@ export const modules = {
           attackCooldownMs: 250,
           knockbackHorizontalScalar: .4,
           knockbackVerticalScalar: .8,
-          comboInfo: ie,
+          comboInfo: qr,
           description: {
             translationKey: "item:daggerDescription"
           },
@@ -7754,7 +7754,7 @@ export const modules = {
           attackCooldownMs: 250,
           knockbackHorizontalScalar: .4,
           knockbackVerticalScalar: .8,
-          comboInfo: ie,
+          comboInfo: qr,
           description: {
             translationKey: "item:daggerDescription"
           },
@@ -7776,7 +7776,7 @@ export const modules = {
           attackCooldownMs: 250,
           knockbackHorizontalScalar: .4,
           knockbackVerticalScalar: .8,
-          comboInfo: ie,
+          comboInfo: qr,
           description: {
             translationKey: "item:daggerDescription"
           },
@@ -7798,7 +7798,7 @@ export const modules = {
           attackCooldownMs: 250,
           knockbackHorizontalScalar: .4,
           knockbackVerticalScalar: .8,
-          comboInfo: ie,
+          comboInfo: qr,
           description: {
             translationKey: "item:daggerDescription"
           },
@@ -7820,7 +7820,7 @@ export const modules = {
           attackCooldownMs: 250,
           knockbackHorizontalScalar: .4,
           knockbackVerticalScalar: .8,
-          comboInfo: ie,
+          comboInfo: qr,
           description: {
             translationKey: "item:daggerDescription"
           },
@@ -7842,7 +7842,7 @@ export const modules = {
           attackCooldownMs: 250,
           knockbackHorizontalScalar: .4,
           knockbackVerticalScalar: .8,
-          comboInfo: ie,
+          comboInfo: qr,
           description: {
             translationKey: "item:daggerDescription"
           },
@@ -8587,7 +8587,7 @@ export const modules = {
           heldItemScale: 1,
           stackable: !0
         },
-        ...(0, Fe.j)("Wood Clock", "clock_wood", {
+        ...(0, kr.k)("Wood Clock", "clock_wood", {
           displayName: {
             translationKey: "item:woodClock"
           },
@@ -8599,7 +8599,7 @@ export const modules = {
             translationKey: "item:clockDescription"
           }
         }),
-        ...(0, Fe.j)("Gold Clock", "clock_gold", {
+        ...(0, kr.k)("Gold Clock", "clock_gold", {
           displayName: {
             translationKey: "item:goldClock"
           },
@@ -8774,111 +8774,111 @@ export const modules = {
           weight: 1,
           heldItemScale: 1,
           stackable: !1,
-          yd: [12, 7, 2]
+          XB: [12, 7, 2]
         }
       };
-    for (const ae of ge.p)
-      for (const ee of ae.materials)
-        for (const Me of ae.kinds) {
-          var me, Oe, Re, ue;
-          const Pe = null === (me = ae.inheritsFrom) || void 0 === me ? void 0 : me.call(ae, Me),
-            fe = (0, ge.m)(ee, Me);
-          if (de[fe]) throw new Error(`Item family "${ae.name}" would overwrite the existing item "${fe}"`);
-          const Ee = {
-              displayName: null !== (Oe = null === (Re = ae.displayName) || void 0 === Re ? void 0 : Re.call(ae, fe)) && void 0 !== Oe ? Oe : fe
+    for (const Er of Sr.u)
+      for (const rr of Er.materials)
+        for (const Lr of Er.kinds) {
+          var ar, er, Zr, vr;
+          const tr = null === (ar = Er.inheritsFrom) || void 0 === ar ? void 0 : ar.call(Er, Lr),
+            sr = (0, Sr.r)(rr, Lr);
+          if (Br[sr]) throw new Error(`Item family "${Er.name}" would overwrite the existing item "${sr}"`);
+          const Kr = {
+              displayName: null !== (er = null === (Zr = Er.displayName) || void 0 === Zr ? void 0 : Zr.call(Er, sr)) && void 0 !== er ? er : sr
             },
-            Ne = null === (ue = ae.description) || void 0 === ue ? void 0 : ue.call(ae, ee, Me);
-          if (void 0 !== Ne && (Ee.description = Ne), !Pe) {
-            if (!ae.metadata) throw new Error(`Item family "${ae.name}" declares neither inheritsFrom nor metadata`);
-            const ee = (0, Be.He)(fe);
-            de[fe] = {
-              ...ae.metadata(Me),
-              ...Ee,
-              textureInfo: ee,
-              heldItemGlb: ee
+            Cr = null === (vr = Er.description) || void 0 === vr ? void 0 : vr.call(Er, rr, Lr);
+          if (void 0 !== Cr && (Kr.description = Cr), !tr) {
+            if (!Er.metadata) throw new Error(`Item family "${Er.name}" declares neither inheritsFrom nor metadata`);
+            const rr = (0, pr.Xe)(sr);
+            Br[sr] = {
+              ...Er.metadata(Lr),
+              ...Kr,
+              textureInfo: rr,
+              heldItemGlb: rr
             };
             continue
           }
-          const Qe = (0, ge.m)(Pe.material, Pe.kind);
-          if (!de[Qe]) throw new Error(`Item family "${ae.name}" inherits "${fe}" from "${Qe}", which is not registered`);
-          for (const Be of ge.e) {
-            const Ne = de[`${Qe}${Be}`];
-            if (!Ne) continue;
-            const Fe = (0, ge.h)(Ne.textureInfo, Pe, ee, Me),
-              Ue = {
-                ...Ne,
-                ...Ee,
-                textureInfo: Fe,
-                heldItemGlb: Fe
+          const br = (0, Sr.r)(tr.material, tr.kind);
+          if (!Br[br]) throw new Error(`Item family "${Er.name}" inherits "${sr}" from "${br}", which is not registered`);
+          for (const pr of Sr.e) {
+            const Cr = Br[`${br}${pr}`];
+            if (!Cr) continue;
+            const kr = (0, Sr.h)(Cr.textureInfo, tr, rr, Lr),
+              Rr = {
+                ...Cr,
+                ...Kr,
+                textureInfo: kr,
+                heldItemGlb: kr
               };
-            Ne.rootMetaDesc && (Ue.rootMetaDesc = Ne.rootMetaDesc.replace(Qe, fe)), de[`${fe}${Be}`] = Ue
+            Cr.rootMetaDesc && (Rr.rootMetaDesc = Cr.rootMetaDesc.replace(br, sr)), Br[`${sr}${pr}`] = Rr
           }
         }
-    de["Cracked Rubellite Pickaxe"] = {
-      ...de["Rubellite Pickaxe"],
+    Br["Cracked Rubellite Pickaxe"] = {
+      ...Br["Rubellite Pickaxe"],
       displayName: "Cracked Rubellite Pickaxe",
       description: "Ruby calls it cracked, not beaten. A sturdy pickaxe ready for the stubborn stone in her mine.",
       multiplier: 4.75,
       level: 3,
       damage: 24
     };
-    for (const [ae, oe] of [
+    for (const [Er, Yr] of [
         ["Goldheart Engine", "goldheartEngine"],
         ["Deepbite Drill Tip", "deepbiteDrillTip"],
         ["Empty Fuel Cell", "emptyFuelCell"],
         ["Blackfire Fuel Cell", "blackfireFuelCell"]
-      ]) de[ae] = {
+      ]) Br[Er] = {
       displayName: {
-        translationKey: `item:${oe}`
+        translationKey: `item:${Yr}`
       },
       description: {
-        translationKey: `item:${oe}Description`
+        translationKey: `item:${Yr}Description`
       },
       type: "Item",
-      textureInfo: (0, Be.He)(ae),
+      textureInfo: (0, pr.Xe)(Er),
       weight: 1,
       heldItemScale: 1,
       stackable: !0
     };
-    for (const [ae, oe] of [
+    for (const [Er, Yr] of [
         ["Doom Rivet", "doomRivet"],
         ["Doom Crest", "doomCrest"]
-      ]) de[ae] = {
+      ]) Br[Er] = {
       displayName: {
-        translationKey: `item:${oe}`
+        translationKey: `item:${Yr}`
       },
       description: {
-        translationKey: `item:${oe}Description`
+        translationKey: `item:${Yr}Description`
       },
       type: "Item",
-      textureInfo: (0, Be.He)(ae),
+      textureInfo: (0, pr.Xe)(Er),
       weight: 1,
       heldItemScale: 1,
       stackable: !0,
       showInCreativeInven: !1
     };
-    for (const [ae, oe, we] of [
+    for (const [Er, Yr, Fr] of [
         ["Raw Copper", "rawCopper", "raw_copper"],
         ["Copper Bar", "copperBar", "copper_bar"],
         ["Iron Grit", "ironGrit", "iron_grit"],
         ["Gold Grit", "goldGrit", "gold_grit"],
         ["Copper Grit", "copperGrit", "copper_grit"],
         ["Charcoal", "charcoal", "charcoal"]
-      ]) de[ae] = {
+      ]) Br[Er] = {
       displayName: {
-        translationKey: `item:${oe}`
+        translationKey: `item:${Yr}`
       },
       description: {
-        translationKey: `item:${oe}Description`
+        translationKey: `item:${Yr}Description`
       },
       type: "Item",
-      textureInfo: we,
+      textureInfo: Fr,
       weight: 1,
       heldItemScale: 1,
       stackable: !0,
       showInCreativeInven: !1
     };
-    de["Recall Beacon"] = {
+    Br["Recall Beacon"] = {
       displayName: {
         translationKey: "item:recallBeacon"
       },
@@ -8891,7 +8891,7 @@ export const modules = {
       heldItemScale: 1,
       stackable: !1,
       showInCreativeInven: !1
-    }, de["Iron Hammer"] = {
+    }, Br["Iron Hammer"] = {
       displayName: {
         translationKey: "item:ironHammer"
       },
@@ -8909,25 +8909,25 @@ export const modules = {
       level: 3,
       showInCreativeInven: !1
     };
-    for (const [ae, oe, we] of [
+    for (const [Er, Yr, Fr] of [
         ["Iron Plate", "ironPlate", "iron_plate"],
         ["Copper Wire", "copperWire", "copper_wire"],
         ["Motor", "motor", "motor"]
-      ]) de[ae] = {
+      ]) Br[Er] = {
       displayName: {
-        translationKey: `item:${oe}`
+        translationKey: `item:${Yr}`
       },
       description: {
-        translationKey: `item:${oe}Description`
+        translationKey: `item:${Yr}Description`
       },
       type: "Item",
-      textureInfo: we,
+      textureInfo: Fr,
       weight: 1,
       heldItemScale: 1,
       stackable: !0,
       showInCreativeInven: !1
     };
-    for (const [ae, oe, we] of [
+    for (const [Er, Yr, Fr] of [
         ["Machine Parts", "machineParts", "machine_parts"],
         ["Relay Coil", "relayCoil", "relay_coil"],
         ["Deposit Seed (Copper)", "depositSeedCopper", "deposit_seed_copper"],
@@ -8936,21 +8936,21 @@ export const modules = {
         ["Deposit Seed (Coal)", "depositSeedCoal", "deposit_seed_coal"],
         ["Deposit Seed (Iron)", "depositSeedIron", "deposit_seed_iron"],
         ["Deposit Seed (Stone)", "depositSeedStone", "deposit_seed_stone"]
-      ]) de[ae] = {
+      ]) Br[Er] = {
       displayName: {
-        translationKey: `item:${oe}`
+        translationKey: `item:${Yr}`
       },
       description: {
-        translationKey: `item:${oe}Description`
+        translationKey: `item:${Yr}Description`
       },
       type: "Item",
-      textureInfo: we,
+      textureInfo: Fr,
       weight: 1,
       heldItemScale: 1,
       stackable: !0,
       showInCreativeInven: !1
     };
-    for (const [ae, oe, we, Je] of [
+    for (const [Er, Yr, Fr, ir] of [
         ["Steel Bar", "steelBar", "steel_bar", !0],
         ["Gold Plate", "goldPlate", "gold_plate", !0],
         ["Logic Board", "logicBoard", "logic_board", !0],
@@ -8960,21 +8960,21 @@ export const modules = {
         ["Ore Lens", "oreLens", "ore_lens", !1],
         ["Homing Beacon", "homingBeacon", "homing_beacon", !1],
         ["Pull Charm", "pullCharm", "pull_charm", !1]
-      ]) de[ae] = {
+      ]) Br[Er] = {
       displayName: {
-        translationKey: `item:${oe}`
+        translationKey: `item:${Yr}`
       },
       description: {
-        translationKey: `item:${oe}Description`
+        translationKey: `item:${Yr}Description`
       },
       type: "Item",
-      textureInfo: we,
+      textureInfo: Fr,
       weight: 1,
       heldItemScale: 1,
-      stackable: Je,
+      stackable: ir,
       showInCreativeInven: !1
     };
-    de["Vein Breaker"] = {
+    Br["Vein Breaker"] = {
       displayName: {
         translationKey: "item:veinBreaker"
       },
@@ -8992,45 +8992,45 @@ export const modules = {
       level: 3,
       showInCreativeInven: !1
     };
-    for (const [ae, oe, we, Je] of [
+    for (const [Er, Yr, Fr, ir] of [
         ["Voltite Dust", "voltiteDust", "voltite_dust", !0],
         ["Voltite Cell", "voltiteCell", "voltite_cell", !0],
         ["Sky Pack", "skyPack", "sky_pack", !1],
         ["Dusk Moss", "duskMoss", "dusk_moss", !0]
-      ]) de[ae] = {
+      ]) Br[Er] = {
       displayName: {
-        translationKey: `item:${oe}`
+        translationKey: `item:${Yr}`
       },
       description: {
-        translationKey: `item:${oe}Description`
+        translationKey: `item:${Yr}Description`
       },
       type: "Item",
-      textureInfo: we,
+      textureInfo: Fr,
       weight: 1,
       heldItemScale: 1,
-      stackable: Je,
+      stackable: ir,
       showInCreativeInven: !1
     };
-    for (const [ae, oe, we] of [
+    for (const [Er, Yr, Fr] of [
         ["Star Alloy", "starAlloy", "star_alloy"],
         ["Moonstone Dust", "moonstoneDust", "moonstone_dust"],
         ["Comet Shard", "cometShard", "comet_shard"],
         ["Comet Core", "cometCore", "comet_core"]
-      ]) de[ae] = {
+      ]) Br[Er] = {
       displayName: {
-        translationKey: `item:${oe}`
+        translationKey: `item:${Yr}`
       },
       description: {
-        translationKey: `item:${oe}Description`
+        translationKey: `item:${Yr}Description`
       },
       type: "Item",
-      textureInfo: we,
+      textureInfo: Fr,
       weight: 1,
       heldItemScale: 1,
       stackable: !0,
       showInCreativeInven: !1
     };
-    de["Starbore Drill"] = {
+    Br["Starbore Drill"] = {
       displayName: {
         translationKey: "item:starboreDrill"
       },
@@ -9048,21 +9048,21 @@ export const modules = {
       level: 5,
       showInCreativeInven: !1
     };
-    for (const ae of [2, 3, 4, 5, 6, 7, 8, 9, 10]) de[`Core Tier ${ae}`] = {
+    for (const Er of [2, 3, 4, 5, 6, 7, 8, 9, 10]) Br[`Core Tier ${Er}`] = {
       displayName: {
-        translationKey: `item:coreTier${ae}`
+        translationKey: `item:coreTier${Er}`
       },
       description: {
-        translationKey: `item:coreTier${ae}Description`
+        translationKey: `item:coreTier${Er}Description`
       },
       type: "Item",
-      textureInfo: `core_tier_${Math.min(ae,5)}`,
+      textureInfo: `core_tier_${Math.min(Er,5)}`,
       weight: 1,
       heldItemScale: 1,
       stackable: !0,
       showInCreativeInven: !1
     };
-    de["Arc Caster"] = {
+    Br["Arc Caster"] = {
       displayName: {
         translationKey: "item:arcCaster"
       },
@@ -9076,53 +9076,53 @@ export const modules = {
       stackable: !1,
       showInCreativeInven: !1
     };
-    for (const [ae, oe] of [
+    for (const [Er, Yr] of [
         ["Helmet", .14],
         ["Chestplate", .25],
         ["Gauntlets", .12],
         ["Leggings", .2],
         ["Boots", .11]
-      ]) de[`Voltplate ${ae}`] = {
+      ]) Br[`Voltplate ${Er}`] = {
       displayName: {
-        translationKey: `item:voltplate${ae}`
+        translationKey: `item:voltplate${Er}`
       },
       description: {
-        translationKey: `item:voltplate${ae}Description`
+        translationKey: `item:voltplate${Er}Description`
       },
       type: "Armour",
-      textureInfo: `voltplate_${ae.toLowerCase()}`,
+      textureInfo: `voltplate_${Er.toLowerCase()}`,
       weight: 1,
       heldItemScale: 1,
       stackable: !1,
-      armourReduction: oe,
+      armourReduction: Yr,
       showInCreativeInven: !1
     };
-    for (const ae of Ke.e)
-      for (const ee of Ke.i) {
-        const Me = (0, Ke.n)(ae, ee);
-        de[Me] = {
+    for (const Er of Nr.f)
+      for (const rr of Nr.j) {
+        const Lr = (0, Nr.n)(Er, rr);
+        Br[Lr] = {
           displayName: {
-            translationKey: `item:${(0,Be.De)(Me)}`
+            translationKey: `item:${(0,pr.Te)(Lr)}`
           },
           description: {
-            translationKey: `item:sword${ee}Description`
+            translationKey: `item:sword${rr}Description`
           },
           type: "Item",
-          textureInfo: (0, Be.He)(Me),
+          textureInfo: (0, pr.Xe)(Lr),
           weight: 1,
           heldItemScale: 1,
           stackable: !0,
           showInCreativeInven: !1
         }
       }
-    de["Moonstone Sword"] = {
-      ...de["Diamond Sword"],
+    Br["Moonstone Sword"] = {
+      ...Br["Diamond Sword"],
       displayName: {
         translationKey: "item:moonstoneSword"
       },
       textureInfo: "moonstone_sword",
       showInCreativeInven: !1
-    }, de["Magmaward Fuel"] = {
+    }, Br["Magmaward Fuel"] = {
       displayName: {
         translationKey: "item:magmawardFuel"
       },
@@ -9136,7 +9136,7 @@ export const modules = {
       stackable: !0,
       showInCreativeInven: !1
     };
-    for (const [ae, oe, we] of [
+    for (const [Er, Yr, Fr] of [
         ["Raw Uranium", "rawUranium", "raw_uranium"],
         ["Uranium Grit", "uraniumGrit", "uranium_grit"],
         ["Uranium Pellet", "uraniumPellet", "uranium_pellet"],
@@ -9150,46 +9150,46 @@ export const modules = {
         ["Focus Lens", "focusLens", "focus_lens"],
         ["Nova Matter", "novaMatter", "nova_matter"],
         ["Deposit Seed (Uranium)", "depositSeedUranium", "deposit_seed_uranium"]
-      ]) de[ae] = {
+      ]) Br[Er] = {
       displayName: {
-        translationKey: `item:${oe}`
+        translationKey: `item:${Yr}`
       },
       description: {
-        translationKey: `item:${oe}Description`
+        translationKey: `item:${Yr}Description`
       },
       type: "Item",
-      textureInfo: we,
+      textureInfo: Fr,
       weight: 1,
       heldItemScale: 1,
       stackable: !0,
       showInCreativeInven: !1
     };
-    for (const [ae, oe, we] of [
+    for (const [Er, Yr, Fr] of [
         ["Reactor Blueprint", "reactorBlueprint", "reactor_blueprint"],
         ["Wrench", "wrench", "wrench"],
         ["Advanced Coupler", "advancedCoupler", "advanced_coupler"],
         ["Nova Coupler", "novaCoupler", "nova_upgrade"]
-      ]) de[ae] = {
+      ]) Br[Er] = {
       displayName: {
-        translationKey: `item:${oe}`
+        translationKey: `item:${Yr}`
       },
       description: {
-        translationKey: `item:${oe}Description`
+        translationKey: `item:${Yr}Description`
       },
       type: "Item",
-      textureInfo: we,
+      textureInfo: Fr,
       weight: 1,
       heldItemScale: 1,
       stackable: !1,
       showInCreativeInven: !1
     };
-    for (const ae of ["Arc Caster", "Power Coupler", "Advanced Coupler", "Nova Coupler"]) de[ae].firstPersonHeldRotationOffset = de.Flashlight.firstPersonHeldRotationOffset, de[ae].thirdPersonHeldRotationOffset = de.Flashlight.thirdPersonHeldRotationOffset;
-    for (const ae of [11, 12, 13, 14, 15]) de[`Core Tier ${ae}`] = {
+    for (const Er of ["Arc Caster", "Power Coupler", "Advanced Coupler", "Nova Coupler"]) Br[Er].firstPersonHeldRotationOffset = Br.Flashlight.firstPersonHeldRotationOffset, Br[Er].thirdPersonHeldRotationOffset = Br.Flashlight.thirdPersonHeldRotationOffset;
+    for (const Er of [11, 12, 13, 14, 15]) Br[`Core Tier ${Er}`] = {
       displayName: {
-        translationKey: `item:coreTier${ae}`
+        translationKey: `item:coreTier${Er}`
       },
       description: {
-        translationKey: `item:coreTier${ae}Description`
+        translationKey: `item:coreTier${Er}Description`
       },
       type: "Item",
       textureInfo: "core_tier_5",
@@ -9198,46 +9198,46 @@ export const modules = {
       stackable: !0,
       showInCreativeInven: !1
     };
-    for (const [ae, oe, we, Je] of [
+    for (const [Er, Yr, Fr, ir] of [
         ["Jet Chestplate", "jetChestplate", "jetpack", 0],
         ["Nova Jet Chestplate", "novaJetChestplate", "nova_jetpack", .27]
-      ]) de[ae] = {
+      ]) Br[Er] = {
       displayName: {
-        translationKey: `item:${oe}`
+        translationKey: `item:${Yr}`
       },
       description: {
-        translationKey: `item:${oe}Description`
+        translationKey: `item:${Yr}Description`
       },
       type: "Armour",
-      textureInfo: we,
+      textureInfo: Fr,
       weight: 1,
       heldItemScale: 1,
       stackable: !1,
-      armourReduction: Je,
+      armourReduction: ir,
       showInCreativeInven: !1
     };
-    for (const [ae, oe] of [
+    for (const [Er, Yr] of [
         ["Helmet", .15],
         ["Chestplate", .27],
         ["Gauntlets", .13],
         ["Leggings", .21],
         ["Boots", .12]
-      ]) de[`Nova ${ae}`] = {
+      ]) Br[`Nova ${Er}`] = {
       displayName: {
-        translationKey: `item:nova${ae}`
+        translationKey: `item:nova${Er}`
       },
       description: {
-        translationKey: `item:nova${ae}Description`
+        translationKey: `item:nova${Er}Description`
       },
       type: "Armour",
-      textureInfo: `nova_${ae.toLowerCase()}`,
+      textureInfo: `nova_${Er.toLowerCase()}`,
       weight: 1,
       heldItemScale: 1,
       stackable: !1,
-      armourReduction: oe,
+      armourReduction: Yr,
       showInCreativeInven: !1
     };
-    de["Nova Blade"] = {
+    Br["Nova Blade"] = {
       displayName: {
         translationKey: "item:novaBlade"
       },
@@ -9254,7 +9254,7 @@ export const modules = {
       multiplier: 2,
       level: 1,
       showInCreativeInven: !1
-    }, de["Mob Cage"] = {
+    }, Br["Mob Cage"] = {
       displayName: {
         translationKey: "item:mobCage"
       },
@@ -9268,9 +9268,9 @@ export const modules = {
       stackable: !0,
       showInCreativeInven: !1
     };
-    for (const ae of ["Pig", "Cow", "Sheep", "Deer", "Stag"]) de[`Caged ${ae}`] = {
+    for (const Er of ["Pig", "Cow", "Sheep", "Deer", "Stag"]) Br[`Caged ${Er}`] = {
       displayName: {
-        translationKey: `item:caged${ae}`
+        translationKey: `item:caged${Er}`
       },
       description: {
         translationKey: "item:cagedMobDescription"
@@ -9282,7 +9282,7 @@ export const modules = {
       stackable: !1,
       showInCreativeInven: !1
     };
-    de["Nova Multitool"] = {
+    Br["Nova Multitool"] = {
       displayName: {
         translationKey: "item:novaMultitool"
       },
@@ -9299,7 +9299,7 @@ export const modules = {
       multiplier: 1,
       level: 5,
       showInCreativeInven: !1
-    }, de["Pocket Terminal"] = {
+    }, Br["Pocket Terminal"] = {
       displayName: {
         translationKey: "item:pocketTerminal"
       },
@@ -9315,303 +9315,303 @@ export const modules = {
       firstPersonHeldRotationOffset: [-.53, 1.67, .02],
       thirdPersonHeldRotationOffset: [-Math.PI / 2, 0, 0]
     };
-    for (const [ae, oe, we, Je] of [
+    for (const [Er, Yr, Fr, ir] of [
         ["Comet Beacon", "cometBeacon", "comet_beacon", !0],
         ["Nova Wrench", "novaWrench", "nova_wrench", !1]
-      ]) de[ae] = {
+      ]) Br[Er] = {
       displayName: {
-        translationKey: `item:${oe}`
+        translationKey: `item:${Yr}`
       },
       description: {
-        translationKey: `item:${oe}Description`
+        translationKey: `item:${Yr}Description`
       },
       type: "Item",
-      textureInfo: we,
+      textureInfo: Fr,
       weight: 1,
       heldItemScale: 1,
-      stackable: Je,
+      stackable: ir,
       showInCreativeInven: !1
     };
 
-    function Ze(ee, Me) {
-      return [...ee, ...(0, ge.l)(ge.p, Me)].map((ee => ve[ee].id))
+    function wr(rr, Lr) {
+      return [...rr, ...(0, Sr.n)(Sr.u, Lr)].map((rr => fr[rr].id))
     }
 
-    function Se(ee) {
-      return ee.split(" ")[0]
+    function xr(rr) {
+      return rr.split(" ")[0]
     }
-    const re = .0018;
-    let Ie = Object.values(Ne.h).reduce(((ee, Me) => Math.max(ee, Me.id)), 0) + 1;
-    for (const ae in de) de[ae].id = Ie, de[ae].name = ae, de[Ie] = de[ae], (0, fe.j)(de, de[ae]), ++Ie;
-    const De = {};
-    for (const ae in de) {
-      var be;
-      const ee = de[ae];
-      De[ae] = null !== (be = De[ee.id]) && void 0 !== be ? be : new Ee.i(ee)
+    const jr = .0018;
+    let gr = Object.values(Cr.i).reduce(((rr, Lr) => Math.max(rr, Lr.id)), 0) + 1;
+    for (const Er in Br) Br[Er].id = gr, Br[Er].name = Er, Br[gr] = Br[Er], (0, sr.h)(Br, Br[Er]), ++gr;
+    const cr = {};
+    for (const Er in Br) {
+      var lr;
+      const rr = Br[Er];
+      cr[Er] = null !== (lr = cr[rr.id]) && void 0 !== lr ? lr : new Kr.i(rr)
     }
-    const ve = {},
-      ne = [Ne.h, De].flatMap(Object.entries);
-    for (const [ae, oe] of ne) ve[ae] = oe, ve[oe.id] = oe;
-    for (const ae of Ue.d) {
-      const ee = ae;
-      if (!ve[ee]) throw new Error(`Missing "${ee}" item for vehicle type "${ae}"`)
+    const fr = {},
+      ur = [Cr.i, cr].flatMap(Object.entries);
+    for (const [Er, Yr] of ur) fr[Er] = Yr, fr[Yr.id] = Yr;
+    for (const Er of Rr.e) {
+      const rr = Er;
+      if (!fr[rr]) throw new Error(`Missing "${rr}" item for vehicle type "${Er}"`)
     }
-    const Ae = {};
-    for (const ae in de)
-      if ("rock" === de[ae].harvests) {
-        const ee = de[ae].level;
-        if (void 0 !== ee && "string" === typeof ae)
-          for (let Me = 0; Me <= ee; Me++) {
-            const Pe = Ae[Me];
-            (void 0 === Pe || ee < de[Pe].level) && (Ae[Me] = ae)
+    const Hr = {};
+    for (const Er in Br)
+      if ("rock" === Br[Er].harvests) {
+        const rr = Br[Er].level;
+        if (void 0 !== rr && "string" === typeof Er)
+          for (let Lr = 0; Lr <= rr; Lr++) {
+            const tr = Hr[Lr];
+            (void 0 === tr || rr < Br[tr].level) && (Hr[Lr] = Er)
           }
       }
   },
-  39502: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => ie,
-      d: () => Oe,
-      f: () => Qe,
-      j: () => Ke,
-      n: () => ke,
-      r: () => Fe,
-      v: () => Re,
-      x: () => de
+  39219: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => qr,
+      f: () => er,
+      j: () => br,
+      k: () => Nr,
+      n: () => yr,
+      p: () => kr,
+      s: () => Zr,
+      v: () => Br
     });
-    var Be = Pe(349),
-      fe = Pe(663),
-      Ee = Pe(10724),
-      Ne = Pe(36146);
+    var pr = tr(388),
+      sr = tr(667),
+      Kr = tr(10671),
+      Cr = tr(35961);
 
-    function Qe(ee, Me) {
-      console.assert("meta|charging1" === Me.rootMetaDesc.split("|").slice(1).join("|"), "charging root item .rootMetaDesc must be |meta|charging1");
-      const Pe = {
-        ...Me
+    function br(rr, Lr) {
+      console.assert("meta|charging1" === Lr.rootMetaDesc.split("|").slice(1).join("|"), "charging root item .rootMetaDesc must be |meta|charging1");
+      const tr = {
+        ...Lr
       };
-      return delete Pe.rootMetaDesc, {
-        [ee]: {
-          ...Me,
-          textureInfo: Me.textureName
+      return delete tr.rootMetaDesc, {
+        [rr]: {
+          ...Lr,
+          textureInfo: Lr.textureName
         },
-        [`${ee}|meta|charging2`]: {
-          ...Pe,
-          textureInfo: `${Me.textureName}_charging_2`
+        [`${rr}|meta|charging2`]: {
+          ...tr,
+          textureInfo: `${Lr.textureName}_charging_2`
         },
-        [`${ee}|meta|charging3`]: {
-          ...Pe,
-          textureInfo: `${Me.textureName}_charging_3`
+        [`${rr}|meta|charging3`]: {
+          ...tr,
+          textureInfo: `${Lr.textureName}_charging_3`
         },
-        [`${ee}|meta|charging4`]: {
-          ...Pe,
-          textureInfo: `${Me.textureName}_charging_4`
+        [`${rr}|meta|charging4`]: {
+          ...tr,
+          textureInfo: `${Lr.textureName}_charging_4`
         }
       }
     }
 
-    function Fe(ee, Me) {
-      console.assert("meta|dir1" === Me.rootMetaDesc.split("|").slice(1).join("|"), "charging root item .rootMetaDesc must be |meta|dir1");
-      const Pe = {
-        ...Me
+    function kr(rr, Lr) {
+      console.assert("meta|dir1" === Lr.rootMetaDesc.split("|").slice(1).join("|"), "charging root item .rootMetaDesc must be |meta|dir1");
+      const tr = {
+        ...Lr
       };
-      return delete Pe.rootMetaDesc, {
-        [ee]: {
-          ...Me,
-          heldItemGlb: ee,
-          textureInfo: Me.textureName
+      return delete tr.rootMetaDesc, {
+        [rr]: {
+          ...Lr,
+          heldItemGlb: rr,
+          textureInfo: Lr.textureName
         },
-        [`${ee}|meta|dir2`]: {
-          ...Pe,
-          displayName: ee,
-          textureInfo: `${Me.textureName}_dir_2`
+        [`${rr}|meta|dir2`]: {
+          ...tr,
+          displayName: rr,
+          textureInfo: `${Lr.textureName}_dir_2`
         },
-        [`${ee}|meta|dir3`]: {
-          ...Pe,
-          displayName: ee,
-          textureInfo: `${Me.textureName}_dir_3`
+        [`${rr}|meta|dir3`]: {
+          ...tr,
+          displayName: rr,
+          textureInfo: `${Lr.textureName}_dir_3`
         },
-        [`${ee}|meta|dir4`]: {
-          ...Pe,
-          displayName: ee,
-          textureInfo: `${Me.textureName}_dir_4`
+        [`${rr}|meta|dir4`]: {
+          ...tr,
+          displayName: rr,
+          textureInfo: `${Lr.textureName}_dir_4`
         },
-        [`${ee}|meta|dir5`]: {
-          ...Pe,
-          displayName: ee,
-          textureInfo: `${Me.textureName}_dir_5`
+        [`${rr}|meta|dir5`]: {
+          ...tr,
+          displayName: rr,
+          textureInfo: `${Lr.textureName}_dir_5`
         },
-        [`${ee}|meta|dir6`]: {
-          ...Pe,
-          displayName: ee,
-          textureInfo: `${Me.textureName}_dir_6`
+        [`${rr}|meta|dir6`]: {
+          ...tr,
+          displayName: rr,
+          textureInfo: `${Lr.textureName}_dir_6`
         },
-        [`${ee}|meta|dir7`]: {
-          ...Pe,
-          displayName: ee,
-          textureInfo: `${Me.textureName}_dir_7`
+        [`${rr}|meta|dir7`]: {
+          ...tr,
+          displayName: rr,
+          textureInfo: `${Lr.textureName}_dir_7`
         },
-        [`${ee}|meta|dir8`]: {
-          ...Pe,
-          displayName: ee,
-          textureInfo: `${Me.textureName}_dir_8`
+        [`${rr}|meta|dir8`]: {
+          ...tr,
+          displayName: rr,
+          textureInfo: `${Lr.textureName}_dir_8`
         },
-        [`${ee}|meta|dir9`]: {
-          ...Pe,
-          displayName: ee,
-          textureInfo: `${Me.textureName}_dir_9`
+        [`${rr}|meta|dir9`]: {
+          ...tr,
+          displayName: rr,
+          textureInfo: `${Lr.textureName}_dir_9`
         },
-        [`${ee}|meta|dir10`]: {
-          ...Pe,
-          displayName: ee,
-          textureInfo: `${Me.textureName}_dir_10`
+        [`${rr}|meta|dir10`]: {
+          ...tr,
+          displayName: rr,
+          textureInfo: `${Lr.textureName}_dir_10`
         },
-        [`${ee}|meta|dir11`]: {
-          ...Pe,
-          displayName: ee,
-          textureInfo: `${Me.textureName}_dir_11`
+        [`${rr}|meta|dir11`]: {
+          ...tr,
+          displayName: rr,
+          textureInfo: `${Lr.textureName}_dir_11`
         },
-        [`${ee}|meta|dir12`]: {
-          ...Pe,
-          displayName: ee,
-          textureInfo: `${Me.textureName}_dir_12`
+        [`${rr}|meta|dir12`]: {
+          ...tr,
+          displayName: rr,
+          textureInfo: `${Lr.textureName}_dir_12`
         }
       }
     }
-    const ge = "midday",
-      Ue = ["midnight", "late_night", "sunrise", "early_day", ge, "late_day", "sunset", "early_night"].filter((ee => ee !== ge));
+    const Sr = "midday",
+      Rr = ["midnight", "late_night", "sunrise", "early_day", Sr, "late_day", "sunset", "early_night"].filter((rr => rr !== Sr));
 
-    function Ke(ee, Me, Pe) {
-      const Be = {
-        [ee]: {
-          ...Pe,
-          heldItemGlb: `${Me}_${ge}`,
-          textureInfo: `${Me}_${ge}`
+    function Nr(rr, Lr, tr) {
+      const pr = {
+        [rr]: {
+          ...tr,
+          heldItemGlb: `${Lr}_${Sr}`,
+          textureInfo: `${Lr}_${Sr}`
         }
       };
-      for (const fe of Ue) Be[`${ee}|meta|${fe}`] = {
-        ...Pe,
-        heldItemGlb: `${Me}_${fe}`,
-        textureInfo: `${Me}_${fe}`
+      for (const sr of Rr) pr[`${rr}|meta|${sr}`] = {
+        ...tr,
+        heldItemGlb: `${Lr}_${sr}`,
+        textureInfo: `${Lr}_${sr}`
       };
-      return Be
+      return pr
     }
 
-    function ke(ee, Me) {
-      const Pe = {},
-        Be = (0, Ee.F)(ee, Me);
-      for (const fe in Be) Object.assign(Pe, Qe(fe, Be[fe]));
-      return Pe
+    function yr(rr, Lr) {
+      const tr = {},
+        pr = (0, Kr.C)(rr, Lr);
+      for (const sr in pr) Object.assign(tr, br(sr, pr[sr]));
+      return tr
     }
 
-    function ie(ee, Me, Pe) {
-      console.assert(4 === Pe.length, "Must have 4 textures for bowl fill metadatas");
-      const Be = {
-        ...Me
+    function qr(rr, Lr, tr) {
+      console.assert(4 === tr.length, "Must have 4 textures for bowl fill metadatas");
+      const pr = {
+        ...Lr
       };
-      delete Be.rootMetaDesc, delete Be.textureInfo, delete Be.afterEatenItem;
-      const fe = `Partially Full ${ee}`,
-        Ee = `Half Full ${ee}`,
-        Ne = `Nearly Full ${ee}`,
-        Qe = ee;
+      delete pr.rootMetaDesc, delete pr.textureInfo, delete pr.afterEatenItem;
+      const sr = `Partially Full ${rr}`,
+        Kr = `Half Full ${rr}`,
+        Cr = `Nearly Full ${rr}`,
+        br = rr;
       return {
-        [fe]: {
-          ...Me,
-          textureInfo: Pe[0],
+        [sr]: {
+          ...Lr,
+          textureInfo: tr[0],
           afterEatenItem: "Bowl",
-          rootMetaDesc: `${fe}|meta|charging1`
+          rootMetaDesc: `${sr}|meta|charging1`
         },
-        [Ee]: {
-          ...Me,
-          textureInfo: Pe[1],
-          afterEatenItem: fe,
-          rootMetaDesc: `${Ee}|meta|charging1`
+        [Kr]: {
+          ...Lr,
+          textureInfo: tr[1],
+          afterEatenItem: sr,
+          rootMetaDesc: `${Kr}|meta|charging1`
         },
-        [Ne]: {
-          ...Me,
-          textureInfo: Pe[2],
-          afterEatenItem: Ee,
-          rootMetaDesc: `${Ne}|meta|charging1`
+        [Cr]: {
+          ...Lr,
+          textureInfo: tr[2],
+          afterEatenItem: Kr,
+          rootMetaDesc: `${Cr}|meta|charging1`
         },
-        [Qe]: {
-          ...Me,
-          textureInfo: Pe[3],
-          afterEatenItem: Ne,
-          rootMetaDesc: `${Qe}|meta|charging1`
+        [br]: {
+          ...Lr,
+          textureInfo: tr[3],
+          afterEatenItem: Cr,
+          rootMetaDesc: `${br}|meta|charging1`
         }
       }
     }
 
-    function de() {
-      return Object.fromEntries(fe.w.map((ee => {
-        const Me = (0, Be.De)(ee),
-          Pe = (0, Be.He)(ee);
-        return [(0, Be.Zb)(ee), {
+    function Br() {
+      return Object.fromEntries(sr.r.map((rr => {
+        const Lr = (0, pr.Te)(rr),
+          tr = (0, pr.Xe)(rr);
+        return [(0, pr.rc)(rr), {
           displayName: {
-            translationKey: `item:${Me}SpawnOrb`
+            translationKey: `item:${Lr}SpawnOrb`
           },
           type: "Item",
-          textureInfo: `${Pe}_spawn_orb`,
+          textureInfo: `${tr}_spawn_orb`,
           weight: 1,
           heldItemScale: 1,
           stackable: !0,
           description: {
-            translationKey: `item:${Me}SpawnOrbDescription`,
+            translationKey: `item:${Lr}SpawnOrbDescription`,
             params: {
-              mob: ee
+              mob: rr
             }
           }
         }]
       })))
     }
-    const me = {
-      Sheep: fe.r.Sheep,
+    const ar = {
+      Sheep: sr.o.Sheep,
       "Cave Golem": ["corrupted"],
       "Draugr Zombie": ["flower", "flower2", "mushroom", "vine", "vine2", "corrupted", "corrupted2"],
       "Draugr Huntress": ["chainmail"],
       "Frost Wraith": ["tattered", "frostKing", "accursed"]
     };
 
-    function Oe() {
-      return Object.fromEntries(fe.p.flatMap((ee => {
-        const Me = (0, Be.He)(ee);
-        return fe.r[ee].map((Pe => {
-          var fe;
-          const Ee = "default" !== Pe && (null === (fe = me[ee]) || void 0 === fe ? void 0 : fe.includes(Pe)),
-            Ne = Ee ? {
-              heldItemGlb: (0, Be.Cb)(ee, "default")
+    function er() {
+      return Object.fromEntries(sr.m.flatMap((rr => {
+        const Lr = (0, pr.Xe)(rr);
+        return sr.o[rr].map((tr => {
+          var sr;
+          const Kr = "default" !== tr && (null === (sr = ar[rr]) || void 0 === sr ? void 0 : sr.includes(tr)),
+            Cr = Kr ? {
+              heldItemGlb: (0, pr.Wb)(rr, "default")
             } : {};
-          return [(0, Be.Cb)(ee, Pe), {
+          return [(0, pr.Wb)(rr, tr), {
             type: "Item",
-            textureInfo: `caught_${Me}_${Ee?"default":Pe}`,
+            textureInfo: `caught_${Lr}_${Kr?"default":tr}`,
             weight: 1,
             heldItemScale: 1,
             stackable: !1,
-            ...Ne
+            ...Cr
           }]
         }))
       })))
     }
 
-    function Re(ee, Me) {
-      var Pe;
-      const Be = {
+    function Zr(rr, Lr) {
+      var tr;
+      const pr = {
         type: "Gun",
-        textureInfo: ee,
+        textureInfo: rr,
         weight: 1,
         stackable: !1,
         keepMetaInChest: !0,
-        ...Me,
-        ...Ne.e[ee]
+        ...Lr,
+        ...Cr.c[rr]
       };
       return {
-        [ee]: Be,
-        [`${ee}|RequiresAmmo`]: {
-          ...Be,
-          displayName: ee,
-          heldItemGlb: null !== (Pe = Be.heldItemGlb) && void 0 !== Pe ? Pe : ee
+        [rr]: pr,
+        [`${rr}|RequiresAmmo`]: {
+          ...pr,
+          displayName: rr,
+          heldItemGlb: null !== (tr = pr.heldItemGlb) && void 0 !== tr ? tr : rr
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

@@ -1,2152 +1,1908 @@
-.FortsIntro {
-  background: linear-gradient(180deg, #1f5a3a, #123a25);
-  border: 3px solid #ffcc4d;
-  box-shadow: 0 0 0 2px #12202e, 0 .3125rem 0 2px #12202e, inset 0 .1875rem 0 hsla(0, 0%, 100%, .22), inset 0 -.25rem 0 rgba(18, 32, 46, .3);
-  box-sizing: border-box;
-  pointer-events: none;
-  position: relative
+.MatchStat {
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  flex-direction: column;
+  padding: .35rem .5rem
 }
 
-.FortsIntro:before {
-  background: radial-gradient(circle at 12% 70%, #fff .54rem, transparent .56rem), radial-gradient(circle at 34% 60%, #fff .66rem, transparent .68rem), radial-gradient(circle at 58% 72%, #fff .48rem, transparent .5rem), radial-gradient(circle at 80% 58%, #fff .66rem, transparent .68rem), radial-gradient(circle at 95% 75%, #fff .42rem, transparent .44rem), linear-gradient(#fff, #fff) bottom/100% .42rem no-repeat;
-  content: "";
-  filter: drop-shadow(0 1px 0 rgba(18, 32, 46, .35));
-  height: .9375rem;
-  left: .375rem;
-  position: absolute;
-  right: .375rem;
-  top: -.5625rem
+.MatchStat,
+.MatchStat b {
+  align-items: center;
+  display: flex
 }
 
-.FortsIntro {
-  animation: FortsDrop .35s cubic-bezier(.2, 1.4, .4, 1);
-  color: #fff;
-  left: 50%;
-  padding: .75rem 1rem 1.125rem;
-  position: fixed;
-  text-align: center;
-  top: 7rem;
-  translate: -50% 0;
-  width: min(28rem, 86vw);
-  z-index: 1
+.MatchStat b {
+  gap: .3rem
 }
 
-.FortsIntro.Team-Ice {
-  background: linear-gradient(180deg, #3a82bd, #1b456e)
+.MatchStat b.Gold {
+  color: #ffb914
 }
 
-.FortsIntro .FortsIntroMap {
-  background: #ffcc4d;
-  border: 2px solid #12202e;
-  bottom: -.875rem;
-  box-shadow: 0 .1875rem 0 #12202e;
-  color: #12202e;
-  left: 50%;
-  padding: .0625rem .375rem;
-  position: absolute;
-  text-shadow: none;
-  translate: -50% 0;
-  white-space: nowrap;
-  z-index: 1
+.MatchStat span {
+  color: #cfcfcf;
+  font-size: .75rem;
+  text-transform: uppercase
 }
 
-.FortsIntro .FortsIntroLead,
-.FortsIntro .FortsIntroMap {
-  font-size: .8125rem;
-  font-weight: 900;
+.MatchResultsTitle {
+  animation: MatchResultsTitlePop .5s cubic-bezier(.2, .8, .2, 1.2) both;
+  color: var(--result);
+  font-size: min(5.5rem, 12vw, 14vh);
   letter-spacing: .06em;
-  text-transform: uppercase
-}
-
-.FortsIntro .FortsIntroLead {
-  color: #e9f3ff
-}
-
-.FortsIntro .FortsIntroTeam {
-  align-items: center;
-  display: flex;
-  font-size: 2.25rem;
-  font-weight: 900;
-  gap: .5rem;
-  justify-content: center;
-  line-height: 1.1;
-  text-shadow: -2px -2px 0 #12202e, -2px -1px 0 #12202e, -2px 0 0 #12202e, -2px 1px 0 #12202e, -2px 2px 0 #12202e, -1px -2px 0 #12202e, -1px -1px 0 #12202e, -1px 0 0 #12202e, -1px 1px 0 #12202e, -1px 2px 0 #12202e, 0 -2px 0 #12202e, 0 -1px 0 #12202e, 0 0 0 #12202e, 0 1px 0 #12202e, 0 2px 0 #12202e, 1px -2px 0 #12202e, 1px -1px 0 #12202e, 1px 0 0 #12202e, 1px 1px 0 #12202e, 1px 2px 0 #12202e, 2px -2px 0 #12202e, 2px -1px 0 #12202e, 2px 0 0 #12202e, 2px 1px 0 #12202e, 2px 2px 0 #12202e;
-  text-transform: uppercase
-}
-
-.FortsIntro .FortsIntroTeam .svg-inline--fa,
-.FortsIntro .FortsIntroTeam.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.FortsIntro .FortsIntroTeam .svg-inline--fa path:only-of-type,
-.FortsIntro .FortsIntroTeam.svg-inline--fa path:only-of-type {
-  stroke: #12202e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 4px;
-  stroke-linejoin: round
-}
-
-.FortsIntro.Team-Ice .FortsIntroTeam {
-  color: #8fe3ff
-}
-
-.FortsIntro .FortsIntroCrest {
-  filter: drop-shadow(0 2px 0 #12202e);
-  height: 2.5rem;
-  width: 2.5rem
-}
-
-.FortsIntro .FortsIntroGoal {
-  text-wrap: balance;
-  font-size: 1rem;
-  font-weight: 800;
-  margin: .25rem 0 .625rem;
-  text-shadow: -1px -1px 0 #12202e, -1px 0 0 #12202e, -1px 1px 0 #12202e, 0 -1px 0 #12202e, 0 0 0 #12202e, 0 1px 0 #12202e, 1px -1px 0 #12202e, 1px 0 0 #12202e, 1px 1px 0 #12202e
-}
-
-.FortsIntro .FortsIntroGoal .svg-inline--fa,
-.FortsIntro .FortsIntroGoal.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.FortsIntro .FortsIntroGoal .svg-inline--fa path:only-of-type,
-.FortsIntro .FortsIntroGoal.svg-inline--fa path:only-of-type {
-  stroke: #12202e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.FortsIntro .FortsIntroSteps {
-  display: flex;
-  gap: .5rem;
-  justify-content: center
-}
-
-.FortsIntro .FortsStep {
-  align-items: center;
-  background: rgba(18, 32, 46, .45);
-  border: 2px solid hsla(0, 0%, 100%, .25);
-  display: flex;
-  flex: 1 1;
-  flex-direction: column;
-  font-size: .8125rem;
-  font-weight: 800;
-  gap: .3125rem;
-  padding: .4375rem .25rem;
-  text-shadow: -1px -1px 0 #12202e, -1px 0 0 #12202e, -1px 1px 0 #12202e, 0 -1px 0 #12202e, 0 0 0 #12202e, 0 1px 0 #12202e, 1px -1px 0 #12202e, 1px 0 0 #12202e, 1px 1px 0 #12202e
-}
-
-.FortsIntro .FortsStep .svg-inline--fa,
-.FortsIntro .FortsStep.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.FortsIntro .FortsStep .svg-inline--fa path:only-of-type,
-.FortsIntro .FortsStep.svg-inline--fa path:only-of-type {
-  stroke: #12202e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.FortsIntro .FortsStepBadge {
-  height: 2.25rem;
-  width: 2.25rem
-}
-
-.FortsRoundEnd {
-  align-items: center;
-  animation: FortsFadeIn .3s ease-out;
-  background: radial-gradient(ellipse at center, rgba(18, 32, 46, .7), rgba(18, 32, 46, .3) 75%);
-  color: #fff;
-  display: flex;
-  flex-direction: column;
-  gap: .625rem;
-  inset: 0;
-  justify-content: center;
-  pointer-events: none;
-  position: fixed;
-  z-index: 1
-}
-
-.FortsRoundEnd .FortsRibbonWrap {
-  animation: FortsRibbonIn .5s cubic-bezier(.2, 1.5, .4, 1);
-  filter: drop-shadow(2px 0 0 #12202e) drop-shadow(-2px 0 0 #12202e) drop-shadow(0 2px 0 #12202e) drop-shadow(0 -2px 0 #12202e) drop-shadow(0 .3125rem 0 #12202e)
-}
-
-.FortsRoundEnd .FortsRibbon {
-  background: linear-gradient(180deg, #e0334d, #8d0e24);
-  box-shadow: inset 0 .25rem 0 #ffcc4d, inset 0 -.25rem 0 #ffcc4d, inset 0 .5rem 0 hsla(0, 0%, 100%, .18), inset 0 -.625rem 0 rgba(18, 32, 46, .3);
-  clip-path: polygon(0 0, 100% 0, calc(100% - 1.5rem) 50%, 100% 100%, 0 100%, 1.5rem 50%);
-  font-size: 3.5rem;
-  font-weight: 900;
   line-height: 1;
-  overflow: hidden;
-  padding: .5rem 3.25rem .625rem;
-  position: relative;
-  text-shadow: -3px -3px 0 #12202e, -3px -2px 0 #12202e, -3px -1px 0 #12202e, -3px 0 0 #12202e, -3px 1px 0 #12202e, -3px 2px 0 #12202e, -3px 3px 0 #12202e, -2px -3px 0 #12202e, -2px -2px 0 #12202e, -2px -1px 0 #12202e, -2px 0 0 #12202e, -2px 1px 0 #12202e, -2px 2px 0 #12202e, -2px 3px 0 #12202e, -1px -3px 0 #12202e, -1px -2px 0 #12202e, -1px -1px 0 #12202e, -1px 0 0 #12202e, -1px 1px 0 #12202e, -1px 2px 0 #12202e, -1px 3px 0 #12202e, 0 -3px 0 #12202e, 0 -2px 0 #12202e, 0 -1px 0 #12202e, 0 0 0 #12202e, 0 1px 0 #12202e, 0 2px 0 #12202e, 0 3px 0 #12202e, 1px -3px 0 #12202e, 1px -2px 0 #12202e, 1px -1px 0 #12202e, 1px 0 0 #12202e, 1px 1px 0 #12202e, 1px 2px 0 #12202e, 1px 3px 0 #12202e, 2px -3px 0 #12202e, 2px -2px 0 #12202e, 2px -1px 0 #12202e, 2px 0 0 #12202e, 2px 1px 0 #12202e, 2px 2px 0 #12202e, 2px 3px 0 #12202e, 3px -3px 0 #12202e, 3px -2px 0 #12202e, 3px -1px 0 #12202e, 3px 0 0 #12202e, 3px 1px 0 #12202e, 3px 2px 0 #12202e, 3px 3px 0 #12202e;
   text-transform: uppercase
 }
 
-.FortsRoundEnd .FortsRibbon .svg-inline--fa,
-.FortsRoundEnd .FortsRibbon.svg-inline--fa {
-  paint-order: stroke fill
+@media(orientation:landscape)and (max-height:500px) {
+  .MatchResultsTitle {
+    font-size: min(3.6rem, 16vh)
+  }
 }
 
-.FortsRoundEnd .FortsRibbon .svg-inline--fa path:only-of-type,
-.FortsRoundEnd .FortsRibbon.svg-inline--fa path:only-of-type {
-  stroke: #12202e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 6px;
-  stroke-linejoin: round
+@keyframes MatchResultsTitlePop {
+  0% {
+    opacity: 0;
+    transform: scale(1.4)
+  }
 }
 
-.FortsRoundEnd .FortsRibbon span {
-  color: #ffcc4d;
-  position: relative
+.GameBackgroundScreen.MatchBoardOverlay {
+  z-index: 9
 }
 
-.FortsRoundEnd .FortsRibbon:after {
-  animation: FortsShine .6s ease-in-out .5s forwards;
-  background: linear-gradient(100deg, transparent 40%, hsla(0, 0%, 100%, .45) 50%, transparent 60%);
-  content: "";
-  inset: 0;
-  position: absolute;
-  translate: -100% 0
+.MatchBoardOverlay {
+  background: rgba(26, 31, 46, .6);
+  box-sizing: border-box;
+  padding: max(var(--notchTop), .75rem) max(var(--notchRight), .75rem) max(var(--notchBottom), .75rem) max(var(--notchLeft), .75rem)
 }
 
-.FortsRoundEnd.Result-defeat .FortsRibbon {
-  background: linear-gradient(180deg, #3a82bd, #1b456e)
+.MatchBoardOverlay .MatchBoard {
+  background: #22283b;
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  font-size: 1.1rem;
+  max-height: 100%;
+  text-align: left;
+  width: min(58rem, 100%)
 }
 
-.FortsRoundEnd.Result-defeat .FortsRibbon span {
-  color: #fff
+.MatchBoardOverlay .MatchBoard .MatchBoardHeader {
+  align-items: center;
+  background: #303a59;
+  display: flex;
+  gap: 1rem;
+  padding: .4rem .4rem .4rem .9rem
 }
 
-.FortsRoundEnd.Result-draw .FortsRibbon {
-  background: linear-gradient(180deg, #fff, #cfe0f2)
-}
-
-.FortsRoundEnd.Result-draw .FortsRibbon span {
-  color: #2c86c9
-}
-
-.FortsRoundEnd .FortsRoundEndSub {
-  font-size: 1.5rem;
-  font-weight: 900;
-  text-shadow: -2px -2px 0 #12202e, -2px -1px 0 #12202e, -2px 0 0 #12202e, -2px 1px 0 #12202e, -2px 2px 0 #12202e, -1px -2px 0 #12202e, -1px -1px 0 #12202e, -1px 0 0 #12202e, -1px 1px 0 #12202e, -1px 2px 0 #12202e, 0 -2px 0 #12202e, 0 -1px 0 #12202e, 0 0 0 #12202e, 0 1px 0 #12202e, 0 2px 0 #12202e, 1px -2px 0 #12202e, 1px -1px 0 #12202e, 1px 0 0 #12202e, 1px 1px 0 #12202e, 1px 2px 0 #12202e, 2px -2px 0 #12202e, 2px -1px 0 #12202e, 2px 0 0 #12202e, 2px 1px 0 #12202e, 2px 2px 0 #12202e
-}
-
-.FortsRoundEnd .FortsRoundEndSub .svg-inline--fa,
-.FortsRoundEnd .FortsRoundEndSub.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.FortsRoundEnd .FortsRoundEndSub .svg-inline--fa path:only-of-type,
-.FortsRoundEnd .FortsRoundEndSub.svg-inline--fa path:only-of-type {
-  stroke: #12202e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 4px;
-  stroke-linejoin: round
-}
-
-.FortsRoundEnd.Winner-Ice .FortsRoundEndSub {
-  color: #8fe3ff
-}
-
-.FortsRoundEnd .FortsRoundEndLine {
+.MatchBoardOverlay .MatchBoard .MatchBoardHeader h2 {
   align-items: center;
   display: flex;
-  gap: .5rem;
-  width: min(24rem, 70vw)
+  font-size: 1.3rem;
+  gap: .5em;
+  margin: 0;
+  white-space: nowrap
 }
 
-.FortsRoundEnd .FortsRoundEndCrest {
-  background: radial-gradient(circle at 50% 35%, #5fb3ea, #2c86c9);
-  border: 2px solid #12202e;
-  box-shadow: 0 0 0 2px #ffcc4d, 0 0 0 4px #12202e;
-  box-sizing: border-box;
-  color: #fff;
-  flex-shrink: 0;
-  height: 2.25rem;
-  padding: .25rem;
-  width: 2.25rem
-}
-
-.FortsRoundEnd .FortsRoundEndCrest.Snow {
-  background: radial-gradient(circle at 50% 35%, #fff, #d6e3f0);
-  padding: .125rem
-}
-
-.FortsRoundEnd .FortsRoundEndTrack {
-  background: linear-gradient(180deg, #fff, #e3ecf5);
-  border: 3px solid #12202e;
-  flex: 1 1;
-  height: 1.25rem;
-  position: relative
-}
-
-.FortsRoundEnd .FortsRoundEndTrack i {
-  background: linear-gradient(180deg, #8fe3ff, #2c9be4);
-  display: block;
-  height: 100%
-}
-
-.FortsRoundEnd .FortsRoundEndTrack b {
-  background: repeating-linear-gradient(135deg, #c8102e 0 .25rem, #fff .25rem .5rem);
-  border: 2px solid #12202e;
-  box-shadow: 0 0 0 2px #ffcc4d, 0 0 0 4px #12202e;
-  height: 2.125rem;
-  position: absolute;
-  top: 50%;
-  translate: -50% -50%;
-  width: .625rem
-}
-
-.FortsRoundEnd .FortsAwards {
+.MatchBoardOverlay .MatchBoard .MatchBoardHeader .MatchBoardMeta {
+  color: #cfcfcf;
   display: flex;
-  gap: .75rem;
-  margin-top: .5rem
+  font-size: 1rem;
+  gap: 1rem;
+  margin-left: auto;
+  white-space: nowrap
 }
 
-.FortsRoundEnd .FortsAward {
-  background: linear-gradient(180deg, #1f5a3a, #123a25);
-  border: 3px solid #ffcc4d;
-  box-shadow: 0 0 0 2px #12202e, 0 .3125rem 0 2px #12202e, inset 0 .1875rem 0 hsla(0, 0%, 100%, .22), inset 0 -.25rem 0 rgba(18, 32, 46, .3);
-  box-sizing: border-box;
+.MatchBoardOverlay .MatchBoard .MatchBoardHeader .ExitButton.MatchBoardClose {
+  flex: none
+}
+
+@media(pointer:coarse) {
+  .MatchBoardOverlay .MatchBoard .MatchBoardHeader .ExitButton.MatchBoardClose .NewButton {
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardColumns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-color: #3c4b68 #22283b;
+  scrollbar-width: thin
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardColumns::-webkit-scrollbar {
+  height: 6px;
+  width: 6px
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardColumns::-webkit-scrollbar-track {
+  background-color: #22283b
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardColumns::-webkit-scrollbar-thumb {
+  background-color: #3c4b68;
+  border-radius: 0
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardColumn+.MatchBoardColumn {
+  border-left: 1px solid #0f0f0f
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable {
+  border-collapse: collapse;
+  table-layout: fixed;
+  width: 100%
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable td,
+.MatchBoardOverlay .MatchBoard .MatchBoardTable th {
+  padding: .3em .6em;
+  text-align: right;
+  white-space: nowrap
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable td:first-child,
+.MatchBoardOverlay .MatchBoard .MatchBoardTable th:first-child {
+  text-align: left;
+  width: auto
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable td:not(:first-child),
+.MatchBoardOverlay .MatchBoard .MatchBoardTable th:not(:first-child) {
+  width: 2.6em
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable td:last-child,
+.MatchBoardOverlay .MatchBoard .MatchBoardTable th:last-child {
+  width: 3.6em
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable thead th {
+  background: #2b3249;
+  color: #cfcfcf;
+  font-size: .8em
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable thead th abbr {
+  text-decoration: none
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable thead th .MatchBoardTeam {
+  align-items: center;
+  color: #fff;
+  display: flex;
+  font-size: 1.25em;
+  gap: .5em;
+  justify-content: space-between
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable thead th .MatchBoardTeam b {
+  font-size: 1.3em
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable thead th .MatchBoardTeam .MatchBoardYou {
+  color: #cfcfcf
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable.Team thead th {
+  background: color-mix(in srgb, var(--team) 55%, #1a1f2e)
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable tbody tr:nth-of-type(2n) {
+  background: rgba(57, 73, 128, .4)
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable tbody tr.Dead .MatchBoardName {
+  color: #838383
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable tbody tr.Dead .MatchBoardName .ProfilePicture {
+  filter: grayscale(1) brightness(.6)
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable tbody tr.Mine {
+  background: rgba(255, 185, 20, .15);
+  box-shadow: inset .3rem 0 0 #ffb914
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable tbody tr.Mine .MatchBoardNameText {
+  color: #fcd373
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable td {
+  font-weight: 700
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable .MatchBoardName {
+  align-items: center;
+  display: flex;
+  gap: .5em;
+  min-width: 0
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable .MatchBoardName .ProfilePicture {
+  flex: none
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable .MatchBoardName .MatchBoardNameText {
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardTable .MatchBoardName .MatchBoardNote {
+  color: #cfcfcf;
+  flex: none;
+  font-size: .75em
+}
+
+.MatchBoardOverlay .MatchBoard .MatchBoardFooter {
+  border-top: 1px solid #0f0f0f;
+  color: #a4a4a4;
+  display: flex;
+  font-size: .85rem;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .4rem .9rem
+}
+
+.LobbyStatusContainer {
+  display: flex;
+  justify-content: center;
+  left: 0;
   pointer-events: none;
-  position: relative
-}
-
-.FortsRoundEnd .FortsAward:before {
-  background: radial-gradient(circle at 12% 70%, #fff .54rem, transparent .56rem), radial-gradient(circle at 34% 60%, #fff .66rem, transparent .68rem), radial-gradient(circle at 58% 72%, #fff .48rem, transparent .5rem), radial-gradient(circle at 80% 58%, #fff .66rem, transparent .68rem), radial-gradient(circle at 95% 75%, #fff .42rem, transparent .44rem), linear-gradient(#fff, #fff) bottom/100% .42rem no-repeat;
-  content: "";
-  filter: drop-shadow(0 1px 0 rgba(18, 32, 46, .35));
-  height: .9375rem;
-  left: .375rem;
   position: absolute;
-  right: .375rem;
-  top: -.5625rem
+  right: 0;
+  top: .6rem;
+  z-index: 6
 }
 
-.FortsRoundEnd .FortsAward {
-  animation: FortsDrop .4s cubic-bezier(.2, 1.4, .4, 1) .3s backwards;
-  min-width: 15rem;
-  padding: .5rem .75rem;
-  text-align: center
+.LobbyStatusContainer .LobbyStatus {
+  align-items: center;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  font-weight: 800;
+  gap: .35rem;
+  max-width: 60vw
 }
 
-.FortsRoundEnd .FortsAward:nth-child(2) {
-  animation-delay: .45s
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown,
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow {
+  align-items: center;
+  background: rgba(38, 52, 93, .85);
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  display: flex
 }
 
-.FortsRoundEnd .FortsAward.Team-Ice {
-  background: linear-gradient(180deg, #3a82bd, #1b456e)
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown {
+  gap: .6rem;
+  padding: .2rem 1rem
 }
 
-.FortsRoundEnd .FortsAward .FortsAwardTitle {
-  color: #ffcc4d;
-  font-size: .8125rem;
-  font-weight: 900;
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownLabel {
+  color: #cfcfcf;
+  font-size: max(.85rem, 10px);
   letter-spacing: .08em;
   text-transform: uppercase
 }
 
-.FortsRoundEnd .FortsAward .FortsAwardName {
-  font-size: 1.25rem;
-  font-weight: 900;
-  max-width: 14rem;
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownTime {
+  font-feature-settings: "tnum";
+  font-size: max(1.8rem, 18px);
+  font-variant-numeric: tabular-nums;
+  text-shadow: -1px -1px 0 #1a1f2e, -1px 0 0 #1a1f2e, -1px 1px 0 #1a1f2e, 0 -1px 0 #1a1f2e, 0 0 0 #1a1f2e, 0 1px 0 #1a1f2e, 1px -1px 0 #1a1f2e, 1px 0 0 #1a1f2e, 1px 1px 0 #1a1f2e
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownTime .svg-inline--fa,
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownTime.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownTime .svg-inline--fa path:only-of-type,
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownTime.svg-inline--fa path:only-of-type {
+  stroke: #1a1f2e;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownTime.Soon {
+  color: #1dd06d
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow {
+  font-size: max(1rem, 11px);
+  gap: .8rem;
+  padding: .3rem .5rem
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyTeamHint {
+  color: #cfcfcf;
+  font-weight: 700;
+  min-width: 0;
+  text-align: center
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad {
+  align-items: center;
+  border: 2px solid transparent;
+  color: var(--team);
+  display: flex;
+  flex-shrink: 0;
+  gap: .4rem;
+  padding: .15rem .5rem;
+  text-shadow: -1px -1px 0 #1a1f2e, -1px 0 0 #1a1f2e, -1px 1px 0 #1a1f2e, 0 -1px 0 #1a1f2e, 0 0 0 #1a1f2e, 0 1px 0 #1a1f2e, 1px -1px 0 #1a1f2e, 1px 0 0 #1a1f2e, 1px 1px 0 #1a1f2e
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad .svg-inline--fa,
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad .svg-inline--fa path:only-of-type,
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad.svg-inline--fa path:only-of-type {
+  stroke: #1a1f2e;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad.Mine {
+  background: #394980;
+  border-color: var(--team)
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad .LobbyPadCount {
+  font-feature-settings: "tnum";
+  color: #fff;
+  font-variant-numeric: tabular-nums
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad.Full .LobbyPadCount {
+  color: #ff8a80
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPlayers {
+  font-feature-settings: "tnum";
+  align-items: center;
+  display: flex;
+  font-variant-numeric: tabular-nums;
+  gap: .5rem;
+  padding: 0 .4rem
+}
+
+.MapVoteStrip {
+  background: rgba(38, 52, 93, .85);
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  box-sizing: border-box;
+  color: #fff;
+  font-size: max(1rem, 10px);
+  margin-bottom: calc(.6rem + var(--over-keys-lift, 0px));
+  pointer-events: auto;
+  width: min(48rem, 96vw)
+}
+
+.MapVoteStrip .MapVoteHeader {
+  align-items: center;
+  background: #394980;
+  display: flex;
+  gap: .7rem;
+  padding: .3rem .4rem .3rem .7rem
+}
+
+.MapVoteStrip .MapVoteHeader .MapVoteTitle {
+  font-weight: 800;
+  min-width: 0;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap
 }
 
-.FortsRoundEnd .FortsAward .FortsAwardName.Long {
-  font-size: 1rem
-}
-
-.FortsRoundEnd .FortsAward .FortsAwardName {
-  text-shadow: -1px -1px 0 #12202e, -1px 0 0 #12202e, -1px 1px 0 #12202e, 0 -1px 0 #12202e, 0 0 0 #12202e, 0 1px 0 #12202e, 1px -1px 0 #12202e, 1px 0 0 #12202e, 1px 1px 0 #12202e
-}
-
-.FortsRoundEnd .FortsAward .FortsAwardName .svg-inline--fa,
-.FortsRoundEnd .FortsAward .FortsAwardName.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.FortsRoundEnd .FortsAward .FortsAwardName .svg-inline--fa path:only-of-type,
-.FortsRoundEnd .FortsAward .FortsAwardName.svg-inline--fa path:only-of-type {
-  stroke: #12202e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.FortsRoundEnd .FortsAward .FortsAwardValue {
-  color: #e9f3ff;
-  font-size: 1rem;
-  font-weight: 800
-}
-
-.FortsRoundEnd .FortsNextRound {
-  background: #12202e;
-  border: 2px solid #12202e;
-  box-shadow: 0 .1875rem 0 rgba(18, 32, 46, .6);
-  color: #fff;
-  display: flex;
-  font-size: .8125rem;
-  font-weight: 900;
-  gap: .5rem;
-  letter-spacing: .06em;
-  margin-top: .375rem;
-  padding: .0625rem .375rem;
-  text-shadow: none;
-  text-transform: uppercase
-}
-
-.FortsRoundEnd .FortsNextRound b {
-  color: #ffcc4d
-}
-
-@media(max-width:760px) {
-  .FortsIntro {
-    padding: .5rem .75rem .625rem;
-    top: 4rem
-  }
-
-  .FortsIntro .FortsIntroTeam {
-    font-size: 2rem
-  }
-
-  .FortsIntro .FortsIntroMap {
-    bottom: -1.125rem;
-    font-size: 1rem
-  }
-
-  .FortsIntro .FortsIntroGoal {
-    font-size: 1.25rem
-  }
-
-  .FortsIntro .FortsStep {
-    font-size: 1rem
-  }
-
-  .FortsIntro .FortsIntroGoal {
-    margin: 0 0 .25rem
-  }
-
-  .FortsIntro .FortsStepBadge {
-    height: 1.75rem;
-    width: 1.75rem
-  }
-
-  .FortsIntro .FortsStep {
-    padding: .125rem .25rem
-  }
-
-  .FortsRoundEnd .FortsRibbon {
-    font-size: 2.75rem
-  }
-
-  .FortsRoundEnd .FortsRoundEndSub {
-    font-size: 1.75rem
-  }
-
-  .FortsRoundEnd .FortsAward .FortsAwardTitle {
-    font-size: 1rem
-  }
-
-  .FortsRoundEnd .FortsAward .FortsAwardName {
-    font-size: 1.625rem
-  }
-
-  .FortsRoundEnd .FortsAward .FortsAwardValue {
-    font-size: 1.125rem
-  }
-
-  .FortsRoundEnd .FortsNextRound {
-    font-size: 1rem
-  }
-
-  .FortsRoundEnd .FortsAward {
-    min-width: 18rem
-  }
-
-  .FortsRoundEnd .FortsAward .FortsAwardName {
-    max-width: 17rem
-  }
-}
-
-@keyframes FortsShine {
-  to {
-    translate: 100% 0
-  }
-}
-
-.FortsStateRoundOver .FortsItemChip,
-.FortsStateRoundOver .FortsMarkers,
-.FortsStateRoundOver .FortsReticle,
-.FortsStateRoundOver .FortsSafe {
-  display: none
-}
-
-.FortsStarBoard {
-  background: linear-gradient(180deg, #1f5a3a, #123a25);
-  border: 3px solid #ffcc4d;
-  box-shadow: 0 0 0 2px #12202e, 0 .3125rem 0 2px #12202e, inset 0 .1875rem 0 hsla(0, 0%, 100%, .22), inset 0 -.25rem 0 rgba(18, 32, 46, .3);
-  box-sizing: border-box;
-  pointer-events: none;
-  position: relative
-}
-
-.FortsStarBoard:before {
-  background: radial-gradient(circle at 12% 70%, #fff .54rem, transparent .56rem), radial-gradient(circle at 34% 60%, #fff .66rem, transparent .68rem), radial-gradient(circle at 58% 72%, #fff .48rem, transparent .5rem), radial-gradient(circle at 80% 58%, #fff .66rem, transparent .68rem), radial-gradient(circle at 95% 75%, #fff .42rem, transparent .44rem), linear-gradient(#fff, #fff) bottom/100% .42rem no-repeat;
-  content: "";
-  filter: drop-shadow(0 1px 0 rgba(18, 32, 46, .35));
-  height: .9375rem;
-  left: .375rem;
-  position: absolute;
-  right: .375rem;
-  top: -.5625rem
-}
-
-.FortsStarBoard {
-  animation: FortsDrop .35s cubic-bezier(.2, 1.4, .4, 1);
-  color: #fff;
-  padding: .75rem .75rem .625rem;
-  position: fixed;
-  right: 1rem;
-  top: 6.5rem;
-  width: 15rem;
-  z-index: 1
-}
-
-.FortsStarBoard .FortsStarBoardNext {
-  color: #e9f3ff;
-  display: flex;
-  flex-direction: column;
-  font-size: .8125rem;
-  font-weight: 900;
-  letter-spacing: .06em;
-  margin-bottom: .5rem;
-  text-shadow: -1px -1px 0 #12202e, -1px 0 0 #12202e, -1px 1px 0 #12202e, 0 -1px 0 #12202e, 0 0 0 #12202e, 0 1px 0 #12202e, 1px -1px 0 #12202e, 1px 0 0 #12202e, 1px 1px 0 #12202e;
-  text-transform: uppercase
-}
-
-.FortsStarBoard .FortsStarBoardNext .svg-inline--fa,
-.FortsStarBoard .FortsStarBoardNext.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.FortsStarBoard .FortsStarBoardNext .svg-inline--fa path:only-of-type,
-.FortsStarBoard .FortsStarBoardNext.svg-inline--fa path:only-of-type {
-  stroke: #12202e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.FortsStarBoard .FortsStarBoardNext b {
-  color: #fff;
-  font-size: 1.25rem;
-  letter-spacing: 0;
-  text-transform: none
-}
-
-.FortsStarBoard .FortsStarBoardNext:last-child {
-  margin-bottom: 0
-}
-
-.FortsStarBoard .FortsStarBoardTitle {
-  align-items: center;
-  color: #ffcc4d;
-  display: flex;
-  font-size: .8125rem;
-  font-weight: 900;
-  gap: .375rem;
-  letter-spacing: .06em;
-  margin-bottom: .375rem;
-  text-shadow: -1px -1px 0 #12202e, -1px 0 0 #12202e, -1px 1px 0 #12202e, 0 -1px 0 #12202e, 0 0 0 #12202e, 0 1px 0 #12202e, 1px -1px 0 #12202e, 1px 0 0 #12202e, 1px 1px 0 #12202e;
-  text-transform: uppercase
-}
-
-.FortsStarBoard .FortsStarBoardTitle .svg-inline--fa,
-.FortsStarBoard .FortsStarBoardTitle.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.FortsStarBoard .FortsStarBoardTitle .svg-inline--fa path:only-of-type,
-.FortsStarBoard .FortsStarBoardTitle.svg-inline--fa path:only-of-type {
-  stroke: #12202e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.FortsStarBoard .FortsStarBoardIcon {
-  height: 1.25rem;
-  width: 1.25rem
-}
-
-.FortsStarBoard .FortsStarBoardRow {
-  align-items: center;
-  display: flex;
-  font-size: 1rem;
-  font-weight: 900;
-  gap: .5rem;
-  padding: .1875rem .375rem;
-  text-shadow: -1px -1px 0 #12202e, -1px 0 0 #12202e, -1px 1px 0 #12202e, 0 -1px 0 #12202e, 0 0 0 #12202e, 0 1px 0 #12202e, 1px -1px 0 #12202e, 1px 0 0 #12202e, 1px 1px 0 #12202e
-}
-
-.FortsStarBoard .FortsStarBoardRow .svg-inline--fa,
-.FortsStarBoard .FortsStarBoardRow.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.FortsStarBoard .FortsStarBoardRow .svg-inline--fa path:only-of-type,
-.FortsStarBoard .FortsStarBoardRow.svg-inline--fa path:only-of-type {
-  stroke: #12202e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.FortsStarBoard .FortsStarBoardRow:nth-child(2n) {
-  background: rgba(18, 32, 46, .25)
-}
-
-.FortsStarBoard .FortsStarBoardRow b {
-  color: #ffcc4d;
-  min-width: 1rem
-}
-
-.FortsStarBoard .FortsStarBoardRow span {
-  flex: 1 1;
+.MapVoteStrip .MapVoteHeader .MapVoteHint {
+  color: #cfcfcf;
+  font-size: .85em;
+  min-width: 0;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap
 }
 
-.FortsStarBoard .FortsStarBoardRow em {
-  color: #ffcc4d;
-  font-style: normal
-}
-
-.FortsStarBoard .FortsStarBoardHint {
-  color: #e9f3ff;
-  font-size: .8125rem;
+.MapVoteStrip .MapVoteHeader .MapVoteHyper {
+  flex-shrink: 0;
+  font-size: .85em;
   font-weight: 800;
-  margin-top: .375rem;
-  text-shadow: -1px -1px 0 #12202e, -1px 0 0 #12202e, -1px 1px 0 #12202e, 0 -1px 0 #12202e, 0 0 0 #12202e, 0 1px 0 #12202e, 1px -1px 0 #12202e, 1px 0 0 #12202e, 1px 1px 0 #12202e
+  margin-left: auto;
+  padding: .15rem .5rem;
+  white-space: nowrap
 }
 
-.FortsStarBoard .FortsStarBoardHint .svg-inline--fa,
-.FortsStarBoard .FortsStarBoardHint.svg-inline--fa {
-  paint-order: stroke fill
+.MapVoteStrip .MapVoteHeader .MapVoteHyper .HyperRankLogo {
+  filter: brightness(0) invert(1);
+  flex-shrink: 0;
+  margin-right: .35em
 }
 
-.FortsStarBoard .FortsStarBoardHint .svg-inline--fa path:only-of-type,
-.FortsStarBoard .FortsStarBoardHint.svg-inline--fa path:only-of-type {
-  stroke: #12202e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
+.MapVoteStrip .MapVoteHeader .MapVoteHyper+.MapVoteHide {
+  margin-left: 0
 }
 
-@media(max-width:760px) {
-  .FortsStarBoard {
-    top: 7rem;
-    width: 20rem
-  }
-
-  .FortsStarBoard .FortsStarBoardHint,
-  .FortsStarBoard .FortsStarBoardNext,
-  .FortsStarBoard .FortsStarBoardTitle {
-    font-size: 1rem
-  }
-
-  .FortsStarBoard .FortsStarBoardRow {
-    font-size: 1.25rem
-  }
-}
-
-.FortsItemChip {
-  background: linear-gradient(180deg, #1f5a3a, #123a25);
-  border: 3px solid #ffcc4d;
-  box-shadow: 0 0 0 2px #12202e, 0 .3125rem 0 2px #12202e, inset 0 .1875rem 0 hsla(0, 0%, 100%, .22), inset 0 -.25rem 0 rgba(18, 32, 46, .3);
-  box-sizing: border-box;
-  pointer-events: none;
-  position: relative
-}
-
-.FortsItemChip:before {
-  background: radial-gradient(circle at 12% 70%, #fff .54rem, transparent .56rem), radial-gradient(circle at 34% 60%, #fff .66rem, transparent .68rem), radial-gradient(circle at 58% 72%, #fff .48rem, transparent .5rem), radial-gradient(circle at 80% 58%, #fff .66rem, transparent .68rem), radial-gradient(circle at 95% 75%, #fff .42rem, transparent .44rem), linear-gradient(#fff, #fff) bottom/100% .42rem no-repeat;
-  content: "";
-  filter: drop-shadow(0 1px 0 rgba(18, 32, 46, .35));
-  height: .9375rem;
-  left: .375rem;
-  position: absolute;
-  right: .375rem;
-  top: -.5625rem
-}
-
-.FortsItemChip {
+.MapVoteStrip .MapVoteHeader .MapVoteHide {
   align-items: center;
-  align-self: center;
-  animation: FortsChipIn .4s cubic-bezier(.2, 1.4, .4, 1);
-  color: #fff;
+  background: none;
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  color: #cfcfcf;
   display: flex;
-  gap: .625rem;
-  margin-bottom: 1rem;
-  padding: .375rem .875rem .4375rem .375rem
-}
-
-.FortsItemChip:before {
-  display: none
-}
-
-.FortsItemChip .FortsItemBadge {
-  height: 2.75rem;
-  width: 2.75rem
-}
-
-.FortsItemChip .FortsItemBody {
-  display: flex;
-  flex-direction: column;
-  gap: .125rem;
-  min-width: 11rem
-}
-
-.FortsItemChip .FortsItemName {
-  align-items: center;
-  display: flex;
-  font-size: 1.25rem;
-  font-weight: 900;
-  gap: .5rem;
-  text-shadow: -1px -1px 0 #12202e, -1px 0 0 #12202e, -1px 1px 0 #12202e, 0 -1px 0 #12202e, 0 0 0 #12202e, 0 1px 0 #12202e, 1px -1px 0 #12202e, 1px 0 0 #12202e, 1px 1px 0 #12202e;
-  text-transform: uppercase
-}
-
-.FortsItemChip .FortsItemName .svg-inline--fa,
-.FortsItemChip .FortsItemName.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.FortsItemChip .FortsItemName .svg-inline--fa path:only-of-type,
-.FortsItemChip .FortsItemName.svg-inline--fa path:only-of-type {
-  stroke: #12202e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.FortsItemChip .FortsItemPips {
-  display: flex;
-  gap: .25rem
-}
-
-.FortsItemChip .FortsItemPips i {
-  background: #fff;
-  border: 2px solid #12202e;
-  border-radius: 50%;
-  height: .75rem;
-  width: .75rem
-}
-
-.FortsItemChip .FortsItemPips i.Spent {
-  background: #3b4b5c
-}
-
-.FortsItemChip .FortsItemHint {
-  color: #e9f3ff;
-  font-size: .8125rem;
-  font-weight: 800;
-  text-shadow: -1px -1px 0 #12202e, -1px 0 0 #12202e, -1px 1px 0 #12202e, 0 -1px 0 #12202e, 0 0 0 #12202e, 0 1px 0 #12202e, 1px -1px 0 #12202e, 1px 0 0 #12202e, 1px 1px 0 #12202e
-}
-
-.FortsItemChip .FortsItemHint .svg-inline--fa,
-.FortsItemChip .FortsItemHint.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.FortsItemChip .FortsItemHint .svg-inline--fa path:only-of-type,
-.FortsItemChip .FortsItemHint.svg-inline--fa path:only-of-type {
-  stroke: #12202e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.FortsItemChip .FortsItemTimer {
-  background: rgba(18, 32, 46, .5);
-  border: 2px solid #12202e;
-  height: .375rem;
-  margin-top: .1875rem
-}
-
-.FortsItemChip .FortsItemTimer i {
-  animation: FortsItemDrain linear forwards;
-  background: #ffcc4d;
-  display: block;
-  height: 100%;
-  transform-origin: left
-}
-
-.FortsMarkers .FortsMarker.Kind-crate .FortsCrateBadge {
-  animation: FortsBob 1s ease-in-out infinite;
-  position: relative
-}
-
-.FortsMarkers .FortsMarker.Kind-crate .FortsCrateBadge.Fill-Gold .FortsMarkerIcon {
-  background: radial-gradient(circle at 50% 35%, #ffd270, #f0a500)
-}
-
-.FortsMarkers .FortsMarker.Kind-crate .FortsCrateBadge.Fill-Berry .FortsMarkerIcon {
-  background: radial-gradient(circle at 50% 35%, #f3657c, #c8102e)
-}
-
-.FortsMarkers .FortsMarker.Kind-crate .FortsCrateBadge.Fill-Candy .FortsMarkerIcon {
-  background: radial-gradient(circle at 50% 35%, #ffeaed, #ff6b7d)
-}
-
-.FortsMarkers .FortsMarker.Kind-crate .FortsCrateBadge.Fill-Brown .FortsMarkerIcon {
-  background: radial-gradient(circle at 50% 35%, #dcb392, #b5703a)
-}
-
-.FortsMarkers .FortsMarker.Kind-crate .FortsCrateBadge.Fill-Pine .FortsMarkerIcon {
-  background: radial-gradient(circle at 50% 35%, #67cf8e, #2c8a4f)
-}
-
-.FortsMarkers .FortsMarker.Kind-crate .FortsCrateBadge.Fill-Ice .FortsMarkerIcon {
-  background: radial-gradient(circle at 50% 35%, #8ec1e6, #2c86c9)
-}
-
-@keyframes FortsItemDrain {
-  0% {
-    transform: scaleX(1)
-  }
-
-  75% {
-    background: #ffcc4d
-  }
-
-  to {
-    background: #ff6b7d;
-    transform: scaleX(0)
-  }
-}
-
-@media(max-width:760px) {
-  :has(>.FortsPlateWrap)>.FortsItemChip .FortsItemName {
-    font-size: 1.25rem
-  }
-
-  :has(>.FortsPlateWrap)>.FortsItemChip .FortsItemBody {
-    gap: 0
-  }
-
-  .FortsItemChip {
-    margin-bottom: .5rem
-  }
-
-  .FortsItemChip .FortsItemName {
-    font-size: 1.625rem
-  }
-
-  .FortsItemChip .FortsItemHint {
-    display: none
-  }
-
-  .FortsItemChip .FortsItemBadge {
-    height: 3.25rem;
-    width: 3.25rem
-  }
-}
-
-.InGameUi[data-replay-ui-active] .FortsBig,
-.InGameUi[data-replay-ui-active] .FortsFrozen,
-.InGameUi[data-replay-ui-active] .FortsIntro,
-.InGameUi[data-replay-ui-active] .FortsItemChip,
-.InGameUi[data-replay-ui-active] .FortsMarkers,
-.InGameUi[data-replay-ui-active] .FortsPlateWrap,
-.InGameUi[data-replay-ui-active] .FortsRoundEnd,
-.InGameUi[data-replay-ui-active] .FortsTopBar,
-body.FortsHudActive .BottomScreenStatBarList>.BottomScreenStatBarWrapper,
-body.FortsHudActive .Crosshair {
-  display: none
-}
-
-.FortsTopBar {
-  background: linear-gradient(180deg, #1f5a3a, #123a25);
-  border: 3px solid #ffcc4d;
-  box-shadow: 0 0 0 2px #12202e, 0 .3125rem 0 2px #12202e, inset 0 .1875rem 0 hsla(0, 0%, 100%, .22), inset 0 -.25rem 0 rgba(18, 32, 46, .3);
-  box-sizing: border-box;
-  pointer-events: none;
-  position: relative
-}
-
-.FortsTopBar:before {
-  background: radial-gradient(circle at 12% 70%, #fff .54rem, transparent .56rem), radial-gradient(circle at 34% 60%, #fff .66rem, transparent .68rem), radial-gradient(circle at 58% 72%, #fff .48rem, transparent .5rem), radial-gradient(circle at 80% 58%, #fff .66rem, transparent .68rem), radial-gradient(circle at 95% 75%, #fff .42rem, transparent .44rem), linear-gradient(#fff, #fff) bottom/100% .42rem no-repeat;
-  content: "";
-  filter: drop-shadow(0 1px 0 rgba(18, 32, 46, .35));
-  height: .9375rem;
-  left: .375rem;
-  position: absolute;
-  right: .375rem;
-  top: -.5625rem
-}
-
-.FortsTopBar {
-  align-items: center;
-  display: flex;
-  gap: .5rem;
-  height: 3.25rem;
-  isolation: isolate;
-  left: 50%;
-  padding: 0 .625rem;
-  position: fixed;
-  top: .75rem;
-  translate: -50% 0;
-  width: min(34rem, 48vw);
-  z-index: 1
-}
-
-.FortsTopBar .FortsCrest {
-  align-items: center;
-  display: flex;
-  font-size: 1.0625rem;
-  font-weight: 900;
-  gap: .25rem;
+  flex-shrink: 0;
+  font: inherit;
+  font-weight: 700;
+  gap: .4rem;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0 0 0 auto;
+  padding: .2rem .5rem;
   position: relative;
-  text-shadow: -2px -2px 0 #12202e, -2px -1px 0 #12202e, -2px 0 0 #12202e, -2px 1px 0 #12202e, -2px 2px 0 #12202e, -1px -2px 0 #12202e, -1px -1px 0 #12202e, -1px 0 0 #12202e, -1px 1px 0 #12202e, -1px 2px 0 #12202e, 0 -2px 0 #12202e, 0 -1px 0 #12202e, 0 0 0 #12202e, 0 1px 0 #12202e, 0 2px 0 #12202e, 1px -2px 0 #12202e, 1px -1px 0 #12202e, 1px 0 0 #12202e, 1px 1px 0 #12202e, 1px 2px 0 #12202e, 2px -2px 0 #12202e, 2px -1px 0 #12202e, 2px 0 0 #12202e, 2px 1px 0 #12202e, 2px 2px 0 #12202e;
-  text-transform: uppercase
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit
 }
 
-.FortsTopBar .FortsCrest .svg-inline--fa,
-.FortsTopBar .FortsCrest.svg-inline--fa {
-  paint-order: stroke fill
+@media(pointer:coarse) {
+  .MapVoteStrip .MapVoteHeader .MapVoteHide:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
 }
 
-.FortsTopBar .FortsCrest .svg-inline--fa path:only-of-type,
-.FortsTopBar .FortsCrest.svg-inline--fa path:only-of-type {
-  stroke: #12202e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 4px;
-  stroke-linejoin: round
+@media(hover:hover) {
+  .MapVoteStrip .MapVoteHeader .MapVoteHide:hover {
+    color: #fff
+  }
 }
 
-.FortsTopBar .FortsCrest.Ice {
-  color: #8fe3ff
-}
-
-.FortsTopBar .FortsCrest.Snow {
+.MapVoteStrip .MapVoteHeader .MapVoteHide.pad-focused {
   color: #fff
 }
 
-.FortsTopBar .FortsCrest em {
-  background: #ffcc4d;
-  border: 2px solid #12202e;
-  bottom: -1.125rem;
-  color: #12202e;
-  font-size: .8125rem;
-  font-style: normal;
-  font-weight: 900;
-  left: 50%;
-  letter-spacing: .06em;
-  padding: .0625rem .375rem;
-  position: absolute;
-  text-shadow: none;
-  text-transform: uppercase;
-  translate: -50% 0;
-  z-index: 1
+@media(hover:none) {
+  .MapVoteStrip .MapVoteHeader .MapVoteHide:active {
+    color: #fff
+  }
 }
 
-.FortsTopBar .FortsCrestIcon {
-  background: radial-gradient(circle at 50% 35%, #5fb3ea, #2c86c9);
-  border: 2px solid #12202e;
-  box-shadow: inset 0 -.1875rem 0 rgba(18, 32, 46, .3);
-  box-sizing: border-box;
-  color: #fff;
-  height: 2.25rem;
-  padding: .25rem;
-  width: 2.25rem
+.MapVoteStrip.Touch {
+  font-size: max(1rem, 11px);
+  width: min(48rem, 38vw)
 }
 
-.FortsTopBar .FortsCrest.Snow .FortsCrestIcon {
-  background: radial-gradient(circle at 50% 35%, #fff, #d6e3f0);
-  padding: .125rem
+.MapVoteStrip.Touch .MapVoteHeader .MapVoteHint {
+  display: none
 }
 
-.FortsTopBar.You-Ice .FortsCrest.Ice .FortsCrestIcon,
-.FortsTopBar.You-Snow .FortsCrest.Snow .FortsCrestIcon {
-  border: 3px solid #ffcc4d;
-  box-shadow: 0 0 0 2px #12202e, inset 0 -.1875rem 0 rgba(18, 32, 46, .3)
+.MapVoteStrip.Touch .MapVoteHeader .MapVoteHyper {
+  margin-right: .4rem;
+  min-height: 44px;
+  padding: 0 .7rem
 }
 
-.FortsTopBar .FortsTrack {
-  background: linear-gradient(180deg, #fff, #e3ecf5);
-  border: 3px solid #12202e;
-  box-shadow: inset 0 -3px 0 rgba(18, 32, 46, .15);
-  flex: 1 1;
-  height: 1.25rem;
+.MapVoteStrip.Touch .MapVoteCards {
+  gap: .4rem;
+  padding: .4rem
+}
+
+.MapVoteStrip.Touch .MapVoteCard .MapVoteCardImage {
+  aspect-ratio: 7/2
+}
+
+.MapVoteStrip.Touch .MapVoteCard .MapVoteCardInfo {
+  padding: .2rem .4rem
+}
+
+.MapVoteStrip.Touch .MapVoteCard .MapVoteCardBar {
+  margin: 0 .4rem
+}
+
+.MapVoteStrip.Touch .MapVoteCard .MapVoteCardFooter {
+  min-height: 0;
+  padding: .15rem .4rem .25rem
+}
+
+.MapVoteStrip .MapVoteCards {
+  grid-gap: .5rem;
+  display: grid;
+  gap: .5rem;
+  grid-template-columns: repeat(var(--map-cards), minmax(0, 1fr));
+  padding: .5rem
+}
+
+.MapVoteStrip .MapVoteCard {
+  background: none;
+  background: rgba(57, 73, 128, .4);
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  box-sizing: content-box;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  min-width: 0;
+  overflow: hidden;
+  padding: 0;
+  position: relative;
+  text-align: inherit;
+  text-align: left;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+@media(hover:hover) {
+  .MapVoteStrip .MapVoteCard:hover {
+    background: rgba(57, 73, 128, .6)
+  }
+}
+
+.MapVoteStrip .MapVoteCard.pad-focused {
+  background: rgba(57, 73, 128, .6)
+}
+
+@media(hover:none) {
+  .MapVoteStrip .MapVoteCard:active {
+    background: rgba(57, 73, 128, .6)
+  }
+}
+
+.MapVoteStrip .MapVoteCard.Mine {
+  border-color: #ffb914
+}
+
+.MapVoteStrip .MapVoteCard.Mine .MapVoteCardBar i {
+  background: #ffb914
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardImage {
+  aspect-ratio: 2/1;
+  background: #1a1f2e;
+  overflow: hidden;
   position: relative
 }
 
-.FortsTopBar .FortsTrack:after {
-  background: rgba(18, 32, 46, .55);
-  bottom: -3px;
-  content: "";
-  left: 50%;
+.MapVoteStrip .MapVoteCard .MapVoteCardImage .SchematicImageContainer {
+  inset: 0;
   position: absolute;
-  top: -3px;
-  translate: -50% 0;
-  width: 2px
+  z-index: auto
 }
 
-.FortsTopBar .FortsTrackIce {
-  background: linear-gradient(180deg, #8fe3ff, #2c9be4);
-  box-shadow: inset 0 -3px 0 rgba(18, 32, 46, .2);
-  inset: 0 auto 0 0;
+.MapVoteStrip .MapVoteCard .MapVoteCardImage img {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  width: 100%
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardImage .MapVoteCardMutation,
+.MapVoteStrip .MapVoteCard .MapVoteCardImage .MapVoteCardNew {
+  font-size: .75em;
+  font-weight: 900;
+  left: .4rem;
+  padding: .05rem .4rem;
+  position: absolute
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardImage .MapVoteCardNew {
+  background: linear-gradient(125deg, #07940e, #1dd06d);
+  top: .4rem
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardImage .MapVoteCardMutation {
+  background: #ffb914;
+  bottom: .4rem;
+  color: #1a1f2e;
+  letter-spacing: .05em;
+  text-transform: uppercase
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardImage .MapVoteCardCheck {
+  background: #ffb914;
+  color: #1a1f2e;
+  display: grid;
+  height: 1.6em;
+  place-items: center;
   position: absolute;
-  transition: width .35s cubic-bezier(.2, 1.4, .4, 1)
+  right: .4rem;
+  top: .4rem;
+  width: 1.6em
 }
 
-.FortsTopBar .FortsTrackLine {
-  animation: FortsBump .45s ease-out;
-  background: repeating-linear-gradient(135deg, #c8102e 0 .25rem, #fff .25rem .5rem);
-  border: 2px solid #12202e;
-  box-shadow: 0 0 0 2px #ffcc4d, 0 0 0 4px #12202e;
-  height: 2.125rem;
-  position: absolute;
-  top: 50%;
-  transition: left .35s cubic-bezier(.2, 1.4, .4, 1);
-  translate: -50% -50%;
-  width: .625rem;
-  z-index: 1
-}
-
-.FortsTopBar.Phase-blizzard .FortsClock {
-  background: linear-gradient(180deg, #5d8fc9, #2a4f86)
-}
-
-.FortsTopBar.Phase-suddenDeath .FortsClock {
-  background: linear-gradient(180deg, #ffe08a, #ffcc4d);
-  color: #12202e
-}
-
-.FortsTopBar.Phase-suddenDeath .FortsClock .FortsClockTime {
-  text-shadow: none
-}
-
-.FortsClock {
+.MapVoteStrip .MapVoteCard .MapVoteCardInfo {
   align-items: center;
-  background: linear-gradient(180deg, #c8102e, #8d0e24);
-  border: 3px solid #ffcc4d;
-  border-top: 0;
-  box-shadow: 2px 0 0 #12202e, -2px 0 0 #12202e, 0 .3125rem 0 #12202e;
+  display: flex;
+  gap: .4rem;
+  padding: .35rem .5rem .25rem
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardInfo .MapVoteCardName {
+  font-weight: 800;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardInfo .MapVoteCardHyper {
+  align-items: center;
+  background: rgba(70, 59, 217, .45);
+  color: #3fd2f2;
+  display: flex;
+  flex-shrink: 0;
+  font-size: .8em;
+  font-weight: 900;
+  gap: .2rem;
+  padding: 0 .3rem
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardInfo .MapVoteCardVotes {
+  font-feature-settings: "tnum";
+  align-items: center;
+  display: flex;
+  flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  gap: .3rem;
+  margin-left: auto
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardBar {
+  background: #1a1f2e;
+  height: .3rem;
+  margin: 0 .5rem;
+  position: relative
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardBar i {
+  background: #4f94f1;
+  bottom: 0;
+  left: 0;
+  position: absolute;
+  top: 0;
+  transition: width .3s
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardFooter {
+  align-items: center;
+  display: flex;
+  gap: .4rem;
+  min-height: 1.6em;
+  padding: .25rem .5rem .35rem
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardFooter .MapVoteCardHeads {
+  display: flex;
+  font-size: .9em;
+  gap: .15rem;
+  min-width: 0
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardFooter .MapVoteCardHeads .ProfilePicture {
+  transform: translateY(-.25em)
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardFooter .MapVoteCardChance {
+  font-feature-settings: "tnum";
+  color: #cfcfcf;
+  flex-shrink: 0;
+  font-size: .8em;
+  font-variant-numeric: tabular-nums;
+  margin-left: auto
+}
+
+.MapVoteChip {
+  align-items: center;
+  background: none;
+  background: rgba(38, 52, 93, .85);
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  box-sizing: content-box;
+  color: #fff;
+  color: inherit;
+  display: flex;
+  font-size: max(1rem, 10px);
+  font: inherit;
+  gap: .6rem;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  margin-bottom: var(--over-keys-lift, 0);
+  padding: .35rem .8rem;
+  pointer-events: auto;
+  position: relative;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+@media(pointer:coarse) {
+  .MapVoteChip:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+.MapVoteChip .MapVoteChipLabel {
+  color: #cfcfcf;
+  font-weight: 700
+}
+
+.MapVoteChip .MapVoteChipVote {
+  font-weight: 800
+}
+
+.MapVoteChip .MapVoteChipShop {
+  align-items: center;
+  border-left: 1px solid hsla(0, 0%, 95%, .1);
+  color: #cfcfcf;
+  display: flex;
+  font-size: .85em;
+  gap: .4rem;
+  padding-left: .6rem
+}
+
+@media(hover:hover) {
+  .MapVoteChip:hover {
+    background: #394980
+  }
+}
+
+.MapVoteChip.pad-focused {
+  background: #394980
+}
+
+@media(hover:none) {
+  .MapVoteChip:active {
+    background: #394980
+  }
+}
+
+body.MapVoteStripOpen .ControlsTutorialDiv {
+  bottom: 24rem
+}
+
+.InGameUi[data-replay-ui-active] .DamageFeedback,
+body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .DirectionalDamage {
+  display: none
+}
+
+.DamageFeedback {
+  display: contents;
+  pointer-events: none
+}
+
+.DamageFeedback .DamageFeedbackFlash,
+.DamageFeedback .DamageFeedbackLow {
+  inset: 0;
+  position: fixed
+}
+
+.DamageFeedback .DamageFeedbackShade {
+  inset: 0;
+  position: absolute
+}
+
+.DamageFeedback .DamageFeedbackLow {
+  opacity: 0;
+  transition: opacity .7s ease-out
+}
+
+.DamageFeedback .DamageFeedbackLow.Active .DamageFeedbackShade {
+  animation: DamageFeedbackHeartbeat 1.3s ease-out infinite
+}
+
+.DamageFeedback .DamageFeedbackLow.Critical .DamageFeedbackShade {
+  animation-duration: .85s
+}
+
+.DamageFeedback .DamageFeedbackShade {
+  background: radial-gradient(ellipse at 50% 50%, rgba(204, 20, 20, 0) 34%, rgba(204, 20, 20, .16) 46%, rgba(204, 20, 20, .34) 56%, rgba(128, 12, 12, .56) 72%, rgba(128, 12, 12, .76) 86%, rgba(49, 12, 0, .88) 100%)
+}
+
+.DamageFeedback .DamageFeedbackFlash {
+  opacity: 0
+}
+
+.DamageFeedback .DamageFeedbackFlash .DamageFeedbackFlashGlow {
+  background: radial-gradient(ellipse var(--glowRx) var(--glowRy) at var(--glowX) var(--glowY), rgba(204, 20, 20, .9) 0, rgba(204, 20, 20, .62) 18%, rgba(204, 20, 20, .3) 42%, rgba(204, 20, 20, .1) 70%, rgba(204, 20, 20, 0) 100%);
+  inset: 0;
+  position: absolute
+}
+
+.DamageFeedback .DamageFeedbackFlash .DamageFeedbackFlashGlow.Everywhere {
+  background: radial-gradient(ellipse at 50% 50%, rgba(204, 20, 20, 0) 55%, rgba(204, 20, 20, .3) 75%, rgba(204, 20, 20, .62) 90%, rgba(204, 20, 20, .9) 100%)
+}
+
+.DamageFeedback .DamageFeedbackArcs {
+  left: 50%;
+  position: fixed;
+  top: 50%
+}
+
+.DamageFeedback .DamageFeedbackArc {
+  height: 46vmin;
+  opacity: 0;
+  position: absolute;
+  translate: -50% -50%;
+  width: 46vmin
+}
+
+.DamageFeedback .DamageFeedbackArc .DamageFeedbackArcBand {
+  background: conic-gradient(from -34deg, rgba(231, 49, 49, 0) 0deg, rgba(231, 49, 49, .016) 2.8333333333deg, rgba(231, 49, 49, .064) 5.6666666667deg, rgba(231, 49, 49, .139) 8.5deg, rgba(231, 49, 49, .238) 11.3333333333deg, rgba(231, 49, 49, .352) 14.1666666667deg, rgba(231, 49, 49, .475) 17deg, rgba(231, 49, 49, .598) 19.8333333333deg, rgba(231, 49, 49, .713) 22.6666666667deg, rgba(231, 49, 49, .811) 25.5deg, rgba(231, 49, 49, .886) 28.3333333333deg, rgba(231, 49, 49, .934) 31.1666666667deg, rgba(231, 49, 49, .95) 34deg, rgba(231, 49, 49, .934) 36.8333333333deg, rgba(231, 49, 49, .886) 39.6666666667deg, rgba(231, 49, 49, .811) 42.5deg, rgba(231, 49, 49, .713) 45.3333333333deg, rgba(231, 49, 49, .598) 48.1666666667deg, rgba(231, 49, 49, .475) 51deg, rgba(231, 49, 49, .352) 53.8333333333deg, rgba(231, 49, 49, .238) 56.6666666667deg, rgba(231, 49, 49, .139) 59.5deg, rgba(231, 49, 49, .064) 62.3333333333deg, rgba(231, 49, 49, .016) 65.1666666667deg, rgba(231, 49, 49, 0) 68deg, transparent 0deg);
+  inset: 0;
+  -webkit-mask: radial-gradient(closest-side, transparent 92.8%, #000 94.2%, #000 98.6%, transparent 99.6%), url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 2 1' preserveAspectRatio='none'%3E%3Cpath d='M0 0h2L1 1Z'/%3E%3C/svg%3E") 50% .92vmin/2.40064vmin 1.936vmin no-repeat;
+  mask: radial-gradient(closest-side, transparent 92.8%, #000 94.2%, #000 98.6%, transparent 99.6%), url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 2 1' preserveAspectRatio='none'%3E%3Cpath d='M0 0h2L1 1Z'/%3E%3C/svg%3E") 50% .92vmin/2.40064vmin 1.936vmin no-repeat;
+  position: absolute
+}
+
+@keyframes DamageFeedbackHeartbeat {
+  0% {
+    opacity: .66
+  }
+
+  10% {
+    opacity: 1
+  }
+
+  20% {
+    opacity: .76
+  }
+
+  30% {
+    opacity: .94
+  }
+
+  55%,
+  to {
+    opacity: .66
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .DamageFeedback .DamageFeedbackLow.Active .DamageFeedbackShade {
+    animation: none
+  }
+}
+
+.MatchBoardOverlay .MatchBoard.ShootingBoardFfa {
+  width: min(34rem, 100%)
+}
+
+.MatchBoardOverlay .MatchBoard.ShootingBoardFfa .ShootingBoardPlace {
+  color: #a4a4a4;
+  flex: none;
+  text-align: center;
+  width: 1.4em
+}
+
+.MatchBoardOverlay .MatchBoard.ShootingBoardFfa .ShootingBoardPlace.Place1 {
+  color: #ffb914
+}
+
+.MatchBoardOverlay .MatchBoard.ShootingBoardFfa .ShootingBoardPlace.Place2 {
+  color: #cfcfcf
+}
+
+.MatchBoardOverlay .MatchBoard.ShootingBoardFfa .ShootingBoardPlace.Place3 {
+  color: #ff922b
+}
+
+.MatchBoardOverlay .MatchBoard.ShootingBoardFfa tbody tr:not(.Mine) {
+  box-shadow: inset .3rem 0 0 var(--team)
+}
+
+.CubeWarfareScoreBarContainer {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: .35rem;
+  left: 50%;
+  pointer-events: none;
+  position: absolute;
+  top: .5rem;
+  transform: translateX(-50%);
+  z-index: 6
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareScoreBar {
+  align-items: stretch;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  display: flex
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide {
+  --team: #a4a4a4;
+  align-items: center;
+  background-color: rgba(38, 52, 93, .85);
+  border: 1px solid #0f0f0f;
   color: #fff;
   display: flex;
-  gap: .375rem;
-  left: 50%;
-  padding: .1875rem .75rem .5rem;
-  position: absolute;
-  top: calc(100% - .125rem);
-  translate: -50% 0;
-  z-index: 2
+  gap: .6rem;
+  min-width: 8.5rem;
+  padding: .225rem .9rem .525rem;
+  position: relative
 }
 
-.FortsClock:after {
-  background: repeating-linear-gradient(135deg, #c8102e 0 .25rem, #fff .25rem .5rem);
+.CubeWarfareScoreBarContainer .CubeWarfareSide.Left {
+  border-right: 0;
+  justify-content: flex-end
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide.Right {
+  border-left: 0
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide.Ffa.Mine,
+.CubeWarfareScoreBarContainer .CubeWarfareSide.Team-Blue,
+.CubeWarfareScoreBarContainer .CubeWarfareSide.Team-Red {
+  background-color: color-mix(in srgb, var(--team) 70%, #1a1f2e)
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareYouTag {
+  background-color: #fff;
+  color: #1a1f2e;
+  font-size: max(.6rem, 8px);
+  font-weight: 900;
+  letter-spacing: .1em;
+  padding: 0 calc(.25rem - .1em) 0 .25rem;
+  position: absolute;
+  text-transform: uppercase;
+  top: 0;
+  transform: translateY(-50%)
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide.Left .CubeWarfareYouTag {
+  left: .4rem
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide.Right .CubeWarfareYouTag {
+  right: .4rem
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareHeads {
+  grid-gap: .15rem;
+  display: grid;
+  font-size: .7rem;
+  gap: .15rem;
+  grid-auto-flow: column;
+  grid-template-rows: repeat(2, 1.05rem)
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareHeads .CubeWarfareHead {
+  display: block
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareHeads .CubeWarfareHead.Dead .ProfilePicture {
+  filter: grayscale(1) brightness(.6);
+  opacity: .7
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareSideText {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  min-width: 0
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareSideName {
+  display: flex;
+  font-size: max(.8rem, 9px);
+  font-weight: 800;
+  gap: .3rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  white-space: nowrap
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareSideName .CubeWarfareSideLabel {
+  margin-right: -.08em
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareSideName .CubeWarfareSideWho {
+  letter-spacing: 0;
+  max-width: 6rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-transform: none
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareSideScore {
+  font-feature-settings: "tnum";
+  font-size: 2.1rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 900;
+  line-height: 1
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareStrip {
+  background-color: var(--team);
   bottom: 0;
-  content: "";
-  height: .25rem;
+  height: .3rem;
   left: 0;
   position: absolute;
   right: 0
 }
 
-.FortsClock .FortsClockTime {
-  font-feature-settings: "tnum";
-  font-size: 1.5rem;
-  font-variant-numeric: tabular-nums;
-  font-weight: 900;
-  letter-spacing: .04em;
-  text-shadow: -2px -2px 0 #12202e, -2px -1px 0 #12202e, -2px 0 0 #12202e, -2px 1px 0 #12202e, -2px 2px 0 #12202e, -1px -2px 0 #12202e, -1px -1px 0 #12202e, -1px 0 0 #12202e, -1px 1px 0 #12202e, -1px 2px 0 #12202e, 0 -2px 0 #12202e, 0 -1px 0 #12202e, 0 0 0 #12202e, 0 1px 0 #12202e, 0 2px 0 #12202e, 1px -2px 0 #12202e, 1px -1px 0 #12202e, 1px 0 0 #12202e, 1px 1px 0 #12202e, 1px 2px 0 #12202e, 2px -2px 0 #12202e, 2px -1px 0 #12202e, 2px 0 0 #12202e, 2px 1px 0 #12202e, 2px 2px 0 #12202e
+.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareStrip.Progress {
+  background-color: rgba(26, 31, 46, .6)
 }
 
-.FortsClock .FortsClockTime .svg-inline--fa,
-.FortsClock .FortsClockTime.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.FortsClock .FortsClockTime .svg-inline--fa path:only-of-type,
-.FortsClock .FortsClockTime.svg-inline--fa path:only-of-type {
-  stroke: #12202e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 4px;
-  stroke-linejoin: round
-}
-
-.FortsClock .FortsClockTag {
-  font-size: .8125rem;
-  font-weight: 900;
-  letter-spacing: .06em;
-  text-transform: uppercase
-}
-
-.FortsClock.Urgent .FortsClockTime {
-  animation: FortsPulse 1s ease-in-out infinite, FortsUrgent .5s steps(1) infinite
-}
-
-.FortsReticle {
-  --fortsReload: 1;
-  height: 2.75rem;
-  left: 50%;
-  pointer-events: none;
-  position: fixed;
-  top: 50%;
-  translate: -50% -50%;
-  width: 2.75rem;
-  z-index: 1
-}
-
-.FortsReticle svg {
-  height: 100%;
-  overflow: visible;
-  width: 100%
-}
-
-.FortsReticle circle {
-  fill: none;
-  stroke-width: 3
-}
-
-.FortsReticle .FortsReticleTrack {
-  stroke: rgba(18, 32, 46, .6);
-  stroke-width: 5
-}
-
-.FortsReticle .FortsReticleFill {
-  stroke: #fff;
-  stroke-linecap: round;
-  stroke-dashoffset: calc((1 - var(--fortsReload))*94.25);
-  filter: drop-shadow(0 0 1px #12202e);
-  transform: rotate(-90deg)
-}
-
-.FortsReticle .FortsReticleDot {
-  fill: #fff;
-  stroke: #12202e;
-  stroke-width: 1
-}
-
-.FortsReticle .FortsReticleHit {
-  color: #8fe3ff;
-  filter: drop-shadow(0 0 2px #12202e);
-  height: 3.75rem;
-  inset: -.5rem;
-  opacity: 0;
-  position: absolute;
-  width: 3.75rem
-}
-
-.FortsReticle.Ready .FortsReticleFill {
-  stroke: #ffcc4d
-}
-
-.FortsReticle.Ready .FortsReticleDot {
-  fill: #ffcc4d
-}
-
-.FortsReticle.Ready svg {
-  animation: FortsReadyPop .25s ease-out
-}
-
-.FortsReticle.Denied svg {
-  animation: FortsShake .3s linear
-}
-
-.FortsReticle.Hit .FortsReticleHit {
-  animation: FortsHitmarker .45s ease-out
-}
-
-.FortsReticle .FortsReticleTicks {
-  fill: none;
-  stroke: #fff;
-  stroke-width: 3.5;
-  stroke-linecap: round;
-  filter: drop-shadow(0 0 1.5px #12202e);
-  opacity: 0
-}
-
-.FortsReticle.Chip svg {
-  animation: FortsChip .25s ease-out
-}
-
-.FortsReticle.Chip .FortsReticleTicks {
-  animation: FortsTicks .25s ease-out
-}
-
-.FortsReticle .FortsReticleFrost {
-  background: rgba(18, 32, 46, .55);
-  display: flex;
-  gap: .1875rem;
-  left: calc(100% + .625rem);
-  opacity: 0;
-  padding: .1875rem;
-  position: absolute;
-  top: 50%;
-  transition: opacity .3s;
-  translate: 0 -50%
-}
-
-.FortsReticle .FortsReticleFrost span {
-  background: hsla(0, 0%, 100%, .18);
-  height: 1.125rem;
-  width: .625rem
-}
-
-.FortsReticle .FortsReticleFrost span.Filled {
-  background: #8fe3ff;
-  box-shadow: 0 0 .375rem rgba(143, 227, 255, .8)
-}
-
-.FortsReticle .FortsReticleFrost.Full span {
-  background: #fff
-}
-
-.FortsReticle.ShowFrost .FortsReticleFrost {
-  opacity: 1;
-  transition: none
-}
-
-.FortsReticle.Frozen svg {
-  opacity: 0
-}
-
-.FortsFrostBar {
-  background: rgba(18, 32, 46, .55);
-  display: flex;
-  gap: .25rem;
-  left: 50%;
-  padding: .1875rem;
-  pointer-events: none;
-  position: fixed;
-  top: calc(50% + 2rem);
-  translate: -50% 0;
-  z-index: 1
-}
-
-.FortsFrostBar span {
-  background: hsla(0, 0%, 100%, .18);
-  height: .625rem;
-  transition: background .15s;
-  width: 1.5rem
-}
-
-.FortsFrostBar span.Filled {
-  animation: FortsBump .2s ease-out;
-  background: #8fe3ff;
-  box-shadow: inset 0 -.1875rem 0 rgba(44, 134, 201, .8), 0 0 .375rem rgba(143, 227, 255, .8)
-}
-
-.FortsFrostBar.Danger span.Filled {
-  animation: FortsPulse .6s ease-in-out infinite;
-  background: #fff
-}
-
-.FortsChill {
-  background: radial-gradient(ellipse at center, transparent 50%, rgba(201, 236, 255, .45) 80%, rgba(234, 248, 255, .85) 100%);
-  box-shadow: inset 0 0 4rem hsla(0, 0%, 100%, .6);
+.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareStrip i {
+  background-color: #fff;
   inset: 0;
-  transition: opacity .2s;
-  z-index: 1
-}
-
-.FortsChill,
-.FortsSafe {
-  pointer-events: none;
-  position: fixed
-}
-
-.FortsSafe {
-  animation: FortsFadeIn .2s ease-out;
-  background: #8fe3ff;
-  border: 2px solid #12202e;
-  box-shadow: 0 .1875rem 0 #12202e;
-  color: #12202e;
-  font-size: .8125rem;
-  font-weight: 900;
-  left: 50%;
-  letter-spacing: .06em;
-  padding: .0625rem .375rem;
-  text-shadow: none;
-  text-transform: uppercase;
-  top: calc(50% + 2rem);
-  translate: -50% 0
-}
-
-.FortsBadge {
-  background: radial-gradient(circle at 50% 35%, #40b977, #1f5a3a);
-  border: 3px solid #12202e;
-  box-shadow: inset 0 -.1875rem 0 rgba(18, 32, 46, .3);
-  box-sizing: border-box;
-  display: grid;
-  height: 2.25rem;
-  place-items: center;
-  width: 2.25rem
-}
-
-.FortsBadge svg {
-  height: 72%;
-  width: 72%
-}
-
-.FortsBadge {
-  color: #fff;
-  flex-shrink: 0
-}
-
-.FortsBadge.Fill-Gold {
-  background: radial-gradient(circle at 50% 35%, #ffd270, #f0a500)
-}
-
-.FortsBadge.Fill-Berry {
-  background: radial-gradient(circle at 50% 35%, #f3657c, #c8102e)
-}
-
-.FortsBadge.Fill-Candy {
-  background: radial-gradient(circle at 50% 35%, #ffeaed, #ff6b7d)
-}
-
-.FortsBadge.Fill-Brown {
-  background: radial-gradient(circle at 50% 35%, #dcb392, #b5703a)
-}
-
-.FortsBadge.Fill-Pine {
-  background: radial-gradient(circle at 50% 35%, #67cf8e, #2c8a4f)
-}
-
-.FortsBadge.Fill-Ice {
-  background: radial-gradient(circle at 50% 35%, #8ec1e6, #2c86c9)
-}
-
-.FortsPlateWrap {
-  align-self: center;
-  animation: FortsPlateIn .25s cubic-bezier(.2, 1.4, .4, 1);
-  filter: drop-shadow(2px 0 0 #12202e) drop-shadow(-2px 0 0 #12202e) drop-shadow(0 2px 0 #12202e) drop-shadow(0 -2px 0 #12202e) drop-shadow(0 .3125rem 0 #12202e);
-  margin-bottom: 2.25rem;
-  pointer-events: none
-}
-
-.FortsPlateWrap.Leaving {
-  animation: FortsLeave .18s ease-in forwards
-}
-
-.FortsPlate {
-  align-items: center;
-  background: #1f5a3a;
-  box-shadow: inset 0 0 0 3px #ffcc4d, inset 0 .375rem 0 hsla(0, 0%, 100%, .18), inset 0 -.375rem 0 rgba(18, 32, 46, .3);
-  clip-path: polygon(1rem 0, 100% 0, 100% 100%, 1rem 100%, 0 50%);
-  color: #fff;
-  display: flex;
-  gap: .625rem;
-  justify-content: center;
-  min-width: 18rem;
-  padding: .5rem 1.5rem .5rem 2.25rem;
-  position: relative;
-  text-align: center
-}
-
-.FortsPlate:before {
-  background: #fff;
-  border-radius: 50%;
-  box-shadow: 0 0 0 2px #12202e;
-  content: "";
-  height: .5rem;
-  left: .75rem;
   position: absolute;
-  top: 50%;
-  translate: 0 -50%;
-  width: .5rem
+  transition: transform .3s ease-out
 }
 
-.FortsPlate .FortsPlateBadge {
-  background: radial-gradient(circle at 50% 35%, #fff, #dfe9f5);
-  color: #2c86c9;
-  height: 2rem;
-  width: 2rem
+.CubeWarfareScoreBarContainer .CubeWarfareSide.Left .CubeWarfareStrip i {
+  transform-origin: right
 }
 
-.FortsPlate.Tone-good .FortsPlateBadge {
-  color: #1f5a3a
+.CubeWarfareScoreBarContainer .CubeWarfareSide.Right .CubeWarfareStrip i {
+  transform-origin: left
 }
 
-.FortsPlate.Tone-bad .FortsPlateBadge {
-  color: #c8102e
-}
-
-.FortsPlate.Tone-gold .FortsPlateBadge {
-  background: radial-gradient(circle at 50% 35%, #ff6b7d, #c8102e)
-}
-
-.FortsPlate .FortsPlateTitle {
-  font-size: 1.25rem;
-  font-weight: 900;
-  text-shadow: -1px -1px 0 #12202e, -1px 0 0 #12202e, -1px 1px 0 #12202e, 0 -1px 0 #12202e, 0 0 0 #12202e, 0 1px 0 #12202e, 1px -1px 0 #12202e, 1px 0 0 #12202e, 1px 1px 0 #12202e
-}
-
-.FortsPlate .FortsPlateTitle .svg-inline--fa,
-.FortsPlate .FortsPlateTitle.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.FortsPlate .FortsPlateTitle .svg-inline--fa path:only-of-type,
-.FortsPlate .FortsPlateTitle.svg-inline--fa path:only-of-type {
-  stroke: #12202e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.FortsPlate .FortsPlateDetail {
-  color: #e9f3ff;
-  font-size: 1rem;
-  font-weight: 800;
-  text-shadow: -1px -1px 0 #12202e, -1px 0 0 #12202e, -1px 1px 0 #12202e, 0 -1px 0 #12202e, 0 0 0 #12202e, 0 1px 0 #12202e, 1px -1px 0 #12202e, 1px 0 0 #12202e, 1px 1px 0 #12202e
-}
-
-.FortsPlate .FortsPlateDetail .svg-inline--fa,
-.FortsPlate .FortsPlateDetail.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.FortsPlate .FortsPlateDetail .svg-inline--fa path:only-of-type,
-.FortsPlate .FortsPlateDetail.svg-inline--fa path:only-of-type {
-  stroke: #12202e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.FortsPlate.Tone-good {
-  background: linear-gradient(180deg, #2c8a4f, #1f5a3a)
-}
-
-.FortsPlate.Tone-bad {
-  background: linear-gradient(180deg, #e0334d, #8d0e24)
-}
-
-.FortsPlate.Tone-info {
-  background: linear-gradient(180deg, #3a82bd, #1b456e)
-}
-
-.FortsPlate.Tone-gold {
-  background: linear-gradient(180deg, #ffd23f, #f0a500);
-  color: #12202e
-}
-
-.FortsPlate.Tone-gold [class$=Title] {
-  text-shadow: none
-}
-
-.FortsPlate.Tone-gold [class$=Detail] {
-  color: rgba(18, 32, 46, .85);
-  font-weight: 800;
-  text-shadow: none
-}
-
-.FortsPlate.Tone-gold {
-  box-shadow: inset 0 0 0 3px #fff3c4, inset 0 .375rem 0 hsla(0, 0%, 100%, .25), inset 0 -.375rem 0 rgba(18, 32, 46, .25)
-}
-
-.FortsBig {
-  --toneText: #fff;
-  animation: FortsBigIn .35s cubic-bezier(.2, 1.5, .4, 1);
-  left: 50%;
-  pointer-events: none;
-  position: fixed;
-  text-align: center;
-  top: 28%;
-  translate: -50% -50%;
-  z-index: 1
-}
-
-.FortsBig.Leaving {
-  animation: FortsBigOut .18s ease-in forwards
-}
-
-.FortsBig .FortsBigBadge {
-  box-shadow: 0 0 0 2px #12202e, 0 .3125rem 0 2px #12202e;
-  height: 3.5rem;
-  margin: 0 auto .5rem;
-  width: 3.5rem
-}
-
-.FortsBig .FortsBigTitle {
-  color: var(--toneText);
-  font-size: 3.5rem;
-  font-weight: 900;
-  line-height: 1;
-  text-shadow: -3px -3px 0 #12202e, -3px -2px 0 #12202e, -3px -1px 0 #12202e, -3px 0 0 #12202e, -3px 1px 0 #12202e, -3px 2px 0 #12202e, -3px 3px 0 #12202e, -2px -3px 0 #12202e, -2px -2px 0 #12202e, -2px -1px 0 #12202e, -2px 0 0 #12202e, -2px 1px 0 #12202e, -2px 2px 0 #12202e, -2px 3px 0 #12202e, -1px -3px 0 #12202e, -1px -2px 0 #12202e, -1px -1px 0 #12202e, -1px 0 0 #12202e, -1px 1px 0 #12202e, -1px 2px 0 #12202e, -1px 3px 0 #12202e, 0 -3px 0 #12202e, 0 -2px 0 #12202e, 0 -1px 0 #12202e, 0 0 0 #12202e, 0 1px 0 #12202e, 0 2px 0 #12202e, 0 3px 0 #12202e, 1px -3px 0 #12202e, 1px -2px 0 #12202e, 1px -1px 0 #12202e, 1px 0 0 #12202e, 1px 1px 0 #12202e, 1px 2px 0 #12202e, 1px 3px 0 #12202e, 2px -3px 0 #12202e, 2px -2px 0 #12202e, 2px -1px 0 #12202e, 2px 0 0 #12202e, 2px 1px 0 #12202e, 2px 2px 0 #12202e, 2px 3px 0 #12202e, 3px -3px 0 #12202e, 3px -2px 0 #12202e, 3px -1px 0 #12202e, 3px 0 0 #12202e, 3px 1px 0 #12202e, 3px 2px 0 #12202e, 3px 3px 0 #12202e
-}
-
-.FortsBig .FortsBigTitle .svg-inline--fa,
-.FortsBig .FortsBigTitle.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.FortsBig .FortsBigTitle .svg-inline--fa path:only-of-type,
-.FortsBig .FortsBigTitle.svg-inline--fa path:only-of-type {
-  stroke: #12202e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 6px;
-  stroke-linejoin: round
-}
-
-.FortsBig .FortsBigTitle {
-  filter: drop-shadow(0 .25rem 0 #12202e)
-}
-
-.FortsBig .FortsBigDetail {
-  color: #fff;
-  font-size: 1.125rem;
-  font-weight: 900;
-  margin-top: .25rem;
-  text-shadow: -2px -2px 0 #12202e, -2px -1px 0 #12202e, -2px 0 0 #12202e, -2px 1px 0 #12202e, -2px 2px 0 #12202e, -1px -2px 0 #12202e, -1px -1px 0 #12202e, -1px 0 0 #12202e, -1px 1px 0 #12202e, -1px 2px 0 #12202e, 0 -2px 0 #12202e, 0 -1px 0 #12202e, 0 0 0 #12202e, 0 1px 0 #12202e, 0 2px 0 #12202e, 1px -2px 0 #12202e, 1px -1px 0 #12202e, 1px 0 0 #12202e, 1px 1px 0 #12202e, 1px 2px 0 #12202e, 2px -2px 0 #12202e, 2px -1px 0 #12202e, 2px 0 0 #12202e, 2px 1px 0 #12202e, 2px 2px 0 #12202e
-}
-
-.FortsBig .FortsBigDetail .svg-inline--fa,
-.FortsBig .FortsBigDetail.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.FortsBig .FortsBigDetail .svg-inline--fa path:only-of-type,
-.FortsBig .FortsBigDetail.svg-inline--fa path:only-of-type {
-  stroke: #12202e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 4px;
-  stroke-linejoin: round
-}
-
-.FortsBig.Tone-gold {
-  --toneText: #ffcc4d
-}
-
-.FortsBig.Tone-bad .FortsBigBadge {
-  background: radial-gradient(circle at 50% 35%, #ff6b7d, #c8102e)
-}
-
-.FortsBig.Tone-bad {
-  --toneText: #ff6b7d
-}
-
-.FortsBig.Tone-info {
-  --toneText: #8fe3ff
-}
-
-@media(max-width:760px) {
-  .FortsTopBar {
-    gap: .25rem;
-    height: 2.75rem;
-    width: min(26rem, 62vw)
-  }
-
-  .FortsTopBar .FortsCrestIcon {
-    height: 2.25rem;
-    width: 2.25rem
-  }
-
-  .FortsTopBar .FortsCrest span {
-    display: none
-  }
-
-  .FortsTopBar .FortsTrackLine {
-    height: 1.875rem;
-    translate: -50% -60%;
-    width: .75rem
-  }
-
-  .FortsStateFrozen .FortsBig {
-    top: calc(40% - .25rem);
-    translate: -50% -100%
-  }
-
-  .FortsBig {
-    align-items: center;
-    display: flex;
-    gap: .625rem;
-    max-width: 70vw;
-    text-align: left;
-    top: 38%
-  }
-
-  .FortsBig .FortsBigBadge {
-    flex-shrink: 0;
-    height: 3rem;
-    margin: 0;
-    width: 3rem
-  }
-
-  .FortsBig .FortsBigTitle {
-    font-size: 2.5rem
-  }
-
-  .FortsClock .FortsClockTime {
-    font-size: 1.875rem
-  }
-
-  .FortsClock .FortsClockTag {
-    font-size: 1rem
-  }
-
-  .FortsReticle {
-    height: 3.75rem;
-    width: 3.75rem
-  }
-
-  .FortsFrostBar,
-  .FortsSafe {
-    top: calc(50% + 2.5rem)
-  }
-
-  .FortsSafe {
-    font-size: 1rem
-  }
-
-  .FortsTopBar .FortsCrest em {
-    bottom: -1.375rem;
-    font-size: 1rem
-  }
-
-  .FortsStateIntro .FortsTopBar {
-    display: none
-  }
-
-  .FortsPlateWrap {
-    margin-bottom: 3.25rem
-  }
-
-  .FortsPlate {
-    max-width: min(30rem, 60vw);
-    min-width: 0
-  }
-
-  .FortsPlate .FortsPlateDetail {
-    text-wrap: balance
-  }
-
-  .FortsPlate .FortsPlateBadge {
-    height: 2.75rem;
-    width: 2.75rem
-  }
-
-  .FortsPlate .FortsPlateTitle {
-    font-size: 1.625rem
-  }
-
-  .FortsPlate .FortsPlateDetail {
-    font-size: 1.25rem
-  }
-}
-
-@keyframes FortsBump {
-  0% {
-    scale: 1.8
-  }
-
-  to {
-    scale: 1
-  }
-}
-
-@keyframes FortsPulse {
-
-  0%,
-  to {
-    scale: 1
-  }
-
-  50% {
-    scale: 1.08
-  }
-}
-
-@keyframes FortsReadyPop {
-  0% {
-    scale: 1.2
-  }
-
-  to {
-    scale: 1
-  }
-}
-
-@keyframes FortsShake {
-
-  0%,
-  to {
-    translate: 0 0
-  }
-
-  25% {
-    translate: -4px 0
-  }
-
-  50% {
-    translate: 4px 0
-  }
-
-  75% {
-    translate: -2px 0
-  }
-}
-
-@keyframes FortsHitmarker {
-  0% {
-    opacity: 1;
-    rotate: -30deg;
-    scale: .4
-  }
-
-  60% {
-    opacity: 1;
-    rotate: 0deg;
-    scale: 1.1
-  }
-
-  to {
-    opacity: 0;
-    scale: 1.25
-  }
-}
-
-@keyframes FortsChip {
-  0% {
-    scale: 1.25
-  }
-
-  to {
-    scale: 1
-  }
-}
-
-@keyframes FortsTicks {
-  0% {
-    opacity: 1;
-    scale: .7
-  }
-
-  40% {
-    opacity: 1;
-    scale: 1.1
-  }
-
-  to {
-    opacity: 0;
-    scale: 1.15
-  }
-}
-
-@keyframes FortsFadeIn {
-  0% {
-    opacity: 0
-  }
-}
-
-@keyframes FortsDrop {
-  0% {
-    opacity: 0;
-    translate: -50% -1.5rem
-  }
-}
-
-@keyframes FortsSpin {
-  to {
-    rotate: 1turn
-  }
-}
-
-@keyframes FortsDrain {
-  0% {
-    width: 100%
-  }
-
-  to {
-    width: 0
-  }
-}
-
-@keyframes FortsBob {
-
-  0%,
-  to {
-    translate: 0 0
-  }
-
-  50% {
-    translate: 0 -.3rem
-  }
-}
-
-@keyframes FortsPlateIn {
-  0% {
-    opacity: 0;
-    scale: .7
-  }
-}
-
-@keyframes FortsUrgent {
-  50% {
-    color: #ffcc4d
-  }
-}
-
-@keyframes FortsLeave {
-  to {
-    opacity: 0;
-    translate: 0 .75rem
-  }
-}
-
-@keyframes FortsBigOut {
-  to {
-    opacity: 0;
-    scale: .9
-  }
-}
-
-@keyframes FortsChipIn {
-  0% {
-    opacity: 0;
-    scale: 1.6
-  }
-
-  60% {
-    opacity: 1;
-    scale: .95
-  }
-
-  to {
-    scale: 1
-  }
-}
-
-@keyframes FortsBigIn {
-  0% {
-    opacity: 0;
-    scale: 1.8
-  }
-}
-
-@keyframes FortsRibbonIn {
-  0% {
-    opacity: 0;
-    rotate: -6deg;
-    scale: .4
-  }
-}
-
-.FortsMarkers {
-  inset: 0;
-  overflow: hidden;
-  pointer-events: none;
-  position: fixed;
-  z-index: 1
-}
-
-.FortsMarkers .FortsThawRings {
-  fill: none;
-  height: 100%;
-  inset: 0;
-  overflow: visible;
-  position: absolute;
-  width: 100%
-}
-
-.FortsMarkers .FortsThawRings path {
-  stroke-dasharray: 10 7;
-  stroke-linejoin: round
-}
-
-.FortsMarkers .FortsThawRings .FortsRingShade {
-  stroke: rgba(18, 32, 46, .55);
-  stroke-width: 6
-}
-
-.FortsMarkers .FortsThawRings .FortsRingLine {
-  stroke: hsla(0, 0%, 100%, .9);
-  stroke-width: 3
-}
-
-.FortsMarkers .FortsThawRings .InRange path {
-  stroke-dasharray: none
-}
-
-.FortsMarkers .FortsThawRings .InRange .FortsRingShade {
-  stroke-width: 7
-}
-
-.FortsMarkers .FortsThawRings .InRange .FortsRingLine {
-  stroke: #5dff8f;
-  stroke-width: 4
-}
-
-.FortsMarkers .FortsThawBar {
-  font-feature-settings: "tnum";
+.CubeWarfareScoreBarContainer .CubeWarfareClock {
   align-items: center;
-  background: #12202e;
-  border: 2px solid #5dff8f;
-  box-shadow: 0 0 0 2px #12202e, 0 .3125rem 0 2px #12202e;
-  color: #fff;
-  display: none;
-  font-size: .8125rem;
-  font-variant-numeric: tabular-nums;
-  font-weight: 900;
-  gap: .5rem;
-  left: 50%;
-  letter-spacing: .06em;
-  padding: .375rem .75rem;
-  position: absolute;
-  text-transform: uppercase;
-  top: calc(50% + 2.5rem);
-  translate: -50% 0;
-  white-space: nowrap
-}
-
-.FortsMarkers .FortsThawBar.Shown {
-  display: flex
-}
-
-.FortsMarkers .FortsThawBar .FortsThawBarTrack {
-  background: hsla(0, 0%, 100%, .2);
-  border: 2px solid #12202e;
-  height: .75rem;
-  overflow: hidden;
-  width: 8rem
-}
-
-.FortsMarkers .FortsThawBar .FortsThawBarFill {
-  background: #5dff8f;
-  height: 100%;
-  transform: scaleX(0);
-  transform-origin: left center
-}
-
-.FortsMarkers .FortsThawBar .FortsThawBarSeconds {
-  color: #5dff8f;
-  min-width: 2.75rem
-}
-
-.FortsMarkers.SelfFrozen .FortsMarker.Kind-frozenFriend {
-  opacity: .6
-}
-
-.FortsMarkers.SelfFrozen .FortsMarker.Kind-frozenFriend .FortsMarkerIcon {
-  animation: none;
-  background: #5a6470
-}
-
-.FortsMarkers.SelfFrozen .FortsMarker.Kind-frozenFriend .FortsThawOut {
-  display: none
-}
-
-.FortsMarkers.SelfFrozen .FortsMarker.Kind-frozenFriend .FortsThawBlocked {
-  color: #fff;
-  display: inline
-}
-
-.FortsMarkers .FortsMarker {
-  align-items: center;
+  background-color: #22283b;
+  border: 1px solid #0f0f0f;
   color: #fff;
   display: flex;
   flex-direction: column;
-  font-size: .8125rem;
+  justify-content: center;
+  min-width: 6.2rem;
+  padding: .25rem .9rem
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareClock .CubeWarfareClockTime {
+  font-feature-settings: "tnum";
+  font-size: 1.7rem;
+  font-variant-numeric: tabular-nums;
   font-weight: 900;
-  left: 0;
+  line-height: 1
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareClock .CubeWarfareClockTime.Urgent {
+  color: #fcd373
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareClock .CubeWarfareClockLabel {
+  color: #cfcfcf;
+  font-size: max(.65rem, 8px);
+  font-weight: 800;
+  letter-spacing: .1em;
+  margin-right: -.1em;
+  margin-top: .15rem;
+  text-transform: uppercase;
+  white-space: nowrap
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareScoreLine {
+  align-items: center;
+  background-color: rgba(26, 31, 46, .85);
+  color: #fff;
+  display: flex;
+  font-size: .9rem;
+  gap: .35rem;
+  padding: .15rem .55rem;
+  white-space: nowrap
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareScoreLine .CubeWarfareScoreLineItem {
+  height: 1.4rem;
+  width: 1.4rem
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareScoreLine .CubeWarfareScoreLineItem:first-child {
+  margin-left: -.35rem
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareScoreLine .CubeWarfareScoreLineItem:last-child {
+  margin-right: -.1rem
+}
+
+@supports(text-box:trim-both cap alphabetic) {
+  .CubeWarfareScoreBarContainer .CubeWarfareSide {
+    padding-bottom: .875rem;
+    padding-top: .575rem
+  }
+
+  .CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareYouTag {
+    padding-bottom: .2rem;
+    padding-top: .2rem
+  }
+
+  .CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareSideText {
+    gap: .45rem
+  }
+
+  .CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareSideName .CubeWarfareSideWho {
+    margin: -.3em 0;
+    padding: .3em 0
+  }
+
+  .CubeWarfareScoreBarContainer .CubeWarfareClock .CubeWarfareClockLabel {
+    margin-top: .5rem
+  }
+
+  .CubeWarfareScoreBarContainer .CubeWarfareScoreLine {
+    min-height: 1.2rem
+  }
+
+  .CubeWarfareScoreBarContainer .CubeWarfareClockLabel,
+  .CubeWarfareScoreBarContainer .CubeWarfareClockTime,
+  .CubeWarfareScoreBarContainer .CubeWarfareScoreLine>:not(.CubeWarfareScoreLineItem),
+  .CubeWarfareScoreBarContainer .CubeWarfareSideLabel,
+  .CubeWarfareScoreBarContainer .CubeWarfareSideScore,
+  .CubeWarfareScoreBarContainer .CubeWarfareSideWho,
+  .CubeWarfareScoreBarContainer .CubeWarfareYouTag {
+    text-box: trim-both cap alphabetic
+  }
+}
+
+.CubeWarfarePerkColumn {
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: .35rem;
+  margin-bottom: .75rem;
+  pointer-events: none
+}
+
+.CubeWarfarePerkColumn .CubeWarfarePerkPoints {
+  font-feature-settings: "tnum";
+  align-items: center;
+  display: flex;
+  font-size: 1.05rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 900;
+  gap: .3rem
+}
+
+.CubeWarfarePerkColumn .CubeWarfarePerk {
+  align-items: center;
+  display: flex;
+  gap: .45rem
+}
+
+.CubeWarfarePerkColumn .CubeWarfarePerk .CubeWarfarePerkTile {
+  background-color: rgba(38, 52, 93, .85);
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  color: #a4a4a4;
+  display: grid;
+  flex: none;
+  font-size: 1.25rem;
+  height: 2.6rem;
+  overflow: hidden;
+  place-items: center;
+  position: relative;
+  width: 2.6rem
+}
+
+.CubeWarfarePerkColumn .CubeWarfarePerk .CubeWarfarePerkTile .CubeWarfarePerkFill {
+  background-color: rgba(63, 210, 242, .45);
+  inset: 0;
   position: absolute;
-  text-shadow: -1px -1px 0 #12202e, -1px 0 0 #12202e, -1px 1px 0 #12202e, 0 -1px 0 #12202e, 0 0 0 #12202e, 0 1px 0 #12202e, 1px -1px 0 #12202e, 1px 0 0 #12202e, 1px 1px 0 #12202e;
-  top: 0;
-  transform: translate(-50%, -50%);
-  translate: -100vw -100vh;
-  will-change: translate
+  transform-origin: bottom;
+  transition: transform .3s ease-out
 }
 
-.FortsMarkers .FortsMarker .svg-inline--fa,
-.FortsMarkers .FortsMarker.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.FortsMarkers .FortsMarker .svg-inline--fa path:only-of-type,
-.FortsMarkers .FortsMarker.svg-inline--fa path:only-of-type {
-  stroke: #12202e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.FortsMarkers .FortsMarker .FortsMarkerIcon {
-  border: 3px solid #12202e;
-  height: 2.125rem;
-  padding: .25rem;
-  width: 2.125rem
-}
-
-.FortsMarkers .FortsMarker.Kind-frozenFriend .FortsMarkerIcon {
-  animation: FortsPulse 1.2s ease-in-out infinite;
-  background: #2c86c9;
-  color: #fff
-}
-
-.FortsMarkers .FortsMarker .FortsThawIcon {
+.CubeWarfarePerkColumn .CubeWarfarePerk .CubeWarfarePerkTile svg {
   position: relative
 }
 
-.FortsMarkers .FortsMarker .FortsThawMeter {
-  fill: none;
-  height: calc(100% + .875rem);
-  inset: -.4375rem;
-  overflow: visible;
-  position: absolute;
-  transform: rotate(-90deg);
-  width: calc(100% + .875rem)
+.CubeWarfarePerkColumn .CubeWarfarePerk.Next .CubeWarfarePerkTile {
+  color: #fff
 }
 
-.FortsMarkers .FortsMarker .FortsThawMeter .FortsThawMeterFill {
-  stroke: #5dff8f;
-  stroke-width: 4;
-  stroke-linecap: round;
-  stroke-dasharray: 100;
-  stroke-dashoffset: 100;
-  filter: drop-shadow(0 0 1px #12202e)
+.CubeWarfarePerkColumn .CubeWarfarePerk.Reached .CubeWarfarePerkTile {
+  background-color: #ffb914;
+  border-color: #fff;
+  color: #1a1f2e
 }
 
-.FortsMarkers .FortsMarker .FortsThawBlocked,
-.FortsMarkers .FortsMarker .FortsThawIn {
-  color: #5dff8f;
+.CubeWarfarePerkColumn .CubeWarfarePerk .CubeWarfarePerkText {
+  display: flex;
+  flex-direction: column;
+  font-size: .85rem;
+  line-height: 1.15;
+  white-space: nowrap
+}
+
+.CubeWarfarePerkColumn .CubeWarfarePerk .CubeWarfarePerkText small {
+  color: #cfcfcf;
+  font-size: max(.75rem, 9px)
+}
+
+.CubeWarfarePerkColumnTouch {
+  bottom: calc(var(--hud-inset-bottom) + 40px);
+  left: calc(var(--hud-inset-left) + .5rem);
+  pointer-events: none;
+  position: fixed;
+  z-index: 2
+}
+
+.CubeWarfarePerkColumnTouch .CubeWarfarePerkColumn {
+  gap: .2rem;
+  margin: 0
+}
+
+.CubeWarfarePerkColumnTouch .CubeWarfarePerkColumn .CubeWarfarePerkPoints {
+  font-size: max(.9rem, 10px)
+}
+
+.CubeWarfarePerkColumnTouch .CubeWarfarePerkColumn .CubeWarfarePerk {
+  align-items: flex-start;
+  flex-direction: column;
+  gap: .1rem
+}
+
+.CubeWarfarePerkColumnTouch .CubeWarfarePerkColumn .CubeWarfarePerk .CubeWarfarePerkTile {
+  font-size: 1.05rem;
+  height: 2.2rem;
+  width: 2.2rem
+}
+
+.CubeWarfarePerkColumnTouch .CubeWarfarePerkColumn .CubeWarfarePerk .CubeWarfarePerkText {
   display: none
 }
 
-.FortsMarkers .FortsMarker.InRange .FortsThawOut {
+.CubeWarfarePerkColumnTouch .CubeWarfarePerkColumn .CubeWarfarePerk.Next .CubeWarfarePerkText {
+  display: flex
+}
+
+.CubeWarfarePerkColumnTouch .CubeWarfarePerkColumn .CubeWarfarePerk.Next .CubeWarfarePerkText .CubeWarfarePerkName {
   display: none
 }
 
-.FortsMarkers .FortsMarker.InRange .FortsThawIn {
-  display: inline
+.ClientGameOverHotbar {
+  height: 0;
+  pointer-events: none;
+  position: relative;
+  width: 0
 }
 
-.FortsMarkers .FortsMarker.InRange .FortsMarkerIcon {
-  animation: none;
-  background: #1f8a4c
+.ClientGameCentreSlot {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  pointer-events: none;
+  transform: translateX(-50%)
 }
 
-.FortsMarkers .FortsMarker.Kind-present .FortsMarkerIcon {
-  animation: FortsBob 1s ease-in-out infinite;
-  background: #ffcc4d
+.ClientGameCentreSlot.OverHotbar {
+  bottom: 1rem;
+  left: 0;
+  position: absolute
 }
 
-.FortsMarkers .FortsMarker {
-  transition: opacity .15s, scale .15s
+.ClientGameCentreSlot.AboveCrosshair,
+.ClientGameCentreSlot.BelowCrosshair {
+  left: 50%;
+  position: fixed;
+  z-index: 2
 }
 
-.FortsMarkers .FortsMarker>span {
-  background: #12202e;
-  border: 2px solid #ffcc4d;
-  box-shadow: 0 .1875rem 0 #12202e;
-  color: #ffcc4d;
-  font-size: .8125rem;
+.ClientGameCentreSlot.Hidden {
+  visibility: hidden
+}
+
+.ClientGameCentreSlot.AboveCrosshair {
+  bottom: calc(50% + max(1.5rem, 28px))
+}
+
+.ClientGameCentreSlot.BelowCrosshair {
+  top: calc(50% + max(2rem, 28px))
+}
+
+.CubeWarfareKillPop {
+  align-items: center;
+  animation: CubeWarfarePop .35s cubic-bezier(.2, .8, .2, 1.2) both;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: .2rem
+}
+
+.CubeWarfareKillPop .CubeWarfareMultiKill {
+  color: #fcd373;
+  font-size: 1rem;
   font-weight: 900;
   letter-spacing: .06em;
-  margin-top: .1875rem;
-  padding: .0625rem .375rem;
-  text-shadow: none;
   text-transform: uppercase
 }
 
-.FortsMarkers .FortsMarker.Kind-frozenFriend {
-  flex-direction: column-reverse
+.CubeWarfareKillPop .CubeWarfareKillLine {
+  align-items: center;
+  background-color: rgba(38, 52, 93, .85);
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  display: flex;
+  font-size: 1.35rem;
+  font-weight: 900;
+  gap: .5rem;
+  padding: .25rem .9rem;
+  white-space: nowrap
 }
 
-.FortsMarkers .FortsMarker.Kind-frozenFriend>span {
-  border-color: #5dff8f;
-  color: #5dff8f;
-  margin: 0 0 .1875rem
+.CubeWarfareKillPop .CubeWarfareKillLine .CubeWarfareKillTag {
+  color: #ff8a80;
+  font-size: max(.8rem, 9px);
+  letter-spacing: .1em;
+  text-transform: uppercase
 }
 
-.FortsMarkers .FortsMarker.Kind-streak .FortsMarkerIcon {
-  animation: FortsPulse 1.2s ease-in-out infinite;
-  background: radial-gradient(circle at 50% 35%, #fff3c4, #f0a500);
-  border: 3px solid #c8102e;
-  box-shadow: 0 0 0 2px #12202e;
-  padding: .125rem
+.CubeWarfareKillPop .CubeWarfareKillLine .CubeWarfareKillName {
+  max-width: 18rem;
+  overflow: hidden;
+  text-overflow: ellipsis
 }
 
-.FortsMarkers .FortsMarker.Kind-streak>span {
-  border-color: #c8102e;
-  color: #ffcc4d
+.CubeWarfareKillPop .CubeWarfareKillRewards {
+  display: flex;
+  gap: .4rem
 }
 
-.FortsMarkers .FortsMarker.Kind-frozenFriend>.FortsThawBlocked {
-  color: #c9d4df
+.CubeWarfareKillPop .CubeWarfareKillRewards .CubeWarfareReward {
+  align-items: center;
+  background-color: rgba(26, 31, 46, .6);
+  display: flex;
+  font-size: 1rem;
+  font-weight: 900;
+  gap: .3rem;
+  padding: .1rem .5rem
 }
 
-.FortsMarkers .FortsMarker.AtEdge {
-  scale: .75
+.CubeWarfareKillPop .CubeWarfareKillRewards .CubeWarfareReward.Gold {
+  color: #fcd373
 }
 
-.FortsMarkers .FortsMarker.AtEdge>span {
-  display: none
+.CubeWarfareKillPop .CubeWarfareKillRewards .CubeWarfareReward.Headshot {
+  color: #3fd2f2
 }
 
-.FortsMarkers .FortsMarker.AtEdge:after {
-  border-bottom: .5rem solid transparent;
-  border-left: .625rem solid #12202e;
-  border-top: .5rem solid transparent;
-  content: "";
-  left: 50%;
+.CubeWarfareTierBanner {
+  align-items: center;
+  animation: CubeWarfarePop .4s cubic-bezier(.2, .8, .2, 1.2) both;
+  background-color: rgba(38, 52, 93, .85);
+  border: 1px solid #ffb914;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  box-shadow: 0 0 1rem rgba(255, 185, 20, .45), .2rem .25rem 0 rgba(0, 0, 0, .32);
+  color: #fff;
+  display: flex;
+  gap: .7rem;
+  padding: .45rem 1rem .45rem .5rem;
+  white-space: nowrap
+}
+
+.CubeWarfareTierBanner .CubeWarfareTierIcon {
+  background-color: #ffb914;
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  color: #1a1f2e;
+  display: grid;
+  font-size: 1.4rem;
+  height: 2.6rem;
+  place-items: center;
+  width: 2.6rem
+}
+
+.CubeWarfareTierBanner .CubeWarfareTierTitle {
+  color: #fcd373;
+  font-size: max(.75rem, 9px);
+  font-weight: 900;
+  letter-spacing: .1em;
+  text-transform: uppercase
+}
+
+.CubeWarfareTierBanner .CubeWarfareTierPerk {
+  font-size: 1.2rem;
+  font-weight: 900
+}
+
+@keyframes CubeWarfarePop {
+  0% {
+    opacity: 0;
+    transform: scale(.6)
+  }
+
+  60% {
+    opacity: 1;
+    transform: scale(1.08)
+  }
+
+  to {
+    transform: scale(1)
+  }
+}
+
+.CubeWarfareWallet {
+  font-feature-settings: "tnum";
+  align-items: center;
+  background-color: rgba(38, 52, 93, .85);
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  color: #fff;
+  display: flex;
+  font-size: 1.2rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 900;
+  gap: .35rem;
+  height: 2.5rem;
+  padding: 0 .6rem;
+  pointer-events: none
+}
+
+.CubeWarfareWallet.Bump {
+  animation: CubeWarfareBump .5s ease-out
+}
+
+@keyframes CubeWarfareBump {
+  30% {
+    color: #fcd373;
+    transform: scale(1.15)
+  }
+}
+
+.CubeWarfareProtection {
+  align-items: center;
+  background-color: rgba(38, 52, 93, .85);
+  border: 1px solid #3fd2f2;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  color: #fff;
+  display: flex;
+  gap: .8rem;
+  overflow: hidden;
+  padding: .6rem 1.2rem .8rem .9rem;
+  pointer-events: none;
+  position: relative;
+  white-space: nowrap
+}
+
+.CubeWarfareProtection .CubeWarfareProtectionIcon {
+  color: #3fd2f2;
+  font-size: 2.2rem
+}
+
+.CubeWarfareProtection .CubeWarfareProtectionText {
+  display: flex;
+  flex-direction: column;
+  font-size: 1.5rem;
+  font-weight: 900;
+  line-height: 1.15
+}
+
+.CubeWarfareProtection .CubeWarfareProtectionText small {
+  color: #cfcfcf;
+  font-size: max(.9rem, 9px);
+  font-weight: 700
+}
+
+.CubeWarfareProtection .CubeWarfareProtectionDrain {
+  animation: CubeWarfareDrain var(--cubeWarfareDrainMs) linear both;
+  background-color: #3fd2f2;
+  bottom: 0;
+  height: .3rem;
+  left: 0;
   position: absolute;
-  top: 50%;
-  transform: translate(-50%, -50%) rotate(var(--edgeDeg, 0deg)) translateX(1.75rem)
+  right: 0;
+  transform-origin: left
 }
 
-.FortsMarkers .FortsMarker.NearCentre {
-  opacity: .55;
-  scale: .8
+.CubeWarfareProtectionEdge {
+  animation: CubeWarfareEdgePulse 1.2s ease-in-out infinite;
+  box-shadow: inset 0 0 0 .3rem rgba(63, 210, 242, .7), inset 0 0 3rem rgba(63, 210, 242, .35);
+  inset: 0;
+  pointer-events: none;
+  position: fixed;
+  z-index: -1
 }
 
-.FortsMarkers .FortsMarker.NearCentre>span {
+@media(prefers-reduced-motion:reduce) {
+  .CubeWarfareProtectionEdge {
+    animation: none
+  }
+}
+
+@keyframes CubeWarfareDrain {
+  0% {
+    transform: scaleX(1)
+  }
+
+  to {
+    transform: scaleX(0)
+  }
+}
+
+@keyframes CubeWarfareEdgePulse {
+  50% {
+    opacity: .55
+  }
+}
+
+.CubeWarfareAmmo {
+  align-items: center;
+  background-color: rgba(38, 52, 93, .85);
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  color: #fff;
+  display: flex;
+  gap: .6rem;
+  height: 2.5rem;
+  margin-left: var(--hotbar-keys-reach, 0);
+  margin-right: auto;
+  order: -1;
+  padding: 0 .7rem;
+  pointer-events: none
+}
+
+.CubeWarfareAmmo .CubeWarfareAmmoMag {
+  font-feature-settings: "tnum";
+  font-size: 1.7rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 900;
+  line-height: 1
+}
+
+.CubeWarfareAmmo .CubeWarfareAmmoClip {
+  color: #cfcfcf;
+  font-size: 1rem
+}
+
+.CubeWarfareAmmo.Low .CubeWarfareAmmoMag {
+  color: #ff8a80
+}
+
+.CubeWarfareAmmo .CubeWarfareAmmoReloading {
+  display: flex;
+  flex-direction: column;
+  font-size: 1rem;
+  gap: .2rem;
+  position: relative;
+  white-space: nowrap
+}
+
+.CubeWarfareAmmo .CubeWarfareAmmoReloading .CubeWarfareAmmoReloadBar {
+  animation: CubeWarfareReload var(--cubeWarfareReloadMs) linear both;
+  background-color: #fff;
+  display: block;
+  height: .3rem;
+  transform-origin: left
+}
+
+.CubeWarfareAmmo .CubeWarfareAmmoGun {
+  height: 1.8rem;
+  width: 3.4rem
+}
+
+html.TouchHotbar .CubeWarfareAmmo .CubeWarfareAmmoGun {
   display: none
 }
 
-.FortsMarkers .FortsMarker.Kind-frozenFriend.InRange {
-  opacity: 0
+.CubeWarfareAmmo .CubeWarfareAmmoKey {
+  font-size: .8rem
 }
 
-@media(max-width:760px) {
-  .FortsMarkers .FortsMarker>span {
-    font-size: 1rem
+@keyframes CubeWarfareReload {
+  0% {
+    transform: scaleX(0)
   }
 
-  .FortsMarkers .FortsThawBar {
-    font-size: 1rem;
-    top: calc(50% + 2.75rem)
+  to {
+    transform: scaleX(1)
   }
+}
 
-  .FortsMarkers .FortsThawBar .FortsThawBarTrack {
-    height: 1rem;
-    width: 9rem
-  }
+.MatchCountdownRing {
+  display: grid;
+  height: 4.4rem;
+  place-items: center;
+  position: relative;
+  width: 4.4rem
+}
 
-  .FortsMarkers .FortsMarker {
-    font-size: 1.125rem
-  }
+.MatchCountdownRing>svg {
+  inset: 0;
+  position: absolute;
+  transform: rotate(-90deg)
+}
 
-  .FortsMarkers .FortsMarker .FortsMarkerIcon {
-    height: 2.75rem;
-    width: 2.75rem
+.MatchCountdownRing circle {
+  fill: none;
+  stroke-width: 4
+}
+
+.MatchCountdownRing .MatchCountdownRingTrack {
+  fill: #1a1f2e;
+  stroke: hsla(0, 0%, 95%, .1)
+}
+
+.MatchCountdownRing .MatchCountdownRingFill {
+  stroke: #fff;
+  transition: stroke-dashoffset 1s linear
+}
+
+.MatchCountdownRing b {
+  font-size: 1.8rem;
+  position: relative
+}
+
+.CubeWarfareCoin {
+  color: #ffb914
+}
+
+body.CubeWarfareUi .DamageFeedback .DamageFeedbackArcs {
+  z-index: 7
+}
+
+.MatchDeathCard {
+  --team: #ff8a80;
+  --cardWidth: 36rem;
+  display: flex;
+  flex-direction: column;
+  font-size: 1rem;
+  gap: .6rem;
+  text-align: left;
+  width: min(var(--cardWidth), 90vw)
+}
+
+@media(min-width:926px) {
+  .MatchDeathCard {
+    width: clamp(22rem, 100vw - 2*(300px + 2rem) - 2rem - 8px, var(--cardWidth))
   }
+}
+
+.MatchDeathCard .MatchDeathKiller {
+  grid-gap: .9em;
+  align-items: center;
+  background: #303a59;
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  display: grid;
+  gap: .9em;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  padding: .7em .9em
+}
+
+.MatchDeathCard .MatchDeathKiller .MatchCountdownRing {
+  height: 4.4em;
+  width: 4.4em
+}
+
+.MatchDeathCard .MatchDeathKiller .MatchCountdownRing b {
+  font-size: 1.8em
+}
+
+.MatchDeathCard .MatchDeathHead {
+  display: grid;
+  font-size: 2.4em;
+  height: 1.5em;
+  place-items: center;
+  width: 1.5em
+}
+
+.MatchDeathCard .MatchDeathHead.MatchDeathSkull {
+  background: #1a1f2e;
+  color: #ff8a80;
+  font-size: 1.8em;
+  height: 2em;
+  width: 2em
+}
+
+.MatchDeathCard .MatchDeathWho {
+  display: flex;
+  flex-direction: column;
+  gap: .15em;
+  min-width: 0
+}
+
+.MatchDeathCard .MatchDeathWho .MatchDeathEyebrow {
+  color: #ff8a80;
+  font-size: .8em;
+  letter-spacing: .1em;
+  text-transform: uppercase
+}
+
+.MatchDeathCard .MatchDeathWho .MatchDeathName {
+  color: var(--teamText, var(--team));
+  font-size: 1.7em;
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.MatchDeathCard .MatchDeathWho .MatchDeathDetail {
+  align-items: center;
+  color: #cfcfcf;
+  display: flex;
+  font-size: .95em;
+  gap: .4em
+}
+
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed {
+  align-items: flex-end;
+  display: flex;
+  flex-direction: column;
+  gap: .3rem;
+  margin-top: var(--clientGameKillfeedOffset, .3rem)
+}
+
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper {
+  background: rgba(38, 52, 93, .85);
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  font-weight: 800;
+  gap: .45rem;
+  margin: 0;
+  padding: .25rem .55rem;
+  white-space: nowrap
+}
+
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper.Local {
+  border-color: #ffb914;
+  box-shadow: 0 0 1rem rgba(255, 185, 20, .45), .2rem .25rem 0 rgba(0, 0, 0, .32)
+}
+
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedDeadName,
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedKillerName {
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis
+}
+
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedKillerName {
+  color: color-mix(in srgb, var(--killfeedKillerColour, #fff) 65%, #fff)
+}
+
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedDeadName {
+  color: color-mix(in srgb, var(--killfeedDeadColour, #fff) 65%, #fff)
+}
+
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedKillstreak {
+  background-color: #ffb914;
+  color: #1a1f2e;
+  font-size: .7em;
+  font-weight: 900;
+  padding: 0 .25rem;
+  text-shadow: none
+}
+
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedItem {
+  margin: 0
+}
+
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper {
+  font-size: 1rem
+}
+
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedDeadName,
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedKillerName {
+  max-width: 8rem
+}
+
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedItem {
+  height: 1.5rem;
+  width: 1.5rem
+}
+
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedItem.Gun {
+  width: 3.2rem
+}
+
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedHeadshotIcon {
+  color: #fcd373;
+  font-size: .95rem
+}
+
+body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedDeadName,
+body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedKillerName {
+  color: #fff
+}
+
+body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedDeadName:before,
+body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedKillerName:before {
+  border: 1px solid #0f0f0f;
+  content: "";
+  display: inline-block;
+  height: .7em;
+  margin-right: .35rem;
+  width: .7em
+}
+
+body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedKillerName:before {
+  background-color: var(--killfeedKillerColour)
+}
+
+body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedDeadName:before {
+  background-color: var(--killfeedDeadColour)
+}
+
+.ShootingDeathCard .MatchDeathDetail .ShootingDeathGun {
+  display: grid;
+  height: 1.6rem;
+  place-items: center;
+  width: 1.6rem
+}
+
+.ShootingDeathCard .MatchDeathDetail .ShootingDeathGun .ItemTwoDRepresentation {
+  height: 100%;
+  width: 100%
+}
+
+.ShootingDeathCard .MatchDeathDetail .ShootingDeathHeadshot {
+  color: #fcd373
+}
+
+.ShootingDeathCard .ShootingDeathLife {
+  display: flex;
+  gap: .4rem
+}
+
+.ShootingDeathCard .ShootingDeathLife .MatchStat {
+  background: #3c4b68;
+  flex: 1 1
+}
+
+.ShootingDeathCard .ShootingDeathLife .MatchStat b {
+  font-size: 1.3rem
+}
+
+.ShootingDeathCard .ShootingDeathActions {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem .8rem
+}
+
+.ShootingDeathCard .ShootingDeathActions .ShootingDeathLoadout {
+  flex: none;
+  font-size: 1.15rem;
+  min-height: 44px
+}
+
+.ShootingDeathCard .ShootingDeathActions .ShootingDeathLoadout .ShootingDeathLoadoutText {
+  align-items: center;
+  display: flex;
+  gap: .5em
+}
+
+.ShootingDeathCard .ShootingDeathActions .ShootingDeathStatus {
+  flex: 1 1 10rem;
+  font-size: 1.4rem;
+  text-align: center
 }
 
 @keyframes rainbowShimmer {
@@ -2248,338 +2004,198 @@ body.FortsHudActive .Crosshair {
   }
 }
 
-.FortsFrozen {
+.ShootingResults {
+  --result: #ffb914;
+  align-items: center;
+  animation: fadeIn .25s ease-out both;
+  background: rgba(26, 31, 46, .85);
+  box-sizing: border-box;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
   inset: 0;
+  justify-content: center;
+  padding: max(var(--notchTop), 1rem) 1rem max(var(--notchBottom), 1rem);
   pointer-events: none;
   position: fixed;
-  z-index: 1
+  z-index: 7
 }
 
-.FortsFrozen .FortsFrost {
-  animation: FortsFadeIn .25s ease-out;
-  background: radial-gradient(ellipse at center, transparent 45%, rgba(201, 236, 255, .55) 75%, rgba(234, 248, 255, .92) 100%), repeating-conic-gradient(from 10deg at 50% 50%, hsla(0, 0%, 100%, .06) 0deg 4deg, transparent 4deg 13deg);
-  box-shadow: inset 0 0 6rem hsla(0, 0%, 100%, .75);
-  inset: 0;
-  position: absolute
+.ShootingResults.Lost {
+  --result: #fc6464
 }
 
-.FortsFrozen .FortsFrozenCard {
-  background: linear-gradient(180deg, #3a82bd, #1b456e);
-  border: 3px solid #ffcc4d;
-  box-shadow: 0 0 0 2px #12202e, 0 .3125rem 0 2px #12202e, inset 0 .1875rem 0 hsla(0, 0%, 100%, .22), inset 0 -.25rem 0 rgba(18, 32, 46, .3);
+.ShootingResults .ShootingResultsScore {
+  align-items: center;
+  display: flex;
+  font-size: 1.3rem;
+  gap: .8rem
+}
+
+.ShootingResults .ShootingResultsScore b {
+  color: var(--team);
+  font-size: 2.2rem
+}
+
+.ShootingResults .ShootingResultsScore .ShootingResultsDash,
+.ShootingResults .ShootingResultsScore .ShootingResultsTeam {
+  color: #cfcfcf
+}
+
+.ShootingResults .ShootingResultsWhy {
+  color: #cfcfcf;
+  font-size: .95rem;
+  margin-top: -.6rem
+}
+
+.ShootingResults .ShootingResultsPodium {
+  align-items: flex-end;
+  display: flex;
+  gap: .7rem;
+  margin-top: 1rem
+}
+
+.ShootingResults .ShootingResultsPodium .ShootingPodiumCard {
+  --place: #cfcfcf;
+  align-items: center;
+  background: #22283b;
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   box-sizing: border-box;
-  pointer-events: none;
-  position: relative
-}
-
-.FortsFrozen .FortsFrozenCard:before {
-  background: radial-gradient(circle at 12% 70%, #fff .54rem, transparent .56rem), radial-gradient(circle at 34% 60%, #fff .66rem, transparent .68rem), radial-gradient(circle at 58% 72%, #fff .48rem, transparent .5rem), radial-gradient(circle at 80% 58%, #fff .66rem, transparent .68rem), radial-gradient(circle at 95% 75%, #fff .42rem, transparent .44rem), linear-gradient(#fff, #fff) bottom/100% .42rem no-repeat;
-  content: "";
-  filter: drop-shadow(0 1px 0 rgba(18, 32, 46, .35));
-  height: .9375rem;
-  left: .375rem;
-  position: absolute;
-  right: .375rem;
-  top: -.5625rem
-}
-
-.FortsFrozen .FortsFrozenCard {
-  animation: FortsDrop .3s cubic-bezier(.2, 1.4, .4, 1);
-  color: #fff;
-  left: 50%;
-  min-width: 17.5rem;
-  padding: .75rem 1.125rem .875rem;
-  position: absolute;
-  text-align: center;
-  top: 60%;
-  translate: -50% 0
-}
-
-.FortsFrozen .FortsFrozenTitle {
-  align-items: center;
-  color: #8fe3ff;
   display: flex;
-  font-size: 2.25rem;
-  font-weight: 900;
-  gap: .375rem;
-  justify-content: center;
-  text-shadow: -2px -2px 0 #12202e, -2px -1px 0 #12202e, -2px 0 0 #12202e, -2px 1px 0 #12202e, -2px 2px 0 #12202e, -1px -2px 0 #12202e, -1px -1px 0 #12202e, -1px 0 0 #12202e, -1px 1px 0 #12202e, -1px 2px 0 #12202e, 0 -2px 0 #12202e, 0 -1px 0 #12202e, 0 0 0 #12202e, 0 1px 0 #12202e, 0 2px 0 #12202e, 1px -2px 0 #12202e, 1px -1px 0 #12202e, 1px 0 0 #12202e, 1px 1px 0 #12202e, 1px 2px 0 #12202e, 2px -2px 0 #12202e, 2px -1px 0 #12202e, 2px 0 0 #12202e, 2px 1px 0 #12202e, 2px 2px 0 #12202e
+  flex-direction: column;
+  gap: .3rem;
+  padding: .7rem .6rem .6rem;
+  position: relative;
+  width: min(11rem, 28vw)
 }
 
-.FortsFrozen .FortsFrozenTitle .svg-inline--fa,
-.FortsFrozen .FortsFrozenTitle.svg-inline--fa {
-  paint-order: stroke fill
+.ShootingResults .ShootingResultsPodium .ShootingPodiumCard.Place1 {
+  --place: #ffb914;
+  padding-top: 1.2rem
 }
 
-.FortsFrozen .FortsFrozenTitle .svg-inline--fa path:only-of-type,
-.FortsFrozen .FortsFrozenTitle.svg-inline--fa path:only-of-type {
-  stroke: #12202e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 4px;
-  stroke-linejoin: round
+.ShootingResults .ShootingResultsPodium .ShootingPodiumCard.Place3 {
+  --place: #ff922b
 }
 
-.FortsFrozen .FortsFrozenIcon {
-  animation: FortsSpin 6s linear infinite;
-  height: 2.125rem;
-  width: 2.125rem
+.ShootingResults .ShootingResultsPodium .ShootingPodiumCard.Mine {
+  background: #303a59;
+  outline: 2px solid #ffb914;
+  outline-offset: -2px
 }
 
-.FortsFrozen .FortsFrozenBy {
-  align-items: center;
-  display: flex;
-  font-size: .8125rem;
-  font-weight: 900;
-  gap: .375rem;
-  justify-content: center;
-  letter-spacing: .06em;
-  text-shadow: -1px -1px 0 #12202e, -1px 0 0 #12202e, -1px 1px 0 #12202e, 0 -1px 0 #12202e, 0 0 0 #12202e, 0 1px 0 #12202e, 1px -1px 0 #12202e, 1px 0 0 #12202e, 1px 1px 0 #12202e;
+.ShootingResults .ShootingResultsPodium .ShootingPodiumCard .ShootingPodiumCrown {
+  color: #ffb914;
+  filter: drop-shadow(0 0 .08rem rgba(0, 0, 0, .7));
+  font-size: 1.8rem;
+  position: absolute;
+  top: -1.4rem
+}
+
+.ShootingResults .ShootingResultsPodium .ShootingPodiumCard .ShootingPodiumHead {
+  font-size: 2.4rem;
+  isolation: isolate;
+  margin-bottom: .3em
+}
+
+.ShootingResults .ShootingResultsPodium .ShootingPodiumCard.Place1 .ShootingPodiumHead {
+  font-size: 3rem
+}
+
+.ShootingResults .ShootingResultsPodium .ShootingPodiumCard .ShootingPodiumPlace {
+  color: var(--place);
+  font-size: .8rem;
+  letter-spacing: .1em;
+  position: relative;
   text-transform: uppercase
 }
 
-.FortsFrozen .FortsFrozenBy .svg-inline--fa,
-.FortsFrozen .FortsFrozenBy.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.FortsFrozen .FortsFrozenBy .svg-inline--fa path:only-of-type,
-.FortsFrozen .FortsFrozenBy.svg-inline--fa path:only-of-type {
-  stroke: #12202e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.FortsFrozen .FortsFrozenArrow {
-  color: #ff6b7d;
-  display: inline-block;
-  text-shadow: -1px -1px 0 #12202e, -1px 0 0 #12202e, -1px 1px 0 #12202e, 0 -1px 0 #12202e, 0 0 0 #12202e, 0 1px 0 #12202e, 1px -1px 0 #12202e, 1px 0 0 #12202e, 1px 1px 0 #12202e
-}
-
-.FortsFrozen .FortsFrozenArrow .svg-inline--fa,
-.FortsFrozen .FortsFrozenArrow.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.FortsFrozen .FortsFrozenArrow .svg-inline--fa path:only-of-type,
-.FortsFrozen .FortsFrozenArrow.svg-inline--fa path:only-of-type {
-  stroke: #12202e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.FortsFrozen .FortsFrozenMeterRow {
-  align-items: center;
-  display: flex;
-  gap: .625rem;
-  margin: .375rem 0 .25rem
-}
-
-.FortsFrozen .FortsFrozenSeconds {
-  font-feature-settings: "tnum";
-  color: #fff;
-  font-size: 2rem;
-  font-variant-numeric: tabular-nums;
-  font-weight: 900;
-  line-height: 1;
-  min-width: 2.5rem;
-  text-shadow: -2px -2px 0 #12202e, -2px -1px 0 #12202e, -2px 0 0 #12202e, -2px 1px 0 #12202e, -2px 2px 0 #12202e, -1px -2px 0 #12202e, -1px -1px 0 #12202e, -1px 0 0 #12202e, -1px 1px 0 #12202e, -1px 2px 0 #12202e, 0 -2px 0 #12202e, 0 -1px 0 #12202e, 0 0 0 #12202e, 0 1px 0 #12202e, 0 2px 0 #12202e, 1px -2px 0 #12202e, 1px -1px 0 #12202e, 1px 0 0 #12202e, 1px 1px 0 #12202e, 1px 2px 0 #12202e, 2px -2px 0 #12202e, 2px -1px 0 #12202e, 2px 0 0 #12202e, 2px 1px 0 #12202e, 2px 2px 0 #12202e
-}
-
-.FortsFrozen .FortsFrozenSeconds .svg-inline--fa,
-.FortsFrozen .FortsFrozenSeconds.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.FortsFrozen .FortsFrozenSeconds .svg-inline--fa path:only-of-type,
-.FortsFrozen .FortsFrozenSeconds.svg-inline--fa path:only-of-type {
-  stroke: #12202e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 4px;
-  stroke-linejoin: round
-}
-
-.FortsFrozen .FortsFrozenMeter {
-  background: rgba(18, 32, 46, .4);
-  border: 3px solid #12202e;
-  flex: 1 1;
-  height: 1rem;
-  overflow: hidden
-}
-
-.FortsFrozen .FortsFrozenMeter i {
-  animation: FortsDrain linear forwards;
-  background: linear-gradient(90deg, #fff, #8fe3ff);
-  display: block;
-  height: 100%
-}
-
-.FortsFrozen .FortsFrozenHint {
-  color: #e9f3ff;
-  font-size: 1rem;
-  font-weight: 800;
-  text-shadow: -1px -1px 0 #12202e, -1px 0 0 #12202e, -1px 1px 0 #12202e, 0 -1px 0 #12202e, 0 0 0 #12202e, 0 1px 0 #12202e, 1px -1px 0 #12202e, 1px 0 0 #12202e, 1px 1px 0 #12202e
-}
-
-.FortsFrozen .FortsFrozenHint .svg-inline--fa,
-.FortsFrozen .FortsFrozenHint.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.FortsFrozen .FortsFrozenHint .svg-inline--fa path:only-of-type,
-.FortsFrozen .FortsFrozenHint.svg-inline--fa path:only-of-type {
-  stroke: #12202e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.FortsFrozen.Thawing .FortsFrozenHint {
-  color: #ffcc4d;
-  font-weight: 900
-}
-
-.FortsFrozen.Thawing .FortsFrozenSeconds {
-  color: #5dff8f
-}
-
-.FortsFrozen.Thawing .FortsFrozenMeter i {
-  background: #5dff8f
-}
-
-@media(max-width:760px) {
-  .FortsFrozen .FortsFrost {
-    box-shadow: inset 0 0 4.5rem 1rem hsla(0, 0%, 100%, .8)
-  }
-
-  .FortsFrozen .FortsFrozenCard {
-    scale: 1.2;
-    top: 40%;
-    transform-origin: top center
-  }
-}
-
-.FortsSplats {
-  inset: 0;
-  overflow: hidden;
-  pointer-events: none;
-  position: fixed;
-  z-index: 1
-}
-
-.FortsSplat {
-  --splatColour: #fff;
-  --splatReach: 1.75rem;
-  height: 0;
-  left: 0;
-  position: absolute;
-  top: 0;
-  width: 0
-}
-
-.FortsSplat i {
-  animation: FortsSplatRay .45s ease-out forwards;
-  background: var(--splatColour);
-  bottom: 0;
-  box-shadow: 0 0 0 .125rem rgba(18, 32, 46, .55);
-  height: var(--splatReach);
-  left: -.25rem;
-  position: absolute;
-  transform-origin: 50% 100%;
-  width: .5rem
-}
-
-.FortsSplat.Froze {
-  --splatColour: #8fe3ff;
-  --splatReach: 2.5rem
-}
-
-.FortsSplat.Froze i {
-  animation-duration: .6s
-}
-
-.FortsSplat:before {
-  animation: FortsSplatPuff .35s ease-out forwards;
-  background: radial-gradient(circle, #fff 35%, hsla(0, 0%, 100%, .6) 55%, transparent 70%);
-  border-radius: 50%;
-  content: "";
-  height: 2.5rem;
-  left: -1.25rem;
-  position: absolute;
-  top: -1.25rem;
-  width: 2.5rem
-}
-
-.FortsSplat.Froze:before {
-  animation-duration: .5s;
-  background: radial-gradient(circle, #fff 30%, rgba(143, 227, 255, .8) 55%, transparent 70%)
-}
-
-.FortsSplat b {
-  animation: FortsSplatLabel .8s ease-out forwards;
-  background: #8fe3ff;
-  border: 2px solid #12202e;
-  bottom: 3.5rem;
-  color: #12202e;
-  font-size: .8125rem;
-  font-weight: 900;
-  left: 0;
-  letter-spacing: .06em;
-  padding: .0625rem .375rem;
-  position: absolute;
-  text-shadow: none;
-  text-transform: uppercase;
-  translate: -50% 0;
+.ShootingResults .ShootingResultsPodium .ShootingPodiumCard .ShootingPodiumName {
+  font-size: 1.05rem;
+  max-width: 100%;
+  overflow-x: hidden;
+  text-overflow: ellipsis;
   white-space: nowrap
 }
 
-@keyframes FortsSplatRay {
-  0% {
-    opacity: 1;
-    transform: translateY(-.25rem) scaleY(.3)
+.ShootingResults .ShootingResultsPodium .ShootingPodiumCard.Team .ShootingPodiumName {
+  color: var(--team)
+}
+
+.ShootingResults .ShootingResultsPodium .ShootingPodiumCard .ShootingPodiumStats {
+  color: #cfcfcf;
+  font-size: .85rem
+}
+
+.ShootingResults .ShootingResultsYou {
+  display: flex;
+  gap: .4rem
+}
+
+.ShootingResults .ShootingResultsYou .MatchStat {
+  background: rgba(38, 52, 93, .85);
+  min-width: 6.5rem;
+  padding: .4rem .6rem
+}
+
+.ShootingResults .ShootingResultsYou .MatchStat b {
+  font-size: 1.4rem
+}
+
+.ShootingResults .ShootingResultsNext {
+  align-items: center;
+  color: #cfcfcf;
+  display: flex;
+  font-size: 1rem;
+  gap: .6rem
+}
+
+.ShootingResults .ShootingResultsNext .ShootingResultsBar {
+  background: #1a1f2e;
+  height: .4rem;
+  position: relative;
+  width: 10rem
+}
+
+.ShootingResults .ShootingResultsNext .ShootingResultsBar i {
+  animation: ShootingResultsDrain var(--lobbyMs) linear calc(var(--lobbyElapsedMs)*-1) both;
+  background: #f2f2f2;
+  inset: 0;
+  position: absolute;
+  transform-origin: left
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .ShootingResults {
+    gap: .6rem
   }
 
-  55% {
-    opacity: 1;
-    transform: translateY(-1rem) scaleY(1)
+  .ShootingResults .ShootingResultsPodium {
+    margin-top: .6rem
   }
 
-  to {
-    opacity: 0;
-    transform: translateY(-1.75rem) scaleY(.4)
+  .ShootingResults .ShootingResultsPodium .ShootingPodiumCard {
+    padding: .5rem .4rem .4rem
+  }
+
+  .ShootingResults .ShootingResultsPodium .ShootingPodiumCard .ShootingPodiumHead {
+    font-size: 1.8rem
+  }
+
+  .ShootingResults .ShootingResultsPodium .ShootingPodiumCard.Place1 .ShootingPodiumHead {
+    font-size: 2.2rem
   }
 }
 
-@keyframes FortsSplatPuff {
+@keyframes ShootingResultsDrain {
   0% {
-    opacity: 1;
-    scale: .3
+    transform: scaleX(1)
   }
 
   to {
-    opacity: 0;
-    scale: 1.4
-  }
-}
-
-@keyframes FortsSplatLabel {
-  0% {
-    opacity: 0;
-    scale: .6
-  }
-
-  20% {
-    opacity: 1;
-    scale: 1.1
-  }
-
-  75% {
-    opacity: 1
-  }
-
-  to {
-    opacity: 0;
-    translate: -50% -.75rem
+    transform: scaleX(0)
   }
 }

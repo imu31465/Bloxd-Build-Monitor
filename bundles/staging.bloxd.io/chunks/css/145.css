@@ -489,14 +489,52 @@
   font-weight: 900
 }
 
-.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits ul {
+.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroups {
+  grid-gap: .6rem 1.2rem;
+  display: grid;
+  gap: .6rem 1.2rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr))
+}
+
+.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroup {
+  display: flex;
+  flex-direction: column;
+  gap: .2rem;
+  min-width: 0
+}
+
+.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroup ul {
   grid-gap: .4rem 1.2rem;
   display: grid;
   gap: .4rem 1.2rem;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   list-style: none;
   margin: 0;
   padding: 0
+}
+
+.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroup.HyperRankGameBenefitGroupWide {
+  border-top: .1rem solid hsla(0, 0%, 95%, .1);
+  grid-column: 1/-1;
+  padding-top: .4rem
+}
+
+.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroup.HyperRankGameBenefitGroupWide ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr))
+}
+
+.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroupTitle {
+  font-size: 1.15rem;
+  font-weight: 900;
+  margin: 0;
+  padding: 0 .3rem
+}
+
+.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroupTitle small {
+  color: #cfcfcf;
+  font-size: 1rem;
+  font-weight: 800;
+  margin-left: .5em
 }
 
 .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefit {
@@ -534,7 +572,8 @@
 .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitText small {
   color: #cfcfcf;
   font-size: 1.05rem;
-  font-weight: 800
+  font-weight: 800;
+  white-space: normal
 }
 
 .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitFree {
@@ -578,8 +617,14 @@
   }
 }
 
-.StorePortrait .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits ul {
+.StorePortrait .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroup.HyperRankGameBenefitGroupWide ul,
+.StorePortrait .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroups {
   grid-template-columns: minmax(0, 1fr)
+}
+
+.StorePortrait .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroup+.HyperRankGameBenefitGroup {
+  border-top: .1rem solid hsla(0, 0%, 95%, .1);
+  padding-top: .4rem
 }
 
 .StorePortrait .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankPerkIcon {

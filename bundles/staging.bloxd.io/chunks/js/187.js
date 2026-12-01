@@ -1,74 +1,74 @@
 export const id = 187;
 export const ids = [187];
 export const modules = {
-  41652: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Ee,
-      h: () => Ne
+  41420: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Kr,
+      e: () => Cr
     });
-    var Be = Pe(26);
-    let fe = !1;
+    var pr = tr(33);
+    let sr = !1;
 
-    function Ee() {
-      return fe
+    function Kr() {
+      return sr
     }
 
-    function Ne(ee) {
-      fe !== ee && (fe = ee, Be.i.cU("replayViewer|videoExportChanged"))
+    function Cr(rr) {
+      sr !== rr && (sr = rr, pr.l.qN("replayViewer|videoExportChanged"))
     }
   },
-  38830: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Ue,
-      i: () => Qe,
-      k: () => ge,
-      m: () => Fe,
-      q: () => Ze
+  38539: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Rr,
+      e: () => br,
+      g: () => Sr,
+      h: () => kr,
+      l: () => wr
     });
-    var Be = Pe(669),
-      fe = Pe(2047),
-      Ee = Pe(5949);
-    class Ne {
-      constructor(ee, Me) {
-        this.width = ee, this.TK = Me, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(ee * Me)
+    var pr = tr(677),
+      sr = tr(2017),
+      Kr = tr(6082);
+    class Cr {
+      constructor(rr, Lr) {
+        this.width = rr, this.Ky = Lr, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(rr * Lr)
       }
-      push(ee) {
-        let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const Pe = this.data,
-          Be = this.next * this.width;
-        for (let fe = 0; fe < this.width; fe++) Pe[Be + fe] = ee[Me + fe];
-        this.next = (this.next + 1) % this.TK, this.size = Math.min(this.size + 1, this.TK)
+      push(rr) {
+        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const tr = this.data,
+          pr = this.next * this.width;
+        for (let sr = 0; sr < this.width; sr++) tr[pr + sr] = rr[Lr + sr];
+        this.next = (this.next + 1) % this.Ky, this.size = Math.min(this.size + 1, this.Ky)
       }
       rows() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
-        const Pe = [],
-          Be = (this.next - this.size + this.TK) % this.TK;
-        for (let fe = 0; fe < this.size; fe++) {
-          const Ee = (Be + fe) % this.TK * this.width;
-          this.data[Ee + ee] >= Me && Pe.push(Array.from(this.data.subarray(Ee, Ee + this.width)))
+        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
+        const tr = [],
+          pr = (this.next - this.size + this.Ky) % this.Ky;
+        for (let sr = 0; sr < this.size; sr++) {
+          const Kr = (pr + sr) % this.Ky * this.width;
+          this.data[Kr + rr] >= Lr && tr.push(Array.from(this.data.subarray(Kr, Kr + this.width)))
         }
-        return Pe
+        return tr
       }
       lines() {
-        return this.rows().map((ee => ee.join(",")))
+        return this.rows().map((rr => rr.join(",")))
       }
     }
-    const Qe = 10,
-      Fe = {
+    const br = 10,
+      kr = {
         idle: 0,
-        hU: 1,
-        UW: 2,
-        iW: 3,
-        rO: 4
+        eN: 1,
+        JI: 2,
+        mI: 3,
+        Te: 4
       },
-      ge = {
+      Sr = {
         none: 0,
         skipped: 1,
         paced: 2,
         drawn: 3
       },
-      Ue = {
+      Rr = {
         lockGained: 1,
         lockLost: 2,
         lockError: 3,
@@ -82,91 +82,91 @@ export const modules = {
         stepsLost: 11,
         cameraSetsLost: 12
       },
-      Ke = 12e3,
-      ke = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit"],
-      ie = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
-      de = ["nowMs", "dtMs", "heading", "pitch", "kind"],
-      me = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
-      Oe = ["nowMs", "change", "count"];
+      Nr = 12e3,
+      yr = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit"],
+      qr = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
+      Br = ["nowMs", "dtMs", "heading", "pitch", "kind"],
+      ar = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
+      er = ["nowMs", "change", "count"];
 
-    function Re(ee) {
-      return "js" === ee ? Ue.jsClient : Ue.wasmClient
+    function Zr(rr) {
+      return "js" === rr ? Rr.jsClient : Rr.wasmClient
     }
-    class ue {
+    class vr {
       constructor() {
-        this.steps = new Ne(Qe, Ke), this.events = new Ne(ie.length, Ke), this.frames = new Ne(de.length, Ke), this.cameraSets = new Ne(Ee.g, 256), this.changes = new Ne(Oe.length, 256)
+        this.steps = new Cr(br, Nr), this.events = new Cr(qr.length, Nr), this.frames = new Cr(Br.length, Nr), this.cameraSets = new Cr(Kr.e, 256), this.changes = new Cr(er.length, 256)
       }
     }
-    const Ze = new class {
+    const wr = new class {
       constructor() {
-        this.rings = null, this.sample = new Float64Array(ie.length), this.startedClient = null, this.startedAtMs = 0
+        this.rings = null, this.sample = new Float64Array(qr.length), this.startedClient = null, this.startedAtMs = 0
       }
       get client() {
         return this.startedClient
       }
-      start(ee, Me) {
-        this.startedClient = ee, this.startedAtMs = performance.now(), null !== this.rings ? this.change(Re(ee)) : Me && this.allocate()
+      start(rr, Lr) {
+        this.startedClient = rr, this.startedAtMs = performance.now(), null !== this.rings ? this.change(Zr(rr)) : Lr && this.allocate()
       }
       lockGained() {
-        this.allocate(), this.change(Ue.lockGained)
+        this.allocate(), this.change(Rr.lockGained)
       }
       allocate() {
-        null === this.rings && (this.rings = new ue, null !== this.startedClient && this.changeAt(this.startedAtMs, Re(this.startedClient), 1))
+        null === this.rings && (this.rings = new vr, null !== this.startedClient && this.changeAt(this.startedAtMs, Zr(this.startedClient), 1))
       }
-      step(ee, Me) {
-        var Pe;
-        ee[Me + 6] !== Fe.rO && (null === (Pe = this.rings) || void 0 === Pe || Pe.steps.push(ee, Me))
+      step(rr, Lr) {
+        var tr;
+        rr[Lr + 6] !== kr.Te && (null === (tr = this.rings) || void 0 === tr || tr.steps.push(rr, Lr))
       }
-      cameraSet(ee, Me) {
-        var Pe;
-        null === (Pe = this.rings) || void 0 === Pe || Pe.cameraSets.push(ee, Me)
+      cameraSet(rr, Lr) {
+        var tr;
+        null === (tr = this.rings) || void 0 === tr || tr.cameraSets.push(rr, Lr)
       }
-      mouseMove(ee, Me) {
-        const Pe = this.rings;
-        if (null === Pe) return;
-        const Be = this.sample;
-        Be[0] = ee.timeStamp, Be[1] = performance.now(), Be[2] = ee.movementX, Be[3] = ee.movementY, Be[4] = Me ? 1 : 0, Pe.events.push(Be)
+      mouseMove(rr, Lr) {
+        const tr = this.rings;
+        if (null === tr) return;
+        const pr = this.sample;
+        pr[0] = rr.timeStamp, pr[1] = performance.now(), pr[2] = rr.movementX, pr[3] = rr.movementY, pr[4] = Lr ? 1 : 0, tr.events.push(pr)
       }
-      frame(ee, Me, Pe, Be) {
-        const fe = this.rings;
-        if (null === fe || Be === ge.none) return;
-        const Ee = this.sample;
-        Ee[0] = performance.now(), Ee[1] = ee, Ee[2] = Me, Ee[3] = Pe, Ee[4] = Be, fe.frames.push(Ee)
+      frame(rr, Lr, tr, pr) {
+        const sr = this.rings;
+        if (null === sr || pr === Sr.none) return;
+        const Kr = this.sample;
+        Kr[0] = performance.now(), Kr[1] = rr, Kr[2] = Lr, Kr[3] = tr, Kr[4] = pr, sr.frames.push(Kr)
       }
-      change(ee) {
-        let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.changeAt(performance.now(), ee, Me)
+      change(rr) {
+        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.changeAt(performance.now(), rr, Lr)
       }
-      changeAt(ee, Me, Pe) {
-        const Be = this.rings;
-        if (null === Be) return;
-        const fe = this.sample;
-        fe[0] = ee, fe[1] = Me, fe[2] = Pe, Be.changes.push(fe)
+      changeAt(rr, Lr, tr) {
+        const pr = this.rings;
+        if (null === pr) return;
+        const sr = this.sample;
+        sr[0] = rr, sr[1] = Lr, sr[2] = tr, pr.changes.push(sr)
       }
       dumpText() {
-        var ee, Me;
-        const Pe = this.rings;
-        return [`look records (${this.startedClient}): ${ke.join(",")}`, ...null !== (ee = null === Pe || void 0 === Pe ? void 0 : Pe.steps.lines()) && void 0 !== ee ? ee : [], `mousemove events: ${ie.join(",")}`, ...null !== (Me = null === Pe || void 0 === Pe ? void 0 : Pe.events.lines()) && void 0 !== Me ? Me : []].join("\n")
+        var rr, Lr;
+        const tr = this.rings;
+        return [`look records (${this.startedClient}): ${yr.join(",")}`, ...null !== (rr = null === tr || void 0 === tr ? void 0 : tr.steps.lines()) && void 0 !== rr ? rr : [], `mousemove events: ${qr.join(",")}`, ...null !== (Lr = null === tr || void 0 === tr ? void 0 : tr.events.lines()) && void 0 !== Lr ? Lr : []].join("\n")
       }
-      toJson(ee, Me) {
-        var Pe;
-        const fe = ee - 6e4,
-          Ee = this.rings,
-          Ne = function(ee, Me) {
-            var Pe;
-            let Be = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-            const Ee = null !== (Pe = null === ee || void 0 === ee ? void 0 : ee.rows(Be, fe)) && void 0 !== Pe ? Pe : [];
+      toJson(rr, Lr) {
+        var tr;
+        const sr = rr - 6e4,
+          Kr = this.rings,
+          Cr = function(rr, Lr) {
+            var tr;
+            let pr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+            const Kr = null !== (tr = null === rr || void 0 === rr ? void 0 : rr.rows(pr, sr)) && void 0 !== tr ? tr : [];
             return {
-              columns: Me,
-              fromMs: 0 === Ee.length ? null : Ee[0][Be],
-              rows: Ee
+              columns: Lr,
+              fromMs: 0 === Kr.length ? null : Kr[0][pr],
+              rows: Kr
             }
           };
         return {
-          version: Be.d,
-          client: null !== (Pe = this.startedClient) && void 0 !== Pe ? Pe : "not started",
+          version: pr.c,
+          client: null !== (tr = this.startedClient) && void 0 !== tr ? tr : "not started",
           savedAt: (new Date).toISOString(),
-          savedAtMs: ee,
+          savedAtMs: rr,
           keptMs: 6e4,
           page: window.location.href,
           userAgent: navigator.userAgent,
@@ -175,235 +175,235 @@ export const modules = {
             width: window.screen.width,
             height: window.screen.height
           },
-          ER: null !== document.pointerLockElement,
+          aZ: null !== document.pointerLockElement,
           visibility: document.visibilityState,
-          ...Me,
-          outcomes: Fe,
-          frameKinds: ge,
-          changes: Ue,
-          lookSteps: Ne(null === Ee || void 0 === Ee ? void 0 : Ee.steps, ke),
-          mouseMoves: Ne(null === Ee || void 0 === Ee ? void 0 : Ee.events, ie, 1),
-          frames: Ne(null === Ee || void 0 === Ee ? void 0 : Ee.frames, de),
-          cameraSets: Ne(null === Ee || void 0 === Ee ? void 0 : Ee.cameraSets, me),
-          pageChanges: Ne(null === Ee || void 0 === Ee ? void 0 : Ee.changes, Oe)
+          ...Lr,
+          outcomes: kr,
+          frameKinds: Sr,
+          changes: Rr,
+          lookSteps: Cr(null === Kr || void 0 === Kr ? void 0 : Kr.steps, yr),
+          mouseMoves: Cr(null === Kr || void 0 === Kr ? void 0 : Kr.events, qr, 1),
+          frames: Cr(null === Kr || void 0 === Kr ? void 0 : Kr.frames, Br),
+          cameraSets: Cr(null === Kr || void 0 === Kr ? void 0 : Kr.cameraSets, ar),
+          pageChanges: Cr(null === Kr || void 0 === Kr ? void 0 : Kr.changes, er)
         }
       }
-      save(ee) {
-        const Me = JSON.stringify(this.toJson(performance.now(), ee));
-        (0, fe.d)(new Blob([Me], {
+      save(rr) {
+        const Lr = JSON.stringify(this.toJson(performance.now(), rr));
+        (0, sr.b)(new Blob([Lr], {
           type: "application/json"
         }), `bloxd-mouse-look-${(new Date).toISOString().replace(/[:.]/g,"-")}.json`)
       }
     }
   },
-  38826: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      LOOK_DEBUG_HEADER: () => Ue,
-      endLookDebugTake: () => Re,
-      noteLookDroppedCopy: () => ue,
-      saveLookCapture: () => Ze,
-      startLookDebug: () => Oe
+  38535: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      LOOK_DEBUG_HEADER: () => Rr,
+      endLookDebugTake: () => Zr,
+      noteLookDroppedCopy: () => vr,
+      saveLookCapture: () => wr,
+      startLookDebug: () => er
     });
-    var Be = Pe(5949),
-      fe = Pe(4115),
-      Ee = Pe(2239);
-    const Ne = new Map(Object.entries(Be.k).map((ee => {
-      let [Me, Pe] = ee;
-      return [Pe, Me]
+    var pr = tr(6082),
+      sr = tr(4217),
+      Kr = tr(2203);
+    const Cr = new Map(Object.entries(pr.j).map((rr => {
+      let [Lr, tr] = rr;
+      return [tr, Lr]
     })));
 
-    function Qe(ee) {
-      return (0, Ee.F)(ee).toFixed(1)
+    function br(rr) {
+      return (0, Kr.B)(rr).toFixed(1)
     }
 
-    function Fe(ee, Me) {
-      return `camera set by ${Ne.get(ee[Me+1])}: heading ${`${Qe(ee[Me+2])} -> ${Qe(ee[Me+4])}`} deg, pitch ${`${Qe(ee[Me+3])} -> ${Qe(ee[Me+5])}`} deg, at ${ee[Me].toFixed(1)} ms`
+    function kr(rr, Lr) {
+      return `camera set by ${Cr.get(rr[Lr+1])}: heading ${`${br(rr[Lr+2])} -> ${br(rr[Lr+4])}`} deg, pitch ${`${br(rr[Lr+3])} -> ${br(rr[Lr+5])}`} deg, at ${rr[Lr].toFixed(1)} ms`
     }
-    var ge = Pe(38830);
-    const Ue = 2;
+    var Sr = tr(38539);
+    const Rr = 2;
 
-    function Ke(ee) {
-      return Number.isFinite(ee) ? String(Math.round(10 * ee) / 10) : String(ee)
+    function Nr(rr) {
+      return Number.isFinite(rr) ? String(Math.round(10 * rr) / 10) : String(rr)
     }
 
-    function ke(ee) {
-      return Number.isFinite(ee) ? ee.toFixed(1) : String(ee)
+    function yr(rr) {
+      return Number.isFinite(rr) ? rr.toFixed(1) : String(rr)
     }
-    class ie {
+    class qr {
       constructor() {
-        this.frames = 0, this.looked = 0, this.idle = 0, this.UW = 0, this.pastLimit = 0, this.lockSkips = 0, this.rO = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
+        this.frames = 0, this.looked = 0, this.idle = 0, this.JI = 0, this.pastLimit = 0, this.lockSkips = 0, this.Te = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
       }
       moved() {
-        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.UW > 0 || this.dropped > 0 || this.cameraSets > 0
+        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.JI > 0 || this.dropped > 0 || this.cameraSets > 0
       }
       hasEvent() {
-        return this.UW > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
+        return this.JI > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
       }
     }
-    class de {
+    class Br {
       constructor() {
-        var ee = this;
-        this.topicOn = (0, fe.o)("look"), this.remote = (0, fe.s)(), this.tally = new ie, this.takes = null, this.started = !1, this.record = function(Me) {
-          let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-          if (ge.q.step(Me, Pe), !ee.topicOn) return;
-          const Be = Me[Pe],
-            fe = Me[Pe + 1],
-            Ee = Me[Pe + 2],
-            Ne = Me[Pe + 3],
-            Qe = Me[Pe + 4],
-            Fe = Me[Pe + 5],
-            Ue = Me[Pe + 6],
-            ie = Me[Pe + 7],
-            de = Me[Pe + 8],
-            me = Me[Pe + 9],
-            Oe = ee.tally;
-          switch (Oe.frames++, Ue) {
-            case ge.m.idle:
-              return void Oe.idle++;
-            case ge.m.rO:
-              return void Oe.rO++;
-            case ge.m.iW:
-              return Oe.lockSkips++, void(0 === Ee && 0 === Ne || ee.outlier(`lock skip dropped raw (${Ke(Ee)}, ${Ke(Ne)}) at ${ke(Be)} ms`))
+        var rr = this;
+        this.topicOn = (0, sr.t)("look"), this.remote = (0, sr.u)(), this.tally = new qr, this.takes = null, this.started = !1, this.record = function(Lr) {
+          let tr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+          if (Sr.l.step(Lr, tr), !rr.topicOn) return;
+          const pr = Lr[tr],
+            sr = Lr[tr + 1],
+            Kr = Lr[tr + 2],
+            Cr = Lr[tr + 3],
+            br = Lr[tr + 4],
+            kr = Lr[tr + 5],
+            Rr = Lr[tr + 6],
+            qr = Lr[tr + 7],
+            Br = Lr[tr + 8],
+            ar = Lr[tr + 9],
+            er = rr.tally;
+          switch (er.frames++, Rr) {
+            case Sr.h.idle:
+              return void er.idle++;
+            case Sr.h.Te:
+              return void er.Te++;
+            case Sr.h.mI:
+              return er.lockSkips++, void(0 === Kr && 0 === Cr || rr.outlier(`lock skip dropped raw (${Nr(Kr)}, ${Nr(Cr)}) at ${yr(pr)} ms`))
           }
-          Oe.looked++, Number.isFinite(fe) && (Oe.dtMin = Math.min(Oe.dtMin, fe), Oe.dtMax = Math.max(Oe.dtMax, fe), Oe.dtSum += fe, fe > 0 && (Oe.peakRate = Math.max(Oe.peakRate, Math.hypot(Qe, Fe) / fe))), Oe.raw[0] += Ee, Oe.raw[1] += Ne, Oe.turned[0] += Qe, Oe.turned[1] += Fe;
-          const Re = Math.abs(Ee) > me || Math.abs(Ne) > me,
-            ue = `raw (${Ke(Ee)}, ${Ke(Ne)}) over ${ke(fe)} ms, limit ${Ke(me)}, filter v (${ie.toFixed(3)}, ${de.toFixed(3)}) px/ms, at ${ke(Be)} ms`;
-          Ue === ge.m.UW ? (Oe.UW++, ee.outlier(`spike put right: ${ue} -> turned (${Ke(Qe)}, ${Ke(Fe)})`)) : Re ? (Oe.pastLimit++, ee.outlier(`kept past limit: ${ue}`)) : fe > 50 && (Oe.longFrames++, ee.remote || ee.outlier(`long frame: ${ue}, turned in full`))
-        }, this.onMouseMove = ee => {
-          const Me = null !== document.pointerLockElement;
-          if (ge.q.mouseMove(ee, Me), !this.topicOn) return;
-          const Pe = this.tally,
+          er.looked++, Number.isFinite(sr) && (er.dtMin = Math.min(er.dtMin, sr), er.dtMax = Math.max(er.dtMax, sr), er.dtSum += sr, sr > 0 && (er.peakRate = Math.max(er.peakRate, Math.hypot(br, kr) / sr))), er.raw[0] += Kr, er.raw[1] += Cr, er.turned[0] += br, er.turned[1] += kr;
+          const Zr = Math.abs(Kr) > ar || Math.abs(Cr) > ar,
+            vr = `raw (${Nr(Kr)}, ${Nr(Cr)}) over ${yr(sr)} ms, limit ${Nr(ar)}, filter v (${qr.toFixed(3)}, ${Br.toFixed(3)}) px/ms, at ${yr(pr)} ms`;
+          Rr === Sr.h.JI ? (er.JI++, rr.outlier(`spike put right: ${vr} -> turned (${Nr(br)}, ${Nr(kr)})`)) : Zr ? (er.pastLimit++, rr.outlier(`kept past limit: ${vr}`)) : sr > 50 && (er.longFrames++, rr.remote || rr.outlier(`long frame: ${vr}, turned in full`))
+        }, this.onMouseMove = rr => {
+          const Lr = null !== document.pointerLockElement;
+          if (Sr.l.mouseMove(rr, Lr), !this.topicOn) return;
+          const tr = this.tally,
             {
-              movementX: Be,
-              movementY: fe
-            } = ee;
-          Pe.events++;
-          const Ee = Math.max(Math.abs(Be), Math.abs(fe));
-          Pe.eventMax = Math.max(Pe.eventMax, Ee), Ee >= 200 && (Pe.bigEvents++, this.eventOutlier(`big mousemove (${Be}, ${fe}) at ${ke(ee.timeStamp)} ms, lock ${Me?"Gg":"free"}`))
+              movementX: pr,
+              movementY: sr
+            } = rr;
+          tr.events++;
+          const Kr = Math.max(Math.abs(pr), Math.abs(sr));
+          tr.eventMax = Math.max(tr.eventMax, Kr), Kr >= 200 && (tr.bigEvents++, this.eventOutlier(`big mousemove (${pr}, ${sr}) at ${yr(rr.timeStamp)} ms, lock ${Lr?"QS":"free"}`))
         }, this.onLockChange = () => {
-          const ee = document.pointerLockElement;
-          ee ? ge.q.lockGained() : ge.q.change(ge.e.lockLost), this.topicOn && (0, fe.j)("look", `pointer lock ${ee?`gained (${ee.tagName.toLowerCase()})`:"lost"} at ${ke(performance.now())} ms`)
+          const rr = document.pointerLockElement;
+          rr ? Sr.l.lockGained() : Sr.l.change(Sr.d.lockLost), this.topicOn && (0, sr.o)("look", `pointer lock ${rr?`gained (${rr.tagName.toLowerCase()})`:"lost"} at ${yr(performance.now())} ms`)
         }, this.onLockError = () => {
-          ge.q.change(ge.e.lockError), this.topicOn && (0, fe.j)("look", `pointer lock request failed at ${ke(performance.now())} ms`)
+          Sr.l.change(Sr.d.lockError), this.topicOn && (0, sr.o)("look", `pointer lock request failed at ${yr(performance.now())} ms`)
         }, this.onVisibility = () => {
-          ge.q.change("hidden" === document.visibilityState ? ge.e.hidden : ge.e.visible), this.topicOn && (0, fe.j)("look", `page ${document.visibilityState} at ${ke(performance.now())} ms`)
+          Sr.l.change("hidden" === document.visibilityState ? Sr.d.hidden : Sr.d.visible), this.topicOn && (0, sr.o)("look", `page ${document.visibilityState} at ${yr(performance.now())} ms`)
         }, this.onFocus = () => {
-          ge.q.change(ge.e.focus)
+          Sr.l.change(Sr.d.focus)
         }, this.onBlur = () => {
-          ge.q.change(ge.e.blur)
+          Sr.l.change(Sr.d.blur)
         }, this.flush = () => {
           if (this.takeRecords(), !this.topicOn) return;
-          const ee = this.tally;
-          if (this.tally = new ie, !ee.moved() || this.remote && !ee.hasEvent()) return;
-          const Me = ee.looked > 0 ? ee.dtSum / ee.looked : NaN,
-            Pe = [`${ee.frames} frames (${ee.looked} looked, ${ee.idle} idle${"wasm"===ge.q.client?`, ${ee.rO} carried`:""})`, `dt avg ${ke(Me)} min ${ke(ee.dtMin)} max ${ke(ee.dtMax)}, ${ee.longFrames} long`, `${ee.events} mousemoves (max ${Ke(ee.eventMax)} px, ${ee.bigEvents} big)`, `raw (${Ke(ee.raw[0])}, ${Ke(ee.raw[1])}) turned (${Ke(ee.turned[0])}, ${Ke(ee.turned[1])})`, `peak ${ee.peakRate.toFixed(2)} px/ms`, `put right ${ee.UW}, past limit ${ee.pastLimit}, lock skips ${ee.lockSkips}`, "lock " + (document.pointerLockElement ? "Gg" : "free")];
-          ee.dropped > 0 && Pe.push(`${ee.dropped} doubled spike copies dropped`), ee.cameraSets > 0 && Pe.push(`${ee.cameraSets} camera sets`), ee.cameraSetsLost > 0 && Pe.push(`${ee.cameraSetsLost} camera set records lost`), ee.lost > 0 && Pe.push(`${ee.lost} records lost`), ee.suppressed > 0 && Pe.push(`${ee.suppressed} outlier lines not shown`), (0, fe.j)("look", `1s: ${Pe.join("; ")}`)
+          const rr = this.tally;
+          if (this.tally = new qr, !rr.moved() || this.remote && !rr.hasEvent()) return;
+          const Lr = rr.looked > 0 ? rr.dtSum / rr.looked : NaN,
+            tr = [`${rr.frames} frames (${rr.looked} looked, ${rr.idle} idle${"wasm"===Sr.l.client?`, ${rr.Te} carried`:""})`, `dt avg ${yr(Lr)} min ${yr(rr.dtMin)} max ${yr(rr.dtMax)}, ${rr.longFrames} long`, `${rr.events} mousemoves (max ${Nr(rr.eventMax)} px, ${rr.bigEvents} big)`, `raw (${Nr(rr.raw[0])}, ${Nr(rr.raw[1])}) turned (${Nr(rr.turned[0])}, ${Nr(rr.turned[1])})`, `peak ${rr.peakRate.toFixed(2)} px/ms`, `put right ${rr.JI}, past limit ${rr.pastLimit}, lock skips ${rr.lockSkips}`, "lock " + (document.pointerLockElement ? "QS" : "free")];
+          rr.dropped > 0 && tr.push(`${rr.dropped} doubled spike copies dropped`), rr.cameraSets > 0 && tr.push(`${rr.cameraSets} camera sets`), rr.cameraSetsLost > 0 && tr.push(`${rr.cameraSetsLost} camera set records lost`), rr.lost > 0 && tr.push(`${rr.lost} records lost`), rr.suppressed > 0 && tr.push(`${rr.suppressed} outlier lines not shown`), (0, sr.o)("look", `1s: ${tr.join("; ")}`)
         }
       }
-      start(ee, Me) {
-        if (ge.q.start(ee, null !== document.pointerLockElement), this.takes = Me, this.topicOn) {
+      start(rr, Lr) {
+        if (Sr.l.start(rr, null !== document.pointerLockElement), this.takes = Lr, this.topicOn) {
           const {
-            screen: Me
+            screen: Lr
           } = window;
-          (0, fe.j)("look", `start: ${ee} client, dpr ${window.devicePixelRatio}, screen ${Me.width}x${Me.height}, pointer lock ${document.pointerLockElement?"Gg":"free"}`)
+          (0, sr.o)("look", `start: ${rr} client, dpr ${window.devicePixelRatio}, screen ${Lr.width}x${Lr.height}, pointer lock ${document.pointerLockElement?"QS":"free"}`)
         }
         this.started || (this.started = !0, window.addEventListener("mousemove", this.onMouseMove, {
           capture: !0,
           passive: !0
-        }), window.addEventListener("focus", this.onFocus), window.addEventListener("blur", this.onBlur), document.addEventListener("pointerlockchange", this.onLockChange), document.addEventListener("pointerlockerror", this.onLockError), document.addEventListener("visibilitychange", this.onVisibility), setInterval(this.flush, 1e3), this.topicOn && !this.remote && (0, fe.g)("look", (() => ge.q.dumpText())))
+        }), window.addEventListener("focus", this.onFocus), window.addEventListener("blur", this.onBlur), document.addEventListener("pointerlockchange", this.onLockChange), document.addEventListener("pointerlockerror", this.onLockError), document.addEventListener("visibilitychange", this.onVisibility), setInterval(this.flush, 1e3), this.topicOn && !this.remote && (0, sr.l)("look", (() => Sr.l.dumpText())))
       }
-      outlier(ee) {
-        const Me = this.tally;
-        Me.outliers >= 20 ? Me.suppressed++ : (Me.outliers++, (0, fe.j)("look", ee))
+      outlier(rr) {
+        const Lr = this.tally;
+        Lr.outliers >= 20 ? Lr.suppressed++ : (Lr.outliers++, (0, sr.o)("look", rr))
       }
-      eventOutlier(ee) {
-        const Me = this.tally;
-        Me.eventLines >= 10 ? Me.suppressed++ : (Me.eventLines++, (0, fe.j)("look", ee))
+      eventOutlier(rr) {
+        const Lr = this.tally;
+        Lr.eventLines >= 10 ? Lr.suppressed++ : (Lr.eventLines++, (0, sr.o)("look", rr))
       }
       takeRecords() {
         if (null === this.takes) return;
-        const ee = this.takes.look();
-        if (ee.length >= Ue) {
-          this.counted(ge.e.stepsLost, ee[0]), this.counted(ge.e.droppedCopies, ee[1]);
-          for (let Me = Ue; Me + ge.i <= ee.length; Me += ge.i) this.record(ee, Me)
+        const rr = this.takes.look();
+        if (rr.length >= Rr) {
+          this.counted(Sr.d.stepsLost, rr[0]), this.counted(Sr.d.droppedCopies, rr[1]);
+          for (let Lr = Rr; Lr + Sr.e <= rr.length; Lr += Sr.e) this.record(rr, Lr)
         }
-        const Me = this.takes.cameraSets();
-        if (Me.length >= Be.c) {
-          this.counted(ge.e.cameraSetsLost, Me[0]);
-          for (let ee = Be.c; ee + Be.g <= Me.length; ee += Be.g) ge.q.cameraSet(Me, ee), this.topicOn && (this.tally.cameraSets++, this.outlier(Fe(Me, ee)))
+        const Lr = this.takes.cameraSets();
+        if (Lr.length >= pr.b) {
+          this.counted(Sr.d.cameraSetsLost, Lr[0]);
+          for (let rr = pr.b; rr + pr.e <= Lr.length; rr += pr.e) Sr.l.cameraSet(Lr, rr), this.topicOn && (this.tally.cameraSets++, this.outlier(kr(Lr, rr)))
         }
       }
       droppedCopy() {
-        this.counted(ge.e.droppedCopies, 1)
+        this.counted(Sr.d.droppedCopies, 1)
       }
-      counted(ee, Me) {
-        if (0 === Me) return;
-        if (ge.q.change(ee, Me), !this.topicOn) return;
-        const Pe = this.tally;
-        ee === ge.e.droppedCopies ? Pe.dropped += Me : ee === ge.e.stepsLost ? Pe.lost += Me : Pe.cameraSetsLost += Me
+      counted(rr, Lr) {
+        if (0 === Lr) return;
+        if (Sr.l.change(rr, Lr), !this.topicOn) return;
+        const tr = this.tally;
+        rr === Sr.d.droppedCopies ? tr.dropped += Lr : rr === Sr.d.stepsLost ? tr.lost += Lr : tr.cameraSetsLost += Lr
       }
       endTake() {
         this.takeRecords(), this.takes = null
       }
     }
-    let me = null;
+    let ar = null;
 
-    function Oe(ee) {
-      let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      return me ??= new de, me.start(ee, Me), me.record
+    function er(rr) {
+      let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      return ar ??= new Br, ar.start(rr, Lr), ar.record
     }
 
-    function Re() {
-      var ee;
-      null === (ee = me) || void 0 === ee || ee.endTake()
+    function Zr() {
+      var rr;
+      null === (rr = ar) || void 0 === rr || rr.endTake()
     }
 
-    function ue() {
-      var ee;
-      null === (ee = me) || void 0 === ee || ee.droppedCopy()
+    function vr() {
+      var rr;
+      null === (rr = ar) || void 0 === rr || rr.droppedCopy()
     }
-    async function Ze(ee) {
-      var Me;
-      null === (Me = me) || void 0 === Me || Me.takeRecords();
+    async function wr(rr) {
+      var Lr;
+      null === (Lr = ar) || void 0 === Lr || Lr.takeRecords();
       const {
-        clientHintsRead: Be,
-        debugDeviceLines: fe
-      } = await Pe.e(37).then((() => Pe(35959)));
-      await Be, ge.q.save({
-        ...ee,
-        device: fe()
+        clientHintsRead: pr,
+        debugDeviceLines: sr
+      } = await tr.e(37).then((() => tr(35800)));
+      await pr, Sr.l.save({
+        ...rr,
+        device: sr()
       })
     }
   },
-  41621: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Qe
+  41391: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => br
     });
-    var Be = Pe(26),
-      fe = Pe(1465),
-      Ee = Pe(2672);
-    const Ne = "Reconnecting";
-    class Qe {
-      constructor(ee) {
-        this.hooks = ee, this.graceMs = 0, this.sessionBased = !1, this.controller = void 0, this.frozen = !1, this.stopped = !1, this.listening = !1, this.ended = !1, this.retryNow = () => {
+    var pr = tr(33),
+      sr = tr(1429),
+      Kr = tr(2683);
+    const Cr = "Reconnecting";
+    class br {
+      constructor(rr) {
+        this.hooks = rr, this.graceMs = 0, this.sessionBased = !1, this.controller = void 0, this.frozen = !1, this.stopped = !1, this.listening = !1, this.ended = !1, this.retryNow = () => {
           "visible" === document.visibilityState && this.controller.retryNow()
-        }, this.onPageHide = ee => {
-          ee.persisted || this.leave()
-        }, this.controller = new Ee.f((Me => ee.reconnect(Me)), {
-          isSessionLive: () => !this.ended && ee.isLive(),
-          onPhaseChanged: ee => {
-            this.onPhaseChanged(ee)
+        }, this.onPageHide = rr => {
+          rr.persisted || this.leave()
+        }, this.controller = new Kr.i((Lr => rr.reconnect(Lr)), {
+          isSessionLive: () => !this.ended && rr.isLive(),
+          onPhaseChanged: rr => {
+            this.onPhaseChanged(rr)
           },
-          onReconnected: Me => {
-            ee.onReconnected(Me)
+          onReconnected: Lr => {
+            rr.onReconnected(Lr)
           },
-          onGaveUp: Me => {
-            !this.ended && ee.isLive() && ee.onGaveUp(this.sessionBased, Me)
+          onGaveUp: Lr => {
+            !this.ended && rr.isLive() && rr.onGaveUp(this.sessionBased, Lr)
           }
         })
       }
-      onInitialInfo(ee, Me) {
-        this.graceMs = ee, this.sessionBased = Me
+      onInitialInfo(rr, Lr) {
+        this.graceMs = rr, this.sessionBased = Lr
       }
       canHoldSeat() {
         return this.graceMs > 0 && !this.ended
@@ -411,8 +411,8 @@ export const modules = {
       isResuming() {
         return "connected" !== this.controller.phase
       }
-      onConnectionLost(ee) {
-        this.ended || this.controller.onConnectionLost(ee, this.graceMs)
+      onConnectionLost(rr) {
+        this.ended || this.controller.onConnectionLost(rr, this.graceMs)
       }
       onResuming() {
         this.ended || this.controller.onResuming()
@@ -421,42 +421,42 @@ export const modules = {
         this.controller.stop()
       }
       leave() {
-        const ee = this.isResuming() && !this.controller.awaitingResumeOnRoom,
-          Me = this.controller.heldToken;
-        this.end(), ee && "" !== Me && this.hooks.releaseSeat(Me)
+        const rr = this.isResuming() && !this.controller.awaitingResumeOnRoom,
+          Lr = this.controller.heldToken;
+        this.end(), rr && "" !== Lr && this.hooks.releaseSeat(Lr)
       }
       end() {
         this.ended = !0, this.controller.stop()
       }
-      onPhaseChanged(ee) {
-        const Me = (0, Ee.t)(ee);
-        Me !== this.stopped && (this.stopped = Me, this.hooks.freeze(Me));
-        const Pe = "frozen" === ee || "resuming" === ee && this.frozen;
-        Pe && !this.frozen ? (0, fe.y)(Ne, {
+      onPhaseChanged(rr) {
+        const Lr = (0, Kr.t)(rr);
+        Lr !== this.stopped && (this.stopped = Lr, this.hooks.freeze(Lr));
+        const tr = "frozen" === rr || "resuming" === rr && this.frozen;
+        tr && !this.frozen ? (0, sr.u)(Cr, {
           overridesPause: !0
-        }) : !Pe && this.frozen && (0, fe.v)(Ne), this.frozen = Pe, this.setListening("connected" !== ee), Be.i.cU(Ee.q, Pe ? "frozen" : ee)
+        }) : !tr && this.frozen && (0, sr.r)(Cr), this.frozen = tr, this.setListening("connected" !== rr), pr.l.qN(Kr.s, tr ? "frozen" : rr)
       }
-      setListening(ee) {
-        ee !== this.listening && (this.listening = ee, ee ? (window.addEventListener("online", this.retryNow), document.addEventListener("visibilitychange", this.retryNow), window.addEventListener("pagehide", this.onPageHide)) : (window.removeEventListener("online", this.retryNow), document.removeEventListener("visibilitychange", this.retryNow), window.removeEventListener("pagehide", this.onPageHide)))
+      setListening(rr) {
+        rr !== this.listening && (this.listening = rr, rr ? (window.addEventListener("online", this.retryNow), document.addEventListener("visibilitychange", this.retryNow), window.addEventListener("pagehide", this.onPageHide)) : (window.removeEventListener("online", this.retryNow), document.removeEventListener("visibilitychange", this.retryNow), window.removeEventListener("pagehide", this.onPageHide)))
       }
     }
   },
-  41629: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => fe
+  41398: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => sr
     });
-    var Be = Pe(40179);
-    class fe {
-      constructor(ee) {
-        let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.onSilent = ee, this.now = Me, this.lastHeardAt = void 0, this.resumedAt = void 0, this.lastCheckAt = void 0, this.wasVisible = "visible" === document.visibilityState, this.interval = void 0, this.check = () => {
-          var ee;
-          const Me = this.now(),
-            Pe = Me - this.lastCheckAt <= 2e3;
-          this.lastCheckAt = Me;
-          const fe = "visible" === document.visibilityState;
-          !fe || Pe && this.wasVisible || (this.resumedAt = Me), this.wasVisible = fe, fe && null !== (ee = Be.d.serverSilenceExcused) && void 0 !== ee && ee.call(Be.d) ? this.lastHeardAt = Me : fe && Me - this.lastHeardAt > 12e3 && Me - this.resumedAt > 2e3 && this.onSilent()
-        }, this.lastHeardAt = Me(), this.resumedAt = this.lastHeardAt, this.lastCheckAt = this.lastHeardAt, this.interval = setInterval(this.check, 1e3), document.addEventListener("visibilitychange", this.check), window.addEventListener("online", this.check)
+    var pr = tr(39917);
+    class sr {
+      constructor(rr) {
+        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.onSilent = rr, this.now = Lr, this.lastHeardAt = void 0, this.resumedAt = void 0, this.lastCheckAt = void 0, this.wasVisible = "visible" === document.visibilityState, this.interval = void 0, this.check = () => {
+          var rr;
+          const Lr = this.now(),
+            tr = Lr - this.lastCheckAt <= 2e3;
+          this.lastCheckAt = Lr;
+          const sr = "visible" === document.visibilityState;
+          !sr || tr && this.wasVisible || (this.resumedAt = Lr), this.wasVisible = sr, sr && null !== (rr = pr.c.serverSilenceExcused) && void 0 !== rr && rr.call(pr.c) ? this.lastHeardAt = Lr : sr && Lr - this.lastHeardAt > 12e3 && Lr - this.resumedAt > 2e3 && this.onSilent()
+        }, this.lastHeardAt = Lr(), this.resumedAt = this.lastHeardAt, this.lastCheckAt = this.lastHeardAt, this.interval = setInterval(this.check, 1e3), document.addEventListener("visibilitychange", this.check), window.addEventListener("online", this.check)
       }
       heard() {
         this.lastHeardAt = this.now()
@@ -466,327 +466,327 @@ export const modules = {
       }
     }
   },
-  41639: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => ke,
-      f: () => ie
+  41407: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => yr,
+      c: () => qr
     });
-    var Be = Pe(1995),
-      fe = Pe(219),
-      Ee = Pe(1962),
-      Ne = Pe(2117),
-      Qe = Pe(1363),
-      Fe = Pe(151),
-      ge = Pe(1276);
-    async function Ue(ee, Me) {
+    var pr = tr(1968),
+      sr = tr(192),
+      Kr = tr(1928),
+      Cr = tr(2092),
+      br = tr(1330),
+      kr = tr(144),
+      Sr = tr(1244);
+    async function Rr(rr, Lr) {
       const {
-        "3PSIDMCPP": Pe
-      } = await (0, ge.postJsonWithMetricsCookiesAndJsonResponse)(`${Qe.clientSideServerUrls.indexUrl}/index/app-attestation`, Me, {
+        "3PSIDMCPP": tr
+      } = await (0, Sr.postJsonWithMetricsCookiesAndJsonResponse)(`${br.clientSideServerUrls.indexUrl}/index/app-attestation`, Lr, {
         retries: 0
-      }, ee.getMetricsCookies());
-      ee.setAppAttestedAuthJwt(Pe)
+      }, rr.getMetricsCookies());
+      rr.setAppAttestedAuthJwt(tr)
     }
-    async function Ke(ee) {
-      if ("mobileAndroid" === Fe.siteUsed && await async function(ee) {
+    async function Nr(rr) {
+      if ("mobileAndroid" === kr.siteUsed && await async function(rr) {
           try {
-            return await Ue(ee, {
-              trafficCode: await ee.getTrafficCode()
+            return await Rr(rr, {
+              trafficCode: await rr.getTrafficCode()
             }), !0
-          } catch (Me) {
-            return console.log("The traffic code didn't attest the app; asking it for a token:", Me), !1
+          } catch (Lr) {
+            return console.log("The traffic code didn't attest the app; asking it for a token:", Lr), !1
           }
-        }(ee)) return !0;
+        }(rr)) return !0;
       try {
         const {
-          token: Me
-        } = await (0, Ne.c)();
-        return await Ue(ee, {
-          appCheckToken: Me
+          token: Lr
+        } = await (0, Cr.d)();
+        return await Rr(rr, {
+          appCheckToken: Lr
         }), !0
-      } catch (Me) {
-        return Me instanceof Be.c && "failed" === Me.code ? (console.warn("The app couldn't get an App Check token:", Me), ee.markAppAttestationTried()) : console.error("Failed to attest the app:", Me), !1
+      } catch (Lr) {
+        return Lr instanceof pr.b && "failed" === Lr.code ? (console.warn("The app couldn't get an App Check token:", Lr), rr.markAppAttestationTried()) : console.error("Failed to attest the app:", Lr), !1
       }
     }
-    async function ke(ee, Me) {
-      return function(ee) {
-        return "object" === typeof ee && null !== ee && ee.code === fe.c.VpnIp.code
-      }(Me) && function(ee) {
-        return Ee.e.supports("appCheck") && ee.isLoggedIn() && !ee.hasTriedAppAttestation()
-      }(ee) && await Ke(ee)
+    async function yr(rr, Lr) {
+      return function(rr) {
+        return "object" === typeof rr && null !== rr && rr.code === sr.e.VpnIp.code
+      }(Lr) && function(rr) {
+        return Kr.b.supports("appCheck") && rr.isLoggedIn() && !rr.hasTriedAppAttestation()
+      }(rr) && await Nr(rr)
     }
-    async function ie(ee, Me) {
+    async function qr(rr, Lr) {
       try {
-        return await Me()
-      } catch (Pe) {
-        if (!await ke(ee, Pe)) throw Pe
+        return await Lr()
+      } catch (tr) {
+        if (!await yr(rr, tr)) throw tr
       }
-      return Me()
+      return Lr()
     }
   },
-  41635: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => ke,
-      c: () => Ue
+  41405: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => yr,
+      f: () => Rr
     });
-    var Be = Pe(219),
-      fe = Pe(2150),
-      Ee = Pe(1378),
-      Ne = Pe(10404);
-    const Qe = [250, 500, 1e3, 2e3, 1250],
-      Fe = 406;
+    var pr = tr(192),
+      sr = tr(2114),
+      Kr = tr(1344),
+      Cr = tr(10360);
+    const br = [250, 500, 1e3, 2e3, 1250],
+      kr = 406;
 
-    function ge(ee) {
-      if ("object" !== typeof ee || null === ee) return !1;
+    function Sr(rr) {
+      if ("object" !== typeof rr || null === rr) return !1;
       const {
-        code: Me,
-        message: Pe
-      } = ee, fe = Be.c.duplicateLobbyNameError;
-      return (Me === fe.code || Me === Fe) && (Pe === fe.text || Pe === fe.text + Be.l)
+        code: Lr,
+        message: tr
+      } = rr, sr = pr.e.duplicateLobbyNameError;
+      return (Lr === sr.code || Lr === kr) && (tr === sr.text || tr === sr.text + pr.q)
     }
-    async function Ue(ee, Me) {
-      let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : fe.b;
-      for (let fe = 0;; fe++) {
-        let Ne;
-        (0, Ee.u)(Me);
+    async function Rr(rr, Lr) {
+      let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : sr.c;
+      for (let sr = 0;; sr++) {
+        let Cr;
+        (0, Kr.s)(Lr);
         try {
-          return await ee()
-        } catch (Be) {
-          if (Ne = Qe[fe], void 0 === Ne || !ge(Be)) throw Be
+          return await rr()
+        } catch (pr) {
+          if (Cr = br[sr], void 0 === Cr || !Sr(pr)) throw pr
         }
-        await Pe(Ne, Me)
+        await tr(Cr, Lr)
       }
     }
-    const Ke = new Set([Be.c.duplicateLobbyNameError.code, Be.c.lobbyCantBeCreated.code, Be.c.roomDisposedEarlyError.code, Be.c.roomDisposedLateError.code, Be.c.serverRoomLimitReached.code]);
+    const Nr = new Set([pr.e.duplicateLobbyNameError.code, pr.e.lobbyCantBeCreated.code, pr.e.roomDisposedEarlyError.code, pr.e.roomDisposedLateError.code, pr.e.serverRoomLimitReached.code]);
 
-    function ke(ee) {
-      if (ge(ee)) return !0;
-      const Me = (0, Ne.g)(ee);
-      return "number" === typeof Me && Ke.has(Me)
+    function yr(rr) {
+      if (Sr(rr)) return !0;
+      const Lr = (0, Cr.d)(rr);
+      return "number" === typeof Lr && Nr.has(Lr)
     }
   },
-  10391: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => ge,
-      e: () => Fe
+  10351: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => Sr,
+      e: () => kr
     });
-    var Be = Pe(349);
+    var pr = tr(388);
 
-    function fe(ee) {
-      if (!ee.startsWith("{")) return ee;
-      let Me;
+    function sr(rr) {
+      if (!rr.startsWith("{")) return rr;
+      let Lr;
       try {
-        Me = JSON.parse(ee)
+        Lr = JSON.parse(rr)
       } catch {
-        return ee
+        return rr
       }
-      return function(ee) {
-        if (null === (0, Be.Pe)(ee)) return !1;
+      return function(rr) {
+        if (null === (0, pr.df)(rr)) return !1;
         const {
-          params: Me
-        } = ee;
-        return void 0 === Me || "object" === typeof Me && null !== Me && Object.values(Me).every((ee => "string" === typeof ee))
-      }(Me) ? Me : ee
+          params: Lr
+        } = rr;
+        return void 0 === Lr || "object" === typeof Lr && null !== Lr && Object.values(Lr).every((rr => "string" === typeof rr))
+      }(Lr) ? Lr : rr
     }
-    var Ee = Pe(1355),
-      Ne = Pe(1415);
+    var Kr = tr(1317),
+      Cr = tr(1389);
 
-    function Qe(ee) {
-      return (0, Ee.v)(Ne.e.get().getCurrentLanguageCode(), ee.translationKey, ee.params)
-    }
-
-    function Fe(ee) {
-      const Me = fe(ee);
-      return "string" === typeof Me ? Me : Qe(Me)
+    function br(rr) {
+      return (0, Kr.v)(Cr.d.get().getCurrentLanguageCode(), rr.translationKey, rr.params)
     }
 
-    function ge(ee) {
-      const Me = fe(ee);
-      return "string" === typeof Me ? Me : Qe({
+    function kr(rr) {
+      const Lr = sr(rr);
+      return "string" === typeof Lr ? Lr : br(Lr)
+    }
+
+    function Sr(rr) {
+      const Lr = sr(rr);
+      return "string" === typeof Lr ? Lr : br({
         translationKey: "moderation:kicked",
         params: {
-          reason: Qe(Me)
+          reason: br(Lr)
         }
       })
     }
   },
-  38992: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => ke,
-      f: () => Ue,
-      h: () => ie,
-      k: () => Ke
+  38690: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => yr,
+      f: () => Rr,
+      h: () => qr,
+      i: () => Nr
     });
-    var Be = Pe(349),
-      fe = Pe(704),
-      Ee = Pe(719),
-      Ne = Pe(36);
-    const Qe = {
+    var pr = tr(388),
+      sr = tr(708),
+      Kr = tr(719),
+      Cr = tr(50);
+    const br = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      Fe = "playSessionGameNameWithVariation",
-      ge = "wasMatchmakePlayer";
+      kr = "playSessionGameNameWithVariation",
+      Sr = "wasMatchmakePlayer";
 
-    function Ue() {
-      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ne.l;
-      (0, Ee.f)(ee, Qe)
+    function Rr() {
+      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Cr.l;
+      (0, Kr.m)(rr, br)
     }
 
-    function Ke() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ne.l).setItem(ge, !0)
+    function Nr() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Cr.l).setItem(Sr, !0)
     }
 
-    function ke() {
-      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ne.l;
-      return (0, Ee.c)(ee, Qe)
+    function yr() {
+      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Cr.l;
+      return (0, Kr.e)(rr, br)
     }
 
-    function ie(ee) {
-      let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ne.l;
-      const Pe = (0, Ee.c)(Me, Qe),
-        Ue = function(ee) {
-          const Me = ee.getItem(Fe);
-          return "string" !== typeof Me ? null : Me
-        }(Me),
-        Ke = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ne.l).getItem(ge)
-        }(Me);
-      let ke;
-      return ke = null !== Pe && null !== Ue && (0, Ee.d)(Me, Qe) && function(ee, Me, Pe) {
-          const fe = (0, Be.Sb)(ee),
-            Ee = (0, Be.Sb)(Me),
-            Ne = (0, Be.Mb)(ee),
-            Qe = (0, Be.Mb)(Me);
-          return !(fe !== Ee || !Pe) || fe === Ee && Ne === Qe
-        }(Ue, ee, Ke) ? Pe : (0, fe.d)(), (0, Ee.h)(Me, Qe, ke), Me.setItem(Fe, ee),
+    function qr(rr) {
+      let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Cr.l;
+      const tr = (0, Kr.e)(Lr, br),
+        Rr = function(rr) {
+          const Lr = rr.getItem(kr);
+          return "string" !== typeof Lr ? null : Lr
+        }(Lr),
+        Nr = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Cr.l).getItem(Sr)
+        }(Lr);
+      let yr;
+      return yr = null !== tr && null !== Rr && (0, Kr.i)(Lr, br) && function(rr, Lr, tr) {
+          const sr = (0, pr.ic)(rr),
+            Kr = (0, pr.ic)(Lr),
+            Cr = (0, pr.dc)(rr),
+            br = (0, pr.dc)(Lr);
+          return !(sr !== Kr || !tr) || sr === Kr && Cr === br
+        }(Rr, rr, Nr) ? tr : (0, sr.h)(), (0, Kr.n)(Lr, br, yr), Lr.setItem(kr, rr),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ne.l).removeItem(ge)
-        }(Me), ke
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Cr.l).removeItem(Sr)
+        }(Lr), yr
     }
   },
-  38984: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ie,
-      f: () => De
+  38686: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => gr,
+      e: () => cr
     });
-    var Be = Pe(1211),
-      fe = Pe(228),
-      Ee = Pe(347),
-      Ne = Pe(669),
-      Qe = Pe(3112),
-      Fe = Pe(349),
-      ge = Pe(1218),
-      Ue = Pe(696),
-      Ke = Pe(740),
-      ke = Pe(5509),
-      ie = Pe(105),
-      de = Pe(151),
-      me = Pe(2034),
-      Oe = Pe(126),
-      Re = Pe(38992),
-      ue = Pe(36),
-      Ze = Pe(712),
-      Se = Pe(675),
-      re = Pe(38601);
+    var pr = tr(1190),
+      sr = tr(205),
+      Kr = tr(384),
+      Cr = tr(677),
+      br = tr(3169),
+      kr = tr(388),
+      Sr = tr(1194),
+      Rr = tr(693),
+      Nr = tr(733),
+      yr = tr(5653),
+      qr = tr(107),
+      Br = tr(144),
+      ar = tr(1995),
+      er = tr(122),
+      Zr = tr(38690),
+      vr = tr(50),
+      wr = tr(713),
+      xr = tr(679),
+      jr = tr(38308);
 
-    function Ie() {
-      var ee, Me;
-      return [...null !== (ee = navigator.languages) && void 0 !== ee ? ee : [null !== (Me = navigator.language) && void 0 !== Me ? Me : "none"], "en-Gb"]
+    function gr() {
+      var rr, Lr;
+      return [...null !== (rr = navigator.languages) && void 0 !== rr ? rr : [null !== (Lr = navigator.language) && void 0 !== Lr ? Lr : "none"], "en-Gb"]
     }
 
-    function De(ee, Me, Pe, De, be) {
-      const ve = (0, Be.m)(Me) ? (0, Be.s)(Me) : null,
-        ne = ee.isLoggedIn() && void 0 !== (0, fe.c)(Ee.o, de.siteUsed) ? (0, Se.f)() : null,
-        Ae = {
-          cookies: (0, me.getAllCookiesForGameNameWithVariation)(Me),
-          isMobile: (0, ie.isMobile)(),
-          isUsingCustomGameTexturePack: null !== ve && be(ve),
+    function cr(rr, Lr, tr, cr, lr) {
+      const fr = (0, pr.g)(Lr) ? (0, pr.m)(Lr) : null,
+        ur = rr.isLoggedIn() && void 0 !== (0, sr.c)(Kr.q, Br.siteUsed) ? (0, xr.e)() : null,
+        Hr = {
+          cookies: (0, ar.getAllCookiesForGameNameWithVariation)(Lr),
+          isMobile: (0, qr.isMobile)(),
+          isUsingCustomGameTexturePack: null !== fr && lr(fr),
           generalCookies: {
-            joinDiscord: !!ue.k.getItem("DiscordPressed"),
-            newGo: ke.e,
-            ...ee.getMetricsCookies(),
-            trafficCode: De,
-            compliance: ie.compliance
+            joinDiscord: !!vr.h.getItem("DiscordPressed"),
+            newGo: yr.e,
+            ...rr.getMetricsCookies(),
+            trafficCode: cr,
+            compliance: qr.compliance
           },
           browserInfo: {
             ua: window.navigator.userAgent,
-            name: (0, ie.getBrowserName)(),
-            version: (0, ie.getBrowserVersion)(),
+            name: (0, qr.getBrowserName)(),
+            version: (0, qr.getBrowserVersion)(),
             platform: navigator.platform,
-            platformType: (0, ie.getPlatformType)(),
-            deviceType: (0, Oe.b)()
+            platformType: (0, qr.getPlatformType)(),
+            deviceType: (0, er.c)()
           },
-          isLoggedIn: ee.isLoggedIn(),
-          lobbyName: Pe,
-          languages: Ie(),
-          version: Ne.d,
-          siteUsed: de.siteUsed,
-          subsiteUsed: de.subsiteUsed,
-          playSessionId: (0, Re.h)(Me),
-          visitSessionId: (0, Ze.getVisitSessionId)(),
-          clientReason: Ue.v.reason,
-          budgetBasis: (0, re.f)(),
-          utcOffsetMinutes: (0, Qe.j)(),
-          ...null !== Ke.o && {
-            diagClaim: Ke.o.claimId
+          isLoggedIn: rr.isLoggedIn(),
+          lobbyName: tr,
+          languages: gr(),
+          version: Cr.c,
+          siteUsed: Br.siteUsed,
+          subsiteUsed: Br.subsiteUsed,
+          playSessionId: (0, Zr.h)(Lr),
+          visitSessionId: (0, wr.getVisitSessionId)(),
+          clientReason: Rr.v.reason,
+          budgetBasis: (0, jr.h)(),
+          utcOffsetMinutes: (0, br.j)(),
+          ...null !== Nr.w && {
+            diagClaim: Nr.w.claimId
           },
-          ...null !== ne && {
-            webGpuLoss: ne
+          ...null !== ur && {
+            webGpuLoss: ur
           }
         };
-      return null !== ve && (0, Fe.Fc)(ve) ? (Ae.lobbyName = (0, Be.i)(ve, (0, Be.p)(Me), Pe), {
-        roomName: `classic_${ge.f}`,
-        joinOptions: Ae
+      return null !== fr && (0, kr.ad)(fr) ? (Hr.lobbyName = (0, pr.e)(fr, (0, pr.j)(Lr), tr), {
+        roomName: `classic_${Sr.d}`,
+        joinOptions: Hr
       }) : {
-        roomName: Me,
-        joinOptions: Ae
+        roomName: Lr,
+        joinOptions: Hr
       }
     }
   },
-  41650: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => ie,
-      e: () => ke
+  41417: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => qr,
+      f: () => yr
     });
-    const Be = "ue:",
-      fe = ["keydown", "keyup", "mousedown", "mouseup", "pointerdown", "pointerup", "touchstart", "touchend"],
-      Ee = "[A-Za-z0-9]{1,24}",
-      Ne = 15,
-      Qe = new RegExp(`^${Ee}$`);
-    new RegExp(`^${Be}(${[...fe,"other"].join("|")}):(?:n|k(${Ee})|b(0|[1-9][0-9]?)):([01])([01])$`);
+    const pr = "ue:",
+      sr = ["keydown", "keyup", "mousedown", "mouseup", "pointerdown", "pointerup", "touchstart", "touchend"],
+      Kr = "[A-Za-z0-9]{1,24}",
+      Cr = 15,
+      br = new RegExp(`^${Kr}$`);
+    new RegExp(`^${pr}(${[...sr,"other"].join("|")}):(?:n|k(${Kr})|b(0|[1-9][0-9]?)):([01])([01])$`);
 
-    function Fe(ee, Me, Pe, Ee, Fe) {
-      const ge = "string" === typeof ee && fe.includes(ee) ? ee : "other";
-      let Ue = "n";
-      return "string" === typeof Me ? Ue = Qe.test(Me) ? `k${Me}` : "n" : "number" === typeof Pe && Number.isInteger(Pe) && Pe >= 0 && Pe <= Ne && (Ue = `b${Pe}`), `${Be}${ge}:${Ue}:${Ee?1:0}${Fe?1:0}`
+    function kr(rr, Lr, tr, Kr, kr) {
+      const Sr = "string" === typeof rr && sr.includes(rr) ? rr : "other";
+      let Rr = "n";
+      return "string" === typeof Lr ? Rr = br.test(Lr) ? `k${Lr}` : "n" : "number" === typeof tr && Number.isInteger(tr) && tr >= 0 && tr <= Cr && (Rr = `b${tr}`), `${pr}${Sr}:${Rr}:${Kr?1:0}${kr?1:0}`
     }
-    var ge = Pe(1938),
-      Ue = Pe(2041);
-    let Ke = null;
+    var Sr = tr(1914),
+      Rr = tr(2003);
+    let Nr = null;
 
-    function ke(ee) {
-      const Me = ee instanceof Element && ee !== document.body && ee !== document.documentElement && !(0, ge.q)(ee) && !ee.closest("#root");
+    function yr(rr) {
+      const Lr = rr instanceof Element && rr !== document.body && rr !== document.documentElement && !(0, Sr.s)(rr) && !rr.closest("#root");
       return {
-        editable: (0, Ue.d)(ee),
-        outsideView: Me
+        editable: (0, Rr.d)(rr),
+        outsideView: Lr
       }
     }
 
-    function ie(ee) {
-      return Ke ??= function(ee) {
+    function qr(rr) {
+      return Nr ??= function(rr) {
         try {
           const {
-            editable: Me,
-            outsideView: Pe
-          } = ke(ee.target), Be = ee;
-          return Fe(ee.type, Be.code, Be.button, Me, Pe)
+            editable: Lr,
+            outsideView: tr
+          } = yr(rr.target), pr = rr;
+          return kr(rr.type, pr.code, pr.button, Lr, tr)
         } catch {
-          return Fe(null, null, null, !1, !1)
+          return kr(null, null, null, !1, !1)
         }
-      }(ee), Ke
+      }(rr), Nr
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

@@ -1,22 +1,22 @@
 export const id = 98;
 export const ids = [98];
 export const modules = {
-  38526: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Qe
+  38221: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => br
     });
-    var Be = Pe(1394);
+    var pr = tr(1362);
 
-    function fe(ee) {
-      const Me = /(\d*\.?\d+)px/.exec(ee);
-      return Me ? Number(Me[1]) : null
+    function sr(rr) {
+      const Lr = /(\d*\.?\d+)px/.exec(rr);
+      return Lr ? Number(Lr[1]) : null
     }
 
-    function Ee(ee) {
-      return ee.split(/[\s,]+/).pop()
+    function Kr(rr) {
+      return rr.split(/[\s,]+/).pop()
     }
-    let Ne = !1;
-    const Qe = {
+    let Cr = !1;
+    const br = {
       debug: !1,
       align: "center",
       vAlign: "middle",
@@ -27,380 +27,380 @@ export const modules = {
       font: "Arial",
       lineHeight: null,
       justify: !1,
-      drawText: function(ee, Me, Be, Qe, Fe, ge) {
-        if (Fe <= 0 || ge <= 0 || this.fontSize <= 0) return {
+      drawText: function(rr, Lr, pr, br, kr, Sr) {
+        if (kr <= 0 || Sr <= 0 || this.fontSize <= 0) return {
           height: 0
         };
         const {
-          fontStyle: Ue,
-          fontVariant: Ke,
-          fontWeight: ke,
-          fontSize: ie,
-          font: de
-        } = this, me = [Ue, Ke, ke, `${ie}px`, de].filter(Boolean).join(" "), Oe = [
-          [ke, `${ie}px`, Ee(de)].filter(Boolean).join(" "), `${ie}px sans-serif`
-        ], Re = ee.font, ue = function(ee, Me, Pe) {
-          for (const Be of Me) {
-            ee.font = Be;
-            const Me = fe(ee.font),
-              Ne = Ee(Be);
-            if (null !== Me && Math.abs(Me - Pe) <= .5 && ee.font.toLowerCase().includes(Ne.toLowerCase())) return Be
+          fontStyle: Rr,
+          fontVariant: Nr,
+          fontWeight: yr,
+          fontSize: qr,
+          font: Br
+        } = this, ar = [Rr, Nr, yr, `${qr}px`, Br].filter(Boolean).join(" "), er = [
+          [yr, `${qr}px`, Kr(Br)].filter(Boolean).join(" "), `${qr}px sans-serif`
+        ], Zr = rr.font, vr = function(rr, Lr, tr) {
+          for (const pr of Lr) {
+            rr.font = pr;
+            const Lr = sr(rr.font),
+              Cr = Kr(pr);
+            if (null !== Lr && Math.abs(Lr - tr) <= .5 && rr.font.toLowerCase().includes(Cr.toLowerCase())) return pr
           }
           return null
-        }(ee, [me, ...Oe], ie);
-        ue !== me && function(ee, Me, Be) {
-          Ne || (Ne = !0, Promise.resolve().then((() => Pe(1478))).then((Pe => {
+        }(rr, [ar, ...er], qr);
+        vr !== ar && function(rr, Lr, pr) {
+          Cr || (Cr = !0, Promise.resolve().then((() => tr(1446))).then((tr => {
             let {
-              ym: fe
-            } = Pe;
-            fe(new Error("A canvas didn't take canvasTxt's font"), {
-              font: ee,
-              hU: Me,
-              drawnWith: null !== Be && void 0 !== Be ? Be : "the kept font, scaled"
+              Xa: sr
+            } = tr;
+            sr(new Error("A canvas didn't take canvasTxt's font"), {
+              font: rr,
+              eN: Lr,
+              drawnWith: null !== pr && void 0 !== pr ? pr : "the kept font, scaled"
             })
           })).catch((() => {})))
-        }(me, Re, ue);
-        const Ze = fe(ee.font);
-        if (null === ue && null !== Ze && Ze > 0) {
-          const Pe = ie / Ze;
-          ee.save();
+        }(ar, Zr, vr);
+        const wr = sr(rr.font);
+        if (null === vr && null !== wr && wr > 0) {
+          const tr = qr / wr;
+          rr.save();
           try {
-            return ee.scale(Pe, Pe), {
-              height: this.drawLines(ee, Me, Be / Pe, Qe / Pe, Fe / Pe, ge / Pe, Ze).height * Pe
+            return rr.scale(tr, tr), {
+              height: this.drawLines(rr, Lr, pr / tr, br / tr, kr / tr, Sr / tr, wr).height * tr
             }
           } finally {
-            ee.restore()
+            rr.restore()
           }
         }
-        return this.drawLines(ee, Me, Be, Qe, Fe, ge, ie)
+        return this.drawLines(rr, Lr, pr, br, kr, Sr, qr)
       },
-      drawLines: function(ee, Me, Pe, fe, Ee, Ne, Qe) {
-        const Fe = Pe + Ee,
-          ge = fe + Ne;
-        let Ue, Ke = fe + Ne / 2 + Qe / 2;
-        "right" === this.align ? (Ue = Fe, ee.textAlign = "right") : "left" === this.align ? (Ue = Pe, ee.textAlign = "left") : (Ue = Pe + Ee / 2, ee.textAlign = "center");
-        for (const Be of Me) {
-          ee.measureText(Be).width >= Ee && (Me = Me.replace(Be, ""))
+      drawLines: function(rr, Lr, tr, sr, Kr, Cr, br) {
+        const kr = tr + Kr,
+          Sr = sr + Cr;
+        let Rr, Nr = sr + Cr / 2 + br / 2;
+        "right" === this.align ? (Rr = kr, rr.textAlign = "right") : "left" === this.align ? (Rr = tr, rr.textAlign = "left") : (Rr = tr + Kr / 2, rr.textAlign = "center");
+        for (const pr of Lr) {
+          rr.measureText(pr).width >= Kr && (Lr = Lr.replace(pr, ""))
         }
-        Me = (0, Be.J)(Me);
-        const ke = [],
-          ie = Me.split("\n"),
-          de = this.justify ? ee.measureText("\u200a").width : 0;
-        ie.forEach((Me => {
-          let Pe = ee.measureText(Me).width;
-          if (Pe <= Ee) ke.push(Me);
+        Lr = (0, pr.Q)(Lr);
+        const yr = [],
+          qr = Lr.split("\n"),
+          Br = this.justify ? rr.measureText("\u200a").width : 0;
+        qr.forEach((Lr => {
+          let tr = rr.measureText(Lr).width;
+          if (tr <= Kr) yr.push(Lr);
           else {
-            let Be = Me;
-            const fe = Ee;
-            let Ne, Qe, Fe;
-            for (Pe = ee.measureText(Be).width; Pe > fe;) {
-              for (Ne = 0, Qe = 0, Fe = ""; Qe < fe;) Ne++, Fe = Be.substr(0, Ne), Qe = ee.measureText(Fe).width;
-              Ne--, Fe = Fe.substr(0, Ne);
-              const Me = Ne;
-              if (" " !== Be.substr(Ne, 1)) {
+            let pr = Lr;
+            const sr = Kr;
+            let Cr, br, kr;
+            for (tr = rr.measureText(pr).width; tr > sr;) {
+              for (Cr = 0, br = 0, kr = ""; br < sr;) Cr++, kr = pr.substr(0, Cr), br = rr.measureText(kr).width;
+              Cr--, kr = kr.substr(0, Cr);
+              const Lr = Cr;
+              if (" " !== pr.substr(Cr, 1)) {
                 for (;
-                  " " !== Be.substr(Ne, 1) && 0 !== Ne;) Ne--;
-                0 === Ne && (Ne = Me), Fe = Be.substr(0, Ne)
+                  " " !== pr.substr(Cr, 1) && 0 !== Cr;) Cr--;
+                0 === Cr && (Cr = Lr), kr = pr.substr(0, Cr)
               }
-              Fe = this.justify ? this.justifyLine(ee, Fe, de, "\u200a", Ee) : Fe, Be = Be.substr(Ne), Pe = ee.measureText(Be).width, ke.push(Fe)
+              kr = this.justify ? this.justifyLine(rr, kr, Br, "\u200a", Kr) : kr, pr = pr.substr(Cr), tr = rr.measureText(pr).width, yr.push(kr)
             }
-            Pe > 0 && ke.push(Be)
+            tr > 0 && yr.push(pr)
           }
         }));
-        const me = this.lineHeight ? this.lineHeight : this.getTextHeight(ee, Me),
-          Oe = me * (ke.length - 1),
-          Re = Oe / 2;
-        let ue = fe;
-        "top" === this.vAlign ? Ke = fe + Qe : "bottom" === this.vAlign ? (Ke = ge - Oe, ue = ge) : (ue = fe + Ne / 2, Ke -= Re), ke.forEach((Me => {
-          Me = Me.trim(), ee.fillText(Me, Ue, Ke), Ke += me
-        })), this.debug && (ee.lineWidth = 3, ee.strokeStyle = "#00909e", ee.strokeRect(Pe, fe, Ee, Ne), ee.lineWidth = 2, ee.strokeStyle = "#f6d743", ee.beginPath(), ee.moveTo(Ue, fe), ee.lineTo(Ue, ge), ee.stroke(), ee.strokeStyle = "#ff6363", ee.beginPath(), ee.moveTo(Pe, ue), ee.lineTo(Fe, ue), ee.stroke());
+        const ar = this.lineHeight ? this.lineHeight : this.getTextHeight(rr, Lr),
+          er = ar * (yr.length - 1),
+          Zr = er / 2;
+        let vr = sr;
+        "top" === this.vAlign ? Nr = sr + br : "bottom" === this.vAlign ? (Nr = Sr - er, vr = Sr) : (vr = sr + Cr / 2, Nr -= Zr), yr.forEach((Lr => {
+          Lr = Lr.trim(), rr.fillText(Lr, Rr, Nr), Nr += ar
+        })), this.debug && (rr.lineWidth = 3, rr.strokeStyle = "#00909e", rr.strokeRect(tr, sr, Kr, Cr), rr.lineWidth = 2, rr.strokeStyle = "#f6d743", rr.beginPath(), rr.moveTo(Rr, sr), rr.lineTo(Rr, Sr), rr.stroke(), rr.strokeStyle = "#ff6363", rr.beginPath(), rr.moveTo(tr, vr), rr.lineTo(kr, vr), rr.stroke());
         return {
-          height: Oe + me
+          height: er + ar
         }
       },
-      getTextHeight: function(ee, Me) {
-        const Pe = ee.textBaseline;
-        ee.textBaseline = "bottom";
+      getTextHeight: function(rr, Lr) {
+        const tr = rr.textBaseline;
+        rr.textBaseline = "bottom";
         const {
-          actualBoundingBoxAscent: Be
-        } = ee.measureText(Me);
-        return ee.textBaseline = Pe, Be
+          actualBoundingBoxAscent: pr
+        } = rr.measureText(Lr);
+        return rr.textBaseline = tr, pr
       },
-      justifyLine: function(ee, Me, Pe, Be, fe) {
-        const Ee = Me.trim(),
-          Ne = ee.measureText(Ee).width,
-          Qe = Ee.split(/\s+/).length - 1,
-          Fe = Math.floor((fe - Ne) / Pe);
-        if (Qe <= 0 || Fe <= 0) return Ee;
-        const ge = Math.floor(Fe / Qe);
-        let Ue = Fe - Qe * ge,
-          Ke = [];
-        for (let ke = 0; ke < ge; ke++) Ke.push(Be);
-        Ke = Ke.join("");
-        return Ee.replace(/\s+/g, (ee => {
-          const Me = Ue > 0 ? Ke + Be : Ke;
-          return Ue--, ee + Me
+      justifyLine: function(rr, Lr, tr, pr, sr) {
+        const Kr = Lr.trim(),
+          Cr = rr.measureText(Kr).width,
+          br = Kr.split(/\s+/).length - 1,
+          kr = Math.floor((sr - Cr) / tr);
+        if (br <= 0 || kr <= 0) return Kr;
+        const Sr = Math.floor(kr / br);
+        let Rr = kr - br * Sr,
+          Nr = [];
+        for (let yr = 0; yr < Sr; yr++) Nr.push(pr);
+        Nr = Nr.join("");
+        return Kr.replace(/\s+/g, (rr => {
+          const Lr = Rr > 0 ? Nr + pr : Nr;
+          return Rr--, rr + Lr
         }))
       }
     }
   },
-  5826: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => me,
-      i: () => de,
-      k: () => ke,
-      m: () => Ue,
-      q: () => Ke
+  5979: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => ar,
+      f: () => Br,
+      h: () => yr,
+      j: () => Rr,
+      k: () => Nr
     });
-    var Be = Pe(3133),
-      fe = Pe(349);
-    const Ee = 1024,
-      Ne = 1536,
-      Qe = 2 * Be.o + 1,
-      Fe = new Intl.NumberFormat("en", {
+    var pr = tr(3190),
+      sr = tr(388);
+    const Kr = 1024,
+      Cr = 1536,
+      br = 2 * pr.l + 1,
+      kr = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      ge = 1.5;
+      Sr = 1.5;
 
-    function Ue(ee, Me, Pe) {
-      if ("string" !== typeof ee) return Me;
+    function Rr(rr, Lr, tr) {
+      if ("string" !== typeof rr) return Lr;
       try {
-        const Pe = JSON.parse(ee);
-        return Pe && "object" === typeof Pe ? Pe : Me
-      } catch (Be) {
-        return void 0 !== Pe && console.error(`Couldn't parse ${Pe}`, Be), Me
+        const tr = JSON.parse(rr);
+        return tr && "object" === typeof tr ? tr : Lr
+      } catch (pr) {
+        return void 0 !== tr && console.error(`Couldn't parse ${tr}`, pr), Lr
       }
     }
 
-    function Ke(ee) {
-      return Ue(ee, null, "a leaderboard's rows")
+    function Nr(rr) {
+      return Rr(rr, null, "a leaderboard's rows")
     }
 
-    function ke(ee, Me) {
-      var Pe, Be;
-      return null !== Me && void 0 !== Me ? Me : {
-        status: null !== (Pe = ee.status) && void 0 !== Pe ? Pe : "loading",
-        entries: null !== (Be = ee.entries) && void 0 !== Be ? Be : []
+    function yr(rr, Lr) {
+      var tr, pr;
+      return null !== Lr && void 0 !== Lr ? Lr : {
+        status: null !== (tr = rr.status) && void 0 !== tr ? tr : "loading",
+        entries: null !== (pr = rr.entries) && void 0 !== pr ? pr : []
       }
     }
 
-    function ie(ee, Me) {
-      return "number" === typeof ee && Number.isFinite(ee) && ee > 0 ? ee : Me
+    function qr(rr, Lr) {
+      return "number" === typeof rr && Number.isFinite(rr) && rr > 0 ? rr : Lr
     }
 
-    function de(ee, Me) {
-      const Pe = ie(ee.size, 1);
-      let Be = ie(ee.width, ie(2.5 * Pe, 2.5)),
-        fe = ie(ee.height, ie(3.75 * Pe, 3.75));
-      Number.isFinite(Ee * fe / Be) && Number.isFinite(Ne * Be / fe) || (Be = 2.5, fe = 3.75);
-      const Qe = fe / Be,
-        Fe = Math.max(1, Math.min(Ee, Me / Qe));
+    function Br(rr, Lr) {
+      const tr = qr(rr.size, 1);
+      let pr = qr(rr.width, qr(2.5 * tr, 2.5)),
+        sr = qr(rr.height, qr(3.75 * tr, 3.75));
+      Number.isFinite(Kr * sr / pr) && Number.isFinite(Cr * pr / sr) || (pr = 2.5, sr = 3.75);
+      const br = sr / pr,
+        kr = Math.max(1, Math.min(Kr, Lr / br));
       return {
-        width: Be,
-        height: fe,
-        layoutWidth: Math.max(Ee, Ne / Qe),
-        layoutHeight: Math.max(Ne, Ee * Qe),
-        pixelWidth: Math.round(Fe),
-        pixelHeight: Math.round(Math.max(1, Math.min(Me, Fe * Qe)))
+        width: pr,
+        height: sr,
+        layoutWidth: Math.max(Kr, Cr / br),
+        layoutHeight: Math.max(Cr, Kr * br),
+        pixelWidth: Math.round(kr),
+        pixelHeight: Math.round(Math.max(1, Math.min(Lr, kr * br)))
       }
     }
 
-    function me(ee, Me, Pe, Ne, Ue, Ke) {
-      ee.setTransform(1, 0, 0, 1, 0, 0), ee.fillStyle = fe.D.defaultNameTagBackground, ee.fillRect(0, 0, Me, Pe), ee.scale(Me / Ne.layoutWidth, Pe / Ne.layoutHeight), ee.translate((Ne.layoutWidth - Ee) / 2, 0),
-        function(ee, Me, Pe, Ee) {
-          var Ne, Ue, Ke, ke;
+    function ar(rr, Lr, tr, Cr, Rr, Nr) {
+      rr.setTransform(1, 0, 0, 1, 0, 0), rr.fillStyle = sr.P.defaultNameTagBackground, rr.fillRect(0, 0, Lr, tr), rr.scale(Lr / Cr.layoutWidth, tr / Cr.layoutHeight), rr.translate((Cr.layoutWidth - Kr) / 2, 0),
+        function(rr, Lr, tr, Kr) {
+          var Cr, Rr, Nr, yr;
           const {
-            top: ie,
-            around: de,
-            showPlayerText: me,
-            localPlayerDbId: ue
-          } = Pe, {
-            whiteUiText: Ze,
-            grayUiText: Se,
-            yellowUiText: re
-          } = fe.D;
-          ee.textBaseline = "middle";
-          const Ie = function(Me, Pe, Be, fe, Ee, Ne) {
-              let Qe = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              ee.font = `bold ${fe}px 'Jetbrains Mono', monospace`, ee.fillStyle = Ee, ee.textAlign = Qe;
-              let Fe = Me.replace(/[\r\n\t]/g, " ");
-              if (ee.measureText(Fe).width > Ne) {
-                for (; Fe.length > 0 && ee.measureText(`${Fe}\u2026`).width > Ne;) Fe = Fe.slice(0, -1);
-                Fe += "\u2026"
+            top: qr,
+            around: Br,
+            showPlayerText: ar,
+            localPlayerDbId: vr
+          } = tr, {
+            whiteUiText: wr,
+            grayUiText: xr,
+            yellowUiText: jr
+          } = sr.P;
+          rr.textBaseline = "middle";
+          const gr = function(Lr, tr, pr, sr, Kr, Cr) {
+              let br = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              rr.font = `bold ${sr}px 'Jetbrains Mono', monospace`, rr.fillStyle = Kr, rr.textAlign = br;
+              let kr = Lr.replace(/[\r\n\t]/g, " ");
+              if (rr.measureText(kr).width > Cr) {
+                for (; kr.length > 0 && rr.measureText(`${kr}\u2026`).width > Cr;) kr = kr.slice(0, -1);
+                kr += "\u2026"
               }
-              ee.fillText(Fe, Pe, Be)
+              rr.fillText(kr, tr, pr)
             },
-            De = Me => {
-              ee.fillStyle = Ze, ee.globalAlpha = .15, ee.fillRect(24, Me, 976, 2), ee.globalAlpha = 1
+            cr = Lr => {
+              rr.fillStyle = wr, rr.globalAlpha = .15, rr.fillRect(24, Lr, 976, 2), rr.globalAlpha = 1
             },
-            be = null === ue ? null : (0, fe.rc)(ue),
-            ve = ee => null !== be && ee.playerHash === be,
-            ne = Oe(ie.entries, Be.s),
-            Ae = "ready" === ie.status && ne.length > 0,
-            ae = null === de ? [] : Oe(de.entries, Qe),
-            oe = ne.some(ve),
-            we = null === de ? null : function(ee) {
-              const Me = ee;
-              if (!Me || !Number.isFinite(Me.rank) || !Number.isFinite(Me.tied) || !Number.isFinite(Me.total)) return null;
-              return Me
-            }(de.standing),
-            Je = ae.find(ve),
-            Xe = ne.find(ve),
-            le = null === we || void 0 === Je ? null : {
-              value: Je.value,
-              rank: we.rank
+            lr = null === vr ? null : (0, sr.Jc)(vr),
+            fr = rr => null !== lr && rr.playerHash === lr,
+            ur = er(qr.entries, pr.p),
+            Hr = "ready" === qr.status && ur.length > 0,
+            Er = null === Br ? [] : er(Br.entries, br),
+            Yr = ur.some(fr),
+            Fr = null === Br ? null : function(rr) {
+              const Lr = rr;
+              if (!Lr || !Number.isFinite(Lr.rank) || !Number.isFinite(Lr.tied) || !Number.isFinite(Lr.total)) return null;
+              return Lr
+            }(Br.standing),
+            ir = Er.find(fr),
+            nr = ur.find(fr),
+            Dr = null === Fr || void 0 === ir ? null : {
+              value: ir.value,
+              rank: Fr.rank
             },
-            Ge = Re(ne, void 0 === Xe || Xe.value === (null === le || void 0 === le ? void 0 : le.value) ? le : null),
-            Ve = Re(ae, le),
-            ye = (ee, Me) => {
-              const Pe = ee.findIndex(ve);
-              return Pe >= 0 ? Me[Pe] : null
+            Tr = Zr(ur, void 0 === nr || nr.value === (null === Dr || void 0 === Dr ? void 0 : Dr.value) ? Dr : null),
+            Jr = Zr(Er, Dr),
+            Wr = (rr, Lr) => {
+              const tr = rr.findIndex(fr);
+              return tr >= 0 ? Lr[tr] : null
             },
-            Le = null !== (Ne = null !== (Ue = null === we || void 0 === we ? void 0 : we.rank) && void 0 !== Ue ? Ue : ye(ae, Ve)) && void 0 !== Ne ? Ne : ye(ne, Ge);
-          ee.font = "bold 34px 'Jetbrains Mono', monospace";
-          const Ce = [...Ae ? Ge : [], ...oe ? [] : Ve],
-            We = Math.min(280, Math.max(0, ...Ce.map((Me => ee.measureText(Fe.format(Me)).width)))),
-            Ye = We <= 80,
-            Te = Ye ? 80 : 32 + We,
-            xe = Ye ? 148 : Te + 28,
-            He = 660 - xe;
-          Ie(`TOP ${Be.s}  /  ALL TIME`, 24, 52, 28, Se, 976), Ie(me ? String(null !== (Ke = Me.title) && void 0 !== Ke ? Ke : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, Ze, 976), Ie("RANK", 32, 174, 28, Se, xe - 40), Ie("PLAYER", xe, 174, 28, Se, He), Ie(me ? String(null !== (ke = Me.scoreLabel) && void 0 !== ke ? ke : "Score").slice(0, 24) : "Score", 992, 174, 28, Se, 304, "right"), De(202);
-          const qe = (Ee - 232) / (Be.s + ge + Qe),
-            ze = 208 + Be.s * qe,
-            pe = ze + ge * qe,
-            ce = (Me, Pe, Be, fe) => {
-              const Ee = ve(Me);
-              ee.fillStyle = Ee ? re : Ze, ee.globalAlpha = Ee ? .15 : fe ? .035 : 0, ee.fillRect(24, Be - qe / 2 + 1, 976, qe - 2), ee.globalAlpha = 1;
-              const Ne = Ee ? re : Ze;
-              Ie(Fe.format(Pe), Te, Be, 34, Ne, Ye ? 80 : We, Ye ? "center" : "right"), Ie(me ? String(Me.name).slice(0, 64) : "Player", xe, Be, 34, Ne, He);
-              const Qe = Fe.format(Me.value);
-              Ie(ee.measureText(Qe).width > 304 ? Me.value.toExponential(6) : Qe, 992, Be, 34, Ne, 304, "right")
+            Pr = null !== (Cr = null !== (Rr = null === Fr || void 0 === Fr ? void 0 : Fr.rank) && void 0 !== Rr ? Rr : Wr(Er, Jr)) && void 0 !== Cr ? Cr : Wr(ur, Tr);
+          rr.font = "bold 34px 'Jetbrains Mono', monospace";
+          const or = [...Hr ? Tr : [], ...Yr ? [] : Jr],
+            Or = Math.min(280, Math.max(0, ...or.map((Lr => rr.measureText(kr.format(Lr)).width)))),
+            Ar = Or <= 80,
+            dr = Ar ? 80 : 32 + Or,
+            Ir = Ar ? 148 : dr + 28,
+            Xr = 660 - Ir;
+          gr(`TOP ${pr.p}  /  ALL TIME`, 24, 52, 28, xr, 976), gr(ar ? String(null !== (Nr = Lr.title) && void 0 !== Nr ? Nr : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, wr, 976), gr("RANK", 32, 174, 28, xr, Ir - 40), gr("PLAYER", Ir, 174, 28, xr, Xr), gr(ar ? String(null !== (yr = Lr.scoreLabel) && void 0 !== yr ? yr : "Score").slice(0, 24) : "Score", 992, 174, 28, xr, 304, "right"), cr(202);
+          const Mr = (Kr - 232) / (pr.p + Sr + br),
+            hr = 208 + pr.p * Mr,
+            mr = hr + Sr * Mr,
+            Gr = (Lr, tr, pr, sr) => {
+              const Kr = fr(Lr);
+              rr.fillStyle = Kr ? jr : wr, rr.globalAlpha = Kr ? .15 : sr ? .035 : 0, rr.fillRect(24, pr - Mr / 2 + 1, 976, Mr - 2), rr.globalAlpha = 1;
+              const Cr = Kr ? jr : wr;
+              gr(kr.format(tr), dr, pr, 34, Cr, Ar ? 80 : Or, Ar ? "center" : "right"), gr(ar ? String(Lr.name).slice(0, 64) : "Player", Ir, pr, 34, Cr, Xr);
+              const br = kr.format(Lr.value);
+              gr(rr.measureText(br).width > 304 ? Lr.value.toExponential(6) : br, 992, pr, 34, Cr, 304, "right")
             };
-          if (Ae)
-            for (const [Be, fe] of ne.entries()) ce(fe, Ge[Be], 208 + (Be + .5) * qe, Be % 2 === 0);
+          if (Hr)
+            for (const [pr, sr] of ur.entries()) Gr(sr, Tr[pr], 208 + (pr + .5) * Mr, pr % 2 === 0);
           else {
-            const ee = "error" === ie.status,
-              Me = ee ? "Couldn't load leaderboard" : "ready" === ie.status ? "No scores yet" : "Loading leaderboard\u2026",
-              Pe = ee ? "Trying again shortly" : "ready" === ie.status ? "Be the first on the board!" : "Fetching the top players",
-              Be = (208 + ze) / 2;
-            Ie(Me, 512, Be - 28, 40, ee ? fe.D.redUiText : Ze, 960, "center"), Ie(Pe, 512, Be + 27, 30, Se, 960, "center")
+            const rr = "error" === qr.status,
+              Lr = rr ? "Couldn't load leaderboard" : "ready" === qr.status ? "No scores yet" : "Loading leaderboard\u2026",
+              tr = rr ? "Trying again shortly" : "ready" === qr.status ? "Be the first on the board!" : "Fetching the top players",
+              pr = (208 + hr) / 2;
+            gr(Lr, 512, pr - 28, 40, rr ? sr.P.redUiText : wr, 960, "center"), gr(tr, 512, pr + 27, 30, xr, 960, "center")
           }
-          const je = ze + ge * qe / 2;
-          if (null === Le) De(je);
+          const Qr = hr + Sr * Mr / 2;
+          if (null === Pr) cr(Qr);
           else {
-            const Me = null === we ? 0 : we.tied - 1,
-              Pe = `YOUR RANK #${Fe.format(Le)}${null===we?"":` of ${Fe.format(we.total)}`}`;
-            ee.font = "bold 36px 'Jetbrains Mono', monospace";
-            const Be = Math.max(20, Math.min(36, Math.floor(34560 / ee.measureText(Pe).width)));
-            Ie(Pe, 512, je - (Me > 0 ? 15 : 0), Be, re, 960, "center"), Me > 0 && Ie(`Tied with ${Fe.format(Me)} other${1===Me?"":"s"}`, 512, je + 24, 24, Se, 960, "center")
+            const Lr = null === Fr ? 0 : Fr.tied - 1,
+              tr = `YOUR RANK #${kr.format(Pr)}${null===Fr?"":` of ${kr.format(Fr.total)}`}`;
+            rr.font = "bold 36px 'Jetbrains Mono', monospace";
+            const pr = Math.max(20, Math.min(36, Math.floor(34560 / rr.measureText(tr).width)));
+            gr(tr, 512, Qr - (Lr > 0 ? 15 : 0), pr, jr, 960, "center"), Lr > 0 && gr(`Tied with ${kr.format(Lr)} other${1===Lr?"":"s"}`, 512, Qr + 24, 24, xr, 960, "center")
           }
-          if (null === de) return;
-          const se = pe + Qe * qe / 2;
-          if (oe) Ie(`You're in the top ${Be.s}!`, 512, se, 40, re, 960, "center");
-          else if (0 === ae.length) Ie("You're not on this board yet", 512, se, 34, Se, 960, "center");
+          if (null === Br) return;
+          const Vr = mr + br * Mr / 2;
+          if (Yr) gr(`You're in the top ${pr.p}!`, 512, Vr, 40, jr, 960, "center");
+          else if (0 === Er.length) gr("You're not on this board yet", 512, Vr, 34, xr, 960, "center");
           else
-            for (const [Be, fe] of ae.entries()) ce(fe, Ve[Be], pe + (Be + .5) * qe, Be % 2 === 0)
-        }(ee, Ue, Ke, Ne.layoutHeight)
+            for (const [pr, sr] of Er.entries()) Gr(sr, Jr[pr], mr + (pr + .5) * Mr, pr % 2 === 0)
+        }(rr, Rr, Nr, Cr.layoutHeight)
     }
 
-    function Oe(ee, Me) {
-      return Array.isArray(ee) ? ee.slice(0, Me).filter((ee => ee && Number.isFinite(ee.rank) && Number.isFinite(ee.value))) : []
+    function er(rr, Lr) {
+      return Array.isArray(rr) ? rr.slice(0, Lr).filter((rr => rr && Number.isFinite(rr.rank) && Number.isFinite(rr.value))) : []
     }
 
-    function Re(ee, Me) {
-      const Pe = [];
-      let Be = !1;
-      return ee.forEach(((fe, Ee) => {
-        if (null !== Me && fe.value === Me.value) return void Pe.push(Me.rank);
-        const Ne = Ee > 0 && fe.value === ee[Ee - 1].value;
-        Ne || (Be = 0 === Ee && 1 !== fe.rank), Pe.push(Ne && !Be ? Pe[Ee - 1] : fe.rank)
-      })), Pe
+    function Zr(rr, Lr) {
+      const tr = [];
+      let pr = !1;
+      return rr.forEach(((sr, Kr) => {
+        if (null !== Lr && sr.value === Lr.value) return void tr.push(Lr.rank);
+        const Cr = Kr > 0 && sr.value === rr[Kr - 1].value;
+        Cr || (pr = 0 === Kr && 1 !== sr.rank), tr.push(Cr && !pr ? tr[Kr - 1] : sr.rank)
+      })), tr
     }
   },
-  38436: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => fe,
-      g: () => Ee
+  38147: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => sr,
+      f: () => Kr
     });
-    const Be = 32;
+    const pr = 32;
 
-    function fe(ee) {
-      return Array.from(ee).length
+    function sr(rr) {
+      return Array.from(rr).length
     }
 
-    function Ee(ee) {
-      const Me = [""];
-      let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        fe = "";
-      const Ee = () => {
-        Me.push(""), Pe = 0, fe = ""
+    function Kr(rr) {
+      const Lr = [""];
+      let tr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        sr = "";
+      const Kr = () => {
+        Lr.push(""), tr = 0, sr = ""
       };
-      for (const Ne of ee.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
-        if (/^\r?\n$/.test(Ne)) Ee();
-        else if (/^\s+$/.test(Ne)) fe += Ne;
-      else if (Ne.length > 0) {
-        const ee = Array.from(Ne);
-        Pe > 0 && Pe + fe.length + ee.length > Be && Ee(), Me[Me.length - 1] += fe, Pe += fe.length, fe = "";
-        for (const fe of ee) Pe >= Be && Ee(), Me[Me.length - 1] += fe, Pe++
+      for (const Cr of rr.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
+        if (/^\r?\n$/.test(Cr)) Kr();
+        else if (/^\s+$/.test(Cr)) sr += Cr;
+      else if (Cr.length > 0) {
+        const rr = Array.from(Cr);
+        tr > 0 && tr + sr.length + rr.length > pr && Kr(), Lr[Lr.length - 1] += sr, tr += sr.length, sr = "";
+        for (const sr of rr) tr >= pr && Kr(), Lr[Lr.length - 1] += sr, tr++
       }
-      return Me[Me.length - 1] += fe, Me
+      return Lr[Lr.length - 1] += sr, Lr
     }
   },
-  38461: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ie,
-      c: () => Ae,
-      f: () => ae,
-      i: () => oe
+  38162: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => gr,
+      h: () => Hr,
+      i: () => Er,
+      l: () => Yr
     });
-    var Be = Pe(38468),
-      fe = Pe(8119),
-      Ee = Pe(8219),
-      Ne = Pe(38476),
-      Qe = Pe(38481),
-      Fe = Pe(38488),
-      ge = Pe(8546),
-      Ue = Pe(8685),
-      Ke = Pe(38495),
-      ke = Pe(8900),
-      ie = Pe(7970),
-      de = Pe(9159),
-      me = Pe(38504),
-      Oe = Pe(38508),
-      Re = Pe(9197),
-      ue = Pe(38514),
-      Ze = Pe(38520),
-      Se = Pe(349);
-    const re = {
-        redTeam: Ee.e,
-        blueTeam: Oe.h,
-        greenTeam: Ze.e,
-        yellowTeam: Re.f,
-        cyanTeam: Fe.d,
-        whiteTeam: ie.faPlus,
-        pinkTeam: Ue.g,
-        grayTeam: Ke.c,
-        blackTeam: me.f,
-        orangeTeam: ue.f,
-        lilacTeam: Ne.f,
-        purpleTeam: ke.f,
-        magentaTeam: Qe.h,
-        brownTeam: Be.f,
-        limeTeam: fe.faBolt,
-        lightGrayTeam: ge.f,
-        lightBlueTeam: de.g
+    var pr = tr(38170),
+      sr = tr(8210),
+      Kr = tr(8298),
+      Cr = tr(38176),
+      br = tr(38185),
+      kr = tr(38191),
+      Sr = tr(8599),
+      Rr = tr(8721),
+      Nr = tr(38200),
+      yr = tr(8928),
+      qr = tr(8069),
+      Br = tr(9181),
+      ar = tr(38203),
+      er = tr(38210),
+      Zr = tr(9208),
+      vr = tr(38213),
+      wr = tr(38217),
+      xr = tr(388);
+    const jr = {
+        redTeam: Kr.d,
+        blueTeam: er.e,
+        greenTeam: wr.f,
+        yellowTeam: Zr.i,
+        cyanTeam: kr.d,
+        whiteTeam: qr.faPlus,
+        pinkTeam: Rr.e,
+        grayTeam: Nr.g,
+        blackTeam: ar.e,
+        orangeTeam: vr.i,
+        lilacTeam: Cr.c,
+        purpleTeam: yr.g,
+        magentaTeam: br.f,
+        brownTeam: pr.d,
+        limeTeam: sr.faBolt,
+        lightGrayTeam: Sr.e,
+        lightBlueTeam: Br.f
       },
-      Ie = Object.fromEntries(Object.values(re).map((ee => [De(ee), ee])));
+      gr = Object.fromEntries(Object.values(jr).map((rr => [cr(rr), rr])));
 
-    function De(ee) {
-      return `team-${ee.iconName}`
+    function cr(rr) {
+      return `team-${rr.iconName}`
     }
-    const be = new Map;
-    for (const [we, Je] of Object.entries(re)) {
-      const ee = De(Je),
-        Me = Se.D[we];
-      Me && be.set(Me.toLowerCase(), {
-        icon: ee,
+    const lr = new Map;
+    for (const [Fr, ir] of Object.entries(jr)) {
+      const rr = cr(ir),
+        Lr = xr.P[Fr];
+      Lr && lr.set(Lr.toLowerCase(), {
+        icon: rr,
         mainRGB: "transparent",
         chatTag: [],
         nameTag: {
@@ -410,70 +410,70 @@ export const modules = {
         visible: !0
       })
     }
-    let ve = !1;
-    const ne = new Set;
+    let fr = !1;
+    const ur = new Set;
 
-    function Ae(ee) {
-      if (ee !== ve) {
-        ve = ee;
-        for (const ee of ne) ee()
+    function Hr(rr) {
+      if (rr !== fr) {
+        fr = rr;
+        for (const rr of ur) rr()
       }
     }
 
-    function ae(ee) {
-      var Me;
-      return "string" === typeof ee && ve && null !== (Me = be.get(ee.toLowerCase())) && void 0 !== Me ? Me : null
+    function Er(rr) {
+      var Lr;
+      return "string" === typeof rr && fr && null !== (Lr = lr.get(rr.toLowerCase())) && void 0 !== Lr ? Lr : null
     }
 
-    function oe(ee) {
-      return ne.add(ee), () => {
-        ne.delete(ee)
+    function Yr(rr) {
+      return ur.add(rr), () => {
+        ur.delete(rr)
       }
     }
   },
-  38450: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => fe,
-      i: () => Ne
+  38154: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => sr,
+      f: () => Cr
     });
-    var Be = Pe(9289);
+    var pr = tr(9279);
 
-    function fe(ee) {
-      const [Me, Pe, , , Be] = ee.icon;
+    function sr(rr) {
+      const [Lr, tr, , , pr] = rr.icon;
       return {
-        width: Me,
-        height: Pe,
-        path: "string" === typeof Be ? Be : Be.join(" ")
+        width: Lr,
+        height: tr,
+        path: "string" === typeof pr ? pr : pr.join(" ")
       }
     }
-    const Ee = new Map([
-      ["trophy", fe(Be.f)]
+    const Kr = new Map([
+      ["trophy", sr(pr.d)]
     ]);
 
-    function Ne(ee) {
-      var Me;
-      return null !== (Me = Ee.get(ee)) && void 0 !== Me ? Me : null
+    function Cr(rr) {
+      var Lr;
+      return null !== (Lr = Kr.get(rr)) && void 0 !== Lr ? Lr : null
     }
   },
-  38529: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      A: () => me,
-      D: () => Oe,
-      H: () => Re,
-      K: () => Ze,
-      e: () => fe,
-      g: () => ie,
-      i: () => Ne,
-      j: () => de,
-      m: () => ue,
-      n: () => ke,
-      q: () => Se,
-      t: () => Ee,
-      x: () => Ue,
-      y: () => Ke
+  38227: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      C: () => ar,
+      D: () => er,
+      E: () => Zr,
+      G: () => wr,
+      d: () => sr,
+      g: () => qr,
+      i: () => Cr,
+      m: () => Br,
+      o: () => vr,
+      q: () => yr,
+      t: () => xr,
+      u: () => Kr,
+      v: () => Rr,
+      z: () => Nr
     });
-    var Be = Pe(2239);
-    const fe = [{
+    var pr = tr(2203);
+    const sr = [{
       numLines: 7,
       charsPerLine: 16,
       uiFontSize: 3.3,
@@ -490,68 +490,68 @@ export const modules = {
       ingameFontSize: 58
     }];
 
-    function Ee(ee) {
-      return (0, Be.w)(ee.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+    function Kr(rr) {
+      return (0, pr.u)(rr.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
     }
 
-    function Ne(ee, Me) {
+    function Cr(rr, Lr) {
       const {
-        numLines: Pe,
-        charsPerLine: Be
-      } = fe[Me];
-      return re(ee, Pe, Be, !1)
+        numLines: tr,
+        charsPerLine: pr
+      } = sr[Lr];
+      return jr(rr, tr, pr, !1)
     }
-    const Qe = 7 / 8,
-      Fe = .25,
-      ge = 8;
+    const br = 7 / 8,
+      kr = .25,
+      Sr = 8;
 
-    function Ue(ee, Me) {
+    function Rr(rr, Lr) {
       return {
-        width: Math.min(ee, ge) - 2 * Fe,
-        height: Math.min(Me, ge) - 2 * Fe
+        width: Math.min(rr, Sr) - 2 * kr,
+        height: Math.min(Lr, Sr) - 2 * kr
       }
     }
 
-    function Ke(ee, Me, Pe) {
-      const Be = Ue(ee, Me),
+    function Nr(rr, Lr, tr) {
+      const pr = Rr(rr, Lr),
         {
-          numLines: Ee,
-          charsPerLine: Ne
-        } = fe[Pe];
+          numLines: Kr,
+          charsPerLine: Cr
+        } = sr[tr];
       return {
-        numLines: Math.max(1, Math.floor(Ee / Qe * Be.height)),
-        charsPerLine: Math.max(1, Math.floor(Ne * Be.width))
+        numLines: Math.max(1, Math.floor(Kr / br * pr.height)),
+        charsPerLine: Math.max(1, Math.floor(Cr * pr.width))
       }
     }
 
-    function ke(ee, Me, Pe, Be) {
+    function yr(rr, Lr, tr, pr) {
       const {
-        numLines: fe,
-        charsPerLine: Ee
-      } = Ke(Pe, Be, Me);
-      return re(ee, fe, Ee, !1)
+        numLines: sr,
+        charsPerLine: Kr
+      } = Nr(tr, pr, Lr);
+      return jr(rr, sr, Kr, !1)
     }
-    const ie = 32e3;
+    const qr = 32e3;
 
-    function de(ee) {
-      return ee.slice(0, ie)
+    function Br(rr) {
+      return rr.slice(0, qr)
     }
-    const me = 512e3,
-      Oe = 64,
-      Re = me;
+    const ar = 512e3,
+      er = 64,
+      Zr = ar;
 
-    function ue(ee, Me) {
-      const Pe = Math.max(0, Re - Me),
-        Be = Math.min(me, Pe);
-      return ee.slice(0, Be)
+    function vr(rr, Lr) {
+      const tr = Math.max(0, Zr - Lr),
+        pr = Math.min(ar, tr);
+      return rr.slice(0, pr)
     }
-    const Ze = {
+    const wr = {
       book: {
         numLines: 13,
         charsPerLine: 19,
         uiFontSize: 1.95
       },
-      JN: {
+      dC: {
         numLines: 1,
         charsPerLine: 19,
         uiFontSize: 1.95
@@ -563,25 +563,25 @@ export const modules = {
       }
     };
 
-    function Se(ee, Me) {
+    function xr(rr, Lr) {
       const {
-        numLines: Pe,
-        charsPerLine: Be
-      } = Ze[Me];
-      return re(ee, Pe, Be, !1)
+        numLines: tr,
+        charsPerLine: pr
+      } = wr[Lr];
+      return jr(rr, tr, pr, !1)
     }
 
-    function re(ee, Me, Pe, Be, fe) {
-      (fe || Be) && (ee = ee.slice(0, null !== fe && void 0 !== fe ? fe : Me * Pe));
-      const Ee = ee.split("\n");
-      if (Ee.length > Me && Ee.splice(Me, Ee.length - Me), !Be)
-        for (let Ne = 0; Ne < Ee.length; Ne++) {
-          const ee = Ee[Ne];
-          ee.length > Pe && (Ee[Ne] = ee.substring(0, Pe), Ee.length < Me && Ee.splice(Ne + 1, 0, ee.substring(Pe)))
+    function jr(rr, Lr, tr, pr, sr) {
+      (sr || pr) && (rr = rr.slice(0, null !== sr && void 0 !== sr ? sr : Lr * tr));
+      const Kr = rr.split("\n");
+      if (Kr.length > Lr && Kr.splice(Lr, Kr.length - Lr), !pr)
+        for (let Cr = 0; Cr < Kr.length; Cr++) {
+          const rr = Kr[Cr];
+          rr.length > tr && (Kr[Cr] = rr.substring(0, tr), Kr.length < Lr && Kr.splice(Cr + 1, 0, rr.substring(tr)))
         }
-      return Ee.join("\n")
+      return Kr.join("\n")
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

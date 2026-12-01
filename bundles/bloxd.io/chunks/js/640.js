@@ -1,433 +1,433 @@
 export const id = 640;
 export const ids = [640];
 export const modules = {
-  55434: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => ge
+  55037: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Sr
     });
-    var Be = Pe(39549),
-      fe = Pe(39582),
-      Ee = Pe(42996),
-      Ne = Pe(39558),
-      Qe = Pe(39674);
-    class Fe {
-      constructor(ee, Me, Pe, Be) {
-        this.name = ee, this.worldAxisForNormal = Me, this.worldAxisForFileX = Pe, this.worldAxisForFileY = Be
+    var pr = tr(39282),
+      sr = tr(39319),
+      Kr = tr(42762),
+      Cr = tr(39287),
+      br = tr(39406);
+    class kr {
+      constructor(rr, Lr, tr, pr) {
+        this.name = rr, this.worldAxisForNormal = Lr, this.worldAxisForFileX = tr, this.worldAxisForFileY = pr
       }
     }
-    class ge {
-      static _NearestPow2Floor(ee) {
-        return ee <= 1 ? 1 : 1 << Math.floor(Math.log2(ee))
+    class Sr {
+      static _NearestPow2Floor(rr) {
+        return rr <= 1 ? 1 : 1 << Math.floor(Math.log2(rr))
       }
-      static ConvertCubeMapTextureToSphericalPolynomial(ee) {
-        if (!ee.isCube) return null;
-        ee.oW()?.xd().flushFramebuffer();
-        const Me = ee.getSize().width,
-          Pe = ee._sphericalPolynomialTargetSize,
-          Be = Pe > 0 ? this._NearestPow2Floor(Pe) : 0,
-          fe = !ee.noMipmap && !0 === ee._texture?.generateMipMaps,
-          Ee = Be > 0 && Be < Me && fe,
-          Ne = Ee ? Math.max(0, Math.round(Math.log2(Me / Be))) : 0,
-          Qe = Ee ? Math.max(1, Math.floor(Me / Math.pow(2, Ne))) : Me,
-          Fe = ee.readPixels(0, Ne, void 0, !1),
-          ge = ee.readPixels(1, Ne, void 0, !1);
-        let Ue, Ke;
-        ee.isRenderTarget ? (Ue = ee.readPixels(3, Ne, void 0, !1), Ke = ee.readPixels(2, Ne, void 0, !1)) : (Ue = ee.readPixels(2, Ne, void 0, !1), Ke = ee.readPixels(3, Ne, void 0, !1));
-        const ke = ee.readPixels(4, Ne, void 0, !1),
-          ie = ee.readPixels(5, Ne, void 0, !1),
-          de = ee.gammaSpace,
-          me = Be > 0 && Be < Me && !Ee;
-        return new Promise((ee => {
-          Promise.all([ge, Fe, Ue, Ke, ke, ie]).then((Pe => {
-            let [fe, Ee, Ne, Fe, ge, Ue] = Pe, Ke = Qe;
-            if (me) {
-              const ee = 4;
-              fe = this._DownsampleFace(fe, Me, Be, ee), Ee = this._DownsampleFace(Ee, Me, Be, ee), Ne = this._DownsampleFace(Ne, Me, Be, ee), Fe = this._DownsampleFace(Fe, Me, Be, ee), ge = this._DownsampleFace(ge, Me, Be, ee), Ue = this._DownsampleFace(Ue, Me, Be, ee), Ke = Be
+      static ConvertCubeMapTextureToSphericalPolynomial(rr) {
+        if (!rr.isCube) return null;
+        rr.rM()?.zB().flushFramebuffer();
+        const Lr = rr.getSize().width,
+          tr = rr._sphericalPolynomialTargetSize,
+          pr = tr > 0 ? this._NearestPow2Floor(tr) : 0,
+          sr = !rr.noMipmap && !0 === rr._texture?.generateMipMaps,
+          Kr = pr > 0 && pr < Lr && sr,
+          Cr = Kr ? Math.max(0, Math.round(Math.log2(Lr / pr))) : 0,
+          br = Kr ? Math.max(1, Math.floor(Lr / Math.pow(2, Cr))) : Lr,
+          kr = rr.readPixels(0, Cr, void 0, !1),
+          Sr = rr.readPixels(1, Cr, void 0, !1);
+        let Rr, Nr;
+        rr.isRenderTarget ? (Rr = rr.readPixels(3, Cr, void 0, !1), Nr = rr.readPixels(2, Cr, void 0, !1)) : (Rr = rr.readPixels(2, Cr, void 0, !1), Nr = rr.readPixels(3, Cr, void 0, !1));
+        const yr = rr.readPixels(4, Cr, void 0, !1),
+          qr = rr.readPixels(5, Cr, void 0, !1),
+          Br = rr.gammaSpace,
+          ar = pr > 0 && pr < Lr && !Kr;
+        return new Promise((rr => {
+          Promise.all([Sr, kr, Rr, Nr, yr, qr]).then((tr => {
+            let [sr, Kr, Cr, kr, Sr, Rr] = tr, Nr = br;
+            if (ar) {
+              const rr = 4;
+              sr = this._DownsampleFace(sr, Lr, pr, rr), Kr = this._DownsampleFace(Kr, Lr, pr, rr), Cr = this._DownsampleFace(Cr, Lr, pr, rr), kr = this._DownsampleFace(kr, Lr, pr, rr), Sr = this._DownsampleFace(Sr, Lr, pr, rr), Rr = this._DownsampleFace(Rr, Lr, pr, rr), Nr = pr
             }
-            const ke = {
-              size: Ke,
-              right: Ee,
-              left: fe,
-              up: Ne,
-              down: Fe,
-              front: ge,
-              back: Ue,
+            const yr = {
+              size: Nr,
+              right: Kr,
+              left: sr,
+              up: Cr,
+              down: kr,
+              front: Sr,
+              back: Rr,
               format: 5,
-              type: fe instanceof Float32Array ? 1 : 0,
-              gammaSpace: de
+              type: sr instanceof Float32Array ? 1 : 0,
+              gammaSpace: Br
             };
-            ee(this.ConvertCubeMapToSphericalPolynomial(ke))
+            rr(this.ConvertCubeMapToSphericalPolynomial(yr))
           }))
         }))
       }
-      static _AreaElement(ee, Me) {
-        return Math.atan2(ee * Me, Math.sqrt(ee * ee + Me * Me + 1))
+      static _AreaElement(rr, Lr) {
+        return Math.atan2(rr * Lr, Math.sqrt(rr * rr + Lr * Lr + 1))
       }
-      static _DownsampleFace(ee, Me, Pe, Be) {
-        const fe = ee instanceof Float32Array ? ee : Float32Array.from(ee),
-          Ee = Pe * Pe * Be,
-          Ne = new Float32Array(Ee),
-          Qe = Me / Pe,
-          Fe = 1 / (Qe * Qe);
-        for (let Ue = 0; Ue < Pe; Ue++) {
-          const ee = Math.floor(Ue * Qe),
-            Ee = Math.floor((Ue + 1) * Qe);
-          for (let ge = 0; ge < Pe; ge++) {
-            const Ke = Math.floor(ge * Qe),
-              ke = Math.floor((ge + 1) * Qe),
-              ie = (Ue * Pe + ge) * Be;
-            for (let Pe = 0; Pe < Be; Pe++) {
-              let Qe = 0;
-              for (let Ne = ee; Ne < Ee; Ne++)
-                for (let ee = Ke; ee < ke; ee++) Qe += fe[(Ne * Me + ee) * Be + Pe];
-              Ne[ie + Pe] = Qe * Fe
+      static _DownsampleFace(rr, Lr, tr, pr) {
+        const sr = rr instanceof Float32Array ? rr : Float32Array.from(rr),
+          Kr = tr * tr * pr,
+          Cr = new Float32Array(Kr),
+          br = Lr / tr,
+          kr = 1 / (br * br);
+        for (let Rr = 0; Rr < tr; Rr++) {
+          const rr = Math.floor(Rr * br),
+            Kr = Math.floor((Rr + 1) * br);
+          for (let Sr = 0; Sr < tr; Sr++) {
+            const Nr = Math.floor(Sr * br),
+              yr = Math.floor((Sr + 1) * br),
+              qr = (Rr * tr + Sr) * pr;
+            for (let tr = 0; tr < pr; tr++) {
+              let br = 0;
+              for (let Cr = rr; Cr < Kr; Cr++)
+                for (let rr = Nr; rr < yr; rr++) br += sr[(Cr * Lr + rr) * pr + tr];
+              Cr[qr + tr] = br * kr
             }
           }
         }
-        if (ee instanceof Float32Array) return Ne;
-        const ge = new(0, ee.constructor)(Ee);
-        for (let Ue = 0; Ue < Ee; Ue++) ge[Ue] = Ne[Ue] + .5 | 0;
-        return ge
+        if (rr instanceof Float32Array) return Cr;
+        const Sr = new(0, rr.constructor)(Kr);
+        for (let Rr = 0; Rr < Kr; Rr++) Sr[Rr] = Cr[Rr] + .5 | 0;
+        return Sr
       }
-      static ConvertCubeMapToSphericalPolynomial(ee) {
-        let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const Pe = Me > 0 ? this._NearestPow2Floor(Me) : 0;
-        if (Pe > 0 && ee.size > Pe) {
-          const Me = 5 === ee.format ? 4 : 3,
-            Be = ["right", "left", "up", "down", "front", "back"],
-            fe = {};
-          for (const Ee of Be) fe[Ee] = this._DownsampleFace(ee[Ee], ee.size, Pe, Me);
-          ee = {
-            ...ee,
-            ...fe,
-            size: Pe
+      static ConvertCubeMapToSphericalPolynomial(rr) {
+        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const tr = Lr > 0 ? this._NearestPow2Floor(Lr) : 0;
+        if (tr > 0 && rr.size > tr) {
+          const Lr = 5 === rr.format ? 4 : 3,
+            pr = ["right", "left", "up", "down", "front", "back"],
+            sr = {};
+          for (const Kr of pr) sr[Kr] = this._DownsampleFace(rr[Kr], rr.size, tr, Lr);
+          rr = {
+            ...rr,
+            ...sr,
+            size: tr
           }
         }
-        const Be = new Ee.e;
-        let Fe = 0;
-        const ge = 2 / ee.size,
-          Ue = ge,
-          Ke = .5 * ge,
-          ke = Ke - 1;
-        for (let Ee = 0; Ee < 6; Ee++) {
-          const Me = this._FileFaces[Ee],
-            Pe = ee[Me.name];
-          let ie = ke;
-          const de = 5 === ee.format ? 4 : 3;
-          for (let Ee = 0; Ee < ee.size; Ee++) {
-            let me = ke;
-            for (let Ue = 0; Ue < ee.size; Ue++) {
-              const ke = Me.worldAxisForFileX.scale(me).add(Me.worldAxisForFileY.scale(ie)).add(Me.worldAxisForNormal);
-              ke.normalize();
-              const Oe = this._AreaElement(me - Ke, ie - Ke) - this._AreaElement(me - Ke, ie + Ke) - this._AreaElement(me + Ke, ie - Ke) + this._AreaElement(me + Ke, ie + Ke);
-              let Re = Pe[Ee * ee.size * de + Ue * de + 0],
-                ue = Pe[Ee * ee.size * de + Ue * de + 1],
-                Ze = Pe[Ee * ee.size * de + Ue * de + 2];
-              isNaN(Re) && (Re = 0), isNaN(ue) && (ue = 0), isNaN(Ze) && (Ze = 0), 0 === ee.type && (Re /= 255, ue /= 255, Ze /= 255), ee.gammaSpace && (Re = Math.pow((0, fe.Clamp)(Re), Ne.i), ue = Math.pow((0, fe.Clamp)(ue), Ne.i), Ze = Math.pow((0, fe.Clamp)(Ze), Ne.i));
-              const Se = this.MAX_HDRI_VALUE;
+        const pr = new Kr.e;
+        let kr = 0;
+        const Sr = 2 / rr.size,
+          Rr = Sr,
+          Nr = .5 * Sr,
+          yr = Nr - 1;
+        for (let Kr = 0; Kr < 6; Kr++) {
+          const Lr = this._FileFaces[Kr],
+            tr = rr[Lr.name];
+          let qr = yr;
+          const Br = 5 === rr.format ? 4 : 3;
+          for (let Kr = 0; Kr < rr.size; Kr++) {
+            let ar = yr;
+            for (let Rr = 0; Rr < rr.size; Rr++) {
+              const yr = Lr.worldAxisForFileX.scale(ar).add(Lr.worldAxisForFileY.scale(qr)).add(Lr.worldAxisForNormal);
+              yr.normalize();
+              const er = this._AreaElement(ar - Nr, qr - Nr) - this._AreaElement(ar - Nr, qr + Nr) - this._AreaElement(ar + Nr, qr - Nr) + this._AreaElement(ar + Nr, qr + Nr);
+              let Zr = tr[Kr * rr.size * Br + Rr * Br + 0],
+                vr = tr[Kr * rr.size * Br + Rr * Br + 1],
+                wr = tr[Kr * rr.size * Br + Rr * Br + 2];
+              isNaN(Zr) && (Zr = 0), isNaN(vr) && (vr = 0), isNaN(wr) && (wr = 0), 0 === rr.type && (Zr /= 255, vr /= 255, wr /= 255), rr.gammaSpace && (Zr = Math.pow((0, sr.Clamp)(Zr), Cr.f), vr = Math.pow((0, sr.Clamp)(vr), Cr.f), wr = Math.pow((0, sr.Clamp)(wr), Cr.f));
+              const xr = this.MAX_HDRI_VALUE;
               if (this.PRESERVE_CLAMPED_COLORS) {
-                const ee = Math.max(Re, ue, Ze);
-                if (ee > Se) {
-                  const Me = Se / ee;
-                  Re *= Me, ue *= Me, Ze *= Me
+                const rr = Math.max(Zr, vr, wr);
+                if (rr > xr) {
+                  const Lr = xr / rr;
+                  Zr *= Lr, vr *= Lr, wr *= Lr
                 }
-              } else Re = (0, fe.Clamp)(Re, 0, Se), ue = (0, fe.Clamp)(ue, 0, Se), Ze = (0, fe.Clamp)(Ze, 0, Se);
-              const re = new Qe.b(Re, ue, Ze);
-              Be.addLight(ke, re, Oe), Fe += Oe, me += ge
+              } else Zr = (0, sr.Clamp)(Zr, 0, xr), vr = (0, sr.Clamp)(vr, 0, xr), wr = (0, sr.Clamp)(wr, 0, xr);
+              const jr = new br.d(Zr, vr, wr);
+              pr.addLight(yr, jr, er), kr += er, ar += Sr
             }
-            ie += Ue
+            qr += Rr
           }
         }
-        const ie = 6 * (4 * Math.PI) / 6 / Fe;
-        return Be.scaleInPlace(ie), Be.convertIncidentRadianceToIrradiance(), Be.convertIrradianceToLambertianRadiance(), Ee.h.FromHarmonics(Be)
+        const qr = 6 * (4 * Math.PI) / 6 / kr;
+        return pr.scaleInPlace(qr), pr.convertIncidentRadianceToIrradiance(), pr.convertIrradianceToLambertianRadiance(), Kr.i.FromHarmonics(pr)
       }
     }
-    ge._FileFaces = [new Fe("right", new Be.v(1, 0, 0), new Be.v(0, 0, -1), new Be.v(0, -1, 0)), new Fe("left", new Be.v(-1, 0, 0), new Be.v(0, 0, 1), new Be.v(0, -1, 0)), new Fe("up", new Be.v(0, 1, 0), new Be.v(1, 0, 0), new Be.v(0, 0, 1)), new Fe("down", new Be.v(0, -1, 0), new Be.v(1, 0, 0), new Be.v(0, 0, -1)), new Fe("front", new Be.v(0, 0, 1), new Be.v(1, 0, 0), new Be.v(0, -1, 0)), new Fe("back", new Be.v(0, 0, -1), new Be.v(-1, 0, 0), new Be.v(0, -1, 0))], ge.MAX_HDRI_VALUE = 4096, ge.PRESERVE_CLAMPED_COLORS = !1
+    Sr._FileFaces = [new kr("right", new pr.r(1, 0, 0), new pr.r(0, 0, -1), new pr.r(0, -1, 0)), new kr("left", new pr.r(-1, 0, 0), new pr.r(0, 0, 1), new pr.r(0, -1, 0)), new kr("up", new pr.r(0, 1, 0), new pr.r(1, 0, 0), new pr.r(0, 0, 1)), new kr("down", new pr.r(0, -1, 0), new pr.r(1, 0, 0), new pr.r(0, 0, -1)), new kr("front", new pr.r(0, 0, 1), new pr.r(1, 0, 0), new pr.r(0, -1, 0)), new kr("back", new pr.r(0, 0, -1), new pr.r(-1, 0, 0), new pr.r(0, -1, 0))], Sr.MAX_HDRI_VALUE = 4096, Sr.PRESERVE_CLAMPED_COLORS = !1
   },
-  55431: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      DDSTools: () => de
+  55034: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      DDSTools: () => Br
     });
-    var Be = Pe(39582),
-      fe = Pe(41287),
-      Ee = Pe(55434),
-      Ne = Pe(43083);
-    const Qe = 131072,
-      Fe = 131072;
+    var pr = tr(39319),
+      sr = tr(41029),
+      Kr = tr(55037),
+      Cr = tr(42839);
+    const br = 131072,
+      kr = 131072;
 
-    function ge(ee) {
-      return ee.charCodeAt(0) + (ee.charCodeAt(1) << 8) + (ee.charCodeAt(2) << 16) + (ee.charCodeAt(3) << 24)
+    function Sr(rr) {
+      return rr.charCodeAt(0) + (rr.charCodeAt(1) << 8) + (rr.charCodeAt(2) << 16) + (rr.charCodeAt(3) << 24)
     }
-    const Ue = ge("DXT1"),
-      Ke = ge("DXT3"),
-      ke = ge("DXT5"),
-      ie = ge("DX10");
-    class de {
-      static GetDDSInfo(ee) {
-        const Me = new Int32Array(ee.buffer, ee.byteOffset, 31),
-          Pe = new Int32Array(ee.buffer, ee.byteOffset, 35);
-        let Be = 1;
-        Me[2] & Qe && (Be = Math.max(1, Me[7]));
-        const fe = Me[21],
-          Ee = fe === ie ? Pe[32] : 0;
-        let Ne = 0;
-        switch (fe) {
+    const Rr = Sr("DXT1"),
+      Nr = Sr("DXT3"),
+      yr = Sr("DXT5"),
+      qr = Sr("DX10");
+    class Br {
+      static GetDDSInfo(rr) {
+        const Lr = new Int32Array(rr.buffer, rr.byteOffset, 31),
+          tr = new Int32Array(rr.buffer, rr.byteOffset, 35);
+        let pr = 1;
+        Lr[2] & br && (pr = Math.max(1, Lr[7]));
+        const sr = Lr[21],
+          Kr = sr === qr ? tr[32] : 0;
+        let Cr = 0;
+        switch (sr) {
           case 113:
-            Ne = 2;
+            Cr = 2;
             break;
           case 116:
-            Ne = 1;
+            Cr = 1;
             break;
-          case ie:
-            if (10 === Ee) {
-              Ne = 2;
+          case qr:
+            if (10 === Kr) {
+              Cr = 2;
               break
             }
-            if (2 === Ee) {
-              Ne = 1;
+            if (2 === Kr) {
+              Cr = 1;
               break
             }
         }
         return {
-          width: Me[4],
-          height: Me[3],
-          mipmapCount: Be,
-          isFourCC: 4 === (4 & Me[20]),
-          isRGB: 64 === (64 & Me[20]),
-          isLuminance: (Me[20] & Fe) === Fe,
-          isCube: 512 === (512 & Me[28]),
-          isCompressed: fe === Ue || fe === Ke || fe === ke,
-          dxgiFormat: Ee,
-          textureType: Ne
+          width: Lr[4],
+          height: Lr[3],
+          mipmapCount: pr,
+          isFourCC: 4 === (4 & Lr[20]),
+          isRGB: 64 === (64 & Lr[20]),
+          isLuminance: (Lr[20] & kr) === kr,
+          isCube: 512 === (512 & Lr[28]),
+          isCompressed: sr === Rr || sr === Nr || sr === yr,
+          dxgiFormat: Kr,
+          textureType: Cr
         }
       }
-      static _GetHalfFloatAsFloatRGBAArrayBuffer(ee, Me, Pe, Be, fe, Ee) {
-        const Qe = new Float32Array(Be),
-          Fe = new Uint16Array(fe, Pe);
-        let ge = 0;
-        for (let Ue = 0; Ue < Me; Ue++)
-          for (let Me = 0; Me < ee; Me++) {
-            const Pe = 4 * (Me + Ue * ee);
-            Qe[ge] = (0, Ne.c)(Fe[Pe]), Qe[ge + 1] = (0, Ne.c)(Fe[Pe + 1]), Qe[ge + 2] = (0, Ne.c)(Fe[Pe + 2]), de.StoreLODInAlphaChannel ? Qe[ge + 3] = Ee : Qe[ge + 3] = (0, Ne.c)(Fe[Pe + 3]), ge += 4
+      static _GetHalfFloatAsFloatRGBAArrayBuffer(rr, Lr, tr, pr, sr, Kr) {
+        const br = new Float32Array(pr),
+          kr = new Uint16Array(sr, tr);
+        let Sr = 0;
+        for (let Rr = 0; Rr < Lr; Rr++)
+          for (let Lr = 0; Lr < rr; Lr++) {
+            const tr = 4 * (Lr + Rr * rr);
+            br[Sr] = (0, Cr.c)(kr[tr]), br[Sr + 1] = (0, Cr.c)(kr[tr + 1]), br[Sr + 2] = (0, Cr.c)(kr[tr + 2]), Br.StoreLODInAlphaChannel ? br[Sr + 3] = Kr : br[Sr + 3] = (0, Cr.c)(kr[tr + 3]), Sr += 4
           }
-        return Qe
+        return br
       }
-      static _GetHalfFloatRGBAArrayBuffer(ee, Me, Pe, Be, fe, Ee) {
-        if (de.StoreLODInAlphaChannel) {
-          const Qe = new Uint16Array(Be),
-            Fe = new Uint16Array(fe, Pe);
-          let ge = 0;
-          for (let Pe = 0; Pe < Me; Pe++)
-            for (let Me = 0; Me < ee; Me++) {
-              const Be = 4 * (Me + Pe * ee);
-              Qe[ge] = Fe[Be], Qe[ge + 1] = Fe[Be + 1], Qe[ge + 2] = Fe[Be + 2], Qe[ge + 3] = (0, Ne.h)(Ee), ge += 4
+      static _GetHalfFloatRGBAArrayBuffer(rr, Lr, tr, pr, sr, Kr) {
+        if (Br.StoreLODInAlphaChannel) {
+          const br = new Uint16Array(pr),
+            kr = new Uint16Array(sr, tr);
+          let Sr = 0;
+          for (let tr = 0; tr < Lr; tr++)
+            for (let Lr = 0; Lr < rr; Lr++) {
+              const pr = 4 * (Lr + tr * rr);
+              br[Sr] = kr[pr], br[Sr + 1] = kr[pr + 1], br[Sr + 2] = kr[pr + 2], br[Sr + 3] = (0, Cr.i)(Kr), Sr += 4
             }
-          return Qe
+          return br
         }
-        return new Uint16Array(fe, Pe, Be)
+        return new Uint16Array(sr, tr, pr)
       }
-      static _GetFloatRGBAArrayBuffer(ee, Me, Pe, Be, fe, Ee) {
-        if (de.StoreLODInAlphaChannel) {
-          const Ne = new Float32Array(Be),
-            Qe = new Float32Array(fe, Pe);
-          let Fe = 0;
-          for (let Pe = 0; Pe < Me; Pe++)
-            for (let Me = 0; Me < ee; Me++) {
-              const Be = 4 * (Me + Pe * ee);
-              Ne[Fe] = Qe[Be], Ne[Fe + 1] = Qe[Be + 1], Ne[Fe + 2] = Qe[Be + 2], Ne[Fe + 3] = Ee, Fe += 4
+      static _GetFloatRGBAArrayBuffer(rr, Lr, tr, pr, sr, Kr) {
+        if (Br.StoreLODInAlphaChannel) {
+          const Cr = new Float32Array(pr),
+            br = new Float32Array(sr, tr);
+          let kr = 0;
+          for (let tr = 0; tr < Lr; tr++)
+            for (let Lr = 0; Lr < rr; Lr++) {
+              const pr = 4 * (Lr + tr * rr);
+              Cr[kr] = br[pr], Cr[kr + 1] = br[pr + 1], Cr[kr + 2] = br[pr + 2], Cr[kr + 3] = Kr, kr += 4
             }
-          return Ne
+          return Cr
         }
-        return new Float32Array(fe, Pe, Be)
+        return new Float32Array(sr, tr, pr)
       }
-      static _GetFloatAsHalfFloatRGBAArrayBuffer(ee, Me, Pe, Be, fe, Ee) {
-        const Qe = new Uint16Array(Be),
-          Fe = new Float32Array(fe, Pe);
-        let ge = 0;
-        for (let Ue = 0; Ue < Me; Ue++)
-          for (let Me = 0; Me < ee; Me++) Qe[ge] = (0, Ne.h)(Fe[ge]), Qe[ge + 1] = (0, Ne.h)(Fe[ge + 1]), Qe[ge + 2] = (0, Ne.h)(Fe[ge + 2]), de.StoreLODInAlphaChannel ? Qe[ge + 3] = (0, Ne.h)(Ee) : Qe[ge + 3] = (0, Ne.h)(Fe[ge + 3]), ge += 4;
-        return Qe
+      static _GetFloatAsHalfFloatRGBAArrayBuffer(rr, Lr, tr, pr, sr, Kr) {
+        const br = new Uint16Array(pr),
+          kr = new Float32Array(sr, tr);
+        let Sr = 0;
+        for (let Rr = 0; Rr < Lr; Rr++)
+          for (let Lr = 0; Lr < rr; Lr++) br[Sr] = (0, Cr.i)(kr[Sr]), br[Sr + 1] = (0, Cr.i)(kr[Sr + 1]), br[Sr + 2] = (0, Cr.i)(kr[Sr + 2]), Br.StoreLODInAlphaChannel ? br[Sr + 3] = (0, Cr.i)(Kr) : br[Sr + 3] = (0, Cr.i)(kr[Sr + 3]), Sr += 4;
+        return br
       }
-      static _GetFloatAsUIntRGBAArrayBuffer(ee, Me, Pe, fe, Ee, Ne) {
-        const Qe = new Uint8Array(fe),
-          Fe = new Float32Array(Ee, Pe);
-        let ge = 0;
-        for (let Ue = 0; Ue < Me; Ue++)
-          for (let Me = 0; Me < ee; Me++) {
-            const Pe = 4 * (Me + Ue * ee);
-            Qe[ge] = 255 * (0, Be.Clamp)(Fe[Pe]), Qe[ge + 1] = 255 * (0, Be.Clamp)(Fe[Pe + 1]), Qe[ge + 2] = 255 * (0, Be.Clamp)(Fe[Pe + 2]), de.StoreLODInAlphaChannel ? Qe[ge + 3] = Ne : Qe[ge + 3] = 255 * (0, Be.Clamp)(Fe[Pe + 3]), ge += 4
+      static _GetFloatAsUIntRGBAArrayBuffer(rr, Lr, tr, sr, Kr, Cr) {
+        const br = new Uint8Array(sr),
+          kr = new Float32Array(Kr, tr);
+        let Sr = 0;
+        for (let Rr = 0; Rr < Lr; Rr++)
+          for (let Lr = 0; Lr < rr; Lr++) {
+            const tr = 4 * (Lr + Rr * rr);
+            br[Sr] = 255 * (0, pr.Clamp)(kr[tr]), br[Sr + 1] = 255 * (0, pr.Clamp)(kr[tr + 1]), br[Sr + 2] = 255 * (0, pr.Clamp)(kr[tr + 2]), Br.StoreLODInAlphaChannel ? br[Sr + 3] = Cr : br[Sr + 3] = 255 * (0, pr.Clamp)(kr[tr + 3]), Sr += 4
           }
-        return Qe
+        return br
       }
-      static _GetHalfFloatAsUIntRGBAArrayBuffer(ee, Me, Pe, fe, Ee, Qe) {
-        const Fe = new Uint8Array(fe),
-          ge = new Uint16Array(Ee, Pe);
-        let Ue = 0;
-        for (let Ke = 0; Ke < Me; Ke++)
-          for (let Me = 0; Me < ee; Me++) {
-            const Pe = 4 * (Me + Ke * ee);
-            Fe[Ue] = 255 * (0, Be.Clamp)((0, Ne.c)(ge[Pe])), Fe[Ue + 1] = 255 * (0, Be.Clamp)((0, Ne.c)(ge[Pe + 1])), Fe[Ue + 2] = 255 * (0, Be.Clamp)((0, Ne.c)(ge[Pe + 2])), de.StoreLODInAlphaChannel ? Fe[Ue + 3] = Qe : Fe[Ue + 3] = 255 * (0, Be.Clamp)((0, Ne.c)(ge[Pe + 3])), Ue += 4
+      static _GetHalfFloatAsUIntRGBAArrayBuffer(rr, Lr, tr, sr, Kr, br) {
+        const kr = new Uint8Array(sr),
+          Sr = new Uint16Array(Kr, tr);
+        let Rr = 0;
+        for (let Nr = 0; Nr < Lr; Nr++)
+          for (let Lr = 0; Lr < rr; Lr++) {
+            const tr = 4 * (Lr + Nr * rr);
+            kr[Rr] = 255 * (0, pr.Clamp)((0, Cr.c)(Sr[tr])), kr[Rr + 1] = 255 * (0, pr.Clamp)((0, Cr.c)(Sr[tr + 1])), kr[Rr + 2] = 255 * (0, pr.Clamp)((0, Cr.c)(Sr[tr + 2])), Br.StoreLODInAlphaChannel ? kr[Rr + 3] = br : kr[Rr + 3] = 255 * (0, pr.Clamp)((0, Cr.c)(Sr[tr + 3])), Rr += 4
           }
-        return Fe
+        return kr
       }
-      static _GetRGBAArrayBuffer(ee, Me, Pe, Be, fe, Ee, Ne, Qe, Fe) {
-        const ge = new Uint8Array(Be),
-          Ue = new Uint8Array(fe, Pe);
-        let Ke = 0;
-        for (let ke = 0; ke < Me; ke++)
-          for (let Me = 0; Me < ee; Me++) {
-            const Pe = 4 * (Me + ke * ee);
-            ge[Ke] = Ue[Pe + Ee], ge[Ke + 1] = Ue[Pe + Ne], ge[Ke + 2] = Ue[Pe + Qe], ge[Ke + 3] = Ue[Pe + Fe], Ke += 4
+      static _GetRGBAArrayBuffer(rr, Lr, tr, pr, sr, Kr, Cr, br, kr) {
+        const Sr = new Uint8Array(pr),
+          Rr = new Uint8Array(sr, tr);
+        let Nr = 0;
+        for (let yr = 0; yr < Lr; yr++)
+          for (let Lr = 0; Lr < rr; Lr++) {
+            const tr = 4 * (Lr + yr * rr);
+            Sr[Nr] = Rr[tr + Kr], Sr[Nr + 1] = Rr[tr + Cr], Sr[Nr + 2] = Rr[tr + br], Sr[Nr + 3] = Rr[tr + kr], Nr += 4
           }
-        return ge
+        return Sr
       }
-      static _ExtractLongWordOrder(ee) {
-        return 0 === ee || 255 === ee || -16777216 === ee ? 0 : 1 + de._ExtractLongWordOrder(ee >> 8)
+      static _ExtractLongWordOrder(rr) {
+        return 0 === rr || 255 === rr || -16777216 === rr ? 0 : 1 + Br._ExtractLongWordOrder(rr >> 8)
       }
-      static _GetRGBArrayBuffer(ee, Me, Pe, Be, fe, Ee, Ne, Qe) {
-        const Fe = new Uint8Array(Be),
-          ge = new Uint8Array(fe, Pe);
-        let Ue = 0;
-        for (let Ke = 0; Ke < Me; Ke++)
-          for (let Me = 0; Me < ee; Me++) {
-            const Pe = 3 * (Me + Ke * ee);
-            Fe[Ue] = ge[Pe + Ee], Fe[Ue + 1] = ge[Pe + Ne], Fe[Ue + 2] = ge[Pe + Qe], Ue += 3
+      static _GetRGBArrayBuffer(rr, Lr, tr, pr, sr, Kr, Cr, br) {
+        const kr = new Uint8Array(pr),
+          Sr = new Uint8Array(sr, tr);
+        let Rr = 0;
+        for (let Nr = 0; Nr < Lr; Nr++)
+          for (let Lr = 0; Lr < rr; Lr++) {
+            const tr = 3 * (Lr + Nr * rr);
+            kr[Rr] = Sr[tr + Kr], kr[Rr + 1] = Sr[tr + Cr], kr[Rr + 2] = Sr[tr + br], Rr += 3
           }
-        return Fe
+        return kr
       }
-      static _GetLuminanceArrayBuffer(ee, Me, Pe, Be, fe) {
-        const Ee = new Uint8Array(Be),
-          Ne = new Uint8Array(fe, Pe);
-        let Qe = 0;
-        for (let Fe = 0; Fe < Me; Fe++)
-          for (let Me = 0; Me < ee; Me++) {
-            const Pe = Me + Fe * ee;
-            Ee[Qe] = Ne[Pe], Qe++
+      static _GetLuminanceArrayBuffer(rr, Lr, tr, pr, sr) {
+        const Kr = new Uint8Array(pr),
+          Cr = new Uint8Array(sr, tr);
+        let br = 0;
+        for (let kr = 0; kr < Lr; kr++)
+          for (let Lr = 0; Lr < rr; Lr++) {
+            const tr = Lr + kr * rr;
+            Kr[br] = Cr[tr], br++
           }
-        return Ee
+        return Kr
       }
-      static UploadDDSLevels(ee, Me, Pe, Be, Ne, Fe) {
-        let ge = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : -1,
-          me = arguments.length > 7 ? arguments[7] : void 0,
-          Oe = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
-          Re = null;
-        Be.sphericalPolynomial && (Re = []);
-        const ue = !!ee.getCaps().s3tc;
-        Me.generateMipMaps = Ne;
-        const Ze = new Int32Array(Pe.buffer, Pe.byteOffset, 31);
-        let Se, re, Ie, De, be, ve, ne, Ae = 0,
-          ae = 0,
-          oe = 1;
-        if (542327876 !== Ze[0]) return void fe.d.Error("Invalid magic number in DDS header");
-        if (!Be.isFourCC && !Be.isRGB && !Be.isLuminance) return void fe.d.Error("Unsupported format, must contain a FourCC, RGB or LUMINANCE code");
-        if (Be.isCompressed && !ue) return void fe.d.Error("Compressed textures are not supported on this platform.");
-        let we = Ze[22];
-        De = Ze[1] + 4;
-        let Je = !1;
-        if (Be.isFourCC) switch (Se = Ze[21], Se) {
-          case Ue:
-            oe = 8, ae = 33777;
+      static UploadDDSLevels(rr, Lr, tr, pr, Cr, kr) {
+        let Sr = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : -1,
+          ar = arguments.length > 7 ? arguments[7] : void 0,
+          er = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
+          Zr = null;
+        pr.sphericalPolynomial && (Zr = []);
+        const vr = !!rr.getCaps().s3tc;
+        Lr.generateMipMaps = Cr;
+        const wr = new Int32Array(tr.buffer, tr.byteOffset, 31);
+        let xr, jr, gr, cr, lr, fr, ur, Hr = 0,
+          Er = 0,
+          Yr = 1;
+        if (542327876 !== wr[0]) return void sr.b.Error("Invalid magic number in DDS header");
+        if (!pr.isFourCC && !pr.isRGB && !pr.isLuminance) return void sr.b.Error("Unsupported format, must contain a FourCC, RGB or LUMINANCE code");
+        if (pr.isCompressed && !vr) return void sr.b.Error("Compressed textures are not supported on this platform.");
+        let Fr = wr[22];
+        cr = wr[1] + 4;
+        let ir = !1;
+        if (pr.isFourCC) switch (xr = wr[21], xr) {
+          case Rr:
+            Yr = 8, Er = 33777;
             break;
-          case Ke:
-            oe = 16, ae = 33778;
+          case Nr:
+            Yr = 16, Er = 33778;
             break;
-          case ke:
-            oe = 16, ae = 33779;
+          case yr:
+            Yr = 16, Er = 33779;
             break;
           case 113:
-            Je = !0, we = 64;
+            ir = !0, Fr = 64;
             break;
           case 116:
-            Je = !0, we = 128;
+            ir = !0, Fr = 128;
             break;
-          case ie: {
-            De += 20;
-            let ee = !1;
-            switch (Be.dxgiFormat) {
+          case qr: {
+            cr += 20;
+            let rr = !1;
+            switch (pr.dxgiFormat) {
               case 10:
-                Je = !0, we = 64, ee = !0;
+                ir = !0, Fr = 64, rr = !0;
                 break;
               case 2:
-                Je = !0, we = 128, ee = !0;
+                ir = !0, Fr = 128, rr = !0;
                 break;
               case 88:
-                Be.isRGB = !0, Be.isFourCC = !1, we = 32, ee = !0
+                pr.isRGB = !0, pr.isFourCC = !1, Fr = 32, rr = !0
             }
-            if (ee) break
+            if (rr) break
           }
           default:
-            return void fe.d.Error(["Unsupported FourCC code:", (Xe = Se, String.fromCharCode(255 & Xe, Xe >> 8 & 255, Xe >> 16 & 255, Xe >> 24 & 255))])
+            return void sr.b.Error(["Unsupported FourCC code:", (nr = xr, String.fromCharCode(255 & nr, nr >> 8 & 255, nr >> 16 & 255, nr >> 24 & 255))])
         }
-        var Xe;
-        const le = de._ExtractLongWordOrder(Ze[23]),
-          Ge = de._ExtractLongWordOrder(Ze[24]),
-          Ve = de._ExtractLongWordOrder(Ze[25]),
-          ye = de._ExtractLongWordOrder(Ze[26]);
-        Je && (ae = ee._getRGBABufferInternalSizedFormat(Be.textureType)), ve = 1, Ze[2] & Qe && !1 !== Ne && (ve = Math.max(1, Ze[7]));
-        const Le = me || 0,
-          Ce = ee.getCaps();
-        for (let fe = Le; fe < Fe; fe++) {
-          for (re = Ze[4], Ie = Ze[3], ne = 0; ne < ve; ++ne) {
-            if (-1 === ge || ge === ne) {
-              const Ee = -1 === ge ? ne : 0;
-              if (!Be.isCompressed && Be.isFourCC) {
-                Me.format = 5, Ae = re * Ie * 4;
-                let Be = null;
-                if (ee._badOS || ee._badDesktopOS || !Ce.textureHalfFloat && !Ce.textureFloat) 128 === we ? (Be = de._GetFloatAsUIntRGBAArrayBuffer(re, Ie, Pe.byteOffset + De, Ae, Pe.buffer, Ee), Re && 0 == Ee && Re.push(de._GetFloatRGBAArrayBuffer(re, Ie, Pe.byteOffset + De, Ae, Pe.buffer, Ee))) : 64 === we && (Be = de._GetHalfFloatAsUIntRGBAArrayBuffer(re, Ie, Pe.byteOffset + De, Ae, Pe.buffer, Ee), Re && 0 == Ee && Re.push(de._GetHalfFloatAsFloatRGBAArrayBuffer(re, Ie, Pe.byteOffset + De, Ae, Pe.buffer, Ee))), Me.type = 0;
+        var nr;
+        const Dr = Br._ExtractLongWordOrder(wr[23]),
+          Tr = Br._ExtractLongWordOrder(wr[24]),
+          Jr = Br._ExtractLongWordOrder(wr[25]),
+          Wr = Br._ExtractLongWordOrder(wr[26]);
+        ir && (Er = rr._getRGBABufferInternalSizedFormat(pr.textureType)), fr = 1, wr[2] & br && !1 !== Cr && (fr = Math.max(1, wr[7]));
+        const Pr = ar || 0,
+          or = rr.getCaps();
+        for (let sr = Pr; sr < kr; sr++) {
+          for (jr = wr[4], gr = wr[3], ur = 0; ur < fr; ++ur) {
+            if (-1 === Sr || Sr === ur) {
+              const Kr = -1 === Sr ? ur : 0;
+              if (!pr.isCompressed && pr.isFourCC) {
+                Lr.format = 5, Hr = jr * gr * 4;
+                let pr = null;
+                if (rr._badOS || rr._badDesktopOS || !or.textureHalfFloat && !or.textureFloat) 128 === Fr ? (pr = Br._GetFloatAsUIntRGBAArrayBuffer(jr, gr, tr.byteOffset + cr, Hr, tr.buffer, Kr), Zr && 0 == Kr && Zr.push(Br._GetFloatRGBAArrayBuffer(jr, gr, tr.byteOffset + cr, Hr, tr.buffer, Kr))) : 64 === Fr && (pr = Br._GetHalfFloatAsUIntRGBAArrayBuffer(jr, gr, tr.byteOffset + cr, Hr, tr.buffer, Kr), Zr && 0 == Kr && Zr.push(Br._GetHalfFloatAsFloatRGBAArrayBuffer(jr, gr, tr.byteOffset + cr, Hr, tr.buffer, Kr))), Lr.type = 0;
                 else {
-                  const ee = Ce.textureFloat && (Oe && Ce.textureFloatLinearFiltering || !Oe),
-                    fe = Ce.textureHalfFloat && (Oe && Ce.textureHalfFloatLinearFiltering || !Oe),
-                    Ne = (128 === we || 64 === we && !fe) && ee ? 1 : (64 === we || 128 === we && !ee) && fe ? 2 : 0;
-                  let Qe, Fe = null;
-                  if (128 === we) switch (Ne) {
+                  const rr = or.textureFloat && (er && or.textureFloatLinearFiltering || !er),
+                    sr = or.textureHalfFloat && (er && or.textureHalfFloatLinearFiltering || !er),
+                    Cr = (128 === Fr || 64 === Fr && !sr) && rr ? 1 : (64 === Fr || 128 === Fr && !rr) && sr ? 2 : 0;
+                  let br, kr = null;
+                  if (128 === Fr) switch (Cr) {
                     case 1:
-                      Qe = de._GetFloatRGBAArrayBuffer, Fe = null;
+                      br = Br._GetFloatRGBAArrayBuffer, kr = null;
                       break;
                     case 2:
-                      Qe = de._GetFloatAsHalfFloatRGBAArrayBuffer, Fe = de._GetFloatRGBAArrayBuffer;
+                      br = Br._GetFloatAsHalfFloatRGBAArrayBuffer, kr = Br._GetFloatRGBAArrayBuffer;
                       break;
                     case 0:
-                      Qe = de._GetFloatAsUIntRGBAArrayBuffer, Fe = de._GetFloatRGBAArrayBuffer
-                  } else switch (Ne) {
+                      br = Br._GetFloatAsUIntRGBAArrayBuffer, kr = Br._GetFloatRGBAArrayBuffer
+                  } else switch (Cr) {
                     case 1:
-                      Qe = de._GetHalfFloatAsFloatRGBAArrayBuffer, Fe = null;
+                      br = Br._GetHalfFloatAsFloatRGBAArrayBuffer, kr = null;
                       break;
                     case 2:
-                      Qe = de._GetHalfFloatRGBAArrayBuffer, Fe = de._GetHalfFloatAsFloatRGBAArrayBuffer;
+                      br = Br._GetHalfFloatRGBAArrayBuffer, kr = Br._GetHalfFloatAsFloatRGBAArrayBuffer;
                       break;
                     case 0:
-                      Qe = de._GetHalfFloatAsUIntRGBAArrayBuffer, Fe = de._GetHalfFloatAsFloatRGBAArrayBuffer
+                      br = Br._GetHalfFloatAsUIntRGBAArrayBuffer, kr = Br._GetHalfFloatAsFloatRGBAArrayBuffer
                   }
-                  Me.type = Ne, Be = Qe(re, Ie, Pe.byteOffset + De, Ae, Pe.buffer, Ee), Re && 0 == Ee && Re.push(Fe ? Fe(re, Ie, Pe.byteOffset + De, Ae, Pe.buffer, Ee) : Be)
+                  Lr.type = Cr, pr = br(jr, gr, tr.byteOffset + cr, Hr, tr.buffer, Kr), Zr && 0 == Kr && Zr.push(kr ? kr(jr, gr, tr.byteOffset + cr, Hr, tr.buffer, Kr) : pr)
                 }
-                Be && ee._uploadDataToTextureDirectly(Me, Be, fe, Ee)
-              } else if (Be.isRGB) Me.type = 0, 24 === we ? (Me.format = 4, Ae = re * Ie * 3, be = de._GetRGBArrayBuffer(re, Ie, Pe.byteOffset + De, Ae, Pe.buffer, le, Ge, Ve), ee._uploadDataToTextureDirectly(Me, be, fe, Ee)) : (Me.format = 5, Ae = re * Ie * 4, be = de._GetRGBAArrayBuffer(re, Ie, Pe.byteOffset + De, Ae, Pe.buffer, le, Ge, Ve, ye), ee._uploadDataToTextureDirectly(Me, be, fe, Ee));
-              else if (Be.isLuminance) {
-                const Be = ee._getUnpackAlignement(),
-                  Ne = re;
-                Ae = Math.floor((re + Be - 1) / Be) * Be * (Ie - 1) + Ne, be = de._GetLuminanceArrayBuffer(re, Ie, Pe.byteOffset + De, Ae, Pe.buffer), Me.format = 1, Me.type = 0, ee._uploadDataToTextureDirectly(Me, be, fe, Ee)
-              } else Ae = Math.max(4, re) / 4 * Math.max(4, Ie) / 4 * oe, be = new Uint8Array(Pe.buffer, Pe.byteOffset + De, Ae), Me.type = 0, ee._uploadCompressedDataToTextureDirectly(Me, ae, re, Ie, be, fe, Ee)
+                pr && rr._uploadDataToTextureDirectly(Lr, pr, sr, Kr)
+              } else if (pr.isRGB) Lr.type = 0, 24 === Fr ? (Lr.format = 4, Hr = jr * gr * 3, lr = Br._GetRGBArrayBuffer(jr, gr, tr.byteOffset + cr, Hr, tr.buffer, Dr, Tr, Jr), rr._uploadDataToTextureDirectly(Lr, lr, sr, Kr)) : (Lr.format = 5, Hr = jr * gr * 4, lr = Br._GetRGBAArrayBuffer(jr, gr, tr.byteOffset + cr, Hr, tr.buffer, Dr, Tr, Jr, Wr), rr._uploadDataToTextureDirectly(Lr, lr, sr, Kr));
+              else if (pr.isLuminance) {
+                const pr = rr._getUnpackAlignement(),
+                  Cr = jr;
+                Hr = Math.floor((jr + pr - 1) / pr) * pr * (gr - 1) + Cr, lr = Br._GetLuminanceArrayBuffer(jr, gr, tr.byteOffset + cr, Hr, tr.buffer), Lr.format = 1, Lr.type = 0, rr._uploadDataToTextureDirectly(Lr, lr, sr, Kr)
+              } else Hr = Math.max(4, jr) / 4 * Math.max(4, gr) / 4 * Yr, lr = new Uint8Array(tr.buffer, tr.byteOffset + cr, Hr), Lr.type = 0, rr._uploadCompressedDataToTextureDirectly(Lr, Er, jr, gr, lr, sr, Kr)
             }
-            De += we ? re * Ie * (we / 8) : Ae, re *= .5, Ie *= .5, re = Math.max(1, re), Ie = Math.max(1, Ie)
+            cr += Fr ? jr * gr * (Fr / 8) : Hr, jr *= .5, gr *= .5, jr = Math.max(1, jr), gr = Math.max(1, gr)
           }
-          if (void 0 !== me) break
+          if (void 0 !== ar) break
         }
-        Re && Re.length > 0 ? Be.sphericalPolynomial = Ee.b.ConvertCubeMapToSphericalPolynomial({
-          size: Ze[4],
-          right: Re[0],
-          left: Re[1],
-          up: Re[2],
-          down: Re[3],
-          front: Re[4],
-          back: Re[5],
+        Zr && Zr.length > 0 ? pr.sphericalPolynomial = Kr.d.ConvertCubeMapToSphericalPolynomial({
+          size: wr[4],
+          right: Zr[0],
+          left: Zr[1],
+          up: Zr[2],
+          down: Zr[3],
+          front: Zr[4],
+          back: Zr[5],
           format: 5,
           type: 1,
           gammaSpace: !1
-        }) : Be.sphericalPolynomial = void 0
+        }) : pr.sphericalPolynomial = void 0
       }
     }
-    de.StoreLODInAlphaChannel = !1
+    Br.StoreLODInAlphaChannel = !1
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

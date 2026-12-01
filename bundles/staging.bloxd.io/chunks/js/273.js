@@ -1,232 +1,241 @@
 export const id = 273;
 export const ids = [273];
 export const modules = {
-  39558: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Ee,
-      g: () => Be,
-      i: () => fe
+  42576: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      getBlockFaces: () => yr,
+      getIngameIconUrl: () => ar,
+      getItemIconUrl: () => Br,
+      getItemTextureUrl: () => qr,
+      getParticleTextureUrl: () => er
     });
-    const Be = 1 / 2.2,
-      fe = 2.2;
-    Math.sqrt(5);
-    let Ee = .001
-  },
-  39582: (ee, Me, Pe) => {
-    function Be(ee) {
-      return parseInt(ee.toString().replace(/\W/g, ""))
+    var pr = tr(5587),
+      sr = tr(39212),
+      Kr = tr(10655),
+      Cr = tr(4715);
+    const br = new Set,
+      kr = new Set;
+    let Sr = null;
+
+    function Rr(rr) {
+      br.has(rr) || (br.add(rr), kr.add(rr), Sr ??= setTimeout((() => {
+        console.warn(`Docs gallery: no default texture for ${kr.size} names`, [...kr]), kr.clear(), Sr = null
+      }), 1e3))
     }
 
-    function fe(ee, Me) {
-      let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1401298e-51;
-      return Math.abs(ee - Me) <= Pe
+    function Nr(rr, Lr) {
+      try {
+        return (0, Kr.getDefaultTexture)(rr, Lr).url
+      } catch {
+        return Rr(rr), null
+      }
     }
 
-    function Ee(ee, Me, Pe) {
-      let Be = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1401298e-51;
-      return ee < Me - Be || ee > Pe + Be
+    function yr(rr) {
+      var Lr, tr;
+      const Kr = sr.p[rr];
+      if (!Kr || Kr.itemTexture || !Kr.textureInfo) return null;
+      const {
+        textureInfo: br,
+        texturePerSide: kr
+      } = Kr, Sr = rr => {
+        return "string" === typeof(Lr = kr && Array.isArray(br) ? br[kr[rr]] : br) ? Nr(Lr, Cr.j.BLOCK) : Lr && "object" === typeof Lr && "animTextures" in Lr ? Nr((0, pr.k)(Lr), Cr.j.BLOCK) : null;
+        var Lr
+      }, Rr = Sr(2);
+      return Rr ? {
+        top: Rr,
+        left: null !== (Lr = Sr(4)) && void 0 !== Lr ? Lr : Rr,
+        right: null !== (tr = Sr(0)) && void 0 !== tr ? tr : Rr
+      } : null
     }
 
-    function Ne(ee, Me) {
-      return ee === Me ? ee : Math.random() * (Me - ee) + ee
+    function qr(rr) {
+      var Lr;
+      const tr = sr.p[rr];
+      return Nr(null !== (Lr = null === tr || void 0 === tr ? void 0 : tr.itemTexture) && void 0 !== Lr ? Lr : "string" === typeof(null === tr || void 0 === tr ? void 0 : tr.textureInfo) ? tr.textureInfo : rr, Cr.j.ITEM)
     }
 
-    function Qe(ee, Me, Pe) {
-      return ee + (Me - ee) * Pe
+    function Br(rr) {
+      var Lr, tr;
+      return sr.p[rr] ? null !== (Lr = null === (tr = yr(rr)) || void 0 === tr ? void 0 : tr.top) && void 0 !== Lr ? Lr : qr(rr) : null
     }
 
-    function Fe(ee, Me, Pe) {
-      let Be = Oe(Me - ee, 360);
-      return Be > 180 && (Be -= 360), ee + Be * ke(Pe)
+    function ar(rr) {
+      return Nr(rr, Cr.j.ICON)
     }
 
-    function ge(ee, Me, Pe) {
-      let Be;
-      return Be = ee != Me ? ke((Pe - ee) / (Me - ee)) : 0, Be
-    }
-
-    function Ue(ee, Me, Pe, Be, fe) {
-      const Ee = fe * fe,
-        Ne = fe * Ee;
-      return ee * (2 * Ne - 3 * Ee + 1) + Pe * (-2 * Ne + 3 * Ee) + Me * (Ne - 2 * Ee + fe) + Be * (Ne - Ee)
-    }
-
-    function Ke(ee, Me, Pe, Be, fe) {
-      const Ee = fe * fe;
-      return 6 * (Ee - fe) * ee + (3 * Ee - 4 * fe + 1) * Me + 6 * (-Ee + fe) * Pe + (3 * Ee - 2 * fe) * Be
-    }
-
-    function ke(ee) {
-      let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      return Math.min(Pe, Math.max(Me, ee))
-    }
-
-    function ie(ee) {
-      return ee -= 2 * Math.PI * Math.floor((ee + Math.PI) / (2 * Math.PI))
-    }
-
-    function de(ee) {
-      const Me = ee.toString(16);
-      return ee <= 15 ? ("0" + Me).toUpperCase() : Me.toUpperCase()
-    }
-
-    function me(ee) {
-      if (Math.log2) return Math.floor(Math.log2(ee));
-      if (ee < 0) return NaN;
-      if (0 === ee) return -1 / 0;
-      let Me = 0;
-      if (ee < 1) {
-        for (; ee < 1;) Me++, ee *= 2;
-        Me = -Me
-      } else if (ee > 1)
-        for (; ee > 1;) Me++, ee = Math.floor(ee / 2);
-      return Me
-    }
-
-    function Oe(ee, Me) {
-      return ee - Math.floor(ee / Me) * Me
-    }
-
-    function Re(ee, Me, Pe) {
-      return (ee - Me) / (Pe - Me)
-    }
-
-    function ue(ee, Me, Pe) {
-      return ee * (Pe - Me) + Me
-    }
-
-    function Ze(ee, Me) {
-      let Pe = Oe(Me - ee, 360);
-      return Pe > 180 && (Pe -= 360), Pe
-    }
-
-    function Se(ee, Me) {
-      const Pe = Oe(ee, 2 * Me);
-      return Me - Math.abs(Pe - Me)
-    }
-
-    function re(ee, Me, Pe) {
-      let Be = ke(Pe);
-      return Be = -2 * Be * Be * Be + 3 * Be * Be, Me * Be + ee * (1 - Be)
-    }
-
-    function Ie(ee, Me, Pe) {
-      let Be;
-      return Be = Math.abs(Me - ee) <= Pe ? Me : ee + Math.sign(Me - ee) * Pe, Be
-    }
-
-    function De(ee, Me, Pe) {
-      const Be = Ze(ee, Me);
-      let fe;
-      return fe = -Pe < Be && Be < Pe ? Me : Ie(ee, Me = ee + Be, Pe), fe
-    }
-
-    function be(ee, Me, Pe) {
-      return (ee - Me) / (Pe - Me)
-    }
-
-    function ve(ee, Me, Pe) {
-      return (Pe - Me) * ee + Me
-    }
-
-    function ne(ee, Me) {
-      const Pe = ee % Me;
-      return 0 === Pe ? Me : ne(Me, Pe)
-    }
-    Pe.r(Me), Pe.d(Me, {
-      Clamp: () => ke,
-      DeltaAngle: () => Ze,
-      Denormalize: () => ue,
-      ExtractAsInt: () => Be,
-      Hermite: () => Ue,
-      Hermite1stDerivative: () => Ke,
-      HighestCommonFactor: () => ne,
-      ILog2: () => me,
-      InverseLerp: () => ge,
-      Lerp: () => Qe,
-      LerpAngle: () => Fe,
-      MoveTowards: () => Ie,
-      MoveTowardsAngle: () => De,
-      Normalize: () => Re,
-      NormalizeRadians: () => ie,
-      OutsideRange: () => Ee,
-      PercentToRange: () => ve,
-      PingPong: () => Se,
-      RandomRange: () => Ne,
-      RangeToPercent: () => be,
-      Repeat: () => Oe,
-      SmoothStep: () => re,
-      ToHex: () => de,
-      WithinEpsilon: () => fe
-    })
-  },
-  39545: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      Matrix: () => Be.e,
-      Quaternion: () => Be.g,
-      RegisterMathVector: () => Be.k,
-      TmpVectors: () => Be.o,
-      Vector2: () => Be.s,
-      qd: () => Be.v,
-      Vector4: () => Be.x
-    });
-    var Be = Pe(39549);
-    (0, Be.k)()
-  },
-  39564: (ee, Me, Pe) => {
-    function Be(ee, Me) {
-      const Pe = [];
-      for (let Be = 0; Be < ee; ++Be) Pe.push(Me());
-      return Pe
-    }
-
-    function fe(ee, Me) {
-      return Be(ee, Me)
-    }
-    Pe.d(Me, {
-      c: () => Be,
-      d: () => fe,
-      f: () => Ne
-    });
-    const Ee = ["push", "splice", "pop", "shift", "unshift"];
-
-    function Ne(ee, Me) {
-      const Pe = Ee.map((Pe => function(ee, Me, Pe) {
-        const Be = ee[Me];
-        if ("function" !== typeof Be) return null;
-        const fe = function() {
-          const Be = ee.length,
-            Ee = fe.previous.apply(ee, arguments);
-          return Pe(Me, Be), Ee
-        };
-        return Be.next = fe, fe.previous = Be, ee[Me] = fe, () => {
-          const Pe = fe.previous;
-          if (!Pe) return;
-          const Be = fe.next;
-          Be ? (Pe.next = Be, Be.previous = Pe) : (Pe.next = void 0, ee[Me] = Pe), fe.next = void 0, fe.previous = void 0
-        }
-      }(ee, Pe, Me)));
-      return () => {
-        for (const ee of Pe) ee?.()
+    function er(rr) {
+      try {
+        return tr(4872)(`./${rr}.png`)
+      } catch {
+        return Rr(rr), null
       }
     }
   },
-  39593: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Ee,
-      h: () => fe
+  39251: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => pr
     });
-    const Be = {};
-
-    function fe(ee, Me) {
-      Be[ee] = Me
-    }
-
-    function Ee(ee) {
-      return Be[ee]
+    const pr = {
+      "skyblock:forged:astral-astral-astral": {
+        name: "Heart of the Cosmos",
+        lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
+        damageMultiplier: 1.8,
+        cooldownMultiplier: .8,
+        ability: "starfall"
+      },
+      "skyblock:forged:astral-moonstone-sanguine": {
+        name: "Eclipse Edge",
+        lore: "Moonlight over starlight over blood: the sky goes dark wherever it is drawn.",
+        damageMultiplier: 1.7,
+        cooldownMultiplier: .81,
+        ability: "eclipseField"
+      },
+      "skyblock:forged:astral-diamond-moonstone": {
+        name: "Starcutter",
+        lore: "A blade so sharp the Forge Mother swears it once cut a falling star in two.",
+        damageMultiplier: 1.65,
+        cooldownMultiplier: .83,
+        ability: "starfall"
+      },
+      "skyblock:forged:astral-sanguine-magmasteel": {
+        name: "Triune Flame",
+        lore: "Each of Lord Vulcan's three faces, bound into one burning edge.",
+        damageMultiplier: 1.65,
+        cooldownMultiplier: .83,
+        ability: "magmaWave"
+      },
+      "skyblock:forged:magmasteel-magmasteel-magmasteel": {
+        name: "Vulcan's Bane",
+        lore: "Forged in the heat of his own rift. It remembers the way down.",
+        damageMultiplier: 1.56,
+        cooldownMultiplier: .83,
+        ability: "magmaWave"
+      },
+      "skyblock:forged:magmasteel-astral-sanguine": {
+        name: "Comet's Wake",
+        lore: "It leaves a trail of fire through the air, like something falling from very far up.",
+        damageMultiplier: 1.56,
+        cooldownMultiplier: .83,
+        ability: "starfall"
+      },
+      "skyblock:forged:magmasteel-sanguine-astral": {
+        name: "Vulcan's Ruin",
+        lore: "The Forge Mother made only one, then sat down for a long while.",
+        damageMultiplier: 1.6,
+        cooldownMultiplier: .83,
+        ability: "warcry"
+      },
+      "skyblock:forged:magmasteel-iron-stone": {
+        name: "Forgehand",
+        lore: "A smith's sword: plain to look at, and it hits like a hammer.",
+        damageMultiplier: 1.4,
+        cooldownMultiplier: .9,
+        ability: "quake"
+      },
+      "skyblock:forged:sanguine-sanguine-sanguine": {
+        name: "Crimson Covenant",
+        lore: "It drinks, and so do you.",
+        damageMultiplier: 1.53,
+        cooldownMultiplier: .83,
+        ability: "bloodPact"
+      },
+      "skyblock:forged:sanguine-astral-moonstone": {
+        name: "Nightbloom",
+        lore: "A red flower that only opens after dark.",
+        damageMultiplier: 1.56,
+        cooldownMultiplier: .83,
+        ability: "eclipseField"
+      },
+      "skyblock:forged:sanguine-iron-wood": {
+        name: "Butcher's Oath",
+        lore: "Heavy, honest and always hungry.",
+        damageMultiplier: 1.35,
+        cooldownMultiplier: .95,
+        ability: "bloodPact"
+      },
+      "skyblock:forged:moonstone-moonstone-moonstone": {
+        name: "Lunar Requiem",
+        lore: "Swung, it leaves a pale arc that lingers like a second moon.",
+        damageMultiplier: 1.35,
+        cooldownMultiplier: .85,
+        ability: "moonDash"
+      },
+      "skyblock:forged:moonstone-astral-moonstone": {
+        name: "Silver Tide",
+        lore: "Pulled by the same moon that pulls the sea.",
+        damageMultiplier: 1.4,
+        cooldownMultiplier: .84,
+        ability: "moonDash"
+      },
+      "skyblock:forged:diamond-diamond-diamond": {
+        name: "Prism Fang",
+        lore: "Every facet catches a different light, and every strike finds a different weakness.",
+        damageMultiplier: 1.29,
+        cooldownMultiplier: .88,
+        ability: "gildedEdge",
+        traits: {
+          crit: 1.8
+        }
+      },
+      "skyblock:forged:diamond-moonstone-gold": {
+        name: "Jeweller's Pride",
+        lore: "Too pretty to fight with. Fight with it anyway.",
+        damageMultiplier: 1.24,
+        cooldownMultiplier: .91,
+        ability: "gildedEdge"
+      },
+      "skyblock:forged:gold-gold-gold": {
+        name: "King's Ransom",
+        lore: "Worth more than the treasure it guards.",
+        damageMultiplier: 1.18,
+        cooldownMultiplier: .91,
+        ability: "gildedEdge",
+        traits: {
+          coins: 2.5
+        }
+      },
+      "skyblock:forged:gold-moonstone-gold": {
+        name: "Midas Moon",
+        lore: "Mobs it fells seem to rattle with coins.",
+        damageMultiplier: 1.18,
+        cooldownMultiplier: .92,
+        ability: "gildedEdge",
+        traits: {
+          coins: 2,
+          bossBane: .6
+        }
+      },
+      "skyblock:forged:iron-iron-iron": {
+        name: "Old Faithful",
+        lore: "It has never let anyone down. It never will.",
+        damageMultiplier: 1.15,
+        cooldownMultiplier: .94,
+        ability: "warcry"
+      },
+      "skyblock:forged:iron-wood-wood": {
+        name: "Militia Blade",
+        lore: "Handed out at the outpost gate when the rift first opened.",
+        damageMultiplier: 1.09,
+        cooldownMultiplier: .97,
+        ability: "warcry"
+      },
+      "skyblock:forged:stone-stone-stone": {
+        name: "Quarryman's Cleaver",
+        lore: "Chipped from one block of stone, handle and all.",
+        damageMultiplier: 1.09,
+        cooldownMultiplier: .97,
+        ability: "quake"
+      },
+      "skyblock:forged:wood-wood-wood": {
+        name: "Lorenzo's Lesson",
+        lore: "Courage matters more than the blade. This one is mostly courage.",
+        damageMultiplier: 1.06,
+        cooldownMultiplier: .97,
+        ability: "warcry"
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

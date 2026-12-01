@@ -1,75 +1,75 @@
 export const id = 21;
 export const ids = [21];
 export const modules = {
-  36108: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Ee
+  35935: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => Kr
     });
-    var Be = Pe(5525),
-      fe = Pe(5533);
+    var pr = tr(5678),
+      sr = tr(5684);
 
-    function Ee(ee) {
+    function Kr(rr) {
       let {
-        children: Me,
-        showing: Pe,
-        globallyUniqueKey: Ee,
-        alwaysMountChildren: Ne = !1,
-        doGameplayStartStopOnShow: Qe = !0,
-        keepsMovement: Fe = !1
-      } = ee;
-      return (0, fe.b)(!0, Pe, Ee, Fe), (0, Be.b)(Qe, Pe), Pe || Ne ? Me : null
+        children: Lr,
+        showing: tr,
+        globallyUniqueKey: Kr,
+        alwaysMountChildren: Cr = !1,
+        doGameplayStartStopOnShow: br = !0,
+        keepsMovement: kr = !1
+      } = rr;
+      return (0, sr.d)(!0, tr, Kr, kr), (0, pr.c)(br, tr), tr || Cr ? Lr : null
     }
   },
-  39165: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => Ne,
-      e: () => fe,
-      g: () => Ee
+  38865: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => Cr,
+      e: () => sr,
+      h: () => Kr
     });
-    var Be = Pe(59);
+    var pr = tr(72);
 
-    function fe(ee) {
-      return Qe(ee, Fe)
+    function sr(rr) {
+      return br(rr, kr)
     }
 
-    function Ee(ee) {
-      return Qe(ee, ge)
+    function Kr(rr) {
+      return br(rr, Sr)
     }
 
-    function Ne(ee) {
-      return `${Math.floor(ee/60)}:${String(ee%60).padStart(2,"0")}`
+    function Cr(rr) {
+      return `${Math.floor(rr/60)}:${String(rr%60).padStart(2,"0")}`
     }
 
-    function Qe(ee, Me) {
-      const [, Pe] = (0, Be.useState)(null);
-      return (0, Be.useEffect)((() => {
-        if (0 === ee) return;
-        const Be = window.setInterval((() => {
-          const Be = Me(ee);
-          Pe((Me => (null === Me || void 0 === Me ? void 0 : Me.endsAt) === ee && Me.value === Be ? Me : {
-            endsAt: ee,
-            value: Be
+    function br(rr, Lr) {
+      const [, tr] = (0, pr.useState)(null);
+      return (0, pr.useEffect)((() => {
+        if (0 === rr) return;
+        const pr = window.setInterval((() => {
+          const pr = Lr(rr);
+          tr((Lr => (null === Lr || void 0 === Lr ? void 0 : Lr.endsAt) === rr && Lr.value === pr ? Lr : {
+            endsAt: rr,
+            value: pr
           }))
         }), 250);
         return () => {
-          window.clearInterval(Be)
+          window.clearInterval(pr)
         }
-      }), [ee, Me]), Me(ee)
+      }), [rr, Lr]), Lr(rr)
     }
 
-    function Fe(ee) {
-      return (ee - performance.now()) / 1e3
+    function kr(rr) {
+      return (rr - performance.now()) / 1e3
     }
 
-    function ge(ee) {
-      return Math.max(0, Math.ceil(Fe(ee)))
+    function Sr(rr) {
+      return Math.max(0, Math.ceil(kr(rr)))
     }
   },
-  39206: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => fe
+  38899: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => sr
     });
-    const Be = [{
+    const pr = [{
       maxDist: 30,
       timeBetweenSoftChecks: 1e3,
       softUpdateDist: 2,
@@ -86,79 +86,79 @@ export const modules = {
       hardUpdateDist: 100
     }];
 
-    function fe(ee, Me, Pe) {
-      const fe = Math.abs(ee - Me),
-        Ee = Date.now() - Pe;
-      for (const Ne of Be)
-        if (ee < Ne.maxDist) return fe >= Ne.hardUpdateDist || Ee > Ne.timeBetweenSoftChecks && fe >= Ne.softUpdateDist;
+    function sr(rr, Lr, tr) {
+      const sr = Math.abs(rr - Lr),
+        Kr = Date.now() - tr;
+      for (const Cr of pr)
+        if (rr < Cr.maxDist) return sr >= Cr.hardUpdateDist || Kr > Cr.timeBetweenSoftChecks && sr >= Cr.softUpdateDist;
       return !1
     }
   },
-  41036: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ne,
-      c: () => Qe
+  40755: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => Cr,
+      g: () => br
     });
-    var Be = Pe(349),
-      fe = Pe(36133),
-      Ee = Pe(4737);
+    var pr = tr(388),
+      sr = tr(35955),
+      Kr = tr(4846);
 
-    function Ne(ee) {
-      const Me = (0, Ee.e)(ee);
-      return (0, Be.Vb)(ee, void 0 === Me ? void 0 : (0, fe.displayNameOf)(Me))
+    function Cr(rr) {
+      const Lr = (0, Kr.c)(rr);
+      return (0, pr.mc)(rr, void 0 === Lr ? void 0 : (0, sr.displayNameOf)(Lr))
     }
 
-    function Qe(ee, Me) {
-      return ee(Ne(Me))
+    function br(rr, Lr) {
+      return rr(Cr(Lr))
     }
   },
-  41041: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Ee,
-      h: () => Qe,
-      l: () => Ne
+  40764: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => Kr,
+      g: () => br,
+      k: () => Cr
     });
-    var Be = Pe(869);
-    const fe = "(max-height: 420px), (max-width: 650px)";
+    var pr = tr(855);
+    const sr = "(max-height: 420px), (max-width: 650px)";
 
-    function Ee() {
-      return (0, Be.d)(fe)
+    function Kr() {
+      return (0, pr.c)(sr)
     }
 
-    function Ne(ee) {
-      return (0, Be.l)(fe, ee)
+    function Cr(rr) {
+      return (0, pr.j)(sr, rr)
     }
 
-    function Qe() {
-      return (0, Be.h)(fe)
+    function br() {
+      return (0, pr.f)(sr)
     }
   },
-  41046: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => Ne,
-      g: () => Ee
+  40768: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => Cr,
+      c: () => Kr
     });
-    const Be = new WeakMap;
+    const pr = new WeakMap;
 
-    function fe(ee) {
-      let Me = Be.get(ee);
-      return Me || (Me = {
-        hidden: ee.hidden,
+    function sr(rr) {
+      let Lr = pr.get(rr);
+      return Lr || (Lr = {
+        hidden: rr.hidden,
         x: NaN,
         y: NaN
-      }, Be.set(ee, Me)), Me
+      }, pr.set(rr, Lr)), Lr
     }
 
-    function Ee(ee, Me) {
-      const Pe = fe(ee);
-      Pe.hidden !== Me && (Pe.hidden = Me, ee.hidden = Me)
+    function Kr(rr, Lr) {
+      const tr = sr(rr);
+      tr.hidden !== Lr && (tr.hidden = Lr, rr.hidden = Lr)
     }
 
-    function Ne(ee, Me, Pe) {
-      const Be = fe(ee);
-      Be.x === Me && Be.y === Pe || (Be.x = Me, Be.y = Pe, ee.style.translate = `${Me}vw ${Pe}vh`)
+    function Cr(rr, Lr, tr) {
+      const pr = sr(rr);
+      pr.x === Lr && pr.y === tr || (pr.x = Lr, pr.y = tr, rr.style.translate = `${Lr}vw ${tr}vh`)
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

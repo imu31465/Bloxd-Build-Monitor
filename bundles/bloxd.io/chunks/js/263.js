@@ -1,548 +1,708 @@
 export const id = 263;
 export const ids = [263];
 export const modules = {
-  38790: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => Ue,
-      e: () => ke
+  38501: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      CreateCustomLobby: () => Yr
     });
-    var Be = Pe(59),
-      fe = Pe(1605),
-      Ee = Pe(1355),
-      Ne = Pe(1576),
-      Qe = Pe(4952),
-      Fe = Pe(6085),
-      ge = Pe(1456);
+    tr(38504);
+    var pr = tr(5780),
+      sr = tr(72),
+      Kr = tr(1920),
+      Cr = tr(1218),
+      br = tr.n(Cr),
+      kr = tr(4672),
+      Sr = tr(1244),
+      Rr = tr(1330),
+      Nr = tr(5741),
+      yr = tr(1678),
+      qr = tr(38510),
+      Br = tr(1317),
+      ar = tr(1534),
+      er = tr(1735),
+      Zr = tr(26),
+      vr = tr(1681),
+      wr = tr(674),
+      xr = tr(6189),
+      jr = tr(906),
+      gr = tr(1378),
+      cr = tr(1362),
+      lr = tr(6200),
+      fr = tr(1554),
+      ur = tr(38513),
+      Hr = tr(38515),
+      Er = tr(1423);
 
-    function Ue(ee) {
+    function Yr(rr) {
+      var Lr, tr, Cr, Yr;
       let {
-        loading: Me,
-        schematics: Pe,
-        onSchematicPicked: Be,
-        selectedSchematicIdList: fe = [],
-        disableAutoExport: Fe
-      } = ee;
+        gameNameWithVariation: Fr,
+        close: ir,
+        initialDefaultGamemode: nr
+      } = rr;
       const {
-        t: Ue
-      } = (0, Ee.A)();
-      return (0, ge.jsxs)("div", {
+        t: Dr
+      } = (0, Br.z)(), Tr = (0, er.useNavigatePreserveSearch)(), [Jr, Wr] = (0, sr.useState)("Enter"), [Pr, or] = (0, sr.useState)(""), Or = sr.useRef(null), Ar = null === (Lr = jr.b[Fr]) || void 0 === Lr ? void 0 : Lr.showWorldsInsteadOfCustomLobbies, dr = Ar ? 1 : null === (tr = jr.b[Fr]) || void 0 === tr ? void 0 : tr.customLobbyCustomSchematicLimit, [Ir, Xr] = (0, sr.useState)(!Ar);
+      nr || (nr = "classic_creative" === Fr || "classic_creativeFlat" === Fr ? "creative" : "classic" === Fr ? "peaceful" : "survival");
+      const Mr = {
+        baseOptions: {
+          gameNameWithVariation: Ar ? "classic" : Fr,
+          name: "",
+          visibility: "unlisted"
+        },
+        listedOptions: {
+          description: "",
+          color: "",
+          emojis: ""
+        },
+        mapOptions: {
+          mapType: "classic_creativeFlat" === Fr ? "flat" : "default",
+          schematicIdList: []
+        },
+        worldOptions: null
+      };
+      Ar && (Mr.worldOptions = {
+        defaultGamemode: nr,
+        disableProtectors: !1,
+        spawnProtection: !0,
+        disableTpRequests: !1,
+        disableTribeCreation: !1,
+        disableLobbySpawn: !1,
+        voidDeathHeight: -1e4,
+        worldBorder: null,
+        disableFallDamage: !0,
+        disableMobs: !1,
+        worldGenSeed: "",
+        enableSmpMarketplace: !1,
+        enableSurvivalGuns: !1,
+        enableSpawnReset: !1,
+        enableDayNight: !0
+      });
+      const [hr, mr] = (0, sr.useState)(Mr), [Gr, Qr] = (0, sr.useState)(null);
+
+      function Vr(rr, Lr) {
+        mr({
+          ...hr,
+          baseOptions: {
+            ...hr.baseOptions,
+            [rr]: Lr
+          }
+        })
+      }
+
+      function zr(rr, Lr) {
+        mr({
+          ...hr,
+          listedOptions: {
+            ...hr.listedOptions,
+            [rr]: Lr
+          }
+        })
+      }
+
+      function Ur(rr, Lr) {
+        mr({
+          ...hr,
+          worldOptions: {
+            ...hr.worldOptions,
+            [rr]: Lr
+          }
+        })
+      }
+
+      function rL(rr) {
+        mr({
+          ...hr,
+          mapOptions: {
+            ...hr.mapOptions,
+            ...rr
+          }
+        })
+      }(0, sr.useEffect)((() => {
+        Nr.c.getNewStarterName().then((rr => {
+          mr((Lr => "" !== Lr.baseOptions.name ? Lr : {
+            ...Lr,
+            baseOptions: {
+              ...Lr.baseOptions,
+              name: rr
+            }
+          }))
+        })).catch((rr => {
+          console.error("Error getting new starter name:", rr)
+        }))
+      }), []), (0, sr.useEffect)((() => {
+        "customSchematic" === hr.mapOptions.mapType && null === Gr && (0, Sr.postJsonWithMetricsCookiesAndJsonResponse)(`${Rr.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
+          retries: 0,
+          minTimeout: 3e3
+        }).then((rr => {
+          Qr(rr)
+        }))
+      }), [hr.mapOptions.mapType, Gr]);
+      const LL = {
+          tpRequests: {
+            isEnabled: () => !hr.worldOptions.disableTpRequests,
+            UH: rr => {
+              Ur("disableTpRequests", !rr)
+            }
+          },
+          spawnProtection: {
+            isEnabled: () => hr.worldOptions.spawnProtection,
+            UH: rr => {
+              Ur("spawnProtection", rr)
+            }
+          },
+          spawnReset: {
+            isEnabled: () => hr.worldOptions.enableSpawnReset,
+            UH: rr => {
+              Ur("enableSpawnReset", rr)
+            }
+          },
+          smpMarketplace: {
+            isEnabled: () => hr.worldOptions.enableSmpMarketplace,
+            UH: rr => {
+              Ur("enableSmpMarketplace", rr)
+            }
+          },
+          survivalGuns: {
+            isEnabled: () => hr.worldOptions.enableSurvivalGuns,
+            UH: rr => {
+              Ur("enableSurvivalGuns", rr)
+            }
+          },
+          fallDamage: {
+            isEnabled: () => !hr.worldOptions.disableFallDamage,
+            UH: rr => {
+              Ur("disableFallDamage", !rr)
+            }
+          },
+          dayNight: {
+            isEnabled: () => hr.worldOptions.enableDayNight,
+            UH: rr => {
+              Ur("enableDayNight", rr)
+            }
+          }
+        },
+        tL = "Enter" !== Jr,
+        pL = (0, Er.jsx)(xr.f, {
+          className: "NameInput",
+          label: "general:name",
+          disabled: "Enter" !== Jr,
+          children: (0, Er.jsx)(Kr.b, {
+            domRef: Or,
+            onValueChange: (rr, Lr) => {
+              const tr = (0, cr.mb)(rr);
+              Vr("name", tr), Or.current.value = tr
+            },
+            maxLength: cr.L,
+            defaultValue: hr.baseOptions.name
+          })
+        });
+      return (0, Er.jsxs)("div", {
+        className: br()("CreateCustomLobby", {
+          CreateCustomLobbySuccess: "Success" === Jr,
+          AdvancedMode: Ir
+        }),
+        children: ["Success" === Jr && (0, Er.jsxs)("div", {
+          className: "CreateCustomLobbySuccessOverlay",
+          children: [(0, Er.jsxs)("div", {
+            className: "CreateCustomLobbySuccessTitle FullyFancyText AnimFadeInScaleUp",
+            children: [(0, Er.jsx)(fr.d, {
+              name: "check"
+            }), (0, Er.jsx)(vr.d, {})]
+          }), (0, Er.jsx)("div", {
+            className: "CreateCustomLobbySuccessButtons AnimFadeInScaleUp",
+            children: (0, Er.jsx)(yr.j, {
+              padDefaultFocus: !0,
+              onClick: () => {
+                (0, Zr.o)("worldCreation"), Tr((0, ar.d)(Fr, hr.baseOptions.name))
+              },
+              children: Dr("homePage:joinLobbyName", {
+                lobbyName: hr.baseOptions.name
+              })
+            })
+          })]
+        }), (0, Er.jsx)("div", {
+          className: "CreateCustomLobbyTitleContainer",
+          children: (0, Er.jsx)("div", {
+            className: "CreateCustomLobbyTitle",
+            children: Dr(Ar ? "homePage:createWorld" : "homePage:createCustomLobby")
+          })
+        }), (0, Er.jsx)(Hr.d, {
+          locked: tL,
+          children: (0, Er.jsxs)("div", {
+            className: "CreateCustomLobbyFields",
+            children: [!Ir && pL, Ir && (0, Er.jsxs)("div", {
+              className: "BloxdForm",
+              children: [(0, Er.jsx)("div", {
+                className: "SectionTitle",
+                children: Dr("customLobby:generalOptions")
+              }), (0, Er.jsxs)("div", {
+                className: "SectionBody",
+                children: [pL, (0, Er.jsx)(xr.f, {
+                  label: "customLobby:visibility",
+                  circleInfoText: Dr("customLobby:visibilityDescription"),
+                  disabled: "Enter" !== Jr,
+                  children: (0, Er.jsx)(kr.b, {
+                    options: pr.u.map((rr => ({
+                      value: rr,
+                      label: pr.h[rr]
+                    }))),
+                    value: hr.baseOptions.visibility,
+                    onChange: rr => {
+                      Vr("visibility", rr.value)
+                    }
+                  })
+                })]
+              })]
+            }), Ar && (0, Er.jsx)(ur.e, {
+              value: hr.worldOptions.defaultGamemode,
+              onChange: rr => {
+                Ur("defaultGamemode", rr)
+              },
+              showAll: Ir,
+              disabled: tL
+            }), (Ar || !(0, wr.R)(dr) && dr > 0) && (0, Er.jsx)(ur.i, {
+              mapTypes: Ar ? pr.J : pr.r,
+              value: hr.mapOptions.mapType,
+              onChange: rr => {
+                const Lr = {
+                  mapType: rr
+                };
+                "customSchematic" !== rr && (Lr.schematicIdList = []), rL(Lr)
+              },
+              showAll: Ir,
+              disabled: tL,
+              children: "customSchematic" === hr.mapOptions.mapType && (0, Er.jsxs)(Er.Fragment, {
+                children: [(0, Er.jsxs)("div", {
+                  className: "SchematicListTitle AnimFadeIn",
+                  children: [Ar && Dr("customLobby:selectWorldSchematic"), !Ar && Dr("customLobby:selectCustomLobbySchematics", {
+                    schematicLimit: dr
+                  })]
+                }), (0, Er.jsx)("div", {
+                  className: br()("SchematicListContainer AnimFadeIn", {
+                    SchematicListContainerDisabled: "Enter" !== Jr
+                  }),
+                  children: (0, Er.jsx)(qr.c, {
+                    loading: null === Gr,
+                    schematics: null !== Gr && void 0 !== Gr ? Gr : [],
+                    onSchematicPicked: function(rr) {
+                      const Lr = hr.mapOptions.schematicIdList;
+                      if (Lr.includes(rr.schematicId)) rL({
+                        schematicIdList: Lr.filter((Lr => Lr !== rr.schematicId))
+                      });
+                      else {
+                        if (dr && hr.mapOptions.schematicIdList.length >= dr) return;
+                        rL({
+                          schematicIdList: [...hr.mapOptions.schematicIdList, rr.schematicId]
+                        })
+                      }
+                    },
+                    selectedSchematicIdList: hr.mapOptions.schematicIdList,
+                    disableAutoExport: !0
+                  })
+                })]
+              })
+            }), Ir && (0, Er.jsxs)("div", {
+              className: "BloxdForm",
+              children: [(0, Er.jsx)("div", {
+                className: "SectionTitle",
+                children: Dr("customLobby:listedOptions")
+              }), (0, Er.jsxs)("div", {
+                className: "SectionBody",
+                children: [(0, Er.jsx)(xr.f, {
+                  label: "general:description",
+                  className: "CustomLobbyDescription",
+                  disabled: "Enter" !== Jr,
+                  children: (0, Er.jsx)(Kr.b, {
+                    onValueChange: (rr, Lr) => {
+                      zr("description", rr)
+                    },
+                    maxLength: 100,
+                    defaultValue: hr.listedOptions.description
+                  })
+                }), (0, Er.jsx)(xr.f, {
+                  label: "general:color",
+                  circleInfoText: "customLobby:lobbyColorDescription",
+                  disabled: "Enter" !== Jr,
+                  children: (0, Er.jsx)("div", {
+                    className: "OtherInput",
+                    children: (0, Er.jsx)("input", {
+                      type: "color",
+                      value: hr.listedOptions.color,
+                      onChange: rr => {
+                        zr("color", rr.target.value)
+                      }
+                    })
+                  })
+                }), (0, Er.jsx)(xr.f, {
+                  label: "general:emojis",
+                  circleInfoText: "customLobby:lobbyEmojisDescription",
+                  disabled: "Enter" !== Jr,
+                  children: (0, Er.jsx)(Kr.b, {
+                    onValueChange: (rr, Lr) => {
+                      zr("emojis", rr)
+                    },
+                    maxLength: 6,
+                    defaultValue: hr.listedOptions.emojis
+                  })
+                })]
+              })]
+            }), Ir && Ar && (0, Er.jsxs)("div", {
+              className: "BloxdForm",
+              children: [(0, Er.jsx)("div", {
+                className: "SectionTitle",
+                children: Dr("customLobby:advancedOptions")
+              }), (0, Er.jsxs)("div", {
+                className: "SectionBody",
+                children: [(0, Er.jsx)(xr.f, {
+                  label: "classic:worldGenSeed",
+                  disabled: "Enter" !== Jr,
+                  children: (0, Er.jsx)(Kr.b, {
+                    onValueChange: (rr, Lr) => {
+                      Ur("worldGenSeed", rr)
+                    },
+                    maxLength: cr.L
+                  })
+                }), (0, Er.jsx)(xr.f, {
+                  label: "classic:disableProtectors",
+                  disabled: "Enter" !== Jr,
+                  children: (0, Er.jsx)(xr.b, {
+                    checked: hr.worldOptions.disableProtectors,
+                    setChecked: rr => {
+                      Ur("disableProtectors", rr)
+                    }
+                  })
+                }), (0, Er.jsx)(xr.f, {
+                  label: "classic:disableTribeCreation",
+                  disabled: "Enter" !== Jr,
+                  children: (0, Er.jsx)(xr.b, {
+                    checked: hr.worldOptions.disableTribeCreation,
+                    setChecked: rr => {
+                      Ur("disableTribeCreation", rr)
+                    }
+                  })
+                }), (0, Er.jsx)(xr.f, {
+                  label: "classic:voidDeathHeight",
+                  circleInfoText: "classic:voidDeathHeightDescription",
+                  disabled: "Enter" !== Jr,
+                  children: (0, Er.jsx)("input", {
+                    type: "number",
+                    max: gr.F,
+                    value: null !== (Cr = hr.worldOptions.voidDeathHeight) && void 0 !== Cr ? Cr : "",
+                    onChange: rr => {
+                      const Lr = parseInt(rr.target.value);
+                      Ur("voidDeathHeight", isNaN(Lr) ? null : Lr)
+                    }
+                  })
+                }), (0, Er.jsx)(xr.f, {
+                  label: "classic:disableLobbySpawn",
+                  disabled: "Enter" !== Jr,
+                  children: (0, Er.jsx)(xr.b, {
+                    checked: hr.worldOptions.disableLobbySpawn,
+                    setChecked: rr => {
+                      Ur("disableLobbySpawn", rr)
+                    }
+                  })
+                }), (0, Er.jsx)(xr.f, {
+                  label: "classic:worldBorder",
+                  circleInfoText: "classic:worldBorderDescription",
+                  disabled: "Enter" !== Jr,
+                  children: (0, Er.jsx)("input", {
+                    type: "number",
+                    min: gr.L,
+                    max: gr.H,
+                    value: null !== (Yr = hr.worldOptions.worldBorder) && void 0 !== Yr ? Yr : "",
+                    onChange: rr => {
+                      const Lr = parseInt(rr.target.value);
+                      Ur("worldBorder", isNaN(Lr) ? null : Lr)
+                    }
+                  })
+                }), (0, Er.jsx)(xr.f, {
+                  label: "classic:disableMobs",
+                  disabled: "Enter" !== Jr,
+                  children: (0, Er.jsx)(xr.b, {
+                    checked: hr.worldOptions.disableMobs,
+                    setChecked: rr => {
+                      Ur("disableMobs", rr)
+                    }
+                  })
+                })]
+              })]
+            }), Ar && (0, Er.jsx)(lr.d, {
+              callbacks: LL,
+              disabled: "Enter" !== Jr,
+              advancedMode: Ir
+            })]
+          })
+        }), (0, Er.jsxs)("div", {
+          className: "CreateCustomLobbyFooter",
+          children: [(0, Er.jsx)(yr.j, {
+            className: "CreateCustomLobbyButton",
+            padDefaultFocus: !0,
+            loading: "Enter" !== Jr,
+            onClick: () => {
+              !async function() {
+                if ("Enter" === Jr) {
+                  Wr("Loading"), or("");
+                  try {
+                    await Nr.c.createCustomLobby(hr), Wr("Success")
+                  } catch (rr) {
+                    or(rr.message), console.error(rr.message), Wr("Enter")
+                  }
+                }
+              }()
+            },
+            children: Dr("general:create")
+          }), Ar && (0, Er.jsx)("div", {
+            className: "CreateCustomLobbyAdvancedToggle",
+            "data-pad-ignore": tL || void 0,
+            children: (0, Er.jsx)(xr.f, {
+              label: "customLobby:showAdvancedOptions",
+              disabled: tL,
+              onLabelClick: () => {
+                Xr(!Ir)
+              },
+              children: (0, Er.jsx)(xr.b, {
+                checked: Ir,
+                setChecked: Xr
+              })
+            })
+          }), Pr && (0, Er.jsx)("div", {
+            className: "CreateCustomLobbyError AnimFadeInScaleUp",
+            children: Pr
+          })]
+        })]
+      })
+    }
+  },
+  38515: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => kr
+    });
+    var pr = tr(1218),
+      sr = tr.n(pr),
+      Kr = tr(72),
+      Cr = tr(5728),
+      br = tr(1423);
+
+    function kr(rr) {
+      let {
+        locked: Lr,
+        children: tr
+      } = rr;
+      const pr = (0, Kr.useRef)(null),
+        kr = (0, Cr.b)(pr, "y");
+      return (0, br.jsx)("div", {
+        ref: pr,
+        className: sr()("CreateCustomLobbyBody", {
+          CreateCustomLobbyBodyMoreAbove: kr.before,
+          CreateCustomLobbyBodyMoreBelow: kr.after
+        }),
+        "data-pad-ignore": Lr || void 0,
+        children: tr
+      })
+    }
+  },
+  38510: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => Rr,
+      g: () => yr
+    });
+    var pr = tr(72),
+      sr = tr(1583),
+      Kr = tr(1317),
+      Cr = tr(1548),
+      br = tr(5076),
+      kr = tr(6185),
+      Sr = tr(1423);
+
+    function Rr(rr) {
+      let {
+        loading: Lr,
+        schematics: tr,
+        onSchematicPicked: pr,
+        selectedSchematicIdList: sr = [],
+        disableAutoExport: kr
+      } = rr;
+      const {
+        t: Rr
+      } = (0, Kr.z)();
+      return (0, Sr.jsxs)("div", {
         className: "SchematicList",
-        children: [Me && (0, ge.jsx)(Ne.d, {}), !Me && 0 === Pe.length && (0, ge.jsx)("div", {
+        children: [Lr && (0, Sr.jsx)(Cr.e, {}), !Lr && 0 === tr.length && (0, Sr.jsx)("div", {
           className: "NoSchematicsText",
-          children: Ue("worldBuilder:noSavedSchematic")
-        }), !Me && Pe.map((ee => (0, ge.jsx)(Qe.h, {
+          children: Rr("worldBuilder:noSavedSchematic")
+        }), !Lr && tr.map((rr => (0, Sr.jsx)(br.d, {
           source: {
             type: "schematic",
-            schematic: ee
+            schematic: rr
           },
           gameWidth: "25%",
           useLongRatio: !0,
           onClick: () => {
-            Be(ee)
+            pr(rr)
           },
-          isSelected: fe.includes(ee.schematicId),
+          isSelected: sr.includes(rr.schematicId),
           hideCcu: !0,
           hideFavourites: !0,
           showPublishedChip: !0,
           hideUnpublishedChip: !0,
-          disabled: ee.isAutoExported && Fe,
+          disabled: rr.isAutoExported && kr,
           disabledReason: "worldBuilder:autoExportDisabled"
-        }, ee.schematicId)))]
+        }, rr.schematicId)))]
       })
     }
 
-    function Ke(ee) {
+    function Nr(rr) {
       let {
-        ownedSchematics: Me,
-        currentWorldSchematicId: Pe,
-        onClose: fe
-      } = ee;
+        ownedSchematics: Lr,
+        currentWorldSchematicId: tr,
+        onClose: sr
+      } = rr;
       const {
-        t: Ne
-      } = (0, Ee.A)(), [Qe, Ke] = (0, Be.useState)(null);
-      return (0, ge.jsxs)("div", {
+        t: Cr
+      } = (0, Kr.z)(), [br, Nr] = (0, pr.useState)(null);
+      return (0, Sr.jsxs)("div", {
         className: "SchematicListWindow",
-        children: [null === Qe && (0, ge.jsxs)(ge.Fragment, {
-          children: [(0, ge.jsx)("h1", {
+        children: [null === br && (0, Sr.jsxs)(Sr.Fragment, {
+          children: [(0, Sr.jsx)("h1", {
             className: "SchematicPopupTitle",
-            children: Ne("worldBuilder:schematicList")
-          }), (0, ge.jsx)("h2", {
+            children: Cr("worldBuilder:schematicList")
+          }), (0, Sr.jsx)("h2", {
             className: "SchematicPopupSubtitle",
-            children: Ne("worldBuilder:clickSchematicForOptions")
-          }), (0, ge.jsx)("div", {
+            children: Cr("worldBuilder:clickSchematicForOptions")
+          }), (0, Sr.jsx)("div", {
             className: "SchematicPopupSchematicListContainer",
-            children: (0, ge.jsx)(Ue, {
+            children: (0, Sr.jsx)(Rr, {
               loading: !1,
-              schematics: Me,
-              onSchematicPicked: ee => {
-                Ke(ee)
+              schematics: Lr,
+              onSchematicPicked: rr => {
+                Nr(rr)
               },
               disableAutoExport: !1
             })
           })]
-        }), null !== Qe && (0, ge.jsx)(Fe.j, {
-          schematic: Qe,
-          inSourceWorld: Qe.schematicId === Pe,
-          onSchematicUpdate: ee => {
-            Ke(ee)
+        }), null !== br && (0, Sr.jsx)(kr.h, {
+          schematic: br,
+          inSourceWorld: br.schematicId === tr,
+          onSchematicUpdate: rr => {
+            Nr(rr)
           },
           onClose: () => {
-            Ke(null), fe()
+            Nr(null), sr()
           }
         })]
       })
     }
 
-    function ke(ee) {
+    function yr(rr) {
       let {
-        ownedSchematics: Me,
-        currentWorldSchematicId: Pe,
-        onClose: Be
-      } = ee;
-      fe.NotificationProvider.showCustomPopup({
-        body: ee => (0, ge.jsx)(Ke, {
-          ownedSchematics: Me,
-          currentWorldSchematicId: Pe,
-          onClose: ee
+        ownedSchematics: Lr,
+        currentWorldSchematicId: tr,
+        onClose: pr
+      } = rr;
+      sr.NotificationProvider.showCustomPopup({
+        body: rr => (0, Sr.jsx)(Nr, {
+          ownedSchematics: Lr,
+          currentWorldSchematicId: tr,
+          onClose: rr
         }),
         middleScreenPopupClassName: "SchematicPopup",
-        onClose: Be,
+        onClose: pr,
         unlockPointerKey: "schematicListPopup"
       })
     }
   },
-  55165: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      runClientGameMessage: () => oe
+  38513: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => Sr,
+      i: () => Rr
     });
-    var Be = Pe(2662),
-      fe = Pe(2680),
-      Ee = Pe(1551),
-      Ne = Pe(38790),
-      Qe = Pe(6122),
-      Fe = Pe(1251),
-      ge = Pe.n(Fe),
-      Ue = Pe(59),
-      Ke = Pe(1605),
-      ke = Pe(1702),
-      ie = Pe(349),
-      de = Pe(1355),
-      me = Pe(1585),
-      Oe = Pe(1456);
+    tr(72);
+    var pr = tr(1218),
+      sr = tr.n(pr),
+      Kr = tr(5780),
+      Cr = tr(375),
+      br = tr(1317),
+      kr = tr(1423);
 
-    function Re(ee) {
+    function Sr(rr) {
       let {
-        onFilePicked: Me
-      } = ee;
+        value: Lr,
+        onChange: tr,
+        showAll: pr,
+        disabled: Sr = !1
+      } = rr;
       const {
-        t: Pe
-      } = (0, de.A)(), [Be, fe] = (0, Ue.useState)(null), {
-        getRootProps: Ee,
-        getInputProps: Ne,
-        isDragActive: Fe
-      } = (0, Qe.e)({
-        onDrop: ee => {
-          ee.length > 0 && fe(ee[0])
-        },
-        useFsAccessApi: !1
-      }), Ke = Be && Be.size > 1024 * ie.bd;
-      return (0, Oe.jsxs)("div", {
-        className: "SchematicUploadContainer",
-        children: [(0, Oe.jsxs)("div", {
-          ...Ee({
-            className: ge()("SchematicUpload", {
-              ActiveDrag: Fe
-            })
-          }),
-          children: [(0, Oe.jsx)("input", {
-            ...Ne({
-              accept: ".bloxdschem"
-            })
-          }), !Fe && Be ? (0, Oe.jsxs)(Oe.Fragment, {
-            children: [(0, Oe.jsx)("div", {
-              className: ge()("SchematicUploadIcon", "Active", {
-                TooBig: Ke
-              }),
-              children: (0, Oe.jsx)(me.c, {
-                name: "file-lines"
-              })
-            }), (0, Oe.jsx)("div", {
-              className: "SchematicUploadInstructions Active",
-              children: Be.name
-            })]
-          }) : (0, Oe.jsxs)(Oe.Fragment, {
-            children: [(0, Oe.jsx)("div", {
-              className: "SchematicUploadIcon",
-              children: (0, Oe.jsx)(me.c, {
-                name: "up-from-bracket"
-              })
-            }), (0, Oe.jsx)("div", {
-              className: "SchematicUploadInstructions",
-              children: Pe("worldBuilder:dragAFileHere")
-            })]
-          })]
-        }), (0, Oe.jsx)(ke.o, {
-          disabled: Ke || !Be,
-          className: "SchematicUploadButton",
-          onClick: () => {
-            !Ke && Be && Me(Be)
-          },
-          children: Ke ? Pe("worldBuilder:fileTooBig", {
-            maxSizeKb: ie.bd
-          }) : Pe("worldBuilder:upload")
-        })]
-      })
-    }
-
-    function ue(ee) {
-      let {
-        ownedSchematics: Me,
-        onClose: Pe,
-        onChosenPreset: Be,
-        onChosenFile: fe
-      } = ee;
-      const {
-        t: Ee
-      } = (0, de.A)();
-      return (0, Oe.jsxs)(Oe.Fragment, {
-        children: [(0, Oe.jsx)("h1", {
-          className: "SchematicPopupTitle",
-          children: Ee("worldBuilder:loadSchematic")
-        }), (0, Oe.jsx)("h2", {
-          className: "SchematicPopupSubtitle",
-          children: Ee("worldBuilder:chooseOneOfYourSchematics")
-        }), (0, Oe.jsx)("div", {
-          className: "SchematicPopupSchematicListContainer",
-          children: (0, Oe.jsx)(Ne.c, {
-            schematics: Me,
-            onSchematicPicked: ee => {
-              Be(ee.schematicId), Pe()
-            },
-            loading: !1,
-            disableAutoExport: !0
-          })
-        }), (0, Oe.jsx)("h2", {
-          className: "SchematicPopupSubtitle",
-          children: Ee("worldBuilder:uploadNewSchematic")
-        }), (0, Oe.jsx)(Re, {
-          onFilePicked: async ee => {
-            try {
-              await fe(ee)
-            } catch (Me) {
-              console.warn("Schematic upload failed", Me)
-            } finally {
-              Pe()
-            }
-          }
-        })]
-      })
-    }
-    var Ze = Pe(6085),
-      Se = Pe(1951),
-      re = Pe(5298),
-      Ie = Pe(1394);
-
-    function De(ee) {
-      var Me;
-      let {
-        ownedSchematics: Pe,
-        onClose: Be,
-        onChosenEdit: fe,
-        onChosenNew: Ee,
-        onChosenDownload: Qe
-      } = ee;
-      const {
-        t: Fe
-      } = (0, de.A)(), [ge, Ke] = (0, Ue.useState)("choose"), [ie, me] = (0, Ue.useState)(null), [Re, ue] = (0, Ue.useState)(null);
-      return (0, Oe.jsxs)(Oe.Fragment, {
-        children: [(0, Oe.jsx)("h1", {
-          className: "SchematicPopupTitle",
-          children: Fe("worldBuilder:saveSchematic")
-        }), "choose" === ge && (0, Oe.jsxs)(Oe.Fragment, {
-          children: [(0, Oe.jsx)("h2", {
-            className: "SchematicPopupSubtitle",
-            children: Fe("worldBuilder:overwriteOneOfYourSchematics")
-          }), (0, Oe.jsx)("div", {
-            className: "SchematicPopupSchematicListContainer",
-            children: (0, Oe.jsx)(Ne.c, {
-              schematics: Pe,
-              onSchematicPicked: ee => {
-                me(ee.schematicId), ue("existing"), Ke("save")
-              },
-              loading: !1,
-              disableAutoExport: !1
-            })
-          }), (0, Oe.jsx)("h2", {
-            className: "SchematicPopupSubtitle",
-            children: Fe("general:otherOptions")
-          }), (0, Oe.jsxs)("div", {
-            className: "OtherOptions",
-            children: [(0, Oe.jsx)(ke.o, {
-              className: "ChooseUploadSchematicButton",
-              onClick: () => {
-                ue("new"), Ke("save")
-              },
-              children: Fe("worldBuilder:saveAsNewSchematic")
-            }), (0, Oe.jsx)(ke.h, {
-              className: "ChooseUploadSchematicButton",
-              onClick: () => {
-                ue("file"), Ke("save")
-              },
-              children: Fe("worldBuilder:downloadSchematic")
-            })]
-          })]
-        }), "choose" !== ge && (0, Oe.jsx)(be, {
-          type: Re,
-          ownedSchematics: Pe,
-          onSubmit: (ee, Me, Pe) => {
-            "file" === Re ? Qe(Me, ee) : "new" === Re ? Ee(Me, Pe, ee) : fe(ie, Me, Pe, ee), Be()
-          },
-          onBack: () => {
-            Ke("choose")
-          },
-          prepopName: "existing" === Re ? null === (Me = Pe.find((ee => ee.schematicId === ie))) || void 0 === Me ? void 0 : Me.name : null
-        })]
-      })
-    }
-
-    function be(ee) {
-      let {
-        type: Me,
-        prepopName: Pe,
-        ownedSchematics: Be,
-        onSubmit: fe,
-        onBack: Ee
-      } = ee;
-      const {
-        t: Ne
-      } = (0, de.A)(), [Qe, Fe] = (0, Ue.useState)(""), [Ke, ie] = (0, Ue.useState)(""), [me, Re] = (0, Ue.useState)(null), [ue, Ze] = (0, Ue.useState)(!0), De = ee => {
-        var fe;
-        ee = null !== (fe = ee) && void 0 !== fe ? fe : Qe;
-        const Ee = (0, Ie.xb)(ee, "new" === Me || "existing" === Me && ee !== Pe);
-        return Ee ? (Re(Ne(Ee.translationKey, Ee.params)), !1) : "new" === Me && Be.find((Me => Me.name === ee)) ? (Re(Ne("worldBuilder:schematicAlreadyExists")), !1) : (Re(null), !0)
-      };
-      return (0, Oe.jsxs)("div", {
-        className: "SaveSchematicWindow",
-        children: [(0, Oe.jsx)("h2", {
-          className: "SchematicPopupSubtitle",
-          children: Ne("general:name")
-        }), (0, Oe.jsx)(Se.d, {
-          className: ge()("SaveSchematicName", {
-            Error: me
-          }),
-          forcedText: Pe,
-          onValueChange: ee => {
-            Fe(ee), De(ee)
-          },
-          placeholderText: Ne("worldBuilder:schematicNamePlaceholder"),
-          maxLength: Ie.kb
-        }), (0, Oe.jsx)("h2", {
-          className: ge()("SaveSchematicError", {
-            Hidden: !me
-          }),
-          children: me
-        }), (0, Oe.jsx)("h2", {
-          className: ge()("SchematicPopupSubtitle", {
-            Hidden: "file" === Me
-          }),
-          children: Ne("general:description")
-        }), (0, Oe.jsx)(Se.d, {
-          className: ge()("SaveSchematicDescription", {
-            Hidden: "file" === Me
-          }),
-          onValueChange: ie,
-          placeholderText: Ne("worldBuilder:schematicDescriptionPlaceholder"),
-          maxLength: Ie.ib,
-          useTextarea: !0
-        }), (0, Oe.jsxs)("div", {
-          className: ge()("SaveSchematicCheckboxContainer", {
-            WarningBorder: "existing" === Me
-          }),
-          children: [(0, Oe.jsx)(re.b, {
-            checked: ue,
-            onChange: ee => {
-              Ze(ee.target.checked)
-            },
-            disabled: !1,
-            className: "SaveSchematicCheckbox"
-          }), (0, Oe.jsx)("h1", {
-            className: "SchematicPopupSubtitle",
-            children: Ne("existing" === Me ? "worldBuilder:overwriteLobbyCode" : "worldBuilder:includeLobbyCode")
-          })]
-        }), "existing" === Me && (0, Oe.jsx)("div", {
-          className: "SaveSchematicLobbyCodeWarning",
-          children: Ne("worldBuilder:lobbyCodeWarning")
-        }), (0, Oe.jsxs)("div", {
-          className: "SaveSchematicButtons",
-          children: [(0, Oe.jsx)(ke.o, {
-            className: "SaveSchematicButton",
+        t: Rr
+      } = (0, br.z)();
+      return (0, kr.jsxs)("div", {
+        className: sr()("BloxdForm GamemodeForm", {
+          BasicOptions: !pr
+        }),
+        children: [(0, kr.jsx)("div", {
+          className: "SectionTitle",
+          children: Rr("classic:defaultGamemode")
+        }), (0, kr.jsx)("div", {
+          className: "SectionBody",
+          children: Kr.I.map((rr => pr || (0, Kr.z)(rr) ? (0, kr.jsx)("button", {
+            type: "button",
+            className: sr()("WorldGamemode", {
+              Selected: Lr === rr
+            }),
+            disabled: Sr,
             onClick: () => {
-              De() && fe(ue, Qe, Ke)
+              tr(rr)
             },
-            children: Ne("file" === Me ? "general:download" : "general:save")
-          }), (0, Oe.jsx)(ke.K, {
-            className: "SaveSchematicButton",
-            onClick: Ee,
-            children: Ne("general:cancel")
-          })]
+            style: {
+              "--background-image": `url(${Cr.r[rr]})`
+            },
+            children: Cr.q[rr]
+          }, rr) : null))
         })]
       })
     }
-    var ve = Pe(1363),
-      ne = Pe(2034),
-      Ae = Pe(39303),
-      ae = Pe(1276);
 
-    function oe(ee, Me) {
-      if ("devDownloadJson" !== ee) ! function(ee, Me) {
-        const Pe = ve.clientSideServerUrls.getHttpUrlFromWebSocketUrl((0, Ee.c)().websocketUrl);
-        let Qe = !1;
-        const Fe = async (ee, Me) => {
-          if (Qe) return;
-          Qe = !0;
-          const {
-            gameNameWithVariation: Be,
-            lobbyName: Ne
-          } = (0, Ee.c)(), Fe = {
-            gameNameWithVariation: Be,
-            lobbyName: Ne
-          };
-          return await (0, ae.postJsonWithMetricsCookiesAndJsonResponse)(`${Pe}/schematic/${ee}`, fe.C[ee].toBuffer({
-            ...Fe,
-            ...Me
-          }), {
-            retries: 1
-          })
-        };
-        if ("Plugin|WorldBuilder|SaveSchematic" === ee) ! function(ee) {
-          let {
-            ownedSchematics: Me,
-            onChosenDownload: Pe,
-            onChosenEdit: Be,
-            onChosenNew: fe,
-            onClose: Ee
-          } = ee;
-          Ke.NotificationProvider.showCustomPopup({
-            body: ee => (0, Oe.jsx)(De, {
-              ownedSchematics: Me,
-              onChosenDownload: Pe,
-              onChosenEdit: Be,
-              onChosenNew: fe,
-              onClose: ee
+    function Rr(rr) {
+      let {
+        mapTypes: Lr,
+        value: tr,
+        onChange: pr,
+        showAll: Sr,
+        disabled: Rr = !1,
+        children: Nr
+      } = rr;
+      const {
+        t: yr
+      } = (0, br.z)();
+      return (0, kr.jsxs)("div", {
+        className: sr()("BloxdForm MapTypeForm", {
+          BasicOptions: !Sr
+        }),
+        children: [(0, kr.jsx)("div", {
+          className: "SectionTitle",
+          children: yr("customLobby:mapType")
+        }), (0, kr.jsx)("div", {
+          className: "SectionBody",
+          children: Lr.map((rr => Sr || (0, Kr.D)(rr) ? (0, kr.jsx)("button", {
+            type: "button",
+            className: sr()("MapType", {
+              Selected: tr === rr
             }),
-            middleScreenPopupClassName: "SchematicPopup",
-            onClose: Ee,
-            unlockPointerKey: "schematicSaverPopup"
-          })
-        }({
-          ownedSchematics: Me,
-          onChosenDownload: (ee, Me) => {
-            Fe("download-schematic", {
-              name: ee,
-              includeLobbyCode: Me
-            }).then((Me => {
-              let {
-                buffer: {
-                  data: Pe
-                }
-              } = Me;
-              const fe = Be.jU.from(Pe);
-              (0, ne.downloadBlob)(new Blob([fe], {
-                type: "application/octet-stream"
-              }), `${ee}.bloxdschem`)
-            }))
-          },
-          onClose: () => {
-            Fe("cancel", {})
-          },
-          onChosenEdit: (ee, Me, Pe, Be) => {
-            Fe("save-to-profile", {
-              schematicId: ee,
-              name: Me,
-              description: Pe,
-              includeLobbyCode: Be
-            })
-          },
-          onChosenNew: (ee, Me, Pe) => {
-            Fe("save-to-profile", {
-              schematicId: null,
-              name: ee,
-              description: Me,
-              includeLobbyCode: Pe
-            })
-          }
-        });
-        else if ("Plugin|WorldBuilder|LoadSchematic" === ee) ! function(ee) {
-          let {
-            ownedSchematics: Me,
-            onChosenFile: Pe,
-            onChosenPreset: Be,
-            onClose: fe
-          } = ee;
-          Ke.NotificationProvider.showCustomPopup({
-            body: ee => (0, Oe.jsx)(ue, {
-              ownedSchematics: Me,
-              onChosenFile: Pe,
-              onChosenPreset: Be,
-              onClose: ee
-            }),
-            middleScreenPopupClassName: "SchematicPopup",
-            onClose: fe,
-            unlockPointerKey: "schematicLoaderPopup"
-          })
-        }({
-          ownedSchematics: Me,
-          onChosenFile: async ee => {
-            const Me = Be.jU.from(await ee.arrayBuffer()),
-              {
-                gameNameWithVariation: Ne,
-                lobbyName: Qe
-              } = (0, Ee.c)();
-            await (0, ae.postBinaryWithMetricsCookiesAndCustomResponse)(`${Pe}/schematic/upload-schematic`, fe.C["upload-schematic"].toBuffer({
-              gameNameWithVariation: Ne,
-              lobbyName: Qe,
-              schematic: Me
-            }), {
-              retries: 1
-            }, ae.HttpPayloadType.json)
-          },
-          onChosenPreset: ee => {
-            Fe("load-from-profile", {
-              schematicId: ee
-            })
-          },
-          onClose: () => {
-            Fe("cancel", {})
-          }
-        });
-        else if ("Plugin|WorldBuilder|ListSchematics" === ee)(0, Ne.e)({
-          ownedSchematics: Array.isArray(Me) ? Me : Me.schematics,
-          currentWorldSchematicId: Array.isArray(Me) ? null : Me.currentWorldSchematicId,
-          onClose: () => {
-            Fe("cancel", {})
-          }
-        });
-        else if ("Plugin|WorldBuilder|ExportWorld" === ee) {
-          var ge;
-          const ee = null !== (ge = Me.schematic) && void 0 !== ge ? ge : Me;
-          (0, Ze.m)({
-            schematic: ee,
-            inSourceWorld: ee.schematicId === Me.currentWorldSchematicId,
-            presetGameCategory: (0, Ae.i)(),
-            onClose: () => {
-              Fe("cancel", {})
-            }
-          })
-        } else console.error(`Unknown plugin message type ${ee}`)
-      }(ee, Me);
-      else {
-        const ee = JSON.stringify(Me.data, null, 2);
-        (0, ne.downloadBlob)(new Blob([ee], {
-          type: "application/json"
-        }), Me.filename)
-      }
+            disabled: Rr,
+            onClick: () => {
+              pr(rr)
+            },
+            style: {
+              "--background-image": `url(${Cr.m[rr]})`
+            },
+            children: Cr.k[rr]
+          }, rr) : null))
+        }), Nr]
+      })
     }
-  }
+  },
+  38504: () => {}
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

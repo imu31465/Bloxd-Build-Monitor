@@ -1,186 +1,186 @@
 export const id = 124;
 export const ids = [124];
 export const modules = {
-  6094: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => Ke,
-      e: () => Ue,
-      g: () => ke
+  6189: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => Nr,
+      f: () => Rr,
+      j: () => yr
     });
-    Pe(6098);
-    var Be = Pe(1355),
-      fe = Pe(1251),
-      Ee = Pe.n(fe),
-      Ne = Pe(1617),
-      Qe = (Pe(59), Pe(5298)),
-      Fe = Pe(1585),
-      ge = Pe(1456);
+    tr(6197);
+    var pr = tr(1317),
+      sr = tr(1218),
+      Kr = tr.n(sr),
+      Cr = tr(1595),
+      br = (tr(72), tr(5429)),
+      kr = tr(1554),
+      Sr = tr(1423);
 
-    function Ue(ee) {
+    function Rr(rr) {
       let {
-        children: Me,
-        label: Pe,
-        className: fe,
-        circleInfoText: Qe,
-        disabled: Ue,
-        onLabelClick: Ke
-      } = ee;
+        children: Lr,
+        label: tr,
+        className: sr,
+        circleInfoText: br,
+        disabled: Rr,
+        onLabelClick: Nr
+      } = rr;
       const {
-        t: ke
-      } = (0, Be.A)(), ie = (0, ge.jsxs)("div", {
-        className: Ee()("Label", {
-          ClickableLabel: void 0 !== Ke
+        t: yr
+      } = (0, pr.z)(), qr = (0, Sr.jsxs)("div", {
+        className: Kr()("Label", {
+          ClickableLabel: void 0 !== Nr
         }),
-        onClick: Ke,
-        children: [ke(Pe), Qe && (0, ge.jsx)(Fe.c, {
+        onClick: Nr,
+        children: [yr(tr), br && (0, Sr.jsx)(kr.d, {
           name: "circle-info"
         })]
       });
-      return (0, ge.jsxs)("div", {
-        className: Ee()("LabeledInput", {
-          [fe]: fe,
-          DisabledLabelInput: Ue
+      return (0, Sr.jsxs)("div", {
+        className: Kr()("LabeledInput", {
+          [sr]: sr,
+          DisabledLabelInput: Rr
         }),
-        children: [Qe && (0, ge.jsx)(Ne.g, {
-          tooltipInner: (0, ge.jsx)("div", {
+        children: [br && (0, Sr.jsx)(Cr.i, {
+          tooltipInner: (0, Sr.jsx)("div", {
             className: "LabeledInputTooltip",
-            children: ke(Qe)
+            children: yr(br)
           }),
-          children: ie
-        }), !Qe && ie, Me]
+          children: qr
+        }), !br && qr, Lr]
       })
     }
 
-    function Ke(ee) {
+    function Nr(rr) {
       let {
-        checked: Me,
-        setChecked: Pe,
-        disabled: Be = !1
-      } = ee;
-      return (0, ge.jsx)("div", {
+        checked: Lr,
+        setChecked: tr,
+        disabled: pr = !1
+      } = rr;
+      return (0, Sr.jsx)("div", {
         className: "OtherInput ClickableOtherInput",
         "data-pad-focusable": !0,
-        "aria-disabled": Be || void 0,
-        onClick: ee => {
-          Be || Pe(!Me)
+        "aria-disabled": pr || void 0,
+        onClick: rr => {
+          pr || tr(!Lr)
         },
-        children: (0, ge.jsx)(Qe.b, {
-          checked: Me,
-          onChange: ee => {
-            Pe(ee.target.checked)
+        children: (0, Sr.jsx)(br.b, {
+          checked: Lr,
+          onChange: rr => {
+            tr(rr.target.checked)
           },
-          disabled: Be
+          disabled: pr
         })
       })
     }
 
-    function ke(ee) {
+    function yr(rr) {
       let {
-        checked: Me,
-        setChecked: Pe,
-        disabled: Be
-      } = ee;
-      return (0, ge.jsx)("div", {
-        className: Ee()("SwitchContainer", {
-          SwitchContainerDisabled: Be
+        checked: Lr,
+        setChecked: tr,
+        disabled: pr
+      } = rr;
+      return (0, Sr.jsx)("div", {
+        className: Kr()("SwitchContainer", {
+          SwitchContainerDisabled: pr
         }),
         onClick: () => {
-          Be || Pe(!Me)
+          pr || tr(!Lr)
         },
-        children: (0, ge.jsx)(Qe.b, {
+        children: (0, Sr.jsx)(br.b, {
           className: "SwitchCheckbox",
-          checked: Me,
-          onChange: ee => {
-            Pe(ee.target.checked)
+          checked: Lr,
+          onChange: rr => {
+            tr(rr.target.checked)
           },
-          disabled: !!Be
+          disabled: !!pr
         })
       })
     }
   },
-  6104: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => ge
+  6200: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Sr
     });
-    var Be = Pe(1251),
-      fe = Pe.n(Be),
-      Ee = Pe(5607),
-      Ne = Pe(1355),
-      Qe = Pe(1456);
-    const Fe = [...Ee.l, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
+    var pr = tr(1218),
+      sr = tr.n(pr),
+      Kr = tr(5780),
+      Cr = tr(1317),
+      br = tr(1423);
+    const kr = [...Kr.l, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
 
-    function ge(ee) {
+    function Sr(rr) {
       const {
-        disabled: Me,
-        hideWrapper: Pe
-      } = ee, {
-        t: Be
-      } = (0, Ne.A)(), ge = ee.advancedMode ? Fe.map((Me => [Me, ee.callbacks[Me]])) : Ee.l.map((Me => [Me, ee.callbacks[Me]])), Ke = (0, Qe.jsx)("div", {
-        className: fe()("PluginsGrid", {
-          SectionBody: !Pe
+        disabled: Lr,
+        hideWrapper: tr
+      } = rr, {
+        t: pr
+      } = (0, Cr.z)(), Sr = rr.advancedMode ? kr.map((Lr => [Lr, rr.callbacks[Lr]])) : Kr.l.map((Lr => [Lr, rr.callbacks[Lr]])), Nr = (0, br.jsx)("div", {
+        className: sr()("PluginsGrid", {
+          SectionBody: !tr
         }),
-        children: ge.map((ee => {
-          let [Pe, Be] = ee;
-          return (0, Qe.jsx)(Ue, {
-            plugin: Pe,
-            callbacks: Be,
-            disabled: Me
-          }, Pe)
+        children: Sr.map((rr => {
+          let [tr, pr] = rr;
+          return (0, br.jsx)(Rr, {
+            plugin: tr,
+            callbacks: pr,
+            disabled: Lr
+          }, tr)
         }))
       });
-      return Pe ? Ke : (0, Qe.jsxs)("div", {
+      return tr ? Nr : (0, br.jsxs)("div", {
         className: "BloxdForm",
-        children: [(0, Qe.jsx)("div", {
+        children: [(0, br.jsx)("div", {
           className: "SectionTitle",
-          children: Be("worldBuilder:pluginsSection")
-        }), Ke]
+          children: pr("worldBuilder:pluginsSection")
+        }), Nr]
       })
     }
 
-    function Ue(ee) {
+    function Rr(rr) {
       let {
-        plugin: Me,
+        plugin: Lr,
         callbacks: {
-          isEnabled: Pe,
-          qD: Be
+          isEnabled: tr,
+          UH: pr
         },
-        disabled: Ee
-      } = ee;
+        disabled: Kr
+      } = rr;
       const {
-        t: Fe
-      } = (0, Ne.A)(), ge = Pe();
-      return (0, Qe.jsxs)("div", {
-        className: fe()("PluginCard", {
-          PluginCardEnabled: ge,
-          PluginCardDisabledForm: Ee
+        t: kr
+      } = (0, Cr.z)(), Sr = tr();
+      return (0, br.jsxs)("div", {
+        className: sr()("PluginCard", {
+          PluginCardEnabled: Sr,
+          PluginCardDisabledForm: Kr
         }),
         "data-pad-focusable": !0,
-        "aria-disabled": Ee || void 0,
+        "aria-disabled": Kr || void 0,
         onClick: () => {
-          Ee || Be(!ge)
+          Kr || pr(!Sr)
         },
-        children: [(0, Qe.jsx)("div", {
+        children: [(0, br.jsx)("div", {
           className: "PluginCardIcon",
-          children: (0, Qe.jsx)("img", {
-            src: `/textures/games/classic/customGames/${Me}.png`,
-            alt: Me
+          children: (0, br.jsx)("img", {
+            src: `/textures/games/classic/customGames/${Lr}.png`,
+            alt: Lr
           })
-        }), (0, Qe.jsxs)("div", {
+        }), (0, br.jsxs)("div", {
           className: "PluginCardBody",
-          children: [(0, Qe.jsx)("div", {
+          children: [(0, br.jsx)("div", {
             className: "PluginCardTitle",
-            children: Fe(Ke[Me])
-          }), (0, Qe.jsx)("div", {
+            children: kr(Nr[Lr])
+          }), (0, br.jsx)("div", {
             className: "PluginCardDescription",
-            children: Fe(ke[Me])
+            children: kr(yr[Lr])
           })]
-        }), (0, Qe.jsx)("span", {
+        }), (0, br.jsx)("span", {
           className: "PluginCardToggleLabel",
-          children: Fe(ge ? "general:on" : "general:off")
+          children: kr(Sr ? "general:on" : "general:off")
         })]
       })
     }
-    const Ke = {
+    const Nr = {
         fallDamage: "classic:enableFallDamage",
         tpRequests: "classic:enableTpRequests",
         spawnProtection: "classic:enableSpawnProtection",
@@ -189,7 +189,7 @@ export const modules = {
         survivalGuns: "classic:enableSurvivalGuns",
         dayNight: "classic:enableDayNight"
       },
-      ke = {
+      yr = {
         fallDamage: "classic:enableFallDamageDescription",
         tpRequests: "classic:enableTpRequestsDescription",
         spawnProtection: "classic:enableSpawnProtectionDescription",
@@ -199,813 +199,813 @@ export const modules = {
         dayNight: "classic:enableDayNightDescription"
       }
   },
-  6113: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => ge
+  6219: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => Sr
     });
-    var Be = Pe(1251),
-      fe = Pe.n(Be),
-      Ee = Pe(1355),
-      Ne = Pe(1585),
-      Qe = Pe(1456);
+    var pr = tr(1218),
+      sr = tr.n(pr),
+      Kr = tr(1317),
+      Cr = tr(1554),
+      br = tr(1423);
 
-    function Fe(ee) {
+    function kr(rr) {
       let {
-        textKey: Me,
-        allowed: Pe
-      } = ee;
+        textKey: Lr,
+        allowed: tr
+      } = rr;
       const {
-        t: Be
-      } = (0, Ee.A)();
-      return (0, Qe.jsxs)("li", {
-        className: fe()("PolicyListItem", Pe ? "Allowed" : "NotAllowed"),
-        children: [(0, Qe.jsx)(Ne.c, {
-          name: Pe ? "check" : "x"
-        }), (0, Qe.jsx)("span", {
-          children: Be(Me)
+        t: pr
+      } = (0, Kr.z)();
+      return (0, br.jsxs)("li", {
+        className: sr()("PolicyListItem", tr ? "Allowed" : "NotAllowed"),
+        children: [(0, br.jsx)(Cr.d, {
+          name: tr ? "check" : "x"
+        }), (0, br.jsx)("span", {
+          children: pr(Lr)
         })]
       })
     }
 
-    function ge(ee) {
+    function Sr(rr) {
       let {
-        allowed: Me,
-        notAllowed: Pe
-      } = ee;
-      return (0, Qe.jsxs)("ul", {
+        allowed: Lr,
+        notAllowed: tr
+      } = rr;
+      return (0, br.jsxs)("ul", {
         className: "PolicyList",
-        children: [Me.map((ee => (0, Qe.jsx)(Fe, {
-          textKey: ee,
+        children: [Lr.map((rr => (0, br.jsx)(kr, {
+          textKey: rr,
           allowed: !0
-        }, ee))), Pe.map((ee => (0, Qe.jsx)(Fe, {
-          textKey: ee,
+        }, rr))), tr.map((rr => (0, br.jsx)(kr, {
+          textKey: rr,
           allowed: !1
-        }, ee)))]
+        }, rr)))]
       })
     }
   },
-  6110: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Se,
-      h: () => re
+  6214: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => xr,
+      f: () => jr
     });
-    var Be = Pe(59),
-      fe = Pe(1251),
-      Ee = Pe.n(fe),
-      Ne = Pe(80),
-      Qe = Pe(3146),
-      Fe = Pe(1355),
-      ge = Pe(6094),
-      Ue = Pe(1585),
-      Ke = Pe(1612),
-      ke = Pe(1702),
-      ie = Pe(5555),
-      de = Pe(6113),
-      me = Pe(1456);
+    var pr = tr(72),
+      sr = tr(1218),
+      Kr = tr.n(sr),
+      Cr = tr(88),
+      br = tr(3199),
+      kr = tr(1317),
+      Sr = tr(6189),
+      Rr = tr(1554),
+      Nr = tr(1589),
+      yr = tr(1678),
+      qr = tr(5728),
+      Br = tr(6219),
+      ar = tr(1423);
 
-    function Oe(ee) {
-      return (0, Ne.createPortal)((0, me.jsx)(Ke.e, {
-        ...ee
+    function er(rr) {
+      return (0, Cr.createPortal)((0, ar.jsx)(Nr.c, {
+        ...rr
       }), document.body)
     }
-    const Re = Qe.z.map((ee => `worldBuilder:publishingPolicy_${ee}`)),
-      ue = Object.keys(Qe.D).map((ee => `worldBuilder:publishingPolicy_${ee}`));
+    const Zr = br.A.map((rr => `worldBuilder:publishingPolicy_${rr}`)),
+      vr = Object.keys(br.E).map((rr => `worldBuilder:publishingPolicy_${rr}`));
 
-    function Ze(ee) {
+    function wr(rr) {
       let {
-        onScrolledToEnd: Me
-      } = ee;
-      const Pe = (0, Be.useRef)(null),
+        onScrolledToEnd: Lr
+      } = rr;
+      const tr = (0, pr.useRef)(null),
         {
-          after: fe
-        } = (0, ie.b)(Pe, "y");
-      return (0, Be.useEffect)((() => {
-        fe || null === Me || void 0 === Me || Me()
-      }), [fe, Me]), (0, me.jsx)("div", {
-        ref: Pe,
-        className: Ee()("PublishingPolicyRows", {
-          PublishingPolicyRowsMoreBelow: fe
+          after: sr
+        } = (0, qr.b)(tr, "y");
+      return (0, pr.useEffect)((() => {
+        sr || null === Lr || void 0 === Lr || Lr()
+      }), [sr, Lr]), (0, ar.jsx)("div", {
+        ref: tr,
+        className: Kr()("PublishingPolicyRows", {
+          PublishingPolicyRowsMoreBelow: sr
         }),
         tabIndex: 0,
         "data-pad-focusable": !0,
-        children: (0, me.jsx)(de.e, {
-          allowed: Re,
-          notAllowed: ue
+        children: (0, ar.jsx)(Br.c, {
+          allowed: Zr,
+          notAllowed: vr
         })
       })
     }
 
-    function Se(ee) {
+    function xr(rr) {
       let {
-        onAnswer: Me
-      } = ee;
-      const [Pe, fe] = (0, Be.useState)(!1), [Ee, Ne] = (0, Be.useState)(!1), Qe = (0, Be.useCallback)((() => {
-        Ne(!0)
+        onAnswer: Lr
+      } = rr;
+      const [tr, sr] = (0, pr.useState)(!1), [Kr, Cr] = (0, pr.useState)(!1), br = (0, pr.useCallback)((() => {
+        Cr(!0)
       }), []);
-      return (0, me.jsx)(Oe, {
+      return (0, ar.jsx)(er, {
         close: () => {
-          Me(!1)
+          Lr(!1)
         },
         disableExitButton: !0,
-        body: (0, me.jsxs)(Ke.j, {
+        body: (0, ar.jsxs)(Nr.e, {
           className: "PublishingPolicyPopup",
           title: "worldBuilder:publishingPolicy",
           padStartsOn: "content",
           confirm: {
             text: "worldBuilder:publishAsGame",
-            disabled: !Pe,
+            disabled: !tr,
             onClick: () => {
-              Me(!0)
+              Lr(!0)
             }
           },
           cancel: {
             text: "general:cancel",
             onClick: () => {
-              Me(!1)
+              Lr(!1)
             }
           },
-          children: [(0, me.jsx)(Ze, {
-            onScrolledToEnd: Qe
-          }), (0, me.jsx)(ge.e, {
+          children: [(0, ar.jsx)(wr, {
+            onScrolledToEnd: br
+          }), (0, ar.jsx)(Sr.f, {
             className: "PublishingPolicyAgree",
-            label: Ee ? "worldBuilder:agreeToPublishingPolicy" : "worldBuilder:scrollToAgreeToPublishingPolicy",
-            disabled: !Ee,
+            label: Kr ? "worldBuilder:agreeToPublishingPolicy" : "worldBuilder:scrollToAgreeToPublishingPolicy",
+            disabled: !Kr,
             onLabelClick: () => {
-              fe(!Pe)
+              sr(!tr)
             },
-            children: (0, me.jsx)(ge.c, {
-              checked: Pe,
-              setChecked: fe,
-              disabled: !Ee
+            children: (0, ar.jsx)(Sr.b, {
+              checked: tr,
+              setChecked: sr,
+              disabled: !Kr
             })
           })]
         })
       })
     }
 
-    function re() {
+    function jr() {
       const {
-        t: ee
-      } = (0, Fe.A)(), [Me, Pe] = (0, Be.useState)(!1);
-      return (0, me.jsxs)(me.Fragment, {
-        children: [(0, me.jsxs)(ke.S, {
+        t: rr
+      } = (0, kr.z)(), [Lr, tr] = (0, pr.useState)(!1);
+      return (0, ar.jsxs)(ar.Fragment, {
+        children: [(0, ar.jsxs)(yr.I, {
           className: "PublishingPolicyLink",
           onClick: () => {
-            Pe(!0)
+            tr(!0)
           },
-          children: [(0, me.jsx)(Ue.c, {
+          children: [(0, ar.jsx)(Rr.d, {
             name: "shield-halved"
-          }), " ", ee("worldBuilder:publishingPolicy")]
-        }), Me && (0, me.jsx)(Oe, {
+          }), " ", rr("worldBuilder:publishingPolicy")]
+        }), Lr && (0, ar.jsx)(er, {
           close: () => {
-            Pe(!1)
+            tr(!1)
           },
-          body: (0, me.jsx)(Ke.j, {
+          body: (0, ar.jsx)(Nr.e, {
             className: "PublishingPolicyPopup",
             title: "worldBuilder:publishingPolicy",
-            children: (0, me.jsx)(Ze, {})
+            children: (0, ar.jsx)(wr, {})
           })
         })]
       })
     }
   },
-  6085: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      j: () => KM,
-      e: () => UM,
-      i: () => gM,
-      m: () => kM
+  6185: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      h: () => NL,
+      c: () => RL,
+      g: () => SL,
+      k: () => yL
     });
-    var Be = Pe(59),
-      fe = Pe(1605),
-      Ee = Pe(1702),
-      Ne = Pe(1951),
-      Qe = Pe(1355),
-      Fe = Pe(1576),
-      ge = Pe(1617),
-      Ue = Pe(1585),
-      Ke = Pe(1394),
-      ke = Pe(1251),
-      ie = Pe.n(ke),
-      de = Pe(340),
-      me = Pe(5607),
-      Oe = Pe(1408),
-      Re = Pe(6094),
-      ue = Pe(4564),
-      Ze = Pe(6104),
-      Se = Pe(1456);
+    var pr = tr(72),
+      sr = tr(1583),
+      Kr = tr(1678),
+      Cr = tr(1920),
+      br = tr(1317),
+      kr = tr(1548),
+      Sr = tr(1595),
+      Rr = tr(1554),
+      Nr = tr(1362),
+      yr = tr(1218),
+      qr = tr.n(yr),
+      Br = tr(375),
+      ar = tr(5780),
+      er = tr(1378),
+      Zr = tr(6189),
+      vr = tr(4672),
+      wr = tr(6200),
+      xr = tr(1423);
 
-    function re(ee) {
+    function jr(rr) {
       let {
-        icon: Me,
-        title: Pe,
-        disabled: Be,
-        children: fe
-      } = ee;
-      return (0, Se.jsxs)("div", {
-        className: ie()("ManageCard", {
-          ManageCardDisabled: Be
+        icon: Lr,
+        title: tr,
+        disabled: pr,
+        children: sr
+      } = rr;
+      return (0, xr.jsxs)("div", {
+        className: qr()("ManageCard", {
+          ManageCardDisabled: pr
         }),
-        children: [(0, Se.jsxs)("div", {
+        children: [(0, xr.jsxs)("div", {
           className: "ManageCardHead",
-          children: [(0, Se.jsx)("div", {
+          children: [(0, xr.jsx)("div", {
             className: "ManageCardIcon",
-            children: (0, Se.jsx)(Ue.c, {
-              name: Me
+            children: (0, xr.jsx)(Rr.d, {
+              name: Lr
             })
-          }), (0, Se.jsx)("div", {
-            children: (0, Se.jsx)("h2", {
+          }), (0, xr.jsx)("div", {
+            children: (0, xr.jsx)("h2", {
               className: "ManageCardTitle",
-              children: Pe
+              children: tr
             })
           })]
-        }), (0, Se.jsxs)("div", {
+        }), (0, xr.jsxs)("div", {
           className: "ManageCardBody",
-          children: [fe, Be && (0, Se.jsx)("div", {
+          children: [sr, pr && (0, xr.jsx)("div", {
             className: "ManageCardDisabledOverlay"
           })]
         })]
       })
     }
 
-    function Ie(ee) {
+    function gr(rr) {
       let {
-        label: Me,
-        caption: Pe,
-        children: Be
-      } = ee;
-      return (0, Se.jsxs)("div", {
+        label: Lr,
+        caption: tr,
+        children: pr
+      } = rr;
+      return (0, xr.jsxs)("div", {
         className: "ManageStackedField",
-        children: [(0, Se.jsx)("div", {
+        children: [(0, xr.jsx)("div", {
           className: "ManageStackedFieldLabel",
-          children: Me
-        }), Be, Pe && (0, Se.jsx)("div", {
+          children: Lr
+        }), pr, tr && (0, xr.jsx)("div", {
           className: "ManageStackedFieldCaption",
-          children: Pe
+          children: tr
         })]
       })
     }
 
-    function De(ee) {
+    function cr(rr) {
       let {
-        label: Me,
-        caption: Pe,
-        disabled: Be,
-        children: fe
-      } = ee;
-      return (0, Se.jsxs)("div", {
-        className: ie()("ManageField", {
-          ManageFieldDisabled: Be
+        label: Lr,
+        caption: tr,
+        disabled: pr,
+        children: sr
+      } = rr;
+      return (0, xr.jsxs)("div", {
+        className: qr()("ManageField", {
+          ManageFieldDisabled: pr
         }),
-        children: [(0, Se.jsxs)("div", {
+        children: [(0, xr.jsxs)("div", {
           className: "ManageFieldText",
-          children: [(0, Se.jsx)("div", {
+          children: [(0, xr.jsx)("div", {
             className: "ManageFieldLabel",
-            children: Me
-          }), (0, Se.jsx)("div", {
+            children: Lr
+          }), (0, xr.jsx)("div", {
             className: "ManageFieldCaption",
-            children: Pe
+            children: tr
           })]
-        }), (0, Se.jsx)("div", {
+        }), (0, xr.jsx)("div", {
           className: "ManageFieldControl",
-          children: fe
+          children: sr
         })]
       })
     }
 
-    function be(ee) {
-      var Me, Pe;
+    function lr(rr) {
+      var Lr, tr;
       let {
-        schematicData: Be,
-        updateSchematicData: fe,
-        publishFormEnabled: Ee,
-        formEnabled: Ne
-      } = ee;
+        schematicData: pr,
+        updateSchematicData: sr,
+        publishFormEnabled: Kr,
+        formEnabled: Cr
+      } = rr;
       const {
-        t: Fe
-      } = (0, Qe.A)(), ge = !Ee, Ue = {
+        t: kr
+      } = (0, br.z)(), Sr = !Kr, Rr = {
         tpRequests: {
-          isEnabled: () => !Be.disableTpRequests,
-          qD: ee => fe("disableTpRequests", !ee)
+          isEnabled: () => !pr.disableTpRequests,
+          UH: rr => sr("disableTpRequests", !rr)
         },
         spawnProtection: {
-          isEnabled: () => !Be.disableSpawnProtection,
-          qD: ee => fe("disableSpawnProtection", !ee)
+          isEnabled: () => !pr.disableSpawnProtection,
+          UH: rr => sr("disableSpawnProtection", !rr)
         },
         spawnReset: {
-          isEnabled: () => !!Be.enableSpawnReset,
-          qD: ee => fe("enableSpawnReset", ee)
+          isEnabled: () => !!pr.enableSpawnReset,
+          UH: rr => sr("enableSpawnReset", rr)
         },
         smpMarketplace: {
-          isEnabled: () => !!Be.enableSmpMarketplace,
-          qD: ee => fe("enableSmpMarketplace", ee)
+          isEnabled: () => !!pr.enableSmpMarketplace,
+          UH: rr => sr("enableSmpMarketplace", rr)
         },
         survivalGuns: {
-          isEnabled: () => !!Be.enableSurvivalGuns,
-          qD: ee => fe("enableSurvivalGuns", ee)
+          isEnabled: () => !!pr.enableSurvivalGuns,
+          UH: rr => sr("enableSurvivalGuns", rr)
         },
         fallDamage: {
-          isEnabled: () => !Be.disableFallDamage,
-          qD: ee => fe("disableFallDamage", !ee)
+          isEnabled: () => !pr.disableFallDamage,
+          UH: rr => sr("disableFallDamage", !rr)
         },
         dayNight: {
-          isEnabled: () => !!Be.enableDayNight,
-          qD: ee => fe("enableDayNight", ee)
+          isEnabled: () => !!pr.enableDayNight,
+          UH: rr => sr("enableDayNight", rr)
         }
       };
-      return (0, Se.jsxs)(Se.Fragment, {
-        children: [!1 === Be.schematicContainsSpawnBlock && (0, Se.jsx)("div", {
+      return (0, xr.jsxs)(xr.Fragment, {
+        children: [!1 === pr.schematicContainsSpawnBlock && (0, xr.jsx)("div", {
           className: "ManageWarningBanner",
-          children: Fe("worldBuilder:mustContainSpawnBlock")
-        }), (0, Se.jsxs)("div", {
+          children: kr("worldBuilder:mustContainSpawnBlock")
+        }), (0, xr.jsxs)("div", {
           className: "ManageSettingsGrid",
-          children: [(0, Se.jsxs)(re, {
+          children: [(0, xr.jsxs)(jr, {
             icon: "globe",
-            title: Fe("worldBuilder:worldRulesSection"),
-            disabled: !Ne,
-            children: [(0, Se.jsx)(De, {
-              label: Fe("classic:defaultGamemode"),
-              caption: Fe("classic:defaultGamemodeDescription"),
-              disabled: ge,
-              children: (0, Se.jsx)(ue.c, {
+            title: kr("worldBuilder:worldRulesSection"),
+            disabled: !Cr,
+            children: [(0, xr.jsx)(cr, {
+              label: kr("classic:defaultGamemode"),
+              caption: kr("classic:defaultGamemodeDescription"),
+              disabled: Sr,
+              children: (0, xr.jsx)(vr.b, {
                 controlClassName: "ManageDropdown",
-                options: me.G.map((ee => ({
-                  value: ee,
-                  label: de.w[ee]
+                options: ar.I.map((rr => ({
+                  value: rr,
+                  label: Br.q[rr]
                 }))),
-                value: Be.defaultGamemode,
-                onChange: ee => fe("defaultGamemode", ee.value)
+                value: pr.defaultGamemode,
+                onChange: rr => sr("defaultGamemode", rr.value)
               })
-            }), (0, Se.jsx)(De, {
-              label: Fe("classic:voidDeathHeight"),
-              caption: Fe("classic:voidDeathHeightDescription"),
-              disabled: ge,
-              children: (0, Se.jsxs)("div", {
+            }), (0, xr.jsx)(cr, {
+              label: kr("classic:voidDeathHeight"),
+              caption: kr("classic:voidDeathHeightDescription"),
+              disabled: Sr,
+              children: (0, xr.jsxs)("div", {
                 className: "ManageNumberField",
-                children: [(0, Se.jsx)("input", {
+                children: [(0, xr.jsx)("input", {
                   type: "number",
-                  max: Oe.C,
-                  value: null !== (Me = Be.voidDeathHeight) && void 0 !== Me ? Me : "",
-                  onChange: ee => {
-                    const Me = parseInt(ee.target.value);
-                    fe("voidDeathHeight", Me)
+                  max: er.F,
+                  value: null !== (Lr = pr.voidDeathHeight) && void 0 !== Lr ? Lr : "",
+                  onChange: rr => {
+                    const Lr = parseInt(rr.target.value);
+                    sr("voidDeathHeight", Lr)
                   }
-                }), (0, Se.jsx)("span", {
+                }), (0, xr.jsx)("span", {
                   className: "ManageFieldUnit",
-                  children: Fe("worldBuilder:blocksUnit")
+                  children: kr("worldBuilder:blocksUnit")
                 })]
               })
-            }), (0, Se.jsx)(De, {
-              label: Fe("classic:worldBorder"),
-              caption: Fe("classic:worldBorderDescription"),
-              disabled: ge,
-              children: (0, Se.jsxs)("div", {
+            }), (0, xr.jsx)(cr, {
+              label: kr("classic:worldBorder"),
+              caption: kr("classic:worldBorderDescription"),
+              disabled: Sr,
+              children: (0, xr.jsxs)("div", {
                 className: "ManageNumberField",
-                children: [(0, Se.jsx)("input", {
+                children: [(0, xr.jsx)("input", {
                   type: "number",
-                  min: Oe.K,
-                  max: Oe.D,
-                  placeholder: Fe("worldBuilder:noWorldBorderLimit"),
-                  value: null !== (Pe = Be.worldBorder) && void 0 !== Pe ? Pe : "",
-                  onChange: ee => {
-                    const Me = parseInt(ee.target.value);
-                    fe("worldBorder", isNaN(Me) ? null : Me)
+                  min: er.L,
+                  max: er.H,
+                  placeholder: kr("worldBuilder:noWorldBorderLimit"),
+                  value: null !== (tr = pr.worldBorder) && void 0 !== tr ? tr : "",
+                  onChange: rr => {
+                    const Lr = parseInt(rr.target.value);
+                    sr("worldBorder", isNaN(Lr) ? null : Lr)
                   }
-                }), (0, Se.jsx)("span", {
+                }), (0, xr.jsx)("span", {
                   className: "ManageFieldUnit",
-                  children: Fe("worldBuilder:blocksUnit")
+                  children: kr("worldBuilder:blocksUnit")
                 })]
               })
-            }), (0, Se.jsx)(De, {
-              label: Fe("classic:disableMobs"),
-              caption: Fe("classic:disableMobsDescription"),
-              disabled: ge,
-              children: (0, Se.jsx)(Re.g, {
-                checked: Be.disableMobs,
-                setChecked: ee => fe("disableMobs", ee),
-                disabled: ge
+            }), (0, xr.jsx)(cr, {
+              label: kr("classic:disableMobs"),
+              caption: kr("classic:disableMobsDescription"),
+              disabled: Sr,
+              children: (0, xr.jsx)(Zr.j, {
+                checked: pr.disableMobs,
+                setChecked: rr => sr("disableMobs", rr),
+                disabled: Sr
               })
             })]
-          }), (0, Se.jsxs)(re, {
+          }), (0, xr.jsxs)(jr, {
             icon: "user-group",
-            title: Fe("worldBuilder:playerAndLobbySection"),
-            disabled: !Ne,
-            children: [(0, Se.jsx)(De, {
-              label: Fe("classic:disableKeepInventory"),
-              caption: Fe("classic:disableKeepInventoryDescription"),
-              disabled: ge,
-              children: (0, Se.jsx)(Re.g, {
-                checked: Be.disableKeepInventory,
-                setChecked: ee => fe("disableKeepInventory", ee),
-                disabled: ge
+            title: kr("worldBuilder:playerAndLobbySection"),
+            disabled: !Cr,
+            children: [(0, xr.jsx)(cr, {
+              label: kr("classic:disableKeepInventory"),
+              caption: kr("classic:disableKeepInventoryDescription"),
+              disabled: Sr,
+              children: (0, xr.jsx)(Zr.j, {
+                checked: pr.disableKeepInventory,
+                setChecked: rr => sr("disableKeepInventory", rr),
+                disabled: Sr
               })
-            }), (0, Se.jsx)(De, {
-              label: Fe("classic:persistInventory"),
-              caption: Fe("classic:persistInventoryDescription"),
-              disabled: ge,
-              children: (0, Se.jsx)(ue.c, {
+            }), (0, xr.jsx)(cr, {
+              label: kr("classic:persistInventory"),
+              caption: kr("classic:persistInventoryDescription"),
+              disabled: Sr,
+              children: (0, xr.jsx)(vr.b, {
                 controlClassName: "ManageDropdown",
-                options: me.p.map((ee => ({
-                  value: ee,
-                  label: de.i[ee]
+                options: ar.n.map((rr => ({
+                  value: rr,
+                  label: Br.i[rr]
                 }))),
-                value: Be.persistInventory,
-                onChange: ee => fe("persistInventory", ee.value)
+                value: pr.persistInventory,
+                onChange: rr => sr("persistInventory", rr.value)
               })
-            }), (0, Se.jsx)(De, {
-              label: Fe("classic:persistWorld"),
-              caption: Fe("classic:persistWorldDescription"),
-              disabled: ge,
-              children: (0, Se.jsx)(Re.g, {
-                checked: Be.persistWorld,
-                setChecked: ee => fe("persistWorld", ee),
-                disabled: ge
+            }), (0, xr.jsx)(cr, {
+              label: kr("classic:persistWorld"),
+              caption: kr("classic:persistWorldDescription"),
+              disabled: Sr,
+              children: (0, xr.jsx)(Zr.j, {
+                checked: pr.persistWorld,
+                setChecked: rr => sr("persistWorld", rr),
+                disabled: Sr
               })
-            }), (0, Se.jsx)(De, {
-              label: Fe("classic:disableLobbySpawn"),
-              caption: Fe("classic:disableLobbySpawnDescription"),
-              disabled: ge,
-              children: (0, Se.jsx)(Re.g, {
-                checked: Be.disableLobbySpawn,
-                setChecked: ee => fe("disableLobbySpawn", ee),
-                disabled: ge
+            }), (0, xr.jsx)(cr, {
+              label: kr("classic:disableLobbySpawn"),
+              caption: kr("classic:disableLobbySpawnDescription"),
+              disabled: Sr,
+              children: (0, xr.jsx)(Zr.j, {
+                checked: pr.disableLobbySpawn,
+                setChecked: rr => sr("disableLobbySpawn", rr),
+                disabled: Sr
               })
-            }), (0, Se.jsx)(De, {
-              label: Fe("classic:hideLobbyCode"),
-              caption: Fe("classic:hideLobbyCodeDescription"),
-              disabled: ge,
-              children: (0, Se.jsx)(Re.g, {
-                checked: Be.hideLobbyCode,
-                setChecked: ee => fe("hideLobbyCode", ee),
-                disabled: ge
+            }), (0, xr.jsx)(cr, {
+              label: kr("classic:hideLobbyCode"),
+              caption: kr("classic:hideLobbyCodeDescription"),
+              disabled: Sr,
+              children: (0, xr.jsx)(Zr.j, {
+                checked: pr.hideLobbyCode,
+                setChecked: rr => sr("hideLobbyCode", rr),
+                disabled: Sr
               })
             })]
           })]
-        }), (0, Se.jsx)(re, {
+        }), (0, xr.jsx)(jr, {
           icon: "layer-group",
-          title: Fe("worldBuilder:pluginsSection"),
-          disabled: !Ne,
-          children: (0, Se.jsx)(Ze.e, {
-            callbacks: Ue,
-            disabled: ge,
+          title: kr("worldBuilder:pluginsSection"),
+          disabled: !Cr,
+          children: (0, xr.jsx)(wr.d, {
+            callbacks: Rr,
+            disabled: Sr,
             advancedMode: !0,
             hideWrapper: !0
           })
         })]
       })
     }
-    var ve = Pe(6106),
-      ne = Pe(1836),
-      Ae = Pe(1754),
-      ae = Pe(4956),
-      oe = Pe(1272),
-      we = Pe(6053),
-      Je = Pe(6122),
-      Xe = Pe(1709),
-      le = Pe(6118),
-      Ge = Pe(6113);
-    const Ve = 50,
-      ye = .3;
-    async function Le(ee) {
-      const Me = await
-      function(ee) {
-        return new Promise(((Me, Pe) => {
-          const Be = new FileReader;
-          Be.onload = () => Me(Be.result), Be.onerror = Pe, Be.readAsDataURL(ee)
+    var fr = tr(6207),
+      ur = tr(1802),
+      Hr = tr(1716),
+      Er = tr(5079),
+      Yr = tr(1239),
+      Fr = tr(6169),
+      ir = tr(6224),
+      nr = tr(1681),
+      Dr = tr(6221),
+      Tr = tr(6219);
+    const Jr = 50,
+      Wr = .3;
+    async function Pr(rr) {
+      const Lr = await
+      function(rr) {
+        return new Promise(((Lr, tr) => {
+          const pr = new FileReader;
+          pr.onload = () => Lr(pr.result), pr.onerror = tr, pr.readAsDataURL(rr)
         }))
-      }(ee), Pe = await
-      function(ee) {
-        return new Promise(((Me, Pe) => {
-          const Be = new Image;
-          Be.onload = () => Me(Be), Be.onerror = () => Pe(new Error("Failed to load image")), Be.src = ee
+      }(rr), tr = await
+      function(rr) {
+        return new Promise(((Lr, tr) => {
+          const pr = new Image;
+          pr.onload = () => Lr(pr), pr.onerror = () => tr(new Error("Failed to load image")), pr.src = rr
         }))
-      }(Me);
-      if (Pe.naturalHeight > Pe.naturalWidth) throw new Ce;
-      const Be = 1024 * Ve,
+      }(Lr);
+      if (tr.naturalHeight > tr.naturalWidth) throw new or;
+      const pr = 1024 * Jr,
         {
-          dataUrl: fe,
-          finalQuality: Ee
-        } = function(ee, Me) {
-          const Pe = document.createElement("canvas");
-          Pe.width = ee.naturalWidth, Pe.height = ee.naturalHeight, Pe.getContext("2d").drawImage(ee, 0, 0);
-          let Be = .92,
-            fe = Pe.toDataURL("image/jpeg", Be);
-          for (; .75 * fe.length > Me && Be > .05;) Be -= .05, fe = Pe.toDataURL("image/jpeg", Be);
+          dataUrl: sr,
+          finalQuality: Kr
+        } = function(rr, Lr) {
+          const tr = document.createElement("canvas");
+          tr.width = rr.naturalWidth, tr.height = rr.naturalHeight, tr.getContext("2d").drawImage(rr, 0, 0);
+          let pr = .92,
+            sr = tr.toDataURL("image/jpeg", pr);
+          for (; .75 * sr.length > Lr && pr > .05;) pr -= .05, sr = tr.toDataURL("image/jpeg", pr);
           return {
-            dataUrl: fe,
-            finalQuality: Be
+            dataUrl: sr,
+            finalQuality: pr
           }
-        }(Pe, Be);
-      if (Math.ceil(.75 * fe.length) > Be) throw new We;
+        }(tr, pr);
+      if (Math.ceil(.75 * sr.length) > pr) throw new Or;
       return {
-        base64Jpg: fe,
-        heavilyCompressed: Ee < ye
+        base64Jpg: sr,
+        heavilyCompressed: Kr < Wr
       }
     }
-    class Ce extends Error {}
-    class We extends Error {}
+    class or extends Error {}
+    class Or extends Error {}
 
-    function Ye(ee) {
-      var Me;
+    function Ar(rr) {
+      var Lr;
       let {
-        schematicId: Pe,
-        hasReadUploadPolicy: fe,
-        onPolicyValidationError: Fe,
-        onThumbnailReady: ge
-      } = ee;
+        schematicId: tr,
+        hasReadUploadPolicy: sr,
+        onPolicyValidationError: kr,
+        onThumbnailReady: Sr
+      } = rr;
       const {
-        t: ke
-      } = (0, Qe.A)(), [de, me] = (0, Be.useState)(null), [Oe, Re] = (0, Be.useState)(""), [ue, Ze] = (0, Be.useState)(""), [re, Ie] = (0, Be.useState)(!0), [De, be] = (0, Be.useState)(!1), ve = (0, Be.useRef)(!1), [ne, Ae] = (0, Be.useState)(null), [ae, oe] = (0, Be.useState)(!1), [we, Xe] = (0, Be.useState)(!1), le = (0, Be.useRef)(0), {
-        getRootProps: Ge,
-        getInputProps: Ve,
-        isDragActive: ye
-      } = (0, Je.e)({
+        t: yr
+      } = (0, br.z)(), [Br, ar] = (0, pr.useState)(null), [er, Zr] = (0, pr.useState)(""), [vr, wr] = (0, pr.useState)(""), [jr, gr] = (0, pr.useState)(!0), [cr, lr] = (0, pr.useState)(!1), fr = (0, pr.useRef)(!1), [ur, Hr] = (0, pr.useState)(null), [Er, Yr] = (0, pr.useState)(!1), [Fr, nr] = (0, pr.useState)(!1), Dr = (0, pr.useRef)(0), {
+        getRootProps: Tr,
+        getInputProps: Jr,
+        isDragActive: Wr
+      } = (0, ir.e)({
         accept: {
           "image/*": [".png", ".jpg", ".jpeg", ".webp", ".gif", ".bmp"]
         },
         multiple: !1,
-        onDrop: async ee => {
-          if (0 === ee.length) return;
-          const Me = ee[0],
-            Pe = ++le.current;
-          Ae(null), oe(!1), me(null), Re(Me.name);
+        onDrop: async rr => {
+          if (0 === rr.length) return;
+          const Lr = rr[0],
+            tr = ++Dr.current;
+          Hr(null), Yr(!1), ar(null), Zr(Lr.name);
           try {
-            const ee = await Le(Me);
-            if (Pe !== le.current) return;
-            me(ee), oe(ee.heavilyCompressed)
-          } catch (Be) {
-            if (Pe !== le.current) return;
-            Ae(ke(Be instanceof Ce ? "thumbnail:portraitImagesNotAllowed" : Be instanceof We ? "thumbnail:couldNotCompressImage" : "thumbnail:failedToUploadImage"))
+            const rr = await Pr(Lr);
+            if (tr !== Dr.current) return;
+            ar(rr), Yr(rr.heavilyCompressed)
+          } catch (pr) {
+            if (tr !== Dr.current) return;
+            Hr(yr(pr instanceof or ? "thumbnail:portraitImagesNotAllowed" : pr instanceof Or ? "thumbnail:couldNotCompressImage" : "thumbnail:failedToUploadImage"))
           }
         },
         useFsAccessApi: !1
-      }), Ye = Oe.length <= 30 ? Oe : `${Oe.slice(0,27)}...`, Te = null !== (Me = null === de || void 0 === de ? void 0 : de.base64Jpg) && void 0 !== Me ? Me : null, xe = ue.trim(), He = xe.length >= Ke.m && xe.length <= Ke.i, qe = we && !de && !ne, ze = we && !He;
-      return (0, Se.jsxs)("div", {
+      }), Ar = er.length <= 30 ? er : `${er.slice(0,27)}...`, dr = null !== (Lr = null === Br || void 0 === Br ? void 0 : Br.base64Jpg) && void 0 !== Lr ? Lr : null, Ir = vr.trim(), Xr = Ir.length >= Nr.m && Ir.length <= Nr.j, Mr = Fr && !Br && !ur, hr = Fr && !Xr;
+      return (0, xr.jsxs)("div", {
         className: "ThumbnailUploadContainer",
-        children: [(0, Se.jsxs)("div", {
-          ...Ge({
-            className: ie()("ThumbnailUploadDropzone", {
-              ActiveDrag: ye,
-              ValidationError: qe
+        children: [(0, xr.jsxs)("div", {
+          ...Tr({
+            className: qr()("ThumbnailUploadDropzone", {
+              ActiveDrag: Wr,
+              ValidationError: Mr
             })
           }),
-          children: [(0, Se.jsx)("input", {
-            ...Ve()
-          }), !ye && Te ? (0, Se.jsxs)(Se.Fragment, {
-            children: [(0, Se.jsxs)("div", {
+          children: [(0, xr.jsx)("input", {
+            ...Jr()
+          }), !Wr && dr ? (0, xr.jsxs)(xr.Fragment, {
+            children: [(0, xr.jsxs)("div", {
               className: "ThumbnailAspectPreviews",
-              children: [(0, Se.jsxs)("div", {
+              children: [(0, xr.jsxs)("div", {
                 className: "ThumbnailAspectPreview",
-                children: [(0, Se.jsx)("div", {
+                children: [(0, xr.jsx)("div", {
                   className: "ThumbnailAspectLabel",
                   children: "1:1"
-                }), (0, Se.jsx)("div", {
+                }), (0, xr.jsx)("div", {
                   className: "ThumbnailAspectFrame Square",
-                  children: (0, Se.jsx)("img", {
-                    src: Te,
+                  children: (0, xr.jsx)("img", {
+                    src: dr,
                     alt: "1:1 preview"
                   })
                 })]
-              }), (0, Se.jsxs)("div", {
+              }), (0, xr.jsxs)("div", {
                 className: "ThumbnailAspectPreview",
-                children: [(0, Se.jsx)("div", {
+                children: [(0, xr.jsx)("div", {
                   className: "ThumbnailAspectLabel",
                   children: "16:9"
-                }), (0, Se.jsx)("div", {
+                }), (0, xr.jsx)("div", {
                   className: "ThumbnailAspectFrame Wide",
-                  children: (0, Se.jsx)("img", {
-                    src: Te,
+                  children: (0, xr.jsx)("img", {
+                    src: dr,
                     alt: "16:9 preview"
                   })
                 })]
               })]
-            }), (0, Se.jsxs)("div", {
-              children: [(0, Se.jsx)("div", {
+            }), (0, xr.jsxs)("div", {
+              children: [(0, xr.jsx)("div", {
                 className: "ThumbnailUploadInstructions Active",
-                children: Ye
-              }), (0, Se.jsx)("div", {
+                children: Ar
+              }), (0, xr.jsx)("div", {
                 className: "ThumbnailUploadInstructions Preview",
-                children: ke("thumbnail:preview")
+                children: yr("thumbnail:preview")
               })]
             })]
-          }) : (0, Se.jsxs)(Se.Fragment, {
-            children: [(0, Se.jsx)("div", {
+          }) : (0, xr.jsxs)(xr.Fragment, {
+            children: [(0, xr.jsx)("div", {
               className: "ThumbnailUploadIcon",
-              children: (0, Se.jsx)(Ue.c, {
+              children: (0, xr.jsx)(Rr.d, {
                 name: "image"
               })
-            }), (0, Se.jsx)("div", {
+            }), (0, xr.jsx)("div", {
               className: "ThumbnailUploadInstructions",
-              children: ke("thumbnail:dragImageHere")
+              children: yr("thumbnail:dragImageHere")
             })]
           })]
-        }), qe && (0, Se.jsx)("div", {
+        }), Mr && (0, xr.jsx)("div", {
           className: "ThumbnailUploadError",
-          children: ke("thumbnail:imageRequired")
-        }), (0, Se.jsx)(Ne.d, {
-          className: ie()("ThumbnailUploadNameInput", {
-            ValidationError: ze
+          children: yr("thumbnail:imageRequired")
+        }), (0, xr.jsx)(Cr.b, {
+          className: qr()("ThumbnailUploadNameInput", {
+            ValidationError: hr
           }),
-          placeholderText: ke("thumbnail:thumbnailName"),
-          defaultValue: ue,
-          onValueChange: ee => {
-            Ze(ee)
+          placeholderText: yr("thumbnail:thumbnailName"),
+          defaultValue: vr,
+          onValueChange: rr => {
+            wr(rr)
           },
-          maxLength: Ke.i
-        }), ze && (0, Se.jsx)("div", {
+          maxLength: Nr.j
+        }), hr && (0, xr.jsx)("div", {
           className: "ThumbnailUploadError",
-          children: ke("thumbnail:nameRequired", {
-            min: Ke.m,
-            max: Ke.i
+          children: yr("thumbnail:nameRequired", {
+            min: Nr.m,
+            max: Nr.j
           })
-        }), (0, Se.jsxs)("label", {
+        }), (0, xr.jsxs)("label", {
           className: "ThumbnailUploadCheckbox",
-          children: [(0, Se.jsx)("input", {
+          children: [(0, xr.jsx)("input", {
             type: "checkbox",
-            checked: re,
-            onChange: ee => {
-              Ie(ee.target.checked)
+            checked: jr,
+            onChange: rr => {
+              gr(rr.target.checked)
             }
-          }), ke("thumbnail:setAsThumbnailOnceApproved")]
-        }), ae && (0, Se.jsx)("div", {
+          }), yr("thumbnail:setAsThumbnailOnceApproved")]
+        }), Er && (0, xr.jsx)("div", {
           className: "ThumbnailUploadWarning",
-          children: ke("thumbnail:heavyCompressionWarning")
-        }), ne && (0, Se.jsx)("div", {
+          children: yr("thumbnail:heavyCompressionWarning")
+        }), ur && (0, xr.jsx)("div", {
           className: "ThumbnailUploadError",
-          children: ne
-        }), (0, Se.jsx)(Ee.o, {
-          disabled: De,
+          children: ur
+        }), (0, xr.jsx)(Kr.j, {
+          disabled: cr,
           className: "ThumbnailUploadButton",
           onClick: async () => {
-            if (Xe(!0), !ve.current && de && He && fe) {
-              ve.current = !0, be(!0), Ae(null);
+            if (nr(!0), !fr.current && Br && Xr && sr) {
+              fr.current = !0, lr(!0), Hr(null);
               try {
-                await ge(de.base64Jpg, xe, re ? Pe : null)
-              } catch (ee) {
-                Ae(ee.errorMessageForUser ? ke(ee.errorMessageForUser, ee.errorMessageTranslationParams) : ke("thumbnail:failedToUploadImage"))
+                await Sr(Br.base64Jpg, Ir, jr ? tr : null)
+              } catch (rr) {
+                Hr(rr.errorMessageForUser ? yr(rr.errorMessageForUser, rr.errorMessageTranslationParams) : yr("thumbnail:failedToUploadImage"))
               } finally {
-                ve.current = !1, be(!1)
+                fr.current = !1, lr(!1)
               }
-            } else fe || Fe()
+            } else sr || kr()
           },
-          children: ke(De ? "thumbnail:processing" : "thumbnail:uploadThumbnail")
+          children: yr(cr ? "thumbnail:processing" : "thumbnail:uploadThumbnail")
         })]
       })
     }
-    const Te = 2e3;
+    const dr = 2e3;
 
-    function xe(ee) {
+    function Ir(rr) {
       let {
-        schematicId: Me,
-        ownedThumbnailCount: Pe,
-        onClose: fe,
-        onThumbnailReady: Ee
-      } = ee;
+        schematicId: Lr,
+        ownedThumbnailCount: tr,
+        onClose: sr,
+        onThumbnailReady: Kr
+      } = rr;
       const {
-        t: Ne
-      } = (0, Qe.A)(), {
-        userContext: ge
-      } = (0, oe.c)(), [ke, de] = (0, Be.useState)(!1), [me, Oe] = (0, Be.useState)(!1), [Re, ue] = (0, Be.useState)(!1), Ze = (0, Be.useRef)(), {
-        loading: re,
-        eligibility: Ie
-      } = (0, le.d)(), De = (0, le.e)();
-      (0, Be.useEffect)((() => () => {
-        clearTimeout(Ze.current)
+        t: Cr
+      } = (0, br.z)(), {
+        userContext: Sr
+      } = (0, Yr.b)(), [yr, Br] = (0, pr.useState)(!1), [ar, er] = (0, pr.useState)(!1), [Zr, vr] = (0, pr.useState)(!1), wr = (0, pr.useRef)(), {
+        loading: jr,
+        eligibility: gr
+      } = (0, Dr.c)(), cr = (0, Dr.d)();
+      (0, pr.useEffect)((() => () => {
+        clearTimeout(wr.current)
       }), []);
-      const be = [];
-      ge.isLoggedIn() || be.push(Ne("thumbnail:mustBeLoggedInToUpload")), Pe >= Ke.L && be.push(Ne("thumbnail:thumbnailLimitReachedPleaseDelete", {
-        max: Ke.L
+      const lr = [];
+      Sr.isLoggedIn() || lr.push(Cr("thumbnail:mustBeLoggedInToUpload")), tr >= Nr.T && lr.push(Cr("thumbnail:thumbnailLimitReachedPleaseDelete", {
+        max: Nr.T
       }));
-      const ve = null === Ie || void 0 === Ie ? void 0 : Ie.thumbnailUploadWait;
-      if (ve && be.push(De("accountAge" === ve.reason ? "thumbnail:accountTooNewUntil" : "thumbnail:uploadCooldownUntil", ve.until)), !ke && be.length > 0) return (0, Se.jsxs)("div", {
+      const fr = null === gr || void 0 === gr ? void 0 : gr.thumbnailUploadWait;
+      if (fr && lr.push(cr("accountAge" === fr.reason ? "thumbnail:accountTooNewUntil" : "thumbnail:uploadCooldownUntil", fr.until)), !yr && lr.length > 0) return (0, xr.jsxs)("div", {
         className: "ThumbnailUploaderInner",
-        children: [(0, Se.jsx)("h1", {
+        children: [(0, xr.jsx)("h1", {
           className: "SchematicPopupTitle",
-          children: Ne("thumbnail:cannotUploadThumbnail")
-        }), be.map((ee => (0, Se.jsxs)("div", {
+          children: Cr("thumbnail:cannotUploadThumbnail")
+        }), lr.map((rr => (0, xr.jsxs)("div", {
           className: "CannotUploadThumbnailItem",
-          children: [(0, Se.jsx)(Ue.c, {
+          children: [(0, xr.jsx)(Rr.d, {
             name: "triangle-exclamation"
-          }), (0, Se.jsx)("span", {
-            children: ee
+          }), (0, xr.jsx)("span", {
+            children: rr
           })]
-        }, ee)))]
+        }, rr)))]
       });
-      if (re) return (0, Se.jsx)("div", {
+      if (jr) return (0, xr.jsx)("div", {
         className: "ThumbnailUploaderInner",
-        children: (0, Se.jsx)(Fe.d, {})
+        children: (0, xr.jsx)(kr.e, {})
       });
-      return (0, Se.jsxs)("div", {
-        className: ie()("ThumbnailUploaderInner", {
-          ThumbnailUploaderSuccess: ke
+      return (0, xr.jsxs)("div", {
+        className: qr()("ThumbnailUploaderInner", {
+          ThumbnailUploaderSuccess: yr
         }),
-        children: [ke && (0, Se.jsxs)("div", {
+        children: [yr && (0, xr.jsxs)("div", {
           className: "ThumbnailUploadSuccessOverlay",
-          children: [(0, Se.jsxs)("div", {
+          children: [(0, xr.jsxs)("div", {
             className: "ThumbnailUploadSuccessIcon FullyFancyText AnimFadeInScaleUp",
-            children: [(0, Se.jsx)(Ue.c, {
+            children: [(0, xr.jsx)(Rr.d, {
               name: "check"
-            }), (0, Se.jsx)(Xe.e, {})]
-          }), (0, Se.jsx)("div", {
+            }), (0, xr.jsx)(nr.d, {})]
+          }), (0, xr.jsx)("div", {
             className: "ThumbnailUploadSuccessText AnimFadeInScaleUp",
-            children: Ne("thumbnail:thumbnailUploaded")
+            children: Cr("thumbnail:thumbnailUploaded")
           })]
-        }), (0, Se.jsx)("h1", {
+        }), (0, xr.jsx)("h1", {
           className: "SchematicPopupTitle",
-          children: Ne("thumbnail:uploadThumbnail")
-        }), (0, Se.jsxs)("div", {
+          children: Cr("thumbnail:uploadThumbnail")
+        }), (0, xr.jsxs)("div", {
           className: "ThumbnailUploaderBody",
-          children: [(0, Se.jsxs)("div", {
+          children: [(0, xr.jsxs)("div", {
             className: "ThumbnailUploaderLeft",
-            children: [(0, Se.jsx)("h3", {
+            children: [(0, xr.jsx)("h3", {
               className: "SchematicPopupSubtitle",
-              children: Ne("thumbnail:chooseImage", {
-                maxSizeKb: Ve
+              children: Cr("thumbnail:chooseImage", {
+                maxSizeKb: Jr
               })
-            }), (0, Se.jsx)(Ye, {
-              schematicId: Me,
-              hasReadUploadPolicy: me,
+            }), (0, xr.jsx)(Ar, {
+              schematicId: Lr,
+              hasReadUploadPolicy: ar,
               onPolicyValidationError: () => {
-                ue(!0)
+                vr(!0)
               },
-              onThumbnailReady: async (ee, Me, Pe) => {
-                await Ee(ee, Me, Pe), de(!0), Ze.current = setTimeout(fe, Te)
+              onThumbnailReady: async (rr, Lr, tr) => {
+                await Kr(rr, Lr, tr), Br(!0), wr.current = setTimeout(sr, dr)
               }
             })]
-          }), (0, Se.jsxs)("div", {
+          }), (0, xr.jsxs)("div", {
             className: "ThumbnailUploadPolicy",
-            children: [(0, Se.jsx)("h3", {
+            children: [(0, xr.jsx)("h3", {
               className: "ThumbnailUploadPolicyTitle",
-              children: Ne("thumbnail:uploadPolicy")
-            }), (0, Se.jsx)(Ge.e, {
+              children: Cr("thumbnail:uploadPolicy")
+            }), (0, xr.jsx)(Tr.c, {
               allowed: ["thumbnail:policyFollowGuidelines", "thumbnail:policyInGameAssets", "thumbnail:policyLimitText"],
               notAllowed: ["thumbnail:policyCopyrightContent", "thumbnail:policyOutOfGameAssets", "thumbnail:policyBloxdTags", "thumbnail:policyMustReflectGame"]
-            }), (0, Se.jsxs)("label", {
-              className: ie()("ThumbnailUploadCheckbox Policy", {
-                ValidationError: Re && !me
+            }), (0, xr.jsxs)("label", {
+              className: qr()("ThumbnailUploadCheckbox Policy", {
+                ValidationError: Zr && !ar
               }),
-              children: [(0, Se.jsx)("input", {
+              children: [(0, xr.jsx)("input", {
                 type: "checkbox",
-                checked: me,
-                onChange: ee => {
-                  Oe(ee.target.checked)
+                checked: ar,
+                onChange: rr => {
+                  er(rr.target.checked)
                 }
-              }), Ne("thumbnail:agreeToUploadPolicy")]
-            }), Re && !me && (0, Se.jsx)("div", {
+              }), Cr("thumbnail:agreeToUploadPolicy")]
+            }), Zr && !ar && (0, xr.jsx)("div", {
               className: "ThumbnailPolicyError",
-              children: Ne("thumbnail:policyRequired")
+              children: Cr("thumbnail:policyRequired")
             })]
           })]
         })]
       })
     }
 
-    function He(ee) {
+    function Xr(rr) {
       let {
-        imageUrl: Me,
-        thumbnailName: Pe,
-        onClose: Be
-      } = ee;
+        imageUrl: Lr,
+        thumbnailName: tr,
+        onClose: pr
+      } = rr;
       const {
-        t: fe
-      } = (0, Qe.A)();
-      return (0, Se.jsxs)("div", {
+        t: sr
+      } = (0, br.z)();
+      return (0, xr.jsxs)("div", {
         className: "ThumbnailDeleteConfirm",
-        children: [(0, Se.jsx)("div", {
+        children: [(0, xr.jsx)("div", {
           className: "ThumbnailDeleteConfirmTitle",
-          children: fe("thumbnail:deleteThumbnail")
-        }), (0, Se.jsxs)("div", {
+          children: sr("thumbnail:deleteThumbnail")
+        }), (0, xr.jsxs)("div", {
           className: "ThumbnailDeleteConfirmImageContainer",
-          children: [null !== Me && (0, Se.jsx)("img", {
+          children: [null !== Lr && (0, xr.jsx)("img", {
             className: "ThumbnailDeleteConfirmImage",
-            src: Me,
-            alt: Pe
-          }), (0, Se.jsx)("div", {
+            src: Lr,
+            alt: tr
+          }), (0, xr.jsx)("div", {
             className: "ThumbnailGridItemLabel",
-            children: Pe
+            children: tr
           })]
-        }), (0, Se.jsx)("div", {
+        }), (0, xr.jsx)("div", {
           className: "ThumbnailDeleteConfirmSubtitle",
-          children: fe("thumbnail:deleteThumbnailConfirmation")
-        }), (0, Se.jsxs)("div", {
+          children: sr("thumbnail:deleteThumbnailConfirmation")
+        }), (0, xr.jsxs)("div", {
           className: "ThumbnailDeleteConfirmButtons",
-          children: [(0, Se.jsxs)(Ee.K, {
+          children: [(0, xr.jsxs)(Kr.F, {
             className: "ThumbnailDeleteConfirmButton",
-            onClick: () => Be(!0),
-            children: [(0, Se.jsx)(Ue.c, {
+            onClick: () => pr(!0),
+            children: [(0, xr.jsx)(Rr.d, {
               name: "trash-can"
-            }), " ", fe("general:delete")]
-          }), (0, Se.jsx)(Ee.k, {
+            }), " ", sr("general:delete")]
+          }), (0, xr.jsx)(Kr.e, {
             className: "ThumbnailDeleteConfirmButton",
-            onClick: () => Be(!1),
-            children: fe("general:cancel")
+            onClick: () => pr(!1),
+            children: sr("general:cancel")
           })]
         })]
       })
     }
-    var qe = Pe(228);
-    const ze = ["thumbnail:policyFollowGuidelines"],
-      pe = {
+    var Mr = tr(205);
+    const hr = ["thumbnail:policyFollowGuidelines"],
+      mr = {
         "custom-game-bad-thumbnail": {
           policyRows: ["thumbnail:rejectionBreaksUploadPolicy"],
           example: null,
@@ -1027,811 +1027,811 @@ export const modules = {
           fix: "thumbnail:rejectionUnauthorisedBrandingFix"
         },
         "thumbnail-sexual-content": {
-          policyRows: ze,
+          policyRows: hr,
           example: "thumbnail:rejectionSexualExample",
           fix: "thumbnail:rejectionSexualFix"
         },
         "thumbnail-substances-content": {
-          policyRows: ze,
+          policyRows: hr,
           example: "thumbnail:rejectionSubstancesExample",
           fix: "thumbnail:rejectionSubstancesFix"
         },
         "thumbnail-violent-gore-content": {
-          policyRows: ze,
+          policyRows: hr,
           example: "thumbnail:rejectionViolenceExample",
           fix: "thumbnail:rejectionViolenceFix"
         }
       };
 
-    function ce(ee) {
+    function Gr(rr) {
       let {
-        rejectedThumbnails: Me,
-        isAcknowledging: Pe,
-        onAcknowledge: Be
-      } = ee;
+        rejectedThumbnails: Lr,
+        isAcknowledging: tr,
+        onAcknowledge: pr
+      } = rr;
       const {
-        t: fe
-      } = (0, Qe.A)();
-      return (0, Se.jsxs)("div", {
+        t: sr
+      } = (0, br.z)();
+      return (0, xr.jsxs)("div", {
         className: "ManageWarningBanner ThumbnailRejectionNotice",
-        children: [(0, Se.jsx)("div", {
+        children: [(0, xr.jsx)("div", {
           className: "ThumbnailRejectionNoticeTitle",
-          children: fe("thumbnail:rejectedByModerators")
-        }), Me.map((ee => (0, Se.jsx)(je, {
-          rejected: ee
-        }, ee.thumbnail.id))), (0, Se.jsx)(Ee.o, {
+          children: sr("thumbnail:rejectedByModerators")
+        }), Lr.map((rr => (0, xr.jsx)(Qr, {
+          rejected: rr
+        }, rr.thumbnail.id))), (0, xr.jsx)(Kr.j, {
           className: "ThumbnailRejectionNoticeButton",
-          onClick: Be,
-          disabled: Pe,
-          children: Pe ? (0, Se.jsx)(Fe.d, {}) : fe("thumbnail:gotIt")
+          onClick: pr,
+          disabled: tr,
+          children: tr ? (0, xr.jsx)(kr.e, {}) : sr("thumbnail:gotIt")
         })]
       })
     }
 
-    function je(ee) {
-      var Me;
+    function Qr(rr) {
+      var Lr;
       let {
         rejected: {
-          thumbnail: Pe,
-          rejection: Be
+          thumbnail: tr,
+          rejection: pr
         }
-      } = ee;
+      } = rr;
       const {
-        t: fe
-      } = (0, Qe.A)(), Ee = null !== (Me = (0, qe.c)(pe, Be.policyId)) && void 0 !== Me ? Me : pe["custom-game-bad-thumbnail"], Ne = new Date(Be.at).toLocaleDateString();
-      return (0, Se.jsxs)("div", {
+        t: sr
+      } = (0, br.z)(), Kr = null !== (Lr = (0, Mr.c)(mr, pr.policyId)) && void 0 !== Lr ? Lr : mr["custom-game-bad-thumbnail"], Cr = new Date(pr.at).toLocaleDateString();
+      return (0, xr.jsxs)("div", {
         className: "RejectedThumbnail",
-        children: [(0, Se.jsxs)("div", {
+        children: [(0, xr.jsxs)("div", {
           className: "RejectedThumbnailImage",
-          children: [null !== Pe.preview && (0, Se.jsx)("img", {
-            src: Pe.preview,
-            alt: Pe.name
-          }), null === Pe.preview && (0, Se.jsx)(Ue.c, {
+          children: [null !== tr.preview && (0, xr.jsx)("img", {
+            src: tr.preview,
+            alt: tr.name
+          }), null === tr.preview && (0, xr.jsx)(Rr.d, {
             name: "image-slash"
           })]
-        }), (0, Se.jsxs)("div", {
+        }), (0, xr.jsxs)("div", {
           className: "RejectedThumbnailDetails",
-          children: [(0, Se.jsx)("div", {
+          children: [(0, xr.jsx)("div", {
             className: "RejectedThumbnailName",
-            children: Pe.name
-          }), (0, Se.jsx)("div", {
-            children: null !== Be.gameName ? fe("thumbnail:rejectedGameAndDate", {
-              game: Be.gameName,
-              date: Ne
-            }) : Ne
-          }), null !== Be.reason && (0, Se.jsx)("div", {
-            children: fe("creatorModeration:moderatorNote", {
-              reason: Be.reason
+            children: tr.name
+          }), (0, xr.jsx)("div", {
+            children: null !== pr.gameName ? sr("thumbnail:rejectedGameAndDate", {
+              game: pr.gameName,
+              date: Cr
+            }) : Cr
+          }), null !== pr.reason && (0, xr.jsx)("div", {
+            children: sr("creatorModeration:moderatorNote", {
+              reason: pr.reason
             })
-          }), Ee.policyRows.length > 0 && (0, Se.jsx)("ul", {
+          }), Kr.policyRows.length > 0 && (0, xr.jsx)("ul", {
             className: "RejectedThumbnailPolicyRows",
-            children: Ee.policyRows.map((ee => (0, Se.jsxs)("li", {
-              children: [(0, Se.jsx)(Ue.c, {
+            children: Kr.policyRows.map((rr => (0, xr.jsxs)("li", {
+              children: [(0, xr.jsx)(Rr.d, {
                 name: "x"
-              }), (0, Se.jsx)("span", {
-                children: fe(ee)
+              }), (0, xr.jsx)("span", {
+                children: sr(rr)
               })]
-            }, ee)))
-          }), (0, Se.jsxs)("div", {
-            children: [null !== Ee.example && null === Be.reason && `${fe(Ee.example)} `, fe(Ee.fix)]
+            }, rr)))
+          }), (0, xr.jsxs)("div", {
+            children: [null !== Kr.example && null === pr.reason && `${sr(Kr.example)} `, sr(Kr.fix)]
           })]
         })]
       })
     }
-    var se = Pe(1363);
+    var Vr = tr(1330);
 
-    function he(ee) {
-      return null !== ee.preview ? ee.preview : ee.approved ? `${se.clientSideServerUrls.s3Url}/${(0,ne.f)(ee.id)}` : null
+    function zr(rr) {
+      return null !== rr.preview ? rr.preview : rr.approved ? `${Vr.clientSideServerUrls.s3Url}/${(0,ur.f)(rr.id)}` : null
     }
 
-    function te(ee) {
-      return null !== ee.pendingKey ? {
-        pendingKey: ee.pendingKey
+    function Ur(rr) {
+      return null !== rr.pendingKey ? {
+        pendingKey: rr.pendingKey
       } : {
-        thumbnailId: ee.id
+        thumbnailId: rr.id
       }
     }
 
-    function eM(ee) {
-      var Me, Pe;
+    function rL(rr) {
+      var Lr, tr;
       let {
-        schematicData: Ne,
-        updateSchematicData: ge,
-        publishFormEnabled: Ke,
-        onClose: ke
-      } = ee;
+        schematicData: Cr,
+        updateSchematicData: Sr,
+        publishFormEnabled: Nr,
+        onClose: yr
+      } = rr;
       const {
-        t: de
-      } = (0, Qe.A)(), {
-        userContext: me,
-        isUserContextUpdating: Oe
-      } = (0, oe.c)(), Re = (0, ae.b)(), [ue, Ze] = (0, Be.useState)([]), [re, Ie] = (0, Be.useState)([]), [De, be] = (0, Be.useState)(!0), [ve, ne] = (0, Be.useState)(!1), [Je, Xe] = (0, Be.useState)(null !== (Me = Ne.customThumbnailId) && void 0 !== Me ? Me : null), [le, Ge] = (0, Be.useState)(null), Ve = (0, Be.useRef)(null !== (Pe = Ne.customThumbnailId) && void 0 !== Pe ? Pe : null), ye = (0, Be.useRef)(0), Le = (0, Be.useRef)(null), Ce = (0, Be.useRef)(null), We = (0, Be.useRef)(null), Ye = (0, Be.useRef)(!1);
+        t: Br
+      } = (0, br.z)(), {
+        userContext: ar,
+        isUserContextUpdating: er
+      } = (0, Yr.b)(), Zr = (0, Er.d)(), [vr, wr] = (0, pr.useState)([]), [jr, gr] = (0, pr.useState)([]), [cr, lr] = (0, pr.useState)(!0), [fr, ur] = (0, pr.useState)(!1), [ir, nr] = (0, pr.useState)(null !== (Lr = Cr.customThumbnailId) && void 0 !== Lr ? Lr : null), [Dr, Tr] = (0, pr.useState)(null), Jr = (0, pr.useRef)(null !== (tr = Cr.customThumbnailId) && void 0 !== tr ? tr : null), Wr = (0, pr.useRef)(0), Pr = (0, pr.useRef)(null), or = (0, pr.useRef)(null), Or = (0, pr.useRef)(null), Ar = (0, pr.useRef)(!1);
 
-      function Te(ee, Me) {
-        We.current && (clearTimeout(We.current), We.current = null), Ge(ee), null !== ee && Me && (We.current = setTimeout((() => {
-          Ge(null), We.current = null
+      function dr(rr, Lr) {
+        Or.current && (clearTimeout(Or.current), Or.current = null), Tr(rr), null !== rr && Lr && (Or.current = setTimeout((() => {
+          Tr(null), Or.current = null
         }), 5e3))
-      }(0, Be.useEffect)((() => () => {
-        clearTimeout(Ce.current), clearTimeout(We.current)
+      }(0, pr.useEffect)((() => () => {
+        clearTimeout(or.current), clearTimeout(Or.current)
       }), []);
-      const qe = (0, Be.useCallback)((() => {
-        be(!0), Ae.e.getOwnedThumbnails(me).then((ee => {
-          const Me = [],
-            Pe = [];
-          for (const Be of ee.thumbnails) Be.rejection ? Me.push({
-            thumbnail: Be,
-            rejection: Be.rejection
-          }) : Pe.push(Be);
-          Me.sort(((ee, Me) => Me.rejection.at - ee.rejection.at)), Pe.sort(((ee, Me) => {
-            const Pe = ee.approved ? 1 : 0,
-              Be = (Me.approved ? 1 : 0) - Pe;
-            return 0 !== Be ? Be : Me.lastUpdatedAt - ee.lastUpdatedAt
-          })), Ie(Me), Ze(Pe)
-        })).catch((ee => {
-          console.error("Failed to fetch thumbnails:", ee)
+      const Mr = (0, pr.useCallback)((() => {
+        lr(!0), Hr.c.getOwnedThumbnails(ar).then((rr => {
+          const Lr = [],
+            tr = [];
+          for (const pr of rr.thumbnails) pr.rejection ? Lr.push({
+            thumbnail: pr,
+            rejection: pr.rejection
+          }) : tr.push(pr);
+          Lr.sort(((rr, Lr) => Lr.rejection.at - rr.rejection.at)), tr.sort(((rr, Lr) => {
+            const tr = rr.approved ? 1 : 0,
+              pr = (Lr.approved ? 1 : 0) - tr;
+            return 0 !== pr ? pr : Lr.lastUpdatedAt - rr.lastUpdatedAt
+          })), gr(Lr), wr(tr)
+        })).catch((rr => {
+          console.error("Failed to fetch thumbnails:", rr)
         })).finally((() => {
-          be(!1)
+          lr(!1)
         }))
-      }), [me]);
-      async function ze(ee, Me, Pe) {
-        return Ae.e.uploadSchematicThumbnail(me, ee, Me, Pe).then((() => {
-          Te({
-            text: de("thumbnail:uploadedAwaitingModeration"),
+      }), [ar]);
+      async function hr(rr, Lr, tr) {
+        return Hr.c.uploadSchematicThumbnail(ar, rr, Lr, tr).then((() => {
+          dr({
+            text: Br("thumbnail:uploadedAwaitingModeration"),
             type: "success"
-          }, !0), qe()
+          }, !0), Mr()
         }))
       }
 
-      function pe() {
-        ye.current = Date.now(), Ce.current = null;
-        const ee = Le.current;
-        Le.current = null, Te({
-          text: de("thumbnail:settingThumbnail"),
+      function mr() {
+        Wr.current = Date.now(), or.current = null;
+        const rr = Pr.current;
+        Pr.current = null, dr({
+          text: Br("thumbnail:settingThumbnail"),
           type: "info"
-        }, !1), Ae.e.setSchematicThumbnail(me, Ne.schematicId, ee).then((() => {
-          Re.current && (Te({
-            text: de("thumbnail:thumbnailUpdated"),
+        }, !1), Hr.c.setSchematicThumbnail(ar, Cr.schematicId, rr).then((() => {
+          Zr.current && (dr({
+            text: Br("thumbnail:thumbnailUpdated"),
             type: "success"
-          }, !0), Ve.current = ee, ge("customThumbnailId", ee), ge("customThumbnailBlurhash", void 0), ge("customThumbnailVariants", void 0))
-        })).catch((ee => {
-          Re.current && (Te({
-            text: ee.errorMessageForUser ? de(ee.errorMessageForUser, ee.errorMessageTranslationParams) : de("thumbnail:failedToSetThumbnail"),
+          }, !0), Jr.current = rr, Sr("customThumbnailId", rr), Sr("customThumbnailBlurhash", void 0), Sr("customThumbnailVariants", void 0))
+        })).catch((rr => {
+          Zr.current && (dr({
+            text: rr.errorMessageForUser ? Br(rr.errorMessageForUser, rr.errorMessageTranslationParams) : Br("thumbnail:failedToSetThumbnail"),
             type: "error"
-          }, !0), Xe(Ve.current))
+          }, !0), nr(Jr.current))
         }))
       }
 
-      function je(ee) {
-        Xe(ee), Le.current = ee;
-        const Me = Date.now() - ye.current;
-        Me >= 1e3 ? pe() : (Te({
-          text: de("thumbnail:settingThumbnail"),
+      function Qr(rr) {
+        nr(rr), Pr.current = rr;
+        const Lr = Date.now() - Wr.current;
+        Lr >= 1e3 ? mr() : (dr({
+          text: Br("thumbnail:settingThumbnail"),
           type: "info"
-        }, !1), Ce.current || (Ce.current = setTimeout((() => {
-          pe()
-        }), 1e3 - Me)))
+        }, !1), or.current || (or.current = setTimeout((() => {
+          mr()
+        }), 1e3 - Lr)))
       }
-      return (0, Be.useEffect)((() => {
-        !1 === Oe && qe()
-      }), [Oe, qe]), (0, Se.jsxs)("div", {
+      return (0, pr.useEffect)((() => {
+        !1 === er && Mr()
+      }), [er, Mr]), (0, xr.jsxs)("div", {
         className: "BloxdForm ThumbnailSection",
-        children: [(0, Se.jsxs)("div", {
+        children: [(0, xr.jsxs)("div", {
           className: "SectionTitle",
-          children: [de("thumbnail:gameThumbnail"), le && (0, Se.jsx)("span", {
-            className: ie()("ThumbnailActionMsg", `ThumbnailActionMsg--${le.type}`),
-            children: le.text
+          children: [Br("thumbnail:gameThumbnail"), Dr && (0, xr.jsx)("span", {
+            className: qr()("ThumbnailActionMsg", `ThumbnailActionMsg--${Dr.type}`),
+            children: Dr.text
           })]
-        }), (0, Se.jsxs)("div", {
+        }), (0, xr.jsxs)("div", {
           className: "SectionBody",
-          children: [re.length > 0 && (0, Se.jsx)(ce, {
-            rejectedThumbnails: re,
-            isAcknowledging: ve,
+          children: [jr.length > 0 && (0, xr.jsx)(Gr, {
+            rejectedThumbnails: jr,
+            isAcknowledging: fr,
             onAcknowledge: async function() {
-              ne(!0);
-              const ee = await Promise.allSettled(re.map((ee => {
+              ur(!0);
+              const rr = await Promise.allSettled(jr.map((rr => {
                 let {
-                  thumbnail: Me
-                } = ee;
-                return Ae.e.deleteSchematicThumbnail(me, te(Me))
+                  thumbnail: Lr
+                } = rr;
+                return Hr.c.deleteSchematicThumbnail(ar, Ur(Lr))
               })));
-              if (!Re.current) return;
-              ne(!1);
-              const Me = ee.filter((ee => "rejected" === ee.status));
-              Me.length > 0 && (console.error("Failed to acknowledge some thumbnail rejections:", Me), Te({
-                text: de("thumbnail:failedToHideRejections"),
+              if (!Zr.current) return;
+              ur(!1);
+              const Lr = rr.filter((rr => "rejected" === rr.status));
+              Lr.length > 0 && (console.error("Failed to acknowledge some thumbnail rejections:", Lr), dr({
+                text: Br("thumbnail:failedToHideRejections"),
                 type: "error"
-              }, !0)), qe()
+              }, !0)), Mr()
             }
-          }), (0, Se.jsxs)("div", {
+          }), (0, xr.jsxs)("div", {
             className: "ThumbnailGrid",
-            children: [(0, Se.jsxs)("div", {
-              className: ie()("ThumbnailGridItem ThumbnailGridItemDefault", {
-                ThumbnailGridItemSelected: null === Je
+            children: [(0, xr.jsxs)("div", {
+              className: qr()("ThumbnailGridItem ThumbnailGridItemDefault", {
+                ThumbnailGridItemSelected: null === ir
               }),
-              onClick: () => je(null),
-              children: [(0, Se.jsx)(we.b, {
+              onClick: () => Qr(null),
+              children: [(0, xr.jsx)(Fr.b, {
                 game: {
-                  schematicId: Ne.schematicId,
-                  imageBlurhash: Ne.imageBlurhash
+                  schematicId: Cr.schematicId,
+                  imageBlurhash: Cr.imageBlurhash
                 }
-              }), (0, Se.jsx)("div", {
+              }), (0, xr.jsx)("div", {
                 className: "ThumbnailGridItemLabel ThumbnailDefaultLabel",
-                children: de("general:default")
+                children: Br("general:default")
               })]
-            }), De && (0, Se.jsx)(Fe.d, {}), ue.map((ee => {
-              var Me;
-              const Pe = he(ee);
-              return (0, Se.jsxs)("div", {
-                className: ie()("ThumbnailGridItem", {
-                  ThumbnailGridItemSelected: ee.approved && Je === ee.id,
-                  ThumbnailGridItemPending: !ee.approved
+            }), cr && (0, xr.jsx)(kr.e, {}), vr.map((rr => {
+              var Lr;
+              const tr = zr(rr);
+              return (0, xr.jsxs)("div", {
+                className: qr()("ThumbnailGridItem", {
+                  ThumbnailGridItemSelected: rr.approved && ir === rr.id,
+                  ThumbnailGridItemPending: !rr.approved
                 }),
                 onClick: () => {
-                  ee.approved && je(ee.id)
+                  rr.approved && Qr(rr.id)
                 },
-                children: [null !== Pe && (0, Se.jsx)("img", {
-                  src: Pe,
-                  alt: ee.name
-                }), (0, Se.jsx)(Ee.K, {
+                children: [null !== tr && (0, xr.jsx)("img", {
+                  src: tr,
+                  alt: rr.name
+                }), (0, xr.jsx)(Kr.F, {
                   className: "ThumbnailDeleteButton",
-                  onClick: Me => async function(ee, Me) {
-                    ee.stopPropagation();
-                    const Pe = await fe.NotificationProvider.showCustomPopup({
-                        body: ee => (0, Se.jsx)(He, {
-                          imageUrl: he(Me),
-                          thumbnailName: Me.name,
-                          onClose: Me => {
-                            Me && (Ye.current = !0), ee()
+                  onClick: Lr => async function(rr, Lr) {
+                    rr.stopPropagation();
+                    const tr = await sr.NotificationProvider.showCustomPopup({
+                        body: rr => (0, xr.jsx)(Xr, {
+                          imageUrl: zr(Lr),
+                          thumbnailName: Lr.name,
+                          onClose: Lr => {
+                            Lr && (Ar.current = !0), rr()
                           }
                         }),
                         middleScreenPopupClassName: "ThumbnailDeleteConfirmPopup",
-                        onClose: ke
+                        onClose: yr
                       }).getResult(),
-                      Be = Ye.current;
-                    Ye.current = !1, Be && !0 === Pe && (Re.current && Te({
-                      text: de("thumbnail:deletingThumbnail"),
+                      pr = Ar.current;
+                    Ar.current = !1, pr && !0 === tr && (Zr.current && dr({
+                      text: Br("thumbnail:deletingThumbnail"),
                       type: "info"
-                    }, !1), Ae.e.deleteSchematicThumbnail(me, te(Me)).then((() => {
-                      Re.current && (Te({
-                        text: de("thumbnail:thumbnailDeleted"),
+                    }, !1), Hr.c.deleteSchematicThumbnail(ar, Ur(Lr)).then((() => {
+                      Zr.current && (dr({
+                        text: Br("thumbnail:thumbnailDeleted"),
                         type: "success"
-                      }, !0), null !== Me.id && Ve.current === Me.id && je(null), qe())
-                    })).catch((ee => {
-                      Re.current && Te({
-                        text: ee.errorMessageForUser ? de(ee.errorMessageForUser, ee.errorMessageTranslationParams) : de("thumbnail:failedToDeleteThumbnail"),
+                      }, !0), null !== Lr.id && Jr.current === Lr.id && Qr(null), Mr())
+                    })).catch((rr => {
+                      Zr.current && dr({
+                        text: rr.errorMessageForUser ? Br(rr.errorMessageForUser, rr.errorMessageTranslationParams) : Br("thumbnail:failedToDeleteThumbnail"),
                         type: "error"
                       }, !0)
                     })))
-                  }(Me, ee),
-                  children: (0, Se.jsx)(Ue.c, {
+                  }(Lr, rr),
+                  children: (0, xr.jsx)(Rr.d, {
                     name: "trash-can"
                   })
-                }), ee.approved && (0, Se.jsx)("div", {
+                }), rr.approved && (0, xr.jsx)("div", {
                   className: "ThumbnailGridItemLabel",
-                  children: ee.name
-                }), !ee.approved && (0, Se.jsx)("div", {
+                  children: rr.name
+                }), !rr.approved && (0, xr.jsx)("div", {
                   className: "ThumbnailUnapprovedIcon",
-                  children: (0, Se.jsx)(Ue.c, {
+                  children: (0, xr.jsx)(Rr.d, {
                     name: "hourglass-clock"
                   })
-                }), !ee.approved && (0, Se.jsxs)("div", {
+                }), !rr.approved && (0, xr.jsxs)("div", {
                   className: "ThumbnailGridItemLabel ThumbnailPendingLabel",
-                  children: [ee.name, (0, Se.jsx)("br", {}), de("thumbnail:pendingApproval")]
+                  children: [rr.name, (0, xr.jsx)("br", {}), Br("thumbnail:pendingApproval")]
                 })]
-              }, null !== (Me = ee.id) && void 0 !== Me ? Me : ee.pendingKey)
-            })), (0, Se.jsxs)("div", {
-              className: ie()("ThumbnailGridItem ThumbnailUploadTile", {
-                ThumbnailUploadTileDisabled: !Ke
+              }, null !== (Lr = rr.id) && void 0 !== Lr ? Lr : rr.pendingKey)
+            })), (0, xr.jsxs)("div", {
+              className: qr()("ThumbnailGridItem ThumbnailUploadTile", {
+                ThumbnailUploadTileDisabled: !Nr
               }),
               onClick: () => {
-                Ke && function(ee) {
+                Nr && function(rr) {
                   let {
-                    schematicId: Me,
-                    ownedThumbnailCount: Pe,
-                    onThumbnailReady: Be,
-                    onClose: Ee
-                  } = ee;
-                  fe.NotificationProvider.showCustomPopup({
-                    body: ee => (0, Se.jsx)(xe, {
-                      schematicId: Me,
-                      ownedThumbnailCount: Pe,
-                      onClose: ee,
-                      onThumbnailReady: Be
+                    schematicId: Lr,
+                    ownedThumbnailCount: tr,
+                    onThumbnailReady: pr,
+                    onClose: Kr
+                  } = rr;
+                  sr.NotificationProvider.showCustomPopup({
+                    body: rr => (0, xr.jsx)(Ir, {
+                      schematicId: Lr,
+                      ownedThumbnailCount: tr,
+                      onClose: rr,
+                      onThumbnailReady: pr
                     }),
                     middleScreenPopupClassName: "SchematicThumbnailPopup",
-                    onClose: Ee,
+                    onClose: Kr,
                     unlockPointerKey: "schematicThumbnailUploaderPopup"
                   })
                 }({
-                  schematicId: Ne.schematicId,
-                  ownedThumbnailCount: ue.length,
-                  onThumbnailReady: ze,
-                  onClose: ke
+                  schematicId: Cr.schematicId,
+                  ownedThumbnailCount: vr.length,
+                  onThumbnailReady: hr,
+                  onClose: yr
                 })
               },
-              children: [(0, Se.jsx)(Ue.c, {
+              children: [(0, xr.jsx)(Rr.d, {
                 name: "plus"
-              }), (0, Se.jsx)("div", {
+              }), (0, xr.jsx)("div", {
                 className: "ThumbnailGridItemLabel",
-                children: de("thumbnail:uploadThumbnail")
+                children: Br("thumbnail:uploadThumbnail")
               })]
             })]
           })]
         })]
       })
     }
-    var MM = Pe(2535),
-      PM = Pe(6149),
-      BM = Pe(6157),
-      fM = Pe(6195);
+    var LL = tr(2531),
+      tL = tr(6247),
+      pL = tr(6253),
+      sL = tr(6293);
 
-    function EM(ee) {
+    function KL(rr) {
       let {
-        schematicData: Me,
-        setTexturePack: Pe,
-        initializeTexturePack: fe,
-        publishFormEnabled: Ee
-      } = ee;
+        schematicData: Lr,
+        setTexturePack: tr,
+        initializeTexturePack: sr,
+        publishFormEnabled: Kr
+      } = rr;
       const {
-        t: Ne
-      } = (0, Qe.A)(), [Fe, ge] = (0, Be.useState)(null), [Ue, Ke] = (0, Be.useState)(null), [ke, de] = (0, Be.useState)(!1), me = (0, ae.b)(), Oe = Ee && !ke, Re = Me.customTexturePackKey;
+        t: Cr
+      } = (0, br.z)(), [kr, Sr] = (0, pr.useState)(null), [Rr, Nr] = (0, pr.useState)(null), [yr, Br] = (0, pr.useState)(!1), ar = (0, Er.d)(), er = Kr && !yr, Zr = Lr.customTexturePackKey;
 
-      function ue(ee) {
-        var Me;
-        ge(ee.metaData.id), Ke(null !== (Me = ee.metaData.fromFolderName) && void 0 !== Me ? Me : null), (ee.metaData.id !== MM.o.CUSTOM || ee.metaData.fromFolderName) && Pe(ee)
+      function vr(rr) {
+        var Lr;
+        Sr(rr.metaData.id), Nr(null !== (Lr = rr.metaData.fromFolderName) && void 0 !== Lr ? Lr : null), (rr.metaData.id !== LL.n.CUSTOM || rr.metaData.fromFolderName) && tr(rr)
       }
-      return (0, Be.useEffect)((() => {
-        Re && (de(!0), (0, PM.d)(Re).then((ee => {
-          var Me;
-          me.current && (ee ? (ge(ee.metaData.id), Ke(null !== (Me = ee.metaData.fromFolderName) && void 0 !== Me ? Me : null), fe(ee)) : console.error(`No texture pack at ${Re}`))
-        })).catch((ee => {
-          console.error("Error fetching texture pack: ", ee)
+      return (0, pr.useEffect)((() => {
+        Zr && (Br(!0), (0, tL.c)(Zr).then((rr => {
+          var Lr;
+          ar.current && (rr ? (Sr(rr.metaData.id), Nr(null !== (Lr = rr.metaData.fromFolderName) && void 0 !== Lr ? Lr : null), sr(rr)) : console.error(`No texture pack at ${Zr}`))
+        })).catch((rr => {
+          console.error("Error fetching texture pack: ", rr)
         })).finally((() => {
-          de(!1)
+          Br(!1)
         })))
-      }), [Re, fe, me]), (0, Se.jsxs)("div", {
+      }), [Zr, sr, ar]), (0, xr.jsxs)("div", {
         className: "BloxdForm TexturePackSection",
-        children: [(0, Se.jsx)("div", {
+        children: [(0, xr.jsx)("div", {
           className: "SectionTitle",
-          children: Ne("customTexturePack:customTexturePack")
-        }), (0, Se.jsxs)("div", {
+          children: Cr("customTexturePack:customTexturePack")
+        }), (0, xr.jsxs)("div", {
           className: "TexturePackList",
-          children: [(0, Se.jsx)("div", {
-            className: ie()("TexturePack", {
-              Selected: null === Fe && !ke,
-              Disabled: !Oe
+          children: [(0, xr.jsx)("div", {
+            className: qr()("TexturePack", {
+              Selected: null === kr && !yr,
+              Disabled: !er
             }),
             onClick: () => {
-              Oe && (ge(null), Pe(null), Ke(null))
+              er && (Sr(null), tr(null), Nr(null))
             },
-            children: (0, Se.jsx)("div", {
+            children: (0, xr.jsx)("div", {
               className: "TexturePackName",
               children: "No Override"
             })
-          }), Object.values(MM.o).map((ee => (0, Se.jsx)(BM.g, {
-            id: ee,
-            isSelected: ee === Fe,
-            setSelected: ue,
-            disabled: !Oe
-          }, ee)))]
-        }), Fe === MM.o.CUSTOM && (0, Se.jsx)(fM.b, {
-          folderName: Ue,
-          onTexturePackUpdated: ue,
-          disabled: !Oe,
+          }), Object.values(LL.n).map((rr => (0, xr.jsx)(pL.g, {
+            id: rr,
+            isSelected: rr === kr,
+            setSelected: vr,
+            disabled: !er
+          }, rr)))]
+        }), kr === LL.n.CUSTOM && (0, xr.jsx)(sL.e, {
+          folderName: Rr,
+          onTexturePackUpdated: vr,
+          disabled: !er,
           maxFileSizeMb: 25,
           packOwner: "customGame"
         })]
       })
     }
-    var NM = Pe(6225);
+    var CL = tr(6319);
 
-    function QM(ee) {
-      var Me;
+    function bL(rr) {
+      var Lr;
       let {
-        gameCategory: Pe,
-        setGameCategory: Be,
-        disabled: fe
-      } = ee;
-      const Ne = null !== (Me = (0, de.xb)(Pe)) && void 0 !== Me ? Me : "other";
-      return (0, Se.jsxs)("div", {
+        gameCategory: tr,
+        setGameCategory: pr,
+        disabled: sr
+      } = rr;
+      const Cr = null !== (Lr = (0, Br.jb)(tr)) && void 0 !== Lr ? Lr : "other";
+      return (0, xr.jsxs)("div", {
         className: "GameCategoryPicker",
-        children: [(0, Se.jsx)(Re.e, {
+        children: [(0, xr.jsx)(Zr.f, {
           label: "worldBuilder:gameCategoryGroup",
           className: "GameCategoryGroup",
-          disabled: fe,
-          children: (0, Se.jsx)(ue.c, {
-            options: de.jb.map((ee => ({
-              value: ee,
-              label: de.fb[ee]
+          disabled: sr,
+          children: (0, xr.jsx)(vr.b, {
+            options: Br.db.map((rr => ({
+              value: rr,
+              label: Br.ab[rr]
             }))),
-            value: Ne,
-            onChange: ee => {
-              ee.value !== Ne && Be(de.$[ee.value][0])
+            value: Cr,
+            onChange: rr => {
+              rr.value !== Cr && pr(Br.V[rr.value][0])
             }
           })
-        }), (0, Se.jsx)(Re.e, {
+        }), (0, xr.jsx)(Zr.f, {
           label: "worldBuilder:gameCategory",
           className: "GameCategory",
-          disabled: fe,
-          children: (0, Se.jsx)("div", {
+          disabled: sr,
+          children: (0, xr.jsx)("div", {
             className: "GameCategoryOptions",
-            children: de.$[Ne].map((ee => (0, Se.jsx)(Ee.S, {
-              active: ee === Pe,
+            children: Br.V[Cr].map((rr => (0, xr.jsx)(Kr.I, {
+              active: rr === tr,
               onClick: () => {
-                Be(ee)
+                pr(rr)
               },
-              children: (0, de.ub)(ee)
-            }, ee)))
+              children: (0, Br.hb)(rr)
+            }, rr)))
           })
         })]
       })
     }
-    var FM = Pe(6110);
+    var kL = tr(6214);
 
-    function gM(ee) {
+    function SL(rr) {
       let {
-        editor: Me,
-        onClose: Pe
-      } = ee;
+        editor: Lr,
+        onClose: tr
+      } = rr;
       const {
-        t: Be
-      } = (0, Qe.A)(), {
-        schematicData: fe,
-        updateSchematicData: Ee,
-        publishFormEnabled: Fe,
-        formEnabled: ge
-      } = Me;
-      return (0, Se.jsxs)(Se.Fragment, {
-        children: [(0, Se.jsxs)(re, {
+        t: pr
+      } = (0, br.z)(), {
+        schematicData: sr,
+        updateSchematicData: Kr,
+        publishFormEnabled: kr,
+        formEnabled: Sr
+      } = Lr;
+      return (0, xr.jsxs)(xr.Fragment, {
+        children: [(0, xr.jsxs)(jr, {
           icon: "pen-to-square",
-          title: Be("worldBuilder:basicsSection"),
-          disabled: !ge,
-          children: [(0, Se.jsx)(Ie, {
-            label: Be("general:name"),
-            caption: Be("worldBuilder:schematicNameTagsHint"),
-            children: (0, Se.jsx)(Ne.d, {
+          title: pr("worldBuilder:basicsSection"),
+          disabled: !Sr,
+          children: [(0, xr.jsx)(gr, {
+            label: pr("general:name"),
+            caption: pr("worldBuilder:schematicNameTagsHint"),
+            children: (0, xr.jsx)(Cr.b, {
               className: "SchematicPageName",
-              defaultValue: fe.name,
-              onValueChange: ee => Ee("name", ee),
-              placeholderText: Be("worldBuilder:schematicNamePlaceholder"),
-              maxLength: Ke.kb
+              defaultValue: sr.name,
+              onValueChange: rr => Kr("name", rr),
+              placeholderText: pr("worldBuilder:schematicNamePlaceholder"),
+              maxLength: Nr.kb
             })
-          }), (0, Se.jsx)(Ie, {
-            label: Be("general:description"),
-            children: (0, Se.jsx)(Ne.d, {
+          }), (0, xr.jsx)(gr, {
+            label: pr("general:description"),
+            children: (0, xr.jsx)(Cr.b, {
               className: "SchematicPageDescription",
               useTextarea: !0,
-              defaultValue: fe.description,
-              onValueChange: ee => Ee("description", ee),
-              placeholderText: Be("worldBuilder:schematicDescriptionPlaceholder"),
-              maxLength: Ke.ib
+              defaultValue: sr.description,
+              onValueChange: rr => Kr("description", rr),
+              placeholderText: pr("worldBuilder:schematicDescriptionPlaceholder"),
+              maxLength: Nr.ib
             })
-          }), (0, Se.jsx)(QM, {
-            gameCategory: fe.gameCategory,
-            setGameCategory: ee => Ee("gameCategory", ee),
-            disabled: !Fe
-          }), !0 === fe.gamePublished && (0, Se.jsx)(eM, {
-            schematicData: fe,
-            updateSchematicData: Ee,
-            publishFormEnabled: Fe,
+          }), (0, xr.jsx)(bL, {
+            gameCategory: sr.gameCategory,
+            setGameCategory: rr => Kr("gameCategory", rr),
+            disabled: !kr
+          }), !0 === sr.gamePublished && (0, xr.jsx)(rL, {
+            schematicData: sr,
+            updateSchematicData: Kr,
+            publishFormEnabled: kr,
             onClose: function() {
-              null === Pe || void 0 === Pe || Pe()
+              null === tr || void 0 === tr || tr()
             }
-          }), (0, Se.jsx)(FM.h, {})]
-        }), (0, Se.jsx)(be, {
-          schematicData: fe,
-          updateSchematicData: Ee,
-          publishFormEnabled: Fe,
-          formEnabled: ge
-        }), !0 === fe.gamePublished && (0, Se.jsx)(re, {
+          }), (0, xr.jsx)(kL.f, {})]
+        }), (0, xr.jsx)(lr, {
+          schematicData: sr,
+          updateSchematicData: Kr,
+          publishFormEnabled: kr,
+          formEnabled: Sr
+        }), !0 === sr.gamePublished && (0, xr.jsx)(jr, {
           icon: "palette",
-          title: Be("worldBuilder:texturePackSection"),
-          disabled: !ge,
-          children: (0, Se.jsx)(EM, {
-            schematicData: fe,
-            setTexturePack: Me.setTexturePack,
-            initializeTexturePack: Me.initializeTexturePack,
-            publishFormEnabled: Fe
+          title: pr("worldBuilder:texturePackSection"),
+          disabled: !Sr,
+          children: (0, xr.jsx)(KL, {
+            schematicData: sr,
+            setTexturePack: Lr.setTexturePack,
+            initializeTexturePack: Lr.initializeTexturePack,
+            publishFormEnabled: kr
           })
         })]
       })
     }
 
-    function UM(ee) {
+    function RL(rr) {
       let {
-        editor: Me
-      } = ee;
+        editor: Lr
+      } = rr;
       const {
-        t: Pe
-      } = (0, Qe.A)(), {
-        schematicData: Be,
-        formEnabled: fe,
-        hasUnsavedChanges: Ne,
-        publishSuspendedUntil: Ke
-      } = Me, ke = (0, le.f)(), ie = !0 === Be.gamePublished ? Ke : null, de = fe && Ne && null === ie;
-      return (0, Se.jsxs)("footer", {
+        t: tr
+      } = (0, br.z)(), {
+        schematicData: pr,
+        formEnabled: sr,
+        hasUnsavedChanges: Cr,
+        publishSuspendedUntil: Nr
+      } = Lr, yr = (0, Dr.e)(), qr = !0 === pr.gamePublished ? Nr : null, Br = sr && Cr && null === qr;
+      return (0, xr.jsxs)("footer", {
         className: "SchematicPageFooter",
-        children: [null !== ie && (0, Se.jsx)("div", {
+        children: [null !== qr && (0, xr.jsx)("div", {
           className: "SchematicPageFooterNotice",
-          children: ke(ie)
-        }), fe && Ne && null === ie && (0, Se.jsxs)("div", {
+          children: yr(qr)
+        }), sr && Cr && null === qr && (0, xr.jsxs)("div", {
           className: "SchematicPageFooterStatus",
-          children: [(0, Se.jsx)("span", {
+          children: [(0, xr.jsx)("span", {
             className: "SchematicPageFooterStatusDot"
-          }), Pe("worldBuilder:unsavedChanges")]
-        }), (0, Se.jsx)(ge.g, {
-          tooltipInner: (0, Se.jsx)("div", {
+          }), tr("worldBuilder:unsavedChanges")]
+        }), (0, xr.jsx)(Sr.i, {
+          tooltipInner: (0, xr.jsx)("div", {
             className: "SaveButtonTooltip",
-            children: Pe(fe && !Ne ? "worldBuilder:saveChangesNoneDescription" : "worldBuilder:saveChangesDescription")
+            children: tr(sr && !Cr ? "worldBuilder:saveChangesNoneDescription" : "worldBuilder:saveChangesDescription")
           }),
-          children: (0, Se.jsxs)(Ee.h, {
+          children: (0, xr.jsxs)(Kr.d, {
             className: "SaveChangesButton",
-            onClick: () => Me.saveSchematic(Be.gamePublished),
-            disabled: !de,
-            children: [(0, Se.jsxs)("span", {
-              className: fe ? "" : "SaveChangesButtonBodyHidden",
-              children: [(0, Se.jsx)(Ue.c, {
+            onClick: () => Lr.saveSchematic(pr.gamePublished),
+            disabled: !Br,
+            children: [(0, xr.jsxs)("span", {
+              className: sr ? "" : "SaveChangesButtonBodyHidden",
+              children: [(0, xr.jsx)(Rr.d, {
                 name: "wrench"
-              }), " ", Pe("worldBuilder:saveChanges")]
-            }), !fe && (0, Se.jsx)(Fe.d, {})]
+              }), " ", tr("worldBuilder:saveChanges")]
+            }), !sr && (0, xr.jsx)(kr.e, {})]
           })
         })]
       })
     }
 
-    function KM(ee) {
+    function NL(rr) {
       let {
-        schematic: Me,
-        onSchematicUpdate: Pe,
-        onClose: fe,
-        inSourceWorld: Ne,
-        presetGameCategory: Fe
-      } = ee;
+        schematic: Lr,
+        onSchematicUpdate: tr,
+        onClose: sr,
+        inSourceWorld: Cr,
+        presetGameCategory: kr
+      } = rr;
       const {
-        t: ge
-      } = (0, Qe.A)();
+        t: Sr
+      } = (0, br.z)();
 
-      function Ue() {
-        null === fe || void 0 === fe || fe()
+      function Rr() {
+        null === sr || void 0 === sr || sr()
       }
-      const Ke = (0, NM.b)(Me, {
-        onNavigateAway: Ue,
-        inSourceWorld: Ne,
-        presetGameCategory: Fe
+      const Nr = (0, CL.e)(Lr, {
+        onNavigateAway: Rr,
+        inSourceWorld: Cr,
+        presetGameCategory: kr
       });
-      return (0, Be.useEffect)((() => {
-        null === Pe || void 0 === Pe || Pe(Ke.schematicData)
-      }), [Ke.schematicData, Pe]), (0, Se.jsxs)("div", {
+      return (0, pr.useEffect)((() => {
+        null === tr || void 0 === tr || tr(Nr.schematicData)
+      }), [Nr.schematicData, tr]), (0, xr.jsxs)("div", {
         className: "SchematicPage SchematicPagePopupVariant",
-        children: [(0, Se.jsxs)("div", {
+        children: [(0, xr.jsxs)("div", {
           className: "SchematicPageBody",
-          children: [(0, Se.jsx)(Ee.e, {
-            onClick: Ue,
-            children: ge("worldBuilder:back")
-          }), (0, Se.jsx)(re, {
+          children: [(0, xr.jsx)(Kr.b, {
+            onClick: Rr,
+            children: Sr("worldBuilder:back")
+          }), (0, xr.jsx)(jr, {
             icon: "rocket-launch",
-            title: ge("worldBuilder:actionsSection"),
-            disabled: !Ke.formEnabled,
-            children: (0, Se.jsx)(ve.d, {
-              editor: Ke
+            title: Sr("worldBuilder:actionsSection"),
+            disabled: !Nr.formEnabled,
+            children: (0, xr.jsx)(fr.c, {
+              editor: Nr
             })
-          }), (0, Se.jsx)(gM, {
-            editor: Ke,
-            onClose: Ue
+          }), (0, xr.jsx)(SL, {
+            editor: Nr,
+            onClose: Rr
           })]
-        }), (0, Se.jsx)(UM, {
-          editor: Ke
+        }), (0, xr.jsx)(RL, {
+          editor: Nr
         })]
       })
     }
 
-    function kM(ee) {
+    function yL(rr) {
       let {
-        schematic: Me,
-        onSchematicUpdate: Pe,
-        onClose: Be,
-        inSourceWorld: Ee,
-        presetGameCategory: Ne
-      } = ee;
-      fe.NotificationProvider.showCustomPopup({
-        body: ee => (0, Se.jsx)(KM, {
-          schematic: Me,
-          onSchematicUpdate: Pe,
-          onClose: ee,
-          inSourceWorld: Ee,
-          presetGameCategory: Ne
+        schematic: Lr,
+        onSchematicUpdate: tr,
+        onClose: pr,
+        inSourceWorld: Kr,
+        presetGameCategory: Cr
+      } = rr;
+      sr.NotificationProvider.showCustomPopup({
+        body: rr => (0, xr.jsx)(NL, {
+          schematic: Lr,
+          onSchematicUpdate: tr,
+          onClose: rr,
+          inSourceWorld: Kr,
+          presetGameCategory: Cr
         }),
         middleScreenPopupClassName: "SchematicPopup",
-        onClose: Be,
+        onClose: pr,
         unlockPointerKey: "schematicPagePopup"
       })
     }
   },
-  6106: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => ie
+  6207: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => qr
     });
-    var Be = Pe(1251),
-      fe = Pe.n(Be),
-      Ee = Pe(1355),
-      Ne = Pe(1585),
-      Qe = Pe(1702),
-      Fe = Pe(1617),
-      ge = Pe(1576),
-      Ue = Pe(6110),
-      Ke = Pe(6118),
-      ke = Pe(1456);
+    var pr = tr(1218),
+      sr = tr.n(pr),
+      Kr = tr(1317),
+      Cr = tr(1554),
+      br = tr(1678),
+      kr = tr(1595),
+      Sr = tr(1548),
+      Rr = tr(6214),
+      Nr = tr(6221),
+      yr = tr(1423);
 
-    function ie(ee) {
+    function qr(rr) {
       let {
-        editor: Me,
-        className: Pe,
-        publishRefusal: Be = null
-      } = ee;
+        editor: Lr,
+        className: tr,
+        publishRefusal: pr = null
+      } = rr;
       const {
-        t: ie
-      } = (0, Ee.A)(), {
-        schematicData: de,
-        formEnabled: me,
-        publishFormEnabled: Oe,
-        publishSuspendedUntil: Re
-      } = Me, ue = !me || !Oe, Ze = (0, Ke.f)();
-      return (0, ke.jsxs)("div", {
-        className: fe()("PublishButtonContainer", Pe),
-        children: [Me.canEditSourceWorld && (0, ke.jsxs)(Qe.h, {
-          onClick: Me.editSourceWorld,
-          disabled: ue,
-          children: [(0, ke.jsx)(Ne.c, {
+        t: qr
+      } = (0, Kr.z)(), {
+        schematicData: Br,
+        formEnabled: ar,
+        publishFormEnabled: er,
+        publishSuspendedUntil: Zr
+      } = Lr, vr = !ar || !er, wr = (0, Nr.e)();
+      return (0, yr.jsxs)("div", {
+        className: sr()("PublishButtonContainer", tr),
+        children: [Lr.canEditSourceWorld && (0, yr.jsxs)(br.d, {
+          onClick: Lr.editSourceWorld,
+          disabled: vr,
+          children: [(0, yr.jsx)(Cr.d, {
             name: "edit"
-          }), " ", ie("worldBuilder:editSourceWorld")]
-        }), !de.gamePublished && (0, ke.jsx)(Fe.g, {
-          tooltipInner: (0, ke.jsx)("div", {
+          }), " ", qr("worldBuilder:editSourceWorld")]
+        }), !Br.gamePublished && (0, yr.jsx)(kr.i, {
+          tooltipInner: (0, yr.jsx)("div", {
             className: "PublishButtonTooltip",
-            children: null !== Be && void 0 !== Be ? Be : ie("worldBuilder:publishAsGameDescription")
+            children: null !== pr && void 0 !== pr ? pr : qr("worldBuilder:publishAsGameDescription")
           }),
-          children: (0, ke.jsxs)(Qe.o, {
-            onClick: () => Me.saveSchematic(!0),
-            disabled: ue || null !== Be || null !== Re,
-            children: [(0, ke.jsx)(Ne.c, {
+          children: (0, yr.jsxs)(br.j, {
+            onClick: () => Lr.saveSchematic(!0),
+            disabled: vr || null !== pr || null !== Zr,
+            children: [(0, yr.jsx)(Cr.d, {
               name: "rocket-launch"
-            }), " ", ie("worldBuilder:publishAsGame"), " ", (0, ke.jsx)(Ne.c, {
+            }), " ", qr("worldBuilder:publishAsGame"), " ", (0, yr.jsx)(Cr.d, {
               name: "info-circle"
             })]
           })
-        }), !0 === de.gamePublished && (0, ke.jsxs)(ke.Fragment, {
-          children: [(0, ke.jsx)(Fe.g, {
-            tooltipInner: (0, ke.jsx)("div", {
+        }), !0 === Br.gamePublished && (0, yr.jsxs)(yr.Fragment, {
+          children: [(0, yr.jsx)(kr.i, {
+            tooltipInner: (0, yr.jsx)("div", {
               className: "PublishButtonTooltip",
-              children: ie("worldBuilder:unpublishAsGameDescription")
+              children: qr("worldBuilder:unpublishAsGameDescription")
             }),
-            children: (0, ke.jsxs)(Qe.K, {
-              onClick: Me.unpublishSchematic,
-              disabled: ue,
-              children: [(0, ke.jsx)(Ne.c, {
+            children: (0, yr.jsxs)(br.F, {
+              onClick: Lr.unpublishSchematic,
+              disabled: vr,
+              children: [(0, yr.jsx)(Cr.d, {
                 name: "rocket-launch"
-              }), " ", ie("worldBuilder:unpublishAsGame"), " ", (0, ke.jsx)(Ne.c, {
+              }), " ", qr("worldBuilder:unpublishAsGame"), " ", (0, yr.jsx)(Cr.d, {
                 name: "info-circle"
               })]
             })
-          }), (0, ke.jsxs)(Qe.h, {
-            onClick: Me.playGame,
-            disabled: ue,
-            children: [(0, ke.jsx)(Ne.c, {
+          }), (0, yr.jsxs)(br.d, {
+            onClick: Lr.playGame,
+            disabled: vr,
+            children: [(0, yr.jsx)(Cr.d, {
               name: "joystick"
-            }), " ", ie("general:playGame")]
+            }), " ", qr("general:playGame")]
           })]
-        }), !me && (0, ke.jsx)(ge.d, {
+        }), !ar && (0, yr.jsx)(Sr.e, {
           loaderType: "Secondary"
-        }), !de.gamePublished && null !== Re && (0, ke.jsx)("div", {
+        }), !Br.gamePublished && null !== Zr && (0, yr.jsx)("div", {
           className: "PublishSuspendedNotice",
-          children: Ze(Re)
-        }), Me.askingPublishingPolicy && (0, ke.jsx)(Ue.e, {
-          onAnswer: Me.answerPublishingPolicy
+          children: wr(Zr)
+        }), Lr.askingPublishingPolicy && (0, yr.jsx)(Rr.e, {
+          onAnswer: Lr.answerPublishingPolicy
         })]
       })
     }
   },
-  6149: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Ne,
-      h: () => Ee
+  6247: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => Cr,
+      f: () => Kr
     });
-    var Be = Pe(1363),
-      fe = Pe(1754);
-    async function Ee(ee, Me) {
+    var pr = tr(1330),
+      sr = tr(1716);
+    async function Kr(rr, Lr) {
       try {
-        return await fe.e.getGame(ee, Me, !0)
-      } catch (Pe) {
-        if ((0, fe.g)(Pe)) throw Pe;
-        return console.error("Failed to get game, asking again", Pe), await fe.e.getGame(ee, Me, !0)
+        return await sr.c.getGame(rr, Lr, !0)
+      } catch (tr) {
+        if ((0, sr.d)(tr)) throw tr;
+        return console.error("Failed to get game, asking again", tr), await sr.c.getGame(rr, Lr, !0)
       }
     }
-    async function Ne(ee) {
-      const Me = await fetch(`${Be.clientSideServerUrls.s3Url}/${ee}`, {
+    async function Cr(rr) {
+      const Lr = await fetch(`${pr.clientSideServerUrls.s3Url}/${rr}`, {
         headers: {
           Accept: "application/json"
         }
       });
-      if (404 === Me.status || 403 === Me.status) return null;
-      if (!Me.ok) throw new Error(`Failed to download the texture pack (${Me.status})`);
-      return await Me.json()
+      if (404 === Lr.status || 403 === Lr.status) return null;
+      if (!Lr.ok) throw new Error(`Failed to download the texture pack (${Lr.status})`);
+      return await Lr.json()
     }
   },
-  6118: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Qe,
-      e: () => Fe,
-      f: () => ge
+  6221: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => br,
+      d: () => kr,
+      e: () => Sr
     });
-    var Be = Pe(59),
-      fe = Pe(1754),
-      Ee = Pe(1355),
-      Ne = Pe(1272);
+    var pr = tr(72),
+      sr = tr(1716),
+      Kr = tr(1317),
+      Cr = tr(1239);
 
-    function Qe() {
-      let ee = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+    function br() {
+      let rr = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
       const {
-        userContext: Me
-      } = (0, Ne.c)(), [Pe, Ee] = (0, Be.useState)((() => ({
-        loading: ee && Me.isLoggedIn(),
+        userContext: Lr
+      } = (0, Cr.b)(), [tr, Kr] = (0, pr.useState)((() => ({
+        loading: rr && Lr.isLoggedIn(),
         eligibility: null
       })));
-      if ((0, Be.useEffect)((() => {
-          if (!ee || !Me.isLoggedIn()) return void Ee({
+      if ((0, pr.useEffect)((() => {
+          if (!rr || !Lr.isLoggedIn()) return void Kr({
             loading: !1,
             eligibility: null
           });
-          let Pe = !1;
-          return fe.e.getCreatorEligibility(Me).then((ee => {
-            Pe || Ee({
+          let tr = !1;
+          return sr.c.getCreatorEligibility(Lr).then((rr => {
+            tr || Kr({
               loading: !1,
-              eligibility: ee
+              eligibility: rr
             })
-          })).catch((ee => {
-            console.warn("Failed to load creator eligibility", ee), Pe || Ee({
+          })).catch((rr => {
+            console.warn("Failed to load creator eligibility", rr), tr || Kr({
               loading: !1,
               eligibility: null
             })
           })), () => {
-            Pe = !0
+            tr = !0
           }
-        }), [Me, ee]), null === Pe.eligibility) return Pe;
-      const Qe = Date.now(),
+        }), [Lr, rr]), null === tr.eligibility) return tr;
+      const br = Date.now(),
         {
-          thumbnailUploadWait: Fe,
-          publishSuspendedUntil: ge
-        } = Pe.eligibility;
+          thumbnailUploadWait: kr,
+          publishSuspendedUntil: Sr
+        } = tr.eligibility;
       return {
-        loading: Pe.loading,
+        loading: tr.loading,
         eligibility: {
-          thumbnailUploadWait: null !== Fe && Fe.until > Qe ? Fe : null,
-          publishSuspendedUntil: null !== ge && ge > Qe ? ge : null
+          thumbnailUploadWait: null !== kr && kr.until > br ? kr : null,
+          publishSuspendedUntil: null !== Sr && Sr > br ? Sr : null
         }
       }
     }
 
-    function Fe() {
+    function kr() {
       const {
-        t: ee,
-        selectedLanguage: Me
-      } = (0, Ee.A)();
-      return (Pe, Be) => ee(Pe, {
-        date: (0, Ee.e)(Me.code, Pe, Be, {
+        t: rr,
+        selectedLanguage: Lr
+      } = (0, Kr.z)();
+      return (tr, pr) => rr(tr, {
+        date: (0, Kr.f)(Lr.code, tr, pr, {
           dateStyle: "medium",
           timeStyle: "short"
         })
       })
     }
 
-    function ge() {
+    function Sr() {
       const {
-        t: ee,
-        selectedLanguage: Me
-      } = (0, Ee.A)();
-      return Pe => {
-        const Be = "worldBuilder:publishSuspended";
-        return ee(Be, {
-          date: (0, Ee.e)(Me.code, Be, Pe, {
+        t: rr,
+        selectedLanguage: Lr
+      } = (0, Kr.z)();
+      return tr => {
+        const pr = "worldBuilder:publishSuspended";
+        return rr(pr, {
+          date: (0, Kr.f)(Lr.code, pr, tr, {
             dateStyle: "medium",
             timeStyle: "short",
             timeZone: "UTC"
@@ -1840,122 +1840,122 @@ export const modules = {
       }
     }
   },
-  6225: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ze
+  6319: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => wr
     });
-    var Be = Pe(59),
-      fe = Pe(1564),
-      Ee = Pe(1211),
-      Ne = Pe(177),
-      Qe = Pe(3146),
-      Fe = Pe(1802),
-      ge = Pe(24),
-      Ue = Pe(2269),
-      Ke = Pe(1754),
-      ke = Pe(5564),
-      ie = Pe(1605),
-      de = Pe(2193),
-      me = Pe(1272),
-      Oe = Pe(1769),
-      Re = Pe(6118);
+    var pr = tr(72),
+      sr = tr(1534),
+      Kr = tr(1190),
+      Cr = tr(160),
+      br = tr(3199),
+      kr = tr(1764),
+      Sr = tr(26),
+      Rr = tr(2237),
+      Nr = tr(1716),
+      yr = tr(5741),
+      qr = tr(1583),
+      Br = tr(2157),
+      ar = tr(1239),
+      er = tr(1735),
+      Zr = tr(6221);
 
-    function ue(ee, Me) {
+    function vr(rr, Lr) {
       return {
-        schematicId: ee.schematicId,
-        name: ee.name,
-        description: ee.description,
-        gamePublished: Me,
-        gameCategory: ee.gameCategory,
-        defaultGamemode: ee.defaultGamemode,
-        voidDeathHeight: ee.voidDeathHeight,
-        disableKeepInventory: ee.disableKeepInventory,
-        disableTpRequests: ee.disableTpRequests,
-        disableLobbySpawn: ee.disableLobbySpawn,
-        disableMobs: ee.disableMobs,
-        disableSpawnProtection: ee.disableSpawnProtection,
-        disableFallDamage: ee.disableFallDamage,
-        worldBorder: ee.worldBorder,
-        hideLobbyCode: ee.hideLobbyCode,
-        enableSmpMarketplace: ee.enableSmpMarketplace,
-        enableSurvivalGuns: ee.enableSurvivalGuns,
-        enableSpawnReset: ee.enableSpawnReset,
-        enableDayNight: ee.enableDayNight,
-        persistWorld: ee.persistWorld,
-        persistInventory: ee.persistInventory
+        schematicId: rr.schematicId,
+        name: rr.name,
+        description: rr.description,
+        gamePublished: Lr,
+        gameCategory: rr.gameCategory,
+        defaultGamemode: rr.defaultGamemode,
+        voidDeathHeight: rr.voidDeathHeight,
+        disableKeepInventory: rr.disableKeepInventory,
+        disableTpRequests: rr.disableTpRequests,
+        disableLobbySpawn: rr.disableLobbySpawn,
+        disableMobs: rr.disableMobs,
+        disableSpawnProtection: rr.disableSpawnProtection,
+        disableFallDamage: rr.disableFallDamage,
+        worldBorder: rr.worldBorder,
+        hideLobbyCode: rr.hideLobbyCode,
+        enableSmpMarketplace: rr.enableSmpMarketplace,
+        enableSurvivalGuns: rr.enableSurvivalGuns,
+        enableSpawnReset: rr.enableSpawnReset,
+        enableDayNight: rr.enableDayNight,
+        persistWorld: rr.persistWorld,
+        persistInventory: rr.persistInventory
       }
     }
 
-    function Ze(ee) {
-      var Me, Pe;
+    function wr(rr) {
+      var Lr, tr;
       let {
-        onNavigateAway: Ze,
-        inSourceWorld: Se = !1,
-        canManage: re = !0,
-        presetGameCategory: Ie = null
+        onNavigateAway: wr,
+        inSourceWorld: xr = !1,
+        canManage: jr = !0,
+        presetGameCategory: gr = null
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
       const {
-        userContext: De
-      } = (0, me.c)(), be = (0, Oe.useNavigatePreserveSearch)(), [ve, ne] = (0, Be.useState)({
-        ...ee,
-        gameCategory: null !== Ie && void 0 !== Ie ? Ie : ee.gameCategory
-      }), [Ae, ae] = (0, Be.useState)("Enter"), [oe, we] = (0, Be.useState)(void 0), [Je, Xe] = (0, Be.useState)(!1), le = (0, Be.useRef)(ue(ee, ee.gamePublished)), Ge = (0, Be.useRef)(void 0), Ve = "Enter" === Ae, ye = null !== (Me = null === (Pe = (0, Re.d)(re).eligibility) || void 0 === Pe ? void 0 : Pe.publishSuspendedUntil) && void 0 !== Me ? Me : null, Le = De.playerHasRank("developer") || De.playerHasRank("admin") || "Enter" === Ae && !1 !== ve.schematicContainsSpawnBlock, Ce = void 0 !== oe && oe !== Ge.current || JSON.stringify(ue(ve, ve.gamePublished)) !== JSON.stringify(le.current);
+        userContext: cr
+      } = (0, ar.b)(), lr = (0, er.useNavigatePreserveSearch)(), [fr, ur] = (0, pr.useState)({
+        ...rr,
+        gameCategory: null !== gr && void 0 !== gr ? gr : rr.gameCategory
+      }), [Hr, Er] = (0, pr.useState)("Enter"), [Yr, Fr] = (0, pr.useState)(void 0), [ir, nr] = (0, pr.useState)(!1), Dr = (0, pr.useRef)(vr(rr, rr.gamePublished)), Tr = (0, pr.useRef)(void 0), Jr = "Enter" === Hr, Wr = null !== (Lr = null === (tr = (0, Zr.c)(jr).eligibility) || void 0 === tr ? void 0 : tr.publishSuspendedUntil) && void 0 !== Lr ? Lr : null, Pr = cr.playerHasRank("developer") || cr.playerHasRank("admin") || "Enter" === Hr && !1 !== fr.schematicContainsSpawnBlock, or = void 0 !== Yr && Yr !== Tr.current || JSON.stringify(vr(fr, fr.gamePublished)) !== JSON.stringify(Dr.current);
 
-      function We(ee, Me) {
-        ne((Pe => ({
-          ...Pe,
-          [ee]: Me
+      function Or(rr, Lr) {
+        ur((tr => ({
+          ...tr,
+          [rr]: Lr
         })))
       }
-      const Ye = (0, Be.useCallback)((ee => {
-        Ge.current = ee, we(ee)
+      const Ar = (0, pr.useCallback)((rr => {
+        Tr.current = rr, Fr(rr)
       }), []);
 
-      function Te() {
-        return (0, Fe.x)((0, Ee.x)(ve.schematicId), ve)
+      function dr() {
+        return (0, kr.x)((0, Kr.s)(fr.schematicId), fr)
       }
 
-      function xe(ee, Me) {
-        ae("Loading");
-        const Pe = ue(ve, ee),
-          Be = oe !== Ge.current ? oe : void 0;
-        Ke.e.updateSchematic(De, Pe, Be, Me).then((Me => {
+      function Ir(rr, Lr) {
+        Er("Loading");
+        const tr = vr(fr, rr),
+          pr = Yr !== Tr.current ? Yr : void 0;
+        Nr.c.updateSchematic(cr, tr, pr, Lr).then((Lr => {
           let {
-            customTexturePackKey: Be
-          } = Me;
-          ae("Success"), We("customTexturePackKey", Be), le.current = Pe, Ge.current = void 0, we(void 0), !ee || ve.gamePublished || Ze || de.h.showGamePublished(ve.name, Te()), setTimeout((() => {
-            We("gamePublished", ee), ae("Enter")
+            customTexturePackKey: pr
+          } = Lr;
+          Er("Success"), Or("customTexturePackKey", pr), Dr.current = tr, Tr.current = void 0, Fr(void 0), !rr || fr.gamePublished || wr || Br.g.showGamePublished(fr.name, dr()), setTimeout((() => {
+            Or("gamePublished", rr), Er("Enter")
           }), 1e3)
-        })).catch((ee => {
-          if (ee instanceof Ne.e && ee.errorMessageForUser === Qe.F && void 0 === Me) return ae("Enter"), void Xe(!0);
-          var Pe;
-          (console.error("Failed to save schematic:", ee), ae("Error"), ee instanceof Ne.e && ee.errorMessageForUser) && ie.NotificationProvider.showAlertPopup({
+        })).catch((rr => {
+          if (rr instanceof Cr.d && rr.errorMessageForUser === br.H && void 0 === Lr) return Er("Enter"), void nr(!0);
+          var tr;
+          (console.error("Failed to save schematic:", rr), Er("Error"), rr instanceof Cr.d && rr.errorMessageForUser) && qr.NotificationProvider.showAlertPopup({
             title: "worldBuilder:changesNotSaved",
-            subtitle: ee.errorMessageForUser,
+            subtitle: rr.errorMessageForUser,
             textOpts: {
-              subtitle: null !== (Pe = ee.errorMessageTranslationParams) && void 0 !== Pe ? Pe : void 0
+              subtitle: null !== (tr = rr.errorMessageTranslationParams) && void 0 !== tr ? tr : void 0
             },
             confirmText: "general:ok"
           });
           setTimeout((() => {
-            ae("Enter")
+            Er("Enter")
           }), 1e3)
         }))
       }
       return {
-        schematicData: ve,
-        updateSchematicData: We,
-        setTexturePack: we,
-        initializeTexturePack: Ye,
-        updateState: Ae,
-        formEnabled: Ve,
-        publishFormEnabled: Le,
-        hasUnsavedChanges: Ce,
-        publishSuspendedUntil: ye,
-        canEditSourceWorld: !Se,
-        saveSchematic: xe,
+        schematicData: fr,
+        updateSchematicData: Or,
+        setTexturePack: Fr,
+        initializeTexturePack: Ar,
+        updateState: Hr,
+        formEnabled: Jr,
+        publishFormEnabled: Pr,
+        hasUnsavedChanges: or,
+        publishSuspendedUntil: Wr,
+        canEditSourceWorld: !xr,
+        saveSchematic: Ir,
         unpublishSchematic: function() {
-          ie.NotificationProvider.showPromptPopup({
+          qr.NotificationProvider.showPromptPopup({
             icon: "rocket-launch",
             title: "worldBuilder:unpublishAsGameConfirmTitle",
             subtitle: "worldBuilder:unpublishAsGameConfirmSubtitle",
@@ -1963,34 +1963,34 @@ export const modules = {
             cancelText: "general:cancel",
             destructive: !0,
             unlockPointerKey: "unpublishGamePrompt"
-          }).getResult().then((ee => {
-            !0 === ee && xe(!1)
+          }).getResult().then((rr => {
+            !0 === rr && Ir(!1)
           }))
         },
-        askingPublishingPolicy: Je,
-        answerPublishingPolicy: function(ee) {
-          Xe(!1), ee && xe(!0, Qe.G)
+        askingPublishingPolicy: ir,
+        answerPublishingPolicy: function(rr) {
+          nr(!1), rr && Ir(!0, br.J)
         },
         editSourceWorld: function() {
-          ae("Loading"), ke.c.getSourceWorld(ve.schematicId).then((ee => {
-            Ue.gameBridge.send("leaveGame", {
+          Er("Loading"), yr.c.getSourceWorld(fr.schematicId).then((rr => {
+            Rr.gameBridge.send("leaveGame", {
               reloadPath: "/"
-            }), (0, ge.k)("other"), be((0, fe.e)("classic", ee)), null === Ze || void 0 === Ze || Ze()
-          })).catch((ee => {
-            console.error("Failed to get source world:", ee), ae("Error"), setTimeout((() => {
-              ae("Enter")
+            }), (0, Sr.o)("other"), lr((0, sr.d)("classic", rr)), null === wr || void 0 === wr || wr()
+          })).catch((rr => {
+            console.error("Failed to get source world:", rr), Er("Error"), setTimeout((() => {
+              Er("Enter")
             }), 1e3)
           }))
         },
         playGame: function() {
-          Ue.gameBridge.send("leaveGame", {
+          Rr.gameBridge.send("leaveGame", {
             reloadPath: "/"
-          }), be(Te()), null === Ze || void 0 === Ze || Ze()
+          }), lr(dr()), null === wr || void 0 === wr || wr()
         }
       }
     }
   },
-  6098: () => {}
+  6197: () => {}
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

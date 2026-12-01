@@ -1,307 +1,805 @@
 export const id = 279;
 export const ids = [279];
 export const modules = {
-  39574: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => fe
+  39406: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Nr,
+      f: () => yr,
+      j: () => ar,
+      k: () => qr
     });
-    var Be = Pe(39579);
-    class fe {
-      static get LastCreatedEngine() {
-        return 0 === this.Instances.length ? null : this.Instances[this.Instances.length - 1]
-      }
-      static get LastCreatedScene() {
-        return this._LastCreatedScene
-      }
+    var pr = tr(39296),
+      sr = tr(39287),
+      Kr = tr(39319),
+      Cr = tr(39332);
+
+    function br(rr) {
+      return Math.pow(rr, sr.f)
     }
-    fe.Instances = [], fe.OnEnginesDisposedObservable = new Be.d, fe._LastCreatedScene = null, fe.UseFallbackTexture = !0, fe.FallbackTexture = ""
-  },
-  41285: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => Ee
-    });
-    var Be = Pe(41287);
-    const fe = (ee, Me, Pe) => ee ? ee.getClassName && "Mesh" === ee.getClassName() ? null : !ee.getClassName || "SubMesh" !== ee.getClassName() && "PhysicsBody" !== ee.getClassName() ? ee.clone ? ee.clone() : Array.isArray(ee) ? ee.slice() : Pe && "object" === typeof ee ? {
-      ...ee
-    } : null : ee.clone(Me) : null;
-    class Ee {
-      static DeepCopy(ee, Me, Pe, Ee) {
-        let Ne = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const Qe = function(ee) {
-          const Me = [];
-          do {
-            const Pe = Object.getOwnPropertyNames(ee);
-            for (const ee of Pe) - 1 === Me.indexOf(ee) && Me.push(ee)
-          } while (ee = Object.getPrototypeOf(ee));
-          return Me
-        }(ee);
-        for (const ge of Qe) {
-          if ("_" === ge[0] && (!Ee || -1 === Ee.indexOf(ge))) continue;
-          if (ge.endsWith("Observable")) continue;
-          if (Pe && -1 !== Pe.indexOf(ge)) continue;
-          const Qe = ee[ge],
-            Ue = typeof Qe;
-          if ("function" !== Ue) try {
-            if ("object" === Ue)
-              if (Qe instanceof Uint8Array) Me[ge] = Uint8Array.from(Qe);
-              else if (Qe instanceof Array) {
-              if (Me[ge] = [], Qe.length > 0)
-                if ("object" == typeof Qe[0])
-                  for (let ee = 0; ee < Qe.length; ee++) {
-                    const Pe = fe(Qe[ee], Me, Ne); - 1 === Me[ge].indexOf(Pe) && Me[ge].push(Pe)
-                  } else Me[ge] = Qe.slice(0)
-            } else Me[ge] = fe(Qe, Me, Ne);
-            else Me[ge] = Qe
-          } catch (Fe) {
-            Be.d.Warn(Fe.message)
-          }
-        }
-      }
+
+    function kr(rr) {
+      return rr <= .04045 ? .0773993808 * rr : Math.pow(.947867299 * (rr + .055), 2.4)
     }
-  },
-  40391: (ee, Me, Pe) => {
-    function Be() {
-      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (ee => {
-        const Me = 16 * Math.random() | 0;
-        return ("x" === ee ? Me : 3 & Me | 8).toString(16)
-      }))
+
+    function Sr(rr) {
+      return Math.pow(rr, sr.d)
     }
-    Pe.d(Me, {
-      e: () => Be
-    })
-  },
-  41287: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Be
-    });
-    class Be {
-      static _CheckLimit(ee, Me) {
-        let Pe = Be._LogLimitOutputs[ee];
-        return Pe ? Pe.current++ : (Pe = {
-          limit: Me,
-          current: 1
-        }, Be._LogLimitOutputs[ee] = Pe), Pe.current <= Pe.limit
-      }
-      static _GenerateLimitMessage(ee) {
-        let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const Pe = Be._LogLimitOutputs[ee];
-        if (!Pe || !Be.MessageLimitReached) return;
-        const fe = this._Levels[Me];
-        Pe.current === Pe.limit && Be[fe.name](Be.MessageLimitReached.replace(/%LIMIT%/g, "" + Pe.limit).replace(/%TYPE%/g, fe.name ?? ""))
-      }
-      static _AddLogEntry(ee) {
-        Be._LogCache = ee + Be._LogCache, Be.OnNewCacheEntry && Be.OnNewCacheEntry(ee)
-      }
-      static _FormatMessage(ee) {
-        const Me = ee => ee < 10 ? "0" + ee : "" + ee,
-          Pe = new Date;
-        return "[" + Me(Pe.getHours()) + ":" + Me(Pe.getMinutes()) + ":" + Me(Pe.getSeconds()) + "]: " + ee
-      }
-      static _LogDisabled(ee, Me) {}
-      static _LogEnabled() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          Me = arguments.length > 1 ? arguments[1] : void 0,
-          Pe = arguments.length > 2 ? arguments[2] : void 0;
-        const fe = Array.isArray(Me) ? Me[0] : Me;
-        if (void 0 !== Pe && !Be._CheckLimit(fe, Pe)) return;
-        const Ee = Be._FormatMessage(fe),
-          Ne = this._Levels[ee],
-          Qe = Array.isArray(Me) ? Me.slice(1) : [];
-        Ne.logFunc && Ne.logFunc("BJS - " + Ee, ...Qe);
-        const Fe = `<div style='color:${Ne.color}'>${Ee}</div><br>`;
-        Be._AddLogEntry(Fe), Be._GenerateLimitMessage(fe, ee)
-      }
-      static get LogCache() {
-        return Be._LogCache
-      }
-      static ClearLogCache() {
-        Be._LogCache = "", Be._LogLimitOutputs = {}, Be.errorsCount = 0
-      }
-      static set LogLevels(ee) {
-        Be.Log = Be._LogDisabled, Be.Warn = Be._LogDisabled, Be.Error = Be._LogDisabled;
-        const Me = [Be.MessageLogLevel, Be.WarningLogLevel, Be.ErrorLogLevel];
-        for (const Pe of Me)
-          if ((ee & Pe) === Pe) {
-            const ee = this._Levels[Pe];
-            Be[ee.name] = Be._LogEnabled.bind(Be, Pe)
-          }
-      }
+
+    function Rr(rr) {
+      return rr <= .0031308 ? 12.92 * rr : 1.055 * Math.pow(rr, .41666) - .055
     }
-    Be.NoneLogLevel = 0, Be.MessageLogLevel = 1, Be.WarningLogLevel = 2, Be.ErrorLogLevel = 4, Be.AllLogLevel = 7, Be.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", Be._LogCache = "", Be._LogLimitOutputs = {}, Be._Levels = [{}, {
-      color: "white",
-      logFunc: console.log,
-      name: "Log"
-    }, {
-      color: "orange",
-      logFunc: console.warn,
-      name: "Warn"
-    }, {}, {
-      color: "red",
-      logFunc: console.error,
-      name: "Error"
-    }], Be.errorsCount = 0, Be.Log = Be._LogEnabled.bind(Be, Be.MessageLogLevel), Be.Warn = Be._LogEnabled.bind(Be, Be.WarningLogLevel), Be.Error = Be._LogEnabled.bind(Be, Be.ErrorLogLevel)
-  },
-  39579: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Ne
-    });
-    const Be = "undefined" !== typeof WeakRef;
-    class fe {
-      constructor(ee) {
-        let Me = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          Pe = arguments.length > 2 ? arguments[2] : void 0,
-          Be = arguments.length > 3 ? arguments[3] : void 0;
-        this.initialize(ee, Me, Pe, Be)
+    class Nr {
+      constructor() {
+        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        this.r = rr, this.g = Lr, this.b = tr
       }
-      initialize(ee) {
-        let Me = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          Pe = arguments.length > 2 ? arguments[2] : void 0,
-          Be = arguments.length > 3 ? arguments[3] : void 0;
-        return this.mask = ee, this.skipNextObservers = Me, this.target = Pe, this.currentTarget = Be, this
+      toString() {
+        return "{R: " + this.r + " G:" + this.g + " B:" + this.b + "}"
       }
-    }
-    class Ee {
-      constructor(ee, Me) {
-        let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        this.callback = ee, this.mask = Me, this.scope = Pe, this._willBeUnregistered = !1, this.unregisterOnNextCall = !1, this._remove = null
+      getClassName() {
+        return "Color3"
       }
-      remove() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        this._remove && this._remove(ee)
+      getHashCode() {
+        let rr = 255 * this.r | 0;
+        return rr = 397 * rr ^ 255 * this.g, rr = 397 * rr ^ 255 * this.b, rr
       }
-    }
-    class Ne {
-      static FromPromise(ee, Me) {
-        const Pe = new Ne;
-        return ee.then((ee => {
-          Pe.notifyObservers(ee)
-        })).catch((ee => {
-          if (!Me) throw ee;
-          Me.notifyObservers(ee)
-        })), Pe
+      toArray(rr) {
+        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return rr[Lr] = this.r, rr[Lr + 1] = this.g, rr[Lr + 2] = this.b, this
       }
-      get observers() {
-        return this._observers
+      aN(rr) {
+        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return Nr.FromArrayToRef(rr, Lr, this), this
       }
-      constructor(ee) {
-        let Me = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        this.notifyIfTriggered = Me, this._observers = new Array, this._numObserversMarkedAsDeleted = 0, this._hasNotified = !1, this._eventState = new fe(0), ee && (this._onObserverAdded = ee)
+      toColor4() {
+        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
+        return new yr(this.r, this.g, this.b, rr)
       }
-      add(ee) {
-        let Me = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          Pe = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        if (!ee) return null;
-        const fe = new Ee(ee, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null);
-        fe.unregisterOnNextCall = Pe, Me ? this._observers.unshift(fe) : this._observers.push(fe), this._onObserverAdded && this._onObserverAdded(fe), this._hasNotified && this.notifyIfTriggered && this.notifyObserver(fe, this._lastNotifiedValue);
-        const Ne = Be ? new WeakRef(this) : {
-          deref: () => this
-        };
-        return fe._remove = function() {
-          let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          const Me = Ne.deref();
-          Me && (ee ? Me.remove(fe) : Me._remove(fe))
-        }, fe
+      VKr() {
+        return [this.r, this.g, this.b]
       }
-      addOnce(ee) {
-        return this.add(ee, void 0, void 0, void 0, !0)
+      toLuminance() {
+        return .3 * this.r + .59 * this.g + .11 * this.b
       }
-      remove(ee) {
-        if (!ee) return !1;
-        ee._remove = null;
-        return -1 !== this._observers.indexOf(ee) && (this._deferUnregister(ee), !0)
+      multiply(rr) {
+        return new Nr(this.r * rr.r, this.g * rr.g, this.b * rr.b)
       }
-      removeCallback(ee, Me) {
-        for (let Pe = 0; Pe < this._observers.length; Pe++) {
-          const Be = this._observers[Pe];
-          if (!Be._willBeUnregistered && (Be.callback === ee && (!Me || Me === Be.scope))) return this._deferUnregister(Be), !0
-        }
-        return !1
+      multiplyToRef(rr, Lr) {
+        return Lr.r = this.r * rr.r, Lr.g = this.g * rr.g, Lr.b = this.b * rr.b, Lr
       }
-      _deferUnregister(ee) {
-        ee._willBeUnregistered || (this._numObserversMarkedAsDeleted++, ee.unregisterOnNextCall = !1, ee._willBeUnregistered = !0, setTimeout((() => {
-          this._remove(ee)
-        }), 0))
+      multiplyInPlace(rr) {
+        return this.r *= rr.r, this.g *= rr.g, this.b *= rr.b, this
       }
-      _remove(ee) {
-        let Me = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (!ee) return !1;
-        const Pe = this._observers.indexOf(ee);
-        return -1 !== Pe && (Me && this._numObserversMarkedAsDeleted--, this._observers.splice(Pe, 1), !0)
+      multiplyByFloats(rr, Lr, tr) {
+        return new Nr(this.r * rr, this.g * Lr, this.b * tr)
       }
-      makeObserverTopPriority(ee) {
-        this._remove(ee, !1), this._observers.unshift(ee)
+      divide(rr) {
+        throw new ReferenceError("Can not divide a color")
       }
-      makeObserverBottomPriority(ee) {
-        this._remove(ee, !1), this._observers.push(ee)
+      divideToRef(rr, Lr) {
+        throw new ReferenceError("Can not divide a color")
       }
-      notifyObservers(ee) {
-        let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          Pe = arguments.length > 2 ? arguments[2] : void 0,
-          Be = arguments.length > 3 ? arguments[3] : void 0,
-          fe = arguments.length > 4 ? arguments[4] : void 0;
-        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = ee), !this._observers.length) return !0;
-        const Ee = this._eventState;
-        Ee.mask = Me, Ee.target = Pe, Ee.currentTarget = Be, Ee.skipNextObservers = !1, Ee.lastReturnValue = ee, Ee.userInfo = fe;
-        for (const Ne of this._observers)
-          if (!Ne._willBeUnregistered && (Ne.mask & Me && (Ne.unregisterOnNextCall && this._deferUnregister(Ne), Ne.scope ? Ee.lastReturnValue = Ne.callback.apply(Ne.scope, [ee, Ee]) : Ee.lastReturnValue = Ne.callback(ee, Ee)), Ee.skipNextObservers)) return !1;
-        return !0
+      divideInPlace(rr) {
+        throw new ReferenceError("Can not divide a color")
       }
-      notifyObserver(ee, Me) {
-        let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
-        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = Me), ee._willBeUnregistered) return;
-        const Be = this._eventState;
-        Be.mask = Pe, Be.skipNextObservers = !1, ee.unregisterOnNextCall && this._deferUnregister(ee), ee.callback(Me, Be)
+      minimizeInPlace(rr) {
+        return this.minimizeInPlaceFromFloats(rr.r, rr.g, rr.b)
       }
-      hasObservers() {
-        return this._observers.length - this._numObserversMarkedAsDeleted > 0
+      maximizeInPlace(rr) {
+        return this.maximizeInPlaceFromFloats(rr.r, rr.g, rr.b)
       }
-      clear() {
-        for (; this._observers.length;) {
-          const ee = this._observers.pop();
-          ee && (ee._remove = null)
-        }
-        this._onObserverAdded = null, this._numObserversMarkedAsDeleted = 0, this.cleanLastNotifiedState()
+      minimizeInPlaceFromFloats(rr, Lr, tr) {
+        return this.r = Math.min(rr, this.r), this.g = Math.min(Lr, this.g), this.b = Math.min(tr, this.b), this
       }
-      cleanLastNotifiedState() {
-        this._hasNotified = !1, this._lastNotifiedValue = void 0
+      maximizeInPlaceFromFloats(rr, Lr, tr) {
+        return this.r = Math.max(rr, this.r), this.g = Math.max(Lr, this.g), this.b = Math.max(tr, this.b), this
+      }
+      floorToRef(rr) {
+        throw new ReferenceError("Can not floor a color")
+      }
+      floor() {
+        throw new ReferenceError("Can not floor a color")
+      }
+      fractToRef(rr) {
+        throw new ReferenceError("Can not fract a color")
+      }
+      fract() {
+        throw new ReferenceError("Can not fract a color")
+      }
+      equals(rr) {
+        return rr && this.r === rr.r && this.g === rr.g && this.b === rr.b
+      }
+      equalsFloats(rr, Lr, tr) {
+        return this.FSr(rr, Lr, tr)
+      }
+      FSr(rr, Lr, tr) {
+        return this.r === rr && this.g === Lr && this.b === tr
+      }
+      equalsWithEpsilon(rr) {
+        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sr.b;
+        return (0, Kr.WithinEpsilon)(this.r, rr.r, Lr) && (0, Kr.WithinEpsilon)(this.g, rr.g, Lr) && (0, Kr.WithinEpsilon)(this.b, rr.b, Lr)
+      }
+      ta() {
+        throw new ReferenceError("Can not negate a color")
+      }
+      negateInPlace() {
+        throw new ReferenceError("Can not negate a color")
+      }
+      negateToRef(rr) {
+        throw new ReferenceError("Can not negate a color")
+      }
+      scale(rr) {
+        return new Nr(this.r * rr, this.g * rr, this.b * rr)
+      }
+      scaleInPlace(rr) {
+        return this.r *= rr, this.g *= rr, this.b *= rr, this
+      }
+      scaleToRef(rr, Lr) {
+        return Lr.r = this.r * rr, Lr.g = this.g * rr, Lr.b = this.b * rr, Lr
+      }
+      scaleAndAddToRef(rr, Lr) {
+        return Lr.r += this.r * rr, Lr.g += this.g * rr, Lr.b += this.b * rr, Lr
+      }
+      clampToRef() {
+        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          tr = arguments.length > 2 ? arguments[2] : void 0;
+        return tr.r = (0, Kr.Clamp)(this.r, rr, Lr), tr.g = (0, Kr.Clamp)(this.g, rr, Lr), tr.b = (0, Kr.Clamp)(this.b, rr, Lr), tr
+      }
+      add(rr) {
+        return new Nr(this.r + rr.r, this.g + rr.g, this.b + rr.b)
+      }
+      addInPlace(rr) {
+        return this.r += rr.r, this.g += rr.g, this.b += rr.b, this
+      }
+      addInPlaceFromFloats(rr, Lr, tr) {
+        return this.r += rr, this.g += Lr, this.b += tr, this
+      }
+      addToRef(rr, Lr) {
+        return Lr.r = this.r + rr.r, Lr.g = this.g + rr.g, Lr.b = this.b + rr.b, Lr
+      }
+      subtract(rr) {
+        return new Nr(this.r - rr.r, this.g - rr.g, this.b - rr.b)
+      }
+      subtractToRef(rr, Lr) {
+        return Lr.r = this.r - rr.r, Lr.g = this.g - rr.g, Lr.b = this.b - rr.b, Lr
+      }
+      rSr(rr) {
+        return this.r -= rr.r, this.g -= rr.g, this.b -= rr.b, this
+      }
+      subtractFromFloats(rr, Lr, tr) {
+        return new Nr(this.r - rr, this.g - Lr, this.b - tr)
+      }
+      subtractFromFloatsToRef(rr, Lr, tr, pr) {
+        return pr.r = this.r - rr, pr.g = this.g - Lr, pr.b = this.b - tr, pr
       }
       clone() {
-        const ee = new Ne;
-        return ee._observers = this._observers.slice(0), ee
+        return new Nr(this.r, this.g, this.b)
       }
-      hasSpecificMask() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : -1;
-        for (const Me of this._observers)
-          if (Me.mask & ee || Me.mask === ee) return !0;
-        return !1
+      gJ(rr) {
+        return this.r = rr.r, this.g = rr.g, this.b = rr.b, this
+      }
+      jtr(rr, Lr, tr) {
+        return this.r = rr, this.g = Lr, this.b = tr, this
+      }
+      set(rr, Lr, tr) {
+        return this.jtr(rr, Lr, tr)
+      }
+      ILr(rr) {
+        return this.r = this.g = this.b = rr, this
+      }
+      toHexString() {
+        const rr = Math.round(255 * this.r),
+          Lr = Math.round(255 * this.g),
+          tr = Math.round(255 * this.b);
+        return "#" + (0, Kr.ToHex)(rr) + (0, Kr.ToHex)(Lr) + (0, Kr.ToHex)(tr)
+      }
+      fromHexString(rr) {
+        return "#" !== rr.substring(0, 1) || 7 !== rr.length || (this.r = parseInt(rr.substring(1, 3), 16) / 255, this.g = parseInt(rr.substring(3, 5), 16) / 255, this.b = parseInt(rr.substring(5, 7), 16) / 255), this
+      }
+      toHSV() {
+        return this.toHSVToRef(new Nr)
+      }
+      toHSVToRef(rr) {
+        const Lr = this.r,
+          tr = this.g,
+          pr = this.b,
+          sr = Math.max(Lr, tr, pr),
+          Kr = Math.min(Lr, tr, pr);
+        let Cr = 0,
+          br = 0;
+        const kr = sr,
+          Sr = sr - Kr;
+        return 0 !== sr && (br = Sr / sr), sr != Kr && (sr == Lr ? (Cr = (tr - pr) / Sr, tr < pr && (Cr += 6)) : sr == tr ? Cr = (pr - Lr) / Sr + 2 : sr == pr && (Cr = (Lr - tr) / Sr + 4), Cr *= 60), rr.r = Cr, rr.g = br, rr.b = kr, rr
+      }
+      toLinearSpace() {
+        let rr = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const Lr = new Nr;
+        return this.toLinearSpaceToRef(Lr, rr), Lr
+      }
+      toLinearSpaceToRef(rr) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (rr.r = kr(this.r), rr.g = kr(this.g), rr.b = kr(this.b)) : (rr.r = br(this.r), rr.g = br(this.g), rr.b = br(this.b)), this
+      }
+      toGammaSpace() {
+        let rr = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const Lr = new Nr;
+        return this.toGammaSpaceToRef(Lr, rr), Lr
+      }
+      toGammaSpaceToRef(rr) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (rr.r = Rr(this.r), rr.g = Rr(this.g), rr.b = Rr(this.b)) : (rr.r = Sr(this.r), rr.g = Sr(this.g), rr.b = Sr(this.b)), this
+      }
+      static HSVtoRGBToRef(rr, Lr, tr, pr) {
+        const sr = tr * Lr,
+          Kr = rr / 60,
+          Cr = sr * (1 - Math.abs(Kr % 2 - 1));
+        let br = 0,
+          kr = 0,
+          Sr = 0;
+        Kr >= 0 && Kr <= 1 ? (br = sr, kr = Cr) : Kr >= 1 && Kr <= 2 ? (br = Cr, kr = sr) : Kr >= 2 && Kr <= 3 ? (kr = sr, Sr = Cr) : Kr >= 3 && Kr <= 4 ? (kr = Cr, Sr = sr) : Kr >= 4 && Kr <= 5 ? (br = Cr, Sr = sr) : Kr >= 5 && Kr <= 6 && (br = sr, Sr = Cr);
+        const Rr = tr - sr;
+        return pr.r = br + Rr, pr.g = kr + Rr, pr.b = Sr + Rr, pr
+      }
+      static FromHSV(rr, Lr, tr) {
+        const pr = new Nr(0, 0, 0);
+        return Nr.HSVtoRGBToRef(rr, Lr, tr, pr), pr
+      }
+      static FromHexString(rr) {
+        return new Nr(0, 0, 0).fromHexString(rr)
+      }
+      static FromArray(rr) {
+        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new Nr(rr[Lr], rr[Lr + 1], rr[Lr + 2])
+      }
+      static FromArrayToRef(rr) {
+        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          tr = arguments.length > 2 ? arguments[2] : void 0;
+        tr.r = rr[Lr], tr.g = rr[Lr + 1], tr.b = rr[Lr + 2]
+      }
+      static FromInts(rr, Lr, tr) {
+        return new Nr(rr / 255, Lr / 255, tr / 255)
+      }
+      static Lerp(rr, Lr, tr) {
+        const pr = new Nr(0, 0, 0);
+        return Nr.LerpToRef(rr, Lr, tr, pr), pr
+      }
+      static LerpToRef(rr, Lr, tr, pr) {
+        pr.r = rr.r + (Lr.r - rr.r) * tr, pr.g = rr.g + (Lr.g - rr.g) * tr, pr.b = rr.b + (Lr.b - rr.b) * tr
+      }
+      static Hermite(rr, Lr, tr, pr, sr) {
+        const Kr = sr * sr,
+          Cr = sr * Kr,
+          br = 2 * Cr - 3 * Kr + 1,
+          kr = -2 * Cr + 3 * Kr,
+          Sr = Cr - 2 * Kr + sr,
+          Rr = Cr - Kr,
+          yr = rr.r * br + tr.r * kr + Lr.r * Sr + pr.r * Rr,
+          qr = rr.g * br + tr.g * kr + Lr.g * Sr + pr.g * Rr,
+          Br = rr.b * br + tr.b * kr + Lr.b * Sr + pr.b * Rr;
+        return new Nr(yr, qr, Br)
+      }
+      static Hermite1stDerivative(rr, Lr, tr, pr, sr) {
+        const Kr = Nr.Black();
+        return this.Hermite1stDerivativeToRef(rr, Lr, tr, pr, sr, Kr), Kr
+      }
+      static Hermite1stDerivativeToRef(rr, Lr, tr, pr, sr, Kr) {
+        const Cr = sr * sr;
+        Kr.r = 6 * (Cr - sr) * rr.r + (3 * Cr - 4 * sr + 1) * Lr.r + 6 * (-Cr + sr) * tr.r + (3 * Cr - 2 * sr) * pr.r, Kr.g = 6 * (Cr - sr) * rr.g + (3 * Cr - 4 * sr + 1) * Lr.g + 6 * (-Cr + sr) * tr.g + (3 * Cr - 2 * sr) * pr.g, Kr.b = 6 * (Cr - sr) * rr.b + (3 * Cr - 4 * sr + 1) * Lr.b + 6 * (-Cr + sr) * tr.b + (3 * Cr - 2 * sr) * pr.b
+      }
+      static Red() {
+        return new Nr(1, 0, 0)
+      }
+      static Green() {
+        return new Nr(0, 1, 0)
+      }
+      static Blue() {
+        return new Nr(0, 0, 1)
+      }
+      static Black() {
+        return new Nr(0, 0, 0)
+      }
+      static get BlackReadOnly() {
+        return Nr._BlackReadOnly
+      }
+      static White() {
+        return new Nr(1, 1, 1)
+      }
+      static Purple() {
+        return new Nr(.5, 0, .5)
+      }
+      static Magenta() {
+        return new Nr(1, 0, 1)
+      }
+      static Yellow() {
+        return new Nr(1, 1, 0)
+      }
+      static Gray() {
+        return new Nr(.5, .5, .5)
+      }
+      static Teal() {
+        return new Nr(0, 1, 1)
+      }
+      static Random() {
+        return new Nr(Math.random(), Math.random(), Math.random())
+      }
+    }
+    Nr._V8PerformanceHack = new Nr(.5, .5, .5), Nr._BlackReadOnly = Nr.Black();
+    class yr {
+      constructor() {
+        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          pr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
+        this.r = rr, this.g = Lr, this.b = tr, this.a = pr
+      }
+      VKr() {
+        return [this.r, this.g, this.b, this.a]
+      }
+      toArray(rr) {
+        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return rr[Lr] = this.r, rr[Lr + 1] = this.g, rr[Lr + 2] = this.b, rr[Lr + 3] = this.a, this
+      }
+      aN(rr) {
+        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return this.r = rr[Lr], this.g = rr[Lr + 1], this.b = rr[Lr + 2], this.a = rr[Lr + 3], this
+      }
+      equals(rr) {
+        return rr && this.r === rr.r && this.g === rr.g && this.b === rr.b && this.a === rr.a
+      }
+      add(rr) {
+        return new yr(this.r + rr.r, this.g + rr.g, this.b + rr.b, this.a + rr.a)
+      }
+      addToRef(rr, Lr) {
+        return Lr.r = this.r + rr.r, Lr.g = this.g + rr.g, Lr.b = this.b + rr.b, Lr.a = this.a + rr.a, Lr
+      }
+      addInPlace(rr) {
+        return this.r += rr.r, this.g += rr.g, this.b += rr.b, this.a += rr.a, this
+      }
+      addInPlaceFromFloats(rr, Lr, tr, pr) {
+        return this.r += rr, this.g += Lr, this.b += tr, this.a += pr, this
+      }
+      subtract(rr) {
+        return new yr(this.r - rr.r, this.g - rr.g, this.b - rr.b, this.a - rr.a)
+      }
+      subtractToRef(rr, Lr) {
+        return Lr.r = this.r - rr.r, Lr.g = this.g - rr.g, Lr.b = this.b - rr.b, Lr.a = this.a - rr.a, Lr
+      }
+      rSr(rr) {
+        return this.r -= rr.r, this.g -= rr.g, this.b -= rr.b, this.a -= rr.a, this
+      }
+      subtractFromFloats(rr, Lr, tr, pr) {
+        return new yr(this.r - rr, this.g - Lr, this.b - tr, this.a - pr)
+      }
+      subtractFromFloatsToRef(rr, Lr, tr, pr, sr) {
+        return sr.r = this.r - rr, sr.g = this.g - Lr, sr.b = this.b - tr, sr.a = this.a - pr, sr
+      }
+      scale(rr) {
+        return new yr(this.r * rr, this.g * rr, this.b * rr, this.a * rr)
+      }
+      scaleInPlace(rr) {
+        return this.r *= rr, this.g *= rr, this.b *= rr, this.a *= rr, this
+      }
+      scaleToRef(rr, Lr) {
+        return Lr.r = this.r * rr, Lr.g = this.g * rr, Lr.b = this.b * rr, Lr.a = this.a * rr, Lr
+      }
+      scaleAndAddToRef(rr, Lr) {
+        return Lr.r += this.r * rr, Lr.g += this.g * rr, Lr.b += this.b * rr, Lr.a += this.a * rr, Lr
+      }
+      clampToRef() {
+        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          tr = arguments.length > 2 ? arguments[2] : void 0;
+        return tr.r = (0, Kr.Clamp)(this.r, rr, Lr), tr.g = (0, Kr.Clamp)(this.g, rr, Lr), tr.b = (0, Kr.Clamp)(this.b, rr, Lr), tr.a = (0, Kr.Clamp)(this.a, rr, Lr), tr
+      }
+      multiply(rr) {
+        return new yr(this.r * rr.r, this.g * rr.g, this.b * rr.b, this.a * rr.a)
+      }
+      multiplyToRef(rr, Lr) {
+        return Lr.r = this.r * rr.r, Lr.g = this.g * rr.g, Lr.b = this.b * rr.b, Lr.a = this.a * rr.a, Lr
+      }
+      multiplyInPlace(rr) {
+        return this.r *= rr.r, this.g *= rr.g, this.b *= rr.b, this.a *= rr.a, this
+      }
+      multiplyByFloats(rr, Lr, tr, pr) {
+        return new yr(this.r * rr, this.g * Lr, this.b * tr, this.a * pr)
+      }
+      divide(rr) {
+        throw new ReferenceError("Can not divide a color")
+      }
+      divideToRef(rr, Lr) {
+        throw new ReferenceError("Can not divide a color")
+      }
+      divideInPlace(rr) {
+        throw new ReferenceError("Can not divide a color")
+      }
+      minimizeInPlace(rr) {
+        return this.r = Math.min(this.r, rr.r), this.g = Math.min(this.g, rr.g), this.b = Math.min(this.b, rr.b), this.a = Math.min(this.a, rr.a), this
+      }
+      maximizeInPlace(rr) {
+        return this.r = Math.max(this.r, rr.r), this.g = Math.max(this.g, rr.g), this.b = Math.max(this.b, rr.b), this.a = Math.max(this.a, rr.a), this
+      }
+      minimizeInPlaceFromFloats(rr, Lr, tr, pr) {
+        return this.r = Math.min(rr, this.r), this.g = Math.min(Lr, this.g), this.b = Math.min(tr, this.b), this.a = Math.min(pr, this.a), this
+      }
+      maximizeInPlaceFromFloats(rr, Lr, tr, pr) {
+        return this.r = Math.max(rr, this.r), this.g = Math.max(Lr, this.g), this.b = Math.max(tr, this.b), this.a = Math.max(pr, this.a), this
+      }
+      floorToRef(rr) {
+        throw new ReferenceError("Can not floor a color")
+      }
+      floor() {
+        throw new ReferenceError("Can not floor a color")
+      }
+      fractToRef(rr) {
+        throw new ReferenceError("Can not fract a color")
+      }
+      fract() {
+        throw new ReferenceError("Can not fract a color")
+      }
+      ta() {
+        throw new ReferenceError("Can not negate a color")
+      }
+      negateInPlace() {
+        throw new ReferenceError("Can not negate a color")
+      }
+      negateToRef(rr) {
+        throw new ReferenceError("Can not negate a color")
+      }
+      equalsWithEpsilon(rr) {
+        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sr.b;
+        return (0, Kr.WithinEpsilon)(this.r, rr.r, Lr) && (0, Kr.WithinEpsilon)(this.g, rr.g, Lr) && (0, Kr.WithinEpsilon)(this.b, rr.b, Lr) && (0, Kr.WithinEpsilon)(this.a, rr.a, Lr)
+      }
+      FSr(rr, Lr, tr, pr) {
+        return this.r === rr && this.g === Lr && this.b === tr && this.a === pr
+      }
+      toString() {
+        return "{R: " + this.r + " G:" + this.g + " B:" + this.b + " A:" + this.a + "}"
+      }
+      getClassName() {
+        return "Color4"
+      }
+      getHashCode() {
+        let rr = 255 * this.r | 0;
+        return rr = 397 * rr ^ 255 * this.g, rr = 397 * rr ^ 255 * this.b, rr = 397 * rr ^ 255 * this.a, rr
+      }
+      clone() {
+        return (new yr).gJ(this)
+      }
+      gJ(rr) {
+        return this.r = rr.r, this.g = rr.g, this.b = rr.b, this.a = rr.a, this
+      }
+      jtr(rr, Lr, tr, pr) {
+        return this.r = rr, this.g = Lr, this.b = tr, this.a = pr, this
+      }
+      set(rr, Lr, tr, pr) {
+        return this.jtr(rr, Lr, tr, pr)
+      }
+      ILr(rr) {
+        return this.r = this.g = this.b = this.a = rr, this
+      }
+      toHexString() {
+        let rr = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const Lr = Math.round(255 * this.r),
+          tr = Math.round(255 * this.g),
+          pr = Math.round(255 * this.b);
+        if (rr) return "#" + (0, Kr.ToHex)(Lr) + (0, Kr.ToHex)(tr) + (0, Kr.ToHex)(pr);
+        const sr = Math.round(255 * this.a);
+        return "#" + (0, Kr.ToHex)(Lr) + (0, Kr.ToHex)(tr) + (0, Kr.ToHex)(pr) + (0, Kr.ToHex)(sr)
+      }
+      fromHexString(rr) {
+        return "#" !== rr.substring(0, 1) || 9 !== rr.length && 7 !== rr.length || (this.r = parseInt(rr.substring(1, 3), 16) / 255, this.g = parseInt(rr.substring(3, 5), 16) / 255, this.b = parseInt(rr.substring(5, 7), 16) / 255, 9 === rr.length && (this.a = parseInt(rr.substring(7, 9), 16) / 255)), this
+      }
+      toLinearSpace() {
+        let rr = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const Lr = new yr;
+        return this.toLinearSpaceToRef(Lr, rr), Lr
+      }
+      toLinearSpaceToRef(rr) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (rr.r = kr(this.r), rr.g = kr(this.g), rr.b = kr(this.b)) : (rr.r = br(this.r), rr.g = br(this.g), rr.b = br(this.b)), rr.a = this.a, this
+      }
+      toGammaSpace() {
+        let rr = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const Lr = new yr;
+        return this.toGammaSpaceToRef(Lr, rr), Lr
+      }
+      toGammaSpaceToRef(rr) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (rr.r = Rr(this.r), rr.g = Rr(this.g), rr.b = Rr(this.b)) : (rr.r = Sr(this.r), rr.g = Sr(this.g), rr.b = Sr(this.b)), rr.a = this.a, this
+      }
+      static FromHexString(rr) {
+        return "#" !== rr.substring(0, 1) || 9 !== rr.length && 7 !== rr.length ? new yr(0, 0, 0, 0) : new yr(0, 0, 0, 1).fromHexString(rr)
+      }
+      static Lerp(rr, Lr, tr) {
+        return yr.LerpToRef(rr, Lr, tr, new yr)
+      }
+      static LerpToRef(rr, Lr, tr, pr) {
+        return pr.r = rr.r + (Lr.r - rr.r) * tr, pr.g = rr.g + (Lr.g - rr.g) * tr, pr.b = rr.b + (Lr.b - rr.b) * tr, pr.a = rr.a + (Lr.a - rr.a) * tr, pr
+      }
+      static Hermite(rr, Lr, tr, pr, sr) {
+        const Kr = sr * sr,
+          Cr = sr * Kr,
+          br = 2 * Cr - 3 * Kr + 1,
+          kr = -2 * Cr + 3 * Kr,
+          Sr = Cr - 2 * Kr + sr,
+          Rr = Cr - Kr,
+          Nr = rr.r * br + tr.r * kr + Lr.r * Sr + pr.r * Rr,
+          qr = rr.g * br + tr.g * kr + Lr.g * Sr + pr.g * Rr,
+          Br = rr.b * br + tr.b * kr + Lr.b * Sr + pr.b * Rr,
+          ar = rr.a * br + tr.a * kr + Lr.a * Sr + pr.a * Rr;
+        return new yr(Nr, qr, Br, ar)
+      }
+      static Hermite1stDerivative(rr, Lr, tr, pr, sr) {
+        const Kr = new yr;
+        return this.Hermite1stDerivativeToRef(rr, Lr, tr, pr, sr, Kr), Kr
+      }
+      static Hermite1stDerivativeToRef(rr, Lr, tr, pr, sr, Kr) {
+        const Cr = sr * sr;
+        Kr.r = 6 * (Cr - sr) * rr.r + (3 * Cr - 4 * sr + 1) * Lr.r + 6 * (-Cr + sr) * tr.r + (3 * Cr - 2 * sr) * pr.r, Kr.g = 6 * (Cr - sr) * rr.g + (3 * Cr - 4 * sr + 1) * Lr.g + 6 * (-Cr + sr) * tr.g + (3 * Cr - 2 * sr) * pr.g, Kr.b = 6 * (Cr - sr) * rr.b + (3 * Cr - 4 * sr + 1) * Lr.b + 6 * (-Cr + sr) * tr.b + (3 * Cr - 2 * sr) * pr.b, Kr.a = 6 * (Cr - sr) * rr.a + (3 * Cr - 4 * sr + 1) * Lr.a + 6 * (-Cr + sr) * tr.a + (3 * Cr - 2 * sr) * pr.a
+      }
+      static FromColor3(rr) {
+        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new yr(rr.r, rr.g, rr.b, Lr)
+      }
+      static FromArray(rr) {
+        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new yr(rr[Lr], rr[Lr + 1], rr[Lr + 2], rr[Lr + 3])
+      }
+      static FromArrayToRef(rr) {
+        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          tr = arguments.length > 2 ? arguments[2] : void 0;
+        tr.r = rr[Lr], tr.g = rr[Lr + 1], tr.b = rr[Lr + 2], tr.a = rr[Lr + 3]
+      }
+      static FromInts(rr, Lr, tr, pr) {
+        return new yr(rr / 255, Lr / 255, tr / 255, pr / 255)
+      }
+      static CheckColors4(rr, Lr) {
+        if (rr.length === 3 * Lr) {
+          const Lr = [];
+          for (let tr = 0; tr < rr.length; tr += 3) {
+            const pr = tr / 3 * 4;
+            Lr[pr] = rr[tr], Lr[pr + 1] = rr[tr + 1], Lr[pr + 2] = rr[tr + 2], Lr[pr + 3] = 1
+          }
+          return Lr
+        }
+        return rr
+      }
+    }
+    yr._V8PerformanceHack = new yr(.5, .5, .5, .5);
+    class qr {}
+    qr.Color3 = (0, pr.d)(3, Nr.Black), qr.Color4 = (0, pr.d)(3, (() => new yr(0, 0, 0, 0)));
+    let Br = !1;
+
+    function ar() {
+      Br || (Br = !0, Object.defineProperties(Nr.prototype, {
+        dimension: {
+          value: [3]
+        },
+        rank: {
+          value: 1
+        }
+      }), Object.defineProperties(yr.prototype, {
+        dimension: {
+          value: [4]
+        },
+        rank: {
+          value: 1
+        }
+      }), (0, Cr.h)("BABYLON.Color3", Nr), (0, Cr.h)("BABYLON.Color4", yr))
+    }
+  },
+  39287: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => Kr,
+      d: () => pr,
+      f: () => sr
+    });
+    const pr = 1 / 2.2,
+      sr = 2.2;
+    Math.sqrt(5);
+    let Kr = .001
+  },
+  39319: (rr, Lr, tr) => {
+    function pr(rr) {
+      return parseInt(rr.toString().replace(/\W/g, ""))
+    }
+
+    function sr(rr, Lr) {
+      let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1401298e-51;
+      return Math.abs(rr - Lr) <= tr
+    }
+
+    function Kr(rr, Lr, tr) {
+      let pr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1401298e-51;
+      return rr < Lr - pr || rr > tr + pr
+    }
+
+    function Cr(rr, Lr) {
+      return rr === Lr ? rr : Math.random() * (Lr - rr) + rr
+    }
+
+    function br(rr, Lr, tr) {
+      return rr + (Lr - rr) * tr
+    }
+
+    function kr(rr, Lr, tr) {
+      let pr = er(Lr - rr, 360);
+      return pr > 180 && (pr -= 360), rr + pr * yr(tr)
+    }
+
+    function Sr(rr, Lr, tr) {
+      let pr;
+      return pr = rr != Lr ? yr((tr - rr) / (Lr - rr)) : 0, pr
+    }
+
+    function Rr(rr, Lr, tr, pr, sr) {
+      const Kr = sr * sr,
+        Cr = sr * Kr;
+      return rr * (2 * Cr - 3 * Kr + 1) + tr * (-2 * Cr + 3 * Kr) + Lr * (Cr - 2 * Kr + sr) + pr * (Cr - Kr)
+    }
+
+    function Nr(rr, Lr, tr, pr, sr) {
+      const Kr = sr * sr;
+      return 6 * (Kr - sr) * rr + (3 * Kr - 4 * sr + 1) * Lr + 6 * (-Kr + sr) * tr + (3 * Kr - 2 * sr) * pr
+    }
+
+    function yr(rr) {
+      let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return Math.min(tr, Math.max(Lr, rr))
+    }
+
+    function qr(rr) {
+      return rr -= 2 * Math.PI * Math.floor((rr + Math.PI) / (2 * Math.PI))
+    }
+
+    function Br(rr) {
+      const Lr = rr.toString(16);
+      return rr <= 15 ? ("0" + Lr).toUpperCase() : Lr.toUpperCase()
+    }
+
+    function ar(rr) {
+      if (Math.log2) return Math.floor(Math.log2(rr));
+      if (rr < 0) return NaN;
+      if (0 === rr) return -1 / 0;
+      let Lr = 0;
+      if (rr < 1) {
+        for (; rr < 1;) Lr++, rr *= 2;
+        Lr = -Lr
+      } else if (rr > 1)
+        for (; rr > 1;) Lr++, rr = Math.floor(rr / 2);
+      return Lr
+    }
+
+    function er(rr, Lr) {
+      return rr - Math.floor(rr / Lr) * Lr
+    }
+
+    function Zr(rr, Lr, tr) {
+      return (rr - Lr) / (tr - Lr)
+    }
+
+    function vr(rr, Lr, tr) {
+      return rr * (tr - Lr) + Lr
+    }
+
+    function wr(rr, Lr) {
+      let tr = er(Lr - rr, 360);
+      return tr > 180 && (tr -= 360), tr
+    }
+
+    function xr(rr, Lr) {
+      const tr = er(rr, 2 * Lr);
+      return Lr - Math.abs(tr - Lr)
+    }
+
+    function jr(rr, Lr, tr) {
+      let pr = yr(tr);
+      return pr = -2 * pr * pr * pr + 3 * pr * pr, Lr * pr + rr * (1 - pr)
+    }
+
+    function gr(rr, Lr, tr) {
+      let pr;
+      return pr = Math.abs(Lr - rr) <= tr ? Lr : rr + Math.sign(Lr - rr) * tr, pr
+    }
+
+    function cr(rr, Lr, tr) {
+      const pr = wr(rr, Lr);
+      let sr;
+      return sr = -tr < pr && pr < tr ? Lr : gr(rr, Lr = rr + pr, tr), sr
+    }
+
+    function lr(rr, Lr, tr) {
+      return (rr - Lr) / (tr - Lr)
+    }
+
+    function fr(rr, Lr, tr) {
+      return (tr - Lr) * rr + Lr
+    }
+
+    function ur(rr, Lr) {
+      const tr = rr % Lr;
+      return 0 === tr ? Lr : ur(Lr, tr)
+    }
+    tr.r(Lr), tr.d(Lr, {
+      Clamp: () => yr,
+      DeltaAngle: () => wr,
+      Denormalize: () => vr,
+      ExtractAsInt: () => pr,
+      Hermite: () => Rr,
+      Hermite1stDerivative: () => Nr,
+      HighestCommonFactor: () => ur,
+      ILog2: () => ar,
+      InverseLerp: () => Sr,
+      Lerp: () => br,
+      LerpAngle: () => kr,
+      MoveTowards: () => gr,
+      MoveTowardsAngle: () => cr,
+      Normalize: () => Zr,
+      NormalizeRadians: () => qr,
+      OutsideRange: () => Kr,
+      PercentToRange: () => fr,
+      PingPong: () => xr,
+      RandomRange: () => Cr,
+      RangeToPercent: () => lr,
+      Repeat: () => er,
+      SmoothStep: () => jr,
+      ToHex: () => Br,
+      WithinEpsilon: () => sr
+    })
+  },
+  39296: (rr, Lr, tr) => {
+    function pr(rr, Lr) {
+      const tr = [];
+      for (let pr = 0; pr < rr; ++pr) tr.push(Lr());
+      return tr
+    }
+
+    function sr(rr, Lr) {
+      return pr(rr, Lr)
+    }
+    tr.d(Lr, {
+      d: () => pr,
+      e: () => sr,
+      i: () => Cr
+    });
+    const Kr = ["push", "splice", "pop", "shift", "unshift"];
+
+    function Cr(rr, Lr) {
+      const tr = Kr.map((tr => function(rr, Lr, tr) {
+        const pr = rr[Lr];
+        if ("function" !== typeof pr) return null;
+        const sr = function() {
+          const pr = rr.length,
+            Kr = sr.previous.apply(rr, arguments);
+          return tr(Lr, pr), Kr
+        };
+        return pr.next = sr, sr.previous = pr, rr[Lr] = sr, () => {
+          const tr = sr.previous;
+          if (!tr) return;
+          const pr = sr.next;
+          pr ? (tr.next = pr, pr.previous = tr) : (tr.next = void 0, rr[Lr] = tr), sr.next = void 0, sr.previous = void 0
+        }
+      }(rr, tr, Lr)));
+      return () => {
+        for (const rr of tr) rr?.()
       }
     }
   },
-  65983: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      AsyncLoop: () => Be.b,
-      RegisterTools: () => Be.c,
-      Tools: () => Be.f,
-      className: () => Be.g
+  39332: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Kr,
+      h: () => sr
     });
-    var Be = Pe(43104);
-    (0, Be.c)()
-  },
-  39593: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Ee,
-      h: () => fe
-    });
-    const Be = {};
+    const pr = {};
 
-    function fe(ee, Me) {
-      Be[ee] = Me
+    function sr(rr, Lr) {
+      pr[rr] = Lr
     }
 
-    function Ee(ee) {
-      return Be[ee]
+    function Kr(rr) {
+      return pr[rr]
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

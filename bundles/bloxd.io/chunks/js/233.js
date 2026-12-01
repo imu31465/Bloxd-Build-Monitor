@@ -1,55 +1,55 @@
 export const id = 233;
 export const ids = [232, 233];
 export const modules = {
-  35977: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Be
+  35811: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => pr
     });
-    const Be = new Set(["chunkBorders"])
+    const pr = new Set(["chunkBorders"])
   },
-  35973: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      ALL_DEV_TOOLS: () => Ne,
-      coreDevTools: () => ge,
-      devTools: () => Fe
+  35808: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      ALL_DEV_TOOLS: () => Cr,
+      coreDevTools: () => Sr,
+      devTools: () => kr
     });
-    var Be = Pe(696),
-      fe = Pe(1471),
-      Ee = Pe(35977);
-    const Ne = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
-    async function Qe() {
+    var pr = tr(693),
+      sr = tr(1437),
+      Kr = tr(35811);
+    const Cr = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
+    async function br() {
       const {
-        noaDevTools: ee
-      } = await Pe.e(283).then((() => Pe(43867)));
-      return ee
+        noaDevTools: rr
+      } = await tr.e(284).then((() => tr(43656)));
+      return rr
     }
-    const Fe = new class {
+    const kr = new class {
         constructor() {
-          this.loadHost = Qe, this.tools = Ne
+          this.loadHost = br, this.tools = Cr
         }
-        setHost(ee) {
-          this.tools = null === ee ? Ne : ee.tools, this.loadHost = null === ee ? Qe : async () => ee
+        setHost(rr) {
+          this.tools = null === rr ? Cr : rr.tools, this.loadHost = null === rr ? br : async () => rr
         }
-        supports(ee) {
-          return this.tools.has(ee)
+        supports(rr) {
+          return this.tools.has(rr)
         }
-        async downloadScene(ee, Me) {
-          const Pe = await this.loadHost();
-          await Pe.downloadScene(ee, Me)
+        async downloadScene(rr, Lr) {
+          const tr = await this.loadHost();
+          await tr.downloadScene(rr, Lr)
         }
-        async setAmbientLightIntensity(ee) {
-          const Me = await this.loadHost();
-          await Me.setAmbientLightIntensity(ee)
+        async setAmbientLightIntensity(rr) {
+          const Lr = await this.loadHost();
+          await Lr.setAmbientLightIntensity(rr)
         }
-        async capturePhoto(ee, Me, Pe) {
-          return (await this.loadHost()).capturePhoto(ee, Me, Pe)
+        async capturePhoto(rr, Lr, tr) {
+          return (await this.loadHost()).capturePhoto(rr, Lr, tr)
         }
         async snapshotNextFrame() {
           return (await this.loadHost()).snapshotNextFrame()
         }
       },
-      ge = {
-        tools: Ee.e,
+      Sr = {
+        tools: Kr.b,
         downloadScene: async () => {
           throw new Error("This client can't download the scene")
         },
@@ -63,10 +63,10 @@ export const modules = {
           throw new Error("No game is drawing yet")
         }
       };
-    Be.E && Fe.setHost(ge), (0, fe.S)((() => {
-      Fe.setHost(ge)
+    pr.E && kr.setHost(Sr), (0, sr.M)((() => {
+      kr.setHost(Sr)
     }))
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

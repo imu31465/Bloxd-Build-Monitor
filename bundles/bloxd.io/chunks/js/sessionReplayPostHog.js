@@ -1,175 +1,175 @@
 export const id = 65;
 export const ids = [65];
 export const modules = {
-  42547: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      ReplayPostHog: () => fP
+  42323: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      ReplayPostHog: () => st
     });
-    var Be = Pe(4850),
-      fe = Pe(42556),
-      Ee = Pe(42537);
-    class Ne {
-      constructor(ee) {
-        this.replay = ee, this.unsent = []
+    var pr = tr(4959),
+      sr = tr(42332),
+      Kr = tr(42314);
+    class Cr {
+      constructor(rr) {
+        this.replay = rr, this.unsent = []
       }
-      add(ee, Me) {
+      add(rr, Lr) {
         this.unsent.push({
-          tag: ee,
-          payload: Me
+          tag: rr,
+          payload: Lr
         }), this.send()
       }
       send() {
         for (; this.unsent.length > 0 && this.replay.addReplayMarker(this.unsent[0].tag, this.unsent[0].payload, !0);) this.unsent.shift()
       }
     }
-    const Qe = new Set(["partycode", "lobby", "vm", "invite", "invitecode", "code", "token", "access_token", "id_token", "refresh_token", "auth", "key", "state", "ticket", "jointicket", "secret", "password", "sig", "signature"]),
-      Fe = new Set(["gclid", "gclsrc", "dclid", "gbraid", "wbraid", "fbclid", "msclkid", "twclid", "li_fat_id", "igshid", "ttclid", "rdt_cid", "epik", "qclid", "sccid", "oppref", "bfcid", "irclid", "_kx", "_gl", "yclid", "srsltid", "mc_eid", "s_kwcid", "ef_id", "_hsenc", "mkt_tok"]),
-      ge = "redacted",
-      Ue = /([?&#])([^=&#?\s"']+)=([^&#?\s"'<>\\]*)/g,
-      Ke = /(\/play\/[^/?#\s"'<>\\]+\/)[^/?#\s"'<>\\]+/gi,
-      ke = /\/play\//i,
-      ie = /lobby|party/i;
+    const br = new Set(["partycode", "lobby", "vm", "invite", "invitecode", "code", "token", "access_token", "id_token", "refresh_token", "auth", "key", "state", "ticket", "jointicket", "secret", "password", "sig", "signature"]),
+      kr = new Set(["gclid", "gclsrc", "dclid", "gbraid", "wbraid", "fbclid", "msclkid", "twclid", "li_fat_id", "igshid", "ttclid", "rdt_cid", "epik", "qclid", "sccid", "oppref", "bfcid", "irclid", "_kx", "_gl", "yclid", "srsltid", "mc_eid", "s_kwcid", "ef_id", "_hsenc", "mkt_tok"]),
+      Sr = "redacted",
+      Rr = /([?&#])([^=&#?\s"']+)=([^&#?\s"'<>\\]*)/g,
+      Nr = /(\/play\/[^/?#\s"'<>\\]+\/)[^/?#\s"'<>\\]+/gi,
+      yr = /\/play\//i,
+      qr = /lobby|party/i;
 
-    function de(ee) {
+    function Br(rr) {
       try {
-        return decodeURIComponent(ee)
+        return decodeURIComponent(rr)
       } catch {
         return null
       }
     }
 
-    function me(ee) {
-      const Me = ee.includes("%") ? de(ee) : null;
-      if (null === Me || Me === ee) return ee;
-      let Pe = Oe(`?${Me}`).slice(1);
-      return Pe === Me && (Pe = me(Me)), Pe === Me ? ee : encodeURIComponent(Pe)
+    function ar(rr) {
+      const Lr = rr.includes("%") ? Br(rr) : null;
+      if (null === Lr || Lr === rr) return rr;
+      let tr = er(`?${Lr}`).slice(1);
+      return tr === Lr && (tr = ar(Lr)), tr === Lr ? rr : encodeURIComponent(tr)
     }
 
-    function Oe(ee) {
-      return ee.includes("=") || ke.test(ee) ? ee.replace(Ue, ((ee, Me, Pe, Be) => {
-        var fe;
-        const Ee = (null !== (fe = de(Pe)) && void 0 !== fe ? fe : Pe).toLowerCase();
-        if (Qe.has(Ee)) return `${Me}${Pe}=${ge}`;
-        if (Fe.has(Ee) && "" !== Be) return `${Me}${Pe}=<masked>`;
-        const Ne = me(Be);
-        return Ne === Be ? ee : `${Me}${Pe}=${Ne}`
-      })).replace(Ke, `$1${ge}`) : ee
+    function er(rr) {
+      return rr.includes("=") || yr.test(rr) ? rr.replace(Rr, ((rr, Lr, tr, pr) => {
+        var sr;
+        const Kr = (null !== (sr = Br(tr)) && void 0 !== sr ? sr : tr).toLowerCase();
+        if (br.has(Kr)) return `${Lr}${tr}=${Sr}`;
+        if (kr.has(Kr) && "" !== pr) return `${Lr}${tr}=<masked>`;
+        const Cr = ar(pr);
+        return Cr === pr ? rr : `${Lr}${tr}=${Cr}`
+      })).replace(Nr, `$1${Sr}`) : rr
     }
-    const Re = new Set(["href", "src", "srcset", "action", "formaction", "poster", "xlink:href"]);
+    const Zr = new Set(["href", "src", "srcset", "action", "formaction", "poster", "xlink:href"]);
 
-    function ue(ee, Me) {
-      return Re.has(ee.toLowerCase()) ? Oe(Me) : Me
-    }
-
-    function Ze(ee) {
-      return ie.test(ee) ? ge : Oe(ee)
+    function vr(rr, Lr) {
+      return Zr.has(rr.toLowerCase()) ? er(Lr) : Lr
     }
 
-    function Se(ee) {
-      if (ee)
-        for (const [Me, Pe] of Object.entries(ee)) "string" === typeof Pe && (ee[Me] = Oe(Pe))
+    function wr(rr) {
+      return qr.test(rr) ? Sr : er(rr)
     }
 
-    function re(ee) {
-      var Me;
-      Array.isArray(ee.payload) && (ee.payload = (Me = ee.payload).some((ee => "string" === typeof ee && ie.test(ee))) ? [JSON.stringify(ge)] : Me.map((ee => "string" === typeof ee ? Oe(ee) : ee))), Array.isArray(ee.trace) && (ee.trace = ee.trace.map((ee => "string" === typeof ee ? Oe(ee) : ee)))
+    function xr(rr) {
+      if (rr)
+        for (const [Lr, tr] of Object.entries(rr)) "string" === typeof tr && (rr[Lr] = er(tr))
     }
 
-    function Ie(ee) {
-      if (null === ee) return null;
-      const Me = ee.properties.$snapshot_data;
-      return Se(ee.properties), Se(ee.properties.$set), Se(ee.properties.$set_once), Se(ee.$set), Se(ee.$set_once),
-        function(ee) {
-          if (Array.isArray(ee))
-            for (const Me of ee) {
-              const ee = null === Me || void 0 === Me ? void 0 : Me.data;
-              if (!ee || "object" !== typeof ee) continue;
-              "string" === typeof ee.href && (ee.href = Oe(ee.href));
-              const Pe = ee.payload;
-              Pe && "object" === typeof Pe && (Me.type === Be.b.Plugin && "string" === typeof ee.plugin && ee.plugin.includes("console") ? re(Pe) : Se(Pe))
+    function jr(rr) {
+      var Lr;
+      Array.isArray(rr.payload) && (rr.payload = (Lr = rr.payload).some((rr => "string" === typeof rr && qr.test(rr))) ? [JSON.stringify(Sr)] : Lr.map((rr => "string" === typeof rr ? er(rr) : rr))), Array.isArray(rr.trace) && (rr.trace = rr.trace.map((rr => "string" === typeof rr ? er(rr) : rr)))
+    }
+
+    function gr(rr) {
+      if (null === rr) return null;
+      const Lr = rr.properties.$snapshot_data;
+      return xr(rr.properties), xr(rr.properties.$set), xr(rr.properties.$set_once), xr(rr.$set), xr(rr.$set_once),
+        function(rr) {
+          if (Array.isArray(rr))
+            for (const Lr of rr) {
+              const rr = null === Lr || void 0 === Lr ? void 0 : Lr.data;
+              if (!rr || "object" !== typeof rr) continue;
+              "string" === typeof rr.href && (rr.href = er(rr.href));
+              const tr = rr.payload;
+              tr && "object" === typeof tr && (Lr.type === pr.d.Plugin && "string" === typeof rr.plugin && rr.plugin.includes("console") ? jr(tr) : xr(tr))
             }
-        }(Me), ee
+        }(Lr), rr
     }
-    const De = new Set(["class", "id", "rel", "type", "role", "tabindex", "width", "height", "dir", "lang", "disabled", "hidden", "checked", "selected", "readonly", "draggable", "media", "charset", "crossorigin", "aria-hidden", "aria-expanded", "aria-selected", "aria-pressed", "aria-checked", "aria-disabled", "xmlns", "viewbox", "d", "fill", "stroke", "stroke-width", "transform", "x", "y", "cx", "cy", "r", "points", "x1", "y1", "x2", "y2", "rx", "ry", "opacity", "fill-rule", "clip-rule", "stroke-linecap", "stroke-linejoin", "preserveaspectratio", "xmlns:xlink", "colspan", "rowspan"]),
-      be = new Set(["_csstext", "rr_width", "rr_height", "rr_left", "rr_top", "rr_position", "rr_transform", "rr_display", "rr_scrollleft", "rr_scrolltop", "rr_mediastate", "rr_open_mode"]),
-      ve = new Set(["data-pad-key", "data-pad-repeat"]),
-      ne = new Set(["href", "src", "srcset", "xlink:href"]),
-      Ae = new Set(["title", "$title", "message", "detail", "game_display_name"]),
-      ae = "img, picture, video";
+    const cr = new Set(["class", "id", "rel", "type", "role", "tabindex", "width", "height", "dir", "lang", "disabled", "hidden", "checked", "selected", "readonly", "draggable", "media", "charset", "crossorigin", "aria-hidden", "aria-expanded", "aria-selected", "aria-pressed", "aria-checked", "aria-disabled", "xmlns", "viewbox", "d", "fill", "stroke", "stroke-width", "transform", "x", "y", "cx", "cy", "r", "points", "x1", "y1", "x2", "y2", "rx", "ry", "opacity", "fill-rule", "clip-rule", "stroke-linecap", "stroke-linejoin", "preserveaspectratio", "xmlns:xlink", "colspan", "rowspan"]),
+      lr = new Set(["_csstext", "rr_width", "rr_height", "rr_left", "rr_top", "rr_position", "rr_transform", "rr_display", "rr_scrollleft", "rr_scrolltop", "rr_mediastate", "rr_open_mode"]),
+      fr = new Set(["data-pad-key", "data-pad-repeat"]),
+      ur = new Set(["href", "src", "srcset", "xlink:href"]),
+      Hr = new Set(["title", "$title", "message", "detail", "game_display_name"]),
+      Er = "img, picture, video";
 
-    function oe(ee, Me, Pe) {
-      const Be = ee.toLowerCase();
-      return "style" === Be ? Me.replace(/url\((?:"[^"]*"|'[^']*'|[^)]*)\)/gi, "none") : ne.has(Be) && "A" !== Pe.tagName ? ue(ee, Me) : De.has(Be) || be.has(Be) || Be.startsWith("data-pad-") && !ve.has(Be) ? Me : Me.replace(/\S/g, "*")
+    function Yr(rr, Lr, tr) {
+      const pr = rr.toLowerCase();
+      return "style" === pr ? Lr.replace(/url\((?:"[^"]*"|'[^']*'|[^)]*)\)/gi, "none") : ur.has(pr) && "A" !== tr.tagName ? vr(rr, Lr) : cr.has(pr) || lr.has(pr) || pr.startsWith("data-pad-") && !fr.has(pr) ? Lr : Lr.replace(/\S/g, "*")
     }
 
-    function we(ee) {
-      if (!/^(https?:\/\/|\/)/i.test(ee)) return ee;
-      let Me;
+    function Fr(rr) {
+      if (!/^(https?:\/\/|\/)/i.test(rr)) return rr;
+      let Lr;
       try {
-        Me = new URL(ee, "https://bloxd.invalid")
+        Lr = new URL(rr, "https://bloxd.invalid")
       } catch {
-        return ee
+        return rr
       }
-      const [Pe = "", ...Be] = Me.pathname.split("/").slice(1), fe = `/${Pe}${Be.some((ee=>""!==ee))?"/*":""}`;
-      return ee.startsWith("/") ? fe : `${Me.origin}${fe}`
+      const [tr = "", ...pr] = Lr.pathname.split("/").slice(1), sr = `/${tr}${pr.some((rr=>""!==rr))?"/*":""}`;
+      return rr.startsWith("/") ? sr : `${Lr.origin}${sr}`
     }
 
-    function Je(ee) {
-      if (ee)
-        for (const [Me, Pe] of Object.entries(ee)) Ae.has(Me) ? delete ee[Me] : "string" === typeof Pe && (ee[Me] = we(Pe))
+    function ir(rr) {
+      if (rr)
+        for (const [Lr, tr] of Object.entries(rr)) Hr.has(Lr) ? delete rr[Lr] : "string" === typeof tr && (rr[Lr] = Fr(tr))
     }
 
-    function Xe(ee) {
-      ! function(ee) {
-        if (Array.isArray(ee))
-          for (const Me of ee) {
-            const ee = null === Me || void 0 === Me ? void 0 : Me.data;
-            ee && "object" === typeof ee && ("string" === typeof ee.href && (ee.href = we(ee.href)), ee.payload && "object" === typeof ee.payload && Je(ee.payload))
+    function nr(rr) {
+      ! function(rr) {
+        if (Array.isArray(rr))
+          for (const Lr of rr) {
+            const rr = null === Lr || void 0 === Lr ? void 0 : Lr.data;
+            rr && "object" === typeof rr && ("string" === typeof rr.href && (rr.href = Fr(rr.href)), rr.payload && "object" === typeof rr.payload && ir(rr.payload))
           }
-      }(ee.properties.$snapshot_data), Je(ee.properties), "$screen" === ee.event && String(ee.properties.$screen_name).startsWith("custom: ") && (ee.properties.$screen_name = `custom: ${String(ee.properties.game_analytics_id)}`), Je(ee.properties.$set), Je(ee.properties.$set_once), Je(ee.$set), Je(ee.$set_once)
+      }(rr.properties.$snapshot_data), ir(rr.properties), "$screen" === rr.event && String(rr.properties.$screen_name).startsWith("custom: ") && (rr.properties.$screen_name = `custom: ${String(rr.properties.game_analytics_id)}`), ir(rr.properties.$set), ir(rr.properties.$set_once), ir(rr.$set), ir(rr.$set_once)
     }
-    const le = Be.g.map((ee => `.${ee}`)).join(", "),
-      Ge = ["iframe", "script", 'link:not([rel~="stylesheet"])', ".AdBannerContainer > [id]", "#GenericVideoInner", "ins.adsbygoogle", '[id^="google_ads_"]'],
-      Ve = [".PadKeyboardPreviewText", ".PadKeyboardPhraseRow"].join(", ");
+    const Dr = pr.f.map((rr => `.${rr}`)).join(", "),
+      Tr = ["iframe", "script", 'link:not([rel~="stylesheet"])', ".AdBannerContainer > [id]", "#GenericVideoInner", "ins.adsbygoogle", '[id^="google_ads_"]'],
+      Jr = [".PadKeyboardPreviewText", ".PadKeyboardPhraseRow"].join(", ");
 
-    function ye(ee, Me) {
-      return null !== Me && void 0 !== Me && Me.closest(le) ? ee : ee.replace(/\S/g, "*")
+    function Wr(rr, Lr) {
+      return null !== Lr && void 0 !== Lr && Lr.closest(Dr) ? rr : rr.replace(/\S/g, "*")
     }
 
-    function Le(ee) {
-      const Me = function(ee) {
-        return ee.anonymised ? {
+    function Pr(rr) {
+      const Lr = function(rr) {
+        return rr.anonymised ? {
           enable_recording_console_log: !1,
           session_recording: {
-            blockSelector: [...Ge, ae].join(", "),
+            blockSelector: [...Tr, Er].join(", "),
             maskTextSelector: "*",
-            maskTextFn: ee.showsChat ? ye : null,
-            maskAttributeFn: oe
+            maskTextFn: rr.showsChat ? Wr : null,
+            maskAttributeFn: Yr
           }
         } : {
           enable_recording_console_log: !0,
           session_recording: {
-            blockSelector: [...Ge, (Me = ee.ownOrigins, `img[src^="http"]${Me.map((ee=>`:not([src^="${ee}/"])`)).join("")}`)].join(", "),
-            maskTextSelector: ee.showsChat ? Ve : `${Ve}, ${le}`,
-            maskAttributeFn: ue
+            blockSelector: [...Tr, (Lr = rr.ownOrigins, `img[src^="http"]${Lr.map((rr=>`:not([src^="${rr}/"])`)).join("")}`)].join(", "),
+            maskTextSelector: rr.showsChat ? Jr : `${Jr}, ${Dr}`,
+            maskAttributeFn: vr
           }
         };
-        var Me
-      }(ee);
+        var Lr
+      }(rr);
       return {
-        api_host: ee.apiHost,
+        api_host: rr.apiHost,
         persistence: "memory",
         bootstrap: {
-          distinctID: ee.recordingId,
+          distinctID: rr.recordingId,
           isIdentifiedID: !1,
-          sessionID: ee.recordingId
+          sessionID: rr.recordingId
         },
         person_profiles: "always",
         mask_personal_data_properties: !0,
-        custom_personal_data_properties: [...Fe],
+        custom_personal_data_properties: [...kr],
         session_idle_timeout_seconds: 36e3,
         disable_external_dependency_loading: !0,
-        opt_out_useragent_filter: ee.allowAutomatedBrowsers,
+        opt_out_useragent_filter: rr.allowAutomatedBrowsers,
         capture_pageview: !0,
         capture_pageleave: !0,
         autocapture: !1,
@@ -184,25 +184,25 @@ export const modules = {
         disable_web_experiments: !0,
         advanced_disable_feature_flags: !0,
         advanced_disable_flags: !0,
-        enable_recording_console_log: Me.enable_recording_console_log,
-        before_send: Me => {
-          const Pe = Ie(Me);
-          return null === Pe || (ee.anonymised && Xe(Pe), "$snapshot" === Pe.event ? function(ee, Me) {
+        enable_recording_console_log: Lr.enable_recording_console_log,
+        before_send: Lr => {
+          const tr = gr(Lr);
+          return null === tr || (rr.anonymised && nr(tr), "$snapshot" === tr.event ? function(rr, Lr) {
             const {
-              $snapshot_data: Pe,
-              $window_id: Be
-            } = ee.properties;
+              $snapshot_data: tr,
+              $window_id: pr
+            } = rr.properties;
             try {
-              Me({
-                windowId: Be,
-                events: Pe
+              Lr({
+                windowId: pr,
+                events: tr
               })
-            } catch (fe) {
-              console.error("Session replay couldn't take a page recording batch.", fe)
+            } catch (sr) {
+              console.error("Session replay couldn't take a page recording batch.", sr)
             }
-          }(Pe, ee.onDomBatch) : ee.onTimelineEvent(Pe)), null
+          }(tr, rr.onDomBatch) : rr.onTimelineEvent(tr)), null
         },
-        disable_session_recording: !ee.recordDom,
+        disable_session_recording: !rr.recordDom,
         session_recording: {
           captureCanvas: {
             recordCanvas: !1
@@ -218,167 +218,167 @@ export const modules = {
           full_snapshot_interval_millis: 9e5,
           session_idle_threshold_ms: 18e5,
           sampleRate: 1,
-          ...Me.session_recording
+          ...Lr.session_recording
         }
       }
     }
 
-    function Ce() {
+    function or() {
       return window.__PosthogExtensions__
     }
-    var We = Pe(669),
-      Ye = Pe(151);
+    var Or = tr(677),
+      Ar = tr(144);
 
-    function Te() {
-      var ee;
-      const Me = navigator,
-        Pe = new Date;
+    function dr() {
+      var rr;
+      const Lr = navigator,
+        tr = new Date;
       return {
-        local_hour: Pe.getHours(),
-        local_weekday: Pe.getDay(),
-        ...Me.hardwareConcurrency ? {
-          cpu_cores: Me.hardwareConcurrency
+        local_hour: tr.getHours(),
+        local_weekday: tr.getDay(),
+        ...Lr.hardwareConcurrency ? {
+          cpu_cores: Lr.hardwareConcurrency
         } : {},
-        ...Me.deviceMemory ? {
-          device_memory_gb: Me.deviceMemory
+        ...Lr.deviceMemory ? {
+          device_memory_gb: Lr.deviceMemory
         } : {},
-        ...null !== (ee = Me.connection) && void 0 !== ee && ee.effectiveType ? {
-          network_type: Me.connection.effectiveType
+        ...null !== (rr = Lr.connection) && void 0 !== rr && rr.effectiveType ? {
+          network_type: Lr.connection.effectiveType
         } : {}
       }
     }
 
-    function xe(ee) {
-      var Me;
-      const Pe = ee.tags;
+    function Ir(rr) {
+      var Lr;
+      const tr = rr.tags;
       return {
-        panel_entry_reason: null !== (Me = Pe.recording_reason) && void 0 !== Me ? Me : "unknown",
+        panel_entry_reason: null !== (Lr = tr.recording_reason) && void 0 !== Lr ? Lr : "unknown",
         panel_entry_date: (new Date).toISOString().slice(0, 10),
-        ...void 0 === Pe.sample_rate ? {} : {
-          panel_entry_sample_rate: Pe.sample_rate
+        ...void 0 === tr.sample_rate ? {} : {
+          panel_entry_sample_rate: tr.sample_rate
         }
       }
     }
 
-    function He(ee, Me) {
+    function Xr(rr, Lr) {
       return {
-        recording_id: ee.recordingId,
-        recording_scopes: ee.scopes.join(","),
-        dom_recorded: Me
+        recording_id: rr.recordingId,
+        recording_scopes: rr.scopes.join(","),
+        dom_recorded: Lr
       }
     }
 
-    function qe(ee, Me) {
-      const Pe = {};
-      for (const [Be, fe] of Object.entries(Me)) Pe[`${ee}${Be}`] = fe;
-      return Pe
+    function Mr(rr, Lr) {
+      const tr = {};
+      for (const [pr, sr] of Object.entries(Lr)) tr[`${rr}${pr}`] = sr;
+      return tr
     }
-    var ze = Pe(712),
-      pe = Pe(5744);
-    class ce {
-      constructor(ee) {
-        this.options = ee, this.buckets = new Map, this.lastEvictionMs = -1 / 0
+    var hr = tr(713),
+      mr = tr(5910);
+    class Gr {
+      constructor(rr) {
+        this.options = rr, this.buckets = new Map, this.lastEvictionMs = -1 / 0
       }
-      allow(ee, Me) {
-        this.evictExpired(ee, Me);
-        let Pe = this.buckets.get(ee);
-        var Be, fe;
-        (void 0 === Pe || Me - Pe.startMs >= this.options.windowMs) && (Pe = {
-          startMs: Me,
+      allow(rr, Lr) {
+        this.evictExpired(rr, Lr);
+        let tr = this.buckets.get(rr);
+        var pr, sr;
+        (void 0 === tr || Lr - tr.startMs >= this.options.windowMs) && (tr = {
+          startMs: Lr,
           count: 0,
-          suppressed: null !== (Be = null === (fe = Pe) || void 0 === fe ? void 0 : fe.suppressed) && void 0 !== Be ? Be : 0
-        }, this.buckets.set(ee, Pe));
-        if (Pe.count >= this.options.maxPerWindow) return Pe.suppressed++, null;
-        Pe.count++;
-        const Ee = Pe.suppressed;
-        return Pe.suppressed = 0, Ee
+          suppressed: null !== (pr = null === (sr = tr) || void 0 === sr ? void 0 : sr.suppressed) && void 0 !== pr ? pr : 0
+        }, this.buckets.set(rr, tr));
+        if (tr.count >= this.options.maxPerWindow) return tr.suppressed++, null;
+        tr.count++;
+        const Kr = tr.suppressed;
+        return tr.suppressed = 0, Kr
       }
-      evictExpired(ee, Me) {
-        if (!(Me - this.lastEvictionMs < this.options.windowMs)) {
-          this.lastEvictionMs = Me;
-          for (const [Pe, Be] of this.buckets) {
-            const fe = (Me - Be.startMs) / this.options.windowMs;
-            Pe !== ee && fe >= (0 === Be.suppressed ? 1 : 10) && this.buckets.delete(Pe)
+      evictExpired(rr, Lr) {
+        if (!(Lr - this.lastEvictionMs < this.options.windowMs)) {
+          this.lastEvictionMs = Lr;
+          for (const [tr, pr] of this.buckets) {
+            const sr = (Lr - pr.startMs) / this.options.windowMs;
+            tr !== rr && sr >= (0 === pr.suppressed ? 1 : 10) && this.buckets.delete(tr)
           }
         }
       }
     }
 
-    function je(ee, Me, Pe) {
-      const Be = new URL(ee);
-      return Be.pathname = `${Be.pathname.replace(/\/+$/,"")}/replay/${encodeURIComponent(Me)}`, Be.searchParams.set("timestamp", String(Math.round(Pe - 5e3))), Be.toString()
+    function Qr(rr, Lr, tr) {
+      const pr = new URL(rr);
+      return pr.pathname = `${pr.pathname.replace(/\/+$/,"")}/replay/${encodeURIComponent(Lr)}`, pr.searchParams.set("timestamp", String(Math.round(tr - 5e3))), pr.toString()
     }
-    class se {
-      constructor(ee) {
-        this.options = ee, this.throttle = new ce({
+    class Vr {
+      constructor(rr) {
+        this.options = rr, this.throttle = new Gr({
           maxPerWindow: 3,
           windowMs: 6e4
         })
       }
-      annotate(ee, Me) {
-        const Pe = Date.now(),
-          Be = this.throttle.allow("logged", Pe);
-        var fe;
-        null !== Be && this.options.captureError(ee.message || ee.name, {
-          error_name: ee.name || null,
-          error_fingerprint: null !== (fe = Me.fingerprint) && void 0 !== fe ? fe : null,
-          suppressed_since_last: Be
+      annotate(rr, Lr) {
+        const tr = Date.now(),
+          pr = this.throttle.allow("logged", tr);
+        var sr;
+        null !== pr && this.options.captureError(rr.message || rr.name, {
+          error_name: rr.name || null,
+          error_fingerprint: null !== (sr = Lr.fingerprint) && void 0 !== sr ? sr : null,
+          suppressed_since_last: pr
         });
         return {
           replay_recording_id: this.options.recordingId,
           ...this.options.domRecorded ? {
-            replay_url: je(this.options.dashboardHost, this.options.getSessionId(), Pe)
+            replay_url: Qr(this.options.dashboardHost, this.options.getSessionId(), tr)
           } : {}
         }
       }
     }
 
-    function he(ee) {
-      return ee < 50 ? "<50" : ee < 100 ? "50-100" : ee < 200 ? "100-200" : ee < 400 ? "200-400" : "400+"
+    function zr(rr) {
+      return rr < 50 ? "<50" : rr < 100 ? "50-100" : rr < 200 ? "100-200" : rr < 400 ? "200-400" : "400+"
     }
-    class te {
+    class Ur {
       constructor() {
         this.gamesJoined = [], this.flags = new Set, this.firstGame = null, this.fpsTags = null, this.maxHitchMs = 0, this.pingSumMs = 0, this.pingSamples = 0, this.maxPingMs = 0, this.unboundKeyPresses = new Map
       }
-      gameJoined(ee, Me) {
-        this.gamesJoined.includes(ee) || this.gamesJoined.push(ee), null === this.firstGame && (this.firstGame = {
-          joinedAtMs: Me,
+      gameJoined(rr, Lr) {
+        this.gamesJoined.includes(rr) || this.gamesJoined.push(rr), null === this.firstGame && (this.firstGame = {
+          joinedAtMs: Lr,
           leftAtMs: null
         })
       }
-      gameLeft(ee) {
-        null !== this.firstGame && null === this.firstGame.leftAtMs && (this.firstGame.leftAtMs = ee)
+      gameLeft(rr) {
+        null !== this.firstGame && null === this.firstGame.leftAtMs && (this.firstGame.leftAtMs = rr)
       }
-      setFlag(ee) {
-        return !this.flags.has(ee) && (this.flags.add(ee), !0)
+      setFlag(rr) {
+        return !this.flags.has(rr) && (this.flags.add(rr), !0)
       }
-      setFpsTags(ee) {
-        this.fpsTags = ee
+      setFpsTags(rr) {
+        this.fpsTags = rr
       }
-      addHitch(ee) {
-        return !(ee <= this.maxHitchMs) && (this.maxHitchMs = ee, !0)
+      addHitch(rr) {
+        return !(rr <= this.maxHitchMs) && (this.maxHitchMs = rr, !0)
       }
-      addPingSample(ee) {
-        const Me = this.pingTags();
-        this.pingSumMs += ee, this.pingSamples++, this.maxPingMs = Math.max(this.maxPingMs, ee);
-        const Pe = this.pingTags();
-        return (null === Me || void 0 === Me ? void 0 : Me.ping_avg_bucket) !== (null === Pe || void 0 === Pe ? void 0 : Pe.ping_avg_bucket) || (null === Me || void 0 === Me ? void 0 : Me.ping_max_bucket) !== (null === Pe || void 0 === Pe ? void 0 : Pe.ping_max_bucket)
+      addPingSample(rr) {
+        const Lr = this.pingTags();
+        this.pingSumMs += rr, this.pingSamples++, this.maxPingMs = Math.max(this.maxPingMs, rr);
+        const tr = this.pingTags();
+        return (null === Lr || void 0 === Lr ? void 0 : Lr.ping_avg_bucket) !== (null === tr || void 0 === tr ? void 0 : tr.ping_avg_bucket) || (null === Lr || void 0 === Lr ? void 0 : Lr.ping_max_bucket) !== (null === tr || void 0 === tr ? void 0 : tr.ping_max_bucket)
       }
-      addUnboundKeyPresses(ee) {
-        for (const [Pe, Be] of ee) {
-          var Me;
-          this.unboundKeyPresses.set(Pe, (null !== (Me = this.unboundKeyPresses.get(Pe)) && void 0 !== Me ? Me : 0) + Be)
+      addUnboundKeyPresses(rr) {
+        for (const [tr, pr] of rr) {
+          var Lr;
+          this.unboundKeyPresses.set(tr, (null !== (Lr = this.unboundKeyPresses.get(tr)) && void 0 !== Lr ? Lr : 0) + pr)
         }
       }
       toProperties() {
-        var ee;
-        let Me = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        var rr;
+        let Lr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
         return {
           ...{
-            first_game: null !== (ee = this.gamesJoined[0]) && void 0 !== ee ? ee : "",
+            first_game: null !== (rr = this.gamesJoined[0]) && void 0 !== rr ? rr : "",
             games_joined: this.gamesJoined.join(","),
             games_joined_count: this.gamesJoined.length,
-            quick_quit: this.isQuickQuit(Me),
+            quick_quit: this.isQuickQuit(Lr),
             had_error: this.flags.has("had_error"),
             disconnected: this.flags.has("disconnected"),
             purchase_intent: this.flags.has("purchase_intent"),
@@ -391,148 +391,148 @@ export const modules = {
         }
       }
       unboundKeyTags() {
-        let ee = 0,
-          Me = "",
-          Pe = 0;
-        for (const [Be, fe] of this.unboundKeyPresses) ee += fe, (fe > Pe || fe === Pe && Be < Me) && (Me = Be, Pe = fe);
+        let rr = 0,
+          Lr = "",
+          tr = 0;
+        for (const [pr, sr] of this.unboundKeyPresses) rr += sr, (sr > tr || sr === tr && pr < Lr) && (Lr = pr, tr = sr);
         return {
-          unbound_key_presses: ee,
-          top_unbound_key: Me
+          unbound_key_presses: rr,
+          top_unbound_key: Lr
         }
       }
       pingTags() {
         return 0 === this.pingSamples ? null : {
-          ping_avg_bucket: he(this.pingSumMs / this.pingSamples),
-          ping_max_bucket: he(this.maxPingMs)
+          ping_avg_bucket: zr(this.pingSumMs / this.pingSamples),
+          ping_max_bucket: zr(this.maxPingMs)
         }
       }
-      isQuickQuit(ee) {
-        var Me;
+      isQuickQuit(rr) {
+        var Lr;
         if (null === this.firstGame) return !1;
-        const Pe = null !== (Me = this.firstGame.leftAtMs) && void 0 !== Me ? Me : ee;
-        return null !== Pe && Pe - this.firstGame.joinedAtMs < Be.p
+        const tr = null !== (Lr = this.firstGame.leftAtMs) && void 0 !== Lr ? Lr : rr;
+        return null !== tr && tr - this.firstGame.joinedAtMs < pr.q
       }
     }
-    var eM = Pe(1394),
-      MM = Pe(1218),
-      PM = Pe(349),
-      BM = Pe(1223),
-      fM = Pe(1211),
-      EM = Pe(4020),
-      NM = Pe(24),
-      QM = Pe(2269),
-      FM = Pe(26),
-      gM = Pe(1551),
-      UM = Pe(1471),
-      KM = Pe(1757),
-      kM = Pe(2541),
-      iM = Pe(1901),
-      dM = Pe(42522),
-      mM = Pe(105),
-      OM = Pe(42515),
-      RM = Pe(1487);
-    class uM {
-      constructor(ee, Me, Pe) {
-        this.replay = ee, this.quitContext = Me, this.flows = Pe, this.errorThrottle = new ce({
+    var rL = tr(1362),
+      LL = tr(1194),
+      tL = tr(388),
+      pL = tr(1201),
+      sL = tr(1190),
+      KL = tr(4133),
+      CL = tr(26),
+      bL = tr(2237),
+      kL = tr(33),
+      SL = tr(1516),
+      RL = tr(1437),
+      NL = tr(1723),
+      yL = tr(2537),
+      qL = tr(1864),
+      BL = tr(42303),
+      aL = tr(107),
+      eL = tr(42300),
+      ZL = tr(1466);
+    class vL {
+      constructor(rr, Lr, tr) {
+        this.replay = rr, this.quitContext = Lr, this.flows = tr, this.errorThrottle = new Gr({
           maxPerWindow: 3,
           windowMs: 6e4
-        }), this.hitchThrottle = new ce({
+        }), this.hitchThrottle = new Gr({
           maxPerWindow: 5,
           windowMs: 6e4
         }), this.attachedToRender = !1
       }
       start() {
-        window.addEventListener("error", (ee => {
-            const Me = ee.error;
-            this.captureError("error", ee.message, ee.filename ? `${ee.filename}:${ee.lineno}:${ee.colno}` : null, Me instanceof Error ? Me.name : null, (0, OM.d)(ee))
-          })), window.addEventListener("unhandledrejection", (ee => {
-            const Me = ee.reason;
-            this.captureError("unhandled_rejection", Me instanceof Error ? Me.message : String(Me), null, Me instanceof Error ? Me.name : null, (0, OM.d)(ee))
-          })), FM.i.subscribe("unrecoverableError", (ee => {
-            this.captureError("unrecoverable", ee, null, null, !0)
+        window.addEventListener("error", (rr => {
+            const Lr = rr.error;
+            this.captureError("error", rr.message, rr.filename ? `${rr.filename}:${rr.lineno}:${rr.colno}` : null, Lr instanceof Error ? Lr.name : null, (0, eL.d)(rr))
+          })), window.addEventListener("unhandledrejection", (rr => {
+            const Lr = rr.reason;
+            this.captureError("unhandled_rejection", Lr instanceof Error ? Lr.message : String(Lr), null, Lr instanceof Error ? Lr.name : null, (0, eL.d)(rr))
+          })), kL.l.subscribe("unrecoverableError", (rr => {
+            this.captureError("unrecoverable", rr, null, null, !0)
           })),
-          function(ee) {
-            var Me, Pe;
-            if ("undefined" === typeof PerformanceObserver || null === (Me = null === (Pe = PerformanceObserver.supportedEntryTypes) || void 0 === Pe ? void 0 : Pe.includes("long-animation-frame")) || void 0 === Me || !Me) return;
-            let Be = null;
-            new PerformanceObserver((Me => {
-              for (const Ee of Me.getEntries()) {
-                var Pe, fe;
-                const Me = Ee,
-                  Ne = !(null !== Be && Me.startTime - Be.endMs < 50) || Me.duration >= 3 * (null !== (Pe = null === (fe = Be) || void 0 === fe ? void 0 : fe.durationMs) && void 0 !== Pe ? Pe : 0);
-                Be = {
-                  endMs: Me.startTime + Me.duration,
-                  durationMs: Me.duration
-                }, !document.hidden && Me.duration >= 100 && Ne && ee({
-                  frameMs: Me.duration,
-                  mainThreadMs: (0, RM.o)(Me)
+          function(rr) {
+            var Lr, tr;
+            if ("undefined" === typeof PerformanceObserver || null === (Lr = null === (tr = PerformanceObserver.supportedEntryTypes) || void 0 === tr ? void 0 : tr.includes("long-animation-frame")) || void 0 === Lr || !Lr) return;
+            let pr = null;
+            new PerformanceObserver((Lr => {
+              for (const Kr of Lr.getEntries()) {
+                var tr, sr;
+                const Lr = Kr,
+                  Cr = !(null !== pr && Lr.startTime - pr.endMs < 50) || Lr.duration >= 3 * (null !== (tr = null === (sr = pr) || void 0 === sr ? void 0 : sr.durationMs) && void 0 !== tr ? tr : 0);
+                pr = {
+                  endMs: Lr.startTime + Lr.duration,
+                  durationMs: Lr.duration
+                }, !document.hidden && Lr.duration >= 100 && Cr && rr({
+                  frameMs: Lr.duration,
+                  mainThreadMs: (0, ZL.r)(Lr)
                 })
               }
             })).observe({
               type: "long-animation-frame"
             })
-          }((ee => {
-            this.onFrameHitch(ee)
+          }((rr => {
+            this.onFrameHitch(rr)
           }))
       }
       attachToRender() {
-        var ee;
+        var rr;
         if (this.attachedToRender) return;
-        const Me = (0, UM.ab)().gameRender();
-        if (null === Me) return;
+        const Lr = (0, RL.U)().gameRender();
+        if (null === Lr) return;
         this.attachedToRender = !0, this.replay.setSessionProperties(Object.fromEntries([
-          ["renderer", Me.renderer],
-          ["gpu_vendor", (0, mM.getGpuVendor)()]
+          ["renderer", Lr.renderer],
+          ["gpu_vendor", (0, aL.getGpuVendor)()]
         ]));
-        const Pe = null !== (ee = Me.contextEvents) && void 0 !== ee ? ee : Me.canvas;
-        Pe.addEventListener("webglcontextlost", (() => {
+        const tr = null !== (rr = Lr.contextEvents) && void 0 !== rr ? rr : Lr.canvas;
+        tr.addEventListener("webglcontextlost", (() => {
           this.replay.setFlag("had_error"), this.replay.capture("webgl_context_lost")
-        })), Pe.addEventListener("webglcontextrestored", (() => {
+        })), tr.addEventListener("webglcontextrestored", (() => {
           this.replay.capture("webgl_context_restored")
         }))
       }
-      captureError(ee, Me, Pe, fe, Ee) {
-        const Ne = Ze(Me).slice(0, 300);
-        Ee && null !== this.flows.stay && this.quitContext.noteError(performance.now());
-        const Qe = this.errorThrottle.allow(`${ee}:${Ne}`, Date.now());
-        null !== Qe && (this.replay.captureClientError(ee, Ne, {
-          source: Pe,
-          error_name: fe,
-          suppressed_since_last: Qe
-        }), this.replay.addReplayMarker(Be.n.error, {
-          kind: ee,
-          message: Ne
+      captureError(rr, Lr, tr, sr, Kr) {
+        const Cr = wr(Lr).slice(0, 300);
+        Kr && null !== this.flows.stay && this.quitContext.noteError(performance.now());
+        const br = this.errorThrottle.allow(`${rr}:${Cr}`, Date.now());
+        null !== br && (this.replay.captureClientError(rr, Cr, {
+          source: tr,
+          error_name: sr,
+          suppressed_since_last: br
+        }), this.replay.addReplayMarker(pr.m.error, {
+          kind: rr,
+          message: Cr
         }))
       }
-      onFrameHitch(ee) {
+      onFrameHitch(rr) {
         let {
-          frameMs: Me,
-          mainThreadMs: Pe
-        } = ee;
-        const Be = this.flows.stay;
-        if (null === Be || null === Be.playableAtMs || performance.now() - Be.playableAtMs < 2e3) return;
-        (0, iM.s)() || this.quitContext.noteHitch(performance.now()), this.replay.addHitch(Math.round(Me));
-        const fe = this.hitchThrottle.allow("frame_hitch", Date.now());
-        null !== fe && this.replay.capture("frame_hitch", {
-          BF: Math.round(Me),
-          main_thread_ms: Math.round(Pe),
-          game_name_with_variation: Be.name,
-          suppressed_since_last: fe
+          frameMs: Lr,
+          mainThreadMs: tr
+        } = rr;
+        const pr = this.flows.stay;
+        if (null === pr || null === pr.playableAtMs || performance.now() - pr.playableAtMs < 2e3) return;
+        (0, qL.s)() || this.quitContext.noteHitch(performance.now()), this.replay.addHitch(Math.round(Lr));
+        const sr = this.hitchThrottle.allow("frame_hitch", Date.now());
+        null !== sr && this.replay.capture("frame_hitch", {
+          qk: Math.round(Lr),
+          main_thread_ms: Math.round(tr),
+          game_name_with_variation: pr.name,
+          suppressed_since_last: sr
         })
       }
     }
-    var ZM = Pe(7688),
-      SM = Pe(340);
-    class rM {
-      constructor(ee) {
-        let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        this.steps = ee, this.furthestIndex = -1, this.heldIndex = -1, this.gateIndex = void 0, this.gateIndex = null === Me ? 1 / 0 : ee.indexOf(Me)
+    var wL = tr(7772),
+      xL = tr(375);
+    class jL {
+      constructor(rr) {
+        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        this.steps = rr, this.furthestIndex = -1, this.heldIndex = -1, this.gateIndex = void 0, this.gateIndex = null === Lr ? 1 / 0 : rr.indexOf(Lr)
       }
-      reach(ee) {
-        const Me = this.steps.indexOf(ee);
-        if (Me > this.gateIndex && this.furthestIndex < this.gateIndex) return this.heldIndex = Math.max(this.heldIndex, Me), null;
-        const Pe = Me === this.gateIndex ? Math.max(Me, this.heldIndex) : Me;
-        return Pe <= this.furthestIndex ? null : (this.furthestIndex = Pe, Pe)
+      reach(rr) {
+        const Lr = this.steps.indexOf(rr);
+        if (Lr > this.gateIndex && this.furthestIndex < this.gateIndex) return this.heldIndex = Math.max(this.heldIndex, Lr), null;
+        const tr = Lr === this.gateIndex ? Math.max(Lr, this.heldIndex) : Lr;
+        return tr <= this.furthestIndex ? null : (this.furthestIndex = tr, tr)
       }
       get furthest() {
         return -1 === this.furthestIndex ? null : this.steps[this.furthestIndex]
@@ -541,7 +541,7 @@ export const modules = {
         return this.furthestIndex
       }
     }
-    const IM = {
+    const gL = {
       unbound_key_burst: {
         count: 4,
         windowMs: 5e3
@@ -559,123 +559,123 @@ export const modules = {
         windowMs: 1e4
       }
     };
-    class DM {
-      constructor(ee) {
-        this.threshold = ee, this.times = [], this.armed = !0, this.lastAtMs = -1 / 0
+    class cL {
+      constructor(rr) {
+        this.threshold = rr, this.times = [], this.armed = !0, this.lastAtMs = -1 / 0
       }
-      note(ee) {
+      note(rr) {
         const {
-          count: Me,
-          windowMs: Pe
+          count: Lr,
+          windowMs: tr
         } = this.threshold;
-        if (!this.armed && ee - this.lastAtMs >= Pe && (this.armed = !0), this.lastAtMs = ee, !this.armed) return !1;
-        for (this.times.push(ee); this.times.length > 0 && ee - this.times[0] >= Pe;) this.times.shift();
-        return !(this.times.length < Me) && (this.times.length = 0, this.armed = !1, !0)
+        if (!this.armed && rr - this.lastAtMs >= tr && (this.armed = !0), this.lastAtMs = rr, !this.armed) return !1;
+        for (this.times.push(rr); this.times.length > 0 && rr - this.times[0] >= tr;) this.times.shift();
+        return !(this.times.length < Lr) && (this.times.length = 0, this.armed = !1, !0)
       }
     }
-    class bM {
-      constructor(ee) {
-        this.onSignal = ee, this.bursts = new Map, this.seen = [], this.signalCount = 0, this.idleCounted = !1;
-        for (const [Me, Pe] of Object.entries(IM)) this.bursts.set(Me, new DM(Pe))
+    class lL {
+      constructor(rr) {
+        this.onSignal = rr, this.bursts = new Map, this.seen = [], this.signalCount = 0, this.idleCounted = !1;
+        for (const [Lr, tr] of Object.entries(gL)) this.bursts.set(Lr, new cL(tr))
       }
-      note(ee, Me) {
-        if (this.bursts.get(ee).note(Me)) {
+      note(rr, Lr) {
+        if (this.bursts.get(rr).note(Lr)) {
           const {
-            count: Me,
-            windowMs: Pe
-          } = IM[ee];
-          this.signal(ee, Me, Pe)
+            count: Lr,
+            windowMs: tr
+          } = gL[rr];
+          this.signal(rr, Lr, tr)
         }
       }
-      checkIdle(ee) {
+      checkIdle(rr) {
         let {
-          nowMs: Me,
-          lastInputAtMs: Pe,
-          pointerLocked: Be,
-          playable: fe,
-          visible: Ee
-        } = ee;
-        Me - (null !== Pe && void 0 !== Pe ? Pe : 0) < 3e4 ? this.idleCounted = !1 : !this.idleCounted && Be && fe && Ee && (this.idleCounted = !0, this.signal("idle_pointer_locked", 1, 3e4))
+          nowMs: Lr,
+          lastInputAtMs: tr,
+          pointerLocked: pr,
+          playable: sr,
+          visible: Kr
+        } = rr;
+        Lr - (null !== tr && void 0 !== tr ? tr : 0) < 3e4 ? this.idleCounted = !1 : !this.idleCounted && pr && sr && Kr && (this.idleCounted = !0, this.signal("idle_pointer_locked", 1, 3e4))
       }
       tags() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const Me = ee && !this.seen.includes("rage_quit") ? [...this.seen, "rage_quit"] : this.seen;
+        let rr = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const Lr = rr && !this.seen.includes("rage_quit") ? [...this.seen, "rage_quit"] : this.seen;
         return {
-          frustration_score: this.signalCount + (ee ? 1 : 0),
-          frustration_signals: Me.join(",")
+          frustration_score: this.signalCount + (rr ? 1 : 0),
+          frustration_signals: Lr.join(",")
         }
       }
-      signal(ee, Me, Pe) {
-        this.signalCount++, this.seen.includes(ee) || this.seen.push(ee), this.onSignal(ee, Me, Pe)
+      signal(rr, Lr, tr) {
+        this.signalCount++, this.seen.includes(rr) || this.seen.push(rr), this.onSignal(rr, Lr, tr)
       }
     }
-    const vM = ZM.i.indexOf("first_input"),
-      nM = ZM.i.indexOf("first_move"),
-      AM = {
+    const fL = wL.i.indexOf("first_input"),
+      uL = wL.i.indexOf("first_move"),
+      HL = {
         keyboardMouse: "keyboard",
         touch: "touch",
         gamepad: "pad"
       };
-    class aM {
-      constructor(ee, Me, Pe) {
-        this.replay = ee, this.quitContext = Me, this.deps = Pe, this.ladder = new rM(ZM.b, "first_move"), this.frustration = void 0, this.frustrationThrottle = new ce({
+    class EL {
+      constructor(rr, Lr, tr) {
+        this.replay = rr, this.quitContext = Lr, this.deps = tr, this.ladder = new jL(wL.d, "first_move"), this.frustration = void 0, this.frustrationThrottle = new Gr({
           maxPerWindow: 5,
           windowMs: 6e4
-        }), this.activations = new Set, this.currentStay = null, this.moveSubscriptions = [], this.everPlayable = !1, this.everPointerLocked = !1, this.pointerUnlockedAtMs = -1 / 0, this.everythingMenu = null, this.lastGameName = null, this.stepMarkers = void 0, this.stepMarkers = new Ne(ee), this.frustration = new bM(((ee, Me, Pe) => {
-          this.onFrustration(ee, Me, Pe)
-        })), Me.setFlowProperties((ee => this.quitProperties(ee)))
+        }), this.activations = new Set, this.currentStay = null, this.moveSubscriptions = [], this.everPlayable = !1, this.everPointerLocked = !1, this.pointerUnlockedAtMs = -1 / 0, this.everythingMenu = null, this.lastGameName = null, this.stepMarkers = void 0, this.stepMarkers = new Cr(rr), this.frustration = new lL(((rr, Lr, tr) => {
+          this.onFrustration(rr, Lr, tr)
+        })), Lr.setFlowProperties((rr => this.quitProperties(rr)))
       }
       get stay() {
         return this.currentStay
       }
       start() {
-        var ee;
-        this.reachStep("page_loaded"), FM.i.subscribe("sessionReplayStayOpened", (ee => {
-          this.resendStay(ee)
-        })), FM.i.subscribe("pointerLockUpdate", (ee => {
-          this.pointerLockChanged(ee)
-        })), FM.i.subscribe("localBlockMined", (() => {
+        var rr;
+        this.reachStep("page_loaded"), kL.l.subscribe("sessionReplayStayOpened", (rr => {
+          this.resendStay(rr)
+        })), kL.l.subscribe("pointerLockUpdate", (rr => {
+          this.pointerLockChanged(rr)
+        })), kL.l.subscribe("localBlockMined", (() => {
           this.blockBroken()
-        })), FM.i.subscribe("blockChangeRefused", (() => {
+        })), kL.l.subscribe("blockChangeRefused", (() => {
           this.noteFrustration("block_change_refused")
-        })), FM.i.subscribe("controlsTutorialShown", (ee => {
-          this.controlsTutorialShown(ee)
-        })), FM.i.subscribe("showShopTouchTutorial", (ee => {
-          !1 !== ee && this.controlsTutorialShown("shop")
-        })), FM.i.subscribe("appManagerUpdated|openInGameMenuName", (ee => {
-          this.inGameMenuChanged(ee)
-        })), FM.i.subscribe("appManagerUpdated|openEverythingMenuName", (ee => {
-          this.everythingMenuChanged(ee)
+        })), kL.l.subscribe("controlsTutorialShown", (rr => {
+          this.controlsTutorialShown(rr)
+        })), kL.l.subscribe("showShopTouchTutorial", (rr => {
+          !1 !== rr && this.controlsTutorialShown("shop")
+        })), kL.l.subscribe("appManagerUpdated|openInGameMenuName", (rr => {
+          this.inGameMenuChanged(rr)
+        })), kL.l.subscribe("appManagerUpdated|openEverythingMenuName", (rr => {
+          this.everythingMenuChanged(rr)
         })), document.addEventListener("pointerlockerror", (() => {
           this.pointerLockFailed()
-        })), null === (ee = (0, dM.d)()) || void 0 === ee || ee.onUnboundKey((() => {
+        })), null === (rr = (0, BL.e)()) || void 0 === rr || rr.onUnboundKey((() => {
           this.unboundKeyPressed()
         }))
       }
       gameLoading() {
         this.reachStep("game_loading")
       }
-      gameJoined(ee, Me, Pe) {
-        const Be = Pe && Me === this.lastGameName;
-        this.lastGameName = Me, this.stopWatchingMoves();
-        const fe = {
-          name: Me,
+      gameJoined(rr, Lr, tr) {
+        const pr = tr && Lr === this.lastGameName;
+        this.lastGameName = Lr, this.stopWatchingMoves();
+        const sr = {
+          name: Lr,
           joinedAtMs: Date.now(),
           playableAtMs: null,
           visiblePlayedMs: 0,
           deaths: 0,
-          ladder: new rM(ZM.i, "first_move"),
+          ladder: new jL(wL.i, "first_move"),
           unboundKeyPresses: 0
         };
-        return this.currentStay = fe, this.reachStayStep("joined"), ee >= 2 && !Be && this.reachStep("second_game"), fe
+        return this.currentStay = sr, this.reachStayStep("joined"), rr >= 2 && !pr && this.reachStep("second_game"), sr
       }
       gamePlayable() {
-        const ee = this.currentStay;
-        null !== ee && (ee.playableAtMs = this.deps.now(), this.everPlayable = !0, this.reachStep("game_playable"), this.reachStayStep("game_playable"), this.deps.isPointerLocked() && this.pointerLocked(), this.watchMoves())
+        const rr = this.currentStay;
+        null !== rr && (rr.playableAtMs = this.deps.now(), this.everPlayable = !0, this.reachStep("game_playable"), this.reachStayStep("game_playable"), this.deps.isPointerLocked() && this.pointerLocked(), this.watchMoves())
       }
       input() {
-        const ee = this.currentStay;
-        null === ee || null === ee.playableAtMs || ee.ladder.furthestStepIndex >= vM || (this.reachStep("first_input"), this.reachStayStep("first_input"))
+        const rr = this.currentStay;
+        null === rr || null === rr.playableAtMs || rr.ladder.furthestStepIndex >= fL || (this.reachStep("first_input"), this.reachStayStep("first_input"))
       }
       played60s() {
         this.reachStep("played_60s"), this.reachStayStep("played_60s")
@@ -683,11 +683,11 @@ export const modules = {
       gameLeft() {
         this.stopWatchingMoves(), this.currentStay = null
       }
-      IK() {
-        var ee, Me, Pe;
+      ON() {
+        var rr, Lr, tr;
         this.stepMarkers.send(), this.frustration.checkIdle({
           nowMs: this.deps.now(),
-          lastInputAtMs: Math.max(null !== (ee = this.quitContext.getLastInputAtMs()) && void 0 !== ee ? ee : 0, null !== (Me = null === (Pe = this.currentStay) || void 0 === Pe ? void 0 : Pe.playableAtMs) && void 0 !== Me ? Me : 0),
+          lastInputAtMs: Math.max(null !== (rr = this.quitContext.getLastInputAtMs()) && void 0 !== rr ? rr : 0, null !== (Lr = null === (tr = this.currentStay) || void 0 === tr ? void 0 : tr.playableAtMs) && void 0 !== Lr ? Lr : 0),
           pointerLocked: this.deps.isPointerLocked() && "gamepad" !== this.deps.getInputDevice(),
           playable: this.isPlayable(),
           visible: this.deps.isPageVisible()
@@ -701,43 +701,43 @@ export const modules = {
       }
       moved() {
         this.stopWatchingMoves(), this.activate("first_move", {
-          input: AM[this.deps.getInputDevice()]
+          input: HL[this.deps.getInputDevice()]
         }), this.reachStep("first_move"), this.reachStayStep("first_move")
       }
       blockBroken() {
         this.isPlayable() && (this.activate("first_block_broken"), this.reachStep("first_block"), this.reachStayStep("first_block"))
       }
-      inGameMenuChanged(ee) {
-        null !== ee && this.menuOpened(ee, "inventory" === ee ? "first_inventory_open" : null)
+      inGameMenuChanged(rr) {
+        null !== rr && this.menuOpened(rr, "inventory" === rr ? "first_inventory_open" : null)
       }
-      everythingMenuChanged(ee) {
-        const Me = null === this.everythingMenu;
-        this.everythingMenu = ee, null !== ee && (this.menuOpened(ee, ee === SM.r.SETTINGS ? "first_settings_open" : null), ee === SM.r.SETTINGS && Me && null !== this.currentStay && this.noteFrustration("menu_toggling"))
+      everythingMenuChanged(rr) {
+        const Lr = null === this.everythingMenu;
+        this.everythingMenu = rr, null !== rr && (this.menuOpened(rr, rr === xL.o.SETTINGS ? "first_settings_open" : null), rr === xL.o.SETTINGS && Lr && null !== this.currentStay && this.noteFrustration("menu_toggling"))
       }
-      pointerLockChanged(ee) {
-        ee ? this.pointerLocked() : this.pointerUnlockedAtMs = this.deps.now()
+      pointerLockChanged(rr) {
+        rr ? this.pointerLocked() : this.pointerUnlockedAtMs = this.deps.now()
       }
-      controlsTutorialShown(ee) {
-        const Me = `controls_tutorial_${ee}`;
-        this.activations.has(Me) || (this.activations.add(Me), this.replay.capture("controls_tutorial_shown", {
-          tutorial: ee,
+      controlsTutorialShown(rr) {
+        const Lr = `controls_tutorial_${rr}`;
+        this.activations.has(Lr) || (this.activations.add(Lr), this.replay.capture("controls_tutorial_shown", {
+          tutorial: rr,
           ...this.timing()
         }))
       }
       unboundKeyPressed() {
         this.noteFrustration("unbound_key_burst");
-        const ee = this.currentStay;
-        null !== ee && ee.unboundKeyPresses < ZM.l && (ee.unboundKeyPresses++, this.deps.publishStayProgress({
-          unboundKeyPresses: ee.unboundKeyPresses
+        const rr = this.currentStay;
+        null !== rr && rr.unboundKeyPresses < wL.l && (rr.unboundKeyPresses++, this.deps.publishStayProgress({
+          unboundKeyPresses: rr.unboundKeyPresses
         }))
       }
-      noteFrustration(ee) {
-        this.frustration.note(ee, this.deps.now())
+      noteFrustration(rr) {
+        this.frustration.note(rr, this.deps.now())
       }
-      quitProperties(ee) {
+      quitProperties(rr) {
         return {
           ...this.ladderTags(),
-          ...this.frustration.tags(ee),
+          ...this.frustration.tags(rr),
           never_pointer_locked: this.everPlayable && !this.everPointerLocked && !this.deps.isTouchScreen() && "gamepad" !== this.deps.getInputDevice()
         }
       }
@@ -745,91 +745,91 @@ export const modules = {
         return null !== this.currentStay && null !== this.currentStay.playableAtMs
       }
       ladderTags() {
-        var ee;
+        var rr;
         return {
-          furthest_step: null !== (ee = this.ladder.furthest) && void 0 !== ee ? ee : "",
+          furthest_step: null !== (rr = this.ladder.furthest) && void 0 !== rr ? rr : "",
           furthest_step_index: this.ladder.furthestStepIndex
         }
       }
-      reachStep(ee) {
-        null !== this.ladder.reach(ee) && (this.replay.setSessionProperties(this.ladderTags(), !1), this.stepMarkers.add(Be.n.step, {
-          step: ZM.b.indexOf(ee)
+      reachStep(rr) {
+        null !== this.ladder.reach(rr) && (this.replay.setSessionProperties(this.ladderTags(), !1), this.stepMarkers.add(pr.m.step, {
+          step: wL.d.indexOf(rr)
         }))
       }
-      resendStay(ee) {
-        const Me = this.currentStay;
-        var Pe;
-        null !== Me && Me.name === ee && this.deps.publishStayProgress({
-          furthestStep: null !== (Pe = Me.ladder.furthest) && void 0 !== Pe ? Pe : void 0,
-          unboundKeyPresses: Me.unboundKeyPresses
+      resendStay(rr) {
+        const Lr = this.currentStay;
+        var tr;
+        null !== Lr && Lr.name === rr && this.deps.publishStayProgress({
+          furthestStep: null !== (tr = Lr.ladder.furthest) && void 0 !== tr ? tr : void 0,
+          unboundKeyPresses: Lr.unboundKeyPresses
         })
       }
-      reachStayStep(ee) {
-        var Me;
-        const Pe = null === (Me = this.currentStay) || void 0 === Me ? void 0 : Me.ladder;
-        void 0 !== Pe && null !== Pe.reach(ee) && this.deps.publishStayProgress({
-          furthestStep: Pe.furthest
+      reachStayStep(rr) {
+        var Lr;
+        const tr = null === (Lr = this.currentStay) || void 0 === Lr ? void 0 : Lr.ladder;
+        void 0 !== tr && null !== tr.reach(rr) && this.deps.publishStayProgress({
+          furthestStep: tr.furthest
         })
       }
-      menuOpened(ee, Me) {
+      menuOpened(rr, Lr) {
         this.replay.capture("menu_opened", {
-          menu: ee
-        }), null !== Me && this.activate(Me)
+          menu: rr
+        }), null !== Lr && this.activate(Lr)
       }
-      activate(ee) {
-        let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this.activations.has(ee) || (this.activations.add(ee), this.replay.capture(ee, {
-          ...Me,
+      activate(rr) {
+        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this.activations.has(rr) || (this.activations.add(rr), this.replay.capture(rr, {
+          ...Lr,
           ...this.timing()
         }))
       }
       timing() {
-        var ee, Me;
-        const Pe = this.deps.now(),
-          Be = null !== (ee = null === (Me = this.currentStay) || void 0 === Me ? void 0 : Me.playableAtMs) && void 0 !== ee ? ee : null;
+        var rr, Lr;
+        const tr = this.deps.now(),
+          pr = null !== (rr = null === (Lr = this.currentStay) || void 0 === Lr ? void 0 : Lr.playableAtMs) && void 0 !== rr ? rr : null;
         return {
-          ms_since_page_load: Math.round(Pe),
-          ms_since_playable: null === Be ? null : Math.round(Pe - Be)
+          ms_since_page_load: Math.round(tr),
+          ms_since_playable: null === pr ? null : Math.round(tr - pr)
         }
       }
-      onFrustration(ee, Me, Pe) {
-        this.replay.setSessionProperties(this.frustration.tags(), !1), this.replay.addReplayMarker(Be.n.frustration, {
-          signal: ZM.e.indexOf(ee)
+      onFrustration(rr, Lr, tr) {
+        this.replay.setSessionProperties(this.frustration.tags(), !1), this.replay.addReplayMarker(pr.m.frustration, {
+          signal: wL.e.indexOf(rr)
         });
-        const fe = this.frustrationThrottle.allow(ee, Date.now());
-        null !== fe && this.replay.capture("frustration_signal", {
-          signal: ee,
-          count: Me,
-          window_ms: Pe,
-          suppressed_since_last: fe
+        const sr = this.frustrationThrottle.allow(rr, Date.now());
+        null !== sr && this.replay.capture("frustration_signal", {
+          signal: rr,
+          count: Lr,
+          window_ms: tr,
+          suppressed_since_last: sr
         })
       }
       watchMoves() {
-        var ee, Me;
-        if (0 === this.moveSubscriptions.length && (null !== (ee = null === (Me = this.currentStay) || void 0 === Me ? void 0 : Me.ladder.furthestStepIndex) && void 0 !== ee ? ee : 1 / 0) < nM) {
-          const ee = () => {
+        var rr, Lr;
+        if (0 === this.moveSubscriptions.length && (null !== (rr = null === (Lr = this.currentStay) || void 0 === Lr ? void 0 : Lr.ladder.furthestStepIndex) && void 0 !== rr ? rr : 1 / 0) < uL) {
+          const rr = () => {
             this.moved()
           };
-          this.moveSubscriptions = [FM.i.subscribe("usedKeyboard", ee), FM.i.subscribe("stickMoved", ee)]
+          this.moveSubscriptions = [kL.l.subscribe("usedKeyboard", rr), kL.l.subscribe("stickMoved", rr)]
         }
       }
       stopWatchingMoves() {
-        for (const ee of this.moveSubscriptions) FM.i.unsubscribe(ee);
+        for (const rr of this.moveSubscriptions) kL.l.unsubscribe(rr);
         this.moveSubscriptions = []
       }
     }
-    const oM = ["quit_after_hitch", "quit_after_death", "quit_during_load", "quit_in_menu", "quit_idle", "quit_after_ad"],
-      wM = ["quit_during_load", "quit_after_ad", "quit_after_death", "quit_after_hitch", "quit_idle", "quit_in_menu"];
+    const YL = ["quit_after_hitch", "quit_after_death", "quit_during_load", "quit_in_menu", "quit_idle", "quit_after_ad"],
+      FL = ["quit_during_load", "quit_after_ad", "quit_after_death", "quit_after_hitch", "quit_idle", "quit_in_menu"];
 
-    function JM(ee) {
-      var Me;
-      return null !== (Me = wM.find((Me => ee.includes(Me)))) && void 0 !== Me ? Me : "none"
+    function iL(rr) {
+      var Lr;
+      return null !== (Lr = FL.find((Lr => rr.includes(Lr)))) && void 0 !== Lr ? Lr : "none"
     }
 
-    function XM(ee, Me, Pe) {
-      return null !== ee && Me - ee < Pe
+    function nL(rr, Lr, tr) {
+      return null !== rr && Lr - rr < tr
     }
-    class lM {
+    class DL {
       constructor() {
         this.history = {
           lastHitchAtMs: null,
@@ -840,20 +840,20 @@ export const modules = {
           adPlaying: !1
         }, this.lastLoadStep = null, this.flowProperties = () => ({})
       }
-      setFlowProperties(ee) {
-        this.flowProperties = ee
+      setFlowProperties(rr) {
+        this.flowProperties = rr
       }
-      noteInput(ee) {
-        this.history.lastInputAtMs = ee
+      noteInput(rr) {
+        this.history.lastInputAtMs = rr
       }
-      noteHitch(ee) {
-        this.history.lastHitchAtMs = ee
+      noteHitch(rr) {
+        this.history.lastHitchAtMs = rr
       }
-      noteDeath(ee) {
-        this.history.lastDeathAtMs = ee
+      noteDeath(rr) {
+        this.history.lastDeathAtMs = rr
       }
-      noteError(ee) {
-        this.history.lastErrorAtMs = ee
+      noteError(rr) {
+        this.history.lastErrorAtMs = rr
       }
       getLastInputAtMs() {
         return this.history.lastInputAtMs
@@ -864,46 +864,46 @@ export const modules = {
       noteAdStarted() {
         this.history.adPlaying = !0
       }
-      noteAdFinished(ee) {
-        this.history.adPlaying = !1, this.history.lastAdFinishedAtMs = ee
+      noteAdFinished(rr) {
+        this.history.adPlaying = !1, this.history.lastAdFinishedAtMs = rr
       }
-      noteLoadStep(ee) {
-        this.lastLoadStep = ee
+      noteLoadStep(rr) {
+        this.lastLoadStep = rr
       }
       getLastLoadStep() {
         return this.lastLoadStep
       }
-      quit(ee) {
-        const Me = function(ee, Me) {
-            var Pe, Be;
-            const fe = [];
-            return XM(Me.lastHitchAtMs, ee.nowMs, 15e3) && fe.push("quit_after_hitch"), XM(Me.lastDeathAtMs, ee.nowMs, 15e3) && fe.push("quit_after_death"), ee.loading ? fe.push("quit_during_load") : "page" !== ee.quitFrom || ee.inGame && !ee.menuOpen || fe.push("quit_in_menu"), XM(null !== (Pe = Me.lastInputAtMs) && void 0 !== Pe ? Pe : 0, ee.nowMs, 6e4) || fe.push("quit_idle"), (!0 === Me.adPlaying || XM(null !== (Be = Me.lastAdFinishedAtMs) && void 0 !== Be ? Be : null, ee.nowMs, 3e4)) && fe.push("quit_after_ad"), fe
-          }(ee, this.history),
-          Pe = function(ee, Me) {
-            var Pe;
-            return XM(Me.lastDeathAtMs, ee, 1e4) || XM(null !== (Pe = Me.lastErrorAtMs) && void 0 !== Pe ? Pe : null, ee, 1e4)
-          }(ee.nowMs, this.history),
-          Be = {
-            quit_from: ee.quitFrom,
-            in_game: ee.inGame,
-            quit_reasons: Me.join(","),
-            quit_reason: JM(Me),
-            rage_quit: Pe,
-            ...this.flowProperties(Pe)
+      quit(rr) {
+        const Lr = function(rr, Lr) {
+            var tr, pr;
+            const sr = [];
+            return nL(Lr.lastHitchAtMs, rr.nowMs, 15e3) && sr.push("quit_after_hitch"), nL(Lr.lastDeathAtMs, rr.nowMs, 15e3) && sr.push("quit_after_death"), rr.loading ? sr.push("quit_during_load") : "page" !== rr.quitFrom || rr.inGame && !rr.menuOpen || sr.push("quit_in_menu"), nL(null !== (tr = Lr.lastInputAtMs) && void 0 !== tr ? tr : 0, rr.nowMs, 6e4) || sr.push("quit_idle"), (!0 === Lr.adPlaying || nL(null !== (pr = Lr.lastAdFinishedAtMs) && void 0 !== pr ? pr : null, rr.nowMs, 3e4)) && sr.push("quit_after_ad"), sr
+          }(rr, this.history),
+          tr = function(rr, Lr) {
+            var tr;
+            return nL(Lr.lastDeathAtMs, rr, 1e4) || nL(null !== (tr = Lr.lastErrorAtMs) && void 0 !== tr ? tr : null, rr, 1e4)
+          }(rr.nowMs, this.history),
+          pr = {
+            quit_from: rr.quitFrom,
+            in_game: rr.inGame,
+            quit_reasons: Lr.join(","),
+            quit_reason: iL(Lr),
+            rage_quit: tr,
+            ...this.flowProperties(tr)
           };
-        var fe;
-        Me.includes("quit_during_load") && (Be.last_load_step = null !== (fe = this.lastLoadStep) && void 0 !== fe ? fe : "none");
-        null !== ee.gameName && (Be.game_name_with_variation = ee.gameName, Be.game_name = (0, PM.Sb)(ee.gameName));
-        for (const Ee of oM) Be[Ee] = Me.includes(Ee);
+        var sr;
+        Lr.includes("quit_during_load") && (pr.last_load_step = null !== (sr = this.lastLoadStep) && void 0 !== sr ? sr : "none");
+        null !== rr.gameName && (pr.game_name_with_variation = rr.gameName, pr.game_name = (0, tL.ic)(rr.gameName));
+        for (const Kr of YL) pr[Kr] = Lr.includes(Kr);
         return {
-          reasons: Me,
-          properties: Be
+          reasons: Lr,
+          properties: pr
         }
       }
     }
-    class GM {
-      constructor(ee) {
-        this.deps = ee, this.quitContext = new lM, this.loading = !1, this.inGame = !1, this.switching = !1, this.nextLeaveIsNotAQuit = !1, this.pendingQuit = null, this.exited = !1
+    class TL {
+      constructor(rr) {
+        this.deps = rr, this.quitContext = new DL, this.loading = !1, this.inGame = !1, this.switching = !1, this.nextLeaveIsNotAQuit = !1, this.pendingQuit = null, this.exited = !1
       }
       joinStarted() {
         this.loading = !0, this.nextLeaveIsNotAQuit = !1, this.inGame && (this.switching = !0), this.resolvePendingQuitAsSwitch()
@@ -914,36 +914,36 @@ export const modules = {
       gamePlayable() {
         this.loading = !1
       }
-      joinFailed(ee) {
-        this.loading = !1, this.nextLeaveIsNotAQuit = this.inGame, this.deps.capture("join_failed", ee)
+      joinFailed(rr) {
+        this.loading = !1, this.nextLeaveIsNotAQuit = this.inGame, this.deps.capture("join_failed", rr)
       }
       disconnected() {
         this.nextLeaveIsNotAQuit = !0
       }
-      kickedForAfk(ee) {
+      kickedForAfk(rr) {
         this.nextLeaveIsNotAQuit = !0, this.deps.capture("kicked_afk", {
-          game_name_with_variation: ee
+          game_name_with_variation: rr
         })
       }
-      gameLeft(ee) {
-        const Me = this.nextLeaveIsNotAQuit || this.deps.isJoinAbandoned(),
-          Pe = this.switching,
-          Be = this.loading;
-        if (this.nextLeaveIsNotAQuit = !1, this.switching = !1, this.inGame = !1, null === ee) return;
-        if (Pe || (this.loading = !1), Me) return void this.quitContext.forgetGame();
-        const fe = this.quitContext.quit({
+      gameLeft(rr) {
+        const Lr = this.nextLeaveIsNotAQuit || this.deps.isJoinAbandoned(),
+          tr = this.switching,
+          pr = this.loading;
+        if (this.nextLeaveIsNotAQuit = !1, this.switching = !1, this.inGame = !1, null === rr) return;
+        if (tr || (this.loading = !1), Lr) return void this.quitContext.forgetGame();
+        const sr = this.quitContext.quit({
           quitFrom: "game",
-          gameName: ee,
+          gameName: rr,
           nowMs: this.deps.now(),
           inGame: !0,
-          loading: Be,
+          loading: pr,
           menuOpen: !1
         });
-        this.quitContext.forgetGame(), Pe ? this.captureSwitch(fe) : this.startPendingQuit(fe)
+        this.quitContext.forgetGame(), tr ? this.captureSwitch(sr) : this.startPendingQuit(sr)
       }
-      gameReplayOpened(ee) {
-        this.nextLeaveIsNotAQuit = !0, this.gameLeft(ee), this.deps.capture("game_replay_opened", {
-          from_game_name_with_variation: ee
+      gameReplayOpened(rr) {
+        this.nextLeaveIsNotAQuit = !0, this.gameLeft(rr), this.deps.capture("game_replay_opened", {
+          from_game_name_with_variation: rr
         })
       }
       playPageLeft() {
@@ -956,12 +956,12 @@ export const modules = {
           menuOpen: !1
         })))
       }
-      pageHidden(ee) {
+      pageHidden(rr) {
         if (this.exited) return;
         this.exited = !0;
-        const Me = this.pendingQuit;
-        null !== Me && (clearTimeout(Me.timer), this.pendingQuit = null, this.deps.onGameQuit(Me.quit), this.deps.captureOnExit("quit_context", Me.quit.properties, Me.atEpochMs));
-        const Pe = {
+        const Lr = this.pendingQuit;
+        null !== Lr && (clearTimeout(Lr.timer), this.pendingQuit = null, this.deps.onGameQuit(Lr.quit), this.deps.captureOnExit("quit_context", Lr.quit.properties, Lr.atEpochMs));
+        const tr = {
             quitFrom: "page",
             gameName: null,
             nowMs: this.deps.now(),
@@ -969,115 +969,115 @@ export const modules = {
             loading: this.loading,
             menuOpen: this.deps.isMenuOpen()
           },
-          Be = this.quitContext.quit(Pe);
-        this.inGame && this.deps.onGameQuit(Be), this.deps.captureOnExit("quit_context", {
-          ...ee,
-          ...Be.properties
+          pr = this.quitContext.quit(tr);
+        this.inGame && this.deps.onGameQuit(pr), this.deps.captureOnExit("quit_context", {
+          ...rr,
+          ...pr.properties
         })
       }
       pageRestored() {
         this.exited = !1, this.deps.capture("page_restored", {})
       }
-      startPendingQuit(ee) {
+      startPendingQuit(rr) {
         this.resolvePendingQuitAsSwitch();
-        const Me = {
-          quit: ee,
+        const Lr = {
+          quit: rr,
           atEpochMs: Date.now(),
           timer: setTimeout((() => {
-            this.pendingQuit === Me && (this.pendingQuit = null, this.deps.onGameQuit(ee), this.deps.capture("quit_context", ee.properties, Me.atEpochMs))
+            this.pendingQuit === Lr && (this.pendingQuit = null, this.deps.onGameQuit(rr), this.deps.capture("quit_context", rr.properties, Lr.atEpochMs))
           }), 1e4)
         };
-        this.pendingQuit = Me
+        this.pendingQuit = Lr
       }
       resolvePendingQuitAsSwitch() {
-        const ee = this.pendingQuit;
-        null !== ee && (clearTimeout(ee.timer), this.pendingQuit = null, "string" === typeof ee.quit.properties.game_name_with_variation && this.captureSwitch(ee.quit))
+        const rr = this.pendingQuit;
+        null !== rr && (clearTimeout(rr.timer), this.pendingQuit = null, "string" === typeof rr.quit.properties.game_name_with_variation && this.captureSwitch(rr.quit))
       }
-      captureSwitch(ee) {
+      captureSwitch(rr) {
         this.deps.capture("game_switched", {
-          from_game_name_with_variation: ee.properties.game_name_with_variation,
-          from_game_name: ee.properties.game_name,
-          after_death: ee.reasons.includes("quit_after_death"),
-          after_hitch: ee.reasons.includes("quit_after_hitch")
+          from_game_name_with_variation: rr.properties.game_name_with_variation,
+          from_game_name: rr.properties.game_name,
+          after_death: rr.reasons.includes("quit_after_death"),
+          after_hitch: rr.reasons.includes("quit_after_hitch")
         })
       }
     }
-    var VM = Pe(7694);
-    class yM {
-      constructor(ee) {
-        this.replay = ee, this.pointerLockThrottle = new ce({
+    var JL = tr(7779);
+    class WL {
+      constructor(rr) {
+        this.replay = rr, this.pointerLockThrottle = new Gr({
           maxPerWindow: 10,
           windowMs: 6e4
         }), this.counts = new Map, this.game = null, this.timer = null
       }
-      start(ee) {
-        ee.onUnboundKey((ee => {
-          this.onUnboundKey(ee)
-        })), ee.onPointerLock((ee => {
-          const Me = this.pointerLockThrottle.allow("pointer_lock_changed", Date.now());
-          null !== Me && this.replay.capture("pointer_lock_changed", {
-            locked: ee,
-            in_game: "inGame" === NM.d.get("gameState"),
-            menu_open: (0, iM.s)(),
-            suppressed_since_last: Me
+      start(rr) {
+        rr.onUnboundKey((rr => {
+          this.onUnboundKey(rr)
+        })), rr.onPointerLock((rr => {
+          const Lr = this.pointerLockThrottle.allow("pointer_lock_changed", Date.now());
+          null !== Lr && this.replay.capture("pointer_lock_changed", {
+            locked: rr,
+            in_game: "inGame" === CL.d.get("gameState"),
+            menu_open: (0, qL.s)(),
+            suppressed_since_last: Lr
           })
-        })), FM.i.subscribe("leaveGame", (() => {
+        })), kL.l.subscribe("leaveGame", (() => {
           this.flush(!1)
         })), document.addEventListener("visibilitychange", (() => {
           document.hidden && this.flush(!0)
         }))
       }
-      onUnboundKey(ee) {
-        var Me, Pe;
-        const Be = (0, gM.c)().gameNameWithVariation;
-        Be !== this.game && (this.flush(!1), this.game = Be);
-        const fe = null !== (Me = (0, VM.f)(ee)) && void 0 !== Me ? Me : ee;
-        this.counts.set(fe, (null !== (Pe = this.counts.get(fe)) && void 0 !== Pe ? Pe : 0) + 1), this.timer ??= setTimeout((() => {
+      onUnboundKey(rr) {
+        var Lr, tr;
+        const pr = (0, SL.b)().gameNameWithVariation;
+        pr !== this.game && (this.flush(!1), this.game = pr);
+        const sr = null !== (Lr = (0, JL.k)(rr)) && void 0 !== Lr ? Lr : rr;
+        this.counts.set(sr, (null !== (tr = this.counts.get(sr)) && void 0 !== tr ? tr : 0) + 1), this.timer ??= setTimeout((() => {
           this.flush(!1)
         }), 1e4 - Date.now() % 1e4)
       }
-      flush(ee) {
+      flush(rr) {
         if (null !== this.timer && (clearTimeout(this.timer), this.timer = null), 0 === this.counts.size) return;
-        const Me = (Pe = this.counts, [...Pe].sort(((ee, Me) => Me[1] - ee[1] || (ee[0] < Me[0] ? -1 : 1))));
-        var Pe;
-        let Be = 0;
-        for (const [, Ee] of Me) Be += Ee;
-        const fe = {
-          key_counts: Object.fromEntries(Me),
-          keys: Me.map((ee => {
-            let [Me] = ee;
-            return Me
+        const Lr = (tr = this.counts, [...tr].sort(((rr, Lr) => Lr[1] - rr[1] || (rr[0] < Lr[0] ? -1 : 1))));
+        var tr;
+        let pr = 0;
+        for (const [, Kr] of Lr) pr += Kr;
+        const sr = {
+          key_counts: Object.fromEntries(Lr),
+          keys: Lr.map((rr => {
+            let [Lr] = rr;
+            return Lr
           })).join(","),
-          top_key: Me[0][0],
-          presses: Be,
-          game_name: null === this.game ? null : (0, PM.Sb)(this.game),
+          top_key: Lr[0][0],
+          presses: pr,
+          game_name: null === this.game ? null : (0, tL.ic)(this.game),
           game_name_with_variation: this.game
         };
-        this.replay.addUnboundKeyPresses(this.counts), this.counts.clear(), ee ? this.replay.captureOnExit("unbound_keys", fe) : this.replay.capture("unbound_keys", fe)
+        this.replay.addUnboundKeyPresses(this.counts), this.counts.clear(), rr ? this.replay.captureOnExit("unbound_keys", sr) : this.replay.capture("unbound_keys", sr)
       }
     }
-    var LM = Pe(177);
+    var PL = tr(160);
 
-    function CM(ee) {
-      var Me, Pe;
-      return null !== (Me = null === (Pe = LM.m[ee]) || void 0 === Pe ? void 0 : Pe.toLowerCase()) && void 0 !== Me ? Me : String(ee)
+    function oL(rr) {
+      var Lr, tr;
+      return null !== (Lr = null === (tr = PL.n[rr]) || void 0 === tr ? void 0 : tr.toLowerCase()) && void 0 !== Lr ? Lr : String(rr)
     }
-    class WM {
-      constructor(ee, Me) {
-        this.replay = ee, this.quitContext = Me, this.startedAtMs = null, this.steps = new Map, this.firstGamePlayable = !1
+    class OL {
+      constructor(rr, Lr) {
+        this.replay = rr, this.quitContext = Lr, this.startedAtMs = null, this.steps = new Map, this.firstGamePlayable = !1
       }
       started() {
         this.startedAtMs = Date.now()
       }
-      stepCompleted(ee) {
-        if (this.steps.has(ee)) return;
-        const Me = performance.now();
-        this.steps.set(ee, Me);
-        const Pe = CM(ee);
-        this.quitContext.noteLoadStep(Pe), this.firstGamePlayable || this.replay.capture("game_load_step", {
-          load_step: Pe,
-          step_number: ee,
-          ms_since_page_load: Math.round(Me),
+      stepCompleted(rr) {
+        if (this.steps.has(rr)) return;
+        const Lr = performance.now();
+        this.steps.set(rr, Lr);
+        const tr = oL(rr);
+        this.quitContext.noteLoadStep(tr), this.firstGamePlayable || this.replay.capture("game_load_step", {
+          load_step: tr,
+          step_number: rr,
+          ms_since_page_load: Math.round(Lr),
           ms_since_load_start: null === this.startedAtMs ? null : Date.now() - this.startedAtMs
         })
       }
@@ -1088,163 +1088,163 @@ export const modules = {
         this.startedAtMs = null
       }
       playable() {
-        let ee = null,
-          Me = null;
-        for (const [Be, fe] of [...this.steps].sort(((ee, Me) => ee[1] - Me[1]))) null !== Me && (null === ee || fe - Me > ee.ms) && (ee = {
-          step: Be,
-          ms: fe - Me
-        }), Me = fe;
-        const Pe = null === this.startedAtMs ? null : Date.now() - this.startedAtMs;
+        let rr = null,
+          Lr = null;
+        for (const [pr, sr] of [...this.steps].sort(((rr, Lr) => rr[1] - Lr[1]))) null !== Lr && (null === rr || sr - Lr > rr.ms) && (rr = {
+          step: pr,
+          ms: sr - Lr
+        }), Lr = sr;
+        const tr = null === this.startedAtMs ? null : Date.now() - this.startedAtMs;
         return this.firstGamePlayable = !0, this.ended(), {
-          load_ms: Pe,
-          slowest_load_step: null === ee ? null : CM(ee.step),
-          slowest_load_step_ms: null === ee ? null : Math.round(ee.ms)
+          load_ms: tr,
+          slowest_load_step: null === rr ? null : oL(rr.step),
+          slowest_load_step_ms: null === rr ? null : Math.round(rr.ms)
         }
       }
       resetSteps() {
         this.steps.clear(), this.quitContext.noteLoadStep(null)
       }
     }
-    const YM = ["keydown", "pointerdown", "touchstart"];
+    const AL = ["keydown", "pointerdown", "touchstart"];
 
-    function TM() {
+    function dL() {
       return performance.getEntriesByType("navigation")[0]
     }
-    class xM {
-      constructor(ee) {
-        this.replay = ee, this.firstInGameInputSent = !1
+    class IL {
+      constructor(rr) {
+        this.replay = rr, this.firstInGameInputSent = !1
       }
       startFirstInputWatch() {
         setTimeout((() => {
-          ! function(ee) {
-            var Me;
-            let Pe = !1;
-            const Be = (Me, Be, fe) => {
-              Pe || (Pe = !0, ee(Me, Be, fe))
+          ! function(rr) {
+            var Lr;
+            let tr = !1;
+            const pr = (Lr, pr, sr) => {
+              tr || (tr = !0, rr(Lr, pr, sr))
             };
-            if ("undefined" !== typeof PerformanceObserver && null !== (Me = PerformanceObserver.supportedEntryTypes) && void 0 !== Me && Me.includes("first-input")) {
-              const ee = new PerformanceObserver((Me => {
-                const [Pe] = Me.getEntries();
-                ee.disconnect(), Be(Pe.name, Pe.startTime, !0)
+            if ("undefined" !== typeof PerformanceObserver && null !== (Lr = PerformanceObserver.supportedEntryTypes) && void 0 !== Lr && Lr.includes("first-input")) {
+              const rr = new PerformanceObserver((Lr => {
+                const [tr] = Lr.getEntries();
+                rr.disconnect(), pr(tr.name, tr.startTime, !0)
               }));
-              return void ee.observe({
+              return void rr.observe({
                 type: "first-input",
                 buffered: !0
               })
             }
-            const fe = new AbortController,
-              Ee = ee => {
-                fe.abort(), Be(ee.type, ee.timeStamp, !1)
+            const sr = new AbortController,
+              Kr = rr => {
+                sr.abort(), pr(rr.type, rr.timeStamp, !1)
               };
-            for (const Ne of YM) window.addEventListener(Ne, Ee, {
+            for (const Cr of AL) window.addEventListener(Cr, Kr, {
               capture: !0,
               passive: !0,
-              signal: fe.signal
+              signal: sr.signal
             })
-          }(((ee, Me, Pe) => {
+          }(((rr, Lr, tr) => {
             this.replay.capture("first_input", Object.fromEntries([
-              ["input_type", ee],
-              ["ms_since_page_load", Math.round(Me)],
-              ["buffered", Pe]
+              ["input_type", rr],
+              ["ms_since_page_load", Math.round(Lr)],
+              ["buffered", tr]
             ]))
           }))
         }), 100)
       }
-      onFirstInGameInput(ee, Me) {
+      onFirstInGameInput(rr, Lr) {
         this.firstInGameInputSent = !0, this.replay.capture("first_ingame_input", Object.fromEntries([
-          ["input_type", ee],
-          ["ms_since_playable", Math.round(performance.now() - Me)],
+          ["input_type", rr],
+          ["ms_since_playable", Math.round(performance.now() - Lr)],
           ["ms_since_page_load", Math.round(performance.now())]
         ]))
       }
       capturePageLoadTiming() {
-        const ee = TM(),
-          Me = performance.getEntriesByName("first-contentful-paint")[0];
+        const rr = dL(),
+          Lr = performance.getEntriesByName("first-contentful-paint")[0];
         this.replay.capture("page_load_timing", {
-          ttfb_ms: ee ? Math.round(ee.responseStart) : null,
-          first_contentful_paint_ms: Me ? Math.round(Me.startTime) : null,
-          dom_content_loaded_ms: null !== ee && void 0 !== ee && ee.domContentLoadedEventEnd ? Math.round(ee.domContentLoadedEventEnd) : null,
-          transfer_kb: ee ? Math.round(ee.transferSize / 1024) : null,
+          ttfb_ms: rr ? Math.round(rr.responseStart) : null,
+          first_contentful_paint_ms: Lr ? Math.round(Lr.startTime) : null,
+          dom_content_loaded_ms: null !== rr && void 0 !== rr && rr.domContentLoadedEventEnd ? Math.round(rr.domContentLoadedEventEnd) : null,
+          transfer_kb: rr ? Math.round(rr.transferSize / 1024) : null,
           recording_started_ms: Math.round(performance.now())
         });
-        const Pe = () => {
-          var ee, Me;
+        const tr = () => {
+          var rr, Lr;
           this.replay.capture("page_load_finished", {
-            load_ms: Math.round(null !== (ee = null === (Me = TM()) || void 0 === Me ? void 0 : Me.loadEventStart) && void 0 !== ee ? ee : performance.now())
+            load_ms: Math.round(null !== (rr = null === (Lr = dL()) || void 0 === Lr ? void 0 : Lr.loadEventStart) && void 0 !== rr ? rr : performance.now())
           })
         };
-        "complete" === document.readyState ? Pe() : window.addEventListener("load", Pe, {
+        "complete" === document.readyState ? tr() : window.addEventListener("load", tr, {
           once: !0
         })
       }
     }
-    class HM {
-      constructor(ee, Me) {
-        this.replay = ee, this.quitContext = Me, this.settings = NM.d.get("clientEscMenuOptions"), this.pendingSettings = {}, this.settingsTimer = null, this.adRequest = null, this.playingAd = null
+    class XL {
+      constructor(rr, Lr) {
+        this.replay = rr, this.quitContext = Lr, this.settings = CL.d.get("clientEscMenuOptions"), this.pendingSettings = {}, this.settingsTimer = null, this.adRequest = null, this.playingAd = null
       }
       start() {
-        FM.i.subscribe("purchaseStarted", (ee => {
+        kL.l.subscribe("purchaseStarted", (rr => {
           let {
-            product: Me
-          } = ee;
+            product: Lr
+          } = rr;
           this.replay.setFlag("purchase_intent"), this.replay.capture("purchase_started", {
-            product: Me
+            product: Lr
           })
-        })), FM.i.subscribe("purchaseEnded", (ee => {
+        })), kL.l.subscribe("purchaseEnded", (rr => {
           let {
-            outcome: Me
-          } = ee;
+            outcome: Lr
+          } = rr;
           this.replay.capture("purchase_ended", {
-            outcome: Me
+            outcome: Lr
           })
-        })), FM.i.subscribe("adRequested", (ee => {
+        })), kL.l.subscribe("adRequested", (rr => {
           let {
-            adKind: Me,
-            provider: Pe
-          } = ee;
+            adKind: Lr,
+            provider: tr
+          } = rr;
           this.adRequest = {
-            adKind: Me,
-            provider: Pe,
+            adKind: Lr,
+            provider: tr,
             atMs: performance.now()
           }
-        })), FM.i.subscribe("appManagerUpdated|soundOnFromAd", (ee => {
-          ee && null !== this.playingAd ? this.onAdFinished() : ee || null !== this.playingAd || this.onAdStarted()
-        })), FM.i.subscribe("appManagerUpdated|clientEscMenuOptions", (ee => {
-          NM.d.isApplyingDefaults ? this.settings = ee : this.onSettingsChanged(ee)
+        })), kL.l.subscribe("appManagerUpdated|soundOnFromAd", (rr => {
+          rr && null !== this.playingAd ? this.onAdFinished() : rr || null !== this.playingAd || this.onAdStarted()
+        })), kL.l.subscribe("appManagerUpdated|clientEscMenuOptions", (rr => {
+          CL.d.isApplyingDefaults ? this.settings = rr : this.onSettingsChanged(rr)
         }))
       }
       onAdStarted() {
-        var ee, Me;
-        const Pe = performance.now(),
-          Be = null !== this.adRequest && Pe - this.adRequest.atMs < 6e4 ? this.adRequest : null;
+        var rr, Lr;
+        const tr = performance.now(),
+          pr = null !== this.adRequest && tr - this.adRequest.atMs < 6e4 ? this.adRequest : null;
         this.adRequest = null, this.playingAd = {
-          ad_kind: null !== (ee = null === Be || void 0 === Be ? void 0 : Be.adKind) && void 0 !== ee ? ee : "unknown",
-          provider: null !== (Me = null === Be || void 0 === Be ? void 0 : Be.provider) && void 0 !== Me ? Me : null,
-          startedAtMs: Pe
-        }, this.replay.setFlag("ad_shown"), this.quitContext.noteAdStarted(), this.replay.capture("ad_started", this.adProperties(this.playingAd, Pe))
+          ad_kind: null !== (rr = null === pr || void 0 === pr ? void 0 : pr.adKind) && void 0 !== rr ? rr : "unknown",
+          provider: null !== (Lr = null === pr || void 0 === pr ? void 0 : pr.provider) && void 0 !== Lr ? Lr : null,
+          startedAtMs: tr
+        }, this.replay.setFlag("ad_shown"), this.quitContext.noteAdStarted(), this.replay.capture("ad_started", this.adProperties(this.playingAd, tr))
       }
       onAdFinished() {
-        const ee = performance.now(),
-          Me = this.playingAd;
-        this.playingAd = null, this.quitContext.noteAdFinished(ee), this.replay.capture("ad_finished", {
-          ...this.adProperties(Me, ee),
-          ad_ms: Math.round(ee - Me.startedAtMs)
+        const rr = performance.now(),
+          Lr = this.playingAd;
+        this.playingAd = null, this.quitContext.noteAdFinished(rr), this.replay.capture("ad_finished", {
+          ...this.adProperties(Lr, rr),
+          ad_ms: Math.round(rr - Lr.startedAtMs)
         })
       }
-      adProperties(ee, Me) {
+      adProperties(rr, Lr) {
         return {
-          ad_kind: ee.ad_kind,
-          provider: ee.provider,
-          minutes_since_page_load: Math.floor(Me / 6e4),
-          in_game: "inGame" === NM.d.get("gameState")
+          ad_kind: rr.ad_kind,
+          provider: rr.provider,
+          minutes_since_page_load: Math.floor(Lr / 6e4),
+          in_game: "inGame" === CL.d.get("gameState")
         }
       }
-      onSettingsChanged(ee) {
-        Object.assign(this.pendingSettings, function(ee, Me) {
-          const Pe = {};
-          for (const Be of Object.keys(Me)) ee[Be] !== Me[Be] && (Pe[Be] = Me[Be]);
-          return Pe
-        }(this.settings, ee)), this.settings = ee, null !== this.settingsTimer && clearTimeout(this.settingsTimer), this.settingsTimer = setTimeout((() => {
+      onSettingsChanged(rr) {
+        Object.assign(this.pendingSettings, function(rr, Lr) {
+          const tr = {};
+          for (const pr of Object.keys(Lr)) rr[pr] !== Lr[pr] && (tr[pr] = Lr[pr]);
+          return tr
+        }(this.settings, rr)), this.settings = rr, null !== this.settingsTimer && clearTimeout(this.settingsTimer), this.settingsTimer = setTimeout((() => {
           this.settingsTimer = null, Object.keys(this.pendingSettings).length > 0 && (this.replay.capture("settings_changed", {
             changed_settings: Object.keys(this.pendingSettings),
             values: this.pendingSettings
@@ -1253,257 +1253,257 @@ export const modules = {
       }
     }
 
-    function qM(ee) {
-      switch ((0, eM.s)(ee)) {
-        case MM.e.DISCORD_GUILD:
+    function ML(rr) {
+      switch ((0, rL.q)(rr)) {
+        case LL.c.DISCORD_GUILD:
           return "discord_guild";
-        case MM.e.DISCORD_DM:
+        case LL.c.DISCORD_DM:
           return "discord_dm";
         default:
-          return (0, eM.C)(ee) ? "public" : "private"
+          return (0, rL.J)(rr) ? "public" : "private"
       }
     }
-    class zM {
-      constructor(ee) {
-        this.replay = ee, this.framesThisTick = 0, this.lastTickMs = performance.now(), this.ticks = 0, this.gamesJoined = 0, this.pageEvents = void 0, this.flows = void 0, this.health = void 0, this.leaves = void 0, this.joinLoad = void 0, this.unsubscribeDeaths = () => {}, this.inputSinceActiveMarker = !1, this.firstMinutePlayedSent = !1, this.pageEvents = new xM(ee), this.leaves = new GM({
-          capture: (Me, Pe, Be) => {
-            void 0 === Be ? ee.capture(Me, Pe) : ee.captureAt(Me, Pe, Be)
+    class hL {
+      constructor(rr) {
+        this.replay = rr, this.framesThisTick = 0, this.lastTickMs = performance.now(), this.ticks = 0, this.gamesJoined = 0, this.pageEvents = void 0, this.flows = void 0, this.health = void 0, this.leaves = void 0, this.joinLoad = void 0, this.unsubscribeDeaths = () => {}, this.inputSinceActiveMarker = !1, this.firstMinutePlayedSent = !1, this.pageEvents = new IL(rr), this.leaves = new TL({
+          capture: (Lr, tr, pr) => {
+            void 0 === pr ? rr.capture(Lr, tr) : rr.captureAt(Lr, tr, pr)
           },
-          captureOnExit: (Me, Pe, Be) => {
-            ee.captureOnExit(Me, Pe, Be)
+          captureOnExit: (Lr, tr, pr) => {
+            rr.captureOnExit(Lr, tr, pr)
           },
-          onGameQuit: ee => {
+          onGameQuit: rr => {
             let {
-              reasons: Me,
-              properties: Pe
-            } = ee;
-            const Be = Pe.game_name_with_variation;
-            FM.i.cU("sessionReplayGameQuit", {
-              reasons: Me,
-              gameName: "string" === typeof Be ? Be : null
+              reasons: Lr,
+              properties: tr
+            } = rr;
+            const pr = tr.game_name_with_variation;
+            kL.l.qN("sessionReplayGameQuit", {
+              reasons: Lr,
+              gameName: "string" === typeof pr ? pr : null
             })
           },
-          isMenuOpen: iM.s,
-          isJoinAbandoned: kM.f,
+          isMenuOpen: qL.s,
+          isJoinAbandoned: yL.d,
           now: () => performance.now()
-        }), this.joinLoad = new WM(ee, this.leaves.quitContext), this.flows = function(ee, Me) {
-          return new aM(ee, Me, {
+        }), this.joinLoad = new OL(rr, this.leaves.quitContext), this.flows = function(rr, Lr) {
+          return new EL(rr, Lr, {
             now: () => performance.now(),
-            isTouchScreen: () => NM.d.get("isTouchScreen"),
-            getInputDevice: () => NM.d.get("activeInputDevice"),
+            isTouchScreen: () => CL.d.get("isTouchScreen"),
+            getInputDevice: () => CL.d.get("activeInputDevice"),
             isPointerLocked: () => null !== document.pointerLockElement,
             isPageVisible: () => !document.hidden,
-            publishStayProgress: ee => {
-              FM.i.cU("sessionReplayStayProgress", ee)
+            publishStayProgress: rr => {
+              kL.l.qN("sessionReplayStayProgress", rr)
             }
           })
-        }(ee, this.leaves.quitContext), this.health = new uM(ee, this.leaves.quitContext, this.flows)
+        }(rr, this.leaves.quitContext), this.health = new vL(rr, this.leaves.quitContext, this.flows)
       }
       start() {
-        const ee = (0, dM.d)(),
-          Me = new yM(this.replay);
-        null !== ee && Me.start(ee), this.pageEvents.capturePageLoadTiming(), this.flows.start();
-        const Pe = NM.d.get("gameState");
-        "inGame" === Pe ? this.joinConnectedGame() : "loadingScreen" !== Pe && "findingLobby" !== Pe || this.leaves.joinStarted(), this.subscribeToGameFlow(), new HM(this.replay, this.leaves.quitContext).start(), this.health.start(), this.trackInput(), this.pageEvents.startFirstInputWatch(), (0, UM.O)((() => {
+        const rr = (0, BL.e)(),
+          Lr = new WL(this.replay);
+        null !== rr && Lr.start(rr), this.pageEvents.capturePageLoadTiming(), this.flows.start();
+        const tr = CL.d.get("gameState");
+        "inGame" === tr ? this.joinConnectedGame() : "loadingScreen" !== tr && "findingLobby" !== tr || this.leaves.joinStarted(), this.subscribeToGameFlow(), new XL(this.replay, this.leaves.quitContext).start(), this.health.start(), this.trackInput(), this.pageEvents.startFirstInputWatch(), (0, RL.L)((() => {
           this.framesThisTick++
         })), setInterval((() => {
-          this.JI()
+          this.sH()
         }), 1e3), window.addEventListener("pagehide", (() => {
-          Me.flush(!0), this.leaves.pageHidden(this.replay.finalTags())
-        })), window.addEventListener("pageshow", (ee => {
-          ee.persisted && this.leaves.pageRestored()
+          Lr.flush(!0), this.leaves.pageHidden(this.replay.finalTags())
+        })), window.addEventListener("pageshow", (rr => {
+          rr.persisted && this.leaves.pageRestored()
         }))
       }
       trackInput() {
-        const ee = ee => {
-          var Me, Pe;
-          this.inputSinceActiveMarker = !0, this.leaves.quitContext.noteInput(ee.timeStamp), this.flows.input();
-          const Be = null !== (Me = null === (Pe = this.flows.stay) || void 0 === Pe ? void 0 : Pe.playableAtMs) && void 0 !== Me ? Me : null;
-          this.pageEvents.firstInGameInputSent || null === Be || this.pageEvents.onFirstInGameInput(ee.type, Be)
+        const rr = rr => {
+          var Lr, tr;
+          this.inputSinceActiveMarker = !0, this.leaves.quitContext.noteInput(rr.timeStamp), this.flows.input();
+          const pr = null !== (Lr = null === (tr = this.flows.stay) || void 0 === tr ? void 0 : tr.playableAtMs) && void 0 !== Lr ? Lr : null;
+          this.pageEvents.firstInGameInputSent || null === pr || this.pageEvents.onFirstInGameInput(rr.type, pr)
         };
-        for (const Me of ["keydown", "pointerdown", "pointermove", "wheel"]) window.addEventListener(Me, ee, {
+        for (const Lr of ["keydown", "pointerdown", "pointermove", "wheel"]) window.addEventListener(Lr, rr, {
           capture: !0,
           passive: !0
         })
       }
       subscribeToGameFlow() {
-        FM.i.subscribe("joinedGame", (ee => {
+        kL.l.subscribe("joinedGame", (rr => {
           let {
-            gameNameWithVariation: Me,
-            lobbyName: Pe
-          } = ee;
-          (0, kM.f)() || this.onJoinedGame(Me, Pe)
-        })), FM.i.subscribe("leaveGame", (() => {
-          var ee, Me;
-          const Pe = null !== (ee = null === (Me = this.flows.stay) || void 0 === Me ? void 0 : Me.name) && void 0 !== ee ? ee : null;
-          this.onLeftGame(), this.leaves.gameLeft(Pe)
-        })), FM.i.subscribe("replayViewer|replayLoaded", (() => {
-          const ee = this.flows.stay;
-          null !== ee && (this.onLeftGame(), this.leaves.gameReplayOpened(ee.name))
-        })), FM.i.subscribe("matchmakeAndPlayStepCompleted", (ee => {
+            gameNameWithVariation: Lr,
+            lobbyName: tr
+          } = rr;
+          (0, yL.d)() || this.onJoinedGame(Lr, tr)
+        })), kL.l.subscribe("leaveGame", (() => {
+          var rr, Lr;
+          const tr = null !== (rr = null === (Lr = this.flows.stay) || void 0 === Lr ? void 0 : Lr.name) && void 0 !== rr ? rr : null;
+          this.onLeftGame(), this.leaves.gameLeft(tr)
+        })), kL.l.subscribe("replayViewer|replayLoaded", (() => {
+          const rr = this.flows.stay;
+          null !== rr && (this.onLeftGame(), this.leaves.gameReplayOpened(rr.name))
+        })), kL.l.subscribe("matchmakeAndPlayStepCompleted", (rr => {
           let {
-            step: Me
-          } = ee;
-          this.joinLoad.stepCompleted(Me)
-        })), FM.i.subscribe("leftPlayPage", (() => {
+            step: Lr
+          } = rr;
+          this.joinLoad.stepCompleted(Lr)
+        })), kL.l.subscribe("leftPlayPage", (() => {
           this.leaves.playPageLeft(), this.joinLoad.ended()
-        })), FM.i.subscribe("joinFailed", (ee => {
+        })), kL.l.subscribe("joinFailed", (rr => {
           let {
-            step: Me,
-            severity: Pe
-          } = ee;
+            step: Lr,
+            severity: tr
+          } = rr;
           this.leaves.joinFailed({
-            step: Me,
-            severity: Pe,
-            game_name_with_variation: (0, gM.c)().requestedGameNameWithVariation,
+            step: Lr,
+            severity: tr,
+            game_name_with_variation: (0, SL.b)().requestedGameNameWithVariation,
             last_load_step: this.leaves.quitContext.getLastLoadStep()
           }), this.joinLoad.ended()
-        })), FM.i.subscribe("kickedForAfk", (() => {
-          var ee, Me;
-          this.leaves.kickedForAfk(null !== (ee = null === (Me = this.flows.stay) || void 0 === Me ? void 0 : Me.name) && void 0 !== ee ? ee : null)
-        })), FM.i.subscribe("unwantedLeftGame", (ee => {
+        })), kL.l.subscribe("kickedForAfk", (() => {
+          var rr, Lr;
+          this.leaves.kickedForAfk(null !== (rr = null === (Lr = this.flows.stay) || void 0 === Lr ? void 0 : Lr.name) && void 0 !== rr ? rr : null)
+        })), kL.l.subscribe("unwantedLeftGame", (rr => {
           this.leaves.disconnected(), this.replay.setFlag("disconnected"), this.replay.capture("disconnected", {
-            reason: ee.reason,
-            can_reconnect: ee.canReconnect,
-            automatically_reconnect: ee.automaticallyReconnect,
-            requires_refresh: ee.requiresRefresh
+            reason: rr.reason,
+            can_reconnect: rr.canReconnect,
+            automatically_reconnect: rr.automaticallyReconnect,
+            requires_refresh: rr.requiresRefresh
           })
-        })), FM.i.subscribe("appManagerUpdated|gameState", (ee => {
-          "loadingScreen" === ee ? this.leaves.joinStarted() : "findingLobby" === ee ? (this.leaves.joinStarted(), this.joinLoad.started(), this.replay.capture("game_loading_started", {
-            entry_source: NM.d.get("gameEntrySource")
-          }), this.flows.gameLoading()) : "inGame" === ee ? this.onPlayable() : "landingPage" === ee && (this.replay.capture("homepage_viewed"), this.replay.capture("$screen", {
+        })), kL.l.subscribe("appManagerUpdated|gameState", (rr => {
+          "loadingScreen" === rr ? this.leaves.joinStarted() : "findingLobby" === rr ? (this.leaves.joinStarted(), this.joinLoad.started(), this.replay.capture("game_loading_started", {
+            entry_source: CL.d.get("gameEntrySource")
+          }), this.flows.gameLoading()) : "inGame" === rr ? this.onPlayable() : "landingPage" === rr && (this.replay.capture("homepage_viewed"), this.replay.capture("$screen", {
             $screen_name: "homepage"
           }))
-        })), FM.i.subscribe("appManagerUpdated|gameEntrySource", (ee => {
-          "autoReconnect" !== ee && "manualReconnect" !== ee || this.replay.capture("reconnect_attempted", {
-            automatic: "autoReconnect" === ee
+        })), kL.l.subscribe("appManagerUpdated|gameEntrySource", (rr => {
+          "autoReconnect" !== rr && "manualReconnect" !== rr || this.replay.capture("reconnect_attempted", {
+            automatic: "autoReconnect" === rr
           })
-        })), FM.i.subscribe("sessionReplayPlayerKill", (ee => {
+        })), kL.l.subscribe("sessionReplayPlayerKill", (rr => {
           let {
-            killstreak: Me
-          } = ee;
+            killstreak: Lr
+          } = rr;
           this.replay.capture("player_kill", {
-            killstreak: Me
+            killstreak: Lr
           })
         }))
       }
       onPlayable() {
-        (0, kM.f)() || (0, gM.f)() || (null === this.flows.stay && this.joinConnectedGame(), this.replay.capture("game_playable", {
+        (0, yL.d)() || (0, SL.d)() || (null === this.flows.stay && this.joinConnectedGame(), this.replay.capture("game_playable", {
           ms_since_page_load: Math.round(performance.now()),
           ...this.joinLoad.playable()
         }), this.leaves.gamePlayable(), this.flows.gamePlayable())
       }
       joinConnectedGame() {
-        if ((0, gM.f)()) return;
+        if ((0, SL.d)()) return;
         const {
-          gameNameWithVariation: ee,
-          lobbyName: Me
-        } = (0, gM.c)();
-        null !== ee && null !== Me ? this.onJoinedGame(ee, Me) : console.warn("Session replay found a game playable with no game joined; not labelling it")
+          gameNameWithVariation: rr,
+          lobbyName: Lr
+        } = (0, SL.b)();
+        null !== rr && null !== Lr ? this.onJoinedGame(rr, Lr) : console.warn("Session replay found a game playable with no game joined; not labelling it")
       }
-      onJoinedGame(ee, Me) {
+      onJoinedGame(rr, Lr) {
         this.replay.takeFullSnapshot();
-        const Pe = (0, eM.C)(Me),
-          Be = NM.d.get("gameEntrySource");
-        this.gamesJoined++, this.leaves.gameJoined(), this.flows.gameJoined(this.gamesJoined, ee, "autoReconnect" === Be || "manualReconnect" === Be), "inGame" === NM.d.get("gameState") && this.flows.gamePlayable();
-        const fe = KM.clientSidePartyStateManager.getPartyInformation(),
-          Ee = {
-            game_name: (0, PM.Sb)(ee),
-            game_name_with_variation: ee,
+        const tr = (0, rL.J)(Lr),
+          pr = CL.d.get("gameEntrySource");
+        this.gamesJoined++, this.leaves.gameJoined(), this.flows.gameJoined(this.gamesJoined, rr, "autoReconnect" === pr || "manualReconnect" === pr), "inGame" === CL.d.get("gameState") && this.flows.gamePlayable();
+        const sr = NL.clientSidePartyStateManager.getPartyInformation(),
+          Kr = {
+            game_name: (0, tL.ic)(rr),
+            game_name_with_variation: rr,
             game_number: this.gamesJoined,
-            game_analytics_id: (0, BM.g)(ee, Pe),
-            is_custom_game: (0, fM.m)(ee),
-            lobby_type: qM(Me),
-            in_party: null !== fe,
-            party_size: null === fe ? 0 : fe.memberSocialPreviews.length + 1
+            game_analytics_id: (0, pL.d)(rr, tr),
+            is_custom_game: (0, sL.g)(rr),
+            lobby_type: ML(Lr),
+            in_party: null !== sr,
+            party_size: null === sr ? 0 : sr.memberSocialPreviews.length + 1
           };
-        this.replay.gameJoined(ee, Ee), this.replay.capture("game_joined", {
-          ...Ee,
-          entry_source: Be
+        this.replay.gameJoined(rr, Kr), this.replay.capture("game_joined", {
+          ...Kr,
+          entry_source: pr
         }), this.replay.capture("$screen", {
-          $screen_name: Ee.is_custom_game ? `custom: ${Ee.game_analytics_id}` : Ee.game_name
-        }), this.subscribeToDeaths(ee)
+          $screen_name: Kr.is_custom_game ? `custom: ${Kr.game_analytics_id}` : Kr.game_name
+        }), this.subscribeToDeaths(rr)
       }
       onLeftGame() {
         this.joinLoad.forgetStart();
-        const ee = this.flows.stay;
-        null !== ee && (this.replay.capture("game_left", {
-          game_name_with_variation: ee.name,
-          duration_ms: Date.now() - ee.joinedAtMs
+        const rr = this.flows.stay;
+        null !== rr && (this.replay.capture("game_left", {
+          game_name_with_variation: rr.name,
+          duration_ms: Date.now() - rr.joinedAtMs
         }), this.flows.gameLeft(), this.replay.gameLeft(), this.unsubscribeDeaths(), this.unsubscribeDeaths = () => {})
       }
-      subscribeToDeaths(ee) {
+      subscribeToDeaths(rr) {
         this.unsubscribeDeaths();
-        let Me = !0;
-        this.unsubscribeDeaths = QM.gameBridge.subscribe("localPlayerAliveSet", (Pe => {
-          const fe = Me && !Pe;
-          if (Me = Pe, fe) {
+        let Lr = !0;
+        this.unsubscribeDeaths = bL.gameBridge.subscribe("localPlayerAliveSet", (tr => {
+          const sr = Lr && !tr;
+          if (Lr = tr, sr) {
             this.leaves.quitContext.noteDeath(performance.now());
-            const [Me, Pe, fe] = QM.gameBridge.lookup("localPos", null), Ee = {
-              x: Math.round(Me),
-              y: Math.round(Pe),
-              z: Math.round(fe)
-            }, Ne = this.flows.stay, Qe = null === Ne ? {} : {
-              death_number: ++Ne.deaths,
-              seconds_since_join: Math.round((Date.now() - Ne.joinedAtMs) / 1e3)
+            const [Lr, tr, sr] = bL.gameBridge.lookup("localPos", null), Kr = {
+              x: Math.round(Lr),
+              y: Math.round(tr),
+              z: Math.round(sr)
+            }, Cr = this.flows.stay, br = null === Cr ? {} : {
+              death_number: ++Cr.deaths,
+              seconds_since_join: Math.round((Date.now() - Cr.joinedAtMs) / 1e3)
             };
             this.replay.capture("player_died", {
-              ...Ee,
-              game_name_with_variation: ee,
-              ...Qe
-            }), this.replay.addReplayMarker(Be.n.death, Ee)
+              ...Kr,
+              game_name_with_variation: rr,
+              ...br
+            }), this.replay.addReplayMarker(pr.m.death, Kr)
           }
         }))
       }
-      JI() {
+      sH() {
         this.health.attachToRender();
-        const ee = performance.now(),
-          Me = ee - this.lastTickMs,
-          Pe = Me <= 5e3,
-          fe = this.flows.stay;
-        if (null !== fe && null !== fe.playableAtMs && !document.hidden && Pe && fe.visiblePlayedMs < 6e4 && (fe.visiblePlayedMs += Me, fe.visiblePlayedMs >= 6e4)) {
-          const Me = Math.round(ee);
+        const rr = performance.now(),
+          Lr = rr - this.lastTickMs,
+          tr = Lr <= 5e3,
+          sr = this.flows.stay;
+        if (null !== sr && null !== sr.playableAtMs && !document.hidden && tr && sr.visiblePlayedMs < 6e4 && (sr.visiblePlayedMs += Lr, sr.visiblePlayedMs >= 6e4)) {
+          const Lr = Math.round(rr);
           this.replay.capture("game_played_60s", {
-            game_name_with_variation: fe.name,
-            ms_since_page_load: Me,
+            game_name_with_variation: sr.name,
+            ms_since_page_load: Lr,
             ...this.firstMinutePlayedSent ? {} : {
-              ttff_ms: Me
+              ttff_ms: Lr
             }
           }), this.firstMinutePlayedSent = !0, this.flows.played60s()
         }
-        this.flows.IK();
-        const Ee = null !== this.flows.stay && !document.hidden;
-        this.replay.addFpsSample(Ee && Pe && this.framesThisTick > 0 ? 1e3 * this.framesThisTick / Me : null);
-        const Ne = Ee ? EM.d.getLastColyseusPingMs() : null;
-        null !== Ne && this.replay.addPingSample(Ne), this.framesThisTick = 0, this.lastTickMs = ee, this.ticks++, this.ticks % 2 === 0 && (Ee && this.inputSinceActiveMarker && this.replay.addReplayMarker(Be.n.active), this.inputSinceActiveMarker = !1), this.replay.sendDueMarkers(this.ticks, 30)
+        this.flows.ON();
+        const Kr = null !== this.flows.stay && !document.hidden;
+        this.replay.addFpsSample(Kr && tr && this.framesThisTick > 0 ? 1e3 * this.framesThisTick / Lr : null);
+        const Cr = Kr ? KL.d.getLastColyseusPingMs() : null;
+        null !== Cr && this.replay.addPingSample(Cr), this.framesThisTick = 0, this.lastTickMs = rr, this.ticks++, this.ticks % 2 === 0 && (Kr && this.inputSinceActiveMarker && this.replay.addReplayMarker(pr.m.active), this.inputSinceActiveMarker = !1), this.replay.sendDueMarkers(this.ticks, 30)
       }
     }
-    var pM = Pe(1378),
-      cM = Pe(1363),
-      jM = Pe(42482);
+    var mL = tr(1344),
+      GL = tr(1330),
+      QL = tr(42271);
 
-    function sM(ee) {
-      return ee.length + 64
+    function VL(rr) {
+      return rr.length + 64
     }
-    async function hM() {
+    async function zL() {
       return new Response("{}")
     }
 
-    function tM(ee, Me, Pe) {
-      return jM.f.fetch(ee, {
+    function UL(rr, Lr, tr) {
+      return QL.h.fetch(rr, {
         method: "POST",
         headers: {
           "Content-Type": "text/plain"
         },
-        body: Me,
-        signal: (0, pM.w)(3e4)
-      }, Pe)
+        body: Lr,
+        signal: (0, mL.u)(3e4)
+      }, tr)
     }
-    class eP {
-      constructor(ee) {
-        var Me, Pe, Be;
-        let fe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this.uploadToken = ee, this.url = void 0, this.post = void 0, this.isHidden = void 0, this.queue = [], this.retries = [], this.refusedTokens = new Set, this.overflowWarned = !1, this.unloading = !1, this.sendScheduled = !1, this.url = null !== (Me = fe.url) && void 0 !== Me ? Me : `${cM.clientSideServerUrls.indexUrl}/index/replay/timeline`, this.post = null !== (Pe = fe.post) && void 0 !== Pe ? Pe : tM, this.isHidden = null !== (Be = fe.isHidden) && void 0 !== Be ? Be : () => "hidden" === document.visibilityState
+    class rt {
+      constructor(rr) {
+        var Lr, tr, pr;
+        let sr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this.uploadToken = rr, this.url = void 0, this.post = void 0, this.isHidden = void 0, this.queue = [], this.retries = [], this.refusedTokens = new Set, this.overflowWarned = !1, this.unloading = !1, this.sendScheduled = !1, this.url = null !== (Lr = sr.url) && void 0 !== Lr ? Lr : `${GL.clientSideServerUrls.indexUrl}/index/replay/timeline`, this.post = null !== (tr = sr.post) && void 0 !== tr ? tr : UL, this.isHidden = null !== (pr = sr.isHidden) && void 0 !== pr ? pr : () => "hidden" === document.visibilityState
       }
       start() {
         setInterval((() => {
@@ -1516,30 +1516,30 @@ export const modules = {
           this.unloading = !1
         }))
       }
-      add(ee) {
+      add(rr) {
         if (this.refusedTokens.has(this.uploadToken)) return;
-        const Me = function(ee) {
-            const Me = {
-              ...ee.properties
+        const Lr = function(rr) {
+            const Lr = {
+              ...rr.properties
             };
-            return void 0 !== ee.$set && (Me.$set = {
-              ...ee.properties.$set,
-              ...ee.$set
-            }), void 0 !== ee.$set_once && (Me.$set_once = {
-              ...ee.$set_once,
-              ...ee.properties.$set_once
-            }), void 0 !== ee.$unset && (Me.$unset = ee.$unset), {
-              uuid: ee.uuid,
-              event: ee.event,
-              timestampMs: ee.timestamp.getTime(),
-              properties: JSON.stringify(Me)
+            return void 0 !== rr.$set && (Lr.$set = {
+              ...rr.properties.$set,
+              ...rr.$set
+            }), void 0 !== rr.$set_once && (Lr.$set_once = {
+              ...rr.$set_once,
+              ...rr.properties.$set_once
+            }), void 0 !== rr.$unset && (Lr.$unset = rr.$unset), {
+              uuid: rr.uuid,
+              event: rr.event,
+              timestampMs: rr.timestamp.getTime(),
+              properties: JSON.stringify(Lr)
             }
-          }(ee),
-          Pe = (0, jM.g)(JSON.stringify(Me));
-        Me.properties.length > 32768 || Me.event.length > 64 || sM(this.uploadToken) + Pe > 102400 ? console.warn(`Session replay timeline event ${Me.event.slice(0,64)} is too large for index-server; dropped.`) : (this.queue.push({
+          }(rr),
+          tr = (0, QL.k)(JSON.stringify(Lr));
+        Lr.properties.length > 32768 || Lr.event.length > 64 || VL(this.uploadToken) + tr > 102400 ? console.warn(`Session replay timeline event ${Lr.event.slice(0,64)} is too large for index-server; dropped.`) : (this.queue.push({
           uploadToken: this.uploadToken,
-          event: Me,
-          bytes: Pe,
+          event: Lr,
+          bytes: tr,
           attempts: 0
         }), this.trimToCap(), this.queue.length >= 50 ? this.sendQueued() : (this.unloading || this.isHidden()) && this.sendSoon())
       }
@@ -1549,73 +1549,73 @@ export const modules = {
         })))
       }
       flush() {
-        this.retries.length > 0 && (this.queue = [...this.retries, ...this.queue].sort(((ee, Me) => ee.event.timestampMs - Me.event.timestampMs)), this.retries = []), this.sendQueued()
+        this.retries.length > 0 && (this.queue = [...this.retries, ...this.queue].sort(((rr, Lr) => rr.event.timestampMs - Lr.event.timestampMs)), this.retries = []), this.sendQueued()
       }
       sendQueued() {
         for (; this.queue.length > 0;) {
-          const ee = this.takeBatch();
-          this.refusedTokens.has(ee.uploadToken) || this.send(ee)
+          const rr = this.takeBatch();
+          this.refusedTokens.has(rr.uploadToken) || this.send(rr)
         }
       }
       trimToCap() {
-        let ee = this.retries.length + this.queue.length - 1e3;
-        if (ee <= 0) return void(this.overflowWarned = !1);
-        const Me = Math.min(ee, this.retries.length);
-        this.retries.splice(0, Me), ee -= Me, this.queue.splice(0, ee), this.overflowWarned || (this.overflowWarned = !0, console.warn("Session replay timeline queue is full; dropping its oldest events until it drains."))
+        let rr = this.retries.length + this.queue.length - 1e3;
+        if (rr <= 0) return void(this.overflowWarned = !1);
+        const Lr = Math.min(rr, this.retries.length);
+        this.retries.splice(0, Lr), rr -= Lr, this.queue.splice(0, rr), this.overflowWarned || (this.overflowWarned = !0, console.warn("Session replay timeline queue is full; dropping its oldest events until it drains."))
       }
       takeBatch() {
-        const ee = this.queue.shift(),
-          Me = [ee];
-        let Pe = sM(ee.uploadToken) + ee.bytes;
-        for (; this.queue.length > 0 && Me.length < 100 && this.queue[0].uploadToken === ee.uploadToken && Pe + this.queue[0].bytes <= 32768;) {
-          const ee = this.queue.shift();
-          Me.push(ee), Pe += ee.bytes
+        const rr = this.queue.shift(),
+          Lr = [rr];
+        let tr = VL(rr.uploadToken) + rr.bytes;
+        for (; this.queue.length > 0 && Lr.length < 100 && this.queue[0].uploadToken === rr.uploadToken && tr + this.queue[0].bytes <= 32768;) {
+          const rr = this.queue.shift();
+          Lr.push(rr), tr += rr.bytes
         }
         return {
-          uploadToken: ee.uploadToken,
-          events: Me
+          uploadToken: rr.uploadToken,
+          events: Lr
         }
       }
-      async send(ee) {
-        const Me = await this.sendOnce(ee);
-        if ("refused" === Me && this.refusedTokens.add(ee.uploadToken), "retryLater" !== Me) return;
-        const Pe = ee.events.filter((ee => ++ee.attempts < 3));
-        Pe.length < ee.events.length && console.error(`Session replay timeline: dropped ${ee.events.length-Pe.length} events after 3 attempts.`), this.retries.push(...Pe), this.trimToCap()
+      async send(rr) {
+        const Lr = await this.sendOnce(rr);
+        if ("refused" === Lr && this.refusedTokens.add(rr.uploadToken), "retryLater" !== Lr) return;
+        const tr = rr.events.filter((rr => ++rr.attempts < 3));
+        tr.length < rr.events.length && console.error(`Session replay timeline: dropped ${rr.events.length-tr.length} events after 3 attempts.`), this.retries.push(...tr), this.trimToCap()
       }
-      async sendOnce(ee) {
-        const Me = {
-            uploadToken: ee.uploadToken,
+      async sendOnce(rr) {
+        const Lr = {
+            uploadToken: rr.uploadToken,
             sentAtMs: Date.now(),
-            events: ee.events.map((ee => ee.event))
+            events: rr.events.map((rr => rr.event))
           },
-          Pe = JSON.stringify(Me);
-        let Be, fe = null;
+          tr = JSON.stringify(Lr);
+        let pr, sr = null;
         try {
-          Be = await this.post(this.url, Pe, (0, jM.g)(Pe)), Be.ok && (fe = await Be.json())
-        } catch (Ee) {
-          return console.warn("Session replay timeline upload failed.", Ee), "retryLater"
+          pr = await this.post(this.url, tr, (0, QL.k)(tr)), pr.ok && (sr = await pr.json())
+        } catch (Kr) {
+          return console.warn("Session replay timeline upload failed.", Kr), "retryLater"
         }
-        return null === fe ? 408 === Be.status || 429 === Be.status || Be.status >= 500 ? "retryLater" : (console.error(`Session replay timeline upload failed with ${Be.status}; dropped ${ee.events.length} events.`), "dropped") : "rejected" in fe ? fe.retryable ? "retryLater" : (console.warn(`Session replay timeline refused: ${fe.reason}; dropping this recording's events.`), "refused") : "sent"
+        return null === sr ? 408 === pr.status || 429 === pr.status || pr.status >= 500 ? "retryLater" : (console.error(`Session replay timeline upload failed with ${pr.status}; dropped ${rr.events.length} events.`), "dropped") : "rejected" in sr ? sr.retryable ? "retryLater" : (console.warn(`Session replay timeline refused: ${sr.reason}; dropping this recording's events.`), "refused") : "sent"
       }
     }
-    var MP = Pe(42466),
-      PP = Pe(5718),
-      BP = Pe(1478);
-    class fP {
-      constructor(ee) {
-        var Me;
-        this.tags = new te, this.fpsMonitor = void 0, this.errorLogLink = void 0, this.lastTagsJson = "", this.clockMarked = !1, this.heldMarkers = new Ne(this), this.personUpdateTimer = null, this.expectedSessionId = "", this.recorderPatched = !1, this.gameContextKeys = [], this.firstGameJoined = !1, this.timeline = void 0, this.onDomBatch = void 0;
+    var Lt = tr(42252),
+      tt = tr(5875),
+      pt = tr(1446);
+    class st {
+      constructor(rr) {
+        var Lr;
+        this.tags = new Ur, this.fpsMonitor = void 0, this.errorLogLink = void 0, this.lastTagsJson = "", this.clockMarked = !1, this.heldMarkers = new Cr(this), this.personUpdateTimer = null, this.expectedSessionId = "", this.recorderPatched = !1, this.gameContextKeys = [], this.firstGameJoined = !1, this.timeline = void 0, this.onDomBatch = void 0;
         const {
-          recording: Pe
-        } = ee;
-        this.onDomBatch = ee.onDomBatch;
-        const Qe = null !== ee.onDomBatch;
-        Qe && this.patchRecorder(), this.timeline = new eP(Pe.uploadToken, ee.dryRun ? {
-            post: hM
+          recording: tr
+        } = rr;
+        this.onDomBatch = rr.onDomBatch;
+        const br = null !== rr.onDomBatch;
+        br && this.patchRecorder(), this.timeline = new rt(tr.uploadToken, rr.dryRun ? {
+            post: zL
           } : {}), this.timeline.start(),
-          function(ee) {
-            const Me = {
-                supportedCompression: [fe.e.GZipJS],
+          function(rr) {
+            const Lr = {
+                supportedCompression: [sr.d.GZipJS],
                 hasFeatureFlags: !1,
                 sessionRecording: {
                   endpoint: "/s/"
@@ -1625,304 +1625,304 @@ export const modules = {
                 toolbarVersion: "toolbar",
                 isAuthenticated: !1
               },
-              Pe = window;
-            Pe._POSTHOG_REMOTE_CONFIG = {
-              ...Pe._POSTHOG_REMOTE_CONFIG,
-              [ee]: {
-                config: Me
+              tr = window;
+            tr._POSTHOG_REMOTE_CONFIG = {
+              ...tr._POSTHOG_REMOTE_CONFIG,
+              [rr]: {
+                config: Lr
               }
             }
-          }(ee.posthog.projectApiKey), fe.g.init(ee.posthog.projectApiKey, Le({
-            apiHost: ee.posthog.apiHost,
-            recordingId: Pe.recordingId,
-            recordDom: Qe,
-            ownOrigins: [window.location.origin, new URL(cM.clientSideServerUrls.s3Url, window.location.href).origin],
-            anonymised: Pe.anonymised,
-            showsChat: (0, Be.y)(Pe),
-            allowAutomatedBrowsers: (0, PP.b)((0, PP.g)(), !1),
-            onTimelineEvent: ee => {
-              this.timeline.add(ee), "$pageview" === ee.event && ee.properties.$current_url && this.addReplayMarker("$pageview", {
-                href: ee.properties.$current_url
+          }(rr.posthog.projectApiKey), sr.e.init(rr.posthog.projectApiKey, Pr({
+            apiHost: rr.posthog.apiHost,
+            recordingId: tr.recordingId,
+            recordDom: br,
+            ownOrigins: [window.location.origin, new URL(GL.clientSideServerUrls.s3Url, window.location.href).origin],
+            anonymised: tr.anonymised,
+            showsChat: (0, pr.D)(tr),
+            allowAutomatedBrowsers: (0, tt.b)((0, tt.f)(), !1),
+            onTimelineEvent: rr => {
+              this.timeline.add(rr), "$pageview" === rr.event && rr.properties.$current_url && this.addReplayMarker("$pageview", {
+                href: rr.properties.$current_url
               })
             },
-            onDomBatch: ee => {
-              this.takeDomBatch(ee)
+            onDomBatch: rr => {
+              this.takeDomBatch(rr)
             }
-          })), Qe && fe.g.startSessionRecording({
+          })), br && sr.e.startSessionRecording({
             sampling: !0
-          }), this.expectedSessionId = Pe.recordingId, fe.g.onSessionId((ee => {
-            ee !== this.expectedSessionId && console.warn(`Session replay: PostHog session ${ee} differs from recording ${this.expectedSessionId}; events carry recording_id.`)
+          }), this.expectedSessionId = tr.recordingId, sr.e.onSessionId((rr => {
+            rr !== this.expectedSessionId && console.warn(`Session replay: PostHog session ${rr} differs from recording ${this.expectedSessionId}; events carry recording_id.`)
           })),
-          function(ee, Me) {
+          function(rr, Lr) {
             const {
-              recording: Pe
-            } = ee, Be = {
-              ...Pe.tags,
-              site_used: Ye.siteUsed,
-              subsite_used: null !== Ye.subsiteUsed && void 0 !== Ye.subsiteUsed ? Ye.subsiteUsed : "",
-              is_iframed: Ye.isIframed,
+              recording: tr
+            } = rr, pr = {
+              ...tr.tags,
+              site_used: Ar.siteUsed,
+              subsite_used: null !== Ar.subsiteUsed && void 0 !== Ar.subsiteUsed ? Ar.subsiteUsed : "",
+              is_iframed: Ar.isIframed,
               entry_path: location.pathname,
-              ...Te(),
-              ...He(Pe, Me),
-              client_build: We.d
+              ...dr(),
+              ...Xr(tr, Lr),
+              client_build: Or.c
             };
-            fe.g.register(Be), null !== ee.videoStatus && fe.g.register({
-              replay_video_status: ee.videoStatus
-            }), fe.g.setPersonProperties(Be, {
-              ...qe("initial_", Be),
-              ...xe(Pe)
+            sr.e.register(pr), null !== rr.videoStatus && sr.e.register({
+              replay_video_status: rr.videoStatus
+            }), sr.e.setPersonProperties(pr, {
+              ...Mr("initial_", pr),
+              ...Ir(tr)
             })
-          }(ee, Qe),
-          function(ee) {
-            if (ee) return;
-            const Me = ee => {
-                fe.g.register({
-                  replay_visit_key: (0, pe.f)(ee)
+          }(rr, br),
+          function(rr) {
+            if (rr) return;
+            const Lr = rr => {
+                sr.e.register({
+                  replay_visit_key: (0, mr.f)(rr)
                 })
               },
-              Pe = (0, ze.peekVisitSessionId)();
-            null !== Pe && Me(Pe), (0, ze.onVisitStarted)(Me)
-          }(Pe.anonymised), this.fpsMonitor = new Ee.c({
-            onEpisodeStarted: ee => {
+              tr = (0, hr.peekVisitSessionId)();
+            null !== tr && Lr(tr), (0, hr.onVisitStarted)(Lr)
+          }(tr.anonymised), this.fpsMonitor = new Kr.b({
+            onEpisodeStarted: rr => {
               this.capture("low_fps_started", {
-                avg_fps: Math.round(ee)
-              }), FM.i.cU("sessionReplayLowFps", {
+                avg_fps: Math.round(rr)
+              }), kL.l.qN("sessionReplayLowFps", {
                 low: !0
               })
             },
-            onEpisodeEnded: ee => {
+            onEpisodeEnded: rr => {
               this.capture("low_fps_episode", {
-                duration_ms: ee.durationMs,
-                min_fps: ee.minFps,
-                avg_fps: ee.avgFps
-              }), FM.i.cU("sessionReplayLowFps", {
+                duration_ms: rr.durationMs,
+                min_fps: rr.minFps,
+                avg_fps: rr.avgFps
+              }), kL.l.qN("sessionReplayLowFps", {
                 low: !1
               })
             }
-          }), this.errorLogLink = new se({
-            dashboardHost: null !== (Me = ee.posthog.dashboardHost) && void 0 !== Me ? Me : ee.posthog.apiHost,
-            recordingId: Pe.recordingId,
-            getSessionId: () => fe.g.get_session_id(),
-            domRecorded: Qe,
-            captureError: (ee, Me) => {
-              this.captureClientError("logged", ee, Me)
+          }), this.errorLogLink = new Vr({
+            dashboardHost: null !== (Lr = rr.posthog.dashboardHost) && void 0 !== Lr ? Lr : rr.posthog.apiHost,
+            recordingId: tr.recordingId,
+            getSessionId: () => sr.e.get_session_id(),
+            domRecorded: br,
+            captureError: (rr, Lr) => {
+              this.captureClientError("logged", rr, Lr)
             }
-          }), (0, BP.annotateLoggedErrors)(((ee, Me) => this.errorLogLink.annotate(ee, Me))), new zM(this).start()
+          }), (0, pt.annotateLoggedErrors)(((rr, Lr) => this.errorLogLink.annotate(rr, Lr))), new hL(this).start()
       }
-      capture(ee) {
-        let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        fe.g.capture(ee, Me)
+      capture(rr) {
+        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        sr.e.capture(rr, Lr)
       }
-      captureAt(ee, Me, Pe) {
-        fe.g.capture(ee, Me, {
-          timestamp: new Date(Pe)
+      captureAt(rr, Lr, tr) {
+        sr.e.capture(rr, Lr, {
+          timestamp: new Date(tr)
         })
       }
-      captureOnExit(ee, Me) {
-        let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-        fe.g.capture(ee, Me, {
-          timestamp: new Date(Pe)
+      captureOnExit(rr, Lr) {
+        let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
+        sr.e.capture(rr, Lr, {
+          timestamp: new Date(tr)
         })
       }
-      captureClientError(ee, Me, Pe) {
+      captureClientError(rr, Lr, tr) {
         this.setFlag("had_error"), this.capture("client_error", {
-          kind: ee,
-          message: Ze(Me).slice(0, 300),
+          kind: rr,
+          message: wr(Lr).slice(0, 300),
           source: null,
           error_name: null,
-          ...Pe
+          ...tr
         })
       }
       takeFullSnapshot() {
         if (this.tryFullSnapshot()) return;
-        const ee = performance.now() + 1500,
-          Me = setInterval((() => {
-            (this.tryFullSnapshot() || performance.now() >= ee) && clearInterval(Me)
+        const rr = performance.now() + 1500,
+          Lr = setInterval((() => {
+            (this.tryFullSnapshot() || performance.now() >= rr) && clearInterval(Lr)
           }), 100)
       }
-      setVideoStatus(ee, Me) {
-        fe.g.register({
-          replay_video_status: ee
+      setVideoStatus(rr, Lr) {
+        sr.e.register({
+          replay_video_status: rr
         });
-        const Pe = "stopped_cellular" === ee ? "cellular" : "stopped_error" === ee ? "error" : null;
-        null !== Pe && (this.capture("replay_video_stopped", {
-          reason: Pe,
-          detail: null === Me ? null : Ze(Me).slice(0, 300)
+        const tr = "stopped_cellular" === rr ? "cellular" : "stopped_error" === rr ? "error" : null;
+        null !== tr && (this.capture("replay_video_stopped", {
+          reason: tr,
+          detail: null === Lr ? null : wr(Lr).slice(0, 300)
         }), this.addReplayMarker("replay_video_stopped", {
-          reason: Pe
+          reason: tr
         }))
       }
-      setVideoPaused(ee, Me) {
-        this.heldMarkers.add(Be.n.videoPaused, {
-          paused: ee,
-          grabMs: Math.round(10 * Me) / 10
+      setVideoPaused(rr, Lr) {
+        this.heldMarkers.add(pr.m.videoPaused, {
+          paused: rr,
+          grabMs: Math.round(10 * Lr) / 10
         })
       }
       stopDomRecording() {
-        fe.g.stopSessionRecording(), fe.g.register({
+        sr.e.stopSessionRecording(), sr.e.register({
           dom_recorded: !1
         })
       }
       optOut() {
-        this.stopDomRecording(), fe.g.set_config({
+        this.stopDomRecording(), sr.e.set_config({
           before_send: () => null
         })
       }
-      takeDomBatch(ee) {
-        null !== this.onDomBatch ? this.onDomBatch(ee) : console.warn("Session replay: posthog-js recorded the page of an events-only recording; dropped it")
+      takeDomBatch(rr) {
+        null !== this.onDomBatch ? this.onDomBatch(rr) : console.warn("Session replay: posthog-js recorded the page of an events-only recording; dropped it")
       }
       tryFullSnapshot() {
-        var ee;
-        return !(null === (ee = fe.g.sessionRecording) || void 0 === ee || !ee.started) && (Ce().rrweb.record.takeFullSnapshot(), !0)
+        var rr;
+        return !(null === (rr = sr.e.sessionRecording) || void 0 === rr || !rr.started) && (or().rrweb.record.takeFullSnapshot(), !0)
       }
       patchRecorder() {
         this.recorderPatched || (this.recorderPatched = !0, function() {
-          const ee = Ce().rrwebPlugins,
-            Me = ee.getRecordConsolePlugin;
-          ee.getRecordConsolePlugin = () => Me({
+          const rr = or().rrwebPlugins,
+            Lr = rr.getRecordConsolePlugin;
+          rr.getRecordConsolePlugin = () => Lr({
             level: ["warn", "error", "assert"]
           })
         }(), this.markClockOnFullSnapshots())
       }
       markClockOnFullSnapshots() {
-        const ee = Ce().rrweb.record,
-          Me = ee.takeFullSnapshot;
-        ee.takeFullSnapshot = ee => {
-          Me(ee), this.markClock()
+        const rr = or().rrweb.record,
+          Lr = rr.takeFullSnapshot;
+        rr.takeFullSnapshot = rr => {
+          Lr(rr), this.markClock()
         }
       }
       markClock() {
-        this.clockMarked = this.addReplayMarker(Be.n.clock, {
-          epochMs: (0, MP.b)(),
+        this.clockMarked = this.addReplayMarker(pr.m.clock, {
+          epochMs: (0, Lt.c)(),
           perfNowMs: performance.now()
         }) || this.clockMarked
       }
-      sendDueMarkers(ee, Me) {
-        this.clockMarked && ee % Me !== 0 || this.markClock(), this.heldMarkers.send()
+      sendDueMarkers(rr, Lr) {
+        this.clockMarked && rr % Lr !== 0 || this.markClock(), this.heldMarkers.send()
       }
-      addReplayMarker(ee) {
-        var Me, Pe;
-        let Be = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return (!(arguments.length > 2 && void 0 !== arguments[2] && arguments[2]) || fe.g.sessionRecordingStarted()) && null !== (Me = null === (Pe = fe.g.sessionRecording) || void 0 === Pe ? void 0 : Pe.tryAddCustomEvent(ee, Be)) && void 0 !== Me && Me
+      addReplayMarker(rr) {
+        var Lr, tr;
+        let pr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return (!(arguments.length > 2 && void 0 !== arguments[2] && arguments[2]) || sr.e.sessionRecordingStarted()) && null !== (Lr = null === (tr = sr.e.sessionRecording) || void 0 === tr ? void 0 : tr.tryAddCustomEvent(rr, pr)) && void 0 !== Lr && Lr
       }
-      gameJoined(ee, Me) {
-        this.unregisterGameContext(), this.gameContextKeys = Object.keys(Me), fe.g.register(Me), this.firstGameJoined || (this.firstGameJoined = !0, fe.g.setPersonProperties(void 0, {
-          first_game_ever: Me.game_name,
-          first_game_ever_with_variation: Me.game_name_with_variation,
-          first_game_ever_analytics_id: Me.game_analytics_id
-        })), this.tags.gameJoined(ee, Date.now()), this.updateTags()
+      gameJoined(rr, Lr) {
+        this.unregisterGameContext(), this.gameContextKeys = Object.keys(Lr), sr.e.register(Lr), this.firstGameJoined || (this.firstGameJoined = !0, sr.e.setPersonProperties(void 0, {
+          first_game_ever: Lr.game_name,
+          first_game_ever_with_variation: Lr.game_name_with_variation,
+          first_game_ever_analytics_id: Lr.game_analytics_id
+        })), this.tags.gameJoined(rr, Date.now()), this.updateTags()
       }
       gameLeft() {
         this.unregisterGameContext(), this.tags.gameLeft(Date.now()), this.fpsMonitor.endEpisode(Date.now()), this.updateTags()
       }
-      setFlag(ee) {
-        this.tags.setFlag(ee) && this.updateTags()
+      setFlag(rr) {
+        this.tags.setFlag(rr) && this.updateTags()
       }
-      addHitch(ee) {
-        this.tags.addHitch(ee) && this.updateTags()
+      addHitch(rr) {
+        this.tags.addHitch(rr) && this.updateTags()
       }
-      setSessionProperties(ee) {
-        let Me = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        fe.g.register(ee), Me && fe.g.setPersonProperties(ee)
+      setSessionProperties(rr) {
+        let Lr = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        sr.e.register(rr), Lr && sr.e.setPersonProperties(rr)
       }
-      addPingSample(ee) {
-        this.tags.addPingSample(ee) && this.updateTags()
+      addPingSample(rr) {
+        this.tags.addPingSample(rr) && this.updateTags()
       }
-      addFpsSample(ee) {
-        this.fpsMonitor.addSample(ee, Date.now());
-        const Me = this.fpsMonitor.getTags();
-        null !== Me && (this.tags.setFpsTags(Me), this.updateTags())
+      addFpsSample(rr) {
+        this.fpsMonitor.addSample(rr, Date.now());
+        const Lr = this.fpsMonitor.getTags();
+        null !== Lr && (this.tags.setFpsTags(Lr), this.updateTags())
       }
-      addUnboundKeyPresses(ee) {
-        this.tags.addUnboundKeyPresses(ee), this.updateTags()
+      addUnboundKeyPresses(rr) {
+        this.tags.addUnboundKeyPresses(rr), this.updateTags()
       }
       finalTags() {
         return this.fpsMonitor.endEpisode(Date.now()), this.tags.toProperties(Date.now())
       }
       updateTags() {
-        const ee = this.tags.toProperties(),
-          Me = JSON.stringify(ee);
-        Me !== this.lastTagsJson && (this.lastTagsJson = Me, fe.g.register(ee), null === this.personUpdateTimer && (this.personUpdateTimer = setTimeout((() => {
-          this.personUpdateTimer = null, fe.g.setPersonProperties(this.tags.toProperties())
+        const rr = this.tags.toProperties(),
+          Lr = JSON.stringify(rr);
+        Lr !== this.lastTagsJson && (this.lastTagsJson = Lr, sr.e.register(rr), null === this.personUpdateTimer && (this.personUpdateTimer = setTimeout((() => {
+          this.personUpdateTimer = null, sr.e.setPersonProperties(this.tags.toProperties())
         }), 0)))
       }
       unregisterGameContext() {
-        for (const ee of this.gameContextKeys) fe.g.unregister(ee);
+        for (const rr of this.gameContextKeys) sr.e.unregister(rr);
         this.gameContextKeys = []
       }
     }
   },
-  42466: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ee
+  42252: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => Kr
     });
-    const Be = 20;
-    let fe = Date.now() - performance.now();
+    const pr = 20;
+    let sr = Date.now() - performance.now();
 
-    function Ee() {
-      const ee = performance.now(),
-        Me = Date.now();
-      return Math.abs(Me - (ee + fe)) > Be && (fe = Me - ee), ee + fe
+    function Kr() {
+      const rr = performance.now(),
+        Lr = Date.now();
+      return Math.abs(Lr - (rr + sr)) > pr && (sr = Lr - rr), rr + sr
     }
   },
-  42482: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Be,
-      f: () => Ee,
-      g: () => fe
+  42271: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => pr,
+      h: () => Kr,
+      k: () => sr
     });
-    const Be = 32768;
+    const pr = 32768;
 
-    function fe(ee) {
-      return (new TextEncoder).encode(ee).byteLength
+    function sr(rr) {
+      return (new TextEncoder).encode(rr).byteLength
     }
-    const Ee = new class {
+    const Kr = new class {
       constructor() {
         this.inFlightBytes = 0, this.inFlightLabels = new Map
       }
-      async fetch(ee, Me, Pe, Be) {
-        if (this.inFlightBytes + Pe > 49152) return await fetch(ee, Me);
-        this.inFlightBytes += Pe, this.countLabel(Be, 1);
-        const fe = () => {
-          this.inFlightBytes -= Pe, this.countLabel(Be, -1)
+      async fetch(rr, Lr, tr, pr) {
+        if (this.inFlightBytes + tr > 49152) return await fetch(rr, Lr);
+        this.inFlightBytes += tr, this.countLabel(pr, 1);
+        const sr = () => {
+          this.inFlightBytes -= tr, this.countLabel(pr, -1)
         };
-        let Ee;
+        let Kr;
         try {
-          Ee = await fetch(ee, {
-            ...Me,
+          Kr = await fetch(rr, {
+            ...Lr,
             keepalive: !0
           })
-        } catch (Qe) {
-          var Ne;
-          if (fe(), null !== (Ne = Me.signal) && void 0 !== Ne && Ne.aborted) throw Qe;
-          return console.info("Session replay keepalive request failed; retrying without keepalive.", Qe), await fetch(ee, Me)
+        } catch (br) {
+          var Cr;
+          if (sr(), null !== (Cr = Lr.signal) && void 0 !== Cr && Cr.aborted) throw br;
+          return console.info("Session replay keepalive request failed; retrying without keepalive.", br), await fetch(rr, Lr)
         }
-        return fe(), Ee
+        return sr(), Kr
       }
-      isInFlight(ee) {
-        var Me;
-        return (null !== (Me = this.inFlightLabels.get(ee)) && void 0 !== Me ? Me : 0) > 0
+      isInFlight(rr) {
+        var Lr;
+        return (null !== (Lr = this.inFlightLabels.get(rr)) && void 0 !== Lr ? Lr : 0) > 0
       }
-      sendBeacon(ee, Me) {
-        const Pe = fe(Me);
-        return !(this.inFlightBytes + Pe > 57344) && this.beaconSent(navigator.sendBeacon(ee, new Blob([Me], {
+      sendBeacon(rr, Lr) {
+        const tr = sr(Lr);
+        return !(this.inFlightBytes + tr > 57344) && this.beaconSent(navigator.sendBeacon(rr, new Blob([Lr], {
           type: "text/plain"
-        })), Pe)
+        })), tr)
       }
-      sendUploadBeacon(ee, Me, Pe) {
-        return !(this.inFlightBytes + Pe > 40960) && this.beaconSent(navigator.sendBeacon(ee, Me), Pe)
+      sendUploadBeacon(rr, Lr, tr) {
+        return !(this.inFlightBytes + tr > 40960) && this.beaconSent(navigator.sendBeacon(rr, Lr), tr)
       }
-      countLabel(ee, Me) {
-        var Pe;
-        void 0 !== ee && this.inFlightLabels.set(ee, (null !== (Pe = this.inFlightLabels.get(ee)) && void 0 !== Pe ? Pe : 0) + Me)
+      countLabel(rr, Lr) {
+        var tr;
+        void 0 !== rr && this.inFlightLabels.set(rr, (null !== (tr = this.inFlightLabels.get(rr)) && void 0 !== tr ? tr : 0) + Lr)
       }
-      beaconSent(ee, Me) {
-        return ee && (this.inFlightBytes += Me, setTimeout((() => {
-          this.inFlightBytes -= Me
-        }), 1e4)), ee
+      beaconSent(rr, Lr) {
+        return rr && (this.inFlightBytes += Lr, setTimeout((() => {
+          this.inFlightBytes -= Lr
+        }), 1e4)), rr
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

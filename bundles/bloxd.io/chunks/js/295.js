@@ -1,789 +1,1710 @@
 export const id = 295;
 export const ids = [295];
 export const modules = {
-  42531: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => ge
+  42124: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      default: () => jL
     });
-    var Be = Pe(5732);
-    const fe = ["recordings", "videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail"];
+    const pr = 2.5,
+      sr = 1500,
+      Kr = {
+        jingle: 3,
+        scatter: 2,
+        reindeer: 0,
+        mistletoe: 0
+      };
+    var Cr = tr(72),
+      br = tr(3672),
+      kr = tr(1218),
+      Sr = tr.n(kr),
+      Rr = tr(38839),
+      Nr = tr(1317),
+      yr = tr(1669);
 
-    function Ee(ee) {
-      return new Promise(((Me, Pe) => {
-        ee.onsuccess = () => {
-          Me(ee.result)
-        }, ee.onerror = () => {
-          Pe(ee.error)
+    function qr(rr, Lr) {
+      (0, Cr.useLayoutEffect)((() => {
+        if (!Lr) return;
+        const tr = document.documentElement.classList;
+        return tr.add(rr), () => {
+          tr.remove(rr)
         }
-      }))
+      }), [rr, Lr])
     }
-
-    function Ne(ee) {
-      return new Promise(((Me, Pe) => {
-        ee.oncomplete = () => {
-          Me()
-        }, ee.onerror = () => {
-          Pe(ee.error)
-        }, ee.onabort = () => {
-          var Me;
-          Pe(null !== (Me = ee.error) && void 0 !== Me ? Me : new Error("IndexedDB transaction aborted"))
-        }
-      }))
-    }
-
-    function Qe(ee) {
-      return IDBKeyRange.bound([ee], [ee, []])
-    }
-
-    function Fe(ee, Me) {
-      return IDBKeyRange.bound([ee, Me], [ee, Me, []])
-    }
-    class ge {
+    var Br = tr(38865),
+      ar = tr(33);
+    const er = "fortsRoundChanged",
+      Zr = "fortsSelfChanged",
+      vr = "fortsToastChanged",
+      wr = "fortsMarkersChanged",
+      xr = "fortsRoundEndChanged",
+      jr = "fortsFrozenByChanged",
+      gr = "fortsItemChanged",
+      cr = "fortsBoardChanged";
+    class lr {
       constructor() {
-        this.db = null, this.opening = null, this.failed = !1, this.tailRecordings = new Set
+        this.round = {
+          wire: ["none"],
+          endsAt: 0
+        }, this.self = {
+          reloadEndsAt: 0,
+          reloadMs: 1,
+          frozenEndsAt: 0,
+          frozenMs: 1,
+          thawing: !1,
+          protectedEndsAt: 0,
+          frost: 0,
+          frostMax: 1
+        }, this.toasts = {
+          plate: null,
+          big: null,
+          intro: null
+        }, this.markers = [], this.markersAt = 0, this.roundEnd = {
+          wire: ["none"],
+          key: 0,
+          nextAt: 0
+        }, this.frozenBy = ["", 0, 0], this.item = {
+          item: "",
+          charges: 0,
+          endsAt: 0,
+          ms: 1
+        }, this.board = ["", []], this.toastKey = 0
       }
-      get working() {
-        return !this.failed
+      receiveRound(rr) {
+        let Lr = "round" === rr[0] && "starting" !== rr[5] ? performance.now() + rr[4] : 0;
+        const tr = this.round.endsAt;
+        0 !== Lr && 0 !== tr && Math.abs(Lr - tr) < 1e3 && (Lr = tr), this.round = {
+          wire: rr,
+          endsAt: Lr
+        }, "round" === rr[0] && "none" !== this.roundEnd.wire[0] && this.receiveRoundEnd(["none"]), ar.l.qN(er, this.round, !0)
       }
-      static get supported() {
-        try {
-          return "undefined" !== typeof indexedDB
-        } catch {
-          return !1
-        }
+      receiveSelf(rr) {
+        let [Lr, tr, pr, sr, Kr, Cr, br] = rr;
+        const kr = performance.now(),
+          Sr = this.self.frozenEndsAt > kr;
+        this.self = {
+          reloadEndsAt: kr + Lr,
+          reloadMs: Math.max(1, tr),
+          frozenEndsAt: pr > 0 ? kr + pr : 0,
+          frozenMs: pr > 0 ? Sr ? this.self.frozenMs : pr : 1,
+          thawing: sr,
+          protectedEndsAt: Kr > 0 ? kr + Kr : 0,
+          frost: Cr,
+          frostMax: Math.max(1, br)
+        }, ar.l.qN(Zr, this.self, !0)
       }
-      putRecording(ee) {
-        this.write(["recordings"], (Me => {
-          Me.objectStore("recordings").put(ee)
-        }))
-      }
-      putVideoSequence(ee, Me, Pe) {
-        this.write(["recordings", "videoSequences"], (Be => {
-          Be.objectStore("recordings").put(ee), Be.objectStore("videoSequences").put({
-            recordingId: ee.recordingId,
-            segmentId: Me,
-            sequence: Pe
-          })
-        }))
-      }
-      appendVideo(ee, Me) {
-        this.write(["videoHeaders", "videoChunks"], (Pe => {
-          Pe.objectStore("videoHeaders").put(ee);
-          const Be = Pe.objectStore("videoChunks");
-          for (const ee of Me) Be.put(ee)
-        }))
-      }
-      putVideoProgress(ee, Me) {
-        this.write(["videoProgress", "videoChunks"], (Pe => {
-          if (Pe.objectStore("videoProgress").put(ee), Me > 0) {
-            const {
-              recordingId: Be,
-              segmentId: fe
-            } = ee;
-            Pe.objectStore("videoChunks").delete(IDBKeyRange.bound([Be, fe, 0], [Be, fe, Me], !1, !0))
+      receiveToast(rr) {
+        this.toasts = {
+          ...this.toasts,
+          [rr[0]]: {
+            wire: rr,
+            key: ++this.toastKey,
+            until: performance.now() + rr[4]
           }
-        }))
+        }, ar.l.qN(vr, this.toasts, !0)
       }
-      removeVideoChunks(ee, Me) {
-        this.write(["videoChunks"], (Pe => {
-          Pe.objectStore("videoChunks").delete(Fe(ee, Me))
-        }))
+      receiveMarkers(rr) {
+        this.markers = rr, this.markersAt = performance.now(), ar.l.qN(wr, this.markers, !0)
       }
-      removeVideo(ee, Me) {
-        this.write(["videoHeaders", "videoChunks", "videoSequences", "videoProgress"], (Pe => {
-          Pe.objectStore("videoHeaders").delete([ee, Me]), Pe.objectStore("videoChunks").delete(Fe(ee, Me)), Pe.objectStore("videoSequences").delete([ee, Me]), Pe.objectStore("videoProgress").delete([ee, Me])
-        }))
+      receiveRoundEnd(rr) {
+        const Lr = "roundEnd" === rr[0] ? performance.now() + rr[6] : 0;
+        this.roundEnd = {
+          wire: rr,
+          key: this.roundEnd.key + 1,
+          nextAt: Lr
+        }, ar.l.qN(xr, this.roundEnd, !0)
       }
-      putTelemetry(ee) {
-        this.write(["telemetry"], (Me => {
-          Me.objectStore("telemetry").put(ee)
-        }))
+      receiveItem(rr) {
+        let [Lr, tr, pr, sr] = rr;
+        this.item = {
+          item: Lr,
+          charges: tr,
+          endsAt: performance.now() + pr,
+          ms: Math.max(1, sr)
+        }, ar.l.qN(gr, this.item, !0)
       }
-      removeTelemetry(ee, Me) {
-        this.write(["telemetry"], (Pe => {
-          Pe.objectStore("telemetry").delete([ee, Me])
-        }))
+      receiveBoard(rr) {
+        this.board = rr, ar.l.qN(cr, this.board, !0)
       }
-      putDom(ee) {
-        this.write(["dom"], (Me => {
-          Me.objectStore("dom").put(ee)
-        }))
-      }
-      queueDom(ee, Me, Pe) {
-        this.write(["recordings", "dom", "domTail"], (Be => {
-          Be.objectStore("recordings").put(ee), Be.objectStore("dom").put(Me), Be.objectStore("domTail").delete(Fe(Me.recordingId, Pe))
-        }), (Be => {
-          console.warn(`Session replay couldn't journal page recording chunk ${Me.sequence}; a closing tab may lose it.`, Be), this.write(["recordings", "domTail"], (Be => {
-            Be.objectStore("recordings").put(ee), Be.objectStore("domTail").delete(Fe(Me.recordingId, Pe))
-          }))
-        }))
-      }
-      putDomTail(ee) {
-        this.tailRecordings.add(ee.recordingId), this.write(["domTail"], (Me => {
-          Me.objectStore("domTail").put(ee)
-        }))
-      }
-      removeDomTail(ee, Me) {
-        this.write(["domTail"], (Pe => {
-          Pe.objectStore("domTail").delete(Fe(ee, Me))
-        }))
-      }
-      removeDom(ee, Me) {
-        this.write(["dom"], (Pe => {
-          Pe.objectStore("dom").delete([ee, Me])
-        }))
-      }
-      async listRecordings() {
-        const ee = await this.open();
-        return await Ee(ee.transaction("recordings", "readonly").objectStore("recordings").getAll())
-      }
-      async read(ee) {
-        const Me = (await this.open()).transaction(["videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail"], "readonly"),
-          Pe = Qe(ee.recordingId),
-          Be = ee => Ee(Me.objectStore(ee).getAll(Pe)),
-          [fe, Ne, Fe, ge, Ue, Ke, ke] = await Promise.all([Be("videoHeaders"), Be("videoChunks"), Be("videoSequences"), Be("videoProgress"), Be("telemetry"), Be("dom"), Be("domTail")]);
-        return {
-          recording: ee,
-          telemetry: Ue,
-          dom: Ke,
-          domTails: ke,
-          video: fe.map((ee => {
-            var Me, Pe, Be;
-            return {
-              header: ee,
-              sequence: null !== (Me = null === (Pe = Fe.find((Me => Me.segmentId === ee.segmentId))) || void 0 === Pe ? void 0 : Pe.sequence) && void 0 !== Me ? Me : null,
-              progress: null !== (Be = ge.find((Me => Me.segmentId === ee.segmentId))) && void 0 !== Be ? Be : null,
-              chunks: Ne.filter((Me => Me.segmentId === ee.segmentId))
-            }
-          }))
-        }
-      }
-      async deleteRecording(ee) {
-        const Me = (await this.open()).transaction([...fe], "readwrite");
-        Me.objectStore("recordings").delete(ee);
-        for (const Pe of fe.slice(1)) Me.objectStore(Pe).delete(Qe(ee));
-        await Ne(Me)
-      }
-      async forgetSent(ee, Me) {
-        const Pe = (await this.open()).transaction([...fe], "readwrite"),
-          {
-            recordingId: Be
-          } = ee;
-        Pe.objectStore("recordings").put(ee);
-        for (const fe of Me.videoSegmentIds) Pe.objectStore("videoHeaders").delete([Be, fe]), Pe.objectStore("videoChunks").delete(Fe(Be, fe)), Pe.objectStore("videoSequences").delete([Be, fe]), Pe.objectStore("videoProgress").delete([Be, fe]);
-        for (const fe of Me.telemetrySequences) Pe.objectStore("telemetry").delete([Be, fe]);
-        for (const fe of Me.domSequences) Pe.objectStore("dom").delete([Be, fe]);
-        for (const fe of Me.domTailChunks) Pe.objectStore("domTail").delete(Fe(Be, fe));
-        await Ne(Pe)
-      }
-      write(ee, Me) {
-        let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ee => {
-          this.fail(ee)
-        };
-        if (this.failed) return;
-        const Be = Be => {
-          try {
-            var fe;
-            const Ee = Be.transaction(ee, "readwrite");
-            Me(Ee), null === (fe = Ee.commit) || void 0 === fe || fe.call(Ee), Ne(Ee).catch(Pe)
-          } catch (Ee) {
-            Pe(Ee)
-          }
-        };
-        null === this.db ? this.open().then(Be, (ee => {
-          this.fail(ee)
-        })) : Be(this.db)
-      }
-      fail(ee) {
-        this.failed || (this.failed = !0, console.warn("Session replay can't keep its upload journal; what a closing tab leaves unsent will be lost.", ee), this.dropTails())
-      }
-      dropTails() {
-        if (null === this.db || 0 === this.tailRecordings.size) return;
-        const ee = ee => {
-          console.warn("Session replay couldn't drop its page recording tails from its upload journal.", ee)
-        };
-        try {
-          const Me = this.db.transaction(["domTail"], "readwrite");
-          for (const ee of this.tailRecordings) Me.objectStore("domTail").delete(Qe(ee));
-          Ne(Me).catch(ee)
-        } catch (Me) {
-          ee(Me)
-        }
-      }
-      open() {
-        return this.opening ??= new Promise(((ee, Me) => {
-          const Pe = indexedDB.open(Be.k, 4);
-          Pe.onupgradeneeded = ee => {
-            const Me = Pe.result;
-            ee.oldVersion < 1 && (Me.createObjectStore("recordings", {
-              keyPath: "recordingId"
-            }), Me.createObjectStore("videoHeaders", {
-              keyPath: ["recordingId", "segmentId"]
-            }), Me.createObjectStore("videoChunks", {
-              keyPath: ["recordingId", "segmentId", "index"]
-            }), Me.createObjectStore("videoSequences", {
-              keyPath: ["recordingId", "segmentId"]
-            }), Me.createObjectStore("telemetry", {
-              keyPath: ["recordingId", "sequence"]
-            })), ee.oldVersion < 2 && Me.createObjectStore("videoProgress", {
-              keyPath: ["recordingId", "segmentId"]
-            }), ee.oldVersion < 3 && Me.createObjectStore("dom", {
-              keyPath: ["recordingId", "sequence"]
-            }), Me.createObjectStore("domTail", {
-              keyPath: ["recordingId", "chunkIndex", "fromChar"]
-            })
-          };
-          let fe = !1;
-          Pe.onblocked = () => {
-            fe = !0, Me(new Error("An older tab holds the upload journal at an earlier version"))
-          }, Pe.onsuccess = () => {
-            fe ? Pe.result.close() : (this.db = Pe.result, this.db.onversionchange = () => {
-              var ee;
-              this.dropTails(), null === (ee = this.db) || void 0 === ee || ee.close(), this.db = null, this.opening = null
-            }, ee(Pe.result))
-          }, Pe.onerror = () => {
-            Me(Pe.error)
-          }
-        })), this.opening
+      receiveFrozenBy(rr) {
+        this.frozenBy = rr, ar.l.qN(jr, this.frozenBy, !0)
       }
     }
-  },
-  42498: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Fe,
-      e: () => Ee,
-      i: () => Qe
-    });
-    var Be = Pe(42482);
-    const fe = new TextEncoder;
+    var fr = tr(1423);
 
-    function Ee(ee, Me) {
-      return new Blob([fe.encode(`${JSON.stringify(ee)}\n`), Me], {
-        type: "text/plain"
+    function ur(rr) {
+      let {
+        className: Lr
+      } = rr;
+      return (0, fr.jsx)("svg", {
+        className: Lr,
+        viewBox: "-12 -12 24 24",
+        "aria-hidden": !0,
+        children: (0, fr.jsx)("g", {
+          stroke: "currentColor",
+          strokeWidth: "2.2",
+          strokeLinecap: "round",
+          fill: "none",
+          children: [0, 60, 120].map((rr => (0, fr.jsxs)("g", {
+            transform: `rotate(${rr})`,
+            children: [(0, fr.jsx)("line", {
+              x1: "0",
+              y1: "-10",
+              x2: "0",
+              y2: "10"
+            }), (0, fr.jsx)("polyline", {
+              points: "-3,-8 0,-5 3,-8"
+            }), (0, fr.jsx)("polyline", {
+              points: "-3,8 0,5 3,8"
+            })]
+          }, rr)))
+        })
       })
     }
-    class Ne {
-      constructor(ee, Me) {
-        let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
-        this.token = ee, this.relay = Me, this.nowMs = Pe, this.refused = !1, this.skipUntilMs = 0
+
+    function Hr(rr) {
+      let {
+        className: Lr
+      } = rr;
+      return (0, fr.jsxs)("svg", {
+        className: Lr,
+        viewBox: "0 0 24 28",
+        "aria-hidden": !0,
+        children: [(0, fr.jsx)("circle", {
+          cx: "12",
+          cy: "19",
+          r: "7.5",
+          fill: "currentColor"
+        }), (0, fr.jsx)("circle", {
+          cx: "12",
+          cy: "8.5",
+          r: "5",
+          fill: "currentColor"
+        }), (0, fr.jsx)("rect", {
+          x: "7",
+          y: "1",
+          width: "10",
+          height: "3",
+          fill: "#2b2f3a"
+        }), (0, fr.jsx)("circle", {
+          cx: "10.2",
+          cy: "8",
+          r: "0.9",
+          fill: "#2b2f3a"
+        }), (0, fr.jsx)("circle", {
+          cx: "13.8",
+          cy: "8",
+          r: "0.9",
+          fill: "#2b2f3a"
+        }), (0, fr.jsx)("path", {
+          d: "M12 9.5 L16.5 10.6 L12 11.1 Z",
+          fill: "#f08a24"
+        }), (0, fr.jsx)("rect", {
+          x: "6.5",
+          y: "12.6",
+          width: "11",
+          height: "2.2",
+          fill: "#d7263d"
+        })]
+      })
+    }
+
+    function Er(rr) {
+      let {
+        className: Lr
+      } = rr;
+      return (0, fr.jsxs)("svg", {
+        className: Lr,
+        viewBox: "0 0 24 24",
+        "aria-hidden": !0,
+        children: [(0, fr.jsx)("rect", {
+          x: "3",
+          y: "9",
+          width: "18",
+          height: "13",
+          fill: "#d7263d"
+        }), (0, fr.jsx)("rect", {
+          x: "2",
+          y: "6",
+          width: "20",
+          height: "4.5",
+          fill: "#e63b50"
+        }), (0, fr.jsx)("rect", {
+          x: "10.5",
+          y: "6",
+          width: "3",
+          height: "16",
+          fill: "#ffd34d"
+        }), (0, fr.jsx)("path", {
+          d: "M12 6 C9 1 4.5 3 7 6 Z M12 6 C15 1 19.5 3 17 6 Z",
+          fill: "#ffd34d"
+        })]
+      })
+    }
+
+    function Yr(rr) {
+      let {
+        className: Lr
+      } = rr;
+      return (0, fr.jsx)("svg", {
+        className: Lr,
+        viewBox: "0 0 24 24",
+        "aria-hidden": !0,
+        children: (0, fr.jsx)("path", {
+          d: "M12 2 L14.9 8.6 L22 9.3 L16.6 14 L18.2 21 L12 17.3 L5.8 21 L7.4 14 L2 9.3 L9.1 8.6 Z",
+          fill: "#ffd23f",
+          stroke: "#12202e",
+          strokeWidth: "1.4",
+          strokeLinejoin: "round"
+        })
+      })
+    }
+    const Fr = {
+      gift: {
+        Icon: Er,
+        fill: "Gold"
+      },
+      crate: {
+        Icon: function(rr) {
+          let {
+            className: Lr
+          } = rr;
+          return (0, fr.jsxs)("svg", {
+            className: Lr,
+            viewBox: "0 0 24 24",
+            "aria-hidden": !0,
+            children: [(0, fr.jsx)("rect", {
+              x: "3",
+              y: "4",
+              width: "18",
+              height: "16",
+              fill: "#c98a4b",
+              stroke: "#12202e",
+              strokeWidth: "1.4"
+            }), (0, fr.jsx)("path", {
+              d: "M3 4 L21 20 M21 4 L3 20",
+              stroke: "#8a5428",
+              strokeWidth: "2"
+            }), (0, fr.jsx)("rect", {
+              x: "3",
+              y: "4",
+              width: "18",
+              height: "16",
+              fill: "none",
+              stroke: "#8a5428",
+              strokeWidth: "2.6",
+              transform: "scale(0.86) translate(1.95 1.95)"
+            }), (0, fr.jsx)("rect", {
+              x: "10.5",
+              y: "4",
+              width: "3",
+              height: "16",
+              fill: "#c8102e"
+            })]
+          })
+        },
+        fill: "Gold"
+      },
+      jingle: {
+        Icon: function(rr) {
+          let {
+            className: Lr
+          } = rr;
+          return (0, fr.jsxs)("svg", {
+            className: Lr,
+            viewBox: "0 0 24 24",
+            "aria-hidden": !0,
+            children: [(0, fr.jsx)("path", {
+              d: "M12 3 C7.5 3 6.5 7 6.5 11 L6 15.5 L4 18 L20 18 L18 15.5 L17.5 11 C17.5 7 16.5 3 12 3 Z",
+              fill: "#ffcc4d",
+              stroke: "#12202e",
+              strokeWidth: "1.4",
+              strokeLinejoin: "round"
+            }), (0, fr.jsx)("path", {
+              d: "M9 6.5 C8.4 8 8.3 10 8.3 12",
+              stroke: "#fff3c4",
+              strokeWidth: "1.4",
+              strokeLinecap: "round",
+              fill: "none"
+            }), (0, fr.jsx)("circle", {
+              cx: "12",
+              cy: "20",
+              r: "2",
+              fill: "#c8102e",
+              stroke: "#12202e",
+              strokeWidth: "1.2"
+            }), (0, fr.jsx)("path", {
+              d: "M8.5 3.5 L12 1.5 L15.5 3.5",
+              stroke: "#c8102e",
+              strokeWidth: "2",
+              strokeLinecap: "round",
+              fill: "none"
+            })]
+          })
+        },
+        fill: "Berry"
+      },
+      scatter: {
+        Icon: function(rr) {
+          let {
+            className: Lr
+          } = rr;
+          return (0, fr.jsxs)("svg", {
+            className: Lr,
+            viewBox: "0 0 24 24",
+            "aria-hidden": !0,
+            children: [(0, fr.jsx)("path", {
+              d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
+              stroke: "#12202e",
+              strokeWidth: "5.6",
+              strokeLinecap: "round",
+              fill: "none"
+            }), (0, fr.jsx)("path", {
+              d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
+              stroke: "#ffffff",
+              strokeWidth: "3.4",
+              strokeLinecap: "round",
+              fill: "none"
+            }), (0, fr.jsx)("path", {
+              d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
+              stroke: "#c8102e",
+              strokeWidth: "3.4",
+              strokeDasharray: "2.2 2.2",
+              fill: "none"
+            })]
+          })
+        },
+        fill: "Candy"
+      },
+      reindeer: {
+        Icon: function(rr) {
+          let {
+            className: Lr
+          } = rr;
+          return (0, fr.jsxs)("svg", {
+            className: Lr,
+            viewBox: "0 0 24 24",
+            "aria-hidden": !0,
+            children: [(0, fr.jsxs)("g", {
+              stroke: "#b9773e",
+              strokeWidth: "2.2",
+              strokeLinecap: "round",
+              fill: "none",
+              children: [(0, fr.jsx)("path", {
+                d: "M9 13 C7 10 5 8 4 3 M6.2 8.5 L2.5 7.5 M7.8 10.8 L4.5 11.5"
+              }), (0, fr.jsx)("path", {
+                d: "M15 13 C17 10 19 8 20 3 M17.8 8.5 L21.5 7.5 M16.2 10.8 L19.5 11.5"
+              })]
+            }), (0, fr.jsx)("ellipse", {
+              cx: "12",
+              cy: "16",
+              rx: "4.2",
+              ry: "5",
+              fill: "#9b5f2e",
+              stroke: "#12202e",
+              strokeWidth: "1.2"
+            }), (0, fr.jsx)("circle", {
+              cx: "12",
+              cy: "19.6",
+              r: "2.1",
+              fill: "#e0334d",
+              stroke: "#12202e",
+              strokeWidth: "1"
+            }), (0, fr.jsx)("circle", {
+              cx: "10.3",
+              cy: "14.8",
+              r: "0.9",
+              fill: "#12202e"
+            }), (0, fr.jsx)("circle", {
+              cx: "13.7",
+              cy: "14.8",
+              r: "0.9",
+              fill: "#12202e"
+            })]
+          })
+        },
+        fill: "Brown"
+      },
+      mistletoe: {
+        Icon: function(rr) {
+          let {
+            className: Lr
+          } = rr;
+          return (0, fr.jsxs)("svg", {
+            className: Lr,
+            viewBox: "0 0 24 24",
+            "aria-hidden": !0,
+            children: [(0, fr.jsx)("path", {
+              d: "M12 2 L12 8",
+              stroke: "#c8102e",
+              strokeWidth: "2",
+              strokeLinecap: "round"
+            }), (0, fr.jsx)("path", {
+              d: "M12 9 C7 6 3 8 2.5 12 C6.5 13 10 12 12 9 Z",
+              fill: "#3fae5a",
+              stroke: "#12202e",
+              strokeWidth: "1.2",
+              strokeLinejoin: "round"
+            }), (0, fr.jsx)("path", {
+              d: "M12 9 C17 6 21 8 21.5 12 C17.5 13 14 12 12 9 Z",
+              fill: "#2c8a4f",
+              stroke: "#12202e",
+              strokeWidth: "1.2",
+              strokeLinejoin: "round"
+            }), (0, fr.jsx)("path", {
+              d: "M12 10 C9 13 9 17 11 20 C13.5 17 14 13 12 10 Z",
+              fill: "#3fae5a",
+              stroke: "#12202e",
+              strokeWidth: "1.2",
+              strokeLinejoin: "round"
+            }), (0, fr.jsx)("circle", {
+              cx: "9.5",
+              cy: "12.8",
+              r: "1.7",
+              fill: "#ffffff",
+              stroke: "#12202e",
+              strokeWidth: "1"
+            }), (0, fr.jsx)("circle", {
+              cx: "14.5",
+              cy: "12.8",
+              r: "1.7",
+              fill: "#ffffff",
+              stroke: "#12202e",
+              strokeWidth: "1"
+            })]
+          })
+        },
+        fill: "Pine"
+      },
+      warm: {
+        Icon: function(rr) {
+          let {
+            className: Lr
+          } = rr;
+          return (0, fr.jsxs)("svg", {
+            className: Lr,
+            viewBox: "0 0 24 24",
+            "aria-hidden": !0,
+            children: [(0, fr.jsx)("path", {
+              d: "M12 2 C13 6 18 8 18 14 C18 18.5 15.3 22 12 22 C8.7 22 6 18.5 6 14 C6 11 7.5 9.5 8.5 8.5 C8.7 10.5 9.5 11.5 10.5 12 C10.5 8 11 5 12 2 Z",
+              fill: "#ff7a1a",
+              stroke: "#12202e",
+              strokeWidth: "1.4",
+              strokeLinejoin: "round"
+            }), (0, fr.jsx)("path", {
+              d: "M12 11 C13 13 15 14.5 15 17 C15 19 13.7 20.5 12 20.5 C10.3 20.5 9 19 9 17 C9 15 11 13.5 12 11 Z",
+              fill: "#ffd23f"
+            })]
+          })
+        },
+        fill: "Berry"
+      },
+      snowflake: {
+        Icon: ur,
+        fill: "Ice"
+      },
+      snowman: {
+        Icon: Hr,
+        fill: "Ice"
+      },
+      star: {
+        Icon: Yr,
+        fill: "Pine"
+      },
+      wall: {
+        Icon: function(rr) {
+          let {
+            className: Lr
+          } = rr;
+          return (0, fr.jsxs)("svg", {
+            className: Lr,
+            viewBox: "0 0 24 24",
+            "aria-hidden": !0,
+            children: [(0, fr.jsx)("rect", {
+              x: "2",
+              y: "5",
+              width: "20",
+              height: "15",
+              fill: "#ffffff",
+              stroke: "#12202e",
+              strokeWidth: "1.4"
+            }), (0, fr.jsx)("path", {
+              d: "M2 10 H22 M2 15 H22 M9 5 V10 M16 5 V10 M5.5 10 V15 M12.5 10 V15 M19 10 V15 M9 15 V20 M16 15 V20",
+              stroke: "#8fb4d6",
+              strokeWidth: "1.4"
+            })]
+          })
+        },
+        fill: "Ice"
       }
-      async send(ee, Me, Pe, fe, Ne) {
-        if (this.goesDirect(Me, Pe)) return null;
-        const Qe = Ee({
-            token: this.token,
-            contentType: Pe,
-            target: ee
-          }, Me),
-          Fe = {
-            method: "POST",
-            headers: {
-              "Content-Type": "text/plain"
-            },
-            body: Qe,
-            signal: fe
+    };
+
+    function ir(rr) {
+      let {
+        icon: Lr,
+        className: tr
+      } = rr;
+      if (!Lr || !(Lr in Fr)) return null;
+      const {
+        Icon: pr,
+        fill: sr
+      } = Fr[Lr];
+      return (0, fr.jsx)("div", {
+        className: `FortsBadge Fill-${sr}${tr?` ${tr}`:""}`,
+        children: (0, fr.jsx)(pr, {})
+      })
+    }
+    var nr = tr(36100);
+
+    function Dr(rr) {
+      const [Lr, tr] = (0, Cr.useState)(null);
+      return (0, Cr.useLayoutEffect)((() => {
+        if (!rr) return;
+        const Lr = [nr.g, nr.i].map((rr => document.querySelector(`.${rr}`))).filter((rr => null !== rr)),
+          pr = () => {
+            const pr = rr.getBoundingClientRect();
+            let sr = null;
+            for (const rr of Lr) {
+              const Lr = rr.getBoundingClientRect();
+              var Kr;
+              if (Lr.width > 0 && pr.left < Lr.right + nr.e && pr.right > Lr.left - nr.e) sr = Math.max(null !== (Kr = sr) && void 0 !== Kr ? Kr : 0, Math.ceil(Lr.bottom) + nr.e / 2)
+            }
+            tr(sr)
           };
-        let ge;
-        try {
-          const ee = Me.byteLength <= Be.e ? await Be.f.fetch(this.relay.url, Fe, Qe.size, Pe) : await fetch(this.relay.url, Fe);
-          if (!ee.ok) throw new Error(`HTTP ${ee.status}`);
-          if (ge = await ee.json(), "refused" !== ge.outcome && ("forwarded" !== ge.outcome || !Number.isInteger(ge.status))) throw new Error(`Unexpected relay answer ${JSON.stringify(ge)}`)
-        } catch (Ue) {
-          if (!0 === (null === Ne || void 0 === Ne ? void 0 : Ne.aborted)) throw Ue;
-          return console.warn("Session replay couldn't relay an upload through the part joiner; uploading straight to storage.", Ue), this.skipUntilMs = this.nowMs() + 12e4, null
+        pr();
+        const sr = new ResizeObserver(pr);
+        sr.observe(rr);
+        for (const rr of Lr) sr.observe(rr);
+        return window.addEventListener("resize", pr), () => {
+          sr.disconnect(), window.removeEventListener("resize", pr)
         }
-        return "refused" === ge.outcome ? (console.info(`Session replay's part joiner refused to relay (${ge.reason}); uploading straight to storage.`), this.refused = !0, null) : ge.status
-      }
-      beacon(ee, Me, Pe, Be) {
-        if (this.goesDirect(Me, Pe)) return null;
-        const fe = Ee({
-          token: this.token,
-          contentType: Pe,
-          target: ee
-        }, Me);
-        return Be.sendUploadBeacon(this.relay.url, fe, fe.size)
-      }
-      goesDirect(ee, Me) {
-        return this.refused || this.nowMs() < this.skipUntilMs || ee.byteLength > this.relay.maxBytes || "video/mp4" === Me
-      }
+      }), [rr]), Lr
+    }
+    const Tr = {
+        victory: "snowballFortsHud:victory",
+        defeat: "snowballFortsHud:defeat",
+        draw: "snowballFortsHud:draw"
+      },
+      Jr = {
+        freezer: {
+          title: "snowballFortsHud:topFreezer",
+          count: "snowballFortsHud:freezes"
+        },
+        thawer: {
+          title: "snowballFortsHud:bestFriend",
+          count: "snowballFortsHud:thaws"
+        }
+      };
+
+    function Wr(rr) {
+      let {
+        toast: Lr,
+        team: tr
+      } = rr;
+      const {
+        t: pr
+      } = (0, Nr.z)(), sr = function(rr) {
+        const [, Lr] = (0, Cr.useState)(0);
+        return (0, Cr.useEffect)((() => {
+          const tr = rr ? rr.until - performance.now() : 0;
+          if (tr <= 0) return;
+          const pr = window.setTimeout((() => {
+            Lr((rr => rr + 1))
+          }), tr);
+          return () => {
+            window.clearTimeout(pr)
+          }
+        }), [rr]), null !== rr && rr.until > performance.now()
+      }(Lr), [Kr, br] = (0, Cr.useState)(null), kr = Dr(Kr), Rr = Boolean(sr && Lr);
+      return qr("FortsStateIntro", Rr), Rr && Lr ? (0, fr.jsxs)("div", {
+        ref: br,
+        className: Sr()("FortsIntro", `Team-${tr}`),
+        style: null === kr ? void 0 : {
+          top: kr
+        },
+        children: [Lr.wire[1] && (0, fr.jsx)("div", {
+          className: "FortsIntroMap",
+          children: Lr.wire[1]
+        }), (0, fr.jsx)("div", {
+          className: "FortsIntroLead",
+          children: pr("snowballFortsHud:youreOn")
+        }), (0, fr.jsxs)("div", {
+          className: "FortsIntroTeam",
+          children: ["Ice" === tr ? (0, fr.jsx)(ur, {
+            className: "FortsIntroCrest"
+          }) : (0, fr.jsx)(Hr, {
+            className: "FortsIntroCrest"
+          }), pr(hr[tr])]
+        }), (0, fr.jsx)("div", {
+          className: "FortsIntroGoal",
+          children: Lr.wire[2]
+        }), (0, fr.jsxs)("div", {
+          className: "FortsIntroSteps",
+          children: [(0, fr.jsx)(Pr, {
+            icon: "snowflake",
+            text: pr("snowballFortsHud:stepThrow")
+          }), (0, fr.jsx)(Pr, {
+            icon: "wall",
+            text: pr("snowballFortsHud:stepBuild")
+          }), (0, fr.jsx)(Pr, {
+            icon: "snowman",
+            text: pr("snowballFortsHud:stepThaw")
+          })]
+        })]
+      }, Lr.key) : null
     }
 
-    function Qe(ee) {
-      return void 0 === (null === ee || void 0 === ee ? void 0 : ee.relay) ? null : new Ne(ee.token, ee.relay)
+    function Pr(rr) {
+      let {
+        icon: Lr,
+        text: tr
+      } = rr;
+      return (0, fr.jsxs)("div", {
+        className: "FortsStep",
+        children: [(0, fr.jsx)(ir, {
+          icon: Lr,
+          className: "FortsStepBadge"
+        }), (0, fr.jsx)("span", {
+          children: tr
+        })]
+      })
     }
-    class Fe {
-      constructor() {
-        this.relays = new Map
-      }
-      for (ee) {
-        let Me = this.relays.get(ee.recordingId);
-        return void 0 === Me && (Me = Qe(ee.partJoiner), this.relays.set(ee.recordingId, Me)), Me
-      }
-    }
-  },
-  42506: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => de,
-      g: () => ie,
-      k: () => Fe
-    });
-    var Be = Pe(42482),
-      fe = Pe(1378),
-      Ee = Pe(42502);
-    const Ne = 1024;
+    const or = (0, Cr.memo)((function(rr) {
+      let {
+        store: Lr
+      } = rr;
+      const {
+        t: tr
+      } = (0, Nr.z)(), pr = (0, yr.g)(xr, Lr.roundEnd), sr = Math.max(0, Math.ceil((0, Br.e)(pr.nextAt))), Kr = "roundEnd" === pr.wire[0];
+      if (qr("FortsStateRoundOver", Kr), !Kr) return null;
+      const [, Cr, br, kr, Rr, ar, , er] = pr.wire;
+      return (0, fr.jsxs)("div", {
+        className: Sr()("FortsRoundEnd", `Result-${Cr}`, br && `Winner-${br}`),
+        children: [(0, fr.jsx)("div", {
+          className: "FortsRibbonWrap",
+          children: (0, fr.jsx)("div", {
+            className: "FortsRibbon",
+            children: (0, fr.jsx)("span", {
+              children: tr(Tr[Cr])
+            })
+          })
+        }), br && (0, fr.jsx)("div", {
+          className: "FortsRoundEndSub",
+          children: tr("snowballFortsHud:teamWins", {
+            team: tr(hr[br])
+          })
+        }), (0, fr.jsxs)("div", {
+          className: "FortsRoundEndLine",
+          children: [(0, fr.jsx)(ur, {
+            className: "FortsRoundEndCrest Ice"
+          }), (0, fr.jsxs)("div", {
+            className: "FortsRoundEndTrack",
+            children: [(0, fr.jsx)("i", {
+              style: {
+                width: kr / Rr * 100 + "%"
+              }
+            }), (0, fr.jsx)("b", {
+              style: {
+                left: kr / Rr * 100 + "%"
+              }
+            })]
+          }), (0, fr.jsx)(Hr, {
+            className: "FortsRoundEndCrest Snow"
+          })]
+        }), ar.length > 0 && (0, fr.jsx)("div", {
+          className: "FortsAwards",
+          children: ar.map((rr => {
+            let [Lr, pr, sr, Kr] = rr;
+            return (0, fr.jsxs)("div", {
+              className: Sr()("FortsAward", `Team-${Kr}`),
+              children: [(0, fr.jsx)("div", {
+                className: "FortsAwardTitle",
+                children: tr(Jr[Lr].title)
+              }), (0, fr.jsx)("div", {
+                className: Sr()("FortsAwardName", {
+                  Long: pr.length > 14
+                }),
+                children: pr
+              }), (0, fr.jsx)("div", {
+                className: "FortsAwardValue",
+                children: tr(Jr[Lr].count, {
+                  count: sr
+                })
+              })]
+            }, Lr)
+          }))
+        }), (0, fr.jsxs)("div", {
+          className: "FortsNextRound",
+          children: [tr("snowballFortsHud:nextRound", {
+            seconds: sr
+          }), er && (0, fr.jsx)("b", {
+            children: tr("snowballFortsHud:nextMap", {
+              map: er
+            })
+          })]
+        })]
+      }, pr.key)
+    }));
 
-    function Qe(ee) {
-      return 6e4 + Math.ceil(ee / 16384 * 1e3)
+    function Or(rr) {
+      let {
+        store: Lr
+      } = rr;
+      const {
+        t: tr
+      } = (0, Nr.z)(), [pr, sr] = (0, yr.g)(cr, Lr.board);
+      return pr || 0 !== sr.length ? (0, fr.jsxs)("div", {
+        className: "FortsStarBoard",
+        children: [pr && (0, fr.jsxs)("div", {
+          className: "FortsStarBoardNext",
+          children: [tr("snowballFortsHud:nextMapLabel"), (0, fr.jsx)("b", {
+            children: pr
+          })]
+        }), sr.length > 0 && (0, fr.jsxs)("div", {
+          className: "FortsStarBoardTitle",
+          children: [(0, fr.jsx)(Yr, {
+            className: "FortsStarBoardIcon"
+          }), tr("snowballFortsHud:starBoard")]
+        }), sr.map(((rr, Lr) => {
+          let [tr, pr] = rr;
+          return (0, fr.jsxs)("div", {
+            className: "FortsStarBoardRow",
+            children: [(0, fr.jsx)("b", {
+              children: Lr + 1
+            }), (0, fr.jsx)("span", {
+              children: tr
+            }), (0, fr.jsxs)("em", {
+              children: ["\u2b50 ", pr]
+            })]
+          }, tr)
+        })), sr.length > 0 && (0, fr.jsx)("div", {
+          className: "FortsStarBoardHint",
+          children: tr("snowballFortsHud:starBoardHint")
+        })]
+      }) : null
     }
+    const Ar = {
+        jingle: "snowballFortsHud:itemJingle",
+        reindeer: "snowballFortsHud:itemReindeer",
+        mistletoe: "snowballFortsHud:itemMistletoe",
+        scatter: "snowballFortsHud:itemScatter"
+      },
+      dr = {
+        jingle: "snowballFortsHud:itemJingleHint",
+        reindeer: "snowballFortsHud:itemReindeerHint",
+        mistletoe: "snowballFortsHud:itemMistletoeHint",
+        scatter: "snowballFortsHud:itemScatterHint"
+      };
 
-    function Fe(ee, Me, Pe) {
-      const fe = new FormData;
-      let Ee = Me.byteLength + Ne;
-      for (const [Ne, Qe] of Object.entries(ee.fields)) fe.append(Ne, Qe), Ee += (0, Be.g)(Ne) + (0, Be.g)(Qe);
-      return fe.append("file", new Blob([Me], {
-        type: Pe
-      })), {
-        form: fe,
-        byteLength: Ee
-      }
+    function Ir(rr) {
+      let {
+        store: Lr
+      } = rr;
+      const {
+        t: tr
+      } = (0, Nr.z)(), pr = (0, yr.g)(gr, Lr.item), sr = (0, Br.e)(pr.endsAt);
+      if (!pr.item || sr <= 0) return null;
+      const Cr = Kr[pr.item];
+      return (0, fr.jsxs)("div", {
+        className: Sr()("FortsItemChip", `Item-${pr.item}`),
+        children: [(0, fr.jsx)(ir, {
+          icon: pr.item,
+          className: "FortsItemBadge"
+        }), (0, fr.jsxs)("div", {
+          className: "FortsItemBody",
+          children: [(0, fr.jsxs)("div", {
+            className: "FortsItemName",
+            children: [tr(Ar[pr.item]), Cr > 0 && (0, fr.jsx)("span", {
+              className: "FortsItemPips",
+              children: Array.from({
+                length: Cr
+              }, ((rr, Lr) => (0, fr.jsx)("i", {
+                className: Sr()({
+                  Spent: Lr >= pr.charges
+                })
+              }, Lr)))
+            })]
+          }), (0, fr.jsx)("div", {
+            className: "FortsItemHint",
+            children: tr(dr[pr.item])
+          }), (0, fr.jsx)("div", {
+            className: "FortsItemTimer",
+            children: (0, fr.jsx)("i", {
+              style: {
+                animationDuration: `${pr.ms}ms`,
+                animationDelay: `${Math.round(1e3*sr-pr.ms)}ms`
+              }
+            })
+          })]
+        })]
+      }, `${pr.item}${pr.endsAt}`)
     }
-
-    function ge(ee, Me, Pe) {
-      return new Ee.e(`Segment ${ee} failed with ${Me}${null===Pe?"":` (${Pe})`}`, Me, Pe)
-    }
-
-    function Ue(ee) {
-      if (ee < 200 || ee > 299) throw ge("POST", ee, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
-    }
-
-    function Ke(ee, Me) {
-      if ((ee < 200 || ee > 299) && (!Me || 412 !== ee)) throw ge("PUT", ee, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
-    }
-    async function ke(ee) {
-      var Me, Pe;
-      if (ee.ok) return null;
-      let Be;
-      try {
-        Be = await ee.text()
-      } catch (fe) {
-        return console.warn("Session replay couldn't read storage's error answer", fe), null
-      }
-      return null !== (Me = null === (Pe = /<Code>([^<]+)<\/Code>/.exec(Be)) || void 0 === Pe ? void 0 : Pe[1]) && void 0 !== Me ? Me : null
-    }
-    class ie {
-      constructor(ee) {
-        var Me;
-        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this.segmentUploadUrl = ee, this.deadline = void 0, this.relay = void 0, this.deadline = Pe.deadline, this.relay = null !== (Me = Pe.relay) && void 0 !== Me ? Me : null
-      }
-      requestPutUrl(ee) {
-        return this.presign(ee)
-      }
-      requestPostTargets(ee) {
-        return this.presign(ee)
-      }
-      async presign(ee) {
-        const Me = await fetch(this.segmentUploadUrl, {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json"
-          },
-          body: JSON.stringify(ee),
-          signal: this.signal(6e4)
-        });
-        if (!Me.ok) throw new Ee.e(`Segment presign failed with ${Me.status}`, Me.status);
-        return await Me.json()
-      }
-      async put(ee, Me, Pe, fe) {
-        const Ee = await this.sendThroughRelay({
-          method: "PUT",
-          url: ee,
-          ifNoneMatch: fe
-        }, Me, Pe);
-        if (null !== Ee) return void Ke(Ee, fe);
-        const Ne = {
-            method: "PUT",
-            headers: {
-              "Content-Type": Pe,
-              ...fe ? {
-                "If-None-Match": "*"
-              } : {}
-            },
-            body: Me,
-            signal: this.signal(Qe(Me.byteLength))
-          },
-          Fe = Me.byteLength <= Be.e ? await Be.f.fetch(ee, Ne, Me.byteLength, Pe) : await fetch(ee, Ne);
-        Ke(Fe.status, fe, await ke(Fe))
-      }
-      async post(ee, Me, Pe) {
-        const fe = await this.sendThroughRelay({
-          method: "POST",
-          url: ee.url,
-          fields: ee.fields
-        }, Me, Pe);
-        if (null !== fe) return void Ue(fe);
+    const Xr = (0, Cr.forwardRef)((function(rr, Lr) {
+        let {
+          item: tr
+        } = rr;
         const {
-          form: Ee,
-          byteLength: Ne
-        } = Fe(ee, Me, Pe), ge = {
-          method: "POST",
-          body: Ee,
-          signal: this.signal(Qe(Ne))
-        }, Ke = Ne <= Be.e ? await Be.f.fetch(ee.url, ge, Ne, Pe) : await fetch(ee.url, ge);
-        Ue(Ke.status, await ke(Ke))
-      }
-      async sendThroughRelay(ee, Me, Pe) {
-        return null === this.relay ? null : await this.relay.send(ee, Me, Pe, this.signal(Qe(Me.byteLength)), this.deadline)
-      }
-      signal(ee) {
-        const Me = (0, fe.w)(ee);
-        return void 0 === this.deadline ? Me : (0, fe.n)([this.deadline, Me])
-      }
-    }
-    class de {
-      async requestPutUrl(ee) {
-        return {
-          uploadUrl: "",
-          ifNoneMatch: !1
-        }
-      }
-      async requestPostTargets(ee) {
-        return {
-          targets: Array.from({
-            length: ee.parts.count
-          }, (() => ({
-            url: "",
-            fields: {}
-          }))),
-          expiresInSecs: 900
-        }
-      }
-      put() {
-        return Promise.resolve()
-      }
-      post() {
-        return Promise.resolve()
-      }
-    }
-  },
-  42461: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Ne
-    });
-    var Be = Pe(38338),
-      fe = Pe.n(Be);
+          t: pr
+        } = (0, Nr.z)(), {
+          Icon: sr,
+          fill: Kr
+        } = Fr[tr && tr in Fr ? tr : "crate"];
+        return (0, fr.jsxs)("div", {
+          ref: Lr,
+          className: "FortsMarker Kind-crate",
+          children: [(0, fr.jsx)("div", {
+            className: `FortsCrateBadge Fill-${Kr}`,
+            children: (0, fr.jsx)(sr, {
+              className: "FortsMarkerIcon"
+            })
+          }), (0, fr.jsx)("span", {
+            children: pr(tr && tr in Ar ? Ar[tr] : "snowballFortsHud:grab")
+          })]
+        })
+      })),
+      Mr = 2 * Math.PI * 15,
+      hr = {
+        Ice: "snowballFortsHud:teamIce",
+        Snow: "snowballFortsHud:teamSnow"
+      };
 
-    function Ee() {
-      return fe()('(()=>{var ee={14:(ee,Me,Pe)=>{function Be(){return"object"===typeof process&&"object"===typeof process.versions&&"undefined"!==typeof process.versions.node}function fe(ee){return ee instanceof Uint8Array&&(!Be()||!Buffer.isBuffer(ee))}function Ee(ee){return ee instanceof ArrayBuffer}function Ne(ee){return!!Be()&&Buffer.isBuffer(ee)}var Qe=Pe(20).e,Fe=Pe(24).b,ge="Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";Me.b=function(ee){if(!fe(ee)&&!Ee(ee)&&!Ne(ee))throw new TypeError(ge);var Me=!1,Pe=!1;fe(ee)?Me=!0:Ee(ee)&&(Pe=!0,ee=new Uint8Array(ee));var Be,Qe,Ue,Ke=new Fe(ee),ke=Ke.maxCompressedLength();if(Me?(Be=new Uint8Array(ke),Ue=Ke.compressToBuffer(Be)):Pe?(Be=new ArrayBuffer(ke),Qe=new Uint8Array(Be),Ue=Ke.compressToBuffer(Qe)):(Be=Buffer.alloc(ke),Ue=Ke.compressToBuffer(Be)),!Be.slice){var ie=new Uint8Array(Array.prototype.slice.call(Be,0,Ue));if(Me)return ie;if(Pe)return ie.buffer;throw new Error("Not implemented")}return Be.slice(0,Ue)}},24:(ee,Me)=>{var Pe=new Array(15);function Be(ee,Me){return 506832829*ee>>>Me}function fe(ee,Me){return ee[Me]+(ee[Me+1]<<8)+(ee[Me+2]<<16)+(ee[Me+3]<<24)}function Ee(ee,Me,Pe){return ee[Me]===ee[Pe]&&ee[Me+1]===ee[Pe+1]&&ee[Me+2]===ee[Pe+2]&&ee[Me+3]===ee[Pe+3]}function Ne(ee,Me,Pe,Be,fe){return Pe<=60?(Be[fe]=Pe-1<<2,fe+=1):Pe<256?(Be[fe]=240,Be[fe+1]=Pe-1,fe+=2):(Be[fe]=244,Be[fe+1]=Pe-1&255,Be[fe+2]=Pe-1>>>8,fe+=3),function(ee,Me,Pe,Be,fe){var Ee;for(Ee=0;Ee<fe;Ee++)Pe[Be+Ee]=ee[Me+Ee]}(ee,Me,Be,fe,Pe),fe+Pe}function Qe(ee,Me,Pe,Be){return Be<12&&Pe<2048?(ee[Me]=1+(Be-4<<2)+(Pe>>>8<<5),ee[Me+1]=255&Pe,Me+2):(ee[Me]=2+(Be-1<<2),ee[Me+1]=255&Pe,ee[Me+2]=Pe>>>8,Me+3)}function Fe(ee,Me,Pe,Be){for(;Be>=68;)Me=Qe(ee,Me,Pe,64),Be-=64;return Be>64&&(Me=Qe(ee,Me,Pe,60),Be-=60),Qe(ee,Me,Pe,Be)}function ge(ee,Me,Qe,ge,Ue){for(var Ke=1;1<<Ke<=Qe&&Ke<=14;)Ke+=1;var ke=32-(Ke-=1);"undefined"===typeof Pe[Ke]&&(Pe[Ke]=new Uint16Array(1<<Ke));var ie,de=Pe[Ke];for(ie=0;ie<de.length;ie++)de[ie]=0;var me,Oe,Re,ue,Ze,Se,re,Ie,De,be,ve=Me+Qe,ne=Me,Ae=Me,ae=!0;if(Qe>=15)for(me=ve-15,Re=Be(fe(ee,Me+=1),ke);ae;){Se=32,ue=Me;do{if(Oe=Re,re=Se>>>5,Se+=1,ue=(Me=ue)+re,Me>me){ae=!1;break}Re=Be(fe(ee,ue),ke),Ze=ne+de[Oe],de[Oe]=Me-ne}while(!Ee(ee,Me,Ze));if(!ae)break;Ue=Ne(ee,Ae,Me-Ae,ge,Ue);do{for(Ie=Me,De=4;Me+De<ve&&ee[Me+De]===ee[Ze+De];)De+=1;if(Me+=De,Ue=Fe(ge,Ue,Ie-Ze,De),Ae=Me,Me>=me){ae=!1;break}de[Be(fe(ee,Me-1),ke)]=Me-1-ne,Ze=ne+de[be=Be(fe(ee,Me),ke)],de[be]=Me-ne}while(Ee(ee,Me,Ze));if(!ae)break;Re=Be(fe(ee,Me+=1),ke)}return Ae<ve&&(Ue=Ne(ee,Ae,ve-Ae,ge,Ue)),Ue}function Ue(ee){this.array=ee}Ue.prototype.maxCompressedLength=function(){var ee=this.array.length;return 32+ee+Math.floor(ee/6)},Ue.prototype.compressToBuffer=function(ee){var Me,Pe=this.array,Be=Pe.length,fe=0,Ee=0;for(Ee=function(ee,Me,Pe){do{Me[Pe]=127&ee,(ee>>>=7)>0&&(Me[Pe]+=128),Pe+=1}while(ee>0);return Pe}(Be,ee,Ee);fe<Be;)Ee=ge(Pe,fe,Me=Math.min(Be-fe,65536),ee,Ee),fe+=Me;return Ee},Me.b=Ue},20:(ee,Me)=>{var Pe=[0,255,65535,16777215,4294967295];function Be(ee,Me,Pe,Be,fe){var Ee;for(Ee=0;Ee<fe;Ee++)Pe[Be+Ee]=ee[Me+Ee]}function fe(ee,Me,Pe,Be){var fe;for(fe=0;fe<Be;fe++)ee[Me+fe]=ee[Me-Pe+fe]}function Ee(ee){this.array=ee,this.pos=0}Ee.prototype.readUncompressedLength=function(){for(var ee,Me,Pe=0,Be=0;Be<32&&this.pos<this.array.length;){if(ee=this.array[this.pos],this.pos+=1,(Me=127&ee)<<Be>>>Be!==Me)return-1;if(Pe|=Me<<Be,ee<128)return Pe;Be+=7}return-1},Ee.prototype.uncompressToBuffer=function(ee){for(var Me,Ee,Ne,Qe,Fe=this.array,ge=Fe.length,Ue=this.pos,Ke=0;Ue<Fe.length;)if(Me=Fe[Ue],Ue+=1,0===(3&Me)){if((Ee=1+(Me>>>2))>60){if(Ue+3>=ge)return!1;Ne=Ee-60,Ee=1+((Ee=Fe[Ue]+(Fe[Ue+1]<<8)+(Fe[Ue+2]<<16)+(Fe[Ue+3]<<24))&Pe[Ne]),Ue+=Ne}if(Ue+Ee>ge)return!1;Be(Fe,Ue,ee,Ke,Ee),Ue+=Ee,Ke+=Ee}else{switch(3&Me){case 1:Ee=4+(Me>>>2&7),Qe=Fe[Ue]+(Me>>>5<<8),Ue+=1;break;case 2:if(Ue+1>=ge)return!1;Ee=1+(Me>>>2),Qe=Fe[Ue]+(Fe[Ue+1]<<8),Ue+=2;break;case 3:if(Ue+3>=ge)return!1;Ee=1+(Me>>>2),Qe=Fe[Ue]+(Fe[Ue+1]<<8)+(Fe[Ue+2]<<16)+(Fe[Ue+3]<<24),Ue+=4}if(0===Qe||Qe>Ke)return!1;fe(ee,Ke,Qe,Ee),Ke+=Ee}return!0},Me.e=Ee}},Me={};var Pe=function Pe(Be){var fe=Me[Be];if(void 0!==fe)return fe.exports;var Ee=Me[Be]={exports:{}};return ee[Be](Ee,Ee.exports,Pe),Ee.exports}(14);function Be(ee){const Me=(new TextEncoder).encode(ee);return{bytes:(0,Pe.b)(Me),inflatedBytes:Me.byteLength}}const fe=self;self.onmessage=ee=>{const{id:Me,text:Pe}=ee.data,Ee={id:Me,...Be(Pe)};fe.postMessage(Ee,[Ee.bytes.buffer])}})();', "Worker", void 0, Pe.p + "replayDomChunk.worker.84d83755.worker.js")
+    function mr(rr) {
+      let {
+        store: Lr,
+        reticle: tr,
+        markers: pr
+      } = rr;
+      const sr = (0, yr.g)(er, Lr.round),
+        Kr = (0, yr.g)(Zr, Lr.self),
+        Cr = (0, yr.g)(vr, Lr.toasts),
+        br = (0, yr.g)(wr, Lr.markers),
+        kr = (0, yr.g)(jr, Lr.frozenBy),
+        Sr = "roundEnd" === (0, yr.g)(xr, Lr.roundEnd).wire[0],
+        Nr = "round" === sr.wire[0] ? sr.wire[1] : null;
+      return (0, fr.jsxs)(fr.Fragment, {
+        children: [(0, fr.jsx)(rL, {
+          wire: br,
+          markers: pr
+        }), (0, fr.jsx)(Ur, {
+          self: Kr,
+          frozenByName: kr[0],
+          markers: pr
+        }), !Sr && (0, fr.jsx)(Gr, {
+          round: sr,
+          markers: pr
+        }), (0, fr.jsx)(Vr, {
+          reticle: tr
+        }), (0, fr.jsx)(zr, {
+          self: Kr
+        }), (0, fr.jsx)(tL, {
+          toast: Cr.big,
+          className: "FortsBig"
+        }), Nr && (0, fr.jsx)(Wr, {
+          toast: Cr.intro,
+          team: Nr
+        }), (0, fr.jsx)(or, {
+          store: Lr
+        }), !Nr && !Sr && (0, fr.jsx)(Or, {
+          store: Lr
+        }), (0, fr.jsxs)(Rr.g, {
+          children: [(0, fr.jsx)(Ir, {
+            store: Lr
+          }), (0, fr.jsx)(tL, {
+            toast: Cr.plate,
+            className: "FortsPlate"
+          })]
+        })]
+      })
     }
-    class Ne {
-      constructor() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1e4;
-        this.quietMs = ee, this.worker = null, this.failure = null, this.nextId = 0, this.waiting = new Map, this.watchdog = null, this.rearmed = !1
+    const Gr = (0, Cr.memo)((function(rr) {
+      let {
+        round: Lr,
+        markers: tr
+      } = rr;
+      const {
+        t: pr
+      } = (0, Nr.z)(), [sr, Kr] = (0, Cr.useState)(null), br = Dr(sr), kr = "round" === Lr.wire[0] ? Lr.wire[5] : null;
+      if ((0, Cr.useLayoutEffect)((() => {
+          if (!sr) return;
+          const rr = sr.querySelector(".FortsClock"),
+            Lr = () => {
+              tr.setTopBarBottom((null !== rr && void 0 !== rr ? rr : sr).getBoundingClientRect().bottom), tr.refreshRootFont()
+            };
+          Lr();
+          const pr = new ResizeObserver(Lr);
+          return pr.observe(sr), rr && pr.observe(rr), () => {
+            pr.disconnect(), tr.setTopBarBottom(0)
+          }
+        }), [sr, br, kr, tr]), "round" !== Lr.wire[0]) return null;
+      const [, Rr, yr, qr, , Br] = Lr.wire, ar = yr / qr * 100;
+      return (0, fr.jsxs)("div", {
+        ref: Kr,
+        className: Sr()("FortsTopBar", `You-${Rr}`, `Phase-${Br}`),
+        style: null === br ? void 0 : {
+          top: br
+        },
+        children: [(0, fr.jsxs)("div", {
+          className: "FortsCrest Ice",
+          children: [(0, fr.jsx)(ur, {
+            className: "FortsCrestIcon"
+          }), (0, fr.jsx)("span", {
+            children: pr("snowballFortsHud:ice")
+          }), "Ice" === Rr && (0, fr.jsx)("em", {
+            children: pr("snowballFortsHud:you")
+          })]
+        }), (0, fr.jsxs)("div", {
+          className: "FortsTrack",
+          children: [(0, fr.jsx)("div", {
+            className: "FortsTrackIce",
+            style: {
+              width: `${ar}%`
+            }
+          }), (0, fr.jsx)("div", {
+            className: "FortsTrackLine",
+            style: {
+              left: `${ar}%`
+            }
+          }, yr)]
+        }), (0, fr.jsxs)("div", {
+          className: "FortsCrest Snow",
+          children: [(0, fr.jsx)(Hr, {
+            className: "FortsCrestIcon"
+          }), (0, fr.jsx)("span", {
+            children: pr("snowballFortsHud:snow")
+          }), "Snow" === Rr && (0, fr.jsx)("em", {
+            children: pr("snowballFortsHud:you")
+          })]
+        }), (0, fr.jsx)(Qr, {
+          round: Lr
+        })]
+      })
+    }));
+
+    function Qr(rr) {
+      let {
+        round: Lr
+      } = rr;
+      const {
+        t: tr
+      } = (0, Nr.z)(), pr = Math.max(0, Math.ceil((0, Br.e)(Lr.endsAt)));
+      if ("round" !== Lr.wire[0]) return null;
+      const sr = Lr.wire[5],
+        Kr = "starting" === sr ? Math.ceil(Lr.wire[4] / 1e3) : pr;
+      return (0, fr.jsxs)("div", {
+        className: Sr()("FortsClock", {
+          Urgent: "starting" !== sr && pr <= 10
+        }),
+        children: ["blizzard" === sr && (0, fr.jsx)("span", {
+          className: "FortsClockTag",
+          children: tr("snowballFortsHud:blizzard")
+        }), "suddenDeath" === sr && (0, fr.jsx)("span", {
+          className: "FortsClockTag",
+          children: tr("snowballFortsHud:suddenDeath")
+        }), (0, fr.jsxs)("span", {
+          className: "FortsClockTime",
+          children: [Math.floor(Kr / 60), ":", String(Kr % 60).padStart(2, "0")]
+        })]
+      })
+    }
+    const Vr = (0, Cr.memo)((function(rr) {
+      let {
+        reticle: Lr
+      } = rr;
+      return (0, fr.jsxs)("div", {
+        className: "FortsReticle",
+        ref: Lr.bindElement,
+        children: [(0, fr.jsxs)("svg", {
+          viewBox: "-20 -20 40 40",
+          children: [(0, fr.jsx)("circle", {
+            className: "FortsReticleTrack",
+            r: 15
+          }), (0, fr.jsx)("circle", {
+            className: "FortsReticleFill",
+            r: 15,
+            style: {
+              strokeDasharray: Mr
+            }
+          }), (0, fr.jsx)("circle", {
+            className: "FortsReticleDot",
+            r: "2.6"
+          }), (0, fr.jsx)("path", {
+            className: "FortsReticleTicks",
+            d: "M13 13 L20 20 M-13 13 L-20 20 M13 -13 L20 -20 M-13 -13 L-20 -20"
+          })]
+        }), (0, fr.jsx)(ur, {
+          className: "FortsReticleHit"
+        }), (0, fr.jsx)("div", {
+          className: "FortsReticleFrost",
+          ref: Lr.bindFrost
+        })]
+      })
+    }));
+
+    function zr(rr) {
+      let {
+        self: Lr
+      } = rr;
+      const {
+        frost: tr,
+        frostMax: pr,
+        frozenEndsAt: sr
+      } = Lr;
+      return tr <= 0 || 0 !== sr ? null : (0, fr.jsxs)(fr.Fragment, {
+        children: [(0, fr.jsx)("div", {
+          className: "FortsChill",
+          style: {
+            opacity: tr / pr
+          }
+        }), (0, fr.jsx)("div", {
+          className: Sr()("FortsFrostBar", {
+            Danger: tr >= pr - 1
+          }),
+          children: Array.from({
+            length: pr
+          }, ((rr, Lr) => (0, fr.jsx)("span", {
+            className: Sr()({
+              Filled: Lr < tr
+            })
+          }, Lr)))
+        })]
+      })
+    }
+
+    function Ur(rr) {
+      let {
+        self: Lr,
+        frozenByName: tr,
+        markers: pr
+      } = rr;
+      const {
+        t: sr
+      } = (0, Nr.z)(), Kr = (0, Br.e)(Lr.frozenEndsAt), Cr = 0 !== Lr.frozenEndsAt && Kr > 0, br = (0, Br.e)(Lr.protectedEndsAt) > 0 && 0 !== Lr.protectedEndsAt;
+      return qr("FortsStateFrozen", Cr), Cr ? (0, fr.jsxs)("div", {
+        className: Sr()("FortsFrozen", {
+          Thawing: Lr.thawing
+        }),
+        children: [(0, fr.jsx)("div", {
+          className: "FortsFrost"
+        }), (0, fr.jsxs)("div", {
+          className: "FortsFrozenCard",
+          children: [(0, fr.jsxs)("div", {
+            className: "FortsFrozenTitle",
+            children: [(0, fr.jsx)(ur, {
+              className: "FortsFrozenIcon"
+            }), sr("snowballFortsHud:frozen")]
+          }), tr && (0, fr.jsxs)("div", {
+            className: "FortsFrozenBy",
+            children: [(0, fr.jsx)("span", {
+              className: "FortsFrozenArrow",
+              ref: pr.bindArrow,
+              children: "\u25b2"
+            }), sr("snowballFortsHud:frozenBy", {
+              name: tr
+            })]
+          }), (0, fr.jsxs)("div", {
+            className: "FortsFrozenMeterRow",
+            children: [(0, fr.jsx)("div", {
+              className: "FortsFrozenMeter",
+              children: (0, fr.jsx)("i", {
+                style: {
+                  animationDuration: `${Lr.frozenMs}ms`,
+                  animationDelay: `${Math.round(1e3*Kr-Lr.frozenMs)}ms`
+                }
+              }, Lr.frozenEndsAt)
+            }), (0, fr.jsx)("b", {
+              className: "FortsFrozenSeconds",
+              children: Math.ceil(Kr)
+            })]
+          }), (0, fr.jsx)("div", {
+            className: "FortsFrozenHint",
+            children: Lr.thawing ? sr("snowballFortsHud:thawing") : sr("snowballFortsHud:friendCanThawFaster")
+          })]
+        })]
+      }) : br ? (0, fr.jsx)("div", {
+        className: "FortsSafe",
+        children: sr("snowballFortsHud:safe")
+      }) : null
+    }
+    const rL = (0, Cr.memo)((function(rr) {
+        let {
+          wire: Lr,
+          markers: tr
+        } = rr;
+        const {
+          t: pr
+        } = (0, Nr.z)();
+        return (0, fr.jsxs)("div", {
+          ref: tr.bindRoot,
+          className: "FortsMarkers",
+          children: [(0, fr.jsxs)("div", {
+            ref: tr.bindThawBar,
+            className: "FortsThawBar",
+            children: [(0, fr.jsx)("span", {
+              children: pr("snowballFortsHud:thawingFriend")
+            }), (0, fr.jsx)("div", {
+              className: "FortsThawBarTrack",
+              children: (0, fr.jsx)("div", {
+                className: "FortsThawBarFill"
+              })
+            }), (0, fr.jsx)("b", {
+              className: "FortsThawBarSeconds"
+            })]
+          }), (0, fr.jsx)("svg", {
+            className: "FortsThawRings",
+            viewBox: "0 0 100 100",
+            preserveAspectRatio: "none",
+            children: Lr.map(((rr, Lr) => {
+              let [pr] = rr;
+              return "frozenFriend" === pr ? (0, fr.jsxs)("g", {
+                ref: tr.bindRing(Lr),
+                children: [(0, fr.jsx)("path", {
+                  className: "FortsRingShade",
+                  vectorEffect: "non-scaling-stroke"
+                }), (0, fr.jsx)("path", {
+                  className: "FortsRingLine",
+                  vectorEffect: "non-scaling-stroke"
+                })]
+              }, `${pr}${Lr}`) : null
+            }))
+          }), Lr.map(((rr, Lr) => {
+            let [sr, , , , Kr, , Cr] = rr;
+            return "streak" === sr ? (0, fr.jsxs)("div", {
+              ref: tr.bindMarker(Lr),
+              className: "FortsMarker Kind-streak",
+              children: [(0, fr.jsx)(Yr, {
+                className: "FortsMarkerIcon"
+              }), (0, fr.jsx)("span", {
+                children: pr("snowballFortsHud:streak", {
+                  count: Kr
+                })
+              })]
+            }, `${sr}${Lr}`) : "crate" === sr ? (0, fr.jsx)(Xr, {
+              ref: tr.bindMarker(Lr),
+              item: null !== Cr && void 0 !== Cr ? Cr : ""
+            }, `${sr}${Lr}`) : "present" === sr ? (0, fr.jsxs)("div", {
+              ref: tr.bindMarker(Lr),
+              className: "FortsMarker Kind-present",
+              children: [(0, fr.jsx)(Er, {
+                className: "FortsMarkerIcon"
+              }), (0, fr.jsx)("span", {
+                children: pr("snowballFortsHud:grab")
+              })]
+            }, `${sr}${Lr}`) : (0, fr.jsxs)("div", {
+              ref: tr.bindMarker(Lr),
+              className: "FortsMarker Kind-frozenFriend",
+              children: [(0, fr.jsxs)("div", {
+                className: "FortsThawIcon",
+                children: [(0, fr.jsx)(ur, {
+                  className: "FortsMarkerIcon"
+                }), (0, fr.jsx)("svg", {
+                  className: "FortsThawMeter",
+                  viewBox: "0 0 40 40",
+                  children: (0, fr.jsx)("circle", {
+                    className: "FortsThawMeterFill",
+                    cx: "20",
+                    cy: "20",
+                    r: "18",
+                    pathLength: 100
+                  })
+                })]
+              }), (0, fr.jsx)("span", {
+                className: "FortsThawOut",
+                children: pr("snowballFortsHud:thaw")
+              }), (0, fr.jsx)("span", {
+                className: "FortsThawBlocked",
+                children: pr("snowballFortsHud:thawBlocked")
+              }), (0, fr.jsxs)("span", {
+                className: "FortsThawIn",
+                children: [pr("snowballFortsHud:thawStay"), " ", (0, fr.jsx)("b", {
+                  className: "FortsThawSeconds"
+                })]
+              })]
+            }, `${sr}${Lr}`)
+          }))]
+        })
+      })),
+      LL = 180;
+
+    function tL(rr) {
+      let {
+        toast: Lr,
+        className: tr
+      } = rr;
+      const pr = function(rr) {
+        const [, Lr] = (0, Cr.useState)(0);
+        (0, Cr.useEffect)((() => {
+          if (!rr) return;
+          const tr = [rr.until, rr.until + LL].map((rr => window.setTimeout((() => {
+            Lr((rr => rr + 1))
+          }), Math.max(0, rr - performance.now()))));
+          return () => {
+            for (const rr of tr) window.clearTimeout(rr)
+          }
+        }), [rr]);
+        const tr = performance.now();
+        if (!rr || tr >= rr.until + LL) return "hidden";
+        return tr >= rr.until ? "leaving" : "shown"
+      }(Lr);
+      if ("hidden" === pr || !Lr) return null;
+      const [, sr, Kr, br, , kr] = Lr.wire, Rr = (0, fr.jsxs)("div", {
+        className: Sr()(tr, `Tone-${br}`, {
+          Leaving: "leaving" === pr,
+          HasIcon: !!kr
+        }),
+        children: [(0, fr.jsx)(ir, {
+          icon: kr,
+          className: `${tr}Badge`
+        }), (0, fr.jsxs)("div", {
+          className: `${tr}Text`,
+          children: [(0, fr.jsx)("div", {
+            className: `${tr}Title`,
+            children: sr
+          }), Kr && (0, fr.jsx)("div", {
+            className: `${tr}Detail`,
+            children: Kr
+          })]
+        })]
+      }, Lr.key);
+      return "FortsPlate" === tr ? (0, fr.jsx)("div", {
+        className: Sr()("FortsPlateWrap", {
+          Leaving: "leaving" === pr
+        }),
+        children: Rr
+      }, Lr.key) : Rr
+    }
+    var pL = tr(40768),
+      sL = tr(40825);
+    const KL = {
+      frozenFriend: 0,
+      crate: 1,
+      present: 2,
+      streak: 3
+    };
+    class CL {
+      constructor(rr, Lr, tr) {
+        this.api = rr, this.localPlayerId = Lr, this.store = tr, this.markers = new Map, this.rings = new Map, this.refs = new Map, this.ringRefs = new Map, this.thaw = new Map, this.arrow = null, this.root = null, this.shownSelfFrozen = !1, this.bar = null, this.barShownPct = -1, this.barSeconds = "", this.shownArrowDeg = NaN, this.viewport = {
+          width: window.innerWidth,
+          height: window.innerHeight
+        }, this.target = [0, 0, 0], this.shownMarkers = null, this.shownCount = 0, this.shownFlags = new Map, this.topBarBottom = 0, this.rootFontPx = bL(), this.touch = window.matchMedia("(pointer: coarse)").matches, this.bindThawBar = rr => {
+          this.bar = rr ? {
+            root: rr,
+            fill: rr.querySelector(".FortsThawBarFill"),
+            seconds: rr.querySelector(".FortsThawBarSeconds")
+          } : null, this.barShownPct = -1
+        }, this.bindRoot = rr => {
+          this.root = rr, this.shownSelfFrozen = !1
+        }, this.bindArrow = rr => {
+          this.arrow = rr, this.shownArrowDeg = NaN
+        }, this.shownMarkerEls = new Map, this.shownEdgeDeg = new Map, this.edgePlaced = [], this.screenPlaced = [], this.vx = () => {
+          this.viewport = {
+            width: window.innerWidth,
+            height: window.innerHeight
+          }, this.rootFontPx = bL()
+        }, window.addEventListener("resize", this.vx)
       }
-      pack(ee) {
-        return new Promise(((Me, Pe) => {
-          var Be;
-          const fe = null !== (Be = this.worker) && void 0 !== Be ? Be : this.start();
-          if (null === fe) return void Pe(this.failure);
-          const Ee = this.nextId++;
-          this.waiting.set(Ee, {
-            resolve: Me,
-            reject: Pe
-          });
-          const Ne = {
-            id: Ee,
-            text: ee
-          };
-          fe.postMessage(Ne), this.watchdog ??= this.startWatchdog()
+      bindMarker(rr) {
+        let Lr = this.refs.get(rr);
+        return Lr || (Lr = Lr => {
+          this.shownFlags.delete(rr), this.shownEdgeDeg.delete(rr), Lr ? this.markers.set(rr, {
+            marker: Lr,
+            meter: Lr.querySelector(".FortsThawMeterFill"),
+            seconds: Lr.querySelector(".FortsThawSeconds")
+          }) : this.markers.delete(rr)
+        }, this.refs.set(rr, Lr)), Lr
+      }
+      bindRing(rr) {
+        let Lr = this.ringRefs.get(rr);
+        return Lr || (Lr = Lr => {
+          Lr ? this.rings.set(rr, {
+            group: Lr,
+            paths: [...Lr.querySelectorAll("path")]
+          }) : this.rings.delete(rr)
+        }, this.ringRefs.set(rr, Lr)), Lr
+      }
+      setTopBarBottom(rr) {
+        this.topBarBottom = rr
+      }
+      refreshRootFont() {
+        this.rootFontPx = bL()
+      }
+      frame(rr) {
+        const Lr = (50 - rr.screenBandPct.y) / 100 * this.viewport.height,
+          tr = {
+            x: 30,
+            top: Math.max(30, this.topBarBottom + 22),
+            bottom: 22 + Lr
+          },
+          sr = this.api.checkValid(this.localPlayerId) ? this.api.ZH(this.localPlayerId) : null,
+          Kr = performance.now(),
+          Cr = this.store.self.frozenEndsAt > Kr;
+        this.root && Cr !== this.shownSelfFrozen && (this.shownSelfFrozen = Cr, this.root.classList.toggle("SelfFrozen", Cr)), this.shownMarkers !== this.store.markers && (this.shownMarkers = this.store.markers, this.keepThawFor(this.store.markers.filter((rr => {
+          let [Lr] = rr;
+          return "frozenFriend" === Lr
+        })).length));
+        let br = -1;
+        this.edgePlaced.length = 0, this.screenPlaced.length = 0;
+        const kr = (this.touch ? 3 : 2.5) * this.rootFontPx,
+          Sr = this.store.markers.map(((rr, Lr) => Lr)).sort(((rr, Lr) => {
+            var tr, pr;
+            return (null !== (tr = KL[this.store.markers[rr][0]]) && void 0 !== tr ? tr : 9) - (null !== (pr = KL[this.store.markers[Lr][0]]) && void 0 !== pr ? pr : 9)
+          }));
+        for (const Rr of Sr) {
+          const [Lr, Sr, Nr, yr, qr, Br] = this.store.markers[Rr], ar = this.markers.get(Rr);
+          if (!ar) continue;
+          this.target[0] = Sr, this.target[1] = Nr + 3.3, this.target[2] = yr;
+          const er = rr.projectWorldPosToViewport(this.target),
+            Zr = null !== er && void 0 !== er ? er : rr.projectWorldPosToScreenPos(this.target),
+            vr = (0, sL.e)({
+              x: Zr.x,
+              y: Zr.y,
+              text: er
+            }, tr, this.viewport),
+            wr = !er || vr.x !== Zr.x || vr.y !== Zr.y;
+          if (wr && this.touch && vr.y > 55 && (vr.x = Math.min(vr.x, 78)), wr) {
+            this.spreadOnEdge(vr);
+            const rr = Math.round(180 * Math.atan2((vr.y - 50) / 100 * this.viewport.height, (vr.x - 50) / 100 * this.viewport.width) / Math.PI / 5);
+            this.shownEdgeDeg.get(Rr) !== rr && (this.shownEdgeDeg.set(Rr, rr), ar.marker.style.setProperty("--edgeDeg", 5 * rr + "deg"))
+          }
+          wr || this.spreadOnScreen(vr);
+          const xr = !wr && Math.hypot((vr.x - 50) / 100 * this.viewport.width, (vr.y - 50) / 100 * this.viewport.height) < kr;
+          if (this.showFlags(Rr, ar.marker, wr, xr), (0, pL.b)(ar.marker, Math.round(100 * vr.x) / 100, Math.round(100 * vr.y) / 100), "frozenFriend" === Lr) {
+            const Lr = sr && !Cr ? Math.hypot(sr[0] - Sr, sr[2] - yr) : 1 / 0,
+              tr = this.runThaw(Rr, ar, Lr <= pr, qr, Br, Kr);
+            Lr <= pr && (br = Math.max(br, tr)), this.drawRing(Rr, rr, Sr, Nr, yr, Lr)
+          }
+        }
+        this.showBar(br), this.turnArrow(rr.cameraHeading)
+      }
+      dispose() {
+        window.removeEventListener("resize", this.vx), this.markers.clear(), this.rings.clear(), this.refs.clear(), this.ringRefs.clear(), this.thaw.clear(), this.shownFlags.clear(), this.shownMarkerEls.clear(), this.shownEdgeDeg.clear(), this.arrow = null, this.root = null, this.bar = null
+      }
+      runThaw(rr, Lr, tr, pr, Kr, Cr) {
+        let br = this.thaw.get(rr);
+        br || (br = {
+          shownPct: 0,
+          enteredAt: 0,
+          inRange: !1,
+          seconds: ""
+        }, this.thaw.set(rr, br)), tr && !br.inRange && (br.enteredAt = Cr);
+        let kr = 0;
+        var Sr;
+        (Kr && (kr = pr + (Cr - this.store.markersAt) / sr * 100), tr && (kr = Math.max(kr, (Cr - br.enteredAt) / sr * 100)), kr = tr || Kr ? Math.min(100, Math.max(kr, br.shownPct)) : 0, tr !== br.inRange && (br.inRange = tr, Lr.marker.classList.toggle("InRange", tr)), Math.round(kr) !== Math.round(br.shownPct)) && (null === (Sr = Lr.meter) || void 0 === Sr || Sr.style.setProperty("stroke-dashoffset", String(100 - Math.round(kr))));
+        br.shownPct = kr;
+        const Rr = kL(kr);
+        return Lr.seconds && Rr !== br.seconds && (br.seconds = Rr, Lr.seconds.textContent = Rr), kr
+      }
+      showFlags(rr, Lr, tr, pr) {
+        const sr = (tr ? 1 : 0) | (pr ? 2 : 0);
+        this.shownFlags.get(rr) === sr && this.shownMarkerEls.get(rr) === Lr || (this.shownFlags.set(rr, sr), this.shownMarkerEls.set(rr, Lr), Lr.classList.toggle("AtEdge", tr), Lr.classList.toggle("NearCentre", pr))
+      }
+      spreadOnScreen(rr) {
+        const {
+          width: Lr,
+          height: tr
+        } = this.viewport;
+        for (let pr = 0; pr < 4; pr++) {
+          const pr = this.screenPlaced.find((pr => Math.hypot((pr.x - rr.x) / 100 * Lr, (pr.y - rr.y) / 100 * tr) < 52));
+          if (!pr) break;
+          const sr = rr.x >= pr.x ? 1 : -1;
+          rr.x = Math.max(2, Math.min(98, pr.x + sr * (60 / Lr) * 100))
+        }
+        this.screenPlaced.push({
+          x: rr.x,
+          y: rr.y
+        })
+      }
+      spreadOnEdge(rr) {
+        const {
+          width: Lr,
+          height: tr
+        } = this.viewport, pr = Math.abs(rr.x - 50) / 100 >= Math.abs(rr.y - 50) / 100 - .001 && (rr.x < 10 || rr.x > 90);
+        for (let sr = 0; sr < 6; sr++) {
+          if (!this.edgePlaced.some((pr => Math.hypot((pr.x - rr.x) / 100 * Lr, (pr.y - rr.y) / 100 * tr) < 48))) break;
+          pr ? rr.y = Math.min(90, rr.y + 48 / tr * 100) : rr.x = Math.min(90, rr.x + 48 / Lr * 100)
+        }
+        this.edgePlaced.push({
+          x: rr.x,
+          y: rr.y
+        })
+      }
+      showBar(rr) {
+        var Lr;
+        if (!this.bar) return;
+        const tr = Math.round(rr);
+        if (tr === this.barShownPct) return;
+        const pr = tr >= 0;
+        if (pr !== this.barShownPct >= 0 && this.bar.root.classList.toggle("Shown", pr), this.barShownPct = tr, tr < 0) return;
+        null === (Lr = this.bar.fill) || void 0 === Lr || Lr.style.setProperty("transform", `scaleX(${tr/100})`);
+        const sr = kL(rr);
+        this.bar.seconds && sr !== this.barSeconds && (this.barSeconds = sr, this.bar.seconds.textContent = sr)
+      }
+      keepThawFor(rr) {
+        rr !== this.shownCount && (this.shownCount = rr, this.thaw.clear())
+      }
+      drawRing(rr, Lr, tr, sr, Kr, Cr) {
+        var br;
+        const kr = this.rings.get(rr);
+        if (!kr) return;
+        const Sr = Cr <= pr;
+        kr.group.classList.contains("InRange") !== Sr && kr.group.classList.toggle("InRange", Sr);
+        let Rr = "";
+        if (Cr <= 24) {
+          let rr = !1;
+          for (let Cr = 0; Cr <= 40; Cr++) {
+            const br = Cr / 40 * Math.PI * 2;
+            this.target[0] = tr + Math.cos(br) * pr, this.target[1] = sr + .06, this.target[2] = Kr + Math.sin(br) * pr;
+            const kr = Lr.projectWorldPosToViewport(this.target);
+            kr ? (Rr += `${rr?"L":"M"}${kr.x.toFixed(2)} ${kr.y.toFixed(2)}`, rr = !0) : rr = !1
+          }
+        }
+        if ((null === (br = kr.paths[0]) || void 0 === br ? void 0 : br.getAttribute("d")) !== Rr)
+          for (const pr of kr.paths) pr.setAttribute("d", Rr)
+      }
+      turnArrow(rr) {
+        const [Lr, tr, pr] = this.store.frozenBy;
+        if (!this.arrow || !Lr || !this.api.checkValid(this.localPlayerId)) return;
+        const sr = this.api.ZH(this.localPlayerId),
+          Kr = Math.round(180 * (Math.atan2(tr - sr[0], pr - sr[2]) - rr) / Math.PI);
+        Kr !== this.shownArrowDeg && (this.shownArrowDeg = Kr, this.arrow.style.transform = `rotate(${Kr}deg)`)
+      }
+    }
+    const bL = () => parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
+      kL = rr => `${Math.max(0,(100-rr)/100*1.5).toFixed(1)}s`,
+      SL = "FortsHudActive";
+    class RL {
+      constructor(rr, Lr, tr) {
+        this.api = rr, this.localPlayerId = Lr, this.store = tr, this.element = null, this.frostElement = null, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.timers = new Map, this.bindElement = rr => {
+          this.element = rr, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null
+        }, this.bindFrost = rr => {
+          this.frostElement = rr
+        }, document.body.classList.add(SL)
+      }
+      frame() {
+        const rr = this.element;
+        if (!rr) return;
+        const Lr = performance.now(),
+          {
+            reloadEndsAt: tr,
+            reloadMs: pr,
+            frozenEndsAt: sr
+          } = this.store.self,
+          Kr = sr > Lr,
+          Cr = Math.max(0, tr - Lr),
+          br = Math.round(48 * (1 - Math.min(1, Cr / pr))) / 48;
+        br !== this.shownFill && (this.shownFill = br, rr.style.setProperty("--fortsReload", String(br)));
+        const kr = 0 === Cr;
+        kr !== this.shownReady && (kr && !1 === this.shownReady && !Kr && this.api.playSound(this.localPlayerId, "pickUp", .45, 1.6), this.shownReady = kr, rr.classList.toggle("Ready", kr)), Kr !== this.shownFrozen && (this.shownFrozen = Kr, rr.classList.toggle("Frozen", Kr))
+      }
+      hit(rr) {
+        let [, Lr, tr, pr] = rr;
+        if (this.flash("Chip", 250), Lr) return this.flash("Hit", 450), void this.showTargetFrost(pr, pr);
+        this.api.playSound(this.localPlayerId, "exp_collect", .7, .9 + .3 * tr), this.showTargetFrost(tr, pr)
+      }
+      showTargetFrost(rr, Lr) {
+        const tr = this.frostElement;
+        tr && (tr.replaceChildren(...Array.from({
+          length: Lr
+        }, ((Lr, tr) => {
+          const pr = document.createElement("span");
+          return pr.className = tr < rr ? "Filled" : "", pr
+        }))), tr.classList.toggle("Full", rr >= Lr), this.flash("ShowFrost", 1200))
+      }
+      tapped() {
+        const {
+          reloadEndsAt: rr,
+          frozenEndsAt: Lr
+        } = this.store.self, tr = performance.now();
+        rr <= tr || Lr > tr || "round" !== this.store.round.wire[0] || (this.flash("Denied", 300), this.api.playSound(this.localPlayerId, "step_snow1", .5, .7))
+      }
+      dispose() {
+        for (const rr of this.timers.values()) window.clearTimeout(rr);
+        document.body.classList.remove(SL), this.element = null
+      }
+      flash(rr, Lr) {
+        const tr = this.element;
+        tr && (tr.classList.remove(rr), tr.offsetWidth, tr.classList.add(rr), window.clearTimeout(this.timers.get(rr)), this.timers.set(rr, window.setTimeout((() => {
+          tr.classList.remove(rr)
+        }), Lr)))
+      }
+    }
+    var NL = tr(3190),
+      yL = tr(107);
+    const qL = [22, 7, 22],
+      BL = [6, 8],
+      aL = .35,
+      eL = 1 / .6,
+      ZL = {
+        light: 30,
+        heavy: 120
+      },
+      vL = {
+        light: 12,
+        heavy: 50
+      };
+    class wL {
+      constructor(rr) {
+        this.store = rr, this.tier = (0, yL.isMobile)() ? vL : ZL, this.system = null, this.budget = 0, this.lastMs = 0, this.at = [0, 0, 0]
+      }
+      onAfterRender(rr, Lr) {
+        var tr;
+        const pr = performance.now(),
+          sr = 0 === this.lastMs ? 0 : Math.min(pr - this.lastMs, 250) / 1e3;
+        this.lastMs = pr;
+        const Kr = this.perS();
+        if (Kr <= 0 || !rr.particlesEnabled()) return void(this.budget = 0);
+        this.budget = Math.min(this.budget + Kr * sr, Kr / 4);
+        const Cr = Math.floor(this.budget);
+        if (Cr < 1) return;
+        this.budget -= Cr, this.at[0] = Lr[0], this.at[1] = Lr[1] + 10, this.at[2] = Lr[2];
+        const br = null !== (tr = this.system) && void 0 !== tr ? tr : this.create(rr);
+        br.moveTo(this.at, qL), br.emit(Cr)
+      }
+      dispose() {
+        var rr;
+        null === (rr = this.system) || void 0 === rr || rr.dispose(), this.system = null
+      }
+      perS() {
+        const rr = this.store.round.wire;
+        return "round" !== rr[0] ? 0 : "blizzard" === rr[5] || "suddenDeath" === rr[5] ? this.tier.heavy : this.tier.light
+      }
+      create(rr) {
+        return this.system = rr.createParticles({
+          texture: "square_particle",
+          Ky: Math.ceil(this.tier.heavy * BL[1]),
+          minLifeTime: BL[0] / eL,
+          maxLifeTime: BL[1] / eL,
+          minEmitPower: 2 * eL,
+          maxEmitPower: 2 * eL * 1.3,
+          minSize: .07,
+          maxSize: .15,
+          emitRate: 0,
+          gravity: [0, 0, 0],
+          dir1: [-.35, -1, -.35],
+          dir2: [aL, -1, aL],
+          colorGradients: [{
+            timeFraction: 0,
+            minColor: [255, 255, 255, 0]
+          }, {
+            timeFraction: .15,
+            minColor: [255, 255, 255, .9]
+          }, {
+            timeFraction: .85,
+            minColor: [255, 255, 255, .9]
+          }, {
+            timeFraction: 1,
+            minColor: [255, 255, 255, 0]
+          }],
+          blendMode: NL.f.Standard
+        }, {
+          pos: this.at,
+          half: qL
+        }), this.system
+      }
+    }
+    class xL {
+      constructor(rr) {
+        this.api = rr, this.root = document.createElement("div"), this.splats = [], this.target = [0, 0, 0], this.root.className = "FortsSplats", document.body.append(this.root)
+      }
+      add(rr, Lr, tr) {
+        const pr = document.createElement("div");
+        pr.className = tr ? "FortsSplat Froze" : "FortsSplat", pr.hidden = !0;
+        for (let sr = 0; sr < 8; sr++) {
+          const rr = document.createElement("i");
+          rr.style.rotate = 45 * sr + "deg", pr.append(rr)
+        }
+        if (tr) {
+          const rr = document.createElement("b");
+          rr.textContent = "FROZEN!", pr.append(rr)
+        }
+        this.root.append(pr), this.splats.push({
+          element: pr,
+          victimId: rr,
+          feet: Lr,
+          until: performance.now() + (tr ? 800 : 450)
+        })
+      }
+      frame(rr) {
+        if (0 === this.splats.length) return;
+        const Lr = performance.now();
+        this.splats = this.splats.filter((tr => {
+          var pr;
+          if (Lr >= tr.until) return tr.element.remove(), !1;
+          const sr = null !== (pr = this.api.getPositionView(tr.victimId)) && void 0 !== pr ? pr : tr.feet;
+          this.target[0] = sr[0], this.target[1] = sr[1] + 1.1, this.target[2] = sr[2];
+          const Kr = rr.projectWorldPosToViewport(this.target);
+          return (0, pL.c)(tr.element, !Kr), Kr && (0, pL.b)(tr.element, Kr.x, Kr.y), !0
         }))
       }
-      forgetWaiting() {
-        this.waiting.clear(), this.stopWatchdog()
+      dispose() {
+        this.root.remove(), this.splats = []
       }
-      close() {
-        this.fail(new Error("page recording packer closed"))
-      }
-      start() {
-        if (null !== this.failure) return null;
-        try {
-          this.worker = new Ee
-        } catch (ee) {
-          return this.broke(`didn't start: ${String(ee)}`), null
-        }
-        return this.worker.onmessage = ee => {
-          const {
-            id: Me,
-            bytes: Pe,
-            inflatedBytes: Be
-          } = ee.data, fe = this.waiting.get(Me);
-          this.waiting.delete(Me), this.stopWatchdog(), this.waiting.size > 0 && (this.watchdog = this.startWatchdog()), null === fe || void 0 === fe || fe.resolve({
-            bytes: Pe,
-            inflatedBytes: Be
-          })
-        }, this.worker.onerror = ee => {
-          this.broke(ee.message || "it didn't load")
-        }, this.worker.onmessageerror = () => {
-          this.broke("a reply couldn't be read")
-        }, this.worker
-      }
-      startWatchdog() {
-        const ee = performance.now();
-        return setTimeout((() => {
-          if (!this.rearmed && performance.now() - ee > this.quietMs + 2e3) return this.rearmed = !0, void(this.watchdog = this.startWatchdog());
-          this.watchdog = null, this.broke(`no reply in ${this.quietMs} ms`)
-        }), this.quietMs)
-      }
-      stopWatchdog() {
-        this.rearmed = !1, null !== this.watchdog && (clearTimeout(this.watchdog), this.watchdog = null)
-      }
-      broke(ee) {
-        console.warn(`Session replay: page recording worker failed, packing on the main thread: ${ee}`), this.fail(new Error(`page recording worker failed: ${ee}`))
-      }
-      fail(ee) {
-        var Me;
-        this.failure ??= ee, this.stopWatchdog(), null === (Me = this.worker) || void 0 === Me || Me.terminate(), this.worker = null;
-        for (const {
-            reject: Pe
+    }
+    const jL = function(rr, Lr, tr, pr) {
+      let {
+        localPlayerId: sr
+      } = pr;
+      const Kr = new lr;
+      let kr = null,
+        Sr = null,
+        Rr = null;
+      const Nr = new wL(Kr);
+      let yr = null,
+        qr = null;
+      return {
+        onCreate: rr => {
+          yr = rr, kr = new RL(rr, sr, Kr), Sr = new CL(rr, sr, Kr), Rr = new xL(rr), qr = (0, br.P)((0, Cr.createElement)(mr, {
+            store: Kr,
+            reticle: kr,
+            markers: Sr
+          }))
+        },
+        onClose: () => {
+          var rr, Lr, tr, pr;
+          null === (rr = qr) || void 0 === rr || rr(), null === (Lr = kr) || void 0 === Lr || Lr.dispose(), kr = null, null === (tr = Sr) || void 0 === tr || tr.dispose(), Sr = null, null === (pr = Rr) || void 0 === pr || pr.dispose(), Rr = null, Nr.dispose(), yr = null
+        },
+        onAfterRender: (rr, Lr) => {
+          var tr, pr, Kr;
+          null === (tr = kr) || void 0 === tr || tr.frame(), null === (pr = Sr) || void 0 === pr || pr.frame(Lr), null === (Kr = Rr) || void 0 === Kr || Kr.frame(Lr), yr && Nr.onAfterRender(yr, yr.getPositionView(sr))
+        },
+        onPlayerClick: rr => {
+          var Lr;
+          rr === sr && (null === (Lr = kr) || void 0 === Lr || Lr.tapped())
+        },
+        onReceivedMessageFromServer: (rr, Lr) => {
+          switch (rr) {
+            case "fortsRound":
+              Kr.receiveRound(Lr);
+              break;
+            case "fortsSelf":
+              Kr.receiveSelf(Lr);
+              break;
+            case "fortsToast":
+              Kr.receiveToast(Lr);
+              break;
+            case "fortsHit": {
+              var tr, pr;
+              const rr = Lr;
+              null === (tr = kr) || void 0 === tr || tr.hit(rr), null === (pr = Rr) || void 0 === pr || pr.add(rr[4], [rr[5], rr[6], rr[7]], rr[1]);
+              break
+            }
+            case "fortsFrozenBy":
+              Kr.receiveFrozenBy(Lr);
+              break;
+            case "fortsMarkers":
+              Kr.receiveMarkers(Lr);
+              break;
+            case "fortsBoard":
+              Kr.receiveBoard(Lr);
+              break;
+            case "fortsItem":
+              Kr.receiveItem(Lr);
+              break;
+            case "fortsRoundEnd":
+              Kr.receiveRoundEnd(Lr)
           }
-          of this.waiting.values()) Pe(ee);
-        this.waiting.clear()
-      }
-    }
-  },
-  42436: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => fe
-    });
-    var Be = Pe(42444);
-
-    function fe(ee) {
-      const Me = (new TextEncoder).encode(ee);
-      return {
-        bytes: (0, Be.c)(Me),
-        inflatedBytes: Me.byteLength
-      }
-    }
-  },
-  42466: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Ee
-    });
-    const Be = 20;
-    let fe = Date.now() - performance.now();
-
-    function Ee() {
-      const ee = performance.now(),
-        Me = Date.now();
-      return Math.abs(Me - (ee + fe)) > Be && (fe = Me - ee), ee + fe
-    }
-  },
-  42473: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => Ee
-    });
-    var Be = Pe(42479),
-      fe = Pe(1363);
-
-    function Ee() {
-      return {
-        segmentUploadUrl: `${fe.clientSideServerUrls.indexUrl}${Be.m}`,
-        manifestUrl: `${fe.clientSideServerUrls.indexUrl}${Be.h}`
-      }
-    }
-  },
-  42482: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Be,
-      f: () => Ee,
-      g: () => fe
-    });
-    const Be = 32768;
-
-    function fe(ee) {
-      return (new TextEncoder).encode(ee).byteLength
-    }
-    const Ee = new class {
-      constructor() {
-        this.inFlightBytes = 0, this.inFlightLabels = new Map
-      }
-      async fetch(ee, Me, Pe, Be) {
-        if (this.inFlightBytes + Pe > 49152) return await fetch(ee, Me);
-        this.inFlightBytes += Pe, this.countLabel(Be, 1);
-        const fe = () => {
-          this.inFlightBytes -= Pe, this.countLabel(Be, -1)
-        };
-        let Ee;
-        try {
-          Ee = await fetch(ee, {
-            ...Me,
-            keepalive: !0
-          })
-        } catch (Qe) {
-          var Ne;
-          if (fe(), null !== (Ne = Me.signal) && void 0 !== Ne && Ne.aborted) throw Qe;
-          return console.info("Session replay keepalive request failed; retrying without keepalive.", Qe), await fetch(ee, Me)
         }
-        return fe(), Ee
-      }
-      isInFlight(ee) {
-        var Me;
-        return (null !== (Me = this.inFlightLabels.get(ee)) && void 0 !== Me ? Me : 0) > 0
-      }
-      sendBeacon(ee, Me) {
-        const Pe = fe(Me);
-        return !(this.inFlightBytes + Pe > 57344) && this.beaconSent(navigator.sendBeacon(ee, new Blob([Me], {
-          type: "text/plain"
-        })), Pe)
-      }
-      sendUploadBeacon(ee, Me, Pe) {
-        return !(this.inFlightBytes + Pe > 40960) && this.beaconSent(navigator.sendBeacon(ee, Me), Pe)
-      }
-      countLabel(ee, Me) {
-        var Pe;
-        void 0 !== ee && this.inFlightLabels.set(ee, (null !== (Pe = this.inFlightLabels.get(ee)) && void 0 !== Pe ? Pe : 0) + Me)
-      }
-      beaconSent(ee, Me) {
-        return ee && (this.inFlightBytes += Me, setTimeout((() => {
-          this.inFlightBytes -= Me
-        }), 1e4)), ee
       }
     }
-  },
-  42489: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => Ne
-    });
-    var Be = Pe(42482),
-      fe = Pe(1378);
-    const Ee = 6e4;
-    async function Ne(ee, Me) {
-      const Pe = JSON.stringify(Me);
-      try {
-        const Me = await Be.f.fetch(ee, {
-          method: "POST",
-          headers: {
-            "Content-Type": "text/plain"
-          },
-          body: Pe,
-          signal: (0, fe.w)(Ee)
-        }, (0, Be.g)(Pe));
-        return await async function(ee) {
-          if (!ee.ok) return 413 === ee.status ? "refused" : "retryLater";
-          const Me = await ee.json();
-          return "rejected" in Me ? (console.warn(`Session replay manifest refused: ${Me.reason}`), Me.retryable ? "retryLater" : "refused") : "uploaded"
-        }(Me)
-      } catch (Ne) {
-        return console.warn("Session replay manifest upload failed.", Ne), "retryLater"
-      }
-    }
-  },
-  42494: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => Qe,
-      f: () => Fe
-    });
-    var Be = Pe(42482);
-    const fe = 16384,
-      Ee = 100,
-      Ne = (0, Be.g)(',"domSegments":[]');
-
-    function Qe(ee, Me) {
-      let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : fe;
-      const {
-        domSegments: Qe,
-        ...Fe
-      } = ee.manifest, ge = () => ({
-        ...ee,
-        manifest: {
-          ...Fe,
-          videoSegments: [],
-          telemetrySegments: [],
-          games: []
-        },
-        creatorGrants: []
-      }), Ue = (0, Be.g)(JSON.stringify(ge())), Ke = [];
-      let ke = {
-          request: ge(),
-          items: []
-        },
-        ie = Ue;
-      const de = (ee, Me) => {
-          var Pe;
-          return "domSegments" === Me ? null !== (Pe = ee.manifest.domSegments) && void 0 !== Pe ? Pe : [] : "creatorGrants" === Me ? ee.creatorGrants : ee.manifest[Me]
-        },
-        me = (ee, Me, Pe) => Pe + (ee.length > 0 ? 1 : "domSegments" === Me.list ? Ne : 0);
-      for (const fe of Me) {
-        const ee = (0, Be.g)(JSON.stringify(fe.value));
-        let Me = de(ke.request, fe.list);
-        ke.items.length > 0 && (ie + me(Me, fe, ee) > Pe || Me.length >= Ee) && (Ke.push(ke), ke = {
-          request: ge(),
-          items: []
-        }, ie = Ue, Me = de(ke.request, fe.list)), ie += me(Me, fe, ee), "domSegments" === fe.list && (ke.request.manifest.domSegments = Me), Me.push(fe.value), ke.items.push(fe)
-      }
-      return Ke.push(ke), Ke
-    }
-
-    function Fe(ee) {
-      let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fe;
-      return Qe(ee, function(ee) {
-        var Me;
-        return [...ee.creatorGrants.map((ee => ({
-          list: "creatorGrants",
-          value: ee
-        }))), ...ee.manifest.games.map((ee => ({
-          list: "games",
-          value: ee
-        }))), ...ee.manifest.videoSegments.map((ee => ({
-          list: "videoSegments",
-          value: ee
-        }))), ...ee.manifest.telemetrySegments.map((ee => ({
-          list: "telemetrySegments",
-          value: ee
-        }))), ...(null !== (Me = ee.manifest.domSegments) && void 0 !== Me ? Me : []).map((ee => ({
-          list: "domSegments",
-          value: ee
-        })))]
-      }(ee), Me).map((ee => {
-        let {
-          request: Me
-        } = ee;
-        return Me
-      }))
-    }
-  },
-  42502: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Be
-    });
-    class Be extends Error {
-      constructor(ee, Me) {
-        let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        super(ee), this.status = Me, this.storageCode = Pe
-      }
-    }
-  },
-  42479: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Qe,
-      e: () => Fe,
-      h: () => fe,
-      l: () => Ee,
-      m: () => Be,
-      p: () => Ne
-    });
-    const Be = "/index/replay/segment-upload-url",
-      fe = "/index/replay/manifest";
-    const Ee = 65536;
-
-    function Ne(ee) {
-      return {
-        count: Math.ceil(ee.segmentDurationMs / ee.partDurationMs) + 1,
-        maxBytes: Math.ceil(1.5 * ee.bitrate / 8 * (ee.partDurationMs / 1e3)) + 32768
-      }
-    }
-    const Qe = 24576,
-      Fe = (Math.ceil(Qe / 3), 432e5)
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

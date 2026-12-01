@@ -1,26 +1,26 @@
 export const id = 120;
 export const ids = [120];
 export const modules = {
-  6034: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      default: () => Se
+  6150: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      default: () => xr
     });
-    var Be = Pe(1780),
-      fe = Pe(59),
-      Ee = Pe(1355),
-      Ne = Pe(1272),
-      Qe = Pe(1266),
-      Fe = Pe(2448),
-      ge = Pe(1769),
-      Ue = Pe(1576),
-      Ke = Pe(1260),
-      ke = Pe(24),
-      ie = Pe(1702),
-      de = Pe(1585),
-      me = Pe(3814),
-      Oe = Pe(1799),
-      Re = Pe(1456);
-    const ue = [{
+    var pr = tr(1746),
+      sr = tr(72),
+      Kr = tr(1317),
+      Cr = tr(1239),
+      br = tr(1231),
+      kr = tr(2432),
+      Sr = tr(1735),
+      Rr = tr(1548),
+      Nr = tr(1223),
+      yr = tr(26),
+      qr = tr(1678),
+      Br = tr(1554),
+      ar = tr(3935),
+      er = tr(1762),
+      Zr = tr(1423);
+    const vr = [{
         id: "myGames",
         icon: "joystick",
         title: "studio:myGames"
@@ -33,79 +33,79 @@ export const modules = {
         icon: "file-lines",
         title: "general:docs"
       }],
-      Ze = {
+      wr = {
         myGames: "/studio",
         leaderboard: "/studio/leaderboard",
         docs: "/studio/docs"
       };
 
-    function Se() {
+    function xr() {
       const {
-        t: ee
-      } = (0, Ee.A)(), Me = (0, ge.useNavigatePreserveSearch)(), Pe = (0, Be.r)(), {
-        isUserContextUpdating: Se
-      } = (0, Ne.c)(), re = (0, Fe.e)("studio"), Ie = (0, Qe.i)(), De = (be = Pe.pathname).startsWith(Oe.z) ? null : be.startsWith(Ze.docs) ? "docs" : be.startsWith(Ze.leaderboard) ? "leaderboard" : "myGames";
-      var be;
-      const ve = function(ee) {
-        if (!ee.startsWith(Oe.z)) return {
+        t: rr
+      } = (0, Kr.z)(), Lr = (0, Sr.useNavigatePreserveSearch)(), tr = (0, pr.p)(), {
+        isUserContextUpdating: xr
+      } = (0, Cr.b)(), jr = (0, kr.d)("studio"), gr = (0, br.g)(), cr = (lr = tr.pathname).startsWith(er.u) ? null : lr.startsWith(wr.docs) ? "docs" : lr.startsWith(wr.leaderboard) ? "leaderboard" : "myGames";
+      var lr;
+      const fr = function(rr) {
+        if (!rr.startsWith(er.u)) return {
           title: "studio:leaveStudio",
           icon: "left-from-bracket",
           to: "/"
         };
-        const Me = (0, ge.getPreviousLocation)();
+        const Lr = (0, Sr.getPreviousLocation)();
         return {
           title: "general:back",
           icon: "arrow-left",
-          to: null !== Me && Me.startsWith(Ze.myGames) ? -1 : Ze.myGames
+          to: null !== Lr && Lr.startsWith(wr.myGames) ? -1 : wr.myGames
         }
-      }(Pe.pathname);
-      return (0, fe.useEffect)((() => {
-        ke.d.set({
+      }(tr.pathname);
+      return (0, sr.useEffect)((() => {
+        yr.d.set({
           gameState: "studio",
           openEverythingMenuName: null
         })
-      }), []), (0, Re.jsxs)("div", {
+      }), []), (0, Zr.jsxs)("div", {
         className: "StudioLayout AnimFadeIn",
-        children: [re && (0, Re.jsx)("aside", {
+        children: [jr && (0, Zr.jsx)("aside", {
           className: "StudioLayoutLeft",
-          children: (0, Re.jsx)(me.e, {})
-        }), (0, Re.jsxs)("div", {
+          children: (0, Zr.jsx)(ar.b, {})
+        }), (0, Zr.jsxs)("div", {
           className: "StudioLayoutRight",
-          children: [(0, Re.jsxs)("div", {
+          children: [(0, Zr.jsxs)("div", {
             className: "StudioTop",
-            children: [(0, Re.jsx)(Ke.d, {
+            children: [(0, Zr.jsx)(Nr.d, {
               show: !0,
-              socialBarIsDocked: re
-            }), (0, Re.jsxs)("nav", {
+              socialBarIsDocked: jr
+            }), (0, Zr.jsxs)("nav", {
               className: "StudioNav",
-              children: [(0, Re.jsx)(ie.e, {
-                icon: ve.icon,
+              children: [(0, Zr.jsx)(qr.b, {
+                icon: fr.icon,
                 onClick: () => {
-                  Me(ve.to)
+                  Lr(fr.to)
                 },
-                children: ee(ve.title)
-              }), (0, Re.jsx)("div", {
+                children: rr(fr.title)
+              }), (0, Zr.jsx)("div", {
                 className: "StudioNavTabs",
-                children: ue.map((Pe => (0, Re.jsxs)(ie.S, {
-                  active: De === Pe.id,
-                  href: Ze[Pe.id],
+                children: vr.map((tr => (0, Zr.jsxs)(qr.I, {
+                  active: cr === tr.id,
+                  href: wr[tr.id],
                   onClick: () => {
-                    Me(Ze[Pe.id])
+                    Lr(wr[tr.id])
                   },
-                  children: [(0, Re.jsx)(de.c, {
-                    name: Pe.icon
-                  }), !Ie && ee(Pe.title)]
-                }, Pe.id)))
+                  children: [(0, Zr.jsx)(Br.d, {
+                    name: tr.icon
+                  }), !gr && rr(tr.title)]
+                }, tr.id)))
               })]
             })]
-          }), (0, Re.jsxs)("main", {
+          }), (0, Zr.jsxs)("main", {
             className: "StudioBottom",
-            children: [Se && (0, Re.jsx)("div", {
+            children: [xr && (0, Zr.jsx)("div", {
               className: "StudioCentredMessage",
-              children: (0, Re.jsx)(Ue.d, {})
-            }), !Se && (0, Re.jsx)("div", {
+              children: (0, Zr.jsx)(Rr.e, {})
+            }), !xr && (0, Zr.jsx)("div", {
               className: "StudioContent",
-              children: (0, Re.jsx)(Be.d, {})
+              children: (0, Zr.jsx)(pr.e, {})
             })]
           })]
         })]
@@ -114,4 +114,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

@@ -1,68 +1,68 @@
 export const id = 685;
 export const ids = [685];
 export const modules = {
-  56263: (ee, Me, Pe) => {
-    function Be(ee) {
-      return Math.floor(ee / 8)
+  55812: (rr, Lr, tr) => {
+    function pr(rr) {
+      return Math.floor(rr / 8)
     }
 
-    function fe(ee) {
-      return 1 << ee % 8
+    function sr(rr) {
+      return 1 << rr % 8
     }
-    Pe.d(Me, {
-      OptimizeIndices: () => Ne
+    tr.d(Lr, {
+      OptimizeIndices: () => Cr
     });
-    class Ee {
-      constructor(ee) {
-        this.size = ee, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
+    class Kr {
+      constructor(rr) {
+        this.size = rr, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
       }
-      get(ee) {
-        if (ee >= this.size) throw new RangeError("Bit index out of range");
-        const Me = Be(ee),
-          Pe = fe(ee);
-        return 0 !== (this._byteArray[Me] & Pe)
+      get(rr) {
+        if (rr >= this.size) throw new RangeError("Bit index out of range");
+        const Lr = pr(rr),
+          tr = sr(rr);
+        return 0 !== (this._byteArray[Lr] & tr)
       }
-      set(ee, Me) {
-        if (ee >= this.size) throw new RangeError("Bit index out of range");
-        const Pe = Be(ee),
-          Ee = fe(ee);
-        Me ? this._byteArray[Pe] |= Ee : this._byteArray[Pe] &= ~Ee
+      set(rr, Lr) {
+        if (rr >= this.size) throw new RangeError("Bit index out of range");
+        const tr = pr(rr),
+          Kr = sr(rr);
+        Lr ? this._byteArray[tr] |= Kr : this._byteArray[tr] &= ~Kr
       }
     }
 
-    function Ne(ee) {
-      const Me = [],
-        Pe = ee.length / 3;
-      for (let Ee = 0; Ee < Pe; Ee++) Me.push([ee[3 * Ee], ee[3 * Ee + 1], ee[3 * Ee + 2]]);
-      const Be = new Map;
-      for (let Ee = 0; Ee < Me.length; Ee++) {
-        const ee = Me[Ee];
-        for (const Me of ee) {
-          let ee = Be.get(Me);
-          ee || Be.set(Me, ee = []), ee.push(Ee)
+    function Cr(rr) {
+      const Lr = [],
+        tr = rr.length / 3;
+      for (let Kr = 0; Kr < tr; Kr++) Lr.push([rr[3 * Kr], rr[3 * Kr + 1], rr[3 * Kr + 2]]);
+      const pr = new Map;
+      for (let Kr = 0; Kr < Lr.length; Kr++) {
+        const rr = Lr[Kr];
+        for (const Lr of rr) {
+          let rr = pr.get(Lr);
+          rr || pr.set(Lr, rr = []), rr.push(Kr)
         }
       }
-      const fe = new Ee(Pe),
-        Ne = [],
-        Qe = ee => {
-          const Pe = [ee];
-          for (; Pe.length > 0;) {
-            const ee = Pe.pop();
-            if (!fe.get(ee)) {
-              fe.set(ee, !0), Ne.push(Me[ee]);
-              for (const Ee of Me[ee]) {
-                const ee = Be.get(Ee);
-                if (!ee) return;
-                for (const Me of ee) fe.get(Me) || Pe.push(Me)
+      const sr = new Kr(tr),
+        Cr = [],
+        br = rr => {
+          const tr = [rr];
+          for (; tr.length > 0;) {
+            const rr = tr.pop();
+            if (!sr.get(rr)) {
+              sr.set(rr, !0), Cr.push(Lr[rr]);
+              for (const Kr of Lr[rr]) {
+                const rr = pr.get(Kr);
+                if (!rr) return;
+                for (const Lr of rr) sr.get(Lr) || tr.push(Lr)
               }
             }
           }
         };
-      for (let Ee = 0; Ee < Pe; Ee++) fe.get(Ee) || Qe(Ee);
-      let Fe = 0;
-      for (const Ee of Ne) ee[Fe++] = Ee[0], ee[Fe++] = Ee[1], ee[Fe++] = Ee[2]
+      for (let Kr = 0; Kr < tr; Kr++) sr.get(Kr) || br(Kr);
+      let kr = 0;
+      for (const Kr of Cr) rr[kr++] = Kr[0], rr[kr++] = Kr[1], rr[kr++] = Kr[2]
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

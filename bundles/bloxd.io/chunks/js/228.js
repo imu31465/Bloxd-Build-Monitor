@@ -1,31 +1,31 @@
 export const id = 228;
 export const ids = [228];
 export const modules = {
-  35894: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      parseShaderPack: () => Be
+  35747: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      parseShaderPack: () => pr
     });
 
-    function Be(ee) {
-      var Me, Pe;
-      const Be = ee.get("shaderPackUrl"),
-        fe = null !== (Me = ee.get("shaderPackMode")) && void 0 !== Me ? Me : "strict";
-      if (null === Be) {
-        if (ee.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
+    function pr(rr) {
+      var Lr, tr;
+      const pr = rr.get("shaderPackUrl"),
+        sr = null !== (Lr = rr.get("shaderPackMode")) && void 0 !== Lr ? Lr : "strict";
+      if (null === pr) {
+        if (rr.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
         return null
       }
-      if ("lite" !== ee.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on Lite only");
-      if (! function(ee) {
-          return "strict" === ee || "allow" === ee
-        }(fe)) throw new Error(`Unknown shaderPackMode "${fe}" - use strict or allow`);
-      const Ee = (null !== (Pe = ee.get("variants")) && void 0 !== Pe ? Pe : "").split(",").find((ee => ee.trim().startsWith("liteShaderPack")));
-      if (void 0 !== Ee) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${Ee.trim()}`);
+      if ("lite" !== rr.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on Lite only");
+      if (! function(rr) {
+          return "strict" === rr || "allow" === rr
+        }(sr)) throw new Error(`Unknown shaderPackMode "${sr}" - use strict or allow`);
+      const Kr = (null !== (tr = rr.get("variants")) && void 0 !== tr ? tr : "").split(",").find((rr => rr.trim().startsWith("liteShaderPack")));
+      if (void 0 !== Kr) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${Kr.trim()}`);
       return {
-        url: Be,
-        mode: fe
+        url: pr,
+        mode: sr
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);

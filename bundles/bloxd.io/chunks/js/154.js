@@ -1,135 +1,135 @@
 export const id = 154;
 export const ids = [154, 232, 233];
 export const modules = {
-  36113: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => Ee
+  35938: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => Kr
     });
-    var Be = Pe(349),
-      fe = Pe(36120);
+    var pr = tr(388),
+      sr = tr(35944);
 
-    function Ee(ee, Me, Pe) {
-      const Ee = Object.entries(Me).sort(((ee, Me) => Me[1] - ee[1])),
-        Ne = (0, Be.rb)(ee);
-      Ne.push(ee ? "\n\n" : "\n");
-      for (const [fe, de] of Ee) {
-        var Qe, Fe, ge;
-        const ee = null !== (Qe = null === Pe || void 0 === Pe || null === (Fe = Pe[fe]) || void 0 === Fe ? void 0 : Fe.icon) && void 0 !== Qe ? Qe : `${fe} Enchantment`;
-        Ne.push({
-          icon: ee,
+    function Kr(rr, Lr, tr) {
+      const Kr = Object.entries(Lr).sort(((rr, Lr) => Lr[1] - rr[1])),
+        Cr = (0, pr.Jb)(rr);
+      Cr.push(rr ? "\n\n" : "\n");
+      for (const [sr, Br] of Kr) {
+        var br, kr, Sr;
+        const rr = null !== (br = null === tr || void 0 === tr || null === (kr = tr[sr]) || void 0 === kr ? void 0 : kr.icon) && void 0 !== br ? br : `${sr} Enchantment`;
+        Cr.push({
+          icon: rr,
           style: {
             fontSize: "1.5rem"
           }
-        }), Ne.push({
-          str: `${fe} ${null!==(ge=(0,Be.N)(de))&&void 0!==ge?ge:de}\n`
+        }), Cr.push({
+          str: `${sr} ${null!==(Sr=(0,pr.X)(Br))&&void 0!==Sr?Sr:Br}\n`
         })
       }
-      Ne.push({
+      Cr.push({
         str: "\n"
       });
-      for (const [Be, de] of Ee) {
-        var Ue, Ke, ke, ie;
-        const ee = null !== (Ue = null === Pe || void 0 === Pe || null === (Ke = Pe[Be]) || void 0 === Ke ? void 0 : Ke.icon) && void 0 !== Ue ? Ue : `${Be} Enchantment`,
-          Me = null !== (ke = null === Pe || void 0 === Pe || null === (ie = Pe[Be]) || void 0 === ie ? void 0 : ie.description) && void 0 !== ke ? ke : (0, fe.n)(Be);
-        Ne.push({
-          icon: ee,
+      for (const [pr, Br] of Kr) {
+        var Rr, Nr, yr, qr;
+        const rr = null !== (Rr = null === tr || void 0 === tr || null === (Nr = tr[pr]) || void 0 === Nr ? void 0 : Nr.icon) && void 0 !== Rr ? Rr : `${pr} Enchantment`,
+          Lr = null !== (yr = null === tr || void 0 === tr || null === (qr = tr[pr]) || void 0 === qr ? void 0 : qr.description) && void 0 !== yr ? yr : (0, sr.m)(pr);
+        Cr.push({
+          icon: rr,
           style: {
             fontSize: "1.25rem",
             opacity: .75
           }
-        }), Ne.push({
-          str: Me,
+        }), Cr.push({
+          str: Lr,
           style: {
             fontSize: "0.8em",
             fontWeight: "normal",
             opacity: .75
           }
-        }), Ne.push({
+        }), Cr.push({
           str: "\n"
         })
       }
-      return Ne
+      return Cr
     }
   },
-  36124: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => ge,
-      h: () => ue,
-      l: () => Oe,
-      m: () => Fe,
-      p: () => Re,
-      q: () => Ue,
-      t: () => ke,
-      w: () => me,
-      x: () => Ke
+  35949: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => Sr,
+      e: () => vr,
+      h: () => er,
+      i: () => kr,
+      m: () => Zr,
+      o: () => Rr,
+      s: () => yr,
+      t: () => ar,
+      x: () => Nr
     });
-    var Be = Pe(340),
-      fe = Pe(666),
-      Ee = Pe(349),
-      Ne = Pe(3122),
-      Qe = Pe(36113);
+    var pr = tr(375),
+      sr = tr(674),
+      Kr = tr(388),
+      Cr = tr(3180),
+      br = tr(35938);
 
-    function Fe(ee, Me) {
-      var Pe;
+    function kr(rr, Lr) {
+      var tr;
       let {
-        player: Be,
-        chestOrCreative: fe
-      } = ee;
-      var Ee;
-      return Me < Be.length ? null !== (Ee = Be[Me]) && void 0 !== Ee ? Ee : null : null !== (Pe = fe[Me - Be.length]) && void 0 !== Pe ? Pe : null
+        player: pr,
+        chestOrCreative: sr
+      } = rr;
+      var Kr;
+      return Lr < pr.length ? null !== (Kr = pr[Lr]) && void 0 !== Kr ? Kr : null : null !== (tr = sr[Lr - pr.length]) && void 0 !== tr ? tr : null
     }
 
-    function ge(ee) {
-      var Me;
-      return null !== (Me = ee.amount) && void 0 !== Me ? Me : 0
+    function Sr(rr) {
+      var Lr;
+      return null !== (Lr = rr.amount) && void 0 !== Lr ? Lr : 0
     }
 
-    function Ue(ee) {
-      return 0 === ee.button || void 0 === ee.button
+    function Rr(rr) {
+      return 0 === rr.button || void 0 === rr.button
     }
 
-    function Ke(ee) {
-      return !!ee.shiftKey
+    function Nr(rr) {
+      return !!rr.shiftKey
     }
 
-    function ke(ee) {
-      return "touches" in ee || "touch" === ee.pointerType || "pen" === ee.pointerType
+    function yr(rr) {
+      return "touches" in rr || "touch" === rr.pointerType || "pen" === rr.pointerType
     }
-    const ie = new Set,
-      de = 50;
+    const qr = new Set,
+      Br = 50;
 
-    function me(ee, Me) {
-      var Pe;
-      const Be = null === (Pe = ee[Me]) || void 0 === Pe ? void 0 : Pe.displayName;
-      return (0, fe.M)(Be) ? "string" !== typeof Me ? "" : (!ie.has(Me) && ie.size < de && (ie.add(Me), console.warn(`No item called "${Me}", so its hover shows the name as given`)), Me) : Be
+    function ar(rr, Lr) {
+      var tr;
+      const pr = null === (tr = rr[Lr]) || void 0 === tr ? void 0 : tr.displayName;
+      return (0, sr.R)(pr) ? "string" !== typeof Lr ? "" : (!qr.has(Lr) && qr.size < Br && (qr.add(Lr), console.warn(`No item called "${Lr}", so its hover shows the name as given`)), Lr) : pr
     }
 
-    function Oe(ee, Me, Pe) {
-      var Fe, ge, Ue, Ke, ke, ie, de, Oe, Re, ue, Ze, Se, re, Ie;
-      const De = ee.attributes,
-        be = null !== (Fe = null === (ge = Me[ee.name]) || void 0 === ge ? void 0 : ge.rootName) && void 0 !== Fe ? Fe : ee.name,
-        ve = null !== (Ue = null !== (Ke = De.customDisplayName) && void 0 !== Ke ? Ke : null === (ke = Me[ee.name]) || void 0 === ke ? void 0 : ke.displayName) && void 0 !== Ue ? Ue : me(Me, be);
-      let ne = ve;
-      const Ae = null === (ie = De.customAttributes) || void 0 === ie ? void 0 : ie.enchantmentTier;
-      Ae && (ne = (0, Ee.rb)(ve, {
-        colour: Ee.nb[Ae]
+    function er(rr, Lr, tr) {
+      var kr, Sr, Rr, Nr, yr, qr, Br, er, Zr, vr, wr, xr, jr, gr;
+      const cr = rr.attributes,
+        lr = null !== (kr = null === (Sr = Lr[rr.name]) || void 0 === Sr ? void 0 : Sr.rootName) && void 0 !== kr ? kr : rr.name,
+        fr = null !== (Rr = null !== (Nr = cr.customDisplayName) && void 0 !== Nr ? Nr : null === (yr = Lr[rr.name]) || void 0 === yr ? void 0 : yr.displayName) && void 0 !== Rr ? Rr : ar(Lr, lr);
+      let ur = fr;
+      const Hr = null === (qr = cr.customAttributes) || void 0 === qr ? void 0 : qr.enchantmentTier;
+      Hr && (ur = (0, Kr.Jb)(fr, {
+        colour: Kr.Bb[Hr]
       }));
-      const ae = null !== (de = null !== (Oe = null !== (Re = function(ee, Me) {
-        var Pe;
-        if (void 0 === ee || null !== (Pe = Me.customAttributes) && void 0 !== Pe && Pe.author) return ee;
-        const fe = (0, Be.xc)(ee);
-        return fe.every((ee => "string" === typeof ee)) ? ee : fe.map((ee => "string" === typeof ee ? ee : {
-          icon: ee.icon,
+      const Er = null !== (Br = null !== (er = null !== (Zr = function(rr, Lr) {
+        var tr;
+        if (void 0 === rr || null !== (tr = Lr.customAttributes) && void 0 !== tr && tr.author) return rr;
+        const sr = (0, pr._b)(rr);
+        return sr.every((rr => "string" === typeof rr)) ? rr : sr.map((rr => "string" === typeof rr ? rr : {
+          icon: rr.icon,
           style: {
             fontSize: "1.5em"
           }
         }))
-      }(De.customDescription, De)) && void 0 !== Re ? Re : null === (ue = Me[ee.name]) || void 0 === ue ? void 0 : ue.description) && void 0 !== Oe ? Oe : null === (Ze = Me[be]) || void 0 === Ze ? void 0 : Ze.description) && void 0 !== de ? de : "";
-      let oe = ae;
-      if (null !== (Se = De.customAttributes) && void 0 !== Se && Se.enchantments) oe = (0, Qe.c)(ae, De.customAttributes.enchantments, De.customAttributes.enchantmentData);
-      else if (Pe[be]) oe = (0, Ee.rb)(ae), oe.push({
+      }(cr.customDescription, cr)) && void 0 !== Zr ? Zr : null === (vr = Lr[rr.name]) || void 0 === vr ? void 0 : vr.description) && void 0 !== er ? er : null === (wr = Lr[lr]) || void 0 === wr ? void 0 : wr.description) && void 0 !== Br ? Br : "";
+      let Yr = Er;
+      if (null !== (xr = cr.customAttributes) && void 0 !== xr && xr.enchantments) Yr = (0, br.c)(Er, cr.customAttributes.enchantments, cr.customAttributes.enchantmentData);
+      else if (tr[lr]) Yr = (0, Kr.Jb)(Er), Yr.push({
         str: "\n"
-      }), oe.push({
+      }), Yr.push({
         str: "Enchantable",
         style: {
           fontSize: "0.8em",
@@ -137,847 +137,847 @@ export const modules = {
           opacity: .4
         }
       });
-      else if (null !== (re = De.customAttributes) && void 0 !== re && re.mobSettings) {
-        var we, Je;
-        const ee = De.customAttributes.mobSettings;
-        var Xe, le;
-        if (oe = [], (0, fe.M)(De.customAttributes.health) || (oe.push({
+      else if (null !== (jr = cr.customAttributes) && void 0 !== jr && jr.mobSettings) {
+        var Fr, ir;
+        const rr = cr.customAttributes.mobSettings;
+        var nr, Dr;
+        if (Yr = [], (0, sr.R)(cr.customAttributes.health) || (Yr.push({
             str: "\n"
-          }), oe.push({
+          }), Yr.push({
             icon: "Health",
             style: {
               fontSize: "1.5em"
             }
-          }), oe.push({
+          }), Yr.push({
             str: " "
-          }), oe.push({
-            str: De.customAttributes.health.toString()
-          }), (0, fe.M)(ee.maxHealth) || (oe.push({
+          }), Yr.push({
+            str: cr.customAttributes.health.toString()
+          }), (0, sr.R)(rr.maxHealth) || (Yr.push({
             str: "/"
-          }), oe.push({
-            str: ee.maxHealth.toString()
-          }))), !(0, fe.M)(ee.attackDamage) && ee.attackDamage > 0 && (oe.push({
+          }), Yr.push({
+            str: rr.maxHealth.toString()
+          }))), !(0, sr.R)(rr.attackDamage) && rr.attackDamage > 0 && (Yr.push({
             str: "\n"
-          }), oe.push({
+          }), Yr.push({
             icon: "Iron Sword",
             style: {
               fontSize: "1.5em"
             }
-          }), oe.push({
+          }), Yr.push({
             str: " "
-          }), oe.push({
-            str: ee.attackDamage.toString()
-          })), !(0, fe.M)(ee.secondaryAttackDamage) && ee.secondaryAttackDamage > 0 && (oe.push({
+          }), Yr.push({
+            str: rr.attackDamage.toString()
+          })), !(0, sr.R)(rr.secondaryAttackDamage) && rr.secondaryAttackDamage > 0 && (Yr.push({
             str: "\n"
-          }), oe.push({
+          }), Yr.push({
             icon: "Stone Crossbow",
             style: {
               fontSize: "1.5em"
             }
-          }), oe.push({
+          }), Yr.push({
             str: " "
-          }), oe.push({
-            str: ee.secondaryAttackDamage.toString()
-          })), (0, fe.M)(ee.baseRunningSpeed) || (oe.push({
+          }), Yr.push({
+            str: rr.secondaryAttackDamage.toString()
+          })), (0, sr.R)(rr.baseRunningSpeed) || (Yr.push({
             str: "\n"
-          }), oe.push({
+          }), Yr.push({
             icon: "Speed",
             style: {
               fontSize: "1.5em"
             }
-          }), oe.push({
+          }), Yr.push({
             str: " "
-          }), oe.push({
-            str: ee.baseRunningSpeed.toFixed(2)
-          })), "Saddled" === ee.metaInfo) oe.push({
+          }), Yr.push({
+            str: rr.baseRunningSpeed.toFixed(2)
+          })), "Saddled" === rr.metaInfo) Yr.push({
           str: "\n"
-        }), oe.push({
+        }), Yr.push({
           str: {
             translationKey: "general:has"
           }
-        }), oe.push({
+        }), Yr.push({
           str: " "
-        }), oe.push({
-          icon: null !== (Xe = null === (le = ee.tameInfo) || void 0 === le ? void 0 : le.saddleItemName) && void 0 !== Xe ? Xe : "Saddle",
+        }), Yr.push({
+          icon: null !== (nr = null === (Dr = rr.tameInfo) || void 0 === Dr ? void 0 : Dr.saddleItemName) && void 0 !== nr ? nr : "Saddle",
           style: {
             fontSize: "1.5em"
           }
         });
-        if (oe.push({
+        if (Yr.push({
             str: "\n"
-          }), oe.push({
+          }), Yr.push({
             str: "\n"
-          }), ee.petInfo && null !== (we = ee.tameInfo) && void 0 !== we && we.supportsFriendship) {
-          const Me = Ne.b.getIconsFromFriendshipPoints(ee.petInfo.friendshipPoints);
-          for (const ee of Me) oe.push({
-            icon: ee,
+          }), rr.petInfo && null !== (Fr = rr.tameInfo) && void 0 !== Fr && Fr.supportsFriendship) {
+          const Lr = Cr.e.getIconsFromFriendshipPoints(rr.petInfo.friendshipPoints);
+          for (const rr of Lr) Yr.push({
+            icon: rr,
             style: {
               fontSize: "1.5em"
             }
           });
-          oe.push({
+          Yr.push({
             str: "\n"
           });
-          const Pe = Ne.b.getMobHungerLevel(ee.petInfo.lastFedAt);
-          for (const ee of Ne.b.hungerLevelIcons[Pe]) oe.push({
-            icon: ee,
+          const tr = Cr.e.getMobHungerLevel(rr.petInfo.lastFedAt);
+          for (const rr of Cr.e.hungerLevelIcons[tr]) Yr.push({
+            icon: rr,
             style: {
               fontSize: "1.5em"
             }
           });
-          oe.push({
+          Yr.push({
             str: " "
-          }), oe.push({
-            str: Ne.b.hungerLevelTranslations[Pe],
+          }), Yr.push({
+            str: Cr.e.hungerLevelTranslations[tr],
             style: {
               fontWeight: "bolder"
             }
           })
         }
-        if (ee.tameInfo && null !== (Je = ee.tameInfo) && void 0 !== Je && Je.supportsFriendship) {
-          var Ge, Ve;
-          let Me = null !== (Ge = ee.tameInfo.likedFoods) && void 0 !== Ge ? Ge : [];
-          oe.push({
+        if (rr.tameInfo && null !== (ir = rr.tameInfo) && void 0 !== ir && ir.supportsFriendship) {
+          var Tr, Jr;
+          let Lr = null !== (Tr = rr.tameInfo.likedFoods) && void 0 !== Tr ? Tr : [];
+          Yr.push({
             str: "\n"
-          }), oe.push({
+          }), Yr.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Ne.b.feedTextColours[Ne.b.MobFoodType.Superliked]
+              color: Cr.e.feedTextColours[Cr.e.MobFoodType.Superliked]
             }
-          }), oe.push({
+          }), Yr.push({
             str: " "
-          }), null !== (Ve = ee.petInfo) && void 0 !== Ve && Ve.superlikedFoodKnown ? (oe.push({
-            icon: ee.petInfo.superlikedFood,
+          }), null !== (Jr = rr.petInfo) && void 0 !== Jr && Jr.superlikedFoodKnown ? (Yr.push({
+            icon: rr.petInfo.superlikedFood,
             style: {
               fontSize: "1.5em"
             }
-          }), Me = Me.filter((Me => Me !== ee.petInfo.superlikedFood))) : oe.push({
+          }), Lr = Lr.filter((Lr => Lr !== rr.petInfo.superlikedFood))) : Yr.push({
             icon: "Question Mark",
             style: {
               fontSize: "1.5em"
             }
-          }), oe.push({
+          }), Yr.push({
             str: "\n"
-          }), oe.push({
+          }), Yr.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Ne.b.feedTextColours[Ne.b.MobFoodType.Liked]
+              color: Cr.e.feedTextColours[Cr.e.MobFoodType.Liked]
             }
-          }), oe.push({
+          }), Yr.push({
             str: " "
           });
-          for (const ee of Me) oe.push({
-            icon: ee,
+          for (const rr of Lr) Yr.push({
+            icon: rr,
             style: {
               fontSize: "1.5em"
             }
           });
-          oe.push({
+          Yr.push({
             str: "\n"
-          }), oe.push({
+          }), Yr.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Ne.b.feedTextColours[Ne.b.MobFoodType.Neutral]
+              color: Cr.e.feedTextColours[Cr.e.MobFoodType.Neutral]
             }
-          }), oe.push({
+          }), Yr.push({
             str: " "
           });
-          for (const Pe of null !== (ye = ee.tameInfo.neutralFoods) && void 0 !== ye ? ye : []) {
-            var ye;
-            oe.push({
-              icon: Pe,
+          for (const tr of null !== (Wr = rr.tameInfo.neutralFoods) && void 0 !== Wr ? Wr : []) {
+            var Wr;
+            Yr.push({
+              icon: tr,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
-          oe.push({
+          Yr.push({
             str: "\n"
-          }), oe.push({
+          }), Yr.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Ne.b.feedTextColours[Ne.b.MobFoodType.Disliked]
+              color: Cr.e.feedTextColours[Cr.e.MobFoodType.Disliked]
             }
-          }), oe.push({
+          }), Yr.push({
             str: " "
           });
-          for (const Pe of null !== (Le = ee.tameInfo.dislikedFoods) && void 0 !== Le ? Le : []) {
-            var Le;
-            oe.push({
-              icon: Pe,
+          for (const tr of null !== (Pr = rr.tameInfo.dislikedFoods) && void 0 !== Pr ? Pr : []) {
+            var Pr;
+            Yr.push({
+              icon: tr,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
         }
-        oe.length > 0 ? (oe.shift(), oe.unshift(...(0, Ee.rb)(ae))) : oe = (0, Ee.rb)(ae)
+        Yr.length > 0 ? (Yr.shift(), Yr.unshift(...(0, Kr.Jb)(Er))) : Yr = (0, Kr.Jb)(Er)
       }
       return {
-        name: ne,
-        desc: oe,
-        fontStyle: null !== (Ie = De.customAttributes) && void 0 !== Ie && Ie.author ? "italic" : "normal"
+        name: ur,
+        desc: Yr,
+        fontStyle: null !== (gr = cr.customAttributes) && void 0 !== gr && gr.author ? "italic" : "normal"
       }
     }
 
-    function Re(ee, Me, Pe, Be) {
-      const fe = Fe(ee, Pe),
-        Ee = Fe(ee, Be);
-      if (!fe) return !1;
-      const Ne = Me[fe.name].armourReduction,
-        Qe = Me[Ee.name].armourReduction;
-      if (Qe === Ne) {
-        var ge, Ue, Ke, ke;
-        const ee = null !== (ge = null === (Ue = fe.attributes.customAttributes) || void 0 === Ue ? void 0 : Ue.enchantmentTier) && void 0 !== ge ? ge : "Tier 0",
-          Me = null !== (Ke = null === (ke = Ee.attributes.customAttributes) || void 0 === ke ? void 0 : ke.enchantmentTier) && void 0 !== Ke ? Ke : "Tier 0";
-        return parseInt(ee.replace("Tier ", "")) >= parseInt(Me.replace("Tier ", ""))
+    function Zr(rr, Lr, tr, pr) {
+      const sr = kr(rr, tr),
+        Kr = kr(rr, pr);
+      if (!sr) return !1;
+      const Cr = Lr[sr.name].armourReduction,
+        br = Lr[Kr.name].armourReduction;
+      if (br === Cr) {
+        var Sr, Rr, Nr, yr;
+        const rr = null !== (Sr = null === (Rr = sr.attributes.customAttributes) || void 0 === Rr ? void 0 : Rr.enchantmentTier) && void 0 !== Sr ? Sr : "Tier 0",
+          Lr = null !== (Nr = null === (yr = Kr.attributes.customAttributes) || void 0 === yr ? void 0 : yr.enchantmentTier) && void 0 !== Nr ? Nr : "Tier 0";
+        return parseInt(rr.replace("Tier ", "")) >= parseInt(Lr.replace("Tier ", ""))
       }
-      return Ne > Qe
+      return Cr > br
     }
 
-    function ue(ee) {
-      let Me;
-      if ("number" === typeof ee) {
-        const Pe = document.querySelector(`[data-inven-idx="${ee}"]`);
-        if (!Pe) return null;
-        Me = Pe.getBoundingClientRect()
-      } else Me = ee.getBoundingClientRect();
+    function vr(rr) {
+      let Lr;
+      if ("number" === typeof rr) {
+        const tr = document.querySelector(`[data-inven-idx="${rr}"]`);
+        if (!tr) return null;
+        Lr = tr.getBoundingClientRect()
+      } else Lr = rr.getBoundingClientRect();
       return {
-        x: Me.left + Me.width / 2,
-        y: Me.top + Me.height / 2
+        x: Lr.left + Lr.width / 2,
+        y: Lr.top + Lr.height / 2
       }
     }
   },
-  35996: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => Oe,
-      g: () => Re,
-      i: () => ue
+  35831: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => er,
+      g: () => Zr,
+      k: () => vr
     });
-    var Be = Pe(59),
-      fe = Pe(5289),
-      Ee = Pe(1355),
-      Ne = Pe(3913),
-      Qe = Pe(1702),
-      Fe = Pe(1456);
+    var pr = tr(72),
+      sr = tr(5427),
+      Kr = tr(1317),
+      Cr = tr(4030),
+      br = tr(1678),
+      kr = tr(1423);
 
-    function ge(ee) {
+    function Sr(rr) {
       let {
-        text: Me
-      } = ee;
+        text: Lr
+      } = rr;
       const {
-        t: Pe
-      } = (0, Ee.A)(), [Be, ge] = (0, Ne.g)();
-      return (0, Fe.jsxs)("div", {
+        t: tr
+      } = (0, Kr.z)(), [pr, Sr] = (0, Cr.j)();
+      return (0, kr.jsxs)("div", {
         className: "CopyTextRow",
-        children: [(0, Fe.jsx)("div", {
+        children: [(0, kr.jsx)("div", {
           className: "CopyTextRowText",
-          children: Me
-        }), (0, Fe.jsx)(Qe.h, {
+          children: Lr
+        }), (0, kr.jsx)(br.d, {
           className: "CopyTextRowButton",
           onClick: () => {
-            (0, fe.d)(Me).catch((ee => {
-              console.error("Failed to copy text:", ee)
-            })), ge()
+            (0, sr.c)(Lr).catch((rr => {
+              console.error("Failed to copy text:", rr)
+            })), Sr()
           },
-          disabled: Be,
-          children: Pe(Be ? "general:copied" : "general:copy")
+          disabled: pr,
+          children: tr(pr ? "general:copied" : "general:copy")
         })]
       })
     }
-    var Ue = Pe(1540),
-      Ke = Pe(5522),
-      ke = Pe(3440),
-      ie = Pe(105),
-      de = Pe(2306),
-      me = Pe(1576);
+    var Rr = tr(1504),
+      Nr = tr(5671),
+      yr = tr(3516),
+      qr = tr(107),
+      Br = tr(2282),
+      ar = tr(1548);
 
-    function Oe(ee) {
+    function er(rr) {
       let {
-        show: Me,
-        onClose: Pe
-      } = ee;
+        show: Lr,
+        onClose: tr
+      } = rr;
       const {
-        requestedGameNameWithVariation: Be,
-        lobbyName: fe,
-        shownLobbyName: Ee
-      } = (0, de.h)("connectedGame"), Ne = (0, ke.b)(Be, fe, !1);
-      return ie.featureFlags.canUseInviteLinks && (0, Fe.jsx)(Ke.c, {
+        requestedGameNameWithVariation: pr,
+        lobbyName: sr,
+        shownLobbyName: Kr
+      } = (0, Br.i)("connectedGame"), Cr = (0, yr.e)(pr, sr, !1);
+      return qr.featureFlags.canUseInviteLinks && (0, kr.jsx)(Nr.d, {
         className: "InviteLinkBoxBackgroundScreen",
-        show: Me,
-        close: Pe,
+        show: Lr,
+        close: tr,
         padShowsHud: !0,
         togglePointerLock: !1,
         globallyUniqueKey: "InviteLinkBox",
         doGameplayStartStopOnShow: !0,
-        children: (0, Fe.jsxs)("div", {
+        children: (0, kr.jsxs)("div", {
           className: "InviteLinkBox AnimFadeInScaleUp",
-          children: [(0, Fe.jsx)("div", {
+          children: [(0, kr.jsx)("div", {
             className: "InviteLinkBoxHeader SmallTextBold",
             children: "Invite Friends"
-          }), (0, Fe.jsxs)("div", {
+          }), (0, kr.jsxs)("div", {
             className: "InviteLinkBoxDescription SmallTextLight",
-            children: [(0, Fe.jsx)("div", {
+            children: [(0, kr.jsx)("div", {
               className: "InviteLinkBoxSubheader SmallTextBold",
               children: '"Join Lobby Name" Button Info'
-            }), "Game: ", null === Ne ? (0, Fe.jsx)(me.d, {}) : Ne, (0, Fe.jsx)("br", {}), "Lobby Name: ", Ee, (0, Fe.jsx)("br", {}), (0, Fe.jsx)("br", {}), (0, Fe.jsx)("br", {}), (0, Fe.jsx)("div", {
+            }), "Game: ", null === Cr ? (0, kr.jsx)(ar.e, {}) : Cr, (0, kr.jsx)("br", {}), "Lobby Name: ", Kr, (0, kr.jsx)("br", {}), (0, kr.jsx)("br", {}), (0, kr.jsx)("br", {}), (0, kr.jsx)("div", {
               className: "InviteLinkBoxSubheader SmallTextBold",
               children: "Link"
             })]
-          }), (0, Fe.jsx)(Re, {})]
+          }), (0, kr.jsx)(Zr, {})]
         })
       })
     }
 
-    function Re() {
-      var ee;
-      const Me = null !== (ee = ue(ie.featureFlags.canUseInviteLinks)) && void 0 !== ee ? ee : "Loading Link...";
-      return ie.featureFlags.canUseInviteLinks && (0, Fe.jsx)(ge, {
-        text: Me
+    function Zr() {
+      var rr;
+      const Lr = null !== (rr = vr(qr.featureFlags.canUseInviteLinks)) && void 0 !== rr ? rr : "Loading Link...";
+      return qr.featureFlags.canUseInviteLinks && (0, kr.jsx)(Sr, {
+        text: Lr
       })
     }
 
-    function ue(ee) {
-      const [Me, Pe] = (0, Be.useState)(null);
-      return (0, Be.useEffect)((() => {
-        if (!ee) return;
-        let Me = !0;
-        return (0, Ue.z)().then((ee => {
-          Me && Pe(ee)
-        })).catch((ee => {
-          console.error("Failed to get invite link:", ee)
+    function vr(rr) {
+      const [Lr, tr] = (0, pr.useState)(null);
+      return (0, pr.useEffect)((() => {
+        if (!rr) return;
+        let Lr = !0;
+        return (0, Rr.v)().then((rr => {
+          Lr && tr(rr)
+        })).catch((rr => {
+          console.error("Failed to get invite link:", rr)
         })), () => {
-          Me = !1
+          Lr = !1
         }
-      }), [ee]), Me
+      }), [rr]), Lr
     }
   },
-  36087: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => ge
+  35913: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => Sr
     });
-    var Be = Pe(59),
-      fe = Pe(1251),
-      Ee = Pe.n(fe),
-      Ne = Pe(2306),
-      Qe = Pe(1456);
+    var pr = tr(72),
+      sr = tr(1218),
+      Kr = tr.n(sr),
+      Cr = tr(2282),
+      br = tr(1423);
 
-    function Fe(ee) {
-      const Me = Math.floor(ee / 3600),
-        Pe = Math.floor(ee % 3600 / 60),
-        Be = Math.floor(ee % 60),
-        fe = `${Pe.toString().padStart(2,"0")}:${Be.toString().padStart(2,"0")}`;
-      return Me > 0 ? `${Me}:${fe}` : fe
+    function kr(rr) {
+      const Lr = Math.floor(rr / 3600),
+        tr = Math.floor(rr % 3600 / 60),
+        pr = Math.floor(rr % 60),
+        sr = `${tr.toString().padStart(2,"0")}:${pr.toString().padStart(2,"0")}`;
+      return Lr > 0 ? `${Lr}:${sr}` : sr
     }
-    const ge = (0, Be.memo)((function(ee) {
+    const Sr = (0, pr.memo)((function(rr) {
       let {
-        className: Me
-      } = ee;
+        className: Lr
+      } = rr;
       const {
-        recording: Pe,
-        clipping: Be,
-        seconds: fe
-      } = (0, Ne.h)("replayRecorder");
-      return Pe || Be ? (0, Qe.jsxs)("div", {
-        className: Ee()("RecordingIndicator", {
-          RecordingIndicatorClipping: !Pe
-        }, Me),
+        recording: tr,
+        clipping: pr,
+        seconds: sr
+      } = (0, Cr.i)("replayRecorder");
+      return tr || pr ? (0, br.jsxs)("div", {
+        className: Kr()("RecordingIndicator", {
+          RecordingIndicatorClipping: !tr
+        }, Lr),
         "data-camera-keeper": "",
-        children: [(0, Qe.jsx)("span", {
+        children: [(0, br.jsx)("span", {
           className: "RecordingIndicatorDot"
-        }), (0, Qe.jsx)("span", {
+        }), (0, br.jsx)("span", {
           className: "RecordingIndicatorLabel",
-          children: Pe ? "REC" : "CLIP"
-        }), Pe && (0, Qe.jsx)("span", {
+          children: tr ? "REC" : "CLIP"
+        }), tr && (0, br.jsx)("span", {
           className: "RecordingIndicatorTime",
-          children: Fe(fe)
+          children: kr(sr)
         })]
       }) : null
     }))
   },
-  36254: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Fe
+  36051: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => kr
     });
-    var Be = Pe(1251),
-      fe = Pe.n(Be),
-      Ee = Pe(1456);
-    const Ne = 21,
-      Qe = 2 * Math.PI * Ne;
+    var pr = tr(1218),
+      sr = tr.n(pr),
+      Kr = tr(1423);
+    const Cr = 21,
+      br = 2 * Math.PI * Cr;
 
-    function Fe(ee) {
+    function kr(rr) {
       let {
-        tier: Me,
-        state: Pe,
-        progress: Be,
-        size: Fe = "large"
-      } = ee;
-      const ge = fe()("SeasonPassTierNode", {
-        SeasonPassTierNodeSmall: "small" === Fe,
-        SeasonPassTierNodeLarge: "large" === Fe,
-        SeasonPassTierNodeReached: "reached" === Pe,
-        SeasonPassTierNodeEarning: "earning" === Pe
+        tier: Lr,
+        state: tr,
+        progress: pr,
+        size: kr = "large"
+      } = rr;
+      const Sr = sr()("SeasonPassTierNode", {
+        SeasonPassTierNodeSmall: "small" === kr,
+        SeasonPassTierNodeLarge: "large" === kr,
+        SeasonPassTierNodeReached: "reached" === tr,
+        SeasonPassTierNodeEarning: "earning" === tr
       });
-      if ("earning" !== Pe || "large" === Fe) return (0, Ee.jsx)("span", {
-        className: ge,
-        children: (0, Ee.jsx)("span", {
+      if ("earning" !== tr || "large" === kr) return (0, Kr.jsx)("span", {
+        className: Sr,
+        children: (0, Kr.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: Me
+          children: Lr
         })
       });
-      const Ue = Math.max(0, Math.min(1, Be));
-      return (0, Ee.jsxs)("span", {
-        className: ge,
+      const Rr = Math.max(0, Math.min(1, pr));
+      return (0, Kr.jsxs)("span", {
+        className: Sr,
         role: "progressbar",
         "aria-valuemin": 0,
         "aria-valuemax": 100,
-        "aria-valuenow": Math.round(100 * Ue),
-        children: [(0, Ee.jsxs)("svg", {
+        "aria-valuenow": Math.round(100 * Rr),
+        children: [(0, Kr.jsxs)("svg", {
           className: "SeasonPassTierNodeRing",
           viewBox: "0 0 56 56",
           "aria-hidden": "true",
-          children: [(0, Ee.jsx)("circle", {
+          children: [(0, Kr.jsx)("circle", {
             className: "SeasonPassTierNodeRingEdge",
             cx: "28",
             cy: "28",
             r: "26"
-          }), (0, Ee.jsx)("circle", {
+          }), (0, Kr.jsx)("circle", {
             className: "SeasonPassTierNodeRingTrack",
             cx: "28",
             cy: "28",
-            r: Ne
-          }), (0, Ee.jsx)("circle", {
+            r: Cr
+          }), (0, Kr.jsx)("circle", {
             className: "SeasonPassTierNodeRingFill",
             cx: "28",
             cy: "28",
-            r: Ne,
-            strokeDasharray: `${Ue*Qe} ${Qe}`,
+            r: Cr,
+            strokeDasharray: `${Rr*br} ${br}`,
             transform: "rotate(-90 28 28)"
-          }), (0, Ee.jsx)("circle", {
+          }), (0, Kr.jsx)("circle", {
             className: "SeasonPassTierNodeRingCore",
             cx: "28",
             cy: "28",
             r: "16"
           })]
-        }), (0, Ee.jsx)("span", {
+        }), (0, Kr.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: Me
+          children: Lr
         })]
       })
     }
   },
-  7783: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => Ee
+  7860: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Kr
     });
-    var Be = Pe(59),
-      fe = Pe(36);
+    var pr = tr(72),
+      sr = tr(50);
 
-    function Ee(ee, Me) {
-      var Pe;
-      const [Ee, Ne] = (0, Be.useState)(null !== (Pe = fe.k.getItem(ee)) && void 0 !== Pe ? Pe : Me);
-      return [Ee, Me => {
-        fe.k.setItem(ee, Me), Ne(Me)
+    function Kr(rr, Lr) {
+      var tr;
+      const [Kr, Cr] = (0, pr.useState)(null !== (tr = sr.h.getItem(rr)) && void 0 !== tr ? tr : Lr);
+      return [Kr, Lr => {
+        sr.h.setItem(rr, Lr), Cr(Lr)
       }]
     }
   },
-  36157: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Ue,
-      h: () => Ke
+  35970: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => Rr,
+      e: () => Nr
     });
-    var Be = Pe(10215),
-      fe = Pe(26),
-      Ee = Pe(1697),
-      Ne = Pe(36127),
-      Qe = Pe(36149);
-    const Fe = "bedwarsShopKey";
-    let ge = null;
+    var pr = tr(10199),
+      sr = tr(33),
+      Kr = tr(1669),
+      Cr = tr(35952),
+      br = tr(35967);
+    const kr = "bedwarsShopKey";
+    let Sr = null;
 
-    function Ue(ee, Me) {
-      const Pe = (0, Qe.u)(ee, (ee => (0, Ne.g)(Me, ee, (0, Be.d)(ee, null))));
-      JSON.stringify(Pe) !== JSON.stringify(ge) && (ge = Pe, fe.i.cU(Fe, Pe, !0))
+    function Rr(rr, Lr) {
+      const tr = (0, br.w)(rr, (rr => (0, Cr.f)(Lr, rr, (0, pr.b)(rr, null))));
+      JSON.stringify(tr) !== JSON.stringify(Sr) && (Sr = tr, sr.l.qN(kr, tr, !0))
     }
 
-    function Ke() {
-      return (0, Ee.i)(Fe, ge)
+    function Nr() {
+      return (0, Kr.g)(kr, Sr)
     }
   },
-  36149: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      i: () => Ee,
-      e: () => Ne,
-      m: () => Fe,
-      p: () => ke,
-      q: () => Qe,
-      r: () => ie,
-      u: () => me,
-      v: () => Ke,
-      x: () => Ue
+  35967: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      h: () => Kr,
+      e: () => Cr,
+      j: () => kr,
+      n: () => yr,
+      o: () => br,
+      s: () => qr,
+      w: () => ar,
+      A: () => Nr,
+      B: () => Rr
     });
-    const Be = ["damage", "protection", "generator"];
-    var fe = Pe(36127);
-    const Ee = {
+    const pr = ["damage", "protection", "generator"];
+    var sr = tr(35952);
+    const Kr = {
         columns: 6,
         boardRows: 1,
         maxRows: 3
       },
-      Ne = {
+      Cr = {
         columns: 4,
         boardRows: 2,
         maxRows: 4
       };
 
-    function Qe(ee) {
-      const Me = Object.keys(ee);
-      return Me.length > 0 && Me.every((Me => !!ee[Me].bedwars))
+    function br(rr) {
+      const Lr = Object.keys(rr);
+      return Lr.length > 0 && Lr.every((Lr => !!rr[Lr].bedwars))
     }
 
-    function Fe(ee) {
-      const Me = [];
-      for (const Pe of (0, fe.n)(ee)) {
-        const Be = ee[Pe].bedwars;
-        Be && Me.push({
-          categoryKey: Pe,
-          tab: Be.tab
+    function kr(rr) {
+      const Lr = [];
+      for (const tr of (0, sr.o)(rr)) {
+        const pr = rr[tr].bedwars;
+        pr && Lr.push({
+          categoryKey: tr,
+          tab: pr.tab
         })
       }
-      return Me
+      return Lr
     }
 
-    function ge(ee, Me) {
-      var Pe, Be;
-      return null !== (Pe = null === (Be = Fe(ee).find((ee => ee.tab === Me))) || void 0 === Be ? void 0 : Be.categoryKey) && void 0 !== Pe ? Pe : null
+    function Sr(rr, Lr) {
+      var tr, pr;
+      return null !== (tr = null === (pr = kr(rr).find((rr => rr.tab === Lr))) || void 0 === pr ? void 0 : pr.categoryKey) && void 0 !== tr ? tr : null
     }
 
-    function Ue(ee, Me) {
-      const Pe = ee.bedwars;
-      return null !== Pe && void 0 !== Pe && Pe.lost ? "lost" : !1 === ee.canBuy || null !== Pe && void 0 !== Pe && Pe.tiers && Pe.tiers.owned >= Pe.tiers.total ? "done" : Me ? "buy" : "short"
+    function Rr(rr, Lr) {
+      const tr = rr.bedwars;
+      return null !== tr && void 0 !== tr && tr.lost ? "lost" : !1 === rr.canBuy || null !== tr && void 0 !== tr && tr.tiers && tr.tiers.owned >= tr.tiers.total ? "done" : Lr ? "buy" : "short"
     }
 
-    function Ke(ee) {
-      return (0, fe.n)(ee).filter((Me => {
-        var Pe;
-        return !(null !== (Pe = ee[Me].bedwars) && void 0 !== Pe && Pe.board)
+    function Nr(rr) {
+      return (0, sr.o)(rr).filter((Lr => {
+        var tr;
+        return !(null !== (tr = rr[Lr].bedwars) && void 0 !== tr && tr.board)
       }))
     }
 
-    function ke(ee) {
-      const Me = [];
-      for (const fe of Be)
-        for (const Be in ee) {
-          var Pe;
-          const Ee = ee[Be].bedwars;
-          (null === Ee || void 0 === Ee || null === (Pe = Ee.board) || void 0 === Pe ? void 0 : Pe.stat) === fe && Ee.tiers && Me.push({
-            stat: fe,
-            itemKey: Be,
-            prices: Ee.board.prices,
-            owned: Ee.tiers.owned
+    function yr(rr) {
+      const Lr = [];
+      for (const sr of pr)
+        for (const pr in rr) {
+          var tr;
+          const Kr = rr[pr].bedwars;
+          (null === Kr || void 0 === Kr || null === (tr = Kr.board) || void 0 === tr ? void 0 : tr.stat) === sr && Kr.tiers && Lr.push({
+            stat: sr,
+            itemKey: pr,
+            prices: Kr.board.prices,
+            owned: Kr.tiers.owned
           })
         }
-      return Me
+      return Lr
     }
 
-    function ie(ee, Me) {
+    function qr(rr, Lr) {
       let {
-        columns: Pe,
-        boardRows: Be
-      } = Me, fe = 1;
+        columns: tr,
+        boardRows: pr
+      } = Lr, sr = 1;
       for (const {
-          categoryKey: Ee
+          categoryKey: Kr
         }
-        of Fe(ee)) {
-        const Me = ee[Ee].items,
-          Ne = Math.ceil(Ke(Me).length / Pe);
-        fe = Math.max(fe, ke(Me).length > 0 ? Ne + Be : Ne)
+        of kr(rr)) {
+        const Lr = rr[Kr].items,
+          Cr = Math.ceil(Nr(Lr).length / tr);
+        sr = Math.max(sr, yr(Lr).length > 0 ? Cr + pr : Cr)
       }
-      return fe
+      return sr
     }
 
-    function de(ee, Me) {
-      const Pe = ge(ee, "quickBuy");
-      return null !== Pe && Object.values(ee[Pe].items).some(Me)
+    function Br(rr, Lr) {
+      const tr = Sr(rr, "quickBuy");
+      return null !== tr && Object.values(rr[tr].items).some(Lr)
     }
 
-    function me(ee, Me) {
-      if (!Qe(ee)) return null;
-      const Pe = function(ee) {
-        return null !== ge(ee, "quickBuy") ? "quickBuy" : null !== ge(ee, "upgrades") ? "upgrades" : null
-      }(ee);
+    function ar(rr, Lr) {
+      if (!br(rr)) return null;
+      const tr = function(rr) {
+        return null !== Sr(rr, "quickBuy") ? "quickBuy" : null !== Sr(rr, "upgrades") ? "upgrades" : null
+      }(rr);
       return {
-        opens: Pe && ge(ee, Pe),
-        goldDot: de(ee, Me)
+        opens: tr && Sr(rr, tr),
+        goldDot: Br(rr, Lr)
       }
     }
   },
-  36017: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      c: () => fe,
-      d: () => Be
+  35842: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => sr,
+      e: () => pr
     });
-    const Be = "image/jpeg",
-      fe = "jpg"
+    const pr = "image/jpeg",
+      sr = "jpg"
   },
-  36021: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => Fe,
-      e: () => ge,
-      f: () => Ue
+  35848: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => kr,
+      e: () => Sr,
+      f: () => Rr
     });
-    var Be = Pe(1962),
-      fe = Pe(4656),
-      Ee = Pe(105),
-      Ne = Pe(2047),
-      Qe = Pe(36017);
+    var pr = tr(1928),
+      sr = tr(4766),
+      Kr = tr(107),
+      Cr = tr(2017),
+      br = tr(35842);
 
-    function Fe() {
-      return !(0, Ee.isMobileApp)() || Be.e.supports("photos")
+    function kr() {
+      return !(0, Kr.isMobileApp)() || pr.b.supports("photos")
     }
-    async function ge(ee) {
-      var Me, Pe;
-      if ((0, Ee.isMobileApp)()) {
+    async function Sr(rr) {
+      var Lr, tr;
+      if ((0, Kr.isMobileApp)()) {
         const {
-          saved: Me
-        } = await Be.e.request("photos.save", {
-          data: await (0, fe.f)(ee),
-          mimeType: Qe.d
+          saved: Lr
+        } = await pr.b.request("photos.save", {
+          data: await (0, sr.i)(rr),
+          mimeType: br.e
         });
-        return Me ? "saved" : "denied"
+        return Lr ? "saved" : "denied"
       }
-      return (0, Ee.isIOS)() && null !== (Me = (Pe = navigator).canShare) && void 0 !== Me && Me.call(Pe, {
-        files: [ee]
-      }) ? Ue(ee) : ((0, Ne.d)(ee, ee.name), "saved")
+      return (0, Kr.isIOS)() && null !== (Lr = (tr = navigator).canShare) && void 0 !== Lr && Lr.call(tr, {
+        files: [rr]
+      }) ? Rr(rr) : ((0, Cr.b)(rr, rr.name), "saved")
     }
-    async function Ue(ee) {
+    async function Rr(rr) {
       try {
         return await navigator.share({
-          files: [ee]
+          files: [rr]
         }), "shared"
-      } catch (Me) {
-        if (Me instanceof DOMException && "AbortError" === Me.name) return "Le";
-        if (Me instanceof DOMException && "NotAllowedError" === Me.name) return "needsTap";
-        throw Me
+      } catch (Lr) {
+        if (Lr instanceof DOMException && "AbortError" === Lr.name) return "Dr";
+        if (Lr instanceof DOMException && "NotAllowedError" === Lr.name) return "needsTap";
+        throw Lr
       }
     }
   },
-  36005: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      b: () => de,
-      c: () => me,
-      d: () => Oe,
-      e: () => Re
+  35834: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => Br,
+      i: () => ar,
+      l: () => er,
+      o: () => Zr
     });
-    var Be = Pe(24),
-      fe = Pe(35973),
-      Ee = Pe(1901),
-      Ne = Pe(36013);
-    const Qe = 64,
-      Fe = 8;
-    async function ge(ee) {
+    var pr = tr(26),
+      sr = tr(35808),
+      Kr = tr(1864),
+      Cr = tr(35840);
+    const br = 64,
+      kr = 8;
+    async function Sr(rr) {
       try {
-        const Me = await createImageBitmap(ee, {
-          resizeWidth: Qe,
-          resizeHeight: Qe,
+        const Lr = await createImageBitmap(rr, {
+          resizeWidth: br,
+          resizeHeight: br,
           resizeQuality: "high"
         });
         try {
-          const ee = document.createElement("canvas");
-          ee.width = Qe, ee.height = Qe;
-          const Pe = ee.getContext("2d", {
+          const rr = document.createElement("canvas");
+          rr.width = br, rr.height = br;
+          const tr = rr.getContext("2d", {
             willReadFrequently: !0
           });
-          return Pe.drawImage(Me, 0, 0, Qe, Qe),
-            function(ee) {
-              for (let Me = 0; Me < ee.length; Me += 4)
-                if (ee[Me] > Fe || ee[Me + 1] > Fe || ee[Me + 2] > Fe) return !1;
+          return tr.drawImage(Lr, 0, 0, br, br),
+            function(rr) {
+              for (let Lr = 0; Lr < rr.length; Lr += 4)
+                if (rr[Lr] > kr || rr[Lr + 1] > kr || rr[Lr + 2] > kr) return !1;
               return !0
-            }(Pe.getImageData(0, 0, Qe, Qe).data)
+            }(tr.getImageData(0, 0, br, br).data)
         } finally {
-          Me.close()
+          Lr.close()
         }
-      } catch (Me) {
-        return console.warn("Screenshot mode: couldn't check whether a photo is blank", Me), !1
+      } catch (Lr) {
+        return console.warn("Screenshot mode: couldn't check whether a photo is blank", Lr), !1
       }
     }
-    var Ue = Pe(36017);
-    const Ke = 8294400,
-      ke = .92,
-      ie = 3;
-    class de extends Error {
-      constructor(ee) {
-        super(`The photo came out blank ${ee} times`), this.name = "BlankPhotoError"
+    var Rr = tr(35842);
+    const Nr = 8294400,
+      yr = .92,
+      qr = 3;
+    class Br extends Error {
+      constructor(rr) {
+        super(`The photo came out blank ${rr} times`), this.name = "BlankPhotoError"
       }
     }
 
-    function me() {
-      (0, Ee.g)(), Be.d.set({
+    function ar() {
+      (0, Kr.h)(), pr.d.set({
         screenshotMode: !0
       })
     }
 
-    function Oe() {
-      Be.d.set({
+    function er() {
+      pr.d.set({
         screenshotMode: !1
       })
     }
-    async function Re() {
-      const ee = performance.now(),
-        Me = await async function(ee, Me) {
-          let Pe = 0;
-          for (; Pe < ie;) {
-            let fe;
+    async function Zr() {
+      const rr = performance.now(),
+        Lr = await async function(rr, Lr) {
+          let tr = 0;
+          for (; tr < qr;) {
+            let sr;
             try {
-              fe = await ee()
-            } catch (Be) {
-              if (0 === Pe) throw Be;
+              sr = await rr()
+            } catch (pr) {
+              if (0 === tr) throw pr;
               return {
                 outcome: "failed",
-                error: Be,
-                blanks: Pe
+                error: pr,
+                blanks: tr
               }
             }
-            if (!await Me(fe)) return {
+            if (!await Lr(sr)) return {
               outcome: "saved",
-              blob: fe,
-              blanks: Pe
+              blob: sr,
+              blanks: tr
             };
-            Pe++
+            tr++
           }
           return {
             outcome: "refused",
-            blanks: Pe
+            blanks: tr
           }
         }((async () => {
           const {
-            width: ee,
-            height: Me,
-            scale: Pe
-          } = function(ee, Me, Pe) {
-            const Be = Math.max(1, ee),
-              fe = Math.max(1, Me),
-              Ee = Math.min(Math.max(1, Pe), Math.sqrt(Ke / (Be * fe)));
+            width: rr,
+            height: Lr,
+            scale: tr
+          } = function(rr, Lr, tr) {
+            const pr = Math.max(1, rr),
+              sr = Math.max(1, Lr),
+              Kr = Math.min(Math.max(1, tr), Math.sqrt(Nr / (pr * sr)));
             return {
-              width: Math.round(Be * Ee),
-              height: Math.round(fe * Ee),
-              scale: Ee
+              width: Math.round(pr * Kr),
+              height: Math.round(sr * Kr),
+              scale: Kr
             }
           }(window.innerWidth, window.innerHeight, window.devicePixelRatio);
-          return (await fe.devTools.capturePhoto(ee, Me, {
-            scale: Pe,
-            type: Ue.d,
-            quality: ke
+          return (await sr.devTools.capturePhoto(rr, Lr, {
+            scale: tr,
+            type: Rr.e,
+            quality: yr
           })).blob
-        }), ge);
-      if (Me.blanks > 0) {
-        const Be = (0, Ne.e)();
-        Pe.e(321).then((() => Pe(43869))).then((Pe => {
+        }), Sr);
+      if (Lr.blanks > 0) {
+        const pr = (0, Cr.d)();
+        tr.e(322).then((() => tr(43663))).then((tr => {
           let {
-            reportBlankPhoto: fe
-          } = Pe;
-          fe(Me.blanks, Me.outcome, ee, Be)
-        })).catch((ee => {
-          console.warn("Screenshot mode: couldn't report a blank photo", ee)
+            reportBlankPhoto: sr
+          } = tr;
+          sr(Lr.blanks, Lr.outcome, rr, pr)
+        })).catch((rr => {
+          console.warn("Screenshot mode: couldn't report a blank photo", rr)
         }))
       }
-      switch (Me.outcome) {
+      switch (Lr.outcome) {
         case "saved":
-          return new File([Me.blob], function(ee) {
-            const Me = ee => String(ee).padStart(2, "0"),
-              Pe = `${ee.getFullYear()}${Me(ee.getMonth()+1)}${Me(ee.getDate())}`,
-              Be = `${Me(ee.getHours())}${Me(ee.getMinutes())}${Me(ee.getSeconds())}`;
-            return `bloxd-${Pe}-${Be}.${Ue.c}`
+          return new File([Lr.blob], function(rr) {
+            const Lr = rr => String(rr).padStart(2, "0"),
+              tr = `${rr.getFullYear()}${Lr(rr.getMonth()+1)}${Lr(rr.getDate())}`,
+              pr = `${Lr(rr.getHours())}${Lr(rr.getMinutes())}${Lr(rr.getSeconds())}`;
+            return `bloxd-${tr}-${pr}.${Rr.b}`
           }(new Date), {
-            type: Ue.d
+            type: Rr.e
           });
         case "refused":
-          throw new de(Me.blanks);
+          throw new Br(Lr.blanks);
         case "failed":
-          throw Me.error
+          throw Lr.error
       }
     }
   },
-  36127: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Qe,
-      g: () => Ee,
-      j: () => fe,
-      l: () => Fe,
-      n: () => Ne
+  35952: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      c: () => br,
+      f: () => Kr,
+      i: () => sr,
+      k: () => kr,
+      o: () => Cr
     });
-    var Be = Pe(666);
+    var pr = tr(674);
 
-    function fe(ee, Me) {
-      return !(0, Be.M)(Me) && !(0, Be.M)(ee) && Me in ee
+    function sr(rr, Lr) {
+      return !(0, pr.R)(Lr) && !(0, pr.R)(rr) && Lr in rr
     }
 
-    function Ee(ee, Me, Pe) {
-      var fe, Ee;
-      return (isNaN(Pe) || (0, Be.M)(Me.currency) || !(0, Be.M)(ee) && Me.currency in ee && Pe <= ee[Me.currency].amount) && (null === (fe = Me.canBuy) || void 0 === fe || fe) && !(null !== (Ee = Me.hidden) && void 0 !== Ee && Ee)
+    function Kr(rr, Lr, tr) {
+      var sr, Kr;
+      return (isNaN(tr) || (0, pr.R)(Lr.currency) || !(0, pr.R)(rr) && Lr.currency in rr && tr <= rr[Lr.currency].amount) && (null === (sr = Lr.canBuy) || void 0 === sr || sr) && !(null !== (Kr = Lr.hidden) && void 0 !== Kr && Kr)
     }
 
-    function Ne(ee) {
-      return ee ? Object.keys(ee).sort(((Me, Pe) => {
-        var Be, fe, Ee, Ne;
-        const Qe = (null !== (Be = null === (fe = ee[Pe]) || void 0 === fe ? void 0 : fe.sortPriority) && void 0 !== Be ? Be : 0) - (null !== (Ee = null === (Ne = ee[Me]) || void 0 === Ne ? void 0 : Ne.sortPriority) && void 0 !== Ee ? Ee : 0);
-        return 0 !== Qe ? Qe : Me.localeCompare(Pe)
+    function Cr(rr) {
+      return rr ? Object.keys(rr).sort(((Lr, tr) => {
+        var pr, sr, Kr, Cr;
+        const br = (null !== (pr = null === (sr = rr[tr]) || void 0 === sr ? void 0 : sr.sortPriority) && void 0 !== pr ? pr : 0) - (null !== (Kr = null === (Cr = rr[Lr]) || void 0 === Cr ? void 0 : Cr.sortPriority) && void 0 !== Kr ? Kr : 0);
+        return 0 !== br ? br : Lr.localeCompare(tr)
       })) : []
     }
-    const Qe = 3e3,
-      Fe = "openShopOnCategory"
+    const br = 3e3,
+      kr = "openShopOnCategory"
   },
-  35977: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Be
+  35811: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => pr
     });
-    const Be = new Set(["chunkBorders"])
+    const pr = new Set(["chunkBorders"])
   },
-  35973: (ee, Me, Pe) => {
-    Pe.r(Me), Pe.d(Me, {
-      ALL_DEV_TOOLS: () => Ne,
-      coreDevTools: () => ge,
-      devTools: () => Fe
+  35808: (rr, Lr, tr) => {
+    tr.r(Lr), tr.d(Lr, {
+      ALL_DEV_TOOLS: () => Cr,
+      coreDevTools: () => Sr,
+      devTools: () => kr
     });
-    var Be = Pe(696),
-      fe = Pe(1471),
-      Ee = Pe(35977);
-    const Ne = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
-    async function Qe() {
+    var pr = tr(693),
+      sr = tr(1437),
+      Kr = tr(35811);
+    const Cr = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
+    async function br() {
       const {
-        noaDevTools: ee
-      } = await Pe.e(283).then((() => Pe(43867)));
-      return ee
+        noaDevTools: rr
+      } = await tr.e(284).then((() => tr(43656)));
+      return rr
     }
-    const Fe = new class {
+    const kr = new class {
         constructor() {
-          this.loadHost = Qe, this.tools = Ne
+          this.loadHost = br, this.tools = Cr
         }
-        setHost(ee) {
-          this.tools = null === ee ? Ne : ee.tools, this.loadHost = null === ee ? Qe : async () => ee
+        setHost(rr) {
+          this.tools = null === rr ? Cr : rr.tools, this.loadHost = null === rr ? br : async () => rr
         }
-        supports(ee) {
-          return this.tools.has(ee)
+        supports(rr) {
+          return this.tools.has(rr)
         }
-        async downloadScene(ee, Me) {
-          const Pe = await this.loadHost();
-          await Pe.downloadScene(ee, Me)
+        async downloadScene(rr, Lr) {
+          const tr = await this.loadHost();
+          await tr.downloadScene(rr, Lr)
         }
-        async setAmbientLightIntensity(ee) {
-          const Me = await this.loadHost();
-          await Me.setAmbientLightIntensity(ee)
+        async setAmbientLightIntensity(rr) {
+          const Lr = await this.loadHost();
+          await Lr.setAmbientLightIntensity(rr)
         }
-        async capturePhoto(ee, Me, Pe) {
-          return (await this.loadHost()).capturePhoto(ee, Me, Pe)
+        async capturePhoto(rr, Lr, tr) {
+          return (await this.loadHost()).capturePhoto(rr, Lr, tr)
         }
         async snapshotNextFrame() {
           return (await this.loadHost()).snapshotNextFrame()
         }
       },
-      ge = {
-        tools: Ee.e,
+      Sr = {
+        tools: Kr.b,
         downloadScene: async () => {
           throw new Error("This client can't download the scene")
         },
@@ -991,127 +991,127 @@ export const modules = {
           throw new Error("No game is drawing yet")
         }
       };
-    Be.E && Fe.setHost(ge), (0, fe.S)((() => {
-      Fe.setHost(ge)
+    pr.E && kr.setHost(Sr), (0, sr.M)((() => {
+      kr.setHost(Sr)
     }))
   },
-  36202: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Qe,
-      f: () => fe,
-      j: () => Ke
+  36017: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => br,
+      g: () => sr,
+      k: () => Nr
     });
-    var Be = Pe(1820);
+    var pr = tr(1781);
 
-    function fe(ee) {
-      var Me;
+    function sr(rr) {
+      var Lr;
       return {
-        ...Qe.store,
-        yaw: Qe.store.yaw + (null !== (Me = Be.e[ee].previewYaw) && void 0 !== Me ? Me : 0)
+        ...br.store,
+        yaw: br.store.yaw + (null !== (Lr = pr.b[rr].previewYaw) && void 0 !== Lr ? Lr : 0)
       }
     }
-    const Ee = {
+    const Kr = {
         yaw: .61 * Math.PI,
         pitch: Math.PI / 2.05,
         radius: 30,
         target: [0, 0, 0]
       },
-      Ne = {
-        ...Ee,
+      Cr = {
+        ...Kr,
         radius: 33,
         target: [0, 3.9, 0]
       },
-      Qe = {
-        player: Ee,
-        store: Ne,
+      br = {
+        player: Kr,
+        store: Cr,
         showcase: {
-          ...Ne,
+          ...Cr,
           target: [0, 1.9, 0]
         }
       };
 
-    function Fe(ee, Me) {
-      ee instanceof Promise ? ee.then(Me).catch((ee => {
-        console.error("Couldn't open the preview", ee)
-      })) : Me(ee)
+    function kr(rr, Lr) {
+      rr instanceof Promise ? rr.then(Lr).catch((rr => {
+        console.error("Couldn't open the preview", rr)
+      })) : Lr(rr)
     }
-    class ge {
-      constructor(ee) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, Fe(ee, (ee => {
-          this.closed ? ee.close() : (this.opened = ee, null !== this.size && ee.resize(this.size.width, this.size.height), null !== this.view && ee.show(this.view))
+    class Sr {
+      constructor(rr) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, kr(rr, (rr => {
+          this.closed ? rr.close() : (this.opened = rr, null !== this.size && rr.resize(this.size.width, this.size.height), null !== this.view && rr.show(this.view))
         }))
       }
-      show(ee) {
-        var Me;
-        this.view = ee, null === (Me = this.opened) || void 0 === Me || Me.show(ee)
+      show(rr) {
+        var Lr;
+        this.view = rr, null === (Lr = this.opened) || void 0 === Lr || Lr.show(rr)
       }
-      resize(ee, Me) {
-        var Pe;
+      resize(rr, Lr) {
+        var tr;
         this.size = {
-          width: ee,
-          height: Me
-        }, null === (Pe = this.opened) || void 0 === Pe || Pe.resize(ee, Me)
+          width: rr,
+          height: Lr
+        }, null === (tr = this.opened) || void 0 === tr || tr.resize(rr, Lr)
       }
       close() {
-        var ee;
-        this.closed = !0, null === (ee = this.opened) || void 0 === ee || ee.close(), this.opened = null
+        var rr;
+        this.closed = !0, null === (rr = this.opened) || void 0 === rr || rr.close(), this.opened = null
       }
     }
-    class Ue {
-      constructor(ee) {
-        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(ee).then((ee => ee.ready)), Fe(ee, (ee => {
-          this.closed ? ee.close() : (this.opened = ee, null !== this.size && ee.resize(...this.size))
+    class Rr {
+      constructor(rr) {
+        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(rr).then((rr => rr.ready)), kr(rr, (rr => {
+          this.closed ? rr.close() : (this.opened = rr, null !== this.size && rr.resize(...this.size))
         }))
       }
       get dev() {
         return this.opened.dev
       }
       isReady() {
-        var ee, Me;
-        return null !== (ee = null === (Me = this.opened) || void 0 === Me ? void 0 : Me.isReady()) && void 0 !== ee && ee
+        var rr, Lr;
+        return null !== (rr = null === (Lr = this.opened) || void 0 === Lr ? void 0 : Lr.isReady()) && void 0 !== rr && rr
       }
-      setCosmetic(ee, Me) {
-        var Pe;
-        null === (Pe = this.opened) || void 0 === Pe || Pe.setCosmetic(ee, Me)
+      setCosmetic(rr, Lr) {
+        var tr;
+        null === (tr = this.opened) || void 0 === tr || tr.setCosmetic(rr, Lr)
       }
-      setNametag(ee) {
-        var Me;
-        null === (Me = this.opened) || void 0 === Me || Me.setNametag(ee)
+      setNametag(rr) {
+        var Lr;
+        null === (Lr = this.opened) || void 0 === Lr || Lr.setNametag(rr)
       }
-      playEmote(ee) {
-        var Me;
-        null === (Me = this.opened) || void 0 === Me || Me.playEmote(ee)
+      playEmote(rr) {
+        var Lr;
+        null === (Lr = this.opened) || void 0 === Lr || Lr.playEmote(rr)
       }
-      setOrbit(ee) {
-        var Me;
-        null === (Me = this.opened) || void 0 === Me || Me.setOrbit(ee)
+      setOrbit(rr) {
+        var Lr;
+        null === (Lr = this.opened) || void 0 === Lr || Lr.setOrbit(rr)
       }
       resetCamera() {
-        var ee;
-        null === (ee = this.opened) || void 0 === ee || ee.resetCamera()
+        var rr;
+        null === (rr = this.opened) || void 0 === rr || rr.resetCamera()
       }
-      async untilDrawn(ee) {
-        var Me;
-        await this.ready, await (null === (Me = this.opened) || void 0 === Me ? void 0 : Me.untilDrawn(ee))
+      async untilDrawn(rr) {
+        var Lr;
+        await this.ready, await (null === (Lr = this.opened) || void 0 === Lr ? void 0 : Lr.untilDrawn(rr))
       }
       resize() {
-        for (var ee, Me = arguments.length, Pe = new Array(Me), Be = 0; Be < Me; Be++) Pe[Be] = arguments[Be];
-        this.size = Pe, null === (ee = this.opened) || void 0 === ee || ee.resize(...Pe)
+        for (var rr, Lr = arguments.length, tr = new Array(Lr), pr = 0; pr < Lr; pr++) tr[pr] = arguments[pr];
+        this.size = tr, null === (rr = this.opened) || void 0 === rr || rr.resize(...tr)
       }
       close() {
-        var ee;
-        this.closed = !0, null === (ee = this.opened) || void 0 === ee || ee.close(), this.opened = null
+        var rr;
+        this.closed = !0, null === (rr = this.opened) || void 0 === rr || rr.close(), this.opened = null
       }
     }
-    const Ke = new class {
+    const Nr = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(ee) {
-        this.host = ee
+      setHost(rr) {
+        this.host = rr
       }
-      setDefaultHost(ee) {
-        this.makeDefault = ee
+      setDefaultHost(rr) {
+        this.makeDefault = rr
       }
       current() {
         if (null === this.host) {
@@ -1120,119 +1120,119 @@ export const modules = {
         }
         return this.host
       }
-      openMob(ee) {
-        return new ge(this.current().openMob(ee))
+      openMob(rr) {
+        return new Sr(this.current().openMob(rr))
       }
-      openPet(ee) {
-        return new ge(this.current().openPet(ee))
+      openPet(rr) {
+        return new Sr(this.current().openPet(rr))
       }
-      openMobLineup(ee) {
-        return new ge(this.current().openMobLineup(ee))
+      openMobLineup(rr) {
+        return new Sr(this.current().openMobLineup(rr))
       }
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(ee, Me) {
-        return new Ue(this.current().openCharacter(ee, Me))
+      openCharacter(rr, Lr) {
+        return new Rr(this.current().openCharacter(rr, Lr))
       }
     }
   },
-  36198: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      d: () => Be.e,
-      g: () => Be.f,
-      i: () => Be.j
+  36010: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      e: () => pr.e,
+      g: () => pr.g,
+      i: () => pr.k
     });
-    var Be = Pe(36202);
-    class fe {
-      constructor(ee) {
-        this.load = ee, this.loaded = null, this.loading = null
+    var pr = tr(36017);
+    class sr {
+      constructor(rr) {
+        this.load = rr, this.loaded = null, this.loading = null
       }
-      run(ee) {
-        return null !== this.loaded ? ee(this.loaded) : (this.loading ??= this.load().then((ee => (this.loaded = ee, ee)), (ee => {
-          throw this.loading = null, ee
-        })), this.loading.then(ee))
+      run(rr) {
+        return null !== this.loaded ? rr(this.loaded) : (this.loading ??= this.load().then((rr => (this.loaded = rr, rr)), (rr => {
+          throw this.loading = null, rr
+        })), this.loading.then(rr))
       }
     }
-    class Ee {
+    class Kr {
       constructor() {
-        this.sharesCharacter = !0, this.mobScene = new fe((() => Promise.all([Pe.e(89), Pe.e(278), Pe.e(277), Pe.e(302), Pe.e(119), Pe.e(303), Pe.e(93), Pe.e(90), Pe.e(300), Pe.e(91), Pe.e(92), Pe.e(310), Pe.e(304), Pe.e(309), Pe.e(307), Pe.e(299), Pe.e(322), Pe.e(274), Pe.e(290), Pe.e(305), Pe.e(308), Pe.e(95), Pe.e(267), Pe.e(118), Pe.e(280), Pe.e(219), Pe.e(271), Pe.e(136), Pe.e(94), Pe.e(186)]).then((() => Pe(43880))))), this.characterScene = new fe((() => Promise.all([Pe.e(89), Pe.e(278), Pe.e(277), Pe.e(302), Pe.e(119), Pe.e(303), Pe.e(93), Pe.e(90), Pe.e(300), Pe.e(91), Pe.e(92), Pe.e(310), Pe.e(304), Pe.e(309), Pe.e(307), Pe.e(299), Pe.e(322), Pe.e(177), Pe.e(274), Pe.e(290), Pe.e(305), Pe.e(308), Pe.e(95), Pe.e(236), Pe.e(267), Pe.e(118), Pe.e(280), Pe.e(219), Pe.e(271), Pe.e(136), Pe.e(94), Pe.e(291), Pe.e(185)]).then((() => Pe(43973)))))
+        this.sharesCharacter = !0, this.mobScene = new sr((() => Promise.all([tr.e(89), tr.e(279), tr.e(278), tr.e(303), tr.e(119), tr.e(304), tr.e(93), tr.e(90), tr.e(301), tr.e(91), tr.e(92), tr.e(311), tr.e(305), tr.e(310), tr.e(308), tr.e(300), tr.e(323), tr.e(275), tr.e(291), tr.e(306), tr.e(309), tr.e(95), tr.e(268), tr.e(118), tr.e(281), tr.e(219), tr.e(272), tr.e(136), tr.e(94), tr.e(186)]).then((() => tr(43676))))), this.characterScene = new sr((() => Promise.all([tr.e(89), tr.e(279), tr.e(278), tr.e(303), tr.e(119), tr.e(304), tr.e(93), tr.e(90), tr.e(301), tr.e(91), tr.e(92), tr.e(311), tr.e(305), tr.e(310), tr.e(308), tr.e(300), tr.e(323), tr.e(177), tr.e(275), tr.e(291), tr.e(306), tr.e(309), tr.e(95), tr.e(236), tr.e(268), tr.e(118), tr.e(281), tr.e(219), tr.e(272), tr.e(136), tr.e(94), tr.e(292), tr.e(185)]).then((() => tr(43782)))))
       }
-      openMob(ee) {
-        return this.mobScene.run((Me => Me.openMobPreview(ee)))
+      openMob(rr) {
+        return this.mobScene.run((Lr => Lr.openMobPreview(rr)))
       }
-      openPet(ee) {
-        return this.mobScene.run((Me => Me.openPetPreview(ee)))
+      openPet(rr) {
+        return this.mobScene.run((Lr => Lr.openPetPreview(rr)))
       }
-      openMobLineup(ee) {
-        return this.mobScene.run((Me => Me.openMobLineupPreview(ee)))
+      openMobLineup(rr) {
+        return this.mobScene.run((Lr => Lr.openMobLineupPreview(rr)))
       }
-      openCharacter(ee, Me) {
-        return this.characterScene.run((Pe => Pe.openCharacterPreview(ee, Me)))
+      openCharacter(rr, Lr) {
+        return this.characterScene.run((tr => tr.openCharacterPreview(rr, Lr)))
       }
     }
-    Be.j.setDefaultHost((() => new Ee))
+    pr.k.setDefaultHost((() => new Kr))
   },
-  36013: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => Ee,
-      h: () => fe
+  35840: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      d: () => Kr,
+      g: () => sr
     });
-    let Be = null;
+    let pr = null;
 
-    function fe() {
-      Be = performance.now()
+    function sr() {
+      pr = performance.now()
     }
 
-    function Ee() {
-      return Be
+    function Kr() {
+      return pr
     }
   },
-  36244: (ee, Me, Pe) => {
-    Pe.d(Me, {
-      e: () => ke,
-      i: () => Ue,
-      j: () => Ke,
-      n: () => ge,
-      r: () => Fe
+  36044: (rr, Lr, tr) => {
+    tr.d(Lr, {
+      b: () => yr,
+      e: () => Rr,
+      i: () => Nr,
+      k: () => Sr,
+      o: () => kr
     });
-    var Be = Pe(1408),
-      fe = Pe(3738),
-      Ee = Pe(1820);
-    const Ne = Be.u.filter((ee => !Ee.m.includes(ee)));
+    var pr = tr(1378),
+      sr = tr(3846),
+      Kr = tr(1781);
+    const Cr = pr.t.filter((rr => !Kr.g.includes(rr)));
 
-    function Qe(ee, Me) {
-      return Ne.includes(ee) && "string" === typeof Me && (0, fe.f)(ee, Me)
+    function br(rr, Lr) {
+      return Cr.includes(rr) && "string" === typeof Lr && (0, sr.f)(rr, Lr)
     }
 
-    function Fe(ee) {
-      const Me = {};
-      for (const Pe of Ne) {
-        const Be = ee[Pe];
-        void 0 !== Be && Qe(Pe, Be) && (Me[Pe] = Be)
+    function kr(rr) {
+      const Lr = {};
+      for (const tr of Cr) {
+        const pr = rr[tr];
+        void 0 !== pr && br(tr, pr) && (Lr[tr] = pr)
       }
-      return Me
+      return Lr
     }
 
-    function ge(ee) {
-      return 0 === Object.keys(ee).length
+    function Sr(rr) {
+      return 0 === Object.keys(rr).length
     }
 
-    function Ue(ee, Me) {
-      return Object.entries(ee).every((ee => {
-        let [Pe, Be] = ee;
-        return Me[Pe] === Be
+    function Rr(rr, Lr) {
+      return Object.entries(rr).every((rr => {
+        let [tr, pr] = rr;
+        return Lr[tr] === pr
       }))
     }
 
-    function Ke(ee, Me) {
-      return Ue(ee, Me) && Ue(Me, ee)
+    function Nr(rr, Lr) {
+      return Rr(rr, Lr) && Rr(Lr, rr)
     }
 
-    function ke(ee, Me, Pe) {
-      return ee.some(((ee, Be) => Be !== Pe && !ge(ee) && Ke(ee, Me)))
+    function yr(rr, Lr, tr) {
+      return rr.some(((rr, pr) => pr !== tr && !Sr(rr) && Nr(rr, Lr)))
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const rr in modules) Object.freeze(modules[rr]);
