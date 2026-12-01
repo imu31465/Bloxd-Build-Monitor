@@ -1,94 +1,98 @@
 export const id = 156;
 export const ids = [155, 156];
 export const modules = {
-  7818: (ss, Qs, fs) => {
-    fs.r(Qs), fs.d(Qs, {
-      forgetShaderPackActiveHint: () => ds,
-      isOtherApiVersion: () => ks,
-      isShaderPackActive: () => Ns,
-      isShaderPackChangePending: () => Cs,
-      markShaderPackChangePending: () => Gs,
-      pageShaderPackValidationVersion: () => hs,
-      reconcileStoredShaderPackHint: () => Ls,
-      removeShaderPack: () => ns,
-      replaceShaderPack: () => Ms,
-      saveShaderPack: () => As,
-      shaderPackNeedsCheck: () => Zs,
-      storedPackOutcome: () => cs,
-      storedShaderPackFiles: () => as,
-      toStoredShaderPack: () => Hs
+  7978: (xx, Hx, Ox) => {
+    Ox.r(Hx), Ox.d(Hx, {
+      forgetShaderPackActiveHint: () => bx,
+      isOtherApiVersion: () => Fx,
+      isShaderPackActive: () => Px,
+      isShaderPackChangePending: () => Yx,
+      markShaderPackChangePending: () => Wx,
+      pageShaderPackValidationVersion: () => ux,
+      reconcileStoredShaderPackHint: () => Gx,
+      removeShaderPack: () => ax,
+      replaceShaderPack: () => Ax,
+      saveShaderPack: () => Nx,
+      shaderPackNeedsCheck: () => dx,
+      storedPackOutcome: () => zx,
+      storedShaderPackFiles: () => Xx,
+      toStoredShaderPack: () => ix
     });
-    var Ts = fs(6175),
-      ws = fs(6171),
-      Ds = fs(34),
-      Ks = fs(4952),
-      ls = fs(7827),
-      Fs = fs(7797);
-    const vs = "shaderPackChangePending";
-    let Us = null;
+    var rx = Ox(6243),
+      Kx = Ox(6239),
+      hx = Ox(29),
+      cx = Ox(842),
+      Jx = Ox(7981),
+      tx = Ox(7953),
+      Sx = Ox(840);
+    const Dx = "shaderPackChangePending";
+    let ox = null;
 
-    function Hs(ss, Qs, fs) {
+    function ix(xx, Hx, Ox) {
       return {
-        manifest: ss.manifest,
-        files: (0, Ts.x)(ss.files),
-        validation: Qs,
-        ...fs && {
-          listing: fs
+        manifest: xx.manifest,
+        files: (0, rx.t)(xx.files),
+        validation: Hx,
+        ...Ox && {
+          listing: Ox
         }
       }
     }
 
-    function as(ss) {
-      return Object.keys(ss.files).map((Qs => ({
-        path: Qs,
-        source: ss.files[Qs]
+    function Xx(xx) {
+      return Object.keys(xx.files).map((Hx => ({
+        path: Hx,
+        source: xx.files[Hx]
       })))
     }
-    let Bs = Promise.resolve();
+    let Ix = Promise.resolve();
 
-    function Os(ss) {
-      const Qs = Bs.then(ss);
-      return Bs = Qs.catch((() => {})), Qs
-    }
-
-    function As(ss, Qs) {
-      return Os((() => ys(ss, Qs)))
+    function jx(xx) {
+      const Hx = Ix.then(xx);
+      return Ix = Hx.catch((() => {})), Hx
     }
 
-    function Ms(ss, Qs, fs) {
-      return Os((async () => JSON.stringify(await (0, ls.e)()) === JSON.stringify(ss) && (null === Qs ? (await es(), !0) : ys(Qs, fs))))
-    }
-    async function ys(ss, Qs) {
-      const fs = await Ds.g.setItem(ls.d, ss);
-      return fs && ts(ss, Qs), fs
-    }
-    async function es() {
-      await Ds.g.removeItem(ls.d), Ds.k.removeItem(Ks.d)
+    function Nx(xx, Hx) {
+      return jx((async () => {
+        const Ox = await fx(xx, Hx);
+        return Ox && (0, Sx.p)(), Ox
+      }))
     }
 
-    function ns() {
-      return Os(es)
+    function Ax(xx, Hx, Ox) {
+      return jx((async () => JSON.stringify(await (0, Jx.e)()) === JSON.stringify(xx) && (null === Hx ? (await Tx(), !0) : fx(Hx, Ox))))
+    }
+    async function fx(xx, Hx) {
+      const Ox = await hx.e.setItem(Jx.d, xx);
+      return Ox && Mx(xx, Hx), Ox
+    }
+    async function Tx() {
+      await hx.e.removeItem(Jx.d), hx.g.removeItem(cx.c)
     }
 
-    function Ns(ss, Qs) {
-      return "active" === cs(ss, Qs).kind
+    function ax() {
+      return jx(Tx)
     }
 
-    function cs(ss, Qs) {
-      var fs;
-      return null === ss ? {
+    function Px(xx, Hx) {
+      return "active" === zx(xx, Hx).kind
+    }
+
+    function zx(xx, Hx) {
+      var Ox;
+      return null === xx ? {
         kind: "none",
         reason: "nothingStored"
-      } : ks(ss) ? {
+      } : Fx(xx) ? {
         kind: "none",
         reason: "otherApiVersion"
-      } : !1 !== (null === (fs = ss.validation) || void 0 === fs ? void 0 : fs.ok) || ss.validation.fromRecheck ? null === Qs ? {
+      } : !1 !== (null === (Ox = xx.validation) || void 0 === Ox ? void 0 : Ox.ok) || xx.validation.fromRecheck ? null === Hx ? {
         kind: "none",
         reason: "noCompiler"
-      } : Zs(ss, Qs) ? {
+      } : dx(xx, Hx) ? {
         kind: "blocked",
         messageKey: "shaderPack:failedUnchecked"
-      } : ss.validation.ok ? {
+      } : xx.validation.ok ? {
         kind: "active"
       } : {
         kind: "blocked",
@@ -99,68 +103,68 @@ export const modules = {
       }
     }
 
-    function Gs() {
-      Ds.o.setItem(vs, performance.timeOrigin)
+    function Wx() {
+      hx.j.setItem(Dx, performance.timeOrigin)
     }
 
-    function Cs() {
-      return Ds.o.getItem(vs) === performance.timeOrigin
+    function Yx() {
+      return hx.j.getItem(Dx) === performance.timeOrigin
     }
 
-    function ks(ss) {
-      return !(0, ws.h)(ss.manifest.apiVersion)
+    function Fx(xx) {
+      return !(0, Kx.j)(xx.manifest.apiVersion)
     }
 
-    function hs(ss) {
-      return Us ??= ss.Km((0, Fs.shaderPackTextures)()), Us
+    function ux(xx) {
+      return ox ??= xx.tL((0, tx.shaderPackTextures)()), ox
     }
 
-    function Zs(ss, Qs) {
-      var fs;
-      return (null === (fs = ss.validation) || void 0 === fs ? void 0 : fs.headerVersion) !== hs(Qs)
+    function dx(xx, Hx) {
+      var Ox;
+      return (null === (Ox = xx.validation) || void 0 === Ox ? void 0 : Ox.headerVersion) !== ux(Hx)
     }
 
-    function Ls(ss) {
-      return Os((async () => {
-        ts(await (0, ls.e)(!0), ss)
+    function Gx(xx) {
+      return jx((async () => {
+        Mx(await (0, Jx.e)(!0), xx)
       }))
     }
 
-    function ds() {
-      return Os((async () => {
-        Ds.k.removeItem(Ks.d)
+    function bx() {
+      return jx((async () => {
+        hx.g.removeItem(cx.c)
       }))
     }
 
-    function ts(ss, Qs) {
-      Ns(ss, Qs) ? Ds.k.setItem(Ks.d, !0) : Ds.k.removeItem(Ks.d)
+    function Mx(xx, Hx) {
+      Px(xx, Hx) ? hx.g.setItem(cx.c, !0) : hx.g.removeItem(cx.c)
     }
   },
-  7797: (ss, Qs, fs) => {
-    fs.r(Qs), fs.d(Qs, {
-      loadShaderPackTextures: () => Ks,
-      shaderPackTextures: () => ls
+  7953: (xx, Hx, Ox) => {
+    Ox.r(Hx), Ox.d(Hx, {
+      loadShaderPackTextures: () => cx,
+      shaderPackTextures: () => Jx
     });
-    var Ts = fs(6175);
-    let ws = null,
-      Ds = null;
+    var rx = Ox(6243);
+    let Kx = null,
+      hx = null;
 
-    function Ks() {
-      return Ds ??= Promise.all([fs.e(86), fs.e(215)]).then((() => fs(42886))).then((ss => {
+    function cx() {
+      return hx ??= Promise.all([Ox.e(86), Ox.e(215)]).then((() => Ox(43250))).then((xx => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: Qs,
-          textureNameToIndex: fs,
-          textureAnimationData: Ds
-        } = ss;
-        return ws ??= (0, Ts.m)(fs, Ds, Qs), ws
-      })), Ds
+          FORMER_BLOCK_IMAGE_NAMES: Hx,
+          textureNameToIndex: Ox,
+          textureAnimationData: hx
+        } = xx;
+        return Kx ??= (0, rx.k)(Ox, hx, Hx), Kx
+      })), hx
     }
 
-    function ls() {
-      if (null === ws) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return ws
+    function Jx() {
+      if (null === Kx) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return Kx
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

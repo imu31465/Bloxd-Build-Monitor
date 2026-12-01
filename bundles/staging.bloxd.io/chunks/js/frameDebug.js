@@ -1,151 +1,151 @@
 export const id = 41;
 export const ids = [41];
 export const modules = {
-  35558: (ss, Qs, fs) => {
-    function Ts(ss, Qs) {
-      return 0 === ss.length ? 0 : ss[Math.min(ss.length - 1, Math.floor(Qs * ss.length))]
+  35814: (xx, Hx, Ox) => {
+    function rx(xx, Hx) {
+      return 0 === xx.length ? 0 : xx[Math.min(xx.length - 1, Math.floor(Hx * xx.length))]
     }
 
-    function ws(ss) {
-      return ss.toFixed(1)
+    function Kx(xx) {
+      return xx.toFixed(1)
     }
-    fs.d(Qs, {
-      d: () => ws,
-      h: () => Ts
+    Ox.d(Hx, {
+      e: () => Kx,
+      h: () => rx
     })
   },
-  35549: (ss, Qs, fs) => {
-    fs.r(Qs), fs.d(Qs, {
-      FIRST_SUMMARIES_FOR_MS: () => ms,
-      FIRST_SUMMARY_MS: () => qs,
-      FrameDebugLog: () => Xs,
-      OUTLIER_BURST: () => Vs,
-      OUTLIER_MS: () => is,
-      OUTLIER_REFILL_MS: () => Es,
-      SUMMARY_MS: () => xs,
-      startFrameDebug: () => Ps
+  35811: (xx, Hx, Ox) => {
+    Ox.r(Hx), Ox.d(Hx, {
+      FIRST_SUMMARIES_FOR_MS: () => ex,
+      FIRST_SUMMARY_MS: () => lx,
+      FrameDebugLog: () => Bx,
+      OUTLIER_BURST: () => Ex,
+      OUTLIER_MS: () => px,
+      OUTLIER_REFILL_MS: () => Rx,
+      SUMMARY_MS: () => nx,
+      startFrameDebug: () => gx
     });
-    var Ts = fs(5932),
-      ws = fs(5918),
-      Ds = fs(35558),
-      Ks = fs(340),
-      ls = fs(20),
-      Fs = fs(4071),
-      vs = fs(1405),
-      Us = fs(28),
-      Hs = fs(35562);
-    const as = 9e4;
+    var rx = Ox(5964),
+      Kx = Ox(5948),
+      hx = Ox(35814),
+      cx = Ox(390),
+      Jx = Ox(17),
+      tx = Ox(4160),
+      Sx = Ox(1540),
+      Dx = Ox(21),
+      ox = Ox(35817);
+    const ix = 9e4;
 
-    function Bs(ss) {
+    function Xx(xx) {
       requestAnimationFrame((() => {
-        setTimeout(ss, 0)
+        setTimeout(xx, 0)
       }))
     }
 
-    function Os(ss) {
-      return performance.getEntriesByName(ss, "mark").map((ss => ss.startTime))
+    function Ix(xx) {
+      return performance.getEntriesByName(xx, "mark").map((xx => xx.startTime))
     }
 
-    function As(ss) {
-      return function(ss) {
-        if (ss.length <= 70) return ss;
-        const Qs = Math.floor(33.5);
-        return `${ss.slice(0,Qs)}...${ss.slice(ss.length-(67-Qs))}`
-      }(ss.replace(/^https?:\/\//, ""))
+    function jx(xx) {
+      return function(xx) {
+        if (xx.length <= 70) return xx;
+        const Hx = Math.floor(33.5);
+        return `${xx.slice(0,Hx)}...${xx.slice(xx.length-(67-Hx))}`
+      }(xx.replace(/^https?:\/\//, ""))
     }
 
-    function Ms(ss) {
+    function Nx(xx) {
       return {
-        source: (0, vs.p)(ss.sourceURL, 1 / 0),
-        invoker: (0, vs.h)(ss.invoker, ss.invokerType, 1 / 0)
+        source: (0, Sx.u)(xx.sourceURL, 1 / 0),
+        invoker: (0, Sx.l)(xx.invoker, xx.invokerType, 1 / 0)
       }
     }
 
-    function ys(ss) {
+    function Ax(xx) {
       const {
-        source: Qs,
-        invoker: fs
-      } = Ms(ss), Ts = [ss.invokerType || "-"];
-      fs !== Qs && Ts.push(As(fs)), Ts.push(`src ${""===Qs?"-":As(Qs)}`), ss.sourceCharPosition >= 0 && Ts.push(`@${ss.sourceCharPosition}`);
-      const ws = (0, vs.g)(ss.sourceFunctionName).slice(0, 70);
-      return "" !== ws && Ts.push(`fn ${ws}`), Ts.join(" ")
+        source: Hx,
+        invoker: Ox
+      } = Nx(xx), rx = [xx.invokerType || "-"];
+      Ox !== Hx && rx.push(jx(Ox)), rx.push(`src ${""===Hx?"-":jx(Hx)}`), xx.sourceCharPosition >= 0 && rx.push(`@${xx.sourceCharPosition}`);
+      const Kx = (0, Sx.j)(xx.sourceFunctionName).slice(0, 70);
+      return "" !== Kx && rx.push(`fn ${Kx}`), rx.join(" ")
     }
 
-    function es(ss) {
+    function fx(xx) {
       const {
-        source: Qs,
-        invoker: fs
-      } = Ms(ss);
-      return [ss.invokerType, fs, Qs, ss.sourceFunctionName, ss.sourceCharPosition].join("\n")
+        source: Hx,
+        invoker: Ox
+      } = Nx(xx);
+      return [xx.invokerType, Ox, Hx, xx.sourceFunctionName, xx.sourceCharPosition].join("\n")
     }
 
-    function ns(ss, Qs) {
-      const fs = Qs.startTime + Qs.duration;
-      return fs > ss.joinMs && fs <= ss.untilMs && (null === ss.endedAtMs || Qs.startTime <= ss.endedAtMs)
+    function Tx(xx, Hx) {
+      const Ox = Hx.startTime + Hx.duration;
+      return Ox > xx.joinMs && Ox <= xx.untilMs && (null === xx.endedAtMs || Hx.startTime <= xx.endedAtMs)
     }
-    class Ns {
-      constructor(ss) {
-        var Qs, fs;
-        this.deps = ss, this.window = null, this.cutWindow = null, this.loggedWindow = null, this.lastOpenedJoinMs = -1, this.framesLogged = 0, this.droppedFrames = 0, this.marks = void 0, this.afterNextFrame = void 0, this.timedOut = () => {
-          const ss = this.window;
-          if (null === ss) return;
-          ss.endedAtMs = performance.now();
-          const Qs = () => {
-            this.window === ss && this.close()
+    class ax {
+      constructor(xx) {
+        var Hx, Ox;
+        this.deps = xx, this.window = null, this.cutWindow = null, this.loggedWindow = null, this.lastOpenedJoinMs = -1, this.framesLogged = 0, this.droppedFrames = 0, this.marks = void 0, this.afterNextFrame = void 0, this.timedOut = () => {
+          const xx = this.window;
+          if (null === xx) return;
+          xx.endedAtMs = performance.now();
+          const Hx = () => {
+            this.window === xx && this.close()
           };
-          ss.timer = setTimeout(Qs, 15e3), this.afterNextFrame(Qs)
-        }, this.marks = null !== (Qs = ss.marks) && void 0 !== Qs ? Qs : Os, this.afterNextFrame = null !== (fs = ss.afterNextFrame) && void 0 !== fs ? fs : Bs
+          xx.timer = setTimeout(Hx, 15e3), this.afterNextFrame(Hx)
+        }, this.marks = null !== (Hx = xx.marks) && void 0 !== Hx ? Hx : Ix, this.afterNextFrame = null !== (Ox = xx.afterNextFrame) && void 0 !== Ox ? Ox : Xx
       }
-      onEntry(ss) {
-        const Qs = ss.startTime + ss.duration,
-          fs = this.window,
-          Ts = this.cutWindow,
-          ws = this.loggedWindow;
-        if (null !== Ts && ns(Ts, ss) ? this.addToWindow(Ts, ss) : null !== fs && ns(fs, ss) ? this.addToWindow(fs, ss) : null !== ws && ns(ws, ss) && ws.lateFrames < 3 && (ws.lateFrames++, this.logLateFrame(ws, ss)), Math.max(ss.blockingDuration, (0, vs.m)(ss)) < 1e3) return;
-        const Ds = this.marks(Hs.i)[0];
-        void 0 === Ds || Qs <= Ds || (this.framesLogged >= 10 ? this.droppedFrames++ : (this.framesLogged++, this.logLongFrame(ss)))
+      onEntry(xx) {
+        const Hx = xx.startTime + xx.duration,
+          Ox = this.window,
+          rx = this.cutWindow,
+          Kx = this.loggedWindow;
+        if (null !== rx && Tx(rx, xx) ? this.addToWindow(rx, xx) : null !== Ox && Tx(Ox, xx) ? this.addToWindow(Ox, xx) : null !== Kx && Tx(Kx, xx) && Kx.lateFrames < 3 && (Kx.lateFrames++, this.logLateFrame(Kx, xx)), Math.max(xx.blockingDuration, (0, Sx.q)(xx)) < 1e3) return;
+        const hx = this.marks(ox.i)[0];
+        void 0 === hx || Hx <= hx || (this.framesLogged >= 10 ? this.droppedFrames++ : (this.framesLogged++, this.logLongFrame(xx)))
       }
       get dropped() {
         return this.droppedFrames
       }
-      joined(ss) {
-        var Qs;
-        const fs = null !== (Qs = this.marks(Hs.i).at(-1)) && void 0 !== Qs ? Qs : ss;
-        if (fs === this.lastOpenedJoinMs) return;
-        const Ts = this.window;
-        this.open(fs, ss, !1), null !== Ts && (clearTimeout(Ts.timer), Ts.untilMs = fs, this.cutWindow = Ts, this.deps.drain(), this.cutWindow = null, this.logWindow(Ts, "cut by join"))
+      joined(xx) {
+        var Hx;
+        const Ox = null !== (Hx = this.marks(ox.i).at(-1)) && void 0 !== Hx ? Hx : xx;
+        if (Ox === this.lastOpenedJoinMs) return;
+        const rx = this.window;
+        this.open(Ox, xx, !1), null !== rx && (clearTimeout(rx.timer), rx.untilMs = Ox, this.cutWindow = rx, this.deps.drain(), this.cutWindow = null, this.logWindow(rx, "cut by join"))
       }
-      playable(ss) {
-        const Qs = this.window;
-        if (null === Qs || null !== Qs.firstView || null !== Qs.endedAtMs) return;
-        const fs = this.marks(Hs.e).at(-1);
-        this.setFirstView(Qs, void 0 !== fs && fs > Qs.joinMs ? {
-          atMs: fs,
+      playable(xx) {
+        const Hx = this.window;
+        if (null === Hx || null !== Hx.firstView || null !== Hx.endedAtMs) return;
+        const Ox = this.marks(ox.e).at(-1);
+        this.setFirstView(Hx, void 0 !== Ox && Ox > Hx.joinMs ? {
+          atMs: Ox,
           anchor: "mark"
         } : {
-          atMs: ss,
+          atMs: xx,
           anchor: "playable event"
-        }, ss)
+        }, xx)
       }
-      lateStart(ss) {
-        const Qs = this.marks(Hs.i).at(-1);
-        if (void 0 === Qs || Qs === this.lastOpenedJoinMs || ss - Qs >= as) return;
-        const fs = this.open(Qs, ss, !0),
-          Ts = this.marks(Hs.e).at(-1);
-        void 0 !== Ts && Ts > Qs && this.setFirstView(fs, {
-          atMs: Ts,
+      lateStart(xx) {
+        const Hx = this.marks(ox.i).at(-1);
+        if (void 0 === Hx || Hx === this.lastOpenedJoinMs || xx - Hx >= ix) return;
+        const Ox = this.open(Hx, xx, !0),
+          rx = this.marks(ox.e).at(-1);
+        void 0 !== rx && rx > Hx && this.setFirstView(Ox, {
+          atMs: rx,
           anchor: "mark"
-        }, ss)
+        }, xx)
       }
       hide() {
-        const ss = this.window;
-        null === ss || ss.hiddenLogged || (ss.hiddenLogged = !0, this.deps.drain(), this.logWindow(ss, "so far, tab hidden"))
+        const xx = this.window;
+        null === xx || xx.hiddenLogged || (xx.hiddenLogged = !0, this.deps.drain(), this.logWindow(xx, "so far, tab hidden"))
       }
-      open(ss, Qs, fs) {
-        this.lastOpenedJoinMs = ss;
-        const Ts = {
-          joinMs: ss,
-          lateStart: fs,
+      open(xx, Hx, Ox) {
+        this.lastOpenedJoinMs = xx;
+        const rx = {
+          joinMs: xx,
+          lateStart: Ox,
           firstView: null,
           frames: 0,
           durationMs: 0,
@@ -153,126 +153,126 @@ export const modules = {
           scriptMs: 0,
           keys: new Map,
           otherMs: 0,
-          timer: setTimeout(this.timedOut, Math.max(0, ss + as - Qs)),
+          timer: setTimeout(this.timedOut, Math.max(0, xx + ix - Hx)),
           hiddenLogged: !1,
           endedAtMs: null,
           untilMs: 1 / 0,
           lateFrames: 0
         };
-        return this.window = Ts, Ts
+        return this.window = rx, rx
       }
-      setFirstView(ss, Qs, fs) {
-        ss.firstView = Qs, clearTimeout(ss.timer);
-        const Ts = Math.min(Qs.atMs + 2e4, ss.joinMs + as);
-        ss.timer = setTimeout(this.timedOut, Math.max(0, Ts - fs))
+      setFirstView(xx, Hx, Ox) {
+        xx.firstView = Hx, clearTimeout(xx.timer);
+        const rx = Math.min(Hx.atMs + 2e4, xx.joinMs + ix);
+        xx.timer = setTimeout(this.timedOut, Math.max(0, rx - Ox))
       }
-      addToWindow(ss, Qs) {
-        ss.frames++, ss.durationMs += Qs.duration, ss.blockingMs += Qs.blockingDuration, ss.scriptMs += (0, vs.m)(Qs);
-        for (const fs of Qs.scripts) {
-          const Qs = es(fs),
-            Ts = ss.keys.get(Qs);
-          void 0 !== Ts ? (Ts.ms += fs.duration, Ts.count++) : ss.keys.size < 64 ? ss.keys.set(Qs, {
-            ms: fs.duration,
+      addToWindow(xx, Hx) {
+        xx.frames++, xx.durationMs += Hx.duration, xx.blockingMs += Hx.blockingDuration, xx.scriptMs += (0, Sx.q)(Hx);
+        for (const Ox of Hx.scripts) {
+          const Hx = fx(Ox),
+            rx = xx.keys.get(Hx);
+          void 0 !== rx ? (rx.ms += Ox.duration, rx.count++) : xx.keys.size < 64 ? xx.keys.set(Hx, {
+            ms: Ox.duration,
             count: 1,
-            names: ys(fs)
-          }) : ss.otherMs += fs.duration
+            names: Ax(Ox)
+          }) : xx.otherMs += Ox.duration
         }
       }
       close() {
         this.deps.drain();
-        const ss = this.window;
-        null !== ss && (this.window = null, clearTimeout(ss.timer), this.logWindow(ss, null), this.loggedWindow = ss)
+        const xx = this.window;
+        null !== xx && (this.window = null, clearTimeout(xx.timer), this.logWindow(xx, null), this.loggedWindow = xx)
       }
-      logLateFrame(ss, Qs) {
-        this.deps.log(`join late frame (window from ${Math.round(ss.joinMs)} ms): ${Math.round(Qs.duration)} ms at ${Math.round(Qs.startTime)} ms, blocking ${Math.round(Qs.blockingDuration)}, script ${Math.round((0,vs.m)(Qs))}`);
-        const fs = [...Qs.scripts].sort(((ss, Qs) => Qs.duration - ss.duration))[0];
-        void 0 !== fs && this.deps.log(`join late s1 ${Math.round(fs.duration)} ms ${ys(fs)}`)
+      logLateFrame(xx, Hx) {
+        this.deps.log(`join late frame (window from ${Math.round(xx.joinMs)} ms): ${Math.round(Hx.duration)} ms at ${Math.round(Hx.startTime)} ms, blocking ${Math.round(Hx.blockingDuration)}, script ${Math.round((0,Sx.q)(Hx))}`);
+        const Ox = [...Hx.scripts].sort(((xx, Hx) => Hx.duration - xx.duration))[0];
+        void 0 !== Ox && this.deps.log(`join late s1 ${Math.round(Ox.duration)} ms ${Ax(Ox)}`)
       }
-      logWindow(ss, Qs) {
-        var fs;
-        const Ts = null !== (fs = ss.endedAtMs) && void 0 !== fs ? fs : performance.now(),
-          ws = [null === ss.firstView ? "no first view yet" : `first view +${((ss.firstView.atMs-ss.joinMs)/1e3).toFixed(1)} s (${ss.firstView.anchor})`, `window ${((Ts-ss.joinMs)/1e3).toFixed(1)} s`, `${ss.frames} frames ${Math.round(ss.durationMs)} ms, blocking ${Math.round(ss.blockingMs)}, script ${Math.round(ss.scriptMs)}`, `keys ${ss.keys.size} (other ${Math.round(ss.otherMs)} ms)`];
-        null !== Qs && ws.push(Qs), this.deps.log(`join loafs${ss.lateStart?" (late start)":""}: ${ws.join(", ")}`);
-        [...ss.keys.values()].sort(((ss, Qs) => Qs.ms - ss.ms)).slice(0, 5).forEach(((ss, Qs) => {
-          this.deps.log(`join s${Qs+1} ${Math.round(ss.ms)} ms x${ss.count} ${ss.names}`)
+      logWindow(xx, Hx) {
+        var Ox;
+        const rx = null !== (Ox = xx.endedAtMs) && void 0 !== Ox ? Ox : performance.now(),
+          Kx = [null === xx.firstView ? "no first view yet" : `first view +${((xx.firstView.atMs-xx.joinMs)/1e3).toFixed(1)} s (${xx.firstView.anchor})`, `window ${((rx-xx.joinMs)/1e3).toFixed(1)} s`, `${xx.frames} frames ${Math.round(xx.durationMs)} ms, blocking ${Math.round(xx.blockingMs)}, script ${Math.round(xx.scriptMs)}`, `keys ${xx.keys.size} (other ${Math.round(xx.otherMs)} ms)`];
+        null !== Hx && Kx.push(Hx), this.deps.log(`join loafs${xx.lateStart?" (late start)":""}: ${Kx.join(", ")}`);
+        [...xx.keys.values()].sort(((xx, Hx) => Hx.ms - xx.ms)).slice(0, 5).forEach(((xx, Hx) => {
+          this.deps.log(`join s${Hx+1} ${Math.round(xx.ms)} ms x${xx.count} ${xx.names}`)
         }))
       }
-      logLongFrame(ss) {
-        const Qs = ss.startTime + ss.duration,
-          fs = ss.renderStart > 0 ? Qs - ss.renderStart : 0,
-          Ts = ss.styleAndLayoutStart > 0 ? Qs - ss.styleAndLayoutStart : 0;
-        this.deps.log(`loaf ${Math.round(ss.duration)} ms at ${Math.round(ss.startTime)} ms: blocking ${Math.round(ss.blockingDuration)}, script ${Math.round((0,vs.m)(ss))}, render ${Math.round(fs)}, style/layout ${Math.round(Ts)}, ${ss.scripts.length} scripts, menus ${this.deps.openMenus()}`);
-        [...ss.scripts].sort(((ss, Qs) => Qs.duration - ss.duration)).slice(0, 3).forEach(((ss, Qs) => {
-          this.deps.log(`loaf s${Qs+1} ${Math.round(ss.duration)} ms forced ${Math.round(ss.forcedStyleAndLayoutDuration)} ${ys(ss)}`)
+      logLongFrame(xx) {
+        const Hx = xx.startTime + xx.duration,
+          Ox = xx.renderStart > 0 ? Hx - xx.renderStart : 0,
+          rx = xx.styleAndLayoutStart > 0 ? Hx - xx.styleAndLayoutStart : 0;
+        this.deps.log(`loaf ${Math.round(xx.duration)} ms at ${Math.round(xx.startTime)} ms: blocking ${Math.round(xx.blockingDuration)}, script ${Math.round((0,Sx.q)(xx))}, render ${Math.round(Ox)}, style/layout ${Math.round(rx)}, ${xx.scripts.length} scripts, menus ${this.deps.openMenus()}`);
+        [...xx.scripts].sort(((xx, Hx) => Hx.duration - xx.duration)).slice(0, 3).forEach(((xx, Hx) => {
+          this.deps.log(`loaf s${Hx+1} ${Math.round(xx.duration)} ms forced ${Math.round(xx.forcedStyleAndLayoutDuration)} ${Ax(xx)}`)
         }))
       }
     }
-    var cs = fs(1437);
-    class Gs {
+    var Px = Ox(1574);
+    class zx {
       constructor() {
-        this.kind = void 0, this.entries = new Float64Array(256), this.next = 0, this.size = 0, this.loafObserver = void 0, this.listener = null, this.onLongFrame = ss => {
-          var Qs;
-          const fs = ss;
-          this.add(fs.startTime, fs.duration, fs.blockingDuration, (0, vs.m)(fs)), null === (Qs = this.listener) || void 0 === Qs || Qs.call(this, fs)
-        }, this.onLongTask = ss => {
-          this.add(ss.startTime, ss.duration, 0, 0)
-        }, this.loafObserver = (0, cs.d)("long-animation-frame", this.onLongFrame), null !== this.loafObserver ? this.kind = "loaf" : this.kind = null !== (0, cs.d)("longtask", this.onLongTask) ? "longtask" : null
+        this.kind = void 0, this.entries = new Float64Array(256), this.next = 0, this.size = 0, this.loafObserver = void 0, this.listener = null, this.onLongFrame = xx => {
+          var Hx;
+          const Ox = xx;
+          this.add(Ox.startTime, Ox.duration, Ox.blockingDuration, (0, Sx.q)(Ox)), null === (Hx = this.listener) || void 0 === Hx || Hx.call(this, Ox)
+        }, this.onLongTask = xx => {
+          this.add(xx.startTime, xx.duration, 0, 0)
+        }, this.loafObserver = (0, Px.c)("long-animation-frame", this.onLongFrame), null !== this.loafObserver ? this.kind = "loaf" : this.kind = null !== (0, Px.c)("longtask", this.onLongTask) ? "longtask" : null
       }
-      listen(ss) {
-        this.listener = ss
+      listen(xx) {
+        this.listener = xx
       }
       drain() {
-        var ss;
-        null === (ss = this.loafObserver) || void 0 === ss || ss.takeRecords().forEach(this.onLongFrame)
+        var xx;
+        null === (xx = this.loafObserver) || void 0 === xx || xx.takeRecords().forEach(this.onLongFrame)
       }
-      add(ss, Qs, fs, Ts) {
-        this.entries.set([ss, Qs, fs, Ts], 4 * this.next), this.next = (this.next + 1) % 64, this.size = Math.min(this.size + 1, 64)
+      add(xx, Hx, Ox, rx) {
+        this.entries.set([xx, Hx, Ox, rx], 4 * this.next), this.next = (this.next + 1) % 64, this.size = Math.min(this.size + 1, 64)
       }
-      describe(ss, Qs) {
+      describe(xx, Hx) {
         if (null === this.kind) return "long tasks n/a";
-        let fs = 0,
-          Ts = 0,
-          ws = 0,
-          Ds = 0;
-        for (let ls = 0; ls < this.size; ls++) {
-          const Ks = 4 * ls,
-            Fs = this.entries[Ks] + this.entries[Ks + 1];
-          Fs > ss && Fs <= Qs + 2 && (fs++, Ts += this.entries[Ks + 1], ws += this.entries[Ks + 2], Ds += this.entries[Ks + 3])
+        let Ox = 0,
+          rx = 0,
+          Kx = 0,
+          hx = 0;
+        for (let Jx = 0; Jx < this.size; Jx++) {
+          const cx = 4 * Jx,
+            tx = this.entries[cx] + this.entries[cx + 1];
+          tx > xx && tx <= Hx + 2 && (Ox++, rx += this.entries[cx + 1], Kx += this.entries[cx + 2], hx += this.entries[cx + 3])
         }
-        const Ks = "loaf" === this.kind && fs > 0 ? ` (blocking ${ws.toFixed(0)}, script ${Ds.toFixed(0)})` : "";
-        return `${fs} ${this.kind} ${Ts.toFixed(0)} ms${Ks}`
+        const cx = "loaf" === this.kind && Ox > 0 ? ` (blocking ${Kx.toFixed(0)}, script ${hx.toFixed(0)})` : "";
+        return `${Ox} ${this.kind} ${rx.toFixed(0)} ms${cx}`
       }
     }
-    var Cs = fs(35571);
-    const ks = 1e4;
+    var Wx = Ox(35819);
+    const Yx = 1e4;
 
-    function hs(ss) {
-      return Math.round(ss).toString()
+    function Fx(xx) {
+      return Math.round(xx).toString()
     }
 
-    function Zs(ss, Qs) {
-      return ss < 0 ? "not yet" : ss < Qs ? "before the join" : `+${((ss-Qs)/1e3).toFixed(1)} s`
+    function ux(xx, Hx) {
+      return xx < 0 ? "not yet" : xx < Hx ? "before the join" : `+${((xx-Hx)/1e3).toFixed(1)} s`
     }
-    let Ls = !1,
-      ds = null;
+    let dx = !1,
+      Gx = null;
 
-    function ts(ss, Qs, fs) {
-      (0, Fs.j)("frame", function(ss, Qs, fs, Ts, ws) {
-        const Ds = fs.textureMs - Qs.textureMs,
-          Ks = fs.rasterMs - Qs.rasterMs,
-          ls = fs.encodeMs - Qs.encodeMs,
-          Fs = fs.modelMs - Qs.modelMs,
-          vs = fs.pageDraws - Qs.pageDraws,
-          Us = fs.modelPageDraws - Qs.modelPageDraws;
-        return `icons ${ss} (${Zs(ws,Ts)}): page ${vs+Us} drawn (models ${Us}), ${hs(Ds+Ks+ls+Fs)} ms main thread (textures ${hs(Ds)}, raster ${hs(Ks)}, encode ${hs(ls)}, models ${hs(Fs)}), longest piece ${hs(fs.maxMs)} ms; worker ${fs.workerDraws-Qs.workerDraws} drawn, asked ${Zs(fs.workerAskedMs,Ts)}, started ${Zs(fs.workerStartedMs,Ts)}`
-      }(ss, Qs, (0, Cs.e)(), fs, performance.now()))
+    function bx(xx, Hx, Ox) {
+      (0, tx.j)("frame", function(xx, Hx, Ox, rx, Kx) {
+        const hx = Ox.textureMs - Hx.textureMs,
+          cx = Ox.rasterMs - Hx.rasterMs,
+          Jx = Ox.encodeMs - Hx.encodeMs,
+          tx = Ox.modelMs - Hx.modelMs,
+          Sx = Ox.pageDraws - Hx.pageDraws,
+          Dx = Ox.modelPageDraws - Hx.modelPageDraws;
+        return `icons ${xx} (${ux(Kx,rx)}): page ${Sx+Dx} drawn (models ${Dx}), ${Fx(hx+cx+Jx+tx)} ms main thread (textures ${Fx(hx)}, raster ${Fx(cx)}, encode ${Fx(Jx)}, models ${Fx(tx)}), longest piece ${Fx(Ox.maxMs)} ms; worker ${Ox.workerDraws-Hx.workerDraws} drawn, asked ${ux(Ox.workerAskedMs,rx)}, started ${ux(Ox.workerStartedMs,rx)}`
+      }(xx, Hx, (0, Wx.d)(), Ox, performance.now()))
     }
-    var rs = fs(35575);
+    var Mx = Ox(35826);
 
-    function us(ss, Qs) {
-      return Qs < 0 || ss < Qs ? ss : ss - Qs
+    function Qx(xx, Hx) {
+      return Hx < 0 || xx < Hx ? xx : xx - Hx
     }
-    class Is {
+    class mx {
       constructor() {
         this.source = null, this.now = {
           chunksReceived: -1,
@@ -292,15 +292,15 @@ export const modules = {
           jobsInFlight: -1,
           workersLive: -1,
           workersRetired: -1
-        }, this.lastMs = 0, this.hidden = new rs.d, this.hiddenBefore = {
+        }, this.lastMs = 0, this.hidden = new Mx.e, this.hiddenBefore = {
           changes: 0,
           hiddenMs: 0
         }
       }
-      setSource(ss) {
-        this.source = ss
+      setSource(xx) {
+        this.source = xx
       }
-      start(ss) {
+      start(xx) {
         this.before = {
           chunksReceived: -1,
           chunksCancelled: -1,
@@ -310,147 +310,147 @@ export const modules = {
           jobsInFlight: -1,
           workersLive: -1,
           workersRetired: -1
-        }, this.lastMs = ss
+        }, this.lastMs = xx
       }
-      take(ss) {
-        var Qs;
-        const fs = [];
-        if (!0 === (null === (Qs = this.source) || void 0 === Qs ? void 0 : Qs.call(this, this.now)) && (Ts = this.now, ws = this.before, Ts.chunksReceived !== ws.chunksReceived || Ts.chunksCancelled !== ws.chunksCancelled || Ts.chunksStored !== ws.chunksStored || Ts.jobsSent !== ws.jobsSent || Ts.jobsDone !== ws.jobsDone || Ts.jobsInFlight !== ws.jobsInFlight || Ts.workersLive !== ws.workersLive || Ts.workersRetired !== ws.workersRetired)) {
-          fs.push(function(ss, Qs) {
-            const fs = [`chunks +${us(ss.chunksReceived,Qs.chunksReceived)} got`, `+${us(ss.chunksCancelled,Qs.chunksCancelled)} cancelled`];
-            ss.chunksStored >= 0 && fs.push(`${ss.chunksStored} stored`);
-            const Ts = `jobs +${us(ss.jobsSent,Qs.jobsSent)} sent, +${us(ss.jobsDone,Qs.jobsDone)} done, ${ss.jobsInFlight} in flight`;
-            return `${fs.join(", ")}; ${Ts}; workers ${ss.workersLive} live, ${ss.workersRetired} retired`
+      take(xx) {
+        var Hx;
+        const Ox = [];
+        if (!0 === (null === (Hx = this.source) || void 0 === Hx ? void 0 : Hx.call(this, this.now)) && (rx = this.now, Kx = this.before, rx.chunksReceived !== Kx.chunksReceived || rx.chunksCancelled !== Kx.chunksCancelled || rx.chunksStored !== Kx.chunksStored || rx.jobsSent !== Kx.jobsSent || rx.jobsDone !== Kx.jobsDone || rx.jobsInFlight !== Kx.jobsInFlight || rx.workersLive !== Kx.workersLive || rx.workersRetired !== Kx.workersRetired)) {
+          Ox.push(function(xx, Hx) {
+            const Ox = [`chunks +${Qx(xx.chunksReceived,Hx.chunksReceived)} got`, `+${Qx(xx.chunksCancelled,Hx.chunksCancelled)} cancelled`];
+            xx.chunksStored >= 0 && Ox.push(`${xx.chunksStored} stored`);
+            const rx = `jobs +${Qx(xx.jobsSent,Hx.jobsSent)} sent, +${Qx(xx.jobsDone,Hx.jobsDone)} done, ${xx.jobsInFlight} in flight`;
+            return `${Ox.join(", ")}; ${rx}; workers ${xx.workersLive} live, ${xx.workersRetired} retired`
           }(this.now, this.before));
-          const ss = this.before;
-          this.before = this.now, this.now = ss
+          const xx = this.before;
+          this.before = this.now, this.now = xx
         }
-        var Ts, ws;
-        const Ds = this.hidden.totals(ss),
-          Ks = Ds.changes - this.hiddenBefore.changes,
-          ls = Ds.hiddenMs - this.hiddenBefore.hiddenMs;
-        if ((Ks > 0 || ls > 0) && (fs.push((0, rs.e)({
-            changes: Ks,
-            hiddenMs: ls
-          })), this.hiddenBefore = Ds), 0 === fs.length) return null;
-        const Fs = `load ${Math.round((ss-this.lastMs)/1e3)}s: ${fs.join("; ")}`;
-        return this.lastMs = ss, Fs
+        var rx, Kx;
+        const hx = this.hidden.totals(xx),
+          cx = hx.changes - this.hiddenBefore.changes,
+          Jx = hx.hiddenMs - this.hiddenBefore.hiddenMs;
+        if ((cx > 0 || Jx > 0) && (Ox.push((0, Mx.h)({
+            changes: cx,
+            hiddenMs: Jx
+          })), this.hiddenBefore = hx), 0 === Ox.length) return null;
+        const tx = `load ${Math.round((xx-this.lastMs)/1e3)}s: ${Ox.join("; ")}`;
+        return this.lastMs = xx, tx
       }
     }
-    class ps {
+    class sx {
       constructor() {
         this.count = 0, this.paced = 0, this.skipped = 0, this.run = 0, this.longest = 0, this.longestMs = 0, this.longestAhead = -1
       }
       drawn() {
         this.run = 0
       }
-      add(ss, Qs, fs) {
-        this.count++, "paced" === ss ? this.paced++ : "skipped" === ss && this.skipped++, this.run++, this.run > this.longest && (this.longest = this.run, this.longestMs = Qs, this.longestAhead = fs)
+      add(xx, Hx, Ox) {
+        this.count++, "paced" === xx ? this.paced++ : "skipped" === xx && this.skipped++, this.run++, this.run > this.longest && (this.longest = this.run, this.longestMs = Hx, this.longestAhead = Ox)
       }
       describe() {
         if (0 === this.count) return "0 undrawn";
-        const ss = this.count - this.paced - this.skipped;
-        return `${this.count} undrawn: ${this.paced} paced, ${this.skipped} skipped, ${ss} other, longest ${this.longest} in ${(0,Ds.d)(this.longestMs)} ms at ${this.longestAhead} ahead`
+        const xx = this.count - this.paced - this.skipped;
+        return `${this.count} undrawn: ${this.paced} paced, ${this.skipped} skipped, ${xx} other, longest ${this.longest} in ${(0,hx.e)(this.longestMs)} ms at ${this.longestAhead} ahead`
       }
       reset() {
         this.count = 0, this.paced = 0, this.skipped = 0, this.longest = 0, this.longestMs = 0, this.longestAhead = -1
       }
     }
-    const xs = 2e4,
-      qs = 5e3,
-      ms = 6e4,
-      is = 250,
-      Vs = 10,
-      Es = 6e4,
-      zs = 8192;
+    const nx = 2e4,
+      lx = 5e3,
+      ex = 6e4,
+      px = 250,
+      Ex = 10,
+      Rx = 6e4,
+      Ux = 8192;
 
-    function Ys(ss) {
-      return ss.mainMs = 0, ss.renderMs = 0, ss.ticks = 0, ss.tickMs = 0, ss.rafs = 0, ss.pendingBefore = -1, ss.pendingMax = -1, ss.pendingAfter = -1, ss
+    function qx(xx) {
+      return xx.mainMs = 0, xx.renderMs = 0, xx.ticks = 0, xx.tickMs = 0, xx.rafs = 0, xx.pendingBefore = -1, xx.pendingMax = -1, xx.pendingAfter = -1, xx
     }
 
-    function gs() {
-      return Ys({})
+    function Lx() {
+      return qx({})
     }
-    class bs {
+    class Vx {
       constructor() {
-        this.intervals = new Float64Array(zs), this.totals = gs(), this.frames = 0, this.slow = 0, this.maxMs = 0, this.undrawn = new ps, this.shown = 0, this.dropped = 0
+        this.intervals = new Float64Array(Ux), this.totals = Lx(), this.frames = 0, this.slow = 0, this.maxMs = 0, this.undrawn = new sx, this.shown = 0, this.dropped = 0
       }
       reset() {
-        Ys(this.totals), this.frames = 0, this.slow = 0, this.maxMs = 0, this.undrawn.reset(), this.shown = 0, this.dropped = 0
+        qx(this.totals), this.frames = 0, this.slow = 0, this.maxMs = 0, this.undrawn.reset(), this.shown = 0, this.dropped = 0
       }
     }
 
-    function Ws() {
-      const ss = ls.d.get("openEverythingMenuName");
-      return [null === ss ? null : Ks.p[ss].toLowerCase(), ls.d.get("openInGameMenuName")].filter((ss => null !== ss)).join("+") || "none"
+    function wx() {
+      const xx = Jx.b.get("openEverythingMenuName");
+      return [null === xx ? null : cx.m[xx].toLowerCase(), Jx.b.get("openInGameMenuName")].filter((xx => null !== xx)).join("+") || "none"
     }
-    class Xs {
+    class Bx {
       constructor() {
-        this.longTasks = new Gs, this.loafScripts = function(ss, Qs) {
-          const fs = new Ns({
-            openMenus: Qs,
-            log: ss => {
-              (0, Fs.j)("frame", ss)
+        this.longTasks = new zx, this.loafScripts = function(xx, Hx) {
+          const Ox = new ax({
+            openMenus: Hx,
+            log: xx => {
+              (0, tx.j)("frame", xx)
             },
             drain: () => {
-              ss.drain()
+              xx.drain()
             }
           });
-          return "loaf" !== ss.kind || (ss.listen((ss => {
-            fs.onEntry(ss)
-          })), Us.k.subscribe("gameJoined", (() => {
-            fs.joined(performance.now())
-          })), Us.k.subscribe("gamePlayable", (() => {
-            fs.playable(performance.now())
-          })), (0, Fs.w)((() => {
-            fs.hide()
-          })), fs.lateStart(performance.now())), fs
-        }(this.longTasks, Ws), this.summary = new bs, this.current = gs(), this.lastDrawnStartMs = -1, this.lastPending = -1, this.ahead = -1, this.tokens = Vs, this.lastRefillMs = performance.now(), this.waiting = [], this.outlierTimer = null, this.flushTimer = null, this.startedMs = 0, this.lastFlushMs = 0, this.loadLine = new Is, this.inGameSinceFlush = !1, this.visibilityChanged = () => {
+          return "loaf" !== xx.kind || (xx.listen((xx => {
+            Ox.onEntry(xx)
+          })), Dx.j.subscribe("gameJoined", (() => {
+            Ox.joined(performance.now())
+          })), Dx.j.subscribe("gamePlayable", (() => {
+            Ox.playable(performance.now())
+          })), (0, tx.y)((() => {
+            Ox.hide()
+          })), Ox.lateStart(performance.now())), Ox
+        }(this.longTasks, wx), this.summary = new Vx, this.current = Lx(), this.lastDrawnStartMs = -1, this.lastPending = -1, this.ahead = -1, this.tokens = Ex, this.lastRefillMs = performance.now(), this.waiting = [], this.outlierTimer = null, this.flushTimer = null, this.startedMs = 0, this.lastFlushMs = 0, this.loadLine = new mx, this.inGameSinceFlush = !1, this.visibilityChanged = () => {
           this.restart(), this.loadLine.hidden.changed(performance.now())
         }, this.restart = () => {
           this.lastDrawnStartMs = -1
         }, this.animationFrame = () => {
           this.current.rafs++
-        }, this.wasmFrame = (ss, Qs, fs, ws, Ds, Ks) => {
-          this.ahead = ss.headerWord(Ts.N.Pacing) & Ts.hb.AheadMask, this.frame(Qs, fs, ws, Ds, ss.headerWord(Ts.N.RenderUs) / 1e3, ss.headerWord(Ts.N.TicksRun), Ks, ss.headerWord(Ts.N.RenderPending))
-        }, this.wasmPeekPaced = ss => {
-          const Qs = performance.now();
-          this.frame(Qs, Qs, "paced", ss, 0, 0, 0, this.lastPending)
-        }, this.jsFrame = (ss, Qs, fs) => {
-          this.frame(ss, Qs, "drawn", fs, Qs - ss, 0, 0, -1)
-        }, this.jsTick = ss => {
-          this.current.mainMs += ss, this.current.ticks++, this.current.tickMs += ss
+        }, this.wasmFrame = (xx, Hx, Ox, Kx, hx, cx) => {
+          this.ahead = xx.headerWord(rx.F.Pacing) & rx.W.AheadMask, this.frame(Hx, Ox, Kx, hx, xx.headerWord(rx.F.RenderUs) / 1e3, xx.headerWord(rx.F.TicksRun), cx, xx.headerWord(rx.F.RenderPending))
+        }, this.wasmPeekPaced = xx => {
+          const Hx = performance.now();
+          this.frame(Hx, Hx, "paced", xx, 0, 0, 0, this.lastPending)
+        }, this.jsFrame = (xx, Hx, Ox) => {
+          this.frame(xx, Hx, "drawn", Ox, Hx - xx, 0, 0, -1)
+        }, this.jsTick = xx => {
+          this.current.mainMs += xx, this.current.ticks++, this.current.tickMs += xx
         }, this.logOutliers = () => {
           this.outlierTimer = null;
-          const ss = performance.now();
-          let Qs = 0;
-          for (const fs of this.waiting) {
-            if (fs.dueMs > ss) {
-              this.waiting[Qs++] = fs;
+          const xx = performance.now();
+          let Hx = 0;
+          for (const Ox of this.waiting) {
+            if (Ox.dueMs > xx) {
+              this.waiting[Hx++] = Ox;
               continue
             }
-            const Ts = [`long frame ${(0,Ds.d)(fs.intervalMs)} ms ending at ${(0,Ds.d)(fs.endMs)} ms: main ${(0,Ds.d)(fs.mainMs)} (render ${(0,Ds.d)(fs.renderMs)}, ${fs.ticks} ticks ${(0,Ds.d)(fs.tickMs)}), outside ${(0,Ds.d)(fs.intervalMs-fs.mainMs)}`, `${fs.rafs} rafs`];
-            fs.pendingBefore >= 0 && Ts.push(`pending ${fs.pendingBefore} -> ${fs.pendingAfter} (max ${fs.pendingMax})`), Ts.push(this.longTasks.describe(fs.endMs - fs.intervalMs, fs.endMs)), (0, Fs.j)("frame", Ts.join("; "))
+            const rx = [`long frame ${(0,hx.e)(Ox.intervalMs)} ms ending at ${(0,hx.e)(Ox.endMs)} ms: main ${(0,hx.e)(Ox.mainMs)} (render ${(0,hx.e)(Ox.renderMs)}, ${Ox.ticks} ticks ${(0,hx.e)(Ox.tickMs)}), outside ${(0,hx.e)(Ox.intervalMs-Ox.mainMs)}`, `${Ox.rafs} rafs`];
+            Ox.pendingBefore >= 0 && rx.push(`pending ${Ox.pendingBefore} -> ${Ox.pendingAfter} (max ${Ox.pendingMax})`), rx.push(this.longTasks.describe(Ox.endMs - Ox.intervalMs, Ox.endMs)), (0, tx.j)("frame", rx.join("; "))
           }
-          this.waiting.length = Qs, Qs > 0 && (this.outlierTimer = setTimeout(this.logOutliers, this.waiting[0].dueMs - ss))
+          this.waiting.length = Hx, Hx > 0 && (this.outlierTimer = setTimeout(this.logOutliers, this.waiting[0].dueMs - xx))
         }, this.flush = () => {
           this.flushTimer = null;
-          const ss = performance.now(),
-            Qs = Math.round((ss - this.lastFlushMs) / 1e3);
-          this.lastFlushMs = ss, this.scheduleFlush();
-          if (this.logSummary(Qs) || this.inGameSinceFlush) {
-            const Qs = this.loadLine.take(ss);
-            null !== Qs && (0, Fs.j)("frame", Qs)
+          const xx = performance.now(),
+            Hx = Math.round((xx - this.lastFlushMs) / 1e3);
+          this.lastFlushMs = xx, this.scheduleFlush();
+          if (this.logSummary(Hx) || this.inGameSinceFlush) {
+            const Hx = this.loadLine.take(xx);
+            null !== Hx && (0, tx.j)("frame", Hx)
           }
           this.inGameSinceFlush = !1, this.summary.reset()
         }, document.addEventListener("visibilitychange", this.visibilityChanged)
       }
-      start(ss, Qs) {
-        var fs;
-        this.restart(), this.startedMs = performance.now(), this.lastFlushMs = this.startedMs, this.loadLine.start(this.startedMs), this.scheduleFlush(), (0, Fs.j)("frame", `start: ${ss} client, ${Qs}, dpr ${window.devicePixelRatio}, long tasks ${null!==(fs=this.longTasks.kind)&&void 0!==fs?fs:"n/a"}; a summary each ${xs/1e3} s in game (${qs/1e3} s for the first ${ms/1e3} s), outliers over ${is} ms`)
+      start(xx, Hx) {
+        var Ox;
+        this.restart(), this.startedMs = performance.now(), this.lastFlushMs = this.startedMs, this.loadLine.start(this.startedMs), this.scheduleFlush(), (0, tx.j)("frame", `start: ${xx} client, ${Hx}, dpr ${window.devicePixelRatio}, long tasks ${null!==(Ox=this.longTasks.kind)&&void 0!==Ox?Ox:"n/a"}; a summary each ${nx/1e3} s in game (${lx/1e3} s for the first ${ex/1e3} s), outliers over ${px} ms`)
       }
-      setLoadCounts(ss) {
-        this.loadLine.setSource(ss)
+      setLoadCounts(xx) {
+        this.loadLine.setSource(xx)
       }
       joined() {
         this.startedMs = performance.now(), this.scheduleFlush()
@@ -460,88 +460,88 @@ export const modules = {
       }
       scheduleFlush() {
         null !== this.flushTimer && clearTimeout(this.flushTimer);
-        const ss = performance.now() - this.startedMs < ms;
-        this.flushTimer = setTimeout(this.flush, ss ? qs : xs)
+        const xx = performance.now() - this.startedMs < ex;
+        this.flushTimer = setTimeout(this.flush, xx ? lx : nx)
       }
-      frame(ss, Qs, fs, Ts, Ds, Ks, ls, Fs) {
-        if (!Ts) return this.restart(), void(this.lastPending = Fs);
-        const vs = this.current;
-        (0, ws.b)(fs) ? (this.lastDrawnStartMs >= 0 && (vs.pendingAfter = this.lastPending, this.closeInterval(ss - this.lastDrawnStartMs, ss)), this.lastDrawnStartMs = ss, Ys(vs).pendingBefore = this.lastPending, this.summary.undrawn.drawn()) : this.lastDrawnStartMs >= 0 && this.summary.undrawn.add(fs, Qs - this.lastDrawnStartMs, this.ahead), vs.mainMs += Qs - ss, vs.renderMs += Ds, vs.ticks += Ks, vs.tickMs += ls, vs.pendingMax = Math.max(vs.pendingMax, Fs), this.lastPending = Fs, this.summary.totals.pendingMax = Math.max(this.summary.totals.pendingMax, Fs)
+      frame(xx, Hx, Ox, rx, hx, cx, Jx, tx) {
+        if (!rx) return this.restart(), void(this.lastPending = tx);
+        const Sx = this.current;
+        (0, Kx.c)(Ox) ? (this.lastDrawnStartMs >= 0 && (Sx.pendingAfter = this.lastPending, this.closeInterval(xx - this.lastDrawnStartMs, xx)), this.lastDrawnStartMs = xx, qx(Sx).pendingBefore = this.lastPending, this.summary.undrawn.drawn()) : this.lastDrawnStartMs >= 0 && this.summary.undrawn.add(Ox, Hx - this.lastDrawnStartMs, this.ahead), Sx.mainMs += Hx - xx, Sx.renderMs += hx, Sx.ticks += cx, Sx.tickMs += Jx, Sx.pendingMax = Math.max(Sx.pendingMax, tx), this.lastPending = tx, this.summary.totals.pendingMax = Math.max(this.summary.totals.pendingMax, tx)
       }
-      closeInterval(ss, Qs) {
-        const fs = this.summary,
-          Ts = this.current;
-        fs.frames < zs && (fs.intervals[fs.frames] = ss), fs.frames++, fs.maxMs = Math.max(fs.maxMs, ss);
-        const ws = fs.totals;
-        ws.mainMs += Ts.mainMs, ws.renderMs += Ts.renderMs, ws.ticks += Ts.ticks, ws.tickMs += Ts.tickMs, ws.rafs += Ts.rafs, ss > 50 && fs.slow++, ss > is && this.outlier(ss, Qs)
+      closeInterval(xx, Hx) {
+        const Ox = this.summary,
+          rx = this.current;
+        Ox.frames < Ux && (Ox.intervals[Ox.frames] = xx), Ox.frames++, Ox.maxMs = Math.max(Ox.maxMs, xx);
+        const Kx = Ox.totals;
+        Kx.mainMs += rx.mainMs, Kx.renderMs += rx.renderMs, Kx.ticks += rx.ticks, Kx.tickMs += rx.tickMs, Kx.rafs += rx.rafs, xx > 50 && Ox.slow++, xx > px && this.outlier(xx, Hx)
       }
-      outlier(ss, Qs) {
-        const fs = Math.floor((Qs - this.lastRefillMs) / Es);
-        fs > 0 && (this.tokens = Math.min(Vs, this.tokens + fs), this.lastRefillMs += fs * Es), 0 !== this.tokens ? (this.tokens--, this.summary.shown++, this.waiting.push({
+      outlier(xx, Hx) {
+        const Ox = Math.floor((Hx - this.lastRefillMs) / Rx);
+        Ox > 0 && (this.tokens = Math.min(Ex, this.tokens + Ox), this.lastRefillMs += Ox * Rx), 0 !== this.tokens ? (this.tokens--, this.summary.shown++, this.waiting.push({
           ...this.current,
-          endMs: Qs,
-          intervalMs: ss,
+          endMs: Hx,
+          intervalMs: xx,
           dueMs: performance.now() + 1e3
         }), this.outlierTimer ??= setTimeout(this.logOutliers, 1e3)) : this.summary.dropped++
       }
-      logSummary(ss) {
-        const Qs = this.summary,
-          fs = Qs.totals;
-        if (0 === Qs.frames) return Qs.undrawn.count > 0 && (0, Fs.j)("frame", `${ss}s: no frames drawn, ${Qs.undrawn.describe()}; pending max ${fs.pendingMax}`), Qs.undrawn.count > 0;
-        const Ts = Qs.intervals.subarray(0, Math.min(Qs.frames, zs)).sort(),
-          ws = [`${Qs.frames} frames, median ${(0,Ds.d)((0,Ds.h)(Ts,.5))} p95 ${(0,Ds.d)((0,Ds.h)(Ts,.95))} max ${(0,Ds.d)(Qs.maxMs)} ms, ${Qs.slow} over 50, ${Qs.shown+Qs.dropped} over ${is}`, `${fs.rafs} rafs, ${Qs.undrawn.describe()}`, `main ${(0,Ds.d)(fs.mainMs)} ms (render ${(0,Ds.d)(fs.renderMs)}, ${fs.ticks} ticks ${(0,Ds.d)(fs.tickMs)})`];
-        return fs.pendingMax >= 0 && ws.push(`pending max ${fs.pendingMax}`), this.ahead >= 0 && ws.push(`${this.ahead} frames ahead`), ws.push(`outliers ${Qs.shown} logged, ${Qs.dropped} dropped`), this.loafScripts.dropped > 0 && ws.push(`loaf lines dropped ${this.loafScripts.dropped}`), (0, Fs.j)("frame", `${ss}s: ${ws.join("; ")}`), !0
+      logSummary(xx) {
+        const Hx = this.summary,
+          Ox = Hx.totals;
+        if (0 === Hx.frames) return Hx.undrawn.count > 0 && (0, tx.j)("frame", `${xx}s: no frames drawn, ${Hx.undrawn.describe()}; pending max ${Ox.pendingMax}`), Hx.undrawn.count > 0;
+        const rx = Hx.intervals.subarray(0, Math.min(Hx.frames, Ux)).sort(),
+          Kx = [`${Hx.frames} frames, median ${(0,hx.e)((0,hx.h)(rx,.5))} p95 ${(0,hx.e)((0,hx.h)(rx,.95))} max ${(0,hx.e)(Hx.maxMs)} ms, ${Hx.slow} over 50, ${Hx.shown+Hx.dropped} over ${px}`, `${Ox.rafs} rafs, ${Hx.undrawn.describe()}`, `main ${(0,hx.e)(Ox.mainMs)} ms (render ${(0,hx.e)(Ox.renderMs)}, ${Ox.ticks} ticks ${(0,hx.e)(Ox.tickMs)})`];
+        return Ox.pendingMax >= 0 && Kx.push(`pending max ${Ox.pendingMax}`), this.ahead >= 0 && Kx.push(`${this.ahead} frames ahead`), Kx.push(`outliers ${Hx.shown} logged, ${Hx.dropped} dropped`), this.loafScripts.dropped > 0 && Kx.push(`loaf lines dropped ${this.loafScripts.dropped}`), (0, tx.j)("frame", `${xx}s: ${Kx.join("; ")}`), !0
       }
     }
-    let Rs = null;
+    let Zx = null;
 
-    function Ps(ss, Qs) {
-      return Rs ??= new Xs, Ls || (Ls = !0, Us.k.subscribe("gameJoined", (() => {
-        null !== ds && (clearTimeout(ds), ds = null)
-      })), Us.k.subscribe("gamePlayable", (() => {
-        const ss = (0, Cs.h)();
-        null !== ss ? (ts("at playable", ss.atJoin, ss.joinedMs), ds = setTimeout((() => {
-          ds = null, ts(ks / 1e3 + " s after playable", ss.atJoin, ss.joinedMs)
-        }), ks)) : (0, Fs.j)("frame", "icons at playable: no join noted (blockIconTimings.ts loaded after the join)")
-      }))), Rs.start(ss, Qs), Rs
+    function gx(xx, Hx) {
+      return Zx ??= new Bx, dx || (dx = !0, Dx.j.subscribe("gameJoined", (() => {
+        null !== Gx && (clearTimeout(Gx), Gx = null)
+      })), Dx.j.subscribe("gamePlayable", (() => {
+        const xx = (0, Wx.h)();
+        null !== xx ? (bx("at playable", xx.atJoin, xx.joinedMs), Gx = setTimeout((() => {
+          Gx = null, bx(Yx / 1e3 + " s after playable", xx.atJoin, xx.joinedMs)
+        }), Yx)) : (0, tx.j)("frame", "icons at playable: no join noted (blockIconTimings.ts loaded after the join)")
+      }))), Zx.start(xx, Hx), Zx
     }
   },
-  35575: (ss, Qs, fs) => {
-    function Ts(ss) {
-      return `hidden ${ss.changes} changes, ${Math.round(ss.hiddenMs)} ms`
+  35826: (xx, Hx, Ox) => {
+    function rx(xx) {
+      return `hidden ${xx.changes} changes, ${Math.round(xx.hiddenMs)} ms`
     }
-    fs.d(Qs, {
-      d: () => ws,
-      e: () => Ts
+    Ox.d(Hx, {
+      e: () => Kx,
+      h: () => rx
     });
-    class ws {
+    class Kx {
       constructor() {
         this.changes = 0, this.hiddenMs = 0, this.hiddenSinceMs = document.hidden ? performance.now() : -1
       }
-      changed(ss) {
-        this.changes++, document.hidden ? this.hiddenSinceMs = ss : this.hiddenSinceMs >= 0 && (this.hiddenMs += ss - this.hiddenSinceMs, this.hiddenSinceMs = -1)
+      changed(xx) {
+        this.changes++, document.hidden ? this.hiddenSinceMs = xx : this.hiddenSinceMs >= 0 && (this.hiddenMs += xx - this.hiddenSinceMs, this.hiddenSinceMs = -1)
       }
-      totals(ss) {
+      totals(xx) {
         return {
           changes: this.changes,
-          hiddenMs: this.hiddenMs + (this.hiddenSinceMs >= 0 ? ss - this.hiddenSinceMs : 0)
+          hiddenMs: this.hiddenMs + (this.hiddenSinceMs >= 0 ? xx - this.hiddenSinceMs : 0)
         }
       }
     }
   },
-  35571: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => Os,
-      h: () => Bs,
-      j: () => Us,
-      k: () => Hs,
-      m: () => Fs,
-      o: () => vs,
-      r: () => ls
+  35819: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => Ix,
+      h: () => Xx,
+      k: () => Dx,
+      n: () => ox,
+      r: () => tx,
+      s: () => Sx,
+      t: () => Jx
     });
-    var Ts = fs(4071),
-      ws = fs(28);
-    const Ds = {
+    var rx = Ox(4160),
+      Kx = Ox(21);
+    const hx = {
       pageDraws: 0,
       modelPageDraws: 0,
       textureMs: 0,
@@ -554,62 +554,62 @@ export const modules = {
       workerStartedMs: -1
     };
 
-    function Ks() {
-      return (0, Ts.o)("frame")
+    function cx() {
+      return (0, rx.o)("frame")
     }
 
-    function ls(ss, Qs) {
-      if (!Ks()) return Qs();
-      const fs = performance.now();
+    function Jx(xx, Hx) {
+      if (!cx()) return Hx();
+      const Ox = performance.now();
       try {
-        return Qs()
+        return Hx()
       } finally {
-        const Qs = performance.now() - fs;
-        Ds[ss] += Qs, Ds.maxMs = Math.max(Ds.maxMs, Qs)
+        const Hx = performance.now() - Ox;
+        hx[xx] += Hx, hx.maxMs = Math.max(hx.maxMs, Hx)
       }
     }
 
-    function Fs(ss) {
-      Ks() && (ss ? Ds.modelPageDraws++ : Ds.pageDraws++)
+    function tx(xx) {
+      cx() && (xx ? hx.modelPageDraws++ : hx.pageDraws++)
     }
 
-    function vs() {
-      Ks() && Ds.workerDraws++
+    function Sx() {
+      cx() && hx.workerDraws++
     }
 
-    function Us() {
-      Ks() && Ds.workerAskedMs < 0 && (Ds.workerAskedMs = performance.now())
+    function Dx() {
+      cx() && hx.workerAskedMs < 0 && (hx.workerAskedMs = performance.now())
     }
 
-    function Hs() {
-      Ks() && Ds.workerStartedMs < 0 && (Ds.workerStartedMs = performance.now())
+    function ox() {
+      cx() && hx.workerStartedMs < 0 && (hx.workerStartedMs = performance.now())
     }
-    let as = null;
+    let ix = null;
 
-    function Bs() {
-      return as
+    function Xx() {
+      return ix
     }
 
-    function Os() {
+    function Ix() {
       return {
-        ...Ds
+        ...hx
       }
     }
-    ws.k.subscribe("gameJoined", (() => {
-      Ks() && (Ds.maxMs = 0, as = {
-        atJoin: Os(),
+    Kx.j.subscribe("gameJoined", (() => {
+      cx() && (hx.maxMs = 0, ix = {
+        atJoin: Ix(),
         joinedMs: performance.now()
       })
     }))
   },
-  35562: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => ws,
-      i: () => Ts
+  35817: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => Kx,
+      i: () => rx
     });
-    const Ts = "bloxd-wasm-joined",
-      ws = "bloxd-wasm-first-view"
+    const rx = "bloxd-wasm-joined",
+      Kx = "bloxd-wasm-first-view"
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

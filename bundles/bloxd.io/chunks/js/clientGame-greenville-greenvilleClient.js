@@ -1,75 +1,75 @@
 export const id = 20;
 export const ids = [20];
 export const modules = {
-  35709: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => Ds
+  35970: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => hx
     });
-    var Ts = fs(5587),
-      ws = fs(5591);
+    var rx = Ox(5638),
+      Kx = Ox(5646);
 
-    function Ds(ss) {
+    function hx(xx) {
       let {
-        children: Qs,
-        showing: fs,
-        globallyUniqueKey: Ds,
-        alwaysMountChildren: Ks = !1,
-        doGameplayStartStopOnShow: ls = !0,
-        keepsMovement: Fs = !1
-      } = ss;
-      return (0, ws.b)(!0, fs, Ds, Fs), (0, Ts.b)(ls, fs), fs || Ks ? Qs : null
+        children: Hx,
+        showing: Ox,
+        globallyUniqueKey: hx,
+        alwaysMountChildren: cx = !1,
+        doGameplayStartStopOnShow: Jx = !0,
+        keepsMovement: tx = !1
+      } = xx;
+      return (0, Kx.b)(!0, Ox, hx, tx), (0, rx.c)(Jx, Ox), Ox || cx ? Hx : null
     }
   },
-  38694: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => Ks,
-      f: () => ws,
-      i: () => Ds
+  39061: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => cx,
+      g: () => Kx,
+      k: () => hx
     });
-    var Ts = fs(53);
+    var rx = Ox(64);
 
-    function ws(ss) {
-      return ls(ss, Fs)
+    function Kx(xx) {
+      return Jx(xx, tx)
     }
 
-    function Ds(ss) {
-      return ls(ss, vs)
+    function hx(xx) {
+      return Jx(xx, Sx)
     }
 
-    function Ks(ss) {
-      return `${Math.floor(ss/60)}:${String(ss%60).padStart(2,"0")}`
+    function cx(xx) {
+      return `${Math.floor(xx/60)}:${String(xx%60).padStart(2,"0")}`
     }
 
-    function ls(ss, Qs) {
-      const [, fs] = (0, Ts.useState)(null);
-      return (0, Ts.useEffect)((() => {
-        if (0 === ss) return;
-        const Ts = window.setInterval((() => {
-          const Ts = Qs(ss);
-          fs((Qs => (null === Qs || void 0 === Qs ? void 0 : Qs.endsAt) === ss && Qs.value === Ts ? Qs : {
-            endsAt: ss,
-            value: Ts
+    function Jx(xx, Hx) {
+      const [, Ox] = (0, rx.useState)(null);
+      return (0, rx.useEffect)((() => {
+        if (0 === xx) return;
+        const rx = window.setInterval((() => {
+          const rx = Hx(xx);
+          Ox((Hx => (null === Hx || void 0 === Hx ? void 0 : Hx.endsAt) === xx && Hx.value === rx ? Hx : {
+            endsAt: xx,
+            value: rx
           }))
         }), 250);
         return () => {
-          window.clearInterval(Ts)
+          window.clearInterval(rx)
         }
-      }), [ss, Qs]), Qs(ss)
+      }), [xx, Hx]), Hx(xx)
     }
 
-    function Fs(ss) {
-      return (ss - performance.now()) / 1e3
+    function tx(xx) {
+      return (xx - performance.now()) / 1e3
     }
 
-    function vs(ss) {
-      return Math.max(0, Math.ceil(Fs(ss)))
+    function Sx(xx) {
+      return Math.max(0, Math.ceil(tx(xx)))
     }
   },
-  38734: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => ws
+  39096: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => Kx
     });
-    const Ts = [{
+    const rx = [{
       maxDist: 30,
       timeBetweenSoftChecks: 1e3,
       softUpdateDist: 2,
@@ -86,79 +86,79 @@ export const modules = {
       hardUpdateDist: 100
     }];
 
-    function ws(ss, Qs, fs) {
-      const ws = Math.abs(ss - Qs),
-        Ds = Date.now() - fs;
-      for (const Ks of Ts)
-        if (ss < Ks.maxDist) return ws >= Ks.hardUpdateDist || Ds > Ks.timeBetweenSoftChecks && ws >= Ks.softUpdateDist;
+    function Kx(xx, Hx, Ox) {
+      const Kx = Math.abs(xx - Hx),
+        hx = Date.now() - Ox;
+      for (const cx of rx)
+        if (xx < cx.maxDist) return Kx >= cx.hardUpdateDist || hx > cx.timeBetweenSoftChecks && Kx >= cx.softUpdateDist;
       return !1
     }
   },
-  40500: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => Ks,
-      f: () => ls
+  40827: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => cx,
+      e: () => Jx
     });
-    var Ts = fs(351),
-      ws = fs(35737),
-      Ds = fs(4740);
+    var rx = Ox(409),
+      Kx = Ox(35985),
+      hx = Ox(4787);
 
-    function Ks(ss) {
-      const Qs = (0, Ds.e)(ss);
-      return (0, Ts.lc)(ss, void 0 === Qs ? void 0 : (0, ws.displayNameOf)(Qs))
+    function cx(xx) {
+      const Hx = (0, hx.e)(xx);
+      return (0, rx.$b)(xx, void 0 === Hx ? void 0 : (0, Kx.displayNameOf)(Hx))
     }
 
-    function ls(ss, Qs) {
-      return ss(Ks(Qs))
+    function Jx(xx, Hx) {
+      return xx(cx(Hx))
     }
   },
-  40509: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => Ds,
-      f: () => ls,
-      h: () => Ks
+  40834: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => hx,
+      e: () => Jx,
+      g: () => cx
     });
-    var Ts = fs(807);
-    const ws = "(max-height: 420px), (max-width: 650px)";
+    var rx = Ox(893);
+    const Kx = "(max-height: 420px), (max-width: 650px)";
 
-    function Ds() {
-      return (0, Ts.b)(ws)
+    function hx() {
+      return (0, rx.b)(Kx)
     }
 
-    function Ks(ss) {
-      return (0, Ts.h)(ws, ss)
+    function cx(xx) {
+      return (0, rx.j)(Kx, xx)
     }
 
-    function ls() {
-      return (0, Ts.f)(ws)
+    function Jx() {
+      return (0, rx.f)(Kx)
     }
   },
-  40512: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => Ks,
-      f: () => Ds
+  40841: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => cx,
+      f: () => hx
     });
-    const Ts = new WeakMap;
+    const rx = new WeakMap;
 
-    function ws(ss) {
-      let Qs = Ts.get(ss);
-      return Qs || (Qs = {
-        hidden: ss.hidden,
+    function Kx(xx) {
+      let Hx = rx.get(xx);
+      return Hx || (Hx = {
+        hidden: xx.hidden,
         x: NaN,
         y: NaN
-      }, Ts.set(ss, Qs)), Qs
+      }, rx.set(xx, Hx)), Hx
     }
 
-    function Ds(ss, Qs) {
-      const fs = ws(ss);
-      fs.hidden !== Qs && (fs.hidden = Qs, ss.hidden = Qs)
+    function hx(xx, Hx) {
+      const Ox = Kx(xx);
+      Ox.hidden !== Hx && (Ox.hidden = Hx, xx.hidden = Hx)
     }
 
-    function Ks(ss, Qs, fs) {
-      const Ts = ws(ss);
-      Ts.x === Qs && Ts.y === fs || (Ts.x = Qs, Ts.y = fs, ss.style.translate = `${Qs}vw ${fs}vh`)
+    function cx(xx, Hx, Ox) {
+      const rx = Kx(xx);
+      rx.x === Hx && rx.y === Ox || (rx.x = Hx, rx.y = Ox, xx.style.translate = `${Hx}vw ${Ox}vh`)
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

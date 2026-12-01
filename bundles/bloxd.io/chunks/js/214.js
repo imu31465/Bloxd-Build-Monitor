@@ -1,107 +1,107 @@
 export const id = 214;
 export const ids = [214];
 export const modules = {
-  39737: (ss, Qs, fs) => {
-    var Ts = fs(39740);
+  40081: (xx, Hx, Ox) => {
+    var rx = Ox(40083);
 
-    function ws(ss) {
-      for (var Qs, fs, ws = 0, Ds = ss.length, Ks = 0; Ks < ss.length;) {
-        for (Qs = ss[Ks], fs = 0; Ks < Ds && ss[Ks] === Qs;) ++Ks, ++fs;
-        ws += Ts.log2(fs) / 7 | 0, ws += Ts.log2(Qs >>> 0) / 7 | 0, ws += 2
+    function Kx(xx) {
+      for (var Hx, Ox, Kx = 0, hx = xx.length, cx = 0; cx < xx.length;) {
+        for (Hx = xx[cx], Ox = 0; cx < hx && xx[cx] === Hx;) ++cx, ++Ox;
+        Kx += rx.log2(Ox) / 7 | 0, Kx += rx.log2(Hx >>> 0) / 7 | 0, Kx += 2
       }
-      return ws
+      return Kx
     }
-    Qs.size = ws, Qs.encode = function(ss, Qs) {
-      Qs || (Qs = new Uint8Array(ws(ss)));
-      for (var fs, Ts, Ds = 0, Ks = Qs.length, ls = 0; ls < ss.length;) {
-        for (fs = ss[ls], Ts = 0; ls < ss.length && ss[ls] === fs;) ++ls, ++Ts;
-        for (; Ds < Ks && Ts >= 128;) Qs[Ds++] = 128 + (127 & Ts), Ts >>>= 7;
-        if (Ds >= Ks) throw new Error("RLE buffer overflow");
-        for (Qs[Ds++] = Ts, fs >>>= 0; Ds < Ks && fs >= 128;) Qs[Ds++] = 128 + (127 & fs), fs >>>= 7;
-        if (Ds >= Ks) throw new Error("RLE buffer overflow");
-        Qs[Ds++] = fs
+    Hx.size = Kx, Hx.encode = function(xx, Hx) {
+      Hx || (Hx = new Uint8Array(Kx(xx)));
+      for (var Ox, rx, hx = 0, cx = Hx.length, Jx = 0; Jx < xx.length;) {
+        for (Ox = xx[Jx], rx = 0; Jx < xx.length && xx[Jx] === Ox;) ++Jx, ++rx;
+        for (; hx < cx && rx >= 128;) Hx[hx++] = 128 + (127 & rx), rx >>>= 7;
+        if (hx >= cx) throw new Error("RLE buffer overflow");
+        for (Hx[hx++] = rx, Ox >>>= 0; hx < cx && Ox >= 128;) Hx[hx++] = 128 + (127 & Ox), Ox >>>= 7;
+        if (hx >= cx) throw new Error("RLE buffer overflow");
+        Hx[hx++] = Ox
       }
-      return Qs
-    }, Qs.decode = function(ss, Qs) {
-      for (var fs, Ts, ws, Ds, Ks = Qs.length, ls = ss.length, Fs = 0, vs = 0; vs < ls;) {
-        for (fs = 0, Ts = 0; vs < ls && ss[vs] >= 128;) fs += (127 & ss[vs++]) << Ts, Ts += 7;
-        if (fs += ss[vs++] << Ts, vs >= ls) throw new Error("RLE buffer underrun");
-        if (Fs + fs > Ks) throw new Error("Chunk buffer overflow");
-        for (ws = 0, Ts = 0; vs < ls && ss[vs] >= 128;) ws += (127 & ss[vs++]) << Ts, Ts += 7;
-        if (vs >= ls) throw new Error("RLE buffer underrun");
-        for (ws += ss[vs++] << Ts, Ds = 0; Ds < fs; ++Ds) Qs[Fs++] = ws
+      return Hx
+    }, Hx.decode = function(xx, Hx) {
+      for (var Ox, rx, Kx, hx, cx = Hx.length, Jx = xx.length, tx = 0, Sx = 0; Sx < Jx;) {
+        for (Ox = 0, rx = 0; Sx < Jx && xx[Sx] >= 128;) Ox += (127 & xx[Sx++]) << rx, rx += 7;
+        if (Ox += xx[Sx++] << rx, Sx >= Jx) throw new Error("RLE buffer underrun");
+        if (tx + Ox > cx) throw new Error("Chunk buffer overflow");
+        for (Kx = 0, rx = 0; Sx < Jx && xx[Sx] >= 128;) Kx += (127 & xx[Sx++]) << rx, rx += 7;
+        if (Sx >= Jx) throw new Error("RLE buffer underrun");
+        for (Kx += xx[Sx++] << rx, hx = 0; hx < Ox; ++hx) Hx[tx++] = Kx
       }
-      return Qs
+      return Hx
     }
   },
-  39740: (ss, Qs) => {
-    function fs(ss) {
-      var Qs = 32;
-      return (ss &= -ss) && Qs--, 65535 & ss && (Qs -= 16), 16711935 & ss && (Qs -= 8), 252645135 & ss && (Qs -= 4), 858993459 & ss && (Qs -= 2), 1431655765 & ss && (Qs -= 1), Qs
+  40083: (xx, Hx) => {
+    function Ox(xx) {
+      var Hx = 32;
+      return (xx &= -xx) && Hx--, 65535 & xx && (Hx -= 16), 16711935 & xx && (Hx -= 8), 252645135 & xx && (Hx -= 4), 858993459 & xx && (Hx -= 2), 1431655765 & xx && (Hx -= 1), Hx
     }
-    Qs.INT_BITS = 32, Qs.INT_MAX = 2147483647, Qs.INT_MIN = -1 << 31, Qs.sign = function(ss) {
-      return (ss > 0) - (ss < 0)
-    }, Qs.abs = function(ss) {
-      var Qs = ss >> 31;
-      return (ss ^ Qs) - Qs
-    }, Qs.min = function(ss, Qs) {
-      return Qs ^ (ss ^ Qs) & -(ss < Qs)
-    }, Qs.max = function(ss, Qs) {
-      return ss ^ (ss ^ Qs) & -(ss < Qs)
-    }, Qs.isPow2 = function(ss) {
-      return !(ss & ss - 1) && !!ss
-    }, Qs.log2 = function(ss) {
-      var Qs, fs;
-      return Qs = (ss > 65535) << 4, Qs |= fs = ((ss >>>= Qs) > 255) << 3, Qs |= fs = ((ss >>>= fs) > 15) << 2, (Qs |= fs = ((ss >>>= fs) > 3) << 1) | (ss >>>= fs) >> 1
-    }, Qs.log10 = function(ss) {
-      return ss >= 1e9 ? 9 : ss >= 1e8 ? 8 : ss >= 1e7 ? 7 : ss >= 1e6 ? 6 : ss >= 1e5 ? 5 : ss >= 1e4 ? 4 : ss >= 1e3 ? 3 : ss >= 100 ? 2 : ss >= 10 ? 1 : 0
-    }, Qs.popCount = function(ss) {
-      return 16843009 * ((ss = (858993459 & (ss -= ss >>> 1 & 1431655765)) + (ss >>> 2 & 858993459)) + (ss >>> 4) & 252645135) >>> 24
-    }, Qs.countTrailingZeros = fs, Qs.nextPow2 = function(ss) {
-      return ss += 0 === ss, --ss, ss |= ss >>> 1, ss |= ss >>> 2, ss |= ss >>> 4, ss |= ss >>> 8, (ss |= ss >>> 16) + 1
-    }, Qs.prevPow2 = function(ss) {
-      return ss |= ss >>> 1, ss |= ss >>> 2, ss |= ss >>> 4, ss |= ss >>> 8, (ss |= ss >>> 16) - (ss >>> 1)
-    }, Qs.parity = function(ss) {
-      return ss ^= ss >>> 16, ss ^= ss >>> 8, ss ^= ss >>> 4, 27030 >>> (ss &= 15) & 1
+    Hx.INT_BITS = 32, Hx.INT_MAX = 2147483647, Hx.INT_MIN = -1 << 31, Hx.sign = function(xx) {
+      return (xx > 0) - (xx < 0)
+    }, Hx.abs = function(xx) {
+      var Hx = xx >> 31;
+      return (xx ^ Hx) - Hx
+    }, Hx.min = function(xx, Hx) {
+      return Hx ^ (xx ^ Hx) & -(xx < Hx)
+    }, Hx.max = function(xx, Hx) {
+      return xx ^ (xx ^ Hx) & -(xx < Hx)
+    }, Hx.isPow2 = function(xx) {
+      return !(xx & xx - 1) && !!xx
+    }, Hx.log2 = function(xx) {
+      var Hx, Ox;
+      return Hx = (xx > 65535) << 4, Hx |= Ox = ((xx >>>= Hx) > 255) << 3, Hx |= Ox = ((xx >>>= Ox) > 15) << 2, (Hx |= Ox = ((xx >>>= Ox) > 3) << 1) | (xx >>>= Ox) >> 1
+    }, Hx.log10 = function(xx) {
+      return xx >= 1e9 ? 9 : xx >= 1e8 ? 8 : xx >= 1e7 ? 7 : xx >= 1e6 ? 6 : xx >= 1e5 ? 5 : xx >= 1e4 ? 4 : xx >= 1e3 ? 3 : xx >= 100 ? 2 : xx >= 10 ? 1 : 0
+    }, Hx.popCount = function(xx) {
+      return 16843009 * ((xx = (858993459 & (xx -= xx >>> 1 & 1431655765)) + (xx >>> 2 & 858993459)) + (xx >>> 4) & 252645135) >>> 24
+    }, Hx.countTrailingZeros = Ox, Hx.nextPow2 = function(xx) {
+      return xx += 0 === xx, --xx, xx |= xx >>> 1, xx |= xx >>> 2, xx |= xx >>> 4, xx |= xx >>> 8, (xx |= xx >>> 16) + 1
+    }, Hx.prevPow2 = function(xx) {
+      return xx |= xx >>> 1, xx |= xx >>> 2, xx |= xx >>> 4, xx |= xx >>> 8, (xx |= xx >>> 16) - (xx >>> 1)
+    }, Hx.parity = function(xx) {
+      return xx ^= xx >>> 16, xx ^= xx >>> 8, xx ^= xx >>> 4, 27030 >>> (xx &= 15) & 1
     };
-    var Ts = new Array(256);
-    ! function(ss) {
-      for (var Qs = 0; Qs < 256; ++Qs) {
-        var fs = Qs,
-          Ts = Qs,
-          ws = 7;
-        for (fs >>>= 1; fs; fs >>>= 1) Ts <<= 1, Ts |= 1 & fs, --ws;
-        ss[Qs] = Ts << ws & 255
+    var rx = new Array(256);
+    ! function(xx) {
+      for (var Hx = 0; Hx < 256; ++Hx) {
+        var Ox = Hx,
+          rx = Hx,
+          Kx = 7;
+        for (Ox >>>= 1; Ox; Ox >>>= 1) rx <<= 1, rx |= 1 & Ox, --Kx;
+        xx[Hx] = rx << Kx & 255
       }
-    }(Ts), Qs.reverse = function(ss) {
-      return Ts[255 & ss] << 24 | Ts[ss >>> 8 & 255] << 16 | Ts[ss >>> 16 & 255] << 8 | Ts[ss >>> 24 & 255]
-    }, Qs.interleave2 = function(ss, Qs) {
-      return (ss = 1431655765 & ((ss = 858993459 & ((ss = 252645135 & ((ss = 16711935 & ((ss &= 65535) | ss << 8)) | ss << 4)) | ss << 2)) | ss << 1)) | (Qs = 1431655765 & ((Qs = 858993459 & ((Qs = 252645135 & ((Qs = 16711935 & ((Qs &= 65535) | Qs << 8)) | Qs << 4)) | Qs << 2)) | Qs << 1)) << 1
-    }, Qs.deinterleave2 = function(ss, Qs) {
-      return (ss = 65535 & ((ss = 16711935 & ((ss = 252645135 & ((ss = 858993459 & ((ss = ss >>> Qs & 1431655765) | ss >>> 1)) | ss >>> 2)) | ss >>> 4)) | ss >>> 16)) << 16 >> 16
-    }, Qs.interleave3 = function(ss, Qs, fs) {
-      return ss = 1227133513 & ((ss = 3272356035 & ((ss = 251719695 & ((ss = 4278190335 & ((ss &= 1023) | ss << 16)) | ss << 8)) | ss << 4)) | ss << 2), (ss |= (Qs = 1227133513 & ((Qs = 3272356035 & ((Qs = 251719695 & ((Qs = 4278190335 & ((Qs &= 1023) | Qs << 16)) | Qs << 8)) | Qs << 4)) | Qs << 2)) << 1) | (fs = 1227133513 & ((fs = 3272356035 & ((fs = 251719695 & ((fs = 4278190335 & ((fs &= 1023) | fs << 16)) | fs << 8)) | fs << 4)) | fs << 2)) << 2
-    }, Qs.deinterleave3 = function(ss, Qs) {
-      return (ss = 1023 & ((ss = 4278190335 & ((ss = 251719695 & ((ss = 3272356035 & ((ss = ss >>> Qs & 1227133513) | ss >>> 2)) | ss >>> 4)) | ss >>> 8)) | ss >>> 16)) << 22 >> 22
-    }, Qs.nextCombination = function(ss) {
-      var Qs = ss | ss - 1;
-      return Qs + 1 | (~Qs & -~Qs) - 1 >>> fs(ss) + 1
+    }(rx), Hx.reverse = function(xx) {
+      return rx[255 & xx] << 24 | rx[xx >>> 8 & 255] << 16 | rx[xx >>> 16 & 255] << 8 | rx[xx >>> 24 & 255]
+    }, Hx.interleave2 = function(xx, Hx) {
+      return (xx = 1431655765 & ((xx = 858993459 & ((xx = 252645135 & ((xx = 16711935 & ((xx &= 65535) | xx << 8)) | xx << 4)) | xx << 2)) | xx << 1)) | (Hx = 1431655765 & ((Hx = 858993459 & ((Hx = 252645135 & ((Hx = 16711935 & ((Hx &= 65535) | Hx << 8)) | Hx << 4)) | Hx << 2)) | Hx << 1)) << 1
+    }, Hx.deinterleave2 = function(xx, Hx) {
+      return (xx = 65535 & ((xx = 16711935 & ((xx = 252645135 & ((xx = 858993459 & ((xx = xx >>> Hx & 1431655765) | xx >>> 1)) | xx >>> 2)) | xx >>> 4)) | xx >>> 16)) << 16 >> 16
+    }, Hx.interleave3 = function(xx, Hx, Ox) {
+      return xx = 1227133513 & ((xx = 3272356035 & ((xx = 251719695 & ((xx = 4278190335 & ((xx &= 1023) | xx << 16)) | xx << 8)) | xx << 4)) | xx << 2), (xx |= (Hx = 1227133513 & ((Hx = 3272356035 & ((Hx = 251719695 & ((Hx = 4278190335 & ((Hx &= 1023) | Hx << 16)) | Hx << 8)) | Hx << 4)) | Hx << 2)) << 1) | (Ox = 1227133513 & ((Ox = 3272356035 & ((Ox = 251719695 & ((Ox = 4278190335 & ((Ox &= 1023) | Ox << 16)) | Ox << 8)) | Ox << 4)) | Ox << 2)) << 2
+    }, Hx.deinterleave3 = function(xx, Hx) {
+      return (xx = 1023 & ((xx = 4278190335 & ((xx = 251719695 & ((xx = 3272356035 & ((xx = xx >>> Hx & 1227133513) | xx >>> 2)) | xx >>> 4)) | xx >>> 8)) | xx >>> 16)) << 22 >> 22
+    }, Hx.nextCombination = function(xx) {
+      var Hx = xx | xx - 1;
+      return Hx + 1 | (~Hx & -~Hx) - 1 >>> Ox(xx) + 1
     }
   },
-  42210: (ss, Qs, fs) => {
-    fs.r(Qs), fs.d(Qs, {
-      emptyColumnHeight: () => ns,
-      loadHeatmapSchematic: () => Ns,
-      readSchematicBlocks: () => cs
+  42516: (xx, Hx, Ox) => {
+    Ox.r(Hx), Ox.d(Hx, {
+      emptyColumnHeight: () => Tx,
+      loadHeatmapSchematic: () => ax,
+      readSchematicBlocks: () => Px
     });
-    var Ts = fs(2545),
-      ws = fs.n(Ts),
-      Ds = fs(2512),
-      Ks = fs(39737),
-      ls = fs(192),
-      Fs = fs(10664),
-      vs = fs(41539);
-    const Us = [{
+    var rx = Ox(2762),
+      Kx = Ox.n(rx),
+      hx = Ox(2722),
+      cx = Ox(40081),
+      Jx = Ox(212),
+      tx = Ox(10785),
+      Sx = Ox(41868);
+    const Dx = [{
         name: "x",
         type: "int"
       }, {
@@ -111,20 +111,20 @@ export const modules = {
         name: "z",
         type: "int"
       }],
-      Hs = [{
+      ox = [{
         name: "name",
         type: "string"
       }, {
         name: "startOffset",
         type: {
           type: "record",
-          fields: Us
+          fields: Dx
         }
       }, {
         name: "dimensions",
         type: {
           type: "record",
-          fields: Us
+          fields: Dx
         }
       }, {
         name: "chunkData",
@@ -132,26 +132,26 @@ export const modules = {
           type: "array",
           items: {
             type: "record",
-            fields: [...Us, {
+            fields: [...Dx, {
               name: "rle",
               type: "bytes"
             }]
           }
         }
       }],
-      as = ws().Type.forSchema({
+      ix = Kx().Type.forSchema({
         type: "record",
-        fields: Hs
+        fields: ox
       }),
-      Bs = ws().Type.forSchema({
+      Xx = Kx().Type.forSchema({
         type: "record",
-        fields: [...Hs, {
+        fields: [...ox, {
           name: "blockData",
           type: {
             type: "array",
             items: {
               type: "record",
-              fields: [...Us, {
+              fields: [...Dx, {
                 name: "data",
                 type: "bytes"
               }]
@@ -161,222 +161,222 @@ export const modules = {
           name: "pasteOffset",
           type: {
             type: "record",
-            fields: Us
+            fields: Dx
           }
         }]
       }),
-      Os = 2,
-      As = 6,
-      Ms = 16,
-      ys = 4096,
-      es = ls.i.BH,
-      ns = -2147483648;
-    async function Ns(ss) {
-      const Qs = await (0, vs.b)(),
-        fs = await cs(new Uint8Array(await ss.arrayBuffer()), (ss => Qs.get(ss)));
+      Ix = 2,
+      jx = 6,
+      Nx = 16,
+      Ax = 4096,
+      fx = Jx.i.Ro,
+      Tx = -2147483648;
+    async function ax(xx) {
+      const Hx = await (0, Sx.e)(),
+        Ox = await Px(new Uint8Array(await xx.arrayBuffer()), (xx => Hx.get(xx)));
       return {
-        surface: fs.surface,
-        topDown: Cs(fs.columnTops)
+        surface: Ox.surface,
+        topDown: Wx(Ox.columnTops)
       }
     }
-    async function cs(ss, Qs) {
-      var fs;
-      if (ss.byteLength < 4) throw new Error("The file is too short to be a schematic.");
-      const Ts = new DataView(ss.buffer, ss.byteOffset, ss.byteLength).getUint32(0, !0);
-      if (Ts > As) throw new Error("The file isn't a schematic this version of Bloxd can read.");
-      const ws = (Ts >= Os ? Bs : as).decode(Ds.SU.from(ss.subarray(4)), 0).value;
-      if (!ws) throw new Error("The file isn't a schematic.");
-      if (0 === ws.chunkData.length) throw new Error("The schematic has no blocks in it.");
-      const ls = null !== (fs = ws.pasteOffset) && void 0 !== fs ? fs : {
+    async function Px(xx, Hx) {
+      var Ox;
+      if (xx.byteLength < 4) throw new Error("The file is too short to be a schematic.");
+      const rx = new DataView(xx.buffer, xx.byteOffset, xx.byteLength).getUint32(0, !0);
+      if (rx > jx) throw new Error("The file isn't a schematic this version of Bloxd can read.");
+      const Kx = (rx >= Ix ? Xx : ix).decode(hx.Po.from(xx.subarray(4)), 0).value;
+      if (!Kx) throw new Error("The file isn't a schematic.");
+      if (0 === Kx.chunkData.length) throw new Error("The schematic has no blocks in it.");
+      const Jx = null !== (Ox = Kx.pasteOffset) && void 0 !== Ox ? Ox : {
           x: 0,
           y: 0,
           z: 0
         },
-        Fs = [ls.x, ls.y, ls.z].map((ss => Math.floor(ss / es))),
-        vs = ws.chunkData.map((ss => ({
-          x: ss.x + Fs[0],
-          y: ss.y + Fs[1],
-          z: ss.z + Fs[2],
-          rle: ss.rle
+        tx = [Jx.x, Jx.y, Jx.z].map((xx => Math.floor(xx / fx))),
+        Sx = Kx.chunkData.map((xx => ({
+          x: xx.x + tx[0],
+          y: xx.y + tx[1],
+          z: xx.z + tx[2],
+          rle: xx.rle
         }))),
-        Us = new Map;
-      for (const [Ds, as] of vs.entries()) {
-        const ss = new Uint16Array(es ** 3);
-        Ks.decode(as.rle, ss), Us.set(`${as.x},${as.y},${as.z}`, ss), Ds % Ms === Ms - 1 && await ks()
+        Dx = new Map;
+      for (const [hx, ix] of Sx.entries()) {
+        const xx = new Uint16Array(fx ** 3);
+        cx.decode(ix.rle, xx), Dx.set(`${ix.x},${ix.y},${ix.z}`, xx), hx % Nx === Nx - 1 && await Yx()
       }
-      const Hs = (ss, Qs, fs) => ss * es * es + Qs * es + fs,
-        ys = (ss, Qs, fs) => {
-          var Ts, ws;
-          const Ds = Math.floor(ss / es),
-            Ks = Math.floor(Qs / es),
-            ls = Math.floor(fs / es);
-          return null !== (Ts = null === (ws = Us.get(`${Ds},${Ks},${ls}`)) || void 0 === ws ? void 0 : ws[Hs(ss - Ds * es, Qs - Ks * es, fs - ls * es)]) && void 0 !== Ts ? Ts : 0
+      const ox = (xx, Hx, Ox) => xx * fx * fx + Hx * fx + Ox,
+        Ax = (xx, Hx, Ox) => {
+          var rx, Kx;
+          const hx = Math.floor(xx / fx),
+            cx = Math.floor(Hx / fx),
+            Jx = Math.floor(Ox / fx);
+          return null !== (rx = null === (Kx = Dx.get(`${hx},${cx},${Jx}`)) || void 0 === Kx ? void 0 : Kx[ox(xx - hx * fx, Hx - cx * fx, Ox - Jx * fx)]) && void 0 !== rx ? rx : 0
         },
-        Ns = new Map,
-        cs = [],
-        Cs = [];
-      for (const [Ds, Ks] of vs.entries()) {
-        const ss = Us.get(`${Ks.x},${Ks.y},${Ks.z}`),
-          fs = [Ks.x * es, Ks.y * es, Ks.z * es],
-          Ts = (Qs, Ts, ws) => Qs < 0 || Ts < 0 || ws < 0 || Qs >= es || Ts >= es || ws >= es ? ys(fs[0] + Qs, fs[1] + Ts, fs[2] + ws) : ss[Hs(Qs, Ts, ws)],
-          ws = `${Ks.x},${Ks.z}`;
-        let ls = Ns.get(ws);
-        void 0 === ls && (ls = {
-          chunkX: Ks.x,
-          chunkZ: Ks.z,
-          heights: new Int32Array(es * es).fill(ns),
-          colours: new Uint8Array(es * es * 3)
-        }, Ns.set(ws, ls));
-        for (let Ds = 0; Ds < es; Ds++)
-          for (let ws = 0; ws < es; ws++)
-            for (let Ks = 0; Ks < es; Ks++) {
-              const Fs = ss[Hs(Ds, ws, Ks)];
-              if (0 === Fs) continue;
-              const vs = fs[0] + Ds,
-                Us = fs[1] + ws,
-                as = fs[2] + Ks,
-                Bs = Qs(Fs);
-              if (null === Bs) continue;
-              const Os = Ks * es + Ds;
-              Us > ls.heights[Os] && (ls.heights[Os] = Us, ls.colours.set(Bs, 3 * Os));
-              !Gs(Fs) && (Gs(Ts(Ds + 1, ws, Ks)) || Gs(Ts(Ds - 1, ws, Ks)) || Gs(Ts(Ds, ws + 1, Ks)) || Gs(Ts(Ds, ws - 1, Ks)) || Gs(Ts(Ds, ws, Ks + 1)) || Gs(Ts(Ds, ws, Ks - 1))) && (cs.push(vs, Us, as), Cs.push(Bs[0], Bs[1], Bs[2]))
+        ax = new Map,
+        Px = [],
+        Wx = [];
+      for (const [hx, cx] of Sx.entries()) {
+        const xx = Dx.get(`${cx.x},${cx.y},${cx.z}`),
+          Ox = [cx.x * fx, cx.y * fx, cx.z * fx],
+          rx = (Hx, rx, Kx) => Hx < 0 || rx < 0 || Kx < 0 || Hx >= fx || rx >= fx || Kx >= fx ? Ax(Ox[0] + Hx, Ox[1] + rx, Ox[2] + Kx) : xx[ox(Hx, rx, Kx)],
+          Kx = `${cx.x},${cx.z}`;
+        let Jx = ax.get(Kx);
+        void 0 === Jx && (Jx = {
+          chunkX: cx.x,
+          chunkZ: cx.z,
+          heights: new Int32Array(fx * fx).fill(Tx),
+          colours: new Uint8Array(fx * fx * 3)
+        }, ax.set(Kx, Jx));
+        for (let hx = 0; hx < fx; hx++)
+          for (let Kx = 0; Kx < fx; Kx++)
+            for (let cx = 0; cx < fx; cx++) {
+              const tx = xx[ox(hx, Kx, cx)];
+              if (0 === tx) continue;
+              const Sx = Ox[0] + hx,
+                Dx = Ox[1] + Kx,
+                ix = Ox[2] + cx,
+                Xx = Hx(tx);
+              if (null === Xx) continue;
+              const Ix = cx * fx + hx;
+              Dx > Jx.heights[Ix] && (Jx.heights[Ix] = Dx, Jx.colours.set(Xx, 3 * Ix));
+              !zx(tx) && (zx(rx(hx + 1, Kx, cx)) || zx(rx(hx - 1, Kx, cx)) || zx(rx(hx, Kx + 1, cx)) || zx(rx(hx, Kx - 1, cx)) || zx(rx(hx, Kx, cx + 1)) || zx(rx(hx, Kx, cx - 1))) && (Px.push(Sx, Dx, ix), Wx.push(Xx[0], Xx[1], Xx[2]))
             }
-        Ds % Ms === Ms - 1 && await ks()
+        hx % Nx === Nx - 1 && await Yx()
       }
-      if (0 === cs.length) throw new Error("The schematic has no blocks in it.");
+      if (0 === Px.length) throw new Error("The schematic has no blocks in it.");
       return {
-        name: ws.name,
+        name: Kx.name,
         surface: {
-          positions: Int32Array.from(cs),
-          colours: Uint8Array.from(Cs),
-          count: cs.length / 3
+          positions: Int32Array.from(Px),
+          colours: Uint8Array.from(Wx),
+          count: Px.length / 3
         },
-        columnTops: [...Ns.values()]
+        columnTops: [...ax.values()]
       }
     }
 
-    function Gs(ss) {
-      if (0 === ss) return !0;
-      const Qs = Fs.i[ss];
-      return void 0 === Qs || Qs.CB || Qs.transTex || !1 === Qs.solid
+    function zx(xx) {
+      if (0 === xx) return !0;
+      const Hx = tx.i[xx];
+      return void 0 === Hx || Hx.kX || Hx.transTex || !1 === Hx.solid
     }
 
-    function Cs(ss) {
-      let Qs = 1 / 0,
-        fs = -1 / 0,
-        Ts = 1 / 0,
-        ws = -1 / 0;
+    function Wx(xx) {
+      let Hx = 1 / 0,
+        Ox = -1 / 0,
+        rx = 1 / 0,
+        Kx = -1 / 0;
       for (const {
-          chunkX: Os,
-          chunkZ: As,
-          heights: Ms
+          chunkX: Ix,
+          chunkZ: jx,
+          heights: Nx
         }
-        of ss) Ms.forEach(((ss, Ds) => {
-        if (ss === ns) return;
-        const Ks = Os * es + Ds % es,
-          ls = As * es + Math.floor(Ds / es);
-        Qs = Math.min(Qs, Ks), fs = Math.max(fs, Ks), Ts = Math.min(Ts, ls), ws = Math.max(ws, ls)
+        of xx) Nx.forEach(((xx, hx) => {
+        if (xx === Tx) return;
+        const cx = Ix * fx + hx % fx,
+          Jx = jx * fx + Math.floor(hx / fx);
+        Hx = Math.min(Hx, cx), Ox = Math.max(Ox, cx), rx = Math.min(rx, Jx), Kx = Math.max(Kx, Jx)
       }));
-      const Ds = fs - Qs + 1,
-        Ks = ws - Ts + 1,
-        ls = Math.max(1, Math.ceil(Ds / ys), Math.ceil(Ks / ys)),
-        Fs = Math.ceil(Ds / ls),
-        vs = Math.ceil(Ks / ls),
-        Us = document.createElement("canvas");
-      Us.width = Fs, Us.height = vs;
-      const Hs = Us.getContext("2d");
-      if (!Hs) throw new Error("Couldn't draw the schematic from above.");
-      const as = Hs.createImageData(Fs, vs),
-        Bs = new Int32Array(Fs * vs).fill(ns);
+      const hx = Ox - Hx + 1,
+        cx = Kx - rx + 1,
+        Jx = Math.max(1, Math.ceil(hx / Ax), Math.ceil(cx / Ax)),
+        tx = Math.ceil(hx / Jx),
+        Sx = Math.ceil(cx / Jx),
+        Dx = document.createElement("canvas");
+      Dx.width = tx, Dx.height = Sx;
+      const ox = Dx.getContext("2d");
+      if (!ox) throw new Error("Couldn't draw the schematic from above.");
+      const ix = ox.createImageData(tx, Sx),
+        Xx = new Int32Array(tx * Sx).fill(Tx);
       for (const {
-          chunkX: Os,
-          chunkZ: As,
-          heights: Ms,
-          colours: ys
+          chunkX: Ix,
+          chunkZ: jx,
+          heights: Nx,
+          colours: Ax
         }
-        of ss) Ms.forEach(((ss, Qs) => {
-        const ws = Os * es + Qs % es,
-          Ds = As * es + Math.floor(Qs / es),
-          Ks = Math.floor((Ds - Ts) / ls) * Fs + Math.floor((fs - ws) / ls);
-        ss === ns || ss <= Bs[Ks] || (Bs[Ks] = ss, as.data.set(ys.subarray(3 * Qs, 3 * Qs + 3), 4 * Ks), as.data[4 * Ks + 3] = 255)
+        of xx) Nx.forEach(((xx, Hx) => {
+        const Kx = Ix * fx + Hx % fx,
+          hx = jx * fx + Math.floor(Hx / fx),
+          cx = Math.floor((hx - rx) / Jx) * tx + Math.floor((Ox - Kx) / Jx);
+        xx === Tx || xx <= Xx[cx] || (Xx[cx] = xx, ix.data.set(Ax.subarray(3 * Hx, 3 * Hx + 3), 4 * cx), ix.data[4 * cx + 3] = 255)
       }));
-      return Hs.putImageData(as, 0, 0), {
-        maxX: fs,
-        minZ: Ts,
-        width: Fs * ls,
-        depth: vs * ls,
-        canvas: Us
+      return ox.putImageData(ix, 0, 0), {
+        maxX: Ox,
+        minZ: rx,
+        width: tx * Jx,
+        depth: Sx * Jx,
+        canvas: Dx
       }
     }
 
-    function ks() {
-      return new Promise((ss => {
-        setTimeout(ss, 0)
+    function Yx() {
+      return new Promise((xx => {
+        setTimeout(xx, 0)
       }))
     }
   },
-  41539: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => ws
+  41868: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => Kx
     });
-    var Ts = fs(41544);
-    async function ws() {
+    var rx = Ox(41874);
+    async function Kx() {
       const {
-        averageColors: ss
-      } = await fs.e(239).then((() => fs(35896)));
-      return new Ts.d(ss)
+        averageColors: xx
+      } = await Ox.e(239).then((() => Ox(36166)));
+      return new rx.e(xx)
     }
   },
-  41544: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => ls,
-      g: () => Ks
+  41874: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => Jx,
+      h: () => cx
     });
-    var Ts = fs(10664);
-    const ws = {
+    var rx = Ox(10785);
+    const Kx = {
         Water: [63, 118, 228],
         Lava: [232, 110, 30]
       },
-      Ds = [150, 150, 150],
-      Ks = -2147483648;
-    class ls {
-      constructor(ss) {
-        this.averages = ss, this.byId = new Map
+      hx = [150, 150, 150],
+      cx = -2147483648;
+    class Jx {
+      constructor(xx) {
+        this.averages = xx, this.byId = new Map
       }
-      get(ss) {
-        var Qs, fs, Ks, ls, Fs;
-        const vs = this.byId.get(ss);
-        if (void 0 !== vs) return vs;
-        const Us = null !== (Qs = null === (fs = Ts.i[ss]) || void 0 === fs ? void 0 : fs.name) && void 0 !== Qs ? Qs : "",
-          Hs = Us.split("|")[0],
-          as = null !== (Ks = this.averages[Us]) && void 0 !== Ks ? Ks : this.averages[Hs],
-          Bs = null !== (ls = null !== (Fs = null === as || void 0 === as ? void 0 : as[0]) && void 0 !== Fs ? Fs : ws[Hs]) && void 0 !== ls ? ls : 0 === (null === as || void 0 === as ? void 0 : as.length) ? null : Ds;
-        return this.byId.set(ss, Bs), Bs
+      get(xx) {
+        var Hx, Ox, cx, Jx, tx;
+        const Sx = this.byId.get(xx);
+        if (void 0 !== Sx) return Sx;
+        const Dx = null !== (Hx = null === (Ox = rx.i[xx]) || void 0 === Ox ? void 0 : Ox.name) && void 0 !== Hx ? Hx : "",
+          ox = Dx.split("|")[0],
+          ix = null !== (cx = this.averages[Dx]) && void 0 !== cx ? cx : this.averages[ox],
+          Xx = null !== (Jx = null !== (tx = null === ix || void 0 === ix ? void 0 : ix[0]) && void 0 !== tx ? tx : Kx[ox]) && void 0 !== Jx ? Jx : 0 === (null === ix || void 0 === ix ? void 0 : ix.length) ? null : hx;
+        return this.byId.set(xx, Xx), Xx
       }
       getDrawnIds() {
-        const ss = new Uint8Array(65536);
-        for (let Qs = 1; Qs < 65536; Qs++) void 0 !== Ts.i[Qs] && null !== this.get(Qs) && (ss[Qs] = 1);
-        return ss
+        const xx = new Uint8Array(65536);
+        for (let Hx = 1; Hx < 65536; Hx++) void 0 !== rx.i[Hx] && null !== this.get(Hx) && (xx[Hx] = 1);
+        return xx
       }
-      drawPixel(ss, Qs, fs, Ts, ws, Ds) {
-        const ls = function(ss, Qs, fs) {
-            const Ts = ss - Qs + (ss - fs);
-            return Math.max(.65, Math.min(1.2, .97 + .055 * Ts))
-          }(Ts, ws === Ks ? Ts : ws, Ds === Ks ? Ts : Ds),
-          Fs = this.get(fs);
-        ss[Qs] = Fs[0] * ls, ss[Qs + 1] = Fs[1] * ls, ss[Qs + 2] = Fs[2] * ls, ss[Qs + 3] = 255
+      drawPixel(xx, Hx, Ox, rx, Kx, hx) {
+        const Jx = function(xx, Hx, Ox) {
+            const rx = xx - Hx + (xx - Ox);
+            return Math.max(.65, Math.min(1.2, .97 + .055 * rx))
+          }(rx, Kx === cx ? rx : Kx, hx === cx ? rx : hx),
+          tx = this.get(Ox);
+        xx[Hx] = tx[0] * Jx, xx[Hx + 1] = tx[1] * Jx, xx[Hx + 2] = tx[2] * Jx, xx[Hx + 3] = 255
       }
     }
   },
-  10767: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => ws,
-      g: () => Ds
+  10872: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => Kx,
+      g: () => hx
     });
-    var Ts = fs(10712);
-    const ws = "Air",
-      Ds = Object.freeze(new Ts.h(ws, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var rx = Ox(10824);
+    const Kx = "Air",
+      hx = Object.freeze(new rx.f(Kx, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

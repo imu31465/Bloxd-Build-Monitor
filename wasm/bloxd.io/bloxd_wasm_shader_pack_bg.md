@@ -1,12 +1,12 @@
 # WASM module: `bloxd_wasm_shader_pack_bg`
 
-> environment **bloxd.io** · build `qj933q.ae719458` · analyzed 2026-12-01T05:29:09+09:00
-> source: https://bloxd.io/static/media/bloxd_wasm_shader_pack_bg.73237b2ef60b14caf078.wasm
-> 303,820 bytes (296.7 KB) · sha256 `12bc5f8c967f0781…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
+> environment **bloxd.io** · build `2goem.1258214c` · analyzed 2026-12-01T10:41:35+09:00
+> source: https://bloxd.io/static/media/bloxd_wasm_shader_pack_bg.be839082fc27a4117489.wasm
+> 303,820 bytes (296.7 KB) · sha256 `d8b475d9f13cd275…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
 
 ## Changes since the previous archived build
 
-- name-section module id `632551e672051b2b.1190` → `b04e077407b38060.1190` (numeric version suffix unchanged — same module version, re-randomized prefix)
+- name-section module id `b04e077407b38060.1190` → `0febeb073e8b6442.1190` (numeric version suffix unchanged — same module version, re-randomized prefix)
 - export identifiers rotated by the obfuscator: 1/29 names kept (identifier names are randomly assigned per build; compare signatures instead)
 
 ## Overview
@@ -21,7 +21,7 @@
 | Data segments / bytes | 121 / 44,569 |
 | Element segments / entries | 1 / 94 |
 | Memories / tables / globals | 1 / 1 / 3 |
-| name-section module id | `b04e077407b38060.1190` |
+| name-section module id | `0febeb073e8b6442.1190` |
 | Sections | 12 |
 
 ## Sections
@@ -51,16 +51,16 @@
 
 | # | module.name | kind | type |
 |---:|---|---|---|
-| 0 | `zUki.a5je` | func | `(i32 i32) -> ()` |
-| 1 | `zUki.XiQ5` | func | `(i32) -> ()` |
-| 2 | `zUki.KJRQ` | func | `(i32) -> (i32)` |
-| 3 | `zUki.vyGW` | func | `(i32 i32) -> (f64)` |
-| 4 | `zUki.KiMQ` | func | `(i32 i32) -> ()` |
-| 5 | `zUki.oDQu` | func | `(i32) -> (i32)` |
-| 6 | `zUki.bIwk` | func | `(i32 i32) -> (i32)` |
-| 7 | `zUki.Uzk1` | func | `(i32) -> (i32)` |
-| 8 | `zUki.foAz` | func | `(i32 i32) -> ()` |
-| 9 | `zUki.WZcD` | func | `(i32 i32) -> (i32)` |
+| 0 | `OmCI.T98e` | func | `(i32 i32) -> ()` |
+| 1 | `OmCI.TS0L` | func | `(i32) -> ()` |
+| 2 | `OmCI.NfDA` | func | `(i32) -> (i32)` |
+| 3 | `OmCI.RTet` | func | `(i32 i32) -> (f64)` |
+| 4 | `OmCI.PueX` | func | `(i32 i32) -> ()` |
+| 5 | `OmCI.uTFq` | func | `(i32) -> (i32)` |
+| 6 | `OmCI.blQO` | func | `(i32 i32) -> (i32)` |
+| 7 | `OmCI.RKmP` | func | `(i32) -> (i32)` |
+| 8 | `OmCI.CQ07` | func | `(i32 i32) -> ()` |
+| 9 | `OmCI.aiN5` | func | `(i32 i32) -> (i32)` |
 
 ## Exports
 
@@ -68,35 +68,35 @@
 
 | name | kind | index | type |
 |---|---|---:|---|
-| `GfyP` | global | 1 | `` |
-| `PGq3` | func | 200 | `(i32 i32) -> (i32)` |
-| `PWzo` | func | 216 | `(i32) -> (i32 i32)` |
-| `gkNq` | func | 270 | `() -> ()` |
-| `iDHP` | func | 220 | `(i32) -> (i32 i32)` |
-| `hhdY` | func | 225 | `() -> (i32 i32)` |
-| `KNmM` | func | 270 | `() -> ()` |
-| `QsZw` | func | 227 | `() -> (i32 i32)` |
-| `DTpx` | func | 217 | `(i32) -> (i32 i32)` |
-| `k3aU` | func | 244 | `(i32 i32 i32) -> ()` |
-| `eaxV` | func | 219 | `(i32) -> (i32 i32)` |
-| `REwj` | func | 146 | `(i32 i32) -> ()` |
-| `H9fN` | func | 223 | `(i32) -> (i32 i32)` |
-| `WK4f` | func | 215 | `(i32) -> (i32 i32)` |
-| `K4WF` | func | 201 | `(i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
+| `gMT7` | global | 2 | `` |
+| `lqht` | func | 228 | `() -> (i32 i32)` |
+| `Obi2` | func | 200 | `(i32 i32) -> (i32)` |
+| `XfiY` | global | 1 | `` |
+| `XYSJ` | func | 215 | `(i32) -> (i32 i32)` |
+| `p8r8` | func | 221 | `(i32) -> (i32 i32)` |
+| `gwsM` | func | 223 | `(i32) -> (i32 i32)` |
+| `GcnZ` | func | 198 | `(i32 i32 f64 f64 i32 i32) -> (i32 i32 i32 i32)` |
+| `TX17` | func | 270 | `() -> ()` |
+| `hFOf` | func | 273 | `() -> (i32)` |
+| `Zkyt` | func | 218 | `(i32) -> (i32 i32)` |
+| `v8ua` | func | 217 | `(i32) -> (i32 i32)` |
+| `IER2` | func | 208 | `(i32) -> (i32 i32 i32 i32)` |
+| `R2Pz` | func | 216 | `(i32) -> (i32 i32)` |
+| `y2Iw` | func | 190 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32)` |
+| `alCT` | func | 220 | `(i32) -> (i32 i32)` |
+| `QrVm` | func | 226 | `() -> (i32 i32)` |
+| `VO3f` | func | 244 | `(i32 i32 i32) -> ()` |
+| `lYQQ` | func | 209 | `(i32) -> (i32 i32 i32 i32)` |
+| `dJbO` | func | 219 | `(i32) -> (i32 i32)` |
 | `memory` | memory | 0 | `` |
-| `I7BC` | func | 222 | `(i32) -> (i32 i32)` |
-| `gMqk` | func | 221 | `(i32) -> (i32 i32)` |
-| `LSAO` | func | 208 | `(i32) -> (i32 i32 i32 i32)` |
-| `op4h` | func | 228 | `() -> (i32 i32)` |
-| `Wa1J` | func | 198 | `(i32 i32 f64 f64 i32 i32) -> (i32 i32 i32 i32)` |
-| `PpS3` | global | 2 | `` |
-| `QURJ` | func | 202 | `(i32 i32 i32 i32) -> (i32)` |
-| `OD8O` | func | 193 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
-| `IwM1` | func | 209 | `(i32) -> (i32 i32 i32 i32)` |
-| `NxlR` | func | 190 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32)` |
-| `UyM7` | func | 226 | `() -> (i32 i32)` |
-| `ahCc` | func | 273 | `() -> (i32)` |
-| `vYx6` | func | 218 | `(i32) -> (i32 i32)` |
+| `Ltau` | func | 193 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
+| `rn3A` | func | 201 | `(i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
+| `fAUy` | func | 270 | `() -> ()` |
+| `VQzb` | func | 227 | `() -> (i32 i32)` |
+| `ZZvO` | func | 202 | `(i32 i32 i32 i32) -> (i32)` |
+| `DwBa` | func | 225 | `() -> (i32 i32)` |
+| `j1RN` | func | 146 | `(i32 i32) -> ()` |
+| `MSAQ` | func | 222 | `(i32) -> (i32 i32)` |
 
 > Note: export identifiers in Bloxd wasm builds are randomly re-assigned each build; use signatures and counts for comparisons.
 

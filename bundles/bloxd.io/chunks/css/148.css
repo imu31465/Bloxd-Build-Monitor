@@ -59,6 +59,22 @@
   white-space: pre-wrap
 }
 
+.ShaderPackCategory .ShaderPackSummary .ShaderPackPaused {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: space-between
+}
+
+.ShaderPackCategory .ShaderPackSummary .ShaderPackPaused .ShaderPackStatus {
+  flex: 1 1 12rem
+}
+
+.ShaderPackCategory .ShaderPackSummary .ShaderPackPaused>:last-child {
+  flex-shrink: 0
+}
+
 .ShaderPackCategory .ShaderPackSummary .ShaderPackStatus {
   align-items: center;
   display: flex;

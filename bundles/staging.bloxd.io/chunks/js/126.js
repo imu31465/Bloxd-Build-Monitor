@@ -1,168 +1,168 @@
 export const id = 126;
 export const ids = [126, 185];
 export const modules = {
-  10324: (ss, Qs, fs) => {
-    fs.r(Qs), fs.d(Qs, {
-      default: () => uQ
+  10419: (xx, Hx, Ox) => {
+    Ox.r(Hx), Ox.d(Hx, {
+      default: () => QH
     });
-    var Ts = fs(1685),
-      ws = fs(20),
-      Ds = fs(5744),
-      Ks = fs(53),
-      ls = fs(1600);
-    var Fs = fs(2147),
-      vs = fs(1672),
-      Us = fs(1521),
-      Hs = fs(1260),
-      as = fs(10333),
-      Bs = fs(10342),
-      Os = fs(5632),
-      As = fs(155),
-      Ms = fs(1192),
-      ys = fs(28),
-      es = fs(1324),
-      ns = fs(1921),
-      Ns = fs(101),
-      cs = fs(1452),
-      Gs = fs(1588),
-      Cs = fs(4931),
-      ks = fs(5580),
-      hs = fs(5362),
-      Zs = fs(5294),
-      Ls = fs(4701),
-      ds = fs(3403),
-      ts = fs(1481),
-      rs = fs(10352),
-      us = fs(869),
-      Is = fs(1310),
-      ps = fs(1132),
-      xs = fs(5314),
-      qs = fs(1303),
-      ms = fs(4750),
-      is = fs(4600),
-      Vs = fs(1524),
-      Es = fs(1491),
-      zs = fs(6116),
-      Ys = fs(10368),
-      gs = fs(4269),
-      bs = fs(1357);
+    var rx = Ox(1857),
+      Kx = Ox(17),
+      hx = Ox(5761),
+      cx = Ox(64),
+      Jx = Ox(1770);
+    var tx = Ox(2318),
+      Sx = Ox(1844),
+      Dx = Ox(1662),
+      ox = Ox(1360),
+      ix = Ox(10426),
+      Xx = Ox(10435),
+      Ix = Ox(5676),
+      jx = Ox(170),
+      Nx = Ox(1294),
+      Ax = Ox(21),
+      fx = Ox(1422),
+      Tx = Ox(2082),
+      ax = Ox(99),
+      Px = Ox(1595),
+      zx = Ox(1755),
+      Wx = Ox(4978),
+      Yx = Ox(5624),
+      Fx = Ox(5406),
+      ux = Ox(5342),
+      dx = Ox(4754),
+      Gx = Ox(3528),
+      bx = Ox(1622),
+      Mx = Ox(10446),
+      Qx = Ox(941),
+      mx = Ox(1408),
+      sx = Ox(1235),
+      nx = Ox(5363),
+      lx = Ox(1399),
+      ex = Ox(4797),
+      px = Ox(4662),
+      Ex = Ox(1665),
+      Rx = Ox(1636),
+      Ux = Ox(6185),
+      qx = Ox(10457),
+      Lx = Ox(4352),
+      Vx = Ox(1484);
 
-    function Ws(ss) {
+    function wx(xx) {
       let {
-        onApply: Qs,
-        onSkip: fs
-      } = ss;
+        onApply: Hx,
+        onSkip: Ox
+      } = xx;
       const {
-        t: Ts
-      } = (0, Hs.D)();
-      return (0, Ks.useEffect)((() => {
-        gs.e.skipPlayWait()
-      }), []), (0, bs.jsx)(Vs.h, {
+        t: rx
+      } = (0, ox.D)();
+      return (0, cx.useEffect)((() => {
+        Lx.c.skipPlayWait()
+      }), []), (0, Vx.jsx)(Ex.e, {
         icon: "download",
         title: "customTexturePack:downloadTitle",
-        subtitle: (0, bs.jsxs)("div", {
+        subtitle: (0, Vx.jsxs)("div", {
           className: "CustomTexturePackDownloaderSubtitleText",
-          children: [Ts("customTexturePack:downloadPrompt"), (0, bs.jsx)("div", {
+          children: [rx("customTexturePack:downloadPrompt"), (0, Vx.jsx)("div", {
             className: "CustomTexturePackDownloaderWarningText",
-            children: Ts("customTexturePack:authorWarning")
-          }), (0, bs.jsx)("div", {
+            children: rx("customTexturePack:authorWarning")
+          }), (0, Vx.jsx)("div", {
             className: "CustomTexturePackDownloaderSecondaryText",
-            children: Ts("customTexturePack:existingPackSaved")
+            children: rx("customTexturePack:existingPackSaved")
           })]
         }),
         confirm: {
           text: "general:apply",
-          onClick: Qs
+          onClick: Hx
         },
         cancel: {
           text: "customTexturePack:skip",
-          onClick: fs
+          onClick: Ox
         }
       })
     }
-    async function Xs() {
-      let ss = !1;
-      const Qs = Us.NotificationProvider.showCustomPopup({
-        body: Qs => (0, bs.jsx)(Ws, {
+    async function Bx() {
+      let xx = !1;
+      const Hx = Dx.NotificationProvider.showCustomPopup({
+        body: Hx => (0, Vx.jsx)(wx, {
           onApply: () => {
-            ss = !0, Qs()
+            xx = !0, Hx()
           },
-          onSkip: Qs
+          onSkip: Hx
         }),
         disableExitButton: !0,
         disablePressBackgroundToClose: !0
       });
-      return await Qs.getResult(), ss
+      return await Hx.getResult(), xx
     }
-    let Rs = {
+    let Zx = {
       wanted: !1
     };
-    let Ps = null;
+    let gx = null;
 
-    function os(ss) {
-      ss.setGamePackConfirm(Xs), Ps = ss
+    function Cx(xx) {
+      xx.setGamePackConfirm(Bx), gx = xx
     }
-    var Ss = fs(5023),
-      sQ = fs(1653),
-      QQ = fs(34),
-      fQ = fs(4712);
+    var kx = Ox(5068),
+      yx = Ox(1824),
+      vx = Ox(29),
+      xH = Ox(4764);
 
-    function TQ(ss) {
+    function HH(xx) {
       let {
-        schematicId: Qs,
-        texturePackKey: fs,
-        onClose: Ts
-      } = ss;
-      const [ws, Ds] = (0, Ks.useState)("prompt"), [ls, Fs] = (0, Ks.useState)(null), vs = (0, Ss.b)();
+        schematicId: Hx,
+        texturePackKey: Ox,
+        onClose: rx
+      } = xx;
+      const [Kx, hx] = (0, cx.useState)("prompt"), [Jx, tx] = (0, cx.useState)(null), Sx = (0, kx.d)();
 
-      function Us() {
-        Ts()
+      function Dx() {
+        rx()
       }
-      return "prompt" === ws ? (0, bs.jsx)(Ws, {
+      return "prompt" === Kx ? (0, Vx.jsx)(wx, {
         onApply: async function() {
-          Ds("downloading");
+          hx("downloading");
           try {
-            const ss = await async function(ss, Qs) {
-              const fs = await (0, zs.c)(Qs);
-              if (fs) return {
-                pack: fs,
-                key: Qs
+            const xx = await async function(xx, Hx) {
+              const Ox = await (0, Ux.c)(Hx);
+              if (Ox) return {
+                pack: Ox,
+                key: Hx
               };
-              const Ts = await Ms.userContextManager.getCurrentUserContext(),
-                ws = (await sQ.c.getGame(Ts, ss, !0)).customTexturePackKey;
-              if (!ws) return null;
-              const Ds = await (0, zs.c)(ws);
-              if (!Ds) throw new Error("The texture pack could not be found");
+              const rx = await Nx.userContextManager.getCurrentUserContext(),
+                Kx = (await yx.b.getGame(rx, xx, !0)).customTexturePackKey;
+              if (!Kx) return null;
+              const hx = await (0, Ux.c)(Kx);
+              if (!hx) throw new Error("The texture pack could not be found");
               return {
-                pack: Ds,
-                key: ws
+                pack: hx,
+                key: Kx
               }
-            }(Qs, fs);
-            if (!vs.current) return;
-            if (!ss) return void Ts();
-            if ((0, ms.k)(ss.pack)) return void Ds("refused");
-            const ws = is.d.toJson(),
-              Ks = is.d.isUsingTemporaryTexturePack() ? "customGame" : "player";
-            if (is.d.setFromJson(ss.pack, "customGame"), await is.d.saveTemporaryTexturePack(ss.key), vs.current) return void(0, ns.reloadBloxd)();
-            is.d.setFromJson(ws, Ks), await (0, fQ.r)(QQ.g)
-          } catch (ss) {
-            Fs(ss instanceof Error ? ss.message : String(ss)), Ds("error")
+            }(Hx, Ox);
+            if (!Sx.current) return;
+            if (!xx) return void rx();
+            if ((0, ex.g)(xx.pack)) return void hx("refused");
+            const Kx = px.c.toJson(),
+              cx = px.c.isUsingTemporaryTexturePack() ? "customGame" : "player";
+            if (px.c.setFromJson(xx.pack, "customGame"), await px.c.saveTemporaryTexturePack(xx.key), Sx.current) return void(0, Tx.reloadBloxd)();
+            px.c.setFromJson(Kx, cx), await (0, xH.t)(vx.e)
+          } catch (xx) {
+            tx(xx instanceof Error ? xx.message : String(xx)), hx("error")
           }
         },
-        onSkip: Us
-      }) : "downloading" === ws ? (0, bs.jsx)(Vs.h, {
+        onSkip: Dx
+      }) : "downloading" === Kx ? (0, Vx.jsx)(Ex.e, {
         icon: "download",
         title: "customTexturePack:downloading",
-        subtitle: (0, bs.jsx)("div", {
+        subtitle: (0, Vx.jsx)("div", {
           className: "CustomTexturePackDownloaderLogoLoaderContainer",
-          children: (0, bs.jsx)(Es.c, {
+          children: (0, Vx.jsx)(Rx.c, {
             showFace: !0
           })
         })
-      }) : "error" === ws ? (0, bs.jsx)(Vs.h, {
+      }) : "error" === Kx ? (0, Vx.jsx)(Ex.e, {
         icon: "face-worried",
         title: "customTexturePack:errorTitle",
-        subtitle: ls,
+        subtitle: Jx,
         confirm: {
           text: "customTexturePack:refreshPage",
           onClick: () => {
@@ -171,700 +171,700 @@ export const modules = {
         },
         cancel: {
           text: "customTexturePack:skip",
-          onClick: Us
+          onClick: Dx
         }
-      }) : "refused" === ws ? (0, bs.jsx)(Vs.h, {
+      }) : "refused" === Kx ? (0, Vx.jsx)(Ex.e, {
         icon: "face-worried",
         title: "customTexturePack:cantApplyTitle",
         subtitle: "customTexturePack:gamePackHasExternalUrls",
         confirm: {
           text: "general:continue",
-          onClick: Us
+          onClick: Dx
         }
       }) : null
     }
-    var wQ = fs(10373),
-      DQ = fs(5284),
-      KQ = fs(1982),
-      lQ = fs(10371),
-      FQ = fs(1949),
-      vQ = fs(10380),
-      UQ = fs(2364),
-      HQ = fs(10383),
-      aQ = fs(5008);
-    class BQ extends Error {
+    var OH = Ox(10471),
+      rH = Ox(5334),
+      KH = Ox(2148),
+      hH = Ox(10464),
+      cH = Ox(2119),
+      JH = Ox(10473),
+      tH = Ox(2552),
+      SH = Ox(10478),
+      DH = Ox(5050);
+    class oH extends Error {
       constructor() {
         super("A later join started before matchmaking ahead could")
       }
     }
-    var OQ = fs(5785),
-      AQ = fs(10386),
-      MQ = fs(1380),
-      yQ = fs(1914),
-      eQ = fs(676),
-      nQ = fs(10391),
-      NQ = fs(795),
-      cQ = fs(1650),
-      GQ = fs(815),
-      jQ = fs(2406),
-      CQ = fs(272);
+    var iH = Ox(5822),
+      XH = Ox(10487),
+      IH = Ox(1510),
+      jH = Ox(2073),
+      NH = Ox(769),
+      AH = Ox(10492),
+      fH = Ox(882),
+      TH = Ox(1816),
+      aH = Ox(899),
+      PH = Ox(2613),
+      zH = Ox(308);
 
-    function kQ() {
-      !(0, CQ.i)("portrait_fov_v1") && (0, GQ.f)() && ((0, CQ.n)("portrait_fov_v1"), (0, jQ.e)("portrait_fov_v1", "portrait_fov.start"), (0, cQ.flushClientAnalyticsEvents)())
+    function WH() {
+      !(0, zH.k)("portrait_fov_v1") && (0, aH.j)() && ((0, zH.q)("portrait_fov_v1"), (0, PH.g)("portrait_fov_v1", "portrait_fov.start"), (0, TH.flushClientAnalyticsEvents)())
     }
-    var hQ = fs(1814);
+    var YH = Ox(1999);
 
-    function ZQ(ss, Qs) {
-      let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : (0, rs.h)();
-      return (0, rs.f)((0, ts.e)(ss, Qs), fs)
-    }
-
-    function LQ() {
-      const ss = ws.d.get("clientEscMenuOptions");
-      Fs.gameBridge.send("setLookSensitivity", ws.d.get("isTouchScreen") ? (0, NQ.D)(ss) : ss.mouseSensitivity)
-    }
-    const dQ = 45e3;
-
-    function tQ(ss) {
-      if (null === ss || void 0 === ss || !ss.isError()) return !1;
-      const Qs = ss.asError();
-      return Qs.code === As.h.REQUEST_TO_MATCHMAKING && !(0, yQ.c)(Qs.debugResult.error)
+    function FH(xx, Hx) {
+      let Ox = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : (0, Mx.e)();
+      return (0, Mx.c)((0, bx.d)(xx, Hx), Ox)
     }
 
-    function JQ(ss) {
-      return !0 === (null === ss || void 0 === ss ? void 0 : ss.isError()) && !0 === ss.asError().debugResult.serverWaitEnded
+    function uH() {
+      const xx = Kx.b.get("clientEscMenuOptions");
+      tx.gameBridge.send("setLookSensitivity", Kx.b.get("isTouchScreen") ? (0, fH.D)(xx) : xx.mouseSensitivity)
     }
-    async function rQ(ss, Qs, fs, Ts) {
-      const Ks = (0, OQ.G)(Qs);
-      async function ls(ss, Qs, fs, ls) {
-        if (ls.aborted) return null;
-        null === ws.d.get("gameEntrySource") && (0, ws.l)("directPlayUrl"), eQ.G && (0, Ys.loadWasmPlay)().catch((() => {})), ws.d.set({
+    const dH = 45e3;
+
+    function GH(xx) {
+      if (null === xx || void 0 === xx || !xx.isError()) return !1;
+      const Hx = xx.asError();
+      return Hx.code === jx.k.REQUEST_TO_MATCHMAKING && !(0, jH.e)(Hx.debugResult.error)
+    }
+
+    function bH(xx) {
+      return !0 === (null === xx || void 0 === xx ? void 0 : xx.isError()) && !0 === xx.asError().debugResult.serverWaitEnded
+    }
+    async function MH(xx, Hx, Ox, rx) {
+      const cx = (0, iH.L)(Hx);
+      async function Jx(xx, Hx, Ox, Jx) {
+        if (Jx.aborted) return null;
+        null === Kx.b.get("gameEntrySource") && (0, Kx.j)("directPlayUrl"), NH.G && (0, qx.loadWasmPlay)().catch((() => {})), Kx.b.set({
           gameState: "findingLobby"
-        }), ys.k.oU("loadingScreenState", "loadingPage:findingLobby");
-        const vs = await Ms.userContextManager.getCurrentUserContext();
-        Fs.gameBridge.send("setRequestedGame", {
-          gameNameWithVariation: Qs,
-          discordContext: ss instanceof Is.e ? ss.getSerialisableParams() : null
+        }), Ax.j.ao("loadingScreenState", "loadingPage:findingLobby");
+        const Sx = await Nx.userContextManager.getCurrentUserContext();
+        tx.gameBridge.send("setRequestedGame", {
+          gameNameWithVariation: Hx,
+          discordContext: xx instanceof mx.f ? xx.getSerialisableParams() : null
         });
-        const Us = gs.e.playInputAt();
-        (0, KQ.g)(null !== Us && void 0 !== Us ? Us : performance.now()), Ts.fromTap = null !== Us, Ts.mark("phase_join_started");
-        const Hs = await async function(ss, Qs, fs, Ts, ws, Ks, ls) {
+        const Dx = Lx.c.playInputAt();
+        (0, KH.e)(null !== Dx && void 0 !== Dx ? Dx : performance.now()), rx.fromTap = null !== Dx, rx.mark("phase_join_started");
+        const ox = await async function(xx, Hx, Ox, rx, Kx, cx, Jx) {
           try {
-            await (0, hQ.l)(Ds.reqLibsLoadedPromise, dQ, "Required libraries timed out")
-          } catch (Fs) {
-            const ss = Fs instanceof hQ.h ? `Required libraries still loading after ${dQ/1e3} s: ${(0,Ds.requiredLibsPending)().join(", ")}` : Fs.toString();
-            return es.d.errorWithCode(ss, As.h.LOAD_REQUIRED_LIBS, {
-              error: Fs,
+            await (0, YH.j)(hx.reqLibsLoadedPromise, dH, "Required libraries timed out")
+          } catch (tx) {
+            const xx = tx instanceof YH.e ? `Required libraries still loading after ${dH/1e3} s: ${(0,hx.requiredLibsPending)().join(", ")}` : tx.toString();
+            return fx.e.errorWithCode(xx, jx.k.LOAD_REQUIRED_LIBS, {
+              error: tx,
               severity: "medium"
             })
           }
-          return ys.k.oU("matchmakeAndPlayStepCompleted", {
-            step: As.h.LOAD_REQUIRED_LIBS,
+          return Ax.j.ao("matchmakeAndPlayStepCompleted", {
+            step: jx.k.LOAD_REQUIRED_LIBS,
             totalSubSteps: 1
-          }), ls.mark("phase_libs"), (0, Ds.matchmakeAndPlayMaybeUnloaded)(ss, Qs, fs, Ts, ws, Ks, ls)
-        }(ss, Qs, fs, vs, ls, Ks, Ts), as = Hs.isError() ? Hs.asError() : null;
-        if (ls.aborted) return as && (0, vQ.f)(Hs), Fs.gameBridge.send("leaveGame", {
+          }), Jx.mark("phase_libs"), (0, hx.matchmakeAndPlayMaybeUnloaded)(xx, Hx, Ox, rx, Kx, cx, Jx)
+        }(xx, Hx, Ox, Sx, Jx, cx, rx), ix = ox.isError() ? ox.asError() : null;
+        if (Jx.aborted) return ix && (0, JH.h)(ox), tx.gameBridge.send("leaveGame", {
           reloadPath: null
         }), null;
-        if (null !== as && void 0 !== as && as.debugResult.wQ) return console.log("Join cancelled:", as.message), null;
-        if (as) return Hs;
+        if (null !== ix && void 0 !== ix && ix.debugResult.rH) return console.log("Join cancelled:", ix.message), null;
+        if (ix) return ox;
         const {
-          gameNameWithVariation: Bs,
-          lobbyName: Os
-        } = Hs.getValue();
-        return LQ(), (0, MQ.V)().setGameViewShown(!0), vs.recordJoin(Bs, Os), (0, xs.g)(Bs), (0, cs.M)(), Hs
+          gameNameWithVariation: Xx,
+          lobbyName: Ix
+        } = ox.getValue();
+        return uH(), (0, IH.S)().setGameViewShown(!0), Sx.recordJoin(Xx, Ix), (0, nx.e)(Xx), (0, Px.M)(), ox
       }
-      return Ks && (0, ws.l)("updateRejoin"), (0, UQ.k)((async ws => {
-        Ts.mark("phase_prepared");
+      return cx && (0, Kx.j)("updateRejoin"), (0, tH.h)((async Kx => {
+        rx.mark("phase_prepared");
         try {
-          var Ds;
-          let Ts = ss,
-            Fs = await ls(Ts, Qs, fs, ws);
-          for (let ss = 0; Ks && ss < OQ.l; ss++) {
-            if (JQ(Fs)) {
-              if ("string" !== typeof Ts || !(0, qs.P)(Ts)) break;
-              ss = OQ.l - 1, (0, AQ.g)(ws)
+          var hx;
+          let rx = xx,
+            tx = await Jx(rx, Hx, Ox, Kx);
+          for (let xx = 0; cx && xx < iH.l; xx++) {
+            if (bH(tx)) {
+              if ("string" !== typeof rx || !(0, lx.I)(rx)) break;
+              xx = iH.l - 1, (0, XH.f)(Kx)
             }
-            if (!tQ(Fs) || !await (0, OQ.K)((0, OQ.p)(ss), ws)) break;
-            Ts = (0, OQ.t)(Ts, ss + 1, "string" === typeof Ts && (0, qs.P)(Ts)), Fs = await ls(Ts, Qs, fs, ws)
+            if (!GH(tx) || !await (0, iH.O)((0, iH.u)(xx), Kx)) break;
+            rx = (0, iH.v)(rx, xx + 1, "string" === typeof rx && (0, lx.I)(rx)), tx = await Jx(rx, Hx, Ox, Kx)
           }
-          return null !== (Ds = Fs) && void 0 !== Ds && Ds.isError() && (0, vQ.f)(Fs), Fs
-        } catch (vs) {
-          if ((0, FQ.reportClientError)("matchmake_failed", vs, "unexpected"), Fs.gameBridge.send("leaveGame", {
-              reloadPath: ws.aborted ? null : "/"
-            }), ws.aborted) return null;
-          throw vs
+          return null !== (hx = tx) && void 0 !== hx && hx.isError() && (0, JH.h)(tx), tx
+        } catch (Sx) {
+          if ((0, cH.reportClientError)("matchmake_failed", Sx, "unexpected"), tx.gameBridge.send("leaveGame", {
+              reloadPath: Kx.aborted ? null : "/"
+            }), Kx.aborted) return null;
+          throw Sx
         }
-      }), (async ss => {
-        var fs;
-        if (Ks) return;
-        const Ts = (0, cs.E)();
-        null !== Ts && (await Ts, ss.aborted) || (null !== (fs = us.b[Qs]) && void 0 !== fs && fs.playAdBeforeMatchmaking ? (gs.e.skipPlayWait(), await new Promise((ss => {
-          (0, cs.bb)((() => {
-            ss(!0)
+      }), (async xx => {
+        var Ox;
+        if (cx) return;
+        const rx = (0, Px.E)();
+        null !== rx && (await rx, xx.aborted) || (null !== (Ox = Qx.e[Hx]) && void 0 !== Ox && Ox.playAdBeforeMatchmaking ? (Lx.c.skipPlayWait(), await new Promise((xx => {
+          (0, Px.Y)((() => {
+            xx(!0)
           }), "video_start")
-        }))) : (0, cs.bb)((() => {}), "video_start"))
+        }))) : (0, Px.Y)((() => {}), "video_start"))
       }))
     }
 
-    function uQ() {
+    function QH() {
       const {
-        t: ss
-      } = (0, Hs.D)(), Qs = (0, vs.useNavigatePreserveSearch)(), fs = (0, Ts.s)(), ts = (0, Ts.B)(), Is = (0, Ks.useRef)({
-        t: ss,
-        navigate: Qs
+        t: xx
+      } = (0, ox.D)(), Hx = (0, Sx.useNavigatePreserveSearch)(), Ox = (0, rx.x)(), bx = (0, rx.C)(), mx = (0, cx.useRef)({
+        t: xx,
+        navigate: Hx
       });
-      Is.current = {
-        t: ss,
-        navigate: Qs
+      mx.current = {
+        t: xx,
+        navigate: Hx
       };
-      const xs = (0, Ks.useRef)("");
-      xs.current = fs.pathname + fs.search;
+      const nx = (0, cx.useRef)("");
+      nx.current = Ox.pathname + Ox.search;
       const {
-        gameState: ms,
-        clientEscMenuOptions: Vs
-      } = (0, ws.o)(["gameState", "clientEscMenuOptions"]), Es = (0, Ks.useRef)(null), zs = (0, Ks.useRef)(!1), Ws = (0, Ks.useRef)(!1), [Xs, Ss] = (0, Ks.useState)(0);
-      var QQ;
-      (0, ls.f)(MQ.d, (() => {
-        Ws.current = !0, Ss((ss => ss + 1))
-      })), (0, Ks.useEffect)((() => () => {
-        ys.k.oU("leftPlayPage")
-      }), []), (0, UQ.m)(), (0, UQ.n)(), QQ = eQ.G, (0, Ks.useEffect)((() => {
-        if (!QQ) return;
-        let ss = !0;
-        return (0, Ys.loadWasmPlay)().then((Qs => {
-          ss && os(Qs)
+        gameState: ex,
+        clientEscMenuOptions: Ex
+      } = (0, Kx.k)(["gameState", "clientEscMenuOptions"]), Rx = (0, cx.useRef)(null), Ux = (0, cx.useRef)(!1), wx = (0, cx.useRef)(!1), [Bx, kx] = (0, cx.useState)(0);
+      var vx;
+      (0, Jx.e)(IH.d, (() => {
+        wx.current = !0, kx((xx => xx + 1))
+      })), (0, cx.useEffect)((() => () => {
+        Ax.j.ao("leftPlayPage")
+      }), []), (0, tH.k)(), (0, tH.m)(), vx = NH.G, (0, cx.useEffect)((() => {
+        if (!vx) return;
+        let xx = !0;
+        return (0, qx.loadWasmPlay)().then((Hx => {
+          xx && Cx(Hx)
         })).catch((() => {})), () => {
-          var Qs;
-          ss = !1, Rs.wanted = !1, null === (Qs = Ps) || void 0 === Qs || Qs.setGamePackConfirm(null), Ps = null
+          var Hx;
+          xx = !1, Zx.wanted = !1, null === (Hx = gx) || void 0 === Hx || Hx.setGamePackConfirm(null), gx = null
         }
-      }), [QQ]), (0, Ks.useEffect)((() => {
-        var ss, Qs, Ts;
-        (0, Ds.needGameClientNow)();
-        const Ks = Ws.current;
-        Ws.current = !1;
+      }), [vx]), (0, cx.useEffect)((() => {
+        var xx, Hx, rx;
+        (0, hx.needGameClientNow)();
+        const cx = wx.current;
+        wx.current = !1;
         const {
-          t: ls,
-          navigate: Hs
-        } = Is.current, Gs = (0, wQ.e)(ts, fs.search);
-        if (ts.lobbyName && !new URLSearchParams(fs.search).has("lobby")) return void Hs(ZQ(Gs.gameNameWithVariation, Gs.lobbyName), {
+          t: Jx,
+          navigate: ox
+        } = mx.current, zx = (0, OH.c)(bx, Ox.search);
+        if (bx.lobbyName && !new URLSearchParams(Ox.search).has("lobby")) return void ox(FH(zx.gameNameWithVariation, zx.lobbyName), {
           replace: !0
         });
-        let Cs = Promise.resolve({
+        let Wx = Promise.resolve({
           shouldMatchmake: !0
         });
-        const ms = new AbortController;
-        if ("/play/discord-custom-lobby" === fs.pathname) {
-          const ss = ws.d.get("discordContext");
-          if (!ss) return void Hs("/");
-          Cs = Os.e.setupDiscordLobby(ss, "classic").then((() => ({
+        const ex = new AbortController;
+        if ("/play/discord-custom-lobby" === Ox.pathname) {
+          const xx = Kx.b.get("discordContext");
+          if (!xx) return void ox("/");
+          Wx = Ix.d.setupDiscordLobby(xx, "classic").then((() => ({
             shouldMatchmake: !0,
-            discordContext: ss
-          }))).catch((Qs => (console.error("Failed to setup discord lobby", Qs), {
+            discordContext: xx
+          }))).catch((Hx => (console.error("Failed to setup discord lobby", Hx), {
             shouldMatchmake: !1,
-            discordContext: ss
+            discordContext: xx
           })))
-        } else if (!Gs.gameNameWithVariation || !(0, qs.O)(Gs.gameNameWithVariation)) return console.error(`Valid game name with variation is required. Received ${Gs.gameNameWithVariation}`), void Hs(-1);
-        const Vs = Es.current;
-        if (!Ks && null !== Vs && Gs.gameNameWithVariation === Vs.gameNameWithVariation && Gs.lobbyName === Vs.lobbyName) return;
-        if (Fs.gameBridge.latest("connectedGame").replay) return void(0, UQ.j)(null);
-        if ("releaseCountdown" === (null === (ss = (0, ds.i)(Gs.gameNameWithVariation)) || void 0 === ss ? void 0 : ss.type)) return console.error(`Game hasn't been released yet: ${Gs.gameNameWithVariation}`), void Hs(-1);
-        const Xs = zs.current;
-        zs.current = !1, (0, cs.G)(), ws.d.set({
+        } else if (!zx.gameNameWithVariation || !(0, lx.G)(zx.gameNameWithVariation)) return console.error(`Valid game name with variation is required. Received ${zx.gameNameWithVariation}`), void ox(-1);
+        const Ex = Rx.current;
+        if (!cx && null !== Ex && zx.gameNameWithVariation === Ex.gameNameWithVariation && zx.lobbyName === Ex.lobbyName) return;
+        if (tx.gameBridge.latest("connectedGame").replay) return void(0, tH.f)(null);
+        if ("releaseCountdown" === (null === (xx = (0, Gx.i)(zx.gameNameWithVariation)) || void 0 === xx ? void 0 : xx.type)) return console.error(`Game hasn't been released yet: ${zx.gameNameWithVariation}`), void ox(-1);
+        const Bx = Ux.current;
+        Ux.current = !1, (0, Px.G)(), Kx.b.set({
           gameState: "loadingScreen"
         });
-        const Ps = function() {
-            Rs.wanted = !1;
-            const ss = {
+        const gx = function() {
+            Zx.wanted = !1;
+            const xx = {
               wanted: !0
             };
-            return Rs = ss, () => ss.wanted
+            return Zx = xx, () => xx.wanted
           }(),
-          Ss = new lQ.d,
-          QQ = Gs.gameNameWithVariation,
-          fQ = void 0 !== QQ && (0, ps.i)(QQ);
-        let FQ = Promise.resolve();
-        if (QQ && (eQ.G || fQ)) {
-          const ss = eQ.G ? Promise.all([(0, Ys.loadWasmPlay)(), Ms.userContextManager.getCurrentUserContext()]).then((ss => {
-            let [Qs, fs] = ss;
-            if (Ss.mark("phase_pack_begin"), Ps()) return os(Qs), Qs.packForGame(QQ, fs, Ps)
-          })) : async function(ss, Qs) {
-            await is.d.indexedDbValuesAreLoaded();
-            const fs = await Ms.userContextManager.getCurrentUserContext(),
-              Ts = (0, ps.m)(ss);
-            let ws;
+          kx = new hH.e,
+          vx = zx.gameNameWithVariation,
+          xH = void 0 !== vx && (0, sx.l)(vx);
+        let cH = Promise.resolve();
+        if (vx && (NH.G || xH)) {
+          const xx = NH.G ? Promise.all([(0, qx.loadWasmPlay)(), Nx.userContextManager.getCurrentUserContext()]).then((xx => {
+            let [Hx, Ox] = xx;
+            if (kx.mark("phase_pack_begin"), gx()) return Cx(Hx), Hx.packForGame(vx, Ox, gx)
+          })) : async function(xx, Hx) {
+            await px.c.indexedDbValuesAreLoaded();
+            const Ox = await Nx.userContextManager.getCurrentUserContext(),
+              rx = (0, sx.t)(xx);
+            let Kx;
             try {
-              ws = await sQ.c.getGame(fs, Ts, !0)
-            } catch (Fs) {
-              return void console.error("Failed to get game", Fs)
+              Kx = await yx.b.getGame(Ox, rx, !0)
+            } catch (tx) {
+              return void console.error("Failed to get game", tx)
             }
-            if (null !== Qs && void 0 !== Qs && Qs.aborted) return;
-            const Ds = ws.customTexturePackKey;
-            if (!Ds) return void(is.d.isUsingTemporaryTexturePack() && ((0, ns.reloadBloxd)(), await new Promise((() => {}))));
-            if (is.d.isUsingTemporaryTexturePack() && is.d.getTemporaryTexturePackSource() === Ds) return;
-            const Ks = Us.NotificationProvider.showCustomPopup({
-                body: ss => (0, bs.jsx)(TQ, {
-                  schematicId: Ts,
-                  texturePackKey: Ds,
-                  onClose: ss
+            if (null !== Hx && void 0 !== Hx && Hx.aborted) return;
+            const hx = Kx.customTexturePackKey;
+            if (!hx) return void(px.c.isUsingTemporaryTexturePack() && ((0, Tx.reloadBloxd)(), await new Promise((() => {}))));
+            if (px.c.isUsingTemporaryTexturePack() && px.c.getTemporaryTexturePackSource() === hx) return;
+            const cx = Dx.NotificationProvider.showCustomPopup({
+                body: xx => (0, Vx.jsx)(HH, {
+                  schematicId: rx,
+                  texturePackKey: hx,
+                  onClose: xx
                 }),
                 disableExitButton: !0,
                 disablePressBackgroundToClose: !0
               }),
-              ls = () => {
-                Ks.tearDownNotification()
+              Jx = () => {
+                cx.tearDownNotification()
               };
-            null === Qs || void 0 === Qs || Qs.addEventListener("abort", ls, {
+            null === Hx || void 0 === Hx || Hx.addEventListener("abort", Jx, {
               once: !0
-            }), await Ks.getResult(), null === Qs || void 0 === Qs || Qs.removeEventListener("abort", ls)
-          }(QQ, ms.signal), Qs = ss.catch((ss => {
-            console.error("Failed to check for custom texture pack", ss)
+            }), await cx.getResult(), null === Hx || void 0 === Hx || Hx.removeEventListener("abort", Jx)
+          }(vx, ex.signal), Hx = xx.catch((xx => {
+            console.error("Failed to check for custom texture pack", xx)
           })).then((() => {
-            Ss.mark("phase_pack")
+            kx.mark("phase_pack")
           }));
-          FQ = Qs;
-          const fs = eQ.G && !fQ ? (0, Ys.loadWasmPlay)().catch((() => {})) : Qs,
-            Ts = Cs;
-          Cs = fs.then((() => Ts))
+          cH = Hx;
+          const Ox = NH.G && !xH ? (0, qx.loadWasmPlay)().catch((() => {})) : Hx,
+            rx = Wx;
+          Wx = Ox.then((() => rx))
         }
-        eQ.G && (0, nQ.i)(FQ);
-        const vQ = {
-          wasm: eQ.G,
-          game: Gs.gameNameWithVariation,
-          custom: fQ,
-          lobbyName: null !== (Qs = Gs.lobbyName) && void 0 !== Qs ? Qs : null,
-          direct: null !== Gs.directJoinVmUrl && void 0 !== Gs.directJoinVmUrl,
-          discord: "/play/discord-custom-lobby" === fs.pathname,
-          adBeforeMatchmaking: void 0 !== QQ && !0 === (null === (Ts = us.b[QQ]) || void 0 === Ts ? void 0 : Ts.playAdBeforeMatchmaking),
-          afterAnother: null !== Es.current || (0, UQ.e)()
+        NH.G && (0, AH.i)(cH);
+        const JH = {
+          wasm: NH.G,
+          game: zx.gameNameWithVariation,
+          custom: xH,
+          lobbyName: null !== (Hx = zx.lobbyName) && void 0 !== Hx ? Hx : null,
+          direct: null !== zx.directJoinVmUrl && void 0 !== zx.directJoinVmUrl,
+          discord: "/play/discord-custom-lobby" === Ox.pathname,
+          adBeforeMatchmaking: void 0 !== vx && !0 === (null === (rx = Qx.e[vx]) || void 0 === rx ? void 0 : rx.playAdBeforeMatchmaking),
+          afterAnother: null !== Rx.current || (0, tH.c)()
         };
-        (0, HQ.k)(null), (0, aQ.e)();
-        const OQ = !(AQ = vQ).wasm || void 0 === AQ.game || AQ.custom || AQ.direct || AQ.discord || AQ.adBeforeMatchmaking || AQ.afterAnother ? null : () => {
-          (0, KQ.d)(function() {
-            var ss;
-            return null !== (ss = gs.e.playInputAt()) && void 0 !== ss ? ss : performance.now()
+        (0, SH.k)(null), (0, DH.c)();
+        const iH = !(XH = JH).wasm || void 0 === XH.game || XH.custom || XH.direct || XH.discord || XH.adBeforeMatchmaking || XH.afterAnother ? null : () => {
+          (0, KH.d)(function() {
+            var xx;
+            return null !== (xx = Lx.c.playInputAt()) && void 0 !== xx ? xx : performance.now()
           }()),
-          function(ss, Qs, fs, Ts) {
-            const ws = (0, HQ.h)();
-            Ds.matchmakingLibrariesPromise.then((ss => {
-              var fs;
-              null === (fs = ss.loadGameAheadOfCode) || void 0 === fs || fs.call(ss, Qs, Ts)
-            })).catch((() => {})), (0, HQ.k)({
-              key: (0, HQ.e)(ss, Qs),
-              settled: Promise.all([Ds.matchmakingLibrariesPromise, Ms.userContextManager.getCurrentUserContext()]).then((Ts => {
-                let [Ds, Ks] = Ts;
-                if ((0, HQ.h)() !== ws) throw new BQ;
-                if (void 0 === Ds.matchmakeForAhead) throw new Error("the matchmaking chunk has no matchmaking ahead");
-                return fs.mark("phase_ahead_sent"), Ds.matchmakeForAhead(ss, Qs, Ks).then((ss => (fs.mark("phase_ahead_answered", ss.at), ss)))
-              })).catch((ss => ({
-                result: ss instanceof BQ ? es.d.errorWithCode(ss.message, As.h.REQUEST_TO_MATCHMAKING, {
+          function(xx, Hx, Ox, rx) {
+            const Kx = (0, SH.i)();
+            hx.matchmakingLibrariesPromise.then((xx => {
+              var Ox;
+              null === (Ox = xx.loadGameAheadOfCode) || void 0 === Ox || Ox.call(xx, Hx, rx)
+            })).catch((() => {})), (0, SH.k)({
+              key: (0, SH.f)(xx, Hx),
+              settled: Promise.all([hx.matchmakingLibrariesPromise, Nx.userContextManager.getCurrentUserContext()]).then((rx => {
+                let [hx, cx] = rx;
+                if ((0, SH.i)() !== Kx) throw new oH;
+                if (void 0 === hx.matchmakeForAhead) throw new Error("the matchmaking chunk has no matchmaking ahead");
+                return Ox.mark("phase_ahead_sent"), hx.matchmakeForAhead(xx, Hx, cx).then((xx => (Ox.mark("phase_ahead_answered", xx.at), xx)))
+              })).catch((xx => ({
+                result: xx instanceof oH ? fx.e.errorWithCode(xx.message, jx.k.REQUEST_TO_MATCHMAKING, {
                   severity: "low",
-                  wQ: !0
-                }) : es.d.errorWithCode(String(ss), As.h.REQUEST_TO_MATCHMAKING, {
-                  error: ss,
+                  rH: !0
+                }) : fx.e.errorWithCode(String(xx), jx.k.REQUEST_TO_MATCHMAKING, {
+                  error: xx,
                   severity: "medium"
                 }),
                 at: performance.now()
               })))
             })
-          }(vQ.lobbyName, vQ.game, Ss, jQ)
+          }(JH.lobbyName, JH.game, kx, PH)
         };
-        var AQ;
-        const MQ = null !== Es.current;
-        Es.current = null, (0, UQ.j)(null);
-        const NQ = () => {
-          Xs ? (0, vs.navigateToHomePage)() : (zs.current = MQ, Hs(-1))
+        var XH;
+        const IH = null !== Rx.current;
+        Rx.current = null, (0, tH.f)(null);
+        const fH = () => {
+          Bx ? (0, Sx.navigateToHomePage)() : (Ux.current = IH, ox(-1))
         };
-        let cQ = !1;
-        const GQ = fs.pathname + fs.search,
-          jQ = () => !cQ && xs.current === GQ;
-        return (0, HQ.d)(Cs, OQ, (ss => {
+        let TH = !1;
+        const aH = Ox.pathname + Ox.search,
+          PH = () => !TH && nx.current === aH;
+        return (0, SH.c)(Wx, iH, (xx => {
           let {
-            shouldMatchmake: Qs,
-            discordContext: fs
-          } = ss;
-          jQ() && (Ss.mark("phase_gate"), Qs ? rQ(null !== fs && void 0 !== fs ? fs : Gs.lobbyName, fs ? "classic" : Gs.gameNameWithVariation, Gs.directJoinVmUrl, Ss).then((ss => {
-            if (null !== ss && jQ())
-              if (ss.isError()) {
-                var Qs, fs;
-                const Ts = ss.asError(),
-                  Ds = null !== (Qs = Ts.debugResult.severity) && void 0 !== Qs ? Qs : "high";
-                if (ys.k.oU("joinFailed", {
-                    step: null !== (fs = Ts.code) && void 0 !== fs ? fs : null,
-                    severity: Ds
-                  }), (0, yQ.c)(Ts.debugResult.error)) return void yQ.g.reload();
-                if (Ts.code === As.h.SHADER_PACK) return void(0, DQ.d)(Ts.message, Hs);
-                const Ks = ws.d.get("gameEntrySource"),
-                  vs = (0, rs.h)(),
-                  Os = Ts.code === As.h.INITIALISE_WEBGL ? (0, hs.e)() : null,
+            shouldMatchmake: Hx,
+            discordContext: Ox
+          } = xx;
+          PH() && (kx.mark("phase_gate"), Hx ? MH(null !== Ox && void 0 !== Ox ? Ox : zx.lobbyName, Ox ? "classic" : zx.gameNameWithVariation, zx.directJoinVmUrl, kx).then((xx => {
+            if (null !== xx && PH())
+              if (xx.isError()) {
+                var Hx, Ox;
+                const rx = xx.asError(),
+                  hx = null !== (Hx = rx.debugResult.severity) && void 0 !== Hx ? Hx : "high";
+                if (Ax.j.ao("joinFailed", {
+                    step: null !== (Ox = rx.code) && void 0 !== Ox ? Ox : null,
+                    severity: hx
+                  }), (0, jH.e)(rx.debugResult.error)) return void jH.i.reload();
+                if (rx.code === jx.k.SHADER_PACK) return void(0, rH.b)(rx.message, ox);
+                const cx = Kx.b.get("gameEntrySource"),
+                  Sx = (0, Mx.e)(),
+                  Ix = rx.code === jx.k.INITIALISE_WEBGL ? (0, Fx.e)() : null,
                   {
-                    error: Ms
-                  } = Ts.debugResult;
-                let es;
-                if ((0, Bs.e)(ls, Ts)) es = Promise.resolve(!1);
-                else if (null !== Os) es = (0, hs.m)(Os);
-                else if (Ms instanceof Ls.k) es = (0, Zs.f)(Ms);
+                    error: Nx
+                  } = rx.debugResult;
+                let fx;
+                if ((0, Xx.d)(Jx, rx)) fx = Promise.resolve(!1);
+                else if (null !== Ix) fx = (0, Fx.l)(Ix);
+                else if (Nx instanceof dx.m) fx = (0, ux.e)(Nx);
                 else {
-                  let ss;
-                  switch (Ds) {
+                  let xx;
+                  switch (hx) {
                     case "low":
-                      ss = "face-diagonal-mouth";
+                      xx = "face-diagonal-mouth";
                       break;
                     case "medium":
-                      ss = "face-worried";
+                      xx = "face-worried";
                       break;
                     case "high":
-                      ss = "face-dizzy"
+                      xx = "face-dizzy"
                   }
-                  const Qs = Ms instanceof hQ.h;
-                  let fs = (0, as.h)(Ts.message);
-                  Qs ? fs = ls("general:gameFilesStalled") : Ts.debugResult.gameServerUnreachable && (fs = ls((0, Ns.isMobile)() ? "general:gameServerUnreachableMobile" : "general:gameServerUnreachable"));
-                  es = Us.NotificationProvider.showPromptPopup({
-                    icon: ss,
-                    title: As.w[Ts.code],
-                    subtitle: (0, bs.jsxs)(bs.Fragment, {
-                      children: [fs, Ms instanceof Error && !Qs && (0, bs.jsx)("div", {
+                  const Hx = Nx instanceof YH.e;
+                  let Ox = (0, ix.g)(rx.message);
+                  Hx ? Ox = Jx("general:gameFilesStalled") : rx.debugResult.gameServerUnreachable && (Ox = Jx((0, ax.isMobile)() ? "general:gameServerUnreachableMobile" : "general:gameServerUnreachable"));
+                  fx = Dx.NotificationProvider.showPromptPopup({
+                    icon: xx,
+                    title: jx.B[rx.code],
+                    subtitle: (0, Vx.jsxs)(Vx.Fragment, {
+                      children: [Ox, Nx instanceof Error && !Hx && (0, Vx.jsx)("div", {
                         style: {
                           fontSize: "0.9rem",
                           paddingTop: "1rem"
                         },
-                        children: (0, bs.jsx)(ks.e, {
-                          errorString: Ms.stack
+                        children: (0, Vx.jsx)(Yx.e, {
+                          errorString: Nx.stack
                         })
                       })]
                     }),
-                    confirmText: ls("general:tryAgain"),
-                    cancelText: ls("general:cancel")
-                  }).getResult().then((ss => !0 === ss))
+                    confirmText: Jx("general:tryAgain"),
+                    cancelText: Jx("general:cancel")
+                  }).getResult().then((xx => !0 === xx))
                 }
-                es.then((ss => {
-                  if (ss) {
-                    (0, ws.l)(Ks);
-                    const ss = ZQ(Gs.gameNameWithVariation, Gs.lobbyName, vs);
-                    "low" === Ds ? Hs(ss) : (0, ns.reloadBloxd)(ss)
+                fx.then((xx => {
+                  if (xx) {
+                    (0, Kx.j)(cx);
+                    const xx = FH(zx.gameNameWithVariation, zx.lobbyName, Sx);
+                    "low" === hx ? ox(xx) : (0, Tx.reloadBloxd)(xx)
                   }
-                })), Fs.gameBridge.send("leaveGame", {
+                })), tx.gameBridge.send("leaveGame", {
                   reloadPath: "/"
-                }), NQ()
+                }), fH()
               } else {
                 const {
-                  gameNameWithVariation: Qs,
-                  lobbyName: fs
-                } = ss.getValue();
-                Es.current = {
-                  gameNameWithVariation: Qs,
-                  lobbyName: fs
+                  gameNameWithVariation: Hx,
+                  lobbyName: Ox
+                } = xx.getValue();
+                Rx.current = {
+                  gameNameWithVariation: Hx,
+                  lobbyName: Ox
                 };
-                const Ts = ZQ(Qs, fs);
-                Hs(Ts, {
+                const rx = FH(Hx, Ox);
+                ox(rx, {
                   replace: !0
                 })
               }
-          })).catch((ss => {
-            if (!jQ()) return;
-            ys.k.oU("joinFailed", {
+          })).catch((xx => {
+            if (!PH()) return;
+            Ax.j.ao("joinFailed", {
               step: null,
               severity: "unexpected"
             });
-            const Qs = (0, rs.h)();
-            Us.NotificationProvider.showPromptPopup({
+            const Hx = (0, Mx.e)();
+            Dx.NotificationProvider.showPromptPopup({
               icon: "face-dizzy",
               title: "Unexpected Error",
-              subtitle: (0, bs.jsxs)(bs.Fragment, {
-                children: [ls("homePage:pleaseCopyError"), (0, bs.jsx)("div", {
+              subtitle: (0, Vx.jsxs)(Vx.Fragment, {
+                children: [Jx("homePage:pleaseCopyError"), (0, Vx.jsx)("div", {
                   style: {
                     fontSize: "0.9rem",
                     paddingTop: "1rem"
                   },
-                  children: (0, bs.jsx)(ks.e, {
-                    errorString: ss.stack
+                  children: (0, Vx.jsx)(Yx.e, {
+                    errorString: xx.stack
                   })
                 })]
               }),
-              confirmText: ls("general:tryAgain"),
-              cancelText: ls("general:cancel")
-            }).getResult().then((ss => {
-              !0 === ss && (0, ns.reloadBloxd)(ZQ(Gs.gameNameWithVariation, Gs.lobbyName, Qs))
-            })), NQ()
-          })) : Hs(-1))
-        }), jQ), () => {
-          cQ = !0, ms.abort()
+              confirmText: Jx("general:tryAgain"),
+              cancelText: Jx("general:cancel")
+            }).getResult().then((xx => {
+              !0 === xx && (0, Tx.reloadBloxd)(FH(zx.gameNameWithVariation, zx.lobbyName, Hx))
+            })), fH()
+          })) : ox(-1))
+        }), PH), () => {
+          TH = !0, ex.abort()
         }
-      }), [ts, fs.search, fs.pathname, Xs]), (0, Ks.useEffect)((() => {
-        const ss = "inGame" === ms && (0, Cs.h)();
-        Vs.disableFullscreen && (0, Gs.c)() ? (0, Gs.i)() : Vs.disableFullscreen || !(0, Gs.f)() || ss || (0, Gs.o)({
+      }), [bx, Ox.search, Ox.pathname, Bx]), (0, cx.useEffect)((() => {
+        const xx = "inGame" === ex && (0, Wx.g)();
+        Ex.disableFullscreen && (0, zx.f)() ? (0, zx.k)() : Ex.disableFullscreen || !(0, zx.h)() || xx || (0, zx.p)({
           automatic: !0
         })
-      }), [ms, Vs]), (0, Ks.useEffect)((() => {
-        "inGame" === ms && LQ()
-      }), [ms, Vs]), (0, Ks.useEffect)((() => {
-        if ("inGame" !== ms) return;
-        const ss = (0, NQ.G)(LQ),
-          Qs = ((0, NQ.y)() && kQ(), (0, NQ.G)((ss => {
-            ss && kQ()
+      }), [ex, Ex]), (0, cx.useEffect)((() => {
+        "inGame" === ex && uH()
+      }), [ex, Ex]), (0, cx.useEffect)((() => {
+        if ("inGame" !== ex) return;
+        const xx = (0, fH.F)(uH),
+          Hx = ((0, fH.y)() && WH(), (0, fH.F)((xx => {
+            xx && WH()
           })));
         return () => {
-          ss(), Qs()
+          xx(), Hx()
         }
-      }), [ms]), (0, Ks.useEffect)((() => {
-        "inGame" !== ms && ws.d.set({
+      }), [ex]), (0, cx.useEffect)((() => {
+        "inGame" !== ex && Kx.b.set({
           openInGameMenuName: null
         })
-      }), [ms]);
-      const fQ = function(ss) {
-        const Qs = (0, ws.j)(ss),
-          [fs, Ts] = (0, Ks.useState)(0),
-          [Ds, Fs] = (0, Ks.useState)(!1);
-        (0, ls.f)("gameJoined", (() => {
-          (0, ws.j)(ws.d.get("gameState")) && (Ts((ss => ss + 1)), Fs(!0))
-        })), (0, Ks.useEffect)((() => {
-          Qs || Fs(!1)
-        }), [Qs]);
-        const vs = "inGame" === ss;
+      }), [ex]);
+      const xH = function(xx) {
+        const Hx = (0, Kx.f)(xx),
+          [Ox, rx] = (0, cx.useState)(0),
+          [hx, tx] = (0, cx.useState)(!1);
+        (0, Jx.e)("gameJoined", (() => {
+          (0, Kx.f)(Kx.b.get("gameState")) && (rx((xx => xx + 1)), tx(!0))
+        })), (0, cx.useEffect)((() => {
+          Hx || tx(!1)
+        }), [Hx]);
+        const Sx = "inGame" === xx;
         return {
-          mounted: vs || Qs && Ds,
-          shown: vs,
-          key: fs
+          mounted: Sx || Hx && hx,
+          shown: Sx,
+          key: Ox
         }
-      }(ms);
-      return (0, bs.jsx)(bs.Fragment, {
-        children: fQ.mounted && (0, bs.jsx)(Ds.InGameUi, {
-          shown: fQ.shown
-        }, fQ.key)
+      }(ex);
+      return (0, Vx.jsx)(Vx.Fragment, {
+        children: xH.mounted && (0, Vx.jsx)(hx.InGameUi, {
+          shown: xH.shown
+        }, xH.key)
       })
     }
   },
-  6116: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => ws
+  6185: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => Kx
     });
-    var Ts = fs(1272);
-    async function ws(ss) {
-      const Qs = await fetch(`${Ts.clientSideServerUrls.s3Url}/${ss}`, {
+    var rx = Ox(1373);
+    async function Kx(xx) {
+      const Hx = await fetch(`${rx.clientSideServerUrls.s3Url}/${xx}`, {
         headers: {
           Accept: "application/json"
         }
       });
-      if (404 === Qs.status || 403 === Qs.status) return null;
-      if (!Qs.ok) throw new Error(`Failed to download the texture pack (${Qs.status})`);
-      return await Qs.json()
+      if (404 === Hx.status || 403 === Hx.status) return null;
+      if (!Hx.ok) throw new Error(`Failed to download the texture pack (${Hx.status})`);
+      return await Hx.json()
     }
   },
-  10342: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => Ms,
-      h: () => ys
+  10435: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => Nx,
+      f: () => Ax
     });
-    var Ts = fs(155),
-      ws = fs(192),
-      Ds = fs(1132),
-      Ks = fs(1146),
-      ls = fs(1303),
-      Fs = fs(2147),
-      vs = fs(3403),
-      Us = fs(1653),
-      Hs = fs(1521),
-      as = fs(1192),
-      Bs = fs(10348),
-      Os = fs(1672),
-      As = fs(1702);
+    var rx = Ox(170),
+      Kx = Ox(212),
+      hx = Ox(1235),
+      cx = Ox(1243),
+      Jx = Ox(1399),
+      tx = Ox(2318),
+      Sx = Ox(3528),
+      Dx = Ox(1824),
+      ox = Ox(1662),
+      ix = Ox(1294),
+      Xx = Ox(10444),
+      Ix = Ox(1844),
+      jx = Ox(1872);
 
-    function Ms(ss, Qs) {
-      const fs = !0 === Qs.debugResult.gameRefused,
-        Ds = fs || Qs.code === Ts.h.REQUEST_TO_MATCHMAKING ? (0, Bs.j)(Qs.message) : null;
-      if (null !== Ds) return cs(ss, ss((0, Bs.o)(Ds)), ss(Bs.n[Ds])), !0;
-      if (fs) return async function(ss) {
+    function Nx(xx, Hx) {
+      const Ox = !0 === Hx.debugResult.gameRefused,
+        hx = Ox || Hx.code === rx.k.REQUEST_TO_MATCHMAKING ? (0, Xx.j)(Hx.message) : null;
+      if (null !== hx) return Px(xx, xx((0, Xx.p)(hx)), xx(Xx.m[hx])), !0;
+      if (Ox) return async function(xx) {
         const {
-          gameNameWithVariation: Qs,
-          lobbyName: fs,
-          shownLobbyName: Ts
-        } = Fs.gameBridge.latest("connectedGame"), ws = "classic" === Qs && (0, ls.N)(fs) ? Ts : await (0, vs.e)(ss, Qs, fs);
-        return "" !== ws ? ss("general:cantJoinGame", {
-          game: ws
-        }) : ss("general:cantJoinThisGame")
-      }(ss).then((fs => {
-        cs(ss, fs, Qs.message)
+          gameNameWithVariation: Hx,
+          lobbyName: Ox,
+          shownLobbyName: rx
+        } = tx.gameBridge.latest("connectedGame"), Kx = "classic" === Hx && (0, Jx.C)(Ox) ? rx : await (0, Sx.f)(xx, Hx, Ox);
+        return "" !== Kx ? xx("general:cantJoinGame", {
+          game: Kx
+        }) : xx("general:cantJoinThisGame")
+      }(xx).then((Ox => {
+        Px(xx, Ox, Hx.message)
       })), !0;
       const {
-        joinFailure: Ks
-      } = Qs.debugResult, Us = "refused" === (null === Ks || void 0 === Ks ? void 0 : Ks.at) ? Ks.code : null;
-      return Us === ws.e.schematicNotPublished.code ? (async function(ss, Qs) {
-        const fs = es(),
-          Ts = await Ns(fs);
-        if (null === Ts || Ts.gamePublished) return void cs(ss, ss("general:cantJoinThisGame"), Qs);
-        await ns(ss, "rocket-launch", ss("studio:gameNotPublishedTitle", {
-          game: Ts.name
-        }), ss("studio:publishInStudio"), fs)
-      }(ss, Qs.message), !0) : (Us === ws.e.schematicBanned.code || Us === ws.e.customGameTakenDown.code) && (Ns(es()).then((Qs => {
-        ys(ss, Qs)
+        joinFailure: cx
+      } = Hx.debugResult, Dx = "refused" === (null === cx || void 0 === cx ? void 0 : cx.at) ? cx.code : null;
+      return Dx === Kx.e.schematicNotPublished.code ? (async function(xx, Hx) {
+        const Ox = fx(),
+          rx = await ax(Ox);
+        if (null === rx || rx.gamePublished) return void Px(xx, xx("general:cantJoinThisGame"), Hx);
+        await Tx(xx, "rocket-launch", xx("studio:gameNotPublishedTitle", {
+          game: rx.name
+        }), xx("studio:publishInStudio"), Ox)
+      }(xx, Hx.message), !0) : (Dx === Kx.e.schematicBanned.code || Dx === Kx.e.customGameTakenDown.code) && (ax(fx()).then((Hx => {
+        Ax(xx, Hx)
       })), !0)
     }
 
-    function ys(ss, Qs) {
-      !0 !== (null === Qs || void 0 === Qs ? void 0 : Qs.takenDown) ? cs(ss, ss("general:cantJoinThisGame"), ws.e.customGameTakenDown.text) : ns(ss, "lock", ss("studio:gameTakenDownTitle", {
-        game: Qs.name
-      }), ss("studio:viewInStudio"), Qs.schematicId)
+    function Ax(xx, Hx) {
+      !0 !== (null === Hx || void 0 === Hx ? void 0 : Hx.takenDown) ? Px(xx, xx("general:cantJoinThisGame"), Kx.e.customGameTakenDown.text) : Tx(xx, "lock", xx("studio:gameTakenDownTitle", {
+        game: Hx.name
+      }), xx("studio:viewInStudio"), Hx.schematicId)
     }
 
-    function es() {
-      return (0, Ds.m)(Fs.gameBridge.latest("connectedGame").gameNameWithVariation)
+    function fx() {
+      return (0, hx.t)(tx.gameBridge.latest("connectedGame").gameNameWithVariation)
     }
-    async function ns(ss, Qs, fs, Ts, ws) {
-      !0 === await Hs.NotificationProvider.showPromptPopup({
-        icon: Qs,
-        title: fs,
-        confirmText: Ts,
-        cancelText: ss("general:cancel")
-      }).getResult() && (0, Os.navigatePreserveSearch)((0, As.r)((0, Ks.b)(ws), "manage"))
+    async function Tx(xx, Hx, Ox, rx, Kx) {
+      !0 === await ox.NotificationProvider.showPromptPopup({
+        icon: Hx,
+        title: Ox,
+        confirmText: rx,
+        cancelText: xx("general:cancel")
+      }).getResult() && (0, Ix.navigatePreserveSearch)((0, jx.r)((0, cx.d)(Kx), "manage"))
     }
-    async function Ns(ss) {
+    async function ax(xx) {
       try {
-        return await Us.c.getGame(await as.userContextManager.getCurrentUserContext(), ss, !0)
-      } catch (Qs) {
-        return (0, Us.g)(Qs) || console.error(`Failed to get game ${ss}`, Qs), null
+        return await Dx.b.getGame(await ix.userContextManager.getCurrentUserContext(), xx, !0)
+      } catch (Hx) {
+        return (0, Dx.e)(Hx) || console.error(`Failed to get game ${xx}`, Hx), null
       }
     }
 
-    function cs(ss, Qs, fs) {
-      Hs.NotificationProvider.showPromptPopup({
+    function Px(xx, Hx, Ox) {
+      ox.NotificationProvider.showPromptPopup({
         icon: "lock",
-        title: Qs,
-        subtitle: fs,
-        confirmText: ss("general:ok"),
+        title: Hx,
+        subtitle: Ox,
+        confirmText: xx("general:ok"),
         cancelText: ""
       })
     }
   },
-  10373: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => Ks
+  10471: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => cx
     });
-    var Ts = fs(1481),
-      ws = fs(1303),
-      Ds = fs(641);
+    var rx = Ox(1622),
+      Kx = Ox(1399),
+      hx = Ox(730);
 
-    function Ks(ss) {
-      return ss = function(ss, Qs) {
-        var fs;
-        const Ts = new URLSearchParams(Qs),
-          ws = Ts.get("lobby"),
-          Ds = Ts.get("vm"),
-          Ks = null !== (fs = ws) && void 0 !== fs ? fs : ss.lobbyName,
-          ls = null !== Ds && void 0 !== Ds ? Ds : ss.directJoinVmUrl;
-        if (Ks === ss.lobbyName && ls === ss.directJoinVmUrl) return ss;
+    function cx(xx) {
+      return xx = function(xx, Hx) {
+        var Ox;
+        const rx = new URLSearchParams(Hx),
+          Kx = rx.get("lobby"),
+          hx = rx.get("vm"),
+          cx = null !== (Ox = Kx) && void 0 !== Ox ? Ox : xx.lobbyName,
+          Jx = null !== hx && void 0 !== hx ? hx : xx.directJoinVmUrl;
+        if (cx === xx.lobbyName && Jx === xx.directJoinVmUrl) return xx;
         return {
-          ...ss,
-          lobbyName: Ks,
-          directJoinVmUrl: ls
+          ...xx,
+          lobbyName: cx,
+          directJoinVmUrl: Jx
         }
-      }(ss, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ""), ss = function(ss) {
-        if ((0, Ds.O)(ss.directJoinVmUrl)) return ss;
-        const Qs = (0, ws.$)(ss.directJoinVmUrl);
-        null === Qs && (ss.directJoinVmUrl = void 0);
-        return ss
-      }(ss = function(ss) {
-        if ((0, Ds.O)(ss.gameNameWithVariation)) return ss;
-        return ss.gameNameWithVariation = (0, Ts.l)(ss.gameNameWithVariation), ss
-      }(ss))
+      }(xx, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ""), xx = function(xx) {
+        if ((0, hx.O)(xx.directJoinVmUrl)) return xx;
+        const Hx = (0, Kx.X)(xx.directJoinVmUrl);
+        null === Hx && (xx.directJoinVmUrl = void 0);
+        return xx
+      }(xx = function(xx) {
+        if ((0, hx.O)(xx.gameNameWithVariation)) return xx;
+        return xx.gameNameWithVariation = (0, rx.o)(xx.gameNameWithVariation), xx
+      }(xx))
     }
   },
-  10371: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => ws,
-      e: () => Ks
+  10464: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => Kx,
+      g: () => cx
     });
-    var Ts = fs(179);
-    class ws {
+    var rx = Ox(195);
+    class Kx {
       constructor() {
         this.marks = new Map, this.fromTap = !1
       }
-      mark(ss) {
-        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        this.marks.has(ss) || this.marks.set(ss, Qs)
+      mark(xx) {
+        let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        this.marks.has(xx) || this.marks.set(xx, Hx)
       }
       marked() {
-        return Ts.Q.flatMap((ss => {
-          var Qs;
-          const fs = null !== (Qs = this.marks.get(ss)) && void 0 !== Qs ? Qs : Ds.marks.get(ss);
-          return void 0 === fs ? [] : [
-            [ss, fs]
+        return rx.N.flatMap((xx => {
+          var Hx;
+          const Ox = null !== (Hx = this.marks.get(xx)) && void 0 !== Hx ? Hx : hx.marks.get(xx);
+          return void 0 === Ox ? [] : [
+            [xx, Ox]
           ]
         }))
       }
     }
-    const Ds = new ws;
+    const hx = new Kx;
 
-    function Ks(ss) {
-      Ds.mark(ss)
+    function cx(xx) {
+      hx.mark(xx)
     }
   },
-  10352: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => As,
-      f: () => Os,
-      h: () => Bs,
-      l: () => as
+  10446: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => jx,
+      c: () => Ix,
+      e: () => Xx,
+      i: () => ix
     });
-    const Ts = {
+    const rx = {
       reason: "matchNotKept"
     };
-    const ws = "replays/m/",
-      Ds = "A-Za-z0-9_",
-      Ks = new RegExp(`^${ws.replace(/\//g,"\\/")}\\d{8}\\/[${Ds}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
-    var ls = fs(155),
-      Fs = fs(1653),
-      vs = fs(106),
-      Us = fs(1192),
-      Hs = fs(10361);
+    const Kx = "replays/m/",
+      hx = "A-Za-z0-9_",
+      cx = new RegExp(`^${Kx.replace(/\//g,"\\/")}\\d{8}\\/[${hx}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+    var Jx = Ox(170),
+      tx = Ox(1824),
+      Sx = Ox(107),
+      Dx = Ox(1294),
+      ox = Ox(10452);
 
-    function as() {
-      const ss = vs.currentUrl.getSearchParam(vs.MATCH_REPLAY_PARAM);
-      return null === ss ? null : (vs.currentUrl.removeSearchParam(vs.MATCH_REPLAY_PARAM), function(ss) {
-        return "string" === typeof ss && Ks.test(ss)
-      }(ss) ? ss : null)
+    function ix() {
+      const xx = Sx.currentUrl.getSearchParam(Sx.MATCH_REPLAY_PARAM);
+      return null === xx ? null : (Sx.currentUrl.removeSearchParam(Sx.MATCH_REPLAY_PARAM), function(xx) {
+        return "string" === typeof xx && cx.test(xx)
+      }(xx) ? xx : null)
     }
 
-    function Bs() {
-      return vs.currentUrl.getSearchParam(vs.MATCH_REPLAY_PARAM)
+    function Xx() {
+      return Sx.currentUrl.getSearchParam(Sx.MATCH_REPLAY_PARAM)
     }
 
-    function Os(ss) {
-      let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Bs();
-      if (null === Qs) return ss;
-      const fs = new URL(ss, window.location.origin);
-      return fs.searchParams.set(vs.MATCH_REPLAY_PARAM, Qs), fs.pathname + fs.search + fs.hash
+    function Ix(xx) {
+      let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Xx();
+      if (null === Hx) return xx;
+      const Ox = new URL(xx, window.location.origin);
+      return Ox.searchParams.set(Sx.MATCH_REPLAY_PARAM, Hx), Ox.pathname + Ox.search + Ox.hash
     }
-    async function As(ss) {
-      (0, Hs.e)(Hs.b.matchDownloading);
+    async function jx(xx) {
+      (0, ox.h)(ox.d.matchDownloading);
       try {
         return {
-          bytes: await Fs.c.getMatchReplay(await Us.userContextManager.getCurrentUserContext(), ss),
+          bytes: await tx.b.getMatchReplay(await Dx.userContextManager.getCurrentUserContext(), xx),
           source: {
-            fileName: ss.slice(ss.lastIndexOf("/") + 1)
+            fileName: xx.slice(xx.lastIndexOf("/") + 1)
           }
         }
-      } catch (fs) {
-        const ss = fs instanceof ls.d && 435 === fs.httpCode && ("object" === typeof(Qs = fs.responseBody) && null !== Qs && Qs.reason === Ts.reason) ? Hs.b.matchNotKept : Hs.b.matchDownloadFailed;
-        throw new Error(ss.text, {
-          cause: fs
+      } catch (Ox) {
+        const xx = Ox instanceof Jx.c && 435 === Ox.httpCode && ("object" === typeof(Hx = Ox.responseBody) && null !== Hx && Hx.reason === rx.reason) ? ox.d.matchNotKept : ox.d.matchDownloadFailed;
+        throw new Error(xx.text, {
+          cause: Ox
         })
       } finally {
-        (0, Hs.c)(Hs.b.matchDownloading)
+        (0, ox.f)(ox.d.matchDownloading)
       }
-      var Qs
+      var Hx
     }
   },
-  10361: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => Ks,
-      c: () => vs,
-      e: () => Us,
-      g: () => Fs
+  10452: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => cx,
+      f: () => Sx,
+      h: () => Dx,
+      i: () => tx
     });
-    var Ts = fs(28);
-    const ws = 1500,
-      Ds = 1e3,
-      Ks = {
+    var rx = Ox(21);
+    const Kx = 1500,
+      hx = 1e3,
+      cx = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -968,314 +968,314 @@ export const modules = {
           type: "Error"
         }
       },
-      ls = new Set(Object.values(Ks).filter((ss => "Error" === ss.type)).map((ss => ss.text)));
+      Jx = new Set(Object.values(cx).filter((xx => "Error" === xx.type)).map((xx => xx.text)));
 
-    function Fs(ss) {
-      return ss instanceof Error && ls.has(ss.message) ? ss.message : void 0
+    function tx(xx) {
+      return xx instanceof Error && Jx.has(xx.message) ? xx.message : void 0
     }
 
-    function vs(ss) {
-      Ts.k.oU("hideBottomMessage", ss.text)
+    function Sx(xx) {
+      rx.j.ao("hideBottomMessage", xx.text)
     }
 
-    function Us(ss) {
-      var Qs;
-      const fs = null !== (Qs = ss.timeoutMs) && void 0 !== Qs ? Qs : "Error" === ss.type ? ws : Ds;
-      Ts.k.oU("showBottomMessage", {
-        message: ss.text,
-        timeoutLength: fs,
-        type: ss.type
+    function Dx(xx) {
+      var Hx;
+      const Ox = null !== (Hx = xx.timeoutMs) && void 0 !== Hx ? Hx : "Error" === xx.type ? Kx : hx;
+      rx.j.ao("showBottomMessage", {
+        message: xx.text,
+        timeoutLength: Ox,
+        type: xx.type
       })
     }
   },
-  10391: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => Ds,
-      i: () => ws
+  10492: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => hx,
+      i: () => Kx
     });
-    let Ts = Promise.resolve();
+    let rx = Promise.resolve();
 
-    function ws(ss) {
-      Ts = ss
+    function Kx(xx) {
+      rx = xx
     }
 
-    function Ds() {
-      return Ts
+    function hx() {
+      return rx
     }
   },
-  10383: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => vs,
-      e: () => Ds,
-      h: () => ls,
-      k: () => Ks,
-      n: () => Fs
+  10478: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => Sx,
+      f: () => hx,
+      i: () => Jx,
+      k: () => cx,
+      l: () => tx
     });
-    let Ts = null,
-      ws = 0;
+    let rx = null,
+      Kx = 0;
 
-    function Ds(ss, Qs) {
-      return `${Qs}\n${null!==ss&&void 0!==ss?ss:""}`
+    function hx(xx, Hx) {
+      return `${Hx}\n${null!==xx&&void 0!==xx?xx:""}`
     }
 
-    function Ks(ss) {
-      null === ss && ws++, Ts = ss
+    function cx(xx) {
+      null === xx && Kx++, rx = xx
     }
 
-    function ls() {
-      return ws
+    function Jx() {
+      return Kx
     }
 
-    function Fs(ss) {
-      const Qs = Ts;
-      return Ts = null, null !== Qs && Qs.key === ss ? Qs.settled : null
+    function tx(xx) {
+      const Hx = rx;
+      return rx = null, null !== Hx && Hx.key === xx ? Hx.settled : null
     }
 
-    function vs(ss, Qs, fs, Ts) {
-      let ws = !1;
-      const Ds = () => {
-        null !== Qs && !ws && Ts() && (ws = !0, Qs())
+    function Sx(xx, Hx, Ox, rx) {
+      let Kx = !1;
+      const hx = () => {
+        null !== Hx && !Kx && rx() && (Kx = !0, Hx())
       };
-      null !== Qs && setTimeout(Ds, 0), ss.then((ss => {
-        Ds(), fs(ss)
+      null !== Hx && setTimeout(hx, 0), xx.then((xx => {
+        hx(), Ox(xx)
       }))
     }
   },
-  10368: (ss, Qs, fs) => {
-    fs.r(Qs), fs.d(Qs, {
-      importClientLoad: () => Hs,
-      loadWasmPlay: () => Os,
-      loadWasmPlayAhead: () => As,
-      loadWasmPreviews: () => Ms
+  10457: (xx, Hx, Ox) => {
+    Ox.r(Hx), Ox.d(Hx, {
+      importClientLoad: () => ox,
+      loadWasmPlay: () => Ix,
+      loadWasmPlayAhead: () => jx,
+      loadWasmPreviews: () => Nx
     });
-    var Ts = fs(4600),
-      ws = fs(3121),
-      Ds = fs(2369),
-      Ks = fs(5729),
-      ls = fs(5045),
-      Fs = fs(5746),
-      vs = fs(10371);
-    let Us = null;
+    var rx = Ox(4662),
+      Kx = Ox(3279),
+      hx = Ox(2559),
+      cx = Ox(5753),
+      Jx = Ox(5085),
+      tx = Ox(5768),
+      Sx = Ox(10464);
+    let Dx = null;
 
-    function Hs() {
-      return Promise.all([fs.e(92), fs.e(106), fs.e(247), fs.e(246), fs.e(157), fs.e(154), fs.e(254), fs.e(72)]).then((() => fs(43069)))
+    function ox() {
+      return Promise.all([Ox.e(92), Ox.e(106), Ox.e(247), Ox.e(246), Ox.e(157), Ox.e(154), Ox.e(254), Ox.e(72)]).then((() => Ox(43409)))
     }
 
-    function as() {
-      return Promise.all([fs.e(89), fs.e(92), fs.e(106), fs.e(247), fs.e(246), fs.e(157), fs.e(154), fs.e(226), fs.e(182), fs.e(249), fs.e(104), fs.e(235), fs.e(254), fs.e(77)]).then((() => fs(43095)))
+    function ix() {
+      return Promise.all([Ox.e(89), Ox.e(92), Ox.e(106), Ox.e(247), Ox.e(246), Ox.e(157), Ox.e(154), Ox.e(226), Ox.e(182), Ox.e(249), Ox.e(104), Ox.e(235), Ox.e(254), Ox.e(77)]).then((() => Ox(43446)))
     }
 
-    function Bs() {
-      Promise.all([fs.e(86), fs.e(90), fs.e(87), fs.e(88), fs.e(89), fs.e(106), fs.e(103), fs.e(313), fs.e(216), fs.e(287), fs.e(252), fs.e(235), fs.e(56)]).then((() => fs(43237))).catch((() => {}))
+    function Xx() {
+      Promise.all([Ox.e(86), Ox.e(90), Ox.e(87), Ox.e(88), Ox.e(89), Ox.e(106), Ox.e(103), Ox.e(313), Ox.e(216), Ox.e(287), Ox.e(252), Ox.e(235), Ox.e(56)]).then((() => Ox(43602))).catch((() => {}))
     }
 
-    function Os() {
-      return Ks.e.cancelDownloadForJoin(), (0, ls.e)(), (0, ws.e)(), (0, Fs.f)(), (0, Ds.i)(), Bs(), Hs().then((ss => {
+    function Ix() {
+      return cx.c.cancelDownloadForJoin(), (0, Jx.b)(), (0, Kx.g)(), (0, tx.d)(), (0, hx.h)(), Xx(), ox().then((xx => {
         let {
-          startJoinLoad: Qs
-        } = ss;
-        Qs()
-      }), (() => {})), Us ??= as().then((ss => ((0, vs.e)("phase_chunk"), ss.startWasmPlay(), (0, vs.e)("phase_start"), ss.followPageUiPack((ss => {
-        Ts.d.showGamePack(ss)
-      })), ss)), (ss => {
-        throw Us = null, ss
-      })), Us
+          startJoinLoad: Hx
+        } = xx;
+        Hx()
+      }), (() => {})), Dx ??= ix().then((xx => ((0, Sx.g)("phase_chunk"), xx.startWasmPlay(), (0, Sx.g)("phase_start"), xx.followPageUiPack((xx => {
+        rx.c.showGamePack(xx)
+      })), xx)), (xx => {
+        throw Dx = null, xx
+      })), Dx
     }
 
-    function As() {
-      return Bs(), fs.e(127).then((() => fs(43269))).catch((() => {})), as().then((() => {
-        (0, vs.e)("phase_chunk")
+    function jx() {
+      return Xx(), Ox.e(127).then((() => Ox(43636))).catch((() => {})), ix().then((() => {
+        (0, Sx.g)("phase_chunk")
       }))
     }
 
-    function Ms() {
-      return as().then((ss => {
-        ss.startWasmPreviews(), ss.prefetchWasmPreviews()
+    function Nx() {
+      return ix().then((xx => {
+        xx.startWasmPreviews(), xx.prefetchWasmPreviews()
       }))
     }
   },
-  10380: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => vs,
-      f: () => Us
+  10473: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => Sx,
+      h: () => Dx
     });
-    var Ts = fs(155),
-      ws = fs(1949),
-      Ds = fs(4701),
-      Ks = fs(5289),
-      ls = fs(1914);
-    const Fs = new WeakSet;
+    var rx = Ox(170),
+      Kx = Ox(2119),
+      hx = Ox(4754),
+      cx = Ox(5339),
+      Jx = Ox(2073);
+    const tx = new WeakSet;
 
-    function vs(ss) {
-      return !0 !== ss.wQ && !(0, ls.c)(ss.error)
+    function Sx(xx) {
+      return !0 !== xx.rH && !(0, Jx.e)(xx.error)
     }
 
-    function Us(ss) {
-      const Qs = ss.asError(),
+    function Dx(xx) {
+      const Hx = xx.asError(),
         {
-          debugResult: fs
-        } = Qs;
-      if (Fs.has(fs) || !vs(fs)) return;
-      Fs.add(fs), console.log("Failed to join lobby:", Qs.message);
-      const ls = "timedOut" === fs.gameServerUnreachable;
-      (0, ws.reportClientError)("matchmake_failed", Qs.message, ls ? "CONNECT_TO_GAME_SERVER_TIMEOUT" : Ts.h[Qs.code]);
+          debugResult: Ox
+        } = Hx;
+      if (tx.has(Ox) || !Sx(Ox)) return;
+      tx.add(Ox), console.log("Failed to join lobby:", Hx.message);
+      const Jx = "timedOut" === Ox.gameServerUnreachable;
+      (0, Kx.reportClientError)("matchmake_failed", Hx.message, Jx ? "CONNECT_TO_GAME_SERVER_TIMEOUT" : rx.k[Hx.code]);
       const {
-        error: Us
-      } = fs;
-      if (Us instanceof Ds.k && "default" !== Us.packSource) {
-        const ss = (0, Ks.d)("js", "game" === Us.packSource ? "game" : "page", (0, Ks.f)(Us));
-        (0, ws.reportClientError)("texture_pack", Us, ss)
+        error: Dx
+      } = Ox;
+      if (Dx instanceof hx.m && "default" !== Dx.packSource) {
+        const xx = (0, cx.g)("js", "game" === Dx.packSource ? "game" : "page", (0, cx.k)(Dx));
+        (0, Kx.reportClientError)("texture_pack", Dx, xx)
       }
     }
   },
-  10348: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => Ds,
-      h: () => Ks,
-      j: () => ls,
-      n: () => vs,
-      o: () => Fs
+  10444: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => hx,
+      i: () => cx,
+      j: () => Jx,
+      m: () => Sx,
+      p: () => tx
     });
-    var Ts = fs(192),
-      ws = fs(5674);
+    var rx = Ox(212),
+      Kx = Ox(5712);
 
-    function Ds(ss) {
-      return Ks(ss) === Ts.e.gameOrPluginOnPlayerAuthRejected.code
+    function hx(xx) {
+      return cx(xx) === rx.e.gameOrPluginOnPlayerAuthRejected.code
     }
 
-    function Ks(ss) {
-      return "object" === typeof ss && null !== ss ? ss.code : void 0
+    function cx(xx) {
+      return "object" === typeof xx && null !== xx ? xx.code : void 0
     }
 
-    function ls(ss) {
-      var Qs;
-      return null !== (Qs = Object.keys(ws.c).find((Qs => ws.c[Qs] === ss))) && void 0 !== Qs ? Qs : null
+    function Jx(xx) {
+      var Hx;
+      return null !== (Hx = Object.keys(Kx.d).find((Hx => Kx.d[Hx] === xx))) && void 0 !== Hx ? Hx : null
     }
 
-    function Fs(ss) {
-      return "notWhitelisted" === ss ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    function tx(xx) {
+      return "notWhitelisted" === xx ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
     }
-    const vs = {
+    const Sx = {
       private: "customLobby:cantJoinPrivate",
       notWhitelisted: "customLobby:cantJoinNotWhitelisted",
       banned: "customLobby:cantJoinBanned",
       adminLocked: "customLobby:cantJoinAdminLocked"
     }
   },
-  10333: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => vs,
-      h: () => Fs
+  10426: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => Sx,
+      g: () => tx
     });
-    var Ts = fs(351);
+    var rx = Ox(409);
 
-    function ws(ss) {
-      if (!ss.startsWith("{")) return ss;
-      let Qs;
+    function Kx(xx) {
+      if (!xx.startsWith("{")) return xx;
+      let Hx;
       try {
-        Qs = JSON.parse(ss)
+        Hx = JSON.parse(xx)
       } catch {
-        return ss
+        return xx
       }
-      return function(ss) {
-        if (null === (0, Ts.Je)(ss)) return !1;
+      return function(xx) {
+        if (null === (0, rx.we)(xx)) return !1;
         const {
-          params: Qs
-        } = ss;
-        return void 0 === Qs || "object" === typeof Qs && null !== Qs && Object.values(Qs).every((ss => "string" === typeof ss))
-      }(Qs) ? Qs : ss
+          params: Hx
+        } = xx;
+        return void 0 === Hx || "object" === typeof Hx && null !== Hx && Object.values(Hx).every((xx => "string" === typeof xx))
+      }(Hx) ? Hx : xx
     }
-    var Ds = fs(1260),
-      Ks = fs(1326);
+    var hx = Ox(1360),
+      cx = Ox(1430);
 
-    function ls(ss) {
-      return (0, Ds.A)(Ks.e.get().getCurrentLanguageCode(), ss.translationKey, ss.params)
-    }
-
-    function Fs(ss) {
-      const Qs = ws(ss);
-      return "string" === typeof Qs ? Qs : ls(Qs)
+    function Jx(xx) {
+      return (0, hx.z)(cx.f.get().getCurrentLanguageCode(), xx.translationKey, xx.params)
     }
 
-    function vs(ss) {
-      const Qs = ws(ss);
-      return "string" === typeof Qs ? Qs : ls({
+    function tx(xx) {
+      const Hx = Kx(xx);
+      return "string" === typeof Hx ? Hx : Jx(Hx)
+    }
+
+    function Sx(xx) {
+      const Hx = Kx(xx);
+      return "string" === typeof Hx ? Hx : Jx({
         translationKey: "moderation:kicked",
         params: {
-          reason: ls(Qs)
+          reason: Jx(Hx)
         }
       })
     }
   },
-  10386: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => Ks,
-      g: () => Ds,
-      i: () => ls
+  10487: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => cx,
+      f: () => hx,
+      j: () => Jx
     });
-    var Ts = fs(1324);
-    const ws = new WeakSet;
+    var rx = Ox(1422);
+    const Kx = new WeakSet;
 
-    function Ds(ss) {
-      ws.add(ss)
+    function hx(xx) {
+      Kx.add(xx)
     }
-    class Ks {
-      constructor(ss, Qs) {
-        this.joinSignal = ss, this.onWaiting = Qs, this.deadline = null, this.waits = 0, ws.has(ss) && (this.deadline = performance.now())
+    class cx {
+      constructor(xx, Hx) {
+        this.joinSignal = xx, this.onWaiting = Hx, this.deadline = null, this.waits = 0, Kx.has(xx) && (this.deadline = performance.now())
       }
-      async waitToAskAgain(ss) {
+      async waitToAskAgain(xx) {
         if (this.joinSignal.aborted) return "left";
-        const Qs = function(ss, Qs) {
-            let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-            const Ts = Math.min(Math.max(ss * 2 ** Qs, 2e3), 15e3);
-            return Math.round(Ts * (.75 + .5 * fs()))
-          }(ss, this.waits),
-          fs = performance.now();
-        return this.deadline ??= fs + 18e4, fs + Qs > this.deadline ? "over" : (this.waits++, this.onWaiting(!0), await
-          function(ss, Qs) {
-            if (Qs.aborted) return Promise.resolve(!1);
-            return new Promise((fs => {
-              const Ts = () => {
-                  clearTimeout(ws), fs(!1)
+        const Hx = function(xx, Hx) {
+            let Ox = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+            const rx = Math.min(Math.max(xx * 2 ** Hx, 2e3), 15e3);
+            return Math.round(rx * (.75 + .5 * Ox()))
+          }(xx, this.waits),
+          Ox = performance.now();
+        return this.deadline ??= Ox + 18e4, Ox + Hx > this.deadline ? "over" : (this.waits++, this.onWaiting(!0), await
+          function(xx, Hx) {
+            if (Hx.aborted) return Promise.resolve(!1);
+            return new Promise((Ox => {
+              const rx = () => {
+                  clearTimeout(Kx), Ox(!1)
                 },
-                ws = setTimeout((() => {
-                  Qs.removeEventListener("abort", Ts), fs(!0)
-                }), ss);
-              Qs.addEventListener("abort", Ts, {
+                Kx = setTimeout((() => {
+                  Hx.removeEventListener("abort", rx), Ox(!0)
+                }), xx);
+              Hx.addEventListener("abort", rx, {
                 once: !0
               })
             }))
-          }(Qs, this.joinSignal) ? "again" : "left")
+          }(Hx, this.joinSignal) ? "again" : "left")
       }
       placed() {
         this.waits > 0 && this.onWaiting(!1)
       }
     }
-    async function ls(ss, Qs, fs) {
-      let ws = ss;
+    async function Jx(xx, Hx, Ox) {
+      let Kx = xx;
       for (;;) {
-        if (!ws.result.isError()) return fs.placed(), ws;
-        const ss = ws.result.asError(),
+        if (!Kx.result.isError()) return Ox.placed(), Kx;
+        const xx = Kx.result.asError(),
           {
-            retryAfterMs: Ds,
-            ...Ks
-          } = ss.debugResult;
-        if (void 0 === Ds) return ws;
-        const ls = await fs.waitToAskAgain(Ds);
-        if ("left" === ls) return null;
-        if ("over" === ls) {
+            retryAfterMs: hx,
+            ...cx
+          } = xx.debugResult;
+        if (void 0 === hx) return Kx;
+        const Jx = await Ox.waitToAskAgain(hx);
+        if ("left" === Jx) return null;
+        if ("over" === Jx) {
           return {
-            result: Ts.d.errorWithCode(ss.message, ss.code, {
-              ...Ks,
+            result: rx.e.errorWithCode(xx.message, xx.code, {
+              ...cx,
               serverWaitEnded: !0
             }),
-            at: ws.at
+            at: Kx.at
           }
         }
-        ws = await Qs()
+        Kx = await Hx()
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

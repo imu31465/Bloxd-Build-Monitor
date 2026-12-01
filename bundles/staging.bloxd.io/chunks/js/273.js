@@ -1,12 +1,12 @@
 export const id = 273;
 export const ids = [273];
 export const modules = {
-  39074: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => ws
+  39456: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => Kx
     });
-    var Ts = fs(39081);
-    class ws {
+    var rx = Ox(39463);
+    class Kx {
       static get LastCreatedEngine() {
         return 0 === this.Instances.length ? null : this.Instances[this.Instances.length - 1]
       }
@@ -14,120 +14,120 @@ export const modules = {
         return this._LastCreatedScene
       }
     }
-    ws.Instances = [], ws.OnEnginesDisposedObservable = new Ts.e, ws._LastCreatedScene = null, ws.UseFallbackTexture = !0, ws.FallbackTexture = ""
+    Kx.Instances = [], Kx.OnEnginesDisposedObservable = new rx.c, Kx._LastCreatedScene = null, Kx.UseFallbackTexture = !0, Kx.FallbackTexture = ""
   },
-  40750: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => Ds
+  41062: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => hx
     });
-    var Ts = fs(40759);
-    const ws = (ss, Qs, fs) => ss ? ss.getClassName && "Mesh" === ss.getClassName() ? null : !ss.getClassName || "SubMesh" !== ss.getClassName() && "PhysicsBody" !== ss.getClassName() ? ss.clone ? ss.clone() : Array.isArray(ss) ? ss.slice() : fs && "object" === typeof ss ? {
-      ...ss
-    } : null : ss.clone(Qs) : null;
-    class Ds {
-      static DeepCopy(ss, Qs, fs, Ds) {
-        let Ks = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const ls = function(ss) {
-          const Qs = [];
+    var rx = Ox(41066);
+    const Kx = (xx, Hx, Ox) => xx ? xx.getClassName && "Mesh" === xx.getClassName() ? null : !xx.getClassName || "SubMesh" !== xx.getClassName() && "PhysicsBody" !== xx.getClassName() ? xx.clone ? xx.clone() : Array.isArray(xx) ? xx.slice() : Ox && "object" === typeof xx ? {
+      ...xx
+    } : null : xx.clone(Hx) : null;
+    class hx {
+      static DeepCopy(xx, Hx, Ox, hx) {
+        let cx = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const Jx = function(xx) {
+          const Hx = [];
           do {
-            const fs = Object.getOwnPropertyNames(ss);
-            for (const ss of fs) - 1 === Qs.indexOf(ss) && Qs.push(ss)
-          } while (ss = Object.getPrototypeOf(ss));
-          return Qs
-        }(ss);
-        for (const vs of ls) {
-          if ("_" === vs[0] && (!Ds || -1 === Ds.indexOf(vs))) continue;
-          if (vs.endsWith("Observable")) continue;
-          if (fs && -1 !== fs.indexOf(vs)) continue;
-          const ls = ss[vs],
-            Us = typeof ls;
-          if ("function" !== Us) try {
-            if ("object" === Us)
-              if (ls instanceof Uint8Array) Qs[vs] = Uint8Array.from(ls);
-              else if (ls instanceof Array) {
-              if (Qs[vs] = [], ls.length > 0)
-                if ("object" == typeof ls[0])
-                  for (let ss = 0; ss < ls.length; ss++) {
-                    const fs = ws(ls[ss], Qs, Ks); - 1 === Qs[vs].indexOf(fs) && Qs[vs].push(fs)
-                  } else Qs[vs] = ls.slice(0)
-            } else Qs[vs] = ws(ls, Qs, Ks);
-            else Qs[vs] = ls
-          } catch (Fs) {
-            Ts.e.Warn(Fs.message)
+            const Ox = Object.getOwnPropertyNames(xx);
+            for (const xx of Ox) - 1 === Hx.indexOf(xx) && Hx.push(xx)
+          } while (xx = Object.getPrototypeOf(xx));
+          return Hx
+        }(xx);
+        for (const Sx of Jx) {
+          if ("_" === Sx[0] && (!hx || -1 === hx.indexOf(Sx))) continue;
+          if (Sx.endsWith("Observable")) continue;
+          if (Ox && -1 !== Ox.indexOf(Sx)) continue;
+          const Jx = xx[Sx],
+            Dx = typeof Jx;
+          if ("function" !== Dx) try {
+            if ("object" === Dx)
+              if (Jx instanceof Uint8Array) Hx[Sx] = Uint8Array.from(Jx);
+              else if (Jx instanceof Array) {
+              if (Hx[Sx] = [], Jx.length > 0)
+                if ("object" == typeof Jx[0])
+                  for (let xx = 0; xx < Jx.length; xx++) {
+                    const Ox = Kx(Jx[xx], Hx, cx); - 1 === Hx[Sx].indexOf(Ox) && Hx[Sx].push(Ox)
+                  } else Hx[Sx] = Jx.slice(0)
+            } else Hx[Sx] = Kx(Jx, Hx, cx);
+            else Hx[Sx] = Jx
+          } catch (tx) {
+            rx.d.Warn(tx.message)
           }
         }
       }
     }
   },
-  39913: (ss, Qs, fs) => {
-    function Ts() {
-      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (ss => {
-        const Qs = 16 * Math.random() | 0;
-        return ("x" === ss ? Qs : 3 & Qs | 8).toString(16)
+  40270: (xx, Hx, Ox) => {
+    function rx() {
+      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (xx => {
+        const Hx = 16 * Math.random() | 0;
+        return ("x" === xx ? Hx : 3 & Hx | 8).toString(16)
       }))
     }
-    fs.d(Qs, {
-      e: () => Ts
+    Ox.d(Hx, {
+      d: () => rx
     })
   },
-  40759: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => Ts
+  41066: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => rx
     });
-    class Ts {
-      static _CheckLimit(ss, Qs) {
-        let fs = Ts._LogLimitOutputs[ss];
-        return fs ? fs.current++ : (fs = {
-          limit: Qs,
+    class rx {
+      static _CheckLimit(xx, Hx) {
+        let Ox = rx._LogLimitOutputs[xx];
+        return Ox ? Ox.current++ : (Ox = {
+          limit: Hx,
           current: 1
-        }, Ts._LogLimitOutputs[ss] = fs), fs.current <= fs.limit
+        }, rx._LogLimitOutputs[xx] = Ox), Ox.current <= Ox.limit
       }
-      static _GenerateLimitMessage(ss) {
-        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const fs = Ts._LogLimitOutputs[ss];
-        if (!fs || !Ts.MessageLimitReached) return;
-        const ws = this._Levels[Qs];
-        fs.current === fs.limit && Ts[ws.name](Ts.MessageLimitReached.replace(/%LIMIT%/g, "" + fs.limit).replace(/%TYPE%/g, ws.name ?? ""))
+      static _GenerateLimitMessage(xx) {
+        let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const Ox = rx._LogLimitOutputs[xx];
+        if (!Ox || !rx.MessageLimitReached) return;
+        const Kx = this._Levels[Hx];
+        Ox.current === Ox.limit && rx[Kx.name](rx.MessageLimitReached.replace(/%LIMIT%/g, "" + Ox.limit).replace(/%TYPE%/g, Kx.name ?? ""))
       }
-      static _AddLogEntry(ss) {
-        Ts._LogCache = ss + Ts._LogCache, Ts.OnNewCacheEntry && Ts.OnNewCacheEntry(ss)
+      static _AddLogEntry(xx) {
+        rx._LogCache = xx + rx._LogCache, rx.OnNewCacheEntry && rx.OnNewCacheEntry(xx)
       }
-      static _FormatMessage(ss) {
-        const Qs = ss => ss < 10 ? "0" + ss : "" + ss,
-          fs = new Date;
-        return "[" + Qs(fs.getHours()) + ":" + Qs(fs.getMinutes()) + ":" + Qs(fs.getSeconds()) + "]: " + ss
+      static _FormatMessage(xx) {
+        const Hx = xx => xx < 10 ? "0" + xx : "" + xx,
+          Ox = new Date;
+        return "[" + Hx(Ox.getHours()) + ":" + Hx(Ox.getMinutes()) + ":" + Hx(Ox.getSeconds()) + "]: " + xx
       }
-      static _LogDisabled(ss, Qs) {}
+      static _LogDisabled(xx, Hx) {}
       static _LogEnabled() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          Qs = arguments.length > 1 ? arguments[1] : void 0,
-          fs = arguments.length > 2 ? arguments[2] : void 0;
-        const ws = Array.isArray(Qs) ? Qs[0] : Qs;
-        if (void 0 !== fs && !Ts._CheckLimit(ws, fs)) return;
-        const Ds = Ts._FormatMessage(ws),
-          Ks = this._Levels[ss],
-          ls = Array.isArray(Qs) ? Qs.slice(1) : [];
-        Ks.logFunc && Ks.logFunc("BJS - " + Ds, ...ls);
-        const Fs = `<div style='color:${Ks.color}'>${Ds}</div><br>`;
-        Ts._AddLogEntry(Fs), Ts._GenerateLimitMessage(ws, ss)
+        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          Hx = arguments.length > 1 ? arguments[1] : void 0,
+          Ox = arguments.length > 2 ? arguments[2] : void 0;
+        const Kx = Array.isArray(Hx) ? Hx[0] : Hx;
+        if (void 0 !== Ox && !rx._CheckLimit(Kx, Ox)) return;
+        const hx = rx._FormatMessage(Kx),
+          cx = this._Levels[xx],
+          Jx = Array.isArray(Hx) ? Hx.slice(1) : [];
+        cx.logFunc && cx.logFunc("BJS - " + hx, ...Jx);
+        const tx = `<div style='color:${cx.color}'>${hx}</div><br>`;
+        rx._AddLogEntry(tx), rx._GenerateLimitMessage(Kx, xx)
       }
       static get LogCache() {
-        return Ts._LogCache
+        return rx._LogCache
       }
       static ClearLogCache() {
-        Ts._LogCache = "", Ts._LogLimitOutputs = {}, Ts.errorsCount = 0
+        rx._LogCache = "", rx._LogLimitOutputs = {}, rx.errorsCount = 0
       }
-      static set LogLevels(ss) {
-        Ts.Log = Ts._LogDisabled, Ts.Warn = Ts._LogDisabled, Ts.Error = Ts._LogDisabled;
-        const Qs = [Ts.MessageLogLevel, Ts.WarningLogLevel, Ts.ErrorLogLevel];
-        for (const fs of Qs)
-          if ((ss & fs) === fs) {
-            const ss = this._Levels[fs];
-            Ts[ss.name] = Ts._LogEnabled.bind(Ts, fs)
+      static set LogLevels(xx) {
+        rx.Log = rx._LogDisabled, rx.Warn = rx._LogDisabled, rx.Error = rx._LogDisabled;
+        const Hx = [rx.MessageLogLevel, rx.WarningLogLevel, rx.ErrorLogLevel];
+        for (const Ox of Hx)
+          if ((xx & Ox) === Ox) {
+            const xx = this._Levels[Ox];
+            rx[xx.name] = rx._LogEnabled.bind(rx, Ox)
           }
       }
     }
-    Ts.NoneLogLevel = 0, Ts.MessageLogLevel = 1, Ts.WarningLogLevel = 2, Ts.ErrorLogLevel = 4, Ts.AllLogLevel = 7, Ts.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", Ts._LogCache = "", Ts._LogLimitOutputs = {}, Ts._Levels = [{}, {
+    rx.NoneLogLevel = 0, rx.MessageLogLevel = 1, rx.WarningLogLevel = 2, rx.ErrorLogLevel = 4, rx.AllLogLevel = 7, rx.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", rx._LogCache = "", rx._LogLimitOutputs = {}, rx._Levels = [{}, {
       color: "white",
       logFunc: console.log,
       name: "Log"
@@ -139,126 +139,126 @@ export const modules = {
       color: "red",
       logFunc: console.error,
       name: "Error"
-    }], Ts.errorsCount = 0, Ts.Log = Ts._LogEnabled.bind(Ts, Ts.MessageLogLevel), Ts.Warn = Ts._LogEnabled.bind(Ts, Ts.WarningLogLevel), Ts.Error = Ts._LogEnabled.bind(Ts, Ts.ErrorLogLevel)
+    }], rx.errorsCount = 0, rx.Log = rx._LogEnabled.bind(rx, rx.MessageLogLevel), rx.Warn = rx._LogEnabled.bind(rx, rx.WarningLogLevel), rx.Error = rx._LogEnabled.bind(rx, rx.ErrorLogLevel)
   },
-  39081: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => Ks
+  39463: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => cx
     });
-    const Ts = "undefined" !== typeof WeakRef;
-    class ws {
-      constructor(ss) {
-        let Qs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          fs = arguments.length > 2 ? arguments[2] : void 0,
-          Ts = arguments.length > 3 ? arguments[3] : void 0;
-        this.initialize(ss, Qs, fs, Ts)
+    const rx = "undefined" !== typeof WeakRef;
+    class Kx {
+      constructor(xx) {
+        let Hx = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          Ox = arguments.length > 2 ? arguments[2] : void 0,
+          rx = arguments.length > 3 ? arguments[3] : void 0;
+        this.initialize(xx, Hx, Ox, rx)
       }
-      initialize(ss) {
-        let Qs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          fs = arguments.length > 2 ? arguments[2] : void 0,
-          Ts = arguments.length > 3 ? arguments[3] : void 0;
-        return this.mask = ss, this.skipNextObservers = Qs, this.target = fs, this.currentTarget = Ts, this
+      initialize(xx) {
+        let Hx = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          Ox = arguments.length > 2 ? arguments[2] : void 0,
+          rx = arguments.length > 3 ? arguments[3] : void 0;
+        return this.mask = xx, this.skipNextObservers = Hx, this.target = Ox, this.currentTarget = rx, this
       }
     }
-    class Ds {
-      constructor(ss, Qs) {
-        let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        this.callback = ss, this.mask = Qs, this.scope = fs, this._willBeUnregistered = !1, this.unregisterOnNextCall = !1, this._remove = null
+    class hx {
+      constructor(xx, Hx) {
+        let Ox = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        this.callback = xx, this.mask = Hx, this.scope = Ox, this._willBeUnregistered = !1, this.unregisterOnNextCall = !1, this._remove = null
       }
       remove() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        this._remove && this._remove(ss)
+        let xx = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        this._remove && this._remove(xx)
       }
     }
-    class Ks {
-      static FromPromise(ss, Qs) {
-        const fs = new Ks;
-        return ss.then((ss => {
-          fs.notifyObservers(ss)
-        })).catch((ss => {
-          if (!Qs) throw ss;
-          Qs.notifyObservers(ss)
-        })), fs
+    class cx {
+      static FromPromise(xx, Hx) {
+        const Ox = new cx;
+        return xx.then((xx => {
+          Ox.notifyObservers(xx)
+        })).catch((xx => {
+          if (!Hx) throw xx;
+          Hx.notifyObservers(xx)
+        })), Ox
       }
       get observers() {
         return this._observers
       }
-      constructor(ss) {
-        let Qs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        this.notifyIfTriggered = Qs, this._observers = new Array, this._numObserversMarkedAsDeleted = 0, this._hasNotified = !1, this._eventState = new ws(0), ss && (this._onObserverAdded = ss)
+      constructor(xx) {
+        let Hx = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        this.notifyIfTriggered = Hx, this._observers = new Array, this._numObserversMarkedAsDeleted = 0, this._hasNotified = !1, this._eventState = new Kx(0), xx && (this._onObserverAdded = xx)
       }
-      add(ss) {
-        let Qs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          fs = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        if (!ss) return null;
-        const ws = new Ds(ss, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null);
-        ws.unregisterOnNextCall = fs, Qs ? this._observers.unshift(ws) : this._observers.push(ws), this._onObserverAdded && this._onObserverAdded(ws), this._hasNotified && this.notifyIfTriggered && this.notifyObserver(ws, this._lastNotifiedValue);
-        const Ks = Ts ? new WeakRef(this) : {
+      add(xx) {
+        let Hx = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          Ox = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        if (!xx) return null;
+        const Kx = new hx(xx, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null);
+        Kx.unregisterOnNextCall = Ox, Hx ? this._observers.unshift(Kx) : this._observers.push(Kx), this._onObserverAdded && this._onObserverAdded(Kx), this._hasNotified && this.notifyIfTriggered && this.notifyObserver(Kx, this._lastNotifiedValue);
+        const cx = rx ? new WeakRef(this) : {
           deref: () => this
         };
-        return ws._remove = function() {
-          let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          const Qs = Ks.deref();
-          Qs && (ss ? Qs.remove(ws) : Qs._remove(ws))
-        }, ws
+        return Kx._remove = function() {
+          let xx = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          const Hx = cx.deref();
+          Hx && (xx ? Hx.remove(Kx) : Hx._remove(Kx))
+        }, Kx
       }
-      addOnce(ss) {
-        return this.add(ss, void 0, void 0, void 0, !0)
+      addOnce(xx) {
+        return this.add(xx, void 0, void 0, void 0, !0)
       }
-      remove(ss) {
-        if (!ss) return !1;
-        ss._remove = null;
-        return -1 !== this._observers.indexOf(ss) && (this._deferUnregister(ss), !0)
+      remove(xx) {
+        if (!xx) return !1;
+        xx._remove = null;
+        return -1 !== this._observers.indexOf(xx) && (this._deferUnregister(xx), !0)
       }
-      removeCallback(ss, Qs) {
-        for (let fs = 0; fs < this._observers.length; fs++) {
-          const Ts = this._observers[fs];
-          if (!Ts._willBeUnregistered && (Ts.callback === ss && (!Qs || Qs === Ts.scope))) return this._deferUnregister(Ts), !0
+      removeCallback(xx, Hx) {
+        for (let Ox = 0; Ox < this._observers.length; Ox++) {
+          const rx = this._observers[Ox];
+          if (!rx._willBeUnregistered && (rx.callback === xx && (!Hx || Hx === rx.scope))) return this._deferUnregister(rx), !0
         }
         return !1
       }
-      _deferUnregister(ss) {
-        ss._willBeUnregistered || (this._numObserversMarkedAsDeleted++, ss.unregisterOnNextCall = !1, ss._willBeUnregistered = !0, setTimeout((() => {
-          this._remove(ss)
+      _deferUnregister(xx) {
+        xx._willBeUnregistered || (this._numObserversMarkedAsDeleted++, xx.unregisterOnNextCall = !1, xx._willBeUnregistered = !0, setTimeout((() => {
+          this._remove(xx)
         }), 0))
       }
-      _remove(ss) {
-        let Qs = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (!ss) return !1;
-        const fs = this._observers.indexOf(ss);
-        return -1 !== fs && (Qs && this._numObserversMarkedAsDeleted--, this._observers.splice(fs, 1), !0)
+      _remove(xx) {
+        let Hx = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        if (!xx) return !1;
+        const Ox = this._observers.indexOf(xx);
+        return -1 !== Ox && (Hx && this._numObserversMarkedAsDeleted--, this._observers.splice(Ox, 1), !0)
       }
-      makeObserverTopPriority(ss) {
-        this._remove(ss, !1), this._observers.unshift(ss)
+      makeObserverTopPriority(xx) {
+        this._remove(xx, !1), this._observers.unshift(xx)
       }
-      makeObserverBottomPriority(ss) {
-        this._remove(ss, !1), this._observers.push(ss)
+      makeObserverBottomPriority(xx) {
+        this._remove(xx, !1), this._observers.push(xx)
       }
-      notifyObservers(ss) {
-        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          fs = arguments.length > 2 ? arguments[2] : void 0,
-          Ts = arguments.length > 3 ? arguments[3] : void 0,
-          ws = arguments.length > 4 ? arguments[4] : void 0;
-        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = ss), !this._observers.length) return !0;
-        const Ds = this._eventState;
-        Ds.mask = Qs, Ds.target = fs, Ds.currentTarget = Ts, Ds.skipNextObservers = !1, Ds.lastReturnValue = ss, Ds.userInfo = ws;
-        for (const Ks of this._observers)
-          if (!Ks._willBeUnregistered && (Ks.mask & Qs && (Ks.unregisterOnNextCall && this._deferUnregister(Ks), Ks.scope ? Ds.lastReturnValue = Ks.callback.apply(Ks.scope, [ss, Ds]) : Ds.lastReturnValue = Ks.callback(ss, Ds)), Ds.skipNextObservers)) return !1;
+      notifyObservers(xx) {
+        let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
+          Ox = arguments.length > 2 ? arguments[2] : void 0,
+          rx = arguments.length > 3 ? arguments[3] : void 0,
+          Kx = arguments.length > 4 ? arguments[4] : void 0;
+        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = xx), !this._observers.length) return !0;
+        const hx = this._eventState;
+        hx.mask = Hx, hx.target = Ox, hx.currentTarget = rx, hx.skipNextObservers = !1, hx.lastReturnValue = xx, hx.userInfo = Kx;
+        for (const cx of this._observers)
+          if (!cx._willBeUnregistered && (cx.mask & Hx && (cx.unregisterOnNextCall && this._deferUnregister(cx), cx.scope ? hx.lastReturnValue = cx.callback.apply(cx.scope, [xx, hx]) : hx.lastReturnValue = cx.callback(xx, hx)), hx.skipNextObservers)) return !1;
         return !0
       }
-      notifyObserver(ss, Qs) {
-        let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
-        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = Qs), ss._willBeUnregistered) return;
-        const Ts = this._eventState;
-        Ts.mask = fs, Ts.skipNextObservers = !1, ss.unregisterOnNextCall && this._deferUnregister(ss), ss.callback(Qs, Ts)
+      notifyObserver(xx, Hx) {
+        let Ox = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
+        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = Hx), xx._willBeUnregistered) return;
+        const rx = this._eventState;
+        rx.mask = Ox, rx.skipNextObservers = !1, xx.unregisterOnNextCall && this._deferUnregister(xx), xx.callback(Hx, rx)
       }
       hasObservers() {
         return this._observers.length - this._numObserversMarkedAsDeleted > 0
       }
       clear() {
         for (; this._observers.length;) {
-          const ss = this._observers.pop();
-          ss && (ss._remove = null)
+          const xx = this._observers.pop();
+          xx && (xx._remove = null)
         }
         this._onObserverAdded = null, this._numObserversMarkedAsDeleted = 0, this.cleanLastNotifiedState()
       }
@@ -266,42 +266,42 @@ export const modules = {
         this._hasNotified = !1, this._lastNotifiedValue = void 0
       }
       clone() {
-        const ss = new Ks;
-        return ss._observers = this._observers.slice(0), ss
+        const xx = new cx;
+        return xx._observers = this._observers.slice(0), xx
       }
       hasSpecificMask() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : -1;
-        for (const Qs of this._observers)
-          if (Qs.mask & ss || Qs.mask === ss) return !0;
+        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : -1;
+        for (const Hx of this._observers)
+          if (Hx.mask & xx || Hx.mask === xx) return !0;
         return !1
       }
     }
   },
-  65123: (ss, Qs, fs) => {
-    fs.r(Qs), fs.d(Qs, {
-      AsyncLoop: () => Ts.e,
-      RegisterTools: () => Ts.h,
-      Tools: () => Ts.k,
-      className: () => Ts.l
+  65459: (xx, Hx, Ox) => {
+    Ox.r(Hx), Ox.d(Hx, {
+      AsyncLoop: () => rx.d,
+      RegisterTools: () => rx.g,
+      Tools: () => rx.h,
+      className: () => rx.j
     });
-    var Ts = fs(42490);
-    (0, Ts.h)()
+    var rx = Ox(42853);
+    (0, rx.g)()
   },
-  39095: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => Ds,
-      h: () => ws
+  39478: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => hx,
+      f: () => Kx
     });
-    const Ts = {};
+    const rx = {};
 
-    function ws(ss, Qs) {
-      Ts[ss] = Qs
+    function Kx(xx, Hx) {
+      rx[xx] = Hx
     }
 
-    function Ds(ss) {
-      return Ts[ss]
+    function hx(xx) {
+      return rx[xx]
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

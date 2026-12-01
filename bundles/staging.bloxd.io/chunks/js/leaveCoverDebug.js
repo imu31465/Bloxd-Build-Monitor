@@ -1,167 +1,167 @@
 export const id = 47;
 export const ids = [47];
 export const modules = {
-  5817: (ss, Qs, fs) => {
-    fs.r(Qs), fs.d(Qs, {
-      LEAVE_POINTER_MARGIN_PX: () => Ks,
-      RECHECK_MS: () => Ds,
-      iframeHost: () => Us,
-      isNear: () => As,
-      leaveCoverLine: () => as,
-      overlaps: () => Os,
-      resetLeaveCoverDebugForTest: () => es,
-      startLeaveCoverDebug: () => Ns,
-      startLeaveCoverProbe: () => ns,
-      whereIs: () => Hs
+  5859: (xx, Hx, Ox) => {
+    Ox.r(Hx), Ox.d(Hx, {
+      LEAVE_POINTER_MARGIN_PX: () => cx,
+      RECHECK_MS: () => hx,
+      iframeHost: () => Dx,
+      isNear: () => jx,
+      leaveCoverLine: () => ix,
+      overlaps: () => Ix,
+      resetLeaveCoverDebugForTest: () => fx,
+      startLeaveCoverDebug: () => ax,
+      startLeaveCoverProbe: () => Tx,
+      whereIs: () => ox
     });
-    var Ts = fs(5822),
-      ws = fs(4071);
-    const Ds = 2e3,
-      Ks = 32,
-      ls = 80,
-      Fs = ".EverythingMenuBannerDiv";
+    var rx = Ox(5863),
+      Kx = Ox(4160);
+    const hx = 2e3,
+      cx = 32,
+      Jx = 80,
+      tx = ".EverythingMenuBannerDiv";
 
-    function vs(ss) {
-      const Qs = ss.trim().replace(/[\s=]+/g, ".").slice(0, ls);
-      return "" === Qs ? "-" : Qs
+    function Sx(xx) {
+      const Hx = xx.trim().replace(/[\s=]+/g, ".").slice(0, Jx);
+      return "" === Hx ? "-" : Hx
     }
 
-    function Us(ss, Qs) {
-      const fs = ss.getAttribute("src");
-      if (null === fs || "" === fs.trim()) return "none";
+    function Dx(xx, Hx) {
+      const Ox = xx.getAttribute("src");
+      if (null === Ox || "" === Ox.trim()) return "none";
       try {
-        const ss = new URL(fs, Qs);
-        return "http:" === ss.protocol || "https:" === ss.protocol ? ss.hostname : ss.protocol.replace(":", "")
+        const xx = new URL(Ox, Hx);
+        return "http:" === xx.protocol || "https:" === xx.protocol ? xx.hostname : xx.protocol.replace(":", "")
       } catch {
         return "invalid"
       }
     }
 
-    function Hs(ss, Qs) {
-      return null !== ss.closest(Fs) ? "banner" : null !== Qs && Qs.contains(ss) ? "app" : "body"
+    function ox(xx, Hx) {
+      return null !== xx.closest(tx) ? "banner" : null !== Hx && Hx.contains(xx) ? "app" : "body"
     }
 
-    function as(ss, Qs, fs, Ts) {
-      var ws, Ds, Ks, ls;
-      if (null === ss || ss === Qs || Qs.contains(ss)) return null;
-      const Fs = null === (ws = ss.ownerDocument.defaultView) || void 0 === ws ? void 0 : ws.getComputedStyle(ss),
-        as = ss.getBoundingClientRect();
-      return `leave covered ${[["trigger",Ts],["where",Hs(ss,fs)],["tag",ss.tagName.toLowerCase()],["id",vs(ss.id)],["class",vs(null!==(Ds=ss.getAttribute("class"))&&void 0!==Ds?Ds:"")],["z",vs(null!==(Ks=null===Fs||void 0===Fs?void 0:Fs.zIndex)&&void 0!==Ks?Ks:"")],["position",vs(null!==(ls=null===Fs||void 0===Fs?void 0:Fs.position)&&void 0!==ls?ls:"")],["size",`${Math.round(as.width)}x${Math.round(as.height)}`],["iframe","IFRAME"===ss.tagName?vs(Us(ss,ss.ownerDocument.baseURI)):"-"]].map((ss=>{let[Qs,fs]=ss;return`${Qs}=${fs}`})).join(" ")}`
+    function ix(xx, Hx, Ox, rx) {
+      var Kx, hx, cx, Jx;
+      if (null === xx || xx === Hx || Hx.contains(xx)) return null;
+      const tx = null === (Kx = xx.ownerDocument.defaultView) || void 0 === Kx ? void 0 : Kx.getComputedStyle(xx),
+        ix = xx.getBoundingClientRect();
+      return `leave covered ${[["trigger",rx],["where",ox(xx,Ox)],["tag",xx.tagName.toLowerCase()],["id",Sx(xx.id)],["class",Sx(null!==(hx=xx.getAttribute("class"))&&void 0!==hx?hx:"")],["z",Sx(null!==(cx=null===tx||void 0===tx?void 0:tx.zIndex)&&void 0!==cx?cx:"")],["position",Sx(null!==(Jx=null===tx||void 0===tx?void 0:tx.position)&&void 0!==Jx?Jx:"")],["size",`${Math.round(ix.width)}x${Math.round(ix.height)}`],["iframe","IFRAME"===xx.tagName?Sx(Dx(xx,xx.ownerDocument.baseURI)):"-"]].map((xx=>{let[Hx,Ox]=xx;return`${Hx}=${Ox}`})).join(" ")}`
     }
 
-    function Bs(ss) {
-      const Qs = ss.getBoundingClientRect();
-      return 0 === Qs.width || 0 === Qs.height ? null : {
-        x: Qs.left + Qs.width / 2,
-        y: Qs.top + Qs.height / 2
+    function Xx(xx) {
+      const Hx = xx.getBoundingClientRect();
+      return 0 === Hx.width || 0 === Hx.height ? null : {
+        x: Hx.left + Hx.width / 2,
+        y: Hx.top + Hx.height / 2
       }
     }
 
-    function Os(ss, Qs) {
-      const fs = ss.getBoundingClientRect(),
-        Ts = Qs.getBoundingClientRect();
-      return Math.max(fs.left, Ts.left) < Math.min(fs.right, Ts.right) && Math.max(fs.top, Ts.top) < Math.min(fs.bottom, Ts.bottom)
+    function Ix(xx, Hx) {
+      const Ox = xx.getBoundingClientRect(),
+        rx = Hx.getBoundingClientRect();
+      return Math.max(Ox.left, rx.left) < Math.min(Ox.right, rx.right) && Math.max(Ox.top, rx.top) < Math.min(Ox.bottom, rx.bottom)
     }
 
-    function As(ss, Qs, fs, Ts) {
-      const ws = ss.getBoundingClientRect();
-      return Qs >= ws.left - Ts && Qs <= ws.right + Ts && fs >= ws.top - Ts && fs <= ws.bottom + Ts
+    function jx(xx, Hx, Ox, rx) {
+      const Kx = xx.getBoundingClientRect();
+      return Hx >= Kx.left - rx && Hx <= Kx.right + rx && Ox >= Kx.top - rx && Ox <= Kx.bottom + rx
     }
 
-    function Ms(ss) {
-      (0, ws.j)("leavecover", ss)
+    function Nx(xx) {
+      (0, Kx.j)("leavecover", xx)
     }
-    const ys = new Set;
+    const Ax = new Set;
 
-    function es() {
-      ys.clear()
+    function fx() {
+      Ax.clear()
     }
 
-    function ns(ss) {
-      let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ms;
-      const fs = ss.ownerDocument,
-        Ts = fs.defaultView;
-      if (null === Ts) return () => {};
-      const ws = (ss, fs) => {
-          null === ss || ys.has(fs) || (ys.add(fs), Qs(ss))
+    function Tx(xx) {
+      let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Nx;
+      const Ox = xx.ownerDocument,
+        rx = Ox.defaultView;
+      if (null === rx) return () => {};
+      const Kx = (xx, Ox) => {
+          null === xx || Ax.has(Ox) || (Ax.add(Ox), Hx(xx))
         },
-        ls = Qs => {
-          const Ts = ss.isConnected ? Bs(ss) : null;
-          if (null === Ts) return;
-          const Ds = fs.elementFromPoint(Ts.x, Ts.y);
-          if (null !== Ds) {
-            const Ts = fs.getElementById("root");
-            ws(as(Ds, ss, Ts, Qs), Hs(Ds, Ts))
+        Jx = Hx => {
+          const rx = xx.isConnected ? Xx(xx) : null;
+          if (null === rx) return;
+          const hx = Ox.elementFromPoint(rx.x, rx.y);
+          if (null !== hx) {
+            const rx = Ox.getElementById("root");
+            Kx(ix(hx, xx, rx, Hx), ox(hx, rx))
           }
         };
-      let Fs = null;
-      const vs = ss => {
-        Fs = {
-          x: ss.clientX,
-          y: ss.clientY
+      let tx = null;
+      const Sx = xx => {
+        tx = {
+          x: xx.clientX,
+          y: xx.clientY
         }
       };
-      let Us = null;
-      const es = () => {
-          Us = setTimeout((() => {
-            Us = null;
-            const Qs = fs.activeElement;
-            if ("IFRAME" !== (null === Qs || void 0 === Qs ? void 0 : Qs.tagName) || !ss.isConnected) return;
-            const Ts = Bs(ss),
-              Ds = null !== Ts && As(Qs, Ts.x, Ts.y, 0),
-              ls = Fs,
-              vs = null !== ls && As(ss, ls.x, ls.y, Ks);
-            if (Os(Qs, ss) && (Ds || vs)) {
-              const Ts = fs.getElementById("root");
-              ws(as(Qs, ss, Ts, "blurIframe"), Hs(Qs, Ts))
+      let Dx = null;
+      const fx = () => {
+          Dx = setTimeout((() => {
+            Dx = null;
+            const Hx = Ox.activeElement;
+            if ("IFRAME" !== (null === Hx || void 0 === Hx ? void 0 : Hx.tagName) || !xx.isConnected) return;
+            const rx = Xx(xx),
+              hx = null !== rx && jx(Hx, rx.x, rx.y, 0),
+              Jx = tx,
+              Sx = null !== Jx && jx(xx, Jx.x, Jx.y, cx);
+            if (Ix(Hx, xx) && (hx || Sx)) {
+              const rx = Ox.getElementById("root");
+              Kx(ix(Hx, xx, rx, "blurIframe"), ox(Hx, rx))
             }
           }), 0)
         },
-        ns = Ts.requestAnimationFrame((() => {
-          ls("open")
+        Tx = rx.requestAnimationFrame((() => {
+          Jx("open")
         })),
-        Ns = setTimeout((() => {
-          ls("recheck")
-        }), Ds);
-      return Ts.addEventListener("pointermove", vs, {
+        ax = setTimeout((() => {
+          Jx("recheck")
+        }), hx);
+      return rx.addEventListener("pointermove", Sx, {
         capture: !0,
         passive: !0
-      }), Ts.addEventListener("pointerdown", vs, {
+      }), rx.addEventListener("pointerdown", Sx, {
         capture: !0,
         passive: !0
-      }), Ts.addEventListener("blur", es), () => {
-        Ts.cancelAnimationFrame(ns), clearTimeout(Ns), null !== Us && clearTimeout(Us), Ts.removeEventListener("pointermove", vs, {
+      }), rx.addEventListener("blur", fx), () => {
+        rx.cancelAnimationFrame(Tx), clearTimeout(ax), null !== Dx && clearTimeout(Dx), rx.removeEventListener("pointermove", Sx, {
           capture: !0
-        }), Ts.removeEventListener("pointerdown", vs, {
+        }), rx.removeEventListener("pointerdown", Sx, {
           capture: !0
-        }), Ts.removeEventListener("blur", es)
+        }), rx.removeEventListener("blur", fx)
       }
     }
 
-    function Ns() {
-      (0, Ts.g)(ns)
+    function ax() {
+      (0, rx.h)(Tx)
     }
   },
-  5822: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => Ks,
-      d: () => Ds,
-      g: () => ws
+  5863: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => cx,
+      d: () => hx,
+      h: () => Kx
     });
-    let Ts = null;
+    let rx = null;
 
-    function ws(ss) {
-      Ts = ss
+    function Kx(xx) {
+      rx = xx
     }
 
-    function Ds() {
-      return Ts
+    function hx() {
+      return rx
     }
 
-    function Ks(ss) {
-      return "bloxd" === ss.site && !ss.isMobileApp && !ss.isTouchScreen
+    function cx(xx) {
+      return "bloxd" === xx.site && !xx.isMobileApp && !xx.isTouchScreen
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

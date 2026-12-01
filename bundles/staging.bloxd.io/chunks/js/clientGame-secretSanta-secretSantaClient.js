@@ -1,222 +1,222 @@
 export const id = 28;
 export const ids = [28];
 export const modules = {
-  38680: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => Ms,
-      f: () => ys,
-      h: () => as,
-      k: () => Hs
+  39046: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => Nx,
+      d: () => Ax,
+      f: () => ix,
+      h: () => ox
     });
-    var Ts = fs(35709),
-      ws = fs(3551),
-      Ds = fs(3557),
-      Ks = fs(10086),
-      ls = fs(1600),
-      Fs = fs(53),
-      vs = fs(73),
-      Us = fs(1357);
+    var rx = Ox(35970),
+      Kx = Ox(3663),
+      hx = Ox(3667),
+      cx = Ox(10186),
+      Jx = Ox(1770),
+      tx = Ox(64),
+      Sx = Ox(83),
+      Dx = Ox(1484);
 
-    function Hs() {
-      var ss;
-      return (0, ls.i)(ws.f, (0, ws.v)()), (0, Us.jsx)(Us.Fragment, {
-        children: null === (ss = (0, ws.v)()) || void 0 === ss ? void 0 : ss.content
+    function ox() {
+      var xx;
+      return (0, Jx.i)(Kx.c, (0, Kx.x)()), (0, Dx.jsx)(Dx.Fragment, {
+        children: null === (xx = (0, Kx.x)()) || void 0 === xx ? void 0 : xx.content
       })
     }
 
-    function as(ss) {
-      var Qs;
+    function ix(xx) {
+      var Hx;
       let {
-        show: fs
-      } = ss;
-      (0, ls.i)(ws.f, (0, ws.v)());
-      const vs = null === (Qs = (0, ws.v)()) || void 0 === Qs ? void 0 : Qs.menu;
-      return (0, Fs.useEffect)((() => {
-        var ss;
-        fs || (null === vs || void 0 === vs || null === (ss = vs.onClose) || void 0 === ss || ss.call(vs), (0, Ds.o)())
-      }), [fs, vs]), (0, Fs.useEffect)((() => fs ? (0, Ks.g)(Ds.y, Ds.c) : void 0), [fs]), (0, Us.jsx)(Ts.d, {
-        showing: fs,
+        show: Ox
+      } = xx;
+      (0, Jx.i)(Kx.c, (0, Kx.x)());
+      const Sx = null === (Hx = (0, Kx.x)()) || void 0 === Hx ? void 0 : Hx.menu;
+      return (0, tx.useEffect)((() => {
+        var xx;
+        Ox || (null === Sx || void 0 === Sx || null === (xx = Sx.onClose) || void 0 === xx || xx.call(Sx), (0, hx.t)())
+      }), [Ox, Sx]), (0, tx.useEffect)((() => Ox ? (0, cx.f)(hx.y, hx.h) : void 0), [Ox]), (0, Dx.jsx)(rx.d, {
+        showing: Ox,
         globallyUniqueKey: "clientGameMenu",
-        children: null === vs || void 0 === vs ? void 0 : vs.content
+        children: null === Sx || void 0 === Sx ? void 0 : Sx.content
       })
     }
-    const Bs = new Map,
-      Os = new Set;
+    const Xx = new Map,
+      Ix = new Set;
 
-    function As(ss, Qs) {
-      Qs ? Bs.set(ss, Qs) : Bs.delete(ss);
-      for (const fs of Os) fs()
+    function jx(xx, Hx) {
+      Hx ? Xx.set(xx, Hx) : Xx.delete(xx);
+      for (const Ox of Ix) Ox()
     }
 
-    function Ms(ss) {
+    function Nx(xx) {
       let {
-        placement: Qs = "bottom"
-      } = ss;
-      const fs = (0, Fs.useRef)(null);
-      return (0, Fs.useLayoutEffect)((() => {
-        const ss = fs.current;
-        return As(Qs, ss), () => {
-          Bs.get(Qs) === ss && As(Qs, null)
+        placement: Hx = "bottom"
+      } = xx;
+      const Ox = (0, tx.useRef)(null);
+      return (0, tx.useLayoutEffect)((() => {
+        const xx = Ox.current;
+        return jx(Hx, xx), () => {
+          Xx.get(Hx) === xx && jx(Hx, null)
         }
-      }), [Qs]), (0, Us.jsx)("div", {
-        ref: fs,
-        id: `clientGameHud-${Qs}`,
+      }), [Hx]), (0, Dx.jsx)("div", {
+        ref: Ox,
+        id: `clientGameHud-${Hx}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function ys(ss) {
+    function Ax(xx) {
       let {
-        children: Qs,
-        placement: fs = "bottom"
-      } = ss;
-      const [Ts, ws] = (0, Fs.useState)((() => {
-        var ss;
-        return null !== (ss = Bs.get(fs)) && void 0 !== ss ? ss : null
+        children: Hx,
+        placement: Ox = "bottom"
+      } = xx;
+      const [rx, Kx] = (0, tx.useState)((() => {
+        var xx;
+        return null !== (xx = Xx.get(Ox)) && void 0 !== xx ? xx : null
       }));
-      return (0, Fs.useEffect)((() => {
-        const ss = () => {
-          var ss;
-          ws(null !== (ss = Bs.get(fs)) && void 0 !== ss ? ss : null)
+      return (0, tx.useEffect)((() => {
+        const xx = () => {
+          var xx;
+          Kx(null !== (xx = Xx.get(Ox)) && void 0 !== xx ? xx : null)
         };
-        return Os.add(ss), ss(), () => {
-          Os.delete(ss)
+        return Ix.add(xx), xx(), () => {
+          Ix.delete(xx)
         }
-      }), [fs]), Ts ? (0, vs.createPortal)(Qs, Ts) : null
+      }), [Ox]), rx ? (0, Sx.createPortal)(Hx, rx) : null
     }
   },
-  38597: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => ds,
-      g: () => hs,
-      j: () => Zs,
-      l: () => Cs,
-      p: () => ks
+  38954: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => Gx,
+      g: () => Fx,
+      h: () => ux,
+      k: () => Wx,
+      l: () => Yx
     });
-    var Ts = fs(53),
-      ws = fs(1165),
-      Ds = fs.n(ws),
-      Ks = fs(4531),
-      ls = fs(340),
-      Fs = fs(3519),
-      vs = fs(4963),
-      Us = fs(28),
-      Hs = fs(2169),
-      as = fs(34),
-      Bs = fs(2192),
-      Os = fs(20),
-      As = fs(2201),
-      Ms = fs(1544),
-      ys = fs(10207),
-      es = fs(2226),
-      ns = fs(1260),
-      Ns = fs(38600),
-      cs = fs(1357);
-    const Gs = 7e3;
+    var rx = Ox(64),
+      Kx = Ox(1271),
+      hx = Ox.n(Kx),
+      cx = Ox(4603),
+      Jx = Ox(390),
+      tx = Ox(3633),
+      Sx = Ox(5011),
+      Dx = Ox(21),
+      ox = Ox(2336),
+      ix = Ox(29),
+      Xx = Ox(2355),
+      Ix = Ox(17),
+      jx = Ox(2368),
+      Nx = Ox(1703),
+      Ax = Ox(10309),
+      fx = Ox(2399),
+      Tx = Ox(1360),
+      ax = Ox(38956),
+      Px = Ox(1484);
+    const zx = 7e3;
 
-    function Cs() {
+    function Wx() {
       const {
-        loadingOverlayVisible: ss,
-        openInGameMenuName: Qs,
-        openEverythingMenuName: fs
-      } = (0, Os.o)(["loadingOverlayVisible", "openInGameMenuName", "openEverythingMenuName"]), Ts = (0, vs.b)();
-      return ss || null !== Qs || null !== fs || Ts
+        loadingOverlayVisible: xx,
+        openInGameMenuName: Hx,
+        openEverythingMenuName: Ox
+      } = (0, Ix.k)(["loadingOverlayVisible", "openInGameMenuName", "openEverythingMenuName"]), rx = (0, Sx.c)();
+      return xx || null !== Hx || null !== Ox || rx
     }
 
-    function ks(ss, Qs, fs) {
-      const ws = (0, Ts.useRef)(fs);
-      ws.current = fs;
-      const Ds = (0, Ts.useRef)({
-        card: ss,
+    function Yx(xx, Hx, Ox) {
+      const Kx = (0, rx.useRef)(Ox);
+      Kx.current = Ox;
+      const hx = (0, rx.useRef)({
+        card: xx,
         ms: 0
       });
-      (0, Ts.useEffect)((() => {
-        if (Qs || null === ss) return;
-        Ds.current.card !== ss && (Ds.current = {
-          card: ss,
+      (0, rx.useEffect)((() => {
+        if (Hx || null === xx) return;
+        hx.current.card !== xx && (hx.current = {
+          card: xx,
           ms: 0
         });
-        const fs = Ds.current,
-          Ts = performance.now(),
-          Ks = setTimeout((() => {
-            ws.current()
-          }), Gs - fs.ms);
+        const Ox = hx.current,
+          rx = performance.now(),
+          cx = setTimeout((() => {
+            Kx.current()
+          }), zx - Ox.ms);
         return () => {
-          clearTimeout(Ks), fs.ms += performance.now() - Ts
+          clearTimeout(cx), Ox.ms += performance.now() - rx
         }
-      }), [Qs, ss])
+      }), [Hx, xx])
     }
-    const hs = (0, Ts.memo)((function() {
+    const Fx = (0, rx.memo)((function() {
       const {
-        isTouchScreen: ss
-      } = (0, Os.o)(["isTouchScreen"]), Qs = (0, Ms.r)();
-      (0, Ks.c)();
-      const fs = (0, Fs.i)("showBasicMovementControls"),
-        [ws, vs] = (0, Ts.useState)("movement"),
-        Hs = "movement" === ws,
-        Bs = Qs && !1 !== fs;
-      (0, Ts.useEffect)((() => {
-        "padActions" !== ws || Bs || vs("done")
-      }), [ws, Bs]);
-      const As = Cs();
-      ks("done" === ws ? null : ws, As, (() => {
-        vs("movement" === ws && (0, Ms.i)() ? "padActions" : "done")
+        isTouchScreen: xx
+      } = (0, Ix.k)(["isTouchScreen"]), Hx = (0, Nx.u)();
+      (0, cx.e)();
+      const Ox = (0, tx.k)("showBasicMovementControls"),
+        [Kx, Sx] = (0, rx.useState)("movement"),
+        ox = "movement" === Kx,
+        Xx = Hx && !1 !== Ox;
+      (0, rx.useEffect)((() => {
+        "padActions" !== Kx || Xx || Sx("done")
+      }), [Kx, Xx]);
+      const jx = Wx();
+      Yx("done" === Kx ? null : Kx, jx, (() => {
+        Sx("movement" === Kx && (0, Nx.j)() ? "padActions" : "done")
       }));
-      const ys = as.k.getItem(ls.Yb) > 2,
-        es = (!ss || Qs) && Hs && !1 !== fs,
-        ns = "padActions" === ws && Bs,
-        Gs = (0, Ts.useRef)(null);
-      (0, Ns.d)(!ys && !As && es, Gs), (0, Ns.d)(!ys && !As && ns);
-      const hs = !ys && es;
-      return (0, Ts.useEffect)((() => {
-        hs && !As && Us.k.oU("controlsTutorialShown", "movement")
-      }), [hs, As]), ys ? (0, cs.jsx)(ts, {
+      const Ax = ix.g.getItem(Jx.Gb) > 2,
+        fx = (!xx || Hx) && ox && !1 !== Ox,
+        Tx = "padActions" === Kx && Xx,
+        zx = (0, rx.useRef)(null);
+      (0, ax.d)(!Ax && !jx && fx, zx), (0, ax.d)(!Ax && !jx && Tx);
+      const Fx = !Ax && fx;
+      return (0, rx.useEffect)((() => {
+        Fx && !jx && Dx.j.ao("controlsTutorialShown", "movement")
+      }), [Fx, jx]), Ax ? (0, Px.jsx)(bx, {
         showingMovementControls: !1
-      }) : (0, cs.jsxs)(cs.Fragment, {
-        children: [es ? (0, cs.jsxs)("div", {
-          ref: Gs,
-          className: Ds()("ControlsTutorialDiv", {
-            Covered: As
+      }) : (0, Px.jsxs)(Px.Fragment, {
+        children: [fx ? (0, Px.jsxs)("div", {
+          ref: zx,
+          className: hx()("ControlsTutorialDiv", {
+            Covered: jx
           }),
-          children: [(0, cs.jsx)(Zs, {}), (0, cs.jsx)(ds, {
+          children: [(0, Px.jsx)(ux, {}), (0, Px.jsx)(Gx, {
             header: "Sprint",
             noaAction: "sprint"
-          }), (0, cs.jsx)(ds, {
+          }), (0, Px.jsx)(Gx, {
             header: "Jump",
             noaAction: "jump"
           })]
-        }) : null, ns && (0, cs.jsx)(Ls, {
-          covered: As
-        }), (0, cs.jsx)(ts, {
-          showingMovementControls: "done" !== ws
+        }) : null, Tx && (0, Px.jsx)(dx, {
+          covered: jx
+        }), (0, Px.jsx)(bx, {
+          showingMovementControls: "done" !== Kx
         })]
       })
     }));
 
-    function Zs() {
-      const ss = (0, Ms.r)();
-      return (0, cs.jsxs)("div", {
+    function ux() {
+      const xx = (0, Nx.u)();
+      return (0, Px.jsxs)("div", {
         className: "KeyControlDiv",
-        children: [(0, cs.jsx)("div", {
+        children: [(0, Px.jsx)("div", {
           className: "KeyHeader",
           children: "Move"
-        }), ss && (0, cs.jsx)(As.e, {
+        }), xx && (0, Px.jsx)(jx.e, {
           noaAction: "forward"
-        }), !ss && (0, cs.jsxs)(cs.Fragment, {
-          children: [(0, cs.jsx)("div", {
+        }), !xx && (0, Px.jsxs)(Px.Fragment, {
+          children: [(0, Px.jsx)("div", {
             className: "WasdKeysTopRow",
-            children: (0, cs.jsx)(As.e, {
+            children: (0, Px.jsx)(jx.e, {
               noaAction: "forward"
             })
-          }), (0, cs.jsxs)("div", {
+          }), (0, Px.jsxs)("div", {
             className: "WasdKeysBottomRow",
-            children: [(0, cs.jsx)(As.e, {
+            children: [(0, Px.jsx)(jx.e, {
               noaAction: "left"
-            }), (0, cs.jsx)(As.e, {
+            }), (0, Px.jsx)(jx.e, {
               noaAction: "backward"
-            }), (0, cs.jsx)(As.e, {
+            }), (0, Px.jsx)(jx.e, {
               noaAction: "right"
             })]
           })]
@@ -224,367 +224,367 @@ export const modules = {
       })
     }
 
-    function Ls(ss) {
+    function dx(xx) {
       let {
-        covered: Qs
-      } = ss;
+        covered: Hx
+      } = xx;
       const {
-        t: fs
-      } = (0, ns.D)(), Ts = (0, Fs.i)("useInventory");
-      return (0, cs.jsxs)("div", {
-        className: Ds()("ControlsTutorialDiv", {
-          Covered: Qs
+        t: Ox
+      } = (0, Tx.D)(), rx = (0, tx.k)("useInventory");
+      return (0, Px.jsxs)("div", {
+        className: hx()("ControlsTutorialDiv", {
+          Covered: Hx
         }),
-        children: [(0, cs.jsx)(ds, {
-          header: fs("controller:tutorialMine"),
+        children: [(0, Px.jsx)(Gx, {
+          header: Ox("controller:tutorialMine"),
           noaAction: "primary-fire"
-        }), (0, cs.jsx)(ds, {
-          header: fs("controller:tutorialPlace"),
+        }), (0, Px.jsx)(Gx, {
+          header: Ox("controller:tutorialPlace"),
           noaAction: "alt-fire"
-        }), !1 !== Ts && (0, cs.jsx)(ds, {
-          header: fs("controller:tutorialInventory"),
+        }), !1 !== rx && (0, Px.jsx)(Gx, {
+          header: Ox("controller:tutorialInventory"),
           noaAction: "OpenInventory"
-        }), (0, cs.jsx)(ds, {
-          header: fs("controller:tutorialPause"),
+        }), (0, Px.jsx)(Gx, {
+          header: Ox("controller:tutorialPause"),
           noaAction: "OpenSettings"
         })]
       })
     }
 
-    function ds(ss) {
+    function Gx(xx) {
       let {
-        header: Qs,
-        noaAction: fs
-      } = ss;
-      return (0, cs.jsxs)("div", {
+        header: Hx,
+        noaAction: Ox
+      } = xx;
+      return (0, Px.jsxs)("div", {
         className: "KeyControlDiv",
-        children: [(0, cs.jsx)("div", {
+        children: [(0, Px.jsx)("div", {
           className: "KeyHeader",
-          children: Qs
-        }), (0, cs.jsx)(As.e, {
-          noaAction: fs
+          children: Hx
+        }), (0, Px.jsx)(jx.e, {
+          noaAction: Ox
         })]
       })
     }
 
-    function ts(ss) {
+    function bx(xx) {
       let {
-        showingMovementControls: Qs
-      } = ss;
+        showingMovementControls: Hx
+      } = xx;
       const {
-        isTouchScreen: fs
-      } = (0, Os.o)(["isTouchScreen"]), ws = (0, Ms.r)(), Ds = (0, es.d)("OpenShop"), [Ks, ls] = (0, Ts.useState)(!1), vs = `SeenShopControls|${(0,Bs.e)("connectedGame",(ss=>ss.gameNameWithVariation))}`, As = () => (!(0, Ms.i)() || null !== (0, ys.d)("OpenShop")) && !as.k.getItem(vs) && Hs.b.get("shopInfo") && !Qs, ns = () => (ls(!0), as.k.setItem(vs, !0), (0, Ms.i)() || Us.k.oU("showShopTouchTutorial"), setTimeout((() => {
-        ls(!1)
+        isTouchScreen: Ox
+      } = (0, Ix.k)(["isTouchScreen"]), Kx = (0, Nx.u)(), hx = (0, fx.c)("OpenShop"), [cx, Jx] = (0, rx.useState)(!1), Sx = `SeenShopControls|${(0,Xx.g)("connectedGame",(xx=>xx.gameNameWithVariation))}`, jx = () => (!(0, Nx.j)() || null !== (0, Ax.c)("OpenShop")) && !ix.g.getItem(Sx) && ox.b.get("shopInfo") && !Hx, Tx = () => (Jx(!0), ix.g.setItem(Sx, !0), (0, Nx.j)() || Dx.j.ao("showShopTouchTutorial"), setTimeout((() => {
+        Jx(!1)
       }), 7e3));
-      (0, Ts.useEffect)((() => {
-        let ss;
-        const Qs = Us.k.subscribe("showShopTutorial", (() => {
-          As() && (ss = ns())
+      (0, rx.useEffect)((() => {
+        let xx;
+        const Hx = Dx.j.subscribe("showShopTutorial", (() => {
+          jx() && (xx = Tx())
         }));
         return () => {
-          clearTimeout(ss), Us.k.unsubscribe(Qs)
+          clearTimeout(xx), Dx.j.unsubscribe(Hx)
         }
-      }), [Qs]);
-      const Ns = (0, Ts.useRef)();
-      return (0, Fs.f)("currencyAmounts", (ss => {
-        if (As()) {
-          let fs = !1;
-          const Ts = Hs.b.get("shopInfo");
-          for (const ws in Ts) {
-            for (const Ds in Ts[ws].items) {
-              var Qs;
-              const Ks = Ts[ws].items[Ds];
-              if (void 0 !== Ks.currency && ss[Ks.currency] && Ks.cost <= ss[Ks.currency].amount && (null === (Qs = Ks.hidden) || void 0 === Qs || !Qs)) {
-                fs = !0;
+      }), [Hx]);
+      const ax = (0, rx.useRef)();
+      return (0, tx.i)("currencyAmounts", (xx => {
+        if (jx()) {
+          let Ox = !1;
+          const rx = ox.b.get("shopInfo");
+          for (const Kx in rx) {
+            for (const hx in rx[Kx].items) {
+              var Hx;
+              const cx = rx[Kx].items[hx];
+              if (void 0 !== cx.currency && xx[cx.currency] && cx.cost <= xx[cx.currency].amount && (null === (Hx = cx.hidden) || void 0 === Hx || !Hx)) {
+                Ox = !0;
                 break
               }
             }
-            if (fs) break
+            if (Ox) break
           }
-          fs && (Ns.current = ns())
+          Ox && (ax.current = Tx())
         }
-      })), (0, Ts.useEffect)((() => () => {
-        clearTimeout(Ns.current)
-      }), [Qs]), !Ks || ws && !Ds ? null : (0, cs.jsx)("div", {
+      })), (0, rx.useEffect)((() => () => {
+        clearTimeout(ax.current)
+      }), [Hx]), !cx || Kx && !hx ? null : (0, Px.jsx)("div", {
         className: "ControlsTutorialDiv",
-        children: fs && !ws ? null : (0, cs.jsx)(ds, {
+        children: Ox && !Kx ? null : (0, Px.jsx)(Gx, {
           header: "Shop",
           noaAction: "OpenShop"
         })
       })
     }
   },
-  35709: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => Ds
+  35970: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => hx
     });
-    var Ts = fs(5587),
-      ws = fs(5591);
+    var rx = Ox(5638),
+      Kx = Ox(5646);
 
-    function Ds(ss) {
+    function hx(xx) {
       let {
-        children: Qs,
-        showing: fs,
-        globallyUniqueKey: Ds,
-        alwaysMountChildren: Ks = !1,
-        doGameplayStartStopOnShow: ls = !0,
-        keepsMovement: Fs = !1
-      } = ss;
-      return (0, ws.b)(!0, fs, Ds, Fs), (0, Ts.b)(ls, fs), fs || Ks ? Qs : null
+        children: Hx,
+        showing: Ox,
+        globallyUniqueKey: hx,
+        alwaysMountChildren: cx = !1,
+        doGameplayStartStopOnShow: Jx = !0,
+        keepsMovement: tx = !1
+      } = xx;
+      return (0, Kx.b)(!0, Ox, hx, tx), (0, rx.c)(Jx, Ox), Ox || cx ? Hx : null
     }
   },
-  38600: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => Fs,
-      d: () => ls,
-      e: () => vs
+  38956: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => tx,
+      d: () => Jx,
+      h: () => Sx
     });
-    var Ts = fs(53);
-    const ws = new Set,
-      Ds = new Set;
+    var rx = Ox(64);
+    const Kx = new Set,
+      hx = new Set;
 
-    function Ks() {
-      for (const ss of Ds) ss()
+    function cx() {
+      for (const xx of hx) xx()
     }
 
-    function ls(ss) {
-      let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-        fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      (0, Ts.useEffect)((() => ss ? function() {
-        const ss = {
+    function Jx(xx) {
+      let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+        Ox = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      (0, rx.useEffect)((() => xx ? function() {
+        const xx = {
           element: arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null
         };
-        return ws.add(ss), Ks(), () => {
-          ws.delete(ss) && Ks()
+        return Kx.add(xx), cx(), () => {
+          Kx.delete(xx) && cx()
         }
-      }(Qs) : void 0), [ss, Qs]), (0, Ts.useEffect)((() => {
-        ss && Ks()
-      }), [ss, fs])
+      }(Hx) : void 0), [xx, Hx]), (0, rx.useEffect)((() => {
+        xx && cx()
+      }), [xx, Ox])
     }
 
-    function Fs() {
-      const ss = [];
+    function tx() {
+      const xx = [];
       for (const {
-          element: fs
+          element: Ox
         }
-        of ws) {
-        var Qs;
-        if (null === fs) return {
+        of Kx) {
+        var Hx;
+        if (null === Ox) return {
           anywhere: !0,
           boxes: []
         };
-        const Ts = null === (Qs = fs.current) || void 0 === Qs ? void 0 : Qs.getBoundingClientRect();
-        Ts && Ts.width > 0 && ss.push(Ts)
+        const rx = null === (Hx = Ox.current) || void 0 === Hx ? void 0 : Hx.getBoundingClientRect();
+        rx && rx.width > 0 && xx.push(rx)
       }
       return {
         anywhere: !1,
-        boxes: ss
+        boxes: xx
       }
     }
 
-    function vs(ss) {
-      return Ds.add(ss), () => {
-        Ds.delete(ss)
+    function Sx(xx) {
+      return hx.add(xx), () => {
+        hx.delete(xx)
       }
     }
   },
-  35856: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => ls,
-      e: () => Fs,
-      i: () => vs,
-      m: () => Us,
-      n: () => Os
+  36131: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => Jx,
+      f: () => tx,
+      j: () => Sx,
+      n: () => Dx,
+      o: () => Ix
     });
-    var Ts = fs(53),
-      ws = fs(4531),
-      Ds = fs(3648),
-      Ks = fs(28);
-    const ls = 8,
-      Fs = "InGameHeaderContainer",
-      vs = "TopRightElements";
+    var rx = Ox(64),
+      Kx = Ox(4603),
+      hx = Ox(3735),
+      cx = Ox(21);
+    const Jx = 8,
+      tx = "InGameHeaderContainer",
+      Sx = "TopRightElements";
 
-    function Us(ss) {
-      const [Qs] = (0, ws.c)(), [fs, Ds] = (0, Ts.useState)(!1);
-      return (0, Ts.useLayoutEffect)((() => {
-        if (!ss) return;
-        const Qs = document.querySelector(`.${Fs}`),
-          fs = document.querySelector(`.${vs}`),
-          Ts = () => {
-            const Ts = ss.getBoundingClientRect(),
-              ws = Qs ? Qs.getBoundingClientRect().right : 0,
-              Ks = fs ? fs.getBoundingClientRect().left : window.innerWidth,
-              Fs = Ts.left < ws + ls,
-              vs = Ts.right > Ks - ls;
-            Ds(Fs || vs)
+    function Dx(xx) {
+      const [Hx] = (0, Kx.e)(), [Ox, hx] = (0, rx.useState)(!1);
+      return (0, rx.useLayoutEffect)((() => {
+        if (!xx) return;
+        const Hx = document.querySelector(`.${tx}`),
+          Ox = document.querySelector(`.${Sx}`),
+          rx = () => {
+            const rx = xx.getBoundingClientRect(),
+              Kx = Hx ? Hx.getBoundingClientRect().right : 0,
+              cx = Ox ? Ox.getBoundingClientRect().left : window.innerWidth,
+              tx = rx.left < Kx + Jx,
+              Sx = rx.right > cx - Jx;
+            hx(tx || Sx)
           };
-        Ts();
-        const ws = new ResizeObserver(Ts);
-        return ws.observe(ss), Qs && ws.observe(Qs), fs && ws.observe(fs), () => {
-          ws.disconnect()
+        rx();
+        const Kx = new ResizeObserver(rx);
+        return Kx.observe(xx), Hx && Kx.observe(Hx), Ox && Kx.observe(Ox), () => {
+          Kx.disconnect()
         }
-      }), [ss, Qs]), fs
+      }), [xx, Hx]), Ox
     }
-    const Hs = `.InGameUi .${Fs}`,
-      as = [Hs, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      Bs = 1e3;
+    const ox = `.InGameUi .${tx}`,
+      ix = [ox, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      Xx = 1e3;
 
-    function Os(ss) {
-      let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ss,
-        fs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const [ws, Fs] = (0, Ts.useState)(null);
-      return (0, Ts.useLayoutEffect)((() => {
-        if (!ss) return;
-        const Ts = new ResizeObserver((() => {
-          vs()
+    function Ix(xx) {
+      let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xx,
+        Ox = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const [Kx, tx] = (0, rx.useState)(null);
+      return (0, rx.useLayoutEffect)((() => {
+        if (!xx) return;
+        const rx = new ResizeObserver((() => {
+          Sx()
         }));
-        Ts.observe(ss), Qs && Qs !== ss && Ts.observe(Qs);
-        let ws = [];
+        rx.observe(xx), Hx && Hx !== xx && rx.observe(Hx);
+        let Kx = [];
 
-        function vs() {
-          var Ds, Ks, vs;
-          const Us = ss.getBoundingClientRect(),
-            Bs = function() {
-              const ss = as.map((ss => document.querySelector(ss))).filter((ss => null !== ss));
-              for (const Qs of ss) ws.includes(Qs) || Ts.observe(Qs);
-              for (const Qs of ws) ss.includes(Qs) || Ts.unobserve(Qs);
-              return ws = ss, ss
+        function Sx() {
+          var hx, cx, Sx;
+          const Dx = xx.getBoundingClientRect(),
+            Xx = function() {
+              const xx = ix.map((xx => document.querySelector(xx))).filter((xx => null !== xx));
+              for (const Hx of xx) Kx.includes(Hx) || rx.observe(Hx);
+              for (const Hx of Kx) xx.includes(Hx) || rx.unobserve(Hx);
+              return Kx = xx, xx
             }(),
-            Os = Bs.filter((ss => {
-              const Qs = ss.getBoundingClientRect();
-              return Qs.width > 0 && Qs.height > 0 && Us.left < Qs.right + ls && Us.right > Qs.left - ls
+            Ix = Xx.filter((xx => {
+              const Hx = xx.getBoundingClientRect();
+              return Hx.width > 0 && Hx.height > 0 && Dx.left < Hx.right + Jx && Dx.right > Hx.left - Jx
             }));
-          if (0 === Os.length && !fs) return void Fs(null);
-          const As = Bs.find((ss => ss.matches(Hs))),
-            Ms = Math.max(null !== (Ds = null === As || void 0 === As ? void 0 : As.getBoundingClientRect().bottom) && void 0 !== Ds ? Ds : 0, ...Os.map((ss => ss.getBoundingClientRect().bottom))),
-            ys = null !== (Ks = null === Qs || void 0 === Qs || null === (vs = Qs.offsetParent) || void 0 === vs ? void 0 : vs.getBoundingClientRect().top) && void 0 !== Ks ? Ks : 0;
-          Fs(Math.ceil(Ms + ls / 2) - Math.round(ys))
+          if (0 === Ix.length && !Ox) return void tx(null);
+          const jx = Xx.find((xx => xx.matches(ox))),
+            Nx = Math.max(null !== (hx = null === jx || void 0 === jx ? void 0 : jx.getBoundingClientRect().bottom) && void 0 !== hx ? hx : 0, ...Ix.map((xx => xx.getBoundingClientRect().bottom))),
+            Ax = null !== (cx = null === Hx || void 0 === Hx || null === (Sx = Hx.offsetParent) || void 0 === Sx ? void 0 : Sx.getBoundingClientRect().top) && void 0 !== cx ? cx : 0;
+          tx(Math.ceil(Nx + Jx / 2) - Math.round(Ax))
         }
-        const Us = setInterval(vs, Bs);
-        vs(), window.addEventListener("resize", vs);
-        const Os = (0, Ks.m)(Ds.f, vs);
+        const Dx = setInterval(Sx, Xx);
+        Sx(), window.addEventListener("resize", Sx);
+        const Ix = (0, cx.m)(hx.f, Sx);
         return () => {
-          Ts.disconnect(), clearInterval(Us), window.removeEventListener("resize", vs), Os()
+          rx.disconnect(), clearInterval(Dx), window.removeEventListener("resize", Sx), Ix()
         }
-      }), [ss, Qs, fs]), ws
+      }), [xx, Hx, Ox]), Kx
     }
   },
-  38694: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => Ks,
-      f: () => ws,
-      i: () => Ds
+  39061: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => cx,
+      g: () => Kx,
+      k: () => hx
     });
-    var Ts = fs(53);
+    var rx = Ox(64);
 
-    function ws(ss) {
-      return ls(ss, Fs)
+    function Kx(xx) {
+      return Jx(xx, tx)
     }
 
-    function Ds(ss) {
-      return ls(ss, vs)
+    function hx(xx) {
+      return Jx(xx, Sx)
     }
 
-    function Ks(ss) {
-      return `${Math.floor(ss/60)}:${String(ss%60).padStart(2,"0")}`
+    function cx(xx) {
+      return `${Math.floor(xx/60)}:${String(xx%60).padStart(2,"0")}`
     }
 
-    function ls(ss, Qs) {
-      const [, fs] = (0, Ts.useState)(null);
-      return (0, Ts.useEffect)((() => {
-        if (0 === ss) return;
-        const Ts = window.setInterval((() => {
-          const Ts = Qs(ss);
-          fs((Qs => (null === Qs || void 0 === Qs ? void 0 : Qs.endsAt) === ss && Qs.value === Ts ? Qs : {
-            endsAt: ss,
-            value: Ts
+    function Jx(xx, Hx) {
+      const [, Ox] = (0, rx.useState)(null);
+      return (0, rx.useEffect)((() => {
+        if (0 === xx) return;
+        const rx = window.setInterval((() => {
+          const rx = Hx(xx);
+          Ox((Hx => (null === Hx || void 0 === Hx ? void 0 : Hx.endsAt) === xx && Hx.value === rx ? Hx : {
+            endsAt: xx,
+            value: rx
           }))
         }), 250);
         return () => {
-          window.clearInterval(Ts)
+          window.clearInterval(rx)
         }
-      }), [ss, Qs]), Qs(ss)
+      }), [xx, Hx]), Hx(xx)
     }
 
-    function Fs(ss) {
-      return (ss - performance.now()) / 1e3
+    function tx(xx) {
+      return (xx - performance.now()) / 1e3
     }
 
-    function vs(ss) {
-      return Math.max(0, Math.ceil(Fs(ss)))
+    function Sx(xx) {
+      return Math.max(0, Math.ceil(tx(xx)))
     }
   },
-  10207: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => ls,
-      g: () => vs,
-      k: () => Hs,
-      n: () => Us,
-      q: () => Fs,
-      s: () => Bs
+  10309: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => Jx,
+      d: () => Sx,
+      g: () => ox,
+      i: () => Dx,
+      m: () => tx,
+      o: () => Xx
     });
-    var Ts = fs(28),
-      ws = fs(2235),
-      Ds = fs(1559),
-      Ks = fs(1544);
-    const ls = ss => {
-        var Qs, fs;
-        return (0, Ks.i)() && null !== (Qs = null === (fs = (0, Ds.f)()) || void 0 === fs ? void 0 : fs.getGlyphForNoaAction(ss)) && void 0 !== Qs ? Qs : null
+    var rx = Ox(21),
+      Kx = Ox(2407),
+      hx = Ox(1723),
+      cx = Ox(1703);
+    const Jx = xx => {
+        var Hx, Ox;
+        return (0, cx.j)() && null !== (Hx = null === (Ox = (0, hx.h)()) || void 0 === Ox ? void 0 : Ox.getGlyphForNoaAction(xx)) && void 0 !== Hx ? Hx : null
       },
-      Fs = "controllerGlyph:",
-      vs = ss => {
-        var Qs, fs;
-        return null !== (Qs = null === (fs = (0, Ds.f)()) || void 0 === fs ? void 0 : fs.getPadGlyphIconName(ss)) && void 0 !== Qs ? Qs : `${Fs}xbox/${ss}`
+      tx = "controllerGlyph:",
+      Sx = xx => {
+        var Hx, Ox;
+        return null !== (Hx = null === (Ox = (0, hx.h)()) || void 0 === Ox ? void 0 : Ox.getPadGlyphIconName(xx)) && void 0 !== Hx ? Hx : `${tx}xbox/${xx}`
       },
-      Us = ss => ss.startsWith(Fs),
-      Hs = ss => {
-        var Qs, fs;
-        return Us(ss) && null !== (Qs = null === (fs = (0, Ds.f)()) || void 0 === fs ? void 0 : fs.getPadGlyphIconUrl(ss)) && void 0 !== Qs ? Qs : null
+      Dx = xx => xx.startsWith(tx),
+      ox = xx => {
+        var Hx, Ox;
+        return Dx(xx) && null !== (Hx = null === (Ox = (0, hx.h)()) || void 0 === Ox ? void 0 : Ox.getPadGlyphIconUrl(xx)) && void 0 !== Hx ? Hx : null
       },
-      as = ["customBindingsChanged", "appManagerUpdated|isTouchScreen", Ks.b, ws.e, ws.d],
-      Bs = ss => {
-        const Qs = as.map((Qs => Ts.k.subscribe(Qs, ss)));
+      ix = ["customBindingsChanged", "appManagerUpdated|isTouchScreen", cx.d, Kx.e, Kx.d],
+      Xx = xx => {
+        const Hx = ix.map((Hx => rx.j.subscribe(Hx, xx)));
         return () => {
-          for (const ss of Qs) Ts.k.unsubscribe(ss)
+          for (const xx of Hx) rx.j.unsubscribe(xx)
         }
       }
   },
-  10086: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => Ds,
-      g: () => ws
+  10186: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => hx,
+      f: () => Kx
     });
-    let Ts = null;
-    const ws = function(ss) {
-        const Qs = {
-          cycle: ss,
+    let rx = null;
+    const Kx = function(xx) {
+        const Hx = {
+          cycle: xx,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Ts = Qs, () => {
-          Ts === Qs && (Ts = null)
+        return rx = Hx, () => {
+          rx === Hx && (rx = null)
         }
       },
-      Ds = () => {
-        var ss;
-        return null !== (ss = Ts) && void 0 !== ss && ss.canCycle() ? Ts.cycle : null
+      hx = () => {
+        var xx;
+        return null !== (xx = rx) && void 0 !== xx && xx.canCycle() ? rx.cycle : null
       }
   },
-  40593: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => Ks
+  40924: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => cx
     });
-    const Ts = 4,
-      ws = 12e3,
-      Ds = 1e3;
-    class Ks {
+    const rx = 4,
+      Kx = 12e3,
+      hx = 1e3;
+    class cx {
       constructor() {
         let {
-          limit: ss = Ts,
-          windowMs: Qs = ws,
-          spacingMs: fs = Ds,
-          now: Ks = Date.now
+          limit: xx = rx,
+          windowMs: Hx = Kx,
+          spacingMs: Ox = hx,
+          now: cx = Date.now
         } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        this.sent = [], this.lastSentAt = -1 / 0, this.timer = null, this.listeners = new Set, this.priority = new Set, this.limit = void 0, this.windowMs = void 0, this.spacingMs = void 0, this.now = void 0, this.limit = ss, this.windowMs = Qs, this.spacingMs = fs, this.now = Ks
+        this.sent = [], this.lastSentAt = -1 / 0, this.timer = null, this.listeners = new Set, this.priority = new Set, this.limit = void 0, this.windowMs = void 0, this.spacingMs = void 0, this.now = void 0, this.limit = xx, this.windowMs = Hx, this.spacingMs = Ox, this.now = cx
       }
       isPacing() {
         return !this.canSendPriority() || this.isPriorityWaiting()
@@ -593,98 +593,98 @@ export const modules = {
         return this.prune(), this.sent.length < this.limit && this.now() - this.lastSentAt >= this.spacingMs
       }
       tryStart() {
-        for (const ss of this.priority) ss.flush();
+        for (const xx of this.priority) xx.flush();
         return !this.isPacing() && (this.start(), !0)
       }
       start() {
         this.prune();
-        const ss = this.now();
-        this.sent.push(ss), this.lastSentAt = ss, this.schedule(), this.notify()
+        const xx = this.now();
+        this.sent.push(xx), this.lastSentAt = xx, this.schedule(), this.notify()
       }
-      addPriority(ss) {
-        return this.priority.add(ss), () => {
-          this.priority.delete(ss)
+      addPriority(xx) {
+        return this.priority.add(xx), () => {
+          this.priority.delete(xx)
         }
       }
-      subscribe(ss) {
-        return this.listeners.add(ss), () => {
-          this.listeners.delete(ss)
+      subscribe(xx) {
+        return this.listeners.add(xx), () => {
+          this.listeners.delete(xx)
         }
       }
       dispose() {
         this.clearTimer(), this.sent = [], this.listeners.clear(), this.priority.clear()
       }
       isPriorityWaiting() {
-        for (const ss of this.priority)
-          if (ss.waiting()) return !0;
+        for (const xx of this.priority)
+          if (xx.waiting()) return !0;
         return !1
       }
       prune() {
-        const ss = this.now() - this.windowMs;
-        for (; this.sent.length > 0 && this.sent[0] <= ss;) this.sent.shift()
+        const xx = this.now() - this.windowMs;
+        for (; this.sent.length > 0 && this.sent[0] <= xx;) this.sent.shift()
       }
       schedule() {
         this.clearTimer();
-        const ss = this.now(),
-          Qs = this.lastSentAt + this.spacingMs,
-          fs = Math.min(Qs > ss ? Qs : 1 / 0, this.sent.length > 0 ? this.sent[0] + this.windowMs : 1 / 0);
-        fs !== 1 / 0 && (this.timer = setTimeout((() => {
+        const xx = this.now(),
+          Hx = this.lastSentAt + this.spacingMs,
+          Ox = Math.min(Hx > xx ? Hx : 1 / 0, this.sent.length > 0 ? this.sent[0] + this.windowMs : 1 / 0);
+        Ox !== 1 / 0 && (this.timer = setTimeout((() => {
           this.timer = null, this.prune(), this.schedule(), this.notify()
-        }), Math.max(0, fs - ss)))
+        }), Math.max(0, Ox - xx)))
       }
       notify() {
-        for (const ss of this.listeners) ss()
+        for (const xx of this.listeners) xx()
       }
       clearTimer() {
         null !== this.timer && (clearTimeout(this.timer), this.timer = null)
       }
     }
   },
-  41687: (ss, Qs, fs) => {
-    fs.r(Qs), fs.d(Qs, {
-      default: () => pf
+  42027: (xx, Hx, Ox) => {
+    Ox.r(Hx), Ox.d(Hx, {
+      default: () => mO
     });
-    var Ts = fs(192);
-    const ws = ["gingerbreadLane", "toyRow", "iceRink", "carousel", "greatTree", "cocoaCorner", "lanternWalk", "marketGate", "santasGrotto"];
-    var Ds = fs(53),
-      Ks = fs(3551),
-      ls = fs(1165),
-      Fs = fs.n(ls),
-      vs = fs(20),
-      Us = fs(1544),
-      Hs = fs(34),
-      as = fs(1260),
-      Bs = fs(38597),
-      Os = fs(1600),
-      As = fs(28);
-    var Ms = fs(40552),
-      ys = fs(40546);
-    const es = 2 * Math.PI * 17;
+    var rx = Ox(212);
+    const Kx = ["gingerbreadLane", "toyRow", "iceRink", "carousel", "greatTree", "cocoaCorner", "lanternWalk", "marketGate", "santasGrotto"];
+    var hx = Ox(64),
+      cx = Ox(3663),
+      Jx = Ox(1271),
+      tx = Ox.n(Jx),
+      Sx = Ox(17),
+      Dx = Ox(1703),
+      ox = Ox(29),
+      ix = Ox(1360),
+      Xx = Ox(38954),
+      Ix = Ox(1770),
+      jx = Ox(21);
+    var Nx = Ox(40891),
+      Ax = Ox(40883);
+    const fx = 2 * Math.PI * 17;
 
-    function ns(ss, Qs, fs) {
+    function Tx(xx, Hx, Ox) {
       const {
-        santaMarketMinX: Ts,
-        santaMarketMinZ: ws,
-        santaMarketSize: Ds
-      } = ss;
-      return (0, ys.e)(Qs, fs, {
-        mapMinX: Ts,
-        mapMaxX: Ts + Ds,
-        mapMinZ: ws,
-        mapMaxZ: ws + Ds
+        santaMarketMinX: rx,
+        santaMarketMinZ: Kx,
+        santaMarketSize: hx
+      } = xx;
+      return (0, Ax.e)(Hx, Ox, {
+        mapMinX: rx,
+        mapMaxX: rx + hx,
+        mapMinZ: Kx,
+        mapMaxZ: Kx + hx
       })
     }
 
-    function Ns(ss, Qs, fs) {
-      return function(ss, Qs, fs, Ts, ws) {
-        const Ds = fs / 3,
-          Ks = ss => Math.min(2, Math.max(0, Math.floor(ss / Ds)));
-        return 3 * Ks(ws - Qs) + 2 - Ks(Ts - ss)
-      }(ss.santaMarketMinX, ss.santaMarketMinZ, ss.santaMarketSize, Qs, fs)
+    function ax(xx, Hx, Ox) {
+      return function(xx, Hx, Ox, rx, Kx) {
+        const hx = Ox / 3,
+          cx = xx => Math.min(2, Math.max(0, Math.floor(xx / hx)));
+        return 3 * cx(Kx - Hx) + 2 - cx(rx - xx)
+      }(xx.santaMarketMinX, xx.santaMarketMinZ, xx.santaMarketSize, Hx, Ox)
     }
-    const cs = "secretSantaDistrictEntered",
-      Gs = "data-here";
-    class Cs {
+    const Px = "secretSantaDistrictEntered",
+      zx = "data-here";
+    class Wx {
       constructor() {
         this.here = -1, this.lastLeft = 0, this.lastTop = 0, this.lastAt = 0, this.drawnHere = -1, this.drawnCell = null, this.bannerAt = [], this.banner = null, this.bannerSeq = 0
       }
@@ -697,43 +697,43 @@ export const modules = {
       getBanner() {
         return this.banner && performance.now() - this.banner.at < 2200 ? this.banner : null
       }
-      update(ss, Qs, fs, Ts, ws) {
-        const Ds = performance.now(),
-          Ks = 100 / ss.santaMarketSize,
-          ls = 4 + .008 * Math.min(1e3, Ds - this.lastAt),
-          Fs = Math.hypot(Qs - this.lastLeft, fs - this.lastTop) > ls * Ks;
-        this.lastLeft = Qs, this.lastTop = fs, this.lastAt = Ds;
-        const vs = Fs ? -1 : this.here,
-          Us = function(ss, Qs, fs, Ts, ws) {
-            if (ss >= 0) {
-              const Qs = 100 / 3,
-                Ds = ss % 3 * Qs,
-                Ks = Math.floor(ss / 3) * Qs;
-              if (fs >= Ds - ws && fs <= Ds + Qs + ws && Ts >= Ks - ws && Ts <= Ks + Qs + ws) return ss
+      update(xx, Hx, Ox, rx, Kx) {
+        const hx = performance.now(),
+          cx = 100 / xx.santaMarketSize,
+          Jx = 4 + .008 * Math.min(1e3, hx - this.lastAt),
+          tx = Math.hypot(Hx - this.lastLeft, Ox - this.lastTop) > Jx * cx;
+        this.lastLeft = Hx, this.lastTop = Ox, this.lastAt = hx;
+        const Sx = tx ? -1 : this.here,
+          Dx = function(xx, Hx, Ox, rx, Kx) {
+            if (xx >= 0) {
+              const Hx = 100 / 3,
+                hx = xx % 3 * Hx,
+                cx = Math.floor(xx / 3) * Hx;
+              if (Ox >= hx - Kx && Ox <= hx + Hx + Kx && rx >= cx - Kx && rx <= cx + Hx + Kx) return xx
             }
-            return Qs
-          }(vs, Ts, Qs, fs, 1.5 * Ks);
-        if (Us !== this.here) {
-          var Hs, as;
-          this.here = Us;
-          const Qs = ss.santaMarketDistricts[Us];
-          vs >= 0 && Ds - (null !== (Hs = this.bannerAt[Us]) && void 0 !== Hs ? Hs : -1 / 0) >= 8e3 ? (this.bannerAt[Us] = Ds, this.bannerSeq++, this.setBanner({
-            key: Qs,
+            return Hx
+          }(Sx, rx, Hx, Ox, 1.5 * cx);
+        if (Dx !== this.here) {
+          var ox, ix;
+          this.here = Dx;
+          const Hx = xx.santaMarketDistricts[Dx];
+          Sx >= 0 && hx - (null !== (ox = this.bannerAt[Dx]) && void 0 !== ox ? ox : -1 / 0) >= 8e3 ? (this.bannerAt[Dx] = hx, this.bannerSeq++, this.setBanner({
+            key: Hx,
             seq: this.bannerSeq,
-            at: Ds
-          })) : (null === (as = this.getBanner()) || void 0 === as ? void 0 : as.key) !== Qs && this.setBanner(null)
+            at: hx
+          })) : (null === (ix = this.getBanner()) || void 0 === ix ? void 0 : ix.key) !== Hx && this.setBanner(null)
         }
-        var Bs, Os;
-        this.here !== this.drawnHere && (null === (Bs = this.drawnCell) || void 0 === Bs || Bs.removeAttribute(Gs), this.drawnCell = ws.querySelector(`[data-district="${this.here}"]`), null === (Os = this.drawnCell) || void 0 === Os || Os.setAttribute(Gs, ""), this.drawnHere = this.here)
+        var Xx, Ix;
+        this.here !== this.drawnHere && (null === (Xx = this.drawnCell) || void 0 === Xx || Xx.removeAttribute(zx), this.drawnCell = Kx.querySelector(`[data-district="${this.here}"]`), null === (Ix = this.drawnCell) || void 0 === Ix || Ix.setAttribute(zx, ""), this.drawnHere = this.here)
       }
       dispose() {
         this.unbind(), this.reset()
       }
-      setBanner(ss) {
-        null === ss && null === this.banner || (this.banner = ss, As.k.oU(cs, ss))
+      setBanner(xx) {
+        null === xx && null === this.banner || (this.banner = xx, jx.j.ao(Px, xx))
       }
     }
-    const ks = {
+    const Yx = {
         blend: "person-walking",
         clues: "magnifying-glass",
         bells: "bells",
@@ -742,33 +742,33 @@ export const modules = {
         caught: "eyes",
         coaled: "user-secret"
       },
-      hs = ["blend", "clues", "bells", "tree", "coal"],
-      Zs = "secretSantaGiftedTipNext";
-    const Ls = "secretSantaTipChanged";
-    class ds {
+      Fx = ["blend", "clues", "bells", "tree", "coal"],
+      ux = "secretSantaGiftedTipNext";
+    const dx = "secretSantaTipChanged";
+    class Gx {
       constructor() {
-        this.shown = null, this.count = 0, this.fT = null, this.hideTimer = null
+        this.shown = null, this.count = 0, this.kO = null, this.hideTimer = null
       }
-      GH(ss) {
-        this.clearTimers(), this.fT = setTimeout((() => {
-          var Qs;
-          this.fT = null;
+      ko(xx) {
+        this.clearTimers(), this.kO = setTimeout((() => {
+          var Hx;
+          this.kO = null;
           const {
-            tip: fs,
-            next: Ts
-          } = function(ss, Qs) {
-            if ("caught" === ss || "coaled" === ss) return {
-              tip: ss,
-              next: Qs
+            tip: Ox,
+            next: rx
+          } = function(xx, Hx) {
+            if ("caught" === xx || "coaled" === xx) return {
+              tip: xx,
+              next: Hx
             };
-            const fs = Qs % hs.length;
+            const Ox = Hx % Fx.length;
             return {
-              tip: hs[fs],
-              next: fs + 1
+              tip: Fx[Ox],
+              next: Ox + 1
             }
-          }(ss, null !== (Qs = Hs.k.getItem(Zs)) && void 0 !== Qs ? Qs : 0);
-          "gifted" === ss && Hs.k.setItem(Zs, Ts), this.set({
-            tip: fs,
+          }(xx, null !== (Hx = ox.g.getItem(ux)) && void 0 !== Hx ? Hx : 0);
+          "gifted" === xx && ox.g.setItem(ux, rx), this.set({
+            tip: Ox,
             id: ++this.count
           }), this.hideTimer = setTimeout((() => {
             this.hideTimer = null, this.set(null)
@@ -781,108 +781,108 @@ export const modules = {
       getShown() {
         return this.shown
       }
-      set(ss) {
-        ss !== this.shown && (this.shown = ss, As.k.oU(Ls, ss))
+      set(xx) {
+        xx !== this.shown && (this.shown = xx, jx.j.ao(dx, xx))
       }
       clearTimers() {
-        this.fT && (clearTimeout(this.fT), this.fT = null), this.hideTimer && (clearTimeout(this.hideTimer), this.hideTimer = null)
+        this.kO && (clearTimeout(this.kO), this.kO = null), this.hideTimer && (clearTimeout(this.hideTimer), this.hideTimer = null)
       }
     }
-    class ts {
-      constructor(ss) {
-        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        this.at = ss, this.minSpanMs = Qs, this.element = null, this.animation = null
+    class bx {
+      constructor(xx) {
+        let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        this.at = xx, this.minSpanMs = Hx, this.element = null, this.animation = null
       }
-      bind(ss, Qs, fs) {
-        this.element = ss, this.run(Qs, fs)
+      bind(xx, Hx, Ox) {
+        this.element = xx, this.run(Hx, Ox)
       }
-      run(ss) {
-        var Qs;
-        let fs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1e4;
-        if (null === (Qs = this.animation) || void 0 === Qs || Qs.cancel(), this.animation = null, !this.element || null === ss) return;
-        const Ts = Math.max(1, fs, this.minSpanMs),
-          ws = Ts - fs,
-          Ds = ss => Math.max(0, Math.min(1, ss / Ts));
-        this.animation = this.element.animate([this.at(Ds(Math.max(0, ss) + ws)), this.at(Ds(ws))], {
-          duration: Math.max(1, ss),
+      run(xx) {
+        var Hx;
+        let Ox = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1e4;
+        if (null === (Hx = this.animation) || void 0 === Hx || Hx.cancel(), this.animation = null, !this.element || null === xx) return;
+        const rx = Math.max(1, Ox, this.minSpanMs),
+          Kx = rx - Ox,
+          hx = xx => Math.max(0, Math.min(1, xx / rx));
+        this.animation = this.element.animate([this.at(hx(Math.max(0, xx) + Kx)), this.at(hx(Kx))], {
+          duration: Math.max(1, xx),
           fill: "forwards"
         })
       }
     }
 
-    function rs() {
-      return new ts((ss => ({
-        opacity: .5 + .5 * ss
+    function Mx() {
+      return new bx((xx => ({
+        opacity: .5 + .5 * xx
       })), 5e3)
     }
-    class us {
+    class Qx {
       constructor() {
         this.state = "idle", this.ownRing = !1, this.faded = !1, this.lastPressAt = -1 / 0, this.predictedAt = 0, this.timedOutPressAt = null, this.cooldownUntil = 0, this.averageRoundTrip = null, this.recentRoundTrips = []
       }
-      press(ss, Qs, fs) {
-        var Ts, ws;
-        this.forgetOldRoundTrips(ss);
-        const Ds = ss - this.lastPressAt;
-        if (this.lastPressAt = ss, Ds < this.quietMs() || this.awaitingTimedOut(ss) || "idle" !== this.state || fs || ss < this.cooldownUntil || null === Qs) return 0;
-        const Ks = Math.max(0, Qs.awaySpeed) * ((null !== (Ts = this.averageRoundTrip) && void 0 !== Ts ? Ts : 300) / 1e3);
-        return Qs.distance + Ks > 3.5 ? 0 : (this.state = "predicted", this.predictedAt = ss, this.ownRing = !0, this.faded = !1, 500 + (null !== (ws = this.averageRoundTrip) && void 0 !== ws ? ws : 0))
+      press(xx, Hx, Ox) {
+        var rx, Kx;
+        this.forgetOldRoundTrips(xx);
+        const hx = xx - this.lastPressAt;
+        if (this.lastPressAt = xx, hx < this.quietMs() || this.awaitingTimedOut(xx) || "idle" !== this.state || Ox || xx < this.cooldownUntil || null === Hx) return 0;
+        const cx = Math.max(0, Hx.awaySpeed) * ((null !== (rx = this.averageRoundTrip) && void 0 !== rx ? rx : 300) / 1e3);
+        return Hx.distance + cx > 3.5 ? 0 : (this.state = "predicted", this.predictedAt = xx, this.ownRing = !0, this.faded = !1, 500 + (null !== (Kx = this.averageRoundTrip) && void 0 !== Kx ? Kx : 0))
       }
-      turnedAway(ss, Qs, fs) {
-        if (!this.mayTurnAway(ss)) return !1;
-        const Ts = 4.6 * (this.averageRoundTrip + 150) / 1e3;
-        return !(Qs <= 40 + (Ts >= fs ? 180 : 180 * Math.asin(Ts / fs) / Math.PI) && fs <= 5 + Math.max(.5, Ts)) && (this.faded = !0, !0)
+      turnedAway(xx, Hx, Ox) {
+        if (!this.mayTurnAway(xx)) return !1;
+        const rx = 4.6 * (this.averageRoundTrip + 150) / 1e3;
+        return !(Hx <= 40 + (rx >= Ox ? 180 : 180 * Math.asin(rx / Ox) / Math.PI) && Ox <= 5 + Math.max(.5, rx)) && (this.faded = !0, !0)
       }
-      mayTurnAway(ss) {
-        return null !== this.averageRoundTrip && "idle" !== this.state && this.ownRing && !this.faded && ss - this.predictedAt <= 350
+      mayTurnAway(xx) {
+        return null !== this.averageRoundTrip && "idle" !== this.state && this.ownRing && !this.faded && xx - this.predictedAt <= 350
       }
-      GH(ss, Qs, fs) {
-        const Ts = Qs > 0 || !fs,
-          ws = "predicted" === this.state;
-        return fs && (this.cooldownUntil = ss + 1e3), Ts && ws ? this.learnRoundTrip(ss, ss - this.predictedAt) : Ts && this.awaitingTimedOut(ss) && (this.timedOutPressAt = null), Qs > 0 ? (this.state = "confirmed", ws ? null : (this.ownRing = !1, this.faded = !1, {
+      ko(xx, Hx, Ox) {
+        const rx = Hx > 0 || !Ox,
+          Kx = "predicted" === this.state;
+        return Ox && (this.cooldownUntil = xx + 1e3), rx && Kx ? this.learnRoundTrip(xx, xx - this.predictedAt) : rx && this.awaitingTimedOut(xx) && (this.timedOutPressAt = null), Hx > 0 ? (this.state = "confirmed", Kx ? null : (this.ownRing = !1, this.faded = !1, {
           kind: "start",
-          ms: Qs
-        })) : "idle" === this.state ? null : (this.state = "idle", this.faded && !fs ? null : {
+          ms: Hx
+        })) : "idle" === this.state ? null : (this.state = "idle", this.faded && !Ox ? null : {
           kind: "end",
-          done: fs
+          done: Ox
         })
       }
-      expired(ss) {
-        var Qs;
-        return !("predicted" !== this.state || ss - this.predictedAt < 1200 + (null !== (Qs = this.averageRoundTrip) && void 0 !== Qs ? Qs : 0)) && (this.state = "idle", this.timedOutPressAt = this.predictedAt, this.learnRoundTrip(ss, ss - this.predictedAt), !this.faded)
+      expired(xx) {
+        var Hx;
+        return !("predicted" !== this.state || xx - this.predictedAt < 1200 + (null !== (Hx = this.averageRoundTrip) && void 0 !== Hx ? Hx : 0)) && (this.state = "idle", this.timedOutPressAt = this.predictedAt, this.learnRoundTrip(xx, xx - this.predictedAt), !this.faded)
       }
       stop() {
         this.state = "idle", this.cooldownUntil = 0, this.timedOutPressAt = null
       }
       quietMs() {
-        var ss;
-        const Qs = this.recentRoundTrips.reduce(((ss, Qs) => {
+        var xx;
+        const Hx = this.recentRoundTrips.reduce(((xx, Hx) => {
           let {
-            ms: fs
-          } = Qs;
-          return Math.max(ss, fs)
-        }), null !== (ss = this.averageRoundTrip) && void 0 !== ss ? ss : 0);
-        return Math.max(300, Qs > 0 ? 1.5 * Qs + 300 : 1e3)
+            ms: Ox
+          } = Hx;
+          return Math.max(xx, Ox)
+        }), null !== (xx = this.averageRoundTrip) && void 0 !== xx ? xx : 0);
+        return Math.max(300, Hx > 0 ? 1.5 * Hx + 300 : 1e3)
       }
-      awaitingTimedOut(ss) {
-        return null !== this.timedOutPressAt && ss - this.timedOutPressAt >= 3500 && (this.timedOutPressAt = null), null !== this.timedOutPressAt
+      awaitingTimedOut(xx) {
+        return null !== this.timedOutPressAt && xx - this.timedOutPressAt >= 3500 && (this.timedOutPressAt = null), null !== this.timedOutPressAt
       }
-      forgetOldRoundTrips(ss) {
-        for (; this.recentRoundTrips.length > 0 && ss - this.recentRoundTrips[0].at > 3e4;) this.recentRoundTrips.shift()
+      forgetOldRoundTrips(xx) {
+        for (; this.recentRoundTrips.length > 0 && xx - this.recentRoundTrips[0].at > 3e4;) this.recentRoundTrips.shift()
       }
-      learnRoundTrip(ss, Qs) {
-        const fs = Math.min(2e3, Math.max(0, Qs));
-        this.averageRoundTrip = null === this.averageRoundTrip ? fs : this.averageRoundTrip + .3 * (fs - this.averageRoundTrip), this.recentRoundTrips.push({
-          at: ss,
-          ms: fs
+      learnRoundTrip(xx, Hx) {
+        const Ox = Math.min(2e3, Math.max(0, Hx));
+        this.averageRoundTrip = null === this.averageRoundTrip ? Ox : this.averageRoundTrip + .3 * (Ox - this.averageRoundTrip), this.recentRoundTrips.push({
+          at: xx,
+          ms: Ox
         })
       }
     }
-    const Is = "secretSantaHudChanged",
-      ps = "SecretSantaHudShown",
-      xs = "SecretSantaMatchOrFinish",
-      qs = "SecretSantaNaughtyLock",
-      ms = ["Wrapping", "Naughty", "Cancelled"],
-      is = {
+    const mx = "secretSantaHudChanged",
+      sx = "SecretSantaHudShown",
+      nx = "SecretSantaMatchOrFinish",
+      lx = "SecretSantaNaughtyLock",
+      ex = ["Wrapping", "Naughty", "Cancelled"],
+      px = {
         shown: !1,
         market: null,
         hint: null,
@@ -894,93 +894,93 @@ export const modules = {
         pulse: 0,
         bells: 0
       };
-    class Vs {
-      constructor(ss) {
-        this.onWrapStart = ss, this.view = is, this.endTimer = null, this.finishEndTimer = null, this.map = null, this.arrow = null, this.countdown = new ts((ss => ({
-          strokeDashoffset: 1 - ss
-        }))), this.targetGlow = rs(), this.circleFade = rs(), this.targetFreshAt = 0, this.ring = null, this.ringFill = null, this.ringAnimation = null, this.ringEndAnimation = null, this.flash = null, this.flashAnimation = null, this.wrap = new us, this.district = new Cs, this.tips = new ds, this.drawnArrow = "", this.drawnInCircle = !1, this.bindMap = ss => {
-          this.map = ss, this.drawnInCircle = !1, this.district.unbind()
-        }, this.bindArrow = ss => {
-          this.arrow = ss, this.drawnArrow = ""
-        }, this.bindCountdown = ss => {
-          this.countdown.bind(ss, this.hintMsLeft())
-        }, this.bindTargetGlow = ss => {
-          this.targetGlow.bind(ss, this.hintMsLeft(), this.targetFadeMs())
-        }, this.bindCircleFade = ss => {
-          this.circleFade.bind(ss, this.hintMsLeft(), this.targetFadeMs())
-        }, this.bindRing = ss => {
-          var Qs;
-          this.stopRing(), this.ring = ss, this.ringFill = null !== (Qs = null === ss || void 0 === ss ? void 0 : ss.querySelector(".SecretSantaRingFill")) && void 0 !== Qs ? Qs : null;
-          const fs = this.view.naughtyEndsAt - performance.now();
-          ss && fs > 0 && this.runRing("Naughty", fs)
-        }, this.bindFlash = ss => {
-          var Qs;
-          null === (Qs = this.flashAnimation) || void 0 === Qs || Qs.cancel(), this.flashAnimation = null, this.flash = ss
+    class Ex {
+      constructor(xx) {
+        this.onWrapStart = xx, this.view = px, this.endTimer = null, this.finishEndTimer = null, this.map = null, this.arrow = null, this.countdown = new bx((xx => ({
+          strokeDashoffset: 1 - xx
+        }))), this.targetGlow = Mx(), this.circleFade = Mx(), this.targetFreshAt = 0, this.ring = null, this.ringFill = null, this.ringAnimation = null, this.ringEndAnimation = null, this.flash = null, this.flashAnimation = null, this.wrap = new Qx, this.district = new Wx, this.tips = new Gx, this.drawnArrow = "", this.drawnInCircle = !1, this.bindMap = xx => {
+          this.map = xx, this.drawnInCircle = !1, this.district.unbind()
+        }, this.bindArrow = xx => {
+          this.arrow = xx, this.drawnArrow = ""
+        }, this.bindCountdown = xx => {
+          this.countdown.bind(xx, this.hintMsLeft())
+        }, this.bindTargetGlow = xx => {
+          this.targetGlow.bind(xx, this.hintMsLeft(), this.targetFadeMs())
+        }, this.bindCircleFade = xx => {
+          this.circleFade.bind(xx, this.hintMsLeft(), this.targetFadeMs())
+        }, this.bindRing = xx => {
+          var Hx;
+          this.stopRing(), this.ring = xx, this.ringFill = null !== (Hx = null === xx || void 0 === xx ? void 0 : xx.querySelector(".SecretSantaRingFill")) && void 0 !== Hx ? Hx : null;
+          const Ox = this.view.naughtyEndsAt - performance.now();
+          xx && Ox > 0 && this.runRing("Naughty", Ox)
+        }, this.bindFlash = xx => {
+          var Hx;
+          null === (Hx = this.flashAnimation) || void 0 === Hx || Hx.cancel(), this.flashAnimation = null, this.flash = xx
         }
       }
       getView() {
         return this.view
       }
-      receiveMarket(ss) {
-        this.district.reset(), this.tips.clear(), this.oU({
+      receiveMarket(xx) {
+        this.district.reset(), this.tips.clear(), this.ao({
           ...this.view,
-          market: ss,
+          market: xx,
           bells: 0
         })
       }
-      receiveBells(ss) {
-        ss !== this.view.bells && this.oU({
+      receiveBells(xx) {
+        xx !== this.view.bells && this.ao({
           ...this.view,
-          bells: ss
+          bells: xx
         })
       }
-      receiveHint(ss) {
-        const Qs = this.view.hint,
-          fs = Es(this.view.nextHintAt, performance.now() + ss.santaHintNextInMs, 1e3),
-          Ts = fs > this.view.nextHintAt,
-          ws = !Qs || Qs.santaHintContract !== ss.santaHintContract || Qs.santaHintDistrict !== ss.santaHintDistrict || Qs.santaHintCircleX !== ss.santaHintCircleX || Qs.santaHintCircleZ !== ss.santaHintCircleZ,
-          Ds = "hunting" === ss.santaHintState && (Ts || ws) ? this.view.pulse + 1 : this.view.pulse;
-        Ds !== this.view.pulse && (this.targetFreshAt = performance.now()), this.oU({
+      receiveHint(xx) {
+        const Hx = this.view.hint,
+          Ox = Rx(this.view.nextHintAt, performance.now() + xx.santaHintNextInMs, 1e3),
+          rx = Ox > this.view.nextHintAt,
+          Kx = !Hx || Hx.santaHintContract !== xx.santaHintContract || Hx.santaHintDistrict !== xx.santaHintDistrict || Hx.santaHintCircleX !== xx.santaHintCircleX || Hx.santaHintCircleZ !== xx.santaHintCircleZ,
+          hx = "hunting" === xx.santaHintState && (rx || Kx) ? this.view.pulse + 1 : this.view.pulse;
+        hx !== this.view.pulse && (this.targetFreshAt = performance.now()), this.ao({
           ...this.view,
-          hint: ss,
-          nextHintAt: fs,
-          pulse: Ds
+          hint: xx,
+          nextHintAt: Ox,
+          pulse: hx
         }), this.restartCountdown()
       }
-      receiveStatus(ss) {
-        var Qs, fs;
-        const Ts = performance.now(),
-          ws = Es(this.view.endsAt, Ts + ss.santaStatusMsLeft),
-          Ds = ss.santaStatusNaughtyMs > 0 ? Es(this.view.naughtyEndsAt, Ts + ss.santaStatusNaughtyMs) : 0,
-          Ks = 0 !== Ds && 0 === this.view.naughtyEndsAt,
-          ls = null !== (Qs = ss.santaStatusTreeLitInMs) && void 0 !== Qs ? Qs : null,
-          Fs = null === ls ? 0 : Es(this.view.treeLitAt, Ts + ls);
-        this.oU({
+      receiveStatus(xx) {
+        var Hx, Ox;
+        const rx = performance.now(),
+          Kx = Rx(this.view.endsAt, rx + xx.santaStatusMsLeft),
+          hx = xx.santaStatusNaughtyMs > 0 ? Rx(this.view.naughtyEndsAt, rx + xx.santaStatusNaughtyMs) : 0,
+          cx = 0 !== hx && 0 === this.view.naughtyEndsAt,
+          Jx = null !== (Hx = xx.santaStatusTreeLitInMs) && void 0 !== Hx ? Hx : null,
+          tx = null === Jx ? 0 : Rx(this.view.treeLitAt, rx + Jx);
+        this.ao({
           ...this.view,
-          status: ss,
-          endsAt: ws,
-          naughtyEndsAt: Ds,
-          treeLitAt: Fs,
-          shown: ss.santaStatusMsLeft > 0
-        }), this.scheduleEnd(ws - Ts), Ks ? this.runRing("Naughty", ss.santaStatusNaughtyMs) : 0 === Ds && null !== (fs = this.ring) && void 0 !== fs && fs.classList.contains("Naughty") && this.stopRing()
+          status: xx,
+          endsAt: Kx,
+          naughtyEndsAt: hx,
+          treeLitAt: tx,
+          shown: xx.santaStatusMsLeft > 0
+        }), this.scheduleEnd(Kx - rx), cx ? this.runRing("Naughty", xx.santaStatusNaughtyMs) : 0 === hx && null !== (Ox = this.ring) && void 0 !== Ox && Ox.classList.contains("Naughty") && this.stopRing()
       }
-      pressGift(ss, Qs) {
+      pressGift(xx, Hx) {
         if (!this.view.shown) return !1;
-        const fs = this.wrap.press(ss, Qs, this.view.naughtyEndsAt > ss);
-        return fs > 0 && this.startWrapRing(Math.max(1, fs - (performance.now() - ss))), fs > 0
+        const Ox = this.wrap.press(xx, Hx, this.view.naughtyEndsAt > xx);
+        return Ox > 0 && this.startWrapRing(Math.max(1, Ox - (performance.now() - xx))), Ox > 0
       }
-      aimAtWrap(ss, Qs) {
-        const fs = performance.now();
-        return this.wrap.turnedAway(fs, ss, Qs) && this.endWrapRing(!1), this.wrap.mayTurnAway(fs)
+      aimAtWrap(xx, Hx) {
+        const Ox = performance.now();
+        return this.wrap.turnedAway(Ox, xx, Hx) && this.endWrapRing(!1), this.wrap.mayTurnAway(Ox)
       }
-      receiveWrap(ss, Qs) {
-        const fs = this.wrap.GH(performance.now(), ss, Qs);
-        "start" === (null === fs || void 0 === fs ? void 0 : fs.kind) ? this.startWrapRing(fs.ms): "end" === (null === fs || void 0 === fs ? void 0 : fs.kind) && (fs.done && this.ring && !this.ring.classList.contains("Wrapping") && this.runRing("Wrapping", 1), this.endWrapRing(fs.done))
+      receiveWrap(xx, Hx) {
+        const Ox = this.wrap.ko(performance.now(), xx, Hx);
+        "start" === (null === Ox || void 0 === Ox ? void 0 : Ox.kind) ? this.startWrapRing(Ox.ms): "end" === (null === Ox || void 0 === Ox ? void 0 : Ox.kind) && (Ox.done && this.ring && !this.ring.classList.contains("Wrapping") && this.runRing("Wrapping", 1), this.endWrapRing(Ox.done))
       }
       snowBlink() {
-        var ss, Qs, fs;
-        null === (ss = this.flashAnimation) || void 0 === ss || ss.cancel();
-        this.flashAnimation = null !== (Qs = null === (fs = this.flash) || void 0 === fs ? void 0 : fs.animate([{
+        var xx, Hx, Ox;
+        null === (xx = this.flashAnimation) || void 0 === xx || xx.cancel();
+        this.flashAnimation = null !== (Hx = null === (Ox = this.flash) || void 0 === Ox ? void 0 : Ox.animate([{
           opacity: 1
         }, {
           opacity: 1,
@@ -990,41 +990,41 @@ export const modules = {
           opacity: 0
         }], {
           duration: 500
-        })) && void 0 !== Qs ? Qs : null
+        })) && void 0 !== Hx ? Hx : null
       }
-      frame(ss, Qs) {
+      frame(xx, Hx) {
         this.wrap.expired(performance.now()) && this.endWrapRing(!1);
         const {
-          market: fs,
-          hint: Ts
+          market: Ox,
+          hint: rx
         } = this.view;
-        if (!this.view.shown || !fs || !Qs || !this.arrow || !this.map) return;
-        const [ws, Ds] = ns(fs, Qs[0], Qs[2]), Ks = Math.min(100, Math.max(0, ws)), ls = Math.min(100, Math.max(0, Ds)), Fs = Math.min(95, Math.max(5, Ks)), vs = Math.min(95, Math.max(5, ls)), Us = Math.round(180 * function(ss) {
-          return ss - Ms.f
-        }(ss) / Math.PI), Hs = `${Fs.toFixed(1)}% ${vs.toFixed(1)}% ${Us}`;
-        Hs !== this.drawnArrow && (this.drawnArrow = Hs, this.arrow.style.left = `${Fs.toFixed(1)}%`, this.arrow.style.top = `${vs.toFixed(1)}%`, this.arrow.style.transform = `translate(-50%, -50%) rotate(${Us}deg)`), this.district.update(fs, Ks, ls, Ns(fs, Qs[0], Qs[2]), this.map);
-        const as = "hunting" === (null === Ts || void 0 === Ts ? void 0 : Ts.santaHintState) ? Ts : null,
-          Bs = null !== as && function(ss, Qs) {
-            let [fs, , Ts] = Qs;
+        if (!this.view.shown || !Ox || !Hx || !this.arrow || !this.map) return;
+        const [Kx, hx] = Tx(Ox, Hx[0], Hx[2]), cx = Math.min(100, Math.max(0, Kx)), Jx = Math.min(100, Math.max(0, hx)), tx = Math.min(95, Math.max(5, cx)), Sx = Math.min(95, Math.max(5, Jx)), Dx = Math.round(180 * function(xx) {
+          return xx - Nx.f
+        }(xx) / Math.PI), ox = `${tx.toFixed(1)}% ${Sx.toFixed(1)}% ${Dx}`;
+        ox !== this.drawnArrow && (this.drawnArrow = ox, this.arrow.style.left = `${tx.toFixed(1)}%`, this.arrow.style.top = `${Sx.toFixed(1)}%`, this.arrow.style.transform = `translate(-50%, -50%) rotate(${Dx}deg)`), this.district.update(Ox, cx, Jx, ax(Ox, Hx[0], Hx[2]), this.map);
+        const ix = "hunting" === (null === rx || void 0 === rx ? void 0 : rx.santaHintState) ? rx : null,
+          Xx = null !== ix && function(xx, Hx) {
+            let [Ox, , rx] = Hx;
             const {
-              santaHintCircleX: ws,
-              santaHintCircleZ: Ds,
-              santaHintCircleR: Ks
-            } = ss;
-            return null !== ws && null !== Ds && Ks > 0 && Math.hypot(fs - ws, Ts - Ds) <= Ks
-          }(as, Qs);
-        Bs !== this.drawnInCircle && (this.drawnInCircle = Bs, this.map.toggleAttribute("data-in-circle", Bs))
+              santaHintCircleX: Kx,
+              santaHintCircleZ: hx,
+              santaHintCircleR: cx
+            } = xx;
+            return null !== Kx && null !== hx && cx > 0 && Math.hypot(Ox - Kx, rx - hx) <= cx
+          }(ix, Hx);
+        Xx !== this.drawnInCircle && (this.drawnInCircle = Xx, this.map.toggleAttribute("data-in-circle", Xx))
       }
       dispose() {
-        var ss;
-        null !== this.endTimer && (window.clearTimeout(this.endTimer), this.endTimer = null), this.clearFinishEnd(), document.body.classList.remove(xs), this.countdown.bind(null, null), this.targetGlow.bind(null, null), this.circleFade.bind(null, null), this.stopRing(), null === (ss = this.flashAnimation) || void 0 === ss || ss.cancel(), this.flashAnimation = null, this.map = this.arrow = this.ring = this.flash = null, this.ringFill = null, this.district.dispose(), this.tips.clear(), document.body.classList.remove(ps, qs), this.view = is
+        var xx;
+        null !== this.endTimer && (window.clearTimeout(this.endTimer), this.endTimer = null), this.clearFinishEnd(), document.body.classList.remove(nx), this.countdown.bind(null, null), this.targetGlow.bind(null, null), this.circleFade.bind(null, null), this.stopRing(), null === (xx = this.flashAnimation) || void 0 === xx || xx.cancel(), this.flashAnimation = null, this.map = this.arrow = this.ring = this.flash = null, this.ringFill = null, this.district.dispose(), this.tips.clear(), document.body.classList.remove(sx, lx), this.view = px
       }
-      oU(ss) {
-        this.view = ss, document.body.classList.toggle(ps, ss.shown), document.body.classList.toggle(qs, ss.shown && 0 !== ss.naughtyEndsAt), ss.shown && (this.clearFinishEnd(), document.body.classList.add(xs)), As.k.oU(Is, ss, !0)
+      ao(xx) {
+        this.view = xx, document.body.classList.toggle(sx, xx.shown), document.body.classList.toggle(lx, xx.shown && 0 !== xx.naughtyEndsAt), xx.shown && (this.clearFinishEnd(), document.body.classList.add(nx)), jx.j.ao(mx, xx, !0)
       }
-      scheduleEnd(ss) {
+      scheduleEnd(xx) {
         null !== this.endTimer && window.clearTimeout(this.endTimer), this.endTimer = window.setTimeout((() => {
-          this.endTimer = null, this.wrap.stop(), this.oU({
+          this.endTimer = null, this.wrap.stop(), this.ao({
             ...this.view,
             shown: !1,
             endsAt: 0,
@@ -1032,9 +1032,9 @@ export const modules = {
             treeLitAt: 0,
             bells: 0
           }), this.stopRing(), this.clearFinishEnd(), this.finishEndTimer = window.setTimeout((() => {
-            this.finishEndTimer = null, document.body.classList.remove(xs)
+            this.finishEndTimer = null, document.body.classList.remove(nx)
           }), 13e3)
-        }), ss)
+        }), xx)
       }
       clearFinishEnd() {
         null !== this.finishEndTimer && (window.clearTimeout(this.finishEndTimer), this.finishEndTimer = null)
@@ -1043,166 +1043,166 @@ export const modules = {
         return this.view.nextHintAt - this.targetFreshAt
       }
       hintMsLeft() {
-        var ss;
-        return "hunting" === (null === (ss = this.view.hint) || void 0 === ss ? void 0 : ss.santaHintState) ? this.view.nextHintAt - performance.now() : null
+        var xx;
+        return "hunting" === (null === (xx = this.view.hint) || void 0 === xx ? void 0 : xx.santaHintState) ? this.view.nextHintAt - performance.now() : null
       }
       restartCountdown() {
-        const ss = this.hintMsLeft();
-        this.countdown.run(ss), this.targetGlow.run(ss, this.targetFadeMs()), this.circleFade.run(ss, this.targetFadeMs())
+        const xx = this.hintMsLeft();
+        this.countdown.run(xx), this.targetGlow.run(xx, this.targetFadeMs()), this.circleFade.run(xx, this.targetFadeMs())
       }
-      runRing(ss, Qs) {
+      runRing(xx, Hx) {
         if (this.stopRing(), !this.ring || !this.ringFill) return;
-        this.ring.classList.add(ss);
-        const [fs, Ts] = "Wrapping" === ss ? [es, 0] : [0, es], ws = [{
-          strokeDashoffset: fs
+        this.ring.classList.add(xx);
+        const [Ox, rx] = "Wrapping" === xx ? [fx, 0] : [0, fx], Kx = [{
+          strokeDashoffset: Ox
         }, {
-          strokeDashoffset: Ts
-        }], Ds = this.ringFill.animate(ws, {
-          duration: Qs,
+          strokeDashoffset: rx
+        }], hx = this.ringFill.animate(Kx, {
+          duration: Hx,
           fill: "forwards"
         });
-        this.ringAnimation = Ds, "Naughty" === ss && (Ds.onfinish = () => {
-          this.ringAnimation === Ds && this.stopRing()
+        this.ringAnimation = hx, "Naughty" === xx && (hx.onfinish = () => {
+          this.ringAnimation === hx && this.stopRing()
         })
       }
-      startWrapRing(ss) {
-        this.runRing("Wrapping", ss), this.onWrapStart()
+      startWrapRing(xx) {
+        this.runRing("Wrapping", xx), this.onWrapStart()
       }
-      endWrapRing(ss) {
-        const Qs = this.ring;
-        if (null === Qs || void 0 === Qs || !Qs.classList.contains("Wrapping")) return;
-        var fs, Ts;
-        ss ? null === (fs = this.ringAnimation) || void 0 === fs || fs.finish() : null === (Ts = this.ringAnimation) || void 0 === Ts || Ts.pause();
-        Qs.classList.toggle("Cancelled", !ss);
-        const ws = Qs.animate([{
+      endWrapRing(xx) {
+        const Hx = this.ring;
+        if (null === Hx || void 0 === Hx || !Hx.classList.contains("Wrapping")) return;
+        var Ox, rx;
+        xx ? null === (Ox = this.ringAnimation) || void 0 === Ox || Ox.finish() : null === (rx = this.ringAnimation) || void 0 === rx || rx.pause();
+        Hx.classList.toggle("Cancelled", !xx);
+        const Kx = Hx.animate([{
           opacity: 1,
           scale: 1
         }, {
           opacity: 0,
-          scale: ss ? 1.6 : .8
+          scale: xx ? 1.6 : .8
         }], {
-          duration: ss ? 350 : 300,
-          easing: ss ? "ease-out" : "ease-in",
+          duration: xx ? 350 : 300,
+          easing: xx ? "ease-out" : "ease-in",
           fill: "forwards"
         });
-        this.ringEndAnimation = ws, ws.onfinish = () => {
-          this.ringEndAnimation === ws && this.stopRing()
+        this.ringEndAnimation = Kx, Kx.onfinish = () => {
+          this.ringEndAnimation === Kx && this.stopRing()
         }
       }
       stopRing() {
-        var ss, Qs, fs;
-        null === (ss = this.ringAnimation) || void 0 === ss || ss.cancel(), null === (Qs = this.ringEndAnimation) || void 0 === Qs || Qs.cancel(), this.ringAnimation = this.ringEndAnimation = null, null === (fs = this.ring) || void 0 === fs || fs.classList.remove(...ms)
+        var xx, Hx, Ox;
+        null === (xx = this.ringAnimation) || void 0 === xx || xx.cancel(), null === (Hx = this.ringEndAnimation) || void 0 === Hx || Hx.cancel(), this.ringAnimation = this.ringEndAnimation = null, null === (Ox = this.ring) || void 0 === Ox || Ox.classList.remove(...ex)
       }
     }
 
-    function Es(ss, Qs) {
-      return 0 === ss || Qs - ss > (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 5e3) ? Qs : Math.min(ss, Qs)
+    function Rx(xx, Hx) {
+      return 0 === xx || Hx - xx > (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 5e3) ? Hx : Math.min(xx, Hx)
     }
-    var zs = fs(1357);
-    const Ys = "secretSantaControlsShown",
-      gs = (0, Ds.memo)((function(ss) {
+    var Ux = Ox(1484);
+    const qx = "secretSantaControlsShown",
+      Lx = (0, hx.memo)((function(xx) {
         let {
-          controller: Qs
-        } = ss;
+          controller: Hx
+        } = xx;
         const {
-          isTouchScreen: fs
-        } = (0, vs.o)(["isTouchScreen"]), Ts = (0, Us.r)(), {
-          t: ws
-        } = (0, as.D)(), Ks = (0, Os.i)(Is, Qs.getView()).shown, ls = (0, Bs.l)(), [As] = (0, Ds.useState)((() => {
-          var ss;
-          return null !== (ss = Hs.k.getItem(Ys)) && void 0 !== ss ? ss : 0
-        })), [Ms, ys] = (0, Ds.useState)(As >= 2), [es, ns] = (0, Ds.useState)(!1), Ns = (0, Ds.useRef)(!1), cs = !Ms && es && Ks && (!fs || Ts);
-        return (0, Ds.useEffect)((() => {
-          if (!Ks || es || Ms) return;
-          const ss = setTimeout((() => {
-            ns(!0)
+          isTouchScreen: Ox
+        } = (0, Sx.k)(["isTouchScreen"]), rx = (0, Dx.u)(), {
+          t: Kx
+        } = (0, ix.D)(), cx = (0, Ix.i)(mx, Hx.getView()).shown, Jx = (0, Xx.k)(), [jx] = (0, hx.useState)((() => {
+          var xx;
+          return null !== (xx = ox.g.getItem(qx)) && void 0 !== xx ? xx : 0
+        })), [Nx, Ax] = (0, hx.useState)(jx >= 2), [fx, Tx] = (0, hx.useState)(!1), ax = (0, hx.useRef)(!1), Px = !Nx && fx && cx && (!Ox || rx);
+        return (0, hx.useEffect)((() => {
+          if (!cx || fx || Nx) return;
+          const xx = setTimeout((() => {
+            Tx(!0)
           }), 16500);
           return () => {
-            clearTimeout(ss)
+            clearTimeout(xx)
           }
-        }), [Ks, es, Ms]), (0, Ds.useEffect)((() => {
-          !cs || ls || Ns.current || (Ns.current = !0, Hs.k.setItem(Ys, As + 1))
-        }), [cs, ls, As]), (0, Bs.p)(cs ? "secretSanta" : null, ls, (() => {
-          ys(!0)
-        })), cs ? (0, zs.jsxs)("div", {
-          className: Fs()("ControlsTutorialDiv", {
-            Covered: ls
+        }), [cx, fx, Nx]), (0, hx.useEffect)((() => {
+          !Px || Jx || ax.current || (ax.current = !0, ox.g.setItem(qx, jx + 1))
+        }), [Px, Jx, jx]), (0, Xx.l)(Px ? "secretSanta" : null, Jx, (() => {
+          Ax(!0)
+        })), Px ? (0, Ux.jsxs)("div", {
+          className: tx()("ControlsTutorialDiv", {
+            Covered: Jx
           }),
-          children: [(0, zs.jsx)(Bs.j, {}), (0, zs.jsx)(Bs.d, {
+          children: [(0, Ux.jsx)(Xx.h, {}), (0, Ux.jsx)(Xx.e, {
             header: "Jump",
             noaAction: "jump"
-          }), (0, zs.jsx)(Bs.d, {
-            header: ws("secretSantaHud:givePresent"),
+          }), (0, Ux.jsx)(Xx.e, {
+            header: Kx("secretSantaHud:givePresent"),
             noaAction: "alt-fire"
-          }), Ts && (0, zs.jsx)(Bs.d, {
-            header: ws("controller:tutorialPause"),
+          }), rx && (0, Ux.jsx)(Xx.e, {
+            header: Kx("controller:tutorialPause"),
             noaAction: "OpenSettings"
           })]
         }) : null
       }));
-    var bs = fs(38680),
-      Ws = fs(4898),
-      Xs = fs(35856),
-      Rs = fs(1176),
-      Ps = fs(1500),
-      os = fs(38694);
-    const Ss = (0, Ds.memo)((function(ss) {
+    var Vx = Ox(39046),
+      wx = Ox(4945),
+      Bx = Ox(36131),
+      Zx = Ox(1281),
+      gx = Ox(1641),
+      Cx = Ox(39061);
+    const kx = (0, hx.memo)((function(xx) {
       let {
-        controller: Qs,
-        naughtyEndsAt: fs
-      } = ss;
-      return (0, zs.jsxs)("div", {
-        ref: Qs.bindRing,
+        controller: Hx,
+        naughtyEndsAt: Ox
+      } = xx;
+      return (0, Ux.jsxs)("div", {
+        ref: Hx.bindRing,
         className: "SecretSantaRing",
-        children: [(0, zs.jsxs)("svg", {
+        children: [(0, Ux.jsxs)("svg", {
           viewBox: "0 0 40 40",
           "aria-hidden": "true",
-          children: [(0, zs.jsx)("circle", {
+          children: [(0, Ux.jsx)("circle", {
             className: "SecretSantaRingTrack",
             cx: "20",
             cy: "20",
             r: 17
-          }), (0, zs.jsx)("circle", {
+          }), (0, Ux.jsx)("circle", {
             className: "SecretSantaRingFill",
             cx: "20",
             cy: "20",
             r: 17,
             style: {
-              strokeDasharray: es,
-              strokeDashoffset: es
+              strokeDasharray: fx,
+              strokeDashoffset: fx
             }
           })]
-        }), fs > 0 && (0, zs.jsx)(sQ, {
-          endsAt: fs
+        }), Ox > 0 && (0, Ux.jsx)(yx, {
+          endsAt: Ox
         })]
       })
     }));
 
-    function sQ(ss) {
+    function yx(xx) {
       let {
-        endsAt: Qs
-      } = ss;
+        endsAt: Hx
+      } = xx;
       const {
-        t: fs
-      } = (0, as.D)(), Ts = (0, os.i)(Qs);
-      return Ts <= 0 ? null : (0, zs.jsxs)("div", {
+        t: Ox
+      } = (0, ix.D)(), rx = (0, Cx.k)(Hx);
+      return rx <= 0 ? null : (0, Ux.jsxs)("div", {
         className: "SecretSantaNaughty SmallTextBold",
-        children: [(0, zs.jsxs)("span", {
+        children: [(0, Ux.jsxs)("span", {
           className: "SecretSantaNaughtyTitle",
-          children: [(0, zs.jsx)(Ps.e, {
+          children: [(0, Ux.jsx)(gx.e, {
             name: "ban",
             "aria-hidden": "true"
-          }), " ", fs("secretSantaHud:naughty")]
-        }), (0, zs.jsx)("span", {
-          children: fs("secretSantaHud:naughtyWait", {
-            seconds: Ts
+          }), " ", Ox("secretSantaHud:naughty")]
+        }), (0, Ux.jsx)("span", {
+          children: Ox("secretSantaHud:naughtyWait", {
+            seconds: rx
           })
         })]
       })
     }
-    const QQ = "user-magnifying-glass",
-      fQ = "tree-christmas",
-      TQ = {
+    const vx = "user-magnifying-glass",
+      xH = "tree-christmas",
+      HH = {
         gingerbreadLane: "gingerbread-man",
         toyRow: "teddy-bear",
         iceRink: "ice-skate",
@@ -1214,233 +1214,233 @@ export const modules = {
         santasGrotto: "hat-santa"
       };
 
-    function wQ(ss) {
-      return ss && TQ[ss] || "snowflake"
+    function OH(xx) {
+      return xx && HH[xx] || "snowflake"
     }
-    const DQ = "SecretSantaDistrictBanner",
-      KQ = {
+    const rH = "SecretSantaDistrictBanner",
+      KH = {
         animationDuration: "2200ms"
       },
-      lQ = (0, Ds.memo)((function(ss) {
+      hH = (0, hx.memo)((function(xx) {
         let {
-          controller: Qs
-        } = ss;
+          controller: Hx
+        } = xx;
         const {
-          t: fs
-        } = (0, as.D)(), Ts = (0, Os.i)(cs, Qs.district.getBanner());
-        return Ts ? (0, zs.jsxs)("div", {
-          className: Fs()(DQ, `District-${Ts.key}`),
-          style: KQ,
-          children: [(0, zs.jsx)("span", {
+          t: Ox
+        } = (0, ix.D)(), rx = (0, Ix.i)(Px, Hx.district.getBanner());
+        return rx ? (0, Ux.jsxs)("div", {
+          className: tx()(rH, `District-${rx.key}`),
+          style: KH,
+          children: [(0, Ux.jsx)("span", {
             className: "SecretSantaDistrictBannerIcon",
-            children: (0, zs.jsx)(Ps.e, {
-              name: wQ(Ts.key)
+            children: (0, Ux.jsx)(gx.e, {
+              name: OH(rx.key)
             })
-          }), fs(`secretSantaHud:district_${Ts.key}`)]
-        }, Ts.seq) : null
+          }), Ox(`secretSantaHud:district_${rx.key}`)]
+        }, rx.seq) : null
       }));
-    var FQ = fs(2192),
-      vQ = fs(1335);
-    const UQ = "\x01",
-      HQ = "\x02";
+    var cH = Ox(2355),
+      JH = Ox(1444);
+    const tH = "\x01",
+      SH = "\x02";
 
-    function aQ(ss) {
+    function DH(xx) {
       let {
-        scarf: Qs,
-        className: fs
-      } = ss;
+        scarf: Hx,
+        className: Ox
+      } = xx;
       const {
-        t: Ts
-      } = (0, as.D)();
-      return (0, zs.jsxs)("span", {
-        className: Fs()("SecretSantaScarf", `Scarf-${Qs}`, fs),
-        children: [(0, zs.jsx)("span", {
+        t: rx
+      } = (0, ix.D)();
+      return (0, Ux.jsxs)("span", {
+        className: tx()("SecretSantaScarf", `Scarf-${Hx}`, Ox),
+        children: [(0, Ux.jsx)("span", {
           className: "SecretSantaScarfSwatch"
-        }), Ts(`secretSantaHud:scarfName_${Qs}`)]
+        }), rx(`secretSantaHud:scarfName_${Hx}`)]
       })
     }
-    const BQ = {
+    const oH = {
       santa: "hat-santa",
       elf: "hat-wizard",
       bobble: "hat-winter",
       antlers: "deer"
     };
 
-    function OQ(ss) {
+    function iH(xx) {
       let {
-        hat: Qs,
-        className: fs
-      } = ss;
+        hat: Hx,
+        className: Ox
+      } = xx;
       const {
-        t: Ts
-      } = (0, as.D)();
-      return (0, zs.jsxs)("span", {
-        className: Fs()("SecretSantaHat", `Hat-${Qs}`, fs),
-        children: [(0, zs.jsx)(Ps.e, {
-          name: BQ[Qs]
-        }), " ", Ts(`secretSantaHud:hatName_${Qs}`)]
+        t: rx
+      } = (0, ix.D)();
+      return (0, Ux.jsxs)("span", {
+        className: tx()("SecretSantaHat", `Hat-${Hx}`, Ox),
+        children: [(0, Ux.jsx)(gx.e, {
+          name: oH[Hx]
+        }), " ", rx(`secretSantaHud:hatName_${Hx}`)]
       })
     }
 
-    function AQ(ss) {
+    function XH(xx) {
       let {
-        scarf: Qs,
-        hat: fs
-      } = ss;
+        scarf: Hx,
+        hat: Ox
+      } = xx;
       const {
-        t: Ts
-      } = (0, as.D)();
-      return (0, zs.jsx)(zs.Fragment, {
-        children: MQ(Ts("secretSantaHud:lookName", {
-          scarf: UQ,
-          hat: HQ
-        }), (0, zs.jsx)(aQ, {
-          scarf: Qs
-        }), (0, zs.jsx)(OQ, {
-          hat: fs
+        t: rx
+      } = (0, ix.D)();
+      return (0, Ux.jsx)(Ux.Fragment, {
+        children: IH(rx("secretSantaHud:lookName", {
+          scarf: tH,
+          hat: SH
+        }), (0, Ux.jsx)(DH, {
+          scarf: Hx
+        }), (0, Ux.jsx)(iH, {
+          hat: Ox
         }))
       })
     }
 
-    function MQ(ss) {
-      for (var Qs = arguments.length, fs = new Array(Qs > 1 ? Qs - 1 : 0), Ts = 1; Ts < Qs; Ts++) fs[Ts - 1] = arguments[Ts];
-      const ws = [];
-      return ss.split(UQ).forEach(((ss, Qs) => {
-        Qs > 0 && ws.push(fs[0]), ss.split(HQ).forEach(((ss, Qs) => {
-          Qs > 0 && ws.push(fs[1]), ws.push(ss)
+    function IH(xx) {
+      for (var Hx = arguments.length, Ox = new Array(Hx > 1 ? Hx - 1 : 0), rx = 1; rx < Hx; rx++) Ox[rx - 1] = arguments[rx];
+      const Kx = [];
+      return xx.split(tH).forEach(((xx, Hx) => {
+        Hx > 0 && Kx.push(Ox[0]), xx.split(SH).forEach(((xx, Hx) => {
+          Hx > 0 && Kx.push(Ox[1]), Kx.push(xx)
         }))
-      })), ws.map(((ss, Qs) => (0, zs.jsx)(Ds.Fragment, {
-        children: ss
-      }, Qs)))
+      })), Kx.map(((xx, Hx) => (0, Ux.jsx)(hx.Fragment, {
+        children: xx
+      }, Hx)))
     }
-    const yQ = {
+    const jH = {
         circle: {
-          icon: QQ,
+          icon: vx,
           text: "secretSantaHud:circleNote"
         },
         lit: {
-          icon: fQ,
+          icon: xH,
           text: "secretSantaHud:targetLit"
         }
       },
-      eQ = (0, Ds.memo)((function(ss) {
-        var Qs, fs, Ts;
+      NH = (0, hx.memo)((function(xx) {
+        var Hx, Ox, rx;
         let {
-          controller: ws,
-          market: Ks,
-          hint: ls,
-          nextHintAt: vs,
-          pulse: Us
-        } = ss;
+          controller: Kx,
+          market: cx,
+          hint: Jx,
+          nextHintAt: Sx,
+          pulse: Dx
+        } = xx;
         const {
-          t: Hs
-        } = (0, as.D)(), Bs = (0, FQ.f)("hiddenPlayerNames"), Os = null !== (Qs = null === ls || void 0 === ls ? void 0 : ls.santaHintState) && void 0 !== Qs ? Qs : "none", As = null !== (fs = null === ls || void 0 === ls ? void 0 : ls.santaHintTargetName) && void 0 !== fs ? fs : null, Ms = null !== As && (0, zs.jsx)("span", {
+          t: ox
+        } = (0, ix.D)(), Xx = (0, cH.i)("hiddenPlayerNames"), Ix = null !== (Hx = null === Jx || void 0 === Jx ? void 0 : Jx.santaHintState) && void 0 !== Hx ? Hx : "none", jx = null !== (Ox = null === Jx || void 0 === Jx ? void 0 : Jx.santaHintTargetName) && void 0 !== Ox ? Ox : null, Nx = null !== jx && (0, Ux.jsx)("span", {
           className: "SecretSantaTargetName",
-          children: (0, vQ.g)(As, Bs)
-        }), ys = "hunting" === Os && null !== ls, es = ys && !0 === ls.santaHintTreeLit, ns = function(ss, Qs) {
-          const [fs, Ts] = (0, Ds.useState)(null);
-          Qs && (null === fs || void 0 === fs ? void 0 : fs.contract) !== ss && Ts({
-            contract: ss,
+          children: (0, JH.f)(jx, Xx)
+        }), Ax = "hunting" === Ix && null !== Jx, fx = Ax && !0 === Jx.santaHintTreeLit, Tx = function(xx, Hx) {
+          const [Ox, rx] = (0, hx.useState)(null);
+          Hx && (null === Ox || void 0 === Ox ? void 0 : Ox.contract) !== xx && rx({
+            contract: xx,
             until: performance.now() + 8e3
           });
-          const ws = (null === fs || void 0 === fs ? void 0 : fs.contract) === ss ? fs.until : 0,
-            Ks = (0, os.i)(ws);
-          0 !== ws && 0 === Ks && Ts({
-            contract: ss,
+          const Kx = (null === Ox || void 0 === Ox ? void 0 : Ox.contract) === xx ? Ox.until : 0,
+            cx = (0, Cx.k)(Kx);
+          0 !== Kx && 0 === cx && rx({
+            contract: xx,
             until: 0
           });
-          return Qs && Ks > 0
-        }(null !== (Ts = null === ls || void 0 === ls ? void 0 : ls.santaHintContract) && void 0 !== Ts ? Ts : 0, ys && ls.santaHintCircleR > 0 && !es);
-        let Ns, cs = `${Os}-${null!==As&&void 0!==As?As:""}`;
-        if (ls && "none" !== Os && Ms)
-          if ("lost" === Os) Ns = (0, zs.jsxs)(zs.Fragment, {
-            children: [(0, zs.jsx)(Ps.e, {
+          return Hx && cx > 0
+        }(null !== (rx = null === Jx || void 0 === Jx ? void 0 : Jx.santaHintContract) && void 0 !== rx ? rx : 0, Ax && Jx.santaHintCircleR > 0 && !fx);
+        let ax, Px = `${Ix}-${null!==jx&&void 0!==jx?jx:""}`;
+        if (Jx && "none" !== Ix && Nx)
+          if ("lost" === Ix) ax = (0, Ux.jsxs)(Ux.Fragment, {
+            children: [(0, Ux.jsx)(gx.e, {
               name: "snowflake",
               className: "SecretSantaLostLineIcon"
-            }), " ", MQ(Hs("secretSantaHud:lostLine", {
-              name: UQ
-            }), Ms)]
+            }), " ", IH(ox("secretSantaHud:lostLine", {
+              name: tH
+            }), Nx)]
           });
-          else if (null !== ls.santaHintScarf) {
-          var Gs, Cs;
-          cs += `-scarf-${ls.santaHintScarf}-${null!==(Gs=ls.santaHintHat)&&void 0!==Gs?Gs:""}`, Ns = MQ(Hs("secretSantaHud:lookingFor", {
-            name: UQ,
-            clue: HQ
-          }), Ms, (0, zs.jsx)(NQ, {
-            scarf: ls.santaHintScarf,
-            hat: null !== (Cs = ls.santaHintHat) && void 0 !== Cs ? Cs : null
+          else if (null !== Jx.santaHintScarf) {
+          var zx, Wx;
+          Px += `-scarf-${Jx.santaHintScarf}-${null!==(zx=Jx.santaHintHat)&&void 0!==zx?zx:""}`, ax = IH(ox("secretSantaHud:lookingFor", {
+            name: tH,
+            clue: SH
+          }), Nx, (0, Ux.jsx)(fH, {
+            scarf: Jx.santaHintScarf,
+            hat: null !== (Wx = Jx.santaHintHat) && void 0 !== Wx ? Wx : null
           }))
         } else {
-          const ss = null === Ks || void 0 === Ks ? void 0 : Ks.santaMarketDistricts[ls.santaHintDistrict];
-          cs += `-district-${null!==ss&&void 0!==ss?ss:"?"}`, Ns = MQ(Hs("secretSantaHud:findIn", {
-            name: UQ,
-            district: HQ
-          }), Ms, (0, zs.jsxs)("span", {
-            className: Fs()("SecretSantaClueChip", "SecretSantaDistrictName", void 0 !== ss && `District-${ss}`),
-            children: [(0, zs.jsx)(Ps.e, {
-              name: wQ(ss)
-            }), " ", void 0 !== ss ? Hs(`secretSantaHud:district_${ss}`) : "?"]
+          const xx = null === cx || void 0 === cx ? void 0 : cx.santaMarketDistricts[Jx.santaHintDistrict];
+          Px += `-district-${null!==xx&&void 0!==xx?xx:"?"}`, ax = IH(ox("secretSantaHud:findIn", {
+            name: tH,
+            district: SH
+          }), Nx, (0, Ux.jsxs)("span", {
+            className: tx()("SecretSantaClueChip", "SecretSantaDistrictName", void 0 !== xx && `District-${xx}`),
+            children: [(0, Ux.jsx)(gx.e, {
+              name: OH(xx)
+            }), " ", void 0 !== xx ? ox(`secretSantaHud:district_${xx}`) : "?"]
           }))
-        } else Ns = Hs("secretSantaHud:finding");
-        const [ks, hs] = (0, Ds.useState)({
-          key: cs,
-          pulse: Us
+        } else ax = ox("secretSantaHud:finding");
+        const [Yx, Fx] = (0, hx.useState)({
+          key: Px,
+          pulse: Dx
         });
-        ks.key !== cs && hs({
-          key: cs,
-          pulse: Us
+        Yx.key !== Px && Fx({
+          key: Px,
+          pulse: Dx
         });
-        const Zs = ks.key === cs && Us !== ks.pulse;
-        return (0, zs.jsxs)("div", {
-          className: Fs()("SecretSantaTarget", `State-${Os}`),
-          children: [Ns, "hunting" === Os && (0, zs.jsxs)(zs.Fragment, {
-            children: [(0, zs.jsx)(nQ, {
-              controller: ws,
-              nextHintAt: vs,
-              note: es ? "lit" : ns ? "circle" : null
-            }), Zs && (0, zs.jsx)("div", {
+        const ux = Yx.key === Px && Dx !== Yx.pulse;
+        return (0, Ux.jsxs)("div", {
+          className: tx()("SecretSantaTarget", `State-${Ix}`),
+          children: [ax, "hunting" === Ix && (0, Ux.jsxs)(Ux.Fragment, {
+            children: [(0, Ux.jsx)(AH, {
+              controller: Kx,
+              nextHintAt: Sx,
+              note: fx ? "lit" : Tx ? "circle" : null
+            }), ux && (0, Ux.jsx)("div", {
               className: "SecretSantaClueFlash",
               "aria-hidden": "true"
-            }, Us)]
+            }, Dx)]
           })]
-        }, cs)
+        }, Px)
       }));
 
-    function nQ(ss) {
+    function AH(xx) {
       let {
-        controller: Qs,
-        nextHintAt: fs,
-        note: Ts
-      } = ss;
+        controller: Hx,
+        nextHintAt: Ox,
+        note: rx
+      } = xx;
       const {
-        t: ws
-      } = (0, as.D)(), Ks = (0, os.i)(fs), [ls, Fs] = (0, Ds.useState)(null), [vs, Us] = (0, Ds.useState)(null);
-      (0, Ds.useLayoutEffect)((() => {
-        if (!ls) return;
-        const ss = () => {
-          const ss = ls.offsetWidth,
-            Qs = ls.offsetHeight;
-          Us((fs => fs && fs.width === ss && fs.height === Qs ? fs : {
-            width: ss,
-            height: Qs
+        t: Kx
+      } = (0, ix.D)(), cx = (0, Cx.k)(Ox), [Jx, tx] = (0, hx.useState)(null), [Sx, Dx] = (0, hx.useState)(null);
+      (0, hx.useLayoutEffect)((() => {
+        if (!Jx) return;
+        const xx = () => {
+          const xx = Jx.offsetWidth,
+            Hx = Jx.offsetHeight;
+          Dx((Ox => Ox && Ox.width === xx && Ox.height === Hx ? Ox : {
+            width: xx,
+            height: Hx
           }))
         };
-        ss();
-        const Qs = new ResizeObserver(ss);
-        return Qs.observe(ls), () => {
-          Qs.disconnect()
+        xx();
+        const Hx = new ResizeObserver(xx);
+        return Hx.observe(Jx), () => {
+          Hx.disconnect()
         }
-      }), [ls]);
-      return (0, zs.jsxs)(zs.Fragment, {
-        children: [(0, zs.jsx)("div", {
-          ref: Fs,
+      }), [Jx]);
+      return (0, Ux.jsxs)(Ux.Fragment, {
+        children: [(0, Ux.jsx)("div", {
+          ref: tx,
           className: "SecretSantaClueCountdown",
           "aria-hidden": "true",
-          children: vs && vs.width > 8 && vs.height > 8 && (0, zs.jsx)("svg", {
-            viewBox: `0 0 ${vs.width} ${vs.height}`,
-            children: (0, zs.jsx)("path", {
-              ref: Qs.bindCountdown,
-              d: `M${vs.width/2} 2H${vs.width-2}V${vs.height-2}H2V2Z`,
+          children: Sx && Sx.width > 8 && Sx.height > 8 && (0, Ux.jsx)("svg", {
+            viewBox: `0 0 ${Sx.width} ${Sx.height}`,
+            children: (0, Ux.jsx)("path", {
+              ref: Hx.bindCountdown,
+              d: `M${Sx.width/2} 2H${Sx.width-2}V${Sx.height-2}H2V2Z`,
               pathLength: 1,
               strokeWidth: 4,
               style: {
@@ -1449,234 +1449,234 @@ export const modules = {
               }
             })
           })
-        }), null === Ts ? (0, zs.jsxs)("div", {
+        }), null === rx ? (0, Ux.jsxs)("div", {
           className: "SecretSantaClueTimer",
-          children: [(0, zs.jsx)(Ps.e, {
+          children: [(0, Ux.jsx)(gx.e, {
             name: "arrows-rotate"
-          }), " ", ws("secretSantaHud:mapUpdateIn", {
-            seconds: Math.max(1, Ks)
+          }), " ", Kx("secretSantaHud:mapUpdateIn", {
+            seconds: Math.max(1, cx)
           })]
-        }) : (0, zs.jsx)(cQ, {
-          kind: Ts
-        }, Ts)]
+        }) : (0, Ux.jsx)(TH, {
+          kind: rx
+        }, rx)]
       })
     }
 
-    function NQ(ss) {
+    function fH(xx) {
       let {
-        scarf: Qs,
-        hat: fs
-      } = ss;
-      return (0, zs.jsxs)(zs.Fragment, {
-        children: [(0, zs.jsx)(aQ, {
-          scarf: Qs,
+        scarf: Hx,
+        hat: Ox
+      } = xx;
+      return (0, Ux.jsxs)(Ux.Fragment, {
+        children: [(0, Ux.jsx)(DH, {
+          scarf: Hx,
           className: "SecretSantaClueChip"
-        }), null !== fs && (0, zs.jsxs)(zs.Fragment, {
-          children: [(0, zs.jsx)("span", {
+        }), null !== Ox && (0, Ux.jsxs)(Ux.Fragment, {
+          children: [(0, Ux.jsx)("span", {
             className: "SecretSantaClueJoin",
             children: "+"
-          }), (0, zs.jsx)(OQ, {
-            hat: fs,
+          }), (0, Ux.jsx)(iH, {
+            hat: Ox,
             className: "SecretSantaClueChip"
           })]
         })]
       })
     }
 
-    function cQ(ss) {
+    function TH(xx) {
       let {
-        kind: Qs
-      } = ss;
+        kind: Hx
+      } = xx;
       const {
-        t: fs
-      } = (0, as.D)(), {
-        icon: Ts,
-        text: ws
-      } = yQ[Qs];
-      return (0, zs.jsxs)("div", {
-        className: Fs()("SecretSantaClueTimer", "SecretSantaClueNote", `Note-${Qs}`),
-        children: [(0, zs.jsx)("span", {
+        t: Ox
+      } = (0, ix.D)(), {
+        icon: rx,
+        text: Kx
+      } = jH[Hx];
+      return (0, Ux.jsxs)("div", {
+        className: tx()("SecretSantaClueTimer", "SecretSantaClueNote", `Note-${Hx}`),
+        children: [(0, Ux.jsx)("span", {
           className: "SecretSantaClueNoteIcon",
-          children: (0, zs.jsx)(Ps.e, {
-            name: Ts
+          children: (0, Ux.jsx)(gx.e, {
+            name: rx
           })
-        }), " ", fs(ws)]
+        }), " ", Ox(Kx)]
       })
     }
-    const GQ = "SecretSantaTip",
-      jQ = (0, Ds.memo)((function(ss) {
+    const aH = "SecretSantaTip",
+      PH = (0, hx.memo)((function(xx) {
         let {
-          controller: Qs
-        } = ss;
+          controller: Hx
+        } = xx;
         const {
-          t: fs
-        } = (0, as.D)(), Ts = (0, Os.i)(Ls, Qs.tips.getShown());
-        return Ts ? (0, zs.jsxs)("div", {
-          className: GQ,
+          t: Ox
+        } = (0, ix.D)(), rx = (0, Ix.i)(dx, Hx.tips.getShown());
+        return rx ? (0, Ux.jsxs)("div", {
+          className: aH,
           style: {
             animationDuration: "6000ms"
           },
-          children: [(0, zs.jsx)("span", {
+          children: [(0, Ux.jsx)("span", {
             className: "SecretSantaTipIcon",
-            children: (0, zs.jsx)(Ps.e, {
-              name: ks[Ts.tip]
+            children: (0, Ux.jsx)(gx.e, {
+              name: Yx[rx.tip]
             })
-          }), (0, zs.jsxs)("span", {
+          }), (0, Ux.jsxs)("span", {
             className: "SecretSantaTipText",
-            children: [(0, zs.jsxs)("span", {
+            children: [(0, Ux.jsxs)("span", {
               className: "SecretSantaTipTitle",
-              children: [(0, zs.jsx)(Ps.e, {
+              children: [(0, Ux.jsx)(gx.e, {
                 name: "lightbulb"
-              }), " ", fs("secretSantaHud:tipTitle")]
-            }), (0, zs.jsx)("span", {
+              }), " ", Ox("secretSantaHud:tipTitle")]
+            }), (0, Ux.jsx)("span", {
               className: "SecretSantaTipLine",
-              children: fs(`secretSantaHud:tip_${Ts.tip}`)
+              children: Ox(`secretSantaHud:tip_${rx.tip}`)
             })]
           })]
-        }, Ts.id) : null
+        }, rx.id) : null
       }));
 
-    function CQ(ss) {
+    function zH(xx) {
       let {
-        litAt: Qs,
-        hunters: fs
-      } = ss;
+        litAt: Hx,
+        hunters: Ox
+      } = xx;
       const {
-        t: Ts
-      } = (0, as.D)(), ws = (0, os.i)(Qs);
-      return (0, zs.jsxs)("span", {
-        className: Fs()("SecretSantaHuntedBanner", "SecretSantaTreeLights", {
-          Lit: ws <= 0
+        t: rx
+      } = (0, ix.D)(), Kx = (0, Cx.k)(Hx);
+      return (0, Ux.jsxs)("span", {
+        className: tx()("SecretSantaHuntedBanner", "SecretSantaTreeLights", {
+          Lit: Kx <= 0
         }),
-        children: [(0, zs.jsx)("span", {
+        children: [(0, Ux.jsx)("span", {
           className: "SecretSantaTreeLightsIcon",
-          children: (0, zs.jsx)(Ps.e, {
-            name: fQ
+          children: (0, Ux.jsx)(gx.e, {
+            name: xH
           })
-        }), " ", ws > 0 ? Ts("secretSantaHud:treeLightsOn", {
-          seconds: ws
-        }) : Ts(fs > 1 ? "secretSantaHud:treeLit2" : "secretSantaHud:treeLit")]
+        }), " ", Kx > 0 ? rx("secretSantaHud:treeLightsOn", {
+          seconds: Kx
+        }) : rx(Ox > 1 ? "secretSantaHud:treeLit2" : "secretSantaHud:treeLit")]
       })
     }
 
-    function kQ(ss) {
+    function WH(xx) {
       let {
-        on: Qs
-      } = ss;
-      return (0, zs.jsx)("span", {
-        className: Fs()("SecretSantaTreeLightString", {
-          On: Qs
+        on: Hx
+      } = xx;
+      return (0, Ux.jsx)("span", {
+        className: tx()("SecretSantaTreeLightString", {
+          On: Hx
         }),
         "aria-hidden": "true"
       })
     }
-    const hQ = (0, Ds.memo)((function(ss) {
-      var Qs, fs;
+    const YH = (0, hx.memo)((function(xx) {
+      var Hx, Ox;
       let {
-        controller: Ts,
-        market: Ds,
-        hint: Ks,
-        pulse: ls,
-        treeLightsOn: vs
-      } = ss;
+        controller: rx,
+        market: hx,
+        hint: cx,
+        pulse: Jx,
+        treeLightsOn: Sx
+      } = xx;
       const {
-        t: Us
-      } = (0, as.D)(), Hs = null !== (Qs = null === Ks || void 0 === Ks ? void 0 : Ks.santaHintState) && void 0 !== Qs ? Qs : "none", Bs = "hunting" === Hs && Ks ? Ks.santaHintDistrict : -1, Os = null !== (fs = null === Ds || void 0 === Ds ? void 0 : Ds.santaMarketDistricts) && void 0 !== fs ? fs : ws, As = "hunting" === Hs && Ds && Ks ? function(ss, Qs) {
+        t: Dx
+      } = (0, ix.D)(), ox = null !== (Hx = null === cx || void 0 === cx ? void 0 : cx.santaHintState) && void 0 !== Hx ? Hx : "none", Xx = "hunting" === ox && cx ? cx.santaHintDistrict : -1, Ix = null !== (Ox = null === hx || void 0 === hx ? void 0 : hx.santaMarketDistricts) && void 0 !== Ox ? Ox : Kx, jx = "hunting" === ox && hx && cx ? function(xx, Hx) {
         const {
-          santaHintCircleX: fs,
-          santaHintCircleZ: Ts,
-          santaHintCircleR: ws,
-          santaHintContract: Ds
-        } = Qs;
-        if (null === fs || null === Ts || ws <= 0) return null;
-        const [Ks, ls] = ns(ss, fs, Ts), Fs = 200 * ws / ss.santaMarketSize, vs = ZQ(Ks), Us = Math.sqrt(Math.max(0, (Fs / 2) ** 2 - (vs - Ks) ** 2)), Hs = ZQ(ls - Us >= 9 ? ls - Us : ls + Us);
+          santaHintCircleX: Ox,
+          santaHintCircleZ: rx,
+          santaHintCircleR: Kx,
+          santaHintContract: hx
+        } = Hx;
+        if (null === Ox || null === rx || Kx <= 0) return null;
+        const [cx, Jx] = Tx(xx, Ox, rx), tx = 200 * Kx / xx.santaMarketSize, Sx = FH(cx), Dx = Math.sqrt(Math.max(0, (tx / 2) ** 2 - (Sx - cx) ** 2)), ox = FH(Jx - Dx >= 9 ? Jx - Dx : Jx + Dx);
         return {
-          left: Ks,
-          top: ls,
-          size: Fs,
-          contract: Ds,
-          badgeLeft: vs,
-          badgeTop: Hs
+          left: cx,
+          top: Jx,
+          size: tx,
+          contract: hx,
+          badgeLeft: Sx,
+          badgeTop: ox
         }
-      }(Ds, Ks) : null;
-      return (0, zs.jsxs)("div", {
-        ref: Ts.bindMap,
-        className: Fs()("SecretSantaMinimap", `State-${Hs}`, {
-          WithCircle: null !== As
+      }(hx, cx) : null;
+      return (0, Ux.jsxs)("div", {
+        ref: rx.bindMap,
+        className: tx()("SecretSantaMinimap", `State-${ox}`, {
+          WithCircle: null !== jx
         }),
-        children: [(0, zs.jsx)("img", {
+        children: [(0, Ux.jsx)("img", {
           className: "SecretSantaMinimapTerrain",
           src: "data:image/png;base64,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",
           alt: "",
           draggable: !1
-        }), (0, zs.jsx)("div", {
+        }), (0, Ux.jsx)("div", {
           className: "SecretSantaMinimapGrid",
-          children: Os.map(((ss, Qs) => (0, zs.jsxs)("div", {
-            className: Fs()("SecretSantaDistrict", `District-${ss}`, {
-              Target: Qs === Bs
+          children: Ix.map(((xx, Hx) => (0, Ux.jsxs)("div", {
+            className: tx()("SecretSantaDistrict", `District-${xx}`, {
+              Target: Hx === Xx
             }),
-            "data-district": Qs,
-            children: [(0, zs.jsx)("span", {
+            "data-district": Hx,
+            children: [(0, Ux.jsx)("span", {
               className: "SecretSantaDistrictIcon",
-              children: (0, zs.jsx)(Ps.e, {
-                name: wQ(ss)
+              children: (0, Ux.jsx)(gx.e, {
+                name: OH(xx)
               })
-            }), (0, zs.jsx)("span", {
+            }), (0, Ux.jsx)("span", {
               className: "SecretSantaDistrictLabel",
-              children: Us(`secretSantaHud:district_${ss}`)
-            }), "greatTree" === ss && (0, zs.jsx)(kQ, {
-              on: vs
+              children: Dx(`secretSantaHud:district_${xx}`)
+            }), "greatTree" === xx && (0, Ux.jsx)(WH, {
+              on: Sx
             })]
-          }, ss)))
-        }), Bs >= 0 && (0, zs.jsxs)("div", {
+          }, xx)))
+        }), Xx >= 0 && (0, Ux.jsxs)("div", {
           className: "SecretSantaTargetCell",
           style: {
-            left: Bs % 3 * (100 / 3) + "%",
-            top: Math.floor(Bs / 3) * (100 / 3) + "%"
+            left: Xx % 3 * (100 / 3) + "%",
+            top: Math.floor(Xx / 3) * (100 / 3) + "%"
           },
-          children: [(0, zs.jsx)("div", {
-            ref: Ts.bindTargetGlow,
+          children: [(0, Ux.jsx)("div", {
+            ref: rx.bindTargetGlow,
             className: "SecretSantaTargetGlow"
-          }), (0, zs.jsx)("div", {
+          }), (0, Ux.jsx)("div", {
             className: "SecretSantaDistrictPulse"
-          }, ls)]
-        }), As && (0, zs.jsxs)("div", {
-          ref: Ts.bindCircleFade,
+          }, Jx)]
+        }), jx && (0, Ux.jsxs)("div", {
+          ref: rx.bindCircleFade,
           className: "SecretSantaCircleClip",
-          children: [(0, zs.jsx)("div", {
+          children: [(0, Ux.jsx)("div", {
             className: "SecretSantaCircle",
             style: {
-              left: `${As.left}%`,
-              top: `${As.top}%`,
-              width: `${As.size}%`,
-              height: `${As.size}%`
+              left: `${jx.left}%`,
+              top: `${jx.top}%`,
+              width: `${jx.size}%`,
+              height: `${jx.size}%`
             }
-          }, As.contract), (0, zs.jsx)("span", {
+          }, jx.contract), (0, Ux.jsx)("span", {
             className: "SecretSantaCircleBadge",
             style: {
-              left: `${As.badgeLeft}%`,
-              top: `${As.badgeTop}%`
+              left: `${jx.badgeLeft}%`,
+              top: `${jx.badgeTop}%`
             },
-            children: (0, zs.jsx)(Ps.e, {
-              name: QQ
+            children: (0, Ux.jsx)(gx.e, {
+              name: vx
             })
-          }, `badge-${As.contract}`)]
-        }), (0, zs.jsx)("div", {
+          }, `badge-${jx.contract}`)]
+        }), (0, Ux.jsx)("div", {
           className: "SecretSantaMinimapArrowClip",
-          children: (0, zs.jsx)("div", {
-            ref: Ts.bindArrow,
+          children: (0, Ux.jsx)("div", {
+            ref: rx.bindArrow,
             className: "SecretSantaMinimapArrow",
-            children: (0, zs.jsxs)("svg", {
+            children: (0, Ux.jsxs)("svg", {
               viewBox: "0 2 20 20",
-              children: [(0, zs.jsx)("path", {
+              children: [(0, Ux.jsx)("path", {
                 className: "SecretSantaMinimapArrowBody",
                 d: "M10 1.5 14.2 6.4H5.8Z"
-              }), (0, zs.jsx)("circle", {
+              }), (0, Ux.jsx)("circle", {
                 className: "SecretSantaMinimapArrowBody",
                 cx: "10",
                 cy: "12",
                 r: "5"
-              }), (0, zs.jsx)("circle", {
+              }), (0, Ux.jsx)("circle", {
                 className: "SecretSantaMinimapArrowDot",
                 cx: "10",
                 cy: "12",
@@ -1684,384 +1684,384 @@ export const modules = {
               })]
             })
           })
-        }), "lost" === Hs && (0, zs.jsxs)("div", {
+        }), "lost" === ox && (0, Ux.jsxs)("div", {
           className: "SecretSantaLost",
-          children: [(0, zs.jsx)("span", {
+          children: [(0, Ux.jsx)("span", {
             className: "SecretSantaLostIcon",
-            children: (0, zs.jsx)(Ps.e, {
+            children: (0, Ux.jsx)(gx.e, {
               name: "snowflake"
             })
-          }), (0, zs.jsx)("span", {
+          }), (0, Ux.jsx)("span", {
             className: "SmallTextBold",
-            children: Us("secretSantaHud:lost")
+            children: Dx("secretSantaHud:lost")
           })]
         })]
       })
     }));
 
-    function ZQ(ss) {
-      return Math.min(91, Math.max(9, ss))
+    function FH(xx) {
+      return Math.min(91, Math.max(9, xx))
     }
 
-    function LQ(ss) {
+    function uH(xx) {
       let {
-        bells: Qs
-      } = ss;
-      return (0, zs.jsx)("div", {
-        className: Fs()("SecretSantaFrost", `Bells-${Qs}`),
+        bells: Hx
+      } = xx;
+      return (0, Ux.jsx)("div", {
+        className: tx()("SecretSantaFrost", `Bells-${Hx}`),
         "aria-hidden": "true",
-        children: (0, zs.jsx)("div", {
+        children: (0, Ux.jsx)("div", {
           className: "SecretSantaFrostPulse"
         })
       })
     }
 
-    function dQ(ss) {
+    function dH(xx) {
       let {
-        bells: Qs
-      } = ss;
+        bells: Hx
+      } = xx;
       const {
-        t: fs
-      } = (0, as.D)();
-      return (0, zs.jsxs)("span", {
-        className: Fs()("SecretSantaHuntedBanner", "SecretSantaClose", `Bells-${Qs}`),
-        children: [(0, zs.jsx)("span", {
+        t: Ox
+      } = (0, ix.D)();
+      return (0, Ux.jsxs)("span", {
+        className: tx()("SecretSantaHuntedBanner", "SecretSantaClose", `Bells-${Hx}`),
+        children: [(0, Ux.jsx)("span", {
           className: "SecretSantaBell",
-          children: (0, zs.jsx)(Ps.e, {
+          children: (0, Ux.jsx)(gx.e, {
             name: "bell"
           })
-        }), " ", fs(2 === Qs ? "secretSantaHud:santaClose" : "secretSantaHud:santaNear")]
+        }), " ", Ox(2 === Hx ? "secretSantaHud:santaClose" : "secretSantaHud:santaNear")]
       })
     }
 
-    function tQ(ss) {
+    function GH(xx) {
       let {
-        controller: Qs
-      } = ss;
-      const fs = (0, Os.i)(Is, Qs.getView());
-      return (0, zs.jsxs)(zs.Fragment, {
-        children: [fs.shown && (0, zs.jsx)(LQ, {
-          bells: fs.bells
-        }), (0, zs.jsx)("div", {
-          ref: Qs.bindFlash,
+        controller: Hx
+      } = xx;
+      const Ox = (0, Ix.i)(mx, Hx.getView());
+      return (0, Ux.jsxs)(Ux.Fragment, {
+        children: [Ox.shown && (0, Ux.jsx)(uH, {
+          bells: Ox.bells
+        }), (0, Ux.jsx)("div", {
+          ref: Hx.bindFlash,
           className: "SecretSantaFlash",
           "aria-hidden": "true"
-        }), (0, zs.jsx)(Ss, {
-          controller: Qs,
-          naughtyEndsAt: fs.naughtyEndsAt
-        }), fs.shown && (0, zs.jsxs)(zs.Fragment, {
-          children: [(0, zs.jsx)(xQ, {
-            controller: Qs,
-            status: fs.status,
-            endsAt: fs.endsAt,
-            bells: fs.bells,
-            treeLitAt: fs.treeLitAt
-          }), (0, zs.jsx)(JQ, {
-            controller: Qs,
-            market: fs.market,
-            hint: fs.hint,
-            pulse: fs.pulse,
-            treeLightsOn: 0 !== fs.treeLitAt
-          }), (0, zs.jsx)(bs.f, {
-            children: (0, zs.jsx)(eQ, {
-              controller: Qs,
-              market: fs.market,
-              hint: fs.hint,
-              nextHintAt: fs.nextHintAt,
-              pulse: fs.pulse
+        }), (0, Ux.jsx)(kx, {
+          controller: Hx,
+          naughtyEndsAt: Ox.naughtyEndsAt
+        }), Ox.shown && (0, Ux.jsxs)(Ux.Fragment, {
+          children: [(0, Ux.jsx)(nH, {
+            controller: Hx,
+            status: Ox.status,
+            endsAt: Ox.endsAt,
+            bells: Ox.bells,
+            treeLitAt: Ox.treeLitAt
+          }), (0, Ux.jsx)(bH, {
+            controller: Hx,
+            market: Ox.market,
+            hint: Ox.hint,
+            pulse: Ox.pulse,
+            treeLightsOn: 0 !== Ox.treeLitAt
+          }), (0, Ux.jsx)(Vx.d, {
+            children: (0, Ux.jsx)(NH, {
+              controller: Hx,
+              market: Ox.market,
+              hint: Ox.hint,
+              nextHintAt: Ox.nextHintAt,
+              pulse: Ox.pulse
             })
           })]
         })]
       })
     }
 
-    function JQ(ss) {
+    function bH(xx) {
       let {
-        controller: Qs,
-        market: fs,
-        hint: Ts,
-        pulse: ws,
-        treeLightsOn: Ks
-      } = ss;
-      const [ls, Fs] = (0, Ds.useState)(null);
-      return (0, Ws.k)(ls, rQ), (0, zs.jsx)("div", {
-        ref: Fs,
+        controller: Hx,
+        market: Ox,
+        hint: rx,
+        pulse: Kx,
+        treeLightsOn: cx
+      } = xx;
+      const [Jx, tx] = (0, hx.useState)(null);
+      return (0, wx.k)(Jx, MH), (0, Ux.jsx)("div", {
+        ref: tx,
         className: "SecretSantaMapPanel",
-        children: (0, zs.jsx)(hQ, {
-          controller: Qs,
-          market: fs,
-          hint: Ts,
-          pulse: ws,
-          treeLightsOn: Ks
+        children: (0, Ux.jsx)(YH, {
+          controller: Hx,
+          market: Ox,
+          hint: rx,
+          pulse: Kx,
+          treeLightsOn: cx
         })
       })
     }
 
-    function rQ(ss) {
-      const Qs = () => {
-        const Qs = ss.getBoundingClientRect();
-        let fs = 0;
-        for (const ss of pQ()) ss.left < Qs.right && ss.right > Qs.left && (fs = Math.max(fs, ss.bottom));
-        const Ts = (0, Ws.g)(Qs.left, Qs.right, fs);
-        uQ(ss, "--ss-map-top", fs + 6), uQ(ss, "--ss-map-bottom", null === Ts ? null : (0, Ws.e)(ss) - Ts + 6)
+    function MH(xx) {
+      const Hx = () => {
+        const Hx = xx.getBoundingClientRect();
+        let Ox = 0;
+        for (const xx of sH()) xx.left < Hx.right && xx.right > Hx.left && (Ox = Math.max(Ox, xx.bottom));
+        const rx = (0, wx.g)(Hx.left, Hx.right, Ox);
+        QH(xx, "--ss-map-top", Ox + 6), QH(xx, "--ss-map-bottom", null === rx ? null : (0, wx.e)(xx) - rx + 6)
       };
-      Qs();
-      const fs = IQ(Qs);
+      Hx();
+      const Ox = mH(Hx);
       return {
-        layout: Qs,
+        layout: Hx,
         clear: () => {
-          fs(), ss.style.removeProperty("--ss-map-top"), ss.style.removeProperty("--ss-map-bottom")
+          Ox(), xx.style.removeProperty("--ss-map-top"), xx.style.removeProperty("--ss-map-bottom")
         }
       }
     }
 
-    function uQ(ss, Qs, fs) {
-      const Ts = null === fs ? "" : `${Math.ceil(fs)}px`;
-      ss.style.getPropertyValue(Qs) !== Ts && ss.style.setProperty(Qs, Ts)
+    function QH(xx, Hx, Ox) {
+      const rx = null === Ox ? "" : `${Math.ceil(Ox)}px`;
+      xx.style.getPropertyValue(Hx) !== rx && xx.style.setProperty(Hx, rx)
     }
 
-    function IQ(ss) {
-      const Qs = document.querySelector(`.${Xs.i}`),
-        fs = new ResizeObserver(ss);
-      for (const Ds of [document.querySelector(`.${Xs.e}`), Qs]) Ds && fs.observe(Ds);
-      const Ts = new MutationObserver(ss),
-        ws = null === Qs || void 0 === Qs ? void 0 : Qs.querySelector(".TopRightElementsRight");
-      return ws && Ts.observe(ws, {
+    function mH(xx) {
+      const Hx = document.querySelector(`.${Bx.j}`),
+        Ox = new ResizeObserver(xx);
+      for (const hx of [document.querySelector(`.${Bx.f}`), Hx]) hx && Ox.observe(hx);
+      const rx = new MutationObserver(xx),
+        Kx = null === Hx || void 0 === Hx ? void 0 : Hx.querySelector(".TopRightElementsRight");
+      return Kx && rx.observe(Kx, {
         childList: !0,
         subtree: !0,
         characterData: !0
       }), () => {
-        fs.disconnect(), Ts.disconnect()
+        Ox.disconnect(), rx.disconnect()
       }
     }
 
-    function pQ() {
-      const ss = `.${Xs.i}`,
-        Qs = document.querySelectorAll(`.${Xs.e}, ${ss} .TopRightIcon:not(.TopRightTray *), ${ss} .CondensedSocialBarInner`);
-      return Array.from(Qs, (ss => ss.getBoundingClientRect())).filter((ss => ss.width > 0 && ss.height > 0))
+    function sH() {
+      const xx = `.${Bx.j}`,
+        Hx = document.querySelectorAll(`.${Bx.f}, ${xx} .TopRightIcon:not(.TopRightTray *), ${xx} .CondensedSocialBarInner`);
+      return Array.from(Hx, (xx => xx.getBoundingClientRect())).filter((xx => xx.width > 0 && xx.height > 0))
     }
-    const xQ = (0, Ds.memo)((function(ss) {
+    const nH = (0, hx.memo)((function(xx) {
       let {
-        controller: Qs,
-        status: fs,
-        endsAt: Ts,
-        bells: ws,
-        treeLitAt: Ks
-      } = ss;
+        controller: Hx,
+        status: Ox,
+        endsAt: rx,
+        bells: Kx,
+        treeLitAt: cx
+      } = xx;
       const {
-        t: ls
-      } = (0, as.D)(), [Fs, vs] = (0, Ds.useState)(null);
-      return function(ss) {
-        (0, Ds.useLayoutEffect)((() => {
-          if (!ss) return;
-          const Qs = document.documentElement;
-          let fs = 0,
-            Ts = window.innerWidth;
-          const ws = () => {
-              ss.style.removeProperty("top");
-              const Ts = pQ(),
-                ws = Array.from(ss.children).filter((ss => ss instanceof HTMLElement && !ss.classList.contains(DQ) && !ss.classList.contains(GQ))),
-                Ds = ss.getBoundingClientRect(),
-                Ks = ws.map((ss => {
-                  const Qs = Ds.left + ss.offsetLeft,
-                    fs = Ds.top + ss.offsetTop;
+        t: Jx
+      } = (0, ix.D)(), [tx, Sx] = (0, hx.useState)(null);
+      return function(xx) {
+        (0, hx.useLayoutEffect)((() => {
+          if (!xx) return;
+          const Hx = document.documentElement;
+          let Ox = 0,
+            rx = window.innerWidth;
+          const Kx = () => {
+              xx.style.removeProperty("top");
+              const rx = sH(),
+                Kx = Array.from(xx.children).filter((xx => xx instanceof HTMLElement && !xx.classList.contains(rH) && !xx.classList.contains(aH))),
+                hx = xx.getBoundingClientRect(),
+                cx = Kx.map((xx => {
+                  const Hx = hx.left + xx.offsetLeft,
+                    Ox = hx.top + xx.offsetTop;
                   return {
-                    left: Qs,
-                    right: Qs + ss.offsetWidth,
-                    top: fs,
-                    bottom: fs + ss.offsetHeight
+                    left: Hx,
+                    right: Hx + xx.offsetWidth,
+                    top: Ox,
+                    bottom: Ox + xx.offsetHeight
                   }
                 }));
-              let ls = 0;
-              for (let ss = 0; ss < Ts.length; ss++) {
-                let ss = ls;
-                for (const Qs of Ks)
-                  for (const fs of Ts) {
-                    Qs.left < fs.right + Xs.d && Qs.right > fs.left - Xs.d && Qs.top + ls < fs.bottom + 4 && Qs.bottom + ls > fs.top && (ss = Math.max(ss, Math.ceil(fs.bottom + 4 - Qs.top)))
+              let Jx = 0;
+              for (let xx = 0; xx < rx.length; xx++) {
+                let xx = Jx;
+                for (const Hx of cx)
+                  for (const Ox of rx) {
+                    Hx.left < Ox.right + Bx.b && Hx.right > Ox.left - Bx.b && Hx.top + Jx < Ox.bottom + 4 && Hx.bottom + Jx > Ox.top && (xx = Math.max(xx, Math.ceil(Ox.bottom + 4 - Hx.top)))
                   }
-                if (ss === ls) break;
-                ls = ss
+                if (xx === Jx) break;
+                Jx = xx
               }
-              ls > 0 && (ss.style.top = `${ss.getBoundingClientRect().top+ls}px`);
-              const Fs = Math.max(0, ...Ks.map((ss => ss.bottom - Ds.top)));
-              (0, Rs.f)(window.innerWidth, window.innerHeight) && !document.querySelector(".Chat.Chatting") && (fs = Math.max(fs, Math.ceil(ss.getBoundingClientRect().top + Fs)), Qs.style.setProperty("--ss-top-bar-bottom", `${fs}px`))
+              Jx > 0 && (xx.style.top = `${xx.getBoundingClientRect().top+Jx}px`);
+              const tx = Math.max(0, ...cx.map((xx => xx.bottom - hx.top)));
+              (0, Zx.f)(window.innerWidth, window.innerHeight) && !document.querySelector(".Chat.Chatting") && (Ox = Math.max(Ox, Math.ceil(xx.getBoundingClientRect().top + tx)), Hx.style.setProperty("--ss-top-bar-bottom", `${Ox}px`))
             },
-            Ds = () => {
-              window.innerWidth !== Ts && (Ts = window.innerWidth, fs = 0), ws()
+            hx = () => {
+              window.innerWidth !== rx && (rx = window.innerWidth, Ox = 0), Kx()
             };
-          ws();
-          const Ks = new ResizeObserver(ws);
-          Ks.observe(ss);
-          const ls = IQ(ws),
-            Fs = new MutationObserver((ss => {
-              ss.some((ss => {
-                const Qs = ss.target instanceof Element ? ss.target : ss.target.parentElement;
-                return !(null !== Qs && void 0 !== Qs && Qs.closest(".SecretSantaClock"))
-              })) && ws()
+          Kx();
+          const cx = new ResizeObserver(Kx);
+          cx.observe(xx);
+          const Jx = mH(Kx),
+            tx = new MutationObserver((xx => {
+              xx.some((xx => {
+                const Hx = xx.target instanceof Element ? xx.target : xx.target.parentElement;
+                return !(null !== Hx && void 0 !== Hx && Hx.closest(".SecretSantaClock"))
+              })) && Kx()
             }));
-          Fs.observe(ss, {
+          tx.observe(xx, {
             childList: !0,
             subtree: !0,
             characterData: !0
           });
-          const vs = new MutationObserver((ss => {
-              ss.some((ss => ss.target instanceof Element && ss.target.classList.contains("Chat"))) && ws()
+          const Sx = new MutationObserver((xx => {
+              xx.some((xx => xx.target instanceof Element && xx.target.classList.contains("Chat"))) && Kx()
             })),
-            Us = document.querySelector(".TopLeftElements");
-          return Us && vs.observe(Us, {
+            Dx = document.querySelector(".TopLeftElements");
+          return Dx && Sx.observe(Dx, {
             attributes: !0,
             attributeFilter: ["class"],
             subtree: !0
-          }), window.addEventListener("resize", Ds), () => {
-            Ks.disconnect(), ls(), Fs.disconnect(), vs.disconnect(), window.removeEventListener("resize", Ds), Qs.style.removeProperty("--ss-top-bar-bottom")
+          }), window.addEventListener("resize", hx), () => {
+            cx.disconnect(), Jx(), tx.disconnect(), Sx.disconnect(), window.removeEventListener("resize", hx), Hx.style.removeProperty("--ss-top-bar-bottom")
           }
-        }), [ss])
-      }(Fs), (0, zs.jsxs)("div", {
-        ref: vs,
+        }), [xx])
+      }(tx), (0, Ux.jsxs)("div", {
+        ref: Sx,
         className: "SecretSantaTop",
-        children: [(0, zs.jsxs)("div", {
+        children: [(0, Ux.jsxs)("div", {
           className: "SecretSantaTopBar",
-          children: [(0, zs.jsx)(qQ, {
-            endsAt: Ts
-          }), fs && (0, zs.jsxs)("span", {
+          children: [(0, Ux.jsx)(lH, {
+            endsAt: rx
+          }), Ox && (0, Ux.jsxs)("span", {
             className: "SecretSantaScore",
-            children: [(0, zs.jsxs)("span", {
+            children: [(0, Ux.jsxs)("span", {
               className: "SecretSantaPoints",
-              children: [(0, zs.jsx)(Ps.e, {
+              children: [(0, Ux.jsx)(gx.e, {
                 name: "star"
-              }), " ", fs.santaStatusPoints]
-            }, fs.santaStatusPoints), (0, zs.jsx)("span", {
+              }), " ", Ox.santaStatusPoints]
+            }, Ox.santaStatusPoints), (0, Ux.jsx)("span", {
               className: "SecretSantaRank",
-              children: ls("secretSantaHud:rank", {
-                rank: fs.santaStatusRank,
-                players: fs.santaStatusPlayers
+              children: Jx("secretSantaHud:rank", {
+                rank: Ox.santaStatusRank,
+                players: Ox.santaStatusPlayers
               })
             })]
           })]
-        }), fs && (0, zs.jsx)(mQ, {
-          status: fs,
-          bells: ws,
-          treeLitAt: Ks
-        }), (0, zs.jsx)(lQ, {
-          controller: Qs
-        }), (0, zs.jsx)(jQ, {
-          controller: Qs
+        }), Ox && (0, Ux.jsx)(eH, {
+          status: Ox,
+          bells: Kx,
+          treeLitAt: cx
+        }), (0, Ux.jsx)(hH, {
+          controller: Hx
+        }), (0, Ux.jsx)(PH, {
+          controller: Hx
         })]
       })
     }));
 
-    function qQ(ss) {
+    function lH(xx) {
       let {
-        endsAt: Qs
-      } = ss;
-      const fs = (0, os.i)(Qs);
-      return 0 === Qs ? (0, zs.jsx)("span", {
+        endsAt: Hx
+      } = xx;
+      const Ox = (0, Cx.k)(Hx);
+      return 0 === Hx ? (0, Ux.jsx)("span", {
         className: "SecretSantaClock"
-      }) : (0, zs.jsxs)("span", {
-        className: Fs()("SecretSantaClock", {
-          Urgent: fs <= 30
+      }) : (0, Ux.jsxs)("span", {
+        className: tx()("SecretSantaClock", {
+          Urgent: Ox <= 30
         }),
-        children: [(0, zs.jsx)(Ps.e, {
+        children: [(0, Ux.jsx)(gx.e, {
           name: "stopwatch",
           className: "SecretSantaClockIcon",
           "aria-hidden": "true"
-        }), (0, os.c)(fs)]
+        }), (0, Cx.e)(Ox)]
       })
     }
-    const mQ = (0, Ds.memo)((function(ss) {
+    const eH = (0, hx.memo)((function(xx) {
       let {
-        status: Qs,
-        bells: fs,
-        treeLitAt: Ts
-      } = ss;
+        status: Hx,
+        bells: Ox,
+        treeLitAt: rx
+      } = xx;
       const {
-        t: ws
-      } = (0, as.D)(), Ds = Math.min(2, Math.max(0, Qs.santaStatusHunters)), Ks = Qs.santaStatusScarf, ls = (0, zs.jsx)(AQ, {
-        scarf: Ks,
-        hat: Qs.santaStatusHat
+        t: Kx
+      } = (0, ix.D)(), hx = Math.min(2, Math.max(0, Hx.santaStatusHunters)), cx = Hx.santaStatusScarf, Jx = (0, Ux.jsx)(XH, {
+        scarf: cx,
+        hat: Hx.santaStatusHat
       });
-      let Fs = (0, zs.jsx)("span", {
-        children: MQ(ws("secretSantaHud:youWearLook", {
-          look: UQ
-        }), ls)
+      let tx = (0, Ux.jsx)("span", {
+        children: IH(Kx("secretSantaHud:youWearLook", {
+          look: tH
+        }), Jx)
       });
-      if (Qs.santaStatusKnown) {
-        const ss = Qs.santaStatusHatKnown ? MQ(ws("secretSantaHud:spottedLook", {
-          look: UQ
-        }), ls) : MQ(ws("secretSantaHud:spottedScarf", {
-          scarf: UQ
-        }), (0, zs.jsx)(aQ, {
-          scarf: Ks
+      if (Hx.santaStatusKnown) {
+        const xx = Hx.santaStatusHatKnown ? IH(Kx("secretSantaHud:spottedLook", {
+          look: tH
+        }), Jx) : IH(Kx("secretSantaHud:spottedScarf", {
+          scarf: tH
+        }), (0, Ux.jsx)(DH, {
+          scarf: cx
         }));
-        Fs = (0, zs.jsxs)("span", {
+        tx = (0, Ux.jsxs)("span", {
           className: "SecretSantaSpotted",
-          children: [(0, zs.jsx)(Ps.e, {
+          children: [(0, Ux.jsx)(gx.e, {
             name: "eye"
-          }), " ", ss]
+          }), " ", xx]
         })
       }
-      let vs = null;
-      return 0 !== Ts ? vs = (0, zs.jsx)(CQ, {
-        litAt: Ts,
-        hunters: Ds
-      }) : 0 !== fs ? vs = (0, zs.jsx)(dQ, {
-        bells: fs
-      }) : Ds > 0 && (vs = (0, zs.jsxs)("span", {
+      let Sx = null;
+      return 0 !== rx ? Sx = (0, Ux.jsx)(zH, {
+        litAt: rx,
+        hunters: hx
+      }) : 0 !== Ox ? Sx = (0, Ux.jsx)(dH, {
+        bells: Ox
+      }) : hx > 0 && (Sx = (0, Ux.jsxs)("span", {
         className: "SecretSantaHuntedBanner",
-        children: [(0, zs.jsx)(Ps.e, {
+        children: [(0, Ux.jsx)(gx.e, {
           name: "eyes",
           "aria-hidden": "true"
-        }), " ", ws(1 === Ds ? "secretSantaHud:hunters1" : "secretSantaHud:hunters2")]
-      })), (0, zs.jsxs)("div", {
+        }), " ", Kx(1 === hx ? "secretSantaHud:hunters1" : "secretSantaHud:hunters2")]
+      })), (0, Ux.jsxs)("div", {
         className: "SecretSantaYouTab",
-        children: [vs, Fs]
-      }, Ds)
+        children: [Sx, tx]
+      }, hx)
     }));
-    var iQ = fs(3052);
-    const VQ = [226, 36, 52],
-      EQ = [246, 250, 255],
-      zQ = [168, 214, 255],
-      YQ = [24, 24, 28],
-      gQ = [44, 44, 50],
-      bQ = [112, 112, 122],
-      WQ = [255, 112, 36];
+    var pH = Ox(3229);
+    const EH = [226, 36, 52],
+      RH = [246, 250, 255],
+      UH = [168, 214, 255],
+      qH = [24, 24, 28],
+      LH = [44, 44, 50],
+      VH = [112, 112, 122],
+      wH = [255, 112, 36];
 
-    function XQ(ss, Qs) {
-      let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+    function BH(xx, Hx) {
+      let Ox = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
       return [{
         timeFraction: 0,
-        minColor: [ss[0], ss[1], ss[2], fs],
-        maxColor: [Qs[0], Qs[1], Qs[2], fs]
+        minColor: [xx[0], xx[1], xx[2], Ox],
+        maxColor: [Hx[0], Hx[1], Hx[2], Ox]
       }, {
         timeFraction: 1,
-        minColor: [ss[0], ss[1], ss[2], 0],
-        maxColor: [Qs[0], Qs[1], Qs[2], 0]
+        minColor: [xx[0], xx[1], xx[2], 0],
+        maxColor: [Hx[0], Hx[1], Hx[2], 0]
       }]
     }
 
-    function RQ(ss, Qs, fs) {
-      let [Ts, ws, Ds] = ss;
+    function ZH(xx, Hx, Ox) {
+      let [rx, Kx, hx] = xx;
       return {
-        pos1: [Ts - Qs, ws, Ds - Qs],
-        pos2: [Ts + Qs, ws + fs, Ds + Qs]
+        pos1: [rx - Hx, Kx, hx - Hx],
+        pos2: [rx + Hx, Kx + Ox, hx + Hx]
       }
     }
 
-    function PQ(ss) {
-      let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const fs = .45 * Qs;
+    function gH(xx) {
+      let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const Ox = .45 * Hx;
       return [{
         texture: "square_particle",
-        ...RQ(ss, fs, 1.4 * Qs),
+        ...ZH(xx, Ox, 1.4 * Hx),
         dir1: [-.7, .5, -.7],
         dir2: [.7, 1.4, .7],
         minEmitPower: .5,
         maxEmitPower: 1,
         minLifeTime: .8,
         maxLifeTime: 1.4,
-        minSize: .18 * Qs,
-        maxSize: .34 * Qs,
-        manualEmitCount: Math.round(26 * Qs),
+        minSize: .18 * Hx,
+        maxSize: .34 * Hx,
+        manualEmitCount: Math.round(26 * Hx),
         gravity: [0, .6, 0],
         velocityGradients: [{
           timeFraction: 0,
@@ -2072,12 +2072,12 @@ export const modules = {
           factor: .2,
           factor2: .3
         }],
-        colorGradients: XQ(gQ, bQ, .95),
+        colorGradients: BH(LH, VH, .95),
         hideDist: 48,
-        blendMode: iQ.g.Standard
+        blendMode: pH.c.Standard
       }, {
         texture: "square_particle",
-        ...RQ(ss, .6 * fs, 1.2 * Qs),
+        ...ZH(xx, .6 * Ox, 1.2 * Hx),
         dir1: [-1.4, 1.2, -1.4],
         dir2: [1.4, 2.6, 1.4],
         minEmitPower: 1.2,
@@ -2086,7 +2086,7 @@ export const modules = {
         maxLifeTime: 1,
         minSize: .1,
         maxSize: .18,
-        manualEmitCount: Math.round(14 * Qs),
+        manualEmitCount: Math.round(14 * Hx),
         gravity: [0, -14, 0],
         velocityGradients: [{
           timeFraction: 0,
@@ -2095,18 +2095,18 @@ export const modules = {
         }],
         colorGradients: [{
           timeFraction: 0,
-          minColor: [YQ[0], YQ[1], YQ[2], 1],
+          minColor: [qH[0], qH[1], qH[2], 1],
           maxColor: [58, 52, 48, 1]
         }, {
           timeFraction: 1,
-          minColor: [YQ[0], YQ[1], YQ[2], 1],
+          minColor: [qH[0], qH[1], qH[2], 1],
           maxColor: [58, 52, 48, 1]
         }],
         hideDist: 48,
-        blendMode: iQ.g.Standard
+        blendMode: pH.c.Standard
       }, {
         texture: "glint",
-        ...RQ(ss, .7 * fs, 1.2 * Qs),
+        ...ZH(xx, .7 * Ox, 1.2 * Hx),
         dir1: [-.8, .8, -.8],
         dir2: [.8, 2, .8],
         minEmitPower: .6,
@@ -2115,23 +2115,23 @@ export const modules = {
         maxLifeTime: .8,
         minSize: .06,
         maxSize: .14,
-        manualEmitCount: Math.round(6 * Qs),
+        manualEmitCount: Math.round(6 * Hx),
         gravity: [0, 1, 0],
         velocityGradients: [{
           timeFraction: 0,
           factor: 1,
           factor2: 1
         }],
-        colorGradients: XQ(WQ, VQ),
+        colorGradients: BH(wH, EH),
         hideDist: 48,
-        blendMode: iQ.g.Add
+        blendMode: pH.c.Add
       }]
     }
 
-    function oQ(ss, Qs) {
+    function CH(xx, Hx) {
       return {
         texture: "glint",
-        ...RQ(ss, .9, 1.9),
+        ...ZH(xx, .9, 1.9),
         dir1: [-.5, .6, -.5],
         dir2: [.5, 1.6, .5],
         minEmitPower: .6,
@@ -2140,41 +2140,41 @@ export const modules = {
         maxLifeTime: 1.5,
         minSize: .05,
         maxSize: .13,
-        manualEmitCount: Qs,
+        manualEmitCount: Hx,
         gravity: [0, .4, 0],
         velocityGradients: [{
           timeFraction: 0,
           factor: 1,
           factor2: 1
         }],
-        colorGradients: XQ(EQ, zQ),
+        colorGradients: BH(RH, UH),
         hideDist: 16,
-        blendMode: iQ.g.Add
+        blendMode: pH.c.Add
       }
     }
-    var SQ = fs(101);
-    const sf = "harp_pling",
-      Qf = "cloth1",
-      ff = [
+    var kH = Ox(99);
+    const yH = "harp_pling",
+      vH = "cloth1",
+      xO = [
         [0, .55, 1],
         [110, .55, 1.5]
       ],
-      Tf = [
+      HO = [
         [0, .5, 1],
         [85, .5, 1.26],
         [170, .5, 1.5],
         [255, .45, 2]
       ],
-      wf = [
+      OO = [
         [0, .5, 1.5],
         [85, .45, 2]
       ],
-      Df = [
+      rO = [
         [0, .4, .75],
         [170, .4, .63]
       ],
-      Kf = "keysJingle",
-      lf = [
+      KO = "keysJingle",
+      hO = [
         [],
         [
           [.45, 1]
@@ -2185,15 +2185,15 @@ export const modules = {
         ]
       ];
 
-    function Ff(ss, Qs) {
-      return 1 === Qs ? ss : {
-        ...ss,
-        manualEmitCount: Math.max(1, Math.round(ss.manualEmitCount * Qs))
+    function cO(xx, Hx) {
+      return 1 === Hx ? xx : {
+        ...xx,
+        manualEmitCount: Math.max(1, Math.round(xx.manualEmitCount * Hx))
       }
     }
-    class vf {
-      constructor(ss, Qs) {
-        this.api = ss, this.localPlayerId = Qs, this.layers = [{
+    class JO {
+      constructor(xx, Hx) {
+        this.api = xx, this.localPlayerId = Hx, this.layers = [{
           sound: null,
           volume: 0,
           target: 0,
@@ -2203,263 +2203,263 @@ export const modules = {
           volume: 0,
           target: 0,
           rate: 1
-        }], this.timers = new Set, this.camera = [0, 0, 0], this.look = [0, 0, 1], this.hint = null, this.spotted = !1, this.hatSpotted = !1, this.lastFrameAt = 0, this.particleShare = (0, SQ.isMobile)() ? .6 : 1, ss.preloadSounds([sf, Kf, Qf])
+        }], this.timers = new Set, this.camera = [0, 0, 0], this.look = [0, 0, 1], this.hint = null, this.spotted = !1, this.hatSpotted = !1, this.lastFrameAt = 0, this.particleShare = (0, kH.isMobile)() ? .6 : 1, xx.preloadSounds([yH, KO, vH])
       }
       reset() {
         this.hint = null, this.spotted = !1, this.hatSpotted = !1, this.setBells(0)
       }
-      receiveHint(ss) {
-        const Qs = this.hint;
-        this.hint = ss, "none" !== ss.santaHintState && (Qs && Qs.santaHintContract === ss.santaHintContract ? null === Qs.santaHintScarf && null !== ss.santaHintScarf ? this.play(Tf) : null === Qs.santaHintHat && null !== ss.santaHintHat && this.play(wf) : this.play(ff))
+      receiveHint(xx) {
+        const Hx = this.hint;
+        this.hint = xx, "none" !== xx.santaHintState && (Hx && Hx.santaHintContract === xx.santaHintContract ? null === Hx.santaHintScarf && null !== xx.santaHintScarf ? this.play(HO) : null === Hx.santaHintHat && null !== xx.santaHintHat && this.play(OO) : this.play(xO))
       }
-      receiveStatus(ss) {
-        (ss.santaStatusKnown && !this.spotted || ss.santaStatusHatKnown && !this.hatSpotted) && this.play(Df), this.spotted = ss.santaStatusKnown, this.hatSpotted = ss.santaStatusHatKnown
+      receiveStatus(xx) {
+        (xx.santaStatusKnown && !this.spotted || xx.santaStatusHatKnown && !this.hatSpotted) && this.play(rO), this.spotted = xx.santaStatusKnown, this.hatSpotted = xx.santaStatusHatKnown
       }
       wrapStarted() {
-        this.api.playSound(this.localPlayerId, Qf, .5, 1.2)
+        this.api.playSound(this.localPlayerId, vH, .5, 1.2)
       }
-      setBells(ss) {
-        const Qs = lf[ss];
-        this.layers.forEach(((ss, fs) => {
-          var Ts;
-          const [ws, Ds] = null !== (Ts = Qs[fs]) && void 0 !== Ts ? Ts : [0, ss.rate];
-          var Ks;
-          (0 === ws && ss.target > 0 && ss.sound && this.stopLater(ss), ss.target = ws, ws > 0 && Ds !== ss.rate) && (ss.rate = Ds, null === (Ks = ss.sound) || void 0 === Ks || Ks.rate(Ds))
+      setBells(xx) {
+        const Hx = hO[xx];
+        this.layers.forEach(((xx, Ox) => {
+          var rx;
+          const [Kx, hx] = null !== (rx = Hx[Ox]) && void 0 !== rx ? rx : [0, xx.rate];
+          var cx;
+          (0 === Kx && xx.target > 0 && xx.sound && this.stopLater(xx), xx.target = Kx, Kx > 0 && hx !== xx.rate) && (xx.rate = hx, null === (cx = xx.sound) || void 0 === cx || cx.rate(hx))
         }))
       }
-      receiveFx(ss) {
+      receiveFx(xx) {
         let {
-          santaFxKind: Qs,
-          santaFxAt: fs
-        } = ss;
+          santaFxKind: Hx,
+          santaFxAt: Ox
+        } = xx;
         if (this.api.particlesEnabled())
-          if ("caughtSanta" === Qs) fs && this.burst(PQ(fs));
-          else if ("toTunnel" === Qs) this.later(300, (() => {
-          const [ss, Qs, fs] = this.ahead();
-          this.burst([oQ([ss, Qs - 1, fs], 36)])
+          if ("caughtSanta" === Hx) Ox && this.burst(gH(Ox));
+          else if ("toTunnel" === Hx) this.later(300, (() => {
+          const [xx, Hx, Ox] = this.ahead();
+          this.burst([CH([xx, Hx - 1, Ox], 36)])
         }));
         else {
-          const [ss, Qs, fs] = this.ahead();
-          this.burst(PQ([ss, Qs - .6, fs], .8))
+          const [xx, Hx, Ox] = this.ahead();
+          this.burst(gH([xx, Hx - .6, Ox], .8))
         }
       }
-      frame(ss) {
+      frame(xx) {
         const {
-          cameraPosition: Qs,
-          cameraDirection: fs
-        } = ss;
-        this.camera[0] = Qs[0], this.camera[1] = Qs[1], this.camera[2] = Qs[2], this.look[0] = fs[0], this.look[1] = fs[1], this.look[2] = fs[2];
-        const Ts = performance.now(),
-          ws = Math.min(.1, (Ts - (this.lastFrameAt || Ts)) / 1e3);
-        this.lastFrameAt = Ts;
-        for (const Ks of this.layers) {
-          if (0 === Ks.volume && 0 === Ks.target && !Ks.sound) continue;
-          Ks.target > 0 && !Ks.sound && (Ks.sound = this.api.playSound(this.localPlayerId, Kf, 0, Ks.rate, void 0, !0));
-          const ss = (Ks.target > Ks.volume ? 3 : 1.2) * ws;
-          var Ds;
-          if (Ks.volume = Ks.target > Ks.volume ? Math.min(Ks.target, Ks.volume + ss) : Math.max(Ks.target, Ks.volume - ss), Ks.volume <= 0 && 0 === Ks.target) this.silence(Ks);
-          else null === (Ds = Ks.sound) || void 0 === Ds || Ds.setRelativeVolume(Ks.volume)
+          cameraPosition: Hx,
+          cameraDirection: Ox
+        } = xx;
+        this.camera[0] = Hx[0], this.camera[1] = Hx[1], this.camera[2] = Hx[2], this.look[0] = Ox[0], this.look[1] = Ox[1], this.look[2] = Ox[2];
+        const rx = performance.now(),
+          Kx = Math.min(.1, (rx - (this.lastFrameAt || rx)) / 1e3);
+        this.lastFrameAt = rx;
+        for (const cx of this.layers) {
+          if (0 === cx.volume && 0 === cx.target && !cx.sound) continue;
+          cx.target > 0 && !cx.sound && (cx.sound = this.api.playSound(this.localPlayerId, KO, 0, cx.rate, void 0, !0));
+          const xx = (cx.target > cx.volume ? 3 : 1.2) * Kx;
+          var hx;
+          if (cx.volume = cx.target > cx.volume ? Math.min(cx.target, cx.volume + xx) : Math.max(cx.target, cx.volume - xx), cx.volume <= 0 && 0 === cx.target) this.silence(cx);
+          else null === (hx = cx.sound) || void 0 === hx || hx.setRelativeVolume(cx.volume)
         }
       }
       dispose() {
-        for (const ss of this.timers) window.clearTimeout(ss);
+        for (const xx of this.timers) window.clearTimeout(xx);
         this.timers.clear();
-        for (const ss of this.layers) ss.target = 0, this.silence(ss)
+        for (const xx of this.layers) xx.target = 0, this.silence(xx)
       }
-      silence(ss) {
-        var Qs;
-        null === (Qs = ss.sound) || void 0 === Qs || Qs.stop(), ss.sound = null, ss.volume = 0
+      silence(xx) {
+        var Hx;
+        null === (Hx = xx.sound) || void 0 === Hx || Hx.stop(), xx.sound = null, xx.volume = 0
       }
-      stopLater(ss) {
-        const Qs = ss.sound,
-          fs = window.setTimeout((() => {
-            this.timers.delete(fs), ss.sound === Qs && 0 === ss.target && this.silence(ss)
-          }), ss.volume / 1.2 * 1e3 + 150);
-        this.timers.add(fs)
+      stopLater(xx) {
+        const Hx = xx.sound,
+          Ox = window.setTimeout((() => {
+            this.timers.delete(Ox), xx.sound === Hx && 0 === xx.target && this.silence(xx)
+          }), xx.volume / 1.2 * 1e3 + 150);
+        this.timers.add(Ox)
       }
       ahead() {
-        const [ss, Qs, fs] = this.camera, [Ts, ws, Ds] = this.look;
-        return [ss + 1.8 * Ts, Qs + 1.8 * ws - .35, fs + 1.8 * Ds]
+        const [xx, Hx, Ox] = this.camera, [rx, Kx, hx] = this.look;
+        return [xx + 1.8 * rx, Hx + 1.8 * Kx - .35, Ox + 1.8 * hx]
       }
-      later(ss, Qs) {
-        const fs = window.setTimeout((() => {
-          this.timers.delete(fs), Qs()
-        }), ss);
-        this.timers.add(fs)
+      later(xx, Hx) {
+        const Ox = window.setTimeout((() => {
+          this.timers.delete(Ox), Hx()
+        }), xx);
+        this.timers.add(Ox)
       }
-      play(ss) {
-        for (const [Qs, fs, Ts] of ss) 0 === Qs ? this.api.playSound(this.localPlayerId, sf, fs, Ts) : this.later(Qs, (() => {
-          this.api.playSound(this.localPlayerId, sf, fs, Ts)
+      play(xx) {
+        for (const [Hx, Ox, rx] of xx) 0 === Hx ? this.api.playSound(this.localPlayerId, yH, Ox, rx) : this.later(Hx, (() => {
+          this.api.playSound(this.localPlayerId, yH, Ox, rx)
         }))
       }
-      burst(ss) {
-        for (const Qs of ss) this.api.playParticleEffect(Ff(Qs, this.particleShare))
+      burst(xx) {
+        for (const Hx of xx) this.api.playParticleEffect(cO(Hx, this.particleShare))
       }
     }
-    class Uf {
-      constructor(ss) {
-        this.api = ss, this.wait = null
+    class tO {
+      constructor(xx) {
+        this.api = xx, this.wait = null
       }
-      GH(ss) {
-        const Qs = performance.now();
+      ko(xx) {
+        const Hx = performance.now();
         this.wait = {
-          min: ss.santaFlyoverMin,
-          max: ss.santaFlyoverMax,
-          start: ss.santaFlyoverStart,
-          until: Qs + ss.santaFlyoverWaitMs,
+          min: xx.santaFlyoverMin,
+          max: xx.santaFlyoverMax,
+          start: xx.santaFlyoverStart,
+          until: Hx + xx.santaFlyoverWaitMs,
           loadedAt: null,
           settledFrames: 0,
-          lastFrameAt: Qs
+          lastFrameAt: Hx
         }
       }
-      frame(ss) {
-        const Qs = this.wait;
-        if (!Qs) return;
-        const fs = performance.now(),
-          Ts = fs - Qs.lastFrameAt;
-        Qs.lastFrameAt = fs, fs > Qs.until ? this.wait = null : null !== Qs.loadedAt ? (Qs.settledFrames = Ts <= 60 ? Qs.settledFrames + 1 : 0, Qs.settledFrames >= 6 && fs - Qs.loadedAt >= 300 && (this.wait = null, this.api.sendCommand("santaFlyoverReady"))) : ss && this.isLoaded(Qs, ss) && (Qs.loadedAt = fs)
+      frame(xx) {
+        const Hx = this.wait;
+        if (!Hx) return;
+        const Ox = performance.now(),
+          rx = Ox - Hx.lastFrameAt;
+        Hx.lastFrameAt = Ox, Ox > Hx.until ? this.wait = null : null !== Hx.loadedAt ? (Hx.settledFrames = rx <= 60 ? Hx.settledFrames + 1 : 0, Hx.settledFrames >= 6 && Ox - Hx.loadedAt >= 300 && (this.wait = null, this.api.sendCommand("santaFlyoverReady"))) : xx && this.isLoaded(Hx, xx) && (Hx.loadedAt = Ox)
       }
-      isLoaded(ss, Qs) {
+      isLoaded(xx, Hx) {
         let {
-          min: fs,
-          max: ws,
-          start: Ds
-        } = ss;
-        if (Qs[0] < fs[0] || Qs[0] > ws[0] || Qs[2] < fs[2] || Qs[2] > ws[2]) return !1;
-        const Ks = Ts.i.BH,
-          ls = ss => ss.map((ss => Math.floor(ss / Ks))),
-          Fs = [ls(Qs), ls(Ds)],
-          [vs, Us] = [ls(fs), ls(ws)];
-        for (let Ts = vs[0]; Ts <= Us[0]; Ts++)
-          for (let ss = vs[1]; ss <= Us[1]; ss++)
-            for (let Qs = vs[2]; Qs <= Us[2]; Qs++) {
-              if (Fs.some((fs => {
-                  let [ws, Ds, Ks] = fs;
-                  return (Ts - ws) ** 2 + (ss - Ds) ** 2 + (Qs - Ks) ** 2 <= 4
-                })) && !this.api.isBlockInLoadedChunk(Ts * Ks, ss * Ks, Qs * Ks)) return !1
+          min: Ox,
+          max: Kx,
+          start: hx
+        } = xx;
+        if (Hx[0] < Ox[0] || Hx[0] > Kx[0] || Hx[2] < Ox[2] || Hx[2] > Kx[2]) return !1;
+        const cx = rx.i.Ro,
+          Jx = xx => xx.map((xx => Math.floor(xx / cx))),
+          tx = [Jx(Hx), Jx(hx)],
+          [Sx, Dx] = [Jx(Ox), Jx(Kx)];
+        for (let rx = Sx[0]; rx <= Dx[0]; rx++)
+          for (let xx = Sx[1]; xx <= Dx[1]; xx++)
+            for (let Hx = Sx[2]; Hx <= Dx[2]; Hx++) {
+              if (tx.some((Ox => {
+                  let [Kx, hx, cx] = Ox;
+                  return (rx - Kx) ** 2 + (xx - hx) ** 2 + (Hx - cx) ** 2 <= 4
+                })) && !this.api.isBlockInLoadedChunk(rx * cx, xx * cx, Hx * cx)) return !1
             }
         return !0
       }
     }
-    var Hf = fs(40955),
-      af = fs(1380),
-      Bf = fs(40593);
-    class Of {
-      constructor(ss) {
-        this.api = ss, this.sent = null, this.timer = null, this.recheck = setInterval((() => {
-          this.KH()
-        }), 5e3), this.pacer = new Bf.b({
+    var SO = Ox(41265),
+      DO = Ox(1510),
+      oO = Ox(40924);
+    class iO {
+      constructor(xx) {
+        this.api = xx, this.sent = null, this.timer = null, this.recheck = setInterval((() => {
+          this.bo()
+        }), 5e3), this.pacer = new oO.d({
           limit: 2,
           spacingMs: 3e3
         }), this.heldBack = !1, this.stopPacer = void 0, this.resized = () => {
           null !== this.timer && clearTimeout(this.timer), this.timer = setTimeout((() => {
-            this.timer = null, this.KH()
+            this.timer = null, this.bo()
           }), 400)
         }, window.addEventListener("resize", this.resized), this.stopPacer = this.pacer.subscribe((() => {
-          this.heldBack && !this.pacer.isPacing() && (this.heldBack = !1, this.KH())
-        })), this.KH()
+          this.heldBack && !this.pacer.isPacing() && (this.heldBack = !1, this.bo())
+        })), this.bo()
       }
       resend() {
-        this.sent = null, this.KH()
+        this.sent = null, this.bo()
       }
       dispose() {
         window.removeEventListener("resize", this.resized), this.stopPacer(), this.pacer.dispose(), clearInterval(this.recheck), null !== this.timer && clearTimeout(this.timer)
       }
-      KH() {
-        var ss, Qs, fs;
-        const Ts = (0, af.V)().gameRender(),
-          ws = null !== (ss = null === (Qs = null !== (fs = null === Ts || void 0 === Ts ? void 0 : Ts.backing) && void 0 !== fs ? fs : null === Ts || void 0 === Ts ? void 0 : Ts.canvas) || void 0 === Qs ? void 0 : Qs.width) && void 0 !== ss ? ss : 0;
-        if (ws <= 0 || window.innerWidth <= 0 || window.innerHeight <= 0) return;
-        const Ds = window.innerWidth / window.innerHeight,
-          Ks = (0, Hf.b)(ws),
-          ls = this.sent;
-        ls && Math.abs(Ds / ls.aspect - 1) < .02 && Math.abs(Ks / ls.tagScale - 1) < .02 || (this.pacer.tryStart() ? (this.sent = {
-          aspect: Ds,
-          tagScale: Ks
-        }, this.api.sendCommand(`santaView ${Math.round(1e3*Ds)} ${Math.round(1e3*Ks)}`)) : this.heldBack = !0)
+      bo() {
+        var xx, Hx, Ox;
+        const rx = (0, DO.S)().gameRender(),
+          Kx = null !== (xx = null === (Hx = null !== (Ox = null === rx || void 0 === rx ? void 0 : rx.backing) && void 0 !== Ox ? Ox : null === rx || void 0 === rx ? void 0 : rx.canvas) || void 0 === Hx ? void 0 : Hx.width) && void 0 !== xx ? xx : 0;
+        if (Kx <= 0 || window.innerWidth <= 0 || window.innerHeight <= 0) return;
+        const hx = window.innerWidth / window.innerHeight,
+          cx = (0, SO.e)(Kx),
+          Jx = this.sent;
+        Jx && Math.abs(hx / Jx.aspect - 1) < .02 && Math.abs(cx / Jx.tagScale - 1) < .02 || (this.pacer.tryStart() ? (this.sent = {
+          aspect: hx,
+          tagScale: cx
+        }, this.api.sendCommand(`santaView ${Math.round(1e3*hx)} ${Math.round(1e3*cx)}`)) : this.heldBack = !0)
       }
     }
-    var Af = fs(41224);
-    const Mf = [20, 9, 20],
-      yf = [8, 12],
-      ef = .3,
-      nf = [.05, .13],
-      Nf = {
+    var XO = Ox(41529);
+    const IO = [20, 9, 20],
+      jO = [8, 12],
+      NO = .3,
+      AO = [.05, .13],
+      fO = {
         kind: "smokePuff"
       },
-      Gf = [245, 250, 255],
-      jf = {
-        gH: 900,
+      TO = [245, 250, 255],
+      aO = {
+        ji: 900,
         perS: 80
       },
-      Cf = {
-        gH: 360,
+      PO = {
+        ji: 360,
         perS: 34
       };
-    class kf {
-      constructor(ss) {
-        this.api = ss, this.tier = (0, SQ.isMobile)() ? Cf : jf, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0
+    class zO {
+      constructor(xx) {
+        this.api = xx, this.tier = (0, kH.isMobile)() ? PO : aO, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0
       }
-      onAfterRender(ss) {
-        const Qs = performance.now(),
-          fs = 0 === this.lastMs ? 0 : Math.min(Qs - this.lastMs, 250) / 1e3;
-        if (this.lastMs = Qs, !this.api.particlesEnabled()) return void this.dispose();
-        const Ts = Math.hypot(ss[0] - this.last[0], ss[1] - this.last[1], ss[2] - this.last[2]) > 20;
-        if (this.last[0] = ss[0], this.last[1] = ss[1], this.last[2] = ss[2], Ts && this.dispose(), (Ts || Qs >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = Qs + 250, this.roofed = this.hasRoof(ss)), this.roofed) return void(this.budget = 0);
-        const ws = this.at;
-        let Ds;
-        ws[0] = ss[0], ws[1] = ss[1] + 7, ws[2] = ss[2], this.system ? (this.budget = Math.min(this.budget + this.tier.perS * fs, this.tier.perS / 4), Ds = Math.floor(this.budget), this.budget -= Ds) : (this.system = this.api.createParticles(this.opts(), {
-          pos: ws,
-          half: Mf
-        }), Ds = Math.floor(this.tier.gH / 2)), Ds > 0 && (this.system.moveTo(ws, Mf), this.system.emit(Ds))
+      onAfterRender(xx) {
+        const Hx = performance.now(),
+          Ox = 0 === this.lastMs ? 0 : Math.min(Hx - this.lastMs, 250) / 1e3;
+        if (this.lastMs = Hx, !this.api.particlesEnabled()) return void this.dispose();
+        const rx = Math.hypot(xx[0] - this.last[0], xx[1] - this.last[1], xx[2] - this.last[2]) > 20;
+        if (this.last[0] = xx[0], this.last[1] = xx[1], this.last[2] = xx[2], rx && this.dispose(), (rx || Hx >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = Hx + 250, this.roofed = this.hasRoof(xx)), this.roofed) return void(this.budget = 0);
+        const Kx = this.at;
+        let hx;
+        Kx[0] = xx[0], Kx[1] = xx[1] + 7, Kx[2] = xx[2], this.system ? (this.budget = Math.min(this.budget + this.tier.perS * Ox, this.tier.perS / 4), hx = Math.floor(this.budget), this.budget -= hx) : (this.system = this.api.createParticles(this.opts(), {
+          pos: Kx,
+          half: IO
+        }), hx = Math.floor(this.tier.ji / 2)), hx > 0 && (this.system.moveTo(Kx, IO), this.system.emit(hx))
       }
       dispose() {
-        var ss;
-        null === (ss = this.system) || void 0 === ss || ss.dispose(), this.system = null
+        var xx;
+        null === (xx = this.system) || void 0 === xx || xx.dispose(), this.system = null
       }
-      hasRoof(ss) {
-        let [Qs, fs, Ts] = ss;
-        const ws = Math.floor(Qs),
-          Ds = Math.floor(Ts);
-        let Ks = 0;
-        for (let ls = Math.floor(fs) + 1; ls <= Math.floor(fs) + 16; ls++)
-          if (Ks = this.api.isSolidToPlayerBlockId(this.api.getBlockId(ws, ls, Ds)) ? Ks + 1 : 0, Ks >= 4) return !0;
+      hasRoof(xx) {
+        let [Hx, Ox, rx] = xx;
+        const Kx = Math.floor(Hx),
+          hx = Math.floor(rx);
+        let cx = 0;
+        for (let Jx = Math.floor(Ox) + 1; Jx <= Math.floor(Ox) + 16; Jx++)
+          if (cx = this.api.isSolidToPlayerBlockId(this.api.getBlockId(Kx, Jx, hx)) ? cx + 1 : 0, cx >= 4) return !0;
         return !1
       }
       opts() {
-        const [ss, Qs, fs] = Gf;
+        const [xx, Hx, Ox] = TO;
         return {
-          texture: Nf,
-          gH: this.tier.gH,
-          minLifeTime: yf[0] / Af.c,
-          maxLifeTime: yf[1] / Af.c,
-          minEmitPower: 1.1 * Af.c * .8,
-          maxEmitPower: 1.1 * Af.c * 1.2,
-          minSize: nf[0],
-          maxSize: nf[1],
+          texture: fO,
+          ji: this.tier.ji,
+          minLifeTime: jO[0] / XO.b,
+          maxLifeTime: jO[1] / XO.b,
+          minEmitPower: 1.1 * XO.b * .8,
+          maxEmitPower: 1.1 * XO.b * 1.2,
+          minSize: AO[0],
+          maxSize: AO[1],
           emitRate: 0,
           gravity: [0, 0, 0],
           dir1: [-.3, -1, -.3],
-          dir2: [ef, -1, ef],
+          dir2: [NO, -1, NO],
           colorGradients: [{
             timeFraction: 0,
-            minColor: [ss, Qs, fs, 0]
+            minColor: [xx, Hx, Ox, 0]
           }, {
             timeFraction: .12,
-            minColor: [ss, Qs, fs, .9]
+            minColor: [xx, Hx, Ox, .9]
           }, {
             timeFraction: .85,
-            minColor: [ss, Qs, fs, .9]
+            minColor: [xx, Hx, Ox, .9]
           }, {
             timeFraction: 1,
-            minColor: [ss, Qs, fs, 0]
+            minColor: [xx, Hx, Ox, 0]
           }],
-          blendMode: iQ.g.Standard
+          blendMode: pH.c.Standard
         }
       }
     }
-    var hf = fs(38664);
-    const Zf = [{
+    var WO = Ox(39024);
+    const YO = [{
         icon: "user-secret",
         title: "secretSantaHud:introHideTitle",
         line: "secretSantaHud:introHide"
@@ -2472,402 +2472,402 @@ export const modules = {
         title: "secretSantaHud:introWatchTitle",
         line: "secretSantaHud:introWatch"
       }],
-      Lf = (0, Ds.memo)((function() {
+      FO = (0, hx.memo)((function() {
         const {
-          t: ss
-        } = (0, as.D)();
-        return (0, zs.jsxs)("div", {
+          t: xx
+        } = (0, ix.D)();
+        return (0, Ux.jsxs)("div", {
           className: "SecretSantaIntroSteps",
-          children: [Zf.map((Qs => {
+          children: [YO.map((Hx => {
             let {
-              icon: fs,
-              title: Ts,
-              line: ws
-            } = Qs;
-            return (0, zs.jsxs)("div", {
+              icon: Ox,
+              title: rx,
+              line: Kx
+            } = Hx;
+            return (0, Ux.jsxs)("div", {
               className: "SecretSantaIntroStep",
-              children: [(0, zs.jsx)("span", {
+              children: [(0, Ux.jsx)("span", {
                 className: "SecretSantaIntroBadge",
-                children: (0, zs.jsx)(Ps.e, {
-                  name: fs
+                children: (0, Ux.jsx)(gx.e, {
+                  name: Ox
                 })
-              }), (0, zs.jsxs)("span", {
+              }), (0, Ux.jsxs)("span", {
                 className: "SecretSantaIntroText",
-                children: [(0, zs.jsx)("span", {
+                children: [(0, Ux.jsx)("span", {
                   className: "SecretSantaIntroTitle",
-                  children: ss(Ts)
-                }), (0, zs.jsx)("span", {
+                  children: xx(rx)
+                }), (0, Ux.jsx)("span", {
                   className: "SecretSantaIntroLine",
-                  children: ss(ws)
+                  children: xx(Kx)
                 })]
               })]
-            }, Ts)
-          })), (0, zs.jsxs)("div", {
+            }, rx)
+          })), (0, Ux.jsxs)("div", {
             className: "SecretSantaIntroCoal",
-            children: [(0, zs.jsx)(Ps.e, {
+            children: [(0, Ux.jsx)(gx.e, {
               name: "coins",
               fixedWidth: !0
-            }), (0, zs.jsx)("span", {
-              children: ss("secretSantaHud:introCoal")
+            }), (0, Ux.jsx)("span", {
+              children: xx("secretSantaHud:introCoal")
             })]
           })]
         })
       })),
-      df = "secretSantaIntroShown";
-    class tf {
+      uO = "secretSantaIntroShown";
+    class dO {
       constructor() {
-        this.element = null, this.fade = null, this.fadeLookedAt = -1 / 0, this.armedUntil = 0, this.stage = "off", this.stageAt = 0, this.introUntil = 0, this.snowCleared = !1, this.outFrom = 0, this.drawn = -1, this.drawnClosable = !1, this.bind = ss => {
-          this.element = ss, this.drawn = -1, this.drawnClosable = !1
+        this.element = null, this.fade = null, this.fadeLookedAt = -1 / 0, this.armedUntil = 0, this.stage = "off", this.stageAt = 0, this.introUntil = 0, this.snowCleared = !1, this.outFrom = 0, this.drawn = -1, this.drawnClosable = !1, this.bind = xx => {
+          this.element = xx, this.drawn = -1, this.drawnClosable = !1
         }
       }
       isFirstMatches() {
         return this.introCount() < 3
       }
-      receiveFlyover(ss) {
-        this.armedUntil = performance.now() + ss + 3e3
+      receiveFlyover(xx) {
+        this.armedUntil = performance.now() + xx + 3e3
       }
       close() {
-        const ss = performance.now();
-        this.closable(ss) && this.fadeOut(ss, 1)
+        const xx = performance.now();
+        this.closable(xx) && this.fadeOut(xx, 1)
       }
-      frame(ss) {
-        const Qs = performance.now(),
-          fs = this.snowAlpha(Qs);
+      frame(xx) {
+        const Hx = performance.now(),
+          Ox = this.snowAlpha(Hx);
         if ("off" === this.stage) {
-          if (!(fs >= 1 && (!ss || Qs < this.armedUntil))) return void this.draw(0);
-          this.setStage("hold", Qs)
+          if (!(Ox >= 1 && (!xx || Hx < this.armedUntil))) return void this.draw(0);
+          this.setStage("hold", Hx)
         }
-        const Ts = Math.min(1, (Qs - this.stageAt) / 300);
+        const rx = Math.min(1, (Hx - this.stageAt) / 300);
         if ("hold" === this.stage) {
-          if (fs >= 1) return void this.draw(Ts);
-          if (!(Qs < this.armedUntil)) return fs > 0 ? void this.draw(Ts * fs) : (this.setStage("off", Qs), void this.draw(0));
-          this.armedUntil = 0, this.startIntro(Qs, Ts)
+          if (Ox >= 1) return void this.draw(rx);
+          if (!(Hx < this.armedUntil)) return Ox > 0 ? void this.draw(rx * Ox) : (this.setStage("off", Hx), void this.draw(0));
+          this.armedUntil = 0, this.startIntro(Hx, rx)
         }
         if ("intro" === this.stage) {
-          if (this.drawClosable(this.closable(Qs)), this.snowCleared ||= fs <= 0, !(Qs >= this.introUntil || this.snowCleared && fs > 0)) return void this.draw(Ts);
-          this.fadeOut(Qs, this.drawn)
+          if (this.drawClosable(this.closable(Hx)), this.snowCleared ||= Ox <= 0, !(Hx >= this.introUntil || this.snowCleared && Ox > 0)) return void this.draw(rx);
+          this.fadeOut(Hx, this.drawn)
         }
-        const ws = this.outFrom * (1 - (Qs - this.stageAt) / 200);
-        ws <= 0 && this.setStage("off", Qs), this.draw(Math.max(0, ws))
+        const Kx = this.outFrom * (1 - (Hx - this.stageAt) / 200);
+        Kx <= 0 && this.setStage("off", Hx), this.draw(Math.max(0, Kx))
       }
-      closable(ss) {
-        return "intro" === this.stage && ss - this.stageAt >= 1e3
+      closable(xx) {
+        return "intro" === this.stage && xx - this.stageAt >= 1e3
       }
-      setStage(ss, Qs) {
-        this.stage = ss, this.stageAt = Qs, this.drawClosable(!1)
+      setStage(xx, Hx) {
+        this.stage = xx, this.stageAt = Hx, this.drawClosable(!1)
       }
-      startIntro(ss, Qs) {
-        const fs = this.introCount();
-        Hs.k.setItem(df, fs + 1), this.introUntil = ss + (fs < 3 ? 9e3 : 3600), this.snowCleared = !1, this.setStage("intro", ss), this.stageAt = ss - 300 * Qs
+      startIntro(xx, Hx) {
+        const Ox = this.introCount();
+        ox.g.setItem(uO, Ox + 1), this.introUntil = xx + (Ox < 3 ? 9e3 : 3600), this.snowCleared = !1, this.setStage("intro", xx), this.stageAt = xx - 300 * Hx
       }
-      fadeOut(ss, Qs) {
-        this.outFrom = Math.max(0, Qs), this.setStage("out", ss)
+      fadeOut(xx, Hx) {
+        this.outFrom = Math.max(0, Hx), this.setStage("out", xx)
       }
       introCount() {
-        var ss;
-        return null !== (ss = Hs.k.getItem(df)) && void 0 !== ss ? ss : 0
+        var xx;
+        return null !== (xx = ox.g.getItem(uO)) && void 0 !== xx ? xx : 0
       }
-      snowAlpha(ss) {
-        var Qs, fs, Ts, ws;
-        (null === (Qs = this.fade) || void 0 === Qs || !Qs.isConnected) && ss - this.fadeLookedAt >= 250 && (this.fadeLookedAt = ss, this.fade = document.querySelector(`[${hf.e}]`));
-        const Ds = null === (fs = this.fade) || void 0 === fs ? void 0 : fs.style;
-        if (!Ds || "none" === Ds.display) return 0;
-        const Ks = null !== (Ts = null === (ws = Ds.backgroundColor.match(/\d+/g)) || void 0 === ws ? void 0 : ws.slice(0, 3).map(Number)) && void 0 !== Ts ? Ts : [];
-        return 3 === Ks.length && Ks.every((ss => ss >= 200)) && Number(Ds.opacity) || 0
+      snowAlpha(xx) {
+        var Hx, Ox, rx, Kx;
+        (null === (Hx = this.fade) || void 0 === Hx || !Hx.isConnected) && xx - this.fadeLookedAt >= 250 && (this.fadeLookedAt = xx, this.fade = document.querySelector(`[${WO.c}]`));
+        const hx = null === (Ox = this.fade) || void 0 === Ox ? void 0 : Ox.style;
+        if (!hx || "none" === hx.display) return 0;
+        const cx = null !== (rx = null === (Kx = hx.backgroundColor.match(/\d+/g)) || void 0 === Kx ? void 0 : Kx.slice(0, 3).map(Number)) && void 0 !== rx ? rx : [];
+        return 3 === cx.length && cx.every((xx => xx >= 200)) && Number(hx.opacity) || 0
       }
-      draw(ss) {
-        const Qs = Math.round(100 * ss) / 100;
-        this.element && Qs !== this.drawn && (this.drawn = Qs, this.element.style.opacity = String(Qs), this.element.style.display = Qs > 0 ? "flex" : "none")
+      draw(xx) {
+        const Hx = Math.round(100 * xx) / 100;
+        this.element && Hx !== this.drawn && (this.drawn = Hx, this.element.style.opacity = String(Hx), this.element.style.display = Hx > 0 ? "flex" : "none")
       }
-      drawClosable(ss) {
-        this.element && ss !== this.drawnClosable && (this.drawnClosable = ss, this.element.classList.toggle("Closable", ss))
+      drawClosable(xx) {
+        this.element && xx !== this.drawnClosable && (this.drawnClosable = xx, this.element.classList.toggle("Closable", xx))
       }
     }
-    const Jf = (0, Ds.memo)((function(ss) {
+    const GO = (0, hx.memo)((function(xx) {
         let {
-          controller: Qs
-        } = ss;
+          controller: Hx
+        } = xx;
         const {
-          t: fs
-        } = (0, as.D)(), {
-          isTouchScreen: Ts
-        } = (0, vs.o)(["isTouchScreen"]), ws = (0, Us.r)();
-        return (0, Ds.useEffect)((() => {
-          const ss = () => {
-            Qs.close()
+          t: Ox
+        } = (0, ix.D)(), {
+          isTouchScreen: rx
+        } = (0, Sx.k)(["isTouchScreen"]), Kx = (0, Dx.u)();
+        return (0, hx.useEffect)((() => {
+          const xx = () => {
+            Hx.close()
           };
-          return window.addEventListener("pointerdown", ss, !0), () => {
-            window.removeEventListener("pointerdown", ss, !0)
+          return window.addEventListener("pointerdown", xx, !0), () => {
+            window.removeEventListener("pointerdown", xx, !0)
           }
-        }), [Qs]), (0, zs.jsx)("div", {
-          ref: Qs.bind,
+        }), [Hx]), (0, Ux.jsx)("div", {
+          ref: Hx.bind,
           className: "SecretSantaSnowTitle",
           "data-camera-keeper": "",
           "aria-hidden": "true",
-          children: (0, zs.jsxs)("div", {
+          children: (0, Ux.jsxs)("div", {
             className: "SecretSantaSnowTitleCard",
-            children: [(0, zs.jsxs)("div", {
+            children: [(0, Ux.jsxs)("div", {
               className: "SecretSantaSnowTitleName",
-              children: [(0, zs.jsx)(Ps.e, {
+              children: [(0, Ux.jsx)(gx.e, {
                 name: "hat-santa",
                 className: "SecretSantaSnowTitleIcon"
-              }), fs("secretSantaHud:titleName")]
-            }), (0, zs.jsx)(Lf, {}), !ws && (0, zs.jsxs)("div", {
+              }), Ox("secretSantaHud:titleName")]
+            }), (0, Ux.jsx)(FO, {}), !Kx && (0, Ux.jsxs)("div", {
               className: "SecretSantaSnowTitleClose",
-              children: [(0, zs.jsx)(Ps.e, {
-                name: Ts ? "hand-back-point-up" : "computer-mouse"
-              }), fs(Ts ? "secretSantaHud:cardCloseTouch" : "secretSantaHud:cardClose")]
+              children: [(0, Ux.jsx)(gx.e, {
+                name: rx ? "hand-back-point-up" : "computer-mouse"
+              }), Ox(rx ? "secretSantaHud:cardCloseTouch" : "secretSantaHud:cardClose")]
             })]
           })
         })
       })),
-      rf = "SecretSantaMode",
-      uf = Ts.i.Dy * Ts.i.playerEyeToHeightRatio;
+      bO = "SecretSantaMode",
+      MO = rx.i.WA * rx.i.playerEyeToHeightRatio;
 
-    function If(ss) {
-      document.body.classList.toggle("SecretSantaPodium", ss)
+    function QO(xx) {
+      document.body.classList.toggle("SecretSantaPodium", xx)
     }
-    const pf = function(ss, Qs, fs, Ts) {
+    const mO = function(xx, Hx, Ox, rx) {
       let {
-        localPlayerId: ws
-      } = Ts;
-      const ls = new Vs((() => {
-          var ss;
-          null === (ss = As) || void 0 === ss || ss.wrapStarted()
+        localPlayerId: Kx
+      } = rx;
+      const Jx = new Ex((() => {
+          var xx;
+          null === (xx = jx) || void 0 === xx || xx.wrapStarted()
         })),
-        Fs = new tf,
-        vs = [0, 0, 0];
-      let Us = null;
-      const Hs = [0, 0, 0],
-        as = [0, 0, 0];
-      let Bs = null,
-        Os = null,
-        As = null,
-        Ms = null,
-        ys = null,
-        es = null,
-        ns = null;
-      const Ns = ss => {
-          Bs && null !== ss && ss !== ws && !ns && (ns = {
-            target: ss,
+        tx = new dO,
+        Sx = [0, 0, 0];
+      let Dx = null;
+      const ox = [0, 0, 0],
+        ix = [0, 0, 0];
+      let Xx = null,
+        Ix = null,
+        jx = null,
+        Nx = null,
+        Ax = null,
+        fx = null,
+        Tx = null;
+      const ax = xx => {
+          Xx && null !== xx && xx !== Kx && !Tx && (Tx = {
+            target: xx,
             at: performance.now(),
             first: null
           })
         },
-        cs = (ss, Qs) => {
-          ns = null, ls.pressGift(ss.at, Qs) && (Us = ss.target)
+        Px = (xx, Hx) => {
+          Tx = null, Jx.pressGift(xx.at, Hx) && (Dx = xx.target)
         },
-        Gs = (ss, Qs) => {
-          if (null === Us) return;
-          if (!ss.readDrawnPosition(Us, Hs)) return void(Us = null);
-          as[0] = Qs[0], as[1] = Qs[1] + uf, as[2] = Qs[2];
-          const fs = Math.hypot(Hs[0] - Qs[0], Hs[1] - Qs[1], Hs[2] - Qs[2]);
-          ls.aimAtWrap(function(ss, Qs, fs) {
-            const Ts = fs[0] - ss[0],
-              ws = fs[2] - ss[2],
-              Ds = Math.hypot(Qs[0], Qs[2]);
-            let Ks = ss[1];
-            const ls = Ds > 0 ? (Ts * Qs[0] + ws * Qs[2]) / Ds : 0;
-            ls > 0 && (Ks += Qs[1] / Ds * ls), Ks = Math.max(fs[1], Math.min(fs[1] + 1.8, Ks));
-            const Fs = [Ts, Ks - ss[1], ws],
-              vs = Math.hypot(Fs[0], Fs[1], Fs[2]),
-              Us = Math.hypot(Qs[0], Qs[1], Qs[2]);
-            if (0 === vs || 0 === Us) return 0;
-            const Hs = (Fs[0] * Qs[0] + Fs[1] * Qs[1] + Fs[2] * Qs[2]) / (vs * Us);
-            return 180 * Math.acos(Math.max(-1, Math.min(1, Hs))) / Math.PI
-          }(as, ss.getActionRay().direction, Hs), fs) || (Us = null)
+        zx = (xx, Hx) => {
+          if (null === Dx) return;
+          if (!xx.readDrawnPosition(Dx, ox)) return void(Dx = null);
+          ix[0] = Hx[0], ix[1] = Hx[1] + MO, ix[2] = Hx[2];
+          const Ox = Math.hypot(ox[0] - Hx[0], ox[1] - Hx[1], ox[2] - Hx[2]);
+          Jx.aimAtWrap(function(xx, Hx, Ox) {
+            const rx = Ox[0] - xx[0],
+              Kx = Ox[2] - xx[2],
+              hx = Math.hypot(Hx[0], Hx[2]);
+            let cx = xx[1];
+            const Jx = hx > 0 ? (rx * Hx[0] + Kx * Hx[2]) / hx : 0;
+            Jx > 0 && (cx += Hx[1] / hx * Jx), cx = Math.max(Ox[1], Math.min(Ox[1] + 1.8, cx));
+            const tx = [rx, cx - xx[1], Kx],
+              Sx = Math.hypot(tx[0], tx[1], tx[2]),
+              Dx = Math.hypot(Hx[0], Hx[1], Hx[2]);
+            if (0 === Sx || 0 === Dx) return 0;
+            const ox = (tx[0] * Hx[0] + tx[1] * Hx[1] + tx[2] * Hx[2]) / (Sx * Dx);
+            return 180 * Math.acos(Math.max(-1, Math.min(1, ox))) / Math.PI
+          }(ix, xx.getActionRay().direction, ox), Ox) || (Dx = null)
         },
-        Cs = (ss, Qs, fs) => {
-          const Ts = [0, 0, 0];
-          fs && ss.readDrawnPosition(Qs.target, Ts) ? Qs.first ? cs(Qs, function(ss, Qs, fs, Ts) {
-            const ws = fs[0] - ss[0],
-              Ds = fs[1] - ss[1],
-              Ks = fs[2] - ss[2],
-              ls = Math.hypot(ws, Ds, Ks);
-            return 0 === ls || Ts <= 0 ? {
-              distance: ls,
+        Wx = (xx, Hx, Ox) => {
+          const rx = [0, 0, 0];
+          Ox && xx.readDrawnPosition(Hx.target, rx) ? Hx.first ? Px(Hx, function(xx, Hx, Ox, rx) {
+            const Kx = Ox[0] - xx[0],
+              hx = Ox[1] - xx[1],
+              cx = Ox[2] - xx[2],
+              Jx = Math.hypot(Kx, hx, cx);
+            return 0 === Jx || rx <= 0 ? {
+              distance: Jx,
               awaySpeed: 0
             } : {
-              distance: ls,
-              awaySpeed: (ws * (fs[0] - Qs[0]) + Ds * (fs[1] - Qs[1]) + Ks * (fs[2] - Qs[2])) / ls / Ts
+              distance: Jx,
+              awaySpeed: (Kx * (Ox[0] - Hx[0]) + hx * (Ox[1] - Hx[1]) + cx * (Ox[2] - Hx[2])) / Jx / rx
             }
-          }(fs, Qs.first.pos, Ts, (performance.now() - Qs.first.at) / 1e3)) : Qs.first = {
-            pos: Ts,
+          }(Ox, Hx.first.pos, rx, (performance.now() - Hx.first.at) / 1e3)) : Hx.first = {
+            pos: rx,
             at: performance.now()
-          } : cs(Qs, null)
+          } : Px(Hx, null)
         };
       return {
-        onCreate: ss => {
-          Bs = ss, document.body.classList.add(rf), As = new vf(ss, ws), Ms = new kf(ss), ys = new Uf(ss), es = new Of(ss), Os = (0, Ks.L)((0, Ds.createElement)(Ds.Fragment, null, (0, Ds.createElement)(tQ, {
-            controller: ls
-          }), (0, Ds.createElement)(gs, {
-            controller: ls
-          }), (0, Ds.createElement)(Jf, {
-            controller: Fs
+        onCreate: xx => {
+          Xx = xx, document.body.classList.add(bO), jx = new JO(xx, Kx), Nx = new zO(xx), Ax = new tO(xx), fx = new iO(xx), Ix = (0, cx.L)((0, hx.createElement)(hx.Fragment, null, (0, hx.createElement)(GH, {
+            controller: Jx
+          }), (0, hx.createElement)(Lx, {
+            controller: Jx
+          }), (0, hx.createElement)(GO, {
+            controller: tx
           })))
         },
         onClose: () => {
-          var ss, Qs, fs, Ts;
-          document.body.classList.remove(rf), If(!1), null === (ss = Os) || void 0 === ss || ss(), Os = null, ls.dispose(), null === (Qs = As) || void 0 === Qs || Qs.dispose(), As = null, null === (fs = Ms) || void 0 === fs || fs.dispose(), Ms = null, ys = null, null === (Ts = es) || void 0 === Ts || Ts.dispose(), es = null, Bs = null
+          var xx, Hx, Ox, rx;
+          document.body.classList.remove(bO), QO(!1), null === (xx = Ix) || void 0 === xx || xx(), Ix = null, Jx.dispose(), null === (Hx = jx) || void 0 === Hx || Hx.dispose(), jx = null, null === (Ox = Nx) || void 0 === Ox || Ox.dispose(), Nx = null, Ax = null, null === (rx = fx) || void 0 === rx || rx.dispose(), fx = null, Xx = null
         },
-        onPlayerAltAction: (ss, Qs, fs, Ts, ws, Ds) => {
-          Ns(Ds)
+        onPlayerAltAction: (xx, Hx, Ox, rx, Kx, hx) => {
+          ax(hx)
         },
-        onPlayerAttackEntity: (ss, Qs) => {
-          Ns(Qs)
+        onPlayerAttackEntity: (xx, Hx) => {
+          ax(Hx)
         },
-        onAfterRender: (ss, Qs) => {
-          var fs, Ts, Ds, Ks;
-          const Us = null !== (fs = Bs) && void 0 !== fs && fs.readDrawnPosition(ws, vs) ? vs : null;
-          ns && Bs && Cs(Bs, ns, Us), Bs && Us && Gs(Bs, Us), ls.frame(Qs.cameraHeading, Us), null === (Ts = As) || void 0 === Ts || Ts.frame(Qs), null === (Ds = Ms) || void 0 === Ds || Ds.onAfterRender(Qs.cameraPosition), null === (Ks = ys) || void 0 === Ks || Ks.frame(Us), Fs.frame(ls.getView().shown)
+        onAfterRender: (xx, Hx) => {
+          var Ox, rx, hx, cx;
+          const Dx = null !== (Ox = Xx) && void 0 !== Ox && Ox.readDrawnPosition(Kx, Sx) ? Sx : null;
+          Tx && Xx && Wx(Xx, Tx, Dx), Xx && Dx && zx(Xx, Dx), Jx.frame(Hx.cameraHeading, Dx), null === (rx = jx) || void 0 === rx || rx.frame(Hx), null === (hx = Nx) || void 0 === hx || hx.onAfterRender(Hx.cameraPosition), null === (cx = Ax) || void 0 === cx || cx.frame(Dx), tx.frame(Jx.getView().shown)
         },
-        onReceivedMessageFromServer: (ss, Qs) => {
-          var fs;
-          if ("secretSantaHint" === ss) ls.receiveHint(Qs), null === (fs = As) || void 0 === fs || fs.receiveHint(Qs);
-          else if ("secretSantaStatus" === ss) {
-            var Ts;
-            ls.receiveStatus(Qs), null === (Ts = As) || void 0 === Ts || Ts.receiveStatus(Qs)
-          } else if ("secretSantaWrap" === ss) {
-            ns && cs(ns, null);
+        onReceivedMessageFromServer: (xx, Hx) => {
+          var Ox;
+          if ("secretSantaHint" === xx) Jx.receiveHint(Hx), null === (Ox = jx) || void 0 === Ox || Ox.receiveHint(Hx);
+          else if ("secretSantaStatus" === xx) {
+            var rx;
+            Jx.receiveStatus(Hx), null === (rx = jx) || void 0 === rx || rx.receiveStatus(Hx)
+          } else if ("secretSantaWrap" === xx) {
+            Tx && Px(Tx, null);
             const {
-              santaWrapMs: ss,
-              santaWrapDone: fs
-            } = Qs;
-            ls.receiveWrap(ss, fs)
-          } else if ("secretSantaMarket" === ss) {
-            var ws;
-            null === (ws = As) || void 0 === ws || ws.reset(), ls.receiveMarket(Qs)
-          } else if ("secretSantaBells" === ss) {
-            var Ds;
+              santaWrapMs: xx,
+              santaWrapDone: Ox
+            } = Hx;
+            Jx.receiveWrap(xx, Ox)
+          } else if ("secretSantaMarket" === xx) {
+            var Kx;
+            null === (Kx = jx) || void 0 === Kx || Kx.reset(), Jx.receiveMarket(Hx)
+          } else if ("secretSantaBells" === xx) {
+            var hx;
             const {
-              santaBellsLevel: ss
-            } = Qs;
-            ls.receiveBells(ss), null === (Ds = As) || void 0 === Ds || Ds.setBells(ss)
-          } else if ("secretSantaFx" === ss) {
-            var Ks;
-            const ss = Qs;
-            "toTunnel" === ss.santaFxKind && ls.snowBlink(), null === (Ks = As) || void 0 === Ks || Ks.receiveFx(ss)
-          } else if ("secretSantaTip" === ss) ls.tips.GH(Qs.santaTipMoment);
-          else if ("secretSantaFlyover" === ss) {
-            var vs, Us;
-            if (null === (vs = ys) || void 0 === vs || vs.GH(Qs), Fs.receiveFlyover(Qs.santaFlyoverWaitMs), Fs.isFirstMatches()) null === (Us = Bs) || void 0 === Us || Us.sendCommand("santaLongIntro")
-          } else if ("secretSantaPodium" === ss) {
+              santaBellsLevel: xx
+            } = Hx;
+            Jx.receiveBells(xx), null === (hx = jx) || void 0 === hx || hx.setBells(xx)
+          } else if ("secretSantaFx" === xx) {
+            var cx;
+            const xx = Hx;
+            "toTunnel" === xx.santaFxKind && Jx.snowBlink(), null === (cx = jx) || void 0 === cx || cx.receiveFx(xx)
+          } else if ("secretSantaTip" === xx) Jx.tips.ko(Hx.santaTipMoment);
+          else if ("secretSantaFlyover" === xx) {
+            var Sx, Dx;
+            if (null === (Sx = Ax) || void 0 === Sx || Sx.ko(Hx), tx.receiveFlyover(Hx.santaFlyoverWaitMs), tx.isFirstMatches()) null === (Dx = Xx) || void 0 === Dx || Dx.sendCommand("santaLongIntro")
+          } else if ("secretSantaPodium" === xx) {
             const {
-              santaPodiumShown: ss
-            } = Qs;
-            var Hs;
-            if (If(ss), !ss) null === (Hs = es) || void 0 === Hs || Hs.resend()
+              santaPodiumShown: xx
+            } = Hx;
+            var ox;
+            if (QO(xx), !xx) null === (ox = fx) || void 0 === ox || ox.resend()
           }
         }
       }
     }
   },
-  40552: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => Ds,
-      f: () => ws
+  40891: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => hx,
+      f: () => Kx
     });
-    var Ts = fs(351);
-    const ws = (0, Ts.Qb)([0, 0, -1]),
-      Ds = [{
+    var rx = Ox(409);
+    const Kx = (0, rx.Eb)([0, 0, -1]),
+      hx = [{
         name: "S",
-        bearing: (0, Ts.Qb)([0, 0, 1])
+        bearing: (0, rx.Eb)([0, 0, 1])
       }, {
         name: "E",
-        bearing: (0, Ts.Qb)([-1, 0, 0])
+        bearing: (0, rx.Eb)([-1, 0, 0])
       }, {
         name: "N",
-        bearing: ws
+        bearing: Kx
       }, {
         name: "W",
-        bearing: (0, Ts.Qb)([1, 0, 0])
+        bearing: (0, rx.Eb)([1, 0, 0])
       }]
   },
-  40546: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => ws,
-      h: () => Ds
+  40883: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => Kx,
+      h: () => hx
     });
-    var Ts = fs(40552);
+    var rx = Ox(40891);
 
-    function ws(ss, Qs, fs) {
-      return [100 * (fs.mapMaxX - ss) / (fs.mapMaxX - fs.mapMinX), 100 * (Qs - fs.mapMinZ) / (fs.mapMaxZ - fs.mapMinZ)]
+    function Kx(xx, Hx, Ox) {
+      return [100 * (Ox.mapMaxX - xx) / (Ox.mapMaxX - Ox.mapMinX), 100 * (Hx - Ox.mapMinZ) / (Ox.mapMaxZ - Ox.mapMinZ)]
     }
 
-    function Ds(ss, Qs, fs, Ds) {
-      const [Ks, ls] = ws(ss, Qs, Ds), Fs = Ts.f - fs;
+    function hx(xx, Hx, Ox, hx) {
+      const [cx, Jx] = Kx(xx, Hx, hx), tx = rx.f - Ox;
       return {
-        rotation: Fs,
-        transform: `rotate(${Fs}rad) translate(-${Ks}%, -${ls}%)`
+        rotation: tx,
+        transform: `rotate(${tx}rad) translate(-${cx}%, -${Jx}%)`
       }
     }
   },
-  41224: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => Ts,
-      g: () => Ds
+  41529: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => rx,
+      c: () => hx
     });
-    const Ts = 1 / .6,
-      ws = {
+    const rx = 1 / .6,
+      Kx = {
         kind: "smokePuff"
       };
-    class Ds {
-      constructor(ss, Qs, fs) {
-        this.style = ss, this.gH = Qs, this.half = fs, this.particles = null, this.lastFrame = -1
+    class hx {
+      constructor(xx, Hx, Ox) {
+        this.style = xx, this.ji = Hx, this.half = Ox, this.particles = null, this.lastFrame = -1
       }
-      emit(ss, Qs, fs) {
-        let Ds = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        return fs !== this.lastFrame && (this.lastFrame = fs, this.particles || (this.particles = ss.createParticles(function(ss, Qs) {
+      emit(xx, Hx, Ox) {
+        let hx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        return Ox !== this.lastFrame && (this.lastFrame = Ox, this.particles || (this.particles = xx.createParticles(function(xx, Hx) {
           const [
-            [fs, Ds, Ks],
-            [ls, Fs, vs]
-          ] = ss.colours;
+            [Ox, hx, cx],
+            [Jx, tx, Sx]
+          ] = xx.colours;
           return {
-            texture: ss.soft ? ws : "square_particle",
-            gH: Qs,
-            minLifeTime: ss.life[0] / Ts,
-            maxLifeTime: ss.life[1] / Ts,
-            minEmitPower: ss.power[0] * Ts,
-            maxEmitPower: ss.power[1] * Ts,
-            minSize: ss.size[0],
-            maxSize: ss.size[1],
+            texture: xx.soft ? Kx : "square_particle",
+            ji: Hx,
+            minLifeTime: xx.life[0] / rx,
+            maxLifeTime: xx.life[1] / rx,
+            minEmitPower: xx.power[0] * rx,
+            maxEmitPower: xx.power[1] * rx,
+            minSize: xx.size[0],
+            maxSize: xx.size[1],
             emitRate: 0,
-            gravity: [0, ss.lift * Ts * Ts, 0],
-            dir1: [-ss.spread, 1, -ss.spread],
-            dir2: [ss.spread, 1, ss.spread],
+            gravity: [0, xx.lift * rx * rx, 0],
+            dir1: [-xx.spread, 1, -xx.spread],
+            dir2: [xx.spread, 1, xx.spread],
             colorGradients: [{
               timeFraction: 0,
-              minColor: [fs, Ds, Ks, ss.alpha],
-              maxColor: [ls, Fs, vs, ss.alpha]
+              minColor: [Ox, hx, cx, xx.alpha],
+              maxColor: [Jx, tx, Sx, xx.alpha]
             }, {
               timeFraction: 1,
-              minColor: [fs, Ds, Ks, 0],
-              maxColor: [ls, Fs, vs, 0]
+              minColor: [Ox, hx, cx, 0],
+              maxColor: [Jx, tx, Sx, 0]
             }],
-            blendMode: ss.blendMode
+            blendMode: xx.blendMode
           }
-        }(this.style, this.gH), {
-          pos: Qs,
+        }(this.style, this.ji), {
+          pos: Hx,
           half: this.half
-        })), this.particles.moveTo(Qs, this.half), this.particles.emit(Ds), !0)
+        })), this.particles.moveTo(Hx, this.half), this.particles.emit(hx), !0)
       }
       dispose() {
-        var ss;
-        null === (ss = this.particles) || void 0 === ss || ss.stop(), this.particles = null
+        var xx;
+        null === (xx = this.particles) || void 0 === xx || xx.stop(), this.particles = null
       }
     }
   },
-  40955: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => Ds
+  41265: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => hx
     });
-    const Ts = 1400,
-      ws = .45;
+    const rx = 1400,
+      Kx = .45;
 
-    function Ds(ss) {
-      return ss < Ts ? Math.pow(Ts / ss, ws) : 1
+    function hx(xx) {
+      return xx < rx ? Math.pow(rx / xx, Kx) : 1
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

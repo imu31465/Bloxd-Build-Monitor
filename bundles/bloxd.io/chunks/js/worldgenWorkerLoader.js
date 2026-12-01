@@ -1,28 +1,28 @@
 export const id = 85;
 export const ids = [85];
 export const modules = {
-  38127: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => ws
+  38441: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => Kx
     });
-    const Ts = {
-      wait: function(ss) {
-        return new Promise((Qs => {
-          setTimeout(Qs, ss)
+    const rx = {
+      wait: function(xx) {
+        return new Promise((Hx => {
+          setTimeout(Hx, xx)
         }))
       },
       stallMs: 2e4
     };
-    class ws {
-      constructor(ss) {
-        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Ts;
-        this.url = ss, this.options = Qs, this.timing = fs, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = ss
+    class Kx {
+      constructor(xx) {
+        let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          Ox = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : rx;
+        this.url = xx, this.options = Hx, this.timing = Ox, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = xx
       }
       ready() {
         if (null === this.fetched) {
-          const ss = new AbortController;
-          this.fetchAbort = ss, this.fetched = this.fetchWithRetries(ss.signal).then((Qs => (this.fetchAbort === ss && (this.fetchAbort = null), Qs)))
+          const xx = new AbortController;
+          this.fetchAbort = xx, this.fetched = this.fetchWithRetries(xx.signal).then((Hx => (this.fetchAbort === xx && (this.fetchAbort = null), Hx)))
         }
         return this.fetched
       }
@@ -38,86 +38,86 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(ss) {
-        for (let Qs = 0;; Qs++) {
-          const fs = new URL(this.url);
-          if (Qs > 0 && fs.searchParams.set("cache-bust", `${Date.now()}-${Qs}`), await this.fetchWhole(fs, ss)) return this.scriptUrl = fs, !0;
-          if (Qs >= 3 || ss.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** Qs), ss.aborted) return !1
+      async fetchWithRetries(xx) {
+        for (let Hx = 0;; Hx++) {
+          const Ox = new URL(this.url);
+          if (Hx > 0 && Ox.searchParams.set("cache-bust", `${Date.now()}-${Hx}`), await this.fetchWhole(Ox, xx)) return this.scriptUrl = Ox, !0;
+          if (Hx >= 3 || xx.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** Hx), xx.aborted) return !1
         }
       }
-      async fetchWhole(ss, Qs) {
-        const fs = new AbortController;
-        let Ts;
-        const ws = () => {
-            clearTimeout(Ts), Ts = setTimeout((() => {
-              fs.abort()
+      async fetchWhole(xx, Hx) {
+        const Ox = new AbortController;
+        let rx;
+        const Kx = () => {
+            clearTimeout(rx), rx = setTimeout((() => {
+              Ox.abort()
             }), this.timing.stallMs)
           },
-          Ds = () => {
-            fs.abort()
+          hx = () => {
+            Ox.abort()
           };
-        Qs.addEventListener("abort", Ds, {
+        Hx.addEventListener("abort", hx, {
           once: !0
-        }), ws();
+        }), Kx();
         try {
-          var Ks;
-          const Qs = await fetch(ss, {
-            signal: fs.signal
+          var cx;
+          const Hx = await fetch(xx, {
+            signal: Ox.signal
           });
-          if (!Qs.ok) return !1;
-          const Ts = null === (Ks = Qs.body) || void 0 === Ks ? void 0 : Ks.getReader();
-          if (!Ts) return !1;
+          if (!Hx.ok) return !1;
+          const rx = null === (cx = Hx.body) || void 0 === cx ? void 0 : cx.getReader();
+          if (!rx) return !1;
           for (;;) {
             const {
-              done: ss
-            } = await Ts.read();
-            if (ss) return !0;
-            ws()
+              done: xx
+            } = await rx.read();
+            if (xx) return !0;
+            Kx()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(Ts), Qs.removeEventListener("abort", Ds)
+          clearTimeout(rx), Hx.removeEventListener("abort", hx)
         }
       }
     }
   },
-  55464: (ss, Qs, fs) => {
-    fs.r(Qs), fs.d(Qs, {
-      createWorldgenWorker: () => Us,
-      prefetchWorldgenWorker: () => ls,
-      stopWorldgenWorkerPrefetch: () => Fs,
-      worldgenWorkerReady: () => Ks,
-      worldgenWorkerScriptUrl: () => vs
+  56030: (xx, Hx, Ox) => {
+    Ox.r(Hx), Ox.d(Hx, {
+      createWorldgenWorker: () => Dx,
+      prefetchWorldgenWorker: () => Jx,
+      stopWorldgenWorkerPrefetch: () => tx,
+      worldgenWorkerReady: () => cx,
+      worldgenWorkerScriptUrl: () => Sx
     });
-    const Ts = new(fs(38127).b)(new URL(fs.p + fs.u(84), fs.b), {
+    const rx = new(Ox(38441).c)(new URL(Ox.p + Ox.u(84), Ox.b), {
       name: "worldgenWorker",
       type: "module"
     });
-    let ws = !1,
-      Ds = !1;
+    let Kx = !1,
+      hx = !1;
 
-    function Ks() {
-      return ws = !0, Ts.ready()
+    function cx() {
+      return Kx = !0, rx.ready()
     }
 
-    function ls() {
-      Ts.ready()
+    function Jx() {
+      rx.ready()
     }
 
-    function Fs() {
-      ws || Ds || (Ds = !0, Ts.cancel())
+    function tx() {
+      Kx || hx || (hx = !0, rx.cancel())
     }
 
-    function vs() {
-      return Ts.href
+    function Sx() {
+      return rx.href
     }
 
-    function Us() {
-      return Ts.start()
+    function Dx() {
+      return rx.start()
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

@@ -1,156 +1,156 @@
 export const id = 216;
 export const ids = [216];
 export const modules = {
-  43e3: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => Fs,
-      e: () => ls,
-      h: () => Ks
+  43355: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => tx,
+      e: () => Jx,
+      g: () => cx
     });
-    var Ts = fs(43005),
-      ws = fs(5926),
-      Ds = fs(43014);
+    var rx = Ox(43357),
+      Kx = Ox(5956),
+      hx = Ox(43362);
 
-    function Ks(ss) {
-      return ss.payloadKind === ws.pc.Msgpack ? (0, Ts.b)(ss.payload) : void 0
+    function cx(xx) {
+      return xx.payloadKind === Kx.ac.Msgpack ? (0, rx.b)(xx.payload) : void 0
     }
 
-    function ls(ss, Qs) {
-      if (Qs.payloadKind === ws.pc.Bytes || Qs.payloadKind === ws.pc.MsgpackBin) return (0, Ds.e)(ss, Qs.payload)
+    function Jx(xx, Hx) {
+      if (Hx.payloadKind === Kx.ac.Bytes || Hx.payloadKind === Kx.ac.MsgpackBin) return (0, hx.b)(xx, Hx.payload)
     }
 
-    function Fs(ss) {
-      return null !== ss && "object" === typeof ss
+    function tx(xx) {
+      return null !== xx && "object" === typeof xx
     }
   },
-  43023: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => Hs,
-      g: () => as,
-      h: () => Bs,
-      k: () => Us,
-      o: () => Ms
+  43367: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => ox,
+      d: () => ix,
+      g: () => Xx,
+      j: () => Dx,
+      k: () => Nx
     });
-    var Ts = fs(5926),
-      ws = fs(38240);
-    const Ds = new Map,
-      Ks = new Set,
-      ls = new Set;
-    let Fs = 0,
-      vs = 0;
+    var rx = Ox(5956),
+      Kx = Ox(38560);
+    const hx = new Map,
+      cx = new Set,
+      Jx = new Set;
+    let tx = 0,
+      Sx = 0;
 
-    function Us(ss, Qs) {
-      let fs = Ds.get(ss);
-      return fs || (fs = new Set, Ds.set(ss, fs)), fs.add(Qs), () => {
-        fs.delete(Qs)
+    function Dx(xx, Hx) {
+      let Ox = hx.get(xx);
+      return Ox || (Ox = new Set, hx.set(xx, Ox)), Ox.add(Hx), () => {
+        Ox.delete(Hx)
       }
     }
 
-    function Hs() {
-      return 0 !== Fs
+    function ox() {
+      return 0 !== tx
     }
 
-    function as(ss) {
-      return Ks.add(ss), () => {
-        Ks.delete(ss)
+    function ix(xx) {
+      return cx.add(xx), () => {
+        cx.delete(xx)
       }
     }
 
-    function Bs(ss) {
-      return ls.add(ss), () => {
-        ls.delete(ss)
+    function Xx(xx) {
+      return Jx.add(xx), () => {
+        Jx.delete(xx)
       }
     }
-    const Os = "A raw message listener threw";
+    const Ix = "A raw message listener threw";
 
-    function As(ss) {
-      let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ks;
-      for (const Ts of Qs) try {
-        Ts()
-      } catch (fs) {
-        ss ? (0, ws.p)(fs, Os) : console.error(Os, fs)
+    function jx(xx) {
+      let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : cx;
+      for (const rx of Hx) try {
+        rx()
+      } catch (Ox) {
+        xx ? (0, Kx.p)(Ox, Ix) : console.error(Ix, Ox)
       }
     }
-    const Ms = {
-      fire: function(ss) {
-        if ("connection" === ss.type) {
-          const Qs = ss.phase === Ts.y.Activated && ss.conn !== Fs && ss.conn > vs,
-            fs = (ss.phase === Ts.y.Left || ss.phase === Ts.y.Closed) && ss.conn === Fs;
-          return void(Qs || fs ? (Fs = Qs ? ss.conn : 0, As(!0)) : ss.phase === Ts.y.Resumed && 0 !== Fs && ss.conn > vs && (Fs = ss.conn, As(!0, ls)))
+    const Nx = {
+      fire: function(xx) {
+        if ("connection" === xx.type) {
+          const Hx = xx.phase === rx.A.Activated && xx.conn !== tx && xx.conn > Sx,
+            Ox = (xx.phase === rx.A.Left || xx.phase === rx.A.Closed) && xx.conn === tx;
+          return void(Hx || Ox ? (tx = Hx ? xx.conn : 0, jx(!0)) : xx.phase === rx.A.Resumed && 0 !== tx && xx.conn > Sx && (tx = xx.conn, jx(!0, Jx)))
         }
-        const Qs = Ds.get(ss.iK);
-        if (Qs && ss.conn === Fs && 0 !== Fs)
-          for (const Ts of Qs) try {
-            Ts(ss)
-          } catch (fs) {
-            (0, ws.p)(fs, Os)
+        const Hx = hx.get(xx.Uc);
+        if (Hx && xx.conn === tx && 0 !== tx)
+          for (const rx of Hx) try {
+            rx(xx)
+          } catch (Ox) {
+            (0, Kx.p)(Ox, Ix)
           }
       },
-      close: function(ss) {
-        vs = Math.max(vs, ss, Fs), 0 !== Fs && (Fs = 0, As(!1))
+      close: function(xx) {
+        Sx = Math.max(Sx, xx, tx), 0 !== tx && (tx = 0, jx(!1))
       }
     }
   },
-  42990: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => vs,
-      h: () => Fs,
-      j: () => ls
+  43340: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => Sx,
+      d: () => tx,
+      f: () => Jx
     });
-    var Ts = fs(1338),
-      ws = fs(42973);
-    const Ds = new TextDecoder,
-      Ks = new TextEncoder;
+    var rx = Ox(1452),
+      Kx = Ox(43324);
+    const hx = new TextDecoder,
+      cx = new TextEncoder;
 
-    function ls(ss, Qs) {
-      const fs = ss.queries.entityName(Qs);
-      if (fs === ws.xc) return;
-      const Ks = ss.memoryData(ss.scratch(), 4 + fs, 4, "entity_name's answer");
-      if (!Ks) return;
-      const ls = Ks.getUint32(0, !0),
-        Fs = Ds.decode(new Uint8Array(Ks.buffer, Ks.byteOffset + 4, fs));
-      return (0, Ts.d)(Fs, !1, ls === ws.Ld ? null : ls)
+    function Jx(xx, Hx) {
+      const Ox = xx.queries.entityName(Hx);
+      if (Ox === Kx.Oc) return;
+      const cx = xx.memoryData(xx.scratch(), 4 + Ox, 4, "entity_name's answer");
+      if (!cx) return;
+      const Jx = cx.getUint32(0, !0),
+        tx = hx.decode(new Uint8Array(cx.buffer, cx.byteOffset + 4, Ox));
+      return (0, rx.e)(tx, !1, Jx === Kx.Sd ? null : Jx)
     }
 
-    function Fs(ss, Qs, fs) {
-      const Ts = Ks.encode(fs);
-      if (Ts.length > ws.Eb) return !1;
-      const Ds = ss.memoryView(Uint8Array, ss.scratch(), Ts.length, "has_effect's name");
-      return !!Ds && (Ds.set(Ts), 1 === ss.queries.hasEffect(Qs, Ts.length))
+    function tx(xx, Hx, Ox) {
+      const rx = cx.encode(Ox);
+      if (rx.length > Kx.Eb) return !1;
+      const hx = xx.memoryView(Uint8Array, xx.scratch(), rx.length, "has_effect's name");
+      return !!hx && (hx.set(rx), 1 === xx.queries.hasEffect(Hx, rx.length))
     }
 
-    function vs(ss, Qs, fs, Ts) {
-      const Ks = ss.queries.blockData(Qs, fs, Ts);
-      if (Ks === ws.xc) return;
-      const ls = ss.memoryView(Uint8Array, ss.scratch(), Ks, "block_data's answer");
-      return ls ? JSON.parse(Ds.decode(ls)) : void 0
+    function Sx(xx, Hx, Ox, rx) {
+      const cx = xx.queries.blockData(Hx, Ox, rx);
+      if (cx === Kx.Oc) return;
+      const Jx = xx.memoryView(Uint8Array, xx.scratch(), cx, "block_data's answer");
+      return Jx ? JSON.parse(hx.decode(Jx)) : void 0
     }
   },
-  43005: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => ws,
-      c: () => Us
+  43357: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => Kx,
+      f: () => Dx
     });
-    const Ts = new TextDecoder;
+    const rx = new TextDecoder;
 
-    function ws(ss) {
-      const Qs = new Ds(ss),
-        fs = Qs.value();
-      if (Qs.at !== ss.length) throw new Error(`msgpack: ${ss.length-Qs.at} bytes after the value`);
-      return fs
+    function Kx(xx) {
+      const Hx = new hx(xx),
+        Ox = Hx.value();
+      if (Hx.at !== xx.length) throw new Error(`msgpack: ${xx.length-Hx.at} bytes after the value`);
+      return Ox
     }
-    class Ds {
-      constructor(ss) {
-        this.bytes = ss, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(ss.buffer, ss.byteOffset, ss.byteLength)
+    class hx {
+      constructor(xx) {
+        this.bytes = xx, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(xx.buffer, xx.byteOffset, xx.byteLength)
       }
       value() {
-        const ss = this.u8();
-        if (ss <= 127) return ss;
-        if (ss >= 224) return ss - 256;
-        if (ss >= 128 && ss <= 143) return this.map(15 & ss);
-        if (ss >= 144 && ss <= 159) return this.array(15 & ss);
-        if (ss >= 160 && ss <= 191) return this.str(31 & ss);
-        switch (ss) {
+        const xx = this.u8();
+        if (xx <= 127) return xx;
+        if (xx >= 224) return xx - 256;
+        if (xx >= 128 && xx <= 143) return this.map(15 & xx);
+        if (xx >= 144 && xx <= 159) return this.array(15 & xx);
+        if (xx >= 160 && xx <= 191) return this.str(31 & xx);
+        switch (xx) {
           case 192:
             return null;
           case 194:
@@ -214,13 +214,13 @@ export const modules = {
           case 223:
             return this.map(this.u32());
           default:
-            throw new Error(`msgpack: unknown byte 0x${ss.toString(16)} at ${this.at-1}`)
+            throw new Error(`msgpack: unknown byte 0x${xx.toString(16)} at ${this.at-1}`)
         }
       }
-      take(ss) {
-        const Qs = this.at;
-        if (Qs + ss > this.bytes.length) throw new Error(`msgpack: ${ss} bytes past the end at ${Qs}`);
-        return this.at = Qs + ss, Qs
+      take(xx) {
+        const Hx = this.at;
+        if (Hx + xx > this.bytes.length) throw new Error(`msgpack: ${xx} bytes past the end at ${Hx}`);
+        return this.at = Hx + xx, Hx
       }
       u8() {
         return this.view.getUint8(this.take(1))
@@ -231,958 +231,958 @@ export const modules = {
       u32() {
         return this.view.getUint32(this.take(4), !1)
       }
-      int64(ss) {
-        const Qs = this.take(8);
-        return ss ? this.view.getBigInt64(Qs, !1) : this.view.getBigUint64(Qs, !1)
+      int64(xx) {
+        const Hx = this.take(8);
+        return xx ? this.view.getBigInt64(Hx, !1) : this.view.getBigUint64(Hx, !1)
       }
-      str(ss) {
-        const Qs = this.take(ss),
-          fs = this.bytes;
-        if (ss < 16) {
-          let ws = "";
-          for (let Ds = Qs; Ds < Qs + ss; Ds++) {
-            const Ks = fs[Ds];
-            if (Ks >= 128) return Ts.decode(fs.subarray(Qs, Qs + ss));
-            ws += String.fromCharCode(Ks)
+      str(xx) {
+        const Hx = this.take(xx),
+          Ox = this.bytes;
+        if (xx < 16) {
+          let Kx = "";
+          for (let hx = Hx; hx < Hx + xx; hx++) {
+            const cx = Ox[hx];
+            if (cx >= 128) return rx.decode(Ox.subarray(Hx, Hx + xx));
+            Kx += String.fromCharCode(cx)
           }
-          return ws
+          return Kx
         }
-        return Ts.decode(fs.subarray(Qs, Qs + ss))
+        return rx.decode(Ox.subarray(Hx, Hx + xx))
       }
-      bin(ss) {
-        const Qs = this.take(ss);
-        return this.bytes.subarray(Qs, Qs + ss)
+      bin(xx) {
+        const Hx = this.take(xx);
+        return this.bytes.subarray(Hx, Hx + xx)
       }
       enter() {
         if (++this.depth > 512) throw new Error("msgpack: nested too deep")
       }
-      array(ss) {
+      array(xx) {
         this.enter();
-        const Qs = [];
-        for (let fs = 0; fs < ss; fs++) Qs.push(this.value());
-        return this.depth--, Qs
+        const Hx = [];
+        for (let Ox = 0; Ox < xx; Ox++) Hx.push(this.value());
+        return this.depth--, Hx
       }
-      map(ss) {
+      map(xx) {
         this.enter();
-        const Qs = {};
-        for (let fs = 0; fs < ss; fs++) {
-          const ss = this.value(),
-            fs = this.value();
-          Qs["__proto__" === ss ? "__proto_" : String(ss)] = fs
+        const Hx = {};
+        for (let Ox = 0; Ox < xx; Ox++) {
+          const xx = this.value(),
+            Ox = this.value();
+          Hx["__proto__" === xx ? "__proto_" : String(xx)] = Ox
         }
-        return this.depth--, Qs
+        return this.depth--, Hx
       }
-      ext(ss) {
-        const Qs = this.view.getInt8(this.take(1)),
-          fs = this.take(ss);
-        if (0 !== Qs) {
-          if (-1 === Qs) {
-            if (1 === ss) return new Date(NaN);
-            if (4 === ss) return new Date(1e3 * this.view.getUint32(fs, !1));
-            if (8 === ss) {
-              const ss = this.view.getUint32(fs, !1),
-                Qs = ss >>> 2,
-                Ts = 4294967296 * (3 & ss) + this.view.getUint32(fs + 4, !1);
-              return new Date(1e3 * Ts + Qs / 1e6)
+      ext(xx) {
+        const Hx = this.view.getInt8(this.take(1)),
+          Ox = this.take(xx);
+        if (0 !== Hx) {
+          if (-1 === Hx) {
+            if (1 === xx) return new Date(NaN);
+            if (4 === xx) return new Date(1e3 * this.view.getUint32(Ox, !1));
+            if (8 === xx) {
+              const xx = this.view.getUint32(Ox, !1),
+                Hx = xx >>> 2,
+                rx = 4294967296 * (3 & xx) + this.view.getUint32(Ox + 4, !1);
+              return new Date(1e3 * rx + Hx / 1e6)
             }
-            if (12 === ss) {
-              const ss = this.view.getUint32(fs, !1),
-                Qs = 4294967296 * this.view.getInt32(fs + 4, !1) + this.view.getUint32(fs + 8, !1);
-              return new Date(1e3 * Qs + ss / 1e6)
+            if (12 === xx) {
+              const xx = this.view.getUint32(Ox, !1),
+                Hx = 4294967296 * this.view.getInt32(Ox + 4, !1) + this.view.getUint32(Ox + 8, !1);
+              return new Date(1e3 * Hx + xx / 1e6)
             }
           }
-          throw new Error(`msgpack: ext type ${Qs} of ${ss} bytes`)
+          throw new Error(`msgpack: ext type ${Hx} of ${xx} bytes`)
         }
       }
     }
-    const Ks = new TextEncoder,
-      ls = -(2n ** 63n),
-      Fs = 2n ** 63n - 1n,
-      vs = 2n ** 64n - 1n;
+    const cx = new TextEncoder,
+      Jx = -(2n ** 63n),
+      tx = 2n ** 63n - 1n,
+      Sx = 2n ** 64n - 1n;
 
-    function Us(ss) {
-      const Qs = new Hs;
-      return Qs.value(ss, 0), Qs.bytes()
+    function Dx(xx) {
+      const Hx = new ox;
+      return Hx.value(xx, 0), Hx.bytes()
     }
-    class Hs {
+    class ox {
       constructor() {
         this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
       }
       bytes() {
         return this.buf.subarray(0, this.at)
       }
-      value(ss, Qs) {
-        if (Qs > 512) throw new Error("msgpack: nested too deep");
-        switch (typeof ss) {
+      value(xx, Hx) {
+        if (Hx > 512) throw new Error("msgpack: nested too deep");
+        switch (typeof xx) {
           case "undefined":
             return this.u8(212), this.u8(0), void this.u8(0);
           case "boolean":
-            return void this.u8(ss ? 195 : 194);
+            return void this.u8(xx ? 195 : 194);
           case "number":
-            return void this.number(ss);
+            return void this.number(xx);
           case "bigint":
-            return void this.bigint(ss);
+            return void this.bigint(xx);
           case "string":
-            return void this.string(ss);
+            return void this.string(xx);
           case "object":
-            if (null === ss) this.u8(192);
-            else if (ss instanceof Uint8Array) this.head(ss.length, 196, -1, 197, 198), this.room(ss.length), this.buf.set(ss, this.at), this.at += ss.length;
-            else if (Array.isArray(ss)) {
-              this.head(ss.length, 220, 144, 220, 221);
-              for (const fs of ss) this.value(fs, Qs + 1)
+            if (null === xx) this.u8(192);
+            else if (xx instanceof Uint8Array) this.head(xx.length, 196, -1, 197, 198), this.room(xx.length), this.buf.set(xx, this.at), this.at += xx.length;
+            else if (Array.isArray(xx)) {
+              this.head(xx.length, 220, 144, 220, 221);
+              for (const Ox of xx) this.value(Ox, Hx + 1)
             } else {
-              var fs, Ts;
-              if (Object.getPrototypeOf(ss) !== Object.prototype && null !== Object.getPrototypeOf(ss)) throw new Error(`msgpack: can't encode a ${null!==(fs=null===(Ts=ss.constructor)||void 0===Ts?void 0:Ts.name)&&void 0!==fs?fs:"object"}`);
+              var Ox, rx;
+              if (Object.getPrototypeOf(xx) !== Object.prototype && null !== Object.getPrototypeOf(xx)) throw new Error(`msgpack: can't encode a ${null!==(Ox=null===(rx=xx.constructor)||void 0===rx?void 0:rx.name)&&void 0!==Ox?Ox:"object"}`);
               {
-                const fs = Object.keys(ss);
-                this.head(fs.length, 222, 128, 222, 223);
-                for (const Ts of fs) this.string(Ts), this.value(ss[Ts], Qs + 1)
+                const Ox = Object.keys(xx);
+                this.head(Ox.length, 222, 128, 222, 223);
+                for (const rx of Ox) this.string(rx), this.value(xx[rx], Hx + 1)
               }
             }
             return;
           default:
-            throw new Error("msgpack: can't encode a " + typeof ss)
+            throw new Error("msgpack: can't encode a " + typeof xx)
         }
       }
-      number(ss) {
-        Number.isInteger(ss) && ss >= -2147483648 && ss <= 4294967295 ? ss >= 0 ? ss < 128 ? this.u8(ss) : ss < 256 ? (this.u8(204), this.u8(ss)) : ss < 65536 ? (this.u8(205), this.u16(ss)) : (this.u8(206), this.u32(ss)) : ss >= -32 ? this.u8(ss + 256) : ss >= -128 ? (this.u8(208), this.u8(ss + 256)) : ss >= -32768 ? (this.u8(209), this.u16(ss + 65536)) : (this.u8(210), this.u32(ss >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, ss, !1), this.at += 8)
+      number(xx) {
+        Number.isInteger(xx) && xx >= -2147483648 && xx <= 4294967295 ? xx >= 0 ? xx < 128 ? this.u8(xx) : xx < 256 ? (this.u8(204), this.u8(xx)) : xx < 65536 ? (this.u8(205), this.u16(xx)) : (this.u8(206), this.u32(xx)) : xx >= -32 ? this.u8(xx + 256) : xx >= -128 ? (this.u8(208), this.u8(xx + 256)) : xx >= -32768 ? (this.u8(209), this.u16(xx + 65536)) : (this.u8(210), this.u32(xx >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, xx, !1), this.at += 8)
       }
-      bigint(ss) {
-        const Qs = ss >= ls && ss <= Fs;
-        if (!Qs && (ss < 0n || ss > vs)) throw new Error("msgpack: a BigInt past 64 bits");
-        this.u8(Qs ? 211 : 207), this.room(8), Qs ? this.view.setBigInt64(this.at, ss, !1) : this.view.setBigUint64(this.at, ss, !1), this.at += 8
+      bigint(xx) {
+        const Hx = xx >= Jx && xx <= tx;
+        if (!Hx && (xx < 0n || xx > Sx)) throw new Error("msgpack: a BigInt past 64 bits");
+        this.u8(Hx ? 211 : 207), this.room(8), Hx ? this.view.setBigInt64(this.at, xx, !1) : this.view.setBigUint64(this.at, xx, !1), this.at += 8
       }
-      string(ss) {
-        const Qs = Ks.encode(ss);
-        this.head(Qs.length, 217, 160, 218, 219), this.room(Qs.length), this.buf.set(Qs, this.at), this.at += Qs.length
+      string(xx) {
+        const Hx = cx.encode(xx);
+        this.head(Hx.length, 217, 160, 218, 219), this.room(Hx.length), this.buf.set(Hx, this.at), this.at += Hx.length
       }
-      head(ss, Qs, fs, Ts, ws) {
-        fs >= 0 && ss < (160 === fs ? 32 : 16) ? this.u8(fs | ss) : Qs !== Ts && ss < 256 ? (this.u8(Qs), this.u8(ss)) : ss < 65536 ? (this.u8(Ts), this.u16(ss)) : (this.u8(ws), this.u32(ss))
+      head(xx, Hx, Ox, rx, Kx) {
+        Ox >= 0 && xx < (160 === Ox ? 32 : 16) ? this.u8(Ox | xx) : Hx !== rx && xx < 256 ? (this.u8(Hx), this.u8(xx)) : xx < 65536 ? (this.u8(rx), this.u16(xx)) : (this.u8(Kx), this.u32(xx))
       }
-      room(ss) {
-        if (this.at + ss <= this.buf.length) return;
-        let Qs = 2 * this.buf.length;
-        for (; Qs < this.at + ss;) Qs *= 2;
-        const fs = new Uint8Array(Qs);
-        fs.set(this.buf.subarray(0, this.at)), this.buf = fs, this.view = new DataView(fs.buffer)
+      room(xx) {
+        if (this.at + xx <= this.buf.length) return;
+        let Hx = 2 * this.buf.length;
+        for (; Hx < this.at + xx;) Hx *= 2;
+        const Ox = new Uint8Array(Hx);
+        Ox.set(this.buf.subarray(0, this.at)), this.buf = Ox, this.view = new DataView(Ox.buffer)
       }
-      u8(ss) {
-        this.room(1), this.buf[this.at++] = ss
+      u8(xx) {
+        this.room(1), this.buf[this.at++] = xx
       }
-      u16(ss) {
-        this.room(2), this.view.setUint16(this.at, ss, !1), this.at += 2
+      u16(xx) {
+        this.room(2), this.view.setUint16(this.at, xx, !1), this.at += 2
       }
-      u32(ss) {
-        this.room(4), this.view.setUint32(this.at, ss, !1), this.at += 4
+      u32(xx) {
+        this.room(4), this.view.setUint32(this.at, xx, !1), this.at += 4
       }
     }
   },
-  43014: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => Ks
+  43362: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => cx
     });
-    var Ts = fs(42997);
-    const ws = new TextDecoder("utf-8", {
+    var rx = Ox(43349);
+    const Kx = new TextDecoder("utf-8", {
       ignoreBOM: !0
     });
-    class Ds {
-      constructor(ss) {
-        this.buf = ss, this.at = 0, this.view = null
+    class hx {
+      constructor(xx) {
+        this.buf = xx, this.at = 0, this.view = null
       }
       bool() {
         return 0 !== this.u8()
       }
       long() {
-        let ss = this.u8(),
-          Qs = 127 & ss,
-          fs = 128;
-        for (; 128 & ss;) {
-          if (fs > 2 ** 63) throw new RangeError("avro: varint too long");
-          ss = this.u8(), Qs += (127 & ss) * fs, fs *= 128
+        let xx = this.u8(),
+          Hx = 127 & xx,
+          Ox = 128;
+        for (; 128 & xx;) {
+          if (Ox > 2 ** 63) throw new RangeError("avro: varint too long");
+          xx = this.u8(), Hx += (127 & xx) * Ox, Ox *= 128
         }
-        return Qs % 2 === 1 ? -(Qs + 1) / 2 : Qs / 2
+        return Hx % 2 === 1 ? -(Hx + 1) / 2 : Hx / 2
       }
       float() {
-        const ss = this.take(4);
-        return this.floats().getFloat32(ss, !0)
+        const xx = this.take(4);
+        return this.floats().getFloat32(xx, !0)
       }
       double() {
-        const ss = this.take(8);
-        return this.floats().getFloat64(ss, !0)
+        const xx = this.take(8);
+        return this.floats().getFloat64(xx, !0)
       }
       str() {
-        const ss = this.size(),
-          Qs = this.take(ss),
-          fs = Qs + ss;
-        if (ss <= 32) {
-          let ss = "";
-          for (let Ts = Qs; Ts < fs; Ts++) {
-            const Ds = this.buf[Ts];
-            if (Ds >= 128) return ws.decode(this.buf.subarray(Qs, fs));
-            ss += String.fromCharCode(Ds)
+        const xx = this.size(),
+          Hx = this.take(xx),
+          Ox = Hx + xx;
+        if (xx <= 32) {
+          let xx = "";
+          for (let rx = Hx; rx < Ox; rx++) {
+            const hx = this.buf[rx];
+            if (hx >= 128) return Kx.decode(this.buf.subarray(Hx, Ox));
+            xx += String.fromCharCode(hx)
           }
-          return ss
+          return xx
         }
-        return ws.decode(this.buf.subarray(Qs, fs))
+        return Kx.decode(this.buf.subarray(Hx, Ox))
       }
       bytes() {
         return this.fixed(this.size())
       }
-      fixed(ss) {
-        const Qs = this.take(ss);
-        return this.buf.slice(Qs, Qs + ss)
+      fixed(xx) {
+        const Hx = this.take(xx);
+        return this.buf.slice(Hx, Hx + xx)
       }
-      index(ss) {
-        const Qs = this.long();
-        if (!(Qs >= 0 && Qs < ss)) throw new RangeError(`avro: index ${Qs} of ${ss}`);
-        return Qs
+      index(xx) {
+        const Hx = this.long();
+        if (!(Hx >= 0 && Hx < xx)) throw new RangeError(`avro: index ${Hx} of ${xx}`);
+        return Hx
       }
-      wH(ss) {
-        const Qs = [];
-        for (let fs = this.long(); 0 !== fs; fs = this.long()) {
-          fs = this.block(fs);
-          for (let Ts = 0; Ts < fs; Ts++) Qs.push(ss(this))
+      uo(xx) {
+        const Hx = [];
+        for (let Ox = this.long(); 0 !== Ox; Ox = this.long()) {
+          Ox = this.block(Ox);
+          for (let rx = 0; rx < Ox; rx++) Hx.push(xx(this))
         }
-        return Qs
+        return Hx
       }
-      map(ss) {
-        const Qs = {};
-        for (let fs = this.long(); 0 !== fs; fs = this.long()) {
-          fs = this.block(fs);
-          for (let Ts = 0; Ts < fs; Ts++) {
-            Qs[this.str()] = ss(this)
+      map(xx) {
+        const Hx = {};
+        for (let Ox = this.long(); 0 !== Ox; Ox = this.long()) {
+          Ox = this.block(Ox);
+          for (let rx = 0; rx < Ox; rx++) {
+            Hx[this.str()] = xx(this)
           }
         }
-        return Qs
+        return Hx
       }
       end() {
         if (this.at !== this.buf.length) throw new RangeError(`avro: ${this.buf.length-this.at} bytes after the value`)
       }
-      block(ss) {
-        let Qs = ss;
-        if (Qs < 0 && (Qs = -Qs, this.long()), Qs > this.buf.length - this.at) throw new RangeError(`avro: block of ${Qs} items in ${this.buf.length-this.at} bytes`);
-        return Qs
+      block(xx) {
+        let Hx = xx;
+        if (Hx < 0 && (Hx = -Hx, this.long()), Hx > this.buf.length - this.at) throw new RangeError(`avro: block of ${Hx} items in ${this.buf.length-this.at} bytes`);
+        return Hx
       }
       floats() {
         return this.view ??= new DataView(this.buf.buffer, this.buf.byteOffset, this.buf.byteLength), this.view
       }
       size() {
-        const ss = this.long();
-        if (ss < 0) throw new RangeError(`avro: length ${ss}`);
-        return ss
+        const xx = this.long();
+        if (xx < 0) throw new RangeError(`avro: length ${xx}`);
+        return xx
       }
       u8() {
-        const ss = this.buf[this.at];
-        if (void 0 === ss) throw new RangeError("avro: truncated");
-        return this.at++, ss
+        const xx = this.buf[this.at];
+        if (void 0 === xx) throw new RangeError("avro: truncated");
+        return this.at++, xx
       }
-      take(ss) {
-        const Qs = this.at;
-        if (ss > this.buf.length - Qs) throw new RangeError("avro: truncated");
-        return this.at = Qs + ss, Qs
+      take(xx) {
+        const Hx = this.at;
+        if (xx > this.buf.length - Hx) throw new RangeError("avro: truncated");
+        return this.at = Hx + xx, Hx
       }
     }
 
-    function Ks(ss, Qs) {
-      const fs = new Ds(Qs),
-        ws = (0, Ts.hb)(ss, fs);
-      return fs.end(), ws
+    function cx(xx, Hx) {
+      const Ox = new hx(Hx),
+        Kx = (0, rx.mb)(xx, Ox);
+      return Ox.end(), Kx
     }
   },
-  42997: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      $: () => ns,
-      A: () => vs,
-      D: () => Ks,
-      G: () => Ls,
-      H: () => ws,
-      J: () => ls,
-      M: () => Bs,
-      O: () => hs,
-      R: () => ks,
-      T: () => Gs,
-      U: () => Us,
-      V: () => Hs,
-      Z: () => Zs,
-      _: () => Os,
-      cb: () => As,
-      d: () => cs,
-      e: () => Ms,
-      eb: () => Fs,
-      g: () => ys,
-      h: () => es,
-      hb: () => ds,
-      l: () => Cs,
-      p: () => Ts,
-      s: () => Ds,
-      v: () => Ns,
-      w: () => as
+  43349: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      B: () => dx,
+      D: () => Kx,
+      F: () => Jx,
+      J: () => Xx,
+      M: () => Fx,
+      N: () => Yx,
+      R: () => zx,
+      V: () => Dx,
+      Z: () => ox,
+      ab: () => ux,
+      c: () => Px,
+      eb: () => Ix,
+      f: () => Nx,
+      h: () => Ax,
+      hb: () => Tx,
+      ib: () => jx,
+      j: () => fx,
+      jb: () => tx,
+      m: () => Wx,
+      mb: () => Gx,
+      n: () => rx,
+      p: () => hx,
+      t: () => ax,
+      v: () => ix,
+      y: () => Sx,
+      z: () => cx
     });
-    const Ts = 2,
-      ws = 12,
-      Ds = 27,
-      Ks = 40,
-      ls = 52,
-      Fs = 59,
-      vs = 63,
-      Us = 83,
-      Hs = 84,
-      as = 89,
-      Bs = 91,
-      Os = 93,
-      As = 94,
-      Ms = 95,
-      ys = 97,
-      es = 101,
-      ns = 102,
-      Ns = 73,
-      cs = 16,
-      Gs = 86,
-      Cs = 60,
-      ks = 17,
-      hs = 56,
-      Zs = 100,
-      Ls = 81;
+    const rx = 2,
+      Kx = 12,
+      hx = 27,
+      cx = 40,
+      Jx = 52,
+      tx = 59,
+      Sx = 63,
+      Dx = 83,
+      ox = 84,
+      ix = 89,
+      Xx = 91,
+      Ix = 93,
+      jx = 94,
+      Nx = 95,
+      Ax = 97,
+      fx = 101,
+      Tx = 102,
+      ax = 73,
+      Px = 16,
+      zx = 86,
+      Wx = 60,
+      Yx = 17,
+      Fx = 56,
+      ux = 100,
+      dx = 81;
 
-    function ds(ss, Qs) {
-      switch (ss) {
-        case Ts:
-          return function(ss) {
+    function Gx(xx, Hx) {
+      switch (xx) {
+        case rx:
+          return function(xx) {
             return {
-              Is: Ps(ss),
-              qs: ss.float(),
-              Vs: ss.long()
+              mx: gx(xx),
+              Ex: xx.float(),
+              Rx: xx.long()
             }
-          }(Qs);
-        case ws:
-          return function(ss) {
+          }(Hx);
+        case Kx:
+          return function(xx) {
             return {
-              iQ: ps(ss),
-              VQ: ps(ss)
+              EH: sx(xx),
+              RH: sx(xx)
             }
-          }(Qs);
-        case Ds:
-          return function(ss) {
+          }(Hx);
+        case hx:
+          return function(xx) {
             return {
-              fK: ss.bool(),
-              TK: ps(ss)
+              yh: xx.bool(),
+              xc: sx(xx)
             }
-          }(Qs);
-        case Ks:
-          return Qs.str();
-        case ls:
-          return function(ss) {
+          }(Hx);
+        case cx:
+          return Hx.str();
+        case Jx:
+          return function(xx) {
             return {
-              id: ss.long(),
-              zf: FQ(ss)
+              id: xx.long(),
+              EO: cH(xx)
             }
-          }(Qs);
-        case Fs:
-          return function(ss) {
+          }(Hx);
+        case tx:
+          return function(xx) {
             return {
-              Mw: ps(ss),
-              yw: UQ(ss)
+              iK: sx(xx),
+              XK: tH(xx)
             }
-          }(Qs);
-        case vs:
-          return Qs.str();
-        case Us:
-        case Hs:
-          return Qs.long();
-        case as:
-          return function(ss) {
+          }(Hx);
+        case Sx:
+          return Hx.str();
+        case Dx:
+        case ox:
+          return Hx.long();
+        case ix:
+          return function(xx) {
             return {
-              WD: ss.long(),
-              XD: ss.bool(),
-              RD: ss.float()
+              Lh: xx.long(),
+              Vh: xx.bool(),
+              wh: xx.float()
             }
-          }(Qs);
-        case Bs:
-          return Qs.long();
-        case Os:
-          return function(ss) {
+          }(Hx);
+        case Xx:
+          return Hx.long();
+        case Ix:
+          return function(xx) {
             return {
-              bD: ss.bool(),
-              Uw: BQ(ss)
+              qh: xx.bool(),
+              cK: oH(xx)
             }
-          }(Qs);
-        case As:
-          return function(ss) {
+          }(Hx);
+        case jx:
+          return function(xx) {
             return {
-              id: ss.str(),
-              position: aQ(ss),
-              xQ: OQ(ss),
-              style: Es(ss),
-              mQ: ss.bool()
+              id: xx.str(),
+              position: DH(xx),
+              lH: iH(xx),
+              style: Rx(xx),
+              pH: xx.bool()
             }
-          }(Qs);
-        case Ms:
-          return function(ss) {
+          }(Hx);
+        case Nx:
+          return function(xx) {
             return {
-              id: ps(ss)
+              id: sx(xx)
             }
-          }(Qs);
-        case ys:
-          return function(ss) {
+          }(Hx);
+        case Ax:
+          return function(xx) {
             return {
-              DQ: ss.long(),
-              KQ: ss.str(),
-              lQ: KQ(ss),
-              FQ: KQ(ss),
-              vQ: ps(ss),
-              UQ: ps(ss),
-              aQ: ps(ss),
-              BQ: ps(ss),
-              OQ: ps(ss),
-              AQ: KQ(ss),
-              MQ: KQ(ss),
-              yQ: ps(ss),
-              eQ: ps(ss),
-              nQ: ps(ss)
+              KH: xx.long(),
+              hH: xx.str(),
+              cH: KH(xx),
+              JH: KH(xx),
+              tH: sx(xx),
+              SH: sx(xx),
+              DH: sx(xx),
+              oH: sx(xx),
+              iH: sx(xx),
+              XH: KH(xx),
+              IH: KH(xx),
+              jH: sx(xx),
+              NH: sx(xx),
+              AH: sx(xx)
             }
-          }(Qs);
-        case es:
-          return Qs.str();
-        case ns:
-          return Qs.long();
-        case Ns:
-          return function(ss) {
+          }(Hx);
+        case fx:
+          return Hx.str();
+        case Tx:
+          return Hx.long();
+        case ax:
+          return function(xx) {
             return {
-              GT: ss.long(),
-              jT: ss.str(),
-              CT: ss.float()
+              ar: xx.long(),
+              Pr: xx.str(),
+              zr: xx.float()
             }
-          }(Qs);
-        case cs:
-          return function(ss) {
+          }(Hx);
+        case Px:
+          return function(xx) {
             return {
-              ys: ss.bool(),
-              es: ps(ss),
-              Ns: ss.str(),
-              cs: MQ(ss),
-              Gs: MQ(ss),
-              Cs: ss.bool(),
-              ks: ss.long(),
-              hs: yQ(ss)
+              Ax: xx.bool(),
+              Tx: sx(xx),
+              Px: xx.str(),
+              zx: IH(xx),
+              Wx: IH(xx),
+              Yx: xx.bool(),
+              Fx: xx.long(),
+              ux: jH(xx)
             }
-          }(Qs);
-        case Gs:
-          return function(ss) {
+          }(Hx);
+        case zx:
+          return function(xx) {
             return {
-              YQ: ps(ss)
+              VH: sx(xx)
             }
-          }(Qs);
-        case Cs:
-          return function(ss) {
+          }(Hx);
+        case Wx:
+          return function(xx) {
             return {
-              ss: ss.str(),
-              Qs: ss.str(),
-              Ts: eQ(ss),
-              ws: ss.str(),
-              Ds: sQ(ss),
-              Ks: ss.float()
+              xx: xx.str(),
+              Hx: xx.str(),
+              Ox: NH(xx),
+              Kx: xx.str(),
+              hx: yx(xx),
+              Jx: xx.float()
             }
-          }(Qs);
-        case ks:
-          return function(ss) {
+          }(Hx);
+        case Yx:
+          return function(xx) {
             return {
-              ss: ss.str(),
-              Qs: ss.str(),
-              Ts: eQ(ss)
+              xx: xx.str(),
+              Hx: xx.str(),
+              Ox: NH(xx)
             }
-          }(Qs);
-        case hs:
-          return function(ss) {
-            return ss.wH(nQ)
-          }(Qs);
-        case Zs:
-          return function(ss) {
+          }(Hx);
+        case Fx:
+          return function(xx) {
+            return xx.uo(AH)
+          }(Hx);
+        case ux:
+          return function(xx) {
             return {
-              RT: cQ(ss),
-              fw: gs(ss)
+              Br: TH(xx),
+              yr: Lx(xx)
             }
-          }(Qs);
-        case Ls:
-          return function(ss) {
+          }(Hx);
+        case dx:
+          return function(xx) {
             return {
-              WQ: ss.bool(),
-              RQ: ps(ss),
-              oQ: jQ(ss),
-              sf: mQ(ss)
+              ZH: xx.bool(),
+              gH: sx(xx),
+              CH: PH(xx),
+              yH: eH(xx)
             }
-          }(Qs);
+          }(Hx);
         default:
-          throw new Error(`no reader for to-client message ${ss}`)
+          throw new Error(`no reader for to-client message ${xx}`)
       }
     }
 
-    function ts(ss) {
+    function bx(xx) {
       return {
-        entityName: ss.str()
+        entityName: xx.str()
       }
     }
 
-    function rs(ss) {
-      const Qs = ss.index(4);
-      return 0 === Qs ? ss.str() : 1 === Qs ? ss.long() : 2 === Qs ? ss.bool() : ts(ss)
+    function Mx(xx) {
+      const Hx = xx.index(4);
+      return 0 === Hx ? xx.str() : 1 === Hx ? xx.long() : 2 === Hx ? xx.bool() : bx(xx)
     }
 
-    function us(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
-        return ss.map(rs)
-      }(ss)
+    function Qx(xx) {
+      return 0 === xx.index(2) ? null : function(xx) {
+        return xx.map(Mx)
+      }(xx)
     }
 
-    function Is(ss) {
+    function mx(xx) {
       return {
-        translationKey: ss.str(),
-        params: us(ss)
+        translationKey: xx.str(),
+        params: Qx(xx)
       }
     }
 
-    function ps(ss) {
-      return 0 === ss.index(2) ? null : ss.str()
+    function sx(xx) {
+      return 0 === xx.index(2) ? null : xx.str()
     }
 
-    function xs(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
+    function nx(xx) {
+      return 0 === xx.index(2) ? null : function(xx) {
         return {
-          color: ps(ss),
-          colour: ps(ss),
-          fontSize: ps(ss)
+          color: sx(xx),
+          colour: sx(xx),
+          fontSize: sx(xx)
         }
-      }(ss)
+      }(xx)
     }
 
-    function qs(ss) {
+    function lx(xx) {
       return {
-        icon: ss.str(),
-        style: xs(ss)
+        icon: xx.str(),
+        style: nx(xx)
       }
     }
 
-    function ms(ss) {
-      const Qs = ss.index(3);
-      return 0 === Qs ? {
-        string: ss.str()
-      } : 1 === Qs ? {
-        styledEntityName: ts(ss)
+    function ex(xx) {
+      const Hx = xx.index(3);
+      return 0 === Hx ? {
+        string: xx.str()
+      } : 1 === Hx ? {
+        styledEntityName: bx(xx)
       } : {
-        styledTranslatedText: Is(ss)
+        styledTranslatedText: mx(xx)
       }
     }
 
-    function is(ss) {
-      const Qs = ss.index(3);
-      return 0 === Qs ? null : 1 === Qs ? ss.str() : ss.long()
+    function px(xx) {
+      const Hx = xx.index(3);
+      return 0 === Hx ? null : 1 === Hx ? xx.str() : xx.long()
     }
 
-    function Vs(ss) {
-      return 0 === ss.index(2) ? null : ss.float()
+    function Ex(xx) {
+      return 0 === xx.index(2) ? null : xx.float()
     }
 
-    function Es(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
+    function Rx(xx) {
+      return 0 === xx.index(2) ? null : function(xx) {
         return {
-          color: ps(ss),
-          colour: ps(ss),
-          fontWeight: is(ss),
-          fontStyle: ps(ss),
-          fontSize: ps(ss),
-          opacity: Vs(ss)
+          color: sx(xx),
+          colour: sx(xx),
+          fontWeight: px(xx),
+          fontStyle: sx(xx),
+          fontSize: sx(xx),
+          opacity: Ex(xx)
         }
-      }(ss)
+      }(xx)
     }
 
-    function zs(ss) {
+    function Ux(xx) {
       return {
-        str: ms(ss),
-        style: Es(ss),
-        clickableUrl: ps(ss)
+        str: ex(xx),
+        style: Rx(xx),
+        clickableUrl: sx(xx)
       }
     }
 
-    function Ys(ss) {
-      return ss.str()
+    function qx(xx) {
+      return xx.str()
     }
 
-    function gs(ss) {
-      return ss.wH(Ys)
+    function Lx(xx) {
+      return xx.uo(qx)
     }
 
-    function bs(ss) {
-      return 0 === ss.index(2) ? null : gs(ss)
+    function Vx(xx) {
+      return 0 === xx.index(2) ? null : Lx(xx)
     }
 
-    function Ws(ss) {
+    function wx(xx) {
       return {
-        type: ss.str(),
-        progress: ss.float(),
-        width: ps(ss),
-        height: ps(ss),
-        colours: bs(ss),
-        backgroundColour: ps(ss)
+        type: xx.str(),
+        progress: xx.float(),
+        width: sx(xx),
+        height: sx(xx),
+        colours: Vx(xx),
+        backgroundColour: sx(xx)
       }
     }
 
-    function Xs(ss) {
+    function Bx(xx) {
       return {
-        type: ss.str(),
-        action: ss.str(),
-        style: Es(ss)
+        type: xx.str(),
+        action: xx.str(),
+        style: Rx(xx)
       }
     }
 
-    function Rs(ss) {
-      const Qs = ss.index(7);
-      return 0 === Qs ? {
-        string: ss.str()
-      } : 1 === Qs ? {
-        entityName: ts(ss)
-      } : 2 === Qs ? {
-        translatedText: Is(ss)
-      } : 3 === Qs ? {
-        styledIcon: qs(ss)
-      } : 4 === Qs ? {
-        ps: zs(ss)
-      } : 5 === Qs ? {
-        styledProgressBar: Ws(ss)
+    function Zx(xx) {
+      const Hx = xx.index(7);
+      return 0 === Hx ? {
+        string: xx.str()
+      } : 1 === Hx ? {
+        entityName: bx(xx)
+      } : 2 === Hx ? {
+        translatedText: mx(xx)
+      } : 3 === Hx ? {
+        styledIcon: lx(xx)
+      } : 4 === Hx ? {
+        nx: Ux(xx)
+      } : 5 === Hx ? {
+        styledProgressBar: wx(xx)
       } : {
-        styledKeyBinding: Xs(ss)
+        styledKeyBinding: Bx(xx)
       }
     }
 
-    function Ps(ss) {
-      return ss.wH(Rs)
+    function gx(xx) {
+      return xx.uo(Zx)
     }
-    const os = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
+    const Cx = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
 
-    function Ss(ss) {
-      return os[ss.index(5)]
-    }
-
-    function sQ(ss) {
-      return 0 === ss.index(2) ? null : ss.double()
+    function kx(xx) {
+      return Cx[xx.index(5)]
     }
 
-    function QQ(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
+    function yx(xx) {
+      return 0 === xx.index(2) ? null : xx.double()
+    }
+
+    function vx(xx) {
+      return 0 === xx.index(2) ? null : function(xx) {
         return {
-          Wf: sQ(ss),
-          Xf: ss.double(),
-          Rf: ss.double(),
-          Pf: ss.bool(),
-          description: Ps(ss),
-          Sf: ss.str(),
-          scale: sQ(ss),
-          rotation: sQ(ss)
+          LO: yx(xx),
+          VO: xx.double(),
+          wO: xx.double(),
+          BO: xx.bool(),
+          description: gx(xx),
+          ZO: xx.str(),
+          scale: yx(xx),
+          rotation: yx(xx)
         }
-      }(ss)
+      }(xx)
     }
 
-    function fQ(ss) {
-      return 0 === ss.index(2) ? null : ss.bool()
+    function xH(xx) {
+      return 0 === xx.index(2) ? null : xx.bool()
     }
 
-    function TQ(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
+    function HH(xx) {
+      return 0 === xx.index(2) ? null : function(xx) {
         return {
-          QT: ss.double(),
-          icon: ss.str(),
-          label: Ps(ss),
-          fT: ss.bool(),
-          scale: sQ(ss),
-          rotation: sQ(ss),
-          TT: fQ(ss)
+          CO: xx.double(),
+          icon: xx.str(),
+          label: gx(xx),
+          kO: xx.bool(),
+          scale: yx(xx),
+          rotation: yx(xx),
+          yO: xH(xx)
         }
-      }(ss)
+      }(xx)
     }
 
-    function wQ(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
+    function OH(xx) {
+      return 0 === xx.index(2) ? null : function(xx) {
         return {
-          Wf: sQ(ss),
-          DT: ss.double(),
-          KT: ss.double(),
-          lT: ss.double(),
-          gravity: ss.double(),
-          FT: ss.double(),
-          vT: ss.double(),
-          UT: ss.double(),
-          Pf: ss.bool(),
-          description: Ps(ss),
-          icon: ps(ss)
+          LO: yx(xx),
+          Hr: xx.double(),
+          rr: xx.double(),
+          Kr: xx.double(),
+          gravity: xx.double(),
+          hr: xx.double(),
+          cr: xx.double(),
+          Jr: xx.double(),
+          BO: xx.bool(),
+          description: gx(xx),
+          icon: sx(xx)
         }
-      }(ss)
+      }(xx)
     }
 
-    function DQ(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
+    function rH(xx) {
+      return 0 === xx.index(2) ? null : function(xx) {
         return {
-          speed: ss.double(),
-          aT: ss.double(),
-          label: Ps(ss),
-          icon: ps(ss),
-          scale: sQ(ss),
-          rotation: sQ(ss)
+          speed: xx.double(),
+          Sr: xx.double(),
+          label: gx(xx),
+          icon: sx(xx),
+          scale: yx(xx),
+          rotation: yx(xx)
         }
-      }(ss)
+      }(xx)
     }
 
-    function KQ(ss) {
-      return 0 === ss.index(2) ? null : ss.long()
+    function KH(xx) {
+      return 0 === xx.index(2) ? null : xx.long()
     }
 
-    function lQ(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
+    function hH(xx) {
+      return 0 === xx.index(2) ? null : function(xx) {
         return {
-          AT: ss.long(),
-          MT: ss.double(),
-          yT: ss.double(),
-          eT: KQ(ss),
-          label: Ps(ss),
-          icon: ps(ss)
+          ir: xx.long(),
+          Xr: xx.double(),
+          Ir: xx.double(),
+          jr: KH(xx),
+          label: gx(xx),
+          icon: sx(xx)
         }
-      }(ss)
+      }(xx)
     }
 
-    function FQ(ss) {
+    function cH(xx) {
       return {
-        type: Ss(ss),
-        progressBar: QQ(ss),
-        timedClick: TQ(ss),
-        gravityBar: wQ(ss),
-        precisionBar: DQ(ss),
-        rhythmClick: lQ(ss)
+        type: kx(xx),
+        progressBar: vx(xx),
+        timedClick: HH(xx),
+        gravityBar: OH(xx),
+        precisionBar: rH(xx),
+        rhythmClick: hH(xx)
       }
     }
-    const vQ = ["playerGone", "rateLimited"];
+    const JH = ["playerGone", "rateLimited"];
 
-    function UQ(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
-        return vQ[ss.index(2)]
-      }(ss)
+    function tH(xx) {
+      return 0 === xx.index(2) ? null : function(xx) {
+        return JH[xx.index(2)]
+      }(xx)
     }
 
-    function HQ(ss) {
-      return ss.float()
+    function SH(xx) {
+      return xx.float()
     }
 
-    function aQ(ss) {
-      return ss.wH(HQ)
+    function DH(xx) {
+      return xx.uo(SH)
     }
 
-    function BQ(ss) {
-      return 0 === ss.index(2) ? null : aQ(ss)
+    function oH(xx) {
+      return 0 === xx.index(2) ? null : DH(xx)
     }
 
-    function OQ(ss) {
-      return 0 === ss.index(2) ? null : Ps(ss)
+    function iH(xx) {
+      return 0 === xx.index(2) ? null : gx(xx)
     }
 
-    function AQ(ss) {
-      return ss.long()
+    function XH(xx) {
+      return xx.long()
     }
 
-    function MQ(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
-        return ss.wH(AQ)
-      }(ss)
+    function IH(xx) {
+      return 0 === xx.index(2) ? null : function(xx) {
+        return xx.uo(XH)
+      }(xx)
     }
 
-    function yQ(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
+    function jH(xx) {
+      return 0 === xx.index(2) ? null : function(xx) {
         return {
-          Fs: ss.str(),
-          Ms: ss.long()
+          Dx: xx.str(),
+          Nx: xx.long()
         }
-      }(ss)
+      }(xx)
     }
 
-    function eQ(ss) {
-      const Qs = ss.index(3);
-      return 0 === Qs ? null : 1 === Qs ? ss.str() : Is(ss)
+    function NH(xx) {
+      const Hx = xx.index(3);
+      return 0 === Hx ? null : 1 === Hx ? xx.str() : mx(xx)
     }
 
-    function nQ(ss) {
+    function AH(xx) {
       return {
-        uQ: ss.str(),
-        IQ: ss.str(),
-        pQ: ss.str()
+        mH: xx.str(),
+        sH: xx.str(),
+        nH: xx.str()
       }
     }
 
-    function NQ(ss) {
+    function fH(xx) {
       return {
-        PT: ss.str(),
-        oT: ps(ss),
-        ST: ps(ss),
-        Qw: gs(ss)
+        Zr: xx.str(),
+        gr: sx(xx),
+        Cr: sx(xx),
+        kr: Lx(xx)
       }
     }
 
-    function cQ(ss) {
-      return ss.wH(NQ)
+    function TH(xx) {
+      return xx.uo(fH)
     }
 
-    function GQ(ss) {
+    function aH(xx) {
       return {
-        SQ: ss.str(),
-        x: ss.long(),
-        y: ss.long(),
-        z: ss.long()
+        kH: xx.str(),
+        x: xx.long(),
+        y: xx.long(),
+        z: xx.long()
       }
     }
 
-    function jQ(ss) {
-      return ss.wH(GQ)
+    function PH(xx) {
+      return xx.uo(aH)
     }
 
-    function CQ(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
+    function zH(xx) {
+      return 0 === xx.index(2) ? null : function(xx) {
         return {
-          Nf: ss.float(),
-          Gf: ss.long(),
-          jf: ss.long()
+          aO: xx.float(),
+          PO: xx.long(),
+          zO: xx.long()
         }
-      }(ss)
+      }(xx)
     }
 
-    function kQ(ss) {
+    function WH(xx) {
       return {
-        blockName: ss.str(),
-        af: ss.bool(),
-        Bf: ss.bool(),
-        Of: ss.bool(),
-        Af: ss.float(),
-        Mf: ss.float(),
-        yf: ss.long(),
-        ef: CQ(ss)
+        blockName: xx.str(),
+        DO: xx.bool(),
+        oO: xx.bool(),
+        iO: xx.bool(),
+        XO: xx.float(),
+        IO: xx.float(),
+        jO: xx.long(),
+        AO: zH(xx)
       }
     }
 
-    function hQ(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
-        return ss.wH(kQ)
-      }(ss)
+    function YH(xx) {
+      return 0 === xx.index(2) ? null : function(xx) {
+        return xx.uo(WH)
+      }(xx)
     }
 
-    function ZQ(ss) {
+    function FH(xx) {
       return {
-        vf: ss.str(),
-        Uf: hQ(ss)
+        JO: xx.str(),
+        tO: YH(xx)
       }
     }
 
-    function LQ(ss) {
+    function uH(xx) {
       return {
-        blockName: ss.str(),
-        frequency: ss.float()
+        blockName: xx.str(),
+        frequency: xx.float()
       }
     }
 
-    function dQ(ss) {
-      return ss.wH(LQ)
+    function dH(xx) {
+      return xx.uo(uH)
     }
 
-    function tQ(ss) {
+    function GH(xx) {
       return {
-        hf: ss.str(),
-        Zf: ss.str(),
-        frequency: ss.float(),
-        Lf: dQ(ss)
+        FO: xx.str(),
+        uO: xx.str(),
+        frequency: xx.float(),
+        dO: dH(xx)
       }
     }
 
-    function JQ(ss) {
-      return ss.wH(tQ)
+    function bH(xx) {
+      return xx.uo(GH)
     }
 
-    function rQ(ss) {
+    function MH(xx) {
       return {
-        blockName: ss.str(),
-        radius: ss.long(),
-        rf: ss.long(),
-        Tf: ss.long(),
-        wf: ss.long(),
-        uf: ss.float()
+        blockName: xx.str(),
+        radius: xx.long(),
+        QO: xx.long(),
+        HO: xx.long(),
+        OO: xx.long(),
+        mO: xx.float()
       }
     }
 
-    function uQ(ss) {
-      return ss.wH(rQ)
+    function QH(xx) {
+      return xx.uo(MH)
     }
 
-    function IQ(ss) {
+    function mH(xx) {
       return {
-        Tf: ss.long(),
-        wf: ss.long(),
-        Df: ss.long(),
-        Kf: ss.bool(),
-        lf: ZQ(ss),
-        Cf: JQ(ss),
-        tf: uQ(ss)
+        HO: xx.long(),
+        OO: xx.long(),
+        rO: xx.long(),
+        KO: xx.bool(),
+        hO: FH(xx),
+        WO: bH(xx),
+        bO: QH(xx)
       }
     }
 
-    function pQ(ss) {
-      return ss.wH(IQ)
+    function sH(xx) {
+      return xx.uo(mH)
     }
 
-    function xQ(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
+    function nH(xx) {
+      return 0 === xx.index(2) ? null : function(xx) {
         return {
-          name: ss.str(),
-          Vf: ps(ss)
+          name: xx.str(),
+          eO: sx(xx)
         }
-      }(ss)
+      }(xx)
     }
 
-    function qQ(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
+    function lH(xx) {
+      return 0 === xx.index(2) ? null : function(xx) {
         return {
-          terrain: xQ(ss),
-          Ef: uQ(ss)
+          terrain: nH(xx),
+          pO: QH(xx)
         }
-      }(ss)
+      }(xx)
     }
 
-    function mQ(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
+    function eH(xx) {
+      return 0 === xx.index(2) ? null : function(xx) {
         return {
-          layers: pQ(ss),
-          pf: qQ(ss)
+          layers: sH(xx),
+          sO: lH(xx)
         }
-      }(ss)
+      }(xx)
     }
   },
-  42981: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      A: () => Cs,
-      D: () => ts,
-      H: () => Ns,
-      I: () => cs,
-      K: () => Ms,
-      N: () => Zs,
-      P: () => us,
-      T: () => Os,
-      W: () => ps,
-      Y: () => es,
-      Z: () => ys,
-      ab: () => ns,
-      c: () => ws,
-      eb: () => Gs,
-      g: () => Is,
-      k: () => rs,
-      l: () => Bs,
-      o: () => As,
-      p: () => ds,
-      t: () => ks,
-      x: () => Ls,
-      y: () => hs
+  43330: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      D: () => Nx,
+      F: () => ux,
+      H: () => Qx,
+      I: () => Ix,
+      J: () => sx,
+      M: () => fx,
+      N: () => Ax,
+      O: () => Tx,
+      S: () => zx,
+      c: () => Kx,
+      g: () => mx,
+      i: () => Mx,
+      k: () => Xx,
+      l: () => jx,
+      p: () => Gx,
+      q: () => Yx,
+      r: () => dx,
+      s: () => Fx,
+      v: () => Wx,
+      x: () => bx,
+      y: () => ax,
+      z: () => Px
     });
-    var Ts = fs(3025);
-    const ws = {
+    var rx = Ox(3200);
+    const Kx = {
       Chat: 49,
       UiRequestResponded: 91,
       CodeCollab: 89,
@@ -1211,160 +1211,160 @@ export const modules = {
       LobbyManage: 96
     };
 
-    function Ds(ss, Qs) {
-      return !ArrayBuffer.isView(ss) || ss instanceof DataView ? Array.isArray(ss) ? ss.map((ss => Qs(ss))) : ss : Array.from(ss, (ss => Qs(ss)))
+    function hx(xx, Hx) {
+      return !ArrayBuffer.isView(xx) || xx instanceof DataView ? Array.isArray(xx) ? xx.map((xx => Hx(xx))) : xx : Array.from(xx, (xx => Hx(xx)))
     }
 
-    function Ks(ss) {
-      if ("string" !== typeof ss) return ss;
-      for (let Qs = 0; Qs < ss.length; Qs++) {
-        const fs = ss.charCodeAt(Qs);
-        if (fs >= 55296 && fs <= 57343) return Fs.decode(ls.encode(ss))
+    function cx(xx) {
+      if ("string" !== typeof xx) return xx;
+      for (let Hx = 0; Hx < xx.length; Hx++) {
+        const Ox = xx.charCodeAt(Hx);
+        if (Ox >= 55296 && Ox <= 57343) return tx.decode(Jx.encode(xx))
       }
-      return ss
+      return xx
     }
-    const ls = new TextEncoder,
-      Fs = new TextDecoder;
+    const Jx = new TextEncoder,
+      tx = new TextDecoder;
 
-    function vs(ss) {
-      return ss
+    function Sx(xx) {
+      return xx
     }
-    let Us;
+    let Dx;
 
-    function Hs(ss) {
-      return null === ss || "object" !== typeof ss ? ss : [Ks(ss.policy), Ks(ss.eK)]
-    }
-
-    function as(ss) {
-      return null === ss || "object" !== typeof ss ? ss : [Ds(ss.cs, vs), Ds(ss.EK, vs)]
+    function ox(xx) {
+      return null === xx || "object" !== typeof xx ? xx : [cx(xx.policy), cx(xx.Nc)]
     }
 
-    function Bs(ss) {
-      return null === (Qs = ss) || "object" !== typeof Qs ? Qs : [Ks(Qs.iK), Ks(Qs.VK)];
-      var Qs
+    function ix(xx) {
+      return null === xx || "object" !== typeof xx ? xx : [hx(xx.zx, Sx), hx(xx.Lc, Sx)]
     }
 
-    function Os(ss) {
-      return null === (Qs = ss) || "object" !== typeof Qs ? Qs : [Qs.id, Qs.vF];
-      var Qs
+    function Xx(xx) {
+      return null === (Hx = xx) || "object" !== typeof Hx ? Hx : [cx(Hx.Uc), cx(Hx.qc)];
+      var Hx
     }
 
-    function As(ss) {
-      return null === (Qs = ss) || "object" !== typeof Qs ? Qs : [Qs.DQ, Ks(Qs.KQ), Qs.lQ, Ks(Qs.UQ), Qs.AQ, Qs.MQ, Qs.Jl, Ks(Qs.rl), Ks(Qs.ul)];
-      var Qs
+    function Ix(xx) {
+      return null === (Hx = xx) || "object" !== typeof Hx ? Hx : [Hx.id, Hx.St];
+      var Hx
     }
 
-    function Ms(ss) {
-      return null === (Qs = ss) || "object" !== typeof Qs ? Qs : [Ds(Qs.kl, vs), Qs.hl];
-      var Qs
+    function jx(xx) {
+      return null === (Hx = xx) || "object" !== typeof Hx ? Hx : [Hx.KH, cx(Hx.hH), Hx.cH, cx(Hx.SH), Hx.XH, Hx.IH, Hx.QJ, cx(Hx.mJ), cx(Hx.sJ)];
+      var Hx
     }
 
-    function ys(ss) {
-      return null === (Qs = ss) || "object" !== typeof Qs ? Qs : [Ds(Qs.jK, (ss => Ks(ss))), Ks(Qs.CK), Qs.kK];
-      var Qs
+    function Nx(xx) {
+      return null === (Hx = xx) || "object" !== typeof Hx ? Hx : [hx(Hx.FJ, Sx), Hx.uJ];
+      var Hx
     }
 
-    function es(ss) {
-      return null === (Qs = ss) || "object" !== typeof Qs ? Qs : [Ds(Qs.Al, vs), Ks(Qs.Ml), Ks(Qs.yl), Qs.el];
-      var Qs
+    function Ax(xx) {
+      return null === (Hx = xx) || "object" !== typeof Hx ? Hx : [hx(Hx.zc, (xx => cx(xx))), cx(Hx.Wc), Hx.Yc];
+      var Hx
     }
 
-    function ns(ss) {
-      return null === (Qs = ss) || "object" !== typeof Qs ? Qs : [Ks(Qs.IQ), Ks(Qs.pQ)];
-      var Qs
+    function fx(xx) {
+      return null === (Hx = xx) || "object" !== typeof Hx ? Hx : [hx(Hx.jJ, Sx), cx(Hx.NJ), cx(Hx.AJ), Hx.fJ];
+      var Hx
     }
 
-    function Ns(ss) {
-      return null === (Qs = ss) || "object" !== typeof Qs ? Qs : [Ks(Qs.MK)];
-      var Qs
+    function Tx(xx) {
+      return null === (Hx = xx) || "object" !== typeof Hx ? Hx : [cx(Hx.sH), cx(Hx.nH)];
+      var Hx
     }
 
-    function cs(ss) {
-      return Ks(ss)
+    function ax(xx) {
+      return null === (Hx = xx) || "object" !== typeof Hx ? Hx : [cx(Hx.Ic)];
+      var Hx
     }
 
-    function Gs(ss) {
-      return null === (Qs = ss) || "object" !== typeof Qs ? Qs : [Ks(Qs.ZF), Ks(Qs.LF), Ks(Qs.policy), Ks(Qs.eK), Ds(Qs.dF, (ss => Ks(ss)))];
-      var Qs
+    function Px(xx) {
+      return cx(xx)
     }
 
-    function Cs(ss) {
-      return Hs(ss)
+    function zx(xx) {
+      return null === (Hx = xx) || "object" !== typeof Hx ? Hx : [cx(Hx.Mt), cx(Hx.Qt), cx(Hx.policy), cx(Hx.Nc), hx(Hx.st, (xx => cx(xx)))];
+      var Hx
     }
 
-    function ks(ss) {
-      return Hs(ss)
+    function Wx(xx) {
+      return ox(xx)
     }
 
-    function hs(ss) {
-      return null === (Qs = ss) || "object" !== typeof Qs ? Qs : [Ks(Qs.Zl)];
-      var Qs
+    function Yx(xx) {
+      return ox(xx)
     }
 
-    function Zs(ss) {
-      return ss
+    function Fx(xx) {
+      return null === (Hx = xx) || "object" !== typeof Hx ? Hx : [cx(Hx.dJ)];
+      var Hx
     }
 
-    function Ls(ss) {
-      return null === (Qs = ss) || "object" !== typeof Qs ? Qs : [Ks(Qs.bK), Ks(Qs.WK)];
-      var Qs
+    function ux(xx) {
+      return xx
     }
 
-    function ds(ss) {
-      return Ks(ss)
+    function dx(xx) {
+      return null === (Hx = xx) || "object" !== typeof Hx ? Hx : [cx(Hx.Zc), cx(Hx.gc)];
+      var Hx
     }
 
-    function ts(ss) {
-      return as(ss)
+    function Gx(xx) {
+      return cx(xx)
     }
 
-    function rs(ss) {
-      return as(ss)
+    function bx(xx) {
+      return ix(xx)
     }
 
-    function us(ss) {
-      return null === (Qs = ss) || "object" !== typeof Qs ? Qs : [Ks(Qs.Xl)];
-      var Qs
+    function Mx(xx) {
+      return ix(xx)
     }
 
-    function Is(ss) {
-      return (Us ??= (0, Ts.f)().map((ss => ss.name)), Us).map((Qs => {
-        return "string" === typeof(fs = ss[Qs]) ? Ks(fs) : Ds(fs, vs);
-        var fs
+    function Qx(xx) {
+      return null === (Hx = xx) || "object" !== typeof Hx ? Hx : [cx(Hx.gJ)];
+      var Hx
+    }
+
+    function mx(xx) {
+      return (Dx ??= (0, rx.d)().map((xx => xx.name)), Dx).map((Hx => {
+        return "string" === typeof(Ox = xx[Hx]) ? cx(Ox) : hx(Ox, Sx);
+        var Ox
       }))
     }
 
-    function ps(ss) {
-      return null === (Qs = ss) || "object" !== typeof Qs ? Qs : [Qs.GF, Qs.jF, Qs.CF];
-      var Qs
+    function sx(xx) {
+      return null === (Hx = xx) || "object" !== typeof Hx ? Hx : [Hx.Ft, Hx.ut, Hx.dt];
+      var Hx
     }
   },
-  10767: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => ws,
-      g: () => Ds
+  10872: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => Kx,
+      g: () => hx
     });
-    var Ts = fs(10712);
-    const ws = "Air",
-      Ds = Object.freeze(new Ts.h(ws, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var rx = Ox(10824);
+    const Kx = "Air",
+      hx = Object.freeze(new rx.f(Kx, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   },
-  41314: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => Ds,
-      h: () => ls
+  41632: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => hx,
+      f: () => Jx
     });
-    var Ts = fs(351),
-      ws = fs(5505);
-    const Ds = new Set(ws.m),
-      Ks = new Map;
+    var rx = Ox(409),
+      Kx = Ox(5555);
+    const hx = new Set(Kx.k),
+      cx = new Map;
 
-    function ls(ss, Qs) {
-      let fs = Ks.get(Qs);
-      void 0 === fs && (fs = new Map, Ks.set(Qs, fs));
-      let ws = fs.get(ss);
-      return void 0 === ws && (ws = `${ss}${(0,Ts.A)(Qs)}`, fs.set(ss, ws)), ws
+    function Jx(xx, Hx) {
+      let Ox = cx.get(Hx);
+      void 0 === Ox && (Ox = new Map, cx.set(Hx, Ox));
+      let Kx = Ox.get(xx);
+      return void 0 === Kx && (Kx = `${xx}${(0,rx.z)(Hx)}`, Ox.set(xx, Kx)), Kx
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

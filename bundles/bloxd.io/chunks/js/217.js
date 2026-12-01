@@ -1,46 +1,46 @@
 export const id = 217;
 export const ids = [217];
 export const modules = {
-  40736: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => Ds,
-      g: () => ws
+  41046: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => hx,
+      g: () => Kx
     });
-    const Ts = new Map;
+    const rx = new Map;
 
-    function ws(ss, Qs) {
-      Ts.set(ss, Qs)
+    function Kx(xx, Hx) {
+      rx.set(xx, Hx)
     }
 
-    function Ds(ss) {
-      return ss ? Ts.get(ss) : void 0
+    function hx(xx) {
+      return xx ? rx.get(xx) : void 0
     }
   },
-  41764: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => ws
+  42110: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => Kx
     });
-    var Ts = fs(40236);
+    var rx = Ox(40550);
 
-    function ws(ss, Qs, fs) {
-      var ws, Ds, Ks, ls, Fs, vs, Us;
-      const Hs = (0, Ts.e)(ss, Qs, fs[0], fs[1], fs[2]),
-        as = Hs ? null !== (ws = Hs.textCell) && void 0 !== ws ? ws : Hs.rect.anchor : fs,
-        Bs = Qs(as[0], as[1], as[2]);
+    function Kx(xx, Hx, Ox) {
+      var Kx, hx, cx, Jx, tx, Sx, Dx;
+      const ox = (0, rx.c)(xx, Hx, Ox[0], Ox[1], Ox[2]),
+        ix = ox ? null !== (Kx = ox.textCell) && void 0 !== Kx ? Kx : ox.rect.anchor : Ox,
+        Xx = Hx(ix[0], ix[1], ix[2]);
       return {
-        pos: [fs[0], fs[1], fs[2]],
-        noticeboardSpan: Hs && {
-          width: Hs.rect.width,
-          height: Hs.rect.height
+        pos: [Ox[0], Ox[1], Ox[2]],
+        noticeboardSpan: ox && {
+          width: ox.rect.width,
+          height: ox.rect.height
         },
-        text: null !== (Ds = null === Bs || void 0 === Bs || null === (Ks = Bs.persisted) || void 0 === Ks || null === (ls = Ks.shared) || void 0 === ls ? void 0 : ls.text) && void 0 !== Ds ? Ds : "",
-        textSize: null !== (Fs = null === Bs || void 0 === Bs || null === (vs = Bs.persisted) || void 0 === vs || null === (Us = vs.shared) || void 0 === Us ? void 0 : Us.textSize) && void 0 !== Fs ? Fs : null
+        text: null !== (hx = null === Xx || void 0 === Xx || null === (cx = Xx.persisted) || void 0 === cx || null === (Jx = cx.shared) || void 0 === Jx ? void 0 : Jx.text) && void 0 !== hx ? hx : "",
+        textSize: null !== (tx = null === Xx || void 0 === Xx || null === (Sx = Xx.persisted) || void 0 === Sx || null === (Dx = Sx.shared) || void 0 === Dx ? void 0 : Dx.textSize) && void 0 !== tx ? tx : null
       }
     }
   },
-  40526: (ss, Qs, fs) => {
-    function Ts(ss) {
-      switch (ss.kind) {
+  40861: (xx, Hx, Ox) => {
+    function rx(xx) {
+      switch (xx.kind) {
         case void 0:
         case "flatEmissive":
           return !1;
@@ -49,401 +49,401 @@ export const modules = {
           return !0
       }
     }
-    fs.d(Qs, {
-      c: () => ws,
-      d: () => Ds,
-      g: () => Ts
+    Ox.d(Hx, {
+      e: () => Kx,
+      f: () => hx,
+      i: () => rx
     });
-    const ws = 4,
-      Ds = 3
+    const Kx = 4,
+      hx = 3
   },
-  41239: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => ws,
-      d: () => Ds
+  41556: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => Kx,
+      h: () => hx
     });
-    var Ts = fs(351);
-    const ws = new Set(["bedwars", "bridgeBattle", "buildAFactory2", "classic", "clutch", "containmentBreach", "cooking", "defusal", "frontline", "goalRush", "greenville", "hideseek", "luckyBedwars", "murderMystery", "ninetyNineNights", "oneBlock", "plots", "pvpCiv", "secretSanta", "shooting", "skyIslands", "skyblock", "tsunami"]);
-    class Ds {
-      constructor(ss) {
-        this.importGame = ss, this.loads = new Map, this.loaded = new Map
+    var rx = Ox(409);
+    const Kx = new Set(["bedwars", "bridgeBattle", "buildAFactory2", "classic", "clutch", "containmentBreach", "cooking", "defusal", "frontline", "goalRush", "greenville", "hideseek", "luckyBedwars", "murderMystery", "ninetyNineNights", "oneBlock", "plots", "pvpCiv", "secretSanta", "shooting", "skyIslands", "skyblock", "tsunami"]);
+    class hx {
+      constructor(xx) {
+        this.importGame = xx, this.loads = new Map, this.loaded = new Map
       }
-      load(ss) {
-        const Qs = (0, Ts.kc)(ss);
-        if (!ws.has(Qs)) return Promise.resolve(void 0);
-        let fs = this.loads.get(Qs);
-        return fs || (fs = this.importGame(Qs).then((ss => {
-          const fs = ss.default;
-          if ("function" !== typeof fs) throw new Error(`${Qs}'s client code has no default-exported factory`);
-          return this.loaded.set(Qs, fs), fs
-        })).catch((ss => {
-          throw this.loads.delete(Qs), ss
-        })), this.loads.set(Qs, fs)), fs
+      load(xx) {
+        const Hx = (0, rx.Yb)(xx);
+        if (!Kx.has(Hx)) return Promise.resolve(void 0);
+        let Ox = this.loads.get(Hx);
+        return Ox || (Ox = this.importGame(Hx).then((xx => {
+          const Ox = xx.default;
+          if ("function" !== typeof Ox) throw new Error(`${Hx}'s client code has no default-exported factory`);
+          return this.loaded.set(Hx, Ox), Ox
+        })).catch((xx => {
+          throw this.loads.delete(Hx), xx
+        })), this.loads.set(Hx, Ox)), Ox
       }
-      loadedFactory(ss) {
-        const Qs = (0, Ts.kc)(ss);
-        if (!ws.has(Qs)) return;
-        const fs = this.loaded.get(Qs);
-        if (!fs) throw new Error(`${Qs}'s client code started before it loaded`);
-        return fs
+      loadedFactory(xx) {
+        const Hx = (0, rx.Yb)(xx);
+        if (!Kx.has(Hx)) return;
+        const Ox = this.loaded.get(Hx);
+        if (!Ox) throw new Error(`${Hx}'s client code started before it loaded`);
+        return Ox
       }
     }
   },
-  41237: (ss, Qs, fs) => {
-    function Ts(ss, Qs) {
+  41549: (xx, Hx, Ox) => {
+    function rx(xx, Hx) {
       return Object.values({
-        ...ss,
-        ...Qs
-      }).filter((ss => null !== ss))
+        ...xx,
+        ...Hx
+      }).filter((xx => null !== xx))
     }
-    fs.d(Qs, {
-      c: () => Ts
+    Ox.d(Hx, {
+      c: () => rx
     })
   },
-  41771: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => Ks
+  42116: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => cx
     });
-    var Ts = fs(10767),
-      ws = fs(35737),
-      Ds = fs(4740);
+    var rx = Ox(10872),
+      Kx = Ox(35985),
+      hx = Ox(4787);
 
-    function Ks(ss) {
-      if (ss === Ts.d) return 0;
-      const Qs = (0, Ds.e)(ss);
-      if (void 0 !== Qs && Qs <= ws.MAX_BLOCK_ID) return Qs;
-      const fs = (0, Ds.e)(ss.split("|")[0]);
-      if (void 0 !== fs && fs <= ws.MAX_BLOCK_ID && (0, ws.rootMetaDescOf)(fs) === ss) return fs;
-      throw new Error(`Invalid block name. You sent ${ss}. The only valid block names are 'Air' and those contained within the blockMetadata.ts file`)
+    function cx(xx) {
+      if (xx === rx.c) return 0;
+      const Hx = (0, hx.e)(xx);
+      if (void 0 !== Hx && Hx <= Kx.MAX_BLOCK_ID) return Hx;
+      const Ox = (0, hx.e)(xx.split("|")[0]);
+      if (void 0 !== Ox && Ox <= Kx.MAX_BLOCK_ID && (0, Kx.rootMetaDescOf)(Ox) === xx) return Ox;
+      throw new Error(`Invalid block name. You sent ${xx}. The only valid block names are 'Air' and those contained within the blockMetadata.ts file`)
     }
   },
-  41278: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => ws
+  41600: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => Kx
     });
-    var Ts = fs(20);
-    class ws {
-      constructor(ss) {
-        this.screen = ss, this.hidesHud = !1
+    var rx = Ox(17);
+    class Kx {
+      constructor(xx) {
+        this.screen = xx, this.hidesHud = !1
       }
-      show(ss, Qs) {
-        this.screen.setFade(ss.colour, ss.alpha), this.screen.setLetterbox(!0 === Qs.letterbox, ss.alpha < 1), this.setHudHidden(!0 === Qs.hideHud)
+      show(xx, Hx) {
+        this.screen.setFade(xx.colour, xx.alpha), this.screen.setLetterbox(!0 === Hx.letterbox, xx.alpha < 1), this.setHudHidden(!0 === Hx.hideHud)
       }
       clear() {
         this.screen.clear(), this.setHudHidden(!1)
       }
-      setHudHidden(ss) {
-        this.hidesHud !== ss && (this.hidesHud = ss, Ts.d.set({
-          isUiHiddenByCamera: ss
+      setHudHidden(xx) {
+        this.hidesHud !== xx && (this.hidesHud = xx, rx.b.set({
+          isUiHiddenByCamera: xx
         }))
       }
     }
   },
-  41273: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => Ds,
-      c: () => ws
+  41596: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => hx,
+      i: () => Kx
     });
-    var Ts = fs(38725);
+    var rx = Ox(39091);
 
-    function ws(ss) {
-      var Qs;
-      const fs = "default" === ss.mode ? "movement" : null !== (Qs = ss.playerFacing) && void 0 !== Qs ? Qs : "movement";
-      return "cursor" === fs ? {
-        facing: fs,
+    function Kx(xx) {
+      var Hx;
+      const Ox = "default" === xx.mode ? "movement" : null !== (Hx = xx.playerFacing) && void 0 !== Hx ? Hx : "movement";
+      return "cursor" === Ox ? {
+        facing: Ox,
         mouseTurns: null
       } : {
-        facing: fs,
-        mouseTurns: "default" !== ss.mode && void 0 !== ss.playerLook ? "look" : "view"
+        facing: Ox,
+        mouseTurns: "default" !== xx.mode && void 0 !== xx.playerLook ? "look" : "view"
       }
     }
 
-    function Ds(ss, Qs, fs, ws, Ds, Ks) {
-      return Ks.Qq = 0, Ks.wq = 0, Ks.pointedAt = void 0, void 0 !== ws ? Ds ? (Ks.pointedAt = ws, ss) : (0, Ts.z)(ws.heading) : Ds ? (Ks.Qq = Qs, Ks.wq = fs, ss) : (0, Ts.z)(ss + Qs)
+    function hx(xx, Hx, Ox, Kx, hx, cx) {
+      return cx.vU = 0, cx.hq = 0, cx.pointedAt = void 0, void 0 !== Kx ? hx ? (cx.pointedAt = Kx, xx) : (0, rx.z)(Kx.heading) : hx ? (cx.vU = Hx, cx.hq = Ox, xx) : (0, rx.z)(xx + Hx)
     }
   },
-  41260: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => Xs
+  41575: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => Bx
     });
-    var Ts = fs(41262),
-      ws = fs(38725),
-      Ds = fs(38957);
+    var rx = Ox(41579),
+      Kx = Ox(39091),
+      hx = Ox(39338);
 
-    function Ks(ss, Qs, fs, Ts) {
-      if (!(Ts > 0)) return Qs;
-      const ws = Qs > ss ? Math.min(Qs, ss + fs / Ts) : Math.max(Qs, ss - fs / Ts);
-      return Math.abs(Qs - ws) < 1e-9 ? Qs : ws
+    function cx(xx, Hx, Ox, rx) {
+      if (!(rx > 0)) return Hx;
+      const Kx = Hx > xx ? Math.min(Hx, xx + Ox / rx) : Math.max(Hx, xx - Ox / rx);
+      return Math.abs(Hx - Kx) < 1e-9 ? Hx : Kx
     }
-    class ls {
+    class Jx {
       constructor() {
-        this.phase = null, this.outMs = 0, this.holdMs = 0, this.inMs = 0, this.lq = 0, this.sinceTurnMs = 1 / 0, this.clearMs = 1 / 0, this.waiting = null, this.screen = {
-          colour: Ts.f,
+        this.phase = null, this.outMs = 0, this.holdMs = 0, this.inMs = 0, this.oq = 0, this.sinceTurnMs = 1 / 0, this.clearMs = 1 / 0, this.waiting = null, this.screen = {
+          colour: rx.e,
           alpha: 0
         }
       }
       getScreen() {
         return this.screen
       }
-      fadeOut(ss) {
-        !this.isGoingOut() && this.sinceTurnMs < Ts.p.minFadeTurnMs ? this.waiting = {
+      fadeOut(xx) {
+        !this.isGoingOut() && this.sinceTurnMs < rx.j.minFadeTurnMs ? this.waiting = {
           turn: "out",
-          transition: ss
-        } : (this.waiting = null, this.startOut(ss))
+          transition: xx
+        } : (this.waiting = null, this.startOut(xx))
       }
-      fadeIn(ss) {
-        this.isGoingOut() ? this.sinceTurnMs < Ts.p.minFadeTurnMs ? this.waiting = {
+      fadeIn(xx) {
+        this.isGoingOut() ? this.sinceTurnMs < rx.j.minFadeTurnMs ? this.waiting = {
           turn: "in",
-          minMs: ss
-        } : (this.waiting = null, this.startIn(ss)) : this.waiting = null
+          minMs: xx
+        } : (this.waiting = null, this.startIn(xx)) : this.waiting = null
       }
-      advance(ss) {
-        const Qs = this.waiting;
-        if (null === Qs) return this.step(ss);
-        const fs = Ts.p.minFadeTurnMs - this.sinceTurnMs;
-        if (fs > ss) return this.step(ss);
-        const ws = this.step(fs);
-        return this.waiting = null, "out" === Qs.turn ? this.startOut(Qs.transition) : this.startIn(Qs.minMs), this.step(ss - fs) || ws
+      advance(xx) {
+        const Hx = this.waiting;
+        if (null === Hx) return this.step(xx);
+        const Ox = rx.j.minFadeTurnMs - this.sinceTurnMs;
+        if (Ox > xx) return this.step(xx);
+        const Kx = this.step(Ox);
+        return this.waiting = null, "out" === Hx.turn ? this.startOut(Hx.transition) : this.startIn(Hx.minMs), this.step(xx - Ox) || Kx
       }
       isGoingOut() {
         return "out" === this.phase || "hold" === this.phase
       }
-      startOut(ss) {
-        ("in" === this.phase || null === this.phase && this.clearMs < Ts.p.minFadeTurnMs) && (this.sinceTurnMs = 0), this.phase = "out", 0 === this.screen.alpha && (this.screen.colour = ss.colour), this.outMs = ss.outMs, this.holdMs = ss.holdMs, this.inMs = ss.inMs
+      startOut(xx) {
+        ("in" === this.phase || null === this.phase && this.clearMs < rx.j.minFadeTurnMs) && (this.sinceTurnMs = 0), this.phase = "out", 0 === this.screen.alpha && (this.screen.colour = xx.colour), this.outMs = xx.outMs, this.holdMs = xx.holdMs, this.inMs = xx.inMs
       }
-      startIn(ss) {
-        this.isGoingOut() && (this.sinceTurnMs = 0), this.phase = "in", this.inMs = Math.max(ss, this.inMs)
+      startIn(xx) {
+        this.isGoingOut() && (this.sinceTurnMs = 0), this.phase = "in", this.inMs = Math.max(xx, this.inMs)
       }
-      step(ss) {
-        const Qs = this.screen;
-        this.sinceTurnMs += ss, null === this.phase && (this.clearMs += ss);
-        let fs = !1,
-          ws = ss;
+      step(xx) {
+        const Hx = this.screen;
+        this.sinceTurnMs += xx, null === this.phase && (this.clearMs += xx);
+        let Ox = !1,
+          Kx = xx;
         if ("out" === this.phase) {
-          const Ts = (1 - Qs.alpha) * this.outMs;
-          if (Qs.alpha = Ks(Qs.alpha, 1, ss, this.outMs), Qs.alpha < 1) return !1;
-          this.phase = "hold", this.lq = 0, ws = Math.max(0, ss - Ts), fs = !0
+          const rx = (1 - Hx.alpha) * this.outMs;
+          if (Hx.alpha = cx(Hx.alpha, 1, xx, this.outMs), Hx.alpha < 1) return !1;
+          this.phase = "hold", this.oq = 0, Kx = Math.max(0, xx - rx), Ox = !0
         }
-        let Ds = ss;
+        let hx = xx;
         if ("hold" === this.phase) {
-          this.lq += ws;
-          const ss = Math.min(this.lq - this.holdMs, this.sinceTurnMs - Ts.p.minFadeTurnMs);
-          if (ss < 0 || fs) return fs;
-          this.phase = "in", this.sinceTurnMs = ss, Ds = ss
+          this.oq += Kx;
+          const xx = Math.min(this.oq - this.holdMs, this.sinceTurnMs - rx.j.minFadeTurnMs);
+          if (xx < 0 || Ox) return Ox;
+          this.phase = "in", this.sinceTurnMs = xx, hx = xx
         }
-        return "in" === this.phase && (Qs.alpha = Ks(Qs.alpha, 0, Ds, this.inMs), Qs.alpha <= 0 && (this.phase = null, this.clearMs = 0)), fs
+        return "in" === this.phase && (Hx.alpha = cx(Hx.alpha, 0, hx, this.inMs), Hx.alpha <= 0 && (this.phase = null, this.clearMs = 0)), Ox
       }
     }
-    var Fs = fs(41246),
-      vs = fs(41265),
-      Us = fs(2110),
-      Hs = fs(38666);
+    var tx = Ox(41570),
+      Sx = Ox(41588),
+      Dx = Ox(2282),
+      ox = Ox(39031);
 
-    function as(ss, Qs) {
-      for (let fs = 0; fs < Qs.length; fs++) Qs[fs] = ss[fs]
+    function ix(xx, Hx) {
+      for (let Ox = 0; Ox < Hx.length; Ox++) Hx[Ox] = xx[Ox]
     }
 
-    function Bs(ss, Qs) {
-      var fs;
-      return null !== (fs = ss.fov) && void 0 !== fs ? fs : Qs.getDefaultFov()
+    function Xx(xx, Hx) {
+      var Ox;
+      return null !== (Ox = xx.fov) && void 0 !== Ox ? Ox : Hx.getDefaultFov()
     }
 
-    function Os(ss, Qs, fs, Ts, ws) {
-      const Ds = 2 / Ts,
-        Ks = Math.exp(-Ds * ws);
-      for (let ls = 0; ls < ss.length; ls++) {
-        const Ts = ss[ls] - fs[ls],
-          Fs = (Qs[ls] + Ds * Ts) * ws;
-        ss[ls] = fs[ls] + (Ts + Fs) * Ks, Qs[ls] = (Qs[ls] - Ds * Fs) * Ks
+    function Ix(xx, Hx, Ox, rx, Kx) {
+      const hx = 2 / rx,
+        cx = Math.exp(-hx * Kx);
+      for (let Jx = 0; Jx < xx.length; Jx++) {
+        const rx = xx[Jx] - Ox[Jx],
+          tx = (Hx[Jx] + hx * rx) * Kx;
+        xx[Jx] = Ox[Jx] + (rx + tx) * cx, Hx[Jx] = (Hx[Jx] - hx * tx) * cx
       }
     }
-    class As {
-      constructor(ss, Qs, fs, Ts) {
-        var Ds, Ks, ls, Fs, vs;
-        this.settings = ss, this.tH = Qs, this.targets = fs, this.base = void 0, this.closestDistance = void 0, this.furthestDistance = void 0, this.goal = void 0, this.framedTargets = !1, this.smoothed = [0, 0, 0, 0, 0, 0], this.vM = [0, 0, 0, 0, 0, 0], this.started = !1, this.angles = {
+    class jx {
+      constructor(xx, Hx, Ox, rx) {
+        var hx, cx, Jx, tx, Sx;
+        this.settings = xx, this.Ki = Hx, this.targets = Ox, this.base = void 0, this.closestDistance = void 0, this.furthestDistance = void 0, this.goal = void 0, this.framedTargets = !1, this.smoothed = [0, 0, 0, 0, 0, 0], this.sN = [0, 0, 0, 0, 0, 0], this.started = !1, this.angles = {
           heading: 0,
           pitch: 0
         }, this.points = [], this.forward = [0, 0, 0], this.base = {
-          heading: (0, ws.z)((0, Us.f)(null !== (Ds = ss.viewHeading) && void 0 !== Ds ? Ds : 0)),
-          pitch: (0, ws.h)((0, Us.f)(null !== (Ks = ss.viewElevation) && void 0 !== Ks ? Ks : 45))
-        }, this.closestDistance = null !== (ls = ss.closestDistance) && void 0 !== ls ? ls : Math.min(6, null !== (Fs = ss.furthestDistance) && void 0 !== Fs ? Fs : 1 / 0), this.furthestDistance = null !== (vs = ss.furthestDistance) && void 0 !== vs ? vs : Math.max(64, this.closestDistance);
-        const Hs = (0, ws.f)(this.base.heading, this.base.pitch, this.forward),
-          as = Ts.position,
-          Bs = this.closestDistance;
-        this.goal = [as[0] + Hs[0] * Bs, as[1] + Hs[1] * Bs, as[2] + Hs[2] * Bs, Bs, this.base.heading, this.base.pitch]
+          heading: (0, Kx.z)((0, Dx.n)(null !== (hx = xx.viewHeading) && void 0 !== hx ? hx : 0)),
+          pitch: (0, Kx.i)((0, Dx.n)(null !== (cx = xx.viewElevation) && void 0 !== cx ? cx : 45))
+        }, this.closestDistance = null !== (Jx = xx.closestDistance) && void 0 !== Jx ? Jx : Math.min(6, null !== (tx = xx.furthestDistance) && void 0 !== tx ? tx : 1 / 0), this.furthestDistance = null !== (Sx = xx.furthestDistance) && void 0 !== Sx ? Sx : Math.max(64, this.closestDistance);
+        const ox = (0, Kx.f)(this.base.heading, this.base.pitch, this.forward),
+          ix = rx.position,
+          Xx = this.closestDistance;
+        this.goal = [ix[0] + ox[0] * Xx, ix[1] + ox[1] * Xx, ix[2] + ox[2] * Xx, Xx, this.base.heading, this.base.pitch]
       }
-      update(ss, Qs, fs) {
-        var Ts, Ds;
-        this.placeGoal(null !== (Ts = this.settings.fov) && void 0 !== Ts ? Ts : this.tH.getBaseFov()), this.goal[4] = (0, ws.E)(this.smoothed[4], this.base.heading), this.goal[5] = this.base.pitch;
-        const Ks = null !== (Ds = this.settings.smoothMs) && void 0 !== Ds ? Ds : 400;
-        !this.started || Ks < 1 ? (as(this.goal, this.smoothed), this.vM.fill(0), this.started = !0) : Os(this.smoothed, this.vM, this.goal, Ks, ss), this.angles.heading = this.smoothed[4], this.angles.pitch = (0, ws.h)(this.smoothed[5]), Qs.apply(this.angles, fs);
-        const ls = (0, ws.f)(fs.heading, fs.pitch, this.forward);
-        for (let ws = 0; ws < 3; ws++) fs.position[ws] = this.smoothed[ws] - ls[ws] * this.smoothed[3];
-        fs.fov = Bs(this.settings, this.tH)
+      update(xx, Hx, Ox) {
+        var rx, hx;
+        this.placeGoal(null !== (rx = this.settings.fov) && void 0 !== rx ? rx : this.Ki.getBaseFov()), this.goal[4] = (0, Kx.F)(this.smoothed[4], this.base.heading), this.goal[5] = this.base.pitch;
+        const cx = null !== (hx = this.settings.smoothMs) && void 0 !== hx ? hx : 400;
+        !this.started || cx < 1 ? (ix(this.goal, this.smoothed), this.sN.fill(0), this.started = !0) : Ix(this.smoothed, this.sN, this.goal, cx, xx), this.angles.heading = this.smoothed[4], this.angles.pitch = (0, Kx.i)(this.smoothed[5]), Hx.apply(this.angles, Ox);
+        const Jx = (0, Kx.f)(Ox.heading, Ox.pitch, this.forward);
+        for (let Kx = 0; Kx < 3; Kx++) Ox.position[Kx] = this.smoothed[Kx] - Jx[Kx] * this.smoothed[3];
+        Ox.fov = Xx(this.settings, this.Ki)
       }
-      continueFrom(ss) {
-        ss instanceof As && (as(ss.goal, this.goal), as(ss.smoothed, this.smoothed), as(ss.vM, this.vM), this.framedTargets = ss.framedTargets, this.started = ss.started)
+      continueFrom(xx) {
+        xx instanceof jx && (ix(xx.goal, this.goal), ix(xx.smoothed, this.smoothed), ix(xx.sN, this.sN), this.framedTargets = xx.framedTargets, this.started = xx.started)
       }
       reset() {
-        this.vM.fill(0), this.started = !1
+        this.sN.fill(0), this.started = !1
       }
-      placeGoal(ss) {
-        var Qs;
-        let fs = 0;
-        for (const Us of this.settings.targets) {
-          const ss = this.targets.currentAimPoint(Us);
-          ss && (0, Fs.g)(ss, this.pointAt(fs++))
+      placeGoal(xx) {
+        var Hx;
+        let Ox = 0;
+        for (const Dx of this.settings.targets) {
+          const xx = this.targets.currentAimPoint(Dx);
+          xx && (0, tx.i)(xx, this.pointAt(Ox++))
         }
-        if (fs > 0) this.framedTargets = !0;
+        if (Ox > 0) this.framedTargets = !0;
         else if (!this.framedTargets) {
-          const ss = this.targets.aimPoint(this.tH.localPlayerId);
-          ss && (0, Fs.g)(ss, this.pointAt(fs++))
+          const xx = this.targets.aimPoint(this.Ki.localPlayerId);
+          xx && (0, tx.i)(xx, this.pointAt(Ox++))
         }
-        const Ts = this.goal;
-        if (0 === fs) return void(Ts[3] = this.withinDistances(Ts[3]));
-        for (let Fs = 0; Fs < 3; Fs++) {
-          let ss = 1 / 0,
-            Qs = -1 / 0;
-          for (let Ts = 0; Ts < fs; Ts++) ss = Math.min(ss, this.points[Ts][Fs]), Qs = Math.max(Qs, this.points[Ts][Fs]);
-          Ts[Fs] = (ss + Qs) / 2
+        const rx = this.goal;
+        if (0 === Ox) return void(rx[3] = this.withinDistances(rx[3]));
+        for (let tx = 0; tx < 3; tx++) {
+          let xx = 1 / 0,
+            Hx = -1 / 0;
+          for (let rx = 0; rx < Ox; rx++) xx = Math.min(xx, this.points[rx][tx]), Hx = Math.max(Hx, this.points[rx][tx]);
+          rx[tx] = (xx + Hx) / 2
         }
-        let ws = 0;
-        for (let Fs = 0; Fs < fs; Fs++) {
-          const ss = this.points[Fs];
-          ws = Math.max(ws, Math.hypot(ss[0] - Ts[0], ss[1] - Ts[1], ss[2] - Ts[2]))
+        let Kx = 0;
+        for (let tx = 0; tx < Ox; tx++) {
+          const xx = this.points[tx];
+          Kx = Math.max(Kx, Math.hypot(xx[0] - rx[0], xx[1] - rx[1], xx[2] - rx[2]))
         }
-        const Ds = Math.tan((0, Us.f)(ss) / 2),
-          Ks = Math.atan(Ds * (!0 === this.settings.letterbox ? Hs.i : 1)),
-          ls = Math.atan(Ds * this.tH.getAspectRatio()),
-          vs = (ws + (null !== (Qs = this.settings.padding) && void 0 !== Qs ? Qs : 2)) / Math.sin(Math.min(Ks, ls));
-        Ts[3] = this.withinDistances(vs)
+        const hx = Math.tan((0, Dx.n)(xx) / 2),
+          cx = Math.atan(hx * (!0 === this.settings.letterbox ? ox.g : 1)),
+          Jx = Math.atan(hx * this.Ki.getAspectRatio()),
+          Sx = (Kx + (null !== (Hx = this.settings.padding) && void 0 !== Hx ? Hx : 2)) / Math.sin(Math.min(cx, Jx));
+        rx[3] = this.withinDistances(Sx)
       }
-      withinDistances(ss) {
-        return Math.min(this.furthestDistance, Math.max(this.closestDistance, ss))
+      withinDistances(xx) {
+        return Math.min(this.furthestDistance, Math.max(this.closestDistance, xx))
       }
-      pointAt(ss) {
-        return ss === this.points.length && this.points.push([0, 0, 0]), this.points[ss]
+      pointAt(xx) {
+        return xx === this.points.length && this.points.push([0, 0, 0]), this.points[xx]
       }
     }
-    class Ms {
-      constructor(ss) {
-        this.limits = ss, this.yawOffset = 0, this.pitchOffset = 0, this.sM = 0, this.pointedAt = null
+    class Nx {
+      constructor(xx) {
+        this.limits = xx, this.yawOffset = 0, this.pitchOffset = 0, this.YN = 0, this.pointedAt = null
       }
-      continueFrom(ss) {
-        this.limits && (this.yawOffset = ss.yawOffset, this.pitchOffset = ss.pitchOffset, this.sM = ss.sM)
+      continueFrom(xx) {
+        this.limits && (this.yawOffset = xx.yawOffset, this.pitchOffset = xx.pitchOffset, this.YN = xx.YN)
       }
-      update(ss, Qs) {
-        const fs = this.limits;
-        if (!fs) return;
-        const Ts = Number.isFinite(Qs.Qq) ? Qs.Qq : 0,
-          ws = Number.isFinite(Qs.wq) ? Qs.wq : 0;
-        if (Qs.pointedAt) this.sM = 0, this.pointedAt = {
-          heading: Qs.pointedAt.heading,
-          pitch: Qs.pointedAt.pitch
+      update(xx, Hx) {
+        const Ox = this.limits;
+        if (!Ox) return;
+        const rx = Number.isFinite(Hx.vU) ? Hx.vU : 0,
+          Kx = Number.isFinite(Hx.hq) ? Hx.hq : 0;
+        if (Hx.pointedAt) this.YN = 0, this.pointedAt = {
+          heading: Hx.pointedAt.heading,
+          pitch: Hx.pointedAt.pitch
         };
-        else if (0 !== Ts || 0 !== ws) this.sM = 0, this.yawOffset += Ts, this.pitchOffset += ws;
+        else if (0 !== rx || 0 !== Kx) this.YN = 0, this.yawOffset += rx, this.pitchOffset += Kx;
         else {
-          const Qs = Math.max(0, this.sM + ss - 200) - Math.max(0, this.sM - 200);
-          if (this.sM += ss, void 0 !== fs.returnMs && Qs > 0) {
-            const ss = fs.returnMs > 0 ? Math.exp(-3 * Qs / fs.returnMs) : 0;
-            this.yawOffset *= ss, this.pitchOffset *= ss
+          const Hx = Math.max(0, this.YN + xx - 200) - Math.max(0, this.YN - 200);
+          if (this.YN += xx, void 0 !== Ox.returnMs && Hx > 0) {
+            const xx = Ox.returnMs > 0 ? Math.exp(-3 * Hx / Ox.returnMs) : 0;
+            this.yawOffset *= xx, this.pitchOffset *= xx
           }
         }
-        this.clampOffsets(fs)
+        this.clampOffsets(Ox)
       }
-      clampOffsets(ss) {
-        if (ss.maxYaw >= 180) this.yawOffset = (0, ws.C)(0, this.yawOffset);
+      clampOffsets(xx) {
+        if (xx.maxYaw >= 180) this.yawOffset = (0, Kx.B)(0, this.yawOffset);
         else {
-          const Qs = (0, Us.f)(ss.maxYaw);
-          this.yawOffset = Math.max(-Qs, Math.min(Qs, this.yawOffset))
+          const Hx = (0, Dx.n)(xx.maxYaw);
+          this.yawOffset = Math.max(-Hx, Math.min(Hx, this.yawOffset))
         }
-        const Qs = (0, Us.f)(ss.maxPitch);
-        this.pitchOffset = Math.max(-Qs, Math.min(Qs, this.pitchOffset))
+        const Hx = (0, Dx.n)(xx.maxPitch);
+        this.pitchOffset = Math.max(-Hx, Math.min(Hx, this.pitchOffset))
       }
-      apply(ss, Qs) {
-        this.pointedAt && this.limits && (this.yawOffset = (0, ws.C)(ss.heading, this.pointedAt.heading), this.pitchOffset = this.pointedAt.pitch - ss.pitch, this.pointedAt = null, this.clampOffsets(this.limits));
-        const fs = (0, ws.h)(ss.pitch + this.pitchOffset);
-        this.pitchOffset = fs - ss.pitch, Qs.heading = (0, ws.z)(ss.heading + this.yawOffset), Qs.pitch = fs
+      apply(xx, Hx) {
+        this.pointedAt && this.limits && (this.yawOffset = (0, Kx.B)(xx.heading, this.pointedAt.heading), this.pitchOffset = this.pointedAt.pitch - xx.pitch, this.pointedAt = null, this.clampOffsets(this.limits));
+        const Ox = (0, Kx.i)(xx.pitch + this.pitchOffset);
+        this.pitchOffset = Ox - xx.pitch, Hx.heading = (0, Kx.z)(xx.heading + this.yawOffset), Hx.pitch = Ox
       }
-      unapply(ss, Qs) {
-        Qs.heading = (0, ws.z)(ss.heading - this.yawOffset), Qs.pitch = (0, ws.h)(ss.pitch - this.pitchOffset)
+      unapply(xx, Hx) {
+        Hx.heading = (0, Kx.z)(xx.heading - this.yawOffset), Hx.pitch = (0, Kx.i)(xx.pitch - this.pitchOffset)
       }
     }
-    const ys = 1e-6;
+    const Ax = 1e-6;
 
-    function es(ss) {
-      return Math.sqrt(ss[0] * ss[0] + ss[1] * ss[1] + ss[2] * ss[2])
+    function fx(xx) {
+      return Math.sqrt(xx[0] * xx[0] + xx[1] * xx[1] + xx[2] * xx[2])
     }
 
-    function ns(ss, Qs, fs, Ts, ws) {
-      const Ds = ws * ws,
-        Ks = Ds * ws;
-      return (2 * Ks - 3 * Ds + 1) * ss + (Ks - 2 * Ds + ws) * Qs + (-2 * Ks + 3 * Ds) * fs + (Ks - Ds) * Ts
+    function Tx(xx, Hx, Ox, rx, Kx) {
+      const hx = Kx * Kx,
+        cx = hx * Kx;
+      return (2 * cx - 3 * hx + 1) * xx + (cx - 2 * hx + Kx) * Hx + (-2 * cx + 3 * hx) * Ox + (cx - hx) * rx
     }
 
-    function Ns(ss, Qs, fs, Ts, ws) {
-      const Ds = ws * ws;
-      return (6 * Ds - 6 * ws) * ss + (3 * Ds - 4 * ws + 1) * Qs + (-6 * Ds + 6 * ws) * fs + (3 * Ds - 2 * ws) * Ts
+    function ax(xx, Hx, Ox, rx, Kx) {
+      const hx = Kx * Kx;
+      return (6 * hx - 6 * Kx) * xx + (3 * hx - 4 * Kx + 1) * Hx + (-6 * hx + 6 * Kx) * Ox + (3 * hx - 2 * Kx) * rx
     }
 
-    function cs(ss, Qs) {
-      const fs = Qs[0] - ss[0],
-        Ts = Qs[1] - ss[1],
-        ws = Qs[2] - ss[2];
-      return Math.sqrt(fs * fs + Ts * Ts + ws * ws)
+    function Px(xx, Hx) {
+      const Ox = Hx[0] - xx[0],
+        rx = Hx[1] - xx[1],
+        Kx = Hx[2] - xx[2];
+      return Math.sqrt(Ox * Ox + rx * rx + Kx * Kx)
     }
 
-    function Gs(ss, Qs, fs, Ts, ws, Ds) {
-      for (let Ks = 0; Ks < 3; Ks++) Ds[Ks] = ws ? ss[Ks] * Ts : fs[Ks] - Qs[Ks];
-      return ws && function(ss, Qs) {
-        const fs = es(ss);
-        if (fs > Qs) {
-          const Ts = Qs / fs;
-          ss[0] *= Ts, ss[1] *= Ts, ss[2] *= Ts
+    function zx(xx, Hx, Ox, rx, Kx, hx) {
+      for (let cx = 0; cx < 3; cx++) hx[cx] = Kx ? xx[cx] * rx : Ox[cx] - Hx[cx];
+      return Kx && function(xx, Hx) {
+        const Ox = fx(xx);
+        if (Ox > Hx) {
+          const rx = Hx / Ox;
+          xx[0] *= rx, xx[1] *= rx, xx[2] *= rx
         }
-      }(Ds, 3 * cs(Qs, fs)), Ds
+      }(hx, 3 * Px(Hx, Ox)), hx
     }
 
-    function Cs(ss, Qs, fs, Ts) {
-      for (let ws = 0; ws < 3; ws++) Ts[ws] = 6 * (Qs[ws] - ss[ws]) - 2 * fs[ws];
-      if (es(Ts) < ys)
-        for (let ws = 0; ws < 3; ws++) Ts[ws] = Qs[ws] - ss[ws];
-      return Ts
+    function Wx(xx, Hx, Ox, rx) {
+      for (let Kx = 0; Kx < 3; Kx++) rx[Kx] = 6 * (Hx[Kx] - xx[Kx]) - 2 * Ox[Kx];
+      if (fx(rx) < Ax)
+        for (let Kx = 0; Kx < 3; Kx++) rx[Kx] = Hx[Kx] - xx[Kx];
+      return rx
     }
 
-    function ks(ss, Qs) {
-      return [2 * Qs[0] - ss[0], 2 * Qs[1] - ss[1], 2 * Qs[2] - ss[2]]
+    function Yx(xx, Hx) {
+      return [2 * Hx[0] - xx[0], 2 * Hx[1] - xx[1], 2 * Hx[2] - xx[2]]
     }
 
-    function hs(ss, Qs, fs, Ts, ws, Ds, Ks) {
-      if (!Ds && !Ks) return 0;
-      const ls = Ds ? ss : 2 * Qs - fs,
-        Fs = Ks ? fs : 2 * Qs - ss,
-        vs = Ds ? Ts : ws,
-        Us = Ks ? ws : Ts,
-        Hs = (Qs - ls) / vs,
-        as = (Fs - Qs) / Us;
-      if (Hs * as <= 0) return 0;
-      const Bs = (Fs - ls) / (vs + Us),
-        Os = 3 * Math.min(Math.abs(Hs), Math.abs(as));
-      return Math.max(-Os, Math.min(Os, Bs))
+    function Fx(xx, Hx, Ox, rx, Kx, hx, cx) {
+      if (!hx && !cx) return 0;
+      const Jx = hx ? xx : 2 * Hx - Ox,
+        tx = cx ? Ox : 2 * Hx - xx,
+        Sx = hx ? rx : Kx,
+        Dx = cx ? Kx : rx,
+        ox = (Hx - Jx) / Sx,
+        ix = (tx - Hx) / Dx;
+      if (ox * ix <= 0) return 0;
+      const Xx = (tx - Jx) / (Sx + Dx),
+        Ix = 3 * Math.min(Math.abs(ox), Math.abs(ix));
+      return Math.max(-Ix, Math.min(Ix, Xx))
     }
 
-    function Zs(ss, Qs, fs, Ts, ws, Ds, Ks) {
+    function ux(xx, Hx, Ox, rx, Kx, hx, cx) {
       const {
-        u: ls,
-        segmentMs: Fs
-      } = ss;
-      if (!ss.curved) return fs + (Ts - fs) * ls;
-      return ns(fs, hs(Qs, fs, Ts, ss.beforeMs, Fs, Ds, !0) * Fs, Ts, hs(fs, Ts, ws, Fs, ss.afterMs, !0, Ks) * Fs, ls)
+        u: Jx,
+        segmentMs: tx
+      } = xx;
+      if (!xx.curved) return Ox + (rx - Ox) * Jx;
+      return Tx(Ox, Fx(Hx, Ox, rx, xx.beforeMs, tx, hx, !0) * tx, rx, Fx(Ox, rx, Kx, tx, xx.afterMs, !0, cx) * tx, Jx)
     }
 
-    function Ls(ss) {
-      return Math.abs(ss.pitch) >= ws.c
+    function dx(xx) {
+      return Math.abs(xx.pitch) >= Kx.b
     }
-    class ds {
-      constructor(ss, Qs, fs, Ts, ws) {
-        this.nodes = ss, this.prevNodes = fs, this.nextNodes = Ts, this.tangents = void 0, this.derivative = [0, 0, 0], this.beforeAngles = {
+    class Gx {
+      constructor(xx, Hx, Ox, rx, Kx) {
+        this.nodes = xx, this.prevNodes = Ox, this.nextNodes = rx, this.tangents = void 0, this.derivative = [0, 0, 0], this.beforeAngles = {
           heading: 0,
           pitch: 0
         }, this.fromAngles = {
@@ -458,84 +458,84 @@ export const modules = {
         }, this.borrowedAngles = {
           heading: 0,
           pitch: 0
-        }, this.tangents = ss.map(((ss, fs) => this.nodeTangent(Qs, ws, fs)))
+        }, this.tangents = xx.map(((xx, Ox) => this.nodeTangent(Hx, Kx, Ox)))
       }
-      sample(ss, Qs, fs) {
+      sample(xx, Hx, Ox) {
         const {
-          index: Ts,
-          toIndex: Ds,
-          segmentMs: Ks,
-          curved: ls
-        } = ss, Fs = this.fromAngles, vs = this.toAngles, Us = this.nodeAngles(Ts, fs.position, Qs, Fs), Hs = this.nodeAngles(Ds, fs.position, Qs, vs);
-        if (Ks > 0 && "aim" !== Us && "aim" !== Hs && this.liveTangent(ss, Fs)) return fs.heading = (0, ws.z)(Fs.heading), void(fs.pitch = Fs.pitch);
-        if ("none" === Us && "none" === Hs) return;
-        !ls && Ks > 0 && ("tangent" === Us && this.liveTangent(ss, Fs), "tangent" === Hs && this.liveTangent(ss, vs)), "none" === Us ? (0, ws.l)(vs, Fs) : "none" === Hs && (0, ws.l)(Fs, vs);
-        const as = ls && ss.beforeIndex >= 0 && "none" !== this.nodeAngles(ss.beforeIndex, fs.position, Qs, this.beforeAngles),
-          Bs = ls && ss.afterIndex >= 0 && "none" !== this.nodeAngles(ss.afterIndex, fs.position, Qs, this.afterAngles),
-          Os = (0, ws.E)(Fs.heading, vs.heading),
-          As = Zs(ss, as ? (0, ws.E)(Fs.heading, this.beforeAngles.heading) : 0, Fs.heading, Os, Bs ? (0, ws.E)(Os, this.afterAngles.heading) : 0, as, Bs);
-        fs.heading = (0, ws.z)(As), fs.pitch = (0, ws.h)(Zs(ss, this.beforeAngles.pitch, Fs.pitch, vs.pitch, this.afterAngles.pitch, as, Bs))
+          index: rx,
+          toIndex: hx,
+          segmentMs: cx,
+          curved: Jx
+        } = xx, tx = this.fromAngles, Sx = this.toAngles, Dx = this.nodeAngles(rx, Ox.position, Hx, tx), ox = this.nodeAngles(hx, Ox.position, Hx, Sx);
+        if (cx > 0 && "aim" !== Dx && "aim" !== ox && this.liveTangent(xx, tx)) return Ox.heading = (0, Kx.z)(tx.heading), void(Ox.pitch = tx.pitch);
+        if ("none" === Dx && "none" === ox) return;
+        !Jx && cx > 0 && ("tangent" === Dx && this.liveTangent(xx, tx), "tangent" === ox && this.liveTangent(xx, Sx)), "none" === Dx ? (0, Kx.k)(Sx, tx) : "none" === ox && (0, Kx.k)(tx, Sx);
+        const ix = Jx && xx.beforeIndex >= 0 && "none" !== this.nodeAngles(xx.beforeIndex, Ox.position, Hx, this.beforeAngles),
+          Xx = Jx && xx.afterIndex >= 0 && "none" !== this.nodeAngles(xx.afterIndex, Ox.position, Hx, this.afterAngles),
+          Ix = (0, Kx.F)(tx.heading, Sx.heading),
+          jx = ux(xx, ix ? (0, Kx.F)(tx.heading, this.beforeAngles.heading) : 0, tx.heading, Ix, Xx ? (0, Kx.F)(Ix, this.afterAngles.heading) : 0, ix, Xx);
+        Ox.heading = (0, Kx.z)(jx), Ox.pitch = (0, Kx.i)(ux(xx, this.beforeAngles.pitch, tx.pitch, Sx.pitch, this.afterAngles.pitch, ix, Xx))
       }
-      nodeAngles(ss, Qs, fs, Ts) {
-        const ws = this.rawNodeAngles(ss, Qs, fs, Ts);
-        return "none" !== ws && Ls(Ts) && !this.borrowHeading(this.prevNodes[ss], Qs, fs, Ts) && this.borrowHeading(this.nextNodes[ss], Qs, fs, Ts), ws
+      nodeAngles(xx, Hx, Ox, rx) {
+        const Kx = this.rawNodeAngles(xx, Hx, Ox, rx);
+        return "none" !== Kx && dx(rx) && !this.borrowHeading(this.prevNodes[xx], Hx, Ox, rx) && this.borrowHeading(this.nextNodes[xx], Hx, Ox, rx), Kx
       }
-      borrowHeading(ss, Qs, fs, Ts) {
-        const ws = this.borrowedAngles;
-        return !(ss < 0 || "none" === this.rawNodeAngles(ss, Qs, fs, ws) || Ls(ws)) && (Ts.heading = ws.heading, !0)
+      borrowHeading(xx, Hx, Ox, rx) {
+        const Kx = this.borrowedAngles;
+        return !(xx < 0 || "none" === this.rawNodeAngles(xx, Hx, Ox, Kx) || dx(Kx)) && (rx.heading = Kx.heading, !0)
       }
-      rawNodeAngles(ss, Qs, fs, Ts) {
-        const Ds = this.nodes[ss].keyframe;
-        if (Ds.lookDirection) return (0, ws.p)(Ds.lookDirection, Ts), "aim";
-        if (void 0 !== Ds.lookAt) {
-          const ss = fs(Ds.lookAt);
-          if (ss) return (0, ws.v)(Qs, ss, Ts), "aim"
+      rawNodeAngles(xx, Hx, Ox, rx) {
+        const hx = this.nodes[xx].keyframe;
+        if (hx.lookDirection) return (0, Kx.o)(hx.lookDirection, rx), "aim";
+        if (void 0 !== hx.lookAt) {
+          const xx = Ox(hx.lookAt);
+          if (xx) return (0, Kx.x)(Hx, xx, rx), "aim"
         }
-        const Ks = this.tangents[ss];
-        return Ks ? ((0, ws.l)(Ks, Ts), "tangent") : "none"
+        const cx = this.tangents[xx];
+        return cx ? ((0, Kx.k)(cx, rx), "tangent") : "none"
       }
-      liveTangent(ss, Qs) {
-        const fs = this.nodes[ss.index].position,
-          Ts = this.nodes[ss.toIndex].position,
-          Ds = this.derivative;
-        for (let ws = 0; ws < 3; ws++) Ds[ws] = Ns(fs[ws], ss.fromTangent[ws], Ts[ws], ss.toTangent[ws], ss.u);
-        return es(Ds) > 1e-9 ? ((0, ws.p)(Ds, Qs), !0) : !(cs(fs, Ts) < ys) && ((0, ws.p)(Cs(fs, Ts, ss.u < .5 ? ss.toTangent : ss.fromTangent, Ds), Qs), !0)
+      liveTangent(xx, Hx) {
+        const Ox = this.nodes[xx.index].position,
+          rx = this.nodes[xx.toIndex].position,
+          hx = this.derivative;
+        for (let Kx = 0; Kx < 3; Kx++) hx[Kx] = ax(Ox[Kx], xx.fromTangent[Kx], rx[Kx], xx.toTangent[Kx], xx.u);
+        return fx(hx) > 1e-9 ? ((0, Kx.o)(hx, Hx), !0) : !(Px(Ox, rx) < Ax) && ((0, Kx.o)(Wx(Ox, rx, xx.u < .5 ? xx.toTangent : xx.fromTangent, hx), Hx), !0)
       }
-      nodeTangent(ss, Qs, fs) {
-        var Ts;
-        const Ds = ss[fs];
-        if (es(Ds) > 1e-9) return (0, ws.p)(Ds, {
+      nodeTangent(xx, Hx, Ox) {
+        var rx;
+        const hx = xx[Ox];
+        if (fx(hx) > 1e-9) return (0, Kx.o)(hx, {
           heading: 0,
           pitch: 0
         });
-        const Ks = null !== (Ts = this.restDirectionTo(fs, fs + 1, ss, Qs)) && void 0 !== Ts ? Ts : this.restDirectionTo(fs, fs - 1, ss, Qs);
-        return Ks ? (0, ws.p)(Ks, {
+        const cx = null !== (rx = this.restDirectionTo(Ox, Ox + 1, xx, Hx)) && void 0 !== rx ? rx : this.restDirectionTo(Ox, Ox - 1, xx, Hx);
+        return cx ? (0, Kx.o)(cx, {
           heading: 0,
           pitch: 0
         }) : null
       }
-      restDirectionTo(ss, Qs, fs, Ts) {
-        const ws = this.nodes[ss],
-          Ds = this.nodes[Qs];
-        if (!Ds || cs(ws.position, Ds.position) < ys) return null;
-        const [Ks, ls] = Qs > ss ? [ws, Ds] : [Ds, ws], Fs = Gs(fs[Qs], Ks.position, ls.position, ls.timeMs - Ks.timeMs, Ts, [0, 0, 0]);
-        return Cs(Ks.position, ls.position, Fs, [0, 0, 0])
+      restDirectionTo(xx, Hx, Ox, rx) {
+        const Kx = this.nodes[xx],
+          hx = this.nodes[Hx];
+        if (!hx || Px(Kx.position, hx.position) < Ax) return null;
+        const [cx, Jx] = Hx > xx ? [Kx, hx] : [hx, Kx], tx = zx(Ox[Hx], cx.position, Jx.position, Jx.timeMs - cx.timeMs, rx, [0, 0, 0]);
+        return Wx(cx.position, Jx.position, tx, [0, 0, 0])
       }
     }
 
-    function ts(ss, Qs) {
-      const fs = ss.lookDirection || Qs.lookDirection ? function(ss, Qs) {
-        if (!ss || !Qs) return ss === Qs;
-        const fs = es(ss),
-          Ts = es(Qs);
-        return Math.hypot(ss[0] / fs - Qs[0] / Ts, ss[1] / fs - Qs[1] / Ts, ss[2] / fs - Qs[2] / Ts) < ys
-      }(ss.lookDirection, Qs.lookDirection) : (Ts = ss.lookAt, ws = Qs.lookAt, "object" !== typeof Ts || "object" !== typeof ws ? Ts === ws : cs(Ts, ws) < ys);
-      var Ts, ws;
-      return cs(ss.position, Qs.position) < ys && ss.fov === Qs.fov && fs
+    function bx(xx, Hx) {
+      const Ox = xx.lookDirection || Hx.lookDirection ? function(xx, Hx) {
+        if (!xx || !Hx) return xx === Hx;
+        const Ox = fx(xx),
+          rx = fx(Hx);
+        return Math.hypot(xx[0] / Ox - Hx[0] / rx, xx[1] / Ox - Hx[1] / rx, xx[2] / Ox - Hx[2] / rx) < Ax
+      }(xx.lookDirection, Hx.lookDirection) : (rx = xx.lookAt, Kx = Hx.lookAt, "object" !== typeof rx || "object" !== typeof Kx ? rx === Kx : Px(rx, Kx) < Ax);
+      var rx, Kx;
+      return Px(xx.position, Hx.position) < Ax && xx.fov === Hx.fov && Ox
     }
-    class rs {
-      constructor(ss, Qs, fs) {
-        if (this.smooth = Qs, this.nodes = void 0, this.velocities = void 0, this.prevNodes = void 0, this.nextNodes = void 0, this.prevGaps = void 0, this.nextGaps = void 0, this.loopMs = void 0, this.aim = void 0, this.segment = {
+    class Mx {
+      constructor(xx, Hx, Ox) {
+        if (this.smooth = Hx, this.nodes = void 0, this.velocities = void 0, this.prevNodes = void 0, this.nextNodes = void 0, this.prevGaps = void 0, this.nextGaps = void 0, this.loopMs = void 0, this.aim = void 0, this.segment = {
             index: 0,
             toIndex: 0,
             u: 0,
@@ -547,361 +547,361 @@ export const modules = {
             afterMs: 0,
             fromTangent: [0, 0, 0],
             toTangent: [0, 0, 0]
-          }, 0 === ss.length) throw new Error("A camera path needs at least one keyframe");
-        for (let Ds = 1; Ds < ss.length; Ds++)
-          if (!(ss[Ds].timeMs > ss[Ds - 1].timeMs)) throw new Error("Camera path keyframe times must strictly increase");
-        this.nodes = ss.map((ss => {
-          var Qs;
+          }, 0 === xx.length) throw new Error("A camera path needs at least one keyframe");
+        for (let hx = 1; hx < xx.length; hx++)
+          if (!(xx[hx].timeMs > xx[hx - 1].timeMs)) throw new Error("Camera path keyframe times must strictly increase");
+        this.nodes = xx.map((xx => {
+          var Hx;
           return {
-            timeMs: ss.timeMs,
-            position: [...ss.position],
-            keyframe: ss,
-            easing: (0, Ds.o)(null !== (Qs = ss.easing) && void 0 !== Qs ? Qs : "linear")
+            timeMs: xx.timeMs,
+            position: [...xx.position],
+            keyframe: xx,
+            easing: (0, hx.q)(null !== (Hx = xx.easing) && void 0 !== Hx ? Hx : "linear")
           }
         }));
-        const Ts = this.nodes[0],
-          ws = this.nodes[this.nodes.length - 1],
-          Ks = fs && this.nodes.length > 1;
-        Ks && !ts(Ts.keyframe, ws.keyframe) && this.nodes.push({
-          ...Ts,
-          timeMs: ws.timeMs + (ws.timeMs - Ts.timeMs) / (this.nodes.length - 1)
-        }), this.loopMs = Ks ? this.nodes[this.nodes.length - 1].timeMs - Ts.timeMs : 0, this.prevNodes = this.nodes.map(((ss, Qs) => this.neighbour(Qs, -1))), this.nextNodes = this.nodes.map(((ss, Qs) => this.neighbour(Qs, 1))), this.prevGaps = this.prevNodes.map(((ss, Qs) => ss >= 0 ? this.gapMs(Qs, -1) : 0)), this.nextGaps = this.nextNodes.map(((ss, Qs) => ss >= 0 ? this.gapMs(Qs, 1) : 0)), this.velocities = this.nodes.map(((ss, Qs) => {
-          const fs = this.prevNodes[Qs],
-            Ts = this.nextNodes[Qs];
-          return function(ss, Qs, fs, Ts, ws, Ds) {
-            if (Ds[0] = 0, Ds[1] = 0, Ds[2] = 0, !ss && !fs) return Ds;
-            const Ks = null !== ss && void 0 !== ss ? ss : ks(null !== fs && void 0 !== fs ? fs : Qs, Qs),
-              ls = null !== fs && void 0 !== fs ? fs : ks(null !== ss && void 0 !== ss ? ss : Qs, Qs),
-              Fs = ss ? Ts : ws,
-              vs = fs ? ws : Ts,
-              Us = cs(Ks, Qs),
-              Hs = cs(Qs, ls);
-            if (Us < ys || Hs < ys) return Ds;
-            const as = Math.sqrt(Us),
-              Bs = Math.sqrt(Hs),
-              Os = (as + Bs) / (Fs + vs);
-            for (let As = 0; As < 3; As++) {
-              const ss = (Qs[As] - Ks[As]) / as - (ls[As] - Ks[As]) / (as + Bs) + (ls[As] - Qs[As]) / Bs;
-              Ds[As] = ss * Os
+        const rx = this.nodes[0],
+          Kx = this.nodes[this.nodes.length - 1],
+          cx = Ox && this.nodes.length > 1;
+        cx && !bx(rx.keyframe, Kx.keyframe) && this.nodes.push({
+          ...rx,
+          timeMs: Kx.timeMs + (Kx.timeMs - rx.timeMs) / (this.nodes.length - 1)
+        }), this.loopMs = cx ? this.nodes[this.nodes.length - 1].timeMs - rx.timeMs : 0, this.prevNodes = this.nodes.map(((xx, Hx) => this.neighbour(Hx, -1))), this.nextNodes = this.nodes.map(((xx, Hx) => this.neighbour(Hx, 1))), this.prevGaps = this.prevNodes.map(((xx, Hx) => xx >= 0 ? this.gapMs(Hx, -1) : 0)), this.nextGaps = this.nextNodes.map(((xx, Hx) => xx >= 0 ? this.gapMs(Hx, 1) : 0)), this.velocities = this.nodes.map(((xx, Hx) => {
+          const Ox = this.prevNodes[Hx],
+            rx = this.nextNodes[Hx];
+          return function(xx, Hx, Ox, rx, Kx, hx) {
+            if (hx[0] = 0, hx[1] = 0, hx[2] = 0, !xx && !Ox) return hx;
+            const cx = null !== xx && void 0 !== xx ? xx : Yx(null !== Ox && void 0 !== Ox ? Ox : Hx, Hx),
+              Jx = null !== Ox && void 0 !== Ox ? Ox : Yx(null !== xx && void 0 !== xx ? xx : Hx, Hx),
+              tx = xx ? rx : Kx,
+              Sx = Ox ? Kx : rx,
+              Dx = Px(cx, Hx),
+              ox = Px(Hx, Jx);
+            if (Dx < Ax || ox < Ax) return hx;
+            const ix = Math.sqrt(Dx),
+              Xx = Math.sqrt(ox),
+              Ix = (ix + Xx) / (tx + Sx);
+            for (let jx = 0; jx < 3; jx++) {
+              const xx = (Hx[jx] - cx[jx]) / ix - (Jx[jx] - cx[jx]) / (ix + Xx) + (Jx[jx] - Hx[jx]) / Xx;
+              hx[jx] = xx * Ix
             }
-            return Ds
-          }(fs >= 0 ? this.nodes[fs].position : null, ss.position, Ts >= 0 ? this.nodes[Ts].position : null, this.prevGaps[Qs], this.nextGaps[Qs], [0, 0, 0])
-        })), this.aim = new ds(this.nodes, this.velocities, this.prevNodes, this.nextNodes, Qs)
+            return hx
+          }(Ox >= 0 ? this.nodes[Ox].position : null, xx.position, rx >= 0 ? this.nodes[rx].position : null, this.prevGaps[Hx], this.nextGaps[Hx], [0, 0, 0])
+        })), this.aim = new Gx(this.nodes, this.velocities, this.prevNodes, this.nextNodes, Hx)
       }
-      sample(ss, Qs, fs, Ts) {
-        const ws = this.findSegment(this.pathTime(ss));
-        this.samplePosition(ws, Ts.position), this.aim.sample(ws, Qs, Ts);
+      sample(xx, Hx, Ox, rx) {
+        const Kx = this.findSegment(this.pathTime(xx));
+        this.samplePosition(Kx, rx.position), this.aim.sample(Kx, Hx, rx);
         const {
-          beforeIndex: Ds,
-          afterIndex: Ks
-        } = ws;
-        Ts.fov = Zs(ws, Ds >= 0 ? this.fovAt(Ds, fs) : 0, this.fovAt(ws.index, fs), this.fovAt(ws.toIndex, fs), Ks >= 0 ? this.fovAt(Ks, fs) : 0, Ds >= 0, Ks >= 0)
+          beforeIndex: hx,
+          afterIndex: cx
+        } = Kx;
+        rx.fov = ux(Kx, hx >= 0 ? this.fovAt(hx, Ox) : 0, this.fovAt(Kx.index, Ox), this.fovAt(Kx.toIndex, Ox), cx >= 0 ? this.fovAt(cx, Ox) : 0, hx >= 0, cx >= 0)
       }
-      pathTime(ss) {
-        const Qs = this.nodes[0].timeMs;
-        if (this.loopMs <= 0 || ss <= Qs) return ss;
-        const fs = ss - Qs;
-        return Qs + fs - this.loopMs * Math.floor(fs / this.loopMs)
+      pathTime(xx) {
+        const Hx = this.nodes[0].timeMs;
+        if (this.loopMs <= 0 || xx <= Hx) return xx;
+        const Ox = xx - Hx;
+        return Hx + Ox - this.loopMs * Math.floor(Ox / this.loopMs)
       }
-      findSegment(ss) {
-        const Qs = this.nodes,
-          fs = this.segment;
-        let Ts = fs.index;
-        for (ss < Qs[Ts].timeMs && (Ts = 0); Ts < Qs.length - 2 && Qs[Ts + 1].timeMs <= ss;) Ts++;
-        const ws = Math.min(Ts + 1, Qs.length - 1),
-          Ks = Qs[ws].timeMs - Qs[Ts].timeMs;
-        return fs.index = Ts, fs.toIndex = ws, fs.segmentMs = Ks, fs.u = Ks > 0 ? (0, Ds.l)((ss - Qs[Ts].timeMs) / Ks, Qs[Ts].easing) : 1, fs.curved = this.smooth && Ks > 0, fs.beforeIndex = this.prevNodes[Ts], fs.afterIndex = this.nextNodes[ws], fs.beforeMs = this.prevGaps[Ts], fs.afterMs = this.nextGaps[ws], fs
+      findSegment(xx) {
+        const Hx = this.nodes,
+          Ox = this.segment;
+        let rx = Ox.index;
+        for (xx < Hx[rx].timeMs && (rx = 0); rx < Hx.length - 2 && Hx[rx + 1].timeMs <= xx;) rx++;
+        const Kx = Math.min(rx + 1, Hx.length - 1),
+          cx = Hx[Kx].timeMs - Hx[rx].timeMs;
+        return Ox.index = rx, Ox.toIndex = Kx, Ox.segmentMs = cx, Ox.u = cx > 0 ? (0, hx.m)((xx - Hx[rx].timeMs) / cx, Hx[rx].easing) : 1, Ox.curved = this.smooth && cx > 0, Ox.beforeIndex = this.prevNodes[rx], Ox.afterIndex = this.nextNodes[Kx], Ox.beforeMs = this.prevGaps[rx], Ox.afterMs = this.nextGaps[Kx], Ox
       }
-      samplePosition(ss, Qs) {
+      samplePosition(xx, Hx) {
         const {
-          fromTangent: fs,
-          toTangent: Ts,
-          curved: ws
-        } = ss, Ds = this.nodes[ss.index].position, Ks = this.nodes[ss.toIndex].position;
-        Gs(this.velocities[ss.index], Ds, Ks, ss.segmentMs, ws, fs), Gs(this.velocities[ss.toIndex], Ds, Ks, ss.segmentMs, ws, Ts);
-        const ls = ss.u;
-        for (let Fs = 0; Fs < 3; Fs++) Qs[Fs] = ws ? ns(Ds[Fs], fs[Fs], Ks[Fs], Ts[Fs], ls) : Ds[Fs] + (Ks[Fs] - Ds[Fs]) * ls
+          fromTangent: Ox,
+          toTangent: rx,
+          curved: Kx
+        } = xx, hx = this.nodes[xx.index].position, cx = this.nodes[xx.toIndex].position;
+        zx(this.velocities[xx.index], hx, cx, xx.segmentMs, Kx, Ox), zx(this.velocities[xx.toIndex], hx, cx, xx.segmentMs, Kx, rx);
+        const Jx = xx.u;
+        for (let tx = 0; tx < 3; tx++) Hx[tx] = Kx ? Tx(hx[tx], Ox[tx], cx[tx], rx[tx], Jx) : hx[tx] + (cx[tx] - hx[tx]) * Jx
       }
-      fovAt(ss, Qs) {
-        var fs;
-        return null !== (fs = this.nodes[ss].keyframe.fov) && void 0 !== fs ? fs : Qs
+      fovAt(xx, Hx) {
+        var Ox;
+        return null !== (Ox = this.nodes[xx].keyframe.fov) && void 0 !== Ox ? Ox : Hx
       }
-      neighbour(ss, Qs) {
-        const fs = this.nodes.length - 1,
-          Ts = ss + Qs;
-        return Ts >= 0 && Ts <= fs ? Ts : this.loopMs <= 0 || fs < 2 ? -1 : Ts < 0 ? fs - 1 : 1
+      neighbour(xx, Hx) {
+        const Ox = this.nodes.length - 1,
+          rx = xx + Hx;
+        return rx >= 0 && rx <= Ox ? rx : this.loopMs <= 0 || Ox < 2 ? -1 : rx < 0 ? Ox - 1 : 1
       }
-      gapMs(ss, Qs) {
-        const fs = this.nodes.length - 1;
-        if (1 === Qs) {
-          const Qs = ss === fs ? 0 : ss;
-          return this.nodes[Qs + 1].timeMs - this.nodes[Qs].timeMs
+      gapMs(xx, Hx) {
+        const Ox = this.nodes.length - 1;
+        if (1 === Hx) {
+          const Hx = xx === Ox ? 0 : xx;
+          return this.nodes[Hx + 1].timeMs - this.nodes[Hx].timeMs
         }
-        const Ts = 0 === ss ? fs : ss;
-        return this.nodes[Ts].timeMs - this.nodes[Ts - 1].timeMs
+        const rx = 0 === xx ? Ox : xx;
+        return this.nodes[rx].timeMs - this.nodes[rx - 1].timeMs
       }
     }
 
-    function us(ss, Qs, fs) {
-      return null !== fs && Number.isFinite(fs) ? (ss.set(Qs, fs), fs) : ss.get(Qs)
+    function Qx(xx, Hx, Ox) {
+      return null !== Ox && Number.isFinite(Ox) ? (xx.set(Hx, Ox), Ox) : xx.get(Hx)
     }
-    class Is {
-      constructor(ss) {
-        this.tH = ss, this.lastFeet = new Map, this.lastAimPoints = new Map, this.lastHeadings = new Map, this.lastPitches = new Map, this.lastLookHeadings = new Map, this.readFeet = void 0, this.readAimPoint = void 0, this.readFeet = Qs => ss.getEntityPosition(Qs), this.readAimPoint = Qs => ss.getEntityAimPoint(Qs)
+    class mx {
+      constructor(xx) {
+        this.Ki = xx, this.lastFeet = new Map, this.lastAimPoints = new Map, this.lastHeadings = new Map, this.lastPitches = new Map, this.lastLookHeadings = new Map, this.readFeet = void 0, this.readAimPoint = void 0, this.readFeet = Hx => xx.getEntityPosition(Hx), this.readAimPoint = Hx => xx.getEntityAimPoint(Hx)
       }
-      aimPoint(ss) {
-        return "string" !== typeof ss ? (0, Fs.l)(ss, 3) ? ss : null : this.resolve(ss, this.readAimPoint, this.lastAimPoints)
+      aimPoint(xx) {
+        return "string" !== typeof xx ? (0, tx.r)(xx, 3) ? xx : null : this.resolve(xx, this.readAimPoint, this.lastAimPoints)
       }
-      currentAimPoint(ss) {
-        const Qs = "string" === typeof ss ? this.tH.getEntityAimPoint(ss) : ss;
-        return Qs && (0, Fs.l)(Qs, 3) ? Qs : null
+      currentAimPoint(xx) {
+        const Hx = "string" === typeof xx ? this.Ki.getEntityAimPoint(xx) : xx;
+        return Hx && (0, tx.r)(Hx, 3) ? Hx : null
       }
-      feetPosition(ss) {
-        return this.resolve(ss, this.readFeet, this.lastFeet)
+      feetPosition(xx) {
+        return this.resolve(xx, this.readFeet, this.lastFeet)
       }
-      heading(ss) {
-        const Qs = us(this.lastHeadings, ss, this.tH.getEntityHeading(ss));
-        return void 0 !== Qs ? Qs : ss === this.tH.localPlayerId ? 0 : this.heading(this.tH.localPlayerId)
+      heading(xx) {
+        const Hx = Qx(this.lastHeadings, xx, this.Ki.getEntityHeading(xx));
+        return void 0 !== Hx ? Hx : xx === this.Ki.localPlayerId ? 0 : this.heading(this.Ki.localPlayerId)
       }
-      pitch(ss) {
-        var Qs;
-        return null !== (Qs = us(this.lastPitches, ss, this.tH.getEntityPitch(ss))) && void 0 !== Qs ? Qs : 0
+      pitch(xx) {
+        var Hx;
+        return null !== (Hx = Qx(this.lastPitches, xx, this.Ki.getEntityPitch(xx))) && void 0 !== Hx ? Hx : 0
       }
-      lookHeading(ss) {
-        var Qs;
-        return null !== (Qs = us(this.lastLookHeadings, ss, this.tH.getEntityLookHeading(ss))) && void 0 !== Qs ? Qs : this.heading(ss)
+      lookHeading(xx) {
+        var Hx;
+        return null !== (Hx = Qx(this.lastLookHeadings, xx, this.Ki.getEntityLookHeading(xx))) && void 0 !== Hx ? Hx : this.heading(xx)
       }
-      resolve(ss, Qs, fs) {
-        const Ts = Qs(ss);
-        let ws = fs.get(ss);
-        return Ts && (0, Fs.l)(Ts, 3) ? (ws || (ws = [0, 0, 0], fs.set(ss, ws)), ws[0] = Ts[0], ws[1] = Ts[1], ws[2] = Ts[2], ws) : ws || (ss === this.tH.localPlayerId ? null : this.resolve(this.tH.localPlayerId, Qs, fs))
+      resolve(xx, Hx, Ox) {
+        const rx = Hx(xx);
+        let Kx = Ox.get(xx);
+        return rx && (0, tx.r)(rx, 3) ? (Kx || (Kx = [0, 0, 0], Ox.set(xx, Kx)), Kx[0] = rx[0], Kx[1] = rx[1], Kx[2] = rx[2], Kx) : Kx || (xx === this.Ki.localPlayerId ? null : this.resolve(this.Ki.localPlayerId, Hx, Ox))
       }
     }
-    const ps = 20 * Math.PI / 180,
-      xs = Math.cos(ps);
-    class qs {
+    const sx = 20 * Math.PI / 180,
+      nx = Math.cos(sx);
+    class lx {
       constructor() {
         this.distance = -1, this.nearest = new Float64Array(8).fill(1 / 0), this.nearestDir = new Float64Array(24), this.slice = 0, this.sliceLeftMs = 50
       }
-      update(ss, Qs, fs, Ts) {
-        this.advance(Ts);
-        const ws = this.slice;
-        ss < Qs && (ss < this.nearest[ws] || !this.holdsAlong(ws, fs)) && (this.nearest[ws] = ss, this.nearestDir.set(fs, 3 * ws));
-        let Ds = Math.min(ss, Qs);
-        for (let Fs = 0; Fs < 8; Fs++) this.nearest[Fs] < Ds && this.holdsAlong(Fs, fs) && (Ds = this.nearest[Fs]);
-        const Ks = this.distance,
-          ls = Ks < 0 || Ds <= Ks ? Ds : Ds + (Ks - Ds) * Math.exp(-Ts / 150);
-        return Qs - ls < .001 ? (this.reset(), Qs) : (this.distance = ls, ls)
+      update(xx, Hx, Ox, rx) {
+        this.advance(rx);
+        const Kx = this.slice;
+        xx < Hx && (xx < this.nearest[Kx] || !this.holdsAlong(Kx, Ox)) && (this.nearest[Kx] = xx, this.nearestDir.set(Ox, 3 * Kx));
+        let hx = Math.min(xx, Hx);
+        for (let tx = 0; tx < 8; tx++) this.nearest[tx] < hx && this.holdsAlong(tx, Ox) && (hx = this.nearest[tx]);
+        const cx = this.distance,
+          Jx = cx < 0 || hx <= cx ? hx : hx + (cx - hx) * Math.exp(-rx / 150);
+        return Hx - Jx < .001 ? (this.reset(), Hx) : (this.distance = Jx, Jx)
       }
       reset() {
         this.distance = -1, this.clearHold()
       }
-      RJ(ss) {
-        this.distance = ss.distance, this.nearest.set(ss.nearest), this.nearestDir.set(ss.nearestDir), this.slice = ss.slice, this.sliceLeftMs = ss.sliceLeftMs
+      xR(xx) {
+        this.distance = xx.distance, this.nearest.set(xx.nearest), this.nearestDir.set(xx.nearestDir), this.slice = xx.slice, this.sliceLeftMs = xx.sliceLeftMs
       }
       clearHold() {
         this.nearest.fill(1 / 0), this.slice = 0, this.sliceLeftMs = 50
       }
-      holdsAlong(ss, Qs) {
-        const fs = 3 * ss;
-        return Qs[0] * this.nearestDir[fs] + Qs[1] * this.nearestDir[fs + 1] + Qs[2] * this.nearestDir[fs + 2] >= xs
+      holdsAlong(xx, Hx) {
+        const Ox = 3 * xx;
+        return Hx[0] * this.nearestDir[Ox] + Hx[1] * this.nearestDir[Ox + 1] + Hx[2] * this.nearestDir[Ox + 2] >= nx
       }
-      advance(ss) {
-        if (ss >= 400) this.clearHold();
+      advance(xx) {
+        if (xx >= 400) this.clearHold();
         else
-          for (this.sliceLeftMs -= ss; this.sliceLeftMs <= 0;) this.slice = (this.slice + 1) % 8, this.nearest[this.slice] = 1 / 0, this.sliceLeftMs += 50
+          for (this.sliceLeftMs -= xx; this.sliceLeftMs <= 0;) this.slice = (this.slice + 1) % 8, this.nearest[this.slice] = 1 / 0, this.sliceLeftMs += 50
       }
     }
 
-    function ms(ss) {
+    function ex(xx) {
       return {
-        heading: ss.heading,
-        pitch: ss.pitch
+        heading: xx.heading,
+        pitch: xx.pitch
       }
     }
 
-    function is(ss, Qs) {
-      Number.isFinite(ss.heading) && Number.isFinite(ss.pitch) || (0, ws.l)(Qs, ss)
+    function px(xx, Hx) {
+      Number.isFinite(xx.heading) && Number.isFinite(xx.pitch) || (0, Kx.k)(Hx, xx)
     }
 
-    function Vs(ss, Qs, fs, Ts, Ds) {
-      if (Qs) return void(0, ws.p)(Qs, Ds);
-      const Ks = Ts.aimPoint(fs);
-      Ks && (0, ws.v)(ss, Ks, Ds)
+    function Ex(xx, Hx, Ox, rx, hx) {
+      if (Hx) return void(0, Kx.o)(Hx, hx);
+      const cx = rx.aimPoint(Ox);
+      cx && (0, Kx.x)(xx, cx, hx)
     }
-    class Es {
-      constructor(ss, Qs, fs, Ts) {
-        this.settings = ss, this.tH = Qs, this.targets = fs, this.base = void 0, this.base = ms(Ts)
+    class Rx {
+      constructor(xx, Hx, Ox, rx) {
+        this.settings = xx, this.Ki = Hx, this.targets = Ox, this.base = void 0, this.base = ex(rx)
       }
-      update(ss, Qs, fs) {
-        var Ts;
-        const ws = this.settings;
-        (0, Fs.g)(ws.position, fs.position), Vs(ws.position, ws.lookDirection, null !== (Ts = ws.lookAt) && void 0 !== Ts ? Ts : this.tH.localPlayerId, this.targets, this.base), Qs.apply(this.base, fs), fs.fov = Bs(ws, this.tH)
+      update(xx, Hx, Ox) {
+        var rx;
+        const Kx = this.settings;
+        (0, tx.i)(Kx.position, Ox.position), Ex(Kx.position, Kx.lookDirection, null !== (rx = Kx.lookAt) && void 0 !== rx ? rx : this.Ki.localPlayerId, this.targets, this.base), Hx.apply(this.base, Ox), Ox.fov = Xx(Kx, this.Ki)
       }
-      continueFrom(ss) {
-        ss instanceof Es && (0, ws.l)(ss.base, this.base)
+      continueFrom(xx) {
+        xx instanceof Rx && (0, Kx.k)(xx.base, this.base)
       }
-      reset(ss) {
-        is(this.base, ss)
+      reset(xx) {
+        px(this.base, xx)
       }
     }
-    class zs {
-      constructor(ss, Qs, fs, Ts) {
-        this.settings = ss, this.tH = Qs, this.targets = fs, this.base = void 0, this.goal = void 0, this.lastFeet = [0, 0, 0], this.foundFeet = !1, this.smoothed = [0, 0, 0], this.vM = [0, 0, 0], this.started = !1, this.pull = new qs, this.toCamera = [0, 0, 0], this.aimOrigin = [0, 0, 0], this.eyeHeading = NaN, this.eyePitch = NaN, this.base = ms(Ts), this.goal = [...Ts.position]
+    class Ux {
+      constructor(xx, Hx, Ox, rx) {
+        this.settings = xx, this.Ki = Hx, this.targets = Ox, this.base = void 0, this.goal = void 0, this.lastFeet = [0, 0, 0], this.foundFeet = !1, this.smoothed = [0, 0, 0], this.sN = [0, 0, 0], this.started = !1, this.pull = new lx, this.toCamera = [0, 0, 0], this.aimOrigin = [0, 0, 0], this.eyeHeading = NaN, this.eyePitch = NaN, this.base = ex(rx), this.goal = [...rx.position]
       }
-      update(ss, Qs, fs) {
-        var Ts, Ds;
-        const Ks = this.settings,
-          ls = null !== (Ts = Ks.target) && void 0 !== Ts ? Ts : this.tH.localPlayerId,
-          vs = this.targets.feetPosition(ls),
-          Us = "eye" === Ks.anchor;
-        let Hs = !1;
-        var as;
-        vs && (Hs = this.foundFeet && cs(this.lastFeet, vs) > 32 + .1 * ss, (0, Fs.g)(vs, this.lastFeet), this.foundFeet = !0, this.placeGoal(null !== (as = Us ? this.targets.aimPoint(ls) : null) && void 0 !== as ? as : vs, ls));
-        const As = null !== (Ds = Ks.smoothMs) && void 0 !== Ds ? Ds : 0;
-        !this.started || As < 1 || Hs ? ((0, Fs.g)(this.goal, this.smoothed), this.vM.fill(0), this.started = !0) : Os(this.smoothed, this.vM, this.goal, As, ss), Hs && this.pull.reset(), (0, Fs.g)(this.smoothed, fs.position);
-        const Ms = !0 === Ks.avoidTerrain ? this.pullIn(ls, ss, fs) : 1;
-        let ys = this.goal;
-        if ("target" === Ks.offsetSpace) ys = fs.position;
-        else if (Ms < 1) {
-          ys = this.aimOrigin;
-          for (let ss = 0; ss < 3; ss++) ys[ss] = fs.position[ss] + (this.goal[ss] - this.smoothed[ss]) * Ms
+      update(xx, Hx, Ox) {
+        var rx, hx;
+        const cx = this.settings,
+          Jx = null !== (rx = cx.target) && void 0 !== rx ? rx : this.Ki.localPlayerId,
+          Sx = this.targets.feetPosition(Jx),
+          Dx = "eye" === cx.anchor;
+        let ox = !1;
+        var ix;
+        Sx && (ox = this.foundFeet && Px(this.lastFeet, Sx) > 32 + .1 * xx, (0, tx.i)(Sx, this.lastFeet), this.foundFeet = !0, this.placeGoal(null !== (ix = Dx ? this.targets.aimPoint(Jx) : null) && void 0 !== ix ? ix : Sx, Jx));
+        const jx = null !== (hx = cx.smoothMs) && void 0 !== hx ? hx : 0;
+        !this.started || jx < 1 || ox ? ((0, tx.i)(this.goal, this.smoothed), this.sN.fill(0), this.started = !0) : Ix(this.smoothed, this.sN, this.goal, jx, xx), ox && this.pull.reset(), (0, tx.i)(this.smoothed, Ox.position);
+        const Nx = !0 === cx.avoidTerrain ? this.pullIn(Jx, xx, Ox) : 1;
+        let Ax = this.goal;
+        if ("target" === cx.offsetSpace) Ax = Ox.position;
+        else if (Nx < 1) {
+          Ax = this.aimOrigin;
+          for (let xx = 0; xx < 3; xx++) Ax[xx] = Ox.position[xx] + (this.goal[xx] - this.smoothed[xx]) * Nx
         }
-        if (Us && !Ks.lookDirection && void 0 === Ks.lookAt) {
-          const Qs = this.targets.lookHeading(ls),
-            fs = this.targets.pitch(ls),
-            Ts = 1 - Math.exp(-ss / 50),
-            Ds = (0, ws.z)(this.eyeHeading + (0, ws.C)(this.eyeHeading, Qs) * Ts),
-            Ks = this.eyePitch + (fs - this.eyePitch) * Ts,
-            Fs = ls !== this.tH.localPlayerId && Number.isFinite(Ds) && Number.isFinite(Ks) && !Hs;
-          this.eyeHeading = Fs ? Ds : (0, ws.z)(Qs), this.eyePitch = Fs ? Ks : fs, this.base.heading = this.eyeHeading, this.base.pitch = this.eyePitch
+        if (Dx && !cx.lookDirection && void 0 === cx.lookAt) {
+          const Hx = this.targets.lookHeading(Jx),
+            Ox = this.targets.pitch(Jx),
+            rx = 1 - Math.exp(-xx / 50),
+            hx = (0, Kx.z)(this.eyeHeading + (0, Kx.B)(this.eyeHeading, Hx) * rx),
+            cx = this.eyePitch + (Ox - this.eyePitch) * rx,
+            tx = Jx !== this.Ki.localPlayerId && Number.isFinite(hx) && Number.isFinite(cx) && !ox;
+          this.eyeHeading = tx ? hx : (0, Kx.z)(Hx), this.eyePitch = tx ? cx : Ox, this.base.heading = this.eyeHeading, this.base.pitch = this.eyePitch
         } else {
-          var es;
-          this.eyeHeading = NaN, this.eyePitch = NaN, Vs(ys, Ks.lookDirection, null !== (es = Ks.lookAt) && void 0 !== es ? es : ls, this.targets, this.base)
+          var fx;
+          this.eyeHeading = NaN, this.eyePitch = NaN, Ex(Ax, cx.lookDirection, null !== (fx = cx.lookAt) && void 0 !== fx ? fx : Jx, this.targets, this.base)
         }
-        Qs.apply(this.base, fs), fs.fov = Bs(Ks, this.tH)
+        Hx.apply(this.base, Ox), Ox.fov = Xx(cx, this.Ki)
       }
-      continueFrom(ss) {
-        ss instanceof zs && (0, Ts.z)(ss.settings.target, this.settings.target) && ((0, ws.l)(ss.base, this.base), (0, Fs.g)(ss.goal, this.goal), (0, Fs.g)(ss.lastFeet, this.lastFeet), this.foundFeet = ss.foundFeet, (0, Fs.g)(ss.smoothed, this.smoothed), (0, Fs.g)(ss.vM, this.vM), this.started = ss.started, this.eyeHeading = ss.eyeHeading, this.eyePitch = ss.eyePitch, !0 === ss.settings.avoidTerrain && this.pull.RJ(ss.pull))
+      continueFrom(xx) {
+        xx instanceof Ux && (0, rx.t)(xx.settings.target, this.settings.target) && ((0, Kx.k)(xx.base, this.base), (0, tx.i)(xx.goal, this.goal), (0, tx.i)(xx.lastFeet, this.lastFeet), this.foundFeet = xx.foundFeet, (0, tx.i)(xx.smoothed, this.smoothed), (0, tx.i)(xx.sN, this.sN), this.started = xx.started, this.eyeHeading = xx.eyeHeading, this.eyePitch = xx.eyePitch, !0 === xx.settings.avoidTerrain && this.pull.xR(xx.pull))
       }
-      reset(ss) {
-        is(this.base, ss), this.vM.fill(0), this.started = !1, this.pull.reset(), this.eyeHeading = NaN, this.eyePitch = NaN
+      reset(xx) {
+        px(this.base, xx), this.sN.fill(0), this.started = !1, this.pull.reset(), this.eyeHeading = NaN, this.eyePitch = NaN
       }
-      pullIn(ss, Qs, fs) {
-        const Ts = this.targets.aimPoint(ss),
-          ws = fs.position,
-          Ds = Ts ? cs(Ts, ws) : NaN;
-        if (!Ts || !(Ds > 0)) return this.pull.reset(), 1;
-        const Ks = this.toCamera;
-        for (let Fs = 0; Fs < 3; Fs++) Ks[Fs] = (ws[Fs] - Ts[Fs]) / Ds;
-        const ls = this.pull.update(function(ss, Qs, fs, Ts) {
-          const ws = ss.raycastTerrain(Qs, fs, Ts);
-          return null !== ws && Number.isFinite(ws) ? Math.min(Ts, Math.max(0, ws - .2)) : Ts
-        }(this.tH, Ts, Ks, Ds), Ds, Ks, Qs);
-        if (ls >= Ds) return 1;
-        for (let Fs = 0; Fs < 3; Fs++) ws[Fs] = Ts[Fs] + Ks[Fs] * ls;
-        return ls / Ds
+      pullIn(xx, Hx, Ox) {
+        const rx = this.targets.aimPoint(xx),
+          Kx = Ox.position,
+          hx = rx ? Px(rx, Kx) : NaN;
+        if (!rx || !(hx > 0)) return this.pull.reset(), 1;
+        const cx = this.toCamera;
+        for (let tx = 0; tx < 3; tx++) cx[tx] = (Kx[tx] - rx[tx]) / hx;
+        const Jx = this.pull.update(function(xx, Hx, Ox, rx) {
+          const Kx = xx.raycastTerrain(Hx, Ox, rx);
+          return null !== Kx && Number.isFinite(Kx) ? Math.min(rx, Math.max(0, Kx - .2)) : rx
+        }(this.Ki, rx, cx, hx), hx, cx, Hx);
+        if (Jx >= hx) return 1;
+        for (let tx = 0; tx < 3; tx++) Kx[tx] = rx[tx] + cx[tx] * Jx;
+        return Jx / hx
       }
-      placeGoal(ss, Qs) {
-        const fs = this.settings.offset;
-        let Ts = fs[0],
-          ws = fs[2];
+      placeGoal(xx, Hx) {
+        const Ox = this.settings.offset;
+        let rx = Ox[0],
+          Kx = Ox[2];
         if ("target" === this.settings.offsetSpace) {
-          const ss = this.targets.heading(Qs),
-            Ds = Math.cos(ss),
-            Ks = Math.sin(ss);
-          Ts = fs[0] * Ds + fs[2] * Ks, ws = -fs[0] * Ks + fs[2] * Ds
+          const xx = this.targets.heading(Hx),
+            hx = Math.cos(xx),
+            cx = Math.sin(xx);
+          rx = Ox[0] * hx + Ox[2] * cx, Kx = -Ox[0] * cx + Ox[2] * hx
         }
-        this.goal[0] = ss[0] + Ts, this.goal[1] = ss[1] + fs[1], this.goal[2] = ss[2] + ws
+        this.goal[0] = xx[0] + rx, this.goal[1] = xx[1] + Ox[1], this.goal[2] = xx[2] + Kx
       }
     }
-    class Ys {
-      constructor(ss, Qs, fs, Ts) {
-        var ws, Ds;
-        this.settings = ss, this.tH = Qs, this.sampler = void 0, this.base = void 0, this.resolveTarget = void 0, this.elapsedMs = 0, this.sampler = ss.keyframes.length > 0 ? new rs(ss.keyframes, null === (ws = ss.smooth) || void 0 === ws || ws, null !== (Ds = ss.loop) && void 0 !== Ds && Ds) : null, this.base = (0, Fs.f)(Ts, (0, Fs.i)()), this.resolveTarget = ss => fs.aimPoint(ss)
+    class qx {
+      constructor(xx, Hx, Ox, rx) {
+        var Kx, hx;
+        this.settings = xx, this.Ki = Hx, this.sampler = void 0, this.base = void 0, this.resolveTarget = void 0, this.elapsedMs = 0, this.sampler = xx.keyframes.length > 0 ? new Mx(xx.keyframes, null === (Kx = xx.smooth) || void 0 === Kx || Kx, null !== (hx = xx.loop) && void 0 !== hx && hx) : null, this.base = (0, tx.g)(rx, (0, tx.l)()), this.resolveTarget = xx => Ox.aimPoint(xx)
       }
-      update(ss, Qs, fs) {
-        this.elapsedMs += ss;
-        const Ts = Bs(this.settings, this.tH);
-        this.sampler ? this.sampler.sample(this.elapsedMs, this.resolveTarget, Ts, this.base) : this.base.fov = Ts, (0, Fs.g)(this.base.position, fs.position), fs.fov = this.base.fov, Qs.apply(this.base, fs)
+      update(xx, Hx, Ox) {
+        this.elapsedMs += xx;
+        const rx = Xx(this.settings, this.Ki);
+        this.sampler ? this.sampler.sample(this.elapsedMs, this.resolveTarget, rx, this.base) : this.base.fov = rx, (0, tx.i)(this.base.position, Ox.position), Ox.fov = this.base.fov, Hx.apply(this.base, Ox)
       }
-      continueFrom(ss) {
-        ss instanceof Ys && (0, Ts.z)(ss.settings.keyframes, this.settings.keyframes) && (this.elapsedMs = ss.elapsedMs, (0, Fs.f)(ss.base, this.base))
+      continueFrom(xx) {
+        xx instanceof qx && (0, rx.t)(xx.settings.keyframes, this.settings.keyframes) && (this.elapsedMs = xx.elapsedMs, (0, tx.g)(xx.base, this.base))
       }
-      reset(ss) {
-        is(this.base, ss), Number.isFinite(this.elapsedMs) || (this.elapsedMs = 0)
+      reset(xx) {
+        px(this.base, xx), Number.isFinite(this.elapsedMs) || (this.elapsedMs = 0)
       }
     }
 
-    function gs(ss, Qs) {
-      return (0, Ts.C)(ss, Qs)
+    function Lx(xx, Hx) {
+      return (0, rx.w)(xx, Hx)
     }
-    class bs {
-      constructor(ss, Qs, fs) {
-        var Ts;
-        this.settings = ss, this.tH = Qs, this.pose = void 0, this.lastGoodPose = void 0, this.look = void 0, this.targets = void 0, this.mode = void 0, this.warnedNonFinite = !1;
-        const ws = null !== fs && fs.settings.mode === ss.mode,
-          Ds = ws ? fs.pose : Qs.getDefaultPose();
-        this.pose = (0, Fs.f)(Ds, (0, Fs.i)()), this.lastGoodPose = (0, Fs.f)(ws ? fs.lastGoodPose : Ds, (0, Fs.i)()), this.look = new Ms(ss.playerLook), this.targets = null !== (Ts = null === fs || void 0 === fs ? void 0 : fs.targets) && void 0 !== Ts ? Ts : new Is(Qs);
-        const Ks = (0, Fs.f)(Ds, (0, Fs.i)());
-        ws && fs.look.unapply(Ks, Ks), this.mode = function(ss, Qs, fs, Ts) {
-          switch (ss.mode) {
+    class Vx {
+      constructor(xx, Hx, Ox) {
+        var rx;
+        this.settings = xx, this.Ki = Hx, this.pose = void 0, this.lastGoodPose = void 0, this.look = void 0, this.targets = void 0, this.mode = void 0, this.warnedNonFinite = !1;
+        const Kx = null !== Ox && Ox.settings.mode === xx.mode,
+          hx = Kx ? Ox.pose : Hx.getDefaultPose();
+        this.pose = (0, tx.g)(hx, (0, tx.l)()), this.lastGoodPose = (0, tx.g)(Kx ? Ox.lastGoodPose : hx, (0, tx.l)()), this.look = new Nx(xx.playerLook), this.targets = null !== (rx = null === Ox || void 0 === Ox ? void 0 : Ox.targets) && void 0 !== rx ? rx : new mx(Hx);
+        const cx = (0, tx.g)(hx, (0, tx.l)());
+        Kx && Ox.look.unapply(cx, cx), this.mode = function(xx, Hx, Ox, rx) {
+          switch (xx.mode) {
             case "fixed":
-              return new Es(ss, Qs, fs, Ts);
+              return new Rx(xx, Hx, Ox, rx);
             case "follow":
-              return new zs(ss, Qs, fs, Ts);
+              return new Ux(xx, Hx, Ox, rx);
             case "path":
-              return new Ys(ss, Qs, fs, Ts);
+              return new qx(xx, Hx, Ox, rx);
             case "frame":
-              return new As(ss, Qs, fs, Ts)
+              return new jx(xx, Hx, Ox, rx)
           }
-        }(ss, Qs, this.targets, Ks), ws && (this.look.continueFrom(fs.look), this.mode.continueFrom(fs.mode))
+        }(xx, Hx, this.targets, cx), Kx && (this.look.continueFrom(Ox.look), this.mode.continueFrom(Ox.mode))
       }
-      update(ss, Qs) {
-        return this.look.update(ss, Qs), this.mode.update(ss, this.look, this.pose), (0, Fs.j)(this.pose) ? (0, Fs.f)(this.pose, this.lastGoodPose) : (this.warnedNonFinite || (console.warn("Scripted camera produced a non-finite pose; holding the last good one"), this.warnedNonFinite = !0), (0, Fs.f)(this.lastGoodPose, this.pose), this.mode.reset((0, Fs.j)(this.lastGoodPose) ? this.lastGoodPose : this.tH.getDefaultPose())), this.pose
+      update(xx, Hx) {
+        return this.look.update(xx, Hx), this.mode.update(xx, this.look, this.pose), (0, tx.n)(this.pose) ? (0, tx.g)(this.pose, this.lastGoodPose) : (this.warnedNonFinite || (console.warn("Scripted camera produced a non-finite pose; holding the last good one"), this.warnedNonFinite = !0), (0, tx.g)(this.lastGoodPose, this.pose), this.mode.reset((0, tx.n)(this.lastGoodPose) ? this.lastGoodPose : this.Ki.getDefaultPose())), this.pose
       }
     }
 
-    function Ws(ss) {
-      return [0, 0, ss[2], ss[3]]
+    function wx(xx) {
+      return [0, 0, xx[2], xx[3]]
     }
-    class Xs {
-      constructor(ss) {
-        this.tH = ss, this.settings = {
+    class Bx {
+      constructor(xx) {
+        this.Ki = xx, this.settings = {
           mode: "default"
-        }, this.pending = null, this.fade = new ls, this.shot = null, this.blend = null, this.mixed = (0, Fs.i)(), this.output = (0, Fs.i)(), this.hasOutput = !1, this.loadingPositions = [], this.loadingSlots = Array.from({
+        }, this.pending = null, this.fade = new Jx, this.shot = null, this.blend = null, this.mixed = (0, tx.l)(), this.output = (0, tx.l)(), this.hasOutput = !1, this.loadingPositions = [], this.loadingSlots = Array.from({
           length: 3
         }, (() => [0, 0, 0]))
       }
-      setSettings(ss) {
-        const Qs = (0, vs.d)(ss);
-        if ((0, Ts.z)(Qs, this.pending ? this.pending.settings : this.settings)) return;
-        const fs = gs(this.settings, Qs);
-        if (void 0 !== Qs.transition && !fs) return this.pending = {
-          settings: Qs,
-          shot: "default" === Qs.mode ? null : new bs(Qs, this.tH, null)
-        }, void this.fade.fadeOut(Qs.transition);
-        const ws = null !== this.pending;
-        this.pending = null, !ws && fs || this.fade.fadeIn(Ts.p.minTransitionFadeMs), this.show(Qs, !1)
+      setSettings(xx) {
+        const Hx = (0, Sx.c)(xx);
+        if ((0, rx.t)(Hx, this.pending ? this.pending.settings : this.settings)) return;
+        const Ox = Lx(this.settings, Hx);
+        if (void 0 !== Hx.transition && !Ox) return this.pending = {
+          settings: Hx,
+          shot: "default" === Hx.mode ? null : new Vx(Hx, this.Ki, null)
+        }, void this.fade.fadeOut(Hx.transition);
+        const Kx = null !== this.pending;
+        this.pending = null, !Kx && Ox || this.fade.fadeIn(rx.j.minTransitionFadeMs), this.show(Hx, !1)
       }
-      show(ss, Qs) {
-        var fs, ws;
-        if ((0, Ts.z)(ss, this.settings)) return;
-        const Ks = !Qs && gs(this.settings, ss);
-        this.settings = ss;
-        const ls = null !== this.blend && this.blend.elapsedMs > 0,
-          vs = (0, Fs.f)(this.hasOutput ? this.output : this.tH.getDefaultPose(), (0, Fs.i)());
-        if (this.shot = "default" === ss.mode ? null : new bs(ss, this.tH, Qs ? null : this.shot), Ks) return;
-        const Us = Qs || !this.shot && !this.hasOutput ? 0 : null !== (fs = ss.blendInMs) && void 0 !== fs ? fs : 0;
-        if (Us <= 0) return void(this.blend = null);
-        const Hs = (0, Ds.o)(null !== (ws = ss.blendEasing) && void 0 !== ws ? ws : "easeInOut");
+      show(xx, Hx) {
+        var Ox, Kx;
+        if ((0, rx.t)(xx, this.settings)) return;
+        const cx = !Hx && Lx(this.settings, xx);
+        this.settings = xx;
+        const Jx = null !== this.blend && this.blend.elapsedMs > 0,
+          Sx = (0, tx.g)(this.hasOutput ? this.output : this.Ki.getDefaultPose(), (0, tx.l)());
+        if (this.shot = "default" === xx.mode ? null : new Vx(xx, this.Ki, Hx ? null : this.shot), cx) return;
+        const Dx = Hx || !this.shot && !this.hasOutput ? 0 : null !== (Ox = xx.blendInMs) && void 0 !== Ox ? Ox : 0;
+        if (Dx <= 0) return void(this.blend = null);
+        const ox = (0, hx.q)(null !== (Kx = xx.blendEasing) && void 0 !== Kx ? Kx : "easeInOut");
         this.blend = {
-          from: vs,
+          from: Sx,
           fromScripted: this.hasOutput,
           headingDelta: NaN,
           elapsedMs: 0,
-          durationMs: Us,
-          easing: ls ? Ws(Hs) : Hs
+          durationMs: Dx,
+          easing: Jx ? wx(ox) : ox
         }
       }
       getSettings() {
@@ -916,66 +916,66 @@ export const modules = {
       isActive() {
         return null !== this.shot || null !== this.blend
       }
-      update(ss, Qs) {
-        const fs = Number.isFinite(ss) && ss > 0 ? ss : 0;
-        if (this.fade.advance(fs) && null !== this.pending) {
+      update(xx, Hx) {
+        const Ox = Number.isFinite(xx) && xx > 0 ? xx : 0;
+        if (this.fade.advance(Ox) && null !== this.pending) {
           const {
-            settings: ss
+            settings: xx
           } = this.pending;
-          this.pending = null, this.show(ss, !0)
+          this.pending = null, this.show(xx, !0)
         }
         this.loadingPositions.length = 0;
-        const Ts = this.pending;
-        if (null !== Ts && void 0 !== Ts && Ts.shot) {
-          const ss = "path" === Ts.settings.mode ? 0 : fs;
-          this.noteLoadingPosition(Ts.shot.update(ss, Fs.e).position)
+        const rx = this.pending;
+        if (null !== rx && void 0 !== rx && rx.shot) {
+          const xx = "path" === rx.settings.mode ? 0 : Ox;
+          this.noteLoadingPosition(rx.shot.update(xx, tx.c).position)
         }
         if (!this.isActive()) return this.hasOutput = !1, null;
-        const Ks = this.shot ? this.shot.update(fs, Qs) : this.tH.getDefaultPose();
-        this.shot && this.noteLoadingPosition(Ks.position);
-        const ls = this.blend;
-        if (!ls) return this.writeOutput(Ks);
-        ls.elapsedMs += fs;
-        const vs = Math.min(1, ls.elapsedMs / ls.durationMs);
-        if (ls.headingDelta = Number.isFinite(ls.headingDelta) ? (0, ws.E)(ls.headingDelta, Ks.heading - ls.from.heading) : (0, ws.C)(ls.from.heading, Ks.heading), (0, Fs.o)(ls.from, Ks, ls.headingDelta, (0, Ds.l)(vs, ls.easing), this.mixed), vs >= 1) {
+        const cx = this.shot ? this.shot.update(Ox, Hx) : this.Ki.getDefaultPose();
+        this.shot && this.noteLoadingPosition(cx.position);
+        const Jx = this.blend;
+        if (!Jx) return this.writeOutput(cx);
+        Jx.elapsedMs += Ox;
+        const Sx = Math.min(1, Jx.elapsedMs / Jx.durationMs);
+        if (Jx.headingDelta = Number.isFinite(Jx.headingDelta) ? (0, Kx.F)(Jx.headingDelta, cx.heading - Jx.from.heading) : (0, Kx.B)(Jx.from.heading, cx.heading), (0, tx.s)(Jx.from, cx, Jx.headingDelta, (0, hx.m)(Sx, Jx.easing), this.mixed), Sx >= 1) {
           if (this.blend = null, !this.shot) return this.hasOutput = !1, null
-        } else ls.fromScripted && this.noteLoadingPosition(ls.from.position);
+        } else Jx.fromScripted && this.noteLoadingPosition(Jx.from.position);
         return this.writeOutput(this.mixed)
       }
-      noteLoadingPosition(ss) {
-        if (ss.every(Number.isFinite)) {
-          const Qs = this.loadingPositions;
-          Qs.push((0, Fs.g)(ss, this.loadingSlots[Qs.length]))
+      noteLoadingPosition(xx) {
+        if (xx.every(Number.isFinite)) {
+          const Hx = this.loadingPositions;
+          Hx.push((0, tx.i)(xx, this.loadingSlots[Hx.length]))
         }
       }
-      writeOutput(ss) {
-        const Qs = this.output;
-        (0, Fs.j)(ss) ? (0, Fs.f)(ss, Qs) : this.hasOutput || (0, Fs.f)(this.tH.getDefaultPose(), Qs), Qs.pitch = (0, ws.h)(Qs.pitch);
-        const fs = this.tH.getDefaultFov(),
-          Ds = Number.isFinite(fs) && fs > 0 && fs < 180,
-          Ks = Ds ? Math.min(Ts.p.minFov, fs) : Ts.p.minFov,
-          ls = Ds ? Math.max(Ts.p.maxFov, fs) : Ts.p.maxFov;
-        return Qs.fov = Number.isFinite(Qs.fov) ? Math.min(ls, Math.max(Ks, Qs.fov)) : ls, this.hasOutput = !0, Qs
+      writeOutput(xx) {
+        const Hx = this.output;
+        (0, tx.n)(xx) ? (0, tx.g)(xx, Hx) : this.hasOutput || (0, tx.g)(this.Ki.getDefaultPose(), Hx), Hx.pitch = (0, Kx.i)(Hx.pitch);
+        const Ox = this.Ki.getDefaultFov(),
+          hx = Number.isFinite(Ox) && Ox > 0 && Ox < 180,
+          cx = hx ? Math.min(rx.j.minFov, Ox) : rx.j.minFov,
+          Jx = hx ? Math.max(rx.j.maxFov, Ox) : rx.j.maxFov;
+        return Hx.fov = Number.isFinite(Hx.fov) ? Math.min(Jx, Math.max(cx, Hx.fov)) : Jx, this.hasOutput = !0, Hx
       }
     }
   },
-  41246: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => ws,
-      f: () => ls,
-      g: () => Ks,
-      i: () => Ds,
-      j: () => vs,
-      l: () => Fs,
-      o: () => Us
+  41570: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => Kx,
+      g: () => Jx,
+      i: () => cx,
+      l: () => hx,
+      n: () => Sx,
+      r: () => tx,
+      s: () => Dx
     });
-    var Ts = fs(38725);
-    const ws = {
-      Qq: 0,
-      wq: 0
+    var rx = Ox(39091);
+    const Kx = {
+      vU: 0,
+      hq: 0
     };
 
-    function Ds() {
+    function hx() {
       return {
         position: [0, 0, 0],
         heading: 0,
@@ -984,186 +984,186 @@ export const modules = {
       }
     }
 
-    function Ks(ss, Qs) {
-      return Qs[0] = ss[0], Qs[1] = ss[1], Qs[2] = ss[2], Qs
+    function cx(xx, Hx) {
+      return Hx[0] = xx[0], Hx[1] = xx[1], Hx[2] = xx[2], Hx
     }
 
-    function ls(ss, Qs) {
-      return Ks(ss.position, Qs.position), Qs.heading = ss.heading, Qs.pitch = ss.pitch, Qs.fov = ss.fov, Qs
+    function Jx(xx, Hx) {
+      return cx(xx.position, Hx.position), Hx.heading = xx.heading, Hx.pitch = xx.pitch, Hx.fov = xx.fov, Hx
     }
 
-    function Fs(ss, Qs) {
-      return Array.isArray(ss) && ss.length === Qs && ss.every(Number.isFinite)
+    function tx(xx, Hx) {
+      return Array.isArray(xx) && xx.length === Hx && xx.every(Number.isFinite)
     }
 
-    function vs(ss) {
-      return Fs(ss.position, 3) && Number.isFinite(ss.heading) && Number.isFinite(ss.pitch) && Number.isFinite(ss.fov)
+    function Sx(xx) {
+      return tx(xx.position, 3) && Number.isFinite(xx.heading) && Number.isFinite(xx.pitch) && Number.isFinite(xx.fov)
     }
 
-    function Us(ss, Qs, fs, ws, Ds) {
-      for (let Ts = 0; Ts < 3; Ts++) Ds.position[Ts] = ss.position[Ts] + (Qs.position[Ts] - ss.position[Ts]) * ws;
-      return Ds.heading = (0, Ts.z)(ss.heading + fs * ws), Ds.pitch = ss.pitch + (Qs.pitch - ss.pitch) * ws, Ds.fov = ss.fov + (Qs.fov - ss.fov) * ws, Ds
+    function Dx(xx, Hx, Ox, Kx, hx) {
+      for (let rx = 0; rx < 3; rx++) hx.position[rx] = xx.position[rx] + (Hx.position[rx] - xx.position[rx]) * Kx;
+      return hx.heading = (0, rx.z)(xx.heading + Ox * Kx), hx.pitch = xx.pitch + (Hx.pitch - xx.pitch) * Kx, hx.fov = xx.fov + (Hx.fov - xx.fov) * Kx, hx
     }
   },
-  41265: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => ks,
-      e: () => Bs
+  41588: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => Yx,
+      d: () => Xx
     });
-    var Ts = fs(41262),
-      ws = fs(41246);
-    const Ds = Ts.h,
-      Ks = Ts.r,
-      ls = Ts.l;
+    var rx = Ox(41579),
+      Kx = Ox(41570);
+    const hx = rx.g,
+      cx = rx.l,
+      Jx = rx.i;
 
-    function Fs(ss, Qs, fs, Ts) {
-      return Number.isFinite(ss) ? Math.min(fs, Math.max(Qs, ss)) : Ts
+    function tx(xx, Hx, Ox, rx) {
+      return Number.isFinite(xx) ? Math.min(Ox, Math.max(Hx, xx)) : rx
     }
 
-    function vs(ss, Qs, fs) {
-      return void 0 !== ss && Number.isFinite(ss) ? Math.min(fs, Math.max(Qs, ss)) : void 0
+    function Sx(xx, Hx, Ox) {
+      return void 0 !== xx && Number.isFinite(xx) ? Math.min(Ox, Math.max(Hx, xx)) : void 0
     }
 
-    function Us(ss) {
-      const Qs = Ts.p.maxCoordinate;
-      return [Math.min(Qs, Math.max(-Qs, ss[0])), Math.min(Qs, Math.max(-Qs, ss[1])), Math.min(Qs, Math.max(-Qs, ss[2]))]
+    function Dx(xx) {
+      const Hx = rx.j.maxCoordinate;
+      return [Math.min(Hx, Math.max(-Hx, xx[0])), Math.min(Hx, Math.max(-Hx, xx[1])), Math.min(Hx, Math.max(-Hx, xx[2]))]
     }
 
-    function Hs(ss) {
-      return "string" === typeof ss ? ss : (0, ws.l)(ss, 3) ? Us(ss) : void 0
+    function ox(xx) {
+      return "string" === typeof xx ? xx : (0, Kx.r)(xx, 3) ? Dx(xx) : void 0
     }
-    const as = new RegExp(Ts.v);
+    const ix = new RegExp(rx.p);
 
-    function Bs(ss) {
-      return "string" === typeof ss && as.test(ss)
+    function Xx(xx) {
+      return "string" === typeof xx && ix.test(xx)
     }
 
-    function Os(ss) {
-      const Qs = [];
-      if (!Array.isArray(ss)) return Qs;
-      for (const fs of ss.slice(0, Ts.p.maxFrameTargets)) {
-        const ss = Hs(fs);
-        void 0 === ss || "string" === typeof ss && !Bs(ss) || Qs.push(ss)
+    function Ix(xx) {
+      const Hx = [];
+      if (!Array.isArray(xx)) return Hx;
+      for (const Ox of xx.slice(0, rx.j.maxFrameTargets)) {
+        const xx = ox(Ox);
+        void 0 === xx || "string" === typeof xx && !Xx(xx) || Hx.push(xx)
       }
-      return Qs
+      return Hx
     }
 
-    function As(ss) {
-      if (!(0, ws.l)(ss, 3)) return;
-      const Qs = Math.max(Math.abs(ss[0]), Math.abs(ss[1]), Math.abs(ss[2])),
-        fs = Math.hypot(ss[0] / Qs, ss[1] / Qs, ss[2] / Qs);
-      return 0 === Qs || Qs * fs < Ts.p.minDirectionLength ? void 0 : [ss[0] / Qs / fs, ss[1] / Qs / fs, ss[2] / Qs / fs]
+    function jx(xx) {
+      if (!(0, Kx.r)(xx, 3)) return;
+      const Hx = Math.max(Math.abs(xx[0]), Math.abs(xx[1]), Math.abs(xx[2])),
+        Ox = Math.hypot(xx[0] / Hx, xx[1] / Hx, xx[2] / Hx);
+      return 0 === Hx || Hx * Ox < rx.j.minDirectionLength ? void 0 : [xx[0] / Hx / Ox, xx[1] / Hx / Ox, xx[2] / Hx / Ox]
     }
 
-    function Ms(ss) {
-      if (void 0 !== ss) return "string" === typeof ss ? Ds.includes(ss) ? ss : void 0 : (0, ws.l)(ss, 4) ? [Fs(ss[0], 0, 1, 0), Fs(ss[1], Ts.p.minEasingY, Ts.p.maxEasingY, 0), Fs(ss[2], 0, 1, 1), Fs(ss[3], Ts.p.minEasingY, Ts.p.maxEasingY, 1)] : "linear"
+    function Nx(xx) {
+      if (void 0 !== xx) return "string" === typeof xx ? hx.includes(xx) ? xx : void 0 : (0, Kx.r)(xx, 4) ? [tx(xx[0], 0, 1, 0), tx(xx[1], rx.j.minEasingY, rx.j.maxEasingY, 0), tx(xx[2], 0, 1, 1), tx(xx[3], rx.j.minEasingY, rx.j.maxEasingY, 1)] : "linear"
     }
 
-    function ys(ss) {
-      if (ss) return {
-        maxYaw: Fs(ss.maxYaw, 0, Ts.p.maxPlayerLook, 0),
-        maxPitch: Fs(ss.maxPitch, 0, Ts.p.maxPlayerLook, 0),
-        returnMs: vs(ss.returnMs, 0, Ts.p.maxReturnMs)
+    function Ax(xx) {
+      if (xx) return {
+        maxYaw: tx(xx.maxYaw, 0, rx.j.maxPlayerLook, 0),
+        maxPitch: tx(xx.maxPitch, 0, rx.j.maxPlayerLook, 0),
+        returnMs: Sx(xx.returnMs, 0, rx.j.maxReturnMs)
       }
     }
-    const es = new RegExp(Ts.e);
+    const fx = new RegExp(rx.d);
 
-    function ns(ss) {
-      var Qs;
-      if ("object" !== typeof ss || null === ss) return;
-      const fs = Ts.p.maxTransitionMs,
-        ws = Ts.p.minTransitionFadeMs;
+    function Tx(xx) {
+      var Hx;
+      if ("object" !== typeof xx || null === xx) return;
+      const Ox = rx.j.maxTransitionMs,
+        Kx = rx.j.minTransitionFadeMs;
       return {
-        colour: "string" === typeof ss.colour && es.test(ss.colour) ? ss.colour : Ts.f,
-        outMs: Fs(ss.outMs, ws, fs, ws),
-        holdMs: Fs(null !== (Qs = ss.holdMs) && void 0 !== Qs ? Qs : 0, 0, fs, 0),
-        inMs: Fs(ss.inMs, ws, fs, ws)
+        colour: "string" === typeof xx.colour && fx.test(xx.colour) ? xx.colour : rx.e,
+        outMs: tx(xx.outMs, Kx, Ox, Kx),
+        holdMs: tx(null !== (Hx = xx.holdMs) && void 0 !== Hx ? Hx : 0, 0, Ox, 0),
+        inMs: tx(xx.inMs, Kx, Ox, Kx)
       }
     }
 
-    function Ns(ss) {
-      return !0 === ss || void 0
+    function ax(xx) {
+      return !0 === xx || void 0
     }
 
-    function cs(ss) {
-      if ("object" !== typeof ss || null === ss) return !1;
-      const Qs = ss.lookAt;
-      return Number.isFinite(ss.timeMs) && (0, ws.l)(ss.position, 3) && (void 0 === Qs || "string" === typeof Qs || (0, ws.l)(Qs, 3))
+    function Px(xx) {
+      if ("object" !== typeof xx || null === xx) return !1;
+      const Hx = xx.lookAt;
+      return Number.isFinite(xx.timeMs) && (0, Kx.r)(xx.position, 3) && (void 0 === Hx || "string" === typeof Hx || (0, Kx.r)(Hx, 3))
     }
 
-    function Gs(ss) {
+    function zx(xx) {
       return {
-        ...ss,
-        timeMs: Fs(ss.timeMs, 0, Ts.p.maxPathMs, 0),
-        position: Us(ss.position),
-        lookAt: Hs(ss.lookAt),
-        lookDirection: As(ss.lookDirection),
-        fov: vs(ss.fov, Ts.p.minFov, Ts.p.maxFov),
-        easing: Ms(ss.easing)
+        ...xx,
+        timeMs: tx(xx.timeMs, 0, rx.j.maxPathMs, 0),
+        position: Dx(xx.position),
+        lookAt: ox(xx.lookAt),
+        lookDirection: jx(xx.lookDirection),
+        fov: Sx(xx.fov, rx.j.minFov, rx.j.maxFov),
+        easing: Nx(xx.easing)
       }
     }
 
-    function Cs(ss) {
-      const Qs = [];
-      if (!Array.isArray(ss)) return Qs;
-      for (const fs of ss.slice(0, Ts.p.maxKeyframes)) {
-        if (!cs(fs)) continue;
-        const ss = Gs(fs);
-        (0 === Qs.length || ss.timeMs > Qs[Qs.length - 1].timeMs) && Qs.push(ss)
+    function Wx(xx) {
+      const Hx = [];
+      if (!Array.isArray(xx)) return Hx;
+      for (const Ox of xx.slice(0, rx.j.maxKeyframes)) {
+        if (!Px(Ox)) continue;
+        const xx = zx(Ox);
+        (0 === Hx.length || xx.timeMs > Hx[Hx.length - 1].timeMs) && Hx.push(xx)
       }
-      return Qs
+      return Hx
     }
 
-    function ks(ss) {
-      if ("object" !== typeof ss || null === ss) return {
+    function Yx(xx) {
+      if ("object" !== typeof xx || null === xx) return {
         mode: "default"
       };
-      const Qs = {
-          blendInMs: vs(ss.blendInMs, 0, Ts.p.maxBlendInMs),
-          blendEasing: Ms(ss.blendEasing),
-          transition: ns(ss.transition),
-          letterbox: Ns(ss.letterbox),
-          hideHud: Ns(ss.hideHud)
+      const Hx = {
+          blendInMs: Sx(xx.blendInMs, 0, rx.j.maxBlendInMs),
+          blendEasing: Nx(xx.blendEasing),
+          transition: Tx(xx.transition),
+          letterbox: ax(xx.letterbox),
+          hideHud: ax(xx.hideHud)
         },
-        fs = {
+        Ox = {
           mode: "default",
-          ...Qs
+          ...Hx
         };
-      if ("default" === ss.mode || "fixed" === ss.mode && !(0, ws.l)(ss.position, 3)) return fs;
-      const Ds = {
-        ...Qs,
-        fov: vs(ss.fov, Ts.p.minFov, Ts.p.maxFov),
-        playerFacing: (as = ss.playerFacing, Ks.includes(as) ? as : void 0),
-        playerLook: ys(ss.playerLook)
+      if ("default" === xx.mode || "fixed" === xx.mode && !(0, Kx.r)(xx.position, 3)) return Ox;
+      const hx = {
+        ...Hx,
+        fov: Sx(xx.fov, rx.j.minFov, rx.j.maxFov),
+        playerFacing: (ix = xx.playerFacing, cx.includes(ix) ? ix : void 0),
+        playerLook: Ax(xx.playerLook)
       };
-      var as, Bs, es;
-      switch (ss.mode) {
+      var ix, Xx, fx;
+      switch (xx.mode) {
         case "fixed":
           return {
-            ...ss, ...Ds, position: Us(ss.position), lookAt: Hs(ss.lookAt), lookDirection: As(ss.lookDirection)
+            ...xx, ...hx, position: Dx(xx.position), lookAt: ox(xx.lookAt), lookDirection: jx(xx.lookDirection)
           };
         case "follow":
           return {
-            ...ss, ...Ds, target: "string" === typeof ss.target ? ss.target : void 0, anchor: (es = ss.anchor, ls.includes(es) ? es : void 0), lookAt: Hs(ss.lookAt), offset: (Bs = ss.offset, Array.isArray(Bs) ? [Fs(Bs[0], -Ts.p.maxOffset, Ts.p.maxOffset, 0), Fs(Bs[1], -Ts.p.maxOffset, Ts.p.maxOffset, 0), Fs(Bs[2], -Ts.p.maxOffset, Ts.p.maxOffset, 0)] : [0, 0, 0]), lookDirection: As(ss.lookDirection), smoothMs: vs(ss.smoothMs, 0, Ts.p.maxSmoothMs)
+            ...xx, ...hx, target: "string" === typeof xx.target ? xx.target : void 0, anchor: (fx = xx.anchor, Jx.includes(fx) ? fx : void 0), lookAt: ox(xx.lookAt), offset: (Xx = xx.offset, Array.isArray(Xx) ? [tx(Xx[0], -rx.j.maxOffset, rx.j.maxOffset, 0), tx(Xx[1], -rx.j.maxOffset, rx.j.maxOffset, 0), tx(Xx[2], -rx.j.maxOffset, rx.j.maxOffset, 0)] : [0, 0, 0]), lookDirection: jx(xx.lookDirection), smoothMs: Sx(xx.smoothMs, 0, rx.j.maxSmoothMs)
           };
         case "path":
           return {
-            ...ss, ...Ds, keyframes: Cs(ss.keyframes)
+            ...xx, ...hx, keyframes: Wx(xx.keyframes)
           };
         case "frame":
           return {
-            ...ss, ...Ds, targets: Os(ss.targets), viewHeading: vs(ss.viewHeading, -Ts.p.maxFrameHeading, Ts.p.maxFrameHeading), viewElevation: vs(ss.viewElevation, 0, Ts.p.maxFrameElevation), padding: vs(ss.padding, 0, Ts.p.maxFrameDistance), closestDistance: vs(ss.closestDistance, 0, Ts.p.maxFrameDistance), furthestDistance: vs(ss.furthestDistance, 0, Ts.p.maxFrameDistance), smoothMs: vs(ss.smoothMs, 0, Ts.p.maxSmoothMs)
+            ...xx, ...hx, targets: Ix(xx.targets), viewHeading: Sx(xx.viewHeading, -rx.j.maxFrameHeading, rx.j.maxFrameHeading), viewElevation: Sx(xx.viewElevation, 0, rx.j.maxFrameElevation), padding: Sx(xx.padding, 0, rx.j.maxFrameDistance), closestDistance: Sx(xx.closestDistance, 0, rx.j.maxFrameDistance), furthestDistance: Sx(xx.furthestDistance, 0, rx.j.maxFrameDistance), smoothMs: Sx(xx.smoothMs, 0, rx.j.maxSmoothMs)
           };
         default:
-          return fs
+          return Ox
       }
     }
   },
-  41295: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => Ts
+  41616: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => rx
     });
-    const Ts = {
+    const rx = {
       message: [{
         translationKey: "general:bunnyHoppingDisabled"
       }],
@@ -1171,142 +1171,142 @@ export const modules = {
       type: "Error"
     }
   },
-  41199: (ss, Qs, fs) => {
-    function Ts(ss, Qs) {
-      return Qs.set(ss), Qs
+  41508: (xx, Hx, Ox) => {
+    function rx(xx, Hx) {
+      return Hx.set(xx), Hx
     }
-    fs.d(Qs, {
-      d: () => Ts
+    Ox.d(Hx, {
+      e: () => rx
     })
   },
-  41196: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => Ks
+  41500: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => cx
     });
-    var Ts = fs(3584),
-      ws = fs.n(Ts);
-    const Ds = [1, 1, 1];
+    var rx = Ox(3688),
+      Kx = Ox.n(rx);
+    const hx = [1, 1, 1];
 
-    function Ks(ss) {
-      if (!ss) return [...Ds];
+    function cx(xx) {
+      if (!xx) return [...hx];
       try {
-        const [Qs, fs, Ts] = ws()(ss).rgb().array();
-        return [Qs / 255, fs / 255, Ts / 255]
-      } catch (Qs) {
-        return console.warn(`Invalid groundArrowPath colour "${ss}":`, Qs), [...Ds]
+        const [Hx, Ox, rx] = Kx()(xx).rgb().array();
+        return [Hx / 255, Ox / 255, rx / 255]
+      } catch (Hx) {
+        return console.warn(`Invalid groundArrowPath colour "${xx}":`, Hx), [...hx]
       }
     }
   },
-  41290: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => ls,
-      d: () => vs,
-      e: () => Fs
+  41614: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => Jx,
+      e: () => Sx,
+      g: () => tx
     });
-    var Ts = fs(295),
-      ws = fs(4169);
-    const Ds = /\/textures\/skyBoxes\/(space_blue|space_lightblue|space_red_2|space_white)\/(_[np][xyz]\.jpg)$/,
-      Ks = 512;
+    var rx = Ox(336),
+      Kx = Ox(4249);
+    const hx = /\/textures\/skyBoxes\/(space_blue|space_lightblue|space_red_2|space_white)\/(_[np][xyz]\.jpg)$/,
+      cx = 512;
 
-    function ls(ss) {
-      var Qs;
-      const fs = Math.min(screen.width, screen.height) * (null !== (Qs = (0, Ts.c)()) && void 0 !== Qs ? Qs : (0, ws.m)());
-      return Math.max(window.innerHeight * (0, ws.m)(), fs) / (0, ws.p)(ss)
+    function Jx(xx) {
+      var Hx;
+      const Ox = Math.min(screen.width, screen.height) * (null !== (Hx = (0, rx.d)()) && void 0 !== Hx ? Hx : (0, Kx.s)());
+      return Math.max(window.innerHeight * (0, Kx.s)(), Ox) / (0, Kx.w)(xx)
     }
 
-    function Fs(ss, Qs, fs) {
-      return Qs / (2 * Math.tan(fs / 2)) > Ks ? ss : vs(ss)
+    function tx(xx, Hx, Ox) {
+      return Hx / (2 * Math.tan(Ox / 2)) > cx ? xx : Sx(xx)
     }
 
-    function vs(ss) {
-      return ss.map((ss => ss.replace(Ds, "/textures/skyBoxes/$1/1024/$2")))
+    function Sx(xx) {
+      return xx.map((xx => xx.replace(hx, "/textures/skyBoxes/$1/1024/$2")))
     }
   },
-  41038: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => Ks,
-      e: () => ls,
-      f: () => Fs
+  41346: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => cx,
+      g: () => Jx,
+      k: () => tx
     });
-    const Ts = "waterEnter",
-      ws = "waterDive",
-      Ds = "waterSwim",
-      Ks = "waterUnder",
-      ls = [Ts, ws, Ds, Ks];
-    class Fs {
-      constructor(ss) {
-        this.host = ss, this.primed = !1, this.bodyIn = !1, this.eyeIn = !1, this.outSinceMs = -1 / 0, this.lastSplashMs = -1 / 0, this.swum = 0, this.eyeOutSinceMs = -1 / 0, this.eyeInSinceMs = 1 / 0, this.looping = !1, this.loopQuietSinceMs = 1 / 0, this.prevHspeed = 0
+    const rx = "waterEnter",
+      Kx = "waterDive",
+      hx = "waterSwim",
+      cx = "waterUnder",
+      Jx = [rx, Kx, hx, cx];
+    class tx {
+      constructor(xx) {
+        this.host = xx, this.primed = !1, this.bodyIn = !1, this.eyeIn = !1, this.outSinceMs = -1 / 0, this.lastSplashMs = -1 / 0, this.swum = 0, this.eyeOutSinceMs = -1 / 0, this.eyeInSinceMs = 1 / 0, this.looping = !1, this.loopQuietSinceMs = 1 / 0, this.prevHspeed = 0
       }
-      kH(ss) {
-        const Qs = ss.eligible && ss.bodyInWater,
-          fs = ss.eligible && ss.eyeInWater;
-        this.primed || (this.primed = !0, this.bodyIn = Qs, this.outSinceMs = Qs ? 1 / 0 : -1 / 0), Qs !== this.bodyIn && (this.bodyIn = Qs, Qs ? this.enter(ss) : this.outSinceMs = ss.nowMs), Qs && !ss.onGround && ss.hspeed >= 1 && ss.NF > 0 && (this.swum += ss.NF, this.swum >= 3 && (this.swum = 0, this.host.play(Ds, .1, .9 + .2 * this.host.random()))), this.eye(fs, Qs, ss.nowMs), this.prevHspeed = Number.isFinite(ss.hspeed) ? ss.hspeed : 0
+      xi(xx) {
+        const Hx = xx.eligible && xx.bodyInWater,
+          Ox = xx.eligible && xx.eyeInWater;
+        this.primed || (this.primed = !0, this.bodyIn = Hx, this.outSinceMs = Hx ? 1 / 0 : -1 / 0), Hx !== this.bodyIn && (this.bodyIn = Hx, Hx ? this.enter(xx) : this.outSinceMs = xx.nowMs), Hx && !xx.onGround && xx.hspeed >= 1 && xx.Wt > 0 && (this.swum += xx.Wt, this.swum >= 3 && (this.swum = 0, this.host.play(hx, .1, .9 + .2 * this.host.random()))), this.eye(Ox, Hx, xx.nowMs), this.prevHspeed = Number.isFinite(xx.hspeed) ? xx.hspeed : 0
       }
       reset() {
         this.looping && (this.host.stopLoop(), this.looping = !1), this.eyeIn = !1, this.host.muffle(!1), this.primed = !1, this.bodyIn = !1, this.swum = 0, this.loopQuietSinceMs = 1 / 0, this.eyeOutSinceMs = -1 / 0, this.eyeInSinceMs = 1 / 0, this.prevHspeed = 0
       }
-      enter(ss) {
-        const Qs = ss.nowMs - this.outSinceMs;
-        if (this.outSinceMs = 1 / 0, Qs >= 1e3 && (this.swum = 0), ss.jumped || Qs < 1e3 || ss.nowMs - this.lastSplashMs < 1e3) return;
-        const fs = Math.min(.5 * Math.max(ss.hspeed, this.prevHspeed), 14),
-          Ds = Math.max(-Math.min(ss.vy, ss.prevVy), fs);
-        if (!(Ds >= 2)) return;
-        this.lastSplashMs = ss.nowMs;
-        const Ks = this.host.random();
-        Ds >= 15 ? this.host.play(ws, .35 + .25 * Math.min(1, (Ds - 15) / 9), .92 + .08 * Ks) : this.host.play(Ts, .1 + (Ds - 2) / 13 * .3, .95 + .15 * Ks)
+      enter(xx) {
+        const Hx = xx.nowMs - this.outSinceMs;
+        if (this.outSinceMs = 1 / 0, Hx >= 1e3 && (this.swum = 0), xx.jumped || Hx < 1e3 || xx.nowMs - this.lastSplashMs < 1e3) return;
+        const Ox = Math.min(.5 * Math.max(xx.hspeed, this.prevHspeed), 14),
+          hx = Math.max(-Math.min(xx.sA, xx.prevVy), Ox);
+        if (!(hx >= 2)) return;
+        this.lastSplashMs = xx.nowMs;
+        const cx = this.host.random();
+        hx >= 15 ? this.host.play(Kx, .35 + .25 * Math.min(1, (hx - 15) / 9), .92 + .08 * cx) : this.host.play(rx, .1 + (hx - 2) / 13 * .3, .95 + .15 * cx)
       }
-      eye(ss, Qs, fs) {
-        if (ss) {
+      eye(xx, Hx, Ox) {
+        if (xx) {
           if (this.eyeOutSinceMs = -1 / 0, !this.eyeIn) {
-            if (this.eyeInSinceMs === 1 / 0 && (this.eyeInSinceMs = fs), !(fs - this.eyeInSinceMs >= 200)) return;
-            this.eyeIn = !0, this.host.muffle(!0), this.looping || (this.host.startLoop(Ks), this.looping = !0), this.host.fadeLoop(.35, 300), this.loopQuietSinceMs = 1 / 0
+            if (this.eyeInSinceMs === 1 / 0 && (this.eyeInSinceMs = Ox), !(Ox - this.eyeInSinceMs >= 200)) return;
+            this.eyeIn = !0, this.host.muffle(!0), this.looping || (this.host.startLoop(cx), this.looping = !0), this.host.fadeLoop(.35, 300), this.loopQuietSinceMs = 1 / 0
           }
         } else {
-          if (this.eyeInSinceMs = 1 / 0, this.eyeIn) return this.eyeOutSinceMs === -1 / 0 && (this.eyeOutSinceMs = fs), void(fs - this.eyeOutSinceMs >= (Qs ? 1e3 : 150) && (this.eyeIn = !1, this.host.muffle(!1), this.host.fadeLoop(0, 250), this.loopQuietSinceMs = fs));
-          this.looping && fs - this.loopQuietSinceMs >= 3e3 && (this.host.stopLoop(), this.looping = !1, this.loopQuietSinceMs = 1 / 0)
+          if (this.eyeInSinceMs = 1 / 0, this.eyeIn) return this.eyeOutSinceMs === -1 / 0 && (this.eyeOutSinceMs = Ox), void(Ox - this.eyeOutSinceMs >= (Hx ? 1e3 : 150) && (this.eyeIn = !1, this.host.muffle(!1), this.host.fadeLoop(0, 250), this.loopQuietSinceMs = Ox));
+          this.looping && Ox - this.loopQuietSinceMs >= 3e3 && (this.host.stopLoop(), this.looping = !1, this.loopQuietSinceMs = 1 / 0)
         }
       }
     }
   },
-  41192: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => ws
+  41493: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => Kx
     });
-    var Ts = fs(192);
+    var rx = Ox(212);
 
-    function ws(ss, Qs, fs, ws, Ds, Ks, ls, Fs, vs, Us, Hs) {
-      const as = Ts.i.BH,
-        Bs = Ds - fs;
-      let Os = Bs * (Ks - ws);
-      Us.fill(0, 0, Os);
-      for (let Ts = Math.floor((Fs - 1) / as);
-        (Ts + 1) * as > ls; Ts--) {
-        const As = Ts * as;
-        for (let Ms = Math.floor(fs / as); Ms * as < Ds; Ms++) {
-          const ys = Ms * as,
-            es = Math.max(fs - ys, 0),
-            ns = Math.min(Ds - ys, as);
-          for (let Ds = Math.floor(ws / as); Ds * as < Ks; Ds++) {
-            const Ns = ss(Ms, Ts, Ds);
-            if (!Ns) continue;
-            const cs = Ds * as,
-              Gs = Math.max(ws - cs, 0),
-              Cs = Math.min(Ks - cs, as),
-              ks = Ns.EB,
-              hs = Ns.Wa,
-              Zs = hs.data;
-            for (let ss = Math.min(Fs - 1 - As, as - 1); ss >= Math.max(ls - As, 0); ss--) {
-              const Ts = ks[ss],
-                Ds = Ts === Qs;
-              if (Ds || 0 !== vs[Ts]) {
-                for (let Qs = es; Qs < ns; Qs++)
-                  for (let Ks = Gs; Ks < Cs; Ks++) {
-                    const ls = (cs + Ks - ws) * Bs + ys + Qs - fs;
-                    if (0 !== Us[ls]) continue;
-                    const Fs = Ds ? Zs[hs.index(Qs, ss, Ks)] : Ts;
-                    0 !== vs[Fs] && (Us[ls] = Fs, Hs[ls] = As + ss, Os--)
+    function Kx(xx, Hx, Ox, Kx, hx, cx, Jx, tx, Sx, Dx, ox) {
+      const ix = rx.i.Ro,
+        Xx = hx - Ox;
+      let Ix = Xx * (cx - Kx);
+      Dx.fill(0, 0, Ix);
+      for (let rx = Math.floor((tx - 1) / ix);
+        (rx + 1) * ix > Jx; rx--) {
+        const jx = rx * ix;
+        for (let Nx = Math.floor(Ox / ix); Nx * ix < hx; Nx++) {
+          const Ax = Nx * ix,
+            fx = Math.max(Ox - Ax, 0),
+            Tx = Math.min(hx - Ax, ix);
+          for (let hx = Math.floor(Kx / ix); hx * ix < cx; hx++) {
+            const ax = xx(Nx, rx, hx);
+            if (!ax) continue;
+            const Px = hx * ix,
+              zx = Math.max(Kx - Px, 0),
+              Wx = Math.min(cx - Px, ix),
+              Yx = ax.II,
+              Fx = ax.aX,
+              ux = Fx.data;
+            for (let xx = Math.min(tx - 1 - jx, ix - 1); xx >= Math.max(Jx - jx, 0); xx--) {
+              const rx = Yx[xx],
+                hx = rx === Hx;
+              if (hx || 0 !== Sx[rx]) {
+                for (let Hx = fx; Hx < Tx; Hx++)
+                  for (let cx = zx; cx < Wx; cx++) {
+                    const Jx = (Px + cx - Kx) * Xx + Ax + Hx - Ox;
+                    if (0 !== Dx[Jx]) continue;
+                    const tx = hx ? ux[Fx.index(Hx, xx, cx)] : rx;
+                    0 !== Sx[tx] && (Dx[Jx] = tx, ox[Jx] = jx + xx, Ix--)
                   }
-                if (0 === Os) return
+                if (0 === Ix) return
               }
             }
           }
@@ -1314,15 +1314,15 @@ export const modules = {
       }
     }
   },
-  35516: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => Ds,
-      d: () => ls,
-      f: () => Ks,
-      j: () => ws,
-      k: () => Ts
+  35764: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => hx,
+      f: () => Jx,
+      i: () => cx,
+      l: () => Kx,
+      m: () => rx
     });
-    const Ts = {
+    const rx = {
         default: {
           type: "earth",
           vertexTint: [137, 207, 240]
@@ -1409,43 +1409,43 @@ export const modules = {
           pz: "/textures/skyBoxes/space_white/_pz.jpg"
         }
       },
-      ws = "/textures/dayNight/sun.png",
-      Ds = "/textures/dayNight/moon.png",
-      Ks = "/textures/dayNight/stars",
-      ls = ["_px.png", "_py.png", "_pz.png", "_nx.png", "_ny.png", "_nz.png"]
+      Kx = "/textures/dayNight/sun.png",
+      hx = "/textures/dayNight/moon.png",
+      cx = "/textures/dayNight/stars",
+      Jx = ["_px.png", "_py.png", "_pz.png", "_nx.png", "_ny.png", "_nz.png"]
   },
-  41262: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      C: () => ls,
-      e: () => Hs,
-      f: () => as,
-      h: () => Ts,
-      l: () => ws,
-      p: () => vs,
-      r: () => Ds,
-      v: () => Us,
-      z: () => Fs
+  41579: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => ox,
+      e: () => ix,
+      g: () => rx,
+      i: () => Kx,
+      j: () => Sx,
+      l: () => hx,
+      p: () => Dx,
+      t: () => tx,
+      w: () => Jx
     });
-    const Ts = ["linear", "easeIn", "easeOut", "easeInOut"],
-      ws = ["feet", "eye"],
-      Ds = ["movement", "camera", "cursor"],
-      Ks = ["targets", "playerFacing", "blendInMs", "blendEasing", "transition", "letterbox", "hideHud"];
+    const rx = ["linear", "easeIn", "easeOut", "easeInOut"],
+      Kx = ["feet", "eye"],
+      hx = ["movement", "camera", "cursor"],
+      cx = ["targets", "playerFacing", "blendInMs", "blendEasing", "transition", "letterbox", "hideHud"];
 
-    function ls(ss, Qs) {
-      return Fs(ss, Qs, Ks)
+    function Jx(xx, Hx) {
+      return tx(xx, Hx, cx)
     }
 
-    function Fs(ss, Qs) {
-      let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      if (ss === Qs || Number.isNaN(ss) && Number.isNaN(Qs)) return !0;
-      if ("object" !== typeof ss || "object" !== typeof Qs || null === ss || null === Qs || Array.isArray(ss) !== Array.isArray(Qs)) return !1;
-      const Ts = ss,
-        ws = Qs;
-      for (const Ds of new Set([...Object.keys(Ts), ...Object.keys(ws)]))
-        if (!fs.includes(Ds) && !Fs(Ts[Ds], ws[Ds])) return !1;
+    function tx(xx, Hx) {
+      let Ox = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      if (xx === Hx || Number.isNaN(xx) && Number.isNaN(Hx)) return !0;
+      if ("object" !== typeof xx || "object" !== typeof Hx || null === xx || null === Hx || Array.isArray(xx) !== Array.isArray(Hx)) return !1;
+      const rx = xx,
+        Kx = Hx;
+      for (const hx of new Set([...Object.keys(rx), ...Object.keys(Kx)]))
+        if (!Ox.includes(hx) && !tx(rx[hx], Kx[hx])) return !1;
       return !0
     }
-    const vs = {
+    const Sx = {
         maxBlendInMs: 1e4,
         minFov: 10,
         maxFov: 120,
@@ -1467,10 +1467,10 @@ export const modules = {
         minEasingY: -1,
         maxEasingY: 2
       },
-      Us = "^-[1-9][0-9]*$",
-      Hs = "^#[0-9a-fA-F]{6}$",
-      as = "#000000"
+      Dx = "^-[1-9][0-9]*$",
+      ox = "^#[0-9a-fA-F]{6}$",
+      ix = "#000000"
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

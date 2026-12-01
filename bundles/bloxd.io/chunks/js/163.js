@@ -1,31 +1,31 @@
 export const id = 163;
 export const ids = [163];
 export const modules = {
-  7887: (ss, Qs, fs) => {
-    fs.r(Qs), fs.d(Qs, {
-      BloxdDiscordActivitySdk: () => ns
+  8030: (xx, Hx, Ox) => {
+    Ox.r(Hx), Ox.d(Hx, {
+      BloxdDiscordActivitySdk: () => Tx
     });
-    var Ts = fs(7889),
-      ws = fs(1310),
-      Ds = fs(1260),
-      Ks = fs(641),
-      ls = fs(1326),
-      Fs = fs(1921),
-      vs = fs(1461),
-      Us = fs(869),
-      Hs = fs(20),
-      as = fs(1279),
-      Bs = fs(3403),
-      Os = function(ss) {
-        return ss.APPLICATION_COMMANDS = "applications.commands", ss.IDENTIFY = "identify", ss.EMAIL = "email", ss.GUILDS = "guilds", ss.READ_DM_CHANNELS = "dm_channels.read", ss.WRITE_ACTIVITIES = "rpc.activities.write", ss
-      }(Os || {}),
-      As = function(ss) {
-        return ss[ss.CLOSE_NORMAL = 1e3] = "CLOSE_NORMAL", ss[ss.CLOSE_UNSUPPORTED = 1003] = "CLOSE_UNSUPPORTED", ss[ss.CLOSE_ABNORMAL = 1006] = "CLOSE_ABNORMAL", ss[ss.INVALID_CLIENTID = 4e3] = "INVALID_CLIENTID", ss[ss.INVALID_ORIGIN = 4001] = "INVALID_ORIGIN", ss[ss.RATELIMITED = 4002] = "RATELIMITED", ss[ss.TOKEN_REVOKED = 4003] = "TOKEN_REVOKED", ss[ss.INVALID_VERSION = 4004] = "INVALID_VERSION", ss[ss.INVALID_ENCODING = 4005] = "INVALID_ENCODING", ss
-      }(As || {}),
-      Ms = function(ss) {
-        return ss[ss.PLAYING = 0] = "PLAYING", ss[ss.STREAMING = 1] = "STREAMING", ss[ss.LISTENING = 2] = "LISTENING", ss[ss.WATCHING = 3] = "WATCHING", ss[ss.CUSTOM = 4] = "CUSTOM", ss[ss.COMPETING = 5] = "COMPETING", ss
-      }(Ms || {});
-    const ys = {
+    var rx = Ox(8036),
+      Kx = Ox(1408),
+      hx = Ox(1360),
+      cx = Ox(730),
+      Jx = Ox(1430),
+      tx = Ox(2082),
+      Sx = Ox(1602),
+      Dx = Ox(941),
+      ox = Ox(17),
+      ix = Ox(1376),
+      Xx = Ox(3528),
+      Ix = function(xx) {
+        return xx.APPLICATION_COMMANDS = "applications.commands", xx.IDENTIFY = "identify", xx.EMAIL = "email", xx.GUILDS = "guilds", xx.READ_DM_CHANNELS = "dm_channels.read", xx.WRITE_ACTIVITIES = "rpc.activities.write", xx
+      }(Ix || {}),
+      jx = function(xx) {
+        return xx[xx.CLOSE_NORMAL = 1e3] = "CLOSE_NORMAL", xx[xx.CLOSE_UNSUPPORTED = 1003] = "CLOSE_UNSUPPORTED", xx[xx.CLOSE_ABNORMAL = 1006] = "CLOSE_ABNORMAL", xx[xx.INVALID_CLIENTID = 4e3] = "INVALID_CLIENTID", xx[xx.INVALID_ORIGIN = 4001] = "INVALID_ORIGIN", xx[xx.RATELIMITED = 4002] = "RATELIMITED", xx[xx.TOKEN_REVOKED = 4003] = "TOKEN_REVOKED", xx[xx.INVALID_VERSION = 4004] = "INVALID_VERSION", xx[xx.INVALID_ENCODING = 4005] = "INVALID_ENCODING", xx
+      }(jx || {}),
+      Nx = function(xx) {
+        return xx[xx.PLAYING = 0] = "PLAYING", xx[xx.STREAMING = 1] = "STREAMING", xx[xx.LISTENING = 2] = "LISTENING", xx[xx.WATCHING = 3] = "WATCHING", xx[xx.CUSTOM = 4] = "CUSTOM", xx[xx.COMPETING = 5] = "COMPETING", xx
+      }(Nx || {});
+    const Ax = {
         Minigames: "Playing",
         Puzzle: "Solving",
         Escape: "Escaping",
@@ -57,216 +57,216 @@ export const modules = {
         Adventure: "Adventuring",
         Other: "Being mischievous"
       },
-      es = {
+      fx = {
         goalRush: "Playing",
         heroesvbrainrots: "Battling",
         hideseek: "Playing",
         bingo: "Playing"
       };
-    class ns {
-      constructor(ss) {
-        this.discordSdk = ss, this.guildNameCache = {}, this.startTime = Date.now(), this.cachedAccessToken = null, this.activityUpdateId = 0
+    class Tx {
+      constructor(xx) {
+        this.discordSdk = xx, this.guildNameCache = {}, this.startTime = Date.now(), this.cachedAccessToken = null, this.activityUpdateId = 0
       }
       static async setup() {
-        console.log("Setting up Discord SDK with client id", as.e.discordClientID);
-        const ss = new Ts.d(as.e.discordClientID);
-        let Qs = !1;
+        console.log("Setting up Discord SDK with client id", ix.e.discordClientID);
+        const xx = new rx.e(ix.e.discordClientID);
+        let Hx = !1;
         setTimeout((() => {
-          Qs || (console.warn("Discord SDK took too long to initialize"), (0, Fs.reloadBloxd)())
-        }), 15e3), await ss.ready(), Qs = !0;
+          Hx || (console.warn("Discord SDK took too long to initialize"), (0, tx.reloadBloxd)())
+        }), 15e3), await xx.ready(), Hx = !0;
         try {
           const {
-            enabled: Qs
-          } = await ss.commands.encourageHardwareAcceleration();
-          Qs || console.warn("Hardware acceleration not enabled in the Discord client")
-        } catch (ws) {
-          console.error("Failed to encourage hardware acceleration in the Discord client", ws)
+            enabled: Hx
+          } = await xx.commands.encourageHardwareAcceleration();
+          Hx || console.warn("Hardware acceleration not enabled in the Discord client")
+        } catch (Kx) {
+          console.error("Failed to encourage hardware acceleration in the Discord client", Kx)
         }
-        const fs = new ns(ss);
-        return fs.isMobilePlatform() && (fs.applyDiscordSafeAreaNotch(), window.addEventListener("resize", (() => {
-          fs.applyDiscordSafeAreaNotch()
-        }))), fs
+        const Ox = new Tx(xx);
+        return Ox.isMobilePlatform() && (Ox.applyDiscordSafeAreaNotch(), window.addEventListener("resize", (() => {
+          Ox.applyDiscordSafeAreaNotch()
+        }))), Ox
       }
-      async updateActivityDescription(ss) {
-        const Qs = ++this.activityUpdateId;
-        let fs, Ts;
-        switch (ss) {
+      async updateActivityDescription(xx) {
+        const Hx = ++this.activityUpdateId;
+        let Ox, rx;
+        switch (xx) {
           case "homePage":
-            fs = "Chilling in the Main Menu";
+            Ox = "Chilling in the Main Menu";
             break;
           case "inGame": {
-            const ss = await this.getInGameDescriptions();
-            fs = ss.primary, Ts = ss.secondary;
+            const xx = await this.getInGameDescriptions();
+            Ox = xx.primary, rx = xx.secondary;
             break
           }
         }
-        Qs === this.activityUpdateId && await this.discordSdk.commands.setActivity({
+        Hx === this.activityUpdateId && await this.discordSdk.commands.setActivity({
           activity: {
-            type: Ms.PLAYING,
-            details: fs,
-            state: Ts,
+            type: Nx.PLAYING,
+            details: Ox,
+            state: rx,
             assets: {
               large_image: "icon",
-              large_text: fs
+              large_text: Ox
             },
             timestamps: {
               start: this.startTime
             }
           }
-        }).catch((ss => {
-          console.error(`Failed to update Discord activity rich presence with description="${fs}":`, ss)
+        }).catch((xx => {
+          console.error(`Failed to update Discord activity rich presence with description="${Ox}":`, xx)
         }))
       }
       async getInGameDescriptions() {
-        const ss = (0, vs.e)(),
+        const xx = (0, Sx.c)(),
           {
-            verb: Qs,
-            title: fs
-          } = await this.getGameVerbAndTitle(ss.requestedGameNameWithVariation);
-        if ((0, vs.h)(ss)) return {
-          primary: `${Qs} in a Discord World`
+            verb: Hx,
+            title: Ox
+          } = await this.getGameVerbAndTitle(xx.requestedGameNameWithVariation);
+        if ((0, Sx.j)(xx)) return {
+          primary: `${Hx} in a Discord World`
         };
-        const Ts = `${Qs} in ${fs}`;
-        return (0, Ks.O)(ss.lobbyName) ? {
-          primary: Ts
+        const rx = `${Hx} in ${Ox}`;
+        return (0, cx.O)(xx.lobbyName) ? {
+          primary: rx
         } : {
-          primary: Ts,
-          secondary: `Lobby ${ss.lobbyName}`
+          primary: rx,
+          secondary: `Lobby ${xx.lobbyName}`
         }
       }
-      async getGameVerbAndTitle(ss) {
-        var Qs;
-        const fs = "Playing";
-        if ((0, Ks.O)(ss)) return {
-          verb: fs,
+      async getGameVerbAndTitle(xx) {
+        var Hx;
+        const Ox = "Playing";
+        if ((0, cx.O)(xx)) return {
+          verb: Ox,
           title: "Bloxd"
         };
-        const Ts = (0, Us.m)(ss);
-        var ws;
-        if (null !== Ts) return {
-          verb: null !== (ws = es[ss]) && void 0 !== ws ? ws : ys[Ts.type],
-          title: await (0, Ds.C)(ls.c.ENGLISH, Ts.title)
+        const rx = (0, Dx.o)(xx);
+        var Kx;
+        if (null !== rx) return {
+          verb: null !== (Kx = fx[xx]) && void 0 !== Kx ? Kx : Ax[rx.type],
+          title: await (0, hx.B)(Jx.e.ENGLISH, rx.title)
         };
-        const Fs = await (0, Bs.b)(ss);
+        const tx = await (0, Xx.c)(xx);
         return {
-          verb: null !== (Qs = Fs && ys[Fs.gameCategory]) && void 0 !== Qs ? Qs : fs,
-          title: (null === Fs || void 0 === Fs ? void 0 : Fs.name) || "a Custom World"
+          verb: null !== (Hx = tx && Ax[tx.gameCategory]) && void 0 !== Hx ? Hx : Ox,
+          title: (null === tx || void 0 === tx ? void 0 : tx.name) || "a Custom World"
         }
       }
       getCurrentChannelType() {
         const {
-          channelId: ss,
-          guildId: Qs
+          channelId: xx,
+          guildId: Hx
         } = this.getCurrentChannelAndGuild();
-        return null !== Qs ? ws.b.GUILD : null !== ss ? ws.b.DM : null
+        return null !== Hx ? Kx.c.GUILD : null !== xx ? Kx.c.DM : null
       }
       getRequiredScopeForCurrentChannel() {
-        const ss = this.getCurrentChannelType(),
-          Qs = [Os.APPLICATION_COMMANDS, Os.IDENTIFY, Os.EMAIL, Os.GUILDS, Os.WRITE_ACTIVITIES];
-        switch (ss) {
-          case ws.b.DM:
-          case ws.b.GUILD:
-            return [...Qs];
+        const xx = this.getCurrentChannelType(),
+          Hx = [Ix.APPLICATION_COMMANDS, Ix.IDENTIFY, Ix.EMAIL, Ix.GUILDS, Ix.WRITE_ACTIVITIES];
+        switch (xx) {
+          case Kx.c.DM:
+          case Kx.c.GUILD:
+            return [...Hx];
           default:
-            throw new Error(`Unknown Discord channel type: ${ss}`)
+            throw new Error(`Unknown Discord channel type: ${xx}`)
         }
       }
       getCurrentChannelAndGuild() {
         const {
-          channelId: ss,
-          guildId: Qs
+          channelId: xx,
+          guildId: Hx
         } = this.discordSdk;
         return {
-          channelId: null !== ss && void 0 !== ss ? ss : null,
-          guildId: null !== Qs && void 0 !== Qs ? Qs : null
+          channelId: null !== xx && void 0 !== xx ? xx : null,
+          guildId: null !== Hx && void 0 !== Hx ? Hx : null
         }
       }
       getInstanceId() {
         return this.discordSdk.instanceId
       }
       async askDiscordUserForAuthorization() {
-        const ss = this.getRequiredScopeForCurrentChannel(),
+        const xx = this.getRequiredScopeForCurrentChannel(),
           {
-            code: Qs
+            code: Hx
           } = await this.discordSdk.commands.authorize({
-            client_id: as.e.discordClientID,
+            client_id: ix.e.discordClientID,
             response_type: "code",
             state: "",
             prompt: "none",
-            scope: ss
+            scope: xx
           });
-        return Qs
+        return Hx
       }
       getCachedAccessToken() {
         return this.cachedAccessToken
       }
-      setCachedAccessToken(ss) {
-        this.cachedAccessToken = ss
+      setCachedAccessToken(xx) {
+        this.cachedAccessToken = xx
       }
-      registerGuild(ss, Qs) {
-        this.guildNameCache[ss] = Qs
+      registerGuild(xx, Hx) {
+        this.guildNameCache[xx] = Hx
       }
-      async authenticate(ss) {
+      async authenticate(xx) {
         return this.discordSdk.commands.authenticate({
-          access_token: ss
-        }).then((ss => null !== ss))
+          access_token: xx
+        }).then((xx => null !== xx))
       }
       async getUserLocale() {
         try {
           const {
-            locale: ss
+            locale: xx
           } = await this.discordSdk.commands.userSettingsGetLocale();
-          return ss
-        } catch (ss) {
-          return console.error("Failed to get user locale from Discord:", ss.stack), null
+          return xx
+        } catch (xx) {
+          return console.error("Failed to get user locale from Discord:", xx.stack), null
         }
       }
-      async getChannelName(ss) {
+      async getChannelName(xx) {
         return this.discordSdk.commands.getChannel({
-          channel_id: ss
-        }).then((ss => ss.name)).catch((ss => "Your Current Discord Chat"))
+          channel_id: xx
+        }).then((xx => xx.name)).catch((xx => "Your Current Discord Chat"))
       }
-      async getDiscordContextFromChannelId(ss) {
-        const Qs = await this.getChannelName(ss);
-        return ws.f.from({
-          type: ws.b.DM,
-          channelId: ss,
-          channelName: Qs
+      async getDiscordContextFromChannelId(xx) {
+        const Hx = await this.getChannelName(xx);
+        return Kx.h.from({
+          type: Kx.c.DM,
+          channelId: xx,
+          channelName: Hx
         })
       }
-      getDiscordContextFromGuildId(ss) {
-        const Qs = this.guildNameCache[ss];
-        return (0, Ks.O)(Qs) ? null : ws.e.from({
-          type: ws.b.GUILD,
-          guildId: ss,
-          guildName: Qs
+      getDiscordContextFromGuildId(xx) {
+        const Hx = this.guildNameCache[xx];
+        return (0, cx.O)(Hx) ? null : Kx.f.from({
+          type: Kx.c.GUILD,
+          guildId: xx,
+          guildName: Hx
         })
       }
       async getCurrentDiscordContext() {
         const {
-          channelId: ss,
-          guildId: Qs
+          channelId: xx,
+          guildId: Hx
         } = this.getCurrentChannelAndGuild();
-        return null !== Qs ? this.getDiscordContextFromGuildId(Qs) : null !== ss ? this.getDiscordContextFromChannelId(ss) : null
+        return null !== Hx ? this.getDiscordContextFromGuildId(Hx) : null !== xx ? this.getDiscordContextFromChannelId(xx) : null
       }
-      exit(ss) {
-        console.log("Exiting Discord Activity:", ss), this.discordSdk.close(As.CLOSE_NORMAL, ss)
+      exit(xx) {
+        console.log("Exiting Discord Activity:", xx), this.discordSdk.close(jx.CLOSE_NORMAL, xx)
       }
       isMobilePlatform() {
-        return this.discordSdk.platform === Ts.h.MOBILE
+        return this.discordSdk.platform === rx.g.MOBILE
       }
       applyDiscordSafeAreaNotch() {
-        const ss = getComputedStyle(document.documentElement),
-          Qs = (Qs, fs) => {
-            const Ts = parseFloat(ss.getPropertyValue(`--discord-safe-area-inset-${Qs}`));
-            return isNaN(Ts) || 0 === fs ? 0 : Ts / fs * 100
+        const xx = getComputedStyle(document.documentElement),
+          Hx = (Hx, Ox) => {
+            const rx = parseFloat(xx.getPropertyValue(`--discord-safe-area-inset-${Hx}`));
+            return isNaN(rx) || 0 === Ox ? 0 : rx / Ox * 100
           };
-        Hs.d.set({
+        ox.b.set({
           notchSize: {
-            top: Qs("top", window.innerHeight),
-            right: Math.max(Qs("right", window.innerWidth), 7),
+            top: Hx("top", window.innerHeight),
+            right: Math.max(Hx("right", window.innerWidth), 7),
             bottom: 0,
-            left: Qs("left", window.innerWidth)
+            left: Hx("left", window.innerWidth)
           }
         })
       }
@@ -274,4 +274,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

@@ -1,343 +1,343 @@
 export const id = 252;
 export const ids = [252];
 export const modules = {
-  41799: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => Ts,
-      g: () => ws
+  42140: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => rx,
+      f: () => Kx
     });
-    const Ts = "The world isn't loaded, so no blocks can be seen.",
-      ws = "The world isn't loaded, so nothing in it can be seen."
+    const rx = "The world isn't loaded, so no blocks can be seen.",
+      Kx = "The world isn't loaded, so nothing in it can be seen."
   },
-  41177: (ss, Qs, fs) => {
-    function Ts(ss) {
-      return !(!ss.lobbyLeaderboardInfo && !ss.lobbyManage)
+  41473: (xx, Hx, Ox) => {
+    function rx(xx) {
+      return !(!xx.lobbyLeaderboardInfo && !xx.lobbyManage)
     }
-    fs.d(Qs, {
-      c: () => Ts
+    Ox.d(Hx, {
+      e: () => rx
     })
   },
-  38786: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => ws,
-      f: () => Ts
+  39157: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => Kx,
+      h: () => rx
     });
-    const Ts = 3,
-      ws = {
+    const rx = 3,
+      Kx = {
         recording: !1,
         clipping: !1,
         hasClipBuffer: !1,
         seconds: 0
       }
   },
-  38793: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => Ds,
-      h: () => ws
+  39159: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => hx,
+      e: () => Kx
     });
-    let Ts = () => null;
+    let rx = () => null;
 
-    function ws(ss) {
-      Ts = ss
+    function Kx(xx) {
+      rx = xx
     }
 
-    function Ds(ss, Qs) {
-      return Ts(ss, Qs)
+    function hx(xx, Hx) {
+      return rx(xx, Hx)
     }
   },
-  42988: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => As,
-      e: () => ns,
-      i: () => es,
-      j: () => Ms
+  43336: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => jx,
+      f: () => Tx,
+      g: () => fx,
+      h: () => Nx
     });
-    var Ts = fs(28),
-      ws = fs(42990),
-      Ds = fs(38266),
-      Ks = fs(42997),
-      ls = fs(42981),
-      Fs = fs(43e3),
-      vs = fs(43023);
+    var rx = Ox(21),
+      Kx = Ox(43340),
+      hx = Ox(38598),
+      cx = Ox(43349),
+      Jx = Ox(43330),
+      tx = Ox(43355),
+      Sx = Ox(43367);
 
-    function Us(ss) {
-      var Qs, fs;
-      const Ts = (0, Ds.i)();
-      return Ts ? null === (Qs = (0, ws.e)(Ts.api, ss[0], ss[1], ss[2])) || void 0 === Qs || null === (fs = Qs.persisted) || void 0 === fs ? void 0 : fs.shared : void 0
+    function Dx(xx) {
+      var Hx, Ox;
+      const rx = (0, hx.g)();
+      return rx ? null === (Hx = (0, Kx.b)(rx.api, xx[0], xx[1], xx[2])) || void 0 === Hx || null === (Ox = Hx.persisted) || void 0 === Ox ? void 0 : Ox.shared : void 0
     }
 
-    function Hs(ss) {
-      return `${ss[0]},${ss[1]},${ss[2]}`
+    function ox(xx) {
+      return `${xx[0]},${xx[1]},${xx[2]}`
     }
-    const as = new Map;
-    let Bs = null,
-      Os = 0;
+    const ix = new Map;
+    let Xx = null,
+      Ix = 0;
 
-    function As() {
-      return Os
+    function jx() {
+      return Ix
     }
 
-    function Ms(ss) {
-      const Qs = null !== Bs && Bs.key === Hs(ss.pos) ? Bs.type : null;
-      if (null === Qs) return ss;
-      let fs = null;
-      if ("Iron" === Qs) {
+    function Nx(xx) {
+      const Hx = null !== Xx && Xx.key === ox(xx.pos) ? Xx.type : null;
+      if (null === Hx) return xx;
+      let Ox = null;
+      if ("Iron" === Hx) {
         const {
-          cachedPasskey: Qs,
-          ...Ts
-        } = ys(ss.pos);
-        fs = {
-          EK: null !== Qs && void 0 !== Qs ? Qs : [0, 0, 0, 0],
-          ...Ts
+          cachedPasskey: Hx,
+          ...rx
+        } = Ax(xx.pos);
+        Ox = {
+          Lc: null !== Hx && void 0 !== Hx ? Hx : [0, 0, 0, 0],
+          ...rx
         }
       }
       return {
-        ...ss,
-        type: Qs,
-        ironChest: fs
+        ...xx,
+        type: Hx,
+        ironChest: Ox
       }
     }
 
-    function ys(ss) {
-      const Qs = Us(ss),
-        fs = null === Qs || void 0 === Qs ? void 0 : Qs.ownerDbId,
-        Ts = function(ss) {
-          var Qs;
-          let fs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Us(ss);
-          const Ts = Hs(ss),
-            ws = as.get(Ts);
-          return ws ? ws.lastOpened < (null !== (Qs = null === fs || void 0 === fs ? void 0 : fs.passkeyLastUpdated) && void 0 !== Qs ? Qs : 0) ? (as.delete(Ts), null) : [...ws.EK] : null
-        }(ss, Qs);
-      return void 0 === fs ? {
-        cachedPasskey: Ts
+    function Ax(xx) {
+      const Hx = Dx(xx),
+        Ox = null === Hx || void 0 === Hx ? void 0 : Hx.ownerDbId,
+        rx = function(xx) {
+          var Hx;
+          let Ox = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Dx(xx);
+          const rx = ox(xx),
+            Kx = ix.get(rx);
+          return Kx ? Kx.lastOpened < (null !== (Hx = null === Ox || void 0 === Ox ? void 0 : Ox.passkeyLastUpdated) && void 0 !== Hx ? Hx : 0) ? (ix.delete(rx), null) : [...Kx.Lc] : null
+        }(xx, Hx);
+      return void 0 === Ox ? {
+        cachedPasskey: rx
       } : {
-        ownerDbId: fs,
-        cachedPasskey: Ts
+        ownerDbId: Ox,
+        cachedPasskey: rx
       }
-    }(0, vs.k)(Ks.d, (ss => {
-      const Qs = (0, Fs.e)(Ks.d, ss);
-      if (!(0, Fs.d)(Qs) || Qs.Cs) return;
-      if (Os++, !Qs.ys || null === Qs.cs) return void(Bs = null);
-      const fs = Hs(Qs.cs);
-      Bs = {
-        key: fs,
-        type: Qs.Ns
-      }, null !== Qs.Gs && as.set(fs, {
-        EK: [...Qs.Gs],
+    }(0, Sx.j)(cx.c, (xx => {
+      const Hx = (0, tx.e)(cx.c, xx);
+      if (!(0, tx.b)(Hx) || Hx.Yx) return;
+      if (Ix++, !Hx.Ax || null === Hx.zx) return void(Xx = null);
+      const Ox = ox(Hx.zx);
+      Xx = {
+        key: Ox,
+        type: Hx.Px
+      }, null !== Hx.Wx && ix.set(Ox, {
+        Lc: [...Hx.Wx],
         lastOpened: Date.now()
       })
-    })), (0, vs.g)((() => {
-      as.clear(), Bs = null, Os++
-    })), (0, vs.h)((() => {
-      null !== Bs && (Bs = null, Os++, Ts.k.oU("chestToggleFromServer", !1, !0))
+    })), (0, Sx.d)((() => {
+      ix.clear(), Xx = null, Ix++
+    })), (0, Sx.g)((() => {
+      null !== Xx && (Xx = null, Ix++, rx.j.ao("chestToggleFromServer", !1, !0))
     }));
-    const es = {
+    const fx = {
         boardEditRequested: {
-          watch: ss => (0, Ts.m)("EditBoard", (Qs => {
+          watch: xx => (0, rx.m)("EditBoard", (Hx => {
             let {
-              pos: fs
-            } = Qs;
-            if (null === fs) return void ss(null);
-            const Ts = (0, Ds.i)(),
-              ws = (0, Ds.s)();
-            Ts && ws && ss(ws.readBoardToEdit(Ts.api, Ts.chunks, fs))
+              pos: Ox
+            } = Hx;
+            if (null === Ox) return void xx(null);
+            const rx = (0, hx.g)(),
+              Kx = (0, hx.q)();
+            rx && Kx && xx(Kx.readBoardToEdit(rx.api, rx.chunks, Ox))
           }))
         },
         ironChestOpenRequested: {
-          watch: ss => (0, Ts.m)("OpenIronChest", (Qs => {
+          watch: xx => (0, rx.m)("OpenIronChest", (Hx => {
             let {
-              pos: fs
-            } = Qs;
-            ss(function(ss) {
+              pos: Ox
+            } = Hx;
+            xx(function(xx) {
               return {
-                pos: ss,
-                ...ys(ss)
+                pos: xx,
+                ...Ax(xx)
               }
-            }(fs))
+            }(Ox))
           }))
         }
       },
-      ns = {
-        writeOnBoard(ss) {
-          var Qs;
+      Tx = {
+        writeOnBoard(xx) {
+          var Hx;
           let {
-            pos: fs,
-            text: Ts,
-            yl: ws,
-            textSize: Ks
-          } = ss;
-          null === (Qs = (0, Ds.i)()) || void 0 === Qs || Qs.send(ls.c.UpdateBoard, (0, ls.Y)({
-            Al: fs,
-            Ml: Ts,
-            yl: ws,
-            el: Ks
+            pos: Ox,
+            text: rx,
+            AJ: Kx,
+            textSize: cx
+          } = xx;
+          null === (Hx = (0, hx.g)()) || void 0 === Hx || Hx.send(Jx.c.UpdateBoard, (0, Jx.M)({
+            jJ: Ox,
+            NJ: rx,
+            AJ: Kx,
+            fJ: cx
           }))
         },
-        writeBook(ss) {
-          var Qs;
+        writeBook(xx) {
+          var Hx;
           let {
-            pages: fs,
-            title: Ts,
-            published: ws
-          } = ss;
-          null === (Qs = (0, Ds.i)()) || void 0 === Qs || Qs.send(ls.c.UpdateBook, (0, ls.Z)({
-            jK: fs,
-            CK: Ts,
-            kK: ws
+            pages: Ox,
+            title: rx,
+            published: Kx
+          } = xx;
+          null === (Hx = (0, hx.g)()) || void 0 === Hx || Hx.send(Jx.c.UpdateBook, (0, Jx.N)({
+            zc: Ox,
+            Wc: rx,
+            Yc: Kx
           }))
         },
-        writeNameTag(ss) {
-          var Qs;
-          null === (Qs = (0, Ds.i)()) || void 0 === Qs || Qs.send(ls.c.UpdateNameTag, ss)
+        writeNameTag(xx) {
+          var Hx;
+          null === (Hx = (0, hx.g)()) || void 0 === Hx || Hx.send(Jx.c.UpdateNameTag, xx)
         },
-        setCustomLobbyBlock(ss) {
+        setCustomLobbyBlock(xx) {
           let {
-            pos: Qs,
-            blockName: fs
-          } = ss;
-          const Ts = (0, Ds.s)(),
-            ws = (0, Ds.i)();
-          Ts && ws && ws.send(ls.c.SetCustomLobbyBlock, (0, ls.K)({
-            hl: Ts.blockIdOf(fs),
-            kl: Qs
+            pos: Hx,
+            blockName: Ox
+          } = xx;
+          const rx = (0, hx.q)(),
+            Kx = (0, hx.g)();
+          rx && Kx && Kx.send(Jx.c.SetCustomLobbyBlock, (0, Jx.D)({
+            uJ: rx.blockIdOf(Ox),
+            FJ: Hx
           }))
         }
       }
   },
-  43038: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => Fs,
-      e: () => Ks,
-      f: () => ls
+  43383: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => tx,
+      f: () => cx,
+      g: () => Jx
     });
-    var Ts = fs(42973),
-      ws = fs(5913),
-      Ds = fs(38266);
+    var rx = Ox(43324),
+      Kx = Ox(5939),
+      hx = Ox(38598);
 
-    function Ks() {
-      var ss;
-      const Qs = null === (ss = (0, Ds.i)()) || void 0 === ss ? void 0 : ss.api.localId;
-      return void 0 === Qs || Qs === Ts.Qc ? null : String(Qs)
+    function cx() {
+      var xx;
+      const Hx = null === (xx = (0, hx.g)()) || void 0 === xx ? void 0 : xx.api.localId;
+      return void 0 === Hx || Hx === rx.bd ? null : String(Hx)
     }
 
-    function ls(ss) {
-      const Qs = (0, Ds.i)();
-      if (null !== Qs) return ss(Qs);
-      let fs = null;
-      const Ts = (0, ws.t)((() => {
-        const Qs = (0, Ds.i)();
-        null !== Qs && null === fs && (Ts(), fs = ss(Qs))
+    function Jx(xx) {
+      const Hx = (0, hx.g)();
+      if (null !== Hx) return xx(Hx);
+      let Ox = null;
+      const rx = (0, Kx.q)((() => {
+        const Hx = (0, hx.g)();
+        null !== Hx && null === Ox && (rx(), Ox = xx(Hx))
       }));
       return () => {
-        var ss;
-        Ts(), null === (ss = fs) || void 0 === ss || ss()
+        var xx;
+        rx(), null === (xx = Ox) || void 0 === xx || xx()
       }
     }
 
-    function Fs(ss, Qs, fs) {
+    function tx(xx, Hx, Ox) {
       return {
         current: () => {
-          const fs = (0, Ds.i)();
-          return null === fs ? Qs : ss(fs)()
+          const Ox = (0, hx.g)();
+          return null === Ox ? Hx : xx(Ox)()
         },
-        watch: Qs => ls((Ts => {
-          const ws = ss(Ts);
-          let Ds = ws();
-          return Qs(Ds), fs((() => {
-            const ss = ws();
-            ss !== Ds && (Ds = ss, Qs(ss))
+        watch: Hx => Jx((rx => {
+          const Kx = xx(rx);
+          let hx = Kx();
+          return Hx(hx), Ox((() => {
+            const xx = Kx();
+            xx !== hx && (hx = xx, Hx(xx))
           }))
         }))
       }
     }
   },
-  43030: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => vs
+  43374: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => Sx
     });
-    var Ts = fs(38266),
-      ws = fs(43038),
-      Ds = fs(43044);
+    var rx = Ox(38598),
+      Kx = Ox(43383),
+      hx = Ox(43389);
 
-    function Ks() {
-      var ss, Qs;
-      return null !== (ss = null === (Qs = (0, Ts.i)()) || void 0 === Qs ? void 0 : Qs.itemBridgeSources) && void 0 !== ss ? ss : Ds.e
+    function cx() {
+      var xx, Hx;
+      return null !== (xx = null === (Hx = (0, rx.g)()) || void 0 === Hx ? void 0 : Hx.itemBridgeSources) && void 0 !== xx ? xx : hx.c
     }
 
-    function ls(ss) {
+    function Jx(xx) {
       return {
-        current: () => Ks().states[ss].current(),
-        watch: Qs => (0, ws.f)((fs => {
-          const Ts = fs.itemBridgeSources.states[ss];
-          return Qs(Ts.current()), Ts.watch(Qs)
+        current: () => cx().states[xx].current(),
+        watch: Hx => (0, Kx.g)((Ox => {
+          const rx = Ox.itemBridgeSources.states[xx];
+          return Hx(rx.current()), rx.watch(Hx)
         }))
       }
     }
 
-    function Fs(ss) {
+    function tx(xx) {
       return {
-        watch: Qs => (0, ws.f)((fs => fs.itemBridgeSources.events[ss].watch(Qs)))
+        watch: Hx => (0, Kx.g)((Ox => Ox.itemBridgeSources.events[xx].watch(Hx)))
       }
     }
-    const vs = {
+    const Sx = {
       states: {
-        inventory: ls("inventory"),
-        hotbar: ls("hotbar"),
-        crafting: ls("crafting"),
-        heldItemAim: ls("heldItemAim")
+        inventory: Jx("inventory"),
+        hotbar: Jx("hotbar"),
+        crafting: Jx("crafting"),
+        heldItemAim: Jx("heldItemAim")
       },
       events: {
-        hotbarSlotRequested: Fs("hotbarSlotRequested"),
-        hotbarScrolled: Fs("hotbarScrolled"),
-        numberKeyPressed: Fs("numberKeyPressed"),
-        inventoryDropRequested: Fs("inventoryDropRequested"),
-        chestToggled: Fs("chestToggled"),
-        chestRefreshed: Fs("chestRefreshed"),
-        inventorySynced: Fs("inventorySynced"),
-        enchantingTableOpened: Fs("enchantingTableOpened")
+        hotbarSlotRequested: tx("hotbarSlotRequested"),
+        hotbarScrolled: tx("hotbarScrolled"),
+        numberKeyPressed: tx("numberKeyPressed"),
+        inventoryDropRequested: tx("inventoryDropRequested"),
+        chestToggled: tx("chestToggled"),
+        chestRefreshed: tx("chestRefreshed"),
+        inventorySynced: tx("inventorySynced"),
+        enchantingTableOpened: tx("enchantingTableOpened")
       },
       commands: {
-        selectHotbarSlot: ss => Ks().commands.selectHotbarSlot(ss),
-        removeInventoryItem: ss => Ks().commands.removeInventoryItem(ss),
-        swapInventorySlots: ss => Ks().commands.swapInventorySlots(ss),
-        moveInventoryItem: ss => Ks().commands.moveInventoryItem(ss),
-        quickMoveInventoryItem: ss => Ks().commands.quickMoveInventoryItem(ss),
-        closeChest: ss => Ks().commands.closeChest(ss),
-        focusCrafting: ss => Ks().commands.focusCrafting(ss),
-        craftRecipe: ss => Ks().commands.craftRecipe(ss),
-        salvageItem: ss => Ks().commands.salvageItem(ss),
-        enchantItem: ss => Ks().commands.enchantItem(ss)
+        selectHotbarSlot: xx => cx().commands.selectHotbarSlot(xx),
+        removeInventoryItem: xx => cx().commands.removeInventoryItem(xx),
+        swapInventorySlots: xx => cx().commands.swapInventorySlots(xx),
+        moveInventoryItem: xx => cx().commands.moveInventoryItem(xx),
+        quickMoveInventoryItem: xx => cx().commands.quickMoveInventoryItem(xx),
+        closeChest: xx => cx().commands.closeChest(xx),
+        focusCrafting: xx => cx().commands.focusCrafting(xx),
+        craftRecipe: xx => cx().commands.craftRecipe(xx),
+        salvageItem: xx => cx().commands.salvageItem(xx),
+        enchantItem: xx => cx().commands.enchantItem(xx)
       },
       queries: {
-        enchantingOffer: ss => Ks().queries.enchantingOffer(ss)
+        enchantingOffer: xx => cx().queries.enchantingOffer(xx)
       }
     }
   },
-  43044: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => Fs
+  43389: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => tx
     });
-    var Ts = fs(41799),
-      ws = fs(38786);
+    var rx = Ox(42140),
+      Kx = Ox(39157);
 
-    function Ds(ss) {
+    function hx(xx) {
       return {
-        current: () => ss,
+        current: () => xx,
         watch: () => () => {}
       }
     }
 
-    function Ks() {}
-    const ls = Object.freeze([0, 0, 0]),
-      Fs = {
+    function cx() {}
+    const Jx = Object.freeze([0, 0, 0]),
+      tx = {
         states: {
-          health: Ds({
+          health: hx({
             health: null,
             maxHealth: null,
             shield: null,
             maxShield: null
           }),
-          inventory: Ds({
+          inventory: hx({
             player: [],
             chestOrCreative: [],
             chest: null,
@@ -345,58 +345,58 @@ export const modules = {
             selectedSlot: 0,
             freeSlots: 0
           }),
-          hotbar: Ds({
+          hotbar: hx({
             items: [],
             ammo: 0,
             selectedSlot: null
           }),
-          stationItems: Ds({
+          stationItems: hx({
             enchantable: {},
             salvageable: {}
           }),
-          itemInfo: Ds({}),
-          creativeVisibility: Ds({
+          itemInfo: hx({}),
+          creativeVisibility: hx({
             publicLobby: !1,
             shownInGame: {}
           }),
-          aura: Ds(null),
-          heldItemAim: Ds({
+          aura: hx(null),
+          heldItemAim: hx({
             gun: !1,
             aimable: !1,
             chargeName: null
           }),
-          crouching: Ds(!1),
-          gliderBoostFuel: Ds(0),
-          flight: Ds({
+          crouching: hx(!1),
+          gliderBoostFuel: hx(0),
+          flight: hx({
             canFly: !1,
             flying: !1
           }),
-          crafting: Ds({
+          crafting: hx({
             focus: null,
             recipes: [],
             detail: null
           }),
-          players: Ds({
+          players: hx({
             ids: [],
             byId: {},
             localId: null
           }),
-          lobbyLeaderboardRows: Ds({}),
-          fullInventory: Ds(!1),
-          crosshairTarget: Ds({
+          lobbyLeaderboardRows: hx({}),
+          fullInventory: hx(!1),
+          crosshairTarget: hx({
             interactPrompt: null,
             blockText: null,
             neededTool: null
           }),
-          localPlayerAlive: Ds(!0),
-          freeCamera: Ds({
+          localPlayerAlive: hx(!0),
+          freeCamera: hx({
             allowed: !1,
             movesFly: !1
           }),
-          replay: Ds(null),
-          replayEdits: Ds(null),
-          replayRecorder: Ds(ws.d),
-          replayVideoExporting: Ds(!1)
+          replay: hx(null),
+          replayEdits: hx(null),
+          replayRecorder: hx(Kx.d),
+          replayVideoExporting: hx(!1)
         },
         events: {
           hotbarSlotRequested: {
@@ -461,87 +461,87 @@ export const modules = {
           }
         },
         commands: {
-          selectHotbarSlot: Ks,
+          selectHotbarSlot: cx,
           removeInventoryItem: () => !1,
           swapInventorySlots: () => !1,
           moveInventoryItem: () => !1,
           quickMoveInventoryItem: () => null,
-          closeChest: Ks,
-          setInventoryOpen: Ks,
-          changeIronChestPasskey: Ks,
-          dragReplayCamera: Ks,
-          applyTemporaryThirdPerson: Ks,
-          holdEmoteWheel: Ks,
-          recordFlyingMiddleText: Ks,
-          focusCrafting: Ks,
+          closeChest: cx,
+          setInventoryOpen: cx,
+          changeIronChestPasskey: cx,
+          dragReplayCamera: cx,
+          applyTemporaryThirdPerson: cx,
+          holdEmoteWheel: cx,
+          recordFlyingMiddleText: cx,
+          focusCrafting: cx,
           craftRecipe: () => ({
-            tl: 0,
-            aF: null,
+            MJ: 0,
+            Xt: null,
             amountAddedToSlot: 0
           }),
           salvageItem: () => !1,
-          enchantItem: Ks,
-          setShopOpen: Ks,
-          buyShopItem: Ks,
-          lobbyManage: Ks,
+          enchantItem: cx,
+          setShopOpen: cx,
+          buyShopItem: cx,
+          lobbyManage: cx,
           sendChatMessage: () => !1,
-          ignorePlayer: Ks,
-          reportPlayer: Ks,
-          reportWorldCodeChat: Ks,
-          requestDiscordReportKey: Ks,
-          reportLobbyOrGame: Ks,
-          playEmote: Ks,
-          updateMyCosmetic: Ks,
-          writeOnBoard: Ks,
-          writeBook: Ks,
-          writeNameTag: Ks,
-          setCustomLobbyBlock: Ks,
-          openIronChest: Ks,
-          sendCodeCollab: Ks,
-          clickCodeBlock: Ks,
-          bindCustomButtonKeys: Ks,
-          pressCustomButton: Ks,
-          moveReplayFreecam: Ks,
-          holdReplayFreecamVertical: Ks,
-          respawn: Ks,
-          wakeUp: Ks,
-          requestLeaderboard: Ks,
-          completeTask: Ks,
-          setServerCookie: Ks,
-          answerUiRequest: Ks,
-          chooseRewardedAd: Ks,
-          setCameraZoom: Ks,
-          setFreeCameraMovesFly: Ks,
-          setBlockHighlight: Ks,
-          setCrosshairInteractPrompt: Ks,
-          setLookSensitivity: Ks,
-          replayAction: Ks,
-          setReplayPlaying: Ks,
-          seekReplay: Ks,
-          setReplayCameraMode: Ks,
-          syncReplayCameraMode: Ks,
-          setReplayCameraKeyframe: Ks,
-          moveReplayCameraKeyframe: Ks,
-          deleteReplayCameraKeyframes: Ks,
-          setReplayPlaybackMark: Ks,
+          ignorePlayer: cx,
+          reportPlayer: cx,
+          reportWorldCodeChat: cx,
+          requestDiscordReportKey: cx,
+          reportLobbyOrGame: cx,
+          playEmote: cx,
+          updateMyCosmetic: cx,
+          writeOnBoard: cx,
+          writeBook: cx,
+          writeNameTag: cx,
+          setCustomLobbyBlock: cx,
+          openIronChest: cx,
+          sendCodeCollab: cx,
+          clickCodeBlock: cx,
+          bindCustomButtonKeys: cx,
+          pressCustomButton: cx,
+          moveReplayFreecam: cx,
+          holdReplayFreecamVertical: cx,
+          respawn: cx,
+          wakeUp: cx,
+          requestLeaderboard: cx,
+          completeTask: cx,
+          setServerCookie: cx,
+          answerUiRequest: cx,
+          chooseRewardedAd: cx,
+          setCameraZoom: cx,
+          setFreeCameraMovesFly: cx,
+          setBlockHighlight: cx,
+          setCrosshairInteractPrompt: cx,
+          setLookSensitivity: cx,
+          replayAction: cx,
+          setReplayPlaying: cx,
+          seekReplay: cx,
+          setReplayCameraMode: cx,
+          syncReplayCameraMode: cx,
+          setReplayCameraKeyframe: cx,
+          moveReplayCameraKeyframe: cx,
+          deleteReplayCameraKeyframes: cx,
+          setReplayPlaybackMark: cx,
           cropReplay: () => !1,
-          holdReplayForShaderPackFailure: Ks,
-          exportReplayVideo: Ks,
-          toggleRecording: Ks,
-          saveClip: Ks,
-          setRecorderPrefs: Ks,
-          setReplayViewerOpen: Ks
+          holdReplayForShaderPackFailure: cx,
+          exportReplayVideo: cx,
+          toggleRecording: cx,
+          saveClip: cx,
+          setRecorderPrefs: cx,
+          setReplayViewerOpen: cx
         },
         queries: {
           enchantingOffer: () => ({
             perks: [],
             options: []
           }),
-          worldCodeAiChunk: () => Ts.e,
-          worldCodeAiGameState: () => Ts.g
+          worldCodeAiChunk: () => rx.c,
+          worldCodeAiGameState: () => rx.f
         },
         lookups: {
-          localPos: () => ls,
+          localPos: () => Jx,
           targetedBlockPos: () => null,
           blockAtViewPoint: () => null,
           momentumFrac: () => 0,
@@ -559,316 +559,316 @@ export const modules = {
         }
       }
   },
-  42977: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => hs,
-      f: () => ks,
-      h: () => Zs,
-      j: () => Cs,
-      n: () => cs
+  43328: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => Fx,
+      c: () => Yx,
+      f: () => ux,
+      j: () => Wx,
+      l: () => Px
     });
-    var Ts = fs(41314),
-      ws = fs(1303),
-      Ds = fs(2169),
-      Ks = fs(2184),
-      ls = fs(4740),
-      Fs = fs(38793),
-      vs = fs(1461),
-      Us = fs(38266),
-      Hs = fs(5950),
-      as = fs(3480),
-      Bs = fs(42981),
-      Os = fs(42988),
-      As = fs(43030);
-    let Ms = null;
+    var rx = Ox(41632),
+      Kx = Ox(1399),
+      hx = Ox(2336),
+      cx = Ox(2346),
+      Jx = Ox(4787),
+      tx = Ox(39159),
+      Sx = Ox(1602),
+      Dx = Ox(38598),
+      ox = Ox(5983),
+      ix = Ox(3594),
+      Xx = Ox(43330),
+      Ix = Ox(43336),
+      jx = Ox(43374);
+    let Nx = null;
 
-    function ys(ss) {
-      const Qs = new Map,
-        fs = fs => {
-          if ("string" !== typeof fs) return;
-          let Ts = Qs.get(fs);
-          return void 0 === Ts && (Ts = ss(fs), void 0 !== Ts && Qs.set(fs, Ts)), Ts
+    function Ax(xx) {
+      const Hx = new Map,
+        Ox = Ox => {
+          if ("string" !== typeof Ox) return;
+          let rx = Hx.get(Ox);
+          return void 0 === rx && (rx = xx(Ox), void 0 !== rx && Hx.set(Ox, rx)), rx
         };
       return new Proxy({}, {
-        get: (ss, Qs) => fs(Qs),
-        has: (ss, Qs) => void 0 !== fs(Qs)
+        get: (xx, Hx) => Ox(Hx),
+        has: (xx, Hx) => void 0 !== Ox(Hx)
       })
     }
 
-    function es(ss) {
-      const Qs = (0, ls.e)(ss);
-      return void 0 !== Qs && (0, ls.h)(Qs) === ss
+    function fx(xx) {
+      const Hx = (0, Jx.e)(xx);
+      return void 0 !== Hx && (0, Jx.i)(Hx) === xx
     }
 
-    function ns(ss) {
-      var Qs;
-      const fs = null === (Qs = (0, Us.i)()) || void 0 === Qs ? void 0 : Qs.tables;
-      if (void 0 === fs || !es(ss)) return;
-      const Ts = {
-          displayName: fs.getDisplayName(ss)
+    function Tx(xx) {
+      var Hx;
+      const Ox = null === (Hx = (0, Dx.g)()) || void 0 === Hx ? void 0 : Hx.tables;
+      if (void 0 === Ox || !fx(xx)) return;
+      const rx = {
+          displayName: Ox.getDisplayName(xx)
         },
-        ws = fs.getItemStat(ss, "description");
-      void 0 !== ws && null !== ws && (Ts.description = ws);
+        Kx = Ox.getItemStat(xx, "description");
+      void 0 !== Kx && null !== Kx && (rx.description = Kx);
       const {
-        rootName: Ds
-      } = fs.getMetaInfo(ss);
-      Ds !== ss && (Ts.rootName = Ds);
-      const Ks = fs.getItemStat(ss, "armourReduction");
-      return void 0 !== Ks && null !== Ks && (Ts.armourReduction = Ks), Ts
-    }(0, Us.u)((ss => {
-      Ms = ss
+        rootName: hx
+      } = Ox.getMetaInfo(xx);
+      hx !== xx && (rx.rootName = hx);
+      const cx = Ox.getItemStat(xx, "armourReduction");
+      return void 0 !== cx && null !== cx && (rx.armourReduction = cx), rx
+    }(0, Dx.u)((xx => {
+      Nx = xx
     }));
-    const Ns = (0, Ks.h)("DisplayName", "Description");
+    const ax = (0, cx.j)("DisplayName", "Description");
 
-    function cs() {
-      return Boolean(Ds.b.get("useInventory") && Ds.b.get("useFullInventory"))
+    function Px() {
+      return Boolean(hx.b.get("useInventory") && hx.b.get("useFullInventory"))
     }
-    let Gs = null;
-    const Cs = {
+    let zx = null;
+    const Wx = {
         inventory: function() {
-          const ss = As.e.states.inventory;
-          let Qs = null;
-          const fs = ss => {
-            var fs;
-            return null === ss.chest ? ss : ((null === (fs = Qs) || void 0 === fs ? void 0 : fs.from) === ss && Qs.chestVersion === (0, Os.c)() || (Qs = {
-              from: ss,
-              chestVersion: (0, Os.c)(),
+          const xx = jx.b.states.inventory;
+          let Hx = null;
+          const Ox = xx => {
+            var Ox;
+            return null === xx.chest ? xx : ((null === (Ox = Hx) || void 0 === Ox ? void 0 : Ox.from) === xx && Hx.chestVersion === (0, Ix.e)() || (Hx = {
+              from: xx,
+              chestVersion: (0, Ix.e)(),
               view: {
-                ...ss,
-                chest: (0, Os.j)(ss.chest)
+                ...xx,
+                chest: (0, Ix.h)(xx.chest)
               }
-            }), Qs.view)
+            }), Hx.view)
           };
           return {
-            current: () => fs(ss.current()),
-            watch: Qs => ss.watch((ss => {
-              Qs(fs(ss))
+            current: () => Ox(xx.current()),
+            watch: Hx => xx.watch((xx => {
+              Hx(Ox(xx))
             }))
           }
         }(),
-        crafting: As.e.states.crafting,
+        crafting: jx.b.states.crafting,
         stationItems: {
           current() {
-            var ss;
-            return (null === (ss = Gs) || void 0 === ss ? void 0 : ss.namesVersion) !== (0, ls.k)() && (Gs = {
-              namesVersion: (0, ls.k)(),
+            var xx;
+            return (null === (xx = zx) || void 0 === xx ? void 0 : xx.namesVersion) !== (0, Jx.m)() && (zx = {
+              namesVersion: (0, Jx.m)(),
               items: {
-                enchantable: ys((ss => {
-                  const Qs = (0, ls.e)(ss);
-                  return void 0 !== Qs && null !== Ms && Ms.enchantmentPerksOf(Qs).length > 0 || void 0
+                enchantable: Ax((xx => {
+                  const Hx = (0, Jx.e)(xx);
+                  return void 0 !== Hx && null !== Nx && Nx.enchantmentPerksOf(Hx).length > 0 || void 0
                 })),
-                salvageable: ys((ss => !(!es(ss) || null === (0, Fs.d)(ss)) || void 0))
+                salvageable: Ax((xx => !(!fx(xx) || null === (0, tx.d)(xx)) || void 0))
               }
-            }), Gs.items
+            }), zx.items
           },
           watch: () => () => {}
         },
         itemInfo: function() {
-          let ss = null;
-          const Qs = () => {
-            var Qs;
-            return (null === (Qs = ss) || void 0 === Qs ? void 0 : Qs.namesVersion) !== (0, ls.k)() && (ss = {
-              namesVersion: (0, ls.k)(),
-              infos: ys(ns)
-            }), ss.infos
+          let xx = null;
+          const Hx = () => {
+            var Hx;
+            return (null === (Hx = xx) || void 0 === Hx ? void 0 : Hx.namesVersion) !== (0, Jx.m)() && (xx = {
+              namesVersion: (0, Jx.m)(),
+              infos: Ax(Tx)
+            }), xx.infos
           };
           return {
-            current: Qs,
-            watch: fs => (0, Ks.p)((Ts => {
-              Ts.some(Ns) && (ss = null, fs(Qs()))
+            current: Hx,
+            watch: Ox => (0, cx.v)((rx => {
+              rx.some(ax) && (xx = null, Ox(Hx()))
             }))
           }
         }(),
-        creativeVisibility: (0, Ks.l)((function() {
-          const ss = {};
-          for (const ws of null !== (Qs = null === (fs = Ms) || void 0 === fs ? void 0 : fs.creativeItemIds()) && void 0 !== Qs ? Qs : []) {
-            var Qs, fs, Ks, Fs;
-            const vs = (0, ls.h)(ws);
-            if (void 0 === vs) continue;
-            const Us = null !== (Ks = Ds.b.get((0, Ts.h)(vs, "showInCreativeInven"))) && void 0 !== Ks ? Ks : null === (Fs = Ms) || void 0 === Fs ? void 0 : Fs.showInCreativeInvenOf(ws);
-            "boolean" === typeof Us && (ss[vs] = Us)
+        creativeVisibility: (0, cx.p)((function() {
+          const xx = {};
+          for (const Kx of null !== (Hx = null === (Ox = Nx) || void 0 === Ox ? void 0 : Ox.creativeItemIds()) && void 0 !== Hx ? Hx : []) {
+            var Hx, Ox, cx, tx;
+            const Sx = (0, Jx.i)(Kx);
+            if (void 0 === Sx) continue;
+            const Dx = null !== (cx = hx.b.get((0, rx.f)(Sx, "showInCreativeInven"))) && void 0 !== cx ? cx : null === (tx = Nx) || void 0 === tx ? void 0 : tx.showInCreativeInvenOf(Kx);
+            "boolean" === typeof Dx && (xx[Sx] = Dx)
           }
           return {
-            publicLobby: (0, ws.P)((0, vs.e)().lobbyName),
-            shownInGame: ss
+            publicLobby: (0, Kx.I)((0, Sx.c)().lobbyName),
+            shownInGame: xx
           }
-        }), ["connectedGameChanged"], (0, Ks.h)("ShowInCreativeInven")),
-        fullInventory: (0, Ks.l)(cs, [], (0, Ks.k)("useInventory", "useFullInventory"))
+        }), ["connectedGameChanged"], (0, cx.j)("ShowInCreativeInven")),
+        fullInventory: (0, cx.p)(Px, [], (0, cx.n)("useInventory", "useFullInventory"))
       },
-      ks = {
-        inventoryDropRequested: As.e.events.inventoryDropRequested,
-        chestToggled: As.e.events.chestToggled,
-        chestRefreshed: As.e.events.chestRefreshed,
-        inventorySynced: As.e.events.inventorySynced,
-        enchantingTableOpened: As.e.events.enchantingTableOpened
+      Yx = {
+        inventoryDropRequested: jx.b.events.inventoryDropRequested,
+        chestToggled: jx.b.events.chestToggled,
+        chestRefreshed: jx.b.events.chestRefreshed,
+        inventorySynced: jx.b.events.inventorySynced,
+        enchantingTableOpened: jx.b.events.enchantingTableOpened
       },
-      hs = {
-        removeInventoryItem: As.e.commands.removeInventoryItem,
-        swapInventorySlots: As.e.commands.swapInventorySlots,
-        moveInventoryItem: As.e.commands.moveInventoryItem,
-        quickMoveInventoryItem: As.e.commands.quickMoveInventoryItem,
-        closeChest: As.e.commands.closeChest,
-        setInventoryOpen(ss) {
-          (0, Hs.h)(as.A.InventoryOpen, ss ? as.A.InventoryOpen : 0)
+      Fx = {
+        removeInventoryItem: jx.b.commands.removeInventoryItem,
+        swapInventorySlots: jx.b.commands.swapInventorySlots,
+        moveInventoryItem: jx.b.commands.moveInventoryItem,
+        quickMoveInventoryItem: jx.b.commands.quickMoveInventoryItem,
+        closeChest: jx.b.commands.closeChest,
+        setInventoryOpen(xx) {
+          (0, ox.l)(ix.z.InventoryOpen, xx ? ix.z.InventoryOpen : 0)
         },
-        focusCrafting: As.e.commands.focusCrafting,
-        craftRecipe: As.e.commands.craftRecipe,
-        salvageItem: As.e.commands.salvageItem,
-        enchantItem: As.e.commands.enchantItem,
-        changeIronChestPasskey(ss) {
-          var Qs;
+        focusCrafting: jx.b.commands.focusCrafting,
+        craftRecipe: jx.b.commands.craftRecipe,
+        salvageItem: jx.b.commands.salvageItem,
+        enchantItem: jx.b.commands.enchantItem,
+        changeIronChestPasskey(xx) {
+          var Hx;
           let {
-            pos: fs,
-            EK: Ts
-          } = ss;
-          null === (Qs = (0, Us.i)()) || void 0 === Qs || Qs.send(Bs.c.ChangeIronChestPasskey, (0, Bs.k)({
-            cs: fs,
-            EK: Ts
+            pos: Ox,
+            Lc: rx
+          } = xx;
+          null === (Hx = (0, Dx.g)()) || void 0 === Hx || Hx.send(Xx.c.ChangeIronChestPasskey, (0, Xx.i)({
+            zx: Ox,
+            Lc: rx
           }))
         },
-        openIronChest(ss) {
-          var Qs;
+        openIronChest(xx) {
+          var Hx;
           let {
-            pos: fs,
-            EK: Ts
-          } = ss;
-          null === (Qs = (0, Us.i)()) || void 0 === Qs || Qs.send(Bs.c.OpenIronChest, (0, Bs.D)({
-            cs: fs,
-            EK: Ts
+            pos: Ox,
+            Lc: rx
+          } = xx;
+          null === (Hx = (0, Dx.g)()) || void 0 === Hx || Hx.send(Xx.c.OpenIronChest, (0, Xx.x)({
+            zx: Ox,
+            Lc: rx
           }))
         }
       },
-      Zs = {
-        enchantingOffer: As.e.queries.enchantingOffer
+      ux = {
+        enchantingOffer: jx.b.queries.enchantingOffer
       }
   },
-  38240: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => Ts,
-      g: () => Us,
-      k: () => Ks,
-      m: () => ws,
-      p: () => ls,
-      t: () => vs
+  38560: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => rx,
+      f: () => Dx,
+      j: () => cx,
+      l: () => Kx,
+      p: () => Jx,
+      s: () => Sx
     });
-    class Ts extends Error {
+    class rx extends Error {
       constructor() {
         super(...arguments), this.name = "CoreCorruption"
       }
     }
 
-    function ws(ss) {
-      return ss instanceof RangeError && /call stack/i.test(ss.message) || ss instanceof Error && "InternalError" === ss.name && /recursion/i.test(ss.message)
+    function Kx(xx) {
+      return xx instanceof RangeError && /call stack/i.test(xx.message) || xx instanceof Error && "InternalError" === xx.name && /recursion/i.test(xx.message)
     }
-    const Ds = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
+    const hx = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
 
-    function Ks(ss) {
-      var Qs;
-      return ss instanceof WebAssembly.RuntimeError || ss instanceof Ts || ws(ss) && Ds.test(null !== (Qs = ss.stack) && void 0 !== Qs ? Qs : "")
-    }
-
-    function ls(ss, Qs) {
-      if (Ks(ss)) throw ss;
-      console.error(Qs, ss)
+    function cx(xx) {
+      var Hx;
+      return xx instanceof WebAssembly.RuntimeError || xx instanceof rx || Kx(xx) && hx.test(null !== (Hx = xx.stack) && void 0 !== Hx ? Hx : "")
     }
 
-    function Fs(ss, Qs, fs, ws, Ds) {
-      if (Qs % ws !== 0 || Qs + fs > ss.byteLength) throw new Ts(`${Ds}: ${fs} bytes at ${Qs}, ${ws}-aligned, outside ${ss.byteLength} bytes of memory`)
+    function Jx(xx, Hx) {
+      if (cx(xx)) throw xx;
+      console.error(Hx, xx)
     }
 
-    function vs(ss, Qs, fs, Ts, ws) {
-      return 0 === fs ? null : (Fs(Qs, fs, Ts * ss.BYTES_PER_ELEMENT, ss.BYTES_PER_ELEMENT, ws), new ss(Qs, fs, Ts))
+    function tx(xx, Hx, Ox, Kx, hx) {
+      if (Hx % Kx !== 0 || Hx + Ox > xx.byteLength) throw new rx(`${hx}: ${Ox} bytes at ${Hx}, ${Kx}-aligned, outside ${xx.byteLength} bytes of memory`)
     }
 
-    function Us(ss, Qs, fs, Ts, ws) {
-      return 0 === Qs ? null : (Fs(ss, Qs, fs, Ts, ws), new DataView(ss, Qs, fs))
+    function Sx(xx, Hx, Ox, rx, Kx) {
+      return 0 === Ox ? null : (tx(Hx, Ox, rx * xx.BYTES_PER_ELEMENT, xx.BYTES_PER_ELEMENT, Kx), new xx(Hx, Ox, rx))
+    }
+
+    function Dx(xx, Hx, Ox, rx, Kx) {
+      return 0 === Hx ? null : (tx(xx, Hx, Ox, rx, Kx), new DataView(xx, Hx, Ox))
     }
   },
-  38266: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => Ts,
-      e: () => ys,
-      i: () => As,
-      l: () => Ms,
-      m: () => as,
-      o: () => Bs,
-      s: () => Us,
-      u: () => Hs,
-      x: () => Os
+  38598: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => rx,
+      e: () => Ax,
+      g: () => jx,
+      k: () => Nx,
+      n: () => ix,
+      o: () => Xx,
+      q: () => Dx,
+      u: () => ox,
+      v: () => Ix
     });
-    class Ts extends Error {
-      constructor(ss) {
-        super(`the join's code did not load: ${ss instanceof Error?ss.message:String(ss)}`, {
-          cause: ss
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === ss || void 0 === ss ? void 0 : ss.request
+    class rx extends Error {
+      constructor(xx) {
+        super(`the join's code did not load: ${xx instanceof Error?xx.message:String(xx)}`, {
+          cause: xx
+        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === xx || void 0 === xx ? void 0 : xx.request
       }
     }
-    let ws = null,
-      Ds = null,
-      Ks = null;
-    const ls = [];
-    let Fs = null;
+    let Kx = null,
+      hx = null,
+      cx = null;
+    const Jx = [];
+    let tx = null;
 
-    function vs(ss, Qs) {
+    function Sx(xx, Hx) {
       try {
-        ss(Qs)
-      } catch (fs) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", fs)
+        xx(Hx)
+      } catch (Ox) {
+        console.error("[bloxd-wasm-client] the game chunk's listener failed", Ox)
       }
     }
 
-    function Us() {
-      return Fs
+    function Dx() {
+      return tx
     }
 
-    function Hs(ss) {
-      ls.push(ss), null !== Fs && vs(ss, Fs)
+    function ox(xx) {
+      Jx.push(xx), null !== tx && Sx(xx, tx)
     }
 
-    function as(ss) {
-      return ws ??= Promise.all([fs.e(86), fs.e(114), fs.e(89), fs.e(173), fs.e(92), fs.e(227), fs.e(261), fs.e(113), fs.e(246), fs.e(137), fs.e(251), fs.e(313), fs.e(250), fs.e(226), fs.e(51), fs.e(184), fs.e(216), fs.e(217), fs.e(287), fs.e(138), fs.e(104), fs.e(70)]).then((() => fs(44087))).then((Qs => {
-        Qs.loadAudio(ss), Fs = Qs;
-        for (const ss of ls) vs(ss, Qs);
-        return Qs
-      })).catch((ss => {
-        throw ws = null, ss
-      })), ws
+    function ix(xx) {
+      return Kx ??= Promise.all([Ox.e(86), Ox.e(114), Ox.e(89), Ox.e(173), Ox.e(92), Ox.e(227), Ox.e(261), Ox.e(113), Ox.e(246), Ox.e(137), Ox.e(251), Ox.e(313), Ox.e(250), Ox.e(226), Ox.e(51), Ox.e(184), Ox.e(216), Ox.e(217), Ox.e(287), Ox.e(138), Ox.e(104), Ox.e(70)]).then((() => Ox(44500))).then((Hx => {
+        Hx.loadAudio(xx), tx = Hx;
+        for (const xx of Jx) Sx(xx, Hx);
+        return Hx
+      })).catch((xx => {
+        throw Kx = null, xx
+      })), Kx
     }
-    async function Bs(ss, Qs) {
+    async function Xx(xx, Hx) {
       try {
-        const fs = await as(ss);
-        await fs.loadClientGame(Qs)
-      } catch (fs) {
-        throw new Ts(fs)
+        const Ox = await ix(xx);
+        await Ox.loadClientGame(Hx)
+      } catch (Ox) {
+        throw new rx(Ox)
       }
     }
 
-    function Os(ss, Qs) {
-      Ds = {
-        running: ss,
-        shell: Qs
+    function Ix(xx, Hx) {
+      hx = {
+        running: xx,
+        shell: Hx
       }
     }
 
-    function As() {
-      return Ks
+    function jx() {
+      return cx
     }
-    async function Ms(ss) {
-      const Qs = Ds;
-      if ((null === Qs || void 0 === Qs ? void 0 : Qs.running) !== ss) throw new Error("the core's session has ended");
-      const fs = await as(Qs.shell.audio).catch((ss => {
-        throw new Ts(ss)
+    async function Nx(xx) {
+      const Hx = hx;
+      if ((null === Hx || void 0 === Hx ? void 0 : Hx.running) !== xx) throw new Error("the core's session has ended");
+      const Ox = await ix(Hx.shell.audio).catch((xx => {
+        throw new rx(xx)
       }));
-      if (null !== Ks) return Ks;
-      if (Ds !== Qs || ss.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (Ks = fs.startGameHost(ss, Qs.shell), null === Ks) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return Ks
+      if (null !== cx) return cx;
+      if (hx !== Hx || xx.isStopped) throw new Error("the core stopped while the game code loaded");
+      if (cx = Ox.startGameHost(xx, Hx.shell), null === cx) throw new Error("the core's shared tables didn't read, so the game can't start");
+      return cx
     }
 
-    function ys() {
-      null !== Ks && (null !== Fs ? Fs.endGameHost(Ks) : Ks.closeGame()), Ks = null, Ds = null
+    function Ax() {
+      null !== cx && (null !== tx ? tx.endGameHost(cx) : cx.closeGame()), cx = null, hx = null
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

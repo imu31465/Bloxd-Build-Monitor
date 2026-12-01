@@ -1,24 +1,24 @@
 export const id = 254;
 export const ids = [254];
 export const modules = {
-  38332: (ss, Qs, fs) => {
-    function Ts(ss) {
-      return "fetch" === ss || "timeout" === ss || "integrity" === ss ? "download" : "browser"
+  38668: (xx, Hx, Ox) => {
+    function rx(xx) {
+      return "fetch" === xx || "timeout" === xx || "integrity" === xx ? "download" : "browser"
     }
-    fs.d(Qs, {
-      e: () => ws,
-      h: () => Fs,
-      j: () => Us,
-      k: () => ls,
-      l: () => Ks,
-      n: () => vs,
-      o: () => Ts,
-      p: () => Ds
+    Ox.d(Hx, {
+      e: () => Kx,
+      g: () => tx,
+      h: () => Dx,
+      k: () => Jx,
+      n: () => cx,
+      o: () => Sx,
+      p: () => rx,
+      s: () => hx
     });
-    const ws = "https://discord.gg/playbloxd";
+    const Kx = "https://discord.gg/playbloxd";
 
-    function Ds(ss, Qs) {
-      return "download" === ss ? {
+    function hx(xx, Hx) {
+      return "download" === xx ? {
         icon: "wifi",
         title: "wasmScreens:downloadFailedTitle",
         help: "wasmScreens:downloadFailedHelp",
@@ -26,18 +26,18 @@ export const modules = {
         discordLink: !1,
         confirm: "general:tryAgain",
         cancel: "general:back"
-      } : "memory" === ss || "noContext" === ss || "graphicsLost" === ss ? {
+      } : "memory" === xx || "noContext" === xx || "graphicsLost" === xx ? {
         icon: "face-dizzy",
-        title: `wasmUnsupported:${ss}Title`,
-        help: `wasmUnsupported:${ss}Help${Qs?"App":""}`,
+        title: `wasmUnsupported:${xx}Title`,
+        help: `wasmUnsupported:${xx}Help${Hx?"App":""}`,
         helpValues: {},
         discordLink: !1,
         confirm: "general:tryAgain",
         cancel: "general:back"
       } : {
         icon: "face-dizzy",
-        title: Qs ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
-        help: Qs ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === ss ? "noWebAssemblyHelp" : "help"),
+        title: Hx ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
+        help: Hx ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === xx ? "noWebAssemblyHelp" : "help"),
         helpValues: {},
         discordLink: !1,
         confirm: "general:ok",
@@ -45,17 +45,17 @@ export const modules = {
       }
     }
 
-    function Ks(ss, Qs) {
+    function cx(xx, Hx) {
       return {
-        ...Ds(ss, Qs),
-        help: Qs ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${ss}StillHelp`
+        ...hx(xx, Hx),
+        help: Hx ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${xx}StillHelp`
       }
     }
 
-    function ls(ss) {
+    function Jx(xx) {
       return {
         icon: "face-dizzy",
-        title: `wasmUnsupported:${ss}Title`,
+        title: `wasmUnsupported:${xx}Title`,
         help: "wasmScreens:noContextHelp",
         helpValues: {},
         discordLink: !1,
@@ -64,21 +64,21 @@ export const modules = {
       }
     }
 
-    function Fs(ss, Qs) {
+    function tx(xx, Hx) {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:crashTitle",
-        help: Qs ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
+        help: Hx ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
         helpValues: {
-          code: ss.code
+          code: xx.code
         },
-        discordLink: Qs,
+        discordLink: Hx,
         confirm: "general:reload",
         cancel: "general:back"
       }
     }
 
-    function vs() {
+    function Sx() {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:turnstilePageTitle",
@@ -90,20 +90,20 @@ export const modules = {
       }
     }
 
-    function Us(ss, Qs, fs) {
+    function Dx(xx, Hx, Ox) {
       return {
         icon: "wifi",
         title: "wasmScreens:disconnectedTitle",
-        help: fs ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
+        help: Ox ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
         helpValues: {
-          reason: ss.reason
+          reason: xx.reason
         },
-        discordLink: null === ss.name,
-        confirm: Qs ? "general:reconnect" : ss.requiresRefresh ? "general:reload" : "general:ok",
+        discordLink: null === xx.name,
+        confirm: Hx ? "general:reconnect" : xx.requiresRefresh ? "general:reload" : "general:ok",
         cancel: null
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

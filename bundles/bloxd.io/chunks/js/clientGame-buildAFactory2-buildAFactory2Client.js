@@ -1,187 +1,187 @@
 export const id = 11;
 export const ids = [11];
 export const modules = {
-  38680: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => Ms,
-      f: () => ys,
-      h: () => as,
-      k: () => Hs
+  39046: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => Nx,
+      d: () => Ax,
+      f: () => ix,
+      h: () => ox
     });
-    var Ts = fs(35709),
-      ws = fs(3551),
-      Ds = fs(3557),
-      Ks = fs(10086),
-      ls = fs(1600),
-      Fs = fs(53),
-      vs = fs(73),
-      Us = fs(1357);
+    var rx = Ox(35970),
+      Kx = Ox(3663),
+      hx = Ox(3667),
+      cx = Ox(10186),
+      Jx = Ox(1770),
+      tx = Ox(64),
+      Sx = Ox(83),
+      Dx = Ox(1484);
 
-    function Hs() {
-      var ss;
-      return (0, ls.i)(ws.f, (0, ws.v)()), (0, Us.jsx)(Us.Fragment, {
-        children: null === (ss = (0, ws.v)()) || void 0 === ss ? void 0 : ss.content
+    function ox() {
+      var xx;
+      return (0, Jx.i)(Kx.c, (0, Kx.x)()), (0, Dx.jsx)(Dx.Fragment, {
+        children: null === (xx = (0, Kx.x)()) || void 0 === xx ? void 0 : xx.content
       })
     }
 
-    function as(ss) {
-      var Qs;
+    function ix(xx) {
+      var Hx;
       let {
-        show: fs
-      } = ss;
-      (0, ls.i)(ws.f, (0, ws.v)());
-      const vs = null === (Qs = (0, ws.v)()) || void 0 === Qs ? void 0 : Qs.menu;
-      return (0, Fs.useEffect)((() => {
-        var ss;
-        fs || (null === vs || void 0 === vs || null === (ss = vs.onClose) || void 0 === ss || ss.call(vs), (0, Ds.o)())
-      }), [fs, vs]), (0, Fs.useEffect)((() => fs ? (0, Ks.g)(Ds.y, Ds.c) : void 0), [fs]), (0, Us.jsx)(Ts.d, {
-        showing: fs,
+        show: Ox
+      } = xx;
+      (0, Jx.i)(Kx.c, (0, Kx.x)());
+      const Sx = null === (Hx = (0, Kx.x)()) || void 0 === Hx ? void 0 : Hx.menu;
+      return (0, tx.useEffect)((() => {
+        var xx;
+        Ox || (null === Sx || void 0 === Sx || null === (xx = Sx.onClose) || void 0 === xx || xx.call(Sx), (0, hx.t)())
+      }), [Ox, Sx]), (0, tx.useEffect)((() => Ox ? (0, cx.f)(hx.y, hx.h) : void 0), [Ox]), (0, Dx.jsx)(rx.d, {
+        showing: Ox,
         globallyUniqueKey: "clientGameMenu",
-        children: null === vs || void 0 === vs ? void 0 : vs.content
+        children: null === Sx || void 0 === Sx ? void 0 : Sx.content
       })
     }
-    const Bs = new Map,
-      Os = new Set;
+    const Xx = new Map,
+      Ix = new Set;
 
-    function As(ss, Qs) {
-      Qs ? Bs.set(ss, Qs) : Bs.delete(ss);
-      for (const fs of Os) fs()
+    function jx(xx, Hx) {
+      Hx ? Xx.set(xx, Hx) : Xx.delete(xx);
+      for (const Ox of Ix) Ox()
     }
 
-    function Ms(ss) {
+    function Nx(xx) {
       let {
-        placement: Qs = "bottom"
-      } = ss;
-      const fs = (0, Fs.useRef)(null);
-      return (0, Fs.useLayoutEffect)((() => {
-        const ss = fs.current;
-        return As(Qs, ss), () => {
-          Bs.get(Qs) === ss && As(Qs, null)
+        placement: Hx = "bottom"
+      } = xx;
+      const Ox = (0, tx.useRef)(null);
+      return (0, tx.useLayoutEffect)((() => {
+        const xx = Ox.current;
+        return jx(Hx, xx), () => {
+          Xx.get(Hx) === xx && jx(Hx, null)
         }
-      }), [Qs]), (0, Us.jsx)("div", {
-        ref: fs,
-        id: `clientGameHud-${Qs}`,
+      }), [Hx]), (0, Dx.jsx)("div", {
+        ref: Ox,
+        id: `clientGameHud-${Hx}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function ys(ss) {
+    function Ax(xx) {
       let {
-        children: Qs,
-        placement: fs = "bottom"
-      } = ss;
-      const [Ts, ws] = (0, Fs.useState)((() => {
-        var ss;
-        return null !== (ss = Bs.get(fs)) && void 0 !== ss ? ss : null
+        children: Hx,
+        placement: Ox = "bottom"
+      } = xx;
+      const [rx, Kx] = (0, tx.useState)((() => {
+        var xx;
+        return null !== (xx = Xx.get(Ox)) && void 0 !== xx ? xx : null
       }));
-      return (0, Fs.useEffect)((() => {
-        const ss = () => {
-          var ss;
-          ws(null !== (ss = Bs.get(fs)) && void 0 !== ss ? ss : null)
+      return (0, tx.useEffect)((() => {
+        const xx = () => {
+          var xx;
+          Kx(null !== (xx = Xx.get(Ox)) && void 0 !== xx ? xx : null)
         };
-        return Os.add(ss), ss(), () => {
-          Os.delete(ss)
+        return Ix.add(xx), xx(), () => {
+          Ix.delete(xx)
         }
-      }), [fs]), Ts ? (0, vs.createPortal)(Qs, Ts) : null
+      }), [Ox]), rx ? (0, Sx.createPortal)(Hx, rx) : null
     }
   },
-  35709: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => Ds
+  35970: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => hx
     });
-    var Ts = fs(5587),
-      ws = fs(5591);
+    var rx = Ox(5638),
+      Kx = Ox(5646);
 
-    function Ds(ss) {
+    function hx(xx) {
       let {
-        children: Qs,
-        showing: fs,
-        globallyUniqueKey: Ds,
-        alwaysMountChildren: Ks = !1,
-        doGameplayStartStopOnShow: ls = !0,
-        keepsMovement: Fs = !1
-      } = ss;
-      return (0, ws.b)(!0, fs, Ds, Fs), (0, Ts.b)(ls, fs), fs || Ks ? Qs : null
+        children: Hx,
+        showing: Ox,
+        globallyUniqueKey: hx,
+        alwaysMountChildren: cx = !1,
+        doGameplayStartStopOnShow: Jx = !0,
+        keepsMovement: tx = !1
+      } = xx;
+      return (0, Kx.b)(!0, Ox, hx, tx), (0, rx.c)(Jx, Ox), Ox || cx ? Hx : null
     }
   },
-  10086: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => Ds,
-      g: () => ws
+  10186: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => hx,
+      f: () => Kx
     });
-    let Ts = null;
-    const ws = function(ss) {
-        const Qs = {
-          cycle: ss,
+    let rx = null;
+    const Kx = function(xx) {
+        const Hx = {
+          cycle: xx,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Ts = Qs, () => {
-          Ts === Qs && (Ts = null)
+        return rx = Hx, () => {
+          rx === Hx && (rx = null)
         }
       },
-      Ds = () => {
-        var ss;
-        return null !== (ss = Ts) && void 0 !== ss && ss.canCycle() ? Ts.cycle : null
+      hx = () => {
+        var xx;
+        return null !== (xx = rx) && void 0 !== xx && xx.canCycle() ? rx.cycle : null
       }
   },
-  38810: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => ws,
-      f: () => Ds
+  39178: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => Kx,
+      f: () => hx
     });
-    const Ts = new Map;
+    const rx = new Map;
 
-    function ws(ss) {
-      var Qs;
-      return null === ss ? null : null !== (Qs = Ts.get(ss)) && void 0 !== Qs ? Qs : null
+    function Kx(xx) {
+      var Hx;
+      return null === xx ? null : null !== (Hx = rx.get(xx)) && void 0 !== Hx ? Hx : null
     }
 
-    function Ds(ss, Qs) {
-      return Ts.set(ss, Qs), () => {
-        Ts.get(ss) === Qs && Ts.delete(ss)
+    function hx(xx, Hx) {
+      return rx.set(xx, Hx), () => {
+        rx.get(xx) === Hx && rx.delete(xx)
       }
     }
   },
-  40435: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      B: () => Ns,
-      C: () => as,
-      G: () => As,
-      H: () => ys,
-      I: () => ws,
-      b: () => Us,
-      c: () => Fs,
-      f: () => ns,
-      j: () => vs,
-      l: () => ls,
-      n: () => Ks,
-      p: () => Ds,
-      r: () => Cs,
-      t: () => Bs,
-      v: () => Gs,
-      w: () => ks,
-      z: () => cs
+  40762: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      A: () => zx,
+      E: () => Yx,
+      F: () => Px,
+      I: () => ax,
+      K: () => ix,
+      O: () => jx,
+      Q: () => Ax,
+      U: () => Kx,
+      e: () => Dx,
+      f: () => tx,
+      j: () => Tx,
+      m: () => Sx,
+      p: () => Jx,
+      r: () => cx,
+      s: () => hx,
+      v: () => Wx,
+      x: () => Xx
     });
-    var Ts = fs(10749);
+    var rx = Ox(10863);
 
-    function ws(ss) {
-      return Math.floor(ss).toLocaleString("en-US")
+    function Kx(xx) {
+      return Math.floor(xx).toLocaleString("en-US")
     }
-    const Ds = 2e3,
-      Ks = .005,
-      ls = .001,
-      Fs = 2,
-      vs = "Fluid Tank",
-      Us = "Coolant Mixer",
-      Hs = 144;
+    const hx = 2e3,
+      cx = .005,
+      Jx = .001,
+      tx = 2,
+      Sx = "Fluid Tank",
+      Dx = "Coolant Mixer",
+      ox = 144;
 
-    function as(ss) {
-      const Qs = ss.split("|")[0];
-      return (0, Ts.k)(Qs) ? Qs === Ts.c ? "cryo" : "water" : null
+    function ix(xx) {
+      const Hx = xx.split("|")[0];
+      return (0, rx.h)(Hx) ? Hx === rx.b ? "cryo" : "water" : null
     }
-    const Bs = [
+    const Xx = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 1, 0],
@@ -189,43 +189,43 @@ export const modules = {
         [0, 0, 1],
         [0, 0, -1]
       ],
-      Os = 63;
+      Ix = 63;
 
-    function As(ss) {
-      let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const fs = Qs ? function(ss, Qs, fs) {
-        const Ts = Bs.findIndex((Ts => {
-          let [ws, Ds, Ks] = Ts;
-          return ws === ss && Ds === Qs && Ks === fs
+    function jx(xx) {
+      let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const Ox = Hx ? function(xx, Hx, Ox) {
+        const rx = Xx.findIndex((rx => {
+          let [Kx, hx, cx] = rx;
+          return Kx === xx && hx === Hx && cx === Ox
         }));
-        return Ts < 0 ? 0 : 1 << Ts
-      }(Qs[0], Qs[1], Qs[2]) : 0;
-      return "maker" === ss ? {
-        kind: ss,
-        faces: fs
-      } : "user" === ss ? {
-        kind: ss,
-        faces: Os & ~fs
+        return rx < 0 ? 0 : 1 << rx
+      }(Hx[0], Hx[1], Hx[2]) : 0;
+      return "maker" === xx ? {
+        kind: xx,
+        faces: Ox
+      } : "user" === xx ? {
+        kind: xx,
+        faces: Ix & ~Ox
       } : {
-        kind: ss,
-        faces: Os
+        kind: xx,
+        faces: Ix
       }
     }
 
-    function Ms(ss) {
-      return "pipe" === ss || "tank" === ss || "maker" === ss
+    function Nx(xx) {
+      return "pipe" === xx || "tank" === xx || "maker" === xx
     }
 
-    function ys(ss, Qs, fs) {
-      return 0 !== (ss.faces & 1 << fs) && 0 !== (Qs.faces & 1 << (1 ^ fs)) && (Ms(ss.kind) || Ms(Qs.kind))
+    function Ax(xx, Hx, Ox) {
+      return 0 !== (xx.faces & 1 << Ox) && 0 !== (Hx.faces & 1 << (1 ^ Ox)) && (Nx(xx.kind) || Nx(Hx.kind))
     }
-    const es = (ss, Qs, fs, Ts) => ({
-        input: ss,
-        inputAmount: Ts,
-        output: Qs,
-        outputAmount: fs
+    const fx = (xx, Hx, Ox, rx) => ({
+        input: xx,
+        inputAmount: rx,
+        output: Hx,
+        outputAmount: Ox
       }),
-      ns = {
+      Tx = {
         Condenser: {
           kind: "Condenser",
           opMs: 2e3,
@@ -244,7 +244,7 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [1, 2, 3],
-          recipes: [es("Uranium Grit", "Uranium Pellet", 1, 12), es("Spent Pellet", "Plutonium Pellet", 1, 4)],
+          recipes: [fx("Uranium Grit", "Uranium Pellet", 1, 12), fx("Spent Pellet", "Plutonium Pellet", 1, 4)],
           powerPerOp: 600,
           waterPerOp: 24
         },
@@ -265,57 +265,57 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [],
-          recipes: [es("Biomass", "", 0, 1)],
+          recipes: [fx("Biomass", "", 0, 1)],
           powerPerOp: 720,
           waterPerOp: 144,
-          cryoMade: Hs,
+          cryoMade: ox,
           couplable: !0,
           couplerSlot: 1
         }
       };
 
-    function Ns(ss, Qs) {
-      return 1e3 * (null !== Qs && void 0 !== Qs ? Qs : 0) / ss.opMs
+    function ax(xx, Hx) {
+      return 1e3 * (null !== Hx && void 0 !== Hx ? Hx : 0) / xx.opMs
     }
 
-    function cs(ss) {
-      let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const fs = Ns(ns["Coolant Mixer"], Hs) * Qs;
-      return ss <= 0 ? 0 : Math.ceil(ss / fs - 1e-9)
+    function Px(xx) {
+      let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const Ox = ax(Tx["Coolant Mixer"], ox) * Hx;
+      return xx <= 0 ? 0 : Math.ceil(xx / Ox - 1e-9)
     }
-    const Gs = "baf2Water",
-      Cs = "baf2waterclose",
-      ks = "baf2wateropen"
+    const zx = "baf2Water",
+      Wx = "baf2waterclose",
+      Yx = "baf2wateropen"
   },
-  40427: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => hs,
-      i: () => Ns,
-      l: () => ns
+  40757: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => Fx,
+      i: () => ax,
+      k: () => Tx
     });
-    var Ts = fs(10664),
-      ws = fs(10692),
-      Ds = fs(10749),
-      Ks = fs(40435),
-      ls = fs(10745);
-    const Fs = (0, Ks.G)("pipe"),
-      vs = (0, Ks.G)("tank"),
-      Us = (0, Ks.G)("port"),
-      Hs = "Reactor Port";
+    var rx = Ox(10785),
+      Kx = Ox(10806),
+      hx = Ox(10863),
+      cx = Ox(40762),
+      Jx = Ox(10860);
+    const tx = (0, cx.O)("pipe"),
+      Sx = (0, cx.O)("tank"),
+      Dx = (0, cx.O)("port"),
+      ox = "Reactor Port";
 
-    function as(ss, Qs, fs) {
-      const Ts = new Set([Ds.e, Ds.c, Hs, ...Qs, ...fs, ...ss ? [Ks.j] : []]);
+    function ix(xx, Hx, Ox) {
+      const rx = new Set([hx.f, hx.b, ox, ...Hx, ...Ox, ...xx ? [cx.m] : []]);
       return {
-        makers: new Set(Qs),
-        roots: Ts
+        makers: new Set(Hx),
+        roots: rx
       }
     }
-    const Bs = {
-        water: as(!0, ["Condenser"], ["Centrifuge", "Synthesizer", Ks.b]),
-        cryo: as(!1, [Ks.b], [])
+    const Xx = {
+        water: ix(!0, ["Condenser"], ["Centrifuge", "Synthesizer", cx.e]),
+        cryo: ix(!1, [cx.e], [])
       },
-      Os = new Set([...Bs.water.roots, ...Bs.cryo.roots]),
-      As = {
+      Ix = new Set([...Xx.water.roots, ...Xx.cryo.roots]),
+      jx = {
         nx: [-1, 0, 0],
         ny: [0, -1, 0],
         nz: [0, 0, -1],
@@ -323,120 +323,120 @@ export const modules = {
         py: [0, 1, 0],
         pz: [0, 0, 1]
       },
-      Ms = ws.i.map((ss => As[ss])),
-      ys = Ms.map((ss => {
-        let [Qs, fs, Ts] = ss;
-        return Ks.t.findIndex((ss => {
-          let [ws, Ds, Ks] = ss;
-          return ws === Qs && Ds === fs && Ks === Ts
+      Nx = Kx.h.map((xx => jx[xx])),
+      Ax = Nx.map((xx => {
+        let [Hx, Ox, rx] = xx;
+        return cx.x.findIndex((xx => {
+          let [Kx, hx, cx] = xx;
+          return Kx === Hx && hx === Ox && cx === rx
         }))
       }));
 
-    function es(ss) {
-      let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
-      const fs = Ts.i[ss],
-        ws = null === fs || void 0 === fs ? void 0 : fs.meta.rootName,
-        as = Bs[Qs];
-      if (!ws || !as.roots.has(ws)) return null;
-      if ((0, Ds.k)(ws)) return (0, Ks.C)(fs.name) === Qs ? Fs : null;
-      if (ws === Ks.j) return vs;
-      if (ws === Hs) return fs.name.endsWith("|Water") ? Us : null;
-      const [Os, As] = ls.i[(fs.meta.rot || 1) - 1];
-      return (0, Ks.G)(as.makers.has(ws) ? "maker" : "user", [-Os, 0, -As])
+    function fx(xx) {
+      let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
+      const Ox = rx.i[xx],
+        Kx = null === Ox || void 0 === Ox ? void 0 : Ox.meta.rootName,
+        ix = Xx[Hx];
+      if (!Kx || !ix.roots.has(Kx)) return null;
+      if ((0, hx.h)(Kx)) return (0, cx.K)(Ox.name) === Hx ? tx : null;
+      if (Kx === cx.m) return Sx;
+      if (Kx === ox) return Ox.name.endsWith("|Water") ? Dx : null;
+      const [Ix, jx] = Jx.f[(Ox.meta.rot || 1) - 1];
+      return (0, cx.O)(ix.makers.has(Kx) ? "maker" : "user", [-Ix, 0, -jx])
     }
 
-    function ns(ss, Qs, fs, ws) {
-      let Ds = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
+    function Tx(xx, Hx, Ox, Kx) {
+      let hx = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
       const {
-        makers: ls
-      } = Bs[Ds];
-      return Ms.some(((vs, Us) => {
-        var Hs, as;
-        let [Bs, Os, As] = vs;
-        const Ms = ss(Qs + Bs, fs + Os, ws + As),
-          ns = es(Ms, Ds);
-        return null !== ns && ls.has(null !== (Hs = null === (as = Ts.i[Ms]) || void 0 === as ? void 0 : as.meta.rootName) && void 0 !== Hs ? Hs : "") && !(0, Ks.H)(Fs, ns, ys[Us])
+        makers: Jx
+      } = Xx[hx];
+      return Nx.some(((Sx, Dx) => {
+        var ox, ix;
+        let [Xx, Ix, jx] = Sx;
+        const Nx = xx(Hx + Xx, Ox + Ix, Kx + jx),
+          Tx = fx(Nx, hx);
+        return null !== Tx && Jx.has(null !== (ox = null === (ix = rx.i[Nx]) || void 0 === ix ? void 0 : ix.meta.rootName) && void 0 !== ox ? ox : "") && !(0, cx.Q)(tx, Tx, Ax[Dx])
       }))
     }
 
-    function Ns(ss) {
-      const Qs = Ts.i[ss];
-      return Qs ? (0, Ks.C)(Qs.name) : null
+    function ax(xx) {
+      const Hx = rx.i[xx];
+      return Hx ? (0, cx.K)(Hx.name) : null
     }
-    let cs = null;
+    let Px = null;
 
-    function Gs(ss) {
-      if (!cs) {
-        cs = new Map;
-        for (const ss of ["water", "cryo"])
-          for (let Qs = 0; Qs < 64; Qs++)
-            for (const fs of [!1, !0]) cs.set((0, Ds.l)(ss, Qs, fs), {
-              CB: ss,
-              mask: Qs,
-              full: fs
+    function zx(xx) {
+      if (!Px) {
+        Px = new Map;
+        for (const xx of ["water", "cryo"])
+          for (let Hx = 0; Hx < 64; Hx++)
+            for (const Ox of [!1, !0]) Px.set((0, hx.l)(xx, Hx, Ox), {
+              kX: xx,
+              mask: Hx,
+              full: Ox
             })
       }
-      return cs.get(ss)
+      return Px.get(xx)
     }
-    const Cs = new Map(Array.from({
-      length: Ds.g + 1
-    }, ((ss, Qs) => [(0, Ds.n)(Qs), Qs])));
+    const Wx = new Map(Array.from({
+      length: hx.g + 1
+    }, ((xx, Hx) => [(0, hx.m)(Hx), Hx])));
 
-    function ks(ss, Qs, fs, ws, Ds, Ks) {
-      return Ms.some(((ls, Fs) => {
-        var vs, Us, Hs;
-        let [as, Bs, Os] = ls;
-        if (0 === (Ks >> Fs & 1)) return !1;
-        const As = null !== (vs = null === (Us = Ts.i[ss(Qs + as, fs + Bs, ws + Os)]) || void 0 === Us ? void 0 : Us.name) && void 0 !== vs ? vs : "",
-          Ms = Gs(As);
-        return Ms ? Ms.CB === Ds && Ms.full : (null !== (Hs = function(ss) {
-          var Qs;
-          return null !== (Qs = Cs.get(ss)) && void 0 !== Qs ? Qs : null
-        }(As)) && void 0 !== Hs ? Hs : 0) > 0
+    function Yx(xx, Hx, Ox, Kx, hx, cx) {
+      return Nx.some(((Jx, tx) => {
+        var Sx, Dx, ox;
+        let [ix, Xx, Ix] = Jx;
+        if (0 === (cx >> tx & 1)) return !1;
+        const jx = null !== (Sx = null === (Dx = rx.i[xx(Hx + ix, Ox + Xx, Kx + Ix)]) || void 0 === Dx ? void 0 : Dx.name) && void 0 !== Sx ? Sx : "",
+          Nx = zx(jx);
+        return Nx ? Nx.kX === hx && Nx.full : (null !== (ox = function(xx) {
+          var Hx;
+          return null !== (Hx = Wx.get(xx)) && void 0 !== Hx ? Hx : null
+        }(jx)) && void 0 !== ox ? ox : 0) > 0
       }))
     }
-    class hs {
+    class Fx {
       constructor() {
-        this.reshapeOffsets = Ms
+        this.reshapeOffsets = Nx
       }
-      handles(ss) {
-        return null !== Ns(ss)
+      handles(xx) {
+        return null !== ax(xx)
       }
-      affects(ss) {
-        var Qs, fs;
-        return Os.has(null !== (Qs = null === (fs = Ts.i[ss]) || void 0 === fs ? void 0 : fs.meta.rootName) && void 0 !== Qs ? Qs : "")
+      affects(xx) {
+        var Hx, Ox;
+        return Ix.has(null !== (Hx = null === (Ox = rx.i[xx]) || void 0 === Ox ? void 0 : Ox.meta.rootName) && void 0 !== Hx ? Hx : "")
       }
-      placedBy(ss) {
-        var Qs;
-        return (null === (Qs = Ts.i[ss]) || void 0 === Qs ? void 0 : Qs.meta.rootName) === Ds.c ? Ds.e : null
+      placedBy(xx) {
+        var Hx;
+        return (null === (Hx = rx.i[xx]) || void 0 === Hx ? void 0 : Hx.meta.rootName) === hx.b ? hx.f : null
       }
-      shape(ss, Qs, fs, ws, ls, vs) {
-        var Us, Hs, as;
-        const Bs = null !== (Us = null === (Hs = Ts.i[ls]) || void 0 === Hs ? void 0 : Hs.name) && void 0 !== Us ? Us : "",
-          Os = vs || Bs !== Ds.e ? null !== (as = (0, Ks.C)(Bs)) && void 0 !== as ? as : "water" : function(ss, Qs, fs, Ts) {
-            return Ms.some(((ws, Ds) => {
-              let [ls, vs, Us] = ws;
-              const Hs = es(ss(Qs + ls, fs + vs, Ts + Us), "cryo");
-              return null !== Hs && "port" !== Hs.kind && (0, Ks.H)(Fs, Hs, ys[Ds])
+      shape(xx, Hx, Ox, Kx, Jx, Sx) {
+        var Dx, ox, ix;
+        const Xx = null !== (Dx = null === (ox = rx.i[Jx]) || void 0 === ox ? void 0 : ox.name) && void 0 !== Dx ? Dx : "",
+          Ix = Sx || Xx !== hx.f ? null !== (ix = (0, cx.K)(Xx)) && void 0 !== ix ? ix : "water" : function(xx, Hx, Ox, rx) {
+            return Nx.some(((Kx, hx) => {
+              let [Jx, Sx, Dx] = Kx;
+              const ox = fx(xx(Hx + Jx, Ox + Sx, rx + Dx), "cryo");
+              return null !== ox && "port" !== ox.kind && (0, cx.Q)(tx, ox, Ax[hx])
             })) ? "cryo" : "water"
-          }(ss, Qs, fs, ws),
-          As = function(ss, Qs, fs, Ts) {
-            let ws = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
-              Ds = 0;
-            return Ms.forEach(((ls, vs) => {
-              let [Us, Hs, as] = ls;
-              const Bs = es(ss(Qs + Us, fs + Hs, Ts + as), ws);
-              Bs && (0, Ks.H)(Fs, Bs, ys[vs]) && (Ds |= 1 << vs)
-            })), Ds
-          }(ss, Qs, fs, ws, Os),
-          ns = vs ? function(ss) {
-            var Qs;
-            return !0 === (null === (Qs = Gs(ss)) || void 0 === Qs ? void 0 : Qs.full)
-          }(Bs) : ks(ss, Qs, fs, ws, Os, As);
-        return (0, Ts.l)((0, Ds.l)(Os, As, ns))
+          }(xx, Hx, Ox, Kx),
+          jx = function(xx, Hx, Ox, rx) {
+            let Kx = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
+              hx = 0;
+            return Nx.forEach(((Jx, Sx) => {
+              let [Dx, ox, ix] = Jx;
+              const Xx = fx(xx(Hx + Dx, Ox + ox, rx + ix), Kx);
+              Xx && (0, cx.Q)(tx, Xx, Ax[Sx]) && (hx |= 1 << Sx)
+            })), hx
+          }(xx, Hx, Ox, Kx, Ix),
+          Tx = Sx ? function(xx) {
+            var Hx;
+            return !0 === (null === (Hx = zx(xx)) || void 0 === Hx ? void 0 : Hx.full)
+          }(Xx) : Yx(xx, Hx, Ox, Kx, Ix, jx);
+        return (0, rx.l)((0, hx.l)(Ix, jx, Tx))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

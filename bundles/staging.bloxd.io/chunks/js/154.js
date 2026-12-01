@@ -1,62 +1,62 @@
 export const id = 154;
 export const ids = [154];
 export const modules = {
-  37948: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => QQ,
-      f: () => DQ,
-      j: () => os,
-      n: () => TQ,
-      p: () => Ss,
-      t: () => sQ
+  38270: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => vx,
+      d: () => rH,
+      h: () => Cx,
+      l: () => HH,
+      p: () => kx,
+      r: () => yx
     });
-    var Ts = fs(2454),
-      ws = fs(2471),
-      Ds = fs(7785),
-      Ks = fs(5802),
-      ls = fs(2465),
-      Fs = fs(2457);
-    const vs = "bloxd-wasmDownloaded",
-      Us = 12;
+    var rx = Ox(2671),
+      Kx = Ox(2687),
+      hx = Ox(7941),
+      cx = Ox(5844),
+      Jx = Ox(2682),
+      tx = Ox(2677);
+    const Sx = "bloxd-wasmDownloaded",
+      Dx = 12;
 
-    function Hs(ss) {
-      return ss.pathname.slice(ss.pathname.lastIndexOf("/") + 1)
+    function ox(xx) {
+      return xx.pathname.slice(xx.pathname.lastIndexOf("/") + 1)
     }
 
-    function as() {
+    function ix() {
       try {
         if ("undefined" === typeof localStorage) return null;
-        const ss = JSON.parse(localStorage.getItem(vs) ?? "[]");
-        return Array.isArray(ss) ? ss.filter((ss => "string" === typeof ss)) : []
-      } catch (ss) {
-        return console.warn("Bloxd wasm: the record of downloaded modules could not be read: asking the HTTP cache for none", ss), null
+        const xx = JSON.parse(localStorage.getItem(Sx) ?? "[]");
+        return Array.isArray(xx) ? xx.filter((xx => "string" === typeof xx)) : []
+      } catch (xx) {
+        return console.warn("Bloxd wasm: the record of downloaded modules could not be read: asking the HTTP cache for none", xx), null
       }
     }
-    const Bs = Reflect.apply,
-      Os = "undefined" === typeof Worker ? void 0 : Worker,
-      As = Os?.prototype.postMessage,
-      Ms = Os?.prototype.terminate,
-      ys = "undefined" === typeof EventTarget ? void 0 : EventTarget.prototype.addEventListener,
-      es = "undefined" === typeof MessageEvent ? void 0 : Object.getOwnPropertyDescriptor(MessageEvent.prototype, "data")?.get,
-      ns = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), "buffer").get,
-      Ns = function() {
+    const Xx = Reflect.apply,
+      Ix = "undefined" === typeof Worker ? void 0 : Worker,
+      jx = Ix?.prototype.postMessage,
+      Nx = Ix?.prototype.terminate,
+      Ax = "undefined" === typeof EventTarget ? void 0 : EventTarget.prototype.addEventListener,
+      fx = "undefined" === typeof MessageEvent ? void 0 : Object.getOwnPropertyDescriptor(MessageEvent.prototype, "data")?.get,
+      Tx = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), "buffer").get,
+      ax = function() {
         try {
-          return (0, Ks.j)(Os, "Worker", !0) && (0, Ks.j)(As, "postMessage") && (0, Ks.j)(Ms, "terminate") && (0, Ks.j)(ns, "buffer") && void 0 !== ys && void 0 !== es
+          return (0, cx.i)(Ix, "Worker", !0) && (0, cx.i)(jx, "postMessage") && (0, cx.i)(Nx, "terminate") && (0, cx.i)(Tx, "buffer") && void 0 !== Ax && void 0 !== fx
         } catch {
           return !1
         }
       }();
-    let cs = !1;
+    let Px = !1;
 
-    function Gs() {
-      return Ns && !cs
+    function zx() {
+      return ax && !Px
     }
-    class Cs {
+    class Wx {
       worker = null;
       failed = !1;
       constructor() {
-        if (Gs()) try {
-          this.worker = hs(), Bs(ys, this.worker, ["error", () => {
+        if (zx()) try {
+          this.worker = Fx(), Xx(Ax, this.worker, ["error", () => {
             this.failed = !0
           }])
         } catch {
@@ -64,125 +64,125 @@ export const modules = {
         }
       }
       take() {
-        const ss = this.worker;
-        if (this.worker = null, null !== ss && this.failed) throw Bs(Ms, ss, []), new Error("it did not run");
-        return ss
+        const xx = this.worker;
+        if (this.worker = null, null !== xx && this.failed) throw Xx(Nx, xx, []), new Error("it did not run");
+        return xx
       }
       stop() {
-        const ss = this.worker;
-        this.worker = null, null !== ss && Bs(Ms, ss, [])
+        const xx = this.worker;
+        this.worker = null, null !== xx && Xx(Nx, xx, [])
       }
     }
-    class ks {
+    class Yx {
       decoded;
       worker;
       reject;
-      constructor(ss, Qs, fs, Ts, Ds) {
+      constructor(xx, Hx, Ox, rx, hx) {
         try {
-          this.worker = Ds?.take() ?? hs()
-        } catch (vs) {
-          throw cs = !0, new Error(`The zstd decoder's worker did not start: ${(0,ls.f)(vs)}`)
+          this.worker = hx?.take() ?? Fx()
+        } catch (Sx) {
+          throw Px = !0, new Error(`The zstd decoder's worker did not start: ${(0,Jx.f)(Sx)}`)
         }
-        const Ks = this.worker;
-        this.decoded = (0, ws.h)(((Qs, ws) => {
-          this.reject = ws;
-          const Ds = (ss, Qs) => {
-            Bs(ys, Ks, [ss, Qs])
+        const cx = this.worker;
+        this.decoded = (0, Kx.m)(((Hx, Kx) => {
+          this.reject = Kx;
+          const hx = (xx, Hx) => {
+            Xx(Ax, cx, [xx, Hx])
           };
-          Ds("message", (ss => {
-            Ts();
+          hx("message", (xx => {
+            rx();
             try {
-              const Ts = Bs(es, ss, []);
-              if (!0 === Ts) Qs();
+              const rx = Xx(fx, xx, []);
+              if (!0 === rx) Hx();
               else {
-                if ("string" === typeof Ts) throw Ts.startsWith(ls.c) && (cs = !0), new Error(Ts);
-                fs(Ts, Bs(Fs.x, Ts, []))
+                if ("string" === typeof rx) throw rx.startsWith(Jx.c) && (Px = !0), new Error(rx);
+                Ox(rx, Xx(tx.u, rx, []))
               }
-            } catch (vs) {
-              ws(vs)
+            } catch (Sx) {
+              Kx(Sx)
             }
-          })), Ds("error", (() => {
-            cs = !0, ws(new Error("The zstd decoder's worker did not run"))
-          })), Ds("messageerror", (() => {
-            ws(new Error(`${ss}'s decoder sent a piece that could not be read`))
+          })), hx("error", (() => {
+            Px = !0, Kx(new Error("The zstd decoder's worker did not run"))
+          })), hx("messageerror", (() => {
+            Kx(new Error(`${xx}'s decoder sent a piece that could not be read`))
           }))
-        })), (0, Fs._)(this.decoded), Bs(As, Ks, [
-          [ss, Qs]
+        })), (0, tx.L)(this.decoded), Xx(jx, cx, [
+          [xx, Hx]
         ])
       }
-      push(ss) {
-        Bs(As, this.worker, [ss, [Bs(ns, ss, [])]])
+      push(xx) {
+        Xx(jx, this.worker, [xx, [Xx(Tx, xx, [])]])
       }
       end() {
-        Bs(As, this.worker, [null])
+        Xx(jx, this.worker, [null])
       }
       markWorkerFailed() {
-        cs = !0
+        Px = !0
       }
-      fail(ss) {
-        this.reject(ss), this.terminate()
+      fail(xx) {
+        this.reject(xx), this.terminate()
       }
       terminate() {
-        Bs(Ms, this.worker, [])
+        Xx(Nx, this.worker, [])
       }
     }
 
-    function hs() {
-      if (globalThis.Worker !== Os) throw new Error("Worker is not the one the page loaded with");
-      return new Worker(new URL(fs.p + fs.u(81), fs.b), {
+    function Fx() {
+      if (globalThis.Worker !== Ix) throw new Error("Worker is not the one the page loaded with");
+      return new Worker(new URL(Ox.p + Ox.u(81), Ox.b), {
         name: "wasmZstdDecoder",
         type: "module"
       })
     }
-    const Zs = Reflect.apply,
-      Ls = ArrayBuffer,
-      ds = "undefined" === typeof Response ? void 0 : Response,
-      ts = "undefined" === typeof ReadableStream ? void 0 : ReadableStream,
-      rs = function() {
-        let ss;
-        void 0 !== ts && new ts({
+    const ux = Reflect.apply,
+      dx = ArrayBuffer,
+      Gx = "undefined" === typeof Response ? void 0 : Response,
+      bx = "undefined" === typeof ReadableStream ? void 0 : ReadableStream,
+      Mx = function() {
+        let xx;
+        void 0 !== bx && new bx({
           __proto__: null,
-          start(Qs) {
+          start(Hx) {
             const {
-              enqueue: fs,
-              close: Ts,
-              error: ws
-            } = Object.getPrototypeOf(Qs);
-            ss = {
-              enqueue: fs,
-              close: Ts,
-              error: ws
+              enqueue: Ox,
+              close: rx,
+              error: Kx
+            } = Object.getPrototypeOf(Hx);
+            xx = {
+              enqueue: Ox,
+              close: rx,
+              error: Kx
             }
           }
         }, {
           __proto__: null
         });
-        return ss
+        return xx
       }(),
-      us = function() {
+      Qx = function() {
         try {
-          return "undefined" !== typeof WebAssembly && "function" === typeof WebAssembly.compileStreaming && void 0 !== rs && (0, Ks.j)(ds, "Response", !0) && (0, Ks.j)(ts, "ReadableStream", !0) && (0, Ks.j)(rs.enqueue, "enqueue") && (0, Ks.j)(rs.close, "close") && (0, Ks.j)(rs.error, "error") && (0, Ks.j)(Fs.cb, "body") && (0, Ks.j)(Fs.P, "getReader") && (0, Ks.j)(Fs.bb, "read")
+          return "undefined" !== typeof WebAssembly && "function" === typeof WebAssembly.compileStreaming && void 0 !== Mx && (0, cx.i)(Gx, "Response", !0) && (0, cx.i)(bx, "ReadableStream", !0) && (0, cx.i)(Mx.enqueue, "enqueue") && (0, cx.i)(Mx.close, "close") && (0, cx.i)(Mx.error, "error") && (0, cx.i)(tx.Q, "body") && (0, cx.i)(tx.E, "getReader") && (0, cx.i)(tx.M, "read")
         } catch {
           return !1
         }
       }();
-    async function Is(ss, Qs, fs, Ts, Ds, Ks, vs) {
-      const Us = new Ls(Qs),
+    async function mx(xx, Hx, Ox, rx, hx, cx, Sx) {
+      const Dx = new dx(Hx),
         {
-          controller: Hs,
-          compiled: as
-        } = function(ss) {
+          controller: ox,
+          compiled: ix
+        } = function(xx) {
           try {
-            let ss;
-            const Qs = new ts({
+            let xx;
+            const Hx = new bx({
                 __proto__: null,
-                start(Qs) {
-                  ss = Qs
+                start(Hx) {
+                  xx = Hx
                 }
               }, {
                 __proto__: null
               }),
-              fs = new ds(Qs, {
+              Ox = new Gx(Hx, {
                 __proto__: null,
                 headers: {
                   __proto__: null,
@@ -190,374 +190,374 @@ export const modules = {
                 }
               });
             return {
-              controller: ss,
-              compiled: (0, Fs._)((0, Fs.C)((0, Fs.jb)(fs)))
+              controller: xx,
+              compiled: (0, tx.L)((0, tx.w)((0, tx.V)(Ox)))
             }
-          } catch (Qs) {
-            throw new Error(`${ss} could not be streamed into a compile: ${(0,ls.f)(Qs)}`)
+          } catch (Hx) {
+            throw new Error(`${xx} could not be streamed into a compile: ${(0,Jx.f)(Hx)}`)
           }
-        }(ss),
+        }(xx),
         {
-          enqueue: Bs,
-          close: Os,
-          error: As
-        } = rs,
-        Ms = ss => {
+          enqueue: Xx,
+          close: Ix,
+          error: jx
+        } = Mx,
+        Nx = xx => {
           try {
-            Zs(As, Hs, [ss])
+            ux(jx, ox, [xx])
           } catch {}
         };
-      let ys = 0;
-      const es = (fs, Ts) => {
-        if (ys + Ts > Qs) throw new Error(`${ss} decoded past its module's ${Qs} bytes`);
-        Zs(Fs.db, new Fs.n(Us), [new Fs.n(fs), ys]);
+      let Ax = 0;
+      const fx = (Ox, rx) => {
+        if (Ax + rx > Hx) throw new Error(`${xx} decoded past its module's ${Hx} bytes`);
+        ux(tx.R, new tx.j(Dx), [new tx.j(Ox), Ax]);
         try {
-          Zs(Bs, Hs, [new Fs.n(Us, ys, Ts)])
+          ux(Xx, ox, [new tx.j(Dx, Ax, rx)])
         } catch {}
-        ys += Ts
+        Ax += rx
       };
-      let ns, Ns;
+      let Tx, ax;
       try {
-        ns = new ks(ss, Qs, es, Ts, vs)
-      } catch (hs) {
-        throw Ms(hs), hs
+        Tx = new Yx(xx, Hx, fx, rx, Sx)
+      } catch (Fx) {
+        throw Nx(Fx), Fx
       }
-      const cs = ss => {
-        ns.fail(ss), void 0 !== Ns && ps(Ns)
+      const Px = xx => {
+        Tx.fail(xx), void 0 !== ax && sx(ax)
       };
-      let Gs = !1;
-      fs.addEventListener("abort", (() => {
-        Gs && ns.markWorkerFailed(), cs(new Error(`${ss} stalled`))
+      let zx = !1;
+      Ox.addEventListener("abort", (() => {
+        zx && Tx.markWorkerFailed(), Px(new Error(`${xx} stalled`))
       }), {
         once: !0
-      }), (0, ws.r)(as, (() => {}), cs);
+      }), (0, Kx.s)(ix, (() => {}), Px);
       try {
-        let Ks;
+        let cx;
         try {
-          Ks = await fetch(ss, {
-            signal: fs
+          cx = await fetch(xx, {
+            signal: Ox
           })
-        } catch (hs) {
-          throw new Error(`Fetching ${ss} failed: ${(0,ls.f)(hs)}`)
+        } catch (Fx) {
+          throw new Error(`Fetching ${xx} failed: ${(0,Jx.f)(Fx)}`)
         }
         const {
-          ok: vs,
-          status: Us,
-          body: Hs
-        } = function(ss, Qs) {
+          ok: Sx,
+          status: Dx,
+          body: ox
+        } = function(xx, Hx) {
           try {
             const {
-              ok: ss,
-              status: fs
-            } = Qs;
+              ok: xx,
+              status: Ox
+            } = Hx;
             return {
-              ok: ss,
-              status: fs,
-              body: Zs(Fs.cb, Qs, [])
+              ok: xx,
+              status: Ox,
+              body: ux(tx.Q, Hx, [])
             }
           } catch {
-            throw new Error(`${ss} came in a response a page script made`)
+            throw new Error(`${xx} came in a response a page script made`)
           }
-        }(ss, Ks);
-        if (!vs) throw new Error(`Fetching ${ss} failed: HTTP ${Us}`);
-        Ts();
-        const as = Zs(Fs.P, Hs, []);
-        Ns = as;
-        const Bs = () => {
-          ps(as)
+        }(xx, cx);
+        if (!Sx) throw new Error(`Fetching ${xx} failed: HTTP ${Dx}`);
+        rx();
+        const ix = ux(tx.E, ox, []);
+        ax = ix;
+        const Xx = () => {
+          sx(ix)
         };
-        for ((0, ws.r)(ns.decoded, Bs, Bs);;) {
-          let Qs;
+        for ((0, Kx.s)(Tx.decoded, Xx, Xx);;) {
+          let Hx;
           try {
-            Qs = await Zs(Fs.bb, as, [])
-          } catch (hs) {
-            throw new Error(`Downloading ${ss} failed: ${(0,ls.f)(hs)}`)
+            Hx = await ux(tx.M, ix, [])
+          } catch (Fx) {
+            throw new Error(`Downloading ${xx} failed: ${(0,Jx.f)(Fx)}`)
           }
-          if (Qs.done) break;
-          Ts(), ns.push(Qs.value)
+          if (Hx.done) break;
+          rx(), Tx.push(Hx.value)
         }
-        if (Gs = !0, ns.end(), await ns.decoded, Ds(), ys !== Qs) throw new Error(`${ss} ended before its module did`)
-      } catch (hs) {
-        throw Ms(hs), cs(hs), hs
+        if (zx = !0, Tx.end(), await Tx.decoded, hx(), Ax !== Hx) throw new Error(`${xx} ended before its module did`)
+      } catch (Fx) {
+        throw Nx(Fx), Px(Fx), Fx
       }
-      ns.terminate();
+      Tx.terminate();
       try {
-        Zs(Os, Hs, [])
+        ux(Ix, ox, [])
       } catch {}
-      const Cs = await as;
-      return void 0 !== Ks && await (0, Fs.A)(ss, new Fs.n(Us), {
-        sha256: Ks.sha256,
+      const Wx = await ix;
+      return void 0 !== cx && await (0, tx.v)(xx, new tx.j(Dx), {
+        sha256: cx.sha256,
         onMismatch: () => {}
-      }), Cs
+      }), Wx
     }
 
-    function ps(ss) {
+    function sx(xx) {
       try {
-        (0, Fs._)(ss.cancel())
+        (0, tx.L)(xx.cancel())
       } catch {}
     }
-    const xs = ".zst.bin",
-      qs = 1e3;
-    let ms = null;
+    const nx = ".zst.bin",
+      lx = 1e3;
+    let ex = null;
 
-    function is(ss) {
-      return ms ??= function() {
-        const ss = new Map,
-          Qs = "bloxd_wasm_webgpu:5391444,bloxd_wasm_webgl:5845950,bloxd_wasm_webgl1:5082112,bloxd_wasm_workers:218803,bloxd_wasm_models:478499,bloxd_wasm_client:3864452";
-        for (const fs of Qs?.split(",") ?? []) {
-          const [Qs = "", Ts] = fs.split(":"), ws = Number(Ts);
-          Number.isInteger(ws) && ws > 0 && ss.set(Qs, ws)
+    function px(xx) {
+      return ex ??= function() {
+        const xx = new Map,
+          Hx = "bloxd_wasm_webgpu:5391444,bloxd_wasm_webgl:5845950,bloxd_wasm_webgl1:5082112,bloxd_wasm_workers:218803,bloxd_wasm_models:478499,bloxd_wasm_client:3864452";
+        for (const Ox of Hx?.split(",") ?? []) {
+          const [Hx = "", rx] = Ox.split(":"), Kx = Number(rx);
+          Number.isInteger(Kx) && Kx > 0 && xx.set(Hx, Kx)
         }
-        return ss
-      }(), ms.get(ss)
+        return xx
+      }(), ex.get(xx)
     }
-    async function Vs(ss, Qs) {
-      let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const Ts = is(ss.name);
-      if (void 0 === Ts) return Es(await zs(ss, Qs, fs), "cold-wasm");
-      const Ds = us ? new Cs : null;
-      let Ks;
+    async function Ex(xx, Hx) {
+      let Ox = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const rx = px(xx.name);
+      if (void 0 === rx) return Rx(await Ux(xx, Hx, Ox), "cold-wasm");
+      const hx = Qx ? new Wx : null;
+      let cx;
       try {
-        if (vs = ss.url(), as()?.includes(Hs(vs)) && await async function(ss) {
-            const Qs = new AbortController;
-            let fs;
-            const Ts = (0, ws.h)((ss => {
-              fs = setTimeout((() => {
-                Qs.abort(), ss(null)
-              }), qs)
+        if (Sx = xx.url(), ix()?.includes(ox(Sx)) && await async function(xx) {
+            const Hx = new AbortController;
+            let Ox;
+            const rx = (0, Kx.m)((xx => {
+              Ox = setTimeout((() => {
+                Hx.abort(), xx(null)
+              }), lx)
             }));
             try {
-              const fs = fetch(ss.href, {
+              const Ox = fetch(xx.href, {
                   cache: "only-if-cached",
                   mode: "same-origin",
-                  signal: Qs.signal
+                  signal: Hx.signal
                 }),
-                Ds = await (0, ws.q)([fs, Ts]);
-              return !!Ds?.ok && ((0, Fs._)(Ds.body.cancel()), !0)
+                hx = await (0, Kx.r)([Ox, rx]);
+              return !!hx?.ok && ((0, tx.L)(hx.body.cancel()), !0)
             } catch {
               return !1
             } finally {
-              clearTimeout(fs)
+              clearTimeout(Ox)
             }
-          }(ss.url())) return Ds?.stop(), await async function(ss, Qs, fs, Ts) {
-          let ws = !1;
-          const Ds = fs && {
-            sha256: fs.sha256,
+          }(xx.url())) return hx?.stop(), await async function(xx, Hx, Ox, rx) {
+          let Kx = !1;
+          const hx = Ox && {
+            sha256: Ox.sha256,
             onMismatch: () => {
-              ws = !0
+              Kx = !0
             }
           };
           try {
-            return Es(await zs(ss, Ds, Ts), "warm")
-          } catch (Ks) {
-            const Ts = await Ys(ss, Qs, fs, null);
-            if (null === Ts) throw ws && fs.onMismatch(), Ks;
-            return console.warn(`${ss.url().href} from the HTTP cache failed: ${(0,ls.f)(Ks)}: loaded its copy instead`), Es(Ts, ws ? "warm-refused" : "warm-broken")
+            return Rx(await Ux(xx, hx, rx), "warm")
+          } catch (cx) {
+            const rx = await qx(xx, Hx, Ox, null);
+            if (null === rx) throw Kx && Ox.onMismatch(), cx;
+            return console.warn(`${xx.url().href} from the HTTP cache failed: ${(0,Jx.f)(cx)}: loaded its copy instead`), Rx(rx, Kx ? "warm-refused" : "warm-broken")
           }
-        }(ss, Ts, Qs, fs);
-        Ks = await Ys(ss, Ts, Qs, Ds)
+        }(xx, rx, Hx, Ox);
+        cx = await qx(xx, rx, Hx, hx)
       } finally {
-        Ds?.stop()
+        hx?.stop()
       }
-      var vs;
-      return null !== Ks ? Es(Ks, "cold-worker") : Es(await zs(ss, Qs, fs), "cold-wasm")
+      var Sx;
+      return null !== cx ? Rx(cx, "cold-worker") : Rx(await Ux(xx, Hx, Ox), "cold-wasm")
     }
 
-    function Es(ss, Qs) {
+    function Rx(xx, Hx) {
       return {
         __proto__: null,
-        module: ss,
-        path: Qs
+        module: xx,
+        path: Hx
       }
     }
 
-    function zs(ss, Qs, fs) {
-      return void 0 === is(ss.name) ? (0, Fs.F)(ss.url(), Qs, fs) : (0, Fs.F)(ss.url(), Qs, {
-        ...fs,
+    function Ux(xx, Hx, Ox) {
+      return void 0 === px(xx.name) ? (0, tx.A)(xx.url(), Hx, Ox) : (0, tx.A)(xx.url(), Hx, {
+        ...Ox,
         hideThen: !0,
         onDownloaded: () => {
-          ! function(ss) {
-            const Qs = as();
-            if (null === Qs) return;
-            const fs = Hs(ss),
-              Ts = Qs.filter((ss => ss !== fs));
-            Ts.push(fs);
+          ! function(xx) {
+            const Hx = ix();
+            if (null === Hx) return;
+            const Ox = ox(xx),
+              rx = Hx.filter((xx => xx !== Ox));
+            rx.push(Ox);
             try {
-              localStorage.setItem(vs, JSON.stringify(Ts.slice(-Us)))
-            } catch (ws) {
-              console.warn(`Bloxd wasm: ${fs} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`, ws)
+              localStorage.setItem(Sx, JSON.stringify(rx.slice(-Dx)))
+            } catch (Kx) {
+              console.warn(`Bloxd wasm: ${Ox} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`, Kx)
             }
-          }(ss.url()), fs.onDownloaded?.()
+          }(xx.url()), Ox.onDownloaded?.()
         }
       })
     }
-    async function Ys(ss, Qs, fs, Ts) {
-      if (!us || !Gs()) return null;
-      const ws = ss.url(),
-        Ds = `${ws.href}${xs}`;
+    async function qx(xx, Hx, Ox, rx) {
+      if (!Qx || !zx()) return null;
+      const Kx = xx.url(),
+        hx = `${Kx.href}${nx}`;
       try {
-        return await (0, Fs.hb)(Ds, ((ss, ws, Ks) => Is(Ds, Qs, ss, ws, Ks, fs, Ts)))
-      } catch (Ks) {
-        return console.warn(`${(0,ls.f)(Ks)}: loading ${ws.href} instead`), null
+        return await (0, tx.T)(hx, ((xx, Kx, cx) => mx(hx, Hx, xx, Kx, cx, Ox, rx)))
+      } catch (cx) {
+        return console.warn(`${(0,Jx.f)(cx)}: loading ${Kx.href} instead`), null
       }
     }
-    let gs = null,
-      bs = !1;
-    const Ws = new Map,
-      Xs = new Map;
-    let Rs = null;
+    let Lx = null,
+      Vx = !1;
+    const wx = new Map,
+      Bx = new Map;
+    let Zx = null;
 
-    function Ps(ss) {
-      const Qs = Qs => ss.filter((ss => Ws.get(ss)?.state === Qs)).length,
-        fs = Qs("compiled");
-      return fs > 0 && fs === ss.length ? "compiled" : fs + Qs("compiling") > 0 ? "compiling" : "none"
+    function gx(xx) {
+      const Hx = Hx => xx.filter((xx => wx.get(xx)?.state === Hx)).length,
+        Ox = Hx("compiled");
+      return Ox > 0 && Ox === xx.length ? "compiled" : Ox + Hx("compiling") > 0 ? "compiling" : "none"
     }
 
-    function os() {
-      return Rs ?? Ps([...Ws.keys()])
+    function Cx() {
+      return Zx ?? gx([...wx.keys()])
     }
 
-    function Ss(ss, Qs, fs) {
-      return null === gs ? gs = fQ(ss, Qs, fs?.memoryMaximumBytes) : ss !== gs.build ? console.warn(`Bloxd wasm: ${ss.name} was asked for after ${gs.build.name} started loading, which this thread keeps`) : Qs.name !== gs.workers.name && console.warn(`Bloxd wasm: ${Qs.name} was asked for workers after ${gs.workers.name}, which this thread keeps`), fs?.reloadFailedDownload && !bs && (0, Ts.jb)() && (bs = !0, gs = fQ(gs.build, gs.workers, gs.memoryMaximumBytes)), gs.loaded
+    function kx(xx, Hx, Ox) {
+      return null === Lx ? Lx = xH(xx, Hx, Ox?.memoryMaximumBytes) : xx !== Lx.build ? console.warn(`Bloxd wasm: ${xx.name} was asked for after ${Lx.build.name} started loading, which this thread keeps`) : Hx.name !== Lx.workers.name && console.warn(`Bloxd wasm: ${Hx.name} was asked for workers after ${Lx.workers.name}, which this thread keeps`), Ox?.reloadFailedDownload && !Vx && (0, rx.eb)() && (Vx = !0, Lx = xH(Lx.build, Lx.workers, Lx.memoryMaximumBytes)), Lx.loaded
     }
 
-    function sQ(ss) {
-      return null === gs ? (0, ws.h)((ss => {
-        ss(!1)
-      })) : ((0, Ts.fb)() && (gs = fQ(gs.build, gs.workers, ss ?? gs.memoryMaximumBytes)), gs.loaded)
+    function yx(xx) {
+      return null === Lx ? (0, Kx.m)((xx => {
+        xx(!1)
+      })) : ((0, rx.cb)() && (Lx = xH(Lx.build, Lx.workers, xx ?? Lx.memoryMaximumBytes)), Lx.loaded)
     }
 
-    function QQ(ss, Qs) {
-      if (null !== gs) return (0, ws.f)([]);
-      const fs = ss.filter((ss => !Ws.has(ss.name))).map((ss => {
-        const fs = new AbortController,
-          Ts = {
-            compiled: zs(ss, (0, Ds.c)(ss.name), {
-              priority: Qs,
-              wQ: fs.signal,
+    function vx(xx, Hx) {
+      if (null !== Lx) return (0, Kx.i)([]);
+      const Ox = xx.filter((xx => !wx.has(xx.name))).map((xx => {
+        const Ox = new AbortController,
+          rx = {
+            compiled: Ux(xx, (0, hx.d)(xx.name), {
+              priority: Hx,
+              rH: Ox.signal,
               onDownloaded: () => {
-                Ts.downloaded = !0
+                rx.downloaded = !0
               },
               retries: {
                 onRetry: () => {
-                  Ts.downloaded = !1, null !== gs && fs.abort()
+                  rx.downloaded = !1, null !== Lx && Ox.abort()
                 }
               }
             }),
-            cancel: fs,
+            cancel: Ox,
             downloaded: !1,
             state: "compiling"
           };
-        return Ws.set(ss.name, Ts), (0, ws.h)((Qs => {
-          (0, ws.r)(Ts.compiled, (() => {
-            Ts.downloaded = !0, Ts.state = "compiled", Qs()
-          }), (ws => {
-            Ts.state = "failed", fs.signal.aborted || console.warn(`Bloxd wasm: ${ss.name}'s compile ahead of the load failed: the load compiles it afresh`, ws), Qs()
+        return wx.set(xx.name, rx), (0, Kx.m)((Hx => {
+          (0, Kx.s)(rx.compiled, (() => {
+            rx.downloaded = !0, rx.state = "compiled", Hx()
+          }), (Kx => {
+            rx.state = "failed", Ox.signal.aborted || console.warn(`Bloxd wasm: ${xx.name}'s compile ahead of the load failed: the load compiles it afresh`, Kx), Hx()
           }))
         }))
       }));
-      return (0, ws.f)(fs)
+      return (0, Kx.i)(Ox)
     }
 
-    function fQ(ss, Qs, fs) {
-      Rs ??= Ps(Qs.name === ss.name ? [ss.name] : [ss.name, Qs.name]);
-      const Ds = (0, Ts.L)((async () => {
-        (0, Ks.C)(), Xs.clear();
-        const fs = wQ(ss),
-          Ts = Qs.name === ss.name ? fs : wQ(Qs);
+    function xH(xx, Hx, Ox) {
+      Zx ??= gx(Hx.name === xx.name ? [xx.name] : [xx.name, Hx.name]);
+      const hx = (0, rx.I)((async () => {
+        (0, cx.B)(), Bx.clear();
+        const Ox = OH(xx),
+          rx = Hx.name === xx.name ? Ox : OH(Hx);
         for (const {
-            cancel: ss
+            cancel: xx
           }
-          of Ws.values()) ss.abort();
-        Ws.clear(), await (0, ws.f)([fs, Ts]);
-        const Ds = await fs,
-          ls = await Ts;
-        return (0, Ks.C)(), {
-          module: Ds,
-          workerModule: ls
+          of wx.values()) xx.abort();
+        wx.clear(), await (0, Kx.i)([Ox, rx]);
+        const hx = await Ox,
+          Jx = await rx;
+        return (0, cx.B)(), {
+          module: hx,
+          workerModule: Jx
         }
-      }), ss, fs);
+      }), xx, Ox);
       return {
-        build: ss,
-        workers: Qs,
-        memoryMaximumBytes: fs,
-        loaded: Ds
+        build: xx,
+        workers: Hx,
+        memoryMaximumBytes: Ox,
+        loaded: hx
       }
     }
 
-    function TQ(ss) {
-      return Xs.get(ss)
+    function HH(xx) {
+      return Bx.get(xx)
     }
 
-    function wQ(ss) {
-      const Qs = performance.now(),
-        fs = Ws.get(ss.name);
-      Ws.delete(ss.name);
-      const Ts = !0 === fs?.downloaded ? fs : void 0;
-      return void 0 !== fs && void 0 === Ts && fs.cancel.abort(), (0, ws.h)(((fs, Ds) => {
-        const Ks = (Ts, ws) => {
-            Xs.set(ss.name, {
-              path: ws,
-              ms: performance.now() - Qs
-            }), fs(Ts)
+    function OH(xx) {
+      const Hx = performance.now(),
+        Ox = wx.get(xx.name);
+      wx.delete(xx.name);
+      const rx = !0 === Ox?.downloaded ? Ox : void 0;
+      return void 0 !== Ox && void 0 === rx && Ox.cancel.abort(), (0, Kx.m)(((Ox, hx) => {
+        const cx = (rx, Kx) => {
+            Bx.set(xx.name, {
+              path: Kx,
+              ms: performance.now() - Hx
+            }), Ox(rx)
           },
-          ls = () => {
-            (0, ws.r)(KQ(ss), (ss => {
+          Jx = () => {
+            (0, Kx.s)(KH(xx), (xx => {
               let {
-                module: Qs,
-                path: fs
-              } = ss;
-              Ks(Qs, fs)
-            }), Ds)
+                module: Hx,
+                path: Ox
+              } = xx;
+              cx(Hx, Ox)
+            }), hx)
           };
-        void 0 === Ts ? ls() : (0, ws.r)(Ts.compiled, (ss => {
-          Ks(ss, "ahead")
-        }), ls)
+        void 0 === rx ? Jx() : (0, Kx.s)(rx.compiled, (xx => {
+          cx(xx, "ahead")
+        }), Jx)
       }))
     }
-    async function DQ(ss, Qs) {
+    async function rH(xx, Hx) {
       const {
-        module: fs
-      } = await KQ(ss, {
-        retries: Qs
+        module: Ox
+      } = await KH(xx, {
+        retries: Hx
       });
-      return fs
+      return Ox
     }
-    async function KQ(ss) {
-      let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      return await Vs(ss, (0, Ds.c)(ss.name), Qs)
+    async function KH(xx) {
+      let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      return await Ex(xx, (0, hx.d)(xx.name), Hx)
     }
   },
-  7785: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => Ks
+  7941: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => cx
     });
-    var Ts = fs(2457);
-    const ws = {
-      bloxd_wasm: () => "8927a0f16150c65f747a96f466b449a982dacb9f4a98392336020af2723fdbac",
-      bloxd_wasm_client: () => "709374483399e47b3811a4721f728dce1852b3a335da52bdfaaf4e96d9cd9144",
-      bloxd_wasm_workers: () => "c9626ac5baded6e9506c3f58a9aa89ee959b55285292dc214b154762a0b0b946",
-      bloxd_wasm_models: () => "340731d848029e512f0653bc716db991f8244735cccbfda6a491a1e29e05c456",
-      bloxd_wasm_webgpu: () => "3db81f0d8fcd8737364376021ae144312ef87e88a9770dc0429f3749cbd13337",
-      bloxd_wasm_webgl: () => "cf4060d31bcf3cb20497230438f4475d7ee2cefb01d2d71292bd27f280af6420",
-      bloxd_wasm_webgl1: () => "38771817c517e2137d07e41c0a783b7d8130972203e1ccc0ced933ef4470ff67",
-      bloxd_wasm_replay: () => "d2b96004cd5ded153a37d093b00bd813c10b62302484cd051e449df1c00e64a1",
-      bloxd_wasm_recorder: () => "b1076587c7cfe693a00c4b57de5524566c3c010833eacc56ec654c768c5fa3cd",
-      bloxd_wasm_anim: () => "efb39f1827bd956b52557ff357e3a08cbb2ef08dcd10c8292ca17f6f096dd5b0",
-      bloxd_wasm_textures: () => "fb24f6f558c969d5dfc29dde4b76dca32669f968a8ceb9f543708b0f9bd130f0",
-      bloxd_wasm_shader_pack: () => "12bc5f8c967f0781ede41d850b898845bac7d3a01c0c261c8b9bee04a53a15bb"
+    var rx = Ox(2677);
+    const Kx = {
+      bloxd_wasm: () => "6ff2d8cb677fe1c8c62cf05f174214399379ff6db547e2c4554c7965525c8eeb",
+      bloxd_wasm_client: () => "133607e2603c785a908ff3da00c44686e3fb00141850977a027ba04080963c80",
+      bloxd_wasm_workers: () => "35748db9936412f425424a771895b2db275403b3937f227790a1ce7204550edb",
+      bloxd_wasm_models: () => "9bf6353043863e12fe538c3120a02f0604d017e2ff6b92a4493b1eaced75a4e4",
+      bloxd_wasm_webgpu: () => "7a4f474f0ca2bcb826ee1aac3947477333f94b6cc6a6c3caf7bd29bf6b3c5765",
+      bloxd_wasm_webgl: () => "957db2bb803d9a97ce6094ccbaaeffa134b319ba79962983d142ad7065e1dd4a",
+      bloxd_wasm_webgl1: () => "8b6c8a0edd029b0d7936c9e26856208afa97ab278498b6665f606e1366ee382e",
+      bloxd_wasm_replay: () => "e3449259f158155c96933ab7fe0c0e237753b60ee1fd764e3fd8d5328b5b6167",
+      bloxd_wasm_recorder: () => "34cff15beb42886cde8e862d3c4aa379a43ee88c29c2cf9533718010f7d962d5",
+      bloxd_wasm_anim: () => "76bcca1ea341cee61a25bcea95147517494dacba4edf79df271afaaa5c5ecaf7",
+      bloxd_wasm_textures: () => "807617d6773d1dfa81a08652319aae55e94acca95a08ee7b3c8949ee4871034f",
+      bloxd_wasm_shader_pack: () => "d8b475d9f13cd275c311d5367472c992e9fd0f1b95e97a2de1a416c2e3f1972c"
     };
-    var Ds = fs(5802);
+    var hx = Ox(5844);
 
-    function Ks(ss) {
-      const Qs = Object.prototype.hasOwnProperty.call(ws, ss) ? ws[ss]() : void 0;
-      if (void 0 !== Qs) return {
-        sha256: Qs,
-        onMismatch: Ds.y
+    function cx(xx) {
+      const Hx = Object.prototype.hasOwnProperty.call(Kx, xx) ? Kx[xx]() : void 0;
+      if (void 0 !== Hx) return {
+        sha256: Hx,
+        onMismatch: hx.y
       };
-      throw new Ts.h(`${ss} has no release digest, so this build refuses it`)
+      throw new rx.e(`${xx} has no release digest, so this build refuses it`)
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

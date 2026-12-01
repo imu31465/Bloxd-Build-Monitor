@@ -1,19 +1,19 @@
 export const id = 693;
 export const ids = [693];
 export const modules = {
-  65337: (ss, Qs, fs) => {
-    fs.r(Qs), fs.d(Qs, {
-      lodPixelShaderWGSL: () => Ks
+  65655: (xx, Hx, Ox) => {
+    Ox.r(Hx), Ox.d(Hx, {
+      lodPixelShaderWGSL: () => cx
     });
-    var Ts = fs(42261);
-    const ws = "lodPixelShader",
-      Ds = "const GammaEncodePowerApprox=1.0/2.2;varying vUV: vec2f;var textureSampler: texture_2d<f32>;uniform lod: f32;uniform gamma: i32;@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {let textureSize=textureDimensions(textureSampler);fragmentOutputs.color=textureLoad(textureSampler,vec2u(fragmentInputs.vUV*vec2f(textureSize)),u32(uniforms.lod));if (uniforms.gamma==0) {fragmentOutputs.color=vec4f(pow(fragmentOutputs.color.rgb,vec3f(GammaEncodePowerApprox)),fragmentOutputs.color.a);}}\n";
-    Ts.d.ShadersStoreWGSL[ws] || (Ts.d.ShadersStoreWGSL[ws] = Ds);
-    const Ks = {
-      name: ws,
-      shader: Ds
+    var rx = Ox(42569);
+    const Kx = "lodPixelShader",
+      hx = "const GammaEncodePowerApprox=1.0/2.2;varying vUV: vec2f;var textureSampler: texture_2d<f32>;uniform lod: f32;uniform gamma: i32;@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {let textureSize=textureDimensions(textureSampler);fragmentOutputs.color=textureLoad(textureSampler,vec2u(fragmentInputs.vUV*vec2f(textureSize)),u32(uniforms.lod));if (uniforms.gamma==0) {fragmentOutputs.color=vec4f(pow(fragmentOutputs.color.rgb,vec3f(GammaEncodePowerApprox)),fragmentOutputs.color.a);}}\n";
+    rx.d.ShadersStoreWGSL[Kx] || (rx.d.ShadersStoreWGSL[Kx] = hx);
+    const cx = {
+      name: Kx,
+      shader: hx
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

@@ -1,203 +1,203 @@
 export const id = 147;
 export const ids = [147];
 export const modules = {
-  7730: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => ls
+  7887: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => Jx
     });
-    var Ts = fs(1165),
-      ws = fs.n(Ts),
-      Ds = fs(1260),
-      Ks = fs(1357);
+    var rx = Ox(1271),
+      Kx = Ox.n(rx),
+      hx = Ox(1360),
+      cx = Ox(1484);
 
-    function ls(ss) {
+    function Jx(xx) {
       let {
-        item: Qs,
-        className: fs
-      } = ss;
+        item: Hx,
+        className: Ox
+      } = xx;
       const {
-        t: Ts
-      } = (0, Ds.D)();
-      return null === Qs.renderId || Qs.previewsOutdated ? (0, Ks.jsx)("div", {
-        className: ws()("ShaderPackPreviewsNotice", fs),
-        children: (0, Ks.jsx)("span", {
-          children: Ts(null === Qs.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
+        t: rx
+      } = (0, hx.D)();
+      return null === Hx.renderId || Hx.previewsOutdated ? (0, cx.jsx)("div", {
+        className: Kx()("ShaderPackPreviewsNotice", Ox),
+        children: (0, cx.jsx)("span", {
+          children: rx(null === Hx.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
         })
       }) : null
     }
   },
-  7749: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => vs
+  7903: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => Sx
     });
-    var Ts = fs(1165),
-      ws = fs.n(Ts),
-      Ds = fs(7725),
-      Ks = fs(1260),
-      ls = fs(7722),
-      Fs = fs(1357);
+    var rx = Ox(1271),
+      Kx = Ox.n(rx),
+      hx = Ox(7884),
+      cx = Ox(1360),
+      Jx = Ox(7880),
+      tx = Ox(1484);
 
-    function vs(ss) {
+    function Sx(xx) {
       let {
-        selected: Qs,
-        onSelect: fs,
-        imageUrl: Ts
-      } = ss;
+        selected: Hx,
+        onSelect: Ox,
+        imageUrl: rx
+      } = xx;
       const {
-        t: vs
-      } = (0, Ks.D)();
-      return (0, Fs.jsx)("div", {
+        t: Sx
+      } = (0, cx.D)();
+      return (0, tx.jsx)("div", {
         className: "ShaderPackViewPicker",
-        children: Ds.C.map((ss => {
-          const Ds = Ts(ss);
-          return (0, Fs.jsxs)("button", {
+        children: hx.C.map((xx => {
+          const hx = rx(xx);
+          return (0, tx.jsxs)("button", {
             type: "button",
-            "aria-pressed": ss === Qs,
-            className: ws()("ShaderPackViewOption", {
-              Selected: ss === Qs
+            "aria-pressed": xx === Hx,
+            className: Kx()("ShaderPackViewOption", {
+              Selected: xx === Hx
             }),
             onClick: () => {
-              fs(ss)
+              Ox(xx)
             },
-            children: [null !== Ds && (0, Fs.jsx)("img", {
-              src: Ds,
+            children: [null !== hx && (0, tx.jsx)("img", {
+              src: hx,
               alt: "",
               loading: "lazy",
               draggable: !1
-            }), (0, Fs.jsx)("span", {
+            }), (0, tx.jsx)("span", {
               className: "SmallTextBold",
-              children: vs(ls.ob[ss])
+              children: Sx(Jx.fb[xx])
             })]
-          }, ss)
+          }, xx)
         }))
       })
     }
   },
-  7733: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => as,
-      e: () => Bs,
-      h: () => Hs,
-      k: () => Os
+  7891: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => ix,
+      h: () => Xx,
+      j: () => ox,
+      k: () => Ix
     });
-    var Ts = fs(53),
-      ws = fs(7725),
-      Ds = fs(1653),
-      Ks = fs(7722),
-      ls = fs(7740),
-      Fs = fs(1183);
-    const vs = "shaderPackListingView",
-      Us = "shaderPackListingFilterOpen";
+    var rx = Ox(64),
+      Kx = Ox(7884),
+      hx = Ox(1824),
+      cx = Ox(7880),
+      Jx = Ox(7900),
+      tx = Ox(1289);
+    const Sx = "shaderPackListingView",
+      Dx = "shaderPackListingFilterOpen";
 
-    function Hs() {
-      var ss;
-      const [Qs, fs] = (0, ls.b)(vs, ws.C[0]);
-      return [null !== (ss = ws.C.find((ss => ss === Qs))) && void 0 !== ss ? ss : ws.C[0], fs]
+    function ox() {
+      var xx;
+      const [Hx, Ox] = (0, Jx.e)(Sx, Kx.C[0]);
+      return [null !== (xx = Kx.C.find((xx => xx === Hx))) && void 0 !== xx ? xx : Kx.C[0], Ox]
     }
 
-    function as() {
-      (0, Ts.useEffect)((() => () => {
-        window.location.pathname.startsWith(Ks.ab) || (0, Ks.l)()
+    function ix() {
+      (0, rx.useEffect)((() => () => {
+        window.location.pathname.startsWith(cx.V) || (0, cx.i)()
       }), [])
     }
 
-    function Bs() {
-      return (0, ls.b)(Us, !1)
+    function Xx() {
+      return (0, Jx.e)(Dx, !1)
     }
 
-    function Os() {
+    function Ix() {
       const {
-        userContext: ss,
-        isUserContextUpdating: Qs
-      } = (0, Fs.e)(), [fs, ws] = (0, Ts.useState)(null), Ks = (0, Ts.useRef)(new Set);
+        userContext: xx,
+        isUserContextUpdating: Hx
+      } = (0, tx.b)(), [Ox, Kx] = (0, rx.useState)(null), cx = (0, rx.useRef)(new Set);
 
-      function ls(ss, Qs) {
-        ws((fs => {
-          const Ts = new Set(fs);
-          return Qs ? Ts.add(ss) : Ts.delete(ss), Ts
+      function Jx(xx, Hx) {
+        Kx((Ox => {
+          const rx = new Set(Ox);
+          return Hx ? rx.add(xx) : rx.delete(xx), rx
         }))
       }
-      return (0, Ts.useEffect)((() => {
-        if (Qs) return;
-        let fs = !1;
-        return Ds.c.getFavouriteShaderPacks(ss).then((ss => {
-          fs || ws(new Set(ss))
-        })).catch((ss => {
-          console.error("Failed to get favourite shader packs", ss), fs || ws(new Set)
+      return (0, rx.useEffect)((() => {
+        if (Hx) return;
+        let Ox = !1;
+        return hx.b.getFavouriteShaderPacks(xx).then((xx => {
+          Ox || Kx(new Set(xx))
+        })).catch((xx => {
+          console.error("Failed to get favourite shader packs", xx), Ox || Kx(new Set)
         })), () => {
-          fs = !0
+          Ox = !0
         }
-      }), [ss, Qs]), {
-        isFavourite: ss => null === fs ? null : fs.has(ss),
-        toggle: function(Qs) {
-          if (null === fs || Ks.current.has(Qs)) return;
-          Ks.current.add(Qs);
-          const Ts = !fs.has(Qs);
-          ls(Qs, Ts), (Ts ? Ds.c.favouriteShaderPack(ss, Qs) : Ds.c.unfavouriteShaderPack(ss, Qs)).catch((ss => {
-            console.error("Failed to change a favourite shader pack", ss), ls(Qs, !Ts)
+      }), [xx, Hx]), {
+        isFavourite: xx => null === Ox ? null : Ox.has(xx),
+        toggle: function(Hx) {
+          if (null === Ox || cx.current.has(Hx)) return;
+          cx.current.add(Hx);
+          const rx = !Ox.has(Hx);
+          Jx(Hx, rx), (rx ? hx.b.favouriteShaderPack(xx, Hx) : hx.b.unfavouriteShaderPack(xx, Hx)).catch((xx => {
+            console.error("Failed to change a favourite shader pack", xx), Jx(Hx, !rx)
           })).finally((() => {
-            Ks.current.delete(Qs)
+            cx.current.delete(Hx)
           }))
         }
       }
     }
   },
-  7722: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      D: () => Os,
-      H: () => ys,
-      K: () => Ls,
-      O: () => Us,
-      P: () => ts,
-      S: () => As,
-      W: () => is,
-      _: () => qs,
-      ab: () => Ks,
-      b: () => es,
-      e: () => hs,
-      eb: () => ms,
-      i: () => Ms,
-      ib: () => Fs,
-      kb: () => ls,
-      l: () => as,
-      lb: () => ps,
-      o: () => Hs,
-      ob: () => xs,
-      pb: () => ns,
-      s: () => rs,
-      t: () => Bs,
-      tb: () => ds,
-      x: () => us,
-      z: () => Vs
+  7880: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      B: () => Ax,
+      F: () => dx,
+      J: () => Dx,
+      N: () => bx,
+      Q: () => jx,
+      T: () => px,
+      U: () => lx,
+      V: () => cx,
+      X: () => ex,
+      Z: () => tx,
+      ab: () => Jx,
+      c: () => fx,
+      d: () => Fx,
+      db: () => sx,
+      e: () => Nx,
+      fb: () => nx,
+      gb: () => Tx,
+      i: () => ix,
+      jb: () => Gx,
+      m: () => ox,
+      q: () => Mx,
+      s: () => Xx,
+      v: () => Qx,
+      y: () => Ex,
+      z: () => Ix
     });
-    var Ts = fs(7725),
-      ws = fs(155),
-      Ds = fs(5610);
-    const Ks = "/shader-packs",
-      ls = `${Ks}/publish`;
+    var rx = Ox(7884),
+      Kx = Ox(170),
+      hx = Ox(5656);
+    const cx = "/shader-packs",
+      Jx = `${cx}/publish`;
 
-    function Fs(ss) {
-      return `${Ks}/${encodeURIComponent(ss)}`
+    function tx(xx) {
+      return `${cx}/${encodeURIComponent(xx)}`
     }
-    let vs = null;
+    let Sx = null;
 
-    function Us(ss) {
-      vs = ss
-    }
-
-    function Hs() {
-      return vs
+    function Dx(xx) {
+      Sx = xx
     }
 
-    function as() {
-      vs = null
+    function ox() {
+      return Sx
     }
 
-    function Bs(ss) {
-      return ss.playerHasRank("developer") || ss.playerHasRank("admin")
+    function ix() {
+      Sx = null
     }
-    const Os = ["terrain", "water", "models", "sunShadows", "strict"],
-      As = {
+
+    function Xx(xx) {
+      return xx.playerHasRank("developer") || xx.playerHasRank("admin")
+    }
+    const Ix = ["terrain", "water", "models", "sunShadows", "strict"],
+      jx = {
         terrain: "shaderPackListing:filterTerrain",
         water: "shaderPackListing:filterWater",
         models: "shaderPackListing:filterModels",
@@ -205,89 +205,89 @@ export const modules = {
         strict: "shaderPackListing:filterAllGames"
       };
 
-    function Ms(ss, Qs) {
-      return ss.withFeatures.includes(Qs) ? "with" : ss.withoutFeatures.includes(Qs) ? "without" : null
+    function Nx(xx, Hx) {
+      return xx.withFeatures.includes(Hx) ? "with" : xx.withoutFeatures.includes(Hx) ? "without" : null
     }
 
-    function ys(ss) {
-      return null === ss ? "with" : "with" === ss ? "without" : null
+    function Ax(xx) {
+      return null === xx ? "with" : "with" === xx ? "without" : null
     }
 
-    function es(ss) {
-      return "with" === ss ? "only" : null === ss ? "include" : void 0
+    function fx(xx) {
+      return "with" === xx ? "only" : null === xx ? "include" : void 0
     }
 
-    function ns(ss, Qs) {
-      const fs = Ms(ss, Qs),
-        Ts = ss => ss.filter((ss => ss !== Qs));
+    function Tx(xx, Hx) {
+      const Ox = Nx(xx, Hx),
+        rx = xx => xx.filter((xx => xx !== Hx));
       return {
-        withFeatures: null === fs ? [...ss.withFeatures, Qs] : Ts(ss.withFeatures),
-        withoutFeatures: "with" === fs ? [...ss.withoutFeatures, Qs] : Ts(ss.withoutFeatures)
+        withFeatures: null === Ox ? [...xx.withFeatures, Hx] : rx(xx.withFeatures),
+        withoutFeatures: "with" === Ox ? [...xx.withoutFeatures, Hx] : rx(xx.withoutFeatures)
       }
     }
-    const Ns = "section",
-      cs = "sort",
-      Gs = "filters",
-      Cs = "q",
-      ks = "banned",
-      hs = "popular",
-      Zs = "strict";
+    const ax = "section",
+      Px = "sort",
+      zx = "filters",
+      Wx = "q",
+      Yx = "banned",
+      Fx = "popular",
+      ux = "strict";
 
-    function Ls(ss) {
-      var Qs, fs, ws;
-      const Ks = ss.get(Ns),
-        ls = (null !== (Qs = ss.get(Gs)) && void 0 !== Qs ? Qs : Zs).split(","),
-        Fs = ss.get(ks);
+    function dx(xx) {
+      var Hx, Ox, Kx;
+      const cx = xx.get(ax),
+        Jx = (null !== (Hx = xx.get(zx)) && void 0 !== Hx ? Hx : ux).split(","),
+        tx = xx.get(Yx);
       return {
-        section: "favourites" === Ks || "mine" === Ks ? Ks : "explore",
-        sort: null !== (fs = Ts.v.find((Qs => Qs === ss.get(cs)))) && void 0 !== fs ? fs : hs,
-        withFeatures: Os.filter((ss => ls.includes(ss) && !ls.includes(`-${ss}`))),
-        withoutFeatures: Os.filter((ss => ls.includes(`-${ss}`))),
-        searchQuery: (null === (ws = ss.get(Cs)) || void 0 === ws ? void 0 : ws.slice(0, Ts.H)) || null,
-        pageNumber: (0, Ds.e)(ss.get(Ds.c)),
-        banned: "only" === Fs ? "with" : "include" === Fs ? null : "without"
+        section: "favourites" === cx || "mine" === cx ? cx : "explore",
+        sort: null !== (Ox = rx.x.find((Hx => Hx === xx.get(Px)))) && void 0 !== Ox ? Ox : Fx,
+        withFeatures: Ix.filter((xx => Jx.includes(xx) && !Jx.includes(`-${xx}`))),
+        withoutFeatures: Ix.filter((xx => Jx.includes(`-${xx}`))),
+        searchQuery: (null === (Kx = xx.get(Wx)) || void 0 === Kx ? void 0 : Kx.slice(0, rx.H)) || null,
+        pageNumber: (0, hx.h)(xx.get(hx.d)),
+        banned: "only" === tx ? "with" : "include" === tx ? null : "without"
       }
     }
 
-    function ds(ss, Qs) {
-      var fs;
-      const Ts = Is(Qs);
-      (0, Ds.h)(ss, Ns, "explore" === Qs.section ? null : Qs.section), (0, Ds.h)(ss, cs, Qs.sort === hs ? null : Qs.sort), (0, Ds.h)(ss, Gs, Ts === Zs ? null : Ts), (0, Ds.h)(ss, Cs, Qs.searchQuery), (0, Ds.h)(ss, ks, null !== (fs = es(Qs.banned)) && void 0 !== fs ? fs : null), (0, Ds.i)(ss, Qs.pageNumber)
+    function Gx(xx, Hx) {
+      var Ox;
+      const rx = mx(Hx);
+      (0, hx.i)(xx, ax, "explore" === Hx.section ? null : Hx.section), (0, hx.i)(xx, Px, Hx.sort === Fx ? null : Hx.sort), (0, hx.i)(xx, zx, rx === ux ? null : rx), (0, hx.i)(xx, Wx, Hx.searchQuery), (0, hx.i)(xx, Yx, null !== (Ox = fx(Hx.banned)) && void 0 !== Ox ? Ox : null), (0, hx.k)(xx, Hx.pageNumber)
     }
 
-    function ts(ss) {
-      const Qs = new URLSearchParams;
-      return ds(Qs, {
+    function bx(xx) {
+      const Hx = new URLSearchParams;
+      return Gx(Hx, {
         section: "explore",
-        sort: hs,
-        withFeatures: "strict" === ss ? [ss] : [ss, "strict"],
+        sort: Fx,
+        withFeatures: "strict" === xx ? [xx] : [xx, "strict"],
         withoutFeatures: [],
         searchQuery: null,
         pageNumber: 1,
         banned: "without"
-      }), `${Ks}?${Qs.toString()}`
+      }), `${cx}?${Hx.toString()}`
     }
 
-    function rs(ss) {
-      return Is(ss) === Zs
+    function Mx(xx) {
+      return mx(xx) === ux
     }
 
-    function us(ss) {
-      return null !== ss.searchQuery || "with" === ss.banned || Is(ss) !== Zs
+    function Qx(xx) {
+      return null !== xx.searchQuery || "with" === xx.banned || mx(xx) !== ux
     }
 
-    function Is(ss) {
-      return Os.flatMap((Qs => {
-        const fs = Ms(ss, Qs);
-        return "with" === fs ? [Qs] : "without" === fs ? [`-${Qs}`] : []
+    function mx(xx) {
+      return Ix.flatMap((Hx => {
+        const Ox = Nx(xx, Hx);
+        return "with" === Ox ? [Hx] : "without" === Ox ? [`-${Hx}`] : []
       })).join(",")
     }
-    const ps = {
+    const sx = {
         popular: "shaderPackListing:sortPopular",
         updated: "shaderPackListing:sortUpdated",
         newest: "shaderPackListing:sortNewest"
       },
-      xs = {
+      nx = {
         forest: "shaderPackListing:viewForest",
         desert: "shaderPackListing:viewDesert",
         water: "shaderPackListing:viewWater",
@@ -295,94 +295,94 @@ export const modules = {
         cave: "shaderPackListing:viewCave"
       };
 
-    function qs(ss) {
-      return Math.round(100 * Math.max(0, 1 - 1 / ss))
+    function lx(xx) {
+      return Math.round(100 * Math.max(0, 1 - 1 / xx))
     }
 
-    function ms(ss, Qs, fs, ws) {
-      const Ds = [];
-      ss.isBanned && Ds.push({
+    function ex(xx, Hx, Ox, Kx) {
+      const hx = [];
+      xx.isBanned && hx.push({
         tone: "warning",
-        text: ws("shaderPackListing:ownerBanned"),
+        text: Kx("shaderPackListing:ownerBanned"),
         detail: null
       });
       const {
-        pending: Ks
-      } = ss;
-      if (null === ss.brokenError || Ks && !Ks.error || Ds.push({
+        pending: cx
+      } = xx;
+      if (null === xx.brokenError || cx && !cx.error || hx.push({
           tone: "warning",
-          text: ws("shaderPackListing:ownerBroken"),
-          detail: ss.brokenError
-        }), null !== Ks && void 0 !== Ks && Ks.error) Ds.push({
+          text: Kx("shaderPackListing:ownerBroken"),
+          detail: xx.brokenError
+        }), null !== cx && void 0 !== cx && cx.error) hx.push({
         tone: "warning",
-        text: ws(Qs ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
-        detail: (0, Ts.n)(Ks.error) ? null : Ks.error
+        text: Kx(Hx ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
+        detail: (0, rx.k)(cx.error) ? null : cx.error
       });
-      else if (Ks) {
-        const ss = null === Ks.renderNotBefore ? 0 : Ks.renderNotBefore - fs,
-          Ts = String(Math.ceil(ss / 6e4)),
-          ls = ws(Qs ? ss > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : ss > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
-            minutes: Ts
+      else if (cx) {
+        const xx = null === cx.renderNotBefore ? 0 : cx.renderNotBefore - Ox,
+          rx = String(Math.ceil(xx / 6e4)),
+          Jx = Kx(Hx ? xx > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : xx > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
+            minutes: rx
           });
-        Ds.push({
+        hx.push({
           tone: "info",
-          text: ls,
+          text: Jx,
           detail: null
         })
       }
-      return ss.listed || Ds.push({
+      return xx.listed || hx.push({
         tone: "info",
-        text: ws("shaderPackListing:ownerUnlisted"),
+        text: Kx("shaderPackListing:ownerUnlisted"),
         detail: null
-      }), Ds
+      }), hx
     }
 
-    function is(ss) {
-      return Math.max(1, Math.round(ss / 1024))
+    function px(xx) {
+      return Math.max(1, Math.round(xx / 1024))
     }
 
-    function Vs(ss, Qs, fs) {
-      return ss instanceof ws.d && ss.errorMessageForUser ? ss.errorMessageForUser : Qs(fs)
+    function Ex(xx, Hx, Ox) {
+      return xx instanceof Kx.c && xx.errorMessageForUser ? xx.errorMessageForUser : Hx(Ox)
     }
   },
-  7740: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => Ds
+  7900: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => hx
     });
-    var Ts = fs(53),
-      ws = fs(34);
+    var rx = Ox(64),
+      Kx = Ox(29);
 
-    function Ds(ss, Qs) {
-      var fs;
-      const [Ds, Ks] = (0, Ts.useState)(null !== (fs = ws.k.getItem(ss)) && void 0 !== fs ? fs : Qs);
-      return [Ds, Qs => {
-        ws.k.setItem(ss, Qs), Ks(Qs)
+    function hx(xx, Hx) {
+      var Ox;
+      const [hx, cx] = (0, rx.useState)(null !== (Ox = Kx.g.getItem(xx)) && void 0 !== Ox ? Ox : Hx);
+      return [hx, Hx => {
+        Kx.g.setItem(xx, Hx), cx(Hx)
       }]
     }
   },
-  7725: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      A: () => Ks,
-      C: () => Ts,
-      G: () => as,
-      H: () => Us,
-      L: () => Ns,
-      P: () => Hs,
-      R: () => vs,
-      b: () => Os,
-      f: () => Ms,
-      i: () => As,
-      l: () => Bs,
-      n: () => ns,
-      o: () => Gs,
-      p: () => Fs,
-      q: () => ws,
-      s: () => cs,
-      v: () => Ds,
-      w: () => ls
+  7884: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      A: () => cx,
+      C: () => rx,
+      E: () => ix,
+      H: () => Dx,
+      L: () => ax,
+      O: () => ox,
+      Q: () => Sx,
+      e: () => Ix,
+      f: () => Nx,
+      i: () => jx,
+      j: () => Xx,
+      k: () => Tx,
+      o: () => zx,
+      p: () => tx,
+      s: () => Kx,
+      v: () => Px,
+      x: () => hx,
+      z: () => Jx
     });
-    const Ts = ["forest", "desert", "water", "night", "cave"];
-    const ws = {
+    const rx = ["forest", "desert", "water", "night", "cave"];
+    const Kx = {
         full: {
           width: 3840,
           height: 2160
@@ -396,49 +396,49 @@ export const modules = {
           height: 360
         }
       },
-      Ds = ["popular", "updated", "newest"],
-      Ks = 3,
-      ls = 32,
-      Fs = 300;
+      hx = ["popular", "updated", "newest"],
+      cx = 3,
+      Jx = 32,
+      tx = 300;
 
-    function vs(ss, Qs) {
-      return ss.slice(0, Qs).replace(/[\uD800-\uDBFF]$/, "")
+    function Sx(xx, Hx) {
+      return xx.slice(0, Hx).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const Us = 64,
-      Hs = 512,
-      as = 18e5;
+    const Dx = 64,
+      ox = 512,
+      ix = 18e5;
 
-    function Bs(ss) {
-      const Qs = ss,
-        fs = null === Qs || void 0 === Qs ? void 0 : Qs.files;
-      return "number" === typeof(null === Qs || void 0 === Qs ? void 0 : Qs.apiVersion) && "string" === typeof Qs.name && (null === Qs.author || "string" === typeof Qs.author) && (void 0 === Qs.keepCircleShadows || "boolean" === typeof Qs.keepCircleShadows) && "object" === typeof fs && null !== fs && Object.values(fs).every((ss => "string" === typeof ss))
+    function Xx(xx) {
+      const Hx = xx,
+        Ox = null === Hx || void 0 === Hx ? void 0 : Hx.files;
+      return "number" === typeof(null === Hx || void 0 === Hx ? void 0 : Hx.apiVersion) && "string" === typeof Hx.name && (null === Hx.author || "string" === typeof Hx.author) && (void 0 === Hx.keepCircleShadows || "boolean" === typeof Hx.keepCircleShadows) && "object" === typeof Ox && null !== Ox && Object.values(Ox).every((xx => "string" === typeof xx))
     }
-    const Os = "Bloxdhub",
-      As = "https://bloxdhub.com/shaders";
+    const Ix = "Bloxdhub",
+      jx = "https://bloxdhub.com/shaders";
 
-    function Ms(ss) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(ss)}`
+    function Nx(xx) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(xx)}`
     }
-    const ys = "Screenshot generation failed.",
-      es = "Its screenshots couldn't be generated:";
+    const Ax = "Screenshot generation failed.",
+      fx = "Its screenshots couldn't be generated:";
 
-    function ns(ss) {
-      var Qs;
-      return ss === ys || null !== (Qs = null === ss || void 0 === ss ? void 0 : ss.startsWith(es)) && void 0 !== Qs && Qs
-    }
-
-    function Ns(ss, Qs) {
-      return `shaderPacks/${ss}/${Qs}.json`
+    function Tx(xx) {
+      var Hx;
+      return xx === Ax || null !== (Hx = null === xx || void 0 === xx ? void 0 : xx.startsWith(fx)) && void 0 !== Hx && Hx
     }
 
-    function cs(ss, Qs, fs, Ts) {
-      return null === Qs.renderId ? Gs(ss, Qs.baselineVersion, fs, Ts) : `${ss}/${function(ss,Qs,fs,Ts){return`shaderPacks/${ss}/${Qs}/${fs}-${Ts}.webp`}(Qs.packId,Qs.renderId,fs,Ts)}`
+    function ax(xx, Hx) {
+      return `shaderPacks/${xx}/${Hx}.json`
     }
 
-    function Gs(ss, Qs, fs, Ts) {
-      return `${ss}/${function(ss,Qs,fs){return`shaderPacks/baseline/${ss}/${Qs}-${fs}.webp`}(Qs,fs,Ts)}`
+    function Px(xx, Hx, Ox, rx) {
+      return null === Hx.renderId ? zx(xx, Hx.baselineVersion, Ox, rx) : `${xx}/${function(xx,Hx,Ox,rx){return`shaderPacks/${xx}/${Hx}/${Ox}-${rx}.webp`}(Hx.packId,Hx.renderId,Ox,rx)}`
+    }
+
+    function zx(xx, Hx, Ox, rx) {
+      return `${xx}/${function(xx,Hx,Ox){return`shaderPacks/baseline/${xx}/${Hx}-${Ox}.webp`}(Hx,Ox,rx)}`
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

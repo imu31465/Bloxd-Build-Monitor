@@ -1,74 +1,74 @@
 export const id = 74;
 export const ids = [74];
 export const modules = {
-  38951: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => Hs,
-      i: () => as
+  39331: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => ox,
+      e: () => ix
     });
-    var Ts = fs(641),
-      ws = fs(34),
-      Ds = fs(10361);
-    const Ks = "replayFileKeptForReload",
-      ls = "replayFileKeptForReloadAt",
-      Fs = "replayFileKeptForReloadTab",
-      vs = 3e5,
-      Us = 5e3;
-    async function Hs(ss, Qs) {
-      const fs = Date.now(),
-        Ds = {
-          at: fs,
-          bytes: ss,
-          source: Qs
+    var rx = Ox(730),
+      Kx = Ox(29),
+      hx = Ox(10452);
+    const cx = "replayFileKeptForReload",
+      Jx = "replayFileKeptForReloadAt",
+      tx = "replayFileKeptForReloadTab",
+      Sx = 3e5,
+      Dx = 5e3;
+    async function ox(xx, Hx) {
+      const Ox = Date.now(),
+        hx = {
+          at: Ox,
+          bytes: xx,
+          source: Hx
         },
-        vs = await Promise.race([(async () => await ws.g.setItem(ls, fs) && ws.g.setItem(Ks, Ds))(), (0, Ts.U)(Us).then((() => !1))]);
-      vs || console.warn("The replay file couldn't be kept across the reload into a newer build: the reloaded page asks for it again");
-      const Hs = {
-        at: fs,
-        QH: vs
+        Sx = await Promise.race([(async () => await Kx.e.setItem(Jx, Ox) && Kx.e.setItem(cx, hx))(), (0, rx.X)(Dx).then((() => !1))]);
+      Sx || console.warn("The replay file couldn't be kept across the reload into a newer build: the reloaded page asks for it again");
+      const ox = {
+        at: Ox,
+        Wo: Sx
       };
-      ws.o.setItem(Fs, Hs)
+      Kx.j.setItem(tx, ox)
     }
-    async function as() {
-      var ss;
-      const Qs = ws.o.getItem(Fs);
-      null !== Qs && ws.o.removeItem(Fs);
-      const fs = Date.now(),
-        Ts = await ws.g.getItem(ls),
-        Us = null !== Qs && fs - Qs.at <= vs,
-        Hs = null !== Qs && Ts === Qs.at;
-      let as = null;
-      if (null !== Ts && (Hs || ("number" !== typeof Ts || fs - Ts > vs)) && (as = Us && Hs && Qs.QH ? await ws.g.getItem(Ks) : null, await Promise.all([ws.g.removeItem(ls), ws.g.removeItem(Ks)])), !Us) return null;
-      if ((null === (ss = as) || void 0 === ss ? void 0 : ss.at) !== Qs.at) throw new Error(Ds.b.replayNotKept.text);
+    async function ix() {
+      var xx;
+      const Hx = Kx.j.getItem(tx);
+      null !== Hx && Kx.j.removeItem(tx);
+      const Ox = Date.now(),
+        rx = await Kx.e.getItem(Jx),
+        Dx = null !== Hx && Ox - Hx.at <= Sx,
+        ox = null !== Hx && rx === Hx.at;
+      let ix = null;
+      if (null !== rx && (ox || ("number" !== typeof rx || Ox - rx > Sx)) && (ix = Dx && ox && Hx.Wo ? await Kx.e.getItem(cx) : null, await Promise.all([Kx.e.removeItem(Jx), Kx.e.removeItem(cx)])), !Dx) return null;
+      if ((null === (xx = ix) || void 0 === xx ? void 0 : xx.at) !== Hx.at) throw new Error(hx.d.replayNotKept.text);
       return {
-        bytes: as.bytes,
-        source: as.source
+        bytes: ix.bytes,
+        source: ix.source
       }
     }
   },
-  38940: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => Ts,
-      f: () => Ds,
-      j: () => ws
+  39312: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => rx,
+      i: () => hx,
+      m: () => Kx
     });
-    const Ts = [9];
+    const rx = [9];
 
-    function ws(ss) {
-      return Ts.includes(ss)
+    function Kx(xx) {
+      return rx.includes(xx)
     }
 
-    function Ds(ss) {
-      return null !== ss && ss >= 3 && ss < Ts[0]
+    function hx(xx) {
+      return null !== xx && xx >= 3 && xx < rx[0]
     }
   },
-  38960: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => Ts,
-      h: () => ws
+  39347: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => rx,
+      e: () => Kx
     });
-    const Ts = "data-replay-ui-active",
-      ws = [{
+    const rx = "data-replay-ui-active",
+      Kx = [{
         group: "middleTextTop",
         dataAttr: "data-replay-hide-middle-text-top",
         label: "Middle text top"
@@ -118,66 +118,66 @@ export const modules = {
         label: "Everything else"
       }]
   },
-  38966: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => vs,
-      c: () => Hs,
-      g: () => Us
+  39349: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => Sx,
+      d: () => ox,
+      h: () => Dx
     });
-    var Ts = fs(20),
-      ws = fs(28),
-      Ds = fs(38960);
+    var rx = Ox(17),
+      Kx = Ox(21),
+      hx = Ox(39347);
 
-    function Ks() {
-      const ss = {};
+    function cx() {
+      const xx = {};
       for (const {
-          group: Qs
+          group: Hx
         }
-        of Ds.h) ss[Qs] = !0;
-      return ss
+        of hx.e) xx[Hx] = !0;
+      return xx
     }
-    let ls = Ks();
+    let Jx = cx();
 
-    function Fs() {
-      ws.k.oU("replayViewer|uiVisibilityChanged")
-    }
-
-    function vs() {
-      return ls
+    function tx() {
+      Kx.j.ao("replayViewer|uiVisibilityChanged")
     }
 
-    function Us(ss, Qs) {
-      ls[ss] !== Qs && (ls = {
-        ...ls,
-        [ss]: Qs
-      }, "nametag" === ss && Ts.d.set({
-        areNametagsHidden: !Qs
-      }), Fs())
+    function Sx() {
+      return Jx
     }
 
-    function Hs() {
-      ls = Ks(), Ts.d.set({
+    function Dx(xx, Hx) {
+      Jx[xx] !== Hx && (Jx = {
+        ...Jx,
+        [xx]: Hx
+      }, "nametag" === xx && rx.b.set({
+        areNametagsHidden: !Hx
+      }), tx())
+    }
+
+    function ox() {
+      Jx = cx(), rx.b.set({
         areNametagsHidden: !1
-      }), Fs()
+      }), tx()
     }
   },
-  65112: (ss, Qs, fs) => {
-    fs.r(Qs), fs.d(Qs, {
-      HOLD_TIMEOUT_MS: () => vs,
-      ReplayViewer: () => Hs
+  65455: (xx, Hx, Ox) => {
+    Ox.r(Hx), Ox.d(Hx, {
+      HOLD_TIMEOUT_MS: () => Sx,
+      ReplayViewer: () => ox
     });
-    var Ts = fs(10361),
-      ws = fs(38951),
-      Ds = fs(38940),
-      Ks = fs(38966),
-      ls = fs(5926),
-      Fs = fs(52438);
-    const vs = 1e4,
-      Us = new Set(["UO"]);
-    class Hs {
-      constructor(ss) {
-        var Qs;
-        this.deps = ss, this.id = 0, this.fileName = null, this.fileHandle = null, this.unsavedChanges = !1, this.suggestSaveAs = !1, this.playback = !1, this.opening = !1, this.loadingOpens = 0, this.epoch = 0, this.holds = new Map, this.seekAsked = !1, this.cropAsked = !1, this.cropRunning = !1, this.settleFrames = 0, this.pendingSave = null, this.pendingOpen = null, this.saveRefused = !1, this.edits = 0, this.editsAtSave = null, this.lastView = null, this.now = void 0, this.now = null !== (Qs = ss.now) && void 0 !== Qs ? Qs : () => performance.now()
+    var rx = Ox(10452),
+      Kx = Ox(39331),
+      hx = Ox(39312),
+      cx = Ox(39349),
+      Jx = Ox(5956),
+      tx = Ox(52966);
+    const Sx = 1e4,
+      Dx = new Set(["eI"]);
+    class ox {
+      constructor(xx) {
+        var Hx;
+        this.deps = xx, this.id = 0, this.fileName = null, this.fileHandle = null, this.unsavedChanges = !1, this.suggestSaveAs = !1, this.playback = !1, this.opening = !1, this.loadingOpens = 0, this.epoch = 0, this.holds = new Map, this.seekAsked = !1, this.cropAsked = !1, this.cropRunning = !1, this.settleFrames = 0, this.pendingSave = null, this.pendingOpen = null, this.saveRefused = !1, this.edits = 0, this.editsAtSave = null, this.lastView = null, this.now = void 0, this.now = null !== (Hx = xx.now) && void 0 !== Hx ? Hx : () => performance.now()
       }
       get inPlayback() {
         return this.playback
@@ -186,123 +186,123 @@ export const modules = {
         return this.lastView
       }
       get isOpen() {
-        return null !== this.lastView && this.lastView.state !== ls.ud.None
+        return null !== this.lastView && this.lastView.state !== Jx.Tc.None
       }
       get keyframes() {
         return this.deps.client.keyframes()
       }
-      get Vl() {
+      get UJ() {
         return [...this.holds.keys()]
       }
       get savePending() {
         return null !== this.pendingSave
       }
       get saveRefusal() {
-        return this.cropping ? Ts.b.cropBusy.text : null
+        return this.cropping ? rx.d.cropBusy.text : null
       }
       get cropping() {
         return this.cropAsked || this.cropRunning
       }
-      async open(ss, Qs) {
-        var fs, Ds, Ks, Fs;
+      async open(xx, Hx) {
+        var Ox, hx, cx, tx;
         const {
-          client: vs
+          client: Sx
         } = this.deps;
         if (!this.playback) {
-          if (!vs.setPlayback(!0)) throw new Error(Ts.b.cantOpen.text);
+          if (!Sx.setPlayback(!0)) throw new Error(rx.d.cantOpen.text);
           this.playback = !0
         }
         this.hold("opening"), this.loadingOpens++;
-        const Us = this.epoch;
-        let Hs;
+        const Dx = this.epoch;
+        let ox;
         try {
-          Hs = await vs.open(ss, (() => (0, ws.e)(ss, Qs)))
+          ox = await Sx.open(xx, (() => (0, Kx.c)(xx, Hx)))
         } finally {
           this.loadingOpens--
         }
-        if (Us !== this.epoch && "reloading" !== Hs) throw new Error(Ts.b.coreStopped.text);
-        if ("opening" !== Hs) {
+        if (Dx !== this.epoch && "reloading" !== ox) throw new Error(rx.d.coreStopped.text);
+        if ("opening" !== ox) {
           this.opening || 0 !== this.loadingOpens || this.release("opening");
-          const ss = function(ss) {
-            switch (ss) {
+          const xx = function(xx) {
+            switch (xx) {
               case "reloading":
                 return null;
               case "stopped":
-              case ls.kd.ModuleTrap:
-                return Ts.b.coreStopped;
-              case ls.kd.ModuleLoad:
-                return Ts.b.viewerLoadFailed;
-              case ls.kd.TooLarge:
-                return Ts.b.cantOpen
+              case Jx.Lc.ModuleTrap:
+                return rx.d.coreStopped;
+              case Jx.Lc.ModuleLoad:
+                return rx.d.viewerLoadFailed;
+              case Jx.Lc.TooLarge:
+                return rx.d.cantOpen
             }
-          }(Hs);
-          if (null === ss) return;
-          throw new Error(ss.text)
+          }(ox);
+          if (null === xx) return;
+          throw new Error(xx.text)
         }
-        return this.rejectSave(new Error(Ts.b.saveClosed.text)), this.fileName = null !== (fs = null !== (Ds = Qs.fileName) && void 0 !== Ds ? Ds : null === (Ks = Qs.fileHandle) || void 0 === Ks ? void 0 : Ks.name) && void 0 !== fs ? fs : null, this.fileHandle = null !== (Fs = Qs.fileHandle) && void 0 !== Fs ? Fs : null, this.unsavedChanges = !1, this.suggestSaveAs = !1, this.opening = !0, this.cropAsked = !1, this.cropRunning = !1, this.seekAsked = !1, this.hold("opening"), this.id++, this.deps.onChange(), this.settleOpen(null), new Promise(((ss, Qs) => {
+        return this.rejectSave(new Error(rx.d.saveClosed.text)), this.fileName = null !== (Ox = null !== (hx = Hx.fileName) && void 0 !== hx ? hx : null === (cx = Hx.fileHandle) || void 0 === cx ? void 0 : cx.name) && void 0 !== Ox ? Ox : null, this.fileHandle = null !== (tx = Hx.fileHandle) && void 0 !== tx ? tx : null, this.unsavedChanges = !1, this.suggestSaveAs = !1, this.opening = !0, this.cropAsked = !1, this.cropRunning = !1, this.seekAsked = !1, this.hold("opening"), this.id++, this.deps.onChange(), this.settleOpen(null), new Promise(((xx, Hx) => {
           this.pendingOpen = {
-            resolve: ss,
-            reject: Qs
+            resolve: xx,
+            reject: Hx
           }
         }))
       }
       play() {
-        this.holds.has("UO") || this.deps.client.play()
+        this.holds.has("eI") || this.deps.client.play()
       }
       pause() {
         this.deps.client.pause()
       }
       holdForShaderPackFailure() {
-        this.isOpen && this.pause(), this.hold("UO")
+        this.isOpen && this.pause(), this.hold("eI")
       }
-      seek(ss) {
-        let Qs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const fs = this.lastView;
-        null !== fs && (Qs || ss < fs.kH) && (this.seekAsked = !0, this.hold("seek")), this.deps.client.seek(ss, Qs)
+      seek(xx) {
+        let Hx = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const Ox = this.lastView;
+        null !== Ox && (Hx || xx < Ox.xi) && (this.seekAsked = !0, this.hold("seek")), this.deps.client.seek(xx, Hx)
       }
-      setSpeed(ss) {
-        this.deps.client.setSpeed(ss)
+      setSpeed(xx) {
+        this.deps.client.setSpeed(xx)
       }
-      setCameraMode(ss) {
-        this.deps.client.setCameraMode(ss)
+      setCameraMode(xx) {
+        this.deps.client.setCameraMode(xx)
       }
       cycleCameraMode() {
-        const ss = this.lastView;
-        null !== ss && ss.state !== ls.ud.None && this.setCameraMode(Fs.e[(Fs.e.indexOf(ss.cameraMode) + 1) % Fs.e.length])
+        const xx = this.lastView;
+        null !== xx && xx.state !== Jx.Tc.None && this.setCameraMode(tx.c[(tx.c.indexOf(xx.cameraMode) + 1) % tx.c.length])
       }
       addKeyframe() {
         this.edited(this.deps.client.addKeyframe())
       }
-      setKeyframe(ss) {
-        this.edited(this.deps.client.setKeyframe(ss))
+      setKeyframe(xx) {
+        this.edited(this.deps.client.setKeyframe(xx))
       }
-      moveKeyframe(ss, Qs) {
-        this.edited(this.deps.client.moveKeyframe(ss, Qs))
+      moveKeyframe(xx, Hx) {
+        this.edited(this.deps.client.moveKeyframe(xx, Hx))
       }
-      deleteKeyframes(ss, Qs) {
-        this.edited(this.deps.client.deleteKeyframes(ss, Qs))
+      deleteKeyframes(xx, Hx) {
+        this.edited(this.deps.client.deleteKeyframes(xx, Hx))
       }
-      setMark(ss) {
-        this.edited(this.deps.client.setMark(ss))
+      setMark(xx) {
+        this.edited(this.deps.client.setMark(xx))
       }
-      crop(ss, Qs) {
-        return !(Qs <= ss) && (null !== this.pendingSave ? (this.deps.notify(Ts.b.saveBusy), !1) : !!this.deps.client.crop(ss, Qs) && (this.cropAsked = !0, this.hold("crop"), !0))
+      crop(xx, Hx) {
+        return !(Hx <= xx) && (null !== this.pendingSave ? (this.deps.notify(rx.d.saveBusy), !1) : !!this.deps.client.crop(xx, Hx) && (this.cropAsked = !0, this.hold("crop"), !0))
       }
       save() {
-        return null !== this.pendingSave ? Promise.reject(new Error(Ts.b.saveBusy.text)) : new Promise(((ss, Qs) => {
-          const fs = {
-            resolve: ss,
-            reject: Qs
+        return null !== this.pendingSave ? Promise.reject(new Error(rx.d.saveBusy.text)) : new Promise(((xx, Hx) => {
+          const Ox = {
+            resolve: xx,
+            reject: Hx
           };
-          this.pendingSave = fs, this.editsAtSave = this.edits, this.deps.client.save((0, Fs.g)()).then((ss => {
-            this.pendingSave === fs && this.saveStarted(ss)
-          }), (ss => {
-            this.pendingSave === fs && this.rejectSave(ss instanceof Error ? ss : new Error(String(ss)))
+          this.pendingSave = Ox, this.editsAtSave = this.edits, this.deps.client.save((0, tx.d)()).then((xx => {
+            this.pendingSave === Ox && this.saveStarted(xx)
+          }), (xx => {
+            this.pendingSave === Ox && this.rejectSave(xx instanceof Error ? xx : new Error(String(xx)))
           }))
         }))
       }
-      saveStarted(ss) {
-        switch (ss) {
+      saveStarted(xx) {
+        switch (xx) {
           case "sealing":
             return;
           case "busy":
@@ -313,40 +313,40 @@ export const modules = {
             return void this.saveFailed(!1)
         }
       }
-      markSaved(ss, Qs) {
-        var fs, Ts;
-        this.fileHandle = ss, this.fileName = null !== (fs = null !== (Ts = null === ss || void 0 === ss ? void 0 : ss.name) && void 0 !== Ts ? Ts : Qs) && void 0 !== fs ? fs : this.fileName, this.unsavedChanges = null !== this.editsAtSave && this.edits !== this.editsAtSave, this.editsAtSave = null, this.suggestSaveAs = !1, this.deps.onChange()
+      markSaved(xx, Hx) {
+        var Ox, rx;
+        this.fileHandle = xx, this.fileName = null !== (Ox = null !== (rx = null === xx || void 0 === xx ? void 0 : xx.name) && void 0 !== rx ? rx : Hx) && void 0 !== Ox ? Ox : this.fileName, this.unsavedChanges = null !== this.editsAtSave && this.edits !== this.editsAtSave, this.editsAtSave = null, this.suggestSaveAs = !1, this.deps.onChange()
       }
       end() {
-        this.epoch++, this.resetInFlight(), this.releaseAll(), this.settleOpen(new Error(Ts.b.coreStopped.text)), this.rejectSave(new Error(Ts.b.saveClosed.text)), this.lastView = null, this.deps.onChange()
+        this.epoch++, this.resetInFlight(), this.releaseAll(), this.settleOpen(new Error(rx.d.coreStopped.text)), this.rejectSave(new Error(rx.d.saveClosed.text)), this.lastView = null, this.deps.onChange()
       }
       afterFrame() {
-        var ss, Qs, fs;
-        const Ts = this.deps.client.view(),
-          ws = Ts !== this.lastView;
-        this.lastView = Ts, this.opening && null !== Ts && Ts.state !== ls.ud.None && Ts.totalTicks > 0 && (this.opening = !1, this.settleFrames = 2, this.settleOpen(null), (0, Ks.c)()), this.cropAsked ? (this.cropAsked = !1, null !== Ts && Ts.state === ls.ud.Cropping ? this.cropRunning = !0 : this.cropped()) : this.cropRunning && null !== Ts && Ts.state !== ls.ud.Cropping && (this.cropRunning = !1, this.cropped()), this.seekAsked && (this.seekAsked = !1, this.settleFrames = 2), this.settleFrames > 0 && this.settleFrames--;
-        const Ds = 0 === this.settleFrames && 0 === (null !== (ss = null === (Qs = (fs = this.deps).meshPending) || void 0 === Qs ? void 0 : Qs.call(fs)) && void 0 !== ss ? ss : 0);
-        this.holds.has("opening") && !this.opening && 0 === this.loadingOpens && Ds && this.release("opening"), this.holds.has("seek") && Ds && this.release("seek"), this.holds.has("crop") && !this.cropRunning && Ds && this.release("crop");
-        const Fs = this.now();
-        for (const [Ks, ls] of this.holds) !Us.has(Ks) && Fs - ls >= vs && this.release(Ks);
-        this.saveRefused && !this.cropping && this.saveFailed(!1), ws && this.deps.onChange()
+        var xx, Hx, Ox;
+        const rx = this.deps.client.view(),
+          Kx = rx !== this.lastView;
+        this.lastView = rx, this.opening && null !== rx && rx.state !== Jx.Tc.None && rx.totalTicks > 0 && (this.opening = !1, this.settleFrames = 2, this.settleOpen(null), (0, cx.d)()), this.cropAsked ? (this.cropAsked = !1, null !== rx && rx.state === Jx.Tc.Cropping ? this.cropRunning = !0 : this.cropped()) : this.cropRunning && null !== rx && rx.state !== Jx.Tc.Cropping && (this.cropRunning = !1, this.cropped()), this.seekAsked && (this.seekAsked = !1, this.settleFrames = 2), this.settleFrames > 0 && this.settleFrames--;
+        const hx = 0 === this.settleFrames && 0 === (null !== (xx = null === (Hx = (Ox = this.deps).meshPending) || void 0 === Hx ? void 0 : Hx.call(Ox)) && void 0 !== xx ? xx : 0);
+        this.holds.has("opening") && !this.opening && 0 === this.loadingOpens && hx && this.release("opening"), this.holds.has("seek") && hx && this.release("seek"), this.holds.has("crop") && !this.cropRunning && hx && this.release("crop");
+        const tx = this.now();
+        for (const [cx, Jx] of this.holds) !Dx.has(cx) && tx - Jx >= Sx && this.release(cx);
+        this.saveRefused && !this.cropping && this.saveFailed(!1), Kx && this.deps.onChange()
       }
       cropped() {
-        (0, Ks.c)(), this.id++, this.unsavedChanges = !0, this.suggestSaveAs = null !== this.fileHandle || null !== this.fileName, this.settleFrames = 2
+        (0, cx.d)(), this.id++, this.unsavedChanges = !0, this.suggestSaveAs = null !== this.fileHandle || null !== this.fileName, this.settleFrames = 2
       }
-      onFailed(ss) {
-        switch (ss.reason) {
-          case ls.kd.TooLarge:
+      onFailed(xx) {
+        switch (xx.reason) {
+          case Jx.Lc.TooLarge:
             break;
-          case ls.kd.Open:
-          case ls.kd.NothingStaged: {
+          case Jx.Lc.Open:
+          case Jx.Lc.NothingStaged: {
             this.opening = !1, this.release("opening");
-            const Qs = (0, Ds.f)(ss.version) ? Ts.b.replayTooOld : Ts.b.cantOpen;
-            null === this.pendingOpen && this.deps.notify(Qs), this.settleOpen(new Error(Qs.text));
+            const Hx = (0, hx.i)(xx.version) ? rx.d.replayTooOld : rx.d.cantOpen;
+            null === this.pendingOpen && this.deps.notify(Hx), this.settleOpen(new Error(Hx.text));
             break
           }
-          case ls.kd.Crop:
-            if (ss.code === ls.id.Busy) {
+          case Jx.Lc.Crop:
+            if (xx.code === Jx.Kc.Busy) {
               this.cropBusy();
               break
             }
@@ -354,54 +354,54 @@ export const modules = {
               this.saveFailed(!1);
               break
             }
-            this.cropAsked = !1, this.cropRunning = !1, this.release("crop"), this.deps.notify(Ts.b.cropFailed);
+            this.cropAsked = !1, this.cropRunning = !1, this.release("crop"), this.deps.notify(rx.d.cropFailed);
             break;
-          case ls.kd.ModuleTrap:
-          case ls.kd.ModuleLoad:
-          case ls.kd.Port:
-            this.moduleEnded(ss.reason === ls.kd.ModuleTrap ? Ts.b.coreStopped : Ts.b.cantOpen);
+          case Jx.Lc.ModuleTrap:
+          case Jx.Lc.ModuleLoad:
+          case Jx.Lc.Port:
+            this.moduleEnded(xx.reason === Jx.Lc.ModuleTrap ? rx.d.coreStopped : rx.d.cantOpen);
             break;
-          case ls.kd.NotLive:
+          case Jx.Lc.NotLive:
             console.warn("[bloxd-wasm-client] the core refused a recorder command in playback");
             break;
           default:
-            console.warn(`[bloxd-wasm-client] the replay module refused a command (ReplayFailed ${ss.reason})`), this.seekAsked = !1, this.release("seek")
+            console.warn(`[bloxd-wasm-client] the replay module refused a command (ReplayFailed ${xx.reason})`), this.seekAsked = !1, this.release("seek")
         }
         this.deps.onChange()
       }
-      moduleEnded(ss) {
-        this.resetInFlight(), this.release("opening"), this.release("seek"), this.release("crop"), null === this.pendingOpen && this.deps.notify(ss), this.settleOpen(new Error(ss.text))
+      moduleEnded(xx) {
+        this.resetInFlight(), this.release("opening"), this.release("seek"), this.release("crop"), null === this.pendingOpen && this.deps.notify(xx), this.settleOpen(new Error(xx.text))
       }
-      saveDone(ss) {
-        const Qs = this.pendingSave;
-        this.pendingSave = null, this.saveRefused = !1, null === Qs || void 0 === Qs || Qs.resolve(ss)
+      saveDone(xx) {
+        const Hx = this.pendingSave;
+        this.pendingSave = null, this.saveRefused = !1, null === Hx || void 0 === Hx || Hx.resolve(xx)
       }
-      saveFailed(ss) {
-        this.rejectSave(new Error(ss ? Ts.b.saveBusy.text : "The replay couldn't be saved"))
+      saveFailed(xx) {
+        this.rejectSave(new Error(xx ? rx.d.saveBusy.text : "The replay couldn't be saved"))
       }
-      edited(ss) {
-        ss && !this.cropping && (this.edits++, this.unsavedChanges = !0, this.deps.onChange())
+      edited(xx) {
+        xx && !this.cropping && (this.edits++, this.unsavedChanges = !0, this.deps.onChange())
       }
       cropBusy() {
-        null !== this.pendingSave && this.saveRefused ? this.rejectSave(new Error(Ts.b.cropBusy.text)) : this.deps.notify(Ts.b.cropBusy)
+        null !== this.pendingSave && this.saveRefused ? this.rejectSave(new Error(rx.d.cropBusy.text)) : this.deps.notify(rx.d.cropBusy)
       }
       resetInFlight() {
         this.opening = !1, this.seekAsked = !1, this.cropAsked = !1, this.cropRunning = !1, this.settleFrames = 0
       }
-      settleOpen(ss) {
-        const Qs = this.pendingOpen;
-        this.pendingOpen = null, null === ss ? null === Qs || void 0 === Qs || Qs.resolve() : null === Qs || void 0 === Qs || Qs.reject(ss)
+      settleOpen(xx) {
+        const Hx = this.pendingOpen;
+        this.pendingOpen = null, null === xx ? null === Hx || void 0 === Hx || Hx.resolve() : null === Hx || void 0 === Hx || Hx.reject(xx)
       }
-      rejectSave(ss) {
-        const Qs = this.pendingSave;
-        this.pendingSave = null, this.saveRefused = !1, null === Qs || void 0 === Qs || Qs.reject(ss)
+      rejectSave(xx) {
+        const Hx = this.pendingSave;
+        this.pendingSave = null, this.saveRefused = !1, null === Hx || void 0 === Hx || Hx.reject(xx)
       }
-      hold(ss) {
-        const Qs = 0 === this.holds.size;
-        this.holds.set(ss, this.now()), Qs && this.deps.setHoldDraws(!0)
+      hold(xx) {
+        const Hx = 0 === this.holds.size;
+        this.holds.set(xx, this.now()), Hx && this.deps.setHoldDraws(!0)
       }
-      release(ss) {
-        this.holds.delete(ss) && 0 === this.holds.size && this.deps.setHoldDraws(!1)
+      release(xx) {
+        this.holds.delete(xx) && 0 === this.holds.size && this.deps.setHoldDraws(!1)
       }
       releaseAll() {
         this.holds.size > 0 && (this.holds.clear(), this.deps.setHoldDraws(!1))
@@ -410,4 +410,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

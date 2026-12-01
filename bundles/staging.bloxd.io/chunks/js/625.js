@@ -1,80 +1,80 @@
 export const id = 625;
 export const ids = [625];
 export const modules = {
-  54335: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      ensureLocalBloxdTypes: () => ys
+  54871: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      ensureLocalBloxdTypes: () => Ax
     });
-    var Ts = fs(5888),
-      ws = fs(54219),
-      Ds = fs(54213),
-      Ks = fs(38821),
-      ls = fs(38831),
-      Fs = fs(38843);
-    const vs = JSON.stringify({
+    var rx = Ox(5919),
+      Kx = Ox(54775),
+      hx = Ox(54768),
+      cx = Ox(39194),
+      Jx = Ox(39203),
+      tx = Ox(39216);
+    const Sx = JSON.stringify({
       name: "@bloxd",
       types: "index.d.ts"
     }, null, "\t") + "\n";
 
-    function Us(ss) {
-      return ss.replace(/^\//, "")
+    function Dx(xx) {
+      return xx.replace(/^\//, "")
     }
 
-    function Hs(ss) {
-      return Us((0, ls.v)(ss.name, "")).replace(/\/$/, "")
+    function ox(xx) {
+      return Dx((0, Jx.x)(xx.name, "")).replace(/\/$/, "")
     }
 
-    function as(ss) {
-      return ss.typesVfsPath.slice(ss.typesVfsPath.lastIndexOf("/") + 1)
+    function ix(xx) {
+      return xx.typesVfsPath.slice(xx.typesVfsPath.lastIndexOf("/") + 1)
     }
 
-    function Bs(ss) {
+    function Xx(xx) {
       return JSON.stringify({
-        name: ss.specifier,
-        types: as(ss)
+        name: xx.specifier,
+        types: ix(xx)
       }, null, "\t") + "\n"
     }
-    async function Os(ss) {
-      let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
-      const fs = [];
-      for await (const [Ts, ws] of ss.entries()) {
-        const ss = Qs ? `${Qs}/${Ts}` : Ts;
-        "directory" !== ws.kind ? fs.push(ss) : fs.push(...await Os(ws, ss))
+    async function Ix(xx) {
+      let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
+      const Ox = [];
+      for await (const [rx, Kx] of xx.entries()) {
+        const xx = Hx ? `${Hx}/${rx}` : rx;
+        "directory" !== Kx.kind ? Ox.push(xx) : Ox.push(...await Ix(Kx, xx))
       }
-      return fs
+      return Ox
     }
-    async function As(ss, Qs, fs) {
-      const Ts = Hs(Qs),
-        ws = await (0, Fs.m)(ss, Ts);
-      if (!ws) return;
-      const Ds = new Set([as(Qs), "package.json"]);
-      if (fs)
-        for (const Fs of Object.keys(Qs.files)) Ds.add(Fs);
-      const Ks = await Os(ws),
-        ls = new Set;
-      for (const Hs of Ks) {
-        if (Ds.has(Hs)) continue;
-        await (0, Fs.G)(ss, `${Ts}/${Hs}`);
-        const Qs = Hs.split("/");
-        for (let ss = 1; ss < Qs.length; ss++) ls.add(Qs.slice(0, ss).join("/"))
+    async function jx(xx, Hx, Ox) {
+      const rx = ox(Hx),
+        Kx = await (0, tx.j)(xx, rx);
+      if (!Kx) return;
+      const hx = new Set([ix(Hx), "package.json"]);
+      if (Ox)
+        for (const tx of Object.keys(Hx.files)) hx.add(tx);
+      const cx = await Ix(Kx),
+        Jx = new Set;
+      for (const ox of cx) {
+        if (hx.has(ox)) continue;
+        await (0, tx.E)(xx, `${rx}/${ox}`);
+        const Hx = ox.split("/");
+        for (let xx = 1; xx < Hx.length; xx++) Jx.add(Hx.slice(0, xx).join("/"))
       }
-      const vs = [...ls].sort(((ss, Qs) => Qs.split("/").length - ss.split("/").length));
-      for (const Hs of vs) try {
-        await (0, Fs.G)(ss, `${Ts}/${Hs}`)
-      } catch (Us) {
-        if (Us instanceof DOMException && "InvalidModificationError" === Us.name) continue;
-        throw Us
+      const Sx = [...Jx].sort(((xx, Hx) => Hx.split("/").length - xx.split("/").length));
+      for (const ox of Sx) try {
+        await (0, tx.E)(xx, `${rx}/${ox}`)
+      } catch (Dx) {
+        if (Dx instanceof DOMException && "InvalidModificationError" === Dx.name) continue;
+        throw Dx
       }
     }
 
-    function Ms(ss) {
-      const Qs = {
+    function Nx(xx) {
+      const Hx = {
         "@bloxd": ["./node_modules/@bloxd/index.d.ts"]
       };
-      for (const Ts of Object.values(Ks.i)) Qs[Ts.specifier] = [`.${Ts.typesVfsPath}`];
-      const fs = [];
-      for (const Ts of ss)
-        for (const ss of Object.keys(Ts.files)) fs.push(Us((0, ls.v)(Ts.name, ss)));
+      for (const rx of Object.values(cx.f)) Hx[rx.specifier] = [`.${rx.typesVfsPath}`];
+      const Ox = [];
+      for (const rx of xx)
+        for (const xx of Object.keys(rx.files)) Ox.push(Dx((0, Jx.x)(rx.name, xx)));
       return JSON.stringify({
         compilerOptions: {
           allowJs: !0,
@@ -87,26 +87,26 @@ export const modules = {
           noLib: !0,
           skipLibCheck: !0,
           baseUrl: ".",
-          paths: Qs
+          paths: Hx
         },
         include: ["./**/*.ts", "./**/*.js", "./**/*.d.ts"],
-        files: ["node_modules/@bloxd/globals.d.ts", "node_modules/@bloxd/lib.d.ts", ...fs]
+        files: ["node_modules/@bloxd/globals.d.ts", "node_modules/@bloxd/lib.d.ts", ...Ox]
       }, null, "\t") + "\n"
     }
-    async function ys(ss) {
-      let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-      const fs = new Set(Qs.map((ss => ss.name))),
-        as = Object.values(Ks.i).flatMap((Qs => {
-          const Ts = Us(Qs.typesVfsPath),
-            ws = `${Hs(Qs)}/package.json`;
-          return [...fs.has(Qs.name) ? Object.entries(Qs.files).map((fs => {
-            let [Ts, ws] = fs;
-            return (0, Fs.P)(ss, Us((0, ls.v)(Qs.name, Ts)), ws)
-          })) : [], (0, Fs.P)(ss, Ts, Qs.types), (0, Fs.P)(ss, ws, Bs(Qs))]
+    async function Ax(xx) {
+      let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+      const Ox = new Set(Hx.map((xx => xx.name))),
+        ix = Object.values(cx.f).flatMap((Hx => {
+          const rx = Dx(Hx.typesVfsPath),
+            Kx = `${ox(Hx)}/package.json`;
+          return [...Ox.has(Hx.name) ? Object.entries(Hx.files).map((Ox => {
+            let [rx, Kx] = Ox;
+            return (0, tx.O)(xx, Dx((0, Jx.x)(Hx.name, rx)), Kx)
+          })) : [], (0, tx.O)(xx, rx, Hx.types), (0, tx.O)(xx, Kx, Xx(Hx))]
         }));
-      await Promise.all([(0, Fs.P)(ss, "node_modules/@bloxd/index.d.ts", Ts.default), (0, Fs.P)(ss, "node_modules/@bloxd/globals.d.ts", Ds.e), (0, Fs.P)(ss, "node_modules/@bloxd/lib.d.ts", ws.b), (0, Fs.P)(ss, "node_modules/@bloxd/package.json", vs), (0, Fs.P)(ss, "tsconfig.json", Ms(Qs)), ...as]), await Promise.all(Object.values(Ks.i).map((Qs => As(ss, Qs, fs.has(Qs.name)))))
+      await Promise.all([(0, tx.O)(xx, "node_modules/@bloxd/index.d.ts", rx.default), (0, tx.O)(xx, "node_modules/@bloxd/globals.d.ts", hx.c), (0, tx.O)(xx, "node_modules/@bloxd/lib.d.ts", Kx.c), (0, tx.O)(xx, "node_modules/@bloxd/package.json", Sx), (0, tx.O)(xx, "tsconfig.json", Nx(Hx)), ...ix]), await Promise.all(Object.values(cx.f).map((Hx => jx(xx, Hx, Ox.has(Hx.name)))))
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

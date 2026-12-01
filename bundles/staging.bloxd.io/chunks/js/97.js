@@ -1,377 +1,377 @@
 export const id = 97;
 export const ids = [97];
 export const modules = {
-  5867: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      D: () => as,
-      e: () => Ts,
-      i: () => Ks,
-      m: () => Ms,
-      p: () => As,
-      r: () => ls,
-      v: () => ws,
-      w: () => Ds,
-      x: () => Os,
-      z: () => Bs
+  5901: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => rx,
+      g: () => cx,
+      h: () => Nx,
+      k: () => jx,
+      l: () => Jx,
+      o: () => Kx,
+      s: () => hx,
+      t: () => Ix,
+      u: () => Xx,
+      w: () => ix
     });
-    const Ts = /\[([^\]]+)\]\((#[^)]+|[^)\s]+)\)/g;
+    const rx = /\[([^\]]+)\]\((#[^)]+|[^)\s]+)\)/g;
 
-    function ws(ss) {
+    function Kx(xx) {
       try {
-        return decodeURIComponent(ss.slice(1))
+        return decodeURIComponent(xx.slice(1))
       } catch {
-        return ss.slice(1)
+        return xx.slice(1)
       }
     }
 
-    function Ds(ss) {
-      return ss.replace(/`/g, "").trim().replace(/[^\w{}$-]+/g, "-").replace(/^-+|-+$/g, "")
+    function hx(xx) {
+      return xx.replace(/`/g, "").trim().replace(/[^\w{}$-]+/g, "-").replace(/^-+|-+$/g, "")
     }
-    const Ks = new RegExp(`${/(`{1,2})(.+?)\1(?!`)|\*\*(.+?)\*\*|/.source}${Ts.source}`, "g");
+    const cx = new RegExp(`${/(`{1,2})(.+?)\1(?!`)|\*\*(.+?)\*\*|/.source}${rx.source}`, "g");
 
-    function ls(ss, Qs) {
-      return 2 === ss.length ? Qs.replace(/^ (.*) $/, "$1") : Qs
-    }
-
-    function Fs(ss) {
-      return "" === ss.trim()
+    function Jx(xx, Hx) {
+      return 2 === xx.length ? Hx.replace(/^ (.*) $/, "$1") : Hx
     }
 
-    function vs(ss) {
-      const Qs = [];
-      for (const fs of ss.trim().replace(/^\|/, "").replace(/\|$/, "").split("|")) Qs.length > 0 && Qs[Qs.length - 1].endsWith("\\") ? Qs[Qs.length - 1] += `|${fs}` : Qs.push(fs);
-      return Qs.map((ss => ss.trim().replaceAll("\\|", "|")))
+    function tx(xx) {
+      return "" === xx.trim()
     }
-    const Us = /^([ \t]*)([-*]|\d+\.)[ \t]+(.*)$/;
 
-    function Hs(ss) {
-      const Qs = [],
-        fs = [{
+    function Sx(xx) {
+      const Hx = [];
+      for (const Ox of xx.trim().replace(/^\|/, "").replace(/\|$/, "").split("|")) Hx.length > 0 && Hx[Hx.length - 1].endsWith("\\") ? Hx[Hx.length - 1] += `|${Ox}` : Hx.push(Ox);
+      return Hx.map((xx => xx.trim().replaceAll("\\|", "|")))
+    }
+    const Dx = /^([ \t]*)([-*]|\d+\.)[ \t]+(.*)$/;
+
+    function ox(xx) {
+      const Hx = [],
+        Ox = [{
           indent: -1,
-          items: Qs
+          items: Hx
         }];
-      let Ts = null;
-      for (const ws of ss) {
-        const ss = ws.match(Us);
-        if (!ss) {
-          Ts && (Ts.text += ` ${ws.trim()}`);
+      let rx = null;
+      for (const Kx of xx) {
+        const xx = Kx.match(Dx);
+        if (!xx) {
+          rx && (rx.text += ` ${Kx.trim()}`);
           continue
         }
-        const Qs = ss[1].replace(/\t/g, "  ").length;
-        for (; Qs <= fs[fs.length - 1].indent;) fs.pop();
-        Ts = {
-          text: ss[3].trim(),
+        const Hx = xx[1].replace(/\t/g, "  ").length;
+        for (; Hx <= Ox[Ox.length - 1].indent;) Ox.pop();
+        rx = {
+          text: xx[3].trim(),
           children: []
-        }, fs[fs.length - 1].items.push(Ts), fs.push({
-          indent: Qs,
-          items: Ts.children
+        }, Ox[Ox.length - 1].items.push(rx), Ox.push({
+          indent: Hx,
+          items: rx.children
         })
       }
-      return Qs
+      return Hx
     }
 
-    function as(ss) {
-      const Qs = ss.replace(/\r\n/g, "\n").split("\n"),
-        fs = [];
-      let Ts = 0;
-      for (; Ts < Qs.length;) {
-        const ss = Qs[Ts];
-        if (Fs(ss)) {
-          Ts++;
+    function ix(xx) {
+      const Hx = xx.replace(/\r\n/g, "\n").split("\n"),
+        Ox = [];
+      let rx = 0;
+      for (; rx < Hx.length;) {
+        const xx = Hx[rx];
+        if (tx(xx)) {
+          rx++;
           continue
         }
-        const ws = ss.match(/^\s*```\s*(\w*)\s*$/);
-        if (ws) {
-          const ss = [];
-          for (Ts++; Ts < Qs.length && !/^\s*```\s*$/.test(Qs[Ts]);) ss.push(Qs[Ts]), Ts++;
-          Ts++, fs.push({
+        const Kx = xx.match(/^\s*```\s*(\w*)\s*$/);
+        if (Kx) {
+          const xx = [];
+          for (rx++; rx < Hx.length && !/^\s*```\s*$/.test(Hx[rx]);) xx.push(Hx[rx]), rx++;
+          rx++, Ox.push({
             kind: "code",
-            lang: ws[1] || "text",
-            code: ss.join("\n").replace(/\s+$/, "")
+            lang: Kx[1] || "text",
+            code: xx.join("\n").replace(/\s+$/, "")
           });
           continue
         }
-        const Ks = ss.match(/^(#{1,6})\s+(.+?)\s*#*$/);
-        if (Ks) {
-          const ss = Ks[2].trim();
-          fs.push({
+        const cx = xx.match(/^(#{1,6})\s+(.+?)\s*#*$/);
+        if (cx) {
+          const xx = cx[2].trim();
+          Ox.push({
             kind: "heading",
-            level: Ks[1].length,
-            text: ss,
-            anchor: Ds(ss)
-          }), Ts++;
+            level: cx[1].length,
+            text: xx,
+            anchor: hx(xx)
+          }), rx++;
           continue
         }
-        if (/^\s*(-{3,}|\*{3,})\s*$/.test(ss)) {
-          fs.push({
+        if (/^\s*(-{3,}|\*{3,})\s*$/.test(xx)) {
+          Ox.push({
             kind: "rule"
-          }), Ts++;
+          }), rx++;
           continue
         }
-        if (ss.trim().startsWith("|") && Ts + 1 < Qs.length && /^\s*\|[\s:|-]+\|\s*$/.test(Qs[Ts + 1])) {
-          const ws = vs(ss),
-            Ds = [];
-          for (Ts += 2; Ts < Qs.length && Qs[Ts].trim().startsWith("|");) Ds.push(vs(Qs[Ts])), Ts++;
-          fs.push({
+        if (xx.trim().startsWith("|") && rx + 1 < Hx.length && /^\s*\|[\s:|-]+\|\s*$/.test(Hx[rx + 1])) {
+          const Kx = Sx(xx),
+            hx = [];
+          for (rx += 2; rx < Hx.length && Hx[rx].trim().startsWith("|");) hx.push(Sx(Hx[rx])), rx++;
+          Ox.push({
             kind: "table",
-            header: ws,
-            rows: Ds
+            header: Kx,
+            rows: hx
           });
           continue
         }
-        if (ss.startsWith(">")) {
-          const ss = [];
-          for (; Ts < Qs.length && Qs[Ts].startsWith(">");) ss.push(Qs[Ts].replace(/^>\s?/, "")), Ts++;
-          fs.push({
+        if (xx.startsWith(">")) {
+          const xx = [];
+          for (; rx < Hx.length && Hx[rx].startsWith(">");) xx.push(Hx[rx].replace(/^>\s?/, "")), rx++;
+          Ox.push({
             kind: "quote",
-            blocks: as(ss.join("\n"))
+            blocks: ix(xx.join("\n"))
           });
           continue
         }
-        if (Us.test(ss)) {
-          const ws = [],
-            Ds = /^\s*\d+\./.test(ss);
-          for (; Ts < Qs.length && !Fs(Qs[Ts]) && (Us.test(Qs[Ts]) || /^\s+\S/.test(Qs[Ts]));) ws.push(Qs[Ts]), Ts++;
-          fs.push({
+        if (Dx.test(xx)) {
+          const Kx = [],
+            hx = /^\s*\d+\./.test(xx);
+          for (; rx < Hx.length && !tx(Hx[rx]) && (Dx.test(Hx[rx]) || /^\s+\S/.test(Hx[rx]));) Kx.push(Hx[rx]), rx++;
+          Ox.push({
             kind: "list",
-            ordered: Ds,
-            items: Hs(ws)
+            ordered: hx,
+            items: ox(Kx)
           });
           continue
         }
-        const ls = [];
-        for (; Ts < Qs.length && !Fs(Qs[Ts]) && !/^\s*```/.test(Qs[Ts]) && !/^#{1,6}\s/.test(Qs[Ts]) && !Qs[Ts].startsWith(">") && !Us.test(Qs[Ts]) && (!Qs[Ts].trim().startsWith("|") || 0 !== ls.length);) ls.push(Qs[Ts].trim()), Ts++;
-        0 === ls.length && (ls.push(Qs[Ts].trim()), Ts++), fs.push({
+        const Jx = [];
+        for (; rx < Hx.length && !tx(Hx[rx]) && !/^\s*```/.test(Hx[rx]) && !/^#{1,6}\s/.test(Hx[rx]) && !Hx[rx].startsWith(">") && !Dx.test(Hx[rx]) && (!Hx[rx].trim().startsWith("|") || 0 !== Jx.length);) Jx.push(Hx[rx].trim()), rx++;
+        0 === Jx.length && (Jx.push(Hx[rx].trim()), rx++), Ox.push({
           kind: "paragraph",
-          text: ls.join(" ")
+          text: Jx.join(" ")
         })
       }
-      return fs
+      return Ox
     }
 
-    function Bs(ss) {
-      let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
-      const fs = as(ss);
-      let Ts = "";
-      const ws = [],
-        Ds = [],
-        Ks = new Map;
-      for (const vs of fs) {
-        if ("heading" === vs.kind) {
-          var ls;
-          const ss = (null !== (ls = Ks.get(vs.anchor)) && void 0 !== ls ? ls : 0) + 1;
-          Ks.set(vs.anchor, ss), ss > 1 && (vs.anchor = `${vs.anchor}-${ss}`)
+    function Xx(xx) {
+      let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
+      const Ox = ix(xx);
+      let rx = "";
+      const Kx = [],
+        hx = [],
+        cx = new Map;
+      for (const Sx of Ox) {
+        if ("heading" === Sx.kind) {
+          var Jx;
+          const xx = (null !== (Jx = cx.get(Sx.anchor)) && void 0 !== Jx ? Jx : 0) + 1;
+          cx.set(Sx.anchor, xx), xx > 1 && (Sx.anchor = `${Sx.anchor}-${xx}`)
         }
-        if ("heading" === vs.kind && 1 === vs.level && !Ts) {
-          Ts = vs.text;
+        if ("heading" === Sx.kind && 1 === Sx.level && !rx) {
+          rx = Sx.text;
           continue
         }
-        if ("heading" === vs.kind && vs.level <= Qs) {
-          Ds.push({
-            heading: vs,
+        if ("heading" === Sx.kind && Sx.level <= Hx) {
+          hx.push({
+            heading: Sx,
             blocks: []
           });
           continue
         }
-        const ss = Ds.at(-1);
-        ss ? ss.blocks.push(vs) : ws.push(vs)
+        const xx = hx.at(-1);
+        xx ? xx.blocks.push(Sx) : Kx.push(Sx)
       }
-      const Fs = ss => {
+      const tx = xx => {
         for (;
-          "rule" === (null === (Qs = ss.at(-1)) || void 0 === Qs ? void 0 : Qs.kind);) {
-          var Qs;
-          ss.pop()
+          "rule" === (null === (Hx = xx.at(-1)) || void 0 === Hx ? void 0 : Hx.kind);) {
+          var Hx;
+          xx.pop()
         }
       };
-      Fs(ws);
-      for (const vs of Ds) Fs(vs.blocks);
+      tx(Kx);
+      for (const Sx of hx) tx(Sx.blocks);
       return {
-        title: Ts,
-        intro: ws,
-        sections: Ds
+        title: rx,
+        intro: Kx,
+        sections: hx
       }
     }
 
-    function Os(ss) {
+    function Ix(xx) {
       return [{
         heading: null,
-        blocks: ss.intro
-      }, ...ss.sections.map((ss => ({
-        heading: ss.heading,
-        blocks: ss.blocks
+        blocks: xx.intro
+      }, ...xx.sections.map((xx => ({
+        heading: xx.heading,
+        blocks: xx.blocks
       })))]
     }
 
-    function As(ss) {
-      return ss.flatMap((ss => "code" === ss.kind ? [ss] : "quote" === ss.kind ? As(ss.blocks) : []))
+    function jx(xx) {
+      return xx.flatMap((xx => "code" === xx.kind ? [xx] : "quote" === xx.kind ? jx(xx.blocks) : []))
     }
 
-    function Ms(ss) {
-      switch (ss.kind) {
+    function Nx(xx) {
+      switch (xx.kind) {
         case "heading":
         case "paragraph":
-          return ss.text;
+          return xx.text;
         case "code":
-          return ss.code;
+          return xx.code;
         case "table":
-          return [ss.header, ...ss.rows].map((ss => ss.join(" "))).join(" ");
+          return [xx.header, ...xx.rows].map((xx => xx.join(" "))).join(" ");
         case "list": {
-          const Qs = ss => ss.map((ss => `${ss.text} ${Qs(ss.children)}`)).join(" ");
-          return Qs(ss.items)
+          const Hx = xx => xx.map((xx => `${xx.text} ${Hx(xx.children)}`)).join(" ");
+          return Hx(xx.items)
         }
         case "quote":
-          return ss.blocks.map(Ms).join(" ");
+          return xx.blocks.map(Nx).join(" ");
         case "rule":
           return ""
       }
     }
   },
-  7640: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => Hs,
-      d: () => Ks,
-      e: () => ls
+  7804: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => ox,
+      e: () => cx,
+      i: () => Jx
     });
-    fs(7637);
-    var Ts = fs(53),
-      ws = fs(5867),
-      Ds = fs(1357);
-    const Ks = /\[([^\][\n]{1,200})\]\(([^)\s]{1,500})\)|\*\*([^*]+)\*\*|__([^_]+)__|\*([^*\s][^*]*)\*|`([^`]+)`/g;
+    Ox(7799);
+    var rx = Ox(64),
+      Kx = Ox(5901),
+      hx = Ox(1484);
+    const cx = /\[([^\][\n]{1,200})\]\(([^)\s]{1,500})\)|\*\*([^*]+)\*\*|__([^_]+)__|\*([^*\s][^*]*)\*|`([^`]+)`/g;
 
-    function ls(ss, Qs) {
-      return ss === Qs ? ss : `${ss} (${Qs})`
+    function Jx(xx, Hx) {
+      return xx === Hx ? xx : `${xx} (${Hx})`
     }
 
-    function Fs(ss) {
-      const Qs = [];
-      let fs = 0;
-      for (const Ts of ss.matchAll(Ks)) {
-        Ts.index > fs && Qs.push(ss.slice(fs, Ts.index));
-        const [, ws, Ks, Fs, vs, Us, Hs] = Ts;
-        void 0 !== ws ? Qs.push(ls(ws, Ks)) : void 0 !== Fs || void 0 !== vs ? Qs.push((0, Ds.jsx)("strong", {
-          children: null !== Fs && void 0 !== Fs ? Fs : vs
-        }, Ts.index)) : void 0 !== Us ? Qs.push((0, Ds.jsx)("em", {
-          children: Us
-        }, Ts.index)) : Qs.push((0, Ds.jsx)("code", {
-          children: Hs
-        }, Ts.index)), fs = Ts.index + Ts[0].length
+    function tx(xx) {
+      const Hx = [];
+      let Ox = 0;
+      for (const rx of xx.matchAll(cx)) {
+        rx.index > Ox && Hx.push(xx.slice(Ox, rx.index));
+        const [, Kx, cx, tx, Sx, Dx, ox] = rx;
+        void 0 !== Kx ? Hx.push(Jx(Kx, cx)) : void 0 !== tx || void 0 !== Sx ? Hx.push((0, hx.jsx)("strong", {
+          children: null !== tx && void 0 !== tx ? tx : Sx
+        }, rx.index)) : void 0 !== Dx ? Hx.push((0, hx.jsx)("em", {
+          children: Dx
+        }, rx.index)) : Hx.push((0, hx.jsx)("code", {
+          children: ox
+        }, rx.index)), Ox = rx.index + rx[0].length
       }
-      return fs < ss.length && Qs.push(ss.slice(fs)), Qs
+      return Ox < xx.length && Hx.push(xx.slice(Ox)), Hx
     }
 
-    function vs(ss, Qs) {
-      let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      const Ts = ss.map(((ss, Qs) => (0, Ds.jsxs)("li", {
-        children: [Fs(ss.text), ss.children.length > 0 && vs(ss.children, !1)]
-      }, Qs)));
-      return Qs ? (0, Ds.jsx)("ol", {
-        start: fs,
-        children: Ts
-      }) : (0, Ds.jsx)("ul", {
-        children: Ts
+    function Sx(xx, Hx) {
+      let Ox = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      const rx = xx.map(((xx, Hx) => (0, hx.jsxs)("li", {
+        children: [tx(xx.text), xx.children.length > 0 && Sx(xx.children, !1)]
+      }, Hx)));
+      return Hx ? (0, hx.jsx)("ol", {
+        start: Ox,
+        children: rx
+      }) : (0, hx.jsx)("ul", {
+        children: rx
       })
     }
 
-    function Us(ss, Qs) {
-      switch (ss.kind) {
+    function Dx(xx, Hx) {
+      switch (xx.kind) {
         case "heading":
-          return ss.level <= 2 ? (0, Ds.jsx)("h3", {
-            children: Fs(ss.text)
-          }, Qs) : (0, Ds.jsx)("h4", {
-            children: Fs(ss.text)
-          }, Qs);
+          return xx.level <= 2 ? (0, hx.jsx)("h3", {
+            children: tx(xx.text)
+          }, Hx) : (0, hx.jsx)("h4", {
+            children: tx(xx.text)
+          }, Hx);
         case "paragraph":
-          return (0, Ds.jsx)("p", {
-            children: Fs(ss.text)
-          }, Qs);
+          return (0, hx.jsx)("p", {
+            children: tx(xx.text)
+          }, Hx);
         case "list":
-          return (0, Ds.jsx)(Ts.Fragment, {
-            children: vs(ss.items, ss.ordered)
-          }, Qs);
+          return (0, hx.jsx)(rx.Fragment, {
+            children: Sx(xx.items, xx.ordered)
+          }, Hx);
         case "quote":
-          return (0, Ds.jsx)("blockquote", {
-            children: ss.blocks.map(((ss, Qs) => Us(ss, Qs)))
-          }, Qs);
+          return (0, hx.jsx)("blockquote", {
+            children: xx.blocks.map(((xx, Hx) => Dx(xx, Hx)))
+          }, Hx);
         case "code":
-          return (0, Ds.jsx)("pre", {
-            children: (0, Ds.jsx)("code", {
-              children: ss.code
+          return (0, hx.jsx)("pre", {
+            children: (0, hx.jsx)("code", {
+              children: xx.code
             })
-          }, Qs);
+          }, Hx);
         case "table":
-          return (0, Ds.jsxs)("table", {
-            children: [(0, Ds.jsx)("thead", {
-              children: (0, Ds.jsx)("tr", {
-                children: ss.header.map(((ss, Qs) => (0, Ds.jsx)("th", {
-                  children: Fs(ss)
-                }, Qs)))
+          return (0, hx.jsxs)("table", {
+            children: [(0, hx.jsx)("thead", {
+              children: (0, hx.jsx)("tr", {
+                children: xx.header.map(((xx, Hx) => (0, hx.jsx)("th", {
+                  children: tx(xx)
+                }, Hx)))
               })
-            }), (0, Ds.jsx)("tbody", {
-              children: ss.rows.map(((ss, Qs) => (0, Ds.jsx)("tr", {
-                children: ss.map(((ss, Qs) => (0, Ds.jsx)("td", {
-                  children: Fs(ss)
-                }, Qs)))
-              }, Qs)))
+            }), (0, hx.jsx)("tbody", {
+              children: xx.rows.map(((xx, Hx) => (0, hx.jsx)("tr", {
+                children: xx.map(((xx, Hx) => (0, hx.jsx)("td", {
+                  children: tx(xx)
+                }, Hx)))
+              }, Hx)))
             })]
-          }, Qs);
+          }, Hx);
         case "rule":
-          return (0, Ds.jsx)("hr", {}, Qs)
+          return (0, hx.jsx)("hr", {}, Hx)
       }
     }
 
-    function Hs(ss) {
+    function ox(xx) {
       let {
-        markdown: Qs
-      } = ss, fs = 0;
-      return (0, Ds.jsx)("div", {
+        markdown: Hx
+      } = xx, Ox = 0;
+      return (0, hx.jsx)("div", {
         className: "StudioAiAnswerText",
-        children: (0, ws.D)(Qs).map(((ss, Qs) => {
-          if ("list" !== ss.kind || !ss.ordered) return fs = 0, Us(ss, Qs);
-          const ws = fs + 1;
-          return fs += ss.items.length, (0, Ds.jsx)(Ts.Fragment, {
-            children: vs(ss.items, !0, ws)
-          }, Qs)
+        children: (0, Kx.w)(Hx).map(((xx, Hx) => {
+          if ("list" !== xx.kind || !xx.ordered) return Ox = 0, Dx(xx, Hx);
+          const Kx = Ox + 1;
+          return Ox += xx.items.length, (0, hx.jsx)(rx.Fragment, {
+            children: Sx(xx.items, !0, Kx)
+          }, Hx)
         }))
       })
     }
   },
-  7631: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => es,
-      f: () => ns,
-      e: () => cs,
-      h: () => Os
+  7790: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => fx,
+      f: () => Tx,
+      e: () => Px,
+      h: () => Ix
     });
-    var Ts = fs(1284),
-      ws = fs(7591),
-      Ds = fs(6004);
-    const Ks = /\b(the prompt (says|asks|wants|tells)|the user (wants|asks|said)|my instructions(?! (?:below|above|here|in step))|the instructions (say|ask)|as instructed(?! (?:below|above|here|in step|by (?!the (?:prompt|user|system)\b))))\b/i;
+    var rx = Ox(1379),
+      Kx = Ox(7754),
+      hx = Ox(6041);
+    const cx = /\b(the prompt (says|asks|wants|tells)|the user (wants|asks|said)|my instructions(?! (?:below|above|here|in step))|the instructions (say|ask)|as instructed(?! (?:below|above|here|in step|by (?!the (?:prompt|user|system)\b))))\b/i;
 
-    function ls(ss) {
-      return (0, Ds.f)(ss, Ks, (Qs => !/^my/i.test(Qs[0]) || !/follow $/i.test(ss.slice(0, Qs.index)))).length > 0
+    function Jx(xx) {
+      return (0, hx.g)(xx, cx, (Hx => !/^my/i.test(Hx[0]) || !/follow $/i.test(xx.slice(0, Hx.index)))).length > 0
     }
-    const Fs = /\byou(?:r|'re|'ll)?\b/i,
-      vs = /^(?:[-*]\s+|\d+\.\s+)?(actually,|wait[,.!]|hmm\b|let me (think|re-?read|re-?check|reconsider)\b|let's (assume|think|re-?read|reconsider|go with)\b|i will\b|i'll (suggest|go with|pick)\b|i need to\b|i should\b|i don't have\b|since i (can|cannot|can't|don't)\b|okay,? so\b)/i,
-      Us = 2;
+    const tx = /\byou(?:r|'re|'ll)?\b/i,
+      Sx = /^(?:[-*]\s+|\d+\.\s+)?(actually,|wait[,.!]|hmm\b|let me (think|re-?read|re-?check|reconsider)\b|let's (assume|think|re-?read|reconsider|go with)\b|i will\b|i'll (suggest|go with|pick)\b|i need to\b|i should\b|i don't have\b|since i (can|cannot|can't|don't)\b|okay,? so\b)/i,
+      Dx = 2;
 
-    function Hs(ss) {
-      return function(ss) {
-        const Qs = [];
-        let fs = !1;
-        for (const Ts of ss.split("\n")) {
-          if (/^\s*(```|~~~)/.test(Ts)) {
-            fs = !fs;
+    function ox(xx) {
+      return function(xx) {
+        const Hx = [];
+        let Ox = !1;
+        for (const rx of xx.split("\n")) {
+          if (/^\s*(```|~~~)/.test(rx)) {
+            Ox = !Ox;
             continue
           }
-          if (fs || /^\s*>/.test(Ts)) continue;
-          const ss = Ts.replace(/`[^`]*`/g, "code").replace(/"[^"]*"|\u201c[^\u201d]*\u201d/g, '"quote"').trim();
-          Qs.push(...(0, ws.r)(ss))
+          if (Ox || /^\s*>/.test(rx)) continue;
+          const xx = rx.replace(/`[^`]*`/g, "code").replace(/"[^"]*"|\u201c[^\u201d]*\u201d/g, '"quote"').trim();
+          Hx.push(...(0, Kx.m)(xx))
         }
-        return Qs
-      }(ss).filter((ss => ls(ss) || vs.test(ss) && !Fs.test(ss)))
+        return Hx
+      }(xx).filter((xx => Jx(xx) || Sx.test(xx) && !tx.test(xx)))
     }
-    const as = "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/chat/completions",
-      Bs = [{
+    const ix = "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/chat/completions",
+      Xx = [{
         name: "Qwen3.6-27B",
         temperature: .7,
         reasoningEffort: "none"
@@ -384,317 +384,317 @@ export const modules = {
         temperature: .15
       }];
 
-    function Os(ss) {
-      const Qs = Bs.findIndex((Qs => Qs.name === ss));
-      return -1 === Qs ? Bs.length : Qs
+    function Ix(xx) {
+      const Hx = Xx.findIndex((Hx => Hx.name === xx));
+      return -1 === Hx ? Xx.length : Hx
     }
-    const As = 2500,
-      Ms = 12e4;
-    class ys extends Error {
-      constructor(ss) {
-        super(`Studio AI chat ${ss}`), this.reason = ss
+    const jx = 2500,
+      Nx = 12e4;
+    class Ax extends Error {
+      constructor(xx) {
+        super(`Studio AI chat ${xx}`), this.reason = xx
       }
     }
 
-    function es(ss, Qs) {
-      const fs = new AbortController,
-        Ts = () => {
-          fs.abort()
+    function fx(xx, Hx) {
+      const Ox = new AbortController,
+        rx = () => {
+          Ox.abort()
         },
-        ws = setTimeout(Ts, ss);
-      return null !== Qs && void 0 !== Qs && Qs.aborted && Ts(), null === Qs || void 0 === Qs || Qs.addEventListener("abort", Ts, {
+        Kx = setTimeout(rx, xx);
+      return null !== Hx && void 0 !== Hx && Hx.aborted && rx(), null === Hx || void 0 === Hx || Hx.addEventListener("abort", rx, {
         once: !0
       }), {
-        signal: fs.signal,
+        signal: Ox.signal,
         clear: () => {
-          clearTimeout(ws), null === Qs || void 0 === Qs || Qs.removeEventListener("abort", Ts)
+          clearTimeout(Kx), null === Hx || void 0 === Hx || Hx.removeEventListener("abort", rx)
         }
       }
     }
 
-    function ns(ss, Qs, fs) {
-      return new Promise(((ws, Ds) => {
-        const Ks = new AbortController,
-          ls = () => {
-            Ks.abort(), Ds((0, Ts.d)(fs))
+    function Tx(xx, Hx, Ox) {
+      return new Promise(((Kx, hx) => {
+        const cx = new AbortController,
+          Jx = () => {
+            cx.abort(), hx((0, rx.g)(Ox))
           };
-        if (null !== fs && void 0 !== fs && fs.aborted) return void ls();
-        null === fs || void 0 === fs || fs.addEventListener("abort", ls, {
+        if (null !== Ox && void 0 !== Ox && Ox.aborted) return void Jx();
+        null === Ox || void 0 === Ox || Ox.addEventListener("abort", Jx, {
           once: !0
         });
-        const Fs = Bs.map((() => !1));
-        let vs = null;
-        const Us = Bs.map((() => !1)),
-          Hs = Bs.map((() => !1));
-        Bs.forEach(((Ts, as) => {
-          const Os = es(Ms, Ks.signal);
-          Gs(Ts, [{
+        const tx = Xx.map((() => !1));
+        let Sx = null;
+        const Dx = Xx.map((() => !1)),
+          ox = Xx.map((() => !1));
+        Xx.forEach(((rx, ix) => {
+          const Ix = fx(Nx, cx.signal);
+          zx(rx, [{
             role: "user",
-            content: ss
-          }], Os.signal).then((ss => {
-            Ks.signal.aborted || ("busy" === ss || "failed" === ss ? (Us[as] = "busy" === ss, Hs[as] = !0) : null !== ss && (null === vs || as < vs.rank) && (vs = {
-              rank: as,
+            content: xx
+          }], Ix.signal).then((xx => {
+            cx.signal.aborted || ("busy" === xx || "failed" === xx ? (Dx[ix] = "busy" === xx, ox[ix] = !0) : null !== xx && (null === Sx || ix < Sx.rank) && (Sx = {
+              rank: ix,
               answer: {
-                text: ss.text,
-                model: Ts.name
+                text: xx.text,
+                model: rx.name
               }
-            }, Qs(vs.answer)))
-          }), (ss => {
-            Ks.signal.aborted || (Hs[as] = !0, console.warn(`Studio AI: ${Ts.name} couldn't be reached`, ss))
+            }, Hx(Sx.answer)))
+          }), (xx => {
+            cx.signal.aborted || (ox[ix] = !0, console.warn(`Studio AI: ${rx.name} couldn't be reached`, xx))
           })).finally((() => {
-            Os.clear(), Fs[as] = !0, Ks.signal.aborted || (() => {
-              var ss, Qs;
-              const Ts = null !== (ss = null === (Qs = vs) || void 0 === Qs ? void 0 : Qs.rank) && void 0 !== ss ? ss : Bs.length;
-              Fs.slice(0, Ts).includes(!1) || (null === fs || void 0 === fs || fs.removeEventListener("abort", ls), Ks.abort(), null !== vs ? ws({
-                ...vs.answer,
-                isFinal: !Hs.slice(0, vs.rank).includes(!0)
-              }) : Ds(new ys(Us.includes(!0) ? "busy" : "failed")))
+            Ix.clear(), tx[ix] = !0, cx.signal.aborted || (() => {
+              var xx, Hx;
+              const rx = null !== (xx = null === (Hx = Sx) || void 0 === Hx ? void 0 : Hx.rank) && void 0 !== xx ? xx : Xx.length;
+              tx.slice(0, rx).includes(!1) || (null === Ox || void 0 === Ox || Ox.removeEventListener("abort", Jx), cx.abort(), null !== Sx ? Kx({
+                ...Sx.answer,
+                isFinal: !ox.slice(0, Sx.rank).includes(!0)
+              }) : hx(new Ax(Dx.includes(!0) ? "busy" : "failed")))
             })()
-          })).catch((ss => {
-            console.error("Studio AI: showing an answer failed", ss)
+          })).catch((xx => {
+            console.error("Studio AI: showing an answer failed", xx)
           }))
         }))
       }))
     }
 
-    function Ns(ss) {
-      var Qs, fs;
-      return "length" === (null === ss || void 0 === ss || null === (Qs = ss.choices) || void 0 === Qs || null === (fs = Qs[0]) || void 0 === fs ? void 0 : fs.finish_reason)
+    function ax(xx) {
+      var Hx, Ox;
+      return "length" === (null === xx || void 0 === xx || null === (Hx = xx.choices) || void 0 === Hx || null === (Ox = Hx[0]) || void 0 === Ox ? void 0 : Ox.finish_reason)
     }
-    async function cs(ss, Qs, fs) {
-      const Ts = Bs.find((Qs => Qs.name === ss));
-      if (void 0 === Ts) return "failed";
-      const ws = es(Ms, fs);
+    async function Px(xx, Hx, Ox) {
+      const rx = Xx.find((Hx => Hx.name === xx));
+      if (void 0 === rx) return "failed";
+      const Kx = fx(Nx, Ox);
       try {
-        const ss = await Gs(Ts, Qs, ws.signal);
-        return null !== ss && "object" === typeof ss ? ss.isCutOff ? (console.warn(`Studio AI: ${Ts.name}'s answer was cut off at the token limit`), null) : {
-          text: ss.text
-        } : ss
+        const xx = await zx(rx, Hx, Kx.signal);
+        return null !== xx && "object" === typeof xx ? xx.isCutOff ? (console.warn(`Studio AI: ${rx.name}'s answer was cut off at the token limit`), null) : {
+          text: xx.text
+        } : xx
       } finally {
-        ws.clear()
+        Kx.clear()
       }
     }
-    async function Gs(ss, Qs, fs) {
-      const Ts = await fetch(as, {
+    async function zx(xx, Hx, Ox) {
+      const rx = await fetch(ix, {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
         },
         body: JSON.stringify({
-          model: ss.name,
-          messages: Qs,
-          max_tokens: As,
-          temperature: ss.temperature,
-          reasoning_effort: ss.reasoningEffort
+          model: xx.name,
+          messages: Hx,
+          max_tokens: jx,
+          temperature: xx.temperature,
+          reasoning_effort: xx.reasoningEffort
         }),
         credentials: "omit",
         referrerPolicy: "no-referrer",
-        signal: fs
+        signal: Ox
       });
-      if (429 === Ts.status) return "busy";
-      if (!Ts.ok) return console.warn(`Studio AI: ${ss.name} answered ${Ts.status}`), "failed";
-      const ws = await Ts.json().catch((() => null)),
-        Ds = function(ss) {
-          var Qs, fs, Ts;
-          const ws = null === ss || void 0 === ss || null === (Qs = ss.choices) || void 0 === Qs || null === (fs = Qs[0]) || void 0 === fs || null === (Ts = fs.message) || void 0 === Ts ? void 0 : Ts.content;
-          if ("string" !== typeof ws) return null;
-          const Ds = ws.replace(/<think>[\s\S]*?<\/think>/g, "").trim();
-          return "" === Ds ? null : Ds
-        }(ws);
-      return null !== Ds && function(ss) {
-        const Qs = Hs(ss);
-        return Qs.length >= Us || Qs.some((ss => ls(ss)))
-      }(Ds) ? (console.warn(`Studio AI: ${ss.name} thought out loud instead of answering`), "failed") : null === Ds ? null : {
-        text: Ds,
-        isCutOff: Ns(ws)
+      if (429 === rx.status) return "busy";
+      if (!rx.ok) return console.warn(`Studio AI: ${xx.name} answered ${rx.status}`), "failed";
+      const Kx = await rx.json().catch((() => null)),
+        hx = function(xx) {
+          var Hx, Ox, rx;
+          const Kx = null === xx || void 0 === xx || null === (Hx = xx.choices) || void 0 === Hx || null === (Ox = Hx[0]) || void 0 === Ox || null === (rx = Ox.message) || void 0 === rx ? void 0 : rx.content;
+          if ("string" !== typeof Kx) return null;
+          const hx = Kx.replace(/<think>[\s\S]*?<\/think>/g, "").trim();
+          return "" === hx ? null : hx
+        }(Kx);
+      return null !== hx && function(xx) {
+        const Hx = ox(xx);
+        return Hx.length >= Dx || Hx.some((xx => Jx(xx)))
+      }(hx) ? (console.warn(`Studio AI: ${xx.name} thought out loud instead of answering`), "failed") : null === hx ? null : {
+        text: hx,
+        isCutOff: ax(Kx)
       }
     }
   },
-  7591: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      A: () => Gs,
-      E: () => Ms,
-      I: () => ns,
-      K: () => cs,
-      O: () => es,
-      Q: () => Hs,
-      U: () => vs,
-      W: () => Bs,
-      c: () => Os,
-      e: () => ls,
-      i: () => Ks,
-      m: () => As,
-      p: () => as,
-      r: () => Us,
-      t: () => Ds,
-      v: () => ws,
-      x: () => Ns
+  7754: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      A: () => zx,
+      E: () => Nx,
+      G: () => Tx,
+      I: () => Px,
+      L: () => fx,
+      O: () => ox,
+      S: () => Sx,
+      V: () => Xx,
+      b: () => Ix,
+      d: () => Jx,
+      h: () => cx,
+      i: () => jx,
+      l: () => ix,
+      m: () => Dx,
+      q: () => hx,
+      t: () => Kx,
+      x: () => ax
     });
-    var Ts = fs(6004);
-    const ws = 2e3,
-      Ds = 2e4;
+    var rx = Ox(6041);
+    const Kx = 2e3,
+      hx = 2e4;
 
-    function Ks(ss) {
-      return ss.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+    function cx(xx) {
+      return xx.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
     }
 
-    function ls(ss) {
-      return ss.replace(/\$/g, "\\$")
+    function Jx(xx) {
+      return xx.replace(/\$/g, "\\$")
     }
-    const Fs = /[.!?](?=\s|\*|_|$)|\n|$/g;
+    const tx = /[.!?](?=\s|\*|_|$)|\n|$/g;
 
-    function vs(ss, Qs) {
-      Fs.lastIndex = Qs;
-      const fs = Fs.exec(ss);
-      return fs.index + fs[0].length
-    }
-
-    function Us(ss) {
-      return (0, Ts.v)(ss, /\s+/g, (0, Ts.s)(".!?")).flatMap((ss => ss.split("\n")))
+    function Sx(xx, Hx) {
+      tx.lastIndex = Hx;
+      const Ox = tx.exec(xx);
+      return Ox.index + Ox[0].length
     }
 
-    function Hs(ss, Qs) {
-      let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Qs;
-      const Ts = [...ss.matchAll(/[.!?](?!\d)(?=\s|$)/g)].map((ss => ss.index)),
-        ws = Ts.filter((ss => ss < Qs)),
-        Ds = Ts.find((ss => ss >= fs));
-      return [0 === ws.length ? 0 : ws.at(-1) + 1, void 0 === Ds ? ss.length : Ds + 1]
+    function Dx(xx) {
+      return (0, rx.v)(xx, /\s+/g, (0, rx.q)(".!?")).flatMap((xx => xx.split("\n")))
     }
 
-    function as(ss, Qs) {
-      const fs = ss.charCodeAt(Qs - 1);
-      return ss.slice(0, Qs > 0 && Qs < ss.length && fs >= 55296 && fs <= 56319 ? Qs - 1 : Qs)
+    function ox(xx, Hx) {
+      let Ox = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Hx;
+      const rx = [...xx.matchAll(/[.!?](?!\d)(?=\s|$)/g)].map((xx => xx.index)),
+        Kx = rx.filter((xx => xx < Hx)),
+        hx = rx.find((xx => xx >= Ox));
+      return [0 === Kx.length ? 0 : Kx.at(-1) + 1, void 0 === hx ? xx.length : hx + 1]
     }
 
-    function Bs(ss, Qs) {
-      return `${Qs}${ss.replace(/\\/g,"\\\\").split(Qs).join(`\\${Qs}`)}${Qs}`
+    function ix(xx, Hx) {
+      const Ox = xx.charCodeAt(Hx - 1);
+      return xx.slice(0, Hx > 0 && Hx < xx.length && Ox >= 55296 && Ox <= 56319 ? Hx - 1 : Hx)
     }
 
-    function Os(ss) {
-      return ss.charAt(0).toUpperCase() + ss.slice(1)
+    function Xx(xx, Hx) {
+      return `${Hx}${xx.replace(/\\/g,"\\\\").split(Hx).join(`\\${Hx}`)}${Hx}`
     }
 
-    function As(ss) {
-      return Math.round(ss).toLocaleString("en-US")
+    function Ix(xx) {
+      return xx.charAt(0).toUpperCase() + xx.slice(1)
     }
 
-    function Ms(ss) {
-      return ss.replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/).filter((ss => "" !== ss))
-    }
-    const ys = 3;
-
-    function es(ss, Qs) {
-      return Ms(ss).filter((ss => ss.length >= ys && !/\d/.test(ss))).map((ss => `${ss} ${Qs}`))
+    function jx(xx) {
+      return Math.round(xx).toLocaleString("en-US")
     }
 
-    function ns(ss) {
-      return ss.split(/[\s:_]+/).filter((ss => "" !== ss)).map(Ks).join("[`:_\\s]+")
+    function Nx(xx) {
+      return xx.replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/).filter((xx => "" !== xx))
+    }
+    const Ax = 3;
+
+    function fx(xx, Hx) {
+      return Nx(xx).filter((xx => xx.length >= Ax && !/\d/.test(xx))).map((xx => `${xx} ${Hx}`))
     }
 
-    function Ns(ss) {
-      return Ms(ss.split(".").pop())
+    function Tx(xx) {
+      return xx.split(/[\s:_]+/).filter((xx => "" !== xx)).map(cx).join("[`:_\\s]+")
     }
 
-    function cs(ss) {
-      return ss.replace(/([a-z0-9])([A-Z])/g, "$1 $2").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim()
+    function ax(xx) {
+      return Nx(xx.split(".").pop())
     }
 
-    function Gs(ss) {
-      let Qs = null;
+    function Px(xx) {
+      return xx.replace(/([a-z0-9])([A-Z])/g, "$1 $2").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim()
+    }
+
+    function zx(xx) {
+      let Hx = null;
       return () => {
-        const fs = Qs ??= ss();
-        return fs.catch((() => {
-          Qs === fs && (Qs = null)
-        })), fs
+        const Ox = Hx ??= xx();
+        return Ox.catch((() => {
+          Hx === Ox && (Hx = null)
+        })), Ox
       }
     }
   },
-  6004: (ss, Qs, fs) => {
-    function Ts(ss) {
+  6041: (xx, Hx, Ox) => {
+    function rx(xx) {
       return {
-        notAfter: ss
+        notAfter: xx
       }
     }
-    fs.d(Qs, {
-      e: () => Fs,
-      f: () => vs,
-      h: () => ls,
-      l: () => Ts,
-      n: () => ws,
-      q: () => Ds,
-      s: () => Ks,
-      t: () => Us,
-      v: () => Hs
+    Ox.d(Hx, {
+      e: () => tx,
+      g: () => Sx,
+      h: () => Jx,
+      l: () => rx,
+      m: () => Kx,
+      n: () => hx,
+      q: () => cx,
+      u: () => Dx,
+      v: () => ox
     });
-    const ws = Ts("\\w$."),
-      Ds = Ts("\\w.,");
+    const Kx = rx("\\w$."),
+      hx = rx("\\w.,");
 
-    function Ks(ss) {
-      return Qs => Fs(Qs, ss)
+    function cx(xx) {
+      return Hx => tx(Hx, xx)
     }
 
-    function ls(ss) {
-      return Qs => !ss.test(Qs.input.slice(0, Qs.index))
+    function Jx(xx) {
+      return Hx => !xx.test(Hx.input.slice(0, Hx.index))
     }
 
-    function Fs(ss, Qs) {
-      return ss.index > 0 && new RegExp(`[${Qs}]`).test(ss.input[ss.index - 1])
+    function tx(xx, Hx) {
+      return xx.index > 0 && new RegExp(`[${Hx}]`).test(xx.input[xx.index - 1])
     }
 
-    function vs(ss, Qs, fs) {
-      return function(ss) {
-        return void 0 !== ss && "function" !== typeof ss
-      }(fs) ? function(ss, Qs, fs) {
-        const Ts = Qs.flags.replace(/[gy]/g, ""),
-          ws = new RegExp(`[^${fs}](?:${Qs.source})`, `${Ts}g`),
-          Ds = [],
-          Ks = fs => {
-            const Ts = fs.index + fs[0].length;
-            return ("" === fs[0] ? as(ss, Qs, Ts) : Ts) - 1
+    function Sx(xx, Hx, Ox) {
+      return function(xx) {
+        return void 0 !== xx && "function" !== typeof xx
+      }(Ox) ? function(xx, Hx, Ox) {
+        const rx = Hx.flags.replace(/[gy]/g, ""),
+          Kx = new RegExp(`[^${Ox}](?:${Hx.source})`, `${rx}g`),
+          hx = [],
+          cx = Ox => {
+            const rx = Ox.index + Ox[0].length;
+            return ("" === Ox[0] ? ix(xx, Hx, rx) : rx) - 1
           },
-          ls = new RegExp(`(?:${Qs.source})`, `${Ts}y`).exec(ss);
-        if (ls) {
-          if (Ds.push(ls), !Qs.global) return Ds;
-          ws.lastIndex = Ks(ls)
+          Jx = new RegExp(`(?:${Hx.source})`, `${rx}y`).exec(xx);
+        if (Jx) {
+          if (hx.push(Jx), !Hx.global) return hx;
+          Kx.lastIndex = cx(Jx)
         }
-        for (let Fs = ws.exec(ss); Fs; Fs = ws.exec(ss)) {
-          const fs = as(ss, Qs, Fs.index) - Fs.index;
-          if (Fs[0] = Fs[0].slice(fs), Fs.index += fs, Ds.push(Fs), !Qs.global) break;
-          ws.lastIndex = Ks(Fs)
+        for (let tx = Kx.exec(xx); tx; tx = Kx.exec(xx)) {
+          const Ox = ix(xx, Hx, tx.index) - tx.index;
+          if (tx[0] = tx[0].slice(Ox), tx.index += Ox, hx.push(tx), !Hx.global) break;
+          Kx.lastIndex = cx(tx)
         }
-        return Ds
-      }(ss, Qs, fs.notAfter) : function(ss, Qs, fs) {
-        const Ts = new RegExp(Qs.source, `${Qs.flags.replace(/[gy]/g,"")}g`),
-          ws = [];
-        for (let Ds = Ts.exec(ss); Ds; Ds = Ts.exec(ss))
-          if (!fs || fs(Ds)) {
-            if (ws.push(Ds), !Qs.global) break;
-            "" === Ds[0] && (Ts.lastIndex = as(ss, Qs, Ts.lastIndex))
-          } else Ts.lastIndex = as(ss, Qs, Ds.index);
-        return ws
-      }(ss, Qs, fs)
+        return hx
+      }(xx, Hx, Ox.notAfter) : function(xx, Hx, Ox) {
+        const rx = new RegExp(Hx.source, `${Hx.flags.replace(/[gy]/g,"")}g`),
+          Kx = [];
+        for (let hx = rx.exec(xx); hx; hx = rx.exec(xx))
+          if (!Ox || Ox(hx)) {
+            if (Kx.push(hx), !Hx.global) break;
+            "" === hx[0] && (rx.lastIndex = ix(xx, Hx, rx.lastIndex))
+          } else rx.lastIndex = ix(xx, Hx, hx.index);
+        return Kx
+      }(xx, Hx, Ox)
     }
 
-    function Us(ss, Qs, fs, Ts) {
-      let ws = "",
-        Ds = 0;
-      for (const Ks of vs(ss, Qs, fs)) ws += ss.slice(Ds, Ks.index) + Ts(Ks), Ds = Ks.index + Ks[0].length;
-      return ws + ss.slice(Ds)
+    function Dx(xx, Hx, Ox, rx) {
+      let Kx = "",
+        hx = 0;
+      for (const cx of Sx(xx, Hx, Ox)) Kx += xx.slice(hx, cx.index) + rx(cx), hx = cx.index + cx[0].length;
+      return Kx + xx.slice(hx)
     }
 
-    function Hs(ss, Qs, fs) {
-      const Ts = [];
-      let ws = 0;
-      for (const Ds of vs(ss, Qs, fs)) Ts.push(ss.slice(ws, Ds.index)), ws = Ds.index + Ds[0].length;
-      return [...Ts, ss.slice(ws)]
+    function ox(xx, Hx, Ox) {
+      const rx = [];
+      let Kx = 0;
+      for (const hx of Sx(xx, Hx, Ox)) rx.push(xx.slice(Kx, hx.index)), Kx = hx.index + hx[0].length;
+      return [...rx, xx.slice(Kx)]
     }
 
-    function as(ss, Qs, fs) {
-      var Ts;
-      return fs + (Qs.unicode && (null !== (Ts = ss.codePointAt(fs)) && void 0 !== Ts ? Ts : 0) > 65535 ? 2 : 1)
+    function ix(xx, Hx, Ox) {
+      var rx;
+      return Ox + (Hx.unicode && (null !== (rx = xx.codePointAt(Ox)) && void 0 !== rx ? rx : 0) > 65535 ? 2 : 1)
     }
   },
-  7637: () => {}
+  7799: () => {}
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

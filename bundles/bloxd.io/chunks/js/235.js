@@ -1,167 +1,167 @@
 export const id = 235;
 export const ids = [235];
 export const modules = {
-  35840: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => ls,
-      e: () => Ds,
-      f: () => ws
+  36111: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => Jx,
+      d: () => hx,
+      g: () => Kx
     });
-    let Ts = "/";
+    let rx = "/";
 
-    function ws(ss) {
-      Ts = ss
+    function Kx(xx) {
+      rx = xx
     }
 
-    function Ds() {
-      return Ts
+    function hx() {
+      return rx
     }
-    let Ks = !1;
-    async function ls(ss, Qs) {
-      if (!Ks) {
-        Ks = !0;
+    let cx = !1;
+    async function Jx(xx, Hx) {
+      if (!cx) {
+        cx = !0;
         try {
           const [{
-            reloadBloxd: Ts
+            reloadBloxd: rx
           }, {
-            NotificationProvider: ws
-          }] = await Promise.all([Promise.resolve().then((() => fs(1921))), Promise.resolve().then((() => fs(1521)))]);
-          if (!ss || !0 === await ws.showPromptPopup({
+            NotificationProvider: Kx
+          }] = await Promise.all([Promise.resolve().then((() => Ox(2082))), Promise.resolve().then((() => Ox(1662)))]);
+          if (!xx || !0 === await Kx.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               destructive: !0,
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void Ts(Qs)
-        } catch (Ts) {
-          console.error("Leaving the replay failed", Ts)
+            }).getResult()) return void rx(Hx)
+        } catch (rx) {
+          console.error("Leaving the replay failed", rx)
         }
-        Ks = !1
+        cx = !1
       }
     }
   },
-  43153: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => Us,
-      c: () => Ks,
-      d: () => Fs,
-      e: () => Ds,
-      f: () => ls,
-      g: () => vs
+  43506: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => Dx,
+      c: () => cx,
+      d: () => tx,
+      h: () => hx,
+      l: () => Jx,
+      p: () => Sx
     });
-    let Ts = null,
-      ws = null;
+    let rx = null,
+      Kx = null;
 
-    function Ds(ss, Qs) {
-      return Ts = ss, ws = null, ls(Qs), () => {
-        Ts === ss && (Ts = null, ws = null)
+    function hx(xx, Hx) {
+      return rx = xx, Kx = null, Jx(Hx), () => {
+        rx === xx && (rx = null, Kx = null)
       }
     }
 
-    function Ks() {
-      return null === ws ? null : {
-        ...ws
+    function cx() {
+      return null === Kx ? null : {
+        ...Kx
       }
     }
 
-    function ls(ss) {
-      var Qs;
-      null !== (Qs = Ts) && void 0 !== Qs && Qs(ss) && (ws = {
-        ...ss
+    function Jx(xx) {
+      var Hx;
+      null !== (Hx = rx) && void 0 !== Hx && Hx(xx) && (Kx = {
+        ...xx
       })
     }
 
-    function Fs() {
-      return "undefined" === typeof location ? null : function(ss) {
-        const Qs = new URLSearchParams(ss).get("renderDistanceMax");
-        if (null === Qs || !/^\d{1,2}$/.test(Qs)) return null;
-        const fs = Number(Qs);
-        return fs >= 1 && fs <= 64 ? fs : null
+    function tx() {
+      return "undefined" === typeof location ? null : function(xx) {
+        const Hx = new URLSearchParams(xx).get("renderDistanceMax");
+        if (null === Hx || !/^\d{1,2}$/.test(Hx)) return null;
+        const Ox = Number(Hx);
+        return Ox >= 1 && Ox <= 64 ? Ox : null
       }(location.search)
     }
 
-    function vs(ss, Qs) {
-      return null === Qs ? ss : {
-        horizontal: Math.min(ss.horizontal, Qs),
-        vertical: ss.vertical
+    function Sx(xx, Hx) {
+      return null === Hx ? xx : {
+        horizontal: Math.min(xx.horizontal, Hx),
+        vertical: xx.vertical
       }
     }
 
-    function Us(ss, Qs) {
-      return null === Qs ? ss : vs(null !== ss && void 0 !== ss ? ss : {
+    function Dx(xx, Hx) {
+      return null === Hx ? xx : Sx(null !== xx && void 0 !== xx ? xx : {
         horizontal: 1 / 0,
         vertical: 1 / 0
-      }, Qs)
+      }, Hx)
     }
   },
-  43172: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => ws,
-      h: () => Ds
+  43527: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => Kx,
+      d: () => hx
     });
-    let Ts = null;
+    let rx = null;
 
-    function ws(ss, Qs) {
-      Ts = {
-        conn: ss,
-        reason: Qs
+    function Kx(xx, Hx) {
+      rx = {
+        conn: xx,
+        reason: Hx
       }
     }
 
-    function Ds(ss) {
-      var Qs;
-      const fs = (null === (Qs = Ts) || void 0 === Qs ? void 0 : Qs.conn) === ss ? Ts.reason : null;
-      return Ts = null, fs
+    function hx(xx) {
+      var Hx;
+      const Ox = (null === (Hx = rx) || void 0 === Hx ? void 0 : Hx.conn) === xx ? rx.reason : null;
+      return rx = null, Ox
     }
   },
-  38090: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => Us,
-      g: () => Fs,
-      h: () => ls,
-      l: () => vs
+  38403: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => Dx,
+      d: () => tx,
+      h: () => Jx,
+      l: () => Sx
     });
-    var Ts = fs(2156);
-    let ws = null,
-      Ds = 0;
-    const Ks = new Set;
+    var rx = Ox(2322);
+    let Kx = null,
+      hx = 0;
+    const cx = new Set;
 
-    function ls() {
-      return ws
+    function Jx() {
+      return Kx
     }
 
-    function Fs() {
-      return Ds
+    function tx() {
+      return hx
     }
 
-    function vs(ss) {
-      ws = ss, Ds++, (0, Ts.c)();
-      for (const Qs of Ks) Qs()
+    function Sx(xx) {
+      Kx = xx, hx++, (0, rx.e)();
+      for (const Hx of cx) Hx()
     }
 
-    function Us(ss) {
-      Ks.add(ss)
+    function Dx(xx) {
+      cx.add(xx)
     }
   },
-  43222: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => Ds,
-      g: () => ws
+  43586: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => hx,
+      f: () => Kx
     });
-    let Ts = {
+    let rx = {
       fire: () => {},
       close: () => {}
     };
 
-    function ws(ss) {
-      Ts = ss
+    function Kx(xx) {
+      rx = xx
     }
 
-    function Ds() {
-      return Ts
+    function hx() {
+      return rx
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

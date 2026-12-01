@@ -1,31 +1,31 @@
 export const id = 155;
 export const ids = [155];
 export const modules = {
-  7797: (ss, Qs, fs) => {
-    fs.r(Qs), fs.d(Qs, {
-      loadShaderPackTextures: () => Ks,
-      shaderPackTextures: () => ls
+  7953: (xx, Hx, Ox) => {
+    Ox.r(Hx), Ox.d(Hx, {
+      loadShaderPackTextures: () => cx,
+      shaderPackTextures: () => Jx
     });
-    var Ts = fs(6175);
-    let ws = null,
-      Ds = null;
+    var rx = Ox(6243);
+    let Kx = null,
+      hx = null;
 
-    function Ks() {
-      return Ds ??= Promise.all([fs.e(86), fs.e(215)]).then((() => fs(42886))).then((ss => {
+    function cx() {
+      return hx ??= Promise.all([Ox.e(86), Ox.e(215)]).then((() => Ox(43250))).then((xx => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: Qs,
-          textureNameToIndex: fs,
-          textureAnimationData: Ds
-        } = ss;
-        return ws ??= (0, Ts.m)(fs, Ds, Qs), ws
-      })), Ds
+          FORMER_BLOCK_IMAGE_NAMES: Hx,
+          textureNameToIndex: Ox,
+          textureAnimationData: hx
+        } = xx;
+        return Kx ??= (0, rx.k)(Ox, hx, Hx), Kx
+      })), hx
     }
 
-    function ls() {
-      if (null === ws) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return ws
+    function Jx() {
+      if (null === Kx) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return Kx
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

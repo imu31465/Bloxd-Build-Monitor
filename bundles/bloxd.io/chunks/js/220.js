@@ -1,84 +1,84 @@
 export const id = 220;
 export const ids = [220, 221];
 export const modules = {
-  35530: (ss, Qs, fs) => {
-    fs.r(Qs), fs.d(Qs, {
-      reportJsMainStall: () => ls,
-      resetJsMainStallReport: () => Fs
+  35778: (xx, Hx, Ox) => {
+    Ox.r(Hx), Ox.d(Hx, {
+      reportJsMainStall: () => Jx,
+      resetJsMainStallReport: () => tx
     });
-    var Ts = fs(35538),
-      ws = fs(1949),
-      Ds = fs(35540);
-    let Ks = !1;
+    var rx = Ox(35785),
+      Kx = Ox(2119),
+      hx = Ox(35794);
+    let cx = !1;
 
-    function ls(ss, Qs, fs, ls) {
-      Ks || (Ks = !0, (0, ws.reportClientError)("wasm_load", (0, Ds.d)(ss, Qs, fs, ls, (0, Ds.g)()), "JS-mainStall", !0, Ts.CAPPED_COUNTS_VISIT_CAP))
+    function Jx(xx, Hx, Ox, Jx) {
+      cx || (cx = !0, (0, Kx.reportClientError)("wasm_load", (0, hx.c)(xx, Hx, Ox, Jx, (0, hx.f)()), "JS-mainStall", !0, rx.CAPPED_COUNTS_VISIT_CAP))
     }
 
-    function Fs() {
-      Ks = !1
+    function tx() {
+      cx = !1
     }
   },
-  35540: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => ls,
-      g: () => Ks
+  35794: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => Jx,
+      f: () => cx
     });
-    var Ts = fs(257),
-      ws = fs(125),
-      Ds = fs(35546);
+    var rx = Ox(295),
+      Kx = Ox(136),
+      hx = Ox(35802);
 
-    function Ks() {
-      var ss, Qs, fs;
-      return null !== (ss = (0, Ts.k)(null !== (Qs = null === (fs = (0, ws.l)()) || void 0 === fs ? void 0 : fs.renderer) && void 0 !== Qs ? Qs : null, (0, ws.k)())) && void 0 !== ss ? ss : "unknown"
+    function cx() {
+      var xx, Hx, Ox;
+      return null !== (xx = (0, rx.k)(null !== (Hx = null === (Ox = (0, Kx.m)()) || void 0 === Ox ? void 0 : Ox.renderer) && void 0 !== Hx ? Hx : null, (0, Kx.l)())) && void 0 !== xx ? xx : "unknown"
     }
 
-    function ls(ss, Qs, fs, Ts, ws) {
-      const Ks = null === Qs ? "untimed" : `${Math.round(Qs)} ms`;
-      return `frames stalled, ${fs}, gpu ${(0,Ds.c)(ws)}, blocking ${Ks}, drawn ${Math.round(ss)} ms apart, timers ${Ts.timers}, timer gap ${Math.round(Ts.longestGapMs)} ms`
+    function Jx(xx, Hx, Ox, rx, Kx) {
+      const cx = null === Hx ? "untimed" : `${Math.round(Hx)} ms`;
+      return `frames stalled, ${Ox}, gpu ${(0,hx.d)(Kx)}, blocking ${cx}, drawn ${Math.round(xx)} ms apart, timers ${rx.timers}, timer gap ${Math.round(rx.longestGapMs)} ms`
     }
   },
-  35538: (ss, Qs, fs) => {
-    fs.r(Qs), fs.d(Qs, {
-      CAPPED_COUNTS_VISIT_CAP: () => Ds,
-      reportCappedWasmFailure: () => Fs,
-      reportUncappedWasmFailure: () => ls,
-      reportWasmCrash: () => ws,
-      reportWasmFailure: () => Ks
+  35785: (xx, Hx, Ox) => {
+    Ox.r(Hx), Ox.d(Hx, {
+      CAPPED_COUNTS_VISIT_CAP: () => hx,
+      reportCappedWasmFailure: () => tx,
+      reportUncappedWasmFailure: () => Jx,
+      reportWasmCrash: () => Kx,
+      reportWasmFailure: () => cx
     });
-    var Ts = fs(1949);
+    var rx = Ox(2119);
 
-    function ws(ss) {
-      (0, Ts.reportClientError)("wasm_load", ss.message, ss.code)
+    function Kx(xx) {
+      (0, rx.reportClientError)("wasm_load", xx.message, xx.code)
     }
-    const Ds = Ts.MAX_ERRORS_PER_VISIT - 4;
+    const hx = rx.MAX_ERRORS_PER_VISIT - 4;
 
-    function Ks(ss, Qs, fs, ws) {
-      (0, Ts.reportClientError)(ss, Qs, fs, !1, Ts.MAX_ERRORS_PER_VISIT, {
-        context: ws
+    function cx(xx, Hx, Ox, Kx) {
+      (0, rx.reportClientError)(xx, Hx, Ox, !1, rx.MAX_ERRORS_PER_VISIT, {
+        context: Kx
       })
     }
 
-    function ls(ss, Qs, fs, ws) {
-      (0, Ts.reportClientError)(ss, Qs, fs, !1, 1 / 0, {
-        context: ws
+    function Jx(xx, Hx, Ox, Kx) {
+      (0, rx.reportClientError)(xx, Hx, Ox, !1, 1 / 0, {
+        context: Kx
       })
     }
 
-    function Fs(ss, Qs, fs, ws) {
-      (0, Ts.reportClientError)(ss, Qs, fs, !1, Ds, {
-        context: ws
+    function tx(xx, Hx, Ox, Kx) {
+      (0, rx.reportClientError)(xx, Hx, Ox, !1, hx, {
+        context: Kx
       })
     }
   },
-  35546: (ss, Qs, fs) => {
-    function Ts(ss) {
-      return String(ss).replace(/\d/g, (ss => String.fromCharCode(97 + Number(ss))))
+  35802: (xx, Hx, Ox) => {
+    function rx(xx) {
+      return String(xx).replace(/\d/g, (xx => String.fromCharCode(97 + Number(xx))))
     }
-    fs.d(Qs, {
-      c: () => Ts
+    Ox.d(Hx, {
+      d: () => rx
     })
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

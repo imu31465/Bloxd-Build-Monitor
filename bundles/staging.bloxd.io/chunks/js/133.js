@@ -1,318 +1,319 @@
 export const id = 133;
 export const ids = [133, 134, 155];
 export const modules = {
-  6171: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => Ts.l,
-      e: () => ws,
-      h: () => Ts.r
+  6239: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => rx.j,
+      i: () => Kx,
+      j: () => rx.m
     });
-    var Ts = fs(6175);
-    const ws = [!1, !0].flatMap((ss => ["terrain", "liquid", "model"].map((Qs => ({
-      strict: ss,
-      program: Qs
+    var rx = Ox(6243);
+    const Kx = [!1, !0].flatMap((xx => ["terrain", "liquid", "model"].map((Hx => ({
+      strict: xx,
+      program: Hx
     })))))
   },
-  41284: (ss, Qs, fs) => {
-    fs.r(Qs), fs.d(Qs, {
-      ShaderPackPage: () => Fs,
-      harnessShaderPackMode: () => as,
-      setHarnessUrlShaderPack: () => Hs,
-      shaderPackPage: () => Us
+  41609: (xx, Hx, Ox) => {
+    Ox.r(Hx), Ox.d(Hx, {
+      ShaderPackPage: () => Sx,
+      harnessShaderPackMode: () => Xx,
+      setHarnessUrlShaderPack: () => ix,
+      shaderPackPage: () => ox
     });
-    var Ts = fs(101),
-      ws = fs(34),
-      Ds = (fs(4961), fs(6171), fs(4952)),
-      Ks = fs(7827);
-    fs(7797);
-    const ls = {
+    var rx = Ox(99),
+      Kx = Ox(29),
+      hx = (Ox(5007), Ox(6239), Ox(5005)),
+      cx = Ox(842),
+      Jx = Ox(7981);
+    Ox(7953);
+    const tx = {
       status: "none"
     };
-    class Fs {
+    class Sx {
       constructor() {
         this.stored = null, this.compiling = null, this.pagePack = null, this.resolved = null
       }
       preload() {
         if (null === this.stored) {
-          if ((0, Ds.h)(Ts.featureFlags.settings.canUseShaderPacks)) return this.stored = Promise.resolve(null), vs().then((ss => {
-            ss && ws.k.removeItem(Ds.d)
+          if ((0, hx.d)(rx.featureFlags.settings.canUseShaderPacks)) return this.stored = Promise.resolve(null), Dx().then((xx => {
+            xx && Kx.g.removeItem(cx.c)
           })), this.stored;
           this.prefetchHint() && this.compiler().catch((() => {})), this.stored = this.readStored()
         }
         return this.stored
       }
       prefetchHint() {
-        return (0, Ds.g)(Ts.featureFlags.settings.canUseShaderPacks)
+        return (0, hx.c)(rx.featureFlags.settings.canUseShaderPacks)
       }
       async loadActive() {
-        const ss = await this.load();
-        return "active" === ss.status ? ss.pack : null
+        const xx = await this.load();
+        return "active" === xx.status ? xx.pack : null
       }
       load() {
-        return this.pagePack ??= this.read().catch((ss => (console.error("Failed to load the shader pack", ss), ls))).then((ss => (this.resolved ??= ss, ss))), this.pagePack
+        return this.pagePack ??= this.read().catch((xx => (console.error("Failed to load the shader pack", xx), tx))).then((xx => (this.resolved ??= xx, xx))), this.pagePack
       }
       hasNone() {
-        var ss;
-        return "none" === (null === (ss = this.resolved) || void 0 === ss ? void 0 : ss.status)
+        var xx;
+        return "none" === (null === (xx = this.resolved) || void 0 === xx ? void 0 : xx.status)
       }
-      block(ss) {
+      block(xx) {
         this.resolved = {
           status: "blocked",
-          messageKey: ss,
+          messageKey: xx,
           variants: null
         }, this.pagePack = Promise.resolve(this.resolved)
       }
       compiler() {
-        return this.compiling ??= Promise.all([fs.e(92), fs.e(153), fs.e(159)]).then((() => fs(54591))).then((ss => (ss.prefetchCompiler(), ss))), this.compiling
+        return this.compiling ??= Promise.all([Ox.e(92), Ox.e(153), Ox.e(159)]).then((() => Ox(55112))).then((xx => (xx.prefetchCompiler(), xx))), this.compiling
       }
       async readStored() {
-        const ss = await vs();
-        return ss && this.compiler().then((ss => ss.reconcileHint())).catch((ss => {
-          console.error("Failed to correct the shader pack hint", ss)
-        })), ss
+        const xx = await Dx();
+        return xx && this.compiler().then((xx => xx.reconcileHint())).catch((xx => {
+          console.error("Failed to correct the shader pack hint", xx)
+        })), xx
       }
       async read() {
-        const ss = await this.preload();
-        return ss ? (await this.compiler()).compilePagePack(ss) : ls
+        const xx = await this.preload();
+        return xx ? (await this.compiler()).compilePagePack(xx) : tx
       }
     }
-    async function vs() {
-      if (!(0, Ds.k)(Ts.featureFlags.settings.canUseShaderPacks)) return null;
+    async function Dx() {
+      if (!(0, hx.g)(rx.featureFlags.settings.canUseShaderPacks)) return null;
       try {
-        const ss = await (0, Ks.e)(!0);
-        return ss || ws.k.setItem(Ds.d, !1), ss
-      } catch (ss) {
-        return console.error("Failed to read the stored shader pack", ss), ws.k.removeItem(Ds.d), null
+        const xx = await (0, Jx.e)(!0);
+        return xx || Kx.g.setItem(cx.c, !1), xx
+      } catch (xx) {
+        return console.error("Failed to read the stored shader pack", xx), Kx.g.removeItem(cx.c), null
       }
     }
-    const Us = new Fs;
+    const ox = new Sx;
 
-    function Hs(ss, Qs) {}
+    function ix(xx, Hx) {}
 
-    function as() {
+    function Xx() {
       return null
     }
   },
-  7827: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => ws,
-      e: () => Ds
+  7981: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => Kx,
+      e: () => hx
     });
-    var Ts = fs(34);
-    const ws = "shaderPack";
-    async function Ds() {
-      var ss;
-      let Qs = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-      return null !== (ss = await Ts.g.getItem(ws, Qs)) && void 0 !== ss ? ss : null
+    var rx = Ox(29);
+    const Kx = "shaderPack";
+    async function hx() {
+      var xx;
+      let Hx = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+      return null !== (xx = await rx.e.getItem(Kx, Hx)) && void 0 !== xx ? xx : null
     }
   },
-  7797: (ss, Qs, fs) => {
-    fs.r(Qs), fs.d(Qs, {
-      loadShaderPackTextures: () => Ks,
-      shaderPackTextures: () => ls
+  7953: (xx, Hx, Ox) => {
+    Ox.r(Hx), Ox.d(Hx, {
+      loadShaderPackTextures: () => cx,
+      shaderPackTextures: () => Jx
     });
-    var Ts = fs(6175);
-    let ws = null,
-      Ds = null;
+    var rx = Ox(6243);
+    let Kx = null,
+      hx = null;
 
-    function Ks() {
-      return Ds ??= Promise.all([fs.e(86), fs.e(215)]).then((() => fs(42886))).then((ss => {
+    function cx() {
+      return hx ??= Promise.all([Ox.e(86), Ox.e(215)]).then((() => Ox(43250))).then((xx => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: Qs,
-          textureNameToIndex: fs,
-          textureAnimationData: Ds
-        } = ss;
-        return ws ??= (0, Ts.m)(fs, Ds, Qs), ws
-      })), Ds
+          FORMER_BLOCK_IMAGE_NAMES: Hx,
+          textureNameToIndex: Ox,
+          textureAnimationData: hx
+        } = xx;
+        return Kx ??= (0, rx.k)(Ox, hx, Hx), Kx
+      })), hx
     }
 
-    function ls() {
-      if (null === ws) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return ws
+    function Jx() {
+      if (null === Kx) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return Kx
     }
   },
-  6175: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => ls,
-      i: () => Ks,
-      l: () => Ts,
-      m: () => As,
-      o: () => Hs,
-      r: () => ws,
-      u: () => Ds,
-      v: () => vs,
-      x: () => Us,
-      y: () => as
+  6243: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => Jx,
+      g: () => cx,
+      j: () => rx,
+      k: () => jx,
+      l: () => ox,
+      m: () => Kx,
+      q: () => hx,
+      s: () => Sx,
+      t: () => Dx,
+      u: () => ix
     });
-    const Ts = 5;
+    const rx = 5;
 
-    function ws(ss) {
-      return ss === Ts
+    function Kx(xx) {
+      return xx === rx
     }
 
-    function Ds(ss) {
-      return [...ss.features]
+    function hx(xx) {
+      return [...xx.features]
     }
-    const Ks = 262144,
-      ls = 256,
-      Fs = 256;
+    const cx = 262144,
+      Jx = 256,
+      tx = 256;
 
-    function vs(ss) {
-      if ("object" !== typeof ss || null === ss || Array.isArray(ss)) return "The pack has no files.";
-      const Qs = [];
-      for (const [fs, Ts] of Object.entries(ss)) {
-        if ("string" !== typeof Ts) return `${fs} isn't text.`;
-        Qs.push({
-          path: fs,
-          source: Ts
+    function Sx(xx) {
+      if ("object" !== typeof xx || null === xx || Array.isArray(xx)) return "The pack has no files.";
+      const Hx = [];
+      for (const [Ox, rx] of Object.entries(xx)) {
+        if ("string" !== typeof rx) return `${Ox} isn't text.`;
+        Hx.push({
+          path: Ox,
+          source: rx
         })
       }
-      return Qs.sort(((ss, Qs) => Hs(ss.path, Qs.path))),
-        function(ss) {
-          if (0 === ss.length) return "The pack has no .wgsl files.";
-          if (ss.length > ls) return `The pack has more than ${ls} .wgsl files.`;
-          const Qs = new Set;
+      return Hx.sort(((xx, Hx) => ox(xx.path, Hx.path))),
+        function(xx) {
+          if (0 === xx.length) return "The pack has no .wgsl files.";
+          if (xx.length > Jx) return `The pack has more than ${Jx} .wgsl files.`;
+          const Hx = new Set;
           for (const {
-              path: fs
+              path: Ox
             }
-            of ss) {
-            const ss = Bs(fs);
-            if (null !== ss) return ss;
-            if (Qs.has(fs)) return `The pack has two files at ${fs}.`;
-            Qs.add(fs)
+            of xx) {
+            const xx = Xx(Ox);
+            if (null !== xx) return xx;
+            if (Hx.has(Ox)) return `The pack has two files at ${Ox}.`;
+            Hx.add(Ox)
           }
-          return as(ss) > Ks ? `The pack's .wgsl files are over ${Ks/1024} KB in total.` : null
-        }(Qs) ?? Qs
+          return ix(xx) > cx ? `The pack's .wgsl files are over ${cx/1024} KB in total.` : null
+        }(Hx) ?? Hx
     }
 
-    function Us(ss) {
-      const Qs = {};
-      for (const fs of ss) Qs[fs.path] = fs.source;
-      return Qs
+    function Dx(xx) {
+      const Hx = {};
+      for (const Ox of xx) Hx[Ox.path] = Ox.source;
+      return Hx
     }
 
-    function Hs(ss, Qs) {
-      return ss < Qs ? -1 : ss > Qs ? 1 : 0
+    function ox(xx, Hx) {
+      return xx < Hx ? -1 : xx > Hx ? 1 : 0
     }
 
-    function as(ss) {
-      const Qs = new TextEncoder;
-      let fs = 0;
+    function ix(xx) {
+      const Hx = new TextEncoder;
+      let Ox = 0;
       for (const {
-          source: Ts
+          source: rx
         }
-        of ss) fs += Qs.encode(Ts).byteLength;
-      return fs
+        of xx) Ox += Hx.encode(rx).byteLength;
+      return Ox
     }
 
-    function Bs(ss) {
-      if (!ss.toLowerCase().endsWith(".wgsl")) return `${ss} isn't a .wgsl file.`;
-      if (ss.length > Fs) return `A file path is over ${Fs} characters.`;
-      if (ss.includes("\\") || /[\u0000-\u001f]/.test(ss)) return `${ss} isn't a valid file path.`;
-      return ss.split("/").some((ss => "" === ss || "." === ss || ".." === ss)) ? `${ss} isn't a valid file path.` : null
+    function Xx(xx) {
+      if (!xx.toLowerCase().endsWith(".wgsl")) return `${xx} isn't a .wgsl file.`;
+      if (xx.length > tx) return `A file path is over ${tx} characters.`;
+      if (xx.includes("\\") || /[\u0000-\u001f]/.test(xx)) return `${xx} isn't a valid file path.`;
+      return xx.split("/").some((xx => "" === xx || "." === xx || ".." === xx)) ? `${xx} isn't a valid file path.` : null
     }
-    const Os = /^(.*)\[rot\[([1-4])$/;
+    const Ix = /^(.*)\[rot\[([1-4])$/;
 
-    function As(ss, Qs) {
-      let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const Ts = new Map;
-      Qs.forEach(((ss, Qs) => {
+    function jx(xx, Hx) {
+      let Ox = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const rx = new Map;
+      Hx.forEach(((xx, Hx) => {
         let {
-          numAnimStates: fs,
-          animStartIdx: ws
-        } = ss;
-        for (let Ds = 1; Ds < fs; Ds++) Ts.set(ws + Ds - 1, Qs)
+          numAnimStates: Ox,
+          animStartIdx: Kx
+        } = xx;
+        for (let hx = 1; hx < Ox; hx++) rx.set(Kx + hx - 1, Hx)
       }));
-      const ws = Object.entries(ss),
-        Ds = new Map;
-      for (const [As, Ms] of ws) {
-        const ss = Os.exec(As);
-        "1" === ss?.[2] && Ds.set(ss[1], Ms + 1)
+      const Kx = Object.entries(xx),
+        hx = new Map;
+      for (const [jx, Nx] of Kx) {
+        const xx = Ix.exec(jx);
+        "1" === xx?.[2] && hx.set(xx[1], Nx + 1)
       }
-      const Ks = ss => {
-          const Qs = Os.exec(ss);
-          return Qs && Ds.has(Qs[1]) ? {
-            root: Qs[1],
-            rotation: Number(Qs[2]) - 1
+      const cx = xx => {
+          const Hx = Ix.exec(xx);
+          return Hx && hx.has(Hx[1]) ? {
+            root: Hx[1],
+            rotation: Number(Hx[2]) - 1
           } : null
         },
-        ls = new Set(ws.map((ss => {
-          let [Qs] = ss;
-          return Ks(Qs)?.root ?? Qs
+        Jx = new Set(Kx.map((xx => {
+          let [Hx] = xx;
+          return cx(Hx)?.root ?? Hx
         }))),
-        Fs = (ss, fs) => {
-          const Ts = ss.replace(/_?0$/, "");
-          return (Qs[fs]?.numAnimStates ?? 0) > 1 && !ls.has(Ts) ? Ts : ss
+        tx = (xx, Ox) => {
+          const rx = xx.replace(/_?0$/, "");
+          return (Hx[Ox]?.numAnimStates ?? 0) > 1 && !Jx.has(rx) ? rx : xx
         },
-        vs = new Map;
-      for (const [Os, As] of ws) vs.set(As, Fs(Ks(Os)?.root ?? Os, As));
-      const Us = ws.reduce(((ss, Qs) => {
-          let [, fs] = Qs;
-          return Math.max(ss, fs + 1)
+        Sx = new Map;
+      for (const [Ix, jx] of Kx) Sx.set(jx, tx(cx(Ix)?.root ?? Ix, jx));
+      const Dx = Kx.reduce(((xx, Hx) => {
+          let [, Ox] = Hx;
+          return Math.max(xx, Ox + 1)
         }), 0),
-        Hs = Array.from({
-          length: Us
-        }, ((ss, Qs) => ({
-          id: Qs + 1,
+        ox = Array.from({
+          length: Dx
+        }, ((xx, Hx) => ({
+          id: Hx + 1,
           rotation: 0
         }))),
-        as = new Map,
-        Bs = new Map;
-      for (const [Os, As] of ws) {
-        const ss = Ks(Os),
-          Qs = Ts.get(As);
-        if (void 0 !== Qs) {
-          const fs = vs.get(Qs);
-          Bs.set(Os, {
-            name: Os,
-            texture: fs,
+        ix = new Map,
+        Xx = new Map;
+      for (const [Ix, jx] of Kx) {
+        const xx = cx(Ix),
+          Hx = rx.get(jx);
+        if (void 0 !== Hx) {
+          const Ox = Sx.get(Hx);
+          Xx.set(Ix, {
+            name: Ix,
+            texture: Ox,
             kind: "frame"
-          }), ss && !Bs.has(ss.root) && Bs.set(ss.root, {
-            name: ss.root,
-            texture: fs,
+          }), xx && !Xx.has(xx.root) && Xx.set(xx.root, {
+            name: xx.root,
+            texture: Ox,
             kind: "frame"
           });
           continue
         }
-        const fs = vs.get(As),
-          ws = ss?.root ?? Os;
-        if (fs !== ws && Bs.set(ws, {
-            name: ws,
-            texture: fs,
+        const Ox = Sx.get(jx),
+          Kx = xx?.root ?? Ix;
+        if (Ox !== Kx && Xx.set(Kx, {
+            name: Kx,
+            texture: Ox,
             kind: "frame"
-          }), ss) {
-          const Qs = Ds.get(ss.root);
-          Hs[As] = {
-            id: Qs,
-            rotation: ss.rotation
-          }, as.set(fs, Qs), Bs.set(Os, {
-            name: Os,
-            texture: fs,
+          }), xx) {
+          const Hx = hx.get(xx.root);
+          ox[jx] = {
+            id: Hx,
+            rotation: xx.rotation
+          }, ix.set(Ox, Hx), Xx.set(Ix, {
+            name: Ix,
+            texture: Ox,
             kind: "rotation"
           })
-        } else as.set(fs, As + 1)
+        } else ix.set(Ox, jx + 1)
       }
-      for (const Os of as.keys()) Bs.delete(Os);
-      for (const [Os, As] of fs) {
-        const ss = as.get(As);
-        void 0 === ss || as.has(Os) || (as.set(Os, ss), Bs.delete(Os))
+      for (const Ix of ix.keys()) Xx.delete(Ix);
+      for (const [Ix, jx] of Ox) {
+        const xx = ix.get(jx);
+        void 0 === xx || ix.has(Ix) || (ix.set(Ix, xx), Xx.delete(Ix))
       }
       return {
-        named: [...as].sort(((ss, Qs) => {
-          let [fs] = ss, [Ts] = Qs;
-          return fs < Ts ? -1 : fs > Ts ? 1 : 0
-        })).map((ss => {
-          let [Qs, fs] = ss;
+        named: [...ix].sort(((xx, Hx) => {
+          let [Ox] = xx, [rx] = Hx;
+          return Ox < rx ? -1 : Ox > rx ? 1 : 0
+        })).map((xx => {
+          let [Hx, Ox] = xx;
           return {
-            name: Qs,
-            id: fs
+            name: Hx,
+            id: Ox
           }
         })),
-        aliases: [...Bs.values()],
-        layers: Hs
+        aliases: [...Xx.values()],
+        layers: ox
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

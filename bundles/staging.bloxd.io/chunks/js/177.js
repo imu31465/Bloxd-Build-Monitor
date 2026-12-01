@@ -1,188 +1,188 @@
 export const id = 177;
 export const ids = [177];
 export const modules = {
-  38680: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => Ms,
-      f: () => ys,
-      h: () => as,
-      k: () => Hs
+  39046: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => Nx,
+      d: () => Ax,
+      f: () => ix,
+      h: () => ox
     });
-    var Ts = fs(35709),
-      ws = fs(3551),
-      Ds = fs(3557),
-      Ks = fs(10086),
-      ls = fs(1600),
-      Fs = fs(53),
-      vs = fs(73),
-      Us = fs(1357);
+    var rx = Ox(35970),
+      Kx = Ox(3663),
+      hx = Ox(3667),
+      cx = Ox(10186),
+      Jx = Ox(1770),
+      tx = Ox(64),
+      Sx = Ox(83),
+      Dx = Ox(1484);
 
-    function Hs() {
-      var ss;
-      return (0, ls.i)(ws.f, (0, ws.v)()), (0, Us.jsx)(Us.Fragment, {
-        children: null === (ss = (0, ws.v)()) || void 0 === ss ? void 0 : ss.content
+    function ox() {
+      var xx;
+      return (0, Jx.i)(Kx.c, (0, Kx.x)()), (0, Dx.jsx)(Dx.Fragment, {
+        children: null === (xx = (0, Kx.x)()) || void 0 === xx ? void 0 : xx.content
       })
     }
 
-    function as(ss) {
-      var Qs;
+    function ix(xx) {
+      var Hx;
       let {
-        show: fs
-      } = ss;
-      (0, ls.i)(ws.f, (0, ws.v)());
-      const vs = null === (Qs = (0, ws.v)()) || void 0 === Qs ? void 0 : Qs.menu;
-      return (0, Fs.useEffect)((() => {
-        var ss;
-        fs || (null === vs || void 0 === vs || null === (ss = vs.onClose) || void 0 === ss || ss.call(vs), (0, Ds.o)())
-      }), [fs, vs]), (0, Fs.useEffect)((() => fs ? (0, Ks.g)(Ds.y, Ds.c) : void 0), [fs]), (0, Us.jsx)(Ts.d, {
-        showing: fs,
+        show: Ox
+      } = xx;
+      (0, Jx.i)(Kx.c, (0, Kx.x)());
+      const Sx = null === (Hx = (0, Kx.x)()) || void 0 === Hx ? void 0 : Hx.menu;
+      return (0, tx.useEffect)((() => {
+        var xx;
+        Ox || (null === Sx || void 0 === Sx || null === (xx = Sx.onClose) || void 0 === xx || xx.call(Sx), (0, hx.t)())
+      }), [Ox, Sx]), (0, tx.useEffect)((() => Ox ? (0, cx.f)(hx.y, hx.h) : void 0), [Ox]), (0, Dx.jsx)(rx.d, {
+        showing: Ox,
         globallyUniqueKey: "clientGameMenu",
-        children: null === vs || void 0 === vs ? void 0 : vs.content
+        children: null === Sx || void 0 === Sx ? void 0 : Sx.content
       })
     }
-    const Bs = new Map,
-      Os = new Set;
+    const Xx = new Map,
+      Ix = new Set;
 
-    function As(ss, Qs) {
-      Qs ? Bs.set(ss, Qs) : Bs.delete(ss);
-      for (const fs of Os) fs()
+    function jx(xx, Hx) {
+      Hx ? Xx.set(xx, Hx) : Xx.delete(xx);
+      for (const Ox of Ix) Ox()
     }
 
-    function Ms(ss) {
+    function Nx(xx) {
       let {
-        placement: Qs = "bottom"
-      } = ss;
-      const fs = (0, Fs.useRef)(null);
-      return (0, Fs.useLayoutEffect)((() => {
-        const ss = fs.current;
-        return As(Qs, ss), () => {
-          Bs.get(Qs) === ss && As(Qs, null)
+        placement: Hx = "bottom"
+      } = xx;
+      const Ox = (0, tx.useRef)(null);
+      return (0, tx.useLayoutEffect)((() => {
+        const xx = Ox.current;
+        return jx(Hx, xx), () => {
+          Xx.get(Hx) === xx && jx(Hx, null)
         }
-      }), [Qs]), (0, Us.jsx)("div", {
-        ref: fs,
-        id: `clientGameHud-${Qs}`,
+      }), [Hx]), (0, Dx.jsx)("div", {
+        ref: Ox,
+        id: `clientGameHud-${Hx}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function ys(ss) {
+    function Ax(xx) {
       let {
-        children: Qs,
-        placement: fs = "bottom"
-      } = ss;
-      const [Ts, ws] = (0, Fs.useState)((() => {
-        var ss;
-        return null !== (ss = Bs.get(fs)) && void 0 !== ss ? ss : null
+        children: Hx,
+        placement: Ox = "bottom"
+      } = xx;
+      const [rx, Kx] = (0, tx.useState)((() => {
+        var xx;
+        return null !== (xx = Xx.get(Ox)) && void 0 !== xx ? xx : null
       }));
-      return (0, Fs.useEffect)((() => {
-        const ss = () => {
-          var ss;
-          ws(null !== (ss = Bs.get(fs)) && void 0 !== ss ? ss : null)
+      return (0, tx.useEffect)((() => {
+        const xx = () => {
+          var xx;
+          Kx(null !== (xx = Xx.get(Ox)) && void 0 !== xx ? xx : null)
         };
-        return Os.add(ss), ss(), () => {
-          Os.delete(ss)
+        return Ix.add(xx), xx(), () => {
+          Ix.delete(xx)
         }
-      }), [fs]), Ts ? (0, vs.createPortal)(Qs, Ts) : null
+      }), [Ox]), rx ? (0, Sx.createPortal)(Hx, rx) : null
     }
   },
-  10086: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => Ds,
-      g: () => ws
+  10186: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => hx,
+      f: () => Kx
     });
-    let Ts = null;
-    const ws = function(ss) {
-        const Qs = {
-          cycle: ss,
+    let rx = null;
+    const Kx = function(xx) {
+        const Hx = {
+          cycle: xx,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Ts = Qs, () => {
-          Ts === Qs && (Ts = null)
+        return rx = Hx, () => {
+          rx === Hx && (rx = null)
         }
       },
-      Ds = () => {
-        var ss;
-        return null !== (ss = Ts) && void 0 !== ss && ss.canCycle() ? Ts.cycle : null
+      hx = () => {
+        var xx;
+        return null !== (xx = rx) && void 0 !== xx && xx.canCycle() ? rx.cycle : null
       }
   },
-  40710: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => Ks
+  41019: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => cx
     });
-    var Ts = fs(40706),
-      ws = fs(1357);
-    const Ds = 1.5;
+    var rx = Ox(41012),
+      Kx = Ox(1484);
+    const hx = 1.5;
 
-    function Ks(ss) {
+    function cx(xx) {
       let {
-        zoom: Qs,
-        zoomInLabel: fs,
-        zoomOutLabel: Ks
-      } = ss;
-      return (0, ws.jsxs)("div", {
+        zoom: Hx,
+        zoomInLabel: Ox,
+        zoomOutLabel: cx
+      } = xx;
+      return (0, Kx.jsxs)("div", {
         className: "ClientGameMapZoomControls",
-        children: [(0, ws.jsx)("button", {
+        children: [(0, Kx.jsx)("button", {
           type: "button",
-          "aria-label": fs,
-          disabled: Qs.view.zoom >= Ts.d,
+          "aria-label": Ox,
+          disabled: Hx.view.zoom >= rx.c,
           onClick: () => {
-            Qs.zoomBy(Ds)
+            Hx.zoomBy(hx)
           },
           children: "+"
-        }), (0, ws.jsx)("button", {
+        }), (0, Kx.jsx)("button", {
           type: "button",
-          "aria-label": Ks,
-          disabled: Qs.view.zoom <= 1,
+          "aria-label": cx,
+          disabled: Hx.view.zoom <= 1,
           onClick: () => {
-            Qs.zoomBy(1 / Ds)
+            Hx.zoomBy(1 / hx)
           },
           children: "\u2212"
         })]
       })
     }
   },
-  40562: (ss, Qs, fs) => {
-    function Ts(ss, Qs, fs) {
-      var Ts;
+  40902: (xx, Hx, Ox) => {
+    function rx(xx, Hx, Ox) {
+      var rx;
       const {
-        width: ws,
-        height: Ds
-      } = fs, Ks = null !== (Ts = ss.text) && void 0 !== Ts ? Ts : ss, ls = (Ks.x / 100 - .5) * ws, Fs = (Ks.y / 100 - .5) * Ds, vs = ws / 2 - Qs.x;
-      if (null !== ss.text && Math.abs(ls) <= vs && Fs >= Qs.top - Ds / 2 && Fs <= Ds / 2 - Qs.bottom) return {
-        x: Ks.x,
-        y: Ks.y
+        width: Kx,
+        height: hx
+      } = Ox, cx = null !== (rx = xx.text) && void 0 !== rx ? rx : xx, Jx = (cx.x / 100 - .5) * Kx, tx = (cx.y / 100 - .5) * hx, Sx = Kx / 2 - Hx.x;
+      if (null !== xx.text && Math.abs(Jx) <= Sx && tx >= Hx.top - hx / 2 && tx <= hx / 2 - Hx.bottom) return {
+        x: cx.x,
+        y: cx.y
       };
-      const Us = Math.min(0 === ls ? 1 / 0 : vs / Math.abs(ls), Fs > 0 ? (Ds / 2 - Qs.bottom) / Fs : Fs < 0 ? (Qs.top - Ds / 2) / Fs : 1 / 0);
-      return !Number.isFinite(Us) || Us < 0 ? {
+      const Dx = Math.min(0 === Jx ? 1 / 0 : Sx / Math.abs(Jx), tx > 0 ? (hx / 2 - Hx.bottom) / tx : tx < 0 ? (Hx.top - hx / 2) / tx : 1 / 0);
+      return !Number.isFinite(Dx) || Dx < 0 ? {
         x: 50,
         y: 50
       } : {
-        x: 50 + ls * Us / ws * 100,
-        y: 50 + Fs * Us / Ds * 100
+        x: 50 + Jx * Dx / Kx * 100,
+        y: 50 + tx * Dx / hx * 100
       }
     }
-    fs.d(Qs, {
-      c: () => Ts
+    Ox.d(Hx, {
+      c: () => rx
     })
   },
-  40593: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => Ks
+  40924: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => cx
     });
-    const Ts = 4,
-      ws = 12e3,
-      Ds = 1e3;
-    class Ks {
+    const rx = 4,
+      Kx = 12e3,
+      hx = 1e3;
+    class cx {
       constructor() {
         let {
-          limit: ss = Ts,
-          windowMs: Qs = ws,
-          spacingMs: fs = Ds,
-          now: Ks = Date.now
+          limit: xx = rx,
+          windowMs: Hx = Kx,
+          spacingMs: Ox = hx,
+          now: cx = Date.now
         } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        this.sent = [], this.lastSentAt = -1 / 0, this.timer = null, this.listeners = new Set, this.priority = new Set, this.limit = void 0, this.windowMs = void 0, this.spacingMs = void 0, this.now = void 0, this.limit = ss, this.windowMs = Qs, this.spacingMs = fs, this.now = Ks
+        this.sent = [], this.lastSentAt = -1 / 0, this.timer = null, this.listeners = new Set, this.priority = new Set, this.limit = void 0, this.windowMs = void 0, this.spacingMs = void 0, this.now = void 0, this.limit = xx, this.windowMs = Hx, this.spacingMs = Ox, this.now = cx
       }
       isPacing() {
         return !this.canSendPriority() || this.isPriorityWaiting()
@@ -191,200 +191,200 @@ export const modules = {
         return this.prune(), this.sent.length < this.limit && this.now() - this.lastSentAt >= this.spacingMs
       }
       tryStart() {
-        for (const ss of this.priority) ss.flush();
+        for (const xx of this.priority) xx.flush();
         return !this.isPacing() && (this.start(), !0)
       }
       start() {
         this.prune();
-        const ss = this.now();
-        this.sent.push(ss), this.lastSentAt = ss, this.schedule(), this.notify()
+        const xx = this.now();
+        this.sent.push(xx), this.lastSentAt = xx, this.schedule(), this.notify()
       }
-      addPriority(ss) {
-        return this.priority.add(ss), () => {
-          this.priority.delete(ss)
+      addPriority(xx) {
+        return this.priority.add(xx), () => {
+          this.priority.delete(xx)
         }
       }
-      subscribe(ss) {
-        return this.listeners.add(ss), () => {
-          this.listeners.delete(ss)
+      subscribe(xx) {
+        return this.listeners.add(xx), () => {
+          this.listeners.delete(xx)
         }
       }
       dispose() {
         this.clearTimer(), this.sent = [], this.listeners.clear(), this.priority.clear()
       }
       isPriorityWaiting() {
-        for (const ss of this.priority)
-          if (ss.waiting()) return !0;
+        for (const xx of this.priority)
+          if (xx.waiting()) return !0;
         return !1
       }
       prune() {
-        const ss = this.now() - this.windowMs;
-        for (; this.sent.length > 0 && this.sent[0] <= ss;) this.sent.shift()
+        const xx = this.now() - this.windowMs;
+        for (; this.sent.length > 0 && this.sent[0] <= xx;) this.sent.shift()
       }
       schedule() {
         this.clearTimer();
-        const ss = this.now(),
-          Qs = this.lastSentAt + this.spacingMs,
-          fs = Math.min(Qs > ss ? Qs : 1 / 0, this.sent.length > 0 ? this.sent[0] + this.windowMs : 1 / 0);
-        fs !== 1 / 0 && (this.timer = setTimeout((() => {
+        const xx = this.now(),
+          Hx = this.lastSentAt + this.spacingMs,
+          Ox = Math.min(Hx > xx ? Hx : 1 / 0, this.sent.length > 0 ? this.sent[0] + this.windowMs : 1 / 0);
+        Ox !== 1 / 0 && (this.timer = setTimeout((() => {
           this.timer = null, this.prune(), this.schedule(), this.notify()
-        }), Math.max(0, fs - ss)))
+        }), Math.max(0, Ox - xx)))
       }
       notify() {
-        for (const ss of this.listeners) ss()
+        for (const xx of this.listeners) xx()
       }
       clearTimer() {
         null !== this.timer && (clearTimeout(this.timer), this.timer = null)
       }
     }
   },
-  40706: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => ws,
-      f: () => Ts,
-      i: () => Fs,
-      k: () => Us,
-      o: () => as,
-      s: () => Hs
+  41012: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => Kx,
+      g: () => rx,
+      i: () => tx,
+      j: () => Dx,
+      l: () => ix,
+      n: () => ox
     });
-    const Ts = {
+    const rx = {
         zoom: 1,
         x: 0,
         y: 0
       },
-      ws = 12,
-      Ds = {
+      Kx = 12,
+      hx = {
         x0: 0,
         y0: 0,
         x1: 1,
         y1: 1
       },
-      Ks = .45;
+      cx = .45;
 
-    function ls(ss, Qs, fs) {
-      return Math.min(fs, Math.max(Qs, ss))
+    function Jx(xx, Hx, Ox) {
+      return Math.min(Ox, Math.max(Hx, xx))
     }
 
-    function Fs(ss, Qs, fs) {
-      const Ts = Math.min(1, fs * Qs / ss),
-        ws = Math.min(1, ss / (fs * Qs));
+    function tx(xx, Hx, Ox) {
+      const rx = Math.min(1, Ox * Hx / xx),
+        Kx = Math.min(1, xx / (Ox * Hx));
       return {
-        x0: (1 - Ts) / 2,
-        y0: (1 - ws) / 2,
-        x1: (1 + Ts) / 2,
-        y1: (1 + ws) / 2
+        x0: (1 - rx) / 2,
+        y0: (1 - Kx) / 2,
+        x1: (1 + rx) / 2,
+        y1: (1 + Kx) / 2
       }
     }
 
-    function vs(ss, Qs, fs, Ts) {
-      const ws = Qs * (Ts - fs);
-      if (ws <= 1) return .5 - Qs * (fs + Ts) / 2;
-      const Ds = Ks * Math.min(1, ws - 1);
-      return ls(ss, 1 - Qs * Ts - Ds, Ds - Qs * fs)
+    function Sx(xx, Hx, Ox, rx) {
+      const Kx = Hx * (rx - Ox);
+      if (Kx <= 1) return .5 - Hx * (Ox + rx) / 2;
+      const hx = cx * Math.min(1, Kx - 1);
+      return Jx(xx, 1 - Hx * rx - hx, hx - Hx * Ox)
     }
 
-    function Us(ss, Qs) {
-      const fs = ls(ss.zoom, 1, ws);
+    function Dx(xx, Hx) {
+      const Ox = Jx(xx.zoom, 1, Kx);
       return {
-        zoom: fs,
-        x: vs(ss.x, fs, Qs.x0, Qs.x1),
-        y: vs(ss.y, fs, Qs.y0, Qs.y1)
+        zoom: Ox,
+        x: Sx(xx.x, Ox, Hx.x0, Hx.x1),
+        y: Sx(xx.y, Ox, Hx.y0, Hx.y1)
       }
     }
 
-    function Hs(ss, Qs, fs, Ts) {
-      let Ks = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Ds;
-      const Fs = ls(ss.zoom * Qs, 1, ws),
-        vs = Fs / ss.zoom;
-      return Us({
-        zoom: Fs,
-        x: fs - (fs - ss.x) * vs,
-        y: Ts - (Ts - ss.y) * vs
-      }, Ks)
+    function ox(xx, Hx, Ox, rx) {
+      let cx = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : hx;
+      const tx = Jx(xx.zoom * Hx, 1, Kx),
+        Sx = tx / xx.zoom;
+      return Dx({
+        zoom: tx,
+        x: Ox - (Ox - xx.x) * Sx,
+        y: rx - (rx - xx.y) * Sx
+      }, cx)
     }
 
-    function as(ss, Qs, fs) {
-      let Ts = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Ds;
-      return Us({
-        zoom: ss.zoom,
-        x: ss.x + Qs,
-        y: ss.y + fs
-      }, Ts)
+    function ix(xx, Hx, Ox) {
+      let rx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : hx;
+      return Dx({
+        zoom: xx.zoom,
+        x: xx.x + Hx,
+        y: xx.y + Ox
+      }, rx)
     }
   },
-  40600: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => Ks
+  40928: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => cx
     });
-    var Ts = fs(53),
-      ws = fs(40565),
-      Ds = fs(1357);
+    var rx = Ox(64),
+      Kx = Ox(40904),
+      hx = Ox(1484);
 
-    function Ks(ss) {
+    function cx(xx) {
       let {
-        icon: Qs
-      } = ss;
-      const fs = (0, Ts.useCallback)((ss => {
-        null === ss || void 0 === ss || ss.replaceChildren((0, ws.c)(Qs))
-      }), [Qs]);
-      return (0, Ds.jsx)("span", {
+        icon: Hx
+      } = xx;
+      const Ox = (0, rx.useCallback)((xx => {
+        null === xx || void 0 === xx || xx.replaceChildren((0, Kx.d)(Hx))
+      }), [Hx]);
+      return (0, hx.jsx)("span", {
         className: "SkyblockMapIconSlot",
-        ref: fs
+        ref: Ox
       })
     }
   },
-  40565: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => Cs,
-      d: () => Gs
+  40904: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => Wx,
+      g: () => zx
     });
-    const Ts = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgoAD8h2L8Cqz6T4IxLsVwyZwTb+CYAZ9imCI5Gx+cisEK73/7jYLRFcKtxqcIwzPE+BymgXwAABikVOyJwpyoAAAAAElFTkSuQmCC",
-      ws = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUUlEQVR4nGNgIAP8x4FRwH8w+OqOim+LYyiGSLzQR8G/DipgKgy2Vvqfc+INmEZm4zQRphCniTA3wRXeFseuECQIwlfbmMEYxsfqc2KChyAAANDbei83hMJpAAAAAElFTkSuQmCC",
-      Ds = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIAP8x4FRwH8QePfuFQq+dO44hmKwxOMHN1Hw4b3bMRW6unv/zznxBkwjs3GaCFOI00SYm2AKQWysCkGCILxm6TwwhvGx+pyY4CEIAG45h2BiJfmeAAAAAElFTkSuQmCC";
-    var Ks = fs(40573);
-    const ls = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIAP8J0bs//M750GCKPg5Qgyh8OT2Vf870vxR8MntqzAVysnL/wcBmCIQAIlhVQjCMIUwPobCjAC7/+XZSSgYJIZVoZGWKlwRiI1NISwosGHSAAAPvV+9cOwRMQAAAABJRU5ErkJggg==";
-    var Fs = fs(40579);
-    var vs = fs(40587);
-    var Us = fs(40589);
-    const Hs = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAf0lEQVR4nO3VsQkEIRCG0ek/MbwWbMXk4u1kOBi4bWANhA0U3oM/9zOZCAAAAAAm8lf/Nza+1+NiNym4BKfgEjxOCR6Th7ZPX9rsI2I3Q/AluAnugvOU4Fw8M6vnKnaTgkvwEFyC8/TgtniWZovdpOAS3AR3we2UYAAAAIDYxQ2IeNNWBgNQ/AAAAABJRU5ErkJggg==";
-    fs(53);
-    const as = fs.p + "static/media/quest_search.b4f00072d5f134fdf189ecb8a48edc99.svg";
-    const Bs = fs.p + "static/media/quest_talk.7d2326c7bdb6bc060cc0cde294f4fa89.svg",
-      Os = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAANklEQVR4nGNgIBP8R8NYwX8QuH7nGRwzYFEMVwQzDcSetXgHdsXEKIIrJkYRusn4FVHdRJwAALfWRnO5uwepAAAAAElFTkSuQmCC";
-    var As = fs(19963),
-      Ms = fs(22068),
-      ys = fs(24326),
-      es = fs(25962),
-      ns = fs(27685);
-    const Ns = {
+    const rx = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgoAD8h2L8Cqz6T4IxLsVwyZwTb+CYAZ9imCI5Gx+cisEK73/7jYLRFcKtxqcIwzPE+BymgXwAABikVOyJwpyoAAAAAElFTkSuQmCC",
+      Kx = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUUlEQVR4nGNgIAP8x4FRwH8w+OqOim+LYyiGSLzQR8G/DipgKgy2Vvqfc+INmEZm4zQRphCniTA3wRXeFseuECQIwlfbmMEYxsfqc2KChyAAANDbei83hMJpAAAAAElFTkSuQmCC",
+      hx = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIAP8x4FRwH8QePfuFQq+dO44hmKwxOMHN1Hw4b3bMRW6unv/zznxBkwjs3GaCFOI00SYm2AKQWysCkGCILxm6TwwhvGx+pyY4CEIAG45h2BiJfmeAAAAAElFTkSuQmCC";
+    var cx = Ox(40907);
+    const Jx = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIAP8J0bs//M750GCKPg5Qgyh8OT2Vf870vxR8MntqzAVysnL/wcBmCIQAIlhVQjCMIUwPobCjAC7/+XZSSgYJIZVoZGWKlwRiI1NISwosGHSAAAPvV+9cOwRMQAAAABJRU5ErkJggg==";
+    var tx = Ox(40913);
+    var Sx = Ox(40917);
+    var Dx = Ox(40921);
+    const ox = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAf0lEQVR4nO3VsQkEIRCG0ek/MbwWbMXk4u1kOBi4bWANhA0U3oM/9zOZCAAAAAAm8lf/Nza+1+NiNym4BKfgEjxOCR6Th7ZPX9rsI2I3Q/AluAnugvOU4Fw8M6vnKnaTgkvwEFyC8/TgtniWZovdpOAS3AR3we2UYAAAAIDYxQ2IeNNWBgNQ/AAAAABJRU5ErkJggg==";
+    Ox(64);
+    const ix = Ox.p + "static/media/quest_search.b4f00072d5f134fdf189ecb8a48edc99.svg";
+    const Xx = Ox.p + "static/media/quest_talk.7d2326c7bdb6bc060cc0cde294f4fa89.svg",
+      Ix = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAANklEQVR4nGNgIBP8R8NYwX8QuH7nGRwzYFEMVwQzDcSetXgHdsXEKIIrJkYRusn4FVHdRJwAALfWRnO5uwepAAAAAElFTkSuQmCC";
+    var jx = Ox(20253),
+      Nx = Ox(22319),
+      Ax = Ox(24677),
+      fx = Ox(26257),
+      Tx = Ox(27954);
+    const ax = {
       ashen_fort: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIAP8R6PR2RCBzRu2/kemQbirvQ/GRlUIwyAFIJyUkIFbobyUHhjjVAiSgCmM1p9HWCFI0YKYD/gVgjDMapAibAphQYENkwYAeH1pEdiBhHAAAAAASUVORK5CYII=",
       auction: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgoAD8h2K84P+kApf/vw4qEFT8H6SoJsr8/5quIMKKg62VwIrxmfx/apEbWBKkCOQMbArhimB8YhThBUQpIggAQqYxE90Y9BMAAAAASUVORK5CYII=",
       bank: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgIBP8R8NYwX8w+OoOwbfFcSr+/+ugAhi/X8zz/0gVD1aFCNNui6Ow0RWDBWGmIbPJVwhzFwgjs7G6EwcmDQAAuONyKxIgH/AAAAAASUVORK5CYII=",
-      carrot: As,
+      carrot: jx,
       castle: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgoAD8R8I4wf+pRW7/n2nrgzEDDsX/YQrxmfr/yIHdYAkQDWNP6uvDUAxXAMIgBSCcm5mJqRAkAVIUbK0ExgQV1kSZgzEuhXDPYMGkAQC0sV3YpEV43gAAAABJRU5ErkJggg==",
       cinderfall: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATUlEQVR4nGNgoAD8h2K84P//N/5gjE/x/78dLHCFIDYuxWDJxqys/362tjgVwhXBFOJS/P+yCROKImNNbbAYhkJ000AKQRir9TgwaQAA9pxTDDdv+r4AAAAASUVORK5CYII=",
-      combat_1: Ms,
-      cow: ls,
+      combat_1: Nx,
+      cow: Jx,
       craft: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAPklEQVR4nGNgIAH8JxIz/L+2JA2Mp6VZYGUzwBSCBPFhBphCYq0GKy7w0kARwCGGIgjHhBTiNxHdLTjECAMAZEReU1MzQpcAAAAASUVORK5CYII=",
       dungeons: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQUlEQVR4nGNgIBP8R8NYwf++KbPhOKewHKtiuAJ5KT0wBinEphis6L+1AVwhiA0Sw6oQpgiGKVdIjBvBinFg0gAAOOVdfOFyr7kAAAAASUVORK5CYII=",
       emberwatch: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATElEQVR4nGNgoAD8h2L8Cv6/8f//t4PlPy4N/48c2A2WACm6bMIEZk/q68NQDFYIwyAFIJybmYnbVJCJ+BTBFRIyjSSFcJ8TE0Q4AQDqiVfWwMcDkgAAAABJRU5ErkJggg==",
       enemy: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAU0lEQVR4nGNgIBP8R8NYwf///W3/n3r4wjEDFsUYikB4s4o2hmKwhDY3L1wRiI1ToQgLK1whiI1TIQjnCYqBMUgRNoVgxSAJmCIQjdfnxAQPXgAAraZYPXKBMfkAAAAASUVORK5CYII=",
-      farm: fs(27702),
+      farm: Ox(27975),
       farming_1: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgoAD8h2K84P+nbP//87SU8Cr+D1J0w1H///9LXjgV/4cpQsbYFIMlPjw+hILxKqyJMv8fbK1EuUKwYhyYNAAAbaVgzAUMTa8AAAAASUVORK5CYII=",
-      fishing: Ts,
-      fishing_1: Ts,
+      fishing: rx,
+      fishing_1: rx,
       forest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8R8NYwf+c/TZgbN+jA8YMWBRjKAJhg3JlDMUoikAKQFgxWgi7qcQogiuuiTL/H2ythFcRSQrBiolRhBMAAJ9tQRoOB1rEAAAAAElFTkSuQmCC",
-      guardian_gold: ws,
-      guardian_iron: Ds,
+      guardian_gold: Kx,
+      guardian_iron: hx,
       hub: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWElEQVR4nGNgoAL4T5SirGUf/uNTDJa0r78GxjpRK7Aq/v8p2x8s8eHxIThGVwhWdMNR//88LSWwgv+XvLArhJlwcnMXfhNBgjVR5nCFIDY2hXCPYMGkAQDGNGSEX91FFwAAAABJRU5ErkJggg==",
       island: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgoAD8h2K84L//OlcwxqcYrECvyQKOGXAohkn870pxgLMxFC17FgfGOfut4Ni7Xwe74u60ADDO8rIC03jdCVIEwkT5nBhFOAEAI1k9HXZqyYAAAAAASUVORK5CYII=",
-      melon: ys,
-      mines: es,
-      mining_1: es,
-      npc: Ks,
+      melon: Ax,
+      mines: fx,
+      mining_1: fx,
+      npc: cx,
       npc_beaver_lumberjack: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASUlEQVR4nGNgIAP8h2JcfDD4XxQVCMYwBSB2nJsbhmKwhJKyMlwDiI1TYUVyMFgBCIPYeBX+/3zt/6vbJ6moEBljUwhWjAOTBgAZSmJ9XCb2zAAAAABJRU5ErkJggg==",
       npc_chef: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIBP8R8NYwf+v33/B8f1nH7AqRlEEU3gfi+L/RVGB/y/feQlXAGKDxLAqlJDX//9pfycYg9g4FYIUxLm5gfHJvgz8Cl9vaQFjkEIQxuohHJg0AACncHuimGgHPgAAAABJRU5ErkJggg==",
-      npc_cow: ls,
+      npc_cow: Jx,
       npc_draugr_warper: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAb0lEQVR4nGNgIBIwIrH/41PDCFPU+/IzVlXF4rxgdSwwgUV33oFpXh42MP35yy+sVv///x9is8GxR2D6gpUcRAEjxGYmZF2nvv/BygYBuNUwk0BASoKHIe38M+wKQZLIAMa/iOZGsDuxehtVDWEAAHwCHXf9ctZjAAAAAElFTkSuQmCC",
       npc_dwarf_blue_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwf//51lRMAMWxf/TM0r+/z/AjoLTM0owFENMeSCBirGY+l+r/SpY8OGmBjBGFkNR6DD9FVwRDIPEyFYIVowDkwYAEBZzAwnUgyIAAAAASUVORK5CYII=",
       npc_dwarf_braided_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8R8NYwX9deRUUzIBFMYYiXIr/h5rqYMUYCr9+/wUWjLE2AGNkMRSF6Q6mcEUwDBLDUIiuCNlkDA/hwKQBAPnYUUW1+JaKAAAAAElFTkSuQmCC",
@@ -401,13 +401,13 @@ export const modules = {
       npc_forge_mother: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8x4FRwP+vzy+AJSKd7MEYWQxF4avbJ8EYphDGx1D49fsvTBOhYigKfS0s/l9dPAsFg8SwKpyYkAVXBGLjVPj/POv//x+0Ifg8K1aFYMXEBA9BAACWKnGnkFHGrQAAAABJRU5ErkJggg==",
       npc_goblin_goggles: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR4nGNkQAX/0fiMGAyQIhMPGxRVZ3YcgathwqUIBKBi/2Gq//tMzWDw4HBkwAZ2/NjPsCV7Btzq/1+//2LQ1dFkSMgoBQssmNHNcPnKdQZuTjawgXCFTd0zsJpYV5oBVsgCEzj+7wRWhTAA8wwcPNt2A4zRAUrw4DAMWQ1hAADlHCXxWLGl2AAAAABJRU5ErkJggg==",
       npc_goblin_mad_scientist: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAV0lEQVR4nGNgIBP8R8NYwX/PzoT/qpZGYAxiY1P8//8DCayYAU3x/7OXboEFkRXAxFAUfv3+67+SsvL//+dZwRjEBolhKIQpQMcYCkGOx4axeggHJg0AAFKzbFf/ov6kAAAAAElFTkSuQmCC",
-      npc_gold_guardian: ws,
+      npc_gold_guardian: Kx,
       npc_gold_watermelon_stag: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWElEQVR4nGNgIAP8R6KR2Sjg/5sH4f9hNDKbAZ9ifIoYQIKfV6nAFSKxURVt8jH7f1+R9//ZVH8wBrFBYuiKwZIgiS27w8AYxAaJ4TQVWSEuN4IVo2HSAQCFHFiN1+WGFAAAAABJRU5ErkJggg==",
       npc_head_8_0: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAdElEQVR4nGNgIBIwIrH/41PDCFO06sIzMMNbQ5Jh643ncFVhBlJgdXCFSnJqDBJiMgwvXj1BMe7eo1tghSzIgrPqMlAU+eXUwNlMyBINs7gYZJTkwBjERgYoCud0iGBlYygEgStrdoAxVq/DPIQhi6mGMAAAMzccpadovTMAAAAASUVORK5CYII=",
       npc_human_archer: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAc0lEQVR4nGNkQID/DNgBI5wAKTqwtAOrKofoCrA6FmTBvinLUBQV5UTB2SgKf//5i8N2BoTVX7//YuC2VmfwZOYCC2z/+43h69GbDNycbGB1cIWHXBywmmS35wBYIRNOu9AA3I1ffnzFqxBmNdh6ItQQBgAsaRzpv2C9aQAAAABJRU5ErkJggg==",
       npc_human_desert_guard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAfklEQVR4nGNkQID/DNgBI5wAKfpxdztWVRzKnmB1LDCBdReZGUSEhVAUvXn7Ds6GKwSB23MnoigUDIiFs5lgDH9PB4Zll+7DJUBskBiKQ0FunBoXy/D9xw8UEzk5OBiyFy1GdSPHpTMM+rw8KApvfv6CaTUhALMabD0RaggDACCpH2oXfV//AAAAAElFTkSuQmCC",
       npc_human_sentry: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYUlEQVR4nGNgIBIwIrH/41PDCFOkqamJVdX169fB6liQBXNMTVAUTTl9BkPj/6/ff4Gs/j81LhaMkcVQrO4JC2Xg5OBA0f39xw+GklWrUa2edvYcTh+DABNeWSRAdPAQDQAzViKkGPwLjwAAAABJRU5ErkJggg==",
-      npc_iron_guardian: Ds,
+      npc_iron_guardian: hx,
       npc_jackal_priest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAdklEQVR4nGNgQID/UIyVzwQT1NTUZBAWFoYrALFBYjDFjDCF/zdyMGADjP4/wBQLTODVVXkGh8UwCyDgQOw/BgaGmyhWg8GZcxexsjEUmhjpM3z79g2MQWxkALcaBP79/cvAwc4OZyO8gGYiPoDQghqGuNQQBgAoCCX1U3QMRQAAAABJRU5ErkJggg==",
       npc_minotaur: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAaklEQVR4nGNgIAP8R6KR2Sjg/9fnF8AKMgJ8wBhZDEXhq9snwRimEMbHUPj1+6//DBYBCBMtAiBi6ApBkhMTsv5fXTwLjEHsODc37Ar/n2eFKwSxcSp8sGHO//8ftMEYxMamEKwYByYNAABmXHNFjN9ucgAAAABJRU5ErkJggg==",
       npc_minotaur_elder: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAg0lEQVR4nGNgIBIwIrH/41PDBFP09fkFMKMuJxWMQQAq9h9ZIcPXLz8ZXt0+CTcGxAaJwQBcIbeMIYOYqjlcAsQGiaG78X9ZajxDvJ01iuMWHjrK0DV7IVgd3EQQ2LMX4k50NgiwIHPy8mczMCiqgdlaOrcYyqdFYVgN9x0WgKyGMAAArq0oYNR0jFIAAAAASUVORK5CYII=",
@@ -419,346 +419,346 @@ export const modules = {
       npc_pig_napoleon: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgoAD8h2K84L++ofF/V3dvvIr/gxRtszH9//X7LzCbAYvi///Ps/6Xk5dHwSAxdMX//2+48p9B3RRMw9gvJ+/ArvBrz04UjFNhobY1XBGIjU0hWDEOTBoAAIrnYG/Xae9eAAAAAElFTkSuQmCC",
       npc_pig_worker: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgIAP8R8NYwf/YhDQ4dnb1xKnhP0gSHesbGmMo/v9/w5X/DOqmYBrGfjl5B3aFhdrW/7/27ARjEBunQpAEOsZQGGLn+L8oKvD/1++/wBjEBolh9RAOTBoAAGcEbivle0KRAAAAAElFTkSuQmCC",
       npc_piggy_banker: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXElEQVR4nGNgIBP8R8NYwX9Xd+//2jq6cMyAQ/F/OXn5//8fSPz/f54VzGbAohAsgQ2jK/7/f8OV/wzqpmAaxn45eQd2hV97dqJgnAoLta3hikBsbArBinFg0gAAgophxWZsQvAAAAAASUVORK5CYII=",
-      npc_portal_mage: Fs,
+      npc_portal_mage: tx,
       npc_rabbit_aristocrat: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8h2JcfDD4P3fB+v/3csphkmB2S/tUDMX/+yYuIE7h3AXrwYqRMU4TlZSV4YpAbJwKYe4EYRC7prYLU6GLocX/ODe3/1+//wJjEBskhtXnODBpAAD3lm2BX81XrwAAAABJRU5ErkJggg==",
       npc_smuglyn: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAASklEQVR42mNgIAP8x4FRFWlqamLF6IrBgj1hoSgYq8Kv33/9txBi/z81LhaMQWyQGIbC5VmZcEUwDBLDUIiuCIRB1pOtkOjgIQgAhutlSTAZTWcAAAAASUVORK5CYII=",
       npc_tentacle_boy: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAiElEQVR4nGNkQID/DNgBI5wAKXJw8Wb48vkjhqozJ4+A1bHABKI0arEad+akBdzY/ybmNgw/f/3CqpCdjQ1sKthEM4scHM5DsZ7hf23T3v9fv//6z8srAmaj80FqmGC6JMSkUExB54Ot1ubgYSgoXQkWuHXrKpiG8UFyMAA3HkbjEIMoRqMxxABOskezGUlSqQAAAABJRU5ErkJggg==",
       npc_tentacle_girl: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR4nGNgwA3+QzEYMOGQ/H9viS7Dp4N+MDEGFmRFO8PqGYTFRBjevnrDwMCwjuHN4/twSRZsikD07U1BUKnLKArBQExYAIxh7OvX78DlUNzoMbEWKxtDYb11MFY2htXPPr5nOH7mApiW4hdECxAkX/fbJIGDYqV3MYwND0eiAQAf4TQGGrZ+tQAAAABJRU5ErkJggg==",
-      npc_tentacle_guy: vs,
+      npc_tentacle_guy: Sx,
       npc_tentacle_guy_fisherman: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIBP8R8NYwX9XD7//JuY2cMyARTFcUtfQDIxxKf4fHFaFgRPjWzAVVpXP/K+krAymYWycCrMzeuEKQWycCmE0jI1NIVgxEo3MJg0AAIJsWIj/ilEbAAAAAElFTkSuQmCC",
       npc_wolf_in_suit: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgIAP8h2JcfDD47+0X/N/a1gEmCWY7u3piKAYrRMfOuBQqKSvDFYHYOBV+/f4LbCUIg9g4FYIUgEwCYbxu/P/5GtxEEBubQrBiHJg0AAB07Vx5G7sqWQAAAABJRU5ErkJggg==",
-      npc_wolf_security: Us,
+      npc_wolf_security: Dx,
       player: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQElEQVR4nGNgoAD8h2K84D8M4FP8/9HLz3CFIDYuxUQpBEugK8SmGCy4cttpmASYjVUhkiJ8YhAJbO7GGT64AACb2mXTEt92cwAAAABJRU5ErkJggg==",
       portal: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAU0lEQVR4nGNgIAP8x4FRwP9YmzYwtlOJAWMYG10xWOL7zz9wfPLcDdwKQZL901eAMUixrowDpkKQbphJMFPxKoSZCMI4FYIkQBiZjdXnxAQPQQAAOtFywhRvXJwAAAAASUVORK5CYII=",
       portal_orange: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgIAP8x4FRwP9YmzYwtlOJAWMYG10xWOLzJAs4/tSkglshSPJjldT/D4UCYMW6Mg6YCkG6YSbBTMWrEGQiDONUCJIAYWQ2Vp8TEzwEAQAA6GVEbqZ9DwAAAABJRU5ErkJggg==",
       quest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAMElEQVR4nGNgoAD8h2K84P//Xwf+/35tSFDxf+or/P3a8P/nVSrEuZMoRVQ3EScAAIINMAfVJxmxAAAAAElFTkSuQmCC",
-      quest_search: as,
-      quest_talk: Bs,
+      quest_search: ix,
+      quest_talk: Xx,
       scorched_flats: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUUlEQVR4nGNgIBP8R8NYwf8HT+6jYAYsisES/vIicEUg9t4TuzAUY5gGUoRNIVwxSBJGY1W0wF0LjKuMFcAYxsewGiYJchtMAzaFYMU4MGkAADMzb36mUd86AAAAAElFTkSuQmCC",
       scorp_pit: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgoAD8R8I4wf//l6rA+MUCG5yK/z/T1kc27T8uxeiCWBXCrUQ2cUOCHHYTQRIgU2BuxKYQxUSYApwmIgmi08QDAPP+Ttl2n8EbAAAAAElFTkSuQmCC",
       shooting_gallery: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8x4IxwP9n2vpw/P+SFxijK4ZIIoGaKHP8CkE0WNH///83q2jjVwhj41WIDLAphCsGScIwLl+DFRMKGoIAAPFdcuGHeG5wAAAAAElFTkSuQmCC",
       smelt: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgIBH8J4DB4P+8efPwYgaoYjCnoKAAK56HTSG6lXgV/n5t+P9zhQphhSBFeBUS4xmwYmKChygAADFjjqm4UTd5AAAAAElFTkSuQmCC",
       talk: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAANElEQVR4nGNgIBH8x4Ph4D8+wICkGC6Ai2Yg2cRdx67hxBjuhGnA5xkUk3FJYphKSBFBAACXuoGa4rCq3AAAAABJRU5ErkJggg==",
       tower_of_doom: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAPUlEQVR4nGNgIAP8J0bsf1VBG0gQBduaucHYmAr/X/L6/9/aAKdCBpjiqKAkMMaliPoKwYrQFeJUjAOTBgBhWEzjnMiaVwAAAABJRU5ErkJggg==",
-      unknown: Os,
-      watermelon: ns
+      unknown: Ix,
+      watermelon: Tx
     };
 
-    function cs(ss, Qs) {
-      const fs = document.createElement("img");
-      return fs.className = Qs, fs.src = ss, fs.alt = "", fs.draggable = !1, fs
+    function Px(xx, Hx) {
+      const Ox = document.createElement("img");
+      return Ox.className = Hx, Ox.src = xx, Ox.alt = "", Ox.draggable = !1, Ox
     }
 
-    function Gs(ss) {
-      return Object.hasOwn(Ns, ss) || ss.startsWith("npc_")
+    function zx(xx) {
+      return Object.hasOwn(ax, xx) || xx.startsWith("npc_")
     }
 
-    function Cs(ss) {
-      var Qs;
-      const fs = null !== (Qs = Ns[ss]) && void 0 !== Qs ? Qs : ss.startsWith("npc_") ? Ks : Os;
-      if ("portal" !== ss) return cs(fs, "SkyblockMapIcon");
-      const Ts = document.createElement("span");
-      Ts.className = "SkyblockMapIcon Portal";
-      const ws = document.createElement("span");
-      return ws.className = "SkyblockMapIconTint", ws.style.maskImage = ws.style.webkitMaskImage = `url("${Hs}")`, Ts.append(cs(fs, "SkyblockMapIconLayer"), ws, cs(Hs, "SkyblockMapIconLayer SkyblockMapIconShade")), Ts
+    function Wx(xx) {
+      var Hx;
+      const Ox = null !== (Hx = ax[xx]) && void 0 !== Hx ? Hx : xx.startsWith("npc_") ? cx : Ix;
+      if ("portal" !== xx) return Px(Ox, "SkyblockMapIcon");
+      const rx = document.createElement("span");
+      rx.className = "SkyblockMapIcon Portal";
+      const Kx = document.createElement("span");
+      return Kx.className = "SkyblockMapIconTint", Kx.style.maskImage = Kx.style.webkitMaskImage = `url("${ox}")`, rx.append(Px(Ox, "SkyblockMapIconLayer"), Kx, Px(ox, "SkyblockMapIconLayer SkyblockMapIconShade")), rx
     }
   },
-  40719: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => Ms
+  41023: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => Nx
     });
-    var Ts = fs(1165),
-      ws = fs.n(Ts),
-      Ds = fs(35752),
-      Ks = fs(5582),
-      ls = fs(1602),
-      Fs = fs(2137),
-      vs = fs(3998),
-      Us = fs(1260),
-      Hs = fs(1357);
+    var rx = Ox(1271),
+      Kx = Ox.n(rx),
+      hx = Ox(36014),
+      cx = Ox(5633),
+      Jx = Ox(1778),
+      tx = Ox(2302),
+      Sx = Ox(4091),
+      Dx = Ox(1360),
+      ox = Ox(1484);
 
-    function as(ss) {
+    function ix(xx) {
       let {
-        itemName: Qs,
-        amount: fs,
-        owned: Ts
-      } = ss;
-      return (0, Hs.jsxs)("span", {
-        className: ws()("SmugglerPackPrice", {
-          Short: fs > Ts
+        itemName: Hx,
+        amount: Ox,
+        owned: rx
+      } = xx;
+      return (0, ox.jsxs)("span", {
+        className: Kx()("SmugglerPackPrice", {
+          Short: Ox > rx
         }),
-        children: [(0, Hs.jsx)("span", {
+        children: [(0, ox.jsx)("span", {
           className: "SmugglerPackPriceIcon",
-          children: (0, Hs.jsx)(Fs.e, {
-            itemName: Qs,
+          children: (0, ox.jsx)(tx.b, {
+            itemName: Hx,
             amount: 0
           })
-        }), (0, Hs.jsx)("span", {
-          children: (0, Ds.f)(fs)
+        }), (0, ox.jsx)("span", {
+          children: (0, hx.g)(Ox)
         })]
       })
     }
 
-    function Bs(ss, Qs) {
-      return Qs.justBought ? ss.justBought : Qs.soldOut ? ss.soldOut : ss.buy
+    function Xx(xx, Hx) {
+      return Hx.justBought ? xx.justBought : Hx.soldOut ? xx.soldOut : xx.buy
     }
 
-    function Os(ss, Qs, fs) {
-      const Ts = Math.ceil((fs - Date.now()) / 6e4);
-      return Ts <= 0 ? ss(Qs.rotatesSoon) : Ts < 60 ? ss(Qs.rotatesMinutes, {
-        minutes: String(Ts)
-      }) : ss(Qs.rotatesHours, {
-        hours: String(Math.floor(Ts / 60)),
-        minutes: String(Ts % 60)
+    function Ix(xx, Hx, Ox) {
+      const rx = Math.ceil((Ox - Date.now()) / 6e4);
+      return rx <= 0 ? xx(Hx.rotatesSoon) : rx < 60 ? xx(Hx.rotatesMinutes, {
+        minutes: String(rx)
+      }) : xx(Hx.rotatesHours, {
+        hours: String(Math.floor(rx / 60)),
+        minutes: String(rx % 60)
       })
     }
 
-    function As(ss) {
+    function jx(xx) {
       let {
-        keys: Qs,
-        deal: fs,
-        pending: Ts,
-        boughtCount: Ds,
-        onBuy: Ks
-      } = ss;
+        keys: Hx,
+        deal: Ox,
+        pending: rx,
+        boughtCount: hx,
+        onBuy: cx
+      } = xx;
       const {
-        t: vs
-      } = (0, Us.D)(), Os = function(ss) {
-        return ss.prices.every((ss => {
+        t: Sx
+      } = (0, Dx.D)(), Ix = function(xx) {
+        return xx.prices.every((xx => {
           let {
-            amount: Qs,
-            owned: fs
-          } = ss;
-          return Qs <= fs
+            amount: Hx,
+            owned: Ox
+          } = xx;
+          return Hx <= Ox
         }))
-      }(fs);
-      return (0, Hs.jsxs)("div", {
-        className: ws()("SmugglerPackPocket", {
-          Bought: fs.justBought,
-          Unaffordable: !Os,
-          SoldOut: fs.soldOut && !fs.justBought
+      }(Ox);
+      return (0, ox.jsxs)("div", {
+        className: Kx()("SmugglerPackPocket", {
+          Bought: Ox.justBought,
+          Unaffordable: !Ix,
+          SoldOut: Ox.soldOut && !Ox.justBought
         }),
-        children: [(0, Hs.jsx)("span", {
+        children: [(0, ox.jsx)("span", {
           className: "SmugglerPackBuckle",
           "aria-hidden": "true"
-        }), (0, Hs.jsxs)("div", {
+        }), (0, ox.jsxs)("div", {
           className: "SmugglerPackGoods",
-          children: [(0, Hs.jsx)(Fs.e, {
-            itemName: fs.itemName,
+          children: [(0, ox.jsx)(tx.b, {
+            itemName: Ox.itemName,
             amount: 0,
-            enchantmentTier: fs.enchantmentTier
-          }), fs.amount > 1 && (0, Hs.jsx)("span", {
+            enchantmentTier: Ox.enchantmentTier
+          }), Ox.amount > 1 && (0, ox.jsx)("span", {
             className: "SmugglerPackAmount",
-            children: vs(Qs.amount, {
-              amount: fs.amount
+            children: Sx(Hx.amount, {
+              amount: Ox.amount
             })
           })]
-        }), (0, Hs.jsx)("h3", {
-          children: fs.displayName
-        }), (0, Hs.jsxs)("div", {
+        }), (0, ox.jsx)("h3", {
+          children: Ox.displayName
+        }), (0, ox.jsxs)("div", {
           className: "SmugglerPackDeal",
-          children: [(0, Hs.jsx)("div", {
+          children: [(0, ox.jsx)("div", {
             className: "SmugglerPackPrices",
-            children: fs.prices.map((ss => (0, Hs.jsx)(as, {
-              ...ss
-            }, ss.itemName)))
-          }), (0, Hs.jsx)(ls.h, {
+            children: Ox.prices.map((xx => (0, ox.jsx)(ix, {
+              ...xx
+            }, xx.itemName)))
+          }), (0, ox.jsx)(Jx.g, {
             className: "SmugglerPackBuy",
-            disabled: fs.soldOut || !Os || Ts,
+            disabled: Ox.soldOut || !Ix || rx,
             onClick: () => {
-              Ks(fs.slot)
+              cx(Ox.slot)
             },
-            children: vs(Bs(Qs, fs))
+            children: Sx(Xx(Hx, Ox))
           })]
         })]
-      }, fs.justBought ? Ds : 0)
+      }, Ox.justBought ? hx : 0)
     }
 
-    function Ms(ss) {
+    function Nx(xx) {
       let {
-        keys: Qs,
-        open: fs,
-        onDismiss: Ts,
-        wallet: Ds,
-        deals: Fs,
-        rotatesAtMs: Bs,
-        status: Ms,
-        pending: ys,
-        boughtCount: es,
-        onBuy: ns,
-        panelRef: Ns,
-        onKeyDown: cs
-      } = ss;
+        keys: Hx,
+        open: Ox,
+        onDismiss: rx,
+        wallet: hx,
+        deals: tx,
+        rotatesAtMs: Xx,
+        status: Nx,
+        pending: Ax,
+        boughtCount: fx,
+        onBuy: Tx,
+        panelRef: ax,
+        onKeyDown: Px
+      } = xx;
       const {
-        t: Gs
-      } = (0, Us.D)();
-      return (0, vs.e)(15e3, fs), (0, Hs.jsx)(Ks.d, {
-        show: fs,
-        close: Ts,
+        t: zx
+      } = (0, Dx.D)();
+      return (0, Sx.b)(15e3, Ox), (0, ox.jsx)(cx.e, {
+        show: Ox,
+        close: rx,
         togglePointerLock: !1,
         ignorePressesAsShown: !0,
         className: "SmugglerPackOverlay",
-        children: (0, Hs.jsxs)("section", {
+        children: (0, ox.jsxs)("section", {
           className: "SmugglerPackPanel",
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "smugglerPackTitle",
           tabIndex: -1,
-          ref: Ns,
-          onKeyDown: cs,
-          children: [(0, Hs.jsx)("span", {
+          ref: ax,
+          onKeyDown: Px,
+          children: [(0, ox.jsx)("span", {
             className: "SmugglerPackStrap Left",
             "aria-hidden": "true"
-          }), (0, Hs.jsx)("span", {
+          }), (0, ox.jsx)("span", {
             className: "SmugglerPackStrap Right",
             "aria-hidden": "true"
-          }), (0, Hs.jsxs)("header", {
+          }), (0, ox.jsxs)("header", {
             className: "SmugglerPackFlap",
-            children: [(0, Hs.jsxs)("div", {
-              children: [(0, Hs.jsx)("h2", {
+            children: [(0, ox.jsxs)("div", {
+              children: [(0, ox.jsx)("h2", {
                 id: "smugglerPackTitle",
-                children: Gs(Qs.title)
-              }), (0, Hs.jsx)("p", {
-                children: Gs(Qs.intro)
+                children: zx(Hx.title)
+              }), (0, ox.jsx)("p", {
+                children: zx(Hx.intro)
               })]
-            }), (0, Hs.jsxs)("div", {
+            }), (0, ox.jsxs)("div", {
               className: "SmugglerPackFlapActions",
-              children: [(0, Hs.jsx)("div", {
+              children: [(0, ox.jsx)("div", {
                 className: "SmugglerPackWallet",
-                children: Ds.map((ss => {
+                children: hx.map((xx => {
                   let {
-                    itemName: Qs,
-                    amount: fs
-                  } = ss;
-                  return (0, Hs.jsx)(as, {
-                    itemName: Qs,
-                    amount: fs,
-                    owned: fs
-                  }, Qs)
+                    itemName: Hx,
+                    amount: Ox
+                  } = xx;
+                  return (0, ox.jsx)(ix, {
+                    itemName: Hx,
+                    amount: Ox,
+                    owned: Ox
+                  }, Hx)
                 }))
-              }), (0, Hs.jsx)(ls.l, {
-                onClick: Ts
+              }), (0, ox.jsx)(Jx.j, {
+                onClick: rx
               })]
             })]
-          }), (0, Hs.jsx)("div", {
+          }), (0, ox.jsx)("div", {
             className: "SmugglerPackPockets",
-            children: Fs.map((ss => (0, Hs.jsx)(As, {
-              keys: Qs,
-              deal: ss,
-              pending: ys,
-              boughtCount: es,
-              onBuy: ns
-            }, ss.slot)))
-          }), (0, Hs.jsxs)("footer", {
+            children: tx.map((xx => (0, ox.jsx)(jx, {
+              keys: Hx,
+              deal: xx,
+              pending: Ax,
+              boughtCount: fx,
+              onBuy: Tx
+            }, xx.slot)))
+          }), (0, ox.jsxs)("footer", {
             className: "SmugglerPackBedroll",
-            children: [(0, Hs.jsx)("span", {
+            children: [(0, ox.jsx)("span", {
               className: "SmugglerPackRotates",
-              children: Os(Gs, Qs, Bs)
-            }), null !== Ms && (0, Hs.jsx)("span", {
-              className: ws()("SmugglerPackStatus", Ms.tone),
-              children: Ms.text
+              children: Ix(zx, Hx, Xx)
+            }), null !== Nx && (0, ox.jsx)("span", {
+              className: Kx()("SmugglerPackStatus", Nx.tone),
+              children: Nx.text
             })]
           })]
         })
       })
     }
   },
-  40728: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => ws
+  41030: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => Kx
     });
-    var Ts = fs(38435);
+    var rx = Ox(38772);
 
-    function ws(ss, Qs) {
-      ss.playSound(Qs, (0, Ts.f)("rpgHandleSmallLeather"), 1, 1), ss.playSound(Qs, "chestOpen", .6, 1)
+    function Kx(xx, Hx) {
+      xx.playSound(Hx, (0, rx.f)("rpgHandleSmallLeather"), 1, 1), xx.playSound(Hx, "chestOpen", .6, 1)
     }
   },
-  40702: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => ls
+  41005: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => Jx
     });
-    var Ts = fs(53),
-      ws = fs(40706);
-    const Ds = 4,
-      Ks = .0015;
+    var rx = Ox(64),
+      Kx = Ox(41012);
+    const hx = 4,
+      cx = .0015;
 
-    function ls(ss, Qs, fs, ls) {
-      const [Fs, vs] = (0, Ts.useState)(ws.f);
-      (0, Ts.useEffect)((() => {
-        vs(ws.f)
-      }), [fs]), (0, Ts.useEffect)((() => {
-        const fs = ss.current;
-        if (!Qs || !fs) return;
-        const Ts = () => (0, ws.i)(fs.clientWidth, fs.clientHeight, ls),
-          Fs = ss => {
-            const Qs = fs.getBoundingClientRect();
+    function Jx(xx, Hx, Ox, Jx) {
+      const [tx, Sx] = (0, rx.useState)(Kx.g);
+      (0, rx.useEffect)((() => {
+        Sx(Kx.g)
+      }), [Ox]), (0, rx.useEffect)((() => {
+        const Ox = xx.current;
+        if (!Hx || !Ox) return;
+        const rx = () => (0, Kx.i)(Ox.clientWidth, Ox.clientHeight, Jx),
+          tx = xx => {
+            const Hx = Ox.getBoundingClientRect();
             return {
-              x: (ss.clientX - Qs.left) / Qs.width,
-              y: (ss.clientY - Qs.top) / Qs.height
+              x: (xx.clientX - Hx.left) / Hx.width,
+              y: (xx.clientY - Hx.top) / Hx.height
             }
           },
-          Us = new Map;
-        let Hs = {
+          Dx = new Map;
+        let ox = {
             x: 0,
             y: 0
           },
-          as = !1,
-          Bs = 0;
-        const Os = ss => {
-            ss.preventDefault();
-            const Qs = ss.deltaMode === WheelEvent.DOM_DELTA_LINE ? 16 * ss.deltaY : ss.deltaY,
-              fs = Fs(ss);
-            vs((ss => (0, ws.s)(ss, Math.exp(-Qs * Ks), fs.x, fs.y, Ts())))
+          ix = !1,
+          Xx = 0;
+        const Ix = xx => {
+            xx.preventDefault();
+            const Hx = xx.deltaMode === WheelEvent.DOM_DELTA_LINE ? 16 * xx.deltaY : xx.deltaY,
+              Ox = tx(xx);
+            Sx((xx => (0, Kx.n)(xx, Math.exp(-Hx * cx), Ox.x, Ox.y, rx())))
           },
-          As = ss => {
-            "mouse" === ss.pointerType && 0 !== ss.button || (Us.set(ss.pointerId, Fs(ss)), 1 === Us.size && (Hs = {
-              x: ss.clientX,
-              y: ss.clientY
-            }, as = !1), Bs = 0)
+          jx = xx => {
+            "mouse" === xx.pointerType && 0 !== xx.button || (Dx.set(xx.pointerId, tx(xx)), 1 === Dx.size && (ox = {
+              x: xx.clientX,
+              y: xx.clientY
+            }, ix = !1), Xx = 0)
           },
-          Ms = ss => {
-            const Qs = Us.get(ss.pointerId);
-            if (!Qs) return;
-            const Ks = Fs(ss);
-            if (Us.set(ss.pointerId, Ks), 2 === Us.size) {
-              const [ss, Qs] = [...Us.values()], fs = Math.hypot(ss.x - Qs.x, ss.y - Qs.y);
-              if (Bs > 0) {
-                const Ds = fs / Bs;
-                vs((fs => (0, ws.s)(fs, Ds, (ss.x + Qs.x) / 2, (ss.y + Qs.y) / 2, Ts())))
+          Nx = xx => {
+            const Hx = Dx.get(xx.pointerId);
+            if (!Hx) return;
+            const cx = tx(xx);
+            if (Dx.set(xx.pointerId, cx), 2 === Dx.size) {
+              const [xx, Hx] = [...Dx.values()], Ox = Math.hypot(xx.x - Hx.x, xx.y - Hx.y);
+              if (Xx > 0) {
+                const hx = Ox / Xx;
+                Sx((Ox => (0, Kx.n)(Ox, hx, (xx.x + Hx.x) / 2, (xx.y + Hx.y) / 2, rx())))
               }
-              return Bs = fs, void(as = !0)
-            }!as && Math.hypot(ss.clientX - Hs.x, ss.clientY - Hs.y) < Ds || (as || (as = !0, fs.setPointerCapture(ss.pointerId)), vs((ss => (0, ws.o)(ss, Ks.x - Qs.x, Ks.y - Qs.y, Ts()))))
+              return Xx = Ox, void(ix = !0)
+            }!ix && Math.hypot(xx.clientX - ox.x, xx.clientY - ox.y) < hx || (ix || (ix = !0, Ox.setPointerCapture(xx.pointerId)), Sx((xx => (0, Kx.l)(xx, cx.x - Hx.x, cx.y - Hx.y, rx()))))
           },
-          ys = ss => {
-            Us.delete(ss.pointerId), Bs = 0
+          Ax = xx => {
+            Dx.delete(xx.pointerId), Xx = 0
           },
-          es = ss => {
-            as && (ss.stopPropagation(), ss.preventDefault(), as = !1)
+          fx = xx => {
+            ix && (xx.stopPropagation(), xx.preventDefault(), ix = !1)
           },
-          ns = new ResizeObserver((() => {
-            vs((ss => (0, ws.k)(ss, Ts())))
+          Tx = new ResizeObserver((() => {
+            Sx((xx => (0, Kx.j)(xx, rx())))
           }));
-        return ns.observe(fs), fs.addEventListener("wheel", Os, {
+        return Tx.observe(Ox), Ox.addEventListener("wheel", Ix, {
           passive: !1
-        }), fs.addEventListener("pointerdown", As), fs.addEventListener("pointermove", Ms), fs.addEventListener("pointerup", ys), fs.addEventListener("pointercancel", ys), fs.addEventListener("click", es, !0), () => {
-          ns.disconnect(), fs.removeEventListener("wheel", Os), fs.removeEventListener("pointerdown", As), fs.removeEventListener("pointermove", Ms), fs.removeEventListener("pointerup", ys), fs.removeEventListener("pointercancel", ys), fs.removeEventListener("click", es, !0)
+        }), Ox.addEventListener("pointerdown", jx), Ox.addEventListener("pointermove", Nx), Ox.addEventListener("pointerup", Ax), Ox.addEventListener("pointercancel", Ax), Ox.addEventListener("click", fx, !0), () => {
+          Tx.disconnect(), Ox.removeEventListener("wheel", Ix), Ox.removeEventListener("pointerdown", jx), Ox.removeEventListener("pointermove", Nx), Ox.removeEventListener("pointerup", Ax), Ox.removeEventListener("pointercancel", Ax), Ox.removeEventListener("click", fx, !0)
         }
-      }), [ss, Qs, fs, ls]);
+      }), [xx, Hx, Ox, Jx]);
       return {
-        view: Fs,
-        zoomBy: Qs => {
-          const fs = ss.current;
-          fs && vs((ss => (0, ws.s)(ss, Qs, .5, .5, (0, ws.i)(fs.clientWidth, fs.clientHeight, ls))))
+        view: tx,
+        zoomBy: Hx => {
+          const Ox = xx.current;
+          Ox && Sx((xx => (0, Kx.n)(xx, Hx, .5, .5, (0, Kx.i)(Ox.clientWidth, Ox.clientHeight, Jx))))
         }
       }
     }
   },
-  35752: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => ws,
-      f: () => Ks
+  36014: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => Kx,
+      g: () => cx
     });
-    const Ts = [{
+    const rx = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -940,97 +940,97 @@ export const modules = {
       suffix: "K"
     }];
 
-    function ws(ss) {
-      let Qs, fs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof ss) {
-        if (!Number.isFinite(ss)) return "0";
-        if (Math.abs(ss) < 100) {
-          const Qs = ss < 0 ? "-" : "",
-            fs = Math.abs(ss);
-          return fs >= 10 ? `${Qs}${fs.toFixed(1).replace(/\.0$/,"")}` : `${Qs}${fs.toFixed(2).replace(/\.?0+$/,"")}`
+    function Kx(xx) {
+      let Hx, Ox = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof xx) {
+        if (!Number.isFinite(xx)) return "0";
+        if (Math.abs(xx) < 100) {
+          const Hx = xx < 0 ? "-" : "",
+            Ox = Math.abs(xx);
+          return Ox >= 10 ? `${Hx}${Ox.toFixed(1).replace(/\.0$/,"")}` : `${Hx}${Ox.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        Qs = BigInt(Math.floor(ss))
-      } else Qs = ss;
-      const ws = Qs < 0n ? -Qs : Qs,
-        Ds = Qs < 0n ? "-" : "",
-        Ks = ws.toString();
-      if (Ks.length <= fs) return `${Ds}${Ks}`;
-      const ls = 3 * Math.floor((Ks.length - 1) / 3);
-      if (ls < 3) return `${Ds}${Ks}`;
-      if (ls > 3 * Ts.length) {
-        const ss = Ks[0],
-          Qs = Ks.slice(1, 3).replace(/0+$/, "");
-        return `${Ds}${Qs?`${ss}.${Qs}`:ss}e${Ks.length-1}`
+        Hx = BigInt(Math.floor(xx))
+      } else Hx = xx;
+      const Kx = Hx < 0n ? -Hx : Hx,
+        hx = Hx < 0n ? "-" : "",
+        cx = Kx.toString();
+      if (cx.length <= Ox) return `${hx}${cx}`;
+      const Jx = 3 * Math.floor((cx.length - 1) / 3);
+      if (Jx < 3) return `${hx}${cx}`;
+      if (Jx > 3 * rx.length) {
+        const xx = cx[0],
+          Hx = cx.slice(1, 3).replace(/0+$/, "");
+        return `${hx}${Hx?`${xx}.${Hx}`:xx}e${cx.length-1}`
       }
       const {
-        threshold: Fs,
-        suffix: vs
-      } = Ts[Ts.length - ls / 3], Us = ws / Fs, Hs = Number(1000n * (ws % Fs) / Fs), as = Number(Us) + Hs / 1e3;
-      let Bs;
-      return Bs = as >= 100 ? Math.floor(as).toString() : as >= 10 ? as.toFixed(1).replace(/\.0$/, "") : as.toFixed(2).replace(/\.?0+$/, ""), `${Ds}${Bs}${vs}`
+        threshold: tx,
+        suffix: Sx
+      } = rx[rx.length - Jx / 3], Dx = Kx / tx, ox = Number(1000n * (Kx % tx) / tx), ix = Number(Dx) + ox / 1e3;
+      let Xx;
+      return Xx = ix >= 100 ? Math.floor(ix).toString() : ix >= 10 ? ix.toFixed(1).replace(/\.0$/, "") : ix.toFixed(2).replace(/\.?0+$/, ""), `${hx}${Xx}${Sx}`
     }
-    const Ds = Ts.map((ss => {
+    const hx = rx.map((xx => {
       let {
-        threshold: Qs,
-        suffix: fs
-      } = ss;
+        threshold: Hx,
+        suffix: Ox
+      } = xx;
       return {
-        threshold: Number(Qs),
-        suffix: fs
+        threshold: Number(Hx),
+        suffix: Ox
       }
-    })).filter((ss => {
+    })).filter((xx => {
       let {
-        threshold: Qs
-      } = ss;
-      return Number.isFinite(Qs)
+        threshold: Hx
+      } = xx;
+      return Number.isFinite(Hx)
     }));
 
-    function Ks(ss) {
-      const Qs = Math.abs(ss),
-        fs = ss < 0 ? "-" : "";
+    function cx(xx) {
+      const Hx = Math.abs(xx),
+        Ox = xx < 0 ? "-" : "";
       for (const {
-          threshold: Ts,
-          suffix: ws
+          threshold: rx,
+          suffix: Kx
         }
-        of Ds)
-        if (Qs >= Ts) {
-          const ss = Qs / Ts;
-          if (ss >= 1e3) return `${fs}${Qs.toExponential(2).replace("e+","e")}`;
-          let Ds;
-          return Ds = ss >= 100 ? Math.floor(ss).toString() : ss >= 10 ? ss.toFixed(1).replace(/\.0$/, "") : ss.toFixed(2).replace(/\.?0+$/, ""), `${fs}${Ds}${ws}`
-        } return `${fs}${Qs}`
+        of hx)
+        if (Hx >= rx) {
+          const xx = Hx / rx;
+          if (xx >= 1e3) return `${Ox}${Hx.toExponential(2).replace("e+","e")}`;
+          let hx;
+          return hx = xx >= 100 ? Math.floor(xx).toString() : xx >= 10 ? xx.toFixed(1).replace(/\.0$/, "") : xx.toFixed(2).replace(/\.?0+$/, ""), `${Ox}${hx}${Kx}`
+        } return `${Ox}${Hx}`
     }
   },
-  19963: ss => {
-    ss.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAFT2lUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4KPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS41LjAiPgogPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4KICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIgogICAgeG1sbnM6ZXhpZj0iaHR0cDovL25zLmFkb2JlLmNvbS9leGlmLzEuMC8iCiAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyIKICAgIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIKICAgIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIKICAgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIgogICAgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIKICAgZXhpZjpQaXhlbFhEaW1lbnNpb249IjEwIgogICBleGlmOlBpeGVsWURpbWVuc2lvbj0iMTAiCiAgIGV4aWY6Q29sb3JTcGFjZT0iMSIKICAgdGlmZjpJbWFnZVdpZHRoPSIxMCIKICAgdGlmZjpJbWFnZUxlbmd0aD0iMTAiCiAgIHRpZmY6UmVzb2x1dGlvblVuaXQ9IjIiCiAgIHRpZmY6WFJlc29sdXRpb249IjcyLzEiCiAgIHRpZmY6WVJlc29sdXRpb249IjcyLzEiCiAgIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiCiAgIHBob3Rvc2hvcDpJQ0NQcm9maWxlPSJzUkdCIElFQzYxOTY2LTIuMSIKICAgeG1wOk1vZGlmeURhdGU9IjIwMjUtMDktMTFUMDY6MDg6MTMtMDQ6MDAiCiAgIHhtcDpNZXRhZGF0YURhdGU9IjIwMjUtMDktMTFUMDY6MDg6MTMtMDQ6MDAiPgogICA8ZGM6dGl0bGU+CiAgICA8cmRmOkFsdD4KICAgICA8cmRmOmxpIHhtbDpsYW5nPSJ4LWRlZmF1bHQiPlBsYW5rczwvcmRmOmxpPgogICAgPC9yZGY6QWx0PgogICA8L2RjOnRpdGxlPgogICA8eG1wTU06SGlzdG9yeT4KICAgIDxyZGY6U2VxPgogICAgIDxyZGY6bGkKICAgICAgc3RFdnQ6YWN0aW9uPSJwcm9kdWNlZCIKICAgICAgc3RFdnQ6c29mdHdhcmVBZ2VudD0iQWZmaW5pdHkgRGVzaWduZXIgMS4xMC42IgogICAgICBzdEV2dDp3aGVuPSIyMDI1LTA5LTExVDA2OjA4OjEzLTA0OjAwIi8+CiAgICA8L3JkZjpTZXE+CiAgIDwveG1wTU06SGlzdG9yeT4KICA8L3JkZjpEZXNjcmlwdGlvbj4KIDwvcmRmOlJERj4KPC94OnhtcG1ldGE+Cjw/eHBhY2tldCBlbmQ9InIiPz5RDOytAAABgWlDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kbtLA0EQhz9PxTcRtLAQDKJWKlEhaGOR4AvUIp7gq0kul0RI4nEXkWAr2AoKoo2vQv8CbQVrQVAUQay1VbTRcM7lAhExs8zOt7/dGXZnQVGTWsqq8EEqnTFDYwHv3PyCt+qVGuqoRaEtrFnG1MyoSkn7vKfMibc9Tq3S5/61uqhuaVBWLTysGWZGeFx4ci1jOLwj3KwlwlHhM+FuUy4ofOfoEZdfHI67/O2wqYaCoDQKe+O/OPKLtYSZEpaX05FKrmqF+zgvqdfTszMS28VbsQgxRgAvE4wQxE8fQzL76aGfXllRIt+Xz59mRXI1mQ2ymCwTJ0GGblFXpbouMSa6LiNJ1un/375asYF+t3p9ACqfbfu9E6q2Ibdl219Htp07hvInuEwX81cOYfBD9K2i1nEAng04vypqkV242ISWRyNshvNSubgSi8HbKTTMQ9MN1C66PSvsc/IA6rp81TXs7UOXnPcs/QAlUWfIbV2y+QAAAAlwSFlzAAALEwAACxMBAJqcGAAAAG9JREFUGJVjYKAQ/IdiOGDEpqh6jiYDAwMDQ2vKdbgaJnzG5nSqwEzHUPj/1WJThpZPDxg+vv2N212vFpv+/9/H+f9yFi/MjXB3wtz4/38fJwMDAwPDlTssDLrTPmO4nwXGuHIHwsSmCMVELGLkAQBi0iUZsdoC/wAAAABJRU5ErkJggg=="
+  20253: xx => {
+    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAFT2lUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4KPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS41LjAiPgogPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4KICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIgogICAgeG1sbnM6ZXhpZj0iaHR0cDovL25zLmFkb2JlLmNvbS9leGlmLzEuMC8iCiAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyIKICAgIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIKICAgIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIKICAgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIgogICAgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIKICAgZXhpZjpQaXhlbFhEaW1lbnNpb249IjEwIgogICBleGlmOlBpeGVsWURpbWVuc2lvbj0iMTAiCiAgIGV4aWY6Q29sb3JTcGFjZT0iMSIKICAgdGlmZjpJbWFnZVdpZHRoPSIxMCIKICAgdGlmZjpJbWFnZUxlbmd0aD0iMTAiCiAgIHRpZmY6UmVzb2x1dGlvblVuaXQ9IjIiCiAgIHRpZmY6WFJlc29sdXRpb249IjcyLzEiCiAgIHRpZmY6WVJlc29sdXRpb249IjcyLzEiCiAgIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiCiAgIHBob3Rvc2hvcDpJQ0NQcm9maWxlPSJzUkdCIElFQzYxOTY2LTIuMSIKICAgeG1wOk1vZGlmeURhdGU9IjIwMjUtMDktMTFUMDY6MDg6MTMtMDQ6MDAiCiAgIHhtcDpNZXRhZGF0YURhdGU9IjIwMjUtMDktMTFUMDY6MDg6MTMtMDQ6MDAiPgogICA8ZGM6dGl0bGU+CiAgICA8cmRmOkFsdD4KICAgICA8cmRmOmxpIHhtbDpsYW5nPSJ4LWRlZmF1bHQiPlBsYW5rczwvcmRmOmxpPgogICAgPC9yZGY6QWx0PgogICA8L2RjOnRpdGxlPgogICA8eG1wTU06SGlzdG9yeT4KICAgIDxyZGY6U2VxPgogICAgIDxyZGY6bGkKICAgICAgc3RFdnQ6YWN0aW9uPSJwcm9kdWNlZCIKICAgICAgc3RFdnQ6c29mdHdhcmVBZ2VudD0iQWZmaW5pdHkgRGVzaWduZXIgMS4xMC42IgogICAgICBzdEV2dDp3aGVuPSIyMDI1LTA5LTExVDA2OjA4OjEzLTA0OjAwIi8+CiAgICA8L3JkZjpTZXE+CiAgIDwveG1wTU06SGlzdG9yeT4KICA8L3JkZjpEZXNjcmlwdGlvbj4KIDwvcmRmOlJERj4KPC94OnhtcG1ldGE+Cjw/eHBhY2tldCBlbmQ9InIiPz5RDOytAAABgWlDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kbtLA0EQhz9PxTcRtLAQDKJWKlEhaGOR4AvUIp7gq0kul0RI4nEXkWAr2AoKoo2vQv8CbQVrQVAUQay1VbTRcM7lAhExs8zOt7/dGXZnQVGTWsqq8EEqnTFDYwHv3PyCt+qVGuqoRaEtrFnG1MyoSkn7vKfMibc9Tq3S5/61uqhuaVBWLTysGWZGeFx4ci1jOLwj3KwlwlHhM+FuUy4ofOfoEZdfHI67/O2wqYaCoDQKe+O/OPKLtYSZEpaX05FKrmqF+zgvqdfTszMS28VbsQgxRgAvE4wQxE8fQzL76aGfXllRIt+Xz59mRXI1mQ2ymCwTJ0GGblFXpbouMSa6LiNJ1un/375asYF+t3p9ACqfbfu9E6q2Ibdl219Htp07hvInuEwX81cOYfBD9K2i1nEAng04vypqkV242ISWRyNshvNSubgSi8HbKTTMQ9MN1C66PSvsc/IA6rp81TXs7UOXnPcs/QAlUWfIbV2y+QAAAAlwSFlzAAALEwAACxMBAJqcGAAAAG9JREFUGJVjYKAQ/IdiOGDEpqh6jiYDAwMDQ2vKdbgaJnzG5nSqwEzHUPj/1WJThpZPDxg+vv2N212vFpv+/9/H+f9yFi/MjXB3wtz4/38fJwMDAwPDlTssDLrTPmO4nwXGuHIHwsSmCMVELGLkAQBi0iUZsdoC/wAAAABJRU5ErkJggg=="
   },
-  22068: ss => {
-    ss.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAABgWlDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kc8rRFEUxz9miMYIsbCweGlYDflREymLmRgKizHKYPPmmTejZsbrvZFkq2wVJTZ+LfgL2CprpYiUbFkTG/ScZ6Zmkjm3c8/nfu89p3vPBVc0rWWsym7IZHNmJBxUZmKzSvUzNbTSyCAeVbOMiamRKGXt444KJ950OrXKn/vXahcSlgYVNcJDmmHmhEeFx1dyhsPbws1aSl0QPhX2m3JB4VtHj+f5xeFknr8cNqORELgahJVkCcdLWEuZGWF5Ob5Melkr3Md5iTeRnZ6S2CbeikWEMEEUxhgmRIAeBmQO0EkvXbKiTH73b/4kS5KryWywiskiSVLk8Iu6LNUTEnXREzLSrDr9/9tXS+/rzVf3BqHqybbf2qF6C743bfvz0La/j8D9CBfZYv7SAfS/i75Z1Hz7UL8OZ5dFLb4D5xvQ8mCopvorucVdug6vJ1AXg6Zr8Mzle1bY5/geomvyVVewuwcdcr5+/gejEmgBy3n7uAAAAGRJREFUGJWVkDEOgCAMRZ+Eu5iQeBtu6MpRnNkYuUZhULQwKP7lN+n7bVOY1HJ5+eJsq8q+AiA5ARCDALAdpxsdk5yIQYhBcL5rPWCDmka4j73oBscJzptug9UpDWsIfrxn9kQqJZUnE6phAjUAAAAASUVORK5CYII="
+  22319: xx => {
+    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAABgWlDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kc8rRFEUxz9miMYIsbCweGlYDflREymLmRgKizHKYPPmmTejZsbrvZFkq2wVJTZ+LfgL2CprpYiUbFkTG/ScZ6Zmkjm3c8/nfu89p3vPBVc0rWWsym7IZHNmJBxUZmKzSvUzNbTSyCAeVbOMiamRKGXt444KJ950OrXKn/vXahcSlgYVNcJDmmHmhEeFx1dyhsPbws1aSl0QPhX2m3JB4VtHj+f5xeFknr8cNqORELgahJVkCcdLWEuZGWF5Ob5Melkr3Md5iTeRnZ6S2CbeikWEMEEUxhgmRIAeBmQO0EkvXbKiTH73b/4kS5KryWywiskiSVLk8Iu6LNUTEnXREzLSrDr9/9tXS+/rzVf3BqHqybbf2qF6C743bfvz0La/j8D9CBfZYv7SAfS/i75Z1Hz7UL8OZ5dFLb4D5xvQ8mCopvorucVdug6vJ1AXg6Zr8Mzle1bY5/geomvyVVewuwcdcr5+/gejEmgBy3n7uAAAAGRJREFUGJWVkDEOgCAMRZ+Eu5iQeBtu6MpRnNkYuUZhULQwKP7lN+n7bVOY1HJ5+eJsq8q+AiA5ARCDALAdpxsdk5yIQYhBcL5rPWCDmka4j73oBscJzptug9UpDWsIfrxn9kQqJZUnE6phAjUAAAAASUVORK5CYII="
   },
-  24326: ss => {
-    ss.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGtJREFUGJVjYKAC+A/FDAwMDAxMuBR9fr6D4esduAasCv9/fr6D4cX7yyiC6Ar/f36+g4GBgYFBQlAXp0K4InTTGBgYGBjRrYOZxPTVg4FbBUUNROHXO6iYgYHhv3eYEHafImMXfz6siggCADC+M1RlDaxOAAAAAElFTkSuQmCC"
+  24677: xx => {
+    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGtJREFUGJVjYKAC+A/FDAwMDAxMuBR9fr6D4esduAasCv9/fr6D4cX7yyiC6Ar/f36+g4GBgYFBQlAXp0K4InTTGBgYGBjRrYOZxPTVg4FbBUUNROHXO6iYgYHhv3eYEHafImMXfz6siggCADC+M1RlDaxOAAAAAElFTkSuQmCC"
   },
-  25962: ss => {
-    ss.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAE9JREFUGJVjYCASMKLx/+OSR1b4/z9PMqqqL3OxGcbwHxl3MXj9/8+T/B+LLQgNNVHm/6E24FT4f2qRG9xUXAqRFTHgUoiuCNnNWD1COQAAFWcvZJ927BwAAAAASUVORK5CYII="
+  26257: xx => {
+    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAE9JREFUGJVjYCASMKLx/+OSR1b4/z9PMqqqL3OxGcbwHxl3MXj9/8+T/B+LLQgNNVHm/6E24FT4f2qRG9xUXAqRFTHgUoiuCNnNWD1COQAAFWcvZJ927BwAAAAASUVORK5CYII="
   },
-  27685: ss => {
-    ss.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAH1JREFUGJVjYKAC+A/FDAwMDAxMuBSdyDdkWLzBGKYBq8L/J+wNGR4se4IiiK7w/wl7QwYGBgYGBS0ZnArhih5cQzUNWeH/E/mGcAUKWjIMtwuZGGIDzjIwMDAwwgkGBob/UIfDQWzAWQbvMCHGraveYXoCGbv482HxJxEAAJssJtLET2YfAAAAAElFTkSuQmCC"
+  27954: xx => {
+    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAH1JREFUGJVjYKAC+A/FDAwMDAxMuBSdyDdkWLzBGKYBq8L/J+wNGR4se4IiiK7w/wl7QwYGBgYGBS0ZnArhih5cQzUNWeH/E/mGcAUKWjIMtwuZGGIDzjIwMDAwwgkGBob/UIfDQWzAWQbvMCHGraveYXoCGbv482HxJxEAAJssJtLET2YfAAAAAElFTkSuQmCC"
   },
-  27702: ss => {
-    ss.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAItJREFUGJVjYKAA/Ifh3nJb/Arv7E79X+Mp+p+BgeH/1EYX7Ir299n8v7M79f/+PhuYyQwMDAwMTOgqZXU1GR5fvs4gq6vJcGd3KswpDCzoCmGKHl++zrB3901UybBACwYGBob/NZ6icLfBMFSOgRHJbQwMDAwMjkVHGMICLRiRDVq1/gTCE+gmkA0A4Aw5D/wQUU0AAAAASUVORK5CYII="
+  27975: xx => {
+    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAItJREFUGJVjYKAA/Ifh3nJb/Arv7E79X+Mp+p+BgeH/1EYX7Ir299n8v7M79f/+PhuYyQwMDAwMTOgqZXU1GR5fvs4gq6vJcGd3KswpDCzoCmGKHl++zrB3901UybBACwYGBob/NZ6icLfBMFSOgRHJbQwMDAwMjkVHGMICLRiRDVq1/gTCE+gmkA0A4Aw5D/wQUU0AAAAASUVORK5CYII="
   },
-  40573: ss => {
-    ss.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIAP8x4FRwP9sF+X/XVEGKDjbRRlDMVjww44uFHyyKw5TIUjC2n4BXBGIjVMh0SaSpHBBkC0Y41IIVkxM8BAEAGLKe3rsiWx2AAAAAElFTkSuQmCC"
+  40907: xx => {
+    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIAP8x4FRwP9sF+X/XVEGKDjbRRlDMVjww44uFHyyKw5TIUjC2n4BXBGIjVMh0SaSpHBBkC0Y41IIVkxM8BAEAGLKe3rsiWx2AAAAAElFTkSuQmCC"
   },
-  40579: ss => {
-    ss.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
+  40913: xx => {
+    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
   },
-  40587: ss => {
-    ss.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
+  40917: xx => {
+    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
   },
-  40589: ss => {
-    ss.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAT0lEQVR4nGNgIAP8h2JcfDD4X2lg/D9RRhQmCWbnq6piKAYrRMf52BSCTHAU54QrArGRbEA18ev3X3CFIDZOq2GmwkzDqxAdY/U5DkwaAACgalVtqFSm5wAAAABJRU5ErkJggg=="
+  40921: xx => {
+    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAT0lEQVR4nGNgIAP8h2JcfDD4X2lg/D9RRhQmCWbnq6piKAYrRMf52BSCTHAU54QrArGRbEA18ev3X3CFIDZOq2GmwkzDqxAdY/U5DkwaAACgalVtqFSm5wAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

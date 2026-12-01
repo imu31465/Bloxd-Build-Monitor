@@ -1,30 +1,30 @@
 export const id = 68;
 export const ids = [68];
 export const modules = {
-  55459: (ss, Qs, fs) => {
-    fs.r(Qs), fs.d(Qs, {
-      startPageTexturePackFeed: () => Ks
+  56027: (xx, Hx, Ox) => {
+    Ox.r(Hx), Ox.d(Hx, {
+      startPageTexturePackFeed: () => cx
     });
-    var Ts = fs(1272),
-      ws = fs(34),
-      Ds = fs(55441);
+    var rx = Ox(1373),
+      Kx = Ox(29),
+      hx = Ox(56018);
 
-    function Ks(ss, Qs) {
-      const fs = new Ds.c({
-        store: ws.g,
-        warn: ss,
-        oneShot: Qs,
-        fetchLatest: async ss => {
-          const Qs = await fetch(`${Ts.clientSideServerUrls.texturePackUrl}/${ss}.json`, {
+    function cx(xx, Hx) {
+      const Ox = new hx.b({
+        store: Kx.e,
+        warn: xx,
+        oneShot: Hx,
+        fetchLatest: async xx => {
+          const Hx = await fetch(`${rx.clientSideServerUrls.texturePackUrl}/${xx}.json`, {
             cache: "reload"
           });
-          if (!Qs.ok) throw new Error(`fetching texture pack ${ss} answered HTTP ${Qs.status}`);
-          return await Qs.json()
+          if (!Hx.ok) throw new Error(`fetching texture pack ${xx} answered HTTP ${Hx.status}`);
+          return await Hx.json()
         }
       });
-      return (0, Ds.f)(fs), fs
+      return (0, hx.c)(Ox), Ox
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

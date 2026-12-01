@@ -1,49 +1,49 @@
 export const id = 223;
 export const ids = [223];
 export const modules = {
-  35590: (ss, Qs, fs) => {
-    fs.r(Qs), fs.d(Qs, {
-      ALL_DEV_TOOLS: () => Ks,
-      coreDevTools: () => vs,
-      devTools: () => Fs
+  35840: (xx, Hx, Ox) => {
+    Ox.r(Hx), Ox.d(Hx, {
+      ALL_DEV_TOOLS: () => cx,
+      coreDevTools: () => Sx,
+      devTools: () => tx
     });
-    var Ts = fs(676),
-      ws = fs(1380),
-      Ds = fs(35594);
-    const Ks = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
-    async function ls() {
+    var rx = Ox(769),
+      Kx = Ox(1510),
+      hx = Ox(35843);
+    const cx = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
+    async function Jx() {
       const {
-        noaDevTools: ss
-      } = await fs.e(277).then((() => fs(43281)));
-      return ss
+        noaDevTools: xx
+      } = await Ox.e(277).then((() => Ox(43648)));
+      return xx
     }
-    const Fs = new class {
+    const tx = new class {
         constructor() {
-          this.loadHost = ls, this.tools = Ks
+          this.loadHost = Jx, this.tools = cx
         }
-        setHost(ss) {
-          this.tools = null === ss ? Ks : ss.tools, this.loadHost = null === ss ? ls : async () => ss
+        setHost(xx) {
+          this.tools = null === xx ? cx : xx.tools, this.loadHost = null === xx ? Jx : async () => xx
         }
-        supports(ss) {
-          return this.tools.has(ss)
+        supports(xx) {
+          return this.tools.has(xx)
         }
-        async downloadScene(ss, Qs) {
-          const fs = await this.loadHost();
-          await fs.downloadScene(ss, Qs)
+        async downloadScene(xx, Hx) {
+          const Ox = await this.loadHost();
+          await Ox.downloadScene(xx, Hx)
         }
-        async setAmbientLightIntensity(ss) {
-          const Qs = await this.loadHost();
-          await Qs.setAmbientLightIntensity(ss)
+        async setAmbientLightIntensity(xx) {
+          const Hx = await this.loadHost();
+          await Hx.setAmbientLightIntensity(xx)
         }
-        async capturePhoto(ss, Qs, fs) {
-          return (await this.loadHost()).capturePhoto(ss, Qs, fs)
+        async capturePhoto(xx, Hx, Ox) {
+          return (await this.loadHost()).capturePhoto(xx, Hx, Ox)
         }
         async snapshotNextFrame() {
           return (await this.loadHost()).snapshotNextFrame()
         }
       },
-      vs = {
-        tools: Ds.d,
+      Sx = {
+        tools: hx.c,
         downloadScene: async () => {
           throw new Error("This client can't download the scene")
         },
@@ -57,10 +57,10 @@ export const modules = {
           throw new Error("No game is drawing yet")
         }
       };
-    Ts.G && Fs.setHost(vs), (0, ws.P)((() => {
-      Fs.setHost(vs)
+    rx.G && tx.setHost(Sx), (0, Kx.M)((() => {
+      tx.setHost(Sx)
     }))
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

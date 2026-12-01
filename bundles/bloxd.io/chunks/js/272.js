@@ -1,39 +1,39 @@
 export const id = 272;
 export const ids = [272];
 export const modules = {
-  39168: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => Hs,
-      e: () => as,
-      h: () => As,
-      l: () => Bs
+  39555: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => ox,
+      g: () => ix,
+      h: () => jx,
+      j: () => Xx
     });
-    var Ts = fs(39060),
-      ws = fs(39054),
-      Ds = fs(39085),
-      Ks = fs(39095);
+    var rx = Ox(39444),
+      Kx = Ox(39437),
+      hx = Ox(39472),
+      cx = Ox(39478);
 
-    function ls(ss) {
-      return Math.pow(ss, ws.h)
+    function Jx(xx) {
+      return Math.pow(xx, Kx.h)
     }
 
-    function Fs(ss) {
-      return ss <= .04045 ? .0773993808 * ss : Math.pow(.947867299 * (ss + .055), 2.4)
+    function tx(xx) {
+      return xx <= .04045 ? .0773993808 * xx : Math.pow(.947867299 * (xx + .055), 2.4)
     }
 
-    function vs(ss) {
-      return Math.pow(ss, ws.g)
+    function Sx(xx) {
+      return Math.pow(xx, Kx.g)
     }
 
-    function Us(ss) {
-      return ss <= .0031308 ? 12.92 * ss : 1.055 * Math.pow(ss, .41666) - .055
+    function Dx(xx) {
+      return xx <= .0031308 ? 12.92 * xx : 1.055 * Math.pow(xx, .41666) - .055
     }
-    class Hs {
+    class ox {
       constructor() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        this.r = ss, this.g = Qs, this.b = fs
+        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          Ox = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        this.r = xx, this.g = Hx, this.b = Ox
       }
       toString() {
         return "{R: " + this.r + " G:" + this.g + " B:" + this.b + "}"
@@ -42,416 +42,416 @@ export const modules = {
         return "Color3"
       }
       getHashCode() {
-        let ss = 255 * this.r | 0;
-        return ss = 397 * ss ^ 255 * this.g, ss = 397 * ss ^ 255 * this.b, ss
+        let xx = 255 * this.r | 0;
+        return xx = 397 * xx ^ 255 * this.g, xx = 397 * xx ^ 255 * this.b, xx
       }
-      toArray(ss) {
-        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return ss[Qs] = this.r, ss[Qs + 1] = this.g, ss[Qs + 2] = this.b, this
+      toArray(xx) {
+        let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return xx[Hx] = this.r, xx[Hx + 1] = this.g, xx[Hx + 2] = this.b, this
       }
-      sH(ss) {
-        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return Hs.FromArrayToRef(ss, Qs, this), this
+      zo(xx) {
+        let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return ox.FromArrayToRef(xx, Hx, this), this
       }
       toColor4() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
-        return new as(this.r, this.g, this.b, ss)
+        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
+        return new ix(this.r, this.g, this.b, xx)
       }
-      aDs() {
+      Jhx() {
         return [this.r, this.g, this.b]
       }
       toLuminance() {
         return .3 * this.r + .59 * this.g + .11 * this.b
       }
-      multiply(ss) {
-        return new Hs(this.r * ss.r, this.g * ss.g, this.b * ss.b)
+      multiply(xx) {
+        return new ox(this.r * xx.r, this.g * xx.g, this.b * xx.b)
       }
-      multiplyToRef(ss, Qs) {
-        return Qs.r = this.r * ss.r, Qs.g = this.g * ss.g, Qs.b = this.b * ss.b, Qs
+      multiplyToRef(xx, Hx) {
+        return Hx.r = this.r * xx.r, Hx.g = this.g * xx.g, Hx.b = this.b * xx.b, Hx
       }
-      multiplyInPlace(ss) {
-        return this.r *= ss.r, this.g *= ss.g, this.b *= ss.b, this
+      multiplyInPlace(xx) {
+        return this.r *= xx.r, this.g *= xx.g, this.b *= xx.b, this
       }
-      multiplyByFloats(ss, Qs, fs) {
-        return new Hs(this.r * ss, this.g * Qs, this.b * fs)
+      multiplyByFloats(xx, Hx, Ox) {
+        return new ox(this.r * xx, this.g * Hx, this.b * Ox)
       }
-      divide(ss) {
+      divide(xx) {
         throw new ReferenceError("Can not divide a color")
       }
-      divideToRef(ss, Qs) {
+      divideToRef(xx, Hx) {
         throw new ReferenceError("Can not divide a color")
       }
-      divideInPlace(ss) {
+      divideInPlace(xx) {
         throw new ReferenceError("Can not divide a color")
       }
-      minimizeInPlace(ss) {
-        return this.minimizeInPlaceFromFloats(ss.r, ss.g, ss.b)
+      minimizeInPlace(xx) {
+        return this.minimizeInPlaceFromFloats(xx.r, xx.g, xx.b)
       }
-      maximizeInPlace(ss) {
-        return this.maximizeInPlaceFromFloats(ss.r, ss.g, ss.b)
+      maximizeInPlace(xx) {
+        return this.maximizeInPlaceFromFloats(xx.r, xx.g, xx.b)
       }
-      minimizeInPlaceFromFloats(ss, Qs, fs) {
-        return this.r = Math.min(ss, this.r), this.g = Math.min(Qs, this.g), this.b = Math.min(fs, this.b), this
+      minimizeInPlaceFromFloats(xx, Hx, Ox) {
+        return this.r = Math.min(xx, this.r), this.g = Math.min(Hx, this.g), this.b = Math.min(Ox, this.b), this
       }
-      maximizeInPlaceFromFloats(ss, Qs, fs) {
-        return this.r = Math.max(ss, this.r), this.g = Math.max(Qs, this.g), this.b = Math.max(fs, this.b), this
+      maximizeInPlaceFromFloats(xx, Hx, Ox) {
+        return this.r = Math.max(xx, this.r), this.g = Math.max(Hx, this.g), this.b = Math.max(Ox, this.b), this
       }
-      floorToRef(ss) {
+      floorToRef(xx) {
         throw new ReferenceError("Can not floor a color")
       }
       floor() {
         throw new ReferenceError("Can not floor a color")
       }
-      fractToRef(ss) {
+      fractToRef(xx) {
         throw new ReferenceError("Can not fract a color")
       }
       fract() {
         throw new ReferenceError("Can not fract a color")
       }
-      equals(ss) {
-        return ss && this.r === ss.r && this.g === ss.g && this.b === ss.b
+      equals(xx) {
+        return xx && this.r === xx.r && this.g === xx.g && this.b === xx.b
       }
-      equalsFloats(ss, Qs, fs) {
-        return this.Dvs(ss, Qs, fs)
+      equalsFloats(xx, Hx, Ox) {
+        return this.Ctx(xx, Hx, Ox)
       }
-      Dvs(ss, Qs, fs) {
-        return this.r === ss && this.g === Qs && this.b === fs
+      Ctx(xx, Hx, Ox) {
+        return this.r === xx && this.g === Hx && this.b === Ox
       }
-      equalsWithEpsilon(ss) {
-        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ws.e;
-        return (0, Ds.WithinEpsilon)(this.r, ss.r, Qs) && (0, Ds.WithinEpsilon)(this.g, ss.g, Qs) && (0, Ds.WithinEpsilon)(this.b, ss.b, Qs)
+      equalsWithEpsilon(xx) {
+        let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Kx.c;
+        return (0, hx.WithinEpsilon)(this.r, xx.r, Hx) && (0, hx.WithinEpsilon)(this.g, xx.g, Hx) && (0, hx.WithinEpsilon)(this.b, xx.b, Hx)
       }
-      GA() {
+      wi() {
         throw new ReferenceError("Can not negate a color")
       }
       negateInPlace() {
         throw new ReferenceError("Can not negate a color")
       }
-      negateToRef(ss) {
+      negateToRef(xx) {
         throw new ReferenceError("Can not negate a color")
       }
-      scale(ss) {
-        return new Hs(this.r * ss, this.g * ss, this.b * ss)
+      scale(xx) {
+        return new ox(this.r * xx, this.g * xx, this.b * xx)
       }
-      scaleInPlace(ss) {
-        return this.r *= ss, this.g *= ss, this.b *= ss, this
+      scaleInPlace(xx) {
+        return this.r *= xx, this.g *= xx, this.b *= xx, this
       }
-      scaleToRef(ss, Qs) {
-        return Qs.r = this.r * ss, Qs.g = this.g * ss, Qs.b = this.b * ss, Qs
+      scaleToRef(xx, Hx) {
+        return Hx.r = this.r * xx, Hx.g = this.g * xx, Hx.b = this.b * xx, Hx
       }
-      scaleAndAddToRef(ss, Qs) {
-        return Qs.r += this.r * ss, Qs.g += this.g * ss, Qs.b += this.b * ss, Qs
+      scaleAndAddToRef(xx, Hx) {
+        return Hx.r += this.r * xx, Hx.g += this.g * xx, Hx.b += this.b * xx, Hx
       }
       clampToRef() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          fs = arguments.length > 2 ? arguments[2] : void 0;
-        return fs.r = (0, Ds.Clamp)(this.r, ss, Qs), fs.g = (0, Ds.Clamp)(this.g, ss, Qs), fs.b = (0, Ds.Clamp)(this.b, ss, Qs), fs
+        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          Ox = arguments.length > 2 ? arguments[2] : void 0;
+        return Ox.r = (0, hx.Clamp)(this.r, xx, Hx), Ox.g = (0, hx.Clamp)(this.g, xx, Hx), Ox.b = (0, hx.Clamp)(this.b, xx, Hx), Ox
       }
-      add(ss) {
-        return new Hs(this.r + ss.r, this.g + ss.g, this.b + ss.b)
+      add(xx) {
+        return new ox(this.r + xx.r, this.g + xx.g, this.b + xx.b)
       }
-      addInPlace(ss) {
-        return this.r += ss.r, this.g += ss.g, this.b += ss.b, this
+      addInPlace(xx) {
+        return this.r += xx.r, this.g += xx.g, this.b += xx.b, this
       }
-      addInPlaceFromFloats(ss, Qs, fs) {
-        return this.r += ss, this.g += Qs, this.b += fs, this
+      addInPlaceFromFloats(xx, Hx, Ox) {
+        return this.r += xx, this.g += Hx, this.b += Ox, this
       }
-      addToRef(ss, Qs) {
-        return Qs.r = this.r + ss.r, Qs.g = this.g + ss.g, Qs.b = this.b + ss.b, Qs
+      addToRef(xx, Hx) {
+        return Hx.r = this.r + xx.r, Hx.g = this.g + xx.g, Hx.b = this.b + xx.b, Hx
       }
-      subtract(ss) {
-        return new Hs(this.r - ss.r, this.g - ss.g, this.b - ss.b)
+      subtract(xx) {
+        return new ox(this.r - xx.r, this.g - xx.g, this.b - xx.b)
       }
-      subtractToRef(ss, Qs) {
-        return Qs.r = this.r - ss.r, Qs.g = this.g - ss.g, Qs.b = this.b - ss.b, Qs
+      subtractToRef(xx, Hx) {
+        return Hx.r = this.r - xx.r, Hx.g = this.g - xx.g, Hx.b = this.b - xx.b, Hx
       }
-      MFs(ss) {
-        return this.r -= ss.r, this.g -= ss.g, this.b -= ss.b, this
+      htx(xx) {
+        return this.r -= xx.r, this.g -= xx.g, this.b -= xx.b, this
       }
-      subtractFromFloats(ss, Qs, fs) {
-        return new Hs(this.r - ss, this.g - Qs, this.b - fs)
+      subtractFromFloats(xx, Hx, Ox) {
+        return new ox(this.r - xx, this.g - Hx, this.b - Ox)
       }
-      subtractFromFloatsToRef(ss, Qs, fs, Ts) {
-        return Ts.r = this.r - ss, Ts.g = this.g - Qs, Ts.b = this.b - fs, Ts
+      subtractFromFloatsToRef(xx, Hx, Ox, rx) {
+        return rx.r = this.r - xx, rx.g = this.g - Hx, rx.b = this.b - Ox, rx
       }
       clone() {
-        return new Hs(this.r, this.g, this.b)
+        return new ox(this.r, this.g, this.b)
       }
-      RJ(ss) {
-        return this.r = ss.r, this.g = ss.g, this.b = ss.b, this
+      xR(xx) {
+        return this.r = xx.r, this.g = xx.g, this.b = xx.b, this
       }
-      WQs(ss, Qs, fs) {
-        return this.r = ss, this.g = Qs, this.b = fs, this
+      BHx(xx, Hx, Ox) {
+        return this.r = xx, this.g = Hx, this.b = Ox, this
       }
-      set(ss, Qs, fs) {
-        return this.WQs(ss, Qs, fs)
+      set(xx, Hx, Ox) {
+        return this.BHx(xx, Hx, Ox)
       }
-      yQs(ss) {
-        return this.r = this.g = this.b = ss, this
+      NHx(xx) {
+        return this.r = this.g = this.b = xx, this
       }
       toHexString() {
-        const ss = Math.round(255 * this.r),
-          Qs = Math.round(255 * this.g),
-          fs = Math.round(255 * this.b);
-        return "#" + (0, Ds.ToHex)(ss) + (0, Ds.ToHex)(Qs) + (0, Ds.ToHex)(fs)
+        const xx = Math.round(255 * this.r),
+          Hx = Math.round(255 * this.g),
+          Ox = Math.round(255 * this.b);
+        return "#" + (0, hx.ToHex)(xx) + (0, hx.ToHex)(Hx) + (0, hx.ToHex)(Ox)
       }
-      fromHexString(ss) {
-        return "#" !== ss.substring(0, 1) || 7 !== ss.length || (this.r = parseInt(ss.substring(1, 3), 16) / 255, this.g = parseInt(ss.substring(3, 5), 16) / 255, this.b = parseInt(ss.substring(5, 7), 16) / 255), this
+      fromHexString(xx) {
+        return "#" !== xx.substring(0, 1) || 7 !== xx.length || (this.r = parseInt(xx.substring(1, 3), 16) / 255, this.g = parseInt(xx.substring(3, 5), 16) / 255, this.b = parseInt(xx.substring(5, 7), 16) / 255), this
       }
       toHSV() {
-        return this.toHSVToRef(new Hs)
+        return this.toHSVToRef(new ox)
       }
-      toHSVToRef(ss) {
-        const Qs = this.r,
-          fs = this.g,
-          Ts = this.b,
-          ws = Math.max(Qs, fs, Ts),
-          Ds = Math.min(Qs, fs, Ts);
-        let Ks = 0,
-          ls = 0;
-        const Fs = ws,
-          vs = ws - Ds;
-        return 0 !== ws && (ls = vs / ws), ws != Ds && (ws == Qs ? (Ks = (fs - Ts) / vs, fs < Ts && (Ks += 6)) : ws == fs ? Ks = (Ts - Qs) / vs + 2 : ws == Ts && (Ks = (Qs - fs) / vs + 4), Ks *= 60), ss.r = Ks, ss.g = ls, ss.b = Fs, ss
+      toHSVToRef(xx) {
+        const Hx = this.r,
+          Ox = this.g,
+          rx = this.b,
+          Kx = Math.max(Hx, Ox, rx),
+          hx = Math.min(Hx, Ox, rx);
+        let cx = 0,
+          Jx = 0;
+        const tx = Kx,
+          Sx = Kx - hx;
+        return 0 !== Kx && (Jx = Sx / Kx), Kx != hx && (Kx == Hx ? (cx = (Ox - rx) / Sx, Ox < rx && (cx += 6)) : Kx == Ox ? cx = (rx - Hx) / Sx + 2 : Kx == rx && (cx = (Hx - Ox) / Sx + 4), cx *= 60), xx.r = cx, xx.g = Jx, xx.b = tx, xx
       }
       toLinearSpace() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const Qs = new Hs;
-        return this.toLinearSpaceToRef(Qs, ss), Qs
+        let xx = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const Hx = new ox;
+        return this.toLinearSpaceToRef(Hx, xx), Hx
       }
-      toLinearSpaceToRef(ss) {
-        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (ss.r = Fs(this.r), ss.g = Fs(this.g), ss.b = Fs(this.b)) : (ss.r = ls(this.r), ss.g = ls(this.g), ss.b = ls(this.b)), this
+      toLinearSpaceToRef(xx) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (xx.r = tx(this.r), xx.g = tx(this.g), xx.b = tx(this.b)) : (xx.r = Jx(this.r), xx.g = Jx(this.g), xx.b = Jx(this.b)), this
       }
       toGammaSpace() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const Qs = new Hs;
-        return this.toGammaSpaceToRef(Qs, ss), Qs
+        let xx = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const Hx = new ox;
+        return this.toGammaSpaceToRef(Hx, xx), Hx
       }
-      toGammaSpaceToRef(ss) {
-        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (ss.r = Us(this.r), ss.g = Us(this.g), ss.b = Us(this.b)) : (ss.r = vs(this.r), ss.g = vs(this.g), ss.b = vs(this.b)), this
+      toGammaSpaceToRef(xx) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (xx.r = Dx(this.r), xx.g = Dx(this.g), xx.b = Dx(this.b)) : (xx.r = Sx(this.r), xx.g = Sx(this.g), xx.b = Sx(this.b)), this
       }
-      static HSVtoRGBToRef(ss, Qs, fs, Ts) {
-        const ws = fs * Qs,
-          Ds = ss / 60,
-          Ks = ws * (1 - Math.abs(Ds % 2 - 1));
-        let ls = 0,
-          Fs = 0,
-          vs = 0;
-        Ds >= 0 && Ds <= 1 ? (ls = ws, Fs = Ks) : Ds >= 1 && Ds <= 2 ? (ls = Ks, Fs = ws) : Ds >= 2 && Ds <= 3 ? (Fs = ws, vs = Ks) : Ds >= 3 && Ds <= 4 ? (Fs = Ks, vs = ws) : Ds >= 4 && Ds <= 5 ? (ls = Ks, vs = ws) : Ds >= 5 && Ds <= 6 && (ls = ws, vs = Ks);
-        const Us = fs - ws;
-        return Ts.r = ls + Us, Ts.g = Fs + Us, Ts.b = vs + Us, Ts
+      static HSVtoRGBToRef(xx, Hx, Ox, rx) {
+        const Kx = Ox * Hx,
+          hx = xx / 60,
+          cx = Kx * (1 - Math.abs(hx % 2 - 1));
+        let Jx = 0,
+          tx = 0,
+          Sx = 0;
+        hx >= 0 && hx <= 1 ? (Jx = Kx, tx = cx) : hx >= 1 && hx <= 2 ? (Jx = cx, tx = Kx) : hx >= 2 && hx <= 3 ? (tx = Kx, Sx = cx) : hx >= 3 && hx <= 4 ? (tx = cx, Sx = Kx) : hx >= 4 && hx <= 5 ? (Jx = cx, Sx = Kx) : hx >= 5 && hx <= 6 && (Jx = Kx, Sx = cx);
+        const Dx = Ox - Kx;
+        return rx.r = Jx + Dx, rx.g = tx + Dx, rx.b = Sx + Dx, rx
       }
-      static FromHSV(ss, Qs, fs) {
-        const Ts = new Hs(0, 0, 0);
-        return Hs.HSVtoRGBToRef(ss, Qs, fs, Ts), Ts
+      static FromHSV(xx, Hx, Ox) {
+        const rx = new ox(0, 0, 0);
+        return ox.HSVtoRGBToRef(xx, Hx, Ox, rx), rx
       }
-      static FromHexString(ss) {
-        return new Hs(0, 0, 0).fromHexString(ss)
+      static FromHexString(xx) {
+        return new ox(0, 0, 0).fromHexString(xx)
       }
-      static FromArray(ss) {
-        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new Hs(ss[Qs], ss[Qs + 1], ss[Qs + 2])
+      static FromArray(xx) {
+        let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new ox(xx[Hx], xx[Hx + 1], xx[Hx + 2])
       }
-      static FromArrayToRef(ss) {
-        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          fs = arguments.length > 2 ? arguments[2] : void 0;
-        fs.r = ss[Qs], fs.g = ss[Qs + 1], fs.b = ss[Qs + 2]
+      static FromArrayToRef(xx) {
+        let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          Ox = arguments.length > 2 ? arguments[2] : void 0;
+        Ox.r = xx[Hx], Ox.g = xx[Hx + 1], Ox.b = xx[Hx + 2]
       }
-      static FromInts(ss, Qs, fs) {
-        return new Hs(ss / 255, Qs / 255, fs / 255)
+      static FromInts(xx, Hx, Ox) {
+        return new ox(xx / 255, Hx / 255, Ox / 255)
       }
-      static Lerp(ss, Qs, fs) {
-        const Ts = new Hs(0, 0, 0);
-        return Hs.LerpToRef(ss, Qs, fs, Ts), Ts
+      static Lerp(xx, Hx, Ox) {
+        const rx = new ox(0, 0, 0);
+        return ox.LerpToRef(xx, Hx, Ox, rx), rx
       }
-      static LerpToRef(ss, Qs, fs, Ts) {
-        Ts.r = ss.r + (Qs.r - ss.r) * fs, Ts.g = ss.g + (Qs.g - ss.g) * fs, Ts.b = ss.b + (Qs.b - ss.b) * fs
+      static LerpToRef(xx, Hx, Ox, rx) {
+        rx.r = xx.r + (Hx.r - xx.r) * Ox, rx.g = xx.g + (Hx.g - xx.g) * Ox, rx.b = xx.b + (Hx.b - xx.b) * Ox
       }
-      static Hermite(ss, Qs, fs, Ts, ws) {
-        const Ds = ws * ws,
-          Ks = ws * Ds,
-          ls = 2 * Ks - 3 * Ds + 1,
-          Fs = -2 * Ks + 3 * Ds,
-          vs = Ks - 2 * Ds + ws,
-          Us = Ks - Ds,
-          as = ss.r * ls + fs.r * Fs + Qs.r * vs + Ts.r * Us,
-          Bs = ss.g * ls + fs.g * Fs + Qs.g * vs + Ts.g * Us,
-          Os = ss.b * ls + fs.b * Fs + Qs.b * vs + Ts.b * Us;
-        return new Hs(as, Bs, Os)
+      static Hermite(xx, Hx, Ox, rx, Kx) {
+        const hx = Kx * Kx,
+          cx = Kx * hx,
+          Jx = 2 * cx - 3 * hx + 1,
+          tx = -2 * cx + 3 * hx,
+          Sx = cx - 2 * hx + Kx,
+          Dx = cx - hx,
+          ix = xx.r * Jx + Ox.r * tx + Hx.r * Sx + rx.r * Dx,
+          Xx = xx.g * Jx + Ox.g * tx + Hx.g * Sx + rx.g * Dx,
+          Ix = xx.b * Jx + Ox.b * tx + Hx.b * Sx + rx.b * Dx;
+        return new ox(ix, Xx, Ix)
       }
-      static Hermite1stDerivative(ss, Qs, fs, Ts, ws) {
-        const Ds = Hs.Black();
-        return this.Hermite1stDerivativeToRef(ss, Qs, fs, Ts, ws, Ds), Ds
+      static Hermite1stDerivative(xx, Hx, Ox, rx, Kx) {
+        const hx = ox.Black();
+        return this.Hermite1stDerivativeToRef(xx, Hx, Ox, rx, Kx, hx), hx
       }
-      static Hermite1stDerivativeToRef(ss, Qs, fs, Ts, ws, Ds) {
-        const Ks = ws * ws;
-        Ds.r = 6 * (Ks - ws) * ss.r + (3 * Ks - 4 * ws + 1) * Qs.r + 6 * (-Ks + ws) * fs.r + (3 * Ks - 2 * ws) * Ts.r, Ds.g = 6 * (Ks - ws) * ss.g + (3 * Ks - 4 * ws + 1) * Qs.g + 6 * (-Ks + ws) * fs.g + (3 * Ks - 2 * ws) * Ts.g, Ds.b = 6 * (Ks - ws) * ss.b + (3 * Ks - 4 * ws + 1) * Qs.b + 6 * (-Ks + ws) * fs.b + (3 * Ks - 2 * ws) * Ts.b
+      static Hermite1stDerivativeToRef(xx, Hx, Ox, rx, Kx, hx) {
+        const cx = Kx * Kx;
+        hx.r = 6 * (cx - Kx) * xx.r + (3 * cx - 4 * Kx + 1) * Hx.r + 6 * (-cx + Kx) * Ox.r + (3 * cx - 2 * Kx) * rx.r, hx.g = 6 * (cx - Kx) * xx.g + (3 * cx - 4 * Kx + 1) * Hx.g + 6 * (-cx + Kx) * Ox.g + (3 * cx - 2 * Kx) * rx.g, hx.b = 6 * (cx - Kx) * xx.b + (3 * cx - 4 * Kx + 1) * Hx.b + 6 * (-cx + Kx) * Ox.b + (3 * cx - 2 * Kx) * rx.b
       }
       static Red() {
-        return new Hs(1, 0, 0)
+        return new ox(1, 0, 0)
       }
       static Green() {
-        return new Hs(0, 1, 0)
+        return new ox(0, 1, 0)
       }
       static Blue() {
-        return new Hs(0, 0, 1)
+        return new ox(0, 0, 1)
       }
       static Black() {
-        return new Hs(0, 0, 0)
+        return new ox(0, 0, 0)
       }
       static get BlackReadOnly() {
-        return Hs._BlackReadOnly
+        return ox._BlackReadOnly
       }
       static White() {
-        return new Hs(1, 1, 1)
+        return new ox(1, 1, 1)
       }
       static Purple() {
-        return new Hs(.5, 0, .5)
+        return new ox(.5, 0, .5)
       }
       static Magenta() {
-        return new Hs(1, 0, 1)
+        return new ox(1, 0, 1)
       }
       static Yellow() {
-        return new Hs(1, 1, 0)
+        return new ox(1, 1, 0)
       }
       static Gray() {
-        return new Hs(.5, .5, .5)
+        return new ox(.5, .5, .5)
       }
       static Teal() {
-        return new Hs(0, 1, 1)
+        return new ox(0, 1, 1)
       }
       static Random() {
-        return new Hs(Math.random(), Math.random(), Math.random())
+        return new ox(Math.random(), Math.random(), Math.random())
       }
     }
-    Hs._V8PerformanceHack = new Hs(.5, .5, .5), Hs._BlackReadOnly = Hs.Black();
-    class as {
+    ox._V8PerformanceHack = new ox(.5, .5, .5), ox._BlackReadOnly = ox.Black();
+    class ix {
       constructor() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          Ts = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
-        this.r = ss, this.g = Qs, this.b = fs, this.a = Ts
+        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          Ox = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          rx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
+        this.r = xx, this.g = Hx, this.b = Ox, this.a = rx
       }
-      aDs() {
+      Jhx() {
         return [this.r, this.g, this.b, this.a]
       }
-      toArray(ss) {
-        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return ss[Qs] = this.r, ss[Qs + 1] = this.g, ss[Qs + 2] = this.b, ss[Qs + 3] = this.a, this
+      toArray(xx) {
+        let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return xx[Hx] = this.r, xx[Hx + 1] = this.g, xx[Hx + 2] = this.b, xx[Hx + 3] = this.a, this
       }
-      sH(ss) {
-        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return this.r = ss[Qs], this.g = ss[Qs + 1], this.b = ss[Qs + 2], this.a = ss[Qs + 3], this
+      zo(xx) {
+        let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return this.r = xx[Hx], this.g = xx[Hx + 1], this.b = xx[Hx + 2], this.a = xx[Hx + 3], this
       }
-      equals(ss) {
-        return ss && this.r === ss.r && this.g === ss.g && this.b === ss.b && this.a === ss.a
+      equals(xx) {
+        return xx && this.r === xx.r && this.g === xx.g && this.b === xx.b && this.a === xx.a
       }
-      add(ss) {
-        return new as(this.r + ss.r, this.g + ss.g, this.b + ss.b, this.a + ss.a)
+      add(xx) {
+        return new ix(this.r + xx.r, this.g + xx.g, this.b + xx.b, this.a + xx.a)
       }
-      addToRef(ss, Qs) {
-        return Qs.r = this.r + ss.r, Qs.g = this.g + ss.g, Qs.b = this.b + ss.b, Qs.a = this.a + ss.a, Qs
+      addToRef(xx, Hx) {
+        return Hx.r = this.r + xx.r, Hx.g = this.g + xx.g, Hx.b = this.b + xx.b, Hx.a = this.a + xx.a, Hx
       }
-      addInPlace(ss) {
-        return this.r += ss.r, this.g += ss.g, this.b += ss.b, this.a += ss.a, this
+      addInPlace(xx) {
+        return this.r += xx.r, this.g += xx.g, this.b += xx.b, this.a += xx.a, this
       }
-      addInPlaceFromFloats(ss, Qs, fs, Ts) {
-        return this.r += ss, this.g += Qs, this.b += fs, this.a += Ts, this
+      addInPlaceFromFloats(xx, Hx, Ox, rx) {
+        return this.r += xx, this.g += Hx, this.b += Ox, this.a += rx, this
       }
-      subtract(ss) {
-        return new as(this.r - ss.r, this.g - ss.g, this.b - ss.b, this.a - ss.a)
+      subtract(xx) {
+        return new ix(this.r - xx.r, this.g - xx.g, this.b - xx.b, this.a - xx.a)
       }
-      subtractToRef(ss, Qs) {
-        return Qs.r = this.r - ss.r, Qs.g = this.g - ss.g, Qs.b = this.b - ss.b, Qs.a = this.a - ss.a, Qs
+      subtractToRef(xx, Hx) {
+        return Hx.r = this.r - xx.r, Hx.g = this.g - xx.g, Hx.b = this.b - xx.b, Hx.a = this.a - xx.a, Hx
       }
-      MFs(ss) {
-        return this.r -= ss.r, this.g -= ss.g, this.b -= ss.b, this.a -= ss.a, this
+      htx(xx) {
+        return this.r -= xx.r, this.g -= xx.g, this.b -= xx.b, this.a -= xx.a, this
       }
-      subtractFromFloats(ss, Qs, fs, Ts) {
-        return new as(this.r - ss, this.g - Qs, this.b - fs, this.a - Ts)
+      subtractFromFloats(xx, Hx, Ox, rx) {
+        return new ix(this.r - xx, this.g - Hx, this.b - Ox, this.a - rx)
       }
-      subtractFromFloatsToRef(ss, Qs, fs, Ts, ws) {
-        return ws.r = this.r - ss, ws.g = this.g - Qs, ws.b = this.b - fs, ws.a = this.a - Ts, ws
+      subtractFromFloatsToRef(xx, Hx, Ox, rx, Kx) {
+        return Kx.r = this.r - xx, Kx.g = this.g - Hx, Kx.b = this.b - Ox, Kx.a = this.a - rx, Kx
       }
-      scale(ss) {
-        return new as(this.r * ss, this.g * ss, this.b * ss, this.a * ss)
+      scale(xx) {
+        return new ix(this.r * xx, this.g * xx, this.b * xx, this.a * xx)
       }
-      scaleInPlace(ss) {
-        return this.r *= ss, this.g *= ss, this.b *= ss, this.a *= ss, this
+      scaleInPlace(xx) {
+        return this.r *= xx, this.g *= xx, this.b *= xx, this.a *= xx, this
       }
-      scaleToRef(ss, Qs) {
-        return Qs.r = this.r * ss, Qs.g = this.g * ss, Qs.b = this.b * ss, Qs.a = this.a * ss, Qs
+      scaleToRef(xx, Hx) {
+        return Hx.r = this.r * xx, Hx.g = this.g * xx, Hx.b = this.b * xx, Hx.a = this.a * xx, Hx
       }
-      scaleAndAddToRef(ss, Qs) {
-        return Qs.r += this.r * ss, Qs.g += this.g * ss, Qs.b += this.b * ss, Qs.a += this.a * ss, Qs
+      scaleAndAddToRef(xx, Hx) {
+        return Hx.r += this.r * xx, Hx.g += this.g * xx, Hx.b += this.b * xx, Hx.a += this.a * xx, Hx
       }
       clampToRef() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          fs = arguments.length > 2 ? arguments[2] : void 0;
-        return fs.r = (0, Ds.Clamp)(this.r, ss, Qs), fs.g = (0, Ds.Clamp)(this.g, ss, Qs), fs.b = (0, Ds.Clamp)(this.b, ss, Qs), fs.a = (0, Ds.Clamp)(this.a, ss, Qs), fs
+        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          Ox = arguments.length > 2 ? arguments[2] : void 0;
+        return Ox.r = (0, hx.Clamp)(this.r, xx, Hx), Ox.g = (0, hx.Clamp)(this.g, xx, Hx), Ox.b = (0, hx.Clamp)(this.b, xx, Hx), Ox.a = (0, hx.Clamp)(this.a, xx, Hx), Ox
       }
-      multiply(ss) {
-        return new as(this.r * ss.r, this.g * ss.g, this.b * ss.b, this.a * ss.a)
+      multiply(xx) {
+        return new ix(this.r * xx.r, this.g * xx.g, this.b * xx.b, this.a * xx.a)
       }
-      multiplyToRef(ss, Qs) {
-        return Qs.r = this.r * ss.r, Qs.g = this.g * ss.g, Qs.b = this.b * ss.b, Qs.a = this.a * ss.a, Qs
+      multiplyToRef(xx, Hx) {
+        return Hx.r = this.r * xx.r, Hx.g = this.g * xx.g, Hx.b = this.b * xx.b, Hx.a = this.a * xx.a, Hx
       }
-      multiplyInPlace(ss) {
-        return this.r *= ss.r, this.g *= ss.g, this.b *= ss.b, this.a *= ss.a, this
+      multiplyInPlace(xx) {
+        return this.r *= xx.r, this.g *= xx.g, this.b *= xx.b, this.a *= xx.a, this
       }
-      multiplyByFloats(ss, Qs, fs, Ts) {
-        return new as(this.r * ss, this.g * Qs, this.b * fs, this.a * Ts)
+      multiplyByFloats(xx, Hx, Ox, rx) {
+        return new ix(this.r * xx, this.g * Hx, this.b * Ox, this.a * rx)
       }
-      divide(ss) {
+      divide(xx) {
         throw new ReferenceError("Can not divide a color")
       }
-      divideToRef(ss, Qs) {
+      divideToRef(xx, Hx) {
         throw new ReferenceError("Can not divide a color")
       }
-      divideInPlace(ss) {
+      divideInPlace(xx) {
         throw new ReferenceError("Can not divide a color")
       }
-      minimizeInPlace(ss) {
-        return this.r = Math.min(this.r, ss.r), this.g = Math.min(this.g, ss.g), this.b = Math.min(this.b, ss.b), this.a = Math.min(this.a, ss.a), this
+      minimizeInPlace(xx) {
+        return this.r = Math.min(this.r, xx.r), this.g = Math.min(this.g, xx.g), this.b = Math.min(this.b, xx.b), this.a = Math.min(this.a, xx.a), this
       }
-      maximizeInPlace(ss) {
-        return this.r = Math.max(this.r, ss.r), this.g = Math.max(this.g, ss.g), this.b = Math.max(this.b, ss.b), this.a = Math.max(this.a, ss.a), this
+      maximizeInPlace(xx) {
+        return this.r = Math.max(this.r, xx.r), this.g = Math.max(this.g, xx.g), this.b = Math.max(this.b, xx.b), this.a = Math.max(this.a, xx.a), this
       }
-      minimizeInPlaceFromFloats(ss, Qs, fs, Ts) {
-        return this.r = Math.min(ss, this.r), this.g = Math.min(Qs, this.g), this.b = Math.min(fs, this.b), this.a = Math.min(Ts, this.a), this
+      minimizeInPlaceFromFloats(xx, Hx, Ox, rx) {
+        return this.r = Math.min(xx, this.r), this.g = Math.min(Hx, this.g), this.b = Math.min(Ox, this.b), this.a = Math.min(rx, this.a), this
       }
-      maximizeInPlaceFromFloats(ss, Qs, fs, Ts) {
-        return this.r = Math.max(ss, this.r), this.g = Math.max(Qs, this.g), this.b = Math.max(fs, this.b), this.a = Math.max(Ts, this.a), this
+      maximizeInPlaceFromFloats(xx, Hx, Ox, rx) {
+        return this.r = Math.max(xx, this.r), this.g = Math.max(Hx, this.g), this.b = Math.max(Ox, this.b), this.a = Math.max(rx, this.a), this
       }
-      floorToRef(ss) {
+      floorToRef(xx) {
         throw new ReferenceError("Can not floor a color")
       }
       floor() {
         throw new ReferenceError("Can not floor a color")
       }
-      fractToRef(ss) {
+      fractToRef(xx) {
         throw new ReferenceError("Can not fract a color")
       }
       fract() {
         throw new ReferenceError("Can not fract a color")
       }
-      GA() {
+      wi() {
         throw new ReferenceError("Can not negate a color")
       }
       negateInPlace() {
         throw new ReferenceError("Can not negate a color")
       }
-      negateToRef(ss) {
+      negateToRef(xx) {
         throw new ReferenceError("Can not negate a color")
       }
-      equalsWithEpsilon(ss) {
-        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ws.e;
-        return (0, Ds.WithinEpsilon)(this.r, ss.r, Qs) && (0, Ds.WithinEpsilon)(this.g, ss.g, Qs) && (0, Ds.WithinEpsilon)(this.b, ss.b, Qs) && (0, Ds.WithinEpsilon)(this.a, ss.a, Qs)
+      equalsWithEpsilon(xx) {
+        let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Kx.c;
+        return (0, hx.WithinEpsilon)(this.r, xx.r, Hx) && (0, hx.WithinEpsilon)(this.g, xx.g, Hx) && (0, hx.WithinEpsilon)(this.b, xx.b, Hx) && (0, hx.WithinEpsilon)(this.a, xx.a, Hx)
       }
-      Dvs(ss, Qs, fs, Ts) {
-        return this.r === ss && this.g === Qs && this.b === fs && this.a === Ts
+      Ctx(xx, Hx, Ox, rx) {
+        return this.r === xx && this.g === Hx && this.b === Ox && this.a === rx
       }
       toString() {
         return "{R: " + this.r + " G:" + this.g + " B:" + this.b + " A:" + this.a + "}"
@@ -460,346 +460,346 @@ export const modules = {
         return "Color4"
       }
       getHashCode() {
-        let ss = 255 * this.r | 0;
-        return ss = 397 * ss ^ 255 * this.g, ss = 397 * ss ^ 255 * this.b, ss = 397 * ss ^ 255 * this.a, ss
+        let xx = 255 * this.r | 0;
+        return xx = 397 * xx ^ 255 * this.g, xx = 397 * xx ^ 255 * this.b, xx = 397 * xx ^ 255 * this.a, xx
       }
       clone() {
-        return (new as).RJ(this)
+        return (new ix).xR(this)
       }
-      RJ(ss) {
-        return this.r = ss.r, this.g = ss.g, this.b = ss.b, this.a = ss.a, this
+      xR(xx) {
+        return this.r = xx.r, this.g = xx.g, this.b = xx.b, this.a = xx.a, this
       }
-      WQs(ss, Qs, fs, Ts) {
-        return this.r = ss, this.g = Qs, this.b = fs, this.a = Ts, this
+      BHx(xx, Hx, Ox, rx) {
+        return this.r = xx, this.g = Hx, this.b = Ox, this.a = rx, this
       }
-      set(ss, Qs, fs, Ts) {
-        return this.WQs(ss, Qs, fs, Ts)
+      set(xx, Hx, Ox, rx) {
+        return this.BHx(xx, Hx, Ox, rx)
       }
-      yQs(ss) {
-        return this.r = this.g = this.b = this.a = ss, this
+      NHx(xx) {
+        return this.r = this.g = this.b = this.a = xx, this
       }
       toHexString() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const Qs = Math.round(255 * this.r),
-          fs = Math.round(255 * this.g),
-          Ts = Math.round(255 * this.b);
-        if (ss) return "#" + (0, Ds.ToHex)(Qs) + (0, Ds.ToHex)(fs) + (0, Ds.ToHex)(Ts);
-        const ws = Math.round(255 * this.a);
-        return "#" + (0, Ds.ToHex)(Qs) + (0, Ds.ToHex)(fs) + (0, Ds.ToHex)(Ts) + (0, Ds.ToHex)(ws)
+        let xx = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const Hx = Math.round(255 * this.r),
+          Ox = Math.round(255 * this.g),
+          rx = Math.round(255 * this.b);
+        if (xx) return "#" + (0, hx.ToHex)(Hx) + (0, hx.ToHex)(Ox) + (0, hx.ToHex)(rx);
+        const Kx = Math.round(255 * this.a);
+        return "#" + (0, hx.ToHex)(Hx) + (0, hx.ToHex)(Ox) + (0, hx.ToHex)(rx) + (0, hx.ToHex)(Kx)
       }
-      fromHexString(ss) {
-        return "#" !== ss.substring(0, 1) || 9 !== ss.length && 7 !== ss.length || (this.r = parseInt(ss.substring(1, 3), 16) / 255, this.g = parseInt(ss.substring(3, 5), 16) / 255, this.b = parseInt(ss.substring(5, 7), 16) / 255, 9 === ss.length && (this.a = parseInt(ss.substring(7, 9), 16) / 255)), this
+      fromHexString(xx) {
+        return "#" !== xx.substring(0, 1) || 9 !== xx.length && 7 !== xx.length || (this.r = parseInt(xx.substring(1, 3), 16) / 255, this.g = parseInt(xx.substring(3, 5), 16) / 255, this.b = parseInt(xx.substring(5, 7), 16) / 255, 9 === xx.length && (this.a = parseInt(xx.substring(7, 9), 16) / 255)), this
       }
       toLinearSpace() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const Qs = new as;
-        return this.toLinearSpaceToRef(Qs, ss), Qs
+        let xx = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const Hx = new ix;
+        return this.toLinearSpaceToRef(Hx, xx), Hx
       }
-      toLinearSpaceToRef(ss) {
-        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (ss.r = Fs(this.r), ss.g = Fs(this.g), ss.b = Fs(this.b)) : (ss.r = ls(this.r), ss.g = ls(this.g), ss.b = ls(this.b)), ss.a = this.a, this
+      toLinearSpaceToRef(xx) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (xx.r = tx(this.r), xx.g = tx(this.g), xx.b = tx(this.b)) : (xx.r = Jx(this.r), xx.g = Jx(this.g), xx.b = Jx(this.b)), xx.a = this.a, this
       }
       toGammaSpace() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const Qs = new as;
-        return this.toGammaSpaceToRef(Qs, ss), Qs
+        let xx = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const Hx = new ix;
+        return this.toGammaSpaceToRef(Hx, xx), Hx
       }
-      toGammaSpaceToRef(ss) {
-        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (ss.r = Us(this.r), ss.g = Us(this.g), ss.b = Us(this.b)) : (ss.r = vs(this.r), ss.g = vs(this.g), ss.b = vs(this.b)), ss.a = this.a, this
+      toGammaSpaceToRef(xx) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (xx.r = Dx(this.r), xx.g = Dx(this.g), xx.b = Dx(this.b)) : (xx.r = Sx(this.r), xx.g = Sx(this.g), xx.b = Sx(this.b)), xx.a = this.a, this
       }
-      static FromHexString(ss) {
-        return "#" !== ss.substring(0, 1) || 9 !== ss.length && 7 !== ss.length ? new as(0, 0, 0, 0) : new as(0, 0, 0, 1).fromHexString(ss)
+      static FromHexString(xx) {
+        return "#" !== xx.substring(0, 1) || 9 !== xx.length && 7 !== xx.length ? new ix(0, 0, 0, 0) : new ix(0, 0, 0, 1).fromHexString(xx)
       }
-      static Lerp(ss, Qs, fs) {
-        return as.LerpToRef(ss, Qs, fs, new as)
+      static Lerp(xx, Hx, Ox) {
+        return ix.LerpToRef(xx, Hx, Ox, new ix)
       }
-      static LerpToRef(ss, Qs, fs, Ts) {
-        return Ts.r = ss.r + (Qs.r - ss.r) * fs, Ts.g = ss.g + (Qs.g - ss.g) * fs, Ts.b = ss.b + (Qs.b - ss.b) * fs, Ts.a = ss.a + (Qs.a - ss.a) * fs, Ts
+      static LerpToRef(xx, Hx, Ox, rx) {
+        return rx.r = xx.r + (Hx.r - xx.r) * Ox, rx.g = xx.g + (Hx.g - xx.g) * Ox, rx.b = xx.b + (Hx.b - xx.b) * Ox, rx.a = xx.a + (Hx.a - xx.a) * Ox, rx
       }
-      static Hermite(ss, Qs, fs, Ts, ws) {
-        const Ds = ws * ws,
-          Ks = ws * Ds,
-          ls = 2 * Ks - 3 * Ds + 1,
-          Fs = -2 * Ks + 3 * Ds,
-          vs = Ks - 2 * Ds + ws,
-          Us = Ks - Ds,
-          Hs = ss.r * ls + fs.r * Fs + Qs.r * vs + Ts.r * Us,
-          Bs = ss.g * ls + fs.g * Fs + Qs.g * vs + Ts.g * Us,
-          Os = ss.b * ls + fs.b * Fs + Qs.b * vs + Ts.b * Us,
-          As = ss.a * ls + fs.a * Fs + Qs.a * vs + Ts.a * Us;
-        return new as(Hs, Bs, Os, As)
+      static Hermite(xx, Hx, Ox, rx, Kx) {
+        const hx = Kx * Kx,
+          cx = Kx * hx,
+          Jx = 2 * cx - 3 * hx + 1,
+          tx = -2 * cx + 3 * hx,
+          Sx = cx - 2 * hx + Kx,
+          Dx = cx - hx,
+          ox = xx.r * Jx + Ox.r * tx + Hx.r * Sx + rx.r * Dx,
+          Xx = xx.g * Jx + Ox.g * tx + Hx.g * Sx + rx.g * Dx,
+          Ix = xx.b * Jx + Ox.b * tx + Hx.b * Sx + rx.b * Dx,
+          jx = xx.a * Jx + Ox.a * tx + Hx.a * Sx + rx.a * Dx;
+        return new ix(ox, Xx, Ix, jx)
       }
-      static Hermite1stDerivative(ss, Qs, fs, Ts, ws) {
-        const Ds = new as;
-        return this.Hermite1stDerivativeToRef(ss, Qs, fs, Ts, ws, Ds), Ds
+      static Hermite1stDerivative(xx, Hx, Ox, rx, Kx) {
+        const hx = new ix;
+        return this.Hermite1stDerivativeToRef(xx, Hx, Ox, rx, Kx, hx), hx
       }
-      static Hermite1stDerivativeToRef(ss, Qs, fs, Ts, ws, Ds) {
-        const Ks = ws * ws;
-        Ds.r = 6 * (Ks - ws) * ss.r + (3 * Ks - 4 * ws + 1) * Qs.r + 6 * (-Ks + ws) * fs.r + (3 * Ks - 2 * ws) * Ts.r, Ds.g = 6 * (Ks - ws) * ss.g + (3 * Ks - 4 * ws + 1) * Qs.g + 6 * (-Ks + ws) * fs.g + (3 * Ks - 2 * ws) * Ts.g, Ds.b = 6 * (Ks - ws) * ss.b + (3 * Ks - 4 * ws + 1) * Qs.b + 6 * (-Ks + ws) * fs.b + (3 * Ks - 2 * ws) * Ts.b, Ds.a = 6 * (Ks - ws) * ss.a + (3 * Ks - 4 * ws + 1) * Qs.a + 6 * (-Ks + ws) * fs.a + (3 * Ks - 2 * ws) * Ts.a
+      static Hermite1stDerivativeToRef(xx, Hx, Ox, rx, Kx, hx) {
+        const cx = Kx * Kx;
+        hx.r = 6 * (cx - Kx) * xx.r + (3 * cx - 4 * Kx + 1) * Hx.r + 6 * (-cx + Kx) * Ox.r + (3 * cx - 2 * Kx) * rx.r, hx.g = 6 * (cx - Kx) * xx.g + (3 * cx - 4 * Kx + 1) * Hx.g + 6 * (-cx + Kx) * Ox.g + (3 * cx - 2 * Kx) * rx.g, hx.b = 6 * (cx - Kx) * xx.b + (3 * cx - 4 * Kx + 1) * Hx.b + 6 * (-cx + Kx) * Ox.b + (3 * cx - 2 * Kx) * rx.b, hx.a = 6 * (cx - Kx) * xx.a + (3 * cx - 4 * Kx + 1) * Hx.a + 6 * (-cx + Kx) * Ox.a + (3 * cx - 2 * Kx) * rx.a
       }
-      static FromColor3(ss) {
-        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new as(ss.r, ss.g, ss.b, Qs)
+      static FromColor3(xx) {
+        let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new ix(xx.r, xx.g, xx.b, Hx)
       }
-      static FromArray(ss) {
-        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new as(ss[Qs], ss[Qs + 1], ss[Qs + 2], ss[Qs + 3])
+      static FromArray(xx) {
+        let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new ix(xx[Hx], xx[Hx + 1], xx[Hx + 2], xx[Hx + 3])
       }
-      static FromArrayToRef(ss) {
-        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          fs = arguments.length > 2 ? arguments[2] : void 0;
-        fs.r = ss[Qs], fs.g = ss[Qs + 1], fs.b = ss[Qs + 2], fs.a = ss[Qs + 3]
+      static FromArrayToRef(xx) {
+        let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          Ox = arguments.length > 2 ? arguments[2] : void 0;
+        Ox.r = xx[Hx], Ox.g = xx[Hx + 1], Ox.b = xx[Hx + 2], Ox.a = xx[Hx + 3]
       }
-      static FromInts(ss, Qs, fs, Ts) {
-        return new as(ss / 255, Qs / 255, fs / 255, Ts / 255)
+      static FromInts(xx, Hx, Ox, rx) {
+        return new ix(xx / 255, Hx / 255, Ox / 255, rx / 255)
       }
-      static CheckColors4(ss, Qs) {
-        if (ss.length === 3 * Qs) {
-          const Qs = [];
-          for (let fs = 0; fs < ss.length; fs += 3) {
-            const Ts = fs / 3 * 4;
-            Qs[Ts] = ss[fs], Qs[Ts + 1] = ss[fs + 1], Qs[Ts + 2] = ss[fs + 2], Qs[Ts + 3] = 1
+      static CheckColors4(xx, Hx) {
+        if (xx.length === 3 * Hx) {
+          const Hx = [];
+          for (let Ox = 0; Ox < xx.length; Ox += 3) {
+            const rx = Ox / 3 * 4;
+            Hx[rx] = xx[Ox], Hx[rx + 1] = xx[Ox + 1], Hx[rx + 2] = xx[Ox + 2], Hx[rx + 3] = 1
           }
-          return Qs
+          return Hx
         }
-        return ss
+        return xx
       }
     }
-    as._V8PerformanceHack = new as(.5, .5, .5, .5);
-    class Bs {}
-    Bs.Color3 = (0, Ts.c)(3, Hs.Black), Bs.Color4 = (0, Ts.c)(3, (() => new as(0, 0, 0, 0)));
-    let Os = !1;
+    ix._V8PerformanceHack = new ix(.5, .5, .5, .5);
+    class Xx {}
+    Xx.Color3 = (0, rx.b)(3, ox.Black), Xx.Color4 = (0, rx.b)(3, (() => new ix(0, 0, 0, 0)));
+    let Ix = !1;
 
-    function As() {
-      Os || (Os = !0, Object.defineProperties(Hs.prototype, {
+    function jx() {
+      Ix || (Ix = !0, Object.defineProperties(ox.prototype, {
         dimension: {
           value: [3]
         },
         rank: {
           value: 1
         }
-      }), Object.defineProperties(as.prototype, {
+      }), Object.defineProperties(ix.prototype, {
         dimension: {
           value: [4]
         },
         rank: {
           value: 1
         }
-      }), (0, Ks.h)("BABYLON.Color3", Hs), (0, Ks.h)("BABYLON.Color4", as))
+      }), (0, cx.f)("BABYLON.Color3", ox), (0, cx.f)("BABYLON.Color4", ix))
     }
   },
-  39054: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => Ds,
-      g: () => Ts,
-      h: () => ws
+  39437: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => hx,
+      g: () => rx,
+      h: () => Kx
     });
-    const Ts = 1 / 2.2,
-      ws = 2.2;
+    const rx = 1 / 2.2,
+      Kx = 2.2;
     Math.sqrt(5);
-    let Ds = .001
+    let hx = .001
   },
-  39085: (ss, Qs, fs) => {
-    function Ts(ss) {
-      return parseInt(ss.toString().replace(/\W/g, ""))
+  39472: (xx, Hx, Ox) => {
+    function rx(xx) {
+      return parseInt(xx.toString().replace(/\W/g, ""))
     }
 
-    function ws(ss, Qs) {
-      let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1401298e-51;
-      return Math.abs(ss - Qs) <= fs
+    function Kx(xx, Hx) {
+      let Ox = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1401298e-51;
+      return Math.abs(xx - Hx) <= Ox
     }
 
-    function Ds(ss, Qs, fs) {
-      let Ts = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1401298e-51;
-      return ss < Qs - Ts || ss > fs + Ts
+    function hx(xx, Hx, Ox) {
+      let rx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1401298e-51;
+      return xx < Hx - rx || xx > Ox + rx
     }
 
-    function Ks(ss, Qs) {
-      return ss === Qs ? ss : Math.random() * (Qs - ss) + ss
+    function cx(xx, Hx) {
+      return xx === Hx ? xx : Math.random() * (Hx - xx) + xx
     }
 
-    function ls(ss, Qs, fs) {
-      return ss + (Qs - ss) * fs
+    function Jx(xx, Hx, Ox) {
+      return xx + (Hx - xx) * Ox
     }
 
-    function Fs(ss, Qs, fs) {
-      let Ts = Ms(Qs - ss, 360);
-      return Ts > 180 && (Ts -= 360), ss + Ts * as(fs)
+    function tx(xx, Hx, Ox) {
+      let rx = Nx(Hx - xx, 360);
+      return rx > 180 && (rx -= 360), xx + rx * ix(Ox)
     }
 
-    function vs(ss, Qs, fs) {
-      let Ts;
-      return Ts = ss != Qs ? as((fs - ss) / (Qs - ss)) : 0, Ts
+    function Sx(xx, Hx, Ox) {
+      let rx;
+      return rx = xx != Hx ? ix((Ox - xx) / (Hx - xx)) : 0, rx
     }
 
-    function Us(ss, Qs, fs, Ts, ws) {
-      const Ds = ws * ws,
-        Ks = ws * Ds;
-      return ss * (2 * Ks - 3 * Ds + 1) + fs * (-2 * Ks + 3 * Ds) + Qs * (Ks - 2 * Ds + ws) + Ts * (Ks - Ds)
+    function Dx(xx, Hx, Ox, rx, Kx) {
+      const hx = Kx * Kx,
+        cx = Kx * hx;
+      return xx * (2 * cx - 3 * hx + 1) + Ox * (-2 * cx + 3 * hx) + Hx * (cx - 2 * hx + Kx) + rx * (cx - hx)
     }
 
-    function Hs(ss, Qs, fs, Ts, ws) {
-      const Ds = ws * ws;
-      return 6 * (Ds - ws) * ss + (3 * Ds - 4 * ws + 1) * Qs + 6 * (-Ds + ws) * fs + (3 * Ds - 2 * ws) * Ts
+    function ox(xx, Hx, Ox, rx, Kx) {
+      const hx = Kx * Kx;
+      return 6 * (hx - Kx) * xx + (3 * hx - 4 * Kx + 1) * Hx + 6 * (-hx + Kx) * Ox + (3 * hx - 2 * Kx) * rx
     }
 
-    function as(ss) {
-      let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      return Math.min(fs, Math.max(Qs, ss))
+    function ix(xx) {
+      let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        Ox = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return Math.min(Ox, Math.max(Hx, xx))
     }
 
-    function Bs(ss) {
-      return ss -= 2 * Math.PI * Math.floor((ss + Math.PI) / (2 * Math.PI))
+    function Xx(xx) {
+      return xx -= 2 * Math.PI * Math.floor((xx + Math.PI) / (2 * Math.PI))
     }
 
-    function Os(ss) {
-      const Qs = ss.toString(16);
-      return ss <= 15 ? ("0" + Qs).toUpperCase() : Qs.toUpperCase()
+    function Ix(xx) {
+      const Hx = xx.toString(16);
+      return xx <= 15 ? ("0" + Hx).toUpperCase() : Hx.toUpperCase()
     }
 
-    function As(ss) {
-      if (Math.log2) return Math.floor(Math.log2(ss));
-      if (ss < 0) return NaN;
-      if (0 === ss) return -1 / 0;
-      let Qs = 0;
-      if (ss < 1) {
-        for (; ss < 1;) Qs++, ss *= 2;
-        Qs = -Qs
-      } else if (ss > 1)
-        for (; ss > 1;) Qs++, ss = Math.floor(ss / 2);
-      return Qs
+    function jx(xx) {
+      if (Math.log2) return Math.floor(Math.log2(xx));
+      if (xx < 0) return NaN;
+      if (0 === xx) return -1 / 0;
+      let Hx = 0;
+      if (xx < 1) {
+        for (; xx < 1;) Hx++, xx *= 2;
+        Hx = -Hx
+      } else if (xx > 1)
+        for (; xx > 1;) Hx++, xx = Math.floor(xx / 2);
+      return Hx
     }
 
-    function Ms(ss, Qs) {
-      return ss - Math.floor(ss / Qs) * Qs
+    function Nx(xx, Hx) {
+      return xx - Math.floor(xx / Hx) * Hx
     }
 
-    function ys(ss, Qs, fs) {
-      return (ss - Qs) / (fs - Qs)
+    function Ax(xx, Hx, Ox) {
+      return (xx - Hx) / (Ox - Hx)
     }
 
-    function es(ss, Qs, fs) {
-      return ss * (fs - Qs) + Qs
+    function fx(xx, Hx, Ox) {
+      return xx * (Ox - Hx) + Hx
     }
 
-    function ns(ss, Qs) {
-      let fs = Ms(Qs - ss, 360);
-      return fs > 180 && (fs -= 360), fs
+    function Tx(xx, Hx) {
+      let Ox = Nx(Hx - xx, 360);
+      return Ox > 180 && (Ox -= 360), Ox
     }
 
-    function Ns(ss, Qs) {
-      const fs = Ms(ss, 2 * Qs);
-      return Qs - Math.abs(fs - Qs)
+    function ax(xx, Hx) {
+      const Ox = Nx(xx, 2 * Hx);
+      return Hx - Math.abs(Ox - Hx)
     }
 
-    function cs(ss, Qs, fs) {
-      let Ts = as(fs);
-      return Ts = -2 * Ts * Ts * Ts + 3 * Ts * Ts, Qs * Ts + ss * (1 - Ts)
+    function Px(xx, Hx, Ox) {
+      let rx = ix(Ox);
+      return rx = -2 * rx * rx * rx + 3 * rx * rx, Hx * rx + xx * (1 - rx)
     }
 
-    function Gs(ss, Qs, fs) {
-      let Ts;
-      return Ts = Math.abs(Qs - ss) <= fs ? Qs : ss + Math.sign(Qs - ss) * fs, Ts
+    function zx(xx, Hx, Ox) {
+      let rx;
+      return rx = Math.abs(Hx - xx) <= Ox ? Hx : xx + Math.sign(Hx - xx) * Ox, rx
     }
 
-    function Cs(ss, Qs, fs) {
-      const Ts = ns(ss, Qs);
-      let ws;
-      return ws = -fs < Ts && Ts < fs ? Qs : Gs(ss, Qs = ss + Ts, fs), ws
+    function Wx(xx, Hx, Ox) {
+      const rx = Tx(xx, Hx);
+      let Kx;
+      return Kx = -Ox < rx && rx < Ox ? Hx : zx(xx, Hx = xx + rx, Ox), Kx
     }
 
-    function ks(ss, Qs, fs) {
-      return (ss - Qs) / (fs - Qs)
+    function Yx(xx, Hx, Ox) {
+      return (xx - Hx) / (Ox - Hx)
     }
 
-    function hs(ss, Qs, fs) {
-      return (fs - Qs) * ss + Qs
+    function Fx(xx, Hx, Ox) {
+      return (Ox - Hx) * xx + Hx
     }
 
-    function Zs(ss, Qs) {
-      const fs = ss % Qs;
-      return 0 === fs ? Qs : Zs(Qs, fs)
+    function ux(xx, Hx) {
+      const Ox = xx % Hx;
+      return 0 === Ox ? Hx : ux(Hx, Ox)
     }
-    fs.r(Qs), fs.d(Qs, {
-      Clamp: () => as,
-      DeltaAngle: () => ns,
-      Denormalize: () => es,
-      ExtractAsInt: () => Ts,
-      Hermite: () => Us,
-      Hermite1stDerivative: () => Hs,
-      HighestCommonFactor: () => Zs,
-      ILog2: () => As,
-      InverseLerp: () => vs,
-      Lerp: () => ls,
-      LerpAngle: () => Fs,
-      MoveTowards: () => Gs,
-      MoveTowardsAngle: () => Cs,
-      Normalize: () => ys,
-      NormalizeRadians: () => Bs,
-      OutsideRange: () => Ds,
-      PercentToRange: () => hs,
-      PingPong: () => Ns,
-      RandomRange: () => Ks,
-      RangeToPercent: () => ks,
-      Repeat: () => Ms,
-      SmoothStep: () => cs,
-      ToHex: () => Os,
-      WithinEpsilon: () => ws
+    Ox.r(Hx), Ox.d(Hx, {
+      Clamp: () => ix,
+      DeltaAngle: () => Tx,
+      Denormalize: () => fx,
+      ExtractAsInt: () => rx,
+      Hermite: () => Dx,
+      Hermite1stDerivative: () => ox,
+      HighestCommonFactor: () => ux,
+      ILog2: () => jx,
+      InverseLerp: () => Sx,
+      Lerp: () => Jx,
+      LerpAngle: () => tx,
+      MoveTowards: () => zx,
+      MoveTowardsAngle: () => Wx,
+      Normalize: () => Ax,
+      NormalizeRadians: () => Xx,
+      OutsideRange: () => hx,
+      PercentToRange: () => Fx,
+      PingPong: () => ax,
+      RandomRange: () => cx,
+      RangeToPercent: () => Yx,
+      Repeat: () => Nx,
+      SmoothStep: () => Px,
+      ToHex: () => Ix,
+      WithinEpsilon: () => Kx
     })
   },
-  39060: (ss, Qs, fs) => {
-    function Ts(ss, Qs) {
-      const fs = [];
-      for (let Ts = 0; Ts < ss; ++Ts) fs.push(Qs());
-      return fs
+  39444: (xx, Hx, Ox) => {
+    function rx(xx, Hx) {
+      const Ox = [];
+      for (let rx = 0; rx < xx; ++rx) Ox.push(Hx());
+      return Ox
     }
 
-    function ws(ss, Qs) {
-      return Ts(ss, Qs)
+    function Kx(xx, Hx) {
+      return rx(xx, Hx)
     }
-    fs.d(Qs, {
-      c: () => Ts,
-      f: () => ws,
-      j: () => Ks
+    Ox.d(Hx, {
+      b: () => rx,
+      c: () => Kx,
+      e: () => cx
     });
-    const Ds = ["push", "splice", "pop", "shift", "unshift"];
+    const hx = ["push", "splice", "pop", "shift", "unshift"];
 
-    function Ks(ss, Qs) {
-      const fs = Ds.map((fs => function(ss, Qs, fs) {
-        const Ts = ss[Qs];
-        if ("function" !== typeof Ts) return null;
-        const ws = function() {
-          const Ts = ss.length,
-            Ds = ws.previous.apply(ss, arguments);
-          return fs(Qs, Ts), Ds
+    function cx(xx, Hx) {
+      const Ox = hx.map((Ox => function(xx, Hx, Ox) {
+        const rx = xx[Hx];
+        if ("function" !== typeof rx) return null;
+        const Kx = function() {
+          const rx = xx.length,
+            hx = Kx.previous.apply(xx, arguments);
+          return Ox(Hx, rx), hx
         };
-        return Ts.next = ws, ws.previous = Ts, ss[Qs] = ws, () => {
-          const fs = ws.previous;
-          if (!fs) return;
-          const Ts = ws.next;
-          Ts ? (fs.next = Ts, Ts.previous = fs) : (fs.next = void 0, ss[Qs] = fs), ws.next = void 0, ws.previous = void 0
+        return rx.next = Kx, Kx.previous = rx, xx[Hx] = Kx, () => {
+          const Ox = Kx.previous;
+          if (!Ox) return;
+          const rx = Kx.next;
+          rx ? (Ox.next = rx, rx.previous = Ox) : (Ox.next = void 0, xx[Hx] = Ox), Kx.next = void 0, Kx.previous = void 0
         }
-      }(ss, fs, Qs)));
+      }(xx, Ox, Hx)));
       return () => {
-        for (const ss of fs) ss?.()
+        for (const xx of Ox) xx?.()
       }
     }
   },
-  39095: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => Ds,
-      h: () => ws
+  39478: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => hx,
+      f: () => Kx
     });
-    const Ts = {};
+    const rx = {};
 
-    function ws(ss, Qs) {
-      Ts[ss] = Qs
+    function Kx(xx, Hx) {
+      rx[xx] = Hx
     }
 
-    function Ds(ss) {
-      return Ts[ss]
+    function hx(xx) {
+      return rx[xx]
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

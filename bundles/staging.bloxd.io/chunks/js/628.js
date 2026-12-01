@@ -1,88 +1,88 @@
 export const id = 628;
 export const ids = [628];
 export const modules = {
-  54580: (ss, Qs, fs) => {
-    fs.r(Qs), fs.d(Qs, {
-      openRankBenefitPopup: () => Ms
+  55100: (xx, Hx, Ox) => {
+    Ox.r(Hx), Ox.d(Hx, {
+      openRankBenefitPopup: () => Nx
     });
-    var Ts = fs(53),
-      ws = fs(622),
-      Ds = fs(3089),
-      Ks = fs(1521),
-      ls = fs(1524),
-      Fs = fs(1183),
-      vs = fs(35787),
-      Us = fs(35740),
-      Hs = fs(3108),
-      as = fs(3206),
-      Bs = fs(1357);
-    let Os = !1;
+    var rx = Ox(64),
+      Kx = Ox(701),
+      hx = Ox(3260),
+      cx = Ox(1662),
+      Jx = Ox(1665),
+      tx = Ox(1289),
+      Sx = Ox(36035),
+      Dx = Ox(35992),
+      ox = Ox(3269),
+      ix = Ox(3349),
+      Xx = Ox(1484);
+    let Ix = !1;
 
-    function As(ss) {
-      var Qs;
+    function jx(xx) {
+      var Hx;
       let {
-        popup: fs,
-        closePopup: Ks
-      } = ss;
+        popup: Ox,
+        closePopup: cx
+      } = xx;
       const {
-        userContext: Os
-      } = (0, Fs.e)(), As = (0, Us.h)(), Ms = Os.getPlayerRanks().includes(ws.d.rank), ys = (0, Ts.useRef)(Ms), [es, ns] = (0, Ts.useState)(Ds.subscriptionsSold), Ns = As && (0, Ds.subscriptionsSold)() && es, cs = {
+        userContext: Ix
+      } = (0, tx.b)(), jx = (0, Dx.d)(), Nx = Ix.getPlayerRanks().includes(Kx.d.rank), Ax = (0, rx.useRef)(Nx), [fx, Tx] = (0, rx.useState)(hx.subscriptionsSold), ax = jx && (0, hx.subscriptionsSold)() && fx, Px = {
         text: "rankBenefit:buyHyperRank",
         onClick: () => {
-          Ks(), (0, as.l)(fs.benefit, "rankBenefitPopup")
+          cx(), (0, ix.p)(Ox.benefit, "rankBenefitPopup")
         }
       };
-      return (0, Ts.useEffect)((() => {
-        Ms && !ys.current && Ks(), ys.current = Ms
-      }), [Ms, Ks]), (0, Bs.jsxs)(ls.h, {
+      return (0, rx.useEffect)((() => {
+        Nx && !Ax.current && cx(), Ax.current = Nx
+      }), [Nx, cx]), (0, Xx.jsxs)(Jx.e, {
         className: "RankBenefitPopup",
-        title: fs.titleKey,
-        subtitle: As ? fs.textKey : null !== (Qs = fs.textKeyNoPurchase) && void 0 !== Qs ? Qs : fs.textKey,
+        title: Ox.titleKey,
+        subtitle: jx ? Ox.textKey : null !== (Hx = Ox.textKeyNoPurchase) && void 0 !== Hx ? Hx : Ox.textKey,
         textOpts: {
-          title: fs.params,
-          subtitle: fs.params
+          title: Ox.params,
+          subtitle: Ox.params
         },
-        secondary: Ns ? cs : void 0,
-        confirm: As ? Ns ? void 0 : cs : {
+        secondary: ax ? Px : void 0,
+        confirm: jx ? ax ? void 0 : Px : {
           text: "general:ok",
-          onClick: Ks
+          onClick: cx
         },
-        padStartsOn: Ns ? "cancel" : "confirm",
-        cancel: As ? {
+        padStartsOn: ax ? "cancel" : "confirm",
+        cancel: jx ? {
           text: "rankBenefit:notNow",
-          onClick: Ks
+          onClick: cx
         } : void 0,
-        children: [(0, Bs.jsx)(Hs.e, {
+        children: [(0, Xx.jsx)(ox.b, {
           className: "RankBenefitPopupLogo"
-        }), fs.details && (0, Bs.jsx)("ul", {
+        }), Ox.details && (0, Xx.jsx)("ul", {
           className: "RankBenefitPopupDetails",
-          children: fs.details.map((ss => (0, Bs.jsx)("li", {
-            children: ss
-          }, ss)))
-        }), As && (0, Bs.jsx)("div", {
+          children: Ox.details.map((xx => (0, Xx.jsx)("li", {
+            children: xx
+          }, xx)))
+        }), jx && (0, Xx.jsx)("div", {
           className: "RankBenefitPopupSubscribe",
-          children: (0, Bs.jsx)(vs.c, {
-            onOfferedChange: ns,
-            labelKey: fs.lapsed ? "rankBenefit:resubscribe" : "payments:subscribeContinue"
+          children: (0, Xx.jsx)(Sx.e, {
+            onOfferedChange: Tx,
+            labelKey: Ox.lapsed ? "rankBenefit:resubscribe" : "payments:subscribeContinue"
           })
         })]
       })
     }
 
-    function Ms(ss) {
-      if (Os || ss.onlyWhereSold && !(0, Us.e)()) return;
-      Os = !0;
-      Ks.NotificationProvider.showCustomPopup({
-        body: Qs => (0, Bs.jsx)(As, {
-          popup: ss,
-          closePopup: Qs
+    function Nx(xx) {
+      if (Ix || xx.onlyWhereSold && !(0, Dx.c)()) return;
+      Ix = !0;
+      cx.NotificationProvider.showCustomPopup({
+        body: Hx => (0, Xx.jsx)(jx, {
+          popup: xx,
+          closePopup: Hx
         }),
         unlockPointerKey: "rankBenefitPopup"
       }).getResult().finally((() => {
-        Os = !1
+        Ix = !1
       }))
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

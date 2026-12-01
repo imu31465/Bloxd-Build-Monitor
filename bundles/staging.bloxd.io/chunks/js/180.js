@@ -1,417 +1,417 @@
 export const id = 180;
 export const ids = [180];
 export const modules = {
-  10207: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => ls,
-      g: () => vs,
-      k: () => Hs,
-      n: () => Us,
-      q: () => Fs,
-      s: () => Bs
+  10309: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => Jx,
+      d: () => Sx,
+      g: () => ox,
+      i: () => Dx,
+      m: () => tx,
+      o: () => Xx
     });
-    var Ts = fs(28),
-      ws = fs(2235),
-      Ds = fs(1559),
-      Ks = fs(1544);
-    const ls = ss => {
-        var Qs, fs;
-        return (0, Ks.i)() && null !== (Qs = null === (fs = (0, Ds.f)()) || void 0 === fs ? void 0 : fs.getGlyphForNoaAction(ss)) && void 0 !== Qs ? Qs : null
+    var rx = Ox(21),
+      Kx = Ox(2407),
+      hx = Ox(1723),
+      cx = Ox(1703);
+    const Jx = xx => {
+        var Hx, Ox;
+        return (0, cx.j)() && null !== (Hx = null === (Ox = (0, hx.h)()) || void 0 === Ox ? void 0 : Ox.getGlyphForNoaAction(xx)) && void 0 !== Hx ? Hx : null
       },
-      Fs = "controllerGlyph:",
-      vs = ss => {
-        var Qs, fs;
-        return null !== (Qs = null === (fs = (0, Ds.f)()) || void 0 === fs ? void 0 : fs.getPadGlyphIconName(ss)) && void 0 !== Qs ? Qs : `${Fs}xbox/${ss}`
+      tx = "controllerGlyph:",
+      Sx = xx => {
+        var Hx, Ox;
+        return null !== (Hx = null === (Ox = (0, hx.h)()) || void 0 === Ox ? void 0 : Ox.getPadGlyphIconName(xx)) && void 0 !== Hx ? Hx : `${tx}xbox/${xx}`
       },
-      Us = ss => ss.startsWith(Fs),
-      Hs = ss => {
-        var Qs, fs;
-        return Us(ss) && null !== (Qs = null === (fs = (0, Ds.f)()) || void 0 === fs ? void 0 : fs.getPadGlyphIconUrl(ss)) && void 0 !== Qs ? Qs : null
+      Dx = xx => xx.startsWith(tx),
+      ox = xx => {
+        var Hx, Ox;
+        return Dx(xx) && null !== (Hx = null === (Ox = (0, hx.h)()) || void 0 === Ox ? void 0 : Ox.getPadGlyphIconUrl(xx)) && void 0 !== Hx ? Hx : null
       },
-      as = ["customBindingsChanged", "appManagerUpdated|isTouchScreen", Ks.b, ws.e, ws.d],
-      Bs = ss => {
-        const Qs = as.map((Qs => Ts.k.subscribe(Qs, ss)));
+      ix = ["customBindingsChanged", "appManagerUpdated|isTouchScreen", cx.d, Kx.e, Kx.d],
+      Xx = xx => {
+        const Hx = ix.map((Hx => rx.j.subscribe(Hx, xx)));
         return () => {
-          for (const ss of Qs) Ts.k.unsubscribe(ss)
+          for (const xx of Hx) rx.j.unsubscribe(xx)
         }
       }
   },
-  43333: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => Bs,
-      e: () => vs,
-      f: () => Hs,
-      g: () => Us,
-      k: () => as
+  43712: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => Xx,
+      e: () => Sx,
+      f: () => ox,
+      g: () => Dx,
+      k: () => ix
     });
-    var Ts = fs(1303),
-      ws = fs(3174),
-      Ds = fs(39133),
-      Ks = fs(39539);
-    class ls {
-      constructor(ss, Qs) {
-        this.pose = ss, this.nodes = void 0, this.nodes = ss.boneNames.map((ss => Qs.get(ss)))
+    var rx = Ox(1399),
+      Kx = Ox(3316),
+      hx = Ox(39515),
+      cx = Ox(39892);
+    class Jx {
+      constructor(xx, Hx) {
+        this.pose = xx, this.nodes = void 0, this.nodes = xx.boneNames.map((xx => Hx.get(xx)))
       }
-      write(ss) {
-        this.pose.pose(ss), (0, Ks.t)(this.pose, this.nodes)
+      write(xx) {
+        this.pose.pose(xx), (0, cx.q)(this.pose, this.nodes)
       }
     }
 
-    function Fs(ss) {
-      ss.unfreezeWorldMatrix();
-      for (const Qs of ss.getChildren()) Fs(Qs)
+    function tx(xx) {
+      xx.unfreezeWorldMatrix();
+      for (const Hx of xx.getChildren()) tx(Hx)
     }
-    async function vs(ss, Qs, fs, Ts) {
+    async function Sx(xx, Hx, Ox, rx) {
       let {
-        keepTransforms: ws,
-        backFaceCulling: Ks
-      } = Ts;
-      const ls = await (0, Ds.l)(Qs, ss),
-        vs = (0, Ds.d)(null !== fs && void 0 !== fs ? fs : Qs, ss, void 0, Ks);
-      (0, Ds.o)(ls, vs, {
-        keepTransforms: ws,
-        backFaceCulling: Ks,
-        onProcessedMesh: Qs => {
-          ss.vDs(Qs, !1), Qs.isVisible = !1
+        keepTransforms: Kx,
+        backFaceCulling: cx
+      } = rx;
+      const Jx = await (0, hx.q)(Hx, xx),
+        Sx = (0, hx.i)(null !== Ox && void 0 !== Ox ? Ox : Hx, xx, void 0, cx);
+      (0, hx.s)(Jx, Sx, {
+        keepTransforms: Kx,
+        backFaceCulling: cx,
+        onProcessedMesh: Hx => {
+          xx.Khx(Hx, !1), Hx.isVisible = !1
         }
       });
-      for (const Ds of ls.rootNodes) Fs(Ds);
-      return ls
+      for (const hx of Jx.rootNodes) tx(hx);
+      return Jx
     }
 
-    function Us(ss, Qs) {
-      for (const fs of [ss, ...ss.getChildMeshes()]) "isVisible" in fs && (fs.isVisible = Qs)
+    function Dx(xx, Hx) {
+      for (const Ox of [xx, ...xx.getChildMeshes()]) "isVisible" in Ox && (Ox.isVisible = Hx)
     }
 
-    function Hs(ss) {
-      const Qs = new Map;
-      for (const fs of ss.getNodes()) Qs.set(fs.name, fs);
-      return Qs
+    function ox(xx) {
+      const Hx = new Map;
+      for (const Ox of xx.getNodes()) Hx.set(Ox.name, Ox);
+      return Hx
     }
 
-    function as(ss, Qs, fs, Ts) {
-      Us(ss, !0), (0, Ds.s)(ss, Qs.overlayColour), fs.attachTransformNode(ss, Ts, fs.getNamedNode(Ts, Qs.destNode))
+    function ix(xx, Hx, Ox, rx) {
+      Dx(xx, !0), (0, hx.u)(xx, Hx.overlayColour), Ox.attachTransformNode(xx, rx, Ox.getNamedNode(rx, Hx.destNode))
     }
-    class Bs {
-      constructor(ss, Qs, fs) {
-        this.qA = ss, this.thinInstMgr = Qs, this.lV = fs, this.modelCache = {}, this.attachmentsByType = {}, this.shownBones = [], this.cosmeticNames = {}
+    class Xx {
+      constructor(xx, Hx, Ox) {
+        this.oN = xx, this.thinInstMgr = Hx, this.KV = Ox, this.modelCache = {}, this.attachmentsByType = {}, this.shownBones = [], this.cosmeticNames = {}
       }
-      loadModel(ss, Qs, fs) {
-        const Ts = (0, Ds.h)(ss, Qs);
-        return Ts in this.modelCache || (this.modelCache[Ts] = (async () => {
+      loadModel(xx, Hx, Ox) {
+        const rx = (0, hx.m)(xx, Hx);
+        return rx in this.modelCache || (this.modelCache[rx] = (async () => {
           try {
-            const Ts = Hs(await vs(this.qA, ss, Qs, {
-                keepTransforms: void 0 !== fs,
+            const rx = ox(await Sx(this.oN, xx, Hx, {
+                keepTransforms: void 0 !== Ox,
                 backFaceCulling: !1
               })),
-              ws = void 0 === fs ? null : (0, Ks.n)(fs, (ss => {
-                const Qs = Ts.get(ss);
-                return Qs ? (0, Ks.j)(Qs) : null
+              Kx = void 0 === Ox ? null : (0, cx.k)(Ox, (xx => {
+                const Hx = rx.get(xx);
+                return Hx ? (0, cx.j)(Hx) : null
               }));
             return {
-              nodesByName: Ts,
-              bones: null === ws ? null : new ls(ws, Ts)
+              nodesByName: rx,
+              bones: null === Kx ? null : new Jx(Kx, rx)
             }
-          } catch (ws) {
-            throw delete this.modelCache[Ts], console.error(`Failed to load preview attachment ${Ts}:`, ws), ws
+          } catch (Kx) {
+            throw delete this.modelCache[rx], console.error(`Failed to load preview attachment ${rx}:`, Kx), Kx
           }
-        })()), this.modelCache[Ts]
+        })()), this.modelCache[rx]
       }
-      async update(ss, Qs) {
-        var fs;
+      async update(xx, Hx) {
+        var Ox;
         const {
-          thinInstMgr: Ds,
-          lV: Ks
+          thinInstMgr: hx,
+          KV: cx
         } = this;
-        this.cosmeticNames[ss] = Qs;
-        const ls = this.attachmentsByType[ss];
-        if (ls)
+        this.cosmeticNames[xx] = Hx;
+        const Jx = this.attachmentsByType[xx];
+        if (Jx)
           for (const {
-              mesh: ws,
-              destNode: vs,
-              bones: Hs
+              mesh: Kx,
+              destNode: Sx,
+              bones: ox
             }
-            of ls) {
-            null !== Hs && (0, Ts.kb)(this.shownBones, Hs), Us(ws, !1);
-            const ss = Ds.getNamedNode(Ks, vs);
-            Ds.detachTransformNodeIfFound(ws, Ks, ss)
+            of Jx) {
+            null !== ox && (0, rx.hb)(this.shownBones, ox), Dx(Kx, !1);
+            const xx = hx.getNamedNode(cx, Sx);
+            hx.detachTransformNodeIfFound(Kx, cx, xx)
           }
-        this.attachmentsByType[ss] = [];
-        const Fs = (0, ws.p)(ss, Qs);
-        if (null !== Fs && void 0 !== Fs && null !== (fs = Fs.attachments) && void 0 !== fs && fs.length)
-          for (const Ts of Fs.attachments) {
-            let fs;
+        this.attachmentsByType[xx] = [];
+        const tx = (0, Kx.f)(xx, Hx);
+        if (null !== tx && void 0 !== tx && null !== (Ox = tx.attachments) && void 0 !== Ox && Ox.length)
+          for (const rx of tx.attachments) {
+            let Ox;
             try {
-              fs = await this.loadModel(Ts.modelGlb, Ts.texture, Ts.animation)
+              Ox = await this.loadModel(rx.modelGlb, rx.texture, rx.animation)
             } catch {
               continue
             }
-            if (this.cosmeticNames[ss] !== Qs) return;
-            const ws = fs.nodesByName.get(Ts.modelNode);
-            ws ? (as(ws, Ts, Ds, Ks), this.attachmentsByType[ss].push({
-              mesh: ws,
-              destNode: Ts.destNode,
-              bones: fs.bones
-            }), null !== fs.bones && this.shownBones.push(fs.bones)) : console.error(`Preview attachment node ${Ts.modelNode} not found in ${Ts.modelGlb}`)
+            if (this.cosmeticNames[xx] !== Hx) return;
+            const Kx = Ox.nodesByName.get(rx.modelNode);
+            Kx ? (ix(Kx, rx, hx, cx), this.attachmentsByType[xx].push({
+              mesh: Kx,
+              destNode: rx.destNode,
+              bones: Ox.bones
+            }), null !== Ox.bones && this.shownBones.push(Ox.bones)) : console.error(`Preview attachment node ${rx.modelNode} not found in ${rx.modelGlb}`)
           }
       }
-      writePoses(ss) {
-        for (const Qs of this.shownBones) Qs.write(ss)
+      writePoses(xx) {
+        for (const Hx of this.shownBones) Hx.write(xx)
       }
     }
   },
-  43391: (ss, Qs, fs) => {
-    fs.r(Qs), fs.d(Qs, {
-      openCharacterPreview: () => ZQ
+  43778: (xx, Hx, Ox) => {
+    Ox.r(Hx), Ox.d(Hx, {
+      openCharacterPreview: () => FH
     });
-    var Ts = fs(40118),
-      ws = fs(2438),
-      Ds = fs(629),
-      Ks = fs(39115),
-      ls = fs(3178),
-      Fs = fs(39106),
-      vs = fs(42227),
-      Us = fs(42484),
-      Hs = fs(43311),
-      as = fs(39044),
-      Bs = fs(42632),
-      Os = fs(39164),
-      As = fs(42650),
-      Ms = fs(43352),
-      ys = fs(39038),
-      es = fs(43333),
-      ns = fs(43327),
-      Ns = fs(39230),
-      cs = fs(40810),
-      Gs = fs(41205),
-      Cs = fs(41231),
-      ks = fs(41227),
-      hs = fs(41207),
-      Zs = fs(4600),
-      Ls = fs(39539);
-    const ds = [0, 1, 0];
-    class ts {
-      constructor(ss) {
-        this.node = ss, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
-        for (const Qs of ss.getChildTransformNodes()) this.nodesByName.set(Qs.name, Qs), this.rests.set(Qs.name, (0, Ls.j)(Qs))
+    var rx = Ox(40454),
+      Kx = Ox(2650),
+      hx = Ox(716),
+      cx = Ox(39501),
+      Jx = Ox(3319),
+      tx = Ox(39487),
+      Sx = Ox(42528),
+      Dx = Ox(42841),
+      ox = Ox(43685),
+      ix = Ox(39424),
+      Xx = Ox(43009),
+      Ix = Ox(39549),
+      jx = Ox(43021),
+      Nx = Ox(43736),
+      Ax = Ox(39417),
+      fx = Ox(43712),
+      Tx = Ox(43704),
+      ax = Ox(39612),
+      Px = Ox(41129),
+      zx = Ox(41511),
+      Wx = Ox(41544),
+      Yx = Ox(41538),
+      Fx = Ox(41515),
+      ux = Ox(4662),
+      dx = Ox(39892);
+    const Gx = [0, 1, 0];
+    class bx {
+      constructor(xx) {
+        this.node = xx, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
+        for (const Hx of xx.getChildTransformNodes()) this.nodesByName.set(Hx.name, Hx), this.rests.set(Hx.name, (0, dx.j)(Hx))
       }
-      play(ss, Qs) {
-        const fs = this.clip(ss);
-        fs && (fs.pose.pose(Qs), (0, Ls.t)(fs.pose, fs.nodes))
+      play(xx, Hx) {
+        const Ox = this.clip(xx);
+        Ox && (Ox.pose.pose(Hx), (0, dx.q)(Ox.pose, Ox.nodes))
       }
-      clip(ss) {
-        let Qs = this.clips.get(ss);
-        if (void 0 === Qs) {
-          const fs = (0, Ls.n)(ss, (ss => {
-            var Qs;
-            return null !== (Qs = this.rests.get(ss)) && void 0 !== Qs ? Qs : null
+      clip(xx) {
+        let Hx = this.clips.get(xx);
+        if (void 0 === Hx) {
+          const Ox = (0, dx.k)(xx, (xx => {
+            var Hx;
+            return null !== (Hx = this.rests.get(xx)) && void 0 !== Hx ? Hx : null
           }));
-          Qs = fs && {
-            pose: fs,
-            nodes: fs.boneNames.map((ss => this.nodesByName.get(ss)))
-          }, this.clips.set(ss, Qs)
+          Hx = Ox && {
+            pose: Ox,
+            nodes: Ox.boneNames.map((xx => this.nodesByName.get(xx)))
+          }, this.clips.set(xx, Hx)
         }
-        return Qs
+        return Hx
       }
     }
 
-    function rs(ss) {
-      let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      return new as.rO(ss[0] * Qs, ss[1] * Qs, ss[2] * Qs)
+    function Mx(xx) {
+      let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      return new ix.hj(xx[0] * Hx, xx[1] * Hx, xx[2] * Hx)
     }
-    class us {
-      constructor(ss, Qs) {
-        this.qA = ss, this.scale = Qs, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
+    class Qx {
+      constructor(xx, Hx) {
+        this.oN = xx, this.scale = Hx, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
       }
-      async setPet(ss) {
-        var Qs;
-        this.petName = ss, null === (Qs = this.shownPet) || void 0 === Qs || Qs.node.JG(!1), this.shownPet = null;
-        const fs = (0, Gs.k)(ss);
-        if (!fs) return;
-        let Ts;
+      async setPet(xx) {
+        var Hx;
+        this.petName = xx, null === (Hx = this.shownPet) || void 0 === Hx || Hx.node.aY(!1), this.shownPet = null;
+        const Ox = (0, zx.h)(xx);
+        if (!Ox) return;
+        let rx;
         try {
-          Ts = await this.petNode(fs.model)
+          rx = await this.petNode(Ox.model)
         } catch {
           return
         }
-        this.petName === ss && (Ts.node.JG(!0), this.shownPet = Ts)
+        this.petName === xx && (rx.node.aY(!0), this.shownPet = rx)
       }
-      setAura(ss) {
-        const Qs = (0, Gs.i)(ss);
-        return ss === this.auraName && Qs === this.auraTuning || (this.auraName = ss, this.auraTuning = Qs, this.auraDrawn = this.showAura(ss, Qs)), this.auraDrawn
+      setAura(xx) {
+        const Hx = (0, zx.f)(xx);
+        return xx === this.auraName && Hx === this.auraTuning || (this.auraName = xx, this.auraTuning = Hx, this.auraDrawn = this.showAura(xx, Hx)), this.auraDrawn
       }
-      async showAura(ss, Qs) {
-        var fs, Ts, ws;
-        const Ds = ++this.auraSeq;
-        if (null === (fs = this.aura) || void 0 === fs || fs.dispose(!1), this.aura = null, !Qs) return;
-        const Ks = await (0, cs.j)().catch((Qs => (console.error(`Couldn't load the preview's particles for ${ss}:`, Qs), null)));
-        if (!Ks || Ds !== this.auraSeq) return;
+      async showAura(xx, Hx) {
+        var Ox, rx, Kx;
+        const hx = ++this.auraSeq;
+        if (null === (Ox = this.aura) || void 0 === Ox || Ox.dispose(!1), this.aura = null, !Hx) return;
+        const cx = await (0, Px.i)().catch((Hx => (console.error(`Couldn't load the preview's particles for ${xx}:`, Hx), null)));
+        if (!cx || hx !== this.auraSeq) return;
         const {
-          scale: ls
+          scale: Jx
         } = this, {
-          opts: Fs,
-          half: vs
-        } = (0, ks.c)(Qs), Us = Ks(this.qA, `aura|${ss}`, Fs.gH), Hs = this.particleTexture(Qs.particles.texture);
-        Us.texture = Hs, (0, hs.c)(Us, {
-          ...Fs,
-          minSize: Fs.minSize * ls,
-          maxSize: Fs.maxSize * ls,
-          minEmitPower: Fs.minEmitPower * ls,
-          maxEmitPower: Fs.maxEmitPower * ls,
-          gravity: Fs.gravity && [Fs.gravity[0] * ls, Fs.gravity[1] * ls, Fs.gravity[2] * ls]
-        }), Us.emitRate = Fs.emitRate, Us.createBoxEmitter(rs(null !== (Ts = Fs.dir1) && void 0 !== Ts ? Ts : ds), rs(null !== (ws = Fs.dir2) && void 0 !== ws ? ws : ds), rs(vs, -ls), rs(vs, ls));
-        const [Bs, Os, As] = Qs.offset;
-        Us.emitter = new as.rO(Bs * ls, (Os - 1) * ls, As * ls), Us.start(), this.aura = Us;
-        const Ms = Hs.mirror;
-        Ms.isReady() || Ms.loadingError || await new Promise((Qs => {
-          Ms.onLoadObservable.addOnce((() => {
-            Qs()
-          })), Ms.getInternalTexture().onErrorObservable.addOnce((fs => {
+          opts: tx,
+          half: Sx
+        } = (0, Yx.d)(Hx), Dx = cx(this.oN, `aura|${xx}`, tx.ji), ox = this.particleTexture(Hx.particles.texture);
+        Dx.texture = ox, (0, Fx.c)(Dx, {
+          ...tx,
+          minSize: tx.minSize * Jx,
+          maxSize: tx.maxSize * Jx,
+          minEmitPower: tx.minEmitPower * Jx,
+          maxEmitPower: tx.maxEmitPower * Jx,
+          gravity: tx.gravity && [tx.gravity[0] * Jx, tx.gravity[1] * Jx, tx.gravity[2] * Jx]
+        }), Dx.emitRate = tx.emitRate, Dx.createBoxEmitter(Mx(null !== (rx = tx.dir1) && void 0 !== rx ? rx : Gx), Mx(null !== (Kx = tx.dir2) && void 0 !== Kx ? Kx : Gx), Mx(Sx, -Jx), Mx(Sx, Jx));
+        const [Xx, Ix, jx] = Hx.offset;
+        Dx.emitter = new ix.hj(Xx * Jx, (Ix - 1) * Jx, jx * Jx), Dx.start(), this.aura = Dx;
+        const Nx = ox.mirror;
+        Nx.isReady() || Nx.loadingError || await new Promise((Hx => {
+          Nx.onLoadObservable.addOnce((() => {
+            Hx()
+          })), Nx.getInternalTexture().onErrorObservable.addOnce((Ox => {
             let {
-              message: Ts
-            } = fs;
-            console.error(`Preview aura ${ss}'s texture failed to load: ${Ts}`), Qs()
+              message: rx
+            } = Ox;
+            console.error(`Preview aura ${xx}'s texture failed to load: ${rx}`), Hx()
           }))
         }))
       }
-      writePose(ss) {
-        var Qs;
+      writePose(xx) {
+        var Hx;
         if (!this.shownPet) return;
-        const fs = (0, Gs.k)(this.petName),
+        const Ox = (0, zx.h)(this.petName),
           {
-            scale: Ts
+            scale: rx
           } = this;
-        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, fs);
-        const [ws, Ds, Ks] = fs.followOffset, {
-          node: ls
+        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, Ox);
+        const [Kx, hx, cx] = Ox.followOffset, {
+          node: Jx
         } = this.shownPet;
-        ls.position.set(ws * Ts, (Ds + (0, Cs.f)(fs, ss) - 1) * Ts, Ks * Ts), ls.rotation.y = fs.yawOffset, ls.cH.yQs(fs.scale * Ts), null !== (Qs = fs.clips) && void 0 !== Qs && Qs.fly && this.shownPet.play(fs.clips.fly, ss)
+        Jx.position.set(Kx * rx, (hx + (0, Wx.f)(Ox, xx) - 1) * rx, cx * rx), Jx.rotation.y = Ox.yawOffset, Jx.Co.NHx(Ox.scale * rx), null !== (Hx = Ox.clips) && void 0 !== Hx && Hx.fly && this.shownPet.play(Ox.clips.fly, xx)
       }
       isolatePet() {
         this.petIsolated = !0
       }
-      writeIsolatedPose(ss, Qs) {
-        var fs, Ts, ws;
+      writeIsolatedPose(xx, Hx) {
+        var Ox, rx, Kx;
         const {
-          node: Ds
-        } = ss;
-        Ds.position.yQs(0), Ds.rotation.y = Qs.yawOffset, Ds.cH.yQs(1);
-        const Ks = null !== (fs = null === (Ts = Qs.clips) || void 0 === Ts ? void 0 : Ts.perch) && void 0 !== fs ? fs : null === (ws = Qs.clips) || void 0 === ws ? void 0 : ws.fly;
-        Ks && ss.play(Ks, 0);
+          node: hx
+        } = xx;
+        hx.position.NHx(0), hx.rotation.y = Hx.yawOffset, hx.Co.NHx(1);
+        const cx = null !== (Ox = null === (rx = Hx.clips) || void 0 === rx ? void 0 : rx.perch) && void 0 !== Ox ? Ox : null === (Kx = Hx.clips) || void 0 === Kx ? void 0 : Kx.fly;
+        cx && xx.play(cx, 0);
         const {
-          min: ls,
-          max: Fs
-        } = Ds.getHierarchyBoundingVectors(!0), vs = 2 * this.scale / (Fs.y - ls.y);
-        Ds.cH.yQs(vs), Ds.position.set(-(ls.x + Fs.x) / 2 * vs, -(ls.y + Fs.y) / 2 * vs, -(ls.z + Fs.z) / 2 * vs)
+          min: Jx,
+          max: tx
+        } = hx.getHierarchyBoundingVectors(!0), Sx = 2 * this.scale / (tx.y - Jx.y);
+        hx.Co.NHx(Sx), hx.position.set(-(Jx.x + tx.x) / 2 * Sx, -(Jx.y + tx.y) / 2 * Sx, -(Jx.z + tx.z) / 2 * Sx)
       }
-      petNode(ss) {
-        let Qs = this.petNodes.get(ss);
-        return Qs || (Qs = (0, es.e)(this.qA, ss, void 0, {
+      petNode(xx) {
+        let Hx = this.petNodes.get(xx);
+        return Hx || (Hx = (0, fx.e)(this.oN, xx, void 0, {
           keepTransforms: !0,
           backFaceCulling: !0
-        }).then((Qs => {
-          const fs = new ns.e(`pet|${ss}`, this.qA);
-          fs.JG(!1);
-          for (const ss of Qs.rootNodes) ss.parent = fs, (0, es.g)(ss, !0);
-          return new ts(fs)
-        }), (Qs => {
-          throw this.petNodes.delete(ss), console.error(`Failed to load preview pet ${ss}:`, Qs), Qs
-        })), this.petNodes.set(ss, Qs)), Qs
+        }).then((Hx => {
+          const Ox = new Tx.e(`pet|${xx}`, this.oN);
+          Ox.aY(!1);
+          for (const xx of Hx.rootNodes) xx.parent = Ox, (0, fx.g)(xx, !0);
+          return new bx(Ox)
+        }), (Hx => {
+          throw this.petNodes.delete(xx), console.error(`Failed to load preview pet ${xx}:`, Hx), Hx
+        })), this.petNodes.set(xx, Hx)), Hx
       }
-      particleTexture(ss) {
-        let Qs = this.particleTextures.get(ss);
-        return Qs || (Qs = (0, Ns.v)(this.qA, (0, Zs.h)(ss)), this.particleTextures.set(ss, Qs)), Qs
+      particleTexture(xx) {
+        let Hx = this.particleTextures.get(xx);
+        return Hx || (Hx = (0, ax.w)(this.oN, (0, ux.f)(xx)), this.particleTextures.set(xx, Hx)), Hx
       }
     }
-    var Is = fs(42789),
-      ps = fs(42802),
-      xs = fs(42819);
+    var mx = Ox(43156),
+      sx = Ox(43165),
+      nx = Ox(43179);
 
-    function qs(ss) {
-      const Qs = [],
-        fs = [],
-        Ts = [],
-        ws = [],
-        Ds = void 0 !== ss.width ? ss.width : void 0 !== ss.size ? ss.size : 1,
-        Ks = void 0 !== ss.height ? ss.height : void 0 !== ss.size ? ss.size : 1,
-        ls = 0 === ss.sideOrientation ? 0 : ss.sideOrientation || ps.d.DEFAULTSIDE,
-        Fs = Ds / 2,
-        vs = Ks / 2;
-      fs.push(-Fs, -vs, 0), Ts.push(0, 0, -1), ws.push(0, xs.b ? 1 : 0), fs.push(Fs, -vs, 0), Ts.push(0, 0, -1), ws.push(1, xs.b ? 1 : 0), fs.push(Fs, vs, 0), Ts.push(0, 0, -1), ws.push(1, xs.b ? 0 : 1), fs.push(-Fs, vs, 0), Ts.push(0, 0, -1), ws.push(0, xs.b ? 0 : 1), Qs.push(0), Qs.push(1), Qs.push(2), Qs.push(0), Qs.push(2), Qs.push(3), ps.d._ComputeSides(ls, fs, Qs, Ts, ws, ss.frontUVs, ss.backUVs);
-      const Us = new ps.d;
-      return Us.indices = Qs, Us.positions = fs, Us.normals = Ts, Us.uvs = ws, Us
+    function lx(xx) {
+      const Hx = [],
+        Ox = [],
+        rx = [],
+        Kx = [],
+        hx = void 0 !== xx.width ? xx.width : void 0 !== xx.size ? xx.size : 1,
+        cx = void 0 !== xx.height ? xx.height : void 0 !== xx.size ? xx.size : 1,
+        Jx = 0 === xx.sideOrientation ? 0 : xx.sideOrientation || sx.d.DEFAULTSIDE,
+        tx = hx / 2,
+        Sx = cx / 2;
+      Ox.push(-tx, -Sx, 0), rx.push(0, 0, -1), Kx.push(0, nx.c ? 1 : 0), Ox.push(tx, -Sx, 0), rx.push(0, 0, -1), Kx.push(1, nx.c ? 1 : 0), Ox.push(tx, Sx, 0), rx.push(0, 0, -1), Kx.push(1, nx.c ? 0 : 1), Ox.push(-tx, Sx, 0), rx.push(0, 0, -1), Kx.push(0, nx.c ? 0 : 1), Hx.push(0), Hx.push(1), Hx.push(2), Hx.push(0), Hx.push(2), Hx.push(3), sx.d._ComputeSides(Jx, Ox, Hx, rx, Kx, xx.frontUVs, xx.backUVs);
+      const Dx = new sx.d;
+      return Dx.indices = Hx, Dx.positions = Ox, Dx.normals = rx, Dx.uvs = Kx, Dx
     }
 
-    function ms(ss) {
-      let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const Ts = new Is.d(ss, fs);
-      Qs.sideOrientation = Is.d._GetDefaultSideOrientation(Qs.sideOrientation), Ts._originalBuilderSideOrientation = Qs.sideOrientation;
-      return qs(Qs).applyToMesh(Ts, Qs.updatable), Qs.sourcePlane && (Ts.translate(Qs.sourcePlane.normal, -Qs.sourcePlane.d), Ts.setDirection(Qs.sourcePlane.normal.scale(-1))), Ts
+    function ex(xx) {
+      let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        Ox = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const rx = new mx.c(xx, Ox);
+      Hx.sideOrientation = mx.c._GetDefaultSideOrientation(Hx.sideOrientation), rx._originalBuilderSideOrientation = Hx.sideOrientation;
+      return lx(Hx).applyToMesh(rx, Hx.updatable), Hx.sourcePlane && (rx.translate(Hx.sourcePlane.normal, -Hx.sourcePlane.d), rx.setDirection(Hx.sourcePlane.normal.scale(-1))), rx
     }
-    let is = !1;
-    is || (is = !0, ps.d.CreatePlane = qs, Is.d.CreatePlane = (ss, Qs, fs, Ts, ws) => ms(ss, {
-      size: Qs,
-      width: Qs,
-      height: Qs,
-      sideOrientation: ws,
-      updatable: Ts
-    }, fs));
-    var Vs = fs(43387),
-      Es = fs(43375),
-      zs = fs(37989),
-      Ys = fs(38005),
-      gs = fs(38085),
-      bs = fs(40929),
-      Ws = fs(40947),
-      Xs = fs(40932);
-    class Rs {
-      constructor(ss, Qs) {
-        this.scale = Qs, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new Vs.d("previewNametag", this.canvas, ss, !1, Ms.b.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0, this.texture.update(), this.texture.isBlocking = !1;
-        const fs = new As.StandardMaterial("previewNametag", ss);
-        fs.diffuseTexture = this.texture, fs.useAlphaFromDiffuseTexture = !0, fs.emissiveColor = Os.Color3.White(), fs.disableLighting = !0, this.plane = ms("previewNametag", {
+    let px = !1;
+    px || (px = !0, sx.d.CreatePlane = lx, mx.c.CreatePlane = (xx, Hx, Ox, rx, Kx) => ex(xx, {
+      size: Hx,
+      width: Hx,
+      height: Hx,
+      sideOrientation: Kx,
+      updatable: rx
+    }, Ox));
+    var Ex = Ox(43772),
+      Rx = Ox(43763),
+      Ux = Ox(38304),
+      qx = Ox(38315),
+      Lx = Ox(38395),
+      Vx = Ox(41240),
+      wx = Ox(41256),
+      Bx = Ox(41248);
+    class Zx {
+      constructor(xx, Hx) {
+        this.scale = Hx, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new Ex.e("previewNametag", this.canvas, xx, !1, Nx.d.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0, this.texture.update(), this.texture.isBlocking = !1;
+        const Ox = new jx.StandardMaterial("previewNametag", xx);
+        Ox.diffuseTexture = this.texture, Ox.useAlphaFromDiffuseTexture = !0, Ox.emissiveColor = Ix.Color3.White(), Ox.disableLighting = !0, this.plane = ex("previewNametag", {
           size: 1
-        }, ss), this.plane.material = fs, this.plane.billboardMode = Es.d.BILLBOARDMODE_ALL, this.plane.renderingGroupId = Xs.e, this.plane.iA = !1, this.plane.JG(!1)
+        }, xx), this.plane.material = Ox, this.plane.billboardMode = Rx.e.BILLBOARDMODE_ALL, this.plane.renderingGroupId = Bx.c, this.plane.XN = !1, this.plane.aY(!1)
       }
-      set(ss) {
-        var Qs;
-        if (ss !== this.shown) {
-          if (this.shown = ss, null === (Qs = this.stopRedrawing) || void 0 === Qs || Qs.call(this), this.stopRedrawing = null, null === ss || void 0 === ss || !ss.name) return this.heightPx = 0, void this.plane.JG(!1);
-          gs.h.untilLoadedFor(ss.name).then((() => {
-            this.shown === ss && (this.draw(ss), this.stopRedrawing = (0, gs.g)((() => {
-              this.draw(ss)
+      set(xx) {
+        var Hx;
+        if (xx !== this.shown) {
+          if (this.shown = xx, null === (Hx = this.stopRedrawing) || void 0 === Hx || Hx.call(this), this.stopRedrawing = null, null === xx || void 0 === xx || !xx.name) return this.heightPx = 0, void this.plane.aY(!1);
+          Lx.n.untilLoadedFor(xx.name).then((() => {
+            this.shown === xx && (this.draw(xx), this.stopRedrawing = (0, Lx.j)((() => {
+              this.draw(xx)
             })))
           }))
         }
       }
-      update(ss, Qs) {
+      update(xx, Hx) {
         if (0 === this.heightPx) return;
-        const fs = -this.scale,
-          Ts = Ws.b + Qs,
-          ws = Ts * this.scale + fs,
-          Ds = ss.position,
-          Ks = Math.hypot(Ds.x, Ds.y - ws, Ds.z) / this.scale,
-          ls = 2 * Ks * Math.tan(ss.fov / 2) * ss.tO().getAspectRatio(ss),
-          Fs = Math.min((0, Ws.c)(Ks), .9 * ls / (bs.f.TEXT_PLANE_RATIO * this.widthPx)),
-          vs = Fs * bs.f.TEXT_PLANE_RATIO * this.heightPx;
-        this.plane.position.set(0, fs + (Ts + .5 * vs - .05) * this.scale, 0);
-        const Us = Fs * bs.f.TEXT_PLANE_RATIO * this.scale;
-        this.plane.cH.set(Us * this.widthPx, Us * this.heightPx, 1)
+        const Ox = -this.scale,
+          rx = wx.b + Hx,
+          Kx = rx * this.scale + Ox,
+          hx = xx.position,
+          cx = Math.hypot(hx.x, hx.y - Kx, hx.z) / this.scale,
+          Jx = 2 * cx * Math.tan(xx.fov / 2) * xx.rj().getAspectRatio(xx),
+          tx = Math.min((0, wx.d)(cx), .9 * Jx / (Vx.e.TEXT_PLANE_RATIO * this.widthPx)),
+          Sx = tx * Vx.e.TEXT_PLANE_RATIO * this.heightPx;
+        this.plane.position.set(0, Ox + (rx + .5 * Sx - .05) * this.scale, 0);
+        const Dx = tx * Vx.e.TEXT_PLANE_RATIO * this.scale;
+        this.plane.Co.set(Dx * this.widthPx, Dx * this.heightPx, 1)
       }
-      draw(ss) {
-        const Qs = (0, zs.b)(this.canvas),
-          fs = (0, Ys.b)({
-            name: ss.name,
-            ranks: ss.ranks,
-            colour: ss.nameColour,
+      draw(xx) {
+        const Hx = (0, Ux.e)(this.canvas),
+          Ox = (0, qx.c)({
+            name: xx.name,
+            ranks: xx.ranks,
+            colour: xx.nameColour,
             mesh: !0
-          }, Qs, gs.m);
-        if (null === fs) return this.heightPx = 0, void this.plane.JG(!1);
-        this.texture.scaleTo(Math.ceil(2 * fs.width), Math.ceil(2 * fs.height)), Qs.scale(2, 2), fs.draw(Qs), this.texture.update(), this.widthPx = fs.width, this.heightPx = fs.height, this.plane.JG(!0)
+          }, Hx, Lx.z);
+        if (null === Ox) return this.heightPx = 0, void this.plane.aY(!1);
+        this.texture.scaleTo(Math.ceil(2 * Ox.width), Math.ceil(2 * Ox.height)), Hx.scale(2, 2), Ox.draw(Hx), this.texture.update(), this.widthPx = Ox.width, this.heightPx = Ox.height, this.plane.aY(!0)
       }
     }
-    var Ps = fs(202);
-    const os = {
+    var gx = Ox(224);
+    const Cx = {
         hat: {
           hat_0_0: 141,
           hat_0_1: 141,
@@ -559,298 +559,298 @@ export const modules = {
           back_11: 135
         }
       },
-      Ss = Ws.b - .05;
-    class sQ {
-      constructor(ss, Qs, fs) {
-        this.camera = ss, this.scale = Qs, this.pitch = fs, this.worn = new Map, this.fits = !1, this.nametagRise = 0, this.applied = 0
+      kx = wx.b - .05;
+    class yx {
+      constructor(xx, Hx, Ox) {
+        this.camera = xx, this.scale = Hx, this.pitch = Ox, this.worn = new Map, this.fits = !1, this.nametagRise = 0, this.applied = 0
       }
       get rise() {
         return this.nametagRise
       }
-      wear(ss, Qs) {
-        this.worn.set(ss, Qs), this.raise()
+      wear(xx, Hx) {
+        this.worn.set(xx, Hx), this.raise()
       }
-      setFits(ss) {
-        this.fits = ss, this.raise()
+      setFits(xx) {
+        this.fits = xx, this.raise()
       }
-      orbit(ss) {
-        this.raiseTo(0), ss(), this.raise()
+      orbit(xx) {
+        this.raiseTo(0), xx(), this.raise()
       }
       raise() {
-        let ss = 0;
-        for (const [fs, Ts] of this.worn) {
-          var Qs;
-          ss = Math.max(ss, null !== (Qs = (0, Ps.b)(os[fs], Ts)) && void 0 !== Qs ? Qs : 0)
+        let xx = 0;
+        for (const [Ox, rx] of this.worn) {
+          var Hx;
+          xx = Math.max(xx, null !== (Hx = (0, gx.b)(Cx[Ox], rx)) && void 0 !== Hx ? Hx : 0)
         }
-        this.nametagRise = this.fits ? Math.max(0, ss / 64 + .1 - Ss) : 0, this.raiseTo(this.nametagRise * this.scale)
+        this.nametagRise = this.fits ? Math.max(0, xx / 64 + .1 - kx) : 0, this.raiseTo(this.nametagRise * this.scale)
       }
-      raiseTo(ss) {
+      raiseTo(xx) {
         const {
-          fov: Qs
-        } = this.camera, fs = this.pitch, Ts = ss => Math.cos(fs) + Math.sin(fs) * Math.tan(fs - Math.PI / 2 + ss), ws = (ss - this.applied) / (Ts(Qs / 2) - Ts(-Qs / 2));
-        this.camera.radius += ws, this.camera.target.y -= ws * Ts(-Qs / 2), this.applied = ss
+          fov: Hx
+        } = this.camera, Ox = this.pitch, rx = xx => Math.cos(Ox) + Math.sin(Ox) * Math.tan(Ox - Math.PI / 2 + xx), Kx = (xx - this.applied) / (rx(Hx / 2) - rx(-Hx / 2));
+        this.camera.radius += Kx, this.camera.target.y -= Kx * rx(-Hx / 2), this.applied = xx
       }
     }
-    var QQ = fs(39125),
-      fQ = (fs(43335), fs(42871), fs(43341), fs(35797)),
-      TQ = fs(37980),
-      wQ = fs(43398);
-    let DQ, KQ, lQ, FQ, vQ, UQ, HQ, aQ, BQ, OQ, AQ, MQ, yQ;
-    const eQ = 8.33,
-      nQ = document.createElement("canvas");
-    async function NQ() {
-      await new Promise((ss => {
+    var vx = Ox(39512),
+      xH = (Ox(43719), Ox(43233), Ox(43721), Ox(36047)),
+      HH = Ox(38296),
+      OH = Ox(43782);
+    let rH, KH, hH, cH, JH, tH, SH, DH, oH, iH, XH, IH, jH;
+    const NH = 8.33,
+      AH = document.createElement("canvas");
+    async function fH() {
+      await new Promise((xx => {
         setTimeout((() => {
-          ss()
+          xx()
         }), 100)
       }))
     }
-    nQ.classList.add("CharCustomisationPreviewCanvas");
-    const cQ = {};
+    AH.classList.add("CharCustomisationPreviewCanvas");
+    const TH = {};
 
-    function GQ(ss, Qs) {
-      if (!FQ) return;
-      const Ks = (0, ws.h)();
-      if (Ks.xI(!1), Ts.d.Player.meshApi.updatePlayerCosmetic(Ks.qm, HQ, ss, Qs, !0), MQ.wear(ss, Qs), "cape" === ss)
-        if (Qs === Ds.c) vQ.JG(!1);
+    function aH(xx, Hx) {
+      if (!cH) return;
+      const cx = (0, Kx.f)();
+      if (cx.bR(!1), rx.d.Player.meshApi.updatePlayerCosmetic(cx.sL, SH, xx, Hx, !0), IH.wear(xx, Hx), "cape" === xx)
+        if (Hx === hx.d) JH.aY(!1);
         else {
-          vQ.JG(!0);
-          vQ.material.diffuseTexture = new Ms.b(fs(40880)(`./cape_${Qs}.png`), vQ.Rm(), {
+          JH.aY(!0);
+          JH.material.diffuseTexture = new Nx.d(Ox(41182)(`./cape_${Hx}.png`), JH.qL(), {
             invertY: !1,
-            samplingMode: Ms.b.NEAREST_NEAREST_MIPLINEAR
+            samplingMode: Nx.d.NEAREST_NEAREST_MIPLINEAR
           })
         }
-      "pet" === ss ? cQ.pet = OQ.setPet(Qs) : "aura" === ss ? cQ.aura = OQ.setAura(Qs) : cQ[ss] = BQ.update(ss, Qs)
+      "pet" === xx ? TH.pet = iH.setPet(Hx) : "aura" === xx ? TH.aura = iH.setAura(Hx) : TH[xx] = oH.update(xx, Hx)
     }
 
-    function jQ(ss, Qs) {
-      const [fs, Ts] = (0, TQ.f)(ss, Qs, window.devicePixelRatio);
-      DQ.setSize(Math.max(fs, Math.floor(ss)), Math.max(Ts, Math.floor(Qs)))
+    function PH(xx, Hx) {
+      const [Ox, rx] = (0, HH.i)(xx, Hx, window.devicePixelRatio);
+      rH.setSize(Math.max(Ox, Math.floor(xx)), Math.max(rx, Math.floor(Hx)))
     }
-    let CQ = 0;
-    class kQ {
-      constructor(ss, Qs) {
-        var fs;
-        this.framing = Qs, this.ready = yQ, this.dev = {
-          canvas: () => nQ,
-          captureFrame: ss => (0, wQ.e)((() => this.closed ? null : nQ), (ss => {
-            const Qs = lQ.onAfterRenderObservable.addOnce(ss);
+    let zH = 0;
+    class WH {
+      constructor(xx, Hx) {
+        var Ox;
+        this.framing = Hx, this.ready = jH, this.dev = {
+          canvas: () => AH,
+          captureFrame: xx => (0, OH.b)((() => this.closed ? null : AH), (xx => {
+            const Hx = hH.onAfterRenderObservable.addOnce(xx);
             return () => {
-              lQ.onAfterRenderObservable.remove(Qs)
+              hH.onAfterRenderObservable.remove(Hx)
             }
-          }), ss),
-          isolateHead(ss) {
-            const Qs = UQ.getNodeNames(HQ);
-            for (let fs = 0; fs < Qs.length; fs++) "HeadMesh" !== Qs[fs] && "__root__" !== Qs[fs] && "TorsoNode" !== Qs[fs] && UQ.setNodeEnabled(HQ, fs, !1);
-            if (ss) {
-              const ss = UQ.getNamedNode(HQ, "HeadMesh");
-              UQ.setNodeDisableColorWrite(HQ, ss, !0, (ss => {
-                const Qs = new As.StandardMaterial(`${ss.name}_depthOnly`, ss.Rm());
-                return Qs.disableColorWrite = !0, Qs
+          }), xx),
+          isolateHead(xx) {
+            const Hx = tH.getNodeNames(SH);
+            for (let Ox = 0; Ox < Hx.length; Ox++) "HeadMesh" !== Hx[Ox] && "__root__" !== Hx[Ox] && "TorsoNode" !== Hx[Ox] && tH.setNodeEnabled(SH, Ox, !1);
+            if (xx) {
+              const xx = tH.getNamedNode(SH, "HeadMesh");
+              tH.setNodeDisableColorWrite(SH, xx, !0, (xx => {
+                const Hx = new jx.StandardMaterial(`${xx.name}_depthOnly`, xx.qL());
+                return Hx.disableColorWrite = !0, Hx
               }))
             }
-            UQ.setPosition(HQ, 0, -12, 0), AQ.set(null), GQ("pet", "pet_none"), GQ("aura", "aura_none")
+            tH.setPosition(SH, 0, -12, 0), XH.set(null), aH("pet", "pet_none"), aH("aura", "aura_none")
           },
-          fitOutfit: ss => {
-            MQ.setFits(ss && "player" === this.framing)
+          fitOutfit: xx => {
+            IH.setFits(xx && "player" === this.framing)
           },
           isolatePet() {
-            const ss = UQ.getNodeNames(HQ).length;
-            for (let Qs = 0; Qs < ss; Qs++) UQ.setNodeEnabled(HQ, Qs, !1);
-            vQ.JG(!1), GQ("aura", "aura_none"), AQ.set(null), OQ.isolatePet()
+            const xx = tH.getNodeNames(SH).length;
+            for (let Hx = 0; Hx < xx; Hx++) tH.setNodeEnabled(SH, Hx, !1);
+            JH.aY(!1), aH("aura", "aura_none"), XH.set(null), iH.isolatePet()
           }
-        }, this.closed = !1, this.resetCamera(), null === (fs = AQ) || void 0 === fs || fs.set(null);
-        const Ts = ss.getBoundingClientRect();
-        jQ(Ts.width, Ts.height), CQ++, DQ.stopRenderLoop(), DQ.runRenderLoop((() => {
-          var ss, Qs, fs, Ts;
-          null === (ss = aQ) || void 0 === ss || ss.render(DQ.getDeltaTime());
-          const ws = performance.now() / 1e3;
-          null === (Qs = BQ) || void 0 === Qs || Qs.writePoses(ws), null === (fs = OQ) || void 0 === fs || fs.writePose(ws), null === (Ts = AQ) || void 0 === Ts || Ts.update(KQ, MQ.rise), lQ.render()
+        }, this.closed = !1, this.resetCamera(), null === (Ox = XH) || void 0 === Ox || Ox.set(null);
+        const rx = xx.getBoundingClientRect();
+        PH(rx.width, rx.height), zH++, rH.stopRenderLoop(), rH.runRenderLoop((() => {
+          var xx, Hx, Ox, rx;
+          null === (xx = DH) || void 0 === xx || xx.render(rH.getDeltaTime());
+          const Kx = performance.now() / 1e3;
+          null === (Hx = oH) || void 0 === Hx || Hx.writePoses(Kx), null === (Ox = iH) || void 0 === Ox || Ox.writePose(Kx), null === (rx = XH) || void 0 === rx || rx.update(KH, IH.rise), hH.render()
         }))
       }
       isReady() {
-        return !!FQ
+        return !!cH
       }
-      setCosmetic(ss, Qs) {
-        GQ(ss, Qs)
+      setCosmetic(xx, Hx) {
+        aH(xx, Hx)
       }
-      setNametag(ss) {
-        var Qs;
-        null === (Qs = AQ) || void 0 === Qs || Qs.set(ss)
+      setNametag(xx) {
+        var Hx;
+        null === (Hx = XH) || void 0 === Hx || Hx.set(xx)
       }
-      playEmote(ss) {
-        if (!aQ) return;
-        if (!ss) return void aQ.stopAnimation(Fs.d.Emote);
-        const Qs = (0, Ks.f)((0, ls.g)(ss).animation);
-        aQ.startAnimation(Qs, Fs.d.Emote, 0, ls.d)
+      playEmote(xx) {
+        if (!DH) return;
+        if (!xx) return void DH.stopAnimation(tx.d.Emote);
+        const Hx = (0, cx.e)((0, Jx.m)(xx).animation);
+        DH.startAnimation(Hx, tx.d.Emote, 0, Jx.e)
       }
-      async untilDrawn(ss) {
-        if (await NQ(), "cape" === ss && vQ) {
-          const ss = vQ.material,
-            Qs = null === ss || void 0 === ss ? void 0 : ss.diffuseTexture;
-          Qs && !Qs.isReady() && (await new Promise((ss => {
-            Qs.onLoadObservable.addOnce((() => {
-              ss()
+      async untilDrawn(xx) {
+        if (await fH(), "cape" === xx && JH) {
+          const xx = JH.material,
+            Hx = null === xx || void 0 === xx ? void 0 : xx.diffuseTexture;
+          Hx && !Hx.isReady() && (await new Promise((xx => {
+            Hx.onLoadObservable.addOnce((() => {
+              xx()
             }))
-          })), await NQ())
+          })), await fH())
         }
-        cQ[ss] && (await cQ[ss], await NQ()), await lQ.whenReadyAsync(), await new Promise((ss => {
-          lQ.onAfterRenderObservable.addOnce((() => {
-            ss()
+        TH[xx] && (await TH[xx], await fH()), await hH.whenReadyAsync(), await new Promise((xx => {
+          hH.onAfterRenderObservable.addOnce((() => {
+            xx()
           }))
         }))
       }
-      setOrbit(ss) {
-        hQ(ss)
+      setOrbit(xx) {
+        YH(xx)
       }
       resetCamera() {
-        KQ.inertialAlphaOffset = 0, KQ.inertialBetaOffset = 0, KQ.inertialRadiusOffset = 0, MQ.setFits("player" === this.framing), hQ(fQ.e[this.framing])
+        KH.inertialAlphaOffset = 0, KH.inertialBetaOffset = 0, KH.inertialRadiusOffset = 0, IH.setFits("player" === this.framing), YH(xH.e[this.framing])
       }
-      resize(ss, Qs) {
-        jQ(ss, Qs)
+      resize(xx, Hx) {
+        PH(xx, Hx)
       }
       close() {
-        var ss;
-        this.closed || (this.closed = !0, CQ--, 0 === CQ && (DQ.stopRenderLoop(), null === (ss = AQ) || void 0 === ss || ss.set(null)))
+        var xx;
+        this.closed || (this.closed = !0, zH--, 0 === zH && (rH.stopRenderLoop(), null === (xx = XH) || void 0 === xx || xx.set(null)))
       }
     }
 
-    function hQ(ss) {
+    function YH(xx) {
       let {
-        yaw: Qs,
-        pitch: fs,
-        radius: Ts,
-        target: ws
-      } = ss;
-      MQ.orbit((() => {
-        KQ.alpha = Qs, KQ.beta = fs, Ts && (KQ.radius = Ts), ws && KQ.target.set(ws[0], ws[1], ws[2])
+        yaw: Hx,
+        pitch: Ox,
+        radius: rx,
+        target: Kx
+      } = xx;
+      IH.orbit((() => {
+        KH.alpha = Hx, KH.beta = Ox, rx && (KH.radius = rx), Kx && KH.target.set(Kx[0], Kx[1], Kx[2])
       }))
     }
 
-    function ZQ(ss, Qs) {
-      return ss.appendChild(nQ), DQ || function() {
-        DQ = new vs.e(nQ, !0, {
+    function FH(xx, Hx) {
+      return xx.appendChild(AH), rH || function() {
+        rH = new Sx.e(AH, !0, {
           preserveDrawingBuffer: !0
         });
-        const ss = (0, ws.h)();
-        DQ.UDs = ss.jH.engine.UDs, lQ = new Us.d(DQ), lQ.clearColor = new Os.e(0, 0, 0, 0), lQ.ambientColor = new Os.Color3(1, 1, 1), KQ = new Hs.c("oM", 0, 0, 1, as.rO.Zero(), lQ), KQ.attachControl(nQ, !0), KQ.panningSensibility = 0, MQ = new sQ(KQ, eQ, fQ.e.player.pitch), yQ = (0, Ts.v)("Player", lQ, !0).then((Qs => {
-          FQ = Qs.meshApi, vQ = Qs.capeMesh, UQ = ss.jH.KV, HQ = (0, Ts.l)("Player", eQ, !0, !0), UQ.setPosition(HQ, 0, -eQ, 0);
-          const fs = UQ.getNamedNode(HQ, "BodyMesh");
-          UQ.attachTransformNode(vQ, HQ, fs), UQ.set(HQ, "aOpacity", 1), UQ.RV(HQ, "aOpacity", 1), BQ = new es.b(lQ, UQ, HQ), OQ = new us(lQ, eQ), AQ = new Rs(lQ, eQ), aQ = new ys.AnimatorState, aQ.Ca = ss, aQ.thinInstMgr = UQ, aQ.lV = HQ, aQ.rws = UQ.Wws(HQ, 0), aQ.modelLifeformType = "Player", aQ.nodeNameAliases = (0, QQ.e)("Player").nodeNameAliases;
-          const ws = vQ.XV().boundingBox;
-          vQ.position.y = ((24 - ws.maximum.y + ws.minimum.y) / 2 - 1 / 32) / eQ, vQ.position.z = -1 / eQ, vQ.rotationQuaternion = null;
-          const Ds = Math.PI / 18,
-            Ks = ws.maximum.y / eQ;
-          vQ.rotation.x = Ds;
-          const ls = Math.cos(Ds),
-            Fs = Math.sin(Ds);
-          vQ.position.y += Ks * (1 - ls) + 0 * Fs, vQ.position.z -= Ks * Fs + 0 * (1 - ls);
-          const vs = new As.StandardMaterial("capeMaterial", vQ.Rm());
-          vQ.material = vs;
-          const Us = new Os.Color3(1, 1, 1);
-          vs.diffuseColor = new Os.Color3, vs.specularColor = new Os.Color3, vs.emissiveColor = new Os.Color3, vs.ambientColor = new Os.Color3, Us.scaleToRef(.43, vs.diffuseColor), Us.scaleToRef(1.75, vs.ambientColor), vs.freeze();
-          const Hs = new Bs.b("light", new as.rO(-.1, 1, -.3), lQ);
-          Hs.diffuse = new Os.Color3(1, 1, 1), Hs.specular = new Os.Color3(1, 1, 1), Hs.groundColor = new Os.Color3(.5, .5, .5)
+        const xx = (0, Kx.f)();
+        rH.hhx = xx.yo.engine.hhx, hH = new Dx.c(rH), hH.clearColor = new Ix.e(0, 0, 0, 0), hH.ambientColor = new Ix.Color3(1, 1, 1), KH = new ox.d("AA", 0, 0, 1, ix.hj.Zero(), hH), KH.attachControl(AH, !0), KH.panningSensibility = 0, IH = new yx(KH, NH, xH.e.player.pitch), jH = (0, rx.x)("Player", hH, !0).then((Hx => {
+          cH = Hx.meshApi, JH = Hx.capeMesh, tH = xx.yo.rV, SH = (0, rx.m)("Player", NH, !0, !0), tH.setPosition(SH, 0, -NH, 0);
+          const Ox = tH.getNamedNode(SH, "BodyMesh");
+          tH.attachTransformNode(JH, SH, Ox), tH.set(SH, "aOpacity", 1), tH.Xw(SH, "aOpacity", 1), oH = new fx.c(hH, tH, SH), iH = new Qx(hH, NH), XH = new Zx(hH, NH), DH = new Ax.AnimatorState, DH.xX = xx, DH.thinInstMgr = tH, DH.KV = SH, DH.dKx = tH.qKx(SH, 0), DH.modelLifeformType = "Player", DH.nodeNameAliases = (0, vx.d)("Player").nodeNameAliases;
+          const Kx = JH.Kw().boundingBox;
+          JH.position.y = ((24 - Kx.maximum.y + Kx.minimum.y) / 2 - 1 / 32) / NH, JH.position.z = -1 / NH, JH.rotationQuaternion = null;
+          const hx = Math.PI / 18,
+            cx = Kx.maximum.y / NH;
+          JH.rotation.x = hx;
+          const Jx = Math.cos(hx),
+            tx = Math.sin(hx);
+          JH.position.y += cx * (1 - Jx) + 0 * tx, JH.position.z -= cx * tx + 0 * (1 - Jx);
+          const Sx = new jx.StandardMaterial("capeMaterial", JH.qL());
+          JH.material = Sx;
+          const Dx = new Ix.Color3(1, 1, 1);
+          Sx.diffuseColor = new Ix.Color3, Sx.specularColor = new Ix.Color3, Sx.emissiveColor = new Ix.Color3, Sx.ambientColor = new Ix.Color3, Dx.scaleToRef(.43, Sx.diffuseColor), Dx.scaleToRef(1.75, Sx.ambientColor), Sx.freeze();
+          const ox = new Xx.e("light", new ix.hj(-.1, 1, -.3), hH);
+          ox.diffuse = new Ix.Color3(1, 1, 1), ox.specular = new Ix.Color3(1, 1, 1), ox.groundColor = new Ix.Color3(.5, .5, .5)
         }))
-      }(), new kQ(ss, Qs)
+      }(), new WH(xx, Hx)
     }
   },
-  43341: (ss, Qs, fs) => {
-    fs.r(Qs), fs.d(Qs, {
-      CapeMaterialPlugin: () => Ns,
-      HueTintMaterialPlugin: () => cs,
-      LifeformMaterialPlugin: () => Gs,
-      OverlayMaterialPlugin: () => Cs
+  43721: (xx, Hx, Ox) => {
+    Ox.r(Hx), Ox.d(Hx, {
+      CapeMaterialPlugin: () => ax,
+      HueTintMaterialPlugin: () => Px,
+      LifeformMaterialPlugin: () => zx,
+      OverlayMaterialPlugin: () => Wx
     });
-    var Ts = fs(43345),
-      ws = fs(40025);
-    class Ds extends((0, Ts.h)(ws.e)) {}(0, Ts.l)(ws.e, Ds);
-    var Ks = fs(39283);
-    class ls extends((0, Ts.h)(Ks.f)) {}(0, Ts.l)(Ks.f, ls);
-    var Fs = fs(39858);
-    class vs extends((0, Ts.h)(Fs.g)) {}(0, Ts.l)(Fs.g, vs);
-    var Us = fs(39310),
-      Hs = fs(42650),
-      as = fs(39307);
-    class Bs extends((0, Ts.h)(as.d)) {
-      constructor(ss, Qs, fs) {
-        super(ss, Qs, fs), (0, Us.j)(ss)
+    var rx = Ox(43726),
+      Kx = Ox(40366);
+    class hx extends((0, rx.g)(Kx.e)) {}(0, rx.j)(Kx.e, hx);
+    var cx = Ox(39676);
+    class Jx extends((0, rx.g)(cx.e)) {}(0, rx.j)(cx.e, Jx);
+    var tx = Ox(40204);
+    class Sx extends((0, rx.g)(tx.f)) {}(0, rx.j)(tx.f, Sx);
+    var Dx = Ox(39699),
+      ox = Ox(43021),
+      ix = Ox(39691);
+    class Xx extends((0, rx.g)(ix.i)) {
+      constructor(xx, Hx, Ox) {
+        super(xx, Hx, Ox), (0, Dx.j)(xx)
       }
-      dispose(ss) {
-        (0, Us.l)(this._material), super.dispose(ss)
+      dispose(xx) {
+        (0, Dx.l)(this._material), super.dispose(xx)
       }
-    }(0, Ts.l)(as.d, Bs), (0, as.e)({
-      disableUnusedSpecularTerm: Ts.d,
-      isLightingDisabled: ss => ss instanceof Hs.StandardMaterial && ss.disableLighting
+    }(0, rx.j)(ix.i, Xx), (0, ix.k)({
+      disableUnusedSpecularTerm: rx.c,
+      isLightingDisabled: xx => xx instanceof ox.StandardMaterial && xx.disableLighting
     });
-    var Os = fs(40766);
-    class As extends((0, Ts.h)(Os.f)) {}(0, Ts.l)(Os.f, As);
-    var Ms = fs(40871),
-      ys = fs(39170),
-      es = fs(40152),
-      ns = fs(39298);
-    class Ns extends((0, Ts.h)(Ms.e)) {}(0, Ts.l)(Ms.e, Ns);
-    class cs extends((0, Ts.h)(ys.b)) {}(0, Ts.l)(ys.b, cs);
-    class Gs extends((0, Ts.h)(es.i)) {}(0, Ts.l)(es.i, Gs);
-    class Cs extends((0, Ts.h)(ns.c)) {}(0, Ts.l)(ns.c, Cs)
+    var Ix = Ox(41076);
+    class jx extends((0, rx.g)(Ix.f)) {}(0, rx.j)(Ix.f, jx);
+    var Nx = Ox(41178),
+      Ax = Ox(39560),
+      fx = Ox(40478),
+      Tx = Ox(39686);
+    class ax extends((0, rx.g)(Nx.b)) {}(0, rx.j)(Nx.b, ax);
+    class Px extends((0, rx.g)(Ax.c)) {}(0, rx.j)(Ax.c, Px);
+    class zx extends((0, rx.g)(fx.p)) {}(0, rx.j)(fx.p, zx);
+    class Wx extends((0, rx.g)(Tx.e)) {}(0, rx.j)(Tx.e, Wx)
   },
-  38108: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => ls,
-      g: () => Ks
+  38420: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => Jx,
+      e: () => cx
     });
-    var Ts = fs(4746);
-    let ws = null,
-      Ds = null;
+    var rx = Ox(4792);
+    let Kx = null,
+      hx = null;
 
-    function Ks() {
-      return Ds ??= fs.e(248).then((() => fs(37962))).then((ss => {
+    function cx() {
+      return hx ??= Ox.e(248).then((() => Ox(38275))).then((xx => {
         let {
-          ITEM_SPRITES: Qs,
-          ITEM_SPRITES_WITHOUT_FILE: fs,
-          ITEM_FILES_WITHOUT_SPRITE: Ds
-        } = ss;
-        ws = function(ss, Qs, fs) {
-          const ws = new Set,
-            Ds = (0, Ts.x)(Qs);
-          let Ks = 0;
-          for (const [Ts, ls] of ss.entries()) Ts === Ds[Ks] ? Ks++ : ws.add(ls);
-          if ("" !== fs)
-            for (const ls of fs.split(Ts.s)) ws.add(ls);
-          return ws
-        }(Qs.split(Ts.s), fs, Ds)
-      }), (ss => {
-        throw Ds = null, ss
-      })), Ds
+          ITEM_SPRITES: Hx,
+          ITEM_SPRITES_WITHOUT_FILE: Ox,
+          ITEM_FILES_WITHOUT_SPRITE: hx
+        } = xx;
+        Kx = function(xx, Hx, Ox) {
+          const Kx = new Set,
+            hx = (0, rx.z)(Hx);
+          let cx = 0;
+          for (const [rx, Jx] of xx.entries()) rx === hx[cx] ? cx++ : Kx.add(Jx);
+          if ("" !== Ox)
+            for (const Jx of Ox.split(rx.s)) Kx.add(Jx);
+          return Kx
+        }(Hx.split(rx.s), Ox, hx)
+      }), (xx => {
+        throw hx = null, xx
+      })), hx
     }
 
-    function ls(ss) {
-      var Qs, fs;
-      return null !== (Qs = null === (fs = ws) || void 0 === fs ? void 0 : fs.has(ss)) && void 0 !== Qs && Qs
+    function Jx(xx) {
+      var Hx, Ox;
+      return null !== (Hx = null === (Ox = Kx) || void 0 === Ox ? void 0 : Ox.has(xx)) && void 0 !== Hx && Hx
     }
   },
-  35648: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => Ds
+  35895: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => hx
     });
-    var Ts = fs(1384);
+    var rx = Ox(1518);
 
-    function ws() {
-      var ss, Qs;
-      return null !== (ss = null === (Qs = screen.orientation) || void 0 === Qs ? void 0 : Qs.type) && void 0 !== ss ? ss : innerWidth > innerHeight ? "landscape" : "portrait"
+    function Kx() {
+      var xx, Hx;
+      return null !== (xx = null === (Hx = screen.orientation) || void 0 === Hx ? void 0 : Hx.type) && void 0 !== xx ? xx : innerWidth > innerHeight ? "landscape" : "portrait"
     }
-    const Ds = new class {
+    const hx = new class {
       constructor() {
         this.holding = !1, this.heldOrientation = "", this.releaseTimer = void 0, this.longHoldTimer = void 0, this.resizers = new Set, this.releaseWhenShown = () => {
           document.hidden || (document.removeEventListener("visibilitychange", this.releaseWhenShown), this.release())
         }
       }
       isHeld() {
-        return this.holding && ws() !== this.heldOrientation && (this.holding = !1), this.holding
+        return this.holding && Kx() !== this.heldOrientation && (this.holding = !1), this.holding
       }
       hold() {
-        this.heldOrientation = ws(), this.holding = !0, clearTimeout(this.releaseTimer), document.removeEventListener("visibilitychange", this.releaseWhenShown), clearTimeout(this.longHoldTimer), this.longHoldTimer = setTimeout((() => {
-          this.holding && (0, Ts.NA)(new Error("Game view size held for 60 s"))
+        this.heldOrientation = Kx(), this.holding = !0, clearTimeout(this.releaseTimer), document.removeEventListener("visibilitychange", this.releaseWhenShown), clearTimeout(this.longHoldTimer), this.longHoldTimer = setTimeout((() => {
+          this.holding && (0, rx.gj)(new Error("Game view size held for 60 s"))
         }), 6e4)
       }
       release() {
@@ -858,132 +858,132 @@ export const modules = {
           if (document.hidden) document.addEventListener("visibilitychange", this.releaseWhenShown);
           else {
             this.holding = !1;
-            for (const ss of this.resizers) ss()
+            for (const xx of this.resizers) xx()
           }
         }), 1e3)
       }
-      heldSizer(ss) {
-        let Qs = !1;
+      heldSizer(xx) {
+        let Hx = !1;
         return () => {
-          if (Qs && this.isHeld()) return null;
-          const fs = ss();
-          return Qs ||= null !== fs, fs
+          if (Hx && this.isHeld()) return null;
+          const Ox = xx();
+          return Hx ||= null !== Ox, Ox
         }
       }
-      onRelease(ss) {
-        return this.resizers.add(ss), () => {
-          this.resizers.delete(ss)
+      onRelease(xx) {
+        return this.resizers.add(xx), () => {
+          this.resizers.delete(xx)
         }
       }
     }
   },
-  37989: (ss, Qs, fs) => {
-    function Ts(ss, Qs, fs) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(ss, Qs).getContext("2d", fs);
-      const Ts = document.createElement("canvas");
-      return Ts.width = ss, Ts.height = Qs, Ts.getContext("2d", fs)
+  38304: (xx, Hx, Ox) => {
+    function rx(xx, Hx, Ox) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(xx, Hx).getContext("2d", Ox);
+      const rx = document.createElement("canvas");
+      return rx.width = xx, rx.height = Hx, rx.getContext("2d", Ox)
     }
 
-    function ws(ss, Qs) {
-      return ss.getContext("2d", Qs)
+    function Kx(xx, Hx) {
+      return xx.getContext("2d", Hx)
     }
-    fs.d(Qs, {
-      b: () => ws,
-      d: () => Ts
+    Ox.d(Hx, {
+      e: () => Kx,
+      f: () => rx
     })
   },
-  43398: (ss, Qs, fs) => {
-    function Ts(ss, Qs, fs) {
-      return new Promise((Ts => {
-        const ws = setTimeout((() => {
-            Ds(), Ts(null)
-          }), fs),
-          Ds = Qs((() => {
-            clearTimeout(ws);
-            const Qs = ss();
-            Ts(null === Qs ? null : function(ss) {
-              if (0 === ss.width || 0 === ss.height) return null;
-              const Qs = document.createElement("canvas");
-              Qs.width = ss.width, Qs.height = ss.height;
-              const fs = Qs.getContext("2d");
-              return fs ? (fs.drawImage(ss, 0, 0), Qs) : null
-            }(Qs))
+  43782: (xx, Hx, Ox) => {
+    function rx(xx, Hx, Ox) {
+      return new Promise((rx => {
+        const Kx = setTimeout((() => {
+            hx(), rx(null)
+          }), Ox),
+          hx = Hx((() => {
+            clearTimeout(Kx);
+            const Hx = xx();
+            rx(null === Hx ? null : function(xx) {
+              if (0 === xx.width || 0 === xx.height) return null;
+              const Hx = document.createElement("canvas");
+              Hx.width = xx.width, Hx.height = xx.height;
+              const Ox = Hx.getContext("2d");
+              return Ox ? (Ox.drawImage(xx, 0, 0), Hx) : null
+            }(Hx))
           }))
       }))
     }
-    fs.d(Qs, {
-      e: () => Ts
+    Ox.d(Hx, {
+      b: () => rx
     })
   },
-  37980: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => Ts,
-      f: () => Ds
+  38296: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => rx,
+      i: () => hx
     });
-    const Ts = 4e5,
-      ws = 2;
+    const rx = 4e5,
+      Kx = 2;
 
-    function Ds(ss, Qs, fs) {
-      let [Ds, Ks] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [ss, Qs], ls = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Ts, Fs = Math.min(Number.isFinite(fs) && fs > 0 ? fs : 1, ws);
-      const vs = Math.max(0, Ds, ss) * Math.max(0, Ks, Qs) * Fs * Fs;
-      return vs > ls && (Fs *= Math.sqrt(ls / vs)), [Math.max(1, Math.floor(Math.max(0, ss) * Fs)), Math.max(1, Math.floor(Math.max(0, Qs) * Fs))]
+    function hx(xx, Hx, Ox) {
+      let [hx, cx] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [xx, Hx], Jx = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : rx, tx = Math.min(Number.isFinite(Ox) && Ox > 0 ? Ox : 1, Kx);
+      const Sx = Math.max(0, hx, xx) * Math.max(0, cx, Hx) * tx * tx;
+      return Sx > Jx && (tx *= Math.sqrt(Jx / Sx)), [Math.max(1, Math.floor(Math.max(0, xx) * tx)), Math.max(1, Math.floor(Math.max(0, Hx) * tx))]
     }
   },
-  38009: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => Gs,
-      g: () => Ls,
-      j: () => ds,
-      m: () => ts
+  38324: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => zx,
+      f: () => dx,
+      h: () => Gx,
+      l: () => bx
     });
-    var Ts = fs(38017),
-      ws = fs(8103),
-      Ds = fs(8181),
-      Ks = fs(38021),
-      ls = fs(38025),
-      Fs = fs(38030),
-      vs = fs(8492),
-      Us = fs(8610),
-      Hs = fs(38034),
-      as = fs(8804),
-      Bs = fs(7941),
-      Os = fs(9037),
-      As = fs(38043),
-      Ms = fs(38052),
-      ys = fs(9068),
-      es = fs(38057),
-      ns = fs(38066),
-      Ns = fs(351);
-    const cs = {
-        redTeam: Ds.d,
-        blueTeam: Ms.h,
-        greenTeam: ns.f,
-        yellowTeam: ys.h,
-        cyanTeam: Fs.g,
-        whiteTeam: Bs.faPlus,
-        pinkTeam: Us.f,
-        grayTeam: Hs.h,
-        blackTeam: As.d,
-        orangeTeam: es.f,
-        lilacTeam: Ks.h,
-        purpleTeam: as.d,
-        magentaTeam: ls.e,
-        brownTeam: Ts.h,
-        limeTeam: ws.faBolt,
-        lightGrayTeam: vs.g,
-        lightBlueTeam: Os.e
+    var rx = Ox(38332),
+      Kx = Ox(8244),
+      hx = Ox(8336),
+      cx = Ox(38339),
+      Jx = Ox(38344),
+      tx = Ox(38348),
+      Sx = Ox(8640),
+      Dx = Ox(8760),
+      ox = Ox(38355),
+      ix = Ox(8967),
+      Xx = Ox(8099),
+      Ix = Ox(9215),
+      jx = Ox(38363),
+      Nx = Ox(38365),
+      Ax = Ox(9235),
+      fx = Ox(38368),
+      Tx = Ox(38376),
+      ax = Ox(409);
+    const Px = {
+        redTeam: hx.g,
+        blueTeam: Nx.g,
+        greenTeam: Tx.i,
+        yellowTeam: Ax.h,
+        cyanTeam: tx.d,
+        whiteTeam: Xx.faPlus,
+        pinkTeam: Dx.c,
+        grayTeam: ox.h,
+        blackTeam: jx.d,
+        orangeTeam: fx.h,
+        lilacTeam: cx.e,
+        purpleTeam: ix.f,
+        magentaTeam: Jx.d,
+        brownTeam: rx.e,
+        limeTeam: Kx.faBolt,
+        lightGrayTeam: Sx.f,
+        lightBlueTeam: Ix.e
       },
-      Gs = Object.fromEntries(Object.values(cs).map((ss => [Cs(ss), ss])));
+      zx = Object.fromEntries(Object.values(Px).map((xx => [Wx(xx), xx])));
 
-    function Cs(ss) {
-      return `team-${ss.iconName}`
+    function Wx(xx) {
+      return `team-${xx.iconName}`
     }
-    const ks = new Map;
-    for (const [rs, us] of Object.entries(cs)) {
-      const ss = Cs(us),
-        Qs = Ns.J[rs];
-      Qs && ks.set(Qs.toLowerCase(), {
-        icon: ss,
+    const Yx = new Map;
+    for (const [Mx, Qx] of Object.entries(Px)) {
+      const xx = Wx(Qx),
+        Hx = ax.H[Mx];
+      Hx && Yx.set(Hx.toLowerCase(), {
+        icon: xx,
         mainRGB: "transparent",
         chatTag: [],
         nameTag: {
@@ -993,117 +993,117 @@ export const modules = {
         visible: !0
       })
     }
-    let hs = !1;
-    const Zs = new Set;
+    let Fx = !1;
+    const ux = new Set;
 
-    function Ls(ss) {
-      if (ss !== hs) {
-        hs = ss;
-        for (const ss of Zs) ss()
+    function dx(xx) {
+      if (xx !== Fx) {
+        Fx = xx;
+        for (const xx of ux) xx()
       }
     }
 
-    function ds(ss) {
-      var Qs;
-      return "string" === typeof ss && hs && null !== (Qs = ks.get(ss.toLowerCase())) && void 0 !== Qs ? Qs : null
+    function Gx(xx) {
+      var Hx;
+      return "string" === typeof xx && Fx && null !== (Hx = Yx.get(xx.toLowerCase())) && void 0 !== Hx ? Hx : null
     }
 
-    function ts(ss) {
-      return Zs.add(ss), () => {
-        Zs.delete(ss)
+    function bx(xx) {
+      return ux.add(xx), () => {
+        ux.delete(xx)
       }
     }
   },
-  10266: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => ws,
-      g: () => Ks,
-      h: () => ls,
-      l: () => Fs
+  10354: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => Kx,
+      f: () => cx,
+      i: () => Jx,
+      m: () => tx
     });
-    var Ts = fs(28);
-    const ws = "touchSprintChanged";
-    let Ds = !0;
+    var rx = Ox(21);
+    const Kx = "touchSprintChanged";
+    let hx = !0;
 
-    function Ks() {
-      return Ds
+    function cx() {
+      return hx
     }
 
-    function ls(ss) {
-      ss !== Ds && (Ds = ss, Ts.k.oU(ws, ss))
+    function Jx(xx) {
+      xx !== hx && (hx = xx, rx.j.ao(Kx, xx))
     }
 
-    function Fs(ss, Qs) {
-      return null !== ss && null !== Qs && ss > Qs
+    function tx(xx, Hx) {
+      return null !== xx && null !== Hx && xx > Hx
     }
   },
-  38090: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => Us,
-      g: () => Fs,
-      h: () => ls,
-      l: () => vs
+  38403: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => Dx,
+      d: () => tx,
+      h: () => Jx,
+      l: () => Sx
     });
-    var Ts = fs(2156);
-    let ws = null,
-      Ds = 0;
-    const Ks = new Set;
+    var rx = Ox(2322);
+    let Kx = null,
+      hx = 0;
+    const cx = new Set;
 
-    function ls() {
-      return ws
+    function Jx() {
+      return Kx
     }
 
-    function Fs() {
-      return Ds
+    function tx() {
+      return hx
     }
 
-    function vs(ss) {
-      ws = ss, Ds++, (0, Ts.c)();
-      for (const Qs of Ks) Qs()
+    function Sx(xx) {
+      Kx = xx, hx++, (0, rx.e)();
+      for (const Hx of cx) Hx()
     }
 
-    function Us(ss) {
-      Ks.add(ss)
+    function Dx(xx) {
+      cx.add(xx)
     }
   },
-  38099: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => Ks,
-      e: () => ls
+  38412: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => cx,
+      e: () => Jx
     });
-    var Ts = fs(38108);
-    let ws = null,
-      Ds = null;
+    var rx = Ox(38420);
+    let Kx = null,
+      hx = null;
 
-    function Ks() {
-      return ws ??= fs.e(75).then((() => fs(43409))).catch((ss => {
-        throw ws = null, ss
-      })), ws
+    function cx() {
+      return Kx ??= Ox.e(75).then((() => Ox(43791))).catch((xx => {
+        throw Kx = null, xx
+      })), Kx
     }
 
-    function ls() {
-      return Ds ??= Promise.all([Ks(), (0, Ts.g)()]).then((ss => {
-        let [Qs] = ss;
-        return Qs
-      }), (ss => {
-        throw Ds = null, ss
-      })), Ds
+    function Jx() {
+      return hx ??= Promise.all([cx(), (0, rx.e)()]).then((xx => {
+        let [Hx] = xx;
+        return Hx
+      }), (xx => {
+        throw hx = null, xx
+      })), hx
     }
   },
-  38005: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => Gs
+  38315: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => zx
     });
-    var Ts = fs(5513),
-      ws = fs(1338),
-      Ds = fs(629),
-      Ks = fs(2265),
-      ls = fs(38009),
-      Fs = fs(37996);
-    const vs = 10,
-      Us = 3,
-      Hs = 3,
-      as = [{
+    var rx = Ox(5566),
+      Kx = Ox(1452),
+      hx = Ox(716),
+      cx = Ox(2432),
+      Jx = Ox(38324),
+      tx = Ox(38311);
+    const Sx = 10,
+      Dx = 3,
+      ox = 3,
+      ix = [{
         healthFraction: .25,
         colour: "#ff0000"
       }, {
@@ -1113,10 +1113,10 @@ export const modules = {
         healthFraction: 1,
         colour: "#00ff00"
       }],
-      Bs = 64,
-      Os = 69,
-      As = {
-        icon: Ks.d,
+      Xx = 64,
+      Ix = 69,
+      jx = {
+        icon: cx.b,
         mainRGB: "transparent",
         chatTag: [],
         nameTag: {
@@ -1126,187 +1126,187 @@ export const modules = {
         visible: !0
       };
 
-    function Ms(ss) {
-      return "object" !== typeof ss || null === ss || Array.isArray(ss) ? void 0 : ss
+    function Nx(xx) {
+      return "object" !== typeof xx || null === xx || Array.isArray(xx) ? void 0 : xx
     }
-    const ys = new Set(Ts.e);
+    const Ax = new Set(rx.e);
 
-    function es(ss, Qs) {
-      return "string" === typeof ss ? (0, Fs.u)(ss, Qs) : Qs
-    }
-
-    function ns(ss) {
-      return es(ss.width, Us)
+    function fx(xx, Hx) {
+      return "string" === typeof xx ? (0, tx.u)(xx, Hx) : Hx
     }
 
-    function Ns(ss, Qs) {
-      var fs;
-      const Ts = null !== (fs = ss.applyTo) && void 0 !== fs ? fs : "both";
-      return "both" === Ts || Ts === Qs
+    function Tx(xx) {
+      return fx(xx.width, Dx)
     }
 
-    function cs(ss) {
-      const Qs = ns(ss);
-      return "glow" === ss.style ? Qs * Hs : Math.ceil(Qs / 2) + 1
+    function ax(xx, Hx) {
+      var Ox;
+      const rx = null !== (Ox = xx.applyTo) && void 0 !== Ox ? Ox : "both";
+      return "both" === rx || rx === Hx
     }
 
-    function Gs(ss, Qs, fs) {
-      var Ts, Ks;
-      const Us = null !== (Ts = Ms(ss.info)) && void 0 !== Ts ? Ts : {},
-        Gs = "string" === typeof ss.name ? ss.name : "",
-        Cs = Us.subtitle;
-      if (Array.isArray(Us.content) && 0 === Us.content.length && !(Array.isArray(Cs) && Cs.length > 0)) return null;
-      const ks = "number" === typeof ss.hideNameSeed ? ss.hideNameSeed : null,
-        hs = "" === Gs || !0 === ss.mesh ? Gs : (0, ws.d)(Gs, !fs.canSeeRealPlayerNames, ks);
-      if (!hs && !Us.content) return null;
-      const Zs = "string" === typeof ss.colour ? ss.colour : "default",
-        Ls = Object.hasOwn(Ds.q, Zs) ? Ds.q[Zs] : void 0,
-        ds = Us.content ? (0, Fs.h)(Us.content, Fs.b.DEFAULT_FONT_SIZE, fs, Ls) : [{
+    function Px(xx) {
+      const Hx = Tx(xx);
+      return "glow" === xx.style ? Hx * ox : Math.ceil(Hx / 2) + 1
+    }
+
+    function zx(xx, Hx, Ox) {
+      var rx, cx;
+      const Dx = null !== (rx = Nx(xx.info)) && void 0 !== rx ? rx : {},
+        zx = "string" === typeof xx.name ? xx.name : "",
+        Wx = Dx.subtitle;
+      if (Array.isArray(Dx.content) && 0 === Dx.content.length && !(Array.isArray(Wx) && Wx.length > 0)) return null;
+      const Yx = "number" === typeof xx.hideNameSeed ? xx.hideNameSeed : null,
+        Fx = "" === zx || !0 === xx.mesh ? zx : (0, Kx.e)(zx, !Ox.canSeeRealPlayerNames, Yx);
+      if (!Fx && !Dx.content) return null;
+      const ux = "string" === typeof xx.colour ? xx.colour : "default",
+        dx = Object.hasOwn(hx.r, ux) ? hx.r[ux] : void 0,
+        Gx = Dx.content ? (0, tx.i)(Dx.content, tx.d.DEFAULT_FONT_SIZE, Ox, dx) : [{
           kind: "text",
-          text: hs,
-          size: Fs.b.DEFAULT_FONT_SIZE,
-          colour: Ls
+          text: Fx,
+          size: tx.d.DEFAULT_FONT_SIZE,
+          colour: dx
         }],
-        ts = [],
-        rs = "boolean" === typeof ss.player ? ss.player : Array.isArray(ss.ranks),
-        us = rs ? (0, ls.j)(Us.backgroundColor) : null;
-      us && ts.push({
+        bx = [],
+        Mx = "boolean" === typeof xx.player ? xx.player : Array.isArray(xx.ranks),
+        Qx = Mx ? (0, Jx.h)(Dx.backgroundColor) : null;
+      Qx && bx.push({
         kind: "rank",
-        rank: us
+        rank: Qx
       });
-      for (const ws of Array.isArray(ss.ranks) ? ss.ranks : []) {
-        const ss = (0, Fs.w)(ws);
-        null !== ss && void 0 !== ss && ss.nameTag && ss.visible && ts.push({
+      for (const Kx of Array.isArray(xx.ranks) ? xx.ranks : []) {
+        const xx = (0, tx.w)(Kx);
+        null !== xx && void 0 !== xx && xx.nameTag && xx.visible && bx.push({
           kind: "rank",
-          rank: ss
+          rank: xx
         })
       }
-      ts.push(...ds), rs && "" !== Gs && fs.isFriend(Gs) && ts.push({
+      bx.push(...Gx), Mx && "" !== zx && Ox.isFriend(zx) && bx.push({
         kind: "rank",
-        rank: As
-      }), "number" === typeof ss.NF && ts.push({
+        rank: jx
+      }), "number" === typeof xx.Wt && bx.push({
         kind: "text",
-        text: ` ${ss.NF}m`,
-        size: Fs.b.DEFAULT_FONT_SIZE,
+        text: ` ${xx.Wt}m`,
+        size: tx.d.DEFAULT_FONT_SIZE,
         colour: "#cef3ff"
       });
-      const Is = Cs ? (0, Fs.h)(Cs, Fs.b.DEFAULT_SUBTITLE_FONT_SIZE, fs) : null,
-        ps = "string" === typeof Us.backgroundColor ? Us.backgroundColor : "#22283b",
-        xs = "string" === typeof Us.subtitleBackgroundColor ? Us.subtitleBackgroundColor : "#1a1e2d",
-        qs = Ms(Us.healthbar),
-        ms = Ms(Us.border),
-        is = Array.isArray(ss.effects) ? ss.effects.filter((ss => "string" === typeof ss && ys.has(ss))) : [],
-        Vs = "number" === typeof ss.health ? Math.max(0, Math.min(1, ss.health)) : null,
-        Es = (0, Fs.d)(ts, Qs, fs),
-        zs = (0, Fs.d)(null !== Is && void 0 !== Is ? Is : [], Qs, fs),
-        Ys = {
-          width: Fs.b.EFFECT_ICON_SIZE * is.length,
-          height: is.length > 0 ? Fs.b.EFFECT_ICON_SIZE : 0
+      const mx = Wx ? (0, tx.i)(Wx, tx.d.DEFAULT_SUBTITLE_FONT_SIZE, Ox) : null,
+        sx = "string" === typeof Dx.backgroundColor ? Dx.backgroundColor : "#22283b",
+        nx = "string" === typeof Dx.subtitleBackgroundColor ? Dx.subtitleBackgroundColor : "#1a1e2d",
+        lx = Nx(Dx.healthbar),
+        ex = Nx(Dx.border),
+        px = Array.isArray(xx.effects) ? xx.effects.filter((xx => "string" === typeof xx && Ax.has(xx))) : [],
+        Ex = "number" === typeof xx.health ? Math.max(0, Math.min(1, xx.health)) : null,
+        Rx = (0, tx.g)(bx, Hx, Ox),
+        Ux = (0, tx.g)(null !== mx && void 0 !== mx ? mx : [], Hx, Ox),
+        qx = {
+          width: tx.d.EFFECT_ICON_SIZE * px.length,
+          height: px.length > 0 ? tx.d.EFFECT_ICON_SIZE : 0
         },
-        gs = ms && Ns(ms, "nametag") ? cs(ms) : 0,
-        bs = es(null === qs || void 0 === qs ? void 0 : qs.height, vs),
-        Ws = ms && Ns(ms, "healthbar") ? cs(ms) : 0,
-        Xs = "never" === (null !== (Ks = null === qs || void 0 === qs ? void 0 : qs.display) && void 0 !== Ks ? Ks : "onDamage") ? 0 : bs + Ws,
-        Rs = Math.max(Ys.height, gs),
-        Ps = Math.max(Fs.b.VERTICAL_PADDING, Xs, gs);
-      let os = Math.max(Es.width, zs.width, Ys.width);
-      if (ms) {
-        const ss = cs(ms) + Fs.b.HORIZONTAL_PADDING / 2;
-        os = Math.max(os, Math.max(Es.width, zs.width) + Fs.b.HORIZONTAL_PADDING + 2 * ss)
+        Lx = ex && ax(ex, "nametag") ? Px(ex) : 0,
+        Vx = fx(null === lx || void 0 === lx ? void 0 : lx.height, Sx),
+        wx = ex && ax(ex, "healthbar") ? Px(ex) : 0,
+        Bx = "never" === (null !== (cx = null === lx || void 0 === lx ? void 0 : lx.display) && void 0 !== cx ? cx : "onDamage") ? 0 : Vx + wx,
+        Zx = Math.max(qx.height, Lx),
+        gx = Math.max(tx.d.VERTICAL_PADDING, Bx, Lx);
+      let Cx = Math.max(Rx.width, Ux.width, qx.width);
+      if (ex) {
+        const xx = Px(ex) + tx.d.HORIZONTAL_PADDING / 2;
+        Cx = Math.max(Cx, Math.max(Rx.width, Ux.width) + tx.d.HORIZONTAL_PADDING + 2 * xx)
       }
-      const Ss = Es.height + zs.height + Rs + Ps,
-        sQ = Es.width + Fs.b.HORIZONTAL_PADDING,
-        QQ = zs.width + Fs.b.HORIZONTAL_PADDING,
-        fQ = Math.max(sQ, QQ),
-        TQ = (os - fQ) / 2,
-        wQ = Math.max(Ys.height, gs);
+      const kx = Rx.height + Ux.height + Zx + gx,
+        yx = Rx.width + tx.d.HORIZONTAL_PADDING,
+        vx = Ux.width + tx.d.HORIZONTAL_PADDING,
+        xH = Math.max(yx, vx),
+        HH = (Cx - xH) / 2,
+        OH = Math.max(qx.height, Lx);
       return {
-        width: os,
-        height: Ss,
-        draw: ss => {
-          const Qs = [];
-          if (ss.fillStyle = ps, ss.fillRect(TQ, wQ, fQ, Es.height), (0, Fs.q)(ts, (os - sQ) / 2 + Fs.b.HORIZONTAL_PADDING / 2, wQ, Es.height, ss, fs, Qs), Is) {
-            const Ts = wQ + Es.height;
-            ss.fillStyle = xs, ss.fillRect(TQ, Ts, fQ, zs.height), (0, Fs.q)(Is, (os - QQ) / 2 + Fs.b.HORIZONTAL_PADDING / 2, Ts, zs.height, ss, fs, Qs)
+        width: Cx,
+        height: kx,
+        draw: xx => {
+          const Hx = [];
+          if (xx.fillStyle = sx, xx.fillRect(HH, OH, xH, Rx.height), (0, tx.r)(bx, (Cx - yx) / 2 + tx.d.HORIZONTAL_PADDING / 2, OH, Rx.height, xx, Ox, Hx), mx) {
+            const rx = OH + Rx.height;
+            xx.fillStyle = nx, xx.fillRect(HH, rx, xH, Ux.height), (0, tx.r)(mx, (Cx - vx) / 2 + tx.d.HORIZONTAL_PADDING / 2, rx, Ux.height, xx, Ox, Hx)
           }
-          let Ts = null;
-          if (null !== Vs) {
-            const Qs = Ss - bs - Ws;
-            null !== qs && void 0 !== qs && qs.backgroundColour && (ss.fillStyle = qs.backgroundColour, ss.fillRect(TQ, Qs, fQ, bs)), ss.fillStyle = function(ss, Qs) {
-              const fs = null === ss || void 0 === ss ? void 0 : ss.foregroundColour;
-              if ("string" === typeof fs) return fs;
-              const Ts = [...Array.isArray(fs) && fs.length > 0 ? fs : as].sort(((ss, Qs) => ss.healthFraction - Qs.healthFraction)),
-                ws = Ts.find((ss => Qs <= ss.healthFraction));
-              return (null !== ws && void 0 !== ws ? ws : Ts[Ts.length - 1]).colour
-            }(qs, Vs), ss.fillRect(TQ, Qs, Math.round(fQ * Vs), bs), Ts = {
-              x: TQ,
-              y: Qs,
-              width: fQ,
-              height: bs
+          let rx = null;
+          if (null !== Ex) {
+            const Hx = kx - Vx - wx;
+            null !== lx && void 0 !== lx && lx.backgroundColour && (xx.fillStyle = lx.backgroundColour, xx.fillRect(HH, Hx, xH, Vx)), xx.fillStyle = function(xx, Hx) {
+              const Ox = null === xx || void 0 === xx ? void 0 : xx.foregroundColour;
+              if ("string" === typeof Ox) return Ox;
+              const rx = [...Array.isArray(Ox) && Ox.length > 0 ? Ox : ix].sort(((xx, Hx) => xx.healthFraction - Hx.healthFraction)),
+                Kx = rx.find((xx => Hx <= xx.healthFraction));
+              return (null !== Kx && void 0 !== Kx ? Kx : rx[rx.length - 1]).colour
+            }(lx, Ex), xx.fillRect(HH, Hx, Math.round(xH * Ex), Vx), rx = {
+              x: HH,
+              y: Hx,
+              width: xH,
+              height: Vx
             }
           }
-          if (ms) {
-            const Qs = [];
-            Ns(ms, "nametag") && Qs.push({
-              x: TQ,
-              y: wQ,
-              width: fQ,
-              height: Es.height + (Is ? zs.height : 0)
-            }), Ts && Ns(ms, "healthbar") && Qs.push(Ts), Qs.length > 0 && function(ss, Qs, fs) {
-              const Ts = ns(Qs),
-                ws = Ts / 2,
-                Ds = ss => ss.width > 0 && ss.height > 0,
-                Ks = fs.map((ss => ({
-                  x: ss.x + ws,
-                  y: ss.y + ws,
-                  width: ss.width - Ts,
-                  height: ss.height - Ts
-                }))).filter(Ds);
-              if (0 === Ks.length) return;
-              const ls = Qs => {
-                const fs = Qs.filter(Ds);
-                if (0 !== fs.length) {
-                  ss.beginPath();
-                  for (const Qs of fs) ss.rect(Qs.x, Qs.y, Qs.width, Qs.height);
-                  ss.stroke()
+          if (ex) {
+            const Hx = [];
+            ax(ex, "nametag") && Hx.push({
+              x: HH,
+              y: OH,
+              width: xH,
+              height: Rx.height + (mx ? Ux.height : 0)
+            }), rx && ax(ex, "healthbar") && Hx.push(rx), Hx.length > 0 && function(xx, Hx, Ox) {
+              const rx = Tx(Hx),
+                Kx = rx / 2,
+                hx = xx => xx.width > 0 && xx.height > 0,
+                cx = Ox.map((xx => ({
+                  x: xx.x + Kx,
+                  y: xx.y + Kx,
+                  width: xx.width - rx,
+                  height: xx.height - rx
+                }))).filter(hx);
+              if (0 === cx.length) return;
+              const Jx = Hx => {
+                const Ox = Hx.filter(hx);
+                if (0 !== Ox.length) {
+                  xx.beginPath();
+                  for (const Hx of Ox) xx.rect(Hx.x, Hx.y, Hx.width, Hx.height);
+                  xx.stroke()
                 }
               };
-              if (ss.save(), ss.strokeStyle = Qs.colour, ss.lineWidth = Ts, ss.lineJoin = "round", "glow" === Qs.style) ss.shadowColor = Qs.colour, ss.shadowBlur = Ts * Hs, ls(Ks), ls(Ks);
-              else if ("double" === Qs.style) {
-                ls(Ks);
-                const ss = Ts + 2;
-                ls(Ks.map((Qs => ({
-                  x: Qs.x + ss,
-                  y: Qs.y + ss,
-                  width: Qs.width - 2 * ss,
-                  height: Qs.height - 2 * ss
+              if (xx.save(), xx.strokeStyle = Hx.colour, xx.lineWidth = rx, xx.lineJoin = "round", "glow" === Hx.style) xx.shadowColor = Hx.colour, xx.shadowBlur = rx * ox, Jx(cx), Jx(cx);
+              else if ("double" === Hx.style) {
+                Jx(cx);
+                const xx = rx + 2;
+                Jx(cx.map((Hx => ({
+                  x: Hx.x + xx,
+                  y: Hx.y + xx,
+                  width: Hx.width - 2 * xx,
+                  height: Hx.height - 2 * xx
                 }))))
-              } else ls(Ks);
-              ss.restore()
-            }(ss, ms, Qs)
-          }(0, Fs.l)(Qs, ss);
-          for (let ws = 0; ws < is.length; ws++) {
-            const Qs = fs.effectImage(is[ws]);
-            Qs && (ss.imageSmoothingEnabled = !1, ss.drawImage(Qs, 5 + Os * ws, 5, Bs, Bs))
+              } else Jx(cx);
+              xx.restore()
+            }(xx, ex, Hx)
+          }(0, tx.k)(Hx, xx);
+          for (let Kx = 0; Kx < px.length; Kx++) {
+            const Hx = Ox.effectImage(px[Kx]);
+            Hx && (xx.imageSmoothingEnabled = !1, xx.drawImage(Hx, 5 + Ix * Kx, 5, Xx, Xx))
           }
         }
       }
     }
   },
-  37996: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => Ds,
-      d: () => es,
-      h: () => Bs,
-      l: () => cs,
-      n: () => Ns,
-      q: () => ns,
-      u: () => vs,
-      w: () => Hs
+  38311: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => hx,
+      g: () => fx,
+      i: () => Xx,
+      k: () => Px,
+      n: () => ax,
+      r: () => Tx,
+      u: () => Sx,
+      w: () => ox
     });
-    var Ts = fs(629),
-      ws = fs(340);
-    const Ds = {
+    var rx = Ox(716),
+      Kx = Ox(390);
+    const hx = {
         DEFAULT_FONT_SIZE: 47,
         DEFAULT_SUBTITLE_FONT_SIZE: 30,
         HORIZONTAL_PADDING: 30,
@@ -1315,620 +1315,620 @@ export const modules = {
         LINE_SPACING: 8,
         EFFECT_ICON_SIZE: 70
       },
-      Ks = 41;
+      cx = 41;
 
-    function ls(ss) {
-      return `bolder ${ss}px 'Jetbrains Mono'`
+    function Jx(xx) {
+      return `bolder ${xx}px 'Jetbrains Mono'`
     }
 
-    function Fs(ss) {
-      return "object" === typeof ss && null !== ss
+    function tx(xx) {
+      return "object" === typeof xx && null !== xx
     }
 
-    function vs(ss, Qs) {
-      const fs = "number" === typeof ss ? ss : "string" === typeof ss ? Number(ss.replace("px", "")) : NaN;
-      return Number.isFinite(fs) && fs > 0 ? fs : Qs
+    function Sx(xx, Hx) {
+      const Ox = "number" === typeof xx ? xx : "string" === typeof xx ? Number(xx.replace("px", "")) : NaN;
+      return Number.isFinite(Ox) && Ox > 0 ? Ox : Hx
     }
 
-    function Us(ss) {
-      return Fs(ss) ? ss : void 0
+    function Dx(xx) {
+      return tx(xx) ? xx : void 0
     }
 
-    function Hs(ss) {
-      const Qs = "number" === typeof ss ? Ts.t[ss] : ss;
-      return "string" === typeof Qs && Object.hasOwn(Ts.g, Qs) ? Ts.g[Qs] : void 0
+    function ox(xx) {
+      const Hx = "number" === typeof xx ? rx.s[xx] : xx;
+      return "string" === typeof Hx && Object.hasOwn(rx.i, Hx) ? rx.i[Hx] : void 0
     }
 
-    function as(ss, Qs) {
-      return "string" === typeof ss ? ss : Fs(ss) ? "string" === typeof ss.translationKey ? Qs.translate(ss.translationKey, ss.params).map((ss => "string" === typeof ss ? ss : ss.icon)).join("") : "string" === typeof ss.entityName ? Qs.shownPlayerName(ss.entityName) : "" : void 0 === ss || null === ss ? "" : String(ss)
+    function ix(xx, Hx) {
+      return "string" === typeof xx ? xx : tx(xx) ? "string" === typeof xx.translationKey ? Hx.translate(xx.translationKey, xx.params).map((xx => "string" === typeof xx ? xx : xx.icon)).join("") : "string" === typeof xx.entityName ? Hx.shownPlayerName(xx.entityName) : "" : void 0 === xx || null === xx ? "" : String(xx)
     }
 
-    function Bs(ss, Qs, fs, Ts) {
-      if (!Array.isArray(ss)) return [];
-      const Ks = [];
-      for (const Os of ss) {
-        var ls, Hs;
-        if (Fs(Os) && "chatTag" in Os) {
-          Ks.push({
+    function Xx(xx, Hx, Ox, rx) {
+      if (!Array.isArray(xx)) return [];
+      const cx = [];
+      for (const Ix of xx) {
+        var Jx, ox;
+        if (tx(Ix) && "chatTag" in Ix) {
+          cx.push({
             kind: "rank",
-            rank: Os
+            rank: Ix
           });
           continue
         }
-        if (Fs(Os) && "icon" in Os && !("mainRGB" in Os)) {
-          var Bs;
-          Ks.push({
+        if (tx(Ix) && "icon" in Ix && !("mainRGB" in Ix)) {
+          var Xx;
+          cx.push({
             kind: "icon",
-            icon: String(Os.icon),
-            size: vs(null === (Bs = Us(Os.style)) || void 0 === Bs ? void 0 : Bs.fontSize, Ds.DEFAULT_FONT_SIZE)
+            icon: String(Ix.icon),
+            size: Sx(null === (Xx = Dx(Ix.style)) || void 0 === Xx ? void 0 : Xx.fontSize, hx.DEFAULT_FONT_SIZE)
           });
           continue
         }
-        if (Fs(Os) && (0, ws.Pb)(Os)) {
-          Ks.push({
+        if (tx(Ix) && (0, Kx.xb)(Ix)) {
+          cx.push({
             kind: "text",
             text: "",
-            size: Qs,
-            colour: Ts
+            size: Hx,
+            colour: rx
           });
           continue
         }
-        let ss, As;
-        Fs(Os) && (0, ws.Nb)(Os) ? (ss = fs.keyBindingText(String(Os.action)), As = Us(Os.style)) : Fs(Os) && "str" in Os ? (ss = Os.str, As = Us(Os.style)) : ss = Os;
-        const Ms = vs(null === (ls = As) || void 0 === ls ? void 0 : ls.fontSize, Qs),
-          ys = null !== (Hs = (0, ws.nc)(As)) && void 0 !== Hs ? Hs : Ts;
-        if (Fs(ss) && "string" === typeof ss.translationKey) {
-          const Qs = fs.translate(ss.translationKey, ss.params);
-          if (Qs.some((ss => "string" !== typeof ss))) {
-            for (const ss of Qs) Ks.push("string" === typeof ss ? {
+        let xx, jx;
+        tx(Ix) && (0, Kx.tb)(Ix) ? (xx = Ox.keyBindingText(String(Ix.action)), jx = Dx(Ix.style)) : tx(Ix) && "str" in Ix ? (xx = Ix.str, jx = Dx(Ix.style)) : xx = Ix;
+        const Nx = Sx(null === (Jx = jx) || void 0 === Jx ? void 0 : Jx.fontSize, Hx),
+          Ax = null !== (ox = (0, Kx.Ub)(jx)) && void 0 !== ox ? ox : rx;
+        if (tx(xx) && "string" === typeof xx.translationKey) {
+          const Hx = Ox.translate(xx.translationKey, xx.params);
+          if (Hx.some((xx => "string" !== typeof xx))) {
+            for (const xx of Hx) cx.push("string" === typeof xx ? {
               kind: "text",
-              text: ss,
-              size: Ms,
-              colour: ys
+              text: xx,
+              size: Nx,
+              colour: Ax
             } : {
               kind: "icon",
-              icon: ss.icon,
-              size: Ms
+              icon: xx.icon,
+              size: Nx
             });
             continue
           }
         }
-        Ks.push({
+        cx.push({
           kind: "text",
-          text: as(ss, fs),
-          size: Ms,
-          colour: ys
+          text: ix(xx, Ox),
+          size: Nx,
+          colour: Ax
         })
       }
-      return Ks
+      return cx
     }
 
-    function Os(ss) {
-      return void 0 !== ss && "rank" !== ss.kind
+    function Ix(xx) {
+      return void 0 !== xx && "rank" !== xx.kind
     }
 
-    function As(ss, Qs) {
-      const fs = Os(ss),
-        Ts = Os(Qs);
-      return void 0 === ss && !Ts || !fs && void 0 === Qs ? 0 : fs !== Ts ? .5 * Ds.HORIZONTAL_PADDING : 0
+    function jx(xx, Hx) {
+      const Ox = Ix(xx),
+        rx = Ix(Hx);
+      return void 0 === xx && !rx || !Ox && void 0 === Hx ? 0 : Ox !== rx ? .5 * hx.HORIZONTAL_PADDING : 0
     }
 
-    function Ms(ss) {
-      return "rank" === ss.kind ? Ds.DEFAULT_FONT_SIZE : ss.size
+    function Nx(xx) {
+      return "rank" === xx.kind ? hx.DEFAULT_FONT_SIZE : xx.size
     }
 
-    function ys(ss, Qs, fs) {
-      return "icon" === ss.kind ? ss.size : "rank" === ss.kind ? function(ss, Qs) {
-        const fs = Qs.rankIcon(ss.rank.icon);
-        return fs ? Ks * (fs.width / fs.height) : Ks
-      }(ss, fs) + Ds.HORIZONTAL_PADDING : (fs.glyphsShown(ss.text), Qs.font = ls(ss.size), Qs.measureText(ss.text).width)
+    function Ax(xx, Hx, Ox) {
+      return "icon" === xx.kind ? xx.size : "rank" === xx.kind ? function(xx, Hx) {
+        const Ox = Hx.rankIcon(xx.rank.icon);
+        return Ox ? cx * (Ox.width / Ox.height) : cx
+      }(xx, Ox) + hx.HORIZONTAL_PADDING : (Ox.glyphsShown(xx.text), Hx.font = Jx(xx.size), Hx.measureText(xx.text).width)
     }
 
-    function es(ss, Qs, fs) {
-      if (0 === ss.length) return {
+    function fx(xx, Hx, Ox) {
+      if (0 === xx.length) return {
         width: 0,
         height: 0,
         sizes: []
       };
-      let Ts = 0;
-      for (const Ds of ss) Ts = Math.max(Ts, Ms(Ds));
-      const ws = [];
-      let Ks = As(void 0, ss[0]);
-      for (let Ds = 0; Ds < ss.length; Ds++) {
-        const Ts = Ks;
-        Ks += ys(ss[Ds], Qs, fs), Ks += As(ss[Ds], ss[Ds + 1]), ws.push({
-          x: Ts,
-          width: Ks - Ts
+      let rx = 0;
+      for (const hx of xx) rx = Math.max(rx, Nx(hx));
+      const Kx = [];
+      let cx = jx(void 0, xx[0]);
+      for (let hx = 0; hx < xx.length; hx++) {
+        const rx = cx;
+        cx += Ax(xx[hx], Hx, Ox), cx += jx(xx[hx], xx[hx + 1]), Kx.push({
+          x: rx,
+          width: cx - rx
         })
       }
       return {
-        width: Ks,
-        height: Ts + Ds.VERTICAL_PADDING,
-        sizes: ws
+        width: cx,
+        height: rx + hx.VERTICAL_PADDING,
+        sizes: Kx
       }
     }
 
-    function ns(ss, Qs, fs, Ts, ws, Ds, Ks) {
-      Qs += As(void 0, ss[0]);
-      for (let ls = 0; ls < ss.length; ls++) {
-        const Fs = Ns(ss[ls], Qs, fs, Ts, ws, Ds, Ks);
-        Qs += 0 === Fs ? 0 : Fs + As(ss[ls], ss[ls + 1])
+    function Tx(xx, Hx, Ox, rx, Kx, hx, cx) {
+      Hx += jx(void 0, xx[0]);
+      for (let Jx = 0; Jx < xx.length; Jx++) {
+        const tx = ax(xx[Jx], Hx, Ox, rx, Kx, hx, cx);
+        Hx += 0 === tx ? 0 : tx + jx(xx[Jx], xx[Jx + 1])
       }
     }
 
-    function Ns(ss, Qs, fs, Ts, ws, Fs, vs, Us) {
-      var Hs;
-      if ("icon" === ss.kind) {
-        const Ts = Fs.iconImage(ss.icon);
-        return Ts && vs.push({
-          image: Ts,
-          x: Qs,
-          y: fs + Ds.VERTICAL_PADDING / 2,
-          size: ss.size
-        }), ss.size
+    function ax(xx, Hx, Ox, rx, Kx, tx, Sx, Dx) {
+      var ox;
+      if ("icon" === xx.kind) {
+        const rx = tx.iconImage(xx.icon);
+        return rx && Sx.push({
+          image: rx,
+          x: Hx,
+          y: Ox + hx.VERTICAL_PADDING / 2,
+          size: xx.size
+        }), xx.size
       }
-      if ("rank" === ss.kind) {
-        const ls = null !== Us && void 0 !== Us ? Us : ys(ss, ws, Fs);
-        return function(ss, Qs, fs, Ts, ws, ls, Fs) {
-          var vs, Us;
+      if ("rank" === xx.kind) {
+        const Jx = null !== Dx && void 0 !== Dx ? Dx : Ax(xx, Kx, tx);
+        return function(xx, Hx, Ox, rx, Kx, Jx, tx) {
+          var Sx, Dx;
           const {
-            rank: Hs
-          } = ss;
-          ls.fillStyle = Hs.mainRGB, ls.fillRect(Qs, fs, Ts, ws);
-          const as = Fs.rankIcon(Hs.icon);
-          if (!as) return;
-          const Bs = Ks / as.height,
-            Os = Qs + (Ts - as.width * Bs) / 2,
-            As = fs + (ws - Ks) / 2,
-            Ms = new Path2D(as.path),
-            ys = Ds.TEXT_SHADOW_WIDTH,
-            es = (null === (vs = Hs.nameTag) || void 0 === vs ? void 0 : vs.iconShadowRGB) || "black";
-          for (const Ds of [-1, 1])
-            for (const ss of [-1, 1]) Gs(ls, Ms, Os + ys * Ds, As + ys * ss, Bs, es);
-          Gs(ls, Ms, Os, As, Bs, (null === (Us = Hs.nameTag) || void 0 === Us ? void 0 : Us.iconRGB) || "white")
-        }(ss, Qs, fs, ls, Ts, ws, Fs), ls
+            rank: ox
+          } = xx;
+          Jx.fillStyle = ox.mainRGB, Jx.fillRect(Hx, Ox, rx, Kx);
+          const ix = tx.rankIcon(ox.icon);
+          if (!ix) return;
+          const Xx = cx / ix.height,
+            Ix = Hx + (rx - ix.width * Xx) / 2,
+            jx = Ox + (Kx - cx) / 2,
+            Nx = new Path2D(ix.path),
+            Ax = hx.TEXT_SHADOW_WIDTH,
+            fx = (null === (Sx = ox.nameTag) || void 0 === Sx ? void 0 : Sx.iconShadowRGB) || "black";
+          for (const hx of [-1, 1])
+            for (const xx of [-1, 1]) zx(Jx, Nx, Ix + Ax * hx, jx + Ax * xx, Xx, fx);
+          zx(Jx, Nx, Ix, jx, Xx, (null === (Dx = ox.nameTag) || void 0 === Dx ? void 0 : Dx.iconRGB) || "white")
+        }(xx, Hx, Ox, Jx, rx, Kx, tx), Jx
       }
-      if (0 === ss.text.length) return 0;
-      const as = ls(ss.size);
-      ws.font = as;
-      const Bs = null !== Us && void 0 !== Us ? Us : ws.measureText(ss.text).width;
-      return function(ss, Qs, fs, Ts, ws, Ks) {
-        const ls = Ds.TEXT_SHADOW_WIDTH;
-        Ks.font = Ts, Ks.fillStyle = "black";
-        for (const Ds of [-1, 1])
-          for (const Ts of [-1, 1]) Ks.fillText(ss, Qs + ls * Ds, fs + ls * Ts);
-        Ks.fillStyle = ws, Ks.fillText(ss, Qs, fs)
-      }(ss.text, Qs, fs + Ts - Ds.VERTICAL_PADDING + 5, as, null !== (Hs = ss.colour) && void 0 !== Hs ? Hs : "white", ws), Bs
+      if (0 === xx.text.length) return 0;
+      const ix = Jx(xx.size);
+      Kx.font = ix;
+      const Xx = null !== Dx && void 0 !== Dx ? Dx : Kx.measureText(xx.text).width;
+      return function(xx, Hx, Ox, rx, Kx, cx) {
+        const Jx = hx.TEXT_SHADOW_WIDTH;
+        cx.font = rx, cx.fillStyle = "black";
+        for (const hx of [-1, 1])
+          for (const rx of [-1, 1]) cx.fillText(xx, Hx + Jx * hx, Ox + Jx * rx);
+        cx.fillStyle = Kx, cx.fillText(xx, Hx, Ox)
+      }(xx.text, Hx, Ox + rx - hx.VERTICAL_PADDING + 5, ix, null !== (ox = xx.colour) && void 0 !== ox ? ox : "white", Kx), Xx
     }
 
-    function cs(ss, Qs) {
+    function Px(xx, Hx) {
       for (const {
-          image: fs,
-          x: Ts,
-          y: ws,
-          size: Ds
+          image: Ox,
+          x: rx,
+          y: Kx,
+          size: hx
         }
-        of ss) Qs.imageSmoothingEnabled = !1, Qs.drawImage(fs, Ts, ws, Ds, Ds)
+        of xx) Hx.imageSmoothingEnabled = !1, Hx.drawImage(Ox, rx, Kx, hx, hx)
     }
 
-    function Gs(ss, Qs, fs, Ts, ws, Ds) {
-      ss.save(), ss.translate(fs, Ts), ss.scale(ws, ws), ss.fillStyle = Ds, ss.fill(Qs), ss.restore()
+    function zx(xx, Hx, Ox, rx, Kx, hx) {
+      xx.save(), xx.translate(Ox, rx), xx.scale(Kx, Kx), xx.fillStyle = hx, xx.fill(Hx), xx.restore()
     }
   },
-  38085: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => Ps,
-      e: () => TQ,
-      g: () => gs,
-      h: () => Ws,
-      i: () => Xs,
-      k: () => Rs,
-      m: () => KQ,
-      q: () => bs,
-      u: () => zs
+  38395: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => gx,
+      g: () => HH,
+      j: () => Lx,
+      n: () => wx,
+      r: () => Bx,
+      v: () => Zx,
+      z: () => KH,
+      B: () => Vx,
+      F: () => Ux
     });
-    var Ts = fs(5513),
-      ws = fs(5542),
-      Ds = fs(35737),
-      Ks = fs(4740),
-      ls = fs(4736),
-      Fs = fs(1510),
-      vs = fs(37989),
-      Us = fs(101),
-      Hs = fs(1335),
-      as = fs(38009),
-      Bs = fs(38090),
-      Os = fs(38099),
-      As = fs(9476),
-      Ms = fs(8890),
-      ys = fs(9048),
-      es = fs(9188),
-      ns = fs(9340),
-      Ns = fs(9348);
-    const cs = {
-      youtube: As.f,
-      "person-military-pointing": Ms.h,
-      sparkle: ys.g,
-      user: es.g,
-      wrench: ns.f,
-      zap: Ns.d,
-      ...as.c
+    var rx = Ox(5566),
+      Kx = Ox(5591),
+      hx = Ox(35985),
+      cx = Ox(4787),
+      Jx = Ox(4778),
+      tx = Ox(1652),
+      Sx = Ox(38304),
+      Dx = Ox(99),
+      ox = Ox(1444),
+      ix = Ox(38324),
+      Xx = Ox(38403),
+      Ix = Ox(38412),
+      jx = Ox(9606),
+      Nx = Ox(9053),
+      Ax = Ox(9225),
+      fx = Ox(9332),
+      Tx = Ox(9471),
+      ax = Ox(9490);
+    const Px = {
+      youtube: jx.h,
+      "person-military-pointing": Nx.f,
+      sparkle: Ax.e,
+      user: fx.e,
+      wrench: Tx.d,
+      zap: ax.c,
+      ...ix.d
     };
 
-    function Gs(ss) {
-      const [Qs, fs, , , Ts] = ss.icon;
+    function zx(xx) {
+      const [Hx, Ox, , , rx] = xx.icon;
       return {
-        width: Qs,
-        height: fs,
-        path: "string" === typeof Ts ? Ts : Ts.join(" ")
+        width: Hx,
+        height: Ox,
+        path: "string" === typeof rx ? rx : rx.join(" ")
       }
     }
-    const Cs = new Map(Object.entries(cs).map((ss => {
-      let [Qs, fs] = ss;
-      return [Qs, Gs(fs)]
+    const Wx = new Map(Object.entries(Px).map((xx => {
+      let [Hx, Ox] = xx;
+      return [Hx, zx(Ox)]
     })));
-    let ks = !1;
-    const hs = new Set;
-    var Zs = fs(38112);
-    const Ls = "Jetbrains Mono",
-      ds = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
-      ts = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
+    let Yx = !1;
+    const Fx = new Set;
+    var ux = Ox(38424);
+    const dx = "Jetbrains Mono",
+      Gx = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
+      bx = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
 
-    function rs(ss) {
-      return ss.split(",").map((ss => {
-        const [Qs, fs = Qs] = ss.slice(2).split("-");
-        return [parseInt(Qs, 16), parseInt(fs, 16)]
+    function Mx(xx) {
+      return xx.split(",").map((xx => {
+        const [Hx, Ox = Hx] = xx.slice(2).split("-");
+        return [parseInt(Hx, 16), parseInt(Ox, 16)]
       }))
     }
-    const us = {
-        latin: rs(ds),
-        rest: rs(ts)
+    const Qx = {
+        latin: Mx(Gx),
+        rest: Mx(bx)
       },
-      Is = new RegExp(`[${us.rest.map((ss=>{let[Qs,fs]=ss;return`\\u{${Qs.toString(16)}}-\\u{${fs.toString(16)}}`})).join("")}]`, "u");
+      mx = new RegExp(`[${Qx.rest.map((xx=>{let[Hx,Ox]=xx;return`\\u{${Hx.toString(16)}}-\\u{${Ox.toString(16)}}`})).join("")}]`, "u");
 
-    function ps(ss) {
-      return Qs => {
-        console.warn(`[bloxd-wasm-client] the text font's ${ss} file did not load`, Qs)
+    function sx(xx) {
+      return Hx => {
+        console.warn(`[bloxd-wasm-client] the text font's ${xx} file did not load`, Hx)
       }
     }
-    const xs = 397,
-      qs = 1,
-      ms = {
-        translate: ss => [ss],
-        keyBindingText: ss => ss,
+    const nx = 397,
+      lx = 1,
+      ex = {
+        translate: xx => [xx],
+        keyBindingText: xx => xx,
         isFriend: () => !1,
         hiddenNames: {},
         loadsFontRest: !1
       };
-    let is = null,
-      Vs = 0,
-      Es = "none";
+    let px = null,
+      Ex = 0,
+      Rx = "none";
 
-    function zs() {
-      return Vs
+    function Ux() {
+      return Ex
     }
-    const Ys = new Set;
+    const qx = new Set;
 
-    function gs(ss) {
-      return Ys.add(ss), () => {
-        Ys.delete(ss)
+    function Lx(xx) {
+      return qx.add(xx), () => {
+        qx.delete(xx)
       }
     }
 
-    function bs() {
-      Vs++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? Es = "all" : "none" === Es && (Es = "notBoards");
-      for (const ss of Ys) ss()
-    }(0, as.m)((() => {
-      bs(!1)
-    })), (0, Fs.t)((() => {
+    function Vx() {
+      Ex++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? Rx = "all" : "none" === Rx && (Rx = "notBoards");
+      for (const xx of qx) xx()
+    }(0, ix.l)((() => {
+      Vx(!1)
+    })), (0, tx.o)((() => {
       (function() {
-        const ss = ks;
-        return ks = !1, ss
-      })() && bs(!1)
+        const xx = Yx;
+        return Yx = !1, xx
+      })() && Vx(!1)
     }));
-    const Ws = new class {
-      constructor(ss) {
-        this.loaded = ss, this.latin = null, this.rest = null, this.restWanted = !1
+    const wx = new class {
+      constructor(xx) {
+        this.loaded = xx, this.latin = null, this.rest = null, this.restWanted = !1
       }
       load() {
         if (null === this.latin) {
-          this.latin = new FontFace(Ls, `url(${(0,Zs.f)()}) format("woff2")`, {
-            unicodeRange: ds
-          }).load().then((ss => {
-            document.fonts.add(ss), this.loaded()
-          }), ps("Latin"));
-          const ss = new FontFace(Ls, `url(${(0,Zs.i)()}) format("woff2")`, {
-            unicodeRange: ts,
+          this.latin = new FontFace(dx, `url(${(0,ux.f)()}) format("woff2")`, {
+            unicodeRange: Gx
+          }).load().then((xx => {
+            document.fonts.add(xx), this.loaded()
+          }), sx("Latin"));
+          const xx = new FontFace(dx, `url(${(0,ux.i)()}) format("woff2")`, {
+            unicodeRange: bx,
             display: "swap"
           });
-          document.fonts.add(ss), ss.loaded.then((() => {
+          document.fonts.add(xx), xx.loaded.then((() => {
             this.loaded()
-          }), ps("rest")), this.rest = ss, this.restWanted && ss.load()
+          }), sx("rest")), this.rest = xx, this.restWanted && xx.load()
         }
         return this.latin
       }
       loadRest() {
-        var ss;
-        this.restWanted || (this.restWanted = !0, null === (ss = this.rest) || void 0 === ss || ss.load())
+        var xx;
+        this.restWanted || (this.restWanted = !0, null === (xx = this.rest) || void 0 === xx || xx.load())
       }
-      async untilLoadedFor(ss) {
-        await this.load(), this.loadFor(ss), await document.fonts.load(`16px '${Ls}'`, ss).catch((Qs => {
-          console.warn("[bloxd-wasm-client] the text font did not load for", ss, Qs)
+      async untilLoadedFor(xx) {
+        await this.load(), this.loadFor(xx), await document.fonts.load(`16px '${dx}'`, xx).catch((Hx => {
+          console.warn("[bloxd-wasm-client] the text font did not load for", xx, Hx)
         }))
       }
-      loadFor(ss) {
-        !this.restWanted && Is.test(ss) && this.loadRest()
+      loadFor(xx) {
+        !this.restWanted && mx.test(xx) && this.loadRest()
       }
-    }(bs);
+    }(Vx);
 
-    function Xs(ss) {
-      Object.assign(ms, ss), ms.loadsFontRest && Ws.loadRest(), bs(!1)
+    function Bx(xx) {
+      Object.assign(ex, xx), ex.loadsFontRest && wx.loadRest(), Vx(!1)
     }
 
-    function Rs(ss) {
-      ss !== is && (is = ss, bs())
+    function Zx(xx) {
+      xx !== px && (px = xx, Vx())
     }
 
-    function Ps(ss) {
-      if ("none" === Es || null === ss) return;
-      ss(xs, "all" === Es ? 0 : qs, new Uint8Array(0)) && (Es = "none")
+    function gx(xx) {
+      if ("none" === Rx || null === xx) return;
+      xx(nx, "all" === Rx ? 0 : lx, new Uint8Array(0)) && (Rx = "none")
     }
-    const os = new Map,
-      Ss = new Map;
+    const Cx = new Map,
+      kx = new Map;
 
-    function sQ(ss, Qs, fs) {
-      var Ts;
-      const ws = fs ? `${ss}#${fs.join(",")}` : ss,
-        Ds = os.get(ws);
-      if (Ds) return Ds.image;
-      const Ks = {
-        image: null !== (Ts = Ss.get(ws)) && void 0 !== Ts ? Ts : null
+    function yx(xx, Hx, Ox) {
+      var rx;
+      const Kx = Ox ? `${xx}#${Ox.join(",")}` : xx,
+        hx = Cx.get(Kx);
+      if (hx) return hx.image;
+      const cx = {
+        image: null !== (rx = kx.get(Kx)) && void 0 !== rx ? rx : null
       };
-      return os.set(ws, Ks), Qs().then((async ss => {
-        if (null === ss) return null;
-        const Qs = new Image;
-        Qs.crossOrigin = "anonymous", Qs.src = ss, await Qs.decode();
-        const Ts = await createImageBitmap(Qs);
-        if (!fs) return Ts;
+      return Cx.set(Kx, cx), Hx().then((async xx => {
+        if (null === xx) return null;
+        const Hx = new Image;
+        Hx.crossOrigin = "anonymous", Hx.src = xx, await Hx.decode();
+        const rx = await createImageBitmap(Hx);
+        if (!Ox) return rx;
         try {
-          return function(ss, Qs) {
-            let [fs, Ts, ws] = Qs;
-            const Ds = (0, vs.d)(ss.width, ss.height),
+          return function(xx, Hx) {
+            let [Ox, rx, Kx] = Hx;
+            const hx = (0, Sx.f)(xx.width, xx.height),
               {
-                canvas: Ks
-              } = Ds;
-            return Ds.drawImage(ss, 0, 0), Ds.globalCompositeOperation = "multiply", Ds.fillStyle = `rgb(${fs}, ${Ts}, ${ws})`, Ds.fillRect(0, 0, Ks.width, Ks.height), Ds.globalCompositeOperation = "destination-in", Ds.drawImage(ss, 0, 0), Ks
-          }(Ts, fs)
+                canvas: cx
+              } = hx;
+            return hx.drawImage(xx, 0, 0), hx.globalCompositeOperation = "multiply", hx.fillStyle = `rgb(${Ox}, ${rx}, ${Kx})`, hx.fillRect(0, 0, cx.width, cx.height), hx.globalCompositeOperation = "destination-in", hx.drawImage(xx, 0, 0), cx
+          }(rx, Ox)
         } finally {
-          Ts.close()
+          rx.close()
         }
-      })).then((ss => {
-        os.get(ws) === Ks && Ss.delete(ws), ss !== Ks.image && (Ks.image = ss, bs(!1))
-      }), (Qs => {
-        console.warn(`[bloxd-wasm-client] text icon ${ss} did not load`, Qs), os.get(ws) === Ks && (os.delete(ws), Ss.delete(ws), null !== Ks.image && bs(!1))
-      })), Ks.image
-    }(0, Bs.d)((() => {
-      Ss.clear();
-      for (const [ss, {
-          image: Qs
-        }] of os) null !== Qs && Ss.set(ss, Qs);
-      os.clear(), bs(!1)
+      })).then((xx => {
+        Cx.get(Kx) === cx && kx.delete(Kx), xx !== cx.image && (cx.image = xx, Vx(!1))
+      }), (Hx => {
+        console.warn(`[bloxd-wasm-client] text icon ${xx} did not load`, Hx), Cx.get(Kx) === cx && (Cx.delete(Kx), kx.delete(Kx), null !== cx.image && Vx(!1))
+      })), cx.image
+    }(0, Xx.b)((() => {
+      kx.clear();
+      for (const [xx, {
+          image: Hx
+        }] of Cx) null !== Hx && kx.set(xx, Hx);
+      Cx.clear(), Vx(!1)
     }));
-    const QQ = new Set(Ts.e),
-      fQ = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
+    const vx = new Set(rx.e),
+      xH = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
 
-    function TQ() {
-      (0, Os.e)().catch((() => {}))
+    function HH() {
+      (0, Ix.e)().catch((() => {}))
     }
 
-    function wQ(ss) {
-      return QQ.has(ss) ? sQ(`icon:${ss}`, (async () => {
-        var Qs, fs;
-        return null !== (Qs = null === (fs = (0, Bs.h)()) || void 0 === fs ? void 0 : fs.textureUrl(ss)) && void 0 !== Qs ? Qs : (await (0, Os.c)()).ingameIconUrl(ss)
+    function OH(xx) {
+      return vx.has(xx) ? yx(`icon:${xx}`, (async () => {
+        var Hx, Ox;
+        return null !== (Hx = null === (Ox = (0, Xx.h)()) || void 0 === Ox ? void 0 : Ox.textureUrl(xx)) && void 0 !== Hx ? Hx : (await (0, Ix.c)()).ingameIconUrl(xx)
       })) : null
     }
-    let DQ = "unasked";
-    const KQ = {
+    let rH = "unasked";
+    const KH = {
       get canSeeRealPlayerNames() {
-        return Us.featureFlags.canSeeRealPlayerNames
+        return Dx.featureFlags.canSeeRealPlayerNames
       },
       get canSeePlayerWrittenText() {
-        return Us.featureFlags.canSeePlayerWrittenText
+        return Dx.featureFlags.canSeePlayerWrittenText
       },
       get localPlayerDbId() {
-        return is
+        return px
       },
-      shownPlayerName: ss => (0, Hs.g)(ss, ms.hiddenNames),
-      translate: (ss, Qs) => {
-        const fs = "object" === typeof Qs && null !== Qs ? Qs : void 0;
-        return ms.translate(ss, (0, Hs.i)(fs, ms.hiddenNames))
+      shownPlayerName: xx => (0, ox.f)(xx, ex.hiddenNames),
+      translate: (xx, Hx) => {
+        const Ox = "object" === typeof Hx && null !== Hx ? Hx : void 0;
+        return ex.translate(xx, (0, ox.h)(Ox, ex.hiddenNames))
       },
-      keyBindingText: ss => ms.keyBindingText(ss),
-      isFriend: ss => ms.isFriend(ss, ms.hiddenNames),
-      iconImage: function(ss) {
-        if (QQ.has(ss)) return wQ(ss);
-        if ("unasked" === DQ && (DQ = "loading", (0, ls.f)().then((() => {
-            DQ = "in", bs(!1)
-          }), (ss => {
-            DQ = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", ss)
-          }))), "in" !== DQ) return null;
-        const Qs = (0, Ks.e)(ss),
-          fs = void 0 === Qs ? void 0 : (0, Ds.itemTypeNameOf)(Qs);
-        if ("Gun" === fs) return null;
-        const Ts = (0, ls.e)(ss),
-          Fs = void 0 !== fs && fQ.has(fs);
-        if (Fs && void 0 === Ts) return null;
-        const vs = void 0 !== Qs && "GrayscaleArmour" === (0, Ds.itemTypeOf)(Qs) || Object.hasOwn(ws.d, ss),
-          Us = null !== Ts && void 0 !== Ts ? Ts : ss;
-        return sQ(Fs ? `block:${Us}` : `item:${Us}`, (async () => {
-          var ss, Qs;
-          const fs = (0, Bs.h)(),
-            Ts = await (0, Os.e)();
-          return null !== (ss = null !== (Qs = null === fs || void 0 === fs ? void 0 : fs.textureUrl(Us)) && void 0 !== Qs ? Qs : Ts.itemSpriteUrl(Us)) && void 0 !== ss ? ss : Fs ? null : Ts.notFoundUrl()
-        }), vs ? (0, ws.g)(ss) : void 0)
+      keyBindingText: xx => ex.keyBindingText(xx),
+      isFriend: xx => ex.isFriend(xx, ex.hiddenNames),
+      iconImage: function(xx) {
+        if (vx.has(xx)) return OH(xx);
+        if ("unasked" === rH && (rH = "loading", (0, Jx.e)().then((() => {
+            rH = "in", Vx(!1)
+          }), (xx => {
+            rH = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", xx)
+          }))), "in" !== rH) return null;
+        const Hx = (0, cx.e)(xx),
+          Ox = void 0 === Hx ? void 0 : (0, hx.itemTypeNameOf)(Hx);
+        if ("Gun" === Ox) return null;
+        const rx = (0, Jx.b)(xx),
+          tx = void 0 !== Ox && xH.has(Ox);
+        if (tx && void 0 === rx) return null;
+        const Sx = void 0 !== Hx && "GrayscaleArmour" === (0, hx.itemTypeOf)(Hx) || Object.hasOwn(Kx.d, xx),
+          Dx = null !== rx && void 0 !== rx ? rx : xx;
+        return yx(tx ? `block:${Dx}` : `item:${Dx}`, (async () => {
+          var xx, Hx;
+          const Ox = (0, Xx.h)(),
+            rx = await (0, Ix.e)();
+          return null !== (xx = null !== (Hx = null === Ox || void 0 === Ox ? void 0 : Ox.textureUrl(Dx)) && void 0 !== Hx ? Hx : rx.itemSpriteUrl(Dx)) && void 0 !== xx ? xx : tx ? null : rx.notFoundUrl()
+        }), Sx ? (0, Kx.g)(xx) : void 0)
       },
-      effectImage: wQ,
-      rankIcon: function(ss) {
-        const Qs = Cs.get(ss);
-        if (Qs) return Qs;
-        const fs = (0, Fs.f)(ss, (0, Fs.j)(ss));
-        if (!fs) return (0, Fs.i)("brands") && (0, Fs.i)("solid") ? hs.has(ss) || (hs.add(ss), console.warn(`[bloxd-wasm-client] unknown rank icon "${ss}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : ks = !0, null;
-        const Ts = Gs(fs);
-        return Cs.set(ss, Ts), Ts
+      effectImage: OH,
+      rankIcon: function(xx) {
+        const Hx = Wx.get(xx);
+        if (Hx) return Hx;
+        const Ox = (0, tx.e)(xx, (0, tx.g)(xx));
+        if (!Ox) return (0, tx.f)("brands") && (0, tx.f)("solid") ? Fx.has(xx) || (Fx.add(xx), console.warn(`[bloxd-wasm-client] unknown rank icon "${xx}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : Yx = !0, null;
+        const rx = zx(Ox);
+        return Wx.set(xx, rx), rx
       },
-      glyphsShown: ss => {
-        Ws.loadFor(ss)
+      glyphsShown: xx => {
+        wx.loadFor(xx)
       }
     }
   },
-  38112: (ss, Qs, fs) => {
-    function Ts() {
-      return fs(38114)
+  38424: (xx, Hx, Ox) => {
+    function rx() {
+      return Ox(38432)
     }
 
-    function ws() {
-      return fs(38123)
+    function Kx() {
+      return Ox(38438)
     }
 
-    function Ds(ss) {
-      return ["pl", "ru", "tr", "uk", "vi"].includes(ss)
+    function hx(xx) {
+      return ["pl", "ru", "tr", "uk", "vi"].includes(xx)
     }
-    fs.d(Qs, {
-      c: () => Ds,
-      f: () => Ts,
-      i: () => ws
+    Ox.d(Hx, {
+      c: () => hx,
+      f: () => rx,
+      i: () => Kx
     })
   },
-  43345: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => Ys,
-      h: () => ns,
-      l: () => os
+  43726: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => qx,
+      g: () => Tx,
+      j: () => Cx
     });
-    var Ts = fs(42650),
-      ws = fs(43347),
-      Ds = fs(43387),
-      Ks = fs(43352),
-      ls = fs(39828),
-      Fs = fs(39835),
-      vs = fs(39839),
-      Us = fs(39841),
-      Hs = fs(39267),
-      as = fs(39228),
-      Bs = fs(39230),
-      Os = fs(43356),
-      As = fs(39195),
-      Ms = fs(39212),
-      ys = fs(39181);
+    var rx = Ox(43021),
+      Kx = Ox(43731),
+      hx = Ox(43772),
+      cx = Ox(43736),
+      Jx = Ox(40176),
+      tx = Ox(40179),
+      Sx = Ox(40188),
+      Dx = Ox(40192),
+      ox = Ox(39654),
+      ix = Ox(39610),
+      Xx = Ox(39612),
+      Ix = Ox(43742),
+      jx = Ox(39585),
+      Nx = Ox(39600),
+      Ax = Ox(39576);
 
-    function es(ss, Qs) {
-      return Object.assign((function(ss, fs, Ts, ws) {
-        return Qs(this.featureState, ss, fs, Ts, ws)
+    function fx(xx, Hx) {
+      return Object.assign((function(xx, Ox, rx, Kx) {
+        return Hx(this.featureState, xx, Ox, rx, Kx)
       }), {
-        DH: ss
+        Go: xx
       })
     }
 
-    function ns(ss) {
-      const Qs = class extends Os.b {
-          constructor(Qs, fs) {
-            const Ts = (0, Ms.ab)(Qs),
-              ws = Ts && (0, Ms.y)(Ts, ss.name);
-            for (var Ds = arguments.length, Ks = new Array(Ds > 2 ? Ds - 2 : 0), ls = 2; ls < Ds; ls++) Ks[ls - 2] = arguments[ls];
-            super(Qs, ss.name, ss.priority, ws ? ws.defines : ss.defines(...Ks), !1), this.featureState = void 0, this.featureState = fs, this._pluginManager._addPlugin(this), this._enable(!0), (0, Ms.A)(this._material, ss, this.featureState, this._pluginDefineNames)
+    function Tx(xx) {
+      const Hx = class extends Ix.b {
+          constructor(Hx, Ox) {
+            const rx = (0, Nx.fb)(Hx),
+              Kx = rx && (0, Nx.A)(rx, xx.name);
+            for (var hx = arguments.length, cx = new Array(hx > 2 ? hx - 2 : 0), Jx = 2; Jx < hx; Jx++) cx[Jx - 2] = arguments[Jx];
+            super(Hx, xx.name, xx.priority, Kx ? Kx.defines : xx.defines(...cx), !1), this.featureState = void 0, this.featureState = Ox, this._pluginManager._addPlugin(this), this._enable(!0), (0, Nx.D)(this._material, xx, this.featureState, this._pluginDefineNames)
           }
           getClassName() {
-            return ss.className
+            return xx.className
           }
-          isCompatible(ss) {
-            return ss === ys.e.GLSL || ss === ys.e.WGSL
+          isCompatible(xx) {
+            return xx === Ax.b.GLSL || xx === Ax.b.WGSL
           }
         },
-        fs = (0, As.g)(ss);
-      for (const [Ts, ws] of Object.entries(As.b)) {
-        const Ds = ss[Ts];
-        if (Ds) {
-          const ss = fs[Ts];
-          Object.defineProperty(Qs.prototype, ws, {
-            value: es(Ds, ss),
+        Ox = (0, jx.m)(xx);
+      for (const [rx, Kx] of Object.entries(jx.e)) {
+        const hx = xx[rx];
+        if (hx) {
+          const xx = Ox[rx];
+          Object.defineProperty(Hx.prototype, Kx, {
+            value: fx(hx, xx),
             writable: !0,
             configurable: !0
           })
         }
       }
-      return Qs
+      return Hx
     }
-    class Ns extends(ns(ls.c)) {}
-    var cs = fs(42227),
-      Gs = fs(43364),
-      Cs = fs(43368);
+    class ax extends(Tx(Jx.b)) {}
+    var Px = Ox(42528),
+      zx = Ox(43747),
+      Wx = Ox(43754);
 
-    function ks(ss, Qs, fs) {
-      return (0, Cs.i)(fs, Qs.urls, (() => async function(ss, Qs, fs) {
+    function Yx(xx, Hx, Ox) {
+      return (0, Wx.c)(Ox, Hx.urls, (() => async function(xx, Hx, Ox) {
         const {
-          width: Ts
-        } = ss[0].getSize(), ws = ss.map(((ss, fs) => {
-          var ws;
-          const Ds = Math.round(ss.getSize().height / Ts),
-            Ks = null === Qs || void 0 === Qs ? void 0 : Qs[fs];
+          width: rx
+        } = xx[0].getSize(), Kx = xx.map(((xx, Ox) => {
+          var Kx;
+          const hx = Math.round(xx.getSize().height / rx),
+            cx = null === Hx || void 0 === Hx ? void 0 : Hx[Ox];
           return {
-            pixels: Ks && Ks.byteLength === Ts * Ts * Ds * 4 ? Ks : null !== (ws = hs.get(ss.getInternalTexture())) && void 0 !== ws ? ws : ss._readPixelsSync(),
-            layers: Ds
+            pixels: cx && cx.byteLength === rx * rx * hx * 4 ? cx : null !== (Kx = Fx.get(xx.getInternalTexture())) && void 0 !== Kx ? Kx : xx._readPixelsSync(),
+            layers: hx
           }
-        })), Ds = Math.min(fs.tO().getCaps().texture2DArrayMaxLayerCount, 256), ls = (0, Cs.e)(ws, Ts, Ds).map((ss => {
+        })), hx = Math.min(Ox.rj().getCaps().texture2DArrayMaxLayerCount, 256), Jx = (0, Wx.b)(Kx, rx, hx).map((xx => {
           let {
-            pixels: Qs,
-            layers: ws
-          } = ss;
+            pixels: Hx,
+            layers: Kx
+          } = xx;
           return {
-            atlas: new Gs.c(Qs, Ts, Ts, ws, cs.e.TEXTUREFORMAT_RGBA, fs, !0, !1, Ks.b.NEAREST_NEAREST_MIPLINEAR),
-            layers: ws
+            atlas: new zx.d(Hx, rx, rx, Kx, Px.e.TEXTUREFORMAT_RGBA, Ox, !0, !1, cx.d.NEAREST_NEAREST_MIPLINEAR),
+            layers: Kx
           }
         }));
-        return ss.forEach(((ss, Qs) => {
-          const Ts = ss.getInternalTexture();
-          hs.has(Ts) || (! function(ss, Qs) {
-            const fs = Qs.createRawTexture(new Uint8Array(4), 1, 1, cs.e.TEXTUREFORMAT_RGBA, !1, !1, Ks.b.NEAREST_SAMPLINGMODE);
-            ss._hardwareTexture.release(), Qs.unbindAllTextures(), fs._swapAndDie(ss, !1)
-          }(Ts, fs.tO()), hs.set(Ts, ws[Qs].pixels))
-        })), ls
-      }(ss, Qs.pixels, fs)))
+        return xx.forEach(((xx, Hx) => {
+          const rx = xx.getInternalTexture();
+          Fx.has(rx) || (! function(xx, Hx) {
+            const Ox = Hx.createRawTexture(new Uint8Array(4), 1, 1, Px.e.TEXTUREFORMAT_RGBA, !1, !1, cx.d.NEAREST_SAMPLINGMODE);
+            xx._hardwareTexture.release(), Hx.unbindAllTextures(), Ox._swapAndDie(xx, !1)
+          }(rx, Ox.rj()), Fx.set(rx, Kx[Hx].pixels))
+        })), Jx
+      }(xx, Hx.pixels, Ox)))
     }
-    const hs = new WeakMap;
-    var Zs = fs(39849);
-    class Ls extends(ns(Fs.h)) {
-      constructor(ss, Qs) {
-        super(ss, Qs), this.loaded = new Set, this.mirrors = void 0, this.mirrors = Qs.textures.map((ss => ss.mirror)), Qs.useWebGL2 && !Qs.imagesPerAtlas.length && Qs.textureAtlases.splice(0, Qs.textureAtlases.length, ...this.mirrors.map((() => null))), this.mirrors.forEach(((ss, Qs) => {
-          ss.onLoadObservable.add((ss => {
-            this.setTextureArrayData(ss, Qs).catch((ss => {
-              console.error(`Failed to build the texture arrays, at atlas ${Qs}`, ss)
+    const Fx = new WeakMap;
+    var ux = Ox(40197);
+    class dx extends(Tx(tx.g)) {
+      constructor(xx, Hx) {
+        super(xx, Hx), this.loaded = new Set, this.mirrors = void 0, this.mirrors = Hx.textures.map((xx => xx.mirror)), Hx.useWebGL2 && !Hx.imagesPerAtlas.length && Hx.textureAtlases.splice(0, Hx.textureAtlases.length, ...this.mirrors.map((() => null))), this.mirrors.forEach(((xx, Hx) => {
+          xx.onLoadObservable.add((xx => {
+            this.setTextureArrayData(xx, Hx).catch((xx => {
+              console.error(`Failed to build the texture arrays, at atlas ${Hx}`, xx)
             }))
           }))
-        })), (0, Zs.o)(Qs, ss.shaderLanguage)
+        })), (0, ux.p)(Hx, xx.shaderLanguage)
       }
-      async setTextureArrayData(ss, Qs) {
-        const fs = this.featureState,
+      async setTextureArrayData(xx, Hx) {
+        const Ox = this.featureState,
           {
-            width: Ts,
-            height: ws
-          } = ss.getSize(),
-          Ds = this._material.shaderLanguage;
-        if (!fs.useWebGL2) return void(0, Zs.i)(this._material, fs, Qs, Ts, Math.round(ws / Ts), Ds);
-        if (this.loaded.add(Qs), this.loaded.size < this.mirrors.length) return;
-        const Ks = await ks(this.mirrors, fs.sources, this._material.Rm());
-        (0, Zs.e)(this._material, fs, Ks, Ts, Ds)
+            width: rx,
+            height: Kx
+          } = xx.getSize(),
+          hx = this._material.shaderLanguage;
+        if (!Ox.useWebGL2) return void(0, ux.i)(this._material, Ox, Hx, rx, Math.round(Kx / rx), hx);
+        if (this.loaded.add(Hx), this.loaded.size < this.mirrors.length) return;
+        const cx = await Yx(this.mirrors, Ox.sources, this._material.qL());
+        (0, ux.e)(this._material, Ox, cx, rx, hx)
       }
     }
-    var ds = fs(43371),
-      ts = fs(42691),
-      rs = fs(39044),
-      us = fs(43375),
-      Is = fs(42802),
-      ps = fs(42679),
-      xs = fs(43327),
-      qs = fs(39493),
-      ms = fs(43383);
-    class is extends ds.b {
+    var Gx = Ox(43756),
+      bx = Ox(43059),
+      Mx = Ox(39424),
+      Qx = Ox(43763),
+      mx = Ox(43165),
+      sx = Ox(43047),
+      nx = Ox(43704),
+      lx = Ox(39859),
+      ex = Ox(43767);
+    class px extends Gx.c {
       getData() {
         return null
       }
@@ -1937,375 +1937,375 @@ export const modules = {
         super._rebuild()
       }
     }
-    const Vs = {
-      Mesh: us.d,
-      TransformNode: xs.e,
-      SU: ds.b,
-      VertexBuffer: ds.c,
-      BoundingInfo: ts.b,
-      rO: rs.rO,
-      ArenaBuffer: is,
-      SubMesh: ps.c,
-      VertexData: Is.d,
-      MirroredGeometry: ms.d,
-      meshFromArrays: ms.g,
-      plainMeshFromArrays: ms.i
+    const Ex = {
+      Mesh: Qx.e,
+      TransformNode: nx.e,
+      Po: Gx.c,
+      VertexBuffer: Gx.g,
+      BoundingInfo: bx.c,
+      hj: Mx.hj,
+      ArenaBuffer: px,
+      SubMesh: sx.e,
+      VertexData: mx.d,
+      MirroredGeometry: ex.e,
+      meshFromArrays: ex.f,
+      plainMeshFromArrays: ex.h
     };
-    (0, qs.f)(Vs);
-    var Es = fs(39310);
-    class zs extends(ns(Us.j)) {
-      constructor(ss, Qs) {
-        if (super(ss, Qs), ss instanceof Ts.StandardMaterial && Qs.dirLightCount > 0) {
-          const Qs = ss,
-            fs = Qs._blockDirtyMechanism;
-          Qs._blockDirtyMechanism = !0, ss.disableLighting = !0, Qs._blockDirtyMechanism = fs;
-          const Ts = (0, Ms.ab)(ss);
-          Ts && (Ts.disableLighting = !0, (0, Ms.Y)(Ts))
-        }(0, Es.j)(ss)
+    (0, lx.e)(Ex);
+    var Rx = Ox(39699);
+    class Ux extends(Tx(Dx.g)) {
+      constructor(xx, Hx) {
+        if (super(xx, Hx), xx instanceof rx.StandardMaterial && Hx.dirLightCount > 0) {
+          const Hx = xx,
+            Ox = Hx._blockDirtyMechanism;
+          Hx._blockDirtyMechanism = !0, xx.disableLighting = !0, Hx._blockDirtyMechanism = Ox;
+          const rx = (0, Nx.fb)(xx);
+          rx && (rx.disableLighting = !0, (0, Nx.db)(rx))
+        }(0, Rx.j)(xx)
       }
-      dispose(ss) {
-        (0, Es.l)(this._material), super.dispose(ss)
+      dispose(xx) {
+        (0, Rx.l)(this._material), super.dispose(xx)
       }
     }
 
-    function Ys(ss, Qs) {
-      if (!(Qs instanceof Ts.StandardMaterial) || Qs.specularTexture) return;
+    function qx(xx, Hx) {
+      if (!(Hx instanceof rx.StandardMaterial) || Hx.specularTexture) return;
       const {
-        r: fs,
-        g: ws,
-        b: Ds
-      } = Qs.specularColor;
-      0 === fs && 0 === ws && 0 === Ds && (ss.SPECULARTERM = !1)
-    }(0, Us.g)({
-      disableUnusedSpecularTerm: Ys
+        r: Ox,
+        g: Kx,
+        b: hx
+      } = Hx.specularColor;
+      0 === Ox && 0 === Kx && 0 === hx && (xx.SPECULARTERM = !1)
+    }(0, Dx.c)({
+      disableUnusedSpecularTerm: qx
     });
-    var gs = fs(39237),
-      bs = fs(39510);
-    const Ws = new RegExp(`^#define ${vs.e}\\s*$`, "m");
-    class Xs extends(ns(vs.j)) {
-      constructor(ss, Qs) {
-        super(ss, Qs), this.nO = !1, Qs.ditherOnlyWhileFading && (bs.g.add(ss), this.prewarmDitherTwins(ss))
+    var Lx = Ox(39621),
+      Vx = Ox(39873);
+    const wx = new RegExp(`^#define ${Sx.e}\\s*$`, "m");
+    class Bx extends(Tx(Sx.m)) {
+      constructor(xx, Hx) {
+        super(xx, Hx), this.wI = !1, Hx.ditherOnlyWhileFading && (Vx.g.add(xx), this.prewarmDitherTwins(xx))
       }
-      prewarmDitherTwins(ss) {
-        const Qs = new WeakSet;
-        ss.onEffectCreatedObservable.add((fs => {
+      prewarmDitherTwins(xx) {
+        const Hx = new WeakSet;
+        xx.onEffectCreatedObservable.add((Ox => {
           let {
-            effect: Ts,
-            subMesh: ws
-          } = fs;
-          if (this.featureState.prewarmingDither || Qs.has(Ts)) return;
-          Qs.add(Ts);
-          const Ds = null === ws || void 0 === ws ? void 0 : ws.getMesh();
-          Ds && !Ws.test(Ts.defines) && ss.Rm().onAfterRenderObservable.addOnce((() => {
-            this.prewarmDither(Ds) || Qs.delete(Ts)
+            effect: rx,
+            subMesh: Kx
+          } = Ox;
+          if (this.featureState.prewarmingDither || Hx.has(rx)) return;
+          Hx.add(rx);
+          const hx = null === Kx || void 0 === Kx ? void 0 : Kx.getMesh();
+          hx && !wx.test(rx.defines) && xx.qL().onAfterRenderObservable.addOnce((() => {
+            this.prewarmDither(hx) || Hx.delete(rx)
           }))
         }))
       }
-      prewarmDither(ss) {
-        if (this.nO || ss.bZ()) return !1;
-        const Qs = new ps.c(0, 0, 0, 0, 0, ss, void 0, !1, !1);
+      prewarmDither(xx) {
+        if (this.wI || xx.pM()) return !1;
+        const Hx = new sx.e(0, 0, 0, 0, 0, xx, void 0, !1, !1);
         this.featureState.prewarmingDither = !0;
         try {
-          this._material.isReadyForSubMesh(ss, Qs)
+          this._material.isReadyForSubMesh(xx, Hx)
         } finally {
           this.featureState.prewarmingDither = !1
         }
-        return null !== Qs.effect
+        return null !== Hx.effect
       }
-      dispose(ss) {
-        this.nO = !0, super.dispose(ss)
+      dispose(xx) {
+        this.wI = !0, super.dispose(xx)
       }
     }
-    class Rs extends(ns(Hs.c)) {}
-    const Ps = new Map;
+    class Zx extends(Tx(ox.b)) {}
+    const gx = new Map;
 
-    function os(ss, Qs) {
-      Ps.set(ss, Qs)
+    function Cx(xx, Hx) {
+      gx.set(xx, Hx)
     }
-    os(ls.c, Ns), os(Fs.h, Ls), os(vs.j, Xs), os(Us.j, zs), os(Hs.c, Rs), (0, as.d)({
-      create: (ss, Qs) => {
-        const fs = new Ts.StandardMaterial(ss.name, Qs);
-        return (0, gs.q)(ss, fs), fs.detailMap._pluginDefineNames
+    Cx(Jx.b, ax), Cx(tx.g, dx), Cx(Sx.m, Bx), Cx(Dx.g, Ux), Cx(ox.b, Zx), (0, ix.b)({
+      create: (xx, Hx) => {
+        const Ox = new rx.StandardMaterial(xx.name, Hx);
+        return (0, Lx.p)(xx, Ox), Ox.detailMap._pluginDefineNames
       },
-      write: (ss, Qs, fs) => {
-        (0, gs.J)(ss.mirror, Qs, fs)
+      write: (xx, Hx, Ox) => {
+        (0, Lx.Z)(xx.mirror, Hx, Ox)
       },
-      addFeature: (ss, Qs, fs) => {
-        const Ts = Ps.get(Qs.feature);
-        if (!Ts) throw new Error(`${Qs.feature.name} has no plugin class (registerPluginClass)`);
-        new Ts(ss.mirror, Qs.state, ...fs)
+      addFeature: (xx, Hx, Ox) => {
+        const rx = gx.get(Hx.feature);
+        if (!rx) throw new Error(`${Hx.feature.name} has no plugin class (registerPluginClass)`);
+        new rx(xx.mirror, Hx.state, ...Ox)
       },
-      texture: (ss, Qs, fs) => {
+      texture: (xx, Hx, Ox) => {
         let {
-          url: Ts,
-          noMipmap: ws,
-          invertY: Ds,
-          samplingMode: ls,
-          data: Fs,
-          sets: vs
-        } = fs;
-        if (!Fs) {
-          const fs = new Ks.b(Ts, Qs, ws, Ds, ls);
-          return Object.assign(fs, vs), void(0, Bs.L)(ss, fs)
+          url: rx,
+          noMipmap: Kx,
+          invertY: hx,
+          samplingMode: Jx,
+          data: tx,
+          sets: Sx
+        } = Ox;
+        if (!tx) {
+          const Ox = new cx.d(rx, Hx, Kx, hx, Jx);
+          return Object.assign(Ox, Sx), void(0, Xx.I)(xx, Ox)
         }
-        const Us = {},
-          Hs = new Promise(((ss, Qs) => {
-            Us.onLoad = ss, Us.onError = (ss, fs) => {
-              Qs(new Error(`${Fs.context}: ${(null===fs||void 0===fs?void 0:fs.message)||ss||"Failed to load texture"}`))
+        const Dx = {},
+          ox = new Promise(((xx, Hx) => {
+            Dx.onLoad = xx, Dx.onError = (xx, Ox) => {
+              Hx(new Error(`${tx.context}: ${(null===Ox||void 0===Ox?void 0:Ox.message)||xx||"Failed to load texture"}`))
             }
           })),
           {
-            mimeType: as,
-            bytes: Os,
-            label: As
-          } = Fs,
-          Ms = {
-            noMipmap: ws,
+            mimeType: ix,
+            bytes: Ix,
+            label: jx
+          } = tx,
+          Nx = {
+            noMipmap: Kx,
             invertY: !1,
-            samplingMode: ls,
-            ...Us,
-            mimeType: as,
+            samplingMode: Jx,
+            ...Dx,
+            mimeType: ix,
             loaderOptions: void 0,
             useSRGBBuffer: !1
           },
-          ys = new Ks.b(null, Qs, Ms);
-        gs.r.set(ys, Hs), Object.assign(ys, vs), ys.updateURL(Ts, Os);
-        const es = ys.getInternalTexture();
-        es && (es.label = As), ss.uvSet = ys.coordinatesIndex, ss.matrix.set((0, gs.E)(ys)), (0, Bs.L)(ss, ys)
+          Ax = new cx.d(null, Hx, Nx);
+        Lx.s.set(Ax, ox), Object.assign(Ax, Sx), Ax.updateURL(rx, Ix);
+        const fx = Ax.getInternalTexture();
+        fx && (fx.label = jx), xx.uvSet = Ax.coordinatesIndex, xx.matrix.set((0, Lx.R)(Ax)), (0, Xx.I)(xx, Ax)
       },
-      cube: (ss, Qs, fs) => {
+      cube: (xx, Hx, Ox) => {
         let {
-          rootUrl: Ts,
-          files: Ds,
-          noMipmap: ls,
-          luminance: Fs
-        } = fs;
+          rootUrl: rx,
+          files: hx,
+          noMipmap: Jx,
+          luminance: tx
+        } = Ox;
         const {
-          samplingMode: vs
-        } = ss.sampler, Us = vs === (0, Bs.E)(ls) ? null : () => {
-          (0, gs.D)(Hs, vs)
-        }, Hs = new ws.c(Ts, Qs, null, ls, Ds, Us, null, (0, Bs.B)(Fs));
-        Hs.coordinatesMode = Ks.b.SKYBOX_MODE, (0, Bs.L)(ss, Hs)
+          samplingMode: Sx
+        } = xx.sampler, Dx = Sx === (0, Xx.C)(Jx) ? null : () => {
+          (0, Lx.N)(ox, Sx)
+        }, ox = new Kx.d(rx, Hx, null, Jx, hx, Dx, null, (0, Xx.B)(tx));
+        ox.coordinatesMode = cx.d.SKYBOX_MODE, (0, Xx.I)(xx, ox)
       },
-      canvas: (ss, Qs, fs) => {
+      canvas: (xx, Hx, Ox) => {
         let {
-          width: Ts,
-          height: ws,
-          mipmaps: ls,
-          samplingMode: Fs,
-          hasAlpha: vs = !1,
-          wrap: Us = Ks.b.CLAMP_ADDRESSMODE
-        } = fs;
-        const Hs = new Ds.d(Qs, {
-          width: Ts,
-          height: ws
-        }, ss, ls, Fs);
-        Hs.hasAlpha = vs, Hs.wrapU = Us, Hs.wrapV = Us;
-        const as = (0, gs.u)(Hs);
-        return (0, gs.x)(as, Hs), as
+          width: rx,
+          height: Kx,
+          mipmaps: Jx,
+          samplingMode: tx,
+          hasAlpha: Sx = !1,
+          wrap: Dx = cx.d.CLAMP_ADDRESSMODE
+        } = Ox;
+        const ox = new hx.e(Hx, {
+          width: rx,
+          height: Kx
+        }, xx, Jx, tx);
+        ox.hasAlpha = Sx, ox.wrapU = Dx, ox.wrapV = Dx;
+        const ix = (0, Lx.B)(ox);
+        return (0, Lx.E)(ix, ox), ix
       }
     })
   },
-  43383: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => Us,
-      g: () => Hs,
-      i: () => as
+  43767: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => Dx,
+      f: () => ox,
+      h: () => ix
     });
-    var Ts = fs(43371),
-      ws = fs(42466),
-      Ds = fs(42691),
-      Ks = fs(42808),
-      ls = fs(43375),
-      Fs = fs(42802),
-      vs = fs(39357);
-    class Us extends Ks.d {
+    var rx = Ox(43756),
+      Kx = Ox(42811),
+      hx = Ox(43059),
+      cx = Ox(43170),
+      Jx = Ox(43763),
+      tx = Ox(43165),
+      Sx = Ox(39739);
+    class Dx extends cx.d {
       constructor() {
-        super(...arguments), this.model = null, this.onGeometryUpdated = (ss, Qs) => {
-          this.releaseUnlessInstanced(Qs)
+        super(...arguments), this.model = null, this.onGeometryUpdated = (xx, Hx) => {
+          this.releaseUnlessInstanced(Hx)
         }, this.onLinked = null
       }
-      link(ss) {
-        var Qs;
-        (0, vs.q)(ss), this.model = ss, null === (Qs = this.onLinked) || void 0 === Qs || Qs.call(this, ss)
+      link(xx) {
+        var Hx;
+        (0, Sx.n)(xx), this.model = xx, null === (Hx = this.onLinked) || void 0 === Hx || Hx.call(this, xx)
       }
       relink() {
         this.release();
-        const ss = [];
-        for (const ws of Object.values(this._vertexBuffers))
-          if (!ws.getIsInstanced()) {
+        const xx = [];
+        for (const Kx of Object.values(this._vertexBuffers))
+          if (!Kx.getIsInstanced()) {
             const {
-              byteOffset: Qs,
-              byteStride: fs,
-              type: Ts,
-              normalized: Ds
-            } = ws;
-            ss.push({
-              kind: ws.getKind(),
-              data: ws.getData(),
-              offset: Qs,
-              stride: fs,
-              components: ws.getSize(),
-              glType: Ts,
-              isNormalized: Ds
+              byteOffset: Hx,
+              byteStride: Ox,
+              type: rx,
+              normalized: hx
+            } = Kx;
+            xx.push({
+              kind: Kx.getKind(),
+              data: Kx.getData(),
+              offset: Hx,
+              stride: Ox,
+              components: Kx.getSize(),
+              glType: rx,
+              isNormalized: hx
             })
-          } const Qs = this._indices.length ? this._indices : null,
+          } const Hx = this._indices.length ? this._indices : null,
           {
-            minimum: fs,
-            maximum: Ts
+            minimum: Ox,
+            maximum: rx
           } = this.extend;
-        this.link(new vs.i(ss, Qs, this.getTotalVertices(), new Float64Array(fs.aDs()), new Float64Array(Ts.aDs())))
+        this.link(new Sx.c(xx, Hx, this.getTotalVertices(), new Float64Array(Ox.Jhx()), new Float64Array(rx.Jhx())))
       }
-      copy(ss) {
-        if (!this.model) return super.copy(ss);
-        const Qs = new Us(ss, this.Rm()),
-          fs = this.BDs(void 0, !0);
-        fs && Qs.setIndices(fs);
-        let Ks = !1;
-        for (const Ds in this._vertexBuffers) {
-          const ss = this._vertexBuffers[Ds],
-            fs = ss.getData();
-          if (!fs) continue;
-          const ls = ss.getSize(),
+      copy(xx) {
+        if (!this.model) return super.copy(xx);
+        const Hx = new Dx(xx, this.qL()),
+          Ox = this.thx(void 0, !0);
+        Ox && Hx.setIndices(Ox);
+        let cx = !1;
+        for (const hx in this._vertexBuffers) {
+          const xx = this._vertexBuffers[hx],
+            Ox = xx.getData();
+          if (!Ox) continue;
+          const Jx = xx.getSize(),
             {
-              type: Fs,
-              byteOffset: vs,
-              byteStride: Us,
-              normalized: Hs
-            } = ss;
-          Ks ||= ss.isUpdatable();
-          const as = ss.getIsInstanced() ? (fs instanceof Array ? 4 * fs.length : fs.byteLength) / Us : this.getTotalVertices(),
-            Bs = (0, ws.r)(fs, ls, Fs, vs, Us, as, !0),
-            Os = {
-              updatable: ss.isUpdatable(),
-              stride: ls,
-              type: Fs,
-              normalized: Hs,
+              type: tx,
+              byteOffset: Sx,
+              byteStride: Dx,
+              normalized: ox
+            } = xx;
+          cx ||= xx.isUpdatable();
+          const ix = xx.getIsInstanced() ? (Ox instanceof Array ? 4 * Ox.length : Ox.byteLength) / Dx : this.getTotalVertices(),
+            Xx = (0, Kx.w)(Ox, Jx, tx, Sx, Dx, ix, !0),
+            Ix = {
+              updatable: xx.isUpdatable(),
+              stride: Jx,
+              type: tx,
+              normalized: ox,
               takeBufferOwnership: !0,
-              instanced: ss.getIsInstanced()
+              instanced: xx.getIsInstanced()
             };
-          Qs.setVerticesBuffer(new Ts.c(this.tO(), Bs, Ds, Os), as)
+          Hx.setVerticesBuffer(new rx.g(this.rj(), Xx, hx, Ix), ix)
         }
-        return Qs._updatable = Ks, Qs._boundingInfo = new Ds.b(this.extend.minimum, this.extend.maximum), Qs.relink(), Qs
+        return Hx._updatable = cx, Hx._boundingInfo = new hx.c(this.extend.minimum, this.extend.maximum), Hx.relink(), Hx
       }
-      static mergeMeshes(ss, Qs, fs, Ts, ws, Ds) {
-        const Fs = ss[0].Rm(),
-          vs = new ls.d(ss[0].name + "_merged", Fs),
-          Hs = new Us(Ks.d.RandomId(), Fs, void 0, !1, vs);
+      static mergeMeshes(xx, Hx, Ox, rx, Kx, hx) {
+        const tx = xx[0].qL(),
+          Sx = new Jx.e(xx[0].name + "_merged", tx),
+          ox = new Dx(cx.d.RandomId(), tx, void 0, !1, Sx);
         try {
-          if (!ls.d.MergeMeshes(ss, Qs, fs, vs, ws, Ds)) return vs.dispose(), null
-        } catch (as) {
-          throw vs.dispose(), as
+          if (!Jx.e.MergeMeshes(xx, Hx, Ox, Sx, Kx, hx)) return Sx.dispose(), null
+        } catch (ix) {
+          throw Sx.dispose(), ix
         }
-        return Hs.relink(), vs
+        return ox.relink(), Sx
       }
-      removeVerticesData(ss) {
-        this.releaseUnlessInstanced(ss), super.removeVerticesData(ss)
+      removeVerticesData(xx) {
+        this.releaseUnlessInstanced(xx), super.removeVerticesData(xx)
       }
       dispose() {
         this.release(), super.dispose()
       }
-      releaseUnlessInstanced(ss) {
-        var Qs;
-        ss && null !== (Qs = this.getVertexBuffer(ss)) && void 0 !== Qs && Qs.getIsInstanced() || this.release()
+      releaseUnlessInstanced(xx) {
+        var Hx;
+        xx && null !== (Hx = this.getVertexBuffer(xx)) && void 0 !== Hx && Hx.getIsInstanced() || this.release()
       }
       release() {
-        this.model && ((0, vs.w)(this.model), this.model = null)
+        this.model && ((0, Sx.x)(this.model), this.model = null)
       }
     }
 
-    function Hs(ss, Qs, fs) {
-      let Ts = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new ls.d(ss, fs);
-      const ws = (0, vs.o)(Qs),
+    function ox(xx, Hx, Ox) {
+      let rx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new Jx.e(xx, Ox);
+      const Kx = (0, Sx.k)(Hx),
         {
-          positions: Ds,
-          normals: Hs,
-          uvs: as,
-          indices: Bs,
-          named: Os = {}
-        } = Qs,
-        As = new Fs.d;
-      As.positions = Ds, As.normals = null !== Hs && void 0 !== Hs ? Hs : null, As.uvs = null !== as && void 0 !== as ? as : null, As.indices = Bs;
-      const Ms = new Us(Ks.d.RandomId(), fs, As, !1, Ts);
+          positions: hx,
+          normals: ox,
+          uvs: ix,
+          indices: Xx,
+          named: Ix = {}
+        } = Hx,
+        jx = new tx.d;
+      jx.positions = hx, jx.normals = null !== ox && void 0 !== ox ? ox : null, jx.uvs = null !== ix && void 0 !== ix ? ix : null, jx.indices = Xx;
+      const Nx = new Dx(cx.d.RandomId(), Ox, jx, !1, rx);
       for (const {
-          kind: Ks,
-          components: ls
+          kind: cx,
+          components: Jx
         }
-        of ws.vertexAttributes) Ks in Os && Ts.setVerticesData(Ks, Os[Ks], !1, ls);
-      return Ms.link(ws), Ts
+        of Kx.vertexAttributes) cx in Ix && rx.setVerticesData(cx, Ix[cx], !1, Jx);
+      return Nx.link(Kx), rx
     }
 
-    function as(ss, Qs, fs) {
-      let Ts = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const ws = new ls.d(ss, fs),
+    function ix(xx, Hx, Ox) {
+      let rx = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const Kx = new Jx.e(xx, Ox),
         {
-          positions: Ds,
-          normals: Ks,
-          uvs: vs,
-          indices: Us
-        } = Qs;
-      return Object.assign(new Fs.d, {
-        positions: Ds,
-        normals: Ks,
-        uvs: vs,
-        indices: Us
-      }).applyToMesh(ws, Ts), ws
+          positions: hx,
+          normals: cx,
+          uvs: Sx,
+          indices: Dx
+        } = Hx;
+      return Object.assign(new tx.d, {
+        positions: hx,
+        normals: cx,
+        uvs: Sx,
+        indices: Dx
+      }).applyToMesh(Kx, rx), Kx
     }
   },
-  43368: (ss, Qs, fs) => {
-    function Ts(ss, Qs, fs) {
-      const Ts = Qs * Qs * 4,
-        ws = ss[0].layers,
-        Ds = ws * (ss.length - 1) + ss[ss.length - 1].layers,
-        Ks = new Uint8Array(Ds * Ts);
-      ss.forEach(((Qs, fs) => {
-        const Ds = fs + 1 < ss.length ? Math.min(Qs.layers, ws) : Qs.layers;
-        Ks.set(new Uint8Array(Qs.pixels.buffer, Qs.pixels.byteOffset, Ds * Ts), fs * ws * Ts)
+  43754: (xx, Hx, Ox) => {
+    function rx(xx, Hx, Ox) {
+      const rx = Hx * Hx * 4,
+        Kx = xx[0].layers,
+        hx = Kx * (xx.length - 1) + xx[xx.length - 1].layers,
+        cx = new Uint8Array(hx * rx);
+      xx.forEach(((Hx, Ox) => {
+        const hx = Ox + 1 < xx.length ? Math.min(Hx.layers, Kx) : Hx.layers;
+        cx.set(new Uint8Array(Hx.pixels.buffer, Hx.pixels.byteOffset, hx * rx), Ox * Kx * rx)
       }));
-      const ls = Math.max(1, Math.min(Ds, fs || Ds));
-      if (ls === Ds) return [{
-        pixels: Ks,
-        layers: Ds
+      const Jx = Math.max(1, Math.min(hx, Ox || hx));
+      if (Jx === hx) return [{
+        pixels: cx,
+        layers: hx
       }];
-      const Fs = [];
-      for (let vs = 0; vs < Ds; vs += ls) {
-        const ss = Math.min(Ds, vs + ls);
-        Fs.push({
-          pixels: Ks.slice(vs * Ts, ss * Ts),
-          layers: ss - vs
+      const tx = [];
+      for (let Sx = 0; Sx < hx; Sx += Jx) {
+        const xx = Math.min(hx, Sx + Jx);
+        tx.push({
+          pixels: cx.slice(Sx * rx, xx * rx),
+          layers: xx - Sx
         })
       }
-      return Fs
+      return tx
     }
-    fs.d(Qs, {
-      e: () => Ts,
-      i: () => Ds
+    Ox.d(Hx, {
+      b: () => rx,
+      c: () => hx
     });
-    const ws = new WeakMap;
+    const Kx = new WeakMap;
 
-    function Ds(ss, Qs, fs) {
-      var Ts, Ds;
-      const Ks = null !== (Ts = ws.get(ss)) && void 0 !== Ts ? Ts : new Map;
-      ws.set(ss, Ks);
-      const ls = null !== (Ds = Ks.get(Qs[0])) && void 0 !== Ds ? Ds : [];
-      Ks.set(Qs[0], ls);
-      const Fs = ls.find((ss => ss.urls.length === Qs.length && ss.urls.every(((ss, fs) => ss === Qs[fs]))));
-      if (Fs) return Fs.built;
-      const vs = {
-        urls: [...Qs],
-        built: fs()
+    function hx(xx, Hx, Ox) {
+      var rx, hx;
+      const cx = null !== (rx = Kx.get(xx)) && void 0 !== rx ? rx : new Map;
+      Kx.set(xx, cx);
+      const Jx = null !== (hx = cx.get(Hx[0])) && void 0 !== hx ? hx : [];
+      cx.set(Hx[0], Jx);
+      const tx = Jx.find((xx => xx.urls.length === Hx.length && xx.urls.every(((xx, Ox) => xx === Hx[Ox]))));
+      if (tx) return tx.built;
+      const Sx = {
+        urls: [...Hx],
+        built: Ox()
       };
-      return ls.push(vs), vs.built.catch((() => {
-        ls.splice(ls.indexOf(vs), 1)
-      })), vs.built
+      return Jx.push(Sx), Sx.built.catch((() => {
+        Jx.splice(Jx.indexOf(Sx), 1)
+      })), Sx.built
     }
   },
-  38114: (ss, Qs, fs) => {
-    ss.exports = fs.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  38432: (xx, Hx, Ox) => {
+    xx.exports = Ox.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
   },
-  38123: (ss, Qs, fs) => {
-    ss.exports = fs.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
+  38438: (xx, Hx, Ox) => {
+    xx.exports = Ox.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

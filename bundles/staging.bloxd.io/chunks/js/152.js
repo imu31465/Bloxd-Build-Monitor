@@ -1,13 +1,13 @@
 export const id = 152;
 export const ids = [152, 155, 156];
 export const modules = {
-  7764: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => Ks
+  7917: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => cx
     });
-    var Ts = fs(6162),
-      ws = fs(1357);
-    const Ds = {
+    var rx = Ox(6236),
+      Kx = Ox(1484);
+    const hx = {
       strict: "shaderPack:variantStrict",
       nonStrict: "shaderPack:variantNonStrict",
       terrain: "shaderPack:variantTerrain",
@@ -15,339 +15,343 @@ export const modules = {
       model: "shaderPack:variantModel"
     };
 
-    function Ks(ss) {
+    function cx(xx) {
       let {
-        diagnostics: Qs,
-        more: fs = 0,
-        t: Ks
-      } = ss;
-      return (0, ws.jsxs)("ul", {
+        diagnostics: Hx,
+        more: Ox = 0,
+        t: cx
+      } = xx;
+      return (0, Kx.jsxs)("ul", {
         className: "ShaderPackDiagnostics",
-        children: [Qs.map(((ss, Qs) => {
-          const fs = (0, Ts.d)(ss),
-            ls = function(ss, Qs) {
-              const fs = (0, Ts.c)(null !== ss && void 0 !== ss ? ss : []);
-              if (0 === fs.length) return null;
-              return fs.map((ss => ss.map((ss => Qs(Ds[ss]))).join(", "))).join("; ")
-            }(ss.variants, Ks);
-          return (0, ws.jsxs)("li", {
-            children: [fs && (0, ws.jsx)("span", {
+        children: [Hx.map(((xx, Hx) => {
+          const Ox = (0, rx.c)(xx),
+            Jx = function(xx, Hx) {
+              const Ox = (0, rx.b)(null !== xx && void 0 !== xx ? xx : []);
+              if (0 === Ox.length) return null;
+              return Ox.map((xx => xx.map((xx => Hx(hx[xx]))).join(", "))).join("; ")
+            }(xx.variants, cx);
+          return (0, Kx.jsxs)("li", {
+            children: [Ox && (0, Kx.jsx)("span", {
               className: "ShaderPackDiagnosticLocation",
-              children: fs
-            }), ss.message, ls && (0, ws.jsx)("span", {
+              children: Ox
+            }), xx.message, Jx && (0, Kx.jsx)("span", {
               className: "ShaderPackDiagnosticVariants",
-              children: Ks("shaderPack:onlyIn", {
-                variants: ls
+              children: cx("shaderPack:onlyIn", {
+                variants: Jx
               })
             })]
-          }, Qs)
-        })), fs > 0 && (0, ws.jsx)("li", {
-          children: Ks("shaderPack:moreErrors", {
-            count: String(fs)
+          }, Hx)
+        })), Ox > 0 && (0, Kx.jsx)("li", {
+          children: cx("shaderPack:moreErrors", {
+            count: String(Ox)
           })
         })]
       })
     }
   },
-  7772: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => Gs,
-      i: () => Cs
+  7925: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => zx,
+      f: () => Wx
     });
-    var Ts = fs(53),
-      ws = fs(1165),
-      Ds = fs.n(ws),
-      Ks = fs(6099),
-      ls = fs(1491),
-      Fs = fs(1500),
-      vs = fs(1260),
-      Us = fs(6175),
-      Hs = fs(6171),
-      as = fs(4615);
-    const Bs = 33554432,
-      Os = 1024,
-      As = 65536;
-    async function Ms(ss) {
-      const Qs = (0, as.v)(ss);
-      if (Qs) {
-        if (Qs.size > Bs) throw new as.b("shaderPack:loadZipTooBig", {
-          megabytes: String(Bs / 1048576)
+    var rx = Ox(64),
+      Kx = Ox(1271),
+      hx = Ox.n(Kx),
+      cx = Ox(6155),
+      Jx = Ox(1636),
+      tx = Ox(1641),
+      Sx = Ox(1360),
+      Dx = Ox(6243),
+      ox = Ox(6239),
+      ix = Ox(4678);
+    const Xx = 33554432,
+      Ix = 1024,
+      jx = 65536;
+    async function Nx(xx) {
+      const Hx = (0, ix.q)(xx);
+      if (Hx) {
+        if (Hx.size > Xx) throw new ix.e("shaderPack:loadZipTooBig", {
+          megabytes: String(Xx / 1048576)
         });
-        return async function(ss) {
-          return ys((0, as.j)(ss, Os).map((Qs => ({
-            path: Qs.path,
-            read: fs => (0, as.r)(ss, Qs, fs)
+        return async function(xx) {
+          return Ax((0, ix.j)(xx, Ix).map((Hx => ({
+            path: Hx.path,
+            read: Ox => (0, ix.p)(xx, Hx, Ox)
           }))))
-        }(new Uint8Array(await Qs.arrayBuffer()))
+        }(new Uint8Array(await Hx.arrayBuffer()))
       }
-      return ys(ss.map((ss => ({
-        path: (0, as.n)(ss),
-        read: Qs => async function(ss, Qs) {
-          return ss.size > Qs ? null : new Uint8Array(await ss.arrayBuffer())
-        }(ss, Qs)
+      return Ax(xx.map((xx => ({
+        path: (0, ix.m)(xx),
+        read: Hx => async function(xx, Hx) {
+          return xx.size > Hx ? null : new Uint8Array(await xx.arrayBuffer())
+        }(xx, Hx)
       }))))
     }
-    async function ys(ss) {
-      const Qs = function(ss) {
-          const Qs = ss.length > 0 ? ss[0].path.indexOf("/") : -1;
-          if (-1 === Qs) return ss;
-          const fs = ss[0].path.slice(0, Qs + 1);
-          if (!ss.every((ss => ss.path.startsWith(fs)))) return ss;
-          return ss.map((ss => ({
-            ...ss,
-            path: ss.path.slice(fs.length)
+    async function Ax(xx) {
+      const Hx = function(xx) {
+          const Hx = xx.length > 0 ? xx[0].path.indexOf("/") : -1;
+          if (-1 === Hx) return xx;
+          const Ox = xx[0].path.slice(0, Hx + 1);
+          if (!xx.every((xx => xx.path.startsWith(Ox)))) return xx;
+          return xx.map((xx => ({
+            ...xx,
+            path: xx.path.slice(Ox.length)
           })))
-        }(ss.filter((ss => !(0, as.f)(ss.path)))),
-        fs = Qs.filter((ss => "pack.json" === ss.path.toLowerCase()));
-      if (0 === fs.length) throw new as.b("shaderPack:loadNoManifest");
-      if (fs.length > 1) throw new as.b("shaderPack:loadDuplicateManifest");
-      const Ts = fs[0],
-        ws = await Ts.read(As);
-      if (null === ws) throw new as.b("shaderPack:loadManifestTooBig", {
-        kilobytes: String(As / 1024)
+        }(xx.filter((xx => !(0, ix.g)(xx.path)))),
+        Ox = Hx.filter((xx => "pack.json" === xx.path.toLowerCase()));
+      if (0 === Ox.length) throw new ix.e("shaderPack:loadNoManifest");
+      if (Ox.length > 1) throw new ix.e("shaderPack:loadDuplicateManifest");
+      const rx = Ox[0],
+        Kx = await rx.read(jx);
+      if (null === Kx) throw new ix.e("shaderPack:loadManifestTooBig", {
+        kilobytes: String(jx / 1024)
       });
-      const Ds = function(ss) {
-          let Qs;
+      const hx = function(xx) {
+          let Hx;
           try {
-            Qs = JSON.parse(ss)
-          } catch (ls) {
-            throw new as.b("shaderPack:loadManifestNotJson", {
-              error: ls.message
+            Hx = JSON.parse(xx)
+          } catch (Jx) {
+            throw new ix.e("shaderPack:loadManifestNotJson", {
+              error: Jx.message
             }, {
-              cause: ls
+              cause: Jx
             })
           }
-          if ("object" !== typeof Qs || null === Qs || Array.isArray(Qs)) throw new as.b("shaderPack:loadManifestNotObject");
+          if ("object" !== typeof Hx || null === Hx || Array.isArray(Hx)) throw new ix.e("shaderPack:loadManifestNotObject");
           const {
-            apiVersion: fs,
-            name: Ts,
-            author: ws,
-            description: Ds,
-            keepCircleShadows: Ks
-          } = Qs;
-          if (void 0 === fs) throw new as.b("shaderPack:loadNoApiVersion", {
-            version: String(Hs.d)
+            apiVersion: Ox,
+            name: rx,
+            author: Kx,
+            description: hx,
+            keepCircleShadows: cx
+          } = Hx;
+          if (void 0 === Ox) throw new ix.e("shaderPack:loadNoApiVersion", {
+            version: String(ox.e)
           });
-          if (!(0, Hs.h)(fs)) throw new as.b("shaderPack:loadWrongApiVersion", {
-            packVersion: JSON.stringify(fs),
-            version: String(Hs.d)
+          if (!(0, ox.j)(Ox)) throw new ix.e("shaderPack:loadWrongApiVersion", {
+            packVersion: JSON.stringify(Ox),
+            version: String(ox.e)
           });
-          if ("string" !== typeof Ts || "" === Ts.trim()) throw new as.b("shaderPack:loadNoName");
-          if (void 0 !== ws && null !== ws && "string" !== typeof ws) throw new as.b("shaderPack:loadAuthorNotString");
-          if (void 0 !== Ds && null !== Ds && "string" !== typeof Ds) throw new as.b("shaderPack:loadDescriptionNotString");
-          if (void 0 !== Ks && "boolean" !== typeof Ks) throw new as.b("shaderPack:loadKeepCircleShadowsNotBoolean");
+          if ("string" !== typeof rx || "" === rx.trim()) throw new ix.e("shaderPack:loadNoName");
+          if (void 0 !== Kx && null !== Kx && "string" !== typeof Kx) throw new ix.e("shaderPack:loadAuthorNotString");
+          if (void 0 !== hx && null !== hx && "string" !== typeof hx) throw new ix.e("shaderPack:loadDescriptionNotString");
+          if (void 0 !== cx && "boolean" !== typeof cx) throw new ix.e("shaderPack:loadKeepCircleShadowsNotBoolean");
           return {
-            apiVersion: fs,
-            name: Ts,
-            author: "string" === typeof ws ? ws : null,
-            description: "string" === typeof Ds && "" !== Ds.trim() ? Ds : null,
-            keepCircleShadows: !0 === Ks
+            apiVersion: Ox,
+            name: rx,
+            author: "string" === typeof Kx ? Kx : null,
+            description: "string" === typeof hx && "" !== hx.trim() ? hx : null,
+            keepCircleShadows: !0 === cx
           }
-        }(es(ws, Ts.path)),
-        Ks = Qs.filter((ss => ss.path.toLowerCase().endsWith(".wgsl"))).sort(((ss, Qs) => (0, Us.o)(ss.path, Qs.path)));
-      if (0 === Ks.length) throw new as.b("shaderPack:loadNoWgsl");
-      if (Ks.length > Us.e) throw new as.b("shaderPack:loadTooManyWgsl", {
-        count: String(Us.e)
+        }(fx(Kx, rx.path)),
+        cx = Hx.filter((xx => xx.path.toLowerCase().endsWith(".wgsl"))).sort(((xx, Hx) => (0, Dx.l)(xx.path, Hx.path)));
+      if (0 === cx.length) throw new ix.e("shaderPack:loadNoWgsl");
+      if (cx.length > Dx.e) throw new ix.e("shaderPack:loadTooManyWgsl", {
+        count: String(Dx.e)
       });
-      const ls = Ks.find(((ss, Qs) => Qs > 0 && ss.path === Ks[Qs - 1].path));
-      if (ls) throw new as.b("shaderPack:loadDuplicatePath", {
-        path: ls.path
+      const Jx = cx.find(((xx, Hx) => Hx > 0 && xx.path === cx[Hx - 1].path));
+      if (Jx) throw new ix.e("shaderPack:loadDuplicatePath", {
+        path: Jx.path
       });
-      const Fs = [];
-      let vs = Us.i;
-      for (const Hs of Ks) {
-        const ss = await Hs.read(vs);
-        if (null === ss) throw new as.b("shaderPack:loadSourceTooBig", {
-          kilobytes: String(Us.i / 1024)
+      const tx = [];
+      let Sx = Dx.g;
+      for (const ox of cx) {
+        const xx = await ox.read(Sx);
+        if (null === xx) throw new ix.e("shaderPack:loadSourceTooBig", {
+          kilobytes: String(Dx.g / 1024)
         });
-        vs -= ss.byteLength, Fs.push({
-          path: Hs.path,
-          source: es(ss, Hs.path)
+        Sx -= xx.byteLength, tx.push({
+          path: ox.path,
+          source: fx(xx, ox.path)
         })
       }
       return {
-        manifest: Ds,
-        files: Fs
+        manifest: hx,
+        files: tx
       }
     }
 
-    function es(ss, Qs) {
+    function fx(xx, Hx) {
       try {
         return new TextDecoder("utf-8", {
           fatal: !0
-        }).decode(ss)
-      } catch (fs) {
-        throw new as.b("shaderPack:loadNotUtf8", {
-          path: Qs
+        }).decode(xx)
+      } catch (Ox) {
+        throw new ix.e("shaderPack:loadNotUtf8", {
+          path: Hx
         }, {
-          cause: fs
+          cause: Ox
         })
       }
     }
-    var ns = fs(6162),
-      Ns = fs(6177),
-      cs = fs(1357);
+    var Tx = Ox(6236),
+      ax = Ox(6252),
+      Px = Ox(1484);
 
-    function Gs(ss) {
+    function zx(xx) {
       let {
-        busy: Qs,
-        disabled: fs,
-        onFiles: Ts
-      } = ss;
+        busy: Hx,
+        disabled: Ox,
+        onFiles: rx
+      } = xx;
       const {
-        t: ws
-      } = (0, vs.D)(), {
-        getRootProps: Us,
-        getInputProps: Hs,
-        isDragActive: as,
-        open: Bs
-      } = (0, Ks.b)({
-        onDrop: Ts,
+        t: Kx
+      } = (0, Sx.D)(), {
+        getRootProps: Dx,
+        getInputProps: ox,
+        isDragActive: ix,
+        open: Xx
+      } = (0, cx.b)({
+        onDrop: rx,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: fs
+        disabled: Ox
       });
-      return (0, cs.jsxs)("div", {
-        ...Us({
-          className: Ds()("ShaderPackDropZone", {
-            ActiveDrag: as,
-            Disabled: fs
+      return (0, Px.jsxs)("div", {
+        ...Dx({
+          className: hx()("ShaderPackDropZone", {
+            ActiveDrag: ix,
+            Disabled: Ox
           })
         }),
-        children: [(0, cs.jsx)("input", {
-          ...Hs({
+        children: [(0, Px.jsx)("input", {
+          ...ox({
             webkitdirectory: "true"
           })
-        }), Qs && (0, cs.jsx)(ls.c, {}), !Qs && (0, cs.jsxs)(cs.Fragment, {
-          children: [(0, cs.jsx)("div", {
+        }), Hx && (0, Px.jsx)(Jx.c, {}), !Hx && (0, Px.jsxs)(Px.Fragment, {
+          children: [(0, Px.jsx)("div", {
             className: "ShaderPackDropZoneIcon",
-            children: (0, cs.jsx)(Fs.e, {
+            children: (0, Px.jsx)(tx.e, {
               name: "up-from-bracket"
             })
-          }), (0, cs.jsx)("div", {
+          }), (0, Px.jsx)("div", {
             className: "ShaderPackDropZoneInstructions",
-            children: ws((0, Ns.e)() ? "shaderPack:dropHere" : "shaderPack:chooseZipInstructions")
-          }), (0, cs.jsx)(Ns.b, {
-            disabled: fs,
-            openFolderPicker: Bs,
-            onFiles: Ts
+            children: Kx((0, ax.g)() ? "shaderPack:dropHere" : "shaderPack:chooseZipInstructions")
+          }), (0, Px.jsx)(ax.c, {
+            disabled: Ox,
+            openFolderPicker: Xx,
+            onFiles: rx
           })]
         })]
       })
     }
 
-    function Cs(ss) {
+    function Wx(xx) {
       const {
-        t: Qs
-      } = (0, vs.D)(), [fs, ws] = (0, Ts.useState)(!1), [Ds, Ks] = (0, Ts.useState)(null), ls = (0, Ts.useRef)(!1);
+        t: Hx
+      } = (0, Sx.D)(), [Ox, Kx] = (0, rx.useState)(!1), [hx, cx] = (0, rx.useState)(null), Jx = (0, rx.useRef)(!1);
       return {
-        loading: fs,
-        error: Ds,
-        setError: Ks,
-        onFiles: async function(fs) {
-          if (!ls.current) {
-            ls.current = !0, ws(!0), Ks(null);
+        loading: Ox,
+        error: hx,
+        setError: cx,
+        onFiles: async function(Ox) {
+          if (!Jx.current) {
+            Jx.current = !0, Kx(!0), cx(null);
             try {
-              await ss(await Ms(fs))
-            } catch (Ts) {
-              Ts instanceof as.b ? Ks((0, ns.g)(Qs, Ts.translationKey, Ts.params)) : (console.error("Failed to load the shader pack", Ts), Ks(Qs("shaderPack:unexpectedError")))
+              await xx(await Nx(Ox))
+            } catch (rx) {
+              rx instanceof ix.e ? cx((0, Tx.g)(Hx, rx.translationKey, rx.params)) : (console.error("Failed to load the shader pack", rx), cx(Hx("shaderPack:unexpectedError")))
             } finally {
-              ls.current = !1, ws(!1)
+              Jx.current = !1, Kx(!1)
             }
           }
         }
       }
     }
   },
-  7818: (ss, Qs, fs) => {
-    fs.r(Qs), fs.d(Qs, {
-      forgetShaderPackActiveHint: () => ds,
-      isOtherApiVersion: () => ks,
-      isShaderPackActive: () => Ns,
-      isShaderPackChangePending: () => Cs,
-      markShaderPackChangePending: () => Gs,
-      pageShaderPackValidationVersion: () => hs,
-      reconcileStoredShaderPackHint: () => Ls,
-      removeShaderPack: () => ns,
-      replaceShaderPack: () => Ms,
-      saveShaderPack: () => As,
-      shaderPackNeedsCheck: () => Zs,
-      storedPackOutcome: () => cs,
-      storedShaderPackFiles: () => as,
-      toStoredShaderPack: () => Hs
+  7978: (xx, Hx, Ox) => {
+    Ox.r(Hx), Ox.d(Hx, {
+      forgetShaderPackActiveHint: () => bx,
+      isOtherApiVersion: () => Fx,
+      isShaderPackActive: () => Px,
+      isShaderPackChangePending: () => Yx,
+      markShaderPackChangePending: () => Wx,
+      pageShaderPackValidationVersion: () => ux,
+      reconcileStoredShaderPackHint: () => Gx,
+      removeShaderPack: () => ax,
+      replaceShaderPack: () => Ax,
+      saveShaderPack: () => Nx,
+      shaderPackNeedsCheck: () => dx,
+      storedPackOutcome: () => zx,
+      storedShaderPackFiles: () => Xx,
+      toStoredShaderPack: () => ix
     });
-    var Ts = fs(6175),
-      ws = fs(6171),
-      Ds = fs(34),
-      Ks = fs(4952),
-      ls = fs(7827),
-      Fs = fs(7797);
-    const vs = "shaderPackChangePending";
-    let Us = null;
+    var rx = Ox(6243),
+      Kx = Ox(6239),
+      hx = Ox(29),
+      cx = Ox(842),
+      Jx = Ox(7981),
+      tx = Ox(7953),
+      Sx = Ox(840);
+    const Dx = "shaderPackChangePending";
+    let ox = null;
 
-    function Hs(ss, Qs, fs) {
+    function ix(xx, Hx, Ox) {
       return {
-        manifest: ss.manifest,
-        files: (0, Ts.x)(ss.files),
-        validation: Qs,
-        ...fs && {
-          listing: fs
+        manifest: xx.manifest,
+        files: (0, rx.t)(xx.files),
+        validation: Hx,
+        ...Ox && {
+          listing: Ox
         }
       }
     }
 
-    function as(ss) {
-      return Object.keys(ss.files).map((Qs => ({
-        path: Qs,
-        source: ss.files[Qs]
+    function Xx(xx) {
+      return Object.keys(xx.files).map((Hx => ({
+        path: Hx,
+        source: xx.files[Hx]
       })))
     }
-    let Bs = Promise.resolve();
+    let Ix = Promise.resolve();
 
-    function Os(ss) {
-      const Qs = Bs.then(ss);
-      return Bs = Qs.catch((() => {})), Qs
-    }
-
-    function As(ss, Qs) {
-      return Os((() => ys(ss, Qs)))
+    function jx(xx) {
+      const Hx = Ix.then(xx);
+      return Ix = Hx.catch((() => {})), Hx
     }
 
-    function Ms(ss, Qs, fs) {
-      return Os((async () => JSON.stringify(await (0, ls.e)()) === JSON.stringify(ss) && (null === Qs ? (await es(), !0) : ys(Qs, fs))))
-    }
-    async function ys(ss, Qs) {
-      const fs = await Ds.g.setItem(ls.d, ss);
-      return fs && ts(ss, Qs), fs
-    }
-    async function es() {
-      await Ds.g.removeItem(ls.d), Ds.k.removeItem(Ks.d)
+    function Nx(xx, Hx) {
+      return jx((async () => {
+        const Ox = await fx(xx, Hx);
+        return Ox && (0, Sx.p)(), Ox
+      }))
     }
 
-    function ns() {
-      return Os(es)
+    function Ax(xx, Hx, Ox) {
+      return jx((async () => JSON.stringify(await (0, Jx.e)()) === JSON.stringify(xx) && (null === Hx ? (await Tx(), !0) : fx(Hx, Ox))))
+    }
+    async function fx(xx, Hx) {
+      const Ox = await hx.e.setItem(Jx.d, xx);
+      return Ox && Mx(xx, Hx), Ox
+    }
+    async function Tx() {
+      await hx.e.removeItem(Jx.d), hx.g.removeItem(cx.c)
     }
 
-    function Ns(ss, Qs) {
-      return "active" === cs(ss, Qs).kind
+    function ax() {
+      return jx(Tx)
     }
 
-    function cs(ss, Qs) {
-      var fs;
-      return null === ss ? {
+    function Px(xx, Hx) {
+      return "active" === zx(xx, Hx).kind
+    }
+
+    function zx(xx, Hx) {
+      var Ox;
+      return null === xx ? {
         kind: "none",
         reason: "nothingStored"
-      } : ks(ss) ? {
+      } : Fx(xx) ? {
         kind: "none",
         reason: "otherApiVersion"
-      } : !1 !== (null === (fs = ss.validation) || void 0 === fs ? void 0 : fs.ok) || ss.validation.fromRecheck ? null === Qs ? {
+      } : !1 !== (null === (Ox = xx.validation) || void 0 === Ox ? void 0 : Ox.ok) || xx.validation.fromRecheck ? null === Hx ? {
         kind: "none",
         reason: "noCompiler"
-      } : Zs(ss, Qs) ? {
+      } : dx(xx, Hx) ? {
         kind: "blocked",
         messageKey: "shaderPack:failedUnchecked"
-      } : ss.validation.ok ? {
+      } : xx.validation.ok ? {
         kind: "active"
       } : {
         kind: "blocked",
@@ -358,149 +362,149 @@ export const modules = {
       }
     }
 
-    function Gs() {
-      Ds.o.setItem(vs, performance.timeOrigin)
+    function Wx() {
+      hx.j.setItem(Dx, performance.timeOrigin)
     }
 
-    function Cs() {
-      return Ds.o.getItem(vs) === performance.timeOrigin
+    function Yx() {
+      return hx.j.getItem(Dx) === performance.timeOrigin
     }
 
-    function ks(ss) {
-      return !(0, ws.h)(ss.manifest.apiVersion)
+    function Fx(xx) {
+      return !(0, Kx.j)(xx.manifest.apiVersion)
     }
 
-    function hs(ss) {
-      return Us ??= ss.Km((0, Fs.shaderPackTextures)()), Us
+    function ux(xx) {
+      return ox ??= xx.tL((0, tx.shaderPackTextures)()), ox
     }
 
-    function Zs(ss, Qs) {
-      var fs;
-      return (null === (fs = ss.validation) || void 0 === fs ? void 0 : fs.headerVersion) !== hs(Qs)
+    function dx(xx, Hx) {
+      var Ox;
+      return (null === (Ox = xx.validation) || void 0 === Ox ? void 0 : Ox.headerVersion) !== ux(Hx)
     }
 
-    function Ls(ss) {
-      return Os((async () => {
-        ts(await (0, ls.e)(!0), ss)
+    function Gx(xx) {
+      return jx((async () => {
+        Mx(await (0, Jx.e)(!0), xx)
       }))
     }
 
-    function ds() {
-      return Os((async () => {
-        Ds.k.removeItem(Ks.d)
+    function bx() {
+      return jx((async () => {
+        hx.g.removeItem(cx.c)
       }))
     }
 
-    function ts(ss, Qs) {
-      Ns(ss, Qs) ? Ds.k.setItem(Ks.d, !0) : Ds.k.removeItem(Ks.d)
+    function Mx(xx, Hx) {
+      Px(xx, Hx) ? hx.g.setItem(cx.c, !0) : hx.g.removeItem(cx.c)
     }
   },
-  7797: (ss, Qs, fs) => {
-    fs.r(Qs), fs.d(Qs, {
-      loadShaderPackTextures: () => Ks,
-      shaderPackTextures: () => ls
+  7953: (xx, Hx, Ox) => {
+    Ox.r(Hx), Ox.d(Hx, {
+      loadShaderPackTextures: () => cx,
+      shaderPackTextures: () => Jx
     });
-    var Ts = fs(6175);
-    let ws = null,
-      Ds = null;
+    var rx = Ox(6243);
+    let Kx = null,
+      hx = null;
 
-    function Ks() {
-      return Ds ??= Promise.all([fs.e(86), fs.e(215)]).then((() => fs(42886))).then((ss => {
+    function cx() {
+      return hx ??= Promise.all([Ox.e(86), Ox.e(215)]).then((() => Ox(43250))).then((xx => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: Qs,
-          textureNameToIndex: fs,
-          textureAnimationData: Ds
-        } = ss;
-        return ws ??= (0, Ts.m)(fs, Ds, Qs), ws
-      })), Ds
+          FORMER_BLOCK_IMAGE_NAMES: Hx,
+          textureNameToIndex: Ox,
+          textureAnimationData: hx
+        } = xx;
+        return Kx ??= (0, rx.k)(Ox, hx, Hx), Kx
+      })), hx
     }
 
-    function ls() {
-      if (null === ws) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return ws
+    function Jx() {
+      if (null === Kx) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return Kx
     }
   },
-  7815: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => Fs,
-      e: () => ls
+  7971: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => tx,
+      d: () => Jx
     });
-    var Ts = fs(7818),
-      ws = fs(7797),
-      Ds = fs(115);
-    const Ks = 100;
-    async function ls(ss, Qs) {
-      var fs;
-      let Ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null !== (fs = navigator.gpu) && void 0 !== fs ? fs : null;
-      const Ks = ss.ffs(Qs, (0, ws.shaderPackTextures)());
-      if (Ks.errors.length > 0) return vs(ss, Ks.errors, Ks.offInStrict);
-      const ls = await async function(ss) {
-        if (!ss) return null;
+    var rx = Ox(7978),
+      Kx = Ox(7953),
+      hx = Ox(120);
+    const cx = 100;
+    async function Jx(xx, Hx) {
+      var Ox;
+      let rx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null !== (Ox = navigator.gpu) && void 0 !== Ox ? Ox : null;
+      const cx = xx.HOx(Hx, (0, Kx.shaderPackTextures)());
+      if (cx.errors.length > 0) return Sx(xx, cx.errors, cx.offInStrict);
+      const Jx = await async function(xx) {
+        if (!xx) return null;
         try {
-          const Qs = await (0, Ds.w)(ss);
-          return Qs ? await Qs.requestDevice() : null
-        } catch (Qs) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", Qs), null
+          const Hx = await (0, hx.v)(xx);
+          return Hx ? await Hx.requestDevice() : null
+        } catch (Hx) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", Hx), null
         }
-      }(Ts);
-      if (!ls) return null;
-      let Fs = !1;
-      ls.lost.then((() => {
-        Fs = !0
+      }(rx);
+      if (!Jx) return null;
+      let tx = !1;
+      Jx.lost.then((() => {
+        tx = !0
       }));
       try {
-        const Qs = await Promise.all(Ks.validationModules.map((Qs => async function(ss, Qs, fs) {
-          Qs.pushErrorScope("validation");
-          const Ts = Qs.createShaderModule({
-              code: fs.code
+        const Hx = await Promise.all(cx.validationModules.map((Hx => async function(xx, Hx, Ox) {
+          Hx.pushErrorScope("validation");
+          const rx = Hx.createShaderModule({
+              code: Ox.code
             }),
-            ws = Qs.popErrorScope(),
+            Kx = Hx.popErrorScope(),
             {
-              messages: Ds
-            } = await Ts.getCompilationInfo(),
-            Ks = Ds.filter((ss => "error" === ss.type)).map((Qs => ss.mapValidationMessage(fs, Qs))),
-            ls = await ws;
-          ls && 0 === Ks.length && Ks.push({
+              messages: hx
+            } = await rx.getCompilationInfo(),
+            cx = hx.filter((xx => "error" === xx.type)).map((Hx => xx.mapValidationMessage(Ox, Hx))),
+            Jx = await Kx;
+          Jx && 0 === cx.length && cx.push({
             file: null,
             line: 0,
-            message: ls.message,
-            variants: [fs.key]
+            message: Jx.message,
+            variants: [Ox.key]
           });
-          return Ks
-        }(ss, ls, Qs))));
-        return Fs ? null : vs(ss, ss.Sws(Qs.flat()), Ks.offInStrict)
-      } catch (Us) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", Us), null
+          return cx
+        }(xx, Jx, Hx))));
+        return tx ? null : Sx(xx, xx.ZKx(Hx.flat()), cx.offInStrict)
+      } catch (Dx) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", Dx), null
       } finally {
-        ls.destroy()
+        Jx.destroy()
       }
     }
-    async function Fs(ss, Qs) {
-      var fs;
-      if (!(0, Ts.shaderPackNeedsCheck)(ss, Qs) || (0, Ts.isOtherApiVersion)(ss)) return ss;
-      const ws = await ls(Qs, (0, Ts.storedShaderPackFiles)(ss));
-      if (!ws) return ss;
-      const Ds = !1 === (null === (fs = ss.validation) || void 0 === fs ? void 0 : fs.ok) && !ss.validation.fromRecheck,
-        Ks = {
-          ...ss,
-          validation: Ds ? ws : {
-            ...ws,
+    async function tx(xx, Hx) {
+      var Ox;
+      if (!(0, rx.shaderPackNeedsCheck)(xx, Hx) || (0, rx.isOtherApiVersion)(xx)) return xx;
+      const Kx = await Jx(Hx, (0, rx.storedShaderPackFiles)(xx));
+      if (!Kx) return xx;
+      const hx = !1 === (null === (Ox = xx.validation) || void 0 === Ox ? void 0 : Ox.ok) && !xx.validation.fromRecheck,
+        cx = {
+          ...xx,
+          validation: hx ? Kx : {
+            ...Kx,
             fromRecheck: !0
           }
         };
-      return await (0, Ts.replaceShaderPack)(ss, Ks, Qs) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), Ks
+      return await (0, rx.replaceShaderPack)(xx, cx, Hx) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), cx
     }
 
-    function vs(ss, Qs, fs) {
+    function Sx(xx, Hx, Ox) {
       return {
-        headerVersion: (0, Ts.pageShaderPackValidationVersion)(ss),
-        ok: 0 === Qs.length,
-        errors: Qs.slice(0, Ks),
-        moreErrors: Math.max(0, Qs.length - Ks),
-        offInStrict: fs
+        headerVersion: (0, rx.pageShaderPackValidationVersion)(xx),
+        ok: 0 === Hx.length,
+        errors: Hx.slice(0, cx),
+        moreErrors: Math.max(0, Hx.length - cx),
+        offInStrict: Ox
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

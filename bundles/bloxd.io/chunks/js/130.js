@@ -1,530 +1,530 @@
 export const id = 130;
 export const ids = [130];
 export const modules = {
-  6177: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => Us,
-      e: () => vs
+  6252: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      c: () => Dx,
+      g: () => Sx
     });
-    var Ts = fs(53),
-      ws = fs(1602),
-      Ds = fs(1260),
-      Ks = fs(101),
-      ls = fs(4567),
-      Fs = fs(1357);
+    var rx = Ox(64),
+      Kx = Ox(1778),
+      hx = Ox(1360),
+      cx = Ox(99),
+      Jx = Ox(4637),
+      tx = Ox(1484);
 
-    function vs() {
-      return !(0, Ks.isMobile)()
+    function Sx() {
+      return !(0, cx.isMobile)()
     }
 
-    function Us(ss) {
+    function Dx(xx) {
       let {
-        disabled: Qs,
-        openFolderPicker: fs,
-        onFiles: Ks
-      } = ss;
+        disabled: Hx,
+        openFolderPicker: Ox,
+        onFiles: cx
+      } = xx;
       const {
-        t: Us
-      } = (0, Ds.D)(), Hs = (0, Ts.useRef)(null);
-      return (0, Fs.jsxs)("div", {
+        t: Dx
+      } = (0, hx.D)(), ox = (0, rx.useRef)(null);
+      return (0, tx.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, Fs.jsx)("input", {
-          ref: Hs,
+        children: [(0, tx.jsx)("input", {
+          ref: ox,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(ss) {
-            const Qs = Array.from(ss.target.files);
-            ss.target.value = "", Ks(Qs)
+          onChange: function(xx) {
+            const Hx = Array.from(xx.target.files);
+            xx.target.value = "", cx(Hx)
           }
-        }), vs() && (0, Fs.jsx)(ws.h, {
-          disabled: Qs,
-          onClick: fs,
-          children: Us("general:chooseFolder")
-        }), (0, Fs.jsx)(ws.h, {
-          disabled: Qs,
+        }), Sx() && (0, tx.jsx)(Kx.g, {
+          disabled: Hx,
+          onClick: Ox,
+          children: Dx("general:chooseFolder")
+        }), (0, tx.jsx)(Kx.g, {
+          disabled: Hx,
           onClick: () => {
-            (0, ls.f)(Hs.current)
+            (0, Jx.h)(ox.current)
           },
-          children: Us("general:chooseZip")
+          children: Dx("general:chooseZip")
         })]
       })
     }
   },
-  6162: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => ls,
-      d: () => Ks,
-      g: () => Ds
+  6236: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => Jx,
+      c: () => cx,
+      g: () => hx
     });
-    var Ts = fs(6171);
-    const ws = [ss => ss.strict ? "strict" : "nonStrict", ss => ss.program];
+    var rx = Ox(6239);
+    const Kx = [xx => xx.strict ? "strict" : "nonStrict", xx => xx.program];
 
-    function Ds(ss, Qs) {
-      let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const Ts = {};
-      for (const ws in fs) Ts[ws] = `\0${ws}\0`;
-      return ss(Qs, Ts).replace(/\0(\w+)\0/g, ((ss, Qs) => fs[Qs]))
+    function hx(xx, Hx) {
+      let Ox = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const rx = {};
+      for (const Kx in Ox) rx[Kx] = `\0${Kx}\0`;
+      return xx(Hx, rx).replace(/\0(\w+)\0/g, ((xx, Hx) => Ox[Hx]))
     }
 
-    function Ks(ss) {
-      return null === ss.file ? null : ss.line > 0 ? `${ss.file}:${ss.line}` : ss.file
+    function cx(xx) {
+      return null === xx.file ? null : xx.line > 0 ? `${xx.file}:${xx.line}` : xx.file
     }
 
-    function ls(ss) {
-      const Qs = new Map(ss.map((ss => [Fs(ss).join("."), ss])));
-      if (0 === Qs.size) return [];
-      const fs = Us([...Qs.values()]);
-      return 0 === fs[0].length ? [] : fs
+    function Jx(xx) {
+      const Hx = new Map(xx.map((xx => [tx(xx).join("."), xx])));
+      if (0 === Hx.size) return [];
+      const Ox = Dx([...Hx.values()]);
+      return 0 === Ox[0].length ? [] : Ox
     }
 
-    function Fs(ss) {
-      return ws.map((Qs => Qs(ss)))
+    function tx(xx) {
+      return Kx.map((Hx => Hx(xx)))
     }
-    const vs = ws.map((ss => new Set(Ts.e.map(ss)).size));
+    const Sx = Kx.map((xx => new Set(rx.i.map(xx)).size));
 
-    function Us(ss) {
-      const Qs = ws.map((Qs => new Set(ss.map(Qs)))),
-        fs = Qs.reduce(((ss, Qs) => ss * Qs.size), 1),
-        Ts = Qs.every(((ss, Qs) => 1 === ss.size || ss.size === vs[Qs]));
-      if (fs === ss.length && Ts) return [ws.filter(((ss, fs) => 1 === Qs[fs].size)).map((Qs => Qs(ss[0])))];
-      let Ds = null;
-      for (let Ks = 0; Ks < ws.length; Ks++) {
-        if (1 === Qs[Ks].size) continue;
-        const fs = Hs(ss, ws[Ks]).flatMap(Us);
-        (null === Ds || fs.length < Ds.length) && (Ds = fs)
+    function Dx(xx) {
+      const Hx = Kx.map((Hx => new Set(xx.map(Hx)))),
+        Ox = Hx.reduce(((xx, Hx) => xx * Hx.size), 1),
+        rx = Hx.every(((xx, Hx) => 1 === xx.size || xx.size === Sx[Hx]));
+      if (Ox === xx.length && rx) return [Kx.filter(((xx, Ox) => 1 === Hx[Ox].size)).map((Hx => Hx(xx[0])))];
+      let hx = null;
+      for (let cx = 0; cx < Kx.length; cx++) {
+        if (1 === Hx[cx].size) continue;
+        const Ox = ox(xx, Kx[cx]).flatMap(Dx);
+        (null === hx || Ox.length < hx.length) && (hx = Ox)
       }
-      return Ds
+      return hx
     }
 
-    function Hs(ss, Qs) {
-      const fs = new Map;
-      for (const ws of ss) {
-        var Ts;
-        const ss = Qs(ws);
-        fs.set(ss, [...null !== (Ts = fs.get(ss)) && void 0 !== Ts ? Ts : [], ws])
+    function ox(xx, Hx) {
+      const Ox = new Map;
+      for (const Kx of xx) {
+        var rx;
+        const xx = Hx(Kx);
+        Ox.set(xx, [...null !== (rx = Ox.get(xx)) && void 0 !== rx ? rx : [], Kx])
       }
-      return [...fs.values()]
+      return [...Ox.values()]
     }
   },
-  7758: (ss, Qs, fs) => {
-    fs.r(Qs), fs.d(Qs, {
-      ShaderPackPublishForm: () => ns
+  7915: (xx, Hx, Ox) => {
+    Ox.r(Hx), Ox.d(Hx, {
+      ShaderPackPublishForm: () => Tx
     });
-    var Ts = fs(53),
-      ws = fs(7725),
-      Ds = fs(194),
-      Ks = fs(6175),
-      ls = fs(1500),
-      Fs = fs(1602),
-      vs = fs(1839),
-      Us = fs(1183),
-      Hs = fs(7764),
-      as = fs(7772),
-      Bs = fs(1653),
-      Os = fs(1260),
-      As = fs(7778),
-      Ms = fs(7815),
-      ys = fs(7722),
-      es = fs(1357);
+    var rx = Ox(64),
+      Kx = Ox(7884),
+      hx = Ox(218),
+      cx = Ox(6243),
+      Jx = Ox(1641),
+      tx = Ox(1778),
+      Sx = Ox(2027),
+      Dx = Ox(1289),
+      ox = Ox(7917),
+      ix = Ox(7925),
+      Xx = Ox(1824),
+      Ix = Ox(1360),
+      jx = Ox(7933),
+      Nx = Ox(7971),
+      Ax = Ox(7880),
+      fx = Ox(1484);
 
-    function ns(ss) {
-      var Qs, fs, Hs;
+    function Tx(xx) {
+      var Hx, Ox, ox;
       let {
-        existing: ns,
-        onPublished: cs
-      } = ss;
+        existing: Tx,
+        onPublished: Px
+      } = xx;
       const {
-        t: Cs
-      } = (0, Os.D)(), {
-        userContext: ks,
-        isUserContextUpdating: hs
-      } = (0, Us.e)(), [Zs, Ls] = (0, Ts.useState)(null), [ds, ts] = (0, Ts.useState)(0), [rs, us] = (0, Ts.useState)(null !== (Qs = null === ns || void 0 === ns ? void 0 : ns.name) && void 0 !== Qs ? Qs : ""), Is = (0, Ts.useRef)(rs), ps = (0, Ts.useRef)(""), xs = ss => {
-        Is.current = ss, us(ss)
-      }, [qs, ms] = (0, Ts.useState)(null !== (fs = null === ns || void 0 === ns ? void 0 : ns.description) && void 0 !== fs ? fs : ""), is = (0, Ts.useRef)(qs), Vs = (0, Ts.useRef)(""), Es = ss => {
-        is.current = ss, ms(ss)
-      }, [zs, Ys] = (0, Ts.useState)(!1), {
-        loading: gs,
-        error: bs,
-        setError: Ws,
-        onFiles: Xs
-      } = (0, as.i)((async ss => {
-        const Qs = await (0, As.loadPageShaderPackCompiler)();
-        if (!Qs) return void Ws(Cs("shaderPack:compilerUnavailable"));
-        const fs = await (0, Ms.e)(Qs, ss.files);
-        if (Ls({
-            pack: ss,
-            validation: fs,
-            sourceBytes: (0, Ks.y)(ss.files)
-          }), !ns) {
-          var Ts;
-          if ("" !== Is.current.trim() && Is.current !== ps.current || (ps.current = (0, ws.R)(ss.manifest.name.trim(), ws.w), xs(ps.current)), "" === is.current.trim() || is.current === Vs.current) Vs.current = (0, ws.R)((null !== (Ts = ss.manifest.description) && void 0 !== Ts ? Ts : "").trim(), ws.p), Es(Vs.current);
-          ts((ss => ss + 1))
+        t: Wx
+      } = (0, Ix.D)(), {
+        userContext: Yx,
+        isUserContextUpdating: Fx
+      } = (0, Dx.b)(), [ux, dx] = (0, rx.useState)(null), [Gx, bx] = (0, rx.useState)(0), [Mx, Qx] = (0, rx.useState)(null !== (Hx = null === Tx || void 0 === Tx ? void 0 : Tx.name) && void 0 !== Hx ? Hx : ""), mx = (0, rx.useRef)(Mx), sx = (0, rx.useRef)(""), nx = xx => {
+        mx.current = xx, Qx(xx)
+      }, [lx, ex] = (0, rx.useState)(null !== (Ox = null === Tx || void 0 === Tx ? void 0 : Tx.description) && void 0 !== Ox ? Ox : ""), px = (0, rx.useRef)(lx), Ex = (0, rx.useRef)(""), Rx = xx => {
+        px.current = xx, ex(xx)
+      }, [Ux, qx] = (0, rx.useState)(!1), {
+        loading: Lx,
+        error: Vx,
+        setError: wx,
+        onFiles: Bx
+      } = (0, ix.f)((async xx => {
+        const Hx = await (0, jx.loadPageShaderPackCompiler)();
+        if (!Hx) return void wx(Wx("shaderPack:compilerUnavailable"));
+        const Ox = await (0, Nx.d)(Hx, xx.files);
+        if (dx({
+            pack: xx,
+            validation: Ox,
+            sourceBytes: (0, cx.u)(xx.files)
+          }), !Tx) {
+          var rx;
+          if ("" !== mx.current.trim() && mx.current !== sx.current || (sx.current = (0, Kx.Q)(xx.manifest.name.trim(), Kx.z), nx(sx.current)), "" === px.current.trim() || px.current === Ex.current) Ex.current = (0, Kx.Q)((null !== (rx = xx.manifest.description) && void 0 !== rx ? rx : "").trim(), Kx.p), Rx(Ex.current);
+          bx((xx => xx + 1))
         }
-      })), Rs = !hs && !ks.isLoggedIn() && !Ds.d.offlineMode, Ps = rs.trim(), os = Ps.length < ws.A, Ss = null !== Zs && !1 !== (null === (Hs = Zs.validation) || void 0 === Hs ? void 0 : Hs.ok) && !gs && !os && !Rs && !hs;
-      return (0, es.jsxs)("div", {
+      })), Zx = !Fx && !Yx.isLoggedIn() && !hx.e.offlineMode, gx = Mx.trim(), Cx = gx.length < Kx.A, kx = null !== ux && !1 !== (null === (ox = ux.validation) || void 0 === ox ? void 0 : ox.ok) && !Lx && !Cx && !Zx && !Fx;
+      return (0, fx.jsxs)("div", {
         className: "ShaderPackPublishForm",
-        children: [(0, es.jsx)("p", {
+        children: [(0, fx.jsx)("p", {
           className: "ShaderPackPublishIntro",
-          children: ns ? Cs("shaderPackListing:uploadIntro", {
-            minutes: String(ws.G / 6e4)
-          }) : Cs("shaderPackListing:publishIntro")
-        }), (0, es.jsx)(Gs, {}), Rs && (0, es.jsx)("div", {
+          children: Tx ? Wx("shaderPackListing:uploadIntro", {
+            minutes: String(Kx.E / 6e4)
+          }) : Wx("shaderPackListing:publishIntro")
+        }), (0, fx.jsx)(zx, {}), Zx && (0, fx.jsx)("div", {
           className: "ShaderPackPublishNote Warning",
-          children: Cs("shaderPackListing:publishNeedsLogin")
-        }), (0, es.jsx)(as.e, {
-          busy: gs,
-          disabled: gs || zs,
-          onFiles: ss => {
-            Ls(null), Xs(ss)
+          children: Wx("shaderPackListing:publishNeedsLogin")
+        }), (0, fx.jsx)(ix.b, {
+          busy: Lx,
+          disabled: Lx || Ux,
+          onFiles: xx => {
+            dx(null), Bx(xx)
           }
-        }), Zs && (0, es.jsxs)("div", {
+        }), ux && (0, fx.jsxs)("div", {
           className: "ShaderPackPublishSummary",
-          children: [(0, es.jsx)("div", {
+          children: [(0, fx.jsx)("div", {
             className: "ShaderPackPublishPackName",
-            children: Zs.pack.manifest.name
-          }), (0, es.jsxs)("div", {
+            children: ux.pack.manifest.name
+          }), (0, fx.jsxs)("div", {
             className: "ShaderPackPublishPackSize",
-            children: [Cs("shaderPackListing:sizeValue", {
-              kilobytes: String((0, ys.W)(Zs.sourceBytes))
-            }), " \xb7", " ", Cs("shaderPackListing:filesValue", {
-              files: String(Zs.pack.files.length)
+            children: [Wx("shaderPackListing:sizeValue", {
+              kilobytes: String((0, Ax.T)(ux.sourceBytes))
+            }), " \xb7", " ", Wx("shaderPackListing:filesValue", {
+              files: String(ux.pack.files.length)
             })]
-          }), (0, es.jsx)(Ns, {
-            picked: Zs
+          }), (0, fx.jsx)(ax, {
+            picked: ux
           })]
-        }), !ns && (0, es.jsxs)(es.Fragment, {
-          children: [(0, es.jsxs)("label", {
+        }), !Tx && (0, fx.jsxs)(fx.Fragment, {
+          children: [(0, fx.jsxs)("label", {
             className: "ShaderPackPublishField",
-            children: [(0, es.jsx)("span", {
-              children: Cs("general:name")
-            }), (0, es.jsx)(vs.e, {
+            children: [(0, fx.jsx)("span", {
+              children: Wx("general:name")
+            }), (0, fx.jsx)(Sx.b, {
               className: "ShaderPackPublishInput",
-              defaultValue: rs,
-              maxLength: ws.w,
-              onValueChange: xs
-            }, ds), Zs && os && (0, es.jsx)("span", {
+              defaultValue: Mx,
+              maxLength: Kx.z,
+              onValueChange: nx
+            }, Gx), ux && Cx && (0, fx.jsx)("span", {
               className: "ShaderPackPublishHint",
-              children: Cs("shaderPackListing:nameTooShort", {
-                min: String(ws.A)
+              children: Wx("shaderPackListing:nameTooShort", {
+                min: String(Kx.A)
               })
             })]
-          }), (0, es.jsxs)("label", {
+          }), (0, fx.jsxs)("label", {
             className: "ShaderPackPublishField",
-            children: [(0, es.jsx)("span", {
-              children: Cs("general:description")
-            }), (0, es.jsx)(vs.e, {
+            children: [(0, fx.jsx)("span", {
+              children: Wx("general:description")
+            }), (0, fx.jsx)(Sx.b, {
               className: "ShaderPackPublishInput ShaderPackPublishDescription",
-              defaultValue: qs,
-              maxLength: ws.p,
-              onValueChange: Es,
+              defaultValue: lx,
+              maxLength: Kx.p,
+              onValueChange: Rx,
               useTextarea: !0
-            }, ds)]
+            }, Gx)]
           })]
-        }), bs && (0, es.jsx)("div", {
+        }), Vx && (0, fx.jsx)("div", {
           className: "ShaderPackPublishNote Error",
-          children: bs
-        }), (0, es.jsxs)(Fs.o, {
+          children: Vx
+        }), (0, fx.jsxs)(tx.l, {
           className: "ShaderPackPublishButton",
-          disabled: !Ss,
-          loading: zs,
+          disabled: !kx,
+          loading: Ux,
           onClick: () => {
             !async function() {
-              var ss;
-              if (!Zs) return;
+              var xx;
+              if (!ux) return;
               const {
-                name: Qs,
-                description: fs
-              } = null !== ns && void 0 !== ns ? ns : {
-                name: Ps,
-                description: qs.trim()
-              }, Ts = {
-                packId: null !== (ss = null === ns || void 0 === ns ? void 0 : ns.packId) && void 0 !== ss ? ss : null,
-                name: Qs,
-                description: fs,
-                apiVersion: Zs.pack.manifest.apiVersion,
-                files: (0, Ks.x)(Zs.pack.files),
-                keepCircleShadows: !0 === Zs.pack.manifest.keepCircleShadows
+                name: Hx,
+                description: Ox
+              } = null !== Tx && void 0 !== Tx ? Tx : {
+                name: gx,
+                description: lx.trim()
+              }, rx = {
+                packId: null !== (xx = null === Tx || void 0 === Tx ? void 0 : Tx.packId) && void 0 !== xx ? xx : null,
+                name: Hx,
+                description: Ox,
+                apiVersion: ux.pack.manifest.apiVersion,
+                files: (0, cx.t)(ux.pack.files),
+                keepCircleShadows: !0 === ux.pack.manifest.keepCircleShadows
               };
-              if ((new TextEncoder).encode(JSON.stringify(Ts)).byteLength > 1024 * ws.P) Ws(Cs("shaderPackListing:publishTooBig", {
-                kilobytes: String(ws.P)
+              if ((new TextEncoder).encode(JSON.stringify(rx)).byteLength > 1024 * Kx.O) wx(Wx("shaderPackListing:publishTooBig", {
+                kilobytes: String(Kx.O)
               }));
               else {
-                Ys(!0), Ws(null);
+                qx(!0), wx(null);
                 try {
-                  cs(await Bs.c.publishShaderPack(ks, Ts))
-                } catch (Ds) {
-                  console.error("Failed to publish the shader pack", Ds), Ws((0, ys.z)(Ds, Cs, "shaderPackListing:publishFailed"))
+                  Px(await Xx.b.publishShaderPack(Yx, rx))
+                } catch (hx) {
+                  console.error("Failed to publish the shader pack", hx), wx((0, Ax.y)(hx, Wx, "shaderPackListing:publishFailed"))
                 } finally {
-                  Ys(!1)
+                  qx(!1)
                 }
               }
             }()
           },
-          children: [(0, es.jsx)(ls.e, {
+          children: [(0, fx.jsx)(Jx.e, {
             name: "upload"
-          }), " ", Cs(ns ? "shaderPackListing:uploadButton" : "shaderPackListing:publishButton")]
+          }), " ", Wx(Tx ? "shaderPackListing:uploadButton" : "shaderPackListing:publishButton")]
         })]
       })
     }
 
-    function Ns(ss) {
+    function ax(xx) {
       let {
-        picked: Qs
-      } = ss;
+        picked: Hx
+      } = xx;
       const {
-        t: fs
-      } = (0, Os.D)(), {
-        validation: Ts
-      } = Qs;
-      return null === Ts ? (0, es.jsx)("div", {
+        t: Ox
+      } = (0, Ix.D)(), {
+        validation: rx
+      } = Hx;
+      return null === rx ? (0, fx.jsx)("div", {
         className: "ShaderPackPublishNote",
-        children: fs("shaderPackListing:publishUnchecked")
-      }) : Ts.ok ? (0, es.jsxs)(es.Fragment, {
-        children: [(0, es.jsxs)("div", {
+        children: Ox("shaderPackListing:publishUnchecked")
+      }) : rx.ok ? (0, fx.jsxs)(fx.Fragment, {
+        children: [(0, fx.jsxs)("div", {
           className: "ShaderPackPublishNote Ready",
-          children: [(0, es.jsx)(ls.e, {
+          children: [(0, fx.jsx)(Jx.e, {
             name: "circle-check"
-          }), " ", fs("shaderPackListing:publishReady")]
-        }), Ts.offInStrict.length > 0 && (0, es.jsxs)(es.Fragment, {
-          children: [(0, es.jsxs)("div", {
+          }), " ", Ox("shaderPackListing:publishReady")]
+        }), rx.offInStrict.length > 0 && (0, fx.jsxs)(fx.Fragment, {
+          children: [(0, fx.jsxs)("div", {
             className: "ShaderPackPublishNote Warning",
-            children: [(0, es.jsx)(ls.e, {
+            children: [(0, fx.jsx)(Jx.e, {
               name: "triangle-exclamation"
-            }), " ", fs("shaderPack:offInStrict")]
-          }), (0, es.jsx)(Hs.b, {
-            diagnostics: Ts.offInStrict,
-            t: fs
+            }), " ", Ox("shaderPack:offInStrict")]
+          }), (0, fx.jsx)(ox.c, {
+            diagnostics: rx.offInStrict,
+            t: Ox
           })]
         })]
-      }) : (0, es.jsxs)(es.Fragment, {
-        children: [(0, es.jsxs)("div", {
+      }) : (0, fx.jsxs)(fx.Fragment, {
+        children: [(0, fx.jsxs)("div", {
           className: "ShaderPackPublishNote Error",
-          children: [(0, es.jsx)(ls.e, {
+          children: [(0, fx.jsx)(Jx.e, {
             name: "triangle-exclamation"
-          }), " ", fs("shaderPackListing:publishHasErrors")]
-        }), (0, es.jsx)(Hs.b, {
-          diagnostics: Ts.errors,
-          more: Ts.moreErrors,
-          t: fs
+          }), " ", Ox("shaderPackListing:publishHasErrors")]
+        }), (0, fx.jsx)(ox.c, {
+          diagnostics: rx.errors,
+          more: rx.moreErrors,
+          t: Ox
         })]
       })
     }
-    const cs = "\0";
+    const Px = "\0";
 
-    function Gs() {
+    function zx() {
       const {
-        t: ss
-      } = (0, Os.D)(), [Qs, fs] = ss("shaderPackListing:bloxdhubHelp", {
-        site: cs
-      }).split(cs);
-      return (0, es.jsxs)("p", {
+        t: xx
+      } = (0, Ix.D)(), [Hx, Ox] = xx("shaderPackListing:bloxdhubHelp", {
+        site: Px
+      }).split(Px);
+      return (0, fx.jsxs)("p", {
         className: "ShaderPackPublishIntro",
-        children: [Qs, (0, es.jsx)("a", {
+        children: [Hx, (0, fx.jsx)("a", {
           className: "ShaderPackPublishLink",
-          href: ws.i,
+          href: Kx.i,
           target: "_blank",
           rel: "noopener noreferrer",
-          children: ws.b
-        }), fs]
+          children: Kx.e
+        }), Ox]
       })
     }
   },
-  6171: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      d: () => Ts.l,
-      e: () => ws,
-      h: () => Ts.r
+  6239: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => rx.j,
+      i: () => Kx,
+      j: () => rx.m
     });
-    var Ts = fs(6175);
-    const ws = [!1, !0].flatMap((ss => ["terrain", "liquid", "model"].map((Qs => ({
-      strict: ss,
-      program: Qs
+    var rx = Ox(6243);
+    const Kx = [!1, !0].flatMap((xx => ["terrain", "liquid", "model"].map((Hx => ({
+      strict: xx,
+      program: Hx
     })))))
   },
-  6175: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => ls,
-      i: () => Ks,
-      l: () => Ts,
-      m: () => As,
-      o: () => Hs,
-      r: () => ws,
-      u: () => Ds,
-      v: () => vs,
-      x: () => Us,
-      y: () => as
+  6243: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => Jx,
+      g: () => cx,
+      j: () => rx,
+      k: () => jx,
+      l: () => ox,
+      m: () => Kx,
+      q: () => hx,
+      s: () => Sx,
+      t: () => Dx,
+      u: () => ix
     });
-    const Ts = 5;
+    const rx = 5;
 
-    function ws(ss) {
-      return ss === Ts
+    function Kx(xx) {
+      return xx === rx
     }
 
-    function Ds(ss) {
-      return [...ss.features]
+    function hx(xx) {
+      return [...xx.features]
     }
-    const Ks = 262144,
-      ls = 256,
-      Fs = 256;
+    const cx = 262144,
+      Jx = 256,
+      tx = 256;
 
-    function vs(ss) {
-      if ("object" !== typeof ss || null === ss || Array.isArray(ss)) return "The pack has no files.";
-      const Qs = [];
-      for (const [fs, Ts] of Object.entries(ss)) {
-        if ("string" !== typeof Ts) return `${fs} isn't text.`;
-        Qs.push({
-          path: fs,
-          source: Ts
+    function Sx(xx) {
+      if ("object" !== typeof xx || null === xx || Array.isArray(xx)) return "The pack has no files.";
+      const Hx = [];
+      for (const [Ox, rx] of Object.entries(xx)) {
+        if ("string" !== typeof rx) return `${Ox} isn't text.`;
+        Hx.push({
+          path: Ox,
+          source: rx
         })
       }
-      return Qs.sort(((ss, Qs) => Hs(ss.path, Qs.path))),
-        function(ss) {
-          if (0 === ss.length) return "The pack has no .wgsl files.";
-          if (ss.length > ls) return `The pack has more than ${ls} .wgsl files.`;
-          const Qs = new Set;
+      return Hx.sort(((xx, Hx) => ox(xx.path, Hx.path))),
+        function(xx) {
+          if (0 === xx.length) return "The pack has no .wgsl files.";
+          if (xx.length > Jx) return `The pack has more than ${Jx} .wgsl files.`;
+          const Hx = new Set;
           for (const {
-              path: fs
+              path: Ox
             }
-            of ss) {
-            const ss = Bs(fs);
-            if (null !== ss) return ss;
-            if (Qs.has(fs)) return `The pack has two files at ${fs}.`;
-            Qs.add(fs)
+            of xx) {
+            const xx = Xx(Ox);
+            if (null !== xx) return xx;
+            if (Hx.has(Ox)) return `The pack has two files at ${Ox}.`;
+            Hx.add(Ox)
           }
-          return as(ss) > Ks ? `The pack's .wgsl files are over ${Ks/1024} KB in total.` : null
-        }(Qs) ?? Qs
+          return ix(xx) > cx ? `The pack's .wgsl files are over ${cx/1024} KB in total.` : null
+        }(Hx) ?? Hx
     }
 
-    function Us(ss) {
-      const Qs = {};
-      for (const fs of ss) Qs[fs.path] = fs.source;
-      return Qs
+    function Dx(xx) {
+      const Hx = {};
+      for (const Ox of xx) Hx[Ox.path] = Ox.source;
+      return Hx
     }
 
-    function Hs(ss, Qs) {
-      return ss < Qs ? -1 : ss > Qs ? 1 : 0
+    function ox(xx, Hx) {
+      return xx < Hx ? -1 : xx > Hx ? 1 : 0
     }
 
-    function as(ss) {
-      const Qs = new TextEncoder;
-      let fs = 0;
+    function ix(xx) {
+      const Hx = new TextEncoder;
+      let Ox = 0;
       for (const {
-          source: Ts
+          source: rx
         }
-        of ss) fs += Qs.encode(Ts).byteLength;
-      return fs
+        of xx) Ox += Hx.encode(rx).byteLength;
+      return Ox
     }
 
-    function Bs(ss) {
-      if (!ss.toLowerCase().endsWith(".wgsl")) return `${ss} isn't a .wgsl file.`;
-      if (ss.length > Fs) return `A file path is over ${Fs} characters.`;
-      if (ss.includes("\\") || /[\u0000-\u001f]/.test(ss)) return `${ss} isn't a valid file path.`;
-      return ss.split("/").some((ss => "" === ss || "." === ss || ".." === ss)) ? `${ss} isn't a valid file path.` : null
+    function Xx(xx) {
+      if (!xx.toLowerCase().endsWith(".wgsl")) return `${xx} isn't a .wgsl file.`;
+      if (xx.length > tx) return `A file path is over ${tx} characters.`;
+      if (xx.includes("\\") || /[\u0000-\u001f]/.test(xx)) return `${xx} isn't a valid file path.`;
+      return xx.split("/").some((xx => "" === xx || "." === xx || ".." === xx)) ? `${xx} isn't a valid file path.` : null
     }
-    const Os = /^(.*)\[rot\[([1-4])$/;
+    const Ix = /^(.*)\[rot\[([1-4])$/;
 
-    function As(ss, Qs) {
-      let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const Ts = new Map;
-      Qs.forEach(((ss, Qs) => {
+    function jx(xx, Hx) {
+      let Ox = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const rx = new Map;
+      Hx.forEach(((xx, Hx) => {
         let {
-          numAnimStates: fs,
-          animStartIdx: ws
-        } = ss;
-        for (let Ds = 1; Ds < fs; Ds++) Ts.set(ws + Ds - 1, Qs)
+          numAnimStates: Ox,
+          animStartIdx: Kx
+        } = xx;
+        for (let hx = 1; hx < Ox; hx++) rx.set(Kx + hx - 1, Hx)
       }));
-      const ws = Object.entries(ss),
-        Ds = new Map;
-      for (const [As, Ms] of ws) {
-        const ss = Os.exec(As);
-        "1" === ss?.[2] && Ds.set(ss[1], Ms + 1)
+      const Kx = Object.entries(xx),
+        hx = new Map;
+      for (const [jx, Nx] of Kx) {
+        const xx = Ix.exec(jx);
+        "1" === xx?.[2] && hx.set(xx[1], Nx + 1)
       }
-      const Ks = ss => {
-          const Qs = Os.exec(ss);
-          return Qs && Ds.has(Qs[1]) ? {
-            root: Qs[1],
-            rotation: Number(Qs[2]) - 1
+      const cx = xx => {
+          const Hx = Ix.exec(xx);
+          return Hx && hx.has(Hx[1]) ? {
+            root: Hx[1],
+            rotation: Number(Hx[2]) - 1
           } : null
         },
-        ls = new Set(ws.map((ss => {
-          let [Qs] = ss;
-          return Ks(Qs)?.root ?? Qs
+        Jx = new Set(Kx.map((xx => {
+          let [Hx] = xx;
+          return cx(Hx)?.root ?? Hx
         }))),
-        Fs = (ss, fs) => {
-          const Ts = ss.replace(/_?0$/, "");
-          return (Qs[fs]?.numAnimStates ?? 0) > 1 && !ls.has(Ts) ? Ts : ss
+        tx = (xx, Ox) => {
+          const rx = xx.replace(/_?0$/, "");
+          return (Hx[Ox]?.numAnimStates ?? 0) > 1 && !Jx.has(rx) ? rx : xx
         },
-        vs = new Map;
-      for (const [Os, As] of ws) vs.set(As, Fs(Ks(Os)?.root ?? Os, As));
-      const Us = ws.reduce(((ss, Qs) => {
-          let [, fs] = Qs;
-          return Math.max(ss, fs + 1)
+        Sx = new Map;
+      for (const [Ix, jx] of Kx) Sx.set(jx, tx(cx(Ix)?.root ?? Ix, jx));
+      const Dx = Kx.reduce(((xx, Hx) => {
+          let [, Ox] = Hx;
+          return Math.max(xx, Ox + 1)
         }), 0),
-        Hs = Array.from({
-          length: Us
-        }, ((ss, Qs) => ({
-          id: Qs + 1,
+        ox = Array.from({
+          length: Dx
+        }, ((xx, Hx) => ({
+          id: Hx + 1,
           rotation: 0
         }))),
-        as = new Map,
-        Bs = new Map;
-      for (const [Os, As] of ws) {
-        const ss = Ks(Os),
-          Qs = Ts.get(As);
-        if (void 0 !== Qs) {
-          const fs = vs.get(Qs);
-          Bs.set(Os, {
-            name: Os,
-            texture: fs,
+        ix = new Map,
+        Xx = new Map;
+      for (const [Ix, jx] of Kx) {
+        const xx = cx(Ix),
+          Hx = rx.get(jx);
+        if (void 0 !== Hx) {
+          const Ox = Sx.get(Hx);
+          Xx.set(Ix, {
+            name: Ix,
+            texture: Ox,
             kind: "frame"
-          }), ss && !Bs.has(ss.root) && Bs.set(ss.root, {
-            name: ss.root,
-            texture: fs,
+          }), xx && !Xx.has(xx.root) && Xx.set(xx.root, {
+            name: xx.root,
+            texture: Ox,
             kind: "frame"
           });
           continue
         }
-        const fs = vs.get(As),
-          ws = ss?.root ?? Os;
-        if (fs !== ws && Bs.set(ws, {
-            name: ws,
-            texture: fs,
+        const Ox = Sx.get(jx),
+          Kx = xx?.root ?? Ix;
+        if (Ox !== Kx && Xx.set(Kx, {
+            name: Kx,
+            texture: Ox,
             kind: "frame"
-          }), ss) {
-          const Qs = Ds.get(ss.root);
-          Hs[As] = {
-            id: Qs,
-            rotation: ss.rotation
-          }, as.set(fs, Qs), Bs.set(Os, {
-            name: Os,
-            texture: fs,
+          }), xx) {
+          const Hx = hx.get(xx.root);
+          ox[jx] = {
+            id: Hx,
+            rotation: xx.rotation
+          }, ix.set(Ox, Hx), Xx.set(Ix, {
+            name: Ix,
+            texture: Ox,
             kind: "rotation"
           })
-        } else as.set(fs, As + 1)
+        } else ix.set(Ox, jx + 1)
       }
-      for (const Os of as.keys()) Bs.delete(Os);
-      for (const [Os, As] of fs) {
-        const ss = as.get(As);
-        void 0 === ss || as.has(Os) || (as.set(Os, ss), Bs.delete(Os))
+      for (const Ix of ix.keys()) Xx.delete(Ix);
+      for (const [Ix, jx] of Ox) {
+        const xx = ix.get(jx);
+        void 0 === xx || ix.has(Ix) || (ix.set(Ix, xx), Xx.delete(Ix))
       }
       return {
-        named: [...as].sort(((ss, Qs) => {
-          let [fs] = ss, [Ts] = Qs;
-          return fs < Ts ? -1 : fs > Ts ? 1 : 0
-        })).map((ss => {
-          let [Qs, fs] = ss;
+        named: [...ix].sort(((xx, Hx) => {
+          let [Ox] = xx, [rx] = Hx;
+          return Ox < rx ? -1 : Ox > rx ? 1 : 0
+        })).map((xx => {
+          let [Hx, Ox] = xx;
           return {
-            name: Qs,
-            id: fs
+            name: Hx,
+            id: Ox
           }
         })),
-        aliases: [...Bs.values()],
-        layers: Hs
+        aliases: [...Xx.values()],
+        layers: ox
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

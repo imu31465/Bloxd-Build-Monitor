@@ -1,26 +1,26 @@
 export const id = 116;
 export const ids = [116];
 export const modules = {
-  6027: (ss, Qs, fs) => {
-    fs.r(Qs), fs.d(Qs, {
-      default: () => Ns
+  6067: (xx, Hx, Ox) => {
+    Ox.r(Hx), Ox.d(Hx, {
+      default: () => ax
     });
-    var Ts = fs(1685),
-      ws = fs(53),
-      Ds = fs(1260),
-      Ks = fs(1183),
-      ls = fs(1176),
-      Fs = fs(2307),
-      vs = fs(1672),
-      Us = fs(1491),
-      Hs = fs(1169),
-      as = fs(20),
-      Bs = fs(1602),
-      Os = fs(1500),
-      As = fs(3808),
-      Ms = fs(1702),
-      ys = fs(1357);
-    const es = [{
+    var rx = Ox(1857),
+      Kx = Ox(64),
+      hx = Ox(1360),
+      cx = Ox(1289),
+      Jx = Ox(1281),
+      tx = Ox(2479),
+      Sx = Ox(1844),
+      Dx = Ox(1636),
+      ox = Ox(1273),
+      ix = Ox(17),
+      Xx = Ox(1778),
+      Ix = Ox(1641),
+      jx = Ox(3897),
+      Nx = Ox(1872),
+      Ax = Ox(1484);
+    const fx = [{
         id: "myGames",
         icon: "joystick",
         title: "studio:myGames"
@@ -33,79 +33,79 @@ export const modules = {
         icon: "file-lines",
         title: "general:docs"
       }],
-      ns = {
+      Tx = {
         myGames: "/studio",
         leaderboard: "/studio/leaderboard",
         docs: "/studio/docs"
       };
 
-    function Ns() {
+    function ax() {
       const {
-        t: ss
-      } = (0, Ds.D)(), Qs = (0, vs.useNavigatePreserveSearch)(), fs = (0, Ts.s)(), {
-        isUserContextUpdating: Ns
-      } = (0, Ks.e)(), cs = (0, Fs.c)("studio"), Gs = (0, ls.g)(), Cs = (ks = fs.pathname).startsWith(Ms.t) ? null : ks.startsWith(ns.docs) ? "docs" : ks.startsWith(ns.leaderboard) ? "leaderboard" : "myGames";
-      var ks;
-      const hs = function(ss) {
-        if (!ss.startsWith(Ms.t)) return {
+        t: xx
+      } = (0, hx.D)(), Hx = (0, Sx.useNavigatePreserveSearch)(), Ox = (0, rx.x)(), {
+        isUserContextUpdating: ax
+      } = (0, cx.b)(), Px = (0, tx.c)("studio"), zx = (0, Jx.i)(), Wx = (Yx = Ox.pathname).startsWith(Nx.s) ? null : Yx.startsWith(Tx.docs) ? "docs" : Yx.startsWith(Tx.leaderboard) ? "leaderboard" : "myGames";
+      var Yx;
+      const Fx = function(xx) {
+        if (!xx.startsWith(Nx.s)) return {
           title: "studio:leaveStudio",
           icon: "left-from-bracket",
           to: "/"
         };
-        const Qs = (0, vs.getPreviousLocation)();
+        const Hx = (0, Sx.getPreviousLocation)();
         return {
           title: "general:back",
           icon: "arrow-left",
-          to: null !== Qs && Qs.startsWith(ns.myGames) ? -1 : ns.myGames
+          to: null !== Hx && Hx.startsWith(Tx.myGames) ? -1 : Tx.myGames
         }
-      }(fs.pathname);
-      return (0, ws.useEffect)((() => {
-        as.d.set({
+      }(Ox.pathname);
+      return (0, Kx.useEffect)((() => {
+        ix.b.set({
           gameState: "studio",
           openEverythingMenuName: null
         })
-      }), []), (0, ys.jsxs)("div", {
+      }), []), (0, Ax.jsxs)("div", {
         className: "StudioLayout AnimFadeIn",
-        children: [cs && (0, ys.jsx)("aside", {
+        children: [Px && (0, Ax.jsx)("aside", {
           className: "StudioLayoutLeft",
-          children: (0, ys.jsx)(As.c, {})
-        }), (0, ys.jsxs)("div", {
+          children: (0, Ax.jsx)(jx.b, {})
+        }), (0, Ax.jsxs)("div", {
           className: "StudioLayoutRight",
-          children: [(0, ys.jsxs)("div", {
+          children: [(0, Ax.jsxs)("div", {
             className: "StudioTop",
-            children: [(0, ys.jsx)(Hs.d, {
+            children: [(0, Ax.jsx)(ox.d, {
               show: !0,
-              socialBarIsDocked: cs
-            }), (0, ys.jsxs)("nav", {
+              socialBarIsDocked: Px
+            }), (0, Ax.jsxs)("nav", {
               className: "StudioNav",
-              children: [(0, ys.jsx)(Bs.e, {
-                icon: hs.icon,
+              children: [(0, Ax.jsx)(Xx.e, {
+                icon: Fx.icon,
                 onClick: () => {
-                  Qs(hs.to)
+                  Hx(Fx.to)
                 },
-                children: ss(hs.title)
-              }), (0, ys.jsx)("div", {
+                children: xx(Fx.title)
+              }), (0, Ax.jsx)("div", {
                 className: "StudioNavTabs",
-                children: es.map((fs => (0, ys.jsxs)(Bs.P, {
-                  active: Cs === fs.id,
-                  href: ns[fs.id],
+                children: fx.map((Ox => (0, Ax.jsxs)(Xx.R, {
+                  active: Wx === Ox.id,
+                  href: Tx[Ox.id],
                   onClick: () => {
-                    Qs(ns[fs.id])
+                    Hx(Tx[Ox.id])
                   },
-                  children: [(0, ys.jsx)(Os.e, {
-                    name: fs.icon
-                  }), !Gs && ss(fs.title)]
-                }, fs.id)))
+                  children: [(0, Ax.jsx)(Ix.e, {
+                    name: Ox.icon
+                  }), !zx && xx(Ox.title)]
+                }, Ox.id)))
               })]
             })]
-          }), (0, ys.jsxs)("main", {
+          }), (0, Ax.jsxs)("main", {
             className: "StudioBottom",
-            children: [Ns && (0, ys.jsx)("div", {
+            children: [ax && (0, Ax.jsx)("div", {
               className: "StudioCentredMessage",
-              children: (0, ys.jsx)(Us.c, {})
-            }), !Ns && (0, ys.jsx)("div", {
+              children: (0, Ax.jsx)(Dx.c, {})
+            }), !ax && (0, Ax.jsx)("div", {
               className: "StudioContent",
-              children: (0, ys.jsx)(Ts.f, {})
+              children: (0, Ax.jsx)(rx.f, {})
             })]
           })]
         })]
@@ -114,4 +114,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);

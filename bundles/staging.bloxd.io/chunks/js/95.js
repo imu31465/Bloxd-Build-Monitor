@@ -1,272 +1,272 @@
 export const id = 95;
 export const ids = [95, 111];
 export const modules = {
-    5958: (ss, Qs, fs) => {
-      fs.d(Qs, {
-        c: () => Ms,
-        f: () => ys
+    5997: (xx, Hx, Ox) => {
+      Ox.d(Hx, {
+        d: () => Nx,
+        h: () => Ax
       });
-      var Ts = fs(1165),
-        ws = fs.n(Ts),
-        Ds = fs(53),
-        Ks = fs(1260),
-        ls = fs(5967),
-        Fs = fs(2118),
-        vs = fs(3519),
-        Us = fs(5969),
-        Hs = fs(1357);
-      const as = new WeakMap;
-      let Bs = 0;
+      var rx = Ox(1271),
+        Kx = Ox.n(rx),
+        hx = Ox(64),
+        cx = Ox(1360),
+        Jx = Ox(6003),
+        tx = Ox(2290),
+        Sx = Ox(3633),
+        Dx = Ox(6011),
+        ox = Ox(1484);
+      const ix = new WeakMap;
+      let Xx = 0;
 
-      function Os(ss) {
-        let Qs = as.get(ss);
-        return void 0 === Qs && (Qs = Bs++, as.set(ss, Qs)), Qs
+      function Ix(xx) {
+        let Hx = ix.get(xx);
+        return void 0 === Hx && (Hx = Xx++, ix.set(xx, Hx)), Hx
       }
 
-      function As(ss) {
+      function jx(xx) {
         let {
-          piece: Qs
-        } = ss;
-        return "space" === Qs.kind ? (0, Hs.jsx)(Hs.Fragment, {
-          children: Qs.text
-        }) : (0, Hs.jsx)("span", {
+          piece: Hx
+        } = xx;
+        return "space" === Hx.kind ? (0, ox.jsx)(ox.Fragment, {
+          children: Hx.text
+        }) : (0, ox.jsx)("span", {
           className: "DialogueWord",
           style: {
-            "--word-delay": `${Qs.delayMs}ms`
+            "--word-delay": `${Hx.delayMs}ms`
           },
-          children: (0, Hs.jsx)(ls.d, {
-            text: "icon" === Qs.kind ? `[[${Qs.icon}]]` : Qs.text
+          children: (0, ox.jsx)(Jx.d, {
+            text: "icon" === Hx.kind ? `[[${Hx.icon}]]` : Hx.text
           })
         })
       }
 
-      function Ms(ss) {
+      function Nx(xx) {
         let {
-          display: Qs
-        } = ss;
+          display: Hx
+        } = xx;
         const {
-          selectedLanguage: fs
-        } = (0, Ks.D)(), Ts = (0, Ds.useMemo)((() => (0, Us.e)((0, Us.g)(Qs).plan.pieces)), [Qs, fs.code]);
-        return (0, Hs.jsxs)("div", {
-          className: ws()("Dialogue", {
-            DialogueAnimateIn: !1 !== Qs.animateIn
+          selectedLanguage: Ox
+        } = (0, cx.D)(), rx = (0, hx.useMemo)((() => (0, Dx.c)((0, Dx.e)(Hx).plan.pieces)), [Hx, Ox.code]);
+        return (0, ox.jsxs)("div", {
+          className: Kx()("Dialogue", {
+            DialogueAnimateIn: !1 !== Hx.animateIn
           }),
-          children: [Qs.speakerName && (0, Hs.jsx)(Fs.e, {
-            text: Qs.speakerName,
+          children: [Hx.speakerName && (0, ox.jsx)(tx.e, {
+            text: Hx.speakerName,
             className: "DialogueSpeaker"
-          }), (0, Hs.jsx)("p", {
+          }), (0, ox.jsx)("p", {
             className: "DialogueLine",
-            children: Ts.map(((ss, Qs) => 1 === ss.length && "space" === ss[0].kind ? ss[0].text : (0, Hs.jsx)("span", {
+            children: rx.map(((xx, Hx) => 1 === xx.length && "space" === xx[0].kind ? xx[0].text : (0, ox.jsx)("span", {
               className: "DialogueGlue",
-              children: ss.map(((ss, Qs) => (0, Hs.jsx)(As, {
-                piece: ss
-              }, Qs)))
-            }, Qs)))
+              children: xx.map(((xx, Hx) => (0, ox.jsx)(jx, {
+                piece: xx
+              }, Hx)))
+            }, Hx)))
           })]
         })
       }
-      const ys = (0, Ds.memo)((function() {
-        const ss = (0, vs.i)("dialogue");
-        return (0, Hs.jsx)("div", {
+      const Ax = (0, hx.memo)((function() {
+        const xx = (0, Sx.k)("dialogue");
+        return (0, ox.jsx)("div", {
           className: "DialogueAnchor",
           "data-camera-keeper": "",
           role: "status",
           "aria-live": "polite",
           "aria-atomic": "true",
-          children: ss && (0, Hs.jsx)(Ms, {
-            display: ss
-          }, Os(ss))
+          children: xx && (0, ox.jsx)(Nx, {
+            display: xx
+          }, Ix(xx))
         })
       }))
     },
-    5838: (ss, Qs, fs) => {
-        fs.r(Qs), fs.d(Qs, {
-          default: () => wK
+    5872: (xx, Hx, Ox) => {
+        Ox.r(Hx), Ox.d(Hx, {
+          default: () => vh
         });
-        var Ts = fs(53),
-          ws = fs(1165),
-          Ds = fs.n(ws),
-          Ks = fs(1678),
-          ls = fs(1685),
-          Fs = fs(20),
-          vs = fs(73),
-          Us = fs(5845),
-          Hs = fs(5859),
-          as = fs(5863),
-          Bs = fs(5364),
-          Os = fs(1357);
-        const As = "/textures/docs/icons";
+        var rx = Ox(64),
+          Kx = Ox(1271),
+          hx = Ox.n(Kx),
+          cx = Ox(1848),
+          Jx = Ox(1857),
+          tx = Ox(17),
+          Sx = Ox(83),
+          Dx = Ox(5877),
+          ox = Ox(5893),
+          ix = Ox(5895),
+          Xx = Ox(5412),
+          Ix = Ox(1484);
+        const jx = "/textures/docs/icons";
 
-        function Ms(ss) {
+        function Nx(xx) {
           let {
-            name: Qs,
-            isTinted: fs,
-            className: Ts,
-            style: ws
-          } = ss;
-          const Ks = `${As}/${Qs}.png`;
-          return fs ? (0, Os.jsxs)("span", {
-            className: Ds()("DocsPixelIcon", "Tinted", Ts),
+            name: Hx,
+            isTinted: Ox,
+            className: rx,
+            style: Kx
+          } = xx;
+          const cx = `${jx}/${Hx}.png`;
+          return Ox ? (0, Ix.jsxs)("span", {
+            className: hx()("DocsPixelIcon", "Tinted", rx),
             "aria-hidden": "true",
-            style: ws,
-            children: [(0, Os.jsx)("span", {
+            style: Kx,
+            children: [(0, Ix.jsx)("span", {
               className: "DocsPixelIconTint",
               style: {
-                maskImage: `url("${Ks}")`,
-                WebkitMaskImage: `url("${Ks}")`
+                maskImage: `url("${cx}")`,
+                WebkitMaskImage: `url("${cx}")`
               }
-            }), (0, Os.jsx)("img", {
-              src: Ks,
+            }), (0, Ix.jsx)("img", {
+              src: cx,
               alt: ""
             })]
-          }) : (0, Os.jsx)("img", {
-            className: Ds()("DocsPixelIcon", Ts),
-            src: Ks,
+          }) : (0, Ix.jsx)("img", {
+            className: hx()("DocsPixelIcon", rx),
+            src: cx,
             alt: "",
             "aria-hidden": "true",
-            style: ws
+            style: Kx
           })
         }
-        const ys = 1500;
+        const Ax = 1500;
 
-        function es() {
-          const [ss, Qs] = (0, Ts.useState)(null);
-          (0, Ts.useEffect)((() => {
-            if (null === ss) return;
-            const fs = setTimeout((() => {
-              Qs(null)
-            }), ys);
+        function fx() {
+          const [xx, Hx] = (0, rx.useState)(null);
+          (0, rx.useEffect)((() => {
+            if (null === xx) return;
+            const Ox = setTimeout((() => {
+              Hx(null)
+            }), Ax);
             return () => {
-              clearTimeout(fs)
+              clearTimeout(Ox)
             }
-          }), [ss]);
-          return [ss, ss => {
-            (0, Bs.d)(ss).then((() => {
-              Qs({
-                text: ss,
+          }), [xx]);
+          return [xx, xx => {
+            (0, Xx.b)(xx).then((() => {
+              Hx({
+                text: xx,
                 failed: !1
               })
-            }), (fs => {
-              console.error("Could not copy to the clipboard", fs), Qs({
-                text: ss,
+            }), (Ox => {
+              console.error("Could not copy to the clipboard", Ox), Hx({
+                text: xx,
                 failed: !0
               })
             }))
           }]
         }
 
-        function ns(ss) {
+        function Tx(xx) {
           let {
-            text: Qs,
-            label: fs,
-            className: Ts
-          } = ss;
-          const [ws, Ks] = es(), ls = !1 === (null === ws || void 0 === ws ? void 0 : ws.failed);
-          return (0, Os.jsxs)("button", {
+            text: Hx,
+            label: Ox,
+            className: rx
+          } = xx;
+          const [Kx, cx] = fx(), Jx = !1 === (null === Kx || void 0 === Kx ? void 0 : Kx.failed);
+          return (0, Ix.jsxs)("button", {
             type: "button",
-            className: Ds()("DocsCopyButton", Ts, {
-              Copied: ls
+            className: hx()("DocsCopyButton", rx, {
+              Copied: Jx
             }),
             title: "Copy to clipboard",
-            "aria-label": fs ? void 0 : `Copy ${Qs}`,
-            onClick: ss => {
-              ss.stopPropagation(), Ks(Qs)
+            "aria-label": Ox ? void 0 : `Copy ${Hx}`,
+            onClick: xx => {
+              xx.stopPropagation(), cx(Hx)
             },
-            children: [(0, Os.jsx)(Ms, {
-              name: ls ? "check" : "copy"
-            }), fs && (0, Os.jsx)("span", {
-              children: ls ? "Copied" : null !== ws && void 0 !== ws && ws.failed ? "Copy failed" : fs
+            children: [(0, Ix.jsx)(Nx, {
+              name: Jx ? "check" : "copy"
+            }), Ox && (0, Ix.jsx)("span", {
+              children: Jx ? "Copied" : null !== Kx && void 0 !== Kx && Kx.failed ? "Copy failed" : Ox
             })]
           })
         }
-        Us.c.registerLanguage("javascript", Hs.e), Us.c.registerLanguage("typescript", as.c);
-        const Ns = {
+        Dx.e.registerLanguage("javascript", ox.e), Dx.e.registerLanguage("typescript", ix.d);
+        const ax = {
             js: "javascript",
             ts: "typescript",
             javascript: "javascript",
             typescript: "typescript"
           },
-          cs = {
+          Px = {
             javascript: "JavaScript",
             typescript: "TypeScript"
           },
-          Gs = 24;
+          zx = 24;
 
-        function Cs(ss) {
+        function Wx(xx) {
           let {
-            code: Qs,
-            lang: fs,
-            compact: ws = !1
-          } = ss;
-          const Ks = (0, Ts.useMemo)((() => function(ss, Qs) {
-              const fs = Ns[Qs];
-              return fs ? Us.c.highlight(ss, {
-                language: fs
-              }).value : ss.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
-            }(Qs, fs)), [Qs, fs]),
-            ls = Qs.split("\n").length,
-            Fs = !ws && ls > Gs + 6,
-            [vs, Hs] = (0, Ts.useState)(!1),
-            as = Ns[fs];
-          return (0, Os.jsxs)("div", {
-            className: Ds()("DocsCodeBlock", {
-              Compact: ws,
-              Collapsed: Fs && !vs
+            code: Hx,
+            lang: Ox,
+            compact: Kx = !1
+          } = xx;
+          const cx = (0, rx.useMemo)((() => function(xx, Hx) {
+              const Ox = ax[Hx];
+              return Ox ? Dx.e.highlight(xx, {
+                language: Ox
+              }).value : xx.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+            }(Hx, Ox)), [Hx, Ox]),
+            Jx = Hx.split("\n").length,
+            tx = !Kx && Jx > zx + 6,
+            [Sx, ox] = (0, rx.useState)(!1),
+            ix = ax[Ox];
+          return (0, Ix.jsxs)("div", {
+            className: hx()("DocsCodeBlock", {
+              Compact: Kx,
+              Collapsed: tx && !Sx
             }),
-            children: [!ws && (0, Os.jsxs)("div", {
+            children: [!Kx && (0, Ix.jsxs)("div", {
               className: "DocsCodeBlockHeader",
-              children: [(0, Os.jsx)("span", {
+              children: [(0, Ix.jsx)("span", {
                 className: "DocsCodeBlockLanguage",
-                children: as ? cs[as] : "Text"
-              }), (0, Os.jsx)(ns, {
-                text: Qs,
+                children: ix ? Px[ix] : "Text"
+              }), (0, Ix.jsx)(Tx, {
+                text: Hx,
                 label: "Copy"
               })]
-            }), (0, Os.jsx)("pre", {
-              children: (0, Os.jsx)("code", {
+            }), (0, Ix.jsx)("pre", {
+              children: (0, Ix.jsx)("code", {
                 className: "hljs",
                 dangerouslySetInnerHTML: {
-                  __html: Ks
+                  __html: cx
                 }
               })
-            }), Fs && (0, Os.jsxs)("button", {
+            }), tx && (0, Ix.jsxs)("button", {
               type: "button",
               className: "DocsCodeBlockExpand",
-              "aria-expanded": vs,
+              "aria-expanded": Sx,
               onClick: () => {
-                Hs(!vs)
+                ox(!Sx)
               },
-              children: [(0, Os.jsx)(Ms, {
-                name: vs ? "chevron-up" : "chevron-down"
-              }), vs ? "Show less" : `Show all ${ls} lines`]
+              children: [(0, Ix.jsx)(Nx, {
+                name: Sx ? "chevron-up" : "chevron-down"
+              }), Sx ? "Show less" : `Show all ${Jx} lines`]
             })]
           })
         }
-        var ks = fs(5867);
-        var hs = fs(5871);
-        const Zs = /^(?:export\s+)?(?:declare\s+)?(?:type|interface|enum|const enum)\s+([A-Za-z_$][\w$]*)/;
+        var Yx = Ox(5901);
+        var Fx = Ox(5906);
+        const ux = /^(?:export\s+)?(?:declare\s+)?(?:type|interface|enum|const enum)\s+([A-Za-z_$][\w$]*)/;
 
-        function Ls(ss) {
-          const Qs = new Map;
-          let fs, Ts = [],
-            ws = !1;
-          const Ds = () => {
-            fs && Qs.set(fs.name, fs.lines.join("\n").trimEnd())
+        function dx(xx) {
+          const Hx = new Map;
+          let Ox, rx = [],
+            Kx = !1;
+          const hx = () => {
+            Ox && Hx.set(Ox.name, Ox.lines.join("\n").trimEnd())
           };
-          for (const Ks of ss.split("\n")) {
-            const ss = Ks.match(Zs);
-            ws || Ks.startsWith("/*") ? (ws || (Ds(), fs = void 0), Ts.push(Ks), ws = !Ks.includes("*/")) : ss ? (Ds(), fs = {
-              name: ss[1],
-              lines: [...Ts, Ks]
-            }, Ts = []) : fs && (Ks.startsWith(" ") || Ks.startsWith("\t") || /^[}\])|]/.test(Ks)) ? fs.lines.push(Ks) : fs && "" !== Ks.trim() && (Ds(), fs = void 0)
+          for (const cx of xx.split("\n")) {
+            const xx = cx.match(ux);
+            Kx || cx.startsWith("/*") ? (Kx || (hx(), Ox = void 0), rx.push(cx), Kx = !cx.includes("*/")) : xx ? (hx(), Ox = {
+              name: xx[1],
+              lines: [...rx, cx]
+            }, rx = []) : Ox && (cx.startsWith(" ") || cx.startsWith("\t") || /^[}\])|]/.test(cx)) ? Ox.lines.push(cx) : Ox && "" !== cx.trim() && (hx(), Ox = void 0)
           }
-          return Ds(), Qs
+          return hx(), Hx
         }
 
-        function ds(ss) {
-          return "methods" === ss || "callbacks" === ss || "settings" === ss
+        function Gx(xx) {
+          return "methods" === xx || "callbacks" === xx || "settings" === xx
         }
-        const ts = {
+        const bx = {
             readme: {
               icon: "code-block",
               summary: "Code blocks, boards and World Code, and the globals your code can use.",
@@ -302,25 +302,25 @@ export const modules = {
               icon: "player",
               summary: "Per-player options such as speed, health and camera.",
               layout: "settings",
-              setterSnippet: (ss, Qs) => `api.setClientOption(playerId, "${ss}", ${Qs})`
+              setterSnippet: (xx, Hx) => `api.setClientOption(playerId, "${xx}", ${Hx})`
             },
             entitySettings: {
               icon: "eye",
               summary: "How one player sees and interacts with another entity.",
               layout: "settings",
-              setterSnippet: (ss, Qs) => `api.setOtherEntitySetting(playerId, targetedEntityId, "${ss}", ${Qs})`
+              setterSnippet: (xx, Hx) => `api.setOtherEntitySetting(playerId, targetedEntityId, "${xx}", ${Hx})`
             },
             mobSettings: {
               icon: "mob",
               summary: "Health, movement, combat and AI settings for mobs.",
               layout: "settings",
-              setterSnippet: (ss, Qs) => `api.setMobSetting(mobId, "${ss}", ${Qs})`
+              setterSnippet: (xx, Hx) => `api.setMobSetting(mobId, "${xx}", ${Hx})`
             },
             vehicleSettings: {
               icon: "car",
               summary: "Movement, physics and camera settings for vehicles.",
               layout: "settings",
-              setterSnippet: (ss, Qs) => `api.setVehicleSetting(vehicleId, "${ss}", ${Qs})`
+              setterSnippet: (xx, Hx) => `api.setVehicleSetting(vehicleId, "${xx}", ${Hx})`
             },
             meshEntities: {
               icon: "mesh",
@@ -377,7 +377,7 @@ export const modules = {
               gallery: "items"
             }
           },
-          rs = {
+          Mx = {
             Variations: {
               icon: "layers",
               summary: "Alternate versions of a custom game, and matchmaking players between them."
@@ -404,20 +404,20 @@ export const modules = {
             }
           };
 
-        function us(ss) {
-          return ss.replace(/([a-z])([A-Z])/g, "$1-$2").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "")
+        function Qx(xx) {
+          return xx.replace(/([a-z])([A-Z])/g, "$1-$2").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "")
         }
 
-        function Is(ss) {
-          let Qs = !1;
-          return ss.split("\n").map((ss => (ss.startsWith("```") && (Qs = !Qs), !Qs && /^#{3,} /.test(ss) ? ss.slice(1) : ss))).join("\n")
+        function mx(xx) {
+          let Hx = !1;
+          return xx.split("\n").map((xx => (xx.startsWith("```") && (Hx = !Hx), !Hx && /^#{3,} /.test(xx) ? xx.slice(1) : xx))).join("\n")
         }
 
-        function ps(ss) {
-          return "readme" === ss ? "getting-started" : us(ss)
+        function sx(xx) {
+          return "readme" === xx ? "getting-started" : Qx(xx)
         }
-        const xs = "## Glossary of Referenced Types";
-        const qs = [{
+        const nx = "## Glossary of Referenced Types";
+        const lx = [{
             id: "welcome",
             slug: "",
             title: "Welcome",
@@ -425,28 +425,28 @@ export const modules = {
             summary: "Run JavaScript in Bloxd, from a single block to a whole custom game.",
             layout: "article",
             markdown: "# Welcome to the Bloxd Code API\n\nWrite JavaScript that runs inside Bloxd: make a block launch players into the sky, give your world its own shop, or build a whole custom game with rounds, teams and a winner.\n\n## New to coding in Bloxd?\n\nStart with [Getting started](#readme), which explains code blocks, boards and World Code, and where each one runs. Then copy something from [Snippets](#snippets) into a code block and change it to see what happens.\n\n## Building a game\n\n[Callbacks](#callbacks) let your World Code react to players joining, chatting, breaking blocks and more. The [How-Tos](#howTo) walk through bigger features step by step, from plugins to a complete team game.\n\n## Looking something up\n\nThe [API Reference](#apiReference) lists every method on `api`. Settings for players, entities, mobs and vehicles each have their own page, and the Assets pages list every block, item, sound, particle, icon and skin name you can use. Press Ctrl K, or \u2318 K on a Mac, to search all of it.\n\n## What's new\n\nThe [Changelog](#changelog) lists what has changed in the Code API, newest first.\n\n## Get help\n\nAsk questions, report problems and suggest features on [our Discord](https://discord.gg/playbloxd)."
-          }, ...hs.b.flatMap((ss => {
-            const Qs = {
-              id: ss.id,
-              slug: ps(ss.id),
-              title: ss.title,
-              markdown: ss.content,
-              ...ts[ss.id]
+          }, ...Fx.c.flatMap((xx => {
+            const Hx = {
+              id: xx.id,
+              slug: sx(xx.id),
+              title: xx.title,
+              markdown: xx.content,
+              ...bx[xx.id]
             };
-            if ("readme" === ss.id) return function(ss) {
-              const Qs = ss.markdown.indexOf(xs),
-                fs = ss.markdown.indexOf("\n```", Qs),
-                Ts = ss.markdown.indexOf("\n```", fs + 1);
-              if (-1 === Qs || -1 === fs || -1 === Ts) throw new Error(`Getting started has no "${xs}" section with a code block`);
-              const ws = ss.markdown.slice(Qs + 31, fs).trim(),
-                Ds = [...Ls(ss.markdown.slice(ss.markdown.indexOf("\n", fs + 1) + 1, Ts))].map((ss => {
-                  let [Qs, fs] = ss;
-                  return `## ${Qs}\n\n\`\`\`ts\n${fs}\n\`\`\`\n`
+            if ("readme" === xx.id) return function(xx) {
+              const Hx = xx.markdown.indexOf(nx),
+                Ox = xx.markdown.indexOf("\n```", Hx),
+                rx = xx.markdown.indexOf("\n```", Ox + 1);
+              if (-1 === Hx || -1 === Ox || -1 === rx) throw new Error(`Getting started has no "${nx}" section with a code block`);
+              const Kx = xx.markdown.slice(Hx + 31, Ox).trim(),
+                hx = [...dx(xx.markdown.slice(xx.markdown.indexOf("\n", Ox + 1) + 1, rx))].map((xx => {
+                  let [Hx, Ox] = xx;
+                  return `## ${Hx}\n\n\`\`\`ts\n${Ox}\n\`\`\`\n`
                 })),
-                Ks = ss.markdown.slice(ss.markdown.indexOf("\n", Ts + 1) + 1);
+                cx = xx.markdown.slice(xx.markdown.indexOf("\n", rx + 1) + 1);
               return [{
-                ...ss,
-                markdown: `${ss.markdown.slice(0,Qs)}${Ks}`
+                ...xx,
+                markdown: `${xx.markdown.slice(0,Hx)}${cx}`
               }, {
                 id: "types",
                 slug: "types",
@@ -454,57 +454,57 @@ export const modules = {
                 icon: "tag",
                 summary: "The types the API Reference's parameters and return values refer to.",
                 layout: "article",
-                markdown: `# Types\n\n${ws}\n\n${Ds.join("\n")}`
+                markdown: `# Types\n\n${Kx}\n\n${hx.join("\n")}`
               }]
-            }(Qs);
-            if ("howTo" === ss.id) {
+            }(Hx);
+            if ("howTo" === xx.id) {
               const {
-                parent: ss,
-                guides: fs
-              } = function(ss) {
-                const [Qs, ...fs] = ss.markdown.split(/^(?=## )/m), Ts = [Qs], ws = [];
-                for (const Ks of fs) {
-                  var Ds;
-                  const Qs = Ks.indexOf("\n"),
-                    fs = Ks.slice(3, Qs).trim(),
-                    ls = Ks.slice(Qs + 1);
-                  if (!ls.includes("```")) {
-                    Ts.push(Ks);
+                parent: xx,
+                guides: Ox
+              } = function(xx) {
+                const [Hx, ...Ox] = xx.markdown.split(/^(?=## )/m), rx = [Hx], Kx = [];
+                for (const cx of Ox) {
+                  var hx;
+                  const Hx = cx.indexOf("\n"),
+                    Ox = cx.slice(3, Hx).trim(),
+                    Jx = cx.slice(Hx + 1);
+                  if (!Jx.includes("```")) {
+                    rx.push(cx);
                     continue
                   }
-                  const Fs = null !== (Ds = rs[fs]) && void 0 !== Ds ? Ds : {
+                  const tx = null !== (hx = Mx[Ox]) && void 0 !== hx ? hx : {
                     icon: "lightbulb",
-                    summary: `How to use ${fs.toLowerCase()} in World Code.`
+                    summary: `How to use ${Ox.toLowerCase()} in World Code.`
                   };
-                  ws.push({
-                    id: `${ss.id}${fs.split(/[^A-Za-z0-9]+/).map((ss=>ss.charAt(0).toUpperCase()+ss.slice(1))).join("")}`,
-                    slug: `${ss.slug}-${us(fs)}`,
-                    title: fs,
+                  Kx.push({
+                    id: `${xx.id}${Ox.split(/[^A-Za-z0-9]+/).map((xx=>xx.charAt(0).toUpperCase()+xx.slice(1))).join("")}`,
+                    slug: `${xx.slug}-${Qx(Ox)}`,
+                    title: Ox,
                     layout: "article",
-                    sourceAnchor: (0, ks.w)(fs),
-                    markdown: `# ${fs}\n\n${Is(ls)}`,
-                    ...Fs
+                    sourceAnchor: (0, Yx.s)(Ox),
+                    markdown: `# ${Ox}\n\n${mx(Jx)}`,
+                    ...tx
                   })
                 }
                 return {
                   parent: {
-                    ...ss,
-                    markdown: Ts.join(""),
-                    childPageIds: ws.map((ss => ss.id))
+                    ...xx,
+                    markdown: rx.join(""),
+                    childPageIds: Kx.map((xx => xx.id))
                   },
-                  guides: ws
+                  guides: Kx
                 }
-              }(Qs);
-              return [ss, ...fs]
+              }(Hx);
+              return [xx, ...Ox]
             }
-            return [Qs]
+            return [Hx]
           }))],
-          ms = [{
+          ex = [{
             title: "Get started",
             pageIds: ["welcome", "readme", "snippets", "changelog"]
           }, {
             title: "How-Tos",
-            pageIds: ["howTo", ...qs.filter((ss => void 0 !== ss.sourceAnchor)).map((ss => ss.id))]
+            pageIds: ["howTo", ...lx.filter((xx => void 0 !== xx.sourceAnchor)).map((xx => xx.id))]
           }, {
             title: "Reference",
             pageIds: ["apiReference", "callbacks", "clientOptions", "types"]
@@ -519,42 +519,42 @@ export const modules = {
             pageIds: ["particles", "sounds", "icons", "skins", "blockNames", "itemNames"]
           }];
 
-        function is(ss) {
-          return qs.find((Qs => Qs.id === ss))
+        function px(xx) {
+          return lx.find((Hx => Hx.id === xx))
         }
-        const Vs = new Map;
+        const Ex = new Map;
 
-        function Es(ss) {
-          let Qs = Vs.get(ss.id);
-          return Qs || (Qs = (0, ks.z)(ss.markdown, "changelog" === ss.layout ? 3 : 2), Vs.set(ss.id, Qs)), Qs
-        }
-
-        function zs(ss, Qs) {
-          return Es(ss).sections.some((ss => ss.heading.anchor === Qs || ss.blocks.some((ss => "heading" === ss.kind && ss.anchor === Qs))))
+        function Rx(xx) {
+          let Hx = Ex.get(xx.id);
+          return Hx || (Hx = (0, Yx.u)(xx.markdown, "changelog" === xx.layout ? 3 : 2), Ex.set(xx.id, Hx)), Hx
         }
 
-        function Ys(ss) {
-          const [Qs, ...fs] = ss.replace(/^#/, "").split("-"), Ts = qs.find((ss => ss.id === Qs));
-          if (!Ts) return null;
-          const ws = fs.length > 0 ? (0, ks.w)(fs.join("-")) : "";
-          for (const Ks of null !== (Ds = Ts.childPageIds) && void 0 !== Ds ? Ds : []) {
-            var Ds;
-            const ss = is(Ks);
-            if (ss.sourceAnchor === ws) return {
-              page: ss,
+        function Ux(xx, Hx) {
+          return Rx(xx).sections.some((xx => xx.heading.anchor === Hx || xx.blocks.some((xx => "heading" === xx.kind && xx.anchor === Hx))))
+        }
+
+        function qx(xx) {
+          const [Hx, ...Ox] = xx.replace(/^#/, "").split("-"), rx = lx.find((xx => xx.id === Hx));
+          if (!rx) return null;
+          const Kx = Ox.length > 0 ? (0, Yx.s)(Ox.join("-")) : "";
+          for (const cx of null !== (hx = rx.childPageIds) && void 0 !== hx ? hx : []) {
+            var hx;
+            const xx = px(cx);
+            if (xx.sourceAnchor === Kx) return {
+              page: xx,
               anchor: ""
             };
-            if (zs(ss, ws)) return {
-              page: ss,
-              anchor: ws
+            if (Ux(xx, Kx)) return {
+              page: xx,
+              anchor: Kx
             }
           }
           return {
-            page: Ts,
-            anchor: ws
+            page: rx,
+            anchor: Kx
           }
         }
-        const gs = {
+        const Lx = {
           Examples: {
             pageId: "snippets",
             anchor: ""
@@ -569,182 +569,182 @@ export const modules = {
           }
         };
 
-        function bs(ss, Qs) {
-          let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-          const Ts = Qs.slug ? `${ss}/${Qs.slug}` : ss;
-          return fs ? `${Ts}#${fs}` : Ts
+        function Vx(xx, Hx) {
+          let Ox = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
+          const rx = Hx.slug ? `${xx}/${Hx.slug}` : xx;
+          return Ox ? `${rx}#${Ox}` : rx
         }
-        var Ws = fs(5888);
-        const Xs = /^export\s+(?:declare\s+)?(?:type|interface|enum|const enum|class)\s+([A-Za-z_$][\w$]*)/,
-          Rs = new Set(["GameApi", "Console", "_TypeOf"]),
-          Ps = 4;
+        var wx = Ox(5919);
+        const Bx = /^export\s+(?:declare\s+)?(?:type|interface|enum|const enum|class)\s+([A-Za-z_$][\w$]*)/,
+          Zx = new Set(["GameApi", "Console", "_TypeOf"]),
+          gx = 4;
 
-        function os(ss) {
-          let Qs = ss.length;
-          for (; Qs > 0 && "" === ss[Qs - 1].trim();) Qs--;
-          return ss.slice(0, Qs)
+        function Cx(xx) {
+          let Hx = xx.length;
+          for (; Hx > 0 && "" === xx[Hx - 1].trim();) Hx--;
+          return xx.slice(0, Hx)
         }
 
-        function Ss(ss) {
-          var Qs;
-          const fs = os(ss);
-          if (null === (Qs = fs.at(-1)) || void 0 === Qs || !Qs.trimEnd().endsWith("*/")) return {
-            lines: fs,
+        function kx(xx) {
+          var Hx;
+          const Ox = Cx(xx);
+          if (null === (Hx = Ox.at(-1)) || void 0 === Hx || !Hx.trimEnd().endsWith("*/")) return {
+            lines: Ox,
             doc: ""
           };
-          const Ts = fs.findLastIndex((ss => ss.startsWith("/**")));
-          return -1 === Ts ? {
-            lines: fs,
+          const rx = Ox.findLastIndex((xx => xx.startsWith("/**")));
+          return -1 === rx ? {
+            lines: Ox,
             doc: ""
           } : {
-            lines: os(fs.slice(0, Ts)),
-            doc: fs.slice(Ts).join("\n")
+            lines: Cx(Ox.slice(0, rx)),
+            doc: Ox.slice(rx).join("\n")
           }
         }
 
-        function sQ(ss) {
-          var Qs;
-          const fs = ss.split("\n"),
-            Ts = fs.flatMap(((ss, Qs) => Xs.test(ss) ? [Qs] : []));
-          let ws = Ss(fs.slice(0, null !== (Qs = Ts[0]) && void 0 !== Qs ? Qs : fs.length)).doc;
-          return Ts.map(((ss, Qs) => {
-            var Ds;
-            const Ks = Ss(fs.slice(ss, null !== (Ds = Ts[Qs + 1]) && void 0 !== Ds ? Ds : fs.length)),
-              ls = {
-                name: fs[ss].match(Xs)[1],
-                doc: ws,
-                lines: Ks.lines
+        function yx(xx) {
+          var Hx;
+          const Ox = xx.split("\n"),
+            rx = Ox.flatMap(((xx, Hx) => Bx.test(xx) ? [Hx] : []));
+          let Kx = kx(Ox.slice(0, null !== (Hx = rx[0]) && void 0 !== Hx ? Hx : Ox.length)).doc;
+          return rx.map(((xx, Hx) => {
+            var hx;
+            const cx = kx(Ox.slice(xx, null !== (hx = rx[Hx + 1]) && void 0 !== hx ? hx : Ox.length)),
+              Jx = {
+                name: Ox[xx].match(Bx)[1],
+                doc: Kx,
+                lines: cx.lines
               };
-            return ws = Ks.doc, ls
+            return Kx = cx.doc, Jx
           }))
         }
 
-        function QQ(ss) {
-          var Qs;
-          const fs = ss.match(/^readonly \[([\s\S]*)\]$/);
-          return fs ? null !== (Qs = fs[1].match(/"(?:[^"\\]|\\.)*"/g)) && void 0 !== Qs ? Qs : [] : null
+        function vx(xx) {
+          var Hx;
+          const Ox = xx.match(/^readonly \[([\s\S]*)\]$/);
+          return Ox ? null !== (Hx = Ox[1].match(/"(?:[^"\\]|\\.)*"/g)) && void 0 !== Hx ? Hx : [] : null
         }
 
-        function fQ(ss) {
-          if (!ss.startsWith("{") || !ss.endsWith("}")) return null;
-          const Qs = {
+        function xH(xx) {
+          if (!xx.startsWith("{") || !xx.endsWith("}")) return null;
+          const Hx = {
               keys: [],
               values: []
             },
-            fs = ss => {
-              const fs = ss.trim().match(/^(?:readonly\s+)?("[^"]*"|[\w$]+)\??:\s*([\s\S]*)$/);
-              fs && (Qs.keys.push(fs[1].startsWith('"') ? fs[1] : `"${fs[1]}"`), Qs.values.push(fs[2].trim()))
+            Ox = xx => {
+              const Ox = xx.trim().match(/^(?:readonly\s+)?("[^"]*"|[\w$]+)\??:\s*([\s\S]*)$/);
+              Ox && (Hx.keys.push(Ox[1].startsWith('"') ? Ox[1] : `"${Ox[1]}"`), Hx.values.push(Ox[2].trim()))
             };
-          let Ts = 0,
-            ws = "";
-          for (const Ds of ss.slice(1, -1)) "{[(".includes(Ds) ? Ts++ : "}])".includes(Ds) && Ts--, ";" === Ds && 0 === Ts ? (fs(ws), ws = "") : ws += Ds;
-          return fs(ws), Qs
+          let rx = 0,
+            Kx = "";
+          for (const hx of xx.slice(1, -1)) "{[(".includes(hx) ? rx++ : "}])".includes(hx) && rx--, ";" === hx && 0 === rx ? (Ox(Kx), Kx = "") : Kx += hx;
+          return Ox(Kx), Hx
         }
 
-        function TQ(ss) {
-          return ss.length > Ps ? `\n\t| ${ss.join("\n\t| ")}` : ss.join(" | ")
+        function HH(xx) {
+          return xx.length > gx ? `\n\t| ${xx.join("\n\t| ")}` : xx.join(" | ")
         }
 
-        function wQ(ss, Qs) {
-          const fs = function(ss, Qs) {
-            return ss.replace(/\(_TypeOf\["([\w$]+)"\]\)\[keyof _TypeOf\["\1"\]\]/g, ((ss, fs) => {
-              var Ts;
-              const ws = null === (Ts = Qs.get(fs)) || void 0 === Ts ? void 0 : Ts.object;
-              return ws ? TQ(ws.values) : ss
-            })).replace(/\(_TypeOf\["([\w$]+)"\]\)\[[A-Za-z_$][\w$]*\]\[number\]/g, ((ss, fs) => {
-              var Ts, ws;
-              const Ds = null === (Ts = Qs.get(fs)) || void 0 === Ts || null === (ws = Ts.object) || void 0 === ws ? void 0 : ws.values.map(QQ);
-              return null !== Ds && void 0 !== Ds && Ds.every((ss => null !== ss)) ? TQ([...new Set(Ds.flat())]) : ss
-            })).replace(/\(_TypeOf\["([\w$]+)"\]\)\[number\]/g, ((ss, fs) => {
-              var Ts;
-              const ws = null === (Ts = Qs.get(fs)) || void 0 === Ts ? void 0 : Ts.members;
-              return ws ? TQ(ws) : ss
-            })).replace(/keyof _TypeOf\["([\w$]+)"\]/g, ((ss, fs) => {
-              var Ts;
-              const ws = null === (Ts = Qs.get(fs)) || void 0 === Ts ? void 0 : Ts.object;
-              return ws ? TQ(ws.keys) : ss
-            })).replace(/_TypeOf\["([\w$]+)"\]/g, ((ss, fs) => {
-              var Ts, ws;
-              return null !== (Ts = null === (ws = Qs.get(fs)) || void 0 === ws ? void 0 : ws.text) && void 0 !== Ts ? Ts : ss
+        function OH(xx, Hx) {
+          const Ox = function(xx, Hx) {
+            return xx.replace(/\(_TypeOf\["([\w$]+)"\]\)\[keyof _TypeOf\["\1"\]\]/g, ((xx, Ox) => {
+              var rx;
+              const Kx = null === (rx = Hx.get(Ox)) || void 0 === rx ? void 0 : rx.object;
+              return Kx ? HH(Kx.values) : xx
+            })).replace(/\(_TypeOf\["([\w$]+)"\]\)\[[A-Za-z_$][\w$]*\]\[number\]/g, ((xx, Ox) => {
+              var rx, Kx;
+              const hx = null === (rx = Hx.get(Ox)) || void 0 === rx || null === (Kx = rx.object) || void 0 === Kx ? void 0 : Kx.values.map(vx);
+              return null !== hx && void 0 !== hx && hx.every((xx => null !== xx)) ? HH([...new Set(hx.flat())]) : xx
+            })).replace(/\(_TypeOf\["([\w$]+)"\]\)\[number\]/g, ((xx, Ox) => {
+              var rx;
+              const Kx = null === (rx = Hx.get(Ox)) || void 0 === rx ? void 0 : rx.members;
+              return Kx ? HH(Kx) : xx
+            })).replace(/keyof _TypeOf\["([\w$]+)"\]/g, ((xx, Ox) => {
+              var rx;
+              const Kx = null === (rx = Hx.get(Ox)) || void 0 === rx ? void 0 : rx.object;
+              return Kx ? HH(Kx.keys) : xx
+            })).replace(/_TypeOf\["([\w$]+)"\]/g, ((xx, Ox) => {
+              var rx, Kx;
+              return null !== (rx = null === (Kx = Hx.get(Ox)) || void 0 === Kx ? void 0 : Kx.text) && void 0 !== rx ? rx : xx
             }))
-          }(ss.lines.join("\n").replace(/^export\s+(?:declare\s+)?/, ""), Qs);
-          return [ss.doc, fs].filter(Boolean).join("\n").replace(/\\(`|\$\{)/g, "$1").replace(/ +\n/g, "\n")
+          }(xx.lines.join("\n").replace(/^export\s+(?:declare\s+)?/, ""), Hx);
+          return [xx.doc, Ox].filter(Boolean).join("\n").replace(/\\(`|\$\{)/g, "$1").replace(/ +\n/g, "\n")
         }
 
-        function DQ(ss) {
-          const Qs = sQ(ss),
-            fs = function(ss) {
-              const Qs = new Map,
-                fs = ss.find((ss => "_TypeOf" === ss.name));
-              let Ts = null;
-              const ws = () => {
-                if (Ts) {
-                  const ss = Ts.lines.join("\n");
-                  Qs.set(Ts.name, {
-                    text: ss,
-                    members: QQ(ss),
-                    object: fQ(ss)
+        function rH(xx) {
+          const Hx = yx(xx),
+            Ox = function(xx) {
+              const Hx = new Map,
+                Ox = xx.find((xx => "_TypeOf" === xx.name));
+              let rx = null;
+              const Kx = () => {
+                if (rx) {
+                  const xx = rx.lines.join("\n");
+                  Hx.set(rx.name, {
+                    text: xx,
+                    members: vx(xx),
+                    object: xH(xx)
                   })
                 }
               };
-              for (const Ds of fs.lines.slice(1, -1)) {
-                const ss = Ds.match(/^\t([\w$]+): (.+)$/);
-                ss ? (ws(), Ts = {
-                  name: ss[1],
-                  lines: [ss[2]]
-                }) : Ts && Ts.lines.push(Ds.replace(/^\t/, ""))
+              for (const hx of Ox.lines.slice(1, -1)) {
+                const xx = hx.match(/^\t([\w$]+): (.+)$/);
+                xx ? (Kx(), rx = {
+                  name: xx[1],
+                  lines: [xx[2]]
+                }) : rx && rx.lines.push(hx.replace(/^\t/, ""))
               }
-              return ws(), Qs
-            }(Qs),
-            Ts = new Map;
-          for (const ws of Qs) Rs.has(ws.name) || Ts.has(ws.name) || Ts.set(ws.name, wQ(ws, fs));
-          return Ts
+              return Kx(), Hx
+            }(Hx),
+            rx = new Map;
+          for (const Kx of Hx) Zx.has(Kx.name) || rx.has(Kx.name) || rx.set(Kx.name, OH(Kx, Ox));
+          return rx
         }
-        let KQ, lQ, FQ;
+        let KH, hH, cH;
 
-        function vQ() {
-          return lQ ??= function(ss) {
-            const Qs = sQ(ss).find((ss => "GameApi" === ss.name)),
-              fs = new Map,
-              Ts = Qs.lines;
-            for (let Ds = 0; Ds < Ts.length; Ds++) {
-              var ws;
-              if (!Ts[Ds].trimStart().startsWith("/**")) continue;
-              const ss = Ds;
-              for (; Ds < Ts.length && !Ts[Ds].includes("*/");) Ds++;
-              const Qs = null === (ws = Ts[Ds + 1]) || void 0 === ws ? void 0 : ws.match(/^\s*([A-Za-z_$][\w$]*)\s*[<(]/);
-              if (!Qs) continue;
-              let Ks = null;
-              const ls = [];
-              let Fs = "description",
-                vs = !1;
-              for (const fs of Ts.slice(ss, Ds + 1).join("\n").split("\n").map((ss => ss.replace(/^\s*\/\*\*\s?/, "").replace(/\s*\*\/\s*$/, "").replace(/^\s*\*\s?/, "").replace(/\\(`|\$\{)/g, "$1")))) {
-                const ss = fs.match(/^@deprecated\s*(?:-\s*)?(.*)$/);
-                ss ? (Ks = ss[1].trim(), Fs = "deprecation") : fs.startsWith("@") ? (Fs = "otherTag", vs = !0) : "" === fs.trim() ? vs || (Fs = "description", ls.push(fs)) : "deprecation" !== Fs || /^[A-Z]/.test(fs.trim()) ? "otherTag" !== Fs && (Fs = "description", ls.push(fs)) : Ks = `${Ks} ${fs.trim()}`.trim()
+        function JH() {
+          return hH ??= function(xx) {
+            const Hx = yx(xx).find((xx => "GameApi" === xx.name)),
+              Ox = new Map,
+              rx = Hx.lines;
+            for (let hx = 0; hx < rx.length; hx++) {
+              var Kx;
+              if (!rx[hx].trimStart().startsWith("/**")) continue;
+              const xx = hx;
+              for (; hx < rx.length && !rx[hx].includes("*/");) hx++;
+              const Hx = null === (Kx = rx[hx + 1]) || void 0 === Kx ? void 0 : Kx.match(/^\s*([A-Za-z_$][\w$]*)\s*[<(]/);
+              if (!Hx) continue;
+              let cx = null;
+              const Jx = [];
+              let tx = "description",
+                Sx = !1;
+              for (const Ox of rx.slice(xx, hx + 1).join("\n").split("\n").map((xx => xx.replace(/^\s*\/\*\*\s?/, "").replace(/\s*\*\/\s*$/, "").replace(/^\s*\*\s?/, "").replace(/\\(`|\$\{)/g, "$1")))) {
+                const xx = Ox.match(/^@deprecated\s*(?:-\s*)?(.*)$/);
+                xx ? (cx = xx[1].trim(), tx = "deprecation") : Ox.startsWith("@") ? (tx = "otherTag", Sx = !0) : "" === Ox.trim() ? Sx || (tx = "description", Jx.push(Ox)) : "deprecation" !== tx || /^[A-Z]/.test(Ox.trim()) ? "otherTag" !== tx && (tx = "description", Jx.push(Ox)) : cx = `${cx} ${Ox.trim()}`.trim()
               }
-              fs.set(Qs[1], {
-                deprecation: Ks,
-                description: ls.join("\n").trim()
+              Ox.set(Hx[1], {
+                deprecation: cx,
+                description: Jx.join("\n").trim()
               })
             }
-            return fs
-          }(Ws.default), lQ
+            return Ox
+          }(wx.default), hH
         }
 
-        function UQ() {
-          if (!FQ) {
-            FQ = new Map;
-            for (const ss of qs) {
-              const Qs = (0, ks.x)(Es(ss)).flatMap((ss => ss.blocks));
-              for (const ss of (0, ks.p)(Qs))
-                if ("ts" === ss.lang || "typescript" === ss.lang)
-                  for (const [Qs, fs] of Ls(ss.code)) FQ.set(Qs, fs)
+        function tH() {
+          if (!cH) {
+            cH = new Map;
+            for (const xx of lx) {
+              const Hx = (0, Yx.t)(Rx(xx)).flatMap((xx => xx.blocks));
+              for (const xx of (0, Yx.k)(Hx))
+                if ("ts" === xx.lang || "typescript" === xx.lang)
+                  for (const [Hx, Ox] of dx(xx.code)) cH.set(Hx, Ox)
             }
-            for (const [ss, Qs] of(KQ ??= DQ(Ws.default), KQ)) FQ.has(ss) || FQ.set(ss, Qs)
+            for (const [xx, Hx] of(KH ??= rH(wx.default), KH)) cH.has(xx) || cH.set(xx, Hx)
           }
-          return FQ
+          return cH
         }
-        const HQ = {
+        const SH = {
           BlockName: "blockNames",
           BlockNameOrId: "blockNames",
           ItemName: "itemNames",
@@ -761,332 +761,332 @@ export const modules = {
           VehicleSetting: "vehicleSettings",
           SettableVehicleSetting: "vehicleSettings"
         };
-        let aQ;
+        let DH;
 
-        function BQ() {
-          if (!aQ) {
-            aQ = new Map;
-            for (const ss of qs)
-              if (ds(ss.layout))
-                for (const Qs of Es(ss).sections) aQ.has(Qs.heading.text) || aQ.set(Qs.heading.text, {
-                  pageId: ss.id,
-                  anchor: Qs.heading.anchor
+        function oH() {
+          if (!DH) {
+            DH = new Map;
+            for (const xx of lx)
+              if (Gx(xx.layout))
+                for (const Hx of Rx(xx).sections) DH.has(Hx.heading.text) || DH.set(Hx.heading.text, {
+                  pageId: xx.id,
+                  anchor: Hx.heading.anchor
                 })
           }
-          return aQ
+          return DH
         }
 
-        function OQ(ss) {
-          const Qs = ss.trim().match(/^(?:api\.)?([A-Za-z_$][\w$]*)(?:\(.*\))?$/);
-          return Qs ? BQ().get(Qs[1]) : void 0
+        function iH(xx) {
+          const Hx = xx.trim().match(/^(?:api\.)?([A-Za-z_$][\w$]*)(?:\(.*\))?$/);
+          return Hx ? oH().get(Hx[1]) : void 0
         }
-        var AQ = fs(1355);
-        const MQ = (0, Ts.createContext)("/docs"),
-          yQ = (0, Ts.createContext)(null),
-          eQ = (0, Ts.createContext)(!1),
-          nQ = /#(?=\d*[a-fA-F])[0-9a-fA-F]{6}\b/g;
+        var XH = Ox(1480);
+        const IH = (0, rx.createContext)("/docs"),
+          jH = (0, rx.createContext)(null),
+          NH = (0, rx.createContext)(!1),
+          AH = /#(?=\d*[a-fA-F])[0-9a-fA-F]{6}\b/g;
 
-        function NQ(ss) {
-          const Qs = ss.match(/^["']?(#[0-9a-fA-F]{6})["']?$/);
-          return Qs ? Qs[1] : null
+        function fH(xx) {
+          const Hx = xx.match(/^["']?(#[0-9a-fA-F]{6})["']?$/);
+          return Hx ? Hx[1] : null
         }
 
-        function cQ(ss) {
+        function TH(xx) {
           let {
-            colour: Qs
-          } = ss;
-          return (0, Os.jsx)("span", {
+            colour: Hx
+          } = xx;
+          return (0, Ix.jsx)("span", {
             className: "DocsColourSwatch",
             style: {
-              background: Qs
+              background: Hx
             },
             "aria-hidden": "true"
           })
         }
 
-        function GQ(ss) {
-          const Qs = [];
-          let fs = 0;
-          for (const Ts of ss.matchAll(nQ)) Qs.push(ss.slice(fs, Ts.index), (0, Os.jsx)(cQ, {
-            colour: Ts[0]
-          }), Ts[0]), fs = Ts.index + Ts[0].length;
-          return Qs.push(ss.slice(fs)), Qs
+        function aH(xx) {
+          const Hx = [];
+          let Ox = 0;
+          for (const rx of xx.matchAll(AH)) Hx.push(xx.slice(Ox, rx.index), (0, Ix.jsx)(TH, {
+            colour: rx[0]
+          }), rx[0]), Ox = rx.index + rx[0].length;
+          return Hx.push(xx.slice(Ox)), Hx
         }
 
-        function jQ(ss) {
+        function PH(xx) {
           let {
-            href: Qs,
-            children: fs
-          } = ss;
-          const ws = (0, Ts.useContext)(MQ);
-          if (Qs.startsWith("#")) {
-            const ss = Ys(Qs);
-            if (ss) return (0, Os.jsx)(Ks.b, {
-              to: bs(ws, ss.page, ss.anchor),
-              children: (0, Os.jsx)(eQ.Provider, {
+            href: Hx,
+            children: Ox
+          } = xx;
+          const Kx = (0, rx.useContext)(IH);
+          if (Hx.startsWith("#")) {
+            const xx = qx(Hx);
+            if (xx) return (0, Ix.jsx)(cx.b, {
+              to: Vx(Kx, xx.page, xx.anchor),
+              children: (0, Ix.jsx)(NH.Provider, {
                 value: !0,
-                children: fs
+                children: Ox
               })
             })
           }
-          return (0, Os.jsx)("a", {
-            href: Qs,
+          return (0, Ix.jsx)("a", {
+            href: Hx,
             target: "_blank",
             rel: "noopener noreferrer",
-            children: (0, Os.jsx)(eQ.Provider, {
+            children: (0, Ix.jsx)(NH.Provider, {
               value: !0,
-              children: fs
+              children: Ox
             })
           })
         }
 
-        function CQ(ss) {
+        function zH(xx) {
           let {
-            code: Qs
-          } = ss;
-          const fs = (0, Ts.useContext)(MQ);
-          if ((0, Ts.useContext)(eQ)) return (0, Os.jsx)("code", {
+            code: Hx
+          } = xx;
+          const Ox = (0, rx.useContext)(IH);
+          if ((0, rx.useContext)(NH)) return (0, Ix.jsx)("code", {
             className: "DocsInlineCode",
-            children: Qs
+            children: Hx
           });
-          if (UQ().has(Qs)) return (0, Os.jsx)(LQ, {
-            type: Qs
+          if (tH().has(Hx)) return (0, Ix.jsx)(uH, {
+            type: Hx
           });
-          const ws = OQ(Qs);
-          if (ws) return (0, Os.jsx)(Ks.b, {
+          const Kx = iH(Hx);
+          if (Kx) return (0, Ix.jsx)(cx.b, {
             className: "DocsInlineCode DocsSymbolLink",
-            to: bs(fs, is(ws.pageId), ws.anchor),
-            children: Qs
+            to: Vx(Ox, px(Kx.pageId), Kx.anchor),
+            children: Hx
           });
-          const Ds = NQ(Qs);
-          return (0, Os.jsxs)("code", {
+          const hx = fH(Hx);
+          return (0, Ix.jsxs)("code", {
             className: "DocsInlineCode",
-            children: [Ds && (0, Os.jsx)(cQ, {
-              colour: Ds
-            }), Qs]
+            children: [hx && (0, Ix.jsx)(TH, {
+              colour: hx
+            }), Hx]
           })
         }
 
-        function kQ(ss) {
+        function WH(xx) {
           let {
-            text: Qs
-          } = ss;
-          const fs = [];
-          let ws = 0;
-          for (const Ts of Qs.matchAll(ks.i)) {
-            Ts.index > ws && fs.push(...GQ(Qs.slice(ws, Ts.index)));
-            const [, ss, Ds, Ks, ls, Fs] = Ts;
-            ss ? fs.push((0, Os.jsx)(CQ, {
-              code: (0, ks.r)(ss, Ds)
-            })) : Ks ? fs.push((0, Os.jsx)("strong", {
-              children: (0, Os.jsx)(kQ, {
-                text: Ks
+            text: Hx
+          } = xx;
+          const Ox = [];
+          let Kx = 0;
+          for (const rx of Hx.matchAll(Yx.g)) {
+            rx.index > Kx && Ox.push(...aH(Hx.slice(Kx, rx.index)));
+            const [, xx, hx, cx, Jx, tx] = rx;
+            xx ? Ox.push((0, Ix.jsx)(zH, {
+              code: (0, Yx.l)(xx, hx)
+            })) : cx ? Ox.push((0, Ix.jsx)("strong", {
+              children: (0, Ix.jsx)(WH, {
+                text: cx
               })
-            })) : fs.push((0, Os.jsx)(jQ, {
-              href: Fs,
-              children: (0, Os.jsx)(kQ, {
-                text: ls
+            })) : Ox.push((0, Ix.jsx)(PH, {
+              href: tx,
+              children: (0, Ix.jsx)(WH, {
+                text: Jx
               })
-            })), ws = Ts.index + Ts[0].length
+            })), Kx = rx.index + rx[0].length
           }
-          return ws < Qs.length && fs.push(...GQ(Qs.slice(ws))), (0, Os.jsx)(Os.Fragment, {
-            children: fs.map(((ss, Qs) => (0, Os.jsx)(Ts.Fragment, {
-              children: ss
-            }, Qs)))
+          return Kx < Hx.length && Ox.push(...aH(Hx.slice(Kx))), (0, Ix.jsx)(Ix.Fragment, {
+            children: Ox.map(((xx, Hx) => (0, Ix.jsx)(rx.Fragment, {
+              children: xx
+            }, Hx)))
           })
         }
-        const hQ = /("[^"]*"|'[^']*'|`[^`]*`)|([A-Za-z_$][\w$]*)|(\d+(?:\.\d+)?)|(\s+)|([^\w\s"'`$]+)/g,
-          ZQ = new Set(["string", "number", "boolean", "null", "undefined", "void", "any", "unknown", "never", "object", "true", "false", "keyof", "typeof", "in", "extends", "readonly"]);
+        const YH = /("[^"]*"|'[^']*'|`[^`]*`)|([A-Za-z_$][\w$]*)|(\d+(?:\.\d+)?)|(\s+)|([^\w\s"'`$]+)/g,
+          FH = new Set(["string", "number", "boolean", "null", "undefined", "void", "any", "unknown", "never", "object", "true", "false", "keyof", "typeof", "in", "extends", "readonly"]);
 
-        function LQ(ss) {
+        function uH(xx) {
           let {
-            type: Qs
-          } = ss;
-          const fs = UQ(),
-            ws = [];
-          for (const Ts of Qs.trim().matchAll(hQ)) {
-            const [ss, Qs, Ds, Ks, ls] = Ts;
-            Qs ? ws.push((0, Os.jsx)("span", {
+            type: Hx
+          } = xx;
+          const Ox = tH(),
+            Kx = [];
+          for (const rx of Hx.trim().matchAll(YH)) {
+            const [xx, Hx, hx, cx, Jx] = rx;
+            Hx ? Kx.push((0, Ix.jsx)("span", {
               className: "DocsTypeString",
-              children: ss
-            })) : Ds && fs.has(Ds) ? ws.push((0, Os.jsx)(rQ, {
-              name: Ds,
-              definition: fs.get(Ds)
-            })) : Ds ? ws.push((0, Os.jsx)("span", {
-              className: ZQ.has(Ds) ? "DocsTypeKeyword" : "DocsTypeName",
-              children: ss
-            })) : Ks ? ws.push((0, Os.jsx)("span", {
+              children: xx
+            })) : hx && Ox.has(hx) ? Kx.push((0, Ix.jsx)(MH, {
+              name: hx,
+              definition: Ox.get(hx)
+            })) : hx ? Kx.push((0, Ix.jsx)("span", {
+              className: FH.has(hx) ? "DocsTypeKeyword" : "DocsTypeName",
+              children: xx
+            })) : cx ? Kx.push((0, Ix.jsx)("span", {
               className: "DocsTypeNumber",
-              children: ss
-            })) : ls ? ws.push(" ") : ws.push((0, Os.jsx)("span", {
+              children: xx
+            })) : Jx ? Kx.push(" ") : Kx.push((0, Ix.jsx)("span", {
               className: "DocsTypePunctuation",
-              children: ss
+              children: xx
             }))
           }
-          return (0, Os.jsx)("code", {
+          return (0, Ix.jsx)("code", {
             className: "DocsInlineCode DocsTypeText",
-            children: ws.map(((ss, Qs) => (0, Os.jsx)(Ts.Fragment, {
-              children: ss
-            }, Qs)))
+            children: Kx.map(((xx, Hx) => (0, Ix.jsx)(rx.Fragment, {
+              children: xx
+            }, Hx)))
           })
         }
-        const dQ = 480,
-          tQ = 6;
-        let JQ = 0;
+        const dH = 480,
+          GH = 6;
+        let bH = 0;
 
-        function rQ(ss) {
+        function MH(xx) {
           let {
-            name: Qs,
-            definition: fs
-          } = ss;
-          const ws = (0, Ts.useContext)(MQ),
-            Ds = HQ[Qs],
-            ls = (0, Ts.useRef)(null),
-            Fs = (0, Ts.useRef)(null),
-            Us = (0, Ts.useRef)(null),
-            [Hs, as] = (0, Ts.useState)(!1),
-            [Bs, As] = (0, Ts.useState)(null),
-            ys = (0, Ts.useRef)(),
-            es = (0, Ts.useContext)(yQ),
-            [ns] = (0, Ts.useState)((() => "DocsTypePopover-" + JQ++)),
-            Ns = () => {
-              clearTimeout(ys.current), as(!0)
+            name: Hx,
+            definition: Ox
+          } = xx;
+          const Kx = (0, rx.useContext)(IH),
+            hx = SH[Hx],
+            Jx = (0, rx.useRef)(null),
+            tx = (0, rx.useRef)(null),
+            Dx = (0, rx.useRef)(null),
+            [ox, ix] = (0, rx.useState)(!1),
+            [Xx, jx] = (0, rx.useState)(null),
+            Ax = (0, rx.useRef)(),
+            fx = (0, rx.useContext)(jH),
+            [Tx] = (0, rx.useState)((() => "DocsTypePopover-" + bH++)),
+            ax = () => {
+              clearTimeout(Ax.current), ix(!0)
             },
-            cs = () => {
-              clearTimeout(ys.current), ys.current = setTimeout((() => {
-                as(!1)
+            Px = () => {
+              clearTimeout(Ax.current), Ax.current = setTimeout((() => {
+                ix(!1)
               }), 120)
             };
-          return (0, Ts.useEffect)((() => {
-            if (!Hs) return;
-            const ss = ss => {
-              if ("Escape" === ss.key) {
-                var Qs, fs;
-                if (null !== (Qs = Fs.current) && void 0 !== Qs && Qs.contains(document.activeElement)) null === (fs = ls.current) || void 0 === fs || fs.focus();
-                as(!1)
+          return (0, rx.useEffect)((() => {
+            if (!ox) return;
+            const xx = xx => {
+              if ("Escape" === xx.key) {
+                var Hx, Ox;
+                if (null !== (Hx = tx.current) && void 0 !== Hx && Hx.contains(document.activeElement)) null === (Ox = Jx.current) || void 0 === Ox || Ox.focus();
+                ix(!1)
               }
             };
-            return document.addEventListener("keydown", ss), () => {
-              document.removeEventListener("keydown", ss)
+            return document.addEventListener("keydown", xx), () => {
+              document.removeEventListener("keydown", xx)
             }
-          }), [Hs]), (0, Ts.useEffect)((() => () => {
-            clearTimeout(ys.current)
-          }), []), (0, Ts.useLayoutEffect)((() => {
-            if (!Hs || !ls.current || !Fs.current) return void As(null);
-            const ss = ls.current.getBoundingClientRect(),
-              Qs = Fs.current.offsetHeight,
-              fs = Math.min(dQ, window.innerWidth - 32),
-              Ts = Math.min(Math.max(16, ss.left), window.innerWidth - fs - 16),
-              ws = ss.bottom + tQ + Qs < window.innerHeight;
-            As({
-              left: Ts,
-              top: ws ? ss.bottom + tQ : Math.max(16, ss.top - tQ - Qs)
+          }), [ox]), (0, rx.useEffect)((() => () => {
+            clearTimeout(Ax.current)
+          }), []), (0, rx.useLayoutEffect)((() => {
+            if (!ox || !Jx.current || !tx.current) return void jx(null);
+            const xx = Jx.current.getBoundingClientRect(),
+              Hx = tx.current.offsetHeight,
+              Ox = Math.min(dH, window.innerWidth - 32),
+              rx = Math.min(Math.max(16, xx.left), window.innerWidth - Ox - 16),
+              Kx = xx.bottom + GH + Hx < window.innerHeight;
+            jx({
+              left: rx,
+              top: Kx ? xx.bottom + GH : Math.max(16, xx.top - GH - Hx)
             })
-          }), [Hs]), (0, Os.jsxs)(Os.Fragment, {
-            children: [(0, Os.jsx)("button", {
+          }), [ox]), (0, Ix.jsxs)(Ix.Fragment, {
+            children: [(0, Ix.jsx)("button", {
               type: "button",
-              ref: ls,
+              ref: Jx,
               className: "DocsTypeLink",
-              "aria-expanded": Hs,
-              "aria-describedby": Hs ? ns : void 0,
-              onMouseEnter: Ns,
-              onMouseLeave: cs,
-              onFocus: Ns,
-              onBlur: cs,
-              onKeyDown: ss => {
-                "Tab" === ss.key && !ss.shiftKey && Us.current && (ss.preventDefault(), Us.current.focus())
+              "aria-expanded": ox,
+              "aria-describedby": ox ? Tx : void 0,
+              onMouseEnter: ax,
+              onMouseLeave: Px,
+              onFocus: ax,
+              onBlur: Px,
+              onKeyDown: xx => {
+                "Tab" === xx.key && !xx.shiftKey && Dx.current && (xx.preventDefault(), Dx.current.focus())
               },
-              onClick: Ns,
-              children: Qs
-            }), Hs && (0, vs.createPortal)((0, Os.jsxs)("span", {
-              ref: Fs,
-              id: ns,
+              onClick: ax,
+              children: Hx
+            }), ox && (0, Sx.createPortal)((0, Ix.jsxs)("span", {
+              ref: tx,
+              id: Tx,
               className: "DocsTypePopover",
               role: "tooltip",
-              style: Bs ? {
-                left: Bs.left,
-                top: Bs.top,
-                maxWidth: dQ
+              style: Xx ? {
+                left: Xx.left,
+                top: Xx.top,
+                maxWidth: dH
               } : {
                 visibility: "hidden"
               },
-              onMouseEnter: Ns,
-              onMouseLeave: cs,
-              onFocus: Ns,
-              onBlur: cs,
-              children: [(0, Os.jsxs)("span", {
+              onMouseEnter: ax,
+              onMouseLeave: Px,
+              onFocus: ax,
+              onBlur: Px,
+              children: [(0, Ix.jsxs)("span", {
                 className: "DocsTypePopoverHeader",
-                children: [(0, Os.jsx)("span", {
+                children: [(0, Ix.jsx)("span", {
                   className: "DocsTypePopoverTitle",
-                  children: Qs
-                }), Ds && (0, Os.jsxs)(Ks.b, {
-                  ref: Us,
+                  children: Hx
+                }), hx && (0, Ix.jsxs)(cx.b, {
+                  ref: Dx,
                   className: "DocsTypePopoverLink",
-                  to: bs(ws, is(Ds)),
+                  to: Vx(Kx, px(hx)),
                   onClick: () => {
-                    as(!1)
+                    ix(!1)
                   },
-                  onKeyDown: ss => {
-                    if ("Tab" === ss.key) {
-                      var Qs;
-                      if (ss.preventDefault(), ss.shiftKey || !ls.current || ! function(ss, Qs) {
-                          const fs = [...document.querySelectorAll(AQ.b)],
-                            Ts = fs.slice(fs.indexOf(ss) + 1).find((ss => ss.getClientRects().length > 0 && !(null !== Qs && void 0 !== Qs && Qs.contains(ss))));
-                          return null === Ts || void 0 === Ts || Ts.focus(), void 0 !== Ts
-                        }(ls.current, Fs.current)) null === (Qs = ls.current) || void 0 === Qs || Qs.focus();
-                      ss.shiftKey || as(!1)
+                  onKeyDown: xx => {
+                    if ("Tab" === xx.key) {
+                      var Hx;
+                      if (xx.preventDefault(), xx.shiftKey || !Jx.current || ! function(xx, Hx) {
+                          const Ox = [...document.querySelectorAll(XH.b)],
+                            rx = Ox.slice(Ox.indexOf(xx) + 1).find((xx => xx.getClientRects().length > 0 && !(null !== Hx && void 0 !== Hx && Hx.contains(xx))));
+                          return null === rx || void 0 === rx || rx.focus(), void 0 !== rx
+                        }(Jx.current, tx.current)) null === (Hx = Jx.current) || void 0 === Hx || Hx.focus();
+                      xx.shiftKey || ix(!1)
                     }
                   },
-                  children: [is(Ds).title, (0, Os.jsx)(Ms, {
+                  children: [px(hx).title, (0, Ix.jsx)(Nx, {
                     name: "arrow-right"
                   })]
                 })]
-              }), (0, Os.jsx)(Cs, {
+              }), (0, Ix.jsx)(Wx, {
                 lang: "ts",
-                code: fs,
+                code: Ox,
                 compact: !0
               })]
-            }), null !== es && void 0 !== es ? es : document.body)]
+            }), null !== fx && void 0 !== fx ? fx : document.body)]
           })
         }
-        var uQ = fs(192),
-          IQ = fs(5897),
-          pQ = fs(5899),
-          xQ = fs(5905);
-        const qQ = {
+        var QH = Ox(212),
+          mH = Ox(5925),
+          sH = Ox(5928),
+          nH = Ox(5930);
+        const lH = {
           progressBar: {
-            Wf: 30,
-            Xf: .075,
-            Rf: 5,
-            Pf: !1,
+            LO: 30,
+            VO: .075,
+            wO: 5,
+            BO: !1,
             description: [{
               str: "Click repeatedly to complete!"
             }],
-            Sf: "fa-solid fa-computer-mouse",
+            ZO: "fa-solid fa-computer-mouse",
             scale: 3,
             rotation: 15
           },
           timedClick: {
-            QT: 3e3,
+            CO: 3e3,
             icon: "fa-solid fa-computer-mouse",
             label: [{
               str: "Click to complete the QTE!"
             }],
-            fT: !0,
+            kO: !0,
             scale: 3,
             rotation: 15,
-            TT: !1
+            yO: !1
           },
           gravityBar: {
-            Wf: 30,
-            DT: .25,
-            KT: 3,
-            lT: .8,
+            LO: 30,
+            Hr: .25,
+            rr: 3,
+            Kr: .8,
             gravity: 1,
-            FT: 1.5,
-            vT: 8,
-            UT: 4,
-            Pf: !1,
+            hr: 1.5,
+            cr: 8,
+            Jr: 4,
+            BO: !1,
             description: [{
               str: "Hold to catch!"
             }],
@@ -1094,7 +1094,7 @@ export const modules = {
           },
           precisionBar: {
             speed: .5,
-            aT: .15,
+            Sr: .15,
             label: [{
               str: "Click when the marker is within the green zone."
             }],
@@ -1103,30 +1103,30 @@ export const modules = {
             rotation: 0
           },
           rhythmClick: {
-            AT: 5,
-            MT: 1200,
-            yT: .15,
-            eT: 3,
+            ir: 5,
+            Xr: 1200,
+            Ir: .15,
+            jr: 3,
             label: [{
               str: "Click when the circles align!"
             }],
             icon: ""
           }
         };
-        var mQ = fs(340),
-          iQ = fs(2216);
+        var eH = Ox(390),
+          pH = Ox(2389);
 
-        function VQ(ss) {
-          return ss.startsWith("fa-")
+        function EH(xx) {
+          return xx.startsWith("fa-")
         }
-        const EQ = {
+        const RH = {
             text: "Text",
             icon: "Icon",
             progressBar: "Progress bar",
             keyBinding: "Key binding",
             other: "Other"
           },
-          zQ = {
+          UH = {
             text: "Text",
             icon: {
               icon: "Pixelated Heart"
@@ -1141,10 +1141,10 @@ export const modules = {
             }
           };
 
-        function YQ(ss) {
-          return "string" === typeof ss ? "text" : "entityName" in ss || "translationKey" in ss ? "other" : (0, mQ.Pb)(ss) ? "progressBar" : (0, mQ.Nb)(ss) ? "keyBinding" : "icon" in ss ? "icon" : "str" in ss && "string" === typeof ss.str ? "text" : "other"
+        function qH(xx) {
+          return "string" === typeof xx ? "text" : "entityName" in xx || "translationKey" in xx ? "other" : (0, eH.xb)(xx) ? "progressBar" : (0, eH.tb)(xx) ? "keyBinding" : "icon" in xx ? "icon" : "str" in xx && "string" === typeof xx.str ? "text" : "other"
         }
-        const gQ = [{
+        const LH = [{
             path: ["style", "color"],
             label: "Colour",
             field: {
@@ -1182,7 +1182,7 @@ export const modules = {
             },
             defaultText: "1"
           }],
-          bQ = {
+          VH = {
             text: [{
               path: ["str"],
               label: "Text",
@@ -1191,7 +1191,7 @@ export const modules = {
                 multiline: !0
               },
               isRequired: !0
-            }, ...gQ],
+            }, ...LH],
             icon: [{
               path: ["icon"],
               label: "Icon",
@@ -1262,360 +1262,360 @@ export const modules = {
               label: "Action",
               field: {
                 kind: "choice",
-                options: iQ.l
+                options: pH.i
               },
               isRequired: !0
-            }, ...gQ],
+            }, ...LH],
             other: []
           };
 
-        function WQ(ss) {
-          return "string" === typeof ss ? {
-            str: ss
-          } : ss
+        function wH(xx) {
+          return "string" === typeof xx ? {
+            str: xx
+          } : xx
         }
 
-        function XQ(ss, Qs) {
-          let fs = WQ(ss);
-          for (const Ts of Qs) fs = fs && "object" === typeof fs ? fs[Ts] : void 0;
-          return fs
+        function BH(xx, Hx) {
+          let Ox = wH(xx);
+          for (const rx of Hx) Ox = Ox && "object" === typeof Ox ? Ox[rx] : void 0;
+          return Ox
         }
 
-        function RQ(ss, Qs, fs) {
-          const Ts = (ss, ws) => {
-            var Ds;
-            const Ks = Qs[ws],
-              ls = {
-                ...ss
+        function ZH(xx, Hx, Ox) {
+          const rx = (xx, Kx) => {
+            var hx;
+            const cx = Hx[Kx],
+              Jx = {
+                ...xx
               };
-            if (ws === Qs.length - 1) return void 0 === fs ? delete ls[Ks] : ls[Ks] = fs, ls;
-            const Fs = Ts(null !== (Ds = ss[Ks]) && void 0 !== Ds ? Ds : {}, ws + 1);
-            return 0 === Object.keys(Fs).length ? delete ls[Ks] : ls[Ks] = Fs, ls
+            if (Kx === Hx.length - 1) return void 0 === Ox ? delete Jx[cx] : Jx[cx] = Ox, Jx;
+            const tx = rx(null !== (hx = xx[cx]) && void 0 !== hx ? hx : {}, Kx + 1);
+            return 0 === Object.keys(tx).length ? delete Jx[cx] : Jx[cx] = tx, Jx
           };
-          return function(ss) {
-            const Qs = Object.keys(ss);
-            return "string" === typeof ss.str && 1 === Qs.length ? ss.str : ss
-          }(Ts(WQ(ss), 0))
+          return function(xx) {
+            const Hx = Object.keys(xx);
+            return "string" === typeof xx.str && 1 === Hx.length ? xx.str : xx
+          }(rx(wH(xx), 0))
         }
 
-        function PQ(ss, Qs) {
-          const fs = YQ(ss),
-            Ts = bQ[fs].find((ss => ss.path.join(".") === Qs.join("."))),
-            ws = null !== Ts && void 0 !== Ts && Ts.isRequired && "other" !== fs ? XQ(zQ[fs], Qs) : void 0;
-          return RQ(ss, Qs, ws)
+        function gH(xx, Hx) {
+          const Ox = qH(xx),
+            rx = VH[Ox].find((xx => xx.path.join(".") === Hx.join("."))),
+            Kx = null !== rx && void 0 !== rx && rx.isRequired && "other" !== Ox ? BH(UH[Ox], Hx) : void 0;
+          return ZH(xx, Hx, Kx)
         }
 
-        function oQ(ss) {
-          switch (YQ(ss)) {
+        function CH(xx) {
+          switch (qH(xx)) {
             case "text":
-              return String(XQ(ss, ["str"]));
+              return String(BH(xx, ["str"]));
             case "icon":
-              return String(XQ(ss, ["icon"]));
+              return String(BH(xx, ["icon"]));
             case "progressBar":
-              return `${Math.round(100*Number(XQ(ss,["progress"])))}%`;
+              return `${Math.round(100*Number(BH(xx,["progress"])))}%`;
             case "keyBinding":
-              return String(XQ(ss, ["action"]));
+              return String(BH(xx, ["action"]));
             case "other":
-              return JSON.stringify(ss)
+              return JSON.stringify(xx)
           }
         }
-        const SQ = /^[A-Za-z_$][\w$]*$/;
+        const kH = /^[A-Za-z_$][\w$]*$/;
 
-        function sf(ss) {
-          if (Array.isArray(ss)) return `[${ss.map(sf).join(", ")}]`;
-          if (ss && "object" === typeof ss) {
-            const Qs = Object.entries(ss).map((ss => {
-              let [Qs, fs] = ss;
-              return `${SQ.test(Qs)?Qs:JSON.stringify(Qs)}: ${sf(fs)}`
+        function yH(xx) {
+          if (Array.isArray(xx)) return `[${xx.map(yH).join(", ")}]`;
+          if (xx && "object" === typeof xx) {
+            const Hx = Object.entries(xx).map((xx => {
+              let [Hx, Ox] = xx;
+              return `${kH.test(Hx)?Hx:JSON.stringify(Hx)}: ${yH(Ox)}`
             }));
-            return 0 === Qs.length ? "{}" : `{ ${Qs.join(", ")} }`
+            return 0 === Hx.length ? "{}" : `{ ${Hx.join(", ")} }`
           }
-          return JSON.stringify(ss)
+          return JSON.stringify(xx)
         }
 
-        function Qf(ss) {
-          const Qs = ss.map(sf),
-            fs = `[${Qs.join(", ")}]`;
-          return fs.length <= 60 ? fs : `[\n${Qs.map((ss=>`    ${ss},`)).join("\n")}\n]`
+        function vH(xx) {
+          const Hx = xx.map(yH),
+            Ox = `[${Hx.join(", ")}]`;
+          return Ox.length <= 60 ? Ox : `[\n${Hx.map((xx=>`    ${xx},`)).join("\n")}\n]`
         }
-        const ff = {
+        const xO = {
           "\n": "\\n",
           "\r": "\\r",
           "\t": "\\t"
         };
 
-        function Tf(ss) {
-          let Qs = "";
-          for (let ws = 0; ws < ss.length; ws++) {
-            const Ds = ss[ws];
-            if ("\\" === Ds) {
-              var fs;
-              const Ts = null !== (fs = ss[ws + 1]) && void 0 !== fs ? fs : "";
-              Qs += "'" === Ts ? "'" : Ds + Ts, ws++
-            } else if ('"' === Ds) Qs += '\\"';
+        function HO(xx) {
+          let Hx = "";
+          for (let Kx = 0; Kx < xx.length; Kx++) {
+            const hx = xx[Kx];
+            if ("\\" === hx) {
+              var Ox;
+              const rx = null !== (Ox = xx[Kx + 1]) && void 0 !== Ox ? Ox : "";
+              Hx += "'" === rx ? "'" : hx + rx, Kx++
+            } else if ('"' === hx) Hx += '\\"';
             else {
-              var Ts;
-              Qs += null !== (Ts = ff[Ds]) && void 0 !== Ts ? Ts : Ds
+              var rx;
+              Hx += null !== (rx = xO[hx]) && void 0 !== rx ? rx : hx
             }
           }
-          return `"${Qs}"`
+          return `"${Hx}"`
         }
 
-        function wf(ss) {
-          if ("string" === typeof ss) return !0;
-          if (!ss || "object" !== typeof ss || Array.isArray(ss)) return !1;
-          const Qs = ss;
-          return "ProgressBar" === Qs.type ? "number" === typeof Qs.progress : "StyledKeyBinding" === Qs.type ? iQ.l.includes(Qs.action) : "string" === typeof Qs.icon || "string" === typeof Qs.str || "string" === typeof Qs.entityName || "string" === typeof Qs.translationKey
+        function OO(xx) {
+          if ("string" === typeof xx) return !0;
+          if (!xx || "object" !== typeof xx || Array.isArray(xx)) return !1;
+          const Hx = xx;
+          return "ProgressBar" === Hx.type ? "number" === typeof Hx.progress : "StyledKeyBinding" === Hx.type ? pH.i.includes(Hx.action) : "string" === typeof Hx.icon || "string" === typeof Hx.str || "string" === typeof Hx.entityName || "string" === typeof Hx.translationKey
         }
 
-        function Df(ss) {
-          let Qs;
+        function rO(xx) {
+          let Hx;
           try {
-            Qs = function(ss) {
-              let Qs = "",
-                fs = "",
-                Ts = 0;
-              const ws = () => {
-                Qs += fs.replace(/([A-Za-z_$][\w$]*)\s*:/g, '"$1":').replace(/,(\s*[\]}])/g, "$1"), fs = ""
+            Hx = function(xx) {
+              let Hx = "",
+                Ox = "",
+                rx = 0;
+              const Kx = () => {
+                Hx += Ox.replace(/([A-Za-z_$][\w$]*)\s*:/g, '"$1":').replace(/,(\s*[\]}])/g, "$1"), Ox = ""
               };
-              for (; Ts < ss.length;) {
-                const Ds = ss.slice(Ts).search(/["'`]|\/\//);
-                if (-1 === Ds) {
-                  fs += ss.slice(Ts);
+              for (; rx < xx.length;) {
+                const hx = xx.slice(rx).search(/["'`]|\/\//);
+                if (-1 === hx) {
+                  Ox += xx.slice(rx);
                   break
                 }
-                fs += ss.slice(Ts, Ts + Ds);
-                const Ks = Ts + Ds,
-                  ls = ss[Ks];
-                if ("/" === ls) {
-                  const Qs = ss.indexOf("\n", Ks);
-                  Ts = -1 === Qs ? ss.length : Qs;
+                Ox += xx.slice(rx, rx + hx);
+                const cx = rx + hx,
+                  Jx = xx[cx];
+                if ("/" === Jx) {
+                  const Hx = xx.indexOf("\n", cx);
+                  rx = -1 === Hx ? xx.length : Hx;
                   continue
                 }
-                if (ws(), "`" === ls) throw new Error("Use quotes rather than template strings.");
-                let Fs = Ks + 1;
-                for (; Fs < ss.length && ss[Fs] !== ls;) Fs += "\\" === ss[Fs] ? 2 : 1;
-                if (Fs >= ss.length) throw new Error("A string is missing its closing quote.");
-                const vs = ss.slice(Ks + 1, Fs);
-                Qs += Tf(vs), Ts = Fs + 1
+                if (Kx(), "`" === Jx) throw new Error("Use quotes rather than template strings.");
+                let tx = cx + 1;
+                for (; tx < xx.length && xx[tx] !== Jx;) tx += "\\" === xx[tx] ? 2 : 1;
+                if (tx >= xx.length) throw new Error("A string is missing its closing quote.");
+                const Sx = xx.slice(cx + 1, tx);
+                Hx += HO(Sx), rx = tx + 1
               }
-              return ws(), JSON.parse(Qs)
-            }(ss.trim())
-          } catch (Ts) {
+              return Kx(), JSON.parse(Hx)
+            }(xx.trim())
+          } catch (rx) {
             return {
               parts: null,
-              error: Ts instanceof SyntaxError ? "This isn't a valid array yet." : Ts.message
+              error: rx instanceof SyntaxError ? "This isn't a valid array yet." : rx.message
             }
           }
-          if (!Array.isArray(Qs)) return {
+          if (!Array.isArray(Hx)) return {
             parts: null,
             error: 'Styled text is an array, e.g. ["Hello ", { str: "world" }]'
           };
-          const fs = Qs.findIndex((ss => !wf(ss)));
-          return -1 !== fs ? {
+          const Ox = Hx.findIndex((xx => !OO(xx)));
+          return -1 !== Ox ? {
             parts: null,
-            error: `Part ${fs+1} isn't one Bloxd draws: use a string, { str }, { icon }, a ProgressBar or a StyledKeyBinding.`
+            error: `Part ${Ox+1} isn't one Bloxd draws: use a string, { str }, { icon }, a ProgressBar or a StyledKeyBinding.`
           } : {
-            parts: Qs,
+            parts: Hx,
             error: null
           }
         }
-        const Kf = 1 / uQ.i.clientTicksPerSecond,
-          lf = 700,
-          Ff = {
+        const KO = 1 / QH.i.clientTicksPerSecond,
+          hO = 700,
+          cO = {
             type: null,
             parameters: null,
             state: null,
             isActive: !1
           },
-          vf = {
-            progressBar: qQ.progressBar.Sf,
-            timedClick: qQ.timedClick.icon,
-            gravityBar: qQ.gravityBar.icon,
-            precisionBar: qQ.precisionBar.icon,
-            rhythmClick: qQ.rhythmClick.icon
+          JO = {
+            progressBar: lH.progressBar.ZO,
+            timedClick: lH.timedClick.icon,
+            gravityBar: lH.gravityBar.icon,
+            precisionBar: lH.precisionBar.icon,
+            rhythmClick: lH.rhythmClick.icon
           };
 
-        function Uf(ss) {
+        function tO(xx) {
           let {
-            type: Qs
-          } = ss;
-          const [fs, ws] = (0, Ts.useState)("ready"), [Ks, ls] = (0, Ts.useState)(1), [Fs, vs] = (0, Ts.useState)(!0), Us = (0, Ts.useRef)(null), Hs = (0, Ts.useRef)(null), as = (0, Ts.useRef)(null), Bs = (0, Ts.useRef)(new Set), As = (0, Ts.useRef)(!1), ys = vf[Qs], es = (0, Ts.useMemo)((() => ({
+            type: Hx
+          } = xx;
+          const [Ox, Kx] = (0, rx.useState)("ready"), [cx, Jx] = (0, rx.useState)(1), [tx, Sx] = (0, rx.useState)(!0), Dx = (0, rx.useRef)(null), ox = (0, rx.useRef)(null), ix = (0, rx.useRef)(null), Xx = (0, rx.useRef)(new Set), jx = (0, rx.useRef)(!1), Ax = JO[Hx], fx = (0, rx.useMemo)((() => ({
             getState: () => {
-              var ss, Qs;
-              return null !== (ss = null === (Qs = as.current) || void 0 === Qs ? void 0 : Qs.getState()) && void 0 !== ss ? ss : Ff
+              var xx, Hx;
+              return null !== (xx = null === (Hx = ix.current) || void 0 === Hx ? void 0 : Hx.getState()) && void 0 !== xx ? xx : cO
             },
-            onFrame: ss => (Bs.current.add(ss), () => {
-              Bs.current.delete(ss)
+            onFrame: xx => (Xx.current.add(xx), () => {
+              Xx.current.delete(xx)
             })
           })), []);
-          (0, Ts.useEffect)((() => {
-            const ss = Us.current,
-              Qs = Hs.current;
-            if (!ss || !Qs) return;
-            const fs = new ResizeObserver((() => {
-              ls(ss.clientWidth / Math.max(1, Qs.offsetWidth))
+          (0, rx.useEffect)((() => {
+            const xx = Dx.current,
+              Hx = ox.current;
+            if (!xx || !Hx) return;
+            const Ox = new ResizeObserver((() => {
+              Jx(xx.clientWidth / Math.max(1, Hx.offsetWidth))
             }));
-            return fs.observe(ss), () => {
-              fs.disconnect()
+            return Ox.observe(xx), () => {
+              Ox.disconnect()
             }
-          }), []), (0, Ts.useEffect)((() => {
-            var ss;
-            if ("playing" !== fs) return;
-            let Ts = !1;
-            const Ds = new xQ.d[Qs](qQ[Qs], (ss => {
-              Ts = !0, vs(!1), ws(ss ? "succeeded" : "failed")
+          }), []), (0, rx.useEffect)((() => {
+            var xx;
+            if ("playing" !== Ox) return;
+            let rx = !1;
+            const hx = new nH.f[Hx](lH[Hx], (xx => {
+              rx = !0, Sx(!1), Kx(xx ? "succeeded" : "failed")
             }), (() => {}));
-            as.current = Ds;
-            let Ks = 0,
-              ls = performance.now(),
-              Fs = requestAnimationFrame((function ss(Qs) {
-                for (Ks += Math.min(.25, (Qs - ls) / 1e3), ls = Qs; Ks >= Kf && !Ts;) Ks -= Kf, Ds.handleTick(Kf);
-                for (const fs of Bs.current) fs();
-                Ts || (Fs = requestAnimationFrame(ss))
+            ix.current = hx;
+            let cx = 0,
+              Jx = performance.now(),
+              tx = requestAnimationFrame((function xx(Hx) {
+                for (cx += Math.min(.25, (Hx - Jx) / 1e3), Jx = Hx; cx >= KO && !rx;) cx -= KO, hx.handleTick(KO);
+                for (const Ox of Xx.current) Ox();
+                rx || (tx = requestAnimationFrame(xx))
               }));
-            return null === (ss = Us.current) || void 0 === ss || ss.focus({
+            return null === (xx = Dx.current) || void 0 === xx || xx.focus({
               preventScroll: !0
             }), () => {
-              cancelAnimationFrame(Fs), Ds.tearDown(), as.current = null, As.current = !1
+              cancelAnimationFrame(tx), hx.tearDown(), ix.current = null, jx.current = !1
             }
-          }), [fs, Qs]), (0, Ts.useEffect)((() => {
-            if (Fs) return;
-            const ss = setTimeout((() => {
-              vs(!0)
-            }), lf);
+          }), [Ox, Hx]), (0, rx.useEffect)((() => {
+            if (tx) return;
+            const xx = setTimeout((() => {
+              Sx(!0)
+            }), hO);
             return () => {
-              clearTimeout(ss)
+              clearTimeout(xx)
             }
-          }), [Fs]);
-          const ns = ss => {
-            var Qs;
-            "playing" === fs && As.current !== ss && (As.current = ss, null === (Qs = as.current) || void 0 === Qs || Qs.handleMouseInput(ss))
+          }), [tx]);
+          const Tx = xx => {
+            var Hx;
+            "playing" === Ox && jx.current !== xx && (jx.current = xx, null === (Hx = ix.current) || void 0 === Hx || Hx.handleMouseInput(xx))
           };
-          return (0, Os.jsxs)("div", {
+          return (0, Ix.jsxs)("div", {
             className: "DocsQteDemo",
-            children: [(0, Os.jsxs)("div", {
-              ref: Us,
-              className: Ds()("DocsQteStage", {
-                Playing: "playing" === fs
+            children: [(0, Ix.jsxs)("div", {
+              ref: Dx,
+              className: hx()("DocsQteStage", {
+                Playing: "playing" === Ox
               }),
-              tabIndex: "playing" === fs ? 0 : -1,
-              role: "playing" === fs ? "button" : void 0,
-              "aria-label": "playing" === fs ? `${Qs} quick time event: click or press Space` : void 0,
-              onPointerDown: ss => {
-                0 === ss.button && ns(!0)
+              tabIndex: "playing" === Ox ? 0 : -1,
+              role: "playing" === Ox ? "button" : void 0,
+              "aria-label": "playing" === Ox ? `${Hx} quick time event: click or press Space` : void 0,
+              onPointerDown: xx => {
+                0 === xx.button && Tx(!0)
               },
               onPointerUp: () => {
-                ns(!1)
+                Tx(!1)
               },
               onPointerLeave: () => {
-                ns(!1)
+                Tx(!1)
               },
               onPointerCancel: () => {
-                ns(!1)
+                Tx(!1)
               },
-              onKeyDown: ss => {
-                "playing" !== fs || " " !== ss.key && "Enter" !== ss.key || (ss.preventDefault(), ns(!0))
+              onKeyDown: xx => {
+                "playing" !== Ox || " " !== xx.key && "Enter" !== xx.key || (xx.preventDefault(), Tx(!0))
               },
-              onKeyUp: ss => {
-                "playing" !== fs || " " !== ss.key && "Enter" !== ss.key || ns(!1)
+              onKeyUp: xx => {
+                "playing" !== Ox || " " !== xx.key && "Enter" !== xx.key || Tx(!1)
               },
-              children: [(0, Os.jsx)("div", {
-                ref: Hs,
+              children: [(0, Ix.jsx)("div", {
+                ref: ox,
                 className: "DocsQteScreen",
                 style: {
-                  transform: `scale(${Ks})`
+                  transform: `scale(${cx})`
                 },
-                children: "playing" === fs && (0, Os.jsx)(pQ.d.Provider, {
-                  value: es,
-                  children: (0, Os.jsx)(IQ.d, {
+                children: "playing" === Ox && (0, Ix.jsx)(sH.d.Provider, {
+                  value: fx,
+                  children: (0, Ix.jsx)(mH.e, {
                     qte: {
-                      type: Qs,
-                      parameters: qQ[Qs]
+                      type: Hx,
+                      parameters: lH[Hx]
                     }
                   })
                 })
-              }), "playing" !== fs && (0, Os.jsxs)("div", {
+              }), "playing" !== Ox && (0, Ix.jsxs)("div", {
                 className: "DocsQteOverlay",
-                children: ["ready" !== fs && (0, Os.jsxs)("div", {
-                  className: Ds()("DocsQteResult", "succeeded" === fs ? "Succeeded" : "Failed"),
-                  children: [(0, Os.jsx)(Ms, {
-                    name: "succeeded" === fs ? "check" : "cross",
+                children: ["ready" !== Ox && (0, Ix.jsxs)("div", {
+                  className: hx()("DocsQteResult", "succeeded" === Ox ? "Succeeded" : "Failed"),
+                  children: [(0, Ix.jsx)(Nx, {
+                    name: "succeeded" === Ox ? "check" : "cross",
                     isTinted: !0
-                  }), (0, Os.jsx)("span", {
-                    children: "succeeded" === fs ? "Succeeded: onPlayerFinishQTE gets true" : "Failed: onPlayerFinishQTE gets false"
+                  }), (0, Ix.jsx)("span", {
+                    children: "succeeded" === Ox ? "Succeeded: onPlayerFinishQTE gets true" : "Failed: onPlayerFinishQTE gets false"
                   })]
-                }), (0, Os.jsxs)("button", {
+                }), (0, Ix.jsxs)("button", {
                   type: "button",
                   className: "DocsQtePlay",
-                  disabled: !Fs,
+                  disabled: !tx,
                   onClick: () => {
-                    ws("playing")
+                    Kx("playing")
                   },
-                  children: [(0, Os.jsx)(Ms, {
-                    name: "ready" === fs ? "play" : "replay"
-                  }), (0, Os.jsx)("span", {
-                    children: "ready" === fs ? `Try ${Qs}` : "Play again"
+                  children: [(0, Ix.jsx)(Nx, {
+                    name: "ready" === Ox ? "play" : "replay"
+                  }), (0, Ix.jsx)("span", {
+                    children: "ready" === Ox ? `Try ${Hx}` : "Play again"
                   })]
                 })]
               })]
-            }), ys && !VQ(ys) && (0, Os.jsxs)("p", {
+            }), Ax && !EH(Ax) && (0, Ix.jsxs)("p", {
               className: "DocsQteCaption",
-              children: ["The ", (0, Os.jsx)("code", {
-                children: ys
+              children: ["The ", (0, Ix.jsx)("code", {
+                children: Ax
               }), " icon is a Bloxd item, so it shows in game only."]
             })]
           })
         }
 
-        function Hf(ss) {
+        function SO(xx) {
           let {
-            level: Qs,
-            text: fs,
-            anchor: Ts,
-            className: ws
-          } = ss;
-          const Ks = `h${Math.min(Qs,6)}`;
-          return (0, Os.jsxs)(Ks, {
-                id: Ts,
-                className: Ds()("DocsHeading", ws),
-                children: [(0, Os.jsx)(kQ, {
-                      text: fs
-                    }), (0, Os.jsx)("a", {
+            level: Hx,
+            text: Ox,
+            anchor: rx,
+            className: Kx
+          } = xx;
+          const cx = `h${Math.min(Hx,6)}`;
+          return (0, Ix.jsxs)(cx, {
+                id: rx,
+                className: hx()("DocsHeading", Kx),
+                children: [(0, Ix.jsx)(WH, {
+                      text: Ox
+                    }), (0, Ix.jsx)("a", {
                         className: "DocsHeadingAnchor",
-                        href: `#${Ts}`,
-                        "aria-label": `Link to ${fs.replace(/`/g,"")}`,children:"#"})]})}function af(ss){let{items:Qs,ordered:fs}=ss;const Ts=fs?"ol":"ul";return(0,Os.jsx)(Ts,{className:"DocsList",children:Qs.map(((ss,Qs)=>(0,Os.jsxs)("li",{children:[(0,Os.jsx)(kQ,{text:ss.text}),ss.children.length>0&&(0,Os.jsx)(af,{items:ss.children,ordered:fs})]},Qs)))})}function Bf(ss){const Qs=ss[0],fs="paragraph"===(null===Qs||void 0===Qs?void 0:Qs.kind)?Qs.text.toLowerCase():"";return/^\*\*(warning|important|caution)/.test(fs)?"warning":/^\*\*(tip|prefer)/.test(fs)?"tip":"note"}function Of(ss){let{block:Qs}=ss;switch(Qs.kind){case"heading":return(0,Os.jsx)(Hf,{level:Qs.level,text:Qs.text,anchor:Qs.anchor});case"paragraph":return(0,Os.jsx)("p",{children:(0,Os.jsx)(kQ,{text:Qs.text})});case"code":{const ss="ts"===Qs.lang?function(ss){const Qs=ss.match(/^api\.addQTE\(playerId, \{\s*type: "(\w+)"/);return Qs&&Object.hasOwn(qQ,Qs[1])?Qs[1]:null}(Qs.code):null;return(0,Os.jsxs)(Os.Fragment,{children:[(0,Os.jsx)(Cs,{code:Qs.code,lang:Qs.lang}),ss&&(0,Os.jsx)(Uf,{type:ss})]})}case"table":return(0,Os.jsx)("div",{className:"DocsTableScroll",children:(0,Os.jsxs)("table",{className:"DocsTable",children:[(0,Os.jsx)("thead",{children:(0,Os.jsx)("tr",{children:Qs.header.map(((ss,Qs)=>(0,Os.jsx)("th",{children:(0,Os.jsx)(kQ,{text:ss})},Qs)))})}),(0,Os.jsx)("tbody",{children:Qs.rows.map(((ss,Qs)=>(0,Os.jsx)("tr",{children:ss.map(((ss,Qs)=>(0,Os.jsx)("td",{children:(0,Os.jsx)(kQ,{text:ss})},Qs)))},Qs)))})]})});case"list":return(0,Os.jsx)(af,{items:Qs.items,ordered:Qs.ordered});case"quote":return(0,Os.jsx)("aside",{className:Ds()("DocsCallout",Bf(Qs.blocks)),children:(0,Os.jsx)(Af,{blocks:Qs.blocks})});case"rule":return(0,Os.jsx)("hr",{className:"DocsRule"})}}function Af(ss){let{blocks:Qs}=ss;return(0,Os.jsx)(Os.Fragment,{children:Qs.map(((ss,Qs)=>(0,Os.jsx)(Of,{block:ss},Qs)))})}var Mf=fs(5874),yf=fs(5882);function ef(ss){return"blocks"===ss||"items"===ss}const nf=new Map;function Nf(ss){let Qs=nf.get(ss);return Qs||(Qs=function(ss){const Qs={entries:[],legend:[],notes:[],examples:[]};let fs=!1;for(const Ds of ss.split(/\r?\n/).slice(1)){if(Ds.startsWith("#")){const ss=Ds.replace(/^# ?/,""),Ts=ss.match(/^\s+([A-Z]+)\s+=\s+(\w+)\s+->\s+(.+)$/);Ts?Qs.legend.push({code:Ts[1],meaning:Ts[2],usage:Ts[3].trim()}):/^Examples:/.test(ss.trim())?fs=!0:fs&&ss.trim()?Qs.examples.push(ss.trim()):ss.trim()&&!/^\s/.test(ss)&&Qs.notes.push(ss.trim());continue}const ss=Ds.trim().match(/^(.+?)(?:\s+\[([A-Z,]+)\])?$/);var Ts,ws;ss&&Qs.entries.push({name:ss[1],variants:null!==(Ts=null===(ws=ss[2])||void 0===ws?void 0:ws.split(","))&&void 0!==Ts?Ts:[]})}return Qs}("blocks"===ss?Mf:yf),nf.set(ss,Qs)),Qs}function Gf(ss){let{className:Qs,value:fs,placeholder:Ts,label:ws,onChange:Ds,count:Ks,children:ls}=ss;return(0,Os.jsxs)("div",{className:Qs,children:[(0,Os.jsx)(Ms,{name:"magnifying-glass"}),(0,Os.jsx)("input",{type:"search",value:fs,placeholder:Ts,"aria-label":ws,onChange:ss=>{Ds(ss.target.value)}}),ls,Ks&&(0,Os.jsxs)("span",{className:"DocsFilterCount",children:[Ks.visible," of ",Ks.total]})]})}var jf=fs(1500);function Cf(ss){const Qs=ss.trim().match(/^(` {
+                        href: `#${rx}`,
+                        "aria-label": `Link to ${Ox.replace(/`/g,"")}`,children:"#"})]})}function DO(xx){let{items:Hx,ordered:Ox}=xx;const rx=Ox?"ol":"ul";return(0,Ix.jsx)(rx,{className:"DocsList",children:Hx.map(((xx,Hx)=>(0,Ix.jsxs)("li",{children:[(0,Ix.jsx)(WH,{text:xx.text}),xx.children.length>0&&(0,Ix.jsx)(DO,{items:xx.children,ordered:Ox})]},Hx)))})}function oO(xx){const Hx=xx[0],Ox="paragraph"===(null===Hx||void 0===Hx?void 0:Hx.kind)?Hx.text.toLowerCase():"";return/^\*\*(warning|important|caution)/.test(Ox)?"warning":/^\*\*(tip|prefer)/.test(Ox)?"tip":"note"}function iO(xx){let{block:Hx}=xx;switch(Hx.kind){case"heading":return(0,Ix.jsx)(SO,{level:Hx.level,text:Hx.text,anchor:Hx.anchor});case"paragraph":return(0,Ix.jsx)("p",{children:(0,Ix.jsx)(WH,{text:Hx.text})});case"code":{const xx="ts"===Hx.lang?function(xx){const Hx=xx.match(/^api\.addQTE\(playerId, \{\s*type: "(\w+)"/);return Hx&&Object.hasOwn(lH,Hx[1])?Hx[1]:null}(Hx.code):null;return(0,Ix.jsxs)(Ix.Fragment,{children:[(0,Ix.jsx)(Wx,{code:Hx.code,lang:Hx.lang}),xx&&(0,Ix.jsx)(tO,{type:xx})]})}case"table":return(0,Ix.jsx)("div",{className:"DocsTableScroll",children:(0,Ix.jsxs)("table",{className:"DocsTable",children:[(0,Ix.jsx)("thead",{children:(0,Ix.jsx)("tr",{children:Hx.header.map(((xx,Hx)=>(0,Ix.jsx)("th",{children:(0,Ix.jsx)(WH,{text:xx})},Hx)))})}),(0,Ix.jsx)("tbody",{children:Hx.rows.map(((xx,Hx)=>(0,Ix.jsx)("tr",{children:xx.map(((xx,Hx)=>(0,Ix.jsx)("td",{children:(0,Ix.jsx)(WH,{text:xx})},Hx)))},Hx)))})]})});case"list":return(0,Ix.jsx)(DO,{items:Hx.items,ordered:Hx.ordered});case"quote":return(0,Ix.jsx)("aside",{className:hx()("DocsCallout",oO(Hx.blocks)),children:(0,Ix.jsx)(XO,{blocks:Hx.blocks})});case"rule":return(0,Ix.jsx)("hr",{className:"DocsRule"})}}function XO(xx){let{blocks:Hx}=xx;return(0,Ix.jsx)(Ix.Fragment,{children:Hx.map(((xx,Hx)=>(0,Ix.jsx)(iO,{block:xx},Hx)))})}var IO=Ox(5908),jO=Ox(5917);function NO(xx){return"blocks"===xx||"items"===xx}const AO=new Map;function fO(xx){let Hx=AO.get(xx);return Hx||(Hx=function(xx){const Hx={entries:[],legend:[],notes:[],examples:[]};let Ox=!1;for(const hx of xx.split(/\r?\n/).slice(1)){if(hx.startsWith("#")){const xx=hx.replace(/^# ?/,""),rx=xx.match(/^\s+([A-Z]+)\s+=\s+(\w+)\s+->\s+(.+)$/);rx?Hx.legend.push({code:rx[1],meaning:rx[2],usage:rx[3].trim()}):/^Examples:/.test(xx.trim())?Ox=!0:Ox&&xx.trim()?Hx.examples.push(xx.trim()):xx.trim()&&!/^\s/.test(xx)&&Hx.notes.push(xx.trim());continue}const xx=hx.trim().match(/^(.+?)(?:\s+\[([A-Z,]+)\])?$/);var rx,Kx;xx&&Hx.entries.push({name:xx[1],variants:null!==(rx=null===(Kx=xx[2])||void 0===Kx?void 0:Kx.split(","))&&void 0!==rx?rx:[]})}return Hx}("blocks"===xx?IO:jO),AO.set(xx,Hx)),Hx}function TO(xx){let{className:Hx,value:Ox,placeholder:rx,label:Kx,onChange:hx,count:cx,children:Jx}=xx;return(0,Ix.jsxs)("div",{className:Hx,children:[(0,Ix.jsx)(Nx,{name:"magnifying-glass"}),(0,Ix.jsx)("input",{type:"search",value:Ox,placeholder:rx,"aria-label":Kx,onChange:xx=>{hx(xx.target.value)}}),Jx,cx&&(0,Ix.jsxs)("span",{className:"DocsFilterCount",children:[cx.visible," of ",cx.total]})]})}var aO=Ox(1641);function PO(xx){const Hx=xx.trim().match(/^(` {
                           1,
                           2
-                        })\ s * ([ ^ `]+?)\s*\1$/);return Qs?Qs[2]:null}function kf(ss){return"paragraph"===ss.kind&&""===ss.text.trim()}function hf(ss){const Qs={name:ss.heading.text,description:[],params:[],returns:null};let fs="description";for(const ws of ss.blocks)if(!kf(ws))if("heading"===ws.kind&&/^Parameters:?$/.test(ws.text))fs="params";else if("heading"===ws.kind&&/^Returns:?$/.test(ws.text))fs="returns",Qs.returns={type:"",description:[]};else if("params"!==fs||"table"!==ws.kind){if("returns"===fs&&"paragraph"===ws.kind&&""===Qs.returns.type){const ss=Cf(ws.text);if(null!==ss){Qs.returns.type=ss.replaceAll("\\|","|");continue}}"returns"===fs?Qs.returns.description.push(ws):Qs.description.push(ws)}else for(const[ss,fs,Ds]of ws.rows){var Ts;Qs.params.push({name:ss,type:null!==(Ts=Cf(fs))&&void 0!==Ts?Ts:fs,description:null!==Ds&&void 0!==Ds?Ds:""})}return Qs}const Zf=/^\*\*(Type|Default|Example):\*\*\s*(.*)$/;function Lf(ss){return ss.filter((ss=>!kf(ss)))}const df=/^[\w][\w .'&!:()-]*$/,tf=/^` [ ^ `]+`( ? : [\s, ] * `[^`] + `)*$/;function Jf(ss){var Qs;if("code"===ss.kind&&"text"===ss.lang){const Qs=ss.code.split("\n").map((ss=>ss.trim())).filter(Boolean);return Qs.length>0&&Qs.every((ss=>df.test(ss)))?Qs.map((ss=>({name:ss}))):null}return"paragraph"===ss.kind&&tf.test(ss.text.trim())?[...ss.text.matchAll(/`([ ^ `]+)` / g)].flatMap((ss => ss[1].split(/,\s*/).map((ss => ({
-                              name: ss.trim()
-                            }))))): "table" === ss.kind && null !== (Qs = ss.header[0]) && void 0 !== Qs && Qs.startsWith("Song") ? ss.rows.map((ss => {
-                              let [Qs, fs] = ss;
+                        })\ s * ([ ^ `]+?)\s*\1$/);return Hx?Hx[2]:null}function zO(xx){return"paragraph"===xx.kind&&""===xx.text.trim()}function WO(xx){const Hx={name:xx.heading.text,description:[],params:[],returns:null};let Ox="description";for(const Kx of xx.blocks)if(!zO(Kx))if("heading"===Kx.kind&&/^Parameters:?$/.test(Kx.text))Ox="params";else if("heading"===Kx.kind&&/^Returns:?$/.test(Kx.text))Ox="returns",Hx.returns={type:"",description:[]};else if("params"!==Ox||"table"!==Kx.kind){if("returns"===Ox&&"paragraph"===Kx.kind&&""===Hx.returns.type){const xx=PO(Kx.text);if(null!==xx){Hx.returns.type=xx.replaceAll("\\|","|");continue}}"returns"===Ox?Hx.returns.description.push(Kx):Hx.description.push(Kx)}else for(const[xx,Ox,hx]of Kx.rows){var rx;Hx.params.push({name:xx,type:null!==(rx=PO(Ox))&&void 0!==rx?rx:Ox,description:null!==hx&&void 0!==hx?hx:""})}return Hx}const YO=/^\*\*(Type|Default|Example):\*\*\s*(.*)$/;function FO(xx){return xx.filter((xx=>!zO(xx)))}const uO=/^[\w][\w .'&!:()-]*$/,dO=/^` [ ^ `]+`( ? : [\s, ] * `[^`] + `)*$/;function GO(xx){var Hx;if("code"===xx.kind&&"text"===xx.lang){const Hx=xx.code.split("\n").map((xx=>xx.trim())).filter(Boolean);return Hx.length>0&&Hx.every((xx=>uO.test(xx)))?Hx.map((xx=>({name:xx}))):null}return"paragraph"===xx.kind&&dO.test(xx.text.trim())?[...xx.text.matchAll(/`([ ^ `]+)` / g)].flatMap((xx => xx[1].split(/,\s*/).map((xx => ({
+                              name: xx.trim()
+                            }))))): "table" === xx.kind && null !== (Hx = xx.header[0]) && void 0 !== Hx && Hx.startsWith("Song") ? xx.rows.map((xx => {
+                              let [Hx, Ox] = xx;
                               return {
-                                name: Qs.replace(/`/g, ""),
-                                caption: fs
+                                name: Hx.replace(/`/g, ""),
+                                caption: Ox
                               }
                             })) : null
                           }
 
-                          function rf(ss) {
-                            const Qs = [];
-                            for (const fs of ss) {
-                              const ss = Jf(fs),
-                                Ts = Qs.at(-1),
-                                ws = "table" === fs.kind;
-                              ss ? "names" === (null === Ts || void 0 === Ts ? void 0 : Ts.kind) && Ts.isSongs === ws ? Ts.names.push(...ss) : Qs.push({
+                          function bO(xx) {
+                            const Hx = [];
+                            for (const Ox of xx) {
+                              const xx = GO(Ox),
+                                rx = Hx.at(-1),
+                                Kx = "table" === Ox.kind;
+                              xx ? "names" === (null === rx || void 0 === rx ? void 0 : rx.kind) && rx.isSongs === Kx ? rx.names.push(...xx) : Hx.push({
                                 kind: "names",
-                                names: ss,
-                                isSongs: ws
-                              }) : Qs.push({
+                                names: xx,
+                                isSongs: Kx
+                              }) : Hx.push({
                                 kind: "block",
-                                block: fs
+                                block: Ox
                               })
                             }
-                            return Qs
+                            return Hx
                           }
-                          const uf = {
+                          const MO = {
                             icons: "icon",
                             particles: "particle",
                             sounds: "sound",
@@ -1624,58 +1624,58 @@ export const modules = {
                             items: "item"
                           };
 
-                          function If(ss, Qs) {
-                            return `${uf[ss]}-${(0,ks.w)(Qs)}`
+                          function QO(xx, Hx) {
+                            return `${MO[xx]}-${(0,Yx.s)(Hx)}`
                           }
-                          const pf = new WeakMap;
+                          const mO = new WeakMap;
 
-                          function xf(ss, Qs, fs) {
-                            let Ts = pf.get(Qs);
-                            if (!Ts) {
-                              Ts = new Map;
-                              const fs = new Set;
-                              for (const ws of (0, ks.x)(Qs)) {
-                                const Qs = rf(Lf(ws.blocks)).map((Qs => {
-                                  if ("block" === Qs.kind) return Qs;
+                          function sO(xx, Hx, Ox) {
+                            let rx = mO.get(Hx);
+                            if (!rx) {
+                              rx = new Map;
+                              const Ox = new Set;
+                              for (const Kx of (0, Yx.t)(Hx)) {
+                                const Hx = bO(FO(Kx.blocks)).map((Hx => {
+                                  if ("block" === Hx.kind) return Hx;
                                   return {
                                     kind: "names",
-                                    names: Qs.names.map((Qs => {
-                                      var Ts, Ds;
-                                      const Ks = If(ss, Qs.name);
-                                      let ls = Ks;
-                                      for (let ss = 2; fs.has(ls); ss++) ls = `${Ks}-${ss}`;
-                                      return fs.add(ls), {
-                                        ...Qs,
-                                        anchor: ls,
-                                        heading: null !== (Ts = null === (Ds = ws.heading) || void 0 === Ds ? void 0 : Ds.text) && void 0 !== Ts ? Ts : ""
+                                    names: Hx.names.map((Hx => {
+                                      var rx, hx;
+                                      const cx = QO(xx, Hx.name);
+                                      let Jx = cx;
+                                      for (let xx = 2; Ox.has(Jx); xx++) Jx = `${cx}-${xx}`;
+                                      return Ox.add(Jx), {
+                                        ...Hx,
+                                        anchor: Jx,
+                                        heading: null !== (rx = null === (hx = Kx.heading) || void 0 === hx ? void 0 : hx.text) && void 0 !== rx ? rx : ""
                                       }
                                     })),
-                                    isSongs: Qs.isSongs
+                                    isSongs: Hx.isSongs
                                   }
                                 }));
-                                Ts.set(ws.blocks, Qs)
+                                rx.set(Kx.blocks, Hx)
                               }
-                              pf.set(Qs, Ts)
+                              mO.set(Hx, rx)
                             }
-                            const ws = Ts.get(fs);
-                            if (!ws) throw new Error("Gallery blocks must be the page's intro or one of its sections");
-                            return ws
+                            const Kx = rx.get(Ox);
+                            if (!Kx) throw new Error("Gallery blocks must be the page's intro or one of its sections");
+                            return Kx
                           }
-                          const qf = "/textures/docs/skinPreviews",
-                            mf = [{
+                          const nO = "/textures/docs/skinPreviews",
+                            lO = [{
                               heading: "NPC Skins",
                               prefix: "npc"
                             }, {
                               heading: "Poses",
                               prefix: "pose"
                             }];
-                          var Vf = fs(3035),
-                            Ef = fs(3052);
+                          var eO = Ox(3215),
+                            pO = Ox(3229);
 
-                          function zf(ss) {
-                            return Object.hasOwn(Vf.h, ss) ? Vf.h[ss] : null
+                          function EO(xx) {
+                            return Object.hasOwn(eO.h, xx) ? eO.h[xx] : null
                           }
-                          const Yf = {
+                          const RO = {
                             dir1: [-1, -1, -1],
                             dir2: [1, 1, 1],
                             texture: "bubble",
@@ -1697,453 +1697,453 @@ export const modules = {
                               factor: 1,
                               factor2: 1
                             }],
-                            blendMode: Ef.g.Standard
+                            blendMode: pO.c.Standard
                           };
 
-                          function gf(ss, Qs, fs) {
-                            return Qs + (fs - Qs) * ss()
+                          function UO(xx, Hx, Ox) {
+                            return Hx + (Ox - Hx) * xx()
                           }
 
-                          function bf(ss, Qs, fs) {
-                            return ss + (Qs - ss) * fs
+                          function qO(xx, Hx, Ox) {
+                            return xx + (Hx - xx) * Ox
                           }
 
-                          function Wf(ss) {
-                            return ss.length > 0 && "timeFraction" in ss[0]
+                          function LO(xx) {
+                            return xx.length > 0 && "timeFraction" in xx[0]
                           }
 
-                          function Xf(ss, Qs) {
-                            if (0 === ss.colorGradients.length) return [{
+                          function VO(xx, Hx) {
+                            if (0 === xx.colorGradients.length) return [{
                               at: 0,
                               colour: [1, 1, 1, 1]
                             }];
-                            if (!Wf(ss.colorGradients)) {
-                              const fs = ss.colorGradients,
+                            if (!LO(xx.colorGradients)) {
+                              const Ox = xx.colorGradients,
                                 {
-                                  color: Ts
-                                } = fs[Math.floor(Qs() * fs.length) % fs.length];
+                                  color: rx
+                                } = Ox[Math.floor(Hx() * Ox.length) % Ox.length];
                               return [{
                                 at: 0,
-                                colour: [Ts[0] / 255, Ts[1] / 255, Ts[2] / 255, 1]
+                                colour: [rx[0] / 255, rx[1] / 255, rx[2] / 255, 1]
                               }]
                             }
-                            return [...ss.colorGradients].sort(((ss, Qs) => ss.timeFraction - Qs.timeFraction)).map((ss => {
-                              var fs, Ts, ws;
-                              const Ds = ss.minColor,
-                                Ks = null !== (fs = ss.maxColor) && void 0 !== fs ? fs : Ds,
-                                ls = Qs(),
-                                Fs = [bf(Ds[0], Ks[0], ls) / 255, bf(Ds[1], Ks[1], ls) / 255, bf(Ds[2], Ks[2], ls) / 255, bf(null !== (Ts = Ds[3]) && void 0 !== Ts ? Ts : 1, null !== (ws = Ks[3]) && void 0 !== ws ? ws : 1, ls)];
+                            return [...xx.colorGradients].sort(((xx, Hx) => xx.timeFraction - Hx.timeFraction)).map((xx => {
+                              var Ox, rx, Kx;
+                              const hx = xx.minColor,
+                                cx = null !== (Ox = xx.maxColor) && void 0 !== Ox ? Ox : hx,
+                                Jx = Hx(),
+                                tx = [qO(hx[0], cx[0], Jx) / 255, qO(hx[1], cx[1], Jx) / 255, qO(hx[2], cx[2], Jx) / 255, qO(null !== (rx = hx[3]) && void 0 !== rx ? rx : 1, null !== (Kx = cx[3]) && void 0 !== Kx ? Kx : 1, Jx)];
                               return {
-                                at: ss.timeFraction,
-                                colour: Fs
+                                at: xx.timeFraction,
+                                colour: tx
                               }
                             }))
                           }
 
-                          function Rf(ss, Qs, fs, Ts) {
-                            const ws = gf(Ts, ss.minEmitPower, ss.maxEmitPower),
-                              Ds = Qs => gf(Ts, Math.min(ss.dir1[Qs], ss.dir2[Qs]), Math.max(ss.dir1[Qs], ss.dir2[Qs])) * ws,
-                              Ks = [...ss.velocityGradients].sort(((ss, Qs) => ss.timeFraction - Qs.timeFraction)).map((ss => ({
-                                at: ss.timeFraction,
-                                factor: gf(Ts, ss.factor, ss.factor2)
+                          function wO(xx, Hx, Ox, rx) {
+                            const Kx = UO(rx, xx.minEmitPower, xx.maxEmitPower),
+                              hx = Hx => UO(rx, Math.min(xx.dir1[Hx], xx.dir2[Hx]), Math.max(xx.dir1[Hx], xx.dir2[Hx])) * Kx,
+                              cx = [...xx.velocityGradients].sort(((xx, Hx) => xx.timeFraction - Hx.timeFraction)).map((xx => ({
+                                at: xx.timeFraction,
+                                factor: UO(rx, xx.factor, xx.factor2)
                               })));
                             return {
-                              pos: [gf(Ts, Qs[0], fs[0]), gf(Ts, Qs[1], fs[1]), gf(Ts, Qs[2], fs[2])],
-                              dir: [Ds(0), Ds(1), Ds(2)],
+                              pos: [UO(rx, Hx[0], Ox[0]), UO(rx, Hx[1], Ox[1]), UO(rx, Hx[2], Ox[2])],
+                              dir: [hx(0), hx(1), hx(2)],
                               age: 0,
-                              life: gf(Ts, ss.minLifeTime, ss.maxLifeTime),
-                              size: gf(Ts, ss.minSize, ss.maxSize),
-                              colours: Xf(ss, Ts),
-                              velocityFactors: Ks
+                              life: UO(rx, xx.minLifeTime, xx.maxLifeTime),
+                              size: UO(rx, xx.minSize, xx.maxSize),
+                              colours: VO(xx, rx),
+                              velocityFactors: cx
                             }
                           }
 
-                          function Pf(ss, Qs, fs, Ts) {
-                            if (Qs < ss[0].at) return fs(Math.min(1, ss.length - 1));
-                            for (let ws = 0; ws < ss.length - 1; ws++)
-                              if (Qs <= ss[ws + 1].at) {
-                                const Ds = ss[ws + 1].at - ss[ws].at;
-                                return Ts(fs(ws), fs(ws + 1), Ds > 0 ? (Qs - ss[ws].at) / Ds : 1)
-                              } return fs(ss.length - 1)
+                          function BO(xx, Hx, Ox, rx) {
+                            if (Hx < xx[0].at) return Ox(Math.min(1, xx.length - 1));
+                            for (let Kx = 0; Kx < xx.length - 1; Kx++)
+                              if (Hx <= xx[Kx + 1].at) {
+                                const hx = xx[Kx + 1].at - xx[Kx].at;
+                                return rx(Ox(Kx), Ox(Kx + 1), hx > 0 ? (Hx - xx[Kx].at) / hx : 1)
+                              } return Ox(xx.length - 1)
                           }
 
-                          function of(ss) {
-                            return Pf(ss.colours, ss.age / ss.life, (Qs => ss.colours[Qs].colour), ((ss, Qs, fs) => [bf(ss[0], Qs[0], fs), bf(ss[1], Qs[1], fs), bf(ss[2], Qs[2], fs), bf(ss[3], Qs[3], fs)]))
+                          function ZO(xx) {
+                            return BO(xx.colours, xx.age / xx.life, (Hx => xx.colours[Hx].colour), ((xx, Hx, Ox) => [qO(xx[0], Hx[0], Ox), qO(xx[1], Hx[1], Ox), qO(xx[2], Hx[2], Ox), qO(xx[3], Hx[3], Ox)]))
                           }
 
-                          function Sf(ss, Qs, fs) {
-                            if (ss.age += fs, ss.age >= ss.life) return !1;
-                            const Ts = function(ss) {
-                              return 0 === ss.velocityFactors.length ? 1 : Pf(ss.velocityFactors, ss.age / ss.life, (Qs => ss.velocityFactors[Qs].factor), bf)
-                            }(ss) * fs;
-                            for (let Ds = 0; Ds < 3; Ds++) {
-                              var ws;
-                              ss.pos[Ds] += ss.dir[Ds] * Ts, ss.dir[Ds] += (null !== (ws = Qs[Ds]) && void 0 !== ws ? ws : 0) * fs
+                          function gO(xx, Hx, Ox) {
+                            if (xx.age += Ox, xx.age >= xx.life) return !1;
+                            const rx = function(xx) {
+                              return 0 === xx.velocityFactors.length ? 1 : BO(xx.velocityFactors, xx.age / xx.life, (Hx => xx.velocityFactors[Hx].factor), qO)
+                            }(xx) * Ox;
+                            for (let hx = 0; hx < 3; hx++) {
+                              var Kx;
+                              xx.pos[hx] += xx.dir[hx] * rx, xx.dir[hx] += (null !== (Kx = Hx[hx]) && void 0 !== Kx ? Kx : 0) * Ox
                             }
                             return !0
                           }
 
-                          function sT(ss) {
-                            return String(Math.round(1e6 * ss) / 1e6)
+                          function CO(xx) {
+                            return String(Math.round(1e6 * xx) / 1e6)
                           }
 
-                          function QT(ss) {
-                            return `[${ss.map(sT).join(", ")}]`
+                          function kO(xx) {
+                            return `[${xx.map(CO).join(", ")}]`
                           }
 
-                          function fT(ss, Qs) {
-                            const fs = `${Qs}    `;
-                            return `[\n${(Wf(ss)?ss.map((ss=>{const Qs=[`${fs}    timeFraction: ${sT(ss.timeFraction)},`,`${fs}    minColor: ${QT(ss.minColor)},`];return ss.maxColor&&Qs.push(`${fs}    maxColor: ${QT(ss.maxColor)},`),`${fs}{\n${Qs.join("\n")}\n${fs}},`})):ss.map((ss=>`
+                          function yO(xx, Hx) {
+                            const Ox = `${Hx}    `;
+                            return `[\n${(LO(xx)?xx.map((xx=>{const Hx=[`${Ox}    timeFraction: ${CO(xx.timeFraction)},`,`${Ox}    minColor: ${kO(xx.minColor)},`];return xx.maxColor&&Hx.push(`${Ox}    maxColor: ${kO(xx.maxColor)},`),`${Ox}{\n${Hx.join("\n")}\n${Ox}},`})):xx.map((xx=>`
                             $ {
-                              fs
+                              Ox
                             } {
                               color: $ {
-                                QT(ss.color)
+                                kO(xx.color)
                               }
-                            }, `))).join("\n")}\n${Qs}]`
+                            }, `))).join("\n")}\n${Hx}]`
                           }
-                          const TT = "let [x, y, z] = thisPos\ny += 1\napi.playParticleEffect({\n",
-                            wT = "    pos1: [x, y, z],\n    pos2: [x + 1, y + 1, z + 1],";
-                          const DT = .6;
+                          const vO = "let [x, y, z] = thisPos\ny += 1\napi.playParticleEffect({\n",
+                            xr = "    pos1: [x, y, z],\n    pos2: [x + 1, y + 1, z + 1],";
+                          const Hr = .6;
 
-                          function KT(ss, Qs) {
-                            return `${Qs?"song":"sound"}:${ss}`
+                          function Or(xx, Hx) {
+                            return `${Hx?"song":"sound"}:${xx}`
                           }
-                          let lT = {
+                          let rr = {
                               track: null,
-                              volume: DT
+                              volume: Hr
                             },
-                            FT = null,
-                            vT = 0,
-                            UT = 0;
-                          const HT = new Set;
+                            Kr = null,
+                            hr = 0,
+                            cr = 0;
+                          const Jr = new Set;
 
-                          function aT(ss) {
-                            lT = {
-                              ...lT,
-                              ...ss
-                            }, HT.forEach((ss => {
-                              ss()
+                          function tr(xx) {
+                            rr = {
+                              ...rr,
+                              ...xx
+                            }, Jr.forEach((xx => {
+                              xx()
                             }))
                           }
 
-                          function BT(ss) {
-                            lT.track && aT({
+                          function Sr(xx) {
+                            rr.track && tr({
                               track: {
-                                ...lT.track,
-                                ...ss
+                                ...rr.track,
+                                ...xx
                               }
                             })
                           }
 
-                          function OT(ss) {
-                            const [Qs, fs] = (0, Ts.useState)((() => ss(lT))), ws = (0, Ts.useRef)(ss);
-                            return ws.current = ss, (0, Ts.useEffect)((() => {
-                              const ss = () => {
-                                fs((() => ws.current(lT)))
+                          function Dr(xx) {
+                            const [Hx, Ox] = (0, rx.useState)((() => xx(rr))), Kx = (0, rx.useRef)(xx);
+                            return Kx.current = xx, (0, rx.useEffect)((() => {
+                              const xx = () => {
+                                Ox((() => Kx.current(rr)))
                               };
-                              return HT.add(ss), ss(), () => {
-                                HT.delete(ss)
+                              return Jr.add(xx), xx(), () => {
+                                Jr.delete(xx)
                               }
-                            }), []), Qs
+                            }), []), Hx
                           }
 
-                          function AT() {
-                            vT++;
-                            const ss = FT;
-                            FT = null, null === ss || void 0 === ss || ss.stop()
+                          function or() {
+                            hr++;
+                            const xx = Kr;
+                            Kr = null, null === xx || void 0 === xx || xx.stop()
                           }
 
-                          function MT(ss, Qs) {
-                            let Ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-                            AT();
-                            const ws = vT,
+                          function ir(xx, Hx) {
+                            let rx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+                            or();
+                            const Kx = hr,
                               {
-                                track: Ds
-                              } = lT,
-                              Ks = Ds && Ds.name === ss && Ds.isSong === Qs ? Ds.duration : 0;
-                            UT = Ts, aT({
+                                track: hx
+                              } = rr,
+                              cx = hx && hx.name === xx && hx.isSong === Hx ? hx.duration : 0;
+                            cr = rx, tr({
                               track: {
-                                name: ss,
-                                isSong: Qs,
+                                name: xx,
+                                isSong: Hx,
                                 status: "loading",
-                                duration: Ks
+                                duration: cx
                               }
-                            }), Promise.all([fs.e(261), fs.e(291)]).then((() => fs(42203))).then((fs => {
+                            }), Promise.all([Ox.e(261), Ox.e(291)]).then((() => Ox(42513))).then((Ox => {
                               let {
-                                playDocsSound: Ds
-                              } = fs;
-                              ws === vT && (FT = Ds(ss, Qs, lT.volume, Ts, {
-                                onPlay: ss => {
-                                  ws === vT && BT({
+                                playDocsSound: hx
+                              } = Ox;
+                              Kx === hr && (Kr = hx(xx, Hx, rr.volume, rx, {
+                                onPlay: xx => {
+                                  Kx === hr && Sr({
                                     status: "playing",
-                                    duration: ss
+                                    duration: xx
                                   })
                                 },
-                                onEnd: ss => {
-                                  var Qs, fs;
-                                  ws === vT && (FT = null, ss ? aT({
+                                onEnd: xx => {
+                                  var Hx, Ox;
+                                  Kx === hr && (Kr = null, xx ? tr({
                                     track: null
-                                  }) : (UT = null !== (Qs = null === (fs = lT.track) || void 0 === fs ? void 0 : fs.duration) && void 0 !== Qs ? Qs : 0, BT({
+                                  }) : (cr = null !== (Hx = null === (Ox = rr.track) || void 0 === Ox ? void 0 : Ox.duration) && void 0 !== Hx ? Hx : 0, Sr({
                                     status: "paused"
                                   })))
                                 }
                               }))
-                            })).catch((Qs => {
-                              console.error(`Could not play docs sound ${ss}`, Qs), ws === vT && aT({
+                            })).catch((Hx => {
+                              console.error(`Could not play docs sound ${xx}`, Hx), Kx === hr && tr({
                                 track: null
                               })
                             }))
                           }
 
-                          function yT() {
+                          function Xr() {
                             const {
-                              track: ss
-                            } = lT;
-                            if (!ss) return;
-                            if ("playing" === ss.status && FT) return UT = FT.oN(), FT.pause(), void BT({
+                              track: xx
+                            } = rr;
+                            if (!xx) return;
+                            if ("playing" === xx.status && Kr) return cr = Kr.fW(), Kr.pause(), void Sr({
                               status: "paused"
                             });
-                            if ("loading" === ss.status) return AT(), void BT({
+                            if ("loading" === xx.status) return or(), void Sr({
                               status: "paused"
                             });
-                            if (FT) return void FT.resume();
-                            const Qs = ss.duration > 0 && UT >= ss.duration - .05;
-                            MT(ss.name, ss.isSong, Qs ? 0 : UT)
+                            if (Kr) return void Kr.resume();
+                            const Hx = xx.duration > 0 && cr >= xx.duration - .05;
+                            ir(xx.name, xx.isSong, Hx ? 0 : cr)
                           }
 
-                          function eT() {
-                            var ss;
-                            return FT && "playing" === (null === (ss = lT.track) || void 0 === ss ? void 0 : ss.status) ? FT.oN() : UT
+                          function Ir() {
+                            var xx;
+                            return Kr && "playing" === (null === (xx = rr.track) || void 0 === xx ? void 0 : xx.status) ? Kr.fW() : cr
                           }
 
-                          function nT(ss) {
-                            var Qs;
-                            null === (Qs = FT) || void 0 === Qs || Qs.setVolume(ss), aT({
-                              volume: ss
+                          function jr(xx) {
+                            var Hx;
+                            null === (Hx = Kr) || void 0 === Hx || Hx.setVolume(xx), tr({
+                              volume: xx
                             })
                           }
 
-                          function NT() {
-                            AT(), UT = 0, aT({
+                          function Nr() {
+                            or(), cr = 0, tr({
                               track: null
                             })
                           }
-                          const cT = (0, Ts.createContext)(null);
-                          let GT = null;
+                          const Ar = (0, rx.createContext)(null);
+                          let fr = null;
 
-                          function jT() {
-                            const [ss, Qs] = (0, Ts.useState)(null);
-                            return (0, Ts.useEffect)((() => {
-                              let ss = !1;
-                              return GT ??= Promise.all([fs.e(86), fs.e(90), fs.e(87), fs.e(88), fs.e(89), fs.e(213), fs.e(36), fs.e(266)]).then((() => fs(42196))), GT.then((fs => {
-                                ss || Qs(fs)
-                              }), (ss => {
-                                console.error("Could not load the docs gallery's textures", ss), GT = null
+                          function Tr() {
+                            const [xx, Hx] = (0, rx.useState)(null);
+                            return (0, rx.useEffect)((() => {
+                              let xx = !1;
+                              return fr ??= Promise.all([Ox.e(86), Ox.e(90), Ox.e(87), Ox.e(88), Ox.e(89), Ox.e(213), Ox.e(36), Ox.e(266)]).then((() => Ox(42509))), fr.then((Ox => {
+                                xx || Hx(Ox)
+                              }), (xx => {
+                                console.error("Could not load the docs gallery's textures", xx), fr = null
                               })), () => {
-                                ss = !0
+                                xx = !0
                               }
-                            }), []), ss
+                            }), []), xx
                           }
-                          const CT = 24,
-                            kT = /^[a-z]+_(\d+(_\d+)?|none)$/;
+                          const ar = 24,
+                            Pr = /^[a-z]+_(\d+(_\d+)?|none)$/;
 
-                          function hT(ss, Qs) {
-                            const fs = "skins" === ss ? function(ss, Qs) {
-                              const fs = mf.find((Qs => ss.startsWith(Qs.heading)));
-                              return fs ? function(ss, Qs) {
-                                return `${ss}-${Qs}`
-                              }(fs.prefix, Qs) : null
-                            }(Qs.heading, Qs.name) : null;
-                            return null === fs ? null : `${qf}/${fs}.webp`
+                          function zr(xx, Hx) {
+                            const Ox = "skins" === xx ? function(xx, Hx) {
+                              const Ox = lO.find((Hx => xx.startsWith(Hx.heading)));
+                              return Ox ? function(xx, Hx) {
+                                return `${xx}-${Hx}`
+                              }(Ox.prefix, Hx) : null
+                            }(Hx.heading, Hx.name) : null;
+                            return null === Ox ? null : `${nO}/${Ox}.webp`
                           }
 
-                          function ZT(ss) {
+                          function Wr(xx) {
                             let {
-                              kind: Qs,
-                              entry: fs,
-                              assets: ws,
-                              renderedUrl: Ks
-                            } = ss;
+                              kind: Hx,
+                              entry: Ox,
+                              assets: Kx,
+                              renderedUrl: cx
+                            } = xx;
                             const {
-                              name: ls
-                            } = fs, [Fs, vs] = (0, Ts.useState)(!1);
-                            if ("icons" === Qs && VQ(ls)) return (0, Os.jsx)(jf.e, {
+                              name: Jx
+                            } = Ox, [tx, Sx] = (0, rx.useState)(!1);
+                            if ("icons" === Hx && EH(Jx)) return (0, Ix.jsx)(aO.e, {
                               className: "DocsTileIcon",
-                              name: ls
+                              name: Jx
                             });
-                            let Us = null;
-                            var Hs;
-                            if ("icons" === Qs) Us = null !== (Hs = null === ws || void 0 === ws ? void 0 : ws.getIngameIconUrl(ls)) && void 0 !== Hs ? Hs : null;
-                            else if ("particles" === Qs) {
-                              var as, Bs, As;
-                              Us = null !== (as = null === ws || void 0 === ws ? void 0 : ws.getParticleTextureUrl(null !== (Bs = null === (As = zf(ls)) || void 0 === As ? void 0 : As.texture) && void 0 !== Bs ? Bs : ls)) && void 0 !== as ? as : null
-                            } else "skins" === Qs && (Us = null !== Ks && void 0 !== Ks ? Ks : kT.test(ls) ? `/textures/charSkins/previews/${ls}_preview.png` : null);
-                            return !Us || Fs ? (0, Os.jsx)(Ms, {
+                            let Dx = null;
+                            var ox;
+                            if ("icons" === Hx) Dx = null !== (ox = null === Kx || void 0 === Kx ? void 0 : Kx.getIngameIconUrl(Jx)) && void 0 !== ox ? ox : null;
+                            else if ("particles" === Hx) {
+                              var ix, Xx, jx;
+                              Dx = null !== (ix = null === Kx || void 0 === Kx ? void 0 : Kx.getParticleTextureUrl(null !== (Xx = null === (jx = EO(Jx)) || void 0 === jx ? void 0 : jx.texture) && void 0 !== Xx ? Xx : Jx)) && void 0 !== ix ? ix : null
+                            } else "skins" === Hx && (Dx = null !== cx && void 0 !== cx ? cx : Pr.test(Jx) ? `/textures/charSkins/previews/${Jx}_preview.png` : null);
+                            return !Dx || tx ? (0, Ix.jsx)(Nx, {
                               className: "DocsTileIcon Placeholder",
-                              name: "skins" === Qs ? "person" : "image"
-                            }) : (0, Os.jsx)("img", {
-                              className: Ds()("DocsTileImage", {
-                                Pixelated: "skins" !== Qs
+                              name: "skins" === Hx ? "person" : "image"
+                            }) : (0, Ix.jsx)("img", {
+                              className: hx()("DocsTileImage", {
+                                Pixelated: "skins" !== Hx
                               }),
-                              src: Us,
-                              srcSet: Us === Ks ? `${Us} 2x` : void 0,
+                              src: Dx,
+                              srcSet: Dx === cx ? `${Dx} 2x` : void 0,
                               alt: "",
                               loading: "lazy",
                               onError: () => {
-                                console.warn(`Docs gallery: could not load ${Us}`), vs(!0)
+                                console.warn(`Docs gallery: could not load ${Dx}`), Sx(!0)
                               }
                             })
                           }
 
-                          function LT(ss) {
+                          function Yr(xx) {
                             let {
-                              entry: Qs,
-                              isSong: fs
-                            } = ss;
-                            const Ts = OT((ss => {
+                              entry: Hx,
+                              isSong: Ox
+                            } = xx;
+                            const rx = Dr((xx => {
                                 let {
-                                  track: Ts
-                                } = ss;
-                                return (null === Ts || void 0 === Ts ? void 0 : Ts.name) === Qs.name && Ts.isSong === fs ? Ts.status : null
+                                  track: rx
+                                } = xx;
+                                return (null === rx || void 0 === rx ? void 0 : rx.name) === Hx.name && rx.isSong === Ox ? rx.status : null
                               })),
-                              ws = null !== Ts && "paused" !== Ts;
-                            return (0, Os.jsxs)("button", {
+                              Kx = null !== rx && "paused" !== rx;
+                            return (0, Ix.jsxs)("button", {
                               type: "button",
-                              id: Qs.anchor,
-                              className: Ds()("DocsSoundTile", {
-                                Playing: ws
+                              id: Hx.anchor,
+                              className: hx()("DocsSoundTile", {
+                                Playing: Kx
                               }),
-                              "data-docs-track": KT(Qs.name, fs),
-                              "aria-label": ws ? `Pause ${Qs.name}` : `Play ${Qs.name}`,
+                              "data-docs-track": Or(Hx.name, Ox),
+                              "aria-label": Kx ? `Pause ${Hx.name}` : `Play ${Hx.name}`,
                               onClick: () => {
-                                null !== Ts ? yT() : MT(Qs.name, fs)
+                                null !== rx ? Xr() : ir(Hx.name, Ox)
                               },
-                              children: [(0, Os.jsx)("span", {
+                              children: [(0, Ix.jsx)("span", {
                                 className: "DocsSoundPlay",
-                                children: (0, Os.jsx)(Ms, {
-                                  name: ws ? "pause" : "play"
+                                children: (0, Ix.jsx)(Nx, {
+                                  name: Kx ? "pause" : "play"
                                 })
-                              }), (0, Os.jsx)("code", {
+                              }), (0, Ix.jsx)("code", {
                                 className: "DocsSoundName",
-                                children: Qs.name
-                              }), Qs.caption && (0, Os.jsx)("span", {
+                                children: Hx.name
+                              }), Hx.caption && (0, Ix.jsx)("span", {
                                 className: "DocsSoundCaption",
-                                children: Qs.caption
+                                children: Hx.caption
                               })]
                             })
                           }
 
-                          function dT(ss) {
+                          function Fr(xx) {
                             let {
-                              kind: Qs,
-                              names: fs,
-                              isSongs: ws
-                            } = ss;
-                            const Ks = jT(),
-                              [ls, Fs] = es(),
-                              vs = !1 === (null === ls || void 0 === ls ? void 0 : ls.failed) ? ls.text : null,
-                              Us = (0, Ts.useContext)(cT),
-                              [Hs, as] = (0, Ts.useState)(""),
-                              Bs = Hs.trim().toLowerCase(),
-                              As = Bs ? fs.filter((ss => ss.name.toLowerCase().includes(Bs))) : fs;
-                            return (0, Os.jsxs)("div", {
+                              kind: Hx,
+                              names: Ox,
+                              isSongs: Kx
+                            } = xx;
+                            const cx = Tr(),
+                              [Jx, tx] = fx(),
+                              Sx = !1 === (null === Jx || void 0 === Jx ? void 0 : Jx.failed) ? Jx.text : null,
+                              Dx = (0, rx.useContext)(Ar),
+                              [ox, ix] = (0, rx.useState)(""),
+                              Xx = ox.trim().toLowerCase(),
+                              jx = Xx ? Ox.filter((xx => xx.name.toLowerCase().includes(Xx))) : Ox;
+                            return (0, Ix.jsxs)("div", {
                               className: "DocsGallery",
-                              children: [fs.length > CT && (0, Os.jsx)(Gf, {
+                              children: [Ox.length > ar && (0, Ix.jsx)(TO, {
                                 className: "DocsGalleryFilter",
-                                value: Hs,
-                                placeholder: `Filter ${fs.length} names\u2026`,
+                                value: ox,
+                                placeholder: `Filter ${Ox.length} names\u2026`,
                                 label: "Filter names",
-                                onChange: as,
-                                count: Bs ? {
-                                  visible: As.length,
-                                  total: fs.length
+                                onChange: ix,
+                                count: Xx ? {
+                                  visible: jx.length,
+                                  total: Ox.length
                                 } : null
-                              }), (0, Os.jsx)("div", {
-                                className: Ds()("DocsGalleryGrid", `Kind-${Qs}`, {
-                                  Songs: ws
+                              }), (0, Ix.jsx)("div", {
+                                className: hx()("DocsGalleryGrid", `Kind-${Hx}`, {
+                                  Songs: Kx
                                 }),
-                                children: As.map((ss => {
-                                  if ("sounds" === Qs) return (0, Os.jsx)(LT, {
-                                    entry: ss,
-                                    isSong: ws
-                                  }, ss.anchor);
-                                  if (Us && "particles" === Qs && zf(ss.name)) return (0, Os.jsxs)("button", {
+                                children: jx.map((xx => {
+                                  if ("sounds" === Hx) return (0, Ix.jsx)(Yr, {
+                                    entry: xx,
+                                    isSong: Kx
+                                  }, xx.anchor);
+                                  if (Dx && "particles" === Hx && EO(xx.name)) return (0, Ix.jsxs)("button", {
                                     type: "button",
-                                    id: ss.anchor,
-                                    className: Ds()("DocsTile Previewable", {
-                                      Copied: vs === ss.name
+                                    id: xx.anchor,
+                                    className: hx()("DocsTile Previewable", {
+                                      Copied: Sx === xx.name
                                     }),
-                                    title: `Play "${ss.name}" in the playground and copy its name`,
+                                    title: `Play "${xx.name}" in the playground and copy its name`,
                                     onClick: () => {
-                                      Us(ss.name), Fs(ss.name)
+                                      Dx(xx.name), tx(xx.name)
                                     },
-                                    children: [(0, Os.jsxs)("span", {
+                                    children: [(0, Ix.jsxs)("span", {
                                       className: "DocsTilePreview",
-                                      children: [(0, Os.jsx)(ZT, {
-                                        kind: Qs,
-                                        entry: ss,
-                                        assets: Ks,
+                                      children: [(0, Ix.jsx)(Wr, {
+                                        kind: Hx,
+                                        entry: xx,
+                                        assets: cx,
                                         renderedUrl: null
-                                      }), (0, Os.jsx)("span", {
+                                      }), (0, Ix.jsx)("span", {
                                         className: "DocsTilePlayBadge",
-                                        children: (0, Os.jsx)(Ms, {
+                                        children: (0, Ix.jsx)(Nx, {
                                           name: "play"
                                         })
                                       })]
-                                    }), (0, Os.jsx)("span", {
+                                    }), (0, Ix.jsx)("span", {
                                       className: "DocsTileName",
-                                      children: vs === ss.name ? "Copied!" : ss.name
+                                      children: Sx === xx.name ? "Copied!" : xx.name
                                     })]
-                                  }, ss.anchor);
-                                  const fs = hT(Qs, ss);
-                                  return (0, Os.jsxs)("button", {
+                                  }, xx.anchor);
+                                  const Ox = zr(Hx, xx);
+                                  return (0, Ix.jsxs)("button", {
                                     type: "button",
-                                    id: ss.anchor,
-                                    className: Ds()("DocsTile", {
-                                      Copied: vs === ss.name
+                                    id: xx.anchor,
+                                    className: hx()("DocsTile", {
+                                      Copied: Sx === xx.name
                                     }),
-                                    title: `Copy "${ss.name}"`,
+                                    title: `Copy "${xx.name}"`,
                                     onClick: () => {
-                                      Fs(ss.name)
+                                      tx(xx.name)
                                     },
-                                    children: [(0, Os.jsx)("span", {
-                                      className: Ds()("DocsTilePreview", {
-                                        Rendered: null !== fs
+                                    children: [(0, Ix.jsx)("span", {
+                                      className: hx()("DocsTilePreview", {
+                                        Rendered: null !== Ox
                                       }),
-                                      children: (0, Os.jsx)(ZT, {
-                                        kind: Qs,
-                                        entry: ss,
-                                        assets: Ks,
-                                        renderedUrl: fs
+                                      children: (0, Ix.jsx)(Wr, {
+                                        kind: Hx,
+                                        entry: xx,
+                                        assets: cx,
+                                        renderedUrl: Ox
                                       })
-                                    }), (0, Os.jsx)("span", {
+                                    }), (0, Ix.jsx)("span", {
                                       className: "DocsTileName",
-                                      children: vs === ss.name ? "Copied!" : ss.name
+                                      children: Sx === xx.name ? "Copied!" : xx.name
                                     })]
-                                  }, ss.anchor)
+                                  }, xx.anchor)
                                 }))
                               })]
                             })
                           }
 
-                          function tT(ss) {
+                          function ur(xx) {
                             let {
-                              kind: Qs,
-                              content: fs,
-                              blocks: Ts
-                            } = ss;
-                            return (0, Os.jsx)(Os.Fragment, {
-                              children: xf(Qs, fs, Ts).map(((ss, fs) => "block" === ss.kind ? (0, Os.jsx)(Of, {
-                                block: ss.block
-                              }, fs) : (0, Os.jsx)(dT, {
-                                kind: Qs,
-                                names: ss.names,
-                                isSongs: ss.isSongs
-                              }, fs)))
+                              kind: Hx,
+                              content: Ox,
+                              blocks: rx
+                            } = xx;
+                            return (0, Ix.jsx)(Ix.Fragment, {
+                              children: sO(Hx, Ox, rx).map(((xx, Ox) => "block" === xx.kind ? (0, Ix.jsx)(iO, {
+                                block: xx.block
+                              }, Ox) : (0, Ix.jsx)(Fr, {
+                                kind: Hx,
+                                names: xx.names,
+                                isSongs: xx.isSongs
+                              }, Ox)))
                             })
                           }
-                          const JT = [{
+                          const dr = [{
                             pageId: "readme"
                           }, {
                             pageId: "snippets",
@@ -2161,789 +2161,789 @@ export const modules = {
                             countNoun: "options"
                           }];
 
-                          function rT(ss) {
+                          function Gr(xx) {
                             let {
-                              cards: Qs = JT,
-                              label: fs = "Start here"
-                            } = ss;
-                            const ws = (0, Ts.useContext)(MQ);
-                            return (0, Os.jsx)("nav", {
+                              cards: Hx = dr,
+                              label: Ox = "Start here"
+                            } = xx;
+                            const Kx = (0, rx.useContext)(IH);
+                            return (0, Ix.jsx)("nav", {
                               className: "DocsLandingCards",
-                              "aria-label": fs,
-                              children: Qs.map((ss => {
+                              "aria-label": Ox,
+                              children: Hx.map((xx => {
                                 let {
-                                  pageId: Qs,
-                                  countNoun: fs
-                                } = ss;
-                                const Ts = is(Qs);
-                                return (0, Os.jsxs)(Ks.b, {
-                                  to: bs(ws, Ts),
+                                  pageId: Hx,
+                                  countNoun: Ox
+                                } = xx;
+                                const rx = px(Hx);
+                                return (0, Ix.jsxs)(cx.b, {
+                                  to: Vx(Kx, rx),
                                   className: "DocsLandingCard",
-                                  children: [(0, Os.jsx)("span", {
+                                  children: [(0, Ix.jsx)("span", {
                                     className: "DocsLandingCardIcon",
-                                    children: (0, Os.jsx)(Ms, {
-                                      name: Ts.icon
+                                    children: (0, Ix.jsx)(Nx, {
+                                      name: rx.icon
                                     })
-                                  }), (0, Os.jsx)("span", {
+                                  }), (0, Ix.jsx)("span", {
                                     className: "DocsLandingCardTitle",
-                                    children: Ts.title
-                                  }), (0, Os.jsx)("span", {
+                                    children: rx.title
+                                  }), (0, Ix.jsx)("span", {
                                     className: "DocsLandingCardSummary",
-                                    children: Ts.summary
-                                  }), fs && (0, Os.jsxs)("span", {
+                                    children: rx.summary
+                                  }), Ox && (0, Ix.jsxs)("span", {
                                     className: "DocsLandingCardCount",
-                                    children: [Es(Ts).sections.length, " ", fs]
+                                    children: [Rx(rx).sections.length, " ", Ox]
                                   })]
-                                }, Qs)
+                                }, Hx)
                               }))
                             })
                           }
-                          const uT = 240;
+                          const br = 240;
 
-                          function IT(ss) {
+                          function Mr(xx) {
                             let {
-                              faces: Qs
-                            } = ss;
-                            return (0, Os.jsxs)("span", {
+                              faces: Hx
+                            } = xx;
+                            return (0, Ix.jsxs)("span", {
                               className: "DocsCube",
                               "aria-hidden": "true",
-                              children: [(0, Os.jsx)("span", {
+                              children: [(0, Ix.jsx)("span", {
                                 className: "DocsCubeFace Top",
                                 style: {
-                                  backgroundImage: `url("${Qs.top}")`
+                                  backgroundImage: `url("${Hx.top}")`
                                 }
-                              }), (0, Os.jsx)("span", {
+                              }), (0, Ix.jsx)("span", {
                                 className: "DocsCubeFace Left",
                                 style: {
-                                  backgroundImage: `url("${Qs.left}")`
+                                  backgroundImage: `url("${Hx.left}")`
                                 }
-                              }), (0, Os.jsx)("span", {
+                              }), (0, Ix.jsx)("span", {
                                 className: "DocsCubeFace Right",
                                 style: {
-                                  backgroundImage: `url("${Qs.right}")`
+                                  backgroundImage: `url("${Hx.right}")`
                                 }
                               })]
                             })
                           }
 
-                          function pT(ss) {
+                          function Qr(xx) {
                             let {
-                              src: Qs
-                            } = ss;
-                            const [fs, ws] = (0, Ts.useState)(!1);
-                            return fs ? null : (0, Os.jsx)("img", {
-                              src: Qs,
+                              src: Hx
+                            } = xx;
+                            const [Ox, Kx] = (0, rx.useState)(!1);
+                            return Ox ? null : (0, Ix.jsx)("img", {
+                              src: Hx,
                               alt: "",
                               loading: "lazy",
                               onError: () => {
-                                console.warn(`Docs catalogue: could not load ${Qs}`), ws(!0)
+                                console.warn(`Docs catalogue: could not load ${Hx}`), Kx(!0)
                               }
                             })
                           }
 
-                          function xT(ss) {
+                          function mr(xx) {
                             let {
-                              kind: Qs
-                            } = ss;
-                            const fs = Nf(Qs),
-                              ws = jT(),
-                              Ks = (0, ls.s)(),
-                              [Fs, vs] = (0, Ts.useState)(""),
-                              [Us, Hs] = (0, Ts.useState)(null),
-                              [as, Bs] = (0, Ts.useState)(uT),
-                              [As, ys] = (0, Ts.useState)(null),
-                              es = (0, Ts.useRef)(null),
-                              Ns = Fs.trim().toLowerCase();
-                            (0, Ts.useEffect)((() => {
-                              const ss = (0, ks.v)(Ks.hash),
-                                Ts = fs.entries.find((fs => If(Qs, fs.name) === ss));
-                              if (Ts) es.current = Ts.name, vs(Ts.name), Hs(null), ys(Ts.name);
-                              else if (null !== es.current) {
-                                const ss = es.current;
-                                es.current = null, vs((Qs => Qs === ss ? "" : Qs)), ys(null)
+                              kind: Hx
+                            } = xx;
+                            const Ox = fO(Hx),
+                              Kx = Tr(),
+                              cx = (0, Jx.x)(),
+                              [tx, Sx] = (0, rx.useState)(""),
+                              [Dx, ox] = (0, rx.useState)(null),
+                              [ix, Xx] = (0, rx.useState)(br),
+                              [jx, Ax] = (0, rx.useState)(null),
+                              fx = (0, rx.useRef)(null),
+                              ax = tx.trim().toLowerCase();
+                            (0, rx.useEffect)((() => {
+                              const xx = (0, Yx.o)(cx.hash),
+                                rx = Ox.entries.find((Ox => QO(Hx, Ox.name) === xx));
+                              if (rx) fx.current = rx.name, Sx(rx.name), ox(null), Ax(rx.name);
+                              else if (null !== fx.current) {
+                                const xx = fx.current;
+                                fx.current = null, Sx((Hx => Hx === xx ? "" : Hx)), Ax(null)
                               }
-                            }), [fs, Qs, Ks.hash, Ks.key]), (0, Ts.useEffect)((() => {
-                              var ss;
-                              null !== As && (null === (ss = document.getElementById(If(Qs, As))) || void 0 === ss || ss.scrollIntoView({
+                            }), [Ox, Hx, cx.hash, cx.key]), (0, rx.useEffect)((() => {
+                              var xx;
+                              null !== jx && (null === (xx = document.getElementById(QO(Hx, jx))) || void 0 === xx || xx.scrollIntoView({
                                 block: "center"
                               }))
-                            }), [Qs, As]);
-                            const cs = fs.entries.filter((ss => (!Ns || ss.name.toLowerCase().includes(Ns)) && (!Us || ss.variants.includes(Us))));
-                            return (0, Os.jsxs)("div", {
+                            }), [Hx, jx]);
+                            const Px = Ox.entries.filter((xx => (!ax || xx.name.toLowerCase().includes(ax)) && (!Dx || xx.variants.includes(Dx))));
+                            return (0, Ix.jsxs)("div", {
                               className: "DocsCatalogue",
-                              children: [fs.notes.length > 0 && (0, Os.jsx)("div", {
+                              children: [Ox.notes.length > 0 && (0, Ix.jsx)("div", {
                                 className: "DocsProse",
-                                children: fs.notes.map((ss => (0, Os.jsx)("p", {
-                                  children: ss
-                                }, ss)))
-                              }), fs.legend.length > 0 && (0, Os.jsx)("div", {
+                                children: Ox.notes.map((xx => (0, Ix.jsx)("p", {
+                                  children: xx
+                                }, xx)))
+                              }), Ox.legend.length > 0 && (0, Ix.jsx)("div", {
                                 className: "DocsTableScroll",
-                                children: (0, Os.jsxs)("table", {
+                                children: (0, Ix.jsxs)("table", {
                                   className: "DocsTable DocsVariantLegend",
-                                  children: [(0, Os.jsx)("thead", {
-                                    children: (0, Os.jsxs)("tr", {
-                                      children: [(0, Os.jsx)("th", {
+                                  children: [(0, Ix.jsx)("thead", {
+                                    children: (0, Ix.jsxs)("tr", {
+                                      children: [(0, Ix.jsx)("th", {
                                         children: "Code"
-                                      }), (0, Os.jsx)("th", {
+                                      }), (0, Ix.jsx)("th", {
                                         children: "Variant"
-                                      }), (0, Os.jsx)("th", {
+                                      }), (0, Ix.jsx)("th", {
                                         children: "Name to use"
                                       })]
                                     })
-                                  }), (0, Os.jsx)("tbody", {
-                                    children: fs.legend.map((ss => (0, Os.jsxs)("tr", {
-                                      children: [(0, Os.jsx)("td", {
-                                        children: (0, Os.jsx)("button", {
+                                  }), (0, Ix.jsx)("tbody", {
+                                    children: Ox.legend.map((xx => (0, Ix.jsxs)("tr", {
+                                      children: [(0, Ix.jsx)("td", {
+                                        children: (0, Ix.jsx)("button", {
                                           type: "button",
-                                          className: Ds()("DocsVariantChip", {
-                                            Active: Us === ss.code
+                                          className: hx()("DocsVariantChip", {
+                                            Active: Dx === xx.code
                                           }),
-                                          "aria-pressed": Us === ss.code,
-                                          title: `Show only ${Qs} with ${ss.meaning} variants`,
+                                          "aria-pressed": Dx === xx.code,
+                                          title: `Show only ${Hx} with ${xx.meaning} variants`,
                                           onClick: () => {
-                                            Hs(Us === ss.code ? null : ss.code)
+                                            ox(Dx === xx.code ? null : xx.code)
                                           },
-                                          children: ss.code
+                                          children: xx.code
                                         })
-                                      }), (0, Os.jsx)("td", {
-                                        children: ss.meaning
-                                      }), (0, Os.jsx)("td", {
-                                        children: (0, Os.jsx)("code", {
+                                      }), (0, Ix.jsx)("td", {
+                                        children: xx.meaning
+                                      }), (0, Ix.jsx)("td", {
+                                        children: (0, Ix.jsx)("code", {
                                           className: "DocsInlineCode",
-                                          children: ss.usage
+                                          children: xx.usage
                                         })
                                       })]
-                                    }, ss.code)))
+                                    }, xx.code)))
                                   })]
                                 })
-                              }), fs.examples.length > 0 && (0, Os.jsx)(Cs, {
+                              }), Ox.examples.length > 0 && (0, Ix.jsx)(Wx, {
                                 lang: "text",
-                                code: fs.examples.join("\n")
-                              }), (0, Os.jsx)(Gf, {
+                                code: Ox.examples.join("\n")
+                              }), (0, Ix.jsx)(TO, {
                                 className: "DocsFilterBar",
-                                value: Fs,
-                                placeholder: `Search ${fs.entries.length} ${Qs}\u2026`,
-                                label: `Search ${Qs}`,
-                                onChange: ss => {
-                                  vs(ss), Bs(uT)
+                                value: tx,
+                                placeholder: `Search ${Ox.entries.length} ${Hx}\u2026`,
+                                label: `Search ${Hx}`,
+                                onChange: xx => {
+                                  Sx(xx), Xx(br)
                                 },
-                                count: Ns || Us ? {
-                                  visible: cs.length,
-                                  total: fs.entries.length
+                                count: ax || Dx ? {
+                                  visible: Px.length,
+                                  total: Ox.entries.length
                                 } : null,
-                                children: Us && (0, Os.jsxs)("button", {
+                                children: Dx && (0, Ix.jsxs)("button", {
                                   type: "button",
                                   className: "DocsVariantChip Active",
                                   onClick: () => {
-                                    Hs(null)
+                                    ox(null)
                                   },
-                                  children: [Us, " ", (0, Os.jsx)(Ms, {
+                                  children: [Dx, " ", (0, Ix.jsx)(Nx, {
                                     name: "cross"
                                   })]
                                 })
-                              }), (0, Os.jsx)("div", {
+                              }), (0, Ix.jsx)("div", {
                                 className: "DocsCatalogueGrid",
-                                children: cs.slice(0, as).map((ss => {
-                                  const fs = "blocks" === Qs ? null === ws || void 0 === ws ? void 0 : ws.getBlockFaces(ss.name) : null,
-                                    Ts = ws && !fs ? ws.getItemTextureUrl(ss.name) : null;
-                                  return (0, Os.jsxs)("div", {
-                                    id: If(Qs, ss.name),
-                                    className: Ds()("DocsCatalogueTile", {
-                                      Linked: ss.name === As
+                                children: Px.slice(0, ix).map((xx => {
+                                  const Ox = "blocks" === Hx ? null === Kx || void 0 === Kx ? void 0 : Kx.getBlockFaces(xx.name) : null,
+                                    rx = Kx && !Ox ? Kx.getItemTextureUrl(xx.name) : null;
+                                  return (0, Ix.jsxs)("div", {
+                                    id: QO(Hx, xx.name),
+                                    className: hx()("DocsCatalogueTile", {
+                                      Linked: xx.name === jx
                                     }),
-                                    children: [(0, Os.jsxs)("span", {
+                                    children: [(0, Ix.jsxs)("span", {
                                       className: "DocsCatalogueTexture",
-                                      children: [fs && (0, Os.jsx)(IT, {
-                                        faces: fs
-                                      }), Ts && (0, Os.jsx)(pT, {
-                                        src: Ts
+                                      children: [Ox && (0, Ix.jsx)(Mr, {
+                                        faces: Ox
+                                      }), rx && (0, Ix.jsx)(Qr, {
+                                        src: rx
                                       })]
-                                    }), (0, Os.jsx)("span", {
+                                    }), (0, Ix.jsx)("span", {
                                       className: "DocsCatalogueName",
-                                      children: ss.name
-                                    }), ss.variants.length > 0 && (0, Os.jsx)("span", {
+                                      children: xx.name
+                                    }), xx.variants.length > 0 && (0, Ix.jsx)("span", {
                                       className: "DocsCatalogueVariants",
-                                      children: ss.variants.map((ss => (0, Os.jsx)("span", {
-                                        children: ss
-                                      }, ss)))
-                                    }), (0, Os.jsx)(ns, {
-                                      text: ss.name,
+                                      children: xx.variants.map((xx => (0, Ix.jsx)("span", {
+                                        children: xx
+                                      }, xx)))
+                                    }), (0, Ix.jsx)(Tx, {
+                                      text: xx.name,
                                       className: "DocsCatalogueCopy"
                                     })]
-                                  }, ss.name)
+                                  }, xx.name)
                                 }))
-                              }), cs.length > as && (0, Os.jsxs)("button", {
+                              }), Px.length > ix && (0, Ix.jsxs)("button", {
                                 type: "button",
                                 className: "DocsShowMore",
                                 onClick: () => {
-                                  Bs(cs.length)
+                                  Xx(Px.length)
                                 },
-                                children: ["Show all ", cs.length]
-                              }), 0 === cs.length && (0, Os.jsxs)("p", {
+                                children: ["Show all ", Px.length]
+                              }), 0 === Px.length && (0, Ix.jsxs)("p", {
                                 className: "DocsEmpty",
-                                children: ["No ", Qs, " match."]
+                                children: ["No ", Hx, " match."]
                               })]
                             })
                           }
-                          var qT = fs(5954),
-                            mT = fs(1754);
-                          const iT = .95 * qT.d;
+                          var sr = Ox(5985),
+                            nr = Ox(1924);
+                          const lr = .95 * sr.b;
 
-                          function VT(ss) {
-                            return /^\s*```/.test(ss)
+                          function er(xx) {
+                            return /^\s*```/.test(xx)
                           }
 
-                          function ET(ss, Qs) {
-                            const fs = [
+                          function pr(xx, Hx) {
+                            const Ox = [
                               []
                             ];
-                            let Ts = !1;
-                            for (const ws of ss.split("\n")) !Ts && Qs(ws) && fs.at(-1).length > 0 && fs.push([]), VT(ws) && (Ts = !Ts), fs.at(-1).push(ws);
-                            return fs.map((ss => ss.join("\n").trim())).filter(Boolean)
+                            let rx = !1;
+                            for (const Kx of xx.split("\n")) !rx && Hx(Kx) && Ox.at(-1).length > 0 && Ox.push([]), er(Kx) && (rx = !rx), Ox.at(-1).push(Kx);
+                            return Ox.map((xx => xx.join("\n").trim())).filter(Boolean)
                           }
 
-                          function zT(ss, Qs) {
-                            const fs = `${"#".repeat(Qs)} `,
-                              Ts = [];
-                            let ws = !1;
-                            for (const Ds of ss.split("\n")) VT(Ds) ? ws = !ws : !ws && Ds.startsWith(fs) && Ts.push(Ds.slice(fs.length).trim());
-                            return Ts
+                          function Er(xx, Hx) {
+                            const Ox = `${"#".repeat(Hx)} `,
+                              rx = [];
+                            let Kx = !1;
+                            for (const hx of xx.split("\n")) er(hx) ? Kx = !Kx : !Kx && hx.startsWith(Ox) && rx.push(hx.slice(Ox.length).trim());
+                            return rx
                           }
 
-                          function YT(ss) {
-                            return ss.markdown.replace(/^\s*# .*\n/, "").trim()
+                          function Rr(xx) {
+                            return xx.markdown.replace(/^\s*# .*\n/, "").trim()
                           }
-                          class gT {
-                            constructor(ss, Qs) {
-                              this.origin = Qs, this.pages = void 0, this.partPaths = new Map;
-                              const fs = ss.map((ss => {
-                                const Qs = Qs => this.resolveLinks(ss, Qs).length,
-                                  fs = function(ss, Qs) {
-                                    const fs = ss.map((ss => Qs(ss.markdown) + 2)),
-                                      Ts = fs.reduce(((ss, Qs) => ss + Qs), 0),
-                                      ws = Ts / Math.ceil(Ts / iT),
-                                      Ds = [];
-                                    let Ks = 0;
-                                    return ss.forEach(((ss, Qs) => {
-                                      const Ts = fs[Qs];
-                                      (0 === Ds.length || Ks + Ts > iT || Ks + Ts / 2 > ws) && (Ds.push([]), Ks = 0), Ds.at(-1).push(ss), Ks += Ts
-                                    })), Ds
-                                  }(function(ss, Qs) {
-                                    return ET(ss, (ss => ss.startsWith("## "))).flatMap((ss => {
-                                      var fs;
-                                      const Ts = null !== (fs = zT(ss, 2)[0]) && void 0 !== fs ? fs : "";
-                                      if (Qs(ss) <= iT) return [{
-                                        markdown: ss,
-                                        section: Ts
+                          class Ur {
+                            constructor(xx, Hx) {
+                              this.origin = Hx, this.pages = void 0, this.partPaths = new Map;
+                              const Ox = xx.map((xx => {
+                                const Hx = Hx => this.resolveLinks(xx, Hx).length,
+                                  Ox = function(xx, Hx) {
+                                    const Ox = xx.map((xx => Hx(xx.markdown) + 2)),
+                                      rx = Ox.reduce(((xx, Hx) => xx + Hx), 0),
+                                      Kx = rx / Math.ceil(rx / lr),
+                                      hx = [];
+                                    let cx = 0;
+                                    return xx.forEach(((xx, Hx) => {
+                                      const rx = Ox[Hx];
+                                      (0 === hx.length || cx + rx > lr || cx + rx / 2 > Kx) && (hx.push([]), cx = 0), hx.at(-1).push(xx), cx += rx
+                                    })), hx
+                                  }(function(xx, Hx) {
+                                    return pr(xx, (xx => xx.startsWith("## "))).flatMap((xx => {
+                                      var Ox;
+                                      const rx = null !== (Ox = Er(xx, 2)[0]) && void 0 !== Ox ? Ox : "";
+                                      if (Hx(xx) <= lr) return [{
+                                        markdown: xx,
+                                        section: rx
                                       }];
-                                      let ws = !1,
-                                        Ds = "";
-                                      return ET(ss, (ss => {
-                                        const Qs = ws && "" !== ss.trim();
-                                        return ws = "" === ss.trim(), Qs
-                                      })).map((ss => {
-                                        var Qs;
-                                        const fs = zT(ss, 3),
-                                          ws = ss.startsWith("### ") ? fs[0] : Ds;
-                                        return Ds = null !== (Qs = fs.at(-1)) && void 0 !== Qs ? Qs : Ds, {
-                                          markdown: ss,
-                                          section: Ts || ws
+                                      let Kx = !1,
+                                        hx = "";
+                                      return pr(xx, (xx => {
+                                        const Hx = Kx && "" !== xx.trim();
+                                        return Kx = "" === xx.trim(), Hx
+                                      })).map((xx => {
+                                        var Hx;
+                                        const Ox = Er(xx, 3),
+                                          Kx = xx.startsWith("### ") ? Ox[0] : hx;
+                                        return hx = null !== (Hx = Ox.at(-1)) && void 0 !== Hx ? Hx : hx, {
+                                          markdown: xx,
+                                          section: rx || Kx
                                         }
                                       }))
                                     }))
-                                  }(YT(ss), Qs), Qs);
+                                  }(Rr(xx), Hx), Hx);
                                 return {
-                                  page: ss,
-                                  groups: fs.length > 1 ? fs : []
+                                  page: xx,
+                                  groups: Ox.length > 1 ? Ox : []
                                 }
                               }));
                               for (const {
-                                  page: Ts,
-                                  groups: ws
+                                  page: rx,
+                                  groups: Kx
                                 }
-                                of fs) ws.forEach(((ss, Qs) => {
-                                const fs = (0, qT.v)(Ts.slug, Qs);
-                                for (const ws of ss.flatMap((ss => [...zT(ss.markdown, 2), ...zT(ss.markdown, 3)]))) {
-                                  const ss = `${Ts.id}#${(0,ks.w)(ws)}`;
-                                  this.partPaths.has(ss) || this.partPaths.set(ss, fs)
+                                of Ox) Kx.forEach(((xx, Hx) => {
+                                const Ox = (0, sr.y)(rx.slug, Hx);
+                                for (const Kx of xx.flatMap((xx => [...Er(xx.markdown, 2), ...Er(xx.markdown, 3)]))) {
+                                  const xx = `${rx.id}#${(0,Yx.s)(Kx)}`;
+                                  this.partPaths.has(xx) || this.partPaths.set(xx, Ox)
                                 }
                               }));
-                              this.pages = fs.map((ss => {
+                              this.pages = Ox.map((xx => {
                                 let {
-                                  page: Qs,
-                                  groups: fs
-                                } = ss;
+                                  page: Hx,
+                                  groups: Ox
+                                } = xx;
                                 return {
-                                  page: Qs,
-                                  path: (0, qT.t)(Qs.slug),
-                                  markdown: `# ${Qs.title}\n\n${this.resolveLinks(Qs,YT(Qs))}\n`,
-                                  parts: fs.map(((ss, Ts) => this.renderPart(Qs, ss, Ts, fs.length)))
+                                  page: Hx,
+                                  path: (0, sr.v)(Hx.slug),
+                                  markdown: `# ${Hx.title}\n\n${this.resolveLinks(Hx,Rr(Hx))}\n`,
+                                  parts: Ox.map(((xx, rx) => this.renderPart(Hx, xx, rx, Ox.length)))
                                 }
                               }))
                             }
-                            url(ss) {
-                              return `${this.origin}${ss}`
+                            url(xx) {
+                              return `${this.origin}${xx}`
                             }
-                            getPage(ss) {
-                              return this.pages.find((Qs => Qs.page.id === ss))
+                            getPage(xx) {
+                              return this.pages.find((Hx => Hx.page.id === xx))
                             }
                             oversizedFiles() {
-                              return this.pages.flatMap((ss => (ss.parts.length > 0 ? ss.parts : [{
-                                path: ss.path,
+                              return this.pages.flatMap((xx => (xx.parts.length > 0 ? xx.parts : [{
+                                path: xx.path,
                                 label: "",
-                                markdown: ss.markdown
-                              }]).filter((ss => ss.markdown.length > qT.d))))
+                                markdown: xx.markdown
+                              }]).filter((xx => xx.markdown.length > sr.b))))
                             }
-                            markdownUrl(ss, Qs) {
-                              const fs = Qs && this.partPaths.get(`${ss.id}#${Qs}`) || (0, qT.t)(ss.slug);
-                              return this.url(Qs ? `${fs}#${Qs}` : fs)
+                            markdownUrl(xx, Hx) {
+                              const Ox = Hx && this.partPaths.get(`${xx.id}#${Hx}`) || (0, sr.v)(xx.slug);
+                              return this.url(Hx ? `${Ox}#${Hx}` : Ox)
                             }
-                            resolveLinks(ss, Qs) {
-                              return Qs.replace(/\]\((#[^)]+)\)/g, ((Qs, fs) => {
-                                var Ts;
-                                const ws = null !== (Ts = Ys(fs)) && void 0 !== Ts ? Ts : this.samePageTarget(ss, fs);
-                                return ws ? `](${this.markdownUrl(ws.page,ws.anchor)})` : Qs
+                            resolveLinks(xx, Hx) {
+                              return Hx.replace(/\]\((#[^)]+)\)/g, ((Hx, Ox) => {
+                                var rx;
+                                const Kx = null !== (rx = qx(Ox)) && void 0 !== rx ? rx : this.samePageTarget(xx, Ox);
+                                return Kx ? `](${this.markdownUrl(Kx.page,Kx.anchor)})` : Hx
                               }))
                             }
-                            samePageTarget(ss, Qs) {
-                              const fs = (0, ks.w)(Qs.slice(1));
-                              return zs(ss, fs) ? {
-                                page: ss,
-                                anchor: fs
+                            samePageTarget(xx, Hx) {
+                              const Ox = (0, Yx.s)(Hx.slice(1));
+                              return Ux(xx, Ox) ? {
+                                page: xx,
+                                anchor: Ox
                               } : null
                             }
-                            renderPart(ss, Qs, fs, Ts) {
-                              const ws = function(ss) {
-                                  const Qs = ss.map((ss => ss.section)).filter(Boolean);
-                                  if (0 === Qs.length) return "";
-                                  const fs = Qs[0],
-                                    Ts = Qs.at(-1);
-                                  return fs === Ts ? fs : `${fs} to ${Ts}`
-                                }(Qs),
-                                Ds = Qs.map((ss => ss.markdown)).join("\n\n"),
-                                Ks = ws ? `It covers ${ws}. ` : "",
-                                ls = `Part ${fs+1} of ${Ts} of [${ss.title}](${this.url((0,qT.t)(ss.slug))}). ${Ks}[llms.txt](${this.url(qT.i)}) lists every part.`;
+                            renderPart(xx, Hx, Ox, rx) {
+                              const Kx = function(xx) {
+                                  const Hx = xx.map((xx => xx.section)).filter(Boolean);
+                                  if (0 === Hx.length) return "";
+                                  const Ox = Hx[0],
+                                    rx = Hx.at(-1);
+                                  return Ox === rx ? Ox : `${Ox} to ${rx}`
+                                }(Hx),
+                                hx = Hx.map((xx => xx.markdown)).join("\n\n"),
+                                cx = Kx ? `It covers ${Kx}. ` : "",
+                                Jx = `Part ${Ox+1} of ${rx} of [${xx.title}](${this.url((0,sr.v)(xx.slug))}). ${cx}[llms.txt](${this.url(sr.i)}) lists every part.`;
                               return {
-                                path: (0, qT.v)(ss.slug, fs),
-                                label: ws,
-                                markdown: `# ${ss.title}, part ${fs+1} of ${Ts}\n\n${ls}\n\n${this.resolveLinks(ss,Ds)}\n`
+                                path: (0, sr.y)(xx.slug, Ox),
+                                label: Kx,
+                                markdown: `# ${xx.title}, part ${Ox+1} of ${rx}\n\n${Jx}\n\n${this.resolveLinks(xx,hx)}\n`
                               }
                             }
-                            llmsTxt(ss) {
-                              const Qs = ["# Bloxd Code API", "", "> JavaScript that runs inside Bloxd, in code blocks, boards and World Code: from a block that launches players into the sky to a whole custom game. Code calls methods on the `api` object and defines callbacks that react to game events.", "", `Each link is a page of the docs as Markdown. A page longer than about ${bT(qT.d)} tokens is also split into parts, listed under it, so that each fits a small context window. People read the same docs at ${this.url("/docs")}.`];
-                              for (const fs of ms) {
-                                Qs.push("", `## ${fs.title}`, "");
-                                for (const ss of fs.pageIds) {
-                                  const fs = this.getPage(ss),
+                            llmsTxt(xx) {
+                              const Hx = ["# Bloxd Code API", "", "> JavaScript that runs inside Bloxd, in code blocks, boards and World Code: from a block that launches players into the sky to a whole custom game. Code calls methods on the `api` object and defines callbacks that react to game events.", "", `Each link is a page of the docs as Markdown. A page longer than about ${qr(sr.b)} tokens is also split into parts, listed under it, so that each fits a small context window. People read the same docs at ${this.url("/docs")}.`];
+                              for (const Ox of ex) {
+                                Hx.push("", `## ${Ox.title}`, "");
+                                for (const xx of Ox.pageIds) {
+                                  const Ox = this.getPage(xx),
                                     {
-                                      page: Ts,
-                                      parts: ws
-                                    } = fs,
-                                    Ds = `About ${bT(fs.markdown.length)} tokens${ws.length>0?`, in ${ws.length} parts:`:"."}`;
-                                  Qs.push(`- [${Ts.title}](${this.url(fs.path)}): ${Ts.summary} ${Ds}`), ws.forEach(((ss, fs) => {
-                                    Qs.push(`  - [Part ${fs+1}${ss.label?`: ${ss.label}`:""}](${this.url(ss.path)})`)
+                                      page: rx,
+                                      parts: Kx
+                                    } = Ox,
+                                    hx = `About ${qr(Ox.markdown.length)} tokens${Kx.length>0?`, in ${Kx.length} parts:`:"."}`;
+                                  Hx.push(`- [${rx.title}](${this.url(Ox.path)}): ${rx.summary} ${hx}`), Kx.forEach(((xx, Ox) => {
+                                    Hx.push(`  - [Part ${Ox+1}${xx.label?`: ${xx.label}`:""}](${this.url(xx.path)})`)
                                   }))
                                 }
                               }
-                              return Qs.push("", "## Optional", "", `- [Every page in one file](${this.url(qT.f)}): About ${bT(ss.length)} tokens, for a model with a large context window.`, ""), Qs.join("\n")
+                              return Hx.push("", "## Optional", "", `- [Every page in one file](${this.url(sr.e)}): About ${qr(xx.length)} tokens, for a model with a large context window.`, ""), Hx.join("\n")
                             }
                             llmsFullTxt() {
-                              return ms.flatMap((ss => ss.pageIds.map((ss => this.getPage(ss).markdown)))).join("\n---\n\n")
+                              return ex.flatMap((xx => xx.pageIds.map((xx => this.getPage(xx).markdown)))).join("\n---\n\n")
                             }
                             files() {
-                              const ss = this.llmsFullTxt(),
-                                Qs = this.llmsTxt(ss),
-                                fs = new Map([
-                                  [qT.o, Qs],
-                                  [qT.i, Qs],
-                                  [qT.f, ss]
+                              const xx = this.llmsFullTxt(),
+                                Hx = this.llmsTxt(xx),
+                                Ox = new Map([
+                                  [sr.n, Hx],
+                                  [sr.i, Hx],
+                                  [sr.e, xx]
                                 ]);
-                              for (const Ts of this.pages) {
-                                fs.set(Ts.path, Ts.markdown);
-                                for (const ss of Ts.parts) fs.set(ss.path, ss.markdown)
+                              for (const rx of this.pages) {
+                                Ox.set(rx.path, rx.markdown);
+                                for (const xx of rx.parts) Ox.set(xx.path, xx.markdown)
                               }
-                              return fs
+                              return Ox
                             }
                           }
 
-                          function bT(ss) {
-                            return `${Math.max(1,Math.round(ss/4e3))}K`
+                          function qr(xx) {
+                            return `${Math.max(1,Math.round(xx/4e3))}K`
                           }
-                          let WT = null;
+                          let Lr = null;
 
-                          function XT() {
-                            return WT ??= new gT(qs, mT.d), WT
+                          function Vr() {
+                            return Lr ??= new Ur(lx, nr.d), Lr
                           }
-                          var RT = fs(5956);
-                          const PT = [RT.e, RT.l];
+                          var wr = Ox(5988);
+                          const Br = [wr.i, wr.o];
 
-                          function oT(ss) {
-                            return XT().getPage(ss.id).parts.length > 0 ? `Read ${qT.k}, then the parts of the Bloxd Code API's ${ss.title} page it lists, so I can ask questions about it.` : `Read ${mT.d}${(0,qT.t)(ss.slug)} so I can ask questions about it. ${RT.k}`
+                          function Zr(xx) {
+                            return Vr().getPage(xx.id).parts.length > 0 ? `Read ${sr.k}, then the parts of the Bloxd Code API's ${xx.title} page it lists, so I can ask questions about it.` : `Read ${nr.d}${(0,sr.v)(xx.slug)} so I can ask questions about it. ${wr.n}`
                           }
 
-                          function ST(ss) {
+                          function gr(xx) {
                             let {
-                              page: Qs
-                            } = ss;
-                            const [fs, Ts] = es();
-                            return (0, Os.jsxs)("div", {
+                              page: Hx
+                            } = xx;
+                            const [Ox, rx] = fx();
+                            return (0, Ix.jsxs)("div", {
                               className: "DocsPageAgentActions",
-                              children: [(0, Os.jsxs)("button", {
+                              children: [(0, Ix.jsxs)("button", {
                                 type: "button",
                                 className: "DocsPageAgentAction",
                                 onClick: () => {
-                                  Ts(XT().getPage(Qs.id).markdown)
+                                  rx(Vr().getPage(Hx.id).markdown)
                                 },
-                                children: [(0, Os.jsx)(Ms, {
-                                  name: !1 === (null === fs || void 0 === fs ? void 0 : fs.failed) ? "check" : "copy"
-                                }), (0, Os.jsx)("span", {
-                                  children: fs ? fs.failed ? "Copy failed" : "Copied" : "Copy page"
+                                children: [(0, Ix.jsx)(Nx, {
+                                  name: !1 === (null === Ox || void 0 === Ox ? void 0 : Ox.failed) ? "check" : "copy"
+                                }), (0, Ix.jsx)("span", {
+                                  children: Ox ? Ox.failed ? "Copy failed" : "Copied" : "Copy page"
                                 })]
-                              }), PT.map((ss => (0, Os.jsxs)("a", {
+                              }), Br.map((xx => (0, Ix.jsxs)("a", {
                                 className: "DocsPageAgentAction",
-                                href: (0, RT.b)(ss, oT(Qs)),
+                                href: (0, wr.e)(xx, Zr(Hx)),
                                 target: "_blank",
                                 rel: "noreferrer",
-                                children: [(0, Os.jsx)(Ms, {
+                                children: [(0, Ix.jsx)(Nx, {
                                   name: "external-link"
-                                }), (0, Os.jsxs)("span", {
-                                  children: ["Open in ", ss.name]
+                                }), (0, Ix.jsxs)("span", {
+                                  children: ["Open in ", xx.name]
                                 })]
-                              }, ss.name)))]
+                              }, xx.name)))]
                             })
                           }
 
-                          function sw(ss) {
-                            return `#${[0,1,2].map((Qs=>Math.round(Math.min(255,Math.max(0,ss[Qs]))).toString(16).padStart(2,"0"))).join("")}`
+                          function Cr(xx) {
+                            return `#${[0,1,2].map((Hx=>Math.round(Math.min(255,Math.max(0,xx[Hx]))).toString(16).padStart(2,"0"))).join("")}`
                           }
 
-                          function Qw(ss) {
-                            return [parseInt(ss.slice(1, 3), 16), parseInt(ss.slice(3, 5), 16), parseInt(ss.slice(5, 7), 16)]
+                          function kr(xx) {
+                            return [parseInt(xx.slice(1, 3), 16), parseInt(xx.slice(3, 5), 16), parseInt(xx.slice(5, 7), 16)]
                           }
 
-                          function fw(ss) {
+                          function yr(xx) {
                             let {
-                              label: Qs,
-                              min: fs,
-                              max: Ts,
-                              step: ws,
-                              low: Ds,
-                              high: Ks,
-                              onChange: ls
-                            } = ss;
-                            return (0, Os.jsxs)("div", {
+                              label: Hx,
+                              min: Ox,
+                              max: rx,
+                              step: Kx,
+                              low: hx,
+                              high: cx,
+                              onChange: Jx
+                            } = xx;
+                            return (0, Ix.jsxs)("div", {
                               className: "DocsControl",
-                              children: [(0, Os.jsxs)("div", {
+                              children: [(0, Ix.jsxs)("div", {
                                 className: "DocsControlLabel",
-                                children: [(0, Os.jsx)("span", {
-                                  children: Qs
-                                }), (0, Os.jsx)("span", {
+                                children: [(0, Ix.jsx)("span", {
+                                  children: Hx
+                                }), (0, Ix.jsx)("span", {
                                   className: "DocsControlValue",
-                                  children: Ds === Ks ? Ds : `${Ds}\u2013${Ks}`
+                                  children: hx === cx ? hx : `${hx}\u2013${cx}`
                                 })]
-                              }), (0, Os.jsxs)("div", {
+                              }), (0, Ix.jsxs)("div", {
                                 className: "DocsParticleRange",
-                                children: [(0, Os.jsx)("input", {
+                                children: [(0, Ix.jsx)("input", {
                                   type: "range",
-                                  min: fs,
-                                  max: Ts,
-                                  step: ws,
-                                  value: Math.min(Ts, Ds),
-                                  "aria-label": `Minimum ${Qs.toLowerCase()}`,
-                                  onChange: ss => {
-                                    const Qs = Number(ss.target.value);
-                                    ls(Qs, Math.max(Qs, Ks))
+                                  min: Ox,
+                                  max: rx,
+                                  step: Kx,
+                                  value: Math.min(rx, hx),
+                                  "aria-label": `Minimum ${Hx.toLowerCase()}`,
+                                  onChange: xx => {
+                                    const Hx = Number(xx.target.value);
+                                    Jx(Hx, Math.max(Hx, cx))
                                   }
-                                }), (0, Os.jsx)("input", {
+                                }), (0, Ix.jsx)("input", {
                                   type: "range",
-                                  min: fs,
-                                  max: Ts,
-                                  step: ws,
-                                  value: Math.min(Ts, Ks),
-                                  "aria-label": `Maximum ${Qs.toLowerCase()}`,
-                                  onChange: ss => {
-                                    const Qs = Number(ss.target.value);
-                                    ls(Math.min(Qs, Ds), Qs)
+                                  min: Ox,
+                                  max: rx,
+                                  step: Kx,
+                                  value: Math.min(rx, cx),
+                                  "aria-label": `Maximum ${Hx.toLowerCase()}`,
+                                  onChange: xx => {
+                                    const Hx = Number(xx.target.value);
+                                    Jx(Math.min(Hx, hx), Hx)
                                   }
                                 })]
                               })]
                             })
                           }
 
-                          function Tw(ss) {
+                          function vr(xx) {
                             let {
-                              label: Qs,
-                              min: fs,
-                              max: Ts,
-                              step: ws,
-                              value: Ds,
-                              onChange: Ks,
-                              format: ls = String
-                            } = ss;
-                            return (0, Os.jsxs)("div", {
+                              label: Hx,
+                              min: Ox,
+                              max: rx,
+                              step: Kx,
+                              value: hx,
+                              onChange: cx,
+                              format: Jx = String
+                            } = xx;
+                            return (0, Ix.jsxs)("div", {
                               className: "DocsControl",
-                              children: [(0, Os.jsxs)("div", {
+                              children: [(0, Ix.jsxs)("div", {
                                 className: "DocsControlLabel",
-                                children: [(0, Os.jsx)("span", {
-                                  children: Qs
-                                }), (0, Os.jsx)("span", {
+                                children: [(0, Ix.jsx)("span", {
+                                  children: Hx
+                                }), (0, Ix.jsx)("span", {
                                   className: "DocsControlValue",
-                                  children: ls(Ds)
+                                  children: Jx(hx)
                                 })]
-                              }), (0, Os.jsx)("input", {
+                              }), (0, Ix.jsx)("input", {
                                 type: "range",
-                                min: fs,
-                                max: Ts,
-                                step: ws,
-                                value: Math.min(Ts, Math.max(fs, Ds)),
-                                "aria-label": Qs,
-                                onChange: ss => {
-                                  Ks(Number(ss.target.value))
+                                min: Ox,
+                                max: rx,
+                                step: Kx,
+                                value: Math.min(rx, Math.max(Ox, hx)),
+                                "aria-label": Hx,
+                                onChange: xx => {
+                                  cx(Number(xx.target.value))
                                 }
                               })]
                             })
                           }
 
-                          function ww(ss) {
+                          function xK(xx) {
                             let {
-                              opts: Qs,
-                              onChange: fs
-                            } = ss;
-                            const Ts = Qs.colorGradients;
-                            if (!Wf(Ts)) return (0, Os.jsxs)("div", {
+                              opts: Hx,
+                              onChange: Ox
+                            } = xx;
+                            const rx = Hx.colorGradients;
+                            if (!LO(rx)) return (0, Ix.jsxs)("div", {
                               className: "DocsControl",
-                              children: [(0, Os.jsx)("div", {
+                              children: [(0, Ix.jsx)("div", {
                                 className: "DocsControlLabel",
-                                children: (0, Os.jsx)("span", {
+                                children: (0, Ix.jsx)("span", {
                                   children: "Colours, one per particle"
                                 })
-                              }), (0, Os.jsx)("div", {
+                              }), (0, Ix.jsx)("div", {
                                 className: "DocsParticleSwatches",
-                                children: Ts.map(((ss, Qs) => (0, Os.jsx)("input", {
+                                children: rx.map(((xx, Hx) => (0, Ix.jsx)("input", {
                                   type: "color",
-                                  value: sw(ss.color),
-                                  "aria-label": `Colour ${Qs+1}`,
-                                  onChange: ss => {
-                                    const ws = [...Ts];
-                                    ws[Qs] = {
-                                      color: Qw(ss.target.value)
-                                    }, fs(ws)
+                                  value: Cr(xx.color),
+                                  "aria-label": `Colour ${Hx+1}`,
+                                  onChange: xx => {
+                                    const Kx = [...rx];
+                                    Kx[Hx] = {
+                                      color: kr(xx.target.value)
+                                    }, Ox(Kx)
                                   }
-                                }, Qs)))
+                                }, Hx)))
                               })]
                             });
-                            const ws = (ss, Qs) => {
-                              const ws = [...Ts];
-                              ws[ss] = Qs, fs(ws)
+                            const Kx = (xx, Hx) => {
+                              const Kx = [...rx];
+                              Kx[xx] = Hx, Ox(Kx)
                             };
-                            return (0, Os.jsxs)("div", {
+                            return (0, Ix.jsxs)("div", {
                               className: "DocsControl",
-                              children: [(0, Os.jsxs)("div", {
+                              children: [(0, Ix.jsxs)("div", {
                                 className: "DocsControlLabel",
-                                children: [(0, Os.jsx)("span", {
+                                children: [(0, Ix.jsx)("span", {
                                   children: "Colour over lifetime"
-                                }), (0, Os.jsx)("span", {
+                                }), (0, Ix.jsx)("span", {
                                   className: "DocsControlValue",
                                   children: "min \xb7 max"
                                 })]
-                              }), Ts.map(((ss, Qs) => {
-                                var fs;
-                                const Ts = null !== (fs = ss.maxColor) && void 0 !== fs ? fs : ss.minColor;
-                                return (0, Os.jsxs)("div", {
+                              }), rx.map(((xx, Hx) => {
+                                var Ox;
+                                const rx = null !== (Ox = xx.maxColor) && void 0 !== Ox ? Ox : xx.minColor;
+                                return (0, Ix.jsxs)("div", {
                                   className: "DocsParticleStop",
-                                  children: [(0, Os.jsxs)("span", {
+                                  children: [(0, Ix.jsxs)("span", {
                                     className: "DocsParticleStopTime",
-                                    children: [Math.round(100 * ss.timeFraction), "%"]
-                                  }), (0, Os.jsx)("span", {
+                                    children: [Math.round(100 * xx.timeFraction), "%"]
+                                  }), (0, Ix.jsx)("span", {
                                     className: "DocsParticleStopBar",
                                     style: {
-                                      background: `linear-gradient(90deg, ${sw(ss.minColor)}, ${sw(Ts)})`
+                                      background: `linear-gradient(90deg, ${Cr(xx.minColor)}, ${Cr(rx)})`
                                     }
-                                  }), (0, Os.jsx)("input", {
+                                  }), (0, Ix.jsx)("input", {
                                     type: "color",
-                                    value: sw(ss.minColor),
-                                    "aria-label": `Minimum colour at ${Math.round(100*ss.timeFraction)}%`,
-                                    onChange: fs => {
-                                      ws(Qs, {
-                                        ...ss,
-                                        minColor: [...Qw(fs.target.value), ss.minColor[3]]
+                                    value: Cr(xx.minColor),
+                                    "aria-label": `Minimum colour at ${Math.round(100*xx.timeFraction)}%`,
+                                    onChange: Ox => {
+                                      Kx(Hx, {
+                                        ...xx,
+                                        minColor: [...kr(Ox.target.value), xx.minColor[3]]
                                       })
                                     }
-                                  }), (0, Os.jsx)("input", {
+                                  }), (0, Ix.jsx)("input", {
                                     type: "color",
-                                    value: sw(Ts),
-                                    "aria-label": `Maximum colour at ${Math.round(100*ss.timeFraction)}%`,
-                                    onChange: fs => {
-                                      ws(Qs, {
-                                        ...ss,
-                                        maxColor: [...Qw(fs.target.value), Ts[3]]
+                                    value: Cr(rx),
+                                    "aria-label": `Maximum colour at ${Math.round(100*xx.timeFraction)}%`,
+                                    onChange: Ox => {
+                                      Kx(Hx, {
+                                        ...xx,
+                                        maxColor: [...kr(Ox.target.value), rx[3]]
                                       })
                                     }
                                   })]
-                                }, Qs)
+                                }, Hx)
                               }))]
                             })
                           }
-                          const Dw = [-.5, -.5, -.5],
-                            Kw = [.5, .5, .5],
-                            lw = [0, 1, 2, 3, 4, 5, 6, 7].map((ss => [1 & ss ? Kw[0] : Dw[0], 2 & ss ? Kw[1] : Dw[1], 4 & ss ? Kw[2] : Dw[2]]));class Fw {
+                          const HK = [-.5, -.5, -.5],
+                            OK = [.5, .5, .5],
+                            rK = [0, 1, 2, 3, 4, 5, 6, 7].map((xx => [1 & xx ? OK[0] : HK[0], 2 & xx ? OK[1] : HK[1], 4 & xx ? OK[2] : HK[2]]));class KK {
                             constructor() {
                               this.tints = new WeakMap
                             }
-                            get(ss, Qs, fs, Ts) {
-                              const ws = Math.round(31 * Qs),
-                                Ds = Math.round(31 * fs),
-                                Ks = Math.round(31 * Ts),
-                                ls = `${ws}|${Ds}|${Ks}`;
-                              let Fs = this.tints.get(ss);
-                              (!Fs || Fs.size > 2e3) && (Fs = new Map, this.tints.set(ss, Fs));
-                              let vs = Fs.get(ls);
-                              if (vs) return vs;
-                              vs = document.createElement("canvas"), vs.width = ss.naturalWidth || 16, vs.height = ss.naturalHeight || 16;
-                              const Us = vs.getContext("2d");
-                              return Us ? (Us.imageSmoothingEnabled = !1, Us.drawImage(ss, 0, 0, vs.width, vs.height), Us.globalCompositeOperation = "multiply", Us.fillStyle = `rgb(${ws/31*255}, ${Ds/31*255}, ${Ks/31*255})`, Us.fillRect(0, 0, vs.width, vs.height), Us.globalCompositeOperation = "destination-in", Us.drawImage(ss, 0, 0, vs.width, vs.height)) : console.warn("Particle preview: no 2D canvas context to tint a texture with"), Fs.set(ls, vs), vs
+                            get(xx, Hx, Ox, rx) {
+                              const Kx = Math.round(31 * Hx),
+                                hx = Math.round(31 * Ox),
+                                cx = Math.round(31 * rx),
+                                Jx = `${Kx}|${hx}|${cx}`;
+                              let tx = this.tints.get(xx);
+                              (!tx || tx.size > 2e3) && (tx = new Map, this.tints.set(xx, tx));
+                              let Sx = tx.get(Jx);
+                              if (Sx) return Sx;
+                              Sx = document.createElement("canvas"), Sx.width = xx.naturalWidth || 16, Sx.height = xx.naturalHeight || 16;
+                              const Dx = Sx.getContext("2d");
+                              return Dx ? (Dx.imageSmoothingEnabled = !1, Dx.drawImage(xx, 0, 0, Sx.width, Sx.height), Dx.globalCompositeOperation = "multiply", Dx.fillStyle = `rgb(${Kx/31*255}, ${hx/31*255}, ${cx/31*255})`, Dx.fillRect(0, 0, Sx.width, Sx.height), Dx.globalCompositeOperation = "destination-in", Dx.drawImage(xx, 0, 0, Sx.width, Sx.height)) : console.warn("Particle preview: no 2D canvas context to tint a texture with"), tx.set(Jx, Sx), Sx
                             }
                           }
 
-                          function vw(ss) {
+                          function hK(xx) {
                             let {
-                              opts: Qs,
-                              textureUrl: fs,
-                              burst: ws,
-                              paused: Ds
-                            } = ss;
-                            const Ks = (0, Ts.useRef)(null),
-                              ls = (0, Ts.useRef)(Qs);
-                            ls.current = Qs;
-                            const Fs = (0, Ts.useRef)(Ds);
-                            Fs.current = Ds;
-                            const vs = (0, Ts.useRef)(null),
-                              Us = (0, Ts.useRef)(null),
-                              Hs = (0, Ts.useMemo)((() => Math.min(16, Math.max(1.6, 1.05 * function(ss) {
-                                let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.random;
-                                const fs = [-.5, -.5, -.5],
-                                  Ts = [.5, .5, .5];
-                                let ws = .5;
-                                for (let Ds = 0; Ds < 40; Ds++) {
-                                  const Ds = Rf(ss, fs, Ts, Qs),
-                                    Ks = Math.max(Ds.life / 30, .001);
-                                  for (; Sf(Ds, ss.gravity, Ks);) ws = Math.max(ws, Math.hypot(Ds.pos[0], Ds.pos[1], Ds.pos[2]) + Ds.size / 2)
+                              opts: Hx,
+                              textureUrl: Ox,
+                              burst: Kx,
+                              paused: hx
+                            } = xx;
+                            const cx = (0, rx.useRef)(null),
+                              Jx = (0, rx.useRef)(Hx);
+                            Jx.current = Hx;
+                            const tx = (0, rx.useRef)(hx);
+                            tx.current = hx;
+                            const Sx = (0, rx.useRef)(null),
+                              Dx = (0, rx.useRef)(null),
+                              ox = (0, rx.useMemo)((() => Math.min(16, Math.max(1.6, 1.05 * function(xx) {
+                                let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.random;
+                                const Ox = [-.5, -.5, -.5],
+                                  rx = [.5, .5, .5];
+                                let Kx = .5;
+                                for (let hx = 0; hx < 40; hx++) {
+                                  const hx = wO(xx, Ox, rx, Hx),
+                                    cx = Math.max(hx.life / 30, .001);
+                                  for (; gO(hx, xx.gravity, cx);) Kx = Math.max(Kx, Math.hypot(hx.pos[0], hx.pos[1], hx.pos[2]) + hx.size / 2)
                                 }
-                                return ws
-                              }(Qs)))), [Qs]),
-                              as = (0, Ts.useRef)(Hs);
-                            return as.current = Hs, (0, Ts.useEffect)((() => {
-                              if (vs.current = null, !fs) return;
-                              const ss = new Image;
-                              let Qs = !1;
-                              return ss.onload = () => {
-                                Qs || (vs.current = ss)
-                              }, ss.onerror = () => {
-                                console.warn(`Particle preview: could not load the texture ${fs}`)
-                              }, ss.src = fs, () => {
-                                Qs = !0
+                                return Kx
+                              }(Hx)))), [Hx]),
+                              ix = (0, rx.useRef)(ox);
+                            return ix.current = ox, (0, rx.useEffect)((() => {
+                              if (Sx.current = null, !Ox) return;
+                              const xx = new Image;
+                              let Hx = !1;
+                              return xx.onload = () => {
+                                Hx || (Sx.current = xx)
+                              }, xx.onerror = () => {
+                                console.warn(`Particle preview: could not load the texture ${Ox}`)
+                              }, xx.src = Ox, () => {
+                                Hx = !0
                               }
-                            }), [fs]), (0, Ts.useEffect)((() => {
-                              var ss;
-                              null === (ss = Us.current) || void 0 === ss || ss.call(Us)
-                            }), [Qs, ws]), (0, Ts.useEffect)((() => {
-                              const ss = Ks.current,
-                                Qs = null === ss || void 0 === ss ? void 0 : ss.getContext("2d");
-                              if (!ss || !Qs) return void console.warn("Particle preview: no 2D canvas context to draw on");
-                              const fs = new Fw;
-                              let Ts = [],
-                                ws = 0,
-                                Ds = -.7,
-                                Hs = as.current,
-                                Bs = performance.now(),
-                                Os = 0,
-                                As = !0,
-                                Ms = null;
-                              const ys = () => {
-                                const ss = ls.current,
-                                  Qs = Math.min(400, Math.max(0, Math.ceil(ss.manualEmitCount)));
-                                Ts = [];
-                                for (let fs = 0; fs < Qs; fs++) Ts.push(Rf(ss, Dw, Kw, Math.random));
-                                ws = 0
+                            }), [Ox]), (0, rx.useEffect)((() => {
+                              var xx;
+                              null === (xx = Dx.current) || void 0 === xx || xx.call(Dx)
+                            }), [Hx, Kx]), (0, rx.useEffect)((() => {
+                              const xx = cx.current,
+                                Hx = null === xx || void 0 === xx ? void 0 : xx.getContext("2d");
+                              if (!xx || !Hx) return void console.warn("Particle preview: no 2D canvas context to draw on");
+                              const Ox = new KK;
+                              let rx = [],
+                                Kx = 0,
+                                hx = -.7,
+                                ox = ix.current,
+                                Xx = performance.now(),
+                                Ix = 0,
+                                jx = !0,
+                                Nx = null;
+                              const Ax = () => {
+                                const xx = Jx.current,
+                                  Hx = Math.min(400, Math.max(0, Math.ceil(xx.manualEmitCount)));
+                                rx = [];
+                                for (let Ox = 0; Ox < Hx; Ox++) rx.push(wO(xx, HK, OK, Math.random));
+                                Kx = 0
                               };
-                              Us.current = ys, ys();
-                              const es = Ks => {
-                                Os = requestAnimationFrame(es);
-                                const Us = Math.min(.05, (Ks - Bs) / 1e3);
-                                if (Bs = Ks, !As) return;
-                                const ns = window.devicePixelRatio || 1,
-                                  Ns = Math.round(ss.clientWidth * ns),
-                                  cs = Math.round(ss.clientHeight * ns);
-                                if (0 === Ns || 0 === cs) return;
-                                ss.width === Ns && ss.height === cs || (ss.width = Ns, ss.height = cs);
-                                const Gs = ls.current;
-                                null === Ms && (Ds += .18 * Us), Hs += (as.current - Hs) * Math.min(1, 4 * Us);
-                                const Cs = .6 * Us;
-                                Ts = Ts.filter((ss => Sf(ss, Gs.gravity, Cs))), 0 !== Ts.length || Fs.current || (ws += Us, ws > .6 && ys());
-                                const ks = function(ss, Qs, fs, Ts) {
-                                  const ws = 3.2 * Ts,
-                                    Ds = .44 * Math.min(ss, Qs) * ws / Ts,
-                                    Ks = Math.cos(fs),
-                                    ls = Math.sin(fs),
-                                    Fs = Math.cos(.42),
-                                    vs = Math.sin(.42);
-                                  return (fs, Ts, Us) => {
-                                    const Hs = fs * ls + Us * Ks,
-                                      as = ws - (Ts * vs + Hs * Fs);
-                                    if (as < .05) return null;
-                                    const Bs = Ds / as;
+                              Dx.current = Ax, Ax();
+                              const fx = cx => {
+                                Ix = requestAnimationFrame(fx);
+                                const Dx = Math.min(.05, (cx - Xx) / 1e3);
+                                if (Xx = cx, !jx) return;
+                                const Tx = window.devicePixelRatio || 1,
+                                  ax = Math.round(xx.clientWidth * Tx),
+                                  Px = Math.round(xx.clientHeight * Tx);
+                                if (0 === ax || 0 === Px) return;
+                                xx.width === ax && xx.height === Px || (xx.width = ax, xx.height = Px);
+                                const zx = Jx.current;
+                                null === Nx && (hx += .18 * Dx), ox += (ix.current - ox) * Math.min(1, 4 * Dx);
+                                const Wx = .6 * Dx;
+                                rx = rx.filter((xx => gO(xx, zx.gravity, Wx))), 0 !== rx.length || tx.current || (Kx += Dx, Kx > .6 && Ax());
+                                const Yx = function(xx, Hx, Ox, rx) {
+                                  const Kx = 3.2 * rx,
+                                    hx = .44 * Math.min(xx, Hx) * Kx / rx,
+                                    cx = Math.cos(Ox),
+                                    Jx = Math.sin(Ox),
+                                    tx = Math.cos(.42),
+                                    Sx = Math.sin(.42);
+                                  return (Ox, rx, Dx) => {
+                                    const ox = Ox * Jx + Dx * cx,
+                                      ix = Kx - (rx * Sx + ox * tx);
+                                    if (ix < .05) return null;
+                                    const Xx = hx / ix;
                                     return {
-                                      x: ss / 2 + (fs * Ks - Us * ls) * Bs,
-                                      y: Qs / 2 - (Ts * Fs - Hs * vs) * Bs,
-                                      scale: Bs,
-                                      depth: as
+                                      x: xx / 2 + (Ox * cx - Dx * Jx) * Xx,
+                                      y: Hx / 2 - (rx * tx - ox * Sx) * Xx,
+                                      scale: Xx,
+                                      depth: ix
                                     }
                                   }
-                                }(Ns, cs, Ds, Hs);
-                                ! function(ss, Qs, fs, Ts, ws) {
-                                  const Ds = ss.createLinearGradient(0, 0, 0, fs);
-                                  Ds.addColorStop(0, "#23262d"), Ds.addColorStop(1, "#16181c"), ss.globalCompositeOperation = "source-over", ss.globalAlpha = 1, ss.fillStyle = Ds, ss.fillRect(0, 0, Qs, fs);
-                                  const Ks = (Qs, fs) => {
-                                      const ws = Ts(Qs[0], Qs[1], Qs[2]),
-                                        Ds = Ts(fs[0], fs[1], fs[2]);
-                                      ws && Ds && (ss.beginPath(), ss.moveTo(ws.x, ws.y), ss.lineTo(Ds.x, Ds.y), ss.stroke())
+                                }(ax, Px, hx, ox);
+                                ! function(xx, Hx, Ox, rx, Kx) {
+                                  const hx = xx.createLinearGradient(0, 0, 0, Ox);
+                                  hx.addColorStop(0, "#23262d"), hx.addColorStop(1, "#16181c"), xx.globalCompositeOperation = "source-over", xx.globalAlpha = 1, xx.fillStyle = hx, xx.fillRect(0, 0, Hx, Ox);
+                                  const cx = (Hx, Ox) => {
+                                      const Kx = rx(Hx[0], Hx[1], Hx[2]),
+                                        hx = rx(Ox[0], Ox[1], Ox[2]);
+                                      Kx && hx && (xx.beginPath(), xx.moveTo(Kx.x, Kx.y), xx.lineTo(hx.x, hx.y), xx.stroke())
                                     },
-                                    ls = Math.ceil(ws) + 1,
-                                    Fs = Dw[1];
-                                  ss.lineWidth = 1, ss.strokeStyle = "rgba(255, 255, 255, 0.07)";
-                                  for (let vs = -ls; vs <= ls; vs++) Ks([vs + .5, Fs, .5 - ls], [vs + .5, Fs, ls + .5]), Ks([.5 - ls, Fs, vs + .5], [ls + .5, Fs, vs + .5]);
-                                  ss.strokeStyle = "rgba(255, 255, 255, 0.28)", ss.setLineDash([4, 4]);
-                                  for (const vs of lw)
-                                    for (const ss of lw) {
-                                      const Qs = [0, 1, 2].filter((Qs => vs[Qs] !== ss[Qs]));
-                                      1 === Qs.length && vs[Qs[0]] < ss[Qs[0]] && Ks(vs, ss)
+                                    Jx = Math.ceil(Kx) + 1,
+                                    tx = HK[1];
+                                  xx.lineWidth = 1, xx.strokeStyle = "rgba(255, 255, 255, 0.07)";
+                                  for (let Sx = -Jx; Sx <= Jx; Sx++) cx([Sx + .5, tx, .5 - Jx], [Sx + .5, tx, Jx + .5]), cx([.5 - Jx, tx, Sx + .5], [Jx + .5, tx, Sx + .5]);
+                                  xx.strokeStyle = "rgba(255, 255, 255, 0.28)", xx.setLineDash([4, 4]);
+                                  for (const Sx of rK)
+                                    for (const xx of rK) {
+                                      const Hx = [0, 1, 2].filter((Hx => Sx[Hx] !== xx[Hx]));
+                                      1 === Hx.length && Sx[Hx[0]] < xx[Hx[0]] && cx(Sx, xx)
                                     }
-                                  ss.setLineDash([])
-                                }(Qs, Ns, cs, ks, Hs);
-                                const hs = vs.current,
-                                  Zs = Ts.map((ss => ({
-                                    particle: ss,
-                                    at: ks(ss.pos[0], ss.pos[1], ss.pos[2])
-                                  }))).filter((ss => null !== ss.at)).sort(((ss, Qs) => Qs.at.depth - ss.at.depth));
-                                Qs.imageSmoothingEnabled = !1;
-                                for (const ss of function(ss) {
-                                    switch (ss) {
-                                      case Ef.g.OneOne:
+                                  xx.setLineDash([])
+                                }(Hx, ax, Px, Yx, ox);
+                                const Fx = Sx.current,
+                                  ux = rx.map((xx => ({
+                                    particle: xx,
+                                    at: Yx(xx.pos[0], xx.pos[1], xx.pos[2])
+                                  }))).filter((xx => null !== xx.at)).sort(((xx, Hx) => Hx.at.depth - xx.at.depth));
+                                Hx.imageSmoothingEnabled = !1;
+                                for (const xx of function(xx) {
+                                    switch (xx) {
+                                      case pO.c.OneOne:
                                         return [{
                                           operation: "lighter",
                                           usesAlpha: !1
                                         }];
-                                      case Ef.g.Add:
+                                      case pO.c.Add:
                                         return [{
                                           operation: "lighter",
                                           usesAlpha: !0
                                         }];
-                                      case Ef.g.Multiply:
+                                      case pO.c.Multiply:
                                         return [{
                                           operation: "multiply",
                                           usesAlpha: !0
                                         }];
-                                      case Ef.g.MultiplyAdd:
+                                      case pO.c.MultiplyAdd:
                                         return [{
                                           operation: "multiply",
                                           usesAlpha: !0
@@ -2957,665 +2957,665 @@ export const modules = {
                                           usesAlpha: !0
                                         }]
                                     }
-                                  }(Gs.blendMode)) {
-                                  Qs.globalCompositeOperation = ss.operation;
+                                  }(zx.blendMode)) {
+                                  Hx.globalCompositeOperation = xx.operation;
                                   for (const {
-                                      particle: Ts,
-                                      at: ws
+                                      particle: rx,
+                                      at: Kx
                                     }
-                                    of Zs) {
-                                    const [Ds, Ks, ls, Fs] = of(Ts), vs = Math.max(1, Ts.size * ws.scale);
-                                    Qs.globalAlpha = ss.usesAlpha ? Math.min(1, Math.max(0, Fs)) : 1, hs ? Qs.drawImage(fs.get(hs, Ds, Ks, ls), ws.x - vs / 2, ws.y - vs / 2, vs, vs) : (Qs.fillStyle = `rgb(${255*Ds}, ${255*Ks}, ${255*ls})`, Qs.fillRect(ws.x - vs / 2, ws.y - vs / 2, vs, vs))
+                                    of ux) {
+                                    const [hx, cx, Jx, tx] = ZO(rx), Sx = Math.max(1, rx.size * Kx.scale);
+                                    Hx.globalAlpha = xx.usesAlpha ? Math.min(1, Math.max(0, tx)) : 1, Fx ? Hx.drawImage(Ox.get(Fx, hx, cx, Jx), Kx.x - Sx / 2, Kx.y - Sx / 2, Sx, Sx) : (Hx.fillStyle = `rgb(${255*hx}, ${255*cx}, ${255*Jx})`, Hx.fillRect(Kx.x - Sx / 2, Kx.y - Sx / 2, Sx, Sx))
                                   }
                                 }
-                                Qs.globalCompositeOperation = "source-over", Qs.globalAlpha = 1
+                                Hx.globalCompositeOperation = "source-over", Hx.globalAlpha = 1
                               };
-                              Os = requestAnimationFrame(es);
-                              const ns = new IntersectionObserver((ss => {
-                                let [Qs] = ss;
-                                As = Qs.isIntersecting
+                              Ix = requestAnimationFrame(fx);
+                              const Tx = new IntersectionObserver((xx => {
+                                let [Hx] = xx;
+                                jx = Hx.isIntersecting
                               }));
-                              ns.observe(ss);
-                              const Ns = Qs => {
-                                  Ms = Qs.clientX, ss.setPointerCapture(Qs.pointerId)
+                              Tx.observe(xx);
+                              const ax = Hx => {
+                                  Nx = Hx.clientX, xx.setPointerCapture(Hx.pointerId)
                                 },
-                                cs = ss => {
-                                  null !== Ms && (Ds += .01 * (ss.clientX - Ms), Ms = ss.clientX)
+                                Px = xx => {
+                                  null !== Nx && (hx += .01 * (xx.clientX - Nx), Nx = xx.clientX)
                                 },
-                                Gs = () => {
-                                  Ms = null
+                                zx = () => {
+                                  Nx = null
                                 };
-                              return ss.addEventListener("pointerdown", Ns), ss.addEventListener("pointermove", cs), ss.addEventListener("pointerup", Gs), ss.addEventListener("pointercancel", Gs), () => {
-                                cancelAnimationFrame(Os), ns.disconnect(), Us.current = null, ss.removeEventListener("pointerdown", Ns), ss.removeEventListener("pointermove", cs), ss.removeEventListener("pointerup", Gs), ss.removeEventListener("pointercancel", Gs)
+                              return xx.addEventListener("pointerdown", ax), xx.addEventListener("pointermove", Px), xx.addEventListener("pointerup", zx), xx.addEventListener("pointercancel", zx), () => {
+                                cancelAnimationFrame(Ix), Tx.disconnect(), Dx.current = null, xx.removeEventListener("pointerdown", ax), xx.removeEventListener("pointermove", Px), xx.removeEventListener("pointerup", zx), xx.removeEventListener("pointercancel", zx)
                               }
-                            }), []), (0, Os.jsx)("canvas", {
-                              ref: Ks,
+                            }), []), (0, Ix.jsx)("canvas", {
+                              ref: cx,
                               className: "DocsParticleCanvas",
                               role: "img",
-                              "aria-label": `Preview of a ${Qs.texture} particle effect. Drag to turn the view.`
+                              "aria-label": `Preview of a ${Hx.texture} particle effect. Drag to turn the view.`
                             })
                           }
-                          const Uw = ["aura", "stomp", "brainRot", "mobTameSuccess", "mango", "redFirecrackerLarge"],
-                            Hw = [{
-                              mode: Ef.g.OneOne,
+                          const cK = ["aura", "stomp", "brainRot", "mobTameSuccess", "mango", "redFirecrackerLarge"],
+                            JK = [{
+                              mode: pO.c.OneOne,
                               label: "0 \xb7 OneOne (glow)"
                             }, {
-                              mode: Ef.g.Standard,
+                              mode: pO.c.Standard,
                               label: "1 \xb7 Standard"
                             }, {
-                              mode: Ef.g.Add,
+                              mode: pO.c.Add,
                               label: "2 \xb7 Add"
                             }, {
-                              mode: Ef.g.Multiply,
+                              mode: pO.c.Multiply,
                               label: "3 \xb7 Multiply"
                             }, {
-                              mode: Ef.g.MultiplyAdd,
+                              mode: pO.c.MultiplyAdd,
                               label: "4 \xb7 MultiplyAdd"
                             }],
-                            aw = (0, Ts.forwardRef)((function(ss, Qs) {
-                              var fs, ws;
+                            tK = (0, rx.forwardRef)((function(xx, Hx) {
+                              var Ox, Kx;
                               let {
-                                textures: Ks
-                              } = ss;
-                              const ls = jT(),
-                                Fs = (0, Ts.useRef)(null),
-                                [vs, Us] = (0, Ts.useState)(Yf),
-                                [Hs, as] = (0, Ts.useState)("example"),
-                                [Bs, As] = (0, Ts.useState)(0),
-                                [ys, es] = (0, Ts.useState)(!1),
-                                Ns = ss => {
-                                  const Qs = "example" === ss ? Yf : zf(ss);
-                                  Qs && (Us(Qs), as(ss))
+                                textures: cx
+                              } = xx;
+                              const Jx = Tr(),
+                                tx = (0, rx.useRef)(null),
+                                [Sx, Dx] = (0, rx.useState)(RO),
+                                [ox, ix] = (0, rx.useState)("example"),
+                                [Xx, jx] = (0, rx.useState)(0),
+                                [Ax, fx] = (0, rx.useState)(!1),
+                                ax = xx => {
+                                  const Hx = "example" === xx ? RO : EO(xx);
+                                  Hx && (Dx(Hx), ix(xx))
                                 };
-                              (0, Ts.useImperativeHandle)(Qs, (() => ({
-                                preview: ss => {
-                                  var Qs;
-                                  Ns(ss), null === (Qs = Fs.current) || void 0 === Qs || Qs.scrollIntoView({
+                              (0, rx.useImperativeHandle)(Hx, (() => ({
+                                preview: xx => {
+                                  var Hx;
+                                  ax(xx), null === (Hx = tx.current) || void 0 === Hx || Hx.scrollIntoView({
                                     behavior: "smooth",
                                     block: "start"
                                   })
                                 }
                               })));
-                              const cs = ss => {
-                                  Us({
-                                    ...vs,
-                                    ...ss
-                                  }), as(null)
+                              const Px = xx => {
+                                  Dx({
+                                    ...Sx,
+                                    ...xx
+                                  }), ix(null)
                                 },
-                                Gs = function(ss, Qs) {
-                                  if (null !== Qs) return `${TT}    presetId: "${Qs}",\n${wT}\n})`;
-                                  const fs = ss.velocityGradients.map((ss => `        {\n            timeFraction: ${sT(ss.timeFraction)},\n            factor: ${sT(ss.factor)},\n            factor2: ${sT(ss.factor2)},\n        },`)),
-                                    Ts = [`    dir1: ${QT(ss.dir1)},`, `    dir2: ${QT(ss.dir2)},`, wT, `    texture: "${ss.texture}",`, `    minLifeTime: ${sT(ss.minLifeTime)},`, `    maxLifeTime: ${sT(ss.maxLifeTime)},`, `    minEmitPower: ${sT(ss.minEmitPower)},`, `    maxEmitPower: ${sT(ss.maxEmitPower)},`, `    minSize: ${sT(ss.minSize)},`, `    maxSize: ${sT(ss.maxSize)},`, `    manualEmitCount: ${sT(ss.manualEmitCount)},`, `    gravity: ${QT(ss.gravity)},`, `    colorGradients: ${fT(ss.colorGradients,"    ")},`, `    velocityGradients: ${fs.length>0?`[\n${fs.join("\n")}\n    ]`:"[]"},`, `    blendMode: ${sT(ss.blendMode)},`];
-                                  return void 0 !== ss.hideDist && Ts.push(`    hideDist: ${sT(ss.hideDist)},`), `${TT}${Ts.join("\n")}\n})`
-                                }(vs, null === Hs || "example" === Hs ? null : Hs),
-                                ks = Ks.includes(vs.texture) ? Ks : [...Ks, vs.texture];
-                              return (0, Os.jsxs)("section", {
-                                ref: Fs,
+                                zx = function(xx, Hx) {
+                                  if (null !== Hx) return `${vO}    presetId: "${Hx}",\n${xr}\n})`;
+                                  const Ox = xx.velocityGradients.map((xx => `        {\n            timeFraction: ${CO(xx.timeFraction)},\n            factor: ${CO(xx.factor)},\n            factor2: ${CO(xx.factor2)},\n        },`)),
+                                    rx = [`    dir1: ${kO(xx.dir1)},`, `    dir2: ${kO(xx.dir2)},`, xr, `    texture: "${xx.texture}",`, `    minLifeTime: ${CO(xx.minLifeTime)},`, `    maxLifeTime: ${CO(xx.maxLifeTime)},`, `    minEmitPower: ${CO(xx.minEmitPower)},`, `    maxEmitPower: ${CO(xx.maxEmitPower)},`, `    minSize: ${CO(xx.minSize)},`, `    maxSize: ${CO(xx.maxSize)},`, `    manualEmitCount: ${CO(xx.manualEmitCount)},`, `    gravity: ${kO(xx.gravity)},`, `    colorGradients: ${yO(xx.colorGradients,"    ")},`, `    velocityGradients: ${Ox.length>0?`[\n${Ox.join("\n")}\n    ]`:"[]"},`, `    blendMode: ${CO(xx.blendMode)},`];
+                                  return void 0 !== xx.hideDist && rx.push(`    hideDist: ${CO(xx.hideDist)},`), `${vO}${rx.join("\n")}\n})`
+                                }(Sx, null === ox || "example" === ox ? null : ox),
+                                Yx = cx.includes(Sx.texture) ? cx : [...cx, Sx.texture];
+                              return (0, Ix.jsxs)("section", {
+                                ref: tx,
                                 className: "DocsPlayground DocsParticlePlayground",
                                 "aria-label": "Particle effect playground",
-                                children: [(0, Os.jsxs)("header", {
+                                children: [(0, Ix.jsxs)("header", {
                                   className: "DocsPlaygroundHeader",
-                                  children: [(0, Os.jsxs)("div", {
-                                    children: [(0, Os.jsx)("div", {
+                                  children: [(0, Ix.jsxs)("div", {
+                                    children: [(0, Ix.jsx)("div", {
                                       className: "DocsPlaygroundTitle",
                                       children: "Try it: particle effects"
-                                    }), (0, Os.jsx)("div", {
+                                    }), (0, Ix.jsx)("div", {
                                       className: "DocsPlaygroundHint",
                                       children: "Pick a preset or change the settings, and the burst replays. Drag the preview to turn it."
                                     })]
-                                  }), (0, Os.jsx)(ns, {
-                                    text: Gs,
+                                  }), (0, Ix.jsx)(Tx, {
+                                    text: zx,
                                     label: "Copy code"
                                   })]
-                                }), (0, Os.jsxs)("div", {
+                                }), (0, Ix.jsxs)("div", {
                                   className: "DocsPlaygroundPresets",
-                                  children: [(0, Os.jsx)("button", {
+                                  children: [(0, Ix.jsx)("button", {
                                     type: "button",
-                                    className: Ds()("DocsVariantChip", {
-                                      Active: "example" === Hs
+                                    className: hx()("DocsVariantChip", {
+                                      Active: "example" === ox
                                     }),
                                     onClick: () => {
-                                      Ns("example")
+                                      ax("example")
                                     },
                                     children: "Example"
-                                  }), Uw.filter((ss => null !== zf(ss))).map((ss => (0, Os.jsx)("button", {
+                                  }), cK.filter((xx => null !== EO(xx))).map((xx => (0, Ix.jsx)("button", {
                                     type: "button",
-                                    className: Ds()("DocsVariantChip", {
-                                      Active: Hs === ss
+                                    className: hx()("DocsVariantChip", {
+                                      Active: ox === xx
                                     }),
                                     onClick: () => {
-                                      Ns(ss)
+                                      ax(xx)
                                     },
-                                    children: ss
-                                  }, ss))), (0, Os.jsxs)("select", {
+                                    children: xx
+                                  }, xx))), (0, Ix.jsxs)("select", {
                                     className: "DocsParticleSelect",
-                                    value: null !== Hs && void 0 !== Hs ? Hs : "custom",
+                                    value: null !== ox && void 0 !== ox ? ox : "custom",
                                     "aria-label": "Preset",
-                                    onChange: ss => {
-                                      Ns(ss.target.value)
+                                    onChange: xx => {
+                                      ax(xx.target.value)
                                     },
-                                    children: [(0, Os.jsx)("option", {
+                                    children: [(0, Ix.jsx)("option", {
                                       value: "example",
                                       children: "Example effect"
-                                    }), null === Hs && (0, Os.jsx)("option", {
+                                    }), null === ox && (0, Ix.jsx)("option", {
                                       value: "custom",
                                       children: "Custom"
-                                    }), Vf.d.map((ss => (0, Os.jsx)("option", {
-                                      value: ss,
-                                      children: ss
-                                    }, ss)))]
+                                    }), eO.d.map((xx => (0, Ix.jsx)("option", {
+                                      value: xx,
+                                      children: xx
+                                    }, xx)))]
                                   })]
-                                }), (0, Os.jsxs)("div", {
+                                }), (0, Ix.jsxs)("div", {
                                   className: "DocsParticleBody",
-                                  children: [(0, Os.jsxs)("div", {
+                                  children: [(0, Ix.jsxs)("div", {
                                     className: "DocsParticleStageWrap",
-                                    children: [(0, Os.jsx)(vw, {
-                                      opts: vs,
-                                      textureUrl: null !== (fs = null === ls || void 0 === ls ? void 0 : ls.getParticleTextureUrl(vs.texture)) && void 0 !== fs ? fs : null,
-                                      burst: Bs,
-                                      paused: ys
-                                    }), (0, Os.jsxs)("div", {
+                                    children: [(0, Ix.jsx)(hK, {
+                                      opts: Sx,
+                                      textureUrl: null !== (Ox = null === Jx || void 0 === Jx ? void 0 : Jx.getParticleTextureUrl(Sx.texture)) && void 0 !== Ox ? Ox : null,
+                                      burst: Xx,
+                                      paused: Ax
+                                    }), (0, Ix.jsxs)("div", {
                                       className: "DocsParticleStageButtons",
-                                      children: [(0, Os.jsxs)("button", {
+                                      children: [(0, Ix.jsxs)("button", {
                                         type: "button",
                                         className: "DocsParticleStageButton",
                                         onClick: () => {
-                                          As(Bs + 1)
+                                          jx(Xx + 1)
                                         },
-                                        children: [(0, Os.jsx)(Ms, {
+                                        children: [(0, Ix.jsx)(Nx, {
                                           name: "replay"
-                                        }), (0, Os.jsx)("span", {
+                                        }), (0, Ix.jsx)("span", {
                                           children: "Replay"
                                         })]
-                                      }), (0, Os.jsxs)("button", {
+                                      }), (0, Ix.jsxs)("button", {
                                         type: "button",
                                         className: "DocsParticleStageButton",
-                                        "aria-pressed": ys,
+                                        "aria-pressed": Ax,
                                         onClick: () => {
-                                          es(!ys)
+                                          fx(!Ax)
                                         },
-                                        children: [(0, Os.jsx)(Ms, {
-                                          name: ys ? "play" : "pause"
-                                        }), (0, Os.jsx)("span", {
-                                          children: ys ? "Loop" : "Stop looping"
+                                        children: [(0, Ix.jsx)(Nx, {
+                                          name: Ax ? "play" : "pause"
+                                        }), (0, Ix.jsx)("span", {
+                                          children: Ax ? "Loop" : "Stop looping"
                                         })]
                                       })]
                                     })]
-                                  }), (0, Os.jsxs)("div", {
+                                  }), (0, Ix.jsxs)("div", {
                                     className: "DocsParticleControls",
-                                    children: [(0, Os.jsxs)("div", {
+                                    children: [(0, Ix.jsxs)("div", {
                                       className: "DocsControl",
-                                      children: [(0, Os.jsxs)("div", {
+                                      children: [(0, Ix.jsxs)("div", {
                                         className: "DocsControlLabel",
-                                        children: [(0, Os.jsx)("span", {
+                                        children: [(0, Ix.jsx)("span", {
                                           children: "Texture"
-                                        }), (0, Os.jsx)("code", {
+                                        }), (0, Ix.jsx)("code", {
                                           className: "DocsControlValue",
-                                          children: vs.texture
+                                          children: Sx.texture
                                         })]
-                                      }), (0, Os.jsx)("div", {
+                                      }), (0, Ix.jsx)("div", {
                                         className: "DocsParticleTextures",
-                                        children: ks.map((ss => {
-                                          var Qs;
-                                          const fs = null !== (Qs = null === ls || void 0 === ls ? void 0 : ls.getParticleTextureUrl(ss)) && void 0 !== Qs ? Qs : null;
-                                          return (0, Os.jsx)("button", {
+                                        children: Yx.map((xx => {
+                                          var Hx;
+                                          const Ox = null !== (Hx = null === Jx || void 0 === Jx ? void 0 : Jx.getParticleTextureUrl(xx)) && void 0 !== Hx ? Hx : null;
+                                          return (0, Ix.jsx)("button", {
                                             type: "button",
-                                            className: Ds()("DocsParticleTexture", {
-                                              Active: vs.texture === ss
+                                            className: hx()("DocsParticleTexture", {
+                                              Active: Sx.texture === xx
                                             }),
-                                            title: ss,
-                                            "aria-label": ss,
-                                            "aria-pressed": vs.texture === ss,
+                                            title: xx,
+                                            "aria-label": xx,
+                                            "aria-pressed": Sx.texture === xx,
                                             onClick: () => {
-                                              cs({
-                                                texture: ss
+                                              Px({
+                                                texture: xx
                                               })
                                             },
-                                            children: fs ? (0, Os.jsx)("img", {
-                                              src: fs,
+                                            children: Ox ? (0, Ix.jsx)("img", {
+                                              src: Ox,
                                               alt: ""
-                                            }) : (0, Os.jsx)(Ms, {
+                                            }) : (0, Ix.jsx)(Nx, {
                                               name: "image"
                                             })
-                                          }, ss)
+                                          }, xx)
                                         }))
                                       })]
-                                    }), (0, Os.jsx)(Tw, {
+                                    }), (0, Ix.jsx)(vr, {
                                       label: "Particles",
                                       min: 1,
                                       max: 400,
                                       step: 1,
-                                      value: vs.manualEmitCount,
-                                      onChange: ss => {
-                                        cs({
-                                          manualEmitCount: ss
+                                      value: Sx.manualEmitCount,
+                                      onChange: xx => {
+                                        Px({
+                                          manualEmitCount: xx
                                         })
                                       }
-                                    }), (0, Os.jsx)(fw, {
+                                    }), (0, Ix.jsx)(yr, {
                                       label: "Lifetime",
                                       min: .05,
                                       max: 3,
                                       step: .05,
-                                      low: vs.minLifeTime,
-                                      high: vs.maxLifeTime,
-                                      onChange: (ss, Qs) => {
-                                        cs({
-                                          minLifeTime: ss,
-                                          maxLifeTime: Qs
+                                      low: Sx.minLifeTime,
+                                      high: Sx.maxLifeTime,
+                                      onChange: (xx, Hx) => {
+                                        Px({
+                                          minLifeTime: xx,
+                                          maxLifeTime: Hx
                                         })
                                       }
-                                    }), (0, Os.jsx)(fw, {
+                                    }), (0, Ix.jsx)(yr, {
                                       label: "Emit power",
                                       min: 0,
                                       max: 40,
                                       step: .5,
-                                      low: vs.minEmitPower,
-                                      high: vs.maxEmitPower,
-                                      onChange: (ss, Qs) => {
-                                        cs({
-                                          minEmitPower: ss,
-                                          maxEmitPower: Qs
+                                      low: Sx.minEmitPower,
+                                      high: Sx.maxEmitPower,
+                                      onChange: (xx, Hx) => {
+                                        Px({
+                                          minEmitPower: xx,
+                                          maxEmitPower: Hx
                                         })
                                       }
-                                    }), (0, Os.jsx)(fw, {
+                                    }), (0, Ix.jsx)(yr, {
                                       label: "Size",
                                       min: .05,
                                       max: 2,
                                       step: .05,
-                                      low: vs.minSize,
-                                      high: vs.maxSize,
-                                      onChange: (ss, Qs) => {
-                                        cs({
-                                          minSize: ss,
-                                          maxSize: Qs
+                                      low: Sx.minSize,
+                                      high: Sx.maxSize,
+                                      onChange: (xx, Hx) => {
+                                        Px({
+                                          minSize: xx,
+                                          maxSize: Hx
                                         })
                                       }
-                                    }), (0, Os.jsx)(Tw, {
+                                    }), (0, Ix.jsx)(vr, {
                                       label: "Gravity (up)",
                                       min: -40,
                                       max: 40,
                                       step: 1,
-                                      value: null !== (ws = vs.gravity[1]) && void 0 !== ws ? ws : 0,
-                                      onChange: ss => {
-                                        var Qs, fs;
-                                        cs({
-                                          gravity: [null !== (Qs = vs.gravity[0]) && void 0 !== Qs ? Qs : 0, ss, null !== (fs = vs.gravity[2]) && void 0 !== fs ? fs : 0]
+                                      value: null !== (Kx = Sx.gravity[1]) && void 0 !== Kx ? Kx : 0,
+                                      onChange: xx => {
+                                        var Hx, Ox;
+                                        Px({
+                                          gravity: [null !== (Hx = Sx.gravity[0]) && void 0 !== Hx ? Hx : 0, xx, null !== (Ox = Sx.gravity[2]) && void 0 !== Ox ? Ox : 0]
                                         })
                                       }
-                                    }), (0, Os.jsxs)("div", {
+                                    }), (0, Ix.jsxs)("div", {
                                       className: "DocsControl",
-                                      children: [(0, Os.jsx)("div", {
+                                      children: [(0, Ix.jsx)("div", {
                                         className: "DocsControlLabel",
-                                        children: (0, Os.jsx)("span", {
+                                        children: (0, Ix.jsx)("span", {
                                           children: "Blend mode"
                                         })
-                                      }), (0, Os.jsx)("select", {
+                                      }), (0, Ix.jsx)("select", {
                                         className: "DocsParticleSelect",
-                                        value: vs.blendMode,
+                                        value: Sx.blendMode,
                                         "aria-label": "Blend mode",
-                                        onChange: ss => {
-                                          cs({
-                                            blendMode: Number(ss.target.value)
+                                        onChange: xx => {
+                                          Px({
+                                            blendMode: Number(xx.target.value)
                                           })
                                         },
-                                        children: Hw.map((ss => {
+                                        children: JK.map((xx => {
                                           let {
-                                            mode: Qs,
-                                            label: fs
-                                          } = ss;
-                                          return (0, Os.jsx)("option", {
-                                            value: Qs,
-                                            children: fs
-                                          }, Qs)
+                                            mode: Hx,
+                                            label: Ox
+                                          } = xx;
+                                          return (0, Ix.jsx)("option", {
+                                            value: Hx,
+                                            children: Ox
+                                          }, Hx)
                                         }))
                                       })]
-                                    }), (0, Os.jsx)(ww, {
-                                      opts: vs,
-                                      onChange: ss => {
-                                        cs({
-                                          colorGradients: ss
+                                    }), (0, Ix.jsx)(xK, {
+                                      opts: Sx,
+                                      onChange: xx => {
+                                        Px({
+                                          colorGradients: xx
                                         })
                                       }
                                     })]
                                   })]
-                                }), (0, Os.jsx)(Cs, {
-                                  code: Gs,
+                                }), (0, Ix.jsx)(Wx, {
+                                  code: zx,
                                   lang: "ts"
                                 })]
                               })
                             }));
-                          var Bw = fs(5513),
-                            Ow = fs(2118);
+                          var SK = Ox(5566),
+                            DK = Ox(2290);
 
-                          function Aw(ss, Qs) {
-                            return ss ? Bw.e.includes(Qs) ? ss.getIngameIconUrl(Qs) : ss.getItemIconUrl(Qs) : null
+                          function oK(xx, Hx) {
+                            return xx ? SK.e.includes(Hx) ? xx.getIngameIconUrl(Hx) : xx.getItemIconUrl(Hx) : null
                           }
 
-                          function Mw(ss) {
-                            var Qs, fs, Ts;
+                          function iK(xx) {
+                            var Hx, Ox, rx;
                             let {
-                              part: ws,
-                              assets: Ks
-                            } = ss;
-                            const ls = Aw(Ks, ws.icon),
-                              Fs = null !== (Qs = null === (fs = ws.style) || void 0 === fs ? void 0 : fs.fontSize) && void 0 !== Qs ? Qs : "1.8em",
-                              vs = (0, mQ.nc)(ws.style);
-                            return (0, Os.jsxs)("span", {
-                              className: Ds()("DocsBloxdTextIcon", {
-                                Missing: !ls
+                              part: Kx,
+                              assets: cx
+                            } = xx;
+                            const Jx = oK(cx, Kx.icon),
+                              tx = null !== (Hx = null === (Ox = Kx.style) || void 0 === Ox ? void 0 : Ox.fontSize) && void 0 !== Hx ? Hx : "1.8em",
+                              Sx = (0, eH.Ub)(Kx.style);
+                            return (0, Ix.jsxs)("span", {
+                              className: hx()("DocsBloxdTextIcon", {
+                                Missing: !Jx
                               }),
                               style: {
-                                width: Fs,
-                                height: Fs,
-                                opacity: null === (Ts = ws.style) || void 0 === Ts ? void 0 : Ts.opacity
+                                width: tx,
+                                height: tx,
+                                opacity: null === (rx = Kx.style) || void 0 === rx ? void 0 : rx.opacity
                               },
-                              title: ls ? void 0 : "No Bloxd icon, item or block has this name",
-                              children: [ls && vs && (0, Os.jsx)("span", {
+                              title: Jx ? void 0 : "No Bloxd icon, item or block has this name",
+                              children: [Jx && Sx && (0, Ix.jsx)("span", {
                                 className: "DocsBloxdTextIconTint",
                                 style: {
-                                  background: vs,
-                                  maskImage: `url("${ls}")`,
-                                  WebkitMaskImage: `url("${ls}")`
+                                  background: Sx,
+                                  maskImage: `url("${Jx}")`,
+                                  WebkitMaskImage: `url("${Jx}")`
                                 }
-                              }), ls ? (0, Os.jsx)("img", {
-                                src: ls,
+                              }), Jx ? (0, Ix.jsx)("img", {
+                                src: Jx,
                                 alt: "",
-                                className: Ds()({
-                                  Tinted: vs
+                                className: hx()({
+                                  Tinted: Sx
                                 })
-                              }) : (0, Os.jsx)(Ms, {
+                              }) : (0, Ix.jsx)(Nx, {
                                 name: "image"
                               })]
                             })
                           }
 
-                          function yw(ss) {
+                          function XK(xx) {
                             let {
-                              parts: Qs,
-                              className: fs
-                            } = ss;
-                            const Ts = jT(),
-                              ws = [];
-                            let Ks = [];
-                            const ls = ss => {
-                              Ks.length > 0 && (ws.push((0, Os.jsx)(Ow.e, {
-                                text: Ks
-                              }, `run-${ss}`)), Ks = [])
+                              parts: Hx,
+                              className: Ox
+                            } = xx;
+                            const rx = Tr(),
+                              Kx = [];
+                            let cx = [];
+                            const Jx = xx => {
+                              cx.length > 0 && (Kx.push((0, Ix.jsx)(DK.e, {
+                                text: cx
+                              }, `run-${xx}`)), cx = [])
                             };
-                            return Qs.forEach(((ss, Qs) => {
-                              "icon" !== YQ(ss) || VQ(ss.icon) ? Ks.push(ss) : (ls(Qs), ws.push((0, Os.jsx)(Mw, {
-                                part: ss,
-                                assets: Ts
-                              }, `icon-${Qs}`)))
-                            })), ls(Qs.length), (0, Os.jsx)("div", {
-                              className: Ds()("DocsStyledTextPreview", fs),
-                              children: ws
+                            return Hx.forEach(((xx, Hx) => {
+                              "icon" !== qH(xx) || EH(xx.icon) ? cx.push(xx) : (Jx(Hx), Kx.push((0, Ix.jsx)(iK, {
+                                part: xx,
+                                assets: rx
+                              }, `icon-${Hx}`)))
+                            })), Jx(Hx.length), (0, Ix.jsx)("div", {
+                              className: hx()("DocsStyledTextPreview", Ox),
+                              children: Kx
                             })
                           }
-                          const ew = ["0.75em", "1em", "1.25em", "1.5em", "2em", "3em"];
-                          let nw = null;
+                          const IK = ["0.75em", "1em", "1.25em", "1.5em", "2em", "3em"];
+                          let jK = null;
 
-                          function Nw(ss) {
-                            if (nw ??= document.createElement("canvas").getContext("2d"), !nw) return "#000000";
-                            nw.fillStyle = "#000000", nw.fillStyle = ss;
-                            const Qs = nw.fillStyle;
-                            return Qs.startsWith("#") ? Qs : "#000000"
+                          function NK(xx) {
+                            if (jK ??= document.createElement("canvas").getContext("2d"), !jK) return "#000000";
+                            jK.fillStyle = "#000000", jK.fillStyle = xx;
+                            const Hx = jK.fillStyle;
+                            return Hx.startsWith("#") ? Hx : "#000000"
                           }
 
-                          function Gw(ss) {
+                          function AK(xx) {
                             let {
-                              value: Qs,
-                              label: fs,
-                              onChange: Ts
-                            } = ss;
-                            return (0, Os.jsxs)("span", {
+                              value: Hx,
+                              label: Ox,
+                              onChange: rx
+                            } = xx;
+                            return (0, Ix.jsxs)("span", {
                               className: "DocsColourInput",
-                              children: [(0, Os.jsx)("input", {
+                              children: [(0, Ix.jsx)("input", {
                                 type: "color",
-                                value: Nw(Qs),
-                                "aria-label": `${fs} picker`,
-                                onChange: ss => {
-                                  Ts(ss.target.value)
+                                value: NK(Hx),
+                                "aria-label": `${Ox} picker`,
+                                onChange: xx => {
+                                  rx(xx.target.value)
                                 }
-                              }), (0, Os.jsx)("input", {
+                              }), (0, Ix.jsx)("input", {
                                 type: "text",
-                                value: Qs,
+                                value: Hx,
                                 placeholder: "#ffb914 or gold",
-                                "aria-label": fs,
+                                "aria-label": Ox,
                                 spellCheck: !1,
-                                onChange: ss => {
-                                  Ts(ss.target.value)
+                                onChange: xx => {
+                                  rx(xx.target.value)
                                 }
                               })]
                             })
                           }
 
-                          function jw(ss) {
+                          function fK(xx) {
                             let {
-                              value: Qs,
-                              fontAwesomeIcons: fs,
-                              onChange: ws
-                            } = ss;
-                            const Ks = jT(),
-                              [ls, Fs] = (0, Ts.useState)(VQ(Qs) ? "fontAwesome" : "bloxd"),
-                              [vs, Us] = (0, Ts.useState)(""),
-                              Hs = vs.trim().toLowerCase(),
-                              as = "bloxd" === ls ? Bw.e : fs,
-                              Bs = Hs ? as.filter((ss => ss.toLowerCase().includes(Hs))) : as;
-                            return (0, Os.jsxs)("div", {
+                              value: Hx,
+                              fontAwesomeIcons: Ox,
+                              onChange: Kx
+                            } = xx;
+                            const cx = Tr(),
+                              [Jx, tx] = (0, rx.useState)(EH(Hx) ? "fontAwesome" : "bloxd"),
+                              [Sx, Dx] = (0, rx.useState)(""),
+                              ox = Sx.trim().toLowerCase(),
+                              ix = "bloxd" === Jx ? SK.e : Ox,
+                              Xx = ox ? ix.filter((xx => xx.toLowerCase().includes(ox))) : ix;
+                            return (0, Ix.jsxs)("div", {
                               className: "DocsIconPicker",
-                              children: [(0, Os.jsx)("input", {
+                              children: [(0, Ix.jsx)("input", {
                                 type: "text",
-                                value: Qs,
+                                value: Hx,
                                 "aria-label": "Icon name",
                                 spellCheck: !1,
-                                onChange: ss => {
-                                  ws(ss.target.value)
+                                onChange: xx => {
+                                  Kx(xx.target.value)
                                 }
-                              }), (0, Os.jsx)("p", {
+                              }), (0, Ix.jsx)("p", {
                                 className: "DocsTextFieldHint",
                                 children: "Pick one below, or type any item or block name."
-                              }), (0, Os.jsxs)("div", {
+                              }), (0, Ix.jsxs)("div", {
                                 className: "DocsIconPickerTabs",
                                 role: "tablist",
                                 children: [
-                                  ["bloxd", "fontAwesome"].map((ss => (0, Os.jsx)("button", {
+                                  ["bloxd", "fontAwesome"].map((xx => (0, Ix.jsx)("button", {
                                     type: "button",
                                     role: "tab",
-                                    "aria-selected": ls === ss,
-                                    className: Ds()("DocsVariantChip", {
-                                      Active: ls === ss
+                                    "aria-selected": Jx === xx,
+                                    className: hx()("DocsVariantChip", {
+                                      Active: Jx === xx
                                     }),
                                     onClick: () => {
-                                      Fs(ss)
+                                      tx(xx)
                                     },
-                                    children: "bloxd" === ss ? `Bloxd icons (${Bw.e.length})` : `Font Awesome (${fs.length})`
-                                  }, ss))), (0, Os.jsx)("input", {
+                                    children: "bloxd" === xx ? `Bloxd icons (${SK.e.length})` : `Font Awesome (${Ox.length})`
+                                  }, xx))), (0, Ix.jsx)("input", {
                                     type: "search",
-                                    value: vs,
+                                    value: Sx,
                                     placeholder: "Filter\u2026",
                                     "aria-label": "Filter icons",
-                                    onChange: ss => {
-                                      Us(ss.target.value)
+                                    onChange: xx => {
+                                      Dx(xx.target.value)
                                     }
                                   })
                                 ]
-                              }), (0, Os.jsxs)("div", {
+                              }), (0, Ix.jsxs)("div", {
                                 className: "DocsIconPickerGrid",
                                 role: "tabpanel",
-                                children: [Bs.map((ss => {
-                                  const fs = "bloxd" === ls ? Aw(Ks, ss) : null;
-                                  return (0, Os.jsx)("button", {
+                                children: [Xx.map((xx => {
+                                  const Ox = "bloxd" === Jx ? oK(cx, xx) : null;
+                                  return (0, Ix.jsx)("button", {
                                     type: "button",
-                                    title: ss,
-                                    "aria-label": ss,
-                                    "aria-pressed": ss === Qs,
-                                    className: Ds()("DocsIconPickerOption", {
-                                      Active: ss === Qs
+                                    title: xx,
+                                    "aria-label": xx,
+                                    "aria-pressed": xx === Hx,
+                                    className: hx()("DocsIconPickerOption", {
+                                      Active: xx === Hx
                                     }),
                                     onClick: () => {
-                                      ws(ss)
+                                      Kx(xx)
                                     },
-                                    children: "fontAwesome" === ls ? (0, Os.jsx)(jf.e, {
-                                      name: ss
-                                    }) : fs ? (0, Os.jsx)("img", {
-                                      src: fs,
+                                    children: "fontAwesome" === Jx ? (0, Ix.jsx)(aO.e, {
+                                      name: xx
+                                    }) : Ox ? (0, Ix.jsx)("img", {
+                                      src: Ox,
                                       alt: ""
-                                    }) : (0, Os.jsx)(Ms, {
+                                    }) : (0, Ix.jsx)(Nx, {
                                       name: "image"
                                     })
-                                  }, ss)
-                                })), 0 === Bs.length && (0, Os.jsxs)("p", {
+                                  }, xx)
+                                })), 0 === Xx.length && (0, Ix.jsxs)("p", {
                                   className: "DocsTextFieldHint",
-                                  children: ["No icons match \u201c", vs, "\u201d."]
+                                  children: ["No icons match \u201c", Sx, "\u201d."]
                                 })]
                               })]
                             })
                           }
 
-                          function Cw(ss) {
+                          function TK(xx) {
                             let {
-                              property: Qs,
-                              value: fs,
-                              fontAwesomeIcons: Ts,
-                              onChange: ws
-                            } = ss;
+                              property: Hx,
+                              value: Ox,
+                              fontAwesomeIcons: rx,
+                              onChange: Kx
+                            } = xx;
                             const {
-                              field: Ds,
-                              label: Ks
-                            } = Qs, ls = ss => "" !== ss || Qs.isRequired ? ss : void 0;
-                            switch (Ds.kind) {
+                              field: hx,
+                              label: cx
+                            } = Hx, Jx = xx => "" !== xx || Hx.isRequired ? xx : void 0;
+                            switch (hx.kind) {
                               case "text":
-                                return Ds.multiline ? (0, Os.jsx)("textarea", {
-                                  value: String(null !== fs && void 0 !== fs ? fs : ""),
+                                return hx.multiline ? (0, Ix.jsx)("textarea", {
+                                  value: String(null !== Ox && void 0 !== Ox ? Ox : ""),
                                   rows: 2,
-                                  "aria-label": Ks,
-                                  onChange: ss => {
-                                    ws(ss.target.value)
+                                  "aria-label": cx,
+                                  onChange: xx => {
+                                    Kx(xx.target.value)
                                   }
-                                }) : (0, Os.jsx)("input", {
+                                }) : (0, Ix.jsx)("input", {
                                   type: "text",
-                                  value: String(null !== fs && void 0 !== fs ? fs : ""),
-                                  "aria-label": Ks,
-                                  onChange: ss => {
-                                    ws(ls(ss.target.value))
+                                  value: String(null !== Ox && void 0 !== Ox ? Ox : ""),
+                                  "aria-label": cx,
+                                  onChange: xx => {
+                                    Kx(Jx(xx.target.value))
                                   }
                                 });
                               case "size":
-                                return (0, Os.jsx)("input", {
+                                return (0, Ix.jsx)("input", {
                                   type: "text",
-                                  value: String(null !== fs && void 0 !== fs ? fs : ""),
-                                  placeholder: Qs.defaultText,
+                                  value: String(null !== Ox && void 0 !== Ox ? Ox : ""),
+                                  placeholder: Hx.defaultText,
                                   list: "DocsTextSizeSuggestions",
-                                  "aria-label": Ks,
+                                  "aria-label": cx,
                                   spellCheck: !1,
-                                  onChange: ss => {
-                                    ws(ls(ss.target.value.trim()))
+                                  onChange: xx => {
+                                    Kx(Jx(xx.target.value.trim()))
                                   }
                                 });
                               case "colour":
-                                return (0, Os.jsx)(Gw, {
-                                  value: String(null !== fs && void 0 !== fs ? fs : ""),
-                                  label: Ks,
-                                  onChange: ss => {
-                                    ws(ls(ss))
+                                return (0, Ix.jsx)(AK, {
+                                  value: String(null !== Ox && void 0 !== Ox ? Ox : ""),
+                                  label: cx,
+                                  onChange: xx => {
+                                    Kx(Jx(xx))
                                   }
                                 });
                               case "colours": {
-                                const ss = Array.isArray(fs) ? fs : [],
-                                  Qs = ss => {
-                                    ws(ss.length > 0 ? ss : void 0)
+                                const xx = Array.isArray(Ox) ? Ox : [],
+                                  Hx = xx => {
+                                    Kx(xx.length > 0 ? xx : void 0)
                                   };
-                                return (0, Os.jsxs)("div", {
+                                return (0, Ix.jsxs)("div", {
                                   className: "DocsColourList",
-                                  children: [ss.map(((fs, Ts) => (0, Os.jsxs)("span", {
+                                  children: [xx.map(((Ox, rx) => (0, Ix.jsxs)("span", {
                                     className: "DocsColourListRow",
-                                    children: [(0, Os.jsx)(Gw, {
-                                      value: fs,
-                                      label: `${Ks} ${Ts+1}`,
-                                      onChange: fs => {
-                                        Qs(ss.map(((ss, Qs) => Qs === Ts ? fs : ss)))
+                                    children: [(0, Ix.jsx)(AK, {
+                                      value: Ox,
+                                      label: `${cx} ${rx+1}`,
+                                      onChange: Ox => {
+                                        Hx(xx.map(((xx, Hx) => Hx === rx ? Ox : xx)))
                                       }
-                                    }), (0, Os.jsx)("button", {
+                                    }), (0, Ix.jsx)("button", {
                                       type: "button",
                                       className: "DocsTextIconButton",
-                                      "aria-label": `Remove colour ${Ts+1}`,
+                                      "aria-label": `Remove colour ${rx+1}`,
                                       onClick: () => {
-                                        Qs(ss.filter(((ss, Qs) => Qs !== Ts)))
+                                        Hx(xx.filter(((xx, Hx) => Hx !== rx)))
                                       },
-                                      children: (0, Os.jsx)(Ms, {
+                                      children: (0, Ix.jsx)(Nx, {
                                         name: "cross"
                                       })
                                     })]
-                                  }, Ts))), (0, Os.jsxs)("button", {
+                                  }, rx))), (0, Ix.jsxs)("button", {
                                     type: "button",
                                     className: "DocsTextAddButton",
                                     onClick: () => {
-                                      var fs;
-                                      Qs([...ss, null !== (fs = ss.at(-1)) && void 0 !== fs ? fs : "#ffffff"])
+                                      var Ox;
+                                      Hx([...xx, null !== (Ox = xx.at(-1)) && void 0 !== Ox ? Ox : "#ffffff"])
                                     },
-                                    children: [(0, Os.jsx)(Ms, {
+                                    children: [(0, Ix.jsx)(Nx, {
                                       name: "plus"
-                                    }), 0 === ss.length ? "Add a colour" : "Add a colour to the gradient"]
+                                    }), 0 === xx.length ? "Add a colour" : "Add a colour to the gradient"]
                                   })]
                                 })
                               }
                               case "fraction": {
-                                var Fs;
-                                const ss = "number" === typeof fs ? fs : Number(null !== (Fs = Qs.defaultText) && void 0 !== Fs ? Fs : 0);
-                                return (0, Os.jsxs)("span", {
+                                var tx;
+                                const xx = "number" === typeof Ox ? Ox : Number(null !== (tx = Hx.defaultText) && void 0 !== tx ? tx : 0);
+                                return (0, Ix.jsxs)("span", {
                                   className: "DocsFractionInput",
-                                  children: [(0, Os.jsx)("input", {
+                                  children: [(0, Ix.jsx)("input", {
                                     type: "range",
                                     min: 0,
                                     max: 1,
                                     step: .01,
-                                    value: ss,
-                                    "aria-label": Ks,
-                                    onChange: ss => {
-                                      ws(Number(ss.target.value))
+                                    value: xx,
+                                    "aria-label": cx,
+                                    onChange: xx => {
+                                      Kx(Number(xx.target.value))
                                     }
-                                  }), (0, Os.jsx)("output", {
-                                    children: ss.toFixed(2)
+                                  }), (0, Ix.jsx)("output", {
+                                    children: xx.toFixed(2)
                                   })]
                                 })
                               }
                               case "choice":
-                                return (0, Os.jsxs)("select", {
-                                  value: String(null !== fs && void 0 !== fs ? fs : ""),
-                                  "aria-label": Ks,
-                                  onChange: ss => {
-                                    ws(ls(ss.target.value))
+                                return (0, Ix.jsxs)("select", {
+                                  value: String(null !== Ox && void 0 !== Ox ? Ox : ""),
+                                  "aria-label": cx,
+                                  onChange: xx => {
+                                    Kx(Jx(xx.target.value))
                                   },
-                                  children: [!Qs.isRequired && (0, Os.jsxs)("option", {
+                                  children: [!Hx.isRequired && (0, Ix.jsxs)("option", {
                                     value: "",
-                                    children: ["Default (", Qs.defaultText, ")"]
-                                  }), Ds.options.map((ss => (0, Os.jsx)("option", {
-                                    value: ss,
-                                    children: ss
-                                  }, ss)))]
+                                    children: ["Default (", Hx.defaultText, ")"]
+                                  }), hx.options.map((xx => (0, Ix.jsx)("option", {
+                                    value: xx,
+                                    children: xx
+                                  }, xx)))]
                                 });
                               case "icon":
-                                return (0, Os.jsx)(jw, {
-                                  value: String(null !== fs && void 0 !== fs ? fs : ""),
-                                  fontAwesomeIcons: Ts,
-                                  onChange: ws
+                                return (0, Ix.jsx)(fK, {
+                                  value: String(null !== Ox && void 0 !== Ox ? Ox : ""),
+                                  fontAwesomeIcons: rx,
+                                  onChange: Kx
                                 })
                             }
                           }
 
-                          function kw(ss) {
-                            let Qs;
+                          function aK(xx) {
+                            let Hx;
                             try {
-                              Qs = JSON.parse(ss)
-                            } catch (fs) {
+                              Hx = JSON.parse(xx)
+                            } catch (Ox) {
                               return {
                                 part: null,
-                                error: `Not valid JSON yet: ${fs.message}`
+                                error: `Not valid JSON yet: ${Ox.message}`
                               }
                             }
-                            return wf(Qs) ? {
-                              part: Qs,
+                            return OO(Hx) ? {
+                              part: Hx,
                               error: null
                             } : {
                               part: null,
@@ -3623,150 +3623,150 @@ export const modules = {
                             }
                           }
 
-                          function hw(ss) {
+                          function PK(xx) {
                             let {
-                              parts: Qs,
-                              index: fs,
-                              fontAwesomeIcons: ws,
-                              onChange: Ds,
-                              Bx: Ks,
-                              onClose: ls
-                            } = ss;
-                            const Fs = (0, Ts.useContext)(yQ),
-                              Us = (0, Ts.useRef)(null),
-                              Hs = Qs[fs],
-                              as = YQ(Hs),
-                              [Bs, As] = (0, Ts.useState)((() => JSON.stringify(Hs, null, 2))),
-                              ys = (0, Ts.useMemo)((() => "other" === as ? kw(Bs).error : null), [as, Bs]);
-                            (0, Ts.useEffect)((() => {
-                              var ss;
-                              null === (ss = Us.current) || void 0 === ss || ss.focus()
+                              parts: Hx,
+                              index: Ox,
+                              fontAwesomeIcons: Kx,
+                              onChange: hx,
+                              aU: cx,
+                              onClose: Jx
+                            } = xx;
+                            const tx = (0, rx.useContext)(jH),
+                              Dx = (0, rx.useRef)(null),
+                              ox = Hx[Ox],
+                              ix = qH(ox),
+                              [Xx, jx] = (0, rx.useState)((() => JSON.stringify(ox, null, 2))),
+                              Ax = (0, rx.useMemo)((() => "other" === ix ? aK(Xx).error : null), [ix, Xx]);
+                            (0, rx.useEffect)((() => {
+                              var xx;
+                              null === (xx = Dx.current) || void 0 === xx || xx.focus()
                             }), []);
-                            const es = (0, Os.jsx)("div", {
+                            const fx = (0, Ix.jsx)("div", {
                               className: "DocsTextDialogOverlay",
-                              onMouseDown: ss => {
-                                ss.target === ss.currentTarget && ls()
+                              onMouseDown: xx => {
+                                xx.target === xx.currentTarget && Jx()
                               },
-                              children: (0, Os.jsxs)("div", {
-                                ref: Us,
+                              children: (0, Ix.jsxs)("div", {
+                                ref: Dx,
                                 className: "DocsTextDialog",
                                 role: "dialog",
                                 "aria-modal": "true",
-                                "aria-label": `Edit part ${fs+1}: ${EQ[as]}`,
+                                "aria-label": `Edit part ${Ox+1}: ${RH[ix]}`,
                                 tabIndex: -1,
-                                onKeyDown: ss => {
-                                  "Escape" === ss.key ? (ss.stopPropagation(), ls()) : "Tab" === ss.key && Us.current && function(ss, Qs) {
-                                    const fs = Array.from(ss.querySelectorAll(AQ.b)),
-                                      Ts = fs[0],
-                                      ws = fs.at(-1);
-                                    if (!Ts || !ws) return;
-                                    const Ds = document.activeElement;
-                                    !Qs.shiftKey || Ds !== Ts && Ds !== ss ? Qs.shiftKey || Ds !== ws || (Qs.preventDefault(), Ts.focus()) : (Qs.preventDefault(), ws.focus())
-                                  }(Us.current, ss)
+                                onKeyDown: xx => {
+                                  "Escape" === xx.key ? (xx.stopPropagation(), Jx()) : "Tab" === xx.key && Dx.current && function(xx, Hx) {
+                                    const Ox = Array.from(xx.querySelectorAll(XH.b)),
+                                      rx = Ox[0],
+                                      Kx = Ox.at(-1);
+                                    if (!rx || !Kx) return;
+                                    const hx = document.activeElement;
+                                    !Hx.shiftKey || hx !== rx && hx !== xx ? Hx.shiftKey || hx !== Kx || (Hx.preventDefault(), rx.focus()) : (Hx.preventDefault(), Kx.focus())
+                                  }(Dx.current, xx)
                                 },
-                                children: [(0, Os.jsxs)("header", {
+                                children: [(0, Ix.jsxs)("header", {
                                   className: "DocsTextDialogHeader",
-                                  children: [(0, Os.jsxs)("div", {
-                                    children: [(0, Os.jsxs)("div", {
+                                  children: [(0, Ix.jsxs)("div", {
+                                    children: [(0, Ix.jsxs)("div", {
                                       className: "DocsTextDialogKind",
-                                      children: ["Part ", fs + 1]
-                                    }), (0, Os.jsx)("div", {
+                                      children: ["Part ", Ox + 1]
+                                    }), (0, Ix.jsx)("div", {
                                       className: "DocsTextDialogTitle",
-                                      children: EQ[as]
+                                      children: RH[ix]
                                     })]
-                                  }), (0, Os.jsx)("button", {
+                                  }), (0, Ix.jsx)("button", {
                                     type: "button",
                                     className: "DocsTextIconButton",
                                     "aria-label": "Close",
-                                    onClick: ls,
-                                    children: (0, Os.jsx)(Ms, {
+                                    onClick: Jx,
+                                    children: (0, Ix.jsx)(Nx, {
                                       name: "cross"
                                     })
                                   })]
-                                }), (0, Os.jsx)(yw, {
-                                  parts: Qs,
+                                }), (0, Ix.jsx)(XK, {
+                                  parts: Hx,
                                   className: "DocsTextDialogPreview"
-                                }), (0, Os.jsx)("div", {
+                                }), (0, Ix.jsx)("div", {
                                   className: "DocsTextDialogFields",
-                                  children: "other" === as ? (0, Os.jsxs)("label", {
+                                  children: "other" === ix ? (0, Ix.jsxs)("label", {
                                     className: "DocsTextField",
-                                    children: [(0, Os.jsx)("span", {
+                                    children: [(0, Ix.jsx)("span", {
                                       className: "DocsTextFieldLabel",
                                       children: "JSON"
-                                    }), (0, Os.jsx)("textarea", {
+                                    }), (0, Ix.jsx)("textarea", {
                                       className: "DocsTextJson",
-                                      value: Bs,
+                                      value: Xx,
                                       rows: 6,
                                       spellCheck: !1,
-                                      onChange: ss => {
-                                        As(ss.target.value);
-                                        const Qs = kw(ss.target.value);
-                                        null !== Qs.part && Ds(Qs.part)
+                                      onChange: xx => {
+                                        jx(xx.target.value);
+                                        const Hx = aK(xx.target.value);
+                                        null !== Hx.part && hx(Hx.part)
                                       }
-                                    }), ys && (0, Os.jsx)("span", {
+                                    }), Ax && (0, Ix.jsx)("span", {
                                       className: "DocsTextFieldError",
-                                      children: ys
+                                      children: Ax
                                     })]
-                                  }) : bQ[as].map((ss => {
-                                    const Qs = XQ(Hs, ss.path),
-                                      fs = ss.isRequired ? JSON.stringify(PQ(Hs, ss.path)) === JSON.stringify(Hs) : void 0 === Qs;
-                                    return (0, Os.jsxs)("div", {
+                                  }) : VH[ix].map((xx => {
+                                    const Hx = BH(ox, xx.path),
+                                      Ox = xx.isRequired ? JSON.stringify(gH(ox, xx.path)) === JSON.stringify(ox) : void 0 === Hx;
+                                    return (0, Ix.jsxs)("div", {
                                       className: "DocsTextField",
-                                      children: [(0, Os.jsxs)("div", {
+                                      children: [(0, Ix.jsxs)("div", {
                                         className: "DocsTextFieldLabel",
-                                        children: [(0, Os.jsx)("span", {
-                                          children: ss.label
-                                        }), (0, Os.jsxs)("button", {
+                                        children: [(0, Ix.jsx)("span", {
+                                          children: xx.label
+                                        }), (0, Ix.jsxs)("button", {
                                           type: "button",
                                           className: "DocsTextResetButton",
-                                          disabled: fs,
-                                          "aria-label": `Reset ${ss.label.toLowerCase()} to default`,
+                                          disabled: Ox,
+                                          "aria-label": `Reset ${xx.label.toLowerCase()} to default`,
                                           onClick: () => {
-                                            Ds(PQ(Hs, ss.path))
+                                            hx(gH(ox, xx.path))
                                           },
-                                          children: [(0, Os.jsx)(Ms, {
+                                          children: [(0, Ix.jsx)(Nx, {
                                             name: "replay"
                                           }), "Reset"]
                                         })]
-                                      }), (0, Os.jsx)(Cw, {
-                                        property: ss,
-                                        value: Qs,
-                                        fontAwesomeIcons: ws,
-                                        onChange: Qs => {
-                                          Ds(RQ(Hs, ss.path, Qs))
+                                      }), (0, Ix.jsx)(TK, {
+                                        property: xx,
+                                        value: Hx,
+                                        fontAwesomeIcons: Kx,
+                                        onChange: Hx => {
+                                          hx(ZH(ox, xx.path, Hx))
                                         }
-                                      }), !ss.isRequired && (0, Os.jsxs)("span", {
+                                      }), !xx.isRequired && (0, Ix.jsxs)("span", {
                                         className: "DocsTextFieldHint",
-                                        children: ["Default: ", ss.defaultText]
+                                        children: ["Default: ", xx.defaultText]
                                       })]
-                                    }, ss.path.join("."))
+                                    }, xx.path.join("."))
                                   }))
-                                }), (0, Os.jsxs)("footer", {
+                                }), (0, Ix.jsxs)("footer", {
                                   className: "DocsTextDialogFooter",
-                                  children: [(0, Os.jsxs)("button", {
+                                  children: [(0, Ix.jsxs)("button", {
                                     type: "button",
                                     className: "DocsTextRemoveButton",
-                                    onClick: Ks,
-                                    children: [(0, Os.jsx)(Ms, {
+                                    onClick: cx,
+                                    children: [(0, Ix.jsx)(Nx, {
                                       name: "trash"
                                     }), "Remove part"]
-                                  }), (0, Os.jsx)("button", {
+                                  }), (0, Ix.jsx)("button", {
                                     type: "button",
                                     className: "DocsTextDoneButton",
-                                    onClick: ls,
+                                    onClick: Jx,
                                     children: "Done"
                                   })]
-                                }), (0, Os.jsx)("datalist", {
+                                }), (0, Ix.jsx)("datalist", {
                                   id: "DocsTextSizeSuggestions",
-                                  children: ew.map((ss => (0, Os.jsx)("option", {
-                                    value: ss
-                                  }, ss)))
+                                  children: IK.map((xx => (0, Ix.jsx)("option", {
+                                    value: xx
+                                  }, xx)))
                                 })]
                               })
                             });
-                            return Fs ? (0, vs.createPortal)(es, Fs) : es
+                            return tx ? (0, Sx.createPortal)(fx, tx) : fx
                           }
-                          const Zw = [{
+                          const zK = [{
                               label: "Icon and text",
                               parts: [{
                                 icon: "Pixelated Heart"
@@ -3810,265 +3810,265 @@ export const modules = {
                                 action: "jump"
                               }]
                             }],
-                            Lw = Object.keys(zQ);
+                            WK = Object.keys(UH);
 
-                          function dw(ss) {
+                          function YK(xx) {
                             let {
-                              fontAwesomeIcons: Qs
-                            } = ss;
-                            const [fs, ws] = (0, Ts.useState)(Zw[0].parts), [Ks, ls] = (0, Ts.useState)((() => Qf(Zw[0].parts))), [Fs, vs] = (0, Ts.useState)(null), [Us, Hs] = (0, Ts.useState)(!1), [as, Bs] = (0, Ts.useState)(null), [As, ys] = (0, Ts.useState)(!1), [es, ns] = (0, Ts.useState)(null), Ns = (0, Ts.useRef)(null), cs = Qf(fs);
-                            (0, Ts.useLayoutEffect)((() => {
-                              var ss;
-                              if (!es) return;
-                              const Qs = ss => {
-                                  var Qs;
-                                  return null === (Qs = Ns.current) || void 0 === Qs ? void 0 : Qs.querySelector(`[data-focus-key="${ss}"]`)
+                              fontAwesomeIcons: Hx
+                            } = xx;
+                            const [Ox, Kx] = (0, rx.useState)(zK[0].parts), [cx, Jx] = (0, rx.useState)((() => vH(zK[0].parts))), [tx, Sx] = (0, rx.useState)(null), [Dx, ox] = (0, rx.useState)(!1), [ix, Xx] = (0, rx.useState)(null), [jx, Ax] = (0, rx.useState)(!1), [fx, Tx] = (0, rx.useState)(null), ax = (0, rx.useRef)(null), Px = vH(Ox);
+                            (0, rx.useLayoutEffect)((() => {
+                              var xx;
+                              if (!fx) return;
+                              const Hx = xx => {
+                                  var Hx;
+                                  return null === (Hx = ax.current) || void 0 === Hx ? void 0 : Hx.querySelector(`[data-focus-key="${xx}"]`)
                                 },
-                                fs = Qs(es.key);
-                              null === (ss = fs && !fs.disabled ? fs : Qs(es.fallback)) || void 0 === ss || ss.focus(), ns(null)
-                            }), [es]);
-                            const Gs = ss => {
-                                ws(ss), ls(Qf(ss)), vs(null)
+                                Ox = Hx(fx.key);
+                              null === (xx = Ox && !Ox.disabled ? Ox : Hx(fx.fallback)) || void 0 === xx || xx.focus(), Tx(null)
+                            }), [fx]);
+                            const zx = xx => {
+                                Kx(xx), Jx(vH(xx)), Sx(null)
                               },
-                              ks = ss => {
-                                Gs(fs.filter(((Qs, fs) => fs !== ss))), ns({
-                                  key: `edit-${Math.min(ss,fs.length-2)}`,
+                              Yx = xx => {
+                                zx(Ox.filter(((Hx, Ox) => Ox !== xx))), Tx({
+                                  key: `edit-${Math.min(xx,Ox.length-2)}`,
                                   fallback: "add"
                                 })
                               },
-                              hs = (ss, Qs) => {
-                                const Ts = [...fs],
-                                  [ws] = Ts.splice(ss, 1);
-                                Ts.splice(ss + Qs, 0, ws), Gs(Ts);
-                                ns({
-                                  key: `${Qs<0?"up":"down"}-${ss+Qs}`,
-                                  fallback: `edit-${ss+Qs}`
+                              Fx = (xx, Hx) => {
+                                const rx = [...Ox],
+                                  [Kx] = rx.splice(xx, 1);
+                                rx.splice(xx + Hx, 0, Kx), zx(rx);
+                                Tx({
+                                  key: `${Hx<0?"up":"down"}-${xx+Hx}`,
+                                  fallback: `edit-${xx+Hx}`
                                 })
                               };
-                            return (0, Os.jsxs)("section", {
-                              ref: Ns,
+                            return (0, Ix.jsxs)("section", {
+                              ref: ax,
                               className: "DocsPlayground DocsTextEditor",
                               "aria-label": "Styled text editor",
-                              children: [(0, Os.jsx)("header", {
+                              children: [(0, Ix.jsx)("header", {
                                 className: "DocsPlaygroundHeader",
-                                children: (0, Os.jsxs)("div", {
-                                  children: [(0, Os.jsx)("div", {
+                                children: (0, Ix.jsxs)("div", {
+                                  children: [(0, Ix.jsx)("div", {
                                     className: "DocsPlaygroundTitle",
                                     children: "Styled text editor"
-                                  }), (0, Os.jsx)("div", {
+                                  }), (0, Ix.jsx)("div", {
                                     className: "DocsPlaygroundHint",
                                     children: "Add parts, click one to style it, and copy the code. The preview draws it as the game does."
                                   })]
                                 })
-                              }), (0, Os.jsx)("div", {
+                              }), (0, Ix.jsx)("div", {
                                 className: "DocsPlaygroundPresets",
-                                children: Zw.map((ss => (0, Os.jsx)("button", {
+                                children: zK.map((xx => (0, Ix.jsx)("button", {
                                   type: "button",
-                                  className: Ds()("DocsVariantChip", {
-                                    Active: cs === Qf(ss.parts)
+                                  className: hx()("DocsVariantChip", {
+                                    Active: Px === vH(xx.parts)
                                   }),
                                   onClick: () => {
-                                    Gs(ss.parts)
+                                    zx(xx.parts)
                                   },
-                                  children: ss.label
-                                }, ss.label)))
-                              }), (0, Os.jsx)(yw, {
-                                parts: fs,
+                                  children: xx.label
+                                }, xx.label)))
+                              }), (0, Ix.jsx)(XK, {
+                                parts: Ox,
                                 className: "DocsTextEditorPreview"
-                              }), (0, Os.jsxs)("div", {
+                              }), (0, Ix.jsxs)("div", {
                                 className: "DocsTextEditorBody",
-                                children: [(0, Os.jsxs)("div", {
+                                children: [(0, Ix.jsxs)("div", {
                                   className: "DocsTextEditorPanel",
-                                  children: [(0, Os.jsx)("div", {
+                                  children: [(0, Ix.jsx)("div", {
                                     className: "DocsTextEditorPanelTitle",
                                     children: "Parts"
-                                  }), (0, Os.jsxs)("ol", {
+                                  }), (0, Ix.jsxs)("ol", {
                                     className: "DocsTextParts",
-                                    children: [fs.map(((ss, Qs) => {
-                                      const Ts = YQ(ss);
-                                      return (0, Os.jsxs)("li", {
+                                    children: [Ox.map(((xx, Hx) => {
+                                      const rx = qH(xx);
+                                      return (0, Ix.jsxs)("li", {
                                         className: "DocsTextPart",
-                                        children: [(0, Os.jsxs)("button", {
+                                        children: [(0, Ix.jsxs)("button", {
                                           type: "button",
                                           className: "DocsTextPartMain",
-                                          "data-focus-key": `edit-${Qs}`,
-                                          "aria-label": `Edit part ${Qs+1}, ${EQ[Ts]}`,
+                                          "data-focus-key": `edit-${Hx}`,
+                                          "aria-label": `Edit part ${Hx+1}, ${RH[rx]}`,
                                           onClick: () => {
-                                            Bs(Qs)
+                                            Xx(Hx)
                                           },
-                                          children: [(0, Os.jsx)("span", {
+                                          children: [(0, Ix.jsx)("span", {
                                             className: "DocsTextPartKind",
-                                            children: EQ[Ts]
-                                          }), (0, Os.jsx)(yw, {
-                                            parts: [ss],
+                                            children: RH[rx]
+                                          }), (0, Ix.jsx)(XK, {
+                                            parts: [xx],
                                             className: "DocsTextPartPreview"
-                                          }), "text" !== Ts && (0, Os.jsx)("code", {
+                                          }), "text" !== rx && (0, Ix.jsx)("code", {
                                             className: "DocsTextPartName",
-                                            children: oQ(ss)
+                                            children: CH(xx)
                                           })]
-                                        }), (0, Os.jsxs)("span", {
+                                        }), (0, Ix.jsxs)("span", {
                                           className: "DocsTextPartActions",
-                                          children: [(0, Os.jsx)("button", {
+                                          children: [(0, Ix.jsx)("button", {
                                             type: "button",
                                             className: "DocsTextIconButton",
-                                            "aria-label": `Move part ${Qs+1} up`,
-                                            "data-focus-key": `up-${Qs}`,
-                                            disabled: 0 === Qs,
+                                            "aria-label": `Move part ${Hx+1} up`,
+                                            "data-focus-key": `up-${Hx}`,
+                                            disabled: 0 === Hx,
                                             onClick: () => {
-                                              hs(Qs, -1)
+                                              Fx(Hx, -1)
                                             },
-                                            children: (0, Os.jsx)(Ms, {
+                                            children: (0, Ix.jsx)(Nx, {
                                               name: "chevron-up"
                                             })
-                                          }), (0, Os.jsx)("button", {
+                                          }), (0, Ix.jsx)("button", {
                                             type: "button",
                                             className: "DocsTextIconButton",
-                                            "aria-label": `Move part ${Qs+1} down`,
-                                            "data-focus-key": `down-${Qs}`,
-                                            disabled: Qs === fs.length - 1,
+                                            "aria-label": `Move part ${Hx+1} down`,
+                                            "data-focus-key": `down-${Hx}`,
+                                            disabled: Hx === Ox.length - 1,
                                             onClick: () => {
-                                              hs(Qs, 1)
+                                              Fx(Hx, 1)
                                             },
-                                            children: (0, Os.jsx)(Ms, {
+                                            children: (0, Ix.jsx)(Nx, {
                                               name: "chevron-down"
                                             })
-                                          }), (0, Os.jsx)("button", {
+                                          }), (0, Ix.jsx)("button", {
                                             type: "button",
                                             className: "DocsTextIconButton",
-                                            "aria-label": `Remove part ${Qs+1}`,
+                                            "aria-label": `Remove part ${Hx+1}`,
                                             onClick: () => {
-                                              ks(Qs)
+                                              Yx(Hx)
                                             },
-                                            children: (0, Os.jsx)(Ms, {
+                                            children: (0, Ix.jsx)(Nx, {
                                               name: "cross"
                                             })
                                           })]
                                         })]
-                                      }, Qs)
-                                    })), 0 === fs.length && (0, Os.jsx)("li", {
+                                      }, Hx)
+                                    })), 0 === Ox.length && (0, Ix.jsx)("li", {
                                       className: "DocsTextPartsEmpty",
                                       children: "No parts yet. Add one below."
                                     })]
-                                  }), (0, Os.jsxs)("div", {
+                                  }), (0, Ix.jsxs)("div", {
                                     className: "DocsTextAddPart",
-                                    onKeyDown: ss => {
-                                      "Escape" === ss.key && As && (ss.stopPropagation(), ys(!1), ns({
+                                    onKeyDown: xx => {
+                                      "Escape" === xx.key && jx && (xx.stopPropagation(), Ax(!1), Tx({
                                         key: "add",
                                         fallback: "add"
                                       }))
                                     },
-                                    children: [(0, Os.jsxs)("button", {
+                                    children: [(0, Ix.jsxs)("button", {
                                       type: "button",
                                       className: "DocsTextAddPartButton",
                                       "data-focus-key": "add",
-                                      "aria-expanded": As,
+                                      "aria-expanded": jx,
                                       "aria-controls": "DocsTextAddPartMenu",
                                       onClick: () => {
-                                        ys(!As)
+                                        Ax(!jx)
                                       },
-                                      children: [(0, Os.jsx)(Ms, {
+                                      children: [(0, Ix.jsx)(Nx, {
                                         name: "plus"
-                                      }), "Add a part", (0, Os.jsx)(Ms, {
-                                        name: As ? "chevron-up" : "chevron-down"
+                                      }), "Add a part", (0, Ix.jsx)(Nx, {
+                                        name: jx ? "chevron-up" : "chevron-down"
                                       })]
-                                    }), As && (0, Os.jsx)("ul", {
+                                    }), jx && (0, Ix.jsx)("ul", {
                                       id: "DocsTextAddPartMenu",
                                       className: "DocsTextAddPartMenu",
-                                      children: Lw.map((ss => (0, Os.jsx)("li", {
-                                        children: (0, Os.jsx)("button", {
+                                      children: WK.map((xx => (0, Ix.jsx)("li", {
+                                        children: (0, Ix.jsx)("button", {
                                           type: "button",
                                           onClick: () => {
-                                            (ss => {
-                                              Gs([...fs, zQ[ss]]), ys(!1), Bs(fs.length)
-                                            })(ss)
+                                            (xx => {
+                                              zx([...Ox, UH[xx]]), Ax(!1), Xx(Ox.length)
+                                            })(xx)
                                           },
-                                          children: EQ[ss]
+                                          children: RH[xx]
                                         })
-                                      }, ss)))
+                                      }, xx)))
                                     })]
                                   })]
-                                }), (0, Os.jsxs)("div", {
+                                }), (0, Ix.jsxs)("div", {
                                   className: "DocsTextEditorPanel",
-                                  children: [(0, Os.jsxs)("div", {
+                                  children: [(0, Ix.jsxs)("div", {
                                     className: "DocsTextEditorPanelTitle",
-                                    children: ["Code", (0, Os.jsxs)("button", {
+                                    children: ["Code", (0, Ix.jsxs)("button", {
                                       type: "button",
                                       className: "DocsTextEditCodeButton",
-                                      "aria-pressed": Us,
+                                      "aria-pressed": Dx,
                                       onClick: () => {
-                                        Hs(!Us)
+                                        ox(!Dx)
                                       },
-                                      children: [(0, Os.jsx)(Ms, {
-                                        name: Us ? "check" : "pencil"
-                                      }), Us ? "Done" : "Edit"]
+                                      children: [(0, Ix.jsx)(Nx, {
+                                        name: Dx ? "check" : "pencil"
+                                      }), Dx ? "Done" : "Edit"]
                                     })]
-                                  }), Us ? (0, Os.jsxs)(Os.Fragment, {
-                                    children: [(0, Os.jsx)("textarea", {
+                                  }), Dx ? (0, Ix.jsxs)(Ix.Fragment, {
+                                    children: [(0, Ix.jsx)("textarea", {
                                       className: "DocsPlaygroundInput",
-                                      value: Ks,
+                                      value: cx,
                                       spellCheck: !1,
                                       "aria-label": "Styled text as code",
-                                      onChange: ss => {
-                                        ls(ss.target.value);
-                                        const Qs = Df(ss.target.value);
-                                        vs(Qs.error), Qs.parts && ws(Qs.parts)
+                                      onChange: xx => {
+                                        Jx(xx.target.value);
+                                        const Hx = rO(xx.target.value);
+                                        Sx(Hx.error), Hx.parts && Kx(Hx.parts)
                                       }
-                                    }), Fs && (0, Os.jsx)("p", {
+                                    }), tx && (0, Ix.jsx)("p", {
                                       className: "DocsPlaygroundError",
-                                      children: Fs
+                                      children: tx
                                     })]
-                                  }) : (0, Os.jsx)(Cs, {
+                                  }) : (0, Ix.jsx)(Wx, {
                                     lang: "js",
-                                    code: `api.sendMessage(playerId, ${cs})`
+                                    code: `api.sendMessage(playerId, ${Px})`
                                   })]
                                 })]
-                              }), null !== as && as < fs.length && (0, Os.jsx)(hw, {
-                                parts: fs,
-                                index: as,
-                                fontAwesomeIcons: Qs,
-                                onChange: ss => {
-                                  ((ss, Qs) => {
-                                    Gs(fs.map(((fs, Ts) => Ts === ss ? Qs : fs)))
-                                  })(as, ss)
+                              }), null !== ix && ix < Ox.length && (0, Ix.jsx)(PK, {
+                                parts: Ox,
+                                index: ix,
+                                fontAwesomeIcons: Hx,
+                                onChange: xx => {
+                                  ((xx, Hx) => {
+                                    zx(Ox.map(((Ox, rx) => rx === xx ? Hx : Ox)))
+                                  })(ix, xx)
                                 },
-                                Bx: () => {
-                                  ks(as), Bs(null)
+                                aU: () => {
+                                  Yx(ix), Xx(null)
                                 },
                                 onClose: () => {
-                                  Bs(null), ns({
-                                    key: `edit-${as}`,
+                                  Xx(null), Tx({
+                                    key: `edit-${ix}`,
                                     fallback: "add"
                                   })
                                 }
                               })]
                             })
                           }
-                          var tw = fs(5971),
-                            Jw = fs(5958),
-                            rw = fs(5969),
-                            uw = fs(5980);
-                          const Iw = 40,
-                            pw = 800,
-                            xw = 150,
-                            qw = 8e3,
-                            mw = 2e3;
+                          var FK = Ox(6013),
+                            uK = Ox(5997),
+                            dK = Ox(6011),
+                            GK = Ox(6022);
+                          const bK = 40,
+                            MK = 800,
+                            QK = 150,
+                            mK = 8e3,
+                            sK = 2e3;
 
-                          function iw(ss, Qs) {
-                            return 12 * Math.log2(Qs / ss)
+                          function nK(xx, Hx) {
+                            return 12 * Math.log2(Hx / xx)
                           }
 
-                          function Vw(ss, Qs) {
-                            return Math.round(ss * 2 ** (Qs / 12) * 10) / 10
+                          function lK(xx, Hx) {
+                            return Math.round(xx * 2 ** (Hx / 12) * 10) / 10
                           }
 
-                          function Ew(ss) {
-                            return `${ss} ms`
+                          function eK(xx) {
+                            return `${xx} ms`
                           }
 
-                          function zw(ss) {
-                            return `${ss} st`
+                          function pK(xx) {
+                            return `${xx} st`
                           }
-                          const Yw = [{
+                          const EK = [{
                             key: "variationSemitones",
                             label: "Word variation",
                             max: 6
@@ -4086,769 +4086,769 @@ export const modules = {
                             max: 12
                           }];
 
-                          function gw(ss) {
+                          function RK(xx) {
                             let {
-                              synth: Qs,
-                              onChange: fs
-                            } = ss;
-                            const Ts = (0, tw.n)(Qs);
-                            return (0, Os.jsxs)("div", {
+                              synth: Hx,
+                              onChange: Ox
+                            } = xx;
+                            const rx = (0, FK.l)(Hx);
+                            return (0, Ix.jsxs)("div", {
                               className: "DocsVoiceControls",
-                              children: [(0, Os.jsxs)("div", {
+                              children: [(0, Ix.jsxs)("div", {
                                 className: "DocsVoiceGroup",
-                                children: [(0, Os.jsx)("div", {
+                                children: [(0, Ix.jsx)("div", {
                                   className: "DocsVoiceGroupTitle",
                                   children: "Voice"
-                                }), (0, Os.jsxs)("div", {
+                                }), (0, Ix.jsxs)("div", {
                                   className: "DocsControl",
-                                  children: [(0, Os.jsx)("div", {
+                                  children: [(0, Ix.jsx)("div", {
                                     className: "DocsControlLabel",
-                                    children: (0, Os.jsx)("span", {
+                                    children: (0, Ix.jsx)("span", {
                                       children: "Tone"
                                     })
-                                  }), (0, Os.jsx)("div", {
+                                  }), (0, Ix.jsx)("div", {
                                     className: "DocsVoiceWaveforms",
-                                    children: tw.f.map((ss => (0, Os.jsx)("button", {
+                                    children: FK.f.map((xx => (0, Ix.jsx)("button", {
                                       type: "button",
-                                      className: Ds()("DocsVariantChip", {
-                                        Active: Qs.waveform === ss
+                                      className: hx()("DocsVariantChip", {
+                                        Active: Hx.waveform === xx
                                       }),
-                                      "aria-pressed": Qs.waveform === ss,
+                                      "aria-pressed": Hx.waveform === xx,
                                       onClick: () => {
-                                        fs({
-                                          waveform: ss
+                                        Ox({
+                                          waveform: xx
                                         })
                                       },
-                                      children: ss
-                                    }, ss)))
+                                      children: xx
+                                    }, xx)))
                                   })]
-                                }), (0, Os.jsx)(Tw, {
+                                }), (0, Ix.jsx)(vr, {
                                   label: "Pitch",
                                   min: 0,
-                                  max: iw(Iw, pw),
+                                  max: nK(bK, MK),
                                   step: .1,
-                                  value: iw(Iw, Qs.pitchHz),
-                                  format: () => `${Qs.pitchHz} Hz`,
-                                  onChange: ss => {
-                                    fs({
-                                      pitchHz: Vw(Iw, ss)
+                                  value: nK(bK, Hx.pitchHz),
+                                  format: () => `${Hx.pitchHz} Hz`,
+                                  onChange: xx => {
+                                    Ox({
+                                      pitchHz: lK(bK, xx)
                                     })
                                   }
-                                }), (0, Os.jsx)(Tw, {
+                                }), (0, Ix.jsx)(vr, {
                                   label: "Time per syllable",
                                   min: 25,
                                   max: 200,
                                   step: 1,
-                                  value: Qs.syllableMs,
-                                  format: Ew,
-                                  onChange: ss => {
-                                    fs({
-                                      syllableMs: ss
+                                  value: Hx.syllableMs,
+                                  format: eK,
+                                  onChange: xx => {
+                                    Ox({
+                                      syllableMs: xx
                                     })
                                   }
-                                }), (0, Os.jsx)(Tw, {
+                                }), (0, Ix.jsx)(vr, {
                                   label: "Volume",
                                   min: 0,
                                   max: 2,
                                   step: .05,
-                                  value: Qs.volume,
-                                  onChange: ss => {
-                                    fs({
-                                      volume: ss
+                                  value: Hx.volume,
+                                  onChange: xx => {
+                                    Ox({
+                                      volume: xx
                                     })
                                   }
                                 })]
-                              }), (0, Os.jsxs)("div", {
+                              }), (0, Ix.jsxs)("div", {
                                 className: "DocsVoiceGroup",
-                                children: [(0, Os.jsx)("div", {
+                                children: [(0, Ix.jsx)("div", {
                                   className: "DocsVoiceGroupTitle",
                                   children: "Each blip"
-                                }), (0, Os.jsx)(Tw, {
+                                }), (0, Ix.jsx)(vr, {
                                   label: "Length",
                                   min: 10,
                                   max: 300,
                                   step: 1,
-                                  value: Qs.durationMs,
-                                  format: Ew,
-                                  onChange: ss => {
-                                    fs({
-                                      durationMs: ss
+                                  value: Hx.durationMs,
+                                  format: eK,
+                                  onChange: xx => {
+                                    Ox({
+                                      durationMs: xx
                                     })
                                   }
-                                }), (0, Os.jsx)(Tw, {
+                                }), (0, Ix.jsx)(vr, {
                                   label: "Fade in",
                                   min: 0,
-                                  max: Ts.durationMs,
+                                  max: rx.durationMs,
                                   step: 1,
-                                  value: Ts.attackMs,
-                                  format: Ew,
-                                  onChange: ss => {
-                                    fs({
-                                      attackMs: ss
+                                  value: rx.attackMs,
+                                  format: eK,
+                                  onChange: xx => {
+                                    Ox({
+                                      attackMs: xx
                                     })
                                   }
-                                }), (0, Os.jsx)(Tw, {
+                                }), (0, Ix.jsx)(vr, {
                                   label: "Fade out",
                                   min: 0,
-                                  max: Ts.durationMs - Ts.attackMs,
+                                  max: rx.durationMs - rx.attackMs,
                                   step: 1,
-                                  value: Ts.releaseMs,
-                                  format: Ew,
-                                  onChange: ss => {
-                                    fs({
-                                      releaseMs: ss
+                                  value: rx.releaseMs,
+                                  format: eK,
+                                  onChange: xx => {
+                                    Ox({
+                                      releaseMs: xx
                                     })
                                   }
-                                }), (0, Os.jsx)(Tw, {
+                                }), (0, Ix.jsx)(vr, {
                                   label: "Glide",
                                   min: -12,
                                   max: 12,
                                   step: .1,
-                                  value: Qs.glideSemitones,
-                                  format: zw,
-                                  onChange: ss => {
-                                    fs({
-                                      glideSemitones: ss
+                                  value: Hx.glideSemitones,
+                                  format: pK,
+                                  onChange: xx => {
+                                    Ox({
+                                      glideSemitones: xx
                                     })
                                   }
-                                }), (0, Os.jsxs)("label", {
+                                }), (0, Ix.jsxs)("label", {
                                   className: "DocsVoiceToggle",
-                                  children: [(0, Os.jsx)("input", {
+                                  children: [(0, Ix.jsx)("input", {
                                     type: "checkbox",
-                                    checked: null !== Qs.lowpassHz,
-                                    onChange: ss => {
-                                      fs({
-                                        lowpassHz: ss.target.checked ? mw : null
+                                    checked: null !== Hx.lowpassHz,
+                                    onChange: xx => {
+                                      Ox({
+                                        lowpassHz: xx.target.checked ? sK : null
                                       })
                                     }
-                                  }), (0, Os.jsx)("span", {
+                                  }), (0, Ix.jsx)("span", {
                                     children: "Muffle with a filter"
                                   })]
-                                }), null !== Qs.lowpassHz && (0, Os.jsx)(Tw, {
+                                }), null !== Hx.lowpassHz && (0, Ix.jsx)(vr, {
                                   label: "Filter",
                                   min: 0,
-                                  max: iw(xw, qw),
+                                  max: nK(QK, mK),
                                   step: .1,
-                                  value: iw(xw, Qs.lowpassHz),
-                                  format: () => `${Qs.lowpassHz} Hz`,
-                                  onChange: ss => {
-                                    fs({
-                                      lowpassHz: Vw(xw, ss)
+                                  value: nK(QK, Hx.lowpassHz),
+                                  format: () => `${Hx.lowpassHz} Hz`,
+                                  onChange: xx => {
+                                    Ox({
+                                      lowpassHz: lK(QK, xx)
                                     })
                                   }
                                 })]
-                              }), (0, Os.jsxs)("div", {
+                              }), (0, Ix.jsxs)("div", {
                                 className: "DocsVoiceGroup",
-                                children: [(0, Os.jsx)("div", {
+                                children: [(0, Ix.jsx)("div", {
                                   className: "DocsVoiceGroupTitle",
                                   children: "Intonation"
-                                }), Yw.map((ss => {
+                                }), EK.map((xx => {
                                   let {
-                                    key: Ts,
-                                    label: ws,
-                                    max: Ds
-                                  } = ss;
-                                  return (0, Os.jsx)(Tw, {
-                                    label: ws,
+                                    key: rx,
+                                    label: Kx,
+                                    max: hx
+                                  } = xx;
+                                  return (0, Ix.jsx)(vr, {
+                                    label: Kx,
                                     min: 0,
-                                    max: Ds,
+                                    max: hx,
                                     step: .1,
-                                    value: Qs.intonation[Ts],
-                                    format: zw,
-                                    onChange: ss => {
-                                      fs({
+                                    value: Hx.intonation[rx],
+                                    format: pK,
+                                    onChange: xx => {
+                                      Ox({
                                         intonation: {
-                                          ...Qs.intonation,
-                                          [Ts]: ss
+                                          ...Hx.intonation,
+                                          [rx]: xx
                                         }
                                       })
                                     }
-                                  }, Ts)
+                                  }, rx)
                                 }))]
                               })]
                             })
                           }
-                          const bw = Object.keys(tw.j),
-                            Ww = ["Welcome, traveller. The road ahead is long.", "Have you seen my lost sheep anywhere?", "Watch out, the bridge is about to collapse!"];
+                          const UK = Object.keys(FK.j),
+                            qK = ["Welcome, traveller. The road ahead is long.", "Have you seen my lost sheep anywhere?", "Watch out, the bridge is about to collapse!"];
 
-                          function Xw(ss) {
-                            var Qs;
-                            const fs = JSON.stringify((0, tw.n)(ss));
-                            return null !== (Qs = bw.find((ss => JSON.stringify((0, tw.n)(tw.j[ss])) === fs))) && void 0 !== Qs ? Qs : null
+                          function LK(xx) {
+                            var Hx;
+                            const Ox = JSON.stringify((0, FK.l)(xx));
+                            return null !== (Hx = UK.find((xx => JSON.stringify((0, FK.l)(FK.j[xx])) === Ox))) && void 0 !== Hx ? Hx : null
                           }
 
-                          function Rw(ss) {
-                            let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
-                            if ("object" !== typeof ss || null === ss) return JSON.stringify(ss);
-                            return `{\n${Object.entries(ss).map((ss=>{let[fs,Ts]=ss;return`${Qs}    ${fs}: ${Rw(Ts,`${Qs}    `)},`})).join("\n")}\n${Qs}}`
+                          function VK(xx) {
+                            let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
+                            if ("object" !== typeof xx || null === xx) return JSON.stringify(xx);
+                            return `{\n${Object.entries(xx).map((xx=>{let[Ox,rx]=xx;return`${Hx}    ${Ox}: ${VK(rx,`${Hx}    `)},`})).join("\n")}\n${Hx}}`
                           }
 
-                          function Pw(ss, Qs, fs) {
-                            const Ts = Xw(ss),
-                              ws = [`    line: ${JSON.stringify(Qs)},`];
-                            return fs && ws.push(`    speakerName: ${JSON.stringify(fs)},`), ws.push("    voice,"), `const voice = ${Ts?JSON.stringify(Ts):Rw((0,tw.n)(ss))}\n\napi.setClientOption(playerId, "dialogue", {\n${ws.join("\n")}\n})`
+                          function wK(xx, Hx, Ox) {
+                            const rx = LK(xx),
+                              Kx = [`    line: ${JSON.stringify(Hx)},`];
+                            return Ox && Kx.push(`    speakerName: ${JSON.stringify(Ox)},`), Kx.push("    voice,"), `const voice = ${rx?JSON.stringify(rx):VK((0,FK.l)(xx))}\n\napi.setClientOption(playerId, "dialogue", {\n${Kx.join("\n")}\n})`
                           }
-                          const ow = 400,
-                            Sw = 90;
-                          let sD = null;
+                          const BK = 400,
+                            ZK = 90;
+                          let gK = null;
 
-                          function QD(ss, Qs, fs) {
-                            return sD ??= new AudioContext, sD.resume(), (0, uw.c)(sD, sD.destination, ss, Qs, fs, (() => {}))
+                          function CK(xx, Hx, Ox) {
+                            return gK ??= new AudioContext, gK.resume(), (0, GK.e)(gK, gK.destination, xx, Hx, Ox, (() => {}))
                           }
 
-                          function fD() {
-                            const [ss, Qs] = (0, Ts.useState)(tw.j.regular), [fs, ws] = (0, Ts.useState)(Ww[0]), [Ks, ls] = (0, Ts.useState)("Innkeeper"), [Fs, vs] = (0, Ts.useState)(0), Us = OT((ss => ss.volume)), Hs = (0, Ts.useRef)(null), as = (0, Ts.useRef)(0), Bs = (0, Ts.useRef)(0), As = () => {
-                              var ss;
-                              null === (ss = Hs.current) || void 0 === ss || ss.call(Hs), Hs.current = null
+                          function kK() {
+                            const [xx, Hx] = (0, rx.useState)(FK.j.regular), [Ox, Kx] = (0, rx.useState)(qK[0]), [cx, Jx] = (0, rx.useState)("Innkeeper"), [tx, Sx] = (0, rx.useState)(0), Dx = Dr((xx => xx.volume)), ox = (0, rx.useRef)(null), ix = (0, rx.useRef)(0), Xx = (0, rx.useRef)(0), jx = () => {
+                              var xx;
+                              null === (xx = ox.current) || void 0 === xx || xx.call(ox), ox.current = null
                             };
-                            (0, Ts.useEffect)((() => () => {
-                              var ss;
-                              null === (ss = Hs.current) || void 0 === ss || ss.call(Hs), window.clearTimeout(as.current)
+                            (0, rx.useEffect)((() => () => {
+                              var xx;
+                              null === (xx = ox.current) || void 0 === xx || xx.call(ox), window.clearTimeout(ix.current)
                             }), []);
-                            const ys = (0, Ts.useMemo)((() => ({
-                                line: fs,
-                                speakerName: Ks || void 0,
-                                voice: ss
-                              })), [fs, Ks, ss]),
-                              es = (0, Ts.useRef)(ys);
-                            es.current = ys;
-                            const Ns = Xw(ss),
-                              cs = ss => {
-                                window.clearTimeout(as.current), As();
+                            const Ax = (0, rx.useMemo)((() => ({
+                                line: Ox,
+                                speakerName: cx || void 0,
+                                voice: xx
+                              })), [Ox, cx, xx]),
+                              fx = (0, rx.useRef)(Ax);
+                            fx.current = Ax;
+                            const ax = LK(xx),
+                              Px = xx => {
+                                window.clearTimeout(ix.current), jx();
                                 const {
-                                  plan: Qs,
-                                  synth: fs
-                                } = (0, rw.g)(ss);
-                                fs && (Hs.current = QD(fs, Qs.blips, Us)), vs((ss => ss + 1))
+                                  plan: Hx,
+                                  synth: Ox
+                                } = (0, dK.e)(xx);
+                                Ox && (ox.current = CK(Ox, Hx.blips, Dx)), Sx((xx => xx + 1))
                               },
-                              Gs = Pw(ss, fs, Ks);
-                            return (0, Os.jsxs)("section", {
+                              zx = wK(xx, Ox, cx);
+                            return (0, Ix.jsxs)("section", {
                               className: "DocsPlayground DocsVoicePlayground",
                               "aria-label": "Voice playground",
-                              children: [(0, Os.jsxs)("header", {
+                              children: [(0, Ix.jsxs)("header", {
                                 className: "DocsPlaygroundHeader",
-                                children: [(0, Os.jsxs)("div", {
-                                  children: [(0, Os.jsx)("div", {
+                                children: [(0, Ix.jsxs)("div", {
+                                  children: [(0, Ix.jsx)("div", {
                                     className: "DocsPlaygroundTitle",
                                     children: "Try it: voices"
-                                  }), (0, Os.jsx)("div", {
+                                  }), (0, Ix.jsx)("div", {
                                     className: "DocsPlaygroundHint",
                                     children: "Start from a preset and change it to suit your character. The line replays as you go."
                                   })]
-                                }), (0, Os.jsx)(ns, {
-                                  text: Gs,
+                                }), (0, Ix.jsx)(Tx, {
+                                  text: zx,
                                   label: "Copy code"
                                 })]
-                              }), (0, Os.jsxs)("div", {
+                              }), (0, Ix.jsxs)("div", {
                                 className: "DocsPlaygroundPresets",
-                                children: [bw.map((ss => (0, Os.jsx)("button", {
+                                children: [UK.map((xx => (0, Ix.jsx)("button", {
                                   type: "button",
-                                  className: Ds()("DocsVariantChip", {
-                                    Active: Ns === ss
+                                  className: hx()("DocsVariantChip", {
+                                    Active: ax === xx
                                   }),
-                                  "aria-pressed": Ns === ss,
+                                  "aria-pressed": ax === xx,
                                   onClick: () => {
-                                    (ss => {
-                                      const fs = tw.j[ss];
-                                      Qs(fs), cs({
-                                        ...ys,
-                                        voice: fs
+                                    (xx => {
+                                      const Ox = FK.j[xx];
+                                      Hx(Ox), Px({
+                                        ...Ax,
+                                        voice: Ox
                                       })
-                                    })(ss)
+                                    })(xx)
                                   },
-                                  children: ss
-                                }, ss))), !Ns && (0, Os.jsx)("span", {
+                                  children: xx
+                                }, xx))), !ax && (0, Ix.jsx)("span", {
                                   className: "DocsVariantChip Active DocsVoiceCustomChip",
                                   children: "custom"
                                 })]
-                              }), (0, Os.jsxs)("div", {
+                              }), (0, Ix.jsxs)("div", {
                                 className: "DocsVoiceBody",
-                                children: [(0, Os.jsxs)("div", {
+                                children: [(0, Ix.jsxs)("div", {
                                   className: "DocsVoiceScene",
-                                  children: [(0, Os.jsx)("div", {
+                                  children: [(0, Ix.jsx)("div", {
                                     className: "DocsVoiceStage",
-                                    children: (0, Os.jsx)(Jw.c, {
-                                      display: ys
-                                    }, Fs)
-                                  }), (0, Os.jsxs)("form", {
+                                    children: (0, Ix.jsx)(uK.d, {
+                                      display: Ax
+                                    }, tx)
+                                  }), (0, Ix.jsxs)("form", {
                                     className: "DocsVoiceLineRow",
-                                    onSubmit: ss => {
-                                      ss.preventDefault(), cs(ys)
+                                    onSubmit: xx => {
+                                      xx.preventDefault(), Px(Ax)
                                     },
-                                    children: [(0, Os.jsx)("input", {
-                                      value: fs,
+                                    children: [(0, Ix.jsx)("input", {
+                                      value: Ox,
                                       "aria-label": "Line",
                                       placeholder: "Type a line to hear it",
-                                      onChange: ss => {
-                                        ws(ss.target.value)
+                                      onChange: xx => {
+                                        Kx(xx.target.value)
                                       }
-                                    }), (0, Os.jsxs)("button", {
+                                    }), (0, Ix.jsxs)("button", {
                                       type: "submit",
                                       className: "DocsVoiceSpeakButton",
-                                      children: [(0, Os.jsx)(Ms, {
+                                      children: [(0, Ix.jsx)(Nx, {
                                         name: "play"
-                                      }), (0, Os.jsx)("span", {
+                                      }), (0, Ix.jsx)("span", {
                                         children: "Speak"
                                       })]
                                     })]
-                                  }), (0, Os.jsx)("div", {
+                                  }), (0, Ix.jsx)("div", {
                                     className: "DocsVoiceSamples",
-                                    children: Ww.map((ss => (0, Os.jsx)("button", {
+                                    children: qK.map((xx => (0, Ix.jsx)("button", {
                                       type: "button",
-                                      className: Ds()("DocsVariantChip", {
-                                        Active: fs === ss
+                                      className: hx()("DocsVariantChip", {
+                                        Active: Ox === xx
                                       }),
                                       onClick: () => {
-                                        var Qs;
-                                        ws(Qs = ss), cs({
-                                          ...ys,
-                                          line: Qs
+                                        var Hx;
+                                        Kx(Hx = xx), Px({
+                                          ...Ax,
+                                          line: Hx
                                         })
                                       },
-                                      children: ss
-                                    }, ss)))
-                                  }), (0, Os.jsxs)("label", {
+                                      children: xx
+                                    }, xx)))
+                                  }), (0, Ix.jsxs)("label", {
                                     className: "DocsVoiceSpeaker",
-                                    children: [(0, Os.jsx)("span", {
+                                    children: [(0, Ix.jsx)("span", {
                                       children: "Speaker"
-                                    }), (0, Os.jsx)("input", {
-                                      value: Ks,
+                                    }), (0, Ix.jsx)("input", {
+                                      value: cx,
                                       placeholder: "No name",
-                                      onChange: ss => {
-                                        ls(ss.target.value)
+                                      onChange: xx => {
+                                        Jx(xx.target.value)
                                       }
                                     })]
                                   })]
-                                }), (0, Os.jsx)(gw, {
-                                  synth: ss,
-                                  onChange: fs => {
-                                    const Ts = {
-                                      ...ss,
-                                      ...fs
+                                }), (0, Ix.jsx)(RK, {
+                                  synth: xx,
+                                  onChange: Ox => {
+                                    const rx = {
+                                      ...xx,
+                                      ...Ox
                                     };
-                                    Qs(Ts);
-                                    const ws = {
-                                        ...ys,
-                                        voice: Ts
+                                    Hx(rx);
+                                    const Kx = {
+                                        ...Ax,
+                                        voice: rx
                                       },
-                                      Ds = performance.now();
-                                    if (Ds - Bs.current >= Sw) {
-                                      Bs.current = Ds, As();
-                                      const ss = (0, rw.g)(ws).plan.blips[0];
-                                      ss && (Hs.current = QD((0, tw.n)(Ts), [{
-                                        ...ss,
+                                      hx = performance.now();
+                                    if (hx - Xx.current >= ZK) {
+                                      Xx.current = hx, jx();
+                                      const xx = (0, dK.e)(Kx).plan.blips[0];
+                                      xx && (ox.current = CK((0, FK.l)(rx), [{
+                                        ...xx,
                                         atMs: 0
-                                      }], Us))
+                                      }], Dx))
                                     }
-                                    window.clearTimeout(as.current), as.current = window.setTimeout((() => {
-                                      cs(es.current)
-                                    }), ow)
+                                    window.clearTimeout(ix.current), ix.current = window.setTimeout((() => {
+                                      Px(fx.current)
+                                    }), BK)
                                   }
                                 })]
-                              }), (0, Os.jsx)(Cs, {
-                                code: Gs,
+                              }), (0, Ix.jsx)(Wx, {
+                                code: zx,
                                 lang: "ts"
                               })]
                             })
                           }
-                          var TD = fs(6004);
-                          const wD = /(`{1,2})\s*(.+?)\s*\1(?!`)/g,
-                            DD = String.raw`(?:async\s+)?(?:function\b|\(|[A-Za-z_$][\w$]*\s*=>)`,
-                            KD = [
-                              [new RegExp(String.raw`([A-Za-z_$][\w$]*)\s*(?:=(?![=>])|:)\s*${DD}`, "g"), TD.n],
+                          var yK = Ox(6041);
+                          const vK = /(`{1,2})\s*(.+?)\s*\1(?!`)/g,
+                            xh = String.raw`(?:async\s+)?(?:function\b|\(|[A-Za-z_$][\w$]*\s*=>)`,
+                            Hh = [
+                              [new RegExp(String.raw`([A-Za-z_$][\w$]*)\s*(?:=(?![=>])|:)\s*${xh}`, "g"), yK.m],
                               [/\bfunction\s+([A-Za-z_$][\w$]*)\s*\(/g],
-                              [/([A-Za-z_$][\w$]*)\s*\([^()]*\)\s*\{/g, TD.n]
+                              [/([A-Za-z_$][\w$]*)\s*\([^()]*\)\s*\{/g, yK.m]
                             ];
 
-                          function lD(ss) {
-                            return `${ss.pageId}#${ss.anchor}`
+                          function Oh(xx) {
+                            return `${xx.pageId}#${xx.anchor}`
                           }
-                          let FD, vD, UD;
+                          let rh, Kh, hh;
 
-                          function HD(ss) {
-                            const Qs = (0, ks.m)(ss),
-                              fs = new Set;
-                            for (const [, , Ts] of Qs.matchAll(ks.e)) {
-                              const ss = Ts.startsWith("#") ? Ys(Ts) : null,
-                                Qs = ss ? lD({
-                                  pageId: ss.page.id,
-                                  anchor: ss.anchor
+                          function ch(xx) {
+                            const Hx = (0, Yx.h)(xx),
+                              Ox = new Set;
+                            for (const [, , rx] of Hx.matchAll(Yx.e)) {
+                              const xx = rx.startsWith("#") ? qx(rx) : null,
+                                Hx = xx ? Oh({
+                                  pageId: xx.page.id,
+                                  anchor: xx.anchor
                                 }) : null;
-                              null !== Qs && (FD || (FD = new Set(qs.flatMap((ss => ds(ss.layout) ? Es(ss).sections.map((Qs => lD({
-                                pageId: ss.id,
-                                anchor: Qs.heading.anchor
-                              }))) : [])))), FD).has(Qs) && fs.add(Qs)
+                              null !== Hx && (rh || (rh = new Set(lx.flatMap((xx => Gx(xx.layout) ? Rx(xx).sections.map((Hx => Oh({
+                                pageId: xx.id,
+                                anchor: Hx.heading.anchor
+                              }))) : [])))), rh).has(Hx) && Ox.add(Hx)
                             }
-                            for (const [, , Ts] of Qs.matchAll(wD)) {
-                              const ss = OQ(Ts);
-                              ss && fs.add(lD(ss))
+                            for (const [, , rx] of Hx.matchAll(vK)) {
+                              const xx = iH(rx);
+                              xx && Ox.add(Oh(xx))
                             }
-                            return fs
+                            return Ox
                           }
 
-                          function aD(ss, Qs) {
-                            const fs = new Set,
-                              Ts = function(ss) {
-                                return ss.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\/\/.*$/gm, "").replace(/"(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)*'/g, '""')
-                              }(ss);
-                            for (const [, ws] of Ts.matchAll(/\bapi\.([A-Za-z_$][\w$]*)/g)) fs.add(ws);
-                            for (const [ws, Ds] of KD)
-                              for (const [, ss] of(0, TD.f)(Ts, ws, Ds)) Qs.has(ss) && fs.add(ss);
-                            return fs
+                          function Jh(xx, Hx) {
+                            const Ox = new Set,
+                              rx = function(xx) {
+                                return xx.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\/\/.*$/gm, "").replace(/"(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)*'/g, '""')
+                              }(xx);
+                            for (const [, Kx] of rx.matchAll(/\bapi\.([A-Za-z_$][\w$]*)/g)) Ox.add(Kx);
+                            for (const [Kx, hx] of Hh)
+                              for (const [, xx] of(0, yK.g)(rx, Kx, hx)) Hx.has(xx) && Ox.add(xx);
+                            return Ox
                           }
 
-                          function BD(ss, Qs, fs, Ts) {
-                            const ws = ss.get(Qs);
-                            ws ? !Ts && ws.some((ss => ss.pageId === fs.pageId)) || ws.push(fs) : ss.set(Qs, [fs])
+                          function th(xx, Hx, Ox, rx) {
+                            const Kx = xx.get(Hx);
+                            Kx ? !rx && Kx.some((xx => xx.pageId === Ox.pageId)) || Kx.push(Ox) : xx.set(Hx, [Ox])
                           }
-                          const OD = /^[A-Za-z_$][\w$]*$/;
+                          const Sh = /^[A-Za-z_$][\w$]*$/;
 
-                          function AD(ss) {
-                            return OD.test(ss.name) ? ss.name : "options"
-                          }
-
-                          function MD(ss, Qs) {
-                            const fs = ss.params.map(AD).join(", ");
-                            return Qs ? `${ss.name} = (${fs}) => {\n\t\n}` : `api.${ss.name}(${fs})`
+                          function Dh(xx) {
+                            return Sh.test(xx.name) ? xx.name : "options"
                           }
 
-                          function yD(ss) {
+                          function oh(xx, Hx) {
+                            const Ox = xx.params.map(Dh).join(", ");
+                            return Hx ? `${xx.name} = (${Ox}) => {\n\t\n}` : `api.${xx.name}(${Ox})`
+                          }
+
+                          function ih(xx) {
                             let {
-                              method: Qs,
-                              isCallback: fs
-                            } = ss;
-                            return (0, Os.jsxs)("div", {
+                              method: Hx,
+                              isCallback: Ox
+                            } = xx;
+                            return (0, Ix.jsxs)("div", {
                               className: "DocsSignature",
-                              children: [(0, Os.jsxs)("span", {
+                              children: [(0, Ix.jsxs)("span", {
                                 className: "DocsSignatureCode",
-                                children: [fs ? (0, Os.jsxs)(Os.Fragment, {
-                                  children: [(0, Os.jsx)("span", {
+                                children: [Ox ? (0, Ix.jsxs)(Ix.Fragment, {
+                                  children: [(0, Ix.jsx)("span", {
                                     className: "DocsSignatureName",
-                                    children: Qs.name
-                                  }), (0, Os.jsx)("span", {
+                                    children: Hx.name
+                                  }), (0, Ix.jsx)("span", {
                                     className: "DocsTypePunctuation",
                                     children: " = ("
                                   })]
-                                }) : (0, Os.jsxs)(Os.Fragment, {
-                                  children: [(0, Os.jsx)("span", {
+                                }) : (0, Ix.jsxs)(Ix.Fragment, {
+                                  children: [(0, Ix.jsx)("span", {
                                     className: "DocsSignatureObject",
                                     children: "api."
-                                  }), (0, Os.jsx)("span", {
+                                  }), (0, Ix.jsx)("span", {
                                     className: "DocsSignatureName",
-                                    children: Qs.name
-                                  }), (0, Os.jsx)("span", {
+                                    children: Hx.name
+                                  }), (0, Ix.jsx)("span", {
                                     className: "DocsTypePunctuation",
                                     children: "("
                                   })]
-                                }), Qs.params.map(((ss, fs) => (0, Os.jsxs)(Ts.Fragment, {
-                                  children: [fs > 0 && (0, Os.jsx)("span", {
+                                }), Hx.params.map(((xx, Ox) => (0, Ix.jsxs)(rx.Fragment, {
+                                  children: [Ox > 0 && (0, Ix.jsx)("span", {
                                     className: "DocsTypePunctuation",
                                     children: ", "
-                                  }), (0, Os.jsx)("a", {
+                                  }), (0, Ix.jsx)("a", {
                                     className: "DocsSignatureParam",
-                                    href: `#${Qs.name}-${AD(ss)}`,
-                                    children: ss.name
+                                    href: `#${Hx.name}-${Dh(xx)}`,
+                                    children: xx.name
                                   })]
-                                }, ss.name))), (0, Os.jsx)("span", {
+                                }, xx.name))), (0, Ix.jsx)("span", {
                                   className: "DocsTypePunctuation",
-                                  children: fs ? ") => " : ")"
-                                }), fs && !Qs.returns && (0, Os.jsx)("span", {
+                                  children: Ox ? ") => " : ")"
+                                }), Ox && !Hx.returns && (0, Ix.jsx)("span", {
                                   className: "DocsTypeKeyword",
                                   children: "void"
                                 })]
-                              }), Qs.returns && Qs.returns.type && (0, Os.jsxs)("span", {
+                              }), Hx.returns && Hx.returns.type && (0, Ix.jsxs)("span", {
                                 className: "DocsSignatureReturns",
-                                children: [!fs && (0, Os.jsx)("span", {
+                                children: [!Ox && (0, Ix.jsx)("span", {
                                   className: "DocsSignatureArrow",
                                   children: "\u2192"
-                                }), (0, Os.jsx)(LQ, {
-                                  type: Qs.returns.type
+                                }), (0, Ix.jsx)(uH, {
+                                  type: Hx.returns.type
                                 })]
                               })]
                             })
                           }
 
-                          function eD(ss) {
+                          function Xh(xx) {
                             let {
-                              title: Qs,
-                              references: fs
-                            } = ss;
-                            const ws = (0, Ts.useContext)(MQ);
-                            return (0, Os.jsxs)("div", {
+                              title: Hx,
+                              references: Ox
+                            } = xx;
+                            const Kx = (0, rx.useContext)(IH);
+                            return (0, Ix.jsxs)("div", {
                               className: "DocsCardReferences",
-                              children: [(0, Os.jsx)("span", {
+                              children: [(0, Ix.jsx)("span", {
                                 className: "DocsCardReferencesTitle",
-                                children: Qs
-                              }), fs.map((ss => (0, Os.jsx)(Ks.b, {
-                                to: bs(ws, is(ss.pageId), ss.anchor),
-                                children: ss.label
-                              }, `${ss.pageId}#${ss.anchor}`)))]
+                                children: Hx
+                              }), Ox.map((xx => (0, Ix.jsx)(cx.b, {
+                                to: Vx(Kx, px(xx.pageId), xx.anchor),
+                                children: xx.label
+                              }, `${xx.pageId}#${xx.anchor}`)))]
                             })
                           }
 
-                          function nD(ss) {
-                            var Qs, fs;
+                          function Ih(xx) {
+                            var Hx, Ox;
                             let {
-                              pageId: Ts,
-                              anchor: ws
-                            } = ss;
-                            const Ds = lD({
-                                pageId: Ts,
-                                anchor: ws
+                              pageId: rx,
+                              anchor: Kx
+                            } = xx;
+                            const hx = Oh({
+                                pageId: rx,
+                                anchor: Kx
                               }),
-                              Ks = null !== (Qs = function() {
-                                if (!UD) {
-                                  UD = new Map;
-                                  const Ts = new Set(qs.filter((ss => "callbacks" === ss.layout)).flatMap((ss => Es(ss).sections.map((ss => ss.heading.text)))));
-                                  for (const ws of qs)
-                                    if ("article" === ws.layout || "snippets" === ws.layout)
-                                      for (const Ds of (0, ks.x)(Es(ws)))
+                              cx = null !== (Hx = function() {
+                                if (!hh) {
+                                  hh = new Map;
+                                  const rx = new Set(lx.filter((xx => "callbacks" === xx.layout)).flatMap((xx => Rx(xx).sections.map((xx => xx.heading.text)))));
+                                  for (const Kx of lx)
+                                    if ("article" === Kx.layout || "snippets" === Kx.layout)
+                                      for (const hx of (0, Yx.t)(Rx(Kx)))
                                         for (const {
-                                            code: Ks
+                                            code: cx
                                           }
-                                          of(0, ks.p)(Ds.blocks))
-                                          for (const ls of aD(Ks, Ts)) {
-                                            const Ts = BQ().get(ls);
-                                            if (Ts) {
-                                              var ss, Qs, fs;
-                                              const Ks = {
-                                                pageId: ws.id,
-                                                anchor: null !== (ss = null === (Qs = Ds.heading) || void 0 === Qs ? void 0 : Qs.anchor) && void 0 !== ss ? ss : "",
-                                                label: null !== (fs = ws.navTitle) && void 0 !== fs ? fs : ws.title
+                                          of(0, Yx.k)(hx.blocks))
+                                          for (const Jx of Jh(cx, rx)) {
+                                            const rx = oH().get(Jx);
+                                            if (rx) {
+                                              var xx, Hx, Ox;
+                                              const cx = {
+                                                pageId: Kx.id,
+                                                anchor: null !== (xx = null === (Hx = hx.heading) || void 0 === Hx ? void 0 : Hx.anchor) && void 0 !== xx ? xx : "",
+                                                label: null !== (Ox = Kx.navTitle) && void 0 !== Ox ? Ox : Kx.title
                                               };
-                                              BD(UD, lD(Ts), Ks, !1)
+                                              th(hh, Oh(rx), cx, !1)
                                             }
                                           }
                                 }
-                                return UD
-                              }().get(Ds)) && void 0 !== Qs ? Qs : [],
-                              ls = null !== (fs = function() {
-                                if (!vD) {
-                                  vD = new Map;
-                                  const ss = is("changelog");
-                                  for (const Qs of Es(ss).sections) {
-                                    const fs = new Set(Qs.blocks.flatMap((ss => [...HD(ss)])));
-                                    for (const Ts of fs) {
-                                      const fs = {
-                                        pageId: ss.id,
-                                        anchor: Qs.heading.anchor,
-                                        label: Qs.heading.text
+                                return hh
+                              }().get(hx)) && void 0 !== Hx ? Hx : [],
+                              Jx = null !== (Ox = function() {
+                                if (!Kh) {
+                                  Kh = new Map;
+                                  const xx = px("changelog");
+                                  for (const Hx of Rx(xx).sections) {
+                                    const Ox = new Set(Hx.blocks.flatMap((xx => [...ch(xx)])));
+                                    for (const rx of Ox) {
+                                      const Ox = {
+                                        pageId: xx.id,
+                                        anchor: Hx.heading.anchor,
+                                        label: Hx.heading.text
                                       };
-                                      BD(vD, Ts, fs, !0)
+                                      th(Kh, rx, Ox, !0)
                                     }
                                   }
                                 }
-                                return vD
-                              }().get(Ds)) && void 0 !== fs ? fs : [];
-                            return 0 === Ks.length && 0 === ls.length ? null : (0, Os.jsxs)("footer", {
+                                return Kh
+                              }().get(hx)) && void 0 !== Ox ? Ox : [];
+                            return 0 === cx.length && 0 === Jx.length ? null : (0, Ix.jsxs)("footer", {
                               className: "DocsCardFooter",
-                              children: [Ks.length > 0 && (0, Os.jsx)(eD, {
+                              children: [cx.length > 0 && (0, Ix.jsx)(Xh, {
                                 title: "Used in",
-                                references: Ks
-                              }), ls.length > 0 && (0, Os.jsx)(eD, {
+                                references: cx
+                              }), Jx.length > 0 && (0, Ix.jsx)(Xh, {
                                 title: "Changelog",
-                                references: ls
+                                references: Jx
                               })]
                             })
                           }
 
-                          function ND(ss) {
+                          function jh(xx) {
                             let {
-                              method: Qs,
-                              pageId: fs,
-                              anchor: Ts,
-                              isCallback: ws
-                            } = ss;
-                            const Ds = ws ? void 0 : vQ().get(Qs.name),
-                              Ks = Qs.description.length > 0 || null === Ds || void 0 === Ds || !Ds.description ? Qs.description : (0, ks.D)(Ds.description);
-                            return (0, Os.jsxs)("article", {
+                              method: Hx,
+                              pageId: Ox,
+                              anchor: rx,
+                              isCallback: Kx
+                            } = xx;
+                            const hx = Kx ? void 0 : JH().get(Hx.name),
+                              cx = Hx.description.length > 0 || null === hx || void 0 === hx || !hx.description ? Hx.description : (0, Yx.w)(hx.description);
+                            return (0, Ix.jsxs)("article", {
                               className: "DocsCard DocsMethodCard",
-                              children: [(0, Os.jsxs)("header", {
+                              children: [(0, Ix.jsxs)("header", {
                                 className: "DocsCardHeader",
-                                children: [(0, Os.jsx)(Hf, {
+                                children: [(0, Ix.jsx)(SO, {
                                   level: 2,
-                                  text: Qs.name,
-                                  anchor: Ts,
+                                  text: Hx.name,
+                                  anchor: rx,
                                   className: "DocsCardTitle"
-                                }), (0, Os.jsx)(ns, {
-                                  text: MD(Qs, ws),
-                                  label: ws ? "Copy handler" : "Copy call",
+                                }), (0, Ix.jsx)(Tx, {
+                                  text: oh(Hx, Kx),
+                                  label: Kx ? "Copy handler" : "Copy call",
                                   className: "DocsCardCopy"
                                 })]
-                              }), (0, Os.jsx)(yD, {
-                                method: Qs,
-                                isCallback: ws
-                              }), Ds && null !== Ds.deprecation && (0, Os.jsxs)("aside", {
+                              }), (0, Ix.jsx)(ih, {
+                                method: Hx,
+                                isCallback: Kx
+                              }), hx && null !== hx.deprecation && (0, Ix.jsxs)("aside", {
                                 className: "DocsCallout warning DocsDeprecation",
-                                children: [(0, Os.jsx)("strong", {
+                                children: [(0, Ix.jsx)("strong", {
                                   children: "Deprecated"
-                                }), Ds.deprecation && (0, Os.jsxs)(Os.Fragment, {
-                                  children: [": ", (0, Os.jsx)(kQ, {
-                                    text: (ls = Ds.deprecation, (0, TD.t)(ls, /[a-z][\w$]*[A-Z][\w$]*\b/g, (0, TD.l)("`\\w"), (ss => {
-                                      let [Qs] = ss;
-                                      return BQ().has(Qs) ? `\`${Qs}\`` : Qs
+                                }), hx.deprecation && (0, Ix.jsxs)(Ix.Fragment, {
+                                  children: [": ", (0, Ix.jsx)(WH, {
+                                    text: (Jx = hx.deprecation, (0, yK.u)(Jx, /[a-z][\w$]*[A-Z][\w$]*\b/g, (0, yK.l)("`\\w"), (xx => {
+                                      let [Hx] = xx;
+                                      return oH().has(Hx) ? `\`${Hx}\`` : Hx
                                     })))
                                   })]
                                 })]
-                              }), Ks.length > 0 && (0, Os.jsx)("div", {
+                              }), cx.length > 0 && (0, Ix.jsx)("div", {
                                 className: "DocsProse DocsCardBody",
-                                children: (0, Os.jsx)(Af, {
-                                  blocks: Ks
+                                children: (0, Ix.jsx)(XO, {
+                                  blocks: cx
                                 })
-                              }), Qs.params.length > 0 && (0, Os.jsxs)("section", {
+                              }), Hx.params.length > 0 && (0, Ix.jsxs)("section", {
                                 className: "DocsCardPart",
-                                children: [(0, Os.jsx)("h3", {
+                                children: [(0, Ix.jsx)("h3", {
                                   className: "DocsCardPartTitle",
                                   children: "Parameters"
-                                }), (0, Os.jsx)("dl", {
+                                }), (0, Ix.jsx)("dl", {
                                   className: "DocsParamList",
-                                  children: Qs.params.map((ss => (0, Os.jsxs)("div", {
-                                    id: `${Qs.name}-${AD(ss)}`,
+                                  children: Hx.params.map((xx => (0, Ix.jsxs)("div", {
+                                    id: `${Hx.name}-${Dh(xx)}`,
                                     className: "DocsParam",
-                                    children: [(0, Os.jsxs)("dt", {
-                                      children: [(0, Os.jsx)("code", {
+                                    children: [(0, Ix.jsxs)("dt", {
+                                      children: [(0, Ix.jsx)("code", {
                                         className: "DocsParamName",
-                                        children: ss.name
-                                      }), (0, Os.jsx)(LQ, {
-                                        type: ss.type
+                                        children: xx.name
+                                      }), (0, Ix.jsx)(uH, {
+                                        type: xx.type
                                       })]
-                                    }), ss.description && (0, Os.jsx)("dd", {
-                                      children: (0, Os.jsx)(kQ, {
-                                        text: ss.description
+                                    }), xx.description && (0, Ix.jsx)("dd", {
+                                      children: (0, Ix.jsx)(WH, {
+                                        text: xx.description
                                       })
                                     })]
-                                  }, ss.name)))
+                                  }, xx.name)))
                                 })]
-                              }), Qs.returns && (Qs.returns.type || Qs.returns.description.length > 0) && (0, Os.jsxs)("section", {
+                              }), Hx.returns && (Hx.returns.type || Hx.returns.description.length > 0) && (0, Ix.jsxs)("section", {
                                 className: "DocsCardPart",
-                                children: [(0, Os.jsx)("h3", {
+                                children: [(0, Ix.jsx)("h3", {
                                   className: "DocsCardPartTitle",
                                   children: "Returns"
-                                }), (0, Os.jsxs)("div", {
+                                }), (0, Ix.jsxs)("div", {
                                   className: "DocsReturns",
-                                  children: [Qs.returns.type && (0, Os.jsx)(LQ, {
-                                    type: Qs.returns.type
-                                  }), Qs.returns.description.length > 0 && (0, Os.jsx)("div", {
+                                  children: [Hx.returns.type && (0, Ix.jsx)(uH, {
+                                    type: Hx.returns.type
+                                  }), Hx.returns.description.length > 0 && (0, Ix.jsx)("div", {
                                     className: "DocsProse",
-                                    children: (0, Os.jsx)(Af, {
-                                      blocks: Qs.returns.description
+                                    children: (0, Ix.jsx)(XO, {
+                                      blocks: Hx.returns.description
                                     })
                                   })]
                                 })]
-                              }), (0, Os.jsx)(nD, {
-                                pageId: fs,
-                                anchor: Ts
+                              }), (0, Ix.jsx)(Ih, {
+                                pageId: Ox,
+                                anchor: rx
                               })]
                             });
-                            var ls
+                            var Jx
                           }
 
-                          function cD(ss) {
-                            var Qs;
-                            return null !== ss.defaultValue && "undefined" !== ss.defaultValue ? ss.defaultValue : null !== (Qs = ss.example) && void 0 !== Qs ? Qs : "value"
+                          function Nh(xx) {
+                            var Hx;
+                            return null !== xx.defaultValue && "undefined" !== xx.defaultValue ? xx.defaultValue : null !== (Hx = xx.example) && void 0 !== Hx ? Hx : "value"
                           }
 
-                          function GD(ss) {
+                          function Ah(xx) {
                             let {
-                              setting: Qs,
-                              pageId: fs,
-                              anchor: Ts,
-                              setterSnippet: ws
-                            } = ss;
-                            const Ds = null === Qs.defaultValue ? null : NQ(Qs.defaultValue);
-                            return (0, Os.jsxs)("article", {
+                              setting: Hx,
+                              pageId: Ox,
+                              anchor: rx,
+                              setterSnippet: Kx
+                            } = xx;
+                            const hx = null === Hx.defaultValue ? null : fH(Hx.defaultValue);
+                            return (0, Ix.jsxs)("article", {
                               className: "DocsCard DocsSettingCard",
-                              children: [(0, Os.jsxs)("header", {
+                              children: [(0, Ix.jsxs)("header", {
                                 className: "DocsCardHeader",
-                                children: [(0, Os.jsx)(Hf, {
+                                children: [(0, Ix.jsx)(SO, {
                                   level: 2,
-                                  text: Qs.name,
-                                  anchor: Ts,
+                                  text: Hx.name,
+                                  anchor: rx,
                                   className: "DocsCardTitle"
-                                }), (0, Os.jsx)(ns, {
-                                  text: ws(Qs.name, cD(Qs)),
+                                }), (0, Ix.jsx)(Tx, {
+                                  text: Kx(Hx.name, Nh(Hx)),
                                   label: "Copy setter",
                                   className: "DocsCardCopy"
                                 })]
-                              }), (0, Os.jsxs)("dl", {
+                              }), (0, Ix.jsxs)("dl", {
                                 className: "DocsSettingFacts",
-                                children: [(0, Os.jsxs)("div", {
-                                  children: [(0, Os.jsx)("dt", {
+                                children: [(0, Ix.jsxs)("div", {
+                                  children: [(0, Ix.jsx)("dt", {
                                     children: "Type"
-                                  }), (0, Os.jsx)("dd", {
-                                    children: (0, Os.jsx)(LQ, {
-                                      type: Qs.type
+                                  }), (0, Ix.jsx)("dd", {
+                                    children: (0, Ix.jsx)(uH, {
+                                      type: Hx.type
                                     })
                                   })]
-                                }), null !== Qs.defaultValue && (0, Os.jsxs)("div", {
-                                  children: [(0, Os.jsx)("dt", {
+                                }), null !== Hx.defaultValue && (0, Ix.jsxs)("div", {
+                                  children: [(0, Ix.jsx)("dt", {
                                     children: "Default"
-                                  }), (0, Os.jsx)("dd", {
-                                    children: (0, Os.jsxs)("code", {
+                                  }), (0, Ix.jsx)("dd", {
+                                    children: (0, Ix.jsxs)("code", {
                                       className: "DocsInlineCode DocsDefaultValue",
-                                      children: [Ds && (0, Os.jsx)(cQ, {
-                                        colour: Ds
-                                      }), Qs.defaultValue]
+                                      children: [hx && (0, Ix.jsx)(TH, {
+                                        colour: hx
+                                      }), Hx.defaultValue]
                                     })
                                   })]
-                                }), null !== Qs.example && (0, Os.jsxs)("div", {
-                                  children: [(0, Os.jsx)("dt", {
+                                }), null !== Hx.example && (0, Ix.jsxs)("div", {
+                                  children: [(0, Ix.jsx)("dt", {
                                     children: "Example"
-                                  }), (0, Os.jsx)("dd", {
-                                    children: (0, Os.jsx)("code", {
+                                  }), (0, Ix.jsx)("dd", {
+                                    children: (0, Ix.jsx)("code", {
                                       className: "DocsInlineCode",
-                                      children: Qs.example
+                                      children: Hx.example
                                     })
                                   })]
                                 })]
-                              }), Qs.description.length > 0 && (0, Os.jsx)("div", {
+                              }), Hx.description.length > 0 && (0, Ix.jsx)("div", {
                                 className: "DocsProse DocsCardBody",
-                                children: (0, Os.jsx)(Af, {
-                                  blocks: Qs.description
+                                children: (0, Ix.jsx)(XO, {
+                                  blocks: Hx.description
                                 })
-                              }), (0, Os.jsx)(nD, {
-                                pageId: fs,
-                                anchor: Ts
+                              }), (0, Ix.jsx)(Ih, {
+                                pageId: Ox,
+                                anchor: rx
                               })]
                             })
                           }
 
-                          function jD(ss) {
+                          function fh(xx) {
                             let {
-                              section: Qs
-                            } = ss;
-                            return (0, Os.jsxs)("article", {
+                              section: Hx
+                            } = xx;
+                            return (0, Ix.jsxs)("article", {
                               className: "DocsCard DocsSnippetCard",
-                              children: [(0, Os.jsx)(Hf, {
+                              children: [(0, Ix.jsx)(SO, {
                                 level: 2,
-                                text: Qs.heading.text,
-                                anchor: Qs.heading.anchor,
+                                text: Hx.heading.text,
+                                anchor: Hx.heading.anchor,
                                 className: "DocsCardTitle"
-                              }), (0, Os.jsx)("div", {
+                              }), (0, Ix.jsx)("div", {
                                 className: "DocsProse",
-                                children: (0, Os.jsx)(Af, {
-                                  blocks: Qs.blocks
+                                children: (0, Ix.jsx)(XO, {
+                                  blocks: Hx.blocks
                                 })
                               })]
                             })
                           }
 
-                          function CD(ss) {
+                          function Th(xx) {
                             let {
-                              section: Qs
-                            } = ss;
-                            return (0, Os.jsxs)("section", {
+                              section: Hx
+                            } = xx;
+                            return (0, Ix.jsxs)("section", {
                               className: "DocsProse DocsArticleSection",
-                              children: [(0, Os.jsx)(Hf, {
-                                level: Qs.heading.level,
-                                text: Qs.heading.text,
-                                anchor: Qs.heading.anchor
-                              }), (0, Os.jsx)(Af, {
-                                blocks: Qs.blocks
+                              children: [(0, Ix.jsx)(SO, {
+                                level: Hx.heading.level,
+                                text: Hx.heading.text,
+                                anchor: Hx.heading.anchor
+                              }), (0, Ix.jsx)(XO, {
+                                blocks: Hx.blocks
                               })]
                             })
                           }
-                          const kD = {
+                          const ah = {
                             methods: "methods",
                             callbacks: "callbacks",
                             settings: "settings",
@@ -4857,337 +4857,337 @@ export const modules = {
                             article: "sections"
                           };
 
-                          function hD(ss) {
+                          function Ph(xx) {
                             let {
-                              page: Qs,
-                              section: fs
-                            } = ss;
-                            if ("methods" === Qs.layout || "callbacks" === Qs.layout) return (0, Os.jsx)(ND, {
-                              method: hf(fs),
-                              pageId: Qs.id,
-                              anchor: fs.heading.anchor,
-                              isCallback: "callbacks" === Qs.layout
+                              page: Hx,
+                              section: Ox
+                            } = xx;
+                            if ("methods" === Hx.layout || "callbacks" === Hx.layout) return (0, Ix.jsx)(jh, {
+                              method: WO(Ox),
+                              pageId: Hx.id,
+                              anchor: Ox.heading.anchor,
+                              isCallback: "callbacks" === Hx.layout
                             });
-                            if ("settings" === Qs.layout) {
-                              const ss = function(ss) {
-                                const Qs = {
-                                  name: ss.heading.text,
+                            if ("settings" === Hx.layout) {
+                              const xx = function(xx) {
+                                const Hx = {
+                                  name: xx.heading.text,
                                   type: "",
                                   defaultValue: null,
                                   example: null,
                                   description: []
                                 };
-                                for (const Ts of ss.blocks) {
-                                  var fs;
-                                  if (kf(Ts)) continue;
-                                  const ss = "paragraph" === Ts.kind ? Ts.text.match(Zf) : null;
-                                  if (!ss) {
-                                    Qs.description.push(Ts);
+                                for (const rx of xx.blocks) {
+                                  var Ox;
+                                  if (zO(rx)) continue;
+                                  const xx = "paragraph" === rx.kind ? rx.text.match(YO) : null;
+                                  if (!xx) {
+                                    Hx.description.push(rx);
                                     continue
                                   }
-                                  const ws = null !== (fs = Cf(ss[2])) && void 0 !== fs ? fs : ss[2];
-                                  "Type" === ss[1] ? Qs.type = ws : "Default" === ss[1] ? Qs.defaultValue = ws : "" !== ws && (Qs.example = ws)
+                                  const Kx = null !== (Ox = PO(xx[2])) && void 0 !== Ox ? Ox : xx[2];
+                                  "Type" === xx[1] ? Hx.type = Kx : "Default" === xx[1] ? Hx.defaultValue = Kx : "" !== Kx && (Hx.example = Kx)
                                 }
-                                return Qs.type ? Qs : null
-                              }(fs);
-                              if (ss) return (0, Os.jsx)(GD, {
-                                setting: ss,
-                                pageId: Qs.id,
-                                anchor: fs.heading.anchor,
-                                setterSnippet: Qs.setterSnippet
+                                return Hx.type ? Hx : null
+                              }(Ox);
+                              if (xx) return (0, Ix.jsx)(Ah, {
+                                setting: xx,
+                                pageId: Hx.id,
+                                anchor: Ox.heading.anchor,
+                                setterSnippet: Hx.setterSnippet
                               })
                             }
-                            return "snippets" === Qs.layout ? (0, Os.jsx)(jD, {
-                              section: fs
-                            }) : "changelog" === Qs.layout ? (0, Os.jsxs)("section", {
+                            return "snippets" === Hx.layout ? (0, Ix.jsx)(fh, {
+                              section: Ox
+                            }) : "changelog" === Hx.layout ? (0, Ix.jsxs)("section", {
                               className: "DocsChangelogEntry",
-                              children: [(0, Os.jsx)("div", {
+                              children: [(0, Ix.jsx)("div", {
                                 className: "DocsChangelogDate",
-                                children: (0, Os.jsx)(Hf, {
+                                children: (0, Ix.jsx)(SO, {
                                   level: 2,
-                                  text: fs.heading.text,
-                                  anchor: fs.heading.anchor
+                                  text: Ox.heading.text,
+                                  anchor: Ox.heading.anchor
                                 })
-                              }), (0, Os.jsx)("div", {
+                              }), (0, Ix.jsx)("div", {
                                 className: "DocsProse DocsChangelogBody",
-                                children: (0, Os.jsx)(Af, {
-                                  blocks: Lf(fs.blocks)
+                                children: (0, Ix.jsx)(XO, {
+                                  blocks: FO(Ox.blocks)
                                 })
                               })]
-                            }) : Qs.gallery ? (0, Os.jsxs)("section", {
+                            }) : Hx.gallery ? (0, Ix.jsxs)("section", {
                               className: "DocsProse DocsArticleSection",
-                              children: [(0, Os.jsx)(Hf, {
-                                level: fs.heading.level,
-                                text: fs.heading.text,
-                                anchor: fs.heading.anchor
-                              }), (0, Os.jsx)(tT, {
-                                kind: Qs.gallery,
-                                content: Es(Qs),
-                                blocks: fs.blocks
+                              children: [(0, Ix.jsx)(SO, {
+                                level: Ox.heading.level,
+                                text: Ox.heading.text,
+                                anchor: Ox.heading.anchor
+                              }), (0, Ix.jsx)(ur, {
+                                kind: Hx.gallery,
+                                content: Rx(Hx),
+                                blocks: Ox.blocks
                               })]
-                            }) : (0, Os.jsx)(CD, {
-                              section: fs
+                            }) : (0, Ix.jsx)(Th, {
+                              section: Ox
                             })
                           }
 
-                          function ZD(ss) {
+                          function zh(xx) {
                             let {
-                              page: Qs,
-                              onTocChange: fs
-                            } = ss;
-                            const ws = Es(Qs),
-                              [Ds, Ks] = (0, Ts.useState)(""),
-                              ls = "article" !== Qs.layout,
-                              Fs = ef(Qs.gallery) ? Qs.gallery : null,
-                              vs = null !== Fs,
-                              Us = Ds.trim().toLowerCase(),
-                              Hs = (0, Ts.useRef)(null),
-                              as = (0, Ts.useCallback)((ss => {
-                                var Qs;
-                                null === (Qs = Hs.current) || void 0 === Qs || Qs.preview(ss)
+                              page: Hx,
+                              onTocChange: Ox
+                            } = xx;
+                            const Kx = Rx(Hx),
+                              [hx, cx] = (0, rx.useState)(""),
+                              Jx = "article" !== Hx.layout,
+                              tx = NO(Hx.gallery) ? Hx.gallery : null,
+                              Sx = null !== tx,
+                              Dx = hx.trim().toLowerCase(),
+                              ox = (0, rx.useRef)(null),
+                              ix = (0, rx.useCallback)((xx => {
+                                var Hx;
+                                null === (Hx = ox.current) || void 0 === Hx || Hx.preview(xx)
                               }), []),
-                              Bs = (0, Ts.useMemo)((() => {
-                                if (!Qs.hasParticlePlayground) return [];
-                                const ss = rf(ws.intro).find((ss => "names" === ss.kind && !ss.names.some((ss => null !== zf(ss.name)))));
-                                return "names" === (null === ss || void 0 === ss ? void 0 : ss.kind) ? ss.names.map((ss => ss.name)) : []
-                              }), [Qs, ws]),
-                              As = (0, Ts.useMemo)((() => {
-                                if (!Qs.hasTextPlayground) return [];
-                                const ss = ws.sections.flatMap((ss => ss.blocks.flatMap((ss => {
-                                  var Qs;
-                                  return (null !== (Qs = Jf(ss)) && void 0 !== Qs ? Qs : []).flatMap((ss => VQ(ss.name) ? [ss.name] : []))
+                              Xx = (0, rx.useMemo)((() => {
+                                if (!Hx.hasParticlePlayground) return [];
+                                const xx = bO(Kx.intro).find((xx => "names" === xx.kind && !xx.names.some((xx => null !== EO(xx.name)))));
+                                return "names" === (null === xx || void 0 === xx ? void 0 : xx.kind) ? xx.names.map((xx => xx.name)) : []
+                              }), [Hx, Kx]),
+                              jx = (0, rx.useMemo)((() => {
+                                if (!Hx.hasTextPlayground) return [];
+                                const xx = Kx.sections.flatMap((xx => xx.blocks.flatMap((xx => {
+                                  var Hx;
+                                  return (null !== (Hx = GO(xx)) && void 0 !== Hx ? Hx : []).flatMap((xx => EH(xx.name) ? [xx.name] : []))
                                 }))));
-                                return [...new Set(ss)]
-                              }), [Qs, ws]),
-                              Ms = (0, Ts.useMemo)((() => Us ? ws.sections.filter((ss => function(ss, Qs) {
-                                return !!ss.heading.text.toLowerCase().includes(Qs) || ss.blocks.some((ss => (0, ks.m)(ss).toLowerCase().includes(Qs)))
-                              }(ss, Us))) : ws.sections), [ws, Us]),
-                              ys = (0, Ts.useMemo)((() => function(ss, Qs) {
-                                return "article" !== ss.layout ? Qs.map((ss => ({
-                                  anchor: ss.heading.anchor,
-                                  text: ss.heading.text,
+                                return [...new Set(xx)]
+                              }), [Hx, Kx]),
+                              Nx = (0, rx.useMemo)((() => Dx ? Kx.sections.filter((xx => function(xx, Hx) {
+                                return !!xx.heading.text.toLowerCase().includes(Hx) || xx.blocks.some((xx => (0, Yx.h)(xx).toLowerCase().includes(Hx)))
+                              }(xx, Dx))) : Kx.sections), [Kx, Dx]),
+                              Ax = (0, rx.useMemo)((() => function(xx, Hx) {
+                                return "article" !== xx.layout ? Hx.map((xx => ({
+                                  anchor: xx.heading.anchor,
+                                  text: xx.heading.text,
                                   level: 2
-                                }))) : Qs.flatMap((ss => {
-                                  const Qs = ss.blocks.flatMap((ss => "heading" === ss.kind && 3 === ss.level ? [{
-                                    anchor: ss.anchor,
-                                    text: ss.text,
+                                }))) : Hx.flatMap((xx => {
+                                  const Hx = xx.blocks.flatMap((xx => "heading" === xx.kind && 3 === xx.level ? [{
+                                    anchor: xx.anchor,
+                                    text: xx.text,
                                     level: 3
                                   }] : []));
                                   return [{
-                                    anchor: ss.heading.anchor,
-                                    text: ss.heading.text,
+                                    anchor: xx.heading.anchor,
+                                    text: xx.heading.text,
                                     level: 2
-                                  }, ...Qs]
+                                  }, ...Hx]
                                 }))
-                              }(Qs, Ms)), [Qs, Ms]);
-                            return (0, Ts.useEffect)((() => {
-                              fs(ys)
-                            }), [ys, fs]), (0, Os.jsxs)("article", {
+                              }(Hx, Nx)), [Hx, Nx]);
+                            return (0, rx.useEffect)((() => {
+                              Ox(Ax)
+                            }), [Ax, Ox]), (0, Ix.jsxs)("article", {
                               className: "DocsPage",
-                              children: [(0, Os.jsxs)("header", {
+                              children: [(0, Ix.jsxs)("header", {
                                 className: "DocsPageHeader",
-                                children: [(0, Os.jsx)("h1", {
+                                children: [(0, Ix.jsx)("h1", {
                                   className: "DocsPageTitle",
-                                  children: ws.title || Qs.title
-                                }), (0, Os.jsx)("p", {
+                                  children: Kx.title || Hx.title
+                                }), (0, Ix.jsx)("p", {
                                   className: "DocsPageSummary",
-                                  children: Qs.summary
-                                }), (0, Os.jsx)(ST, {
-                                  page: Qs
-                                }), ls && (0, Os.jsx)("div", {
+                                  children: Hx.summary
+                                }), (0, Ix.jsx)(gr, {
+                                  page: Hx
+                                }), Jx && (0, Ix.jsx)("div", {
                                   className: "DocsPageStats",
-                                  children: (0, Os.jsxs)("span", {
-                                    children: [(0, Os.jsx)("strong", {
-                                      children: ws.sections.length
-                                    }), " ", kD[Qs.layout]]
+                                  children: (0, Ix.jsxs)("span", {
+                                    children: [(0, Ix.jsx)("strong", {
+                                      children: Kx.sections.length
+                                    }), " ", ah[Hx.layout]]
                                   })
                                 })]
-                              }), "" === Qs.slug && (0, Os.jsx)(rT, {}), Fs && (0, Os.jsx)(xT, {
-                                kind: Fs
-                              }, Fs), Qs.hasParticlePlayground && (0, Os.jsx)(aw, {
-                                ref: Hs,
-                                textures: Bs
-                              }), !vs && ws.intro.length > 0 && (0, Os.jsx)("div", {
+                              }), "" === Hx.slug && (0, Ix.jsx)(Gr, {}), tx && (0, Ix.jsx)(mr, {
+                                kind: tx
+                              }, tx), Hx.hasParticlePlayground && (0, Ix.jsx)(tK, {
+                                ref: ox,
+                                textures: Xx
+                              }), !Sx && Kx.intro.length > 0 && (0, Ix.jsx)("div", {
                                 className: "DocsProse DocsPageIntro",
-                                children: Qs.gallery ? (0, Os.jsx)(cT.Provider, {
-                                  value: Qs.hasParticlePlayground ? as : null,
-                                  children: (0, Os.jsx)(tT, {
-                                    kind: Qs.gallery,
-                                    content: ws,
-                                    blocks: ws.intro
+                                children: Hx.gallery ? (0, Ix.jsx)(Ar.Provider, {
+                                  value: Hx.hasParticlePlayground ? ix : null,
+                                  children: (0, Ix.jsx)(ur, {
+                                    kind: Hx.gallery,
+                                    content: Kx,
+                                    blocks: Kx.intro
                                   })
-                                }) : (0, Os.jsx)(Af, {
-                                  blocks: Lf(ws.intro)
+                                }) : (0, Ix.jsx)(XO, {
+                                  blocks: FO(Kx.intro)
                                 })
-                              }), Qs.hasTextPlayground && (0, Os.jsx)(dw, {
-                                fontAwesomeIcons: As
-                              }), Qs.hasVoicePlayground && (0, Os.jsx)(fD, {}), Qs.childPageIds && (0, Os.jsx)(rT, {
-                                cards: Qs.childPageIds.map((ss => ({
-                                  pageId: ss
+                              }), Hx.hasTextPlayground && (0, Ix.jsx)(YK, {
+                                fontAwesomeIcons: jx
+                              }), Hx.hasVoicePlayground && (0, Ix.jsx)(kK, {}), Hx.childPageIds && (0, Ix.jsx)(Gr, {
+                                cards: Hx.childPageIds.map((xx => ({
+                                  pageId: xx
                                 }))),
-                                label: Qs.title
-                              }), ls && (0, Os.jsx)(Gf, {
+                                label: Hx.title
+                              }), Jx && (0, Ix.jsx)(TO, {
                                 className: "DocsFilterBar",
-                                value: Ds,
-                                placeholder: `Filter ${ws.sections.length} ${kD[Qs.layout]}\u2026`,
-                                label: `Filter ${kD[Qs.layout]}`,
-                                onChange: Ks,
-                                count: Us ? {
-                                  visible: Ms.length,
-                                  total: ws.sections.length
+                                value: hx,
+                                placeholder: `Filter ${Kx.sections.length} ${ah[Hx.layout]}\u2026`,
+                                label: `Filter ${ah[Hx.layout]}`,
+                                onChange: cx,
+                                count: Dx ? {
+                                  visible: Nx.length,
+                                  total: Kx.sections.length
                                 } : null
-                              }), !vs && (0, Os.jsxs)("div", {
-                                className: `DocsSections Layout-${Qs.layout}`,
-                                children: [Ms.map((ss => (0, Os.jsx)(hD, {
-                                  page: Qs,
-                                  section: ss
-                                }, ss.heading.anchor))), 0 === Ms.length && (0, Os.jsxs)("p", {
+                              }), !Sx && (0, Ix.jsxs)("div", {
+                                className: `DocsSections Layout-${Hx.layout}`,
+                                children: [Nx.map((xx => (0, Ix.jsx)(Ph, {
+                                  page: Hx,
+                                  section: xx
+                                }, xx.heading.anchor))), 0 === Nx.length && (0, Ix.jsxs)("p", {
                                   className: "DocsEmpty",
-                                  children: ["No ", kD[Qs.layout], " match \u201c", Ds, "\u201d."]
+                                  children: ["No ", ah[Hx.layout], " match \u201c", hx, "\u201d."]
                                 })]
                               })]
                             })
                           }
-                          const LD = /^(\d+)(?:st|nd|rd|th)?\s+([A-Za-z]+)\s+(\d{4})$/;
+                          const Wh = /^(\d+)(?:st|nd|rd|th)?\s+([A-Za-z]+)\s+(\d{4})$/;
 
-                          function dD(ss) {
+                          function Yh(xx) {
                             let {
-                              entry: Qs,
-                              isActive: fs,
-                              onNavigate: Ts,
-                              label: ws,
-                              children: Ks
-                            } = ss;
-                            return (0, Os.jsx)("a", {
-                              href: `#${Qs.anchor}`,
-                              "aria-label": ws,
-                              className: Ds()(`Level${Qs.level}`, {
-                                Active: fs
+                              entry: Hx,
+                              isActive: Ox,
+                              onNavigate: rx,
+                              label: Kx,
+                              children: cx
+                            } = xx;
+                            return (0, Ix.jsx)("a", {
+                              href: `#${Hx.anchor}`,
+                              "aria-label": Kx,
+                              className: hx()(`Level${Hx.level}`, {
+                                Active: Ox
                               }),
-                              "aria-current": fs ? "location" : void 0,
-                              onClick: ss => {
-                                ss.preventDefault(), Ts(Qs.anchor)
+                              "aria-current": Ox ? "location" : void 0,
+                              onClick: xx => {
+                                xx.preventDefault(), rx(Hx.anchor)
                               },
-                              children: Ks
+                              children: cx
                             })
                           }
 
-                          function tD(ss) {
+                          function Fh(xx) {
                             let {
-                              toc: Qs,
-                              activeAnchor: fs,
-                              onNavigate: ws
-                            } = ss;
-                            const Ks = Math.max(0, Qs.findIndex((ss => ss.anchor === fs))),
-                              ls = (0, Ts.useRef)(null),
-                              Fs = (0, Ts.useRef)(!1);
-                            (0, Ts.useEffect)((() => {
-                              var ss, fs;
-                              const Ts = null === (ss = ls.current) || void 0 === ss ? void 0 : ss.closest(".DocsToc"),
-                                ws = null === (fs = ls.current) || void 0 === fs ? void 0 : fs.querySelector(".DocsTimelineNotch.Active");
-                              if (!Ts || !ws) return;
-                              let Ds = 0;
-                              if (Ks === Qs.length - 1) Ds = Ts.scrollHeight;
-                              else if (Ks > 0) {
-                                const ss = Ts.getBoundingClientRect(),
-                                  Qs = ws.getBoundingClientRect();
-                                Ds = Ts.scrollTop + Qs.top + Qs.height / 2 - (ss.top + Ts.clientHeight / 2)
+                              toc: Hx,
+                              activeAnchor: Ox,
+                              onNavigate: Kx
+                            } = xx;
+                            const cx = Math.max(0, Hx.findIndex((xx => xx.anchor === Ox))),
+                              Jx = (0, rx.useRef)(null),
+                              tx = (0, rx.useRef)(!1);
+                            (0, rx.useEffect)((() => {
+                              var xx, Ox;
+                              const rx = null === (xx = Jx.current) || void 0 === xx ? void 0 : xx.closest(".DocsToc"),
+                                Kx = null === (Ox = Jx.current) || void 0 === Ox ? void 0 : Ox.querySelector(".DocsTimelineNotch.Active");
+                              if (!rx || !Kx) return;
+                              let hx = 0;
+                              if (cx === Hx.length - 1) hx = rx.scrollHeight;
+                              else if (cx > 0) {
+                                const xx = rx.getBoundingClientRect(),
+                                  Hx = Kx.getBoundingClientRect();
+                                hx = rx.scrollTop + Hx.top + Hx.height / 2 - (xx.top + rx.clientHeight / 2)
                               }
-                              Ts.scrollTo({
-                                top: Ds,
-                                behavior: Fs.current ? "smooth" : "auto"
-                              }), Fs.current = !0
-                            }), [Ks, Qs.length]);
-                            const vs = [];
-                            return Qs.forEach(((ss, Qs) => {
-                              var fs, Ts, ws;
-                              const Ds = function(ss) {
-                                  const Qs = ss.trim().match(LD);
-                                  return Qs ? {
-                                    day: Qs[1],
-                                    month: `${Qs[2]} ${Qs[3]}`
+                              rx.scrollTo({
+                                top: hx,
+                                behavior: tx.current ? "smooth" : "auto"
+                              }), tx.current = !0
+                            }), [cx, Hx.length]);
+                            const Sx = [];
+                            return Hx.forEach(((xx, Hx) => {
+                              var Ox, rx, Kx;
+                              const hx = function(xx) {
+                                  const Hx = xx.trim().match(Wh);
+                                  return Hx ? {
+                                    day: Hx[1],
+                                    month: `${Hx[2]} ${Hx[3]}`
                                   } : null
-                                }(ss.text),
-                                Ks = null !== (fs = null === Ds || void 0 === Ds ? void 0 : Ds.month) && void 0 !== fs ? fs : null;
-                              null !== Ks && (null === (Ts = vs.at(-1)) || void 0 === Ts ? void 0 : Ts.month) === Ks || vs.push({
-                                month: Ks,
+                                }(xx.text),
+                                cx = null !== (Ox = null === hx || void 0 === hx ? void 0 : hx.month) && void 0 !== Ox ? Ox : null;
+                              null !== cx && (null === (rx = Sx.at(-1)) || void 0 === rx ? void 0 : rx.month) === cx || Sx.push({
+                                month: cx,
                                 entries: []
-                              }), vs.at(-1).entries.push({
-                                entry: ss,
-                                day: null !== (ws = null === Ds || void 0 === Ds ? void 0 : Ds.day) && void 0 !== ws ? ws : null,
-                                index: Qs
+                              }), Sx.at(-1).entries.push({
+                                entry: xx,
+                                day: null !== (Kx = null === hx || void 0 === hx ? void 0 : hx.day) && void 0 !== Kx ? Kx : null,
+                                index: Hx
                               })
-                            })), (0, Os.jsx)("ol", {
-                              ref: ls,
+                            })), (0, Ix.jsx)("ol", {
+                              ref: Jx,
                               className: "DocsTimeline",
-                              children: vs.map((ss => {
+                              children: Sx.map((xx => {
                                 let {
-                                  month: Qs,
-                                  entries: fs
-                                } = ss;
-                                return (0, Os.jsxs)("li", {
+                                  month: Hx,
+                                  entries: Ox
+                                } = xx;
+                                return (0, Ix.jsxs)("li", {
                                   className: "DocsTimelineMonth",
-                                  children: [Qs && (0, Os.jsx)("span", {
+                                  children: [Hx && (0, Ix.jsx)("span", {
                                     className: "DocsTimelineMonthName",
-                                    children: Qs
-                                  }), (0, Os.jsx)("ol", {
-                                    children: fs.map((ss => {
+                                    children: Hx
+                                  }), (0, Ix.jsx)("ol", {
+                                    children: Ox.map((xx => {
                                       let {
-                                        entry: Qs,
-                                        day: fs,
-                                        index: Ts
-                                      } = ss;
-                                      return (0, Os.jsx)("li", {
-                                        className: Ds()("DocsTimelineNotch", {
-                                          Passed: Ts < Ks,
-                                          Active: Ts === Ks
+                                        entry: Hx,
+                                        day: Ox,
+                                        index: rx
+                                      } = xx;
+                                      return (0, Ix.jsx)("li", {
+                                        className: hx()("DocsTimelineNotch", {
+                                          Passed: rx < cx,
+                                          Active: rx === cx
                                         }),
-                                        children: (0, Os.jsx)(dD, {
-                                          entry: Qs,
-                                          isActive: Ts === Ks,
-                                          onNavigate: ws,
-                                          label: Qs.text,
-                                          children: (0, Os.jsx)("span", {
+                                        children: (0, Ix.jsx)(Yh, {
+                                          entry: Hx,
+                                          isActive: rx === cx,
+                                          onNavigate: Kx,
+                                          label: Hx.text,
+                                          children: (0, Ix.jsx)("span", {
                                             className: "DocsTimelineDay",
-                                            children: null !== fs && void 0 !== fs ? fs : Qs.text
+                                            children: null !== Ox && void 0 !== Ox ? Ox : Hx.text
                                           })
                                         })
-                                      }, Qs.anchor)
+                                      }, Hx.anchor)
                                     }))
                                   })]
-                                }, fs[0].entry.anchor)
+                                }, Ox[0].entry.anchor)
                               }))
                             })
                           }
 
-                          function JD(ss) {
+                          function uh(xx) {
                             let {
-                              isChangelog: Qs,
-                              toc: fs,
-                              activeAnchor: Ts,
-                              onNavigate: ws
-                            } = ss;
-                            return 0 === fs.length ? null : (0, Os.jsxs)(Os.Fragment, {
-                              children: [(0, Os.jsx)("div", {
+                              isChangelog: Hx,
+                              toc: Ox,
+                              activeAnchor: rx,
+                              onNavigate: Kx
+                            } = xx;
+                            return 0 === Ox.length ? null : (0, Ix.jsxs)(Ix.Fragment, {
+                              children: [(0, Ix.jsx)("div", {
                                 className: "DocsTocTitle",
-                                children: Qs ? "Updates" : "On this page"
-                              }), Qs ? (0, Os.jsx)(tD, {
-                                toc: fs,
-                                activeAnchor: Ts,
-                                onNavigate: ws
-                              }) : (0, Os.jsx)("ul", {
-                                children: fs.map((ss => (0, Os.jsx)("li", {
-                                  children: (0, Os.jsx)(dD, {
-                                    entry: ss,
-                                    isActive: ss.anchor === Ts,
-                                    onNavigate: ws,
-                                    children: ss.text.replace(/`/g, "")
+                                children: Hx ? "Updates" : "On this page"
+                              }), Hx ? (0, Ix.jsx)(Fh, {
+                                toc: Ox,
+                                activeAnchor: rx,
+                                onNavigate: Kx
+                              }) : (0, Ix.jsx)("ul", {
+                                children: Ox.map((xx => (0, Ix.jsx)("li", {
+                                  children: (0, Ix.jsx)(Yh, {
+                                    entry: xx,
+                                    isActive: xx.anchor === rx,
+                                    onNavigate: Kx,
+                                    children: xx.text.replace(/`/g, "")
                                   })
-                                }, ss.anchor)))
+                                }, xx.anchor)))
                               })]
                             })
                           }
-                          const rD = {
+                          const dh = {
                               methods: "Method",
                               callbacks: "Callback",
                               settings: "Setting",
@@ -5195,7 +5195,7 @@ export const modules = {
                               snippets: "Snippet",
                               article: "Section"
                             },
-                            uD = {
+                            Gh = {
                               icons: "Icon",
                               particles: "Particle",
                               sounds: "Sound",
@@ -5203,1086 +5203,1086 @@ export const modules = {
                               blocks: "Block",
                               items: "Item"
                             },
-                            ID = 20,
-                            pD = 10,
-                            xD = 40,
-                            qD = 120;
-                          let mD;
+                            bh = 20,
+                            Mh = 10,
+                            Qh = 40,
+                            mh = 120;
+                          let sh;
 
-                          function iD(ss) {
-                            const Qs = ss.gallery;
-                            if (!Qs) return [];
-                            if (ef(Qs)) return function(ss) {
-                              return Nf(ss).entries.map((ss => ss.name))
-                            }(Qs).map((fs => ({
-                              page: ss,
-                              anchor: If(Qs, fs),
-                              title: fs,
-                              kind: uD[Qs],
+                          function nh(xx) {
+                            const Hx = xx.gallery;
+                            if (!Hx) return [];
+                            if (NO(Hx)) return function(xx) {
+                              return fO(xx).entries.map((xx => xx.name))
+                            }(Hx).map((Ox => ({
+                              page: xx,
+                              anchor: QO(Hx, Ox),
+                              title: Ox,
+                              kind: Gh[Hx],
                               text: "",
-                              listedUnder: ss.title
+                              listedUnder: xx.title
                             })));
-                            const fs = Es(ss);
-                            return (0, ks.x)(fs).flatMap((Ts => {
-                              const ws = Ts.heading ? `${ss.title} \u203a ${Ts.heading.text.replace(/\s*\(\d+[^)]*\)$/,"")}` : ss.title;
-                              return xf(Qs, fs, Ts.blocks).flatMap((fs => "names" !== fs.kind ? [] : fs.names.map((Ts => {
-                                const Ds = fs.isSongs ? "Song" : uD[Qs];
+                            const Ox = Rx(xx);
+                            return (0, Yx.t)(Ox).flatMap((rx => {
+                              const Kx = rx.heading ? `${xx.title} \u203a ${rx.heading.text.replace(/\s*\(\d+[^)]*\)$/,"")}` : xx.title;
+                              return sO(Hx, Ox, rx.blocks).flatMap((Ox => "names" !== Ox.kind ? [] : Ox.names.map((rx => {
+                                const hx = Ox.isSongs ? "Song" : Gh[Hx];
                                 return {
-                                  page: ss,
-                                  anchor: Ts.anchor,
-                                  title: Ts.name,
-                                  kind: Ds,
+                                  page: xx,
+                                  anchor: rx.anchor,
+                                  title: rx.name,
+                                  kind: hx,
                                   text: "",
-                                  listedUnder: ws
+                                  listedUnder: Kx
                                 }
                               }))))
                             }))
                           }
 
-                          function VD(ss, Qs, fs) {
-                            const Ts = ss.title.toLowerCase();
-                            let ws = 0;
-                            if (Ts === Qs) ws = 100;
-                            else if (Ts.startsWith(Qs)) ws = 80;
-                            else if (Ts.includes(Qs)) ws = 60;
-                            else if (fs.every((ss => Ts.includes(ss)))) ws = 45;
+                          function lh(xx, Hx, Ox) {
+                            const rx = xx.title.toLowerCase();
+                            let Kx = 0;
+                            if (rx === Hx) Kx = 100;
+                            else if (rx.startsWith(Hx)) Kx = 80;
+                            else if (rx.includes(Hx)) Kx = 60;
+                            else if (Ox.every((xx => rx.includes(xx)))) Kx = 45;
                             else {
-                              if (!ss.text.toLowerCase().includes(Qs)) return 0;
-                              ws = 20
+                              if (!xx.text.toLowerCase().includes(Hx)) return 0;
+                              Kx = 20
                             }
-                            return ws - Math.min(Ts.length / 10, 9) + ("Page" === ss.kind ? 8 : "Method" === ss.kind ? 3 : 0) - (ss.listedUnder ? ID : 0)
+                            return Kx - Math.min(rx.length / 10, 9) + ("Page" === xx.kind ? 8 : "Method" === xx.kind ? 3 : 0) - (xx.listedUnder ? bh : 0)
                           }
 
-                          function ED(ss, Qs) {
-                            const fs = ss.toLowerCase().indexOf(Qs),
-                              Ts = Math.max(0, fs - qD / 3);
-                            return `${Ts>0?"\u2026":""}${ss.slice(Ts,Ts+qD)}${Ts+qD<ss.length?"\u2026":""}`
+                          function eh(xx, Hx) {
+                            const Ox = xx.toLowerCase().indexOf(Hx),
+                              rx = Math.max(0, Ox - mh / 3);
+                            return `${rx>0?"\u2026":""}${xx.slice(rx,rx+mh)}${rx+mh<xx.length?"\u2026":""}`
                           }
 
-                          function zD(ss) {
+                          function ph(xx) {
                             let {
-                              text: Qs,
-                              query: fs
-                            } = ss;
-                            const Ts = fs ? Qs.toLowerCase().indexOf(fs) : -1;
-                            return -1 === Ts ? (0, Os.jsx)(Os.Fragment, {
-                              children: Qs
-                            }) : (0, Os.jsxs)(Os.Fragment, {
-                              children: [Qs.slice(0, Ts), (0, Os.jsx)("mark", {
-                                children: Qs.slice(Ts, Ts + fs.length)
-                              }), Qs.slice(Ts + fs.length)]
+                              text: Hx,
+                              query: Ox
+                            } = xx;
+                            const rx = Ox ? Hx.toLowerCase().indexOf(Ox) : -1;
+                            return -1 === rx ? (0, Ix.jsx)(Ix.Fragment, {
+                              children: Hx
+                            }) : (0, Ix.jsxs)(Ix.Fragment, {
+                              children: [Hx.slice(0, rx), (0, Ix.jsx)("mark", {
+                                children: Hx.slice(rx, rx + Ox.length)
+                              }), Hx.slice(rx + Ox.length)]
                             })
                           }
 
-                          function YD(ss) {
+                          function Eh(xx) {
                             let {
-                              basePath: Qs,
-                              onClose: fs
-                            } = ss;
-                            const ws = (0, ls.v)(),
-                              [Ks, Fs] = (0, Ts.useState)(""),
-                              [vs, Us] = (0, Ts.useState)(0),
-                              Hs = (0, Ts.useRef)(null),
-                              as = (0, Ts.useRef)(null),
-                              Bs = Ks.trim().toLowerCase(),
-                              As = (0, Ts.useMemo)((() => {
-                                const ss = (mD || (mD = qs.flatMap((ss => {
-                                  const Qs = Es(ss);
+                              basePath: Hx,
+                              onClose: Ox
+                            } = xx;
+                            const Kx = (0, Jx.y)(),
+                              [cx, tx] = (0, rx.useState)(""),
+                              [Sx, Dx] = (0, rx.useState)(0),
+                              ox = (0, rx.useRef)(null),
+                              ix = (0, rx.useRef)(null),
+                              Xx = cx.trim().toLowerCase(),
+                              jx = (0, rx.useMemo)((() => {
+                                const xx = (sh || (sh = lx.flatMap((xx => {
+                                  const Hx = Rx(xx);
                                   return [{
-                                    page: ss,
+                                    page: xx,
                                     anchor: "",
-                                    title: ss.title,
+                                    title: xx.title,
                                     kind: "Page",
-                                    text: ss.summary
-                                  }, ...Qs.sections.flatMap((Qs => {
-                                    const fs = Qs.blocks.filter((ss => "paragraph" === ss.kind)).map(ks.m).join(" ").replace(/[`*]/g, ""),
-                                      Ts = {
-                                        page: ss,
-                                        anchor: Qs.heading.anchor,
-                                        title: Qs.heading.text.replace(/`/g, ""),
-                                        kind: rD[ss.layout],
-                                        text: fs
+                                    text: xx.summary
+                                  }, ...Hx.sections.flatMap((Hx => {
+                                    const Ox = Hx.blocks.filter((xx => "paragraph" === xx.kind)).map(Yx.h).join(" ").replace(/[`*]/g, ""),
+                                      rx = {
+                                        page: xx,
+                                        anchor: Hx.heading.anchor,
+                                        title: Hx.heading.text.replace(/`/g, ""),
+                                        kind: dh[xx.layout],
+                                        text: Ox
                                       },
-                                      ws = Qs.blocks.flatMap((Qs => "article" === ss.layout && "heading" === Qs.kind && 3 === Qs.level ? [{
-                                        page: ss,
-                                        anchor: Qs.anchor,
-                                        title: Qs.text.replace(/`/g, ""),
+                                      Kx = Hx.blocks.flatMap((Hx => "article" === xx.layout && "heading" === Hx.kind && 3 === Hx.level ? [{
+                                        page: xx,
+                                        anchor: Hx.anchor,
+                                        title: Hx.text.replace(/`/g, ""),
                                         kind: "Section",
-                                        text: Ts.title
+                                        text: rx.title
                                       }] : []));
-                                    return [Ts, ...ws]
-                                  })), ...iD(ss)]
-                                }))), mD);
-                                if (!Bs) return ss.filter((ss => "Page" === ss.kind));
-                                const Qs = Bs.split(/\s+/);
-                                let fs = 0;
-                                return ss.map((ss => ({
-                                  entry: ss,
-                                  score: VD(ss, Bs, Qs)
-                                }))).filter((ss => ss.score > 0)).sort(((ss, Qs) => Qs.score - ss.score)).filter((ss => !ss.entry.listedUnder || (fs++, fs <= pD))).slice(0, xD).map((ss => ss.entry))
-                              }), [Bs]);
-                            (0, Ts.useEffect)((() => {
-                              Us(0)
-                            }), [Bs]), (0, Ts.useEffect)((() => {
-                              const ss = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+                                    return [rx, ...Kx]
+                                  })), ...nh(xx)]
+                                }))), sh);
+                                if (!Xx) return xx.filter((xx => "Page" === xx.kind));
+                                const Hx = Xx.split(/\s+/);
+                                let Ox = 0;
+                                return xx.map((xx => ({
+                                  entry: xx,
+                                  score: lh(xx, Xx, Hx)
+                                }))).filter((xx => xx.score > 0)).sort(((xx, Hx) => Hx.score - xx.score)).filter((xx => !xx.entry.listedUnder || (Ox++, Ox <= Mh))).slice(0, Qh).map((xx => xx.entry))
+                              }), [Xx]);
+                            (0, rx.useEffect)((() => {
+                              Dx(0)
+                            }), [Xx]), (0, rx.useEffect)((() => {
+                              const xx = document.activeElement instanceof HTMLElement ? document.activeElement : null;
                               return () => {
-                                null === ss || void 0 === ss || ss.focus()
+                                null === xx || void 0 === xx || xx.focus()
                               }
-                            }), []), (0, Ts.useEffect)((() => {
-                              var ss, Qs;
-                              null === (ss = Hs.current) || void 0 === ss || null === (Qs = ss.querySelector(".Active")) || void 0 === Qs || Qs.scrollIntoView({
+                            }), []), (0, rx.useEffect)((() => {
+                              var xx, Hx;
+                              null === (xx = ox.current) || void 0 === xx || null === (Hx = xx.querySelector(".Active")) || void 0 === Hx || Hx.scrollIntoView({
                                 block: "nearest"
                               })
-                            }), [vs]);
-                            const ys = ss => {
-                              ws(bs(Qs, ss.page, ss.anchor)), fs()
+                            }), [Sx]);
+                            const Ax = xx => {
+                              Kx(Vx(Hx, xx.page, xx.anchor)), Ox()
                             };
-                            return (0, Os.jsx)("div", {
+                            return (0, Ix.jsx)("div", {
                               className: "DocsSearchOverlay",
-                              onMouseDown: ss => {
-                                ss.target === ss.currentTarget && fs()
+                              onMouseDown: xx => {
+                                xx.target === xx.currentTarget && Ox()
                               },
-                              children: (0, Os.jsxs)("div", {
+                              children: (0, Ix.jsxs)("div", {
                                 className: "DocsSearchDialog",
                                 role: "dialog",
                                 "aria-modal": "true",
                                 "aria-label": "Search the docs",
-                                onMouseDown: ss => {
-                                  ss.target !== as.current && ss.preventDefault()
+                                onMouseDown: xx => {
+                                  xx.target !== ix.current && xx.preventDefault()
                                 },
-                                onKeyDown: ss => {
-                                  if ("Escape" === ss.key) fs();
-                                  else if ("Tab" === ss.key) {
-                                    var Qs;
-                                    ss.preventDefault(), null === (Qs = as.current) || void 0 === Qs || Qs.focus()
+                                onKeyDown: xx => {
+                                  if ("Escape" === xx.key) Ox();
+                                  else if ("Tab" === xx.key) {
+                                    var Hx;
+                                    xx.preventDefault(), null === (Hx = ix.current) || void 0 === Hx || Hx.focus()
                                   }
                                 },
-                                children: [(0, Os.jsxs)("div", {
+                                children: [(0, Ix.jsxs)("div", {
                                   className: "DocsSearchInputRow",
-                                  children: [(0, Os.jsx)(Ms, {
+                                  children: [(0, Ix.jsx)(Nx, {
                                     name: "magnifying-glass"
-                                  }), (0, Os.jsx)("input", {
-                                    ref: as,
+                                  }), (0, Ix.jsx)("input", {
+                                    ref: ix,
                                     autoFocus: !0,
-                                    value: Ks,
+                                    value: cx,
                                     placeholder: "Search methods, callbacks, settings and guides\u2026",
                                     "aria-label": "Search the docs",
                                     "aria-controls": "DocsSearchResults",
-                                    "aria-activedescendant": As.length > 0 ? `DocsSearchResult-${vs}` : void 0,
-                                    onChange: ss => {
-                                      Fs(ss.target.value)
+                                    "aria-activedescendant": jx.length > 0 ? `DocsSearchResult-${Sx}` : void 0,
+                                    onChange: xx => {
+                                      tx(xx.target.value)
                                     },
-                                    onKeyDown: ss => {
-                                      if ("ArrowDown" === ss.key || "ArrowUp" === ss.key) {
-                                        ss.preventDefault();
-                                        const Qs = "ArrowDown" === ss.key ? 1 : -1;
-                                        Us((vs + Qs + As.length) % Math.max(As.length, 1))
-                                      } else "Enter" === ss.key && As[vs] && ys(As[vs])
+                                    onKeyDown: xx => {
+                                      if ("ArrowDown" === xx.key || "ArrowUp" === xx.key) {
+                                        xx.preventDefault();
+                                        const Hx = "ArrowDown" === xx.key ? 1 : -1;
+                                        Dx((Sx + Hx + jx.length) % Math.max(jx.length, 1))
+                                      } else "Enter" === xx.key && jx[Sx] && Ax(jx[Sx])
                                     }
-                                  }), (0, Os.jsx)("kbd", {
+                                  }), (0, Ix.jsx)("kbd", {
                                     children: "Esc"
                                   })]
-                                }), (0, Os.jsxs)("ul", {
+                                }), (0, Ix.jsxs)("ul", {
                                   id: "DocsSearchResults",
-                                  ref: Hs,
+                                  ref: ox,
                                   className: "DocsSearchResults",
                                   role: "listbox",
-                                  children: [!Bs && (0, Os.jsx)("li", {
+                                  children: [!Xx && (0, Ix.jsx)("li", {
                                     className: "DocsSearchHint",
                                     children: "Jump to a page"
-                                  }), As.map(((ss, Qs) => {
-                                    var fs;
-                                    return (0, Os.jsxs)("li", {
-                                      id: `DocsSearchResult-${Qs}`,
+                                  }), jx.map(((xx, Hx) => {
+                                    var Ox;
+                                    return (0, Ix.jsxs)("li", {
+                                      id: `DocsSearchResult-${Hx}`,
                                       role: "option",
-                                      "aria-selected": Qs === vs,
-                                      className: Ds()("DocsSearchResult", {
-                                        Active: Qs === vs
+                                      "aria-selected": Hx === Sx,
+                                      className: hx()("DocsSearchResult", {
+                                        Active: Hx === Sx
                                       }),
                                       onMouseMove: () => {
-                                        Us(Qs)
+                                        Dx(Hx)
                                       },
                                       onClick: () => {
-                                        ys(ss)
+                                        Ax(xx)
                                       },
-                                      children: [(0, Os.jsx)(Ms, {
-                                        name: ss.page.icon
-                                      }), (0, Os.jsxs)("div", {
+                                      children: [(0, Ix.jsx)(Nx, {
+                                        name: xx.page.icon
+                                      }), (0, Ix.jsxs)("div", {
                                         className: "DocsSearchResultText",
-                                        children: [(0, Os.jsx)("div", {
+                                        children: [(0, Ix.jsx)("div", {
                                           className: "DocsSearchResultTitle",
-                                          children: (0, Os.jsx)(zD, {
-                                            text: ss.title,
-                                            query: Bs
+                                          children: (0, Ix.jsx)(ph, {
+                                            text: xx.title,
+                                            query: Xx
                                           })
-                                        }), ss.text && (0, Os.jsx)("div", {
+                                        }), xx.text && (0, Ix.jsx)("div", {
                                           className: "DocsSearchResultSnippet",
-                                          children: (0, Os.jsx)(zD, {
-                                            text: ED(ss.text, Bs),
-                                            query: Bs
+                                          children: (0, Ix.jsx)(ph, {
+                                            text: eh(xx.text, Xx),
+                                            query: Xx
                                           })
                                         })]
-                                      }), (0, Os.jsx)("span", {
+                                      }), (0, Ix.jsx)("span", {
                                         className: "DocsSearchResultMeta",
-                                        children: "Page" === ss.kind ? "Page" : null !== (fs = ss.listedUnder) && void 0 !== fs ? fs : `${ss.kind} \xb7 ${ss.page.title}`
+                                        children: "Page" === xx.kind ? "Page" : null !== (Ox = xx.listedUnder) && void 0 !== Ox ? Ox : `${xx.kind} \xb7 ${xx.page.title}`
                                       })]
-                                    }, `${ss.page.id}#${ss.anchor}`)
-                                  })), Bs && 0 === As.length && (0, Os.jsxs)("li", {
+                                    }, `${xx.page.id}#${xx.anchor}`)
+                                  })), Xx && 0 === jx.length && (0, Ix.jsxs)("li", {
                                     className: "DocsSearchHint",
-                                    children: ["Nothing matches \u201c", Ks, "\u201d."]
+                                    children: ["Nothing matches \u201c", cx, "\u201d."]
                                   })]
                                 })]
                               })
                             })
                           }
 
-                          function gD(ss, Qs) {
-                            if (Qs < 10) return `${ss.toFixed(1)}s`;
-                            const fs = Math.floor(ss);
-                            return `${Math.floor(fs/60)}:${String(fs%60).padStart(2,"0")}`
+                          function Rh(xx, Hx) {
+                            if (Hx < 10) return `${xx.toFixed(1)}s`;
+                            const Ox = Math.floor(xx);
+                            return `${Math.floor(Ox/60)}:${String(Ox%60).padStart(2,"0")}`
                           }
 
-                          function bD() {
-                            const ss = OT((ss => ss.track)),
-                              Qs = OT((ss => ss.volume)),
-                              [fs, ws] = (0, Ts.useState)(0),
-                              Ks = (0, Ts.useRef)(DT);
-                            if ((0, Ts.useEffect)((() => {
-                                if (!ss) return;
-                                if (ws(eT()), "playing" !== ss.status) return;
-                                let Qs = 0;
-                                const fs = () => {
-                                  ws(eT()), Qs = requestAnimationFrame(fs)
+                          function Uh() {
+                            const xx = Dr((xx => xx.track)),
+                              Hx = Dr((xx => xx.volume)),
+                              [Ox, Kx] = (0, rx.useState)(0),
+                              cx = (0, rx.useRef)(Hr);
+                            if ((0, rx.useEffect)((() => {
+                                if (!xx) return;
+                                if (Kx(Ir()), "playing" !== xx.status) return;
+                                let Hx = 0;
+                                const Ox = () => {
+                                  Kx(Ir()), Hx = requestAnimationFrame(Ox)
                                 };
-                                return Qs = requestAnimationFrame(fs), () => {
-                                  cancelAnimationFrame(Qs)
+                                return Hx = requestAnimationFrame(Ox), () => {
+                                  cancelAnimationFrame(Hx)
                                 }
-                              }), [ss]), !ss) return null;
-                            const ls = "paused" !== ss.status,
-                              Fs = Math.min(fs, ss.duration);
-                            return (0, Os.jsx)("div", {
+                              }), [xx]), !xx) return null;
+                            const Jx = "paused" !== xx.status,
+                              tx = Math.min(Ox, xx.duration);
+                            return (0, Ix.jsx)("div", {
                               className: "DocsSoundPlayerDock",
-                              children: (0, Os.jsxs)("section", {
+                              children: (0, Ix.jsxs)("section", {
                                 className: "DocsSoundPlayer",
                                 "aria-label": "Sound player",
-                                children: [(0, Os.jsx)("button", {
+                                children: [(0, Ix.jsx)("button", {
                                   type: "button",
                                   className: "DocsSoundPlayerToggle",
-                                  "aria-label": ls ? `Pause ${ss.name}` : `Play ${ss.name}`,
-                                  onClick: yT,
-                                  children: (0, Os.jsx)(Ms, {
-                                    name: ls ? "pause" : "play"
+                                  "aria-label": Jx ? `Pause ${xx.name}` : `Play ${xx.name}`,
+                                  onClick: Xr,
+                                  children: (0, Ix.jsx)(Nx, {
+                                    name: Jx ? "pause" : "play"
                                   })
-                                }), (0, Os.jsxs)("div", {
+                                }), (0, Ix.jsxs)("div", {
                                   className: "DocsSoundPlayerTrack",
-                                  children: [(0, Os.jsxs)("div", {
+                                  children: [(0, Ix.jsxs)("div", {
                                     className: "DocsSoundPlayerTitle",
-                                    children: [(0, Os.jsx)("code", {
-                                      children: ss.name
-                                    }), (0, Os.jsx)("span", {
-                                      children: ss.isSong ? "Song" : "Sound"
+                                    children: [(0, Ix.jsx)("code", {
+                                      children: xx.name
+                                    }), (0, Ix.jsx)("span", {
+                                      children: xx.isSong ? "Song" : "Sound"
                                     })]
-                                  }), (0, Os.jsxs)("div", {
+                                  }), (0, Ix.jsxs)("div", {
                                     className: "DocsSoundPlayerScrubber",
-                                    children: [(0, Os.jsx)("span", {
-                                      children: gD(Fs, ss.duration)
-                                    }), (0, Os.jsx)("input", {
+                                    children: [(0, Ix.jsx)("span", {
+                                      children: Rh(tx, xx.duration)
+                                    }), (0, Ix.jsx)("input", {
                                       type: "range",
                                       min: 0,
-                                      max: ss.duration || 1,
+                                      max: xx.duration || 1,
                                       step: .01,
-                                      value: Fs,
-                                      disabled: 0 === ss.duration,
+                                      value: tx,
+                                      disabled: 0 === xx.duration,
                                       "aria-label": "Position",
-                                      "aria-valuetext": `${gD(Fs,ss.duration)} of ${gD(ss.duration,ss.duration)}`,
-                                      onChange: ss => {
-                                        const Qs = Number(ss.target.value);
-                                        ! function(ss) {
-                                          var Qs;
-                                          UT = ss, null === (Qs = FT) || void 0 === Qs || Qs.seek(ss)
-                                        }(Qs), ws(Qs)
+                                      "aria-valuetext": `${Rh(tx,xx.duration)} of ${Rh(xx.duration,xx.duration)}`,
+                                      onChange: xx => {
+                                        const Hx = Number(xx.target.value);
+                                        ! function(xx) {
+                                          var Hx;
+                                          cr = xx, null === (Hx = Kr) || void 0 === Hx || Hx.seek(xx)
+                                        }(Hx), Kx(Hx)
                                       }
-                                    }), (0, Os.jsx)("span", {
-                                      children: ss.duration > 0 ? gD(ss.duration, ss.duration) : "\u2013"
+                                    }), (0, Ix.jsx)("span", {
+                                      children: xx.duration > 0 ? Rh(xx.duration, xx.duration) : "\u2013"
                                     })]
                                   })]
-                                }), (0, Os.jsxs)("div", {
+                                }), (0, Ix.jsxs)("div", {
                                   className: "DocsSoundPlayerVolume",
-                                  children: [(0, Os.jsx)("button", {
+                                  children: [(0, Ix.jsx)("button", {
                                     type: "button",
-                                    "aria-label": 0 === Qs ? "Unmute" : "Mute",
+                                    "aria-label": 0 === Hx ? "Unmute" : "Mute",
                                     onClick: () => {
-                                      0 === Qs ? nT(Ks.current) : (Ks.current = Qs, nT(0))
+                                      0 === Hx ? jr(cx.current) : (cx.current = Hx, jr(0))
                                     },
-                                    children: (0, Os.jsx)(Ms, {
+                                    children: (0, Ix.jsx)(Nx, {
                                       name: "volume",
-                                      className: Ds()({
-                                        Muted: 0 === Qs
+                                      className: hx()({
+                                        Muted: 0 === Hx
                                       })
                                     })
-                                  }), (0, Os.jsx)("input", {
+                                  }), (0, Ix.jsx)("input", {
                                     type: "range",
                                     min: 0,
                                     max: 1,
                                     step: .01,
-                                    value: Qs,
+                                    value: Hx,
                                     "aria-label": "Volume",
-                                    onChange: ss => {
-                                      nT(Number(ss.target.value))
+                                    onChange: xx => {
+                                      jr(Number(xx.target.value))
                                     }
                                   })]
-                                }), (0, Os.jsx)("button", {
+                                }), (0, Ix.jsx)("button", {
                                   type: "button",
                                   className: "DocsSoundPlayerClose",
                                   "aria-label": "Close the player",
                                   onClick: () => {
-                                    var Qs;
-                                    null === (Qs = document.querySelector(`[data-docs-track="${CSS.escape(KT(ss.name,ss.isSong))}"]`)) || void 0 === Qs || Qs.focus(), NT()
+                                    var Hx;
+                                    null === (Hx = document.querySelector(`[data-docs-track="${CSS.escape(Or(xx.name,xx.isSong))}"]`)) || void 0 === Hx || Hx.focus(), Nr()
                                   },
-                                  children: (0, Os.jsx)(Ms, {
+                                  children: (0, Ix.jsx)(Nx, {
                                     name: "cross"
                                   })
                                 })]
                               })
                             })
                           }
-                          var WD = fs(34);
-                          const XD = "docsTheme",
-                            RD = window.matchMedia("(prefers-color-scheme: light)");
+                          var qh = Ox(29);
+                          const Lh = "docsTheme",
+                            Vh = window.matchMedia("(prefers-color-scheme: light)");
 
-                          function PD(ss) {
+                          function wh(xx) {
                             let {
-                              theme: Qs,
-                              onChange: fs
-                            } = ss;
-                            const Ts = "dark" === Qs ? "light" : "dark";
-                            return (0, Os.jsx)("button", {
+                              theme: Hx,
+                              onChange: Ox
+                            } = xx;
+                            const rx = "dark" === Hx ? "light" : "dark";
+                            return (0, Ix.jsx)("button", {
                               type: "button",
                               className: "DocsIconButton DocsThemeToggle",
-                              "aria-label": `Switch to ${Ts} theme`,
-                              title: `Switch to ${Ts} theme`,
+                              "aria-label": `Switch to ${rx} theme`,
+                              title: `Switch to ${rx} theme`,
                               onClick: () => {
-                                fs(Ts)
+                                Ox(rx)
                               },
-                              children: (0, Os.jsx)(Ms, {
-                                name: "dark" === Qs ? "moon" : "sun"
+                              children: (0, Ix.jsx)(Nx, {
+                                name: "dark" === Hx ? "moon" : "sun"
                               })
                             })
                           }
-                          const oD = "https://github.com/Bloxdy/code-api",
-                            SD = "https://discord.gg/playbloxd",
-                            sK = 180,
-                            QK = /Mac|iPhone|iPad/.test(navigator.userAgent);
+                          const Bh = "https://github.com/Bloxdy/code-api",
+                            Zh = "https://discord.gg/playbloxd",
+                            gh = 180,
+                            Ch = /Mac|iPhone|iPad/.test(navigator.userAgent);
 
-                          function fK(ss) {
+                          function kh(xx) {
                             let {
-                              basePath: Qs,
-                              activePageId: fs,
-                              onNavigate: Ts
-                            } = ss;
-                            return (0, Os.jsx)("nav", {
+                              basePath: Hx,
+                              activePageId: Ox,
+                              onNavigate: rx
+                            } = xx;
+                            return (0, Ix.jsx)("nav", {
                               className: "DocsNav",
                               "aria-label": "Documentation",
-                              children: ms.map((ss => (0, Os.jsxs)("div", {
+                              children: ex.map((xx => (0, Ix.jsxs)("div", {
                                 className: "DocsNavGroup",
-                                children: [(0, Os.jsx)("div", {
+                                children: [(0, Ix.jsx)("div", {
                                   className: "DocsNavGroupTitle",
-                                  children: ss.title
-                                }), ss.pageIds.map((ss => {
-                                  var ws;
-                                  const ls = is(ss);
-                                  return (0, Os.jsxs)(Ks.b, {
-                                    to: bs(Qs, ls),
-                                    className: Ds()("DocsNavLink", {
-                                      Active: ls.id === fs
+                                  children: xx.title
+                                }), xx.pageIds.map((xx => {
+                                  var Kx;
+                                  const Jx = px(xx);
+                                  return (0, Ix.jsxs)(cx.b, {
+                                    to: Vx(Hx, Jx),
+                                    className: hx()("DocsNavLink", {
+                                      Active: Jx.id === Ox
                                     }),
-                                    "aria-current": ls.id === fs ? "page" : void 0,
-                                    onClick: Ts,
-                                    children: [(0, Os.jsx)(Ms, {
-                                      name: ls.icon
-                                    }), (0, Os.jsx)("span", {
-                                      children: null !== (ws = ls.navTitle) && void 0 !== ws ? ws : ls.title
+                                    "aria-current": Jx.id === Ox ? "page" : void 0,
+                                    onClick: rx,
+                                    children: [(0, Ix.jsx)(Nx, {
+                                      name: Jx.icon
+                                    }), (0, Ix.jsx)("span", {
+                                      children: null !== (Kx = Jx.navTitle) && void 0 !== Kx ? Kx : Jx.title
                                     })]
-                                  }, ls.id)
+                                  }, Jx.id)
                                 }))]
-                              }, ss.title)))
+                              }, xx.title)))
                             })
                           }
 
-                          function TK(ss) {
+                          function yh(xx) {
                             let {
-                              basePath: Qs,
-                              pageId: fs
-                            } = ss;
-                            const Ts = ms.flatMap((ss => ss.pageIds)),
-                              ws = Ts.indexOf(fs),
-                              Ds = ws > 0 ? is(Ts[ws - 1]) : null,
-                              ls = ws < Ts.length - 1 ? is(Ts[ws + 1]) : null;
-                            return (0, Os.jsxs)("nav", {
+                              basePath: Hx,
+                              pageId: Ox
+                            } = xx;
+                            const rx = ex.flatMap((xx => xx.pageIds)),
+                              Kx = rx.indexOf(Ox),
+                              hx = Kx > 0 ? px(rx[Kx - 1]) : null,
+                              Jx = Kx < rx.length - 1 ? px(rx[Kx + 1]) : null;
+                            return (0, Ix.jsxs)("nav", {
                               className: "DocsPager",
                               "aria-label": "Pages",
-                              children: [Ds ? (0, Os.jsxs)(Ks.b, {
+                              children: [hx ? (0, Ix.jsxs)(cx.b, {
                                 className: "DocsPagerLink Previous",
-                                to: bs(Qs, Ds),
-                                children: [(0, Os.jsx)("span", {
+                                to: Vx(Hx, hx),
+                                children: [(0, Ix.jsx)("span", {
                                   className: "DocsPagerLabel",
                                   children: "Previous"
-                                }), (0, Os.jsx)("span", {
+                                }), (0, Ix.jsx)("span", {
                                   className: "DocsPagerTitle",
-                                  children: Ds.title
+                                  children: hx.title
                                 })]
-                              }) : (0, Os.jsx)("span", {}), ls && (0, Os.jsxs)(Ks.b, {
+                              }) : (0, Ix.jsx)("span", {}), Jx && (0, Ix.jsxs)(cx.b, {
                                 className: "DocsPagerLink Next",
-                                to: bs(Qs, ls),
-                                children: [(0, Os.jsx)("span", {
+                                to: Vx(Hx, Jx),
+                                children: [(0, Ix.jsx)("span", {
                                   className: "DocsPagerLabel",
                                   children: "Next"
-                                }), (0, Os.jsx)("span", {
+                                }), (0, Ix.jsx)("span", {
                                   className: "DocsPagerTitle",
-                                  children: ls.title
+                                  children: Jx.title
                                 })]
                               })]
                             })
                           }
 
-                          function wK(ss) {
+                          function vh(xx) {
                             let {
-                              basePath: Qs,
-                              embedded: fs = !1
-                            } = ss;
+                              basePath: Hx,
+                              embedded: Ox = !1
+                            } = xx;
                             const {
-                              pageSlug: ws = ""
-                            } = (0, ls.B)(), vs = (0, ls.s)(), Us = (0, ls.v)(), Hs = (as = ws, qs.find((ss => ss.slug === as)));
-                            var as;
-                            const [Bs, As] = function() {
-                              const [ss, Qs] = (0, Ts.useState)((() => {
-                                const ss = WD.k.getItem(XD);
-                                return "dark" === ss || "light" === ss ? ss : null
-                              })), [fs, ws] = (0, Ts.useState)(RD.matches ? "light" : "dark");
-                              return (0, Ts.useEffect)((() => {
-                                const ss = () => {
-                                  ws(RD.matches ? "light" : "dark")
+                              pageSlug: Kx = ""
+                            } = (0, Jx.C)(), Sx = (0, Jx.x)(), Dx = (0, Jx.y)(), ox = (ix = Kx, lx.find((xx => xx.slug === ix)));
+                            var ix;
+                            const [Xx, jx] = function() {
+                              const [xx, Hx] = (0, rx.useState)((() => {
+                                const xx = qh.g.getItem(Lh);
+                                return "dark" === xx || "light" === xx ? xx : null
+                              })), [Ox, Kx] = (0, rx.useState)(Vh.matches ? "light" : "dark");
+                              return (0, rx.useEffect)((() => {
+                                const xx = () => {
+                                  Kx(Vh.matches ? "light" : "dark")
                                 };
-                                return RD.addEventListener("change", ss), () => {
-                                  RD.removeEventListener("change", ss)
+                                return Vh.addEventListener("change", xx), () => {
+                                  Vh.removeEventListener("change", xx)
                                 }
-                              }), []), [null !== ss && void 0 !== ss ? ss : fs, ss => {
-                                WD.k.setItem(XD, ss), Qs(ss)
+                              }), []), [null !== xx && void 0 !== xx ? xx : Ox, xx => {
+                                qh.g.setItem(Lh, xx), Hx(xx)
                               }]
-                            }(), [ys, es] = (0, Ts.useState)(null), [ns, Ns] = (0, Ts.useState)(!1), [cs, Gs] = (0, Ts.useState)(!1), [Cs, hs] = (0, Ts.useState)([]), Zs = function(ss, Qs) {
-                              const [fs, ws] = (0, Ts.useState)("");
-                              return (0, Ts.useEffect)((() => {
-                                if (!Qs) return;
-                                let fs = 0;
-                                const Ts = () => {
-                                    var Ts, Ds;
-                                    fs = 0;
-                                    const Ks = Qs.getBoundingClientRect().top + sK;
-                                    let ls = null !== (Ts = null === (Ds = ss[0]) || void 0 === Ds ? void 0 : Ds.anchor) && void 0 !== Ts ? Ts : "";
-                                    for (const Qs of ss) {
-                                      const ss = document.getElementById(Qs.anchor);
-                                      ss && ss.getBoundingClientRect().top <= Ks && (ls = Qs.anchor)
+                            }(), [Ax, fx] = (0, rx.useState)(null), [Tx, ax] = (0, rx.useState)(!1), [Px, zx] = (0, rx.useState)(!1), [Wx, Fx] = (0, rx.useState)([]), ux = function(xx, Hx) {
+                              const [Ox, Kx] = (0, rx.useState)("");
+                              return (0, rx.useEffect)((() => {
+                                if (!Hx) return;
+                                let Ox = 0;
+                                const rx = () => {
+                                    var rx, hx;
+                                    Ox = 0;
+                                    const cx = Hx.getBoundingClientRect().top + gh;
+                                    let Jx = null !== (rx = null === (hx = xx[0]) || void 0 === hx ? void 0 : hx.anchor) && void 0 !== rx ? rx : "";
+                                    for (const Hx of xx) {
+                                      const xx = document.getElementById(Hx.anchor);
+                                      xx && xx.getBoundingClientRect().top <= cx && (Jx = Hx.anchor)
                                     }
-                                    Qs.scrollTop + Qs.clientHeight >= Qs.scrollHeight - 2 && Qs.scrollTop > 0 && ss.length > 0 && (ls = ss[ss.length - 1].anchor), ws(ls)
+                                    Hx.scrollTop + Hx.clientHeight >= Hx.scrollHeight - 2 && Hx.scrollTop > 0 && xx.length > 0 && (Jx = xx[xx.length - 1].anchor), Kx(Jx)
                                   },
-                                  Ds = () => {
-                                    fs || (fs = requestAnimationFrame(Ts))
+                                  hx = () => {
+                                    Ox || (Ox = requestAnimationFrame(rx))
                                   };
-                                return Ts(), Qs.addEventListener("scroll", Ds, {
+                                return rx(), Hx.addEventListener("scroll", hx, {
                                   passive: !0
                                 }), () => {
-                                  cancelAnimationFrame(fs), Qs.removeEventListener("scroll", Ds)
+                                  cancelAnimationFrame(Ox), Hx.removeEventListener("scroll", hx)
                                 }
-                              }), [ss, Qs]), fs
-                            }(Cs, ys), Ls = "" === ws && vs.hash ? function(ss) {
-                              const Qs = (0, ks.v)(ss);
-                              if (zs(is("welcome"), Qs)) return null;
-                              const fs = Object.hasOwn(gs, Qs) ? gs[Qs] : null;
-                              if (fs) return {
-                                page: is(fs.pageId),
-                                anchor: fs.anchor
+                              }), [xx, Hx]), Ox
+                            }(Wx, Ax), dx = "" === Kx && Sx.hash ? function(xx) {
+                              const Hx = (0, Yx.o)(xx);
+                              if (Ux(px("welcome"), Hx)) return null;
+                              const Ox = Object.hasOwn(Lx, Hx) ? Lx[Hx] : null;
+                              if (Ox) return {
+                                page: px(Ox.pageId),
+                                anchor: Ox.anchor
                               };
-                              const Ts = is("readme");
-                              return zs(Ts, Qs) ? {
-                                page: Ts,
-                                anchor: Qs
-                              } : Ys(`#${Qs}`)
-                            }(vs.hash) : null;
-                            (0, Ts.useEffect)((() => (Fs.d.set({
+                              const rx = px("readme");
+                              return Ux(rx, Hx) ? {
+                                page: rx,
+                                anchor: Hx
+                              } : qx(`#${Hx}`)
+                            }(Sx.hash) : null;
+                            (0, rx.useEffect)((() => (tx.b.set({
                               musicOnFromPage: !1
                             }), () => {
-                              Fs.d.set({
+                              tx.b.set({
                                 musicOnFromPage: !0
-                              }), NT()
-                            })), []), (0, Ts.useEffect)((() => {
-                              const ss = ss => {
-                                const Qs = ss.target;
-                                if (Qs.closest(".DocsTextDialog")) return;
-                                const fs = Qs.isContentEditable || ["INPUT", "TEXTAREA", "SELECT"].includes(Qs.tagName);
-                                "k" === ss.key && (ss.metaKey || ss.ctrlKey) || "/" === ss.key && !fs ? (ss.preventDefault(), Gs(!0)) : "Escape" === ss.key && Ns(!1)
+                              }), Nr()
+                            })), []), (0, rx.useEffect)((() => {
+                              const xx = xx => {
+                                const Hx = xx.target;
+                                if (Hx.closest(".DocsTextDialog")) return;
+                                const Ox = Hx.isContentEditable || ["INPUT", "TEXTAREA", "SELECT"].includes(Hx.tagName);
+                                "k" === xx.key && (xx.metaKey || xx.ctrlKey) || "/" === xx.key && !Ox ? (xx.preventDefault(), zx(!0)) : "Escape" === xx.key && ax(!1)
                               };
-                              return window.addEventListener("keydown", ss), () => {
-                                window.removeEventListener("keydown", ss)
+                              return window.addEventListener("keydown", xx), () => {
+                                window.removeEventListener("keydown", xx)
                               }
                             }), []);
-                            const ds = (0, Ts.useRef)(null);
-                            (0, Ts.useLayoutEffect)((() => {
-                              var ss, Qs;
-                              if (!ys) return;
-                              const fs = ds.current === vs.pathname;
-                              ds.current = vs.pathname;
-                              const Ts = (0, ks.v)(vs.hash),
-                                ws = Ts ? document.getElementById(Ts) : null;
-                              if (null === (ss = ys.querySelector(".DocsTargeted")) || void 0 === ss || ss.classList.remove("DocsTargeted"), null === ws || void 0 === ws || null === (Qs = ws.closest(".DocsCard, .DocsParam, .DocsTile, .DocsSoundTile")) || void 0 === Qs || Qs.classList.add("DocsTargeted"), ws) {
-                                var Ds;
-                                const ss = ws.matches(".DocsTile, .DocsSoundTile, .DocsCatalogueTile");
-                                (null !== (Ds = ws.closest(".DocsChangelogEntry")) && void 0 !== Ds ? Ds : ws).scrollIntoView({
-                                  block: ss ? "center" : "start",
-                                  behavior: fs ? "smooth" : "auto"
+                            const Gx = (0, rx.useRef)(null);
+                            (0, rx.useLayoutEffect)((() => {
+                              var xx, Hx;
+                              if (!Ax) return;
+                              const Ox = Gx.current === Sx.pathname;
+                              Gx.current = Sx.pathname;
+                              const rx = (0, Yx.o)(Sx.hash),
+                                Kx = rx ? document.getElementById(rx) : null;
+                              if (null === (xx = Ax.querySelector(".DocsTargeted")) || void 0 === xx || xx.classList.remove("DocsTargeted"), null === Kx || void 0 === Kx || null === (Hx = Kx.closest(".DocsCard, .DocsParam, .DocsTile, .DocsSoundTile")) || void 0 === Hx || Hx.classList.add("DocsTargeted"), Kx) {
+                                var hx;
+                                const xx = Kx.matches(".DocsTile, .DocsSoundTile, .DocsCatalogueTile");
+                                (null !== (hx = Kx.closest(".DocsChangelogEntry")) && void 0 !== hx ? hx : Kx).scrollIntoView({
+                                  block: xx ? "center" : "start",
+                                  behavior: Ox ? "smooth" : "auto"
                                 })
-                              } else fs || ys.scrollTo({
+                              } else Ox || Ax.scrollTo({
                                 top: 0
                               })
-                            }), [ys, vs.pathname, vs.hash, vs.key]);
-                            const ts = (0, Ts.useCallback)((() => {
-                                Ns(!1)
+                            }), [Ax, Sx.pathname, Sx.hash, Sx.key]);
+                            const bx = (0, rx.useCallback)((() => {
+                                ax(!1)
                               }), []),
-                              rs = (0, Ts.useCallback)((ss => {
-                                Us({
-                                  hash: ss
+                              Mx = (0, rx.useCallback)((xx => {
+                                Dx({
+                                  hash: xx
                                 })
-                              }), [Us]);
-                            if (Ls) return (0, Os.jsx)(ls.e, {
+                              }), [Dx]);
+                            if (dx) return (0, Ix.jsx)(Jx.d, {
                               replace: !0,
-                              to: bs(Qs, Ls.page, Ls.anchor)
+                              to: Vx(Hx, dx.page, dx.anchor)
                             });
-                            if (!Hs) return (0, Os.jsx)(ls.e, {
+                            if (!ox) return (0, Ix.jsx)(Jx.d, {
                               replace: !0,
-                              to: Qs
+                              to: Hx
                             });
-                            const us = fs ? "div" : "main";
-                            return (0, Os.jsx)(MQ.Provider, {
-                              value: Qs,
-                              children: (0, Os.jsx)(yQ.Provider, {
-                                value: ys,
-                                children: (0, Os.jsxs)("div", {
-                                  ref: es,
-                                  className: Ds()("DocsSite", {
-                                    Embedded: fs,
-                                    NavOpen: ns
+                            const Qx = Ox ? "div" : "main";
+                            return (0, Ix.jsx)(IH.Provider, {
+                              value: Hx,
+                              children: (0, Ix.jsx)(jH.Provider, {
+                                value: Ax,
+                                children: (0, Ix.jsxs)("div", {
+                                  ref: fx,
+                                  className: hx()("DocsSite", {
+                                    Embedded: Ox,
+                                    NavOpen: Tx
                                   }),
-                                  "data-theme": Bs,
-                                  children: [(0, Os.jsxs)("header", {
+                                  "data-theme": Xx,
+                                  children: [(0, Ix.jsxs)("header", {
                                     className: "DocsTopBar",
-                                    children: [(0, Os.jsx)("button", {
+                                    children: [(0, Ix.jsx)("button", {
                                       type: "button",
                                       className: "DocsIconButton DocsMenuButton",
-                                      "aria-label": ns ? "Close menu" : "Open menu",
-                                      "aria-expanded": ns,
+                                      "aria-label": Tx ? "Close menu" : "Open menu",
+                                      "aria-expanded": Tx,
                                       onClick: () => {
-                                        Ns(!ns)
+                                        ax(!Tx)
                                       },
-                                      children: (0, Os.jsx)(Ms, {
-                                        name: ns ? "cross" : "menu"
+                                      children: (0, Ix.jsx)(Nx, {
+                                        name: Tx ? "cross" : "menu"
                                       })
-                                    }), (0, Os.jsxs)(Ks.b, {
-                                      to: Qs,
+                                    }), (0, Ix.jsxs)(cx.b, {
+                                      to: Hx,
                                       className: "DocsBrand",
-                                      children: [(0, Os.jsx)("img", {
+                                      children: [(0, Ix.jsx)("img", {
                                         src: "/favicon.svg",
                                         alt: "",
                                         width: 28,
                                         height: 28
-                                      }), (0, Os.jsx)("span", {
+                                      }), (0, Ix.jsx)("span", {
                                         className: "DocsBrandName",
                                         children: "Bloxd"
-                                      }), (0, Os.jsx)("span", {
+                                      }), (0, Ix.jsx)("span", {
                                         className: "DocsBrandTag",
                                         children: "Code API"
                                       })]
-                                    }), (0, Os.jsxs)("button", {
+                                    }), (0, Ix.jsxs)("button", {
                                       type: "button",
                                       className: "DocsSearchTrigger",
                                       onClick: () => {
-                                        Gs(!0)
+                                        zx(!0)
                                       },
-                                      children: [(0, Os.jsx)(Ms, {
+                                      children: [(0, Ix.jsx)(Nx, {
                                         name: "magnifying-glass"
-                                      }), (0, Os.jsx)("span", {
+                                      }), (0, Ix.jsx)("span", {
                                         className: "DocsSearchTriggerLabel",
                                         children: "Search docs"
-                                      }), (0, Os.jsxs)("kbd", {
-                                        children: [QK ? "\u2318" : "Ctrl", " K"]
+                                      }), (0, Ix.jsxs)("kbd", {
+                                        children: [Ch ? "\u2318" : "Ctrl", " K"]
                                       })]
-                                    }), (0, Os.jsxs)("div", {
+                                    }), (0, Ix.jsxs)("div", {
                                       className: "DocsTopBarLinks",
-                                      children: [(0, Os.jsxs)("a", {
-                                        href: SD,
+                                      children: [(0, Ix.jsxs)("a", {
+                                        href: Zh,
                                         target: "_blank",
                                         rel: "noopener noreferrer",
                                         className: "DocsTopBarLink",
-                                        children: [(0, Os.jsx)(Ms, {
+                                        children: [(0, Ix.jsx)(Nx, {
                                           name: "discord"
-                                        }), (0, Os.jsx)("span", {
+                                        }), (0, Ix.jsx)("span", {
                                           children: "Discord"
                                         })]
-                                      }), (0, Os.jsxs)("a", {
-                                        href: oD,
+                                      }), (0, Ix.jsxs)("a", {
+                                        href: Bh,
                                         target: "_blank",
                                         rel: "noopener noreferrer",
                                         className: "DocsTopBarLink",
-                                        children: [(0, Os.jsx)(Ms, {
+                                        children: [(0, Ix.jsx)(Nx, {
                                           name: "external-link"
-                                        }), (0, Os.jsx)("span", {
+                                        }), (0, Ix.jsx)("span", {
                                           children: "GitHub"
                                         })]
-                                      }), !fs && (0, Os.jsxs)(Ks.b, {
+                                      }), !Ox && (0, Ix.jsxs)(cx.b, {
                                         to: "/",
                                         className: "DocsTopBarLink DocsPlayLink",
-                                        children: [(0, Os.jsx)(Ms, {
+                                        children: [(0, Ix.jsx)(Nx, {
                                           name: "play"
-                                        }), (0, Os.jsx)("span", {
+                                        }), (0, Ix.jsx)("span", {
                                           children: "Play Bloxd"
                                         })]
-                                      }), (0, Os.jsx)(PD, {
-                                        theme: Bs,
-                                        onChange: As
+                                      }), (0, Ix.jsx)(wh, {
+                                        theme: Xx,
+                                        onChange: jx
                                       })]
                                     })]
-                                  }), (0, Os.jsxs)("div", {
+                                  }), (0, Ix.jsxs)("div", {
                                     className: "DocsSiteBody",
-                                    children: [(0, Os.jsx)("aside", {
+                                    children: [(0, Ix.jsx)("aside", {
                                       className: "DocsSidebar",
-                                      children: (0, Os.jsx)(fK, {
-                                        basePath: Qs,
-                                        activePageId: Hs.id,
-                                        onNavigate: ts
+                                      children: (0, Ix.jsx)(kh, {
+                                        basePath: Hx,
+                                        activePageId: ox.id,
+                                        onNavigate: bx
                                       })
-                                    }), (0, Os.jsx)("div", {
+                                    }), (0, Ix.jsx)("div", {
                                       className: "DocsNavScrim",
-                                      onClick: ts
-                                    }), (0, Os.jsxs)(us, {
+                                      onClick: bx
+                                    }), (0, Ix.jsxs)(Qx, {
                                       className: "DocsMain",
-                                      children: [(0, Os.jsx)(ZD, {
-                                        page: Hs,
-                                        onTocChange: hs
-                                      }, Hs.id), (0, Os.jsx)(TK, {
-                                        basePath: Qs,
-                                        pageId: Hs.id
+                                      children: [(0, Ix.jsx)(zh, {
+                                        page: ox,
+                                        onTocChange: Fx
+                                      }, ox.id), (0, Ix.jsx)(yh, {
+                                        basePath: Hx,
+                                        pageId: ox.id
                                       })]
-                                    }), (0, Os.jsx)("aside", {
-                                      className: Ds()("DocsToc", {
-                                        Timeline: "changelog" === Hs.layout
+                                    }), (0, Ix.jsx)("aside", {
+                                      className: hx()("DocsToc", {
+                                        Timeline: "changelog" === ox.layout
                                       }),
                                       "aria-label": "On this page",
-                                      children: (0, Os.jsx)(JD, {
-                                        isChangelog: "changelog" === Hs.layout,
-                                        toc: Cs,
-                                        activeAnchor: Zs,
-                                        onNavigate: rs
+                                      children: (0, Ix.jsx)(uh, {
+                                        isChangelog: "changelog" === ox.layout,
+                                        toc: Wx,
+                                        activeAnchor: ux,
+                                        onNavigate: Mx
                                       })
                                     })]
-                                  }), (0, Os.jsx)(bD, {}), cs && (0, Os.jsx)(YD, {
-                                    basePath: Qs,
+                                  }), (0, Ix.jsx)(Uh, {}), Px && (0, Ix.jsx)(Eh, {
+                                    basePath: Hx,
                                     onClose: () => {
-                                      Gs(!1)
+                                      zx(!1)
                                     }
                                   })]
                                 })
                               })
                             })
                           }
-                        }, 5867: (ss, Qs, fs) => {
-                          fs.d(Qs, {
-                            D: () => as,
-                            e: () => Ts,
-                            i: () => Ks,
-                            m: () => Ms,
-                            p: () => As,
-                            r: () => ls,
-                            v: () => ws,
-                            w: () => Ds,
-                            x: () => Os,
-                            z: () => Bs
+                        }, 5901: (xx, Hx, Ox) => {
+                          Ox.d(Hx, {
+                            e: () => rx,
+                            g: () => cx,
+                            h: () => Nx,
+                            k: () => jx,
+                            l: () => Jx,
+                            o: () => Kx,
+                            s: () => hx,
+                            t: () => Ix,
+                            u: () => Xx,
+                            w: () => ix
                           });
-                          const Ts = /\[([^\]]+)\]\((#[^)]+|[^)\s]+)\)/g;
+                          const rx = /\[([^\]]+)\]\((#[^)]+|[^)\s]+)\)/g;
 
-                          function ws(ss) {
+                          function Kx(xx) {
                             try {
-                              return decodeURIComponent(ss.slice(1))
+                              return decodeURIComponent(xx.slice(1))
                             } catch {
-                              return ss.slice(1)
+                              return xx.slice(1)
                             }
                           }
 
-                          function Ds(ss) {
-                            return ss.replace(/`/g, "").trim().replace(/[^\w{}$-]+/g, "-").replace(/^-+|-+$/g, "")
+                          function hx(xx) {
+                            return xx.replace(/`/g, "").trim().replace(/[^\w{}$-]+/g, "-").replace(/^-+|-+$/g, "")
                           }
-                          const Ks = new RegExp(`${/(`{1,2})(.+?)\1(?!`)|\*\*(.+?)\*\*|/.source}${Ts.source}`, "g");
+                          const cx = new RegExp(`${/(`{1,2})(.+?)\1(?!`)|\*\*(.+?)\*\*|/.source}${rx.source}`, "g");
 
-                          function ls(ss, Qs) {
-                            return 2 === ss.length ? Qs.replace(/^ (.*) $/, "$1") : Qs
-                          }
-
-                          function Fs(ss) {
-                            return "" === ss.trim()
+                          function Jx(xx, Hx) {
+                            return 2 === xx.length ? Hx.replace(/^ (.*) $/, "$1") : Hx
                           }
 
-                          function vs(ss) {
-                            const Qs = [];
-                            for (const fs of ss.trim().replace(/^\|/, "").replace(/\|$/, "").split("|")) Qs.length > 0 && Qs[Qs.length - 1].endsWith("\\") ? Qs[Qs.length - 1] += `|${fs}` : Qs.push(fs);
-                            return Qs.map((ss => ss.trim().replaceAll("\\|", "|")))
+                          function tx(xx) {
+                            return "" === xx.trim()
                           }
-                          const Us = /^([ \t]*)([-*]|\d+\.)[ \t]+(.*)$/;
 
-                          function Hs(ss) {
-                            const Qs = [],
-                              fs = [{
+                          function Sx(xx) {
+                            const Hx = [];
+                            for (const Ox of xx.trim().replace(/^\|/, "").replace(/\|$/, "").split("|")) Hx.length > 0 && Hx[Hx.length - 1].endsWith("\\") ? Hx[Hx.length - 1] += `|${Ox}` : Hx.push(Ox);
+                            return Hx.map((xx => xx.trim().replaceAll("\\|", "|")))
+                          }
+                          const Dx = /^([ \t]*)([-*]|\d+\.)[ \t]+(.*)$/;
+
+                          function ox(xx) {
+                            const Hx = [],
+                              Ox = [{
                                 indent: -1,
-                                items: Qs
+                                items: Hx
                               }];
-                            let Ts = null;
-                            for (const ws of ss) {
-                              const ss = ws.match(Us);
-                              if (!ss) {
-                                Ts && (Ts.text += ` ${ws.trim()}`);
+                            let rx = null;
+                            for (const Kx of xx) {
+                              const xx = Kx.match(Dx);
+                              if (!xx) {
+                                rx && (rx.text += ` ${Kx.trim()}`);
                                 continue
                               }
-                              const Qs = ss[1].replace(/\t/g, "  ").length;
-                              for (; Qs <= fs[fs.length - 1].indent;) fs.pop();
-                              Ts = {
-                                text: ss[3].trim(),
+                              const Hx = xx[1].replace(/\t/g, "  ").length;
+                              for (; Hx <= Ox[Ox.length - 1].indent;) Ox.pop();
+                              rx = {
+                                text: xx[3].trim(),
                                 children: []
-                              }, fs[fs.length - 1].items.push(Ts), fs.push({
-                                indent: Qs,
-                                items: Ts.children
+                              }, Ox[Ox.length - 1].items.push(rx), Ox.push({
+                                indent: Hx,
+                                items: rx.children
                               })
                             }
-                            return Qs
+                            return Hx
                           }
 
-                          function as(ss) {
-                            const Qs = ss.replace(/\r\n/g, "\n").split("\n"),
-                              fs = [];
-                            let Ts = 0;
-                            for (; Ts < Qs.length;) {
-                              const ss = Qs[Ts];
-                              if (Fs(ss)) {
-                                Ts++;
+                          function ix(xx) {
+                            const Hx = xx.replace(/\r\n/g, "\n").split("\n"),
+                              Ox = [];
+                            let rx = 0;
+                            for (; rx < Hx.length;) {
+                              const xx = Hx[rx];
+                              if (tx(xx)) {
+                                rx++;
                                 continue
                               }
-                              const ws = ss.match(/^\s*```\s*(\w*)\s*$/);
-                              if (ws) {
-                                const ss = [];
-                                for (Ts++; Ts < Qs.length && !/^\s*```\s*$/.test(Qs[Ts]);) ss.push(Qs[Ts]), Ts++;
-                                Ts++, fs.push({
+                              const Kx = xx.match(/^\s*```\s*(\w*)\s*$/);
+                              if (Kx) {
+                                const xx = [];
+                                for (rx++; rx < Hx.length && !/^\s*```\s*$/.test(Hx[rx]);) xx.push(Hx[rx]), rx++;
+                                rx++, Ox.push({
                                   kind: "code",
-                                  lang: ws[1] || "text",
-                                  code: ss.join("\n").replace(/\s+$/, "")
+                                  lang: Kx[1] || "text",
+                                  code: xx.join("\n").replace(/\s+$/, "")
                                 });
                                 continue
                               }
-                              const Ks = ss.match(/^(#{1,6})\s+(.+?)\s*#*$/);
-                              if (Ks) {
-                                const ss = Ks[2].trim();
-                                fs.push({
+                              const cx = xx.match(/^(#{1,6})\s+(.+?)\s*#*$/);
+                              if (cx) {
+                                const xx = cx[2].trim();
+                                Ox.push({
                                   kind: "heading",
-                                  level: Ks[1].length,
-                                  text: ss,
-                                  anchor: Ds(ss)
-                                }), Ts++;
+                                  level: cx[1].length,
+                                  text: xx,
+                                  anchor: hx(xx)
+                                }), rx++;
                                 continue
                               }
-                              if (/^\s*(-{3,}|\*{3,})\s*$/.test(ss)) {
-                                fs.push({
+                              if (/^\s*(-{3,}|\*{3,})\s*$/.test(xx)) {
+                                Ox.push({
                                   kind: "rule"
-                                }), Ts++;
+                                }), rx++;
                                 continue
                               }
-                              if (ss.trim().startsWith("|") && Ts + 1 < Qs.length && /^\s*\|[\s:|-]+\|\s*$/.test(Qs[Ts + 1])) {
-                                const ws = vs(ss),
-                                  Ds = [];
-                                for (Ts += 2; Ts < Qs.length && Qs[Ts].trim().startsWith("|");) Ds.push(vs(Qs[Ts])), Ts++;
-                                fs.push({
+                              if (xx.trim().startsWith("|") && rx + 1 < Hx.length && /^\s*\|[\s:|-]+\|\s*$/.test(Hx[rx + 1])) {
+                                const Kx = Sx(xx),
+                                  hx = [];
+                                for (rx += 2; rx < Hx.length && Hx[rx].trim().startsWith("|");) hx.push(Sx(Hx[rx])), rx++;
+                                Ox.push({
                                   kind: "table",
-                                  header: ws,
-                                  rows: Ds
+                                  header: Kx,
+                                  rows: hx
                                 });
                                 continue
                               }
-                              if (ss.startsWith(">")) {
-                                const ss = [];
-                                for (; Ts < Qs.length && Qs[Ts].startsWith(">");) ss.push(Qs[Ts].replace(/^>\s?/, "")), Ts++;
-                                fs.push({
+                              if (xx.startsWith(">")) {
+                                const xx = [];
+                                for (; rx < Hx.length && Hx[rx].startsWith(">");) xx.push(Hx[rx].replace(/^>\s?/, "")), rx++;
+                                Ox.push({
                                   kind: "quote",
-                                  blocks: as(ss.join("\n"))
+                                  blocks: ix(xx.join("\n"))
                                 });
                                 continue
                               }
-                              if (Us.test(ss)) {
-                                const ws = [],
-                                  Ds = /^\s*\d+\./.test(ss);
-                                for (; Ts < Qs.length && !Fs(Qs[Ts]) && (Us.test(Qs[Ts]) || /^\s+\S/.test(Qs[Ts]));) ws.push(Qs[Ts]), Ts++;
-                                fs.push({
+                              if (Dx.test(xx)) {
+                                const Kx = [],
+                                  hx = /^\s*\d+\./.test(xx);
+                                for (; rx < Hx.length && !tx(Hx[rx]) && (Dx.test(Hx[rx]) || /^\s+\S/.test(Hx[rx]));) Kx.push(Hx[rx]), rx++;
+                                Ox.push({
                                   kind: "list",
-                                  ordered: Ds,
-                                  items: Hs(ws)
+                                  ordered: hx,
+                                  items: ox(Kx)
                                 });
                                 continue
                               }
-                              const ls = [];
-                              for (; Ts < Qs.length && !Fs(Qs[Ts]) && !/^\s*```/.test(Qs[Ts]) && !/^#{1,6}\s/.test(Qs[Ts]) && !Qs[Ts].startsWith(">") && !Us.test(Qs[Ts]) && (!Qs[Ts].trim().startsWith("|") || 0 !== ls.length);) ls.push(Qs[Ts].trim()), Ts++;
-                              0 === ls.length && (ls.push(Qs[Ts].trim()), Ts++), fs.push({
+                              const Jx = [];
+                              for (; rx < Hx.length && !tx(Hx[rx]) && !/^\s*```/.test(Hx[rx]) && !/^#{1,6}\s/.test(Hx[rx]) && !Hx[rx].startsWith(">") && !Dx.test(Hx[rx]) && (!Hx[rx].trim().startsWith("|") || 0 !== Jx.length);) Jx.push(Hx[rx].trim()), rx++;
+                              0 === Jx.length && (Jx.push(Hx[rx].trim()), rx++), Ox.push({
                                 kind: "paragraph",
-                                text: ls.join(" ")
+                                text: Jx.join(" ")
                               })
                             }
-                            return fs
+                            return Ox
                           }
 
-                          function Bs(ss) {
-                            let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
-                            const fs = as(ss);
-                            let Ts = "";
-                            const ws = [],
-                              Ds = [],
-                              Ks = new Map;
-                            for (const vs of fs) {
-                              if ("heading" === vs.kind) {
-                                var ls;
-                                const ss = (null !== (ls = Ks.get(vs.anchor)) && void 0 !== ls ? ls : 0) + 1;
-                                Ks.set(vs.anchor, ss), ss > 1 && (vs.anchor = `${vs.anchor}-${ss}`)
+                          function Xx(xx) {
+                            let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
+                            const Ox = ix(xx);
+                            let rx = "";
+                            const Kx = [],
+                              hx = [],
+                              cx = new Map;
+                            for (const Sx of Ox) {
+                              if ("heading" === Sx.kind) {
+                                var Jx;
+                                const xx = (null !== (Jx = cx.get(Sx.anchor)) && void 0 !== Jx ? Jx : 0) + 1;
+                                cx.set(Sx.anchor, xx), xx > 1 && (Sx.anchor = `${Sx.anchor}-${xx}`)
                               }
-                              if ("heading" === vs.kind && 1 === vs.level && !Ts) {
-                                Ts = vs.text;
+                              if ("heading" === Sx.kind && 1 === Sx.level && !rx) {
+                                rx = Sx.text;
                                 continue
                               }
-                              if ("heading" === vs.kind && vs.level <= Qs) {
-                                Ds.push({
-                                  heading: vs,
+                              if ("heading" === Sx.kind && Sx.level <= Hx) {
+                                hx.push({
+                                  heading: Sx,
                                   blocks: []
                                 });
                                 continue
                               }
-                              const ss = Ds.at(-1);
-                              ss ? ss.blocks.push(vs) : ws.push(vs)
+                              const xx = hx.at(-1);
+                              xx ? xx.blocks.push(Sx) : Kx.push(Sx)
                             }
-                            const Fs = ss => {
+                            const tx = xx => {
                               for (;
-                                "rule" === (null === (Qs = ss.at(-1)) || void 0 === Qs ? void 0 : Qs.kind);) {
-                                var Qs;
-                                ss.pop()
+                                "rule" === (null === (Hx = xx.at(-1)) || void 0 === Hx ? void 0 : Hx.kind);) {
+                                var Hx;
+                                xx.pop()
                               }
                             };
-                            Fs(ws);
-                            for (const vs of Ds) Fs(vs.blocks);
+                            tx(Kx);
+                            for (const Sx of hx) tx(Sx.blocks);
                             return {
-                              title: Ts,
-                              intro: ws,
-                              sections: Ds
+                              title: rx,
+                              intro: Kx,
+                              sections: hx
                             }
                           }
 
-                          function Os(ss) {
+                          function Ix(xx) {
                             return [{
                               heading: null,
-                              blocks: ss.intro
-                            }, ...ss.sections.map((ss => ({
-                              heading: ss.heading,
-                              blocks: ss.blocks
+                              blocks: xx.intro
+                            }, ...xx.sections.map((xx => ({
+                              heading: xx.heading,
+                              blocks: xx.blocks
                             })))]
                           }
 
-                          function As(ss) {
-                            return ss.flatMap((ss => "code" === ss.kind ? [ss] : "quote" === ss.kind ? As(ss.blocks) : []))
+                          function jx(xx) {
+                            return xx.flatMap((xx => "code" === xx.kind ? [xx] : "quote" === xx.kind ? jx(xx.blocks) : []))
                           }
 
-                          function Ms(ss) {
-                            switch (ss.kind) {
+                          function Nx(xx) {
+                            switch (xx.kind) {
                               case "heading":
                               case "paragraph":
-                                return ss.text;
+                                return xx.text;
                               case "code":
-                                return ss.code;
+                                return xx.code;
                               case "table":
-                                return [ss.header, ...ss.rows].map((ss => ss.join(" "))).join(" ");
+                                return [xx.header, ...xx.rows].map((xx => xx.join(" "))).join(" ");
                               case "list": {
-                                const Qs = ss => ss.map((ss => `${ss.text} ${Qs(ss.children)}`)).join(" ");
-                                return Qs(ss.items)
+                                const Hx = xx => xx.map((xx => `${xx.text} ${Hx(xx.children)}`)).join(" ");
+                                return Hx(xx.items)
                               }
                               case "quote":
-                                return ss.blocks.map(Ms).join(" ");
+                                return xx.blocks.map(Nx).join(" ");
                               case "rule":
                                 return ""
                             }
                           }
-                        }, 5967: (ss, Qs, fs) => {
-                          fs.d(Qs, {
-                            d: () => ls
+                        }, 6003: (xx, Hx, Ox) => {
+                          Ox.d(Hx, {
+                            d: () => Jx
                           });
-                          var Ts = fs(53),
-                            ws = fs(340),
-                            Ds = fs(2137),
-                            Ks = fs(1357);
+                          var rx = Ox(64),
+                            Kx = Ox(390),
+                            hx = Ox(2302),
+                            cx = Ox(1484);
 
-                          function ls(ss) {
+                          function Jx(xx) {
                             let {
-                              text: Qs
-                            } = ss;
-                            const fs = [];
-                            let ls = "";
-                            return (0, ws.sc)(Qs).forEach(((ss, Qs) => {
-                              if ("string" === typeof ss || !(0, Ds.f)(ss.icon)) return void(ls += "string" === typeof ss ? ss : ss.icon);
-                              const ws = Math.max(0, ls.trimEnd().search(/\S{1,12}$/));
-                              fs.push((0, Ks.jsxs)(Ts.Fragment, {
-                                children: [ls.slice(0, ws), (0, Ks.jsxs)("span", {
+                              text: Hx
+                            } = xx;
+                            const Ox = [];
+                            let Jx = "";
+                            return (0, Kx._b)(Hx).forEach(((xx, Hx) => {
+                              if ("string" === typeof xx || !(0, hx.e)(xx.icon)) return void(Jx += "string" === typeof xx ? xx : xx.icon);
+                              const Kx = Math.max(0, Jx.trimEnd().search(/\S{1,12}$/));
+                              Ox.push((0, cx.jsxs)(rx.Fragment, {
+                                children: [Jx.slice(0, Kx), (0, cx.jsxs)("span", {
                                   className: "InlineIconTextGlue",
-                                  children: [ls.slice(ws), (0, Ks.jsx)("span", {
+                                  children: [Jx.slice(Kx), (0, cx.jsx)("span", {
                                     className: "InlineIconTextIcon",
                                     role: "img",
-                                    "aria-label": ss.icon,
-                                    children: (0, Ks.jsx)(Ds.e, {
-                                      itemName: ss.icon,
+                                    "aria-label": xx.icon,
+                                    children: (0, cx.jsx)(hx.b, {
+                                      itemName: xx.icon,
                                       amount: 0
                                     })
                                   })]
                                 })]
-                              }, Qs)), ls = ""
-                            })), fs.push(ls), (0, Ks.jsx)(Ks.Fragment, {
-                              children: fs
+                              }, Hx)), Jx = ""
+                            })), Ox.push(Jx), (0, cx.jsx)(cx.Fragment, {
+                              children: Ox
                             })
                           }
-                        }, 5897: (ss, Qs, fs) => {
-                          fs.d(Qs, {
-                            g: () => es,
-                            d: () => ys
+                        }, 5925: (xx, Hx, Ox) => {
+                          Ox.d(Hx, {
+                            i: () => fx,
+                            e: () => Ax
                           });
-                          var Ts = fs(53),
-                            ws = fs(1600),
-                            Ds = fs(2118),
-                            Ks = fs(5899),
-                            ls = fs(1357);
-                          const Fs = (0, Ts.memo)((function(ss) {
+                          var rx = Ox(64),
+                            Kx = Ox(1770),
+                            hx = Ox(2290),
+                            cx = Ox(5928),
+                            Jx = Ox(1484);
+                          const tx = (0, rx.memo)((function(xx) {
                             let {
-                              initialParameters: Qs
-                            } = ss;
-                            const fs = (0, Ts.useRef)(null),
-                              ws = (0, Ts.useRef)(null),
-                              Fs = (0, Ts.useRef)(0),
-                              vs = (0, Ts.useRef)(null),
-                              Us = Qs.description,
-                              Hs = Qs.Sf,
+                              initialParameters: Hx
+                            } = xx;
+                            const Ox = (0, rx.useRef)(null),
+                              Kx = (0, rx.useRef)(null),
+                              tx = (0, rx.useRef)(0),
+                              Sx = (0, rx.useRef)(null),
+                              Dx = Hx.description,
+                              ox = Hx.ZO,
                               {
-                                scale: as,
-                                rotation: Bs
-                              } = null !== Qs && void 0 !== Qs ? Qs : {},
-                              Os = (0, Ks.f)();
-                            return (0, Ts.useEffect)((() => {
-                              const ss = Os.onFrame((() => {
-                                const ss = Os.getState();
-                                if (!ss.isActive || !fs.current || !ws.current) return;
-                                const Qs = ss.state;
-                                if (fs.current.value = Qs.progress, Qs.clickCount > Fs.current) {
-                                  Fs.current = Qs.clickCount;
-                                  const ss = ws.current;
-                                  ss.classList.add("pulse"), vs.current = setTimeout((() => {
-                                    ss.classList.remove("pulse")
+                                scale: ix,
+                                rotation: Xx
+                              } = null !== Hx && void 0 !== Hx ? Hx : {},
+                              Ix = (0, cx.e)();
+                            return (0, rx.useEffect)((() => {
+                              const xx = Ix.onFrame((() => {
+                                const xx = Ix.getState();
+                                if (!xx.isActive || !Ox.current || !Kx.current) return;
+                                const Hx = xx.state;
+                                if (Ox.current.value = Hx.progress, Hx.clickCount > tx.current) {
+                                  tx.current = Hx.clickCount;
+                                  const xx = Kx.current;
+                                  xx.classList.add("pulse"), Sx.current = setTimeout((() => {
+                                    xx.classList.remove("pulse")
                                   }), 100)
                                 }
                               }));
                               return () => {
-                                clearTimeout(vs.current), ss()
+                                clearTimeout(Sx.current), xx()
                               }
-                            }), [Os]), (0, ls.jsx)(ls.Fragment, {
-                              children: (0, ls.jsxs)("div", {
+                            }), [Ix]), (0, Jx.jsx)(Jx.Fragment, {
+                              children: (0, Jx.jsxs)("div", {
                                 className: "QTEProgressBarWrapper",
                                 style: {
-                                  ...null !== as && {
-                                    "--scale": as
+                                  ...null !== ix && {
+                                    "--scale": ix
                                   },
-                                  ...null !== Bs && {
-                                    "--rotation": `${Bs}deg`
+                                  ...null !== Xx && {
+                                    "--rotation": `${Xx}deg`
                                   }
                                 },
-                                children: [(0, ls.jsx)("progress", {
+                                children: [(0, Jx.jsx)("progress", {
                                   id: "catch",
                                   max: 100,
                                   className: "QTEProgressBar",
-                                  ref: fs
-                                }), (0, ls.jsx)("span", {
+                                  ref: Ox
+                                }), (0, Jx.jsx)("span", {
                                   className: "QTEProgressBarInteractionIndicator",
-                                  ref: ws,
-                                  children: (0, ls.jsx)(Ds.e, {
+                                  ref: Kx,
+                                  children: (0, Jx.jsx)(hx.e, {
                                     text: [{
-                                      icon: Hs
+                                      icon: ox
                                     }]
                                   })
-                                }), (0, ls.jsx)("div", {
+                                }), (0, Jx.jsx)("div", {
                                   className: "QTEProgressBarDescription",
-                                  children: (0, ls.jsx)(Ds.e, {
-                                    text: Us
+                                  children: (0, Jx.jsx)(hx.e, {
+                                    text: Dx
                                   })
                                 })]
                               })
                             })
                           }));
-                          var vs = fs(1165),
-                            Us = fs.n(vs);
-                          const Hs = 2 * Math.PI * 90,
-                            as = (0, Ts.memo)((function(ss) {
+                          var Sx = Ox(1271),
+                            Dx = Ox.n(Sx);
+                          const ox = 2 * Math.PI * 90,
+                            ix = (0, rx.memo)((function(xx) {
                               let {
-                                initialParameters: Qs
-                              } = ss;
-                              const fs = (0, Ts.useRef)(null),
-                                ws = (0, Ts.useRef)(null),
-                                Fs = (0, Ts.useRef)(null),
-                                vs = Qs.label,
-                                as = Qs.icon,
-                                Bs = Qs.fT,
+                                initialParameters: Hx
+                              } = xx;
+                              const Ox = (0, rx.useRef)(null),
+                                Kx = (0, rx.useRef)(null),
+                                tx = (0, rx.useRef)(null),
+                                Sx = Hx.label,
+                                ix = Hx.icon,
+                                Xx = Hx.kO,
                                 {
-                                  scale: Os,
-                                  rotation: As,
-                                  TT: Ms
-                                } = null !== Qs && void 0 !== Qs ? Qs : {},
-                                ys = (0, Ks.f)();
-                              return (0, Ts.useEffect)((() => {
-                                const ss = ys.onFrame((() => {
-                                  var ss, Qs;
-                                  const Ts = ys.getState();
-                                  if (!Ts.isActive || !ws.current) return;
-                                  const Ds = Ts.state,
-                                    Ks = null !== (ss = Ds.timeRemaining) && void 0 !== ss ? ss : 0,
-                                    ls = null !== (Qs = Ds.QT) && void 0 !== Qs ? Qs : 1,
-                                    vs = Hs * (1 - Ks / ls);
-                                  ws.current.style.strokeDashoffset = `${vs}`, fs.current && (fs.current.style.opacity = Ks > 0 ? "1" : "0"), Fs.current && Bs && (Fs.current.textContent = `${(Ks/1e3).toFixed(1)}s`)
+                                  scale: Ix,
+                                  rotation: jx,
+                                  yO: Nx
+                                } = null !== Hx && void 0 !== Hx ? Hx : {},
+                                Ax = (0, cx.e)();
+                              return (0, rx.useEffect)((() => {
+                                const xx = Ax.onFrame((() => {
+                                  var xx, Hx;
+                                  const rx = Ax.getState();
+                                  if (!rx.isActive || !Kx.current) return;
+                                  const hx = rx.state,
+                                    cx = null !== (xx = hx.timeRemaining) && void 0 !== xx ? xx : 0,
+                                    Jx = null !== (Hx = hx.CO) && void 0 !== Hx ? Hx : 1,
+                                    Sx = ox * (1 - cx / Jx);
+                                  Kx.current.style.strokeDashoffset = `${Sx}`, Ox.current && (Ox.current.style.opacity = cx > 0 ? "1" : "0"), tx.current && Xx && (tx.current.textContent = `${(cx/1e3).toFixed(1)}s`)
                                 }));
                                 return () => {
-                                  ss()
+                                  xx()
                                 }
-                              }), [ys, Bs]), (0, ls.jsxs)("div", {
+                              }), [Ax, Xx]), (0, Jx.jsxs)("div", {
                                 className: "QTETimedClick",
-                                ref: fs,
+                                ref: Ox,
                                 style: {
-                                  ...null !== Os && {
-                                    "--scale": Os
+                                  ...null !== Ix && {
+                                    "--scale": Ix
                                   },
-                                  ...null !== As && {
-                                    "--rotation": `${As}deg`
+                                  ...null !== jx && {
+                                    "--rotation": `${jx}deg`
                                   }
                                 },
-                                children: [(0, ls.jsxs)("div", {
+                                children: [(0, Jx.jsxs)("div", {
                                   className: "QTETimedClickCircleContainer",
-                                  children: [(0, ls.jsxs)("svg", {
+                                  children: [(0, Jx.jsxs)("svg", {
                                     className: "QTETimedClickCircularProgress",
                                     viewBox: "0 0 200 200",
-                                    children: [(0, ls.jsx)("circle", {
+                                    children: [(0, Jx.jsx)("circle", {
                                       className: "QTETimedClickProgressTrack",
                                       cx: "100",
                                       cy: "100",
                                       r: 90,
                                       fill: "none",
                                       strokeWidth: "12"
-                                    }), (0, ls.jsx)("circle", {
+                                    }), (0, Jx.jsx)("circle", {
                                       className: "QTETimedClickProgressArc",
                                       cx: "100",
                                       cy: "100",
@@ -6290,80 +6290,80 @@ export const modules = {
                                       fill: "none",
                                       strokeWidth: "12",
                                       strokeLinecap: "square",
-                                      strokeDasharray: Hs,
-                                      ref: ws
+                                      strokeDasharray: ox,
+                                      ref: Kx
                                     })]
-                                  }), (0, ls.jsx)("div", {
+                                  }), (0, Jx.jsx)("div", {
                                     className: "QTETimedClickCenterContent",
-                                    children: (0, ls.jsx)(Ds.e, {
+                                    children: (0, Jx.jsx)(hx.e, {
                                       text: [{
-                                        icon: as
+                                        icon: ix
                                       }],
-                                      className: Us()("QTETimedClickInnerText", {
-                                        QTETimedClickBreathe: Ms
+                                      className: Dx()("QTETimedClickInnerText", {
+                                        QTETimedClickBreathe: Nx
                                       })
                                     })
                                   })]
-                                }), (0, ls.jsxs)("div", {
+                                }), (0, Jx.jsxs)("div", {
                                   className: "QTETimedClickRightTextContainer",
-                                  children: [(0, ls.jsx)(Ds.e, {
-                                    text: vs,
+                                  children: [(0, Jx.jsx)(hx.e, {
+                                    text: Sx,
                                     className: "QTETimedClickLabelText"
-                                  }), Bs && (0, ls.jsx)("span", {
+                                  }), Xx && (0, Jx.jsx)("span", {
                                     className: "QTETimedClickTimeText",
-                                    ref: Fs
+                                    ref: tx
                                   })]
                                 })]
                               })
                             })),
-                            Bs = (0, Ts.memo)((function(ss) {
+                            Xx = (0, rx.memo)((function(xx) {
                               let {
-                                initialParameters: Qs
-                              } = ss;
-                              const fs = (0, Ts.useRef)(null),
-                                ws = (0, Ts.useRef)(null),
-                                Fs = (0, Ts.useRef)(null),
-                                vs = (0, Ts.useRef)(!1),
-                                Us = Qs.description,
-                                Hs = null === Qs || void 0 === Qs ? void 0 : Qs.icon,
-                                as = (0, Ks.f)();
-                              return (0, Ts.useEffect)((() => {
-                                const ss = as.onFrame((() => {
-                                  const ss = as.getState();
-                                  if (!ss.isActive) return;
-                                  const Qs = ss.state;
-                                  if (fs.current) {
-                                    const ss = 100 * (Qs.catchZonePosition - Qs.DT / 2);
-                                    fs.current.style.left = `${ss}%`, fs.current.style.width = 100 * Qs.DT + "%", Qs.isCatching !== vs.current && (vs.current = Qs.isCatching, Qs.isCatching ? fs.current.classList.add("catching") : fs.current.classList.remove("catching"))
+                                initialParameters: Hx
+                              } = xx;
+                              const Ox = (0, rx.useRef)(null),
+                                Kx = (0, rx.useRef)(null),
+                                tx = (0, rx.useRef)(null),
+                                Sx = (0, rx.useRef)(!1),
+                                Dx = Hx.description,
+                                ox = null === Hx || void 0 === Hx ? void 0 : Hx.icon,
+                                ix = (0, cx.e)();
+                              return (0, rx.useEffect)((() => {
+                                const xx = ix.onFrame((() => {
+                                  const xx = ix.getState();
+                                  if (!xx.isActive) return;
+                                  const Hx = xx.state;
+                                  if (Ox.current) {
+                                    const xx = 100 * (Hx.catchZonePosition - Hx.Hr / 2);
+                                    Ox.current.style.left = `${xx}%`, Ox.current.style.width = 100 * Hx.Hr + "%", Hx.isCatching !== Sx.current && (Sx.current = Hx.isCatching, Hx.isCatching ? Ox.current.classList.add("catching") : Ox.current.classList.remove("catching"))
                                   }
-                                  ws.current && (ws.current.style.left = 100 * Qs.moverPosition + "%"), Fs.current && (Fs.current.value = Qs.progress)
+                                  Kx.current && (Kx.current.style.left = 100 * Hx.moverPosition + "%"), tx.current && (tx.current.value = Hx.progress)
                                 }));
                                 return () => {
-                                  ss()
+                                  xx()
                                 }
-                              }), [as]), (0, ls.jsxs)("div", {
+                              }), [ix]), (0, Jx.jsxs)("div", {
                                 className: "QTEGravityBar",
-                                children: [(0, ls.jsx)("div", {
+                                children: [(0, Jx.jsx)("div", {
                                   className: "QTEGravityBarDescription",
-                                  children: (0, ls.jsx)(Ds.e, {
-                                    text: Us
+                                  children: (0, Jx.jsx)(hx.e, {
+                                    text: Dx
                                   })
-                                }), (0, ls.jsx)("progress", {
+                                }), (0, Jx.jsx)("progress", {
                                   max: 100,
                                   className: "QTEGravityBarProgress",
-                                  ref: Fs
-                                }), (0, ls.jsxs)("div", {
+                                  ref: tx
+                                }), (0, Jx.jsxs)("div", {
                                   className: "QTEGravityBarTrack",
-                                  children: [(0, ls.jsx)("div", {
+                                  children: [(0, Jx.jsx)("div", {
                                     className: "QTEGravityBarCatchZone",
-                                    ref: fs
-                                  }), (0, ls.jsx)("div", {
+                                    ref: Ox
+                                  }), (0, Jx.jsx)("div", {
                                     className: "QTEGravityBarMover",
-                                    ref: ws,
-                                    children: (0, ls.jsx)("span", {
-                                      children: Hs && (0, ls.jsx)(Ds.e, {
+                                    ref: Kx,
+                                    children: (0, Jx.jsx)("span", {
+                                      children: ox && (0, Jx.jsx)(hx.e, {
                                         text: [{
-                                          icon: Hs,
+                                          icon: ox,
                                           style: {
                                             fontSize: "4rem"
                                           }
@@ -6374,782 +6374,782 @@ export const modules = {
                                 })]
                               })
                             }));
-                          var Os = fs(641);
-                          const As = (0, Ts.memo)((function(ss) {
+                          var Ix = Ox(730);
+                          const jx = (0, rx.memo)((function(xx) {
                               let {
-                                initialParameters: Qs
-                              } = ss;
-                              const fs = (0, Ts.useRef)(null),
-                                ws = Qs.label,
-                                Fs = Qs.aT,
+                                initialParameters: Hx
+                              } = xx;
+                              const Ox = (0, rx.useRef)(null),
+                                Kx = Hx.label,
+                                tx = Hx.Sr,
                                 {
-                                  icon: vs,
-                                  scale: Us,
-                                  rotation: Hs
-                                } = null !== Qs && void 0 !== Qs ? Qs : {},
-                                as = 100 * (.5 - Fs / 2),
-                                Bs = 100 * Fs,
-                                As = (0, Ks.f)();
-                              return (0, Ts.useEffect)((() => {
-                                const ss = As.onFrame((() => {
-                                  const ss = As.getState();
-                                  if (!ss.isActive || !fs.current) return;
-                                  const Qs = ss.state;
-                                  fs.current.style.left = 100 * Qs.markerPosition + "%"
+                                  icon: Sx,
+                                  scale: Dx,
+                                  rotation: ox
+                                } = null !== Hx && void 0 !== Hx ? Hx : {},
+                                ix = 100 * (.5 - tx / 2),
+                                Xx = 100 * tx,
+                                jx = (0, cx.e)();
+                              return (0, rx.useEffect)((() => {
+                                const xx = jx.onFrame((() => {
+                                  const xx = jx.getState();
+                                  if (!xx.isActive || !Ox.current) return;
+                                  const Hx = xx.state;
+                                  Ox.current.style.left = 100 * Hx.markerPosition + "%"
                                 }));
                                 return () => {
-                                  ss()
+                                  xx()
                                 }
-                              }), [As]), (0, ls.jsxs)("div", {
+                              }), [jx]), (0, Jx.jsxs)("div", {
                                 className: "QTEPrecisionBarWrapper",
                                 style: {
-                                  ...!(0, Os.O)(Us) && {
-                                    "--scale": Us
+                                  ...!(0, Ix.O)(Dx) && {
+                                    "--scale": Dx
                                   },
-                                  ...!(0, Os.O)(Hs) && {
-                                    "--rotation": `${Hs}deg`
+                                  ...!(0, Ix.O)(ox) && {
+                                    "--rotation": `${ox}deg`
                                   }
                                 },
-                                children: [vs && (0, ls.jsx)(Ds.e, {
+                                children: [Sx && (0, Jx.jsx)(hx.e, {
                                   text: [{
-                                    icon: vs
+                                    icon: Sx
                                   }],
                                   className: "QTEPrecisionBarIcon"
-                                }), (0, ls.jsxs)("div", {
+                                }), (0, Jx.jsxs)("div", {
                                   className: "QTEPrecisionBarTrack",
-                                  children: [(0, ls.jsx)("div", {
+                                  children: [(0, Jx.jsx)("div", {
                                     className: "QTEPrecisionBarSuccessZone",
                                     style: {
-                                      left: `${as}%`,
-                                      width: `${Bs}%`
+                                      left: `${ix}%`,
+                                      width: `${Xx}%`
                                     }
-                                  }), (0, ls.jsx)("div", {
+                                  }), (0, Jx.jsx)("div", {
                                     className: "QTEPrecisionBarMarker",
-                                    ref: fs
+                                    ref: Ox
                                   })]
-                                }), (0, ls.jsx)("div", {
+                                }), (0, Jx.jsx)("div", {
                                   className: "QTEPrecisionBarLabel",
-                                  children: (0, ls.jsx)(Ds.e, {
-                                    text: ws
+                                  children: (0, Jx.jsx)(hx.e, {
+                                    text: Kx
                                   })
                                 })]
                               })
                             })),
-                            Ms = (0, Ts.memo)((function(ss) {
+                            Nx = (0, rx.memo)((function(xx) {
                               let {
-                                initialParameters: Qs
-                              } = ss;
-                              const fs = (0, Ts.useRef)(null),
-                                [ws, Fs] = (0, Ts.useState)((() => new Array(Qs.AT).fill("pending"))),
-                                [vs, Us] = (0, Ts.useState)((() => {
-                                  const ss = Qs.eT;
-                                  return (0, Os.O)(ss) || ss <= 0 ? [] : new Array(ss).fill("pending")
+                                initialParameters: Hx
+                              } = xx;
+                              const Ox = (0, rx.useRef)(null),
+                                [Kx, tx] = (0, rx.useState)((() => new Array(Hx.ir).fill("pending"))),
+                                [Sx, Dx] = (0, rx.useState)((() => {
+                                  const xx = Hx.jr;
+                                  return (0, Ix.O)(xx) || xx <= 0 ? [] : new Array(xx).fill("pending")
                                 })),
-                                Hs = Qs.label,
+                                ox = Hx.label,
                                 {
-                                  icon: as
-                                } = Qs,
-                                Bs = (0, Ts.useRef)(0),
-                                As = (0, Ts.useRef)(0),
-                                Ms = (0, Ts.useRef)([]),
-                                ys = (0, Ks.f)();
-                              return (0, Ts.useEffect)((() => {
-                                const ss = ys.onFrame((() => {
-                                  const ss = ys.getState();
-                                  if (!ss.isActive || !fs.current) return;
-                                  const Qs = ss.state,
-                                    Ts = 30 + 60 * Qs.outerCircleProgress;
-                                  if (fs.current.setAttribute("r", String(Ts)), !0 === Qs.lastClickResult && Qs.successes > Bs.current) {
-                                    fs.current.classList.remove("QTERhythmClickOuterCircle--miss"), fs.current.classList.add("QTERhythmClickOuterCircle--hit");
-                                    const ss = setTimeout((() => {
-                                      var ss;
-                                      null === (ss = fs.current) || void 0 === ss || ss.classList.remove("QTERhythmClickOuterCircle--hit")
+                                  icon: ix
+                                } = Hx,
+                                Xx = (0, rx.useRef)(0),
+                                jx = (0, rx.useRef)(0),
+                                Nx = (0, rx.useRef)([]),
+                                Ax = (0, cx.e)();
+                              return (0, rx.useEffect)((() => {
+                                const xx = Ax.onFrame((() => {
+                                  const xx = Ax.getState();
+                                  if (!xx.isActive || !Ox.current) return;
+                                  const Hx = xx.state,
+                                    rx = 30 + 60 * Hx.outerCircleProgress;
+                                  if (Ox.current.setAttribute("r", String(rx)), !0 === Hx.lastClickResult && Hx.successes > Xx.current) {
+                                    Ox.current.classList.remove("QTERhythmClickOuterCircle--miss"), Ox.current.classList.add("QTERhythmClickOuterCircle--hit");
+                                    const xx = setTimeout((() => {
+                                      var xx;
+                                      null === (xx = Ox.current) || void 0 === xx || xx.classList.remove("QTERhythmClickOuterCircle--hit")
                                     }), 200);
-                                    Ms.current.push(ss)
-                                  } else if (!1 === Qs.lastClickResult && Qs.misses > As.current) {
-                                    fs.current.classList.remove("QTERhythmClickOuterCircle--hit"), fs.current.classList.add("QTERhythmClickOuterCircle--miss");
-                                    const ss = setTimeout((() => {
-                                      var ss;
-                                      null === (ss = fs.current) || void 0 === ss || ss.classList.remove("QTERhythmClickOuterCircle--miss")
+                                    Nx.current.push(xx)
+                                  } else if (!1 === Hx.lastClickResult && Hx.misses > jx.current) {
+                                    Ox.current.classList.remove("QTERhythmClickOuterCircle--hit"), Ox.current.classList.add("QTERhythmClickOuterCircle--miss");
+                                    const xx = setTimeout((() => {
+                                      var xx;
+                                      null === (xx = Ox.current) || void 0 === xx || xx.classList.remove("QTERhythmClickOuterCircle--miss")
                                     }), 200);
-                                    Ms.current.push(ss)
+                                    Nx.current.push(xx)
                                   }
-                                  Qs.successes === Bs.current && Qs.misses === As.current || (Bs.current = Qs.successes, As.current = Qs.misses, Fs((ss => {
-                                    const fs = [...ss];
-                                    for (let Ts = 0; Ts < Qs.AT; Ts++) fs[Ts] = Ts < Qs.successes ? "success" : "pending";
-                                    return fs
-                                  })), Us((ss => {
-                                    if (0 === ss.length) return ss;
-                                    const fs = [...ss];
-                                    for (let Ts = 0; Ts < fs.length; Ts++) fs[Ts] = Ts < Qs.misses ? "miss" : "pending";
-                                    return fs
+                                  Hx.successes === Xx.current && Hx.misses === jx.current || (Xx.current = Hx.successes, jx.current = Hx.misses, tx((xx => {
+                                    const Ox = [...xx];
+                                    for (let rx = 0; rx < Hx.ir; rx++) Ox[rx] = rx < Hx.successes ? "success" : "pending";
+                                    return Ox
+                                  })), Dx((xx => {
+                                    if (0 === xx.length) return xx;
+                                    const Ox = [...xx];
+                                    for (let rx = 0; rx < Ox.length; rx++) Ox[rx] = rx < Hx.misses ? "miss" : "pending";
+                                    return Ox
                                   })))
                                 }));
                                 return () => {
-                                  ss();
-                                  for (const ss of Ms.current) clearTimeout(ss);
-                                  Ms.current = []
+                                  xx();
+                                  for (const xx of Nx.current) clearTimeout(xx);
+                                  Nx.current = []
                                 }
-                              }), [ys]), (0, ls.jsxs)("div", {
+                              }), [Ax]), (0, Jx.jsxs)("div", {
                                 className: "QTERhythmClickWrapper",
-                                children: [(0, ls.jsx)("div", {
+                                children: [(0, Jx.jsx)("div", {
                                   className: "QTERhythmClickProgress",
-                                  children: ws.map(((ss, Qs) => (0, ls.jsx)("div", {
-                                    className: "QTERhythmClickDot" + ("success" === ss ? " QTERhythmClickDot--success" : " QTERhythmClickDot--pendingSuccess")
-                                  }, Qs)))
-                                }), (0, ls.jsxs)("div", {
+                                  children: Kx.map(((xx, Hx) => (0, Jx.jsx)("div", {
+                                    className: "QTERhythmClickDot" + ("success" === xx ? " QTERhythmClickDot--success" : " QTERhythmClickDot--pendingSuccess")
+                                  }, Hx)))
+                                }), (0, Jx.jsxs)("div", {
                                   className: "QTERhythmClickCircleContainer",
-                                  children: [(0, ls.jsxs)("svg", {
+                                  children: [(0, Jx.jsxs)("svg", {
                                     className: "QTERhythmClickSvg",
                                     viewBox: "0 0 200 200",
-                                    children: [(0, ls.jsx)("circle", {
+                                    children: [(0, Jx.jsx)("circle", {
                                       className: "QTERhythmClickInnerCircle",
                                       cx: "100",
                                       cy: "100",
                                       r: 30
-                                    }), (0, ls.jsx)("circle", {
+                                    }), (0, Jx.jsx)("circle", {
                                       className: "QTERhythmClickOuterCircle",
                                       cx: "100",
                                       cy: "100",
                                       r: 90,
-                                      ref: fs
+                                      ref: Ox
                                     })]
-                                  }), as && (0, ls.jsx)("div", {
+                                  }), ix && (0, Jx.jsx)("div", {
                                     className: "QTERhythmClickCenterContent",
-                                    children: (0, ls.jsx)(Ds.e, {
+                                    children: (0, Jx.jsx)(hx.e, {
                                       text: [{
-                                        icon: as
+                                        icon: ix
                                       }],
                                       className: "QTERhythmClickIcon"
                                     })
                                   })]
-                                }), vs.length > 0 && (0, ls.jsx)("div", {
+                                }), Sx.length > 0 && (0, Jx.jsx)("div", {
                                   className: "QTERhythmClickProgress",
-                                  children: vs.map(((ss, Qs) => (0, ls.jsx)("div", {
-                                    className: "QTERhythmClickDot" + ("miss" === ss ? " QTERhythmClickDot--miss" : " QTERhythmClickDot--pendingMiss")
-                                  }, Qs)))
-                                }), (0, ls.jsx)("div", {
+                                  children: Sx.map(((xx, Hx) => (0, Jx.jsx)("div", {
+                                    className: "QTERhythmClickDot" + ("miss" === xx ? " QTERhythmClickDot--miss" : " QTERhythmClickDot--pendingMiss")
+                                  }, Hx)))
+                                }), (0, Jx.jsx)("div", {
                                   className: "QTERhythmClickLabel",
-                                  children: (0, ls.jsx)(Ds.e, {
-                                    text: Hs
+                                  children: (0, Jx.jsx)(hx.e, {
+                                    text: ox
                                   })
                                 })]
                               })
                             }));
 
-                          function ys(ss) {
+                          function Ax(xx) {
                             let {
-                              qte: Qs
-                            } = ss;
-                            switch (Qs.type) {
+                              qte: Hx
+                            } = xx;
+                            switch (Hx.type) {
                               case "progressBar":
-                                return (0, ls.jsx)(Fs, {
-                                  initialParameters: Qs.parameters
+                                return (0, Jx.jsx)(tx, {
+                                  initialParameters: Hx.parameters
                                 });
                               case "timedClick":
-                                return (0, ls.jsx)(as, {
-                                  initialParameters: Qs.parameters
+                                return (0, Jx.jsx)(ix, {
+                                  initialParameters: Hx.parameters
                                 });
                               case "gravityBar":
-                                return (0, ls.jsx)(Bs, {
-                                  initialParameters: Qs.parameters
+                                return (0, Jx.jsx)(Xx, {
+                                  initialParameters: Hx.parameters
                                 });
                               case "precisionBar":
-                                return (0, ls.jsx)(As, {
-                                  initialParameters: Qs.parameters
+                                return (0, Jx.jsx)(jx, {
+                                  initialParameters: Hx.parameters
                                 });
                               case "rhythmClick":
-                                return (0, ls.jsx)(Ms, {
-                                  initialParameters: Qs.parameters
+                                return (0, Jx.jsx)(Nx, {
+                                  initialParameters: Hx.parameters
                                 });
                               default:
                                 return console.warn("Unknown QTE type"), null
                             }
                           }
-                          const es = (0, Ts.memo)((function() {
-                            const [ss, Qs] = (0, Ts.useState)({
+                          const fx = (0, rx.memo)((function() {
+                            const [xx, Hx] = (0, rx.useState)({
                               type: null,
                               parameters: null,
                               state: null,
                               isActive: !1
                             });
-                            return (0, ws.f)("qteStateUpdated", (ss => {
-                              Qs(ss)
-                            })), ss.isActive && ss.type ? (0, ls.jsx)("div", {
+                            return (0, Kx.e)("qteStateUpdated", (xx => {
+                              Hx(xx)
+                            })), xx.isActive && xx.type ? (0, Jx.jsx)("div", {
                               className: "QTE",
                               "data-camera-keeper": "",
-                              children: (0, ls.jsx)(ys, {
-                                qte: ss
+                              children: (0, Jx.jsx)(Ax, {
+                                qte: xx
                               })
                             }) : null
                           }))
-                        }, 5899: (ss, Qs, fs) => {
-                          fs.d(Qs, {
-                            d: () => ls,
-                            f: () => Fs
+                        }, 5928: (xx, Hx, Ox) => {
+                          Ox.d(Hx, {
+                            d: () => Jx,
+                            e: () => tx
                           });
-                          var Ts = fs(53),
-                            ws = fs(1380),
-                            Ds = fs(5905);
-                          const Ks = {
-                              getState: () => Ds.b.getCurrentState(),
-                              onFrame: ws.K
+                          var rx = Ox(64),
+                            Kx = Ox(1510),
+                            hx = Ox(5930);
+                          const cx = {
+                              getState: () => hx.b.getCurrentState(),
+                              onFrame: Kx.H
                             },
-                            ls = (0, Ts.createContext)(Ks);
+                            Jx = (0, rx.createContext)(cx);
 
-                          function Fs() {
-                            return (0, Ts.useContext)(ls)
+                          function tx() {
+                            return (0, rx.useContext)(Jx)
                           }
-                        }, 5969: (ss, Qs, fs) => {
-                          fs.d(Qs, {
-                            e: () => ps,
-                            g: () => Is
+                        }, 6011: (xx, Hx, Ox) => {
+                          Ox.d(Hx, {
+                            c: () => sx,
+                            e: () => mx
                           });
-                          var Ts = fs(5971),
-                            ws = fs(340);
-                          const Ds = 120,
-                            Ks = 260,
-                            ls = 1.15,
-                            Fs = 1.2,
-                            vs = 2,
-                            Us = 1.08,
-                            Hs = .8,
-                            as = .95,
-                            Bs = 8,
-                            Os = "[\"')\\]\u300d\u300f\uff09]*",
-                            As = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${Os}$`),
-                            Ms = new RegExp(`[?\uff1f]${Os}$`),
-                            ys = new RegExp(`[!\uff01]${Os}$`),
-                            es = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
-                            ns = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
-                            Ns = new RegExp(`[${ns}]`),
-                            cs = new RegExp(`[${ns}]|[^${ns}]+`, "g"),
-                            Gs = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
+                          var rx = Ox(6013),
+                            Kx = Ox(390);
+                          const hx = 120,
+                            cx = 260,
+                            Jx = 1.15,
+                            tx = 1.2,
+                            Sx = 2,
+                            Dx = 1.08,
+                            ox = .8,
+                            ix = .95,
+                            Xx = 8,
+                            Ix = "[\"')\\]\u300d\u300f\uff09]*",
+                            jx = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${Ix}$`),
+                            Nx = new RegExp(`[?\uff1f]${Ix}$`),
+                            Ax = new RegExp(`[!\uff01]${Ix}$`),
+                            fx = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
+                            Tx = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
+                            ax = new RegExp(`[${Tx}]`),
+                            Px = new RegExp(`[${Tx}]|[^${Tx}]+`, "g"),
+                            zx = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
 
-                          function Cs(ss) {
-                            let Qs = 2166136261;
-                            for (let fs = 0; fs < ss.length; fs++) Qs ^= ss.charCodeAt(fs), Qs = Math.imul(Qs, 16777619);
-                            return (Qs >>> 0) / 4294967295 * 2 - 1
+                          function Wx(xx) {
+                            let Hx = 2166136261;
+                            for (let Ox = 0; Ox < xx.length; Ox++) Hx ^= xx.charCodeAt(Ox), Hx = Math.imul(Hx, 16777619);
+                            return (Hx >>> 0) / 4294967295 * 2 - 1
                           }
 
-                          function ks(ss) {
-                            var Qs;
-                            if (Ns.test(ss)) return 1;
-                            const fs = ss.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
-                              Ts = fs.replace(/[^0-9]/g, "");
-                            if (Ts.length > 0 && !/\p{L}/u.test(fs)) return Math.min(Ts.length, 4);
-                            const ws = null !== (Qs = fs.match(Gs)) && void 0 !== Qs ? Qs : [];
-                            if (0 === ws.length) {
-                              var Ds, Ks;
-                              const ss = null !== (Ds = null === (Ks = fs.match(/\p{L}/gu)) || void 0 === Ks ? void 0 : Ks.length) && void 0 !== Ds ? Ds : 0;
-                              return 0 === ss ? 0 : Math.min(Math.max(1, Math.round(ss / 2.5)), Bs)
+                          function Yx(xx) {
+                            var Hx;
+                            if (ax.test(xx)) return 1;
+                            const Ox = xx.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
+                              rx = Ox.replace(/[^0-9]/g, "");
+                            if (rx.length > 0 && !/\p{L}/u.test(Ox)) return Math.min(rx.length, 4);
+                            const Kx = null !== (Hx = Ox.match(zx)) && void 0 !== Hx ? Hx : [];
+                            if (0 === Kx.length) {
+                              var hx, cx;
+                              const xx = null !== (hx = null === (cx = Ox.match(/\p{L}/gu)) || void 0 === cx ? void 0 : cx.length) && void 0 !== hx ? hx : 0;
+                              return 0 === xx ? 0 : Math.min(Math.max(1, Math.round(xx / 2.5)), Xx)
                             }
-                            const ls = fs.replace(/[^\p{L}]/gu, ""),
-                              Fs = ws.length > 1 && "e" === ws.at(-1) && ls.endsWith("e") && !ls.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(ss.replace(/[^\p{L}]/gu, ""));
-                            return Math.min(ws.length - (Fs ? 1 : 0), Bs)
+                            const Jx = Ox.replace(/[^\p{L}]/gu, ""),
+                              tx = Kx.length > 1 && "e" === Kx.at(-1) && Jx.endsWith("e") && !Jx.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(xx.replace(/[^\p{L}]/gu, ""));
+                            return Math.min(Kx.length - (tx ? 1 : 0), Xx)
                           }
 
-                          function hs(ss) {
-                            return ss.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
+                          function Fx(xx) {
+                            return xx.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
                           }
 
-                          function Zs(ss) {
-                            const Qs = ss.replace(/[^\p{L}]/gu, "");
-                            return Qs.length >= 2 && Qs === Qs.toUpperCase() && Qs !== Qs.toLowerCase()
+                          function ux(xx) {
+                            const Hx = xx.replace(/[^\p{L}]/gu, "");
+                            return Hx.length >= 2 && Hx === Hx.toUpperCase() && Hx !== Hx.toLowerCase()
                           }
 
-                          function Ls(ss, Qs) {
-                            var fs;
-                            const Bs = Qs && (0, Ts.n)(Qs),
-                              Os = null !== (fs = null === Bs || void 0 === Bs ? void 0 : Bs.syllableMs) && void 0 !== fs ? fs : Ts.d,
-                              ns = function(ss) {
-                                const Qs = [];
-                                for (const Ts of (0, ws.sc)(ss))
-                                  if ("string" === typeof Ts)
-                                    for (const ss of Ts.split(/(\s+)/)) {
-                                      if ("" === ss) continue;
-                                      if (/^\s+$/.test(ss)) {
-                                        Qs.push({
+                          function dx(xx, Hx) {
+                            var Ox;
+                            const Xx = Hx && (0, rx.l)(Hx),
+                              Ix = null !== (Ox = null === Xx || void 0 === Xx ? void 0 : Xx.syllableMs) && void 0 !== Ox ? Ox : rx.e,
+                              Tx = function(xx) {
+                                const Hx = [];
+                                for (const rx of (0, Kx._b)(xx))
+                                  if ("string" === typeof rx)
+                                    for (const xx of rx.split(/(\s+)/)) {
+                                      if ("" === xx) continue;
+                                      if (/^\s+$/.test(xx)) {
+                                        Hx.push({
                                           kind: "space",
-                                          text: ss
+                                          text: xx
                                         });
                                         continue
                                       }
-                                      if (!Ns.test(ss)) {
-                                        Qs.push({
+                                      if (!ax.test(xx)) {
+                                        Hx.push({
                                           kind: "word",
-                                          text: ss,
+                                          text: xx,
                                           delayMs: 0
                                         });
                                         continue
                                       }
-                                      let Ts = !0;
-                                      for (const ws of null !== (fs = ss.match(cs)) && void 0 !== fs ? fs : []) {
-                                        var fs;
-                                        const ss = Qs.at(-1);
-                                        Ts || "word" !== (null === ss || void 0 === ss ? void 0 : ss.kind) || Ns.test(ws) || /[\p{L}\p{N}]/u.test(ws) ? (Ts || Qs.push({
+                                      let rx = !0;
+                                      for (const Kx of null !== (Ox = xx.match(Px)) && void 0 !== Ox ? Ox : []) {
+                                        var Ox;
+                                        const xx = Hx.at(-1);
+                                        rx || "word" !== (null === xx || void 0 === xx ? void 0 : xx.kind) || ax.test(Kx) || /[\p{L}\p{N}]/u.test(Kx) ? (rx || Hx.push({
                                           kind: "space",
                                           text: "\u200b"
-                                        }), Qs.push({
+                                        }), Hx.push({
                                           kind: "word",
-                                          text: ws,
+                                          text: Kx,
                                           delayMs: 0
-                                        }), Ts = !1) : ss.text += ws
+                                        }), rx = !1) : xx.text += Kx
                                       }
-                                    } else Qs.push({
+                                    } else Hx.push({
                                       kind: "icon",
-                                      text: Ts.icon,
+                                      text: rx.icon,
                                       delayMs: 0
                                     });
-                                return Qs
-                              }(ss),
-                              Gs = [];
-                            let Ls = [];
-                            for (const Ts of ns) "space" !== Ts.kind && (Ls.push(Ts), As.test(Ts.text) && (Gs.push(Ls), Ls = []));
-                            Gs.push(Ls);
-                            const ds = [];
-                            let ts = 0;
-                            for (const Ts of Gs) {
-                              var rs, us;
-                              const ss = null !== (rs = null === (us = Ts.at(-1)) || void 0 === us ? void 0 : us.text) && void 0 !== rs ? rs : "",
-                                Qs = Ms.test(ss),
-                                fs = ys.test(ss),
-                                ws = Ts.map((ss => "word" === ss.kind ? ks(ss.text) : 1)),
-                                ns = ws.findLastIndex((ss => ss > 0));
-                              for (const [Ms, ys] of Ts.entries()) {
-                                const ss = "word" === ys.kind,
-                                  Ts = ws[Ms];
-                                ys.delayMs = ts;
-                                for (let ws = 0; Bs && ws < Ts; ws++) {
+                                return Hx
+                              }(xx),
+                              zx = [];
+                            let dx = [];
+                            for (const rx of Tx) "space" !== rx.kind && (dx.push(rx), jx.test(rx.text) && (zx.push(dx), dx = []));
+                            zx.push(dx);
+                            const Gx = [];
+                            let bx = 0;
+                            for (const rx of zx) {
+                              var Mx, Qx;
+                              const xx = null !== (Mx = null === (Qx = rx.at(-1)) || void 0 === Qx ? void 0 : Qx.text) && void 0 !== Mx ? Mx : "",
+                                Hx = Nx.test(xx),
+                                Ox = Ax.test(xx),
+                                Kx = rx.map((xx => "word" === xx.kind ? Yx(xx.text) : 1)),
+                                Tx = Kx.findLastIndex((xx => xx > 0));
+                              for (const [Nx, Ax] of rx.entries()) {
+                                const xx = "word" === Ax.kind,
+                                  rx = Kx[Nx];
+                                Ax.delayMs = bx;
+                                for (let Kx = 0; Xx && Kx < rx; Kx++) {
                                   const {
-                                    intonation: Ds
-                                  } = Bs;
-                                  let Ks = ns > 0 ? -Ds.declineSemitones * (Ms / ns) : 0;
-                                  Ks += Cs(`${hs(ys.text)}|${ws}`) * Ds.variationSemitones;
-                                  const As = Math.min(1, Ds.variationSemitones);
-                                  let es = Bs.glideSemitones,
-                                    Ns = 1;
-                                  fs && (Ks += Ds.exclaimLiftSemitones, Ns *= ls), Qs && Ms === ns && (Ks += Ds.questionRiseSemitones * (Ts > 1 ? .5 + .5 * ws / (Ts - 1) : 1), ws === Ts - 1 && (es = Math.abs(es) + Ds.questionRiseSemitones / 2)), ss && Zs(ys.text) && (Ks += vs * As, Ns *= Fs), Ts > 1 && 0 === ws && (Ks += Hs * As, Ns *= Us), ds.push({
-                                    atMs: ts + ws * Os,
-                                    semitones: Ks,
-                                    glideSemitones: es,
-                                    durationMs: ws < Ts - 1 ? Math.min(Bs.durationMs, Os * as) : Bs.durationMs,
-                                    level: Ns
+                                    intonation: hx
+                                  } = Xx;
+                                  let cx = Tx > 0 ? -hx.declineSemitones * (Nx / Tx) : 0;
+                                  cx += Wx(`${Fx(Ax.text)}|${Kx}`) * hx.variationSemitones;
+                                  const jx = Math.min(1, hx.variationSemitones);
+                                  let fx = Xx.glideSemitones,
+                                    ax = 1;
+                                  Ox && (cx += hx.exclaimLiftSemitones, ax *= Jx), Hx && Nx === Tx && (cx += hx.questionRiseSemitones * (rx > 1 ? .5 + .5 * Kx / (rx - 1) : 1), Kx === rx - 1 && (fx = Math.abs(fx) + hx.questionRiseSemitones / 2)), xx && ux(Ax.text) && (cx += Sx * jx, ax *= tx), rx > 1 && 0 === Kx && (cx += ox * jx, ax *= Dx), Gx.push({
+                                    atMs: bx + Kx * Ix,
+                                    semitones: cx,
+                                    glideSemitones: fx,
+                                    durationMs: Kx < rx - 1 ? Math.min(Xx.durationMs, Ix * ix) : Xx.durationMs,
+                                    level: ax
                                   })
                                 }
-                                ts += Ts * Os + (As.test(ys.text) ? Ks : es.test(ys.text) ? Ds : 0)
+                                bx += rx * Ix + (jx.test(Ax.text) ? cx : fx.test(Ax.text) ? hx : 0)
                               }
                             }
                             return {
-                              pieces: ns.map((ss => "space" === ss.kind ? ss : "icon" === ss.kind ? {
+                              pieces: Tx.map((xx => "space" === xx.kind ? xx : "icon" === xx.kind ? {
                                 kind: "icon",
-                                icon: ss.text,
-                                delayMs: ss.delayMs
+                                icon: xx.text,
+                                delayMs: xx.delayMs
                               } : {
                                 kind: "word",
-                                text: ss.text,
-                                delayMs: ss.delayMs
+                                text: xx.text,
+                                delayMs: xx.delayMs
                               })),
-                              blips: ds
+                              blips: Gx
                             }
                           }
-                          var ds = fs(1260),
-                            ts = fs(1326),
-                            rs = fs(2153);
+                          var Gx = Ox(1360),
+                            bx = Ox(1430),
+                            Mx = Ox(2320);
 
-                          function us(ss) {
-                            if ("string" === typeof ss) return ss;
-                            const Qs = ts.e.get().getCurrentLanguageCode();
-                            return (0, ds.v)(Qs, ss.translationKey, (0, ds.u)(ss.params, rs.d.shown))
+                          function Qx(xx) {
+                            if ("string" === typeof xx) return xx;
+                            const Hx = bx.f.get().getCurrentLanguageCode();
+                            return (0, Gx.v)(Hx, xx.translationKey, (0, Gx.s)(xx.params, Mx.d.shown))
                           }
 
-                          function Is(ss) {
-                            const Qs = void 0 === ss.voice ? null : (0, Ts.r)(ss.voice),
-                              fs = Qs && (0, Ts.n)(Qs);
+                          function mx(xx) {
+                            const Hx = void 0 === xx.voice ? null : (0, rx.m)(xx.voice),
+                              Ox = Hx && (0, rx.l)(Hx);
                             return {
-                              plan: Ls(us(ss.line), fs),
-                              synth: fs
+                              plan: dx(Qx(xx.line), Ox),
+                              synth: Ox
                             }
                           }
 
-                          function ps(ss) {
-                            const Qs = [];
-                            let fs = [];
-                            for (const [ws, Ds] of ss.entries()) {
-                              var Ts;
-                              "space" === Ds.kind && (" " !== Ds.text || "icon" !== (null === (Ts = ss[ws + 1]) || void 0 === Ts ? void 0 : Ts.kind)) ? (fs.length > 0 && Qs.push(fs), Qs.push([Ds]), fs = []) : fs.push(Ds)
+                          function sx(xx) {
+                            const Hx = [];
+                            let Ox = [];
+                            for (const [Kx, hx] of xx.entries()) {
+                              var rx;
+                              "space" === hx.kind && (" " !== hx.text || "icon" !== (null === (rx = xx[Kx + 1]) || void 0 === rx ? void 0 : rx.kind)) ? (Ox.length > 0 && Hx.push(Ox), Hx.push([hx]), Ox = []) : Ox.push(hx)
                             }
-                            return fs.length > 0 && Qs.push(fs), Qs
+                            return Ox.length > 0 && Hx.push(Ox), Hx
                           }
-                        }, 5980: (ss, Qs, fs) => {
-                          fs.d(Qs, {
-                            c: () => Us,
-                            d: () => Hs
+                        }, 6022: (xx, Hx, Ox) => {
+                          Ox.d(Hx, {
+                            e: () => Dx,
+                            h: () => ox
                           });
-                          var Ts = fs(5988),
-                            ws = fs(20);
-                          const Ds = .25,
-                            Ks = .85,
-                            ls = .02,
-                            Fs = .01;
+                          var rx = Ox(6030),
+                            Kx = Ox(17);
+                          const hx = .25,
+                            cx = .85,
+                            Jx = .02,
+                            tx = .01;
 
-                          function vs(ss, Qs, fs, Ts, ws, Ds, ls) {
+                          function Sx(xx, Hx, Ox, rx, Kx, hx, Jx) {
                             const {
-                              waveform: Fs,
-                              pitchHz: vs,
-                              attackMs: Us,
-                              releaseMs: Hs,
-                              lowpassHz: as
-                            } = fs, Bs = ws + Ts.durationMs / 1e3, Os = vs * 2 ** (Ts.semitones / 12), As = ss.createOscillator();
-                            As.type = Fs, As.frequency.setValueAtTime(Os, ws), As.frequency.exponentialRampToValueAtTime(Os * 2 ** (Ts.glideSemitones / 12), Bs);
-                            const Ms = ws + Math.min(Us, Ts.durationMs) / 1e3,
-                              ys = ss.createGain();
-                            ys.gain.setValueAtTime(0, ws), ys.gain.linearRampToValueAtTime(Ds, Ms), ys.gain.linearRampToValueAtTime(Ds * Ks, Math.max(Ms, Bs - Hs / 1e3)), ys.gain.linearRampToValueAtTime(0, Bs);
-                            const es = [As];
-                            if (null !== as) {
-                              const Qs = ss.createBiquadFilter();
-                              Qs.type = "lowpass", Qs.frequency.value = as, es.push(Qs)
+                              waveform: tx,
+                              pitchHz: Sx,
+                              attackMs: Dx,
+                              releaseMs: ox,
+                              lowpassHz: ix
+                            } = Ox, Xx = Kx + rx.durationMs / 1e3, Ix = Sx * 2 ** (rx.semitones / 12), jx = xx.createOscillator();
+                            jx.type = tx, jx.frequency.setValueAtTime(Ix, Kx), jx.frequency.exponentialRampToValueAtTime(Ix * 2 ** (rx.glideSemitones / 12), Xx);
+                            const Nx = Kx + Math.min(Dx, rx.durationMs) / 1e3,
+                              Ax = xx.createGain();
+                            Ax.gain.setValueAtTime(0, Kx), Ax.gain.linearRampToValueAtTime(hx, Nx), Ax.gain.linearRampToValueAtTime(hx * cx, Math.max(Nx, Xx - ox / 1e3)), Ax.gain.linearRampToValueAtTime(0, Xx);
+                            const fx = [jx];
+                            if (null !== ix) {
+                              const Hx = xx.createBiquadFilter();
+                              Hx.type = "lowpass", Hx.frequency.value = ix, fx.push(Hx)
                             }
-                            es.push(ys, Qs);
-                            for (let Ks = 1; Ks < es.length; Ks++) es[Ks - 1].connect(es[Ks]);
-                            return As.onended = () => {
-                              for (const ss of es.slice(0, -1)) ss.disconnect();
-                              ls()
-                            }, As.start(ws), As.stop(Bs), As
+                            fx.push(Ax, Hx);
+                            for (let cx = 1; cx < fx.length; cx++) fx[cx - 1].connect(fx[cx]);
+                            return jx.onended = () => {
+                              for (const xx of fx.slice(0, -1)) xx.disconnect();
+                              Jx()
+                            }, jx.start(Kx), jx.stop(Xx), jx
                           }
 
-                          function Us(ss, Qs, fs, Ts, ws, Ks) {
-                            if (0 === Ts.length) return Ks(), () => {};
-                            const Us = Ds * fs.volume * ws,
-                              Hs = ss.createGain();
-                            Hs.connect(Qs);
-                            const as = ss.currentTime + ls,
-                              Bs = new Set;
-                            for (const Ds of Ts) {
-                              const Qs = vs(ss, Hs, fs, Ds, as + Ds.atMs / 1e3, Us * Ds.level, (() => {
-                                Bs.delete(Qs), 0 === Bs.size && (Hs.disconnect(), Ks())
+                          function Dx(xx, Hx, Ox, rx, Kx, cx) {
+                            if (0 === rx.length) return cx(), () => {};
+                            const Dx = hx * Ox.volume * Kx,
+                              ox = xx.createGain();
+                            ox.connect(Hx);
+                            const ix = xx.currentTime + Jx,
+                              Xx = new Set;
+                            for (const hx of rx) {
+                              const Hx = Sx(xx, ox, Ox, hx, ix + hx.atMs / 1e3, Dx * hx.level, (() => {
+                                Xx.delete(Hx), 0 === Xx.size && (ox.disconnect(), cx())
                               }));
-                              Bs.add(Qs)
+                              Xx.add(Hx)
                             }
                             return () => {
-                              const Qs = ss.currentTime;
-                              Hs.gain.setTargetAtTime(0, Qs, Fs);
-                              for (const ss of Bs) try {
-                                ss.stop(Qs + 5 * Fs)
+                              const Hx = xx.currentTime;
+                              ox.gain.setTargetAtTime(0, Hx, tx);
+                              for (const xx of Xx) try {
+                                xx.stop(Hx + 5 * tx)
                               } catch {}
                             }
                           }
 
-                          function Hs(ss, Qs) {
-                            var fs;
-                            const Ds = Ts.Howler.ctx,
-                              Ks = Ts.Howler.masterGain;
-                            if (!Ds || !Ks || !ws.d.get("soundOnFromAd")) return () => {};
-                            const ls = Ts.Howler;
-                            return null === (fs = ls._autoResume) || void 0 === fs || fs.call(ls), Us(Ds, Ks, ss, Qs, ws.d.get("soundVolume"), (() => {
-                              var ss;
-                              null === (ss = ls._autoSuspend) || void 0 === ss || ss.call(ls)
+                          function ox(xx, Hx) {
+                            var Ox;
+                            const hx = rx.Howler.ctx,
+                              cx = rx.Howler.masterGain;
+                            if (!hx || !cx || !Kx.b.get("soundOnFromAd")) return () => {};
+                            const Jx = rx.Howler;
+                            return null === (Ox = Jx._autoResume) || void 0 === Ox || Ox.call(Jx), Dx(hx, cx, xx, Hx, Kx.b.get("soundVolume"), (() => {
+                              var xx;
+                              null === (xx = Jx._autoSuspend) || void 0 === xx || xx.call(Jx)
                             }))
                           }
-                        }, 5956: (ss, Qs, fs) => {
-                          fs.d(Qs, {
-                            b: () => ls,
-                            e: () => ws,
-                            h: () => Fs,
-                            k: () => Ks,
-                            l: () => Ds
+                        }, 5988: (xx, Hx, Ox) => {
+                          Ox.d(Hx, {
+                            e: () => Jx,
+                            i: () => Kx,
+                            m: () => tx,
+                            n: () => cx,
+                            o: () => hx
                           });
-                          var Ts = fs(5954);
-                          const ws = {
+                          var rx = Ox(5985);
+                          const Kx = {
                               name: "ChatGPT",
                               url: "https://chatgpt.com/?hints=search&q="
                             },
-                            Ds = {
+                            hx = {
                               name: "Claude",
                               url: "https://claude.ai/new?q="
                             },
-                            Ks = `${Ts.k} lists every page of the Bloxd Code API docs.`;
+                            cx = `${rx.k} lists every page of the Bloxd Code API docs.`;
 
-                          function ls(ss, Qs) {
-                            return `${ss.url}${encodeURIComponent(Qs.toWellFormed())}`
+                          function Jx(xx, Hx) {
+                            return `${xx.url}${encodeURIComponent(Hx.toWellFormed())}`
                           }
 
-                          function Fs(ss) {
-                            const Qs = ls(ws, ss);
-                            return Qs.length <= 3e4 ? {
-                              url: Qs,
+                          function tx(xx) {
+                            const Hx = Jx(Kx, xx);
+                            return Hx.length <= 3e4 ? {
+                              url: Hx,
                               sendsPrompt: !0
                             } : {
-                              url: new URL(ws.url).origin,
+                              url: new URL(Kx.url).origin,
                               sendsPrompt: !1
                             }
                           }
-                        }, 5988: (ss, Qs, fs) => {
-                          fs.r(Qs), fs.d(Qs, {
-                            Howl: () => ws.Howl,
-                            Howler: () => ws.Howler,
-                            musicOutput: () => Ms,
-                            readyAudioContext: () => ys
+                        }, 6030: (xx, Hx, Ox) => {
+                          Ox.r(Hx), Ox.d(Hx, {
+                            Howl: () => Kx.Howl,
+                            Howler: () => Kx.Howler,
+                            musicOutput: () => Nx,
+                            readyAudioContext: () => Ax
                           });
-                          var Ts, ws = fs(5996),
-                            Ds = fs(4924),
-                            Ks = fs(5735);
-                          const ls = ws.Howler;
+                          var rx, Kx = Ox(6034),
+                            hx = Ox(4972),
+                            cx = Ox(5755);
+                          const Jx = Kx.Howler;
 
-                          function Fs() {
-                            var ss, Qs;
-                            if (ls.ctx || !ls.usingWebAudio || "undefined" === typeof AudioContext || !(0, Ks.i)()) return;
-                            const fs = navigator.audioSession;
-                            let Ts;
-                            "auto" === (null === fs || void 0 === fs ? void 0 : fs.type) && (fs.type = "ambient");
+                          function tx() {
+                            var xx, Hx;
+                            if (Jx.ctx || !Jx.usingWebAudio || "undefined" === typeof AudioContext || !(0, cx.i)()) return;
+                            const Ox = navigator.audioSession;
+                            let rx;
+                            "auto" === (null === Ox || void 0 === Ox ? void 0 : Ox.type) && (Ox.type = "ambient");
                             try {
-                              Ts = new AudioContext({
+                              rx = new AudioContext({
                                 sampleRate: 44100
                               })
                             } catch {
                               return
                             }
-                            const ws = Ts.createGain();
-                            ws.gain.setValueAtTime(ls._muted ? 0 : null !== (ss = ls._volume) && void 0 !== ss ? ss : 1, Ts.currentTime), ws.connect(Ts.destination), ls.ctx = Ts, ls.masterGain = ws, null === (Qs = ls._setup) || void 0 === Qs || Qs.call(ls)
+                            const Kx = rx.createGain();
+                            Kx.gain.setValueAtTime(Jx._muted ? 0 : null !== (xx = Jx._volume) && void 0 !== xx ? xx : 1, rx.currentTime), Kx.connect(rx.destination), Jx.ctx = rx, Jx.masterGain = Kx, null === (Hx = Jx._setup) || void 0 === Hx || Hx.call(Jx)
                           }
-                          ls._mobileUnloaded = !0;
-                          const vs = ls.volume.bind(ws.Howler);
-                          ls.volume = function() {
-                            return Fs(), vs(...arguments)
+                          Jx._mobileUnloaded = !0;
+                          const Sx = Jx.volume.bind(Kx.Howler);
+                          Jx.volume = function() {
+                            return tx(), Sx(...arguments)
                           };
-                          const Us = ls.mute.bind(ws.Howler);
-                          ls.mute = ss => (Fs(), Us(ss));
-                          const Hs = ws.Howl.prototype,
-                            as = Hs.init;
+                          const Dx = Jx.mute.bind(Kx.Howler);
+                          Jx.mute = xx => (tx(), Dx(xx));
+                          const ox = Kx.Howl.prototype,
+                            ix = ox.init;
 
-                          function Bs() {
-                            for (; ls._html5AudioPool.length < ls.html5PoolSize;) {
-                              const ss = new Audio;
-                              ss._unlocked = !0, ls._releaseHtml5Audio(ss)
+                          function Xx() {
+                            for (; Jx._html5AudioPool.length < Jx.html5PoolSize;) {
+                              const xx = new Audio;
+                              xx._unlocked = !0, Jx._releaseHtml5Audio(xx)
                             }
-                            for (const Qs of ls._howls)
-                              if (!Qs._webAudio)
-                                for (const fs of Qs._getSoundIds()) {
-                                  var ss;
-                                  const Ts = null === (ss = Qs._soundById(fs)) || void 0 === ss ? void 0 : ss._node;
-                                  Ts && !Ts._unlocked && (Ts._unlocked = !0, Ts.load())
+                            for (const Hx of Jx._howls)
+                              if (!Hx._webAudio)
+                                for (const Ox of Hx._getSoundIds()) {
+                                  var xx;
+                                  const rx = null === (xx = Hx._soundById(Ox)) || void 0 === xx ? void 0 : xx._node;
+                                  rx && !rx._unlocked && (rx._unlocked = !0, rx.load())
                                 }
                           }
-                          Hs.init = function(ss) {
-                            return Fs(), as.call(this, ss)
-                          }, (0, Ks.i)() && (ls._unlockAudio = () => {
-                            const ss = ls.ctx;
-                            if (ls._audioUnlocked || !ss) return;
-                            ls.autoUnlock = !1;
-                            const Qs = ss.createBuffer(1, 1, 22050);
-                            ls._scratchBuffer = Qs;
-                            const fs = new AbortController;
-                            let Ts = "afterPaint";
-                            const ws = () => {
-                                var Ts;
-                                if (ls._audioUnlocked) return;
-                                null === (Ts = ls._autoResume) || void 0 === Ts || Ts.call(ls);
-                                const ws = ss.createBufferSource();
-                                ws.buffer = Qs, ws.connect(ss.destination), ws.start(0), ss.resume().catch((() => {})), ws.onended = () => {
-                                  ws.disconnect(0), ls._audioUnlocked = !0, fs.abort();
-                                  for (const ss of ls._howls) ss._emit("unlock")
+                          ox.init = function(xx) {
+                            return tx(), ix.call(this, xx)
+                          }, (0, cx.i)() && (Jx._unlockAudio = () => {
+                            const xx = Jx.ctx;
+                            if (Jx._audioUnlocked || !xx) return;
+                            Jx.autoUnlock = !1;
+                            const Hx = xx.createBuffer(1, 1, 22050);
+                            Jx._scratchBuffer = Hx;
+                            const Ox = new AbortController;
+                            let rx = "afterPaint";
+                            const Kx = () => {
+                                var rx;
+                                if (Jx._audioUnlocked) return;
+                                null === (rx = Jx._autoResume) || void 0 === rx || rx.call(Jx);
+                                const Kx = xx.createBufferSource();
+                                Kx.buffer = Hx, Kx.connect(xx.destination), Kx.start(0), xx.resume().catch((() => {})), Kx.onended = () => {
+                                  Kx.disconnect(0), Jx._audioUnlocked = !0, Ox.abort();
+                                  for (const xx of Jx._howls) xx._emit("unlock")
                                 }
                               },
-                              Fs = () => {
-                                Bs(), ws()
+                              tx = () => {
+                                Xx(), Kx()
                               },
-                              vs = Qs => {
-                                if (Bs(), "inTap" === Ts) {
-                                  if ("running" === ss.state) return;
-                                  console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), ws()
-                                } else "afterPaint" === Ts && (Ts = "queued", (0, Ds.e)(Qs.timeStamp, (() => {
-                                  Ts = "inTap", ws()
+                              Sx = Hx => {
+                                if (Xx(), "inTap" === rx) {
+                                  if ("running" === xx.state) return;
+                                  console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), Kx()
+                                } else "afterPaint" === rx && (rx = "queued", (0, hx.b)(Hx.timeStamp, (() => {
+                                  rx = "inTap", Kx()
                                 })))
                               };
-                            for (const Ds of ["touchstart", "touchend"]) document.addEventListener(Ds, Fs, {
+                            for (const hx of ["touchstart", "touchend"]) document.addEventListener(hx, tx, {
                               capture: !0,
-                              signal: fs.signal
+                              signal: Ox.signal
                             });
-                            for (const Ds of Ks.e) document.addEventListener(Ds, vs, {
+                            for (const hx of cx.c) document.addEventListener(hx, Sx, {
                               capture: !0,
-                              signal: fs.signal
+                              signal: Ox.signal
                             })
                           });
-                          let Os = 0;
-                          const As = null === (Ts = ls._autoSuspend) || void 0 === Ts ? void 0 : Ts.bind(ws.Howler);
+                          let Ix = 0;
+                          const jx = null === (rx = Jx._autoSuspend) || void 0 === rx ? void 0 : rx.bind(Kx.Howler);
 
-                          function Ms() {
-                            ys();
+                          function Nx() {
+                            Ax();
                             const {
-                              ctx: ss,
-                              masterGain: Qs
-                            } = ls;
-                            return ss && Qs ? {
-                              ctx: ss,
-                              destination: Qs,
-                              holdAwake: ss => {
-                                var Qs, fs;
-                                (Os += ss ? 1 : -1, ss) ? null === (Qs = ls._autoResume) || void 0 === Qs || Qs.call(ls): null === (fs = ls._autoSuspend) || void 0 === fs || fs.call(ls)
+                              ctx: xx,
+                              masterGain: Hx
+                            } = Jx;
+                            return xx && Hx ? {
+                              ctx: xx,
+                              destination: Hx,
+                              holdAwake: xx => {
+                                var Hx, Ox;
+                                (Ix += xx ? 1 : -1, xx) ? null === (Hx = Jx._autoResume) || void 0 === Hx || Hx.call(Jx): null === (Ox = Jx._autoSuspend) || void 0 === Ox || Ox.call(Jx)
                               },
                               wake: () => {
-                                var Qs;
-                                "running" !== ss.state && (null === (Qs = ls._autoResume) || void 0 === Qs || Qs.call(ls), ss.resume().catch((() => {})))
+                                var Hx;
+                                "running" !== xx.state && (null === (Hx = Jx._autoResume) || void 0 === Hx || Hx.call(Jx), xx.resume().catch((() => {})))
                               }
                             } : null
                           }
 
-                          function ys() {
-                            var ss;
-                            (ls.volume(), ls.ctx && ls.autoUnlock) && (null === (ss = ls._unlockAudio) || void 0 === ss || ss.call(ls))
+                          function Ax() {
+                            var xx;
+                            (Jx.volume(), Jx.ctx && Jx.autoUnlock) && (null === (xx = Jx._unlockAudio) || void 0 === xx || xx.call(Jx))
                           }
-                          As && (ls._autoSuspend = () => Os > 0 ? ws.Howler : As())
-                        }, 6004: (ss, Qs, fs) => {
-                          function Ts(ss) {
+                          jx && (Jx._autoSuspend = () => Ix > 0 ? Kx.Howler : jx())
+                        }, 6041: (xx, Hx, Ox) => {
+                          function rx(xx) {
                             return {
-                              notAfter: ss
+                              notAfter: xx
                             }
                           }
-                          fs.d(Qs, {
-                            e: () => Fs,
-                            f: () => vs,
-                            h: () => ls,
-                            l: () => Ts,
-                            n: () => ws,
-                            q: () => Ds,
-                            s: () => Ks,
-                            t: () => Us,
-                            v: () => Hs
+                          Ox.d(Hx, {
+                            e: () => tx,
+                            g: () => Sx,
+                            h: () => Jx,
+                            l: () => rx,
+                            m: () => Kx,
+                            n: () => hx,
+                            q: () => cx,
+                            u: () => Dx,
+                            v: () => ox
                           });
-                          const ws = Ts("\\w$."),
-                            Ds = Ts("\\w.,");
+                          const Kx = rx("\\w$."),
+                            hx = rx("\\w.,");
 
-                          function Ks(ss) {
-                            return Qs => Fs(Qs, ss)
+                          function cx(xx) {
+                            return Hx => tx(Hx, xx)
                           }
 
-                          function ls(ss) {
-                            return Qs => !ss.test(Qs.input.slice(0, Qs.index))
+                          function Jx(xx) {
+                            return Hx => !xx.test(Hx.input.slice(0, Hx.index))
                           }
 
-                          function Fs(ss, Qs) {
-                            return ss.index > 0 && new RegExp(`[${Qs}]`).test(ss.input[ss.index - 1])
+                          function tx(xx, Hx) {
+                            return xx.index > 0 && new RegExp(`[${Hx}]`).test(xx.input[xx.index - 1])
                           }
 
-                          function vs(ss, Qs, fs) {
-                            return function(ss) {
-                              return void 0 !== ss && "function" !== typeof ss
-                            }(fs) ? function(ss, Qs, fs) {
-                              const Ts = Qs.flags.replace(/[gy]/g, ""),
-                                ws = new RegExp(`[^${fs}](?:${Qs.source})`, `${Ts}g`),
-                                Ds = [],
-                                Ks = fs => {
-                                  const Ts = fs.index + fs[0].length;
-                                  return ("" === fs[0] ? as(ss, Qs, Ts) : Ts) - 1
+                          function Sx(xx, Hx, Ox) {
+                            return function(xx) {
+                              return void 0 !== xx && "function" !== typeof xx
+                            }(Ox) ? function(xx, Hx, Ox) {
+                              const rx = Hx.flags.replace(/[gy]/g, ""),
+                                Kx = new RegExp(`[^${Ox}](?:${Hx.source})`, `${rx}g`),
+                                hx = [],
+                                cx = Ox => {
+                                  const rx = Ox.index + Ox[0].length;
+                                  return ("" === Ox[0] ? ix(xx, Hx, rx) : rx) - 1
                                 },
-                                ls = new RegExp(`(?:${Qs.source})`, `${Ts}y`).exec(ss);
-                              if (ls) {
-                                if (Ds.push(ls), !Qs.global) return Ds;
-                                ws.lastIndex = Ks(ls)
+                                Jx = new RegExp(`(?:${Hx.source})`, `${rx}y`).exec(xx);
+                              if (Jx) {
+                                if (hx.push(Jx), !Hx.global) return hx;
+                                Kx.lastIndex = cx(Jx)
                               }
-                              for (let Fs = ws.exec(ss); Fs; Fs = ws.exec(ss)) {
-                                const fs = as(ss, Qs, Fs.index) - Fs.index;
-                                if (Fs[0] = Fs[0].slice(fs), Fs.index += fs, Ds.push(Fs), !Qs.global) break;
-                                ws.lastIndex = Ks(Fs)
+                              for (let tx = Kx.exec(xx); tx; tx = Kx.exec(xx)) {
+                                const Ox = ix(xx, Hx, tx.index) - tx.index;
+                                if (tx[0] = tx[0].slice(Ox), tx.index += Ox, hx.push(tx), !Hx.global) break;
+                                Kx.lastIndex = cx(tx)
                               }
-                              return Ds
-                            }(ss, Qs, fs.notAfter) : function(ss, Qs, fs) {
-                              const Ts = new RegExp(Qs.source, `${Qs.flags.replace(/[gy]/g,"")}g`),
-                                ws = [];
-                              for (let Ds = Ts.exec(ss); Ds; Ds = Ts.exec(ss))
-                                if (!fs || fs(Ds)) {
-                                  if (ws.push(Ds), !Qs.global) break;
-                                  "" === Ds[0] && (Ts.lastIndex = as(ss, Qs, Ts.lastIndex))
-                                } else Ts.lastIndex = as(ss, Qs, Ds.index);
-                              return ws
-                            }(ss, Qs, fs)
+                              return hx
+                            }(xx, Hx, Ox.notAfter) : function(xx, Hx, Ox) {
+                              const rx = new RegExp(Hx.source, `${Hx.flags.replace(/[gy]/g,"")}g`),
+                                Kx = [];
+                              for (let hx = rx.exec(xx); hx; hx = rx.exec(xx))
+                                if (!Ox || Ox(hx)) {
+                                  if (Kx.push(hx), !Hx.global) break;
+                                  "" === hx[0] && (rx.lastIndex = ix(xx, Hx, rx.lastIndex))
+                                } else rx.lastIndex = ix(xx, Hx, hx.index);
+                              return Kx
+                            }(xx, Hx, Ox)
                           }
 
-                          function Us(ss, Qs, fs, Ts) {
-                            let ws = "",
-                              Ds = 0;
-                            for (const Ks of vs(ss, Qs, fs)) ws += ss.slice(Ds, Ks.index) + Ts(Ks), Ds = Ks.index + Ks[0].length;
-                            return ws + ss.slice(Ds)
+                          function Dx(xx, Hx, Ox, rx) {
+                            let Kx = "",
+                              hx = 0;
+                            for (const cx of Sx(xx, Hx, Ox)) Kx += xx.slice(hx, cx.index) + rx(cx), hx = cx.index + cx[0].length;
+                            return Kx + xx.slice(hx)
                           }
 
-                          function Hs(ss, Qs, fs) {
-                            const Ts = [];
-                            let ws = 0;
-                            for (const Ds of vs(ss, Qs, fs)) Ts.push(ss.slice(ws, Ds.index)), ws = Ds.index + Ds[0].length;
-                            return [...Ts, ss.slice(ws)]
+                          function ox(xx, Hx, Ox) {
+                            const rx = [];
+                            let Kx = 0;
+                            for (const hx of Sx(xx, Hx, Ox)) rx.push(xx.slice(Kx, hx.index)), Kx = hx.index + hx[0].length;
+                            return [...rx, xx.slice(Kx)]
                           }
 
-                          function as(ss, Qs, fs) {
-                            var Ts;
-                            return fs + (Qs.unicode && (null !== (Ts = ss.codePointAt(fs)) && void 0 !== Ts ? Ts : 0) > 65535 ? 2 : 1)
+                          function ix(xx, Hx, Ox) {
+                            var rx;
+                            return Ox + (Hx.unicode && (null !== (rx = xx.codePointAt(Ox)) && void 0 !== rx ? rx : 0) > 65535 ? 2 : 1)
                           }
-                        }, 5954: (ss, Qs, fs) => {
-                          fs.d(Qs, {
-                            D: () => Bs,
-                            d: () => ws,
-                            f: () => Fs,
-                            i: () => Ds,
-                            k: () => Ks,
-                            o: () => ls,
-                            r: () => Ms,
-                            t: () => Us,
-                            v: () => Hs,
-                            z: () => As
+                        }, 5985: (xx, Hx, Ox) => {
+                          Ox.d(Hx, {
+                            B: () => jx,
+                            C: () => Xx,
+                            b: () => Kx,
+                            e: () => tx,
+                            i: () => hx,
+                            k: () => cx,
+                            n: () => Jx,
+                            r: () => Nx,
+                            v: () => Dx,
+                            y: () => ox
                           });
-                          var Ts = fs(1754);
-                          const ws = 24e3,
-                            Ds = "/docs/llms.txt",
-                            Ks = `${Ts.d}${Ds}`,
-                            ls = "/llms.txt",
-                            Fs = "/docs/llms-full.txt";
+                          var rx = Ox(1924);
+                          const Kx = 24e3,
+                            hx = "/docs/llms.txt",
+                            cx = `${rx.d}${hx}`,
+                            Jx = "/llms.txt",
+                            tx = "/docs/llms-full.txt";
 
-                          function vs(ss) {
-                            return ss || "index"
+                          function Sx(xx) {
+                            return xx || "index"
                           }
 
-                          function Us(ss) {
-                            return `/docs/${vs(ss)}.md`
+                          function Dx(xx) {
+                            return `/docs/${Sx(xx)}.md`
                           }
 
-                          function Hs(ss, Qs) {
-                            return `/docs/${vs(ss)}/${Qs+1}.md`
+                          function ox(xx, Hx) {
+                            return `/docs/${Sx(xx)}/${Hx+1}.md`
                           }
-                          const as = /^\/docs\/([a-z0-9-]+)(?:\/(\d+))?\.md$/;
+                          const ix = /^\/docs\/([a-z0-9-]+)(?:\/(\d+))?\.md$/;
 
-                          function Bs(ss) {
-                            const Qs = as.exec(ss);
-                            return null === Qs ? null : {
-                              name: Qs[1],
-                              part: void 0 === Qs[2] ? null : Number(Qs[2])
+                          function Xx(xx) {
+                            const Hx = ix.exec(xx);
+                            return null === Hx ? null : {
+                              name: Hx[1],
+                              part: void 0 === Hx[2] ? null : Number(Hx[2])
                             }
                           }
-                          const Os = /^(?:\/studio)?\/docs(?:\/([a-z0-9-]+)(?:\/(\d+))?)?\/?$/;
+                          const Ix = /^(?:\/studio)?\/docs(?:\/([a-z0-9-]+)(?:\/(\d+))?)?\/?$/;
 
-                          function As(ss) {
-                            const Qs = Os.exec(ss);
-                            if (null === Qs) return null;
-                            const [, fs = "", Ts] = Qs;
-                            return void 0 === Ts ? Us(fs) : Hs(fs, Number(Ts) - 1)
+                          function jx(xx) {
+                            const Hx = Ix.exec(xx);
+                            if (null === Hx) return null;
+                            const [, Ox = "", rx] = Hx;
+                            return void 0 === rx ? Dx(Ox) : ox(Ox, Number(rx) - 1)
                           }
 
-                          function Ms(ss) {
-                            return `/docsHtml/${vs(ss)}.html`
+                          function Nx(xx) {
+                            return `/docsHtml/${Sx(xx)}.html`
                           }
-                        }, 5971: (ss, Qs, fs) => {
-                          fs.d(Qs, {
-                            d: () => ws,
-                            f: () => Ts,
-                            j: () => Ds,
-                            n: () => Fs,
-                            r: () => Ks
+                        }, 6013: (xx, Hx, Ox) => {
+                          Ox.d(Hx, {
+                            e: () => Kx,
+                            f: () => rx,
+                            j: () => hx,
+                            l: () => tx,
+                            m: () => cx
                           });
-                          const Ts = ["sine", "triangle", "square", "sawtooth"],
-                            ws = 55,
-                            Ds = {
+                          const rx = ["sine", "triangle", "square", "sawtooth"],
+                            Kx = 55,
+                            hx = {
                               soft: {
                                 waveform: "sine",
                                 pitchHz: 300,
@@ -7288,38 +7288,38 @@ export const modules = {
                               }
                             };
 
-                          function Ks(ss) {
-                            return "string" !== typeof ss ? ss : Object.hasOwn(Ds, ss) ? Ds[ss] : null
+                          function cx(xx) {
+                            return "string" !== typeof xx ? xx : Object.hasOwn(hx, xx) ? hx[xx] : null
                           }
 
-                          function ls(ss, Qs, fs) {
-                            return Math.min(fs, Math.max(Qs, ss))
+                          function Jx(xx, Hx, Ox) {
+                            return Math.min(Ox, Math.max(Hx, xx))
                           }
 
-                          function Fs(ss) {
-                            const Qs = ls(ss.durationMs, 10, 500),
-                              fs = ls(ss.attackMs, 0, Qs),
+                          function tx(xx) {
+                            const Hx = Jx(xx.durationMs, 10, 500),
+                              Ox = Jx(xx.attackMs, 0, Hx),
                               {
-                                intonation: ws
-                              } = ss;
+                                intonation: Kx
+                              } = xx;
                             return {
-                              waveform: Ts.includes(ss.waveform) ? ss.waveform : "sine",
-                              pitchHz: ls(ss.pitchHz, 20, 4e3),
-                              glideSemitones: ls(ss.glideSemitones, -24, 24),
-                              durationMs: Qs,
-                              attackMs: fs,
-                              releaseMs: ls(ss.releaseMs, 0, Qs - fs),
-                              lowpassHz: null === ss.lowpassHz ? null : ls(ss.lowpassHz, 20, 2e4),
-                              volume: ls(ss.volume, 0, 2),
+                              waveform: rx.includes(xx.waveform) ? xx.waveform : "sine",
+                              pitchHz: Jx(xx.pitchHz, 20, 4e3),
+                              glideSemitones: Jx(xx.glideSemitones, -24, 24),
+                              durationMs: Hx,
+                              attackMs: Ox,
+                              releaseMs: Jx(xx.releaseMs, 0, Hx - Ox),
+                              lowpassHz: null === xx.lowpassHz ? null : Jx(xx.lowpassHz, 20, 2e4),
+                              volume: Jx(xx.volume, 0, 2),
                               intonation: {
-                                variationSemitones: ls(ws.variationSemitones, 0, 6),
-                                declineSemitones: ls(ws.declineSemitones, 0, 12),
-                                questionRiseSemitones: ls(ws.questionRiseSemitones, 0, 12),
-                                exclaimLiftSemitones: ls(ws.exclaimLiftSemitones, 0, 12)
+                                variationSemitones: Jx(Kx.variationSemitones, 0, 6),
+                                declineSemitones: Jx(Kx.declineSemitones, 0, 12),
+                                questionRiseSemitones: Jx(Kx.questionRiseSemitones, 0, 12),
+                                exclaimLiftSemitones: Jx(Kx.exclaimLiftSemitones, 0, 12)
                               },
-                              syllableMs: ls(ss.syllableMs, 25, 200)
+                              syllableMs: Jx(xx.syllableMs, 25, 200)
                             }
                           }
                         }
                       }; Object.freeze(modules);
-                      for (const ss in modules) Object.freeze(modules[ss]);
+                      for (const xx in modules) Object.freeze(modules[xx]);

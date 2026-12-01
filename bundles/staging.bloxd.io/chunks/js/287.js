@@ -1,709 +1,709 @@
 export const id = 287;
 export const ids = [287];
 export const modules = {
-  43267: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => Ds,
-      g: () => Ks
+  43627: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => hx,
+      f: () => cx
     });
-    var Ts = fs(2156);
-    let ws = !1;
+    var rx = Ox(2322);
+    let Kx = !1;
 
-    function Ds() {
-      ws = !0
+    function hx() {
+      Kx = !0
     }
 
-    function Ks() {
-      ws && (ws = !1, (0, Ts.c)())
+    function cx() {
+      Kx && (Kx = !1, (0, rx.e)())
     }
   },
-  43123: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      B: () => ms,
-      F: () => rs,
-      G: () => qs,
-      J: () => ts,
-      K: () => bs,
-      M: () => gs,
-      P: () => Is,
-      b: () => Ws,
-      e: () => Vs,
-      f: () => Ls,
-      g: () => Xs,
-      k: () => ds,
-      m: () => Zs,
-      o: () => is,
-      r: () => us,
-      u: () => xs,
-      v: () => ps,
-      z: () => os
+  43476: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      B: () => sx,
+      F: () => Cx,
+      H: () => ex,
+      J: () => Mx,
+      L: () => lx,
+      M: () => bx,
+      N: () => Vx,
+      O: () => Lx,
+      S: () => mx,
+      b: () => wx,
+      d: () => Ex,
+      h: () => dx,
+      l: () => Bx,
+      n: () => Gx,
+      o: () => ux,
+      r: () => px,
+      t: () => Qx,
+      x: () => nx
     });
-    var Ts = fs(1544),
-      ws = fs(28),
-      Ds = fs(1369),
-      Ks = fs(3480),
-      ls = fs(5950),
-      Fs = fs(5913),
-      vs = fs(4935);
-    let Us, Hs = !1,
-      as = !1,
-      Bs = !1,
-      Os = !1;
-    const As = 1300,
-      Ms = 3e3;
-    let ys = 0,
-      es = !1,
-      ns = !1,
-      Ns = 0;
-    const cs = 2;
-    let Gs = !1,
-      Cs = !1;
-    const ks = new Set,
-      hs = new Set;
+    var rx = Ox(1703),
+      Kx = Ox(21),
+      hx = Ox(1499),
+      cx = Ox(3594),
+      Jx = Ox(5983),
+      tx = Ox(5939),
+      Sx = Ox(4983);
+    let Dx, ox = !1,
+      ix = !1,
+      Xx = !1,
+      Ix = !1;
+    const jx = 1300,
+      Nx = 3e3;
+    let Ax = 0,
+      fx = !1,
+      Tx = !1,
+      ax = 0;
+    const Px = 2;
+    let zx = !1,
+      Wx = !1;
+    const Yx = new Set,
+      Fx = new Set;
 
-    function Zs() {
-      return Hs
+    function ux() {
+      return ox
     }
 
-    function Ls() {
-      return ns
+    function dx() {
+      return Tx
     }
 
-    function ds() {
-      return Cs
+    function Gx() {
+      return Wx
     }
 
-    function ts() {
-      return (0, Ds.q)() && !Cs
+    function bx() {
+      return (0, hx.z)() && !Wx
     }
 
-    function rs(ss) {
-      let Qs = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-      if (ss !== Cs) {
-        Cs = ss;
-        for (const ss of [...hs]) ss(Cs);
-        Qs && gs()
+    function Mx(xx) {
+      let Hx = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+      if (xx !== Wx) {
+        Wx = xx;
+        for (const xx of [...Fx]) xx(Wx);
+        Hx && Lx()
       }
     }
 
-    function us(ss) {
-      return hs.add(ss), () => {
-        hs.delete(ss)
+    function Qx(xx) {
+      return Fx.add(xx), () => {
+        Fx.delete(xx)
       }
     }
 
-    function Is() {
-      (0, ls.h)(Ks.A.Menu, (0, Ds.q)() ? 0 : Ks.A.Menu)
+    function mx() {
+      (0, Jx.l)(cx.z.Menu, (0, hx.z)() ? 0 : cx.z.Menu)
     }
 
-    function ps() {
-      ns = !1, Ns = 0, Is(), gs()
+    function sx() {
+      Tx = !1, ax = 0, mx(), Lx()
     }
 
-    function xs(ss) {
-      return ks.add(ss), () => {
-        ks.delete(ss)
+    function nx(xx) {
+      return Yx.add(xx), () => {
+        Yx.delete(xx)
       }
     }
 
-    function qs(ss) {
-      as = !1, ss !== Hs && (Hs = ss, Os = !1, clearTimeout(Us), Bs = !Hs && Gs, Hs ? (es = !1, ns = !1, Ns = 0) : ts() && !Gs && (ns = !0), Gs = !1, Hs && !ts() && Ps(), Ss(), Bs && gs())
+    function lx(xx) {
+      ix = !1, xx !== ox && (ox = xx, Ix = !1, clearTimeout(Dx), Xx = !ox && zx, ox ? (fx = !1, Tx = !1, ax = 0) : bx() && !zx && (Tx = !0), zx = !1, ox && !bx() && gx(), kx(), Xx && Lx())
     }
 
-    function ms(ss) {
-      ss !== es && (es = ss, ss || gs())
+    function ex(xx) {
+      xx !== fx && (fx = xx, xx || Lx())
     }
 
-    function is() {
-      as = !1, Os || !0 !== (0, vs.i)() || (Os = !0, clearTimeout(Us), Us = setTimeout(Es, As))
+    function px() {
+      ix = !1, Ix || !0 !== (0, Sx.i)() || (Ix = !0, clearTimeout(Dx), Dx = setTimeout(Rx, jx))
     }
 
-    function Vs() {
-      return (!as || performance.now() - ys > Ms) && (as = (0, Fs.G)().lockPointer(), ys = performance.now()), as
+    function Ex() {
+      return (!ix || performance.now() - Ax > Nx) && (ix = (0, tx.J)().lockPointer(), Ax = performance.now()), ix
     }
 
-    function Es() {
-      zs() && Ys() && Vs()
+    function Rx() {
+      Ux() && qx() && Ex()
     }
 
-    function zs() {
-      return ts() && !Hs && !es && !(0, Ts.i)()
+    function Ux() {
+      return bx() && !ox && !fx && !(0, rx.j)()
     }
 
-    function Ys() {
-      return Bs && (!navigator.userAgent.includes("Firefox/") || Boolean(document.fullscreenElement)) || (0, vs.b)()
+    function qx() {
+      return Xx && (!navigator.userAgent.includes("Firefox/") || Boolean(document.fullscreenElement)) || (0, Sx.e)()
     }
 
-    function gs() {
-      ts() ? zs() && !ns && Ys() && Vs() : Hs && !Gs && Ps()
+    function Lx() {
+      bx() ? Ux() && !Tx && qx() && Ex() : ox && !zx && gx()
     }
 
-    function bs() {
-      ns ? (0, vs.e)() ? Rs() : Ns = cs : gs()
+    function Vx() {
+      Tx ? (0, Sx.g)() ? Zx() : ax = Px : Lx()
     }
 
-    function Ws() {
-      Ns > 0 && 0 === --Ns && Rs()
+    function wx() {
+      ax > 0 && 0 === --ax && Zx()
     }
 
-    function Xs() {
-      Ns = 0
+    function Bx() {
+      ax = 0
     }
 
-    function Rs() {
-      zs() && !0 === (0, vs.i)() && Vs()
+    function Zx() {
+      Ux() && !0 === (0, Sx.i)() && Ex()
     }
 
-    function Ps() {
-      Gs = !0, (0, Fs.G)().unlockPointer()
+    function gx() {
+      zx = !0, (0, tx.J)().unlockPointer()
     }
 
-    function os() {
-      as = !1, Bs = !1, Os = !1, clearTimeout(Us), es = !1, ns = !1, Ns = 0, Gs = !1;
-      const ss = Hs;
-      Hs = !1, ss && Ss()
+    function Cx() {
+      ix = !1, Xx = !1, Ix = !1, clearTimeout(Dx), fx = !1, Tx = !1, ax = 0, zx = !1;
+      const xx = ox;
+      ox = !1, xx && kx()
     }
 
-    function Ss() {
-      for (const ss of [...ks]) ss(Hs);
-      ws.k.oU("pointerLockUpdate", Hs)
+    function kx() {
+      for (const xx of [...Yx]) xx(ox);
+      Kx.j.ao("pointerLockUpdate", ox)
     }
   },
-  43104: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => as,
-      f: () => ls,
-      j: () => Hs,
-      k: () => vs,
-      o: () => Ks,
-      q: () => Us,
-      s: () => Fs
+  43453: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => ix,
+      f: () => Jx,
+      g: () => ox,
+      h: () => Sx,
+      j: () => cx,
+      k: () => Dx,
+      o: () => tx
     });
-    let Ts = null,
-      ws = null,
-      Ds = null;
+    let rx = null,
+      Kx = null,
+      hx = null;
 
-    function Ks(ss) {
-      Ts = ss
+    function cx(xx) {
+      rx = xx
     }
 
-    function ls() {
-      return Ts
+    function Jx() {
+      return rx
     }
 
-    function Fs(ss) {
-      ws = ss
+    function tx(xx) {
+      Kx = xx
     }
 
-    function vs() {
-      return ws
+    function Sx() {
+      return Kx
     }
 
-    function Us(ss) {
-      Ds = ss
+    function Dx(xx) {
+      hx = xx
     }
 
-    function Hs() {
-      return Ds
+    function ox() {
+      return hx
     }
 
-    function as() {
-      var ss, Qs;
-      return !0 === (null === (ss = ws) || void 0 === ss || null === (Qs = ss.currentViewer) || void 0 === Qs ? void 0 : Qs.inPlayback)
+    function ix() {
+      var xx, Hx;
+      return !0 === (null === (xx = Kx) || void 0 === xx || null === (Hx = xx.currentViewer) || void 0 === Hx ? void 0 : Hx.inPlayback)
     }
   },
-  43265: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      c: () => Ks,
-      g: () => Ds,
-      k: () => ls
+  43623: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => cx,
+      e: () => hx,
+      f: () => Jx
     });
-    var Ts = fs(42973),
-      ws = fs(38266);
+    var rx = Ox(43324),
+      Kx = Ox(38598);
 
-    function Ds(ss) {
-      if (ss.queries.drawCensus() < Ts.Cb.BYTES) return null;
-      const Qs = ss.memoryData(ss.scratch(), Ts.Cb.BYTES, 4, "the draw census");
-      return null === Qs ? null : {
-        terrainOpaque: Ts.Cb.terrainOpaque(Qs, 0),
-        terrainTransparent: Ts.Cb.terrainTransparent(Qs, 0),
-        terrainPack: Ts.Cb.terrainPack(Qs, 0),
-        earthSky: Ts.Cb.earthSky(Qs, 0),
-        skyMeshes: Ts.Cb.skyMeshes(Qs, 0),
-        regular: Ts.Cb.regular(Qs, 0),
-        thin: Ts.Cb.thin(Qs, 0),
-        line: Ts.Cb.line(Qs, 0),
-        text: Ts.Cb.text(Qs, 0),
-        particles: Ts.Cb.particles(Qs, 0),
-        terrainParts: Ts.Cb.terrainParts(Qs, 0),
-        terrainCompiling: Ts.Cb.terrainCompiling(Qs, 0),
-        ringCopiesMax: Ts.Cb.ringCopiesMax(Qs, 0),
-        ringBusyWrites: Ts.Cb.ringBusyWrites(Qs, 0),
-        glCalls: Ts.Cb.glCalls(Qs, 0),
-        glDraws: Ts.Cb.glDraws(Qs, 0),
-        glBufferBinds: Ts.Cb.glBufferBinds(Qs, 0),
-        glRangeBinds: Ts.Cb.glRangeBinds(Qs, 0),
-        glAttributes: Ts.Cb.glAttributes(Qs, 0),
-        glUniforms: Ts.Cb.glUniforms(Qs, 0),
-        glBufferWrites: Ts.Cb.glBufferWrites(Qs, 0),
-        glBufferBytes: Ts.Cb.glBufferBytes(Qs, 0),
-        glTextureUploads: Ts.Cb.glTextureUploads(Qs, 0),
-        glTextureBytes: Ts.Cb.glTextureBytes(Qs, 0),
-        glPrograms: Ts.Cb.glPrograms(Qs, 0),
-        glTextureBinds: Ts.Cb.glTextureBinds(Qs, 0)
+    function hx(xx) {
+      if (xx.queries.drawCensus() < rx.Bb.BYTES) return null;
+      const Hx = xx.memoryData(xx.scratch(), rx.Bb.BYTES, 4, "the draw census");
+      return null === Hx ? null : {
+        terrainOpaque: rx.Bb.terrainOpaque(Hx, 0),
+        terrainTransparent: rx.Bb.terrainTransparent(Hx, 0),
+        terrainPack: rx.Bb.terrainPack(Hx, 0),
+        earthSky: rx.Bb.earthSky(Hx, 0),
+        skyMeshes: rx.Bb.skyMeshes(Hx, 0),
+        regular: rx.Bb.regular(Hx, 0),
+        thin: rx.Bb.thin(Hx, 0),
+        line: rx.Bb.line(Hx, 0),
+        text: rx.Bb.text(Hx, 0),
+        particles: rx.Bb.particles(Hx, 0),
+        terrainParts: rx.Bb.terrainParts(Hx, 0),
+        terrainCompiling: rx.Bb.terrainCompiling(Hx, 0),
+        ringCopiesMax: rx.Bb.ringCopiesMax(Hx, 0),
+        ringBusyWrites: rx.Bb.ringBusyWrites(Hx, 0),
+        glCalls: rx.Bb.glCalls(Hx, 0),
+        glDraws: rx.Bb.glDraws(Hx, 0),
+        glBufferBinds: rx.Bb.glBufferBinds(Hx, 0),
+        glRangeBinds: rx.Bb.glRangeBinds(Hx, 0),
+        glAttributes: rx.Bb.glAttributes(Hx, 0),
+        glUniforms: rx.Bb.glUniforms(Hx, 0),
+        glBufferWrites: rx.Bb.glBufferWrites(Hx, 0),
+        glBufferBytes: rx.Bb.glBufferBytes(Hx, 0),
+        glTextureUploads: rx.Bb.glTextureUploads(Hx, 0),
+        glTextureBytes: rx.Bb.glTextureBytes(Hx, 0),
+        glPrograms: rx.Bb.glPrograms(Hx, 0),
+        glTextureBinds: rx.Bb.glTextureBinds(Hx, 0)
       }
     }
 
-    function Ks(ss) {
+    function cx(xx) {
       const {
-        terrainOpaque: Qs,
-        terrainTransparent: fs,
-        earthSky: Ts,
-        skyMeshes: ws,
-        regular: Ds,
-        thin: Ks,
-        line: ls,
-        text: Fs,
-        particles: vs
-      } = ss;
-      return Qs + fs + Ts + ws + Ds + Ks + ls + Fs + vs
+        terrainOpaque: Hx,
+        terrainTransparent: Ox,
+        earthSky: rx,
+        skyMeshes: Kx,
+        regular: hx,
+        thin: cx,
+        line: Jx,
+        text: tx,
+        particles: Sx
+      } = xx;
+      return Hx + Ox + rx + Kx + hx + cx + Jx + tx + Sx
     }
 
-    function ls() {
-      const ss = (0, ws.i)();
-      return !0 === (null === ss || void 0 === ss ? void 0 : ss.isCoreRunning) ? function(ss) {
-        const Qs = Ds(ss);
-        if (null === Qs) return [];
+    function Jx() {
+      const xx = (0, Kx.g)();
+      return !0 === (null === xx || void 0 === xx ? void 0 : xx.isCoreRunning) ? function(xx) {
+        const Hx = hx(xx);
+        if (null === Hx) return [];
         const {
-          terrainOpaque: fs,
-          terrainTransparent: Ts,
-          terrainPack: ws,
-          earthSky: ls,
-          skyMeshes: Fs,
-          regular: vs,
-          thin: Us,
-          line: Hs,
-          text: as,
-          particles: Bs
-        } = Qs;
+          terrainOpaque: Ox,
+          terrainTransparent: rx,
+          terrainPack: Kx,
+          earthSky: Jx,
+          skyMeshes: tx,
+          regular: Sx,
+          thin: Dx,
+          line: ox,
+          text: ix,
+          particles: Xx
+        } = Hx;
         return [{
           label: "Drawn",
-          value: `${Ks(Qs)}`
+          value: `${cx(Hx)}`
         }, {
           label: "Terrain",
-          value: `${fs} opaque / ${Ts} transparent (${ws} shader pack)`
+          value: `${Ox} opaque / ${rx} transparent (${Kx} shader pack)`
         }, {
           label: "Meshes / Thin bases",
-          value: `${vs} / ${Us}`
+          value: `${Sx} / ${Dx}`
         }, {
           label: "Text / Lines",
-          value: `${as} / ${Hs}`
+          value: `${ix} / ${ox}`
         }, {
           label: "Sky / Particles",
-          value: `${ls+Fs} / ${Bs}`
+          value: `${Jx+tx} / ${Xx}`
         }]
-      }(ss.api) : []
+      }(xx.api) : []
     }
   },
-  43249: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => Os,
-      i: () => as,
-      k: () => Bs
+  43614: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => Ix,
+      h: () => ix,
+      k: () => Xx
     });
-    var Ts = fs(2160),
-      ws = fs(1377),
-      Ds = fs(38266),
-      Ks = fs(42997),
-      ls = fs(43e3),
-      Fs = fs(43023);
-    const vs = new ws.d;
-    let Us = !1;
+    var rx = Ox(2326),
+      Kx = Ox(1502),
+      hx = Ox(38598),
+      cx = Ox(43349),
+      Jx = Ox(43355),
+      tx = Ox(43367);
+    const Sx = new Kx.e;
+    let Dx = !1;
 
-    function Hs(ss) {
-      const Qs = (0, Ds.i)();
-      return null !== Qs && +ss === Qs.api.localId
+    function ox(xx) {
+      const Hx = (0, hx.g)();
+      return null !== Hx && +xx === Hx.api.localId
     }
 
-    function as() {
-      Us || (Us = !0, (0, Fs.k)(Ks.l, (ss => {
-        var Qs, fs;
-        const Ts = (0, ls.e)(Ks.l, ss);
-        if (!(0, ls.d)(Ts)) return;
-        const ws = Ts;
-        Hs(ws.ss) && Bs(ws.Qs, {
-          icon: ws.ws,
-          level: ws.Ks,
-          displayName: null !== (Qs = ws.Ts) && void 0 !== Qs ? Qs : null,
-          durationMs: null !== (fs = ws.Ds) && void 0 !== fs ? fs : null
+    function ix() {
+      Dx || (Dx = !0, (0, tx.j)(cx.m, (xx => {
+        var Hx, Ox;
+        const rx = (0, Jx.e)(cx.m, xx);
+        if (!(0, Jx.b)(rx)) return;
+        const Kx = rx;
+        ox(Kx.xx) && Xx(Kx.Hx, {
+          icon: Kx.Kx,
+          level: Kx.Jx,
+          displayName: null !== (Hx = Kx.Ox) && void 0 !== Hx ? Hx : null,
+          durationMs: null !== (Ox = Kx.hx) && void 0 !== Ox ? Ox : null
         })
-      })), (0, Fs.k)(Ks.R, (ss => {
-        const Qs = (0, ls.e)(Ks.R, ss);
-        if (!(0, ls.d)(Qs)) return;
-        const fs = Qs;
-        Hs(fs.ss) && Ts.b.remove(fs.Qs)
-      })), (0, Fs.g)((() => {
-        Ts.b.clear()
+      })), (0, tx.j)(cx.N, (xx => {
+        const Hx = (0, Jx.e)(cx.N, xx);
+        if (!(0, Jx.b)(Hx)) return;
+        const Ox = Hx;
+        ox(Ox.xx) && rx.d.remove(Ox.Hx)
+      })), (0, tx.d)((() => {
+        rx.d.clear()
       })))
     }
 
-    function Bs(ss, Qs) {
-      Ts.b.update(ss, Qs), vs.forEach((Qs => {
-        Qs(ss)
+    function Xx(xx, Hx) {
+      rx.d.update(xx, Hx), Sx.forEach((Hx => {
+        Hx(xx)
       }))
     }
-    const Os = {
+    const Ix = {
       localEffectUpdated: {
-        watch: ss => vs.add(ss)
+        watch: xx => Sx.add(xx)
       }
     }
   },
-  43252: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => Us
+  43617: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      e: () => Dx
     });
-    var Ts = fs(5932),
-      ws = fs(5926),
-      Ds = fs(43005),
-      Ks = fs(43023);
-    const ls = new Set(Ts.T),
-      Fs = Ts.T.map((ss => (new TextEncoder).encode(ss))),
-      vs = new Map;
+    var rx = Ox(5964),
+      Kx = Ox(5956),
+      hx = Ox(43357),
+      cx = Ox(43367);
+    const Jx = new Set(rx.J),
+      tx = rx.J.map((xx => (new TextEncoder).encode(xx))),
+      Sx = new Map;
 
-    function Us(ss, Qs) {
-      var fs;
-      return null === (fs = vs.get(ss)) || void 0 === fs ? void 0 : fs[Qs]
-    }(0, Ks.k)(Ts.oc.NewOtherEntitySettings, (ss => {
-      ss.payloadKind === ws.pc.Msgpack && Fs.some((Qs => function(ss, Qs) {
-        const fs = Qs[0];
-        for (let Ts = ss.indexOf(fs); - 1 !== Ts && Ts + Qs.length <= ss.length; Ts = ss.indexOf(fs, Ts + 1)) {
-          let fs = 1;
-          for (; fs < Qs.length && ss[Ts + fs] === Qs[fs];) fs++;
-          if (fs === Qs.length) return !0
+    function Dx(xx, Hx) {
+      var Ox;
+      return null === (Ox = Sx.get(xx)) || void 0 === Ox ? void 0 : Ox[Hx]
+    }(0, cx.j)(rx.dc.NewOtherEntitySettings, (xx => {
+      xx.payloadKind === Kx.ac.Msgpack && tx.some((Hx => function(xx, Hx) {
+        const Ox = Hx[0];
+        for (let rx = xx.indexOf(Ox); - 1 !== rx && rx + Hx.length <= xx.length; rx = xx.indexOf(Ox, rx + 1)) {
+          let Ox = 1;
+          for (; Ox < Hx.length && xx[rx + Ox] === Hx[Ox];) Ox++;
+          if (Ox === Hx.length) return !0
         }
         return !1
-      }(ss.payload, Qs))) && function(ss) {
-        if (null === ss || "object" !== typeof ss || null === ss.settings || "object" !== typeof ss.settings) return;
-        const Qs = String(ss.eId),
-          fs = ss.settings;
-        let Ts = vs.get(Qs);
-        for (const ws in fs) {
-          if (!ls.has(ws)) continue;
-          const ss = fs[ws];
-          null === ss || void 0 === ss ? Ts && delete Ts[ws] : (Ts ??= {}, Ts[ws] = ss)
+      }(xx.payload, Hx))) && function(xx) {
+        if (null === xx || "object" !== typeof xx || null === xx.settings || "object" !== typeof xx.settings) return;
+        const Hx = String(xx.eId),
+          Ox = xx.settings;
+        let rx = Sx.get(Hx);
+        for (const Kx in Ox) {
+          if (!Jx.has(Kx)) continue;
+          const xx = Ox[Kx];
+          null === xx || void 0 === xx ? rx && delete rx[Kx] : (rx ??= {}, rx[Kx] = xx)
         }
-        Ts && vs.set(Qs, Ts)
-      }((0, Ds.b)(ss.payload))
-    })), (0, Ks.g)((() => {
-      vs.clear()
+        rx && Sx.set(Hx, rx)
+      }((0, hx.b)(xx.payload))
+    })), (0, cx.d)((() => {
+      Sx.clear()
     }))
   },
-  43242: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => Bs,
-      f: () => vs,
-      i: () => Hs
+  43610: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => Xx,
+      f: () => Sx,
+      j: () => ox
     });
-    var Ts = fs(41081),
-      ws = fs(2153),
-      Ds = fs(1377),
-      Ks = fs(42997),
-      ls = fs(43e3),
-      Fs = fs(43023);
-    const vs = new Ts.e;
-    let Us = {};
+    var rx = Ox(41377),
+      Kx = Ox(2320),
+      hx = Ox(1502),
+      cx = Ox(43349),
+      Jx = Ox(43355),
+      tx = Ox(43367);
+    const Sx = new rx.d;
+    let Dx = {};
 
-    function Hs(ss) {
-      return Us[ss]
+    function ox(xx) {
+      return Dx[xx]
     }
-    const as = new Ds.d;
+    const ix = new hx.e;
 
-    function Bs(ss) {
-      return as.add(ss)
+    function Xx(xx) {
+      return ix.add(xx)
     }
 
-    function Os(ss) {
-      as.callEach(ss, "a roster listener")
-    }(0, Fs.k)(Ks.Z, (ss => {
-      const Qs = (0, ls.e)(Ks.Z, ss);
-      if (void 0 === Qs) return;
-      const fs = Qs.RT.some((ss => {
+    function Ix(xx) {
+      ix.callEach(xx, "a roster listener")
+    }(0, tx.j)(cx.ab, (xx => {
+      const Hx = (0, Jx.e)(cx.ab, xx);
+      if (void 0 === Hx) return;
+      const Ox = Hx.Br.some((xx => {
           let {
-            PT: Qs,
-            oT: fs
-          } = ss;
-          return null !== fs && vs.has(Qs) && vs.getName(Qs) !== fs
+            Zr: Hx,
+            gr: Ox
+          } = xx;
+          return null !== Ox && Sx.has(Hx) && Sx.getName(Hx) !== Ox
         })),
         {
-          added: Ts,
-          removed: Ds,
-          settingChanges: Fs
-        } = vs.apply(Qs),
-        Us = new Set;
-      for (const ws of Fs)
-        for (const ss in ws.settings) Us.add(ss);
-      const Hs = fs || Ts.length > 0 || Ds.length > 0;
-      (Hs || Us.has("hideNameSeed")) && function() {
-        const ss = new Map;
-        for (const Qs of vs.ids()) {
-          const fs = vs.getName(Qs),
-            Ts = vs.getSetting(Qs, "hideNameSeed");
-          void 0 !== fs && void 0 !== Ts && null !== Ts && ss.set(fs, Ts)
+          added: rx,
+          removed: hx,
+          settingChanges: tx
+        } = Sx.apply(Hx),
+        Dx = new Set;
+      for (const Kx of tx)
+        for (const xx in Kx.settings) Dx.add(xx);
+      const ox = Ox || rx.length > 0 || hx.length > 0;
+      (ox || Dx.has("hideNameSeed")) && function() {
+        const xx = new Map;
+        for (const Hx of Sx.ids()) {
+          const Ox = Sx.getName(Hx),
+            rx = Sx.getSetting(Hx, "hideNameSeed");
+          void 0 !== Ox && void 0 !== rx && null !== rx && xx.set(Ox, rx)
         }
-        ws.d.replaceAll(ss)
-      }(), Os({
+        Kx.d.replaceAll(xx)
+      }(), Ix({
         kind: "roster",
-        members: Hs,
-        settings: Us
+        members: ox,
+        settings: Dx
       })
-    })), (0, Fs.k)(Ks.O, (ss => {
-      const Qs = (0, ls.e)(Ks.O, ss);
-      if (void 0 !== Qs) {
+    })), (0, tx.j)(cx.M, (xx => {
+      const Hx = (0, Jx.e)(cx.M, xx);
+      if (void 0 !== Hx) {
         for (const {
-            uQ: ss,
-            IQ: fs,
-            pQ: Ts
+            mH: xx,
+            sH: Ox,
+            nH: rx
           }
-          of Qs) Us[ss] = {
-          ...Us[ss],
-          [fs]: Ts
+          of Hx) Dx[xx] = {
+          ...Dx[xx],
+          [Ox]: rx
         };
-        Os({
+        Ix({
           kind: "cosmetics",
-          updates: Qs
+          updates: Hx
         })
       }
-    })), (0, Fs.g)((() => {
-      vs.clear(), Us = {}, ws.d.clear(), Os({
+    })), (0, tx.d)((() => {
+      Sx.clear(), Dx = {}, Kx.d.clear(), Ix({
         kind: "reset"
       })
-    })), (0, Fs.h)((() => {
-      vs.clear(), Os({
+    })), (0, tx.g)((() => {
+      Sx.clear(), Ix({
         kind: "reset"
       })
     }))
   },
-  43261: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      b: () => Ls,
-      c: () => Ms,
-      g: () => us,
-      h: () => Is
+  43620: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      b: () => dx,
+      f: () => Nx,
+      i: () => Qx,
+      m: () => mx
     });
-    var Ts = fs(1338),
-      ws = fs(632),
-      Ds = fs(101),
-      Ks = fs(5932),
-      ls = fs(42973),
-      Fs = fs(42990),
-      vs = fs(38266),
-      Us = fs(43252),
-      Hs = fs(43242),
-      as = fs(43e3),
-      Bs = fs(43023);
+    var rx = Ox(1452),
+      Kx = Ox(722),
+      hx = Ox(99),
+      cx = Ox(5964),
+      Jx = Ox(43324),
+      tx = Ox(43340),
+      Sx = Ox(38598),
+      Dx = Ox(43617),
+      ox = Ox(43610),
+      ix = Ox(43355),
+      Xx = Ox(43367);
 
-    function Os(ss) {
+    function Ix(xx) {
       let {
-        deadEId: Qs,
-        killerEId: fs,
-        killerLifeformType: Ts,
-        withItem: ws,
-        killstreak: Ds
-      } = ss;
+        deadEId: Hx,
+        killerEId: Ox,
+        killerLifeformType: rx,
+        withItem: Kx,
+        killstreak: hx
+      } = xx;
       return {
-        killer: Ns({
-          eId: fs,
-          lifeformType: Ts
+        killer: ax({
+          eId: Ox,
+          lifeformType: rx
         }),
-        victim: Ns({
-          eId: Qs
+        victim: ax({
+          eId: Hx
         }),
-        withItem: ws,
-        killstreak: Ds
+        withItem: Kx,
+        killstreak: hx
       }
     }
 
-    function As(ss) {
+    function jx(xx) {
       let {
-        killer: Qs,
-        victim: fs,
-        withItem: Ts
-      } = ss;
+        killer: Hx,
+        victim: Ox,
+        withItem: rx
+      } = xx;
       return {
-        killer: Ns(Qs),
-        victim: Ns(fs),
-        withItem: Ts,
+        killer: ax(Hx),
+        victim: ax(Ox),
+        withItem: rx,
         killstreak: 0
       }
     }
 
-    function Ms(ss) {
-      ks && Zs((() => "killed" === ss.kind ? Os(ss.body) : As(ss.body)))
+    function Nx(xx) {
+      Yx && ux((() => "killed" === xx.kind ? Ix(xx.body) : jx(xx.body)))
     }
-    const ys = "#2727f1",
-      es = "#912c2c";
+    const Ax = "#2727f1",
+      fx = "#912c2c";
 
-    function ns(ss, Qs) {
-      var fs;
-      return Hs.f.has(ss) ? null === (fs = Hs.f.getSettings(ss)) || void 0 === fs ? void 0 : fs[Qs] : (0, Us.b)(ss, Qs)
+    function Tx(xx, Hx) {
+      var Ox;
+      return ox.f.has(xx) ? null === (Ox = ox.f.getSettings(xx)) || void 0 === Ox ? void 0 : Ox[Hx] : (0, Dx.e)(xx, Hx)
     }
 
-    function Ns(ss) {
-      var Qs, fs, Ks, ls, Us;
+    function ax(xx) {
+      var Hx, Ox, cx, Jx, Dx;
       let {
-        eId: as,
-        name: Bs,
-        colour: Os,
-        lifeformType: As
-      } = ss;
-      if (void 0 === as || null === as || "" === as) {
-        const ss = Bs || null;
+        eId: ix,
+        name: Xx,
+        colour: Ix,
+        lifeformType: jx
+      } = xx;
+      if (void 0 === ix || null === ix || "" === ix) {
+        const xx = Xx || null;
         return {
           id: null,
-          shownName: ss,
-          lifeformType: null === ss && null !== As && void 0 !== As ? As : null,
-          colour: Os || null,
+          shownName: xx,
+          lifeformType: null === xx && null !== jx && void 0 !== jx ? jx : null,
+          colour: Ix || null,
           local: !1,
           realName: null
         }
       }
-      const Ms = String(as),
-        Ns = null === (Qs = (0, vs.i)()) || void 0 === Qs ? void 0 : Qs.api,
-        cs = void 0 !== Ns && String(Ns.localId) === Ms,
-        Gs = null !== (fs = Hs.f.getName(Ms)) && void 0 !== fs ? fs : null,
-        Cs = null !== (Ks = ns(Ms, "hideNameSeed")) && void 0 !== Ks ? Ks : null;
-      let ks = null === Gs ? null : (0, Ts.d)(Gs, !Ds.featureFlags.canSeeRealPlayerNames, Cs) || null,
-        hs = null;
-      if (null === ks && void 0 !== Ns) {
-        const ss = Ns.getEntityType(Ms);
-        "Player" !== ss && (ks = (0, Fs.j)(Ns, +Ms) || null), hs = ws.j.includes(ss) ? ss : null
+      const Nx = String(ix),
+        ax = null === (Hx = (0, Sx.g)()) || void 0 === Hx ? void 0 : Hx.api,
+        Px = void 0 !== ax && String(ax.localId) === Nx,
+        zx = null !== (Ox = ox.f.getName(Nx)) && void 0 !== Ox ? Ox : null,
+        Wx = null !== (cx = Tx(Nx, "hideNameSeed")) && void 0 !== cx ? cx : null;
+      let Yx = null === zx ? null : (0, rx.e)(zx, !hx.featureFlags.canSeeRealPlayerNames, Wx) || null,
+        Fx = null;
+      if (null === Yx && void 0 !== ax) {
+        const xx = ax.getEntityType(Nx);
+        "Player" !== xx && (Yx = (0, tx.f)(ax, +Nx) || null), Fx = Kx.p.includes(xx) ? xx : null
       }
       return {
-        id: Ms,
-        shownName: ks,
-        lifeformType: null === ks && null !== (ls = null !== (Us = hs) && void 0 !== Us ? Us : As) && void 0 !== ls ? ls : null,
-        colour: Os || ns(Ms, "killfeedColour") || (cs ? ys : es),
-        local: cs,
-        realName: Gs
+        id: Nx,
+        shownName: Yx,
+        lifeformType: null === Yx && null !== (Jx = null !== (Dx = Fx) && void 0 !== Dx ? Dx : jx) && void 0 !== Jx ? Jx : null,
+        colour: Ix || Tx(Nx, "killfeedColour") || (Px ? Ax : fx),
+        local: Px,
+        realName: zx
       }
     }
-    const cs = 32;
-    let Gs = [],
-      Cs = null,
-      ks = !1,
-      hs = !1;
+    const Px = 32;
+    let zx = [],
+      Wx = null,
+      Yx = !1,
+      Fx = !1;
 
-    function Zs(ss) {
-      null === Cs ? (Gs.length === cs && Gs.shift(), Gs.push(ss)) : Cs(ss())
+    function ux(xx) {
+      null === Wx ? (zx.length === Px && zx.shift(), zx.push(xx)) : Wx(xx())
     }
 
-    function Ls() {
-      hs || (hs = !0, (0, Bs.k)(Ks.oc.PlayerKilled, (ss => {
-        const Qs = (0, as.h)(ss);
-        (0, as.d)(Qs) && Zs((() => Os(Qs)))
-      })), (0, Bs.k)(Ks.oc.CustomKillfeed, (ss => {
-        const Qs = (0, as.h)(ss);
-        (0, as.d)(Qs) && (0, as.d)(Qs.killer) && (0, as.d)(Qs.victim) && Zs((() => As(Qs)))
-      })), (0, Bs.g)((() => {
-        Gs = []
+    function dx() {
+      Fx || (Fx = !0, (0, Xx.j)(cx.dc.PlayerKilled, (xx => {
+        const Hx = (0, ix.g)(xx);
+        (0, ix.b)(Hx) && ux((() => Ix(Hx)))
+      })), (0, Xx.j)(cx.dc.CustomKillfeed, (xx => {
+        const Hx = (0, ix.g)(xx);
+        (0, ix.b)(Hx) && (0, ix.b)(Hx.killer) && (0, ix.b)(Hx.victim) && ux((() => jx(Hx)))
+      })), (0, Xx.d)((() => {
+        zx = []
       })))
     }
-    const ds = Object.freeze([0, 0, 0]),
-      ts = [0, 0, 0],
-      rs = [0, 0, 0],
-      us = {
+    const Gx = Object.freeze([0, 0, 0]),
+      bx = [0, 0, 0],
+      Mx = [0, 0, 0],
+      Qx = {
         kill: {
-          watch(ss) {
-            if (ks = !0, 0 === Gs.length) return Cs = ss, () => {
-              ks = !1, Cs = null
+          watch(xx) {
+            if (Yx = !0, 0 === zx.length) return Wx = xx, () => {
+              Yx = !1, Wx = null
             };
-            const Qs = setTimeout((() => {
-              const Qs = Gs;
-              Gs = [], Cs = ss;
-              for (const Ts of Qs) try {
-                ss(Ts())
-              } catch (fs) {
-                console.error("[bloxd-wasm-client] a kept kill couldn't be handed on", fs)
+            const Hx = setTimeout((() => {
+              const Hx = zx;
+              zx = [], Wx = xx;
+              for (const rx of Hx) try {
+                xx(rx())
+              } catch (Ox) {
+                console.error("[bloxd-wasm-client] a kept kill couldn't be handed on", Ox)
               }
             }), 0);
             return () => {
-              clearTimeout(Qs), ks = !1, Cs = null
+              clearTimeout(Hx), Yx = !1, Wx = null
             }
           }
         }
       },
-      Is = {
+      mx = {
         localPos() {
-          const ss = (0, vs.i)();
-          if (null === ss) return ds;
-          const Qs = ss.api.apiView;
-          for (let fs = 0; fs < 3; fs++) ts[fs] = ls.s.localPos(Qs, 0, fs);
-          return ts
+          const xx = (0, Sx.g)();
+          if (null === xx) return Gx;
+          const Hx = xx.api.apiView;
+          for (let Ox = 0; Ox < 3; Ox++) bx[Ox] = Jx.r.localPos(Hx, 0, Ox);
+          return bx
         },
         targetedBlockPos() {
-          const ss = (0, vs.i)();
-          if (null === ss || ls.s.targetBlockId(ss.api.apiView, 0) === ls.Tc) return null;
-          for (let Qs = 0; Qs < 3; Qs++) rs[Qs] = ls.s.targetBlock(ss.api.apiView, 0, Qs);
-          return rs
+          const xx = (0, Sx.g)();
+          if (null === xx || Jx.r.targetBlockId(xx.api.apiView, 0) === Jx.fd) return null;
+          for (let Hx = 0; Hx < 3; Hx++) Mx[Hx] = Jx.r.targetBlock(xx.api.apiView, 0, Hx);
+          return Mx
         }
       }
   },
-  41081: (ss, Qs, fs) => {
-    fs.d(Qs, {
-      e: () => Ts
+  41377: (xx, Hx, Ox) => {
+    Ox.d(Hx, {
+      d: () => rx
     });
-    class Ts {
+    class rx {
       constructor() {
         this.members = new Map
       }
-      apply(ss) {
-        const Qs = {
+      apply(xx) {
+        const Hx = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const Ts of ss.RT) {
-          let ss = this.members.get(Ts.PT);
-          if (ss || (ss = {
+        for (const rx of xx.Br) {
+          let xx = this.members.get(rx.Zr);
+          if (xx || (xx = {
               name: null,
               settings: {}
-            }, this.members.set(Ts.PT, ss), Qs.added.push(Ts.PT)), null !== Ts.oT && (ss.name = Ts.oT), null !== Ts.ST || Ts.Qw.length > 0) {
-            const fs = null === Ts.ST ? {} : JSON.parse(Ts.ST);
-            Object.assign(ss.settings, fs);
-            for (const Qs of Ts.Qw) delete ss.settings[Qs], fs[Qs] = void 0;
-            Qs.settingChanges.push({
-              playerId: Ts.PT,
-              settings: fs
+            }, this.members.set(rx.Zr, xx), Hx.added.push(rx.Zr)), null !== rx.gr && (xx.name = rx.gr), null !== rx.Cr || rx.kr.length > 0) {
+            const Ox = null === rx.Cr ? {} : JSON.parse(rx.Cr);
+            Object.assign(xx.settings, Ox);
+            for (const Hx of rx.kr) delete xx.settings[Hx], Ox[Hx] = void 0;
+            Hx.settingChanges.push({
+              playerId: rx.Zr,
+              settings: Ox
             })
           }
         }
-        for (const Ts of ss.fw) {
-          const ss = this.members.get(Ts);
-          var fs;
-          if (ss) this.members.delete(Ts), Qs.removed.push({
-            playerId: Ts,
-            name: null !== (fs = ss.name) && void 0 !== fs ? fs : void 0
+        for (const rx of xx.yr) {
+          const xx = this.members.get(rx);
+          var Ox;
+          if (xx) this.members.delete(rx), Hx.removed.push({
+            playerId: rx,
+            name: null !== (Ox = xx.name) && void 0 !== Ox ? Ox : void 0
           })
         }
-        return Qs
+        return Hx
       }
-      has(ss) {
-        return this.members.has(ss)
+      has(xx) {
+        return this.members.has(xx)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(ss) {
-        var Qs, fs;
-        return null !== (Qs = null === (fs = this.members.get(ss)) || void 0 === fs ? void 0 : fs.name) && void 0 !== Qs ? Qs : void 0
+      getName(xx) {
+        var Hx, Ox;
+        return null !== (Hx = null === (Ox = this.members.get(xx)) || void 0 === Ox ? void 0 : Ox.name) && void 0 !== Hx ? Hx : void 0
       }
-      getSettings(ss) {
-        var Qs;
-        return null === (Qs = this.members.get(ss)) || void 0 === Qs ? void 0 : Qs.settings
+      getSettings(xx) {
+        var Hx;
+        return null === (Hx = this.members.get(xx)) || void 0 === Hx ? void 0 : Hx.settings
       }
-      getSetting(ss, Qs) {
-        var fs;
-        return null === (fs = this.members.get(ss)) || void 0 === fs ? void 0 : fs.settings[Qs]
+      getSetting(xx, Hx) {
+        var Ox;
+        return null === (Ox = this.members.get(xx)) || void 0 === Ox ? void 0 : Ox.settings[Hx]
       }
       clear() {
         this.members.clear()
@@ -712,4 +712,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const xx in modules) Object.freeze(modules[xx]);
