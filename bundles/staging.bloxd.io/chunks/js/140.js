@@ -1,134 +1,134 @@
 export const id = 140;
 export const ids = [140];
 export const modules = {
-  10215: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => cx,
-      c: () => hx
+  10183: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      b: () => Ne,
+      d: () => Ee
     });
-    var rx = Ox(2389);
-    const Kx = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
-      hx = xx => "string" === typeof xx.icon && "" !== xx.icon && "string" === typeof xx.keycode && Kx.test(xx.keycode),
-      cx = xx => "Space" === xx ? "_" : rx.g[xx]
+    var Be = Pe(2341);
+    const fe = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
+      Ee = ee => "string" === typeof ee.icon && "" !== ee.icon && "string" === typeof ee.keycode && fe.test(ee.keycode),
+      Ne = ee => "Space" === ee ? "_" : Be.k[ee]
   },
-  38934: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => Kx,
-      h: () => hx
+  39017: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      c: () => fe,
+      d: () => Ee
     });
-    let rx = !1;
+    let Be = !1;
 
-    function Kx() {
-      return rx
+    function fe() {
+      return Be
     }
 
-    function hx(xx) {
-      return rx !== xx && (rx = xx, !0)
+    function Ee(ee) {
+      return Be !== ee && (Be = ee, !0)
     }
   },
-  42237: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => rx
+  42537: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      c: () => Be
     });
-    class rx {
-      constructor(xx) {
-        this.events = xx, this.recent = [], this.episode = null, this.sampleSum = 0, this.sampleCount = 0, this.minWindowAvg = null
+    class Be {
+      constructor(ee) {
+        this.events = ee, this.recent = [], this.episode = null, this.sampleSum = 0, this.sampleCount = 0, this.minWindowAvg = null
       }
-      addSample(xx, Hx) {
-        if (null === xx) return this.recent.length = 0, void this.endEpisode(Hx);
-        if (this.sampleSum += xx, this.sampleCount++, this.recent.push(xx), this.recent.length > 5 && this.recent.shift(), null !== this.episode && (this.episode.minFps = Math.min(this.episode.minFps, xx), this.episode.sum += xx, this.episode.count++), this.recent.length < 5) return;
-        const Ox = function(xx) {
-          let Hx = 0;
-          for (const Ox of xx) Hx += Ox;
-          return Hx / xx.length
+      addSample(ee, Me) {
+        if (null === ee) return this.recent.length = 0, void this.endEpisode(Me);
+        if (this.sampleSum += ee, this.sampleCount++, this.recent.push(ee), this.recent.length > 5 && this.recent.shift(), null !== this.episode && (this.episode.minFps = Math.min(this.episode.minFps, ee), this.episode.sum += ee, this.episode.count++), this.recent.length < 5) return;
+        const Pe = function(ee) {
+          let Me = 0;
+          for (const Pe of ee) Me += Pe;
+          return Me / ee.length
         }(this.recent);
-        this.minWindowAvg = null === this.minWindowAvg ? Ox : Math.min(this.minWindowAvg, Ox), null === this.episode && Ox < 20 ? (this.episode = {
-          startedAtMs: Hx - 5e3,
+        this.minWindowAvg = null === this.minWindowAvg ? Pe : Math.min(this.minWindowAvg, Pe), null === this.episode && Pe < 20 ? (this.episode = {
+          startedAtMs: Me - 5e3,
           minFps: Math.min(...this.recent),
-          sum: 5 * Ox,
+          sum: 5 * Pe,
           count: 5
-        }, this.events.onEpisodeStarted(Ox)) : null !== this.episode && Ox >= 25 && this.endEpisode(Hx)
+        }, this.events.onEpisodeStarted(Pe)) : null !== this.episode && Pe >= 25 && this.endEpisode(Me)
       }
-      endEpisode(xx) {
+      endEpisode(ee) {
         if (null === this.episode) return;
         const {
-          startedAtMs: Hx,
-          minFps: Ox,
-          sum: rx,
-          count: Kx
+          startedAtMs: Me,
+          minFps: Pe,
+          sum: Be,
+          count: fe
         } = this.episode;
         this.episode = null, this.events.onEpisodeEnded({
-          startedAtMs: Hx,
-          durationMs: xx - Hx,
-          minFps: hx(Ox),
-          avgFps: hx(rx / Kx)
+          startedAtMs: Me,
+          durationMs: ee - Me,
+          minFps: Ee(Pe),
+          avgFps: Ee(Be / fe)
         })
       }
       getTags() {
         return null === this.minWindowAvg ? null : {
-          fps_min_bucket: Kx(this.minWindowAvg),
-          fps_avg_bucket: Kx(this.sampleSum / this.sampleCount)
+          fps_min_bucket: fe(this.minWindowAvg),
+          fps_avg_bucket: fe(this.sampleSum / this.sampleCount)
         }
       }
     }
 
-    function Kx(xx) {
-      return xx < 15 ? "<15" : xx < 30 ? "15-30" : xx < 50 ? "30-50" : "50+"
+    function fe(ee) {
+      return ee < 15 ? "<15" : ee < 30 ? "15-30" : ee < 50 ? "30-50" : "50+"
     }
 
-    function hx(xx) {
-      return Math.round(10 * xx) / 10
+    function Ee(ee) {
+      return Math.round(10 * ee) / 10
     }
   },
-  42222: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => Kx
+  42515: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      d: () => fe
     });
-    var rx = Ox(1526);
+    var Be = Pe(1480);
 
-    function Kx(xx) {
-      if ("error" === xx.type) {
+    function fe(ee) {
+      if ("error" === ee.type) {
         const {
-          error: Hx,
-          filename: Ox
-        } = xx;
-        return Hx instanceof Error && (Ox.startsWith(window.location.origin) || Ox.startsWith("wasm://"))
+          error: Me,
+          filename: Pe
+        } = ee;
+        return Me instanceof Error && (Pe.startsWith(window.location.origin) || Pe.startsWith("wasm://"))
       }
-      const Hx = xx.reason;
-      if (Hx instanceof Error) {
-        var Ox;
-        const xx = `${Hx.name}: ${Hx.message}`;
-        return !(0, rx.j)(null !== (Ox = Hx.stack) && void 0 !== Ox ? Ox : "") && !(0, rx.h)(xx) && !(0, rx.i)(xx)
+      const Me = ee.reason;
+      if (Me instanceof Error) {
+        var Pe;
+        const ee = `${Me.name}: ${Me.message}`;
+        return !(0, Be.o)(null !== (Pe = Me.stack) && void 0 !== Pe ? Pe : "") && !(0, Be.i)(ee) && !(0, Be.k)(ee)
       }
-      return "string" === typeof Hx && !(0, rx.h)(Hx)
+      return "string" === typeof Me && !(0, Be.i)(Me)
     }
   },
-  42230: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => ux
+  42522: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      d: () => ne
     });
-    var rx = Ox(17),
-      Kx = Ox(2336),
-      hx = Ox(38934),
-      cx = Ox(21),
-      Jx = Ox(1975),
-      tx = Ox(41946),
-      Sx = Ox(10215),
-      Dx = Ox(2082),
-      ox = Ox(2379),
-      ix = Ox(29),
-      Xx = Ox(42198),
-      Ix = Ox(2385),
-      jx = Ox(7833);
-    const Nx = [...Object.values(Ix.g).flat(), "ShiftLeft", "ShiftRight", "Enter", "KeyT", "Slash", "Escape", "Tab", "MetaLeft", "MetaRight", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", "F1", "F5", "F6", "F7", "F11", "F12", "Mouse4", "Mouse5"],
-      Ax = [
+    var Be = Pe(24),
+      fe = Pe(2293),
+      Ee = Pe(39017),
+      Ne = Pe(26),
+      Qe = Pe(1901),
+      Fe = Pe(42217),
+      ge = Pe(10183),
+      Ue = Pe(2034),
+      Ke = Pe(2329),
+      ke = Pe(36),
+      ie = Pe(42466),
+      de = Pe(2333),
+      me = Pe(7694);
+    const Oe = [...Object.values(de.h).flat(), "ShiftLeft", "ShiftRight", "Enter", "KeyT", "Slash", "Escape", "Tab", "MetaLeft", "MetaRight", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", "F1", "F5", "F6", "F7", "F11", "F12", "Mouse4", "Mouse5"],
+      Re = [
         [1, "Mouse1"],
         [4, "Mouse2"],
         [2, "Mouse3"],
         [8, "Mouse4"],
         [16, "Mouse5"]
       ],
-      fx = {
+      ue = {
         forward: "forward",
         backward: "backward",
         left: "left",
@@ -140,254 +140,257 @@ export const modules = {
         "alt-fire": "secondary",
         "mid-fire": "middle"
       };
-    class Tx {
-      constructor(xx) {
-        this.source = xx, this.keyListeners = [], this.actionsListeners = [], this.pointerLockListeners = [], this.UJ = new Uint8Array(jx.d.length), this.heldCount = 0, this.actionBits = 0, this.typing = !1, this.pointerLocked = !1, this.mouseButtons = 0, this.keyTable = null, xx.onBindingsChanged((() => {
+    class Ze {
+      constructor(ee) {
+        this.source = ee, this.keyListeners = [], this.actionsListeners = [], this.pointerLockListeners = [], this.Gg = new Uint8Array(me.c.length), this.heldCount = 0, this.actionBits = 0, this.typing = !1, this.pointerLocked = !1, this.mouseButtons = 0, this.keyTable = null, ee.onBindingsChanged((() => {
           this.keyTable = null
         }))
       }
-      onKey(xx) {
-        return Px(this.keyListeners, xx)
+      onKey(ee) {
+        return re(this.keyListeners, ee)
       }
-      onUnboundKey(xx) {
-        return this.onKey(((Hx, Ox, rx, Kx, hx, cx) => {
-          Ox && Kx && !rx && xx(Hx, cx)
+      onUnboundKey(ee) {
+        return this.onKey(((Me, Pe, Be, fe, Ee, Ne) => {
+          Pe && fe && !Be && ee(Me, Ne)
         }))
       }
-      onActions(xx) {
-        return Px(this.actionsListeners, xx)
+      onActions(ee) {
+        return re(this.actionsListeners, ee)
       }
-      onPointerLock(xx) {
-        return Px(this.pointerLockListeners, xx)
+      onPointerLock(ee) {
+        return re(this.pointerLockListeners, ee)
       }
       getActionBits() {
         return this.actionBits
       }
-      listen(xx, Hx) {
-        this.typing = this.source.isTyping(Hx.activeElement), this.pointerLocked = null !== Hx.pointerLockElement;
-        const Ox = {
+      isPointerLocked() {
+        return this.pointerLocked
+      }
+      listen(ee, Me) {
+        this.typing = this.source.isTyping(Me.activeElement), this.pointerLocked = null !== Me.pointerLockElement;
+        const Pe = {
           capture: !0,
           passive: !0
         };
-        xx.addEventListener("keydown", (xx => {
-          this.setTyping(this.source.isTyping(ax(xx))), xx.isComposing || this.typing || this.keyDown(xx.code, xx.altKey || xx.ctrlKey || xx.metaKey)
-        }), Ox), xx.addEventListener("keyup", (xx => {
-          this.typing || ("MetaLeft" === xx.code || "MetaRight" === xx.code ? this.releaseAll() : this.keyUp((0, jx.e)(xx.code)))
-        }), Ox);
-        const rx = xx => {
-          "mouse" === xx.pointerType && xx.isTrusted && this.setMouseButtons(xx.buttons, xx.altKey || xx.ctrlKey || xx.metaKey)
+        ee.addEventListener("keydown", (ee => {
+          this.setTyping(this.source.isTyping(Se(ee))), ee.isComposing || this.typing || this.keyDown(ee.code, ee.altKey || ee.ctrlKey || ee.metaKey)
+        }), Pe), ee.addEventListener("keyup", (ee => {
+          this.typing || ("MetaLeft" === ee.code || "MetaRight" === ee.code ? this.releaseAll() : this.keyUp((0, me.e)(ee.code)))
+        }), Pe);
+        const Be = ee => {
+          "mouse" === ee.pointerType && ee.isTrusted && this.setMouseButtons(ee.buttons, ee.altKey || ee.ctrlKey || ee.metaKey)
         };
-        xx.addEventListener("pointerdown", rx, Ox), xx.addEventListener("pointermove", rx, Ox), xx.addEventListener("pointerup", rx, Ox), xx.addEventListener("focusin", (xx => {
-          this.setTyping(this.source.isTyping(ax(xx)))
-        }), Ox), xx.addEventListener("focusout", (xx => {
-          this.setTyping(this.source.isTyping(xx.relatedTarget))
-        }), Ox), xx.addEventListener("blur", (Hx => {
-          Hx.target === xx && this.releaseAll()
-        }), Ox), Hx.addEventListener("visibilitychange", (() => {
-          Hx.hidden && this.releaseAll()
-        })), Hx.addEventListener("pointerlockchange", (() => {
-          const xx = null !== Hx.pointerLockElement;
-          if (xx !== this.pointerLocked) {
-            this.pointerLocked = xx;
-            const Hx = this.source.now();
-            for (const Ox of this.pointerLockListeners) Ox(xx, Hx)
+        ee.addEventListener("pointerdown", Be, Pe), ee.addEventListener("pointermove", Be, Pe), ee.addEventListener("pointerup", Be, Pe), ee.addEventListener("focusin", (ee => {
+          this.setTyping(this.source.isTyping(Se(ee)))
+        }), Pe), ee.addEventListener("focusout", (ee => {
+          this.setTyping(this.source.isTyping(ee.relatedTarget))
+        }), Pe), ee.addEventListener("blur", (Me => {
+          Me.target === ee && this.releaseAll()
+        }), Pe), Me.addEventListener("visibilitychange", (() => {
+          Me.hidden && this.releaseAll()
+        })), Me.addEventListener("pointerlockchange", (() => {
+          const ee = null !== Me.pointerLockElement;
+          if (ee !== this.pointerLocked) {
+            this.pointerLocked = ee;
+            const Me = this.source.now();
+            for (const Pe of this.pointerLockListeners) Pe(ee, Me)
           }
         }))
       }
-      keyDown(xx, Hx) {
-        const Ox = (0, jx.e)(xx);
-        if (0 !== this.UJ[Ox]) return;
-        const rx = this.source.isInPlay(),
-          Kx = rx ? this.getKeyTable() : null,
-          hx = null === Kx || Hx || 1 === Kx.bound[Ox],
-          cx = null !== Kx && 0 !== Kx.actionBits[Ox];
-        this.UJ[Ox] = 1 + (hx ? 1 : 0) + (rx ? 2 : 0) + (cx ? 4 : 0), this.heldCount++, this.emit(Ox, !0, hx, rx, cx), cx && this.updateActionBits()
+      keyDown(ee, Me) {
+        const Pe = (0, me.e)(ee);
+        if (0 !== this.Gg[Pe]) return;
+        const Be = this.source.isInPlay(),
+          fe = Be ? this.getKeyTable() : null,
+          Ee = null === fe || Me || 1 === fe.bound[Pe],
+          Ne = null !== fe && 0 !== fe.actionBits[Pe];
+        this.Gg[Pe] = 1 + (Ee ? 1 : 0) + (Be ? 2 : 0) + (Ne ? 4 : 0), this.heldCount++, this.emit(Pe, !0, Ee, Be, Ne), Ne && this.updateActionBits()
       }
-      keyUp(xx) {
-        this.release(xx) && this.updateActionBits()
+      keyUp(ee) {
+        this.release(ee) && this.updateActionBits()
       }
-      setMouseButtons(xx, Hx) {
-        const Ox = xx ^ this.mouseButtons;
-        if (0 !== Ox) {
-          this.mouseButtons = xx;
-          for (const [rx, Kx] of Ax) 0 !== (Ox & rx) && (0 === (xx & rx) ? this.keyUp((0, jx.e)(Kx)) : !this.typing && this.source.isInPlay() && this.keyDown(Kx, Hx))
+      setMouseButtons(ee, Me) {
+        const Pe = ee ^ this.mouseButtons;
+        if (0 !== Pe) {
+          this.mouseButtons = ee;
+          for (const [Be, fe] of Re) 0 !== (Pe & Be) && (0 === (ee & Be) ? this.keyUp((0, me.e)(fe)) : !this.typing && this.source.isInPlay() && this.keyDown(fe, Me))
         }
       }
       releaseAll() {
-        let xx = !1;
-        for (let Hx = 0; this.heldCount > 0 && Hx < this.UJ.length; Hx++) xx = this.release(Hx) || xx;
-        this.mouseButtons = 0, xx && this.updateActionBits()
+        let ee = !1;
+        for (let Me = 0; this.heldCount > 0 && Me < this.Gg.length; Me++) ee = this.release(Me) || ee;
+        this.mouseButtons = 0, ee && this.updateActionBits()
       }
-      release(xx) {
-        const Hx = this.UJ[xx];
-        if (0 === Hx) return !1;
-        this.UJ[xx] = 0, this.heldCount--;
-        const Ox = 0 !== (Hx - 1 & 2);
-        return this.emit(xx, !1, 0 !== (Hx - 1 & 1), Ox, 0 !== (Hx - 1 & 4)), Ox
+      release(ee) {
+        const Me = this.Gg[ee];
+        if (0 === Me) return !1;
+        this.Gg[ee] = 0, this.heldCount--;
+        const Pe = 0 !== (Me - 1 & 2);
+        return this.emit(ee, !1, 0 !== (Me - 1 & 1), Pe, 0 !== (Me - 1 & 4)), Pe
       }
       updateActionBits() {
-        let xx = 0;
+        let ee = 0;
         if (this.heldCount > 0) {
-          const Hx = this.getKeyTable().actionBits;
-          for (let Ox = 0; Ox < this.UJ.length; Ox++) {
-            const rx = this.UJ[Ox];
-            0 !== rx && 0 !== (rx - 1 & 2) && (xx |= Hx[Ox])
+          const Me = this.getKeyTable().actionBits;
+          for (let Pe = 0; Pe < this.Gg.length; Pe++) {
+            const Be = this.Gg[Pe];
+            0 !== Be && 0 !== (Be - 1 & 2) && (ee |= Me[Pe])
           }
         }
-        if (xx === this.actionBits) return;
-        this.actionBits = xx;
-        const Hx = this.source.now();
-        for (const Ox of this.actionsListeners) Ox(xx, Hx)
+        if (ee === this.actionBits) return;
+        this.actionBits = ee;
+        const Me = this.source.now();
+        for (const Pe of this.actionsListeners) Pe(ee, Me)
       }
       getKeyTable() {
-        return this.keyTable ??= function(xx, Hx) {
-          const Ox = new Uint8Array(jx.d.length),
-            rx = new Uint16Array(jx.d.length);
-          Ox[0] = 1;
-          for (const Kx of Nx) Ox[(0, jx.e)(Kx)] = 1;
-          for (const [Kx, hx] of Object.entries(xx)) {
-            if (Hx.has(Kx)) continue;
-            const xx = fx[Kx],
-              cx = void 0 === xx ? 0 : (0, jx.l)(xx);
-            for (const Hx of hx) {
-              const xx = (0, jx.e)(Hx);
-              Ox[xx] = 1, 0 !== xx && (rx[xx] |= cx)
+        return this.keyTable ??= function(ee, Me) {
+          const Pe = new Uint8Array(me.c.length),
+            Be = new Uint16Array(me.c.length);
+          Pe[0] = 1;
+          for (const fe of Oe) Pe[(0, me.e)(fe)] = 1;
+          for (const [fe, Ee] of Object.entries(ee)) {
+            if (Me.has(fe)) continue;
+            const ee = ue[fe],
+              Ne = void 0 === ee ? 0 : (0, me.j)(ee);
+            for (const Me of Ee) {
+              const ee = (0, me.e)(Me);
+              Pe[ee] = 1, 0 !== ee && (Be[ee] |= Ne)
             }
           }
           return {
-            bound: Ox,
-            actionBits: rx
+            bound: Pe,
+            actionBits: Be
           }
         }(this.source.getBindings(), this.source.ignoredActions), this.keyTable
       }
-      setTyping(xx) {
-        xx && !this.typing && (this.typing = !0, this.releaseAll()), this.typing = xx
+      setTyping(ee) {
+        ee && !this.typing && (this.typing = !0, this.releaseAll()), this.typing = ee
       }
-      emit(xx, Hx, Ox, rx, Kx) {
-        const hx = jx.d[xx],
-          cx = this.source.now();
-        for (const Jx of this.keyListeners) Jx(hx, Hx, Ox, rx, Kx, cx)
-      }
-    }
-
-    function ax(xx) {
-      var Hx;
-      return null !== (Hx = xx.composedPath()[0]) && void 0 !== Hx ? Hx : xx.target
-    }
-
-    function Px(xx, Hx) {
-      return xx.push(Hx), () => {
-        const Ox = xx.indexOf(Hx); - 1 !== Ox && xx.splice(Ox, 1)
+      emit(ee, Me, Pe, Be, fe) {
+        const Ee = me.c[ee],
+          Ne = this.source.now();
+        for (const Qe of this.keyListeners) Qe(Ee, Me, Pe, Be, fe, Ne)
       }
     }
-    const zx = "replayInput",
-      Wx = new Set([...ox.C, ...ox.n].filter((xx => "replayViewerOpen" !== xx && "toggleFreeCam" !== xx)));
-    let Yx = null;
 
-    function Fx() {
-      var xx;
-      return (null !== (xx = Kx.b.get("customButtons")) && void 0 !== xx ? xx : []).filter(Sx.c).map((xx => xx.keycode))
+    function Se(ee) {
+      var Me;
+      return null !== (Me = ee.composedPath()[0]) && void 0 !== Me ? Me : ee.target
     }
 
-    function ux() {
-      return null === Yx && "0" !== String(ix.g.getItem(zx)) && (Yx = new Tx({
-        isInPlay: () => "inGame" === rx.b.get("gameState") && !(0, Jx.j)() && !(0, hx.d)(),
-        isTyping: Dx.isTextEntry,
+    function re(ee, Me) {
+      return ee.push(Me), () => {
+        const Pe = ee.indexOf(Me); - 1 !== Pe && ee.splice(Pe, 1)
+      }
+    }
+    const Ie = "replayInput",
+      De = new Set([...Ke.B, ...Ke.j].filter((ee => "replayViewerOpen" !== ee && "toggleFreeCam" !== ee)));
+    let be = null;
+
+    function ve() {
+      var ee;
+      return (null !== (ee = fe.e.get("customButtons")) && void 0 !== ee ? ee : []).filter(ge.d).map((ee => ee.keycode))
+    }
+
+    function ne() {
+      return null === be && "0" !== String(ke.k.getItem(Ie)) && (be = new Ze({
+        isInPlay: () => "inGame" === Be.d.get("gameState") && !(0, Qe.s)() && !(0, Ee.c)(),
+        isTyping: Ue.isTextEntry,
         getBindings: () => ({
-          ...ox.v,
-          customButtons: Fx(),
-          pageKeys: (0, tx.d)()
+          ...Ke.s,
+          customButtons: ve(),
+          pageKeys: (0, Fe.h)()
         }),
-        ignoredActions: Wx,
-        onBindingsChanged: xx => {
-          cx.j.subscribe("customBindingsChanged", xx), Kx.b.subscribe("customButtons", xx), Kx.b.subscribeReset(xx), (0, tx.e)(xx)
+        ignoredActions: De,
+        onBindingsChanged: ee => {
+          Ne.i.subscribe("customBindingsChanged", ee), fe.e.subscribe("customButtons", ee), fe.e.subscribeReset(ee), (0, Fe.l)(ee)
         },
-        now: Xx.c
-      }), Yx.listen(window, document)), Yx
+        now: ie.b
+      }), be.listen(window, document)), be
     }
   },
-  41946: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => cx,
-      d: () => Jx,
-      e: () => tx
+  42217: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      d: () => Ne,
+      h: () => Qe,
+      l: () => Fe
     });
-    const rx = new Map,
-      Kx = [];
+    const Be = new Map,
+      fe = [];
 
-    function hx() {
-      for (const xx of Kx) xx()
+    function Ee() {
+      for (const ee of fe) ee()
     }
 
-    function cx(xx) {
-      var Hx;
-      return rx.set(xx, (null !== (Hx = rx.get(xx)) && void 0 !== Hx ? Hx : 0) + 1), hx(), () => {
-        const Hx = rx.get(xx) - 1;
-        0 === Hx ? rx.delete(xx) : rx.set(xx, Hx), hx()
+    function Ne(ee) {
+      var Me;
+      return Be.set(ee, (null !== (Me = Be.get(ee)) && void 0 !== Me ? Me : 0) + 1), Ee(), () => {
+        const Me = Be.get(ee) - 1;
+        0 === Me ? Be.delete(ee) : Be.set(ee, Me), Ee()
       }
     }
 
-    function Jx() {
-      return [...rx.keys()]
+    function Qe() {
+      return [...Be.keys()]
     }
 
-    function tx(xx) {
-      Kx.push(xx)
+    function Fe(ee) {
+      fe.push(ee)
     }
   },
-  7826: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => rx,
-      d: () => hx,
-      g: () => Kx,
-      k: () => cx,
-      n: () => tx,
-      o: () => Jx
+  7688: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      b: () => Be,
+      e: () => Ee,
+      i: () => fe,
+      l: () => Ne,
+      m: () => Fe,
+      p: () => Qe
     });
-    const rx = ["page_loaded", "game_loading", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s", "second_game"],
-      Kx = ["joined", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s"],
-      hx = ["unbound_key_burst", "idle_pointer_locked", "menu_toggling", "block_change_refused", "pointer_lock_failed", "rage_quit"],
-      cx = 3;
+    const Be = ["page_loaded", "game_loading", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s", "second_game"],
+      fe = ["joined", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s"],
+      Ee = ["unbound_key_burst", "idle_pointer_locked", "menu_toggling", "block_change_refused", "pointer_lock_failed", "rage_quit"],
+      Ne = 3;
 
-    function Jx(xx) {
-      return void 0 === xx ? -1 : Kx.indexOf(xx)
+    function Qe(ee) {
+      return void 0 === ee ? -1 : fe.indexOf(ee)
     }
 
-    function tx(xx, Hx) {
-      return Jx(Hx) > Jx(xx) ? Hx : xx
+    function Fe(ee, Me) {
+      return Qe(Me) > Qe(ee) ? Me : ee
     }
   },
-  7833: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => rx,
-      e: () => hx,
-      i: () => Jx,
-      l: () => Sx
+  7694: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      c: () => Be,
+      e: () => Ee,
+      f: () => Qe,
+      j: () => ge
     });
-    const rx = ["Unidentified", ...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((xx => `Key${xx}`)), ...Array.from({
+    const Be = ["Unidentified", ...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((ee => `Key${ee}`)), ...Array.from({
         length: 10
-      }, ((xx, Hx) => `Digit${Hx}`)), ...Array.from({
+      }, ((ee, Me) => `Digit${Me}`)), ...Array.from({
         length: 12
-      }, ((xx, Hx) => `F${Hx+1}`)), "Escape", "Tab", "CapsLock", "ShiftLeft", "ShiftRight", "ControlLeft", "ControlRight", "AltLeft", "AltRight", "MetaLeft", "MetaRight", "Space", "Enter", "Backspace", "Delete", "Insert", "Home", "End", "PageUp", "PageDown", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", ...Array.from({
+      }, ((ee, Me) => `F${Me+1}`)), "Escape", "Tab", "CapsLock", "ShiftLeft", "ShiftRight", "ControlLeft", "ControlRight", "AltLeft", "AltRight", "MetaLeft", "MetaRight", "Space", "Enter", "Backspace", "Delete", "Insert", "Home", "End", "PageUp", "PageDown", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", ...Array.from({
         length: 10
-      }, ((xx, Hx) => `Numpad${Hx}`)), "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal", "NumpadEnter", "Mouse1", "Mouse2", "Mouse3", "Mouse4", "Mouse5"],
-      Kx = new Map(rx.map(((xx, Hx) => [xx, Hx])));
+      }, ((ee, Me) => `Numpad${Me}`)), "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal", "NumpadEnter", "Mouse1", "Mouse2", "Mouse3", "Mouse4", "Mouse5"],
+      fe = new Map(Be.map(((ee, Me) => [ee, Me])));
 
-    function hx(xx) {
-      var Hx;
-      return null !== (Hx = Kx.get(xx)) && void 0 !== Hx ? Hx : 0
+    function Ee(ee) {
+      var Me;
+      return null !== (Me = fe.get(ee)) && void 0 !== Me ? Me : 0
     }
-    const cx = new Set(["Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal"]);
+    const Ne = new Set(["Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal"]);
 
-    function Jx(xx) {
-      return /^Key[A-Z]$/.test(xx) ? "letter" : /^(Digit|Numpad)\d$/.test(xx) ? "digit" : cx.has(xx) ? "symbol" : null
+    function Qe(ee) {
+      return /^Key[A-Z]$/.test(ee) ? "letter" : /^(Digit|Numpad)\d$/.test(ee) ? "digit" : Ne.has(ee) ? "symbol" : null
     }
-    const tx = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"];
+    const Fe = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"];
 
-    function Sx(xx) {
-      return 1 << tx.indexOf(xx)
+    function ge(ee) {
+      return 1 << Fe.indexOf(ee)
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const ee in modules) Object.freeze(modules[ee]);

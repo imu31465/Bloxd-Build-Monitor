@@ -1,981 +1,897 @@
+/*! For license information please see 1zrnn8.119.c27f8f57.chunk.js.LICENSE.txt */
 export const id = 119;
 export const ids = [119];
 export const modules = {
-  6084: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => ix
-    });
-    var rx = Ox(1271),
-      Kx = Ox.n(rx),
-      hx = Ox(1641),
-      cx = Ox(1636),
-      Jx = Ox(5085),
-      tx = Ox(142),
-      Sx = Ox(5132),
-      Dx = Ox(5116),
-      ox = Ox(1484);
-
-    function ix(xx) {
-      let {
-        game: Hx
-      } = xx;
-      const Ox = (0, tx.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        rx = (0, Sx.f)(Hx, Ox),
-        ix = (0, Jx.e)(rx),
-        Xx = void 0 !== ix.blurhash;
-      return (0, ox.jsxs)("div", {
-        className: "SchematicImageContainer",
-        children: [ix.isLoading && !Xx && (0, ox.jsx)(cx.c, {
-          loaderType: "Secondary"
-        }), !ix.failed && (null !== ix.src || Xx) && (0, ox.jsx)("div", {
-          className: Kx()("SchematicImage", Dx.h, {
-            SchematicImageFadeIn: ix.fadeIn && !Xx
-          }),
-          style: (0, Dx.g)(ix),
-          children: (0, ox.jsx)(Dx.c, {
-            image: ix
-          })
-        }), ix.failed && (0, ox.jsx)("div", {
-          className: "SchematicImageError",
-          children: (0, ox.jsx)(hx.e, {
-            name: "face-dizzy"
-          })
-        })]
-      })
-    }
-  },
-  6228: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => Nx
-    });
-    var rx = Ox(64),
-      Kx = Ox(1271),
-      hx = Ox.n(Kx),
-      cx = Ox(6155),
-      Jx = Ox(1636),
-      tx = Ox(1360),
-      Sx = Ox(4669),
-      Dx = Ox(4797),
-      ox = Ox(1641),
-      ix = Ox(4678),
-      Xx = Ox(6236),
-      Ix = Ox(6252),
-      jx = Ox(1484);
-
-    function Nx(xx) {
-      let {
-        folderName: Hx,
-        onTexturePackUpdated: Kx,
-        disabled: Nx = !1,
-        maxFileSizeMb: Ax,
-        packOwner: fx
-      } = xx;
-      const {
-        t: Tx
-      } = (0, tx.D)(), [ax, Px] = (0, rx.useState)(!1), [zx, Wx] = (0, rx.useState)(null), [Yx, Fx] = (0, rx.useState)(null), ux = (0, rx.useRef)(null);
-      async function dx(xx) {
-        Px(!0);
-        try {
-          const Hx = await (0, Sx.n)(xx);
-          if ("customGame" === fx && (0, Dx.g)(Hx)) return void Wx(Tx(Dx.b));
-          if (void 0 !== Ax) {
-            const xx = JSON.stringify(Hx).length / 1048576;
-            if (xx > Ax) return void Wx(Tx("customTexturePack:packTooBig", {
-              size: xx.toFixed(1),
-              max: Ax
-            }))
+  6021: (ee, Me, Pe) => {
+    var Be;
+    ! function() {
+      var fe = function() {
+        this.init()
+      };
+      fe.prototype = {
+        init: function() {
+          var ee = this || Ee;
+          return ee._counter = 1e3, ee._html5AudioPool = [], ee.html5PoolSize = 10, ee._codecs = {}, ee._howls = [], ee._muted = !1, ee._volume = 1, ee._canPlayEvent = "canplaythrough", ee._navigator = "undefined" !== typeof window && window.navigator ? window.navigator : null, ee.masterGain = null, ee.noAudio = !1, ee.usingWebAudio = !0, ee.autoSuspend = !0, ee.ctx = null, ee.autoUnlock = !0, ee._setup(), ee
+        },
+        volume: function(ee) {
+          var Me = this || Ee;
+          if (ee = parseFloat(ee), Me.ctx || ie(), "undefined" !== typeof ee && ee >= 0 && ee <= 1) {
+            if (Me._volume = ee, Me._muted) return Me;
+            Me.usingWebAudio && Me.masterGain.gain.setValueAtTime(ee, Ee.ctx.currentTime);
+            for (var Pe = 0; Pe < Me._howls.length; Pe++)
+              if (!Me._howls[Pe]._webAudio)
+                for (var Be = Me._howls[Pe]._getSoundIds(), fe = 0; fe < Be.length; fe++) {
+                  var Ne = Me._howls[Pe]._soundById(Be[fe]);
+                  Ne && Ne._node && (Ne._node.volume = Ne._volume * ee)
+                }
+            return Me
           }
-          Wx(null), Fx(null), Kx(Hx), ux.current = Hx,
-            function(xx, Hx) {
-              const rx = xx.modelOverrides;
-              rx && Promise.all([Ox.e(238), Ox.e(237)]).then((() => Ox(36153))).then((Ox => {
-                let {
-                  packDisplayName: Kx,
-                  refusedPackModels: hx,
-                  packModelSummary: cx
-                } = Ox;
-                const Jx = Kx(xx.metaData);
-                Hx(cx(Jx, hx(Jx, rx, !1)))
-              })).catch((xx => {
-                console.error("Checking the texture pack's models failed:", xx)
-              }))
-            }(Hx, (xx => {
-              ux.current === Hx && Fx(xx)
-            }))
-        } catch (Hx) {
-          if (Hx instanceof ix.e) {
-            const xx = "customTexturePack:invalidPack" !== Hx.translationKey || (0, Ix.g)() ? Hx.translationKey : "customTexturePack:invalidPackZip";
-            Wx((0, Xx.g)(Tx, xx, Hx.params))
-          } else console.error("Couldn't read the texture pack", Hx), Wx(Tx("customTexturePack:errorTitle"))
-        } finally {
-          Px(!1)
+          return Me._volume
+        },
+        mute: function(ee) {
+          var Me = this || Ee;
+          Me.ctx || ie(), Me._muted = ee, Me.usingWebAudio && Me.masterGain.gain.setValueAtTime(ee ? 0 : Me._volume, Ee.ctx.currentTime);
+          for (var Pe = 0; Pe < Me._howls.length; Pe++)
+            if (!Me._howls[Pe]._webAudio)
+              for (var Be = Me._howls[Pe]._getSoundIds(), fe = 0; fe < Be.length; fe++) {
+                var Ne = Me._howls[Pe]._soundById(Be[fe]);
+                Ne && Ne._node && (Ne._node.muted = !!ee || Ne._muted)
+              }
+          return Me
+        },
+        stop: function() {
+          for (var ee = this || Ee, Me = 0; Me < ee._howls.length; Me++) ee._howls[Me].stop();
+          return ee
+        },
+        unload: function() {
+          for (var ee = this || Ee, Me = ee._howls.length - 1; Me >= 0; Me--) ee._howls[Me].unload();
+          return ee.usingWebAudio && ee.ctx && "undefined" !== typeof ee.ctx.close && (ee.ctx.close(), ee.ctx = null, ie()), ee
+        },
+        codecs: function(ee) {
+          return (this || Ee)._codecs[ee.replace(/^x-/, "")]
+        },
+        _setup: function() {
+          var ee = this || Ee;
+          if (ee.state = ee.ctx && ee.ctx.state || "suspended", ee._autoSuspend(), !ee.usingWebAudio)
+            if ("undefined" !== typeof Audio) try {
+              "undefined" === typeof(new Audio).oncanplaythrough && (ee._canPlayEvent = "canplay")
+            } catch (Me) {
+              ee.noAudio = !0
+            } else ee.noAudio = !0;
+          try {
+            (new Audio).muted && (ee.noAudio = !0)
+          } catch (Me) {}
+          return ee.noAudio || ee._setupCodecs(), ee
+        },
+        _setupCodecs: function() {
+          var ee = this || Ee,
+            Me = null;
+          try {
+            Me = "undefined" !== typeof Audio ? new Audio : null
+          } catch (Ue) {
+            return ee
+          }
+          if (!Me || "function" !== typeof Me.canPlayType) return ee;
+          var Pe = Me.canPlayType("audio/mpeg;").replace(/^no$/, ""),
+            Be = ee._navigator ? ee._navigator.userAgent : "",
+            fe = Be.match(/OPR\/([0-6].)/g),
+            Ne = fe && parseInt(fe[0].split("/")[1], 10) < 33,
+            Qe = -1 !== Be.indexOf("Safari") && -1 === Be.indexOf("Chrome"),
+            Fe = Be.match(/Version\/(.*?) /),
+            ge = Qe && Fe && parseInt(Fe[1], 10) < 15;
+          return ee._codecs = {
+            mp3: !(Ne || !Pe && !Me.canPlayType("audio/mp3;").replace(/^no$/, "")),
+            mpeg: !!Pe,
+            opus: !!Me.canPlayType('audio/ogg; codecs="opus"').replace(/^no$/, ""),
+            ogg: !!Me.canPlayType('audio/ogg; codecs="vorbis"').replace(/^no$/, ""),
+            oga: !!Me.canPlayType('audio/ogg; codecs="vorbis"').replace(/^no$/, ""),
+            wav: !!(Me.canPlayType('audio/wav; codecs="1"') || Me.canPlayType("audio/wav")).replace(/^no$/, ""),
+            aac: !!Me.canPlayType("audio/aac;").replace(/^no$/, ""),
+            caf: !!Me.canPlayType("audio/x-caf;").replace(/^no$/, ""),
+            m4a: !!(Me.canPlayType("audio/x-m4a;") || Me.canPlayType("audio/m4a;") || Me.canPlayType("audio/aac;")).replace(/^no$/, ""),
+            m4b: !!(Me.canPlayType("audio/x-m4b;") || Me.canPlayType("audio/m4b;") || Me.canPlayType("audio/aac;")).replace(/^no$/, ""),
+            mp4: !!(Me.canPlayType("audio/x-mp4;") || Me.canPlayType("audio/mp4;") || Me.canPlayType("audio/aac;")).replace(/^no$/, ""),
+            weba: !(ge || !Me.canPlayType('audio/webm; codecs="vorbis"').replace(/^no$/, "")),
+            webm: !(ge || !Me.canPlayType('audio/webm; codecs="vorbis"').replace(/^no$/, "")),
+            dolby: !!Me.canPlayType('audio/mp4; codecs="ec-3"').replace(/^no$/, ""),
+            flac: !!(Me.canPlayType("audio/x-flac;") || Me.canPlayType("audio/flac;")).replace(/^no$/, "")
+          }, ee
+        },
+        _unlockAudio: function() {
+          var ee = this || Ee;
+          if (!ee._audioUnlocked && ee.ctx) {
+            ee._audioUnlocked = !1, ee.autoUnlock = !1, ee._mobileUnloaded || 44100 === ee.ctx.sampleRate || (ee._mobileUnloaded = !0, ee.unload()), ee._scratchBuffer = ee.ctx.createBuffer(1, 1, 22050);
+            var Me = function(Pe) {
+              for (; ee._html5AudioPool.length < ee.html5PoolSize;) try {
+                var Be = new Audio;
+                Be._unlocked = !0, ee._releaseHtml5Audio(Be)
+              } catch (Pe) {
+                ee.noAudio = !0;
+                break
+              }
+              for (var fe = 0; fe < ee._howls.length; fe++)
+                if (!ee._howls[fe]._webAudio)
+                  for (var Ee = ee._howls[fe]._getSoundIds(), Ne = 0; Ne < Ee.length; Ne++) {
+                    var Qe = ee._howls[fe]._soundById(Ee[Ne]);
+                    Qe && Qe._node && !Qe._node._unlocked && (Qe._node._unlocked = !0, Qe._node.load())
+                  }
+              ee._autoResume();
+              var Fe = ee.ctx.createBufferSource();
+              Fe.buffer = ee._scratchBuffer, Fe.connect(ee.ctx.destination), "undefined" === typeof Fe.start ? Fe.noteOn(0) : Fe.start(0), "function" === typeof ee.ctx.resume && ee.ctx.resume(), Fe.onended = function() {
+                Fe.disconnect(0), ee._audioUnlocked = !0, document.removeEventListener("touchstart", Me, !0), document.removeEventListener("touchend", Me, !0), document.removeEventListener("click", Me, !0), document.removeEventListener("keydown", Me, !0);
+                for (var Pe = 0; Pe < ee._howls.length; Pe++) ee._howls[Pe]._emit("unlock")
+              }
+            };
+            return document.addEventListener("touchstart", Me, !0), document.addEventListener("touchend", Me, !0), document.addEventListener("click", Me, !0), document.addEventListener("keydown", Me, !0), ee
+          }
+        },
+        _obtainHtml5Audio: function() {
+          var ee = this || Ee;
+          if (ee._html5AudioPool.length) return ee._html5AudioPool.pop();
+          var Me = (new Audio).play();
+          return Me && "undefined" !== typeof Promise && (Me instanceof Promise || "function" === typeof Me.then) && Me.catch((function() {
+            console.warn("HTML5 Audio pool exhausted, returning potentially locked audio object.")
+          })), new Audio
+        },
+        _releaseHtml5Audio: function(ee) {
+          var Me = this || Ee;
+          return ee._unlocked && Me._html5AudioPool.push(ee), Me
+        },
+        _autoSuspend: function() {
+          var ee = this;
+          if (ee.autoSuspend && ee.ctx && "undefined" !== typeof ee.ctx.suspend && Ee.usingWebAudio) {
+            for (var Me = 0; Me < ee._howls.length; Me++)
+              if (ee._howls[Me]._webAudio)
+                for (var Pe = 0; Pe < ee._howls[Me]._sounds.length; Pe++)
+                  if (!ee._howls[Me]._sounds[Pe].rK) return ee;
+            return ee._suspendTimer && clearTimeout(ee._suspendTimer), ee._suspendTimer = setTimeout((function() {
+              if (ee.autoSuspend) {
+                ee._suspendTimer = null, ee.state = "suspending";
+                var Me = function() {
+                  ee.state = "suspended", ee._resumeAfterSuspend && (delete ee._resumeAfterSuspend, ee._autoResume())
+                };
+                ee.ctx.suspend().then(Me, Me)
+              }
+            }), 3e4), ee
+          }
+        },
+        _autoResume: function() {
+          var ee = this;
+          if (ee.ctx && "undefined" !== typeof ee.ctx.resume && Ee.usingWebAudio) return "running" === ee.state && "interrupted" !== ee.ctx.state && ee._suspendTimer ? (clearTimeout(ee._suspendTimer), ee._suspendTimer = null) : "suspended" === ee.state || "running" === ee.state && "interrupted" === ee.ctx.state ? (ee.ctx.resume().then((function() {
+            ee.state = "running";
+            for (var Me = 0; Me < ee._howls.length; Me++) ee._howls[Me]._emit("resume")
+          })), ee._suspendTimer && (clearTimeout(ee._suspendTimer), ee._suspendTimer = null)) : "suspending" === ee.state && (ee._resumeAfterSuspend = !0), ee
         }
-      }
-      const {
-        getRootProps: Gx,
-        getInputProps: bx,
-        isDragActive: Mx,
-        open: Qx
-      } = (0, cx.b)({
-        onDrop: dx,
-        noClick: !0,
-        noKeyboard: !0,
-        useFsAccessApi: !1,
-        disabled: Nx
-      });
-      return (0, jx.jsxs)("div", {
-        className: "CustomTexturePackContainer",
-        children: [(0, jx.jsxs)("div", {
-          className: "CustomTextureWarning",
-          children: [Tx("settingsMenu:customTextureWarning"), ".", (0, jx.jsx)("br", {}), Tx("settingsMenu:viewDocumentation"), ":", " ", (0, jx.jsx)("a", {
-            href: "https://github.com/Bloxdy/texturePacks",
-            target: "_blank",
-            rel: "noreferrer",
-            children: "github.com/Bloxdy/texturePacks"
-          })]
-        }), zx && (0, jx.jsxs)("div", {
-          className: "CustomTextureError",
-          children: [Tx("general:error"), ": ", zx]
-        }), Yx && (0, jx.jsx)("div", {
-          className: "CustomTextureError",
-          children: Yx
-        }), (0, jx.jsxs)("div", {
-          ...Gx({
-            className: hx()("CustomTextureFolderUpload", {
-              ActiveDrag: Mx,
-              Disabled: Nx
-            })
-          }),
-          children: [(0, jx.jsx)("input", {
-            ...bx({
-              webkitdirectory: "true"
-            })
-          }), ax && (0, jx.jsx)("div", {
-            className: "CustomTextureFolderUploadLoading",
-            children: (0, jx.jsx)(Jx.c, {})
-          }), !ax && !Mx && Hx && (0, jx.jsxs)(jx.Fragment, {
-            children: [(0, jx.jsx)("div", {
-              className: "CustomTextureFolderUploadIcon Active",
-              children: (0, jx.jsx)(ox.e, {
-                name: "folder-image"
-              })
-            }), (0, jx.jsx)("div", {
-              className: "CustomTextureFolderUploadInstructions Active",
-              children: Hx
-            })]
-          }), !ax && (Mx || !Hx) && (0, jx.jsxs)(jx.Fragment, {
-            children: [(0, jx.jsx)("div", {
-              className: "CustomTextureFolderUploadIcon",
-              children: (0, jx.jsx)(ox.e, {
-                name: "up-from-bracket"
-              })
-            }), (0, jx.jsx)("div", {
-              className: "CustomTextureFolderUploadInstructions",
-              children: Tx((0, Ix.g)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
-            })]
-          }), !ax && (0, jx.jsx)(Ix.c, {
-            disabled: Nx,
-            openFolderPicker: Qx,
-            onFiles: xx => {
-              dx(xx)
-            }
-          })]
-        })]
-      })
-    }
-  },
-  6252: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => Dx,
-      g: () => Sx
-    });
-    var rx = Ox(64),
-      Kx = Ox(1778),
-      hx = Ox(1360),
-      cx = Ox(99),
-      Jx = Ox(4637),
-      tx = Ox(1484);
-
-    function Sx() {
-      return !(0, cx.isMobile)()
-    }
-
-    function Dx(xx) {
-      let {
-        disabled: Hx,
-        openFolderPicker: Ox,
-        onFiles: cx
-      } = xx;
-      const {
-        t: Dx
-      } = (0, hx.D)(), ox = (0, rx.useRef)(null);
-      return (0, tx.jsxs)("div", {
-        className: "PackPickButtons",
-        "data-pad-mouse-only": !0,
-        children: [(0, tx.jsx)("input", {
-          ref: ox,
-          type: "file",
-          accept: ".zip,application/zip",
-          hidden: !0,
-          onChange: function(xx) {
-            const Hx = Array.from(xx.target.files);
-            xx.target.value = "", cx(Hx)
-          }
-        }), Sx() && (0, tx.jsx)(Kx.g, {
-          disabled: Hx,
-          onClick: Ox,
-          children: Dx("general:chooseFolder")
-        }), (0, tx.jsx)(Kx.g, {
-          disabled: Hx,
-          onClick: () => {
-            (0, Jx.h)(ox.current)
-          },
-          children: Dx("general:chooseZip")
-        })]
-      })
-    }
-  },
-  6192: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => Ix,
-      f: () => ax,
-      j: () => jx,
-      n: () => Tx
-    });
-    var rx = Ox(64),
-      Kx = Ox(6198),
-      hx = Ox(5416),
-      cx = Ox(1672),
-      Jx = Ox(4492),
-      tx = Ox(1271),
-      Sx = Ox.n(tx),
-      Dx = Ox(1662),
-      ox = Ox(2082),
-      ix = Ox(6223),
-      Xx = Ox(1484);
-
-    function Ix(xx) {
-      let {
-        label: Hx,
-        onClick: Ox,
-        checked: rx,
-        circleInfoText: Kx,
-        className: Jx,
-        disabled: tx,
-        note: Dx
-      } = xx;
-      return (0, Xx.jsxs)("div", {
-        "aria-disabled": tx || void 0,
-        "data-pad-focusable": !0,
-        className: Sx()("SettingBox CheckboxContainer", {
-          [Jx]: Jx,
-          SettingBoxDisabled: tx
-        }),
-        onClick: () => {
-          tx || Ox(!rx)
-        },
-        children: [(0, Xx.jsxs)("div", {
-          className: "CheckboxInputAndText",
-          children: [(0, Xx.jsx)("label", {
-            className: "CheckboxClickableLabel",
-            children: (0, Xx.jsx)(hx.c, {
-              className: "SettingsCheckbox",
-              checked: rx,
-              disabled: tx,
-              onChange: () => {}
-            })
-          }), (0, Xx.jsxs)("div", {
-            className: "CheckboxText",
-            children: [Hx, Kx && (0, Xx.jsx)("span", {
-              onClick: xx => xx.stopPropagation(),
-              children: (0, Xx.jsx)(cx.c, {
-                className: "SettingsTextInputCircleInfo",
-                hoverInfo: Kx
-              })
-            })]
-          })]
-        }), Dx && (0, Xx.jsx)("div", {
-          className: "SettingNote",
-          children: Dx
-        })]
-      })
-    }
-
-    function jx(xx) {
-      let {
-        name: Hx,
-        onChange: Ox,
-        min: Kx,
-        max: hx,
-        step: Jx,
-        initValue: tx,
-        circleInfoText: Dx,
-        format: ox,
-        className: ix,
-        padStep: Ix,
-        disabled: jx = !1,
-        selectableMax: Nx,
-        cappedNote: Ax,
-        note: Tx,
-        onChangeComplete: ax,
-        labelAction: Px
-      } = xx;
-      const [zx, Wx] = (0, rx.useState)(tx), Yx = (0, rx.useRef)(tx);
-      (0, rx.useEffect)((() => {
-        Yx.current = tx, Wx(tx)
-      }), [tx]);
-      const Fx = void 0 !== Nx && Nx < hx,
-        ux = Fx ? {
-          "--slider-selectable": (Nx - Kx) / (hx - Kx)
-        } : void 0,
-        dx = Fx && Ax ? Ax : Tx,
-        Gx = (0, Xx.jsxs)("div", {
-          className: "SliderText",
-          children: [`${Hx}: ${ox?ox(zx):zx}`, Dx && (0, Xx.jsx)(cx.c, {
-            className: "SettingsTextInputCircleInfo",
-            hoverInfo: Dx
-          })]
-        });
-      return (0, Xx.jsxs)("div", {
-        className: Sx()("SettingBox SettingsSliderDiv", {
-          [ix]: ix,
-          SettingBoxDisabled: jx,
-          SliderCapped: Fx
-        }),
-        style: ux,
-        children: [void 0 === Px && Gx, void 0 !== Px && (0, Xx.jsxs)("div", {
-          className: "SliderHeader",
-          children: [Gx, Px]
-        }), (0, Xx.jsx)("div", {
-          className: "SliderDiv",
-          children: (0, Xx.jsx)(fx, {
-            value: zx,
-            min: Kx,
-            max: hx,
-            step: Jx,
-            onChange: xx => {
-              if (Fx && xx >= Nx && zx === Nx) return;
-              const Hx = Fx ? Math.min(xx, Nx) : xx;
-              Yx.current = Hx, Wx(Hx), Ox(Hx)
-            },
-            onChangeComplete: ax && (() => {
-              ax(Yx.current)
-            }),
-            format: ox,
-            padStep: Ix,
-            disabled: jx
-          })
-        }), dx && (0, Xx.jsx)("div", {
-          className: "SettingNote",
-          children: dx
-        })]
-      })
-    }
-    const Nx = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
-
-    function Ax(xx) {
-      var Hx;
-      return (null !== (Hx = String(xx).split(".")[1]) && void 0 !== Hx ? Hx : "").length
-    }
-
-    function fx(xx) {
-      let {
-        value: Hx,
-        min: Ox,
-        max: hx,
-        step: cx,
-        onChange: Jx,
-        orientation: tx,
-        reverse: Sx,
-        setIsChanging: Dx,
-        tooltip: ox,
-        labels: Ix,
-        handleLabel: jx,
-        format: fx,
-        onChangeStart: Tx,
-        onChangeComplete: ax,
-        padStep: Px,
-        disabled: zx = !1
-      } = xx;
-      const Wx = (0, rx.useRef)(null),
-        Yx = (0, rx.useRef)(null);
-      (0, rx.useLayoutEffect)((() => {
-        var xx, Hx, Ox;
-        const rx = null !== (xx = null === (Hx = Wx.current) || void 0 === Hx ? void 0 : Hx.querySelector(".rangeslider")) && void 0 !== xx ? xx : null;
-        null === rx || void 0 === rx || rx.setAttribute("data-pad-slider", ""), null === rx || void 0 === rx || rx.setAttribute("data-pad-focusable", ""), null === rx || void 0 === rx || null === (Ox = rx.querySelector(".rangeslider__handle")) || void 0 === Ox || Ox.setAttribute("data-pad-slider-handle", ""), Yx.current = rx
-      }), []), (0, rx.useLayoutEffect)((() => {
-        var xx, Hx;
-        zx ? null === (xx = Yx.current) || void 0 === xx || xx.setAttribute("aria-disabled", "true") : null === (Hx = Yx.current) || void 0 === Hx || Hx.removeAttribute("aria-disabled")
-      }), [zx]);
-      const Fx = Math.max(Ax(cx), Ax(Ox)),
-        ux = xx => {
-          if (xx >= hx) return hx;
-          if (xx <= Ox) return Ox;
-          const Hx = Number((Math.round((xx - Ox) / cx) * cx + Ox).toFixed(Fx));
-          return Math.min(hx, Math.max(Ox, Hx))
-        },
-        dx = (0, rx.useRef)(ax);
-      dx.current = ax, (0, rx.useEffect)((() => {
-        const xx = Wx.current;
-        if (!xx) return;
-        const Hx = xx => {
-          var Hx;
-          Nx.has(xx.key) && (null === (Hx = dx.current) || void 0 === Hx || Hx.call(dx))
+      };
+      var Ee = new fe,
+        Ne = function(ee) {
+          ee.src && 0 !== ee.src.length ? this.init(ee) : console.error("An array of source files must be passed with any new Howl.")
         };
-        return xx.addEventListener("keyup", Hx), () => {
-          xx.removeEventListener("keyup", Hx)
-        }
-      }), []);
-      const Gx = (0, rx.useRef)(null),
-        bx = (0, rx.useRef)((() => {}));
-      bx.current = () => {
-        null === Dx || void 0 === Dx || Dx(!1), null === ax || void 0 === ax || ax()
-      }, (0, rx.useLayoutEffect)((() => {
-        const xx = Gx.current,
-          Hx = Wx.current;
-        let Ox = !1;
-        const rx = () => {
-            xx.state.active && xx.handleEnd()
-          },
-          Kx = xx => {
-            Ox = Array.from(xx.touches).some((xx => xx.target instanceof Node && Hx.contains(xx.target))), "touchcancel" !== xx.type || Ox || rx()
-          },
-          hx = () => {
-            Ox || document.hasFocus() || rx()
-          },
-          cx = xx => {
-            Ox || xx.buttons !== 1 << [0, 2, 1][xx.button] || rx()
+      Ne.prototype = {
+        init: function(ee) {
+          var Me = this;
+          return Ee.ctx || ie(), Me._autoplay = ee.autoplay || !1, Me._format = "string" !== typeof ee.format ? ee.format : [ee.format], Me._html5 = ee.html5 || !1, Me._muted = ee.mute || !1, Me._loop = ee.loop || !1, Me._pool = ee.pool || 5, Me._preload = "boolean" !== typeof ee.preload && "metadata" !== ee.preload || ee.preload, Me._rate = ee.rate || 1, Me._sprite = ee.sprite || {}, Me._src = "string" !== typeof ee.src ? ee.src : [ee.src], Me._volume = void 0 !== ee.volume ? ee.volume : 1, Me._xhr = {
+            method: ee.xhr && ee.xhr.method ? ee.xhr.method : "GET",
+            headers: ee.xhr && ee.xhr.headers ? ee.xhr.headers : null,
+            withCredentials: !(!ee.xhr || !ee.xhr.withCredentials) && ee.xhr.withCredentials
+          }, Me._duration = 0, Me._state = "unloaded", Me._sounds = [], Me._endTimers = {}, Me._queue = [], Me._playLock = !1, Me._onend = ee.onend ? [{
+            PK: ee.onend
+          }] : [], Me._onfade = ee.onfade ? [{
+            PK: ee.onfade
+          }] : [], Me._onload = ee.onload ? [{
+            PK: ee.onload
+          }] : [], Me._onloaderror = ee.onloaderror ? [{
+            PK: ee.onloaderror
+          }] : [], Me._onplayerror = ee.onplayerror ? [{
+            PK: ee.onplayerror
+          }] : [], Me._onpause = ee.onpause ? [{
+            PK: ee.onpause
+          }] : [], Me._onplay = ee.onplay ? [{
+            PK: ee.onplay
+          }] : [], Me._onstop = ee.onstop ? [{
+            PK: ee.onstop
+          }] : [], Me._onmute = ee.onmute ? [{
+            PK: ee.onmute
+          }] : [], Me._onvolume = ee.onvolume ? [{
+            PK: ee.onvolume
+          }] : [], Me._onrate = ee.onrate ? [{
+            PK: ee.onrate
+          }] : [], Me._onseek = ee.onseek ? [{
+            PK: ee.onseek
+          }] : [], Me._onunlock = ee.onunlock ? [{
+            PK: ee.onunlock
+          }] : [], Me._onresume = [], Me._webAudio = Ee.usingWebAudio && !Me._html5, "undefined" !== typeof Ee.ctx && Ee.ctx && Ee.autoUnlock && Ee._unlockAudio(), Ee._howls.push(Me), Me._autoplay && Me._queue.push({
+            event: "play",
+            action: function() {
+              Me.play()
+            }
+          }), Me._preload && "none" !== Me._preload && Me.load(), Me
+        },
+        load: function() {
+          var ee = this,
+            Me = null;
+          if (Ee.noAudio) ee._emit("loaderror", null, "No audio support.");
+          else {
+            "string" === typeof ee._src && (ee._src = [ee._src]);
+            for (var Pe = 0; Pe < ee._src.length; Pe++) {
+              var Be, fe;
+              if (ee._format && ee._format[Pe]) Be = ee._format[Pe];
+              else {
+                if ("string" !== typeof(fe = ee._src[Pe])) {
+                  ee._emit("loaderror", null, "Non-string found in selected audio sources - ignoring.");
+                  continue
+                }(Be = /^data:audio\/([^;,]+);/i.exec(fe)) || (Be = /\.([^.]+)$/.exec(fe.split("?", 1)[0])), Be && (Be = Be[1].toLowerCase())
+              }
+              if (Be || console.warn('No file extension was found. Consider using the "format" property or specify an extension.'), Be && Ee.codecs(Be)) {
+                Me = ee._src[Pe];
+                break
+              }
+            }
+            if (Me) return ee._src = Me, ee._state = "loading", "https:" === window.location.protocol && "http:" === Me.slice(0, 5) && (ee._html5 = !0, ee._webAudio = !1), new Qe(ee), ee._webAudio && ge(ee), ee;
+            ee._emit("loaderror", null, "No codec support for selected audio sources.")
+          }
+        },
+        play: function(ee, Me) {
+          var Pe = this,
+            Be = null;
+          if ("number" === typeof ee) Be = ee, ee = null;
+          else {
+            if ("string" === typeof ee && "loaded" === Pe._state && !Pe._sprite[ee]) return null;
+            if ("undefined" === typeof ee && (ee = "__default", !Pe._playLock)) {
+              for (var fe = 0, Ne = 0; Ne < Pe._sounds.length; Ne++) Pe._sounds[Ne].rK && !Pe._sounds[Ne]._ended && (fe++, Be = Pe._sounds[Ne]._id);
+              1 === fe ? ee = null : Be = null
+            }
+          }
+          var Qe = Be ? Pe._soundById(Be) : Pe._inactiveSound();
+          if (!Qe) return null;
+          if (Be && !ee && (ee = Qe._sprite || "__default"), "loaded" !== Pe._state) {
+            Qe._sprite = ee, Qe._ended = !1;
+            var Fe = Qe._id;
+            return Pe._queue.push({
+              event: "play",
+              action: function() {
+                Pe.play(Fe)
+              }
+            }), Fe
+          }
+          if (Be && !Qe.rK) return Me || Pe._loadQueue("play"), Qe._id;
+          Pe._webAudio && Ee._autoResume();
+          var ge = Math.max(0, Qe._seek > 0 ? Qe._seek : Pe._sprite[ee][0] / 1e3),
+            Ue = Math.max(0, (Pe._sprite[ee][0] + Pe._sprite[ee][1]) / 1e3 - ge),
+            Ke = 1e3 * Ue / Math.abs(Qe._rate),
+            ke = Pe._sprite[ee][0] / 1e3,
+            ie = (Pe._sprite[ee][0] + Pe._sprite[ee][1]) / 1e3;
+          Qe._sprite = ee, Qe._ended = !1;
+          var de = function() {
+            Qe.rK = !1, Qe._seek = ge, Qe._start = ke, Qe._stop = ie, Qe._loop = !(!Qe._loop && !Pe._sprite[ee][2])
           };
-        return Hx.addEventListener("touchstart", Kx, !0), Hx.addEventListener("touchend", Kx, !0), Hx.addEventListener("touchcancel", Kx, !0), window.addEventListener("blur", hx), document.addEventListener("mousedown", cx, !0), () => {
-          Hx.removeEventListener("touchstart", Kx, !0), Hx.removeEventListener("touchend", Kx, !0), Hx.removeEventListener("touchcancel", Kx, !0), window.removeEventListener("blur", hx), document.removeEventListener("mousedown", cx, !0), document.removeEventListener("mousemove", xx.handleDrag), document.removeEventListener("mouseup", xx.handleEnd), xx.state.active && bx.current()
-        }
-      }), []);
-      const Mx = (0, rx.useRef)(!1);
-      return (0, ix.i)(Yx, {
-        adjust: xx => {
-          if (zx) return;
-          const rx = null !== Px && void 0 !== Px ? Px : Math.max(cx, Math.round((hx - Ox) / 20 / cx) * cx),
-            Kx = ux(Hx + xx * rx * (Sx ? -1 : 1));
-          Kx !== Hx && (null === Tx || void 0 === Tx || Tx(), Jx(Kx), null === ax || void 0 === ax || ax())
-        },
-        setFraction: xx => {
-          if (zx) return;
-          const rx = ux(Ox + (Sx ? 1 - xx : xx) * (hx - Ox));
-          rx !== Hx && (Mx.current || (Mx.current = !0, null === Tx || void 0 === Tx || Tx()), Jx(rx))
-        },
-        endDrag: () => {
-          Mx.current && (Mx.current = !1, null === ax || void 0 === ax || ax())
-        }
-      }), (0, Xx.jsx)("div", {
-        ref: Wx,
-        style: {
-          display: "contents"
-        },
-        children: (0, Xx.jsx)(Kx.d, {
-          ref: Gx,
-          value: Hx,
-          min: Ox,
-          max: hx,
-          step: cx,
-          onChange: (xx, Hx) => {
-            if ("keydown" !== Hx.type) {
-              if ("mousemove" === Hx.type && 0 === Hx.buttons) return void Gx.current.handleEnd();
-              if (Gx.current.state.limit <= 0) return
+          if (!(ge >= ie)) {
+            var me = Qe._node;
+            if (Pe._webAudio) {
+              var Oe = function() {
+                Pe._playLock = !1, de(), Pe._refreshBuffer(Qe);
+                var ee = Qe._muted || Pe._muted ? 0 : Qe._volume;
+                me.gain.setValueAtTime(ee, Ee.ctx.currentTime), Qe._playStart = Ee.ctx.currentTime, "undefined" === typeof me.bufferSource.start ? Qe._loop ? me.bufferSource.noteGrainOn(0, ge, 86400) : me.bufferSource.noteGrainOn(0, ge, Ue) : Qe._loop ? me.bufferSource.start(0, ge, 86400) : me.bufferSource.start(0, ge, Ue), Ke !== 1 / 0 && (Pe._endTimers[Qe._id] = setTimeout(Pe._ended.bind(Pe, Qe), Ke)), Me || setTimeout((function() {
+                  Pe._emit("play", Qe._id), Pe._loadQueue()
+                }), 0)
+              };
+              "running" === Ee.state && "interrupted" !== Ee.ctx.state ? Oe() : (Pe._playLock = !0, Pe.once("resume", Oe), Pe._clearTimer(Qe._id))
+            } else {
+              var Re = function() {
+                me.currentTime = ge, me.muted = Qe._muted || Pe._muted || Ee._muted || me.muted, me.volume = Qe._volume * Ee.volume(), me.playbackRate = Qe._rate;
+                try {
+                  var Be = me.play();
+                  if (Be && "undefined" !== typeof Promise && (Be instanceof Promise || "function" === typeof Be.then) ? (Pe._playLock = !0, de(), Be.then((function() {
+                      Pe._playLock = !1, me._unlocked = !0, Me ? Pe._loadQueue() : Pe._emit("play", Qe._id)
+                    })).catch((function() {
+                      Pe._playLock = !1, Pe._emit("playerror", Qe._id, "Playback was unable to start. This is most commonly an issue on mobile devices and Chrome where playback was not within a user interaction."), Qe._ended = !0, Qe.rK = !0
+                    }))) : Me || (Pe._playLock = !1, de(), Pe._emit("play", Qe._id)), me.playbackRate = Qe._rate, me.paused) return void Pe._emit("playerror", Qe._id, "Playback was unable to start. This is most commonly an issue on mobile devices and Chrome where playback was not within a user interaction.");
+                  "__default" !== ee || Qe._loop ? Pe._endTimers[Qe._id] = setTimeout(Pe._ended.bind(Pe, Qe), Ke) : (Pe._endTimers[Qe._id] = function() {
+                    Pe._ended(Qe), me.removeEventListener("ended", Pe._endTimers[Qe._id], !1)
+                  }, me.addEventListener("ended", Pe._endTimers[Qe._id], !1))
+                } catch (fe) {
+                  Pe._emit("playerror", Qe._id, fe)
+                }
+              };
+              "data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA" === me.src && (me.src = Pe._src, me.load());
+              var ue = window && window.ejecta || !me.readyState && Ee._navigator.isCocoonJS;
+              if (me.readyState >= 3 || ue) Re();
+              else {
+                Pe._playLock = !0, Pe._state = "loading";
+                var Ze = function() {
+                  Pe._state = "loaded", Re(), me.removeEventListener(Ee._canPlayEvent, Ze, !1)
+                };
+                me.addEventListener(Ee._canPlayEvent, Ze, !1), Pe._clearTimer(Qe._id)
+              }
             }
-            Jx(ux(xx))
-          },
-          orientation: tx,
-          reverse: Sx,
-          tooltip: ox,
-          labels: Ix,
-          handleLabel: jx,
-          format: fx,
-          onChangeStart: () => {
-            null === Tx || void 0 === Tx || Tx(), null === Dx || void 0 === Dx || Dx(!0)
-          },
-          onChangeComplete: () => {
-            bx.current()
+            return Qe._id
           }
-        })
-      })
-    }
-    async function Tx() {
-      const xx = Dx.NotificationProvider.showPromptPopup({
-        title: "settingsMenu:reloadPagePopupTitle",
-        subtitle: "settingsMenu:reloadPagePopupSubtitle",
-        confirmText: "settingsMenu:reloadPagePopupConfirm",
-        confirmTooltip: "",
-        cancelText: "general:cancel",
-        cancelTooltip: ""
-      });
-      !0 === await xx.getResult() && (0, ox.reloadBloxd)()
-    }
-
-    function ax(xx) {
-      let {
-        label: Hx,
-        options: Ox,
-        value: rx,
-        onChange: Kx,
-        circleInfoText: hx
-      } = xx;
-      return (0, Xx.jsxs)("div", {
-        className: "SettingBox SegmentedSettingRow",
-        children: [(0, Xx.jsxs)("div", {
-          className: "SliderText",
-          children: [Hx, hx && (0, Xx.jsx)(cx.c, {
-            className: "SettingsTextInputCircleInfo",
-            hoverInfo: hx
-          })]
-        }), (0, Xx.jsx)(Jx.b, {
-          ariaLabel: Hx,
-          options: Ox,
-          value: rx,
-          onChange: Kx
-        })]
-      })
-    }
-  },
-  6189: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => Nx,
-      h: () => Ax
-    });
-    var rx = Ox(4669),
-      Kx = Ox(2578),
-      hx = Ox(64),
-      cx = Ox(1271),
-      Jx = Ox.n(cx),
-      tx = Ox(1636),
-      Sx = Ox(4662),
-      Dx = Ox(1662),
-      ox = Ox(6192),
-      ix = Ox(6228),
-      Xx = Ox(769),
-      Ix = Ox(6258),
-      jx = Ox(1484);
-
-    function Nx(xx) {
-      var Hx;
-      let {
-        setApplySettingsCallback: Ox
-      } = xx;
-      const [, cx] = (0, hx.useReducer)((xx => xx + 1), 0), Jx = (0, hx.useRef)(!1), tx = (0, hx.useRef)(null);
-
-      function Nx(xx, Hx) {
-        Sx.c.setFromJson(xx, "player");
-        const rx = Sx.c.saveTexturePack();
-        if (Xx.G) {
-          const xx = Sx.c.toJson();
-          rx.then((Hx => {
-            Hx && (0, Ix.c)(xx)
-          }))
-        } else Jx.current ||= Hx, tx.current !== Sx.c.getId() || Sx.c.getId() === Kx.p.CUSTOM && Jx.current ? Ox((() => ox.n)) : Ox(null);
-        cx()
-      }
-      async function fx(xx) {
-        if (Sx.c.getId() !== xx.metaData.id) {
-          if (Sx.c.getId() === Kx.p.CUSTOM && Sx.c.getFromFolderName()) {
-            const xx = Dx.NotificationProvider.showPromptPopup({
-              title: "settingsMenu:loseChangesTitle",
-              subtitle: "settingsMenu:loseChangesSubtitle",
-              confirmText: "general:continue",
-              destructive: !0,
-              confirmTooltip: "",
-              cancelText: "general:cancel",
-              cancelTooltip: ""
-            });
-            if (!0 !== await xx.getResult()) return
-          }
-          Nx(xx, !1)
-        }
-      }(0, hx.useEffect)((() => {
-        tx.current = Sx.c.getId()
-      }), []);
-      const Tx = rx.c,
-        ax = [Tx, ...Object.values(Kx.p).filter((xx => xx !== Tx))];
-      return (0, jx.jsx)(jx.Fragment, {
-        children: (0, jx.jsxs)("div", {
-          className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, jx.jsx)("div", {
-            className: "TexturePackList",
-            children: ax.map((xx => (0, jx.jsx)(Ax, {
-              id: xx,
-              isSelected: xx === Sx.c.getId(),
-              setSelected: fx
-            }, xx)))
-          }), Sx.c.getId() === Kx.p.CUSTOM && (0, jx.jsx)(ix.d, {
-            folderName: null !== (Hx = Sx.c.getFromFolderName()) && void 0 !== Hx ? Hx : null,
-            onTexturePackUpdated: function(xx) {
-              Nx(xx, !0)
-            },
-            packOwner: "player"
-          })]
-        })
-      })
-    }
-
-    function Ax(xx) {
-      let {
-        id: Hx,
-        isSelected: Ox,
-        setSelected: cx,
-        disabled: Sx = !1
-      } = xx;
-      const [Dx, ox] = (0, hx.useState)(!0), [ix, Xx] = (0, hx.useState)(""), [Ix, Nx] = (0, hx.useState)(""), [Ax, fx] = (0, hx.useState)(""), Tx = (0, hx.useRef)({});
-      return (0, hx.useEffect)((() => {
-        (0, rx.l)(Hx).then((xx => {
-          var Hx;
-          xx && (Tx.current = xx, ox(!1), Xx(Tx.current.metaData.name), Nx(Tx.current.metaData.author), fx(null !== (Hx = Tx.current.metaData.previewImage) && void 0 !== Hx ? Hx : ""))
-        })).catch((xx => {
-          console.warn(`Failed to fetch texture pack ${Hx}`, xx)
-        }))
-      }), [Hx]), (0, jx.jsxs)("div", {
-        "data-pad-focusable": !0,
-        "aria-disabled": Sx || void 0,
-        className: Jx()("TexturePack", {
-          Selected: Ox,
-          Custom: Hx === Kx.p.CUSTOM,
-          Disabled: Sx
-        }),
-        onClick: () => {
-          Dx || Sx || cx(Tx.current)
+          Pe._ended(Qe)
         },
-        children: [(0, jx.jsx)("div", {
-          className: "TexturePackBg",
-          style: {
-            backgroundImage: Ax ? `url(${Ax})` : void 0
-          }
-        }), Dx && (0, jx.jsx)("div", {
-          className: "TexturePackName",
-          children: (0, jx.jsx)(tx.c, {})
-        }), !Dx && ix && (0, jx.jsx)("div", {
-          className: "TexturePackName",
-          children: ix
-        }), !Dx && Ix && (0, jx.jsx)("div", {
-          className: "TexturePackAuthor",
-          children: Ix
-        })]
-      })
-    }
-  },
-  6236: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => Jx,
-      c: () => cx,
-      g: () => hx
-    });
-    var rx = Ox(6239);
-    const Kx = [xx => xx.strict ? "strict" : "nonStrict", xx => xx.program];
-
-    function hx(xx, Hx) {
-      let Ox = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const rx = {};
-      for (const Kx in Ox) rx[Kx] = `\0${Kx}\0`;
-      return xx(Hx, rx).replace(/\0(\w+)\0/g, ((xx, Hx) => Ox[Hx]))
-    }
-
-    function cx(xx) {
-      return null === xx.file ? null : xx.line > 0 ? `${xx.file}:${xx.line}` : xx.file
-    }
-
-    function Jx(xx) {
-      const Hx = new Map(xx.map((xx => [tx(xx).join("."), xx])));
-      if (0 === Hx.size) return [];
-      const Ox = Dx([...Hx.values()]);
-      return 0 === Ox[0].length ? [] : Ox
-    }
-
-    function tx(xx) {
-      return Kx.map((Hx => Hx(xx)))
-    }
-    const Sx = Kx.map((xx => new Set(rx.i.map(xx)).size));
-
-    function Dx(xx) {
-      const Hx = Kx.map((Hx => new Set(xx.map(Hx)))),
-        Ox = Hx.reduce(((xx, Hx) => xx * Hx.size), 1),
-        rx = Hx.every(((xx, Hx) => 1 === xx.size || xx.size === Sx[Hx]));
-      if (Ox === xx.length && rx) return [Kx.filter(((xx, Ox) => 1 === Hx[Ox].size)).map((Hx => Hx(xx[0])))];
-      let hx = null;
-      for (let cx = 0; cx < Kx.length; cx++) {
-        if (1 === Hx[cx].size) continue;
-        const Ox = ox(xx, Kx[cx]).flatMap(Dx);
-        (null === hx || Ox.length < hx.length) && (hx = Ox)
-      }
-      return hx
-    }
-
-    function ox(xx, Hx) {
-      const Ox = new Map;
-      for (const Kx of xx) {
-        var rx;
-        const xx = Hx(Kx);
-        Ox.set(xx, [...null !== (rx = Ox.get(xx)) && void 0 !== rx ? rx : [], Kx])
-      }
-      return [...Ox.values()]
-    }
-  },
-  6223: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => hx,
-      i: () => cx
-    });
-    var rx = Ox(64);
-    const Kx = new WeakMap,
-      hx = xx => {
-        var Hx;
-        const Ox = xx.closest("[data-pad-slider]");
-        return Ox && null !== (Hx = Kx.get(Ox)) && void 0 !== Hx ? Hx : null
-      },
-      cx = (xx, Hx) => {
-        const Ox = (0, rx.useRef)(Hx);
-        Ox.current = Hx, (0, rx.useEffect)((() => {
-          if (xx.current) return ((xx, Hx) => (Kx.set(xx, Hx), () => {
-            Kx.get(xx) === Hx && Kx.delete(xx)
-          }))(xx.current, {
-            adjust: xx => {
-              Ox.current.adjust(xx)
-            },
-            setFraction: xx => {
-              Ox.current.setFraction(xx)
-            },
-            endDrag: () => {
-              Ox.current.endDrag()
+        pause: function(ee) {
+          var Me = this;
+          if ("loaded" !== Me._state || Me._playLock) return Me._queue.push({
+            event: "pause",
+            action: function() {
+              Me.pause(ee)
             }
+          }), Me;
+          for (var Pe = Me._getSoundIds(ee), Be = 0; Be < Pe.length; Be++) {
+            Me._clearTimer(Pe[Be]);
+            var fe = Me._soundById(Pe[Be]);
+            if (fe && !fe.rK && (fe._seek = Me.seek(Pe[Be]), fe._rateSeek = 0, fe.rK = !0, Me._stopFade(Pe[Be]), fe._node))
+              if (Me._webAudio) {
+                if (!fe._node.bufferSource) continue;
+                "undefined" === typeof fe._node.bufferSource.stop ? fe._node.bufferSource.noteOff(0) : fe._node.bufferSource.stop(0), Me._cleanBuffer(fe._node)
+              } else isNaN(fe._node.duration) && fe._node.duration !== 1 / 0 || fe._node.pause();
+            arguments[1] || Me._emit("pause", fe ? fe._id : null)
+          }
+          return Me
+        },
+        stop: function(ee, Me) {
+          var Pe = this;
+          if ("loaded" !== Pe._state || Pe._playLock) return Pe._queue.push({
+            event: "stop",
+            action: function() {
+              Pe.stop(ee)
+            }
+          }), Pe;
+          for (var Be = Pe._getSoundIds(ee), fe = 0; fe < Be.length; fe++) {
+            Pe._clearTimer(Be[fe]);
+            var Ee = Pe._soundById(Be[fe]);
+            Ee && (Ee._seek = Ee._start || 0, Ee._rateSeek = 0, Ee.rK = !0, Ee._ended = !0, Pe._stopFade(Be[fe]), Ee._node && (Pe._webAudio ? Ee._node.bufferSource && ("undefined" === typeof Ee._node.bufferSource.stop ? Ee._node.bufferSource.noteOff(0) : Ee._node.bufferSource.stop(0), Pe._cleanBuffer(Ee._node)) : isNaN(Ee._node.duration) && Ee._node.duration !== 1 / 0 || (Ee._node.currentTime = Ee._start || 0, Ee._node.pause(), Ee._node.duration === 1 / 0 && Pe._clearSound(Ee._node))), Me || Pe._emit("stop", Ee._id))
+          }
+          return Pe
+        },
+        mute: function(ee, Me) {
+          var Pe = this;
+          if ("loaded" !== Pe._state || Pe._playLock) return Pe._queue.push({
+            event: "mute",
+            action: function() {
+              Pe.mute(ee, Me)
+            }
+          }), Pe;
+          if ("undefined" === typeof Me) {
+            if ("boolean" !== typeof ee) return Pe._muted;
+            Pe._muted = ee
+          }
+          for (var Be = Pe._getSoundIds(Me), fe = 0; fe < Be.length; fe++) {
+            var Ne = Pe._soundById(Be[fe]);
+            Ne && (Ne._muted = ee, Ne._interval && Pe._stopFade(Ne._id), Pe._webAudio && Ne._node ? Ne._node.gain.setValueAtTime(ee ? 0 : Ne._volume, Ee.ctx.currentTime) : Ne._node && (Ne._node.muted = !!Ee._muted || ee), Pe._emit("mute", Ne._id))
+          }
+          return Pe
+        },
+        volume: function() {
+          var ee, Me, Pe, Be = this,
+            fe = arguments;
+          if (0 === fe.length) return Be._volume;
+          if (1 === fe.length || 2 === fe.length && "undefined" === typeof fe[1] ? Be._getSoundIds().indexOf(fe[0]) >= 0 ? Me = parseInt(fe[0], 10) : ee = parseFloat(fe[0]) : fe.length >= 2 && (ee = parseFloat(fe[0]), Me = parseInt(fe[1], 10)), !("undefined" !== typeof ee && ee >= 0 && ee <= 1)) return (Pe = Me ? Be._soundById(Me) : Be._sounds[0]) ? Pe._volume : 0;
+          if ("loaded" !== Be._state || Be._playLock) return Be._queue.push({
+            event: "volume",
+            action: function() {
+              Be.volume.apply(Be, fe)
+            }
+          }), Be;
+          "undefined" === typeof Me && (Be._volume = ee), Me = Be._getSoundIds(Me);
+          for (var Ne = 0; Ne < Me.length; Ne++)(Pe = Be._soundById(Me[Ne])) && (Pe._volume = ee, fe[2] || Be._stopFade(Me[Ne]), Be._webAudio && Pe._node && !Pe._muted ? Pe._node.gain.setValueAtTime(ee, Ee.ctx.currentTime) : Pe._node && !Pe._muted && (Pe._node.volume = ee * Ee.volume()), Be._emit("volume", Pe._id));
+          return Be
+        },
+        fade: function(ee, Me, Pe, Be) {
+          var fe = this;
+          if ("loaded" !== fe._state || fe._playLock) return fe._queue.push({
+            event: "fade",
+            action: function() {
+              fe.fade(ee, Me, Pe, Be)
+            }
+          }), fe;
+          ee = Math.min(Math.max(0, parseFloat(ee)), 1), Me = Math.min(Math.max(0, parseFloat(Me)), 1), Pe = parseFloat(Pe), fe.volume(ee, Be);
+          for (var Ne = fe._getSoundIds(Be), Qe = 0; Qe < Ne.length; Qe++) {
+            var Fe = fe._soundById(Ne[Qe]);
+            if (Fe) {
+              if (Be || fe._stopFade(Ne[Qe]), fe._webAudio && !Fe._muted) {
+                var ge = Ee.ctx.currentTime,
+                  Ue = ge + Pe / 1e3;
+                Fe._volume = ee, Fe._node.gain.setValueAtTime(ee, ge), Fe._node.gain.linearRampToValueAtTime(Me, Ue)
+              }
+              fe._startFadeInterval(Fe, ee, Me, Pe, Ne[Qe], "undefined" === typeof Be)
+            }
+          }
+          return fe
+        },
+        _startFadeInterval: function(ee, Me, Pe, Be, fe, Ee) {
+          var Ne = this,
+            Qe = Me,
+            Fe = Pe - Me,
+            ge = Math.abs(Fe / .01),
+            Ue = Math.max(4, ge > 0 ? Be / ge : Be),
+            Ke = Date.now();
+          ee._fadeTo = Pe, ee._interval = setInterval((function() {
+            var fe = (Date.now() - Ke) / Be;
+            Ke = Date.now(), Qe += Fe * fe, Qe = Math.round(100 * Qe) / 100, Qe = Fe < 0 ? Math.max(Pe, Qe) : Math.min(Pe, Qe), Ne._webAudio ? ee._volume = Qe : Ne.volume(Qe, ee._id, !0), Ee && (Ne._volume = Qe), (Pe < Me && Qe <= Pe || Pe > Me && Qe >= Pe) && (clearInterval(ee._interval), ee._interval = null, ee._fadeTo = null, Ne.volume(Pe, ee._id), Ne._emit("fade", ee._id))
+          }), Ue)
+        },
+        _stopFade: function(ee) {
+          var Me = this,
+            Pe = Me._soundById(ee);
+          return Pe && Pe._interval && (Me._webAudio && Pe._node.gain.cancelScheduledValues(Ee.ctx.currentTime), clearInterval(Pe._interval), Pe._interval = null, Me.volume(Pe._fadeTo, ee), Pe._fadeTo = null, Me._emit("fade", ee)), Me
+        },
+        loop: function() {
+          var ee, Me, Pe, Be = this,
+            fe = arguments;
+          if (0 === fe.length) return Be._loop;
+          if (1 === fe.length) {
+            if ("boolean" !== typeof fe[0]) return !!(Pe = Be._soundById(parseInt(fe[0], 10))) && Pe._loop;
+            ee = fe[0], Be._loop = ee
+          } else 2 === fe.length && (ee = fe[0], Me = parseInt(fe[1], 10));
+          for (var Ee = Be._getSoundIds(Me), Ne = 0; Ne < Ee.length; Ne++)(Pe = Be._soundById(Ee[Ne])) && (Pe._loop = ee, Be._webAudio && Pe._node && Pe._node.bufferSource && (Pe._node.bufferSource.loop = ee, ee && (Pe._node.bufferSource.loopStart = Pe._start || 0, Pe._node.bufferSource.loopEnd = Pe._stop, Be.playing(Ee[Ne]) && (Be.pause(Ee[Ne], !0), Be.play(Ee[Ne], !0)))));
+          return Be
+        },
+        rate: function() {
+          var ee, Me, Pe, Be = this,
+            fe = arguments;
+          if (0 === fe.length) Me = Be._sounds[0]._id;
+          else if (1 === fe.length) {
+            Be._getSoundIds().indexOf(fe[0]) >= 0 ? Me = parseInt(fe[0], 10) : ee = parseFloat(fe[0])
+          } else 2 === fe.length && (ee = parseFloat(fe[0]), Me = parseInt(fe[1], 10));
+          if ("number" !== typeof ee) return (Pe = Be._soundById(Me)) ? Pe._rate : Be._rate;
+          if ("loaded" !== Be._state || Be._playLock) return Be._queue.push({
+            event: "rate",
+            action: function() {
+              Be.rate.apply(Be, fe)
+            }
+          }), Be;
+          "undefined" === typeof Me && (Be._rate = ee), Me = Be._getSoundIds(Me);
+          for (var Ne = 0; Ne < Me.length; Ne++)
+            if (Pe = Be._soundById(Me[Ne])) {
+              Be.playing(Me[Ne]) && (Pe._rateSeek = Be.seek(Me[Ne]), Pe._playStart = Be._webAudio ? Ee.ctx.currentTime : Pe._playStart), Pe._rate = ee, Be._webAudio && Pe._node && Pe._node.bufferSource ? Pe._node.bufferSource.playbackRate.setValueAtTime(ee, Ee.ctx.currentTime) : Pe._node && (Pe._node.playbackRate = ee);
+              var Qe = Be.seek(Me[Ne]),
+                Fe = 1e3 * ((Be._sprite[Pe._sprite][0] + Be._sprite[Pe._sprite][1]) / 1e3 - Qe) / Math.abs(Pe._rate);
+              !Be._endTimers[Me[Ne]] && Pe.rK || (Be._clearTimer(Me[Ne]), Be._endTimers[Me[Ne]] = setTimeout(Be._ended.bind(Be, Pe), Fe)), Be._emit("rate", Pe._id)
+            } return Be
+        },
+        seek: function() {
+          var ee, Me, Pe = this,
+            Be = arguments;
+          if (0 === Be.length) Pe._sounds.length && (Me = Pe._sounds[0]._id);
+          else if (1 === Be.length) {
+            Pe._getSoundIds().indexOf(Be[0]) >= 0 ? Me = parseInt(Be[0], 10) : Pe._sounds.length && (Me = Pe._sounds[0]._id, ee = parseFloat(Be[0]))
+          } else 2 === Be.length && (ee = parseFloat(Be[0]), Me = parseInt(Be[1], 10));
+          if ("undefined" === typeof Me) return 0;
+          if ("number" === typeof ee && ("loaded" !== Pe._state || Pe._playLock)) return Pe._queue.push({
+            event: "seek",
+            action: function() {
+              Pe.seek.apply(Pe, Be)
+            }
+          }), Pe;
+          var fe = Pe._soundById(Me);
+          if (fe) {
+            if (!("number" === typeof ee && ee >= 0)) {
+              if (Pe._webAudio) {
+                var Ne = Pe.playing(Me) ? Ee.ctx.currentTime - fe._playStart : 0,
+                  Qe = fe._rateSeek ? fe._rateSeek - fe._seek : 0;
+                return fe._seek + (Qe + Ne * Math.abs(fe._rate))
+              }
+              return fe._node.currentTime
+            }
+            var Fe = Pe.playing(Me);
+            Fe && Pe.pause(Me, !0), fe._seek = ee, fe._ended = !1, Pe._clearTimer(Me), Pe._webAudio || !fe._node || isNaN(fe._node.duration) || (fe._node.currentTime = ee);
+            var ge = function() {
+              Fe && Pe.play(Me, !0), Pe._emit("seek", Me)
+            };
+            if (Fe && !Pe._webAudio) {
+              var Ue = function() {
+                Pe._playLock ? setTimeout(Ue, 0) : ge()
+              };
+              setTimeout(Ue, 0)
+            } else ge()
+          }
+          return Pe
+        },
+        playing: function(ee) {
+          var Me = this;
+          if ("number" === typeof ee) {
+            var Pe = Me._soundById(ee);
+            return !!Pe && !Pe.rK
+          }
+          for (var Be = 0; Be < Me._sounds.length; Be++)
+            if (!Me._sounds[Be].rK) return !0;
+          return !1
+        },
+        duration: function(ee) {
+          var Me = this,
+            Pe = Me._duration,
+            Be = Me._soundById(ee);
+          return Be && (Pe = Me._sprite[Be._sprite][1] / 1e3), Pe
+        },
+        state: function() {
+          return this._state
+        },
+        unload: function() {
+          for (var ee = this, Me = ee._sounds, Pe = 0; Pe < Me.length; Pe++) Me[Pe].rK || ee.stop(Me[Pe]._id), ee._webAudio || (ee._clearSound(Me[Pe]._node), Me[Pe]._node.removeEventListener("error", Me[Pe]._errorFn, !1), Me[Pe]._node.removeEventListener(Ee._canPlayEvent, Me[Pe]._loadFn, !1), Me[Pe]._node.removeEventListener("ended", Me[Pe]._endFn, !1), Ee._releaseHtml5Audio(Me[Pe]._node)), delete Me[Pe]._node, ee._clearTimer(Me[Pe]._id);
+          var Be = Ee._howls.indexOf(ee);
+          Be >= 0 && Ee._howls.splice(Be, 1);
+          var fe = !0;
+          for (Pe = 0; Pe < Ee._howls.length; Pe++)
+            if (Ee._howls[Pe]._src === ee._src || ee._src.indexOf(Ee._howls[Pe]._src) >= 0) {
+              fe = !1;
+              break
+            } return Fe && fe && delete Fe[ee._src], Ee.noAudio = !1, ee._state = "unloaded", ee._sounds = [], ee = null, null
+        },
+        on: function(ee, Me, Pe, Be) {
+          var fe = this["_on" + ee];
+          return "function" === typeof Me && fe.push(Be ? {
+            id: Pe,
+            PK: Me,
+            once: Be
+          } : {
+            id: Pe,
+            PK: Me
+          }), this
+        },
+        off: function(ee, Me, Pe) {
+          var Be = this,
+            fe = Be["_on" + ee],
+            Ee = 0;
+          if ("number" === typeof Me && (Pe = Me, Me = null), Me || Pe)
+            for (Ee = 0; Ee < fe.length; Ee++) {
+              var Ne = Pe === fe[Ee].id;
+              if (Me === fe[Ee].PK && Ne || !Me && Ne) {
+                fe.splice(Ee, 1);
+                break
+              }
+            } else if (ee) Be["_on" + ee] = [];
+            else {
+              var Qe = Object.keys(Be);
+              for (Ee = 0; Ee < Qe.length; Ee++) 0 === Qe[Ee].indexOf("_on") && Array.isArray(Be[Qe[Ee]]) && (Be[Qe[Ee]] = [])
+            } return Be
+        },
+        once: function(ee, Me, Pe) {
+          return this.on(ee, Me, Pe, 1), this
+        },
+        _emit: function(ee, Me, Pe) {
+          for (var Be = this, fe = Be["_on" + ee], Ee = fe.length - 1; Ee >= 0; Ee--) fe[Ee].id && fe[Ee].id !== Me && "load" !== ee || (setTimeout(function(ee) {
+            ee.call(this, Me, Pe)
+          }.bind(Be, fe[Ee].PK), 0), fe[Ee].once && Be.off(ee, fe[Ee].PK, fe[Ee].id));
+          return Be._loadQueue(ee), Be
+        },
+        _loadQueue: function(ee) {
+          var Me = this;
+          if (Me._queue.length > 0) {
+            var Pe = Me._queue[0];
+            Pe.event === ee && (Me._queue.shift(), Me._loadQueue()), ee || Pe.action()
+          }
+          return Me
+        },
+        _ended: function(ee) {
+          var Me = this,
+            Pe = ee._sprite;
+          if (!Me._webAudio && ee._node && !ee._node.paused && !ee._node.ended && ee._node.currentTime < ee._stop) return setTimeout(Me._ended.bind(Me, ee), 100), Me;
+          var Be = !(!ee._loop && !Me._sprite[Pe][2]);
+          if (Me._emit("end", ee._id), !Me._webAudio && Be && Me.stop(ee._id, !0).play(ee._id), Me._webAudio && Be) {
+            Me._emit("play", ee._id), ee._seek = ee._start || 0, ee._rateSeek = 0, ee._playStart = Ee.ctx.currentTime;
+            var fe = 1e3 * (ee._stop - ee._start) / Math.abs(ee._rate);
+            Me._endTimers[ee._id] = setTimeout(Me._ended.bind(Me, ee), fe)
+          }
+          return Me._webAudio && !Be && (ee.rK = !0, ee._ended = !0, ee._seek = ee._start || 0, ee._rateSeek = 0, Me._clearTimer(ee._id), Me._cleanBuffer(ee._node), Ee._autoSuspend()), Me._webAudio || Be || Me.stop(ee._id, !0), Me
+        },
+        _clearTimer: function(ee) {
+          var Me = this;
+          if (Me._endTimers[ee]) {
+            if ("function" !== typeof Me._endTimers[ee]) clearTimeout(Me._endTimers[ee]);
+            else {
+              var Pe = Me._soundById(ee);
+              Pe && Pe._node && Pe._node.removeEventListener("ended", Me._endTimers[ee], !1)
+            }
+            delete Me._endTimers[ee]
+          }
+          return Me
+        },
+        _soundById: function(ee) {
+          for (var Me = this, Pe = 0; Pe < Me._sounds.length; Pe++)
+            if (ee === Me._sounds[Pe]._id) return Me._sounds[Pe];
+          return null
+        },
+        _inactiveSound: function() {
+          var ee = this;
+          ee._drain();
+          for (var Me = 0; Me < ee._sounds.length; Me++)
+            if (ee._sounds[Me]._ended) return ee._sounds[Me].reset();
+          return new Qe(ee)
+        },
+        _drain: function() {
+          var ee = this,
+            Me = ee._pool,
+            Pe = 0,
+            Be = 0;
+          if (!(ee._sounds.length < Me)) {
+            for (Be = 0; Be < ee._sounds.length; Be++) ee._sounds[Be]._ended && Pe++;
+            for (Be = ee._sounds.length - 1; Be >= 0; Be--) {
+              if (Pe <= Me) return;
+              ee._sounds[Be]._ended && (ee._webAudio && ee._sounds[Be]._node && ee._sounds[Be]._node.disconnect(0), ee._sounds.splice(Be, 1), Pe--)
+            }
+          }
+        },
+        _getSoundIds: function(ee) {
+          if ("undefined" === typeof ee) {
+            for (var Me = [], Pe = 0; Pe < this._sounds.length; Pe++) Me.push(this._sounds[Pe]._id);
+            return Me
+          }
+          return [ee]
+        },
+        _refreshBuffer: function(ee) {
+          return ee._node.bufferSource = Ee.ctx.createBufferSource(), ee._node.bufferSource.buffer = Fe[this._src], ee._panner ? ee._node.bufferSource.connect(ee._panner) : ee._node.bufferSource.connect(ee._node), ee._node.bufferSource.loop = ee._loop, ee._loop && (ee._node.bufferSource.loopStart = ee._start || 0, ee._node.bufferSource.loopEnd = ee._stop || 0), ee._node.bufferSource.playbackRate.setValueAtTime(ee._rate, Ee.ctx.currentTime), this
+        },
+        _cleanBuffer: function(ee) {
+          var Me = Ee._navigator && Ee._navigator.vendor.indexOf("Apple") >= 0;
+          if (Ee._scratchBuffer && ee.bufferSource && (ee.bufferSource.onended = null, ee.bufferSource.disconnect(0), Me)) try {
+            ee.bufferSource.buffer = Ee._scratchBuffer
+          } catch (Pe) {}
+          return ee.bufferSource = null, this
+        },
+        _clearSound: function(ee) {
+          /MSIE |Trident\//.test(Ee._navigator && Ee._navigator.userAgent) || (ee.src = "data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA")
+        }
+      };
+      var Qe = function(ee) {
+        this._parent = ee, this.init()
+      };
+      Qe.prototype = {
+        init: function() {
+          var ee = this,
+            Me = ee._parent;
+          return ee._muted = Me._muted, ee._loop = Me._loop, ee._volume = Me._volume, ee._rate = Me._rate, ee._seek = 0, ee.rK = !0, ee._ended = !0, ee._sprite = "__default", ee._id = ++Ee._counter, Me._sounds.push(ee), ee.create(), ee
+        },
+        create: function() {
+          var ee = this,
+            Me = ee._parent,
+            Pe = Ee._muted || ee._muted || ee._parent._muted ? 0 : ee._volume;
+          return Me._webAudio ? (ee._node = "undefined" === typeof Ee.ctx.createGain ? Ee.ctx.createGainNode() : Ee.ctx.createGain(), ee._node.gain.setValueAtTime(Pe, Ee.ctx.currentTime), ee._node.paused = !0, ee._node.connect(Ee.masterGain)) : Ee.noAudio || (ee._node = Ee._obtainHtml5Audio(), ee._errorFn = ee._errorListener.bind(ee), ee._node.addEventListener("error", ee._errorFn, !1), ee._loadFn = ee._loadListener.bind(ee), ee._node.addEventListener(Ee._canPlayEvent, ee._loadFn, !1), ee._endFn = ee._endListener.bind(ee), ee._node.addEventListener("ended", ee._endFn, !1), ee._node.src = Me._src, ee._node.preload = !0 === Me._preload ? "auto" : Me._preload, ee._node.volume = Pe * Ee.volume(), ee._node.load()), ee
+        },
+        reset: function() {
+          var ee = this,
+            Me = ee._parent;
+          return ee._muted = Me._muted, ee._loop = Me._loop, ee._volume = Me._volume, ee._rate = Me._rate, ee._seek = 0, ee._rateSeek = 0, ee.rK = !0, ee._ended = !0, ee._sprite = "__default", ee._id = ++Ee._counter, ee
+        },
+        _errorListener: function() {
+          var ee = this;
+          ee._parent._emit("loaderror", ee._id, ee._node.error ? ee._node.error.code : 0), ee._node.removeEventListener("error", ee._errorFn, !1)
+        },
+        _loadListener: function() {
+          var ee = this,
+            Me = ee._parent;
+          Me._duration = Math.ceil(10 * ee._node.duration) / 10, 0 === Object.keys(Me._sprite).length && (Me._sprite = {
+            __default: [0, 1e3 * Me._duration]
+          }), "loaded" !== Me._state && (Me._state = "loaded", Me._emit("load"), Me._loadQueue()), ee._node.removeEventListener(Ee._canPlayEvent, ee._loadFn, !1)
+        },
+        _endListener: function() {
+          var ee = this,
+            Me = ee._parent;
+          Me._duration === 1 / 0 && (Me._duration = Math.ceil(10 * ee._node.duration) / 10, Me._sprite.__default[1] === 1 / 0 && (Me._sprite.__default[1] = 1e3 * Me._duration), Me._ended(ee)), ee._node.removeEventListener("ended", ee._endFn, !1)
+        }
+      };
+      var Fe = {},
+        ge = function(ee) {
+          var Me = ee._src;
+          if (Fe[Me]) return ee._duration = Fe[Me].duration, void ke(ee);
+          if (/^data:[^;]+;base64,/.test(Me)) {
+            for (var Pe = atob(Me.split(",")[1]), Be = new Uint8Array(Pe.length), fe = 0; fe < Pe.length; ++fe) Be[fe] = Pe.charCodeAt(fe);
+            Ke(Be.buffer, ee)
+          } else {
+            var Ee = new XMLHttpRequest;
+            Ee.open(ee._xhr.method, Me, !0), Ee.withCredentials = ee._xhr.withCredentials, Ee.responseType = "arraybuffer", ee._xhr.headers && Object.keys(ee._xhr.headers).forEach((function(Me) {
+              Ee.setRequestHeader(Me, ee._xhr.headers[Me])
+            })), Ee.onload = function() {
+              var Me = (Ee.status + "")[0];
+              "0" === Me || "2" === Me || "3" === Me ? Ke(Ee.response, ee) : ee._emit("loaderror", null, "Failed loading audio file with status: " + Ee.status + ".")
+            }, Ee.onerror = function() {
+              ee._webAudio && (ee._html5 = !0, ee._webAudio = !1, ee._sounds = [], delete Fe[Me], ee.load())
+            }, Ue(Ee)
+          }
+        },
+        Ue = function(ee) {
+          try {
+            ee.send()
+          } catch (Me) {
+            ee.onerror()
+          }
+        },
+        Ke = function(ee, Me) {
+          var Pe = function() {
+              Me._emit("loaderror", null, "Decoding audio data failed.")
+            },
+            Be = function(ee) {
+              ee && Me._sounds.length > 0 ? (Fe[Me._src] = ee, ke(Me, ee)) : Pe()
+            };
+          "undefined" !== typeof Promise && 1 === Ee.ctx.decodeAudioData.length ? Ee.ctx.decodeAudioData(ee).then(Be).catch(Pe) : Ee.ctx.decodeAudioData(ee, Be, Pe)
+        },
+        ke = function(ee, Me) {
+          Me && !ee._duration && (ee._duration = Me.duration), 0 === Object.keys(ee._sprite).length && (ee._sprite = {
+            __default: [0, 1e3 * ee._duration]
+          }), "loaded" !== ee._state && (ee._state = "loaded", ee._emit("load"), ee._loadQueue())
+        },
+        ie = function() {
+          if (Ee.usingWebAudio) {
+            try {
+              "undefined" !== typeof AudioContext ? Ee.ctx = new AudioContext : "undefined" !== typeof webkitAudioContext ? Ee.ctx = new webkitAudioContext : Ee.usingWebAudio = !1
+            } catch (fe) {
+              Ee.usingWebAudio = !1
+            }
+            Ee.ctx || (Ee.usingWebAudio = !1);
+            var ee = /iP(hone|od|ad)/.test(Ee._navigator && Ee._navigator.platform),
+              Me = Ee._navigator && Ee._navigator.appVersion.match(/OS (\d+)_(\d+)_?(\d+)?/),
+              Pe = Me ? parseInt(Me[1], 10) : null;
+            if (ee && Pe && Pe < 9) {
+              var Be = /safari/.test(Ee._navigator && Ee._navigator.userAgent.toLowerCase());
+              Ee._navigator && !Be && (Ee.usingWebAudio = !1)
+            }
+            Ee.usingWebAudio && (Ee.masterGain = "undefined" === typeof Ee.ctx.createGain ? Ee.ctx.createGainNode() : Ee.ctx.createGain(), Ee.masterGain.gain.setValueAtTime(Ee._muted ? 0 : Ee._volume, Ee.ctx.currentTime), Ee.masterGain.connect(Ee.ctx.destination)), Ee._setup()
+          }
+        };
+      void 0 === (Be = function() {
+        return {
+          Howler: Ee,
+          Howl: Ne
+        }
+      }.apply(Me, [])) || (ee.exports = Be), Me.Howler = Ee, Me.Howl = Ne, "undefined" !== typeof Pe.g ? (Pe.g.HowlerGlobal = fe, Pe.g.Howler = Ee, Pe.g.Howl = Ne, Pe.g.Sound = Qe) : "undefined" !== typeof window && (window.HowlerGlobal = fe, window.Howler = Ee, window.Howl = Ne, window.Sound = Qe)
+    }(),
+    function() {
+      var ee;
+      HowlerGlobal.prototype._pos = [0, 0, 0], HowlerGlobal.prototype._orientation = [0, 0, -1, 0, 1, 0], HowlerGlobal.prototype.stereo = function(ee) {
+        var Me = this;
+        if (!Me.ctx || !Me.ctx.listener) return Me;
+        for (var Pe = Me._howls.length - 1; Pe >= 0; Pe--) Me._howls[Pe].stereo(ee);
+        return Me
+      }, HowlerGlobal.prototype.pos = function(ee, Me, Pe) {
+        var Be = this;
+        return Be.ctx && Be.ctx.listener ? (Me = "number" !== typeof Me ? Be._pos[1] : Me, Pe = "number" !== typeof Pe ? Be._pos[2] : Pe, "number" !== typeof ee ? Be._pos : (Be._pos = [ee, Me, Pe], "undefined" !== typeof Be.ctx.listener.positionX ? (Be.ctx.listener.positionX.setTargetAtTime(Be._pos[0], Howler.ctx.currentTime, .1), Be.ctx.listener.positionY.setTargetAtTime(Be._pos[1], Howler.ctx.currentTime, .1), Be.ctx.listener.positionZ.setTargetAtTime(Be._pos[2], Howler.ctx.currentTime, .1)) : Be.ctx.listener.setPosition(Be._pos[0], Be._pos[1], Be._pos[2]), Be)) : Be
+      }, HowlerGlobal.prototype.orientation = function(ee, Me, Pe, Be, fe, Ee) {
+        var Ne = this;
+        if (!Ne.ctx || !Ne.ctx.listener) return Ne;
+        var Qe = Ne._orientation;
+        return Me = "number" !== typeof Me ? Qe[1] : Me, Pe = "number" !== typeof Pe ? Qe[2] : Pe, Be = "number" !== typeof Be ? Qe[3] : Be, fe = "number" !== typeof fe ? Qe[4] : fe, Ee = "number" !== typeof Ee ? Qe[5] : Ee, "number" !== typeof ee ? Qe : (Ne._orientation = [ee, Me, Pe, Be, fe, Ee], "undefined" !== typeof Ne.ctx.listener.forwardX ? (Ne.ctx.listener.forwardX.setTargetAtTime(ee, Howler.ctx.currentTime, .1), Ne.ctx.listener.forwardY.setTargetAtTime(Me, Howler.ctx.currentTime, .1), Ne.ctx.listener.forwardZ.setTargetAtTime(Pe, Howler.ctx.currentTime, .1), Ne.ctx.listener.upX.setTargetAtTime(Be, Howler.ctx.currentTime, .1), Ne.ctx.listener.upY.setTargetAtTime(fe, Howler.ctx.currentTime, .1), Ne.ctx.listener.upZ.setTargetAtTime(Ee, Howler.ctx.currentTime, .1)) : Ne.ctx.listener.setOrientation(ee, Me, Pe, Be, fe, Ee), Ne)
+      }, Howl.prototype.init = (ee = Howl.prototype.init, function(Me) {
+        var Pe = this;
+        return Pe._orientation = Me.orientation || [1, 0, 0], Pe._stereo = Me.stereo || null, Pe._pos = Me.pos || null, Pe._pannerAttr = {
+          coneInnerAngle: "undefined" !== typeof Me.coneInnerAngle ? Me.coneInnerAngle : 360,
+          coneOuterAngle: "undefined" !== typeof Me.coneOuterAngle ? Me.coneOuterAngle : 360,
+          coneOuterGain: "undefined" !== typeof Me.coneOuterGain ? Me.coneOuterGain : 0,
+          distanceModel: "undefined" !== typeof Me.distanceModel ? Me.distanceModel : "inverse",
+          maxDistance: "undefined" !== typeof Me.maxDistance ? Me.maxDistance : 1e4,
+          panningModel: "undefined" !== typeof Me.panningModel ? Me.panningModel : "HRTF",
+          refDistance: "undefined" !== typeof Me.refDistance ? Me.refDistance : 1,
+          rolloffFactor: "undefined" !== typeof Me.rolloffFactor ? Me.rolloffFactor : 1
+        }, Pe._onstereo = Me.onstereo ? [{
+          PK: Me.onstereo
+        }] : [], Pe._onpos = Me.onpos ? [{
+          PK: Me.onpos
+        }] : [], Pe._onorientation = Me.onorientation ? [{
+          PK: Me.onorientation
+        }] : [], ee.call(this, Me)
+      }), Howl.prototype.stereo = function(ee, Pe) {
+        var Be = this;
+        if (!Be._webAudio) return Be;
+        if ("loaded" !== Be._state) return Be._queue.push({
+          event: "stereo",
+          action: function() {
+            Be.stereo(ee, Pe)
+          }
+        }), Be;
+        var fe = "undefined" === typeof Howler.ctx.createStereoPanner ? "spatial" : "stereo";
+        if ("undefined" === typeof Pe) {
+          if ("number" !== typeof ee) return Be._stereo;
+          Be._stereo = ee, Be._pos = [ee, 0, 0]
+        }
+        for (var Ee = Be._getSoundIds(Pe), Ne = 0; Ne < Ee.length; Ne++) {
+          var Qe = Be._soundById(Ee[Ne]);
+          if (Qe) {
+            if ("number" !== typeof ee) return Qe._stereo;
+            Qe._stereo = ee, Qe._pos = [ee, 0, 0], Qe._node && (Qe._pannerAttr.panningModel = "equalpower", Qe._panner && Qe._panner.pan || Me(Qe, fe), "spatial" === fe ? "undefined" !== typeof Qe._panner.positionX ? (Qe._panner.positionX.setValueAtTime(ee, Howler.ctx.currentTime), Qe._panner.positionY.setValueAtTime(0, Howler.ctx.currentTime), Qe._panner.positionZ.setValueAtTime(0, Howler.ctx.currentTime)) : Qe._panner.setPosition(ee, 0, 0) : Qe._panner.pan.setValueAtTime(ee, Howler.ctx.currentTime)), Be._emit("stereo", Qe._id)
+          }
+        }
+        return Be
+      }, Howl.prototype.pos = function(ee, Pe, Be, fe) {
+        var Ee = this;
+        if (!Ee._webAudio) return Ee;
+        if ("loaded" !== Ee._state) return Ee._queue.push({
+          event: "pos",
+          action: function() {
+            Ee.pos(ee, Pe, Be, fe)
+          }
+        }), Ee;
+        if (Pe = "number" !== typeof Pe ? 0 : Pe, Be = "number" !== typeof Be ? -.5 : Be, "undefined" === typeof fe) {
+          if ("number" !== typeof ee) return Ee._pos;
+          Ee._pos = [ee, Pe, Be]
+        }
+        for (var Ne = Ee._getSoundIds(fe), Qe = 0; Qe < Ne.length; Qe++) {
+          var Fe = Ee._soundById(Ne[Qe]);
+          if (Fe) {
+            if ("number" !== typeof ee) return Fe._pos;
+            Fe._pos = [ee, Pe, Be], Fe._node && (Fe._panner && !Fe._panner.pan || Me(Fe, "spatial"), "undefined" !== typeof Fe._panner.positionX ? (Fe._panner.positionX.setValueAtTime(ee, Howler.ctx.currentTime), Fe._panner.positionY.setValueAtTime(Pe, Howler.ctx.currentTime), Fe._panner.positionZ.setValueAtTime(Be, Howler.ctx.currentTime)) : Fe._panner.setPosition(ee, Pe, Be)), Ee._emit("pos", Fe._id)
+          }
+        }
+        return Ee
+      }, Howl.prototype.orientation = function(ee, Pe, Be, fe) {
+        var Ee = this;
+        if (!Ee._webAudio) return Ee;
+        if ("loaded" !== Ee._state) return Ee._queue.push({
+          event: "orientation",
+          action: function() {
+            Ee.orientation(ee, Pe, Be, fe)
+          }
+        }), Ee;
+        if (Pe = "number" !== typeof Pe ? Ee._orientation[1] : Pe, Be = "number" !== typeof Be ? Ee._orientation[2] : Be, "undefined" === typeof fe) {
+          if ("number" !== typeof ee) return Ee._orientation;
+          Ee._orientation = [ee, Pe, Be]
+        }
+        for (var Ne = Ee._getSoundIds(fe), Qe = 0; Qe < Ne.length; Qe++) {
+          var Fe = Ee._soundById(Ne[Qe]);
+          if (Fe) {
+            if ("number" !== typeof ee) return Fe._orientation;
+            Fe._orientation = [ee, Pe, Be], Fe._node && (Fe._panner || (Fe._pos || (Fe._pos = Ee._pos || [0, 0, -.5]), Me(Fe, "spatial")), "undefined" !== typeof Fe._panner.orientationX ? (Fe._panner.orientationX.setValueAtTime(ee, Howler.ctx.currentTime), Fe._panner.orientationY.setValueAtTime(Pe, Howler.ctx.currentTime), Fe._panner.orientationZ.setValueAtTime(Be, Howler.ctx.currentTime)) : Fe._panner.setOrientation(ee, Pe, Be)), Ee._emit("orientation", Fe._id)
+          }
+        }
+        return Ee
+      }, Howl.prototype.pannerAttr = function() {
+        var ee, Pe, Be, fe = this,
+          Ee = arguments;
+        if (!fe._webAudio) return fe;
+        if (0 === Ee.length) return fe._pannerAttr;
+        if (1 === Ee.length) {
+          if ("object" !== typeof Ee[0]) return (Be = fe._soundById(parseInt(Ee[0], 10))) ? Be._pannerAttr : fe._pannerAttr;
+          ee = Ee[0], "undefined" === typeof Pe && (ee.pannerAttr || (ee.pannerAttr = {
+            coneInnerAngle: ee.coneInnerAngle,
+            coneOuterAngle: ee.coneOuterAngle,
+            coneOuterGain: ee.coneOuterGain,
+            distanceModel: ee.distanceModel,
+            maxDistance: ee.maxDistance,
+            refDistance: ee.refDistance,
+            rolloffFactor: ee.rolloffFactor,
+            panningModel: ee.panningModel
+          }), fe._pannerAttr = {
+            coneInnerAngle: "undefined" !== typeof ee.pannerAttr.coneInnerAngle ? ee.pannerAttr.coneInnerAngle : fe._coneInnerAngle,
+            coneOuterAngle: "undefined" !== typeof ee.pannerAttr.coneOuterAngle ? ee.pannerAttr.coneOuterAngle : fe._coneOuterAngle,
+            coneOuterGain: "undefined" !== typeof ee.pannerAttr.coneOuterGain ? ee.pannerAttr.coneOuterGain : fe._coneOuterGain,
+            distanceModel: "undefined" !== typeof ee.pannerAttr.distanceModel ? ee.pannerAttr.distanceModel : fe._distanceModel,
+            maxDistance: "undefined" !== typeof ee.pannerAttr.maxDistance ? ee.pannerAttr.maxDistance : fe._maxDistance,
+            refDistance: "undefined" !== typeof ee.pannerAttr.refDistance ? ee.pannerAttr.refDistance : fe._refDistance,
+            rolloffFactor: "undefined" !== typeof ee.pannerAttr.rolloffFactor ? ee.pannerAttr.rolloffFactor : fe._rolloffFactor,
+            panningModel: "undefined" !== typeof ee.pannerAttr.panningModel ? ee.pannerAttr.panningModel : fe._panningModel
           })
-        }), [xx])
-      }
-  },
-  6239: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => rx.j,
-      i: () => Kx,
-      j: () => rx.m
-    });
-    var rx = Ox(6243);
-    const Kx = [!1, !0].flatMap((xx => ["terrain", "liquid", "model"].map((Hx => ({
-      strict: xx,
-      program: Hx
-    })))))
-  },
-  6261: (xx, Hx, Ox) => {
-    function rx(xx, Hx) {
-      return Kx(xx, Hx)
-    }
-
-    function Kx(xx, Hx) {
-      if (xx === Hx) return !0;
-      if ("object" !== typeof xx || "object" !== typeof Hx || null === xx || null === Hx || Array.isArray(xx) !== Array.isArray(Hx)) return !1;
-      const Ox = xx,
-        rx = Hx,
-        hx = Object.keys(Ox);
-      return hx.length === Object.keys(rx).length && hx.every((xx => Object.prototype.hasOwnProperty.call(rx, xx) && Kx(Ox[xx], rx[xx])))
-    }
-    Ox.d(Hx, {
-      c: () => rx
-    })
-  },
-  6258: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => cx,
-      f: () => Jx
-    });
-    var rx = Ox(2578),
-      Kx = Ox(6261);
-    let hx = null;
-
-    function cx(xx) {
-      hx = {
-        pack: xx.metaData.id === rx.c ? null : xx
-      }
-    }
-
-    function Jx(xx) {
-      return !(null === hx || !(0, Kx.c)(hx.pack, xx)) && (hx = null, !0)
-    }
-  },
-  6243: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => Jx,
-      g: () => cx,
-      j: () => rx,
-      k: () => jx,
-      l: () => ox,
-      m: () => Kx,
-      q: () => hx,
-      s: () => Sx,
-      t: () => Dx,
-      u: () => ix
-    });
-    const rx = 5;
-
-    function Kx(xx) {
-      return xx === rx
-    }
-
-    function hx(xx) {
-      return [...xx.features]
-    }
-    const cx = 262144,
-      Jx = 256,
-      tx = 256;
-
-    function Sx(xx) {
-      if ("object" !== typeof xx || null === xx || Array.isArray(xx)) return "The pack has no files.";
-      const Hx = [];
-      for (const [Ox, rx] of Object.entries(xx)) {
-        if ("string" !== typeof rx) return `${Ox} isn't text.`;
-        Hx.push({
-          path: Ox,
-          source: rx
-        })
-      }
-      return Hx.sort(((xx, Hx) => ox(xx.path, Hx.path))),
-        function(xx) {
-          if (0 === xx.length) return "The pack has no .wgsl files.";
-          if (xx.length > Jx) return `The pack has more than ${Jx} .wgsl files.`;
-          const Hx = new Set;
-          for (const {
-              path: Ox
-            }
-            of xx) {
-            const xx = Xx(Ox);
-            if (null !== xx) return xx;
-            if (Hx.has(Ox)) return `The pack has two files at ${Ox}.`;
-            Hx.add(Ox)
-          }
-          return ix(xx) > cx ? `The pack's .wgsl files are over ${cx/1024} KB in total.` : null
-        }(Hx) ?? Hx
-    }
-
-    function Dx(xx) {
-      const Hx = {};
-      for (const Ox of xx) Hx[Ox.path] = Ox.source;
-      return Hx
-    }
-
-    function ox(xx, Hx) {
-      return xx < Hx ? -1 : xx > Hx ? 1 : 0
-    }
-
-    function ix(xx) {
-      const Hx = new TextEncoder;
-      let Ox = 0;
-      for (const {
-          source: rx
+        } else 2 === Ee.length && (ee = Ee[0], Pe = parseInt(Ee[1], 10));
+        for (var Ne = fe._getSoundIds(Pe), Qe = 0; Qe < Ne.length; Qe++)
+          if (Be = fe._soundById(Ne[Qe])) {
+            var Fe = Be._pannerAttr;
+            Fe = {
+              coneInnerAngle: "undefined" !== typeof ee.coneInnerAngle ? ee.coneInnerAngle : Fe.coneInnerAngle,
+              coneOuterAngle: "undefined" !== typeof ee.coneOuterAngle ? ee.coneOuterAngle : Fe.coneOuterAngle,
+              coneOuterGain: "undefined" !== typeof ee.coneOuterGain ? ee.coneOuterGain : Fe.coneOuterGain,
+              distanceModel: "undefined" !== typeof ee.distanceModel ? ee.distanceModel : Fe.distanceModel,
+              maxDistance: "undefined" !== typeof ee.maxDistance ? ee.maxDistance : Fe.maxDistance,
+              refDistance: "undefined" !== typeof ee.refDistance ? ee.refDistance : Fe.refDistance,
+              rolloffFactor: "undefined" !== typeof ee.rolloffFactor ? ee.rolloffFactor : Fe.rolloffFactor,
+              panningModel: "undefined" !== typeof ee.panningModel ? ee.panningModel : Fe.panningModel
+            };
+            var ge = Be._panner;
+            ge ? (ge.coneInnerAngle = Fe.coneInnerAngle, ge.coneOuterAngle = Fe.coneOuterAngle, ge.coneOuterGain = Fe.coneOuterGain, ge.distanceModel = Fe.distanceModel, ge.maxDistance = Fe.maxDistance, ge.refDistance = Fe.refDistance, ge.rolloffFactor = Fe.rolloffFactor, ge.panningModel = Fe.panningModel) : (Be._pos || (Be._pos = fe._pos || [0, 0, -.5]), Me(Be, "spatial"))
+          } return fe
+      }, Sound.prototype.init = function(ee) {
+        return function() {
+          var Me = this,
+            Pe = Me._parent;
+          Me._orientation = Pe._orientation, Me._stereo = Pe._stereo, Me._pos = Pe._pos, Me._pannerAttr = Pe._pannerAttr, ee.call(this), Me._stereo ? Pe.stereo(Me._stereo) : Me._pos && Pe.pos(Me._pos[0], Me._pos[1], Me._pos[2], Me._id)
         }
-        of xx) Ox += Hx.encode(rx).byteLength;
-      return Ox
-    }
-
-    function Xx(xx) {
-      if (!xx.toLowerCase().endsWith(".wgsl")) return `${xx} isn't a .wgsl file.`;
-      if (xx.length > tx) return `A file path is over ${tx} characters.`;
-      if (xx.includes("\\") || /[\u0000-\u001f]/.test(xx)) return `${xx} isn't a valid file path.`;
-      return xx.split("/").some((xx => "" === xx || "." === xx || ".." === xx)) ? `${xx} isn't a valid file path.` : null
-    }
-    const Ix = /^(.*)\[rot\[([1-4])$/;
-
-    function jx(xx, Hx) {
-      let Ox = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const rx = new Map;
-      Hx.forEach(((xx, Hx) => {
-        let {
-          numAnimStates: Ox,
-          animStartIdx: Kx
-        } = xx;
-        for (let hx = 1; hx < Ox; hx++) rx.set(Kx + hx - 1, Hx)
-      }));
-      const Kx = Object.entries(xx),
-        hx = new Map;
-      for (const [jx, Nx] of Kx) {
-        const xx = Ix.exec(jx);
-        "1" === xx?.[2] && hx.set(xx[1], Nx + 1)
-      }
-      const cx = xx => {
-          const Hx = Ix.exec(xx);
-          return Hx && hx.has(Hx[1]) ? {
-            root: Hx[1],
-            rotation: Number(Hx[2]) - 1
-          } : null
-        },
-        Jx = new Set(Kx.map((xx => {
-          let [Hx] = xx;
-          return cx(Hx)?.root ?? Hx
-        }))),
-        tx = (xx, Ox) => {
-          const rx = xx.replace(/_?0$/, "");
-          return (Hx[Ox]?.numAnimStates ?? 0) > 1 && !Jx.has(rx) ? rx : xx
-        },
-        Sx = new Map;
-      for (const [Ix, jx] of Kx) Sx.set(jx, tx(cx(Ix)?.root ?? Ix, jx));
-      const Dx = Kx.reduce(((xx, Hx) => {
-          let [, Ox] = Hx;
-          return Math.max(xx, Ox + 1)
-        }), 0),
-        ox = Array.from({
-          length: Dx
-        }, ((xx, Hx) => ({
-          id: Hx + 1,
-          rotation: 0
-        }))),
-        ix = new Map,
-        Xx = new Map;
-      for (const [Ix, jx] of Kx) {
-        const xx = cx(Ix),
-          Hx = rx.get(jx);
-        if (void 0 !== Hx) {
-          const Ox = Sx.get(Hx);
-          Xx.set(Ix, {
-            name: Ix,
-            texture: Ox,
-            kind: "frame"
-          }), xx && !Xx.has(xx.root) && Xx.set(xx.root, {
-            name: xx.root,
-            texture: Ox,
-            kind: "frame"
-          });
-          continue
+      }(Sound.prototype.init), Sound.prototype.reset = function(ee) {
+        return function() {
+          var Me = this,
+            Pe = Me._parent;
+          return Me._orientation = Pe._orientation, Me._stereo = Pe._stereo, Me._pos = Pe._pos, Me._pannerAttr = Pe._pannerAttr, Me._stereo ? Pe.stereo(Me._stereo) : Me._pos ? Pe.pos(Me._pos[0], Me._pos[1], Me._pos[2], Me._id) : Me._panner && (Me._panner.disconnect(0), Me._panner = void 0, Pe._refreshBuffer(Me)), ee.call(this)
         }
-        const Ox = Sx.get(jx),
-          Kx = xx?.root ?? Ix;
-        if (Ox !== Kx && Xx.set(Kx, {
-            name: Kx,
-            texture: Ox,
-            kind: "frame"
-          }), xx) {
-          const Hx = hx.get(xx.root);
-          ox[jx] = {
-            id: Hx,
-            rotation: xx.rotation
-          }, ix.set(Ox, Hx), Xx.set(Ix, {
-            name: Ix,
-            texture: Ox,
-            kind: "rotation"
-          })
-        } else ix.set(Ox, jx + 1)
+      }(Sound.prototype.reset);
+      var Me = function(ee, Me) {
+        "spatial" === (Me = Me || "spatial") ? (ee._panner = Howler.ctx.createPanner(), ee._panner.coneInnerAngle = ee._pannerAttr.coneInnerAngle, ee._panner.coneOuterAngle = ee._pannerAttr.coneOuterAngle, ee._panner.coneOuterGain = ee._pannerAttr.coneOuterGain, ee._panner.distanceModel = ee._pannerAttr.distanceModel, ee._panner.maxDistance = ee._pannerAttr.maxDistance, ee._panner.refDistance = ee._pannerAttr.refDistance, ee._panner.rolloffFactor = ee._pannerAttr.rolloffFactor, ee._panner.panningModel = ee._pannerAttr.panningModel, "undefined" !== typeof ee._panner.positionX ? (ee._panner.positionX.setValueAtTime(ee._pos[0], Howler.ctx.currentTime), ee._panner.positionY.setValueAtTime(ee._pos[1], Howler.ctx.currentTime), ee._panner.positionZ.setValueAtTime(ee._pos[2], Howler.ctx.currentTime)) : ee._panner.setPosition(ee._pos[0], ee._pos[1], ee._pos[2]), "undefined" !== typeof ee._panner.orientationX ? (ee._panner.orientationX.setValueAtTime(ee._orientation[0], Howler.ctx.currentTime), ee._panner.orientationY.setValueAtTime(ee._orientation[1], Howler.ctx.currentTime), ee._panner.orientationZ.setValueAtTime(ee._orientation[2], Howler.ctx.currentTime)) : ee._panner.setOrientation(ee._orientation[0], ee._orientation[1], ee._orientation[2])) : (ee._panner = Howler.ctx.createStereoPanner(), ee._panner.pan.setValueAtTime(ee._stereo, Howler.ctx.currentTime)), ee._panner.connect(ee._node), ee.rK || ee._parent.pause(ee._id, !0).play(ee._id, !0)
       }
-      for (const Ix of ix.keys()) Xx.delete(Ix);
-      for (const [Ix, jx] of Ox) {
-        const xx = ix.get(jx);
-        void 0 === xx || ix.has(Ix) || (ix.set(Ix, xx), Xx.delete(Ix))
-      }
-      return {
-        named: [...ix].sort(((xx, Hx) => {
-          let [Ox] = xx, [rx] = Hx;
-          return Ox < rx ? -1 : Ox > rx ? 1 : 0
-        })).map((xx => {
-          let [Hx, Ox] = xx;
-          return {
-            name: Hx,
-            id: Ox
-          }
-        })),
-        aliases: [...Xx.values()],
-        layers: ox
-      }
-    }
+    }()
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const ee in modules) Object.freeze(modules[ee]);

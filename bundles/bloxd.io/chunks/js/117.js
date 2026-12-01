@@ -1,307 +1,217 @@
 export const id = 117;
-export const ids = [117];
+export const ids = [116, 117];
 export const modules = {
-  6084: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => ix
+  38862: (ee, Me, Pe) => {
+    Pe.r(Me), Pe.d(Me, {
+      countDecodesAs: () => Ke,
+      decodedAudio: () => ke
     });
-    var rx = Ox(1271),
-      Kx = Ox.n(rx),
-      hx = Ox(1641),
-      cx = Ox(1636),
-      Jx = Ox(5085),
-      tx = Ox(142),
-      Sx = Ox(5132),
-      Dx = Ox(5116),
-      ox = Ox(1484);
+    var Be = Pe(4240),
+      fe = Pe(6016);
+    const Ee = fe.Howler,
+      Ne = new Map;
+    let Qe = 0;
+    const Fe = {
+        song: 0,
+        sound: 0
+      },
+      ge = new WeakMap,
+      Ue = new WeakSet;
 
-    function ix(xx) {
-      let {
-        game: Hx
-      } = xx;
-      const Ox = (0, tx.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        rx = (0, Sx.f)(Hx, Ox),
-        ix = (0, Jx.e)(rx),
-        Xx = void 0 !== ix.blurhash;
-      return (0, ox.jsxs)("div", {
-        className: "SchematicImageContainer",
-        children: [ix.isLoading && !Xx && (0, ox.jsx)(cx.c, {
-          loaderType: "Secondary"
-        }), !ix.failed && (null !== ix.src || Xx) && (0, ox.jsx)("div", {
-          className: Kx()("SchematicImage", Dx.h, {
-            SchematicImageFadeIn: ix.fadeIn && !Xx
-          }),
-          style: (0, Dx.g)(ix),
-          children: (0, ox.jsx)(Dx.c, {
-            image: ix
-          })
-        }), ix.failed && (0, ox.jsx)("div", {
-          className: "SchematicImageError",
-          children: (0, ox.jsx)(hx.e, {
-            name: "face-dizzy"
-          })
-        })]
-      })
+    function Ke(ee, Me) {
+      return ge.set(ee, Me), ee
     }
-  },
-  6070: (xx, Hx, Ox) => {
-    Ox.r(Hx), Ox.d(Hx, {
-      default: () => Fx
-    });
-    Ox(6077);
-    var rx = Ox(64),
-      Kx = Ox(1271),
-      hx = Ox.n(Kx),
-      cx = Ox(390),
-      Jx = Ox(1243),
-      tx = Ox(1399),
-      Sx = Ox(1360),
-      Dx = Ox(1289),
-      ox = Ox(1824),
-      ix = Ox(6084),
-      Xx = Ox(1778),
-      Ix = Ox(6092),
-      jx = Ox(1636),
-      Nx = Ox(1844),
-      Ax = Ox(5715),
-      fx = Ox(1641),
-      Tx = Ox(1230),
-      ax = Ox(3766),
-      Px = Ox(6095),
-      zx = Ox(1872),
-      Wx = Ox(1484);
 
-    function Yx() {
-      const {
-        t: xx
-      } = (0, Sx.D)(), Hx = (0, Nx.useNavigatePreserveSearch)(), Ox = (0, ax.m)(), Kx = (0, rx.useMemo)((() => [...Tx.b].sort(((Hx, rx) => {
-        var Kx, hx;
-        const cx = (null !== (Kx = (0, ax.e)(rx, Ox)) && void 0 !== Kx ? Kx : 0) - (null !== (hx = (0, ax.e)(Hx, Ox)) && void 0 !== hx ? hx : 0);
-        return 0 !== cx ? cx : (0, zx.p)(Hx, xx).localeCompare((0, zx.p)(rx, xx))
-      }))), [Ox, xx]);
-      return (0, Wx.jsxs)(Wx.Fragment, {
-        children: [(0, Wx.jsx)("div", {
-          className: "StudioPageHeader",
-          children: (0, Wx.jsx)("h1", {
-            className: "StudioPageTitle",
-            children: xx("studio:firstPartyGames")
-          })
-        }), (0, Wx.jsx)(Ix.d, {
-          className: "StudioTable AnimFadeIn",
-          columns: [{
-            key: "game",
-            header: xx("general:game")
-          }, {
-            key: "ccu",
-            header: xx("studio:metricCcu")
-          }],
-          rows: Kx,
-          getRowKey: xx => xx,
-          renderRow: rx => {
-            var Kx;
-            return (0, Wx.jsxs)("tr", {
-              onClick: () => {
-                Hx((0, zx.r)((0, Jx.g)(rx, !0)))
-              },
-              children: [(0, Wx.jsx)("td", {
-                children: (0, Wx.jsx)(Px.c, {
-                  thumbnail: (0, Wx.jsx)(Px.b, {
-                    game: rx
-                  }),
-                  name: (0, zx.p)(rx, xx)
-                })
-              }), (0, Wx.jsx)("td", {
-                children: (0, tx.N)(null !== (Kx = (0, ax.e)(rx, Ox)) && void 0 !== Kx ? Kx : 0)
-              })]
-            })
+    function ke() {
+      return {
+        bytes: Qe,
+        songsDecoded: Fe.song,
+        soundsDecoded: Fe.sound
+      }
+    }
+
+    function ie(ee) {
+      if (Ue.has(ee)) return;
+      Ue.add(ee);
+      const Me = 1 === ee.decodeAudioData.length,
+        Pe = ee.decodeAudioData.bind(ee);
+      ee.decodeAudioData = (ee, Be, fe) => {
+        const Ue = ee => {
+          const Me = Ee._howls.filter((ee => "loaded" !== ee._state));
+          try {
+            null === Be || void 0 === Be || Be(ee)
+          } finally {
+            const Pe = Me.find((ee => "loaded" === ee._state));
+            void 0 !== Pe && "string" === typeof Pe._src && function(ee, Me, Pe) {
+              var Be;
+              Qe += Pe - (null !== (Be = Ne.get(Me)) && void 0 !== Be ? Be : 0), Ne.set(Me, Pe);
+              const fe = ge.get(ee);
+              void 0 !== fe && Fe[fe]++
+            }(Pe, Pe._src, ee.length * ee.numberOfChannels * Float32Array.BYTES_PER_ELEMENT)
           }
-        })]
-      })
+          return ee
+        };
+        if (!Me) return Pe(ee, Ue, fe);
+        const Ke = Pe(ee).then(Ue);
+        return Ke.catch((ee => {
+          null === fe || void 0 === fe || fe(ee)
+        })), Ke
+      }
+    }(0, Be.d)(ke);
+    const de = fe.Howl.prototype,
+      me = de.init;
+    de.init = function(ee) {
+      return fe.Howler.volume(), Ee.ctx && ie(Ee.ctx), me.call(this, ee)
+    };
+    const Oe = de.unload;
+    de.unload = function() {
+      const ee = this._src,
+        Me = Oe.call(this);
+      if ("string" !== typeof ee) return Me;
+      const Pe = Ne.get(ee);
+      return void 0 !== Pe && function(ee) {
+        return !Ee._howls.some((Me => Me._src === ee || "string" === typeof Me._src && ee.indexOf(Me._src) >= 0))
+      }(ee) && (Ne.delete(ee), Qe -= Pe), Me
+    }
+  },
+  6016: (ee, Me, Pe) => {
+    Pe.r(Me), Pe.d(Me, {
+      Howl: () => fe.Howl,
+      Howler: () => fe.Howler,
+      musicOutput: () => Ze,
+      readyAudioContext: () => Se,
+      whenAudioOutput: () => me
+    });
+    var Be, fe = Pe(6021),
+      Ee = Pe(4887),
+      Ne = Pe(5662);
+    const Qe = fe.Howler;
+
+    function Fe() {
+      var ee, Me;
+      if (Qe.ctx || !Qe.usingWebAudio || "undefined" === typeof AudioContext || !(0, Ne.f)()) return;
+      const Pe = navigator.audioSession;
+      let Be;
+      "auto" === (null === Pe || void 0 === Pe ? void 0 : Pe.type) && (Pe.type = "ambient");
+      try {
+        Be = new AudioContext({
+          sampleRate: 44100
+        })
+      } catch {
+        return
+      }
+      const fe = Be.createGain();
+      fe.gain.setValueAtTime(Qe._muted ? 0 : null !== (ee = Qe._volume) && void 0 !== ee ? ee : 1, Be.currentTime), fe.connect(Be.destination), Qe.ctx = Be, Qe.masterGain = fe, null === (Me = Qe._setup) || void 0 === Me || Me.call(Qe)
+    }
+    Qe._mobileUnloaded = !0;
+    const ge = Qe.volume.bind(fe.Howler);
+    Qe.volume = function() {
+      return Fe(), ge(...arguments)
+    };
+    const Ue = Qe.mute.bind(fe.Howler);
+    Qe.mute = ee => (Fe(), Ue(ee));
+    const Ke = fe.Howl.prototype,
+      ke = Ke.init;
+    Ke.init = function(ee) {
+      return Fe(), ke.call(this, ee)
+    };
+    let ie = [];
+    const de = Qe._setup;
+
+    function me(ee) {
+      Qe.ctx && Qe.masterGain ? ee() : ie.push(ee)
     }
 
-    function Fx() {
-      const {
-        t: xx
-      } = (0, Sx.D)(), Hx = (0, Nx.useNavigatePreserveSearch)(), {
-        userContext: Ox,
-        isUserContextUpdating: Kx
-      } = (0, Dx.b)(), {
-        isCreating: Tx,
-        create: ax
-      } = (0, Ax.c)(), [Fx, ux] = (0, rx.useState)(null), [dx, Gx] = (0, rx.useState)(null), [bx, Mx] = (0, rx.useState)(!1);
-      (0, rx.useEffect)((() => {
-        Kx || (Mx(!1), ox.b.getPublishedGamePreviews(Ox, {
-          searchQuery: null,
-          pageNumber: 1,
-          pageSize: 50,
-          onlyFavouriteGames: !1,
-          onlyOwnedGames: !0,
-          onlyApprovedGames: !1,
-          schematicIdsToExclude: [],
-          gameCategories: [],
-          upAndComing: !1
-        }).then((xx => {
-          ux({
-            ...xx,
-            results: (0, cx.Y)(xx.results)
-          })
-        })).catch((xx => {
-          console.error("Failed to get owned published games", xx), Mx(!0)
-        })), ox.b.getOwnedUnpublishedGames(Ox).then((xx => {
-          Gx(xx)
-        })).catch((xx => {
-          console.error("Failed to get owned unpublished games", xx), Mx(!0)
-        })))
-      }), [Kx, Ox]);
-      const Qx = null !== Fx && null !== dx ? [...Fx.results, ...dx] : [],
-        mx = !bx && (null === Fx || null === dx),
-        sx = !mx && !bx && 0 === Qx.length,
-        nx = !Kx && Ox.playerHasRank("developer");
-      return (0, Wx.jsxs)("div", {
-        className: "StudioPage StudioGameList",
-        children: [(0, Wx.jsxs)("div", {
-          className: "StudioPageHeader",
-          children: [(0, Wx.jsx)("h1", {
-            className: "StudioPageTitle",
-            children: xx("studio:myGames")
-          }), (0, Wx.jsxs)(Xx.l, {
-            onClick: ax,
-            loading: Tx,
-            children: [(0, Wx.jsx)(fx.e, {
-              name: "plus"
-            }), " ", xx("homePage:createCustomGame")]
-          })]
-        }), mx && (0, Wx.jsx)("div", {
-          className: "StudioPageLoader AnimFadeIn",
-          children: (0, Wx.jsx)(jx.c, {})
-        }), bx && (0, Wx.jsx)("div", {
-          className: "StudioPageMessage AnimFadeIn",
-          children: xx("studio:failedToLoadGames")
-        }), sx && (0, Wx.jsx)("div", {
-          className: "StudioPageMessage AnimFadeIn",
-          children: xx("studio:noGamesYet")
-        }), !mx && !bx && !sx && (0, Wx.jsx)(Ix.d, {
-          className: "StudioTable AnimFadeIn",
-          columns: [{
-            key: "game",
-            header: xx("general:game")
-          }, {
-            key: "status",
-            header: xx("general:status")
-          }, {
-            key: "ccu",
-            header: xx("studio:metricCcu")
-          }, {
-            key: "favourites",
-            header: xx("general:favourites")
-          }],
-          rows: Qx,
-          getRowKey: xx => xx.schematicId,
-          renderRow: Ox => {
-            const rx = function(xx) {
-              return (0, zx.h)(xx.gamePublished, "takenDown" in xx && xx.takenDown)
-            }(Ox);
-            return (0, Wx.jsxs)("tr", {
-              onClick: () => {
-                var xx;
-                xx = Ox.schematicId, Hx((0, zx.r)((0, Jx.d)(xx)))
-              },
-              children: [(0, Wx.jsx)("td", {
-                children: (0, Wx.jsx)(Px.c, {
-                  thumbnail: (0, Wx.jsx)(ix.d, {
-                    game: Ox
-                  }),
-                  name: Ox.name
-                })
-              }), (0, Wx.jsx)("td", {
-                children: (0, Wx.jsx)("span", {
-                  className: hx()("StudioGameListStatusChip", {
-                    StudioGameListStatusChipPublished: "published" === rx,
-                    StudioGameListStatusChipTakenDown: "takenDown" === rx
-                  }),
-                  children: (0, zx.d)(xx, rx)
-                })
-              }), (0, Wx.jsx)("td", {
-                children: (0, tx.N)(Ox.ccu)
-              }), (0, Wx.jsx)("td", {
-                children: (0, tx.N)(Ox.favourites)
-              })]
-            })
+    function Oe() {
+      for (; Qe._html5AudioPool.length < Qe.html5PoolSize;) {
+        const ee = new Audio;
+        ee._unlocked = !0, Qe._releaseHtml5Audio(ee)
+      }
+      for (const Me of Qe._howls)
+        if (!Me._webAudio)
+          for (const Pe of Me._getSoundIds()) {
+            var ee;
+            const Be = null === (ee = Me._soundById(Pe)) || void 0 === ee ? void 0 : ee._node;
+            Be && !Be._unlocked && (Be._unlocked = !0, Be.load())
           }
-        }), nx && (0, Wx.jsx)(Yx, {})]
-      })
     }
-  },
-  6095: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => cx,
-      c: () => hx
+    Qe._setup = function() {
+      if (null === de || void 0 === de || de.call(this), Qe.ctx && Qe.masterGain && ie.length > 0) {
+        const Me = ie;
+        ie = [];
+        for (const Pe of Me) try {
+          Pe()
+        } catch (ee) {
+          console.error("Audio output waiter failed", ee)
+        }
+      }
+    }, (0, Ne.f)() && (Qe._unlockAudio = () => {
+      const ee = Qe.ctx;
+      if (Qe._audioUnlocked || !ee) return;
+      Qe.autoUnlock = !1;
+      const Me = ee.createBuffer(1, 1, 22050);
+      Qe._scratchBuffer = Me;
+      const Pe = new AbortController;
+      let Be = "afterPaint";
+      const fe = () => {
+          var Be;
+          if (Qe._audioUnlocked) return;
+          null === (Be = Qe._autoResume) || void 0 === Be || Be.call(Qe);
+          const fe = ee.createBufferSource();
+          fe.buffer = Me, fe.connect(ee.destination), fe.start(0), ee.resume().catch((() => {})), fe.onended = () => {
+            fe.disconnect(0), Qe._audioUnlocked = !0, Pe.abort();
+            for (const ee of Qe._howls) ee._emit("unlock")
+          }
+        },
+        Fe = () => {
+          Oe(), fe()
+        },
+        ge = Me => {
+          if (Oe(), "inTap" === Be) {
+            if ("running" === ee.state) return;
+            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), fe()
+          } else "afterPaint" === Be && (Be = "queued", (0, Ee.d)(Me.timeStamp, (() => {
+            Be = "inTap", fe()
+          })))
+        };
+      for (const Ee of ["touchstart", "touchend"]) document.addEventListener(Ee, Fe, {
+        capture: !0,
+        signal: Pe.signal
+      });
+      for (const Ee of Ne.b) document.addEventListener(Ee, ge, {
+        capture: !0,
+        signal: Pe.signal
+      })
     });
-    var rx = Ox(1872),
-      Kx = Ox(1484);
+    let Re = 0;
+    const ue = null === (Be = Qe._autoSuspend) || void 0 === Be ? void 0 : Be.bind(fe.Howler);
 
-    function hx(xx) {
-      let {
-        thumbnail: Hx,
-        name: Ox
-      } = xx;
-      return (0, Kx.jsxs)("div", {
-        className: "StudioTableGameCell",
-        children: [(0, Kx.jsx)("div", {
-          className: "StudioTableThumbnail",
-          children: Hx
-        }), (0, Kx.jsx)("span", {
-          className: "StudioTableGameName",
-          children: Ox
-        })]
-      })
+    function Ze() {
+      Se();
+      const {
+        ctx: ee,
+        masterGain: Me
+      } = Qe;
+      return ee && Me ? {
+        ctx: ee,
+        destination: Me,
+        holdAwake: ee => {
+          var Me, Pe;
+          (Re += ee ? 1 : -1, ee) ? null === (Me = Qe._autoResume) || void 0 === Me || Me.call(Qe): null === (Pe = Qe._autoSuspend) || void 0 === Pe || Pe.call(Qe)
+        },
+        wake: () => {
+          var Me;
+          "running" !== ee.state && (null === (Me = Qe._autoResume) || void 0 === Me || Me.call(Qe), ee.resume().catch((() => {})))
+        }
+      } : null
     }
 
-    function cx(xx) {
-      let {
-        game: Hx
-      } = xx;
-      return (0, Kx.jsx)("img", {
-        className: "StudioTableThumbnailImage",
-        src: (0, rx.n)(Hx),
-        alt: ""
-      })
+    function Se() {
+      var ee;
+      (Qe.volume(), Qe.ctx && Qe.autoUnlock) && (null === (ee = Qe._unlockAudio) || void 0 === ee || ee.call(Qe))
     }
-  },
-  6092: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => Jx
-    });
-    var rx = Ox(64),
-      Kx = Ox(1271),
-      hx = Ox.n(Kx),
-      cx = Ox(1484);
-
-    function Jx(xx) {
-      let {
-        columns: Hx,
-        rows: Ox,
-        getRowKey: Kx,
-        renderRow: Jx,
-        className: tx
-      } = xx;
-      return (0, cx.jsxs)("table", {
-        className: hx()("Table", tx),
-        children: [(0, cx.jsx)("thead", {
-          children: (0, cx.jsx)("tr", {
-            children: Hx.map((xx => (0, cx.jsx)("th", {
-              children: xx.header
-            }, xx.key)))
-          })
-        }), (0, cx.jsx)("tbody", {
-          children: Ox.map(((xx, Hx) => (0, cx.jsx)(rx.Fragment, {
-            children: Jx(xx, Hx)
-          }, Kx(xx))))
-        })]
-      })
-    }
-  },
-  6077: () => {}
+    ue && (Qe._autoSuspend = () => Re > 0 ? fe.Howler : ue())
+  }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const ee in modules) Object.freeze(modules[ee]);

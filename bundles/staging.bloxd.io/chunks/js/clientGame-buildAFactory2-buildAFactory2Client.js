@@ -1,187 +1,187 @@
-export const id = 11;
-export const ids = [11];
+export const id = 12;
+export const ids = [12];
 export const modules = {
-  39046: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => Nx,
-      d: () => Ax,
-      f: () => ix,
-      h: () => ox
+  39134: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      e: () => Oe,
+      i: () => Re,
+      l: () => ke,
+      o: () => Ke
     });
-    var rx = Ox(35970),
-      Kx = Ox(3663),
-      hx = Ox(3667),
-      cx = Ox(10186),
-      Jx = Ox(1770),
-      tx = Ox(64),
-      Sx = Ox(83),
-      Dx = Ox(1484);
+    var Be = Pe(36108),
+      fe = Pe(3547),
+      Ee = Pe(3551),
+      Ne = Pe(10155),
+      Qe = Pe(1697),
+      Fe = Pe(59),
+      ge = Pe(80),
+      Ue = Pe(1456);
 
-    function ox() {
-      var xx;
-      return (0, Jx.i)(Kx.c, (0, Kx.x)()), (0, Dx.jsx)(Dx.Fragment, {
-        children: null === (xx = (0, Kx.x)()) || void 0 === xx ? void 0 : xx.content
+    function Ke() {
+      var ee;
+      return (0, Qe.i)(fe.g, (0, fe.F)()), (0, Ue.jsx)(Ue.Fragment, {
+        children: null === (ee = (0, fe.F)()) || void 0 === ee ? void 0 : ee.content
       })
     }
 
-    function ix(xx) {
-      var Hx;
+    function ke(ee) {
+      var Me;
       let {
-        show: Ox
-      } = xx;
-      (0, Jx.i)(Kx.c, (0, Kx.x)());
-      const Sx = null === (Hx = (0, Kx.x)()) || void 0 === Hx ? void 0 : Hx.menu;
-      return (0, tx.useEffect)((() => {
-        var xx;
-        Ox || (null === Sx || void 0 === Sx || null === (xx = Sx.onClose) || void 0 === xx || xx.call(Sx), (0, hx.t)())
-      }), [Ox, Sx]), (0, tx.useEffect)((() => Ox ? (0, cx.f)(hx.y, hx.h) : void 0), [Ox]), (0, Dx.jsx)(rx.d, {
-        showing: Ox,
+        show: Pe
+      } = ee;
+      (0, Qe.i)(fe.g, (0, fe.F)());
+      const ge = null === (Me = (0, fe.F)()) || void 0 === Me ? void 0 : Me.menu;
+      return (0, Fe.useEffect)((() => {
+        var ee;
+        Pe || (null === ge || void 0 === ge || null === (ee = ge.onClose) || void 0 === ee || ee.call(ge), (0, Ee.r)())
+      }), [Pe, ge]), (0, Fe.useEffect)((() => Pe ? (0, Ne.f)(Ee.z, Ee.g) : void 0), [Pe]), (0, Ue.jsx)(Be.d, {
+        showing: Pe,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Sx || void 0 === Sx ? void 0 : Sx.content
+        children: null === ge || void 0 === ge ? void 0 : ge.content
       })
     }
-    const Xx = new Map,
-      Ix = new Set;
+    const ie = new Map,
+      de = new Set;
 
-    function jx(xx, Hx) {
-      Hx ? Xx.set(xx, Hx) : Xx.delete(xx);
-      for (const Ox of Ix) Ox()
+    function me(ee, Me) {
+      Me ? ie.set(ee, Me) : ie.delete(ee);
+      for (const Pe of de) Pe()
     }
 
-    function Nx(xx) {
+    function Oe(ee) {
       let {
-        placement: Hx = "bottom"
-      } = xx;
-      const Ox = (0, tx.useRef)(null);
-      return (0, tx.useLayoutEffect)((() => {
-        const xx = Ox.current;
-        return jx(Hx, xx), () => {
-          Xx.get(Hx) === xx && jx(Hx, null)
+        placement: Me = "bottom"
+      } = ee;
+      const Pe = (0, Fe.useRef)(null);
+      return (0, Fe.useLayoutEffect)((() => {
+        const ee = Pe.current;
+        return me(Me, ee), () => {
+          ie.get(Me) === ee && me(Me, null)
         }
-      }), [Hx]), (0, Dx.jsx)("div", {
-        ref: Ox,
-        id: `clientGameHud-${Hx}`,
+      }), [Me]), (0, Ue.jsx)("div", {
+        ref: Pe,
+        id: `clientGameHud-${Me}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function Ax(xx) {
+    function Re(ee) {
       let {
-        children: Hx,
-        placement: Ox = "bottom"
-      } = xx;
-      const [rx, Kx] = (0, tx.useState)((() => {
-        var xx;
-        return null !== (xx = Xx.get(Ox)) && void 0 !== xx ? xx : null
+        children: Me,
+        placement: Pe = "bottom"
+      } = ee;
+      const [Be, fe] = (0, Fe.useState)((() => {
+        var ee;
+        return null !== (ee = ie.get(Pe)) && void 0 !== ee ? ee : null
       }));
-      return (0, tx.useEffect)((() => {
-        const xx = () => {
-          var xx;
-          Kx(null !== (xx = Xx.get(Ox)) && void 0 !== xx ? xx : null)
+      return (0, Fe.useEffect)((() => {
+        const ee = () => {
+          var ee;
+          fe(null !== (ee = ie.get(Pe)) && void 0 !== ee ? ee : null)
         };
-        return Ix.add(xx), xx(), () => {
-          Ix.delete(xx)
+        return de.add(ee), ee(), () => {
+          de.delete(ee)
         }
-      }), [Ox]), rx ? (0, Sx.createPortal)(Hx, rx) : null
+      }), [Pe]), Be ? (0, ge.createPortal)(Me, Be) : null
     }
   },
-  35970: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => hx
+  36108: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      d: () => Ee
     });
-    var rx = Ox(5638),
-      Kx = Ox(5646);
+    var Be = Pe(5525),
+      fe = Pe(5533);
 
-    function hx(xx) {
+    function Ee(ee) {
       let {
-        children: Hx,
-        showing: Ox,
-        globallyUniqueKey: hx,
-        alwaysMountChildren: cx = !1,
-        doGameplayStartStopOnShow: Jx = !0,
-        keepsMovement: tx = !1
-      } = xx;
-      return (0, Kx.b)(!0, Ox, hx, tx), (0, rx.c)(Jx, Ox), Ox || cx ? Hx : null
+        children: Me,
+        showing: Pe,
+        globallyUniqueKey: Ee,
+        alwaysMountChildren: Ne = !1,
+        doGameplayStartStopOnShow: Qe = !0,
+        keepsMovement: Fe = !1
+      } = ee;
+      return (0, fe.b)(!0, Pe, Ee, Fe), (0, Be.b)(Qe, Pe), Pe || Ne ? Me : null
     }
   },
-  10186: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => hx,
-      f: () => Kx
+  10155: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      d: () => Ee,
+      f: () => fe
     });
-    let rx = null;
-    const Kx = function(xx) {
-        const Hx = {
-          cycle: xx,
+    let Be = null;
+    const fe = function(ee) {
+        const Me = {
+          cycle: ee,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return rx = Hx, () => {
-          rx === Hx && (rx = null)
+        return Be = Me, () => {
+          Be === Me && (Be = null)
         }
       },
-      hx = () => {
-        var xx;
-        return null !== (xx = rx) && void 0 !== xx && xx.canCycle() ? rx.cycle : null
+      Ee = () => {
+        var ee;
+        return null !== (ee = Be) && void 0 !== ee && ee.canCycle() ? Be.cycle : null
       }
   },
-  39178: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => Kx,
-      f: () => hx
+  39290: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      b: () => fe,
+      d: () => Ee
     });
-    const rx = new Map;
+    const Be = new Map;
 
-    function Kx(xx) {
-      var Hx;
-      return null === xx ? null : null !== (Hx = rx.get(xx)) && void 0 !== Hx ? Hx : null
+    function fe(ee) {
+      var Me;
+      return null === ee ? null : null !== (Me = Be.get(ee)) && void 0 !== Me ? Me : null
     }
 
-    function hx(xx, Hx) {
-      return rx.set(xx, Hx), () => {
-        rx.get(xx) === Hx && rx.delete(xx)
+    function Ee(ee, Me) {
+      return Be.set(ee, Me), () => {
+        Be.get(ee) === Me && Be.delete(ee)
       }
     }
   },
-  40762: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      A: () => zx,
-      E: () => Yx,
-      F: () => Px,
-      I: () => ax,
-      K: () => ix,
-      O: () => jx,
-      Q: () => Ax,
-      U: () => Kx,
-      e: () => Dx,
-      f: () => tx,
-      j: () => Tx,
-      m: () => Sx,
-      p: () => Jx,
-      r: () => cx,
-      s: () => hx,
-      v: () => Wx,
-      x: () => Xx
+  40971: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      D: () => Ie,
+      G: () => be,
+      K: () => re,
+      O: () => Se,
+      R: () => ke,
+      V: () => me,
+      Y: () => Re,
+      _: () => fe,
+      e: () => Ue,
+      g: () => Fe,
+      k: () => Ze,
+      o: () => ge,
+      r: () => Qe,
+      s: () => Ne,
+      v: () => Ee,
+      y: () => De,
+      z: () => ie
     });
-    var rx = Ox(10863);
+    var Be = Pe(10795);
 
-    function Kx(xx) {
-      return Math.floor(xx).toLocaleString("en-US")
+    function fe(ee) {
+      return Math.floor(ee).toLocaleString("en-US")
     }
-    const hx = 2e3,
-      cx = .005,
-      Jx = .001,
-      tx = 2,
-      Sx = "Fluid Tank",
-      Dx = "Coolant Mixer",
-      ox = 144;
+    const Ee = 2e3,
+      Ne = .005,
+      Qe = .001,
+      Fe = 2,
+      ge = "Fluid Tank",
+      Ue = "Coolant Mixer",
+      Ke = 144;
 
-    function ix(xx) {
-      const Hx = xx.split("|")[0];
-      return (0, rx.h)(Hx) ? Hx === rx.b ? "cryo" : "water" : null
+    function ke(ee) {
+      const Me = ee.split("|")[0];
+      return (0, Be.k)(Me) ? Me === Be.d ? "cryo" : "water" : null
     }
-    const Xx = [
+    const ie = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 1, 0],
@@ -189,43 +189,43 @@ export const modules = {
         [0, 0, 1],
         [0, 0, -1]
       ],
-      Ix = 63;
+      de = 63;
 
-    function jx(xx) {
-      let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const Ox = Hx ? function(xx, Hx, Ox) {
-        const rx = Xx.findIndex((rx => {
-          let [Kx, hx, cx] = rx;
-          return Kx === xx && hx === Hx && cx === Ox
+    function me(ee) {
+      let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const Pe = Me ? function(ee, Me, Pe) {
+        const Be = ie.findIndex((Be => {
+          let [fe, Ee, Ne] = Be;
+          return fe === ee && Ee === Me && Ne === Pe
         }));
-        return rx < 0 ? 0 : 1 << rx
-      }(Hx[0], Hx[1], Hx[2]) : 0;
-      return "maker" === xx ? {
-        kind: xx,
-        faces: Ox
-      } : "user" === xx ? {
-        kind: xx,
-        faces: Ix & ~Ox
+        return Be < 0 ? 0 : 1 << Be
+      }(Me[0], Me[1], Me[2]) : 0;
+      return "maker" === ee ? {
+        kind: ee,
+        faces: Pe
+      } : "user" === ee ? {
+        kind: ee,
+        faces: de & ~Pe
       } : {
-        kind: xx,
-        faces: Ix
+        kind: ee,
+        faces: de
       }
     }
 
-    function Nx(xx) {
-      return "pipe" === xx || "tank" === xx || "maker" === xx
+    function Oe(ee) {
+      return "pipe" === ee || "tank" === ee || "maker" === ee
     }
 
-    function Ax(xx, Hx, Ox) {
-      return 0 !== (xx.faces & 1 << Ox) && 0 !== (Hx.faces & 1 << (1 ^ Ox)) && (Nx(xx.kind) || Nx(Hx.kind))
+    function Re(ee, Me, Pe) {
+      return 0 !== (ee.faces & 1 << Pe) && 0 !== (Me.faces & 1 << (1 ^ Pe)) && (Oe(ee.kind) || Oe(Me.kind))
     }
-    const fx = (xx, Hx, Ox, rx) => ({
-        input: xx,
-        inputAmount: rx,
-        output: Hx,
-        outputAmount: Ox
+    const ue = (ee, Me, Pe, Be) => ({
+        input: ee,
+        inputAmount: Be,
+        output: Me,
+        outputAmount: Pe
       }),
-      Tx = {
+      Ze = {
         Condenser: {
           kind: "Condenser",
           opMs: 2e3,
@@ -244,7 +244,7 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [1, 2, 3],
-          recipes: [fx("Uranium Grit", "Uranium Pellet", 1, 12), fx("Spent Pellet", "Plutonium Pellet", 1, 4)],
+          recipes: [ue("Uranium Grit", "Uranium Pellet", 1, 12), ue("Spent Pellet", "Plutonium Pellet", 1, 4)],
           powerPerOp: 600,
           waterPerOp: 24
         },
@@ -265,57 +265,57 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [],
-          recipes: [fx("Biomass", "", 0, 1)],
+          recipes: [ue("Biomass", "", 0, 1)],
           powerPerOp: 720,
           waterPerOp: 144,
-          cryoMade: ox,
+          cryoMade: Ke,
           couplable: !0,
           couplerSlot: 1
         }
       };
 
-    function ax(xx, Hx) {
-      return 1e3 * (null !== Hx && void 0 !== Hx ? Hx : 0) / xx.opMs
+    function Se(ee, Me) {
+      return 1e3 * (null !== Me && void 0 !== Me ? Me : 0) / ee.opMs
     }
 
-    function Px(xx) {
-      let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const Ox = ax(Tx["Coolant Mixer"], ox) * Hx;
-      return xx <= 0 ? 0 : Math.ceil(xx / Ox - 1e-9)
+    function re(ee) {
+      let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const Pe = Se(Ze["Coolant Mixer"], Ke) * Me;
+      return ee <= 0 ? 0 : Math.ceil(ee / Pe - 1e-9)
     }
-    const zx = "baf2Water",
-      Wx = "baf2waterclose",
-      Yx = "baf2wateropen"
+    const Ie = "baf2Water",
+      De = "baf2waterclose",
+      be = "baf2wateropen"
   },
-  40757: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => Fx,
-      i: () => ax,
-      k: () => Tx
+  40968: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      c: () => ve,
+      d: () => Se,
+      e: () => Ze
     });
-    var rx = Ox(10785),
-      Kx = Ox(10806),
-      hx = Ox(10863),
-      cx = Ox(40762),
-      Jx = Ox(10860);
-    const tx = (0, cx.O)("pipe"),
-      Sx = (0, cx.O)("tank"),
-      Dx = (0, cx.O)("port"),
-      ox = "Reactor Port";
+    var Be = Pe(10699),
+      fe = Pe(10724),
+      Ee = Pe(10795),
+      Ne = Pe(40971),
+      Qe = Pe(10793);
+    const Fe = (0, Ne.V)("pipe"),
+      ge = (0, Ne.V)("tank"),
+      Ue = (0, Ne.V)("port"),
+      Ke = "Reactor Port";
 
-    function ix(xx, Hx, Ox) {
-      const rx = new Set([hx.f, hx.b, ox, ...Hx, ...Ox, ...xx ? [cx.m] : []]);
+    function ke(ee, Me, Pe) {
+      const Be = new Set([Ee.g, Ee.d, Ke, ...Me, ...Pe, ...ee ? [Ne.o] : []]);
       return {
-        makers: new Set(Hx),
-        roots: rx
+        makers: new Set(Me),
+        roots: Be
       }
     }
-    const Xx = {
-        water: ix(!0, ["Condenser"], ["Centrifuge", "Synthesizer", cx.e]),
-        cryo: ix(!1, [cx.e], [])
+    const ie = {
+        water: ke(!0, ["Condenser"], ["Centrifuge", "Synthesizer", Ne.e]),
+        cryo: ke(!1, [Ne.e], [])
       },
-      Ix = new Set([...Xx.water.roots, ...Xx.cryo.roots]),
-      jx = {
+      de = new Set([...ie.water.roots, ...ie.cryo.roots]),
+      me = {
         nx: [-1, 0, 0],
         ny: [0, -1, 0],
         nz: [0, 0, -1],
@@ -323,120 +323,120 @@ export const modules = {
         py: [0, 1, 0],
         pz: [0, 0, 1]
       },
-      Nx = Kx.h.map((xx => jx[xx])),
-      Ax = Nx.map((xx => {
-        let [Hx, Ox, rx] = xx;
-        return cx.x.findIndex((xx => {
-          let [Kx, hx, cx] = xx;
-          return Kx === Hx && hx === Ox && cx === rx
+      Oe = fe.e.map((ee => me[ee])),
+      Re = Oe.map((ee => {
+        let [Me, Pe, Be] = ee;
+        return Ne.z.findIndex((ee => {
+          let [fe, Ee, Ne] = ee;
+          return fe === Me && Ee === Pe && Ne === Be
         }))
       }));
 
-    function fx(xx) {
-      let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
-      const Ox = rx.i[xx],
-        Kx = null === Ox || void 0 === Ox ? void 0 : Ox.meta.rootName,
-        ix = Xx[Hx];
-      if (!Kx || !ix.roots.has(Kx)) return null;
-      if ((0, hx.h)(Kx)) return (0, cx.K)(Ox.name) === Hx ? tx : null;
-      if (Kx === cx.m) return Sx;
-      if (Kx === ox) return Ox.name.endsWith("|Water") ? Dx : null;
-      const [Ix, jx] = Jx.f[(Ox.meta.rot || 1) - 1];
-      return (0, cx.O)(ix.makers.has(Kx) ? "maker" : "user", [-Ix, 0, -jx])
+    function ue(ee) {
+      let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
+      const Pe = Be.h[ee],
+        fe = null === Pe || void 0 === Pe ? void 0 : Pe.meta.rootName,
+        ke = ie[Me];
+      if (!fe || !ke.roots.has(fe)) return null;
+      if ((0, Ee.k)(fe)) return (0, Ne.R)(Pe.name) === Me ? Fe : null;
+      if (fe === Ne.o) return ge;
+      if (fe === Ke) return Pe.name.endsWith("|Water") ? Ue : null;
+      const [de, me] = Qe.f[(Pe.meta.rot || 1) - 1];
+      return (0, Ne.V)(ke.makers.has(fe) ? "maker" : "user", [-de, 0, -me])
     }
 
-    function Tx(xx, Hx, Ox, Kx) {
-      let hx = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
+    function Ze(ee, Me, Pe, fe) {
+      let Ee = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
       const {
-        makers: Jx
-      } = Xx[hx];
-      return Nx.some(((Sx, Dx) => {
-        var ox, ix;
-        let [Xx, Ix, jx] = Sx;
-        const Nx = xx(Hx + Xx, Ox + Ix, Kx + jx),
-          Tx = fx(Nx, hx);
-        return null !== Tx && Jx.has(null !== (ox = null === (ix = rx.i[Nx]) || void 0 === ix ? void 0 : ix.meta.rootName) && void 0 !== ox ? ox : "") && !(0, cx.Q)(tx, Tx, Ax[Dx])
+        makers: Qe
+      } = ie[Ee];
+      return Oe.some(((ge, Ue) => {
+        var Ke, ke;
+        let [ie, de, me] = ge;
+        const Oe = ee(Me + ie, Pe + de, fe + me),
+          Ze = ue(Oe, Ee);
+        return null !== Ze && Qe.has(null !== (Ke = null === (ke = Be.h[Oe]) || void 0 === ke ? void 0 : ke.meta.rootName) && void 0 !== Ke ? Ke : "") && !(0, Ne.Y)(Fe, Ze, Re[Ue])
       }))
     }
 
-    function ax(xx) {
-      const Hx = rx.i[xx];
-      return Hx ? (0, cx.K)(Hx.name) : null
+    function Se(ee) {
+      const Me = Be.h[ee];
+      return Me ? (0, Ne.R)(Me.name) : null
     }
-    let Px = null;
+    let re = null;
 
-    function zx(xx) {
-      if (!Px) {
-        Px = new Map;
-        for (const xx of ["water", "cryo"])
-          for (let Hx = 0; Hx < 64; Hx++)
-            for (const Ox of [!1, !0]) Px.set((0, hx.l)(xx, Hx, Ox), {
-              kX: xx,
-              mask: Hx,
-              full: Ox
+    function Ie(ee) {
+      if (!re) {
+        re = new Map;
+        for (const ee of ["water", "cryo"])
+          for (let Me = 0; Me < 64; Me++)
+            for (const Pe of [!1, !0]) re.set((0, Ee.m)(ee, Me, Pe), {
+              Si: ee,
+              mask: Me,
+              full: Pe
             })
       }
-      return Px.get(xx)
+      return re.get(ee)
     }
-    const Wx = new Map(Array.from({
-      length: hx.g + 1
-    }, ((xx, Hx) => [(0, hx.m)(Hx), Hx])));
+    const De = new Map(Array.from({
+      length: Ee.i + 1
+    }, ((ee, Me) => [(0, Ee.n)(Me), Me])));
 
-    function Yx(xx, Hx, Ox, Kx, hx, cx) {
-      return Nx.some(((Jx, tx) => {
-        var Sx, Dx, ox;
-        let [ix, Xx, Ix] = Jx;
-        if (0 === (cx >> tx & 1)) return !1;
-        const jx = null !== (Sx = null === (Dx = rx.i[xx(Hx + ix, Ox + Xx, Kx + Ix)]) || void 0 === Dx ? void 0 : Dx.name) && void 0 !== Sx ? Sx : "",
-          Nx = zx(jx);
-        return Nx ? Nx.kX === hx && Nx.full : (null !== (ox = function(xx) {
-          var Hx;
-          return null !== (Hx = Wx.get(xx)) && void 0 !== Hx ? Hx : null
-        }(jx)) && void 0 !== ox ? ox : 0) > 0
+    function be(ee, Me, Pe, fe, Ee, Ne) {
+      return Oe.some(((Qe, Fe) => {
+        var ge, Ue, Ke;
+        let [ke, ie, de] = Qe;
+        if (0 === (Ne >> Fe & 1)) return !1;
+        const me = null !== (ge = null === (Ue = Be.h[ee(Me + ke, Pe + ie, fe + de)]) || void 0 === Ue ? void 0 : Ue.name) && void 0 !== ge ? ge : "",
+          Oe = Ie(me);
+        return Oe ? Oe.Si === Ee && Oe.full : (null !== (Ke = function(ee) {
+          var Me;
+          return null !== (Me = De.get(ee)) && void 0 !== Me ? Me : null
+        }(me)) && void 0 !== Ke ? Ke : 0) > 0
       }))
     }
-    class Fx {
+    class ve {
       constructor() {
-        this.reshapeOffsets = Nx
+        this.reshapeOffsets = Oe
       }
-      handles(xx) {
-        return null !== ax(xx)
+      handles(ee) {
+        return null !== Se(ee)
       }
-      affects(xx) {
-        var Hx, Ox;
-        return Ix.has(null !== (Hx = null === (Ox = rx.i[xx]) || void 0 === Ox ? void 0 : Ox.meta.rootName) && void 0 !== Hx ? Hx : "")
+      affects(ee) {
+        var Me, Pe;
+        return de.has(null !== (Me = null === (Pe = Be.h[ee]) || void 0 === Pe ? void 0 : Pe.meta.rootName) && void 0 !== Me ? Me : "")
       }
-      placedBy(xx) {
-        var Hx;
-        return (null === (Hx = rx.i[xx]) || void 0 === Hx ? void 0 : Hx.meta.rootName) === hx.b ? hx.f : null
+      placedBy(ee) {
+        var Me;
+        return (null === (Me = Be.h[ee]) || void 0 === Me ? void 0 : Me.meta.rootName) === Ee.d ? Ee.g : null
       }
-      shape(xx, Hx, Ox, Kx, Jx, Sx) {
-        var Dx, ox, ix;
-        const Xx = null !== (Dx = null === (ox = rx.i[Jx]) || void 0 === ox ? void 0 : ox.name) && void 0 !== Dx ? Dx : "",
-          Ix = Sx || Xx !== hx.f ? null !== (ix = (0, cx.K)(Xx)) && void 0 !== ix ? ix : "water" : function(xx, Hx, Ox, rx) {
-            return Nx.some(((Kx, hx) => {
-              let [Jx, Sx, Dx] = Kx;
-              const ox = fx(xx(Hx + Jx, Ox + Sx, rx + Dx), "cryo");
-              return null !== ox && "port" !== ox.kind && (0, cx.Q)(tx, ox, Ax[hx])
+      shape(ee, Me, Pe, fe, Qe, ge) {
+        var Ue, Ke, ke;
+        const ie = null !== (Ue = null === (Ke = Be.h[Qe]) || void 0 === Ke ? void 0 : Ke.name) && void 0 !== Ue ? Ue : "",
+          de = ge || ie !== Ee.g ? null !== (ke = (0, Ne.R)(ie)) && void 0 !== ke ? ke : "water" : function(ee, Me, Pe, Be) {
+            return Oe.some(((fe, Ee) => {
+              let [Qe, ge, Ue] = fe;
+              const Ke = ue(ee(Me + Qe, Pe + ge, Be + Ue), "cryo");
+              return null !== Ke && "port" !== Ke.kind && (0, Ne.Y)(Fe, Ke, Re[Ee])
             })) ? "cryo" : "water"
-          }(xx, Hx, Ox, Kx),
-          jx = function(xx, Hx, Ox, rx) {
-            let Kx = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
-              hx = 0;
-            return Nx.forEach(((Jx, Sx) => {
-              let [Dx, ox, ix] = Jx;
-              const Xx = fx(xx(Hx + Dx, Ox + ox, rx + ix), Kx);
-              Xx && (0, cx.Q)(tx, Xx, Ax[Sx]) && (hx |= 1 << Sx)
-            })), hx
-          }(xx, Hx, Ox, Kx, Ix),
-          Tx = Sx ? function(xx) {
-            var Hx;
-            return !0 === (null === (Hx = zx(xx)) || void 0 === Hx ? void 0 : Hx.full)
-          }(Xx) : Yx(xx, Hx, Ox, Kx, Ix, jx);
-        return (0, rx.l)((0, hx.l)(Ix, jx, Tx))
+          }(ee, Me, Pe, fe),
+          me = function(ee, Me, Pe, Be) {
+            let fe = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
+              Ee = 0;
+            return Oe.forEach(((Qe, ge) => {
+              let [Ue, Ke, ke] = Qe;
+              const ie = ue(ee(Me + Ue, Pe + Ke, Be + ke), fe);
+              ie && (0, Ne.Y)(Fe, ie, Re[ge]) && (Ee |= 1 << ge)
+            })), Ee
+          }(ee, Me, Pe, fe, de),
+          Ze = ge ? function(ee) {
+            var Me;
+            return !0 === (null === (Me = Ie(ee)) || void 0 === Me ? void 0 : Me.full)
+          }(ie) : be(ee, Me, Pe, fe, de, me);
+        return (0, Be.j)((0, Ee.m)(de, me, Ze))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const ee in modules) Object.freeze(modules[ee]);

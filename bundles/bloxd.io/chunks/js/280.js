@@ -1,273 +1,394 @@
 export const id = 280;
-export const ids = [279, 280];
+export const ids = [280];
 export const modules = {
-  65467: (xx, Hx, Ox) => {
-    Ox.r(Hx), Ox.d(Hx, {
-      RegisterShaderMaterial: () => rx.d,
-      ShaderMaterial: () => rx.u,
-      ShaderMaterialCreateFromSnippetAsync: () => rx.h,
-      ShaderMaterialParse: () => rx.s,
-      ShaderMaterialParseFromFileAsync: () => rx.k,
-      ShaderMaterialParseFromSnippetAsync: () => rx.o
+  39623: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      d: () => Qe,
+      f: () => Ne,
+      g: () => fe
     });
-    var rx = Ox(43221);
-    (0, rx.d)()
-  },
-  40111: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => Kx
-    });
-    var rx = Ox(40114);
-    class Kx {
-      static GetPlanes(xx) {
-        const Hx = [];
-        for (let Ox = 0; Ox < 6; Ox++) Hx.push(new rx.b(0, 0, 0, 0));
-        return Kx.GetPlanesToRef(xx, Hx), Hx
+    const Be = 1024,
+      fe = 16,
+      Ee = 36e4;
+    class Ne {
+      constructor(ee) {
+        this.boneCount = ee, this.rotation = void 0, this.position = void 0, this.scale = void 0, this.touched = void 0, this.rotation = new Float64Array(3 * ee), this.position = new Float64Array(3 * ee), this.scale = new Float64Array(3 * ee).fill(1), this.touched = new Uint8Array(ee)
       }
-      static GetNearPlaneToRef(xx, Hx) {
-        const Ox = xx.m;
-        Hx.normal.x = Ox[3] + Ox[2], Hx.normal.y = Ox[7] + Ox[6], Hx.normal.z = Ox[11] + Ox[10], Hx.d = Ox[15] + Ox[14], Hx.normalize()
+      clampToLimits() {
+        for (let ee = 0; ee < this.boneCount; ee++)
+          if (0 !== this.touched[ee])
+            for (let Me = 3 * ee; Me < 3 * ee + 3; Me++) {
+              const ee = this.rotation[Me],
+                Pe = this.position[Me],
+                Ne = this.scale[Me];
+              ee >= -36e4 && ee <= Ee || (this.rotation[Me] = Fe(ee, Ee)), Pe >= -1024 && Pe <= Be || (this.position[Me] = Fe(Pe, Be)), Ne >= -fe && Ne <= fe || (this.scale[Me] = Fe(Ne, fe, 1))
+            }
       }
-      static GetFarPlaneToRef(xx, Hx) {
-        const Ox = xx.m;
-        Hx.normal.x = Ox[3] - Ox[2], Hx.normal.y = Ox[7] - Ox[6], Hx.normal.z = Ox[11] - Ox[10], Hx.d = Ox[15] - Ox[14], Hx.normalize()
-      }
-      static GetLeftPlaneToRef(xx, Hx) {
-        const Ox = xx.m;
-        Hx.normal.x = Ox[3] + Ox[0], Hx.normal.y = Ox[7] + Ox[4], Hx.normal.z = Ox[11] + Ox[8], Hx.d = Ox[15] + Ox[12], Hx.normalize()
-      }
-      static GetRightPlaneToRef(xx, Hx) {
-        const Ox = xx.m;
-        Hx.normal.x = Ox[3] - Ox[0], Hx.normal.y = Ox[7] - Ox[4], Hx.normal.z = Ox[11] - Ox[8], Hx.d = Ox[15] - Ox[12], Hx.normalize()
-      }
-      static GetTopPlaneToRef(xx, Hx) {
-        const Ox = xx.m;
-        Hx.normal.x = Ox[3] - Ox[1], Hx.normal.y = Ox[7] - Ox[5], Hx.normal.z = Ox[11] - Ox[9], Hx.d = Ox[15] - Ox[13], Hx.normalize()
-      }
-      static GetBottomPlaneToRef(xx, Hx) {
-        const Ox = xx.m;
-        Hx.normal.x = Ox[3] + Ox[1], Hx.normal.y = Ox[7] + Ox[5], Hx.normal.z = Ox[11] + Ox[9], Hx.d = Ox[15] + Ox[13], Hx.normalize()
-      }
-      static GetPlanesToRef(xx, Hx) {
-        Kx.GetNearPlaneToRef(xx, Hx[0]), Kx.GetFarPlaneToRef(xx, Hx[1]), Kx.GetLeftPlaneToRef(xx, Hx[2]), Kx.GetRightPlaneToRef(xx, Hx[3]), Kx.GetTopPlaneToRef(xx, Hx[4]), Kx.GetBottomPlaneToRef(xx, Hx[5])
-      }
-      static IsPointInFrustum(xx, Hx) {
-        for (let Ox = 0; Ox < 6; Ox++)
-          if (Hx[Ox].dotCoordinate(xx) < 0) return !1;
-        return !0
-      }
-    }
-  },
-  40114: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => Kx
-    });
-    var rx = Ox(39428);
-    class Kx {
-      constructor(xx, Hx, Ox, Kx) {
-        this.normal = new rx.n(xx, Hx, Ox), this.d = Kx
-      }
-      Jhx() {
-        return [this.normal.x, this.normal.y, this.normal.z, this.d]
-      }
-      clone() {
-        return new Kx(this.normal.x, this.normal.y, this.normal.z, this.d)
-      }
-      getClassName() {
-        return "Plane"
-      }
-      getHashCode() {
-        let xx = this.normal.getHashCode();
-        return xx = 397 * xx ^ this.d, xx
-      }
-      normalize() {
-        const xx = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
-        let Hx = 0;
-        return 0 !== xx && (Hx = 1 / xx), this.normal.x *= Hx, this.normal.y *= Hx, this.normal.z *= Hx, this.d *= Hx, this
-      }
-      transform(xx) {
-        const Hx = Kx._TmpMatrix;
-        xx.invertToRef(Hx);
-        const Ox = Hx.m,
-          rx = this.normal.x,
-          hx = this.normal.y,
-          cx = this.normal.z,
-          Jx = this.d,
-          tx = rx * Ox[0] + hx * Ox[1] + cx * Ox[2] + Jx * Ox[3],
-          Sx = rx * Ox[4] + hx * Ox[5] + cx * Ox[6] + Jx * Ox[7],
-          Dx = rx * Ox[8] + hx * Ox[9] + cx * Ox[10] + Jx * Ox[11],
-          ox = rx * Ox[12] + hx * Ox[13] + cx * Ox[14] + Jx * Ox[15];
-        return new Kx(tx, Sx, Dx, ox)
-      }
-      dotCoordinate(xx) {
-        return this.normal.x * xx.x + this.normal.y * xx.y + this.normal.z * xx.z + this.d
-      }
-      copyFromPoints(xx, Hx, Ox) {
-        const rx = Hx.x - xx.x,
-          Kx = Hx.y - xx.y,
-          hx = Hx.z - xx.z,
-          cx = Ox.x - xx.x,
-          Jx = Ox.y - xx.y,
-          tx = Ox.z - xx.z,
-          Sx = Kx * tx - hx * Jx,
-          Dx = hx * cx - rx * tx,
-          ox = rx * Jx - Kx * cx,
-          ix = Math.sqrt(Sx * Sx + Dx * Dx + ox * ox);
-        let Xx;
-        return Xx = 0 !== ix ? 1 / ix : 0, this.normal.x = Sx * Xx, this.normal.y = Dx * Xx, this.normal.z = ox * Xx, this.d = -(this.normal.x * xx.x + this.normal.y * xx.y + this.normal.z * xx.z), this
-      }
-      isFrontFacingTo(xx, Hx) {
-        return rx.n.Dot(this.normal, xx) <= Hx
-      }
-      signedDistanceTo(xx) {
-        return rx.n.Dot(xx, this.normal) + this.d
-      }
-      static FromArray(xx) {
-        return new Kx(xx[0], xx[1], xx[2], xx[3])
-      }
-      static FromPoints(xx, Hx, Ox) {
-        const rx = new Kx(0, 0, 0, 0);
-        return rx.copyFromPoints(xx, Hx, Ox), rx
-      }
-      static FromPositionAndNormal(xx, Hx) {
-        const Ox = new Kx(0, 0, 0, 0);
-        return this.FromPositionAndNormalToRef(xx, Hx, Ox)
-      }
-      static FromPositionAndNormalToRef(xx, Hx, Ox) {
-        return Ox.normal.xR(Hx), Ox.normal.normalize(), Ox.d = -xx.dot(Ox.normal), Ox
-      }
-      static SignedDistanceToPlaneFromPositionAndNormal(xx, Hx, Ox) {
-        const Kx = -(Hx.x * xx.x + Hx.y * xx.y + Hx.z * xx.z);
-        return rx.n.Dot(Ox, Hx) + Kx
-      }
-    }
-    Kx._TmpMatrix = rx.b.Identity()
-  },
-  41062: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => hx
-    });
-    var rx = Ox(41066);
-    const Kx = (xx, Hx, Ox) => xx ? xx.getClassName && "Mesh" === xx.getClassName() ? null : !xx.getClassName || "SubMesh" !== xx.getClassName() && "PhysicsBody" !== xx.getClassName() ? xx.clone ? xx.clone() : Array.isArray(xx) ? xx.slice() : Ox && "object" === typeof xx ? {
-      ...xx
-    } : null : xx.clone(Hx) : null;
-    class hx {
-      static DeepCopy(xx, Hx, Ox, hx) {
-        let cx = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const Jx = function(xx) {
-          const Hx = [];
-          do {
-            const Ox = Object.getOwnPropertyNames(xx);
-            for (const xx of Ox) - 1 === Hx.indexOf(xx) && Hx.push(xx)
-          } while (xx = Object.getPrototypeOf(xx));
-          return Hx
-        }(xx);
-        for (const Sx of Jx) {
-          if ("_" === Sx[0] && (!hx || -1 === hx.indexOf(Sx))) continue;
-          if (Sx.endsWith("Observable")) continue;
-          if (Ox && -1 !== Ox.indexOf(Sx)) continue;
-          const Jx = xx[Sx],
-            Dx = typeof Jx;
-          if ("function" !== Dx) try {
-            if ("object" === Dx)
-              if (Jx instanceof Uint8Array) Hx[Sx] = Uint8Array.from(Jx);
-              else if (Jx instanceof Array) {
-              if (Hx[Sx] = [], Jx.length > 0)
-                if ("object" == typeof Jx[0])
-                  for (let xx = 0; xx < Jx.length; xx++) {
-                    const Ox = Kx(Jx[xx], Hx, cx); - 1 === Hx[Sx].indexOf(Ox) && Hx[Sx].push(Ox)
-                  } else Hx[Sx] = Jx.slice(0)
-            } else Hx[Sx] = Kx(Jx, Hx, cx);
-            else Hx[Sx] = Jx
-          } catch (tx) {
-            rx.d.Warn(tx.message)
+      reset() {
+        for (let ee = 0; ee < this.boneCount; ee++)
+          if (0 !== this.touched[ee]) {
+            this.touched[ee] = 0;
+            for (let Me = 3 * ee; Me < 3 * ee + 3; Me++) this.rotation[Me] = 0, this.position[Me] = 0, this.scale[Me] = 1
           }
+      }
+    }
+    class Qe {
+      constructor(ee) {
+        this.rotation = void 0, this.position = void 0, this.scaleDelta = void 0, this.boneWeight = void 0, this.touched = void 0, this.overrides = void 0, this.touchedBones = void 0, this.touchedCount = 0, this.rotation = new Float64Array(3 * ee), this.position = new Float64Array(3 * ee), this.scaleDelta = new Float64Array(3 * ee), this.boneWeight = new Float64Array(ee), this.touched = new Uint8Array(ee), this.overrides = new Uint8Array(ee), this.touchedBones = new Int32Array(ee)
+      }
+      touch(ee, Me, Pe) {
+        0 === this.touched[ee] && (this.touched[ee] = 1, this.touchedBones[this.touchedCount++] = ee), this.boneWeight[ee] += Me, Pe && (this.overrides[ee] = 1)
+      }
+      applyTo(ee, Me, Pe) {
+        let Be = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        for (let fe = 0; fe < this.touchedCount; fe++) {
+          const Ee = this.touchedBones[fe],
+            Ne = this.boneWeight[Ee];
+          if (Pe || 1 === this.overrides[Ee]) {
+            const Pe = Me * Math.min(1, Ne);
+            for (let Me = 3 * Ee; Me < 3 * Ee + 3; Me++) ee.rotation[Me] += (this.rotation[Me] / Ne - ee.rotation[Me]) * Pe, ee.position[Me] += (this.position[Me] / Ne - ee.position[Me]) * Pe, ee.scale[Me] += (1 + this.scaleDelta[Me] / Ne - ee.scale[Me]) * Pe
+          } else {
+            const Pe = Be && Ne > 1 ? Me / Ne : Me;
+            for (let Me = 3 * Ee; Me < 3 * Ee + 3; Me++) ee.rotation[Me] += this.rotation[Me] * Pe, ee.position[Me] += this.position[Me] * Pe, ee.scale[Me] *= 1 + this.scaleDelta[Me] * Pe
+          }
+          ee.touched[Ee] = 1
         }
       }
+      clear() {
+        for (let ee = 0; ee < this.touchedCount; ee++) {
+          const Me = this.touchedBones[ee];
+          this.touched[Me] = 0, this.overrides[Me] = 0, this.boneWeight[Me] = 0;
+          for (let ee = 3 * Me; ee < 3 * Me + 3; ee++) this.rotation[ee] = 0, this.position[ee] = 0, this.scaleDelta[ee] = 0
+        }
+        this.touchedCount = 0
+      }
+    }
+
+    function Fe(ee, Me) {
+      let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      return Number.isNaN(ee) ? Pe : Math.min(Me, Math.max(-Me, ee))
     }
   },
-  40270: (xx, Hx, Ox) => {
-    function rx() {
-      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (xx => {
-        const Hx = 16 * Math.random() | 0;
-        return ("x" === xx ? Hx : 3 & Hx | 8).toString(16)
-      }))
-    }
-    Ox.d(Hx, {
-      d: () => rx
-    })
-  },
-  41066: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => rx
+  39621: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      d: () => Fe,
+      h: () => Qe
     });
-    class rx {
-      static _CheckLimit(xx, Hx) {
-        let Ox = rx._LogLimitOutputs[xx];
-        return Ox ? Ox.current++ : (Ox = {
-          limit: Hx,
-          current: 1
-        }, rx._LogLimitOutputs[xx] = Ox), Ox.current <= Ox.limit
+    var Be = Pe(39608),
+      fe = Pe(349),
+      Ee = Pe(2239),
+      Ne = Pe(39623);
+
+    function Qe(ee) {
+      if ("cE" in ee) return ve.createAnimationScript(ee);
+      return new Ue(ee).createAnimationScript()
+    }
+
+    function Fe(ee, Me, Pe, fe) {
+      const Ee = ee.cE <= 0 ? 1 : Me + Pe * Math.max(0, fe) / ee.cE;
+      return ee.jE === Be.l.LoopOnLastFrame ? Ee % 1 : ee.jE === Be.l.NoLoop && Ee >= 1 ? null : Math.min(1, Ee)
+    }
+    class ge {
+      createAnimationScript(ee) {
+        const {
+          cE: Me,
+          loop: Pe,
+          sE: Be
+        } = ee;
+        return {
+          cE: Math.round(Me),
+          jE: this.createLoopMode(null !== Pe && void 0 !== Pe && Pe),
+          sE: this.createNodeSkeletonAnimationScript(null !== Be && void 0 !== Be ? Be : null)
+        }
       }
-      static _GenerateLimitMessage(xx) {
-        let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const Ox = rx._LogLimitOutputs[xx];
-        if (!Ox || !rx.MessageLimitReached) return;
-        const Kx = this._Levels[Hx];
-        Ox.current === Ox.limit && rx[Kx.name](rx.MessageLimitReached.replace(/%LIMIT%/g, "" + Ox.limit).replace(/%TYPE%/g, Kx.name ?? ""))
+      createLoopMode(ee) {
+        switch (ee) {
+          case !1:
+            return Be.l.NoLoop;
+          case !0:
+            return Be.l.LoopOnLastFrame;
+          case "hold-on-last-frame":
+            return Be.l.HoldOnLastFrame
+        }
+        throw new Error(`Invalid loop mode schema: ${ee}`)
       }
-      static _AddLogEntry(xx) {
-        rx._LogCache = xx + rx._LogCache, rx.OnNewCacheEntry && rx.OnNewCacheEntry(xx)
+      createNodeSkeletonAnimationScript(ee) {
+        if (null === ee) return null;
+        const Me = {};
+        for (const Pe in ee) {
+          const Be = ee[Pe];
+          Me[Pe] = this.createNodeAnimationScript(Be)
+        }
+        return Me
       }
-      static _FormatMessage(xx) {
-        const Hx = xx => xx < 10 ? "0" + xx : "" + xx,
-          Ox = new Date;
-        return "[" + Hx(Ox.getHours()) + ":" + Hx(Ox.getMinutes()) + ":" + Hx(Ox.getSeconds()) + "]: " + xx
+      createNodeAnimationScript(ee) {
+        const {
+          timeline: Me
+        } = ee, Pe = Me.filter((ee => Number.isFinite(ee.timeFraction)));
+        return Pe.sort(((ee, Me) => ee.timeFraction - Me.timeFraction)), {
+          rotation: this.createTimelineFromKeyframes(Pe, "rotation", ie),
+          position: this.createTimelineFromKeyframes(Pe, "position", me),
+          scale: this.createTimelineFromKeyframes(Pe, "scale", me, Re)
+        }
       }
-      static _LogDisabled(xx, Hx) {}
-      static _LogEnabled() {
-        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          Hx = arguments.length > 1 ? arguments[1] : void 0,
-          Ox = arguments.length > 2 ? arguments[2] : void 0;
-        const Kx = Array.isArray(Hx) ? Hx[0] : Hx;
-        if (void 0 !== Ox && !rx._CheckLimit(Kx, Ox)) return;
-        const hx = rx._FormatMessage(Kx),
-          cx = this._Levels[xx],
-          Jx = Array.isArray(Hx) ? Hx.slice(1) : [];
-        cx.logFunc && cx.logFunc("BJS - " + hx, ...Jx);
-        const tx = `<div style='color:${cx.color}'>${hx}</div><br>`;
-        rx._AddLogEntry(tx), rx._GenerateLimitMessage(Kx, xx)
-      }
-      static get LogCache() {
-        return rx._LogCache
-      }
-      static ClearLogCache() {
-        rx._LogCache = "", rx._LogLimitOutputs = {}, rx.errorsCount = 0
-      }
-      static set LogLevels(xx) {
-        rx.Log = rx._LogDisabled, rx.Warn = rx._LogDisabled, rx.Error = rx._LogDisabled;
-        const Hx = [rx.MessageLogLevel, rx.WarningLogLevel, rx.ErrorLogLevel];
-        for (const Ox of Hx)
-          if ((xx & Ox) === Ox) {
-            const xx = this._Levels[Ox];
-            rx[xx.name] = rx._LogEnabled.bind(rx, Ox)
+      createTimelineFromKeyframes(ee, Me, Pe) {
+        let Be = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ee => ee;
+        const fe = [];
+        for (const ge of ee) {
+          const ee = ge[Me];
+          if (ee) {
+            const Me = this.createAnimationFrameWithoutPrecomputes(ge.timeFraction, ee, Be);
+            Ke(Me) && fe.push(Me)
           }
+        }
+        const Ee = [];
+        for (let ge = 0; ge < fe.length; ge++) {
+          var Ne, Qe, Fe;
+          const ee = fe[ge],
+            Me = null !== (Ne = fe[ge - 1]) && void 0 !== Ne ? Ne : ee,
+            Be = null !== (Qe = fe[ge + 1]) && void 0 !== Qe ? Qe : ee,
+            Ue = null !== (Fe = fe[ge + 2]) && void 0 !== Fe ? Fe : Be;
+          Ee.push({
+            ...ee,
+            ...Pe(Me.post, Me.timeFraction, ee.post, ee.timeFraction, Be.pre, Be.timeFraction, Ue.pre, Ue.timeFraction)
+          })
+        }
+        return Ee
+      }
+      createAnimationFrameWithoutPrecomputes(ee, Me, Pe) {
+        let Be, fe, Ee = null;
+        var Ne;
+        if ("object" === typeof Me && "point" in Me) Ee = null !== (Ne = Me.eN) && void 0 !== Ne ? Ne : null, Be = Me.point, fe = Me.point;
+        else if ("object" === typeof Me && "pre" in Me) {
+          var Qe;
+          Ee = null !== (Qe = Me.eN) && void 0 !== Qe ? Qe : null, Be = Me.pre, fe = Me.post
+        } else Be = Me, fe = Me;
+        return {
+          timeFraction: ee,
+          eN: this.createLerpMode(Ee),
+          pre: Pe(Be),
+          post: Pe(fe)
+        }
+      }
+      createLerpMode(ee) {
+        return null === ee ? Be.j.Linear : ge.LERP_MODE_SCHEMA_MAPPING[ee]
       }
     }
-    rx.NoneLogLevel = 0, rx.MessageLogLevel = 1, rx.WarningLogLevel = 2, rx.ErrorLogLevel = 4, rx.AllLogLevel = 7, rx.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", rx._LogCache = "", rx._LogLimitOutputs = {}, rx._Levels = [{}, {
-      color: "white",
-      logFunc: console.log,
-      name: "Log"
-    }, {
-      color: "orange",
-      logFunc: console.warn,
-      name: "Warn"
-    }, {}, {
-      color: "red",
-      logFunc: console.error,
-      name: "Error"
-    }], rx.errorsCount = 0, rx.Log = rx._LogEnabled.bind(rx, rx.MessageLogLevel), rx.Warn = rx._LogEnabled.bind(rx, rx.WarningLogLevel), rx.Error = rx._LogEnabled.bind(rx, rx.ErrorLogLevel)
+    ge.LERP_MODE_SCHEMA_MAPPING = {
+      linear: Be.j.Linear,
+      "catmull-rom-spline": Be.j.CatmullRomSpline
+    };
+    class Ue {
+      constructor(ee) {
+        this.animationSchema = ee
+      }
+      createAnimationScript() {
+        const {
+          animation_length: ee,
+          loop: Me,
+          bones: Pe
+        } = this.animationSchema;
+        return {
+          cE: Math.round(1e3 * ee),
+          jE: this.createLoopMode(null !== Me && void 0 !== Me && Me),
+          sE: this.createNodeSkeletonAnimationScript(null !== Pe && void 0 !== Pe ? Pe : null)
+        }
+      }
+      createLoopMode(ee) {
+        switch (ee) {
+          case !1:
+            return Be.l.NoLoop;
+          case !0:
+            return Be.l.LoopOnLastFrame;
+          case "hold_on_last_frame":
+            return Be.l.HoldOnLastFrame
+        }
+        throw new Error(`Invalid Blockbench loop mode schema: ${ee}`)
+      }
+      createNodeSkeletonAnimationScript(ee) {
+        if (null === ee) return null;
+        const Me = {};
+        for (const Pe in ee) {
+          const Be = ee[Pe];
+          Me[Pe] = this.createNodeAnimationScript(Be)
+        }
+        return Me
+      }
+      createNodeAnimationScript(ee) {
+        const {
+          rotation: Me,
+          position: Pe,
+          scale: Be
+        } = ee;
+        return {
+          rotation: this.createAnimationTimeline(null !== Me && void 0 !== Me ? Me : null, Ze, ie, !0),
+          position: this.createAnimationTimeline(null !== Pe && void 0 !== Pe ? Pe : null, re, me, !1),
+          scale: this.createAnimationTimeline(null !== Be && void 0 !== Be ? Be : null, Oe, me, !1)
+        }
+      }
+      createAnimationTimeline(ee, Me, Pe, Be) {
+        if (null === ee) return [];
+        (Array.isArray(ee) || "number" === typeof ee) && (ee = {
+          "0.0": ee
+        });
+        const fe = Object.entries(ee).map((ee => {
+          let [Pe, Be] = ee;
+          const fe = Number(Pe) / this.animationSchema.animation_length;
+          return this.createAnimationFrameWithoutPrecomputes(fe, Be, Me)
+        })).filter(Ke);
+        fe.sort(((ee, Me) => ee.timeFraction - Me.timeFraction)), Be && function(ee) {
+          for (let Me = 1; Me < ee.length; Me++) {
+            const Pe = ee[Me - 1].post,
+              Be = ee[Me],
+              fe = Ie(Be.pre),
+              Ee = Ie(Be.post),
+              Ne = be(Pe, Be.pre);
+            be(Pe, fe) < Ne && (ee[Me] = {
+              ...Be,
+              pre: fe,
+              post: Ee
+            })
+          }
+        }(fe);
+        const Ee = [];
+        for (let ge = 0; ge < fe.length; ge++) {
+          var Ne, Qe, Fe;
+          const ee = fe[ge],
+            Me = null !== (Ne = fe[ge - 1]) && void 0 !== Ne ? Ne : ee,
+            Be = null !== (Qe = fe[ge + 1]) && void 0 !== Qe ? Qe : ee,
+            Ue = null !== (Fe = fe[ge + 2]) && void 0 !== Fe ? Fe : Be;
+          Ee.push({
+            ...ee,
+            ...Pe(Me.post, Me.timeFraction, ee.post, ee.timeFraction, Be.pre, Be.timeFraction, Ue.pre, Ue.timeFraction)
+          })
+        }
+        return Ee
+      }
+      createAnimationFrameWithoutPrecomputes(ee, Me, Pe) {
+        let Be, fe, Ee = null;
+        if ("object" === typeof Me && "post" in Me) {
+          var Ne;
+          Ee = null !== (Ne = Me.lerp_mode) && void 0 !== Ne ? Ne : null, fe = Pe(Me.post), Be = void 0 !== Me.pre ? Pe(Me.pre) : fe
+        } else {
+          const ee = Pe(Me);
+          fe = ee, Be = ee
+        }
+        return {
+          timeFraction: ee,
+          eN: this.createLerpMode(Ee),
+          pre: Be,
+          post: fe
+        }
+      }
+      createLerpMode(ee) {
+        return null === ee ? Be.j.Linear : Ue.LERP_MODE_SCHEMA_MAPPING[ee]
+      }
+    }
+
+    function Ke(ee) {
+      return Number.isFinite(ee.timeFraction) && ke(ee.pre) && ke(ee.post)
+    }
+
+    function ke(ee) {
+      return Number.isFinite(ee[0]) && Number.isFinite(ee[1]) && Number.isFinite(ee[2])
+    }
+
+    function ie(ee, Me, Pe, Be, fe, Ee, Ne, Qe) {
+      const Fe = Ee - Me,
+        ge = Ee - Be,
+        Ue = Qe - Be,
+        Ke = [null, null, null];
+      for (let ke = 0; ke < Ke.length; ke++) Ke[ke] = de(ee[ke], Pe[ke], fe[ke], Ne[ke], Fe, Ue);
+      return {
+        MN: ge,
+        PN: Ke
+      }
+    }
+
+    function de(ee, Me, Pe, Be, Ee, Ne) {
+      return {
+        fN: fe.b.computeShortestRotation(ee, Pe) / Ee,
+        EN: fe.b.computeShortestRotation(Me, Be) / Ne,
+        delta: fe.b.computeShortestRotation(Me, Pe)
+      }
+    }
+
+    function me(ee, Me, Pe, Be, fe, Ee, Ne, Qe) {
+      const Fe = Ee - Me,
+        ge = Ee - Be,
+        Ue = Qe - Be,
+        Ke = [null, null, null];
+      for (let ke = 0; ke < Ke.length; ke++) Ke[ke] = {
+        fN: (fe[ke] - ee[ke]) / Fe,
+        EN: (Ne[ke] - Pe[ke]) / Ue,
+        delta: fe[ke] - Pe[ke]
+      };
+      return {
+        MN: ge,
+        PN: Ke
+      }
+    }
+
+    function Oe(ee) {
+      return Re("number" === typeof ee ? [ee, ee, ee] : ee)
+    }
+
+    function Re(ee) {
+      return [ue(ee[0]), ue(ee[1]), ue(ee[2])]
+    }
+
+    function ue(ee) {
+      return Number.isFinite(ee) ? Math.min(Ne.g, Math.max(-Ne.g, ee)) : ee
+    }
+
+    function Ze(ee) {
+      const [Me, Pe, Be] = ee, Ne = -(0, Ee.l)(Me), Qe = -(0, Ee.l)(Pe), Fe = (0, Ee.l)(Be), ge = fe.b.quaternionFromEulerZYX(Ne, Qe, Fe);
+      return fe.b.eulerYXZFromQuaternion(ge)
+    }
+    Ue.LERP_MODE_SCHEMA_MAPPING = {
+      linear: Be.j.Linear,
+      catmullrom: Be.j.CatmullRomSpline
+    };
+    const Se = 1 / 16;
+
+    function re(ee) {
+      return [-ee[0] * Se, ee[1] * Se, ee[2] * Se]
+    }
+
+    function Ie(ee) {
+      const [Me, Pe, Be] = ee;
+      return [Me >= 0 ? Math.PI - Me : -Math.PI - Me, De(Pe + Math.PI), De(Be + Math.PI)]
+    }
+
+    function De(ee) {
+      return fe.b.mod(ee + Math.PI, 2 * Math.PI) - Math.PI
+    }
+
+    function be(ee, Me) {
+      return Math.abs(fe.b.computeShortestRotation(ee[0], Me[0])) + Math.abs(fe.b.computeShortestRotation(ee[1], Me[1])) + Math.abs(fe.b.computeShortestRotation(ee[2], Me[2]))
+    }
+    const ve = new ge
+  },
+  39608: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      e: () => Ne,
+      g: () => Ee,
+      j: () => Be,
+      l: () => fe
+    });
+    let Be = function(ee) {
+        return ee[ee.Linear = 0] = "Linear", ee[ee.CatmullRomSpline = 1] = "CatmullRomSpline", ee
+      }({}),
+      fe = function(ee) {
+        return ee[ee.NoLoop = 0] = "NoLoop", ee[ee.LoopOnLastFrame = 1] = "LoopOnLastFrame", ee[ee.HoldOnLastFrame = 2] = "HoldOnLastFrame", ee
+      }({}),
+      Ee = function(ee) {
+        return ee[ee.Movement = 0] = "Movement", ee[ee.Action = 1] = "Action", ee[ee.Emote = 2] = "Emote", ee[ee.Custom = 3] = "Custom", ee
+      }({}),
+      Ne = function(ee) {
+        return ee[ee.Start = 0] = "Start", ee[ee.Stop = 1] = "Stop", ee
+      }({})
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const ee in modules) Object.freeze(modules[ee]);

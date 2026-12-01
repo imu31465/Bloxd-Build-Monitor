@@ -1,409 +1,472 @@
 export const id = 641;
-export const ids = [641];
+export const ids = [640, 641];
 export const modules = {
-  55383: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => cx
+  55448: (ee, Me, Pe) => {
+    Pe.r(Me), Pe.d(Me, {
+      _DDSTextureLoader: () => Ee
     });
-    var rx = Ox(42569);
-    const Kx = "bakedVertexAnimation",
-      hx = "#ifdef BAKED_VERTEX_ANIMATION_TEXTURE\n{\n#ifdef INSTANCES\n#define BVASNAME bakedVertexAnimationSettingsInstanced\n#else\n#define BVASNAME bakedVertexAnimationSettings\n#endif\nfloat VATStartFrame=BVASNAME.x;float VATEndFrame=BVASNAME.y;float VATOffsetFrame=BVASNAME.z;float VATSpeed=BVASNAME.w;float totalFrames=VATEndFrame-VATStartFrame+1.0;float time=bakedVertexAnimationTime*VATSpeed/totalFrames;float frameCorrection=time<1.0 ? 0.0 : 1.0;float numOfFrames=totalFrames-frameCorrection;float VATFrameNum=fract(time)*numOfFrames;VATFrameNum=mod(VATFrameNum+VATOffsetFrame,numOfFrames);VATFrameNum=floor(VATFrameNum);VATFrameNum+=VATStartFrame+frameCorrection;mat4 VATInfluence;VATInfluence=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndices[0],VATFrameNum)*matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndices[1],VATFrameNum)*matricesWeights[1];\n#endif\n#if NUM_BONE_INFLUENCERS>2\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndices[2],VATFrameNum)*matricesWeights[2];\n#endif\n#if NUM_BONE_INFLUENCERS>3\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndices[3],VATFrameNum)*matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndicesExtra[0],VATFrameNum)*matricesWeightsExtra[0];\n#endif\n#if NUM_BONE_INFLUENCERS>5\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndicesExtra[1],VATFrameNum)*matricesWeightsExtra[1];\n#endif\n#if NUM_BONE_INFLUENCERS>6\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndicesExtra[2],VATFrameNum)*matricesWeightsExtra[2];\n#endif\n#if NUM_BONE_INFLUENCERS>7\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndicesExtra[3],VATFrameNum)*matricesWeightsExtra[3];\n#endif\nfinalWorld=finalWorld*VATInfluence;}\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
+    var Be = Pe(42996),
+      fe = Pe(55431);
+    class Ee {
+      constructor() {
+        this.supportCascades = !0
+      }
+      loadCubeData(ee, Me, Pe, Ee) {
+        const Ne = Me.xd();
+        let Qe, Fe = !1,
+          ge = 1e3;
+        if (Array.isArray(ee))
+          for (let Be = 0; Be < ee.length; Be++) {
+            const Pe = ee[Be];
+            Qe = fe.DDSTools.GetDDSInfo(Pe), Me.width = Qe.width, Me.height = Qe.height, Fe = (Qe.isRGB || Qe.isLuminance || Qe.mipmapCount > 1) && Me.generateMipMaps, Ne._unpackFlipY(Qe.isCompressed), fe.DDSTools.UploadDDSLevels(Ne, Me, Pe, Qe, Fe, 6, -1, Be), Qe.isFourCC || 1 !== Qe.mipmapCount ? ge = Qe.mipmapCount - 1 : Ne.generateMipMapsForCubemap(Me)
+          } else {
+            const Ee = ee;
+            Qe = fe.DDSTools.GetDDSInfo(Ee), Me.width = Qe.width, Me.height = Qe.height, Pe && (Qe.sphericalPolynomial = new Be.h), Fe = (Qe.isRGB || Qe.isLuminance || Qe.mipmapCount > 1) && Me.generateMipMaps, Ne._unpackFlipY(Qe.isCompressed), fe.DDSTools.UploadDDSLevels(Ne, Me, Ee, Qe, Fe, 6), Qe.isFourCC || 1 !== Qe.mipmapCount ? ge = Qe.mipmapCount - 1 : Ne.generateMipMapsForCubemap(Me, !1)
+          }
+        Ne._setCubeMapTextureParams(Me, Fe, ge), Me.isReady = !0, Me.onLoadedObservable.notifyObservers(Me), Me.onLoadedObservable.clear(), Ee && Ee({
+          isDDS: !0,
+          width: Me.width,
+          info: Qe,
+          data: ee,
+          texture: Me
+        })
+      }
+      loadData(ee, Me, Pe) {
+        const Be = fe.DDSTools.GetDDSInfo(ee),
+          Ee = (Be.isRGB || Be.isLuminance || Be.mipmapCount > 1) && Me.generateMipMaps && Math.max(Be.width, Be.height) >> Be.mipmapCount - 1 === 1;
+        Pe(Be.width, Be.height, Ee, Be.isFourCC, (() => {
+          fe.DDSTools.UploadDDSLevels(Me.xd(), Me, ee, Be, Ee, 1)
+        }))
+      }
     }
   },
-  55292: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => cx
+  55434: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      b: () => ge
     });
-    var rx = Ox(42569);
-    const Kx = "bakedVertexAnimationDeclaration",
-      hx = "#ifdef BAKED_VERTEX_ANIMATION_TEXTURE\nuniform float bakedVertexAnimationTime;\n#if !defined(WEBGL2) && !defined(WEBGPU)\nuniform vec2 bakedVertexAnimationTextureSizeInverted;\n#endif\nuniform vec4 bakedVertexAnimationSettings;uniform sampler2D bakedVertexAnimationTexture;\n#ifdef INSTANCES\nattribute vec4 bakedVertexAnimationSettingsInstanced;\n#endif\n#define inline\nmat4 readMatrixFromRawSamplerVAT(sampler2D smp,float index,float frame)\n{\n#if defined(WEBGL2) || defined(WEBGPU)\nint offset=int(index)*4;int frameUV=int(frame);vec4 m0=texelFetch(smp,ivec2(offset+0,frameUV),0);vec4 m1=texelFetch(smp,ivec2(offset+1,frameUV),0);vec4 m2=texelFetch(smp,ivec2(offset+2,frameUV),0);vec4 m3=texelFetch(smp,ivec2(offset+3,frameUV),0);return mat4(m0,m1,m2,m3);\n#else\nfloat offset=index*4.0;float frameUV=(frame+0.5)*bakedVertexAnimationTextureSizeInverted.y;float dx=bakedVertexAnimationTextureSizeInverted.x;vec4 m0=texture2D(smp,vec2(dx*(offset+0.5),frameUV));vec4 m1=texture2D(smp,vec2(dx*(offset+1.5),frameUV));vec4 m2=texture2D(smp,vec2(dx*(offset+2.5),frameUV));vec4 m3=texture2D(smp,vec2(dx*(offset+3.5),frameUV));return mat4(m0,m1,m2,m3);\n#endif\n}\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
+    var Be = Pe(39549),
+      fe = Pe(39582),
+      Ee = Pe(42996),
+      Ne = Pe(39558),
+      Qe = Pe(39674);
+    class Fe {
+      constructor(ee, Me, Pe, Be) {
+        this.name = ee, this.worldAxisForNormal = Me, this.worldAxisForFileX = Pe, this.worldAxisForFileY = Be
+      }
     }
+    class ge {
+      static _NearestPow2Floor(ee) {
+        return ee <= 1 ? 1 : 1 << Math.floor(Math.log2(ee))
+      }
+      static ConvertCubeMapTextureToSphericalPolynomial(ee) {
+        if (!ee.isCube) return null;
+        ee.oW()?.xd().flushFramebuffer();
+        const Me = ee.getSize().width,
+          Pe = ee._sphericalPolynomialTargetSize,
+          Be = Pe > 0 ? this._NearestPow2Floor(Pe) : 0,
+          fe = !ee.noMipmap && !0 === ee._texture?.generateMipMaps,
+          Ee = Be > 0 && Be < Me && fe,
+          Ne = Ee ? Math.max(0, Math.round(Math.log2(Me / Be))) : 0,
+          Qe = Ee ? Math.max(1, Math.floor(Me / Math.pow(2, Ne))) : Me,
+          Fe = ee.readPixels(0, Ne, void 0, !1),
+          ge = ee.readPixels(1, Ne, void 0, !1);
+        let Ue, Ke;
+        ee.isRenderTarget ? (Ue = ee.readPixels(3, Ne, void 0, !1), Ke = ee.readPixels(2, Ne, void 0, !1)) : (Ue = ee.readPixels(2, Ne, void 0, !1), Ke = ee.readPixels(3, Ne, void 0, !1));
+        const ke = ee.readPixels(4, Ne, void 0, !1),
+          ie = ee.readPixels(5, Ne, void 0, !1),
+          de = ee.gammaSpace,
+          me = Be > 0 && Be < Me && !Ee;
+        return new Promise((ee => {
+          Promise.all([ge, Fe, Ue, Ke, ke, ie]).then((Pe => {
+            let [fe, Ee, Ne, Fe, ge, Ue] = Pe, Ke = Qe;
+            if (me) {
+              const ee = 4;
+              fe = this._DownsampleFace(fe, Me, Be, ee), Ee = this._DownsampleFace(Ee, Me, Be, ee), Ne = this._DownsampleFace(Ne, Me, Be, ee), Fe = this._DownsampleFace(Fe, Me, Be, ee), ge = this._DownsampleFace(ge, Me, Be, ee), Ue = this._DownsampleFace(Ue, Me, Be, ee), Ke = Be
+            }
+            const ke = {
+              size: Ke,
+              right: Ee,
+              left: fe,
+              up: Ne,
+              down: Fe,
+              front: ge,
+              back: Ue,
+              format: 5,
+              type: fe instanceof Float32Array ? 1 : 0,
+              gammaSpace: de
+            };
+            ee(this.ConvertCubeMapToSphericalPolynomial(ke))
+          }))
+        }))
+      }
+      static _AreaElement(ee, Me) {
+        return Math.atan2(ee * Me, Math.sqrt(ee * ee + Me * Me + 1))
+      }
+      static _DownsampleFace(ee, Me, Pe, Be) {
+        const fe = ee instanceof Float32Array ? ee : Float32Array.from(ee),
+          Ee = Pe * Pe * Be,
+          Ne = new Float32Array(Ee),
+          Qe = Me / Pe,
+          Fe = 1 / (Qe * Qe);
+        for (let Ue = 0; Ue < Pe; Ue++) {
+          const ee = Math.floor(Ue * Qe),
+            Ee = Math.floor((Ue + 1) * Qe);
+          for (let ge = 0; ge < Pe; ge++) {
+            const Ke = Math.floor(ge * Qe),
+              ke = Math.floor((ge + 1) * Qe),
+              ie = (Ue * Pe + ge) * Be;
+            for (let Pe = 0; Pe < Be; Pe++) {
+              let Qe = 0;
+              for (let Ne = ee; Ne < Ee; Ne++)
+                for (let ee = Ke; ee < ke; ee++) Qe += fe[(Ne * Me + ee) * Be + Pe];
+              Ne[ie + Pe] = Qe * Fe
+            }
+          }
+        }
+        if (ee instanceof Float32Array) return Ne;
+        const ge = new(0, ee.constructor)(Ee);
+        for (let Ue = 0; Ue < Ee; Ue++) ge[Ue] = Ne[Ue] + .5 | 0;
+        return ge
+      }
+      static ConvertCubeMapToSphericalPolynomial(ee) {
+        let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const Pe = Me > 0 ? this._NearestPow2Floor(Me) : 0;
+        if (Pe > 0 && ee.size > Pe) {
+          const Me = 5 === ee.format ? 4 : 3,
+            Be = ["right", "left", "up", "down", "front", "back"],
+            fe = {};
+          for (const Ee of Be) fe[Ee] = this._DownsampleFace(ee[Ee], ee.size, Pe, Me);
+          ee = {
+            ...ee,
+            ...fe,
+            size: Pe
+          }
+        }
+        const Be = new Ee.e;
+        let Fe = 0;
+        const ge = 2 / ee.size,
+          Ue = ge,
+          Ke = .5 * ge,
+          ke = Ke - 1;
+        for (let Ee = 0; Ee < 6; Ee++) {
+          const Me = this._FileFaces[Ee],
+            Pe = ee[Me.name];
+          let ie = ke;
+          const de = 5 === ee.format ? 4 : 3;
+          for (let Ee = 0; Ee < ee.size; Ee++) {
+            let me = ke;
+            for (let Ue = 0; Ue < ee.size; Ue++) {
+              const ke = Me.worldAxisForFileX.scale(me).add(Me.worldAxisForFileY.scale(ie)).add(Me.worldAxisForNormal);
+              ke.normalize();
+              const Oe = this._AreaElement(me - Ke, ie - Ke) - this._AreaElement(me - Ke, ie + Ke) - this._AreaElement(me + Ke, ie - Ke) + this._AreaElement(me + Ke, ie + Ke);
+              let Re = Pe[Ee * ee.size * de + Ue * de + 0],
+                ue = Pe[Ee * ee.size * de + Ue * de + 1],
+                Ze = Pe[Ee * ee.size * de + Ue * de + 2];
+              isNaN(Re) && (Re = 0), isNaN(ue) && (ue = 0), isNaN(Ze) && (Ze = 0), 0 === ee.type && (Re /= 255, ue /= 255, Ze /= 255), ee.gammaSpace && (Re = Math.pow((0, fe.Clamp)(Re), Ne.i), ue = Math.pow((0, fe.Clamp)(ue), Ne.i), Ze = Math.pow((0, fe.Clamp)(Ze), Ne.i));
+              const Se = this.MAX_HDRI_VALUE;
+              if (this.PRESERVE_CLAMPED_COLORS) {
+                const ee = Math.max(Re, ue, Ze);
+                if (ee > Se) {
+                  const Me = Se / ee;
+                  Re *= Me, ue *= Me, Ze *= Me
+                }
+              } else Re = (0, fe.Clamp)(Re, 0, Se), ue = (0, fe.Clamp)(ue, 0, Se), Ze = (0, fe.Clamp)(Ze, 0, Se);
+              const re = new Qe.b(Re, ue, Ze);
+              Be.addLight(ke, re, Oe), Fe += Oe, me += ge
+            }
+            ie += Ue
+          }
+        }
+        const ie = 6 * (4 * Math.PI) / 6 / Fe;
+        return Be.scaleInPlace(ie), Be.convertIncidentRadianceToIrradiance(), Be.convertIrradianceToLambertianRadiance(), Ee.h.FromHarmonics(Be)
+      }
+    }
+    ge._FileFaces = [new Fe("right", new Be.v(1, 0, 0), new Be.v(0, 0, -1), new Be.v(0, -1, 0)), new Fe("left", new Be.v(-1, 0, 0), new Be.v(0, 0, 1), new Be.v(0, -1, 0)), new Fe("up", new Be.v(0, 1, 0), new Be.v(1, 0, 0), new Be.v(0, 0, 1)), new Fe("down", new Be.v(0, -1, 0), new Be.v(1, 0, 0), new Be.v(0, 0, -1)), new Fe("front", new Be.v(0, 0, 1), new Be.v(1, 0, 0), new Be.v(0, -1, 0)), new Fe("back", new Be.v(0, 0, -1), new Be.v(-1, 0, 0), new Be.v(0, -1, 0))], ge.MAX_HDRI_VALUE = 4096, ge.PRESERVE_CLAMPED_COLORS = !1
   },
-  55286: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => cx
+  55431: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      DDSTools: () => de
     });
-    var rx = Ox(42569);
-    const Kx = "bonesDeclaration",
-      hx = "#if NUM_BONE_INFLUENCERS>0\nattribute vec4 matricesIndices;attribute vec4 matricesWeights;\n#if NUM_BONE_INFLUENCERS>4\nattribute vec4 matricesIndicesExtra;attribute vec4 matricesWeightsExtra;\n#endif\n#ifndef BAKED_VERTEX_ANIMATION_TEXTURE\n#ifdef BONETEXTURE\nuniform highp sampler2D boneSampler;uniform vec2 boneTextureInfo;\n#else\nuniform mat4 mBones[BonesPerMesh];\n#endif\n#ifdef BONES_VELOCITY_ENABLED\nuniform mat4 mPreviousBones[BonesPerMesh];\n#endif\n#ifdef BONETEXTURE\n#define inline\nmat4 readMatrixFromRawSampler(sampler2D smp,float index)\n{\n#if defined(WEBGL2) || defined(WEBGPU)\nint offset=int(index)*4; \nint textureWidth=int(boneTextureInfo.x);int y=int(offset)/textureWidth;int x=int(offset) % textureWidth;vec4 m0=texelFetch(smp,ivec2(x+0,y),0);vec4 m1=texelFetch(smp,ivec2(x+1,y),0);vec4 m2=texelFetch(smp,ivec2(x+2,y),0);vec4 m3=texelFetch(smp,ivec2(x+3,y),0);return mat4(m0,m1,m2,m3);\n#else\nfloat offset=index*4.0;float y=floor(offset/boneTextureInfo.x);float x=offset-y*boneTextureInfo.x;float dy=1.0/boneTextureInfo.y;float dx=1.0/boneTextureInfo.x;vec4 m0=texture2D(smp,vec2(dx*(x+0.5),dy*(y+0.5)));vec4 m1=texture2D(smp,vec2(dx*(x+1.5),dy*(y+0.5)));vec4 m2=texture2D(smp,vec2(dx*(x+2.5),dy*(y+0.5)));vec4 m3=texture2D(smp,vec2(dx*(x+3.5),dy*(y+0.5))); \nreturn mat4(m0,m1,m2,m3);\n#endif\n}\n#endif\n#endif\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
+    var Be = Pe(39582),
+      fe = Pe(41287),
+      Ee = Pe(55434),
+      Ne = Pe(43083);
+    const Qe = 131072,
+      Fe = 131072;
+
+    function ge(ee) {
+      return ee.charCodeAt(0) + (ee.charCodeAt(1) << 8) + (ee.charCodeAt(2) << 16) + (ee.charCodeAt(3) << 24)
     }
-  },
-  55375: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "bonesVertex",
-      hx = "#ifndef BAKED_VERTEX_ANIMATION_TEXTURE\n#if NUM_BONE_INFLUENCERS>0\nmat4 influence;\n#ifdef BONETEXTURE\ninfluence=readMatrixFromRawSampler(boneSampler,matricesIndices[0])*matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndices[1])*matricesWeights[1];\n#endif\n#if NUM_BONE_INFLUENCERS>2\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndices[2])*matricesWeights[2];\n#endif\n#if NUM_BONE_INFLUENCERS>3\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndices[3])*matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndicesExtra[0])*matricesWeightsExtra[0];\n#endif\n#if NUM_BONE_INFLUENCERS>5\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndicesExtra[1])*matricesWeightsExtra[1];\n#endif\n#if NUM_BONE_INFLUENCERS>6\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndicesExtra[2])*matricesWeightsExtra[2];\n#endif\n#if NUM_BONE_INFLUENCERS>7\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndicesExtra[3])*matricesWeightsExtra[3];\n#endif\n#else\ninfluence=mBones[int(matricesIndices[0])]*matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\ninfluence+=mBones[int(matricesIndices[1])]*matricesWeights[1];\n#endif\n#if NUM_BONE_INFLUENCERS>2\ninfluence+=mBones[int(matricesIndices[2])]*matricesWeights[2];\n#endif\n#if NUM_BONE_INFLUENCERS>3\ninfluence+=mBones[int(matricesIndices[3])]*matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\ninfluence+=mBones[int(matricesIndicesExtra[0])]*matricesWeightsExtra[0];\n#endif\n#if NUM_BONE_INFLUENCERS>5\ninfluence+=mBones[int(matricesIndicesExtra[1])]*matricesWeightsExtra[1];\n#endif\n#if NUM_BONE_INFLUENCERS>6\ninfluence+=mBones[int(matricesIndicesExtra[2])]*matricesWeightsExtra[2];\n#endif\n#if NUM_BONE_INFLUENCERS>7\ninfluence+=mBones[int(matricesIndicesExtra[3])]*matricesWeightsExtra[3];\n#endif\n#endif\nfinalWorld=finalWorld*influence;\n#endif\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
+    const Ue = ge("DXT1"),
+      Ke = ge("DXT3"),
+      ke = ge("DXT5"),
+      ie = ge("DX10");
+    class de {
+      static GetDDSInfo(ee) {
+        const Me = new Int32Array(ee.buffer, ee.byteOffset, 31),
+          Pe = new Int32Array(ee.buffer, ee.byteOffset, 35);
+        let Be = 1;
+        Me[2] & Qe && (Be = Math.max(1, Me[7]));
+        const fe = Me[21],
+          Ee = fe === ie ? Pe[32] : 0;
+        let Ne = 0;
+        switch (fe) {
+          case 113:
+            Ne = 2;
+            break;
+          case 116:
+            Ne = 1;
+            break;
+          case ie:
+            if (10 === Ee) {
+              Ne = 2;
+              break
+            }
+            if (2 === Ee) {
+              Ne = 1;
+              break
+            }
+        }
+        return {
+          width: Me[4],
+          height: Me[3],
+          mipmapCount: Be,
+          isFourCC: 4 === (4 & Me[20]),
+          isRGB: 64 === (64 & Me[20]),
+          isLuminance: (Me[20] & Fe) === Fe,
+          isCube: 512 === (512 & Me[28]),
+          isCompressed: fe === Ue || fe === Ke || fe === ke,
+          dxgiFormat: Ee,
+          textureType: Ne
+        }
+      }
+      static _GetHalfFloatAsFloatRGBAArrayBuffer(ee, Me, Pe, Be, fe, Ee) {
+        const Qe = new Float32Array(Be),
+          Fe = new Uint16Array(fe, Pe);
+        let ge = 0;
+        for (let Ue = 0; Ue < Me; Ue++)
+          for (let Me = 0; Me < ee; Me++) {
+            const Pe = 4 * (Me + Ue * ee);
+            Qe[ge] = (0, Ne.c)(Fe[Pe]), Qe[ge + 1] = (0, Ne.c)(Fe[Pe + 1]), Qe[ge + 2] = (0, Ne.c)(Fe[Pe + 2]), de.StoreLODInAlphaChannel ? Qe[ge + 3] = Ee : Qe[ge + 3] = (0, Ne.c)(Fe[Pe + 3]), ge += 4
+          }
+        return Qe
+      }
+      static _GetHalfFloatRGBAArrayBuffer(ee, Me, Pe, Be, fe, Ee) {
+        if (de.StoreLODInAlphaChannel) {
+          const Qe = new Uint16Array(Be),
+            Fe = new Uint16Array(fe, Pe);
+          let ge = 0;
+          for (let Pe = 0; Pe < Me; Pe++)
+            for (let Me = 0; Me < ee; Me++) {
+              const Be = 4 * (Me + Pe * ee);
+              Qe[ge] = Fe[Be], Qe[ge + 1] = Fe[Be + 1], Qe[ge + 2] = Fe[Be + 2], Qe[ge + 3] = (0, Ne.h)(Ee), ge += 4
+            }
+          return Qe
+        }
+        return new Uint16Array(fe, Pe, Be)
+      }
+      static _GetFloatRGBAArrayBuffer(ee, Me, Pe, Be, fe, Ee) {
+        if (de.StoreLODInAlphaChannel) {
+          const Ne = new Float32Array(Be),
+            Qe = new Float32Array(fe, Pe);
+          let Fe = 0;
+          for (let Pe = 0; Pe < Me; Pe++)
+            for (let Me = 0; Me < ee; Me++) {
+              const Be = 4 * (Me + Pe * ee);
+              Ne[Fe] = Qe[Be], Ne[Fe + 1] = Qe[Be + 1], Ne[Fe + 2] = Qe[Be + 2], Ne[Fe + 3] = Ee, Fe += 4
+            }
+          return Ne
+        }
+        return new Float32Array(fe, Pe, Be)
+      }
+      static _GetFloatAsHalfFloatRGBAArrayBuffer(ee, Me, Pe, Be, fe, Ee) {
+        const Qe = new Uint16Array(Be),
+          Fe = new Float32Array(fe, Pe);
+        let ge = 0;
+        for (let Ue = 0; Ue < Me; Ue++)
+          for (let Me = 0; Me < ee; Me++) Qe[ge] = (0, Ne.h)(Fe[ge]), Qe[ge + 1] = (0, Ne.h)(Fe[ge + 1]), Qe[ge + 2] = (0, Ne.h)(Fe[ge + 2]), de.StoreLODInAlphaChannel ? Qe[ge + 3] = (0, Ne.h)(Ee) : Qe[ge + 3] = (0, Ne.h)(Fe[ge + 3]), ge += 4;
+        return Qe
+      }
+      static _GetFloatAsUIntRGBAArrayBuffer(ee, Me, Pe, fe, Ee, Ne) {
+        const Qe = new Uint8Array(fe),
+          Fe = new Float32Array(Ee, Pe);
+        let ge = 0;
+        for (let Ue = 0; Ue < Me; Ue++)
+          for (let Me = 0; Me < ee; Me++) {
+            const Pe = 4 * (Me + Ue * ee);
+            Qe[ge] = 255 * (0, Be.Clamp)(Fe[Pe]), Qe[ge + 1] = 255 * (0, Be.Clamp)(Fe[Pe + 1]), Qe[ge + 2] = 255 * (0, Be.Clamp)(Fe[Pe + 2]), de.StoreLODInAlphaChannel ? Qe[ge + 3] = Ne : Qe[ge + 3] = 255 * (0, Be.Clamp)(Fe[Pe + 3]), ge += 4
+          }
+        return Qe
+      }
+      static _GetHalfFloatAsUIntRGBAArrayBuffer(ee, Me, Pe, fe, Ee, Qe) {
+        const Fe = new Uint8Array(fe),
+          ge = new Uint16Array(Ee, Pe);
+        let Ue = 0;
+        for (let Ke = 0; Ke < Me; Ke++)
+          for (let Me = 0; Me < ee; Me++) {
+            const Pe = 4 * (Me + Ke * ee);
+            Fe[Ue] = 255 * (0, Be.Clamp)((0, Ne.c)(ge[Pe])), Fe[Ue + 1] = 255 * (0, Be.Clamp)((0, Ne.c)(ge[Pe + 1])), Fe[Ue + 2] = 255 * (0, Be.Clamp)((0, Ne.c)(ge[Pe + 2])), de.StoreLODInAlphaChannel ? Fe[Ue + 3] = Qe : Fe[Ue + 3] = 255 * (0, Be.Clamp)((0, Ne.c)(ge[Pe + 3])), Ue += 4
+          }
+        return Fe
+      }
+      static _GetRGBAArrayBuffer(ee, Me, Pe, Be, fe, Ee, Ne, Qe, Fe) {
+        const ge = new Uint8Array(Be),
+          Ue = new Uint8Array(fe, Pe);
+        let Ke = 0;
+        for (let ke = 0; ke < Me; ke++)
+          for (let Me = 0; Me < ee; Me++) {
+            const Pe = 4 * (Me + ke * ee);
+            ge[Ke] = Ue[Pe + Ee], ge[Ke + 1] = Ue[Pe + Ne], ge[Ke + 2] = Ue[Pe + Qe], ge[Ke + 3] = Ue[Pe + Fe], Ke += 4
+          }
+        return ge
+      }
+      static _ExtractLongWordOrder(ee) {
+        return 0 === ee || 255 === ee || -16777216 === ee ? 0 : 1 + de._ExtractLongWordOrder(ee >> 8)
+      }
+      static _GetRGBArrayBuffer(ee, Me, Pe, Be, fe, Ee, Ne, Qe) {
+        const Fe = new Uint8Array(Be),
+          ge = new Uint8Array(fe, Pe);
+        let Ue = 0;
+        for (let Ke = 0; Ke < Me; Ke++)
+          for (let Me = 0; Me < ee; Me++) {
+            const Pe = 3 * (Me + Ke * ee);
+            Fe[Ue] = ge[Pe + Ee], Fe[Ue + 1] = ge[Pe + Ne], Fe[Ue + 2] = ge[Pe + Qe], Ue += 3
+          }
+        return Fe
+      }
+      static _GetLuminanceArrayBuffer(ee, Me, Pe, Be, fe) {
+        const Ee = new Uint8Array(Be),
+          Ne = new Uint8Array(fe, Pe);
+        let Qe = 0;
+        for (let Fe = 0; Fe < Me; Fe++)
+          for (let Me = 0; Me < ee; Me++) {
+            const Pe = Me + Fe * ee;
+            Ee[Qe] = Ne[Pe], Qe++
+          }
+        return Ee
+      }
+      static UploadDDSLevels(ee, Me, Pe, Be, Ne, Fe) {
+        let ge = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : -1,
+          me = arguments.length > 7 ? arguments[7] : void 0,
+          Oe = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
+          Re = null;
+        Be.sphericalPolynomial && (Re = []);
+        const ue = !!ee.getCaps().s3tc;
+        Me.generateMipMaps = Ne;
+        const Ze = new Int32Array(Pe.buffer, Pe.byteOffset, 31);
+        let Se, re, Ie, De, be, ve, ne, Ae = 0,
+          ae = 0,
+          oe = 1;
+        if (542327876 !== Ze[0]) return void fe.d.Error("Invalid magic number in DDS header");
+        if (!Be.isFourCC && !Be.isRGB && !Be.isLuminance) return void fe.d.Error("Unsupported format, must contain a FourCC, RGB or LUMINANCE code");
+        if (Be.isCompressed && !ue) return void fe.d.Error("Compressed textures are not supported on this platform.");
+        let we = Ze[22];
+        De = Ze[1] + 4;
+        let Je = !1;
+        if (Be.isFourCC) switch (Se = Ze[21], Se) {
+          case Ue:
+            oe = 8, ae = 33777;
+            break;
+          case Ke:
+            oe = 16, ae = 33778;
+            break;
+          case ke:
+            oe = 16, ae = 33779;
+            break;
+          case 113:
+            Je = !0, we = 64;
+            break;
+          case 116:
+            Je = !0, we = 128;
+            break;
+          case ie: {
+            De += 20;
+            let ee = !1;
+            switch (Be.dxgiFormat) {
+              case 10:
+                Je = !0, we = 64, ee = !0;
+                break;
+              case 2:
+                Je = !0, we = 128, ee = !0;
+                break;
+              case 88:
+                Be.isRGB = !0, Be.isFourCC = !1, we = 32, ee = !0
+            }
+            if (ee) break
+          }
+          default:
+            return void fe.d.Error(["Unsupported FourCC code:", (Xe = Se, String.fromCharCode(255 & Xe, Xe >> 8 & 255, Xe >> 16 & 255, Xe >> 24 & 255))])
+        }
+        var Xe;
+        const le = de._ExtractLongWordOrder(Ze[23]),
+          Ge = de._ExtractLongWordOrder(Ze[24]),
+          Ve = de._ExtractLongWordOrder(Ze[25]),
+          ye = de._ExtractLongWordOrder(Ze[26]);
+        Je && (ae = ee._getRGBABufferInternalSizedFormat(Be.textureType)), ve = 1, Ze[2] & Qe && !1 !== Ne && (ve = Math.max(1, Ze[7]));
+        const Le = me || 0,
+          Ce = ee.getCaps();
+        for (let fe = Le; fe < Fe; fe++) {
+          for (re = Ze[4], Ie = Ze[3], ne = 0; ne < ve; ++ne) {
+            if (-1 === ge || ge === ne) {
+              const Ee = -1 === ge ? ne : 0;
+              if (!Be.isCompressed && Be.isFourCC) {
+                Me.format = 5, Ae = re * Ie * 4;
+                let Be = null;
+                if (ee._badOS || ee._badDesktopOS || !Ce.textureHalfFloat && !Ce.textureFloat) 128 === we ? (Be = de._GetFloatAsUIntRGBAArrayBuffer(re, Ie, Pe.byteOffset + De, Ae, Pe.buffer, Ee), Re && 0 == Ee && Re.push(de._GetFloatRGBAArrayBuffer(re, Ie, Pe.byteOffset + De, Ae, Pe.buffer, Ee))) : 64 === we && (Be = de._GetHalfFloatAsUIntRGBAArrayBuffer(re, Ie, Pe.byteOffset + De, Ae, Pe.buffer, Ee), Re && 0 == Ee && Re.push(de._GetHalfFloatAsFloatRGBAArrayBuffer(re, Ie, Pe.byteOffset + De, Ae, Pe.buffer, Ee))), Me.type = 0;
+                else {
+                  const ee = Ce.textureFloat && (Oe && Ce.textureFloatLinearFiltering || !Oe),
+                    fe = Ce.textureHalfFloat && (Oe && Ce.textureHalfFloatLinearFiltering || !Oe),
+                    Ne = (128 === we || 64 === we && !fe) && ee ? 1 : (64 === we || 128 === we && !ee) && fe ? 2 : 0;
+                  let Qe, Fe = null;
+                  if (128 === we) switch (Ne) {
+                    case 1:
+                      Qe = de._GetFloatRGBAArrayBuffer, Fe = null;
+                      break;
+                    case 2:
+                      Qe = de._GetFloatAsHalfFloatRGBAArrayBuffer, Fe = de._GetFloatRGBAArrayBuffer;
+                      break;
+                    case 0:
+                      Qe = de._GetFloatAsUIntRGBAArrayBuffer, Fe = de._GetFloatRGBAArrayBuffer
+                  } else switch (Ne) {
+                    case 1:
+                      Qe = de._GetHalfFloatAsFloatRGBAArrayBuffer, Fe = null;
+                      break;
+                    case 2:
+                      Qe = de._GetHalfFloatRGBAArrayBuffer, Fe = de._GetHalfFloatAsFloatRGBAArrayBuffer;
+                      break;
+                    case 0:
+                      Qe = de._GetHalfFloatAsUIntRGBAArrayBuffer, Fe = de._GetHalfFloatAsFloatRGBAArrayBuffer
+                  }
+                  Me.type = Ne, Be = Qe(re, Ie, Pe.byteOffset + De, Ae, Pe.buffer, Ee), Re && 0 == Ee && Re.push(Fe ? Fe(re, Ie, Pe.byteOffset + De, Ae, Pe.buffer, Ee) : Be)
+                }
+                Be && ee._uploadDataToTextureDirectly(Me, Be, fe, Ee)
+              } else if (Be.isRGB) Me.type = 0, 24 === we ? (Me.format = 4, Ae = re * Ie * 3, be = de._GetRGBArrayBuffer(re, Ie, Pe.byteOffset + De, Ae, Pe.buffer, le, Ge, Ve), ee._uploadDataToTextureDirectly(Me, be, fe, Ee)) : (Me.format = 5, Ae = re * Ie * 4, be = de._GetRGBAArrayBuffer(re, Ie, Pe.byteOffset + De, Ae, Pe.buffer, le, Ge, Ve, ye), ee._uploadDataToTextureDirectly(Me, be, fe, Ee));
+              else if (Be.isLuminance) {
+                const Be = ee._getUnpackAlignement(),
+                  Ne = re;
+                Ae = Math.floor((re + Be - 1) / Be) * Be * (Ie - 1) + Ne, be = de._GetLuminanceArrayBuffer(re, Ie, Pe.byteOffset + De, Ae, Pe.buffer), Me.format = 1, Me.type = 0, ee._uploadDataToTextureDirectly(Me, be, fe, Ee)
+              } else Ae = Math.max(4, re) / 4 * Math.max(4, Ie) / 4 * oe, be = new Uint8Array(Pe.buffer, Pe.byteOffset + De, Ae), Me.type = 0, ee._uploadCompressedDataToTextureDirectly(Me, ae, re, Ie, be, fe, Ee)
+            }
+            De += we ? re * Ie * (we / 8) : Ae, re *= .5, Ie *= .5, re = Math.max(1, re), Ie = Math.max(1, Ie)
+          }
+          if (void 0 !== me) break
+        }
+        Re && Re.length > 0 ? Be.sphericalPolynomial = Ee.b.ConvertCubeMapToSphericalPolynomial({
+          size: Ze[4],
+          right: Re[0],
+          left: Re[1],
+          up: Re[2],
+          down: Re[3],
+          front: Re[4],
+          back: Re[5],
+          format: 5,
+          type: 1,
+          gammaSpace: !1
+        }) : Be.sphericalPolynomial = void 0
+      }
     }
-  },
-  55417: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "clipPlaneVertex",
-      hx = "#ifdef CLIPPLANE\nfClipDistance=dot(worldPos,vClipPlane);\n#endif\n#ifdef CLIPPLANE2\nfClipDistance2=dot(worldPos,vClipPlane2);\n#endif\n#ifdef CLIPPLANE3\nfClipDistance3=dot(worldPos,vClipPlane3);\n#endif\n#ifdef CLIPPLANE4\nfClipDistance4=dot(worldPos,vClipPlane4);\n#endif\n#ifdef CLIPPLANE5\nfClipDistance5=dot(worldPos,vClipPlane5);\n#endif\n#ifdef CLIPPLANE6\nfClipDistance6=dot(worldPos,vClipPlane6);\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55327: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "clipPlaneVertexDeclaration",
-      hx = "#ifdef CLIPPLANE\nuniform vec4 vClipPlane;varying float fClipDistance;\n#endif\n#ifdef CLIPPLANE2\nuniform vec4 vClipPlane2;varying float fClipDistance2;\n#endif\n#ifdef CLIPPLANE3\nuniform vec4 vClipPlane3;varying float fClipDistance3;\n#endif\n#ifdef CLIPPLANE4\nuniform vec4 vClipPlane4;varying float fClipDistance4;\n#endif\n#ifdef CLIPPLANE5\nuniform vec4 vClipPlane5;varying float fClipDistance5;\n#endif\n#ifdef CLIPPLANE6\nuniform vec4 vClipPlane6;varying float fClipDistance6;\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55253: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "decalVertexDeclaration",
-      hx = "#ifdef DECAL\nuniform vec4 vDecalInfos;uniform mat4 decalMatrix;\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55420: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "fogVertex",
-      hx = "#ifdef FOG\nvFogDistance=(view*worldPos).xyz;\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55329: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "fogVertexDeclaration",
-      hx = "#ifdef FOG\nvarying vec3 vFogDistance;\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55278: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "helperFunctions",
-      hx = "const float PI=3.1415926535897932384626433832795;const float TWO_PI=6.283185307179586;const float HALF_PI=1.5707963267948966;const float RECIPROCAL_PI=0.3183098861837907;const float RECIPROCAL_PI2=0.15915494309189535;const float RECIPROCAL_PI4=0.07957747154594767;const float HALF_MIN=5.96046448e-08; \nconst float LinearEncodePowerApprox=2.2;const float GammaEncodePowerApprox=1.0/LinearEncodePowerApprox;const vec3 LuminanceEncodeApprox=vec3(0.2126,0.7152,0.0722);const float Epsilon=0.0000001;\n#define saturate(x) clamp(x,0.0,1.0)\n#define absEps(x) abs(x)+Epsilon\n#define maxEps(x) max(x,Epsilon)\n#define saturateEps(x) clamp(x,Epsilon,1.0)\nmat3 transposeMat3(mat3 inMatrix) {vec3 i0=inMatrix[0];vec3 i1=inMatrix[1];vec3 i2=inMatrix[2];mat3 outMatrix=mat3(\nvec3(i0.x,i1.x,i2.x),\nvec3(i0.y,i1.y,i2.y),\nvec3(i0.z,i1.z,i2.z)\n);return outMatrix;}\nmat3 inverseMat3(mat3 inMatrix) {float a00=inMatrix[0][0],a01=inMatrix[0][1],a02=inMatrix[0][2];float a10=inMatrix[1][0],a11=inMatrix[1][1],a12=inMatrix[1][2];float a20=inMatrix[2][0],a21=inMatrix[2][1],a22=inMatrix[2][2];float b01=a22*a11-a12*a21;float b11=-a22*a10+a12*a20;float b21=a21*a10-a11*a20;float det=a00*b01+a01*b11+a02*b21;return mat3(b01,(-a22*a01+a02*a21),(a12*a01-a02*a11),\nb11,(a22*a00-a02*a20),(-a12*a00+a02*a10),\nb21,(-a21*a00+a01*a20),(a11*a00-a01*a10))/det;}\n#if USE_EXACT_SRGB_CONVERSIONS\nvec3 toLinearSpaceExact(vec3 color)\n{vec3 nearZeroSection=0.0773993808*color;vec3 remainingSection=pow(0.947867299*(color+vec3(0.055)),vec3(2.4));\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.04045)));\n#else\nreturn\nvec3(\ncolor.r<=0.04045 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.04045 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.04045 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\nvec3 toGammaSpaceExact(vec3 color)\n{vec3 nearZeroSection=12.92*color;vec3 remainingSection=1.055*pow(color,vec3(0.41666))-vec3(0.055);\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.0031308)));\n#else\nreturn\nvec3(\ncolor.r<=0.0031308 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.0031308 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.0031308 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\n#endif\nfloat toLinearSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=0.0773993808*color;float remainingSection=pow(0.947867299*(color+0.055),2.4);return color<=0.04045 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,LinearEncodePowerApprox);\n#endif\n}\nvec3 toLinearSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toLinearSpaceExact(color);\n#else\nreturn pow(color,vec3(LinearEncodePowerApprox));\n#endif\n}\nvec4 toLinearSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toLinearSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(LinearEncodePowerApprox)),color.a);\n#endif\n}\nfloat toGammaSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=12.92*color;float remainingSection=1.055*pow(color,0.41666)-0.055;return color<=0.0031308 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,GammaEncodePowerApprox);\n#endif\n}\nvec3 toGammaSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toGammaSpaceExact(color);\n#else\nreturn pow(color,vec3(GammaEncodePowerApprox));\n#endif\n}\nvec4 toGammaSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toGammaSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(GammaEncodePowerApprox)),color.a);\n#endif\n}\nfloat square(float value)\n{return value*value;}\nvec3 square(vec3 value)\n{return value*value;}\nfloat pow5(float value) {float sq=value*value;return sq*sq*value;}\nvec3 double_refract(vec3 I,vec3 N,float eta) {vec3 Tfront=refract(I,N,1.0/eta);vec3 Nback=normalize(reflect(N,Tfront));return refract(Tfront,-Nback,eta);}\nfloat getLuminanceUnclamped(vec3 color)\n{return dot(color,LuminanceEncodeApprox);}\nfloat getLuminance(vec3 color)\n{return saturate(getLuminanceUnclamped(color));}\nfloat getRand(vec2 seed) {return fract(sin(dot(seed.xy ,vec2(12.9898,78.233)))*43758.5453);}\nfloat dither(vec2 seed,float varianceAmount) {float rand=getRand(seed);float normVariance=varianceAmount/255.0;float dither=mix(-normVariance,normVariance,rand);return dither;}\nconst float rgbdMaxRange=255.;vec4 toRGBD(vec3 color) {float maxRGB=maxEps(max(color.r,max(color.g,color.b)));float D =max(rgbdMaxRange/maxRGB,1.);D =saturate(floor(D)/255.);vec3 rgb=color.rgb*D;rgb=toGammaSpace(rgb);return vec4(saturate(rgb),D);}\nvec3 fromRGBD(vec4 rgbd) {rgbd.rgb=toLinearSpace(rgbd.rgb);return rgbd.rgb/rgbd.a;}\nvec3 parallaxCorrectNormal( vec3 vertexPos,vec3 origVec,vec3 cubeSize,vec3 cubePos ) {vec3 invOrigVec=vec3(1.)/origVec;vec3 halfSize=cubeSize*0.5;vec3 intersecAtMaxPlane=(cubePos+halfSize-vertexPos)*invOrigVec;vec3 intersecAtMinPlane=(cubePos-halfSize-vertexPos)*invOrigVec;vec3 largestIntersec=max(intersecAtMaxPlane,intersecAtMinPlane);float distance=min(min(largestIntersec.x,largestIntersec.y),largestIntersec.z);vec3 intersectPositionWS=vertexPos+origVec*distance;return intersectPositionWS-cubePos;}\nvec3 equirectangularToCubemapDirection(vec2 uv) {float longitude=uv.x*TWO_PI-PI;float latitude=HALF_PI-uv.y*PI;vec3 direction;direction.x=cos(latitude)*sin(longitude);direction.y=sin(latitude);direction.z=cos(latitude)*cos(longitude);return direction;}\nfloat sqrtClamped(float value) {return sqrt(max(value,0.));}\nfloat avg(vec3 value) {return dot(value,vec3(0.333333333));}\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nprecision highp int;uint extractBits(uint value,int offset,int width) {return (value>>offset) & ((1u<<width)-1u);}\nint onlyBitPosition(uint value) {return (floatBitsToInt(float(value))>>23)-0x7f;}\nvec3 singleScatterToMultiScatterAlbedo(vec3 rho_ss) {vec3 s=sqrt(max(vec3(1.0)-rho_ss,vec3(0.0)));return (vec3(1.0)-s)*(vec3(1.0)-vec3(0.139)*s)/(vec3(1.0)+vec3(1.17)*s);}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return 1.0-s*s;}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms,float aniso) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return (1.0-s*s)/maxEps(1.0-aniso*s*s);}\nfloat min3(vec3 v) {return min(v.x,min(v.y,v.z));}\nfloat max3(vec3 v) {return max(v.x,max(v.y,v.z));}\nfloat uint2float(uint i) {return uintBitsToFloat(0x3F800000u | (i>>9u))-1.0;}\nvec2 plasticSequence(const uint rstate) {return vec2(uint2float(rstate*3242174889u),\nuint2float(rstate*2447445414u));}\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55298: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "instancesDeclaration",
-      hx = "#ifdef INSTANCES\nattribute vec4 world0;attribute vec4 world1;attribute vec4 world2;attribute vec4 world3;\n#ifdef INSTANCESCOLOR\nattribute vec4 instanceColor;\n#endif\n#if defined(THIN_INSTANCES) && !defined(WORLD_UBO)\nuniform mat4 world;\n#endif\n#if defined(VELOCITY) || defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nattribute vec4 previousWorld0;attribute vec4 previousWorld1;attribute vec4 previousWorld2;attribute vec4 previousWorld3;\n#ifdef THIN_INSTANCES\nuniform mat4 previousWorld;\n#endif\n#endif\n#else\n#if !defined(WORLD_UBO)\nuniform mat4 world;\n#endif\n#if defined(VELOCITY) || defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nuniform mat4 previousWorld;\n#endif\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55373: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "instancesVertex",
-      hx = "#ifdef INSTANCES\nmat4 finalWorld=mat4(world0,world1,world2,world3);\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nmat4 finalPreviousWorld=mat4(previousWorld0,previousWorld1,\npreviousWorld2,previousWorld3);\n#endif\n#ifdef THIN_INSTANCES\nfinalWorld=world*finalWorld;\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nfinalPreviousWorld=previousWorld*finalPreviousWorld;\n#endif\n#endif\n#else\nmat4 finalWorld=world;\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nmat4 finalPreviousWorld=previousWorld;\n#endif\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55334: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "lightVxFragmentDeclaration",
-      hx = "#ifdef LIGHT{X}\nuniform vec4 vLightData{X};uniform vec4 vLightDiffuse{X};\n#ifdef SPECULARTERM\nuniform vec4 vLightSpecular{X};\n#else\nvec4 vLightSpecular{X}=vec4(0.);\n#endif\n#ifdef SHADOW{X}\n#ifdef SHADOWCSM{X}\nuniform mat4 lightMatrix{X}[SHADOWCSMNUM_CASCADES{X}];varying vec4 vPositionFromLight{X}[SHADOWCSMNUM_CASCADES{X}];varying float vDepthMetric{X}[SHADOWCSMNUM_CASCADES{X}];varying vec4 vPositionFromCamera{X};\n#elif defined(SHADOWCUBE{X})\n#else\nvarying vec4 vPositionFromLight{X};varying float vDepthMetric{X};uniform mat4 lightMatrix{X};\n#endif\nuniform vec4 shadowsInfo{X};uniform vec2 depthValues{X};\n#endif\n#ifdef SPOTLIGHT{X}\nuniform vec4 vLightDirection{X};uniform vec4 vLightFalloff{X};\n#elif defined(POINTLIGHT{X})\nuniform vec4 vLightFalloff{X};\n#elif defined(HEMILIGHT{X})\nuniform vec3 vLightGround{X};\n#endif\n#if defined(AREALIGHT{X}) && defined(AREALIGHTUSED) && defined(AREALIGHTSUPPORTED)\nuniform vec4 vLightWidth{X};uniform vec4 vLightHeight{X};\n#endif\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55341: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "lightVxUboDeclaration",
-      hx = "#ifdef LIGHT{X}\nuniform Light{X}\n{vec4 vLightData;vec4 vLightDiffuse;vec4 vLightSpecular;\n#ifdef SPOTLIGHT{X}\nvec4 vLightDirection;vec4 vLightFalloff;\n#elif defined(POINTLIGHT{X})\nvec4 vLightFalloff;\n#elif defined(HEMILIGHT{X})\nvec3 vLightGround;\n#elif defined(CLUSTLIGHT{X})\nvec2 vSliceData;vec2 vSliceRanges[CLUSTLIGHT_SLICES];\n#endif\n#if defined(AREALIGHT{X}) && defined(AREALIGHTUSED) && defined(AREALIGHTSUPPORTED)\nvec4 vLightWidth;vec4 vLightHeight;\n#endif\nvec4 shadowsInfo;vec2 depthValues;} light{X};\n#ifdef SHADOW{X}\n#ifdef SHADOWCSM{X}\nuniform mat4 lightMatrix{X}[SHADOWCSMNUM_CASCADES{X}];varying vec4 vPositionFromLight{X}[SHADOWCSMNUM_CASCADES{X}];varying float vDepthMetric{X}[SHADOWCSMNUM_CASCADES{X}];varying vec4 vPositionFromCamera{X};\n#elif defined(SHADOWCUBE{X})\n#else\nvarying vec4 vPositionFromLight{X};varying float vDepthMetric{X};uniform mat4 lightMatrix{X};\n#endif\n#endif\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55360: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "logDepthDeclaration",
-      hx = "#ifdef LOGARITHMICDEPTH\nuniform float logarithmicDepthConstant;varying float vFragmentDepth;\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55446: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "logDepthVertex",
-      hx = "#ifdef LOGARITHMICDEPTH\nvFragmentDepth=1.0+gl_Position.w;gl_Position.z=log2(max(0.000001,vFragmentDepth))*logarithmicDepthConstant;\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55309: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "mainUVVaryingDeclaration",
-      hx = "#ifdef MAINUV{X}\nvarying vec2 vMainUV{X};\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55262: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "meshUboDeclaration",
-      hx = "#ifdef WEBGL2\nuniform mat4 world;uniform float visibility;\n#else\nlayout(std140,column_major) uniform;uniform Mesh\n{mat4 world;float visibility;};\n#endif\n#define WORLD_UBO\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55368: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "morphTargetsVertex",
-      hx = "#ifdef MORPHTARGETS\n#ifdef MORPHTARGETS_TEXTURE\n#if {X}==0\nfor (int i=0; i<NUM_MORPH_INFLUENCERS; i++) {if (float(i)>=morphTargetCount) break;vertexID=float(gl_VertexID)*morphTargetTextureInfo.x;\n#ifdef MORPHTARGETS_POSITION\npositionUpdated+=(readVector3FromRawSampler(i,vertexID)-position)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASPOSITIONS\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_NORMAL\nnormalUpdated+=(readVector3FromRawSampler(i,vertexID) -normal)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASNORMALS\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_UV\nuvUpdated+=(readVector3FromRawSampler(i,vertexID).xy-uv)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASUVS\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_TANGENT\ntangentUpdated.xyz+=(readVector3FromRawSampler(i,vertexID) -tangent.xyz)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASTANGENTS\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_UV2\nuv2Updated+=(readVector3FromRawSampler(i,vertexID).xy-uv2)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASUV2S\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_COLOR\ncolorUpdated+=(readVector4FromRawSampler(i,vertexID)-color)*morphTargetInfluences[i];\n#endif\n}\n#endif\n#else\n#ifdef MORPHTARGETS_POSITION\npositionUpdated+=(position{X}-position)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_NORMAL\nnormalUpdated+=(normal{X}-normal)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_TANGENT\ntangentUpdated.xyz+=(tangent{X}-tangent.xyz)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_UV\nuvUpdated+=(uv_{X}-uv)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_UV2\nuv2Updated+=(uv2_{X}-uv2)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_COLOR\ncolorUpdated+=(color{X}-color)*morphTargetInfluences[{X}];\n#endif\n#endif\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55354: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "morphTargetsVertexDeclaration",
-      hx = "#ifdef MORPHTARGETS\n#ifndef MORPHTARGETS_TEXTURE\n#ifdef MORPHTARGETS_POSITION\nattribute vec3 position{X};\n#endif\n#ifdef MORPHTARGETS_NORMAL\nattribute vec3 normal{X};\n#endif\n#ifdef MORPHTARGETS_TANGENT\nattribute vec3 tangent{X};\n#endif\n#ifdef MORPHTARGETS_UV\nattribute vec2 uv_{X};\n#endif\n#ifdef MORPHTARGETS_UV2\nattribute vec2 uv2_{X};\n#endif\n#ifdef MORPHTARGETS_COLOR\nattribute vec4 color{X};\n#endif\n#elif {X}==0\nuniform float morphTargetCount;\n#endif\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55363: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "morphTargetsVertexGlobal",
-      hx = "#ifdef MORPHTARGETS\n#ifdef MORPHTARGETS_TEXTURE\nfloat vertexID;\n#endif\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55347: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "morphTargetsVertexGlobalDeclaration",
-      hx = "#ifdef MORPHTARGETS\nuniform float morphTargetInfluences[NUM_MORPH_INFLUENCERS];\n#ifdef MORPHTARGETS_TEXTURE \nuniform float morphTargetTextureIndices[NUM_MORPH_INFLUENCERS];uniform vec3 morphTargetTextureInfo;uniform highp sampler2DArray morphTargets;vec3 readVector3FromRawSampler(int targetIndex,float vertexIndex)\n{ \n#if defined(WEBGL2) || defined(WEBGPU)\nint textureWidth=int(morphTargetTextureInfo.y);int y=int(vertexIndex)/textureWidth;int x=int(vertexIndex) % textureWidth;return texelFetch(morphTargets,ivec3(x,y,int(morphTargetTextureIndices[targetIndex])),0).xyz;\n#else\nfloat y=floor(vertexIndex/morphTargetTextureInfo.y);float x=vertexIndex-y*morphTargetTextureInfo.y;vec3 textureUV=vec3((x+0.5)/morphTargetTextureInfo.y,(y+0.5)/morphTargetTextureInfo.z,morphTargetTextureIndices[targetIndex]);return texture(morphTargets,textureUV).xyz;\n#endif\n}\nvec4 readVector4FromRawSampler(int targetIndex,float vertexIndex)\n{ \n#if defined(WEBGL2) || defined(WEBGPU)\nint textureWidth=int(morphTargetTextureInfo.y);int y=int(vertexIndex)/textureWidth;int x=int(vertexIndex) % textureWidth;return texelFetch(morphTargets,ivec3(x,y,int(morphTargetTextureIndices[targetIndex])),0);\n#else\nfloat y=floor(vertexIndex/morphTargetTextureInfo.y);float x=vertexIndex-y*morphTargetTextureInfo.y;vec3 textureUV=vec3((x+0.5)/morphTargetTextureInfo.y,(y+0.5)/morphTargetTextureInfo.z,morphTargetTextureIndices[targetIndex]);return texture(morphTargets,textureUV);\n#endif\n}\n#endif\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55392: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "prePassVertex",
-      hx = "#ifdef PREPASS_DEPTH\nvViewPos=(view*worldPos).rgb;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvNormViewDepth=((view*worldPos).z-cameraInfo.x)/(cameraInfo.y-cameraInfo.x);\n#endif\n#ifdef PREPASS_LOCAL_POSITION\nvPosition=positionUpdated.xyz;\n#endif\n#if (defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR)) && defined(BONES_VELOCITY_ENABLED)\nvCurrentPosition=viewProjection*worldPos;\n#if NUM_BONE_INFLUENCERS>0\nmat4 previousInfluence;previousInfluence=mPreviousBones[int(matricesIndices[0])]*matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\npreviousInfluence+=mPreviousBones[int(matricesIndices[1])]*matricesWeights[1];\n#endif \n#if NUM_BONE_INFLUENCERS>2\npreviousInfluence+=mPreviousBones[int(matricesIndices[2])]*matricesWeights[2];\n#endif \n#if NUM_BONE_INFLUENCERS>3\npreviousInfluence+=mPreviousBones[int(matricesIndices[3])]*matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\npreviousInfluence+=mPreviousBones[int(matricesIndicesExtra[0])]*matricesWeightsExtra[0];\n#endif \n#if NUM_BONE_INFLUENCERS>5\npreviousInfluence+=mPreviousBones[int(matricesIndicesExtra[1])]*matricesWeightsExtra[1];\n#endif \n#if NUM_BONE_INFLUENCERS>6\npreviousInfluence+=mPreviousBones[int(matricesIndicesExtra[2])]*matricesWeightsExtra[2];\n#endif \n#if NUM_BONE_INFLUENCERS>7\npreviousInfluence+=mPreviousBones[int(matricesIndicesExtra[3])]*matricesWeightsExtra[3];\n#endif\nvPreviousPosition=previousViewProjection*finalPreviousWorld*previousInfluence*vec4(positionUpdated,1.0);\n#else\nvPreviousPosition=previousViewProjection*finalPreviousWorld*vec4(positionUpdated,1.0);\n#endif\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55307: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "prePassVertexDeclaration",
-      hx = "#ifdef PREPASS\n#ifdef PREPASS_LOCAL_POSITION\nvarying vec3 vPosition;\n#endif\n#ifdef PREPASS_DEPTH\nvarying vec3 vViewPos;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvarying float vNormViewDepth;\n#endif\n#if defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR)\nuniform mat4 previousViewProjection;varying vec4 vCurrentPosition;varying vec4 vPreviousPosition;\n#endif\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55317: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "samplerVertexDeclaration",
-      hx = "#if defined(_DEFINENAME_) && _DEFINENAME_DIRECTUV==0\nvarying vec2 v_VARYINGNAME_UV;\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55407: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "samplerVertexImplementation",
-      hx = "#if defined(_DEFINENAME_) && _DEFINENAME_DIRECTUV==0\nif (v_INFONAME_==0.)\n{v_VARYINGNAME_UV=vec2(_MATRIXNAME_Matrix*vec4(uvUpdated,1.0,0.0));}\n#ifdef UV2\nelse if (v_INFONAME_==1.)\n{v_VARYINGNAME_UV=vec2(_MATRIXNAME_Matrix*vec4(uv2Updated,1.0,0.0));}\n#endif\n#ifdef UV3\nelse if (v_INFONAME_==2.)\n{v_VARYINGNAME_UV=vec2(_MATRIXNAME_Matrix*vec4(uv3,1.0,0.0));}\n#endif\n#ifdef UV4\nelse if (v_INFONAME_==3.)\n{v_VARYINGNAME_UV=vec2(_MATRIXNAME_Matrix*vec4(uv4,1.0,0.0));}\n#endif\n#ifdef UV5\nelse if (v_INFONAME_==4.)\n{v_VARYINGNAME_UV=vec2(_MATRIXNAME_Matrix*vec4(uv5,1.0,0.0));}\n#endif\n#ifdef UV6\nelse if (v_INFONAME_==5.)\n{v_VARYINGNAME_UV=vec2(_MATRIXNAME_Matrix*vec4(uv6,1.0,0.0));}\n#endif\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55255: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "sceneUboDeclaration",
-      hx = "layout(std140,column_major) uniform;uniform Scene {mat4 viewProjection;\n#ifdef MULTIVIEW\nmat4 viewProjectionR;\n#endif \nmat4 view;mat4 projection;vec4 vEyePosition;mat4 inverseProjection;};\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55429: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "shadowsVertex",
-      hx = "#ifdef SHADOWS\n#if defined(SHADOWCSM{X})\nvPositionFromCamera{X}=view*worldPos;for (int i=0; i<SHADOWCSMNUM_CASCADES{X}; i++) {vPositionFromLight{X}[i]=lightMatrix{X}[i]*worldPos;\n#ifdef USE_REVERSE_DEPTHBUFFER\nvDepthMetric{X}[i]=(-vPositionFromLight{X}[i].z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#else\nvDepthMetric{X}[i]=(vPositionFromLight{X}[i].z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#endif\n}\n#elif defined(SHADOW{X}) && !defined(SHADOWCUBE{X})\nvPositionFromLight{X}=lightMatrix{X}*worldPos;\n#ifdef USE_REVERSE_DEPTHBUFFER\nvDepthMetric{X}=(-vPositionFromLight{X}.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#else\nvDepthMetric{X}=(vPositionFromLight{X}.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#endif\n#endif\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55272: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "uvAttributeDeclaration",
-      hx = "#ifdef UV{X}\nattribute vec2 uv{X};\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55399: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "uvVariableDeclaration",
-      hx = "#if !defined(UV{X}) && defined(MAINUV{X})\nvec2 uv{X}=vec2(0.,0.);\n#endif\n#ifdef MAINUV{X}\nvMainUV{X}=uv{X};\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55437: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "vertexColorMixing",
-      hx = "#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvColor=vec4(1.0);\n#ifdef VERTEXCOLOR\n#ifdef VERTEXALPHA\nvColor*=colorUpdated;\n#else\nvColor.rgb*=colorUpdated.rgb;\n#endif\n#endif\n#ifdef INSTANCESCOLOR\nvColor*=instanceColor;\n#endif\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
+    de.StoreLODInAlphaChannel = !1
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const ee in modules) Object.freeze(modules[ee]);

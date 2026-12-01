@@ -1,506 +1,432 @@
 export const id = 149;
-export const ids = [149, 155, 156];
+export const ids = [149];
 export const modules = {
-  43252: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => ox,
-      installListedShaderPack: () => Dx
+  7760: (ee, Me, Pe) => {
+    Pe.r(Me), Pe.d(Me, {
+      default: () => Ve
     });
-    var rx = Ox(7884),
-      Kx = Ox(6243),
-      hx = Ox(1373),
-      cx = Ox(7933),
-      Jx = Ox(6239),
-      tx = Ox(7978),
-      Sx = Ox(7971);
-    async function Dx(xx) {
-      const Hx = await (0, cx.loadPageShaderPackCompiler)();
-      if (null === Hx) return {
-        kind: "failed",
-        reason: "compiler"
-      };
-      const Ox = await ox(xx, Hx);
-      return "failed" === Ox.kind ? Ox : await (0, tx.saveShaderPack)(Ox.stored, Hx) ? ((0, tx.markShaderPackChangePending)(), Ox) : {
-        kind: "failed",
-        reason: "save"
-      }
-    }
-    async function ox(xx, Hx) {
-      const Ox = await async function(xx) {
-        let {
-          packId: Hx,
-          sourceHash: Ox
-        } = xx;
-        try {
-          const xx = await fetch(`${hx.clientSideServerUrls.s3Url}/${(0,rx.L)(Hx,Ox)}`, {
-            headers: {
-              Accept: "application/json"
-            }
-          });
-          if (!xx.ok) return console.error(`Failed to download shader pack ${Hx} (${xx.status})`), null;
-          const Kx = await xx.json();
-          return "object" !== typeof Kx || null === Kx ? (console.error(`Shader pack ${Hx}'s source isn't an object`), null) : Kx
-        } catch (Kx) {
-          return console.error(`Failed to download shader pack ${Hx}`, Kx), null
-        }
-      }(xx);
-      if (null === Ox) return {
-        kind: "failed",
-        reason: "download"
-      };
-      if (!(0, Jx.j)(Ox.apiVersion)) return {
-        kind: "failed",
-        reason: "apiVersion"
-      };
-      const cx = (0, Kx.s)(Ox.files);
-      if ("string" === typeof cx) return console.error(`A listed shader pack breaks the pack rules: ${cx}`), {
-        kind: "failed",
-        reason: "invalid"
-      };
-      const Dx = await (0, Sx.d)(Hx, cx);
-      if (!1 === (null === Dx || void 0 === Dx ? void 0 : Dx.ok)) return {
-        kind: "failed",
-        reason: "errors"
-      };
-      const ox = {
-        manifest: {
-          apiVersion: Ox.apiVersion,
-          name: xx.name,
-          author: xx.ownerName,
-          description: xx.description || null,
-          keepCircleShadows: !0 === Ox.keepCircleShadows
-        },
-        files: cx
-      };
-      return {
-        kind: "loaded",
-        stored: (0, tx.toStoredShaderPack)(ox, Dx, {
-          packId: xx.packId,
-          sourceHash: xx.sourceHash
+    var Be = Pe(59),
+      fe = Pe(1780),
+      Ee = Pe(1251),
+      Ne = Pe.n(Ee),
+      Qe = Pe(340),
+      Fe = Pe(7765),
+      ge = Pe(1585),
+      Ue = Pe(1769),
+      Ke = Pe(5541),
+      ke = Pe(1702),
+      ie = Pe(4564),
+      de = Pe(5547),
+      me = Pe(1951),
+      Oe = Pe(5539),
+      Re = Pe(1272),
+      ue = Pe(24),
+      Ze = Pe(1754),
+      Se = Pe(1363),
+      re = Pe(105),
+      Ie = Pe(1355),
+      De = Pe(1576),
+      be = Pe(1394),
+      ve = Pe(7763),
+      ne = Pe(7770),
+      Ae = Pe(1456);
+
+    function ae(ee) {
+      let {
+        pack: Me,
+        view: Pe,
+        favourite: Be,
+        notice: fe
+      } = ee;
+      const {
+        width: Ee,
+        height: Qe
+      } = Fe.B.thumb, {
+        live: Ke
+      } = Me;
+      return (0, Ae.jsx)("div", {
+        className: "ShaderPackCard",
+        children: (0, Ae.jsxs)("div", {
+          className: "ShaderPackCardTile",
+          children: [(0, Ae.jsxs)(Ue.LinkPreserveSearch, {
+            to: (0, ve.X)(Me.packId),
+            className: "ShaderPackCardLink",
+            children: [Ke && (0, Ae.jsx)("img", {
+              className: "ShaderPackCardImage",
+              src: (0, Fe.D)(Se.clientSideServerUrls.s3Url, Ke, Pe, "thumb"),
+              width: Ee,
+              height: Qe,
+              loading: "lazy",
+              alt: "",
+              draggable: !1
+            }), Ke && (0, Ae.jsx)(ne.d, {
+              item: Ke
+            }), !Ke && (0, Ae.jsx)("div", {
+              className: "ShaderPackCardImage ShaderPackCardImagePending",
+              children: (0, Ae.jsx)(ge.c, {
+                name: "hourglass"
+              })
+            }), (0, Ae.jsxs)("div", {
+              className: "ShaderPackCardText",
+              children: [fe && (0, Ae.jsx)("div", {
+                className: Ne()("ShaderPackCardNotice", {
+                  Warning: "warning" === fe.tone
+                }),
+                children: fe.text
+              }), (0, Ae.jsx)("div", {
+                className: "ShaderPackCardName SmallTextBold",
+                children: Me.name
+              })]
+            })]
+          }), Ke && (0, Ae.jsxs)("div", {
+            className: "ShaderPackCardStats",
+            children: [(0, Ae.jsxs)("div", {
+              className: "ShaderPackCardUses SmallTextBold",
+              children: [(0, Ae.jsx)(ge.c, {
+                name: "download"
+              }), (0, be.F)(Ke.downloads)]
+            }), Be && (0, Ae.jsx)(ke.B, {
+              onClick: Be.onToggle,
+              isLiked: !0 === Be.isFavourite,
+              isLoading: null === Be.isFavourite
+            })]
+          })]
         })
-      }
+      })
     }
-  },
-  54645: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      followListingUpdates: () => ix
-    });
-    var rx = Ox(224),
-      Kx = Ox(17),
-      hx = Ox(1824),
-      cx = Ox(1294),
-      Jx = Ox(7933),
-      tx = Ox(6239),
-      Sx = Ox(43252),
-      Dx = Ox(7978);
-    const ox = ["apiVersion", "invalid", "errors"];
-    async function ix(xx, Hx) {
-      const Ox = await cx.userContextManager.getCurrentUserContext(),
-        ix = await hx.b.getShaderPackVersions(Ox, [Hx.packId]),
-        Xx = function(xx, Hx, Ox) {
-          var rx;
-          if (void 0 === Ox || "unlisted" === Ox.status) return {
-            kind: "none"
-          };
-          if ("banned" === Ox.status) return {
-            kind: "remove"
-          };
-          if (!(0, tx.j)(Ox.apiVersion)) return {
-            kind: "none"
-          };
-          const {
-            sourceHash: Kx,
-            name: hx,
-            ownerName: cx,
-            description: Jx
-          } = Ox;
-          return Kx !== Hx.sourceHash && Kx !== Hx.rejectedSourceHash ? {
-            kind: "update",
-            sourceHash: Kx,
-            name: hx,
-            ownerName: cx,
-            description: Jx
-          } : hx !== xx.manifest.name || cx !== xx.manifest.author || (Jx || null) !== (null !== (rx = xx.manifest.description) && void 0 !== rx ? rx : null) ? {
-            kind: "rename",
-            name: hx,
-            ownerName: cx,
-            description: Jx
-          } : {
-            kind: "none"
-          }
-        }(xx, Hx, (0, rx.b)(ix, Hx.packId));
-      if ("update" === Xx.kind && "landingPage" !== Kx.b.get("gameState")) return !1;
-      const Ix = "update" === Xx.kind || "rename" === Xx.kind,
-        jx = Ix ? await (0, Jx.loadPageShaderPackCompiler)() : null;
-      if (Ix && null === jx) return console.warn(`Didn't follow shader pack ${Hx.packId}'s listing: the shader pack compiler couldn't load`), !0;
-      const Nx = await async function(xx, Hx, Ox, rx) {
-        switch (Ox.kind) {
-          case "none":
-            return;
-          case "remove":
-            return null;
-          case "rename":
-            return {
-              ...xx, manifest: {
-                ...xx.manifest,
-                name: Ox.name,
-                author: Ox.ownerName,
-                description: Ox.description || null
+    var oe = Pe(7775);
+
+    function we(ee) {
+      let {
+        results: Me,
+        loading: Pe,
+        failed: Be,
+        onRetry: fe,
+        view: Ee,
+        previewView: Qe
+      } = ee;
+      const {
+        t: Fe
+      } = (0, Ie.A)(), ge = (0, oe.j)(), Ue = Date.now(), Ke = null === Me ? 0 : "owned" === Me.kind ? Me.packs.length : Me.page.results.length;
+      return (0, Ae.jsxs)("div", {
+        className: Ne()("ShaderPackBrowseResults", {
+          Loading: Pe && null !== Me
+        }),
+        children: [Pe && null === Me && (0, Ae.jsx)("div", {
+          className: "ShaderPackBrowseMessage",
+          children: (0, Ae.jsx)(De.d, {})
+        }), Be && (0, Ae.jsxs)("div", {
+          className: "ShaderPackBrowseMessage",
+          children: [Fe("shaderPackListing:loadFailed"), (0, Ae.jsx)(ke.h, {
+            onClick: fe,
+            children: Fe("general:tryAgain")
+          })]
+        }), "listing" === (null === Me || void 0 === Me ? void 0 : Me.kind) && Ke > 0 && (0, Ae.jsx)("div", {
+          className: "ShaderPackBrowseGrid",
+          children: Me.page.results.map((ee => (0, Ae.jsx)(ae, {
+            pack: {
+              packId: ee.packId,
+              name: ee.name,
+              live: ee
+            },
+            view: Qe,
+            favourite: {
+              isFavourite: ge.isFavourite(ee.packId),
+              onToggle: () => {
+                ge.toggle(ee.packId)
               }
-            };
-          case "update": {
-            if (null === rx) return;
-            const {
-              sourceHash: Kx,
-              name: hx,
-              ownerName: cx,
-              description: Jx
-            } = Ox, tx = await (0, Sx.b)({
-              packId: Hx.packId,
-              sourceHash: Kx,
-              name: hx,
-              ownerName: cx,
-              description: Jx
-            }, rx);
-            if ("loaded" === tx.kind && null !== tx.stored.validation) return tx.stored;
-            const Dx = "failed" === tx.kind ? tx.reason : "no WebGPU device could check it";
-            return console.warn(`Didn't update shader pack ${Hx.packId}: ${Dx}`), "failed" === tx.kind && ox.includes(tx.reason) ? {
-              ...xx,
-              listing: {
-                ...Hx,
-                rejectedSourceHash: Kx
-              }
-            } : void 0
+            }
+          }, ee.packId)))
+        }), "owned" === (null === Me || void 0 === Me ? void 0 : Me.kind) && Ke > 0 && (0, Ae.jsx)("div", {
+          className: "ShaderPackBrowseGrid",
+          children: Me.packs.map((ee => {
+            var Me;
+            return (0, Ae.jsx)(ae, {
+              pack: ee,
+              view: Qe,
+              notice: ee.owner ? (0, ve.V)(ee.owner, !(null === (Me = ee.live) || void 0 === Me || !Me.renderId), Ue, Fe)[0] : void 0
+            }, ee.packId)
+          }))
+        }), null !== Me && 0 === Ke && (0, Ae.jsx)("div", {
+          className: "ShaderPackBrowseMessage",
+          children: Fe(Je(Ee))
+        })]
+      })
+    }
+
+    function Je(ee) {
+      return "mine" === ee.section ? "shaderPackListing:noOwnPacks" : (0, ve.t)(ee) ? "general:noResults" : "favourites" === ee.section ? "shaderPackListing:noFavourites" : "general:noResults"
+    }
+    var Xe = Pe(7788);
+    const le = 24,
+      Ge = {
+        favourites: "general:favourites",
+        mine: "shaderPackListing:mine"
+      };
+
+    function Ve() {
+      var ee, Me, Pe, Ee;
+      const {
+        t: De
+      } = (0, Ie.A)(), be = (0, Ue.useNavigatePreserveSearch)(), ne = (0, fe.r)(), {
+        userContext: ae,
+        isUserContextUpdating: Je
+      } = (0, Re.c)(), [Ve, ye] = (0, oe.g)(), [Le, Ce] = (0, oe.e)(), We = (0, Be.useRef)(!1), [Ye, Te] = (0, Ke.o)(), xe = (0, ve.C)(Ye), [He, qe] = (0, Be.useState)(null !== (ee = xe.searchQuery) && void 0 !== ee ? ee : ""), ze = (0, Be.useRef)(null), {
+        searchQuery: pe
+      } = xe;
+      (0, Be.useEffect)((() => {
+        qe(null !== pe && void 0 !== pe ? pe : ""), ze.current && (ze.current.value = null !== pe && void 0 !== pe ? pe : "")
+      }), [pe]);
+      const [ce, je] = (0, Be.useState)(null), [se, he] = (0, Be.useState)(!1), [te, eM] = (0, Be.useState)(!1), [MM, PM] = (0, Be.useState)(0), BM = (0, Be.useRef)(0), fM = JSON.stringify(xe), EM = (0, ve.n)();
+
+      function NM() {
+        null !== EM ? (be(EM), ue.d.set({
+          openEverythingMenuName: Qe.r.SETTINGS,
+          openSettingsCategory: "rd"
+        })) : be("/")
+      }
+
+      function QM(ee) {
+        Te((Me => {
+          (0, ve.ib)(Me, {
+            ...xe,
+            pageNumber: 1,
+            ...ee
+          })
+        }))
+      }
+
+      function FM() {
+        const ee = He.trim() || null;
+        QM({
+          searchQuery: ee,
+          ...null !== ee && !We.current && (0, ve.o)(xe) && {
+            withFeatures: [],
+            withoutFeatures: []
           }
-        }
-      }(xx, Hx, Xx, jx);
-      return void 0 === Nx || (await (0, Dx.replaceShaderPack)(xx, Nx, jx) ? (null !== Nx && Nx.files === xx.files || (0, Dx.markShaderPackChangePending)(), !0) : (console.warn("Didn't apply the shader pack listing's update: the stored pack changed or couldn't be written"), !0))
-    }
-  },
-  7978: (xx, Hx, Ox) => {
-    Ox.r(Hx), Ox.d(Hx, {
-      forgetShaderPackActiveHint: () => bx,
-      isOtherApiVersion: () => Fx,
-      isShaderPackActive: () => Px,
-      isShaderPackChangePending: () => Yx,
-      markShaderPackChangePending: () => Wx,
-      pageShaderPackValidationVersion: () => ux,
-      reconcileStoredShaderPackHint: () => Gx,
-      removeShaderPack: () => ax,
-      replaceShaderPack: () => Ax,
-      saveShaderPack: () => Nx,
-      shaderPackNeedsCheck: () => dx,
-      storedPackOutcome: () => zx,
-      storedShaderPackFiles: () => Xx,
-      toStoredShaderPack: () => ix
-    });
-    var rx = Ox(6243),
-      Kx = Ox(6239),
-      hx = Ox(29),
-      cx = Ox(842),
-      Jx = Ox(7981),
-      tx = Ox(7953),
-      Sx = Ox(840);
-    const Dx = "shaderPackChangePending";
-    let ox = null;
-
-    function ix(xx, Hx, Ox) {
-      return {
-        manifest: xx.manifest,
-        files: (0, rx.t)(xx.files),
-        validation: Hx,
-        ...Ox && {
-          listing: Ox
-        }
-      }
-    }
-
-    function Xx(xx) {
-      return Object.keys(xx.files).map((Hx => ({
-        path: Hx,
-        source: xx.files[Hx]
-      })))
-    }
-    let Ix = Promise.resolve();
-
-    function jx(xx) {
-      const Hx = Ix.then(xx);
-      return Ix = Hx.catch((() => {})), Hx
-    }
-
-    function Nx(xx, Hx) {
-      return jx((async () => {
-        const Ox = await fx(xx, Hx);
-        return Ox && (0, Sx.p)(), Ox
-      }))
-    }
-
-    function Ax(xx, Hx, Ox) {
-      return jx((async () => JSON.stringify(await (0, Jx.e)()) === JSON.stringify(xx) && (null === Hx ? (await Tx(), !0) : fx(Hx, Ox))))
-    }
-    async function fx(xx, Hx) {
-      const Ox = await hx.e.setItem(Jx.d, xx);
-      return Ox && Mx(xx, Hx), Ox
-    }
-    async function Tx() {
-      await hx.e.removeItem(Jx.d), hx.g.removeItem(cx.c)
-    }
-
-    function ax() {
-      return jx(Tx)
-    }
-
-    function Px(xx, Hx) {
-      return "active" === zx(xx, Hx).kind
-    }
-
-    function zx(xx, Hx) {
-      var Ox;
-      return null === xx ? {
-        kind: "none",
-        reason: "nothingStored"
-      } : Fx(xx) ? {
-        kind: "none",
-        reason: "otherApiVersion"
-      } : !1 !== (null === (Ox = xx.validation) || void 0 === Ox ? void 0 : Ox.ok) || xx.validation.fromRecheck ? null === Hx ? {
-        kind: "none",
-        reason: "noCompiler"
-      } : dx(xx, Hx) ? {
-        kind: "blocked",
-        messageKey: "shaderPack:failedUnchecked"
-      } : xx.validation.ok ? {
-        kind: "active"
-      } : {
-        kind: "blocked",
-        messageKey: "shaderPack:failedValidation"
-      } : {
-        kind: "none",
-        reason: "failedWhenLoaded"
-      }
-    }
-
-    function Wx() {
-      hx.j.setItem(Dx, performance.timeOrigin)
-    }
-
-    function Yx() {
-      return hx.j.getItem(Dx) === performance.timeOrigin
-    }
-
-    function Fx(xx) {
-      return !(0, Kx.j)(xx.manifest.apiVersion)
-    }
-
-    function ux(xx) {
-      return ox ??= xx.tL((0, tx.shaderPackTextures)()), ox
-    }
-
-    function dx(xx, Hx) {
-      var Ox;
-      return (null === (Ox = xx.validation) || void 0 === Ox ? void 0 : Ox.headerVersion) !== ux(Hx)
-    }
-
-    function Gx(xx) {
-      return jx((async () => {
-        Mx(await (0, Jx.e)(!0), xx)
-      }))
-    }
-
-    function bx() {
-      return jx((async () => {
-        hx.g.removeItem(cx.c)
-      }))
-    }
-
-    function Mx(xx, Hx) {
-      Px(xx, Hx) ? hx.g.setItem(cx.c, !0) : hx.g.removeItem(cx.c)
-    }
-  },
-  7953: (xx, Hx, Ox) => {
-    Ox.r(Hx), Ox.d(Hx, {
-      loadShaderPackTextures: () => cx,
-      shaderPackTextures: () => Jx
-    });
-    var rx = Ox(6243);
-    let Kx = null,
-      hx = null;
-
-    function cx() {
-      return hx ??= Promise.all([Ox.e(86), Ox.e(215)]).then((() => Ox(43250))).then((xx => {
-        let {
-          FORMER_BLOCK_IMAGE_NAMES: Hx,
-          textureNameToIndex: Ox,
-          textureAnimationData: hx
-        } = xx;
-        return Kx ??= (0, rx.k)(Ox, hx, Hx), Kx
-      })), hx
-    }
-
-    function Jx() {
-      if (null === Kx) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return Kx
-    }
-  },
-  7971: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => tx,
-      d: () => Jx
-    });
-    var rx = Ox(7978),
-      Kx = Ox(7953),
-      hx = Ox(120);
-    const cx = 100;
-    async function Jx(xx, Hx) {
-      var Ox;
-      let rx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null !== (Ox = navigator.gpu) && void 0 !== Ox ? Ox : null;
-      const cx = xx.HOx(Hx, (0, Kx.shaderPackTextures)());
-      if (cx.errors.length > 0) return Sx(xx, cx.errors, cx.offInStrict);
-      const Jx = await async function(xx) {
-        if (!xx) return null;
-        try {
-          const Hx = await (0, hx.v)(xx);
-          return Hx ? await Hx.requestDevice() : null
-        } catch (Hx) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", Hx), null
-        }
-      }(rx);
-      if (!Jx) return null;
-      let tx = !1;
-      Jx.lost.then((() => {
-        tx = !0
-      }));
-      try {
-        const Hx = await Promise.all(cx.validationModules.map((Hx => async function(xx, Hx, Ox) {
-          Hx.pushErrorScope("validation");
-          const rx = Hx.createShaderModule({
-              code: Ox.code
-            }),
-            Kx = Hx.popErrorScope(),
-            {
-              messages: hx
-            } = await rx.getCompilationInfo(),
-            cx = hx.filter((xx => "error" === xx.type)).map((Hx => xx.mapValidationMessage(Ox, Hx))),
-            Jx = await Kx;
-          Jx && 0 === cx.length && cx.push({
-            file: null,
-            line: 0,
-            message: Jx.message,
-            variants: [Ox.key]
-          });
-          return cx
-        }(xx, Jx, Hx))));
-        return tx ? null : Sx(xx, xx.ZKx(Hx.flat()), cx.offInStrict)
-      } catch (Dx) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", Dx), null
-      } finally {
-        Jx.destroy()
-      }
-    }
-    async function tx(xx, Hx) {
-      var Ox;
-      if (!(0, rx.shaderPackNeedsCheck)(xx, Hx) || (0, rx.isOtherApiVersion)(xx)) return xx;
-      const Kx = await Jx(Hx, (0, rx.storedShaderPackFiles)(xx));
-      if (!Kx) return xx;
-      const hx = !1 === (null === (Ox = xx.validation) || void 0 === Ox ? void 0 : Ox.ok) && !xx.validation.fromRecheck,
-        cx = {
-          ...xx,
-          validation: hx ? Kx : {
-            ...Kx,
-            fromRecheck: !0
+        })
+      }(0, Oe.d)(NM), (0, oe.c)(), (0, Be.useEffect)((() => {
+        if (Je) return;
+        const ee = ++BM.current,
+          Me = JSON.parse(fM);
+        he(!0), eM(!1), async function(ee) {
+          if ("mine" === ee.section) return {
+            kind: "owned",
+            packs: await Ze.e.getOwnedShaderPacks(ae)
+          };
+          const Me = "favourites" === ee.section,
+            Pe = Me && (0, ve.o)(ee),
+            Be = await Ze.e.getShaderPacks(ae, {
+              sort: Me ? ve.h : ee.sort,
+              features: Pe ? [] : ee.withFeatures,
+              withoutFeatures: Pe ? [] : ee.withoutFeatures,
+              searchQuery: ee.searchQuery,
+              pageNumber: ee.pageNumber,
+              pageSize: le,
+              onlyFavourites: Me,
+              banned: (0, ve.r)(ae) ? (0, ve.d)(ee.banned) : void 0
+            });
+          return {
+            kind: "listing",
+            page: Be
           }
+        }(Me).then((Me => {
+          BM.current === ee && je(Me)
+        })).catch((Me => {
+          BM.current === ee && (console.error("Failed to get shader packs", Me), je(null), eM(!0))
+        })).finally((() => {
+          BM.current === ee && he(!1)
+        }))
+      }), [fM, ae, Je, MM]);
+      const [gM, UM] = (0, Be.useState)(null), KM = null !== (Pe = null === (Ee = ("listing" === (null === ce || void 0 === ce ? void 0 : ce.kind) ? ce.page.results : (null !== (Me = null === ce || void 0 === ce ? void 0 : ce.packs) && void 0 !== Me ? Me : []).flatMap((ee => ee.live ? [ee.live] : [])))[0]) || void 0 === Ee ? void 0 : Ee.baselineVersion) && void 0 !== Pe ? Pe : null;
+      (0, Be.useEffect)((() => {
+        null !== KM && UM(KM)
+      }), [KM]);
+      const kM = "mine" === xe.section,
+        iM = (0, ve.r)(ae),
+        dM = ee => {
+          "explore" !== xe.section && (ee.stopPropagation(), ee.preventDefault(), QM({
+            section: "explore"
+          }))
         };
-      return await (0, rx.replaceShaderPack)(xx, cx, Hx) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), cx
-    }
-
-    function Sx(xx, Hx, Ox) {
-      return {
-        headerVersion: (0, rx.pageShaderPackValidationVersion)(xx),
-        ok: 0 === Hx.length,
-        errors: Hx.slice(0, cx),
-        moreErrors: Math.max(0, Hx.length - cx),
-        offInStrict: Ox
-      }
-    }
-  },
-  7884: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      A: () => cx,
-      C: () => rx,
-      E: () => ix,
-      H: () => Dx,
-      L: () => ax,
-      O: () => ox,
-      Q: () => Sx,
-      e: () => Ix,
-      f: () => Nx,
-      i: () => jx,
-      j: () => Xx,
-      k: () => Tx,
-      o: () => zx,
-      p: () => tx,
-      s: () => Kx,
-      v: () => Px,
-      x: () => hx,
-      z: () => Jx
-    });
-    const rx = ["forest", "desert", "water", "night", "cave"];
-    const Kx = {
-        full: {
-          width: 3840,
-          height: 2160
-        },
-        large: {
-          width: 1920,
-          height: 1080
-        },
-        thumb: {
-          width: 640,
-          height: 360
-        }
-      },
-      hx = ["popular", "updated", "newest"],
-      cx = 3,
-      Jx = 32,
-      tx = 300;
-
-    function Sx(xx, Hx) {
-      return xx.slice(0, Hx).replace(/[\uD800-\uDBFF]$/, "")
-    }
-    const Dx = 64,
-      ox = 512,
-      ix = 18e5;
-
-    function Xx(xx) {
-      const Hx = xx,
-        Ox = null === Hx || void 0 === Hx ? void 0 : Hx.files;
-      return "number" === typeof(null === Hx || void 0 === Hx ? void 0 : Hx.apiVersion) && "string" === typeof Hx.name && (null === Hx.author || "string" === typeof Hx.author) && (void 0 === Hx.keepCircleShadows || "boolean" === typeof Hx.keepCircleShadows) && "object" === typeof Ox && null !== Ox && Object.values(Ox).every((xx => "string" === typeof xx))
-    }
-    const Ix = "Bloxdhub",
-      jx = "https://bloxdhub.com/shaders";
-
-    function Nx(xx) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(xx)}`
-    }
-    const Ax = "Screenshot generation failed.",
-      fx = "Its screenshots couldn't be generated:";
-
-    function Tx(xx) {
-      var Hx;
-      return xx === Ax || null !== (Hx = null === xx || void 0 === xx ? void 0 : xx.startsWith(fx)) && void 0 !== Hx && Hx
-    }
-
-    function ax(xx, Hx) {
-      return `shaderPacks/${xx}/${Hx}.json`
-    }
-
-    function Px(xx, Hx, Ox, rx) {
-      return null === Hx.renderId ? zx(xx, Hx.baselineVersion, Ox, rx) : `${xx}/${function(xx,Hx,Ox,rx){return`shaderPacks/${xx}/${Hx}/${Ox}-${rx}.webp`}(Hx.packId,Hx.renderId,Ox,rx)}`
-    }
-
-    function zx(xx, Hx, Ox, rx) {
-      return `${xx}/${function(xx,Hx,Ox){return`shaderPacks/baseline/${xx}/${Hx}-${Ox}.webp`}(Hx,Ox,rx)}`
+      return (0, Ae.jsxs)("div", {
+        className: "ShaderPackBrowse AnimFadeIn",
+        children: [(0, Ae.jsx)(ke.e, {
+          onClick: NM,
+          children: De(null === EM ? "homePage:backToGames" : "shaderPackListing:backToSettings")
+        }), (0, Ae.jsxs)("div", {
+          className: "ShaderPackBrowseHeader",
+          children: [(0, Ae.jsxs)("div", {
+            className: "ShaderPackBrowseHeaderRow",
+            children: [(0, Ae.jsx)("h1", {
+              className: "VisuallyHidden",
+              children: De("shaderPackListing:title")
+            }), (0, Ae.jsxs)("div", {
+              className: "ShaderPackBrowseTabs",
+              children: [(0, Ae.jsx)("div", {
+                className: Ne()("ShaderPackBrowseSort", {
+                  Active: "explore" === xe.section
+                }),
+                onMouseDownCapture: dM,
+                onTouchEndCapture: dM,
+                children: (0, Ae.jsx)(ie.c, {
+                  options: Fe.E.map((ee => ({
+                    value: ee,
+                    label: De(ve.ab[ee])
+                  }))),
+                  value: xe.sort,
+                  onChange: ee => {
+                    QM({
+                      section: "explore",
+                      sort: ee.value
+                    })
+                  }
+                })
+              }), Object.keys(Ge).map((ee => (0, Ae.jsx)(ke.S, {
+                active: xe.section === ee,
+                onClick: () => {
+                  QM({
+                    section: ee
+                  })
+                },
+                children: De(Ge[ee])
+              }, ee)))]
+            }), !kM && (0, Ae.jsx)("div", {
+              className: "ShaderPackBrowseDivider"
+            }), !kM && (0, Ae.jsxs)("div", {
+              className: "ShaderPackBrowseSearch",
+              children: [(0, Ae.jsx)("div", {
+                className: "ShaderPackBrowseSearchIcon",
+                children: (0, Ae.jsx)(ge.c, {
+                  name: "magnifying-glass"
+                })
+              }), (0, Ae.jsx)(me.d, {
+                className: "ShaderPackBrowseSearchInput",
+                placeholderText: De("shaderPackListing:searchPlaceholder"),
+                maxLength: Fe.O,
+                defaultValue: He,
+                domRef: ze,
+                onValueChange: qe,
+                onEnter: FM
+              }), (0, Ae.jsx)(ke.h, {
+                onClick: FM,
+                children: De("general:search")
+              })]
+            }), !kM && (0, Ae.jsxs)(ke.S, {
+              className: Ne()("ShaderPackBrowseFilterToggle", {
+                Open: Le
+              }),
+              pressed: Le,
+              onClick: () => {
+                Ce(!Le)
+              },
+              children: [De("shaderPackListing:filter"), " ", (0, Ae.jsx)(ge.c, {
+                name: Le ? "angle-up" : "angle-down"
+              })]
+            }), (0, Ae.jsx)("div", {
+              className: "ShaderPackBrowseSpace"
+            }), re.featureFlags.settings.canUseShaderPacks && (0, Ae.jsxs)(ke.o, {
+              onClick: () => {
+                be(ve.Z)
+              },
+              children: [(0, Ae.jsx)(ge.c, {
+                name: "upload"
+              }), " ", De("shaderPackListing:publish")]
+            })]
+          }), !kM && Le && (0, Ae.jsxs)("div", {
+            className: "ShaderPackBrowseFeatures",
+            children: [ve.w.map((ee => {
+              const Me = (0, ve.k)(xe, ee),
+                Pe = De(ve.L[ee]);
+              return (0, Ae.jsx)(ke.S, {
+                className: Ne()("ShaderPackBrowseFeature", {
+                  Without: "without" === Me
+                }),
+                active: "with" === Me,
+                pressed: null !== Me,
+                onClick: () => {
+                  We.current = !0, QM((0, ve.gb)(xe, ee))
+                },
+                children: (0, Ae.jsxs)("span", {
+                  className: "ShaderPackBrowseFeatureLabel",
+                  children: [(0, Ae.jsxs)("span", {
+                    className: "ShaderPackBrowseFeatureReserve",
+                    children: [(0, Ae.jsx)(ge.c, {
+                      name: "check"
+                    }), " ", Pe]
+                  }), (0, Ae.jsxs)("span", {
+                    children: [null !== Me && (0, Ae.jsx)(ge.c, {
+                      name: "with" === Me ? "check" : "xmark"
+                    }), " ", Pe]
+                  })]
+                })
+              }, ee)
+            })), iM && (0, Ae.jsx)(ke.S, {
+              className: Ne()("ShaderPackBrowseFeature", {
+                Without: "without" === xe.banned
+              }),
+              active: "with" === xe.banned,
+              pressed: null !== xe.banned,
+              onClick: () => {
+                const ee = "without" === xe.banned && !We.current && (0, ve.o)(xe);
+                QM({
+                  banned: (0, ve.y)(xe.banned),
+                  ...ee && {
+                    withFeatures: [],
+                    withoutFeatures: []
+                  }
+                })
+              },
+              children: (0, Ae.jsxs)("span", {
+                className: "ShaderPackBrowseFeatureLabel",
+                children: [(0, Ae.jsxs)("span", {
+                  className: "ShaderPackBrowseFeatureReserve",
+                  children: [(0, Ae.jsx)(ge.c, {
+                    name: "check"
+                  }), " BANNED"]
+                }), (0, Ae.jsxs)("span", {
+                  children: [null !== xe.banned && (0, Ae.jsx)(ge.c, {
+                    name: "with" === xe.banned ? "check" : "xmark"
+                  }), " BANNED"]
+                })]
+              })
+            })]
+          })]
+        }), (!kM || null !== gM) && (0, Ae.jsx)("div", {
+          className: "ShaderPackBrowseScenes",
+          children: (0, Ae.jsx)(Xe.e, {
+            selected: Ve,
+            onSelect: ye,
+            imageUrl: ee => null === gM ? null : (0, Fe.u)(Se.clientSideServerUrls.s3Url, gM, ee, "thumb")
+          })
+        }), (0, Ae.jsx)(we, {
+          results: ce,
+          loading: se,
+          failed: te,
+          onRetry: () => {
+            PM((ee => ee + 1))
+          },
+          view: xe,
+          previewView: Ve
+        }), "listing" === (null === ce || void 0 === ce ? void 0 : ce.kind) && (0, Ae.jsx)(de.e, {
+          className: "ShaderPackBrowsePagination",
+          page: ce.page.pageNumber,
+          totalPages: ce.page.totalPages,
+          onSetPage: ee => {
+            Te((Me => {
+              (0, Ke.n)(Me, ee)
+            }))
+          },
+          getPageHref: function(ee) {
+            const Me = new URLSearchParams(Ye);
+            (0, Ke.n)(Me, ee);
+            const Pe = Me.toString();
+            return Pe ? `${ne.pathname}?${Pe}` : ne.pathname
+          }
+        })]
+      })
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const ee in modules) Object.freeze(modules[ee]);

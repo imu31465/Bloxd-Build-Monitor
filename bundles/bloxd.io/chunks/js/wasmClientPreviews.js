@@ -1,471 +1,471 @@
-export const id = 73;
-export const ids = [73];
+export const id = 76;
+export const ids = [76];
 export const modules = {
-  41538: (xx, Hx, Ox) => {
-    function rx(xx) {
-      return void 0 === xx ? void 0 : [xx[0], xx[1], xx[2]]
+  41747: (ee, Me, Pe) => {
+    function Be(ee) {
+      return void 0 === ee ? void 0 : [ee[0], ee[1], ee[2]]
     }
 
-    function Kx(xx) {
-      const Hx = xx.particles;
+    function fe(ee) {
+      const Me = ee.particles;
       return {
         opts: {
-          texture: Hx.texture,
-          ji: Hx.ji,
-          minLifeTime: Hx.minLifeTime,
-          maxLifeTime: Hx.maxLifeTime,
-          minSize: Hx.minSize,
-          maxSize: Hx.maxSize,
-          minEmitPower: Hx.minEmitPower,
-          maxEmitPower: Hx.maxEmitPower,
-          emitRate: Hx.emitRate,
-          gravity: rx(Hx.gravity),
-          dir1: rx(Hx.dir1),
-          dir2: rx(Hx.dir2),
-          colorGradients: Hx.colorGradients,
-          blendMode: Hx.blendMode
+          texture: Me.texture,
+          TK: Me.TK,
+          minLifeTime: Me.minLifeTime,
+          maxLifeTime: Me.maxLifeTime,
+          minSize: Me.minSize,
+          maxSize: Me.maxSize,
+          minEmitPower: Me.minEmitPower,
+          maxEmitPower: Me.maxEmitPower,
+          emitRate: Me.emitRate,
+          gravity: Be(Me.gravity),
+          dir1: Be(Me.dir1),
+          dir2: Be(Me.dir2),
+          colorGradients: Me.colorGradients,
+          blendMode: Me.blendMode
         },
-        half: [Hx.width / 2, Hx.height / 2, Hx.depth / 2]
+        half: [Me.width / 2, Me.height / 2, Me.depth / 2]
       }
     }
-    Ox.d(Hx, {
-      d: () => Kx
+    Pe.d(Me, {
+      d: () => fe
     })
   },
-  41511: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => hx,
-      f: () => Sx,
-      h: () => tx,
-      i: () => cx
+  41714: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      e: () => Ee,
+      h: () => ge,
+      j: () => Fe,
+      k: () => Ne
     });
-    var rx = Ox(224);
-    const Kx = JSON.parse('{"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}'),
-      hx = "PetRoot";
-    let cx = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
-      Jx = Kx;
+    var Be = Pe(228);
+    const fe = JSON.parse('{"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}'),
+      Ee = "PetRoot";
+    let Ne = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
+      Qe = fe;
     new Map, new Map;
 
-    function tx(xx) {
-      var Hx;
-      return null !== (Hx = (0, rx.b)(cx, xx)) && void 0 !== Hx ? Hx : null
+    function Fe(ee) {
+      var Me;
+      return null !== (Me = (0, Be.c)(Ne, ee)) && void 0 !== Me ? Me : null
     }
 
-    function Sx(xx) {
-      var Hx;
-      return null !== (Hx = (0, rx.b)(Jx, xx)) && void 0 !== Hx ? Hx : null
+    function ge(ee) {
+      var Me;
+      return null !== (Me = (0, Be.c)(Qe, ee)) && void 0 !== Me ? Me : null
     }
   },
-  41021: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => Kx,
-      c: () => hx
+  41247: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      c: () => fe,
+      d: () => Ee
     });
-    const rx = new WeakMap;
+    const Be = new WeakMap;
 
-    function Kx(xx, Hx) {
-      return rx.set(xx, Hx), xx
+    function fe(ee, Me) {
+      return Be.set(ee, Me), ee
     }
 
-    function hx(xx) {
-      var Hx;
-      return null !== (Hx = rx.get(xx)) && void 0 !== Hx ? Hx : null
+    function Ee(ee) {
+      var Me;
+      return null !== (Me = Be.get(ee)) && void 0 !== Me ? Me : null
     }
   },
-  43782: (xx, Hx, Ox) => {
-    function rx(xx, Hx, Ox) {
-      return new Promise((rx => {
-        const Kx = setTimeout((() => {
-            hx(), rx(null)
-          }), Ox),
-          hx = Hx((() => {
-            clearTimeout(Kx);
-            const Hx = xx();
-            rx(null === Hx ? null : function(xx) {
-              if (0 === xx.width || 0 === xx.height) return null;
-              const Hx = document.createElement("canvas");
-              Hx.width = xx.width, Hx.height = xx.height;
-              const Ox = Hx.getContext("2d");
-              return Ox ? (Ox.drawImage(xx, 0, 0), Hx) : null
-            }(Hx))
+  43978: (ee, Me, Pe) => {
+    function Be(ee, Me, Pe) {
+      return new Promise((Be => {
+        const fe = setTimeout((() => {
+            Ee(), Be(null)
+          }), Pe),
+          Ee = Me((() => {
+            clearTimeout(fe);
+            const Me = ee();
+            Be(null === Me ? null : function(ee) {
+              if (0 === ee.width || 0 === ee.height) return null;
+              const Me = document.createElement("canvas");
+              Me.width = ee.width, Me.height = ee.height;
+              const Pe = Me.getContext("2d");
+              return Pe ? (Pe.drawImage(ee, 0, 0), Me) : null
+            }(Me))
           }))
       }))
     }
-    Ox.d(Hx, {
-      b: () => rx
+    Pe.d(Me, {
+      b: () => Be
     })
   },
-  38296: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => rx,
-      i: () => hx
+  38424: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      c: () => Be,
+      d: () => Ee
     });
-    const rx = 4e5,
-      Kx = 2;
+    const Be = 4e5,
+      fe = 2;
 
-    function hx(xx, Hx, Ox) {
-      let [hx, cx] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [xx, Hx], Jx = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : rx, tx = Math.min(Number.isFinite(Ox) && Ox > 0 ? Ox : 1, Kx);
-      const Sx = Math.max(0, hx, xx) * Math.max(0, cx, Hx) * tx * tx;
-      return Sx > Jx && (tx *= Math.sqrt(Jx / Sx)), [Math.max(1, Math.floor(Math.max(0, xx) * tx)), Math.max(1, Math.floor(Math.max(0, Hx) * tx))]
+    function Ee(ee, Me, Pe) {
+      let [Ee, Ne] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [ee, Me], Qe = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Be, Fe = Math.min(Number.isFinite(Pe) && Pe > 0 ? Pe : 1, fe);
+      const ge = Math.max(0, Ee, ee) * Math.max(0, Ne, Me) * Fe * Fe;
+      return ge > Qe && (Fe *= Math.sqrt(Qe / ge)), [Math.max(1, Math.floor(Math.max(0, ee) * Fe)), Math.max(1, Math.floor(Math.max(0, Me) * Fe))]
     }
   },
-  36025: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => rx,
-      e: () => ox,
-      i: () => Dx
+  36176: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      c: () => Be,
+      g: () => Ke,
+      h: () => Ue
     });
-    const rx = .01,
-      Kx = .08,
-      hx = .01,
-      cx = 5,
-      Jx = 100,
-      tx = 40,
-      Sx = 800;
+    const Be = .01,
+      fe = .08,
+      Ee = .01,
+      Ne = 5,
+      Qe = 100,
+      Fe = 40,
+      ge = 800;
 
-    function Dx(xx, Hx, Ox) {
+    function Ue(ee, Me, Pe) {
       return {
-        ...xx,
-        alpha: xx.alpha - Hx * rx,
-        beta: Math.min(Math.PI - hx, Math.max(hx, xx.beta - Ox * rx))
+        ...ee,
+        alpha: ee.alpha - Me * Be,
+        beta: Math.min(Math.PI - Ee, Math.max(Ee, ee.beta - Pe * Be))
       }
     }
 
-    function ox(xx) {
+    function Ke(ee) {
       const {
-        canvas: Hx
-      } = xx;
-      let Ox = null;
-      const rx = xx => {
-          var rx;
-          Ox = {
-            pointer: xx.pointerId,
-            x: xx.clientX,
-            y: xx.clientY
-          }, null === (rx = Hx.setPointerCapture) || void 0 === rx || rx.call(Hx, xx.pointerId)
+        canvas: Me
+      } = ee;
+      let Pe = null;
+      const Be = ee => {
+          var Be;
+          Pe = {
+            pointer: ee.pointerId,
+            x: ee.clientX,
+            y: ee.clientY
+          }, null === (Be = Me.setPointerCapture) || void 0 === Be || Be.call(Me, ee.pointerId)
         },
-        hx = Hx => {
-          var rx;
-          const Kx = xx.orbit;
-          if ((null === (rx = Ox) || void 0 === rx ? void 0 : rx.pointer) !== Hx.pointerId || null === Kx) return;
-          const hx = Hx.clientX - Ox.x,
-            cx = Hx.clientY - Ox.y;
-          Ox = {
-            ...Ox,
-            x: Hx.clientX,
-            y: Hx.clientY
-          }, xx.setOrbit({
-            ...Dx(Kx, hx, cx),
-            radius: Kx.radius
+        Ee = Me => {
+          var Be;
+          const fe = ee.orbit;
+          if ((null === (Be = Pe) || void 0 === Be ? void 0 : Be.pointer) !== Me.pointerId || null === fe) return;
+          const Ee = Me.clientX - Pe.x,
+            Ne = Me.clientY - Pe.y;
+          Pe = {
+            ...Pe,
+            x: Me.clientX,
+            y: Me.clientY
+          }, ee.setOrbit({
+            ...Ue(fe, Ee, Ne),
+            radius: fe.radius
           })
         },
-        ox = xx => {
-          var Hx;
-          (null === (Hx = Ox) || void 0 === Hx ? void 0 : Hx.pointer) === xx.pointerId && (Ox = null)
+        Ke = ee => {
+          var Me;
+          (null === (Me = Pe) || void 0 === Me ? void 0 : Me.pointer) === ee.pointerId && (Pe = null)
         },
-        ix = Hx => {
-          const Ox = xx.orbit;
-          if (null === Ox) return;
-          Hx.preventDefault();
-          const rx = Hx.deltaY * (Hx.deltaMode === WheelEvent.DOM_DELTA_LINE ? tx : Hx.deltaMode === WheelEvent.DOM_DELTA_PAGE ? Sx : 1),
-            hx = Math.min(Jx, Math.max(cx, Ox.radius + rx * Kx));
-          xx.setOrbit({
-            ...Ox,
-            radius: hx
+        ke = Me => {
+          const Pe = ee.orbit;
+          if (null === Pe) return;
+          Me.preventDefault();
+          const Be = Me.deltaY * (Me.deltaMode === WheelEvent.DOM_DELTA_LINE ? Fe : Me.deltaMode === WheelEvent.DOM_DELTA_PAGE ? ge : 1),
+            Ee = Math.min(Qe, Math.max(Ne, Pe.radius + Be * fe));
+          ee.setOrbit({
+            ...Pe,
+            radius: Ee
           })
         };
-      return Hx.style.touchAction = "none", Hx.addEventListener("pointerdown", rx), Hx.addEventListener("pointermove", hx), Hx.addEventListener("pointerup", ox), Hx.addEventListener("pointercancel", ox), Hx.addEventListener("wheel", ix, {
+      return Me.style.touchAction = "none", Me.addEventListener("pointerdown", Be), Me.addEventListener("pointermove", Ee), Me.addEventListener("pointerup", Ke), Me.addEventListener("pointercancel", Ke), Me.addEventListener("wheel", ke, {
         passive: !1
       }), () => {
-        Hx.removeEventListener("pointerdown", rx), Hx.removeEventListener("pointermove", hx), Hx.removeEventListener("pointerup", ox), Hx.removeEventListener("pointercancel", ox), Hx.removeEventListener("wheel", ix)
+        Me.removeEventListener("pointerdown", Be), Me.removeEventListener("pointermove", Ee), Me.removeEventListener("pointerup", Ke), Me.removeEventListener("pointercancel", Ke), Me.removeEventListener("wheel", ke)
       }
     }
   },
-  54651: (xx, Hx, Ox) => {
-    Ox.r(Hx), Ox.d(Hx, {
-      WasmPreviewHost: () => pH,
-      pageBuiltInAnimationPack: () => ix,
-      pagePreviews: () => JH,
-      previewModule: () => vx
+  54928: (ee, Me, Pe) => {
+    Pe.r(Me), Pe.d(Me, {
+      WasmPreviewHost: () => LM,
+      pageBuiltInAnimationPack: () => ke,
+      pagePreviews: () => QM,
+      previewModule: () => te
     });
-    var rx = Ox(2677),
-      Kx = Ox(737);
-    const hx = "[bloxd-wasm-client]";
+    var Be = Pe(2614),
+      fe = Pe(669);
+    const Ee = "[bloxd-wasm-client]";
 
-    function cx(xx) {
-      const Hx = {
+    function Ne(ee) {
+      const Me = {
         wasm: "unknown",
-        client: String(Kx.c)
+        client: String(fe.d)
       };
       try {
-        var Ox;
-        Hx.wasm = null !== (Ox = null === xx || void 0 === xx ? void 0 : xx.ii()) && void 0 !== Ox ? Ox : Hx.wasm
+        var Pe;
+        Me.wasm = null !== (Pe = null === ee || void 0 === ee ? void 0 : ee.CK()) && void 0 !== Pe ? Pe : Me.wasm
       } catch {}
-      return Hx
+      return Me
     }
-    async function Jx(xx) {
-      if (xx.length < 2 || 31 !== xx[0] || 139 !== xx[1]) return xx;
+    async function Qe(ee) {
+      if (ee.length < 2 || 31 !== ee[0] || 139 !== ee[1]) return ee;
       if ("undefined" === typeof DecompressionStream) {
         const {
-          ungzip: Hx
-        } = await Promise.resolve().then((() => Ox(4172)));
-        return Hx(xx)
+          ungzip: Me
+        } = await Promise.resolve().then((() => Pe(4123)));
+        return Me(ee)
       }
-      const Hx = new Blob([xx]).stream().pipeThrough(new DecompressionStream("gzip"));
-      return new Uint8Array(await new Response(Hx).arrayBuffer())
+      const Me = new Blob([ee]).stream().pipeThrough(new DecompressionStream("gzip"));
+      return new Uint8Array(await new Response(Me).arrayBuffer())
     }
 
-    function tx(xx, Hx, rx, Kx) {
-      Promise.resolve().then((() => Ox(38528))).then((Ox => {
+    function Fe(ee, Me, Be, fe) {
+      Promise.resolve().then((() => Pe(38640))).then((Pe => {
         let {
-          reportDataLoadFailure: hx
-        } = Ox;
-        hx(xx, Hx, rx, Kx)
-      }), (Hx => {
-        console.warn(`${hx} ${xx} didn't load, and the report couldn't be sent`, rx.error, Hx)
+          reportDataLoadFailure: Ee
+        } = Pe;
+        Ee(ee, Me, Be, fe)
+      }), (Me => {
+        console.warn(`${Ee} ${ee} didn't load, and the report couldn't be sent`, Be.error, Me)
       }))
     }
-    const Sx = [3e4, 12e4, 3e5];
-    class Dx {
-      constructor(xx) {
-        this.deps = xx, this.loading = null, this.reported = !1, this.retries = 0, this.resolveSet = () => {}, this.set = new Promise((xx => {
-          this.resolveSet = xx
+    const ge = [3e4, 12e4, 3e5];
+    class Ue {
+      constructor(ee) {
+        this.deps = ee, this.loading = null, this.reported = !1, this.retries = 0, this.resolveSet = () => {}, this.set = new Promise((ee => {
+          this.resolveSet = ee
         }))
       }
-      provide(xx) {
-        return this.loading ??= this.load(xx), this.loading
+      provide(ee) {
+        return this.loading ??= this.load(ee), this.loading
       }
       whenSet() {
         return this.set
       }
-      async load(xx) {
-        const Hx = cx(xx),
-          Ox = await async function(xx, Hx) {
-            let Ox;
+      async load(ee) {
+        const Me = Ne(ee),
+          Pe = await async function(ee, Me) {
+            let Pe;
             try {
-              Ox = await xx()
-            } catch (rx) {
+              Pe = await ee()
+            } catch (Be) {
               return {
                 stage: "fetch",
-                error: rx
+                error: Be
               }
             }
             try {
-              return Hx(Ox) ? null : {
+              return Me(Pe) ? null : {
                 stage: "decode",
                 error: null
               }
-            } catch (rx) {
+            } catch (Be) {
               return {
                 stage: "decode",
-                error: rx
+                error: Be
               }
             }
-          }((() => this.deps.fetch()), (Hx => {
-            const Ox = xx.Nhx(Hx);
-            return Ox && this.resolveSet(Hx), Ox
+          }((() => this.deps.fetch()), (Me => {
+            const Pe = ee.HEe(Me);
+            return Pe && this.resolveSet(Me), Pe
           }));
-        if (null !== Ox) {
-          if ("fetch" === Ox.stage) {
+        if (null !== Pe) {
+          if ("fetch" === Pe.stage) {
             this.loading = null;
-            const Hx = Sx[this.retries++];
-            void 0 !== Hx && this.deps.later((() => {
-              this.provide(xx)
-            }), Hx)
+            const Me = ge[this.retries++];
+            void 0 !== Me && this.deps.later((() => {
+              this.provide(ee)
+            }), Me)
           }
-          this.reported || (this.reported = !0, this.deps.onFailed(Ox, Hx))
+          this.reported || (this.reported = !0, this.deps.onFailed(Pe, Me))
         }
       }
     }
-    let ox = null;
+    let Ke = null;
 
-    function ix() {
-      return ox ??= new Dx({
-        fetch: async () => Jx(await (0, rx.B)(Xx(), {
+    function ke() {
+      return Ke ??= new Ue({
+        fetch: async () => Qe(await (0, Be.C)(ie(), {
           priority: "low"
         })),
-        onFailed: (xx, Hx) => {
-          tx("builtInAnimations", Xx(), xx, Hx)
+        onFailed: (ee, Me) => {
+          Fe("builtInAnimations", ie(), ee, Me)
         },
-        later: (xx, Hx) => {
-          setTimeout(xx, Hx)
+        later: (ee, Me) => {
+          setTimeout(ee, Me)
         }
-      }), ox
+      }), Ke
     }
 
-    function Xx() {
-      return Ox(54659)
+    function ie() {
+      return Pe(54936)
     }
-    var Ix = Ox(2671),
-      jx = Ox(1373),
-      Nx = Ox(385),
-      Ax = Ox(381),
-      fx = Ox(769),
-      Tx = Ox(5956),
-      ax = Ox(38455),
-      Px = Ox(38488),
-      zx = Ox(43541),
-      Wx = (Ox(38567), Ox(38292)),
-      Yx = Ox(38633),
-      Fx = Ox(38642),
-      ux = Ox(38648),
-      dx = Ox(38466),
-      Gx = Ox(43555),
-      bx = Ox(43564),
-      Mx = Ox(38447),
-      Qx = Ox(43437),
-      mx = Ox(43470),
-      sx = Ox(38676),
-      nx = Ox(43482),
-      lx = Ox(43550),
-      ex = Ox(38302),
-      px = Ox(38236),
-      Ex = Ox(2667),
-      Rx = Ox(38296);
-    const Ux = "[bloxd-previews]",
-      qx = 0,
-      Lx = 1,
-      Vx = 2,
-      wx = 3,
-      Bx = 1,
-      Zx = 2,
-      gx = 3,
-      Cx = 0,
-      kx = 1,
-      yx = 2;
+    var de = Pe(2610),
+      me = Pe(1363),
+      Oe = Pe(336),
+      Re = Pe(333),
+      ue = Pe(696),
+      Ze = Pe(5944),
+      Se = Pe(38573),
+      re = Pe(38592),
+      Ie = Pe(43771),
+      De = (Pe(38680), Pe(38421)),
+      be = Pe(38748),
+      ve = Pe(38757),
+      ne = Pe(38759),
+      Ae = Pe(38577),
+      ae = Pe(43784),
+      oe = Pe(43786),
+      we = Pe(38569),
+      Je = Pe(43675),
+      Xe = Pe(43693),
+      le = Pe(38781),
+      Ge = Pe(43705),
+      Ve = Pe(43779),
+      ye = Pe(38428),
+      Le = Pe(38361),
+      Ce = Pe(2604),
+      We = Pe(38424);
+    const Ye = "[bloxd-previews]",
+      Te = 0,
+      xe = 1,
+      He = 2,
+      qe = 3,
+      ze = 1,
+      pe = 2,
+      ce = 3,
+      je = 0,
+      se = 1,
+      he = 2;
 
-    function vx(xx) {
-      const Hx = xx,
-        Ox = (0, ax.Q)(xx),
-        rx = (0, ax.l)(xx);
-      return null !== Ox && null !== rx && "function" === typeof Hx.Shx && "function" === typeof Hx.ihx && "function" === typeof Hx.jhx && "function" === typeof Hx.bq ? Hx : null
+    function te(ee) {
+      const Me = ee,
+        Pe = (0, Se.Q)(ee),
+        Be = (0, Se.l)(ee);
+      return null !== Pe && null !== Be && "function" === typeof Me.yEe && "function" === typeof Me.WEe && "function" === typeof Me.xEe && "function" === typeof Me.tC ? Me : null
     }
 
-    function xH() {
-      return Ox(54665)
+    function eM() {
+      return Pe(54945)
     }
-    async function HH(xx, Hx, rx) {
-      var Kx;
-      let hx = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      "lost" === xx && (0, Mx.v)();
-      const Jx = await (0, Mx.M)();
-      if (null === Jx || (0, ax.m)(Jx) || (0, Mx.b)()) return;
-      const tx = "webgpu" === Jx.backend;
-      if (!tx && "lost" !== xx) return;
-      const Sx = tx && (0, Ax.t)(Jx.adapter, null !== rx && void 0 !== rx ? rx : null, "lost" === xx, hx),
-        Dx = null !== (Kx = "lost" === xx ? (0, Px.k)((0, Ix.T)() ? (0, ax.Q)((0, Ix.B)()) : null) : void 0) && void 0 !== Kx ? Kx : Hx,
-        ox = tx ? (0, ax.eb)(xx, void 0, (0, Px.d)(Dx)) : (0, fx.q)() ? null : fx.g;
-      if (null === ox) {
-        (0, Mx.n)();
+    async function MM(ee, Me, Be) {
+      var fe;
+      let Ee = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      "lost" === ee && (0, we.v)();
+      const Qe = await (0, we.K)();
+      if (null === Qe || (0, Se.p)(Qe) || (0, we.b)()) return;
+      const Fe = "webgpu" === Qe.backend;
+      if (!Fe && "lost" !== ee) return;
+      const ge = Fe && (0, Re.o)(Qe.adapter, null !== Be && void 0 !== Be ? Be : null, "lost" === ee, Ee),
+        Ue = null !== (fe = "lost" === ee ? (0, re.m)((0, de.V)() ? (0, Se.Q)((0, de.C)()) : null) : void 0) && void 0 !== fe ? fe : Me,
+        Ke = Fe ? (0, Se.db)(ee, void 0, (0, re.e)(Ue)) : (0, ue.q)() ? null : ue.f;
+      if (null === Ke) {
+        (0, we.p)();
         try {
-          await async function(xx, Hx, rx, Kx, hx) {
+          await async function(ee, Me, Be, fe, Ee) {
             let {
-              restoreLost: Jx,
-              adapterRemembered: tx
-            } = hx;
-            const Sx = (0, Ix.T)(),
+              restoreLost: Qe,
+              adapterRemembered: Fe
+            } = Ee;
+            const ge = (0, de.V)(),
               {
-                flushCrashReports: Dx,
-                reportRenderReload: ox
-              } = await Promise.resolve().then((() => Ox(38528)));
-            ox(xx.backend, Kx, cx(Sx ? (0, Ix.B)() : null), {
+                flushCrashReports: Ue,
+                reportRenderReload: Ke
+              } = await Promise.resolve().then((() => Pe(38640)));
+            Ke(ee.backend, fe, Ne(ge ? (0, de.C)() : null), {
               from: "home",
-              cause: Hx,
-              restoreLost: Jx,
-              adapterRemembered: tx,
-              ...OH(xx, Hx, rx)
-            }), await Dx(mx.b)
-          }(Jx, xx, Dx, null !== rx && void 0 !== rx ? rx : "start_failed" === xx ? 0 : 1, {
-            restoreLost: hx,
-            adapterRemembered: Sx
+              cause: Me,
+              restoreLost: Qe,
+              adapterRemembered: Fe,
+              ...PM(ee, Me, Be)
+            }), await Ue(Xe.e)
+          }(Qe, ee, Ue, null !== Be && void 0 !== Be ? Be : "start_failed" === ee ? 0 : 1, {
+            restoreLost: Ee,
+            adapterRemembered: ge
           })
-        } catch (Xx) {
-          console.warn(`${Ux} ${Jx.backend} failed at home (${xx}), and its report couldn't be sent`, Xx)
-        }(0, mx.e)()
+        } catch (ie) {
+          console.warn(`${Ye} ${Qe.backend} failed at home (${ee}), and its report couldn't be sent`, ie)
+        }(0, Xe.k)()
       } else {
-        var ix;
-        const Hx = OH(Jx, xx, Dx),
-          rx = `${tx?"WebGPU":"WebGL"} failed at home (${xx}${void 0===Hx.error?"":`: ${Hx.error instanceof Error?Hx.error.message:(0,px.h)(Hx.error)}`}) and ${ox}`;
-        console.warn(`${Ux} ${rx}: the previews stop`, null !== (ix = Hx.error) && void 0 !== ix ? ix : ""), (0, Mx.o)({
-          why: rx,
-          webgpu: tx
+        var ke;
+        const Me = PM(Qe, ee, Ue),
+          Be = `${Fe?"WebGPU":"WebGL"} failed at home (${ee}${void 0===Me.error?"":`: ${Me.error instanceof Error?Me.error.message:(0,Le.k)(Me.error)}`}) and ${Ke}`;
+        console.warn(`${Ye} ${Be}: the previews stop`, null !== (ke = Me.error) && void 0 !== ke ? ke : ""), (0, we.q)({
+          why: Be,
+          webgpu: Fe
         });
         try {
           const {
-            countRenderLost: rx
-          } = await Promise.resolve().then((() => Ox(38528)));
-          rx(xx, Hx.error, Hx.context)
-        } catch (jx) {
-          console.warn(`${Ux} ${Jx.backend} failed at home (${xx}), and its count couldn't be sent`, jx)
+            countRenderLost: Be
+          } = await Promise.resolve().then((() => Pe(38640)));
+          Be(ee, Me.error, Me.context)
+        } catch (me) {
+          console.warn(`${Ye} ${Qe.backend} failed at home (${ee}), and its count couldn't be sent`, me)
         }
       }
     }
 
-    function OH(xx, Hx, Ox) {
+    function PM(ee, Me, Pe) {
       let {
-        adapter: rx
-      } = xx;
+        adapter: Be
+      } = ee;
       return {
-        error: Ox,
+        error: Pe,
         context: {
-          adapter: rx,
-          boundAtMs: "start_failed" === Hx ? null : (0, Mx.J)(),
-          indirectHangs: (0, Mx.z)(),
-          restoresSkipped: (0, Mx.K)()
+          adapter: Be,
+          boundAtMs: "start_failed" === Me ? null : (0, we.G)(),
+          indirectHangs: (0, we.y)(),
+          restoresSkipped: (0, we.I)()
         }
       }
     }
-    async function rH(xx) {
-      if (!(0, Ix.T)()) {
-        await (null === xx || void 0 === xx ? void 0 : xx("renderer pick", {
+    async function BM(ee) {
+      if (!(0, de.V)()) {
+        await (null === ee || void 0 === ee ? void 0 : ee("renderer pick", {
           longStep: !0
         }));
-        const Hx = await (0, Mx.M)();
-        if (null === Hx || (0, ax.m)(Hx)) return null;
-        const Ox = await Hx.load();
-        if (await (null === xx || void 0 === xx ? void 0 : xx("renderer instantiation", {
+        const Me = await (0, we.K)();
+        if (null === Me || (0, Se.p)(Me)) return null;
+        const Pe = await Me.load();
+        if (await (null === ee || void 0 === ee ? void 0 : ee("renderer instantiation", {
             longStep: !0
-          })), await (0, Qx.e)(Ox), !(0, Ix.T)()) return null
+          })), await (0, Je.e)(Pe), !(0, de.V)()) return null
       }
-      return vx((0, Ix.B)())
+      return te((0, de.C)())
     }
-    class KH {
-      constructor(xx, Hx, Ox, rx, Kx, hx) {
-        this.page = xx, this.host = Hx, this.id = Ox, this.canvas = rx, this.size = Kx, this.models = void 0, this.images = void 0, this.write = void 0, this.outcomes = [], this.closed = !1, this.quiet = 0, this.settled = [];
-        const cx = {
-            ...hx.images,
-            glbUrl: xx => {
-              var Hx;
-              return null !== (Hx = this.models.drawnUrl(xx)) && void 0 !== Hx ? Hx : hx.images.glbUrl(xx)
+    class fM {
+      constructor(ee, Me, Pe, Be, fe, Ee) {
+        this.page = ee, this.host = Me, this.id = Pe, this.canvas = Be, this.size = fe, this.models = void 0, this.images = void 0, this.write = void 0, this.outcomes = [], this.closed = !1, this.quiet = 0, this.settled = [];
+        const Ne = {
+            ...Ee.images,
+            glbUrl: ee => {
+              var Me;
+              return null !== (Me = this.models.drawnUrl(ee)) && void 0 !== Me ? Me : Ee.images.glbUrl(ee)
             }
           },
-          Jx = Hx => xx.modelFile(Hx);
-        this.images = new zx.f(cx, (xx => {
-          console.warn(`${Ux} image ${xx.key.kind}:${xx.key.index}:${xx.key.word} failed`, xx.error)
+          Qe = Me => ee.modelFile(Me);
+        this.images = new Ie.d(Ne, (ee => {
+          console.warn(`${Ye} image ${ee.key.kind}:${ee.key.index}:${ee.key.word} failed`, ee.error)
         }), {
-          fetchFile: Jx,
-          fetchImage: Hx => xx.imageFile(Hx)
-        }), xx.startModels(), this.models = new Yx.e(hx.files, ((Hx, Ox) => xx.buildModel(Hx, Ox)), (xx => {
-          console.warn(`${Ux} model file ${xx.file} (${xx.url}) failed`, xx.error)
+          fetchFile: Qe,
+          fetchImage: Me => ee.imageFile(Me)
+        }), ee.startModels(), this.models = new be.g(Ee.files, ((Me, Pe) => ee.buildModel(Me, Pe)), (ee => {
+          console.warn(`${Ye} model file ${ee.file} (${ee.url}) failed`, ee.error)
         }), {
-          fetchFile: Jx,
-          onWritten: (xx, Hx) => {
-            this.images.glbWritten(xx, Hx)
+          fetchFile: Qe,
+          onWritten: (ee, Me) => {
+            this.images.glbWritten(ee, Me)
           },
-          onTaken: (xx, Hx) => {
-            this.images.glbTaken(xx, Hx)
+          onTaken: (ee, Me) => {
+            this.images.glbTaken(ee, Me)
           }
-        }), this.write = (xx, Hx, Ox) => {
+        }), this.write = (ee, Me, Pe) => {
           if (this.closed) return !0;
-          if (xx === Yx.c) {
-            const xx = new DataView(Ox.buffer, Ox.byteOffset, ux.d),
-              rx = xx.getUint32(0, !0),
-              Kx = xx.getUint32(ux.e, !0),
-              hx = this.page.hostCall(yx, (() => this.host.vcx(this.id, rx, Hx, Ox.subarray(ux.d))));
-            return this.outcomes.push([Kx, hx]), !0
+          if (ee === be.b) {
+            const ee = new DataView(Pe.buffer, Pe.byteOffset, ne.e),
+              Be = ee.getUint32(0, !0),
+              fe = ee.getUint32(ne.g, !0),
+              Ee = this.page.hostCall(he, (() => this.host.DQe(this.id, Be, Me, Pe.subarray(ne.e))));
+            return this.outcomes.push([fe, Ee]), !0
           }
-          return xx === zx.c && (this.page.hostCall(void 0, (() => {
-            this.host.HJx(this.id, Ox)
+          return ee === Ie.b && (this.page.hostCall(void 0, (() => {
+            this.host.vQe(this.id, Pe)
           })), !0)
         }
       }
@@ -475,94 +475,94 @@ export const modules = {
       get isStopped() {
         return this.page.isStopped
       }
-      resize(xx, Hx, Ox, rx) {
+      resize(ee, Me, Pe, Be) {
         if (this.closed) return;
-        const [Kx, hx] = (0, Rx.i)(xx, Hx, this.page.dpr(), Ox, rx);
-        Kx === this.size[0] && hx === this.size[1] || (this.size = [Kx, hx], this.page.hostCall(void 0, (() => {
-          this.host.resize(this.id, Kx, hx)
+        const [fe, Ee] = (0, We.d)(ee, Me, this.page.dpr(), Pe, Be);
+        fe === this.size[0] && Ee === this.size[1] || (this.size = [fe, Ee], this.page.hostCall(void 0, (() => {
+          this.host.resize(this.id, fe, Ee)
         })))
       }
-      setMob(xx, Hx, Ox, rx) {
-        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.JJx(this.id, xx, Hx, Ox, rx))))
+      setMob(ee, Me, Pe, Be) {
+        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.XQe(this.id, ee, Me, Pe, Be))))
       }
-      setPet(xx, Hx, Ox, rx) {
-        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.DJx(this.id, xx, Hx, Ox, rx))))
+      setPet(ee, Me, Pe, Be) {
+        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.VQe(this.id, ee, Me, Pe, Be))))
       }
-      setPlayer(xx, Hx, Ox) {
-        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.KJx(this.id, xx, Hx, Ox))))
+      setPlayer(ee, Me, Pe) {
+        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.aQe(this.id, ee, Me, Pe))))
       }
-      setCompanions(xx) {
-        var Hx;
+      setCompanions(ee) {
+        var Me;
         let {
-          pet: Ox,
-          aura: rx
-        } = xx;
+          pet: Pe,
+          aura: Be
+        } = ee;
         if (this.closed) return;
-        const Kx = null !== (Hx = null === Ox || void 0 === Ox ? void 0 : Ox.model) && void 0 !== Hx ? Hx : -1,
-          hx = new Float64Array(Ox ? [Ox.scale, ...Ox.offset, Ox.yawOffset, Ox.bobAmplitude, Ox.bobHz] : []),
-          cx = new Float64Array(rx ? [...rx.offset, ...rx.half] : []);
+        const fe = null !== (Me = null === Pe || void 0 === Pe ? void 0 : Pe.model) && void 0 !== Me ? Me : -1,
+          Ee = new Float64Array(Pe ? [Pe.scale, ...Pe.offset, Pe.yawOffset, Pe.bobAmplitude, Pe.bobHz] : []),
+          Ne = new Float64Array(Be ? [...Be.offset, ...Be.half] : []);
         this.page.hostCall(void 0, (() => {
-          var xx, Hx;
-          this.host.rJx(this.id, Kx, hx, null !== (xx = null === Ox || void 0 === Ox ? void 0 : Ox.flyClip) && void 0 !== xx ? xx : "", null !== (Hx = null === rx || void 0 === rx ? void 0 : rx.opts) && void 0 !== Hx ? Hx : "", cx)
+          var ee, Me;
+          this.host.AQe(this.id, fe, Ee, null !== (ee = null === Pe || void 0 === Pe ? void 0 : Pe.flyClip) && void 0 !== ee ? ee : "", null !== (Me = null === Be || void 0 === Be ? void 0 : Be.opts) && void 0 !== Me ? Me : "", Ne)
         }))
       }
-      setNametag(xx, Hx, Ox) {
+      setNametag(ee, Me, Pe) {
         this.closed || this.page.hostCall(void 0, (() => {
-          this.host.tJx(this.id, xx, Hx, Ox)
+          this.host.lQe(this.id, ee, Me, Pe)
         }))
       }
-      setFigure(xx, Hx, Ox, rx) {
-        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.hJx(this.id, xx, Hx, Ox, rx))))
+      setFigure(ee, Me, Pe, Be) {
+        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.oQe(this.id, ee, Me, Pe, Be))))
       }
       replay() {
         return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.replay(this.id))))
       }
       get orbit() {
         if (this.closed) return null;
-        const xx = this.page.hostCall(null, (() => this.host.orbit(this.id)));
-        return null === xx || xx.length < 3 ? null : {
-          alpha: xx[0],
-          beta: xx[1],
-          radius: xx[2]
+        const ee = this.page.hostCall(null, (() => this.host.orbit(this.id)));
+        return null === ee || ee.length < 3 ? null : {
+          alpha: ee[0],
+          beta: ee[1],
+          radius: ee[2]
         }
       }
-      setOrbit(xx) {
+      setOrbit(ee) {
         let {
-          alpha: Hx,
-          beta: Ox,
-          radius: rx
-        } = xx;
+          alpha: Me,
+          beta: Pe,
+          radius: Be
+        } = ee;
         this.closed || this.page.hostCall(void 0, (() => {
-          this.host.SJx(this.id, Hx, Ox, rx)
+          this.host.GQe(this.id, Me, Pe, Be)
         }))
       }
       untilSettled() {
-        return this.closed || this.page.isStopped ? Promise.resolve() : (this.quiet = 0, new Promise((xx => {
-          this.settled.push(xx)
+        return this.closed || this.page.isStopped ? Promise.resolve() : (this.quiet = 0, new Promise((ee => {
+          this.settled.push(ee)
         })))
       }
       packChanged() {
-        this.quiet = 0, this.models.refresh(), (0, Gx.j)(this.images)
+        this.quiet = 0, this.models.refresh(), (0, ae.i)(this.images)
       }
       feed() {
         this.models.drain(this.write);
-        for (const [xx, Hx] of this.outcomes) {
-          const Ox = Hx === Cx ? [] : [Hx === kx ? xx : (xx | Yx.d) >>> 0];
-          this.models.taken(xx, Ox)
+        for (const [ee, Me] of this.outcomes) {
+          const Pe = Me === je ? [] : [Me === se ? ee : (ee | be.e) >>> 0];
+          this.models.taken(ee, Pe)
         }
         this.outcomes.length = 0, this.images.drain(this.write)
       }
-      collect(xx) {
-        let Hx = !1;
-        if (xx) {
-          const xx = this.host.XJx(this.id);
-          for (const Hx of xx) this.models.request(Hx);
-          const Ox = this.host.iJx(this.id);
-          Ox.length > 0 && this.images.onEvent(Ox), Hx = xx.length > 0 || Ox.length > 0
+      collect(ee) {
+        let Me = !1;
+        if (ee) {
+          const ee = this.host.CQe(this.id);
+          for (const Me of ee) this.models.request(Me);
+          const Pe = this.host.LQe(this.id);
+          Pe.length > 0 && this.images.onEvent(Pe), Me = ee.length > 0 || Pe.length > 0
         }
-        const Ox = this.page.modelsUnavailable ? 0 : this.models.asking + this.models.unanswered,
-          rx = Hx || Ox > 0 || this.images.waiting > 0 || this.images.inFlight > 0;
-        this.quiet = rx ? 0 : this.quiet + 1, this.quiet >= 3 && this.resolveSettled()
+        const Pe = this.page.modelsUnavailable ? 0 : this.models.asking + this.models.unanswered,
+          Be = Me || Pe > 0 || this.images.waiting > 0 || this.images.inFlight > 0;
+        this.quiet = Be ? 0 : this.quiet + 1, this.quiet >= 3 && this.resolveSettled()
       }
       close() {
         this.closed || (this.closed = !0, this.page.closePreview(this), this.resolveSettled())
@@ -570,313 +570,313 @@ export const modules = {
       abandon() {
         this.resolveSettled()
       }
-      dispose(xx) {
+      dispose(ee) {
         this.page.hostCall(void 0, (() => {
-          const Hx = this.host.close(this.id);
-          Hx.length > 0 && this.images.onEvent(Hx), this.page.isTrapped || xx.jhx(this.id)
+          const Me = this.host.close(this.id);
+          Me.length > 0 && this.images.onEvent(Me), this.page.isTrapped || ee.xEe(this.id)
         })), this.images.dispose(), this.canvas.remove()
       }
       resolveSettled() {
-        const xx = this.settled;
+        const ee = this.settled;
         this.settled = [];
-        for (const Hx of xx) Hx()
+        for (const Me of ee) Me()
       }
     }
-    class hH {
-      constructor(xx) {
-        this.deps = xx, this.module = null, this.host = null, this.opening = null, this.pageCanvas = null, this.samples = 1, this.binding = null, this.sessionEnds = 0, this.lastEndReturned = !0, this.previews = new Map, this.nextId = 1, this.frameId = null, this.stopped = !1, this.loggedErrors = new Set, this.modelsListener = {
-          onUnavailable: xx => {
-            this.modelsFailed(xx)
+    class EM {
+      constructor(ee) {
+        this.deps = ee, this.module = null, this.host = null, this.opening = null, this.pageCanvas = null, this.samples = 1, this.binding = null, this.sessionEnds = 0, this.lastEndReturned = !0, this.previews = new Map, this.nextId = 1, this.frameId = null, this.stopped = !1, this.loggedErrors = new Set, this.modelsListener = {
+          onUnavailable: ee => {
+            this.modelsFailed(ee)
           },
-          onWorkerLost: xx => {
-            this.loggedErrors.has("modelWorker") || (this.loggedErrors.add("modelWorker"), console.warn(`${Ux} a model worker was lost: ${xx}`))
+          onWorkerLost: ee => {
+            this.loggedErrors.has("modelWorker") || (this.loggedErrors.add("modelWorker"), console.warn(`${Ye} a model worker was lost: ${ee}`))
           },
           onModuleRetry: () => {}
-        }, this.modelsRestarted = !1, this.costs = [], this.models = null, this.unavailable = !1, this.animations = null, this.animationTable = null, this.moduleLoad = null, this.prefetched = !1, this.prefetchedFiles = new Map, this.shaderPackArgs = null, this.eI = {
-          setShaderPack: (xx, Hx, Ox, rx, Kx) => (this.shaderPackArgs = [xx, Hx, Ox, rx, Kx], this.handOverShaderPack(), !0)
-        }, this.frame = xx => {
+        }, this.modelsRestarted = !1, this.costs = [], this.models = null, this.unavailable = !1, this.animations = null, this.animationTable = null, this.moduleLoad = null, this.prefetched = !1, this.prefetchedFiles = new Map, this.shaderPackArgs = null, this.rd = {
+          setShaderPack: (ee, Me, Pe, Be, fe) => (this.shaderPackArgs = [ee, Me, Pe, Be, fe], this.handOverShaderPack(), !0)
+        }, this.frame = ee => {
           this.frameId = null;
-          const Hx = this.host;
-          if (null !== Hx && 0 !== this.previews.size && !this.settleIfTrapped() && !this.stopped)
-            if (this.deps.frameDue(xx)) try {
-              this.drawFrame(Hx, xx)
-            } catch (Ox) {
-              if (!this.stopIfTrapped(Ox) && (this.stop(), (0, ax.q)(Ox))) return void this.deps.onRenderFailed("frames_refused", Ox);
-              console.warn(`${Ux} the previews stopped: their frame threw`, Ox)
+          const Me = this.host;
+          if (null !== Me && 0 !== this.previews.size && !this.settleIfTrapped() && !this.stopped)
+            if (this.deps.frameDue(ee)) try {
+              this.drawFrame(Me, ee)
+            } catch (Pe) {
+              if (!this.stopIfTrapped(Pe) && (this.stop(), (0, Se.r)(Pe))) return void this.deps.onRenderFailed("frames_refused", Pe);
+              console.warn(`${Ye} the previews stopped: their frame threw`, Pe)
             } else this.startFrames()
-        }, xx.pack.onChange((() => {
+        }, ee.pack.onChange((() => {
           this.packChanged()
-        })), xx.game.onGameChange((() => {
+        })), ee.game.onGameChange((() => {
           this.tellInGame()
         }))
       }
       packChanged() {
         if (!this.stopped)
-          for (const xx of this.previews.values()) xx.packChanged()
+          for (const ee of this.previews.values()) ee.packChanged()
       }
       dpr() {
         return this.deps.dpr()
       }
       get sessionBound() {
-        var xx, Hx;
-        return null !== (xx = null === (Hx = this.host) || void 0 === Hx ? void 0 : Hx.attached()) && void 0 !== xx && xx
+        var ee, Me;
+        return null !== (ee = null === (Me = this.host) || void 0 === Me ? void 0 : Me.attached()) && void 0 !== ee && ee
       }
       get open() {
         return this.previews.size
       }
       get frameCostMs() {
-        return 0 === this.costs.length ? 0 : this.costs.reduce(((xx, Hx) => xx + Hx), 0) / this.costs.length
+        return 0 === this.costs.length ? 0 : this.costs.reduce(((ee, Me) => ee + Me), 0) / this.costs.length
       }
-      async bindSession(xx, Hx, Ox) {
-        const rx = this.binding,
-          Kx = this.sessionEnds;
+      async bindSession(ee, Me, Pe) {
+        const Be = this.binding,
+          fe = this.sessionEnds;
         try {
-          const hx = this.hostOf(xx);
-          if (!hx.xJx()) {
-            const Hx = (0, nx.f)().sampleCount,
-              cx = await Ox(Hx);
-            if (this.sessionEnds !== Kx) return this.keepRendererOfEndedSession(xx, hx, cx, Hx, rx), Hx;
-            if (!hx.mcx(cx)) throw new Error("the page has a renderer already");
-            (0, Mx.s)(performance.now()), this.samples = Hx, (0, lx.g)((0, ax.l)(xx))
+          const Ee = this.hostOf(ee);
+          if (!Ee.bQe()) {
+            const Me = (0, Ge.d)().sampleCount,
+              Ne = await Pe(Me);
+            if (this.sessionEnds !== fe) return this.keepRendererOfEndedSession(ee, Ee, Ne, Me, Be), Me;
+            if (!Ee.QQe(Ne)) throw new Error("the page has a renderer already");
+            (0, we.s)(performance.now()), this.samples = Me, (0, Ve.g)((0, Se.l)(ee))
           }
-          if (!hx.attach(Hx)) throw new Error("the page's renderer is lent to another session");
+          if (!Ee.attach(Me)) throw new Error("the page's renderer is lent to another session");
           return this.samples
         } finally {
-          this.binding === rx && this.endBinding()
+          this.binding === Be && this.endBinding()
         }
       }
-      keepRendererOfEndedSession(xx, Hx, Ox, rx, Kx) {
-        if (!this.lastEndReturned || null !== this.binding && this.binding !== Kx) try {
-          Ox.free()
-        } catch (hx) {
-          console.warn(`${Ux} an ended session's renderer didn't free`, hx)
-        } else Hx.mcx(Ox) && ((0, Mx.s)(performance.now()), this.samples = rx, (0, lx.g)(this.registryOf(xx)))
+      keepRendererOfEndedSession(ee, Me, Pe, Be, fe) {
+        if (!this.lastEndReturned || null !== this.binding && this.binding !== fe) try {
+          Pe.free()
+        } catch (Ee) {
+          console.warn(`${Ye} an ended session's renderer didn't free`, Ee)
+        } else Me.QQe(Pe) && ((0, we.s)(performance.now()), this.samples = Be, (0, Ve.g)(this.registryOf(ee)))
       }
       async beginSession() {
-        var xx;
-        let Hx = () => {};
-        const Ox = new Promise((xx => {
-          Hx = xx
+        var ee;
+        let Me = () => {};
+        const Pe = new Promise((ee => {
+          Me = ee
         }));
         this.binding = {
-          done: Ox,
-          release: Hx
-        }, await (null === (xx = this.opening) || void 0 === xx ? void 0 : xx.catch((() => null)));
-        const rx = this.pageCanvas;
-        return this.pageCanvas = null, rx
+          done: Pe,
+          release: Me
+        }, await (null === (ee = this.opening) || void 0 === ee ? void 0 : ee.catch((() => null)));
+        const Be = this.pageCanvas;
+        return this.pageCanvas = null, Be
       }
-      endSession(xx) {
-        var Hx, Ox;
-        if (this.sessionEnds++, this.lastEndReturned = xx, this.endBinding(), xx) {
+      endSession(ee) {
+        var Me, Pe;
+        if (this.sessionEnds++, this.lastEndReturned = ee, this.endBinding(), ee) {
           try {
-            var rx;
-            null === (rx = this.host) || void 0 === rx || rx.detach()
-          } catch (Kx) {
-            return void console.warn(`${Ux} the session's core kept the page's renderer`, Kx)
-          }!0 === (null === (Hx = this.host) || void 0 === Hx ? void 0 : Hx.attached()) && console.warn(`${Ux} the session's core kept the page's renderer: it ended inside its frame`), null !== this.module && !0 === (null === (Ox = this.host) || void 0 === Ox ? void 0 : Ox.xJx()) && (0, lx.g)(this.registryOf(this.module))
+            var Be;
+            null === (Be = this.host) || void 0 === Be || Be.detach()
+          } catch (fe) {
+            return void console.warn(`${Ye} the session's core kept the page's renderer`, fe)
+          }!0 === (null === (Me = this.host) || void 0 === Me ? void 0 : Me.attached()) && console.warn(`${Ye} the session's core kept the page's renderer: it ended inside its frame`), null !== this.module && !0 === (null === (Pe = this.host) || void 0 === Pe ? void 0 : Pe.bQe()) && (0, Ve.g)(this.registryOf(this.module))
         }
       }
       endBinding() {
-        var xx;
-        null === (xx = this.binding) || void 0 === xx || xx.release(), this.binding = null
+        var ee;
+        null === (ee = this.binding) || void 0 === ee || ee.release(), this.binding = null
       }
-      async openPreview(xx, Hx, Ox, rx) {
-        const Kx = await this.renderingHost(),
-          hx = this.module;
-        if (null === Kx || null === hx) throw new Error("this page can't draw previews: it has no renderer build");
-        if (this.animations ??= this.loadAnimations(Kx), this.deps.pack.wanted(), this.isStopped) throw new Error("the previews stopped");
+      async openPreview(ee, Me, Pe, Be) {
+        const fe = await this.renderingHost(),
+          Ee = this.module;
+        if (null === fe || null === Ee) throw new Error("this page can't draw previews: it has no renderer build");
+        if (this.animations ??= this.loadAnimations(fe), this.deps.pack.wanted(), this.isStopped) throw new Error("the previews stopped");
         this.guarded((() => {
-          this.deps.provideBuiltInAnimationPack(hx)
+          this.deps.provideBuiltInAnimationPack(Ee)
         }));
-        const cx = this.nextId++,
-          Jx = this.deps.createCanvas(),
-          [tx, Sx] = (0, Rx.i)(Hx, Ox, this.deps.dpr(), rx);
-        Jx.width = tx, Jx.height = Sx;
-        if (!this.guarded((() => (hx.ihx(cx, Jx), Kx.open(cx, tx, Sx, xx))))) throw this.hostCall(void 0, (() => {
-          hx.jhx(cx)
+        const Ne = this.nextId++,
+          Qe = this.deps.createCanvas(),
+          [Fe, ge] = (0, We.d)(Me, Pe, this.deps.dpr(), Be);
+        Qe.width = Fe, Qe.height = ge;
+        if (!this.guarded((() => (Ee.WEe(Ne, Qe), fe.open(Ne, Fe, ge, ee))))) throw this.hostCall(void 0, (() => {
+          Ee.xEe(Ne)
         })), new Error("the page's renderer is lent to a session that is running");
         this.restartModelsIfFailed();
-        const Dx = new KH(this, Kx, cx, Jx, [tx, Sx], this.deps);
-        return this.previews.set(cx, Dx), this.startFrames(), Dx
+        const Ue = new fM(this, fe, Ne, Qe, [Fe, ge], this.deps);
+        return this.previews.set(Ne, Ue), this.startFrames(), Ue
       }
-      prefetch(xx) {
+      prefetch(ee) {
         if (this.prefetched || !this.mayPrefetch) return;
         this.prefetched = !0;
-        (null === this.module ? this.loadModule(xx) : Promise.resolve(this.module)).then((async Hx => {
-          null !== Hx && (await (null === xx || void 0 === xx ? void 0 : xx("preview workers and files")), this.mayPrefetch && (this.startModels(), this.fetchAnimationTable().catch((() => {})), this.prefetchPlayerFiles()))
+        (null === this.module ? this.loadModule(ee) : Promise.resolve(this.module)).then((async Me => {
+          null !== Me && (await (null === ee || void 0 === ee ? void 0 : ee("preview workers and files")), this.mayPrefetch && (this.startModels(), this.fetchAnimationTable().catch((() => {})), this.prefetchPlayerFiles()))
         }), (() => {}))
       }
-      modelFile(xx) {
-        return this.prefetchedOr(xx, this.deps.fetchModel)
+      modelFile(ee) {
+        return this.prefetchedOr(ee, this.deps.fetchModel)
       }
-      imageFile(xx) {
-        return this.prefetchedOr(xx, rx.B)
+      imageFile(ee) {
+        return this.prefetchedOr(ee, Be.C)
       }
-      prefetchedOr(xx, Hx) {
-        const Ox = this.prefetchedFiles.get(xx);
-        return void 0 === Ox ? Hx(xx) : Ox.catch((() => Hx(xx)))
+      prefetchedOr(ee, Me) {
+        const Pe = this.prefetchedFiles.get(ee);
+        return void 0 === Pe ? Me(ee) : Pe.catch((() => Me(ee)))
       }
       async prefetchPlayerFiles() {
-        const xx = this.deps.playerFile().then((xx => this.deps.files.url(xx))),
-          Hx = await Promise.all([xx, this.deps.images.lifeformAtlasUrl(Gx.e)]).catch((() => null));
-        if (null === Hx) return;
-        const [Ox, rx] = Hx, Kx = (xx, Hx) => {
-          if (null === xx) return;
-          const Ox = Hx(xx);
-          this.prefetchedFiles.set(xx, Ox), Ox.catch((() => {
-            this.prefetchedFiles.delete(xx)
+        const ee = this.deps.playerFile().then((ee => this.deps.files.url(ee))),
+          Me = await Promise.all([ee, this.deps.images.lifeformAtlasUrl(ae.b)]).catch((() => null));
+        if (null === Me) return;
+        const [Pe, Be] = Me, fe = (ee, Me) => {
+          if (null === ee) return;
+          const Pe = Me(ee);
+          this.prefetchedFiles.set(ee, Pe), Pe.catch((() => {
+            this.prefetchedFiles.delete(ee)
           }))
         };
-        Kx(Ox, (xx => this.modelFile(xx))), Kx(rx, (xx => this.imageFile(xx)))
+        fe(Pe, (ee => this.modelFile(ee))), fe(Be, (ee => this.imageFile(ee)))
       }
-      loadModule(xx) {
-        return this.moduleLoad ??= this.deps.loadModule(xx).then((xx => (null === xx && (this.moduleLoad = null), xx)), (xx => {
-          throw this.moduleLoad = null, xx
+      loadModule(ee) {
+        return this.moduleLoad ??= this.deps.loadModule(ee).then((ee => (null === ee && (this.moduleLoad = null), ee)), (ee => {
+          throw this.moduleLoad = null, ee
         })), this.moduleLoad
       }
       fetchAnimationTable() {
-        return this.animationTable ??= this.deps.fetchAnimations().catch((xx => {
-          throw this.animationTable = null, xx
+        return this.animationTable ??= this.deps.fetchAnimations().catch((ee => {
+          throw this.animationTable = null, ee
         })), this.animationTable
       }
       get modelsUnavailable() {
         return this.unavailable
       }
       startModels() {
-        this.models ??= this.deps.startModels(this.modelsListener).catch((xx => (this.modelsFailed(xx), () => new Promise((() => {})))))
+        this.models ??= this.deps.startModels(this.modelsListener).catch((ee => (this.modelsFailed(ee), () => new Promise((() => {})))))
       }
-      buildModel(xx, Hx) {
-        return this.startModels(), this.models.then((Ox => Ox(xx, Hx))).then((xx => this.unavailable ? new Promise((() => {})) : xx))
+      buildModel(ee, Me) {
+        return this.startModels(), this.models.then((Pe => Pe(ee, Me))).then((ee => this.unavailable ? new Promise((() => {})) : ee))
       }
       restartModelsIfFailed() {
         this.unavailable && !this.modelsRestarted && 0 === this.previews.size && (this.modelsRestarted = !0, this.models = null, this.unavailable = !1, this.startModels())
       }
-      modelsFailed(xx) {
-        this.unavailable = !0, this.loggedErrors.has("models") || (this.loggedErrors.add("models"), console.warn(`${Ux} the model workers didn't start: models won't draw in the previews`, xx))
+      modelsFailed(ee) {
+        this.unavailable = !0, this.loggedErrors.has("models") || (this.loggedErrors.add("models"), console.warn(`${Ye} the model workers didn't start: models won't draw in the previews`, ee))
       }
-      called(xx) {
-        return 0 !== xx && this.logError(xx, 0), xx
+      called(ee) {
+        return 0 !== ee && this.logError(ee, 0), ee
       }
-      closePreview(xx) {
-        this.previews.delete(xx.id), null !== this.module && xx.dispose(this.module), 0 === this.previews.size && null !== this.frameId && (this.deps.cancelFrame(this.frameId), this.frameId = null)
+      closePreview(ee) {
+        this.previews.delete(ee.id), null !== this.module && ee.dispose(this.module), 0 === this.previews.size && null !== this.frameId && (this.deps.cancelFrame(this.frameId), this.frameId = null)
       }
-      hostOf(xx) {
-        if (null !== this.module && this.module !== xx) throw new Error("a second renderer module on one page");
-        return this.module = xx, null === this.host && (this.host = this.guarded((() => new xx.Shx)), this.tellInGame(), this.handOverShaderPack()), this.host
+      hostOf(ee) {
+        if (null !== this.module && this.module !== ee) throw new Error("a second renderer module on one page");
+        return this.module = ee, null === this.host && (this.host = this.guarded((() => new ee.yEe)), this.tellInGame(), this.handOverShaderPack()), this.host
       }
       tellInGame() {
         const {
-          host: xx
+          host: ee
         } = this;
-        null !== xx && this.outsideCall("the game's start or end", (() => {
-          xx.cJx(this.deps.game.inGame())
+        null !== ee && this.outsideCall("the game's start or end", (() => {
+          ee.JQe(this.deps.game.inGame())
         }))
       }
       handOverShaderPack() {
         const {
-          host: xx,
-          shaderPackArgs: Hx
+          host: ee,
+          shaderPackArgs: Me
         } = this;
-        null !== xx && null !== Hx && this.outsideCall("the shader pack's hand-over", (() => {
-          xx.lcx(...Hx) || console.warn(`${Ux} the host refused the shader pack: previews draw without it at home`)
+        null !== ee && null !== Me && this.outsideCall("the shader pack's hand-over", (() => {
+          ee.FQe(...Me) || console.warn(`${Ye} the host refused the shader pack: previews draw without it at home`)
         }))
       }
-      outsideCall(xx, Hx) {
+      outsideCall(ee, Me) {
         try {
-          this.hostCall(void 0, Hx)
-        } catch (Ox) {
-          this.stop(), console.warn(`${Ux} the previews stopped: ${xx} threw`, Ox)
+          this.hostCall(void 0, Me)
+        } catch (Pe) {
+          this.stop(), console.warn(`${Ye} the previews stopped: ${ee} threw`, Pe)
         }
       }
-      async loadAnimations(xx) {
-        const Hx = cx(null),
-          Ox = this.module;
+      async loadAnimations(ee) {
+        const Me = Ne(null),
+          Pe = this.module;
         try {
-          Hx.wasm = null === Ox ? Hx.wasm : this.hostCall(Hx.wasm, (() => Ox.ii()))
+          Me.wasm = null === Pe ? Me.wasm : this.hostCall(Me.wasm, (() => Pe.CK()))
         } catch {}
-        let rx, Kx;
+        let Be, fe;
         try {
-          rx = await this.fetchAnimationTable()
-        } catch (hx) {
+          Be = await this.fetchAnimationTable()
+        } catch (Ee) {
           return void this.deps.onAnimationsFailed({
             stage: "fetch",
-            error: hx
-          }, Hx)
+            error: Ee
+          }, Me)
         }
         if (!this.settleIfTrapped()) {
           try {
-            Kx = xx.OJx(rx)
-          } catch (hx) {
-            if (this.stopIfTrapped(hx)) return;
+            fe = ee.nQe(Be)
+          } catch (Ee) {
+            if (this.stopIfTrapped(Ee)) return;
             return void this.deps.onAnimationsFailed({
               stage: "decode",
-              error: hx
-            }, Hx)
+              error: Ee
+            }, Me)
           }
-          Kx || this.deps.onAnimationsFailed({
+          fe || this.deps.onAnimationsFailed({
             stage: "decode",
             error: null
-          }, Hx)
+          }, Me)
         }
       }
       async renderingHost() {
         if (null !== this.binding && await this.binding.done, this.settleIfTrapped()) return null;
-        const xx = this.host;
-        return null !== xx && this.guarded((() => xx.xJx())) ? xx : (this.opening ??= this.openAtHome().finally((() => {
+        const ee = this.host;
+        return null !== ee && this.guarded((() => ee.bQe())) ? ee : (this.opening ??= this.openAtHome().finally((() => {
           this.opening = null
         })), this.opening)
       }
       async openAtHome() {
-        var xx;
-        const Hx = null !== (xx = this.module) && void 0 !== xx ? xx : await this.loadModule();
-        if (null === Hx) return null;
-        const Ox = this.hostOf(Hx),
-          rx = () => this.guarded((() => Ox.xJx()));
-        if (rx()) return Ox;
-        if (null !== (0, Mx.I)() || (0, Mx.b)()) return null;
-        const Kx = this.deps.createCanvas();
-        Kx.width = 1, Kx.height = 1;
-        const hx = await this.deps.openExtras();
+        var ee;
+        const Me = null !== (ee = this.module) && void 0 !== ee ? ee : await this.loadModule();
+        if (null === Me) return null;
+        const Pe = this.hostOf(Me),
+          Be = () => this.guarded((() => Pe.bQe()));
+        if (Be()) return Pe;
+        if (null !== (0, we.D)() || (0, we.b)()) return null;
+        const fe = this.deps.createCanvas();
+        fe.width = 1, fe.height = 1;
+        const Ee = await this.deps.openExtras();
         if (this.settleIfTrapped()) return null;
-        const cx = (0, nx.f)().sampleCount;
-        let Jx;
+        const Ne = (0, Ge.d)().sampleCount;
+        let Qe;
         try {
-          Jx = await (0, ax.x)(Hx, "previewRenderer", Kx, cx, ex.g, hx)
-        } catch (tx) {
-          throw tx instanceof dx.b ? this.stopForTrap(tx) : (0, ax.u)(tx) && await this.deps.onRenderFailed("start_failed", tx), tx
+          Qe = await (0, Se.x)(Me, "previewRenderer", fe, Ne, ye.d, Ee)
+        } catch (Fe) {
+          throw Fe instanceof Ae.e ? this.stopForTrap(Fe) : (0, Se.u)(Fe) && await this.deps.onRenderFailed("start_failed", Fe), Fe
         }
-        return this.guarded((() => Ox.mcx(Jx))) ? ((0, Mx.s)(performance.now()), this.samples = cx, this.pageCanvas = Kx, (0, lx.g)(this.registryOf(Hx)), Ox) : rx() ? Ox : null
+        return this.guarded((() => Pe.QQe(Qe))) ? ((0, we.s)(performance.now()), this.samples = Ne, this.pageCanvas = fe, (0, Ve.g)(this.registryOf(Me)), Pe) : Be() ? Pe : null
       }
       startFrames() {
         null !== this.frameId || this.isStopped || (this.frameId = this.deps.requestFrame(this.frame))
       }
-      drawFrame(xx, Hx) {
-        for (const cx of this.previews.values()) cx.feed();
+      drawFrame(ee, Me) {
+        for (const Ne of this.previews.values()) Ne.feed();
         if (this.stopped) return;
-        this.module.bq(this.deps.heldLow());
-        const Ox = this.deps.now(),
-          rx = xx.frame(Hx);
-        this.costs.push(this.deps.now() - Ox), this.costs.length > 120 && this.costs.shift();
-        const Kx = 0 !== (256 & rx),
-          hx = 255 & rx;
-        for (const cx of this.previews.values()) {
+        this.module.tC(this.deps.heldLow());
+        const Pe = this.deps.now(),
+          Be = ee.frame(Me);
+        this.costs.push(this.deps.now() - Pe), this.costs.length > 120 && this.costs.shift();
+        const fe = 0 !== (256 & Be),
+          Ee = 255 & Be;
+        for (const Ne of this.previews.values()) {
           if (this.stopped) return;
-          cx.collect(Kx)
+          Ne.collect(fe)
         }
         if (!this.stopped) {
-          if (0 !== (512 & rx) && this.deps.onDrew(), Kx) {
-            const Hx = xx.oJx();
-            for (let xx = 0; xx + 1 < Hx.length; xx += 2) Hx[xx] === Tx.D.RenderDeviceLost && this.deps.onDeviceLost(), this.logError(Hx[xx], Hx[xx + 1])
+          if (0 !== (512 & Be) && this.deps.onDrew(), fe) {
+            const Me = ee.yQe();
+            for (let ee = 0; ee + 1 < Me.length; ee += 2) Me[ee] === Ze.B.RenderDeviceLost && this.deps.onDeviceLost(), this.logError(Me[ee], Me[ee + 1])
           }
-          if (hx !== Bx) {
-            if (hx === Zx) return this.stop(), void this.deps.onFatal(xx.Ccx(), xx.kcx());
-            if (hx === gx) return this.stop(), void console.warn(`${Ux} the previews stopped: the page's renderer went with its session`);
-            (0, Nx.d)(Hx), this.startFrames()
+          if (Ee !== ze) {
+            if (Ee === pe) return this.stop(), void this.deps.onFatal(ee.SQe(), ee.rQe());
+            if (Ee === ce) return this.stop(), void console.warn(`${Ye} the previews stopped: the page's renderer went with its session`);
+            (0, Oe.e)(Me), this.startFrames()
           } else {
-            const Hx = xx.ycx();
+            const Me = ee.IQe();
             this.stop();
-            const Ox = Hx[2] === Tx.Ic.PIPELINE_FAILED ? "pipeline_failed" : "lost";
-            this.deps.onRenderFailed(Ox, void 0, Hx[1], Hx[2] === Tx.Ic.RESTORE_LOST)
+            const Pe = Me[2] === Ze.Mc.PIPELINE_FAILED ? "pipeline_failed" : "lost";
+            this.deps.onRenderFailed(Pe, void 0, Me[1], Me[2] === Ze.Mc.RESTORE_LOST)
           }
         }
       }
@@ -884,136 +884,136 @@ export const modules = {
         return this.stopped || this.isTrapped
       }
       get mayPrefetch() {
-        return !this.isStopped && !(0, Mx.b)() && null === (0, Mx.I)()
+        return !this.isStopped && !(0, we.b)() && null === (0, we.D)()
       }
       get isTrapped() {
-        return null !== this.module && ((0, dx.e)(this.module) || "failed" === (0, Ix.z)())
+        return null !== this.module && ((0, Ae.l)(this.module) || "failed" === (0, de.z)())
       }
-      hostCall(xx, Hx) {
-        if (this.settleIfTrapped()) return xx;
+      hostCall(ee, Me) {
+        if (this.settleIfTrapped()) return ee;
         try {
-          return Hx()
-        } catch (Ox) {
-          if (this.stopIfTrapped(Ox)) return xx;
-          throw Ox
+          return Me()
+        } catch (Pe) {
+          if (this.stopIfTrapped(Pe)) return ee;
+          throw Pe
         }
       }
-      guarded(xx) {
+      guarded(ee) {
         if (this.settleIfTrapped()) throw new Error("the previews stopped: their module trapped");
         try {
-          return xx()
-        } catch (Hx) {
-          throw this.stopIfTrapped(Hx), Hx
+          return ee()
+        } catch (Me) {
+          throw this.stopIfTrapped(Me), Me
         }
       }
-      registryOf(xx) {
+      registryOf(ee) {
         return {
-          ohx: (Hx, Ox) => {
+          CEe: (Me, Pe) => {
             this.hostCall(void 0, (() => {
-              xx.ohx(Hx, Ox)
+              ee.CEe(Me, Pe)
             }))
           },
-          Ihx: Hx => {
+          TEe: Me => {
             this.hostCall(void 0, (() => {
-              xx.Ihx(Hx)
+              ee.TEe(Me)
             }))
           },
-          ...void 0 === xx.Xhx ? {} : {
-            Xhx: (Hx, Ox) => {
+          ...void 0 === ee.YEe ? {} : {
+            YEe: (Me, Pe) => {
               this.hostCall(void 0, (() => {
-                var rx;
-                null === (rx = xx.Xhx) || void 0 === rx || rx.call(xx, Hx, Ox)
+                var Be;
+                null === (Be = ee.YEe) || void 0 === Be || Be.call(ee, Me, Pe)
               }))
             }
           },
-          ...void 0 === xx.Dhx ? {} : {
-            Dhx: Hx => {
+          ...void 0 === ee.LEe ? {} : {
+            LEe: Me => {
               this.hostCall(void 0, (() => {
-                var Ox;
-                null === (Ox = xx.Dhx) || void 0 === Ox || Ox.call(xx, Hx)
+                var Pe;
+                null === (Pe = ee.LEe) || void 0 === Pe || Pe.call(ee, Me)
               }))
             }
           }
         }
       }
       settleIfTrapped() {
-        return !!this.isTrapped && (this.stopped || (this.stop(), (0, lx.g)(null)), !0)
+        return !!this.isTrapped && (this.stopped || (this.stop(), (0, Ve.g)(null)), !0)
       }
-      stopIfTrapped(xx) {
-        return !(null === this.module || !(0, dx.g)(this.module, xx)) && (this.stopForTrap(xx), !0)
+      stopIfTrapped(ee) {
+        return !(null === this.module || !(0, Ae.p)(this.module, ee)) && (this.stopForTrap(ee), !0)
       }
-      stopForTrap(xx) {
-        this.stop(), (0, lx.g)(null), (0, Ex.f)("previews", xx)
+      stopForTrap(ee) {
+        this.stop(), (0, Ve.g)(null), (0, Ce.e)("previews", ee)
       }
       stop() {
         this.stopped = !0;
-        for (const xx of this.previews.values()) xx.abandon()
+        for (const ee of this.previews.values()) ee.abandon()
       }
-      logError(xx, Hx) {
-        const Ox = `${xx}:${Hx}`;
-        this.loggedErrors.has(Ox) || (this.loggedErrors.add(Ox), console.warn(`${Ux} error ${xx} (detail ${Hx})`))
+      logError(ee, Me) {
+        const Pe = `${ee}:${Me}`;
+        this.loggedErrors.has(Pe) || (this.loggedErrors.add(Pe), console.warn(`${Ye} error ${ee} (detail ${Me})`))
       }
     }
-    let cH = null;
+    let NM = null;
 
-    function JH() {
-      return cH ??= new hH(function() {
-        const xx = (0, Fx.l)(jx.clientSideServerUrls.staticUrl, {
-          packUrl: xx => {
-            var Hx, Ox;
-            return null !== (Hx = null === (Ox = Gx.g.current) || void 0 === Ox ? void 0 : Ox.modelUrl(xx)) && void 0 !== Hx ? Hx : null
+    function QM() {
+      return NM ??= new EM(function() {
+        const ee = (0, ve.q)(me.clientSideServerUrls.staticUrl, {
+          packUrl: ee => {
+            var Me, Pe;
+            return null !== (Me = null === (Pe = ae.f.current) || void 0 === Pe ? void 0 : Pe.modelUrl(ee)) && void 0 !== Me ? Me : null
           }
         });
         return {
-          loadModule: rH,
-          startModels: async xx => {
+          loadModule: BM,
+          startModels: async ee => {
             const {
-              pageModelPool: Hx
-            } = await Ox.e(52).then((() => Ox(56046))), {
-              pool: rx
-            } = Hx(xx);
-            return (xx, Hx) => rx.build(xx, Hx)
+              pageModelPool: Me
+            } = await Pe.e(54).then((() => Pe(56358))), {
+              pool: Be
+            } = Me(ee);
+            return (ee, Me) => Be.build(ee, Me)
           },
-          fetchAnimations: async () => Jx(await (0, rx.B)(xH())),
-          playerFile: async () => (await (0, Fx.k)()).PLAYER_FILE,
-          onAnimationsFailed: (xx, Hx) => {
-            tx("previewAnimations", xH(), xx, Hx)
+          fetchAnimations: async () => Qe(await (0, Be.C)(eM())),
+          playerFile: async () => (await (0, ve.o)()).PLAYER_FILE,
+          onAnimationsFailed: (ee, Me) => {
+            Fe("previewAnimations", eM(), ee, Me)
           },
-          provideBuiltInAnimationPack: xx => {
-            ix().provide(xx)
+          provideBuiltInAnimationPack: ee => {
+            ke().provide(ee)
           },
-          openExtras: Mx.B,
-          files: xx,
-          images: (0, Gx.m)((0, zx.m)(xx.url), (() => Gx.g.current)),
-          pack: Gx.g,
-          game: bx.b,
-          fetchModel: xx => (0, Fx.g)(xx),
+          openExtras: we.z,
+          files: ee,
+          images: (0, ae.k)((0, Ie.i)(ee.url), (() => ae.f.current)),
+          pack: ae.f,
+          game: oe.d,
+          fetchModel: ee => (0, ve.j)(ee),
           createCanvas: () => document.createElement("canvas"),
           dpr: () => window.devicePixelRatio,
           now: () => performance.now(),
-          requestFrame: xx => requestAnimationFrame(xx),
-          cancelFrame: xx => {
-            cancelAnimationFrame(xx)
+          requestFrame: ee => requestAnimationFrame(ee),
+          cancelFrame: ee => {
+            cancelAnimationFrame(ee)
           },
-          onRenderFailed: HH,
-          onFatal: (xx, Hx) => {
-            console.error(`${Ux} the previews stopped: renderer error ${xx} (detail ${Hx})`)
+          onRenderFailed: MM,
+          onFatal: (ee, Me) => {
+            console.error(`${Ye} the previews stopped: renderer error ${ee} (detail ${Me})`)
           },
           onDeviceLost: () => {
-            (0, Mx.F)() === sx.c.webgpu && ((0, Px.h)((0, Ix.T)() ? (0, ax.Q)((0, Ix.B)()) : null), Ax.L.lost())
+            (0, we.C)() === le.e.webgpu && ((0, re.f)((0, de.V)() ? (0, Se.Q)((0, de.C)()) : null), Re.E.lost())
           },
           onDrew: () => {
-            Ax.L.drew(), (0, Wx.m)()
+            Re.E.drew(), (0, De.l)()
           },
-          frameDue: Wx.r,
-          heldLow: Wx.p
+          frameDue: De.p,
+          heldLow: De.o
         }
-      }()), cH
+      }()), NM
     }
-    var tH = Ox(722),
-      SH = Ox(41021),
-      DH = Ox(4787);
-    const oH = {
+    var FM = Pe(659),
+      gM = Pe(41247),
+      UM = Pe(4737);
+    const KM = {
       wave: 0,
       clap: 1,
       point: 2,
@@ -1033,340 +1033,340 @@ export const modules = {
       gunReady: 16,
       gunAimed: 17
     };
-    var iH = Ox(41538),
-      XH = Ox(41511),
-      IH = Ox(44509);
-    class jH {
+    var kM = Pe(41747),
+      iM = Pe(41714),
+      dM = Pe(44680);
+    class mM {
       constructor() {
         this.pet = null, this.aura = null, this.companions = {
           pet: null,
           aura: null
         }
       }
-      of(xx, Hx) {
-        const Ox = void 0 === xx ? null : (0, XH.h)(xx),
-          rx = void 0 === Hx ? null : (0, XH.f)(Hx);
-        return Ox === this.pet && rx === this.aura || (this.pet = Ox, this.aura = rx, this.companions = {
-          pet: Ox && NH(Ox),
-          aura: rx && AH(rx)
+      of(ee, Me) {
+        const Pe = void 0 === ee ? null : (0, iM.j)(ee),
+          Be = void 0 === Me ? null : (0, iM.h)(Me);
+        return Pe === this.pet && Be === this.aura || (this.pet = Pe, this.aura = Be, this.companions = {
+          pet: Pe && OM(Pe),
+          aura: Be && RM(Be)
         }), this.companions
       }
     }
 
-    function NH(xx) {
-      var Hx;
-      const Ox = IH.COSMETIC_MODEL_KEYS.get(xx.model);
-      if (void 0 === Ox) return console.warn(`[bloxd-previews] pet model ${xx.model} isn't a Player attachment model`), null;
+    function OM(ee) {
+      var Me;
+      const Pe = dM.COSMETIC_MODEL_KEYS.get(ee.model);
+      if (void 0 === Pe) return console.warn(`[bloxd-previews] pet model ${ee.model} isn't a Player attachment model`), null;
       const {
-        scale: rx,
-        followOffset: Kx,
-        yawOffset: hx,
-        bobAmplitude: cx,
-        bobHz: Jx,
-        clips: tx
-      } = xx;
+        scale: Be,
+        followOffset: fe,
+        yawOffset: Ee,
+        bobAmplitude: Ne,
+        bobHz: Qe,
+        clips: Fe
+      } = ee;
       return {
-        model: Ox,
-        scale: rx,
-        offset: Kx,
-        yawOffset: hx,
-        bobAmplitude: cx,
-        bobHz: Jx,
-        flyClip: null !== (Hx = null === tx || void 0 === tx ? void 0 : tx.fly) && void 0 !== Hx ? Hx : null
+        model: Pe,
+        scale: Be,
+        offset: fe,
+        yawOffset: Ee,
+        bobAmplitude: Ne,
+        bobHz: Qe,
+        flyClip: null !== (Me = null === Fe || void 0 === Fe ? void 0 : Fe.fly) && void 0 !== Me ? Me : null
       }
     }
 
-    function AH(xx) {
+    function RM(ee) {
       const {
-        opts: Hx,
-        half: Ox
-      } = (0, iH.d)(xx);
+        opts: Me,
+        half: Pe
+      } = (0, kM.d)(ee);
       return {
-        opts: JSON.stringify(Hx),
-        offset: xx.offset,
-        half: Ox
+        opts: JSON.stringify(Me),
+        offset: ee.offset,
+        half: Pe
       }
     }
-    var fH = Ox(36025),
-      TH = Ox(38395),
-      aH = Ox(43782);
-    const PH = "[bloxd-previews]",
-      zH = new Uint32Array(5);
+    var uM = Pe(36176),
+      ZM = Pe(38531),
+      SM = Pe(43978);
+    const rM = "[bloxd-previews]",
+      IM = new Uint32Array(5);
 
-    function WH(xx) {
-      return tH.p.indexOf(xx)
+    function DM(ee) {
+      return FM.g.indexOf(ee)
     }
-    const YH = new WeakSet;
+    const bM = new WeakSet;
 
-    function FH(xx) {
-      const Hx = (0, SH.c)(xx),
-        Ox = null === Hx ? -1 : uH(Hx);
-      return -1 !== Ox ? Ox : (YH.has(xx) || (YH.add(xx), console.warn(`${PH} an animation the previews' table lacks: the mob idles instead`)), -1)
-    }
-
-    function uH(xx) {
-      var Hx;
-      return null !== (Hx = oH[xx]) && void 0 !== Hx ? Hx : -1
+    function vM(ee) {
+      const Me = (0, gM.d)(ee),
+        Pe = null === Me ? -1 : nM(Me);
+      return -1 !== Pe ? Pe : (bM.has(ee) || (bM.add(ee), console.warn(`${rM} an animation the previews' table lacks: the mob idles instead`)), -1)
     }
 
-    function dH(xx, Hx) {
+    function nM(ee) {
+      var Me;
+      return null !== (Me = KM[ee]) && void 0 !== Me ? Me : -1
+    }
+
+    function AM(ee, Me) {
       const {
-        canvas: Ox
-      } = Hx;
-      Ox.style.width = "100%", Ox.style.height = "100%", Ox.style.display = "block", xx.appendChild(Ox)
+        canvas: Pe
+      } = Me;
+      Pe.style.width = "100%", Pe.style.height = "100%", Pe.style.display = "block", ee.appendChild(Pe)
     }
 
-    function GH(xx) {
-      const Hx = xx.getBoundingClientRect();
-      return [Hx.width, Hx.height]
+    function aM(ee) {
+      const Me = ee.getBoundingClientRect();
+      return [Me.width, Me.height]
     }
-    class bH {
-      constructor(xx, Hx) {
-        this.preview = xx, this.showView = Hx
+    class oM {
+      constructor(ee, Me) {
+        this.preview = ee, this.showView = Me
       }
-      show(xx) {
-        this.showView(this.preview, xx)
+      show(ee) {
+        this.showView(this.preview, ee)
       }
-      resize(xx, Hx) {
-        this.preview.resize(xx, Hx)
+      resize(ee, Me) {
+        this.preview.resize(ee, Me)
       }
       close() {
         this.preview.close()
       }
     }
-    class MH {
-      constructor(xx) {
-        this.preview = xx, this.ready = void 0, this.dev = void 0, this.built = !1, this.cosmetics = {}, this.emote = null, this.tunings = new jH, this.companions = null, this.nametag = null, this.stopRasteringNametag = null, this.detachControls = void 0, this.detachControls = (0, fH.e)(xx), this.dev = {
-          canvas: () => xx.canvas,
-          captureFrame: Hx => (0, aH.b)((() => xx.isClosed ? null : xx.canvas), Wx.e, Hx),
+    class wM {
+      constructor(ee) {
+        this.preview = ee, this.ready = void 0, this.dev = void 0, this.built = !1, this.cosmetics = {}, this.emote = null, this.tunings = new mM, this.companions = null, this.nametag = null, this.stopRasteringNametag = null, this.detachControls = void 0, this.detachControls = (0, uM.g)(ee), this.dev = {
+          canvas: () => ee.canvas,
+          captureFrame: Me => (0, SM.b)((() => ee.isClosed ? null : ee.canvas), De.b, Me),
           isolateHead: () => {
-            console.warn(`${PH} isolateHead: noa's character preview only`)
+            console.warn(`${rM} isolateHead: noa's character preview only`)
           },
           isolatePet: () => {
-            console.warn(`${PH} isolatePet: noa's character preview only`)
+            console.warn(`${rM} isolatePet: noa's character preview only`)
           },
           fitOutfit: () => {
-            console.warn(`${PH} fitOutfit: noa's character preview only`)
+            console.warn(`${rM} fitOutfit: noa's character preview only`)
           }
-        }, this.apply(), this.ready = xx.untilSettled().then((() => {
-          if (xx.isStopped) throw new Error(`${PH} the previews stopped before the character drew`);
+        }, this.apply(), this.ready = ee.untilSettled().then((() => {
+          if (ee.isStopped) throw new Error(`${rM} the previews stopped before the character drew`);
           this.built = !0
         }))
       }
       isReady() {
         return this.built && !this.preview.isClosed
       }
-      setCosmetic(xx, Hx) {
-        this.cosmetics[xx] = Hx, this.apply()
+      setCosmetic(ee, Me) {
+        this.cosmetics[ee] = Me, this.apply()
       }
-      setNametag(xx) {
-        var Hx;
-        if (this.nametag = xx, null === (Hx = this.stopRasteringNametag) || void 0 === Hx || Hx.call(this), this.stopRasteringNametag = null, null === xx || void 0 === xx || !xx.name) return void this.preview.setNametag("", "null", "null");
-        const Ox = () => {
-          this.preview.setNametag(xx.name, JSON.stringify(xx.nameColour), JSON.stringify(xx.ranks))
+      setNametag(ee) {
+        var Me;
+        if (this.nametag = ee, null === (Me = this.stopRasteringNametag) || void 0 === Me || Me.call(this), this.stopRasteringNametag = null, null === ee || void 0 === ee || !ee.name) return void this.preview.setNametag("", "null", "null");
+        const Pe = () => {
+          this.preview.setNametag(ee.name, JSON.stringify(ee.nameColour), JSON.stringify(ee.ranks))
         };
-        TH.n.untilLoadedFor(xx.name).then((() => {
-          this.nametag !== xx || this.preview.isClosed || (Ox(), this.stopRasteringNametag = (0, TH.j)(Ox))
+        ZM.m.untilLoadedFor(ee.name).then((() => {
+          this.nametag !== ee || this.preview.isClosed || (Pe(), this.stopRasteringNametag = (0, ZM.k)(Pe))
         }))
       }
-      playEmote(xx) {
-        null === xx || xx !== this.emote ? (this.emote = xx, this.apply()) : this.preview.replay()
+      playEmote(ee) {
+        null === ee || ee !== this.emote ? (this.emote = ee, this.apply()) : this.preview.replay()
       }
-      untilDrawn(xx) {
+      untilDrawn(ee) {
         return this.preview.untilSettled()
       }
-      setOrbit(xx) {
+      setOrbit(ee) {
         let {
-          yaw: Hx,
-          pitch: Ox,
-          radius: rx
-        } = xx;
-        const Kx = this.preview.orbit;
-        null !== Kx && this.preview.setOrbit({
-          alpha: Hx,
-          beta: Ox,
-          radius: null !== rx && void 0 !== rx ? rx : Kx.radius
+          yaw: Me,
+          pitch: Pe,
+          radius: Be
+        } = ee;
+        const fe = this.preview.orbit;
+        null !== fe && this.preview.setOrbit({
+          alpha: Me,
+          beta: Pe,
+          radius: null !== Be && void 0 !== Be ? Be : fe.radius
         })
       }
       resetCamera() {}
-      resize(xx, Hx, Ox) {
-        this.preview.resize(xx, Hx, void 0, Ox)
+      resize(ee, Me, Pe) {
+        this.preview.resize(ee, Me, void 0, Pe)
       }
       close() {
-        var xx;
-        null === (xx = this.stopRasteringNametag) || void 0 === xx || xx.call(this), this.detachControls(), this.preview.close()
+        var ee;
+        null === (ee = this.stopRasteringNametag) || void 0 === ee || ee.call(this), this.detachControls(), this.preview.close()
       }
       apply() {
-        var xx;
-        this.preview.setPlayer(JSON.stringify(this.cosmetics), zH, null === (xx = this.emote) ? -1 : uH(xx));
-        const Hx = this.tunings.of(this.cosmetics.pet, this.cosmetics.aura);
-        Hx !== this.companions && (this.companions = Hx, this.preview.setCompanions(Hx))
+        var ee;
+        this.preview.setPlayer(JSON.stringify(this.cosmetics), IM, null === (ee = this.emote) ? -1 : nM(ee));
+        const Me = this.tunings.of(this.cosmetics.pet, this.cosmetics.aura);
+        Me !== this.companions && (this.companions = Me, this.preview.setCompanions(Me))
       }
     }
 
-    function QH(xx, Hx) {
+    function JM(ee, Me) {
       let {
-        mobType: Ox,
-        variation: rx,
-        animation: Kx
-      } = Hx;
-      xx.setMob(WH(Ox), null !== rx && void 0 !== rx ? rx : "", 1, FH(Kx))
+        mobType: Pe,
+        variation: Be,
+        animation: fe
+      } = Me;
+      ee.setMob(DM(Pe), null !== Be && void 0 !== Be ? Be : "", 1, vM(fe))
     }
 
-    function mH(xx, Hx) {
+    function XM(ee, Me) {
       let {
-        mobType: Ox,
-        variation: rx,
-        metaInfo: Kx,
-        tamed: hx
-      } = Hx;
-      xx.setPet(WH(Ox), rx, Kx, hx)
+        mobType: Pe,
+        variation: Be,
+        metaInfo: fe,
+        tamed: Ee
+      } = Me;
+      ee.setPet(DM(Pe), Be, fe, Ee)
     }
-    const sH = {
+    const lM = {
       aimed: .533 / 1.15 * 1.1,
       ready: .16 / .85 * 1.1
     };
-    class nH {
-      constructor(xx, Hx, Ox, rx) {
+    class GM {
+      constructor(ee, Me, Pe, Be) {
         this.preview = null, this.closed = !1, this.figure = null, this.shown = !1, this.order = "", this.span = {
           left: 0,
           width: 0
-        }, this.lineup = [0, 0], this.given = null, this.loaded = !1, xx(Ox.width, rx[1], rx).then((xx => {
-          if (this.closed) return void xx.close();
+        }, this.lineup = [0, 0], this.given = null, this.loaded = !1, ee(Pe.width, Be[1], Be).then((ee => {
+          if (this.closed) return void ee.close();
           const {
-            style: Ox
-          } = xx.canvas;
-          Ox.position = "absolute", Ox.top = "0", Ox.visibility = "hidden", dH(Hx, xx), this.preview = xx, this.apply()
-        })).catch((xx => {
-          console.error(`${PH} couldn't open a lineup figure`, xx)
+            style: Pe
+          } = ee.canvas;
+          Pe.position = "absolute", Pe.top = "0", Pe.visibility = "hidden", AM(Me, ee), this.preview = ee, this.apply()
+        })).catch((ee => {
+          console.error(`${rM} couldn't open a lineup figure`, ee)
         }))
       }
-      update(xx, Hx, Ox, rx, Kx) {
-        this.figure = xx, this.shown = Hx, this.order = Ox, this.span = rx, this.lineup = Kx, this.apply()
+      update(ee, Me, Pe, Be, fe) {
+        this.figure = ee, this.shown = Me, this.order = Pe, this.span = Be, this.lineup = fe, this.apply()
       }
       close() {
-        var xx;
-        this.closed = !0, null === (xx = this.preview) || void 0 === xx || xx.close(), this.preview = null
+        var ee;
+        this.closed = !0, null === (ee = this.preview) || void 0 === ee || ee.close(), this.preview = null
       }
       apply() {
-        var xx;
+        var ee;
         const {
-          preview: Hx,
-          figure: Ox,
-          lineup: rx
+          preview: Me,
+          figure: Pe,
+          lineup: Be
         } = this;
-        if (null === Hx || null === Ox) return;
-        if (this.given !== Ox) {
-          var Kx;
-          this.given = Ox, this.loaded = !1;
-          const xx = null === Ox.jF ? 0 : null !== (Kx = (0, DH.e)(Ox.jF)) && void 0 !== Kx ? Kx : 0;
-          Hx.setFigure(function(xx) {
-            return JSON.stringify(Object.fromEntries(xx.cosmetics))
-          }(Ox), xx, FH(Ox.animation), Ox.size), Hx.untilSettled().then((() => {
-            this.given === Ox && (this.loaded = !0, this.apply())
+        if (null === Me || null === Pe) return;
+        if (this.given !== Pe) {
+          var fe;
+          this.given = Pe, this.loaded = !1;
+          const ee = null === Pe.eJ ? 0 : null !== (fe = (0, UM.e)(Pe.eJ)) && void 0 !== fe ? fe : 0;
+          Me.setFigure(function(ee) {
+            return JSON.stringify(Object.fromEntries(ee.cosmetics))
+          }(Pe), ee, vM(Pe.animation), Pe.size), Me.untilSettled().then((() => {
+            this.given === Pe && (this.loaded = !0, this.apply())
           }))
         }
         const {
-          left: hx,
-          width: cx
+          left: Ee,
+          width: Ne
         } = this.span;
-        Hx.resize(cx, rx[1], rx);
+        Me.resize(Ne, Be[1], Be);
         const {
-          style: Jx
-        } = Hx.canvas;
-        Jx.top = -(null !== (xx = Ox.lift) && void 0 !== xx ? xx : 0) * rx[1] + "px", Jx.left = `${hx}px`, Jx.width = `${cx}px`, Jx.zIndex = this.order, Jx.visibility = this.shown && this.loaded ? "visible" : "hidden"
+          style: Qe
+        } = Me.canvas;
+        Qe.top = -(null !== (ee = Pe.lift) && void 0 !== ee ? ee : 0) * Be[1] + "px", Qe.left = `${Ee}px`, Qe.width = `${Ne}px`, Qe.zIndex = this.order, Qe.visibility = this.shown && this.loaded ? "visible" : "hidden"
       }
     }
-    class lH {
-      constructor(xx, Hx) {
-        this.open = Hx, this.layer = void 0, this.figures = [], this.view = {
+    class VM {
+      constructor(ee, Me) {
+        this.open = Me, this.layer = void 0, this.figures = [], this.view = {
           figures: [],
           shown: []
-        }, this.size = void 0, this.size = GH(xx), this.layer = document.createElement("div");
+        }, this.size = void 0, this.size = aM(ee), this.layer = document.createElement("div");
         const {
-          style: Ox
+          style: Pe
         } = this.layer;
-        Ox.position = "relative", Ox.isolation = "isolate", Ox.overflow = "hidden", Ox.width = "100%", Ox.height = "100%", Ox.pointerEvents = "none", xx.appendChild(this.layer)
+        Pe.position = "relative", Pe.isolation = "isolate", Pe.overflow = "hidden", Pe.width = "100%", Pe.height = "100%", Pe.pointerEvents = "none", ee.appendChild(this.layer)
       }
-      show(xx) {
-        this.view = xx, this.place()
+      show(ee) {
+        this.view = ee, this.place()
       }
-      resize(xx, Hx) {
-        this.size = [xx, Hx], this.place()
+      resize(ee, Me) {
+        this.size = [ee, Me], this.place()
       }
       close() {
-        for (const xx of this.figures) xx.close();
+        for (const ee of this.figures) ee.close();
         this.figures = [], this.layer.remove()
       }
       place() {
         const {
-          figures: xx,
-          shown: Hx
+          figures: ee,
+          shown: Me
         } = this.view;
-        for (const rx of this.figures.splice(xx.length)) rx.close();
+        for (const Be of this.figures.splice(ee.length)) Be.close();
         const {
-          size: Ox
+          size: Pe
         } = this;
-        xx.forEach(((rx, Kx) => {
-          var hx;
-          const cx = function(xx, Hx, Ox, rx) {
-            let [Kx, hx] = rx;
-            const cx = (xx + .5) * Kx / Hx,
-              Jx = Math.min(Math.max(Kx / Hx, 2 * Ox * hx), 2 * Math.max(cx, Kx - cx));
+        ee.forEach(((Be, fe) => {
+          var Ee;
+          const Ne = function(ee, Me, Pe, Be) {
+            let [fe, Ee] = Be;
+            const Ne = (ee + .5) * fe / Me,
+              Qe = Math.min(Math.max(fe / Me, 2 * Pe * Ee), 2 * Math.max(Ne, fe - Ne));
             return {
-              left: cx - Jx / 2,
-              width: Jx
+              left: Ne - Qe / 2,
+              width: Qe
             }
-          }(Kx, xx.length, function(xx) {
+          }(fe, ee.length, function(ee) {
             let {
-              animation: Hx,
-              size: Ox
-            } = xx;
+              animation: Me,
+              size: Pe
+            } = ee;
             const {
-              aimed: rx,
-              ready: Kx
-            } = sH;
-            return (FH(Hx) === oH.gunAimed ? rx : Kx) * Ox
-          }(rx), Ox);
-          this.figures[Kx] ??= new nH(this.open, this.layer, cx, Ox), this.figures[Kx].update(rx, null !== (hx = Hx[Kx]) && void 0 !== hx && hx, function(xx, Hx) {
-            return String(Math.round(1e3 * xx) + Hx)
-          }(rx.size, Kx), cx, Ox)
+              aimed: Be,
+              ready: fe
+            } = lM;
+            return (vM(Me) === KM.gunAimed ? Be : fe) * Pe
+          }(Be), Pe);
+          this.figures[fe] ??= new GM(this.open, this.layer, Ne, Pe), this.figures[fe].update(Be, null !== (Ee = Me[fe]) && void 0 !== Ee && Ee, function(ee, Me) {
+            return String(Math.round(1e3 * ee) + Me)
+          }(Be.size, fe), Ne, Pe)
         }))
       }
     }
-    const eH = {
-      player: Lx,
-      store: Vx,
-      showcase: wx
+    const yM = {
+      player: xe,
+      store: He,
+      showcase: qe
     };
-    class pH {
-      constructor(xx) {
-        this.page = xx
+    class LM {
+      constructor(ee) {
+        this.page = ee
       }
-      async openMob(xx) {
-        return new bH(await this.open(xx, qx), QH)
+      async openMob(ee) {
+        return new oM(await this.open(ee, Te), JM)
       }
-      async openPet(xx) {
-        return new bH(await this.open(xx, qx), mH)
+      async openPet(ee) {
+        return new oM(await this.open(ee, Te), XM)
       }
-      openMobLineup(xx) {
-        return new lH(xx, ((xx, Hx, Ox) => this.page.openPreview(qx, xx, Hx, Ox)))
+      openMobLineup(ee) {
+        return new VM(ee, ((ee, Me, Pe) => this.page.openPreview(Te, ee, Me, Pe)))
       }
-      async openCharacter(xx, Hx) {
-        return new MH(await this.open(xx, eH[Hx]))
+      async openCharacter(ee, Me) {
+        return new wM(await this.open(ee, yM[Me]))
       }
-      async open(xx, Hx) {
-        const [Ox, rx] = GH(xx), Kx = await this.page.openPreview(Hx, Ox, rx);
-        return dH(xx, Kx), Kx
+      async open(ee, Me) {
+        const [Pe, Be] = aM(ee), fe = await this.page.openPreview(Me, Pe, Be);
+        return AM(ee, fe), fe
       }
     }
   },
-  54659: (xx, Hx, Ox) => {
-    xx.exports = Ox.p + "static/media/builtInAnimations.anim.a799d4fc90a954add3d0.gz"
+  54936: (ee, Me, Pe) => {
+    ee.exports = Pe.p + "static/media/builtInAnimations.anim.a799d4fc90a954add3d0.gz"
   },
-  54665: (xx, Hx, Ox) => {
-    xx.exports = Ox.p + "static/media/previewAnimations.dat.a9c06de838594e8096c6.gz"
+  54945: (ee, Me, Pe) => {
+    ee.exports = Pe.p + "static/media/previewAnimations.dat.15a718fb487b3f25a295.gz"
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const ee in modules) Object.freeze(modules[ee]);

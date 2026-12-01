@@ -1,444 +1,878 @@
 export const id = 147;
 export const ids = [147];
 export const modules = {
-  7887: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => Jx
+  7736: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      e: () => be,
+      h: () => De
     });
-    var rx = Ox(1271),
-      Kx = Ox.n(rx),
-      hx = Ox(1360),
-      cx = Ox(1484);
+    var Be = Pe(638),
+      fe = Pe(1355),
+      Ee = Pe(5159),
+      Ne = Pe(1585),
+      Qe = Pe(5166),
+      Fe = Pe(7744),
+      ge = Pe(1251),
+      Ue = Pe.n(ge),
+      Ke = Pe(59),
+      ke = Pe(3186),
+      ie = Pe(1456);
 
-    function Jx(xx) {
-      let {
-        item: Hx,
-        className: Ox
-      } = xx;
-      const {
-        t: rx
-      } = (0, hx.D)();
-      return null === Hx.renderId || Hx.previewsOutdated ? (0, cx.jsx)("div", {
-        className: Kx()("ShaderPackPreviewsNotice", Ox),
-        children: (0, cx.jsx)("span", {
-          children: rx(null === Hx.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
-        })
-      }) : null
+    function de(ee, Me, Pe) {
+      return "times" === Me.unit ? ee("store:benefitTimes", {
+        count: Pe
+      }) : Pe.toLocaleString()
     }
-  },
-  7903: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => Sx
-    });
-    var rx = Ox(1271),
-      Kx = Ox.n(rx),
-      hx = Ox(7884),
-      cx = Ox(1360),
-      Jx = Ox(7880),
-      tx = Ox(1484);
 
-    function Sx(xx) {
-      let {
-        selected: Hx,
-        onSelect: Ox,
-        imageUrl: rx
-      } = xx;
+    function me() {
       const {
-        t: Sx
-      } = (0, cx.D)();
-      return (0, tx.jsx)("div", {
-        className: "ShaderPackViewPicker",
-        children: hx.C.map((xx => {
-          const hx = rx(xx);
-          return (0, tx.jsxs)("button", {
-            type: "button",
-            "aria-pressed": xx === Hx,
-            className: Kx()("ShaderPackViewOption", {
-              Selected: xx === Hx
-            }),
-            onClick: () => {
-              Ox(xx)
-            },
-            children: [null !== hx && (0, tx.jsx)("img", {
-              src: hx,
-              alt: "",
-              loading: "lazy",
-              draggable: !1
-            }), (0, tx.jsx)("span", {
-              className: "SmallTextBold",
-              children: Sx(Jx.fb[xx])
+        t: ee
+      } = (0, fe.A)(), Me = function() {
+        const [ee, Me] = (0, Ke.useState)(ke.m);
+        return (0, Ke.useEffect)((() => (0, ke.n)(Me)), []), ee
+      }(), Pe = (0, Ke.useRef)(null);
+      return (0, Ke.useEffect)((() => {
+        Me && function(ee) {
+          var Me;
+          let Pe = null !== (Me = null === ee || void 0 === ee ? void 0 : ee.parentElement) && void 0 !== Me ? Me : null;
+          for (; Pe && !(["auto", "scroll"].includes(getComputedStyle(Pe).overflowY) && Pe.scrollHeight > Pe.clientHeight + 1);) Pe = Pe.parentElement;
+          if (!ee || !Pe) return;
+          const Be = ee.getBoundingClientRect(),
+            fe = Pe.getBoundingClientRect(),
+            Ee = Pe.scrollTop + Be.top - fe.top - (Pe.clientHeight - Be.height) / 2;
+          Pe.scrollTo({
+            top: Ee,
+            behavior: "smooth"
+          })
+        }(Pe.current)
+      }), [Me]), (0, ie.jsxs)("div", {
+        className: "HyperRankPerkTile HyperRankGameBenefits",
+        children: [(0, ie.jsx)("b", {
+          className: "HyperRankGameBenefitsTitle",
+          children: ee("store:benefitsTitle")
+        }), (0, ie.jsx)("ul", {
+          children: ke.e.map((Be => {
+            const fe = Be.id === (null === Me || void 0 === Me ? void 0 : Me.id);
+            return (0, ie.jsxs)("li", {
+              ref: fe ? Pe : void 0,
+              className: Ue()("HyperRankGameBenefit", {
+                HyperRankGameBenefitFocused: fe
+              }),
+              children: [(0, ie.jsx)("span", {
+                className: "HyperRankPerkIcon",
+                children: (0, ie.jsx)(Ne.c, {
+                  name: Be.icon
+                })
+              }), (0, ie.jsxs)("span", {
+                className: "HyperRankGameBenefitText",
+                children: [(0, ie.jsx)("b", {
+                  children: ee(Be.nameKey)
+                }), Be.whereKey && (0, ie.jsx)("small", {
+                  children: ee(Be.whereKey)
+                })]
+              }), (0, ie.jsx)("span", {
+                className: "HyperRankGameBenefitFree",
+                children: de(ee, Be, Be.free)
+              }), (0, ie.jsx)(Ne.c, {
+                className: "HyperRankGameBenefitArrow",
+                name: "arrow-right"
+              }), (0, ie.jsx)("span", {
+                className: "HyperRankGameBenefitHyper",
+                children: de(ee, Be, Be.hyper)
+              })]
+            }, fe ? `${Be.id}-${Me.seq}` : Be.id)
+          }))
+        })]
+      })
+    }
+    var Oe = Pe(7748),
+      Re = Pe(3416);
+    const ue = 4;
+
+    function Ze(ee, Me) {
+      return ee.tiers.flatMap((ee => {
+        var Pe;
+        return null !== (Pe = ee[Me]) && void 0 !== Pe ? Pe : []
+      }))
+    }
+
+    function Se(ee) {
+      const Me = Ze(ee, "hyper");
+      return Me.filter((ee => "cosmetic" === ee.kind && !(0, Ee.G)(ee, Me)))
+    }
+
+    function re(ee, Me) {
+      const Pe = Ze(ee, Me).find((ee => "xpBoost" === ee.kind));
+      return "xpBoost" === (null === Pe || void 0 === Pe ? void 0 : Pe.kind) ? Pe.multiplier : null
+    }
+
+    function Ie(ee) {
+      return [{
+        id: "colourfulNames",
+        icon: "palette",
+        title: (0, ie.jsx)(Fe.f, {
+          text: ee("store:colourfulNames")
+        }),
+        detail: ee("store:perkColourfulNamesDetail")
+      }, {
+        id: "capes",
+        icon: "shirt",
+        title: ee("store:perkCapes"),
+        detail: ee("store:perkCapesDetail")
+      }, {
+        id: "nametag",
+        icon: "user",
+        title: ee("store:perkNametag", {
+          rank: ee((0, Re.l)(Be.f.id).nameKey)
+        }),
+        detail: ee("store:perkNametagDetail")
+      }]
+    }
+
+    function De() {
+      const {
+        t: ee
+      } = (0, fe.A)(), Me = ke.e.filter((ee => "homes" !== ee.id && "protectors" !== ee.id)).length, Pe = [{
+        id: "gameLimits",
+        icon: "house",
+        title: ee("store:perkGameLimits")
+      }, {
+        id: "battlePass",
+        icon: "crown",
+        title: ee("store:perkBattlePassTrack")
+      }, ...Ie(ee), {
+        id: "noAdvertsAndMore",
+        icon: "plus",
+        title: ee("store:perkNoAdvertsAndMore", {
+          count: Me
+        })
+      }];
+      return (0, ie.jsx)("ul", {
+        className: "HyperRankTilePerks",
+        children: Pe.map((ee => (0, ie.jsxs)("li", {
+          children: [(0, ie.jsx)("span", {
+            className: "HyperRankPerkIcon",
+            children: (0, ie.jsx)(Ne.c, {
+              name: ee.icon
+            })
+          }), ee.title]
+        }, ee.id)))
+      })
+    }
+
+    function be() {
+      const {
+        t: ee
+      } = (0, fe.A)(), Me = [...Ie(ee), {
+        id: "noAdverts",
+        icon: "eye-slash",
+        title: ee("store:perkNoAdverts"),
+        detail: ee("store:perkNoAdvertsDetail")
+      }];
+      return (0, ie.jsxs)("div", {
+        className: "HyperRankPerkTiles",
+        children: [(0, ie.jsx)(me, {}), (0, ie.jsx)(ve, {}), Me.map((ee => (0, ie.jsxs)("div", {
+          className: "HyperRankPerkTile",
+          children: [(0, ie.jsx)("span", {
+            className: "HyperRankPerkIcon",
+            children: (0, ie.jsx)(Ne.c, {
+              name: ee.icon
+            })
+          }), (0, ie.jsxs)("div", {
+            className: "HyperRankPerkText",
+            children: [(0, ie.jsx)("b", {
+              children: ee.title
+            }), (0, ie.jsx)("small", {
+              children: ee.detail
             })]
-          }, xx)
-        }))
+          })]
+        }, ee.id)))]
+      })
+    }
+
+    function ve() {
+      const {
+        t: ee,
+        selectedLanguage: Me
+      } = (0, fe.A)(), Pe = (0, Oe.f)(Date.now()), Be = Se(Pe), Fe = function(ee) {
+        return Se(ee).filter((ee => null !== (0, Ee.y)(ee) || null !== (0, Ee.z)(ee))).reverse()
+      }(Pe).slice(0, ue), ge = re(Pe, "hyper"), Ue = re(Pe, "free"), Ke = (0, fe.e)(Me.code, "store:battlePassTiersEnds", Pe.endsAtMs, {
+        month: "long",
+        day: "numeric"
+      });
+      return (0, ie.jsxs)("div", {
+        className: "HyperRankPerkTile HyperRankBattlePassPerk",
+        children: [(0, ie.jsx)("span", {
+          className: "HyperRankPerkIcon",
+          children: (0, ie.jsx)(Ne.c, {
+            name: "crown"
+          })
+        }), (0, ie.jsxs)("div", {
+          className: "HyperRankPerkText",
+          children: [(0, ie.jsx)("b", {
+            children: ee("store:battlePassSeason", {
+              season: (0, Ee.D)(ee, Pe.seasonId)
+            })
+          }), (0, ie.jsx)("small", {
+            children: ee("store:battlePassTiersEnds", {
+              tiers: Pe.tierCount,
+              date: Ke
+            })
+          })]
+        }), (0, ie.jsxs)("div", {
+          className: "HyperRankBattlePassRewards",
+          children: [(0, ie.jsx)("span", {
+            className: "HyperRankBattlePassCount",
+            children: 1 === Be.length ? ee("store:battlePassOneCosmetic") : ee("store:battlePassCosmetics", {
+              count: Be.length
+            })
+          }), (0, ie.jsxs)("div", {
+            className: "HyperRankBattlePassFeatured",
+            children: [Fe.map((Me => (0, ie.jsx)("span", {
+              className: "HyperRankBattlePassReward",
+              title: (0, Ee.n)(Me, ee),
+              children: (0, ie.jsx)(Qe.b, {
+                reward: Me
+              })
+            }, Me.id))), Be.length > Fe.length && (0, ie.jsx)("span", {
+              className: "HyperRankBattlePassReward HyperRankBattlePassMore",
+              children: ee("store:battlePassMore", {
+                count: Be.length - Fe.length
+              })
+            })]
+          })]
+        }), (0, ie.jsxs)("ul", {
+          className: "HyperRankBattlePassFacts",
+          children: [null !== ge && null !== Ue && (0, ie.jsxs)("li", {
+            children: [(0, ie.jsx)(Ne.c, {
+              name: "angles-up"
+            }), ee("store:battlePassXp", {
+              multiplier: ge,
+              freeMultiplier: Ue
+            })]
+          }), (0, ie.jsxs)("li", {
+            children: [(0, ie.jsx)(Ne.c, {
+              name: "lock-open"
+            }), ee("store:battlePassUnlockAtOnce")]
+          })]
+        })]
       })
     }
   },
-  7891: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => ix,
-      h: () => Xx,
-      j: () => ox,
-      k: () => Ix
+  36192: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      e: () => Ve
     });
-    var rx = Ox(64),
-      Kx = Ox(7884),
-      hx = Ox(1824),
-      cx = Ox(7880),
-      Jx = Ox(7900),
-      tx = Ox(1289);
-    const Sx = "shaderPackListingView",
-      Dx = "shaderPackListingFilterOpen";
+    var Be = Pe(59),
+      fe = Pe(638),
+      Ee = Pe(3168),
+      Ne = Pe(4315),
+      Qe = Pe(105),
+      Fe = Pe(1355),
+      ge = Pe(4375),
+      Ue = Pe(4383),
+      Ke = Pe(1702),
+      ke = Pe(3847),
+      ie = Pe(151),
+      de = Pe(1605),
+      me = Pe(1576),
+      Oe = Pe(1456);
 
-    function ox() {
-      var xx;
-      const [Hx, Ox] = (0, Jx.e)(Sx, Kx.C[0]);
-      return [null !== (xx = Kx.C.find((xx => xx === Hx))) && void 0 !== xx ? xx : Kx.C[0], Ox]
-    }
-
-    function ix() {
-      (0, rx.useEffect)((() => () => {
-        window.location.pathname.startsWith(cx.V) || (0, cx.i)()
-      }), [])
-    }
-
-    function Xx() {
-      return (0, Jx.e)(Dx, !1)
-    }
-
-    function Ix() {
+    function Re() {
       const {
-        userContext: xx,
-        isUserContextUpdating: Hx
-      } = (0, tx.b)(), [Ox, Kx] = (0, rx.useState)(null), cx = (0, rx.useRef)(new Set);
+        t: ee
+      } = (0, Fe.A)();
+      return (0, Oe.jsx)("div", {
+        className: "SmallTextBold",
+        children: ee("payments:legalDocumentLoadFailed")
+      })
+    }
+    const ue = (0, Be.lazy)((() => (0, ke.e)(Promise.all([Pe.e(141), Pe.e(727)]).then((() => Pe(7706))), (ee => ee.default), Re))),
+      Ze = (0, Be.lazy)((() => (0, ke.e)(Pe.e(144).then((() => Pe(7719))), (ee => ee.default), Re))),
+      Se = "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/";
 
-      function Jx(xx, Hx) {
-        Kx((Ox => {
-          const rx = new Set(Ox);
-          return Hx ? rx.add(xx) : rx.delete(xx), rx
-        }))
-      }
-      return (0, rx.useEffect)((() => {
-        if (Hx) return;
-        let Ox = !1;
-        return hx.b.getFavouriteShaderPacks(xx).then((xx => {
-          Ox || Kx(new Set(xx))
-        })).catch((xx => {
-          console.error("Failed to get favourite shader packs", xx), Ox || Kx(new Set)
-        })), () => {
-          Ox = !0
-        }
-      }), [xx, Hx]), {
-        isFavourite: xx => null === Ox ? null : Ox.has(xx),
-        toggle: function(Hx) {
-          if (null === Ox || cx.current.has(Hx)) return;
-          cx.current.add(Hx);
-          const rx = !Ox.has(Hx);
-          Jx(Hx, rx), (rx ? hx.b.favouriteShaderPack(xx, Hx) : hx.b.unfavouriteShaderPack(xx, Hx)).catch((xx => {
-            console.error("Failed to change a favourite shader pack", xx), Jx(Hx, !rx)
-          })).finally((() => {
-            cx.current.delete(Hx)
+    function re(ee, Me) {
+      ee.preventDefault(), de.NotificationProvider.showCustomPopup({
+        body: (0, Oe.jsx)("div", {
+          className: "AppLegalDocument",
+          children: (0, Oe.jsx)(Be.Suspense, {
+            fallback: (0, Oe.jsx)(me.d, {}),
+            children: (0, Oe.jsx)(Me, {})
+          })
+        }),
+        middleScreenPopupClassName: "AppLegalDocumentPopup",
+        unlockPointerKey: "appLegalDocument"
+      })
+    }
+
+    function Ie(ee) {
+      let {
+        price: Me,
+        perks: Pe
+      } = ee;
+      const {
+        t: Be
+      } = (0, Fe.A)();
+      return (0, Oe.jsxs)("div", {
+        className: "StoreSubscriptionTerms",
+        children: [Pe, (0, Oe.jsx)("div", {
+          className: "SmallTextLight",
+          children: Be("payments:subscriptionRenewsMonthly", {
+            price: Me
+          })
+        }), (0, Oe.jsxs)("div", {
+          className: "StoreSubscriptionTermsLinks SmallTextLight",
+          children: ["mobileIos" === ie.siteUsed && (0, Oe.jsx)("a", {
+            href: Se,
+            target: "_blank",
+            rel: "noreferrer",
+            children: Be("payments:appleTermsOfUse")
+          }), "mobileIos" !== ie.siteUsed && (0, Oe.jsx)("a", {
+            href: "/terms-of-service",
+            onClick: ee => {
+              re(ee, Ze)
+            },
+            children: Be("homePage:termsOfService")
+          }), (0, Oe.jsx)("a", {
+            href: "/privacy-policy",
+            onClick: ee => {
+              re(ee, ue)
+            },
+            children: Be("homePage:privacyPolicy")
+          })]
+        })]
+      })
+    }
+    var De = Pe(7736),
+      be = Pe(3269);
+
+    function ve(ee) {
+      return null === ee.displayPrice ? ee.price : null
+    }
+    var ne = Pe(4490),
+      Ae = Pe(3416),
+      ae = Pe(4493),
+      oe = Pe(4332),
+      we = Pe(4321),
+      Je = Pe(1276),
+      Xe = Pe(4956),
+      le = Pe(1272);
+
+    function Ge(ee) {
+      const {
+        userContext: Me
+      } = (0, le.c)(), {
+        purchaseUnderWay: Pe,
+        notice: fe,
+        subscribe: Qe,
+        subscriptionsRecordedLater: Fe
+      } = (0, oe.e)(), [ge, Ue] = (0, Be.useState)(null), [Ke, ke] = (0, Be.useState)(0), ie = (0, Xe.b)(), de = Me !== Je.NULL_USER_CONTEXT, me = de && (Me.mayBuy() || (0, Ee.guestsMayBuy)()), Oe = null !== ge && ge.loadedFor === Me ? ge.offer : null, Re = null === fe || void 0 === fe ? void 0 : fe.pendingIntentId;
+      return (0, Be.useEffect)((() => {
+        if (!de) return;
+        let Pe = !1;
+        return async function(ee, Me) {
+          const {
+            offering: Pe
+          } = await (0, we.getBillingClient)().getOfferings(ee), Be = null === Pe || void 0 === Pe ? void 0 : Pe.packages.find(Ne.isPricedPackage);
+          return void 0 === Be ? {
+            kind: "unavailable"
+          } : Me ? {
+            kind: "loaded",
+            pkg: Be,
+            preview: await (0, ae.g)(Be.productId)
+          } : {
+            kind: "loaded",
+            pkg: Be,
+            preview: {
+              kind: "none"
+            }
+          }
+        }(ee, me).catch((Me => (console.error(`Billing: loading the ${ee} subscription or its preview failed:`, Me), {
+          kind: "loadFailed"
+        }))).then((ee => {
+          Pe || Ue((Pe => "loadFailed" === ee.kind && (null === Pe || void 0 === Pe ? void 0 : Pe.loadedFor) === Me ? Pe : {
+            loadedFor: Me,
+            offer: ee
           }))
+        })), () => {
+          Pe = !0
+        }
+      }), [ee, Me, de, me, Ke, Fe]), {
+        offer: Oe,
+        purchaseUnderWay: Pe,
+        notice: fe,
+        pendingIntentId: Re,
+        mountedRef: ie,
+        checkOut: async function(ee) {
+          const Pe = await Qe(ee);
+          ie.current && ("unknownPackage" === Pe.kind && Ue({
+            loadedFor: Me,
+            offer: {
+              kind: "unavailable"
+            }
+          }), ke((ee => ee + 1)))
         }
       }
     }
-  },
-  7880: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      B: () => Ax,
-      F: () => dx,
-      J: () => Dx,
-      N: () => bx,
-      Q: () => jx,
-      T: () => px,
-      U: () => lx,
-      V: () => cx,
-      X: () => ex,
-      Z: () => tx,
-      ab: () => Jx,
-      c: () => fx,
-      d: () => Fx,
-      db: () => sx,
-      e: () => Nx,
-      fb: () => nx,
-      gb: () => Tx,
-      i: () => ix,
-      jb: () => Gx,
-      m: () => ox,
-      q: () => Mx,
-      s: () => Xx,
-      v: () => Qx,
-      y: () => Ex,
-      z: () => Ix
-    });
-    var rx = Ox(7884),
-      Kx = Ox(170),
-      hx = Ox(5656);
-    const cx = "/shader-packs",
-      Jx = `${cx}/publish`;
 
-    function tx(xx) {
-      return `${cx}/${encodeURIComponent(xx)}`
-    }
-    let Sx = null;
-
-    function Dx(xx) {
-      Sx = xx
+    function Ve(ee) {
+      let {
+        onOfferedChange: Me,
+        labelKey: Pe,
+        gold: Be
+      } = ee;
+      return (0, Ee.usePurchasesAllowed)() && (0, Ee.subscriptionsSold)() ? (0, Oe.jsx)(ye, {
+        onOfferedChange: Me,
+        labelKey: Pe,
+        gold: Be
+      }) : null
     }
 
-    function ox() {
-      return Sx
-    }
-
-    function ix() {
-      Sx = null
-    }
-
-    function Xx(xx) {
-      return xx.playerHasRank("developer") || xx.playerHasRank("admin")
-    }
-    const Ix = ["terrain", "water", "models", "sunShadows", "strict"],
-      jx = {
-        terrain: "shaderPackListing:filterTerrain",
-        water: "shaderPackListing:filterWater",
-        models: "shaderPackListing:filterModels",
-        sunShadows: "shaderPackListing:filterShadows",
-        strict: "shaderPackListing:filterAllGames"
-      };
-
-    function Nx(xx, Hx) {
-      return xx.withFeatures.includes(Hx) ? "with" : xx.withoutFeatures.includes(Hx) ? "without" : null
-    }
-
-    function Ax(xx) {
-      return null === xx ? "with" : "with" === xx ? "without" : null
-    }
-
-    function fx(xx) {
-      return "with" === xx ? "only" : null === xx ? "include" : void 0
-    }
-
-    function Tx(xx, Hx) {
-      const Ox = Nx(xx, Hx),
-        rx = xx => xx.filter((xx => xx !== Hx));
-      return {
-        withFeatures: null === Ox ? [...xx.withFeatures, Hx] : rx(xx.withFeatures),
-        withoutFeatures: "with" === Ox ? [...xx.withoutFeatures, Hx] : rx(xx.withoutFeatures)
-      }
-    }
-    const ax = "section",
-      Px = "sort",
-      zx = "filters",
-      Wx = "q",
-      Yx = "banned",
-      Fx = "popular",
-      ux = "strict";
-
-    function dx(xx) {
-      var Hx, Ox, Kx;
-      const cx = xx.get(ax),
-        Jx = (null !== (Hx = xx.get(zx)) && void 0 !== Hx ? Hx : ux).split(","),
-        tx = xx.get(Yx);
-      return {
-        section: "favourites" === cx || "mine" === cx ? cx : "explore",
-        sort: null !== (Ox = rx.x.find((Hx => Hx === xx.get(Px)))) && void 0 !== Ox ? Ox : Fx,
-        withFeatures: Ix.filter((xx => Jx.includes(xx) && !Jx.includes(`-${xx}`))),
-        withoutFeatures: Ix.filter((xx => Jx.includes(`-${xx}`))),
-        searchQuery: (null === (Kx = xx.get(Wx)) || void 0 === Kx ? void 0 : Kx.slice(0, rx.H)) || null,
-        pageNumber: (0, hx.h)(xx.get(hx.d)),
-        banned: "only" === tx ? "with" : "include" === tx ? null : "without"
-      }
-    }
-
-    function Gx(xx, Hx) {
-      var Ox;
-      const rx = mx(Hx);
-      (0, hx.i)(xx, ax, "explore" === Hx.section ? null : Hx.section), (0, hx.i)(xx, Px, Hx.sort === Fx ? null : Hx.sort), (0, hx.i)(xx, zx, rx === ux ? null : rx), (0, hx.i)(xx, Wx, Hx.searchQuery), (0, hx.i)(xx, Yx, null !== (Ox = fx(Hx.banned)) && void 0 !== Ox ? Ox : null), (0, hx.k)(xx, Hx.pageNumber)
-    }
-
-    function bx(xx) {
-      const Hx = new URLSearchParams;
-      return Gx(Hx, {
-        section: "explore",
-        sort: Fx,
-        withFeatures: "strict" === xx ? [xx] : [xx, "strict"],
-        withoutFeatures: [],
-        searchQuery: null,
-        pageNumber: 1,
-        banned: "without"
-      }), `${cx}?${Hx.toString()}`
-    }
-
-    function Mx(xx) {
-      return mx(xx) === ux
-    }
-
-    function Qx(xx) {
-      return null !== xx.searchQuery || "with" === xx.banned || mx(xx) !== ux
-    }
-
-    function mx(xx) {
-      return Ix.flatMap((Hx => {
-        const Ox = Nx(xx, Hx);
-        return "with" === Ox ? [Hx] : "without" === Ox ? [`-${Hx}`] : []
-      })).join(",")
-    }
-    const sx = {
-        popular: "shaderPackListing:sortPopular",
-        updated: "shaderPackListing:sortUpdated",
-        newest: "shaderPackListing:sortNewest"
-      },
-      nx = {
-        forest: "shaderPackListing:viewForest",
-        desert: "shaderPackListing:viewDesert",
-        water: "shaderPackListing:viewWater",
-        night: "shaderPackListing:viewNight",
-        cave: "shaderPackListing:viewCave"
-      };
-
-    function lx(xx) {
-      return Math.round(100 * Math.max(0, 1 - 1 / xx))
-    }
-
-    function ex(xx, Hx, Ox, Kx) {
-      const hx = [];
-      xx.isBanned && hx.push({
-        tone: "warning",
-        text: Kx("shaderPackListing:ownerBanned"),
-        detail: null
+    function ye(ee) {
+      let {
+        onOfferedChange: Me,
+        labelKey: Pe = "payments:subscribeContinue",
+        gold: Ee = !1
+      } = ee;
+      const {
+        t: ke
+      } = (0, Fe.A)(), ie = Ee ? Ke.o : Ke.y, {
+        offer: de,
+        purchaseUnderWay: me,
+        notice: Re,
+        pendingIntentId: ue,
+        mountedRef: Ze,
+        checkOut: Se
+      } = Ge((0, Ae.l)(fe.f.id).placementId), [re, ae] = (0, Be.useState)(!1), {
+        bundles: oe
+      } = (0, Ne.useBillingOfferings)("gemShop"), we = null === de || "loaded" === de.kind && "refused" !== de.preview.kind;
+      if ((0, Be.useEffect)((() => {
+          null === Me || void 0 === Me || Me(we)
+        }), [we]), null === de || "unavailable" === de.kind) return null;
+      if ("loadFailed" === de.kind) return (0, Oe.jsx)(Ue.e, {
+        notice: {
+          kind: "error",
+          key: "payments:subscriptionLoadFailed"
+        },
+        className: "StoreSubscribe SmallTextBold"
       });
       const {
-        pending: cx
-      } = xx;
-      if (null === xx.brokenError || cx && !cx.error || hx.push({
-          tone: "warning",
-          text: Kx("shaderPackListing:ownerBroken"),
-          detail: xx.brokenError
-        }), null !== cx && void 0 !== cx && cx.error) hx.push({
-        tone: "warning",
-        text: Kx(Hx ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
-        detail: (0, rx.k)(cx.error) ? null : cx.error
+        pkg: Je,
+        preview: Xe
+      } = de;
+      if ("refused" === Xe.kind) return (0, Oe.jsx)(Ue.e, {
+        notice: {
+          kind: "error",
+          key: "payments:subscribeRefusedGemRank",
+          values: {
+            date: new Date(Xe.until).toLocaleDateString()
+          }
+        },
+        className: "StoreSubscribe SmallTextBold"
       });
-      else if (cx) {
-        const xx = null === cx.renderNotBefore ? 0 : cx.renderNotBefore - Ox,
-          rx = String(Math.ceil(xx / 6e4)),
-          Jx = Kx(Hx ? xx > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : xx > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
-            minutes: rx
-          });
-        hx.push({
-          tone: "info",
-          text: Jx,
-          detail: null
-        })
-      }
-      return xx.listed || hx.push({
-        tone: "info",
-        text: Kx("shaderPackListing:ownerUnlisted"),
-        detail: null
-      }), hx
-    }
-
-    function px(xx) {
-      return Math.max(1, Math.round(xx / 1024))
-    }
-
-    function Ex(xx, Hx, Ox) {
-      return xx instanceof Kx.c && xx.errorMessageForUser ? xx.errorMessageForUser : Hx(Ox)
+      const le = (0, ge.d)(Je),
+        Ve = function(ee, Me) {
+          const Pe = null === Me || void 0 === Me ? void 0 : Me.find((ee => ee.sku === be.l[0].sku));
+          if (!Pe) return 0;
+          const Be = ve(ee),
+            Ee = ve(Pe.package);
+          if (!Be || !Ee || Be.currency !== Ee.currency) return 0;
+          const Ne = fe.f.premiumCurrencyPrice * Ee.amount / Pe.amount;
+          return Math.max(0, Math.floor(100 * (1 - Be.amount / Ne) + 1e-9))
+        }(Je, oe);
+      return (0, Oe.jsxs)("div", {
+        className: "StoreSubscribe",
+        onClick: ee => {
+          ee.stopPropagation()
+        },
+        children: [(0, Oe.jsx)(Ue.e, {
+          notice: Re,
+          className: "SmallTextBold"
+        }), (0, Oe.jsxs)("div", {
+          className: "StoreCta StoreSubscribeCta",
+          children: [(0, Oe.jsx)(ie, {
+            className: "StoreSubscribeButton",
+            onClick: () => {
+              !async function(ee, Me) {
+                if ("refund" === Me.kind) {
+                  ae(!0);
+                  const ee = await (0, ne.e)(Me, null);
+                  if (!Ze.current) return;
+                  if (ae(!1), !ee) return
+                }
+                await Se(ee)
+              }(Je, Xe)
+            },
+            disabled: void 0 !== ue,
+            loading: me || re,
+            analyticsClick: {
+              id: "store.buy",
+              value: "subscription"
+            },
+            children: (0, Oe.jsx)("span", {
+              className: "StoreCtaLabel",
+              children: ke(Pe, {
+                price: le
+              })
+            })
+          }), Ve > 0 && (0, Oe.jsx)("span", {
+            className: "StoreSubscribeSave",
+            children: ke("payments:subscribeSave", {
+              percent: Ve
+            })
+          })]
+        }), (0, Qe.isMobileApp)() && (0, Oe.jsx)(Ie, {
+          price: le,
+          perks: (0, Oe.jsx)(De.h, {})
+        })]
+      })
     }
   },
-  7900: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => hx
+  7744: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      b: () => Ge,
+      f: () => we,
+      h: () => Xe,
+      i: () => oe,
+      l: () => ae
     });
-    var rx = Ox(64),
-      Kx = Ox(29);
+    var Be = Pe(59),
+      fe = Pe(1251),
+      Ee = Pe.n(fe),
+      Ne = Pe(651),
+      Qe = Pe(1814),
+      Fe = Pe(3419),
+      ge = Pe(1355),
+      Ue = Pe(3386),
+      Ke = Pe(1702),
+      ke = Pe(4286),
+      ie = Pe(3491),
+      de = Pe(3201),
+      me = Pe(1585),
+      Oe = Pe(3266),
+      Re = Pe(3832),
+      ue = Pe(5009),
+      Ze = Pe(4171),
+      Se = Pe(3206),
+      re = Pe(4517),
+      Ie = Pe(4526),
+      De = Pe(4481),
+      be = Pe(4470),
+      ve = Pe(3416),
+      ne = Pe(1456);
+    const Ae = [Ne.q.yellow, Ne.q.green, Ne.q.aqua, Ne.q.blue, Ne.q.purple, Ne.q.red];
 
-    function hx(xx, Hx) {
-      var Ox;
-      const [hx, cx] = (0, rx.useState)(null !== (Ox = Kx.g.getItem(xx)) && void 0 !== Ox ? Ox : Hx);
-      return [hx, Hx => {
-        Kx.g.setItem(xx, Hx), cx(Hx)
-      }]
+    function ae(ee) {
+      return "needsRecipient" === ee || "lookingUp" === ee || "gift" === ee || "recipientOwns" === ee || "recipientSharesOwned" === ee || "recipientSubscribed" === ee
     }
-  },
-  7884: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      A: () => cx,
-      C: () => rx,
-      E: () => ix,
-      H: () => Dx,
-      L: () => ax,
-      O: () => ox,
-      Q: () => Sx,
-      e: () => Ix,
-      f: () => Nx,
-      i: () => jx,
-      j: () => Xx,
-      k: () => Tx,
-      o: () => zx,
-      p: () => tx,
-      s: () => Kx,
-      v: () => Px,
-      x: () => hx,
-      z: () => Jx
-    });
-    const rx = ["forest", "desert", "water", "night", "cave"];
-    const Kx = {
-        full: {
-          width: 3840,
-          height: 2160
-        },
-        large: {
-          width: 1920,
-          height: 1080
-        },
-        thumb: {
-          width: 640,
-          height: 360
+
+    function oe(ee) {
+      const {
+        onKeyDown: Me,
+        ...Pe
+      } = (0, Ke.ab)();
+      return {
+        ...Pe,
+        "aria-label": ee,
+        onKeyDown: ee => {
+          ee.target === ee.currentTarget && (null === Me || void 0 === Me || Me(ee))
         }
-      },
-      hx = ["popular", "updated", "newest"],
-      cx = 3,
-      Jx = 32,
-      tx = 300;
-
-    function Sx(xx, Hx) {
-      return xx.slice(0, Hx).replace(/[\uD800-\uDBFF]$/, "")
-    }
-    const Dx = 64,
-      ox = 512,
-      ix = 18e5;
-
-    function Xx(xx) {
-      const Hx = xx,
-        Ox = null === Hx || void 0 === Hx ? void 0 : Hx.files;
-      return "number" === typeof(null === Hx || void 0 === Hx ? void 0 : Hx.apiVersion) && "string" === typeof Hx.name && (null === Hx.author || "string" === typeof Hx.author) && (void 0 === Hx.keepCircleShadows || "boolean" === typeof Hx.keepCircleShadows) && "object" === typeof Ox && null !== Ox && Object.values(Ox).every((xx => "string" === typeof xx))
-    }
-    const Ix = "Bloxdhub",
-      jx = "https://bloxdhub.com/shaders";
-
-    function Nx(xx) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(xx)}`
-    }
-    const Ax = "Screenshot generation failed.",
-      fx = "Its screenshots couldn't be generated:";
-
-    function Tx(xx) {
-      var Hx;
-      return xx === Ax || null !== (Hx = null === xx || void 0 === xx ? void 0 : xx.startsWith(fx)) && void 0 !== Hx && Hx
+      }
     }
 
-    function ax(xx, Hx) {
-      return `shaderPacks/${xx}/${Hx}.json`
+    function we(ee) {
+      let {
+        text: Me
+      } = ee;
+      return (0, ne.jsx)("span", {
+        className: "StoreRainbowText",
+        children: Array.from(Me).map(((ee, Me) => (0, ne.jsx)("span", {
+          style: {
+            color: Ae[Me % Ae.length]
+          },
+          children: ee
+        }, Me)))
+      })
+    }
+    const Je = {
+      recipientOwns: "store:alreadyOwns",
+      sharesOwned: "store:sharesOwned",
+      recipientSharesOwned: "store:recipientSharesOwned",
+      subscribed: "store:subscribed",
+      recipientSubscribed: "store:recipientSubscribed"
+    };
+
+    function Xe(ee) {
+      let {
+        state: Me,
+        item: Pe,
+        price: Be,
+        busy: fe,
+        highlight: Ne = !1,
+        secondary: Qe = !1,
+        onAct: Fe,
+        onNeedRecipient: ke,
+        onLogin: de
+      } = ee;
+      const {
+        t: Re
+      } = (0, ge.A)(), ue = "superRank" === Pe ? (0, ve.t)(Date.now()).product.days : null, Ze = "superRank" === Pe && "hyper" === (0, ve.s)(Date.now()).look ? Ke.y : Ke.o, Se = Qe ? Ke.k : Ze, re = ee => null === ue ? Re(ee ? "general:gift" : "general:buy") : Re(ee ? "store:giftDays" : "store:buyDays", {
+        days: ue
+      }), Ie = (ee, Me) => {
+        const Pe = (0, ne.jsxs)(ne.Fragment, {
+          children: [null === ee && (0, ne.jsx)("span", {
+            className: "StoreCtaLabel StoreCtaLabelPending"
+          }), null !== ee && (0, ne.jsx)("span", {
+            className: "StoreCtaLabel",
+            title: ee,
+            children: ee
+          })]
+        });
+        return null !== ue ? (0, ne.jsxs)(ne.Fragment, {
+          children: [Me && (0, ne.jsx)("span", {
+            className: "StoreCtaIcon",
+            children: Me
+          }), Pe, (0, ne.jsxs)("span", {
+            className: "StoreCtaPrice",
+            children: ["\xb7", (0, ne.jsx)(ie.b, {
+              amount: Be
+            })]
+          })]
+        }) : (0, ne.jsxs)(ne.Fragment, {
+          children: [(0, ne.jsxs)("span", {
+            className: "StoreCtaLead",
+            children: [Pe, "\xb7"]
+          }), (0, ne.jsxs)("span", {
+            className: "StoreCtaPrice",
+            children: [Me, (0, ne.jsx)(ie.b, {
+              amount: Be
+            })]
+          })]
+        })
+      };
+      let De;
+      switch (Me) {
+        case "pending":
+          De = (0, ne.jsx)(Ze, {
+            className: "StoreCtaButton",
+            disabled: !0,
+            children: Ie(null)
+          });
+          break;
+        case "login":
+          De = (0, ne.jsx)(Se, {
+            className: "StoreCtaButton",
+            onClick: de,
+            children: Ie(re(!1))
+          });
+          break;
+        case "owned":
+          De = (0, ne.jsx)(Ke.k, {
+            className: "StoreCtaButton",
+            onClick: () => {
+              (0, Ue.d)("store")
+            },
+            children: (0, ne.jsxs)("span", {
+              className: "StoreCtaLabel",
+              children: [(0, ne.jsx)(me.c, {
+                name: "shirt"
+              }), " ", Re("store:equip")]
+            })
+          });
+          break;
+        case "recipientOwns":
+        case "sharesOwned":
+        case "recipientSharesOwned":
+        case "subscribed":
+        case "recipientSubscribed":
+          De = (0, ne.jsx)(Ze, {
+            className: "StoreCtaButton",
+            disabled: !0,
+            children: (0, ne.jsx)("span", {
+              className: "StoreCtaLabel",
+              children: Re(Je[Me])
+            })
+          });
+          break;
+        case "needsRecipient":
+        case "lookingUp":
+        case "gift":
+          De = (0, ne.jsx)(Ze, {
+            className: "StoreCtaButton",
+            disabled: "needsRecipient" === Me || null === Be,
+            loading: "lookingUp" === Me || fe,
+            onClick: Fe,
+            analyticsClick: {
+              id: "store.gift",
+              value: Pe
+            },
+            children: Ie(re(!0), Oe.b)
+          });
+          break;
+        case "buy":
+        case "recharge":
+          De = (0, ne.jsx)(Se, {
+            className: "StoreCtaButton",
+            loading: fe,
+            disabled: null === Be,
+            onClick: Fe,
+            analyticsClick: {
+              id: "store.buy",
+              value: Pe
+            },
+            children: Ie(re(!1))
+          })
+      }
+      return (0, ne.jsx)("div", {
+        className: Ee()("StoreCta", {
+          StoreCtaHighlight: Ne,
+          StoreCtaLabelFirst: null !== ue
+        }),
+        onClick: ee => {
+          ee.stopPropagation(), "needsRecipient" === Me && ke()
+        },
+        children: De
+      })
+    }
+    const le = {
+      common: "StorePackTileCommon",
+      uncommon: "StorePackTileUncommon",
+      rare: "StorePackTileRare",
+      epic: "StorePackTileEpic",
+      legendary: "StorePackTileLegendary",
+      mythic: "StorePackTileMythic"
+    };
+
+    function Ge(ee) {
+      var Me;
+      let {
+        pack: Pe,
+        state: fe,
+        busy: Ne,
+        onOpen: Ue,
+        onAct: Ke,
+        onNeedRecipient: ie,
+        onLogin: Oe
+      } = ee;
+      const {
+        t: ve
+      } = (0, ge.A)(), Ae = Qe.e[Pe], we = ke.j[Pe], Je = (0, de.s)(Pe), Ge = (0, Be.useRef)(null);
+      (0, re.m)(Pe, Ge);
+      const Ve = ae(fe),
+        ye = null !== (Me = Ae.displayName) && void 0 !== Me ? Me : Pe,
+        Le = (0, ue.e)((() => {
+          (0, Re.d)();
+          const ee = (0, re.g)(Pe);
+          void 0 !== ee && (0, Se.g)((0, re.c)(ee))
+        })),
+        [Ce] = (0, Be.useState)(Ze.d);
+      return (0, ne.jsxs)("div", {
+        className: Ee()("StoreTile StorePackTile", le[Ae.tier], {
+          StorePackTileOwned: "owned" === fe,
+          StorePackTileRecipientOwns: "recipientOwns" === fe,
+          StoreTileGift: Ve
+        }),
+        ...oe(ye),
+        ref: Ge,
+        "data-store-item": Pe,
+        onClick: Ue,
+        onPointerMove: ee => {
+          "mouse" !== ee.pointerType || 0 === ee.movementX && 0 === ee.movementY || Ce || Le.start()
+        },
+        onPointerLeave: Le.cancel,
+        children: [we && (0, ne.jsx)(we, {
+          simple: !0
+        }), (0, ne.jsx)("div", {
+          className: "StorePackCharacters",
+          children: Je.map((ee => (0, ne.jsx)("div", {
+            className: "StorePackCharacter",
+            style: {
+              backgroundImage: `url(${(0,de.l)(ee)})`
+            }
+          }, ee)))
+        }), (0, ne.jsx)("div", {
+          className: "StoreTileScrim"
+        }), Ve && (0, ne.jsx)("div", {
+          className: "StoreGiftRibbon"
+        }), (0, ne.jsx)(be.d, {
+          pack: Pe,
+          className: Ee()({
+            PackAnimatedBadgeBesideRibbon: Ve
+          })
+        }), (0, ne.jsxs)("div", {
+          className: "StoreTileContent",
+          children: [(0, ne.jsx)("div", {
+            className: "StoreTileTitle",
+            children: ye
+          }), (0, ne.jsxs)("div", {
+            className: "StoreTileMeta",
+            children: [(0, ne.jsx)(Ie.c, {
+              tier: Ae.tier
+            }), " \xb7 ", (0, De.b)(ve, Pe), "owned" === fe && (0, ne.jsxs)("span", {
+              className: "StoreTileOwned",
+              children: [" \xb7 ", (0, ne.jsx)(me.c, {
+                name: "check"
+              }), " ", ve("general:owned")]
+            })]
+          }), (0, ne.jsx)(Xe, {
+            state: fe,
+            item: Pe,
+            price: (0, Fe.f)(Pe),
+            busy: Ne,
+            onAct: Ke,
+            onNeedRecipient: ie,
+            onLogin: Oe
+          })]
+        })]
+      })
+    }
+  },
+  7748: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      b: () => Fe,
+      f: () => Qe
+    });
+    var Be = Pe(1826),
+      fe = Pe(638),
+      Ee = Pe(5159);
+    const Ne = ["snowmanSet", "skis", "reindeerPet"];
+
+    function Qe(ee) {
+      var Me;
+      return null !== (Me = (0, Be.f)(ee)) && void 0 !== Me ? Me : Be.i[Be.i.length - 1]
     }
 
-    function Px(xx, Hx, Ox, rx) {
-      return null === Hx.renderId ? zx(xx, Hx.baselineVersion, Ox, rx) : `${xx}/${function(xx,Hx,Ox,rx){return`shaderPacks/${xx}/${Hx}/${Ox}-${rx}.webp`}(Hx.packId,Hx.renderId,Ox,rx)}`
+    function Fe() {
+      const ee = Qe(Date.now()),
+        Me = {};
+      let Pe = 0;
+      for (const fe of ee.tiers) {
+        const ee = fe.hyper;
+        var Be;
+        if ("cosmetic" === (null === ee || void 0 === ee ? void 0 : ee.kind) && Ne.includes(ee.id)) Object.assign(Me, null === (Be = (0, Ee.u)(ee)) || void 0 === Be ? void 0 : Be.cosmetics), Pe++
+      }
+      return Pe < Ne.length && console.warn(`Hyper Rank's character wears ${Pe} of its ${Ne.length} rewards: ${ee.seasonId} lacks the others`), {
+        ...Me,
+        cape: fe.f.cape
+      }
+    }
+  },
+  36142: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      e: () => Ee,
+      g: () => Ne
+    });
+    var Be = Pe(3168),
+      fe = Pe(3191);
+
+    function Ee() {
+      return (0, Be.purchasesAllowed)() && (0, fe.b)(Date.now())
     }
 
-    function zx(xx, Hx, Ox, rx) {
-      return `${xx}/${function(xx,Hx,Ox){return`shaderPacks/baseline/${xx}/${Hx}-${Ox}.webp`}(Hx,Ox,rx)}`
+    function Ne() {
+      return (0, Be.usePurchasesAllowed)(), Ee()
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const ee in modules) Object.freeze(modules[ee]);

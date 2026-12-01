@@ -1,790 +1,857 @@
 export const id = 182;
 export const ids = [182];
 export const modules = {
-  41449: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => hx,
-      c: () => cx
+  39134: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      e: () => Oe,
+      i: () => Re,
+      l: () => ke,
+      o: () => Ke
     });
-    var rx = Ox(21);
-    let Kx = !1;
+    var Be = Pe(36108),
+      fe = Pe(3547),
+      Ee = Pe(3551),
+      Ne = Pe(10155),
+      Qe = Pe(1697),
+      Fe = Pe(59),
+      ge = Pe(80),
+      Ue = Pe(1456);
 
-    function hx() {
-      return Kx
+    function Ke() {
+      var ee;
+      return (0, Qe.i)(fe.g, (0, fe.F)()), (0, Ue.jsx)(Ue.Fragment, {
+        children: null === (ee = (0, fe.F)()) || void 0 === ee ? void 0 : ee.content
+      })
     }
 
-    function cx(xx) {
-      Kx !== xx && (Kx = xx, rx.j.ao("replayViewer|videoExportChanged"))
+    function ke(ee) {
+      var Me;
+      let {
+        show: Pe
+      } = ee;
+      (0, Qe.i)(fe.g, (0, fe.F)());
+      const ge = null === (Me = (0, fe.F)()) || void 0 === Me ? void 0 : Me.menu;
+      return (0, Fe.useEffect)((() => {
+        var ee;
+        Pe || (null === ge || void 0 === ge || null === (ee = ge.onClose) || void 0 === ee || ee.call(ge), (0, Ee.r)())
+      }), [Pe, ge]), (0, Fe.useEffect)((() => Pe ? (0, Ne.f)(Ee.z, Ee.g) : void 0), [Pe]), (0, Ue.jsx)(Be.d, {
+        showing: Pe,
+        globallyUniqueKey: "clientGameMenu",
+        children: null === ge || void 0 === ge ? void 0 : ge.content
+      })
+    }
+    const ie = new Map,
+      de = new Set;
+
+    function me(ee, Me) {
+      Me ? ie.set(ee, Me) : ie.delete(ee);
+      for (const Pe of de) Pe()
+    }
+
+    function Oe(ee) {
+      let {
+        placement: Me = "bottom"
+      } = ee;
+      const Pe = (0, Fe.useRef)(null);
+      return (0, Fe.useLayoutEffect)((() => {
+        const ee = Pe.current;
+        return me(Me, ee), () => {
+          ie.get(Me) === ee && me(Me, null)
+        }
+      }), [Me]), (0, Ue.jsx)("div", {
+        ref: Pe,
+        id: `clientGameHud-${Me}`,
+        style: {
+          display: "contents"
+        }
+      })
+    }
+
+    function Re(ee) {
+      let {
+        children: Me,
+        placement: Pe = "bottom"
+      } = ee;
+      const [Be, fe] = (0, Fe.useState)((() => {
+        var ee;
+        return null !== (ee = ie.get(Pe)) && void 0 !== ee ? ee : null
+      }));
+      return (0, Fe.useEffect)((() => {
+        const ee = () => {
+          var ee;
+          fe(null !== (ee = ie.get(Pe)) && void 0 !== ee ? ee : null)
+        };
+        return de.add(ee), ee(), () => {
+          de.delete(ee)
+        }
+      }), [Pe]), Be ? (0, ge.createPortal)(Me, Be) : null
     }
   },
-  38729: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => Dx,
-      e: () => Jx,
-      h: () => Sx,
-      k: () => tx,
-      m: () => Tx
+  10155: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      d: () => Ee,
+      f: () => fe
     });
-    var rx = Ox(737),
-      Kx = Ox(2098),
-      hx = Ox(5964);
-    class cx {
-      constructor(xx, Hx) {
-        this.width = xx, this.ji = Hx, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(xx * Hx)
-      }
-      push(xx) {
-        let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const Ox = this.data,
-          rx = this.next * this.width;
-        for (let Kx = 0; Kx < this.width; Kx++) Ox[rx + Kx] = xx[Hx + Kx];
-        this.next = (this.next + 1) % this.ji, this.size = Math.min(this.size + 1, this.ji)
-      }
-      rows() {
-        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
-        const Ox = [],
-          rx = (this.next - this.size + this.ji) % this.ji;
-        for (let Kx = 0; Kx < this.size; Kx++) {
-          const hx = (rx + Kx) % this.ji * this.width;
-          this.data[hx + xx] >= Hx && Ox.push(Array.from(this.data.subarray(hx, hx + this.width)))
+    let Be = null;
+    const fe = function(ee) {
+        const Me = {
+          cycle: ee,
+          canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
+        };
+        return Be = Me, () => {
+          Be === Me && (Be = null)
         }
-        return Ox
+      },
+      Ee = () => {
+        var ee;
+        return null !== (ee = Be) && void 0 !== ee && ee.canCycle() ? Be.cycle : null
       }
-      lines() {
-        return this.rows().map((xx => xx.join(",")))
-      }
-    }
-    const Jx = 10,
-      tx = {
-        idle: 0,
-        Wo: 1,
-        mq: 2,
-        lq: 3,
-        nN: 4
-      },
-      Sx = {
-        none: 0,
-        skipped: 1,
-        paced: 2,
-        drawn: 3
-      },
-      Dx = {
-        lockGained: 1,
-        lockLost: 2,
-        lockError: 3,
-        visible: 4,
-        hidden: 5,
-        focus: 6,
-        blur: 7,
-        jsClient: 8,
-        wasmClient: 9,
-        droppedCopies: 10,
-        stepsLost: 11,
-        cameraSetsLost: 12
-      },
-      ox = 12e3,
-      ix = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit"],
-      Xx = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
-      Ix = ["nowMs", "dtMs", "heading", "pitch", "kind"],
-      jx = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
-      Nx = ["nowMs", "change", "count"];
+  },
+  41244: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      c: () => Ne
+    });
+    var Be = Pe(41235),
+      fe = Pe(1456);
+    const Ee = 1.5;
 
-    function Ax(xx) {
-      return "js" === xx ? Dx.jsClient : Dx.wasmClient
-    }
-    class fx {
-      constructor() {
-        this.steps = new cx(Jx, ox), this.events = new cx(Xx.length, ox), this.frames = new cx(Ix.length, ox), this.cameraSets = new cx(hx.d, 256), this.changes = new cx(Nx.length, 256)
-      }
-    }
-    const Tx = new class {
-      constructor() {
-        this.rings = null, this.sample = new Float64Array(Xx.length), this.startedClient = null, this.startedAtMs = 0
-      }
-      get client() {
-        return this.startedClient
-      }
-      start(xx, Hx) {
-        this.startedClient = xx, this.startedAtMs = performance.now(), null !== this.rings ? this.change(Ax(xx)) : Hx && this.allocate()
-      }
-      lockGained() {
-        this.allocate(), this.change(Dx.lockGained)
-      }
-      allocate() {
-        null === this.rings && (this.rings = new fx, null !== this.startedClient && this.changeAt(this.startedAtMs, Ax(this.startedClient), 1))
-      }
-      step(xx, Hx) {
-        var Ox;
-        xx[Hx + 6] !== tx.nN && (null === (Ox = this.rings) || void 0 === Ox || Ox.steps.push(xx, Hx))
-      }
-      cameraSet(xx, Hx) {
-        var Ox;
-        null === (Ox = this.rings) || void 0 === Ox || Ox.cameraSets.push(xx, Hx)
-      }
-      mouseMove(xx, Hx) {
-        const Ox = this.rings;
-        if (null === Ox) return;
-        const rx = this.sample;
-        rx[0] = xx.timeStamp, rx[1] = performance.now(), rx[2] = xx.movementX, rx[3] = xx.movementY, rx[4] = Hx ? 1 : 0, Ox.events.push(rx)
-      }
-      frame(xx, Hx, Ox, rx) {
-        const Kx = this.rings;
-        if (null === Kx || rx === Sx.none) return;
-        const hx = this.sample;
-        hx[0] = performance.now(), hx[1] = xx, hx[2] = Hx, hx[3] = Ox, hx[4] = rx, Kx.frames.push(hx)
-      }
-      change(xx) {
-        let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.changeAt(performance.now(), xx, Hx)
-      }
-      changeAt(xx, Hx, Ox) {
-        const rx = this.rings;
-        if (null === rx) return;
-        const Kx = this.sample;
-        Kx[0] = xx, Kx[1] = Hx, Kx[2] = Ox, rx.changes.push(Kx)
-      }
-      dumpText() {
-        var xx, Hx;
-        const Ox = this.rings;
-        return [`look records (${this.startedClient}): ${ix.join(",")}`, ...null !== (xx = null === Ox || void 0 === Ox ? void 0 : Ox.steps.lines()) && void 0 !== xx ? xx : [], `mousemove events: ${Xx.join(",")}`, ...null !== (Hx = null === Ox || void 0 === Ox ? void 0 : Ox.events.lines()) && void 0 !== Hx ? Hx : []].join("\n")
-      }
-      toJson(xx, Hx) {
-        var Ox;
-        const Kx = xx - 6e4,
-          hx = this.rings,
-          cx = function(xx, Hx) {
-            var Ox;
-            let rx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-            const hx = null !== (Ox = null === xx || void 0 === xx ? void 0 : xx.rows(rx, Kx)) && void 0 !== Ox ? Ox : [];
-            return {
-              columns: Hx,
-              fromMs: 0 === hx.length ? null : hx[0][rx],
-              rows: hx
-            }
-          };
-        return {
-          version: rx.c,
-          client: null !== (Ox = this.startedClient) && void 0 !== Ox ? Ox : "not started",
-          savedAt: (new Date).toISOString(),
-          savedAtMs: xx,
-          keptMs: 6e4,
-          page: window.location.href,
-          userAgent: navigator.userAgent,
-          devicePixelRatio: window.devicePixelRatio,
-          screen: {
-            width: window.screen.width,
-            height: window.screen.height
+    function Ne(ee) {
+      let {
+        zoom: Me,
+        zoomInLabel: Pe,
+        zoomOutLabel: Ne
+      } = ee;
+      return (0, fe.jsxs)("div", {
+        className: "ClientGameMapZoomControls",
+        children: [(0, fe.jsx)("button", {
+          type: "button",
+          "aria-label": Pe,
+          disabled: Me.view.zoom >= Be.e,
+          onClick: () => {
+            Me.zoomBy(Ee)
           },
-          fA: null !== document.pointerLockElement,
-          visibility: document.visibilityState,
-          ...Hx,
-          outcomes: tx,
-          frameKinds: Sx,
-          changes: Dx,
-          lookSteps: cx(null === hx || void 0 === hx ? void 0 : hx.steps, ix),
-          mouseMoves: cx(null === hx || void 0 === hx ? void 0 : hx.events, Xx, 1),
-          frames: cx(null === hx || void 0 === hx ? void 0 : hx.frames, Ix),
-          cameraSets: cx(null === hx || void 0 === hx ? void 0 : hx.cameraSets, jx),
-          pageChanges: cx(null === hx || void 0 === hx ? void 0 : hx.changes, Nx)
-        }
-      }
-      save(xx) {
-        const Hx = JSON.stringify(this.toJson(performance.now(), xx));
-        (0, Kx.e)(new Blob([Hx], {
-          type: "application/json"
-        }), `bloxd-mouse-look-${(new Date).toISOString().replace(/[:.]/g,"-")}.json`)
-      }
-    }
-  },
-  38725: (xx, Hx, Ox) => {
-    Ox.r(Hx), Ox.d(Hx, {
-      LOOK_DEBUG_HEADER: () => Dx,
-      endLookDebugTake: () => Ax,
-      noteLookDroppedCopy: () => fx,
-      saveLookCapture: () => Tx,
-      startLookDebug: () => Nx
-    });
-    var rx = Ox(5964),
-      Kx = Ox(4160),
-      hx = Ox(2282);
-    const cx = new Map(Object.entries(rx.j).map((xx => {
-      let [Hx, Ox] = xx;
-      return [Ox, Hx]
-    })));
-
-    function Jx(xx) {
-      return (0, hx.A)(xx).toFixed(1)
-    }
-
-    function tx(xx, Hx) {
-      return `camera set by ${cx.get(xx[Hx+1])}: heading ${`${Jx(xx[Hx+2])} -> ${Jx(xx[Hx+4])}`} deg, pitch ${`${Jx(xx[Hx+3])} -> ${Jx(xx[Hx+5])}`} deg, at ${xx[Hx].toFixed(1)} ms`
-    }
-    var Sx = Ox(38729);
-    const Dx = 2;
-
-    function ox(xx) {
-      return Number.isFinite(xx) ? String(Math.round(10 * xx) / 10) : String(xx)
-    }
-
-    function ix(xx) {
-      return Number.isFinite(xx) ? xx.toFixed(1) : String(xx)
-    }
-    class Xx {
-      constructor() {
-        this.frames = 0, this.looked = 0, this.idle = 0, this.mq = 0, this.pastLimit = 0, this.lockSkips = 0, this.nN = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
-      }
-      moved() {
-        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.mq > 0 || this.dropped > 0 || this.cameraSets > 0
-      }
-      hasEvent() {
-        return this.mq > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
-      }
-    }
-    class Ix {
-      constructor() {
-        var xx = this;
-        this.topicOn = (0, Kx.o)("look"), this.remote = (0, Kx.r)(), this.tally = new Xx, this.takes = null, this.started = !1, this.record = function(Hx) {
-          let Ox = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-          if (Sx.m.step(Hx, Ox), !xx.topicOn) return;
-          const rx = Hx[Ox],
-            Kx = Hx[Ox + 1],
-            hx = Hx[Ox + 2],
-            cx = Hx[Ox + 3],
-            Jx = Hx[Ox + 4],
-            tx = Hx[Ox + 5],
-            Dx = Hx[Ox + 6],
-            Xx = Hx[Ox + 7],
-            Ix = Hx[Ox + 8],
-            jx = Hx[Ox + 9],
-            Nx = xx.tally;
-          switch (Nx.frames++, Dx) {
-            case Sx.k.idle:
-              return void Nx.idle++;
-            case Sx.k.nN:
-              return void Nx.nN++;
-            case Sx.k.lq:
-              return Nx.lockSkips++, void(0 === hx && 0 === cx || xx.outlier(`lock skip dropped raw (${ox(hx)}, ${ox(cx)}) at ${ix(rx)} ms`))
-          }
-          Nx.looked++, Number.isFinite(Kx) && (Nx.dtMin = Math.min(Nx.dtMin, Kx), Nx.dtMax = Math.max(Nx.dtMax, Kx), Nx.dtSum += Kx, Kx > 0 && (Nx.peakRate = Math.max(Nx.peakRate, Math.hypot(Jx, tx) / Kx))), Nx.raw[0] += hx, Nx.raw[1] += cx, Nx.turned[0] += Jx, Nx.turned[1] += tx;
-          const Ax = Math.abs(hx) > jx || Math.abs(cx) > jx,
-            fx = `raw (${ox(hx)}, ${ox(cx)}) over ${ix(Kx)} ms, limit ${ox(jx)}, filter v (${Xx.toFixed(3)}, ${Ix.toFixed(3)}) px/ms, at ${ix(rx)} ms`;
-          Dx === Sx.k.mq ? (Nx.mq++, xx.outlier(`spike put right: ${fx} -> turned (${ox(Jx)}, ${ox(tx)})`)) : Ax ? (Nx.pastLimit++, xx.outlier(`kept past limit: ${fx}`)) : Kx > 50 && (Nx.longFrames++, xx.remote || xx.outlier(`long frame: ${fx}, turned in full`))
-        }, this.onMouseMove = xx => {
-          const Hx = null !== document.pointerLockElement;
-          if (Sx.m.mouseMove(xx, Hx), !this.topicOn) return;
-          const Ox = this.tally,
-            {
-              movementX: rx,
-              movementY: Kx
-            } = xx;
-          Ox.events++;
-          const hx = Math.max(Math.abs(rx), Math.abs(Kx));
-          Ox.eventMax = Math.max(Ox.eventMax, hx), hx >= 200 && (Ox.bigEvents++, this.eventOutlier(`big mousemove (${rx}, ${Kx}) at ${ix(xx.timeStamp)} ms, lock ${Hx?"UJ":"free"}`))
-        }, this.onLockChange = () => {
-          const xx = document.pointerLockElement;
-          xx ? Sx.m.lockGained() : Sx.m.change(Sx.b.lockLost), this.topicOn && (0, Kx.j)("look", `pointer lock ${xx?`gained (${xx.tagName.toLowerCase()})`:"lost"} at ${ix(performance.now())} ms`)
-        }, this.onLockError = () => {
-          Sx.m.change(Sx.b.lockError), this.topicOn && (0, Kx.j)("look", `pointer lock request failed at ${ix(performance.now())} ms`)
-        }, this.onVisibility = () => {
-          Sx.m.change("hidden" === document.visibilityState ? Sx.b.hidden : Sx.b.visible), this.topicOn && (0, Kx.j)("look", `page ${document.visibilityState} at ${ix(performance.now())} ms`)
-        }, this.onFocus = () => {
-          Sx.m.change(Sx.b.focus)
-        }, this.onBlur = () => {
-          Sx.m.change(Sx.b.blur)
-        }, this.flush = () => {
-          if (this.takeRecords(), !this.topicOn) return;
-          const xx = this.tally;
-          if (this.tally = new Xx, !xx.moved() || this.remote && !xx.hasEvent()) return;
-          const Hx = xx.looked > 0 ? xx.dtSum / xx.looked : NaN,
-            Ox = [`${xx.frames} frames (${xx.looked} looked, ${xx.idle} idle${"wasm"===Sx.m.client?`, ${xx.nN} carried`:""})`, `dt avg ${ix(Hx)} min ${ix(xx.dtMin)} max ${ix(xx.dtMax)}, ${xx.longFrames} long`, `${xx.events} mousemoves (max ${ox(xx.eventMax)} px, ${xx.bigEvents} big)`, `raw (${ox(xx.raw[0])}, ${ox(xx.raw[1])}) turned (${ox(xx.turned[0])}, ${ox(xx.turned[1])})`, `peak ${xx.peakRate.toFixed(2)} px/ms`, `put right ${xx.mq}, past limit ${xx.pastLimit}, lock skips ${xx.lockSkips}`, "lock " + (document.pointerLockElement ? "UJ" : "free")];
-          xx.dropped > 0 && Ox.push(`${xx.dropped} doubled spike copies dropped`), xx.cameraSets > 0 && Ox.push(`${xx.cameraSets} camera sets`), xx.cameraSetsLost > 0 && Ox.push(`${xx.cameraSetsLost} camera set records lost`), xx.lost > 0 && Ox.push(`${xx.lost} records lost`), xx.suppressed > 0 && Ox.push(`${xx.suppressed} outlier lines not shown`), (0, Kx.j)("look", `1s: ${Ox.join("; ")}`)
-        }
-      }
-      start(xx, Hx) {
-        if (Sx.m.start(xx, null !== document.pointerLockElement), this.takes = Hx, this.topicOn) {
-          const {
-            screen: Hx
-          } = window;
-          (0, Kx.j)("look", `start: ${xx} client, dpr ${window.devicePixelRatio}, screen ${Hx.width}x${Hx.height}, pointer lock ${document.pointerLockElement?"UJ":"free"}`)
-        }
-        this.started || (this.started = !0, window.addEventListener("mousemove", this.onMouseMove, {
-          capture: !0,
-          passive: !0
-        }), window.addEventListener("focus", this.onFocus), window.addEventListener("blur", this.onBlur), document.addEventListener("pointerlockchange", this.onLockChange), document.addEventListener("pointerlockerror", this.onLockError), document.addEventListener("visibilitychange", this.onVisibility), setInterval(this.flush, 1e3), this.topicOn && !this.remote && (0, Kx.f)("look", (() => Sx.m.dumpText())))
-      }
-      outlier(xx) {
-        const Hx = this.tally;
-        Hx.outliers >= 20 ? Hx.suppressed++ : (Hx.outliers++, (0, Kx.j)("look", xx))
-      }
-      eventOutlier(xx) {
-        const Hx = this.tally;
-        Hx.eventLines >= 10 ? Hx.suppressed++ : (Hx.eventLines++, (0, Kx.j)("look", xx))
-      }
-      takeRecords() {
-        if (null === this.takes) return;
-        const xx = this.takes.look();
-        if (xx.length >= Dx) {
-          this.counted(Sx.b.stepsLost, xx[0]), this.counted(Sx.b.droppedCopies, xx[1]);
-          for (let Hx = Dx; Hx + Sx.e <= xx.length; Hx += Sx.e) this.record(xx, Hx)
-        }
-        const Hx = this.takes.cameraSets();
-        if (Hx.length >= rx.b) {
-          this.counted(Sx.b.cameraSetsLost, Hx[0]);
-          for (let xx = rx.b; xx + rx.d <= Hx.length; xx += rx.d) Sx.m.cameraSet(Hx, xx), this.topicOn && (this.tally.cameraSets++, this.outlier(tx(Hx, xx)))
-        }
-      }
-      droppedCopy() {
-        this.counted(Sx.b.droppedCopies, 1)
-      }
-      counted(xx, Hx) {
-        if (0 === Hx) return;
-        if (Sx.m.change(xx, Hx), !this.topicOn) return;
-        const Ox = this.tally;
-        xx === Sx.b.droppedCopies ? Ox.dropped += Hx : xx === Sx.b.stepsLost ? Ox.lost += Hx : Ox.cameraSetsLost += Hx
-      }
-      endTake() {
-        this.takeRecords(), this.takes = null
-      }
-    }
-    let jx = null;
-
-    function Nx(xx) {
-      let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      return jx ??= new Ix, jx.start(xx, Hx), jx.record
-    }
-
-    function Ax() {
-      var xx;
-      null === (xx = jx) || void 0 === xx || xx.endTake()
-    }
-
-    function fx() {
-      var xx;
-      null === (xx = jx) || void 0 === xx || xx.droppedCopy()
-    }
-    async function Tx(xx) {
-      var Hx;
-      null === (Hx = jx) || void 0 === Hx || Hx.takeRecords();
-      const {
-        clientHintsRead: rx,
-        debugDeviceLines: Kx
-      } = await Ox.e(35).then((() => Ox(35835)));
-      await rx, Sx.m.save({
-        ...xx,
-        device: Kx()
+          children: "+"
+        }), (0, fe.jsx)("button", {
+          type: "button",
+          "aria-label": Ne,
+          disabled: Me.view.zoom <= 1,
+          onClick: () => {
+            Me.zoomBy(1 / Ee)
+          },
+          children: "\u2212"
+        })]
       })
     }
   },
-  41411: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => Jx
-    });
-    var rx = Ox(21),
-      Kx = Ox(1499),
-      hx = Ox(2738);
-    const cx = "Reconnecting";
-    class Jx {
-      constructor(xx) {
-        this.hooks = xx, this.graceMs = 0, this.sessionBased = !1, this.controller = void 0, this.frozen = !1, this.stopped = !1, this.listening = !1, this.ended = !1, this.retryNow = () => {
-          "visible" === document.visibilityState && this.controller.retryNow()
-        }, this.onPageHide = xx => {
-          xx.persisted || this.leave()
-        }, this.controller = new hx.k((Hx => xx.reconnect(Hx)), {
-          isSessionLive: () => !this.ended && xx.isLive(),
-          onPhaseChanged: xx => {
-            this.onPhaseChanged(xx)
-          },
-          onReconnected: Hx => {
-            xx.onReconnected(Hx)
-          },
-          onGaveUp: Hx => {
-            !this.ended && xx.isLive() && xx.onGaveUp(this.sessionBased, Hx)
-          }
-        })
-      }
-      onInitialInfo(xx, Hx) {
-        this.graceMs = xx, this.sessionBased = Hx
-      }
-      canHoldSeat() {
-        return this.graceMs > 0 && !this.ended
-      }
-      isResuming() {
-        return "connected" !== this.controller.phase
-      }
-      onConnectionLost(xx) {
-        this.ended || this.controller.onConnectionLost(xx, this.graceMs)
-      }
-      onResuming() {
-        this.ended || this.controller.onResuming()
-      }
-      onResumed() {
-        this.controller.stop()
-      }
-      leave() {
-        const xx = this.isResuming() && !this.controller.awaitingResumeOnRoom,
-          Hx = this.controller.heldToken;
-        this.end(), xx && "" !== Hx && this.hooks.releaseSeat(Hx)
-      }
-      end() {
-        this.ended = !0, this.controller.stop()
-      }
-      onPhaseChanged(xx) {
-        const Hx = (0, hx.z)(xx);
-        Hx !== this.stopped && (this.stopped = Hx, this.hooks.freeze(Hx));
-        const Ox = "frozen" === xx || "resuming" === xx && this.frozen;
-        Ox && !this.frozen ? (0, Kx.v)(cx, {
-          overridesPause: !0
-        }) : !Ox && this.frozen && (0, Kx.u)(cx), this.frozen = Ox, this.setListening("connected" !== xx), rx.j.ao(hx.w, Ox ? "frozen" : xx)
-      }
-      setListening(xx) {
-        xx !== this.listening && (this.listening = xx, xx ? (window.addEventListener("online", this.retryNow), document.addEventListener("visibilitychange", this.retryNow), window.addEventListener("pagehide", this.onPageHide)) : (window.removeEventListener("online", this.retryNow), document.removeEventListener("visibilitychange", this.retryNow), window.removeEventListener("pagehide", this.onPageHide)))
+  41108: (ee, Me, Pe) => {
+    function Be(ee, Me, Pe) {
+      var Be;
+      const {
+        width: fe,
+        height: Ee
+      } = Pe, Ne = null !== (Be = ee.text) && void 0 !== Be ? Be : ee, Qe = (Ne.x / 100 - .5) * fe, Fe = (Ne.y / 100 - .5) * Ee, ge = fe / 2 - Me.x;
+      if (null !== ee.text && Math.abs(Qe) <= ge && Fe >= Me.top - Ee / 2 && Fe <= Ee / 2 - Me.bottom) return {
+        x: Ne.x,
+        y: Ne.y
+      };
+      const Ue = Math.min(0 === Qe ? 1 / 0 : ge / Math.abs(Qe), Fe > 0 ? (Ee / 2 - Me.bottom) / Fe : Fe < 0 ? (Me.top - Ee / 2) / Fe : 1 / 0);
+      return !Number.isFinite(Ue) || Ue < 0 ? {
+        x: 50,
+        y: 50
+      } : {
+        x: 50 + Qe * Ue / fe * 100,
+        y: 50 + Fe * Ue / Ee * 100
       }
     }
+    Pe.d(Me, {
+      e: () => Be
+    })
   },
-  41414: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => Kx
+  41147: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      d: () => Ne
     });
-    var rx = Ox(40045);
-    class Kx {
-      constructor(xx) {
-        let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.onSilent = xx, this.now = Hx, this.lastHeardAt = void 0, this.resumedAt = void 0, this.lastCheckAt = void 0, this.wasVisible = "visible" === document.visibilityState, this.interval = void 0, this.check = () => {
-          var xx;
-          const Hx = this.now(),
-            Ox = Hx - this.lastCheckAt <= 2e3;
-          this.lastCheckAt = Hx;
-          const Kx = "visible" === document.visibilityState;
-          !Kx || Ox && this.wasVisible || (this.resumedAt = Hx), this.wasVisible = Kx, Kx && null !== (xx = rx.b.serverSilenceExcused) && void 0 !== xx && xx.call(rx.b) ? this.lastHeardAt = Hx : Kx && Hx - this.lastHeardAt > 12e3 && Hx - this.resumedAt > 2e3 && this.onSilent()
-        }, this.lastHeardAt = Hx(), this.resumedAt = this.lastHeardAt, this.lastCheckAt = this.lastHeardAt, this.interval = setInterval(this.check, 1e3), document.addEventListener("visibilitychange", this.check), window.addEventListener("online", this.check)
+    const Be = 4,
+      fe = 12e3,
+      Ee = 1e3;
+    class Ne {
+      constructor() {
+        let {
+          limit: ee = Be,
+          windowMs: Me = fe,
+          spacingMs: Pe = Ee,
+          now: Ne = Date.now
+        } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        this.sent = [], this.lastSentAt = -1 / 0, this.timer = null, this.listeners = new Set, this.priority = new Set, this.limit = void 0, this.windowMs = void 0, this.spacingMs = void 0, this.now = void 0, this.limit = ee, this.windowMs = Me, this.spacingMs = Pe, this.now = Ne
       }
-      heard() {
-        this.lastHeardAt = this.now()
+      isPacing() {
+        return !this.canSendPriority() || this.isPriorityWaiting()
+      }
+      canSendPriority() {
+        return this.prune(), this.sent.length < this.limit && this.now() - this.lastSentAt >= this.spacingMs
+      }
+      tryStart() {
+        for (const ee of this.priority) ee.flush();
+        return !this.isPacing() && (this.start(), !0)
+      }
+      start() {
+        this.prune();
+        const ee = this.now();
+        this.sent.push(ee), this.lastSentAt = ee, this.schedule(), this.notify()
+      }
+      addPriority(ee) {
+        return this.priority.add(ee), () => {
+          this.priority.delete(ee)
+        }
+      }
+      subscribe(ee) {
+        return this.listeners.add(ee), () => {
+          this.listeners.delete(ee)
+        }
       }
       dispose() {
-        clearInterval(this.interval), document.removeEventListener("visibilitychange", this.check), window.removeEventListener("online", this.check)
+        this.clearTimer(), this.sent = [], this.listeners.clear(), this.priority.clear()
+      }
+      isPriorityWaiting() {
+        for (const ee of this.priority)
+          if (ee.waiting()) return !0;
+        return !1
+      }
+      prune() {
+        const ee = this.now() - this.windowMs;
+        for (; this.sent.length > 0 && this.sent[0] <= ee;) this.sent.shift()
+      }
+      schedule() {
+        this.clearTimer();
+        const ee = this.now(),
+          Me = this.lastSentAt + this.spacingMs,
+          Pe = Math.min(Me > ee ? Me : 1 / 0, this.sent.length > 0 ? this.sent[0] + this.windowMs : 1 / 0);
+        Pe !== 1 / 0 && (this.timer = setTimeout((() => {
+          this.timer = null, this.prune(), this.schedule(), this.notify()
+        }), Math.max(0, Pe - ee)))
+      }
+      notify() {
+        for (const ee of this.listeners) ee()
+      }
+      clearTimer() {
+        null !== this.timer && (clearTimeout(this.timer), this.timer = null)
       }
     }
   },
-  41430: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => ix,
-      i: () => Xx
+  41235: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      e: () => fe,
+      h: () => Be,
+      l: () => Fe,
+      p: () => Ue,
+      s: () => ke,
+      u: () => Ke
     });
-    var rx = Ox(2056),
-      Kx = Ox(212),
-      hx = Ox(2033),
-      cx = Ox(2159),
-      Jx = Ox(1373),
-      tx = Ox(142),
-      Sx = Ox(1294);
-    async function Dx(xx, Hx) {
-      const {
-        "3PSIDMCPP": Ox
-      } = await (0, Sx.postJsonWithMetricsCookiesAndJsonResponse)(`${Jx.clientSideServerUrls.indexUrl}/index/app-attestation`, Hx, {
-        retries: 0
-      }, xx.getMetricsCookies());
-      xx.setAppAttestedAuthJwt(Ox)
+    const Be = {
+        zoom: 1,
+        x: 0,
+        y: 0
+      },
+      fe = 12,
+      Ee = {
+        x0: 0,
+        y0: 0,
+        x1: 1,
+        y1: 1
+      },
+      Ne = .45;
+
+    function Qe(ee, Me, Pe) {
+      return Math.min(Pe, Math.max(Me, ee))
     }
-    async function ox(xx) {
-      if ("mobileAndroid" === tx.siteUsed && await async function(xx) {
-          try {
-            return await Dx(xx, {
-              trafficCode: await xx.getTrafficCode()
-            }), !0
-          } catch (Hx) {
-            return console.log("The traffic code didn't attest the app; asking it for a token:", Hx), !1
-          }
-        }(xx)) return !0;
-      try {
-        const {
-          token: Hx
-        } = await (0, cx.d)();
-        return await Dx(xx, {
-          appCheckToken: Hx
-        }), !0
-      } catch (Hx) {
-        return Hx instanceof rx.b && "failed" === Hx.code ? (console.warn("The app couldn't get an App Check token:", Hx), xx.markAppAttestationTried()) : console.error("Failed to attest the app:", Hx), !1
+
+    function Fe(ee, Me, Pe) {
+      const Be = Math.min(1, Pe * Me / ee),
+        fe = Math.min(1, ee / (Pe * Me));
+      return {
+        x0: (1 - Be) / 2,
+        y0: (1 - fe) / 2,
+        x1: (1 + Be) / 2,
+        y1: (1 + fe) / 2
       }
     }
-    async function ix(xx, Hx) {
-      return function(xx) {
-        return "object" === typeof xx && null !== xx && xx.code === Kx.e.VpnIp.code
-      }(Hx) && function(xx) {
-        return hx.c.supports("appCheck") && xx.isLoggedIn() && !xx.hasTriedAppAttestation()
-      }(xx) && await ox(xx)
+
+    function ge(ee, Me, Pe, Be) {
+      const fe = Me * (Be - Pe);
+      if (fe <= 1) return .5 - Me * (Pe + Be) / 2;
+      const Ee = Ne * Math.min(1, fe - 1);
+      return Qe(ee, 1 - Me * Be - Ee, Ee - Me * Pe)
     }
-    async function Xx(xx, Hx) {
-      try {
-        return await Hx()
-      } catch (Ox) {
-        if (!await ix(xx, Ox)) throw Ox
+
+    function Ue(ee, Me) {
+      const Pe = Qe(ee.zoom, 1, fe);
+      return {
+        zoom: Pe,
+        x: ge(ee.x, Pe, Me.x0, Me.x1),
+        y: ge(ee.y, Pe, Me.y0, Me.y1)
       }
-      return Hx()
+    }
+
+    function Ke(ee, Me, Pe, Be) {
+      let Ne = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Ee;
+      const Fe = Qe(ee.zoom * Me, 1, fe),
+        ge = Fe / ee.zoom;
+      return Ue({
+        zoom: Fe,
+        x: Pe - (Pe - ee.x) * ge,
+        y: Be - (Be - ee.y) * ge
+      }, Ne)
+    }
+
+    function ke(ee, Me, Pe) {
+      let Be = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Ee;
+      return Ue({
+        zoom: ee.zoom,
+        x: ee.x + Me,
+        y: ee.y + Pe
+      }, Be)
     }
   },
-  41421: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => ix,
-      f: () => Dx
+  41149: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      e: () => Ne
     });
-    var rx = Ox(212),
-      Kx = Ox(2186),
-      hx = Ox(1379),
-      cx = Ox(10444);
-    const Jx = [250, 500, 1e3, 2e3, 1250],
-      tx = 406;
+    var Be = Pe(59),
+      fe = Pe(41112),
+      Ee = Pe(1456);
 
-    function Sx(xx) {
-      if ("object" !== typeof xx || null === xx) return !1;
-      const {
-        code: Hx,
-        message: Ox
-      } = xx, Kx = rx.e.duplicateLobbyNameError;
-      return (Hx === Kx.code || Hx === tx) && (Ox === Kx.text || Ox === Kx.text + rx.n)
-    }
-    async function Dx(xx, Hx) {
-      let Ox = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Kx.d;
-      for (let Kx = 0;; Kx++) {
-        let cx;
-        (0, hx.p)(Hx);
-        try {
-          return await xx()
-        } catch (rx) {
-          if (cx = Jx[Kx], void 0 === cx || !Sx(rx)) throw rx
-        }
-        await Ox(cx, Hx)
-      }
-    }
-    const ox = new Set([rx.e.duplicateLobbyNameError.code, rx.e.lobbyCantBeCreated.code, rx.e.roomDisposedEarlyError.code, rx.e.roomDisposedLateError.code, rx.e.serverRoomLimitReached.code]);
-
-    function ix(xx) {
-      if (Sx(xx)) return !0;
-      const Hx = (0, cx.i)(xx);
-      return "number" === typeof Hx && ox.has(Hx)
-    }
-  },
-  10426: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => Sx,
-      g: () => tx
-    });
-    var rx = Ox(409);
-
-    function Kx(xx) {
-      if (!xx.startsWith("{")) return xx;
-      let Hx;
-      try {
-        Hx = JSON.parse(xx)
-      } catch {
-        return xx
-      }
-      return function(xx) {
-        if (null === (0, rx.we)(xx)) return !1;
-        const {
-          params: Hx
-        } = xx;
-        return void 0 === Hx || "object" === typeof Hx && null !== Hx && Object.values(Hx).every((xx => "string" === typeof xx))
-      }(Hx) ? Hx : xx
-    }
-    var hx = Ox(1360),
-      cx = Ox(1430);
-
-    function Jx(xx) {
-      return (0, hx.z)(cx.f.get().getCurrentLanguageCode(), xx.translationKey, xx.params)
-    }
-
-    function tx(xx) {
-      const Hx = Kx(xx);
-      return "string" === typeof Hx ? Hx : Jx(Hx)
-    }
-
-    function Sx(xx) {
-      const Hx = Kx(xx);
-      return "string" === typeof Hx ? Hx : Jx({
-        translationKey: "moderation:kicked",
-        params: {
-          reason: Jx(Hx)
-        }
+    function Ne(ee) {
+      let {
+        icon: Me
+      } = ee;
+      const Pe = (0, Be.useCallback)((ee => {
+        null === ee || void 0 === ee || ee.replaceChildren((0, fe.d)(Me))
+      }), [Me]);
+      return (0, Ee.jsx)("span", {
+        className: "SkyblockMapIconSlot",
+        ref: Pe
       })
     }
   },
-  38919: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => ix,
-      h: () => Dx,
-      k: () => Xx,
-      l: () => ox
+  41112: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      d: () => De,
+      f: () => Ie
     });
-    var rx = Ox(409),
-      Kx = Ox(778),
-      hx = Ox(793),
-      cx = Ox(29);
-    const Jx = {
-        idStorageKey: "playSessionId",
-        lastActivityStorageKey: "playSessionLastActivityMs",
-        expiryMs: 3e5
-      },
-      tx = "playSessionGameNameWithVariation",
-      Sx = "wasMatchmakePlayer";
+    const Be = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgoAD8h2L8Cqz6T4IxLsVwyZwTb+CYAZ9imCI5Gx+cisEK73/7jYLRFcKtxqcIwzPE+BymgXwAABikVOyJwpyoAAAAAElFTkSuQmCC",
+      fe = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUUlEQVR4nGNgIAP8x4FRwH8w+OqOim+LYyiGSLzQR8G/DipgKgy2Vvqfc+INmEZm4zQRphCniTA3wRXeFseuECQIwlfbmMEYxsfqc2KChyAAANDbei83hMJpAAAAAElFTkSuQmCC",
+      Ee = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIAP8x4FRwH8QePfuFQq+dO44hmKwxOMHN1Hw4b3bMRW6unv/zznxBkwjs3GaCFOI00SYm2AKQWysCkGCILxm6TwwhvGx+pyY4CEIAG45h2BiJfmeAAAAAElFTkSuQmCC";
+    var Ne = Pe(41120);
+    const Qe = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIAP8J0bs//M750GCKPg5Qgyh8OT2Vf870vxR8MntqzAVysnL/wcBmCIQAIlhVQjCMIUwPobCjAC7/+XZSSgYJIZVoZGWKlwRiI1NISwosGHSAAAPvV+9cOwRMQAAAABJRU5ErkJggg==";
+    var Fe = Pe(41129);
+    var ge = Pe(41134);
+    var Ue = Pe(41143);
+    const Ke = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAf0lEQVR4nO3VsQkEIRCG0ek/MbwWbMXk4u1kOBi4bWANhA0U3oM/9zOZCAAAAAAm8lf/Nza+1+NiNym4BKfgEjxOCR6Th7ZPX9rsI2I3Q/AluAnugvOU4Fw8M6vnKnaTgkvwEFyC8/TgtniWZovdpOAS3AR3we2UYAAAAIDYxQ2IeNNWBgNQ/AAAAABJRU5ErkJggg==";
+    Pe(59);
+    const ke = Pe.p + "static/media/quest_search.b4f00072d5f134fdf189ecb8a48edc99.svg";
+    const ie = Pe.p + "static/media/quest_talk.7d2326c7bdb6bc060cc0cde294f4fa89.svg",
+      de = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAANklEQVR4nGNgIBP8R8NYwX8QuH7nGRwzYFEMVwQzDcSetXgHdsXEKIIrJkYRusn4FVHdRJwAALfWRnO5uwepAAAAAElFTkSuQmCC";
+    var me = Pe(20064),
+      Oe = Pe(22194),
+      Re = Pe(24553),
+      ue = Pe(26131),
+      Ze = Pe(27768);
+    const Se = {
+      ashen_fort: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIAP8R6PR2RCBzRu2/kemQbirvQ/GRlUIwyAFIJyUkIFbobyUHhjjVAiSgCmM1p9HWCFI0YKYD/gVgjDMapAibAphQYENkwYAeH1pEdiBhHAAAAAASUVORK5CYII=",
+      auction: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgoAD8h2K84P+kApf/vw4qEFT8H6SoJsr8/5quIMKKg62VwIrxmfx/apEbWBKkCOQMbArhimB8YhThBUQpIggAQqYxE90Y9BMAAAAASUVORK5CYII=",
+      bank: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgIBP8R8NYwX8w+OoOwbfFcSr+/+ugAhi/X8zz/0gVD1aFCNNui6Ow0RWDBWGmIbPJVwhzFwgjs7G6EwcmDQAAuONyKxIgH/AAAAAASUVORK5CYII=",
+      carrot: me,
+      castle: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgoAD8R8I4wf+pRW7/n2nrgzEDDsX/YQrxmfr/yIHdYAkQDWNP6uvDUAxXAMIgBSCcm5mJqRAkAVIUbK0ExgQV1kSZgzEuhXDPYMGkAQC0sV3YpEV43gAAAABJRU5ErkJggg==",
+      cinderfall: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATUlEQVR4nGNgoAD8h2K84P//N/5gjE/x/78dLHCFIDYuxWDJxqys/362tjgVwhXBFOJS/P+yCROKImNNbbAYhkJ000AKQRir9TgwaQAA9pxTDDdv+r4AAAAASUVORK5CYII=",
+      combat_1: Oe,
+      cow: Qe,
+      craft: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAPklEQVR4nGNgIAH8JxIz/L+2JA2Mp6VZYGUzwBSCBPFhBphCYq0GKy7w0kARwCGGIgjHhBTiNxHdLTjECAMAZEReU1MzQpcAAAAASUVORK5CYII=",
+      dungeons: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQUlEQVR4nGNgIBP8R8NYwf++KbPhOKewHKtiuAJ5KT0wBinEphis6L+1AVwhiA0Sw6oQpgiGKVdIjBvBinFg0gAAOOVdfOFyr7kAAAAASUVORK5CYII=",
+      emberwatch: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATElEQVR4nGNgoAD8h2L8Cv6/8f//t4PlPy4N/48c2A2WACm6bMIEZk/q68NQDFYIwyAFIJybmYnbVJCJ+BTBFRIyjSSFcJ8TE0Q4AQDqiVfWwMcDkgAAAABJRU5ErkJggg==",
+      enemy: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAU0lEQVR4nGNgIBP8R8NYwf///W3/n3r4wjEDFsUYikB4s4o2hmKwhDY3L1wRiI1ToQgLK1whiI1TIQjnCYqBMUgRNoVgxSAJmCIQjdfnxAQPXgAAraZYPXKBMfkAAAAASUVORK5CYII=",
+      farm: Pe(27790),
+      farming_1: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgoAD8h2K84P+nbP//87SU8Cr+D1J0w1H///9LXjgV/4cpQsbYFIMlPjw+hILxKqyJMv8fbK1EuUKwYhyYNAAAbaVgzAUMTa8AAAAASUVORK5CYII=",
+      fishing: Be,
+      fishing_1: Be,
+      forest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8R8NYwf+c/TZgbN+jA8YMWBRjKAJhg3JlDMUoikAKQFgxWgi7qcQogiuuiTL/H2ythFcRSQrBiolRhBMAAJ9tQRoOB1rEAAAAAElFTkSuQmCC",
+      guardian_gold: fe,
+      guardian_iron: Ee,
+      hub: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWElEQVR4nGNgoAL4T5SirGUf/uNTDJa0r78GxjpRK7Aq/v8p2x8s8eHxIThGVwhWdMNR//88LSWwgv+XvLArhJlwcnMXfhNBgjVR5nCFIDY2hXCPYMGkAQDGNGSEX91FFwAAAABJRU5ErkJggg==",
+      island: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgoAD8h2K84L//OlcwxqcYrECvyQKOGXAohkn870pxgLMxFC17FgfGOfut4Ni7Xwe74u60ADDO8rIC03jdCVIEwkT5nBhFOAEAI1k9HXZqyYAAAAAASUVORK5CYII=",
+      melon: Re,
+      mines: ue,
+      mining_1: ue,
+      npc: Ne,
+      npc_beaver_lumberjack: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASUlEQVR4nGNgIAP8h2JcfDD4XxQVCMYwBSB2nJsbhmKwhJKyMlwDiI1TYUVyMFgBCIPYeBX+/3zt/6vbJ6moEBljUwhWjAOTBgAZSmJ9XCb2zAAAAABJRU5ErkJggg==",
+      npc_chef: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIBP8R8NYwf+v33/B8f1nH7AqRlEEU3gfi+L/RVGB/y/feQlXAGKDxLAqlJDX//9pfycYg9g4FYIUxLm5gfHJvgz8Cl9vaQFjkEIQxuohHJg0AACncHuimGgHPgAAAABJRU5ErkJggg==",
+      npc_cow: Qe,
+      npc_draugr_warper: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAb0lEQVR4nGNgIBIwIrH/41PDCFPU+/IzVlXF4rxgdSwwgUV33oFpXh42MP35yy+sVv///x9is8GxR2D6gpUcRAEjxGYmZF2nvv/BygYBuNUwk0BASoKHIe38M+wKQZLIAMa/iOZGsDuxehtVDWEAAHwCHXf9ctZjAAAAAElFTkSuQmCC",
+      npc_dwarf_blue_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwf//51lRMAMWxf/TM0r+/z/AjoLTM0owFENMeSCBirGY+l+r/SpY8OGmBjBGFkNR6DD9FVwRDIPEyFYIVowDkwYAEBZzAwnUgyIAAAAASUVORK5CYII=",
+      npc_dwarf_braided_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8R8NYwX9deRUUzIBFMYYiXIr/h5rqYMUYCr9+/wUWjLE2AGNkMRSF6Q6mcEUwDBLDUIiuCNlkDA/hwKQBAPnYUUW1+JaKAAAAAElFTkSuQmCC",
+      npc_dwarf_child: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATklEQVR4nGNgIBP8R8NYwX8lZeX/6hoaYAxiY1P8f1trHlbMgKb4/5qGDKwYQ+HX77/+q0jKwxWA2CAxDIVEW32gqwRDEUgMq4dwYNIAAP19arcJQ+nsAAAAAElFTkSuQmCC",
+      npc_dwarf_forked_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwX91DQ0UzIBFMVhick4EXBGMja74f1tKAFaMofDr91//VSTlwSaBMIgNEsOqEN2NWBWCTFFSVkbBIDGsHsKBSQMAnGRas5Ev2yIAAAAASUVORK5CYII=",
+      npc_dwarf_ginger_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgIBP8R8NYwf//B9hRMAMWxf//n2f9//+BBCo+z4qh+P/dFd0YGKvCr99//WfQ8/z/dNMUMAaxwWLoCt/umPn/ZaMLCgaJYSgEmfK4wgEFg03G5iEcmDQAAGl2d4woNRHRAAAAAElFTkSuQmCC",
+      npc_dwarf_grey_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQklEQVR4nGNgIBP8R8NYwX8vUxsUzIBFMYYiXIr/O+mbYcUYCr9+//VfRVIebhKIDRLDUJiSkoIVk60QrBgHJg0AAIrsWQuZyZ2qAAAAAElFTkSuQmCC",
+      npc_dwarf_hair_buns: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVklEQVR4nGNgIBP8R8NYwX8tRXkUzIBF8X81OZn/ilKSYBqZzYCmGCw4JTsarhDGxlD49fsvsOC8omQwRhZDUbisLBOuCIZBYhgK0RUhm4zhIRyYNAAAK2NaB/Me8/sAAAAASUVORK5CYII=",
+      npc_dwarf_purple_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgIBP8R8NYwX8bw8D/LqYRYAxiY1P8/+TEQqyYAU3x/z2tWVgxhsKv33+BBZFNgomhKIS5DR2TrRCsGAcmDQAAxtNi2UvD/ZAAAAAASUVORK5CYII=",
+      npc_dwarf_red_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXUlEQVR4nGNgIBP8R8NYwf//DyT+/3cqhOAHElgV/y8urv///zwrCi4ursdQDJEEmYiMz7NiKpxiZvXfUEnr/7npBWAMYoPEsCqEKQLhDdUR/5uNTchXCFaMA5MGAHoVbT+3iic1AAAAAElFTkSuQmCC",
+      npc_dwarf_short_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATklEQVR4nGNgIBP8R8NYwX91DQ0UzIBF8f9trXlYMQOa4v9rGjKwYgyFX7//AgsimwQTQ1F4oKsEw40gMQyFIFOUlJVRMDY3ghXjwKQBAAoPYHs6ybo9AAAAAElFTkSuQmCC",
+      npc_farmer_gill: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWUlEQVR4nGNgIBP8R8NYwf+bW0v+b53gD8cMOBT/X2cfgYIZsChEMQmfqf/PXrr1X0Je///rLS1gDGKDxLAq/LS/E67wZF/G/2XrdmFXCFOETyFYMQ5MGgAAx9NujhmsqqEAAAAASUVORK5CYII=",
+      npc_fire_mage: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwf8jtqZwvNJMH6tiFEX4FP//v5EDK8ZQ+PX7r/8WQuz/1+YFgjGIDRLDULi9LAKuCIZBYhgKJ+nJYcVYPYQDkwYAY/ZlGR1JAIkAAAAASUVORK5CYII=",
+      npc_forge_mother: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8x4FRwP+vzy+AJSKd7MEYWQxF4avbJ8EYphDGx1D49fsvTBOhYigKfS0s/l9dPAsFg8SwKpyYkAVXBGLjVPj/POv//x+0Ifg8K1aFYMXEBA9BAACWKnGnkFHGrQAAAABJRU5ErkJggg==",
+      npc_goblin_goggles: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR4nGNkQAX/0fiMGAyQIhMPGxRVZ3YcgathwqUIBKBi/2Gq//tMzWDw4HBkwAZ2/NjPsCV7Btzq/1+//2LQ1dFkSMgoBQssmNHNcPnKdQZuTjawgXCFTd0zsJpYV5oBVsgCEzj+7wRWhTAA8wwcPNt2A4zRAUrw4DAMWQ1hAADlHCXxWLGl2AAAAABJRU5ErkJggg==",
+      npc_goblin_mad_scientist: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAV0lEQVR4nGNgIBP8R8NYwX/PzoT/qpZGYAxiY1P8//8DCayYAU3x/7OXboEFkRXAxFAUfv3+67+SsvL//+dZwRjEBolhKIQpQMcYCkGOx4axeggHJg0AAFKzbFf/ov6kAAAAAElFTkSuQmCC",
+      npc_gold_guardian: fe,
+      npc_gold_watermelon_stag: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWElEQVR4nGNgIAP8R6KR2Sjg/5sH4f9hNDKbAZ9ifIoYQIKfV6nAFSKxURVt8jH7f1+R9//ZVH8wBrFBYuiKwZIgiS27w8AYxAaJ4TQVWSEuN4IVo2HSAQCFHFiN1+WGFAAAAABJRU5ErkJggg==",
+      npc_head_8_0: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAdElEQVR4nGNgIBIwIrH/41PDCFO06sIzMMNbQ5Jh643ncFVhBlJgdXCFSnJqDBJiMgwvXj1BMe7eo1tghSzIgrPqMlAU+eXUwNlMyBINs7gYZJTkwBjERgYoCud0iGBlYygEgStrdoAxVq/DPIQhi6mGMAAAMzccpadovTMAAAAASUVORK5CYII=",
+      npc_human_archer: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAc0lEQVR4nGNkQID/DNgBI5wAKTqwtAOrKofoCrA6FmTBvinLUBQV5UTB2SgKf//5i8N2BoTVX7//YuC2VmfwZOYCC2z/+43h69GbDNycbGB1cIWHXBywmmS35wBYIRNOu9AA3I1ffnzFqxBmNdh6ItQQBgAsaRzpv2C9aQAAAABJRU5ErkJggg==",
+      npc_human_desert_guard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAfklEQVR4nGNkQID/DNgBI5wAKfpxdztWVRzKnmB1LDCBdReZGUSEhVAUvXn7Ds6GKwSB23MnoigUDIiFs5lgDH9PB4Zll+7DJUBskBiKQ0FunBoXy/D9xw8UEzk5OBiyFy1GdSPHpTMM+rw8KApvfv6CaTUhALMabD0RaggDACCpH2oXfV//AAAAAElFTkSuQmCC",
+      npc_human_sentry: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYUlEQVR4nGNgIBIwIrH/41PDCFOkqamJVdX169fB6liQBXNMTVAUTTl9BkPj/6/ff4Gs/j81LhaMkcVQrO4JC2Xg5OBA0f39xw+GklWrUa2edvYcTh+DABNeWSRAdPAQDQAzViKkGPwLjwAAAABJRU5ErkJggg==",
+      npc_iron_guardian: Ee,
+      npc_jackal_priest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAdklEQVR4nGNgQID/UIyVzwQT1NTUZBAWFoYrALFBYjDFjDCF/zdyMGADjP4/wBQLTODVVXkGh8UwCyDgQOw/BgaGmyhWg8GZcxexsjEUmhjpM3z79g2MQWxkALcaBP79/cvAwc4OZyO8gGYiPoDQghqGuNQQBgAoCCX1U3QMRQAAAABJRU5ErkJggg==",
+      npc_minotaur: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAaklEQVR4nGNgIAP8R6KR2Sjg/9fnF8AKMgJ8wBhZDEXhq9snwRimEMbHUPj1+6//DBYBCBMtAiBi6ApBkhMTsv5fXTwLjEHsODc37Ar/n2eFKwSxcSp8sGHO//8ftMEYxMamEKwYByYNAABmXHNFjN9ucgAAAABJRU5ErkJggg==",
+      npc_minotaur_elder: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAg0lEQVR4nGNgIBIwIrH/41PDBFP09fkFMKMuJxWMQQAq9h9ZIcPXLz8ZXt0+CTcGxAaJwQBcIbeMIYOYqjlcAsQGiaG78X9ZajxDvJ01iuMWHjrK0DV7IVgd3EQQ2LMX4k50NgiwIHPy8mczMCiqgdlaOrcYyqdFYVgN9x0WgKyGMAAArq0oYNR0jFIAAAAASUVORK5CYII=",
+      npc_minotaur_warrior: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAjUlEQVR4nGNkQAX/0fiMGAyQooWVjiiq4tv3o6th+P/q9sn//z9oo+BXt0/+h9nCgmLE/VuoFvMgmHCF3DKGDIycvxmq3XzA/G137jHwcediKuwLDme4ungWXCKKgYFh3fLtDAcvQ/hMyDbt2XsBKxtF4Y8/vxn8A4wYuHmZwBjEBolhDR5Un2BVQxgAAJW+Nj/Gsfy4AAAAAElFTkSuQmCC",
+      npc_monster_hunter_lorenzo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIAP8x4FRwH9NLa3/ru5eYBoZM6AphkvsrU0BY5wKv37/9d/awAauEMQGiWEoPNmaDVcEw7PigjAVIlsHw3gVIrsRm0KwYmKChyAAAIfVZAdaM2LxAAAAAElFTkSuQmCC",
+      npc_npc_pig_head: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8h2JcfDD4/3Lyjv9fe3bCJMHsl5N3YCj+/3/HfQjecAWOX2JVuOHKfwZ1U7giEBunQpB1yBinwkJta7giEBurwrOXbv3/+v0XCgaJYfU5DkwaAADzDIUDTIstKgAAAABJRU5ErkJggg==",
+      npc_painter_spencer: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR42mNgIBIwovH/45JHVvj/XZc7w+/vfxme3GViYGBgYDBetAuuBqbw/+MKB6xWynYcYGBgYGCEK/z6/ReDsoYpg5OsMAMDAwPDvsdvGe7eOM3AzcmGqjDFyZPh26+fKKZ9+/mDYcPpYwwMDAyMTMT6Gq4Q3TR8wfOfyCDEDwAFFSX0ZxYXtAAAAABJRU5ErkJggg==",
+      npc_pig: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAARklEQVR4nGNgIAP8x4FRwP/3x87A8ds9R+CYAU0xiiQMP1y0FlOhu7YJhkKQGFYTQSYgY5xWg0yAKYKxyXYjWDExwUMQAABoKIoUBfmEPAAAAABJRU5ErkJggg==",
+      npc_pig_napoleon: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgoAD8h2K84L++ofF/V3dvvIr/gxRtszH9//X7LzCbAYvi///Ps/6Xk5dHwSAxdMX//2+48p9B3RRMw9gvJ+/ArvBrz04UjFNhobY1XBGIjU0hWDEOTBoAAIrnYG/Xae9eAAAAAElFTkSuQmCC",
+      npc_pig_worker: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgIAP8R8NYwf/YhDQ4dnb1xKnhP0gSHesbGmMo/v9/w5X/DOqmYBrGfjl5B3aFhdrW/7/27ARjEBunQpAEOsZQGGLn+L8oKvD/1++/wBjEBolh9RAOTBoAAGcEbivle0KRAAAAAElFTkSuQmCC",
+      npc_piggy_banker: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXElEQVR4nGNgIBP8R8NYwX9Xd+//2jq6cMyAQ/F/OXn5//8fSPz/f54VzGbAohAsgQ2jK/7/f8OV/wzqpmAaxn45eQd2hV97dqJgnAoLta3hikBsbArBinFg0gAAgophxWZsQvAAAAAASUVORK5CYII=",
+      npc_portal_mage: Fe,
+      npc_rabbit_aristocrat: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8h2JcfDD4P3fB+v/3csphkmB2S/tUDMX/+yYuIE7h3AXrwYqRMU4TlZSV4YpAbJwKYe4EYRC7prYLU6GLocX/ODe3/1+//wJjEBskhtXnODBpAAD3lm2BX81XrwAAAABJRU5ErkJggg==",
+      npc_smuglyn: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAASklEQVR42mNgIAP8x4FRFWlqamLF6IrBgj1hoSgYq8Kv33/9txBi/z81LhaMQWyQGIbC5VmZcEUwDBLDUIiuCIRB1pOtkOjgIQgAhutlSTAZTWcAAAAASUVORK5CYII=",
+      npc_tentacle_boy: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAiElEQVR4nGNkQID/DNgBI5wAKXJw8Wb48vkjhqozJ4+A1bHABKI0arEad+akBdzY/ybmNgw/f/3CqpCdjQ1sKthEM4scHM5DsZ7hf23T3v9fv//6z8srAmaj80FqmGC6JMSkUExB54Ot1ubgYSgoXQkWuHXrKpiG8UFyMAA3HkbjEIMoRqMxxABOskezGUlSqQAAAABJRU5ErkJggg==",
+      npc_tentacle_girl: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR4nGNgwA3+QzEYMOGQ/H9viS7Dp4N+MDEGFmRFO8PqGYTFRBjevnrDwMCwjuHN4/twSRZsikD07U1BUKnLKArBQExYAIxh7OvX78DlUNzoMbEWKxtDYb11MFY2htXPPr5nOH7mApiW4hdECxAkX/fbJIGDYqV3MYwND0eiAQAf4TQGGrZ+tQAAAABJRU5ErkJggg==",
+      npc_tentacle_guy: ge,
+      npc_tentacle_guy_fisherman: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIBP8R8NYwX9XD7//JuY2cMyARTFcUtfQDIxxKf4fHFaFgRPjWzAVVpXP/K+krAymYWycCrMzeuEKQWycCmE0jI1NIVgxEo3MJg0AAIJsWIj/ilEbAAAAAElFTkSuQmCC",
+      npc_wolf_in_suit: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgIAP8h2JcfDD47+0X/N/a1gEmCWY7u3piKAYrRMfOuBQqKSvDFYHYOBV+/f4LbCUIg9g4FYIUgEwCYbxu/P/5GtxEEBubQrBiHJg0AAB07Vx5G7sqWQAAAABJRU5ErkJggg==",
+      npc_wolf_security: Ue,
+      player: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQElEQVR4nGNgoAD8h2K84D8M4FP8/9HLz3CFIDYuxUQpBEugK8SmGCy4cttpmASYjVUhkiJ8YhAJbO7GGT64AACb2mXTEt92cwAAAABJRU5ErkJggg==",
+      portal: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAU0lEQVR4nGNgIAP8x4FRwP9YmzYwtlOJAWMYG10xWOL7zz9wfPLcDdwKQZL901eAMUixrowDpkKQbphJMFPxKoSZCMI4FYIkQBiZjdXnxAQPQQAAOtFywhRvXJwAAAAASUVORK5CYII=",
+      portal_orange: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgIAP8x4FRwP9YmzYwtlOJAWMYG10xWOLzJAs4/tSkglshSPJjldT/D4UCYMW6Mg6YCkG6YSbBTMWrEGQiDONUCJIAYWQ2Vp8TEzwEAQAA6GVEbqZ9DwAAAABJRU5ErkJggg==",
+      quest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAMElEQVR4nGNgoAD8h2K84P//Xwf+/35tSFDxf+or/P3a8P/nVSrEuZMoRVQ3EScAAIINMAfVJxmxAAAAAElFTkSuQmCC",
+      quest_search: ke,
+      quest_talk: ie,
+      scorched_flats: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUUlEQVR4nGNgIBP8R8NYwf8HT+6jYAYsisES/vIicEUg9t4TuzAUY5gGUoRNIVwxSBJGY1W0wF0LjKuMFcAYxsewGiYJchtMAzaFYMU4MGkAADMzb36mUd86AAAAAElFTkSuQmCC",
+      scorp_pit: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgoAD8R8I4wf//l6rA+MUCG5yK/z/T1kc27T8uxeiCWBXCrUQ2cUOCHHYTQRIgU2BuxKYQxUSYApwmIgmi08QDAPP+Ttl2n8EbAAAAAElFTkSuQmCC",
+      shooting_gallery: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8x4IxwP9n2vpw/P+SFxijK4ZIIoGaKHP8CkE0WNH///83q2jjVwhj41WIDLAphCsGScIwLl+DFRMKGoIAAPFdcuGHeG5wAAAAAElFTkSuQmCC",
+      smelt: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgIBH8J4DB4P+8efPwYgaoYjCnoKAAK56HTSG6lXgV/n5t+P9zhQphhSBFeBUS4xmwYmKChygAADFjjqm4UTd5AAAAAElFTkSuQmCC",
+      talk: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAANElEQVR4nGNgIBH8x4Ph4D8+wICkGC6Ai2Yg2cRdx67hxBjuhGnA5xkUk3FJYphKSBFBAACXuoGa4rCq3AAAAABJRU5ErkJggg==",
+      tower_of_doom: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAPUlEQVR4nGNgIAP8J0bsf1VBG0gQBduaucHYmAr/X/L6/9/aAKdCBpjiqKAkMMaliPoKwYrQFeJUjAOTBgBhWEzjnMiaVwAAAABJRU5ErkJggg==",
+      unknown: de,
+      watermelon: Ze
+    };
 
-    function Dx() {
-      let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : cx.j;
-      (0, hx.i)(xx, Jx)
+    function re(ee, Me) {
+      const Pe = document.createElement("img");
+      return Pe.className = Me, Pe.src = ee, Pe.alt = "", Pe.draggable = !1, Pe
     }
 
-    function ox() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : cx.j).setItem(Sx, !0)
+    function Ie(ee) {
+      return Object.hasOwn(Se, ee) || ee.startsWith("npc_")
     }
 
-    function ix() {
-      let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : cx.j;
-      return (0, hx.d)(xx, Jx)
-    }
-
-    function Xx(xx) {
-      let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : cx.j;
-      const Ox = (0, hx.d)(Hx, Jx),
-        Dx = function(xx) {
-          const Hx = xx.getItem(tx);
-          return "string" !== typeof Hx ? null : Hx
-        }(Hx),
-        ox = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : cx.j).getItem(Sx)
-        }(Hx);
-      let ix;
-      return ix = null !== Ox && null !== Dx && (0, hx.f)(Hx, Jx) && function(xx, Hx, Ox) {
-          const Kx = (0, rx.Yb)(xx),
-            hx = (0, rx.Yb)(Hx),
-            cx = (0, rx.Sb)(xx),
-            Jx = (0, rx.Sb)(Hx);
-          return !(Kx !== hx || !Ox) || Kx === hx && cx === Jx
-        }(Dx, xx, ox) ? Ox : (0, Kx.d)(), (0, hx.k)(Hx, Jx, ix), Hx.setItem(tx, xx),
-        function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : cx.j).removeItem(Sx)
-        }(Hx), ix
+    function De(ee) {
+      var Me;
+      const Pe = null !== (Me = Se[ee]) && void 0 !== Me ? Me : ee.startsWith("npc_") ? Ne : de;
+      if ("portal" !== ee) return re(Pe, "SkyblockMapIcon");
+      const Be = document.createElement("span");
+      Be.className = "SkyblockMapIcon Portal";
+      const fe = document.createElement("span");
+      return fe.className = "SkyblockMapIconTint", fe.style.maskImage = fe.style.webkitMaskImage = `url("${Ke}")`, Be.append(re(Pe, "SkyblockMapIconLayer"), fe, re(Ke, "SkyblockMapIconLayer SkyblockMapIconShade")), Be
     }
   },
-  38910: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => Px,
-      i: () => zx
+  41251: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      b: () => Ee
     });
-    var rx = Ox(1235),
-      Kx = Ox(224),
-      hx = Ox(401),
-      cx = Ox(737),
-      Jx = Ox(409),
-      tx = Ox(1240),
-      Sx = Ox(769),
-      Dx = Ox(812),
-      ox = Ox(5616),
-      ix = Ox(99),
-      Xx = Ox(142),
-      Ix = Ox(2082),
-      jx = Ox(111),
-      Nx = Ox(38919),
-      Ax = Ox(29),
-      fx = Ox(786),
-      Tx = Ox(739),
-      ax = Ox(38496);
+    var Be = Pe(3999),
+      fe = Pe(1355);
 
-    function Px() {
-      var xx, Hx;
-      return [...null !== (xx = navigator.languages) && void 0 !== xx ? xx : [null !== (Hx = navigator.language) && void 0 !== Hx ? Hx : "none"], "en-Gb"]
-    }
-
-    function zx(xx, Hx, Ox, zx, Wx) {
-      const Yx = (0, rx.l)(Hx) ? (0, rx.t)(Hx) : null,
-        Fx = xx.isLoggedIn() && void 0 !== (0, Kx.b)(hx.r, Xx.siteUsed) ? (0, Tx.i)() : null,
-        ux = {
-          cookies: (0, Ix.getAllCookiesForGameNameWithVariation)(Hx),
-          isMobile: (0, ix.isMobile)(),
-          isUsingCustomGameTexturePack: null !== Yx && Wx(Yx),
-          generalCookies: {
-            joinDiscord: !!Ax.g.getItem("DiscordPressed"),
-            newGo: ox.e,
-            ...xx.getMetricsCookies(),
-            trafficCode: zx,
-            compliance: ix.compliance
-          },
-          browserInfo: {
-            ua: window.navigator.userAgent,
-            name: (0, ix.getBrowserName)(),
-            version: (0, ix.getBrowserVersion)(),
-            platform: navigator.platform,
-            platformType: (0, ix.getPlatformType)(),
-            deviceType: (0, jx.d)()
-          },
-          isLoggedIn: xx.isLoggedIn(),
-          lobbyName: Ox,
-          languages: Px(),
-          version: cx.c,
-          siteUsed: Xx.siteUsed,
-          subsiteUsed: Xx.subsiteUsed,
-          playSessionId: (0, Nx.k)(Hx),
-          visitSessionId: (0, fx.getVisitSessionId)(),
-          clientReason: Sx.u.reason,
-          budgetBasis: (0, ax.g)(),
-          ...null !== Dx.s && {
-            diagClaim: Dx.s.claimId
-          },
-          ...null !== Fx && {
-            webGpuLoss: Fx
-          }
-        };
-      return null !== Yx && (0, Jx.Ic)(Yx) ? (ux.lobbyName = (0, rx.h)(Yx, (0, rx.p)(Hx), Ox), {
-        roomName: `classic_${tx.e}`,
-        joinOptions: ux
-      }) : {
-        roomName: Hx,
-        joinOptions: ux
-      }
+    function Ee(ee, Me, Pe) {
+      const {
+        t: Ee
+      } = (0, fe.A)();
+      (0, Be.c)(15e3, Pe);
+      const Ne = Math.ceil((Me - Date.now()) / 6e4);
+      return Ne <= 0 ? Ee(ee.rotatesSoon) : Ne < 60 ? Ee(ee.rotatesMinutes, {
+        minutes: String(Ne)
+      }) : Ee(ee.rotatesHours, {
+        hours: String(Math.floor(Ne / 60)),
+        minutes: String(Ne % 60)
+      })
     }
   },
-  41440: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => Xx,
-      i: () => ix
+  41259: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      d: () => fe
     });
-    const rx = "ue:",
-      Kx = ["keydown", "keyup", "mousedown", "mouseup", "pointerdown", "pointerup", "touchstart", "touchend"],
-      hx = "[A-Za-z0-9]{1,24}",
-      cx = 15,
-      Jx = new RegExp(`^${hx}$`);
-    new RegExp(`^${rx}(${[...Kx,"other"].join("|")}):(?:n|k(${hx})|b(0|[1-9][0-9]?)):([01])([01])$`);
+    var Be = Pe(38855);
 
-    function tx(xx, Hx, Ox, hx, tx) {
-      const Sx = "string" === typeof xx && Kx.includes(xx) ? xx : "other";
-      let Dx = "n";
-      return "string" === typeof Hx ? Dx = Jx.test(Hx) ? `k${Hx}` : "n" : "number" === typeof Ox && Number.isInteger(Ox) && Ox >= 0 && Ox <= cx && (Dx = `b${Ox}`), `${rx}${Sx}:${Dx}:${hx?1:0}${tx?1:0}`
+    function fe(ee, Me) {
+      ee.playSound(Me, (0, Be.f)("rpgHandleSmallLeather"), 1, 1), ee.playSound(Me, "chestOpen", .6, 1)
     }
-    var Sx = Ox(2019),
-      Dx = Ox(2086);
-    let ox = null;
+  },
+  41228: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      c: () => Qe
+    });
+    var Be = Pe(59),
+      fe = Pe(41235);
+    const Ee = 4,
+      Ne = .0015;
 
-    function ix(xx) {
-      const Hx = xx instanceof Element && xx !== document.body && xx !== document.documentElement && !(0, Sx.t)(xx) && !xx.closest("#root");
-      return {
-        editable: (0, Dx.d)(xx),
-        outsideView: Hx
-      }
-    }
-
-    function Xx(xx) {
-      return ox ??= function(xx) {
-        try {
-          const {
-            editable: Hx,
-            outsideView: Ox
-          } = ix(xx.target), rx = xx;
-          return tx(xx.type, rx.code, rx.button, Hx, Ox)
-        } catch {
-          return tx(null, null, null, !1, !1)
+    function Qe(ee, Me, Pe, Qe) {
+      const [Fe, ge] = (0, Be.useState)(fe.h);
+      (0, Be.useEffect)((() => {
+        ge(fe.h)
+      }), [Pe]), (0, Be.useEffect)((() => {
+        const Pe = ee.current;
+        if (!Me || !Pe) return;
+        const Be = () => (0, fe.l)(Pe.clientWidth, Pe.clientHeight, Qe),
+          Fe = ee => {
+            const Me = Pe.getBoundingClientRect();
+            return {
+              x: (ee.clientX - Me.left) / Me.width,
+              y: (ee.clientY - Me.top) / Me.height
+            }
+          },
+          Ue = new Map;
+        let Ke = {
+            x: 0,
+            y: 0
+          },
+          ke = !1,
+          ie = 0;
+        const de = ee => {
+            ee.preventDefault();
+            const Me = ee.deltaMode === WheelEvent.DOM_DELTA_LINE ? 16 * ee.deltaY : ee.deltaY,
+              Pe = Fe(ee);
+            ge((ee => (0, fe.u)(ee, Math.exp(-Me * Ne), Pe.x, Pe.y, Be())))
+          },
+          me = ee => {
+            "mouse" === ee.pointerType && 0 !== ee.button || (Ue.set(ee.pointerId, Fe(ee)), 1 === Ue.size && (Ke = {
+              x: ee.clientX,
+              y: ee.clientY
+            }, ke = !1), ie = 0)
+          },
+          Oe = ee => {
+            const Me = Ue.get(ee.pointerId);
+            if (!Me) return;
+            const Ne = Fe(ee);
+            if (Ue.set(ee.pointerId, Ne), 2 === Ue.size) {
+              const [ee, Me] = [...Ue.values()], Pe = Math.hypot(ee.x - Me.x, ee.y - Me.y);
+              if (ie > 0) {
+                const Ee = Pe / ie;
+                ge((Pe => (0, fe.u)(Pe, Ee, (ee.x + Me.x) / 2, (ee.y + Me.y) / 2, Be())))
+              }
+              return ie = Pe, void(ke = !0)
+            }!ke && Math.hypot(ee.clientX - Ke.x, ee.clientY - Ke.y) < Ee || (ke || (ke = !0, Pe.setPointerCapture(ee.pointerId)), ge((ee => (0, fe.s)(ee, Ne.x - Me.x, Ne.y - Me.y, Be()))))
+          },
+          Re = ee => {
+            Ue.delete(ee.pointerId), ie = 0
+          },
+          ue = ee => {
+            ke && (ee.stopPropagation(), ee.preventDefault(), ke = !1)
+          },
+          Ze = new ResizeObserver((() => {
+            ge((ee => (0, fe.p)(ee, Be())))
+          }));
+        return Ze.observe(Pe), Pe.addEventListener("wheel", de, {
+          passive: !1
+        }), Pe.addEventListener("pointerdown", me), Pe.addEventListener("pointermove", Oe), Pe.addEventListener("pointerup", Re), Pe.addEventListener("pointercancel", Re), Pe.addEventListener("click", ue, !0), () => {
+          Ze.disconnect(), Pe.removeEventListener("wheel", de), Pe.removeEventListener("pointerdown", me), Pe.removeEventListener("pointermove", Oe), Pe.removeEventListener("pointerup", Re), Pe.removeEventListener("pointercancel", Re), Pe.removeEventListener("click", ue, !0)
         }
-      }(xx), ox
+      }), [ee, Me, Pe, Qe]);
+      return {
+        view: Fe,
+        zoomBy: Me => {
+          const Pe = ee.current;
+          Pe && ge((ee => (0, fe.u)(ee, Me, .5, .5, (0, fe.l)(Pe.clientWidth, Pe.clientHeight, Qe))))
+        }
+      }
     }
+  },
+  36171: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      b: () => fe,
+      e: () => Ne
+    });
+    const Be = [{
+      threshold: 10n ** 180n,
+      suffix: "NoQig"
+    }, {
+      threshold: 10n ** 177n,
+      suffix: "OcQig"
+    }, {
+      threshold: 10n ** 174n,
+      suffix: "SpQig"
+    }, {
+      threshold: 10n ** 171n,
+      suffix: "SQig"
+    }, {
+      threshold: 10n ** 168n,
+      suffix: "QiQig"
+    }, {
+      threshold: 10n ** 165n,
+      suffix: "QaQig"
+    }, {
+      threshold: 10n ** 162n,
+      suffix: "TQig"
+    }, {
+      threshold: 10n ** 159n,
+      suffix: "DQig"
+    }, {
+      threshold: 10n ** 156n,
+      suffix: "UQig"
+    }, {
+      threshold: 10n ** 153n,
+      suffix: "Qig"
+    }, {
+      threshold: 10n ** 150n,
+      suffix: "NoQag"
+    }, {
+      threshold: 10n ** 147n,
+      suffix: "OcQag"
+    }, {
+      threshold: 10n ** 144n,
+      suffix: "SpQag"
+    }, {
+      threshold: 10n ** 141n,
+      suffix: "SQag"
+    }, {
+      threshold: 10n ** 138n,
+      suffix: "QiQag"
+    }, {
+      threshold: 10n ** 135n,
+      suffix: "QaQag"
+    }, {
+      threshold: 10n ** 132n,
+      suffix: "TQag"
+    }, {
+      threshold: 10n ** 129n,
+      suffix: "DQag"
+    }, {
+      threshold: 10n ** 126n,
+      suffix: "UQag"
+    }, {
+      threshold: 10n ** 123n,
+      suffix: "Qag"
+    }, {
+      threshold: 10n ** 120n,
+      suffix: "NoTg"
+    }, {
+      threshold: 10n ** 117n,
+      suffix: "OcTg"
+    }, {
+      threshold: 10n ** 114n,
+      suffix: "SpTg"
+    }, {
+      threshold: 10n ** 111n,
+      suffix: "STg"
+    }, {
+      threshold: 10n ** 108n,
+      suffix: "QiTg"
+    }, {
+      threshold: 10n ** 105n,
+      suffix: "QaTg"
+    }, {
+      threshold: 10n ** 102n,
+      suffix: "TTg"
+    }, {
+      threshold: 10n ** 99n,
+      suffix: "DTg"
+    }, {
+      threshold: 10n ** 96n,
+      suffix: "UTg"
+    }, {
+      threshold: 10n ** 93n,
+      suffix: "Tg"
+    }, {
+      threshold: 10n ** 90n,
+      suffix: "NoVg"
+    }, {
+      threshold: 10n ** 87n,
+      suffix: "OcVg"
+    }, {
+      threshold: 10n ** 84n,
+      suffix: "SpVg"
+    }, {
+      threshold: 10n ** 81n,
+      suffix: "SVg"
+    }, {
+      threshold: 10n ** 78n,
+      suffix: "QiVg"
+    }, {
+      threshold: 10n ** 75n,
+      suffix: "QaVg"
+    }, {
+      threshold: 10n ** 72n,
+      suffix: "TVg"
+    }, {
+      threshold: 10n ** 69n,
+      suffix: "DVg"
+    }, {
+      threshold: 10n ** 66n,
+      suffix: "UVg"
+    }, {
+      threshold: 10n ** 63n,
+      suffix: "Vg"
+    }, {
+      threshold: 10n ** 60n,
+      suffix: "NoD"
+    }, {
+      threshold: 10n ** 57n,
+      suffix: "OcD"
+    }, {
+      threshold: 10n ** 54n,
+      suffix: "SpD"
+    }, {
+      threshold: 10n ** 51n,
+      suffix: "SD"
+    }, {
+      threshold: 10n ** 48n,
+      suffix: "QiD"
+    }, {
+      threshold: 10n ** 45n,
+      suffix: "QaD"
+    }, {
+      threshold: 10n ** 42n,
+      suffix: "TD"
+    }, {
+      threshold: 10n ** 39n,
+      suffix: "DD"
+    }, {
+      threshold: 10n ** 36n,
+      suffix: "UD"
+    }, {
+      threshold: 10n ** 33n,
+      suffix: "D"
+    }, {
+      threshold: 10n ** 30n,
+      suffix: "No"
+    }, {
+      threshold: 10n ** 27n,
+      suffix: "Oc"
+    }, {
+      threshold: 10n ** 24n,
+      suffix: "Sep"
+    }, {
+      threshold: 10n ** 21n,
+      suffix: "S"
+    }, {
+      threshold: 10n ** 18n,
+      suffix: "Qi"
+    }, {
+      threshold: 10n ** 15n,
+      suffix: "Qa"
+    }, {
+      threshold: 10n ** 12n,
+      suffix: "T"
+    }, {
+      threshold: 10n ** 9n,
+      suffix: "B"
+    }, {
+      threshold: 10n ** 6n,
+      suffix: "M"
+    }, {
+      threshold: 1000n,
+      suffix: "K"
+    }];
+
+    function fe(ee) {
+      let Me, Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof ee) {
+        if (!Number.isFinite(ee)) return "0";
+        if (Math.abs(ee) < 100) {
+          const Me = ee < 0 ? "-" : "",
+            Pe = Math.abs(ee);
+          return Pe >= 10 ? `${Me}${Pe.toFixed(1).replace(/\.0$/,"")}` : `${Me}${Pe.toFixed(2).replace(/\.?0+$/,"")}`
+        }
+        Me = BigInt(Math.floor(ee))
+      } else Me = ee;
+      const fe = Me < 0n ? -Me : Me,
+        Ee = Me < 0n ? "-" : "",
+        Ne = fe.toString();
+      if (Ne.length <= Pe) return `${Ee}${Ne}`;
+      const Qe = 3 * Math.floor((Ne.length - 1) / 3);
+      if (Qe < 3) return `${Ee}${Ne}`;
+      if (Qe > 3 * Be.length) {
+        const ee = Ne[0],
+          Me = Ne.slice(1, 3).replace(/0+$/, "");
+        return `${Ee}${Me?`${ee}.${Me}`:ee}e${Ne.length-1}`
+      }
+      const {
+        threshold: Fe,
+        suffix: ge
+      } = Be[Be.length - Qe / 3], Ue = fe / Fe, Ke = Number(1000n * (fe % Fe) / Fe), ke = Number(Ue) + Ke / 1e3;
+      let ie;
+      return ie = ke >= 100 ? Math.floor(ke).toString() : ke >= 10 ? ke.toFixed(1).replace(/\.0$/, "") : ke.toFixed(2).replace(/\.?0+$/, ""), `${Ee}${ie}${ge}`
+    }
+    const Ee = Be.map((ee => {
+      let {
+        threshold: Me,
+        suffix: Pe
+      } = ee;
+      return {
+        threshold: Number(Me),
+        suffix: Pe
+      }
+    })).filter((ee => {
+      let {
+        threshold: Me
+      } = ee;
+      return Number.isFinite(Me)
+    }));
+
+    function Ne(ee) {
+      const Me = Math.abs(ee),
+        Pe = ee < 0 ? "-" : "";
+      for (const {
+          threshold: Be,
+          suffix: fe
+        }
+        of Ee)
+        if (Me >= Be) {
+          const ee = Me / Be;
+          if (ee >= 1e3) return `${Pe}${Me.toExponential(2).replace("e+","e")}`;
+          let Ee;
+          return Ee = ee >= 100 ? Math.floor(ee).toString() : ee >= 10 ? ee.toFixed(1).replace(/\.0$/, "") : ee.toFixed(2).replace(/\.?0+$/, ""), `${Pe}${Ee}${fe}`
+        } return `${Pe}${Me}`
+    }
+  },
+  20064: ee => {
+    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAFT2lUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4KPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS41LjAiPgogPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4KICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIgogICAgeG1sbnM6ZXhpZj0iaHR0cDovL25zLmFkb2JlLmNvbS9leGlmLzEuMC8iCiAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyIKICAgIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIKICAgIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIKICAgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIgogICAgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIKICAgZXhpZjpQaXhlbFhEaW1lbnNpb249IjEwIgogICBleGlmOlBpeGVsWURpbWVuc2lvbj0iMTAiCiAgIGV4aWY6Q29sb3JTcGFjZT0iMSIKICAgdGlmZjpJbWFnZVdpZHRoPSIxMCIKICAgdGlmZjpJbWFnZUxlbmd0aD0iMTAiCiAgIHRpZmY6UmVzb2x1dGlvblVuaXQ9IjIiCiAgIHRpZmY6WFJlc29sdXRpb249IjcyLzEiCiAgIHRpZmY6WVJlc29sdXRpb249IjcyLzEiCiAgIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiCiAgIHBob3Rvc2hvcDpJQ0NQcm9maWxlPSJzUkdCIElFQzYxOTY2LTIuMSIKICAgeG1wOk1vZGlmeURhdGU9IjIwMjUtMDktMTFUMDY6MDg6MTMtMDQ6MDAiCiAgIHhtcDpNZXRhZGF0YURhdGU9IjIwMjUtMDktMTFUMDY6MDg6MTMtMDQ6MDAiPgogICA8ZGM6dGl0bGU+CiAgICA8cmRmOkFsdD4KICAgICA8cmRmOmxpIHhtbDpsYW5nPSJ4LWRlZmF1bHQiPlBsYW5rczwvcmRmOmxpPgogICAgPC9yZGY6QWx0PgogICA8L2RjOnRpdGxlPgogICA8eG1wTU06SGlzdG9yeT4KICAgIDxyZGY6U2VxPgogICAgIDxyZGY6bGkKICAgICAgc3RFdnQ6YWN0aW9uPSJwcm9kdWNlZCIKICAgICAgc3RFdnQ6c29mdHdhcmVBZ2VudD0iQWZmaW5pdHkgRGVzaWduZXIgMS4xMC42IgogICAgICBzdEV2dDp3aGVuPSIyMDI1LTA5LTExVDA2OjA4OjEzLTA0OjAwIi8+CiAgICA8L3JkZjpTZXE+CiAgIDwveG1wTU06SGlzdG9yeT4KICA8L3JkZjpEZXNjcmlwdGlvbj4KIDwvcmRmOlJERj4KPC94OnhtcG1ldGE+Cjw/eHBhY2tldCBlbmQ9InIiPz5RDOytAAABgWlDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kbtLA0EQhz9PxTcRtLAQDKJWKlEhaGOR4AvUIp7gq0kul0RI4nEXkWAr2AoKoo2vQv8CbQVrQVAUQay1VbTRcM7lAhExs8zOt7/dGXZnQVGTWsqq8EEqnTFDYwHv3PyCt+qVGuqoRaEtrFnG1MyoSkn7vKfMibc9Tq3S5/61uqhuaVBWLTysGWZGeFx4ci1jOLwj3KwlwlHhM+FuUy4ofOfoEZdfHI67/O2wqYaCoDQKe+O/OPKLtYSZEpaX05FKrmqF+zgvqdfTszMS28VbsQgxRgAvE4wQxE8fQzL76aGfXllRIt+Xz59mRXI1mQ2ymCwTJ0GGblFXpbouMSa6LiNJ1un/375asYF+t3p9ACqfbfu9E6q2Ibdl219Htp07hvInuEwX81cOYfBD9K2i1nEAng04vypqkV242ISWRyNshvNSubgSi8HbKTTMQ9MN1C66PSvsc/IA6rp81TXs7UOXnPcs/QAlUWfIbV2y+QAAAAlwSFlzAAALEwAACxMBAJqcGAAAAG9JREFUGJVjYKAQ/IdiOGDEpqh6jiYDAwMDQ2vKdbgaJnzG5nSqwEzHUPj/1WJThpZPDxg+vv2N212vFpv+/9/H+f9yFi/MjXB3wtz4/38fJwMDAwPDlTssDLrTPmO4nwXGuHIHwsSmCMVELGLkAQBi0iUZsdoC/wAAAABJRU5ErkJggg=="
+  },
+  22194: ee => {
+    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAABgWlDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kc8rRFEUxz9miMYIsbCweGlYDflREymLmRgKizHKYPPmmTejZsbrvZFkq2wVJTZ+LfgL2CprpYiUbFkTG/ScZ6Zmkjm3c8/nfu89p3vPBVc0rWWsym7IZHNmJBxUZmKzSvUzNbTSyCAeVbOMiamRKGXt444KJ950OrXKn/vXahcSlgYVNcJDmmHmhEeFx1dyhsPbws1aSl0QPhX2m3JB4VtHj+f5xeFknr8cNqORELgahJVkCcdLWEuZGWF5Ob5Melkr3Md5iTeRnZ6S2CbeikWEMEEUxhgmRIAeBmQO0EkvXbKiTH73b/4kS5KryWywiskiSVLk8Iu6LNUTEnXREzLSrDr9/9tXS+/rzVf3BqHqybbf2qF6C743bfvz0La/j8D9CBfZYv7SAfS/i75Z1Hz7UL8OZ5dFLb4D5xvQ8mCopvorucVdug6vJ1AXg6Zr8Mzle1bY5/geomvyVVewuwcdcr5+/gejEmgBy3n7uAAAAGRJREFUGJWVkDEOgCAMRZ+Eu5iQeBtu6MpRnNkYuUZhULQwKP7lN+n7bVOY1HJ5+eJsq8q+AiA5ARCDALAdpxsdk5yIQYhBcL5rPWCDmka4j73oBscJzptug9UpDWsIfrxn9kQqJZUnE6phAjUAAAAASUVORK5CYII="
+  },
+  24553: ee => {
+    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGtJREFUGJVjYKAC+A/FDAwMDAxMuBR9fr6D4esduAasCv9/fr6D4cX7yyiC6Ar/f36+g4GBgYFBQlAXp0K4InTTGBgYGBjRrYOZxPTVg4FbBUUNROHXO6iYgYHhv3eYEHafImMXfz6siggCADC+M1RlDaxOAAAAAElFTkSuQmCC"
+  },
+  26131: ee => {
+    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAE9JREFUGJVjYCASMKLx/+OSR1b4/z9PMqqqL3OxGcbwHxl3MXj9/8+T/B+LLQgNNVHm/6E24FT4f2qRG9xUXAqRFTHgUoiuCNnNWD1COQAAFWcvZJ927BwAAAAASUVORK5CYII="
+  },
+  27768: ee => {
+    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAH1JREFUGJVjYKAC+A/FDAwMDAxMuBSdyDdkWLzBGKYBq8L/J+wNGR4se4IiiK7w/wl7QwYGBgYGBS0ZnArhih5cQzUNWeH/E/mGcAUKWjIMtwuZGGIDzjIwMDAwwgkGBob/UIfDQWzAWQbvMCHGraveYXoCGbv482HxJxEAAJssJtLET2YfAAAAAElFTkSuQmCC"
+  },
+  27790: ee => {
+    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAItJREFUGJVjYKAA/Ifh3nJb/Arv7E79X+Mp+p+BgeH/1EYX7Ir299n8v7M79f/+PhuYyQwMDAwMTOgqZXU1GR5fvs4gq6vJcGd3KswpDCzoCmGKHl++zrB3901UybBACwYGBob/NZ6icLfBMFSOgRHJbQwMDAwMjkVHGMICLRiRDVq1/gTCE+gmkA0A4Aw5D/wQUU0AAAAASUVORK5CYII="
+  },
+  41120: ee => {
+    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIAP8x4FRwP9sF+X/XVEGKDjbRRlDMVjww44uFHyyKw5TIUjC2n4BXBGIjVMh0SaSpHBBkC0Y41IIVkxM8BAEAGLKe3rsiWx2AAAAAElFTkSuQmCC"
+  },
+  41129: ee => {
+    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
+  },
+  41134: ee => {
+    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
+  },
+  41143: ee => {
+    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAT0lEQVR4nGNgIAP8h2JcfDD4X2lg/D9RRhQmCWbnq6piKAYrRMf52BSCTHAU54QrArGRbEA18ev3X3CFIDZOq2GmwkzDqxAdY/U5DkwaAACgalVtqFSm5wAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const ee in modules) Object.freeze(modules[ee]);

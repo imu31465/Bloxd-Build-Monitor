@@ -1,1080 +1,1428 @@
 export const id = 129;
-export const ids = [129];
+export const ids = [129, 191];
 export const modules = {
-  6192: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => Ix,
-      f: () => ax,
-      j: () => jx,
-      n: () => Tx
+  10389: (ee, Me, Pe) => {
+    Pe.r(Me), Pe.d(Me, {
+      default: () => YM
     });
-    var rx = Ox(64),
-      Kx = Ox(6198),
-      hx = Ox(5416),
-      cx = Ox(1672),
-      Jx = Ox(4492),
-      tx = Ox(1271),
-      Sx = Ox.n(tx),
-      Dx = Ox(1662),
-      ox = Ox(2082),
-      ix = Ox(6223),
-      Xx = Ox(1484);
+    var Be = Pe(1780),
+      fe = Pe(24),
+      Ee = Pe(5678),
+      Ne = Pe(59),
+      Qe = Pe(1697);
+    var Fe = Pe(2269),
+      ge = Pe(1769),
+      Ue = Pe(1605),
+      Ke = Pe(1355),
+      ke = Pe(10391),
+      ie = Pe(10396),
+      de = Pe(5564),
+      me = Pe(177),
+      Oe = Pe(1276),
+      Re = Pe(26),
+      ue = Pe(1411),
+      Ze = Pe(2034),
+      Se = Pe(105),
+      re = Pe(1540),
+      Ie = Pe(1692),
+      De = Pe(4889),
+      be = Pe(5517),
+      ve = Pe(5285),
+      ne = Pe(5220),
+      Ae = Pe(4691),
+      ae = Pe(3443),
+      oe = Pe(1564),
+      we = Pe(10408),
+      Je = Pe(928),
+      Xe = Pe(1400),
+      le = Pe(1211),
+      Ge = Pe(5236),
+      Ve = Pe(1394),
+      ye = Pe(4751),
+      Le = Pe(2535),
+      Ce = Pe(4601),
+      We = Pe(1612),
+      Ye = Pe(1576),
+      Te = Pe(6149),
+      xe = Pe(1754),
+      He = Pe(10419),
+      qe = Pe(4262),
+      ze = Pe(1456);
 
-    function Ix(xx) {
+    function pe() {
+      (0, Ne.useEffect)((() => {
+        qe.d.skipPlayWait()
+      }), [])
+    }
+
+    function ce(ee) {
       let {
-        label: Hx,
-        onClick: Ox,
-        checked: rx,
-        circleInfoText: Kx,
-        className: Jx,
-        disabled: tx,
-        note: Dx
-      } = xx;
-      return (0, Xx.jsxs)("div", {
-        "aria-disabled": tx || void 0,
-        "data-pad-focusable": !0,
-        className: Sx()("SettingBox CheckboxContainer", {
-          [Jx]: Jx,
-          SettingBoxDisabled: tx
-        }),
-        onClick: () => {
-          tx || Ox(!rx)
-        },
-        children: [(0, Xx.jsxs)("div", {
-          className: "CheckboxInputAndText",
-          children: [(0, Xx.jsx)("label", {
-            className: "CheckboxClickableLabel",
-            children: (0, Xx.jsx)(hx.c, {
-              className: "SettingsCheckbox",
-              checked: rx,
-              disabled: tx,
-              onChange: () => {}
-            })
-          }), (0, Xx.jsxs)("div", {
-            className: "CheckboxText",
-            children: [Hx, Kx && (0, Xx.jsx)("span", {
-              onClick: xx => xx.stopPropagation(),
-              children: (0, Xx.jsx)(cx.c, {
-                className: "SettingsTextInputCircleInfo",
-                hoverInfo: Kx
-              })
-            })]
+        onApply: Me,
+        onSkip: Pe
+      } = ee;
+      const {
+        t: Be
+      } = (0, Ke.A)();
+      return pe(), (0, ze.jsx)(We.j, {
+        icon: "download",
+        title: "customTexturePack:downloadTitle",
+        subtitle: (0, ze.jsxs)("div", {
+          className: "CustomTexturePackDownloaderSubtitleText",
+          children: [Be("customTexturePack:downloadPrompt"), (0, ze.jsx)("div", {
+            className: "CustomTexturePackDownloaderWarningText",
+            children: Be("customTexturePack:authorWarning")
+          }), (0, ze.jsx)("div", {
+            className: "CustomTexturePackDownloaderSecondaryText",
+            children: Be("customTexturePack:existingPackSaved")
           })]
-        }), Dx && (0, Xx.jsx)("div", {
-          className: "SettingNote",
-          children: Dx
-        })]
+        }),
+        confirm: {
+          text: "general:apply",
+          onClick: Me
+        },
+        cancel: {
+          text: "customTexturePack:skip",
+          onClick: Pe
+        }
       })
     }
 
-    function jx(xx) {
+    function je(ee) {
       let {
-        name: Hx,
-        onChange: Ox,
-        min: Kx,
-        max: hx,
-        step: Jx,
-        initValue: tx,
-        circleInfoText: Dx,
-        format: ox,
-        className: ix,
-        padStep: Ix,
-        disabled: jx = !1,
-        selectableMax: Nx,
-        cappedNote: Ax,
-        note: Tx,
-        onChangeComplete: ax,
-        labelAction: Px
-      } = xx;
-      const [zx, Wx] = (0, rx.useState)(tx), Yx = (0, rx.useRef)(tx);
-      (0, rx.useEffect)((() => {
-        Yx.current = tx, Wx(tx)
-      }), [tx]);
-      const Fx = void 0 !== Nx && Nx < hx,
-        ux = Fx ? {
-          "--slider-selectable": (Nx - Kx) / (hx - Kx)
-        } : void 0,
-        dx = Fx && Ax ? Ax : Tx,
-        Gx = (0, Xx.jsxs)("div", {
-          className: "SliderText",
-          children: [`${Hx}: ${ox?ox(zx):zx}`, Dx && (0, Xx.jsx)(cx.c, {
-            className: "SettingsTextInputCircleInfo",
-            hoverInfo: Dx
-          })]
-        });
-      return (0, Xx.jsxs)("div", {
-        className: Sx()("SettingBox SettingsSliderDiv", {
-          [ix]: ix,
-          SettingBoxDisabled: jx,
-          SliderCapped: Fx
-        }),
-        style: ux,
-        children: [void 0 === Px && Gx, void 0 !== Px && (0, Xx.jsxs)("div", {
-          className: "SliderHeader",
-          children: [Gx, Px]
-        }), (0, Xx.jsx)("div", {
-          className: "SliderDiv",
-          children: (0, Xx.jsx)(fx, {
-            value: zx,
-            min: Kx,
-            max: hx,
-            step: Jx,
-            onChange: xx => {
-              if (Fx && xx >= Nx && zx === Nx) return;
-              const Hx = Fx ? Math.min(xx, Nx) : xx;
-              Yx.current = Hx, Wx(Hx), Ox(Hx)
-            },
-            onChangeComplete: ax && (() => {
-              ax(Yx.current)
-            }),
-            format: ox,
-            padStep: Ix,
-            disabled: jx
-          })
-        }), dx && (0, Xx.jsx)("div", {
-          className: "SettingNote",
-          children: dx
-        })]
+        onRetry: Me,
+        onSkip: Pe
+      } = ee;
+      return pe(), (0, ze.jsx)(We.j, {
+        icon: "face-worried",
+        title: "customTexturePack:errorTitle",
+        subtitle: "customTexturePack:checkFailed",
+        confirm: {
+          text: "general:tryAgain",
+          onClick: Me
+        },
+        cancel: {
+          text: "customTexturePack:skip",
+          onClick: Pe
+        }
       })
     }
-    const Nx = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
-
-    function Ax(xx) {
-      var Hx;
-      return (null !== (Hx = String(xx).split(".")[1]) && void 0 !== Hx ? Hx : "").length
-    }
-
-    function fx(xx) {
-      let {
-        value: Hx,
-        min: Ox,
-        max: hx,
-        step: cx,
-        onChange: Jx,
-        orientation: tx,
-        reverse: Sx,
-        setIsChanging: Dx,
-        tooltip: ox,
-        labels: Ix,
-        handleLabel: jx,
-        format: fx,
-        onChangeStart: Tx,
-        onChangeComplete: ax,
-        padStep: Px,
-        disabled: zx = !1
-      } = xx;
-      const Wx = (0, rx.useRef)(null),
-        Yx = (0, rx.useRef)(null);
-      (0, rx.useLayoutEffect)((() => {
-        var xx, Hx, Ox;
-        const rx = null !== (xx = null === (Hx = Wx.current) || void 0 === Hx ? void 0 : Hx.querySelector(".rangeslider")) && void 0 !== xx ? xx : null;
-        null === rx || void 0 === rx || rx.setAttribute("data-pad-slider", ""), null === rx || void 0 === rx || rx.setAttribute("data-pad-focusable", ""), null === rx || void 0 === rx || null === (Ox = rx.querySelector(".rangeslider__handle")) || void 0 === Ox || Ox.setAttribute("data-pad-slider-handle", ""), Yx.current = rx
-      }), []), (0, rx.useLayoutEffect)((() => {
-        var xx, Hx;
-        zx ? null === (xx = Yx.current) || void 0 === xx || xx.setAttribute("aria-disabled", "true") : null === (Hx = Yx.current) || void 0 === Hx || Hx.removeAttribute("aria-disabled")
-      }), [zx]);
-      const Fx = Math.max(Ax(cx), Ax(Ox)),
-        ux = xx => {
-          if (xx >= hx) return hx;
-          if (xx <= Ox) return Ox;
-          const Hx = Number((Math.round((xx - Ox) / cx) * cx + Ox).toFixed(Fx));
-          return Math.min(hx, Math.max(Ox, Hx))
-        },
-        dx = (0, rx.useRef)(ax);
-      dx.current = ax, (0, rx.useEffect)((() => {
-        const xx = Wx.current;
-        if (!xx) return;
-        const Hx = xx => {
-          var Hx;
-          Nx.has(xx.key) && (null === (Hx = dx.current) || void 0 === Hx || Hx.call(dx))
+    async function se(ee, Me) {
+      let Pe = !1;
+      const Be = Ue.NotificationProvider.showCustomPopup({
+          body: Me => ee((() => {
+            Pe = !0, Me()
+          }), Me),
+          disableExitButton: !0,
+          disablePressBackgroundToClose: !0
+        }),
+        fe = () => {
+          Be.tearDownNotification()
         };
-        return xx.addEventListener("keyup", Hx), () => {
-          xx.removeEventListener("keyup", Hx)
-        }
-      }), []);
-      const Gx = (0, rx.useRef)(null),
-        bx = (0, rx.useRef)((() => {}));
-      bx.current = () => {
-        null === Dx || void 0 === Dx || Dx(!1), null === ax || void 0 === ax || ax()
-      }, (0, rx.useLayoutEffect)((() => {
-        const xx = Gx.current,
-          Hx = Wx.current;
-        let Ox = !1;
-        const rx = () => {
-            xx.state.active && xx.handleEnd()
-          },
-          Kx = xx => {
-            Ox = Array.from(xx.touches).some((xx => xx.target instanceof Node && Hx.contains(xx.target))), "touchcancel" !== xx.type || Ox || rx()
-          },
-          hx = () => {
-            Ox || document.hasFocus() || rx()
-          },
-          cx = xx => {
-            Ox || xx.buttons !== 1 << [0, 2, 1][xx.button] || rx()
-          };
-        return Hx.addEventListener("touchstart", Kx, !0), Hx.addEventListener("touchend", Kx, !0), Hx.addEventListener("touchcancel", Kx, !0), window.addEventListener("blur", hx), document.addEventListener("mousedown", cx, !0), () => {
-          Hx.removeEventListener("touchstart", Kx, !0), Hx.removeEventListener("touchend", Kx, !0), Hx.removeEventListener("touchcancel", Kx, !0), window.removeEventListener("blur", hx), document.removeEventListener("mousedown", cx, !0), document.removeEventListener("mousemove", xx.handleDrag), document.removeEventListener("mouseup", xx.handleEnd), xx.state.active && bx.current()
-        }
-      }), []);
-      const Mx = (0, rx.useRef)(!1);
-      return (0, ix.i)(Yx, {
-        adjust: xx => {
-          if (zx) return;
-          const rx = null !== Px && void 0 !== Px ? Px : Math.max(cx, Math.round((hx - Ox) / 20 / cx) * cx),
-            Kx = ux(Hx + xx * rx * (Sx ? -1 : 1));
-          Kx !== Hx && (null === Tx || void 0 === Tx || Tx(), Jx(Kx), null === ax || void 0 === ax || ax())
-        },
-        setFraction: xx => {
-          if (zx) return;
-          const rx = ux(Ox + (Sx ? 1 - xx : xx) * (hx - Ox));
-          rx !== Hx && (Mx.current || (Mx.current = !0, null === Tx || void 0 === Tx || Tx()), Jx(rx))
-        },
-        endDrag: () => {
-          Mx.current && (Mx.current = !1, null === ax || void 0 === ax || ax())
-        }
-      }), (0, Xx.jsx)("div", {
-        ref: Wx,
-        style: {
-          display: "contents"
-        },
-        children: (0, Xx.jsx)(Kx.d, {
-          ref: Gx,
-          value: Hx,
-          min: Ox,
-          max: hx,
-          step: cx,
-          onChange: (xx, Hx) => {
-            if ("keydown" !== Hx.type) {
-              if ("mousemove" === Hx.type && 0 === Hx.buttons) return void Gx.current.handleEnd();
-              if (Gx.current.state.limit <= 0) return
-            }
-            Jx(ux(xx))
-          },
-          orientation: tx,
-          reverse: Sx,
-          tooltip: ox,
-          labels: Ix,
-          handleLabel: jx,
-          format: fx,
-          onChangeStart: () => {
-            null === Tx || void 0 === Tx || Tx(), null === Dx || void 0 === Dx || Dx(!0)
-          },
-          onChangeComplete: () => {
-            bx.current()
-          }
-        })
-      })
-    }
-    async function Tx() {
-      const xx = Dx.NotificationProvider.showPromptPopup({
-        title: "settingsMenu:reloadPagePopupTitle",
-        subtitle: "settingsMenu:reloadPagePopupSubtitle",
-        confirmText: "settingsMenu:reloadPagePopupConfirm",
-        confirmTooltip: "",
-        cancelText: "general:cancel",
-        cancelTooltip: ""
-      });
-      !0 === await xx.getResult() && (0, ox.reloadBloxd)()
+      return null === Me || void 0 === Me || Me.addEventListener("abort", fe, {
+        once: !0
+      }), await Be.getResult(), null === Me || void 0 === Me || Me.removeEventListener("abort", fe), Pe && !(null !== Me && void 0 !== Me && Me.aborted)
     }
 
-    function ax(xx) {
-      let {
-        label: Hx,
-        options: Ox,
-        value: rx,
-        onChange: Kx,
-        circleInfoText: hx
-      } = xx;
-      return (0, Xx.jsxs)("div", {
-        className: "SettingBox SegmentedSettingRow",
-        children: [(0, Xx.jsxs)("div", {
-          className: "SliderText",
-          children: [Hx, hx && (0, Xx.jsx)(cx.c, {
-            className: "SettingsTextInputCircleInfo",
-            hoverInfo: hx
-          })]
-        }), (0, Xx.jsx)(Jx.b, {
-          ariaLabel: Hx,
-          options: Ox,
-          value: rx,
-          onChange: Kx
-        })]
-      })
-    }
-  },
-  7987: (xx, Hx, Ox) => {
-    Ox.r(Hx), Ox.d(Hx, {
-      default: () => kx
-    });
-    var rx = Ox(64),
-      Kx = Ox(1857),
-      hx = Ox(7884),
-      cx = Ox(1399),
-      Jx = Ox(409),
-      tx = Ox(1881),
-      Sx = Ox(1636),
-      Dx = Ox(1844),
-      ox = Ox(1778),
-      ix = Ox(1672),
-      Xx = Ox(1948),
-      Ix = Ox(3913),
-      jx = Ox(4033),
-      Nx = Ox(5654),
-      Ax = Ox(1289),
-      fx = Ox(1824),
-      Tx = Ox(99),
-      ax = Ox(1360);
-    const Px = Ox.p + "static/media/bloxdhubLogo.6a6c367af2ad6e6f1eb3.webp";
-    var zx = Ox(1271),
-      Wx = Ox.n(zx),
-      Yx = Ox(1641),
-      Fx = Ox(1662),
-      ux = Ox(7880),
-      dx = Ox(1484);
-    const Gx = (0, rx.lazy)((() => Promise.all([Ox.e(123), Ox.e(92), Ox.e(153), Ox.e(152), Ox.e(130), Ox.e(721)]).then((() => Ox(7915))).then((xx => ({
-      default: xx.ShaderPackPublishForm
-    })))));
-
-    function bx(xx) {
-      let {
-        details: Hx,
-        owner: Ox,
-        onChanged: Kx
-      } = xx;
-      const {
-        t: cx
-      } = (0, ax.D)(), Jx = (0, Dx.useNavigatePreserveSearch)(), {
-        userContext: tx
-      } = (0, Ax.b)(), [ix, Xx] = (0, rx.useState)(!1), [Ix, jx] = (0, rx.useState)(null), [Nx, Tx] = (0, rx.useState)(!1), {
-        packId: Px,
-        name: zx,
-        description: bx,
-        live: Mx
-      } = Hx;
-      async function Qx(xx) {
-        let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Kx;
-        Xx(!0), jx(null);
-        try {
-          await xx(), Hx()
-        } catch (Ox) {
-          console.error("Failed to change a shader pack", Ox), jx((0, ux.y)(Ox, cx, "shaderPackListing:ownerActionFailed"))
-        } finally {
-          Xx(!1)
-        }
-      }
-      const mx = (0, ux.s)(tx);
-      return (0, dx.jsxs)("section", {
-        className: "ShaderPackOwnerPanel",
-        children: [(0, dx.jsx)("h2", {
-          className: "ShaderPackSectionTitle",
-          children: cx("general:manage")
-        }), (0, ux.X)(Ox, !(null === Mx || void 0 === Mx || !Mx.renderId), Date.now(), cx).map((xx => (0, dx.jsxs)("div", {
-          className: Wx()("ShaderPackOwnerNotice", {
-            Warning: "warning" === xx.tone
-          }),
-          children: [(0, dx.jsx)(Yx.e, {
-            name: "warning" === xx.tone ? "triangle-exclamation" : "circle-info"
-          }), (0, dx.jsxs)("div", {
-            children: [xx.text, xx.detail && (0, dx.jsx)("pre", {
-              className: "ShaderPackOwnerNoticeDetail",
-              children: xx.detail
-            })]
-          })]
-        }, xx.text))), Hx.ban && (0, dx.jsxs)("div", {
-          className: "ShaderPackOwnerNotice Warning",
-          children: [(0, dx.jsx)(Yx.e, {
-            name: "ban"
-          }), (0, dx.jsxs)("div", {
-            children: ["Banned by ", Hx.ban.byName, " on ", new Date(Hx.ban.at).toLocaleString()]
-          })]
-        }), Ix && (0, dx.jsx)("div", {
-          className: "ShaderPackOwnerError",
-          children: Ix
-        }), (0, dx.jsxs)("div", {
-          className: "ShaderPackOwnerActions",
-          children: [(0, dx.jsxs)(ox.R, {
-            disabled: ix,
-            onClick: () => {
-              !async function() {
-                const xx = await Fx.NotificationProvider.showInputPopup({
-                  title: "shaderPackListing:renameTitle",
-                  initialValue: zx,
-                  maxLength: hx.z,
-                  submitText: "general:save",
-                  validate: xx => xx.trim().length < hx.A ? cx("shaderPackListing:nameTooShort", {
-                    min: String(hx.A)
-                  }) : null
-                }).getResult();
-                "notificationTornDown" !== xx && "submit" === (null === xx || void 0 === xx ? void 0 : xx.type) && xx.value.trim() !== zx && await Qx((() => fx.b.updateShaderPack(tx, {
-                  packId: Px,
-                  name: xx.value.trim()
-                })))
-              }()
-            },
-            children: [(0, dx.jsx)(Yx.e, {
-              name: "pen"
-            }), " ", cx("shaderPackListing:rename")]
-          }), (0, dx.jsxs)(ox.R, {
-            disabled: ix,
-            onClick: () => {
-              !async function() {
-                const xx = await Fx.NotificationProvider.showInputPopup({
-                  title: "shaderPackListing:editDescription",
-                  initialValue: bx,
-                  maxLength: hx.p,
-                  multiline: !0,
-                  allowEmptySubmit: !0,
-                  submitText: "general:save"
-                }).getResult();
-                "notificationTornDown" !== xx && "submit" === (null === xx || void 0 === xx ? void 0 : xx.type) && xx.value.trim() !== bx && await Qx((() => fx.b.updateShaderPack(tx, {
-                  packId: Px,
-                  description: xx.value.trim()
-                })))
-              }()
-            },
-            children: [(0, dx.jsx)(Yx.e, {
-              name: "file-lines"
-            }), " ", cx("shaderPackListing:editDescription")]
-          }), (0, dx.jsxs)(ox.R, {
-            disabled: ix || Ox.isBanned && !Ox.listed,
-            onClick: () => {
-              Qx((() => fx.b.updateShaderPack(tx, {
-                packId: Px,
-                listed: !Ox.listed
-              })))
-            },
-            children: [(0, dx.jsx)(Yx.e, {
-              name: Ox.listed ? "eye-slash" : "eye"
-            }), " ", cx(Ox.listed ? "shaderPackListing:unlist" : "shaderPackListing:relist")]
-          }), !Ox.isBanned && (0, dx.jsxs)(ox.g, {
-            disabled: ix,
-            onClick: () => {
-              Tx(!Nx)
-            },
-            children: [(0, dx.jsx)(Yx.e, {
-              name: "upload"
-            }), " ", cx("shaderPackListing:uploadVersion")]
-          }), (0, dx.jsxs)(ox.O, {
-            disabled: ix || Ox.isBanned,
-            onClick: () => {
-              !async function() {
-                !0 === await Fx.NotificationProvider.showPromptPopup({
-                  title: "shaderPackListing:deleteTitle",
-                  subtitle: "shaderPackListing:deleteSubtitle",
-                  confirmText: "general:delete",
-                  cancelText: "general:cancel",
-                  destructive: !0
-                }).getResult() && await Qx((() => fx.b.deleteShaderPack(tx, Px)), (() => {
-                  Jx(`${ux.V}?section=mine`, {
-                    replace: !0
-                  })
-                }))
-              }()
-            },
-            children: [(0, dx.jsx)(Yx.e, {
-              name: "trash-can"
-            }), " ", cx("general:delete")]
-          }), mx && (0, dx.jsxs)(ox.O, {
-            disabled: ix,
-            onClick: () => {
-              Qx((() => fx.b.setShaderPackBanned(tx, Px, !Ox.isBanned)))
-            },
-            children: [(0, dx.jsx)(Yx.e, {
-              name: Ox.isBanned ? "circle-check" : "ban"
-            }), " ", Ox.isBanned ? "Unban" : "Ban"]
-          })]
-        }), Nx && (0, dx.jsx)(rx.Suspense, {
-          fallback: (0, dx.jsx)(Sx.c, {}),
-          children: (0, dx.jsx)(Gx, {
-            existing: {
-              packId: Px,
-              name: zx,
-              description: bx
-            },
-            onPublished: () => {
-              Tx(!1), Kx()
-            }
-          })
-        })]
-      })
-    }
-    var Mx = Ox(83),
-      Qx = Ox(2282),
-      mx = Ox(1468),
-      sx = Ox(6223),
-      nx = Ox(1373),
-      lx = Ox(7891),
-      ex = Ox(7887),
-      px = Ox(7903);
-
-    function Ex(xx) {
-      let {
-        item: Hx
-      } = xx;
-      const {
-        t: Ox
-      } = (0, ax.D)(), [Kx] = (0, lx.j)(), [cx, Jx] = (0, rx.useState)(Kx), [tx, Sx] = (0, rx.useState)(!1), [Dx, ox] = (0, rx.useState)(!1), {
-        s3Url: ix
-      } = nx.clientSideServerUrls, {
-        width: Xx,
-        height: Ix
-      } = hx.s.large, jx = (0, hx.v)(ix, Hx, cx, "large"), {
-        renderVersion: Nx
-      } = Hx;
-      return (0, dx.jsxs)("div", {
-        className: "ShaderPackPreviews",
-        children: [(0, dx.jsx)(px.b, {
-          selected: cx,
-          onSelect: xx => {
-            Jx(xx), Sx(!1)
-          },
-          imageUrl: xx => (0, hx.v)(ix, Hx, xx, "thumb")
-        }), (0, dx.jsxs)("div", {
-          className: "ShaderPackPreviewStage",
-          children: [!tx && (0, dx.jsxs)("button", {
-            type: "button",
-            className: "ShaderPackPreviewMain",
-            title: null === Nx ? void 0 : Ox("shaderPackListing:fullSize"),
-            disabled: null === Nx,
-            onClick: () => {
-              ox(!0)
-            },
-            children: [(0, dx.jsx)("img", {
-              src: jx,
-              width: Xx,
-              height: Ix,
-              alt: Ox(ux.fb[cx]),
-              draggable: !1
-            }), (0, dx.jsx)(ex.e, {
-              item: Hx
-            })]
-          }), !tx && null !== Nx && (0, dx.jsxs)(Lx, {
-            side: "Right",
-            onClick: () => {
-              Sx(!0)
-            },
-            children: [(0, dx.jsx)(Yx.e, {
-              name: "arrows-left-right"
-            }), " ", Ox("shaderPackListing:compare")]
-          }), tx && null !== Nx && (0, dx.jsx)(qx, {
-            item: Hx,
-            packUrl: jx,
-            baselineUrl: (0, hx.o)(ix, Nx, cx, "large")
-          }), tx && (0, dx.jsx)(Lx, {
-            side: "Left",
-            onClick: () => {
-              Sx(!1)
-            },
-            children: Ox("shaderPackListing:withPack")
-          }), tx && (0, dx.jsx)(Lx, {
-            side: "Right",
-            onClick: () => {
-              Sx(!1)
-            },
-            children: Ox("shaderPackListing:withoutPack")
-          })]
-        }), Dx && (0, dx.jsx)(Rx, {
-          fullUrl: (0, hx.v)(ix, Hx, cx, "full"),
-          largeUrl: jx,
-          alt: Ox(ux.fb[cx]),
-          onClose: () => {
-            ox(!1)
-          }
-        })]
-      })
+    function he(ee) {
+      return se(((ee, Me) => (0, ze.jsx)(je, {
+        onRetry: ee,
+        onSkip: Me
+      })), ee)
     }
 
-    function Rx(xx) {
-      let {
-        fullUrl: Hx,
-        largeUrl: Ox,
-        alt: Kx,
-        onClose: hx
-      } = xx;
-      const cx = (0, rx.useRef)(null);
-      return (0, mx.m)("popup", cx, hx), (0, rx.useEffect)((() => {
-        function xx(xx) {
-          "Escape" === xx.key && (xx.stopPropagation(), hx())
-        }
-        return window.addEventListener("keydown", xx, !0), () => {
-          window.removeEventListener("keydown", xx, !0)
-        }
-      }), [hx]), (0, Mx.createPortal)((0, dx.jsxs)("div", {
-        ref: cx,
-        className: "ShaderPackFullSize",
-        onClick: hx,
-        children: [(0, dx.jsx)("img", {
-          className: "ShaderPackFullSizeImage",
-          src: Hx,
-          alt: Kx,
-          draggable: !1,
-          style: {
-            backgroundImage: `url(${Ox})`
-          }
-        }), (0, dx.jsx)(ox.j, {
-          className: "ShaderPackFullSizeClose",
-          onClick: hx
-        })]
-      }), document.body)
+    function te() {
+      return se(((ee, Me) => (0, ze.jsx)(ce, {
+        onApply: ee,
+        onSkip: Me
+      })))
     }
-    const Ux = 5;
-
-    function qx(xx) {
-      let {
-        item: Hx,
-        packUrl: Ox,
-        baselineUrl: Kx
-      } = xx;
-      const {
-        t: cx
-      } = (0, ax.D)(), [Jx, tx] = (0, rx.useState)(50), Sx = (0, rx.useRef)(!1), Dx = (0, rx.useRef)(null), {
-        width: ox,
-        height: ix
-      } = hx.s.large;
-
-      function Xx(xx) {
-        tx((Hx => (0, Qx.f)(Hx + xx, 0, 100)))
-      }
-
-      function Ix(xx) {
-        const Hx = xx.currentTarget.getBoundingClientRect();
-        tx((0, Qx.f)((xx.clientX - Hx.left) / Hx.width * 100, 0, 100))
-      }
-      return (0, sx.i)(Dx, {
-        adjust: xx => {
-          Xx(xx * Ux)
-        },
-        setFraction: xx => {
-          tx(100 * xx)
-        },
-        endDrag: () => {}
-      }), (0, dx.jsxs)("div", {
-        ref: Dx,
-        className: "ShaderPackCompare",
-        "data-pad-slider": "",
-        "data-pad-focusable": "",
-        role: "slider",
-        tabIndex: 0,
-        "aria-label": cx("shaderPackListing:compare"),
-        "aria-valuemin": 0,
-        "aria-valuemax": 100,
-        "aria-valuenow": Math.round(Jx),
-        style: {
-          "--split": `${Jx}%`
-        },
-        onKeyDown: function(xx) {
-          const Hx = "ArrowLeft" === xx.key ? -Ux : "ArrowRight" === xx.key ? Ux : 0;
-          0 !== Hx && (xx.preventDefault(), Xx(Hx))
-        },
-        onPointerDown: xx => {
-          Sx.current = !0, xx.currentTarget.setPointerCapture(xx.pointerId), Ix(xx)
-        },
-        onPointerMove: xx => {
-          Sx.current && Ix(xx)
-        },
-        onPointerUp: () => {
-          Sx.current = !1
-        },
-        onPointerCancel: () => {
-          Sx.current = !1
-        },
-        children: [(0, dx.jsx)("img", {
-          className: "ShaderPackCompareBaseline",
-          src: Kx,
-          width: ox,
-          height: ix,
-          alt: "",
-          draggable: !1,
-          style: {
-            backgroundImage: `url(${Ox})`
-          }
-        }), (0, dx.jsx)("div", {
-          className: "ShaderPackCompareLine"
-        }), (0, dx.jsx)("img", {
-          className: "ShaderPackComparePack",
-          src: Ox,
-          width: ox,
-          height: ix,
-          alt: "",
-          draggable: !1
-        }), (0, dx.jsx)(ex.e, {
-          item: Hx,
-          className: "ShaderPackCompareNotice"
-        })]
-      })
-    }
-
-    function Lx(xx) {
-      let {
-        side: Hx,
-        onClick: Ox,
-        children: rx
-      } = xx;
-      return (0, dx.jsx)("button", {
-        type: "button",
-        className: `ShaderPackStageButton ${Hx}`,
-        onClick: Ox,
-        children: (0, dx.jsx)("span", {
-          className: "ShaderPackStageButtonFace SmallTextBold",
-          children: rx
-        })
-      })
-    }
-    var Vx = Ox(6192),
-      wx = Ox(381),
-      Bx = Ox(7981);
-    const Zx = {
-      compiler: "shaderPack:compilerUnavailable",
-      download: "shaderPackListing:useDownloadFailed",
-      apiVersion: "shaderPackListing:useOtherApiVersion",
-      invalid: "shaderPackListing:useInvalid",
-      errors: "shaderPackListing:useFailsHere",
-      save: "shaderPack:saveFailed"
+    te.failed = (ee, Me) => (0, xe.g)(Me) ? Promise.resolve(!1) : he();
+    let eM = {
+      wanted: !1
     };
+    let MM = null;
 
-    function gx(xx) {
-      const {
-        userContext: Hx
-      } = (0, Ax.b)(), [Kx, hx] = (0, rx.useState)(null), [cx, Jx] = (0, rx.useState)(!1), [tx, Sx] = (0, rx.useState)(!1), [Dx, ox] = (0, rx.useState)(null), ix = null === xx || void 0 === xx ? void 0 : xx.packId, Xx = null === xx || void 0 === xx ? void 0 : xx.sourceHash;
-      return (0, rx.useEffect)((() => {
-        if (Jx(!1), ox(null), void 0 === ix) return;
-        let xx = !1;
-        return Promise.all([(0, Tx.hasUsableWebGpuAdapter)(), (0, Bx.e)()]).then((Hx => {
-          let [Ox, rx] = Hx;
-          var Kx;
-          xx || (hx(Ox), Jx((null === rx || void 0 === rx || null === (Kx = rx.listing) || void 0 === Kx ? void 0 : Kx.packId) === ix && rx.listing.sourceHash === Xx))
-        })).catch((Hx => {
-          console.error("Failed to check whether this shader pack can be used", Hx), xx || hx(!1)
-        })), () => {
-          xx = !0
-        }
-      }), [ix, Xx]), {
-        webGpuUsable: Kx,
-        inUse: cx,
-        busy: tx,
-        errorKey: Dx,
-        use: () => {
-          null !== xx && async function(xx) {
-            Sx(!0), ox(null);
-            try {
-              const {
-                installListedShaderPack: rx
-              } = await Promise.all([Ox.e(92), Ox.e(153), Ox.e(131)]).then((() => Ox(43252))), Kx = await rx({
-                packId: xx.packId,
-                sourceHash: xx.sourceHash,
-                name: xx.name,
-                ownerName: xx.ownerName,
-                description: xx.description
-              });
-              if ("failed" === Kx.kind) return void ox(Zx[Kx.reason]);
-              Jx(!0), fx.b.recordShaderPackDownload(Hx, xx.packId).catch((xx => {
-                console.error("Failed to count a shader pack's download", xx)
-              })), (0, Vx.n)()
-            } catch (rx) {
-              console.error("Failed to use the shader pack", rx), ox("shaderPack:unexpectedError")
-            } finally {
-              Sx(!1)
-            }
-          }(xx)
-        }
+    function PM(ee) {
+      ee.setGamePackConfirm(te), MM = ee
+    }
+    var BM = Pe(4956),
+      fM = Pe(36),
+      EM = Pe(4704),
+      NM = Pe(6220);
+    const QM = 1e4;
+    async function FM(ee, Me) {
+      const Pe = await (0, Te.d)(Me);
+      if (Pe) return {
+        pack: Pe,
+        key: Me
+      };
+      const Be = await Oe.userContextManager.getCurrentUserContext(),
+        fe = (await xe.e.getGame(Be, ee, !0)).customTexturePackKey;
+      if (!fe) return null;
+      const Ee = await (0, Te.d)(fe);
+      if (!Ee) throw new Error("The texture pack could not be found");
+      return {
+        pack: Ee,
+        key: fe
       }
     }
 
-    function Cx(xx) {
+    function gM(ee) {
       let {
-        packUse: Hx
-      } = xx;
-      const {
-        t: Ox
-      } = (0, ax.D)(), {
-        webGpuUsable: rx,
-        inUse: Kx,
-        busy: hx,
-        errorKey: cx,
-        use: Jx
-      } = Hx;
-      return (0, dx.jsxs)("div", {
-        className: "ShaderPackUse",
-        children: [(0, dx.jsxs)(ox.l, {
-          disabled: !0 !== rx || Kx,
-          loading: hx,
-          onClick: Jx,
-          children: [(0, dx.jsx)(Yx.e, {
-            name: Kx ? "check" : "download"
-          }), " ", Ox(Kx ? "shaderPackListing:inUse" : "shaderPackListing:use")]
-        }), !1 === rx && (0, dx.jsx)("div", {
-          className: "ShaderPackUseNote",
-          children: Ox((0, wx.m)() ? "shaderPack:needsWebGpuDisabledUntilRestart" : "shaderPack:needsWebGpu")
-        }), cx && (0, dx.jsx)("div", {
-          className: "ShaderPackUseNote Error",
-          children: Ox(cx)
-        })]
-      })
-    }
+        schematicId: Me,
+        texturePackKey: Pe,
+        fetched: Be,
+        onClose: fe
+      } = ee;
+      const [Ee, Qe] = (0, Ne.useState)("prompt"), [Fe, ge] = (0, Ne.useState)(null), Ue = (0, BM.b)();
 
-    function kx() {
-      var xx;
-      const {
-        t: Hx
-      } = (0, ax.D)(), Ox = (0, Dx.useNavigatePreserveSearch)(), {
-        packId: hx
-      } = (0, Kx.C)(), {
-        userContext: cx,
-        isUserContextUpdating: Jx
-      } = (0, Ax.b)(), [ix, Ix] = (0, rx.useState)(null), [jx, Tx] = (0, rx.useState)(null), [Px, zx] = (0, rx.useState)(0), Wx = (0, rx.useRef)(0);
-
-      function Yx() {
-        var xx;
-        null !== (xx = (0, Dx.getPreviousLocation)()) && void 0 !== xx && xx.startsWith(ux.V) ? Ox(-1) : Ox(ux.V)
-      }(0, Nx.c)(Yx), (0, lx.e)(), (0, rx.useEffect)((() => {
-        if (Jx || void 0 === hx) return;
-        const xx = ++Wx.current;
-        Tx(null), fx.b.getShaderPack(cx, hx).then((Hx => {
-          Wx.current === xx && Ix(Hx)
-        })).catch((Hx => {
-          Wx.current === xx && (console.error("Failed to get the shader pack", Hx), Ix(null), Tx({
-            error: Hx
-          }))
-        }))
-      }), [hx, cx, Jx, Px]);
-      const Fx = () => {
-          zx((xx => xx + 1))
+      function Ke() {
+        fe()
+      }
+      return "prompt" === Ee ? (0, ze.jsx)(ce, {
+        onApply: async function() {
+          Qe("downloading");
+          try {
+            const ee = null !== Be && void 0 !== Be ? Be : await FM(Me, Pe);
+            if (!Ue.current) return;
+            if (!ee) return void fe();
+            if ((0, ye.k)(ee.pack)) return void Qe("refused");
+            const Ee = Ce.e.toJson(),
+              Ne = Ce.e.isUsingTemporaryTexturePack() ? "customGame" : "player";
+            if (Ce.e.setFromJson(ee.pack, "customGame"), await Ce.e.saveTemporaryTexturePack(ee.key), Ue.current) return void(0, Ze.reloadBloxd)();
+            Ce.e.setFromJson(Ee, Ne), await (0, EM.p)(fM.g)
+          } catch (ee) {
+            ge(ee instanceof Error ? ee.message : String(ee)), Qe("error")
+          }
         },
-        Gx = (null === ix || void 0 === ix ? void 0 : ix.packId) === hx ? ix : null,
-        Mx = (0, lx.k)(),
-        Qx = gx(null !== (xx = null === Gx || void 0 === Gx ? void 0 : Gx.live) && void 0 !== xx ? xx : null),
-        mx = null !== Gx && void 0 !== Gx && Gx.live ? (0, dx.jsx)(yx, {
-          item: Gx.live,
-          favourites: Mx,
-          packUse: Qx
-        }) : null;
-      return (0, dx.jsxs)("article", {
-        className: "ShaderPackInformation AnimFadeIn",
-        children: [null !== Gx && (0, dx.jsx)(Xx.b, {
-          meta: (0, tx.T)(Gx.name)
-        }), (0, dx.jsx)(ox.e, {
-          onClick: Yx,
-          children: Hx("shaderPackListing:backToPacks")
-        }), null === Gx && null === jx && (0, dx.jsx)("div", {
-          className: "ShaderPackInformationMessage",
-          children: (0, dx.jsx)(Sx.c, {})
-        }), null !== jx && (0, dx.jsxs)("div", {
-          className: "ShaderPackInformationMessage",
-          children: [(0, ux.y)(jx.error, Hx, "shaderPackListing:loadPackFailed"), (0, dx.jsx)(ox.g, {
-            onClick: Fx,
-            children: Hx("general:tryAgain")
-          })]
-        }), null !== Gx && null === jx && (0, dx.jsxs)("div", {
-          className: "ShaderPackInformationBody",
-          children: [(0, dx.jsxs)("header", {
-            className: "ShaderPackInformationHeader",
-            children: [(0, dx.jsx)("h1", {
-              className: "FullyFancyText",
-              children: Gx.name
-            }), mx]
-          }), Gx.live && (0, dx.jsx)(Ex, {
-            item: Gx.live
-          }), Gx.live && (0, dx.jsx)(vx, {
-            item: Gx.live,
-            ownerPreview: Gx.ownerPreview,
-            bloxdhubSlug: Gx.bloxdhubSlug,
-            actions: mx
-          }), Gx.owner && (0, dx.jsx)(bx, {
-            details: Gx,
-            owner: Gx.owner,
-            onChanged: Fx
-          })]
-        })]
-      })
-    }
-
-    function yx(xx) {
-      let {
-        item: Hx,
-        favourites: Ox,
-        packUse: rx
-      } = xx;
-      const Kx = Ox.isFavourite(Hx.packId);
-      return (0, dx.jsxs)("div", {
-        className: "ShaderPackInformationActions",
-        children: [Tx.featureFlags.settings.canUseShaderPacks && (0, dx.jsx)(Cx, {
-          packUse: rx
-        }), (0, dx.jsx)(ox.v, {
-          className: "ShaderPackInformationLike",
-          onClick: () => {
-            Ox.toggle(Hx.packId)
-          },
-          isLiked: !0 === Kx,
-          isLoading: null === Kx
-        })]
-      })
-    }
-
-    function vx(xx) {
-      let {
-        item: Hx,
-        ownerPreview: Ox,
-        bloxdhubSlug: rx,
-        actions: Kx
-      } = xx;
-      const {
-        t: Jx
-      } = (0, ax.D)(), tx = (0, jx.n)(), Sx = null === rx ? null : (0, hx.f)(rx);
-      return (0, dx.jsxs)("div", {
-        className: "ShaderPackFacts",
-        children: [Hx.description && (0, dx.jsx)("p", {
-          className: "ShaderPackDescription",
-          children: Hx.description
-        }), (0, dx.jsxs)("div", {
-          className: "ShaderPackFeatureList",
-          children: [(null !== Ox || null !== Sx) && (0, dx.jsx)("div", {
-            className: "ShaderPackAuthor",
-            children: null !== Ox ? (0, dx.jsxs)(dx.Fragment, {
-              children: [(0, dx.jsx)(Ix.g, {
-                playerSocialPreview: Ox,
-                showLocation: !1,
-                linkToProfile: !0
-              }), null !== Sx && (0, dx.jsx)("a", {
-                className: "ShaderPackBloxdhubLogo",
-                href: Sx,
-                target: "_blank",
-                rel: "noopener noreferrer",
-                children: (0, dx.jsx)("img", {
-                  src: Px,
-                  alt: hx.e
-                })
-              })]
-            }) : (0, dx.jsxs)("a", {
-              className: "ShaderPackBloxdhubName",
-              href: Sx,
-              target: "_blank",
-              rel: "noopener noreferrer",
-              children: [hx.e, (0, dx.jsx)("img", {
-                src: Px,
-                alt: ""
-              })]
-            })
-          }), ux.z.filter((xx => Hx.features.includes(xx))).map((xx => (0, dx.jsx)(Dx.LinkPreserveSearch, {
-            className: "ShaderPackFeature",
-            to: (0, ux.N)(xx),
-            children: Jx(ux.Q[xx])
-          }, xx)))]
-        }), Kx, (0, dx.jsxs)("dl", {
-          className: "ShaderPackFactList",
-          children: [(0, dx.jsxs)("div", {
-            children: [(0, dx.jsx)("dt", {
-              children: Jx("shaderPackListing:downloads")
-            }), (0, dx.jsx)("dd", {
-              children: (0, cx.N)(Hx.downloads)
-            })]
-          }), (0, dx.jsx)(xH, {
-            label: Jx("shaderPackListing:updated"),
-            time: Hx.listedUpdatedAt,
-            now: tx
-          }), (0, dx.jsx)(xH, {
-            label: Jx("shaderPackListing:created"),
-            time: Hx.publishedAt,
-            now: tx
-          }), null !== Hx.gpuCost && (0, dx.jsxs)("div", {
-            children: [(0, dx.jsx)("dt", {
-              children: Jx("shaderPackListing:lag")
-            }), (0, dx.jsx)("dd", {
-              children: Jx("shaderPackListing:lagPercent", {
-                percent: String((0, ux.U)(Hx.gpuCost))
-              })
-            })]
-          }), (0, dx.jsxs)("div", {
-            children: [(0, dx.jsx)("dt", {
-              children: Jx("shaderPackListing:size")
-            }), (0, dx.jsx)("dd", {
-              children: Jx("shaderPackListing:sizeValue", {
-                kilobytes: String((0, ux.T)(Hx.sourceBytes))
-              })
-            })]
-          }), (0, dx.jsxs)("div", {
-            children: [(0, dx.jsx)("dt", {
-              children: Jx("shaderPackListing:files")
-            }), (0, dx.jsx)("dd", {
-              children: Hx.fileCount
-            })]
-          })]
-        })]
-      })
-    }
-
-    function xH(xx) {
-      let {
-        label: Hx,
-        time: Ox,
-        now: rx
-      } = xx;
-      const {
-        t: Kx,
-        selectedLanguage: hx
-      } = (0, ax.D)(), cx = new Date(Ox);
-      let tx = cx.toLocaleDateString();
-      if (rx - Ox <= 30 * Jx.i) {
-        const xx = (0, ax.p)(hx.code, "shaderPackListing:timeAgo");
-        tx = Kx("shaderPackListing:timeAgo", {
-          time: (0, Jx.ab)(xx, Ox, rx)
-        })
-      }
-      return (0, dx.jsx)(ix.e, {
-        tooltipInner: cx.toLocaleString(),
-        children: (0, dx.jsxs)("div", {
-          children: [(0, dx.jsx)("dt", {
-            children: Hx
-          }), (0, dx.jsx)("dd", {
-            children: tx
-          })]
-        })
-      })
-    }
-  },
-  6223: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => hx,
-      i: () => cx
-    });
-    var rx = Ox(64);
-    const Kx = new WeakMap,
-      hx = xx => {
-        var Hx;
-        const Ox = xx.closest("[data-pad-slider]");
-        return Ox && null !== (Hx = Kx.get(Ox)) && void 0 !== Hx ? Hx : null
-      },
-      cx = (xx, Hx) => {
-        const Ox = (0, rx.useRef)(Hx);
-        Ox.current = Hx, (0, rx.useEffect)((() => {
-          if (xx.current) return ((xx, Hx) => (Kx.set(xx, Hx), () => {
-            Kx.get(xx) === Hx && Kx.delete(xx)
-          }))(xx.current, {
-            adjust: xx => {
-              Ox.current.adjust(xx)
-            },
-            setFraction: xx => {
-              Ox.current.setFraction(xx)
-            },
-            endDrag: () => {
-              Ox.current.endDrag()
-            }
+        onSkip: Ke
+      }) : "downloading" === Ee ? (0, ze.jsx)(We.j, {
+        icon: "download",
+        title: "customTexturePack:downloading",
+        subtitle: (0, ze.jsx)("div", {
+          className: "CustomTexturePackDownloaderLogoLoaderContainer",
+          children: (0, ze.jsx)(Ye.d, {
+            showFace: !0
           })
-        }), [xx])
-      }
-  },
-  7981: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => Kx,
-      e: () => hx
-    });
-    var rx = Ox(29);
-    const Kx = "shaderPack";
-    async function hx() {
-      var xx;
-      let Hx = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-      return null !== (xx = await rx.e.getItem(Kx, Hx)) && void 0 !== xx ? xx : null
+        })
+      }) : "error" === Ee ? (0, ze.jsx)(We.j, {
+        icon: "face-worried",
+        title: "customTexturePack:errorTitle",
+        subtitle: Fe,
+        confirm: {
+          text: "customTexturePack:refreshPage",
+          onClick: () => {
+            window.location.reload()
+          }
+        },
+        cancel: {
+          text: "customTexturePack:skip",
+          onClick: Ke
+        }
+      }) : "refused" === Ee ? (0, ze.jsx)(We.j, {
+        icon: "face-worried",
+        title: "customTexturePack:cantApplyTitle",
+        subtitle: "customTexturePack:gamePackHasExternalUrls",
+        confirm: {
+          text: "general:continue",
+          onClick: Ke
+        }
+      }) : null
     }
+    async function UM(ee, Me) {
+      await Ce.e.indexedDbValuesAreLoaded();
+      const Pe = await Oe.userContextManager.getCurrentUserContext(),
+        Be = (0, le.s)(ee);
+      let fe;
+      try {
+        fe = await (0, Te.h)(Pe, Be)
+      } catch (ge) {
+        return console.error("Failed to get game", ge), void(null !== Me && void 0 !== Me && Me.aborted || (0, xe.g)(ge) || Ce.e.isUsingCustomGameTexturePack(Be) || !await he(Me) || await UM(ee, Me))
+      }
+      if (null !== Me && void 0 !== Me && Me.aborted) return;
+      const Ee = fe.customTexturePackKey;
+      if (!Ee) return void(Ce.e.isUsingTemporaryTexturePack() && ((0, Ze.reloadBloxd)(), await new Promise((() => {}))));
+      if (Ce.e.isUsingTemporaryTexturePack() && Ce.e.getTemporaryTexturePackSource() === Ee) return;
+      let Ne;
+      if (!Ce.e.isUsingTemporaryTexturePack() && Ce.e.getId() === Le.o.CUSTOM) {
+        let ee, Pe;
+        try {
+          ee = await Promise.race([FM(Be, Ee), new Promise((ee => {
+            Pe = window.setTimeout(ee, QM)
+          }))])
+        } catch (ge) {
+          console.error("Failed to fetch the game's texture pack to compare", ge)
+        } finally {
+          window.clearTimeout(Pe)
+        }
+        if (null !== Me && void 0 !== Me && Me.aborted || null === ee) return;
+        if (void 0 !== ee && !(0, ye.k)(ee.pack) && (0, NM.d)(ee.pack, Ce.e.toJson())) return void Ce.e.noteOwnPackIsGamePack(ee.key);
+        Ne = ee
+      }
+      const Qe = Ue.NotificationProvider.showCustomPopup({
+          body: ee => (0, ze.jsx)(gM, {
+            schematicId: Be,
+            texturePackKey: Ee,
+            fetched: Ne,
+            onClose: ee
+          }),
+          disableExitButton: !0,
+          disablePressBackgroundToClose: !0
+        }),
+        Fe = () => {
+          Qe.tearDownNotification()
+        };
+      null === Me || void 0 === Me || Me.addEventListener("abort", Fe, {
+        once: !0
+      }), await Qe.getResult(), null === Me || void 0 === Me || Me.removeEventListener("abort", Fe)
+    }
+    var KM = Pe(10431),
+      kM = Pe(5206),
+      iM = Pe(2102),
+      dM = Pe(10425),
+      mM = Pe(2070),
+      OM = Pe(10436),
+      RM = Pe(2516),
+      uM = Pe(10441),
+      ZM = Pe(4934);
+    class SM extends Error {
+      constructor() {
+        super("A later join started before matchmaking ahead could")
+      }
+    }
+    var rM = Pe(5754),
+      IM = Pe(10450),
+      DM = Pe(1471),
+      bM = Pe(2025),
+      vM = Pe(696),
+      nM = Pe(10458),
+      AM = Pe(855),
+      aM = Pe(1745),
+      oM = Pe(873),
+      wM = Pe(2572),
+      JM = Pe(282);
+
+    function XM() {
+      !(0, JM.g)("portrait_fov_v1") && (0, oM.h)() && ((0, JM.k)("portrait_fov_v1"), (0, wM.reportAbTestClick)("portrait_fov_v1", "portrait_fov.start"), (0, aM.flushClientAnalyticsEvents)())
+    }
+    var lM = Pe(1924);
+
+    function GM(ee, Me) {
+      let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : (0, we.g)();
+      return (0, we.d)((0, oe.e)(ee, Me), Pe)
+    }
+
+    function VM() {
+      const ee = fe.d.get("clientEscMenuOptions");
+      Fe.gameBridge.send("setLookSensitivity", fe.d.get("isTouchScreen") ? (0, AM.K)(ee) : ee.mouseSensitivity)
+    }
+    const yM = 45e3;
+
+    function LM(ee) {
+      if (null === ee || void 0 === ee || !ee.isError()) return !1;
+      const Me = ee.asError();
+      return Me.code === me.m.REQUEST_TO_MATCHMAKING && !(0, bM.b)(Me.debugResult.error)
+    }
+
+    function CM(ee) {
+      return !0 === (null === ee || void 0 === ee ? void 0 : ee.isError()) && !0 === ee.asError().debugResult.serverWaitEnded
+    }
+    async function WM(ee, Me, Pe, Be) {
+      const Ne = (0, rM.B)(Me);
+      async function Qe(ee, Me, Pe, Qe) {
+        if (Qe.aborted) return null;
+        null === fe.d.get("gameEntrySource") && (0, fe.k)("directPlayUrl"), vM.E && (0, He.loadWasmPlay)().catch((() => {})), fe.d.set({
+          gameState: "findingLobby"
+        }), Re.i.cU("loadingScreenState", "loadingPage:findingLobby");
+        const ge = await Oe.userContextManager.getCurrentUserContext();
+        Fe.gameBridge.send("setRequestedGame", {
+          gameNameWithVariation: Me,
+          discordContext: ee instanceof Xe.h ? ee.getSerialisableParams() : null
+        });
+        const Ue = qe.d.playInputAt();
+        (0, iM.d)(null !== Ue && void 0 !== Ue ? Ue : performance.now()), Be.fromTap = null !== Ue, Be.mark("phase_join_started");
+        const Ke = await async function(ee, Me, Pe, Be, fe, Ne, Qe) {
+          try {
+            await (0, lM.n)(Ee.reqLibsLoadedPromise, yM, "Required libraries timed out")
+          } catch (Fe) {
+            const ee = Fe instanceof lM.i ? `Required libraries still loading after ${yM/1e3} s: ${(0,Ee.requiredLibsPending)().join(", ")}` : Fe.toString();
+            return ue.e.errorWithCode(ee, me.m.LOAD_REQUIRED_LIBS, {
+              error: Fe,
+              severity: "medium"
+            })
+          }
+          return Re.i.cU("matchmakeAndPlayStepCompleted", {
+            step: me.m.LOAD_REQUIRED_LIBS,
+            totalSubSteps: 1
+          }), Qe.mark("phase_libs"), (0, Ee.matchmakeAndPlayMaybeUnloaded)(ee, Me, Pe, Be, fe, Ne, Qe)
+        }(ee, Me, Pe, ge, Qe, Ne, Be), ke = Ke.isError() ? Ke.asError() : null;
+        if (Qe.aborted) return ke && (0, OM.g)(Ke), Fe.gameBridge.send("leaveGame", {
+          reloadPath: null
+        }), null;
+        if (null !== ke && void 0 !== ke && ke.debugResult.Le) return console.log("Join cancelled:", ke.message), null;
+        if (ke) return Ke;
+        const {
+          gameNameWithVariation: ie,
+          lobbyName: de
+        } = Ke.getValue();
+        return VM(), (0, DM.ab)().setGameViewShown(!0), ge.recordJoin(ie, de), (0, Ge.e)(ie), (0, re.L)(), Ke
+      }
+      return Ne && (0, fe.k)("updateRejoin"), (0, RM.n)((async fe => {
+        Be.mark("phase_prepared");
+        try {
+          var Ee;
+          let Be = ee,
+            Fe = await Qe(Be, Me, Pe, fe);
+          for (let ee = 0; Ne && ee < rM.h; ee++) {
+            if (CM(Fe)) {
+              if ("string" !== typeof Be || !(0, Ve.C)(Be)) break;
+              ee = rM.h - 1, (0, IM.k)(fe)
+            }
+            if (!LM(Fe) || !await (0, rM.C)((0, rM.m)(ee), fe)) break;
+            Be = (0, rM.q)(Be, ee + 1, "string" === typeof Be && (0, Ve.C)(Be)), Fe = await Qe(Be, Me, Pe, fe)
+          }
+          return null !== (Ee = Fe) && void 0 !== Ee && Ee.isError() && (0, OM.g)(Fe), Fe
+        } catch (ge) {
+          if ((0, mM.reportClientError)("matchmake_failed", ge, "unexpected"), Fe.gameBridge.send("leaveGame", {
+              reloadPath: fe.aborted ? null : "/"
+            }), fe.aborted) return null;
+          throw ge
+        }
+      }), (async ee => {
+        var Pe;
+        if (Ne) return;
+        const Be = (0, re.D)();
+        null !== Be && (await Be, ee.aborted) || (null !== (Pe = Je.d[Me]) && void 0 !== Pe && Pe.playAdBeforeMatchmaking ? (qe.d.skipPlayWait(), await new Promise((ee => {
+          (0, re.X)((() => {
+            ee(!0)
+          }), "video_start")
+        }))) : (0, re.X)((() => {}), "video_start"))
+      }))
+    }
+
+    function YM() {
+      const {
+        t: ee
+      } = (0, Ke.A)(), Me = (0, ge.useNavigatePreserveSearch)(), Pe = (0, Be.r)(), oe = (0, Be.A)(), Xe = (0, Ne.useRef)({
+        t: ee,
+        navigate: Me
+      });
+      Xe.current = {
+        t: ee,
+        navigate: Me
+      };
+      const Ge = (0, Ne.useRef)("");
+      Ge.current = Pe.pathname + Pe.search;
+      const {
+        gameState: ye,
+        clientEscMenuOptions: Le
+      } = (0, fe.o)(["gameState", "clientEscMenuOptions"]), Ce = (0, Ne.useRef)(null), We = (0, Ne.useRef)(!1), Ye = (0, Ne.useRef)(!1), [Te, xe] = (0, Ne.useState)(0);
+      var pe;
+      (0, Qe.h)(DM.b, (() => {
+        Ye.current = !0, xe((ee => ee + 1))
+      })), (0, Ne.useEffect)((() => () => {
+        Re.i.cU("leftPlayPage")
+      }), []), (0, RM.r)(), (0, RM.t)(), pe = vM.E, (0, Ne.useEffect)((() => {
+        if (!pe) return;
+        let ee = !0;
+        return (0, He.loadWasmPlay)().then((Me => {
+          ee && PM(Me)
+        })).catch((() => {})), () => {
+          var Me;
+          ee = !1, eM.wanted = !1, null === (Me = MM) || void 0 === Me || Me.setGamePackConfirm(null), MM = null
+        }
+      }), [pe]), (0, Ne.useEffect)((() => {
+        var ee, Me, Be;
+        (0, Ee.needGameClientNow)();
+        const Ne = Ye.current;
+        Ye.current = !1;
+        const {
+          t: Qe,
+          navigate: Ke
+        } = Xe.current, Ie = (0, KM.e)(oe, Pe.search);
+        if (oe.lobbyName && !new URLSearchParams(Pe.search).has("lobby")) return void Ke(GM(Ie.gameNameWithVariation, Ie.lobbyName), {
+          replace: !0
+        });
+        let De = Promise.resolve({
+          shouldMatchmake: !0
+        });
+        const ye = new AbortController;
+        if ("/play/discord-custom-lobby" === Pe.pathname) {
+          const ee = fe.d.get("discordContext");
+          if (!ee) return void Ke("/");
+          De = de.c.setupDiscordLobby(ee, "classic").then((() => ({
+            shouldMatchmake: !0,
+            discordContext: ee
+          }))).catch((Me => (console.error("Failed to setup discord lobby", Me), {
+            shouldMatchmake: !1,
+            discordContext: ee
+          })))
+        } else if (!Ie.gameNameWithVariation || !(0, Ve.B)(Ie.gameNameWithVariation)) return console.error(`Valid game name with variation is required. Received ${Ie.gameNameWithVariation}`), void Ke(-1);
+        const Le = Ce.current;
+        if (!Ne && null !== Le && Ie.gameNameWithVariation === Le.gameNameWithVariation && Ie.lobbyName === Le.lobbyName) return;
+        if (Fe.gameBridge.latest("connectedGame").replay) return void(0, RM.k)(null);
+        if ("releaseCountdown" === (null === (ee = (0, ae.e)(Ie.gameNameWithVariation)) || void 0 === ee ? void 0 : ee.type)) return console.error(`Game hasn't been released yet: ${Ie.gameNameWithVariation}`), void Ke(-1);
+        const Te = We.current;
+        We.current = !1, (0, re.G)(), fe.d.set({
+          gameState: "loadingScreen"
+        });
+        const xe = function() {
+            eM.wanted = !1;
+            const ee = {
+              wanted: !0
+            };
+            return eM = ee, () => ee.wanted
+          }(),
+          pe = new dM.b,
+          ce = Ie.gameNameWithVariation,
+          je = void 0 !== ce && (0, le.m)(ce);
+        let se = Promise.resolve();
+        if (ce && (vM.E || je)) {
+          const ee = (vM.E ? Promise.all([(0, He.loadWasmPlay)(), Oe.userContextManager.getCurrentUserContext()]).then((ee => {
+            let [Me, Pe] = ee;
+            if (pe.mark("phase_pack_begin"), xe()) return PM(Me), Me.packForGame(ce, Pe, xe)
+          })) : UM(ce, ye.signal)).catch((ee => {
+            console.error("Failed to check for custom texture pack", ee)
+          })).then((() => {
+            pe.mark("phase_pack")
+          }));
+          se = ee;
+          const Me = vM.E && !je ? (0, He.loadWasmPlay)().catch((() => {})) : ee,
+            Pe = De;
+          De = Me.then((() => Pe))
+        }
+        vM.E && (0, nM.d)(se);
+        const he = {
+          wasm: vM.E,
+          game: Ie.gameNameWithVariation,
+          custom: je,
+          lobbyName: null !== (Me = Ie.lobbyName) && void 0 !== Me ? Me : null,
+          direct: null !== Ie.directJoinVmUrl && void 0 !== Ie.directJoinVmUrl,
+          discord: "/play/discord-custom-lobby" === Pe.pathname,
+          adBeforeMatchmaking: void 0 !== ce && !0 === (null === (Be = Je.d[ce]) || void 0 === Be ? void 0 : Be.playAdBeforeMatchmaking),
+          afterAnother: null !== Ce.current || (0, RM.e)()
+        };
+        (0, uM.l)(null), (0, ZM.c)();
+        const te = !(MM = he).wasm || void 0 === MM.game || MM.custom || MM.direct || MM.discord || MM.adBeforeMatchmaking || MM.afterAnother ? null : () => {
+          (0, iM.c)(function() {
+            var ee;
+            return null !== (ee = qe.d.playInputAt()) && void 0 !== ee ? ee : performance.now()
+          }()),
+          function(ee, Me, Pe, Be) {
+            const fe = (0, uM.i)();
+            Ee.matchmakingLibrariesPromise.then((ee => {
+              var Pe;
+              null === (Pe = ee.loadGameAheadOfCode) || void 0 === Pe || Pe.call(ee, Me, Be)
+            })).catch((() => {})), (0, uM.l)({
+              key: (0, uM.f)(ee, Me),
+              settled: Promise.all([Ee.matchmakingLibrariesPromise, Oe.userContextManager.getCurrentUserContext()]).then((Be => {
+                let [Ee, Ne] = Be;
+                if ((0, uM.i)() !== fe) throw new SM;
+                if (void 0 === Ee.matchmakeForAhead) throw new Error("the matchmaking chunk has no matchmaking ahead");
+                return Pe.mark("phase_ahead_sent"), Ee.matchmakeForAhead(ee, Me, Ne).then((ee => (Pe.mark("phase_ahead_answered", ee.at), ee)))
+              })).catch((ee => ({
+                result: ee instanceof SM ? ue.e.errorWithCode(ee.message, me.m.REQUEST_TO_MATCHMAKING, {
+                  severity: "low",
+                  Le: !0
+                }) : ue.e.errorWithCode(String(ee), me.m.REQUEST_TO_MATCHMAKING, {
+                  error: ee,
+                  severity: "medium"
+                }),
+                at: performance.now()
+              })))
+            })
+          }(he.lobbyName, he.game, pe, QM)
+        };
+        var MM;
+        const BM = null !== Ce.current;
+        Ce.current = null, (0, RM.k)(null);
+        const fM = () => {
+          Te ? (0, ge.navigateToHomePage)() : (We.current = BM, Ke(-1))
+        };
+        let EM = !1;
+        const NM = Pe.pathname + Pe.search,
+          QM = () => !EM && Ge.current === NM;
+        return (0, uM.d)(De, te, (ee => {
+          let {
+            shouldMatchmake: Me,
+            discordContext: Pe
+          } = ee;
+          QM() && (pe.mark("phase_gate"), Me ? WM(null !== Pe && void 0 !== Pe ? Pe : Ie.lobbyName, Pe ? "classic" : Ie.gameNameWithVariation, Ie.directJoinVmUrl, pe).then((ee => {
+            if (null !== ee && QM())
+              if (ee.isError()) {
+                var Me, Pe;
+                const Be = ee.asError(),
+                  Ee = null !== (Me = Be.debugResult.severity) && void 0 !== Me ? Me : "high";
+                if (Re.i.cU("joinFailed", {
+                    step: null !== (Pe = Be.code) && void 0 !== Pe ? Pe : null,
+                    severity: Ee
+                  }), (0, bM.b)(Be.debugResult.error)) return void bM.f.reload();
+                if (Be.code === me.m.SHADER_PACK) return void(0, kM.b)(Be.message, Ke);
+                const Ne = fe.d.get("gameEntrySource"),
+                  ge = (0, we.g)(),
+                  de = Be.code === me.m.INITIALISE_WEBGL ? (0, ve.b)() : null,
+                  {
+                    error: Oe
+                  } = Be.debugResult;
+                let ue;
+                if ((0, ie.e)(Qe, Be)) ue = Promise.resolve(!1);
+                else if (null !== de) ue = (0, ve.j)(de);
+                else if (Oe instanceof Ae.k) ue = (0, ne.h)(Oe);
+                else {
+                  let ee;
+                  switch (Ee) {
+                    case "low":
+                      ee = "face-diagonal-mouth";
+                      break;
+                    case "medium":
+                      ee = "face-worried";
+                      break;
+                    case "high":
+                      ee = "face-dizzy"
+                  }
+                  const Me = Oe instanceof lM.i;
+                  let Pe = (0, ke.e)(Be.message);
+                  Me ? Pe = Qe("general:gameFilesStalled") : Be.debugResult.gameServerUnreachable && (Pe = Qe((0, Se.isMobile)() ? "general:gameServerUnreachableMobile" : "general:gameServerUnreachable"));
+                  ue = Ue.NotificationProvider.showPromptPopup({
+                    icon: ee,
+                    title: me.I[Be.code],
+                    subtitle: (0, ze.jsxs)(ze.Fragment, {
+                      children: [Pe, Oe instanceof Error && !Me && (0, ze.jsx)("div", {
+                        style: {
+                          fontSize: "0.9rem",
+                          paddingTop: "1rem"
+                        },
+                        children: (0, ze.jsx)(be.c, {
+                          errorString: Oe.stack
+                        })
+                      })]
+                    }),
+                    confirmText: Qe("general:tryAgain"),
+                    cancelText: Qe("general:cancel")
+                  }).getResult().then((ee => !0 === ee))
+                }
+                ue.then((ee => {
+                  if (ee) {
+                    (0, fe.k)(Ne);
+                    const ee = GM(Ie.gameNameWithVariation, Ie.lobbyName, ge);
+                    "low" === Ee ? Ke(ee) : (0, Ze.reloadBloxd)(ee)
+                  }
+                })), Fe.gameBridge.send("leaveGame", {
+                  reloadPath: "/"
+                }), fM()
+              } else {
+                const {
+                  gameNameWithVariation: Me,
+                  lobbyName: Pe
+                } = ee.getValue();
+                Ce.current = {
+                  gameNameWithVariation: Me,
+                  lobbyName: Pe
+                };
+                const Be = GM(Me, Pe);
+                Ke(Be, {
+                  replace: !0
+                })
+              }
+          })).catch((ee => {
+            if (!QM()) return;
+            Re.i.cU("joinFailed", {
+              step: null,
+              severity: "unexpected"
+            });
+            const Me = (0, we.g)();
+            Ue.NotificationProvider.showPromptPopup({
+              icon: "face-dizzy",
+              title: "Unexpected Error",
+              subtitle: (0, ze.jsxs)(ze.Fragment, {
+                children: [Qe("homePage:pleaseCopyError"), (0, ze.jsx)("div", {
+                  style: {
+                    fontSize: "0.9rem",
+                    paddingTop: "1rem"
+                  },
+                  children: (0, ze.jsx)(be.c, {
+                    errorString: ee.stack
+                  })
+                })]
+              }),
+              confirmText: Qe("general:tryAgain"),
+              cancelText: Qe("general:cancel")
+            }).getResult().then((ee => {
+              !0 === ee && (0, Ze.reloadBloxd)(GM(Ie.gameNameWithVariation, Ie.lobbyName, Me))
+            })), fM()
+          })) : Ke(-1))
+        }), QM), () => {
+          EM = !0, ye.abort()
+        }
+      }), [oe, Pe.search, Pe.pathname, Te]), (0, Ne.useEffect)((() => {
+        const ee = "inGame" === ye && (0, De.i)();
+        Le.disableFullscreen && (0, Ie.e)() ? (0, Ie.j)() : Le.disableFullscreen || !(0, Ie.i)() || ee || (0, Ie.r)({
+          automatic: !0
+        })
+      }), [ye, Le]), (0, Ne.useEffect)((() => {
+        "inGame" === ye && VM()
+      }), [ye, Le]), (0, Ne.useEffect)((() => {
+        if ("inGame" !== ye) return;
+        const ee = (0, AM.N)(VM),
+          Me = ((0, AM.B)() && XM(), (0, AM.N)((ee => {
+            ee && XM()
+          })));
+        return () => {
+          ee(), Me()
+        }
+      }), [ye]), (0, Ne.useEffect)((() => {
+        "inGame" !== ye && fe.d.set({
+          openInGameMenuName: null
+        })
+      }), [ye]);
+      const ce = function(ee) {
+        const Me = (0, fe.i)(ee),
+          [Pe, Be] = (0, Ne.useState)(0),
+          [Ee, Fe] = (0, Ne.useState)(!1);
+        (0, Qe.h)("gameJoined", (() => {
+          (0, fe.i)(fe.d.get("gameState")) && (Be((ee => ee + 1)), Fe(!0))
+        })), (0, Ne.useEffect)((() => {
+          Me || Fe(!1)
+        }), [Me]);
+        const ge = "inGame" === ee;
+        return {
+          mounted: ge || Me && Ee,
+          shown: ge,
+          key: Pe
+        }
+      }(ye);
+      return (0, ze.jsx)(ze.Fragment, {
+        children: ce.mounted && (0, ze.jsx)(Ee.InGameUi, {
+          shown: ce.shown
+        }, ce.key)
+      })
+    }
+  },
+  6149: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      d: () => Ne,
+      h: () => Ee
+    });
+    var Be = Pe(1363),
+      fe = Pe(1754);
+    async function Ee(ee, Me) {
+      try {
+        return await fe.e.getGame(ee, Me, !0)
+      } catch (Pe) {
+        if ((0, fe.g)(Pe)) throw Pe;
+        return console.error("Failed to get game, asking again", Pe), await fe.e.getGame(ee, Me, !0)
+      }
+    }
+    async function Ne(ee) {
+      const Me = await fetch(`${Be.clientSideServerUrls.s3Url}/${ee}`, {
+        headers: {
+          Accept: "application/json"
+        }
+      });
+      if (404 === Me.status || 403 === Me.status) return null;
+      if (!Me.ok) throw new Error(`Failed to download the texture pack (${Me.status})`);
+      return await Me.json()
+    }
+  },
+  10396: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      e: () => Oe,
+      f: () => Re
+    });
+    var Be = Pe(177),
+      fe = Pe(219),
+      Ee = Pe(1211),
+      Ne = Pe(1223),
+      Qe = Pe(1394),
+      Fe = Pe(2269),
+      ge = Pe(3443),
+      Ue = Pe(1754),
+      Ke = Pe(1605),
+      ke = Pe(1276),
+      ie = Pe(10404),
+      de = Pe(1769),
+      me = Pe(1799);
+
+    function Oe(ee, Me) {
+      const Pe = !0 === Me.debugResult.gameRefused,
+        Ee = Pe || Me.code === Be.m.REQUEST_TO_MATCHMAKING ? (0, ie.j)(Me.message) : null;
+      if (null !== Ee) return re(ee, ee((0, ie.p)(Ee)), ee(ie.m[Ee])), !0;
+      if (Pe) return async function(ee) {
+        const {
+          gameNameWithVariation: Me,
+          lobbyName: Pe,
+          shownLobbyName: Be
+        } = Fe.gameBridge.latest("connectedGame"), fe = "classic" === Me && (0, Qe.A)(Pe) ? Be : await (0, ge.c)(ee, Me, Pe);
+        return "" !== fe ? ee("general:cantJoinGame", {
+          game: fe
+        }) : ee("general:cantJoinThisGame")
+      }(ee).then((Pe => {
+        re(ee, Pe, Me.message)
+      })), !0;
+      const {
+        joinFailure: Ne
+      } = Me.debugResult, Ue = "refused" === (null === Ne || void 0 === Ne ? void 0 : Ne.at) ? Ne.code : null;
+      return Ue === fe.c.schematicNotPublished.code ? (async function(ee, Me) {
+        const Pe = ue(),
+          Be = await Se(Pe);
+        if (null === Be || Be.gamePublished) return void re(ee, ee("general:cantJoinThisGame"), Me);
+        await Ze(ee, "rocket-launch", ee("studio:gameNotPublishedTitle", {
+          game: Be.name
+        }), ee("studio:publishInStudio"), Pe)
+      }(ee, Me.message), !0) : (Ue === fe.c.schematicBanned.code || Ue === fe.c.customGameTakenDown.code) && (Se(ue()).then((Me => {
+        Re(ee, Me)
+      })), !0)
+    }
+
+    function Re(ee, Me) {
+      !0 !== (null === Me || void 0 === Me ? void 0 : Me.takenDown) ? re(ee, ee("general:cantJoinThisGame"), fe.c.customGameTakenDown.text) : Ze(ee, "lock", ee("studio:gameTakenDownTitle", {
+        game: Me.name
+      }), ee("studio:viewInStudio"), Me.schematicId)
+    }
+
+    function ue() {
+      return (0, Ee.s)(Fe.gameBridge.latest("connectedGame").gameNameWithVariation)
+    }
+    async function Ze(ee, Me, Pe, Be, fe) {
+      !0 === await Ke.NotificationProvider.showPromptPopup({
+        icon: Me,
+        title: Pe,
+        confirmText: Be,
+        cancelText: ee("general:cancel")
+      }).getResult() && (0, de.navigatePreserveSearch)((0, me.x)((0, Ne.d)(fe), "manage"))
+    }
+    async function Se(ee) {
+      try {
+        return await Ue.e.getGame(await ke.userContextManager.getCurrentUserContext(), ee, !0)
+      } catch (Me) {
+        return (0, Ue.g)(Me) || console.error(`Failed to get game ${ee}`, Me), null
+      }
+    }
+
+    function re(ee, Me, Pe) {
+      Ke.NotificationProvider.showPromptPopup({
+        icon: "lock",
+        title: Me,
+        subtitle: Pe,
+        confirmText: ee("general:ok"),
+        cancelText: ""
+      })
+    }
+  },
+  10431: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      e: () => Ne
+    });
+    var Be = Pe(1564),
+      fe = Pe(1394),
+      Ee = Pe(666);
+
+    function Ne(ee) {
+      return ee = function(ee, Me) {
+        var Pe;
+        const Be = new URLSearchParams(Me),
+          fe = Be.get("lobby"),
+          Ee = Be.get("vm"),
+          Ne = null !== (Pe = fe) && void 0 !== Pe ? Pe : ee.lobbyName,
+          Qe = null !== Ee && void 0 !== Ee ? Ee : ee.directJoinVmUrl;
+        if (Ne === ee.lobbyName && Qe === ee.directJoinVmUrl) return ee;
+        return {
+          ...ee,
+          lobbyName: Ne,
+          directJoinVmUrl: Qe
+        }
+      }(ee, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ""), ee = function(ee) {
+        if ((0, Ee.M)(ee.directJoinVmUrl)) return ee;
+        const Me = (0, fe.Q)(ee.directJoinVmUrl);
+        null === Me && (ee.directJoinVmUrl = void 0);
+        return ee
+      }(ee = function(ee) {
+        if ((0, Ee.M)(ee.gameNameWithVariation)) return ee;
+        return ee.gameNameWithVariation = (0, Be.k)(ee.gameNameWithVariation), ee
+      }(ee))
+    }
+  },
+  10425: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      b: () => fe,
+      c: () => Ne
+    });
+    var Be = Pe(207);
+    class fe {
+      constructor() {
+        this.marks = new Map, this.fromTap = !1
+      }
+      mark(ee) {
+        let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        this.marks.has(ee) || this.marks.set(ee, Me)
+      }
+      marked() {
+        return Be.T.flatMap((ee => {
+          var Me;
+          const Pe = null !== (Me = this.marks.get(ee)) && void 0 !== Me ? Me : Ee.marks.get(ee);
+          return void 0 === Pe ? [] : [
+            [ee, Pe]
+          ]
+        }))
+      }
+    }
+    const Ee = new fe;
+
+    function Ne(ee) {
+      Ee.mark(ee)
+    }
+  },
+  10408: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      c: () => me,
+      d: () => de,
+      g: () => ie,
+      h: () => ke
+    });
+    const Be = {
+      reason: "matchNotKept"
+    };
+    const fe = "replays/m/",
+      Ee = "A-Za-z0-9_",
+      Ne = new RegExp(`^${fe.replace(/\//g,"\\/")}\\d{8}\\/[${Ee}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+    var Qe = Pe(177),
+      Fe = Pe(1754),
+      ge = Pe(121),
+      Ue = Pe(1276),
+      Ke = Pe(10410);
+
+    function ke() {
+      const ee = ge.currentUrl.getSearchParam(ge.MATCH_REPLAY_PARAM);
+      return null === ee ? null : (ge.currentUrl.removeSearchParam(ge.MATCH_REPLAY_PARAM), function(ee) {
+        return "string" === typeof ee && Ne.test(ee)
+      }(ee) ? ee : null)
+    }
+
+    function ie() {
+      return ge.currentUrl.getSearchParam(ge.MATCH_REPLAY_PARAM)
+    }
+
+    function de(ee) {
+      let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ie();
+      if (null === Me) return ee;
+      const Pe = new URL(ee, window.location.origin);
+      return Pe.searchParams.set(ge.MATCH_REPLAY_PARAM, Me), Pe.pathname + Pe.search + Pe.hash
+    }
+    async function me(ee) {
+      (0, Ke.g)(Ke.b.matchDownloading);
+      try {
+        return {
+          bytes: await Fe.e.getMatchReplay(await Ue.userContextManager.getCurrentUserContext(), ee),
+          source: {
+            fileName: ee.slice(ee.lastIndexOf("/") + 1)
+          }
+        }
+      } catch (Pe) {
+        const ee = Pe instanceof Qe.e && 435 === Pe.httpCode && ("object" === typeof(Me = Pe.responseBody) && null !== Me && Me.reason === Be.reason) ? Ke.b.matchNotKept : Ke.b.matchDownloadFailed;
+        throw new Error(ee.text, {
+          cause: Pe
+        })
+      } finally {
+        (0, Ke.c)(Ke.b.matchDownloading)
+      }
+      var Me
+    }
+  },
+  10410: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      b: () => Ne,
+      c: () => ge,
+      g: () => Ue,
+      j: () => Fe
+    });
+    var Be = Pe(26);
+    const fe = 1500,
+      Ee = 1e3,
+      Ne = {
+        recordingStarted: {
+          text: "Started recording",
+          type: "Success"
+        },
+        recordingStopped: {
+          text: "Stopped recording",
+          type: "Success"
+        },
+        recordingSaved: {
+          text: "Recording saved",
+          type: "Success"
+        },
+        clipSaved: {
+          text: "Clip saved",
+          type: "Success"
+        },
+        limitReached: {
+          text: "Your recording reached its size limit, so it was saved.",
+          type: "Warning"
+        },
+        recordingDiscarded: {
+          text: "Your recording stopped and couldn't be saved.",
+          type: "Error"
+        },
+        recordingTurnedOff: {
+          text: "This game turned off recording, so your recording was discarded",
+          type: "Error",
+          timeoutMs: 3e3
+        },
+        recordingFailed: {
+          text: "Your recording couldn't be saved, so try again.",
+          type: "Error"
+        },
+        clipFailed: {
+          text: "Your clip couldn't be saved, so try again.",
+          type: "Error"
+        },
+        clipEmpty: {
+          text: "Clip buffer is empty",
+          type: "Error"
+        },
+        clippingNotOn: {
+          text: "Clipping is not enabled",
+          type: "Error"
+        },
+        disallowed: {
+          text: "Recording is turned off in this game",
+          type: "Error"
+        },
+        closeViewerFirst: {
+          text: "Close Replay Mode to start recording",
+          type: "Error"
+        },
+        appCantSave: {
+          text: "Saving replays and videos isn't in the app yet, so use bloxd.io in a browser.",
+          type: "Error",
+          timeoutMs: 3e3
+        },
+        saveBusy: {
+          text: "Wait for the last save to finish, then try again.",
+          type: "Error"
+        },
+        saveClosed: {
+          text: "The replay closed or changed before it was saved, so save it again.",
+          type: "Error"
+        },
+        cantOpen: {
+          text: "This replay can't be opened, so try a different file.",
+          type: "Error"
+        },
+        replayTooOld: {
+          text: "This replay was made with an older version of Bloxd and can't be opened.",
+          type: "Error"
+        },
+        replayNotKept: {
+          text: "Bloxd updated as your replay opened, so open it again.",
+          type: "Error"
+        },
+        matchDownloading: {
+          text: "Loading the match's replay",
+          type: "Success",
+          timeoutMs: 12e4
+        },
+        matchNotKept: {
+          text: "This match's replay is no longer kept.",
+          type: "Error"
+        },
+        matchDownloadFailed: {
+          text: "The match's replay didn't load, so try again shortly.",
+          type: "Error"
+        },
+        cropFailed: {
+          text: "The crop didn't work, so try again.",
+          type: "Error"
+        },
+        cropBusy: {
+          text: "Wait for the crop to finish, then try again.",
+          type: "Error"
+        },
+        viewerLoadFailed: {
+          text: "The replay viewer didn't load, so try again.",
+          type: "Error"
+        },
+        coreStopped: {
+          text: "Reload the page to watch another replay.",
+          type: "Error"
+        }
+      },
+      Qe = new Set(Object.values(Ne).filter((ee => "Error" === ee.type)).map((ee => ee.text)));
+
+    function Fe(ee) {
+      return ee instanceof Error && Qe.has(ee.message) ? ee.message : void 0
+    }
+
+    function ge(ee) {
+      Be.i.cU("hideBottomMessage", ee.text)
+    }
+
+    function Ue(ee) {
+      var Me;
+      const Pe = null !== (Me = ee.timeoutMs) && void 0 !== Me ? Me : "Error" === ee.type ? fe : Ee;
+      Be.i.cU("showBottomMessage", {
+        message: ee.text,
+        timeoutLength: Pe,
+        type: ee.type
+      })
+    }
+  },
+  10458: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      c: () => Ee,
+      d: () => fe
+    });
+    let Be = Promise.resolve();
+
+    function fe(ee) {
+      Be = ee
+    }
+
+    function Ee() {
+      return Be
+    }
+  },
+  10441: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      d: () => ge,
+      f: () => Ee,
+      i: () => Qe,
+      l: () => Ne,
+      n: () => Fe
+    });
+    let Be = null,
+      fe = 0;
+
+    function Ee(ee, Me) {
+      return `${Me}\n${null!==ee&&void 0!==ee?ee:""}`
+    }
+
+    function Ne(ee) {
+      null === ee && fe++, Be = ee
+    }
+
+    function Qe() {
+      return fe
+    }
+
+    function Fe(ee) {
+      const Me = Be;
+      return Be = null, null !== Me && Me.key === ee ? Me.settled : null
+    }
+
+    function ge(ee, Me, Pe, Be) {
+      let fe = !1;
+      const Ee = () => {
+        null !== Me && !fe && Be() && (fe = !0, Me())
+      };
+      null !== Me && setTimeout(Ee, 0), ee.then((ee => {
+        Ee(), Pe(ee)
+      }))
+    }
+  },
+  10419: (ee, Me, Pe) => {
+    Pe.r(Me), Pe.d(Me, {
+      importClientLoad: () => Ke,
+      loadWasmPlay: () => de,
+      loadWasmPlayAhead: () => me,
+      loadWasmPreviews: () => Oe
+    });
+    var Be = Pe(4601),
+      fe = Pe(3206),
+      Ee = Pe(2518),
+      Ne = Pe(5659),
+      Qe = Pe(4969),
+      Fe = Pe(5685),
+      ge = Pe(10425);
+    let Ue = null;
+
+    function Ke() {
+      return Promise.all([Pe.e(95), Pe.e(112), Pe.e(138), Pe.e(256), Pe.e(160), Pe.e(159), Pe.e(261), Pe.e(75)]).then((() => Pe(43647)))
+    }
+
+    function ke() {
+      return Promise.all([Pe.e(92), Pe.e(95), Pe.e(112), Pe.e(138), Pe.e(256), Pe.e(160), Pe.e(159), Pe.e(235), Pe.e(187), Pe.e(258), Pe.e(110), Pe.e(245), Pe.e(261), Pe.e(80)]).then((() => Pe(43680)))
+    }
+
+    function ie() {
+      Promise.all([Pe.e(89), Pe.e(93), Pe.e(90), Pe.e(91), Pe.e(92), Pe.e(112), Pe.e(109), Pe.e(319), Pe.e(222), Pe.e(292), Pe.e(259), Pe.e(245), Pe.e(58)]).then((() => Pe(43820))).catch((() => {}))
+    }
+
+    function de() {
+      return Ne.d.cancelDownloadForJoin(), (0, Qe.d)(), (0, fe.f)(), (0, Fe.f)(), (0, Ee.g)(), ie(), Ke().then((ee => {
+        let {
+          startJoinLoad: Me
+        } = ee;
+        Me()
+      }), (() => {})), Ue ??= ke().then((ee => ((0, ge.c)("phase_chunk"), ee.startWasmPlay(), (0, ge.c)("phase_start"), ee.followPageUiPack((ee => {
+        Be.e.showGamePack(ee)
+      })), ee)), (ee => {
+        throw Ue = null, ee
+      })), Ue
+    }
+
+    function me() {
+      return ie(), Pe.e(131).then((() => Pe(43853))).catch((() => {})), ke().then((() => {
+        (0, ge.c)("phase_chunk")
+      }))
+    }
+
+    function Oe() {
+      return ke().then((ee => {
+        ee.startWasmPreviews(), ee.prefetchWasmPreviews()
+      }))
+    }
+  },
+  10436: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      c: () => ge,
+      g: () => Ue
+    });
+    var Be = Pe(177),
+      fe = Pe(2070),
+      Ee = Pe(4691),
+      Ne = Pe(5213),
+      Qe = Pe(2025);
+    const Fe = new WeakSet;
+
+    function ge(ee) {
+      return !0 !== ee.Le && !(0, Qe.b)(ee.error)
+    }
+
+    function Ue(ee) {
+      const Me = ee.asError(),
+        {
+          debugResult: Pe
+        } = Me;
+      if (Fe.has(Pe) || !ge(Pe)) return;
+      Fe.add(Pe), console.log("Failed to join lobby:", Me.message);
+      const Qe = "timedOut" === Pe.gameServerUnreachable;
+      (0, fe.reportClientError)("matchmake_failed", Me.message, Qe ? "CONNECT_TO_GAME_SERVER_TIMEOUT" : Be.m[Me.code]);
+      const {
+        error: Ue
+      } = Pe;
+      if (Ue instanceof Ee.k && "default" !== Ue.packSource) {
+        const ee = (0, Ne.i)("js", "game" === Ue.packSource ? "game" : "page", (0, Ne.j)(Ue));
+        (0, fe.reportClientError)("texture_pack", Ue, ee)
+      }
+    }
+  },
+  10404: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      c: () => Ee,
+      g: () => Ne,
+      j: () => Qe,
+      m: () => ge,
+      p: () => Fe
+    });
+    var Be = Pe(219),
+      fe = Pe(5607);
+
+    function Ee(ee) {
+      return Ne(ee) === Be.c.gameOrPluginOnPlayerAuthRejected.code
+    }
+
+    function Ne(ee) {
+      return "object" === typeof ee && null !== ee ? ee.code : void 0
+    }
+
+    function Qe(ee) {
+      var Me;
+      return null !== (Me = Object.keys(fe.d).find((Me => fe.d[Me] === ee))) && void 0 !== Me ? Me : null
+    }
+
+    function Fe(ee) {
+      return "notWhitelisted" === ee ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    }
+    const ge = {
+      private: "customLobby:cantJoinPrivate",
+      notWhitelisted: "customLobby:cantJoinNotWhitelisted",
+      banned: "customLobby:cantJoinBanned",
+      adminLocked: "customLobby:cantJoinAdminLocked"
+    }
+  },
+  10391: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      d: () => ge,
+      e: () => Fe
+    });
+    var Be = Pe(349);
+
+    function fe(ee) {
+      if (!ee.startsWith("{")) return ee;
+      let Me;
+      try {
+        Me = JSON.parse(ee)
+      } catch {
+        return ee
+      }
+      return function(ee) {
+        if (null === (0, Be.Pe)(ee)) return !1;
+        const {
+          params: Me
+        } = ee;
+        return void 0 === Me || "object" === typeof Me && null !== Me && Object.values(Me).every((ee => "string" === typeof ee))
+      }(Me) ? Me : ee
+    }
+    var Ee = Pe(1355),
+      Ne = Pe(1415);
+
+    function Qe(ee) {
+      return (0, Ee.v)(Ne.e.get().getCurrentLanguageCode(), ee.translationKey, ee.params)
+    }
+
+    function Fe(ee) {
+      const Me = fe(ee);
+      return "string" === typeof Me ? Me : Qe(Me)
+    }
+
+    function ge(ee) {
+      const Me = fe(ee);
+      return "string" === typeof Me ? Me : Qe({
+        translationKey: "moderation:kicked",
+        params: {
+          reason: Qe(Me)
+        }
+      })
+    }
+  },
+  10450: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      b: () => ke,
+      f: () => Fe,
+      j: () => ge,
+      k: () => Ke,
+      n: () => ie
+    });
+    var Be = Pe(177),
+      fe = Pe(1411),
+      Ee = Pe(2126);
+    const Ne = 5e3;
+
+    function Qe(ee) {
+      return ee.code !== Be.m.REQUEST_TO_MATCHMAKING || !0 === ee.debugResult.Le ? null : void 0 !== ee.debugResult.error ? (0, Ee.c)(ee.debugResult.error) ? "unreachable" : null : ee.message === Be.p ? "noServer" : null
+    }
+
+    function Fe(ee, Me) {
+      return fe.e.errorWithCode(ee, Be.m.REQUEST_TO_MATCHMAKING, {
+        severity: "low",
+        ...void 0 !== Me && Number.isFinite(Me) ? {
+          retryAfterMs: Me
+        } : {}
+      })
+    }
+
+    function ge(ee) {
+      return fe.e.errorWithCode(String(ee), Be.m.REQUEST_TO_MATCHMAKING, {
+        error: ee,
+        severity: "medium"
+      })
+    }
+    const Ue = new WeakSet;
+
+    function Ke(ee) {
+      Ue.add(ee)
+    }
+    class ke {
+      constructor(ee, Me) {
+        this.joinSignal = ee, this.onWaiting = Me, this.deadline = null, this.transientDeadline = null, this.restartWaits = 0, this.transientWaits = 0, this.shownWaiting = !1, Ue.has(ee) && (this.deadline = performance.now(), this.transientDeadline = this.deadline)
+      }
+      async waitToAskAgain(ee) {
+        let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        if (this.joinSignal.aborted) return "left";
+        const Pe = function(ee, Me) {
+            let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+            const Be = Math.min(Math.max(ee * 2 ** Me, 2e3), 15e3);
+            return Math.round(Be * (.75 + .5 * Pe()))
+          }(ee, null === Me ? this.restartWaits : this.transientWaits),
+          Be = performance.now();
+        let fe;
+        return null === Me ? (this.deadline ??= Be + 18e4, fe = this.deadline) : (this.transientDeadline ??= Me + 6e4, fe = this.transientDeadline), Be + Pe > fe ? "over" : (null === Me ? (this.restartWaits++, this.shownWaiting = !0, this.onWaiting(!0)) : this.transientWaits++, await
+          function(ee, Me) {
+            if (Me.aborted) return Promise.resolve(!1);
+            return new Promise((Pe => {
+              const Be = () => {
+                  clearTimeout(fe), Pe(!1)
+                },
+                fe = setTimeout((() => {
+                  Me.removeEventListener("abort", Be), Pe(!0)
+                }), ee);
+              Me.addEventListener("abort", Be, {
+                once: !0
+              })
+            }))
+          }(Pe, this.joinSignal) ? "again" : "left")
+      }
+      placed() {
+        this.shownWaiting && this.onWaiting(!1)
+      }
+    }
+    async function ie(ee, Me, Pe) {
+      let Be = ee,
+        Ee = !1;
+      for (;;) {
+        var Fe;
+        if (!Be.result.isError()) return Pe.placed(), Be;
+        const ee = Be.result.asError(),
+          {
+            retryAfterMs: ge,
+            ...Ue
+          } = ee.debugResult,
+          Ke = void 0 === ge ? Qe(ee) : null;
+        if (void 0 === ge && null === Ke) return Be;
+        const ke = await Pe.waitToAskAgain(null !== ge && void 0 !== ge ? ge : Ne, null === Ke ? null : null !== (Fe = Be.askedAt) && void 0 !== Fe ? Fe : Be.at);
+        if ("left" === ke) return null;
+        if ("over" === ke) {
+          if (null !== Ke && !Ee) return Be;
+          return {
+            result: fe.e.errorWithCode(ee.message, ee.code, {
+              ...Ue,
+              serverWaitEnded: !0
+            }),
+            at: Be.at,
+            askedAt: Be.askedAt
+          }
+        }
+        Ee ||= null !== Ke, Be = await Me("unreachable" === Ke)
+      }
+    }
+  },
+  6220: (ee, Me, Pe) => {
+    function Be(ee, Me) {
+      return Ne(ee, Me)
+    }
+
+    function fe(ee, Me) {
+      return Ne(Ee(ee), Ee(Me))
+    }
+
+    function Ee(ee) {
+      var Me, Pe, Be, fe, Ee;
+      return {
+        textureOverrides: null !== (Me = ee.textureOverrides) && void 0 !== Me ? Me : {},
+        modelOverrides: null !== (Pe = ee.modelOverrides) && void 0 !== Pe ? Pe : {},
+        skyBoxes: null !== (Be = ee.skyBoxes) && void 0 !== Be ? Be : {},
+        customCss: null !== (fe = ee.customCss) && void 0 !== fe ? fe : {
+          fontFaces: [],
+          classStyles: {}
+        },
+        animations: null !== (Ee = ee.animations) && void 0 !== Ee ? Ee : {}
+      }
+    }
+
+    function Ne(ee, Me) {
+      if (ee === Me) return !0;
+      if ("object" !== typeof ee || "object" !== typeof Me || null === ee || null === Me || Array.isArray(ee) !== Array.isArray(Me)) return !1;
+      const Pe = ee,
+        Be = Me,
+        fe = Object.keys(Pe);
+      return fe.length === Object.keys(Be).length && fe.every((ee => Object.prototype.hasOwnProperty.call(Be, ee) && Ne(Pe[ee], Be[ee])))
+    }
+    Pe.d(Me, {
+      d: () => fe,
+      e: () => Be
+    })
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const ee in modules) Object.freeze(modules[ee]);

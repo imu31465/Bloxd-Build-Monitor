@@ -1,248 +1,133 @@
 export const id = 279;
 export const ids = [279];
 export const modules = {
-  40111: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => Kx
+  39574: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      c: () => fe
     });
-    var rx = Ox(40114);
-    class Kx {
-      static GetPlanes(xx) {
-        const Hx = [];
-        for (let Ox = 0; Ox < 6; Ox++) Hx.push(new rx.b(0, 0, 0, 0));
-        return Kx.GetPlanesToRef(xx, Hx), Hx
+    var Be = Pe(39579);
+    class fe {
+      static get LastCreatedEngine() {
+        return 0 === this.Instances.length ? null : this.Instances[this.Instances.length - 1]
       }
-      static GetNearPlaneToRef(xx, Hx) {
-        const Ox = xx.m;
-        Hx.normal.x = Ox[3] + Ox[2], Hx.normal.y = Ox[7] + Ox[6], Hx.normal.z = Ox[11] + Ox[10], Hx.d = Ox[15] + Ox[14], Hx.normalize()
-      }
-      static GetFarPlaneToRef(xx, Hx) {
-        const Ox = xx.m;
-        Hx.normal.x = Ox[3] - Ox[2], Hx.normal.y = Ox[7] - Ox[6], Hx.normal.z = Ox[11] - Ox[10], Hx.d = Ox[15] - Ox[14], Hx.normalize()
-      }
-      static GetLeftPlaneToRef(xx, Hx) {
-        const Ox = xx.m;
-        Hx.normal.x = Ox[3] + Ox[0], Hx.normal.y = Ox[7] + Ox[4], Hx.normal.z = Ox[11] + Ox[8], Hx.d = Ox[15] + Ox[12], Hx.normalize()
-      }
-      static GetRightPlaneToRef(xx, Hx) {
-        const Ox = xx.m;
-        Hx.normal.x = Ox[3] - Ox[0], Hx.normal.y = Ox[7] - Ox[4], Hx.normal.z = Ox[11] - Ox[8], Hx.d = Ox[15] - Ox[12], Hx.normalize()
-      }
-      static GetTopPlaneToRef(xx, Hx) {
-        const Ox = xx.m;
-        Hx.normal.x = Ox[3] - Ox[1], Hx.normal.y = Ox[7] - Ox[5], Hx.normal.z = Ox[11] - Ox[9], Hx.d = Ox[15] - Ox[13], Hx.normalize()
-      }
-      static GetBottomPlaneToRef(xx, Hx) {
-        const Ox = xx.m;
-        Hx.normal.x = Ox[3] + Ox[1], Hx.normal.y = Ox[7] + Ox[5], Hx.normal.z = Ox[11] + Ox[9], Hx.d = Ox[15] + Ox[13], Hx.normalize()
-      }
-      static GetPlanesToRef(xx, Hx) {
-        Kx.GetNearPlaneToRef(xx, Hx[0]), Kx.GetFarPlaneToRef(xx, Hx[1]), Kx.GetLeftPlaneToRef(xx, Hx[2]), Kx.GetRightPlaneToRef(xx, Hx[3]), Kx.GetTopPlaneToRef(xx, Hx[4]), Kx.GetBottomPlaneToRef(xx, Hx[5])
-      }
-      static IsPointInFrustum(xx, Hx) {
-        for (let Ox = 0; Ox < 6; Ox++)
-          if (Hx[Ox].dotCoordinate(xx) < 0) return !1;
-        return !0
+      static get LastCreatedScene() {
+        return this._LastCreatedScene
       }
     }
+    fe.Instances = [], fe.OnEnginesDisposedObservable = new Be.d, fe._LastCreatedScene = null, fe.UseFallbackTexture = !0, fe.FallbackTexture = ""
   },
-  40114: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => Kx
+  41285: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      c: () => Ee
     });
-    var rx = Ox(39428);
-    class Kx {
-      constructor(xx, Hx, Ox, Kx) {
-        this.normal = new rx.n(xx, Hx, Ox), this.d = Kx
-      }
-      Jhx() {
-        return [this.normal.x, this.normal.y, this.normal.z, this.d]
-      }
-      clone() {
-        return new Kx(this.normal.x, this.normal.y, this.normal.z, this.d)
-      }
-      getClassName() {
-        return "Plane"
-      }
-      getHashCode() {
-        let xx = this.normal.getHashCode();
-        return xx = 397 * xx ^ this.d, xx
-      }
-      normalize() {
-        const xx = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
-        let Hx = 0;
-        return 0 !== xx && (Hx = 1 / xx), this.normal.x *= Hx, this.normal.y *= Hx, this.normal.z *= Hx, this.d *= Hx, this
-      }
-      transform(xx) {
-        const Hx = Kx._TmpMatrix;
-        xx.invertToRef(Hx);
-        const Ox = Hx.m,
-          rx = this.normal.x,
-          hx = this.normal.y,
-          cx = this.normal.z,
-          Jx = this.d,
-          tx = rx * Ox[0] + hx * Ox[1] + cx * Ox[2] + Jx * Ox[3],
-          Sx = rx * Ox[4] + hx * Ox[5] + cx * Ox[6] + Jx * Ox[7],
-          Dx = rx * Ox[8] + hx * Ox[9] + cx * Ox[10] + Jx * Ox[11],
-          ox = rx * Ox[12] + hx * Ox[13] + cx * Ox[14] + Jx * Ox[15];
-        return new Kx(tx, Sx, Dx, ox)
-      }
-      dotCoordinate(xx) {
-        return this.normal.x * xx.x + this.normal.y * xx.y + this.normal.z * xx.z + this.d
-      }
-      copyFromPoints(xx, Hx, Ox) {
-        const rx = Hx.x - xx.x,
-          Kx = Hx.y - xx.y,
-          hx = Hx.z - xx.z,
-          cx = Ox.x - xx.x,
-          Jx = Ox.y - xx.y,
-          tx = Ox.z - xx.z,
-          Sx = Kx * tx - hx * Jx,
-          Dx = hx * cx - rx * tx,
-          ox = rx * Jx - Kx * cx,
-          ix = Math.sqrt(Sx * Sx + Dx * Dx + ox * ox);
-        let Xx;
-        return Xx = 0 !== ix ? 1 / ix : 0, this.normal.x = Sx * Xx, this.normal.y = Dx * Xx, this.normal.z = ox * Xx, this.d = -(this.normal.x * xx.x + this.normal.y * xx.y + this.normal.z * xx.z), this
-      }
-      isFrontFacingTo(xx, Hx) {
-        return rx.n.Dot(this.normal, xx) <= Hx
-      }
-      signedDistanceTo(xx) {
-        return rx.n.Dot(xx, this.normal) + this.d
-      }
-      static FromArray(xx) {
-        return new Kx(xx[0], xx[1], xx[2], xx[3])
-      }
-      static FromPoints(xx, Hx, Ox) {
-        const rx = new Kx(0, 0, 0, 0);
-        return rx.copyFromPoints(xx, Hx, Ox), rx
-      }
-      static FromPositionAndNormal(xx, Hx) {
-        const Ox = new Kx(0, 0, 0, 0);
-        return this.FromPositionAndNormalToRef(xx, Hx, Ox)
-      }
-      static FromPositionAndNormalToRef(xx, Hx, Ox) {
-        return Ox.normal.xR(Hx), Ox.normal.normalize(), Ox.d = -xx.dot(Ox.normal), Ox
-      }
-      static SignedDistanceToPlaneFromPositionAndNormal(xx, Hx, Ox) {
-        const Kx = -(Hx.x * xx.x + Hx.y * xx.y + Hx.z * xx.z);
-        return rx.n.Dot(Ox, Hx) + Kx
-      }
-    }
-    Kx._TmpMatrix = rx.b.Identity()
-  },
-  41062: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => hx
-    });
-    var rx = Ox(41066);
-    const Kx = (xx, Hx, Ox) => xx ? xx.getClassName && "Mesh" === xx.getClassName() ? null : !xx.getClassName || "SubMesh" !== xx.getClassName() && "PhysicsBody" !== xx.getClassName() ? xx.clone ? xx.clone() : Array.isArray(xx) ? xx.slice() : Ox && "object" === typeof xx ? {
-      ...xx
-    } : null : xx.clone(Hx) : null;
-    class hx {
-      static DeepCopy(xx, Hx, Ox, hx) {
-        let cx = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const Jx = function(xx) {
-          const Hx = [];
+    var Be = Pe(41287);
+    const fe = (ee, Me, Pe) => ee ? ee.getClassName && "Mesh" === ee.getClassName() ? null : !ee.getClassName || "SubMesh" !== ee.getClassName() && "PhysicsBody" !== ee.getClassName() ? ee.clone ? ee.clone() : Array.isArray(ee) ? ee.slice() : Pe && "object" === typeof ee ? {
+      ...ee
+    } : null : ee.clone(Me) : null;
+    class Ee {
+      static DeepCopy(ee, Me, Pe, Ee) {
+        let Ne = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const Qe = function(ee) {
+          const Me = [];
           do {
-            const Ox = Object.getOwnPropertyNames(xx);
-            for (const xx of Ox) - 1 === Hx.indexOf(xx) && Hx.push(xx)
-          } while (xx = Object.getPrototypeOf(xx));
-          return Hx
-        }(xx);
-        for (const Sx of Jx) {
-          if ("_" === Sx[0] && (!hx || -1 === hx.indexOf(Sx))) continue;
-          if (Sx.endsWith("Observable")) continue;
-          if (Ox && -1 !== Ox.indexOf(Sx)) continue;
-          const Jx = xx[Sx],
-            Dx = typeof Jx;
-          if ("function" !== Dx) try {
-            if ("object" === Dx)
-              if (Jx instanceof Uint8Array) Hx[Sx] = Uint8Array.from(Jx);
-              else if (Jx instanceof Array) {
-              if (Hx[Sx] = [], Jx.length > 0)
-                if ("object" == typeof Jx[0])
-                  for (let xx = 0; xx < Jx.length; xx++) {
-                    const Ox = Kx(Jx[xx], Hx, cx); - 1 === Hx[Sx].indexOf(Ox) && Hx[Sx].push(Ox)
-                  } else Hx[Sx] = Jx.slice(0)
-            } else Hx[Sx] = Kx(Jx, Hx, cx);
-            else Hx[Sx] = Jx
-          } catch (tx) {
-            rx.d.Warn(tx.message)
+            const Pe = Object.getOwnPropertyNames(ee);
+            for (const ee of Pe) - 1 === Me.indexOf(ee) && Me.push(ee)
+          } while (ee = Object.getPrototypeOf(ee));
+          return Me
+        }(ee);
+        for (const ge of Qe) {
+          if ("_" === ge[0] && (!Ee || -1 === Ee.indexOf(ge))) continue;
+          if (ge.endsWith("Observable")) continue;
+          if (Pe && -1 !== Pe.indexOf(ge)) continue;
+          const Qe = ee[ge],
+            Ue = typeof Qe;
+          if ("function" !== Ue) try {
+            if ("object" === Ue)
+              if (Qe instanceof Uint8Array) Me[ge] = Uint8Array.from(Qe);
+              else if (Qe instanceof Array) {
+              if (Me[ge] = [], Qe.length > 0)
+                if ("object" == typeof Qe[0])
+                  for (let ee = 0; ee < Qe.length; ee++) {
+                    const Pe = fe(Qe[ee], Me, Ne); - 1 === Me[ge].indexOf(Pe) && Me[ge].push(Pe)
+                  } else Me[ge] = Qe.slice(0)
+            } else Me[ge] = fe(Qe, Me, Ne);
+            else Me[ge] = Qe
+          } catch (Fe) {
+            Be.d.Warn(Fe.message)
           }
         }
       }
     }
   },
-  40270: (xx, Hx, Ox) => {
-    function rx() {
-      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (xx => {
-        const Hx = 16 * Math.random() | 0;
-        return ("x" === xx ? Hx : 3 & Hx | 8).toString(16)
+  40391: (ee, Me, Pe) => {
+    function Be() {
+      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (ee => {
+        const Me = 16 * Math.random() | 0;
+        return ("x" === ee ? Me : 3 & Me | 8).toString(16)
       }))
     }
-    Ox.d(Hx, {
-      d: () => rx
+    Pe.d(Me, {
+      e: () => Be
     })
   },
-  41066: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => rx
+  41287: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      d: () => Be
     });
-    class rx {
-      static _CheckLimit(xx, Hx) {
-        let Ox = rx._LogLimitOutputs[xx];
-        return Ox ? Ox.current++ : (Ox = {
-          limit: Hx,
+    class Be {
+      static _CheckLimit(ee, Me) {
+        let Pe = Be._LogLimitOutputs[ee];
+        return Pe ? Pe.current++ : (Pe = {
+          limit: Me,
           current: 1
-        }, rx._LogLimitOutputs[xx] = Ox), Ox.current <= Ox.limit
+        }, Be._LogLimitOutputs[ee] = Pe), Pe.current <= Pe.limit
       }
-      static _GenerateLimitMessage(xx) {
-        let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const Ox = rx._LogLimitOutputs[xx];
-        if (!Ox || !rx.MessageLimitReached) return;
-        const Kx = this._Levels[Hx];
-        Ox.current === Ox.limit && rx[Kx.name](rx.MessageLimitReached.replace(/%LIMIT%/g, "" + Ox.limit).replace(/%TYPE%/g, Kx.name ?? ""))
+      static _GenerateLimitMessage(ee) {
+        let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const Pe = Be._LogLimitOutputs[ee];
+        if (!Pe || !Be.MessageLimitReached) return;
+        const fe = this._Levels[Me];
+        Pe.current === Pe.limit && Be[fe.name](Be.MessageLimitReached.replace(/%LIMIT%/g, "" + Pe.limit).replace(/%TYPE%/g, fe.name ?? ""))
       }
-      static _AddLogEntry(xx) {
-        rx._LogCache = xx + rx._LogCache, rx.OnNewCacheEntry && rx.OnNewCacheEntry(xx)
+      static _AddLogEntry(ee) {
+        Be._LogCache = ee + Be._LogCache, Be.OnNewCacheEntry && Be.OnNewCacheEntry(ee)
       }
-      static _FormatMessage(xx) {
-        const Hx = xx => xx < 10 ? "0" + xx : "" + xx,
-          Ox = new Date;
-        return "[" + Hx(Ox.getHours()) + ":" + Hx(Ox.getMinutes()) + ":" + Hx(Ox.getSeconds()) + "]: " + xx
+      static _FormatMessage(ee) {
+        const Me = ee => ee < 10 ? "0" + ee : "" + ee,
+          Pe = new Date;
+        return "[" + Me(Pe.getHours()) + ":" + Me(Pe.getMinutes()) + ":" + Me(Pe.getSeconds()) + "]: " + ee
       }
-      static _LogDisabled(xx, Hx) {}
+      static _LogDisabled(ee, Me) {}
       static _LogEnabled() {
-        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          Hx = arguments.length > 1 ? arguments[1] : void 0,
-          Ox = arguments.length > 2 ? arguments[2] : void 0;
-        const Kx = Array.isArray(Hx) ? Hx[0] : Hx;
-        if (void 0 !== Ox && !rx._CheckLimit(Kx, Ox)) return;
-        const hx = rx._FormatMessage(Kx),
-          cx = this._Levels[xx],
-          Jx = Array.isArray(Hx) ? Hx.slice(1) : [];
-        cx.logFunc && cx.logFunc("BJS - " + hx, ...Jx);
-        const tx = `<div style='color:${cx.color}'>${hx}</div><br>`;
-        rx._AddLogEntry(tx), rx._GenerateLimitMessage(Kx, xx)
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          Me = arguments.length > 1 ? arguments[1] : void 0,
+          Pe = arguments.length > 2 ? arguments[2] : void 0;
+        const fe = Array.isArray(Me) ? Me[0] : Me;
+        if (void 0 !== Pe && !Be._CheckLimit(fe, Pe)) return;
+        const Ee = Be._FormatMessage(fe),
+          Ne = this._Levels[ee],
+          Qe = Array.isArray(Me) ? Me.slice(1) : [];
+        Ne.logFunc && Ne.logFunc("BJS - " + Ee, ...Qe);
+        const Fe = `<div style='color:${Ne.color}'>${Ee}</div><br>`;
+        Be._AddLogEntry(Fe), Be._GenerateLimitMessage(fe, ee)
       }
       static get LogCache() {
-        return rx._LogCache
+        return Be._LogCache
       }
       static ClearLogCache() {
-        rx._LogCache = "", rx._LogLimitOutputs = {}, rx.errorsCount = 0
+        Be._LogCache = "", Be._LogLimitOutputs = {}, Be.errorsCount = 0
       }
-      static set LogLevels(xx) {
-        rx.Log = rx._LogDisabled, rx.Warn = rx._LogDisabled, rx.Error = rx._LogDisabled;
-        const Hx = [rx.MessageLogLevel, rx.WarningLogLevel, rx.ErrorLogLevel];
-        for (const Ox of Hx)
-          if ((xx & Ox) === Ox) {
-            const xx = this._Levels[Ox];
-            rx[xx.name] = rx._LogEnabled.bind(rx, Ox)
+      static set LogLevels(ee) {
+        Be.Log = Be._LogDisabled, Be.Warn = Be._LogDisabled, Be.Error = Be._LogDisabled;
+        const Me = [Be.MessageLogLevel, Be.WarningLogLevel, Be.ErrorLogLevel];
+        for (const Pe of Me)
+          if ((ee & Pe) === Pe) {
+            const ee = this._Levels[Pe];
+            Be[ee.name] = Be._LogEnabled.bind(Be, Pe)
           }
       }
     }
-    rx.NoneLogLevel = 0, rx.MessageLogLevel = 1, rx.WarningLogLevel = 2, rx.ErrorLogLevel = 4, rx.AllLogLevel = 7, rx.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", rx._LogCache = "", rx._LogLimitOutputs = {}, rx._Levels = [{}, {
+    Be.NoneLogLevel = 0, Be.MessageLogLevel = 1, Be.WarningLogLevel = 2, Be.ErrorLogLevel = 4, Be.AllLogLevel = 7, Be.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", Be._LogCache = "", Be._LogLimitOutputs = {}, Be._Levels = [{}, {
       color: "white",
       logFunc: console.log,
       name: "Log"
@@ -254,8 +139,169 @@ export const modules = {
       color: "red",
       logFunc: console.error,
       name: "Error"
-    }], rx.errorsCount = 0, rx.Log = rx._LogEnabled.bind(rx, rx.MessageLogLevel), rx.Warn = rx._LogEnabled.bind(rx, rx.WarningLogLevel), rx.Error = rx._LogEnabled.bind(rx, rx.ErrorLogLevel)
+    }], Be.errorsCount = 0, Be.Log = Be._LogEnabled.bind(Be, Be.MessageLogLevel), Be.Warn = Be._LogEnabled.bind(Be, Be.WarningLogLevel), Be.Error = Be._LogEnabled.bind(Be, Be.ErrorLogLevel)
+  },
+  39579: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      d: () => Ne
+    });
+    const Be = "undefined" !== typeof WeakRef;
+    class fe {
+      constructor(ee) {
+        let Me = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          Pe = arguments.length > 2 ? arguments[2] : void 0,
+          Be = arguments.length > 3 ? arguments[3] : void 0;
+        this.initialize(ee, Me, Pe, Be)
+      }
+      initialize(ee) {
+        let Me = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          Pe = arguments.length > 2 ? arguments[2] : void 0,
+          Be = arguments.length > 3 ? arguments[3] : void 0;
+        return this.mask = ee, this.skipNextObservers = Me, this.target = Pe, this.currentTarget = Be, this
+      }
+    }
+    class Ee {
+      constructor(ee, Me) {
+        let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        this.callback = ee, this.mask = Me, this.scope = Pe, this._willBeUnregistered = !1, this.unregisterOnNextCall = !1, this._remove = null
+      }
+      remove() {
+        let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        this._remove && this._remove(ee)
+      }
+    }
+    class Ne {
+      static FromPromise(ee, Me) {
+        const Pe = new Ne;
+        return ee.then((ee => {
+          Pe.notifyObservers(ee)
+        })).catch((ee => {
+          if (!Me) throw ee;
+          Me.notifyObservers(ee)
+        })), Pe
+      }
+      get observers() {
+        return this._observers
+      }
+      constructor(ee) {
+        let Me = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        this.notifyIfTriggered = Me, this._observers = new Array, this._numObserversMarkedAsDeleted = 0, this._hasNotified = !1, this._eventState = new fe(0), ee && (this._onObserverAdded = ee)
+      }
+      add(ee) {
+        let Me = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          Pe = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        if (!ee) return null;
+        const fe = new Ee(ee, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null);
+        fe.unregisterOnNextCall = Pe, Me ? this._observers.unshift(fe) : this._observers.push(fe), this._onObserverAdded && this._onObserverAdded(fe), this._hasNotified && this.notifyIfTriggered && this.notifyObserver(fe, this._lastNotifiedValue);
+        const Ne = Be ? new WeakRef(this) : {
+          deref: () => this
+        };
+        return fe._remove = function() {
+          let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          const Me = Ne.deref();
+          Me && (ee ? Me.remove(fe) : Me._remove(fe))
+        }, fe
+      }
+      addOnce(ee) {
+        return this.add(ee, void 0, void 0, void 0, !0)
+      }
+      remove(ee) {
+        if (!ee) return !1;
+        ee._remove = null;
+        return -1 !== this._observers.indexOf(ee) && (this._deferUnregister(ee), !0)
+      }
+      removeCallback(ee, Me) {
+        for (let Pe = 0; Pe < this._observers.length; Pe++) {
+          const Be = this._observers[Pe];
+          if (!Be._willBeUnregistered && (Be.callback === ee && (!Me || Me === Be.scope))) return this._deferUnregister(Be), !0
+        }
+        return !1
+      }
+      _deferUnregister(ee) {
+        ee._willBeUnregistered || (this._numObserversMarkedAsDeleted++, ee.unregisterOnNextCall = !1, ee._willBeUnregistered = !0, setTimeout((() => {
+          this._remove(ee)
+        }), 0))
+      }
+      _remove(ee) {
+        let Me = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        if (!ee) return !1;
+        const Pe = this._observers.indexOf(ee);
+        return -1 !== Pe && (Me && this._numObserversMarkedAsDeleted--, this._observers.splice(Pe, 1), !0)
+      }
+      makeObserverTopPriority(ee) {
+        this._remove(ee, !1), this._observers.unshift(ee)
+      }
+      makeObserverBottomPriority(ee) {
+        this._remove(ee, !1), this._observers.push(ee)
+      }
+      notifyObservers(ee) {
+        let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
+          Pe = arguments.length > 2 ? arguments[2] : void 0,
+          Be = arguments.length > 3 ? arguments[3] : void 0,
+          fe = arguments.length > 4 ? arguments[4] : void 0;
+        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = ee), !this._observers.length) return !0;
+        const Ee = this._eventState;
+        Ee.mask = Me, Ee.target = Pe, Ee.currentTarget = Be, Ee.skipNextObservers = !1, Ee.lastReturnValue = ee, Ee.userInfo = fe;
+        for (const Ne of this._observers)
+          if (!Ne._willBeUnregistered && (Ne.mask & Me && (Ne.unregisterOnNextCall && this._deferUnregister(Ne), Ne.scope ? Ee.lastReturnValue = Ne.callback.apply(Ne.scope, [ee, Ee]) : Ee.lastReturnValue = Ne.callback(ee, Ee)), Ee.skipNextObservers)) return !1;
+        return !0
+      }
+      notifyObserver(ee, Me) {
+        let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
+        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = Me), ee._willBeUnregistered) return;
+        const Be = this._eventState;
+        Be.mask = Pe, Be.skipNextObservers = !1, ee.unregisterOnNextCall && this._deferUnregister(ee), ee.callback(Me, Be)
+      }
+      hasObservers() {
+        return this._observers.length - this._numObserversMarkedAsDeleted > 0
+      }
+      clear() {
+        for (; this._observers.length;) {
+          const ee = this._observers.pop();
+          ee && (ee._remove = null)
+        }
+        this._onObserverAdded = null, this._numObserversMarkedAsDeleted = 0, this.cleanLastNotifiedState()
+      }
+      cleanLastNotifiedState() {
+        this._hasNotified = !1, this._lastNotifiedValue = void 0
+      }
+      clone() {
+        const ee = new Ne;
+        return ee._observers = this._observers.slice(0), ee
+      }
+      hasSpecificMask() {
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : -1;
+        for (const Me of this._observers)
+          if (Me.mask & ee || Me.mask === ee) return !0;
+        return !1
+      }
+    }
+  },
+  65983: (ee, Me, Pe) => {
+    Pe.r(Me), Pe.d(Me, {
+      AsyncLoop: () => Be.b,
+      RegisterTools: () => Be.c,
+      Tools: () => Be.f,
+      className: () => Be.g
+    });
+    var Be = Pe(43104);
+    (0, Be.c)()
+  },
+  39593: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      e: () => Ee,
+      h: () => fe
+    });
+    const Be = {};
+
+    function fe(ee, Me) {
+      Be[ee] = Me
+    }
+
+    function Ee(ee) {
+      return Be[ee]
+    }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const ee in modules) Object.freeze(modules[ee]);

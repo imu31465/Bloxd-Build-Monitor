@@ -1,349 +1,354 @@
-export const id = 29;
-export const ids = [29];
+export const id = 30;
+export const ids = [30];
 export const modules = {
-  39046: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => Nx,
-      d: () => Ax,
-      f: () => ix,
-      h: () => ox
+  39134: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      e: () => Oe,
+      i: () => Re,
+      l: () => ke,
+      o: () => Ke
     });
-    var rx = Ox(35970),
-      Kx = Ox(3663),
-      hx = Ox(3667),
-      cx = Ox(10186),
-      Jx = Ox(1770),
-      tx = Ox(64),
-      Sx = Ox(83),
-      Dx = Ox(1484);
+    var Be = Pe(36108),
+      fe = Pe(3547),
+      Ee = Pe(3551),
+      Ne = Pe(10155),
+      Qe = Pe(1697),
+      Fe = Pe(59),
+      ge = Pe(80),
+      Ue = Pe(1456);
 
-    function ox() {
-      var xx;
-      return (0, Jx.i)(Kx.c, (0, Kx.x)()), (0, Dx.jsx)(Dx.Fragment, {
-        children: null === (xx = (0, Kx.x)()) || void 0 === xx ? void 0 : xx.content
+    function Ke() {
+      var ee;
+      return (0, Qe.i)(fe.g, (0, fe.F)()), (0, Ue.jsx)(Ue.Fragment, {
+        children: null === (ee = (0, fe.F)()) || void 0 === ee ? void 0 : ee.content
       })
     }
 
-    function ix(xx) {
-      var Hx;
+    function ke(ee) {
+      var Me;
       let {
-        show: Ox
-      } = xx;
-      (0, Jx.i)(Kx.c, (0, Kx.x)());
-      const Sx = null === (Hx = (0, Kx.x)()) || void 0 === Hx ? void 0 : Hx.menu;
-      return (0, tx.useEffect)((() => {
-        var xx;
-        Ox || (null === Sx || void 0 === Sx || null === (xx = Sx.onClose) || void 0 === xx || xx.call(Sx), (0, hx.t)())
-      }), [Ox, Sx]), (0, tx.useEffect)((() => Ox ? (0, cx.f)(hx.y, hx.h) : void 0), [Ox]), (0, Dx.jsx)(rx.d, {
-        showing: Ox,
+        show: Pe
+      } = ee;
+      (0, Qe.i)(fe.g, (0, fe.F)());
+      const ge = null === (Me = (0, fe.F)()) || void 0 === Me ? void 0 : Me.menu;
+      return (0, Fe.useEffect)((() => {
+        var ee;
+        Pe || (null === ge || void 0 === ge || null === (ee = ge.onClose) || void 0 === ee || ee.call(ge), (0, Ee.r)())
+      }), [Pe, ge]), (0, Fe.useEffect)((() => Pe ? (0, Ne.f)(Ee.z, Ee.g) : void 0), [Pe]), (0, Ue.jsx)(Be.d, {
+        showing: Pe,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Sx || void 0 === Sx ? void 0 : Sx.content
+        children: null === ge || void 0 === ge ? void 0 : ge.content
       })
     }
-    const Xx = new Map,
-      Ix = new Set;
+    const ie = new Map,
+      de = new Set;
 
-    function jx(xx, Hx) {
-      Hx ? Xx.set(xx, Hx) : Xx.delete(xx);
-      for (const Ox of Ix) Ox()
+    function me(ee, Me) {
+      Me ? ie.set(ee, Me) : ie.delete(ee);
+      for (const Pe of de) Pe()
     }
 
-    function Nx(xx) {
+    function Oe(ee) {
       let {
-        placement: Hx = "bottom"
-      } = xx;
-      const Ox = (0, tx.useRef)(null);
-      return (0, tx.useLayoutEffect)((() => {
-        const xx = Ox.current;
-        return jx(Hx, xx), () => {
-          Xx.get(Hx) === xx && jx(Hx, null)
+        placement: Me = "bottom"
+      } = ee;
+      const Pe = (0, Fe.useRef)(null);
+      return (0, Fe.useLayoutEffect)((() => {
+        const ee = Pe.current;
+        return me(Me, ee), () => {
+          ie.get(Me) === ee && me(Me, null)
         }
-      }), [Hx]), (0, Dx.jsx)("div", {
-        ref: Ox,
-        id: `clientGameHud-${Hx}`,
+      }), [Me]), (0, Ue.jsx)("div", {
+        ref: Pe,
+        id: `clientGameHud-${Me}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function Ax(xx) {
+    function Re(ee) {
       let {
-        children: Hx,
-        placement: Ox = "bottom"
-      } = xx;
-      const [rx, Kx] = (0, tx.useState)((() => {
-        var xx;
-        return null !== (xx = Xx.get(Ox)) && void 0 !== xx ? xx : null
+        children: Me,
+        placement: Pe = "bottom"
+      } = ee;
+      const [Be, fe] = (0, Fe.useState)((() => {
+        var ee;
+        return null !== (ee = ie.get(Pe)) && void 0 !== ee ? ee : null
       }));
-      return (0, tx.useEffect)((() => {
-        const xx = () => {
-          var xx;
-          Kx(null !== (xx = Xx.get(Ox)) && void 0 !== xx ? xx : null)
+      return (0, Fe.useEffect)((() => {
+        const ee = () => {
+          var ee;
+          fe(null !== (ee = ie.get(Pe)) && void 0 !== ee ? ee : null)
         };
-        return Ix.add(xx), xx(), () => {
-          Ix.delete(xx)
+        return de.add(ee), ee(), () => {
+          de.delete(ee)
         }
-      }), [Ox]), rx ? (0, Sx.createPortal)(Hx, rx) : null
+      }), [Pe]), Be ? (0, ge.createPortal)(Me, Be) : null
     }
   },
-  6084: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => ix
+  6053: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      b: () => ke
     });
-    var rx = Ox(1271),
-      Kx = Ox.n(rx),
-      hx = Ox(1641),
-      cx = Ox(1636),
-      Jx = Ox(5085),
-      tx = Ox(142),
-      Sx = Ox(5132),
-      Dx = Ox(5116),
-      ox = Ox(1484);
+    var Be = Pe(1251),
+      fe = Pe.n(Be),
+      Ee = Pe(1585),
+      Ne = Pe(1576),
+      Qe = Pe(4969),
+      Fe = Pe(151),
+      ge = Pe(5024),
+      Ue = Pe(5001),
+      Ke = Pe(1456);
 
-    function ix(xx) {
+    function ke(ee) {
       let {
-        game: Hx
-      } = xx;
-      const Ox = (0, tx.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        rx = (0, Sx.f)(Hx, Ox),
-        ix = (0, Jx.e)(rx),
-        Xx = void 0 !== ix.blurhash;
-      return (0, ox.jsxs)("div", {
+        game: Me
+      } = ee;
+      const Pe = (0, Fe.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        Be = (0, ge.g)(Me, Pe),
+        ke = (0, Qe.f)(Be),
+        ie = void 0 !== ke.blurhash;
+      return (0, Ke.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [ix.isLoading && !Xx && (0, ox.jsx)(cx.c, {
+        children: [ke.isLoading && !ie && (0, Ke.jsx)(Ne.d, {
           loaderType: "Secondary"
-        }), !ix.failed && (null !== ix.src || Xx) && (0, ox.jsx)("div", {
-          className: Kx()("SchematicImage", Dx.h, {
-            SchematicImageFadeIn: ix.fadeIn && !Xx
+        }), !ke.failed && (null !== ke.src || ie) && (0, Ke.jsx)("div", {
+          className: fe()("SchematicImage", Ue.h, {
+            SchematicImageFadeIn: ke.fadeIn && !ie
           }),
-          style: (0, Dx.g)(ix),
-          children: (0, ox.jsx)(Dx.c, {
-            image: ix
+          style: (0, Ue.f)(ke),
+          children: (0, Ke.jsx)(Ue.d, {
+            image: ke
           })
-        }), ix.failed && (0, ox.jsx)("div", {
+        }), ke.failed && (0, Ke.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, ox.jsx)(hx.e, {
+          children: (0, Ke.jsx)(Ee.c, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  35970: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => hx
+  36108: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      d: () => Ee
     });
-    var rx = Ox(5638),
-      Kx = Ox(5646);
+    var Be = Pe(5525),
+      fe = Pe(5533);
 
-    function hx(xx) {
+    function Ee(ee) {
       let {
-        children: Hx,
-        showing: Ox,
-        globallyUniqueKey: hx,
-        alwaysMountChildren: cx = !1,
-        doGameplayStartStopOnShow: Jx = !0,
-        keepsMovement: tx = !1
-      } = xx;
-      return (0, Kx.b)(!0, Ox, hx, tx), (0, rx.c)(Jx, Ox), Ox || cx ? Hx : null
+        children: Me,
+        showing: Pe,
+        globallyUniqueKey: Ee,
+        alwaysMountChildren: Ne = !1,
+        doGameplayStartStopOnShow: Qe = !0,
+        keepsMovement: Fe = !1
+      } = ee;
+      return (0, fe.b)(!0, Pe, Ee, Fe), (0, Be.b)(Qe, Pe), Pe || Ne ? Me : null
     }
   },
-  6092: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => Jx
+  6061: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      c: () => Qe
     });
-    var rx = Ox(64),
-      Kx = Ox(1271),
-      hx = Ox.n(Kx),
-      cx = Ox(1484);
+    var Be = Pe(59),
+      fe = Pe(1251),
+      Ee = Pe.n(fe),
+      Ne = Pe(1456);
 
-    function Jx(xx) {
+    function Qe(ee) {
       let {
-        columns: Hx,
-        rows: Ox,
-        getRowKey: Kx,
-        renderRow: Jx,
-        className: tx
-      } = xx;
-      return (0, cx.jsxs)("table", {
-        className: hx()("Table", tx),
-        children: [(0, cx.jsx)("thead", {
-          children: (0, cx.jsx)("tr", {
-            children: Hx.map((xx => (0, cx.jsx)("th", {
-              children: xx.header
-            }, xx.key)))
+        columns: Me,
+        rows: Pe,
+        getRowKey: fe,
+        renderRow: Qe,
+        className: Fe
+      } = ee;
+      return (0, Ne.jsxs)("table", {
+        className: Ee()("Table", Fe),
+        children: [(0, Ne.jsx)("thead", {
+          children: (0, Ne.jsx)("tr", {
+            children: Me.map((ee => (0, Ne.jsx)("th", {
+              children: ee.header
+            }, ee.key)))
           })
-        }), (0, cx.jsx)("tbody", {
-          children: Ox.map(((xx, Hx) => (0, cx.jsx)(rx.Fragment, {
-            children: Jx(xx, Hx)
-          }, Kx(xx))))
+        }), (0, Ne.jsx)("tbody", {
+          children: Pe.map(((ee, Me) => (0, Ne.jsx)(Be.Fragment, {
+            children: Qe(ee, Me)
+          }, fe(ee))))
         })]
       })
     }
   },
-  36131: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => Jx,
-      f: () => tx,
-      j: () => Sx,
-      n: () => Dx,
-      o: () => Ix
+  36302: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      e: () => Fe,
+      g: () => ge,
+      k: () => Ue,
+      n: () => Ke,
+      p: () => me
     });
-    var rx = Ox(64),
-      Kx = Ox(4603),
-      hx = Ox(3735),
-      cx = Ox(21);
-    const Jx = 8,
-      tx = "InGameHeaderContainer",
-      Sx = "TopRightElements";
+    var Be = Pe(59),
+      fe = Pe(4539),
+      Ee = Pe(2452),
+      Ne = Pe(3645),
+      Qe = Pe(26);
+    const Fe = 8,
+      ge = "InGameHeaderContainer",
+      Ue = "TopRightElements";
 
-    function Dx(xx) {
-      const [Hx] = (0, Kx.e)(), [Ox, hx] = (0, rx.useState)(!1);
-      return (0, rx.useLayoutEffect)((() => {
-        if (!xx) return;
-        const Hx = document.querySelector(`.${tx}`),
-          Ox = document.querySelector(`.${Sx}`),
-          rx = () => {
-            const rx = xx.getBoundingClientRect(),
-              Kx = Hx ? Hx.getBoundingClientRect().right : 0,
-              cx = Ox ? Ox.getBoundingClientRect().left : window.innerWidth,
-              tx = rx.left < Kx + Jx,
-              Sx = rx.right > cx - Jx;
-            hx(tx || Sx)
+    function Ke(ee) {
+      const [Me] = (0, fe.c)(), [Pe, Ne] = (0, Be.useState)(!1);
+      return (0, Be.useLayoutEffect)((() => {
+        if (!ee) return;
+        const Me = document.querySelector(`.${ge}`),
+          Pe = document.querySelector(`.${Ue}`),
+          Be = () => {
+            const Be = ee.getBoundingClientRect(),
+              fe = Me ? Me.getBoundingClientRect().right : 0,
+              Ee = Pe ? Pe.getBoundingClientRect().left : window.innerWidth,
+              Qe = Be.left < fe + Fe,
+              ge = Be.right > Ee - Fe;
+            Ne(Qe || ge)
           };
-        rx();
-        const Kx = new ResizeObserver(rx);
-        return Kx.observe(xx), Hx && Kx.observe(Hx), Ox && Kx.observe(Ox), () => {
-          Kx.disconnect()
+        Be();
+        const fe = new ResizeObserver(Be);
+        return fe.observe(ee), Me && fe.observe(Me), Pe && fe.observe(Pe), () => {
+          fe.disconnect()
         }
-      }), [xx, Hx]), Ox
+      }), [ee, Me]), (0, Ee.f)(ee, {
+        placement: Pe
+      }), Pe
     }
-    const ox = `.InGameUi .${tx}`,
-      ix = [ox, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      Xx = 1e3;
+    const ke = `.InGameUi .${ge}`,
+      ie = [ke, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      de = 1e3;
 
-    function Ix(xx) {
-      let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xx,
-        Ox = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const [Kx, tx] = (0, rx.useState)(null);
-      return (0, rx.useLayoutEffect)((() => {
-        if (!xx) return;
-        const rx = new ResizeObserver((() => {
-          Sx()
+    function me(ee) {
+      let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ee,
+        Pe = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const [fe, ge] = (0, Be.useState)(null);
+      return (0, Be.useLayoutEffect)((() => {
+        if (!ee) return;
+        const Be = new ResizeObserver((() => {
+          Ee()
         }));
-        rx.observe(xx), Hx && Hx !== xx && rx.observe(Hx);
-        let Kx = [];
+        Be.observe(ee), Me && Me !== ee && Be.observe(Me);
+        let fe = [];
 
-        function Sx() {
-          var hx, cx, Sx;
-          const Dx = xx.getBoundingClientRect(),
-            Xx = function() {
-              const xx = ix.map((xx => document.querySelector(xx))).filter((xx => null !== xx));
-              for (const Hx of xx) Kx.includes(Hx) || rx.observe(Hx);
-              for (const Hx of Kx) xx.includes(Hx) || rx.unobserve(Hx);
-              return Kx = xx, xx
+        function Ee() {
+          var Ee, Ne, Qe;
+          const Ue = ee.getBoundingClientRect(),
+            Ke = function() {
+              const ee = ie.map((ee => document.querySelector(ee))).filter((ee => null !== ee));
+              for (const Me of ee) fe.includes(Me) || Be.observe(Me);
+              for (const Me of fe) ee.includes(Me) || Be.unobserve(Me);
+              return fe = ee, ee
             }(),
-            Ix = Xx.filter((xx => {
-              const Hx = xx.getBoundingClientRect();
-              return Hx.width > 0 && Hx.height > 0 && Dx.left < Hx.right + Jx && Dx.right > Hx.left - Jx
+            de = Ke.filter((ee => {
+              const Me = ee.getBoundingClientRect();
+              return Me.width > 0 && Me.height > 0 && Ue.left < Me.right + Fe && Ue.right > Me.left - Fe
             }));
-          if (0 === Ix.length && !Ox) return void tx(null);
-          const jx = Xx.find((xx => xx.matches(ox))),
-            Nx = Math.max(null !== (hx = null === jx || void 0 === jx ? void 0 : jx.getBoundingClientRect().bottom) && void 0 !== hx ? hx : 0, ...Ix.map((xx => xx.getBoundingClientRect().bottom))),
-            Ax = null !== (cx = null === Hx || void 0 === Hx || null === (Sx = Hx.offsetParent) || void 0 === Sx ? void 0 : Sx.getBoundingClientRect().top) && void 0 !== cx ? cx : 0;
-          tx(Math.ceil(Nx + Jx / 2) - Math.round(Ax))
+          if (0 === de.length && !Pe) return void ge(null);
+          const me = Ke.find((ee => ee.matches(ke))),
+            Oe = Math.max(null !== (Ee = null === me || void 0 === me ? void 0 : me.getBoundingClientRect().bottom) && void 0 !== Ee ? Ee : 0, ...de.map((ee => ee.getBoundingClientRect().bottom))),
+            Re = null !== (Ne = null === Me || void 0 === Me || null === (Qe = Me.offsetParent) || void 0 === Qe ? void 0 : Qe.getBoundingClientRect().top) && void 0 !== Ne ? Ne : 0;
+          ge(Math.ceil(Oe + Fe / 2) - Math.round(Re))
         }
-        const Dx = setInterval(Sx, Xx);
-        Sx(), window.addEventListener("resize", Sx);
-        const Ix = (0, cx.m)(hx.f, Sx);
+        const Ue = setInterval(Ee, de);
+        Ee(), window.addEventListener("resize", Ee);
+        const Ke = (0, Qe.j)(Ne.h, Ee);
         return () => {
-          rx.disconnect(), clearInterval(Dx), window.removeEventListener("resize", Sx), Ix()
+          Be.disconnect(), clearInterval(Ue), window.removeEventListener("resize", Ee), Ke()
         }
-      }), [xx, Hx, Ox]), Kx
+      }), [ee, Me, Pe]), (0, Ee.f)(ee, {
+        placement: fe
+      }), fe
     }
   },
-  39061: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => cx,
-      g: () => Kx,
-      k: () => hx
+  39165: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      c: () => Ne,
+      e: () => fe,
+      g: () => Ee
     });
-    var rx = Ox(64);
+    var Be = Pe(59);
 
-    function Kx(xx) {
-      return Jx(xx, tx)
+    function fe(ee) {
+      return Qe(ee, Fe)
     }
 
-    function hx(xx) {
-      return Jx(xx, Sx)
+    function Ee(ee) {
+      return Qe(ee, ge)
     }
 
-    function cx(xx) {
-      return `${Math.floor(xx/60)}:${String(xx%60).padStart(2,"0")}`
+    function Ne(ee) {
+      return `${Math.floor(ee/60)}:${String(ee%60).padStart(2,"0")}`
     }
 
-    function Jx(xx, Hx) {
-      const [, Ox] = (0, rx.useState)(null);
-      return (0, rx.useEffect)((() => {
-        if (0 === xx) return;
-        const rx = window.setInterval((() => {
-          const rx = Hx(xx);
-          Ox((Hx => (null === Hx || void 0 === Hx ? void 0 : Hx.endsAt) === xx && Hx.value === rx ? Hx : {
-            endsAt: xx,
-            value: rx
+    function Qe(ee, Me) {
+      const [, Pe] = (0, Be.useState)(null);
+      return (0, Be.useEffect)((() => {
+        if (0 === ee) return;
+        const Be = window.setInterval((() => {
+          const Be = Me(ee);
+          Pe((Me => (null === Me || void 0 === Me ? void 0 : Me.endsAt) === ee && Me.value === Be ? Me : {
+            endsAt: ee,
+            value: Be
           }))
         }), 250);
         return () => {
-          window.clearInterval(rx)
+          window.clearInterval(Be)
         }
-      }), [xx, Hx]), Hx(xx)
+      }), [ee, Me]), Me(ee)
     }
 
-    function tx(xx) {
-      return (xx - performance.now()) / 1e3
+    function Fe(ee) {
+      return (ee - performance.now()) / 1e3
     }
 
-    function Sx(xx) {
-      return Math.max(0, Math.ceil(tx(xx)))
+    function ge(ee) {
+      return Math.max(0, Math.ceil(Fe(ee)))
     }
   },
-  10186: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => hx,
-      f: () => Kx
+  10155: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      d: () => Ee,
+      f: () => fe
     });
-    let rx = null;
-    const Kx = function(xx) {
-        const Hx = {
-          cycle: xx,
+    let Be = null;
+    const fe = function(ee) {
+        const Me = {
+          cycle: ee,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return rx = Hx, () => {
-          rx === Hx && (rx = null)
+        return Be = Me, () => {
+          Be === Me && (Be = null)
         }
       },
-      hx = () => {
-        var xx;
-        return null !== (xx = rx) && void 0 !== xx && xx.canCycle() ? rx.cycle : null
+      Ee = () => {
+        var ee;
+        return null !== (ee = Be) && void 0 !== ee && ee.canCycle() ? Be.cycle : null
       }
   },
-  40924: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => cx
+  41147: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      d: () => Ne
     });
-    const rx = 4,
-      Kx = 12e3,
-      hx = 1e3;
-    class cx {
+    const Be = 4,
+      fe = 12e3,
+      Ee = 1e3;
+    class Ne {
       constructor() {
         let {
-          limit: xx = rx,
-          windowMs: Hx = Kx,
-          spacingMs: Ox = hx,
-          now: cx = Date.now
+          limit: ee = Be,
+          windowMs: Me = fe,
+          spacingMs: Pe = Ee,
+          now: Ne = Date.now
         } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        this.sent = [], this.lastSentAt = -1 / 0, this.timer = null, this.listeners = new Set, this.priority = new Set, this.limit = void 0, this.windowMs = void 0, this.spacingMs = void 0, this.now = void 0, this.limit = xx, this.windowMs = Hx, this.spacingMs = Ox, this.now = cx
+        this.sent = [], this.lastSentAt = -1 / 0, this.timer = null, this.listeners = new Set, this.priority = new Set, this.limit = void 0, this.windowMs = void 0, this.spacingMs = void 0, this.now = void 0, this.limit = ee, this.windowMs = Me, this.spacingMs = Pe, this.now = Ne
       }
       isPacing() {
         return !this.canSendPriority() || this.isPriorityWaiting()
@@ -352,87 +357,94 @@ export const modules = {
         return this.prune(), this.sent.length < this.limit && this.now() - this.lastSentAt >= this.spacingMs
       }
       tryStart() {
-        for (const xx of this.priority) xx.flush();
+        for (const ee of this.priority) ee.flush();
         return !this.isPacing() && (this.start(), !0)
       }
       start() {
         this.prune();
-        const xx = this.now();
-        this.sent.push(xx), this.lastSentAt = xx, this.schedule(), this.notify()
+        const ee = this.now();
+        this.sent.push(ee), this.lastSentAt = ee, this.schedule(), this.notify()
       }
-      addPriority(xx) {
-        return this.priority.add(xx), () => {
-          this.priority.delete(xx)
+      addPriority(ee) {
+        return this.priority.add(ee), () => {
+          this.priority.delete(ee)
         }
       }
-      subscribe(xx) {
-        return this.listeners.add(xx), () => {
-          this.listeners.delete(xx)
+      subscribe(ee) {
+        return this.listeners.add(ee), () => {
+          this.listeners.delete(ee)
         }
       }
       dispose() {
         this.clearTimer(), this.sent = [], this.listeners.clear(), this.priority.clear()
       }
       isPriorityWaiting() {
-        for (const xx of this.priority)
-          if (xx.waiting()) return !0;
+        for (const ee of this.priority)
+          if (ee.waiting()) return !0;
         return !1
       }
       prune() {
-        const xx = this.now() - this.windowMs;
-        for (; this.sent.length > 0 && this.sent[0] <= xx;) this.sent.shift()
+        const ee = this.now() - this.windowMs;
+        for (; this.sent.length > 0 && this.sent[0] <= ee;) this.sent.shift()
       }
       schedule() {
         this.clearTimer();
-        const xx = this.now(),
-          Hx = this.lastSentAt + this.spacingMs,
-          Ox = Math.min(Hx > xx ? Hx : 1 / 0, this.sent.length > 0 ? this.sent[0] + this.windowMs : 1 / 0);
-        Ox !== 1 / 0 && (this.timer = setTimeout((() => {
+        const ee = this.now(),
+          Me = this.lastSentAt + this.spacingMs,
+          Pe = Math.min(Me > ee ? Me : 1 / 0, this.sent.length > 0 ? this.sent[0] + this.windowMs : 1 / 0);
+        Pe !== 1 / 0 && (this.timer = setTimeout((() => {
           this.timer = null, this.prune(), this.schedule(), this.notify()
-        }), Math.max(0, Ox - xx)))
+        }), Math.max(0, Pe - ee)))
       }
       notify() {
-        for (const xx of this.listeners) xx()
+        for (const ee of this.listeners) ee()
       }
       clearTimer() {
         null !== this.timer && (clearTimeout(this.timer), this.timer = null)
       }
     }
   },
-  38972: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => tx,
-      e: () => Dx,
-      f: () => cx,
-      g: () => ox,
-      k: () => Jx
+  39061: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      c: () => Ue,
+      g: () => Ee,
+      i: () => ke,
+      l: () => Qe,
+      n: () => Fe,
+      r: () => ie,
+      s: () => ge
     });
-    var rx = Ox(21),
-      Kx = Ox(1602);
-    let hx = null;
+    var Be = Pe(26),
+      fe = Pe(1551);
+    const Ee = "clientGameKillfeedChanged";
+    let Ne = null;
 
-    function cx() {
-      return (0, Kx.f)() ? null : hx
+    function Qe() {
+      return (0, fe.f)() ? null : Ne
     }
 
-    function Jx(xx) {
-      return hx = xx, () => {
-        hx === xx && (hx = null)
+    function Fe() {
+      Be.i.cU(Ee)
+    }
+
+    function ge(ee) {
+      return Ne = ee, Fe(), () => {
+        Ne === ee && (Ne = null, Fe())
       }
     }
-    const tx = "clientGameHeldItemLabelChanged";
-    let Sx = null;
+    const Ue = "clientGameHeldItemLabelChanged";
+    let Ke = null;
 
-    function Dx() {
-      return (0, Kx.f)() ? null : Sx
+    function ke() {
+      return (0, fe.f)() ? null : Ke
     }
 
-    function ox(xx) {
-      return Sx = xx, rx.j.ao(tx), () => {
-        Sx === xx && (Sx = null, rx.j.ao(tx))
+    function ie(ee) {
+      return Ke = ee, Be.i.cU(Ue), () => {
+        Ke === ee && (Ke = null, Be.i.cU(Ue))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const ee in modules) Object.freeze(modules[ee]);

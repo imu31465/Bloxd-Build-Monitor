@@ -1,84 +1,58 @@
 export const id = 171;
 export const ids = [171];
 export const modules = {
-  8068: (xx, Hx, Ox) => {
-    Ox.r(Hx), Ox.d(Hx, {
-      AditudeSdkAdaptor: () => cx
+  7921: (ee, Me, Pe) => {
+    Pe.r(Me), Pe.d(Me, {
+      CoolMathGamesSdkAdaptor: () => Ee
     });
-    var rx = Ox(1597),
-      Kx = Ox(1342);
-    const hx = {
-      video: "pb-slot-interstitial-video",
-      rewarded: "pb-slot-rewarded-video"
-    };
-    class cx extends rx.b {
+    var Be = Pe(1548),
+      fe = Pe(1333);
+    class Ee extends Be.e {
       constructor() {
-        super(), this.name = "aditude"
+        super(), this.name = "coolmathgames", this.adBreakStartCallback = () => {
+          console.error("adBreakStartCallback not set")
+        }, this.adBreakCompleteCallback = () => {
+          console.error("adBreakCompleteCallback not set")
+        }, document.addEventListener("adBreakStart", this.doAdBreakStart.bind(this)), document.addEventListener("adBreakComplete", this.doAdBreakComplete.bind(this))
+      }
+      doAdBreakStart() {
+        this.adBreakStartCallback();
+        const ee = document.getElementsByClassName("ads-popup");
+        for (const Me of ee) Me instanceof HTMLElement && (Me.style.position = "fixed")
+      }
+      doAdBreakComplete() {
+        this.adBreakCompleteCallback()
       }
       static async setup() {
-        return window.tude = window.tude || {
-          cmd: []
-        }, await (0, Kx.e)("https://edge.aditude.io/site/bloxd-Jf9xJheMSn/bloxd-longform/bloxd.io/prod/load.js"), new cx
+        return await (0, fe.e)("https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"), await (0, fe.e)("https://www.coolmathgames.com/sites/default/files/cmg-ads.js"), new Ee
       }
-      playVideoAd(xx, Hx) {
-        this.playVideoOrRewarded("video", xx, xx)
+      playVideoAd(ee, Me) {
+        this.adBreakStartCallback = () => {
+          console.log("CoolMathGames adBreak Started"), window.adStartSoPause(null, {
+            preventMovement: !0
+          })
+        }, this.adBreakCompleteCallback = () => {
+          console.log("CoolMathGames adBreak Complete"), window.adCompleteSoResume(), ee()
+        }, window.hasOwnProperty("cmgAdBreak") && window.cmgAdBreak()
       }
-      playRewarded(xx, Hx) {
-        this.playVideoOrRewarded("rewarded", xx, Hx)
+      onGameplayStart() {
+        try {
+          window.parent.cmgGameEvent("start")
+        } catch {
+          console.log("Couldn't access cmgGameEvent on parent")
+        }
       }
-      renderBanner(xx) {
-        const Hx = this.getBaseDivId(xx.adId, xx.width, xx.height);
-        window.tude.cmd.push((function() {
-          window.tude.refreshAdsViaDivMappings([{
-            divId: xx.divId,
-            baseDivId: Hx
-          }])
-        }))
+      onGameplayStop() {}
+      onGameEntered() {
+        try {
+          window.parent.cmgGameEvent("start")
+        } catch {
+          console.log("Couldn't access cmgGameEvent on parent")
+        }
       }
-      getBaseDivId(xx, Hx, Ox) {
-        return `pb-slot-bloxdio-${Hx}-${Ox}${xx>1?`-${xx}`:""}`
-      }
-      playVideoOrRewarded(xx, Hx, Ox) {
-        var rx;
-        let Kx = !1;
-        const cx = () => {
-            document.getElementById("GenericVideoWrapper").style.display = "none", Kx = !0
-          },
-          Jx = (xx, Hx) => {
-            console.error(`AD: Error while playing Aditude video ad: ${xx}:`, Hx), cx(), Ox()
-          };
-        if (console.log(`AD: Requesting Aditude ${xx} ad`), void 0 === (null === (rx = window.tude) || void 0 === rx ? void 0 : rx.requestInstreamPlayer)) return console.log(`AD: Aditude ad lib not loaded, no ${xx} ad playing`), void Jx("Aditude ad lib not loaded", null);
-        document.getElementById("GenericVideoWrapper").style.display = "flex", document.getElementById("GenericVideoInner").classList.add("AditudeVideo"), window.tude.cmd.push((function() {
-          console.log("AD: Inside Aditude window.tude.cmd.push");
-          try {
-            window.tude.requestInstreamPlayer({
-              code: hx[xx],
-              divId: "GenericVideoInner",
-              mode: "adOnly"
-            }).then((Ox => {
-              console.log("AD: Inside Aditude window.tude.requestInstreamPlayer.then"), Ox.on("playerClose", ((Ox, rx) => {
-                console.log("AD: Inside Aditude player.on playerClose"), console.log(`AD: Successfully finished Aditude ${xx} ad`), cx(), Hx()
-              })).on("adPrefetchError", ((xx, Hx) => {
-                console.log("AD: Inside Aditude player.on adPrefetchError"), Jx("Prefetch error", Hx)
-              })).on("adError", ((xx, Hx) => {
-                console.log("AD: Inside Aditude player.on adError"), Jx("Generic error", Hx)
-              }));
-              const rx = xx => {
-                setTimeout((() => {
-                  Kx || Ox.setVideoVolume(.5)
-                }), xx)
-              };
-              rx(500), rx(1e3), rx(1500), rx(2e3)
-            })).catch((xx => {
-              Jx("Error occurred while requesting instream player", xx)
-            }))
-          } catch (Ox) {
-            Jx("Failed to request instream player", Ox)
-          }
-        }))
-      }
+      onGameExited() {}
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const ee in modules) Object.freeze(modules[ee]);

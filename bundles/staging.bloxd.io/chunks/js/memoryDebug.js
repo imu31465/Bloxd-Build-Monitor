@@ -1,80 +1,80 @@
-export const id = 49;
-export const ids = [49];
+export const id = 51;
+export const ids = [51];
 export const modules = {
-  5866: (xx, Hx, Ox) => {
-    Ox.r(Hx), Ox.d(Hx, {
-      startMemoryDebug: () => Xx
+  5834: (ee, Me, Pe) => {
+    Pe.r(Me), Pe.d(Me, {
+      startMemoryDebug: () => ie
     });
-    var rx = Ox(2671),
-      Kx = Ox(4160);
-    const hx = 6e4,
-      cx = 5,
-      Jx = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
-    const tx = 900,
-      Sx = 30;
-    var Dx = Ox(773);
-    const ox = [];
-    let ix = 0;
+    var Be = Pe(2610),
+      fe = Pe(4115);
+    const Ee = 6e4,
+      Ne = 5,
+      Qe = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
+    const Fe = 900,
+      ge = 30;
+    var Ue = Pe(698);
+    const Ke = [];
+    let ke = 0;
 
-    function Xx() {
-      (0, Kx.r)() && (0, Kx.y)(jx), Ix(), setInterval(Ix, hx)
+    function ie() {
+      (0, fe.s)() && (0, fe.C)(me), de(), setInterval(de, Ee)
     }
 
-    function Ix() {
-      var xx;
+    function de() {
+      var ee;
       const {
-        client: Hx,
-        playedS: Ox,
-        snapshot: hx
-      } = (0, Dx.t)(), Xx = null !== (xx = hx.wasmMainMiB) && void 0 !== xx ? xx : function() {
+        client: Me,
+        playedS: Pe,
+        snapshot: Ee
+      } = (0, Ue.t)(), ie = null !== (ee = Ee.wasmMainMiB) && void 0 !== ee ? ee : function() {
         try {
-          return (0, Dx.R)((0, rx.t)().buffer.byteLength)
+          return (0, Ue.Q)((0, Be.v)().buffer.byteLength)
         } catch {
           return null
         }
-      }(), Ix = {
-        client: Hx,
-        playedS: Ox,
+      }(), de = {
+        client: Me,
+        playedS: Pe,
         hidden: document.hidden,
         snapshot: {
-          ...hx,
-          wasmMainMiB: Xx
+          ...Ee,
+          wasmMainMiB: ie
         }
-      }, Nx = function(xx) {
+      }, Oe = function(ee) {
         let {
-          client: Hx,
-          playedS: Ox,
-          hidden: rx,
-          snapshot: Kx
-        } = xx;
-        const hx = [`client=${null!==Hx&&void 0!==Hx?Hx:"none"}`];
-        null !== Ox && hx.push(`playedS=${Ox}`);
-        const cx = Kx.pageAgeS;
-        "number" === typeof cx && hx.push(`pageAgeS=${cx}`), hx.push("hidden=" + (rx ? 1 : 0));
-        for (const tx of Jx) {
-          const xx = Kx[tx];
-          "number" === typeof xx && Number.isFinite(xx) && hx.push(`${tx}=${xx}`)
+          client: Me,
+          playedS: Pe,
+          hidden: Be,
+          snapshot: fe
+        } = ee;
+        const Ee = [`client=${null!==Me&&void 0!==Me?Me:"none"}`];
+        null !== Pe && Ee.push(`playedS=${Pe}`);
+        const Ne = fe.pageAgeS;
+        "number" === typeof Ne && Ee.push(`pageAgeS=${Ne}`), Ee.push("hidden=" + (Be ? 1 : 0));
+        for (const Fe of Qe) {
+          const ee = fe[Fe];
+          "number" === typeof ee && Number.isFinite(ee) && Ee.push(`${Fe}=${ee}`)
         }
-        return hx.join(" ")
-      }(Ix);
-      if (!(0, Kx.r)()) return void(0, Kx.j)("memory", Nx);
-      ox.push(Nx);
-      const Ax = ix < Sx && function(xx) {
+        return Ee.join(" ")
+      }(de);
+      if (!(0, fe.s)()) return void(0, fe.j)("memory", Oe);
+      Ke.push(Oe);
+      const Re = ke < ge && function(ee) {
         let {
-          client: Hx,
-          playedS: Ox,
-          hidden: rx,
-          snapshot: Kx
-        } = xx;
-        return "home" === Hx && !0 === Kx.afterJoin && !rx && null !== Ox && Ox < tx
-      }(Ix);
-      Ax && ix++, (Ax || ox.length >= cx) && jx()
+          client: Me,
+          playedS: Pe,
+          hidden: Be,
+          snapshot: fe
+        } = ee;
+        return "home" === Me && !0 === fe.afterJoin && !Be && null !== Pe && Pe < Fe
+      }(de);
+      Re && ke++, (Re || Ke.length >= Ne) && me()
     }
 
-    function jx() {
-      for (const xx of ox.splice(0))(0, Kx.j)("memory", xx)
+    function me() {
+      for (const ee of Ke.splice(0))(0, fe.j)("memory", ee)
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const ee in modules) Object.freeze(modules[ee]);

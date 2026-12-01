@@ -1,302 +1,72 @@
 export const id = 233;
-export const ids = [233];
+export const ids = [232, 233];
 export const modules = {
-  54898: (xx, Hx, Ox) => {
-    Ox.r(Hx), Ox.d(Hx, {
-      MobPreview: () => ox
+  35977: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      e: () => Be
     });
-    var rx = Ox(64),
-      Kx = Ox(1271),
-      hx = Ox.n(Kx),
-      cx = Ox(54679),
-      Jx = Ox(36041),
-      tx = Ox(54674),
-      Sx = Ox(1484);
-
-    function Dx(xx) {
-      return Jx.h.openMob(xx)
-    }
-    const ox = (0, rx.memo)((function(xx) {
-      let {
-        mobType: Hx,
-        variation: Ox = null,
-        animation: Kx = tx.i,
-        className: Jx
-      } = xx;
-      const ox = (0, rx.useRef)(null),
-        ix = (0, rx.useMemo)((() => ({
-          mobType: Hx,
-          variation: Ox,
-          animation: Kx
-        })), [Hx, Ox, Kx]);
-      return (0, cx.d)(ox, Dx, ix), (0, Sx.jsx)("div", {
-        className: hx()("MobPreview", Jx),
-        ref: ox
-      })
-    }))
+    const Be = new Set(["chunkBorders"])
   },
-  54679: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => hx
+  35973: (ee, Me, Pe) => {
+    Pe.r(Me), Pe.d(Me, {
+      ALL_DEV_TOOLS: () => Ne,
+      coreDevTools: () => ge,
+      devTools: () => Fe
     });
-    var rx = Ox(64),
-      Kx = Ox(4104);
-
-    function hx(xx, Hx, Ox) {
-      const hx = (0, rx.useRef)(null),
-        {
-          width: cx,
-          height: Jx
-        } = (0, Kx.c)(xx);
-      (0, rx.useEffect)((() => {
-        const Ox = Hx(xx.current);
-        return hx.current = Ox, () => {
-          Ox.close(), hx.current = null
+    var Be = Pe(696),
+      fe = Pe(1471),
+      Ee = Pe(35977);
+    const Ne = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
+    async function Qe() {
+      const {
+        noaDevTools: ee
+      } = await Pe.e(283).then((() => Pe(43867)));
+      return ee
+    }
+    const Fe = new class {
+        constructor() {
+          this.loadHost = Qe, this.tools = Ne
         }
-      }), [xx, Hx]), (0, rx.useEffect)((() => {
-        cx <= 0 || Jx <= 0 || hx.current.resize(cx, Jx)
-      }), [cx, Jx]), (0, rx.useEffect)((() => {
-        hx.current.show(Ox)
-      }), [Ox])
-    }
-  },
-  54674: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => ix,
-      g: () => ox,
-      i: () => tx
-    });
-    var rx = Ox(39501),
-      Kx = Ox(41021);
-
-    function hx(xx, Hx) {
-      let [Ox, rx, Kx] = xx;
-      return [0, .5, 1].map((xx => ({
-        timeFraction: xx,
-        rotation: {
-          Yh: "catmull-rom-spline",
-          point: [Ox, rx, Kx + (.5 === xx ? Hx : 0)]
+        setHost(ee) {
+          this.tools = null === ee ? Ne : ee.tools, this.loadHost = null === ee ? Qe : async () => ee
         }
-      })))
-    }
-
-    function cx(xx, Hx, Ox) {
-      return {
-        Th: 3200,
-        loop: !0,
-        Ph: {
-          Root: {
-            timeline: [0, .5, 1].map((xx => ({
-              timeFraction: xx,
-              position: {
-                Yh: "catmull-rom-spline",
-                point: [0, .5 === xx ? .18 : 0, 0]
-              }
-            })))
-          },
-          HeadMesh: {
-            timeline: [0, .25, .75, 1].map((xx => ({
-              timeFraction: xx,
-              rotation: {
-                Yh: "catmull-rom-spline",
-                point: [0, .25 === xx ? .12 : .75 === xx ? -.12 : 0, 0]
-              }
-            })))
-          },
-          ArmLeftMesh: {
-            timeline: hx(xx, Ox)
-          },
-          ArmRightMesh: {
-            timeline: hx(Hx, -Ox)
-          }
+        supports(ee) {
+          return this.tools.has(ee)
         }
-      }
-    }
-    const Jx = cx([0, 0, 0], [0, 0, 0], .07),
-      tx = (0, Kx.b)((0, rx.e)(Jx), "mobIdle"),
-      Sx = cx([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      Dx = cx([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      ox = (0, Kx.b)((0, rx.e)(Sx), "gunReady"),
-      ix = (0, Kx.b)((0, rx.e)(Dx), "gunAimed")
-  },
-  36047: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => Jx,
-      g: () => Kx,
-      i: () => ox
-    });
-    var rx = Ox(1898);
-
-    function Kx(xx) {
-      var Hx;
-      return {
-        ...Jx.store,
-        yaw: Jx.store.yaw + (null !== (Hx = rx.d[xx].previewYaw) && void 0 !== Hx ? Hx : 0)
-      }
-    }
-    const hx = {
-        yaw: .61 * Math.PI,
-        pitch: Math.PI / 2.05,
-        radius: 30,
-        target: [0, 0, 0]
+        async downloadScene(ee, Me) {
+          const Pe = await this.loadHost();
+          await Pe.downloadScene(ee, Me)
+        }
+        async setAmbientLightIntensity(ee) {
+          const Me = await this.loadHost();
+          await Me.setAmbientLightIntensity(ee)
+        }
+        async capturePhoto(ee, Me, Pe) {
+          return (await this.loadHost()).capturePhoto(ee, Me, Pe)
+        }
+        async snapshotNextFrame() {
+          return (await this.loadHost()).snapshotNextFrame()
+        }
       },
-      cx = {
-        ...hx,
-        radius: 33,
-        target: [0, 3.9, 0]
-      },
-      Jx = {
-        player: hx,
-        store: cx,
-        showcase: {
-          ...cx,
-          target: [0, 1.9, 0]
+      ge = {
+        tools: Ee.e,
+        downloadScene: async () => {
+          throw new Error("This client can't download the scene")
+        },
+        setAmbientLightIntensity: async () => {
+          throw new Error("This client can't set the ambient light")
+        },
+        capturePhoto: async () => {
+          throw new Error("No game is drawing yet")
+        },
+        snapshotNextFrame: async () => {
+          throw new Error("No game is drawing yet")
         }
       };
-
-    function tx(xx, Hx) {
-      xx instanceof Promise ? xx.then(Hx).catch((xx => {
-        console.error("Couldn't open the preview", xx)
-      })) : Hx(xx)
-    }
-    class Sx {
-      constructor(xx) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, tx(xx, (xx => {
-          this.closed ? xx.close() : (this.opened = xx, null !== this.size && xx.resize(this.size.width, this.size.height), null !== this.view && xx.show(this.view))
-        }))
-      }
-      show(xx) {
-        var Hx;
-        this.view = xx, null === (Hx = this.opened) || void 0 === Hx || Hx.show(xx)
-      }
-      resize(xx, Hx) {
-        var Ox;
-        this.size = {
-          width: xx,
-          height: Hx
-        }, null === (Ox = this.opened) || void 0 === Ox || Ox.resize(xx, Hx)
-      }
-      close() {
-        var xx;
-        this.closed = !0, null === (xx = this.opened) || void 0 === xx || xx.close(), this.opened = null
-      }
-    }
-    class Dx {
-      constructor(xx) {
-        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(xx).then((xx => xx.ready)), tx(xx, (xx => {
-          this.closed ? xx.close() : (this.opened = xx, null !== this.size && xx.resize(...this.size))
-        }))
-      }
-      get dev() {
-        return this.opened.dev
-      }
-      isReady() {
-        var xx, Hx;
-        return null !== (xx = null === (Hx = this.opened) || void 0 === Hx ? void 0 : Hx.isReady()) && void 0 !== xx && xx
-      }
-      setCosmetic(xx, Hx) {
-        var Ox;
-        null === (Ox = this.opened) || void 0 === Ox || Ox.setCosmetic(xx, Hx)
-      }
-      setNametag(xx) {
-        var Hx;
-        null === (Hx = this.opened) || void 0 === Hx || Hx.setNametag(xx)
-      }
-      playEmote(xx) {
-        var Hx;
-        null === (Hx = this.opened) || void 0 === Hx || Hx.playEmote(xx)
-      }
-      setOrbit(xx) {
-        var Hx;
-        null === (Hx = this.opened) || void 0 === Hx || Hx.setOrbit(xx)
-      }
-      resetCamera() {
-        var xx;
-        null === (xx = this.opened) || void 0 === xx || xx.resetCamera()
-      }
-      async untilDrawn(xx) {
-        var Hx;
-        await this.ready, await (null === (Hx = this.opened) || void 0 === Hx ? void 0 : Hx.untilDrawn(xx))
-      }
-      resize() {
-        for (var xx, Hx = arguments.length, Ox = new Array(Hx), rx = 0; rx < Hx; rx++) Ox[rx] = arguments[rx];
-        this.size = Ox, null === (xx = this.opened) || void 0 === xx || xx.resize(...Ox)
-      }
-      close() {
-        var xx;
-        this.closed = !0, null === (xx = this.opened) || void 0 === xx || xx.close(), this.opened = null
-      }
-    }
-    const ox = new class {
-      constructor() {
-        this.host = null, this.makeDefault = null
-      }
-      setHost(xx) {
-        this.host = xx
-      }
-      setDefaultHost(xx) {
-        this.makeDefault = xx
-      }
-      current() {
-        if (null === this.host) {
-          if (null === this.makeDefault) throw new Error("no preview host");
-          this.host = this.makeDefault()
-        }
-        return this.host
-      }
-      openMob(xx) {
-        return new Sx(this.current().openMob(xx))
-      }
-      openPet(xx) {
-        return new Sx(this.current().openPet(xx))
-      }
-      openMobLineup(xx) {
-        return new Sx(this.current().openMobLineup(xx))
-      }
-      sharesCharacter() {
-        return !0 === this.current().sharesCharacter
-      }
-      openCharacter(xx, Hx) {
-        return new Dx(this.current().openCharacter(xx, Hx))
-      }
-    }
-  },
-  36041: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => rx.e,
-      d: () => rx.g,
-      h: () => rx.i
-    });
-    var rx = Ox(36047);
-    class Kx {
-      constructor(xx) {
-        this.load = xx, this.loaded = null, this.loading = null
-      }
-      run(xx) {
-        return null !== this.loaded ? xx(this.loaded) : (this.loading ??= this.load().then((xx => (this.loaded = xx, xx)), (xx => {
-          throw this.loading = null, xx
-        })), this.loading.then(xx))
-      }
-    }
-    class hx {
-      constructor() {
-        this.sharesCharacter = !0, this.mobScene = new Kx((() => Promise.all([Ox.e(86), Ox.e(272), Ox.e(271), Ox.e(296), Ox.e(114), Ox.e(297), Ox.e(90), Ox.e(87), Ox.e(294), Ox.e(88), Ox.e(89), Ox.e(304), Ox.e(298), Ox.e(303), Ox.e(301), Ox.e(293), Ox.e(316), Ox.e(268), Ox.e(285), Ox.e(299), Ox.e(302), Ox.e(92), Ox.e(261), Ox.e(113), Ox.e(274), Ox.e(213), Ox.e(265), Ox.e(137), Ox.e(91), Ox.e(181)]).then((() => Ox(43679))))), this.characterScene = new Kx((() => Promise.all([Ox.e(86), Ox.e(272), Ox.e(271), Ox.e(296), Ox.e(114), Ox.e(297), Ox.e(90), Ox.e(87), Ox.e(294), Ox.e(88), Ox.e(89), Ox.e(304), Ox.e(298), Ox.e(303), Ox.e(301), Ox.e(293), Ox.e(316), Ox.e(173), Ox.e(268), Ox.e(285), Ox.e(299), Ox.e(302), Ox.e(92), Ox.e(227), Ox.e(261), Ox.e(113), Ox.e(274), Ox.e(213), Ox.e(265), Ox.e(137), Ox.e(91), Ox.e(286), Ox.e(180)]).then((() => Ox(43778)))))
-      }
-      openMob(xx) {
-        return this.mobScene.run((Hx => Hx.openMobPreview(xx)))
-      }
-      openPet(xx) {
-        return this.mobScene.run((Hx => Hx.openPetPreview(xx)))
-      }
-      openMobLineup(xx) {
-        return this.mobScene.run((Hx => Hx.openMobLineupPreview(xx)))
-      }
-      openCharacter(xx, Hx) {
-        return this.characterScene.run((Ox => Ox.openCharacterPreview(xx, Hx)))
-      }
-    }
-    rx.i.setDefaultHost((() => new hx))
+    Be.E && Fe.setHost(ge), (0, fe.S)((() => {
+      Fe.setHost(ge)
+    }))
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const ee in modules) Object.freeze(modules[ee]);

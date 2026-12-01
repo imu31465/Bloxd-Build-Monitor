@@ -1,307 +1,232 @@
 export const id = 273;
 export const ids = [273];
 export const modules = {
-  39456: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => Kx
+  39558: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      e: () => Ee,
+      g: () => Be,
+      i: () => fe
     });
-    var rx = Ox(39463);
-    class Kx {
-      static get LastCreatedEngine() {
-        return 0 === this.Instances.length ? null : this.Instances[this.Instances.length - 1]
-      }
-      static get LastCreatedScene() {
-        return this._LastCreatedScene
-      }
-    }
-    Kx.Instances = [], Kx.OnEnginesDisposedObservable = new rx.c, Kx._LastCreatedScene = null, Kx.UseFallbackTexture = !0, Kx.FallbackTexture = ""
+    const Be = 1 / 2.2,
+      fe = 2.2;
+    Math.sqrt(5);
+    let Ee = .001
   },
-  41062: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => hx
-    });
-    var rx = Ox(41066);
-    const Kx = (xx, Hx, Ox) => xx ? xx.getClassName && "Mesh" === xx.getClassName() ? null : !xx.getClassName || "SubMesh" !== xx.getClassName() && "PhysicsBody" !== xx.getClassName() ? xx.clone ? xx.clone() : Array.isArray(xx) ? xx.slice() : Ox && "object" === typeof xx ? {
-      ...xx
-    } : null : xx.clone(Hx) : null;
-    class hx {
-      static DeepCopy(xx, Hx, Ox, hx) {
-        let cx = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const Jx = function(xx) {
-          const Hx = [];
-          do {
-            const Ox = Object.getOwnPropertyNames(xx);
-            for (const xx of Ox) - 1 === Hx.indexOf(xx) && Hx.push(xx)
-          } while (xx = Object.getPrototypeOf(xx));
-          return Hx
-        }(xx);
-        for (const Sx of Jx) {
-          if ("_" === Sx[0] && (!hx || -1 === hx.indexOf(Sx))) continue;
-          if (Sx.endsWith("Observable")) continue;
-          if (Ox && -1 !== Ox.indexOf(Sx)) continue;
-          const Jx = xx[Sx],
-            Dx = typeof Jx;
-          if ("function" !== Dx) try {
-            if ("object" === Dx)
-              if (Jx instanceof Uint8Array) Hx[Sx] = Uint8Array.from(Jx);
-              else if (Jx instanceof Array) {
-              if (Hx[Sx] = [], Jx.length > 0)
-                if ("object" == typeof Jx[0])
-                  for (let xx = 0; xx < Jx.length; xx++) {
-                    const Ox = Kx(Jx[xx], Hx, cx); - 1 === Hx[Sx].indexOf(Ox) && Hx[Sx].push(Ox)
-                  } else Hx[Sx] = Jx.slice(0)
-            } else Hx[Sx] = Kx(Jx, Hx, cx);
-            else Hx[Sx] = Jx
-          } catch (tx) {
-            rx.d.Warn(tx.message)
-          }
-        }
-      }
+  39582: (ee, Me, Pe) => {
+    function Be(ee) {
+      return parseInt(ee.toString().replace(/\W/g, ""))
     }
-  },
-  40270: (xx, Hx, Ox) => {
-    function rx() {
-      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (xx => {
-        const Hx = 16 * Math.random() | 0;
-        return ("x" === xx ? Hx : 3 & Hx | 8).toString(16)
-      }))
+
+    function fe(ee, Me) {
+      let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1401298e-51;
+      return Math.abs(ee - Me) <= Pe
     }
-    Ox.d(Hx, {
-      d: () => rx
+
+    function Ee(ee, Me, Pe) {
+      let Be = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1401298e-51;
+      return ee < Me - Be || ee > Pe + Be
+    }
+
+    function Ne(ee, Me) {
+      return ee === Me ? ee : Math.random() * (Me - ee) + ee
+    }
+
+    function Qe(ee, Me, Pe) {
+      return ee + (Me - ee) * Pe
+    }
+
+    function Fe(ee, Me, Pe) {
+      let Be = Oe(Me - ee, 360);
+      return Be > 180 && (Be -= 360), ee + Be * ke(Pe)
+    }
+
+    function ge(ee, Me, Pe) {
+      let Be;
+      return Be = ee != Me ? ke((Pe - ee) / (Me - ee)) : 0, Be
+    }
+
+    function Ue(ee, Me, Pe, Be, fe) {
+      const Ee = fe * fe,
+        Ne = fe * Ee;
+      return ee * (2 * Ne - 3 * Ee + 1) + Pe * (-2 * Ne + 3 * Ee) + Me * (Ne - 2 * Ee + fe) + Be * (Ne - Ee)
+    }
+
+    function Ke(ee, Me, Pe, Be, fe) {
+      const Ee = fe * fe;
+      return 6 * (Ee - fe) * ee + (3 * Ee - 4 * fe + 1) * Me + 6 * (-Ee + fe) * Pe + (3 * Ee - 2 * fe) * Be
+    }
+
+    function ke(ee) {
+      let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return Math.min(Pe, Math.max(Me, ee))
+    }
+
+    function ie(ee) {
+      return ee -= 2 * Math.PI * Math.floor((ee + Math.PI) / (2 * Math.PI))
+    }
+
+    function de(ee) {
+      const Me = ee.toString(16);
+      return ee <= 15 ? ("0" + Me).toUpperCase() : Me.toUpperCase()
+    }
+
+    function me(ee) {
+      if (Math.log2) return Math.floor(Math.log2(ee));
+      if (ee < 0) return NaN;
+      if (0 === ee) return -1 / 0;
+      let Me = 0;
+      if (ee < 1) {
+        for (; ee < 1;) Me++, ee *= 2;
+        Me = -Me
+      } else if (ee > 1)
+        for (; ee > 1;) Me++, ee = Math.floor(ee / 2);
+      return Me
+    }
+
+    function Oe(ee, Me) {
+      return ee - Math.floor(ee / Me) * Me
+    }
+
+    function Re(ee, Me, Pe) {
+      return (ee - Me) / (Pe - Me)
+    }
+
+    function ue(ee, Me, Pe) {
+      return ee * (Pe - Me) + Me
+    }
+
+    function Ze(ee, Me) {
+      let Pe = Oe(Me - ee, 360);
+      return Pe > 180 && (Pe -= 360), Pe
+    }
+
+    function Se(ee, Me) {
+      const Pe = Oe(ee, 2 * Me);
+      return Me - Math.abs(Pe - Me)
+    }
+
+    function re(ee, Me, Pe) {
+      let Be = ke(Pe);
+      return Be = -2 * Be * Be * Be + 3 * Be * Be, Me * Be + ee * (1 - Be)
+    }
+
+    function Ie(ee, Me, Pe) {
+      let Be;
+      return Be = Math.abs(Me - ee) <= Pe ? Me : ee + Math.sign(Me - ee) * Pe, Be
+    }
+
+    function De(ee, Me, Pe) {
+      const Be = Ze(ee, Me);
+      let fe;
+      return fe = -Pe < Be && Be < Pe ? Me : Ie(ee, Me = ee + Be, Pe), fe
+    }
+
+    function be(ee, Me, Pe) {
+      return (ee - Me) / (Pe - Me)
+    }
+
+    function ve(ee, Me, Pe) {
+      return (Pe - Me) * ee + Me
+    }
+
+    function ne(ee, Me) {
+      const Pe = ee % Me;
+      return 0 === Pe ? Me : ne(Me, Pe)
+    }
+    Pe.r(Me), Pe.d(Me, {
+      Clamp: () => ke,
+      DeltaAngle: () => Ze,
+      Denormalize: () => ue,
+      ExtractAsInt: () => Be,
+      Hermite: () => Ue,
+      Hermite1stDerivative: () => Ke,
+      HighestCommonFactor: () => ne,
+      ILog2: () => me,
+      InverseLerp: () => ge,
+      Lerp: () => Qe,
+      LerpAngle: () => Fe,
+      MoveTowards: () => Ie,
+      MoveTowardsAngle: () => De,
+      Normalize: () => Re,
+      NormalizeRadians: () => ie,
+      OutsideRange: () => Ee,
+      PercentToRange: () => ve,
+      PingPong: () => Se,
+      RandomRange: () => Ne,
+      RangeToPercent: () => be,
+      Repeat: () => Oe,
+      SmoothStep: () => re,
+      ToHex: () => de,
+      WithinEpsilon: () => fe
     })
   },
-  41066: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => rx
+  39545: (ee, Me, Pe) => {
+    Pe.r(Me), Pe.d(Me, {
+      Matrix: () => Be.e,
+      Quaternion: () => Be.g,
+      RegisterMathVector: () => Be.k,
+      TmpVectors: () => Be.o,
+      Vector2: () => Be.s,
+      qd: () => Be.v,
+      Vector4: () => Be.x
     });
-    class rx {
-      static _CheckLimit(xx, Hx) {
-        let Ox = rx._LogLimitOutputs[xx];
-        return Ox ? Ox.current++ : (Ox = {
-          limit: Hx,
-          current: 1
-        }, rx._LogLimitOutputs[xx] = Ox), Ox.current <= Ox.limit
-      }
-      static _GenerateLimitMessage(xx) {
-        let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const Ox = rx._LogLimitOutputs[xx];
-        if (!Ox || !rx.MessageLimitReached) return;
-        const Kx = this._Levels[Hx];
-        Ox.current === Ox.limit && rx[Kx.name](rx.MessageLimitReached.replace(/%LIMIT%/g, "" + Ox.limit).replace(/%TYPE%/g, Kx.name ?? ""))
-      }
-      static _AddLogEntry(xx) {
-        rx._LogCache = xx + rx._LogCache, rx.OnNewCacheEntry && rx.OnNewCacheEntry(xx)
-      }
-      static _FormatMessage(xx) {
-        const Hx = xx => xx < 10 ? "0" + xx : "" + xx,
-          Ox = new Date;
-        return "[" + Hx(Ox.getHours()) + ":" + Hx(Ox.getMinutes()) + ":" + Hx(Ox.getSeconds()) + "]: " + xx
-      }
-      static _LogDisabled(xx, Hx) {}
-      static _LogEnabled() {
-        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          Hx = arguments.length > 1 ? arguments[1] : void 0,
-          Ox = arguments.length > 2 ? arguments[2] : void 0;
-        const Kx = Array.isArray(Hx) ? Hx[0] : Hx;
-        if (void 0 !== Ox && !rx._CheckLimit(Kx, Ox)) return;
-        const hx = rx._FormatMessage(Kx),
-          cx = this._Levels[xx],
-          Jx = Array.isArray(Hx) ? Hx.slice(1) : [];
-        cx.logFunc && cx.logFunc("BJS - " + hx, ...Jx);
-        const tx = `<div style='color:${cx.color}'>${hx}</div><br>`;
-        rx._AddLogEntry(tx), rx._GenerateLimitMessage(Kx, xx)
-      }
-      static get LogCache() {
-        return rx._LogCache
-      }
-      static ClearLogCache() {
-        rx._LogCache = "", rx._LogLimitOutputs = {}, rx.errorsCount = 0
-      }
-      static set LogLevels(xx) {
-        rx.Log = rx._LogDisabled, rx.Warn = rx._LogDisabled, rx.Error = rx._LogDisabled;
-        const Hx = [rx.MessageLogLevel, rx.WarningLogLevel, rx.ErrorLogLevel];
-        for (const Ox of Hx)
-          if ((xx & Ox) === Ox) {
-            const xx = this._Levels[Ox];
-            rx[xx.name] = rx._LogEnabled.bind(rx, Ox)
-          }
-      }
-    }
-    rx.NoneLogLevel = 0, rx.MessageLogLevel = 1, rx.WarningLogLevel = 2, rx.ErrorLogLevel = 4, rx.AllLogLevel = 7, rx.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", rx._LogCache = "", rx._LogLimitOutputs = {}, rx._Levels = [{}, {
-      color: "white",
-      logFunc: console.log,
-      name: "Log"
-    }, {
-      color: "orange",
-      logFunc: console.warn,
-      name: "Warn"
-    }, {}, {
-      color: "red",
-      logFunc: console.error,
-      name: "Error"
-    }], rx.errorsCount = 0, rx.Log = rx._LogEnabled.bind(rx, rx.MessageLogLevel), rx.Warn = rx._LogEnabled.bind(rx, rx.WarningLogLevel), rx.Error = rx._LogEnabled.bind(rx, rx.ErrorLogLevel)
+    var Be = Pe(39549);
+    (0, Be.k)()
   },
-  39463: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => cx
+  39564: (ee, Me, Pe) => {
+    function Be(ee, Me) {
+      const Pe = [];
+      for (let Be = 0; Be < ee; ++Be) Pe.push(Me());
+      return Pe
+    }
+
+    function fe(ee, Me) {
+      return Be(ee, Me)
+    }
+    Pe.d(Me, {
+      c: () => Be,
+      d: () => fe,
+      f: () => Ne
     });
-    const rx = "undefined" !== typeof WeakRef;
-    class Kx {
-      constructor(xx) {
-        let Hx = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          Ox = arguments.length > 2 ? arguments[2] : void 0,
-          rx = arguments.length > 3 ? arguments[3] : void 0;
-        this.initialize(xx, Hx, Ox, rx)
-      }
-      initialize(xx) {
-        let Hx = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          Ox = arguments.length > 2 ? arguments[2] : void 0,
-          rx = arguments.length > 3 ? arguments[3] : void 0;
-        return this.mask = xx, this.skipNextObservers = Hx, this.target = Ox, this.currentTarget = rx, this
-      }
-    }
-    class hx {
-      constructor(xx, Hx) {
-        let Ox = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        this.callback = xx, this.mask = Hx, this.scope = Ox, this._willBeUnregistered = !1, this.unregisterOnNextCall = !1, this._remove = null
-      }
-      remove() {
-        let xx = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        this._remove && this._remove(xx)
-      }
-    }
-    class cx {
-      static FromPromise(xx, Hx) {
-        const Ox = new cx;
-        return xx.then((xx => {
-          Ox.notifyObservers(xx)
-        })).catch((xx => {
-          if (!Hx) throw xx;
-          Hx.notifyObservers(xx)
-        })), Ox
-      }
-      get observers() {
-        return this._observers
-      }
-      constructor(xx) {
-        let Hx = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        this.notifyIfTriggered = Hx, this._observers = new Array, this._numObserversMarkedAsDeleted = 0, this._hasNotified = !1, this._eventState = new Kx(0), xx && (this._onObserverAdded = xx)
-      }
-      add(xx) {
-        let Hx = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          Ox = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        if (!xx) return null;
-        const Kx = new hx(xx, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null);
-        Kx.unregisterOnNextCall = Ox, Hx ? this._observers.unshift(Kx) : this._observers.push(Kx), this._onObserverAdded && this._onObserverAdded(Kx), this._hasNotified && this.notifyIfTriggered && this.notifyObserver(Kx, this._lastNotifiedValue);
-        const cx = rx ? new WeakRef(this) : {
-          deref: () => this
+    const Ee = ["push", "splice", "pop", "shift", "unshift"];
+
+    function Ne(ee, Me) {
+      const Pe = Ee.map((Pe => function(ee, Me, Pe) {
+        const Be = ee[Me];
+        if ("function" !== typeof Be) return null;
+        const fe = function() {
+          const Be = ee.length,
+            Ee = fe.previous.apply(ee, arguments);
+          return Pe(Me, Be), Ee
         };
-        return Kx._remove = function() {
-          let xx = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          const Hx = cx.deref();
-          Hx && (xx ? Hx.remove(Kx) : Hx._remove(Kx))
-        }, Kx
-      }
-      addOnce(xx) {
-        return this.add(xx, void 0, void 0, void 0, !0)
-      }
-      remove(xx) {
-        if (!xx) return !1;
-        xx._remove = null;
-        return -1 !== this._observers.indexOf(xx) && (this._deferUnregister(xx), !0)
-      }
-      removeCallback(xx, Hx) {
-        for (let Ox = 0; Ox < this._observers.length; Ox++) {
-          const rx = this._observers[Ox];
-          if (!rx._willBeUnregistered && (rx.callback === xx && (!Hx || Hx === rx.scope))) return this._deferUnregister(rx), !0
+        return Be.next = fe, fe.previous = Be, ee[Me] = fe, () => {
+          const Pe = fe.previous;
+          if (!Pe) return;
+          const Be = fe.next;
+          Be ? (Pe.next = Be, Be.previous = Pe) : (Pe.next = void 0, ee[Me] = Pe), fe.next = void 0, fe.previous = void 0
         }
-        return !1
-      }
-      _deferUnregister(xx) {
-        xx._willBeUnregistered || (this._numObserversMarkedAsDeleted++, xx.unregisterOnNextCall = !1, xx._willBeUnregistered = !0, setTimeout((() => {
-          this._remove(xx)
-        }), 0))
-      }
-      _remove(xx) {
-        let Hx = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (!xx) return !1;
-        const Ox = this._observers.indexOf(xx);
-        return -1 !== Ox && (Hx && this._numObserversMarkedAsDeleted--, this._observers.splice(Ox, 1), !0)
-      }
-      makeObserverTopPriority(xx) {
-        this._remove(xx, !1), this._observers.unshift(xx)
-      }
-      makeObserverBottomPriority(xx) {
-        this._remove(xx, !1), this._observers.push(xx)
-      }
-      notifyObservers(xx) {
-        let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          Ox = arguments.length > 2 ? arguments[2] : void 0,
-          rx = arguments.length > 3 ? arguments[3] : void 0,
-          Kx = arguments.length > 4 ? arguments[4] : void 0;
-        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = xx), !this._observers.length) return !0;
-        const hx = this._eventState;
-        hx.mask = Hx, hx.target = Ox, hx.currentTarget = rx, hx.skipNextObservers = !1, hx.lastReturnValue = xx, hx.userInfo = Kx;
-        for (const cx of this._observers)
-          if (!cx._willBeUnregistered && (cx.mask & Hx && (cx.unregisterOnNextCall && this._deferUnregister(cx), cx.scope ? hx.lastReturnValue = cx.callback.apply(cx.scope, [xx, hx]) : hx.lastReturnValue = cx.callback(xx, hx)), hx.skipNextObservers)) return !1;
-        return !0
-      }
-      notifyObserver(xx, Hx) {
-        let Ox = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
-        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = Hx), xx._willBeUnregistered) return;
-        const rx = this._eventState;
-        rx.mask = Ox, rx.skipNextObservers = !1, xx.unregisterOnNextCall && this._deferUnregister(xx), xx.callback(Hx, rx)
-      }
-      hasObservers() {
-        return this._observers.length - this._numObserversMarkedAsDeleted > 0
-      }
-      clear() {
-        for (; this._observers.length;) {
-          const xx = this._observers.pop();
-          xx && (xx._remove = null)
-        }
-        this._onObserverAdded = null, this._numObserversMarkedAsDeleted = 0, this.cleanLastNotifiedState()
-      }
-      cleanLastNotifiedState() {
-        this._hasNotified = !1, this._lastNotifiedValue = void 0
-      }
-      clone() {
-        const xx = new cx;
-        return xx._observers = this._observers.slice(0), xx
-      }
-      hasSpecificMask() {
-        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : -1;
-        for (const Hx of this._observers)
-          if (Hx.mask & xx || Hx.mask === xx) return !0;
-        return !1
+      }(ee, Pe, Me)));
+      return () => {
+        for (const ee of Pe) ee?.()
       }
     }
   },
-  65459: (xx, Hx, Ox) => {
-    Ox.r(Hx), Ox.d(Hx, {
-      AsyncLoop: () => rx.d,
-      RegisterTools: () => rx.g,
-      Tools: () => rx.h,
-      className: () => rx.j
+  39593: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      e: () => Ee,
+      h: () => fe
     });
-    var rx = Ox(42853);
-    (0, rx.g)()
-  },
-  39478: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => hx,
-      f: () => Kx
-    });
-    const rx = {};
+    const Be = {};
 
-    function Kx(xx, Hx) {
-      rx[xx] = Hx
+    function fe(ee, Me) {
+      Be[ee] = Me
     }
 
-    function hx(xx) {
-      return rx[xx]
+    function Ee(ee) {
+      return Be[ee]
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const ee in modules) Object.freeze(modules[ee]);

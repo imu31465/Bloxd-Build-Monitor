@@ -1,245 +1,289 @@
 export const id = 644;
 export const ids = [644];
 export const modules = {
-  55383: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => cx
+  55453: (ee, Me, Pe) => {
+    Pe.r(Me), Pe.d(Me, {
+      _BasisTextureLoader: () => ue
     });
-    var rx = Ox(42569);
-    const Kx = "bakedVertexAnimation",
-      hx = "#ifdef BAKED_VERTEX_ANIMATION_TEXTURE\n{\n#ifdef INSTANCES\n#define BVASNAME bakedVertexAnimationSettingsInstanced\n#else\n#define BVASNAME bakedVertexAnimationSettings\n#endif\nfloat VATStartFrame=BVASNAME.x;float VATEndFrame=BVASNAME.y;float VATOffsetFrame=BVASNAME.z;float VATSpeed=BVASNAME.w;float totalFrames=VATEndFrame-VATStartFrame+1.0;float time=bakedVertexAnimationTime*VATSpeed/totalFrames;float frameCorrection=time<1.0 ? 0.0 : 1.0;float numOfFrames=totalFrames-frameCorrection;float VATFrameNum=fract(time)*numOfFrames;VATFrameNum=mod(VATFrameNum+VATOffsetFrame,numOfFrames);VATFrameNum=floor(VATFrameNum);VATFrameNum+=VATStartFrame+frameCorrection;mat4 VATInfluence;VATInfluence=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndices[0],VATFrameNum)*matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndices[1],VATFrameNum)*matricesWeights[1];\n#endif\n#if NUM_BONE_INFLUENCERS>2\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndices[2],VATFrameNum)*matricesWeights[2];\n#endif\n#if NUM_BONE_INFLUENCERS>3\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndices[3],VATFrameNum)*matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndicesExtra[0],VATFrameNum)*matricesWeightsExtra[0];\n#endif\n#if NUM_BONE_INFLUENCERS>5\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndicesExtra[1],VATFrameNum)*matricesWeightsExtra[1];\n#endif\n#if NUM_BONE_INFLUENCERS>6\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndicesExtra[2],VATFrameNum)*matricesWeightsExtra[2];\n#endif\n#if NUM_BONE_INFLUENCERS>7\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndicesExtra[3],VATFrameNum)*matricesWeightsExtra[3];\n#endif\nfinalWorld=finalWorld*VATInfluence;}\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55292: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "bakedVertexAnimationDeclaration",
-      hx = "#ifdef BAKED_VERTEX_ANIMATION_TEXTURE\nuniform float bakedVertexAnimationTime;\n#if !defined(WEBGL2) && !defined(WEBGPU)\nuniform vec2 bakedVertexAnimationTextureSizeInverted;\n#endif\nuniform vec4 bakedVertexAnimationSettings;uniform sampler2D bakedVertexAnimationTexture;\n#ifdef INSTANCES\nattribute vec4 bakedVertexAnimationSettingsInstanced;\n#endif\n#define inline\nmat4 readMatrixFromRawSamplerVAT(sampler2D smp,float index,float frame)\n{\n#if defined(WEBGL2) || defined(WEBGPU)\nint offset=int(index)*4;int frameUV=int(frame);vec4 m0=texelFetch(smp,ivec2(offset+0,frameUV),0);vec4 m1=texelFetch(smp,ivec2(offset+1,frameUV),0);vec4 m2=texelFetch(smp,ivec2(offset+2,frameUV),0);vec4 m3=texelFetch(smp,ivec2(offset+3,frameUV),0);return mat4(m0,m1,m2,m3);\n#else\nfloat offset=index*4.0;float frameUV=(frame+0.5)*bakedVertexAnimationTextureSizeInverted.y;float dx=bakedVertexAnimationTextureSizeInverted.x;vec4 m0=texture2D(smp,vec2(dx*(offset+0.5),frameUV));vec4 m1=texture2D(smp,vec2(dx*(offset+1.5),frameUV));vec4 m2=texture2D(smp,vec2(dx*(offset+2.5),frameUV));vec4 m3=texture2D(smp,vec2(dx*(offset+3.5),frameUV));return mat4(m0,m1,m2,m3);\n#endif\n}\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55286: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "bonesDeclaration",
-      hx = "#if NUM_BONE_INFLUENCERS>0\nattribute vec4 matricesIndices;attribute vec4 matricesWeights;\n#if NUM_BONE_INFLUENCERS>4\nattribute vec4 matricesIndicesExtra;attribute vec4 matricesWeightsExtra;\n#endif\n#ifndef BAKED_VERTEX_ANIMATION_TEXTURE\n#ifdef BONETEXTURE\nuniform highp sampler2D boneSampler;uniform vec2 boneTextureInfo;\n#else\nuniform mat4 mBones[BonesPerMesh];\n#endif\n#ifdef BONES_VELOCITY_ENABLED\nuniform mat4 mPreviousBones[BonesPerMesh];\n#endif\n#ifdef BONETEXTURE\n#define inline\nmat4 readMatrixFromRawSampler(sampler2D smp,float index)\n{\n#if defined(WEBGL2) || defined(WEBGPU)\nint offset=int(index)*4; \nint textureWidth=int(boneTextureInfo.x);int y=int(offset)/textureWidth;int x=int(offset) % textureWidth;vec4 m0=texelFetch(smp,ivec2(x+0,y),0);vec4 m1=texelFetch(smp,ivec2(x+1,y),0);vec4 m2=texelFetch(smp,ivec2(x+2,y),0);vec4 m3=texelFetch(smp,ivec2(x+3,y),0);return mat4(m0,m1,m2,m3);\n#else\nfloat offset=index*4.0;float y=floor(offset/boneTextureInfo.x);float x=offset-y*boneTextureInfo.x;float dy=1.0/boneTextureInfo.y;float dx=1.0/boneTextureInfo.x;vec4 m0=texture2D(smp,vec2(dx*(x+0.5),dy*(y+0.5)));vec4 m1=texture2D(smp,vec2(dx*(x+1.5),dy*(y+0.5)));vec4 m2=texture2D(smp,vec2(dx*(x+2.5),dy*(y+0.5)));vec4 m3=texture2D(smp,vec2(dx*(x+3.5),dy*(y+0.5))); \nreturn mat4(m0,m1,m2,m3);\n#endif\n}\n#endif\n#endif\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55375: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "bonesVertex",
-      hx = "#ifndef BAKED_VERTEX_ANIMATION_TEXTURE\n#if NUM_BONE_INFLUENCERS>0\nmat4 influence;\n#ifdef BONETEXTURE\ninfluence=readMatrixFromRawSampler(boneSampler,matricesIndices[0])*matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndices[1])*matricesWeights[1];\n#endif\n#if NUM_BONE_INFLUENCERS>2\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndices[2])*matricesWeights[2];\n#endif\n#if NUM_BONE_INFLUENCERS>3\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndices[3])*matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndicesExtra[0])*matricesWeightsExtra[0];\n#endif\n#if NUM_BONE_INFLUENCERS>5\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndicesExtra[1])*matricesWeightsExtra[1];\n#endif\n#if NUM_BONE_INFLUENCERS>6\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndicesExtra[2])*matricesWeightsExtra[2];\n#endif\n#if NUM_BONE_INFLUENCERS>7\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndicesExtra[3])*matricesWeightsExtra[3];\n#endif\n#else\ninfluence=mBones[int(matricesIndices[0])]*matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\ninfluence+=mBones[int(matricesIndices[1])]*matricesWeights[1];\n#endif\n#if NUM_BONE_INFLUENCERS>2\ninfluence+=mBones[int(matricesIndices[2])]*matricesWeights[2];\n#endif\n#if NUM_BONE_INFLUENCERS>3\ninfluence+=mBones[int(matricesIndices[3])]*matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\ninfluence+=mBones[int(matricesIndicesExtra[0])]*matricesWeightsExtra[0];\n#endif\n#if NUM_BONE_INFLUENCERS>5\ninfluence+=mBones[int(matricesIndicesExtra[1])]*matricesWeightsExtra[1];\n#endif\n#if NUM_BONE_INFLUENCERS>6\ninfluence+=mBones[int(matricesIndicesExtra[2])]*matricesWeightsExtra[2];\n#endif\n#if NUM_BONE_INFLUENCERS>7\ninfluence+=mBones[int(matricesIndicesExtra[3])]*matricesWeightsExtra[3];\n#endif\n#endif\nfinalWorld=finalWorld*influence;\n#endif\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55410: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "bumpVertex",
-      hx = "#if defined(BUMP) || defined(PARALLAX) || defined(CLEARCOAT_BUMP) || defined(ANISOTROPIC)\n#if defined(TANGENT) && defined(NORMAL)\nvec3 tbnNormal=normalize(normalUpdated);vec3 tbnTangent=normalize(tangentUpdated.xyz);vec3 tbnBitangent=cross(tbnNormal,tbnTangent)*tangentUpdated.w;vTBN=mat3(finalWorld)*mat3(tbnTangent,tbnBitangent,tbnNormal);\n#endif\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55417: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "clipPlaneVertex",
-      hx = "#ifdef CLIPPLANE\nfClipDistance=dot(worldPos,vClipPlane);\n#endif\n#ifdef CLIPPLANE2\nfClipDistance2=dot(worldPos,vClipPlane2);\n#endif\n#ifdef CLIPPLANE3\nfClipDistance3=dot(worldPos,vClipPlane3);\n#endif\n#ifdef CLIPPLANE4\nfClipDistance4=dot(worldPos,vClipPlane4);\n#endif\n#ifdef CLIPPLANE5\nfClipDistance5=dot(worldPos,vClipPlane5);\n#endif\n#ifdef CLIPPLANE6\nfClipDistance6=dot(worldPos,vClipPlane6);\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55327: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "clipPlaneVertexDeclaration",
-      hx = "#ifdef CLIPPLANE\nuniform vec4 vClipPlane;varying float fClipDistance;\n#endif\n#ifdef CLIPPLANE2\nuniform vec4 vClipPlane2;varying float fClipDistance2;\n#endif\n#ifdef CLIPPLANE3\nuniform vec4 vClipPlane3;varying float fClipDistance3;\n#endif\n#ifdef CLIPPLANE4\nuniform vec4 vClipPlane4;varying float fClipDistance4;\n#endif\n#ifdef CLIPPLANE5\nuniform vec4 vClipPlane5;varying float fClipDistance5;\n#endif\n#ifdef CLIPPLANE6\nuniform vec4 vClipPlane6;varying float fClipDistance6;\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  65735: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "harmonicsFunctions",
-      hx = "#ifdef USESPHERICALFROMREFLECTIONMAP\n#ifdef SPHERICAL_HARMONICS\nvec3 computeEnvironmentIrradiance(vec3 normal) {return vSphericalL00\n+ vSphericalL1_1*(normal.y)\n+ vSphericalL10*(normal.z)\n+ vSphericalL11*(normal.x)\n+ vSphericalL2_2*(normal.y*normal.x)\n+ vSphericalL2_1*(normal.y*normal.z)\n+ vSphericalL20*((3.0*normal.z*normal.z)-1.0)\n+ vSphericalL21*(normal.z*normal.x)\n+ vSphericalL22*(normal.x*normal.x-(normal.y*normal.y));}\n#else\nvec3 computeEnvironmentIrradiance(vec3 normal) {float Nx=normal.x;float Ny=normal.y;float Nz=normal.z;vec3 C1=vSphericalZZ.rgb;vec3 Cx=vSphericalX.rgb;vec3 Cy=vSphericalY.rgb;vec3 Cz=vSphericalZ.rgb;vec3 Cxx_zz=vSphericalXX_ZZ.rgb;vec3 Cyy_zz=vSphericalYY_ZZ.rgb;vec3 Cxy=vSphericalXY.rgb;vec3 Cyz=vSphericalYZ.rgb;vec3 Czx=vSphericalZX.rgb;vec3 a1=Cyy_zz*Ny+Cy;vec3 a2=Cyz*Nz+a1;vec3 b1=Czx*Nz+Cx;vec3 b2=Cxy*Ny+b1;vec3 b3=Cxx_zz*Nx+b2;vec3 t1=Cz *Nz+C1;vec3 t2=a2 *Ny+t1;vec3 t3=b3 *Nx+t2;return t3;}\n#endif\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55298: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "instancesDeclaration",
-      hx = "#ifdef INSTANCES\nattribute vec4 world0;attribute vec4 world1;attribute vec4 world2;attribute vec4 world3;\n#ifdef INSTANCESCOLOR\nattribute vec4 instanceColor;\n#endif\n#if defined(THIN_INSTANCES) && !defined(WORLD_UBO)\nuniform mat4 world;\n#endif\n#if defined(VELOCITY) || defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nattribute vec4 previousWorld0;attribute vec4 previousWorld1;attribute vec4 previousWorld2;attribute vec4 previousWorld3;\n#ifdef THIN_INSTANCES\nuniform mat4 previousWorld;\n#endif\n#endif\n#else\n#if !defined(WORLD_UBO)\nuniform mat4 world;\n#endif\n#if defined(VELOCITY) || defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nuniform mat4 previousWorld;\n#endif\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55373: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "instancesVertex",
-      hx = "#ifdef INSTANCES\nmat4 finalWorld=mat4(world0,world1,world2,world3);\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nmat4 finalPreviousWorld=mat4(previousWorld0,previousWorld1,\npreviousWorld2,previousWorld3);\n#endif\n#ifdef THIN_INSTANCES\nfinalWorld=world*finalWorld;\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nfinalPreviousWorld=previousWorld*finalPreviousWorld;\n#endif\n#endif\n#else\nmat4 finalWorld=world;\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nmat4 finalPreviousWorld=previousWorld;\n#endif\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55368: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "morphTargetsVertex",
-      hx = "#ifdef MORPHTARGETS\n#ifdef MORPHTARGETS_TEXTURE\n#if {X}==0\nfor (int i=0; i<NUM_MORPH_INFLUENCERS; i++) {if (float(i)>=morphTargetCount) break;vertexID=float(gl_VertexID)*morphTargetTextureInfo.x;\n#ifdef MORPHTARGETS_POSITION\npositionUpdated+=(readVector3FromRawSampler(i,vertexID)-position)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASPOSITIONS\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_NORMAL\nnormalUpdated+=(readVector3FromRawSampler(i,vertexID) -normal)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASNORMALS\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_UV\nuvUpdated+=(readVector3FromRawSampler(i,vertexID).xy-uv)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASUVS\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_TANGENT\ntangentUpdated.xyz+=(readVector3FromRawSampler(i,vertexID) -tangent.xyz)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASTANGENTS\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_UV2\nuv2Updated+=(readVector3FromRawSampler(i,vertexID).xy-uv2)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASUV2S\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_COLOR\ncolorUpdated+=(readVector4FromRawSampler(i,vertexID)-color)*morphTargetInfluences[i];\n#endif\n}\n#endif\n#else\n#ifdef MORPHTARGETS_POSITION\npositionUpdated+=(position{X}-position)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_NORMAL\nnormalUpdated+=(normal{X}-normal)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_TANGENT\ntangentUpdated.xyz+=(tangent{X}-tangent.xyz)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_UV\nuvUpdated+=(uv_{X}-uv)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_UV2\nuv2Updated+=(uv2_{X}-uv2)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_COLOR\ncolorUpdated+=(color{X}-color)*morphTargetInfluences[{X}];\n#endif\n#endif\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55354: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "morphTargetsVertexDeclaration",
-      hx = "#ifdef MORPHTARGETS\n#ifndef MORPHTARGETS_TEXTURE\n#ifdef MORPHTARGETS_POSITION\nattribute vec3 position{X};\n#endif\n#ifdef MORPHTARGETS_NORMAL\nattribute vec3 normal{X};\n#endif\n#ifdef MORPHTARGETS_TANGENT\nattribute vec3 tangent{X};\n#endif\n#ifdef MORPHTARGETS_UV\nattribute vec2 uv_{X};\n#endif\n#ifdef MORPHTARGETS_UV2\nattribute vec2 uv2_{X};\n#endif\n#ifdef MORPHTARGETS_COLOR\nattribute vec4 color{X};\n#endif\n#elif {X}==0\nuniform float morphTargetCount;\n#endif\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55363: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "morphTargetsVertexGlobal",
-      hx = "#ifdef MORPHTARGETS\n#ifdef MORPHTARGETS_TEXTURE\nfloat vertexID;\n#endif\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55347: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "morphTargetsVertexGlobalDeclaration",
-      hx = "#ifdef MORPHTARGETS\nuniform float morphTargetInfluences[NUM_MORPH_INFLUENCERS];\n#ifdef MORPHTARGETS_TEXTURE \nuniform float morphTargetTextureIndices[NUM_MORPH_INFLUENCERS];uniform vec3 morphTargetTextureInfo;uniform highp sampler2DArray morphTargets;vec3 readVector3FromRawSampler(int targetIndex,float vertexIndex)\n{ \n#if defined(WEBGL2) || defined(WEBGPU)\nint textureWidth=int(morphTargetTextureInfo.y);int y=int(vertexIndex)/textureWidth;int x=int(vertexIndex) % textureWidth;return texelFetch(morphTargets,ivec3(x,y,int(morphTargetTextureIndices[targetIndex])),0).xyz;\n#else\nfloat y=floor(vertexIndex/morphTargetTextureInfo.y);float x=vertexIndex-y*morphTargetTextureInfo.y;vec3 textureUV=vec3((x+0.5)/morphTargetTextureInfo.y,(y+0.5)/morphTargetTextureInfo.z,morphTargetTextureIndices[targetIndex]);return texture(morphTargets,textureUV).xyz;\n#endif\n}\nvec4 readVector4FromRawSampler(int targetIndex,float vertexIndex)\n{ \n#if defined(WEBGL2) || defined(WEBGPU)\nint textureWidth=int(morphTargetTextureInfo.y);int y=int(vertexIndex)/textureWidth;int x=int(vertexIndex) % textureWidth;return texelFetch(morphTargets,ivec3(x,y,int(morphTargetTextureIndices[targetIndex])),0);\n#else\nfloat y=floor(vertexIndex/morphTargetTextureInfo.y);float x=vertexIndex-y*morphTargetTextureInfo.y;vec3 textureUV=vec3((x+0.5)/morphTargetTextureInfo.y,(y+0.5)/morphTargetTextureInfo.z,morphTargetTextureIndices[targetIndex]);return texture(morphTargets,textureUV);\n#endif\n}\n#endif\n#endif\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  55255: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "sceneUboDeclaration",
-      hx = "layout(std140,column_major) uniform;uniform Scene {mat4 viewProjection;\n#ifdef MULTIVIEW\nmat4 viewProjectionR;\n#endif \nmat4 view;mat4 projection;vec4 vEyePosition;mat4 inverseProjection;};\n";
-    rx.d.IncludesShadersStore[Kx] || (rx.d.IncludesShadersStore[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
-    }
-  },
-  66060: (xx, Hx, Ox) => {
-    Ox.r(Hx), Ox.d(Hx, {
-      geometryVertexShader: () => Gx
-    });
-    var rx = Ox(42569),
-      Kx = Ox(55286),
-      hx = Ox(55292),
-      cx = Ox(55347),
-      Jx = Ox(55354),
-      tx = Ox(55298);
-    const Sx = "geometryVertexDeclaration",
-      Dx = "uniform mat4 viewProjection;uniform mat4 view;";
-    rx.d.IncludesShadersStore[Sx] || (rx.d.IncludesShadersStore[Sx] = Dx);
-    const ox = {
-      name: Sx,
-      shader: Dx
+    var Be, fe = Pe(43104),
+      Ee = Pe(41287),
+      Ne = Pe(43489),
+      Qe = Pe(42853);
+
+    function Fe() {
+      const ee = 0,
+        Me = 1,
+        Pe = 2,
+        Be = 3,
+        fe = 6,
+        Ee = 8,
+        Ne = 9,
+        Qe = 10,
+        Fe = 14;
+      let ge = null;
+
+      function Ue(ee, Me, Pe, Be, fe) {
+        const Ee = ee.getImageTranscodedSizeInBytes(Me, Pe, Be);
+        let Ne = new Uint8Array(Ee);
+        if (!ee.transcodeImage(Ne, Me, Pe, Be, 1, 0)) return null;
+        if (fe) {
+          Ne = function(ee, Me, Pe, Be) {
+            const fe = new Uint16Array(4),
+              Ee = new Uint16Array(Pe * Be),
+              Ne = Pe / 4,
+              Qe = Be / 4;
+            for (let Fe = 0; Fe < Qe; Fe++)
+              for (let Be = 0; Be < Ne; Be++) {
+                const Qe = Me + 8 * (Fe * Ne + Be);
+                fe[0] = ee[Qe] | ee[Qe + 1] << 8, fe[1] = ee[Qe + 2] | ee[Qe + 3] << 8, fe[2] = (2 * (31 & fe[0]) + 1 * (31 & fe[1])) / 3 | (2 * (2016 & fe[0]) + 1 * (2016 & fe[1])) / 3 & 2016 | (2 * (63488 & fe[0]) + 1 * (63488 & fe[1])) / 3 & 63488, fe[3] = (2 * (31 & fe[1]) + 1 * (31 & fe[0])) / 3 | (2 * (2016 & fe[1]) + 1 * (2016 & fe[0])) / 3 & 2016 | (2 * (63488 & fe[1]) + 1 * (63488 & fe[0])) / 3 & 63488;
+                for (let Me = 0; Me < 4; Me++) {
+                  const Ne = ee[Qe + 4 + Me];
+                  let ge = (4 * Fe + Me) * Pe + 4 * Be;
+                  Ee[ge++] = fe[3 & Ne], Ee[ge++] = fe[Ne >> 2 & 3], Ee[ge++] = fe[Ne >> 4 & 3], Ee[ge] = fe[Ne >> 6 & 3]
+                }
+              }
+            return Ee
+          }(Ne, 0, ee.getImageWidth(Me, Pe) + 3 & -4, ee.getImageHeight(Me, Pe) + 3 & -4)
+        }
+        return Ne
+      }
+      onmessage = Ke => {
+        if ("init" === Ke.data.action) {
+          if (Ke.data.url) try {
+            importScripts(Ke.data.url)
+          } catch (ke) {
+            postMessage({
+              action: "error",
+              error: ke
+            })
+          }
+          ge || (ge = BASIS({
+            wasmBinary: Ke.data.wasmBinary
+          })), null !== ge && ge.then((ee => {
+            BASIS = ee, ee.initializeBasis(), postMessage({
+              action: "init"
+            })
+          }))
+        } else if ("transcode" === Ke.data.action) {
+          const ge = Ke.data.config,
+            ke = Ke.data.imageData,
+            ie = new BASIS.BasisFile(ke),
+            de = function(ee) {
+              const Me = ee.getHasAlpha(),
+                Pe = ee.getNumImages(),
+                Be = [];
+              for (let fe = 0; fe < Pe; fe++) {
+                const Me = {
+                    levels: []
+                  },
+                  Pe = ee.getNumLevels(fe);
+                for (let Be = 0; Be < Pe; Be++) {
+                  const Pe = {
+                    width: ee.getImageWidth(fe, Be),
+                    height: ee.getImageHeight(fe, Be)
+                  };
+                  Me.levels.push(Pe)
+                }
+                Be.push(Me)
+              }
+              return {
+                hasAlpha: Me,
+                images: Be
+              }
+            }(ie);
+          let me = Ke.data.ignoreSupportedFormats ? null : function(ge, Ue) {
+              let Ke = null;
+              ge.supportedCompressionFormats && (Ke = ge.supportedCompressionFormats.astc ? Qe : ge.supportedCompressionFormats.bc7 ? fe : ge.supportedCompressionFormats.s3tc ? Ue.hasAlpha ? Be : Pe : ge.supportedCompressionFormats.pvrtc ? Ue.hasAlpha ? Ne : Ee : ge.supportedCompressionFormats.etc2 ? Me : ge.supportedCompressionFormats.etc1 ? ee : Fe);
+              return Ke
+            }(Ke.data.config, de),
+            Oe = !1;
+          null === me && (Oe = !0, me = de.hasAlpha ? Be : Pe);
+          let Re = !0;
+          ie.startTranscoding() || (Re = !1);
+          const ue = [];
+          for (let ee = 0; ee < de.images.length && Re; ee++) {
+            const Me = de.images[ee];
+            if (void 0 === ge.loadSingleImage || ge.loadSingleImage === ee) {
+              let Pe = Me.levels.length;
+              !1 === ge.loadMipmapLevels && (Pe = 1);
+              for (let Be = 0; Be < Pe; Be++) {
+                const Pe = Me.levels[Be],
+                  fe = Ue(ie, ee, Be, me, Oe);
+                if (!fe) {
+                  Re = !1;
+                  break
+                }
+                Pe.transcodedPixels = fe, ue.push(Pe.transcodedPixels.buffer)
+              }
+            }
+          }
+          ie.close(), ie.delete(), Oe && (me = -1), Re ? postMessage({
+            action: "transcode",
+            success: Re,
+            id: Ke.data.id,
+            fileInfo: de,
+            format: me
+          }, ue) : postMessage({
+            action: "transcode",
+            success: Re,
+            id: Ke.data.id
+          })
+        }
+      }
+    }! function(ee) {
+      ee[ee.cTFETC1 = 0] = "cTFETC1", ee[ee.cTFETC2 = 1] = "cTFETC2", ee[ee.cTFBC1 = 2] = "cTFBC1", ee[ee.cTFBC3 = 3] = "cTFBC3", ee[ee.cTFBC4 = 4] = "cTFBC4", ee[ee.cTFBC5 = 5] = "cTFBC5", ee[ee.cTFBC7 = 6] = "cTFBC7", ee[ee.cTFPVRTC1_4_RGB = 8] = "cTFPVRTC1_4_RGB", ee[ee.cTFPVRTC1_4_RGBA = 9] = "cTFPVRTC1_4_RGBA", ee[ee.cTFASTC_4x4 = 10] = "cTFASTC_4x4", ee[ee.cTFATC_RGB = 11] = "cTFATC_RGB", ee[ee.cTFATC_RGBA_INTERPOLATED_ALPHA = 12] = "cTFATC_RGBA_INTERPOLATED_ALPHA", ee[ee.cTFRGBA32 = 13] = "cTFRGBA32", ee[ee.cTFRGB565 = 14] = "cTFRGB565", ee[ee.cTFBGR565 = 15] = "cTFBGR565", ee[ee.cTFRGBA4444 = 16] = "cTFRGBA4444", ee[ee.cTFFXT1_RGB = 17] = "cTFFXT1_RGB", ee[ee.cTFPVRTC2_4_RGB = 18] = "cTFPVRTC2_4_RGB", ee[ee.cTFPVRTC2_4_RGBA = 19] = "cTFPVRTC2_4_RGBA", ee[ee.cTFETC2_EAC_R11 = 20] = "cTFETC2_EAC_R11", ee[ee.cTFETC2_EAC_RG11 = 21] = "cTFETC2_EAC_RG11"
+    }(Be || (Be = {}));
+    const ge = {
+      JSModuleURL: `${fe.f._DefaultCdnUrl}/basisTranscoder/1/basis_transcoder.js`,
+      WasmModuleURL: `${fe.f._DefaultCdnUrl}/basisTranscoder/1/basis_transcoder.wasm`
     };
-    var ix = Ox(55255);
-    const Xx = "geometryUboDeclaration",
-      Ix = "#include<sceneUboDeclaration>\n";
-    rx.d.IncludesShadersStore[Xx] || (rx.d.IncludesShadersStore[Xx] = Ix);
-    const jx = {
-      name: Xx,
-      shader: Ix
+    let Ue = null,
+      Ke = null,
+      ke = 0;
+    const ie = async () => (Ue || (Ue = new Promise(((ee, Me) => {
+      Ke ? ee(Ke) : fe.f.LoadFileAsync(fe.f.GetBabylonScriptURL(ge.WasmModuleURL)).then((Pe => {
+        if ("function" !== typeof URL) return Me("Basis transcoder requires an environment with a URL constructor");
+        const Be = URL.createObjectURL(new Blob([`(${Fe})()`], {
+          type: "application/javascript"
+        }));
+        Ke = new Worker(Be), async function(ee, Me, Pe) {
+          return await new Promise(((Be, Ee) => {
+            const Ne = Me => {
+              "init" === Me.data.action ? (ee.removeEventListener("message", Ne), Be(ee)) : "error" === Me.data.action && Ee(Me.data.error || "error initializing worker")
+            };
+            ee.addEventListener("message", Ne), ee.postMessage({
+              action: "init",
+              url: Pe ? fe.f.GetBabylonScriptURL(Pe) : void 0,
+              wasmBinary: Me
+            }, [Me])
+          }))
+        }(Ke, Pe, ge.JSModuleURL).then(ee, Me)
+      })).catch(Me)
+    }))), await Ue), de = async (ee, Me) => {
+      const Pe = ee instanceof ArrayBuffer ? new Uint8Array(ee) : ee;
+      return await new Promise(((ee, Be) => {
+        ie().then((() => {
+          const fe = ke++,
+            Ee = Me => {
+              "transcode" === Me.data.action && Me.data.id === fe && (Ke.removeEventListener("message", Ee), Me.data.success ? ee(Me.data) : Be("Transcode is not supported on this device"))
+            };
+          Ke.addEventListener("message", Ee);
+          const Ne = new Uint8Array(Pe.byteLength);
+          Ne.set(new Uint8Array(Pe.buffer, Pe.byteOffset, Pe.byteLength)), Ke.postMessage({
+            action: "transcode",
+            id: fe,
+            imageData: Ne,
+            config: Me,
+            ignoreSupportedFormats: false
+          }, [Ne.buffer])
+        }), (ee => {
+          Be(ee)
+        }))
+      }))
+    }, me = (ee, Me) => {
+      let Pe = Me._gl?.TEXTURE_2D;
+      ee.isCube && (Pe = Me._gl?.TEXTURE_CUBE_MAP), Me._bindTextureDirectly(Pe, ee, !0)
+    }, Oe = (ee, Me) => {
+      const Pe = ee.xd();
+      for (let fe = 0; fe < Me.fileInfo.images.length; fe++) {
+        const Fe = Me.fileInfo.images[fe].levels[0];
+        if (ee._invertVScale = ee.invertY, -1 === Me.format || Me.format === Be.cTFRGB565)
+          if (ee.type = 10, ee.format = 4, !Pe._features.basisNeedsPOT || Math.log2(Fe.width) % 1 === 0 && Math.log2(Fe.height) % 1 === 0) ee._invertVScale = !ee.invertY, ee.width = Fe.width + 3 & -4, ee.height = Fe.height + 3 & -4, ee.samplingMode = 2, me(ee, Pe), Pe._uploadDataToTextureDirectly(ee, new Uint16Array(Fe.transcodedPixels.buffer), fe, 0, 4, !0);
+          else {
+            const Me = new Qe.b(Pe, 2);
+            ee._invertVScale = ee.invertY, Me.type = 10, Me.format = 4, Me.width = Fe.width + 3 & -4, Me.height = Fe.height + 3 & -4, me(Me, Pe), Pe._uploadDataToTextureDirectly(Me, new Uint16Array(Fe.transcodedPixels.buffer), fe, 0, 4, !0), Pe._rescaleTexture(Me, ee, Pe.scenes[0], Pe._getInternalFormat(4), (() => {
+              Pe._releaseTexture(Me), me(ee, Pe)
+            }))
+          }
+        else {
+          ee.width = Fe.width, ee.height = Fe.height, ee.generateMipMaps = Me.fileInfo.images[fe].levels.length > 1;
+          const Be = Re.GetInternalFormatFromBasisFormat(Me.format, Pe);
+          ee.format = Be, me(ee, Pe);
+          const Qe = Me.fileInfo.images[fe].levels;
+          for (let Me = 0; Me < Qe.length; Me++) {
+            const Ee = Qe[Me];
+            Pe._uploadCompressedDataToTextureDirectly(ee, Be, Ee.width, Ee.height, Ee.transcodedPixels, fe, Me)
+          }!Pe._features.basisNeedsPOT || Math.log2(ee.width) % 1 === 0 && Math.log2(ee.height) % 1 === 0 || (Ee.d.Warn("Loaded .basis texture width and height are not a power of two. Texture wrapping will be set to Texture.CLAMP_ADDRESSMODE as other modes are not supported with non power of two dimensions in webGL 1."), ee._cachedWrapU = Ne.d.CLAMP_ADDRESSMODE, ee._cachedWrapV = Ne.d.CLAMP_ADDRESSMODE)
+        }
+      }
+    }, Re = {
+      JSModuleURL: ge.JSModuleURL,
+      WasmModuleURL: ge.WasmModuleURL,
+      GetInternalFormatFromBasisFormat: (ee, Me) => {
+        let Pe;
+        switch (ee) {
+          case Be.cTFETC1:
+            Pe = 36196;
+            break;
+          case Be.cTFBC1:
+            Pe = 33776;
+            break;
+          case Be.cTFBC4:
+            Pe = 33779;
+            break;
+          case Be.cTFASTC_4x4:
+            Pe = 37808;
+            break;
+          case Be.cTFETC2:
+            Pe = 37496;
+            break;
+          case Be.cTFBC7:
+            Pe = 36492
+        }
+        if (void 0 === Pe) throw "The chosen Basis transcoder format is not currently supported";
+        return Pe
+      },
+      TranscodeAsync: de,
+      LoadTextureFromTranscodeResult: Oe
     };
-    var Nx = Ox(55327),
-      Ax = Ox(65735),
-      fx = Ox(55363),
-      Tx = Ox(55368),
-      ax = Ox(55373),
-      Px = Ox(55375),
-      zx = Ox(55383),
-      Wx = Ox(55417),
-      Yx = Ox(55410);
-    const Fx = "geometryVertexShader",
-      ux = "precision highp float;\n#include<bonesDeclaration>\n#include<bakedVertexAnimationDeclaration>\n#include<morphTargetsVertexGlobalDeclaration>\n#include<morphTargetsVertexDeclaration>[0..maxSimultaneousMorphTargets]\n#include<instancesDeclaration>\n#include<__decl__geometryVertex>\n#include<clipPlaneVertexDeclaration>\n#ifdef IRRADIANCE\n#ifdef REFLECTION\nuniform mat4 reflectionMatrix;uniform vec2 vReflectionInfos;uniform vec3 vReflectionColor;\n#ifdef USESPHERICALFROMREFLECTIONMAP\nvarying vec3 vEnvironmentIrradiance;\n#ifdef SPHERICAL_HARMONICS\nuniform vec3 vSphericalL00;uniform vec3 vSphericalL1_1;uniform vec3 vSphericalL10;uniform vec3 vSphericalL11;uniform vec3 vSphericalL2_2;uniform vec3 vSphericalL2_1;uniform vec3 vSphericalL20;uniform vec3 vSphericalL21;uniform vec3 vSphericalL22;\n#else\nuniform vec3 vSphericalX;uniform vec3 vSphericalY;uniform vec3 vSphericalZ;uniform vec3 vSphericalXX_ZZ;uniform vec3 vSphericalYY_ZZ;uniform vec3 vSphericalZZ;uniform vec3 vSphericalXY;uniform vec3 vSphericalYZ;uniform vec3 vSphericalZX;\n#endif\n#include<harmonicsFunctions>\n#endif\n#endif\n#endif\nattribute vec3 position;\n#ifdef HAS_NORMAL_ATTRIBUTE\nattribute vec3 normal;\n#endif\n#ifdef NEED_UV\nvarying vec2 vUV;\n#ifdef ALPHATEST\nuniform mat4 diffuseMatrix;\n#endif\n#ifdef BUMP\nuniform mat4 bumpMatrix;varying vec2 vBumpUV;\n#endif\n#ifdef REFLECTIVITY\nuniform mat4 reflectivityMatrix;uniform mat4 albedoMatrix;varying vec2 vReflectivityUV;varying vec2 vAlbedoUV;\n#endif\n#ifdef METALLIC_TEXTURE\nvarying vec2 vMetallicUV;uniform mat4 metallicMatrix;\n#endif\n#ifdef ROUGHNESS_TEXTURE\nvarying vec2 vRoughnessUV;uniform mat4 roughnessMatrix;\n#endif\n#ifdef SUBSURFACE_WEIGHT\nvarying vec2 vSubsurfaceWeightUV;uniform mat4 subsurfaceWeightMatrix;\n#endif\n#ifdef TRANSMISSION_WEIGHT\nvarying vec2 vTransmissionWeightUV;uniform mat4 transmissionWeightMatrix;\n#endif\n#ifdef UV1\nattribute vec2 uv;\n#endif\n#ifdef UV2\nattribute vec2 uv2;\n#endif\n#endif\n#ifdef BUMP\nvarying mat4 vWorldView;\n#endif\n#ifdef BUMP\nvarying vec3 vNormalW;\n#else\nvarying vec3 vNormalV;\n#endif\nvarying vec4 vViewPos;\n#if defined(POSITION) || defined(BUMP) || defined(IRRADIANCE)\nvarying vec3 vPositionW;\n#endif\n#if defined(VELOCITY) || defined(VELOCITY_LINEAR)\nuniform mat4 previousViewProjection;varying vec4 vCurrentPosition;varying vec4 vPreviousPosition;\n#endif\n#define CUSTOM_VERTEX_DEFINITIONS\nvoid main(void)\n{vec3 positionUpdated=position;\n#ifdef HAS_NORMAL_ATTRIBUTE\nvec3 normalUpdated=normal;\n#else\nvec3 normalUpdated=vec3(0.0,0.0,0.0);\n#endif\n#ifdef UV1\nvec2 uvUpdated=uv;\n#endif\n#ifdef UV2\nvec2 uv2Updated=uv2;\n#endif\n#include<morphTargetsVertexGlobal>\n#include<morphTargetsVertex>[0..maxSimultaneousMorphTargets]\n#include<instancesVertex>\n#if (defined(VELOCITY) || defined(VELOCITY_LINEAR)) && !defined(BONES_VELOCITY_ENABLED)\nvCurrentPosition=viewProjection*finalWorld*vec4(positionUpdated,1.0);vPreviousPosition=previousViewProjection*finalPreviousWorld*vec4(positionUpdated,1.0);\n#endif\n#include<bonesVertex>\n#include<bakedVertexAnimation>\nvec4 worldPos=vec4(finalWorld*vec4(positionUpdated,1.0));\n#ifdef BUMP\nvWorldView=view*finalWorld;mat3 normalWorld=mat3(finalWorld);vNormalW=normalize(normalWorld*normalUpdated);\n#else\n#ifdef NORMAL_WORLDSPACE\nvNormalV=normalize(vec3(finalWorld*vec4(normalUpdated,0.0)));\n#else\nvNormalV=normalize(vec3((view*finalWorld)*vec4(normalUpdated,0.0)));\n#endif\n#endif\nvViewPos=view*worldPos;\n#if (defined(VELOCITY) || defined(VELOCITY_LINEAR)) && defined(BONES_VELOCITY_ENABLED)\nvCurrentPosition=viewProjection*finalWorld*vec4(positionUpdated,1.0);\n#if NUM_BONE_INFLUENCERS>0\nmat4 previousInfluence;previousInfluence=mPreviousBones[int(matricesIndices[0])]*matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\npreviousInfluence+=mPreviousBones[int(matricesIndices[1])]*matricesWeights[1];\n#endif\n#if NUM_BONE_INFLUENCERS>2\npreviousInfluence+=mPreviousBones[int(matricesIndices[2])]*matricesWeights[2];\n#endif\n#if NUM_BONE_INFLUENCERS>3\npreviousInfluence+=mPreviousBones[int(matricesIndices[3])]*matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\npreviousInfluence+=mPreviousBones[int(matricesIndicesExtra[0])]*matricesWeightsExtra[0];\n#endif\n#if NUM_BONE_INFLUENCERS>5\npreviousInfluence+=mPreviousBones[int(matricesIndicesExtra[1])]*matricesWeightsExtra[1];\n#endif\n#if NUM_BONE_INFLUENCERS>6\npreviousInfluence+=mPreviousBones[int(matricesIndicesExtra[2])]*matricesWeightsExtra[2];\n#endif\n#if NUM_BONE_INFLUENCERS>7\npreviousInfluence+=mPreviousBones[int(matricesIndicesExtra[3])]*matricesWeightsExtra[3];\n#endif\nvPreviousPosition=previousViewProjection*finalPreviousWorld*previousInfluence*vec4(positionUpdated,1.0);\n#else\nvPreviousPosition=previousViewProjection*finalPreviousWorld*vec4(positionUpdated,1.0);\n#endif\n#endif\n#if defined(POSITION) || defined(BUMP) || defined(IRRADIANCE)\nvPositionW=worldPos.xyz/worldPos.w;\n#endif\ngl_Position=viewProjection*finalWorld*vec4(positionUpdated,1.0);\n#include<clipPlaneVertex>\n#ifdef NEED_UV\n#ifdef UV1\n#if defined(ALPHATEST) && defined(ALPHATEST_UV1)\nvUV=vec2(diffuseMatrix*vec4(uvUpdated,1.0,0.0));\n#else\nvUV=uvUpdated;\n#endif\n#ifdef BUMP_UV1\nvBumpUV=vec2(bumpMatrix*vec4(uvUpdated,1.0,0.0));\n#endif\n#ifdef REFLECTIVITY_UV1\nvReflectivityUV=vec2(reflectivityMatrix*vec4(uvUpdated,1.0,0.0));\n#else\n#ifdef METALLIC_UV1\nvMetallicUV=vec2(metallicMatrix*vec4(uvUpdated,1.0,0.0));\n#endif\n#ifdef ROUGHNESS_UV1\nvRoughnessUV=vec2(roughnessMatrix*vec4(uvUpdated,1.0,0.0));\n#endif\n#endif\n#ifdef ALBEDO_UV1\nvAlbedoUV=vec2(albedoMatrix*vec4(uvUpdated,1.0,0.0));\n#endif\n#ifdef SUBSURFACE_COLOR_UV1\nvSubsurfaceColorUV=vec2(subsurfaceColorMatrix*vec4(uvUpdated,1.0,0.0));\n#endif\n#ifdef SUBSURFACE_WEIGHT_UV1\nvSubsurfaceWeightUV=vec2(subsurfaceWeightMatrix*vec4(uvUpdated,1.0,0.0));\n#endif\n#endif\n#ifdef UV2\n#if defined(ALPHATEST) && defined(ALPHATEST_UV2)\nvUV=vec2(diffuseMatrix*vec4(uv2Updated,1.0,0.0));\n#else\nvUV=uv2Updated;\n#endif\n#ifdef BUMP_UV2\nvBumpUV=vec2(bumpMatrix*vec4(uv2Updated,1.0,0.0));\n#endif\n#ifdef REFLECTIVITY_UV2\nvReflectivityUV=vec2(reflectivityMatrix*vec4(uv2Updated,1.0,0.0));\n#else\n#ifdef METALLIC_UV2\nvMetallicUV=vec2(metallicMatrix*vec4(uv2Updated,1.0,0.0));\n#endif\n#ifdef ROUGHNESS_UV2\nvRoughnessUV=vec2(roughnessMatrix*vec4(uv2Updated,1.0,0.0));\n#endif\n#endif\n#ifdef ALBEDO_UV2\nvAlbedoUV=vec2(albedoMatrix*vec4(uv2Updated,1.0,0.0));\n#endif\n#ifdef SUBSURFACE_COLOR_UV2\nvSubsurfaceColorUV=vec2(subsurfaceColorMatrix*vec4(uv2Updated,1.0,0.0));\n#endif\n#ifdef SUBSURFACE_WEIGHT_UV2\nvSubsurfaceWeightUV=vec2(subsurfaceWeightMatrix*vec4(uv2Updated,1.0,0.0));\n#endif\n#endif\n#endif\n#include<bumpVertex>\n#ifdef IRRADIANCE\n#ifdef REFLECTION\n#ifdef USESPHERICALFROMREFLECTIONMAP\nvec3 reflectionVector=vec3(reflectionMatrix*vec4(normalUpdated,0.0)).xyz;\n#ifdef REFLECTIONMAP_OPPOSITEZ\nreflectionVector.z*=-1.0;\n#endif\nvEnvironmentIrradiance=computeEnvironmentIrradiance(reflectionVector)*vReflectionInfos.x;\n#endif\n#endif\n#endif\n}\n";
-    rx.d.ShadersStore[Fx] || (rx.d.ShadersStore[Fx] = ux);
-    const dx = [Kx.d, hx.b, cx.e, Jx.d, tx.b, ox, ix.e, jx, Nx.e, Ax.d, fx.b, Tx.b, ax.e, Px.d, zx.c, Wx.c, Yx.d];
-    for (const bx of dx) rx.d.IncludesShadersStore[bx.name] || (rx.d.IncludesShadersStore[bx.name] = bx.shader);
-    const Gx = {
-      name: Fx,
-      shader: ux
+    class ue {
+      constructor() {
+        this.supportCascades = !1
+      }
+      loadCubeData(ee, Me, Pe, Be, Ee) {
+        if (Array.isArray(ee)) return;
+        const Ne = Me.xd().getCaps(),
+          Qe = {
+            supportedCompressionFormats: {
+              etc1: !!Ne.etc1,
+              s3tc: !!Ne.s3tc,
+              pvrtc: !!Ne.pvrtc,
+              etc2: !!Ne.etc2,
+              astc: !!Ne.astc,
+              bc7: !!Ne.bptc
+            }
+          };
+        de(ee, Qe).then((ee => {
+          const Pe = ee.fileInfo.images[0].levels.length > 1 && Me.generateMipMaps;
+          Oe(Me, ee), Me.xd()._setCubeMapTextureParams(Me, Pe), Me.isReady = !0, Me.onLoadedObservable.notifyObservers(Me), Me.onLoadedObservable.clear(), Be && Be()
+        })).catch((ee => {
+          fe.f.Warn("Failed to transcode Basis file, transcoding may not be supported on this device"), Me.isReady = !0, Ee && Ee(ee)
+        }))
+      }
+      loadData(ee, Me, Pe) {
+        const Be = Me.xd().getCaps(),
+          Ee = {
+            supportedCompressionFormats: {
+              etc1: !!Be.etc1,
+              s3tc: !!Be.s3tc,
+              pvrtc: !!Be.pvrtc,
+              etc2: !!Be.etc2,
+              astc: !!Be.astc,
+              bc7: !!Be.bptc
+            }
+          };
+        de(ee, Ee).then((ee => {
+          const Be = ee.fileInfo.images[0].levels[0],
+            fe = ee.fileInfo.images[0].levels.length > 1 && Me.generateMipMaps;
+          Pe(Be.width, Be.height, fe, -1 !== ee.format, (() => {
+            Oe(Me, ee)
+          }))
+        })).catch((ee => {
+          fe.f.Warn("Failed to transcode Basis file, transcoding may not be supported on this device"), fe.f.Warn(`Failed to transcode Basis file: ${ee}`), Pe(0, 0, !1, !1, (() => {}), !0)
+        }))
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const ee in modules) Object.freeze(modules[ee]);

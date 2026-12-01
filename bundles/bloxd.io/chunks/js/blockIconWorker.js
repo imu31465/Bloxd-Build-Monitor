@@ -1,329 +1,329 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var xx = __webpack_require__.u,
-        Hx = __webpack_require__.e,
-        Ox = {},
-        rx = {};
-      __webpack_require__.u = function(Hx) {
-        return xx(Hx) + (Ox.hasOwnProperty(Hx) ? "?" + Ox[Hx] : "")
-      }, __webpack_require__.e = function(Kx) {
-        return Hx(Kx).catch((function(Hx) {
-          var hx = rx.hasOwnProperty(Kx) ? rx[Kx] : 4;
-          if (hx < 1) {
-            var cx = xx(Kx);
-            if (Hx.message = "Loading chunk " + Kx + " failed after 4 retries.\n(" + cx + ")", Hx.request = cx, Ox[Kx] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete rx[Kx]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === Hx.code) {
-              var Jx = __webpack_require__.miniCssF(Kx);
-              Hx.message = Hx.message.replace("Loading chunk", "Loading CSS chunk").replace(cx, Jx), Hx.request = Jx
+      var ee = __webpack_require__.u,
+        Me = __webpack_require__.e,
+        Pe = {},
+        Be = {};
+      __webpack_require__.u = function(Me) {
+        return ee(Me) + (Pe.hasOwnProperty(Me) ? "?" + Pe[Me] : "")
+      }, __webpack_require__.e = function(fe) {
+        return Me(fe).catch((function(Me) {
+          var Ee = Be.hasOwnProperty(fe) ? Be[fe] : 4;
+          if (Ee < 1) {
+            var Ne = ee(fe);
+            if (Me.message = "Loading chunk " + fe + " failed after 4 retries.\n(" + Ne + ")", Me.request = Ne, Pe[fe] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete Be[fe]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === Me.code) {
+              var Qe = __webpack_require__.miniCssF(fe);
+              Me.message = Me.message.replace("Loading chunk", "Loading CSS chunk").replace(Ne, Qe), Me.request = Qe
             }
-            throw Hx
+            throw Me
           }
-          return new Promise((function(xx) {
-            var Hx = 4 - hx + 1;
+          return new Promise((function(ee) {
+            var Me = 4 - Ee + 1;
             setTimeout((function() {
-              var Hx = "cache-bust=" + Date.now();
-              Ox[Kx] = Hx, rx[Kx] = hx - 1, xx(__webpack_require__.e(Kx))
-            }), function(xx) {
-              return 500 * Math.pow(2, xx)
-            }(Hx))
+              var Me = "cache-bust=" + Date.now();
+              Pe[fe] = Me, Be[fe] = Ee - 1, ee(__webpack_require__.e(fe))
+            }), function(ee) {
+              return 500 * Math.pow(2, ee)
+            }(Me))
           }))
         }))
       }
     }
   })();
-  const xx = Math.SQRT1_2,
-    Hx = Math.SQRT1_2 / 2,
-    Ox = Math.sqrt(3) / 2,
-    rx = 2 * xx,
-    Kx = 2 * Hx + Ox;
+  const ee = Math.SQRT1_2,
+    Me = Math.SQRT1_2 / 2,
+    Pe = Math.sqrt(3) / 2,
+    Be = 2 * ee,
+    fe = 2 * Me + Pe;
 
-  function hx(Hx, Ox) {
-    const rx = Ox > 0 ? Ox + 1 : 0,
-      hx = .6 * Hx - Ox / xx;
-    return Math.max(0, Math.min(hx, (Hx - 2 * rx) / Kx))
+  function Ee(Me, Pe) {
+    const Be = Pe > 0 ? Pe + 1 : 0,
+      Ee = .6 * Me - Pe / ee;
+    return Math.max(0, Math.min(Ee, (Me - 2 * Be) / fe))
   }
-  const cx = [15, 15, 15],
-    Jx = {
+  const Ne = [15, 15, 15],
+    Qe = {
       top: 1,
       left: .85,
       right: .7
     };
 
-  function tx(xx, Hx, Ox, cx) {
+  function Fe(ee, Me, Pe, Ne) {
     const {
-      vertices: Jx,
-      uvs: tx,
-      indices: Sx,
-      shades: Dx
-    } = xx, ix = function(xx, Hx) {
-      const Ox = hx(xx, Hx),
-        cx = rx * Ox,
-        Jx = Kx * Ox;
+      vertices: Qe,
+      uvs: Fe,
+      indices: ge,
+      shades: Ue
+    } = ee, ke = function(ee, Me) {
+      const Pe = Ee(ee, Me),
+        Ne = Be * Pe,
+        Qe = fe * Pe;
       return {
-        left: (xx - cx) / 2,
-        top: (xx - Jx) / 2,
-        width: cx,
-        height: Jx
+        left: (ee - Ne) / 2,
+        top: (ee - Qe) / 2,
+        width: Ne,
+        height: Qe
       }
-    }(Ox, cx), Xx = new Float32Array(Jx.length);
-    for (let rx = 0; rx < Jx.length; rx += 3) Xx[rx] = ix.left + Jx[rx] * ix.width, Xx[rx + 1] = ix.top + Jx[rx + 1] * ix.height, Xx[rx + 2] = Jx[rx + 2];
-    const Ix = new Float32Array(Ox * Ox).fill(-1 / 0),
-      jx = new Uint8ClampedArray(Ox * Ox * 4),
-      Nx = 255 * xx.alphaCutoff;
-    for (let rx = 0; rx < Sx.length; rx += 3) {
-      const [xx, Kx, hx] = [Sx[rx], Sx[rx + 1], Sx[rx + 2]], [cx, Jx, ox] = [3 * xx, 3 * Kx, 3 * hx], [ix, Ax, fx, Tx, ax, Px] = [Xx[cx], Xx[cx + 1], Xx[Jx], Xx[Jx + 1], Xx[ox], Xx[ox + 1]], zx = (fx - ix) * (Px - Ax) - (ax - ix) * (Tx - Ax);
-      if (Math.abs(zx) < 1e-9) continue;
-      const Wx = Dx[rx / 3],
-        [Yx, Fx, ux, dx, Gx, bx] = [tx[2 * xx], tx[2 * xx + 1], tx[2 * Kx], tx[2 * Kx + 1], tx[2 * hx], tx[2 * hx + 1]],
-        Mx = Math.max(0, Math.floor(Math.min(ix, fx, ax))),
-        Qx = Math.min(Ox - 1, Math.ceil(Math.max(ix, fx, ax))),
-        mx = Math.max(0, Math.floor(Math.min(Ax, Tx, Px))),
-        sx = Math.min(Ox - 1, Math.ceil(Math.max(Ax, Tx, Px)));
-      for (let rx = mx; rx <= sx; rx++)
-        for (let xx = Mx; xx <= Qx; xx++) {
-          const [Kx, hx] = [xx + .5, rx + .5], tx = ((Kx - ix) * (Px - Ax) - (ax - ix) * (hx - Ax)) / zx, Sx = ((fx - ix) * (hx - Ax) - (Kx - ix) * (Tx - Ax)) / zx, Dx = 1 - tx - Sx;
-          if (Dx < 0 || tx < 0 || Sx < 0) continue;
-          const Mx = Dx * Xx[cx + 2] + tx * Xx[Jx + 2] + Sx * Xx[ox + 2],
-            Qx = rx * Ox + xx;
-          if (Mx <= Ix[Qx]) continue;
-          const mx = Math.max(0, Math.min(Hx.width - 1, Math.floor((Dx * Yx + tx * ux + Sx * Gx) * Hx.width))),
-            sx = 4 * (Math.max(0, Math.min(Hx.height - 1, Math.floor((Dx * Fx + tx * dx + Sx * bx) * Hx.height))) * Hx.width + mx);
-          Hx.pixels[sx + 3] < Nx || (Ix[Qx] = Mx, jx[4 * Qx] = Hx.pixels[sx] * Wx, jx[4 * Qx + 1] = Hx.pixels[sx + 1] * Wx, jx[4 * Qx + 2] = Hx.pixels[sx + 2] * Wx, jx[4 * Qx + 3] = 255)
+    }(Pe, Ne), ie = new Float32Array(Qe.length);
+    for (let Be = 0; Be < Qe.length; Be += 3) ie[Be] = ke.left + Qe[Be] * ke.width, ie[Be + 1] = ke.top + Qe[Be + 1] * ke.height, ie[Be + 2] = Qe[Be + 2];
+    const de = new Float32Array(Pe * Pe).fill(-1 / 0),
+      me = new Uint8ClampedArray(Pe * Pe * 4),
+      Oe = 255 * ee.alphaCutoff;
+    for (let Be = 0; Be < ge.length; Be += 3) {
+      const [ee, fe, Ee] = [ge[Be], ge[Be + 1], ge[Be + 2]], [Ne, Qe, Ke] = [3 * ee, 3 * fe, 3 * Ee], [ke, Re, ue, Ze, Se, re] = [ie[Ne], ie[Ne + 1], ie[Qe], ie[Qe + 1], ie[Ke], ie[Ke + 1]], Ie = (ue - ke) * (re - Re) - (Se - ke) * (Ze - Re);
+      if (Math.abs(Ie) < 1e-9) continue;
+      const De = Ue[Be / 3],
+        [be, ve, ne, Ae, ae, oe] = [Fe[2 * ee], Fe[2 * ee + 1], Fe[2 * fe], Fe[2 * fe + 1], Fe[2 * Ee], Fe[2 * Ee + 1]],
+        we = Math.max(0, Math.floor(Math.min(ke, ue, Se))),
+        Je = Math.min(Pe - 1, Math.ceil(Math.max(ke, ue, Se))),
+        Xe = Math.max(0, Math.floor(Math.min(Re, Ze, re))),
+        le = Math.min(Pe - 1, Math.ceil(Math.max(Re, Ze, re)));
+      for (let Be = Xe; Be <= le; Be++)
+        for (let ee = we; ee <= Je; ee++) {
+          const [fe, Ee] = [ee + .5, Be + .5], Fe = ((fe - ke) * (re - Re) - (Se - ke) * (Ee - Re)) / Ie, ge = ((ue - ke) * (Ee - Re) - (fe - ke) * (Ze - Re)) / Ie, Ue = 1 - Fe - ge;
+          if (Ue < 0 || Fe < 0 || ge < 0) continue;
+          const we = Ue * ie[Ne + 2] + Fe * ie[Qe + 2] + ge * ie[Ke + 2],
+            Je = Be * Pe + ee;
+          if (we <= de[Je]) continue;
+          const Xe = Math.max(0, Math.min(Me.width - 1, Math.floor((Ue * be + Fe * ne + ge * ae) * Me.width))),
+            le = 4 * (Math.max(0, Math.min(Me.height - 1, Math.floor((Ue * ve + Fe * Ae + ge * oe) * Me.height))) * Me.width + Xe);
+          Me.pixels[le + 3] < Oe || (de[Je] = we, me[4 * Je] = Me.pixels[le] * De, me[4 * Je + 1] = Me.pixels[le + 1] * De, me[4 * Je + 2] = Me.pixels[le + 2] * De, me[4 * Je + 3] = 255)
         }
     }
-    return ox(jx, Ox, cx), jx
+    return Ke(me, Pe, Ne), me
   }
-  let Sx = NaN,
-    Dx = new Int32Array(0);
+  let ge = NaN,
+    Ue = new Int32Array(0);
 
-  function ox(xx, Hx, Ox) {
-    let rx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Hx => 0 !== xx[4 * Hx + 3];
-    const Kx = new Uint8Array(Hx * Hx);
-    for (let cx = 0; cx < Hx * Hx; cx++) Kx[cx] = rx(cx) ? 1 : 0;
-    const hx = (xx, Ox) => xx >= 0 && Ox >= 0 && xx < Hx && Ox < Hx && 0 === Kx[Ox * Hx + xx],
-      Jx = new Float32Array(Hx * Hx).fill(1 / 0),
-      tx = function(xx) {
-        if (xx !== Sx) {
-          const Hx = Math.ceil(xx + 1),
-            Ox = [];
-          for (let rx = -Hx; rx <= Hx; rx++)
-            for (let Kx = -Hx; Kx <= Hx; Kx++) {
-              const Hx = Kx * Kx + rx * rx;
-              Hx > 0 && Hx < (xx + 1) ** 2 && Ox.push(Kx, rx, Hx)
+  function Ke(ee, Me, Pe) {
+    let Be = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Me => 0 !== ee[4 * Me + 3];
+    const fe = new Uint8Array(Me * Me);
+    for (let Ne = 0; Ne < Me * Me; Ne++) fe[Ne] = Be(Ne) ? 1 : 0;
+    const Ee = (ee, Pe) => ee >= 0 && Pe >= 0 && ee < Me && Pe < Me && 0 === fe[Pe * Me + ee],
+      Qe = new Float32Array(Me * Me).fill(1 / 0),
+      Fe = function(ee) {
+        if (ee !== ge) {
+          const Me = Math.ceil(ee + 1),
+            Pe = [];
+          for (let Be = -Me; Be <= Me; Be++)
+            for (let fe = -Me; fe <= Me; fe++) {
+              const Me = fe * fe + Be * Be;
+              Me > 0 && Me < (ee + 1) ** 2 && Pe.push(fe, Be, Me)
             }
-          Sx = xx, Dx = Int32Array.from(Ox)
+          ge = ee, Ue = Int32Array.from(Pe)
         }
-        return Dx
-      }(Ox);
-    for (let cx = 0; cx < Hx; cx++)
-      for (let xx = 0; xx < Hx; xx++) {
-        if (1 === Kx[cx * Hx + xx] && (hx(xx - 1, cx) || hx(xx + 1, cx) || hx(xx, cx - 1) || hx(xx, cx + 1)))
-          for (let Ox = 0; Ox < tx.length; Ox += 3) {
-            const rx = xx + tx[Ox],
-              Kx = cx + tx[Ox + 1];
-            if (rx >= 0 && Kx >= 0 && rx < Hx && Kx < Hx) {
-              const xx = Kx * Hx + rx;
-              Jx[xx] = Math.min(Jx[xx], tx[Ox + 2])
+        return Ue
+      }(Pe);
+    for (let Ne = 0; Ne < Me; Ne++)
+      for (let ee = 0; ee < Me; ee++) {
+        if (1 === fe[Ne * Me + ee] && (Ee(ee - 1, Ne) || Ee(ee + 1, Ne) || Ee(ee, Ne - 1) || Ee(ee, Ne + 1)))
+          for (let Pe = 0; Pe < Fe.length; Pe += 3) {
+            const Be = ee + Fe[Pe],
+              fe = Ne + Fe[Pe + 1];
+            if (Be >= 0 && fe >= 0 && Be < Me && fe < Me) {
+              const ee = fe * Me + Be;
+              Qe[ee] = Math.min(Qe[ee], Fe[Pe + 2])
             }
           }
       }
-    for (let Sx = 0; Sx < Hx * Hx; Sx++) 1 !== Kx[Sx] && Jx[Sx] !== 1 / 0 && (xx.set(cx, 4 * Sx), xx[4 * Sx + 3] = Math.round(255 * Math.min(1, Ox + 1 - Math.sqrt(Jx[Sx]))))
+    for (let ge = 0; ge < Me * Me; ge++) 1 !== fe[ge] && Qe[ge] !== 1 / 0 && (ee.set(Ne, 4 * ge), ee[4 * ge + 3] = Math.round(255 * Math.min(1, Pe + 1 - Math.sqrt(Qe[ge]))))
   }
-  const ix = {
+  const ke = {
       boxes: [
         [0, 0, 0, 1, 1, 1]
       ],
       cropFaces: !1
     },
-    Xx = {
+    ie = {
       boxes: [
         [0, 0, 0, 1, .5, 1]
       ],
       cropFaces: !1
     },
-    Ix = {
+    de = {
       boxes: [
         [0, 0, 0, 1, .5, 1],
         [0, .5, 0, .5, 1, 1]
       ],
       cropFaces: !0
     };
-  const jx = 1e-6;
+  const me = 1e-6;
 
-  function Nx(xx, Hx, Ox, rx) {
+  function Oe(ee, Me, Pe, Be) {
     let {
-      origin: Kx,
-      across: hx,
-      down: cx,
-      texture: Jx,
-      rect: [tx, Sx, Dx, ox],
-      shade: ix
-    } = rx;
-    const Xx = hx.x * cx.y - hx.y * cx.x;
-    if (Math.abs(Xx) < 1e-9) return;
-    const Ix = [Kx.x, Kx.x + hx.x, Kx.x + cx.x, Kx.x + hx.x + cx.x],
-      Nx = [Kx.y, Kx.y + hx.y, Kx.y + cx.y, Kx.y + hx.y + cx.y],
-      Ax = Math.max(0, Math.floor(Math.min(...Ix))),
-      fx = Math.min(Ox - 1, Math.ceil(Math.max(...Ix))),
-      Tx = Math.max(0, Math.floor(Math.min(...Nx))),
-      ax = Math.min(Ox - 1, Math.ceil(Math.max(...Nx)));
-    for (let Px = Tx; Px <= ax; Px++)
-      for (let rx = Ax; rx <= fx; rx++) {
-        const Ix = rx + .5 - Kx.x,
-          Nx = Px + .5 - Kx.y,
-          Ax = (Ix * cx.y - Nx * cx.x) / Xx,
-          fx = (hx.x * Nx - hx.y * Ix) / Xx;
-        if (Ax < -jx || Ax > 1 + jx || fx < -jx || fx > 1 + jx) continue;
-        const Tx = Px * Ox + rx;
-        Hx[Tx] = 1;
-        const ax = tx + Math.min(Math.max(Ax, 0), 1) * (Dx - tx),
-          zx = Sx + Math.min(Math.max(fx, 0), 1) * (ox - Sx),
-          Wx = Math.min(Jx.width - 1, Math.floor(ax * Jx.width)),
-          Yx = 4 * (Math.min(Jx.height - 1, Math.floor(zx * Jx.height)) * Jx.width + Wx),
-          Fx = Jx.pixels[Yx + 3] / 255;
-        if (0 === Fx) continue;
-        const ux = 4 * Tx,
-          dx = xx[ux + 3] / 255 * (1 - Fx),
-          Gx = Fx + dx;
-        for (let Hx = 0; Hx < 3; Hx++) xx[ux + Hx] = (Jx.pixels[Yx + Hx] * ix * Fx + xx[ux + Hx] * dx) / Gx;
-        xx[ux + 3] = 255 * Gx
+      origin: fe,
+      across: Ee,
+      down: Ne,
+      texture: Qe,
+      rect: [Fe, ge, Ue, Ke],
+      shade: ke
+    } = Be;
+    const ie = Ee.x * Ne.y - Ee.y * Ne.x;
+    if (Math.abs(ie) < 1e-9) return;
+    const de = [fe.x, fe.x + Ee.x, fe.x + Ne.x, fe.x + Ee.x + Ne.x],
+      Oe = [fe.y, fe.y + Ee.y, fe.y + Ne.y, fe.y + Ee.y + Ne.y],
+      Re = Math.max(0, Math.floor(Math.min(...de))),
+      ue = Math.min(Pe - 1, Math.ceil(Math.max(...de))),
+      Ze = Math.max(0, Math.floor(Math.min(...Oe))),
+      Se = Math.min(Pe - 1, Math.ceil(Math.max(...Oe)));
+    for (let re = Ze; re <= Se; re++)
+      for (let Be = Re; Be <= ue; Be++) {
+        const de = Be + .5 - fe.x,
+          Oe = re + .5 - fe.y,
+          Re = (de * Ne.y - Oe * Ne.x) / ie,
+          ue = (Ee.x * Oe - Ee.y * de) / ie;
+        if (Re < -me || Re > 1 + me || ue < -me || ue > 1 + me) continue;
+        const Ze = re * Pe + Be;
+        Me[Ze] = 1;
+        const Se = Fe + Math.min(Math.max(Re, 0), 1) * (Ue - Fe),
+          Ie = ge + Math.min(Math.max(ue, 0), 1) * (Ke - ge),
+          De = Math.min(Qe.width - 1, Math.floor(Se * Qe.width)),
+          be = 4 * (Math.min(Qe.height - 1, Math.floor(Ie * Qe.height)) * Qe.width + De),
+          ve = Qe.pixels[be + 3] / 255;
+        if (0 === ve) continue;
+        const ne = 4 * Ze,
+          Ae = ee[ne + 3] / 255 * (1 - ve),
+          ae = ve + Ae;
+        for (let Me = 0; Me < 3; Me++) ee[ne + Me] = (Qe.pixels[be + Me] * ke * ve + ee[ne + Me] * Ae) / ae;
+        ee[ne + 3] = 255 * ae
       }
   }
 
-  function Ax(xx, Hx, Ox) {
-    const rx = xx.get(Hx);
-    if (void 0 === rx) throw new Error(`no ${Ox} was sent for ${Hx.slice(0,100)}`);
-    return rx
+  function Re(ee, Me, Pe) {
+    const Be = ee.get(Me);
+    if (void 0 === Be) throw new Error(`no ${Pe} was sent for ${Me.slice(0,100)}`);
+    return Be
   }
-  const fx = {
-      pixelsOf(xx) {
-        const Hx = new OffscreenCanvas(xx.width, xx.height),
-          Ox = Hx.getContext("2d");
-        if (!Ox) throw new Error("no 2D context");
-        return Ox.drawImage(xx, 0, 0), xx.close(), {
-          width: Hx.width,
-          height: Hx.height,
-          pixels: Ox.getImageData(0, 0, Hx.width, Hx.height).data
+  const ue = {
+      pixelsOf(ee) {
+        const Me = new OffscreenCanvas(ee.width, ee.height),
+          Pe = Me.getContext("2d");
+        if (!Pe) throw new Error("no 2D context");
+        return Pe.drawImage(ee, 0, 0), ee.close(), {
+          width: Me.width,
+          height: Me.height,
+          pixels: Pe.getImageData(0, 0, Me.width, Me.height).data
         }
       },
-      async encode(xx, Hx) {
-        const Ox = new OffscreenCanvas(Hx, Hx),
-          rx = Ox.getContext("2d");
-        if (!rx) throw new Error("no 2D context");
-        rx.putImageData(new ImageData(xx, Hx, Hx), 0, 0);
-        const Kx = await Ox.convertToBlob();
-        return new Promise(((xx, Hx) => {
-          const Ox = new FileReader;
-          Ox.onload = () => {
-            xx(Ox.result)
-          }, Ox.onerror = () => {
-            var xx;
-            Hx(null !== (xx = Ox.error) && void 0 !== xx ? xx : new Error("the icon did not encode"))
-          }, Ox.readAsDataURL(Kx)
+      async encode(ee, Me) {
+        const Pe = new OffscreenCanvas(Me, Me),
+          Be = Pe.getContext("2d");
+        if (!Be) throw new Error("no 2D context");
+        Be.putImageData(new ImageData(ee, Me, Me), 0, 0);
+        const fe = await Pe.convertToBlob();
+        return new Promise(((ee, Me) => {
+          const Pe = new FileReader;
+          Pe.onload = () => {
+            ee(Pe.result)
+          }, Pe.onerror = () => {
+            var ee;
+            Me(null !== (ee = Pe.error) && void 0 !== ee ? ee : new Error("the icon did not encode"))
+          }, Pe.readAsDataURL(fe)
         }))
       }
     },
-    Tx = globalThis.WorkerGlobalScope;
-  void 0 !== Tx && globalThis instanceof Tx && function(rx, Kx) {
-    const cx = new Map,
-      Sx = new Map,
-      Dx = (xx, Hx, Ox) => {
+    Ze = globalThis.WorkerGlobalScope;
+  void 0 !== Ze && globalThis instanceof Ze && function(Be, fe) {
+    const Ne = new Map,
+      ge = new Map,
+      Ue = (ee, Me, Pe) => {
         (async () => {
           try {
-            rx.postMessage({
+            Be.postMessage({
               type: "drawn",
-              id: xx,
-              url: await Kx.encode(Ox(), Hx)
+              id: ee,
+              url: await fe.encode(Pe(), Me)
             })
-          } catch (hx) {
-            rx.postMessage({
+          } catch (Ee) {
+            Be.postMessage({
               type: "failed",
-              message: String(hx)
+              message: String(Ee)
             })
           }
         })()
       };
-    rx.onmessage = rx => {
+    Be.onmessage = Be => {
       let {
-        data: jx
-      } = rx;
-      if ("texture" === jx.type) cx.set(jx.url, Kx.pixelsOf(jx.bitmap));
-      else if ("model" === jx.type) Sx.set(jx.name, {
-        geometry: jx.geometry,
-        texture: Kx.pixelsOf(jx.bitmap)
+        data: me
+      } = Be;
+      if ("texture" === me.type) Ne.set(me.url, fe.pixelsOf(me.bitmap));
+      else if ("model" === me.type) ge.set(me.name, {
+        geometry: me.geometry,
+        texture: fe.pixelsOf(me.bitmap)
       });
-      else if ("draw" === jx.type) {
+      else if ("draw" === me.type) {
         const {
-          id: rx,
-          top: Kx,
-          left: tx,
-          right: Sx,
-          itemType: fx,
-          size: Tx,
-          outlineWidth: ax
-        } = jx;
-        Dx(rx, Tx, (() => function(rx, Kx, cx, tx) {
-          const Sx = hx(cx, tx),
-            Dx = Sx * xx,
-            ix = Sx * Hx,
-            Xx = Sx * Ox,
-            Ix = Math.max(...Kx.boxes.map((xx => xx[4]))),
-            jx = cx / 2,
-            Ax = ix + (cx - ix - ix - Ix * Xx) / 2,
-            fx = (xx, Hx, Ox) => ({
-              x: jx + (xx - Ox) * Dx,
-              y: Ax - ix + (xx + Ox) * ix + (Ix - Hx) * Xx
+          id: Be,
+          top: fe,
+          left: Fe,
+          right: ge,
+          itemType: ue,
+          size: Ze,
+          outlineWidth: Se
+        } = me;
+        Ue(Be, Ze, (() => function(Be, fe, Ne, Fe) {
+          const ge = Ee(Ne, Fe),
+            Ue = ge * ee,
+            ke = ge * Me,
+            ie = ge * Pe,
+            de = Math.max(...fe.boxes.map((ee => ee[4]))),
+            me = Ne / 2,
+            Re = ke + (Ne - ke - ke - de * ie) / 2,
+            ue = (ee, Me, Pe) => ({
+              x: me + (ee - Pe) * Ue,
+              y: Re - ke + (ee + Pe) * ke + (de - Me) * ie
             }),
-            Tx = (xx, Hx, Ox, rx, hx, cx) => ({
-              origin: xx,
+            Ze = (ee, Me, Pe, Be, Ee, Ne) => ({
+              origin: ee,
               across: {
-                x: Hx.x - xx.x,
-                y: Hx.y - xx.y
+                x: Me.x - ee.x,
+                y: Me.y - ee.y
               },
               down: {
-                x: Ox.x - xx.x,
-                y: Ox.y - xx.y
+                x: Pe.x - ee.x,
+                y: Pe.y - ee.y
               },
-              texture: rx,
-              rect: Kx.cropFaces ? hx : [0, 0, 1, 1],
-              shade: cx
+              texture: Be,
+              rect: fe.cropFaces ? Ee : [0, 0, 1, 1],
+              shade: Ne
             }),
-            ax = new Uint8ClampedArray(cx * cx * 4),
-            Px = new Uint8Array(cx * cx),
-            zx = Jx;
-          for (const [xx, Hx, Ox, hx, Jx, ox] of Kx.boxes) {
-            const Kx = Tx(fx(hx, Jx, ox), fx(hx, Jx, Ox), fx(hx, Hx, ox), rx.right, [1 - ox, 1 - Jx, 1 - Ox, 1 - Hx], zx.right),
-              tx = Tx(fx(xx, Jx, ox), fx(hx, Jx, ox), fx(xx, Hx, ox), rx.left, [xx, 1 - Jx, hx, 1 - Hx], zx.left),
-              Sx = Tx(fx(xx, Jx, Ox), fx(hx, Jx, Ox), fx(xx, Jx, ox), rx.top, [xx, Ox, hx, ox], zx.top);
-            for (const xx of [Kx, tx, Sx]) Nx(ax, Px, cx, xx)
+            Se = new Uint8ClampedArray(Ne * Ne * 4),
+            re = new Uint8Array(Ne * Ne),
+            Ie = Qe;
+          for (const [ee, Me, Pe, Ee, Qe, Ke] of fe.boxes) {
+            const fe = Ze(ue(Ee, Qe, Ke), ue(Ee, Qe, Pe), ue(Ee, Me, Ke), Be.right, [1 - Ke, 1 - Qe, 1 - Pe, 1 - Me], Ie.right),
+              Fe = Ze(ue(ee, Qe, Ke), ue(Ee, Qe, Ke), ue(ee, Me, Ke), Be.left, [ee, 1 - Qe, Ee, 1 - Me], Ie.left),
+              ge = Ze(ue(ee, Qe, Pe), ue(Ee, Qe, Pe), ue(ee, Qe, Ke), Be.top, [ee, Pe, Ee, Ke], Ie.top);
+            for (const ee of [fe, Fe, ge]) Oe(Se, re, Ne, ee)
           }
-          return ox(ax, cx, tx, (xx => 1 === Px[xx])), ax
+          return Ke(Se, Ne, Fe, (ee => 1 === re[ee])), Se
         }({
-          top: Ax(cx, Kx, "texture"),
-          left: Ax(cx, tx, "texture"),
-          right: Ax(cx, Sx, "texture")
-        }, function(xx) {
-          return "SlabBlock" === xx ? Xx : "StairsBlock" === xx ? Ix : ix
-        }(fx), Tx, ax)))
+          top: Re(Ne, fe, "texture"),
+          left: Re(Ne, Fe, "texture"),
+          right: Re(Ne, ge, "texture")
+        }, function(ee) {
+          return "SlabBlock" === ee ? ie : "StairsBlock" === ee ? de : ke
+        }(ue), Ze, Se)))
       } else {
         const {
-          id: xx,
-          name: Hx,
-          size: Ox,
-          outlineWidth: rx
-        } = jx;
-        Dx(xx, Ox, (() => {
+          id: ee,
+          name: Me,
+          size: Pe,
+          outlineWidth: Be
+        } = me;
+        Ue(ee, Pe, (() => {
           const {
-            geometry: xx,
-            texture: Kx
-          } = Ax(Sx, Hx, "model");
-          return tx(xx, Kx, Ox, rx)
+            geometry: ee,
+            texture: fe
+          } = Re(ge, Me, "model");
+          return Fe(ee, fe, Pe, Be)
         }))
       }
-    }, rx.postMessage({
+    }, Be.postMessage({
       type: "started"
     })
-  }(globalThis, fx)
+  }(globalThis, ue)
 })();

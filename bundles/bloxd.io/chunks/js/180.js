@@ -1,2311 +1,3670 @@
 export const id = 180;
 export const ids = [180];
 export const modules = {
-  10309: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => Jx,
-      d: () => Sx,
-      g: () => ox,
-      i: () => Dx,
-      m: () => tx,
-      o: () => Xx
+  10326: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      b: () => Qe
     });
-    var rx = Ox(21),
-      Kx = Ox(2407),
-      hx = Ox(1723),
-      cx = Ox(1703);
-    const Jx = xx => {
-        var Hx, Ox;
-        return (0, cx.j)() && null !== (Hx = null === (Ox = (0, hx.h)()) || void 0 === Ox ? void 0 : Ox.getGlyphForNoaAction(xx)) && void 0 !== Hx ? Hx : null
-      },
-      tx = "controllerGlyph:",
-      Sx = xx => {
-        var Hx, Ox;
-        return null !== (Hx = null === (Ox = (0, hx.h)()) || void 0 === Ox ? void 0 : Ox.getPadGlyphIconName(xx)) && void 0 !== Hx ? Hx : `${tx}xbox/${xx}`
-      },
-      Dx = xx => xx.startsWith(tx),
-      ox = xx => {
-        var Hx, Ox;
-        return Dx(xx) && null !== (Hx = null === (Ox = (0, hx.h)()) || void 0 === Ox ? void 0 : Ox.getPadGlyphIconUrl(xx)) && void 0 !== Hx ? Hx : null
-      },
-      ix = ["customBindingsChanged", "appManagerUpdated|isTouchScreen", cx.d, Kx.e, Kx.d],
-      Xx = xx => {
-        const Hx = ix.map((Hx => rx.j.subscribe(Hx, xx)));
-        return () => {
-          for (const xx of Hx) rx.j.unsubscribe(xx)
-        }
-      }
-  },
-  43712: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => Xx,
-      e: () => Sx,
-      f: () => ox,
-      g: () => Dx,
-      k: () => ix
-    });
-    var rx = Ox(1399),
-      Kx = Ox(3316),
-      hx = Ox(39515),
-      cx = Ox(39892);
-    class Jx {
-      constructor(xx, Hx) {
-        this.pose = xx, this.nodes = void 0, this.nodes = xx.boneNames.map((xx => Hx.get(xx)))
-      }
-      write(xx) {
-        this.pose.pose(xx), (0, cx.q)(this.pose, this.nodes)
-      }
-    }
+    var Be = Pe(24),
+      fe = Pe(1355),
+      Ee = Pe(6159),
+      Ne = Pe(1456);
 
-    function tx(xx) {
-      xx.unfreezeWorldMatrix();
-      for (const Hx of xx.getChildren()) tx(Hx)
-    }
-    async function Sx(xx, Hx, Ox, rx) {
+    function Qe(ee) {
       let {
-        keepTransforms: Kx,
-        backFaceCulling: cx
-      } = rx;
-      const Jx = await (0, hx.q)(Hx, xx),
-        Sx = (0, hx.i)(null !== Ox && void 0 !== Ox ? Ox : Hx, xx, void 0, cx);
-      (0, hx.s)(Jx, Sx, {
-        keepTransforms: Kx,
-        backFaceCulling: cx,
-        onProcessedMesh: Hx => {
-          xx.Khx(Hx, !1), Hx.isVisible = !1
-        }
-      });
-      for (const hx of Jx.rootNodes) tx(hx);
-      return Jx
-    }
-
-    function Dx(xx, Hx) {
-      for (const Ox of [xx, ...xx.getChildMeshes()]) "isVisible" in Ox && (Ox.isVisible = Hx)
-    }
-
-    function ox(xx) {
-      const Hx = new Map;
-      for (const Ox of xx.getNodes()) Hx.set(Ox.name, Ox);
-      return Hx
-    }
-
-    function ix(xx, Hx, Ox, rx) {
-      Dx(xx, !0), (0, hx.u)(xx, Hx.overlayColour), Ox.attachTransformNode(xx, rx, Ox.getNamedNode(rx, Hx.destNode))
-    }
-    class Xx {
-      constructor(xx, Hx, Ox) {
-        this.oN = xx, this.thinInstMgr = Hx, this.KV = Ox, this.modelCache = {}, this.attachmentsByType = {}, this.shownBones = [], this.cosmeticNames = {}
-      }
-      loadModel(xx, Hx, Ox) {
-        const rx = (0, hx.m)(xx, Hx);
-        return rx in this.modelCache || (this.modelCache[rx] = (async () => {
-          try {
-            const rx = ox(await Sx(this.oN, xx, Hx, {
-                keepTransforms: void 0 !== Ox,
-                backFaceCulling: !1
-              })),
-              Kx = void 0 === Ox ? null : (0, cx.k)(Ox, (xx => {
-                const Hx = rx.get(xx);
-                return Hx ? (0, cx.j)(Hx) : null
-              }));
-            return {
-              nodesByName: rx,
-              bones: null === Kx ? null : new Jx(Kx, rx)
-            }
-          } catch (Kx) {
-            throw delete this.modelCache[rx], console.error(`Failed to load preview attachment ${rx}:`, Kx), Kx
-          }
-        })()), this.modelCache[rx]
-      }
-      async update(xx, Hx) {
-        var Ox;
-        const {
-          thinInstMgr: hx,
-          KV: cx
-        } = this;
-        this.cosmeticNames[xx] = Hx;
-        const Jx = this.attachmentsByType[xx];
-        if (Jx)
-          for (const {
-              mesh: Kx,
-              destNode: Sx,
-              bones: ox
-            }
-            of Jx) {
-            null !== ox && (0, rx.hb)(this.shownBones, ox), Dx(Kx, !1);
-            const xx = hx.getNamedNode(cx, Sx);
-            hx.detachTransformNodeIfFound(Kx, cx, xx)
-          }
-        this.attachmentsByType[xx] = [];
-        const tx = (0, Kx.f)(xx, Hx);
-        if (null !== tx && void 0 !== tx && null !== (Ox = tx.attachments) && void 0 !== Ox && Ox.length)
-          for (const rx of tx.attachments) {
-            let Ox;
-            try {
-              Ox = await this.loadModel(rx.modelGlb, rx.texture, rx.animation)
-            } catch {
-              continue
-            }
-            if (this.cosmeticNames[xx] !== Hx) return;
-            const Kx = Ox.nodesByName.get(rx.modelNode);
-            Kx ? (ix(Kx, rx, hx, cx), this.attachmentsByType[xx].push({
-              mesh: Kx,
-              destNode: rx.destNode,
-              bones: Ox.bones
-            }), null !== Ox.bones && this.shownBones.push(Ox.bones)) : console.error(`Preview attachment node ${rx.modelNode} not found in ${rx.modelGlb}`)
-          }
-      }
-      writePoses(xx) {
-        for (const Hx of this.shownBones) Hx.write(xx)
-      }
-    }
-  },
-  43778: (xx, Hx, Ox) => {
-    Ox.r(Hx), Ox.d(Hx, {
-      openCharacterPreview: () => FH
-    });
-    var rx = Ox(40454),
-      Kx = Ox(2650),
-      hx = Ox(716),
-      cx = Ox(39501),
-      Jx = Ox(3319),
-      tx = Ox(39487),
-      Sx = Ox(42528),
-      Dx = Ox(42841),
-      ox = Ox(43685),
-      ix = Ox(39424),
-      Xx = Ox(43009),
-      Ix = Ox(39549),
-      jx = Ox(43021),
-      Nx = Ox(43736),
-      Ax = Ox(39417),
-      fx = Ox(43712),
-      Tx = Ox(43704),
-      ax = Ox(39612),
-      Px = Ox(41129),
-      zx = Ox(41511),
-      Wx = Ox(41544),
-      Yx = Ox(41538),
-      Fx = Ox(41515),
-      ux = Ox(4662),
-      dx = Ox(39892);
-    const Gx = [0, 1, 0];
-    class bx {
-      constructor(xx) {
-        this.node = xx, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
-        for (const Hx of xx.getChildTransformNodes()) this.nodesByName.set(Hx.name, Hx), this.rests.set(Hx.name, (0, dx.j)(Hx))
-      }
-      play(xx, Hx) {
-        const Ox = this.clip(xx);
-        Ox && (Ox.pose.pose(Hx), (0, dx.q)(Ox.pose, Ox.nodes))
-      }
-      clip(xx) {
-        let Hx = this.clips.get(xx);
-        if (void 0 === Hx) {
-          const Ox = (0, dx.k)(xx, (xx => {
-            var Hx;
-            return null !== (Hx = this.rests.get(xx)) && void 0 !== Hx ? Hx : null
-          }));
-          Hx = Ox && {
-            pose: Ox,
-            nodes: Ox.boneNames.map((xx => this.nodesByName.get(xx)))
-          }, this.clips.set(xx, Hx)
-        }
-        return Hx
-      }
-    }
-
-    function Mx(xx) {
-      let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      return new ix.hj(xx[0] * Hx, xx[1] * Hx, xx[2] * Hx)
-    }
-    class Qx {
-      constructor(xx, Hx) {
-        this.oN = xx, this.scale = Hx, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
-      }
-      async setPet(xx) {
-        var Hx;
-        this.petName = xx, null === (Hx = this.shownPet) || void 0 === Hx || Hx.node.aY(!1), this.shownPet = null;
-        const Ox = (0, zx.h)(xx);
-        if (!Ox) return;
-        let rx;
-        try {
-          rx = await this.petNode(Ox.model)
-        } catch {
-          return
-        }
-        this.petName === xx && (rx.node.aY(!0), this.shownPet = rx)
-      }
-      setAura(xx) {
-        const Hx = (0, zx.f)(xx);
-        return xx === this.auraName && Hx === this.auraTuning || (this.auraName = xx, this.auraTuning = Hx, this.auraDrawn = this.showAura(xx, Hx)), this.auraDrawn
-      }
-      async showAura(xx, Hx) {
-        var Ox, rx, Kx;
-        const hx = ++this.auraSeq;
-        if (null === (Ox = this.aura) || void 0 === Ox || Ox.dispose(!1), this.aura = null, !Hx) return;
-        const cx = await (0, Px.i)().catch((Hx => (console.error(`Couldn't load the preview's particles for ${xx}:`, Hx), null)));
-        if (!cx || hx !== this.auraSeq) return;
-        const {
-          scale: Jx
-        } = this, {
-          opts: tx,
-          half: Sx
-        } = (0, Yx.d)(Hx), Dx = cx(this.oN, `aura|${xx}`, tx.ji), ox = this.particleTexture(Hx.particles.texture);
-        Dx.texture = ox, (0, Fx.c)(Dx, {
-          ...tx,
-          minSize: tx.minSize * Jx,
-          maxSize: tx.maxSize * Jx,
-          minEmitPower: tx.minEmitPower * Jx,
-          maxEmitPower: tx.maxEmitPower * Jx,
-          gravity: tx.gravity && [tx.gravity[0] * Jx, tx.gravity[1] * Jx, tx.gravity[2] * Jx]
-        }), Dx.emitRate = tx.emitRate, Dx.createBoxEmitter(Mx(null !== (rx = tx.dir1) && void 0 !== rx ? rx : Gx), Mx(null !== (Kx = tx.dir2) && void 0 !== Kx ? Kx : Gx), Mx(Sx, -Jx), Mx(Sx, Jx));
-        const [Xx, Ix, jx] = Hx.offset;
-        Dx.emitter = new ix.hj(Xx * Jx, (Ix - 1) * Jx, jx * Jx), Dx.start(), this.aura = Dx;
-        const Nx = ox.mirror;
-        Nx.isReady() || Nx.loadingError || await new Promise((Hx => {
-          Nx.onLoadObservable.addOnce((() => {
-            Hx()
-          })), Nx.getInternalTexture().onErrorObservable.addOnce((Ox => {
-            let {
-              message: rx
-            } = Ox;
-            console.error(`Preview aura ${xx}'s texture failed to load: ${rx}`), Hx()
-          }))
-        }))
-      }
-      writePose(xx) {
-        var Hx;
-        if (!this.shownPet) return;
-        const Ox = (0, zx.h)(this.petName),
-          {
-            scale: rx
-          } = this;
-        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, Ox);
-        const [Kx, hx, cx] = Ox.followOffset, {
-          node: Jx
-        } = this.shownPet;
-        Jx.position.set(Kx * rx, (hx + (0, Wx.f)(Ox, xx) - 1) * rx, cx * rx), Jx.rotation.y = Ox.yawOffset, Jx.Co.NHx(Ox.scale * rx), null !== (Hx = Ox.clips) && void 0 !== Hx && Hx.fly && this.shownPet.play(Ox.clips.fly, xx)
-      }
-      isolatePet() {
-        this.petIsolated = !0
-      }
-      writeIsolatedPose(xx, Hx) {
-        var Ox, rx, Kx;
-        const {
-          node: hx
-        } = xx;
-        hx.position.NHx(0), hx.rotation.y = Hx.yawOffset, hx.Co.NHx(1);
-        const cx = null !== (Ox = null === (rx = Hx.clips) || void 0 === rx ? void 0 : rx.perch) && void 0 !== Ox ? Ox : null === (Kx = Hx.clips) || void 0 === Kx ? void 0 : Kx.fly;
-        cx && xx.play(cx, 0);
-        const {
-          min: Jx,
-          max: tx
-        } = hx.getHierarchyBoundingVectors(!0), Sx = 2 * this.scale / (tx.y - Jx.y);
-        hx.Co.NHx(Sx), hx.position.set(-(Jx.x + tx.x) / 2 * Sx, -(Jx.y + tx.y) / 2 * Sx, -(Jx.z + tx.z) / 2 * Sx)
-      }
-      petNode(xx) {
-        let Hx = this.petNodes.get(xx);
-        return Hx || (Hx = (0, fx.e)(this.oN, xx, void 0, {
-          keepTransforms: !0,
-          backFaceCulling: !0
-        }).then((Hx => {
-          const Ox = new Tx.e(`pet|${xx}`, this.oN);
-          Ox.aY(!1);
-          for (const xx of Hx.rootNodes) xx.parent = Ox, (0, fx.g)(xx, !0);
-          return new bx(Ox)
-        }), (Hx => {
-          throw this.petNodes.delete(xx), console.error(`Failed to load preview pet ${xx}:`, Hx), Hx
-        })), this.petNodes.set(xx, Hx)), Hx
-      }
-      particleTexture(xx) {
-        let Hx = this.particleTextures.get(xx);
-        return Hx || (Hx = (0, ax.w)(this.oN, (0, ux.f)(xx)), this.particleTextures.set(xx, Hx)), Hx
-      }
-    }
-    var mx = Ox(43156),
-      sx = Ox(43165),
-      nx = Ox(43179);
-
-    function lx(xx) {
-      const Hx = [],
-        Ox = [],
-        rx = [],
-        Kx = [],
-        hx = void 0 !== xx.width ? xx.width : void 0 !== xx.size ? xx.size : 1,
-        cx = void 0 !== xx.height ? xx.height : void 0 !== xx.size ? xx.size : 1,
-        Jx = 0 === xx.sideOrientation ? 0 : xx.sideOrientation || sx.d.DEFAULTSIDE,
-        tx = hx / 2,
-        Sx = cx / 2;
-      Ox.push(-tx, -Sx, 0), rx.push(0, 0, -1), Kx.push(0, nx.c ? 1 : 0), Ox.push(tx, -Sx, 0), rx.push(0, 0, -1), Kx.push(1, nx.c ? 1 : 0), Ox.push(tx, Sx, 0), rx.push(0, 0, -1), Kx.push(1, nx.c ? 0 : 1), Ox.push(-tx, Sx, 0), rx.push(0, 0, -1), Kx.push(0, nx.c ? 0 : 1), Hx.push(0), Hx.push(1), Hx.push(2), Hx.push(0), Hx.push(2), Hx.push(3), sx.d._ComputeSides(Jx, Ox, Hx, rx, Kx, xx.frontUVs, xx.backUVs);
-      const Dx = new sx.d;
-      return Dx.indices = Hx, Dx.positions = Ox, Dx.normals = rx, Dx.uvs = Kx, Dx
-    }
-
-    function ex(xx) {
-      let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        Ox = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const rx = new mx.c(xx, Ox);
-      Hx.sideOrientation = mx.c._GetDefaultSideOrientation(Hx.sideOrientation), rx._originalBuilderSideOrientation = Hx.sideOrientation;
-      return lx(Hx).applyToMesh(rx, Hx.updatable), Hx.sourcePlane && (rx.translate(Hx.sourcePlane.normal, -Hx.sourcePlane.d), rx.setDirection(Hx.sourcePlane.normal.scale(-1))), rx
-    }
-    let px = !1;
-    px || (px = !0, sx.d.CreatePlane = lx, mx.c.CreatePlane = (xx, Hx, Ox, rx, Kx) => ex(xx, {
-      size: Hx,
-      width: Hx,
-      height: Hx,
-      sideOrientation: Kx,
-      updatable: rx
-    }, Ox));
-    var Ex = Ox(43772),
-      Rx = Ox(43763),
-      Ux = Ox(38304),
-      qx = Ox(38315),
-      Lx = Ox(38395),
-      Vx = Ox(41240),
-      wx = Ox(41256),
-      Bx = Ox(41248);
-    class Zx {
-      constructor(xx, Hx) {
-        this.scale = Hx, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new Ex.e("previewNametag", this.canvas, xx, !1, Nx.d.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0, this.texture.update(), this.texture.isBlocking = !1;
-        const Ox = new jx.StandardMaterial("previewNametag", xx);
-        Ox.diffuseTexture = this.texture, Ox.useAlphaFromDiffuseTexture = !0, Ox.emissiveColor = Ix.Color3.White(), Ox.disableLighting = !0, this.plane = ex("previewNametag", {
-          size: 1
-        }, xx), this.plane.material = Ox, this.plane.billboardMode = Rx.e.BILLBOARDMODE_ALL, this.plane.renderingGroupId = Bx.c, this.plane.XN = !1, this.plane.aY(!1)
-      }
-      set(xx) {
-        var Hx;
-        if (xx !== this.shown) {
-          if (this.shown = xx, null === (Hx = this.stopRedrawing) || void 0 === Hx || Hx.call(this), this.stopRedrawing = null, null === xx || void 0 === xx || !xx.name) return this.heightPx = 0, void this.plane.aY(!1);
-          Lx.n.untilLoadedFor(xx.name).then((() => {
-            this.shown === xx && (this.draw(xx), this.stopRedrawing = (0, Lx.j)((() => {
-              this.draw(xx)
-            })))
-          }))
-        }
-      }
-      update(xx, Hx) {
-        if (0 === this.heightPx) return;
-        const Ox = -this.scale,
-          rx = wx.b + Hx,
-          Kx = rx * this.scale + Ox,
-          hx = xx.position,
-          cx = Math.hypot(hx.x, hx.y - Kx, hx.z) / this.scale,
-          Jx = 2 * cx * Math.tan(xx.fov / 2) * xx.rj().getAspectRatio(xx),
-          tx = Math.min((0, wx.d)(cx), .9 * Jx / (Vx.e.TEXT_PLANE_RATIO * this.widthPx)),
-          Sx = tx * Vx.e.TEXT_PLANE_RATIO * this.heightPx;
-        this.plane.position.set(0, Ox + (rx + .5 * Sx - .05) * this.scale, 0);
-        const Dx = tx * Vx.e.TEXT_PLANE_RATIO * this.scale;
-        this.plane.Co.set(Dx * this.widthPx, Dx * this.heightPx, 1)
-      }
-      draw(xx) {
-        const Hx = (0, Ux.e)(this.canvas),
-          Ox = (0, qx.c)({
-            name: xx.name,
-            ranks: xx.ranks,
-            colour: xx.nameColour,
-            mesh: !0
-          }, Hx, Lx.z);
-        if (null === Ox) return this.heightPx = 0, void this.plane.aY(!1);
-        this.texture.scaleTo(Math.ceil(2 * Ox.width), Math.ceil(2 * Ox.height)), Hx.scale(2, 2), Ox.draw(Hx), this.texture.update(), this.widthPx = Ox.width, this.heightPx = Ox.height, this.plane.aY(!0)
-      }
-    }
-    var gx = Ox(224);
-    const Cx = {
-        hat: {
-          hat_0_0: 141,
-          hat_0_1: 141,
-          hat_0_2: 141,
-          hat_0_3: 141,
-          hat_0_4: 141,
-          hat_0_5: 141,
-          hat_0_6: 141,
-          hat_13_0: 148,
-          hat_13_1: 148,
-          hat_13_2: 148,
-          hat_13_3: 148,
-          hat_13_4: 148,
-          hat_13_5: 148,
-          hat_13_6: 148,
-          hat_14_0: 170,
-          hat_14_1: 170,
-          hat_14_2: 170,
-          hat_14_3: 170,
-          hat_14_4: 170,
-          hat_14_5: 170,
-          hat_14_6: 170,
-          hat_15_0: 137,
-          hat_15_1: 137,
-          hat_15_2: 137,
-          hat_15_3: 137,
-          hat_15_4: 137,
-          hat_15_5: 137,
-          hat_15_6: 137,
-          hat_16_0: 138,
-          hat_16_1: 138,
-          hat_16_2: 138,
-          hat_16_3: 138,
-          hat_16_4: 138,
-          hat_16_5: 138,
-          hat_17_0: 164,
-          hat_17_1: 164,
-          hat_17_2: 164,
-          hat_17_3: 164,
-          hat_17_4: 164,
-          hat_18_0: 131,
-          hat_18_1: 131,
-          hat_18_2: 131,
-          hat_18_3: 131,
-          hat_18_4: 131,
-          hat_18_5: 131,
-          hat_19_0: 150,
-          hat_19_1: 150,
-          hat_19_2: 150,
-          hat_19_3: 150,
-          hat_19_4: 150,
-          hat_1_0: 133,
-          hat_1_1: 133,
-          hat_1_2: 133,
-          hat_1_3: 133,
-          hat_1_4: 133,
-          hat_1_5: 133,
-          hat_1_6: 133,
-          hat_20_0: 132,
-          hat_20_1: 132,
-          hat_20_2: 132,
-          hat_20_3: 132,
-          hat_20_4: 132,
-          hat_20_5: 132,
-          hat_22_0: 139,
-          hat_22_1: 139,
-          hat_22_2: 139,
-          hat_22_3: 139,
-          hat_22_4: 139,
-          hat_22_5: 139,
-          hat_22_6: 139,
-          hat_22_7: 139,
-          hat_23_0: 160,
-          hat_24_0: 136,
-          hat_24_1: 136,
-          hat_24_2: 136,
-          hat_25_0: 136,
-          hat_25_1: 136,
-          hat_25_2: 136,
-          hat_26_0: 147,
-          hat_27_0: 199,
-          hat_27_1: 199,
-          hat_27_2: 199,
-          hat_27_3: 199,
-          hat_27_4: 199,
-          hat_28_0: 161,
-          hat_28_1: 161,
-          hat_28_2: 161,
-          hat_29_0: 161,
-          hat_29_1: 161,
-          hat_29_2: 161,
-          hat_29_3: 161,
-          hat_2_0: 134,
-          hat_2_1: 134,
-          hat_2_2: 134,
-          hat_2_3: 134,
-          hat_2_4: 134,
-          hat_2_5: 134,
-          hat_2_6: 134,
-          hat_30_0: 172,
-          hat_30_1: 172,
-          hat_30_2: 172,
-          hat_31: 142,
-          hat_32: 154,
-          hat_33: 154,
-          hat_34: 153,
-          hat_35: 151,
-          hat_36: 170,
-          hat_37: 151
-        },
-        head: {
-          head_10_0: 139,
-          head_10_1: 139,
-          head_10_2: 139,
-          head_10_3: 139,
-          head_10_4: 139,
-          head_10_5: 139,
-          head_10_6: 139,
-          head_11_0: 156,
-          head_11_1: 156,
-          head_11_2: 156,
-          head_11_3: 156,
-          head_11_4: 156,
-          head_11_5: 156,
-          head_11_6: 156,
-          head_14_0: 141,
-          head_14_1: 141,
-          head_14_2: 141,
-          head_14_3: 141,
-          head_14_4: 141,
-          head_14_5: 141,
-          head_15_0: 137,
-          head_15_1: 137,
-          head_15_2: 137,
-          head_15_3: 137,
-          head_15_4: 137,
-          head_15_5: 137,
-          head_21_0: 131,
-          head_21_1: 131,
-          head_21_2: 131,
-          head_21_3: 131,
-          head_21_4: 131
-        },
-        back: {
-          back_11: 135
-        }
-      },
-      kx = wx.b - .05;
-    class yx {
-      constructor(xx, Hx, Ox) {
-        this.camera = xx, this.scale = Hx, this.pitch = Ox, this.worn = new Map, this.fits = !1, this.nametagRise = 0, this.applied = 0
-      }
-      get rise() {
-        return this.nametagRise
-      }
-      wear(xx, Hx) {
-        this.worn.set(xx, Hx), this.raise()
-      }
-      setFits(xx) {
-        this.fits = xx, this.raise()
-      }
-      orbit(xx) {
-        this.raiseTo(0), xx(), this.raise()
-      }
-      raise() {
-        let xx = 0;
-        for (const [Ox, rx] of this.worn) {
-          var Hx;
-          xx = Math.max(xx, null !== (Hx = (0, gx.b)(Cx[Ox], rx)) && void 0 !== Hx ? Hx : 0)
-        }
-        this.nametagRise = this.fits ? Math.max(0, xx / 64 + .1 - kx) : 0, this.raiseTo(this.nametagRise * this.scale)
-      }
-      raiseTo(xx) {
-        const {
-          fov: Hx
-        } = this.camera, Ox = this.pitch, rx = xx => Math.cos(Ox) + Math.sin(Ox) * Math.tan(Ox - Math.PI / 2 + xx), Kx = (xx - this.applied) / (rx(Hx / 2) - rx(-Hx / 2));
-        this.camera.radius += Kx, this.camera.target.y -= Kx * rx(-Hx / 2), this.applied = xx
-      }
-    }
-    var vx = Ox(39512),
-      xH = (Ox(43719), Ox(43233), Ox(43721), Ox(36047)),
-      HH = Ox(38296),
-      OH = Ox(43782);
-    let rH, KH, hH, cH, JH, tH, SH, DH, oH, iH, XH, IH, jH;
-    const NH = 8.33,
-      AH = document.createElement("canvas");
-    async function fH() {
-      await new Promise((xx => {
-        setTimeout((() => {
-          xx()
-        }), 100)
-      }))
-    }
-    AH.classList.add("CharCustomisationPreviewCanvas");
-    const TH = {};
-
-    function aH(xx, Hx) {
-      if (!cH) return;
-      const cx = (0, Kx.f)();
-      if (cx.bR(!1), rx.d.Player.meshApi.updatePlayerCosmetic(cx.sL, SH, xx, Hx, !0), IH.wear(xx, Hx), "cape" === xx)
-        if (Hx === hx.d) JH.aY(!1);
-        else {
-          JH.aY(!0);
-          JH.material.diffuseTexture = new Nx.d(Ox(41182)(`./cape_${Hx}.png`), JH.qL(), {
-            invertY: !1,
-            samplingMode: Nx.d.NEAREST_NEAREST_MIPLINEAR
-          })
-        }
-      "pet" === xx ? TH.pet = iH.setPet(Hx) : "aura" === xx ? TH.aura = iH.setAura(Hx) : TH[xx] = oH.update(xx, Hx)
-    }
-
-    function PH(xx, Hx) {
-      const [Ox, rx] = (0, HH.i)(xx, Hx, window.devicePixelRatio);
-      rH.setSize(Math.max(Ox, Math.floor(xx)), Math.max(rx, Math.floor(Hx)))
-    }
-    let zH = 0;
-    class WH {
-      constructor(xx, Hx) {
-        var Ox;
-        this.framing = Hx, this.ready = jH, this.dev = {
-          canvas: () => AH,
-          captureFrame: xx => (0, OH.b)((() => this.closed ? null : AH), (xx => {
-            const Hx = hH.onAfterRenderObservable.addOnce(xx);
-            return () => {
-              hH.onAfterRenderObservable.remove(Hx)
-            }
-          }), xx),
-          isolateHead(xx) {
-            const Hx = tH.getNodeNames(SH);
-            for (let Ox = 0; Ox < Hx.length; Ox++) "HeadMesh" !== Hx[Ox] && "__root__" !== Hx[Ox] && "TorsoNode" !== Hx[Ox] && tH.setNodeEnabled(SH, Ox, !1);
-            if (xx) {
-              const xx = tH.getNamedNode(SH, "HeadMesh");
-              tH.setNodeDisableColorWrite(SH, xx, !0, (xx => {
-                const Hx = new jx.StandardMaterial(`${xx.name}_depthOnly`, xx.qL());
-                return Hx.disableColorWrite = !0, Hx
-              }))
-            }
-            tH.setPosition(SH, 0, -12, 0), XH.set(null), aH("pet", "pet_none"), aH("aura", "aura_none")
-          },
-          fitOutfit: xx => {
-            IH.setFits(xx && "player" === this.framing)
-          },
-          isolatePet() {
-            const xx = tH.getNodeNames(SH).length;
-            for (let Hx = 0; Hx < xx; Hx++) tH.setNodeEnabled(SH, Hx, !1);
-            JH.aY(!1), aH("aura", "aura_none"), XH.set(null), iH.isolatePet()
-          }
-        }, this.closed = !1, this.resetCamera(), null === (Ox = XH) || void 0 === Ox || Ox.set(null);
-        const rx = xx.getBoundingClientRect();
-        PH(rx.width, rx.height), zH++, rH.stopRenderLoop(), rH.runRenderLoop((() => {
-          var xx, Hx, Ox, rx;
-          null === (xx = DH) || void 0 === xx || xx.render(rH.getDeltaTime());
-          const Kx = performance.now() / 1e3;
-          null === (Hx = oH) || void 0 === Hx || Hx.writePoses(Kx), null === (Ox = iH) || void 0 === Ox || Ox.writePose(Kx), null === (rx = XH) || void 0 === rx || rx.update(KH, IH.rise), hH.render()
-        }))
-      }
-      isReady() {
-        return !!cH
-      }
-      setCosmetic(xx, Hx) {
-        aH(xx, Hx)
-      }
-      setNametag(xx) {
-        var Hx;
-        null === (Hx = XH) || void 0 === Hx || Hx.set(xx)
-      }
-      playEmote(xx) {
-        if (!DH) return;
-        if (!xx) return void DH.stopAnimation(tx.d.Emote);
-        const Hx = (0, cx.e)((0, Jx.m)(xx).animation);
-        DH.startAnimation(Hx, tx.d.Emote, 0, Jx.e)
-      }
-      async untilDrawn(xx) {
-        if (await fH(), "cape" === xx && JH) {
-          const xx = JH.material,
-            Hx = null === xx || void 0 === xx ? void 0 : xx.diffuseTexture;
-          Hx && !Hx.isReady() && (await new Promise((xx => {
-            Hx.onLoadObservable.addOnce((() => {
-              xx()
-            }))
-          })), await fH())
-        }
-        TH[xx] && (await TH[xx], await fH()), await hH.whenReadyAsync(), await new Promise((xx => {
-          hH.onAfterRenderObservable.addOnce((() => {
-            xx()
-          }))
-        }))
-      }
-      setOrbit(xx) {
-        YH(xx)
-      }
-      resetCamera() {
-        KH.inertialAlphaOffset = 0, KH.inertialBetaOffset = 0, KH.inertialRadiusOffset = 0, IH.setFits("player" === this.framing), YH(xH.e[this.framing])
-      }
-      resize(xx, Hx) {
-        PH(xx, Hx)
-      }
-      close() {
-        var xx;
-        this.closed || (this.closed = !0, zH--, 0 === zH && (rH.stopRenderLoop(), null === (xx = XH) || void 0 === xx || xx.set(null)))
-      }
-    }
-
-    function YH(xx) {
-      let {
-        yaw: Hx,
-        pitch: Ox,
-        radius: rx,
-        target: Kx
-      } = xx;
-      IH.orbit((() => {
-        KH.alpha = Hx, KH.beta = Ox, rx && (KH.radius = rx), Kx && KH.target.set(Kx[0], Kx[1], Kx[2])
-      }))
-    }
-
-    function FH(xx, Hx) {
-      return xx.appendChild(AH), rH || function() {
-        rH = new Sx.e(AH, !0, {
-          preserveDrawingBuffer: !0
-        });
-        const xx = (0, Kx.f)();
-        rH.hhx = xx.yo.engine.hhx, hH = new Dx.c(rH), hH.clearColor = new Ix.e(0, 0, 0, 0), hH.ambientColor = new Ix.Color3(1, 1, 1), KH = new ox.d("AA", 0, 0, 1, ix.hj.Zero(), hH), KH.attachControl(AH, !0), KH.panningSensibility = 0, IH = new yx(KH, NH, xH.e.player.pitch), jH = (0, rx.x)("Player", hH, !0).then((Hx => {
-          cH = Hx.meshApi, JH = Hx.capeMesh, tH = xx.yo.rV, SH = (0, rx.m)("Player", NH, !0, !0), tH.setPosition(SH, 0, -NH, 0);
-          const Ox = tH.getNamedNode(SH, "BodyMesh");
-          tH.attachTransformNode(JH, SH, Ox), tH.set(SH, "aOpacity", 1), tH.Xw(SH, "aOpacity", 1), oH = new fx.c(hH, tH, SH), iH = new Qx(hH, NH), XH = new Zx(hH, NH), DH = new Ax.AnimatorState, DH.xX = xx, DH.thinInstMgr = tH, DH.KV = SH, DH.dKx = tH.qKx(SH, 0), DH.modelLifeformType = "Player", DH.nodeNameAliases = (0, vx.d)("Player").nodeNameAliases;
-          const Kx = JH.Kw().boundingBox;
-          JH.position.y = ((24 - Kx.maximum.y + Kx.minimum.y) / 2 - 1 / 32) / NH, JH.position.z = -1 / NH, JH.rotationQuaternion = null;
-          const hx = Math.PI / 18,
-            cx = Kx.maximum.y / NH;
-          JH.rotation.x = hx;
-          const Jx = Math.cos(hx),
-            tx = Math.sin(hx);
-          JH.position.y += cx * (1 - Jx) + 0 * tx, JH.position.z -= cx * tx + 0 * (1 - Jx);
-          const Sx = new jx.StandardMaterial("capeMaterial", JH.qL());
-          JH.material = Sx;
-          const Dx = new Ix.Color3(1, 1, 1);
-          Sx.diffuseColor = new Ix.Color3, Sx.specularColor = new Ix.Color3, Sx.emissiveColor = new Ix.Color3, Sx.ambientColor = new Ix.Color3, Dx.scaleToRef(.43, Sx.diffuseColor), Dx.scaleToRef(1.75, Sx.ambientColor), Sx.freeze();
-          const ox = new Xx.e("light", new ix.hj(-.1, 1, -.3), hH);
-          ox.diffuse = new Ix.Color3(1, 1, 1), ox.specular = new Ix.Color3(1, 1, 1), ox.groundColor = new Ix.Color3(.5, .5, .5)
-        }))
-      }(), new WH(xx, Hx)
-    }
-  },
-  43721: (xx, Hx, Ox) => {
-    Ox.r(Hx), Ox.d(Hx, {
-      CapeMaterialPlugin: () => ax,
-      HueTintMaterialPlugin: () => Px,
-      LifeformMaterialPlugin: () => zx,
-      OverlayMaterialPlugin: () => Wx
-    });
-    var rx = Ox(43726),
-      Kx = Ox(40366);
-    class hx extends((0, rx.g)(Kx.e)) {}(0, rx.j)(Kx.e, hx);
-    var cx = Ox(39676);
-    class Jx extends((0, rx.g)(cx.e)) {}(0, rx.j)(cx.e, Jx);
-    var tx = Ox(40204);
-    class Sx extends((0, rx.g)(tx.f)) {}(0, rx.j)(tx.f, Sx);
-    var Dx = Ox(39699),
-      ox = Ox(43021),
-      ix = Ox(39691);
-    class Xx extends((0, rx.g)(ix.i)) {
-      constructor(xx, Hx, Ox) {
-        super(xx, Hx, Ox), (0, Dx.j)(xx)
-      }
-      dispose(xx) {
-        (0, Dx.l)(this._material), super.dispose(xx)
-      }
-    }(0, rx.j)(ix.i, Xx), (0, ix.k)({
-      disableUnusedSpecularTerm: rx.c,
-      isLightingDisabled: xx => xx instanceof ox.StandardMaterial && xx.disableLighting
-    });
-    var Ix = Ox(41076);
-    class jx extends((0, rx.g)(Ix.f)) {}(0, rx.j)(Ix.f, jx);
-    var Nx = Ox(41178),
-      Ax = Ox(39560),
-      fx = Ox(40478),
-      Tx = Ox(39686);
-    class ax extends((0, rx.g)(Nx.b)) {}(0, rx.j)(Nx.b, ax);
-    class Px extends((0, rx.g)(Ax.c)) {}(0, rx.j)(Ax.c, Px);
-    class zx extends((0, rx.g)(fx.p)) {}(0, rx.j)(fx.p, zx);
-    class Wx extends((0, rx.g)(Tx.e)) {}(0, rx.j)(Tx.e, Wx)
-  },
-  38420: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => Jx,
-      e: () => cx
-    });
-    var rx = Ox(4792);
-    let Kx = null,
-      hx = null;
-
-    function cx() {
-      return hx ??= Ox.e(248).then((() => Ox(38275))).then((xx => {
-        let {
-          ITEM_SPRITES: Hx,
-          ITEM_SPRITES_WITHOUT_FILE: Ox,
-          ITEM_FILES_WITHOUT_SPRITE: hx
-        } = xx;
-        Kx = function(xx, Hx, Ox) {
-          const Kx = new Set,
-            hx = (0, rx.z)(Hx);
-          let cx = 0;
-          for (const [rx, Jx] of xx.entries()) rx === hx[cx] ? cx++ : Kx.add(Jx);
-          if ("" !== Ox)
-            for (const Jx of Ox.split(rx.s)) Kx.add(Jx);
-          return Kx
-        }(Hx.split(rx.s), Ox, hx)
-      }), (xx => {
-        throw hx = null, xx
-      })), hx
-    }
-
-    function Jx(xx) {
-      var Hx, Ox;
-      return null !== (Hx = null === (Ox = Kx) || void 0 === Ox ? void 0 : Ox.has(xx)) && void 0 !== Hx && Hx
-    }
-  },
-  35895: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => hx
-    });
-    var rx = Ox(1518);
-
-    function Kx() {
-      var xx, Hx;
-      return null !== (xx = null === (Hx = screen.orientation) || void 0 === Hx ? void 0 : Hx.type) && void 0 !== xx ? xx : innerWidth > innerHeight ? "landscape" : "portrait"
-    }
-    const hx = new class {
-      constructor() {
-        this.holding = !1, this.heldOrientation = "", this.releaseTimer = void 0, this.longHoldTimer = void 0, this.resizers = new Set, this.releaseWhenShown = () => {
-          document.hidden || (document.removeEventListener("visibilitychange", this.releaseWhenShown), this.release())
-        }
-      }
-      isHeld() {
-        return this.holding && Kx() !== this.heldOrientation && (this.holding = !1), this.holding
-      }
-      hold() {
-        this.heldOrientation = Kx(), this.holding = !0, clearTimeout(this.releaseTimer), document.removeEventListener("visibilitychange", this.releaseWhenShown), clearTimeout(this.longHoldTimer), this.longHoldTimer = setTimeout((() => {
-          this.holding && (0, rx.gj)(new Error("Game view size held for 60 s"))
-        }), 6e4)
-      }
-      release() {
-        clearTimeout(this.longHoldTimer), this.releaseTimer = setTimeout((() => {
-          if (document.hidden) document.addEventListener("visibilitychange", this.releaseWhenShown);
-          else {
-            this.holding = !1;
-            for (const xx of this.resizers) xx()
-          }
-        }), 1e3)
-      }
-      heldSizer(xx) {
-        let Hx = !1;
-        return () => {
-          if (Hx && this.isHeld()) return null;
-          const Ox = xx();
-          return Hx ||= null !== Ox, Ox
-        }
-      }
-      onRelease(xx) {
-        return this.resizers.add(xx), () => {
-          this.resizers.delete(xx)
-        }
-      }
-    }
-  },
-  38304: (xx, Hx, Ox) => {
-    function rx(xx, Hx, Ox) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(xx, Hx).getContext("2d", Ox);
-      const rx = document.createElement("canvas");
-      return rx.width = xx, rx.height = Hx, rx.getContext("2d", Ox)
-    }
-
-    function Kx(xx, Hx) {
-      return xx.getContext("2d", Hx)
-    }
-    Ox.d(Hx, {
-      e: () => Kx,
-      f: () => rx
-    })
-  },
-  43782: (xx, Hx, Ox) => {
-    function rx(xx, Hx, Ox) {
-      return new Promise((rx => {
-        const Kx = setTimeout((() => {
-            hx(), rx(null)
-          }), Ox),
-          hx = Hx((() => {
-            clearTimeout(Kx);
-            const Hx = xx();
-            rx(null === Hx ? null : function(xx) {
-              if (0 === xx.width || 0 === xx.height) return null;
-              const Hx = document.createElement("canvas");
-              Hx.width = xx.width, Hx.height = xx.height;
-              const Ox = Hx.getContext("2d");
-              return Ox ? (Ox.drawImage(xx, 0, 0), Hx) : null
-            }(Hx))
-          }))
-      }))
-    }
-    Ox.d(Hx, {
-      b: () => rx
-    })
-  },
-  38296: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => rx,
-      i: () => hx
-    });
-    const rx = 4e5,
-      Kx = 2;
-
-    function hx(xx, Hx, Ox) {
-      let [hx, cx] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [xx, Hx], Jx = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : rx, tx = Math.min(Number.isFinite(Ox) && Ox > 0 ? Ox : 1, Kx);
-      const Sx = Math.max(0, hx, xx) * Math.max(0, cx, Hx) * tx * tx;
-      return Sx > Jx && (tx *= Math.sqrt(Jx / Sx)), [Math.max(1, Math.floor(Math.max(0, xx) * tx)), Math.max(1, Math.floor(Math.max(0, Hx) * tx))]
-    }
-  },
-  38324: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => zx,
-      f: () => dx,
-      h: () => Gx,
-      l: () => bx
-    });
-    var rx = Ox(38332),
-      Kx = Ox(8244),
-      hx = Ox(8336),
-      cx = Ox(38339),
-      Jx = Ox(38344),
-      tx = Ox(38348),
-      Sx = Ox(8640),
-      Dx = Ox(8760),
-      ox = Ox(38355),
-      ix = Ox(8967),
-      Xx = Ox(8099),
-      Ix = Ox(9215),
-      jx = Ox(38363),
-      Nx = Ox(38365),
-      Ax = Ox(9235),
-      fx = Ox(38368),
-      Tx = Ox(38376),
-      ax = Ox(409);
-    const Px = {
-        redTeam: hx.g,
-        blueTeam: Nx.g,
-        greenTeam: Tx.i,
-        yellowTeam: Ax.h,
-        cyanTeam: tx.d,
-        whiteTeam: Xx.faPlus,
-        pinkTeam: Dx.c,
-        grayTeam: ox.h,
-        blackTeam: jx.d,
-        orangeTeam: fx.h,
-        lilacTeam: cx.e,
-        purpleTeam: ix.f,
-        magentaTeam: Jx.d,
-        brownTeam: rx.e,
-        limeTeam: Kx.faBolt,
-        lightGrayTeam: Sx.f,
-        lightBlueTeam: Ix.e
-      },
-      zx = Object.fromEntries(Object.values(Px).map((xx => [Wx(xx), xx])));
-
-    function Wx(xx) {
-      return `team-${xx.iconName}`
-    }
-    const Yx = new Map;
-    for (const [Mx, Qx] of Object.entries(Px)) {
-      const xx = Wx(Qx),
-        Hx = ax.H[Mx];
-      Hx && Yx.set(Hx.toLowerCase(), {
-        icon: xx,
-        mainRGB: "transparent",
-        chatTag: [],
-        nameTag: {
-          iconRGB: "white",
-          iconShadowRGB: "black"
-        },
-        visible: !0
-      })
-    }
-    let Fx = !1;
-    const ux = new Set;
-
-    function dx(xx) {
-      if (xx !== Fx) {
-        Fx = xx;
-        for (const xx of ux) xx()
-      }
-    }
-
-    function Gx(xx) {
-      var Hx;
-      return "string" === typeof xx && Fx && null !== (Hx = Yx.get(xx.toLowerCase())) && void 0 !== Hx ? Hx : null
-    }
-
-    function bx(xx) {
-      return ux.add(xx), () => {
-        ux.delete(xx)
-      }
-    }
-  },
-  10354: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => Kx,
-      f: () => cx,
-      i: () => Jx,
-      m: () => tx
-    });
-    var rx = Ox(21);
-    const Kx = "touchSprintChanged";
-    let hx = !0;
-
-    function cx() {
-      return hx
-    }
-
-    function Jx(xx) {
-      xx !== hx && (hx = xx, rx.j.ao(Kx, xx))
-    }
-
-    function tx(xx, Hx) {
-      return null !== xx && null !== Hx && xx > Hx
-    }
-  },
-  38403: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => Dx,
-      d: () => tx,
-      h: () => Jx,
-      l: () => Sx
-    });
-    var rx = Ox(2322);
-    let Kx = null,
-      hx = 0;
-    const cx = new Set;
-
-    function Jx() {
-      return Kx
-    }
-
-    function tx() {
-      return hx
-    }
-
-    function Sx(xx) {
-      Kx = xx, hx++, (0, rx.e)();
-      for (const Hx of cx) Hx()
-    }
-
-    function Dx(xx) {
-      cx.add(xx)
-    }
-  },
-  38412: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => cx,
-      e: () => Jx
-    });
-    var rx = Ox(38420);
-    let Kx = null,
-      hx = null;
-
-    function cx() {
-      return Kx ??= Ox.e(75).then((() => Ox(43791))).catch((xx => {
-        throw Kx = null, xx
-      })), Kx
-    }
-
-    function Jx() {
-      return hx ??= Promise.all([cx(), (0, rx.e)()]).then((xx => {
-        let [Hx] = xx;
-        return Hx
-      }), (xx => {
-        throw hx = null, xx
-      })), hx
-    }
-  },
-  38315: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => zx
-    });
-    var rx = Ox(5566),
-      Kx = Ox(1452),
-      hx = Ox(716),
-      cx = Ox(2432),
-      Jx = Ox(38324),
-      tx = Ox(38311);
-    const Sx = 10,
-      Dx = 3,
-      ox = 3,
-      ix = [{
-        healthFraction: .25,
-        colour: "#ff0000"
-      }, {
-        healthFraction: .5,
-        colour: "#ffaa00"
-      }, {
-        healthFraction: 1,
-        colour: "#00ff00"
-      }],
-      Xx = 64,
-      Ix = 69,
-      jx = {
-        icon: cx.b,
-        mainRGB: "transparent",
-        chatTag: [],
-        nameTag: {
-          iconRGB: "#f38ab6",
-          iconShadowRGB: "black"
-        },
-        visible: !0
-      };
-
-    function Nx(xx) {
-      return "object" !== typeof xx || null === xx || Array.isArray(xx) ? void 0 : xx
-    }
-    const Ax = new Set(rx.e);
-
-    function fx(xx, Hx) {
-      return "string" === typeof xx ? (0, tx.u)(xx, Hx) : Hx
-    }
-
-    function Tx(xx) {
-      return fx(xx.width, Dx)
-    }
-
-    function ax(xx, Hx) {
-      var Ox;
-      const rx = null !== (Ox = xx.applyTo) && void 0 !== Ox ? Ox : "both";
-      return "both" === rx || rx === Hx
-    }
-
-    function Px(xx) {
-      const Hx = Tx(xx);
-      return "glow" === xx.style ? Hx * ox : Math.ceil(Hx / 2) + 1
-    }
-
-    function zx(xx, Hx, Ox) {
-      var rx, cx;
-      const Dx = null !== (rx = Nx(xx.info)) && void 0 !== rx ? rx : {},
-        zx = "string" === typeof xx.name ? xx.name : "",
-        Wx = Dx.subtitle;
-      if (Array.isArray(Dx.content) && 0 === Dx.content.length && !(Array.isArray(Wx) && Wx.length > 0)) return null;
-      const Yx = "number" === typeof xx.hideNameSeed ? xx.hideNameSeed : null,
-        Fx = "" === zx || !0 === xx.mesh ? zx : (0, Kx.e)(zx, !Ox.canSeeRealPlayerNames, Yx);
-      if (!Fx && !Dx.content) return null;
-      const ux = "string" === typeof xx.colour ? xx.colour : "default",
-        dx = Object.hasOwn(hx.r, ux) ? hx.r[ux] : void 0,
-        Gx = Dx.content ? (0, tx.i)(Dx.content, tx.d.DEFAULT_FONT_SIZE, Ox, dx) : [{
-          kind: "text",
-          text: Fx,
-          size: tx.d.DEFAULT_FONT_SIZE,
-          colour: dx
-        }],
-        bx = [],
-        Mx = "boolean" === typeof xx.player ? xx.player : Array.isArray(xx.ranks),
-        Qx = Mx ? (0, Jx.h)(Dx.backgroundColor) : null;
-      Qx && bx.push({
-        kind: "rank",
-        rank: Qx
-      });
-      for (const Kx of Array.isArray(xx.ranks) ? xx.ranks : []) {
-        const xx = (0, tx.w)(Kx);
-        null !== xx && void 0 !== xx && xx.nameTag && xx.visible && bx.push({
-          kind: "rank",
-          rank: xx
-        })
-      }
-      bx.push(...Gx), Mx && "" !== zx && Ox.isFriend(zx) && bx.push({
-        kind: "rank",
-        rank: jx
-      }), "number" === typeof xx.Wt && bx.push({
-        kind: "text",
-        text: ` ${xx.Wt}m`,
-        size: tx.d.DEFAULT_FONT_SIZE,
-        colour: "#cef3ff"
-      });
-      const mx = Wx ? (0, tx.i)(Wx, tx.d.DEFAULT_SUBTITLE_FONT_SIZE, Ox) : null,
-        sx = "string" === typeof Dx.backgroundColor ? Dx.backgroundColor : "#22283b",
-        nx = "string" === typeof Dx.subtitleBackgroundColor ? Dx.subtitleBackgroundColor : "#1a1e2d",
-        lx = Nx(Dx.healthbar),
-        ex = Nx(Dx.border),
-        px = Array.isArray(xx.effects) ? xx.effects.filter((xx => "string" === typeof xx && Ax.has(xx))) : [],
-        Ex = "number" === typeof xx.health ? Math.max(0, Math.min(1, xx.health)) : null,
-        Rx = (0, tx.g)(bx, Hx, Ox),
-        Ux = (0, tx.g)(null !== mx && void 0 !== mx ? mx : [], Hx, Ox),
-        qx = {
-          width: tx.d.EFFECT_ICON_SIZE * px.length,
-          height: px.length > 0 ? tx.d.EFFECT_ICON_SIZE : 0
-        },
-        Lx = ex && ax(ex, "nametag") ? Px(ex) : 0,
-        Vx = fx(null === lx || void 0 === lx ? void 0 : lx.height, Sx),
-        wx = ex && ax(ex, "healthbar") ? Px(ex) : 0,
-        Bx = "never" === (null !== (cx = null === lx || void 0 === lx ? void 0 : lx.display) && void 0 !== cx ? cx : "onDamage") ? 0 : Vx + wx,
-        Zx = Math.max(qx.height, Lx),
-        gx = Math.max(tx.d.VERTICAL_PADDING, Bx, Lx);
-      let Cx = Math.max(Rx.width, Ux.width, qx.width);
-      if (ex) {
-        const xx = Px(ex) + tx.d.HORIZONTAL_PADDING / 2;
-        Cx = Math.max(Cx, Math.max(Rx.width, Ux.width) + tx.d.HORIZONTAL_PADDING + 2 * xx)
-      }
-      const kx = Rx.height + Ux.height + Zx + gx,
-        yx = Rx.width + tx.d.HORIZONTAL_PADDING,
-        vx = Ux.width + tx.d.HORIZONTAL_PADDING,
-        xH = Math.max(yx, vx),
-        HH = (Cx - xH) / 2,
-        OH = Math.max(qx.height, Lx);
-      return {
-        width: Cx,
-        height: kx,
-        draw: xx => {
-          const Hx = [];
-          if (xx.fillStyle = sx, xx.fillRect(HH, OH, xH, Rx.height), (0, tx.r)(bx, (Cx - yx) / 2 + tx.d.HORIZONTAL_PADDING / 2, OH, Rx.height, xx, Ox, Hx), mx) {
-            const rx = OH + Rx.height;
-            xx.fillStyle = nx, xx.fillRect(HH, rx, xH, Ux.height), (0, tx.r)(mx, (Cx - vx) / 2 + tx.d.HORIZONTAL_PADDING / 2, rx, Ux.height, xx, Ox, Hx)
-          }
-          let rx = null;
-          if (null !== Ex) {
-            const Hx = kx - Vx - wx;
-            null !== lx && void 0 !== lx && lx.backgroundColour && (xx.fillStyle = lx.backgroundColour, xx.fillRect(HH, Hx, xH, Vx)), xx.fillStyle = function(xx, Hx) {
-              const Ox = null === xx || void 0 === xx ? void 0 : xx.foregroundColour;
-              if ("string" === typeof Ox) return Ox;
-              const rx = [...Array.isArray(Ox) && Ox.length > 0 ? Ox : ix].sort(((xx, Hx) => xx.healthFraction - Hx.healthFraction)),
-                Kx = rx.find((xx => Hx <= xx.healthFraction));
-              return (null !== Kx && void 0 !== Kx ? Kx : rx[rx.length - 1]).colour
-            }(lx, Ex), xx.fillRect(HH, Hx, Math.round(xH * Ex), Vx), rx = {
-              x: HH,
-              y: Hx,
-              width: xH,
-              height: Vx
-            }
-          }
-          if (ex) {
-            const Hx = [];
-            ax(ex, "nametag") && Hx.push({
-              x: HH,
-              y: OH,
-              width: xH,
-              height: Rx.height + (mx ? Ux.height : 0)
-            }), rx && ax(ex, "healthbar") && Hx.push(rx), Hx.length > 0 && function(xx, Hx, Ox) {
-              const rx = Tx(Hx),
-                Kx = rx / 2,
-                hx = xx => xx.width > 0 && xx.height > 0,
-                cx = Ox.map((xx => ({
-                  x: xx.x + Kx,
-                  y: xx.y + Kx,
-                  width: xx.width - rx,
-                  height: xx.height - rx
-                }))).filter(hx);
-              if (0 === cx.length) return;
-              const Jx = Hx => {
-                const Ox = Hx.filter(hx);
-                if (0 !== Ox.length) {
-                  xx.beginPath();
-                  for (const Hx of Ox) xx.rect(Hx.x, Hx.y, Hx.width, Hx.height);
-                  xx.stroke()
-                }
-              };
-              if (xx.save(), xx.strokeStyle = Hx.colour, xx.lineWidth = rx, xx.lineJoin = "round", "glow" === Hx.style) xx.shadowColor = Hx.colour, xx.shadowBlur = rx * ox, Jx(cx), Jx(cx);
-              else if ("double" === Hx.style) {
-                Jx(cx);
-                const xx = rx + 2;
-                Jx(cx.map((Hx => ({
-                  x: Hx.x + xx,
-                  y: Hx.y + xx,
-                  width: Hx.width - 2 * xx,
-                  height: Hx.height - 2 * xx
-                }))))
-              } else Jx(cx);
-              xx.restore()
-            }(xx, ex, Hx)
-          }(0, tx.k)(Hx, xx);
-          for (let Kx = 0; Kx < px.length; Kx++) {
-            const Hx = Ox.effectImage(px[Kx]);
-            Hx && (xx.imageSmoothingEnabled = !1, xx.drawImage(Hx, 5 + Ix * Kx, 5, Xx, Xx))
-          }
-        }
-      }
-    }
-  },
-  38311: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => hx,
-      g: () => fx,
-      i: () => Xx,
-      k: () => Px,
-      n: () => ax,
-      r: () => Tx,
-      u: () => Sx,
-      w: () => ox
-    });
-    var rx = Ox(716),
-      Kx = Ox(390);
-    const hx = {
-        DEFAULT_FONT_SIZE: 47,
-        DEFAULT_SUBTITLE_FONT_SIZE: 30,
-        HORIZONTAL_PADDING: 30,
-        VERTICAL_PADDING: 22,
-        TEXT_SHADOW_WIDTH: 2,
-        LINE_SPACING: 8,
-        EFFECT_ICON_SIZE: 70
-      },
-      cx = 41;
-
-    function Jx(xx) {
-      return `bolder ${xx}px 'Jetbrains Mono'`
-    }
-
-    function tx(xx) {
-      return "object" === typeof xx && null !== xx
-    }
-
-    function Sx(xx, Hx) {
-      const Ox = "number" === typeof xx ? xx : "string" === typeof xx ? Number(xx.replace("px", "")) : NaN;
-      return Number.isFinite(Ox) && Ox > 0 ? Ox : Hx
-    }
-
-    function Dx(xx) {
-      return tx(xx) ? xx : void 0
-    }
-
-    function ox(xx) {
-      const Hx = "number" === typeof xx ? rx.s[xx] : xx;
-      return "string" === typeof Hx && Object.hasOwn(rx.i, Hx) ? rx.i[Hx] : void 0
-    }
-
-    function ix(xx, Hx) {
-      return "string" === typeof xx ? xx : tx(xx) ? "string" === typeof xx.translationKey ? Hx.translate(xx.translationKey, xx.params).map((xx => "string" === typeof xx ? xx : xx.icon)).join("") : "string" === typeof xx.entityName ? Hx.shownPlayerName(xx.entityName) : "" : void 0 === xx || null === xx ? "" : String(xx)
-    }
-
-    function Xx(xx, Hx, Ox, rx) {
-      if (!Array.isArray(xx)) return [];
-      const cx = [];
-      for (const Ix of xx) {
-        var Jx, ox;
-        if (tx(Ix) && "chatTag" in Ix) {
-          cx.push({
-            kind: "rank",
-            rank: Ix
-          });
-          continue
-        }
-        if (tx(Ix) && "icon" in Ix && !("mainRGB" in Ix)) {
-          var Xx;
-          cx.push({
-            kind: "icon",
-            icon: String(Ix.icon),
-            size: Sx(null === (Xx = Dx(Ix.style)) || void 0 === Xx ? void 0 : Xx.fontSize, hx.DEFAULT_FONT_SIZE)
-          });
-          continue
-        }
-        if (tx(Ix) && (0, Kx.xb)(Ix)) {
-          cx.push({
-            kind: "text",
-            text: "",
-            size: Hx,
-            colour: rx
-          });
-          continue
-        }
-        let xx, jx;
-        tx(Ix) && (0, Kx.tb)(Ix) ? (xx = Ox.keyBindingText(String(Ix.action)), jx = Dx(Ix.style)) : tx(Ix) && "str" in Ix ? (xx = Ix.str, jx = Dx(Ix.style)) : xx = Ix;
-        const Nx = Sx(null === (Jx = jx) || void 0 === Jx ? void 0 : Jx.fontSize, Hx),
-          Ax = null !== (ox = (0, Kx.Ub)(jx)) && void 0 !== ox ? ox : rx;
-        if (tx(xx) && "string" === typeof xx.translationKey) {
-          const Hx = Ox.translate(xx.translationKey, xx.params);
-          if (Hx.some((xx => "string" !== typeof xx))) {
-            for (const xx of Hx) cx.push("string" === typeof xx ? {
-              kind: "text",
-              text: xx,
-              size: Nx,
-              colour: Ax
-            } : {
-              kind: "icon",
-              icon: xx.icon,
-              size: Nx
-            });
-            continue
-          }
-        }
-        cx.push({
-          kind: "text",
-          text: ix(xx, Ox),
-          size: Nx,
-          colour: Ax
-        })
-      }
-      return cx
-    }
-
-    function Ix(xx) {
-      return void 0 !== xx && "rank" !== xx.kind
-    }
-
-    function jx(xx, Hx) {
-      const Ox = Ix(xx),
-        rx = Ix(Hx);
-      return void 0 === xx && !rx || !Ox && void 0 === Hx ? 0 : Ox !== rx ? .5 * hx.HORIZONTAL_PADDING : 0
-    }
-
-    function Nx(xx) {
-      return "rank" === xx.kind ? hx.DEFAULT_FONT_SIZE : xx.size
-    }
-
-    function Ax(xx, Hx, Ox) {
-      return "icon" === xx.kind ? xx.size : "rank" === xx.kind ? function(xx, Hx) {
-        const Ox = Hx.rankIcon(xx.rank.icon);
-        return Ox ? cx * (Ox.width / Ox.height) : cx
-      }(xx, Ox) + hx.HORIZONTAL_PADDING : (Ox.glyphsShown(xx.text), Hx.font = Jx(xx.size), Hx.measureText(xx.text).width)
-    }
-
-    function fx(xx, Hx, Ox) {
-      if (0 === xx.length) return {
-        width: 0,
-        height: 0,
-        sizes: []
-      };
-      let rx = 0;
-      for (const hx of xx) rx = Math.max(rx, Nx(hx));
-      const Kx = [];
-      let cx = jx(void 0, xx[0]);
-      for (let hx = 0; hx < xx.length; hx++) {
-        const rx = cx;
-        cx += Ax(xx[hx], Hx, Ox), cx += jx(xx[hx], xx[hx + 1]), Kx.push({
-          x: rx,
-          width: cx - rx
-        })
-      }
-      return {
-        width: cx,
-        height: rx + hx.VERTICAL_PADDING,
-        sizes: Kx
-      }
-    }
-
-    function Tx(xx, Hx, Ox, rx, Kx, hx, cx) {
-      Hx += jx(void 0, xx[0]);
-      for (let Jx = 0; Jx < xx.length; Jx++) {
-        const tx = ax(xx[Jx], Hx, Ox, rx, Kx, hx, cx);
-        Hx += 0 === tx ? 0 : tx + jx(xx[Jx], xx[Jx + 1])
-      }
-    }
-
-    function ax(xx, Hx, Ox, rx, Kx, tx, Sx, Dx) {
-      var ox;
-      if ("icon" === xx.kind) {
-        const rx = tx.iconImage(xx.icon);
-        return rx && Sx.push({
-          image: rx,
-          x: Hx,
-          y: Ox + hx.VERTICAL_PADDING / 2,
-          size: xx.size
-        }), xx.size
-      }
-      if ("rank" === xx.kind) {
-        const Jx = null !== Dx && void 0 !== Dx ? Dx : Ax(xx, Kx, tx);
-        return function(xx, Hx, Ox, rx, Kx, Jx, tx) {
-          var Sx, Dx;
-          const {
-            rank: ox
-          } = xx;
-          Jx.fillStyle = ox.mainRGB, Jx.fillRect(Hx, Ox, rx, Kx);
-          const ix = tx.rankIcon(ox.icon);
-          if (!ix) return;
-          const Xx = cx / ix.height,
-            Ix = Hx + (rx - ix.width * Xx) / 2,
-            jx = Ox + (Kx - cx) / 2,
-            Nx = new Path2D(ix.path),
-            Ax = hx.TEXT_SHADOW_WIDTH,
-            fx = (null === (Sx = ox.nameTag) || void 0 === Sx ? void 0 : Sx.iconShadowRGB) || "black";
-          for (const hx of [-1, 1])
-            for (const xx of [-1, 1]) zx(Jx, Nx, Ix + Ax * hx, jx + Ax * xx, Xx, fx);
-          zx(Jx, Nx, Ix, jx, Xx, (null === (Dx = ox.nameTag) || void 0 === Dx ? void 0 : Dx.iconRGB) || "white")
-        }(xx, Hx, Ox, Jx, rx, Kx, tx), Jx
-      }
-      if (0 === xx.text.length) return 0;
-      const ix = Jx(xx.size);
-      Kx.font = ix;
-      const Xx = null !== Dx && void 0 !== Dx ? Dx : Kx.measureText(xx.text).width;
-      return function(xx, Hx, Ox, rx, Kx, cx) {
-        const Jx = hx.TEXT_SHADOW_WIDTH;
-        cx.font = rx, cx.fillStyle = "black";
-        for (const hx of [-1, 1])
-          for (const rx of [-1, 1]) cx.fillText(xx, Hx + Jx * hx, Ox + Jx * rx);
-        cx.fillStyle = Kx, cx.fillText(xx, Hx, Ox)
-      }(xx.text, Hx, Ox + rx - hx.VERTICAL_PADDING + 5, ix, null !== (ox = xx.colour) && void 0 !== ox ? ox : "white", Kx), Xx
-    }
-
-    function Px(xx, Hx) {
-      for (const {
-          image: Ox,
-          x: rx,
-          y: Kx,
-          size: hx
-        }
-        of xx) Hx.imageSmoothingEnabled = !1, Hx.drawImage(Ox, rx, Kx, hx, hx)
-    }
-
-    function zx(xx, Hx, Ox, rx, Kx, hx) {
-      xx.save(), xx.translate(Ox, rx), xx.scale(Kx, Kx), xx.fillStyle = hx, xx.fill(Hx), xx.restore()
-    }
-  },
-  38395: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => gx,
-      g: () => HH,
-      j: () => Lx,
-      n: () => wx,
-      r: () => Bx,
-      v: () => Zx,
-      z: () => KH,
-      B: () => Vx,
-      F: () => Ux
-    });
-    var rx = Ox(5566),
-      Kx = Ox(5591),
-      hx = Ox(35985),
-      cx = Ox(4787),
-      Jx = Ox(4778),
-      tx = Ox(1652),
-      Sx = Ox(38304),
-      Dx = Ox(99),
-      ox = Ox(1444),
-      ix = Ox(38324),
-      Xx = Ox(38403),
-      Ix = Ox(38412),
-      jx = Ox(9606),
-      Nx = Ox(9053),
-      Ax = Ox(9225),
-      fx = Ox(9332),
-      Tx = Ox(9471),
-      ax = Ox(9490);
-    const Px = {
-      youtube: jx.h,
-      "person-military-pointing": Nx.f,
-      sparkle: Ax.e,
-      user: fx.e,
-      wrench: Tx.d,
-      zap: ax.c,
-      ...ix.d
-    };
-
-    function zx(xx) {
-      const [Hx, Ox, , , rx] = xx.icon;
-      return {
-        width: Hx,
-        height: Ox,
-        path: "string" === typeof rx ? rx : rx.join(" ")
-      }
-    }
-    const Wx = new Map(Object.entries(Px).map((xx => {
-      let [Hx, Ox] = xx;
-      return [Hx, zx(Ox)]
-    })));
-    let Yx = !1;
-    const Fx = new Set;
-    var ux = Ox(38424);
-    const dx = "Jetbrains Mono",
-      Gx = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
-      bx = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
-
-    function Mx(xx) {
-      return xx.split(",").map((xx => {
-        const [Hx, Ox = Hx] = xx.slice(2).split("-");
-        return [parseInt(Hx, 16), parseInt(Ox, 16)]
-      }))
-    }
-    const Qx = {
-        latin: Mx(Gx),
-        rest: Mx(bx)
-      },
-      mx = new RegExp(`[${Qx.rest.map((xx=>{let[Hx,Ox]=xx;return`\\u{${Hx.toString(16)}}-\\u{${Ox.toString(16)}}`})).join("")}]`, "u");
-
-    function sx(xx) {
-      return Hx => {
-        console.warn(`[bloxd-wasm-client] the text font's ${xx} file did not load`, Hx)
-      }
-    }
-    const nx = 397,
-      lx = 1,
-      ex = {
-        translate: xx => [xx],
-        keyBindingText: xx => xx,
-        isFriend: () => !1,
-        hiddenNames: {},
-        loadsFontRest: !1
-      };
-    let px = null,
-      Ex = 0,
-      Rx = "none";
-
-    function Ux() {
-      return Ex
-    }
-    const qx = new Set;
-
-    function Lx(xx) {
-      return qx.add(xx), () => {
-        qx.delete(xx)
-      }
-    }
-
-    function Vx() {
-      Ex++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? Rx = "all" : "none" === Rx && (Rx = "notBoards");
-      for (const xx of qx) xx()
-    }(0, ix.l)((() => {
-      Vx(!1)
-    })), (0, tx.o)((() => {
-      (function() {
-        const xx = Yx;
-        return Yx = !1, xx
-      })() && Vx(!1)
-    }));
-    const wx = new class {
-      constructor(xx) {
-        this.loaded = xx, this.latin = null, this.rest = null, this.restWanted = !1
-      }
-      load() {
-        if (null === this.latin) {
-          this.latin = new FontFace(dx, `url(${(0,ux.f)()}) format("woff2")`, {
-            unicodeRange: Gx
-          }).load().then((xx => {
-            document.fonts.add(xx), this.loaded()
-          }), sx("Latin"));
-          const xx = new FontFace(dx, `url(${(0,ux.i)()}) format("woff2")`, {
-            unicodeRange: bx,
-            display: "swap"
-          });
-          document.fonts.add(xx), xx.loaded.then((() => {
-            this.loaded()
-          }), sx("rest")), this.rest = xx, this.restWanted && xx.load()
-        }
-        return this.latin
-      }
-      loadRest() {
-        var xx;
-        this.restWanted || (this.restWanted = !0, null === (xx = this.rest) || void 0 === xx || xx.load())
-      }
-      async untilLoadedFor(xx) {
-        await this.load(), this.loadFor(xx), await document.fonts.load(`16px '${dx}'`, xx).catch((Hx => {
-          console.warn("[bloxd-wasm-client] the text font did not load for", xx, Hx)
-        }))
-      }
-      loadFor(xx) {
-        !this.restWanted && mx.test(xx) && this.loadRest()
-      }
-    }(Vx);
-
-    function Bx(xx) {
-      Object.assign(ex, xx), ex.loadsFontRest && wx.loadRest(), Vx(!1)
-    }
-
-    function Zx(xx) {
-      xx !== px && (px = xx, Vx())
-    }
-
-    function gx(xx) {
-      if ("none" === Rx || null === xx) return;
-      xx(nx, "all" === Rx ? 0 : lx, new Uint8Array(0)) && (Rx = "none")
-    }
-    const Cx = new Map,
-      kx = new Map;
-
-    function yx(xx, Hx, Ox) {
-      var rx;
-      const Kx = Ox ? `${xx}#${Ox.join(",")}` : xx,
-        hx = Cx.get(Kx);
-      if (hx) return hx.image;
-      const cx = {
-        image: null !== (rx = kx.get(Kx)) && void 0 !== rx ? rx : null
-      };
-      return Cx.set(Kx, cx), Hx().then((async xx => {
-        if (null === xx) return null;
-        const Hx = new Image;
-        Hx.crossOrigin = "anonymous", Hx.src = xx, await Hx.decode();
-        const rx = await createImageBitmap(Hx);
-        if (!Ox) return rx;
-        try {
-          return function(xx, Hx) {
-            let [Ox, rx, Kx] = Hx;
-            const hx = (0, Sx.f)(xx.width, xx.height),
-              {
-                canvas: cx
-              } = hx;
-            return hx.drawImage(xx, 0, 0), hx.globalCompositeOperation = "multiply", hx.fillStyle = `rgb(${Ox}, ${rx}, ${Kx})`, hx.fillRect(0, 0, cx.width, cx.height), hx.globalCompositeOperation = "destination-in", hx.drawImage(xx, 0, 0), cx
-          }(rx, Ox)
-        } finally {
-          rx.close()
-        }
-      })).then((xx => {
-        Cx.get(Kx) === cx && kx.delete(Kx), xx !== cx.image && (cx.image = xx, Vx(!1))
-      }), (Hx => {
-        console.warn(`[bloxd-wasm-client] text icon ${xx} did not load`, Hx), Cx.get(Kx) === cx && (Cx.delete(Kx), kx.delete(Kx), null !== cx.image && Vx(!1))
-      })), cx.image
-    }(0, Xx.b)((() => {
-      kx.clear();
-      for (const [xx, {
-          image: Hx
-        }] of Cx) null !== Hx && kx.set(xx, Hx);
-      Cx.clear(), Vx(!1)
-    }));
-    const vx = new Set(rx.e),
-      xH = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
-
-    function HH() {
-      (0, Ix.e)().catch((() => {}))
-    }
-
-    function OH(xx) {
-      return vx.has(xx) ? yx(`icon:${xx}`, (async () => {
-        var Hx, Ox;
-        return null !== (Hx = null === (Ox = (0, Xx.h)()) || void 0 === Ox ? void 0 : Ox.textureUrl(xx)) && void 0 !== Hx ? Hx : (await (0, Ix.c)()).ingameIconUrl(xx)
-      })) : null
-    }
-    let rH = "unasked";
-    const KH = {
-      get canSeeRealPlayerNames() {
-        return Dx.featureFlags.canSeeRealPlayerNames
-      },
-      get canSeePlayerWrittenText() {
-        return Dx.featureFlags.canSeePlayerWrittenText
-      },
-      get localPlayerDbId() {
-        return px
-      },
-      shownPlayerName: xx => (0, ox.f)(xx, ex.hiddenNames),
-      translate: (xx, Hx) => {
-        const Ox = "object" === typeof Hx && null !== Hx ? Hx : void 0;
-        return ex.translate(xx, (0, ox.h)(Ox, ex.hiddenNames))
-      },
-      keyBindingText: xx => ex.keyBindingText(xx),
-      isFriend: xx => ex.isFriend(xx, ex.hiddenNames),
-      iconImage: function(xx) {
-        if (vx.has(xx)) return OH(xx);
-        if ("unasked" === rH && (rH = "loading", (0, Jx.e)().then((() => {
-            rH = "in", Vx(!1)
-          }), (xx => {
-            rH = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", xx)
-          }))), "in" !== rH) return null;
-        const Hx = (0, cx.e)(xx),
-          Ox = void 0 === Hx ? void 0 : (0, hx.itemTypeNameOf)(Hx);
-        if ("Gun" === Ox) return null;
-        const rx = (0, Jx.b)(xx),
-          tx = void 0 !== Ox && xH.has(Ox);
-        if (tx && void 0 === rx) return null;
-        const Sx = void 0 !== Hx && "GrayscaleArmour" === (0, hx.itemTypeOf)(Hx) || Object.hasOwn(Kx.d, xx),
-          Dx = null !== rx && void 0 !== rx ? rx : xx;
-        return yx(tx ? `block:${Dx}` : `item:${Dx}`, (async () => {
-          var xx, Hx;
-          const Ox = (0, Xx.h)(),
-            rx = await (0, Ix.e)();
-          return null !== (xx = null !== (Hx = null === Ox || void 0 === Ox ? void 0 : Ox.textureUrl(Dx)) && void 0 !== Hx ? Hx : rx.itemSpriteUrl(Dx)) && void 0 !== xx ? xx : tx ? null : rx.notFoundUrl()
-        }), Sx ? (0, Kx.g)(xx) : void 0)
-      },
-      effectImage: OH,
-      rankIcon: function(xx) {
-        const Hx = Wx.get(xx);
-        if (Hx) return Hx;
-        const Ox = (0, tx.e)(xx, (0, tx.g)(xx));
-        if (!Ox) return (0, tx.f)("brands") && (0, tx.f)("solid") ? Fx.has(xx) || (Fx.add(xx), console.warn(`[bloxd-wasm-client] unknown rank icon "${xx}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : Yx = !0, null;
-        const rx = zx(Ox);
-        return Wx.set(xx, rx), rx
-      },
-      glyphsShown: xx => {
-        wx.loadFor(xx)
-      }
-    }
-  },
-  38424: (xx, Hx, Ox) => {
-    function rx() {
-      return Ox(38432)
-    }
-
-    function Kx() {
-      return Ox(38438)
-    }
-
-    function hx(xx) {
-      return ["pl", "ru", "tr", "uk", "vi"].includes(xx)
-    }
-    Ox.d(Hx, {
-      c: () => hx,
-      f: () => rx,
-      i: () => Kx
-    })
-  },
-  43726: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => qx,
-      g: () => Tx,
-      j: () => Cx
-    });
-    var rx = Ox(43021),
-      Kx = Ox(43731),
-      hx = Ox(43772),
-      cx = Ox(43736),
-      Jx = Ox(40176),
-      tx = Ox(40179),
-      Sx = Ox(40188),
-      Dx = Ox(40192),
-      ox = Ox(39654),
-      ix = Ox(39610),
-      Xx = Ox(39612),
-      Ix = Ox(43742),
-      jx = Ox(39585),
-      Nx = Ox(39600),
-      Ax = Ox(39576);
-
-    function fx(xx, Hx) {
-      return Object.assign((function(xx, Ox, rx, Kx) {
-        return Hx(this.featureState, xx, Ox, rx, Kx)
-      }), {
-        Go: xx
-      })
-    }
-
-    function Tx(xx) {
-      const Hx = class extends Ix.b {
-          constructor(Hx, Ox) {
-            const rx = (0, Nx.fb)(Hx),
-              Kx = rx && (0, Nx.A)(rx, xx.name);
-            for (var hx = arguments.length, cx = new Array(hx > 2 ? hx - 2 : 0), Jx = 2; Jx < hx; Jx++) cx[Jx - 2] = arguments[Jx];
-            super(Hx, xx.name, xx.priority, Kx ? Kx.defines : xx.defines(...cx), !1), this.featureState = void 0, this.featureState = Ox, this._pluginManager._addPlugin(this), this._enable(!0), (0, Nx.D)(this._material, xx, this.featureState, this._pluginDefineNames)
-          }
-          getClassName() {
-            return xx.className
-          }
-          isCompatible(xx) {
-            return xx === Ax.b.GLSL || xx === Ax.b.WGSL
-          }
-        },
-        Ox = (0, jx.m)(xx);
-      for (const [rx, Kx] of Object.entries(jx.e)) {
-        const hx = xx[rx];
-        if (hx) {
-          const xx = Ox[rx];
-          Object.defineProperty(Hx.prototype, Kx, {
-            value: fx(hx, xx),
-            writable: !0,
-            configurable: !0
-          })
-        }
-      }
-      return Hx
-    }
-    class ax extends(Tx(Jx.b)) {}
-    var Px = Ox(42528),
-      zx = Ox(43747),
-      Wx = Ox(43754);
-
-    function Yx(xx, Hx, Ox) {
-      return (0, Wx.c)(Ox, Hx.urls, (() => async function(xx, Hx, Ox) {
-        const {
-          width: rx
-        } = xx[0].getSize(), Kx = xx.map(((xx, Ox) => {
-          var Kx;
-          const hx = Math.round(xx.getSize().height / rx),
-            cx = null === Hx || void 0 === Hx ? void 0 : Hx[Ox];
-          return {
-            pixels: cx && cx.byteLength === rx * rx * hx * 4 ? cx : null !== (Kx = Fx.get(xx.getInternalTexture())) && void 0 !== Kx ? Kx : xx._readPixelsSync(),
-            layers: hx
-          }
-        })), hx = Math.min(Ox.rj().getCaps().texture2DArrayMaxLayerCount, 256), Jx = (0, Wx.b)(Kx, rx, hx).map((xx => {
-          let {
-            pixels: Hx,
-            layers: Kx
-          } = xx;
-          return {
-            atlas: new zx.d(Hx, rx, rx, Kx, Px.e.TEXTUREFORMAT_RGBA, Ox, !0, !1, cx.d.NEAREST_NEAREST_MIPLINEAR),
-            layers: Kx
-          }
-        }));
-        return xx.forEach(((xx, Hx) => {
-          const rx = xx.getInternalTexture();
-          Fx.has(rx) || (! function(xx, Hx) {
-            const Ox = Hx.createRawTexture(new Uint8Array(4), 1, 1, Px.e.TEXTUREFORMAT_RGBA, !1, !1, cx.d.NEAREST_SAMPLINGMODE);
-            xx._hardwareTexture.release(), Hx.unbindAllTextures(), Ox._swapAndDie(xx, !1)
-          }(rx, Ox.rj()), Fx.set(rx, Kx[Hx].pixels))
-        })), Jx
-      }(xx, Hx.pixels, Ox)))
-    }
-    const Fx = new WeakMap;
-    var ux = Ox(40197);
-    class dx extends(Tx(tx.g)) {
-      constructor(xx, Hx) {
-        super(xx, Hx), this.loaded = new Set, this.mirrors = void 0, this.mirrors = Hx.textures.map((xx => xx.mirror)), Hx.useWebGL2 && !Hx.imagesPerAtlas.length && Hx.textureAtlases.splice(0, Hx.textureAtlases.length, ...this.mirrors.map((() => null))), this.mirrors.forEach(((xx, Hx) => {
-          xx.onLoadObservable.add((xx => {
-            this.setTextureArrayData(xx, Hx).catch((xx => {
-              console.error(`Failed to build the texture arrays, at atlas ${Hx}`, xx)
-            }))
-          }))
-        })), (0, ux.p)(Hx, xx.shaderLanguage)
-      }
-      async setTextureArrayData(xx, Hx) {
-        const Ox = this.featureState,
-          {
-            width: rx,
-            height: Kx
-          } = xx.getSize(),
-          hx = this._material.shaderLanguage;
-        if (!Ox.useWebGL2) return void(0, ux.i)(this._material, Ox, Hx, rx, Math.round(Kx / rx), hx);
-        if (this.loaded.add(Hx), this.loaded.size < this.mirrors.length) return;
-        const cx = await Yx(this.mirrors, Ox.sources, this._material.qL());
-        (0, ux.e)(this._material, Ox, cx, rx, hx)
-      }
-    }
-    var Gx = Ox(43756),
-      bx = Ox(43059),
-      Mx = Ox(39424),
-      Qx = Ox(43763),
-      mx = Ox(43165),
-      sx = Ox(43047),
-      nx = Ox(43704),
-      lx = Ox(39859),
-      ex = Ox(43767);
-    class px extends Gx.c {
-      getData() {
-        return null
-      }
-      _rebuild() {}
-      restore() {
-        super._rebuild()
-      }
-    }
-    const Ex = {
-      Mesh: Qx.e,
-      TransformNode: nx.e,
-      Po: Gx.c,
-      VertexBuffer: Gx.g,
-      BoundingInfo: bx.c,
-      hj: Mx.hj,
-      ArenaBuffer: px,
-      SubMesh: sx.e,
-      VertexData: mx.d,
-      MirroredGeometry: ex.e,
-      meshFromArrays: ex.f,
-      plainMeshFromArrays: ex.h
-    };
-    (0, lx.e)(Ex);
-    var Rx = Ox(39699);
-    class Ux extends(Tx(Dx.g)) {
-      constructor(xx, Hx) {
-        if (super(xx, Hx), xx instanceof rx.StandardMaterial && Hx.dirLightCount > 0) {
-          const Hx = xx,
-            Ox = Hx._blockDirtyMechanism;
-          Hx._blockDirtyMechanism = !0, xx.disableLighting = !0, Hx._blockDirtyMechanism = Ox;
-          const rx = (0, Nx.fb)(xx);
-          rx && (rx.disableLighting = !0, (0, Nx.db)(rx))
-        }(0, Rx.j)(xx)
-      }
-      dispose(xx) {
-        (0, Rx.l)(this._material), super.dispose(xx)
-      }
-    }
-
-    function qx(xx, Hx) {
-      if (!(Hx instanceof rx.StandardMaterial) || Hx.specularTexture) return;
+        note: Me
+      } = ee;
       const {
-        r: Ox,
-        g: Kx,
-        b: hx
-      } = Hx.specularColor;
-      0 === Ox && 0 === Kx && 0 === hx && (xx.SPECULARTERM = !1)
-    }(0, Dx.c)({
-      disableUnusedSpecularTerm: qx
-    });
-    var Lx = Ox(39621),
-      Vx = Ox(39873);
-    const wx = new RegExp(`^#define ${Sx.e}\\s*$`, "m");
-    class Bx extends(Tx(Sx.m)) {
-      constructor(xx, Hx) {
-        super(xx, Hx), this.wI = !1, Hx.ditherOnlyWhileFading && (Vx.g.add(xx), this.prewarmDitherTwins(xx))
-      }
-      prewarmDitherTwins(xx) {
-        const Hx = new WeakSet;
-        xx.onEffectCreatedObservable.add((Ox => {
-          let {
-            effect: rx,
-            subMesh: Kx
-          } = Ox;
-          if (this.featureState.prewarmingDither || Hx.has(rx)) return;
-          Hx.add(rx);
-          const hx = null === Kx || void 0 === Kx ? void 0 : Kx.getMesh();
-          hx && !wx.test(rx.defines) && xx.qL().onAfterRenderObservable.addOnce((() => {
-            this.prewarmDither(hx) || Hx.delete(rx)
-          }))
-        }))
-      }
-      prewarmDither(xx) {
-        if (this.wI || xx.pM()) return !1;
-        const Hx = new sx.e(0, 0, 0, 0, 0, xx, void 0, !1, !1);
-        this.featureState.prewarmingDither = !0;
-        try {
-          this._material.isReadyForSubMesh(xx, Hx)
-        } finally {
-          this.featureState.prewarmingDither = !1
-        }
-        return null !== Hx.effect
-      }
-      dispose(xx) {
-        this.wI = !0, super.dispose(xx)
-      }
+        t: Pe
+      } = (0, fe.A)(), {
+        clientEscMenuOptions: Qe
+      } = (0, Be.o)(["clientEscMenuOptions"]);
+      return (0, Ne.jsx)(Ee.d, {
+        label: Pe("touchSettings:actionButtons"),
+        checked: Qe.touchActionButtons,
+        onClick: ee => {
+          Be.d.setClientEscMenuOptions({
+            touchActionButtons: ee
+          })
+        },
+        circleInfoText: Pe("touchSettings:actionButtonsInfo"),
+        note: Me
+      })
     }
-    class Zx extends(Tx(ox.b)) {}
-    const gx = new Map;
-
-    function Cx(xx, Hx) {
-      gx.set(xx, Hx)
-    }
-    Cx(Jx.b, ax), Cx(tx.g, dx), Cx(Sx.m, Bx), Cx(Dx.g, Ux), Cx(ox.b, Zx), (0, ix.b)({
-      create: (xx, Hx) => {
-        const Ox = new rx.StandardMaterial(xx.name, Hx);
-        return (0, Lx.p)(xx, Ox), Ox.detailMap._pluginDefineNames
-      },
-      write: (xx, Hx, Ox) => {
-        (0, Lx.Z)(xx.mirror, Hx, Ox)
-      },
-      addFeature: (xx, Hx, Ox) => {
-        const rx = gx.get(Hx.feature);
-        if (!rx) throw new Error(`${Hx.feature.name} has no plugin class (registerPluginClass)`);
-        new rx(xx.mirror, Hx.state, ...Ox)
-      },
-      texture: (xx, Hx, Ox) => {
-        let {
-          url: rx,
-          noMipmap: Kx,
-          invertY: hx,
-          samplingMode: Jx,
-          data: tx,
-          sets: Sx
-        } = Ox;
-        if (!tx) {
-          const Ox = new cx.d(rx, Hx, Kx, hx, Jx);
-          return Object.assign(Ox, Sx), void(0, Xx.I)(xx, Ox)
-        }
-        const Dx = {},
-          ox = new Promise(((xx, Hx) => {
-            Dx.onLoad = xx, Dx.onError = (xx, Ox) => {
-              Hx(new Error(`${tx.context}: ${(null===Ox||void 0===Ox?void 0:Ox.message)||xx||"Failed to load texture"}`))
-            }
-          })),
-          {
-            mimeType: ix,
-            bytes: Ix,
-            label: jx
-          } = tx,
-          Nx = {
-            noMipmap: Kx,
-            invertY: !1,
-            samplingMode: Jx,
-            ...Dx,
-            mimeType: ix,
-            loaderOptions: void 0,
-            useSRGBBuffer: !1
-          },
-          Ax = new cx.d(null, Hx, Nx);
-        Lx.s.set(Ax, ox), Object.assign(Ax, Sx), Ax.updateURL(rx, Ix);
-        const fx = Ax.getInternalTexture();
-        fx && (fx.label = jx), xx.uvSet = Ax.coordinatesIndex, xx.matrix.set((0, Lx.R)(Ax)), (0, Xx.I)(xx, Ax)
-      },
-      cube: (xx, Hx, Ox) => {
-        let {
-          rootUrl: rx,
-          files: hx,
-          noMipmap: Jx,
-          luminance: tx
-        } = Ox;
-        const {
-          samplingMode: Sx
-        } = xx.sampler, Dx = Sx === (0, Xx.C)(Jx) ? null : () => {
-          (0, Lx.N)(ox, Sx)
-        }, ox = new Kx.d(rx, Hx, null, Jx, hx, Dx, null, (0, Xx.B)(tx));
-        ox.coordinatesMode = cx.d.SKYBOX_MODE, (0, Xx.I)(xx, ox)
-      },
-      canvas: (xx, Hx, Ox) => {
-        let {
-          width: rx,
-          height: Kx,
-          mipmaps: Jx,
-          samplingMode: tx,
-          hasAlpha: Sx = !1,
-          wrap: Dx = cx.d.CLAMP_ADDRESSMODE
-        } = Ox;
-        const ox = new hx.e(Hx, {
-          width: rx,
-          height: Kx
-        }, xx, Jx, tx);
-        ox.hasAlpha = Sx, ox.wrapU = Dx, ox.wrapV = Dx;
-        const ix = (0, Lx.B)(ox);
-        return (0, Lx.E)(ix, ox), ix
-      }
-    })
   },
-  43767: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => Dx,
-      f: () => ox,
-      h: () => ix
+  10310: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      c: () => YP,
+      g: () => WP
     });
-    var rx = Ox(43756),
-      Kx = Ox(42811),
-      hx = Ox(43059),
-      cx = Ox(43170),
-      Jx = Ox(43763),
-      tx = Ox(43165),
-      Sx = Ox(39739);
-    class Dx extends cx.d {
-      constructor() {
-        super(...arguments), this.model = null, this.onGeometryUpdated = (xx, Hx) => {
-          this.releaseUnlessInstanced(Hx)
-        }, this.onLinked = null
-      }
-      link(xx) {
-        var Hx;
-        (0, Sx.n)(xx), this.model = xx, null === (Hx = this.onLinked) || void 0 === Hx || Hx.call(this, xx)
-      }
-      relink() {
-        this.release();
-        const xx = [];
-        for (const Kx of Object.values(this._vertexBuffers))
-          if (!Kx.getIsInstanced()) {
-            const {
-              byteOffset: Hx,
-              byteStride: Ox,
-              type: rx,
-              normalized: hx
-            } = Kx;
-            xx.push({
-              kind: Kx.getKind(),
-              data: Kx.getData(),
-              offset: Hx,
-              stride: Ox,
-              components: Kx.getSize(),
-              glType: rx,
-              isNormalized: hx
+    var Be = Pe(1355),
+      fe = Pe(59),
+      Ee = Pe(2329),
+      Ne = Pe(2341),
+      Qe = Pe(1251),
+      Fe = Pe.n(Qe),
+      ge = Pe(1702),
+      Ue = Pe(24),
+      Ke = Pe(105),
+      ke = Pe(126),
+      ie = Pe(6159),
+      de = Pe(3529),
+      me = Pe(282),
+      Oe = Pe(2348),
+      Re = Pe(2354),
+      ue = Pe(10318),
+      Ze = Pe(10326),
+      Se = Pe(340),
+      re = Pe(1456);
+    const Ie = {
+      floating: "settingsMenu:joystickFloating",
+      fixed_shown: "settingsMenu:joystickFixed",
+      fixed_hidden: "settingsMenu:joystickHidden"
+    };
+    var De = Pe(1729),
+      be = Pe(10335),
+      ve = Pe(3560),
+      ne = Pe(3636);
+    var Ae = Pe(10343);
+    var ae = Pe(1605),
+      oe = Pe(10346),
+      we = Pe(1661),
+      Je = Pe(1585),
+      Xe = Pe(10350);
+
+    function le(ee) {
+      let {
+        className: Me,
+        keepPlace: Pe
+      } = ee;
+      return Pe ? (0, re.jsx)("div", {
+        className: Fe()(Me, "Placeholder")
+      }) : null
+    }
+
+    function Ge(ee) {
+      let {
+        id: Me,
+        elements: Pe,
+        actionButtons: fe,
+        keyNames: Ee,
+        className: Ne,
+        keepPlace: Qe,
+        onHidden: Fe
+      } = ee;
+      const {
+        t: Ue
+      } = (0, Be.A)();
+      if (!Xe.j[Me].hide) return (0, re.jsx)(le, {
+        className: Ne,
+        keepPlace: Qe
+      });
+      const Ke = (0, ve.t)(Pe, Me);
+      return (0, re.jsx)(ge.S, {
+        className: Ne,
+        ariaLabel: Ue(Ke ? "hudLayout:showElement" : "hudLayout:hideElement", {
+          name: (0, Xe.z)(Me, fe, Ue, Ee)
+        }),
+        pressed: !Ke,
+        onClick: () => {
+          Fe(Me, !Ke)
+        },
+        children: (0, re.jsx)(Je.c, {
+          name: Ke ? "eye-slash" : "eye"
+        })
+      })
+    }
+
+    function Ve(ee) {
+      let {
+        id: Me,
+        elements: Pe,
+        actionButtons: fe,
+        keyNames: Ee,
+        className: Ne,
+        keepPlace: Qe,
+        onlyWhenMoved: Fe,
+        locked: Ue,
+        onReset: Ke
+      } = ee;
+      const {
+        t: ke
+      } = (0, Be.A)(), ie = Xe.j[Me], de = (0, ve.O)(Pe[Me]);
+      return !ie.move && !ie.scale || Fe && de ? (0, re.jsx)(le, {
+        className: Ne,
+        keepPlace: Qe
+      }) : (0, re.jsx)(ge.S, {
+        className: Ne,
+        disabled: de || Ue,
+        ariaLabel: ke("hudLayout:resetElement", {
+          name: (0, Xe.z)(Me, fe, ke, Ee)
+        }),
+        analyticsClick: {
+          id: "hud_layout.reset_element",
+          value: Me
+        },
+        onClick: ee => {
+          Fe && We(ee.currentTarget), Ke(Me)
+        },
+        children: (0, re.jsx)(Je.c, {
+          name: "rotate-left"
+        })
+      })
+    }
+
+    function ye(ee) {
+      let {
+        id: Me,
+        actionButtons: Pe,
+        keyNames: fe,
+        className: Ee,
+        keepPlace: Ne,
+        locked: Qe,
+        lockable: Fe,
+        onLocked: Ue
+      } = ee;
+      const {
+        t: Ke
+      } = (0, Be.A)();
+      return Fe || Qe ? (0, re.jsx)(ge.S, {
+        className: Ee,
+        ariaLabel: Ke(Qe ? "hudLayout:unlockElement" : "hudLayout:lockElement", {
+          name: (0, Xe.z)(Me, Pe, Ke, fe)
+        }),
+        pressed: Qe,
+        active: Qe,
+        analyticsClick: {
+          id: "hud_layout.edit",
+          value: `${Qe?"unlock":"lock"}:${Me}`
+        },
+        onClick: () => {
+          Ue(Me, !Qe)
+        },
+        children: (0, re.jsx)(Je.c, {
+          name: Qe ? "lock" : "lock-open"
+        })
+      }) : (0, re.jsx)(le, {
+        className: Ee,
+        keepPlace: Ne
+      })
+    }
+
+    function Le(ee) {
+      let {
+        className: Me,
+        open: Pe,
+        name: fe,
+        onToggle: Ee
+      } = ee;
+      const {
+        t: Ne
+      } = (0, Be.A)();
+      return (0, re.jsx)(ge.S, {
+        className: Me,
+        ariaLabel: Ne(Pe ? "hudLayout:hideChildren" : "hudLayout:showChildren", {
+          name: fe
+        }),
+        pressed: Pe,
+        analyticsClick: {
+          id: "hud_layout.children",
+          value: Pe ? "close" : "open"
+        },
+        onClick: () => {
+          Ee(!Pe)
+        },
+        children: (0, re.jsx)(Je.c, {
+          name: Pe ? "angle-up" : "angle-down"
+        })
+      })
+    }
+
+    function Ce(ee, Me) {
+      var Pe;
+      ee.contains(document.activeElement) && Me.focus({
+        preventScroll: !0
+      }), null === (Pe = (0, we.f)()) || void 0 === Pe || Pe.handOverPadFocus(ee, Me)
+    }
+
+    function We(ee) {
+      const Me = ee.closest("[data-hud-row]"),
+        Pe = null === Me || void 0 === Me ? void 0 : Me.querySelector(".HudElementRowName");
+      return !(!Me || !Pe) && (Ce(Me, Pe), !0)
+    }
+    const Ye = "button:not(:disabled), [role=button]:not([aria-disabled='true'])";
+
+    function Te(ee, Me) {
+      return "joystick" === ee && !Me
+    }
+
+    function xe() {
+      const {
+        t: ee
+      } = (0, Be.A)();
+      return (0, re.jsx)(ge.S, {
+        className: "HudFixJoystickButton",
+        analyticsClick: {
+          id: "hud_layout.fix_joystick"
+        },
+        onClick: ee => {
+          const Me = ee.currentTarget;
+          if (!We(Me)) {
+            const ee = function(ee) {
+              var Me, Pe;
+              const Be = [ee.previousElementSibling, ee.nextElementSibling].find((ee => ee instanceof HTMLElement && ee.matches(Ye)));
+              return null !== (Me = null !== Be && void 0 !== Be ? Be : null === (Pe = ee.closest(".HudLayoutSidePanel, .HudFullScreenToolbar")) || void 0 === Pe ? void 0 : Pe.querySelector(`:is(${Ye}):not(.HudFixJoystickButton)`)) && void 0 !== Me ? Me : null
+            }(Me);
+            ee && Ce(Me, ee)
+          }
+          Ue.d.setClientEscMenuOptions({
+            joystickMode: "fixed_shown"
+          })
+        },
+        children: ee("hudLayout:fixJoystick")
+      })
+    }
+    var He = Pe(80),
+      qe = Pe(1442),
+      ze = Pe(4539),
+      pe = Pe(4009),
+      ce = Pe(10352),
+      je = Pe(10361),
+      se = Pe(3624),
+      he = Pe(3645),
+      te = Pe(4601),
+      eM = Pe(349),
+      MM = Pe(10365);
+    const PM = ee => ({
+      [Xe.g]: ee
+    });
+
+    function BM(ee) {
+      let {
+        id: Me,
+        slot: Pe,
+        icon: Be,
+        label: Ee,
+        hidden: Ne,
+        className: Qe,
+        face: ge
+      } = ee;
+      const Ue = (0, fe.useRef)(null);
+      return (0, fe.useLayoutEffect)((() => {
+        ge && Ue.current && (0, MM.l)(Ue.current, ge)
+      }), [ge]), (0, re.jsxs)("div", {
+        className: Fe()("TouchKeyHit", `TouchSlot${Pe}`, Qe, {
+          HudPreviewGhost: Ne.has(Me)
+        }),
+        ...PM(Me),
+        children: [ge && (0, re.jsx)("div", {
+          ref: Ue,
+          className: Fe()("TouchKey", {
+            Labelled: ge.classList.contains("Labelled")
+          })
+        }), !ge && (0, re.jsxs)("div", {
+          className: Fe()("TouchKey", {
+            Labelled: void 0 !== Ee
+          }),
+          children: [Be && (0, re.jsx)(Je.c, {
+            name: Be
+          }), void 0 !== Ee && (0, re.jsx)("span", {
+            className: "TouchKeyLabel",
+            children: Ee
+          })]
+        })]
+      })
+    }
+
+    function fM(ee) {
+      let {
+        item: Me,
+        selected: Pe
+      } = ee;
+      const Be = (0, fe.useRef)(null);
+      return (0, fe.useLayoutEffect)((() => {
+        Be.current && (0, MM.l)(Be.current, Me)
+      }), [Me]), (0, re.jsx)("div", {
+        ref: Be,
+        className: Fe()("InvenItem", {
+          Selected: Pe
+        })
+      })
+    }
+    const EM = {
+        emotes: "face-smile",
+        perspective: "video",
+        scoreboard: "list",
+        tasks: "bars",
+        cosmetics: "shirt",
+        invite: "user-plus",
+        settings: "gear"
+      },
+      NM = ee => void 0 === ee ? {} : {
+        style: {
+          "--parked": ee
+        }
+      };
+
+    function QM(ee) {
+      let {
+        id: Me,
+        hidden: Pe,
+        parked: Be,
+        unslotted: fe = !1
+      } = ee;
+      return (0, re.jsx)("div", {
+        className: Fe()("TopRightIcon", he.o[Me], {
+          HudPreviewGhost: Pe.has(Me),
+          [se.e]: void 0 !== Be,
+          [se.f]: fe
+        }),
+        ...NM(Be),
+        children: (0, re.jsx)("div", {
+          className: "UiItemIcon SmallTextBold",
+          ...PM(Me),
+          children: (0, re.jsx)("div", {
+            className: "ScaleOnHover",
+            children: (0, re.jsx)(Je.c, {
+              name: EM[Me]
             })
-          } const Hx = this._indices.length ? this._indices : null,
-          {
-            minimum: Ox,
-            maximum: rx
-          } = this.extend;
-        this.link(new Sx.c(xx, Hx, this.getTotalVertices(), new Float64Array(Ox.Jhx()), new Float64Array(rx.Jhx())))
-      }
-      copy(xx) {
-        if (!this.model) return super.copy(xx);
-        const Hx = new Dx(xx, this.qL()),
-          Ox = this.thx(void 0, !0);
-        Ox && Hx.setIndices(Ox);
-        let cx = !1;
-        for (const hx in this._vertexBuffers) {
-          const xx = this._vertexBuffers[hx],
-            Ox = xx.getData();
-          if (!Ox) continue;
-          const Jx = xx.getSize(),
-            {
-              type: tx,
-              byteOffset: Sx,
-              byteStride: Dx,
-              normalized: ox
-            } = xx;
-          cx ||= xx.isUpdatable();
-          const ix = xx.getIsInstanced() ? (Ox instanceof Array ? 4 * Ox.length : Ox.byteLength) / Dx : this.getTotalVertices(),
-            Xx = (0, Kx.w)(Ox, Jx, tx, Sx, Dx, ix, !0),
-            Ix = {
-              updatable: xx.isUpdatable(),
-              stride: Jx,
-              type: tx,
-              normalized: ox,
-              takeBufferOwnership: !0,
-              instanced: xx.getIsInstanced()
+          })
+        })
+      })
+    }
+
+    function FM(ee) {
+      let {
+        portraitPhone: Me,
+        icons: Pe,
+        pinnedIcons: Be,
+        hidden: Ee,
+        moved: Ne,
+        trayState: Qe
+      } = ee;
+      const ge = Me ? (0, se.B)(Pe) : [],
+        Ue = Pe.filter((ee => "settings" === ee)),
+        Ke = Pe.filter((ee => "settings" !== ee && !ge.includes(ee))).reverse(),
+        ke = ge.length > 0 && "gone" === Qe,
+        ie = [...Ue, ...ke ? ["tray"] : [], ...Ke].filter((ee => "tray" === ee || Ee.has(ee) && !Ne.has(ee))),
+        de = ee => {
+          const Me = ie.indexOf(ee);
+          return Me < 0 ? void 0 : Me
+        },
+        me = (ee, Me) => (0, re.jsx)(QM, {
+          id: ee,
+          hidden: Ee,
+          parked: Me ? de(ee) : void 0,
+          unslotted: Me && Ee.has(ee) && Ne.has(ee)
+        }, ee);
+      return (0, re.jsxs)("div", {
+        className: Fe()("TopRightIcons TouchInGame", {
+          Column: Me
+        }),
+        children: [Ue.map((ee => me(ee, !0))), ge.length > 0 && (0, re.jsxs)("div", {
+          className: Fe()("TopRightIcon TopRightTrayToggle Open", {
+            [se.e]: ke
+          }),
+          ...NM(de("tray")),
+          children: [(0, re.jsx)("div", {
+            className: Fe()("UiItemIcon SmallTextBold", {
+              HudPreviewGhost: "filled" !== Qe
+            }),
+            children: (0, re.jsx)("div", {
+              className: "ScaleOnHover",
+              children: (0, re.jsx)(Je.c, {
+                name: "ellipsis"
+              })
+            })
+          }), (0, re.jsx)("div", {
+            className: "TopRightTray",
+            children: ge.map((ee => me(ee, !1)))
+          })]
+        }), Ke.map((ee => (0, re.jsxs)(fe.Fragment, {
+          children: ["perspective" === ee && null !== Be.rightOfCamera && (0, re.jsx)(gM, {
+            icon: Be.rightOfCamera
+          }), me(ee, !0)]
+        }, ee))), null !== Be.leftEnd && (0, re.jsx)(gM, {
+          icon: Be.leftEnd
+        })]
+      })
+    }
+
+    function gM(ee) {
+      let {
+        icon: Me
+      } = ee;
+      return (0, re.jsx)("div", {
+        className: "TopRightIcon",
+        children: (0, re.jsx)("div", {
+          className: "UiItemIcon SmallTextBold",
+          children: (0, re.jsx)("div", {
+            className: "ScaleOnHover",
+            children: (0, re.jsx)(Je.c, {
+              name: Me
+            })
+          })
+        })
+      })
+    }
+
+    function UM(ee) {
+      let {
+        next: Me,
+        hidden: Pe
+      } = ee;
+      return (0, re.jsx)("div", {
+        className: Fe()("HotBarArrow", Me ? "Next" : "Previous", {
+          HudPreviewGhost: Pe
+        }),
+        ...PM("arrows"),
+        children: (0, re.jsx)("div", {
+          className: "UiItemIcon SmallTextBold",
+          children: (0, re.jsx)("div", {
+            className: "ScaleOnHover",
+            children: (0, re.jsx)(Je.c, {
+              name: Me ? "caret-right" : "caret-left"
+            })
+          })
+        })
+      })
+    }
+
+    function KM() {
+      return (0, re.jsx)("div", {
+        className: "SocialBarContainer",
+        children: (0, re.jsx)("div", {
+          className: "SocialBarOuter",
+          children: (0, re.jsx)("div", {
+            className: "SocialBar",
+            children: (0, re.jsx)("div", {
+              className: "CondensedSocialBarInner",
+              children: (0, re.jsx)("div", {
+                className: "CondensedSectionsContainer",
+                children: (0, re.jsxs)("div", {
+                  className: "CondensedSections",
+                  children: [(0, re.jsxs)("div", {
+                    className: "CondensedSection CondensedSectionFriendRequests",
+                    children: [(0, re.jsx)("div", {
+                      className: "CondensedSectionValue",
+                      children: "0"
+                    }), (0, re.jsx)("div", {
+                      className: "CondensedSectionIcon",
+                      children: (0, re.jsx)(Je.c, {
+                        name: "user-clock"
+                      })
+                    })]
+                  }), (0, re.jsx)("div", {
+                    className: "SocialBarDividerContainer",
+                    children: (0, re.jsx)("div", {
+                      className: "SocialBarDivider"
+                    })
+                  }), (0, re.jsxs)("div", {
+                    className: "CondensedSection CondensedSectionOnlineFriends",
+                    children: [(0, re.jsx)("div", {
+                      className: "CondensedSectionValue",
+                      children: "0"
+                    }), (0, re.jsx)("div", {
+                      className: "CondensedSectionIcon",
+                      children: (0, re.jsx)(Je.c, {
+                        name: "user"
+                      })
+                    })]
+                  })]
+                })
+              })
+            })
+          })
+        })
+      })
+    }
+    const kM = [{
+      icon: "person-running",
+      labelKey: "hudLayout:previewEffectSpeed",
+      level: 2,
+      leftMs: 45e3
+    }, {
+      icon: "angles-up",
+      labelKey: "hudLayout:previewEffectJump",
+      level: 1,
+      leftMs: 9e4
+    }, {
+      icon: "paw",
+      labelKey: "hudLayout:previewEffectBunnyHop",
+      level: 3,
+      leftMs: null
+    }];
+
+    function iM(ee) {
+      let {
+        ghost: Me
+      } = ee;
+      const {
+        t: Pe
+      } = (0, Be.A)();
+      return (0, re.jsx)("div", {
+        className: Fe()("EffectInfosWrapper", {
+          HudPreviewGhost: Me
+        }),
+        ...PM("effects"),
+        children: kM.map((ee => {
+          let {
+            icon: Me,
+            labelKey: Be,
+            level: fe,
+            leftMs: Ee
+          } = ee;
+          return (0, re.jsxs)("div", {
+            className: "EffectInfo",
+            children: [(0, re.jsx)("span", {
+              className: "EffectInfoIcon HudPreviewEffectIcon",
+              children: (0, re.jsx)(Je.c, {
+                name: Me
+              })
+            }), (0, re.jsxs)("div", {
+              className: Fe()("EffectInfoRightSide", {
+                Untimed: null === Ee
+              }),
+              children: [(0, re.jsxs)("div", {
+                className: "EffectInfoNameWrapper",
+                children: [(0, re.jsx)("div", {
+                  className: "EffectInfoName SmallTextBold",
+                  children: Pe(Be)
+                }), fe > 1 && (0, re.jsx)("div", {
+                  className: "EffectInfoName SmallTextBold",
+                  children: (0, eM.N)(fe)
+                })]
+              }), null !== Ee && (0, re.jsx)("div", {
+                className: "EffectInfoDuration SmallTextLight",
+                children: (0, eM.cb)(Ee)
+              })]
+            })]
+          }, Be)
+        }))
+      })
+    }
+    const dM = {
+        J: "JumpKey",
+        C: "CrouchKey"
+      },
+      mM = {
+        P: {
+          icon: "crosshairs",
+          labelKey: "touchKeys:scope"
+        },
+        X: {
+          icon: "feather-pointed",
+          labelKey: "touchKeys:fly"
+        }
+      },
+      OM = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+      RM = {
+        0: "swords",
+        1: "hammer",
+        2: "cube",
+        3: "cubes",
+        5: "cookie"
+      };
+
+    function uM(ee) {
+      let {
+        presence: Me,
+        portraitPhone: Pe,
+        hidden: fe,
+        actionButtons: Ee,
+        joystickFixed: Ne,
+        keysAbove: Qe,
+        auraBar: ge,
+        trayState: Ue,
+        moved: ke
+      } = ee;
+      const {
+        t: ie
+      } = (0, Be.A)(), {
+        faces: de,
+        items: me
+      } = Me, Oe = ee => ({
+        HudPreviewGhost: (0, Xe.G)(ee).some((ee => fe.has(ee)))
+      });
+      return (0, re.jsxs)("div", {
+        className: "InGameUi HudPreviewInGameUi",
+        children: [(0, re.jsx)("div", {
+          className: "InGameHeaderContainer Touchscreen",
+          children: (0, re.jsxs)("div", {
+            className: "InGameHeader",
+            children: [(0, re.jsx)("div", {
+              className: "InGameHeaderLogo",
+              children: "bloxd.io"
+            }), (0, re.jsx)("div", {
+              className: "InGameHeaderSpacer"
+            }), (0, re.jsx)("div", {
+              className: "InGameHeaderGameName",
+              children: ie("hudLayout:previewGameName")
+            })]
+          })
+        }), (0, re.jsx)("div", {
+          className: "TopLeftElements",
+          children: (0, re.jsx)("div", {
+            className: "InGameHeaderAndChat",
+            children: (0, re.jsxs)("div", {
+              className: "Chat",
+              children: [(0, re.jsx)("div", {
+                className: "ChatMessages HideScrollbar",
+                children: [ie("hudLayout:previewChatLine"), ie("hudLayout:previewChatJoined", {
+                  name: "Arthur"
+                }), ie("hudLayout:previewChatJoined", {
+                  name: "Alex"
+                })].map((ee => (0, re.jsx)("div", {
+                  className: "MessageWrapper",
+                  children: (0, re.jsx)("div", {
+                    className: "TextFromServer",
+                    children: (0, re.jsx)("div", {
+                      className: "IndividualText",
+                      children: ee
+                    })
+                  })
+                }, ee)))
+              }), (0, re.jsxs)("div", {
+                className: "ChatIcons",
+                children: [(0, re.jsx)("button", {
+                  type: "button",
+                  tabIndex: -1,
+                  className: Fe()("ChatIconWrapper SmallTextLight", Oe("chat")),
+                  ...PM("chat"),
+                  children: (0, re.jsx)(Je.c, {
+                    name: "comment-dots",
+                    className: "ChatIcon"
+                  })
+                }), (0, re.jsx)("div", {
+                  className: "QuickChat",
+                  children: (0, re.jsx)("button", {
+                    type: "button",
+                    tabIndex: -1,
+                    className: Fe()("QuickChatIconWrapper SmallTextLight", Oe("quickChat")),
+                    ...PM("quickChat"),
+                    children: (0, re.jsx)(Je.c, {
+                      name: "comment-smile",
+                      className: "QuickChatIcon"
+                    })
+                  })
+                })]
+              })]
+            })
+          })
+        }), (0, re.jsx)("div", {
+          className: "RightElements RightElementsTouchscreen",
+          children: (0, re.jsxs)("div", {
+            className: "TopRightElements",
+            children: [(0, re.jsx)("div", {
+              className: "TopRightElementsLeft",
+              children: (0, re.jsx)("div", {
+                className: "TopRightIconsContainer",
+                ...PM("menu"),
+                children: (0, re.jsx)(FM, {
+                  portraitPhone: Pe,
+                  icons: Me.rowIcons,
+                  pinnedIcons: Me.pinnedIcons,
+                  hidden: fe,
+                  trayState: Ue,
+                  moved: ke
+                })
+              })
+            }), Ke.featureFlags.useSocialFeatures && (0, re.jsx)("div", {
+              className: "TopRightElementsRight",
+              children: (0, re.jsx)(KM, {})
+            })]
+          })
+        }), (0, re.jsx)("div", {
+          className: "HudPreviewCrosshair"
+        }), (0, re.jsx)("div", {
+          className: "TouchInteractHit HudPreviewInteract",
+          children: (0, re.jsxs)("div", {
+            className: "TouchInteractKey",
+            ...PM("interact"),
+            children: [(0, re.jsx)("div", {
+              className: "TouchInteractIcon",
+              children: (0, re.jsx)(Je.c, {
+                name: "hand-back-point-up"
+              })
+            }), (0, re.jsx)("div", {
+              children: ie("hudLayout:previewInteract")
+            })]
+          })
+        }), (0, re.jsx)("div", {
+          className: "BottomCentre",
+          children: (0, re.jsxs)("div", {
+            className: "BottomElements",
+            children: [(0, re.jsx)("div", {
+              className: "BottomLeftElements Touch",
+              children: (0, re.jsx)(iM, {
+                ghost: fe.has("effects")
+              })
+            }), (0, re.jsxs)("div", {
+              className: "BottomMiddleElements",
+              children: [(0, re.jsx)("div", {
+                className: "BottomScreenStatBarList",
+                ...PM("hotbar"),
+                children: (0, re.jsx)("div", {
+                  className: "BottomScreenStatBarWrapper",
+                  children: (0, re.jsxs)("div", {
+                    className: "BottomScreenStatBarBackground",
+                    children: [(0, re.jsx)("div", {
+                      className: "BottomScreenStatBar HealthBar",
+                      style: {
+                        transform: "scaleX(0.8)",
+                        transformOrigin: "left center"
+                      }
+                    }), (0, re.jsxs)("div", {
+                      className: "BottomScreenStatBarText SmallTextBold",
+                      children: [(0, re.jsx)(Je.c, {
+                        name: "heart"
+                      }), " 80/100"]
+                    })]
+                  })
+                })
+              }), ge && (0, re.jsxs)("div", {
+                className: "AuraBarWrapper",
+                children: [(0, re.jsxs)("div", {
+                  className: "AuraBarLabel SmallTextBold",
+                  children: [(0, re.jsx)("img", {
+                    className: "AuraBarLabelImage",
+                    src: (0, te.h)("glint"),
+                    alt: ""
+                  }), (0, re.jsx)("div", {
+                    className: "AuraBarLabelText",
+                    children: "0"
+                  })]
+                }), (0, re.jsx)("div", {
+                  className: "AuraBar",
+                  children: (0, re.jsx)("div", {
+                    className: "AuraBarBackground",
+                    style: {
+                      width: "40%"
+                    }
+                  })
+                })]
+              }), (0, re.jsx)("div", {
+                className: "HotBarRow",
+                children: (0, re.jsx)("div", {
+                  className: Fe()("HotBarContainer Touch", {
+                    KeysAbove: Qe
+                  }),
+                  children: (0, re.jsxs)("div", {
+                    className: "HotBar",
+                    ...PM("hotbar"),
+                    children: [(0, re.jsxs)("div", {
+                      className: Fe()("TouchInventoryKeys", {
+                        NoAuraBar: !ge
+                      }),
+                      children: [(0, re.jsx)("div", {
+                        className: Fe()("TouchInventoryKey ShopKey", Oe("shop"), {
+                          Hidden: !Me.shop
+                        }),
+                        ...PM("shop"),
+                        children: (0, re.jsx)("div", {
+                          className: "UiItemIcon SmallTextBold",
+                          children: (0, re.jsx)("div", {
+                            className: "ScaleOnHover",
+                            children: (0, re.jsx)(Je.c, {
+                              name: "cart-shopping"
+                            })
+                          })
+                        })
+                      }), (0, re.jsx)("div", {
+                        className: Fe()("TouchInventoryKey BagKey", Oe("bag"), {
+                          Hidden: !Me.bag
+                        }),
+                        ...PM("bag"),
+                        children: (0, re.jsx)("div", {
+                          className: "UiItemIcon SmallTextBold",
+                          children: (0, re.jsx)("div", {
+                            className: "ScaleOnHover",
+                            children: (0, re.jsx)(Je.c, {
+                              name: "backpack"
+                            })
+                          })
+                        })
+                      })]
+                    }), (0, re.jsx)(UM, {
+                      next: !1,
+                      hidden: fe.has("arrows")
+                    }), (0, re.jsxs)("div", {
+                      className: "HotBarGameItemsContainer",
+                      children: [null !== me && me.map(((ee, Me) => (0, re.jsx)(fM, {
+                        item: ee,
+                        selected: ee.classList.contains("Selected")
+                      }, Me))), null === me && OM.map((ee => {
+                        const Me = RM[ee];
+                        return (0, re.jsx)("div", {
+                          className: Fe()("InvenItem", {
+                            Selected: 0 === ee
+                          }),
+                          children: Me && (0, re.jsx)("div", {
+                            className: "HudPreviewItem",
+                            children: (0, re.jsx)(Je.c, {
+                              name: Me
+                            })
+                          })
+                        }, ee)
+                      }))]
+                    }), (0, re.jsx)(UM, {
+                      next: !0,
+                      hidden: fe.has("arrows")
+                    })]
+                  })
+                })
+              })]
+            }), (0, re.jsx)("div", {
+              className: "BottomRightElements",
+              children: (0, re.jsxs)("div", {
+                className: "TouchComponentsButtons",
+                children: [null !== de && MM.g.map((ee => {
+                  const Me = de[ee];
+                  return Me && (0, re.jsx)(BM, {
+                    id: MM.d[ee],
+                    slot: ee,
+                    face: Me,
+                    className: dM[ee],
+                    hidden: fe
+                  }, ee)
+                })), (0, MM.p)(Me, Ee).map((ee => (0, re.jsx)(BM, {
+                  id: MM.d[ee],
+                  slot: ee,
+                  icon: mM[ee].icon,
+                  label: ie(mM[ee].labelKey),
+                  className: "HudPreviewContextSlot",
+                  hidden: fe
+                }, ee))), null === de && (0, re.jsxs)(re.Fragment, {
+                  children: [(0, re.jsx)(BM, {
+                    id: "jump",
+                    slot: "J",
+                    icon: "arrow-up-from-line",
+                    className: "JumpKey",
+                    hidden: fe
+                  }), (0, re.jsx)(BM, {
+                    id: "crouch",
+                    slot: "C",
+                    icon: "arrow-down-to-line",
+                    className: "CrouchKey",
+                    hidden: fe
+                  }), Ee && (0, re.jsxs)(re.Fragment, {
+                    children: [(0, re.jsx)(BM, {
+                      id: "attack",
+                      slot: "A",
+                      icon: "swords",
+                      hidden: fe
+                    }), (0, re.jsx)(BM, {
+                      id: "use",
+                      slot: "U",
+                      icon: "hand-back-point-up",
+                      hidden: fe
+                    })]
+                  }), (0, MM.k)(Ee).map((ee => (0, re.jsx)(BM, {
+                    id: MM.d[ee],
+                    slot: ee,
+                    icon: mM[ee].icon,
+                    label: ie(mM[ee].labelKey),
+                    hidden: fe
+                  }, ee))), (0, re.jsx)(BM, {
+                    id: "game",
+                    slot: "G",
+                    icon: "bolt",
+                    hidden: fe
+                  }), (0, re.jsx)(BM, {
+                    id: "zoom",
+                    slot: "Z",
+                    icon: "magnifying-glass-plus",
+                    hidden: fe
+                  }), (0, re.jsx)(BM, {
+                    id: "drop",
+                    slot: "D",
+                    icon: "hand-holding-box",
+                    hidden: fe
+                  })]
+                })]
+              })
+            })]
+          })
+        }), (0, re.jsxs)("div", {
+          className: "TouchMovementWrapper",
+          children: [(0, re.jsx)("div", {
+            className: "JoystickZone HudPreviewJoystickZone",
+            children: (0, re.jsxs)("div", {
+              className: Fe()("Joystick Resting HudPreviewJoystick", {
+                Floating: !Ne
+              }),
+              ...PM("joystick"),
+              children: [(0, re.jsx)("div", {
+                className: "JoystickBase"
+              }), (0, re.jsx)("div", {
+                className: "JoystickKnob"
+              })]
+            })
+          }), Me.sprint && (0, re.jsx)("div", {
+            className: Fe()("TouchSprintHit", Oe("sprint"), {
+              AtHome: !Ne
+            }),
+            ...PM("sprint"),
+            children: (0, re.jsx)("div", {
+              className: "TouchKey TouchSprintKey Lit",
+              children: (0, re.jsx)(Je.c, {
+                name: "person-running"
+              })
+            })
+          })]
+        })]
+      })
+    }
+
+    function ZM() {
+      const [ee, Me] = (0, fe.useState)({}), Pe = (0, fe.useCallback)((ee => {
+        Me((Me => [...new Set([...Object.keys(Me), ...Object.keys(ee)])].every((Pe => Me[Pe] === ee[Pe])) ? Me : ee))
+      }), []);
+      return [ee, Pe]
+    }
+    const SM = .05;
+
+    function rM(ee) {
+      var Me;
+      let {
+        selected: Pe,
+        layout: fe,
+        actionButtons: Ee,
+        keyNames: Ne,
+        overlaps: Qe,
+        scaleCaps: Ue,
+        joystickFixed: Ke,
+        onScale: ke,
+        onHidden: ie,
+        onReset: de,
+        locked: me,
+        lockable: Oe,
+        onLocked: Re,
+        extra: ue
+      } = ee;
+      const {
+        t: Ze
+      } = (0, Be.A)(), Se = Pe ? Xe.j[Pe] : null, Ie = null !== Pe && me.has(Pe), De = Pe ? (0, ve.F)(fe.hudElements, Pe)[2] : 1, be = null !== (Me = Pe && Ue[Pe]) && void 0 !== Me ? Me : ve.k, ne = ee => {
+        Pe && ke(Pe, Math.min(be, Math.round(100 * (De + .1 * ee)) / 100))
+      };
+      return (0, re.jsxs)(re.Fragment, {
+        children: [(0, re.jsxs)("div", {
+          className: Fe()("HudQuickName SmallTextBold", {
+            Overlap: Qe.length > 0
+          }),
+          children: [Qe.length > 0 && (0, re.jsx)(Je.c, {
+            name: "triangle-exclamation"
+          }), Se ? (0, Xe.z)(Se.id, Ee, Ze, Ne) : Ze("hudLayout:fullScreenHint"), Qe.length > 0 && (0, re.jsx)("span", {
+            className: "HudQuickOverlap",
+            children: Ze("hudLayout:overlapsShort", {
+              names: (0, Xe.x)(Qe, Ee, Ze, Ne)
+            })
+          })]
+        }), (null === Se || void 0 === Se ? void 0 : Se.scale) && (0, re.jsxs)("div", {
+          className: "HudQuickSize",
+          children: [(0, re.jsx)(ge.S, {
+            disabled: Ie || De <= ve.m,
+            ariaLabel: Ze("hudLayout:smaller"),
+            onClick: () => {
+              ne(-1)
+            },
+            children: (0, re.jsx)(Je.c, {
+              name: "minus"
+            })
+          }), (0, re.jsx)("span", {
+            className: "HudQuickSizeValue",
+            children: `${Math.round(100*De)}%`
+          }), (0, re.jsx)(ge.S, {
+            disabled: Ie || De >= be,
+            ariaLabel: Ze("hudLayout:larger"),
+            onClick: () => {
+              ne(1)
+            },
+            children: (0, re.jsx)(Je.c, {
+              name: "plus"
+            })
+          })]
+        }), (Se || ue) && (0, re.jsxs)("div", {
+          className: "HudQuickActions",
+          children: [Se && (0, re.jsxs)(re.Fragment, {
+            children: [(0, re.jsx)(ye, {
+              id: Se.id,
+              actionButtons: Ee,
+              keyNames: Ne,
+              locked: Ie,
+              lockable: Oe(Se.id),
+              onLocked: Re
+            }), (0, re.jsx)(Ge, {
+              id: Se.id,
+              elements: fe.hudElements,
+              actionButtons: Ee,
+              keyNames: Ne,
+              onHidden: ie
+            }), (0, re.jsx)(Ve, {
+              id: Se.id,
+              elements: fe.hudElements,
+              actionButtons: Ee,
+              keyNames: Ne,
+              locked: Ie,
+              onReset: de
+            }), Te(Se.id, Ke) && (0, re.jsx)(xe, {})]
+          }), ue]
+        })]
+      })
+    }
+    var IM = Pe(1266),
+      DM = Pe(5385);
+    const bM = "HudPreviewDoc",
+      vM = {
+        hotbar: "TouchHotbar",
+        keysAbove: "TouchHotbarKeysAbove",
+        hasShop: "TouchHotbarHasShop",
+        hasBag: "TouchHotbarHasBag"
+      },
+      nM = new Set([bM, ...Object.values(vM)]),
+      AM = new Set(ve.A.map(he.B)),
+      aM = new Set(he.k),
+      oM = 'style, link[rel="stylesheet"]';
+
+    function wM(ee, Me, Pe, Be) {
+      const fe = new Map,
+        Ee = new Set,
+        Ne = new URL(ee.baseURI).origin,
+        Qe = Me => {
+          var Pe;
+          if ("LINK" !== Me.nodeName) return !0;
+          const Be = null === (Pe = Me.getAttribute("href")) || void 0 === Pe ? void 0 : Pe.trim();
+          if (!Be) return !1;
+          try {
+            return new URL(Be, ee.baseURI).origin === Ne
+          } catch {
+            return !1
+          }
+        };
+      let Fe = null;
+      const ge = () => {
+          Fe !== (0 === Ee.size) && (Fe = 0 === Ee.size, null === Be || void 0 === Be || Be(Fe))
+        },
+        Ue = ee => {
+          const Me = ee.cloneNode(!0);
+          if ("LINK" === Me.tagName) {
+            Ee.add(Me);
+            const ee = () => {
+              Ee.delete(Me), ge()
             };
-          Hx.setVerticesBuffer(new rx.g(this.rj(), Xx, hx, Ix), ix)
-        }
-        return Hx._updatable = cx, Hx._boundingInfo = new hx.c(this.extend.minimum, this.extend.maximum), Hx.relink(), Hx
-      }
-      static mergeMeshes(xx, Hx, Ox, rx, Kx, hx) {
-        const tx = xx[0].qL(),
-          Sx = new Jx.e(xx[0].name + "_merged", tx),
-          ox = new Dx(cx.d.RandomId(), tx, void 0, !1, Sx);
-        try {
-          if (!Jx.e.MergeMeshes(xx, Hx, Ox, Sx, Kx, hx)) return Sx.dispose(), null
-        } catch (ix) {
-          throw Sx.dispose(), ix
-        }
-        return ox.relink(), Sx
-      }
-      removeVerticesData(xx) {
-        this.releaseUnlessInstanced(xx), super.removeVerticesData(xx)
-      }
-      dispose() {
-        this.release(), super.dispose()
-      }
-      releaseUnlessInstanced(xx) {
-        var Hx;
-        xx && null !== (Hx = this.getVertexBuffer(xx)) && void 0 !== Hx && Hx.getIsInstanced() || this.release()
-      }
-      release() {
-        this.model && ((0, Sx.x)(this.model), this.model = null)
+            Me.addEventListener("load", ee), Me.addEventListener("error", ee), Pe && Me.addEventListener("load", Pe)
+          }
+          return Me
+        },
+        Ke = () => {
+          const Be = function(ee) {
+              const Me = [...ee.body.children].filter((ee => ee.matches(oM)));
+              return [...ee.head.querySelectorAll(oM), ...Me]
+            }(ee).filter(Qe),
+            Ne = new Set(Be);
+          for (const [ee, Me] of fe) Ne.has(ee) || (Me.remove(), fe.delete(ee), Ee.delete(Me));
+          let Fe = null;
+          for (let ee = Be.length - 1; ee >= 0; ee--) {
+            const Ee = Be[ee];
+            let Ne = fe.get(Ee);
+            Ne ? "STYLE" === Ee.tagName && Ne.textContent !== Ee.textContent && (Ne.textContent = Ee.textContent, null === Pe || void 0 === Pe || Pe()) : (Ne = Ue(Ee), fe.set(Ee, Ne), Me.head.insertBefore(Ne, Fe)), Fe = Ne
+          }
+          ge()
+        };
+      Ke();
+      const ke = new MutationObserver(Ke);
+      return ke.observe(ee.head, {
+        childList: !0,
+        subtree: !0,
+        characterData: !0
+      }), ke.observe(ee.body, {
+        childList: !0
+      }), () => {
+        ke.disconnect()
       }
     }
 
-    function ox(xx, Hx, Ox) {
-      let rx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new Jx.e(xx, Ox);
-      const Kx = (0, Sx.k)(Hx),
-        {
-          positions: hx,
-          normals: ox,
-          uvs: ix,
-          indices: Xx,
-          named: Ix = {}
-        } = Hx,
-        jx = new tx.d;
-      jx.positions = hx, jx.normals = null !== ox && void 0 !== ox ? ox : null, jx.uvs = null !== ix && void 0 !== ix ? ix : null, jx.indices = Xx;
-      const Nx = new Dx(cx.d.RandomId(), Ox, jx, !1, rx);
-      for (const {
-          kind: cx,
-          components: Jx
-        }
-        of Kx.vertexAttributes) cx in Ix && rx.setVerticesData(cx, Ix[cx], !1, Jx);
-      return Nx.link(Kx), rx
+    function JM(ee, Me, Pe) {
+      let {
+        keysAbove: Be
+      } = Pe;
+      const fe = [...ee.documentElement.classList].filter((ee => !nM.has(ee) && !aM.has(ee))),
+        Ee = [...Me.documentElement.classList].filter((ee => aM.has(ee))),
+        Ne = [bM, vM.hotbar, vM.hasShop, vM.hasBag];
+      Be && Ne.push(vM.keysAbove), Me.documentElement.className = [...fe, ...Ne, ...Ee].join(" ")
+    }
+    const XM = ["--notchTop", "--notchRight", "--notchBottom", "--notchLeft"];
+
+    function lM(ee, Me, Pe, Be, fe) {
+      const Ee = (0, ve.D)(Pe, Be, "joystick"),
+        Ne = (0, he.D)((0, he.R)(Pe, Be, fe), Be),
+        Qe = Ne.classes.filter((ee => !AM.has(ee))),
+        Fe = Me.documentElement,
+        ge = Pe.hudLayouts[Be].hudSafe,
+        Ue = (0, he.I)(ge, window.innerWidth, window.innerHeight, GM(), ge ? (0, he.S)(Me) : 0);
+      (0, he.U)({
+        ...Ne,
+        classes: Qe
+      }, {
+        vars: Fe,
+        safe: Fe,
+        classes: Fe
+      }), Fe.style.setProperty("--preview-joystick-shift-left", `${Ue[3]}px`), Fe.style.setProperty("--preview-joystick-shift-bottom", `${Ue[2]}px`), Fe.style.setProperty("--preview-joystick-scale", String(Ee[2])), (0, DM.f)(Fe, Me, Pe, Be);
+      for (const Ke of XM) Fe.style.setProperty(Ke, ee.documentElement.style.getPropertyValue(Ke) || "0px")
     }
 
-    function ix(xx, Hx, Ox) {
-      let rx = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const Kx = new Jx.e(xx, Ox),
-        {
-          positions: hx,
-          normals: cx,
-          uvs: Sx,
-          indices: Dx
-        } = Hx;
-      return Object.assign(new tx.d, {
-        positions: hx,
-        normals: cx,
-        uvs: Sx,
-        indices: Dx
-      }).applyToMesh(Kx, rx), Kx
+    function GM() {
+      return (0, he.N)(Ue.d.get("notchSize"), window.innerWidth, window.innerHeight)
     }
-  },
-  43754: (xx, Hx, Ox) => {
-    function rx(xx, Hx, Ox) {
-      const rx = Hx * Hx * 4,
-        Kx = xx[0].layers,
-        hx = Kx * (xx.length - 1) + xx[xx.length - 1].layers,
-        cx = new Uint8Array(hx * rx);
-      xx.forEach(((Hx, Ox) => {
-        const hx = Ox + 1 < xx.length ? Math.min(Hx.layers, Kx) : Hx.layers;
-        cx.set(new Uint8Array(Hx.pixels.buffer, Hx.pixels.byteOffset, hx * rx), Ox * Kx * rx)
+
+    function VM(ee) {
+      return (0, he.x)(GM(), (0, he.S)(ee))
+    }
+
+    function yM(ee, Me, Pe) {
+      const Be = ee.documentElement.style,
+        fe = (0, he.L)(Me),
+        Ee = Be.getPropertyValue(fe);
+      try {
+        return Pe((ee => {
+          Be.setProperty(fe, String(ee))
+        }))
+      } finally {
+        "" === Ee ? Be.removeProperty(fe) : Be.setProperty(fe, Ee)
+      }
+    }
+
+    function LM(ee, Me) {
+      const [Pe, Be] = yM(ee, "hotbar", (Me => {
+        const Pe = Pe => {
+          var Be, fe;
+          return Me(Pe), null !== (Be = null === (fe = ee.querySelector(".HotBarGameItemsContainer")) || void 0 === fe ? void 0 : fe.getBoundingClientRect().width) && void 0 !== Be ? Be : 0
+        };
+        return [Pe(1), Pe(ve.k)]
       }));
-      const Jx = Math.max(1, Math.min(hx, Ox || hx));
-      if (Jx === hx) return [{
-        pixels: cx,
-        layers: hx
-      }];
-      const tx = [];
-      for (let Sx = 0; Sx < hx; Sx += Jx) {
-        const xx = Math.min(hx, Sx + Jx);
-        tx.push({
-          pixels: cx.slice(Sx * rx, xx * rx),
-          layers: xx - Sx
+      return Pe <= 0 ? ve.k : Math.min(ve.k, Math.max(1, Math.floor(Be / Pe / Me + 1e-6) * Me))
+    }
+    const CM = 3,
+      WM = .5,
+      YM = ee => ee.right - ee.left;
+    const TM = (ee, Me) => Math.abs((0, ce.e)(ee).x - (0, ce.e)(Me).x) + Math.abs((0, ce.e)(ee).y - (0, ce.e)(Me).y) + Math.abs(YM(ee) - YM(Me));
+
+    function xM(ee, Me, Pe, Be, fe) {
+      let {
+        canKeep: Ee = () => !0,
+        passes: Ne = CM,
+        before: Qe
+      } = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : {};
+      const Fe = Me.hudLayouts[Pe].hudLocked.filter(Ee);
+      if (0 === Fe.length) return Me;
+      const ge = [...Xe.c].filter((Be => !Fe.includes(Be) && (0, ve.D)(ee, Pe, Be).join() === (0, ve.D)(Me, Pe, Be).join())),
+        Ue = ee => {
+          const Me = (0, ce.O)(ge.flatMap((Me => ee[Me] ? [ee[Me]] : [])));
+          return {
+            ...ee,
+            cluster: null !== Me && void 0 !== Me ? Me : void 0
+          }
+        };
+      let Ke = null;
+      const ke = ee => {
+          Ke = ee;
+          const Me = fe(ee);
+          return Me && {
+            ...Me,
+            boxes: Ue(Me.boxes)
+          }
+        },
+        ie = Qe ? {
+          ...Qe,
+          boxes: Ue(Qe.boxes)
+        } : ke(ee),
+        de = ie && ke(Me);
+      if (!ie || !de) return Me;
+      const me = ie.boxes;
+      let Oe = de.boxes;
+      const Re = ie.keysAbove !== de.keysAbove,
+        ue = Re || Boolean(ie.shopAlone) !== Boolean(de.shopAlone),
+        Ze = new Set(Fe.filter((ee => !(0, Xe.A)(ee) || !("bag" === ee ? Re : ue))));
+      let Se = Me;
+      for (let De = 0; De < Ne && Ze.size > 0; De++) {
+        var re, Ie;
+        const ee = new Map;
+        for (const Me of Ze) {
+          const fe = me[Me],
+            Ee = Oe[Me],
+            Ne = fe && Ee ? HM(Me, (0, ve.D)(Se, Pe, Me), fe, Ee, Be) : null;
+          Ne ? ee.set(Me, Ne) : Ze.delete(Me)
+        }
+        if (0 === ee.size) break;
+        let fe = Se;
+        for (const [Me, Be] of ee) fe = (0, ve.ob)(fe, Pe, Me, Be);
+        const Ee = null === (re = ke(fe)) || void 0 === re ? void 0 : re.boxes;
+        if (!Ee) return Me;
+        let Ne = Se;
+        for (const [Me, Be] of ee) {
+          const ee = Ee[Me];
+          ee && TM(me[Me], ee) < TM(me[Me], Oe[Me]) - WM ? Ne = (0, ve.ob)(Ne, Pe, Me, Be) : Ze.delete(Me)
+        }
+        if (Ne === Se) break;
+        const Qe = [...ee.keys()].every((ee => Ze.has(ee)));
+        Se = Qe ? fe : Ne;
+        const Fe = Qe ? Ee : null === (Ie = ke(Se)) || void 0 === Ie ? void 0 : Ie.boxes;
+        if (!Fe) return Me;
+        Oe = Fe
+      }
+      return Ke !== Se && fe(Se), Se
+    }
+
+    function HM(ee, Me, Pe, Be, fe) {
+      let [Ee, Ne, Qe] = Me;
+      const Fe = ve.w[ee],
+        ge = {};
+      Fe.scale && YM(Be) > 0 && Math.abs(YM(Pe) - YM(Be)) > WM && (ge.scale = Math.max(ve.m, Math.min(ve.k, Qe * YM(Pe) / YM(Be))));
+      const Ue = (0, ce.e)(Pe).x - (0, ce.e)(Be).x,
+        Ke = (0, ce.e)(Pe).y - (0, ce.e)(Be).y;
+      return Fe.move && (Math.abs(Ue) > WM || Math.abs(Ke) > WM) && (ge.dx = Ee + Ue / fe.width, ge.dy = Ne + Ke / fe.height), void 0 === ge.scale && void 0 === ge.dx ? null : ge
+    }
+    let qM = 0;
+
+    function zM() {
+      return qM > 0
+    }
+    const pM = ee => 0 === ee.dx && 0 === ee.dy,
+      cM = .001,
+      jM = ee => Math.abs(ee.dx) >= 5e-4 || Math.abs(ee.dy) >= 5e-4 ? ee : {
+        dx: ee.dx,
+        dy: ee.dy < 0 ? -.001 : cM
+      };
+
+    function sM(ee) {
+      let {
+        preview: Me,
+        stageRef: Pe,
+        ringRef: Be,
+        centreLineRef: Ee,
+        snapCentre: Ne,
+        ready: Qe,
+        measure: Fe,
+        k: ge,
+        viewport: Ue,
+        boxes: Ke,
+        pieces: ke,
+        selected: ie,
+        insets: de,
+        layout: me,
+        canMove: Oe,
+        onSelect: Re,
+        onMove: ue
+      } = ee;
+      const Ze = (0, fe.useRef)(null),
+        Se = (0, fe.useCallback)((() => null !== Ze.current), []),
+        re = (ee, Me) => {
+          if (!Me) return null;
+          const Pe = (0, ce.e)(ee.origin),
+            Be = (0, ce.e)(Me),
+            fe = (ee.to.dx - ee.from.dx) * Ue.width,
+            Ee = (ee.to.dy - ee.from.dy) * Ue.height,
+            Ne = Me.right - Me.left,
+            Qe = Me.bottom - Me.top;
+          return {
+            skew: {
+              x: Be.x - Pe.x - fe,
+              y: Be.y - Pe.y - Ee
+            },
+            box: {
+              left: Pe.x - Ne / 2,
+              top: Pe.y - Qe / 2,
+              right: Pe.x + Ne / 2,
+              bottom: Pe.y + Qe / 2
+            }
+          }
+        },
+        Ie = (ee, Pe) => {
+          var fe;
+          const Ne = Ze.current;
+          if (!Ne || Ne.pointerId !== ee.pointerId) return;
+          Ze.current = null, null === (fe = Ee.current) || void 0 === fe || fe.classList.remove("Shown", "Snapped");
+          const Qe = Be.current;
+          if (Qe && null !== Ne.ringStyle && Qe.setAttribute("style", Ne.ringStyle), Pe && Ne.moved) {
+            const ee = pM(Ne.to) ? null : Fe(Ne.id),
+              Me = ee ? (0, ce.M)(ee, (0, ce.I)(Ue.width, Ue.height, de)) : {
+                x: 0,
+                y: 0
+              },
+              Pe = {
+                dx: Ne.to.dx + Me.x / Ue.width,
+                dy: Ne.to.dy + Me.y / Ue.height
+              },
+              Be = pM(Ne.to) ? Pe : jM(Pe);
+            ue(Ne.id, Be.dx, Be.dy)
+          } else Me(Ne.id, null), Pe && Ne.tapPick && Re(Ne.tapPick)
+        };
+      return {
+        busy: Se,
+        handlers: {
+          onPointerDown: ee => {
+            var Me;
+            if (!Qe || Ze.current || !ee.target.closest(".HudPreviewHandle")) return;
+            const Be = Pe.current.getBoundingClientRect(),
+              fe = {
+                x: (ee.clientX - Be.left) / ge,
+                y: (ee.clientY - Be.top) / ge
+              },
+              Ee = (0, ce.E)(fe, ke, 40 / ge),
+              Ne = null !== ie ? Xe.q.get(ie) : void 0,
+              Fe = void 0 !== Ne && null !== (0, ce.E)(fe, ke.filter((ee => {
+                let {
+                  id: Me
+                } = ee;
+                return Ne.has(Me)
+              })), 40 / ge),
+              Ue = "menu" === ie && void 0 !== Ke.menu && (0, ce.f)(Ke.menu, fe) && ("menu" === Ee || null !== Ee && (0, se.v)(Ee, me.hudElements[Ee])),
+              de = Fe ? ie : Ue ? "menu" : null,
+              ue = null !== de,
+              Se = null !== de && void 0 !== de ? de : Ee;
+            if (!Se) return;
+            if (function(ee) {
+                qM++;
+                const Me = Pe => {
+                  Pe.pointerId === ee && (qM = Math.max(0, qM - 1), window.removeEventListener("pointerup", Me, !0), window.removeEventListener("pointercancel", Me, !0))
+                };
+                window.addEventListener("pointerup", Me, !0), window.addEventListener("pointercancel", Me, !0)
+              }(ee.pointerId), !Oe(Se)) return void Re(ue && Ee ? Ee : Se);
+            Re(Se);
+            const [re, Ie] = null !== (Me = me.hudElements[Se]) && void 0 !== Me ? Me : [0, 0], De = {
+              dx: re,
+              dy: Ie
+            }, be = {
+              skew: {
+                x: 0,
+                y: 0
+              },
+              box: Ke[Se]
+            };
+            Ze.current = {
+              id: Se,
+              pointerId: ee.pointerId,
+              startX: ee.clientX,
+              startY: ee.clientY,
+              origin: Ke[Se],
+              from: De,
+              to: De,
+              moved: !1,
+              home: pM(De) ? {
+                centre: (0, ce.e)(Ke[Se]),
+                anchor: be
+              } : null,
+              away: pM(De) ? null : be,
+              anchor: be,
+              ringStyle: null,
+              tapPick: ue ? Ee : null
+            }, ee.currentTarget.setPointerCapture(ee.pointerId)
+          },
+          onPointerMove: ee => {
+            const Pe = Ze.current;
+            if (!Pe || Pe.pointerId !== ee.pointerId) return;
+            const fe = ee.clientX - Pe.startX,
+              Qe = ee.clientY - Pe.startY;
+            if (!Pe.moved && Math.hypot(fe, Qe) < 5) return;
+            const Ke = !Pe.moved;
+            var ke, ie;
+            (Pe.moved = !0, Ke) && (Pe.ringStyle = null !== (ke = null === (ie = Be.current) || void 0 === ie ? void 0 : ie.getAttribute("style")) && void 0 !== ke ? ke : null);
+            const me = (0, ce.I)(Ue.width, Ue.height, de);
+            if (!Pe.home) {
+              var Oe;
+              Pe.to = {
+                dx: 0,
+                dy: 0
+              }, Me(Pe.id, Pe.to);
+              const ee = Fe(Pe.id),
+                Be = null !== (Oe = re(Pe, ee)) && void 0 !== Oe ? Oe : {
+                  skew: {
+                    x: 0,
+                    y: 0
+                  },
+                  box: Pe.origin
+                },
+                fe = (0, ce.e)(Pe.origin);
+              Pe.home = {
+                centre: ee ? (0, ce.e)(ee) : {
+                  x: fe.x - Pe.from.dx * Ue.width,
+                  y: fe.y - Pe.from.dy * Ue.height
+                },
+                anchor: Be
+              }
+            }
+            const Re = Pe.home;
+            let ue = !1;
+            const Se = ee => {
+                ue = !1;
+                let Be = (0, ce.u)(ee.box, fe / ge, Qe / ge, me);
+                const Ee = Ue.width / 2;
+                if (Ne && Math.abs((0, ce.e)(Pe.origin).x + Be.x - Ee) <= 8 / ge) {
+                  const Me = Ee - (0, ce.e)(Pe.origin).x,
+                    fe = (0, ce.u)(ee.box, Me, Be.y, me);
+                  ue = Math.abs(fe.x - Me) < .01, ue && (Be = fe)
+                }
+                const Fe = (0, ce.B)(Pe.from, Be.x - ee.skew.x, Be.y - ee.skew.y, Ue.width, Ue.height);
+                Pe.to = jM(Fe), Pe.anchor = ee, Me(Pe.id, Pe.to)
+              },
+              Ie = (0, ce.u)(Re.anchor.box, fe / ge, Qe / ge, me),
+              De = Ee.current,
+              be = (0, ce.e)(Pe.origin),
+              ne = ((0, ve.U)(Pe.id) ? 20 : 6) / ge;
+            if (Math.abs(be.x + Ie.x - Re.centre.x) <= ne && Math.abs(be.y + Ie.y - Re.centre.y) <= ne) Pe.to = {
+              dx: 0,
+              dy: 0
+            }, Pe.anchor = Re.anchor, ue = Ne && Math.abs(Re.centre.x - Ue.width / 2) < 1, Me(Pe.id, Pe.to);
+            else if (Pe.away) Se(Pe.away);
+            else {
+              var Ae;
+              Se(Re.anchor), Pe.away = null !== (Ae = re(Pe, Fe(Pe.id))) && void 0 !== Ae ? Ae : Re.anchor, Se(Pe.away)
+            }
+            null === De || void 0 === De || De.classList.add("Shown"), null === De || void 0 === De || De.classList.toggle("Snapped", ue), (ee => {
+              const Me = Be.current;
+              if (Me) {
+                const {
+                  skew: Pe,
+                  box: Be
+                } = ee.anchor;
+                Me.style.left = Be.left * ge + "px", Me.style.top = Be.top * ge + "px", Me.style.width = (Be.right - Be.left) * ge + "px", Me.style.height = (Be.bottom - Be.top) * ge + "px", Me.style.translate = `${((ee.to.dx-ee.from.dx)*Ue.width+Pe.x)*ge}px ${((ee.to.dy-ee.from.dy)*Ue.height+Pe.y)*ge}px`
+              }
+            })(Pe)
+          },
+          onPointerUp: ee => {
+            Ie(ee, !0)
+          },
+          onPointerCancel: ee => {
+            Ie(ee, !1)
+          }
+        }
+      }
+    }
+    var hM = Pe(10371);
+
+    function tM(ee, Me) {
+      return Object.keys(ee).filter((ee => ee !== Me)).map((Me => ee[Me]))
+    }
+
+    function eP(ee) {
+      return ee.map((ee => {
+        let {
+          id: Me,
+          box: Pe
+        } = ee;
+        return `${Me}:${Pe.left},${Pe.top},${Pe.right},${Pe.bottom}`
+      })).join(";")
+    }
+
+    function MP(ee) {
+      const Me = [],
+        Pe = Me => (0, ve.U)(Me) && !ee.documentElement.classList.contains((0, he.F)(Me));
+      for (const Qe of ee.querySelectorAll(`[${Xe.g}]`)) {
+        const ee = Pe(Qe.getAttribute(Xe.g)) ? Qe.querySelector(".ScaleOnHover") : null,
+          Be = (null !== ee && void 0 !== ee ? ee : Qe).getBoundingClientRect();
+        (Be.width > 0 || Be.height > 0) && Me.push({
+          id: Qe.getAttribute(Xe.g),
+          box: (0, ce.j)(Be)
         })
       }
-      return tx
+      const Be = ee => (0, ce.O)(Me.filter((Me => {
+          let {
+            id: Pe
+          } = Me;
+          return ee(Pe)
+        })).map((ee => {
+          let {
+            box: Me
+          } = ee;
+          return Me
+        }))),
+        fe = {};
+      for (const Qe of new Set(Me.map((ee => ee.id)))) fe[Qe] = Be((ee => ee === Qe));
+      for (const [Qe, Fe] of Xe.q) {
+        const ee = Be((ee => Fe.has(ee)));
+        ee && (fe[Qe] = ee)
+      }
+      const Ee = ee.querySelector(".TouchInventoryKeys"),
+        Ne = Ee ? (0, ce.j)(Ee.getBoundingClientRect()) : null;
+      return {
+        boxes: fe,
+        pieces: Me,
+        pairHome: Ne
+      }
     }
-    Ox.d(Hx, {
-      b: () => rx,
-      c: () => hx
-    });
-    const Kx = new WeakMap;
 
-    function hx(xx, Hx, Ox) {
-      var rx, hx;
-      const cx = null !== (rx = Kx.get(xx)) && void 0 !== rx ? rx : new Map;
-      Kx.set(xx, cx);
-      const Jx = null !== (hx = cx.get(Hx[0])) && void 0 !== hx ? hx : [];
-      cx.set(Hx[0], Jx);
-      const tx = Jx.find((xx => xx.urls.length === Hx.length && xx.urls.every(((xx, Ox) => xx === Hx[Ox]))));
-      if (tx) return tx.built;
-      const Sx = {
-        urls: [...Hx],
-        built: Ox()
+    function PP(ee, Me, Pe) {
+      const Be = Me.right - Me.left,
+        fe = Me.bottom - Me.top;
+      return yM(ee, "cluster", (Me => {
+        const Ee = Pe => {
+            Me(Pe);
+            const Be = [...ee.querySelectorAll(`[${Xe.g}]:not(.HudPreviewGhost)`)].filter((ee => Xe.c.has(ee.getAttribute(Xe.g)))).map((ee => (0, ce.j)(ee.getBoundingClientRect()))),
+              fe = (0, ce.O)(Be);
+            return fe ? {
+              w: fe.right - fe.left,
+              h: fe.bottom - fe.top
+            } : null
+          },
+          Ne = ee => !ee || ee.w <= Be && ee.h <= fe,
+          Qe = Ee(1),
+          Fe = Ee(ve.k);
+        if (!Qe || Ne(Fe)) return ve.k;
+        const ge = (ee, Me, Pe) => Me > ee ? 1 + (Pe - ee) * (ve.k - 1) / (Me - ee) : ve.k;
+        let Ue = Math.floor(Math.min(ve.k, ge(Qe.w, Fe.w, Be), ge(Qe.h, Fe.h, fe)) / Pe + 1e-6) * Pe;
+        for (; Ue > 1 && !Ne(Ee(Ue));) Ue = Math.round(100 * (Ue - Pe)) / 100;
+        return Math.max(1, Ue)
+      }))
+    }
+
+    function BP(ee) {
+      JM(document, ee, {
+        keysAbove: !1
+      });
+      const Me = parseFloat(getComputedStyle(ee.documentElement).getPropertyValue("--touch-hotbar-ends-spare")),
+        Pe = Number.isFinite(Me) && Me < 0;
+      return JM(document, ee, {
+        keysAbove: Pe
+      }), (0, hM.e)(ee), Pe
+    }
+
+    function fP(ee) {
+      const Me = ee.querySelector(".TouchInventoryKey.ShopKey");
+      return null !== Me && "1" === getComputedStyle(Me).getPropertyValue("--touch-shop-above").trim()
+    }
+
+    function EP(ee, Me) {
+      let {
+        layout: Pe,
+        orientation: Be,
+        viewport: Ee,
+        replicaKey: Ne,
+        joystickFixed: Qe,
+        busy: Fe
+      } = Me;
+      const [ge, Ue] = (0, fe.useState)(null), [Ke, ke] = (0, fe.useState)({
+        boxes: {},
+        pieces: []
+      }), [ie, de] = (0, fe.useState)({
+        top: 0,
+        right: 0,
+        bottom: 0,
+        left: 0
+      }), [me, Oe] = (0, fe.useState)(!1), [Re, ue] = (0, fe.useState)(!1), [Ze, Se] = (0, fe.useState)(!1), re = (0, fe.useCallback)((ee => {
+        ue(ee), ee && Se(!0)
+      }), []), Ie = Pe.hudLayouts[Be].hudSafe;
+      (0, fe.useLayoutEffect)((() => {
+        const Me = ee.current.contentDocument;
+        Me.open(), Me.write("<!DOCTYPE html><html><head></head><body></body></html>"), Me.close(), Ue(Me)
+      }), [ee]);
+      const De = (0, fe.useCallback)((() => {
+          ge && ((0, se.w)(ge), ke(MP(ge)), de(function(ee, Me) {
+            const Pe = VM(ee),
+              [Be, fe, Ee, Ne] = Me ? (0, he.z)(Me, window.innerWidth, window.innerHeight, Pe) : Pe;
+            return {
+              top: Be,
+              right: fe,
+              bottom: Ee,
+              left: Ne
+            }
+          }(ge, Ie)))
+        }), [ge, Ie]),
+        be = (0, fe.useCallback)((() => {
+          ge && Oe(BP(ge))
+        }), [ge]),
+        ve = (0, fe.useRef)((() => {}));
+      return ve.current = () => {
+        be(), Fe() || De()
+      }, (0, fe.useLayoutEffect)((() => {
+        if (ge) return wM(document, ge, (() => {
+          ve.current()
+        }), re)
+      }), [ge, re]), (0, fe.useLayoutEffect)(be, [be, Ee]), (0, fe.useLayoutEffect)((() => {
+        ge && (JM(document, ge, {
+          keysAbove: me
+        }), lM(document, ge, Pe, Be, Qe), be(), De())
+      }), [ge, Pe, Be, me, Ne, Qe, Ee, De, be]), (0, fe.useEffect)((() => {
+        var ee;
+        if (!ge) return;
+        const Me = new ResizeObserver((() => {
+          Fe() || De()
+        }));
+        for (const Pe of ge.querySelectorAll(`[${Xe.g}]`)) Me.observe(Pe);
+        return null === (ee = ge.fonts) || void 0 === ee || ee.ready.then(De), () => {
+          Me.disconnect()
+        }
+      }), [ge, De, Fe, Ne]), {
+        doc: ge,
+        boxes: Ke.boxes,
+        pieces: Ke.pieces,
+        insets: ie,
+        keysAbove: me,
+        ready: Re,
+        settled: Ze
+      }
+    }
+    const NP = ["Above", "Below", "Left", "Right"];
+
+    function QP(ee, Me, Pe, Be, fe) {
+      const Ee = Pe[ee],
+        Ne = (Ee.left + Ee.right) / 2,
+        Qe = (Ee.top + Ee.bottom) / 2,
+        Fe = (7.5 * Me.length + 14) / Be,
+        ge = 18 / Be,
+        Ue = {
+          Above: {
+            left: Ne - Fe / 2,
+            top: Ee.top - ge,
+            right: Ne + Fe / 2,
+            bottom: Ee.top
+          },
+          Below: {
+            left: Ne - Fe / 2,
+            top: Ee.bottom,
+            right: Ne + Fe / 2,
+            bottom: Ee.bottom + ge
+          },
+          Left: {
+            left: Ee.left - Fe,
+            top: Qe - ge / 2,
+            right: Ee.left,
+            bottom: Qe + ge / 2
+          },
+          Right: {
+            left: Ee.right,
+            top: Qe - ge / 2,
+            right: Ee.right + Fe,
+            bottom: Qe + ge / 2
+          }
+        },
+        Ke = tM(Pe, ee),
+        ke = {
+          left: 0,
+          top: 0,
+          right: fe.width,
+          bottom: fe.height
+        };
+      return NP[(0, ce.y)(NP.map((ee => Ue[ee])), Ke, {
+        bounds: ke
+      })]
+    }
+
+    function FP() {
+      const [ee, Me] = (0, ze.c)();
+      return (0, fe.useMemo)((() => ({
+        width: ee,
+        height: Me
+      })), [ee, Me])
+    }
+
+    function gP(ee) {
+      var Me;
+      const {
+        layout: Pe,
+        orientation: Ee,
+        selected: Ne,
+        onSelect: Qe,
+        onMove: ge,
+        canMove: Ue,
+        actionButtons: Ke,
+        joystickFixed: ke,
+        presence: ie,
+        keyNames: me,
+        maxHeight: Oe,
+        fill: Re = !1,
+        apiRef: ue
+      } = ee, {
+        t: Ze
+      } = (0, Be.A)(), Se = FP(), Ie = (null !== (Me = (0, de.k)("maxAuraLevel")) && void 0 !== Me ? Me : 0) > 0, De = Pe.hudLayouts[Ee], be = (0, fe.useRef)(null), ne = (0, fe.useRef)(null), Ae = (0, fe.useRef)(null), ae = (0, fe.useRef)(null), oe = (0, fe.useRef)(null), we = (0, fe.useRef)(null), le = (0, pe.b)(be).width, Ge = Re ? 1 : le > 0 ? (0, ce.F)(le, Se.width, Se.height, Oe) : 0, Ve = (0, fe.useRef)((() => !1)), ye = (0, fe.useCallback)((() => Ve.current()), []), Le = `${Ke}:${ke}:${Ie}`, {
+        doc: Ce,
+        boxes: We,
+        pieces: Ye,
+        insets: Te,
+        keysAbove: xe,
+        ready: qe,
+        settled: ze
+      } = EP(Ae, {
+        layout: Pe,
+        orientation: Ee,
+        viewport: Se,
+        replicaKey: Le,
+        joystickFixed: ke,
+        busy: ye
+      }), te = (0, fe.useCallback)((ee => {
+        Ce && lM(document, Ce, ee, Ee, ke)
+      }), [Ce, Ee, ke]), eM = (0, fe.useCallback)((ee => {
+        if (!Ce || !ze) return null;
+        te(ee);
+        const Me = BP(Ce),
+          Pe = function(ee, Me) {
+            let {
+              boxes: Pe,
+              pieces: Be,
+              pairHome: fe
+            } = ee;
+            const Ee = Be.find((ee => Xe.p.has(ee.id)));
+            if (!Ee || !fe) return Pe;
+            const Ne = (0, ce.e)(fe),
+              Qe = Me(Ee.id),
+              Fe = YM(Ee.box) / Qe / 2,
+              ge = (Ee.box.bottom - Ee.box.top) / Qe / 2;
+            return {
+              ...Pe,
+              inventory: {
+                left: Ne.x - Fe,
+                top: Ne.y - ge,
+                right: Ne.x + Fe,
+                bottom: Ne.y + ge
+              }
+            }
+          }(MP(Ce), (Me => (0, ve.D)(ee, Ee, Me)[2]));
+        return {
+          boxes: Pe,
+          keysAbove: Me,
+          shopAlone: fP(Ce)
+        }
+      }), [Ce, ze, te, Ee]), MM = (0, fe.useRef)(null), PM = (0, fe.useRef)(null), BM = (0, fe.useRef)(Pe);
+      BM.current = Pe;
+      const fM = (0, fe.useCallback)((() => {
+        null !== MM.current && (cancelAnimationFrame(MM.current), MM.current = null)
+      }), []);
+      (0, fe.useEffect)((() => fM), [Pe, fM]);
+      const EM = (0, fe.useRef)(-1 / 0),
+        {
+          lockable: NM
+        } = ee,
+        QM = (0, fe.useCallback)((ee => {
+          if (te(ee), EM.current = performance.now(), !ze || 0 === Pe.hudLayouts[Ee].hudLocked.length) return;
+          const Me = Pe;
+          fM(), MM.current = requestAnimationFrame((() => {
+            var Pe;
+            if (MM.current = null, BM.current !== Me) return;
+            const Be = (null === (Pe = PM.current) || void 0 === Pe ? void 0 : Pe.from) === Me ? PM.current.measured : eM(Me);
+            Be && (PM.current = {
+              from: Me,
+              measured: Be
+            }), te(Be ? xM(Me, ee, Ee, Se, eM, {
+              canKeep: NM,
+              passes: 1,
+              before: Be
+            }) : ee)
+          }))
+        }), [te, ze, Pe, Ee, Se, eM, NM, fM]),
+        FM = sM({
+          preview: (ee, Me) => {
+            Me ? QM((0, ve.ob)(Pe, Ee, ee, Me)) : (fM(), te(Pe))
+          },
+          stageRef: ne,
+          ringRef: ae,
+          centreLineRef: oe,
+          snapCentre: Pe.hudSnapCentre,
+          ready: ze,
+          measure: ee => {
+            const Me = Ce && qe ? MP(Ce).boxes[ee] : void 0;
+            return Me && (0, ce.n)(Me, Se.width, Se.height) ? Me : null
+          },
+          k: Ge,
+          viewport: Se,
+          boxes: We,
+          pieces: Ye,
+          selected: Ne,
+          insets: Te,
+          layout: De,
+          canMove: Ue,
+          onSelect: Qe,
+          onMove: (ee, Me, Pe) => {
+            fM(), ge(ee, Me, Pe)
+          }
+        });
+      (0, fe.useLayoutEffect)((() => {
+        Ve.current = FM.busy
+      }), [FM.busy]);
+      const gM = (0, fe.useRef)([]),
+        UM = (0, fe.useRef)(De.hudElements);
+      (0, fe.useEffect)((() => {
+        for (const fe of Object.keys(De.hudElements)) {
+          var ee, Me, Pe, Be;
+          (null !== (ee = null === (Me = De.hudElements[fe]) || void 0 === Me ? void 0 : Me[2]) && void 0 !== ee ? ee : 1) > (null !== (Pe = null === (Be = UM.current[fe]) || void 0 === Be ? void 0 : Be[2]) && void 0 !== Pe ? Pe : 1) && Ue(fe) && !(0, se.v)(fe, De.hudElements[fe]) && gM.current.push(...(0, Xe.F)(fe, xe, Ue))
+        }
+        UM.current = De.hudElements
+      }), [De.hudElements, Ue, xe]), (0, fe.useEffect)((() => {
+        if (!qe) return;
+        const ee = (0, ce.I)(Se.width, Se.height, Te);
+        for (const Pe of (0, Xe.E)(gM.current.splice(0), We, ee, Ue)) {
+          const Be = We[Pe];
+          if (!Be || FM.busy() || !(0, ce.n)(Be, Se.width, Se.height)) continue;
+          const fe = (0, ce.M)(Be, ee);
+          if (0 !== fe.x || 0 !== fe.y) {
+            var Me;
+            const [ee, Be] = null !== (Me = De.hudElements[Pe]) && void 0 !== Me ? Me : [0, 0];
+            ge(Pe, ee + fe.x / Se.width, Be + fe.y / Se.height)
+          }
+        }
+      }), [We, qe]), (0, fe.useImperativeHandle)(ue, (() => ({
+        setScale: (ee, Me) => {
+          QM((0, ve.ob)(Pe, Ee, ee, {
+            scale: Me
+          }))
+        },
+        setKeyStyle: ee => {
+          te({
+            ...Pe,
+            ...ee
+          })
+        },
+        keepLocks: (ee, Me) => (fM(), xM(ee, Me, Ee, Se, eM, {
+          canKeep: NM
+        })),
+        setSafe: ee => {
+          const Me = (0, he.z)(ee, Se.width, Se.height, VM(null !== Ce && void 0 !== Ce ? Ce : document));
+          QM((0, ve.vb)(Pe, Ee, ee)), we.current && (we.current.style.inset = Me.map((ee => ee * Ge + "px")).join(" "))
+        }
+      })), [te, QM, eM, fM, NM, Ce, Pe, Ee, Se, Ge]);
+      const KM = (0, ve.q)(De.hudElements),
+        kM = Ne ? We[Ne] : void 0,
+        iM = Ne ? (0, Xe.z)(Ne, Ke, Ze, me) : "",
+        dM = (0, IM.e)(Se.width, Se.height),
+        mM = Ne ? (0, je.i)(Ne, Ye, De, dM) : [],
+        OM = new Set((0, se.s)(De.hudElements)),
+        RM = (0, se.D)(De, (0, se.B)(ie.rowIcons)).state,
+        ZM = mM.join(),
+        rM = (0, fe.useRef)(ee.onReady);
+      rM.current = ee.onReady, (0, fe.useEffect)((() => {
+        var ee;
+        null === (ee = rM.current) || void 0 === ee || ee.call(rM, ze)
+      }), [ze]);
+      const DM = (0, fe.useRef)(ee.onMeasured);
+      (0, fe.useLayoutEffect)((() => {
+        DM.current = ee.onMeasured
+      }));
+      const bM = (0, fe.useRef)({
+          layout: null,
+          input: "",
+          caps: {}
+        }),
+        vM = [eP(Ye), Se.width, Se.height, Te.top, Te.right, Te.bottom, Te.left, qe, Le].join("|");
+      (0, fe.useEffect)((() => {
+        const ee = ZM ? ZM.split(",") : [],
+          Me = () => {
+            var Me;
+            null === (Me = DM.current) || void 0 === Me || Me.call(DM, We, ee, bM.current.caps)
+          };
+        let Pe;
+        const Be = () => {
+          const ee = BM.current;
+          if (!Ce || ee === bM.current.layout && vM === bM.current.input) return !1;
+          const fe = EM.current + 250 - performance.now();
+          return ee === bM.current.layout && (fe > 0 || ye()) ? (Pe = setTimeout((() => {
+            Be() && Me()
+          }), Math.max(fe, 62.5)), !1) : (bM.current = {
+            layout: ee,
+            input: vM,
+            caps: {
+              hotbar: LM(Ce, SM),
+              cluster: PP(Ce, (0, ce.I)(Se.width, Se.height, Te), SM)
+            }
+          }, !0)
+        };
+        return Be(), Me(), () => {
+          clearTimeout(Pe)
+        }
+      }), [We, ZM, Ce, Se, Te, vM, ye]);
+      const nM = ee => ({
+        left: ee.left * Ge,
+        top: ee.top * Ge,
+        width: (ee.right - ee.left) * Ge,
+        height: (ee.bottom - ee.top) * Ge
+      });
+      return (0, re.jsx)("div", {
+        ref: be,
+        className: Fe()("HudPreviewBox", {
+          Fill: Re
+        }),
+        style: {
+          height: Se.height * Ge
+        },
+        children: (0, re.jsxs)("div", {
+          ref: ne,
+          className: "HudPreviewStage",
+          style: {
+            width: Se.width * Ge,
+            height: Se.height * Ge
+          },
+          children: [(0, re.jsx)("iframe", {
+            ref: Ae,
+            className: "HudPreviewFrame",
+            title: Ze("hudLayout:preview"),
+            "aria-hidden": !0,
+            tabIndex: -1,
+            style: {
+              width: Se.width,
+              height: Se.height,
+              transform: `scale(${Ge})`
+            }
+          }), Ce && (0, He.createPortal)((0, re.jsx)(uM, {
+            presence: ie,
+            portraitPhone: dM,
+            hidden: KM,
+            actionButtons: Ke,
+            joystickFixed: ke,
+            keysAbove: xe,
+            auraBar: Ie,
+            trayState: RM,
+            moved: OM
+          }), Ce.body), (0, re.jsxs)("div", {
+            className: "HudPreviewOverlay",
+            ...FM.handlers,
+            children: [(0, re.jsx)("div", {
+              ref: we,
+              className: "HudPreviewSafeZone",
+              style: {
+                top: Te.top * Ge,
+                right: Te.right * Ge,
+                bottom: Te.bottom * Ge,
+                left: Te.left * Ge
+              }
+            }), Ye.map(((ee, Me) => {
+              let {
+                id: Pe,
+                box: Be
+              } = ee;
+              return (0, re.jsx)("div", {
+                className: "HudPreviewHandle",
+                style: nM((0, ce.v)(Be, 40 / Ge))
+              }, `${Pe}:${Me}`)
+            })), De.hudLocked.map((ee => {
+              const Me = We[ee];
+              return Me && (0, re.jsx)("span", {
+                className: "HudPreviewLockBadge",
+                style: {
+                  left: Me.right * Ge,
+                  top: Me.top * Ge
+                },
+                children: (0, re.jsx)(Je.c, {
+                  name: "lock"
+                })
+              }, ee)
+            })), (0, re.jsx)("div", {
+              ref: oe,
+              className: "HudPreviewCentreLine",
+              style: {
+                left: Se.width / 2 * Ge
+              }
+            }), Ne && kM && (0, re.jsx)("div", {
+              ref: ae,
+              className: Fe()("HudPreviewRing", {
+                Fixed: !Ue(Ne),
+                Overlap: mM.length > 0
+              }),
+              style: nM(kM),
+              children: (0, re.jsx)("span", {
+                className: Fe()("HudPreviewRingLabel", QP(Ne, iM, We, Ge, Se)),
+                children: iM
+              })
+            })]
+          })]
+        })
+      })
+    }
+
+    function UP(ee, Me) {
+      (0, fe.useEffect)((() => {
+        var Pe;
+        null === (Pe = ee.current) || void 0 === Pe || Pe.toggleAttribute("inert", Me)
+      }), [ee, Me])
+    }
+    const KP = "hudFullScreen";
+
+    function kP(ee) {
+      let {
+        onScale: Me,
+        onHidden: Pe,
+        onReset: Ee,
+        locked: Ne,
+        lockable: Qe,
+        onLocked: Fe,
+        onClose: Ue,
+        ...Ke
+      } = ee;
+      const {
+        t: ke
+      } = (0, Be.A)(), ie = (0, fe.useRef)(null);
+      (0, qe.y)("popup", ie, Ue),
+      function(ee) {
+        const Me = (0, fe.useRef)(ee);
+        Me.current = ee, (0, fe.useEffect)((() => {
+          window.history.pushState({
+            ...window.history.state,
+            [KP]: !0
+          }, "");
+          let ee = !1;
+          const Pe = () => {
+            ee = !0, Me.current()
+          };
+          return window.addEventListener("popstate", Pe), () => {
+            var Me;
+            window.removeEventListener("popstate", Pe), !ee && null !== (Me = window.history.state) && void 0 !== Me && Me[KP] && window.history.back()
+          }
+        }), [])
+      }(Ue), (0, fe.useEffect)((() => {
+        function ee(ee) {
+          "Escape" === ee.key && (ee.stopPropagation(), Ue())
+        }
+        return window.addEventListener("keydown", ee, !0), () => {
+          window.removeEventListener("keydown", ee, !0)
+        }
+      }), [Ue]);
+      const {
+        selected: de
+      } = Ke, me = (0, fe.useRef)(null), Oe = (0, fe.useRef)(null), [Re, ue] = (0, fe.useState)(!1);
+      UP(Oe, !Re);
+      const [Ze, Se] = (0, fe.useState)(null), [Ie, De] = (0, fe.useState)([]), [be, ve] = ZM(), ne = (0, fe.useRef)(Ke.selected);
+      ne.current = Ke.selected;
+      const Ae = (0, fe.useRef)({}),
+        ae = (0, fe.useCallback)((() => {
+          const ee = me.current;
+          ee && Se(function(ee, Me, Pe) {
+            var Be;
+            const {
+              innerWidth: fe,
+              innerHeight: Ee
+            } = window, Ne = ee.offsetWidth, Qe = ee.offsetHeight, Fe = Math.max(GM()[0], 6), ge = [];
+            for (const ke of [Fe, .2 * Ee, .5 * Ee - Qe / 2, .33 * Ee])
+              for (const ee of [.5, .3, .7]) ge.push({
+                left: Math.max(0, Math.min(fe - Ne - 6, Math.max(6, fe * ee - Ne / 2))),
+                top: ke
+              });
+            const Ue = ge.map((ee => ({
+                left: ee.left - 6,
+                top: ee.top - 6,
+                right: ee.left + Ne + 6,
+                bottom: ee.top + Qe + 6
+              }))),
+              Ke = tM(Me, Pe);
+            return ge[(0, ce.y)(Ue, Ke, {
+              avoid: Pe && null !== (Be = Me[Pe]) && void 0 !== Be ? Be : null
+            })]
+          }(ee, Ae.current, ne.current))
+        }), []),
+        oe = (0, fe.useCallback)(((ee, Me, Pe) => {
+          De(Me), ve(Pe), Ae.current = ee, ae()
+        }), [ae, ve]);
+      return (0, fe.useLayoutEffect)(ae, [Ke.selected, ae]), (0, He.createPortal)((0, re.jsxs)("div", {
+        ref: ie,
+        className: "HudFullScreenEditor",
+        children: [(0, re.jsx)(gP, {
+          ...Ke,
+          maxHeight: window.innerHeight,
+          fill: !0,
+          onMeasured: oe,
+          onReady: ue,
+          lockable: Qe
+        }), (0, re.jsxs)("div", {
+          ref: me,
+          className: "HudFullScreenToolbar",
+          style: null === Ze ? void 0 : {
+            left: Ze.left,
+            top: Ze.top,
+            transform: "none"
+          },
+          children: [(0, re.jsx)("div", {
+            ref: Oe,
+            className: "HudFullScreenControls",
+            children: (0, re.jsx)(rM, {
+              selected: de,
+              layout: Ke.layout.hudLayouts[Ke.orientation],
+              actionButtons: Ke.actionButtons,
+              keyNames: Ke.keyNames,
+              overlaps: Ie,
+              scaleCaps: be,
+              onScale: Me,
+              onHidden: Pe,
+              onReset: Ee,
+              locked: Ne,
+              lockable: Qe,
+              onLocked: Fe,
+              joystickFixed: Ke.joystickFixed
+            })
+          }), (0, re.jsx)(ge.h, {
+            className: "HudFullScreenDone",
+            onClick: Ue,
+            padDefaultFocus: !0,
+            children: ke("hudLayout:done")
+          })]
+        })]
+      }), document.body)
+    }
+    var iP = Pe(10382);
+    const dP = [{
+      colour: Pe(3567).c,
+      name: "default"
+    }, {
+      colour: "#e34f4f",
+      name: "red"
+    }, {
+      colour: "#e8590c",
+      name: "orange"
+    }, {
+      colour: "#07940e",
+      name: "green"
+    }, {
+      colour: "#2671d7",
+      name: "blue"
+    }, {
+      colour: "#9b39d5",
+      name: "purple"
+    }, {
+      colour: "#c16088",
+      name: "pink"
+    }, {
+      colour: "#0f0f0f",
+      name: "black"
+    }];
+
+    function mP(ee) {
+      let {
+        colour: Me,
+        previewApi: Pe
+      } = ee;
+      const {
+        t: Ee
+      } = (0, Be.A)(), [Ne, Qe] = (0, fe.useState)(null), Fe = (0, fe.useRef)(null), ge = (0, fe.useRef)(), Ue = (0, fe.useRef)(!1), Ke = (0, fe.useCallback)((() => {
+        clearTimeout(ge.current), null !== Fe.current && ((0, ve.$)(Fe.current), Fe.current = null)
+      }), []);
+      return (0, fe.useEffect)((() => Ke), [Ke]), (0, re.jsx)(iP.b, {
+        label: Ee("hudLayout:keyColour"),
+        value: null !== Ne && void 0 !== Ne ? Ne : Me,
+        swatches: dP.map((ee => ({
+          colour: ee.colour,
+          label: Ee(`hudLayout:keyColour_${ee.name}`)
+        }))),
+        customLabel: Ee("hudLayout:keyColourCustom"),
+        onChange: ee => {
+          var Me;
+          Fe.current = ee, Qe(ee), null === (Me = Pe.current) || void 0 === Me || Me.setKeyStyle({
+            hudKeyColour: ee
+          }), clearTimeout(ge.current), ge.current = setTimeout((() => {
+            Ke(), Qe(null)
+          }), 250), Ue.current || (Ue.current = !0, (0, De.reportAnalyticsClick)({
+            id: "hud_layout.edit",
+            value: "colour"
+          }))
+        }
+      })
+    }
+    const OP = ee => `${Math.round(100*ee)}%`;
+
+    function RP(ee) {
+      let {
+        info: Me,
+        tuple: Pe,
+        props: fe
+      } = ee;
+      const {
+        t: Ee
+      } = (0, Be.A)();
+      return (0, re.jsx)(ie.j, {
+        name: Ee("hudLayout:size"),
+        min: ve.m,
+        max: ve.k,
+        step: SM,
+        initValue: Pe[2],
+        disabled: fe.locked.has(Me.id),
+        selectableMax: fe.scaleCaps[Me.id],
+        cappedNote: Ee("hudLayout:sizeCapped"),
+        format: OP,
+        onChange: ee => {
+          fe.onScalePreview(Me.id, ee)
+        },
+        onChangeComplete: ee => {
+          fe.onScale(Me.id, ee)
+        }
+      })
+    }
+
+    function uP(ee) {
+      const {
+        t: Me
+      } = (0, Be.A)(), {
+        present: Pe,
+        elements: Ee,
+        selected: Ne,
+        onSelect: Qe,
+        onHidden: ge,
+        onReset: Ue,
+        note: Ke,
+        actionButtons: ke,
+        keyNames: ie,
+        sizeBesidePreview: de,
+        locked: me,
+        lockable: Oe,
+        onLocked: Re
+      } = ee, {
+        rowIconsOpen: ue,
+        onRowIconsOpen: Ze
+      } = ee, Se = (0, fe.useRef)(null), Ie = null !== Ne && (ue || !(0, ve.U)(Ne));
+      return (0, fe.useEffect)((() => {
+        var ee;
+        const Me = Ne ? null === (ee = Se.current) || void 0 === ee ? void 0 : ee.querySelector(`[data-hud-row="${Ne}"]`) : null;
+        if (!Me) return;
+        const Pe = Me.closest(".SettingsMenuRight"),
+          Be = performance.now();
+        let fe = null;
+        const Ee = () => {
+            clearInterval(Fe), null === Pe || void 0 === Pe || Pe.removeEventListener("scroll", Qe)
+          },
+          Qe = () => {
+            zM() || Ee()
+          },
+          Fe = setInterval((() => {
+            const ee = performance.now();
+            ee - Be > 1500 ? Ee() : zM() ? fe = null : null === fe ? fe = ee : ee - fe >= 150 && (Ee(), function(ee) {
+              var Me;
+              const Pe = ee.closest(".SettingsMenuRight"),
+                Be = null === (Me = ee.closest(".HudLayoutSettings")) || void 0 === Me ? void 0 : Me.querySelector(".HudLayoutPreviewBox");
+              if (!Pe || !Be) return;
+              const fe = Be.getBoundingClientRect().bottom + 8,
+                Ee = Pe.getBoundingClientRect().bottom - 8,
+                Ne = ee.getBoundingClientRect();
+              Ne.top < fe ? Pe.scrollBy({
+                top: Ne.top - fe,
+                behavior: "smooth"
+              }) : Ne.bottom > Ee && Pe.scrollBy({
+                top: Math.min(Ne.bottom - Ee, Ne.top - fe),
+                behavior: "smooth"
+              })
+            }(Me))
+          }), 50);
+        return null === Pe || void 0 === Pe || Pe.addEventListener("scroll", Qe, {
+          passive: !0
+        }), Ee
+      }), [Ne, Ie]), (0, re.jsx)("div", {
+        ref: Se,
+        className: "SettingBoxGroup HudElementList",
+        children: Xe.m.filter((ee => Pe.has(ee.id) && (ue || !(0, ve.U)(ee.id)))).map((Pe => {
+          const Be = (0, ve.F)(Ee, Pe.id),
+            fe = (0, ve.t)(Ee, Pe.id),
+            Se = Pe.id === Ne,
+            Ie = Pe.scale && !de,
+            De = Ke(Pe.id, Se);
+          return (0, re.jsxs)("div", {
+            "data-hud-row": Pe.id,
+            className: Fe()("SettingBox HudElementRow", {
+              Open: Se,
+              Hidden: fe,
+              Child: void 0 !== Pe.parent,
+              Grandchild: (0, Xe.t)(Pe.id).length > 1
+            }),
+            children: [(0, re.jsxs)("div", {
+              className: "HudElementRowHead",
+              children: [(0, re.jsx)("button", {
+                type: "button",
+                className: "HudElementRowName",
+                "aria-expanded": Ie ? Se : void 0,
+                onClick: () => {
+                  Qe(Pe.id)
+                },
+                children: (0, re.jsxs)("span", {
+                  className: "HudElementRowLabel",
+                  children: [(0, Xe.z)(Pe.id, ke, Me, ie), Pe.scale && 1 !== Be[2] && !(Se && Ie) && (0, re.jsxs)(re.Fragment, {
+                    children: [" ", (0, re.jsx)("span", {
+                      className: "HudElementRowSize",
+                      children: OP(Be[2])
+                    })]
+                  }), Ie && (0, re.jsxs)(re.Fragment, {
+                    children: [" ", (0, re.jsx)("span", {
+                      className: "HudElementRowChevron",
+                      children: "\u25be"
+                    })]
+                  })]
+                })
+              }), (0, re.jsx)(ye, {
+                className: "HudElementRowIcon",
+                keepPlace: !0,
+                id: Pe.id,
+                actionButtons: ke,
+                keyNames: ie,
+                locked: me.has(Pe.id),
+                lockable: Oe(Pe.id),
+                onLocked: Re
+              }), "menu" === Pe.id && (0, re.jsx)(Le, {
+                className: "HudElementRowIcon",
+                open: ue,
+                name: (0, Xe.z)(Pe.id, ke, Me, ie),
+                onToggle: Ze
+              }), "menu" !== Pe.id && (0, re.jsx)(Ge, {
+                className: "HudElementRowIcon",
+                keepPlace: !0,
+                id: Pe.id,
+                elements: Ee,
+                actionButtons: ke,
+                keyNames: ie,
+                onHidden: ge
+              }), (0, re.jsx)(Ve, {
+                className: "HudElementRowIcon",
+                keepPlace: !0,
+                onlyWhenMoved: !0,
+                locked: me.has(Pe.id),
+                id: Pe.id,
+                elements: Ee,
+                actionButtons: ke,
+                keyNames: ie,
+                onReset: Ue
+              })]
+            }), Se && Ie && (0, re.jsx)(RP, {
+              info: Pe,
+              tuple: Be,
+              props: ee
+            }), De && (0, re.jsx)("div", {
+              className: "HudElementNote",
+              children: De
+            })]
+          }, Pe.id)
+        }))
+      })
+    }
+
+    function ZP(ee) {
+      let {
+        preview: Me,
+        quick: Pe,
+        onFullScreen: Ee,
+        resting: Ne,
+        onSidePanel: Qe
+      } = ee;
+      const {
+        t: Fe
+      } = (0, Be.A)(), Ue = FP(), Ke = (0, fe.useRef)(null), {
+        width: ke
+      } = (0, pe.b)(Ke), ie = Math.floor(Ue.width * Math.min(1, Me.maxHeight / Ue.height)), de = ke - ie - 12, me = de >= 130, Oe = ke > 0;
+      (0, fe.useEffect)((() => {
+        Oe && Qe(me)
+      }), [Oe, me, Qe]);
+      const Re = (0, ce.F)(me ? ie : ke, Ue.width, Ue.height, Me.maxHeight),
+        ue = Ne ? (0, re.jsx)("div", {
+          className: "HudPreviewResting",
+          style: {
+            height: Ue.height * Re
+          }
+        }) : (0, re.jsx)(gP, {
+          ...Me
+        }),
+        Ze = ee => (0, re.jsxs)(ge.S, {
+          className: "HudLayoutFullScreenButton",
+          ariaLabel: Fe("hudLayout:fullScreen"),
+          analyticsClick: {
+            id: "hud_layout.full_screen"
+          },
+          onClick: Ee,
+          children: [(0, re.jsx)(Je.c, {
+            name: "expand"
+          }), ee && (0, re.jsx)("span", {
+            children: Fe("hudLayout:fullScreen")
+          })]
+        });
+      return (0, re.jsxs)("div", {
+        ref: Ke,
+        className: "SettingBox HudLayoutPreviewBox",
+        children: [ke > 0 && me && (0, re.jsxs)("div", {
+          className: "HudLayoutPreviewRow",
+          children: [(0, re.jsx)("div", {
+            style: {
+              width: ie
+            },
+            children: ue
+          }), (0, re.jsx)("div", {
+            className: "HudLayoutSidePanel",
+            children: (0, re.jsx)(rM, {
+              selected: Me.selected,
+              ...Pe,
+              joystickFixed: Me.joystickFixed,
+              extra: Ze(!Me.selected || de >= 278)
+            })
+          })]
+        }), ke > 0 && !me && (0, re.jsxs)(re.Fragment, {
+          children: [ue, (0, re.jsx)("div", {
+            className: "HudLayoutCornerButton",
+            children: Ze(!1)
+          })]
+        })]
+      })
+    }
+    var SP = Pe(5383),
+      rP = Pe(3557),
+      IP = Pe(3515);
+    const DP = ee => {
+      const Me = he.r * ("sides" === ee ? window.innerWidth : window.innerHeight);
+      return Math.min(64, 2 * Math.floor(Me / 2))
+    };
+
+    function bP(ee, Me, Pe) {
+      const [Be, fe, Ee, Ne] = ee;
+      return "sides" === Me ? [Be, Pe, Ee, Pe] : [Pe, fe, Pe, Ne]
+    }
+    const vP = [null, null, null, null],
+      nP = ee => `${ee}px`;
+
+    function AP(ee) {
+      let {
+        safe: Me,
+        onPreview: Pe,
+        onCommit: Ee
+      } = ee;
+      const {
+        t: Ne
+      } = (0, Be.A)(), Qe = (0, he.z)(null !== Me && void 0 !== Me ? Me : vP, window.innerWidth, window.innerHeight, VM(document).map(Math.round)), Fe = (0, fe.useRef)(null !== Me && void 0 !== Me ? Me : vP);
+      Fe.current = null !== Me && void 0 !== Me ? Me : vP;
+      const Ue = ee => {
+        const Me = Math.min(DP(ee), "sides" === ee ? Math.max(Qe[1], Qe[3]) : Math.max(Qe[0], Qe[2]));
+        return (0, re.jsx)(ie.j, {
+          name: Ne("sides" === ee ? "hudLayout:safeSides" : "hudLayout:safeEnds"),
+          min: 0,
+          max: DP(ee),
+          step: 2,
+          initValue: Me,
+          format: nP,
+          onChange: Me => {
+            Pe(bP(Fe.current, ee, Me))
+          },
+          onChangeComplete: Be => {
+            if (Be === Me) return void Pe(Fe.current);
+            const fe = bP(Fe.current, ee, Be);
+            Fe.current = fe, Ee(fe), (0, De.reportAnalyticsClick)({
+              id: "hud_layout.safe_zone",
+              value: ee
+            })
+          }
+        })
       };
-      return Jx.push(Sx), Sx.built.catch((() => {
-        Jx.splice(Jx.indexOf(Sx), 1)
-      })), Sx.built
+      return (0, re.jsxs)("div", {
+        className: "SettingBoxGroup HudSafeZone",
+        children: [(0, re.jsxs)("div", {
+          className: "SettingBox HudSafeZoneHeader",
+          children: [(0, re.jsx)("div", {
+            children: Ne("hudLayout:safeZone")
+          }), (0, re.jsx)(ge.S, {
+            active: null === Me,
+            pressed: null === Me,
+            onClick: () => {
+              Ee(null)
+            },
+            children: Ne("hudLayout:safeZoneAuto")
+          })]
+        }), Ue("sides"), Ue("ends")]
+      })
+    }
+    const aP = {
+      cluster: "hudLayout:clusterNote",
+      inventory: "hudLayout:inventoryNote",
+      menu: "hudLayout:menuNote",
+      arrows: "hudLayout:arrowsNote",
+      sprint: "hudLayout:sprintNote",
+      effects: "hudLayout:effectsNote",
+      zoom: "hudLayout:zoomNote",
+      drop: "hudLayout:dropNote"
+    };
+
+    function oP() {
+      const {
+        t: ee
+      } = (0, Be.A)(), Me = (0, ve.nb)(), {
+        clientEscMenuOptions: Pe
+      } = (0, Ue.o)(["clientEscMenuOptions"]), Ee = (0, ne.h)(), Ne = Me.hudLayouts[Ee], [Qe, Fe] = (0, fe.useState)(null), {
+        rowIconsOpen: Ke,
+        onRowIconsOpen: ke,
+        select: de
+      } = function(ee, Me) {
+        const [Pe, Be] = (0, fe.useState)((() => ve.J.some((Me => void 0 !== ee.hudElements[Me] || ee.hudLocked.includes(Me))))), Ee = (0, fe.useCallback)((ee => {
+          Me(ee), (0, ve.U)(ee) && Be(!0)
+        }), [Me]);
+        return {
+          rowIconsOpen: Pe,
+          onRowIconsOpen: Be,
+          select: Ee
+        }
+      }(Ne, Fe), [me, Oe] = (0, fe.useState)([]), [Re, ue] = (0, fe.useState)(null), [Ze, Se] = ZM(), Ie = (0, fe.useCallback)(((ee, Me, Pe) => {
+        Oe(Me), Se(Pe);
+        const Be = Object.keys(ee);
+        ue((ee => (null === ee || void 0 === ee ? void 0 : ee.size) === Be.length && Be.every((Me => ee.has(Me))) ? ee : new Set(Be)))
+      }), [Se]), {
+        gameState: be
+      } = (0, Ue.o)(["gameState"]), Ae = (0, rP.f)(), oe = (0, IP.m)(), [we] = (0, fe.useState)((() => {
+        var ee, Me, Pe, Be;
+        return "inGame" === be ? (0, MM.v)(document, Ae, {
+          rightOfCamera: null !== (ee = null === (Me = oe.rightOfCamera) || void 0 === Me ? void 0 : Me.icon) && void 0 !== ee ? ee : null,
+          leftEnd: null !== (Pe = null === (Be = oe.leftEnd) || void 0 === Be ? void 0 : Be.icon) && void 0 !== Pe ? Pe : null
+        }) : MM.b
+      })), Je = (0, fe.useRef)(null), le = (0, fe.useRef)(null), Ge = function(ee) {
+        const [Me, Pe] = (0, fe.useState)((() => .4 * window.innerHeight));
+        return (0, fe.useLayoutEffect)((() => {
+          var Me;
+          const Be = null === (Me = ee.current) || void 0 === Me ? void 0 : Me.closest(".SettingsMenuRight");
+          if (!Be) return;
+          const fe = () => {
+            const ee = Be.clientHeight < wP ? .4 : .5;
+            Pe(Math.max(80, Be.clientHeight * ee - 24))
+          };
+          fe();
+          const Ee = new ResizeObserver(fe);
+          return Ee.observe(Be), () => {
+            Ee.disconnect()
+          }
+        }), [ee]), Me
+      }(le), Ve = (0, SP.r)(Pe.joystickMode), ye = Pe.touchActionButtons, Le = (0, fe.useMemo)((() => (0, MM.s)(we, ye)), [we, ye]), Ce = (0, fe.useMemo)((() => new Set((0, MM.p)(we, ye).map((ee => MM.d[ee])))), [we, ye]);
+      (0, fe.useEffect)((() => {
+        (0, De.reportAnalyticsClick)({
+          id: "hud_layout.open"
+        })
+      }), []);
+      const [We, Ye] = (0, fe.useState)(!1), [He, qe] = (0, fe.useState)(!1), ze = (0, fe.useRef)(null);
+      UP(ze, !He);
+      const [pe, ce] = (0, fe.useState)(!1), je = (0, fe.useCallback)((() => {
+        ce(!1)
+      }), []), he = (0, fe.useMemo)((() => new Set(Ne.hudLocked)), [Ne.hudLocked]), te = ee => {
+        var Me, Pe;
+        const Be = (0, ve.o)(),
+          fe = ee(Be);
+        (0, ve.ib)(null !== (Me = null === (Pe = Je.current) || void 0 === Pe ? void 0 : Pe.keepLocks(Be, fe)) && void 0 !== Me ? Me : fe)
+      }, eM = (ee, Me) => {
+        te((Pe => (0, ve.ob)(Pe, Ee, ee, Me)))
+      }, PM = (ee, Me, Pe) => {
+        eM(ee, {
+          dx: Me,
+          dy: Pe
+        }), (0, De.reportAnalyticsClick)({
+          id: "hud_layout.edit",
+          value: `move:${ee}`
+        })
+      }, BM = (ee, Me) => {
+        te((Pe => (0, ve.sb)(Pe, Ee, ee, Me)))
+      }, fM = ee => {
+        const Me = Xe.j[ee];
+        return (Me.move || Me.scale) && ("joystick" !== ee || Ve) && !(0, se.v)(ee, Ne.hudElements[ee])
+      }, EM = ee => Xe.j[ee].move && ("joystick" !== ee || Ve) && !he.has(ee), NM = new Set(Xe.m.map((ee => ee.id)).filter((ee => {
+        const Me = (0, ve.U)(ee) && !we.rowIcons.includes(ee) || ve.w[ee].hiddenByDefault && !(0, MM.m)(we, ee);
+        return null === Re || Re.has(ee) || (0, ve.t)(Ne.hudElements, ee) && !Me
+      }))), QM = {
+        present: NM,
+        actionButtons: ye,
+        keyNames: Le,
+        scaleCaps: Ze,
+        sizeBesidePreview: We,
+        elements: Ne.hudElements,
+        selected: Qe,
+        onSelect: de,
+        rowIconsOpen: Ke,
+        onRowIconsOpen: ke,
+        onScalePreview: (ee, Me) => {
+          var Pe;
+          null === (Pe = Je.current) || void 0 === Pe || Pe.setScale(ee, Me)
+        },
+        onScale: (ee, Me) => {
+          eM(ee, {
+            scale: Me
+          }), (0, De.reportAnalyticsClick)({
+            id: "hud_layout.edit",
+            value: `size:${ee}`
+          })
+        },
+        onHidden: (ee, Me) => {
+          eM(ee, {
+            hidden: Me
+          }), (0, De.reportAnalyticsClick)({
+            id: "hud_layout.edit",
+            value: `${Me?"hide":"show"}:${ee}`
+          })
+        },
+        onReset: ee => {
+          eM(ee, ve.d)
+        },
+        locked: he,
+        lockable: fM,
+        onLocked: BM,
+        note: (Me, Pe) => {
+          const Be = Pe && me.length > 0 ? ee("hudLayout:overlapsNote", {
+            names: (0, Xe.x)(me, ye, ee, Le)
+          }) : null;
+          if (Pe && Te(Me, Ve)) return (0, re.jsxs)(re.Fragment, {
+            children: [Be && (0, re.jsx)("span", {
+              children: Be
+            }), (0, re.jsx)("span", {
+              children: ee("hudLayout:floatingJoystickNote")
+            }), !We && (0, re.jsx)(xe, {})]
+          });
+          if (Be) return Be;
+          const fe = Pe && he.has(Me) ? ee("hudLayout:lockedNote") : null,
+            Ee = Pe && Ce.has(Me) ? ee("hudLayout:contextSlotNote") : null;
+          if (fe || Ee) return (0, re.jsxs)(re.Fragment, {
+            children: [fe && (0, re.jsx)("span", {
+              children: fe
+            }), Ee && (0, re.jsx)("span", {
+              children: Ee
+            })]
+          });
+          if (Pe && (0, se.v)(Me, Ne.hudElements[Me]) && EM(Me)) return ee("hudLayout:rowIconNote");
+          const Qe = aP[Me];
+          return Pe && Qe ? ee(Qe) : (0, Xe.A)(Me) && (0, ve.t)(Ne.hudElements, Me) ? ee("hudLayout:inventoryHiddenNote", {
+            name: (0, Xe.z)(Me, ye, ee, Le)
+          }) : null
+        }
+      };
+      return (0, re.jsxs)("div", {
+        ref: le,
+        className: "HudLayoutSettings",
+        children: [(0, re.jsxs)("div", {
+          ref: ze,
+          className: "HudLayoutBody",
+          children: [(0, re.jsx)("div", {
+            className: "HudLayoutOrientation",
+            children: ee("landscape" === Ee ? "hudLayout:editingLandscape" : "hudLayout:editingPortrait")
+          }), (0, re.jsx)(ZP, {
+            preview: {
+              layout: Me,
+              orientation: Ee,
+              selected: Qe,
+              onSelect: de,
+              onMove: PM,
+              canMove: EM,
+              actionButtons: ye,
+              joystickFixed: Ve,
+              presence: we,
+              keyNames: Le,
+              maxHeight: Ge,
+              apiRef: Je,
+              onMeasured: Ie,
+              onReady: qe,
+              lockable: fM
+            },
+            quick: {
+              layout: Ne,
+              actionButtons: ye,
+              keyNames: Le,
+              scaleCaps: Ze,
+              overlaps: me,
+              onScale: QM.onScale,
+              onHidden: QM.onHidden,
+              onReset: QM.onReset,
+              locked: he,
+              lockable: fM,
+              onLocked: BM
+            },
+            onFullScreen: () => {
+              ce(!0)
+            },
+            resting: pe,
+            onSidePanel: Ye
+          }), pe && (0, re.jsx)(kP, {
+            layout: Me,
+            orientation: Ee,
+            selected: Qe,
+            onSelect: de,
+            onMove: PM,
+            canMove: EM,
+            actionButtons: ye,
+            joystickFixed: Ve,
+            presence: we,
+            keyNames: Le,
+            onScale: QM.onScale,
+            onHidden: QM.onHidden,
+            onReset: QM.onReset,
+            locked: he,
+            lockable: fM,
+            onLocked: BM,
+            apiRef: Je,
+            onClose: je
+          }), (0, re.jsx)(AP, {
+            safe: Ne.hudSafe,
+            onCommit: ee => {
+              te((Me => (0, ve.vb)(Me, Ee, ee)))
+            },
+            onPreview: ee => {
+              var Me;
+              null === (Me = Je.current) || void 0 === Me || Me.setSafe(ee)
+            }
+          }), (0, re.jsx)(ie.d, {
+            label: ee("hudLayout:snapCentre"),
+            checked: Me.hudSnapCentre,
+            onClick: ee => {
+              (0, ve.hb)(ee)
+            },
+            circleInfoText: ee("hudLayout:snapCentreInfo")
+          }), (0, re.jsx)(uP, {
+            ...QM
+          }), (0, re.jsx)(ie.h, {
+            label: ee("hudLayout:shape"),
+            options: ve.N.map((Me => ({
+              value: Me,
+              label: ee(`hudLayout:shape_${Me}`)
+            }))),
+            value: Me.hudShape,
+            onChange: ee => {
+              te((Me => ({
+                ...Me,
+                hudShape: ee
+              }))), (0, De.reportAnalyticsClick)({
+                id: "hud_layout.shape",
+                value: ee
+              })
+            }
+          }), (0, re.jsx)(ie.j, {
+            name: ee("hudLayout:opacity"),
+            min: ve.g,
+            max: 1,
+            step: .05,
+            initValue: Me.hudKeyOpacity,
+            format: ee => `${Math.round(100*ee)}%`,
+            circleInfoText: ee("hudLayout:opacityInfo"),
+            onChange: ee => {
+              var Me;
+              null === (Me = Je.current) || void 0 === Me || Me.setKeyStyle({
+                hudKeyOpacity: ee
+              })
+            },
+            onChangeComplete: ee => {
+              (0, ve.db)(ee), (0, De.reportAnalyticsClick)({
+                id: "hud_layout.edit",
+                value: "opacity"
+              })
+            }
+          }), (0, re.jsx)(mP, {
+            colour: Me.hudKeyColour,
+            previewApi: Je
+          })]
+        }), (0, re.jsx)(ge.K, {
+          className: "HudLayoutResetAll",
+          analyticsClick: {
+            id: "hud_layout.reset_all"
+          },
+          onClick: () => {
+            !async function() {
+              const ee = ae.NotificationProvider.showPromptPopup({
+                title: "hudLayout:resetAllTitle",
+                subtitle: "hudLayout:resetAllSubtitle",
+                confirmText: "hudLayout:resetAllConfirm",
+                cancelText: "general:cancel",
+                destructive: !0
+              });
+              !0 === await ee.getResult() && (0, ve.V)()
+            }()
+          },
+          children: ee("hudLayout:resetAll")
+        })]
+      })
+    }
+    const wP = 350;
+    const JP = [function() {
+      const {
+        t: ee
+      } = (0, Be.A)(), [Me, Pe] = (0, fe.useState)(!1), Ee = (0, fe.useRef)(null);
+      return (0, fe.useEffect)((() => {
+        var ee;
+        Me && (null === (ee = Ee.current) || void 0 === ee || ee.scrollIntoView({
+          block: "start",
+          behavior: "smooth"
+        }))
+      }), [Me]), (0, re.jsxs)("div", {
+        className: "HudLayoutSection",
+        children: [(0, re.jsx)(oe.b, {
+          ref: Ee,
+          icon: "arrows-up-down-left-right",
+          title: ee("hudLayout:title"),
+          sub: ee("hudLayout:entrySub"),
+          expanded: Me,
+          onClick: () => {
+            Pe(!Me)
+          }
+        }), Me && (0, re.jsx)(oP, {})]
+      })
+    }, function() {
+      const {
+        t: ee
+      } = (0, Be.A)(), {
+        gameState: Me
+      } = (0, Ue.o)(["gameState"]), Pe = (0, be.k)((0, de.k)("runningSpeed"), (0, de.k)("walkingSpeed")), fe = !(0, ve.t)((0, ne.e)().hudElements, "sprint");
+      return "inGame" !== Me || Pe ? (0, re.jsx)(ie.d, {
+        label: ee("touchSettings:sprintKey"),
+        checked: fe,
+        onClick: ee => {
+          (0, ve.X)("sprint", !ee), (0, De.reportAnalyticsClick)({
+            id: "touch_settings.sprint_key",
+            value: ee ? "show" : "hide"
+          })
+        },
+        circleInfoText: ee("touchSettings:sprintKeyInfo")
+      }) : null
+    }, function() {
+      const {
+        t: ee
+      } = (0, Be.A)(), {
+        joystickMode: Me,
+        touchSpeedCurve: Pe,
+        autorun: fe,
+        jumpLock: Ee,
+        touchEdgeGuard: Ne
+      } = (0, Ue.o)(["clientEscMenuOptions"]).clientEscMenuOptions;
+      return (0, re.jsxs)(re.Fragment, {
+        children: [(0, re.jsx)(ie.h, {
+          label: ee("settingsMenu:joystick"),
+          options: Se.Rb.map((Me => ({
+            value: Me,
+            label: ee(Ie[Me])
+          }))),
+          value: Me,
+          onChange: ee => {
+            Ue.d.setClientEscMenuOptions({
+              joystickMode: ee
+            })
+          },
+          circleInfoText: ee("settingsMenu:joystickInfo")
+        }), (0, re.jsx)(ie.d, {
+          label: ee("settingsMenu:preciseWalking"),
+          checked: Pe,
+          onClick: ee => {
+            Ue.d.setClientEscMenuOptions({
+              touchSpeedCurve: ee
+            })
+          },
+          circleInfoText: ee("settingsMenu:preciseWalkingInfo")
+        }), (0, re.jsx)(ie.d, {
+          label: ee("settingsMenu:autoRun"),
+          checked: fe,
+          onClick: ee => {
+            Ue.d.setClientEscMenuOptions({
+              autorun: ee
+            })
+          },
+          circleInfoText: ee("settingsMenu:autoRunInfo")
+        }), (0, re.jsx)(ie.d, {
+          label: ee("settingsMenu:jumpLock"),
+          checked: Ee,
+          onClick: ee => {
+            Ue.d.setClientEscMenuOptions({
+              jumpLock: ee
+            })
+          },
+          circleInfoText: ee("settingsMenu:jumpLockInfo")
+        }), (0, re.jsx)(ie.d, {
+          label: ee("touchSettings:stopAtEdges"),
+          checked: Ne,
+          onClick: ee => {
+            Ue.d.setClientEscMenuOptions({
+              touchEdgeGuard: ee
+            })
+          },
+          circleInfoText: ee("touchSettings:stopAtEdgesInfo")
+        })]
+      })
+    }, function() {
+      return (0, re.jsx)(Ze.b, {})
+    }, function() {
+      const {
+        t: ee
+      } = (0, Be.A)(), {
+        clientEscMenuOptions: Me
+      } = (0, Ue.o)(["clientEscMenuOptions"]);
+      return (0, Ae.c)() ? (0, re.jsx)(ie.d, {
+        label: ee("settingsMenu:vibration"),
+        checked: Me.vibration,
+        onClick: ee => {
+          Ue.d.setClientEscMenuOptions({
+            vibration: ee
+          })
+        },
+        circleInfoText: ee("settingsMenu:vibrationInfo")
+      }) : null
+    }];
+
+    function XP() {
+      return (0, re.jsx)(re.Fragment, {
+        children: JP.map(((ee, Me) => (0, re.jsx)(ee, {}, Me)))
+      })
+    }
+    var lP = Pe(10232),
+      GP = Pe(10224),
+      VP = Pe(1951);
+
+    function yP() {
+      const {
+        t: ee
+      } = (0, Be.A)(), Me = (0, lP.r)(), Pe = GP.e.filter((ee => void 0 !== Me[ee])).length;
+      return (0, re.jsx)("div", {
+        className: "ControlsContainer QuickChatPhrasesSection",
+        children: (0, re.jsxs)(YP, {
+          title: ee("quickChat:settingsTitle"),
+          defaultOpen: !1,
+          children: [GP.e.map(((ee, Pe) => (0, re.jsx)(LP, {
+            phraseKey: ee,
+            number: Pe + 1,
+            custom: Me[ee]
+          }, ee))), Pe > 1 && (0, re.jsx)(ge.K, {
+            className: "QuickChatPhrasesResetAll",
+            onClick: lP.h,
+            children: ee("quickChat:resetAll")
+          })]
+        })
+      })
+    }
+
+    function LP(ee) {
+      let {
+        phraseKey: Me,
+        number: Pe,
+        custom: Ee
+      } = ee;
+      const {
+        t: Ne
+      } = (0, Be.A)(), Qe = Ne(Me), Fe = null !== Ee && void 0 !== Ee ? Ee : Qe, Ue = (0, fe.useRef)(null);
+      return (0, fe.useEffect)((() => {
+        const ee = Ue.current;
+        return () => {
+          var Pe;
+          ee && (null !== (Pe = (0, lP.e)()[Me]) && void 0 !== Pe ? Pe : Qe) === Fe && (0, lP.n)(Me, ee.value, Qe)
+        }
+      }), [Me, Qe, Fe]), (0, re.jsxs)("div", {
+        className: "ControlRow QuickChatPhraseRow",
+        children: [(0, re.jsx)(VP.d, {
+          domRef: Ue,
+          className: "QuickChatPhraseInput",
+          defaultValue: Fe,
+          maxLength: eM.$c,
+          ariaLabel: Ne("quickChat:phraseNumber", {
+            number: Pe
+          }),
+          onEnter: () => {
+            var ee;
+            null === (ee = Ue.current) || void 0 === ee || ee.blur()
+          },
+          onBlur: () => {
+            var ee;
+            const Pe = Ue.current;
+            Pe && ((0, lP.n)(Me, Pe.value, Qe), Pe.value = null !== (ee = (0, lP.e)()[Me]) && void 0 !== ee ? ee : Qe)
+          }
+        }, Fe), (0, re.jsx)(ge.S, {
+          className: "QuickChatPhraseReset",
+          disabled: void 0 === Ee,
+          ariaLabel: Ne("quickChat:resetPhrase", {
+            number: Pe
+          }),
+          onClick: () => {
+            (0, lP.j)(Me)
+          },
+          children: (0, re.jsx)(Je.c, {
+            name: "rotate-left"
+          })
+        })]
+      })
+    }
+    var CP = Pe(5306);
+
+    function WP() {
+      const {
+        t: ee
+      } = (0, Be.A)(), {
+        isTouchScreen: Me,
+        clientEscMenuOptions: Pe,
+        gameState: Ne
+      } = (0, Ue.o)(["isTouchScreen", "clientEscMenuOptions", "gameState"]), Qe = (0, de.k)("ezBridging"), Fe = (0, de.k)("ezTowering"), Oe = "inGame" !== Ne || !0 === Qe, Re = (0, me.f)(), Ze = null !== Re && ("inGame" !== Ne || !0 === Fe), [, Se] = (0, fe.useReducer)((ee => ee + 1), 0), Ie = (0, ue.f)(), [De, be] = (0, fe.useState)(CP.g);
+      return (0, re.jsxs)("div", {
+        className: "SettingsMenuRightInner",
+        children: [Ie && (0, re.jsxs)("div", {
+          className: "SettingBox SettingBoxWithButton",
+          children: [(0, re.jsx)("div", {
+            children: ee("controller:settingsControlsNote")
+          }), (0, re.jsx)(ge.S, {
+            onClick: () => {
+              Ue.d.set({
+                openSettingsCategory: "controller"
+              })
+            },
+            children: ee("controller:settingsOpenController")
+          })]
+        }), (0, Ke.isTouchscreen)() && !(0, Ke.isMobile)() ? (0, re.jsx)(re.Fragment, {
+          children: (0, re.jsx)(ie.d, {
+            label: ee("settingsMenu:useTouchControls"),
+            checked: De,
+            onClick: ee => {
+              (0, CP.c)(ee), be(ee)
+            }
+          })
+        }) : null, Me && (0, re.jsx)(XP, {}), (Me || Ie) && (0, re.jsx)(yP, {}), Oe && (0, re.jsx)(ie.d, {
+          label: ee("settingsMenu:ezBridging"),
+          checked: Pe.ezBridging,
+          onClick: ee => {
+            Ue.d.setClientEscMenuOptions({
+              ezBridging: ee
+            })
+          },
+          circleInfoText: ee("settingsMenu:ezBridgingInfo")
+        }), Ze && (0, re.jsx)(ie.d, {
+          label: ee("settingsMenu:ezTowering"),
+          checked: Pe.ezTowering,
+          onClick: ee => {
+            Ue.d.setClientEscMenuOptions({
+              ezTowering: ee
+            })
+          },
+          circleInfoText: ee("jump" === Re ? "ezTowering:jumpInfo" : "settingsMenu:ezToweringInfo")
+        }), (0, re.jsx)(ie.d, {
+          label: ee("settingsMenu:crouchToggle"),
+          checked: Pe.crouchIsToggle,
+          onClick: ee => {
+            Ue.d.setClientEscMenuOptions({
+              crouchIsToggle: ee
+            })
+          },
+          circleInfoText: ee("settingsMenu:crouchToggleInfo")
+        }), (0, re.jsx)(ie.d, {
+          label: ee("settingsMenu:hideUiToggle"),
+          checked: Pe.hideUiIsToggle,
+          onClick: ee => {
+            Ue.d.setClientEscMenuOptions({
+              hideUiIsToggle: ee
+            })
+          },
+          circleInfoText: ee("settingsMenu:hideUiToggleInfo")
+        }), "mouseOnly" !== (0, ke.b)() && (0, re.jsx)(ie.j, {
+          name: ee("settingsMenu:touchscreenSensitivity"),
+          min: 1,
+          max: 900,
+          step: 1,
+          initValue: Pe.touchscreenSensitivity,
+          onChange: ee => {
+            Ue.d.setClientEscMenuOptions({
+              touchscreenSensitivity: ee
+            })
+          }
+        }), !(0, Ke.isMobile)() && (0, re.jsx)(ie.j, {
+          name: ee("settingsMenu:mouseSensitivity"),
+          min: 1,
+          max: 200,
+          step: 1,
+          initValue: Pe.mouseSensitivity,
+          onChange: ee => {
+            Ue.d.setClientEscMenuOptions({
+              mouseSensitivity: ee
+            })
+          }
+        }), !(0, Ke.isMobile)() && (0, re.jsxs)("div", {
+          className: "ControlsContainer",
+          children: [(0, re.jsx)("div", {
+            className: "SliderText",
+            children: ee("settingsMenu:keyBindings")
+          }), Ee.f.map((Me => (0, re.jsx)(YP, {
+            title: ee(Me.name.translationKey, Me.name.params),
+            defaultOpen: Ee.i.has(Me.id),
+            children: Me.actions.map((ee => (0, re.jsx)(TP, {
+              noaAction: ee,
+              forceUpdate: Se,
+              clashesWith: Me.clashesWith,
+              showPadGlyph: Ie
+            }, ee)))
+          }, Me.name.translationKey))), (0, re.jsx)(ge.K, {
+            className: "ResetBindingsButton",
+            onClick: () => {
+              (0, Ee.E)(), Se()
+            },
+            children: ee("controls:resetBindings")
+          })]
+        })]
+      })
+    }
+
+    function YP(ee) {
+      let {
+        title: Me,
+        defaultOpen: Pe,
+        children: Be
+      } = ee;
+      const [Ee, Ne] = (0, fe.useState)(Pe);
+      return (0, re.jsxs)("div", {
+        className: Fe()("ControlsSection", {
+          Collapsed: !Ee
+        }),
+        children: [(0, re.jsxs)("div", {
+          className: "ControlsSectionHeader",
+          "data-pad-focusable": !0,
+          onClick: () => {
+            Ne(!Ee)
+          },
+          children: [(0, re.jsx)("div", {
+            className: "ControlsSectionTitle",
+            children: Me
+          }), (0, re.jsx)("div", {
+            className: "ControlsSectionChevron",
+            children: "\u25be"
+          })]
+        }), Ee && (0, re.jsx)("div", {
+          className: "ControlsSectionRows",
+          children: Be
+        })]
+      })
+    }
+
+    function TP(ee) {
+      let {
+        noaAction: Me,
+        forceUpdate: Pe,
+        clashesWith: Qe,
+        showPadGlyph: Ue
+      } = ee;
+      const {
+        t: Ke
+      } = (0, Be.A)(), ke = (0, Re.e)(Me), [ie, de] = (0, fe.useState)(!1), [me, ue] = (0, fe.useState)("controls:clickToEnterNewBinding"), [Ze, Se] = (0, fe.useState)(null), [Ie, De] = (0, fe.useState)(null), be = (0, fe.useRef)(null);
+      (0, fe.useEffect)((() => {
+        ie && be.current && be.current.focus()
+      }), [ie]);
+      const ve = Ee.s[Me].filter((ee => Ne.k[ee]));
+      let ne = null;
+      const Ae = [],
+        ae = Qe.flatMap((ee => {
+          var Me, Pe;
+          return null !== (Me = null === (Pe = Ee.f.find((Me => Me.id === ee))) || void 0 === Pe ? void 0 : Pe.actions) && void 0 !== Me ? Me : []
+        }));
+      for (const Be of ae) {
+        if (Be === Me) continue;
+        const ee = Ee.s[Be];
+        for (const Me of ee) ve.includes(Me) && Ae.push(Ke(Ee.t[Be].translationKey, Ee.t[Be].params))
+      }
+      Ae.length > 0 && (ne = Ke("controls:sharedBindingsWarning") + " ", ne += Ae.join(", "));
+      const oe = () => {
+          de(!1), Se(null), ue("controls:clickToEnterNewBinding"), De(null)
+        },
+        we = () => "BindingInput_" + Me;
+      return (0, re.jsxs)("div", {
+        className: Fe()("ControlRow", {
+          WarningBorder: null !== ne
+        }),
+        children: [(0, re.jsxs)("div", {
+          className: "ControlRowInner",
+          children: [(0, re.jsxs)("div", {
+            className: "ControlName",
+            children: [Ke(Ee.t[Me].translationKey, Ee.t[Me].params), Ue && ke && (0, re.jsx)(Oe.c, {
+              glyph: ke,
+              className: "ControlPadGlyph"
+            })]
+          }), (0, re.jsxs)("div", {
+            className: "ControlBindingsContainer",
+            children: [(0, re.jsxs)("div", {
+              className: "ControlBindingsList",
+              children: [ve.map((ee => (0, re.jsxs)("div", {
+                className: "ControlBinding",
+                children: [(0, re.jsx)("div", {
+                  children: (0, Ee.m)(ee)
+                }), (0, re.jsx)("div", {
+                  className: "ControlBindingRemoveIcon",
+                  "data-pad-focusable": !0,
+                  onClick: () => {
+                    const Be = (0, Ee.x)(Me, ee);
+                    Be.isError() ? De(Be.asError().message) : De(null), Pe()
+                  },
+                  children: "\xd7"
+                })]
+              }, ee))), !ie && (0, re.jsx)("div", {
+                className: "ControlBinding ControlBindingAdd",
+                onClick: () => {
+                  de(!0), De(null)
+                },
+                children: (0, re.jsx)("div", {
+                  className: "ControlBindingAddIcon",
+                  children: "+"
+                })
+              })]
+            }), ie && (0, re.jsxs)("div", {
+              className: "ControlBindingAddInput",
+              children: [(0, re.jsxs)("div", {
+                className: "InputContainer",
+                children: [(0, re.jsx)("div", {
+                  className: "InputOverlay",
+                  children: Ze ? (0, Ee.m)(Ze) : (0, re.jsx)("div", {
+                    className: "InputOverlayPlaceholder",
+                    children: Ke(me)
+                  })
+                }), (0, re.jsx)("input", {
+                  ref: be,
+                  id: we(),
+                  "data-pad-no-osk": !0,
+                  defaultValue: "",
+                  onKeyDown: ee => {
+                    if ("Escape" === ee.code) return oe(), ee.preventDefault(), void ee.stopPropagation();
+                    const Me = ee.code;
+                    Ne.d.includes(Me) ? (De(null), Se(Me)) : (De("controls:keyIsReserved"), Se(null)), ee.preventDefault(), ee.stopPropagation()
+                  },
+                  onMouseDown: ee => {
+                    const Me = "Mouse" + (ee.button + 1);
+                    document.activeElement && document.activeElement.id === we() ? Ne.d.includes(Me) ? (De(null), Se(Me)) : (De("controls:keyIsReserved"), Se(null)) : ue("controls:enterNewBinding"), ee.stopPropagation()
+                  },
+                  onBlur: () => {
+                    ue("controls:clickToEnterNewBinding")
+                  }
+                })]
+              }), (0, re.jsx)(ge.h, {
+                onPointerDown: ee => {
+                  ee.preventDefault()
+                },
+                onClick: () => {
+                  (0, Ee.e)(Me, Ze), Pe(), oe()
+                },
+                className: "ControlBindingAddButton",
+                disabled: null === Ze,
+                children: Ke("general:add")
+              }), (0, re.jsx)("div", {
+                className: "ControlBindingAddCancel",
+                onClick: () => {
+                  oe()
+                },
+                children: "\xd7"
+              })]
+            }), Ie && (0, re.jsx)("div", {
+              className: "ControlBindingError",
+              children: Ke(Ie)
+            })]
+          })]
+        }), ne && (0, re.jsx)("div", {
+          className: "ControlRowWarning",
+          children: ne
+        })]
+      })
     }
   },
-  38432: (xx, Hx, Ox) => {
-    xx.exports = Ox.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  10346: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      b: () => Ne
+    });
+    var Be = Pe(59),
+      fe = Pe(1585),
+      Ee = Pe(1456);
+    const Ne = (0, Be.forwardRef)((function(ee, Me) {
+      let {
+        icon: Pe,
+        title: Be,
+        sub: Ne,
+        expanded: Qe,
+        onClick: Fe
+      } = ee;
+      return (0, Ee.jsxs)("button", {
+        ref: Me,
+        type: "button",
+        className: "SettingBox SettingBoxFeatured FeaturedSettingsEntry",
+        "aria-expanded": Qe,
+        onClick: Fe,
+        children: [(0, Ee.jsx)(fe.c, {
+          name: Pe,
+          className: "FeaturedSettingsEntryIcon"
+        }), (0, Ee.jsxs)("span", {
+          className: "FeaturedSettingsEntryText",
+          children: [(0, Ee.jsx)("span", {
+            className: "FeaturedSettingsEntryTitle",
+            children: Be
+          }), (0, Ee.jsx)("span", {
+            className: "FeaturedSettingsEntrySub",
+            children: Ne
+          })]
+        }), (0, Ee.jsx)("span", {
+          className: "FeaturedSettingsEntryChevron",
+          children: "\u25be"
+        })]
+      })
+    }))
   },
-  38438: (xx, Hx, Ox) => {
-    xx.exports = Ox.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
+  10382: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      b: () => Ne
+    });
+    var Be = Pe(1251),
+      fe = Pe.n(Be),
+      Ee = Pe(1456);
+
+    function Ne(ee) {
+      let {
+        label: Me,
+        value: Pe,
+        swatches: Be,
+        customLabel: Ne,
+        onChange: Qe
+      } = ee;
+      const Fe = !Be.some((ee => ee.colour === Pe));
+      return (0, Ee.jsxs)("div", {
+        className: "SettingBox SettingsColourRow",
+        children: [(0, Ee.jsx)("div", {
+          className: "SliderText",
+          children: Me
+        }), (0, Ee.jsxs)("div", {
+          className: "SettingsSwatches",
+          role: "radiogroup",
+          "aria-label": Me,
+          children: [Be.map((ee => (0, Ee.jsx)("button", {
+            type: "button",
+            role: "radio",
+            "aria-checked": ee.colour === Pe,
+            "aria-label": ee.label,
+            "data-pad-focusable": !0,
+            className: fe()("SettingsSwatch", {
+              Selected: ee.colour === Pe
+            }),
+            style: {
+              background: ee.colour
+            },
+            onClick: () => {
+              Qe(ee.colour)
+            }
+          }, ee.colour))), (0, Ee.jsx)("label", {
+            className: fe()("SettingsSwatch SettingsSwatchCustom", {
+              Selected: Fe
+            }),
+            style: Fe ? {
+              background: Pe
+            } : void 0,
+            title: Ne,
+            "data-pad-focusable": !0,
+            children: (0, Ee.jsx)("input", {
+              type: "color",
+              "aria-label": Ne,
+              value: Pe,
+              onChange: ee => {
+                Qe(ee.target.value)
+              }
+            })
+          })]
+        })]
+      })
+    }
+  },
+  10117: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      b: () => Re,
+      f: () => Oe,
+      h: () => Ue,
+      i: () => ue,
+      j: () => Ze,
+      l: () => ke
+    });
+    var Be = Pe(1938),
+      fe = Pe(2041);
+    const Ee = ee => ee >= 56320 && ee <= 57343,
+      Ne = ee => ee >= 55296 && ee <= 56319,
+      Qe = (ee, Me) => Me >= 2 && Ee(ee.charCodeAt(Me - 1)) && Ne(ee.charCodeAt(Me - 2)) ? Me - 2 : Math.max(0, Me - 1),
+      Fe = (ee, Me) => {
+        let Pe;
+        var Be, fe;
+        return Pe = ee.start !== ee.end ? Me < 0 ? ee.start : ee.end : Me < 0 ? Qe(ee.value, ee.start) : (Be = ee.value, (fe = ee.start) + 1 < Be.length && Ne(Be.charCodeAt(fe)) && Ee(Be.charCodeAt(fe + 1)) ? fe + 2 : Math.min(Be.length, fe + 1)), {
+          value: ee.value,
+          start: Pe,
+          end: Pe
+        }
+      },
+      ge = ["text", "search", "url", "email", "tel", "password", "number"],
+      Ue = ee => !(!(0, fe.d)(ee) || ee.isContentEditable || ee.hasAttribute("data-pad-no-osk")) && (ee instanceof HTMLTextAreaElement || ee instanceof HTMLInputElement && ge.includes(ee.type)),
+      Ke = ee => null !== ee.selectionStart,
+      ke = ee => {
+        var Me, Pe;
+        const {
+          value: Be
+        } = ee;
+        return {
+          value: Be,
+          start: null !== (Me = ee.selectionStart) && void 0 !== Me ? Me : Be.length,
+          end: null !== (Pe = ee.selectionEnd) && void 0 !== Pe ? Pe : Be.length
+        }
+      },
+      ie = (ee, Me, Pe) => {
+        if (ee.readOnly) return;
+        const fe = ee instanceof HTMLTextAreaElement ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
+        Object.getOwnPropertyDescriptor(fe, "value").set.call(ee, Me.value), Ke(ee) && ee.setSelectionRange(Me.start, Me.end), (0, Be.h)(ee, new InputEvent("input", {
+          bubbles: !0,
+          inputType: Pe
+        }))
+      };
+    let de = !1;
+    const me = (ee, Me) => !!document.execCommand(ee, !1, Me) || (de || (de = !0, console.warn(`execCommand("${ee}") failed; the on-screen keyboard is setting the value directly`)), !1),
+      Oe = (ee, Me) => {
+        me("insertText", Me) || ie(ee, function(ee, Me) {
+          let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
+          const Be = ee.value.slice(0, ee.start),
+            fe = ee.value.slice(ee.end);
+          let Ee = Pe < 0 ? Me.length : Math.max(0, Pe - Be.length - fe.length);
+          Ee > 0 && Ee < Me.length && Ne(Me.charCodeAt(Ee - 1)) && Ee--;
+          const Qe = Me.slice(0, Ee),
+            Fe = Be.length + Qe.length;
+          return {
+            value: Be + Qe + fe,
+            start: Fe,
+            end: Fe
+          }
+        }(ke(ee), Me, ee.maxLength), "insertText")
+      },
+      Re = ee => {
+        me("delete") || ie(ee, (ee => {
+          const Me = ee.start === ee.end ? Qe(ee.value, ee.start) : ee.start;
+          return {
+            value: ee.value.slice(0, Me) + ee.value.slice(ee.end),
+            start: Me,
+            end: Me
+          }
+        })(ke(ee)), "deleteContentBackward")
+      },
+      ue = (ee, Me) => {
+        if (!Ke(ee)) return;
+        const Pe = Fe(ke(ee), Me);
+        ee.setSelectionRange(Pe.start, Pe.end)
+      },
+      Ze = ee => {
+        Ke(ee) && 0 === ee.selectionStart && 0 === ee.selectionEnd && ee.setSelectionRange(ee.value.length, ee.value.length)
+      }
+  },
+  10287: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      d: () => Fe
+    });
+    var Be = Pe(24),
+      fe = Pe(2516),
+      Ee = Pe(1605),
+      Ne = Pe(1646),
+      Qe = Pe(5197);
+    const Fe = async () => {
+      if ((0, Ne.j)()) {
+        if (!0 !== await Ee.NotificationProvider.showPromptPopup({
+            title: "controller:menusLeaveGameTitle",
+            confirmText: "controller:menusLeaveGameLeave",
+            cancelText: "controller:menusLeaveGameStay",
+            destructive: !0
+          }).getResult() || "inGame" !== Be.d.get("gameState")) return
+      }
+      const ee = await (0, Qe.c)();
+      "stay" !== ee && "inGame" === Be.d.get("gameState") && ("save" === ee && (0, Qe.k)(), (0, fe.g)())
+    }
+  },
+  10294: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      d: () => Fe,
+      e: () => Ee,
+      g: () => Ne,
+      h: () => fe,
+      j: () => Qe
+    });
+    var Be = Pe(2298);
+    const fe = "controllerPadShopOpen",
+      Ee = ee => Be.i.includes(ee),
+      Ne = ee => Object.values(ee).some((ee => !1 !== ee.canBuy && !ee.isRewardedAd)),
+      Qe = (ee, Me, Pe) => {
+        var Be, fe, Ne, Qe;
+        const Fe = ee.filter((ee => !Ee(ee))),
+          ge = null !== Me && ee.includes(Me) ? Me : null;
+        return null !== ge && !Ee(ge) && Pe(ge) ? ge : null !== (Be = null !== (fe = null !== (Ne = null !== (Qe = Fe.find(Pe)) && void 0 !== Qe ? Qe : Fe[0]) && void 0 !== Ne ? Ne : ge) && void 0 !== fe ? fe : ee[0]) && void 0 !== Be ? Be : null
+      },
+      Fe = ee => ee.userInput || ee.isRewardedAd || "boolean" === typeof ee.isSelected ? null : JSON.stringify([ee.image, ee.cost, ee.currency, ee.amount, ee.customTitle, ee.buyButtonText, ee.description, ee.canBuy])
+  },
+  10318: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      e: () => ge,
+      f: () => Ue
+    });
+    var Be = Pe(59),
+      fe = Pe(1697),
+      Ee = Pe(2359),
+      Ne = Pe(1661),
+      Qe = Pe(1690),
+      Fe = Pe(1456);
+    const ge = () => {
+        const ee = (0, Ne.u)();
+        if ((0, Be.useEffect)((() => {
+            (0, Ne.k)()
+          }), []), !ee) return null;
+        const {
+          ControllerCategory: Me
+        } = ee;
+        return (0, Fe.jsx)(Qe.b, {
+          children: (0, Fe.jsx)(Me, {})
+        })
+      },
+      Ue = () => {
+        var ee;
+        const Me = (0, Ne.u)(),
+          [, Pe] = (0, Be.useReducer)((ee => ee + 1), 0);
+        return (0, fe.h)(Ee.b, Pe), null !== (ee = null === Me || void 0 === Me ? void 0 : Me.hasActivePad()) && void 0 !== ee && ee
+      }
+  },
+  10108: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      B: () => ne,
+      C: () => Ie,
+      E: () => De,
+      I: () => Oe,
+      M: () => Fe,
+      O: () => Ue,
+      b: () => Re,
+      c: () => ve,
+      f: () => re,
+      i: () => Se,
+      k: () => de,
+      o: () => me,
+      q: () => ke,
+      u: () => ie,
+      v: () => be,
+      y: () => ge
+    });
+    var Be = Pe(26),
+      fe = Pe(1938),
+      Ee = Pe(10115),
+      Ne = Pe(10117),
+      Qe = Pe(3465);
+    const Fe = ee => (0, Ne.h)(ee),
+      ge = ee => {
+        const Me = ee.getBoundingClientRect();
+        return {
+          x: Me.left + Me.width / 2,
+          y: Me.top + Me.height / 2
+        }
+      },
+      Ue = (ee, Me, Pe) => ({
+        bubbles: !0,
+        cancelable: !0,
+        composed: !0,
+        view: window,
+        clientX: ee.x,
+        clientY: ee.y,
+        screenX: ee.x,
+        screenY: ee.y,
+        button: Me,
+        buttons: Pe,
+        pointerId: 1,
+        pointerType: "mouse",
+        isPrimary: !0
+      }),
+      Ke = (ee, Me) => {
+        (0, fe.h)(ee, Me)
+      },
+      ke = function(ee, Me) {
+        let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        const Be = 0 === Pe ? 1 : 2;
+        Ke(ee, new PointerEvent("pointerdown", Ue(Me, Pe, Be))), Ke(ee, new MouseEvent("mousedown", Ue(Me, Pe, Be)))
+      },
+      ie = function(ee, Me) {
+        let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        Ke(ee, new PointerEvent("pointerup", Ue(Me, Pe, 0))), Ke(ee, new MouseEvent("mouseup", Ue(Me, Pe, 0)))
+      },
+      de = function(ee, Me) {
+        let Pe = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        ke(ee, Me, Pe), ie(ee, Me, Pe), Ke(ee, 0 === Pe ? new MouseEvent("click", Ue(Me, 0, 0)) : new MouseEvent("contextmenu", Ue(Me, 2, 0)))
+      },
+      me = function(ee, Me, Pe) {
+        let {
+          leaveBelow: Be = null,
+          enterBelow: fe = null
+        } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+        if (ee !== Me) {
+          if (null !== ee && void 0 !== ee && ee.isConnected) {
+            const fe = {
+              ...Ue(Pe, 0, 0),
+              relatedTarget: Me
+            };
+            Ke(ee, new PointerEvent("pointerout", fe)), Ke(ee, new MouseEvent("mouseout", fe));
+            const Ee = ee => !!Me && ee.contains(Me) || !!Be && ee.contains(Be);
+            for (let Me = ee; Me && !Ee(Me); Me = Me.parentElement) Ke(Me, new PointerEvent("pointerleave", {
+              ...fe,
+              bubbles: !1
+            })), Ke(Me, new MouseEvent("mouseleave", {
+              ...fe,
+              bubbles: !1
+            }))
+          }
+          if (Me) {
+            const Be = {
+              ...Ue(Pe, 0, 0),
+              relatedTarget: ee
+            };
+            Ke(Me, new PointerEvent("pointerover", Be)), Ke(Me, new MouseEvent("mouseover", Be));
+            const Ee = [],
+              Ne = Me => !(null === ee || void 0 === ee || !ee.isConnected) && Me.contains(ee) || !!fe && Me.contains(fe);
+            for (let ee = Me; ee && !Ne(ee); ee = ee.parentElement) Ee.push(ee);
+            for (const ee of Ee.reverse()) Ke(ee, new PointerEvent("pointerenter", {
+              ...Be,
+              bubbles: !1
+            })), Ke(ee, new MouseEvent("mouseenter", {
+              ...Be,
+              bubbles: !1
+            }));
+            Ke(Me, new PointerEvent("pointermove", Ue(Pe, 0, 0))), Ke(Me, new MouseEvent("mousemove", Ue(Pe, 0, 0)))
+          }
+        } else Me && (Ke(Me, new PointerEvent("pointermove", Ue(Pe, 0, 0))), Ke(Me, new MouseEvent("mousemove", Ue(Pe, 0, 0))))
+      },
+      Oe = ee => {
+        Be.i.cU(Ee.h, ee)
+      },
+      Re = ee => {
+        if (Fe(ee)) return void Oe(ee);
+        const Me = ee.hasAttribute("data-pad-focusable") ? ee.querySelector("a[href]") : null,
+          Pe = null !== Me && void 0 !== Me ? Me : ee;
+        de(Pe, ge(Pe))
+      },
+      ue = ".Dropdown-root.is-open",
+      Ze = ee => {
+        const Me = ee.querySelector(".Dropdown-control");
+        return Re(Me), Me
+      },
+      Se = ee => {
+        var Me;
+        const Pe = null !== (Me = ee.closest(ue)) && void 0 !== Me ? Me : ee.querySelector(ue);
+        return Pe ? Ze(Pe) : null
+      },
+      re = ee => {
+        for (const Me of document.querySelectorAll(ue)) Me.contains(ee) || Ze(Me)
+      },
+      Ie = ee => null !== ee.closest("input[type=color], input[type=file], [data-pad-mouse-only]"),
+      De = ee => {
+        const Me = ee ? document.elementFromPoint(ee.x, ee.y) : null;
+        return !(null === Me || void 0 === Me || !Me.closest("[data-pad-repeat]"))
+      },
+      be = ee => {
+        var Me;
+        return null !== (Me = [...ee.querySelectorAll("[data-pad-back]")].find(Qe.s)) && void 0 !== Me ? Me : null
+      },
+      ve = ee => {
+        const Me = be(ee);
+        return !!Me && (Re(Me), !0)
+      },
+      ne = ee => {
+        var Me, Pe, Be, fe;
+        return null !== (Me = null !== (Pe = null !== (Be = ee.getAttribute("data-pad-key")) && void 0 !== Be ? Be : ee.getAttribute("href")) && void 0 !== Pe ? Pe : null === (fe = ee.querySelector("a[href]")) || void 0 === fe ? void 0 : fe.getAttribute("href")) && void 0 !== Me ? Me : null
+      }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const ee in modules) Object.freeze(modules[ee]);

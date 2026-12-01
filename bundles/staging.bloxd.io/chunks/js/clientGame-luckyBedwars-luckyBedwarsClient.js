@@ -1,136 +1,136 @@
-export const id = 22;
-export const ids = [22];
+export const id = 23;
+export const ids = [23];
 export const modules = {
-  39046: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => Nx,
-      d: () => Ax,
-      f: () => ix,
-      h: () => ox
+  39134: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      e: () => Oe,
+      i: () => Re,
+      l: () => ke,
+      o: () => Ke
     });
-    var rx = Ox(35970),
-      Kx = Ox(3663),
-      hx = Ox(3667),
-      cx = Ox(10186),
-      Jx = Ox(1770),
-      tx = Ox(64),
-      Sx = Ox(83),
-      Dx = Ox(1484);
+    var Be = Pe(36108),
+      fe = Pe(3547),
+      Ee = Pe(3551),
+      Ne = Pe(10155),
+      Qe = Pe(1697),
+      Fe = Pe(59),
+      ge = Pe(80),
+      Ue = Pe(1456);
 
-    function ox() {
-      var xx;
-      return (0, Jx.i)(Kx.c, (0, Kx.x)()), (0, Dx.jsx)(Dx.Fragment, {
-        children: null === (xx = (0, Kx.x)()) || void 0 === xx ? void 0 : xx.content
+    function Ke() {
+      var ee;
+      return (0, Qe.i)(fe.g, (0, fe.F)()), (0, Ue.jsx)(Ue.Fragment, {
+        children: null === (ee = (0, fe.F)()) || void 0 === ee ? void 0 : ee.content
       })
     }
 
-    function ix(xx) {
-      var Hx;
+    function ke(ee) {
+      var Me;
       let {
-        show: Ox
-      } = xx;
-      (0, Jx.i)(Kx.c, (0, Kx.x)());
-      const Sx = null === (Hx = (0, Kx.x)()) || void 0 === Hx ? void 0 : Hx.menu;
-      return (0, tx.useEffect)((() => {
-        var xx;
-        Ox || (null === Sx || void 0 === Sx || null === (xx = Sx.onClose) || void 0 === xx || xx.call(Sx), (0, hx.t)())
-      }), [Ox, Sx]), (0, tx.useEffect)((() => Ox ? (0, cx.f)(hx.y, hx.h) : void 0), [Ox]), (0, Dx.jsx)(rx.d, {
-        showing: Ox,
+        show: Pe
+      } = ee;
+      (0, Qe.i)(fe.g, (0, fe.F)());
+      const ge = null === (Me = (0, fe.F)()) || void 0 === Me ? void 0 : Me.menu;
+      return (0, Fe.useEffect)((() => {
+        var ee;
+        Pe || (null === ge || void 0 === ge || null === (ee = ge.onClose) || void 0 === ee || ee.call(ge), (0, Ee.r)())
+      }), [Pe, ge]), (0, Fe.useEffect)((() => Pe ? (0, Ne.f)(Ee.z, Ee.g) : void 0), [Pe]), (0, Ue.jsx)(Be.d, {
+        showing: Pe,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Sx || void 0 === Sx ? void 0 : Sx.content
+        children: null === ge || void 0 === ge ? void 0 : ge.content
       })
     }
-    const Xx = new Map,
-      Ix = new Set;
+    const ie = new Map,
+      de = new Set;
 
-    function jx(xx, Hx) {
-      Hx ? Xx.set(xx, Hx) : Xx.delete(xx);
-      for (const Ox of Ix) Ox()
+    function me(ee, Me) {
+      Me ? ie.set(ee, Me) : ie.delete(ee);
+      for (const Pe of de) Pe()
     }
 
-    function Nx(xx) {
+    function Oe(ee) {
       let {
-        placement: Hx = "bottom"
-      } = xx;
-      const Ox = (0, tx.useRef)(null);
-      return (0, tx.useLayoutEffect)((() => {
-        const xx = Ox.current;
-        return jx(Hx, xx), () => {
-          Xx.get(Hx) === xx && jx(Hx, null)
+        placement: Me = "bottom"
+      } = ee;
+      const Pe = (0, Fe.useRef)(null);
+      return (0, Fe.useLayoutEffect)((() => {
+        const ee = Pe.current;
+        return me(Me, ee), () => {
+          ie.get(Me) === ee && me(Me, null)
         }
-      }), [Hx]), (0, Dx.jsx)("div", {
-        ref: Ox,
-        id: `clientGameHud-${Hx}`,
+      }), [Me]), (0, Ue.jsx)("div", {
+        ref: Pe,
+        id: `clientGameHud-${Me}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function Ax(xx) {
+    function Re(ee) {
       let {
-        children: Hx,
-        placement: Ox = "bottom"
-      } = xx;
-      const [rx, Kx] = (0, tx.useState)((() => {
-        var xx;
-        return null !== (xx = Xx.get(Ox)) && void 0 !== xx ? xx : null
+        children: Me,
+        placement: Pe = "bottom"
+      } = ee;
+      const [Be, fe] = (0, Fe.useState)((() => {
+        var ee;
+        return null !== (ee = ie.get(Pe)) && void 0 !== ee ? ee : null
       }));
-      return (0, tx.useEffect)((() => {
-        const xx = () => {
-          var xx;
-          Kx(null !== (xx = Xx.get(Ox)) && void 0 !== xx ? xx : null)
+      return (0, Fe.useEffect)((() => {
+        const ee = () => {
+          var ee;
+          fe(null !== (ee = ie.get(Pe)) && void 0 !== ee ? ee : null)
         };
-        return Ix.add(xx), xx(), () => {
-          Ix.delete(xx)
+        return de.add(ee), ee(), () => {
+          de.delete(ee)
         }
-      }), [Ox]), rx ? (0, Sx.createPortal)(Hx, rx) : null
+      }), [Pe]), Be ? (0, ge.createPortal)(Me, Be) : null
     }
   },
-  35970: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => hx
+  36108: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      d: () => Ee
     });
-    var rx = Ox(5638),
-      Kx = Ox(5646);
+    var Be = Pe(5525),
+      fe = Pe(5533);
 
-    function hx(xx) {
+    function Ee(ee) {
       let {
-        children: Hx,
-        showing: Ox,
-        globallyUniqueKey: hx,
-        alwaysMountChildren: cx = !1,
-        doGameplayStartStopOnShow: Jx = !0,
-        keepsMovement: tx = !1
-      } = xx;
-      return (0, Kx.b)(!0, Ox, hx, tx), (0, rx.c)(Jx, Ox), Ox || cx ? Hx : null
+        children: Me,
+        showing: Pe,
+        globallyUniqueKey: Ee,
+        alwaysMountChildren: Ne = !1,
+        doGameplayStartStopOnShow: Qe = !0,
+        keepsMovement: Fe = !1
+      } = ee;
+      return (0, fe.b)(!0, Pe, Ee, Fe), (0, Be.b)(Qe, Pe), Pe || Ne ? Me : null
     }
   },
-  10186: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => hx,
-      f: () => Kx
+  10155: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      d: () => Ee,
+      f: () => fe
     });
-    let rx = null;
-    const Kx = function(xx) {
-        const Hx = {
-          cycle: xx,
+    let Be = null;
+    const fe = function(ee) {
+        const Me = {
+          cycle: ee,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return rx = Hx, () => {
-          rx === Hx && (rx = null)
+        return Be = Me, () => {
+          Be === Me && (Be = null)
         }
       },
-      hx = () => {
-        var xx;
-        return null !== (xx = rx) && void 0 !== xx && xx.canCycle() ? rx.cycle : null
+      Ee = () => {
+        var ee;
+        return null !== (ee = Be) && void 0 !== ee && ee.canCycle() ? Be.cycle : null
       }
   },
-  41900: (xx, Hx, Ox) => {
-    Ox.r(Hx), Ox.d(Hx, {
-      default: () => vx
+  42178: (ee, Me, Pe) => {
+    Pe.r(Me), Pe.d(Me, {
+      default: () => eM
     });
-    const rx = {
+    const Be = {
       trader: {
         name: "Lucky Trader",
         shopTab: "Basic Blocks"
@@ -140,270 +140,271 @@ export const modules = {
         shopTab: "Team Upgrades"
       }
     };
-    var Kx = Ox(64),
-      hx = Ox(40388),
-      cx = Ox(409);
-    const Jx = ["Basic", "Rare", "Super"];
+    var fe = Pe(59),
+      Ee = Pe(40546),
+      Ne = Pe(349);
+    const Qe = ["Basic", "Rare", "Super"];
 
-    function tx(xx, Hx) {
-      return `${"Basic"===Hx?"":`${Hx} `}${"Simple"===xx?"":`${xx} `}Lucky Block`
+    function Fe(ee, Me) {
+      return `${"Basic"===Me?"":`${Me} `}${"Simple"===ee?"":`${ee} `}Lucky Block`
     }
-    const Sx = new Map(["Simple", "Building", "Weapon", "Armour", "Tools", "Food", "Potion"].flatMap((xx => Jx.map((Hx => [tx(xx, Hx), {
-      category: xx,
-      rarity: Hx
+    const ge = new Map(["Simple", "Building", "Weapon", "Armour", "Tools", "Food", "Potion"].flatMap((ee => Qe.map((Me => [Fe(ee, Me), {
+      category: ee,
+      rarity: Me
     }])))));
-    Sx.keys();
+    ge.keys();
 
-    function Dx(xx) {
-      return Sx.get(xx)
+    function Ue(ee) {
+      return ge.get(ee)
     }
-    const ox = "Obsidian",
-      ix = ["Cobweb"],
-      Xx = [...["Red", "Blue", "Green", "Yellow"].map((xx => `${(0,cx.Y)(xx)} Wool`)), "Maple Wood Planks", "Cracked Stone Bricks", "Baked Clay", ox, ...ix];
+    const Ke = "Obsidian",
+      ke = ["Cobweb"],
+      ie = [...["Red", "Blue", "Green", "Yellow"].map((ee => `${(0,Ne.W)(ee)} Wool`)), "Maple Wood Planks", "Cracked Stone Bricks", "Baked Clay", Ke, ...ke];
 
-    function Ix(xx) {
-      return Xx.includes(xx)
+    function de(ee) {
+      return ie.includes(ee)
     }
-    var jx = Ox(730);
+    var me = Pe(666);
 
-    function Nx(xx, Hx) {
-      const Ox = Dx(xx);
-      if (Ox) {
-        const xx = Dx(Hx);
-        if (!xx) return;
-        const rx = Jx.length - 1 - Jx.indexOf(xx.rarity);
-        return (xx.category === Ox.category ? 0 : 1) * Jx.length + rx
+    function Oe(ee, Me) {
+      const Pe = Ue(ee);
+      if (Pe) {
+        const ee = Ue(Me);
+        if (!ee) return;
+        const Be = Qe.length - 1 - Qe.indexOf(ee.rarity);
+        return (ee.category === Pe.category ? 0 : 1) * Qe.length + Be
       }
-      if (!Ix(xx)) return;
-      if (Hx === xx) return 0;
-      const rx = xx => Ix(xx) && !ix.includes(xx) && xx !== ox;
-      return rx(xx) && rx(Hx) ? 1 : void 0
+      if (!de(ee)) return;
+      if (Me === ee) return 0;
+      const Be = ee => de(ee) && !ke.includes(ee) && ee !== Ke;
+      return Be(ee) && Be(Me) ? 1 : void 0
     }
-    const Ax = [...Array.from({
-      length: jx.s - jx.o
-    }, ((xx, Hx) => jx.o + Hx)), ...Array.from({
-      length: jx.o
-    }, ((xx, Hx) => Hx))];
-    class fx {
-      constructor(xx) {
-        this.inventory = xx, this.pending = new Map
+    const Re = [...Array.from({
+      length: me.v - me.r
+    }, ((ee, Me) => me.r + Me)), ...Array.from({
+      length: me.r
+    }, ((ee, Me) => Me))];
+    class ue {
+      constructor(ee) {
+        this.inventory = ee, this.pending = new Map
       }
-      onPlace(xx) {
-        var Hx;
-        const Ox = this.inventory.selectedSlot(),
-          rx = this.inventory.itemAt(Ox);
-        (null === rx || void 0 === rx ? void 0 : rx.name) === xx && (null !== (Hx = rx.amount) && void 0 !== Hx ? Hx : 1) <= 1 && Tx(xx) && this.pending.set(Ox, xx)
+      onPlace(ee) {
+        var Me;
+        const Pe = this.inventory.selectedSlot(),
+          Be = this.inventory.itemAt(Pe);
+        (null === Be || void 0 === Be ? void 0 : Be.name) === ee && (null !== (Me = Be.amount) && void 0 !== Me ? Me : 1) <= 1 && Ze(ee) && this.pending.set(Pe, ee)
       }
-      onDrop(xx, Hx) {
-        Hx < jx.o && null === this.inventory.itemAt(Hx) && Tx(xx) && this.refill(Hx, xx)
+      onDrop(ee, Me) {
+        Me < me.r && null === this.inventory.itemAt(Me) && Ze(ee) && this.refill(Me, ee)
       }
-      xi() {
-        const xx = [...this.pending];
+      IK() {
+        const ee = [...this.pending];
         this.pending.clear();
-        for (const [Hx, Ox] of xx) null === this.inventory.itemAt(Hx) && this.refill(Hx, Ox)
+        for (const [Me, Pe] of ee) null === this.inventory.itemAt(Me) && this.refill(Me, Pe)
       }
-      refill(xx, Hx) {
-        const Ox = function(xx, Hx, Ox, rx) {
-          let Kx, hx = 1 / 0;
-          for (const cx of Ax) {
-            if (cx === Hx) continue;
-            const Jx = rx(cx);
-            if (!Jx || cx < jx.o && Hx !== Ox) continue;
-            const tx = Nx(xx, Jx.name);
-            void 0 !== tx && tx < hx && (Kx = cx, hx = tx)
+      refill(ee, Me) {
+        const Pe = function(ee, Me, Pe, Be) {
+          let fe, Ee = 1 / 0;
+          for (const Ne of Re) {
+            if (Ne === Me) continue;
+            const Qe = Be(Ne);
+            if (!Qe || Ne < me.r && Me !== Pe) continue;
+            const Fe = Oe(ee, Qe.name);
+            void 0 !== Fe && Fe < Ee && (fe = Ne, Ee = Fe)
           }
-          return Kx
-        }(Hx, xx, this.inventory.selectedSlot(), this.inventory.itemAt);
-        void 0 !== Ox && this.inventory.swap(xx, Ox)
+          return fe
+        }(Me, ee, this.inventory.selectedSlot(), this.inventory.itemAt);
+        void 0 !== Pe && this.inventory.swap(ee, Pe)
       }
     }
 
-    function Tx(xx) {
-      return !!Dx(xx) || Ix(xx)
+    function Ze(ee) {
+      return !!Ue(ee) || de(ee)
     }
-    var ax = Ox(3663),
-      Px = Ox(83),
-      zx = Ox(1271),
-      Wx = Ox.n(zx);
-    const Yx = "Lucky Clover",
-      Fx = {
+    var Se = Pe(3547),
+      re = Pe(80),
+      Ie = Pe(1251),
+      De = Pe.n(Ie);
+    const be = "Lucky Clover",
+      ve = {
         Basic: [35, 45],
         Rare: [100, 130],
         Super: [250, 330]
       };
 
-    function ux(xx) {
-      return Fx[xx][0]
+    function ne(ee) {
+      return ve[ee][0]
     }
 
-    function dx(xx) {
-      return Jx.filter((Hx => xx >= ux(Hx)))
+    function Ae(ee) {
+      return Qe.filter((Me => ee >= ne(Me)))
     }
-    var Gx = Ox(390),
-      bx = Ox(3633),
-      Mx = Ox(17),
-      Qx = Ox(3906),
-      mx = Ox(2302),
-      sx = Ox(39046),
-      nx = Ox(1641);
-    var lx = Ox(1484);
-    const ex = {
-      Basic: cx.H.whiteUiText,
-      Rare: cx.H.goldUiText,
-      Super: cx.H.cyanUiText
+    var ae = Pe(340),
+      oe = Pe(3529),
+      we = Pe(24),
+      Je = Pe(3817),
+      Xe = Pe(2261),
+      le = Pe(39134),
+      Ge = Pe(1585);
+    var Ve = Pe(4545),
+      ye = Pe(1456);
+    const Le = {
+      Basic: Ne.D.whiteUiText,
+      Rare: Ne.D.goldUiText,
+      Super: Ne.D.cyanUiText
     };
-    let px = 1;
+    let Ce = 1;
 
-    function Ex() {
-      const xx = (0, bx.k)("currencyAmounts"),
-        Hx = null === xx || void 0 === xx ? void 0 : xx.Clovers;
-      return !Hx || Hx.hidden ? null : (0, lx.jsx)(sx.d, {
-        children: (0, lx.jsx)(Rx, {
-          amount: Hx.amount
+    function We() {
+      const ee = (0, oe.k)("currencyAmounts"),
+        Me = null === ee || void 0 === ee ? void 0 : ee.Clovers;
+      return !Me || Me.hidden ? null : (0, ye.jsx)(le.i, {
+        children: (0, ye.jsx)(Ye, {
+          amount: Me.amount
         })
       })
     }
 
-    function Rx(xx) {
-      var Hx, Ox, rx;
+    function Ye(ee) {
+      var Me, Pe, Be;
       let {
-        amount: hx
-      } = xx;
+        amount: Ee
+      } = ee;
       const {
-        openEverythingMenuName: tx
-      } = (0, Mx.k)(["openEverythingMenuName"]), Sx = (0, Qx.e)(), [Dx, ox] = (0, Kx.useState)(hx), [ix, Xx] = (0, Kx.useState)(null), [Ix, jx] = (0, Kx.useState)(0), [Nx, Ax] = (0, Kx.useState)([]), fx = (0, Kx.useRef)(hx), Tx = (0, Kx.useRef)(!1), ax = (0, Kx.useRef)(null), zx = tx === Gx.m.SHOP;
-      (0, Kx.useEffect)((() => {
-        const xx = fx.current;
-        if (fx.current = hx, hx <= xx || zx) return void ox(hx);
-        const Hx = Sx || Nx.length > 0 || window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : (Ox = hx - xx, rx = !Tx.current, Ox <= 0 || !rx && Ox < 40 ? 0 : Math.min(4, Math.ceil(Ox / 30)));
-        var Ox, rx;
-        if (Tx.current = !0, dx(hx).length > dx(xx).length && jx(px++), Hx > 0) {
-          const xx = [];
-          for (let Ox = 0; Ox < Hx; Ox++) xx.push({
-            id: px++,
+        openEverythingMenuName: Fe
+      } = (0, we.o)(["openEverythingMenuName"]), ge = (0, Je.e)(), [Ue, Ke] = (0, fe.useState)(Ee), [ke, ie] = (0, fe.useState)(null), [de, me] = (0, fe.useState)(0), [Oe, Re] = (0, fe.useState)([]), ue = (0, fe.useRef)(Ee), Ze = (0, fe.useRef)(!1), Se = (0, fe.useRef)(null), Ie = Fe === ae.r.SHOP;
+      (0, fe.useEffect)((() => {
+        const ee = ue.current;
+        if (ue.current = Ee, Ee <= ee || Ie) return void Ke(Ee);
+        const Me = ge || Oe.length > 0 || (0, Ve.d)() ? 0 : (Pe = Ee - ee, Be = !Ze.current, Pe <= 0 || !Be && Pe < 40 ? 0 : Math.min(4, Math.ceil(Pe / 30)));
+        var Pe, Be;
+        if (Ze.current = !0, Ae(Ee).length > Ae(ee).length && me(Ce++), Me > 0) {
+          const ee = [];
+          for (let Pe = 0; Pe < Me; Pe++) ee.push({
+            id: Ce++,
             x: window.innerWidth / 2 + 60 * (Math.random() - .5),
             y: .58 * window.innerHeight + 30 * (Math.random() - .5),
-            delayMs: 70 * Ox
+            delayMs: 70 * Pe
           });
-          Ax((Hx => [...Hx, ...xx]))
+          Re((Me => [...Me, ...ee]))
         }
-        const Kx = Hx > 0 ? 600 : 0;
-        Xx({
-          id: px++,
-          delayMs: Kx
+        const fe = Me > 0 ? 600 : 0;
+        ie({
+          id: Ce++,
+          delayMs: fe
         });
-        const Jx = performance.now() + Kx;
-        let tx = 0;
-        const Dx = Hx => {
-          const Ox = cx.b.clamp((Hx - Jx) / 600, 0, 1);
-          ox(Math.round(xx + (hx - xx) * Ox)), Ox < 1 && (tx = requestAnimationFrame(Dx))
+        const Qe = performance.now() + fe;
+        let Fe = 0;
+        const Ue = Me => {
+          const Pe = Ne.b.clamp((Me - Qe) / 600, 0, 1);
+          Ke(Math.round(ee + (Ee - ee) * Pe)), Pe < 1 && (Fe = requestAnimationFrame(Ue))
         };
-        return tx = requestAnimationFrame(Dx), () => {
-          cancelAnimationFrame(tx)
+        return Fe = requestAnimationFrame(Ue), () => {
+          cancelAnimationFrame(Fe)
         }
-      }), [hx, zx]);
-      const Fx = function(xx) {
-          var Hx;
-          const Ox = null !== (Hx = Jx.find((Hx => xx < ux(Hx)))) && void 0 !== Hx ? Hx : "Super";
+      }), [Ee, Ie]);
+      const ve = function(ee) {
+          var Me;
+          const Pe = null !== (Me = Qe.find((Me => ee < ne(Me)))) && void 0 !== Me ? Me : "Super";
           return {
-            rarity: Ox,
-            progress: cx.b.clamp(xx / ux(Ox), 0, 1)
+            rarity: Pe,
+            progress: Ne.b.clamp(ee / ne(Pe), 0, 1)
           }
-        }(Dx),
-        bx = dx(Dx).at(-1);
-      return (0, lx.jsxs)(lx.Fragment, {
-        children: [(0, lx.jsx)("div", {
+        }(Ue),
+        oe = Ae(Ue).at(-1);
+      return (0, ye.jsxs)(ye.Fragment, {
+        children: [(0, ye.jsx)("div", {
           className: "LuckyCloverWalletAnchor",
-          children: (0, lx.jsxs)("div", {
-            className: Wx()("LuckyCloverWallet", {
-              Capped: bx && "Basic" !== bx
+          children: (0, ye.jsxs)("div", {
+            className: De()("LuckyCloverWallet", {
+              Capped: oe && "Basic" !== oe
             }),
-            style: bx && {
-              "--luckyTierColour": ex[bx]
+            style: oe && {
+              "--luckyTierColour": Le[oe]
             },
-            children: [(0, lx.jsx)("div", {
+            children: [(0, ye.jsx)("div", {
               className: "LuckyCloverWalletFill",
               style: {
-                transform: `scaleX(${Fx.progress})`
+                transform: `scaleX(${ve.progress})`
               }
-            }), Ix > 0 && (0, lx.jsx)("div", {
+            }), de > 0 && (0, ye.jsx)("div", {
               className: "LuckyCloverWalletReached",
               style: {
-                animationDelay: `${null!==(Hx=null===ix||void 0===ix?void 0:ix.delayMs)&&void 0!==Hx?Hx:0}ms`
+                animationDelay: `${null!==(Me=null===ke||void 0===ke?void 0:ke.delayMs)&&void 0!==Me?Me:0}ms`
               }
-            }, Ix), (0, lx.jsx)("div", {
-              ref: ax,
-              className: Wx()("LuckyCloverWalletIcon", ix && "Bounce"),
+            }, de), (0, ye.jsx)("div", {
+              ref: Se,
+              className: De()("LuckyCloverWalletIcon", ke && "Bounce"),
               style: {
-                animationDelay: `${null!==(rx=null===ix||void 0===ix?void 0:ix.delayMs)&&void 0!==rx?rx:0}ms`
+                animationDelay: `${null!==(Be=null===ke||void 0===ke?void 0:ke.delayMs)&&void 0!==Be?Be:0}ms`
               },
-              children: (0, lx.jsx)(mx.b, {
-                itemName: Yx,
+              children: (0, ye.jsx)(Xe.d, {
+                itemName: be,
                 amount: 0
               })
-            }, null !== (Ox = null === ix || void 0 === ix ? void 0 : ix.id) && void 0 !== Ox ? Ox : 0), (0, lx.jsx)("span", {
+            }, null !== (Pe = null === ke || void 0 === ke ? void 0 : ke.id) && void 0 !== Pe ? Pe : 0), (0, ye.jsx)("span", {
               className: "LuckyCloverWalletAmount SmallTextBold",
-              children: Dx
-            }), bx && (0, lx.jsx)(nx.e, {
+              children: Ue
+            }), oe && (0, ye.jsx)(Ge.c, {
               className: "LuckyCloverWalletShop",
               name: "cart-shopping"
             })]
           })
-        }), (0, Px.createPortal)(Nx.map((xx => (0, lx.jsx)(Ux, {
-          flyer: xx,
-          target: ax,
+        }), (0, re.createPortal)(Oe.map((ee => (0, ye.jsx)(Te, {
+          flyer: ee,
+          target: Se,
           onDone: () => {
-            Ax((Hx => Hx.filter((Hx => Hx.id !== xx.id))))
+            Re((Me => Me.filter((Me => Me.id !== ee.id))))
           }
-        }, xx.id))), document.body)]
+        }, ee.id))), document.body)]
       })
     }
 
-    function Ux(xx) {
+    function Te(ee) {
       let {
-        flyer: Hx,
-        target: Ox,
-        onDone: rx
-      } = xx;
-      const hx = (0, Kx.useRef)(null);
-      return (0, Kx.useEffect)((() => {
-        var xx;
-        const Kx = null === (xx = Ox.current) || void 0 === xx ? void 0 : xx.getBoundingClientRect();
-        if (!hx.current || !Kx) return void rx();
+        flyer: Me,
+        target: Pe,
+        onDone: Be
+      } = ee;
+      const Ee = (0, fe.useRef)(null);
+      return (0, fe.useEffect)((() => {
+        var ee;
+        const fe = null === (ee = Pe.current) || void 0 === ee ? void 0 : ee.getBoundingClientRect();
+        if (!Ee.current || !fe) return void Be();
         const {
-          x: cx,
-          y: Jx
-        } = Hx, tx = cx + 140 * (Math.random() - .5), Sx = Jx - 30 - 40 * Math.random(), Dx = hx.current.animate([{
-          transform: `translate(${cx}px, ${Jx}px) scale(0.3)`,
+          x: Ne,
+          y: Qe
+        } = Me, Fe = Ne + 140 * (Math.random() - .5), ge = Qe - 30 - 40 * Math.random(), Ue = Ee.current.animate([{
+          transform: `translate(${Ne}px, ${Qe}px) scale(0.3)`,
           opacity: 0
         }, {
-          transform: `translate(${tx}px, ${Sx}px) scale(1.3)`,
+          transform: `translate(${Fe}px, ${ge}px) scale(1.3)`,
           opacity: 1,
           offset: .3
         }, {
-          transform: `translate(${Kx.left}px, ${Kx.top}px) scale(0.8)`,
+          transform: `translate(${fe.left}px, ${fe.top}px) scale(0.8)`,
           opacity: .9
         }], {
           duration: 750,
           easing: "ease-in",
-          delay: Hx.delayMs,
+          delay: Me.delayMs,
           fill: "backwards"
         });
-        return Dx.onfinish = rx, () => {
-          Dx.cancel()
+        return Ue.onfinish = Be, () => {
+          Ue.cancel()
         }
-      }), []), (0, lx.jsx)("div", {
-        ref: hx,
+      }), []), (0, ye.jsx)("div", {
+        ref: Ee,
         className: "LuckyCloverFlying",
-        children: (0, lx.jsx)(mx.b, {
-          itemName: Yx,
+        children: (0, ye.jsx)(Xe.d, {
+          itemName: be,
           amount: 0
         })
       })
     }
-    var qx = Ox(21);
-    const Lx = "luckyGearUpgradeView",
-      Vx = {
+    var xe = Pe(26);
+    const He = "luckyGearUpgradeView",
+      qe = {
         Wood: "#c8964f",
         Stone: "#b4b4b4",
         Iron: "#f2f2f2",
@@ -411,13 +412,13 @@ export const modules = {
         Diamond: "#5cf2ea"
       };
 
-    function wx(xx) {
-      var Hx;
-      return null !== (Hx = Vx[xx.split(" ")[0]]) && void 0 !== Hx ? Hx : "#e07bff"
+    function ze(ee) {
+      var Me;
+      return null !== (Me = qe[ee.split(" ")[0]]) && void 0 !== Me ? Me : "#e07bff"
     }
-    class Bx {
-      constructor(xx, Hx) {
-        this.selectedSlot = xx, this.itemAt = Hx, this.rings = [], this.unseen = new Map, this.view = {
+    class pe {
+      constructor(ee, Me) {
+        this.selectedSlot = ee, this.itemAt = Me, this.rings = [], this.unseen = new Map, this.view = {
           rings: [],
           unseenSlots: []
         }, this.nextId = 0
@@ -425,203 +426,208 @@ export const modules = {
       getView() {
         return this.view
       }
-      ko(xx) {
-        let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        for (const [Ox, rx, Kx] of xx) this.rings.push({
+      ZK(ee) {
+        let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        for (const [Pe, Be, fe] of ee) this.rings.push({
           id: this.nextId++,
-          slot: Ox,
-          colour: wx(Kx),
-          until: Hx + 1200
-        }), Ox !== this.selectedSlot() && this.unseen.set(Ox, {
-          from: rx,
-          to: Kx
+          slot: Pe,
+          colour: ze(fe),
+          until: Me + 1200
+        }), Pe !== this.selectedSlot() && this.unseen.set(Pe, {
+          from: Be,
+          to: fe
         });
-        this.ao()
+        this.cU()
       }
-      xi() {
-        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : performance.now();
+      IK() {
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : performance.now();
         if (!this.rings.length && !this.unseen.size) return;
-        const Hx = this.rings.filter((Hx => Hx.until > xx));
-        let Ox = Hx.length !== this.rings.length;
-        this.rings = Hx;
-        for (const [rx, {
-            from: Kx,
-            to: hx
+        const Me = this.rings.filter((Me => Me.until > ee));
+        let Pe = Me.length !== this.rings.length;
+        this.rings = Me;
+        for (const [Be, {
+            from: fe,
+            to: Ee
           }] of this.unseen) {
-          const xx = this.itemAt(rx);
-          (rx === this.selectedSlot() || xx !== hx && xx !== Kx) && (this.unseen.delete(rx), Ox = !0)
+          const ee = this.itemAt(Be);
+          (Be === this.selectedSlot() || ee !== Ee && ee !== fe) && (this.unseen.delete(Be), Pe = !0)
         }
-        Ox && this.ao()
+        Pe && this.cU()
       }
-      ao() {
+      cU() {
         this.view = {
           rings: [...this.rings],
           unseenSlots: [...this.unseen.keys()]
-        }, qx.j.ao(Lx, this.view)
+        }, xe.i.cU(He, this.view)
       }
     }
-    var Zx = Ox(1770);
+    var ce = Pe(1697),
+      je = Pe(42137);
 
-    function gx(xx) {
-      return document.querySelector(`.HotBar [data-inven-idx="${xx}"]`)
-    }
-
-    function Cx(xx) {
+    function se(ee) {
       let {
-        ring: Hx
-      } = xx;
-      const [Ox, rx] = (0, Kx.useState)(null);
-      return (0, Kx.useLayoutEffect)((() => {
-        var xx, Ox;
-        rx(null !== (xx = null === (Ox = gx(Hx.slot)) || void 0 === Ox ? void 0 : Ox.getBoundingClientRect()) && void 0 !== xx ? xx : null)
-      }), [Hx]), Ox ? (0, lx.jsx)("div", {
+        ring: Me
+      } = ee;
+      const [Pe, Be] = (0, fe.useState)(null);
+      return (0, fe.useLayoutEffect)((() => {
+        var ee, Pe;
+        Be(null !== (ee = null === (Pe = (0, je.e)(Me.slot)) || void 0 === Pe ? void 0 : Pe.getBoundingClientRect()) && void 0 !== ee ? ee : null)
+      }), [Me]), Pe ? (0, ye.jsx)("div", {
         className: "LuckyGearRing",
         style: {
-          left: Ox.left,
-          top: Ox.top,
-          width: Ox.width,
-          height: Ox.height,
-          "--ringColour": Hx.colour,
+          left: Pe.left,
+          top: Pe.top,
+          width: Pe.width,
+          height: Pe.height,
+          "--ringColour": Me.colour,
           "--ringMs": "1200ms"
         }
       }) : null
     }
 
-    function kx(xx) {
+    function he(ee) {
       let {
-        slot: Hx
-      } = xx;
-      const [Ox, rx] = (0, Kx.useState)(null);
-      return (0, Kx.useLayoutEffect)((() => {
-        const xx = new MutationObserver((() => {
-          Kx()
+        slot: Me
+      } = ee;
+      const [Pe, Be] = (0, fe.useState)(null);
+      return (0, fe.useLayoutEffect)((() => {
+        const ee = new MutationObserver((() => {
+          fe()
         }));
-        let Ox = null;
-        const Kx = () => {
-          var Kx, hx;
-          const cx = null !== (Kx = null !== (hx = document.querySelector(".BottomMiddleElements")) && void 0 !== hx ? hx : document.querySelector(".InGameUi")) && void 0 !== Kx ? Kx : document.body;
-          cx !== Ox && (xx.disconnect(), xx.observe(cx, {
+        let Pe = null;
+        const fe = () => {
+          var fe, Ee;
+          const Ne = null !== (fe = null !== (Ee = document.querySelector(".BottomMiddleElements")) && void 0 !== Ee ? Ee : document.querySelector(".InGameUi")) && void 0 !== fe ? fe : document.body;
+          Ne !== Pe && (ee.disconnect(), ee.observe(Ne, {
             childList: !0,
             subtree: !0
-          }), Ox = cx), rx(gx(Hx))
+          }), Pe = Ne), Be((0, je.e)(Me))
         };
-        return Kx(), () => {
-          xx.disconnect()
+        return fe(), () => {
+          ee.disconnect()
         }
-      }), [Hx]), Ox ? (0, Px.createPortal)((0, lx.jsx)("div", {
+      }), [Me]), Pe ? (0, re.createPortal)((0, ye.jsx)("div", {
         className: "LuckyGearUnseen"
-      }), Ox) : null
+      }), Pe) : null
     }
 
-    function yx(xx) {
+    function te(ee) {
       let {
-        controller: Hx
-      } = xx;
-      const Ox = (0, Zx.i)(Lx, Hx.getView());
-      return (0, lx.jsxs)(lx.Fragment, {
-        children: [Ox.rings.map((xx => (0, lx.jsx)(Cx, {
-          ring: xx
-        }, xx.id))), Ox.unseenSlots.map((xx => (0, lx.jsx)(kx, {
-          slot: xx
-        }, xx)))]
+        controller: Me
+      } = ee;
+      const Pe = (0, ce.i)(He, Me.getView());
+      return (0, ye.jsxs)(ye.Fragment, {
+        children: [Pe.rings.map((ee => (0, ye.jsx)(se, {
+          ring: ee
+        }, ee.id))), Pe.unseenSlots.map((ee => (0, ye.jsx)(he, {
+          slot: ee
+        }, ee)))]
       })
     }
-    const vx = function(xx, Hx, Ox, cx) {
-      let Jx, {
-          localPlayerId: tx
-        } = cx,
-        Sx = null;
-      const Dx = new fx({
-          itemAt: xx => Jx.getItemSlot(tx, xx),
-          selectedSlot: () => Jx.getSelectedInventorySlotI(tx),
-          swap: (xx, Hx) => {
-            Jx.swapInventorySlots(xx, Hx)
+    const eM = function(ee, Me, Pe, Ne) {
+      let Qe, {
+          localPlayerId: Fe
+        } = Ne,
+        ge = null;
+      const Ue = new ue({
+          itemAt: ee => Qe.getItemSlot(Fe, ee),
+          selectedSlot: () => Qe.getSelectedInventorySlotI(Fe),
+          swap: (ee, Me) => {
+            Qe.swapInventorySlots(ee, Me)
           }
         }),
-        ox = new Bx((() => Jx.getSelectedInventorySlotI(tx)), (xx => {
-          var Hx;
-          return null === (Hx = Jx.getItemSlot(tx, xx)) || void 0 === Hx ? void 0 : Hx.name
+        Ke = new pe((() => Qe.getSelectedInventorySlotI(Fe)), (ee => {
+          var Me;
+          return null === (Me = Qe.getItemSlot(Fe, ee)) || void 0 === Me ? void 0 : Me.name
         }));
       return {
         plugins: {
-          placeAgainstBeds: (0, hx.b)()
+          placeAgainstBeds: (0, Ee.b)()
         },
-        onCreate: xx => {
-          Jx = xx, Sx = (0, ax.L)((0, Kx.createElement)(Kx.Fragment, null, (0, Kx.createElement)(Ex), (0, Kx.createElement)(yx, {
-            controller: ox
+        onCreate: ee => {
+          Qe = ee, ge = (0, Se.S)((0, fe.createElement)(fe.Fragment, null, (0, fe.createElement)(We), (0, fe.createElement)(te, {
+            controller: Ke
           })))
         },
         onClose: () => {
-          var xx;
-          null === (xx = Sx) || void 0 === xx || xx()
+          var ee;
+          null === (ee = ge) || void 0 === ee || ee()
         },
-        xi: () => {
-          Dx.xi(), ox.xi()
+        IK: () => {
+          Ue.IK(), Ke.IK()
         },
-        onReceivedMessageFromServer: (xx, Hx) => {
-          "luckyGearUpgrade" === xx && ox.ko(Hx)
+        onReceivedMessageFromServer: (ee, Me) => {
+          "luckyGearUpgrade" === ee && Ke.ZK(Me)
         },
-        onPlayerChangeBlock: (xx, Hx, Ox, rx, Kx, hx) => {
-          "Air" !== hx && Dx.onPlace(hx)
+        onPlayerChangeBlock: (ee, Me, Pe, Be, fe, Ee) => {
+          "Air" !== Ee && Ue.onPlace(Ee)
         },
-        onPlayerDropItem: (xx, Hx, Ox, rx) => {
-          Dx.onDrop(Hx, rx)
+        onPlayerDropItem: (ee, Me, Pe, Be) => {
+          Ue.onDrop(Me, Be)
         },
-        onPlayerAltAction: (xx, Hx, Ox, Kx, hx, cx) => {
-          if (!cx || "Mesh" !== Jx.getEntityType(cx)) return;
-          const tx = Jx.getEntityName(cx),
-            Sx = Object.values(rx).find((xx => xx.name === tx));
-          Sx && Jx.openShop(xx, !1, Sx.shopTab)
+        onPlayerAltAction: (ee, Me, Pe, fe, Ee, Ne) => {
+          if (!Ne || "Mesh" !== Qe.getEntityType(Ne)) return;
+          const Fe = Qe.getEntityName(Ne),
+            ge = Object.values(Be).find((ee => ee.name === Fe));
+          ge && Qe.openShop(ee, !1, ge.shopTab)
         }
       }
     }
   },
-  40388: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => Jx
+  40546: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      b: () => Qe
     });
-    var rx = Ox(409),
-      Kx = Ox(39278),
-      hx = Ox(5570);
-    const cx = ["Leaf Bed", "_Leaf Bed Head", ...rx.Jc.flatMap((xx => [`${xx} Bed`, `_${xx} Bed Head`, `${xx} Strongbed`, `_${xx} Strongbed Head`]))];
+    var Be = Pe(349),
+      fe = Pe(39405),
+      Ee = Pe(5458);
+    const Ne = ["Leaf Bed", "_Leaf Bed Head", ...Be.Gc.flatMap((ee => [`${ee} Bed`, `_${ee} Bed Head`, `${ee} Strongbed`, `_${ee} Strongbed Head`]))];
 
-    function Jx() {
-      let xx;
+    function Qe() {
+      let ee;
       return {
-        onCreate(Hx) {
-          xx = Hx
+        onCreate(Me) {
+          ee = Me
         },
-        altVetoBlocks: cx,
-        onPlayerAttemptAltAction(Hx, Ox, rx, cx, Jx, tx) {
-          var Sx;
-          if ((0, Kx.c)(xx.getMetaInfo(Jx).rootName) && !xx.isEntityInteractable(tx) && (0, hx.e)(null === (Sx = xx.Vrx(Hx)) || void 0 === Sx ? void 0 : Sx.typeObj.type)) return "preventAction"
+        altVetoBlocks: Ne,
+        onPlayerAttemptAltAction(Me, Pe, Be, Ne, Qe, Fe) {
+          var ge;
+          if ((0, fe.e)(ee.getMetaInfo(Qe).rootName) && !ee.isEntityInteractable(Fe) && (0, Ee.f)(null === (ge = ee.Pfe(Me)) || void 0 === ge ? void 0 : ge.typeObj.type)) return "preventAction"
         }
       }
     }
   },
-  39278: (xx, Hx, Ox) => {
-    function rx(xx) {
-      return xx.includes("Leaf Bed")
+  42137: (ee, Me, Pe) => {
+    function Be(ee) {
+      return document.querySelector(`.HotBar [data-inven-idx="${ee}"]`)
+    }
+    Pe.d(Me, {
+      e: () => Be
+    })
+  },
+  39405: (ee, Me, Pe) => {
+    function Be(ee) {
+      return ee.includes("Leaf Bed")
     }
 
-    function Kx(xx) {
-      return / Bed(?: Head)?(?:\||$)/.test(xx) && !rx(xx)
+    function fe(ee) {
+      return / Bed(?: Head)?(?:\||$)/.test(ee) && !Be(ee)
     }
 
-    function hx(xx) {
-      return xx.includes(" Strongbed")
+    function Ee(ee) {
+      return ee.includes(" Strongbed")
     }
 
-    function cx(xx) {
-      return rx(xx) || Kx(xx) || hx(xx)
+    function Ne(ee) {
+      return Be(ee) || fe(ee) || Ee(ee)
     }
-    Ox.d(Hx, {
-      c: () => cx,
-      d: () => rx,
-      h: () => hx,
-      i: () => Kx
+    Pe.d(Me, {
+      e: () => Ne,
+      g: () => Be,
+      h: () => Ee,
+      i: () => fe
     })
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const ee in modules) Object.freeze(modules[ee]);

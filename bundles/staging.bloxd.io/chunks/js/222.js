@@ -1,1347 +1,1376 @@
 export const id = 222;
-export const ids = [221, 222];
+export const ids = [222];
 export const modules = {
-  35785: (xx, Hx, Ox) => {
-    Ox.r(Hx), Ox.d(Hx, {
-      CAPPED_COUNTS_VISIT_CAP: () => hx,
-      reportCappedWasmFailure: () => tx,
-      reportUncappedWasmFailure: () => Jx,
-      reportWasmCrash: () => Kx,
-      reportWasmFailure: () => cx
+  43611: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      e: () => Fe,
+      g: () => Qe,
+      j: () => Ne
     });
-    var rx = Ox(2119);
+    var Be = Pe(43613),
+      fe = Pe(5944),
+      Ee = Pe(43618);
 
-    function Kx(xx) {
-      (0, rx.reportClientError)("wasm_load", xx.message, xx.code)
-    }
-    const hx = rx.MAX_ERRORS_PER_VISIT - 4;
-
-    function cx(xx, Hx, Ox, Kx) {
-      (0, rx.reportClientError)(xx, Hx, Ox, !1, rx.MAX_ERRORS_PER_VISIT, {
-        context: Kx
-      })
+    function Ne(ee) {
+      return ee.payloadKind === fe.dc.Msgpack ? (0, Be.c)(ee.payload) : void 0
     }
 
-    function Jx(xx, Hx, Ox, Kx) {
-      (0, rx.reportClientError)(xx, Hx, Ox, !1, 1 / 0, {
-        context: Kx
-      })
+    function Qe(ee, Me) {
+      if (Me.payloadKind === fe.dc.Bytes || Me.payloadKind === fe.dc.MsgpackBin) return (0, Ee.b)(ee, Me.payload)
     }
 
-    function tx(xx, Hx, Ox, Kx) {
-      (0, rx.reportClientError)(xx, Hx, Ox, !1, hx, {
-        context: Kx
-      })
+    function Fe(ee) {
+      return null !== ee && "object" === typeof ee
     }
   },
-  38222: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => Wx,
-      e: () => ux,
-      i: () => dx,
-      k: () => Yx
+  43622: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      c: () => Ke,
+      f: () => ke,
+      h: () => ie,
+      j: () => Ue,
+      k: () => Oe
     });
-    var rx = Ox(38240),
-      Kx = Ox(2671),
-      hx = Ox(38266),
-      cx = Ox(2677),
-      Jx = Ox(35785),
-      tx = Ox(2146),
-      Sx = Ox(4277),
-      Dx = Ox(4741),
-      ox = Ox(4737),
-      ix = Ox(38225),
-      Xx = Ox(2119),
-      Ix = Ox(38234),
-      jx = Ox(38236),
-      Nx = Ox(2667);
-    let Ax = !1;
-    const fx = 40;
-    var Tx = Ox(369),
-      ax = Ox(5125);
-    const Px = "bloxdWasmFailureReported";
+    var Be = Pe(5944),
+      fe = Pe(38676);
+    const Ee = new Map,
+      Ne = new Set,
+      Qe = new Set;
+    let Fe = 0,
+      ge = 0;
 
-    function zx() {
-      return "undefined" === typeof WebAssembly
+    function Ue(ee, Me) {
+      let Pe = Ee.get(ee);
+      return Pe || (Pe = new Set, Ee.set(ee, Pe)), Pe.add(Me), () => {
+        Pe.delete(Me)
+      }
     }
 
-    function Wx() {
-      return (0, rx.e)()
+    function Ke() {
+      return 0 !== Fe
     }
 
-    function Yx() {
-      if (zx()) return "this browser has no WebAssembly";
-      const xx = (0, Kx.p)();
-      return "compile" === xx || "instantiate" === xx ? `the core wasm didn't load here (${(0,Kx.g)()})` : null
-    }
-    async function Fx(xx) {
-      return await (0, Tx.o)(), await (0, hx.d)(hx.b, void 0, xx)
+    function ke(ee) {
+      return Ne.add(ee), () => {
+        Ne.delete(ee)
+      }
     }
 
-    function ux() {
-      zx() || (0, ax.g)((() => {
-        Fx()
+    function ie(ee) {
+      return Qe.add(ee), () => {
+        Qe.delete(ee)
+      }
+    }
+    const de = "A raw message listener threw";
+
+    function me(ee) {
+      let Me = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ne;
+      for (const Be of Me) try {
+        Be()
+      } catch (Pe) {
+        ee ? (0, fe.o)(Pe, de) : console.error(de, Pe)
+      }
+    }
+    const Oe = {
+      fire: function(ee) {
+        if ("connection" === ee.type) {
+          const Me = ee.phase === Be.x.Activated && ee.conn !== Fe && ee.conn > ge,
+            Pe = (ee.phase === Be.x.Left || ee.phase === Be.x.Closed) && ee.conn === Fe;
+          return void(Me || Pe ? (Fe = Me ? ee.conn : 0, me(!0)) : ee.phase === Be.x.Resumed && 0 !== Fe && ee.conn > ge && (Fe = ee.conn, me(!0, Qe)))
+        }
+        const Me = Ee.get(ee.lN);
+        if (Me && ee.conn === Fe && 0 !== Fe)
+          for (const Be of Me) try {
+            Be(ee)
+          } catch (Pe) {
+            (0, fe.o)(Pe, de)
+          }
+      },
+      close: function(ee) {
+        ge = Math.max(ge, ee, Fe), 0 !== Fe && (Fe = 0, me(!1))
+      }
+    }
+  },
+  43607: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      b: () => ge,
+      d: () => Fe,
+      h: () => Qe
+    });
+    var Be = Pe(1433),
+      fe = Pe(43585);
+    const Ee = new TextDecoder,
+      Ne = new TextEncoder;
+
+    function Qe(ee, Me) {
+      const Pe = ee.queries.entityName(Me);
+      if (Pe === fe.Dc) return;
+      const Ne = ee.memoryData(ee.scratch(), 4 + Pe, 4, "entity_name's answer");
+      if (!Ne) return;
+      const Qe = Ne.getUint32(0, !0),
+        Fe = Ee.decode(new Uint8Array(Ne.buffer, Ne.byteOffset + 4, Pe));
+      return (0, Be.d)(Fe, !1, Qe === fe.Td ? null : Qe)
+    }
+
+    function Fe(ee, Me, Pe) {
+      const Be = Ne.encode(Pe);
+      if (Be.length > fe.Gb) return !1;
+      const Ee = ee.memoryView(Uint8Array, ee.scratch(), Be.length, "has_effect's name");
+      return !!Ee && (Ee.set(Be), 1 === ee.queries.hasEffect(Me, Be.length))
+    }
+
+    function ge(ee, Me, Pe, Be) {
+      const Ne = ee.queries.blockData(Me, Pe, Be);
+      if (Ne === fe.Dc) return;
+      const Qe = ee.memoryView(Uint8Array, ee.scratch(), Ne, "block_data's answer");
+      return Qe ? JSON.parse(Ee.decode(Qe)) : void 0
+    }
+  },
+  43613: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      c: () => fe,
+      d: () => Ue
+    });
+    const Be = new TextDecoder;
+
+    function fe(ee) {
+      const Me = new Ee(ee),
+        Pe = Me.value();
+      if (Me.at !== ee.length) throw new Error(`msgpack: ${ee.length-Me.at} bytes after the value`);
+      return Pe
+    }
+    class Ee {
+      constructor(ee) {
+        this.bytes = ee, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(ee.buffer, ee.byteOffset, ee.byteLength)
+      }
+      value() {
+        const ee = this.u8();
+        if (ee <= 127) return ee;
+        if (ee >= 224) return ee - 256;
+        if (ee >= 128 && ee <= 143) return this.map(15 & ee);
+        if (ee >= 144 && ee <= 159) return this.array(15 & ee);
+        if (ee >= 160 && ee <= 191) return this.str(31 & ee);
+        switch (ee) {
+          case 192:
+            return null;
+          case 194:
+            return !1;
+          case 195:
+            return !0;
+          case 196:
+            return this.bin(this.u8());
+          case 197:
+            return this.bin(this.u16());
+          case 198:
+            return this.bin(this.u32());
+          case 199:
+            return this.ext(this.u8());
+          case 200:
+            return this.ext(this.u16());
+          case 201:
+            return this.ext(this.u32());
+          case 202:
+            return this.view.getFloat32(this.take(4), !1);
+          case 203:
+            return this.view.getFloat64(this.take(8), !1);
+          case 204:
+            return this.u8();
+          case 205:
+            return this.u16();
+          case 206:
+            return this.u32();
+          case 207:
+            return this.int64(!1);
+          case 208:
+            return this.view.getInt8(this.take(1));
+          case 209:
+            return this.view.getInt16(this.take(2), !1);
+          case 210:
+            return this.view.getInt32(this.take(4), !1);
+          case 211:
+            return this.int64(!0);
+          case 212:
+            return this.ext(1);
+          case 213:
+            return this.ext(2);
+          case 214:
+            return this.ext(4);
+          case 215:
+            return this.ext(8);
+          case 216:
+            return this.ext(16);
+          case 217:
+            return this.str(this.u8());
+          case 218:
+            return this.str(this.u16());
+          case 219:
+            return this.str(this.u32());
+          case 220:
+            return this.array(this.u16());
+          case 221:
+            return this.array(this.u32());
+          case 222:
+            return this.map(this.u16());
+          case 223:
+            return this.map(this.u32());
+          default:
+            throw new Error(`msgpack: unknown byte 0x${ee.toString(16)} at ${this.at-1}`)
+        }
+      }
+      take(ee) {
+        const Me = this.at;
+        if (Me + ee > this.bytes.length) throw new Error(`msgpack: ${ee} bytes past the end at ${Me}`);
+        return this.at = Me + ee, Me
+      }
+      u8() {
+        return this.view.getUint8(this.take(1))
+      }
+      u16() {
+        return this.view.getUint16(this.take(2), !1)
+      }
+      u32() {
+        return this.view.getUint32(this.take(4), !1)
+      }
+      int64(ee) {
+        const Me = this.take(8);
+        return ee ? this.view.getBigInt64(Me, !1) : this.view.getBigUint64(Me, !1)
+      }
+      str(ee) {
+        const Me = this.take(ee),
+          Pe = this.bytes;
+        if (ee < 16) {
+          let fe = "";
+          for (let Ee = Me; Ee < Me + ee; Ee++) {
+            const Ne = Pe[Ee];
+            if (Ne >= 128) return Be.decode(Pe.subarray(Me, Me + ee));
+            fe += String.fromCharCode(Ne)
+          }
+          return fe
+        }
+        return Be.decode(Pe.subarray(Me, Me + ee))
+      }
+      bin(ee) {
+        const Me = this.take(ee);
+        return this.bytes.subarray(Me, Me + ee)
+      }
+      enter() {
+        if (++this.depth > 512) throw new Error("msgpack: nested too deep")
+      }
+      array(ee) {
+        this.enter();
+        const Me = [];
+        for (let Pe = 0; Pe < ee; Pe++) Me.push(this.value());
+        return this.depth--, Me
+      }
+      map(ee) {
+        this.enter();
+        const Me = {};
+        for (let Pe = 0; Pe < ee; Pe++) {
+          const ee = this.value(),
+            Pe = this.value();
+          Me["__proto__" === ee ? "__proto_" : String(ee)] = Pe
+        }
+        return this.depth--, Me
+      }
+      ext(ee) {
+        const Me = this.view.getInt8(this.take(1)),
+          Pe = this.take(ee);
+        if (0 !== Me) {
+          if (-1 === Me) {
+            if (1 === ee) return new Date(NaN);
+            if (4 === ee) return new Date(1e3 * this.view.getUint32(Pe, !1));
+            if (8 === ee) {
+              const ee = this.view.getUint32(Pe, !1),
+                Me = ee >>> 2,
+                Be = 4294967296 * (3 & ee) + this.view.getUint32(Pe + 4, !1);
+              return new Date(1e3 * Be + Me / 1e6)
+            }
+            if (12 === ee) {
+              const ee = this.view.getUint32(Pe, !1),
+                Me = 4294967296 * this.view.getInt32(Pe + 4, !1) + this.view.getUint32(Pe + 8, !1);
+              return new Date(1e3 * Me + ee / 1e6)
+            }
+          }
+          throw new Error(`msgpack: ext type ${Me} of ${ee} bytes`)
+        }
+      }
+    }
+    const Ne = new TextEncoder,
+      Qe = -(2n ** 63n),
+      Fe = 2n ** 63n - 1n,
+      ge = 2n ** 64n - 1n;
+
+    function Ue(ee) {
+      const Me = new Ke;
+      return Me.value(ee, 0), Me.bytes()
+    }
+    class Ke {
+      constructor() {
+        this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
+      }
+      bytes() {
+        return this.buf.subarray(0, this.at)
+      }
+      value(ee, Me) {
+        if (Me > 512) throw new Error("msgpack: nested too deep");
+        switch (typeof ee) {
+          case "undefined":
+            return this.u8(212), this.u8(0), void this.u8(0);
+          case "boolean":
+            return void this.u8(ee ? 195 : 194);
+          case "number":
+            return void this.number(ee);
+          case "bigint":
+            return void this.bigint(ee);
+          case "string":
+            return void this.string(ee);
+          case "object":
+            if (null === ee) this.u8(192);
+            else if (ee instanceof Uint8Array) this.head(ee.length, 196, -1, 197, 198), this.room(ee.length), this.buf.set(ee, this.at), this.at += ee.length;
+            else if (Array.isArray(ee)) {
+              this.head(ee.length, 220, 144, 220, 221);
+              for (const Pe of ee) this.value(Pe, Me + 1)
+            } else {
+              var Pe, Be;
+              if (Object.getPrototypeOf(ee) !== Object.prototype && null !== Object.getPrototypeOf(ee)) throw new Error(`msgpack: can't encode a ${null!==(Pe=null===(Be=ee.constructor)||void 0===Be?void 0:Be.name)&&void 0!==Pe?Pe:"object"}`);
+              {
+                const Pe = Object.keys(ee);
+                this.head(Pe.length, 222, 128, 222, 223);
+                for (const Be of Pe) this.string(Be), this.value(ee[Be], Me + 1)
+              }
+            }
+            return;
+          default:
+            throw new Error("msgpack: can't encode a " + typeof ee)
+        }
+      }
+      number(ee) {
+        Number.isInteger(ee) && ee >= -2147483648 && ee <= 4294967295 ? ee >= 0 ? ee < 128 ? this.u8(ee) : ee < 256 ? (this.u8(204), this.u8(ee)) : ee < 65536 ? (this.u8(205), this.u16(ee)) : (this.u8(206), this.u32(ee)) : ee >= -32 ? this.u8(ee + 256) : ee >= -128 ? (this.u8(208), this.u8(ee + 256)) : ee >= -32768 ? (this.u8(209), this.u16(ee + 65536)) : (this.u8(210), this.u32(ee >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, ee, !1), this.at += 8)
+      }
+      bigint(ee) {
+        const Me = ee >= Qe && ee <= Fe;
+        if (!Me && (ee < 0n || ee > ge)) throw new Error("msgpack: a BigInt past 64 bits");
+        this.u8(Me ? 211 : 207), this.room(8), Me ? this.view.setBigInt64(this.at, ee, !1) : this.view.setBigUint64(this.at, ee, !1), this.at += 8
+      }
+      string(ee) {
+        const Me = Ne.encode(ee);
+        this.head(Me.length, 217, 160, 218, 219), this.room(Me.length), this.buf.set(Me, this.at), this.at += Me.length
+      }
+      head(ee, Me, Pe, Be, fe) {
+        Pe >= 0 && ee < (160 === Pe ? 32 : 16) ? this.u8(Pe | ee) : Me !== Be && ee < 256 ? (this.u8(Me), this.u8(ee)) : ee < 65536 ? (this.u8(Be), this.u16(ee)) : (this.u8(fe), this.u32(ee))
+      }
+      room(ee) {
+        if (this.at + ee <= this.buf.length) return;
+        let Me = 2 * this.buf.length;
+        for (; Me < this.at + ee;) Me *= 2;
+        const Pe = new Uint8Array(Me);
+        Pe.set(this.buf.subarray(0, this.at)), this.buf = Pe, this.view = new DataView(Pe.buffer)
+      }
+      u8(ee) {
+        this.room(1), this.buf[this.at++] = ee
+      }
+      u16(ee) {
+        this.room(2), this.view.setUint16(this.at, ee, !1), this.at += 2
+      }
+      u32(ee) {
+        this.room(4), this.view.setUint32(this.at, ee, !1), this.at += 4
+      }
+    }
+  },
+  43618: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      b: () => Ne
+    });
+    var Be = Pe(43609);
+    const fe = new TextDecoder("utf-8", {
+      ignoreBOM: !0
+    });
+    class Ee {
+      constructor(ee) {
+        this.buf = ee, this.at = 0, this.view = null
+      }
+      bool() {
+        return 0 !== this.u8()
+      }
+      long() {
+        let ee = this.u8(),
+          Me = 127 & ee,
+          Pe = 128;
+        for (; 128 & ee;) {
+          if (Pe > 2 ** 63) throw new RangeError("avro: varint too long");
+          ee = this.u8(), Me += (127 & ee) * Pe, Pe *= 128
+        }
+        return Me % 2 === 1 ? -(Me + 1) / 2 : Me / 2
+      }
+      float() {
+        const ee = this.take(4);
+        return this.floats().getFloat32(ee, !0)
+      }
+      double() {
+        const ee = this.take(8);
+        return this.floats().getFloat64(ee, !0)
+      }
+      str() {
+        const ee = this.size(),
+          Me = this.take(ee),
+          Pe = Me + ee;
+        if (ee <= 32) {
+          let ee = "";
+          for (let Be = Me; Be < Pe; Be++) {
+            const Ee = this.buf[Be];
+            if (Ee >= 128) return fe.decode(this.buf.subarray(Me, Pe));
+            ee += String.fromCharCode(Ee)
+          }
+          return ee
+        }
+        return fe.decode(this.buf.subarray(Me, Pe))
+      }
+      bytes() {
+        return this.fixed(this.size())
+      }
+      fixed(ee) {
+        const Me = this.take(ee);
+        return this.buf.slice(Me, Me + ee)
+      }
+      index(ee) {
+        const Me = this.long();
+        if (!(Me >= 0 && Me < ee)) throw new RangeError(`avro: index ${Me} of ${ee}`);
+        return Me
+      }
+      MK(ee) {
+        const Me = [];
+        for (let Pe = this.long(); 0 !== Pe; Pe = this.long()) {
+          Pe = this.block(Pe);
+          for (let Be = 0; Be < Pe; Be++) Me.push(ee(this))
+        }
+        return Me
+      }
+      map(ee) {
+        const Me = {};
+        for (let Pe = this.long(); 0 !== Pe; Pe = this.long()) {
+          Pe = this.block(Pe);
+          for (let Be = 0; Be < Pe; Be++) {
+            Me[this.str()] = ee(this)
+          }
+        }
+        return Me
+      }
+      end() {
+        if (this.at !== this.buf.length) throw new RangeError(`avro: ${this.buf.length-this.at} bytes after the value`)
+      }
+      block(ee) {
+        let Me = ee;
+        if (Me < 0 && (Me = -Me, this.long()), Me > this.buf.length - this.at) throw new RangeError(`avro: block of ${Me} items in ${this.buf.length-this.at} bytes`);
+        return Me
+      }
+      floats() {
+        return this.view ??= new DataView(this.buf.buffer, this.buf.byteOffset, this.buf.byteLength), this.view
+      }
+      size() {
+        const ee = this.long();
+        if (ee < 0) throw new RangeError(`avro: length ${ee}`);
+        return ee
+      }
+      u8() {
+        const ee = this.buf[this.at];
+        if (void 0 === ee) throw new RangeError("avro: truncated");
+        return this.at++, ee
+      }
+      take(ee) {
+        const Me = this.at;
+        if (ee > this.buf.length - Me) throw new RangeError("avro: truncated");
+        return this.at = Me + ee, Me
+      }
+    }
+
+    function Ne(ee, Me) {
+      const Pe = new Ee(Me),
+        fe = (0, Be.kb)(ee, Pe);
+      return Pe.end(), fe
+    }
+  },
+  43609: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      A: () => ge,
+      D: () => Ne,
+      F: () => Ae,
+      I: () => fe,
+      K: () => Qe,
+      L: () => ie,
+      M: () => ve,
+      P: () => be,
+      Q: () => Ie,
+      R: () => Ue,
+      U: () => Ke,
+      W: () => ne,
+      Z: () => de,
+      b: () => re,
+      bb: () => Ze,
+      cb: () => me,
+      f: () => Oe,
+      gb: () => Fe,
+      h: () => Re,
+      j: () => ue,
+      kb: () => ae,
+      n: () => De,
+      p: () => Be,
+      s: () => Ee,
+      v: () => Se,
+      y: () => ke
+    });
+    const Be = 2,
+      fe = 12,
+      Ee = 27,
+      Ne = 40,
+      Qe = 52,
+      Fe = 59,
+      ge = 63,
+      Ue = 83,
+      Ke = 84,
+      ke = 89,
+      ie = 91,
+      de = 93,
+      me = 94,
+      Oe = 95,
+      Re = 97,
+      ue = 101,
+      Ze = 102,
+      Se = 73,
+      re = 16,
+      Ie = 86,
+      De = 60,
+      be = 17,
+      ve = 56,
+      ne = 100,
+      Ae = 81;
+
+    function ae(ee, Me) {
+      switch (ee) {
+        case Be:
+          return function(ee) {
+            return {
+              ce: ce(ee),
+              he: ee.float(),
+              te: ee.long()
+            }
+          }(Me);
+        case fe:
+          return function(ee) {
+            return {
+              BP: le(ee),
+              fP: le(ee)
+            }
+          }(Me);
+        case Ee:
+          return function(ee) {
+            return {
+              Ce: ee.bool(),
+              Ye: le(ee)
+            }
+          }(Me);
+        case Ne:
+          return Me.str();
+        case Qe:
+          return function(ee) {
+            return {
+              id: ee.long(),
+              uB: NM(ee)
+            }
+          }(Me);
+        case Fe:
+          return function(ee) {
+            return {
+              oE: le(ee),
+              wE: FM(ee)
+            }
+          }(Me);
+        case ge:
+          return Me.str();
+        case Ue:
+        case Ke:
+          return Me.long();
+        case ke:
+          return function(ee) {
+            return {
+              GP: ee.long(),
+              yP: ee.bool(),
+              LP: ee.float()
+            }
+          }(Me);
+        case ie:
+          return Me.long();
+        case de:
+          return function(ee) {
+            return {
+              fM: ee.bool(),
+              EM: KM(ee)
+            }
+          }(Me);
+        case me:
+          return function(ee) {
+            return {
+              id: ee.str(),
+              position: UM(ee),
+              ME: kM(ee),
+              style: We(ee),
+              fE: ee.bool()
+            }
+          }(Me);
+        case Oe:
+          return function(ee) {
+            return {
+              id: le(ee)
+            }
+          }(Me);
+        case Re:
+          return function(ee) {
+            return {
+              EE: ee.long(),
+              NE: ee.str(),
+              QE: fM(ee),
+              FE: fM(ee),
+              gE: le(ee),
+              UE: le(ee),
+              KE: le(ee),
+              kE: le(ee),
+              iE: le(ee),
+              dE: fM(ee),
+              mE: fM(ee),
+              OE: le(ee),
+              RE: le(ee),
+              uE: le(ee)
+            }
+          }(Me);
+        case ue:
+          return Me.str();
+        case Ze:
+          return Me.long();
+        case Se:
+          return function(ee) {
+            return {
+              FM: ee.long(),
+              gM: ee.str(),
+              UM: ee.float()
+            }
+          }(Me);
+        case re:
+          return function(ee) {
+            return {
+              zB: ee.bool(),
+              pB: le(ee),
+              cB: ee.str(),
+              jB: dM(ee),
+              sB: dM(ee),
+              hB: ee.bool(),
+              tB: ee.long(),
+              ef: mM(ee)
+            }
+          }(Me);
+        case Ie:
+          return function(ee) {
+            return {
+              ZE: le(ee)
+            }
+          }(Me);
+        case De:
+          return function(ee) {
+            return {
+              Ue: ee.str(),
+              Ke: ee.str(),
+              ke: OM(ee),
+              ie: ee.str(),
+              de: he(ee),
+              Oe: ee.float()
+            }
+          }(Me);
+        case be:
+          return function(ee) {
+            return {
+              Ue: ee.str(),
+              Ke: ee.str(),
+              ke: OM(ee)
+            }
+          }(Me);
+        case ve:
+          return function(ee) {
+            return ee.MK(RM)
+          }(Me);
+        case ne:
+          return function(ee) {
+            return {
+              Ze: ZM(ee),
+              Ae: xe(ee)
+            }
+          }(Me);
+        case Ae:
+          return function(ee) {
+            return {
+              iM: ee.bool(),
+              dM: le(ee),
+              mM: rM(ee),
+              RM: yM(ee)
+            }
+          }(Me);
+        default:
+          throw new Error(`no reader for to-client message ${ee}`)
+      }
+    }
+
+    function oe(ee) {
+      return {
+        entityName: ee.str()
+      }
+    }
+
+    function we(ee) {
+      const Me = ee.index(4);
+      return 0 === Me ? ee.str() : 1 === Me ? ee.long() : 2 === Me ? ee.bool() : oe(ee)
+    }
+
+    function Je(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return ee.map(we)
+      }(ee)
+    }
+
+    function Xe(ee) {
+      return {
+        translationKey: ee.str(),
+        params: Je(ee)
+      }
+    }
+
+    function le(ee) {
+      return 0 === ee.index(2) ? null : ee.str()
+    }
+
+    function Ge(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return {
+          color: le(ee),
+          colour: le(ee),
+          fontSize: le(ee)
+        }
+      }(ee)
+    }
+
+    function Ve(ee) {
+      return {
+        icon: ee.str(),
+        style: Ge(ee)
+      }
+    }
+
+    function ye(ee) {
+      const Me = ee.index(3);
+      return 0 === Me ? {
+        string: ee.str()
+      } : 1 === Me ? {
+        styledEntityName: oe(ee)
+      } : {
+        styledTranslatedText: Xe(ee)
+      }
+    }
+
+    function Le(ee) {
+      const Me = ee.index(3);
+      return 0 === Me ? null : 1 === Me ? ee.str() : ee.long()
+    }
+
+    function Ce(ee) {
+      return 0 === ee.index(2) ? null : ee.float()
+    }
+
+    function We(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return {
+          color: le(ee),
+          colour: le(ee),
+          fontWeight: Le(ee),
+          fontStyle: le(ee),
+          fontSize: le(ee),
+          opacity: Ce(ee)
+        }
+      }(ee)
+    }
+
+    function Ye(ee) {
+      return {
+        str: ye(ee),
+        style: We(ee),
+        clickableUrl: le(ee)
+      }
+    }
+
+    function Te(ee) {
+      return ee.str()
+    }
+
+    function xe(ee) {
+      return ee.MK(Te)
+    }
+
+    function He(ee) {
+      return 0 === ee.index(2) ? null : xe(ee)
+    }
+
+    function qe(ee) {
+      return {
+        type: ee.str(),
+        progress: ee.float(),
+        width: le(ee),
+        height: le(ee),
+        colours: He(ee),
+        backgroundColour: le(ee)
+      }
+    }
+
+    function ze(ee) {
+      return {
+        type: ee.str(),
+        action: ee.str(),
+        style: We(ee)
+      }
+    }
+
+    function pe(ee) {
+      const Me = ee.index(7);
+      return 0 === Me ? {
+        string: ee.str()
+      } : 1 === Me ? {
+        entityName: oe(ee)
+      } : 2 === Me ? {
+        translatedText: Xe(ee)
+      } : 3 === Me ? {
+        styledIcon: Ve(ee)
+      } : 4 === Me ? {
+        je: Ye(ee)
+      } : 5 === Me ? {
+        styledProgressBar: qe(ee)
+      } : {
+        styledKeyBinding: ze(ee)
+      }
+    }
+
+    function ce(ee) {
+      return ee.MK(pe)
+    }
+    const je = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
+
+    function se(ee) {
+      return je[ee.index(5)]
+    }
+
+    function he(ee) {
+      return 0 === ee.index(2) ? null : ee.double()
+    }
+
+    function te(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return {
+          IB: he(ee),
+          DB: ee.double(),
+          bB: ee.double(),
+          vB: ee.bool(),
+          description: ce(ee),
+          nB: ee.str(),
+          scale: he(ee),
+          rotation: he(ee)
+        }
+      }(ee)
+    }
+
+    function eM(ee) {
+      return 0 === ee.index(2) ? null : ee.bool()
+    }
+
+    function MM(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return {
+          aB: ee.double(),
+          icon: ee.str(),
+          label: ce(ee),
+          oB: ee.bool(),
+          scale: he(ee),
+          rotation: he(ee),
+          wB: eM(ee)
+        }
+      }(ee)
+    }
+
+    function PM(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return {
+          IB: he(ee),
+          XB: ee.double(),
+          lB: ee.double(),
+          GB: ee.double(),
+          gravity: ee.double(),
+          VB: ee.double(),
+          yB: ee.double(),
+          LB: ee.double(),
+          vB: ee.bool(),
+          description: ce(ee),
+          icon: le(ee)
+        }
+      }(ee)
+    }
+
+    function BM(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return {
+          speed: ee.double(),
+          WB: ee.double(),
+          label: ce(ee),
+          icon: le(ee),
+          scale: he(ee),
+          rotation: he(ee)
+        }
+      }(ee)
+    }
+
+    function fM(ee) {
+      return 0 === ee.index(2) ? null : ee.long()
+    }
+
+    function EM(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return {
+          TB: ee.long(),
+          xB: ee.double(),
+          HB: ee.double(),
+          qB: fM(ee),
+          label: ce(ee),
+          icon: le(ee)
+        }
+      }(ee)
+    }
+
+    function NM(ee) {
+      return {
+        type: se(ee),
+        progressBar: te(ee),
+        timedClick: MM(ee),
+        gravityBar: PM(ee),
+        precisionBar: BM(ee),
+        rhythmClick: EM(ee)
+      }
+    }
+    const QM = ["playerGone", "rateLimited"];
+
+    function FM(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return QM[ee.index(2)]
+      }(ee)
+    }
+
+    function gM(ee) {
+      return ee.float()
+    }
+
+    function UM(ee) {
+      return ee.MK(gM)
+    }
+
+    function KM(ee) {
+      return 0 === ee.index(2) ? null : UM(ee)
+    }
+
+    function kM(ee) {
+      return 0 === ee.index(2) ? null : ce(ee)
+    }
+
+    function iM(ee) {
+      return ee.long()
+    }
+
+    function dM(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return ee.MK(iM)
+      }(ee)
+    }
+
+    function mM(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return {
+          NP: ee.str(),
+          kP: ee.long()
+        }
+      }(ee)
+    }
+
+    function OM(ee) {
+      const Me = ee.index(3);
+      return 0 === Me ? null : 1 === Me ? ee.str() : Xe(ee)
+    }
+
+    function RM(ee) {
+      return {
+        XE: ee.str(),
+        lE: ee.str(),
+        GE: ee.str()
+      }
+    }
+
+    function uM(ee) {
+      return {
+        Se: ee.str(),
+        Ie: le(ee),
+        De: le(ee),
+        ne: xe(ee)
+      }
+    }
+
+    function ZM(ee) {
+      return ee.MK(uM)
+    }
+
+    function SM(ee) {
+      return {
+        OM: ee.str(),
+        x: ee.long(),
+        y: ee.long(),
+        z: ee.long()
+      }
+    }
+
+    function rM(ee) {
+      return ee.MK(SM)
+    }
+
+    function IM(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return {
+          LM: ee.float(),
+          CM: ee.long(),
+          WM: ee.long()
+        }
+      }(ee)
+    }
+
+    function DM(ee) {
+      return {
+        blockName: ee.str(),
+        oM: ee.bool(),
+        wM: ee.bool(),
+        JM: ee.bool(),
+        XM: ee.float(),
+        lM: ee.float(),
+        GM: ee.long(),
+        VM: IM(ee)
+      }
+    }
+
+    function bM(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return ee.MK(DM)
+      }(ee)
+    }
+
+    function vM(ee) {
+      return {
+        nM: ee.str(),
+        AM: bM(ee)
+      }
+    }
+
+    function nM(ee) {
+      return {
+        blockName: ee.str(),
+        frequency: ee.float()
+      }
+    }
+
+    function AM(ee) {
+      return ee.MK(nM)
+    }
+
+    function aM(ee) {
+      return {
+        xM: ee.str(),
+        HM: ee.str(),
+        frequency: ee.float(),
+        qM: AM(ee)
+      }
+    }
+
+    function oM(ee) {
+      return ee.MK(aM)
+    }
+
+    function wM(ee) {
+      return {
+        blockName: ee.str(),
+        radius: ee.long(),
+        jM: ee.long(),
+        SM: ee.long(),
+        rM: ee.long(),
+        sM: ee.float()
+      }
+    }
+
+    function JM(ee) {
+      return ee.MK(wM)
+    }
+
+    function XM(ee) {
+      return {
+        SM: ee.long(),
+        rM: ee.long(),
+        IM: ee.long(),
+        DM: ee.bool(),
+        bM: vM(ee),
+        YM: oM(ee),
+        pM: JM(ee)
+      }
+    }
+
+    function lM(ee) {
+      return ee.MK(XM)
+    }
+
+    function GM(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return {
+          name: ee.str(),
+          MP: le(ee)
+        }
+      }(ee)
+    }
+
+    function VM(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return {
+          terrain: GM(ee),
+          PP: JM(ee)
+        }
+      }(ee)
+    }
+
+    function yM(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return {
+          layers: lM(ee),
+          hM: VM(ee)
+        }
+      }(ee)
+    }
+  },
+  43593: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      A: () => Oe,
+      C: () => ne,
+      F: () => Je,
+      J: () => de,
+      N: () => Ge,
+      Q: () => ue,
+      S: () => Re,
+      U: () => Ze,
+      Y: () => Ie,
+      c: () => fe,
+      f: () => le,
+      g: () => Xe,
+      h: () => we,
+      i: () => ie,
+      k: () => me,
+      l: () => ae,
+      o: () => be,
+      p: () => Ae,
+      r: () => ve,
+      s: () => De,
+      v: () => oe,
+      x: () => Se,
+      y: () => re
+    });
+    var Be = Pe(3103);
+    const fe = {
+      Chat: 49,
+      UiRequestResponded: 91,
+      CodeCollab: 89,
+      SetCustomLobbyBlock: 60,
+      UpdateBook: 56,
+      UpdateBoard: 33,
+      UpdateMyCosmetic: 45,
+      PlayEmote: 90,
+      ReqDiscordReportKey: 9,
+      UserReport: 11,
+      LobbyReport: 12,
+      CustomGameReport: 13,
+      IgnoreUser: 34,
+      ShopMenuChanged: 26,
+      GeneralCookieSet: 72,
+      CompleteTask: 69,
+      OpenIronChest: 80,
+      ChangeIronChestPasskey: 81,
+      StopSleeping: 78,
+      AnalyticsUpdate: 3,
+      AchievementRequest: 97,
+      UiRequestResp: 15,
+      QteResponse: 16,
+      ItemBought: 25,
+      LeaderboardRequest: 40,
+      UpdateNameTag: 53,
+      LobbyManage: 96
+    };
+
+    function Ee(ee, Me) {
+      return !ArrayBuffer.isView(ee) || ee instanceof DataView ? Array.isArray(ee) ? ee.map((ee => Me(ee))) : ee : Array.from(ee, (ee => Me(ee)))
+    }
+
+    function Ne(ee) {
+      if ("string" !== typeof ee) return ee;
+      for (let Me = 0; Me < ee.length; Me++) {
+        const Pe = ee.charCodeAt(Me);
+        if (Pe >= 55296 && Pe <= 57343) return Fe.decode(Qe.encode(ee))
+      }
+      return ee
+    }
+    const Qe = new TextEncoder,
+      Fe = new TextDecoder;
+
+    function ge(ee) {
+      return ee
+    }
+    let Ue;
+
+    function Ke(ee) {
+      return null === ee || "object" !== typeof ee ? ee : [Ne(ee.policy), Ne(ee.Xg)]
+    }
+
+    function ke(ee) {
+      return null === ee || "object" !== typeof ee ? ee : [Ee(ee.jB, ge), Ee(ee.iQ, ge)]
+    }
+
+    function ie(ee) {
+      return null === (Me = ee) || "object" !== typeof Me ? Me : [Ne(Me.lN), Ne(Me.GN)];
+      var Me
+    }
+
+    function de(ee) {
+      return null === (Me = ee) || "object" !== typeof Me ? Me : [Me.id, Me.fU];
+      var Me
+    }
+
+    function me(ee) {
+      return null === (Me = ee) || "object" !== typeof Me ? Me : [Me.EE, Ne(Me.NE), Me.QE, Ne(Me.UE), Me.dE, Me.mE, Me.QU, Ne(Me.FU), Ne(Me.gU)];
+      var Me
+    }
+
+    function Oe(ee) {
+      return null === (Me = ee) || "object" !== typeof Me ? Me : [Ee(Me.DQ, ge), Me.bQ];
+      var Me
+    }
+
+    function Re(ee) {
+      return null === (Me = ee) || "object" !== typeof Me ? Me : [Ee(Me.wN, (ee => Ne(ee))), Ne(Me.JN), Me.XN];
+      var Me
+    }
+
+    function ue(ee) {
+      return null === (Me = ee) || "object" !== typeof Me ? Me : [Ee(Me.VN, ge), Ne(Me.yN), Ne(Me.LN), Me.CN];
+      var Me
+    }
+
+    function Ze(ee) {
+      return null === (Me = ee) || "object" !== typeof Me ? Me : [Ne(Me.lE), Ne(Me.GE)];
+      var Me
+    }
+
+    function Se(ee) {
+      return null === (Me = ee) || "object" !== typeof Me ? Me : [Ne(Me.XU)];
+      var Me
+    }
+
+    function re(ee) {
+      return Ne(ee)
+    }
+
+    function Ie(ee) {
+      return null === (Me = ee) || "object" !== typeof Me ? Me : [Ne(Me.AU), Ne(Me.aU), Ne(Me.policy), Ne(Me.Xg), Ee(Me.oU, (ee => Ne(ee)))];
+      var Me
+    }
+
+    function De(ee) {
+      return Ke(ee)
+    }
+
+    function be(ee) {
+      return Ke(ee)
+    }
+
+    function ve(ee) {
+      return null === (Me = ee) || "object" !== typeof Me ? Me : [Ne(Me.YU)];
+      var Me
+    }
+
+    function ne(ee) {
+      return ee
+    }
+
+    function Ae(ee) {
+      return null === (Me = ee) || "object" !== typeof Me ? Me : [Ne(Me.lU), Ne(Me.GU)];
+      var Me
+    }
+
+    function ae(ee) {
+      return Ne(ee)
+    }
+
+    function oe(ee) {
+      return ke(ee)
+    }
+
+    function we(ee) {
+      return ke(ee)
+    }
+
+    function Je(ee) {
+      return null === (Me = ee) || "object" !== typeof Me ? Me : [Ne(Me.KN)];
+      var Me
+    }
+
+    function Xe(ee) {
+      return (Ue ??= (0, Be.f)().map((ee => ee.name)), Ue).map((Me => {
+        return "string" === typeof(Pe = ee[Me]) ? Ne(Pe) : Ee(Pe, ge);
+        var Pe
       }))
     }
 
-    function dx() {
-      if (zx()) return async () => ((0, Sx.h)("unsupported", 0), Gx("unsupported", "This browser has no WebAssembly"), !1);
-      const xx = {
-        reloadFailedDownload: !0
-      };
-      return Fx(xx), async () => {
-        var Hx;
-        const Ox = performance.now();
-        await Fx(xx);
-        const rx = (performance.now() - Ox) / 1e3;
-        if ((0, Kx.T)()) return (0, Sx.h)("ready", rx), Ax || (Ax = !0, (0, Kx.X)((() => {
-          if ("call" !== (0, Kx.p)()) return;
-          const xx = (0, Kx.l)(),
-            Hx = (0, ix.l)(xx, Kx.E, Kx.fb),
-            Ox = (0, Kx.t)().buffer.byteLength,
-            rx = (0, ix.e)(Hx.kind, Hx.refusedBytes),
-            hx = rx ? "alloc_failed" : Hx.kind,
-            cx = (0, Ix.h)(Ox),
-            Jx = rx ? `_r${Math.floor(Math.log2(Hx.refusedBytes))}` : "",
-            tx = (0, Nx.d)();
-          null === tx && console.warn("A JS client wasm call turned wasm off without naming its site: call markWasmFailedAt, not markBloxdWasmFailed");
-          const Sx = new Error((0, jx.b)(xx, Ox, Hx));
-          if (xx instanceof Error && void 0 !== xx.stack) {
-            const Hx = xx.stack.split("\n"),
-              Ox = Hx.length > fx ? [...Hx.slice(0, fx / 2), ...Hx.slice(-fx / 2)] : Hx;
-            Sx.stack = Ox.join("\n")
-          }(0, Xx.reportClientError)("wasm_load", Sx, `wasm_call_${hx}_${null!==tx&&void 0!==tx?tx:"unnamed"}_m${cx}${Jx}`)
-        }))), (0, cx.F)(hx.b.url()) && (0, tx.b)((() => {
-          (0, Jx.reportCappedWasmFailure)("wasm_load", Dx.c.message, Dx.c.code)
-        })), !0;
-        const Tx = ox.d[null !== (Hx = (0, Kx.p)()) && void 0 !== Hx ? Hx : "call"];
-        return (0, Sx.h)(Tx, rx), Gx(Tx, (0, Kx.g)()), !1
-      }
+    function le(ee) {
+      return Ne(ee)
     }
 
-    function Gx(xx, Hx) {
-      (0, ox.j)(Px, `Bloxd wasm ${xx}, so the game can't start: ${Hx}`, Hx, xx)
+    function Ge(ee) {
+      return null === (Me = ee) || "object" !== typeof Me ? Me : [Me.vQ, Me.nQ, Me.AQ];
+      var Me
     }
   },
-  38236: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => Jx,
-      e: () => Sx,
-      g: () => cx,
-      h: () => ox
+  10812: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      e: () => fe,
+      h: () => Ee
     });
-    var rx = Ox(38225),
-      Kx = Ox(8);
-    const hx = /wasm-function\[\d+\]|wasm:\/\/|\[wasm code\]/;
-
-    function cx(xx) {
-      if (xx instanceof WebAssembly.RuntimeError) return !0;
-      const Hx = xx instanceof Error ? xx.stack : void 0;
-      return "string" === typeof Hx && hx.test(Hx)
-    }
-
-    function Jx(xx, Hx, Ox) {
-      var Kx;
-      const cx = xx instanceof Error ? xx.name : "thrown",
-        Jx = (xx instanceof Error && null !== (Kx = xx.stack) && void 0 !== Kx ? Kx : "").split("\n").filter((xx => hx.test(xx))).slice(0, 8).map((xx => xx.trim())),
-        tx = null === Hx ? "wasm memory unknown" : `wasm memory ${Math.round(Hx/2**20)} MB`,
-        Sx = null === Ox.panic ? "" : `, panic: ${(0,rx.i)(Ox.panic)}`,
-        Dx = `${cx}: ${xx instanceof Error?xx.message:String(xx)}`;
-      return `${(0,rx.n)(Ox.kind,Ox.refusedBytes)} ${Dx} (${tx})${Sx}${Jx.length>0?` | ${Jx.join(" < ")}`:""}`
-    }
-    const tx = /on a detached ArrayBuffer|access detached ArrayBuffer|has been detached from the view/;
-
-    function Sx(xx) {
-      var Hx;
-      let Ox = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ArrayBuffer.prototype;
-      if (!(xx instanceof Error) || !tx.test(xx.message)) return {};
-      if (!("detached" in Ox)) return {
-        arrayBufferDetached: "absent"
-      };
-      return {
-        arrayBufferDetached: (0, Kx.X)(null === (Hx = (0, Kx.Q)(Ox, "detached")) || void 0 === Hx ? void 0 : Hx.get, /^function (get )?detached\(\) \{\s*\[native code\]\s*\}$/) ? "native" : "script"
-      }
-    }
-    const Dx = 500;
-
-    function ox(xx) {
-      let Hx = "[object Object]";
-      try {
-        Hx = String(xx)
-      } catch {}
-      if ("[object Object]" !== Hx) return Hx;
-      try {
-        var Ox, rx;
-        return null !== (Ox = null === (rx = JSON.stringify(xx)) || void 0 === rx ? void 0 : rx.slice(0, Dx)) && void 0 !== Ox ? Ox : Hx
-      } catch {
-        return Hx
-      }
-    }
+    var Be = Pe(10752);
+    const fe = "Air",
+      Ee = Object.freeze(new Be.f(fe, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   },
-  38272: (xx, Hx, Ox) => {
-    xx.exports = Ox.p + "static/media/bloxd_wasm_bg.58a912fdc54c5eedbba2.wasm"
-  },
-  38257: (xx, Hx, Ox) => {
-    xx.exports = Ox.p + "static/media/bloxd_wasm_textures_bg.257fb71af715ceb98a55.wasm"
-  },
-  38268: (xx, Hx, Ox) => {
-    Ox.r(Hx), Ox.d(Hx, {
-      tx: () => rx,
-      EnvelopeKind: () => Kx,
-      sx: () => hx,
-      PhysicsEngine: () => cx,
-      MH: () => Jx,
-      LH: () => tx,
-      NO: () => Sx,
-      TO: () => Dx,
-      Or: () => ox,
-      oh: () => ix,
-      cc: () => Xx,
-      ac: () => Ix,
-      ec: () => jx,
-      qt: () => Nx,
-      default: () => WH,
-      initSync: () => zH,
-      IS: () => Ax,
-      AS: () => fx,
-      PS: () => Tx,
-      ES: () => ax,
-      US: () => Px,
-      HD: () => zx,
-      FD: () => Wx,
-      Do: () => Yx,
-      Lo: () => Fx,
-      Ji: () => ux,
-      Si: () => dx,
-      Di: () => Gx,
-      oi: () => bx,
-      ii: () => Mx,
-      Xi: () => Qx
+  41829: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      d: () => Ee,
+      e: () => Qe
     });
-    class rx {
-      __destroy_into_raw() {
-        const xx = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, sx.unregister(this), xx
-      }
-      free() {
-        const xx = this.__destroy_into_raw();
-        TH.GWl0(xx, 0)
-      }
-      Ii() {
-        const xx = TH.jAPc(this.__wbg_ptr);
-        if (xx[2]) throw iH(xx[1]);
-        return xx[0] >>> 0
-      }
-      ji() {
-        return TH.LKlD(this.__wbg_ptr) >>> 0
-      }
-      constructor() {
-        const xx = TH.yZL3();
-        return this.__wbg_ptr = xx, sx.register(this, this.__wbg_ptr, this), this
-      }
-      Ni() {
-        return TH.Suzb(this.__wbg_ptr) >>> 0
-      }
-      Ai(xx) {
-        const Hx = TH.sBSw(this.__wbg_ptr, xx);
-        if (Hx[2]) throw iH(Hx[1]);
-        return Hx[0] >>> 0
-      }
-      Ti(xx) {
-        const Hx = TH.hNDI(this.__wbg_ptr, xx);
-        if (Hx[2]) throw iH(Hx[1]);
-        return Hx[0] >>> 0
-      }
-    }
-    Symbol.dispose && (rx.prototype[Symbol.dispose] = rx.prototype.free);
-    const Kx = Object.freeze({
-      Js: 0,
-      0: "Js",
-      Error: 1,
-      1: "Error",
-      LeaveRoom: 2,
-      2: "LeaveRoom",
-      RoomState: 3,
-      3: "RoomState",
-      RoomStatePatch: 4,
-      4: "RoomStatePatch",
-      RoomDataNone: 5,
-      5: "RoomDataNone",
-      RoomDataBin: 6,
-      6: "RoomDataBin",
-      RoomDataBytes: 7,
-      7: "RoomDataBytes",
-      Ignored: 8,
-      8: "Ignored",
-      StringType: 16,
-      16: "StringType"
-    });
-    class hx {
-      __destroy_into_raw() {
-        const xx = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, nx.unregister(this), xx
-      }
-      free() {
-        const xx = this.__destroy_into_raw();
-        TH.T4Rt(xx, 0)
-      }
-      zi(xx, Hx) {
-        const Ox = TH.H0dQ(this.__wbg_ptr, xx, Hx);
-        if (Ox[2]) throw iH(Ox[1]);
-        return Ox[0] >>> 0
-      }
-      Wi(xx) {
-        const Hx = TH.EYXP(this.__wbg_ptr, xx);
-        if (Hx[2]) throw iH(Hx[1]);
-        return Hx[0] >>> 0
-      }
-      Yi() {
-        TH.dQks(this.__wbg_ptr)
-      }
-      static Fi() {
-        return TH.x2Mo() >>> 0
-      }
-      ui() {
-        return TH.Ny3l(this.__wbg_ptr) >>> 0
-      }
-      Gi() {
-        const xx = TH.qYkP(this.__wbg_ptr);
-        return 0 === xx[0] ? void 0 : xx[1]
-      }
-      bi() {
-        return TH.PSIa(this.__wbg_ptr) >>> 0
-      }
-      Mi() {
-        return TH.pULv(this.__wbg_ptr) >>> 0
-      }
-      static Pi() {
-        return TH.NOa7() >>> 0
-      }
-      constructor() {
-        const xx = TH.ucaW();
-        return this.__wbg_ptr = xx, nx.register(this, this.__wbg_ptr, this), this
-      }
-      Qi() {
-        return TH.jOE8(this.__wbg_ptr) >>> 0
-      }
-      mi() {
-        return TH.jcsK(this.__wbg_ptr) >>> 0
-      }
-      si() {
-        return TH.WTsf(this.__wbg_ptr) >>> 0
-      }
-      ai(xx) {
-        return TH.cVSy(this.__wbg_ptr, xx) >>> 0
-      }
-      reserve(xx, Hx) {
-        const Ox = TH.nRAr(this.__wbg_ptr, xx, Hx);
-        if (Ox[1]) throw iH(Ox[0])
-      }
-      Ei(xx, Hx) {
-        const Ox = tH(xx, TH.pUd1),
-          rx = aH;
-        TH.nfEU(this.__wbg_ptr, Ox, rx, Hx)
-      }
-      text() {
-        let xx, Hx;
-        try {
-          const Ox = TH.vNZ1(this.__wbg_ptr);
-          return xx = Ox[0], Hx = Ox[1], kx(Ox[0], Ox[1])
-        } finally {
-          TH.uDwg(xx, Hx, 1)
-        }
-      }
-    }
-    Symbol.dispose && (hx.prototype[Symbol.dispose] = hx.prototype.free);
-    class cx {
-      __destroy_into_raw() {
-        const xx = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, lx.unregister(this), xx
-      }
-      free() {
-        const xx = this.__destroy_into_raw();
-        TH.QUvt(xx, 0)
-      }
-      Ui(xx, Hx) {
-        Lx(Hx, rx);
-        const Ox = TH.aeJt(this.__wbg_ptr, xx, Hx.__wbg_ptr);
-        if (Ox[2]) throw iH(Ox[1]);
-        return Ox[0] >>> 0
-      }
-      qi() {
-        const xx = TH.igvH(this.__wbg_ptr);
-        if (xx[1]) throw iH(xx[0])
-      }
-      Zi(xx, Hx, Ox, rx, Kx, hx, cx, tx, Sx, Dx, ox) {
-        Lx(xx, Jx);
-        const ix = TH.NI99(this.__wbg_ptr, xx.__wbg_ptr, Hx, Ox, rx, Kx, hx, cx, tx, Sx, Dx, ox);
-        if (ix[2]) throw iH(ix[1]);
-        return ix[0]
-      }
-      gi() {
-        const xx = TH.N2Fh(this.__wbg_ptr);
-        var Hx = Vx(xx[0], xx[1]).slice();
-        return TH.uDwg(xx[0], 8 * xx[1], 8), Hx
-      }
-      Ci() {
-        return TH.GZNQ(this.__wbg_ptr) >>> 0
-      }
-      ki() {
-        return TH.T9R7(this.__wbg_ptr) >>> 0
-      }
-      yi() {
-        return TH.oQR5(this.__wbg_ptr) >>> 0
-      }
-      constructor(xx, Hx, Ox, rx, Kx, hx, cx, Jx) {
-        const tx = TH.YPhE(xx, Hx, Ox, rx, Kx, hx, cx, Jx);
-        if (tx[2]) throw iH(tx[1]);
-        return this.__wbg_ptr = tx[0], lx.register(this, this.__wbg_ptr, this), this
-      }
-      OX(xx) {
-        Lx(xx, rx);
-        const Hx = TH.UXN1(this.__wbg_ptr, xx.__wbg_ptr);
-        if (Hx[2]) throw iH(Hx[1]);
-        return Hx[0] >>> 0
-      }
-      rX(xx) {
-        const Hx = TH.VnVl(this.__wbg_ptr, xx);
-        if (Hx[1]) throw iH(Hx[0])
-      }
-      KX() {
-        return TH.yTHf(this.__wbg_ptr) >>> 0
-      }
-      resume(xx, Hx) {
-        Lx(xx, Jx), Lx(Hx, rx);
-        const Ox = TH.fklj(this.__wbg_ptr, xx.__wbg_ptr, Hx.__wbg_ptr);
-        if (Ox[2]) throw iH(Ox[1]);
-        return Ox[0] >>> 0
-      }
-      SX(xx) {
-        const Hx = TH.HgZa(this.__wbg_ptr, xx);
-        if (Hx[1]) throw iH(Hx[0])
-      }
-      iX(xx, Hx) {
-        Lx(Hx, rx);
-        const Ox = TH.fcwr(this.__wbg_ptr, xx, Hx.__wbg_ptr);
-        if (Ox[1]) throw iH(Ox[0])
-      }
-      jX(xx) {
-        const Hx = DH(xx, TH.pUd1),
-          Ox = aH,
-          rx = TH.kEz0(this.__wbg_ptr, Hx, Ox);
-        if (rx[1]) throw iH(rx[0])
-      }
-      Vi(xx, Hx, Ox, rx, Kx, hx) {
-        const cx = TH.g9HJ(this.__wbg_ptr, xx, Hx, Ox, rx, Kx, hx);
-        if (cx[1]) throw iH(cx[0])
-      }
-      Bi(xx, Hx, Ox, rx) {
-        const Kx = tH(xx, TH.pUd1),
-          hx = aH,
-          cx = DH(Hx, TH.pUd1),
-          Jx = aH,
-          tx = DH(Ox, TH.pUd1),
-          Sx = aH,
-          Dx = DH(rx, TH.pUd1),
-          ox = aH,
-          ix = TH.bNGg(this.__wbg_ptr, Kx, hx, cx, Jx, tx, Sx, Dx, ox);
-        if (ix[1]) throw iH(ix[0])
-      }
-      AX(xx, Hx) {
-        Lx(Hx, rx);
-        const Ox = TH.tSIf(this.__wbg_ptr, xx, Hx.__wbg_ptr);
-        if (Ox[1]) throw iH(Ox[0])
-      }
-      HX(xx, Hx, Ox) {
-        const rx = TH.I8Tk(this.__wbg_ptr, xx, Hx, Ox);
-        if (rx[1]) throw iH(rx[0])
-      }
-      TX(xx, Hx, Ox, rx, Kx, hx, cx, tx, Sx, Dx) {
-        Lx(xx, Jx);
-        return TH.Qge0(this.__wbg_ptr, xx.__wbg_ptr, Hx, Ox, rx, Kx, hx, cx, tx, Sx, Dx)
-      }
-    }
-    Symbol.dispose && (cx.prototype[Symbol.dispose] = cx.prototype.free);
-    class Jx {
-      static __wrap(xx) {
-        const Hx = Object.create(Jx.prototype);
-        return Hx.__wbg_ptr = xx, ex.register(Hx, Hx.__wbg_ptr, Hx), Hx
-      }
-      __destroy_into_raw() {
-        const xx = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, ex.unregister(this), xx
-      }
-      free() {
-        const xx = this.__destroy_into_raw();
-        TH.IvNU(xx, 0)
-      }
-      PX(xx) {
-        const Hx = TH.u6Kq(this.__wbg_ptr, xx);
-        if (Hx[2]) throw iH(Hx[1]);
-        return Hx[0] >>> 0
-      }
-      zX(xx, Hx, Ox) {
-        return TH.T7eI(this.__wbg_ptr, xx, Hx, Ox)
-      }
-      WX(xx, Hx, Ox) {
-        return TH.mGdA(this.__wbg_ptr, xx, Hx, Ox) >>> 0
-      }
-      YX(xx, Hx, Ox, rx) {
-        return 0 !== TH.LZCA(this.__wbg_ptr, xx, Hx, Ox, rx)
-      }
-      FX() {
-        TH.ejSt(this.__wbg_ptr)
-      }
-      uX(xx) {
-        const Hx = TH.IbgP(this.__wbg_ptr, xx);
-        if (Hx[3]) throw iH(Hx[2]);
-        var Ox = Bx(Hx[0], Hx[1]).slice();
-        return TH.uDwg(Hx[0], 1 * Hx[1], 1), Ox
-      }
-      evict(xx, Hx) {
-        return TH.ZYJS(this.__wbg_ptr, xx, Hx) >>> 0
-      }
-      dX() {
-        TH.UaQZ(this.__wbg_ptr)
-      }
-      GX(xx, Hx, Ox) {
-        TH.UJ2j(this.__wbg_ptr, xx, Hx, Ox)
-      }
-      bX(xx) {
-        const Hx = TH.X67j(this.__wbg_ptr, xx);
-        if (Hx[1]) throw iH(Hx[0])
-      }
-      MX() {
-        return TH.ujfX(this.__wbg_ptr) >>> 0
-      }
-      QX() {
-        return TH.dlfJ(this.__wbg_ptr) >>> 0
-      }
-      mX(xx, Hx, Ox) {
-        TH.VQGJ(this.__wbg_ptr, xx, Hx, Ox)
-      }
-      sX(xx, Hx, Ox) {
-        TH.uKqO(this.__wbg_ptr, xx, Hx, Ox)
-      }
-      lX() {
-        return TH.dODl(this.__wbg_ptr) >>> 0
-      }
-      eX() {
-        return TH.qcHI(this.__wbg_ptr) >>> 0
-      }
-      constructor() {
-        const xx = TH.IYJ9();
-        return this.__wbg_ptr = xx, ex.register(this, this.__wbg_ptr, this), this
-      }
-      static pX() {
-        const xx = TH.dAwP();
-        return Jx.__wrap(xx)
-      }
-      EX() {
-        return TH.sYQ8(this.__wbg_ptr) >>> 0
-      }
-      RX() {
-        return TH.ssIi(this.__wbg_ptr) >>> 0
-      }
-      UX(xx, Hx, Ox, rx) {
-        const Kx = TH.vLn3(this.__wbg_ptr, xx, Hx, Ox, rx);
-        if (Kx[1]) throw iH(Kx[0])
-      }
-      qX() {
-        return TH.mbN2(this.__wbg_ptr) >>> 0
-      }
-      LX() {
-        return TH.wIDZ(this.__wbg_ptr) >>> 0
-      }
-      VX(xx, Hx, Ox, rx) {
-        TH.Iwg5(this.__wbg_ptr, xx, Hx, Ox, rx)
-      }
-      wX(xx) {
-        TH.b02i(this.__wbg_ptr, xx)
-      }
-      ZX(xx, Hx, Ox, rx, Kx) {
-        const hx = SH(Hx, TH.pUd1),
-          cx = aH,
-          Jx = tH(Ox, TH.pUd1),
-          tx = aH,
-          Sx = DH(rx, TH.pUd1),
-          Dx = aH,
-          ox = TH.SS0L(this.__wbg_ptr, xx, hx, cx, Jx, tx, Sx, Dx, Kx);
-        if (ox[1]) throw iH(ox[0])
-      }
-      BX(xx, Hx, Ox, rx) {
-        const Kx = SH(xx, TH.pUd1),
-          hx = aH,
-          cx = tH(Hx, TH.pUd1),
-          Jx = aH,
-          tx = DH(Ox, TH.pUd1),
-          Sx = aH,
-          Dx = SH(rx, TH.pUd1),
-          ox = aH,
-          ix = TH.N1jw(this.__wbg_ptr, Kx, hx, cx, Jx, tx, Sx, Dx, ox);
-        if (ix[1]) throw iH(ix[0])
-      }
-      vX(xx) {
-        const Hx = SH(xx, TH.pUd1),
-          Ox = aH,
-          rx = TH.nfuB(this.__wbg_ptr, Hx, Ox);
-        if (rx[1]) throw iH(rx[0])
-      }
-      xI() {
-        return TH.cYVi(this.__wbg_ptr) >>> 0
-      }
-      HI(xx) {
-        const Hx = TH.d90N(this.__wbg_ptr, xx);
-        if (Hx[2]) throw iH(Hx[1]);
-        return Hx[0] >>> 0
-      }
-      steer() {
-        return TH.s3u6(this.__wbg_ptr) >>> 0
-      }
-      OI() {
-        const xx = TH.ydjf(this.__wbg_ptr);
-        var Hx = Vx(xx[0], xx[1]).slice();
-        return TH.uDwg(xx[0], 8 * xx[1], 8), Hx
-      }
-      rI() {
-        return TH.ZKHn(this.__wbg_ptr) >>> 0
-      }
-      cX() {
-        const xx = TH.J1tA(this.__wbg_ptr);
-        var Hx, Ox, rx = (Hx = xx[0], Ox = xx[1], Hx >>>= 0, (null !== Cx && 0 !== Cx.byteLength || (Cx = new Int32Array(TH.memory.buffer)), Cx).subarray(Hx / 4, Hx / 4 + Ox)).slice();
-        return TH.uDwg(xx[0], 4 * xx[1], 4), rx
-      }
-    }
-    Symbol.dispose && (Jx.prototype[Symbol.dispose] = Jx.prototype.free);
-    class tx {
-      __destroy_into_raw() {
-        const xx = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, px.unregister(this), xx
-      }
-      free() {
-        const xx = this.__destroy_into_raw();
-        TH.k3HK(xx, 0)
-      }
-      qo(xx) {
-        const Hx = tH(xx, TH.pUd1),
-          Ox = aH,
-          rx = TH.EjjN(this.__wbg_ptr, Hx, Ox);
-        if (rx[1]) throw iH(rx[0])
-      }
-      KI() {
-        return TH.dlrq(this.__wbg_ptr) >>> 0
-      }
-      hI() {
-        return TH.JwXv(this.__wbg_ptr) >>> 0
-      }
-      constructor() {
-        const xx = TH.IAg9();
-        return this.__wbg_ptr = xx, px.register(this, this.__wbg_ptr, this), this
-      }
-      run(xx, Hx) {
-        Lx(xx, Jx);
-        const Ox = TH.kY7C(this.__wbg_ptr, xx.__wbg_ptr, Hx);
-        if (Ox[2]) throw iH(Ox[1]);
-        return Ox[0] >>> 0
-      }
-      cI(xx) {
-        const Hx = tH(xx, TH.pUd1),
-          Ox = aH;
-        TH.MQvX(this.__wbg_ptr, Hx, Ox)
-      }
-      JI(xx) {
-        const Hx = tH(xx, TH.pUd1),
-          Ox = aH;
-        TH.nxHd(this.__wbg_ptr, Hx, Ox)
-      }
-    }
-    Symbol.dispose && (tx.prototype[Symbol.dispose] = tx.prototype.free);
-    class Sx {
-      __destroy_into_raw() {
-        const xx = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, Ex.unregister(this), xx
-      }
-      free() {
-        const xx = this.__destroy_into_raw();
-        TH.ZUWp(xx, 0)
-      }
-      SI(xx, Hx) {
-        const Ox = SH(xx, TH.pUd1),
-          rx = aH;
-        return TH.oeJe(this.__wbg_ptr, Ox, rx, Hx) >>> 0
-      }
-      DI(xx, Hx, Ox) {
-        Lx(xx, Jx);
-        const rx = SH(Ox, TH.pUd1),
-          Kx = aH,
-          hx = TH.cYTV(this.__wbg_ptr, xx.__wbg_ptr, Hx, rx, Kx);
-        if (hx[2]) throw iH(hx[1]);
-        return hx[0] >>> 0
-      }
-      tI(xx) {
-        return TH.qXjg(this.__wbg_ptr, xx) >>> 0
-      }
-      constructor() {
-        const xx = TH.XGGE();
-        return this.__wbg_ptr = xx, Ex.register(this, this.__wbg_ptr, this), this
-      }
-      scan(xx, Hx) {
-        Lx(xx, Jx);
-        const Ox = TH.J4bQ(this.__wbg_ptr, xx.__wbg_ptr, Hx);
-        if (Ox[2]) throw iH(Ox[1]);
-        return Ox[0] >>> 0
-      }
-      XI(xx) {
-        const Hx = SH(xx, TH.pUd1),
-          Ox = aH;
-        TH.Ljbu(this.__wbg_ptr, Hx, Ox)
-      }
-      iI() {
-        return TH.My35(this.__wbg_ptr) >>> 0
-      }
-      oI() {
-        return TH.gUJD(this.__wbg_ptr) >>> 0
-      }
-    }
-    Symbol.dispose && (Sx.prototype[Symbol.dispose] = Sx.prototype.free);
-    class Dx {
-      __destroy_into_raw() {
-        const xx = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, Rx.unregister(this), xx
-      }
-      free() {
-        const xx = this.__destroy_into_raw();
-        TH.wEkr(xx, 0)
-      }
-      jI(xx) {
-        const Hx = TH.XJpB(this.__wbg_ptr, xx);
-        if (Hx[2]) throw iH(Hx[1]);
-        return Hx[0] >>> 0
-      }
-      compute(xx, Hx, Ox, rx) {
-        var Kx = cH(rx) ? 0 : oH(rx, TH.pUd1, TH.i6CO),
-          hx = aH;
-        const cx = TH.ysbg(this.__wbg_ptr, xx, cH(Hx) ? Number.MAX_SAFE_INTEGER : Hx | 0, Ox, Kx, hx);
-        if (cx[2]) throw iH(cx[1]);
-        return cx[0] >>> 0
-      }
-      AI(xx) {
-        const Hx = oH(xx, TH.pUd1, TH.i6CO),
-          Ox = aH;
-        TH.hFdh(this.__wbg_ptr, Hx, Ox)
-      }
-      fI() {
-        return TH.FUpK(this.__wbg_ptr)
-      }
-      TI(xx) {
-        return TH.D81V(this.__wbg_ptr, xx) >>> 0
-      }
-      aI() {
-        return TH.GKua(this.__wbg_ptr) >>> 0
-      }
-      zI() {
-        return TH.ZMAi(this.__wbg_ptr) >>> 0
-      }
-      WI(xx, Hx) {
-        const Ox = TH.Z94Y(this.__wbg_ptr, xx, Hx);
-        if (Ox[1]) throw iH(Ox[0])
-      }
-      YI() {
-        return TH.S7Wx(this.__wbg_ptr) >>> 0
-      }
-      FI() {
-        return TH.Mki0(this.__wbg_ptr) >>> 0
-      }
-      uI() {
-        return TH.dKO7(this.__wbg_ptr) >>> 0
-      }
-      NI(xx, Hx, Ox) {
-        const rx = tH(xx, TH.pUd1),
-          Kx = aH,
-          hx = tH(Hx, TH.pUd1),
-          cx = aH,
-          Jx = TH.zTwj(this.__wbg_ptr, rx, Kx, hx, cx, Ox);
-        if (Jx[1]) throw iH(Jx[0])
-      }
-      GI() {
-        return TH.jNdf(this.__wbg_ptr) >>> 0
-      }
-      mesh(xx, Hx, Ox, rx, Kx) {
-        const hx = TH.lMa9(this.__wbg_ptr, xx, Hx, Ox, rx, Kx);
-        if (hx[2]) throw iH(hx[1]);
-        return hx[0] >>> 0
-      }
-      constructor(xx, Hx, Ox, rx, Kx, hx, cx, Jx, tx, Sx, Dx, ox, ix, Xx, Ix, jx, Nx, Ax, fx, Tx, ax) {
-        const Px = JH(xx, TH.pUd1),
-          zx = aH,
-          Wx = DH(Hx, TH.pUd1),
-          Yx = aH,
-          Fx = tH(Ox, TH.pUd1),
-          ux = aH,
-          dx = SH(rx, TH.pUd1),
-          Gx = aH,
-          bx = SH(Kx, TH.pUd1),
-          Mx = aH,
-          Qx = tH(hx, TH.pUd1),
-          mx = aH,
-          sx = tH(cx, TH.pUd1),
-          nx = aH,
-          lx = DH(Jx, TH.pUd1),
-          ex = aH,
-          px = DH(tx, TH.pUd1),
-          Ex = aH,
-          Ux = SH(Sx, TH.pUd1),
-          qx = aH;
-        var Lx = cH(Dx) ? 0 : JH(Dx, TH.pUd1),
-          Vx = aH;
-        const wx = tH(ox, TH.pUd1),
-          Bx = aH,
-          Zx = SH(ix, TH.pUd1),
-          gx = aH;
-        var Cx = cH(Xx) ? 0 : SH(Xx, TH.pUd1),
-          kx = aH,
-          yx = cH(Ix) ? 0 : SH(Ix, TH.pUd1),
-          vx = aH;
-        const xH = DH(jx, TH.pUd1),
-          HH = aH,
-          OH = TH.YpZq(Px, zx, Wx, Yx, Fx, ux, dx, Gx, bx, Mx, Qx, mx, sx, nx, lx, ex, px, Ex, Ux, qx, Lx, Vx, wx, Bx, Zx, gx, Cx, kx, yx, vx, xH, HH, Nx, Ax, fx, Tx, ax);
-        if (OH[2]) throw iH(OH[1]);
-        return this.__wbg_ptr = OH[0], Rx.register(this, this.__wbg_ptr, this), this
-      }
-      dI(xx, Hx) {
-        const Ox = tH(xx, TH.pUd1),
-          rx = aH,
-          Kx = TH.jhHM(this.__wbg_ptr, Ox, rx, Hx);
-        if (Kx[3]) throw iH(Kx[2]);
-        var hx = Bx(Kx[0], Kx[1]).slice();
-        return TH.uDwg(Kx[0], 1 * Kx[1], 1), hx
-      }
-      bI(xx) {
-        TH.ON0s(this.__wbg_ptr, cH(xx) ? 16777215 : xx)
-      }
-      MI(xx) {
-        return TH.FT22(this.__wbg_ptr, xx) >>> 0
-      }
-      mI() {
-        return TH.dIys(this.__wbg_ptr) >>> 0
-      }
-      QI() {
-        const xx = TH.W3jX(this.__wbg_ptr);
-        if (xx[2]) throw iH(xx[1]);
-        return 0 !== xx[0]
-      }
-      sI() {
-        return TH.USV6(this.__wbg_ptr) >>> 0
-      }
-      nI() {
-        return TH.r6AS(this.__wbg_ptr) >>> 0
-      }
-    }
-    Symbol.dispose && (Dx.prototype[Symbol.dispose] = Dx.prototype.free);
-    class ox {
-      __destroy_into_raw() {
-        const xx = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, Ux.unregister(this), xx
-      }
-      free() {
-        const xx = this.__destroy_into_raw();
-        TH.QfWy(xx, 0)
-      }
-      compute(xx, Hx, Ox, rx) {
-        var Kx = cH(rx) ? 0 : oH(rx, TH.pUd1, TH.i6CO),
-          hx = aH;
-        const cx = TH.Gdrq(this.__wbg_ptr, xx, cH(Hx) ? Number.MAX_SAFE_INTEGER : Hx | 0, Ox, Kx, hx);
-        if (cx[2]) throw iH(cx[1]);
-        return cx[0] >>> 0
-      }
-      AI(xx) {
-        const Hx = oH(xx, TH.pUd1, TH.i6CO),
-          Ox = aH;
-        TH.aoof(this.__wbg_ptr, Hx, Ox)
-      }
-      FI() {
-        return TH.XmcW(this.__wbg_ptr) >>> 0
-      }
-      uI() {
-        return TH.WDM2(this.__wbg_ptr) >>> 0
-      }
-      lI(xx) {
-        const Hx = TH.VVYE(this.__wbg_ptr, xx);
-        if (Hx[2]) throw iH(Hx[1]);
-        return Hx[0] >>> 0
-      }
-      constructor(xx, Hx, Ox, rx, Kx, hx) {
-        const cx = JH(xx, TH.pUd1),
-          Jx = aH,
-          tx = DH(Hx, TH.pUd1),
-          Sx = aH,
-          Dx = tH(Ox, TH.pUd1),
-          ox = aH,
-          ix = SH(rx, TH.pUd1),
-          Xx = aH,
-          Ix = TH.np5n(cx, Jx, tx, Sx, Dx, ox, ix, Xx, Kx, hx);
-        if (Ix[2]) throw iH(Ix[1]);
-        return this.__wbg_ptr = Ix[0], Ux.register(this, this.__wbg_ptr, this), this
-      }
-      mI() {
-        return TH.dzKk(this.__wbg_ptr) >>> 0
-      }
-      QI() {
-        const xx = TH.btC9(this.__wbg_ptr);
-        if (xx[2]) throw iH(xx[1]);
-        return 0 !== xx[0]
-      }
-      sI() {
-        return TH.Hg4d(this.__wbg_ptr) >>> 0
-      }
-    }
+    var Be = Pe(349),
+      fe = Pe(5440);
+    const Ee = new Set(fe.m),
+      Ne = new Map;
 
-    function ix() {
-      const xx = TH.dijk();
-      var Hx = wx(xx[0], xx[1]).slice();
-      return TH.uDwg(xx[0], 4 * xx[1], 4), Hx
-    }
-
-    function Xx(xx, Hx) {
-      let Ox, rx;
-      try {
-        const Kx = JH(xx, TH.pUd1),
-          hx = aH,
-          cx = oH(Hx, TH.pUd1, TH.i6CO),
-          Jx = aH,
-          tx = TH.DK5K(Kx, hx, cx, Jx);
-        return Ox = tx[0], rx = tx[1], kx(tx[0], tx[1])
-      } finally {
-        TH.uDwg(Ox, rx, 1)
-      }
-    }
-
-    function Ix() {
-      const xx = TH.oTBU();
-      var Hx = wx(xx[0], xx[1]).slice();
-      return TH.uDwg(xx[0], 4 * xx[1], 4), Hx
-    }
-
-    function jx(xx) {
-      return 0 !== TH.Ehgp(xx)
-    }
-
-    function Nx(xx, Hx) {
-      const Ox = oH(xx, TH.pUd1, TH.i6CO),
-        rx = aH,
-        Kx = TH.lreP(Ox, rx, Hx);
-      if (Kx[1]) throw iH(Kx[0])
-    }
-
-    function Ax() {
-      TH.R3Bo()
-    }
-
-    function fx() {
-      return TH.YizX() >>> 0
-    }
-
-    function Tx(xx) {
-      return 0 !== TH.syNx(xx)
-    }
-
-    function ax(xx) {
-      return 0 !== TH.rmJ7(xx)
-    }
-
-    function Px(xx) {
-      TH.t8TP(xx)
-    }
-
-    function zx() {
-      return TH.iIv8() >>> 0
-    }
-
-    function Wx() {
-      return TH.bgul() >>> 0
-    }
-
-    function Yx() {
-      return 0 !== TH.OqoO()
-    }
-
-    function Fx() {
-      const xx = TH.bTnI();
-      var Hx = wx(xx[0], xx[1]).slice();
-      return TH.uDwg(xx[0], 4 * xx[1], 4), Hx
-    }
-
-    function ux() {
-      const xx = TH.zIzV();
-      var Hx = wx(xx[0], xx[1]).slice();
-      return TH.uDwg(xx[0], 4 * xx[1], 4), Hx
-    }
-
-    function dx() {
-      const xx = TH.HsmS();
-      var Hx = wx(xx[0], xx[1]).slice();
-      return TH.uDwg(xx[0], 4 * xx[1], 4), Hx
-    }
-
-    function Gx() {
-      return TH.S9Vs() >>> 0
-    }
-
-    function bx() {
-      TH.f34G()
-    }
-
-    function Mx() {
-      let xx, Hx;
-      try {
-        const Ox = TH.vjuC();
-        return xx = Ox[0], Hx = Ox[1], kx(Ox[0], Ox[1])
-      } finally {
-        TH.uDwg(xx, Hx, 1)
-      }
-    }
-
-    function Qx(xx) {
-      TH.JIeA(qx(xx))
-    }
-
-    function mx() {
-      return {
-        __proto__: null,
-        z3Jb: {
-          __proto__: null,
-          kUYk: function(xx, Hx) {
-            return qx(Error(kx(xx, Hx)))
-          },
-          cD3a: function(xx, Hx) {
-            throw new Error(kx(xx, Hx))
-          },
-          GbBu: function(xx) {
-            rH(xx).call()
-          },
-          YIPz: function(xx, Hx) {
-            console.error(kx(xx, Hx))
-          },
-          EaoD: function() {
-            return performance.now()
-          },
-          n3p5: function(xx) {
-            iH(xx)
-          }
-        }
-      }
-    }
-    Symbol.dispose && (ox.prototype[Symbol.dispose] = ox.prototype.free);
-    const sx = "undefined" === typeof FinalizationRegistry ? {
-        register: () => {},
-        unregister: () => {}
-      } : new FinalizationRegistry((xx => TH.GWl0(xx, 1))),
-      nx = "undefined" === typeof FinalizationRegistry ? {
-        register: () => {},
-        unregister: () => {}
-      } : new FinalizationRegistry((xx => TH.T4Rt(xx, 1))),
-      lx = "undefined" === typeof FinalizationRegistry ? {
-        register: () => {},
-        unregister: () => {}
-      } : new FinalizationRegistry((xx => TH.QUvt(xx, 1))),
-      ex = "undefined" === typeof FinalizationRegistry ? {
-        register: () => {},
-        unregister: () => {}
-      } : new FinalizationRegistry((xx => TH.IvNU(xx, 1))),
-      px = "undefined" === typeof FinalizationRegistry ? {
-        register: () => {},
-        unregister: () => {}
-      } : new FinalizationRegistry((xx => TH.k3HK(xx, 1))),
-      Ex = "undefined" === typeof FinalizationRegistry ? {
-        register: () => {},
-        unregister: () => {}
-      } : new FinalizationRegistry((xx => TH.ZUWp(xx, 1))),
-      Rx = "undefined" === typeof FinalizationRegistry ? {
-        register: () => {},
-        unregister: () => {}
-      } : new FinalizationRegistry((xx => TH.wEkr(xx, 1))),
-      Ux = "undefined" === typeof FinalizationRegistry ? {
-        register: () => {},
-        unregister: () => {}
-      } : new FinalizationRegistry((xx => TH.QfWy(xx, 1)));
-
-    function qx(xx) {
-      hH === KH.length && KH.push(KH.length + 1);
-      const Hx = hH;
-      return hH = KH[Hx], KH[Hx] = xx, Hx
-    }
-
-    function Lx(xx, Hx) {
-      if (!(xx instanceof Hx)) throw new Error(`expected instance of ${Hx.name}`)
-    }
-
-    function Vx(xx, Hx) {
-      return xx >>>= 0, gx().subarray(xx / 8, xx / 8 + Hx)
-    }
-
-    function wx(xx, Hx) {
-      return xx >>>= 0, xH().subarray(xx / 4, xx / 4 + Hx)
-    }
-
-    function Bx(xx, Hx) {
-      return xx >>>= 0, OH().subarray(xx / 1, xx / 1 + Hx)
-    }
-    let Zx = null;
-
-    function gx() {
-      return null !== Zx && 0 !== Zx.byteLength || (Zx = new Float64Array(TH.memory.buffer)), Zx
-    }
-    let Cx = null;
-
-    function kx(xx, Hx) {
-      return function(xx, Hx) {
-        jH += Hx, jH >= IH && (XH = new TextDecoder("utf-8", {
-          ignoreBOM: !0,
-          fatal: !0
-        }), XH.decode(), jH = Hx);
-        return XH.decode(OH().subarray(xx, xx + Hx))
-      }(xx >>> 0, Hx)
-    }
-    let yx = null;
-    let vx = null;
-
-    function xH() {
-      return null !== vx && 0 !== vx.byteLength || (vx = new Uint32Array(TH.memory.buffer)), vx
-    }
-    let HH = null;
-
-    function OH() {
-      return null !== HH && 0 !== HH.byteLength || (HH = new Uint8Array(TH.memory.buffer)), HH
-    }
-
-    function rH(xx) {
-      return KH[xx]
-    }
-    let KH = new Array(1024).fill(void 0);
-    KH.push(void 0, null, !0, !1);
-    let hH = KH.length;
-
-    function cH(xx) {
-      return void 0 === xx || null === xx
-    }
-
-    function JH(xx, Hx) {
-      const Ox = Hx(2 * xx.length, 2) >>> 0;
-      return (null !== yx && 0 !== yx.byteLength || (yx = new Uint16Array(TH.memory.buffer)), yx).set(xx, Ox / 2), aH = xx.length, Ox
-    }
-
-    function tH(xx, Hx) {
-      const Ox = Hx(4 * xx.length, 4) >>> 0;
-      return xH().set(xx, Ox / 4), aH = xx.length, Ox
-    }
-
-    function SH(xx, Hx) {
-      const Ox = Hx(1 * xx.length, 1) >>> 0;
-      return OH().set(xx, Ox / 1), aH = xx.length, Ox
-    }
-
-    function DH(xx, Hx) {
-      const Ox = Hx(8 * xx.length, 8) >>> 0;
-      return gx().set(xx, Ox / 8), aH = xx.length, Ox
-    }
-
-    function oH(xx, Hx, Ox) {
-      if (void 0 === Ox) {
-        const Ox = NH.encode(xx),
-          rx = Hx(Ox.length, 1) >>> 0;
-        return OH().subarray(rx, rx + Ox.length).set(Ox), aH = Ox.length, rx
-      }
-      let rx = xx.length,
-        Kx = Hx(rx, 1) >>> 0;
-      const hx = OH();
-      let cx = 0;
-      for (; cx < rx; cx++) {
-        const Hx = xx.charCodeAt(cx);
-        if (Hx > 127) break;
-        hx[Kx + cx] = Hx
-      }
-      if (cx !== rx) {
-        0 !== cx && (xx = xx.slice(cx)), Kx = Ox(Kx, rx, rx = cx + 3 * xx.length, 1) >>> 0;
-        const Hx = OH().subarray(Kx + cx, Kx + rx);
-        cx += NH.encodeInto(xx, Hx).written, Kx = Ox(Kx, rx, cx, 1) >>> 0
-      }
-      return aH = cx, Kx
-    }
-
-    function iH(xx) {
-      const Hx = rH(xx);
-      return function(xx) {
-        xx < 1028 || (KH[xx] = hH, hH = xx)
-      }(xx), Hx
-    }
-    let XH = new TextDecoder("utf-8", {
-      ignoreBOM: !0,
-      fatal: !0
-    });
-    XH.decode();
-    const IH = 2146435072;
-    let jH = 0;
-    const NH = new TextEncoder;
-    "encodeInto" in NH || (NH.encodeInto = function(xx, Hx) {
-      const Ox = NH.encode(xx);
-      return Hx.set(Ox), {
-        read: xx.length,
-        written: Ox.length
-      }
-    });
-    let AH, fH, TH, aH = 0;
-
-    function PH(xx, Hx) {
-      return fH = xx, TH = xx.exports, AH = Hx, Zx = null, Cx = null, yx = null, vx = null, HH = null, TH.MM69(), TH
-    }
-
-    function zH(xx) {
-      if (void 0 !== TH) return TH;
-      void 0 !== xx && (Object.getPrototypeOf(xx) === Object.prototype ? ({
-        module: xx
-      } = xx) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const Hx = mx();
-      xx instanceof WebAssembly.Module || (xx = new WebAssembly.Module(xx));
-      return PH(new WebAssembly.Instance(xx, Hx), xx)
-    }
-    async function WH(xx) {
-      if (void 0 !== TH) return TH;
-      void 0 !== xx && (Object.getPrototypeOf(xx) === Object.prototype ? ({
-        module_or_path: xx
-      } = xx) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const Hx = mx();
-      ("string" === typeof xx || "function" === typeof Request && xx instanceof Request || "function" === typeof URL && xx instanceof URL) && (xx = fetch(xx));
-      const {
-        instance: Ox,
-        module: rx
-      } = await async function(xx, Hx) {
-        if ("function" === typeof Response && xx instanceof Response) {
-          if (!xx.ok) throw new Error(`failed to fetch Wasm: ${xx.status} ${xx.statusText} fetching '${xx.url}'`);
-          if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(xx, Hx)
-          } catch (Ox) {
-            if (! function(xx) {
-                switch (xx) {
-                  case "basic":
-                  case "cors":
-                  case "default":
-                    return !0
-                }
-                return !1
-              }(xx.type) || "application/wasm" === xx.headers.get("Content-Type")) throw Ox;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", Ox)
-          }
-          const rx = await xx.arrayBuffer();
-          return await WebAssembly.instantiate(rx, Hx)
-        } {
-          const Ox = await WebAssembly.instantiate(xx, Hx);
-          return Ox instanceof WebAssembly.Instance ? {
-            instance: Ox,
-            module: xx
-          } : Ox
-        }
-      }(await xx, Hx);
-      return PH(Ox, rx)
-    }
-  },
-  38266: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => cx,
-      d: () => Jx,
-      f: () => tx
-    });
-    var rx = Ox(38268),
-      Kx = Ox(2671),
-      hx = Ox(38270);
-    const cx = {
-      name: Kx.c,
-      url: () => new Ox.U(Ox(38272)),
-      init: rx.default,
-      bindings: rx
-    };
-
-    function Jx() {
-      let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : cx,
-        Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : cx,
-        Ox = arguments.length > 2 ? arguments[2] : void 0;
-      return (0, hx.p)(xx, Hx, Ox)
-    }
-
-    function tx(xx) {
-      return (0, Kx.L)((() => xx), rx, cx)
-    }
-  },
-  38248: (xx, Hx, Ox) => {
-    function rx(xx, Hx) {
-      return new Error(`${xx}: ${Hx instanceof Error?`${Hx.name}: ${Hx.message}`:String(Hx)}`, {
-        cause: Hx
-      })
-    }
-    Ox.d(Hx, {
-      d: () => rx
-    })
-  },
-  38240: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => cx,
-      e: () => tx
-    });
-    var rx = Ox(2677),
-      Kx = Ox(7941),
-      hx = Ox(38248);
-
-    function cx() {
-      return new URL(new Ox.U(Ox(38257)).href, globalThis.location?.href).href
-    }
-    let Jx = null;
-
-    function tx() {
-      return Jx ??= (async () => (0, rx.A)(new URL(cx()), (0, Kx.d)("bloxd_wasm_textures")))().catch((xx => {
-        throw (0, hx.d)((0, rx.D)(xx), xx)
-      })), Jx
-    }
-  },
-  38225: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      b: () => rx,
-      e: () => hx,
-      i: () => tx,
-      l: () => cx,
-      n: () => Kx
-    });
-    const rx = /^alloc_failed (\d+) bytes$/;
-
-    function Kx(xx, Hx) {
-      return hx(xx, Hx) ? `trap=alloc_failed ${Hx} bytes` : `trap=${xx}`
-    }
-
-    function hx(xx, Hx) {
-      return "unreachable" === xx && Hx > 0
-    }
-
-    function cx(xx, Hx, Ox) {
-      const rx = function(xx) {
-        return xx instanceof WebAssembly.RuntimeError ? /unreachable/i.test(xx.message) ? "unreachable" : /out of bounds/i.test(xx.message) ? "out_of_bounds" : "runtime_error" : (xx instanceof RangeError || xx instanceof Error && "InternalError" === xx.name) && /call stack|recursion/i.test(xx.message) ? "stack_overflow" : "js_error"
-      }(xx);
-      if ("unreachable" !== rx) return {
-        kind: rx,
-        panic: null,
-        refusedBytes: 0
-      };
-      const Kx = Hx(),
-        hx = Ox();
-      return {
-        kind: rx,
-        panic: hx > 0 ? null : Kx,
-        refusedBytes: hx
-      }
-    }
-    const Jx = 300;
-
-    function tx(xx) {
-      return xx.replace(/\s*\n\s*/g, " / ").slice(0, Jx)
+    function Qe(ee, Me) {
+      let Pe = Ne.get(Me);
+      void 0 === Pe && (Pe = new Map, Ne.set(Me, Pe));
+      let fe = Pe.get(ee);
+      return void 0 === fe && (fe = `${ee}${(0,Be.q)(Me)}`, Pe.set(ee, fe)), fe
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const ee in modules) Object.freeze(modules[ee]);

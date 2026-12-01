@@ -1,73 +1,73 @@
-export const id = 19;
-export const ids = [19];
+export const id = 20;
+export const ids = [20];
 export const modules = {
-  41847: (xx, Hx, Ox) => {
-    Ox.r(Hx), Ox.d(Hx, {
-      default: () => Kx
+  42131: (ee, Me, Pe) => {
+    Pe.r(Me), Pe.d(Me, {
+      default: () => fe
     });
-    const rx = .4,
-      Kx = function(xx, Hx, Ox, Kx) {
-        let hx, {
-            localPlayerId: cx
-          } = Kx,
-          Jx = !1,
-          tx = null,
-          Sx = null,
-          Dx = null,
-          ox = 1,
-          ix = null,
-          Xx = 0,
-          Ix = 0;
+    const Be = .4,
+      fe = function(ee, Me, Pe, fe) {
+        let Ee, {
+            localPlayerId: Ne
+          } = fe,
+          Qe = !1,
+          Fe = null,
+          ge = null,
+          Ue = null,
+          Ke = 1,
+          ke = null,
+          ie = 0,
+          de = 0;
 
-        function jx() {
-          if (ix) {
-            const xx = ix;
-            xx.fade(xx.getVolume(), 0, 500), setTimeout((() => {
-              xx.stop()
-            }), 500), ix = null
+        function me() {
+          if (ke) {
+            const ee = ke;
+            ee.fade(ee.getVolume(), 0, 500), setTimeout((() => {
+              ee.stop()
+            }), 500), ke = null
           }
-          Ix = 0
+          de = 0
         }
 
-        function Nx(xx) {
-          var Hx;
-          if (!tx || Jx || null === Sx) return void(ix && jx());
-          const Ox = Date.now();
-          if (!ix || Ox - Xx > 54e3) {
-            if (ix) {
-              const xx = ix;
-              xx.fade(xx.getVolume(), 0, 2e3), setTimeout((() => {
-                xx.stop()
+        function Oe(ee) {
+          var Me;
+          if (!Fe || Qe || null === ge) return void(ke && me());
+          const Pe = Date.now();
+          if (!ke || Pe - ie > 54e3) {
+            if (ke) {
+              const ee = ke;
+              ee.fade(ee.getVolume(), 0, 2e3), setTimeout((() => {
+                ee.stop()
               }), 2e3)
             }
-            ix = hx.playSound(cx, "crowdAmbience", rx, 1), Xx = Ox, Ix = rx
+            ke = Ee.playSound(Ne, "crowdAmbience", Be, 1), ie = Pe, de = Be
           }
-          const Kx = function() {
-              if (null === Sx || null === Dx || !tx) return 0;
-              const xx = hx.getPositionView(tx);
-              if (!xx) return 0;
-              const Hx = Math.abs(xx[2] - Sx),
-                Ox = Math.abs(xx[2] - Dx),
-                rx = Math.min(Hx, Ox);
-              return Math.max(0, 1 - rx / ox)
+          const fe = function() {
+              if (null === ge || null === Ue || !Fe) return 0;
+              const ee = Ee.getPositionView(Fe);
+              if (!ee) return 0;
+              const Me = Math.abs(ee[2] - ge),
+                Pe = Math.abs(ee[2] - Ue),
+                Be = Math.min(Me, Pe);
+              return Math.max(0, 1 - Be / Ke)
             }(),
-            Nx = xx / 1e3;
-          Ix += (rx + .6 * Kx - Ix) * Math.min(1, 2 * Nx), null === (Hx = ix) || void 0 === Hx || Hx.setRelativeVolume(Ix)
+            Oe = ee / 1e3;
+          de += (Be + .6 * fe - de) * Math.min(1, 2 * Oe), null === (Me = ke) || void 0 === Me || Me.setRelativeVolume(de)
         }
         return {
-          onCreate: xx => {
-            hx = xx
+          onCreate: ee => {
+            Ee = ee
           },
-          onReceivedMessageFromServer: (xx, Hx) => {
-            var Ox;
-            "ballState" === xx ? (tx = null !== (Ox = Hx.eId) && void 0 !== Ox ? Ox : null, tx || jx()) : "frozen" === xx ? Jx = Hx.frozen : "pitchInfo" === xx && (Sx = Hx.goalZRed, Dx = Hx.goalZBlue, ox = Math.abs(Dx - Sx) / 2)
+          onReceivedMessageFromServer: (ee, Me) => {
+            var Pe;
+            "ballState" === ee ? (Fe = null !== (Pe = Me.eId) && void 0 !== Pe ? Pe : null, Fe || me()) : "frozen" === ee ? Qe = Me.frozen : "pitchInfo" === ee && (ge = Me.goalZRed, Ue = Me.goalZBlue, Ke = Math.abs(Ue - ge) / 2)
           },
-          xi: xx => {
-            Nx(xx)
+          IK: ee => {
+            Oe(ee)
           }
         }
       }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const ee in modules) Object.freeze(modules[ee]);

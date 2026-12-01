@@ -1,19 +1,29 @@
 export const id = 694;
 export const ids = [694];
 export const modules = {
-  65662: (xx, Hx, Ox) => {
-    Ox.r(Hx), Ox.d(Hx, {
-      passPixelShaderWGSL: () => cx
-    });
-    var rx = Ox(42569);
-    const Kx = "passPixelShader",
-      hx = "varying vUV: vec2f;var textureSamplerSampler: sampler;var textureSampler: texture_2d<f32>;\n#define CUSTOM_FRAGMENT_DEFINITIONS\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {fragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,input.vUV);}";
-    rx.d.ShadersStoreWGSL[Kx] || (rx.d.ShadersStoreWGSL[Kx] = hx);
-    const cx = {
-      name: Kx,
-      shader: hx
+  66101: (ee, Me, Pe) => {
+    function Be(ee, Me) {
+      for (const Pe of ee._frameGraph._tasks)
+        if (Pe?._config && Pe._colorAttachment && (Pe._config.rt === Me.scRT || Pe._config.rst === Me.scRT)) return Pe
     }
+
+    function fe(ee, Me) {
+      const Pe = ee._renderingContexts[ee._renderingContexts.length - 1];
+      if (!Pe?._frameGraph) return;
+      const fe = Be(Me, ee);
+      if (!fe) return;
+      if (1 === ee.msaaSamples) return void(fe._config.clr = !1);
+      const Ee = fe.enabled;
+      fe._config.clr = !0, fe.enabled = !1, Me._beforeRender.unshift((() => {
+        const Me = Be(Pe, ee),
+          Ne = Me?._config.rst === ee.scRT && Me._config.rt._colorView;
+        fe.enabled = !!Ne && Ee, fe._config.clr = !Ne, Ne && (fe._colorAttachment.view = Ne)
+      }))
+    }
+    Pe.r(Me), Pe.d(Me, {
+      configureSwapchainOverlayScene: () => fe
+    })
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const ee in modules) Object.freeze(modules[ee]);

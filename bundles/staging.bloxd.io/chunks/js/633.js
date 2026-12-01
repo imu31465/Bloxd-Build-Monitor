@@ -1,105 +1,82 @@
 export const id = 633;
 export const ids = [633];
 export const modules = {
-  55157: (xx, Hx, Ox) => {
-    Ox.r(Hx), Ox.d(Hx, {
-      _IESTextureLoader: () => Jx
+  55168: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      collectImportedWorldCodePluginNames: () => ge
     });
-    var rx = Ox(39472);
+    var Be = Pe(3527),
+      fe = Pe(39316),
+      Ee = Pe(55076),
+      Ne = Pe.n(Ee);
 
-    function Kx(xx) {
-      return xx.split(" ").filter((xx => "" !== xx)).map((xx => parseFloat(xx)))
+    function Qe(ee) {
+      return Ne().isImportDeclaration(ee) && Ne().isStringLiteral(ee.moduleSpecifier) && function(ee) {
+        const Me = ee.importClause;
+        if (!Me) return !0;
+        if (Me.isTypeOnly) return !1;
+        const Pe = Me.namedBindings;
+        return !(Pe && !Ne().isNamespaceImport(Pe)) || !!Me.name || Pe.elements.some((ee => !ee.isTypeOnly))
+      }(ee) || Ne().isExportDeclaration(ee) && ee.moduleSpecifier && Ne().isStringLiteral(ee.moduleSpecifier) && function(ee) {
+        return !ee.isTypeOnly && (!ee.exportClause || !Ne().isNamedExports(ee.exportClause) || 0 === ee.exportClause.elements.length || ee.exportClause.elements.some((ee => !ee.isTypeOnly)))
+      }(ee) ? ee.moduleSpecifier.text : Ne().isImportEqualsDeclaration(ee) && !ee.isTypeOnly && Ne().isExternalModuleReference(ee.moduleReference) && ee.moduleReference.expression && Ne().isStringLiteral(ee.moduleReference.expression) ? ee.moduleReference.expression.text : Ne().isCallExpression(ee) && Ne().isIdentifier(ee.expression) && "require" === ee.expression.text && 1 === ee.arguments.length && Ne().isStringLiteral(ee.arguments[0]) ? ee.arguments[0].text : void 0
     }
 
-    function hx(xx, Hx, Ox) {
-      for (; Ox.length !== Hx;) {
-        const Hx = Kx(xx.lines[xx.index++]);
-        Ox.push(...Hx)
-      }
+    function Fe(ee, Me, Pe) {
+      if (!Me.startsWith("./") && !Me.startsWith("../")) return;
+      const fe = ((ee.includes("/") ? ee.slice(0, ee.lastIndexOf("/") + 1) : "") + Me).split("/"),
+        Ee = [];
+      for (const Be of fe)
+        if ("" !== Be && "." !== Be)
+          if (".." !== Be) Ee.push(Be);
+          else {
+            if (0 === Ee.length) return;
+            Ee.pop()
+          } const Ne = Ee.join("/");
+      for (const Qe of [Ne, `${Ne}.ts`, `${Ne}.js`])
+        if (Qe in Pe && !(0, Be.p)(Qe)) return Qe
     }
 
-    function cx(xx, Hx, Ox) {
-      let Kx = 0,
-        hx = 0,
-        cx = 0,
-        Jx = 0,
-        tx = 0,
-        Sx = 0;
-      for (let rx = 0; rx < xx.numberOfHorizontalAngles - 1; rx++)
-        if (Ox < xx.horizontalAngles[rx + 1] || rx === xx.numberOfHorizontalAngles - 2) {
-          hx = rx, cx = xx.horizontalAngles[rx], Jx = xx.horizontalAngles[rx + 1];
-          break
-        } for (let rx = 0; rx < xx.numberOfVerticalAngles - 1; rx++)
-        if (Hx < xx.verticalAngles[rx + 1] || rx === xx.numberOfVerticalAngles - 2) {
-          Kx = rx, tx = xx.verticalAngles[rx], Sx = xx.verticalAngles[rx + 1];
-          break
-        } const Dx = Jx - cx,
-        ox = Sx - tx;
-      if (0 === ox) return 0;
-      const ix = 0 === Dx ? 0 : (Ox - cx) / Dx,
-        Xx = (Hx - tx) / ox,
-        Ix = 0 === Dx ? hx : hx + 1,
-        jx = (0, rx.Lerp)(xx.candelaValues[hx][Kx], xx.candelaValues[Ix][Kx], ix),
-        Nx = (0, rx.Lerp)(xx.candelaValues[hx][Kx + 1], xx.candelaValues[Ix][Kx + 1], ix);
-      return (0, rx.Lerp)(jx, Nx, Xx)
+    function ge(ee) {
+      const Me = new Set,
+        Pe = (0, fe.e)(ee);
+      if (!Pe) return [];
+      const Be = [Pe],
+        Ee = new Set;
+      for (; Be.length > 0;) {
+        const Pe = Be.pop();
+        if (!Pe || Ee.has(Pe)) continue;
+        Ee.add(Pe);
+        const ge = Ne().createSourceFile(Pe, ee[Pe], Ne().ScriptTarget.Latest, !1),
+          Ue = ge => {
+            const Ke = Qe(ge),
+              ke = Ke ? (0, fe.x)(Ke) : null;
+            if (ke) Me.add(ke);
+            else if (Ke) {
+              const Me = Fe(Pe, Ke, ee);
+              Me && !Ee.has(Me) && Be.push(Me)
+            }
+            Ne().forEachChild(ge, Ue)
+          };
+        Ue(ge)
+      }
+      return [...Me].sort()
     }
-    class Jx {
-      constructor() {
-        this.supportCascades = !1
-      }
-      loadCubeData() {
-        throw ".ies not supported in Cube."
-      }
-      loadData(xx, Hx, Ox) {
-        const rx = function(xx) {
-          const Hx = {
-              lines: new TextDecoder("utf-8").decode(xx).split("\n"),
-              index: 0
-            },
-            Ox = {
-              version: Hx.lines[0],
-              candelaValues: [],
-              horizontalAngles: [],
-              verticalAngles: [],
-              numberOfHorizontalAngles: 0,
-              numberOfVerticalAngles: 0
-            };
-          for (Hx.index = 1; Hx.lines.length > 0 && !Hx.lines[Hx.index].includes("TILT=");) Hx.index++;
-          Hx.lines[Hx.index].includes("INCLUDE"), Hx.index++;
-          const rx = Kx(Hx.lines[Hx.index++]);
-          Ox.numberOfLights = rx[0], Ox.lumensPerLamp = rx[1], Ox.numberOfVerticalAngles = rx[3], Ox.numberOfHorizontalAngles = rx[4], Ox.photometricType = rx[5], Ox.unitsType = rx[6], Ox.width = rx[7], Ox.length = rx[8], Ox.height = rx[9], Hx.index++;
-          for (let Kx = 0; Kx < Ox.numberOfHorizontalAngles; Kx++) Ox.candelaValues[Kx] = [];
-          hx(Hx, Ox.numberOfVerticalAngles, Ox.verticalAngles), hx(Hx, Ox.numberOfHorizontalAngles, Ox.horizontalAngles);
-          for (let Kx = 0; Kx < Ox.numberOfHorizontalAngles; Kx++) hx(Hx, Ox.numberOfVerticalAngles, Ox.candelaValues[Kx]);
-          let Jx = -1;
-          for (let Kx = 0; Kx < Ox.numberOfHorizontalAngles; Kx++)
-            for (let xx = 0; xx < Ox.numberOfVerticalAngles; xx++) Jx = Math.max(Jx, Ox.candelaValues[Kx][xx]);
-          if (Jx > 0)
-            for (let Kx = 0; Kx < Ox.numberOfHorizontalAngles; Kx++)
-              for (let xx = 0; xx < Ox.numberOfVerticalAngles; xx++) Ox.candelaValues[Kx][xx] /= Jx;
-          const tx = 180,
-            Sx = 360,
-            Dx = new Float32Array(64800),
-            ox = Ox.horizontalAngles[0],
-            ix = Ox.horizontalAngles[Ox.numberOfHorizontalAngles - 1];
-          for (let Kx = 0; Kx < 64800; Kx++) {
-            let xx = Kx % Sx;
-            const Hx = Math.floor(Kx / Sx);
-            ix - ox !== 0 && (xx < ox || xx >= ix) && (xx %= 2 * ix, xx > ix && (xx = 2 * ix - xx)), Dx[Hx + xx * tx] = cx(Ox, Hx, xx)
-          }
-          return {
-            width: 180,
-            height: 1,
-            data: Dx
-          }
-        }(new Uint8Array(xx.buffer, xx.byteOffset, xx.byteLength));
-        Ox(rx.width, rx.height, !!Hx.useMipMaps, !1, (() => {
-          const xx = Hx.rj();
-          Hx.type = 1, Hx.format = 6, Hx._gammaSpace = !1, xx._uploadDataToTextureDirectly(Hx, rx.data)
-        }))
-      }
+  },
+  55108: ee => {
+    function Me(ee) {
+      var Me = new Error("Cannot find module '" + ee + "'");
+      throw Me.code = "MODULE_NOT_FOUND", Me
     }
-  }
+    Me.keys = () => [], Me.resolve = Me, Me.id = 55108, ee.exports = Me
+  },
+  55099: () => {},
+  55087: () => {},
+  55117: () => {},
+  55091: () => {},
+  55089: () => {},
+  55079: () => {},
+  55101: () => {}
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const ee in modules) Object.freeze(modules[ee]);

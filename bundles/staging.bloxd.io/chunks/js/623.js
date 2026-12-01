@@ -1,82 +1,9 @@
 export const id = 623;
 export const ids = [623];
 export const modules = {
-  54865: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      collectImportedWorldCodePluginNames: () => Sx
-    });
-    var rx = Ox(3629),
-      Kx = Ox(39203),
-      hx = Ox(54795),
-      cx = Ox.n(hx);
-
-    function Jx(xx) {
-      return cx().isImportDeclaration(xx) && cx().isStringLiteral(xx.moduleSpecifier) && function(xx) {
-        const Hx = xx.importClause;
-        if (!Hx) return !0;
-        if (Hx.isTypeOnly) return !1;
-        const Ox = Hx.namedBindings;
-        return !(Ox && !cx().isNamespaceImport(Ox)) || !!Hx.name || Ox.elements.some((xx => !xx.isTypeOnly))
-      }(xx) || cx().isExportDeclaration(xx) && xx.moduleSpecifier && cx().isStringLiteral(xx.moduleSpecifier) && function(xx) {
-        return !xx.isTypeOnly && (!xx.exportClause || !cx().isNamedExports(xx.exportClause) || 0 === xx.exportClause.elements.length || xx.exportClause.elements.some((xx => !xx.isTypeOnly)))
-      }(xx) ? xx.moduleSpecifier.text : cx().isImportEqualsDeclaration(xx) && !xx.isTypeOnly && cx().isExternalModuleReference(xx.moduleReference) && xx.moduleReference.expression && cx().isStringLiteral(xx.moduleReference.expression) ? xx.moduleReference.expression.text : cx().isCallExpression(xx) && cx().isIdentifier(xx.expression) && "require" === xx.expression.text && 1 === xx.arguments.length && cx().isStringLiteral(xx.arguments[0]) ? xx.arguments[0].text : void 0
-    }
-
-    function tx(xx, Hx, Ox) {
-      if (!Hx.startsWith("./") && !Hx.startsWith("../")) return;
-      const Kx = ((xx.includes("/") ? xx.slice(0, xx.lastIndexOf("/") + 1) : "") + Hx).split("/"),
-        hx = [];
-      for (const rx of Kx)
-        if ("" !== rx && "." !== rx)
-          if (".." !== rx) hx.push(rx);
-          else {
-            if (0 === hx.length) return;
-            hx.pop()
-          } const cx = hx.join("/");
-      for (const Jx of [cx, `${cx}.ts`, `${cx}.js`])
-        if (Jx in Ox && !(0, rx.q)(Jx)) return Jx
-    }
-
-    function Sx(xx) {
-      const Hx = new Set,
-        Ox = (0, Kx.e)(xx);
-      if (!Ox) return [];
-      const rx = [Ox],
-        hx = new Set;
-      for (; rx.length > 0;) {
-        const Ox = rx.pop();
-        if (!Ox || hx.has(Ox)) continue;
-        hx.add(Ox);
-        const Sx = cx().createSourceFile(Ox, xx[Ox], cx().ScriptTarget.Latest, !1),
-          Dx = Sx => {
-            const ox = Jx(Sx),
-              ix = ox ? (0, Kx.t)(ox) : null;
-            if (ix) Hx.add(ix);
-            else if (ox) {
-              const Hx = tx(Ox, ox, xx);
-              Hx && !hx.has(Hx) && rx.push(Hx)
-            }
-            cx().forEachChild(Sx, Dx)
-          };
-        Dx(Sx)
-      }
-      return [...Hx].sort()
-    }
-  },
-  54829: xx => {
-    function Hx(xx) {
-      var Hx = new Error("Cannot find module '" + xx + "'");
-      throw Hx.code = "MODULE_NOT_FOUND", Hx
-    }
-    Hx.keys = () => [], Hx.resolve = Hx, Hx.id = 54829, xx.exports = Hx
-  },
-  54819: () => {},
-  54807: () => {},
-  54836: () => {},
-  54813: () => {},
-  54810: () => {},
-  54800: () => {},
-  54824: () => {}
+  54891: ee => {
+    ee.exports = JSON.parse('{"texture":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAAATCAYAAAByUDbMAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAACkSURBVDiNY2RgYGDY3a71nwEKXCuvMaLz/9+Kh/MZGBgYGNUWMv44rIwixmF7l5GJgYqAhYGBgeHVy78oguj8/z9fEWUY9V1G0Ebd7YzoYhy2dzHEiDIMWwRgtZQYw4gFLAwMDAxfvn5DEUTnD0gEUBUwMuAIYGLFkPnUjwBsAUxsoCODIRgBSwvU4WLRE24yzkyVhfPTZz+mfQ6gqmE4vUmOYQDrRkkZNCZJYwAAAABJRU5ErkJggg==","alphaCutoff":0.05,"vertices":[0.5,0.2435,0.6132,0.5,0.2435,0.6132,0.5,0.2435,0.6132,0.77086,0.12175,0.4219,0.77086,0.12175,0.4219,0.77086,0.12175,0.4219,0.5,0.54171,0.457,0.5,0.54171,0.457,0.5,0.54171,0.457,0.77086,0.41997,0.2656,0.77086,0.41997,0.2656,0.77086,0.41997,0.2656,0.5,0,0.2305,0.5,0,0.2305,0.5,0,0.2305,0.22914,0.12175,0.4219,0.22914,0.12175,0.4219,0.22914,0.12175,0.4219,0.22914,0.41997,0.2656,0.22914,0.41997,0.2656,0.22914,0.41997,0.2656,0.5,0.29822,0.0743,0.5,0.29822,0.0743,0.5,0.29822,0.0743,0.5,0.29275,0.1282,0.5,0.29275,0.1282,0.5,0.29275,0.1282,0.28331,0.39015,0.2812,0.28331,0.39015,0.2812,0.28331,0.39015,0.2812,0.5,0.05417,0.2532,0.5,0.05417,0.2532,0.5,0.05417,0.2532,0.28331,0.15157,0.4062,0.28331,0.15157,0.4062,0.28331,0.15157,0.4062,0.5,0.48755,0.4343,0.5,0.48755,0.4343,0.5,0.48755,0.4343,0.71669,0.39015,0.2812,0.71669,0.39015,0.2812,0.71669,0.39015,0.2812,0.71669,0.15157,0.4062,0.71669,0.15157,0.4062,0.71669,0.15157,0.4062,0.5,0.24897,0.5593,0.5,0.24897,0.5593,0.5,0.24897,0.5593,0.5,0.85389,-0.1148,0.5,0.85389,-0.1148,0.5,0.85389,-0.1148,0.33748,0.92695,0,0.33748,0.92695,0,0.33748,0.92695,0,0.5,0.34841,0.15,0.5,0.34841,0.15,0.5,0.34841,0.15,0.33748,0.42147,0.2648,0.33748,0.42147,0.2648,0.33748,0.42147,0.2648,0.5,1,0.1148,0.5,1,0.1148,0.5,1,0.1148,0.66252,0.92695,0,0.66252,0.92695,0,0.66252,0.92695,0,0.66252,0.42147,0.2648,0.66252,0.42147,0.2648,0.66252,0.42147,0.2648,0.5,0.49452,0.3797,0.5,0.49452,0.3797,0.5,0.49452,0.3797],"uvs":[0.740142,0.207226,0.740142,0.003289,0.944079,0.003289,0.944079,0.003289,0.740142,0.003289,0.740142,0.003289,0.740142,0.207226,0.740142,0.207226,0.944079,0.207226,0.740142,0.207226,0.740142,0.003289,0.944079,0.207226,0.740142,0.003289,0.944079,0.003289,0.944079,0.003289,0.944079,0.207226,0.740142,0.003289,0.944079,0.003289,0.944079,0.207226,0.740142,0.207226,0.944079,0.207226,0.740142,0.207226,0.944079,0.003289,0.944079,0.207226,0.259841,0.996686,0.259841,0.733533,0.476989,0.470379,0.476989,0.207226,0.259841,0.792749,0.680926,0.470379,0.259841,0.529596,0.786214,0.733533,0.476989,0.266443,0.680926,0.266443,0.786214,0.529596,0.476989,0.003289,0.680926,0.207226,0.319057,0.733533,0.055904,0.792749,0.055904,0.996686,0.522994,0.733533,0.055904,0.733533,0.055904,0.529596,0.522994,0.529596,0.58221,0.733533,0.680926,0.003289,0.58221,0.529596,0.319057,0.529596,0.680926,0.944109,-0.003312,0.470379,-0.154605,0.996686,0.26648,0.470379,0.680926,0.792749,-0.003312,0.996686,-0.003312,0.003289,0.470417,0.944109,-0.154605,0.529596,-0.003312,0.529596,0.470417,0.792749,0.26648,0.003289,0.417773,0.470379,0.055904,0.470379,0.529633,0.792749,0.529633,0.944109,0.207264,0.470379,-0.154605,0.470379,-0.154605,0.003289,0.207264,0.003289,0.319057,0.944109,0.417773,0.003289,0.319057,0.792749,0.055904,0.003289],"indices":[11,3,12,20,7,22,7,10,22,11,12,21,13,16,23,35,27,36,44,31,46,31,34,46,35,36,45,37,40,47,59,51,60,68,55,70,55,58,70,59,60,69,61,64,71,67,71,64,43,47,40,19,23,16],"shades":[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1]}')
+  }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const ee in modules) Object.freeze(modules[ee]);

@@ -1,477 +1,477 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var xx = __webpack_require__.u,
-        Hx = __webpack_require__.e,
-        Ox = {},
-        rx = {};
-      __webpack_require__.u = function(Hx) {
-        return xx(Hx) + (Ox.hasOwnProperty(Hx) ? "?" + Ox[Hx] : "")
-      }, __webpack_require__.e = function(Kx) {
-        return Hx(Kx).catch((function(Hx) {
-          var hx = rx.hasOwnProperty(Kx) ? rx[Kx] : 4;
-          if (hx < 1) {
-            var cx = xx(Kx);
-            if (Hx.message = "Loading chunk " + Kx + " failed after 4 retries.\n(" + cx + ")", Hx.request = cx, Ox[Kx] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete rx[Kx]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === Hx.code) {
-              var Jx = __webpack_require__.miniCssF(Kx);
-              Hx.message = Hx.message.replace("Loading chunk", "Loading CSS chunk").replace(cx, Jx), Hx.request = Jx
+      var ee = __webpack_require__.u,
+        Me = __webpack_require__.e,
+        Pe = {},
+        Be = {};
+      __webpack_require__.u = function(Me) {
+        return ee(Me) + (Pe.hasOwnProperty(Me) ? "?" + Pe[Me] : "")
+      }, __webpack_require__.e = function(fe) {
+        return Me(fe).catch((function(Me) {
+          var Ee = Be.hasOwnProperty(fe) ? Be[fe] : 4;
+          if (Ee < 1) {
+            var Ne = ee(fe);
+            if (Me.message = "Loading chunk " + fe + " failed after 4 retries.\n(" + Ne + ")", Me.request = Ne, Pe[fe] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete Be[fe]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === Me.code) {
+              var Qe = __webpack_require__.miniCssF(fe);
+              Me.message = Me.message.replace("Loading chunk", "Loading CSS chunk").replace(Ne, Qe), Me.request = Qe
             }
-            throw Hx
+            throw Me
           }
-          return new Promise((function(xx) {
-            var Hx = 4 - hx + 1;
+          return new Promise((function(ee) {
+            var Me = 4 - Ee + 1;
             setTimeout((function() {
-              var Hx = "cache-bust=" + Date.now();
-              Ox[Kx] = Hx, rx[Kx] = hx - 1, xx(__webpack_require__.e(Kx))
-            }), function(xx) {
-              return 500 * Math.pow(2, xx)
-            }(Hx))
+              var Me = "cache-bust=" + Date.now();
+              Pe[fe] = Me, Be[fe] = Ee - 1, ee(__webpack_require__.e(fe))
+            }), function(ee) {
+              return 500 * Math.pow(2, ee)
+            }(Me))
           }))
         }))
       }
     }
   })();
 
-  function xx(xx) {
-    return xx instanceof Error ? xx.message : String(xx)
+  function ee(ee) {
+    return ee instanceof Error ? ee.message : String(ee)
   }
-  const Hx = ArrayBuffer,
-    Ox = Uint8Array,
-    rx = Uint16Array,
-    Kx = Int16Array,
-    hx = Int32Array,
-    cx = (xx, Hx, rx) => {
-      if (Ox.prototype.slice) return Ox.prototype.slice.call(xx, Hx, rx);
-      (null == Hx || Hx < 0) && (Hx = 0), (null == rx || rx > xx.length) && (rx = xx.length);
-      const Kx = new Ox(rx - Hx);
-      return Kx.set(xx.subarray(Hx, rx)), Kx
+  const Me = ArrayBuffer,
+    Pe = Uint8Array,
+    Be = Uint16Array,
+    fe = Int16Array,
+    Ee = Int32Array,
+    Ne = (ee, Me, Be) => {
+      if (Pe.prototype.slice) return Pe.prototype.slice.call(ee, Me, Be);
+      (null == Me || Me < 0) && (Me = 0), (null == Be || Be > ee.length) && (Be = ee.length);
+      const fe = new Pe(Be - Me);
+      return fe.set(ee.subarray(Me, Be)), fe
     },
-    Jx = (xx, Hx, rx, Kx) => {
-      if (Ox.prototype.fill) return Ox.prototype.fill.call(xx, Hx, rx, Kx);
-      for ((null == rx || rx < 0) && (rx = 0), (null == Kx || Kx > xx.length) && (Kx = xx.length); rx < Kx; ++rx) xx[rx] = Hx;
-      return xx
+    Qe = (ee, Me, Be, fe) => {
+      if (Pe.prototype.fill) return Pe.prototype.fill.call(ee, Me, Be, fe);
+      for ((null == Be || Be < 0) && (Be = 0), (null == fe || fe > ee.length) && (fe = ee.length); Be < fe; ++Be) ee[Be] = Me;
+      return ee
     },
-    tx = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
-    Sx = (xx, Hx, Ox) => {
-      const rx = new Error(Hx || tx[xx]);
-      if (rx.code = xx, Error.captureStackTrace && Error.captureStackTrace(rx, Sx), !Ox) throw rx;
-      return rx
+    Fe = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
+    ge = (ee, Me, Pe) => {
+      const Be = new Error(Me || Fe[ee]);
+      if (Be.code = ee, Error.captureStackTrace && Error.captureStackTrace(Be, ge), !Pe) throw Be;
+      return Be
     },
-    Dx = (xx, Hx, Ox) => {
-      let rx = 0,
-        Kx = 0;
-      for (; rx < Ox; ++rx) Kx |= xx[Hx++] << (rx << 3);
-      return Kx
+    Ue = (ee, Me, Pe) => {
+      let Be = 0,
+        fe = 0;
+      for (; Be < Pe; ++Be) fe |= ee[Me++] << (Be << 3);
+      return fe
     },
-    ox = (xx, Hx) => {
-      const rx = xx[0] | xx[1] << 8 | xx[2] << 16;
-      if (3126568 == rx && 253 == xx[3]) {
-        const rx = xx[4],
-          Kx = rx >> 5 & 1,
-          cx = rx >> 2 & 1,
-          Jx = 3 & rx,
-          tx = rx >> 6;
-        8 & rx && Sx(0);
-        let ox = 6 - Kx;
-        const ix = 3 == Jx ? 4 : Jx,
-          Xx = Dx(xx, ox, ix);
-        ox += ix;
-        const Ix = tx ? 1 << tx : Kx,
-          jx = Dx(xx, ox, Ix) + (1 == tx && 256);
-        let Nx = jx;
-        if (!Kx) {
-          const Hx = 1 << 10 + (xx[5] >> 3);
-          Nx = Hx + (Hx >> 3) * (7 & xx[5])
+    Ke = (ee, Me) => {
+      const Be = ee[0] | ee[1] << 8 | ee[2] << 16;
+      if (3126568 == Be && 253 == ee[3]) {
+        const Be = ee[4],
+          fe = Be >> 5 & 1,
+          Ne = Be >> 2 & 1,
+          Qe = 3 & Be,
+          Fe = Be >> 6;
+        8 & Be && ge(0);
+        let Ke = 6 - fe;
+        const ke = 3 == Qe ? 4 : Qe,
+          ie = Ue(ee, Ke, ke);
+        Ke += ke;
+        const de = Fe ? 1 << Fe : fe,
+          me = Ue(ee, Ke, de) + (1 == Fe && 256);
+        let Oe = me;
+        if (!fe) {
+          const Me = 1 << 10 + (ee[5] >> 3);
+          Oe = Me + (Me >> 3) * (7 & ee[5])
         }
-        Nx > 2145386496 && Sx(1);
-        const Ax = new Ox((1 == Hx ? jx || Nx : Hx ? 0 : Nx) + 12);
-        return Ax[0] = 1, Ax[4] = 4, Ax[8] = 8, {
-          b: ox + Ix,
+        Oe > 2145386496 && ge(1);
+        const Re = new Pe((1 == Me ? me || Oe : Me ? 0 : Oe) + 12);
+        return Re[0] = 1, Re[4] = 4, Re[8] = 8, {
+          b: Ke + de,
           y: 0,
           l: 0,
-          d: Xx,
-          w: Hx && 1 != Hx ? Hx : Ax.subarray(12),
-          e: Nx,
-          o: new hx(Ax.buffer, 0, 3),
-          u: jx,
-          c: cx,
-          m: Math.min(131072, Nx)
+          d: ie,
+          w: Me && 1 != Me ? Me : Re.subarray(12),
+          e: Oe,
+          o: new Ee(Re.buffer, 0, 3),
+          u: me,
+          c: Ne,
+          m: Math.min(131072, Oe)
         }
       }
-      if (25481893 == (rx >> 4 | xx[3] << 20)) return 8 + (((Kx = xx)[cx = 4] | Kx[cx + 1] << 8 | Kx[cx + 2] << 16 | Kx[cx + 3] << 24) >>> 0);
-      var Kx, cx;
-      Sx(0)
+      if (25481893 == (Be >> 4 | ee[3] << 20)) return 8 + (((fe = ee)[Ne = 4] | fe[Ne + 1] << 8 | fe[Ne + 2] << 16 | fe[Ne + 3] << 24) >>> 0);
+      var fe, Ne;
+      ge(0)
     },
-    ix = xx => {
-      let Hx = 0;
-      for (; 1 << Hx <= xx; ++Hx);
-      return Hx - 1
+    ke = ee => {
+      let Me = 0;
+      for (; 1 << Me <= ee; ++Me);
+      return Me - 1
     },
-    Xx = (xx, hx, cx) => {
-      let Jx = 4 + (hx << 3);
-      const tx = 5 + (15 & xx[hx]);
-      tx > cx && Sx(3);
-      const Dx = 1 << tx;
-      let ox = Dx,
-        Xx = -1,
-        Ix = -1,
-        jx = -1,
-        Nx = Dx;
-      const Ax = new Hx(512 + (Dx << 2)),
-        fx = new Kx(Ax, 0, 256),
-        Tx = new rx(Ax, 0, 256),
-        ax = new rx(Ax, 512, Dx),
-        Px = 512 + (Dx << 1),
-        zx = new Ox(Ax, Px, Dx),
-        Wx = new Ox(Ax, Px + Dx);
-      for (; Xx < 255 && ox > 0;) {
-        const Hx = ix(ox + 1),
-          Ox = Jx >> 3,
-          rx = (1 << Hx + 1) - 1;
-        let Kx = (xx[Ox] | xx[Ox + 1] << 8 | xx[Ox + 2] << 16) >> (7 & Jx) & rx;
-        const hx = (1 << Hx) - 1,
-          cx = rx - ox - 1,
-          tx = Kx & hx;
-        if (tx < cx ? (Jx += Hx, Kx = tx) : (Jx += Hx + 1, Kx > hx && (Kx -= cx)), fx[++Xx] = --Kx, -1 == Kx ? (ox += Kx, zx[--Nx] = Xx) : ox -= Kx, !Kx)
+    ie = (ee, Ee, Ne) => {
+      let Qe = 4 + (Ee << 3);
+      const Fe = 5 + (15 & ee[Ee]);
+      Fe > Ne && ge(3);
+      const Ue = 1 << Fe;
+      let Ke = Ue,
+        ie = -1,
+        de = -1,
+        me = -1,
+        Oe = Ue;
+      const Re = new Me(512 + (Ue << 2)),
+        ue = new fe(Re, 0, 256),
+        Ze = new Be(Re, 0, 256),
+        Se = new Be(Re, 512, Ue),
+        re = 512 + (Ue << 1),
+        Ie = new Pe(Re, re, Ue),
+        De = new Pe(Re, re + Ue);
+      for (; ie < 255 && Ke > 0;) {
+        const Me = ke(Ke + 1),
+          Pe = Qe >> 3,
+          Be = (1 << Me + 1) - 1;
+        let fe = (ee[Pe] | ee[Pe + 1] << 8 | ee[Pe + 2] << 16) >> (7 & Qe) & Be;
+        const Ee = (1 << Me) - 1,
+          Ne = Be - Ke - 1,
+          Fe = fe & Ee;
+        if (Fe < Ne ? (Qe += Me, fe = Fe) : (Qe += Me + 1, fe > Ee && (fe -= Ne)), ue[++ie] = --fe, -1 == fe ? (Ke += fe, Ie[--Oe] = ie) : Ke -= fe, !fe)
           do {
-            const Hx = Jx >> 3;
-            Ix = (xx[Hx] | xx[Hx + 1] << 8) >> (7 & Jx) & 3, Jx += 2, Xx += Ix
-          } while (3 == Ix)
-      }(Xx > 255 || ox) && Sx(0);
-      let Yx = 0;
-      const Fx = (Dx >> 1) + (Dx >> 3) + 3,
-        ux = Dx - 1;
-      for (let Hx = 0; Hx <= Xx; ++Hx) {
-        const xx = fx[Hx];
-        if (xx < 1) Tx[Hx] = -xx;
+            const Me = Qe >> 3;
+            de = (ee[Me] | ee[Me + 1] << 8) >> (7 & Qe) & 3, Qe += 2, ie += de
+          } while (3 == de)
+      }(ie > 255 || Ke) && ge(0);
+      let be = 0;
+      const ve = (Ue >> 1) + (Ue >> 3) + 3,
+        ne = Ue - 1;
+      for (let Me = 0; Me <= ie; ++Me) {
+        const ee = ue[Me];
+        if (ee < 1) Ze[Me] = -ee;
         else
-          for (jx = 0; jx < xx; ++jx) {
-            zx[Yx] = Hx;
+          for (me = 0; me < ee; ++me) {
+            Ie[be] = Me;
             do {
-              Yx = Yx + Fx & ux
-            } while (Yx >= Nx)
+              be = be + ve & ne
+            } while (be >= Oe)
           }
       }
-      for (Yx && Sx(0), jx = 0; jx < Dx; ++jx) {
-        const xx = Tx[zx[jx]]++,
-          Hx = Wx[jx] = tx - ix(xx);
-        ax[jx] = (xx << Hx) - Dx
+      for (be && ge(0), me = 0; me < Ue; ++me) {
+        const ee = Ze[Ie[me]]++,
+          Me = De[me] = Fe - ke(ee);
+        Se[me] = (ee << Me) - Ue
       }
-      return [Jx + 7 >> 3, {
-        b: tx,
-        s: zx,
-        n: Wx,
-        t: ax
+      return [Qe + 7 >> 3, {
+        b: Fe,
+        s: Ie,
+        n: De,
+        t: Se
       }]
     },
-    Ix = Xx(new Ox([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
-    jx = Xx(new Ox([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
-    Nx = Xx(new Ox([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
-    Ax = (xx, Hx) => {
-      const Ox = xx.length,
-        rx = new hx(Ox);
-      for (let Kx = 0; Kx < Ox; ++Kx) rx[Kx] = Hx, Hx += 1 << xx[Kx];
-      return rx
+    de = ie(new Pe([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
+    me = ie(new Pe([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
+    Oe = ie(new Pe([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
+    Re = (ee, Me) => {
+      const Pe = ee.length,
+        Be = new Ee(Pe);
+      for (let fe = 0; fe < Pe; ++fe) Be[fe] = Me, Me += 1 << ee[fe];
+      return Be
     },
-    fx = new Ox(new hx([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
-    Tx = Ax(fx, 0),
-    ax = new Ox(new hx([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
-    Px = Ax(ax, 3),
-    zx = (xx, Hx, Ox) => {
-      const rx = xx.length,
-        Kx = Hx.length,
-        hx = xx[rx - 1],
-        cx = (1 << Ox.b) - 1,
-        Jx = -Ox.b;
-      hx || Sx(0);
-      let tx = 0,
-        Dx = Ox.b,
-        ox = (rx << 3) - 8 + ix(hx) - Dx,
-        Xx = -1;
-      for (; ox > Jx && Xx < Kx;) {
-        const rx = ox >> 3;
-        tx = (tx << Dx | (xx[rx] | xx[rx + 1] << 8 | xx[rx + 2] << 16) >> (7 & ox)) & cx, Hx[++Xx] = Ox.s[tx], ox -= Dx = Ox.n[tx]
+    ue = new Pe(new Ee([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
+    Ze = Re(ue, 0),
+    Se = new Pe(new Ee([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
+    re = Re(Se, 3),
+    Ie = (ee, Me, Pe) => {
+      const Be = ee.length,
+        fe = Me.length,
+        Ee = ee[Be - 1],
+        Ne = (1 << Pe.b) - 1,
+        Qe = -Pe.b;
+      Ee || ge(0);
+      let Fe = 0,
+        Ue = Pe.b,
+        Ke = (Be << 3) - 8 + ke(Ee) - Ue,
+        ie = -1;
+      for (; Ke > Qe && ie < fe;) {
+        const Be = Ke >> 3;
+        Fe = (Fe << Ue | (ee[Be] | ee[Be + 1] << 8 | ee[Be + 2] << 16) >> (7 & Ke)) & Ne, Me[++ie] = Pe.s[Fe], Ke -= Ue = Pe.n[Fe]
       }
-      ox == Jx && Xx + 1 == Kx || Sx(0)
+      Ke == Qe && ie + 1 == fe || ge(0)
     },
-    Wx = (xx, Hx, Ox) => {
-      let rx = 6;
-      const Kx = Hx.length + 3 >> 2,
-        hx = Kx << 1,
-        cx = Kx + hx;
-      zx(xx.subarray(rx, rx += xx[0] | xx[1] << 8), Hx.subarray(0, Kx), Ox), zx(xx.subarray(rx, rx += xx[2] | xx[3] << 8), Hx.subarray(Kx, hx), Ox), zx(xx.subarray(rx, rx += xx[4] | xx[5] << 8), Hx.subarray(hx, cx), Ox), zx(xx.subarray(rx), Hx.subarray(cx), Ox)
+    De = (ee, Me, Pe) => {
+      let Be = 6;
+      const fe = Me.length + 3 >> 2,
+        Ee = fe << 1,
+        Ne = fe + Ee;
+      Ie(ee.subarray(Be, Be += ee[0] | ee[1] << 8), Me.subarray(0, fe), Pe), Ie(ee.subarray(Be, Be += ee[2] | ee[3] << 8), Me.subarray(fe, Ee), Pe), Ie(ee.subarray(Be, Be += ee[4] | ee[5] << 8), Me.subarray(Ee, Ne), Pe), Ie(ee.subarray(Be), Me.subarray(Ne), Pe)
     },
-    Yx = (xx, Hx, Kx) => {
-      let hx = Hx.b;
-      const tx = xx[hx],
-        Dx = tx >> 1 & 3;
-      Hx.l = 1 & tx;
-      const ox = tx >> 3 | xx[hx + 1] << 5 | xx[hx + 2] << 13,
-        Ax = (hx += 3) + ox;
-      if (1 == Dx) {
-        if (hx >= xx.length) return;
-        return Hx.b = hx + 1, Kx ? (Jx(Kx, xx[hx], Hx.y, Hx.y += ox), Kx) : Jx(new Ox(ox), xx[hx])
+    be = (ee, Me, fe) => {
+      let Ee = Me.b;
+      const Fe = ee[Ee],
+        Ue = Fe >> 1 & 3;
+      Me.l = 1 & Fe;
+      const Ke = Fe >> 3 | ee[Ee + 1] << 5 | ee[Ee + 2] << 13,
+        Re = (Ee += 3) + Ke;
+      if (1 == Ue) {
+        if (Ee >= ee.length) return;
+        return Me.b = Ee + 1, fe ? (Qe(fe, ee[Ee], Me.y, Me.y += Ke), fe) : Qe(new Pe(Ke), ee[Ee])
       }
-      if (!(Ax > xx.length)) {
-        if (0 == Dx) return Hx.b = Ax, Kx ? (Kx.set(xx.subarray(hx, Ax), Hx.y), Hx.y += ox, Kx) : cx(xx, hx, Ax);
-        if (2 == Dx) {
-          const tx = xx[hx],
-            Dx = 3 & tx,
-            ox = tx >> 2 & 3;
-          let Yx = tx >> 4,
-            Fx = 0,
-            ux = 0;
-          Dx < 2 ? 1 & ox ? Yx |= xx[++hx] << 4 | (2 & ox && xx[++hx] << 12) : Yx = tx >> 3 : (ux = ox, ox < 2 ? (Yx |= (63 & xx[++hx]) << 4, Fx = xx[hx] >> 6 | xx[++hx] << 2) : 2 == ox ? (Yx |= xx[++hx] << 4 | (3 & xx[++hx]) << 12, Fx = xx[hx] >> 2 | xx[++hx] << 6) : (Yx |= xx[++hx] << 4 | (63 & xx[++hx]) << 12, Fx = xx[hx] >> 6 | xx[++hx] << 2 | xx[++hx] << 10)), ++hx;
-          let dx = Kx ? Kx.subarray(Hx.y, Hx.y + Hx.m) : new Ox(Hx.m),
-            Gx = dx.length - Yx;
-          if (Gx < 0 && Sx(0), 0 == Dx) dx.set(xx.subarray(hx, hx += Yx), Gx);
-          else if (1 == Dx) Jx(dx, xx[hx++], Gx);
+      if (!(Re > ee.length)) {
+        if (0 == Ue) return Me.b = Re, fe ? (fe.set(ee.subarray(Ee, Re), Me.y), Me.y += Ke, fe) : Ne(ee, Ee, Re);
+        if (2 == Ue) {
+          const Fe = ee[Ee],
+            Ue = 3 & Fe,
+            Ke = Fe >> 2 & 3;
+          let be = Fe >> 4,
+            ve = 0,
+            ne = 0;
+          Ue < 2 ? 1 & Ke ? be |= ee[++Ee] << 4 | (2 & Ke && ee[++Ee] << 12) : be = Fe >> 3 : (ne = Ke, Ke < 2 ? (be |= (63 & ee[++Ee]) << 4, ve = ee[Ee] >> 6 | ee[++Ee] << 2) : 2 == Ke ? (be |= ee[++Ee] << 4 | (3 & ee[++Ee]) << 12, ve = ee[Ee] >> 2 | ee[++Ee] << 6) : (be |= ee[++Ee] << 4 | (63 & ee[++Ee]) << 12, ve = ee[Ee] >> 6 | ee[++Ee] << 2 | ee[++Ee] << 10)), ++Ee;
+          let Ae = fe ? fe.subarray(Me.y, Me.y + Me.m) : new Pe(Me.m),
+            ae = Ae.length - be;
+          if (ae < 0 && ge(0), 0 == Ue) Ae.set(ee.subarray(Ee, Ee += be), ae);
+          else if (1 == Ue) Qe(Ae, ee[Ee++], ae);
           else {
-            let Kx = Hx.h;
-            if (2 == Dx) {
-              const cx = ((xx, Hx) => {
-                let Kx = 0,
-                  hx = -1;
-                const cx = new Ox(292),
-                  tx = xx[Hx],
-                  Dx = cx.subarray(0, 256),
-                  ox = cx.subarray(256, 268),
-                  Ix = new rx(cx.buffer, 268);
-                if (tx < 128) {
-                  const [Ox, rx] = Xx(xx, Hx + 1, 6), Kx = Ox << 3, cx = xx[Hx += tx];
-                  cx || Sx(0);
-                  let Jx = 0,
-                    ox = 0,
-                    Ix = rx.b,
-                    jx = Ix,
-                    Nx = (++Hx << 3) - 8 + ix(cx);
-                  for (; hx > 254 && Sx(0), Nx -= Ix, !(Nx < Kx);) {
-                    let Hx = Nx >> 3;
-                    if (Jx += (xx[Hx] | xx[Hx + 1] << 8) >> (7 & Nx) & (1 << Ix) - 1, Dx[++hx] = rx.s[Jx], Nx -= jx, Nx < Kx) break;
-                    Hx = Nx >> 3, ox += (xx[Hx] | xx[Hx + 1] << 8) >> (7 & Nx) & (1 << jx) - 1, Dx[++hx] = rx.s[ox], Ix = rx.n[Jx], Jx = rx.t[Jx], jx = rx.n[ox], ox = rx.t[ox]
-                  }++hx > 255 && Sx(0)
+            let fe = Me.h;
+            if (2 == Ue) {
+              const Ne = ((ee, Me) => {
+                let fe = 0,
+                  Ee = -1;
+                const Ne = new Pe(292),
+                  Fe = ee[Me],
+                  Ue = Ne.subarray(0, 256),
+                  Ke = Ne.subarray(256, 268),
+                  de = new Be(Ne.buffer, 268);
+                if (Fe < 128) {
+                  const [Pe, Be] = ie(ee, Me + 1, 6), fe = Pe << 3, Ne = ee[Me += Fe];
+                  Ne || ge(0);
+                  let Qe = 0,
+                    Ke = 0,
+                    de = Be.b,
+                    me = de,
+                    Oe = (++Me << 3) - 8 + ke(Ne);
+                  for (; Ee > 254 && ge(0), Oe -= de, !(Oe < fe);) {
+                    let Me = Oe >> 3;
+                    if (Qe += (ee[Me] | ee[Me + 1] << 8) >> (7 & Oe) & (1 << de) - 1, Ue[++Ee] = Be.s[Qe], Oe -= me, Oe < fe) break;
+                    Me = Oe >> 3, Ke += (ee[Me] | ee[Me + 1] << 8) >> (7 & Oe) & (1 << me) - 1, Ue[++Ee] = Be.s[Ke], de = Be.n[Qe], Qe = Be.t[Qe], me = Be.n[Ke], Ke = Be.t[Ke]
+                  }++Ee > 255 && ge(0)
                 } else {
-                  for (hx = tx - 127; Kx < hx; Kx += 2) {
-                    const Ox = xx[++Hx];
-                    Dx[Kx] = Ox >> 4, Dx[Kx + 1] = 15 & Ox
-                  }++Hx
+                  for (Ee = Fe - 127; fe < Ee; fe += 2) {
+                    const Pe = ee[++Me];
+                    Ue[fe] = Pe >> 4, Ue[fe + 1] = 15 & Pe
+                  }++Me
                 }
-                let jx = 0;
-                for (Kx = 0; Kx < hx; ++Kx) {
-                  const xx = Dx[Kx];
-                  xx > 11 && Sx(0), jx += xx && 1 << xx - 1
+                let me = 0;
+                for (fe = 0; fe < Ee; ++fe) {
+                  const ee = Ue[fe];
+                  ee > 11 && ge(0), me += ee && 1 << ee - 1
                 }
-                const Nx = ix(jx) + 1,
-                  Ax = 1 << Nx,
-                  fx = Ax - jx;
-                for (fx & fx - 1 && Sx(0), Dx[hx++] = ix(fx) + 1, Kx = 0; Kx < hx; ++Kx) {
-                  const xx = Dx[Kx];
-                  ++ox[Dx[Kx] = xx && Nx + 1 - xx]
+                const Oe = ke(me) + 1,
+                  Re = 1 << Oe,
+                  ue = Re - me;
+                for (ue & ue - 1 && ge(0), Ue[Ee++] = ke(ue) + 1, fe = 0; fe < Ee; ++fe) {
+                  const ee = Ue[fe];
+                  ++Ke[Ue[fe] = ee && Oe + 1 - ee]
                 }
-                const Tx = new Ox(Ax << 1),
-                  ax = Tx.subarray(0, Ax),
-                  Px = Tx.subarray(Ax);
-                for (Ix[Nx] = 0, Kx = Nx; Kx > 0; --Kx) {
-                  const xx = Ix[Kx];
-                  Jx(Px, Kx, xx, Ix[Kx - 1] = xx + ox[Kx] * (1 << Nx - Kx))
+                const Ze = new Pe(Re << 1),
+                  Se = Ze.subarray(0, Re),
+                  re = Ze.subarray(Re);
+                for (de[Oe] = 0, fe = Oe; fe > 0; --fe) {
+                  const ee = de[fe];
+                  Qe(re, fe, ee, de[fe - 1] = ee + Ke[fe] * (1 << Oe - fe))
                 }
-                for (Ix[0] != Ax && Sx(0), Kx = 0; Kx < hx; ++Kx) {
-                  const xx = Dx[Kx];
-                  if (xx) {
-                    const Hx = Ix[xx];
-                    Jx(ax, Kx, Hx, Ix[xx] = Hx + (1 << Nx - xx))
+                for (de[0] != Re && ge(0), fe = 0; fe < Ee; ++fe) {
+                  const ee = Ue[fe];
+                  if (ee) {
+                    const Me = de[ee];
+                    Qe(Se, fe, Me, de[ee] = Me + (1 << Oe - ee))
                   }
                 }
-                return [Hx, {
-                  n: Px,
-                  b: Nx,
-                  s: ax
+                return [Me, {
+                  n: re,
+                  b: Oe,
+                  s: Se
                 }]
-              })(xx, hx);
-              Fx += hx - (hx = cx[0]), Hx.h = Kx = cx[1]
-            } else Kx || Sx(0);
-            (ux ? Wx : zx)(xx.subarray(hx, hx += Fx), dx.subarray(Gx), Kx)
+              })(ee, Ee);
+              ve += Ee - (Ee = Ne[0]), Me.h = fe = Ne[1]
+            } else fe || ge(0);
+            (ne ? De : Ie)(ee.subarray(Ee, Ee += ve), Ae.subarray(ae), fe)
           }
-          let bx = xx[hx++];
-          if (bx) {
-            255 == bx ? bx = 32512 + (xx[hx++] | xx[hx++] << 8) : bx > 127 && (bx = bx - 128 << 8 | xx[hx++]);
-            const Jx = xx[hx++];
-            3 & Jx && Sx(0);
-            const tx = [jx, Nx, Ix];
-            for (let Kx = 2; Kx > -1; --Kx) {
-              const cx = Jx >> 2 + (Kx << 1) & 3;
-              if (1 == cx) {
-                const Hx = new Ox([0, 0, xx[hx++]]);
-                tx[Kx] = {
-                  s: Hx.subarray(2, 3),
-                  n: Hx.subarray(0, 1),
-                  t: new rx(Hx.buffer, 0, 1),
+          let oe = ee[Ee++];
+          if (oe) {
+            255 == oe ? oe = 32512 + (ee[Ee++] | ee[Ee++] << 8) : oe > 127 && (oe = oe - 128 << 8 | ee[Ee++]);
+            const Qe = ee[Ee++];
+            3 & Qe && ge(0);
+            const Fe = [me, Oe, de];
+            for (let fe = 2; fe > -1; --fe) {
+              const Ne = Qe >> 2 + (fe << 1) & 3;
+              if (1 == Ne) {
+                const Me = new Pe([0, 0, ee[Ee++]]);
+                Fe[fe] = {
+                  s: Me.subarray(2, 3),
+                  n: Me.subarray(0, 1),
+                  t: new Be(Me.buffer, 0, 1),
                   b: 0
                 }
-              } else 2 == cx ? [hx, tx[Kx]] = Xx(xx, hx, 9 - (1 & Kx)) : 3 == cx && (Hx.t || Sx(0), tx[Kx] = Hx.t[Kx])
+              } else 2 == Ne ? [Ee, Fe[fe]] = ie(ee, Ee, 9 - (1 & fe)) : 3 == Ne && (Me.t || ge(0), Fe[fe] = Me.t[fe])
             }
-            const [Dx, ox, zx] = Hx.t = tx, Wx = xx[Ax - 1];
-            Wx || Sx(0);
-            let Yx = (Ax << 3) - 8 + ix(Wx) - zx.b,
-              Fx = Yx >> 3,
-              ux = 0,
-              Mx = (xx[Fx] | xx[Fx + 1] << 8) >> (7 & Yx) & (1 << zx.b) - 1;
-            Fx = (Yx -= ox.b) >> 3;
-            let Qx = (xx[Fx] | xx[Fx + 1] << 8) >> (7 & Yx) & (1 << ox.b) - 1;
-            Fx = (Yx -= Dx.b) >> 3;
-            let mx = (xx[Fx] | xx[Fx + 1] << 8) >> (7 & Yx) & (1 << Dx.b) - 1;
-            for (++bx; --bx;) {
-              const Ox = zx.s[Mx],
-                rx = zx.n[Mx],
-                Kx = Dx.s[mx],
-                hx = Dx.n[mx],
-                cx = ox.s[Qx],
-                Jx = ox.n[Qx];
-              Fx = (Yx -= cx) >> 3;
-              const tx = 1 << cx;
-              let ix = tx + ((xx[Fx] | xx[Fx + 1] << 8 | xx[Fx + 2] << 16 | xx[Fx + 3] << 24) >>> (7 & Yx) & tx - 1);
-              Fx = (Yx -= ax[Kx]) >> 3;
-              let Xx = Px[Kx] + ((xx[Fx] | xx[Fx + 1] << 8 | xx[Fx + 2] << 16) >> (7 & Yx) & (1 << ax[Kx]) - 1);
-              Fx = (Yx -= fx[Ox]) >> 3;
-              const Ix = Tx[Ox] + ((xx[Fx] | xx[Fx + 1] << 8 | xx[Fx + 2] << 16) >> (7 & Yx) & (1 << fx[Ox]) - 1);
-              if ((Yx < 0 || Gx + Ix > dx.length || ux + Ix + Xx > dx.length) && Sx(0), Fx = (Yx -= rx) >> 3, Mx = zx.t[Mx] + ((xx[Fx] | xx[Fx + 1] << 8) >> (7 & Yx) & (1 << rx) - 1), Fx = (Yx -= hx) >> 3, mx = Dx.t[mx] + ((xx[Fx] | xx[Fx + 1] << 8) >> (7 & Yx) & (1 << hx) - 1), Fx = (Yx -= Jx) >> 3, Qx = ox.t[Qx] + ((xx[Fx] | xx[Fx + 1] << 8) >> (7 & Yx) & (1 << Jx) - 1), ix > 3) Hx.o[2] = Hx.o[1], Hx.o[1] = Hx.o[0], Hx.o[0] = ix -= 3;
+            const [Ue, Ke, Ie] = Me.t = Fe, De = ee[Re - 1];
+            De || ge(0);
+            let be = (Re << 3) - 8 + ke(De) - Ie.b,
+              ve = be >> 3,
+              ne = 0,
+              we = (ee[ve] | ee[ve + 1] << 8) >> (7 & be) & (1 << Ie.b) - 1;
+            ve = (be -= Ke.b) >> 3;
+            let Je = (ee[ve] | ee[ve + 1] << 8) >> (7 & be) & (1 << Ke.b) - 1;
+            ve = (be -= Ue.b) >> 3;
+            let Xe = (ee[ve] | ee[ve + 1] << 8) >> (7 & be) & (1 << Ue.b) - 1;
+            for (++oe; --oe;) {
+              const Pe = Ie.s[we],
+                Be = Ie.n[we],
+                fe = Ue.s[Xe],
+                Ee = Ue.n[Xe],
+                Ne = Ke.s[Je],
+                Qe = Ke.n[Je];
+              ve = (be -= Ne) >> 3;
+              const Fe = 1 << Ne;
+              let ke = Fe + ((ee[ve] | ee[ve + 1] << 8 | ee[ve + 2] << 16 | ee[ve + 3] << 24) >>> (7 & be) & Fe - 1);
+              ve = (be -= Se[fe]) >> 3;
+              let ie = re[fe] + ((ee[ve] | ee[ve + 1] << 8 | ee[ve + 2] << 16) >> (7 & be) & (1 << Se[fe]) - 1);
+              ve = (be -= ue[Pe]) >> 3;
+              const de = Ze[Pe] + ((ee[ve] | ee[ve + 1] << 8 | ee[ve + 2] << 16) >> (7 & be) & (1 << ue[Pe]) - 1);
+              if ((be < 0 || ae + de > Ae.length || ne + de + ie > Ae.length) && ge(0), ve = (be -= Be) >> 3, we = Ie.t[we] + ((ee[ve] | ee[ve + 1] << 8) >> (7 & be) & (1 << Be) - 1), ve = (be -= Ee) >> 3, Xe = Ue.t[Xe] + ((ee[ve] | ee[ve + 1] << 8) >> (7 & be) & (1 << Ee) - 1), ve = (be -= Qe) >> 3, Je = Ke.t[Je] + ((ee[ve] | ee[ve + 1] << 8) >> (7 & be) & (1 << Qe) - 1), ke > 3) Me.o[2] = Me.o[1], Me.o[1] = Me.o[0], Me.o[0] = ke -= 3;
               else {
-                const xx = ix - (0 != Ix);
-                xx ? (ix = 3 == xx ? Hx.o[0] - 1 : Hx.o[xx], xx > 1 && (Hx.o[2] = Hx.o[1]), Hx.o[1] = Hx.o[0], Hx.o[0] = ix) : ix = Hx.o[0]
+                const ee = ke - (0 != de);
+                ee ? (ke = 3 == ee ? Me.o[0] - 1 : Me.o[ee], ee > 1 && (Me.o[2] = Me.o[1]), Me.o[1] = Me.o[0], Me.o[0] = ke) : ke = Me.o[0]
               }
-              for (let xx = 0; xx < Ix; ++xx) dx[ux + xx] = dx[Gx + xx];
-              ux += Ix, Gx += Ix;
-              let jx = ux - ix;
-              if (jx < 0) {
-                let xx = -jx;
-                const Ox = Hx.e + jx;
-                Ox < 0 && Sx(4), xx > Xx && (xx = Xx);
-                for (let rx = 0; rx < xx; ++rx) dx[ux + rx] = Hx.w[Ox + rx];
-                ux += xx, Xx -= xx, jx = 0
+              for (let ee = 0; ee < de; ++ee) Ae[ne + ee] = Ae[ae + ee];
+              ne += de, ae += de;
+              let me = ne - ke;
+              if (me < 0) {
+                let ee = -me;
+                const Pe = Me.e + me;
+                Pe < 0 && ge(4), ee > ie && (ee = ie);
+                for (let Be = 0; Be < ee; ++Be) Ae[ne + Be] = Me.w[Pe + Be];
+                ne += ee, ie -= ee, me = 0
               }
-              for (let xx = 0; xx < Xx; ++xx) dx[ux + xx] = dx[jx + xx];
-              ux += Xx
+              for (let ee = 0; ee < ie; ++ee) Ae[ne + ee] = Ae[me + ee];
+              ne += ie
             }
-            if (ux != Gx)
-              for (; Gx < dx.length;) dx[ux++] = dx[Gx++];
-            else ux = dx.length;
-            Kx ? Hx.y += ux : dx = cx(dx, 0, ux)
-          } else if (Kx) {
-            if (Hx.y += Yx, Gx)
-              for (let xx = 0; xx < Yx; ++xx) dx[xx] = dx[Gx + xx]
-          } else Gx && (dx = cx(dx, Gx));
-          return Hx.b = Ax, dx
+            if (ne != ae)
+              for (; ae < Ae.length;) Ae[ne++] = Ae[ae++];
+            else ne = Ae.length;
+            fe ? Me.y += ne : Ae = Ne(Ae, 0, ne)
+          } else if (fe) {
+            if (Me.y += be, ae)
+              for (let ee = 0; ee < be; ++ee) Ae[ee] = Ae[ae + ee]
+          } else ae && (Ae = Ne(Ae, ae));
+          return Me.b = Re, Ae
         }
-        Sx(2)
+        ge(2)
       }
     };
-  class Fx {
+  class ve {
     output = null;
     decoded = 0;
     done = !1;
     st = null;
     parts = [];
-    UJ = 0;
+    Gg = 0;
     needed = 18;
     size;
-    constructor(xx) {
-      this.size = xx
+    constructor(ee) {
+      this.size = ee
     }
-    push(xx) {
+    push(ee) {
       if (this.done) return;
-      if (this.parts.push(xx), this.UJ += xx.length, this.UJ < this.needed) return;
-      const Hx = ((xx, Hx) => {
-        if (1 == xx.length) return xx[0];
-        const rx = new Ox(Hx);
-        for (let Ox = 0, Kx = 0; Ox < xx.length; ++Ox) {
-          const Hx = xx[Ox];
-          rx.set(Hx, Kx), Kx += Hx.length
+      if (this.parts.push(ee), this.Gg += ee.length, this.Gg < this.needed) return;
+      const Me = ((ee, Me) => {
+        if (1 == ee.length) return ee[0];
+        const Be = new Pe(Me);
+        for (let Pe = 0, fe = 0; Pe < ee.length; ++Pe) {
+          const Me = ee[Pe];
+          Be.set(Me, fe), fe += Me.length
         }
-        return rx
-      })(this.parts, this.UJ);
-      let rx = this.st;
-      if (!rx) {
-        const xx = ox(Hx, new Ox(0));
-        "number" != typeof xx && xx.u === this.size || Sx(0, `not a zstd frame of ${this.size} bytes`), rx = this.st = ox(Hx, 1), rx.e = 0, this.output = rx.w
+        return Be
+      })(this.parts, this.Gg);
+      let Be = this.st;
+      if (!Be) {
+        const ee = Ke(Me, new Pe(0));
+        "number" != typeof ee && ee.u === this.size || ge(0, `not a zstd frame of ${this.size} bytes`), Be = this.st = Ke(Me, 1), Be.e = 0, this.output = Be.w
       }
       for (;;) {
-        const xx = Hx.length - rx.b;
-        if (xx < 3) {
+        const ee = Me.length - Be.b;
+        if (ee < 3) {
           this.needed = 3;
           break
         }
-        const Ox = Hx[rx.b],
-          Kx = Ox >> 1 & 3;
-        3 == Kx && Sx(2);
-        const hx = Ox >> 3 | Hx[rx.b + 1] << 5 | Hx[rx.b + 2] << 13;
-        hx > rx.m && Sx(0), 0 == Kx && rx.y + hx > rx.u && Sx(0);
-        const cx = 1 == Kx ? 4 : 3 + hx;
-        if (xx < cx) {
-          this.needed = cx;
+        const Pe = Me[Be.b],
+          fe = Pe >> 1 & 3;
+        3 == fe && ge(2);
+        const Ee = Pe >> 3 | Me[Be.b + 1] << 5 | Me[Be.b + 2] << 13;
+        Ee > Be.m && ge(0), 0 == fe && Be.y + Ee > Be.u && ge(0);
+        const Ne = 1 == fe ? 4 : 3 + Ee;
+        if (ee < Ne) {
+          this.needed = Ne;
           break
         }
-        if (Yx(Hx, rx, rx.w) || Sx(5), rx.e = rx.y, (rx.y > rx.u || rx.l && rx.y != rx.u) && Sx(0), rx.l) {
+        if (be(Me, Be, Be.w) || ge(5), Be.e = Be.y, (Be.y > Be.u || Be.l && Be.y != Be.u) && ge(0), Be.l) {
           this.done = !0;
           break
         }
       }
-      this.decoded = rx.y;
-      const Kx = Hx.subarray(rx.b);
-      this.parts = Kx.length ? [Kx] : [], this.UJ = Kx.length, rx.b = 0
+      this.decoded = Be.y;
+      const fe = Me.subarray(Be.b);
+      this.parts = fe.length ? [fe] : [], this.Gg = fe.length, Be.b = 0
     }
   }
-  class ux {
+  class ne {
     post;
     href = "";
-    Mo = null;
+    fK = null;
     given = 0;
     stopped = !1;
-    constructor(xx) {
-      this.post = xx
+    constructor(ee) {
+      this.post = ee
     }
-    take(Hx) {
+    take(Me) {
       if (!this.stopped) try {
-        this.answer(Hx)
-      } catch (Ox) {
-        this.stop(Ox instanceof RangeError ? `out of memory decoding ${this.href}: ${xx(Ox)}` : `${this.href} did not decode: ${xx(Ox)}`)
+        this.answer(Me)
+      } catch (Pe) {
+        this.stop(Pe instanceof RangeError ? `out of memory decoding ${this.href}: ${ee(Pe)}` : `${this.href} did not decode: ${ee(Pe)}`)
       }
     }
-    answer(xx) {
-      if (null === this.Mo) {
-        const [Hx, Ox] = xx;
-        return this.href = Hx, void(this.Mo = new Fx(Ox))
+    answer(ee) {
+      if (null === this.fK) {
+        const [Me, Pe] = ee;
+        return this.href = Me, void(this.fK = new ve(Pe))
       }
-      if (null === xx) return void this.stop(`${this.href} ended before its module did`);
-      const Hx = this.Mo;
-      Hx.push(xx);
+      if (null === ee) return void this.stop(`${this.href} ended before its module did`);
+      const Me = this.fK;
+      Me.push(ee);
       const {
-        output: Ox,
-        decoded: rx
-      } = Hx;
-      if (null !== Ox && rx > this.given) {
-        const xx = Ox.slice(this.given, rx).buffer;
-        this.given = rx, this.post(xx, [xx])
+        output: Pe,
+        decoded: Be
+      } = Me;
+      if (null !== Pe && Be > this.given) {
+        const ee = Pe.slice(this.given, Be).buffer;
+        this.given = Be, this.post(ee, [ee])
       }
-      Hx.done && this.stop(!0)
+      Me.done && this.stop(!0)
     }
-    stop(xx) {
-      this.stopped = !0, this.post(xx)
+    stop(ee) {
+      this.stopped = !0, this.post(ee)
     }
   }
-  const dx = globalThis.WorkerGlobalScope;
-  if (void 0 !== dx && globalThis instanceof dx) {
-    const xx = globalThis,
-      Hx = new ux((function(Hx) {
-        let Ox = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-        xx.postMessage(Hx, Ox)
+  const Ae = globalThis.WorkerGlobalScope;
+  if (void 0 !== Ae && globalThis instanceof Ae) {
+    const ee = globalThis,
+      Me = new ne((function(Me) {
+        let Pe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+        ee.postMessage(Me, Pe)
       }));
-    xx.addEventListener("message", (xx => {
+    ee.addEventListener("message", (ee => {
       let {
-        data: Ox
-      } = xx;
-      Hx.take(Ox)
+        data: Pe
+      } = ee;
+      Me.take(Pe)
     }))
   }
 })();

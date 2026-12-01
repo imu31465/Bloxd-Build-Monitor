@@ -1,370 +1,398 @@
-export const id = 31;
-export const ids = [31];
+export const id = 32;
+export const ids = [32];
 export const modules = {
-  5997: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => Nx,
-      h: () => Ax
+  5987: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      b: () => Oe,
+      c: () => Re
     });
-    var rx = Ox(1271),
-      Kx = Ox.n(rx),
-      hx = Ox(64),
-      cx = Ox(1360),
-      Jx = Ox(6003),
-      tx = Ox(2290),
-      Sx = Ox(3633),
-      Dx = Ox(6011),
-      ox = Ox(1484);
-    const ix = new WeakMap;
-    let Xx = 0;
+    var Be = Pe(1251),
+      fe = Pe.n(Be),
+      Ee = Pe(59),
+      Ne = Pe(1355),
+      Qe = Pe(5994),
+      Fe = Pe(2242),
+      ge = Pe(3529),
+      Ue = Pe(6e3),
+      Ke = Pe(1456);
+    const ke = new WeakMap;
+    let ie = 0;
 
-    function Ix(xx) {
-      let Hx = ix.get(xx);
-      return void 0 === Hx && (Hx = Xx++, ix.set(xx, Hx)), Hx
+    function de(ee) {
+      let Me = ke.get(ee);
+      return void 0 === Me && (Me = ie++, ke.set(ee, Me)), Me
     }
 
-    function jx(xx) {
+    function me(ee) {
       let {
-        piece: Hx
-      } = xx;
-      return "space" === Hx.kind ? (0, ox.jsx)(ox.Fragment, {
-        children: Hx.text
-      }) : (0, ox.jsx)("span", {
+        piece: Me
+      } = ee;
+      return "space" === Me.kind ? (0, Ke.jsx)(Ke.Fragment, {
+        children: Me.text
+      }) : (0, Ke.jsx)("span", {
         className: "DialogueWord",
         style: {
-          "--word-delay": `${Hx.delayMs}ms`
+          "--word-delay": `${Me.delayMs}ms`
         },
-        children: (0, ox.jsx)(Jx.d, {
-          text: "icon" === Hx.kind ? `[[${Hx.icon}]]` : Hx.text
+        children: (0, Ke.jsx)(Qe.b, {
+          text: "icon" === Me.kind ? `[[${Me.icon}]]` : Me.text
         })
       })
     }
 
-    function Nx(xx) {
+    function Oe(ee) {
       let {
-        display: Hx
-      } = xx;
+        display: Me
+      } = ee;
       const {
-        selectedLanguage: Ox
-      } = (0, cx.D)(), rx = (0, hx.useMemo)((() => (0, Dx.c)((0, Dx.e)(Hx).plan.pieces)), [Hx, Ox.code]);
-      return (0, ox.jsxs)("div", {
-        className: Kx()("Dialogue", {
-          DialogueAnimateIn: !1 !== Hx.animateIn
+        selectedLanguage: Pe
+      } = (0, Ne.A)(), Be = (0, Ee.useMemo)((() => (0, Ue.b)((0, Ue.e)(Me).plan.pieces)), [Me, Pe.code]);
+      return (0, Ke.jsxs)("div", {
+        className: fe()("Dialogue", {
+          DialogueAnimateIn: !1 !== Me.animateIn
         }),
-        children: [Hx.speakerName && (0, ox.jsx)(tx.e, {
-          text: Hx.speakerName,
+        children: [Me.speakerName && (0, Ke.jsx)(Fe.e, {
+          text: Me.speakerName,
           className: "DialogueSpeaker"
-        }), (0, ox.jsx)("p", {
+        }), (0, Ke.jsx)("p", {
           className: "DialogueLine",
-          children: rx.map(((xx, Hx) => 1 === xx.length && "space" === xx[0].kind ? xx[0].text : (0, ox.jsx)("span", {
+          children: Be.map(((ee, Me) => 1 === ee.length && "space" === ee[0].kind ? ee[0].text : (0, Ke.jsx)("span", {
             className: "DialogueGlue",
-            children: xx.map(((xx, Hx) => (0, ox.jsx)(jx, {
-              piece: xx
-            }, Hx)))
-          }, Hx)))
+            children: ee.map(((ee, Me) => (0, Ke.jsx)(me, {
+              piece: ee
+            }, Me)))
+          }, Me)))
         })]
       })
     }
-    const Ax = (0, hx.memo)((function() {
-      const xx = (0, Sx.k)("dialogue");
-      return (0, ox.jsx)("div", {
+    const Re = (0, Ee.memo)((function() {
+      const ee = (0, ge.k)("dialogue");
+      return (0, Ke.jsx)("div", {
         className: "DialogueAnchor",
         "data-camera-keeper": "",
         role: "status",
         "aria-live": "polite",
         "aria-atomic": "true",
-        children: xx && (0, ox.jsx)(Nx, {
-          display: xx
-        }, Ix(xx))
+        children: ee && (0, Ke.jsx)(Oe, {
+          display: ee
+        }, de(ee))
       })
     }))
   },
-  6003: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => Jx
+  5994: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      b: () => Qe
     });
-    var rx = Ox(64),
-      Kx = Ox(390),
-      hx = Ox(2302),
-      cx = Ox(1484);
+    var Be = Pe(59),
+      fe = Pe(340),
+      Ee = Pe(2261),
+      Ne = Pe(1456);
 
-    function Jx(xx) {
+    function Qe(ee) {
       let {
-        text: Hx
-      } = xx;
-      const Ox = [];
-      let Jx = "";
-      return (0, Kx._b)(Hx).forEach(((xx, Hx) => {
-        if ("string" === typeof xx || !(0, hx.e)(xx.icon)) return void(Jx += "string" === typeof xx ? xx : xx.icon);
-        const Kx = Math.max(0, Jx.trimEnd().search(/\S{1,12}$/));
-        Ox.push((0, cx.jsxs)(rx.Fragment, {
-          children: [Jx.slice(0, Kx), (0, cx.jsxs)("span", {
+        text: Me
+      } = ee;
+      const Pe = [];
+      let Qe = "";
+      return (0, fe.xc)(Me).forEach(((ee, Me) => {
+        if ("string" === typeof ee || !(0, Ee.h)(ee.icon)) return void(Qe += "string" === typeof ee ? ee : ee.icon);
+        const fe = Math.max(0, Qe.trimEnd().search(/\S{1,12}$/));
+        Pe.push((0, Ne.jsxs)(Be.Fragment, {
+          children: [Qe.slice(0, fe), (0, Ne.jsxs)("span", {
             className: "InlineIconTextGlue",
-            children: [Jx.slice(Kx), (0, cx.jsx)("span", {
+            children: [Qe.slice(fe), (0, Ne.jsx)("span", {
               className: "InlineIconTextIcon",
               role: "img",
-              "aria-label": xx.icon,
-              children: (0, cx.jsx)(hx.b, {
-                itemName: xx.icon,
+              "aria-label": ee.icon,
+              children: (0, Ne.jsx)(Ee.d, {
+                itemName: ee.icon,
                 amount: 0
               })
             })]
           })]
-        }, Hx)), Jx = ""
-      })), Ox.push(Jx), (0, cx.jsx)(cx.Fragment, {
-        children: Ox
+        }, Me)), Qe = ""
+      })), Pe.push(Qe), (0, Ne.jsx)(Ne.Fragment, {
+        children: Pe
       })
     }
   },
-  35970: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => hx
+  36108: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      d: () => Ee
     });
-    var rx = Ox(5638),
-      Kx = Ox(5646);
+    var Be = Pe(5525),
+      fe = Pe(5533);
 
-    function hx(xx) {
+    function Ee(ee) {
       let {
-        children: Hx,
-        showing: Ox,
-        globallyUniqueKey: hx,
-        alwaysMountChildren: cx = !1,
-        doGameplayStartStopOnShow: Jx = !0,
-        keepsMovement: tx = !1
-      } = xx;
-      return (0, Kx.b)(!0, Ox, hx, tx), (0, rx.c)(Jx, Ox), Ox || cx ? Hx : null
+        children: Me,
+        showing: Pe,
+        globallyUniqueKey: Ee,
+        alwaysMountChildren: Ne = !1,
+        doGameplayStartStopOnShow: Qe = !0,
+        keepsMovement: Fe = !1
+      } = ee;
+      return (0, fe.b)(!0, Pe, Ee, Fe), (0, Be.b)(Qe, Pe), Pe || Ne ? Me : null
     }
   },
-  6011: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      c: () => sx,
-      e: () => mx
+  5913: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      b: () => Qe
     });
-    var rx = Ox(6013),
-      Kx = Ox(390);
-    const hx = 120,
-      cx = 260,
-      Jx = 1.15,
-      tx = 1.2,
-      Sx = 2,
-      Dx = 1.08,
-      ox = .8,
-      ix = .95,
-      Xx = 8,
-      Ix = "[\"')\\]\u300d\u300f\uff09]*",
-      jx = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${Ix}$`),
-      Nx = new RegExp(`[?\uff1f]${Ix}$`),
-      Ax = new RegExp(`[!\uff01]${Ix}$`),
-      fx = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
-      Tx = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
-      ax = new RegExp(`[${Tx}]`),
-      Px = new RegExp(`[${Tx}]|[^${Tx}]+`, "g"),
-      zx = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
+    var Be = Pe(59);
+    const fe = {
+        open: 0,
+        interrupting: 0
+      },
+      Ee = new Set;
 
-    function Wx(xx) {
-      let Hx = 2166136261;
-      for (let Ox = 0; Ox < xx.length; Ox++) Hx ^= xx.charCodeAt(Ox), Hx = Math.imul(Hx, 16777619);
-      return (Hx >>> 0) / 4294967295 * 2 - 1
+    function Ne() {
+      for (const ee of Ee) ee()
     }
 
-    function Yx(xx) {
-      var Hx;
-      if (ax.test(xx)) return 1;
-      const Ox = xx.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
-        rx = Ox.replace(/[^0-9]/g, "");
-      if (rx.length > 0 && !/\p{L}/u.test(Ox)) return Math.min(rx.length, 4);
-      const Kx = null !== (Hx = Ox.match(zx)) && void 0 !== Hx ? Hx : [];
-      if (0 === Kx.length) {
-        var hx, cx;
-        const xx = null !== (hx = null === (cx = Ox.match(/\p{L}/gu)) || void 0 === cx ? void 0 : cx.length) && void 0 !== hx ? hx : 0;
-        return 0 === xx ? 0 : Math.min(Math.max(1, Math.round(xx / 2.5)), Xx)
+    function Qe(ee) {
+      let {
+        interrupts: Me = !1
+      } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      (0, Be.useLayoutEffect)((() => {
+        if (!ee) return;
+        const Pe = Me ? "interrupting" : "open";
+        return fe[Pe]++, Ne(), () => {
+          fe[Pe]--, Ne()
+        }
+      }), [ee, Me])
+    }
+  },
+  6e3: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      b: () => le,
+      e: () => Xe
+    });
+    var Be = Pe(6002),
+      fe = Pe(340);
+    const Ee = 120,
+      Ne = 260,
+      Qe = 1.15,
+      Fe = 1.2,
+      ge = 2,
+      Ue = 1.08,
+      Ke = .8,
+      ke = .95,
+      ie = 8,
+      de = "[\"')\\]\u300d\u300f\uff09]*",
+      me = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${de}$`),
+      Oe = new RegExp(`[?\uff1f]${de}$`),
+      Re = new RegExp(`[!\uff01]${de}$`),
+      ue = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
+      Ze = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
+      Se = new RegExp(`[${Ze}]`),
+      re = new RegExp(`[${Ze}]|[^${Ze}]+`, "g"),
+      Ie = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
+
+    function De(ee) {
+      let Me = 2166136261;
+      for (let Pe = 0; Pe < ee.length; Pe++) Me ^= ee.charCodeAt(Pe), Me = Math.imul(Me, 16777619);
+      return (Me >>> 0) / 4294967295 * 2 - 1
+    }
+
+    function be(ee) {
+      var Me;
+      if (Se.test(ee)) return 1;
+      const Pe = ee.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
+        Be = Pe.replace(/[^0-9]/g, "");
+      if (Be.length > 0 && !/\p{L}/u.test(Pe)) return Math.min(Be.length, 4);
+      const fe = null !== (Me = Pe.match(Ie)) && void 0 !== Me ? Me : [];
+      if (0 === fe.length) {
+        var Ee, Ne;
+        const ee = null !== (Ee = null === (Ne = Pe.match(/\p{L}/gu)) || void 0 === Ne ? void 0 : Ne.length) && void 0 !== Ee ? Ee : 0;
+        return 0 === ee ? 0 : Math.min(Math.max(1, Math.round(ee / 2.5)), ie)
       }
-      const Jx = Ox.replace(/[^\p{L}]/gu, ""),
-        tx = Kx.length > 1 && "e" === Kx.at(-1) && Jx.endsWith("e") && !Jx.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(xx.replace(/[^\p{L}]/gu, ""));
-      return Math.min(Kx.length - (tx ? 1 : 0), Xx)
+      const Qe = Pe.replace(/[^\p{L}]/gu, ""),
+        Fe = fe.length > 1 && "e" === fe.at(-1) && Qe.endsWith("e") && !Qe.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(ee.replace(/[^\p{L}]/gu, ""));
+      return Math.min(fe.length - (Fe ? 1 : 0), ie)
     }
 
-    function Fx(xx) {
-      return xx.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
+    function ve(ee) {
+      return ee.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
     }
 
-    function ux(xx) {
-      const Hx = xx.replace(/[^\p{L}]/gu, "");
-      return Hx.length >= 2 && Hx === Hx.toUpperCase() && Hx !== Hx.toLowerCase()
+    function ne(ee) {
+      const Me = ee.replace(/[^\p{L}]/gu, "");
+      return Me.length >= 2 && Me === Me.toUpperCase() && Me !== Me.toLowerCase()
     }
 
-    function dx(xx, Hx) {
-      var Ox;
-      const Xx = Hx && (0, rx.l)(Hx),
-        Ix = null !== (Ox = null === Xx || void 0 === Xx ? void 0 : Xx.syllableMs) && void 0 !== Ox ? Ox : rx.e,
-        Tx = function(xx) {
-          const Hx = [];
-          for (const rx of (0, Kx._b)(xx))
-            if ("string" === typeof rx)
-              for (const xx of rx.split(/(\s+)/)) {
-                if ("" === xx) continue;
-                if (/^\s+$/.test(xx)) {
-                  Hx.push({
+    function Ae(ee, Me) {
+      var Pe;
+      const ie = Me && (0, Be.l)(Me),
+        de = null !== (Pe = null === ie || void 0 === ie ? void 0 : ie.syllableMs) && void 0 !== Pe ? Pe : Be.e,
+        Ze = function(ee) {
+          const Me = [];
+          for (const Be of (0, fe.xc)(ee))
+            if ("string" === typeof Be)
+              for (const ee of Be.split(/(\s+)/)) {
+                if ("" === ee) continue;
+                if (/^\s+$/.test(ee)) {
+                  Me.push({
                     kind: "space",
-                    text: xx
+                    text: ee
                   });
                   continue
                 }
-                if (!ax.test(xx)) {
-                  Hx.push({
+                if (!Se.test(ee)) {
+                  Me.push({
                     kind: "word",
-                    text: xx,
+                    text: ee,
                     delayMs: 0
                   });
                   continue
                 }
-                let rx = !0;
-                for (const Kx of null !== (Ox = xx.match(Px)) && void 0 !== Ox ? Ox : []) {
-                  var Ox;
-                  const xx = Hx.at(-1);
-                  rx || "word" !== (null === xx || void 0 === xx ? void 0 : xx.kind) || ax.test(Kx) || /[\p{L}\p{N}]/u.test(Kx) ? (rx || Hx.push({
+                let Be = !0;
+                for (const fe of null !== (Pe = ee.match(re)) && void 0 !== Pe ? Pe : []) {
+                  var Pe;
+                  const ee = Me.at(-1);
+                  Be || "word" !== (null === ee || void 0 === ee ? void 0 : ee.kind) || Se.test(fe) || /[\p{L}\p{N}]/u.test(fe) ? (Be || Me.push({
                     kind: "space",
                     text: "\u200b"
-                  }), Hx.push({
+                  }), Me.push({
                     kind: "word",
-                    text: Kx,
+                    text: fe,
                     delayMs: 0
-                  }), rx = !1) : xx.text += Kx
+                  }), Be = !1) : ee.text += fe
                 }
-              } else Hx.push({
+              } else Me.push({
                 kind: "icon",
-                text: rx.icon,
+                text: Be.icon,
                 delayMs: 0
               });
-          return Hx
-        }(xx),
-        zx = [];
-      let dx = [];
-      for (const rx of Tx) "space" !== rx.kind && (dx.push(rx), jx.test(rx.text) && (zx.push(dx), dx = []));
-      zx.push(dx);
-      const Gx = [];
-      let bx = 0;
-      for (const rx of zx) {
-        var Mx, Qx;
-        const xx = null !== (Mx = null === (Qx = rx.at(-1)) || void 0 === Qx ? void 0 : Qx.text) && void 0 !== Mx ? Mx : "",
-          Hx = Nx.test(xx),
-          Ox = Ax.test(xx),
-          Kx = rx.map((xx => "word" === xx.kind ? Yx(xx.text) : 1)),
-          Tx = Kx.findLastIndex((xx => xx > 0));
-        for (const [Nx, Ax] of rx.entries()) {
-          const xx = "word" === Ax.kind,
-            rx = Kx[Nx];
-          Ax.delayMs = bx;
-          for (let Kx = 0; Xx && Kx < rx; Kx++) {
+          return Me
+        }(ee),
+        Ie = [];
+      let Ae = [];
+      for (const Be of Ze) "space" !== Be.kind && (Ae.push(Be), me.test(Be.text) && (Ie.push(Ae), Ae = []));
+      Ie.push(Ae);
+      const ae = [];
+      let oe = 0;
+      for (const Be of Ie) {
+        var we, Je;
+        const ee = null !== (we = null === (Je = Be.at(-1)) || void 0 === Je ? void 0 : Je.text) && void 0 !== we ? we : "",
+          Me = Oe.test(ee),
+          Pe = Re.test(ee),
+          fe = Be.map((ee => "word" === ee.kind ? be(ee.text) : 1)),
+          Ze = fe.findLastIndex((ee => ee > 0));
+        for (const [Oe, Re] of Be.entries()) {
+          const ee = "word" === Re.kind,
+            Be = fe[Oe];
+          Re.delayMs = oe;
+          for (let fe = 0; ie && fe < Be; fe++) {
             const {
-              intonation: hx
-            } = Xx;
-            let cx = Tx > 0 ? -hx.declineSemitones * (Nx / Tx) : 0;
-            cx += Wx(`${Fx(Ax.text)}|${Kx}`) * hx.variationSemitones;
-            const jx = Math.min(1, hx.variationSemitones);
-            let fx = Xx.glideSemitones,
-              ax = 1;
-            Ox && (cx += hx.exclaimLiftSemitones, ax *= Jx), Hx && Nx === Tx && (cx += hx.questionRiseSemitones * (rx > 1 ? .5 + .5 * Kx / (rx - 1) : 1), Kx === rx - 1 && (fx = Math.abs(fx) + hx.questionRiseSemitones / 2)), xx && ux(Ax.text) && (cx += Sx * jx, ax *= tx), rx > 1 && 0 === Kx && (cx += ox * jx, ax *= Dx), Gx.push({
-              atMs: bx + Kx * Ix,
-              semitones: cx,
-              glideSemitones: fx,
-              durationMs: Kx < rx - 1 ? Math.min(Xx.durationMs, Ix * ix) : Xx.durationMs,
-              level: ax
+              intonation: Ee
+            } = ie;
+            let Ne = Ze > 0 ? -Ee.declineSemitones * (Oe / Ze) : 0;
+            Ne += De(`${ve(Re.text)}|${fe}`) * Ee.variationSemitones;
+            const me = Math.min(1, Ee.variationSemitones);
+            let ue = ie.glideSemitones,
+              Se = 1;
+            Pe && (Ne += Ee.exclaimLiftSemitones, Se *= Qe), Me && Oe === Ze && (Ne += Ee.questionRiseSemitones * (Be > 1 ? .5 + .5 * fe / (Be - 1) : 1), fe === Be - 1 && (ue = Math.abs(ue) + Ee.questionRiseSemitones / 2)), ee && ne(Re.text) && (Ne += ge * me, Se *= Fe), Be > 1 && 0 === fe && (Ne += Ke * me, Se *= Ue), ae.push({
+              atMs: oe + fe * de,
+              semitones: Ne,
+              glideSemitones: ue,
+              durationMs: fe < Be - 1 ? Math.min(ie.durationMs, de * ke) : ie.durationMs,
+              level: Se
             })
           }
-          bx += rx * Ix + (jx.test(Ax.text) ? cx : fx.test(Ax.text) ? hx : 0)
+          oe += Be * de + (me.test(Re.text) ? Ne : ue.test(Re.text) ? Ee : 0)
         }
       }
       return {
-        pieces: Tx.map((xx => "space" === xx.kind ? xx : "icon" === xx.kind ? {
+        pieces: Ze.map((ee => "space" === ee.kind ? ee : "icon" === ee.kind ? {
           kind: "icon",
-          icon: xx.text,
-          delayMs: xx.delayMs
+          icon: ee.text,
+          delayMs: ee.delayMs
         } : {
           kind: "word",
-          text: xx.text,
-          delayMs: xx.delayMs
+          text: ee.text,
+          delayMs: ee.delayMs
         })),
-        blips: Gx
+        blips: ae
       }
     }
-    var Gx = Ox(1360),
-      bx = Ox(1430),
-      Mx = Ox(2320);
+    var ae = Pe(1355),
+      oe = Pe(1415),
+      we = Pe(2273);
 
-    function Qx(xx) {
-      if ("string" === typeof xx) return xx;
-      const Hx = bx.f.get().getCurrentLanguageCode();
-      return (0, Gx.v)(Hx, xx.translationKey, (0, Gx.s)(xx.params, Mx.d.shown))
+    function Je(ee) {
+      if ("string" === typeof ee) return ee;
+      const Me = oe.e.get().getCurrentLanguageCode();
+      return (0, ae.q)(Me, ee.translationKey, (0, ae.m)(ee.params, we.c.shown))
     }
 
-    function mx(xx) {
-      const Hx = void 0 === xx.voice ? null : (0, rx.m)(xx.voice),
-        Ox = Hx && (0, rx.l)(Hx);
+    function Xe(ee) {
+      const Me = void 0 === ee.voice ? null : (0, Be.o)(ee.voice),
+        Pe = Me && (0, Be.l)(Me);
       return {
-        plan: dx(Qx(xx.line), Ox),
-        synth: Ox
+        plan: Ae(Je(ee.line), Pe),
+        synth: Pe
       }
     }
 
-    function sx(xx) {
-      const Hx = [];
-      let Ox = [];
-      for (const [Kx, hx] of xx.entries()) {
-        var rx;
-        "space" === hx.kind && (" " !== hx.text || "icon" !== (null === (rx = xx[Kx + 1]) || void 0 === rx ? void 0 : rx.kind)) ? (Ox.length > 0 && Hx.push(Ox), Hx.push([hx]), Ox = []) : Ox.push(hx)
+    function le(ee) {
+      const Me = [];
+      let Pe = [];
+      for (const [fe, Ee] of ee.entries()) {
+        var Be;
+        "space" === Ee.kind && (" " !== Ee.text || "icon" !== (null === (Be = ee[fe + 1]) || void 0 === Be ? void 0 : Be.kind)) ? (Pe.length > 0 && Me.push(Pe), Me.push([Ee]), Pe = []) : Pe.push(Ee)
       }
-      return Ox.length > 0 && Hx.push(Ox), Hx
+      return Pe.length > 0 && Me.push(Pe), Me
     }
   },
-  40866: (xx, Hx, Ox) => {
-    function rx(xx, Hx, Ox) {
-      const rx = new Set,
-        Kx = new ResizeObserver(Ox),
-        hx = () => {
-          const Hx = new Set(document.querySelectorAll(xx));
-          let hx = !1;
-          for (const xx of rx) Hx.has(xx) || (Kx.unobserve(xx), rx.delete(xx), hx = !0);
-          for (const xx of Hx) rx.has(xx) || (Kx.observe(xx), cx.observe(xx, {
+  41074: (ee, Me, Pe) => {
+    function Be(ee, Me, Pe) {
+      const Be = new Set,
+        fe = new ResizeObserver(Pe),
+        Ee = () => {
+          const Me = new Set(document.querySelectorAll(ee));
+          let Ee = !1;
+          for (const ee of Be) Me.has(ee) || (fe.unobserve(ee), Be.delete(ee), Ee = !0);
+          for (const ee of Me) Be.has(ee) || (fe.observe(ee), Ne.observe(ee, {
             attributes: !0,
             attributeFilter: ["class", "style"]
-          }), rx.add(xx));
-          hx && Ox()
+          }), Be.add(ee));
+          Ee && Pe()
         },
-        cx = new MutationObserver((Hx => {
-          Hx.some((xx => "attributes" === xx.type)) && Ox(), Hx.some((Hx => function(xx, Hx, Ox) {
-            if ("childList" !== xx.type) return !1;
-            for (const rx of xx.addedNodes)
-              if (rx instanceof Element && (rx.matches(Hx) || rx.querySelector(Hx))) return !0;
-            for (const rx of xx.removedNodes)
-              if (rx instanceof Element)
-                for (const xx of Ox)
-                  if (rx.contains(xx)) return !0;
+        Ne = new MutationObserver((Me => {
+          Me.some((ee => "attributes" === ee.type)) && Pe(), Me.some((Me => function(ee, Me, Pe) {
+            if ("childList" !== ee.type) return !1;
+            for (const Be of ee.addedNodes)
+              if (Be instanceof Element && (Be.matches(Me) || Be.querySelector(Me))) return !0;
+            for (const Be of ee.removedNodes)
+              if (Be instanceof Element)
+                for (const ee of Pe)
+                  if (Be.contains(ee)) return !0;
             return !1
-          }(Hx, xx, rx))) && hx()
+          }(Me, ee, Be))) && Ee()
         }));
-      cx.observe(document.body, {
+      Ne.observe(document.body, {
         childList: !0,
         subtree: !0
       });
-      for (const Jx of Hx) Kx.observe(Jx);
-      return window.addEventListener("resize", Ox), hx(), Ox(), () => {
-        Kx.disconnect(), cx.disconnect(), window.removeEventListener("resize", Ox)
+      for (const Qe of Me) fe.observe(Qe);
+      return window.addEventListener("resize", Pe), Ee(), Pe(), () => {
+        fe.disconnect(), Ne.disconnect(), window.removeEventListener("resize", Pe)
       }
     }
-    Ox.d(Hx, {
-      d: () => rx
+    Pe.d(Me, {
+      c: () => Be
     })
   },
-  10360: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      d: () => Jx,
-      h: () => tx
+  10343: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      c: () => Qe,
+      f: () => Fe
     });
-    var rx = Ox(17),
-      Kx = Ox(1602),
-      hx = Ox(99);
-    const cx = {
+    var Be = Pe(24),
+      fe = Pe(1551),
+      Ee = Pe(105);
+    const Ne = {
       blockMined: {
         pattern: [18],
         priority: 1,
@@ -407,41 +435,41 @@ export const modules = {
       }
     };
 
-    function Jx() {
-      return (0, hx.isMobile)() && "function" === typeof navigator.vibrate
+    function Qe() {
+      return (0, Ee.isMobile)() && "function" === typeof navigator.vibrate
     }
-    const tx = new class {
-      constructor(xx) {
-        this.deps = xx, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+    const Fe = new class {
+      constructor(ee) {
+        this.deps = ee, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
       }
-      play(xx, Hx) {
-        var Ox;
+      play(ee, Me) {
+        var Pe;
         if (!this.deps.enabled()) return;
-        const rx = cx[xx],
-          Kx = null !== Hx && void 0 !== Hx ? Hx : rx.pattern;
-        if (null === Kx) return void console.warn("No vibration pattern for", xx);
-        const hx = this.deps.now();
-        hx - this.lastAnyAt < 40 && rx.priority < this.playingPriority || hx - (null !== (Ox = this.lastAt.get(xx)) && void 0 !== Ox ? Ox : -1 / 0) < rx.minGapMs || hx < this.playingUntil && rx.priority < this.playingPriority || (this.lastAt.set(xx, hx), this.lastAnyAt = hx, this.playingUntil = hx + Kx.reduce(((xx, Hx) => xx + Hx), 0), this.playingPriority = rx.priority, this.deps.vibrate(Kx))
+        const Be = Ne[ee],
+          fe = null !== Me && void 0 !== Me ? Me : Be.pattern;
+        if (null === fe) return void console.warn("No vibration pattern for", ee);
+        const Ee = this.deps.now();
+        Ee - this.lastAnyAt < 40 && Be.priority < this.playingPriority || Ee - (null !== (Pe = this.lastAt.get(ee)) && void 0 !== Pe ? Pe : -1 / 0) < Be.minGapMs || Ee < this.playingUntil && Be.priority < this.playingPriority || (this.lastAt.set(ee, Ee), this.lastAnyAt = Ee, this.playingUntil = Ee + fe.reduce(((ee, Me) => ee + Me), 0), this.playingPriority = Be.priority, this.deps.vibrate(fe))
       }
     }({
-      vibrate: xx => {
-        navigator.vibrate([...xx])
+      vibrate: ee => {
+        navigator.vibrate([...ee])
       },
       now: () => performance.now(),
-      enabled: () => Jx() && rx.b.get("isTouchScreen") && rx.b.get("clientEscMenuOptions").vibration && !(0, Kx.f)()
+      enabled: () => Qe() && Be.d.get("isTouchScreen") && Be.d.get("clientEscMenuOptions").vibration && !(0, fe.f)()
     })
   },
-  6013: (xx, Hx, Ox) => {
-    Ox.d(Hx, {
-      e: () => Kx,
-      f: () => rx,
-      j: () => hx,
-      l: () => tx,
-      m: () => cx
+  6002: (ee, Me, Pe) => {
+    Pe.d(Me, {
+      e: () => fe,
+      i: () => Be,
+      k: () => Ee,
+      l: () => Fe,
+      o: () => Ne
     });
-    const rx = ["sine", "triangle", "square", "sawtooth"],
-      Kx = 55,
-      hx = {
+    const Be = ["sine", "triangle", "square", "sawtooth"],
+      fe = 55,
+      Ee = {
         soft: {
           waveform: "sine",
           pitchHz: 300,
@@ -580,39 +608,39 @@ export const modules = {
         }
       };
 
-    function cx(xx) {
-      return "string" !== typeof xx ? xx : Object.hasOwn(hx, xx) ? hx[xx] : null
+    function Ne(ee) {
+      return "string" !== typeof ee ? ee : Object.hasOwn(Ee, ee) ? Ee[ee] : null
     }
 
-    function Jx(xx, Hx, Ox) {
-      return Math.min(Ox, Math.max(Hx, xx))
+    function Qe(ee, Me, Pe) {
+      return Math.min(Pe, Math.max(Me, ee))
     }
 
-    function tx(xx) {
-      const Hx = Jx(xx.durationMs, 10, 500),
-        Ox = Jx(xx.attackMs, 0, Hx),
+    function Fe(ee) {
+      const Me = Qe(ee.durationMs, 10, 500),
+        Pe = Qe(ee.attackMs, 0, Me),
         {
-          intonation: Kx
-        } = xx;
+          intonation: fe
+        } = ee;
       return {
-        waveform: rx.includes(xx.waveform) ? xx.waveform : "sine",
-        pitchHz: Jx(xx.pitchHz, 20, 4e3),
-        glideSemitones: Jx(xx.glideSemitones, -24, 24),
-        durationMs: Hx,
-        attackMs: Ox,
-        releaseMs: Jx(xx.releaseMs, 0, Hx - Ox),
-        lowpassHz: null === xx.lowpassHz ? null : Jx(xx.lowpassHz, 20, 2e4),
-        volume: Jx(xx.volume, 0, 2),
+        waveform: Be.includes(ee.waveform) ? ee.waveform : "sine",
+        pitchHz: Qe(ee.pitchHz, 20, 4e3),
+        glideSemitones: Qe(ee.glideSemitones, -24, 24),
+        durationMs: Me,
+        attackMs: Pe,
+        releaseMs: Qe(ee.releaseMs, 0, Me - Pe),
+        lowpassHz: null === ee.lowpassHz ? null : Qe(ee.lowpassHz, 20, 2e4),
+        volume: Qe(ee.volume, 0, 2),
         intonation: {
-          variationSemitones: Jx(Kx.variationSemitones, 0, 6),
-          declineSemitones: Jx(Kx.declineSemitones, 0, 12),
-          questionRiseSemitones: Jx(Kx.questionRiseSemitones, 0, 12),
-          exclaimLiftSemitones: Jx(Kx.exclaimLiftSemitones, 0, 12)
+          variationSemitones: Qe(fe.variationSemitones, 0, 6),
+          declineSemitones: Qe(fe.declineSemitones, 0, 12),
+          questionRiseSemitones: Qe(fe.questionRiseSemitones, 0, 12),
+          exclaimLiftSemitones: Qe(fe.exclaimLiftSemitones, 0, 12)
         },
-        syllableMs: Jx(xx.syllableMs, 25, 200)
+        syllableMs: Qe(ee.syllableMs, 25, 200)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const ee in modules) Object.freeze(modules[ee]);
