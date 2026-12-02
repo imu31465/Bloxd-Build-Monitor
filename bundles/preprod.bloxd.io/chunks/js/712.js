@@ -1,19 +1,293 @@
 export const id = 712;
 export const ids = [712];
 export const modules = {
-  66095: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      fxaaPixelShader: () => IV
+  66892: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      A: () => ZU,
+      B: () => TU,
+      C: () => nU,
+      X: () => hU
     });
-    var tV = PV(43189);
-    const pV = "fxaaPixelShader",
-      fV = "#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\n#define TEXTUREFUNC(s,c,l) texture2DLodEXT(s,c,l)\n#else\n#define TEXTUREFUNC(s,c,b) texture2D(s,c,b)\n#endif\nuniform sampler2D textureSampler;uniform vec2 texelSize;varying vec2 vUV;varying vec2 sampleCoordS;varying vec2 sampleCoordE;varying vec2 sampleCoordN;varying vec2 sampleCoordW;varying vec2 sampleCoordNW;varying vec2 sampleCoordSE;varying vec2 sampleCoordNE;varying vec2 sampleCoordSW;const float fxaaQualitySubpix=1.0;const float fxaaQualityEdgeThreshold=0.166;const float fxaaQualityEdgeThresholdMin=0.0833;const vec3 kLumaCoefficients=vec3(0.2126,0.7152,0.0722);\n#define FxaaLuma(rgba) dot(rgba.rgb,kLumaCoefficients)\nvoid main(){vec2 posM;posM.x=vUV.x;posM.y=vUV.y;vec4 rgbyM=TEXTUREFUNC(textureSampler,vUV,0.0);float lumaM=FxaaLuma(rgbyM);float lumaS=FxaaLuma(TEXTUREFUNC(textureSampler,sampleCoordS,0.0));float lumaE=FxaaLuma(TEXTUREFUNC(textureSampler,sampleCoordE,0.0));float lumaN=FxaaLuma(TEXTUREFUNC(textureSampler,sampleCoordN,0.0));float lumaW=FxaaLuma(TEXTUREFUNC(textureSampler,sampleCoordW,0.0));float maxSM=max(lumaS,lumaM);float minSM=min(lumaS,lumaM);float maxESM=max(lumaE,maxSM);float minESM=min(lumaE,minSM);float maxWN=max(lumaN,lumaW);float minWN=min(lumaN,lumaW);float rangeMax=max(maxWN,maxESM);float rangeMin=min(minWN,minESM);float rangeMaxScaled=rangeMax*fxaaQualityEdgeThreshold;float range=rangeMax-rangeMin;float rangeMaxClamped=max(fxaaQualityEdgeThresholdMin,rangeMaxScaled);\n#ifndef MALI\nif(range<rangeMaxClamped) \n{gl_FragColor=rgbyM;return;}\n#endif\nfloat lumaNW=FxaaLuma(TEXTUREFUNC(textureSampler,sampleCoordNW,0.0));float lumaSE=FxaaLuma(TEXTUREFUNC(textureSampler,sampleCoordSE,0.0));float lumaNE=FxaaLuma(TEXTUREFUNC(textureSampler,sampleCoordNE,0.0));float lumaSW=FxaaLuma(TEXTUREFUNC(textureSampler,sampleCoordSW,0.0));float lumaNS=lumaN+lumaS;float lumaWE=lumaW+lumaE;float subpixRcpRange=1.0/range;float subpixNSWE=lumaNS+lumaWE;float edgeHorz1=(-2.0*lumaM)+lumaNS;float edgeVert1=(-2.0*lumaM)+lumaWE;float lumaNESE=lumaNE+lumaSE;float lumaNWNE=lumaNW+lumaNE;float edgeHorz2=(-2.0*lumaE)+lumaNESE;float edgeVert2=(-2.0*lumaN)+lumaNWNE;float lumaNWSW=lumaNW+lumaSW;float lumaSWSE=lumaSW+lumaSE;float edgeHorz4=(abs(edgeHorz1)*2.0)+abs(edgeHorz2);float edgeVert4=(abs(edgeVert1)*2.0)+abs(edgeVert2);float edgeHorz3=(-2.0*lumaW)+lumaNWSW;float edgeVert3=(-2.0*lumaS)+lumaSWSE;float edgeHorz=abs(edgeHorz3)+edgeHorz4;float edgeVert=abs(edgeVert3)+edgeVert4;float subpixNWSWNESE=lumaNWSW+lumaNESE;float lengthSign=texelSize.x;bool horzSpan=edgeHorz>=edgeVert;float subpixA=subpixNSWE*2.0+subpixNWSWNESE;if (!horzSpan)\n{lumaN=lumaW;}\nif (!horzSpan) \n{lumaS=lumaE;}\nif (horzSpan) \n{lengthSign=texelSize.y;}\nfloat subpixB=(subpixA*(1.0/12.0))-lumaM;float gradientN=lumaN-lumaM;float gradientS=lumaS-lumaM;float lumaNN=lumaN+lumaM;float lumaSS=lumaS+lumaM;bool pairN=abs(gradientN)>=abs(gradientS);float gradient=max(abs(gradientN),abs(gradientS));if (pairN)\n{lengthSign=-lengthSign;}\nfloat subpixC=clamp(abs(subpixB)*subpixRcpRange,0.0,1.0);vec2 posB;posB.x=posM.x;posB.y=posM.y;vec2 offNP;offNP.x=(!horzSpan) ? 0.0 : texelSize.x;offNP.y=(horzSpan) ? 0.0 : texelSize.y;if (!horzSpan) \n{posB.x+=lengthSign*0.5;}\nif (horzSpan)\n{posB.y+=lengthSign*0.5;}\nvec2 posN;posN.x=posB.x-offNP.x*1.5;posN.y=posB.y-offNP.y*1.5;vec2 posP;posP.x=posB.x+offNP.x*1.5;posP.y=posB.y+offNP.y*1.5;float subpixD=((-2.0)*subpixC)+3.0;float lumaEndN=FxaaLuma(TEXTUREFUNC(textureSampler,posN,0.0));float subpixE=subpixC*subpixC;float lumaEndP=FxaaLuma(TEXTUREFUNC(textureSampler,posP,0.0));if (!pairN) \n{lumaNN=lumaSS;}\nfloat gradientScaled=gradient*1.0/4.0;float lumaMM=lumaM-lumaNN*0.5;float subpixF=subpixD*subpixE;bool lumaMLTZero=lumaMM<0.0;lumaEndN-=lumaNN*0.5;lumaEndP-=lumaNN*0.5;bool doneN=abs(lumaEndN)>=gradientScaled;bool doneP=abs(lumaEndP)>=gradientScaled;if (!doneN) \n{posN.x-=offNP.x*3.0;}\nif (!doneN) \n{posN.y-=offNP.y*3.0;}\nbool doneNP=(!doneN) || (!doneP);if (!doneP) \n{posP.x+=offNP.x*3.0;}\nif (!doneP)\n{posP.y+=offNP.y*3.0;}\nif (doneNP)\n{if (!doneN) lumaEndN=FxaaLuma(TEXTUREFUNC(textureSampler,posN.xy,0.0));if (!doneP) lumaEndP=FxaaLuma(TEXTUREFUNC(textureSampler,posP.xy,0.0));if (!doneN) lumaEndN=lumaEndN-lumaNN*0.5;if (!doneP) lumaEndP=lumaEndP-lumaNN*0.5;doneN=abs(lumaEndN)>=gradientScaled;doneP=abs(lumaEndP)>=gradientScaled;if (!doneN) posN.x-=offNP.x*12.0;if (!doneN) posN.y-=offNP.y*12.0;doneNP=(!doneN) || (!doneP);if (!doneP) posP.x+=offNP.x*12.0;if (!doneP) posP.y+=offNP.y*12.0;}\nfloat dstN=posM.x-posN.x;float dstP=posP.x-posM.x;if (!horzSpan)\n{dstN=posM.y-posN.y;}\nif (!horzSpan) \n{dstP=posP.y-posM.y;}\nbool goodSpanN=(lumaEndN<0.0) != lumaMLTZero;float spanLength=(dstP+dstN);bool goodSpanP=(lumaEndP<0.0) != lumaMLTZero;float spanLengthRcp=1.0/spanLength;bool directionN=dstN<dstP;float dst=min(dstN,dstP);bool goodSpan=directionN ? goodSpanN : goodSpanP;float subpixG=subpixF*subpixF;float pixelOffset=(dst*(-spanLengthRcp))+0.5;float subpixH=subpixG*fxaaQualitySubpix;float pixelOffsetGood=goodSpan ? pixelOffset : 0.0;float pixelOffsetSubpix=max(pixelOffsetGood,subpixH);if (!horzSpan)\n{posM.x+=pixelOffsetSubpix*lengthSign;}\nif (horzSpan)\n{posM.y+=pixelOffsetSubpix*lengthSign;}\n#ifdef MALI\nif(range<rangeMaxClamped) \n{gl_FragColor=rgbyM;}\nelse\n{gl_FragColor=TEXTUREFUNC(textureSampler,posM,0.0);}\n#else\ngl_FragColor=TEXTUREFUNC(textureSampler,posM,0.0);\n#endif\n}";
-    tV.d.ShadersStore[pV] || (tV.d.ShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
+    var qU = yU(56175),
+      RU = (UU, oU) => UU.order - oU.order;
+
+    function DU(UU, oU, yU) {
+      UU.pendingDisposers.set(oU, yU)
+    }
+
+    function VU(UU, oU, yU) {
+      yU && UU.pendingDisposers.get(oU) === yU && UU.pendingDisposers.delete(oU)
+    }
+    var kU = null,
+      MU = null;
+
+    function ZU(UU, oU, yU, qU) {
+      if (!oU || yU.material !== oU) return qU ?? Promise.resolve();
+      const RU = TU(UU, oU._buildGroup, yU);
+      return qU ? Promise.all([qU, RU]).then((() => {})) : RU
+    }
+
+    function nU(UU, oU, yU) {
+      let qU = yU;
+      for (const RU of oU) {
+        const oU = Array.isArray(RU),
+          yU = oU ? RU[0] : RU;
+        qU = ZU(UU, oU ? RU[1] : yU.material, yU, qU)
+      }
+      return (qU ?? Promise.resolve()).catch((oU => {
+        UU._runtimeBuilds?._x(oU)
+      }))
+    }
+
+    function TU(UU, oU, qU) {
+      if (UU._z || !UU.meshes.includes(qU)) return UU._runtimeBuilds?.all().catch((() => {})) ?? Promise.resolve();
+      if (function(UU, oU, yU) {
+          for (const [RU, DU] of UU._groups)
+            if (RU !== oU) {
+              const UU = DU.indexOf(yU);
+              UU >= 0 && DU.splice(UU, 1)
+            } let qU = UU._groups.get(oU);
+          qU || (qU = [], UU._groups.set(oU, qU));
+          qU.includes(yU) || qU.push(yU)
+        }(UU, oU, qU), "pbr" === oU._materialFamily && (UU._built || UU._groups.get(oU)?.r)) {
+        const oU = UU._runtimeBuilds ?? PU(UU),
+          qU = yU.e(742).then((() => yU(67390))).then((oU => {
+            let {
+              rebuildScenePbrPipelines: yU
+            } = oU;
+            return UU._z ? void 0 : yU(UU, !0)
+          })).catch((oU => {
+            UU._runtimeBuilds?._x(oU)
+          }));
+        return oU.track(qU)
+      }
+      return (UU._runtimeBuilds ?? PU(UU)).queue(oU, qU).catch((() => {}))
+    }
+
+    function hU(UU, oU, yU) {
+      return UU._z ? Promise.resolve(void 0) : (UU._runtimeBuilds ?? PU(UU)).exclusive(oU, yU)
+    }
+
+    function PU(UU) {
+      const oU = {
+          Np: !1,
+          error: null,
+          active: new Set,
+          chains: new WeakMap,
+          generations: new WeakMap,
+          installed: new WeakMap,
+          installedMeshes: new Set,
+          pendingDisposers: new WeakMap,
+          tail: null
+        },
+        yU = UU,
+        ZU = {
+          queue: (yU, nU) => {
+            const TU = (oU.generations.get(nU) ?? 0) + 1,
+              hU = nU.material;
+            oU.generations.set(nU, TU);
+            const PU = oU.chains.get(nU),
+              pU = [oU.tail, kU?.get(yU)].filter((UU => !!UU));
+            let mU = () => {};
+            const FU = new Promise((UU => {
+              mU = UU
+            }));
+            oU.tail = FU, (kU ??= new WeakMap).set(yU, FU);
+            const eU = (PU ? PU.catch((() => {})) : Promise.resolve()).then((() => Promise.all(pU))).then((() => async function(UU, oU, yU, kU, ZU, nU) {
+              if (!CU(UU, oU, yU, kU, ZU, nU)) return;
+              const TU = UU._meshDisposables.get(kU);
+              TU && (UU._meshDisposables.delete(kU), DU(oU, kU, TU));
+              const hU = yU._rebuildSingle,
+                PU = MU?.get(yU)?.XyU.get(UU) ?? UU._groups.get(yU)?.r,
+                pU = !!UU._groups.get(yU)?.r,
+                mU = UU._disposables.length,
+                FU = UU,
+                eU = FU._pbrGeomContext;
+              let lU, sU;
+              try {
+                sU = await yU(UU, [kU]), lU = FU._pbrGeomContext
+              } catch (OU) {
+                if (wU(UU, oU, kU, TU), KU(UU, oU), !CU(UU, oU, yU, kU, ZU, nU)) return;
+                throw OU
+              } finally {
+                yU._rebuildSingle = hU, "pbr" === yU._materialFamily && pU && (FU._pbrGeomContext = eU)
+              }
+              if (!CU(UU, oU, yU, kU, ZU, nU)) return wU(UU, oU, kU, TU), void KU(UU, oU);
+              for (let qU = UU._renderables.length - 1; qU >= 0; qU--) UU._renderables[qU].mesh === kU && UU._renderables.splice(qU, 1);
+              if (TU) {
+                for (const oU of TU) {
+                  const yU = UU._disposables.indexOf(oU);
+                  yU >= 0 && UU._disposables.splice(yU, 1);
+                  const qU = oU.p;
+                  if (qU) {
+                    qU._disposed = !0;
+                    const UU = qU._owner;
+                    if (UU) {
+                      const oU = UU.indexOf(qU);
+                      oU >= 0 && UU.splice(oU, 1), qU._owner = void 0, 0 === UU.length && qU._onOwnerEmpty?.()
+                    } else qU._onOwnerEmpty?.();
+                    qU._onOwnerEmpty && (qU._onOwnerEmpty = void 0)
+                  }
+                }(0, qU.h)(UU.surface.engine, (() => {
+                  for (const UU of TU) UU()
+                }))
+              }
+              VU(oU, kU, TU), UU._renderables.push(...sU.renderables);
+              const rU = UU._groups.get(yU);
+              rU && (rU.o = [...(rU.o ?? []).filter((UU => UU.mesh !== kU)), ...sU.renderables]);
+              sU.updater && UU._uniformUpdaters.push(sU.updater);
+              pU && function(UU, oU) {
+                const yU = new Set(UU._disposables.slice(0, oU));
+                for (let qU = UU._disposables.length - 1; qU >= oU; qU--) yU.has(UU._disposables[qU]) && UU._disposables.splice(qU, 1)
+              }(UU, mU);
+              "pbr" === yU._materialFamily && pU && lU && (FU._pbrMeshGeomContexts ??= new WeakMap).set(kU, lU);
+              (function(UU, oU, yU, qU, RU, DU) {
+                let VU = MU?.get(yU);
+                if (!VU) {
+                  const UU = new WeakMap,
+                    oU = new WeakMap,
+                    qU = (qU, RU, DU, VU) => {
+                      const kU = UU.get(qU)?.get(RU);
+                      if (kU) return kU(qU, RU, DU, VU);
+                      const MU = oU.get(qU) ?? qU._groups.get(yU)?.r;
+                      if (MU) return MU(qU, RU, DU, VU);
+                      throw new Error("Material group has not completed its initial build")
+                    };
+                  VU = {
+                    XyU: oU,
+                    dispatch: qU,
+                    scenes: UU
+                  }, (MU ??= new WeakMap).set(yU, VU)
+                }
+                let kU = VU.scenes.get(UU);
+                kU || (kU = new WeakMap, VU.scenes.set(UU, kU));
+                kU.set(qU, RU), VU.XyU.has(UU) || VU.XyU.set(UU, DU ?? RU);
+                const ZU = UU._groups.get(yU);
+                ZU && (ZU.r = VU.dispatch);
+                let nU = oU.installed.get(qU);
+                nU || (nU = new Set, oU.installed.set(qU, nU));
+                nU.add(yU), oU.installedMeshes.add(qU)
+              })(UU, oU, yU, kU, sU.rebuildSingle, pU ? PU : sU.rebuildSingle), kU.material._csmGen = (kU.material._csmGen ?? 0) + 1;
+              const aU = UU._groups.get(yU);
+              aU && !pU && (aU.r = sU.rebuildSingle);
+              UU._renderables.sort(RU), UU._renderableVersion++, UU._materialEpoch++
+            }(UU, oU, yU, nU, hU, TU))).catch((qU => {
+              throw CU(UU, oU, yU, nU, hU, TU) && (oU.error = qU instanceof Error ? qU : new Error("Runtime mesh build failed", {
+                cause: qU
+              })), qU
+            })).finally((() => {
+              mU(), oU.tail === FU && (oU.tail = null), kU?.get(yU) === FU && kU.delete(yU)
+            })).finally((() => {
+              oU.chains.get(nU) === eU && oU.chains.delete(nU)
+            }));
+            return oU.chains.set(nU, eU), ZU.track(eU)
+          },
+          all: () => Promise.all(oU.active).then((() => {})),
+          track: UU => {
+            const yU = UU.finally((() => oU.active.delete(yU)));
+            return oU.active.add(yU), Promise.all(oU.active).then((() => {}))
+          },
+          base: (oU, yU) => {
+            const qU = MU?.get(oU);
+            return qU && qU.XyU.set(UU, yU), qU?.dispatch ?? yU
+          },
+          get w() {
+            return !!oU.tail
+          },
+          pendingDisposers: UU => oU.pendingDisposers.get(UU),
+          holdPendingDisposers: (UU, yU) => DU(oU, UU, yU),
+          releasePendingDisposers: (UU, yU) => VU(oU, UU, yU),
+          reset: qU => {
+            mU(UU, oU, qU), yU._pbrMeshGeomContexts?.delete(qU)
+          },
+          remove: qU => {
+            oU.generations.set(qU, (oU.generations.get(qU) ?? 0) + 1), oU.chains.delete(qU), pU(UU, oU, qU), yU._pbrMeshGeomContexts?.delete(qU)
+          },
+          dropBase: oU => {
+            const yU = MU?.get(oU);
+            yU && (yU.XyU.delete(UU), yU.scenes.delete(UU))
+          },
+          wait: async UU => {
+            const yU = new Set;
+            for (const qU of UU) {
+              const UU = oU.chains.get(qU);
+              UU && yU.add(UU)
+            }
+            await Promise.all(yU)
+          },
+          _e: function() {
+            let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+            if (oU.error) {
+              const yU = oU.error;
+              throw UU && (oU.error = null), yU
+            }
+          },
+          _x: UU => {
+            oU.error = UU instanceof Error ? UU : new Error("Runtime mesh build failed", {
+              cause: UU
+            })
+          },
+          _d: () => oU.Np,
+          exclusive: (UU, yU) => {
+            const qU = [];
+            oU.tail && qU.push(oU.tail);
+            const RU = kU?.get(UU);
+            RU && qU.push(RU);
+            const DU = Promise.all(qU).then(yU),
+              VU = DU.then((() => {}), (() => {}));
+            return oU.tail = VU, (kU ??= new WeakMap).set(UU, VU), VU.then((() => {
+              oU.tail === VU && (oU.tail = null), kU?.get(UU) === VU && kU.delete(UU)
+            })), DU
+          }
+        };
+      return UU._runtimeBuilds = ZU, (UU._beforeRender ??= []).push((() => {
+        ZU._e()
+      })), UU._disposables.push((() => {
+        oU.Np = !0, oU.active.clear();
+        for (const yU of oU.installedMeshes) mU(UU, oU, yU);
+        for (const oU of UU._groups.keys()) MU?.get(oU)?.XyU.delete(UU);
+        UU._runtimeBuilds = void 0, yU._pbrMeshGeomContexts = void 0
+      })), ZU
+    }
+
+    function pU(UU, oU, yU) {
+      const qU = oU.installed.get(yU);
+      if (qU) {
+        for (const oU of qU) MU?.get(oU)?.scenes.get(UU)?.delete(yU);
+        oU.installed.delete(yU), oU.installedMeshes.delete(yU)
+      }
+    }
+
+    function mU(UU, oU, yU) {
+      pU(UU, oU, yU)
+    }
+
+    function CU(UU, oU, yU, qU, RU, DU) {
+      return !oU.Np && oU.generations.get(qU) === DU && UU.meshes.includes(qU) && qU.material === RU && RU._buildGroup === yU
+    }
+
+    function wU(UU, oU, yU, RU) {
+      const DU = UU._meshDisposables.get(yU);
+      if (DU && DU !== RU) {
+        UU._meshDisposables.delete(yU);
+        for (const UU of DU) UU()
+      }
+      if (RU)
+        if (UU.meshes.includes(yU)) UU._meshDisposables.set(yU, RU);
+        else if (oU.Np)
+        for (const qU of RU) qU();
+      else(0, qU.h)(UU.surface.engine, (() => {
+        for (const UU of RU) UU()
+      }));
+      VU(oU, yU, RU)
+    }
+
+    function KU(UU, oU) {
+      if (!oU.Np) return;
+      const yU = UU._disposables.splice(0);
+      for (const qU of yU) qU()
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

@@ -1,624 +1,789 @@
 export const id = 308;
 export const ids = [308];
 export const modules = {
-  43565: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => IV,
-      h: () => SV
+  42911: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => ZU
     });
-    var tV = PV(41666),
-      pV = PV(43358),
-      fV = PV(43544),
-      IV = {};
-    class SV {
-      constructor(VV) {
-        this.attachedToElement = !1, this.attached = {}, this.camera = VV, this.checkInputs = () => {}
-      }
-      add(VV) {
-        const XV = VV.getSimpleName();
-        this.attached[XV] ? tV.d.Warn("camera input of type " + XV + " already exists on camera") : (this.attached[XV] = VV, VV.camera = this.camera, VV.checkInputs && (this.checkInputs = this._addCheckInputs(VV.checkInputs.bind(VV))), this.attachedToElement && VV.attachControl(this.noPreventDefault))
-      }
-      remove(VV) {
-        for (const XV in this.attached) {
-          const PV = this.attached[XV];
-          if (PV === VV) return PV.detachControl(), PV.camera = null, delete this.attached[XV], void this.rebuildInputCheck()
+    var qU = yU(6109);
+    const RU = ["recordings", "videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail"];
+
+    function DU(UU) {
+      return new Promise(((oU, yU) => {
+        UU.onsuccess = () => {
+          oU(UU.result)
+        }, UU.onerror = () => {
+          yU(UU.error)
         }
-      }
-      removeByType(VV) {
-        for (const XV in this.attached) {
-          const PV = this.attached[XV];
-          PV.getClassName() === VV && (PV.detachControl(), PV.camera = null, delete this.attached[XV], this.rebuildInputCheck())
-        }
-      }
-      _addCheckInputs(VV) {
-        const XV = this.checkInputs;
-        return () => {
-          XV(), VV()
-        }
-      }
-      attachInput(VV) {
-        this.attachedToElement && VV.attachControl(this.noPreventDefault)
-      }
-      attachElement() {
-        let VV = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        if (!this.attachedToElement) {
-          VV = !fV.e.ForceAttachControlToAlwaysPreventDefault && VV, this.attachedToElement = !0, this.noPreventDefault = VV;
-          for (const XV in this.attached) this.attached[XV].attachControl(VV)
-        }
-      }
-      detachElement() {
-        let VV = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        for (const XV in this.attached) this.attached[XV].detachControl(), VV && (this.attached[XV].camera = null);
-        this.attachedToElement = !1
-      }
-      rebuildInputCheck() {
-        this.checkInputs = () => {};
-        for (const VV in this.attached) {
-          const XV = this.attached[VV];
-          XV.checkInputs && (this.checkInputs = this._addCheckInputs(XV.checkInputs.bind(XV)))
-        }
-      }
-      clear() {
-        this.attachedToElement && this.detachElement(!0), this.attached = {}, this.attachedToElement = !1, this.checkInputs = () => {}
-      }
-      serialize(VV) {
-        const XV = {};
-        for (const PV in this.attached) {
-          const VV = this.attached[PV],
-            tV = pV.b.Serialize(VV);
-          XV[VV.getClassName()] = tV
-        }
-        VV.inputsmgr = XV
-      }
-      parse(VV) {
-        const XV = VV.inputsmgr;
-        if (XV) {
-          this.clear();
-          for (const VV in XV) {
-            const PV = IV[VV];
-            if (PV) {
-              const tV = XV[VV],
-                fV = pV.b.Parse((() => new PV), tV, null);
-              this.add(fV)
-            }
-          }
-        } else
-          for (const PV in this.attached) {
-            const XV = IV[this.attached[PV].getClassName()];
-            if (XV) {
-              const tV = pV.b.Parse((() => new XV), VV, null);
-              this.remove(this.attached[PV]), this.add(tV)
-            }
-          }
-      }
+      }))
     }
-  },
-  44238: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => sV
-    });
-    var tV = PV(43335),
-      pV = PV(43343),
-      fV = PV(43232),
-      IV = PV(39969),
-      SV = PV(43328),
-      gV = PV(43789),
-      jV = PV(40011),
-      ZV = PV(39997),
-      cV = PV(43358),
-      bV = PV(43171),
-      kV = PV(41666),
-      LV = PV(43377),
-      TV = PV(40790),
-      wV = PV(43426);
-    var nV = PV(43238);
-    let eV = !1;
-    let sV = (() => {
-        var VV;
-        let XV, PV, jV, sV, YV, UV, CV, lV, EV, OV = SV.b,
-          FV = [],
-          KV = [],
-          rV = [],
-          WV = [],
-          dV = [],
-          aV = [],
-          iV = [],
-          zV = [],
-          uV = [],
-          vV = [],
-          DV = [],
-          BV = [],
-          QV = [],
-          oV = [],
-          hV = [];
-        return VV = class extends OV {
-          set boundingBoxSize(VV) {
-            if (this._boundingBoxSize && this._boundingBoxSize.equals(VV)) return;
-            this._boundingBoxSize = VV;
-            const XV = this.xJ();
-            XV && XV.markAllMaterialsAsDirty(1)
-          }
-          get boundingBoxSize() {
-            return this._boundingBoxSize
-          }
-          set rotationY(VV) {
-            this._rotationY = VV, this.setReflectionTextureMatrix(IV.b.RotationY(this._rotationY))
-          }
-          get rotationY() {
-            return this._rotationY
-          }
-          get noMipmap() {
-            return this._noMipmap
-          }
-          get forcedExtension() {
-            return this._forcedExtension
-          }
-          constructor(VV, XV) {
-            let PV, pV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-              fV = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-              SV = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-              jV = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-              cV = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
-              sV = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 5,
-              YV = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
-              UV = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : null,
-              CV = arguments.length > 10 && void 0 !== arguments[10] && arguments[10],
-              lV = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : .8,
-              EV = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : 0,
-              OV = arguments.length > 13 ? arguments[13] : void 0,
-              qV = arguments.length > 14 ? arguments[14] : void 0;
-            super(XV), this._delayedOnLoad = (0, tV.k)(this, FV), this.onLoadObservable = new ZV.b, this.url = (0, tV.k)(this, KV, void 0), this.boundingBoxPosition = ((0, tV.k)(this, rV), (0, tV.k)(this, WV, IV.o.Zero())), this._boundingBoxSize = (0, tV.k)(this, dV), this._rotationY = 0, this._files = (0, tV.k)(this, aV, null), this._forcedExtension = ((0, tV.k)(this, iV), (0, tV.k)(this, zV, null)), this._extensions = ((0, tV.k)(this, uV), (0, tV.k)(this, vV, null)), this._textureMatrix = ((0, tV.k)(this, DV), (0, tV.k)(this, BV, void 0)), this._textureMatrixRefraction = ((0, tV.k)(this, QV), (0, tV.k)(this, oV, new IV.b)), this._format = (0, tV.k)(this, hV), this._buffer = null, eV || (eV = !0, nV.d.prototype._partialLoadFile = function(VV, XV, PV, tV) {
-              let pV = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-              this._loadFile(VV, (VV => {
-                PV[XV] = VV, PV._internalCount++, 6 === PV._internalCount && tV(PV)
-              }), void 0, void 0, !0, ((VV, XV) => {
-                pV && VV && pV(VV.status + " " + VV.statusText, XV)
-              }))
-            }, nV.d.prototype._cascadeLoadFiles = function(VV, XV, PV) {
-              let tV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-              const pV = [];
-              pV._internalCount = 0;
-              for (let fV = 0; fV < 6; fV++) this._partialLoadFile(PV[fV], fV, pV, XV, tV)
-            }, nV.d.prototype._cascadeLoadImgs = function(VV, XV, PV, tV) {
-              let pV = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-                fV = arguments.length > 5 ? arguments[5] : void 0;
-              const IV = [];
-              IV._internalCount = 0;
-              for (let SV = 0; SV < 6; SV++) this._partialLoadImg(tV[SV], SV, IV, VV, XV, PV, pV, fV)
-            }, nV.d.prototype._partialLoadImg = function(VV, XV, PV, tV, pV, fV) {
-              let IV = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
-                SV = arguments.length > 7 ? arguments[7] : void 0;
-              const gV = (0, TV.b)();
-              (0, LV.o)(VV, (VV => {
-                PV[XV] = VV, PV._internalCount++, tV && tV.removePendingData(gV), 6 === PV._internalCount && fV && fV(pV, PV)
-              }), ((VV, XV) => {
-                tV && tV.removePendingData(gV), IV && IV(VV, XV)
-              }), tV ? tV.offlineProvider : null, SV), tV && tV.addPendingData(gV)
-            }, nV.d.prototype.createCubeTextureBase = function(VV, XV, PV, tV) {
-              let pV = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-                fV = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-                IV = arguments.length > 6 ? arguments[6] : void 0,
-                SV = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-                gV = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
-                jV = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
-                ZV = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 0,
-                cV = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : null,
-                LV = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : null,
-                TV = arguments.length > 13 && void 0 !== arguments[13] ? arguments[13] : null,
-                nV = arguments.length > 14 && void 0 !== arguments[14] && arguments[14],
-                eV = arguments.length > 15 && void 0 !== arguments[15] ? arguments[15] : null;
-              const sV = cV || new bV.e(this, 7);
-              sV.isCube = !0, sV.url = VV, sV.generateMipMaps = !tV, sV._lodGenerationScale = jV, sV._lodGenerationOffset = ZV, sV._useSRGBBuffer = !!nV && this._caps.supportSRGBBuffers && (this.version > 1 || this.isWebGPU || !!tV), sV !== cV && (sV.label = VV.substring(0, 60)), this._doNotHandleContextLost || (sV._extension = SV, sV._files = PV, sV._buffer = eV);
-              const YV = VV;
-              this._transformTextureUrl && !cV && (VV = this._transformTextureUrl(VV));
-              const UV = SV ?? function(VV) {
-                  const XV = VV.split("?")[0],
-                    PV = XV.lastIndexOf(".");
-                  return PV > -1 ? XV.substring(PV).toLowerCase() : ""
-                }(VV),
-                CV = (0, wV.c)(UV),
-                lV = (VV, XV) => {
-                  sV.dispose(), fV ? fV(VV, XV) : VV && kV.d.Warn(VV)
-                },
-                EV = (fV, cV) => {
-                  VV === YV ? fV && lV(fV.status + " " + fV.statusText, cV) : (kV.d.Warn(`Failed to load ${VV}, falling back to the ${YV}`), this.createCubeTextureBase(YV, XV, PV, !!tV, pV, lV, IV, SV, gV, jV, ZV, sV, LV, TV, nV, eV))
-                };
-              if (CV) CV.then((tV => {
-                const fV = VV => {
-                  LV && LV(sV, VV), tV.loadCubeData(VV, sV, gV, pV, ((VV, XV) => {
-                    lV(VV, XV)
-                  }))
-                };
-                eV ? fV(eV) : PV && 6 === PV.length ? tV.supportCascades ? this._cascadeLoadFiles(XV, (VV => fV(VV.map((VV => new Uint8Array(VV))))), PV, lV) : lV("Textures type does not support cascades.") : this._loadFile(VV, (VV => fV(new Uint8Array(VV))), void 0, XV ? XV.offlineProvider || null : void 0, !0, EV)
-              }));
-              else {
-                if (!PV || 0 === PV.length) throw new Error("Cannot load cubemap because files were not defined, or the correct loader was not found.");
-                this._cascadeLoadImgs(XV, sV, ((VV, XV) => {
-                  TV && TV(VV, XV)
-                }), PV, lV)
-              }
-              return this._internalTexturesCache.push(sV), sV
-            }), this.name = VV, this.url = VV, this._noMipmap = fV, this.hasAlpha = !1, this.isCube = !0, this._textureMatrix = IV.b.Identity(), this.coordinatesMode = gV.g.CUBIC_MODE;
-            let GV = null;
-            null === pV || Array.isArray(pV) ? (this._noMipmap = fV, this._format = sV, this._createPolynomials = CV, PV = pV, this._loaderOptions = OV, this._useSRGBBuffer = qV, this._lodScale = lV, this._lodOffset = EV) : (PV = pV.extensions ?? null, this._noMipmap = pV.noMipmap ?? !1, SV = pV.files ?? null, GV = pV.buffer ?? null, this._format = pV.format ?? 5, YV = pV.prefiltered ?? !1, UV = pV.forcedExtension ?? null, this._createPolynomials = pV.createPolynomials ?? !1, this._lodScale = pV.lodScale ?? .8, this._lodOffset = pV.lodOffset ?? 0, this._loaderOptions = pV.loaderOptions, this._useSRGBBuffer = pV.useSRGBBuffer, this._sphericalPolynomialTargetSize = pV.sphericalPolynomialTargetSize ?? 0, jV = pV.onLoad ?? null, cV = pV.onError ?? null), (VV || SV) && this.updateURL(VV, UV, jV, YV, cV, PV, this.xJ()?.useDelayedTextureLoading, SV, GV)
-          }
-          getClassName() {
-            return "CubeTexture"
-          }
-          updateURL(VV) {
-            let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-              PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-              tV = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-              pV = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-              fV = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-              IV = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-              SV = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-              gV = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null;
-            this.name && !this.name.startsWith("data:") || (this.name = VV), this.url = VV, XV && (this._forcedExtension = XV);
-            const jV = VV.lastIndexOf("."),
-              ZV = XV || (jV > -1 ? VV.substring(jV).toLowerCase() : ""),
-              cV = 0 === ZV.indexOf(".dds"),
-              bV = 0 === ZV.indexOf(".env"),
-              kV = 0 === ZV.indexOf(".basis");
-            if (bV ? (this.gammaSpace = !1, this._prefiltered = !1, this.anisotropicFilteringLevel = 1) : (this._prefiltered = tV, tV && (this.gammaSpace = !1, this.anisotropicFilteringLevel = 1)), SV) this._files = SV;
-            else if (kV || bV || cV || fV || (fV = ["_px.jpg", "_py.jpg", "_pz.jpg", "_nx.jpg", "_ny.jpg", "_nz.jpg"]), this._files = this._files || [], this._files.length = 0, fV) {
-              for (let XV = 0; XV < fV.length; XV++) this._files.push(VV + fV[XV]);
-              this._extensions = fV
-            }
-            this._buffer = gV, IV ? (this.delayLoadState = 4, this._delayedOnLoad = PV, this._delayedOnError = pV) : this._loadTexture(PV, pV)
-          }
-          delayLoad(VV) {
-            4 === this.delayLoadState && (VV && (this._forcedExtension = VV), this.delayLoadState = 1, this._loadTexture(this._delayedOnLoad, this._delayedOnError))
-          }
-          getReflectionTextureMatrix() {
-            return this._textureMatrix
-          }
-          setReflectionTextureMatrix(VV) {
-            if (VV.updateFlag === this._textureMatrix.updateFlag) return;
-            if (VV.isIdentity() !== this._textureMatrix.isIdentity() && this.xJ()?.markAllMaterialsAsDirty(1, (VV => -1 !== VV.getActiveTextures().indexOf(this))), this._textureMatrix = VV, !this.xJ()?.useRightHandedSystem) return;
-            const XV = IV.l.hL[0],
-              PV = IV.l.Quaternion[0],
-              tV = IV.l.hL[1];
-            this._textureMatrix.decompose(XV, PV, tV), PV.z *= -1, PV.w *= -1, IV.b.ComposeToRef(XV, PV, tV, this._textureMatrixRefraction)
-          }
-          getRefractionTextureMatrix() {
-            return this.xJ()?.useRightHandedSystem ? this._textureMatrixRefraction : this._textureMatrix
-          }
-          _loadTexture() {
-            let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-              XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-            const PV = this.xJ(),
-              tV = this._texture;
-            this._texture = this._getFromCache(this.url, this._noMipmap, void 0, void 0, this._useSRGBBuffer, this.isCube);
-            const pV = () => {
-                this.onLoadObservable.notifyObservers(this), tV && (tV.dispose(), this.xJ()?.markAllMaterialsAsDirty(1)), VV && VV()
-              },
-              IV = (VV, PV) => {
-                this._loadingError = !0, this._errorObject = {
-                  message: VV,
-                  exception: PV
-                }, XV && XV(VV, PV), gV.g.OnTextureLoadErrorObservable.notifyObservers(this)
-              };
-            this._texture ? this._texture.isReady ? fV.b.SetImmediate((() => pV())) : this._texture.onLoadedObservable.add((() => pV())) : (this._prefiltered ? this._texture = this._getEngine().createPrefilteredCubeTexture(this.url, PV, this._lodScale, this._lodOffset, VV, IV, this._format, this._forcedExtension, this._createPolynomials, this._buffer) : this._texture = this._getEngine().createCubeTexture(this.url, PV, this._files, this._noMipmap, VV, IV, this._format, this._forcedExtension, !1, this._lodScale, this._lodOffset, null, this._loaderOptions, !!this._useSRGBBuffer, this._buffer), this._texture?.onLoadedObservable.add((() => this.onLoadObservable.notifyObservers(this))))
-          }
-          clone() {
-            let XV = 0;
-            const PV = this.irradianceTexture,
-              tV = cV.b.Clone((() => {
-                const PV = new VV(this.url, this.xJ() || this._getEngine(), this._extensions, this._noMipmap, this._files);
-                return XV = PV.uniqueId, PV
-              }), this);
-            return tV.uniqueId = XV, PV && !this.irradianceTexture && (this.irradianceTexture = PV), tV
-          }
-        }, (() => {
-          const fV = "function" === typeof Symbol && Symbol.metadata ? Object.create(OV[Symbol.metadata] ?? null) : void 0;
-          XV = [(0, pV.K)()], PV = [(0, pV.G)()], jV = [(0, pV.G)()], sV = [(0, pV.K)("rotationY")], YV = [(0, pV.K)("files")], UV = [(0, pV.K)("forcedExtension")], CV = [(0, pV.K)("extensions")], lV = [(0, pV.v)("textureMatrix")], EV = [(0, pV.v)("textureMatrixRefraction")], (0, tV.j)(VV, null, jV, {
-            kind: "getter",
-            name: "boundingBoxSize",
-            static: !1,
-            private: !1,
-            access: {
-              has: VV => "boundingBoxSize" in VV,
-              get: VV => VV.boundingBoxSize
-            },
-            metadata: fV
-          }, null, FV), (0, tV.j)(VV, null, sV, {
-            kind: "setter",
-            name: "rotationY",
-            static: !1,
-            private: !1,
-            access: {
-              has: VV => "rotationY" in VV,
-              set: (VV, XV) => {
-                VV.rotationY = XV
-              }
-            },
-            metadata: fV
-          }, null, FV), (0, tV.j)(null, null, XV, {
-            kind: "field",
-            name: "url",
-            static: !1,
-            private: !1,
-            access: {
-              has: VV => "url" in VV,
-              get: VV => VV.url,
-              set: (VV, XV) => {
-                VV.url = XV
-              }
-            },
-            metadata: fV
-          }, KV, rV), (0, tV.j)(null, null, PV, {
-            kind: "field",
-            name: "boundingBoxPosition",
-            static: !1,
-            private: !1,
-            access: {
-              has: VV => "boundingBoxPosition" in VV,
-              get: VV => VV.boundingBoxPosition,
-              set: (VV, XV) => {
-                VV.boundingBoxPosition = XV
-              }
-            },
-            metadata: fV
-          }, WV, dV), (0, tV.j)(null, null, YV, {
-            kind: "field",
-            name: "_files",
-            static: !1,
-            private: !1,
-            access: {
-              has: VV => "_files" in VV,
-              get: VV => VV._files,
-              set: (VV, XV) => {
-                VV._files = XV
-              }
-            },
-            metadata: fV
-          }, aV, iV), (0, tV.j)(null, null, UV, {
-            kind: "field",
-            name: "_forcedExtension",
-            static: !1,
-            private: !1,
-            access: {
-              has: VV => "_forcedExtension" in VV,
-              get: VV => VV._forcedExtension,
-              set: (VV, XV) => {
-                VV._forcedExtension = XV
-              }
-            },
-            metadata: fV
-          }, zV, uV), (0, tV.j)(null, null, CV, {
-            kind: "field",
-            name: "_extensions",
-            static: !1,
-            private: !1,
-            access: {
-              has: VV => "_extensions" in VV,
-              get: VV => VV._extensions,
-              set: (VV, XV) => {
-                VV._extensions = XV
-              }
-            },
-            metadata: fV
-          }, vV, DV), (0, tV.j)(null, null, lV, {
-            kind: "field",
-            name: "_textureMatrix",
-            static: !1,
-            private: !1,
-            access: {
-              has: VV => "_textureMatrix" in VV,
-              get: VV => VV._textureMatrix,
-              set: (VV, XV) => {
-                VV._textureMatrix = XV
-              }
-            },
-            metadata: fV
-          }, BV, QV), (0, tV.j)(null, null, EV, {
-            kind: "field",
-            name: "_textureMatrixRefraction",
-            static: !1,
-            private: !1,
-            access: {
-              has: VV => "_textureMatrixRefraction" in VV,
-              get: VV => VV._textureMatrixRefraction,
-              set: (VV, XV) => {
-                VV._textureMatrixRefraction = XV
-              }
-            },
-            metadata: fV
-          }, oV, hV), fV && Object.defineProperty(VV, Symbol.metadata, {
-            enumerable: !0,
-            configurable: !0,
-            writable: !0,
-            value: fV
+
+    function VU(UU) {
+      return new Promise(((oU, yU) => {
+        UU.oncomplete = () => {
+          oU()
+        }, UU.onerror = () => {
+          yU(UU.error)
+        }, UU.onabort = () => {
+          var oU;
+          yU(null !== (oU = UU.error) && void 0 !== oU ? oU : new Error("IndexedDB transaction aborted"))
+        }
+      }))
+    }
+
+    function kU(UU) {
+      return IDBKeyRange.bound([UU], [UU, []])
+    }
+
+    function MU(UU, oU) {
+      return IDBKeyRange.bound([UU, oU], [UU, oU, []])
+    }
+    class ZU {
+      constructor() {
+        this.db = null, this.opening = null, this.failed = !1, this.tailRecordings = new Set
+      }
+      get working() {
+        return !this.failed
+      }
+      static get supported() {
+        try {
+          return "undefined" !== typeof indexedDB
+        } catch {
+          return !1
+        }
+      }
+      putRecording(UU) {
+        this.write(["recordings"], (oU => {
+          oU.objectStore("recordings").put(UU)
+        }))
+      }
+      putVideoSequence(UU, oU, yU) {
+        this.write(["recordings", "videoSequences"], (qU => {
+          qU.objectStore("recordings").put(UU), qU.objectStore("videoSequences").put({
+            recordingId: UU.recordingId,
+            segmentId: oU,
+            sequence: yU
           })
-        })(), VV
-      })(),
-      YV = !1;
+        }))
+      }
+      appendVideo(UU, oU) {
+        this.write(["videoHeaders", "videoChunks"], (yU => {
+          yU.objectStore("videoHeaders").put(UU);
+          const qU = yU.objectStore("videoChunks");
+          for (const UU of oU) qU.put(UU)
+        }))
+      }
+      putVideoProgress(UU, oU) {
+        this.write(["videoProgress", "videoChunks"], (yU => {
+          if (yU.objectStore("videoProgress").put(UU), oU > 0) {
+            const {
+              recordingId: qU,
+              segmentId: RU
+            } = UU;
+            yU.objectStore("videoChunks").delete(IDBKeyRange.bound([qU, RU, 0], [qU, RU, oU], !1, !0))
+          }
+        }))
+      }
+      removeVideoChunks(UU, oU) {
+        this.write(["videoChunks"], (yU => {
+          yU.objectStore("videoChunks").delete(MU(UU, oU))
+        }))
+      }
+      removeVideo(UU, oU) {
+        this.write(["videoHeaders", "videoChunks", "videoSequences", "videoProgress"], (yU => {
+          yU.objectStore("videoHeaders").delete([UU, oU]), yU.objectStore("videoChunks").delete(MU(UU, oU)), yU.objectStore("videoSequences").delete([UU, oU]), yU.objectStore("videoProgress").delete([UU, oU])
+        }))
+      }
+      putTelemetry(UU) {
+        this.write(["telemetry"], (oU => {
+          oU.objectStore("telemetry").put(UU)
+        }))
+      }
+      removeTelemetry(UU, oU) {
+        this.write(["telemetry"], (yU => {
+          yU.objectStore("telemetry").delete([UU, oU])
+        }))
+      }
+      putDom(UU) {
+        this.write(["dom"], (oU => {
+          oU.objectStore("dom").put(UU)
+        }))
+      }
+      queueDom(UU, oU, yU) {
+        this.write(["recordings", "dom", "domTail"], (qU => {
+          qU.objectStore("recordings").put(UU), qU.objectStore("dom").put(oU), qU.objectStore("domTail").delete(MU(oU.recordingId, yU))
+        }), (qU => {
+          console.warn(`Session replay couldn't journal page recording chunk ${oU.sequence}; a closing tab may lose it.`, qU), this.write(["recordings", "domTail"], (qU => {
+            qU.objectStore("recordings").put(UU), qU.objectStore("domTail").delete(MU(oU.recordingId, yU))
+          }))
+        }))
+      }
+      putDomTail(UU) {
+        this.tailRecordings.add(UU.recordingId), this.write(["domTail"], (oU => {
+          oU.objectStore("domTail").put(UU)
+        }))
+      }
+      removeDomTail(UU, oU) {
+        this.write(["domTail"], (yU => {
+          yU.objectStore("domTail").delete(MU(UU, oU))
+        }))
+      }
+      removeDom(UU, oU) {
+        this.write(["dom"], (yU => {
+          yU.objectStore("dom").delete([UU, oU])
+        }))
+      }
+      async listRecordings() {
+        const UU = await this.open();
+        return await DU(UU.transaction("recordings", "readonly").objectStore("recordings").getAll())
+      }
+      async read(UU) {
+        const oU = (await this.open()).transaction(["videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail"], "readonly"),
+          yU = kU(UU.recordingId),
+          qU = UU => DU(oU.objectStore(UU).getAll(yU)),
+          [RU, VU, MU, ZU, nU, TU, hU] = await Promise.all([qU("videoHeaders"), qU("videoChunks"), qU("videoSequences"), qU("videoProgress"), qU("telemetry"), qU("dom"), qU("domTail")]);
+        return {
+          recording: UU,
+          telemetry: nU,
+          dom: TU,
+          domTails: hU,
+          video: RU.map((UU => {
+            var oU, yU, qU;
+            return {
+              header: UU,
+              sequence: null !== (oU = null === (yU = MU.find((oU => oU.segmentId === UU.segmentId))) || void 0 === yU ? void 0 : yU.sequence) && void 0 !== oU ? oU : null,
+              progress: null !== (qU = ZU.find((oU => oU.segmentId === UU.segmentId))) && void 0 !== qU ? qU : null,
+              chunks: VU.filter((oU => oU.segmentId === UU.segmentId))
+            }
+          }))
+        }
+      }
+      async deleteRecording(UU) {
+        const oU = (await this.open()).transaction([...RU], "readwrite");
+        oU.objectStore("recordings").delete(UU);
+        for (const yU of RU.slice(1)) oU.objectStore(yU).delete(kU(UU));
+        await VU(oU)
+      }
+      async forgetSent(UU, oU) {
+        const yU = (await this.open()).transaction([...RU], "readwrite"),
+          {
+            recordingId: qU
+          } = UU;
+        yU.objectStore("recordings").put(UU);
+        for (const RU of oU.videoSegmentIds) yU.objectStore("videoHeaders").delete([qU, RU]), yU.objectStore("videoChunks").delete(MU(qU, RU)), yU.objectStore("videoSequences").delete([qU, RU]), yU.objectStore("videoProgress").delete([qU, RU]);
+        for (const RU of oU.telemetrySequences) yU.objectStore("telemetry").delete([qU, RU]);
+        for (const RU of oU.domSequences) yU.objectStore("dom").delete([qU, RU]);
+        for (const RU of oU.domTailChunks) yU.objectStore("domTail").delete(MU(qU, RU));
+        await VU(yU)
+      }
+      write(UU, oU) {
+        let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : UU => {
+          this.fail(UU)
+        };
+        if (this.failed) return;
+        const qU = qU => {
+          try {
+            var RU;
+            const DU = qU.transaction(UU, "readwrite");
+            oU(DU), null === (RU = DU.commit) || void 0 === RU || RU.call(DU), VU(DU).catch(yU)
+          } catch (DU) {
+            yU(DU)
+          }
+        };
+        null === this.db ? this.open().then(qU, (UU => {
+          this.fail(UU)
+        })) : qU(this.db)
+      }
+      fail(UU) {
+        this.failed || (this.failed = !0, console.warn("Session replay can't keep its upload journal; what a closing tab leaves unsent will be lost.", UU), this.dropTails())
+      }
+      dropTails() {
+        if (null === this.db || 0 === this.tailRecordings.size) return;
+        const UU = UU => {
+          console.warn("Session replay couldn't drop its page recording tails from its upload journal.", UU)
+        };
+        try {
+          const oU = this.db.transaction(["domTail"], "readwrite");
+          for (const UU of this.tailRecordings) oU.objectStore("domTail").delete(kU(UU));
+          VU(oU).catch(UU)
+        } catch (oU) {
+          UU(oU)
+        }
+      }
+      open() {
+        return this.opening ??= new Promise(((UU, oU) => {
+          const yU = indexedDB.open(qU.i, 4);
+          yU.onupgradeneeded = UU => {
+            const oU = yU.result;
+            UU.oldVersion < 1 && (oU.createObjectStore("recordings", {
+              keyPath: "recordingId"
+            }), oU.createObjectStore("videoHeaders", {
+              keyPath: ["recordingId", "segmentId"]
+            }), oU.createObjectStore("videoChunks", {
+              keyPath: ["recordingId", "segmentId", "index"]
+            }), oU.createObjectStore("videoSequences", {
+              keyPath: ["recordingId", "segmentId"]
+            }), oU.createObjectStore("telemetry", {
+              keyPath: ["recordingId", "sequence"]
+            })), UU.oldVersion < 2 && oU.createObjectStore("videoProgress", {
+              keyPath: ["recordingId", "segmentId"]
+            }), UU.oldVersion < 3 && oU.createObjectStore("dom", {
+              keyPath: ["recordingId", "sequence"]
+            }), oU.createObjectStore("domTail", {
+              keyPath: ["recordingId", "chunkIndex", "fromChar"]
+            })
+          };
+          let RU = !1;
+          yU.onblocked = () => {
+            RU = !0, oU(new Error("An older tab holds the upload journal at an earlier version"))
+          }, yU.onsuccess = () => {
+            RU ? yU.result.close() : (this.db = yU.result, this.db.onversionchange = () => {
+              var UU;
+              this.dropTails(), null === (UU = this.db) || void 0 === UU || UU.close(), this.db = null, this.opening = null
+            }, UU(yU.result))
+          }, yU.onerror = () => {
+            oU(yU.error)
+          }
+        })), this.opening
+      }
+    }
+  },
+  42888: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => MU,
+      h: () => DU,
+      j: () => kU
+    });
+    var qU = yU(42875);
+    const RU = new TextEncoder;
 
-    function UV(VV, XV, PV) {
-      let tV = "";
-      for (const pV of VV) tV += pV;
-      return new sV(tV, XV, null, PV, VV)
+    function DU(UU, oU) {
+      return new Blob([RU.encode(`${JSON.stringify(UU)}\n`), oU], {
+        type: "text/plain"
+      })
+    }
+    class VU {
+      constructor(UU, oU) {
+        let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
+        this.token = UU, this.relay = oU, this.nowMs = yU, this.refused = !1, this.skipUntilMs = 0
+      }
+      async send(UU, oU, yU, RU, VU) {
+        if (this.goesDirect(oU, yU)) return null;
+        const kU = DU({
+            token: this.token,
+            contentType: yU,
+            target: UU
+          }, oU),
+          MU = {
+            method: "POST",
+            headers: {
+              "Content-Type": "text/plain"
+            },
+            body: kU,
+            signal: RU
+          };
+        let ZU;
+        try {
+          const UU = oU.byteLength <= qU.b ? await qU.d.fetch(this.relay.url, MU, kU.size, yU) : await fetch(this.relay.url, MU);
+          if (!UU.ok) throw new Error(`HTTP ${UU.status}`);
+          if (ZU = await UU.json(), "refused" !== ZU.outcome && ("forwarded" !== ZU.outcome || !Number.isInteger(ZU.status))) throw new Error(`Unexpected relay answer ${JSON.stringify(ZU)}`)
+        } catch (nU) {
+          if (!0 === (null === VU || void 0 === VU ? void 0 : VU.aborted)) throw nU;
+          return console.warn("Session replay couldn't relay an upload through the part joiner; uploading straight to storage.", nU), this.skipUntilMs = this.nowMs() + 12e4, null
+        }
+        return "refused" === ZU.outcome ? (console.info(`Session replay's part joiner refused to relay (${ZU.reason}); uploading straight to storage.`), this.refused = !0, null) : ZU.status
+      }
+      beacon(UU, oU, yU, qU) {
+        if (this.goesDirect(oU, yU)) return null;
+        const RU = DU({
+          token: this.token,
+          contentType: yU,
+          target: UU
+        }, oU);
+        return qU.sendUploadBeacon(this.relay.url, RU, RU.size)
+      }
+      goesDirect(UU, oU) {
+        return this.refused || this.nowMs() < this.skipUntilMs || UU.byteLength > this.relay.maxBytes || "video/mp4" === oU
+      }
     }
 
-    function CV(VV, XV) {
-      let PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-        tV = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-      const pV = XV.useDelayedTextureLoading;
-      XV.useDelayedTextureLoading = !1;
-      const fV = new sV(VV, XV, null, !1, null, null, null, void 0, !0, PV, tV);
-      return XV.useDelayedTextureLoading = pV, fV
+    function kU(UU) {
+      return void 0 === (null === UU || void 0 === UU ? void 0 : UU.relay) ? null : new VU(UU.token, UU.relay)
+    }
+    class MU {
+      constructor() {
+        this.relays = new Map
+      }
+      for (UU) {
+        let oU = this.relays.get(UU.recordingId);
+        return void 0 === oU && (oU = kU(UU.partJoiner), this.relays.set(UU.recordingId, oU)), oU
+      }
+    }
+  },
+  42899: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => pU,
+      e: () => PU,
+      i: () => MU
+    });
+    var qU = yU(42875),
+      RU = yU(1460),
+      DU = yU(42894);
+    const VU = 1024;
+
+    function kU(UU) {
+      return 6e4 + Math.ceil(UU / 16384 * 1e3)
     }
 
-    function lV(VV, XV, PV) {
-      const tV = cV.b.Parse((() => {
-        let tV = !1;
-        return VV.prefiltered && (tV = VV.prefiltered), new sV(PV + (VV.url ?? VV.name), XV, VV.extensions, !1, VV.files || null, null, null, void 0, tV, VV.forcedExtension)
-      }), VV, XV);
-      if (VV.boundingBoxPosition && (tV.boundingBoxPosition = IV.o.FromArray(VV.boundingBoxPosition)), VV.boundingBoxSize && (tV.boundingBoxSize = IV.o.FromArray(VV.boundingBoxSize)), VV.animations)
-        for (let pV = 0; pV < VV.animations.length; pV++) {
-          const XV = VV.animations[pV],
-            PV = (0, jV.d)("BABYLON.Animation");
-          PV && tV.animations.push(PV.Parse(XV))
-        }
-      return tV
-    }
-    YV || (YV = !0, sV.CreateFromImages = UV, sV.CreateFromPrefilteredData = CV, sV.Parse = lV, gV.g._CubeTextureParser = lV, (0, jV.g)("BABYLON.CubeTexture", sV))
-  },
-  44273: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => jV
-    });
-    var tV = PV(41666),
-      pV = PV(43789),
-      fV = PV(43274),
-      IV = PV(43178),
-      SV = PV(43171);
-    let gV = !1;
-    class jV extends pV.g {
-      constructor(VV, XV, PV) {
-        let tV = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          jV = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3,
-          ZV = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 5,
-          cV = arguments.length > 6 ? arguments[6] : void 0;
-        const bV = !PV || PV._isScene;
-        super(null, bV ? PV : PV?.RT, bV ? !tV : PV, cV, jV, void 0, void 0, void 0, void 0, ZV), gV || (gV = !0, IV.ThinEngine.prototype.createDynamicTexture = function(VV, XV, PV, tV) {
-          const pV = new SV.e(this, 4);
-          return pV.baseWidth = VV, pV.baseHeight = XV, PV && (VV = this.needPOTTextures ? (0, fV.c)(VV, this._caps.maxTextureSize) : VV, XV = this.needPOTTextures ? (0, fV.c)(XV, this._caps.maxTextureSize) : XV), pV.width = VV, pV.height = XV, pV.isReady = !1, pV.generateMipMaps = PV, pV.samplingMode = tV, this.updateTextureSamplingMode(tV, pV), this._internalTexturesCache.push(pV), pV
-        }, IV.ThinEngine.prototype.updateDynamicTexture = function(VV, XV, PV) {
-          let tV = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-            pV = arguments.length > 4 ? arguments[4] : void 0,
-            fV = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-          if (!VV) return;
-          const IV = this._gl,
-            SV = IV.TEXTURE_2D,
-            gV = this._bindTextureDirectly(SV, VV, !0, fV);
-          this._unpackFlipY(void 0 === PV ? VV.invertY : PV), tV && IV.pixelStorei(IV.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 1);
-          const jV = this._getWebGLTextureType(VV.type),
-            ZV = this._getInternalFormat(pV || VV.format),
-            cV = this._getRGBABufferInternalSizedFormat(VV.type, ZV);
-          IV.texImage2D(SV, 0, cV, ZV, jV, XV), VV.generateMipMaps && IV.generateMipmap(SV), gV || this._bindTextureDirectly(SV, null), tV && IV.pixelStorei(IV.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 0), pV && (VV.format = pV), VV._dynamicTextureSource = XV, VV._premulAlpha = tV, VV.invertY = PV || !1, VV.isReady = !0
-        }), this.name = VV, this.wrapU = pV.g.CLAMP_ADDRESSMODE, this.wrapV = pV.g.CLAMP_ADDRESSMODE, this._generateMipMaps = tV;
-        const kV = this._getEngine();
-        if (!kV) return;
-        if (XV.getContext) this._canvas = XV, this._ownCanvas = !1, this._texture = kV.createDynamicTexture(this._canvas.width, this._canvas.height, tV, jV);
-        else {
-          this._canvas = kV.createCanvas(1, 1), this._ownCanvas = !0;
-          const VV = XV;
-          VV.width || 0 === VV.width ? this._texture = kV.createDynamicTexture(VV.width, VV.height, tV, jV) : this._texture = kV.createDynamicTexture(XV, XV, tV, jV)
-        }
-        const LV = this.getSize();
-        this._canvas.width !== LV.width && (this._canvas.width = LV.width), this._canvas.height !== LV.height && (this._canvas.height = LV.height), this._context = this._canvas.getContext("2d")
-      }
-      getClassName() {
-        return "DynamicTexture"
-      }
-      get canRescale() {
-        return !0
-      }
-      _recreate(VV) {
-        this._canvas.width = VV.width, this._canvas.height = VV.height, this.releaseInternalTexture(), this._texture = this._getEngine().createDynamicTexture(VV.width, VV.height, this._generateMipMaps, this.samplingMode)
-      }
-      scale(VV) {
-        const XV = this.getSize();
-        XV.width *= VV, XV.height *= VV, this._recreate(XV)
-      }
-      scaleTo(VV, XV) {
-        const PV = this.getSize();
-        PV.width = VV, PV.height = XV, this._recreate(PV)
-      }
-      getContext() {
-        return this._context
-      }
-      clear(VV) {
-        const XV = this.getSize();
-        VV && (this._context.fillStyle = VV), this._context.clearRect(0, 0, XV.width, XV.height)
-      }
-      update(VV) {
-        let XV = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          PV = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        this._texture && this._getEngine().updateDynamicTexture(this._texture, this._canvas, void 0 === VV || VV, XV, this._format || void 0, void 0, PV)
-      }
-      drawText(VV, XV, PV, tV, pV, fV, IV) {
-        let SV = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7];
-        const gV = this.getSize();
-        if (fV && (this._context.fillStyle = fV, this._context.fillRect(0, 0, gV.width, gV.height)), this._context.font = tV, null === XV || void 0 === XV) {
-          const PV = this._context.measureText(VV);
-          XV = (gV.width - PV.width) / 2
-        }
-        if (null === PV || void 0 === PV) {
-          const VV = parseInt(tV.replace(/\D/g, ""));
-          PV = gV.height / 2 + VV / 3.65
-        }
-        this._context.fillStyle = pV || "", this._context.fillText(VV, XV, PV), SV && this.update(IV)
-      }
-      dispose() {
-        super.dispose(), this._ownCanvas && this._canvas?.remove?.(), this._canvas = null, this._context = null
-      }
-      clone() {
-        const VV = this.xJ();
-        if (!VV) return this;
-        const XV = this.getSize(),
-          PV = new jV(this.name, XV, VV, this._generateMipMaps);
-        return PV.hasAlpha = this.hasAlpha, PV.level = this.level, PV.wrapU = this.wrapU, PV.wrapV = this.wrapV, PV
-      }
-      serialize() {
-        const VV = this.xJ();
-        VV && !VV.isReady() && tV.d.Warn("The scene must be ready before serializing the dynamic texture");
-        const XV = super.serialize();
-        return jV._IsCanvasElement(this._canvas) && (XV.base64String = this._canvas.toDataURL()), XV.invertY = this._invertY, XV.samplingMode = this.samplingMode, XV
-      }
-      static _IsCanvasElement(VV) {
-        return void 0 !== VV.toDataURL
-      }
-      _rebuild() {
-        this.update()
+    function MU(UU, oU, yU) {
+      const RU = new FormData;
+      let DU = oU.byteLength + VU;
+      for (const [VU, kU] of Object.entries(UU.fields)) RU.append(VU, kU), DU += (0, qU.f)(VU) + (0, qU.f)(kU);
+      return RU.append("file", new Blob([oU], {
+        type: yU
+      })), {
+        form: RU,
+        byteLength: DU
       }
     }
-  },
-  44247: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => pV
-    });
-    var tV = PV(43789);
-    class pV extends tV.g {
-      get depth() {
-        return this._depth
+
+    function ZU(UU, oU, yU) {
+      return new DU.e(`Segment ${UU} failed with ${oU}${null===yU?"":` (${yU})`}`, oU, yU)
+    }
+
+    function nU(UU) {
+      if (UU < 200 || UU > 299) throw ZU("POST", UU, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
+    }
+
+    function TU(UU, oU) {
+      if ((UU < 200 || UU > 299) && (!oU || 412 !== UU)) throw ZU("PUT", UU, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
+    }
+    async function hU(UU) {
+      var oU, yU;
+      if (UU.ok) return null;
+      let qU;
+      try {
+        qU = await UU.text()
+      } catch (RU) {
+        return console.warn("Session replay couldn't read storage's error answer", RU), null
       }
-      constructor(VV, XV, PV, pV, fV, IV) {
-        let SV = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
-          gV = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
-          jV = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : tV.g.TRILINEAR_SAMPLINGMODE,
-          ZV = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
-          cV = arguments.length > 10 ? arguments[10] : void 0,
-          bV = arguments.length > 11 ? arguments[11] : void 0;
-        super(null, IV, !SV, gV), this.format = fV, this._texture = IV.QL().createRawTexture2DArray(VV, XV, PV, pV, fV, SV, gV, jV, null, ZV, cV ?? 0, bV), this._depth = pV, this.is2DArray = !0
+      return null !== (oU = null === (yU = /<Code>([^<]+)<\/Code>/.exec(qU)) || void 0 === yU ? void 0 : yU[1]) && void 0 !== oU ? oU : null
+    }
+    class PU {
+      constructor(UU) {
+        var oU;
+        let yU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this.segmentUploadUrl = UU, this.deadline = void 0, this.relay = void 0, this.deadline = yU.deadline, this.relay = null !== (oU = yU.relay) && void 0 !== oU ? oU : null
       }
-      update(VV) {
-        this.updateMipLevel(VV, 0)
+      requestPutUrl(UU) {
+        return this.presign(UU)
       }
-      updateMipLevel(VV, XV) {
-        this._texture && this._getEngine().updateRawTexture2DArray(this._texture, VV, this._texture.format, this._texture.invertY, null, this._texture.type, XV)
+      requestPostTargets(UU) {
+        return this.presign(UU)
       }
-      static CreateRGBATexture(VV, XV, PV, tV, fV) {
-        return new pV(VV, XV, PV, tV, 5, fV, !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5], arguments.length > 6 && void 0 !== arguments[6] && arguments[6], arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 3, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0)
+      async presign(UU) {
+        const oU = await fetch(this.segmentUploadUrl, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify(UU),
+          signal: this.signal(6e4)
+        });
+        if (!oU.ok) throw new DU.e(`Segment presign failed with ${oU.status}`, oU.status);
+        return await oU.json()
+      }
+      async put(UU, oU, yU, RU) {
+        const DU = await this.sendThroughRelay({
+          method: "PUT",
+          url: UU,
+          ifNoneMatch: RU
+        }, oU, yU);
+        if (null !== DU) return void TU(DU, RU);
+        const VU = {
+            method: "PUT",
+            headers: {
+              "Content-Type": yU,
+              ...RU ? {
+                "If-None-Match": "*"
+              } : {}
+            },
+            body: oU,
+            signal: this.signal(kU(oU.byteLength))
+          },
+          MU = oU.byteLength <= qU.b ? await qU.d.fetch(UU, VU, oU.byteLength, yU) : await fetch(UU, VU);
+        TU(MU.status, RU, await hU(MU))
+      }
+      async post(UU, oU, yU) {
+        const RU = await this.sendThroughRelay({
+          method: "POST",
+          url: UU.url,
+          fields: UU.fields
+        }, oU, yU);
+        if (null !== RU) return void nU(RU);
+        const {
+          form: DU,
+          byteLength: VU
+        } = MU(UU, oU, yU), ZU = {
+          method: "POST",
+          body: DU,
+          signal: this.signal(kU(VU))
+        }, TU = VU <= qU.b ? await qU.d.fetch(UU.url, ZU, VU, yU) : await fetch(UU.url, ZU);
+        nU(TU.status, await hU(TU))
+      }
+      async sendThroughRelay(UU, oU, yU) {
+        return null === this.relay ? null : await this.relay.send(UU, oU, yU, this.signal(kU(oU.byteLength)), this.deadline)
+      }
+      signal(UU) {
+        const oU = (0, RU.y)(UU);
+        return void 0 === this.deadline ? oU : (0, RU.q)([this.deadline, oU])
+      }
+    }
+    class pU {
+      async requestPutUrl(UU) {
+        return {
+          uploadUrl: "",
+          ifNoneMatch: !1
+        }
+      }
+      async requestPostTargets(UU) {
+        return {
+          targets: Array.from({
+            length: UU.parts.count
+          }, (() => ({
+            url: "",
+            fields: {}
+          }))),
+          expiresInSecs: 900
+        }
+      }
+      put() {
+        return Promise.resolve()
+      }
+      post() {
+        return Promise.resolve()
       }
     }
   },
-  44245: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => tV.c
+  42853: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => VU
     });
-    var tV = PV(43675);
-    (0, tV.d)()
+    var qU = yU(38577),
+      RU = yU.n(qU);
+
+    function DU() {
+      return RU()('(()=>{var UU={11:(UU,oU,yU)=>{function qU(){return"object"===typeof process&&"object"===typeof process.versions&&"undefined"!==typeof process.versions.node}function RU(UU){return UU instanceof Uint8Array&&(!qU()||!Buffer.isBuffer(UU))}function DU(UU){return UU instanceof ArrayBuffer}function VU(UU){return!!qU()&&Buffer.isBuffer(UU)}var kU=yU(19).d,MU=yU(27).b,ZU="Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";oU.e=function(UU){if(!RU(UU)&&!DU(UU)&&!VU(UU))throw new TypeError(ZU);var oU=!1,yU=!1;RU(UU)?oU=!0:DU(UU)&&(yU=!0,UU=new Uint8Array(UU));var qU,kU,nU,TU=new MU(UU),hU=TU.maxCompressedLength();if(oU?(qU=new Uint8Array(hU),nU=TU.compressToBuffer(qU)):yU?(qU=new ArrayBuffer(hU),kU=new Uint8Array(qU),nU=TU.compressToBuffer(kU)):(qU=Buffer.alloc(hU),nU=TU.compressToBuffer(qU)),!qU.slice){var PU=new Uint8Array(Array.prototype.slice.call(qU,0,nU));if(oU)return PU;if(yU)return PU.buffer;throw new Error("Not implemented")}return qU.slice(0,nU)}},27:(UU,oU)=>{var yU=new Array(15);function qU(UU,oU){return 506832829*UU>>>oU}function RU(UU,oU){return UU[oU]+(UU[oU+1]<<8)+(UU[oU+2]<<16)+(UU[oU+3]<<24)}function DU(UU,oU,yU){return UU[oU]===UU[yU]&&UU[oU+1]===UU[yU+1]&&UU[oU+2]===UU[yU+2]&&UU[oU+3]===UU[yU+3]}function VU(UU,oU,yU,qU,RU){return yU<=60?(qU[RU]=yU-1<<2,RU+=1):yU<256?(qU[RU]=240,qU[RU+1]=yU-1,RU+=2):(qU[RU]=244,qU[RU+1]=yU-1&255,qU[RU+2]=yU-1>>>8,RU+=3),function(UU,oU,yU,qU,RU){var DU;for(DU=0;DU<RU;DU++)yU[qU+DU]=UU[oU+DU]}(UU,oU,qU,RU,yU),RU+yU}function kU(UU,oU,yU,qU){return qU<12&&yU<2048?(UU[oU]=1+(qU-4<<2)+(yU>>>8<<5),UU[oU+1]=255&yU,oU+2):(UU[oU]=2+(qU-1<<2),UU[oU+1]=255&yU,UU[oU+2]=yU>>>8,oU+3)}function MU(UU,oU,yU,qU){for(;qU>=68;)oU=kU(UU,oU,yU,64),qU-=64;return qU>64&&(oU=kU(UU,oU,yU,60),qU-=60),kU(UU,oU,yU,qU)}function ZU(UU,oU,kU,ZU,nU){for(var TU=1;1<<TU<=kU&&TU<=14;)TU+=1;var hU=32-(TU-=1);"undefined"===typeof yU[TU]&&(yU[TU]=new Uint16Array(1<<TU));var PU,pU=yU[TU];for(PU=0;PU<pU.length;PU++)pU[PU]=0;var mU,CU,wU,KU,FU,eU,lU,sU,rU,aU,OU=oU+kU,JU=oU,GU=oU,YU=!0;if(kU>=15)for(mU=OU-15,wU=qU(RU(UU,oU+=1),hU);YU;){eU=32,KU=oU;do{if(CU=wU,lU=eU>>>5,eU+=1,KU=(oU=KU)+lU,oU>mU){YU=!1;break}wU=qU(RU(UU,KU),hU),FU=JU+pU[CU],pU[CU]=oU-JU}while(!DU(UU,oU,FU));if(!YU)break;nU=VU(UU,GU,oU-GU,ZU,nU);do{for(sU=oU,rU=4;oU+rU<OU&&UU[oU+rU]===UU[FU+rU];)rU+=1;if(oU+=rU,nU=MU(ZU,nU,sU-FU,rU),GU=oU,oU>=mU){YU=!1;break}pU[qU(RU(UU,oU-1),hU)]=oU-1-JU,FU=JU+pU[aU=qU(RU(UU,oU),hU)],pU[aU]=oU-JU}while(DU(UU,oU,FU));if(!YU)break;wU=qU(RU(UU,oU+=1),hU)}return GU<OU&&(nU=VU(UU,GU,OU-GU,ZU,nU)),nU}function nU(UU){this.array=UU}nU.prototype.maxCompressedLength=function(){var UU=this.array.length;return 32+UU+Math.floor(UU/6)},nU.prototype.compressToBuffer=function(UU){var oU,yU=this.array,qU=yU.length,RU=0,DU=0;for(DU=function(UU,oU,yU){do{oU[yU]=127&UU,(UU>>>=7)>0&&(oU[yU]+=128),yU+=1}while(UU>0);return yU}(qU,UU,DU);RU<qU;)DU=ZU(yU,RU,oU=Math.min(qU-RU,65536),UU,DU),RU+=oU;return DU},oU.b=nU},19:(UU,oU)=>{var yU=[0,255,65535,16777215,4294967295];function qU(UU,oU,yU,qU,RU){var DU;for(DU=0;DU<RU;DU++)yU[qU+DU]=UU[oU+DU]}function RU(UU,oU,yU,qU){var RU;for(RU=0;RU<qU;RU++)UU[oU+RU]=UU[oU-yU+RU]}function DU(UU){this.array=UU,this.pos=0}DU.prototype.readUncompressedLength=function(){for(var UU,oU,yU=0,qU=0;qU<32&&this.pos<this.array.length;){if(UU=this.array[this.pos],this.pos+=1,(oU=127&UU)<<qU>>>qU!==oU)return-1;if(yU|=oU<<qU,UU<128)return yU;qU+=7}return-1},DU.prototype.uncompressToBuffer=function(UU){for(var oU,DU,VU,kU,MU=this.array,ZU=MU.length,nU=this.pos,TU=0;nU<MU.length;)if(oU=MU[nU],nU+=1,0===(3&oU)){if((DU=1+(oU>>>2))>60){if(nU+3>=ZU)return!1;VU=DU-60,DU=1+((DU=MU[nU]+(MU[nU+1]<<8)+(MU[nU+2]<<16)+(MU[nU+3]<<24))&yU[VU]),nU+=VU}if(nU+DU>ZU)return!1;qU(MU,nU,UU,TU,DU),nU+=DU,TU+=DU}else{switch(3&oU){case 1:DU=4+(oU>>>2&7),kU=MU[nU]+(oU>>>5<<8),nU+=1;break;case 2:if(nU+1>=ZU)return!1;DU=1+(oU>>>2),kU=MU[nU]+(MU[nU+1]<<8),nU+=2;break;case 3:if(nU+3>=ZU)return!1;DU=1+(oU>>>2),kU=MU[nU]+(MU[nU+1]<<8)+(MU[nU+2]<<16)+(MU[nU+3]<<24),nU+=4}if(0===kU||kU>TU)return!1;RU(UU,TU,kU,DU),TU+=DU}return!0},oU.d=DU}},oU={};var yU=function yU(qU){var RU=oU[qU];if(void 0!==RU)return RU.exports;var DU=oU[qU]={exports:{}};return UU[qU](DU,DU.exports,yU),DU.exports}(11);function qU(UU){const oU=(new TextEncoder).encode(UU);return{bytes:(0,yU.e)(oU),inflatedBytes:oU.byteLength}}const RU=self;self.onmessage=UU=>{const{id:oU,text:yU}=UU.data,DU={id:oU,...qU(yU)};RU.postMessage(DU,[DU.bytes.buffer])}})();', "Worker", void 0, yU.p + "replayDomChunk.worker.c0dc36da.worker.js")
+    }
+    class VU {
+      constructor() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1e4;
+        this.quietMs = UU, this.worker = null, this.failure = null, this.nextId = 0, this.waiting = new Map, this.watchdog = null, this.rearmed = !1
+      }
+      pack(UU) {
+        return new Promise(((oU, yU) => {
+          var qU;
+          const RU = null !== (qU = this.worker) && void 0 !== qU ? qU : this.start();
+          if (null === RU) return void yU(this.failure);
+          const DU = this.nextId++;
+          this.waiting.set(DU, {
+            resolve: oU,
+            reject: yU
+          });
+          const VU = {
+            id: DU,
+            text: UU
+          };
+          RU.postMessage(VU), this.watchdog ??= this.startWatchdog()
+        }))
+      }
+      forgetWaiting() {
+        this.waiting.clear(), this.stopWatchdog()
+      }
+      close() {
+        this.fail(new Error("page recording packer closed"))
+      }
+      start() {
+        if (null !== this.failure) return null;
+        try {
+          this.worker = new DU
+        } catch (UU) {
+          return this.broke(`didn't start: ${String(UU)}`), null
+        }
+        return this.worker.onmessage = UU => {
+          const {
+            id: oU,
+            bytes: yU,
+            inflatedBytes: qU
+          } = UU.data, RU = this.waiting.get(oU);
+          this.waiting.delete(oU), this.stopWatchdog(), this.waiting.size > 0 && (this.watchdog = this.startWatchdog()), null === RU || void 0 === RU || RU.resolve({
+            bytes: yU,
+            inflatedBytes: qU
+          })
+        }, this.worker.onerror = UU => {
+          this.broke(UU.message || "it didn't load")
+        }, this.worker.onmessageerror = () => {
+          this.broke("a reply couldn't be read")
+        }, this.worker
+      }
+      startWatchdog() {
+        const UU = performance.now();
+        return setTimeout((() => {
+          if (!this.rearmed && performance.now() - UU > this.quietMs + 2e3) return this.rearmed = !0, void(this.watchdog = this.startWatchdog());
+          this.watchdog = null, this.broke(`no reply in ${this.quietMs} ms`)
+        }), this.quietMs)
+      }
+      stopWatchdog() {
+        this.rearmed = !1, null !== this.watchdog && (clearTimeout(this.watchdog), this.watchdog = null)
+      }
+      broke(UU) {
+        console.warn(`Session replay: page recording worker failed, packing on the main thread: ${UU}`), this.fail(new Error(`page recording worker failed: ${UU}`))
+      }
+      fail(UU) {
+        var oU;
+        this.failure ??= UU, this.stopWatchdog(), null === (oU = this.worker) || void 0 === oU || oU.terminate(), this.worker = null;
+        for (const {
+            reject: yU
+          }
+          of this.waiting.values()) yU(UU);
+        this.waiting.clear()
+      }
+    }
   },
-  43428: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => tV.f
+  42840: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => RU
     });
-    var tV = PV(43431);
-    (0, tV.d)()
+    var qU = yU(42847);
+
+    function RU(UU) {
+      const oU = (new TextEncoder).encode(UU);
+      return {
+        bytes: (0, qU.e)(oU),
+        inflatedBytes: oU.byteLength
+      }
+    }
+  },
+  42860: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => DU
+    });
+    const qU = 20;
+    let RU = Date.now() - performance.now();
+
+    function DU() {
+      const UU = performance.now(),
+        oU = Date.now();
+      return Math.abs(oU - (UU + RU)) > qU && (RU = oU - UU), UU + RU
+    }
+  },
+  42865: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => DU
+    });
+    var qU = yU(42868),
+      RU = yU(1449);
+
+    function DU() {
+      return {
+        segmentUploadUrl: `${RU.clientSideServerUrls.indexUrl}${qU.q}`,
+        manifestUrl: `${RU.clientSideServerUrls.indexUrl}${qU.k}`
+      }
+    }
+  },
+  42875: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => qU,
+      d: () => DU,
+      f: () => RU
+    });
+    const qU = 32768;
+
+    function RU(UU) {
+      return (new TextEncoder).encode(UU).byteLength
+    }
+    const DU = new class {
+      constructor() {
+        this.inFlightBytes = 0, this.inFlightLabels = new Map
+      }
+      async fetch(UU, oU, yU, qU) {
+        if (this.inFlightBytes + yU > 49152) return await fetch(UU, oU);
+        this.inFlightBytes += yU, this.countLabel(qU, 1);
+        const RU = () => {
+          this.inFlightBytes -= yU, this.countLabel(qU, -1)
+        };
+        let DU;
+        try {
+          DU = await fetch(UU, {
+            ...oU,
+            keepalive: !0
+          })
+        } catch (kU) {
+          var VU;
+          if (RU(), null !== (VU = oU.signal) && void 0 !== VU && VU.aborted) throw kU;
+          return console.info("Session replay keepalive request failed; retrying without keepalive.", kU), await fetch(UU, oU)
+        }
+        return RU(), DU
+      }
+      isInFlight(UU) {
+        var oU;
+        return (null !== (oU = this.inFlightLabels.get(UU)) && void 0 !== oU ? oU : 0) > 0
+      }
+      sendBeacon(UU, oU) {
+        const yU = RU(oU);
+        return !(this.inFlightBytes + yU > 57344) && this.beaconSent(navigator.sendBeacon(UU, new Blob([oU], {
+          type: "text/plain"
+        })), yU)
+      }
+      sendUploadBeacon(UU, oU, yU) {
+        return !(this.inFlightBytes + yU > 40960) && this.beaconSent(navigator.sendBeacon(UU, oU), yU)
+      }
+      countLabel(UU, oU) {
+        var yU;
+        void 0 !== UU && this.inFlightLabels.set(UU, (null !== (yU = this.inFlightLabels.get(UU)) && void 0 !== yU ? yU : 0) + oU)
+      }
+      beaconSent(UU, oU) {
+        return UU && (this.inFlightBytes += oU, setTimeout((() => {
+          this.inFlightBytes -= oU
+        }), 1e4)), UU
+      }
+    }
+  },
+  42877: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => VU
+    });
+    var qU = yU(42875),
+      RU = yU(1460);
+    const DU = 6e4;
+    async function VU(UU, oU) {
+      const yU = JSON.stringify(oU);
+      try {
+        const oU = await qU.d.fetch(UU, {
+          method: "POST",
+          headers: {
+            "Content-Type": "text/plain"
+          },
+          body: yU,
+          signal: (0, RU.y)(DU)
+        }, (0, qU.f)(yU));
+        return await async function(UU) {
+          if (!UU.ok) return 413 === UU.status ? "refused" : "retryLater";
+          const oU = await UU.json();
+          return "rejected" in oU ? (console.warn(`Session replay manifest refused: ${oU.reason}`), oU.retryable ? "retryLater" : "refused") : "uploaded"
+        }(oU)
+      } catch (VU) {
+        return console.warn("Session replay manifest upload failed.", VU), "retryLater"
+      }
+    }
+  },
+  42881: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => kU,
+      e: () => MU
+    });
+    var qU = yU(42875);
+    const RU = 16384,
+      DU = 100,
+      VU = (0, qU.f)(',"domSegments":[]');
+
+    function kU(UU, oU) {
+      let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : RU;
+      const {
+        domSegments: kU,
+        ...MU
+      } = UU.manifest, ZU = () => ({
+        ...UU,
+        manifest: {
+          ...MU,
+          videoSegments: [],
+          telemetrySegments: [],
+          games: []
+        },
+        creatorGrants: []
+      }), nU = (0, qU.f)(JSON.stringify(ZU())), TU = [];
+      let hU = {
+          request: ZU(),
+          items: []
+        },
+        PU = nU;
+      const pU = (UU, oU) => {
+          var yU;
+          return "domSegments" === oU ? null !== (yU = UU.manifest.domSegments) && void 0 !== yU ? yU : [] : "creatorGrants" === oU ? UU.creatorGrants : UU.manifest[oU]
+        },
+        mU = (UU, oU, yU) => yU + (UU.length > 0 ? 1 : "domSegments" === oU.list ? VU : 0);
+      for (const RU of oU) {
+        const UU = (0, qU.f)(JSON.stringify(RU.value));
+        let oU = pU(hU.request, RU.list);
+        hU.items.length > 0 && (PU + mU(oU, RU, UU) > yU || oU.length >= DU) && (TU.push(hU), hU = {
+          request: ZU(),
+          items: []
+        }, PU = nU, oU = pU(hU.request, RU.list)), PU += mU(oU, RU, UU), "domSegments" === RU.list && (hU.request.manifest.domSegments = oU), oU.push(RU.value), hU.items.push(RU)
+      }
+      return TU.push(hU), TU
+    }
+
+    function MU(UU) {
+      let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : RU;
+      return kU(UU, function(UU) {
+        var oU;
+        return [...UU.creatorGrants.map((UU => ({
+          list: "creatorGrants",
+          value: UU
+        }))), ...UU.manifest.games.map((UU => ({
+          list: "games",
+          value: UU
+        }))), ...UU.manifest.videoSegments.map((UU => ({
+          list: "videoSegments",
+          value: UU
+        }))), ...UU.manifest.telemetrySegments.map((UU => ({
+          list: "telemetrySegments",
+          value: UU
+        }))), ...(null !== (oU = UU.manifest.domSegments) && void 0 !== oU ? oU : []).map((UU => ({
+          list: "domSegments",
+          value: UU
+        })))]
+      }(UU), oU).map((UU => {
+        let {
+          request: oU
+        } = UU;
+        return oU
+      }))
+    }
+  },
+  42894: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => qU
+    });
+    class qU extends Error {
+      constructor(UU, oU) {
+        let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        super(UU), this.status = oU, this.storageCode = yU
+      }
+    }
+  },
+  42868: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => kU,
+      h: () => MU,
+      k: () => RU,
+      o: () => DU,
+      q: () => qU,
+      t: () => VU
+    });
+    const qU = "/index/replay/segment-upload-url",
+      RU = "/index/replay/manifest";
+    const DU = 65536;
+
+    function VU(UU) {
+      return {
+        count: Math.ceil(UU.segmentDurationMs / UU.partDurationMs) + 1,
+        maxBytes: Math.ceil(1.5 * UU.bitrate / 8 * (UU.partDurationMs / 1e3)) + 32768
+      }
+    }
+    const kU = 24576,
+      MU = (Math.ceil(kU / 3), 432e5)
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

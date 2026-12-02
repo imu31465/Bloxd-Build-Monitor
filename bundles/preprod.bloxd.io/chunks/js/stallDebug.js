@@ -1,30 +1,30 @@
-export const id = 69;
-export const ids = [69];
+export const id = 70;
+export const ids = [70];
 export const modules = {
-  6078: (VV, XV, PV) => {
-    PV.d(XV, {
-      A: () => bV,
-      E: () => pV,
-      F: () => kV,
-      H: () => wV,
-      J: () => IV,
-      N: () => LV,
-      Q: () => YV,
-      R: () => UV,
-      S: () => EV,
-      T: () => eV,
-      V: () => fV,
-      W: () => nV,
-      X: () => sV,
-      d: () => gV,
-      h: () => jV,
-      l: () => ZV,
-      p: () => tV,
-      t: () => TV,
-      w: () => SV,
-      x: () => cV
+  6148: (UU, oU, yU) => {
+    yU.d(oU, {
+      $: () => FU,
+      B: () => RU,
+      F: () => PU,
+      J: () => CU,
+      L: () => VU,
+      M: () => pU,
+      O: () => eU,
+      P: () => lU,
+      R: () => aU,
+      U: () => KU,
+      V: () => DU,
+      Z: () => wU,
+      c: () => MU,
+      g: () => ZU,
+      j: () => nU,
+      m: () => qU,
+      o: () => mU,
+      r: () => kU,
+      u: () => TU,
+      y: () => hU
     });
-    const tV = {
+    const qU = {
         NO_ERROR: 0,
         POINTS: 0,
         ARRAY_BUFFER: 34962,
@@ -104,96 +104,96 @@ export const modules = {
         FLOAT_MAT3: 35675,
         FLOAT_MAT4: 35676
       },
-      pV = "_vs2fs_location0";
+      RU = "_vs2fs_location0";
 
-    function fV(VV) {
-      return VV.replace(`\nvec3 ${pV} = vec3(0);\n`, `\nout vec3 ${pV};\n`)
+    function DU(UU) {
+      return UU.replace(`\nvec3 ${RU} = vec3(0);\n`, `\nout vec3 ${RU};\n`)
     }
-    const IV = 0,
-      SV = 4,
-      gV = 6,
-      jV = [0, 1, 2, 0, 2, 3],
-      ZV = 2048,
-      cV = 4,
-      bV = 256,
-      kV = 64,
-      LV = 268435456,
-      TV = 65536,
-      wV = /^#version [^\n]*\/\/ program (\S+)$/m;
+    const VU = 0,
+      kU = 4,
+      MU = 6,
+      ZU = [0, 1, 2, 0, 2, 3],
+      nU = 2048,
+      TU = 4,
+      hU = 256,
+      PU = 64,
+      pU = 268435456,
+      mU = 65536,
+      CU = /^#version [^\n]*\/\/ program (\S+)$/m;
 
-    function nV(VV) {
-      return null === VV.name ? `#${VV.id}` : `#${VV.id} ${VV.name}`
+    function wU(UU) {
+      return null === UU.name ? `#${UU.id}` : `#${UU.id} ${UU.name}`
     }
-    const eV = [],
-      sV = new WeakMap,
-      YV = new WeakMap,
-      UV = {
+    const KU = [],
+      FU = new WeakMap,
+      eU = new WeakMap,
+      lU = {
         context: null,
         inProbe: !1,
         pendingCheck: null,
         shadowBytes: 0,
         uncopied: 0
       };
-    let CV = 1;
-    const lV = new WeakMap;
+    let sU = 1;
+    const rU = new WeakMap;
 
-    function EV(VV) {
-      if (null === VV) return 0;
-      let XV = lV.get(VV);
-      return void 0 === XV && (XV = CV++, lV.set(VV, XV)), XV
+    function aU(UU) {
+      if (null === UU) return 0;
+      let oU = rU.get(UU);
+      return void 0 === oU && (oU = sU++, rU.set(UU, oU)), oU
     }
   },
-  6082: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => pV,
-      g: () => fV,
-      h: () => IV,
-      k: () => SV
+  6156: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => RU,
+      e: () => DU,
+      i: () => VU,
+      l: () => kU
     });
-    var tV = PV(6085);
-    const pV = 20,
-      fV = 24,
-      IV = Reflect.apply;
+    var qU = yU(6163);
+    const RU = 20,
+      DU = 24,
+      VU = Reflect.apply;
 
-    function SV(VV, XV, PV) {
-      if (!VV) return;
-      const pV = VV[XV];
-      if ("function" === typeof pV) {
-        const fV = PV(pV);
-        VV[XV] = fV, (0, tV.C)(fV, pV)
+    function kU(UU, oU, yU) {
+      if (!UU) return;
+      const RU = UU[oU];
+      if ("function" === typeof RU) {
+        const DU = yU(RU);
+        UU[oU] = DU, (0, qU.A)(DU, RU)
       }
     }
   },
-  56353: (VV, XV, PV) => {
-    PV.d(XV, {
-      startStallDebug: () => CX
+  57026: (UU, oU, yU) => {
+    yU.d(oU, {
+      startStallDebug: () => ro
     });
-    var tV = PV(6234),
-      pV = PV(4265),
-      fV = PV(5821),
-      IV = PV(6078),
-      SV = PV(6082);
-    const gV = 5121,
-      jV = 5120,
-      ZV = 5125,
-      cV = 5124,
-      bV = 5126,
-      kV = 32819,
-      LV = 32820,
-      TV = 33635,
-      wV = 33640,
-      nV = 35899,
-      eV = 35902,
-      sV = 34042,
-      YV = 36269,
-      UV = 33319,
-      CV = 33320,
-      lV = 6410,
-      EV = 6407,
-      OV = 36248,
-      FV = 6408,
-      KV = 36249,
-      rV = new Map([
+    var qU = yU(6298),
+      RU = yU(4308),
+      DU = yU(5879),
+      VU = yU(6148),
+      kU = yU(6156);
+    const MU = 5121,
+      ZU = 5120,
+      nU = 5125,
+      TU = 5124,
+      hU = 5126,
+      PU = 32819,
+      pU = 32820,
+      mU = 33635,
+      CU = 33640,
+      wU = 35899,
+      KU = 35902,
+      FU = 34042,
+      eU = 36269,
+      lU = 33319,
+      sU = 33320,
+      rU = 6410,
+      aU = 6407,
+      OU = 36248,
+      JU = 6408,
+      GU = 36249,
+      YU = new Map([
         [33321, 1],
         [33330, 1],
         [33329, 1],
@@ -227,141 +227,141 @@ export const modules = {
         [36168, 1]
       ]);
 
-    function WV(VV, XV) {
-      switch (XV) {
-        case kV:
-        case LV:
-        case TV:
+    function QU(UU, oU) {
+      switch (oU) {
+        case PU:
+        case pU:
+        case mU:
           return 2;
-        case wV:
-        case nV:
-        case eV:
-        case sV:
+        case CU:
+        case wU:
+        case KU:
+        case FU:
           return 4;
-        case YV:
+        case eU:
           return 8
       }
-      return (XV === gV || XV === jV ? 1 : XV === bV || XV === ZV || XV === cV ? 4 : 2) * function(VV) {
-        switch (VV) {
-          case UV:
-          case CV:
-          case lV:
+      return (oU === MU || oU === ZU ? 1 : oU === hU || oU === nU || oU === TU ? 4 : 2) * function(UU) {
+        switch (UU) {
+          case lU:
+          case sU:
+          case rU:
             return 2;
-          case EV:
-          case OV:
+          case aU:
+          case OU:
             return 3;
-          case FV:
-          case KV:
+          case JU:
+          case GU:
             return 4;
           default:
             return 1
         }
-      }(VV)
+      }(UU)
     }
 
-    function dV(VV) {
-      var XV;
-      return null !== (XV = rV.get(VV)) && void 0 !== XV ? XV : 4
+    function AU(UU) {
+      var oU;
+      return null !== (oU = YU.get(UU)) && void 0 !== oU ? oU : 4
     }
 
-    function aV(VV, XV, PV, tV) {
-      let pV = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
-        fV = 0;
-      for (let IV = 0; IV < Math.max(1, XV); IV++) fV += Math.max(1, PV >> IV) * Math.max(1, tV >> IV) * pV;
-      return fV * dV(VV)
+    function HU(UU, oU, yU, qU) {
+      let RU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
+        DU = 0;
+      for (let VU = 0; VU < Math.max(1, oU); VU++) DU += Math.max(1, yU >> VU) * Math.max(1, qU >> VU) * RU;
+      return DU * AU(UU)
     }
 
-    function iV(VV) {
-      let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      if (VV instanceof ArrayBuffer) return VV.byteLength;
-      if (!ArrayBuffer.isView(VV)) return 0;
-      const tV = "BYTES_PER_ELEMENT" in VV ? VV.BYTES_PER_ELEMENT : 1,
-        pV = VV.byteLength / tV,
-        fV = PV > 0 ? PV : pV - XV;
-      return Math.max(0, fV) * tV
+    function bU(UU) {
+      let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      if (UU instanceof ArrayBuffer) return UU.byteLength;
+      if (!ArrayBuffer.isView(UU)) return 0;
+      const qU = "BYTES_PER_ELEMENT" in UU ? UU.BYTES_PER_ELEMENT : 1,
+        RU = UU.byteLength / qU,
+        DU = yU > 0 ? yU : RU - oU;
+      return Math.max(0, DU) * qU
     }
 
-    function zV(VV) {
-      return "number" === typeof VV ? VV : 0
+    function xU(UU) {
+      return "number" === typeof UU ? UU : 0
     }
 
-    function uV(VV, XV, PV, tV, pV) {
-      var fV, IV, SV;
-      const gV = function(VV) {
-          var XV, PV, tV, pV, fV, IV, SV, gV;
-          if ("object" !== typeof VV || null === VV || ArrayBuffer.isView(VV)) return null;
-          const jV = null !== (XV = null === (PV = VV.constructor) || void 0 === PV ? void 0 : PV.name) && void 0 !== XV ? XV : "image",
-            ZV = VV,
-            cV = null !== (tV = null !== (pV = null !== (fV = ZV.naturalWidth) && void 0 !== fV ? fV : ZV.videoWidth) && void 0 !== pV ? pV : ZV.displayWidth) && void 0 !== tV ? tV : ZV.width,
-            bV = null !== (IV = null !== (SV = null !== (gV = ZV.naturalHeight) && void 0 !== gV ? gV : ZV.videoHeight) && void 0 !== SV ? SV : ZV.displayHeight) && void 0 !== IV ? IV : ZV.height;
-          return "number" !== typeof cV || "number" !== typeof bV ? null : {
-            kind: jV,
-            width: cV,
-            height: bV
+    function NU(UU, oU, yU, qU, RU) {
+      var DU, VU, kU;
+      const MU = function(UU) {
+          var oU, yU, qU, RU, DU, VU, kU, MU;
+          if ("object" !== typeof UU || null === UU || ArrayBuffer.isView(UU)) return null;
+          const ZU = null !== (oU = null === (yU = UU.constructor) || void 0 === yU ? void 0 : yU.name) && void 0 !== oU ? oU : "image",
+            nU = UU,
+            TU = null !== (qU = null !== (RU = null !== (DU = nU.naturalWidth) && void 0 !== DU ? DU : nU.videoWidth) && void 0 !== RU ? RU : nU.displayWidth) && void 0 !== qU ? qU : nU.width,
+            hU = null !== (VU = null !== (kU = null !== (MU = nU.naturalHeight) && void 0 !== MU ? MU : nU.videoHeight) && void 0 !== kU ? kU : nU.displayHeight) && void 0 !== VU ? VU : nU.height;
+          return "number" !== typeof TU || "number" !== typeof hU ? null : {
+            kind: ZU,
+            width: TU,
+            height: hU
           }
-        }(VV),
-        jV = "number" === typeof tV ? tV : null !== (fV = null === gV || void 0 === gV ? void 0 : gV.width) && void 0 !== fV ? fV : 0,
-        ZV = "number" === typeof pV ? pV : null !== (IV = null === gV || void 0 === gV ? void 0 : gV.height) && void 0 !== IV ? IV : 0;
+        }(UU),
+        ZU = "number" === typeof qU ? qU : null !== (DU = null === MU || void 0 === MU ? void 0 : MU.width) && void 0 !== DU ? DU : 0,
+        nU = "number" === typeof RU ? RU : null !== (VU = null === MU || void 0 === MU ? void 0 : MU.height) && void 0 !== VU ? VU : 0;
       return {
-        bytes: jV * ZV * WV(zV(XV), zV(PV)),
+        bytes: ZU * nU * QU(xU(oU), xU(yU)),
         alloc: 0,
-        w: jV,
-        h: ZV,
-        kind: null !== (SV = null === gV || void 0 === gV ? void 0 : gV.kind) && void 0 !== SV ? SV : "image"
+        w: ZU,
+        h: nU,
+        kind: null !== (kU = null === MU || void 0 === MU ? void 0 : MU.kind) && void 0 !== kU ? kU : "image"
       }
     }
 
-    function vV(VV, XV, PV, tV, pV, fV) {
-      const IV = zV(XV),
-        SV = zV(PV),
-        gV = IV * SV * Math.max(1, zV(tV)) * WV(zV(pV), zV(fV));
-      return null === VV || void 0 === VV ? {
+    function zU(UU, oU, yU, qU, RU, DU) {
+      const VU = xU(oU),
+        kU = xU(yU),
+        MU = VU * kU * Math.max(1, xU(qU)) * QU(xU(RU), xU(DU));
+      return null === UU || void 0 === UU ? {
         bytes: 0,
-        alloc: gV,
-        w: IV,
-        h: SV,
+        alloc: MU,
+        w: VU,
+        h: kU,
         kind: ""
-      } : "number" === typeof VV ? {
-        bytes: gV,
+      } : "number" === typeof UU ? {
+        bytes: MU,
         alloc: 0,
-        w: IV,
-        h: SV,
+        w: VU,
+        h: kU,
         kind: "unpackBuffer"
-      } : ArrayBuffer.isView(VV) ? {
-        bytes: gV,
+      } : ArrayBuffer.isView(UU) ? {
+        bytes: MU,
         alloc: 0,
-        w: IV,
-        h: SV,
+        w: VU,
+        h: kU,
         kind: ""
-      } : uV(VV, pV, fV, IV, SV)
+      } : NU(UU, RU, DU, VU, kU)
     }
 
-    function DV(VV, XV, PV) {
+    function vU(UU, oU, yU) {
       return {
-        bytes: "number" === typeof VV ? VV : iV(VV),
+        bytes: "number" === typeof UU ? UU : bU(UU),
         alloc: 0,
-        w: zV(XV),
-        h: zV(PV),
+        w: xU(oU),
+        h: xU(yU),
         kind: "compressed"
       }
     }
 
-    function BV(VV, XV, PV, tV) {
+    function tU(UU, oU, yU, qU) {
       return {
-        bytes: iV(VV, zV(PV), zV(tV)),
-        alloc: XV,
+        bytes: bU(UU, xU(yU), xU(qU)),
+        alloc: oU,
         w: null,
         h: null,
         kind: ""
       }
     }
-    class QV {
-      constructor(VV, XV) {
-        this.cols = VV, this.max = XV, this.rows = [], this.dropped = 0
+    class gU {
+      constructor(UU, oU) {
+        this.cols = UU, this.max = oU, this.rows = [], this.dropped = 0
       }
-      push(VV) {
-        return this.rows.length >= this.max ? (this.dropped++, !1) : (this.rows.push(VV), !0)
+      push(UU) {
+        return this.rows.length >= this.max ? (this.dropped++, !1) : (this.rows.push(UU), !0)
       }
       toJSON() {
         return {
@@ -372,25 +372,25 @@ export const modules = {
       }
     }
 
-    function oV(VV, XV) {
-      return VV.indexOf(XV)
+    function LU(UU, oU) {
+      return UU.indexOf(oU)
     }
 
-    function hV(VV) {
-      return Math.round(10 * VV) / 10
+    function IU(UU) {
+      return Math.round(10 * UU) / 10
     }
-    const qV = 5e3,
-      GV = ["at", "tag", "Sc", "w", "h", "bytes", "callMs"],
-      JV = ["at", "key", "pipe"],
-      NV = ["row", "key", "issued", "read", "statusMs", "drawnBefore", "firstDrawAt"],
-      RV = oV(NV, "read"),
-      MV = oV(NV, "statusMs"),
-      AV = oV(NV, "drawnBefore"),
-      yV = oV(NV, "firstDrawAt");
-    class xV {
+    const BU = 5e3,
+      jU = ["at", "tag", "mT", "w", "h", "bytes", "callMs"],
+      SU = ["at", "key", "pipe"],
+      dU = ["row", "key", "issued", "read", "statusMs", "drawnBefore", "firstDrawAt"],
+      uU = LU(dU, "read"),
+      XU = LU(dU, "statusMs"),
+      EU = LU(dU, "drawnBefore"),
+      WU = LU(dU, "firstDrawAt");
+    class cU {
       constructor() {
-        let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : () => performance.now();
-        this.now = VV, this.frame = {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : () => performance.now();
+        this.now = UU, this.frame = {
           draws: 0,
           binds: 0,
           newPipes: 0,
@@ -410,13 +410,13 @@ export const modules = {
           readbacks: 0,
           clears: 0,
           flushes: 0
-        }, this.ups = new QV(GV, qV), this.pipes = new QV(JV, qV), this.links = new QV(NV, qV), this.labelled = 0, this.linksPending = 0, this.main = null, this.onTargetSwitch = null, this.onBigUpload = null, this.labels = new WeakMap, this.sources = new WeakMap, this.attached = new WeakMap, this.programs = new WeakMap, this.drawn = new WeakSet, this.nextProgram = 1, this.program = null, this.unit = 0, this.textures = new Map, this.buffers = new Map, this.vao = null, this.elements = new WeakMap, this.defaultElements = null, this.drawTarget = null
+        }, this.ups = new gU(jU, BU), this.pipes = new gU(SU, BU), this.links = new gU(dU, BU), this.labelled = 0, this.linksPending = 0, this.main = null, this.onTargetSwitch = null, this.onBigUpload = null, this.labels = new WeakMap, this.sources = new WeakMap, this.attached = new WeakMap, this.programs = new WeakMap, this.drawn = new WeakSet, this.nextProgram = 1, this.program = null, this.unit = 0, this.textures = new Map, this.buffers = new Map, this.vao = null, this.elements = new WeakMap, this.defaultElements = null, this.drawTarget = null
       }
-      counted(VV) {
-        return null === this.main || VV === this.main
+      counted(UU) {
+        return null === this.main || UU === this.main
       }
       takeFrame() {
-        const VV = this.frame;
+        const UU = this.frame;
         return this.frame = {
           draws: 0,
           binds: 0,
@@ -427,7 +427,7 @@ export const modules = {
           readbacks: 0,
           clears: 0,
           flushes: 0
-        }, VV
+        }, UU
       }
       resetPass() {
         this.pass = {
@@ -442,255 +442,255 @@ export const modules = {
           flushes: 0
         }
       }
-      install(VV) {
-        const XV = (XV, PV) => {
-          HV(VV, XV, ((VV, XV, tV) => (this.counted(VV) && PV(VV, XV), (0, SV.h)(tV, VV, XV))))
+      install(UU) {
+        const oU = (oU, yU) => {
+          iU(UU, oU, ((UU, oU, qU) => (this.counted(UU) && yU(UU, oU), (0, kU.i)(qU, UU, oU))))
         };
-        HV(VV, "fenceSync", ((VV, XV, PV) => (this.main = VV, (0, SV.h)(PV, VV, XV))));
-        for (const PV of ["createTexture", "createBuffer"]) HV(VV, PV, ((VV, XV, PV) => {
-          var tV;
-          const pV = (0, SV.h)(PV, VV, XV),
-            fV = null === (tV = window.bloxdRenderDebug) || void 0 === tV ? void 0 : tV.stallLabel;
-          return null !== pV && "object" === typeof pV && fV && (this.labels.set(pV, fV), this.labelled++), pV
+        iU(UU, "fenceSync", ((UU, oU, yU) => (this.main = UU, (0, kU.i)(yU, UU, oU))));
+        for (const yU of ["createTexture", "createBuffer"]) iU(UU, yU, ((UU, oU, yU) => {
+          var qU;
+          const RU = (0, kU.i)(yU, UU, oU),
+            DU = null === (qU = window.bloxdRenderDebug) || void 0 === qU ? void 0 : qU.stallLabel;
+          return null !== RU && "object" === typeof RU && DU && (this.labels.set(RU, DU), this.labelled++), RU
         }));
-        XV("activeTexture", ((VV, XV) => {
-          let [PV] = XV;
-          this.unit = PV - IV.p.TEXTURE0
-        })), XV("bindTexture", ((VV, XV) => {
-          let [PV, tV] = XV;
-          this.frame.binds++, this.textures.set(65536 * this.unit + PV, tV)
+        oU("activeTexture", ((UU, oU) => {
+          let [yU] = oU;
+          this.unit = yU - VU.m.TEXTURE0
+        })), oU("bindTexture", ((UU, oU) => {
+          let [yU, qU] = oU;
+          this.frame.binds++, this.textures.set(65536 * this.unit + yU, qU)
         }));
-        for (const PV of ["bindBuffer", "bindBufferBase", "bindBufferRange"]) XV(PV, ((VV, XV) => {
+        for (const yU of ["bindBuffer", "bindBufferBase", "bindBufferRange"]) oU(yU, ((UU, oU) => {
           this.frame.binds++;
-          const tV = "bindBuffer" === PV ? XV[1] : XV[2];
-          XV[0] === IV.p.ELEMENT_ARRAY_BUFFER ? null === this.vao ? this.defaultElements = tV : this.elements.set(this.vao, tV) : this.buffers.set(XV[0], tV)
+          const qU = "bindBuffer" === yU ? oU[1] : oU[2];
+          oU[0] === VU.m.ELEMENT_ARRAY_BUFFER ? null === this.vao ? this.defaultElements = qU : this.elements.set(this.vao, qU) : this.buffers.set(oU[0], qU)
         }));
-        XV("bindVertexArray", ((VV, XV) => {
-          let [PV] = XV;
-          this.frame.binds++, this.vao = PV
-        })), XV("bindSampler", (() => {
+        oU("bindVertexArray", ((UU, oU) => {
+          let [yU] = oU;
+          this.frame.binds++, this.vao = yU
+        })), oU("bindSampler", (() => {
           this.frame.binds++
-        })), XV("useProgram", ((VV, XV) => {
-          let [PV] = XV;
-          this.frame.binds++, this.program = PV
-        })), XV("bindFramebuffer", ((VV, XV) => {
-          let [PV, tV] = XV;
-          if (this.frame.binds++, PV === IV.p.FRAMEBUFFER || PV === IV.p.DRAW_FRAMEBUFFER) {
-            var pV;
-            if (tV !== this.drawTarget) null === (pV = this.onTargetSwitch) || void 0 === pV || pV.call(this, VV);
-            this.drawTarget = tV
+        })), oU("useProgram", ((UU, oU) => {
+          let [yU] = oU;
+          this.frame.binds++, this.program = yU
+        })), oU("bindFramebuffer", ((UU, oU) => {
+          let [yU, qU] = oU;
+          if (this.frame.binds++, yU === VU.m.FRAMEBUFFER || yU === VU.m.DRAW_FRAMEBUFFER) {
+            var RU;
+            if (qU !== this.drawTarget) null === (RU = this.onTargetSwitch) || void 0 === RU || RU.call(this, UU);
+            this.drawTarget = qU
           }
         }));
-        for (const PV of ["drawArrays", "drawElements", "drawArraysInstanced", "drawElementsInstanced", "drawRangeElements"]) XV(PV, (() => {
+        for (const yU of ["drawArrays", "drawElements", "drawArraysInstanced", "drawElementsInstanced", "drawRangeElements"]) oU(yU, (() => {
           this.draw()
         }));
-        for (const PV of ["clear", "clearBufferfv", "clearBufferiv", "clearBufferuiv", "clearBufferfi"]) XV(PV, (() => {
+        for (const yU of ["clear", "clearBufferfv", "clearBufferiv", "clearBufferuiv", "clearBufferfi"]) oU(yU, (() => {
           this.frame.clears++, this.pass.clears++
         }));
-        XV("flush", (() => {
+        oU("flush", (() => {
           this.frame.flushes++
         }));
-        for (const PV of ["readPixels", "getBufferSubData"]) XV(PV, (() => {
+        for (const yU of ["readPixels", "getBufferSubData"]) oU(yU, (() => {
           this.frame.readbacks++
         }));
-        this.installAllocations(XV), this.installUploads(VV), this.installLinks(VV, XV), HV(VV, "getExtension", ((VV, XV, PV) => {
-          const tV = (0, SV.h)(PV, VV, XV);
-          return "WEBGL_multi_draw" === XV[0] && null !== tV && "object" === typeof tV && this.wrapMultiDraw(VV, tV), tV
+        this.installAllocations(oU), this.installUploads(UU), this.installLinks(UU, oU), iU(UU, "getExtension", ((UU, oU, yU) => {
+          const qU = (0, kU.i)(yU, UU, oU);
+          return "WEBGL_multi_draw" === oU[0] && null !== qU && "object" === typeof qU && this.wrapMultiDraw(UU, qU), qU
         }))
       }
       draw() {
-        var VV, XV;
+        var UU, oU;
         this.frame.draws++, this.pass.draws++;
-        const PV = this.program;
-        if (null === PV || this.drawn.has(PV)) return;
-        this.drawn.add(PV), this.frame.newPipes++, this.pass.newPipes++;
-        const tV = hV(this.now()),
-          pV = this.programs.get(PV);
-        null !== pV && void 0 !== pV && pV.link && null === pV.link[yV] && (pV.link[yV] = tV), this.pipes.push([tV, null !== (VV = null === pV || void 0 === pV ? void 0 : pV.name) && void 0 !== VV ? VV : "?", null !== (XV = null === pV || void 0 === pV ? void 0 : pV.id) && void 0 !== XV ? XV : 0])
+        const yU = this.program;
+        if (null === yU || this.drawn.has(yU)) return;
+        this.drawn.add(yU), this.frame.newPipes++, this.pass.newPipes++;
+        const qU = IU(this.now()),
+          RU = this.programs.get(yU);
+        null !== RU && void 0 !== RU && RU.link && null === RU.link[WU] && (RU.link[WU] = qU), this.pipes.push([qU, null !== (UU = null === RU || void 0 === RU ? void 0 : RU.name) && void 0 !== UU ? UU : "?", null !== (oU = null === RU || void 0 === RU ? void 0 : RU.id) && void 0 !== oU ? oU : 0])
       }
-      wrapMultiDraw(VV, XV) {
-        var PV = this;
-        const tV = XV;
-        if (!tV.bloxdStall) {
-          tV.bloxdStall = !0;
-          for (const pV of ["multiDrawArraysWEBGL", "multiDrawElementsWEBGL", "multiDrawArraysInstancedWEBGL", "multiDrawElementsInstancedWEBGL"]) {
-            const fV = tV[pV];
-            "function" === typeof fV && (tV[pV] = function() {
-              PV.counted(VV) && PV.draw();
-              for (var tV = arguments.length, pV = new Array(tV), IV = 0; IV < tV; IV++) pV[IV] = arguments[IV];
-              return (0, SV.h)(fV, XV, pV)
+      wrapMultiDraw(UU, oU) {
+        var yU = this;
+        const qU = oU;
+        if (!qU.bloxdStall) {
+          qU.bloxdStall = !0;
+          for (const RU of ["multiDrawArraysWEBGL", "multiDrawElementsWEBGL", "multiDrawArraysInstancedWEBGL", "multiDrawElementsInstancedWEBGL"]) {
+            const DU = qU[RU];
+            "function" === typeof DU && (qU[RU] = function() {
+              yU.counted(UU) && yU.draw();
+              for (var qU = arguments.length, RU = new Array(qU), VU = 0; VU < qU; VU++) RU[VU] = arguments[VU];
+              return (0, kU.i)(DU, oU, RU)
             })
           }
         }
       }
-      installAllocations(VV) {
-        VV("texStorage2D", ((VV, XV) => {
-          const [, PV, tV, pV, fV] = XV;
-          this.frame.allocBytes += aV(tV, PV, pV, fV)
-        })), VV("texStorage3D", ((VV, XV) => {
-          const [, PV, tV, pV, fV, IV] = XV;
-          this.frame.allocBytes += aV(tV, PV, pV, fV, IV)
-        })), VV("renderbufferStorage", ((VV, XV) => {
-          const [, PV, tV, pV] = XV;
-          this.frame.allocBytes += tV * pV * dV(PV)
-        })), VV("renderbufferStorageMultisample", ((VV, XV) => {
-          const [, PV, tV, pV, fV] = XV;
-          this.frame.allocBytes += Math.max(1, PV) * pV * fV * dV(tV)
+      installAllocations(UU) {
+        UU("texStorage2D", ((UU, oU) => {
+          const [, yU, qU, RU, DU] = oU;
+          this.frame.allocBytes += HU(qU, yU, RU, DU)
+        })), UU("texStorage3D", ((UU, oU) => {
+          const [, yU, qU, RU, DU, VU] = oU;
+          this.frame.allocBytes += HU(qU, yU, RU, DU, VU)
+        })), UU("renderbufferStorage", ((UU, oU) => {
+          const [, yU, qU, RU] = oU;
+          this.frame.allocBytes += qU * RU * AU(yU)
+        })), UU("renderbufferStorageMultisample", ((UU, oU) => {
+          const [, yU, qU, RU, DU] = oU;
+          this.frame.allocBytes += Math.max(1, yU) * RU * DU * AU(qU)
         }))
       }
-      installUploads(VV) {
-        const XV = (XV, PV) => {
-          HV(VV, XV, ((VV, tV, pV) => {
-            if (!this.counted(VV)) return (0, SV.h)(pV, VV, tV);
-            const fV = this.now(),
-              IV = (0, SV.h)(pV, VV, tV);
-            return this.uploaded(XV, tV, PV(tV), fV, this.now() - fV), IV
+      installUploads(UU) {
+        const oU = (oU, yU) => {
+          iU(UU, oU, ((UU, qU, RU) => {
+            if (!this.counted(UU)) return (0, kU.i)(RU, UU, qU);
+            const DU = this.now(),
+              VU = (0, kU.i)(RU, UU, qU);
+            return this.uploaded(oU, qU, yU(qU), DU, this.now() - DU), VU
           }))
         };
-        XV("texImage2D", (VV => 6 === VV.length ? uV(VV[5], VV[3], VV[4]) : vV(VV[8], VV[3], VV[4], 1, VV[6], VV[7]))), XV("texSubImage2D", (VV => 7 === VV.length ? uV(VV[6], VV[4], VV[5]) : vV(VV[8], VV[4], VV[5], 1, VV[6], VV[7]))), XV("texImage3D", (VV => vV(VV[9], VV[3], VV[4], VV[5], VV[7], VV[8]))), XV("texSubImage3D", (VV => vV(VV[10], VV[5], VV[6], VV[7], VV[8], VV[9]))), XV("compressedTexImage2D", (VV => DV(VV[6], VV[3], VV[4]))), XV("compressedTexSubImage2D", (VV => DV(VV[7], VV[4], VV[5]))), XV("bufferData", (VV => "number" === typeof VV[1] ? BV(0, VV[1]) : BV(VV[1], 0, VV[3], VV[4]))), XV("bufferSubData", (VV => BV(VV[2], 0, VV[3], VV[4])))
+        oU("texImage2D", (UU => 6 === UU.length ? NU(UU[5], UU[3], UU[4]) : zU(UU[8], UU[3], UU[4], 1, UU[6], UU[7]))), oU("texSubImage2D", (UU => 7 === UU.length ? NU(UU[6], UU[4], UU[5]) : zU(UU[8], UU[4], UU[5], 1, UU[6], UU[7]))), oU("texImage3D", (UU => zU(UU[9], UU[3], UU[4], UU[5], UU[7], UU[8]))), oU("texSubImage3D", (UU => zU(UU[10], UU[5], UU[6], UU[7], UU[8], UU[9]))), oU("compressedTexImage2D", (UU => vU(UU[6], UU[3], UU[4]))), oU("compressedTexSubImage2D", (UU => vU(UU[7], UU[4], UU[5]))), oU("bufferData", (UU => "number" === typeof UU[1] ? tU(0, UU[1]) : tU(UU[1], 0, UU[3], UU[4]))), oU("bufferSubData", (UU => tU(UU[2], 0, UU[3], UU[4])))
       }
-      uploaded(VV, XV, PV, tV, pV) {
-        if (this.frame.allocBytes += PV.alloc, 0 !== PV.bytes) {
-          if (this.frame.upCalls++, this.frame.upBytes += PV.bytes, this.pass.upBytes += PV.bytes, PV.bytes >= 65536 || pV >= 10) {
-            const fV = this.tagOf(VV, XV[0]);
-            this.ups.push([hV(tV), fV, PV.kind ? `${VV}:${PV.kind}` : VV, PV.w, PV.h, PV.bytes, hV(pV)])
+      uploaded(UU, oU, yU, qU, RU) {
+        if (this.frame.allocBytes += yU.alloc, 0 !== yU.bytes) {
+          if (this.frame.upCalls++, this.frame.upBytes += yU.bytes, this.pass.upBytes += yU.bytes, yU.bytes >= 65536 || RU >= 10) {
+            const DU = this.tagOf(UU, oU[0]);
+            this.ups.push([IU(qU), DU, yU.kind ? `${UU}:${yU.kind}` : UU, yU.w, yU.h, yU.bytes, IU(RU)])
           }
-          var fV;
-          if (PV.bytes >= 1048576) null === (fV = this.onBigUpload) || void 0 === fV || fV.call(this)
+          var DU;
+          if (yU.bytes >= 1048576) null === (DU = this.onBigUpload) || void 0 === DU || DU.call(this)
         }
       }
-      tagOf(VV, XV) {
-        let PV;
-        if (VV.startsWith("buffer")) PV = XV !== IV.p.ELEMENT_ARRAY_BUFFER ? this.buffers.get(XV) : null === this.vao ? this.defaultElements : this.elements.get(this.vao);
+      tagOf(UU, oU) {
+        let yU;
+        if (UU.startsWith("buffer")) yU = oU !== VU.m.ELEMENT_ARRAY_BUFFER ? this.buffers.get(oU) : null === this.vao ? this.defaultElements : this.elements.get(this.vao);
         else {
-          const VV = XV > IV.p.TEXTURE_CUBE_MAP && XV <= IV.p.TEXTURE_CUBE_MAP + 7 ? IV.p.TEXTURE_CUBE_MAP : XV;
-          PV = this.textures.get(65536 * this.unit + VV)
+          const UU = oU > VU.m.TEXTURE_CUBE_MAP && oU <= VU.m.TEXTURE_CUBE_MAP + 7 ? VU.m.TEXTURE_CUBE_MAP : oU;
+          yU = this.textures.get(65536 * this.unit + UU)
         }
-        return PV && this.labels.get(PV) || "?"
+        return yU && this.labels.get(yU) || "?"
       }
-      installLinks(VV, XV) {
-        XV("shaderSource", ((VV, XV) => {
-          let [PV, tV] = XV;
-          "string" === typeof tV && this.sources.set(PV, tV)
-        })), XV("attachShader", ((VV, XV) => {
-          var PV;
-          let [tV, pV] = XV;
-          const fV = null !== (PV = this.attached.get(tV)) && void 0 !== PV ? PV : [];
-          fV.push(pV), this.attached.set(tV, fV)
-        })), XV("linkProgram", ((VV, XV) => {
-          var PV;
-          let [tV] = XV;
-          const pV = null !== (PV = this.programs.get(tV)) && void 0 !== PV ? PV : {
+      installLinks(UU, oU) {
+        oU("shaderSource", ((UU, oU) => {
+          let [yU, qU] = oU;
+          "string" === typeof qU && this.sources.set(yU, qU)
+        })), oU("attachShader", ((UU, oU) => {
+          var yU;
+          let [qU, RU] = oU;
+          const DU = null !== (yU = this.attached.get(qU)) && void 0 !== yU ? yU : [];
+          DU.push(RU), this.attached.set(qU, DU)
+        })), oU("linkProgram", ((UU, oU) => {
+          var yU;
+          let [qU] = oU;
+          const RU = null !== (yU = this.programs.get(qU)) && void 0 !== yU ? yU : {
             id: this.nextProgram++,
-            name: this.nameOf(tV),
+            name: this.nameOf(qU),
             link: null
           };
-          this.programs.set(tV, pV), pV.link && null === pV.link[RV] && this.linksPending--, pV.link = [pV.id, pV.name, hV(this.now()), null, null, 0, null], this.linksPending++, this.links.push(pV.link)
-        })), HV(VV, "getProgramParameter", ((VV, XV, PV) => {
-          var tV;
-          const pV = XV[1] === IV.p.LINK_STATUS && this.counted(VV) ? this.programs.get(XV[0]) : void 0;
-          if (null !== (null === pV || void 0 === pV || null === (tV = pV.link) || void 0 === tV ? void 0 : tV[RV])) return (0, SV.h)(PV, VV, XV);
-          const fV = this.now(),
-            gV = (0, SV.h)(PV, VV, XV),
-            jV = this.now(),
-            ZV = pV.link;
-          return ZV[RV] = hV(jV), ZV[MV] = hV(jV - fV), ZV[AV] = null === ZV[yV] ? 0 : 1, this.linksPending--, gV
+          this.programs.set(qU, RU), RU.link && null === RU.link[uU] && this.linksPending--, RU.link = [RU.id, RU.name, IU(this.now()), null, null, 0, null], this.linksPending++, this.links.push(RU.link)
+        })), iU(UU, "getProgramParameter", ((UU, oU, yU) => {
+          var qU;
+          const RU = oU[1] === VU.m.LINK_STATUS && this.counted(UU) ? this.programs.get(oU[0]) : void 0;
+          if (null !== (null === RU || void 0 === RU || null === (qU = RU.link) || void 0 === qU ? void 0 : qU[uU])) return (0, kU.i)(yU, UU, oU);
+          const DU = this.now(),
+            MU = (0, kU.i)(yU, UU, oU),
+            ZU = this.now(),
+            nU = RU.link;
+          return nU[uU] = IU(ZU), nU[XU] = IU(ZU - DU), nU[EU] = null === nU[WU] ? 0 : 1, this.linksPending--, MU
         }))
       }
-      nameOf(VV) {
-        for (const pV of null !== (XV = this.attached.get(VV)) && void 0 !== XV ? XV : []) {
-          var XV, PV, tV;
-          const VV = null === (PV = IV.H.exec(null !== (tV = this.sources.get(pV)) && void 0 !== tV ? tV : "")) || void 0 === PV ? void 0 : PV[1];
-          if (VV) return VV
+      nameOf(UU) {
+        for (const RU of null !== (oU = this.attached.get(UU)) && void 0 !== oU ? oU : []) {
+          var oU, yU, qU;
+          const UU = null === (yU = VU.J.exec(null !== (qU = this.sources.get(RU)) && void 0 !== qU ? qU : "")) || void 0 === yU ? void 0 : yU[1];
+          if (UU) return UU
         }
         return "?"
       }
     }
 
-    function HV(VV, XV, PV) {
-      (0, SV.k)(VV, XV, (VV => function() {
-        for (var XV = arguments.length, tV = new Array(XV), pV = 0; pV < XV; pV++) tV[pV] = arguments[pV];
-        return PV(this, tV, VV)
+    function iU(UU, oU, yU) {
+      (0, kU.l)(UU, oU, (UU => function() {
+        for (var oU = arguments.length, qU = new Array(oU), RU = 0; RU < oU; RU++) qU[RU] = arguments[RU];
+        return yU(this, qU, UU)
       }))
     }
-    const mV = 37143;
-    class VX {
-      constructor(VV) {
-        this.fenceSync = VV, this.pending = [], this.polls = 0, this.lateDone = 0, this.skipped = 0
+    const fU = 37143;
+    class Uo {
+      constructor(UU) {
+        this.fenceSync = UU, this.pending = [], this.polls = 0, this.lateDone = 0, this.skipped = 0
       }
-      put(VV, XV, PV) {
+      put(UU, oU, yU) {
         if (this.pending.length >= 256) return this.skipped++, !1;
-        const tV = this.fenceSync(VV);
-        return null === tV ? (this.skipped++, !1) : (this.pending.push({
-          gl: VV,
-          sync: tV,
-          row: XV,
-          doneCol: PV
+        const qU = this.fenceSync(UU);
+        return null === qU ? (this.skipped++, !1) : (this.pending.push({
+          gl: UU,
+          sync: qU,
+          row: oU,
+          doneCol: yU
         }), !0)
       }
-      poll(VV, XV) {
+      poll(UU, oU) {
         if (0 === this.pending.length) return;
         this.polls++;
-        const PV = null === XV || VV - XV > 8;
-        let tV = 0;
-        for (const pV of this.pending) {
-          if (pV.gl.isContextLost()) {
-            tV++;
+        const yU = null === oU || UU - oU > 8;
+        let qU = 0;
+        for (const RU of this.pending) {
+          if (RU.gl.isContextLost()) {
+            qU++;
             continue
           }
-          const XV = pV.gl.getSyncParameter(pV.sync, 37140);
-          if (37144 === XV) break;
-          37145 === XV ? (pV.row[pV.doneCol] = hV(VV), pV.row[pV.doneCol + 1] = PV ? 1 : 0, PV && this.lateDone++, pV.gl.deleteSync(pV.sync), tV++) : (pV.row[pV.doneCol + 1] = -1, tV++)
+          const oU = RU.gl.getSyncParameter(RU.sync, 37140);
+          if (37144 === oU) break;
+          37145 === oU ? (RU.row[RU.doneCol] = IU(UU), RU.row[RU.doneCol + 1] = yU ? 1 : 0, yU && this.lateDone++, RU.gl.deleteSync(RU.sync), qU++) : (RU.row[RU.doneCol + 1] = -1, qU++)
         }
-        this.pending.splice(0, tV)
+        this.pending.splice(0, qU)
       }
       dropAll() {
-        for (const VV of this.pending) VV.gl.isContextLost() || VV.gl.deleteSync(VV.sync);
+        for (const UU of this.pending) UU.gl.isContextLost() || UU.gl.deleteSync(UU.sync);
         this.pending.length = 0
       }
     }
 
-    function XX(VV) {
-      return XV => {
-        Reflect.apply(VV, XV, [])
+    function oo(UU) {
+      return oU => {
+        Reflect.apply(UU, oU, [])
       }
     }
-    const PX = ["due", "ran", "n"];
-    class tX {
-      constructor(VV, XV) {
-        this.clock = VV, this.PU = XV, this.rows = new QV(PX, 2e4), this.timer = null, this.due = 0, this.stopAtMs = 1 / 0, this.lastRan = null, this.run = null, this.rc = () => {
-          const VV = this.clock.now();
-          this.keep(this.due, VV);
-          const XV = this.lastRan;
-          this.lastRan = VV, this.PU(VV, XV), VV >= this.stopAtMs ? this.timer = null : this.schedule()
+    const yo = ["due", "ran", "n"];
+    class qo {
+      constructor(UU, oU) {
+        this.clock = UU, this.YF = oU, this.rows = new gU(yo, 2e4), this.timer = null, this.due = 0, this.stopAtMs = 1 / 0, this.lastRan = null, this.run = null, this.NT = () => {
+          const UU = this.clock.now();
+          this.keep(this.due, UU);
+          const oU = this.lastRan;
+          this.lastRan = UU, this.YF(UU, oU), UU >= this.stopAtMs ? this.timer = null : this.schedule()
         }
       }
-      start(VV) {
-        this.stopAtMs = VV, null === this.timer && (this.lastRan = null, this.run = null, this.schedule())
+      start(UU) {
+        this.stopAtMs = UU, null === this.timer && (this.lastRan = null, this.run = null, this.schedule())
       }
-      stopAt(VV) {
-        this.stopAtMs = VV
+      stopAt(UU) {
+        this.stopAtMs = UU
       }
       stop() {
         null !== this.timer && (this.clock.clearTimeout(this.timer), this.timer = null)
       }
       schedule() {
-        this.due = this.clock.now() + 4, this.timer = this.clock.setTimeout(this.rc, 4)
+        this.due = this.clock.now() + 4, this.timer = this.clock.setTimeout(this.NT, 4)
       }
-      keep(VV, XV) {
-        const PV = XV - VV <= 2;
-        if (PV && null !== this.run) return this.run[1] = hV(XV), void this.run[2]++;
-        const tV = [hV(VV), hV(XV), 1];
-        this.run = this.rows.push(tV) && PV ? tV : null
+      keep(UU, oU) {
+        const yU = oU - UU <= 2;
+        if (yU && null !== this.run) return this.run[1] = IU(oU), void this.run[2]++;
+        const qU = [IU(UU), IU(oU), 1];
+        this.run = this.rows.push(qU) && yU ? qU : null
       }
     }
-    var pX = PV(1533);
-    const fX = 40,
-      IX = ["startTime", "duration", "blockingDuration", "renderStart", "styleAndLayoutStart", "scriptsDropped", "scripts"],
-      SX = ["name", "invoker", "invokerType", "sourceURL", "sourceFunctionName", "sourceCharPosition", "startTime", "executionStart", "duration", "forcedStyleAndLayoutDuration", "pauseDuration"];
-    class gX extends QV {
+    var Ro = yU(1635);
+    const Do = 40,
+      Vo = ["startTime", "duration", "blockingDuration", "renderStart", "styleAndLayoutStart", "scriptsDropped", "scripts"],
+      ko = ["name", "invoker", "invokerType", "sourceURL", "sourceFunctionName", "sourceCharPosition", "startTime", "executionStart", "duration", "forcedStyleAndLayoutDuration", "pauseDuration"];
+    class Mo extends gU {
       constructor() {
-        super(IX, 6e3), this.scriptCols = SX, this.supported = !1
+        super(Vo, 6e3), this.scriptCols = ko, this.supported = !1
       }
       toJSON() {
         return {
@@ -701,152 +701,152 @@ export const modules = {
       }
     }
 
-    function jX(VV) {
-      const XV = String(null !== VV && void 0 !== VV ? VV : ""),
-        PV = XV.search(/[?#]/);
-      return (PV < 0 ? XV : XV.slice(0, PV)).slice(0, 300)
+    function Zo(UU) {
+      const oU = String(null !== UU && void 0 !== UU ? UU : ""),
+        yU = oU.search(/[?#]/);
+      return (yU < 0 ? oU : oU.slice(0, yU)).slice(0, 300)
     }
 
-    function ZX(VV) {
-      const XV = String(null !== VV && void 0 !== VV ? VV : "");
-      return (/^[a-z][a-z0-9+.-]*:\/\//i.test(XV) ? jX(XV) : XV).slice(0, 200)
+    function no(UU) {
+      const oU = String(null !== UU && void 0 !== UU ? UU : "");
+      return (/^[a-z][a-z0-9+.-]*:\/\//i.test(oU) ? Zo(oU) : oU).slice(0, 200)
     }
 
-    function cX(VV) {
-      return "number" === typeof VV ? hV(VV) : null
+    function To(UU) {
+      return "number" === typeof UU ? IU(UU) : null
     }
 
-    function bX() {
-      const VV = new gX;
-      return VV.supported = null !== (0, pX.c)("long-animation-frame", (XV => {
-        VV.push(function(VV) {
-          const XV = Array.from(VV.scripts);
-          return [cX(VV.startTime), cX(VV.duration), cX(VV.blockingDuration), cX(VV.renderStart), cX(VV.styleAndLayoutStart), Math.max(0, XV.length - fX), XV.slice(0, fX).map((VV => {
-            var XV, PV, tV, pV;
-            return [String(null !== (XV = VV.name) && void 0 !== XV ? XV : "").slice(0, 80), ZX(VV.invoker), String(null !== (PV = VV.invokerType) && void 0 !== PV ? PV : ""), jX(VV.sourceURL), String(null !== (tV = VV.sourceFunctionName) && void 0 !== tV ? tV : "").slice(0, 120), null !== (pV = VV.sourceCharPosition) && void 0 !== pV ? pV : null, cX(VV.startTime), cX(VV.executionStart), cX(VV.duration), cX(VV.forcedStyleAndLayoutDuration), cX(VV.pauseDuration)]
+    function ho() {
+      const UU = new Mo;
+      return UU.supported = null !== (0, Ro.b)("long-animation-frame", (oU => {
+        UU.push(function(UU) {
+          const oU = Array.from(UU.scripts);
+          return [To(UU.startTime), To(UU.duration), To(UU.blockingDuration), To(UU.renderStart), To(UU.styleAndLayoutStart), Math.max(0, oU.length - Do), oU.slice(0, Do).map((UU => {
+            var oU, yU, qU, RU;
+            return [String(null !== (oU = UU.name) && void 0 !== oU ? oU : "").slice(0, 80), no(UU.invoker), String(null !== (yU = UU.invokerType) && void 0 !== yU ? yU : ""), Zo(UU.sourceURL), String(null !== (qU = UU.sourceFunctionName) && void 0 !== qU ? qU : "").slice(0, 120), null !== (RU = UU.sourceCharPosition) && void 0 !== RU ? RU : null, To(UU.startTime), To(UU.executionStart), To(UU.duration), To(UU.forcedStyleAndLayoutDuration), To(UU.pauseDuration)]
           }))]
-        }(XV))
-      })), VV
+        }(oU))
+      })), UU
     }
-    const kX = 12e4,
-      LX = ["f", "raf", "sub", "done", "doneLate", "draws", "binds", "newPipes", "upCalls", "upBytes", "allocBytes", "readbacks", "linksPending", "ahead"],
-      TX = ["f", "seg", "sub", "done", "doneLate", "draws", "newPipes", "upBytes"],
-      wX = oV(LX, "sub"),
-      nX = oV(LX, "done"),
-      eX = oV(TX, "f"),
-      sX = oV(TX, "done");
-    class YX {
-      constructor(VV, XV, PV, tV, pV) {
-        this.gl = VV, this.clock = PV, this.options = pV, this.record = void 0, this.fences = void 0, this.heartbeat = void 0, this.until = null, this.framesSinceView = null, this.lastFenced = null, this.segsThisFrame = [], this.watchedNow = null, this.uploadOwed = !1, this.rc = (VV, XV) => {
-          this.fences.poll(VV, XV), null !== this.until && VV >= this.until && this.endCapture()
-        }, this.targetSwitch = VV => {
-          if (null === this.until || VV !== this.gl.main || this.segsThisFrame.length >= 32) return;
+    const Po = 12e4,
+      po = ["f", "raf", "sub", "done", "doneLate", "draws", "binds", "newPipes", "upCalls", "upBytes", "allocBytes", "readbacks", "linksPending", "ahead"],
+      mo = ["f", "seg", "sub", "done", "doneLate", "draws", "newPipes", "upBytes"],
+      Co = LU(po, "sub"),
+      wo = LU(po, "done"),
+      Ko = LU(mo, "f"),
+      Fo = LU(mo, "done");
+    class eo {
+      constructor(UU, oU, yU, qU, RU) {
+        this.gl = UU, this.clock = yU, this.options = RU, this.record = void 0, this.fences = void 0, this.heartbeat = void 0, this.until = null, this.framesSinceView = null, this.lastFenced = null, this.segsThisFrame = [], this.watchedNow = null, this.uploadOwed = !1, this.NT = (UU, oU) => {
+          this.fences.poll(UU, oU), null !== this.until && UU >= this.until && this.endCapture()
+        }, this.targetSwitch = UU => {
+          if (null === this.until || UU !== this.gl.main || this.segsThisFrame.length >= 32) return;
           if (!this.options.segFences || !this.uploadOwed && !this.watched()) return;
-          const XV = this.gl.pass;
-          if (XV.draws + XV.clears + XV.upBytes === 0 || VV.isContextLost()) return;
-          const PV = [null, this.segsThisFrame.length, hV(this.clock.now()), null, null, XV.draws, XV.newPipes, XV.upBytes];
-          this.fences.put(VV, PV, sX) && (this.gl.resetPass(), this.uploadOwed = !1, this.segsThisFrame.push(PV), this.record.segs.push(PV))
+          const oU = this.gl.pass;
+          if (oU.draws + oU.clears + oU.upBytes === 0 || UU.isContextLost()) return;
+          const yU = [null, this.segsThisFrame.length, IU(this.clock.now()), null, null, oU.draws, oU.newPipes, oU.upBytes];
+          this.fences.put(UU, yU, Fo) && (this.gl.resetPass(), this.uploadOwed = !1, this.segsThisFrame.push(yU), this.record.segs.push(yU))
         }, this.bigUpload = () => {
           null !== this.until && null !== this.gl.main && (this.uploadOwed = !0)
-        }, this.fences = new VX(XV), this.heartbeat = new tX(PV, this.rc), VV.onTargetSwitch = this.targetSwitch, VV.onBigUpload = this.bigUpload;
-        const fV = this.fences;
+        }, this.fences = new Uo(oU), this.heartbeat = new qo(yU, this.NT), UU.onTargetSwitch = this.targetSwitch, UU.onBigUpload = this.bigUpload;
+        const DU = this.fences;
         this.record = {
           version: 1,
-          segFences: pV.segFences,
+          segFences: RU.segFences,
           get labelled() {
-            return VV.labelled
+            return UU.labelled
           },
           joined: [],
           view: null,
           until: null,
-          frames: new QV(LX, 12e3),
-          segs: new QV(TX, 4e4),
-          ups: VV.ups,
-          pipes: VV.pipes,
-          links: VV.links,
+          frames: new gU(po, 12e3),
+          segs: new gU(mo, 4e4),
+          ups: UU.ups,
+          pipes: UU.pipes,
+          links: UU.links,
           ticks: this.heartbeat.rows,
           poll: {
             everyMs: 4,
             get n() {
-              return fV.polls
+              return DU.polls
             },
             get lateN() {
-              return fV.lateDone
+              return DU.lateDone
             },
             get skipped() {
-              return fV.skipped
+              return DU.skipped
             }
           },
-          loaf: tV
+          loaf: qU
         }
       }
       joined() {
-        const VV = this.clock.now();
-        this.record.joined.push(hV(VV)), this.setUntil(VV + kX), this.heartbeat.start(VV + kX)
+        const UU = this.clock.now();
+        this.record.joined.push(IU(UU)), this.setUntil(UU + Po), this.heartbeat.start(UU + Po)
       }
       view() {
-        const VV = this.clock.now();
-        this.record.view = hV(VV), this.framesSinceView = 0, null !== this.until && (this.setUntil(VV + 25e3), this.heartbeat.stopAt(VV + 25e3))
+        const UU = this.clock.now();
+        this.record.view = IU(UU), this.framesSinceView = 0, null !== this.until && (this.setUntil(UU + 25e3), this.heartbeat.stopAt(UU + 25e3))
       }
-      frame(VV, XV) {
-        const PV = this.gl.takeFrame(),
-          pV = this.gl.main,
-          fV = this.segsThisFrame;
+      frame(UU, oU) {
+        const yU = this.gl.takeFrame(),
+          RU = this.gl.main,
+          DU = this.segsThisFrame;
         this.segsThisFrame = [], this.watchedNow = null, null !== this.framesSinceView && this.framesSinceView++;
-        const IV = VV.headerWord(tV.L.FrameIndex);
-        for (const tV of fV) tV[eX] = IV;
+        const VU = UU.headerWord(qU.O.FrameIndex);
+        for (const qU of DU) qU[Ko] = VU;
         if (null === this.until) return void this.gl.resetPass();
-        const SV = VV.headerWord(tV.L.Pacing) & tV.ib.AheadMask,
-          gV = [IV, hV(XV), null, null, null, PV.draws, PV.binds, PV.newPipes, PV.upCalls];
-        gV.push(PV.upBytes, PV.allocBytes, PV.readbacks, this.gl.linksPending, SV);
-        if ((PV.draws + PV.clears + PV.upCalls + PV.binds > 0 || this.uploadOwed) && null !== pV && !pV.isContextLost()) {
-          const VV = hV(this.clock.now());
-          this.fences.put(pV, gV, nX) && (gV[wX] = VV, this.lastFenced = gV, PV.flushes > 0 && this.options.flush(pV))
+        const kU = UU.headerWord(qU.O.Pacing) & qU.hb.AheadMask,
+          MU = [VU, IU(oU), null, null, null, yU.draws, yU.binds, yU.newPipes, yU.upCalls];
+        MU.push(yU.upBytes, yU.allocBytes, yU.readbacks, this.gl.linksPending, kU);
+        if ((yU.draws + yU.clears + yU.upCalls + yU.binds > 0 || this.uploadOwed) && null !== RU && !RU.isContextLost()) {
+          const UU = IU(this.clock.now());
+          this.fences.put(RU, MU, wo) && (MU[Co] = UU, this.lastFenced = MU, yU.flushes > 0 && this.options.flush(RU))
         }
-        this.gl.resetPass(), this.uploadOwed = !1, this.record.frames.push(gV)
+        this.gl.resetPass(), this.uploadOwed = !1, this.record.frames.push(MU)
       }
       endCapture() {
         this.until = null, this.heartbeat.stop(), this.fences.dropAll(), this.lastFenced = null, this.uploadOwed = !1
       }
-      setUntil(VV) {
-        this.until = VV, this.record.until = hV(VV)
+      setUntil(UU) {
+        this.until = UU, this.record.until = IU(UU)
       }
       watched() {
         if (null === this.watchedNow) {
-          const VV = null !== this.framesSinceView && this.framesSinceView < 300,
-            XV = this.lastFenced,
-            PV = null === XV || void 0 === XV ? void 0 : XV[wX],
-            tV = null !== XV && null === XV[nX] && "number" === typeof PV && this.clock.now() - PV >= 100;
-          this.watchedNow = VV || tV
+          const UU = null !== this.framesSinceView && this.framesSinceView < 300,
+            oU = this.lastFenced,
+            yU = null === oU || void 0 === oU ? void 0 : oU[Co],
+            qU = null !== oU && null === oU[wo] && "number" === typeof yU && this.clock.now() - yU >= 100;
+          this.watchedNow = UU || qU
         }
         return this.watchedNow
       }
     }
-    let UX = null;
+    let so = null;
 
-    function CX() {
-      if (null !== UX) return UX;
+    function ro() {
+      if (null !== so) return so;
       if ("undefined" === typeof WebGL2RenderingContext) return null;
-      (0, fV.g)().stallLabels = "1";
-      const VV = WebGL2RenderingContext.prototype,
-        XV = (PV = VV.fenceSync, VV => Reflect.apply(PV, VV, [mV, 0]));
-      var PV;
-      const tV = {
-          flush: XX(VV.flush),
-          segFences: "0" !== (0, pV.k)("stallSegs")
+      (0, DU.i)().stallLabels = "1";
+      const UU = WebGL2RenderingContext.prototype,
+        oU = (yU = UU.fenceSync, UU => Reflect.apply(yU, UU, [fU, 0]));
+      var yU;
+      const qU = {
+          flush: oo(UU.flush),
+          segFences: "0" !== (0, RU.k)("stallSegs")
         },
-        IV = new xV;
-      IV.install(VV);
-      const SV = {
+        VU = new cU;
+      VU.install(UU);
+      const kU = {
         now: () => performance.now(),
-        setTimeout: (VV, XV) => window.setTimeout(VV, XV),
-        clearTimeout: VV => {
-          window.clearTimeout(VV)
+        setTimeout: (UU, oU) => window.setTimeout(UU, oU),
+        clearTimeout: UU => {
+          window.clearTimeout(UU)
         }
       };
-      return UX = new YX(IV, XV, SV, bX(), tV), window.bloxdStall = UX.record, UX
+      return so = new eo(VU, oU, kU, ho(), qU), window.bloxdStall = so.record, so
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

@@ -1,776 +1,427 @@
 export const id = 651;
 export const ids = [651];
 export const modules = {
-  55621: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      ReadExrDataAsync: () => cX,
-      _ExrTextureLoader: () => ZX
+  55924: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      default: () => sU
     });
-    var tV = PV(41666),
-      pV = PV(40003),
-      fV = PV(43410);
-    const IV = 4,
-      SV = 4,
-      gV = 1,
-      jV = 2,
-      ZV = 8,
-      cV = 65536,
-      bV = cV >> 3,
-      kV = 14,
-      LV = 65537,
-      TV = 1 << kV,
-      wV = TV - 1,
-      nV = 59,
-      eV = 63,
-      sV = 2 + eV - nV;
-    var YV, UV;
+    var qU = yU(68),
+      RU = yU(6242),
+      DU = yU(2028),
+      VU = yU(1350),
+      kU = yU.n(VU),
+      MU = yU(1799),
+      ZU = yU(1440),
+      nU = yU(6233),
+      TU = yU(6238),
+      hU = yU(6240),
+      PU = yU(1548);
 
-    function CV(VV, XV) {
-      const PV = new Uint8Array(VV);
-      let tV = 0;
-      for (; 0 != PV[XV.value + tV];) tV += 1;
-      const pV = (new TextDecoder).decode(PV.slice(XV.value, XV.value + tV));
-      return XV.value = XV.value + tV + 1, pV
+    function pU(UU) {
+      return UU.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    }
+    nU.e.registerLanguage("javascript", TU.d), nU.e.registerLanguage("typescript", hU.d);
+
+    function mU(UU, oU) {
+      const yU = pU(UU).replace(/"/g, "&quot;");
+      return `<button type="button" class="DocsCopyButton ${oU}" title="${yU}" aria-label="${yU}"><svg class="DocsCopyIcon" viewBox="0 0 16 16" aria-hidden="true"><rect x="5.5" y="5.5" width="8.5" height="8.5"/><path d="M10.5 3.5V1.5H1.5v9h2"/></svg><svg class="DocsCopiedIcon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-7.5"/></svg></button>`
     }
 
-    function lV(VV, XV) {
-      const PV = VV.getInt32(XV.value, !0);
-      return XV.value += IV, PV
+    function CU(UU, oU) {
+      const yU = [],
+        qU = UU.toLowerCase(),
+        RU = oU.toLowerCase();
+      let DU = 0;
+      for (; DU < UU.length;) {
+        const VU = qU.indexOf(RU, DU);
+        if (-1 === VU) {
+          yU.push(UU.slice(DU));
+          break
+        }
+        VU > DU && yU.push(UU.slice(DU, VU)), yU.push((0, PU.jsx)("mark", {
+          className: "DocsHighlight",
+          children: UU.slice(VU, VU + oU.length)
+        }, VU)), DU = VU + oU.length
+      }
+      return yU
     }
-
-    function EV(VV, XV) {
-      const PV = VV.getUint32(XV.value, !0);
-      return XV.value += IV, PV
-    }
-
-    function OV(VV, XV) {
-      const PV = VV.getUint8(XV.value);
-      return XV.value += gV, PV
-    }
-
-    function FV(VV, XV) {
-      const PV = VV.getUint16(XV.value, !0);
-      return XV.value += jV, PV
-    }
-
-    function KV(VV, XV) {
-      const PV = VV[XV.value];
-      return XV.value += gV, PV
-    }
-
-    function rV(VV, XV) {
-      let PV;
-      return PV = "getBigInt64" in DataView.prototype ? Number(VV.getBigInt64(XV.value, !0)) : VV.getUint32(XV.value + 4, !0) + Number(VV.getUint32(XV.value, !0) << 32), XV.value += ZV, PV
-    }
-
-    function WV(VV, XV) {
-      const PV = VV.getFloat32(XV.value, !0);
-      return XV.value += SV, PV
-    }
-
-    function dV(VV, XV) {
-      return (0, fV.e)(FV(VV, XV))
-    }
-
-    function aV(VV, XV) {
-      return (0, fV.m)((0, pV.Clamp)(WV(VV, XV), -fV.i, fV.i))
-    }
-
-    function iV(VV, XV, PV, tV) {
-      switch (PV) {
-        case "string":
-        case "stringvector":
-        case "iccProfile":
-          return function(VV, XV, PV) {
-            const tV = (new TextDecoder).decode(new Uint8Array(VV).slice(XV.value, XV.value + PV));
-            return XV.value = XV.value + PV, tV
-          }(VV.buffer, XV, tV);
-        case "chlist":
-          return function(VV, XV, PV) {
-            const tV = XV.value,
-              pV = [];
-            for (; XV.value < tV + PV - 1;) {
-              const PV = CV(VV.buffer, XV),
-                tV = lV(VV, XV),
-                fV = OV(VV, XV);
-              XV.value += 3;
-              const IV = lV(VV, XV),
-                SV = lV(VV, XV);
-              pV.push({
-                name: PV,
-                pixelType: tV,
-                pLinear: fV,
-                xSampling: IV,
-                ySampling: SV
+    var wU = yU(1721),
+      KU = yU(1695),
+      FU = yU(39795),
+      eU = yU(39804);
+    const lU = {
+        clientOptions: {
+          tabStep: "docsClientOptionsTab",
+          tabText: "codeEditor:tutorialClientOptionsTab",
+          pageStep: "docsClientOptions",
+          pageText: "codeEditor:tutorialClientOptions"
+        },
+        apiReference: {
+          tabStep: "docsApiReferenceTab",
+          tabText: "codeEditor:tutorialApiReferenceTab",
+          pageStep: "docsApiReference",
+          pageText: "codeEditor:tutorialApiReference"
+        },
+        callbacks: {
+          tabStep: "docsCallbacksTab",
+          tabText: "codeEditor:tutorialCallbacksTab",
+          pageStep: "docsCallbacks",
+          pageText: "codeEditor:tutorialCallbacks"
+        }
+      },
+      sU = (0, qU.memo)((function(UU) {
+        var oU, yU, VU, TU, hU, sU, rU;
+        let {
+          popOutDocs: aU,
+          hideDocs: OU,
+          tutorialEnabled: JU
+        } = UU;
+        const [GU, YU] = (0, qU.useState)(RU.e[0].id), QU = (0, qU.useRef)(null), AU = (0, qU.useRef)(null), [HU, bU] = (0, qU.useState)(""), [xU, NU] = (0, qU.useState)(0), [zU, vU] = (0, qU.useState)(null), [tU, gU] = (0, qU.useState)(!1), [LU, IU] = (0, qU.useState)(160), BU = (0, qU.useRef)(!1), jU = (0, qU.useRef)(null), SU = (0, FU.j)("docsOverview"), [dU, uU] = (0, qU.useState)(0), XU = Object.values(lU).some((UU => (null === UU || void 0 === UU ? void 0 : UU.tabStep) === SU));
+        (0, qU.useEffect)((() => {
+          XU && HU.length > 0 && (bU(""), uU((UU => UU + 1)))
+        }), [XU, HU]);
+        const EU = HU.length > 0,
+          WU = (0, qU.useMemo)((() => function(UU) {
+            if (!UU) return [];
+            const oU = UU.toLowerCase(),
+              yU = [];
+            for (const qU of RU.e) {
+              const UU = qU.content.toLowerCase();
+              let RU = 0,
+                DU = -1,
+                VU = 0,
+                kU = UU.indexOf(oU, VU);
+              for (; - 1 !== kU;) - 1 === DU && (DU = kU), RU++, VU = kU + oU.length, kU = UU.indexOf(oU, VU);
+              if (0 === RU) continue;
+              const MU = Math.max(0, DU - 40),
+                ZU = Math.min(qU.content.length, DU + oU.length + 40),
+                nU = (MU > 0 ? "..." : "") + qU.content.slice(MU, ZU).replace(/\n/g, " ") + (ZU < qU.content.length ? "..." : "");
+              yU.push({
+                doc: qU,
+                matchCount: RU,
+                snippet: nU
               })
             }
-            return XV.value += 1, pV
-          }(VV, XV, tV);
-        case "chromaticities":
-          return function(VV, XV) {
-            return {
-              redX: WV(VV, XV),
-              redY: WV(VV, XV),
-              greenX: WV(VV, XV),
-              greenY: WV(VV, XV),
-              blueX: WV(VV, XV),
-              blueY: WV(VV, XV),
-              whiteX: WV(VV, XV),
-              whiteY: WV(VV, XV)
-            }
-          }(VV, XV);
-        case "compression":
-          return function(VV, XV) {
-            return OV(VV, XV)
-          }(VV, XV);
-        case "box2i":
-          return function(VV, XV) {
-            return {
-              xMin: lV(VV, XV),
-              yMin: lV(VV, XV),
-              xMax: lV(VV, XV),
-              yMax: lV(VV, XV)
-            }
-          }(VV, XV);
-        case "lineOrder":
-          return function(VV, XV) {
-            const PV = OV(VV, XV);
-            return UV[PV]
-          }(VV, XV);
-        case "float":
-          return WV(VV, XV);
-        case "v2f":
-          return function(VV, XV) {
-            return [WV(VV, XV), WV(VV, XV)]
-          }(VV, XV);
-        case "v3f":
-          return function(VV, XV) {
-            return [WV(VV, XV), WV(VV, XV), WV(VV, XV)]
-          }(VV, XV);
-        case "int":
-          return lV(VV, XV);
-        case "rational":
-          return function(VV, XV) {
-            return [lV(VV, XV), EV(VV, XV)]
-          }(VV, XV);
-        case "timecode":
-          return function(VV, XV) {
-            return [EV(VV, XV), EV(VV, XV)]
-          }(VV, XV);
-        case "preview":
-          return XV.value += tV, "skipped";
-        default:
-          return void(XV.value += tV)
-      }
-    }
-
-    function zV(VV) {
-      for (let XV = 1; XV < VV.length; XV++) {
-        const PV = VV[XV - 1] + VV[XV] - 128;
-        VV[XV] = PV
-      }
-    }
-
-    function uV(VV, XV) {
-      let PV = 0,
-        tV = Math.floor((VV.length + 1) / 2),
-        pV = 0;
-      const fV = VV.length - 1;
-      for (; !(pV > fV) && (XV[pV++] = VV[PV++], !(pV > fV));) XV[pV++] = VV[tV++]
-    }! function(VV) {
-      VV[VV.NO_COMPRESSION = 0] = "NO_COMPRESSION", VV[VV.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", VV[VV.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", VV[VV.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", VV[VV.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", VV[VV.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
-    }(YV || (YV = {})),
-    function(VV) {
-      VV[VV.INCREASING_Y = 0] = "INCREASING_Y", VV[VV.DECREASING_Y = 1] = "DECREASING_Y"
-    }(UV || (UV = {}));
-    const vV = 20000630;
-
-    function DV(VV, XV) {
-      if (VV.getUint32(0, !0) != vV) throw new Error("Incorrect OpenEXR format");
-      const PV = VV.getUint8(4),
-        pV = VV.getUint8(5),
-        fV = {
-          singleTile: !!(2 & pV),
-          longName: !!(4 & pV),
-          deepFormat: !!(8 & pV),
-          multiPart: !!(16 & pV)
-        };
-      XV.value = 8;
-      const IV = {};
-      let SV = !0;
-      for (; SV;) {
-        const PV = CV(VV.buffer, XV);
-        if (PV) {
-          const pV = CV(VV.buffer, XV),
-            fV = iV(VV, XV, pV, EV(VV, XV));
-          void 0 === fV ? tV.d.Warn(`Unknown header attribute type ${pV}'.`) : IV[PV] = fV
-        } else SV = !1
-      }
-      if (0 != (-5 & pV)) throw new Error("Unsupported file format");
-      return {
-        version: PV,
-        spec: fV,
-        ...IV
-      }
-    }
-    const BV = 32768,
-      QV = 65535;
-
-    function oV(VV, XV, PV, tV, pV) {
-      for (; PV < VV;) XV = XV << 8 | KV(tV, pV), PV += 8;
-      return {
-        l: XV >> (PV -= VV) & (1 << VV) - 1,
-        c: XV,
-        lc: PV
-      }
-    }
-
-    function hV(VV, XV, PV, tV) {
-      return {
-        c: VV = VV << 8 | KV(PV, tV),
-        lc: XV += 8
-      }
-    }
-
-    function qV(VV, XV, PV, tV, pV, fV, IV, SV, gV) {
-      if (VV == XV) {
-        if (tV < 8) {
-          const VV = hV(PV, tV, pV, fV);
-          PV = VV.c, tV = VV.lc
-        }
-        let VV = PV >> (tV -= 8);
-        if (VV = new Uint8Array([VV])[0], SV.value + VV > gV) return null;
-        const XV = IV[SV.value - 1];
-        for (; VV-- > 0;) IV[SV.value++] = XV
-      } else {
-        if (!(SV.value < gV)) return null;
-        IV[SV.value++] = VV
-      }
-      return {
-        c: PV,
-        lc: tV
-      }
-    }
-    const GV = new Array(59);
-
-    function JV(VV, XV, PV, tV, pV, fV) {
-      const IV = XV;
-      let SV = 0,
-        gV = 0;
-      for (; tV <= pV; tV++) {
-        if (IV.value - XV.value > PV) return;
-        let jV = oV(6, SV, gV, VV, IV);
-        const ZV = jV.l;
-        if (SV = jV.c, gV = jV.lc, fV[tV] = ZV, ZV == eV) {
-          if (IV.value - XV.value > PV) throw new Error("Error in HufUnpackEncTable");
-          jV = oV(8, SV, gV, VV, IV);
-          let ZV = jV.l + sV;
-          if (SV = jV.c, gV = jV.lc, tV + ZV > pV + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; ZV--;) fV[tV++] = 0;
-          tV--
-        } else if (ZV >= nV) {
-          let VV = ZV - nV + 2;
-          if (tV + VV > pV + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; VV--;) fV[tV++] = 0;
-          tV--
-        }
-      }! function(VV) {
-        for (let PV = 0; PV <= 58; ++PV) GV[PV] = 0;
-        for (let PV = 0; PV < LV; ++PV) GV[VV[PV]] += 1;
-        let XV = 0;
-        for (let PV = 58; PV > 0; --PV) {
-          const VV = XV + GV[PV] >> 1;
-          GV[PV] = XV, XV = VV
-        }
-        for (let PV = 0; PV < LV; ++PV) {
-          const XV = VV[PV];
-          XV > 0 && (VV[PV] = XV | GV[XV]++ << 6)
-        }
-      }(fV)
-    }
-
-    function NV(VV) {
-      return 63 & VV
-    }
-
-    function RV(VV) {
-      return VV >> 6
-    }
-
-    function MV(VV, XV, PV, tV, pV, fV) {
-      const IV = PV.value,
-        SV = EV(XV, PV),
-        gV = EV(XV, PV);
-      PV.value += 4;
-      const jV = EV(XV, PV);
-      if (PV.value += 4, SV < 0 || SV >= LV || gV < 0 || gV >= LV) throw new Error("Wrong HUF_ENCSIZE");
-      const ZV = new Array(LV),
-        cV = new Array(TV);
-      ! function(VV) {
-        for (let XV = 0; XV < TV; XV++) VV[XV] = {}, VV[XV].len = 0, VV[XV].lit = 0, VV[XV].p = null
-      }(cV);
-      if (JV(VV, PV, tV - (PV.value - IV), SV, gV, ZV), jV > 8 * (tV - (PV.value - IV))) throw new Error("Wrong hufUncompress");
-      ! function(VV, XV, PV, tV) {
-        for (; XV <= PV; XV++) {
-          const PV = RV(VV[XV]),
-            pV = NV(VV[XV]);
-          if (PV >> pV) throw new Error("Invalid table entry");
-          if (pV > kV) {
-            const VV = tV[PV >> pV - kV];
-            if (VV.len) throw new Error("Invalid table entry");
-            if (VV.lit++, VV.p) {
-              const XV = VV.p;
-              VV.p = new Array(VV.lit);
-              for (let PV = 0; PV < VV.lit - 1; ++PV) VV.p[PV] = XV[PV]
-            } else VV.p = new Array(1);
-            VV.p[VV.lit - 1] = XV
-          } else if (pV) {
-            let VV = 0;
-            for (let fV = 1 << kV - pV; fV > 0; fV--) {
-              const fV = tV[(PV << kV - pV) + VV];
-              if (fV.len || fV.p) throw new Error("Invalid table entry");
-              fV.len = pV, fV.lit = XV, VV++
-            }
-          }
-        }
-      }(ZV, SV, gV, cV),
-      function(VV, XV, PV, tV, pV, fV, IV, SV, gV) {
-        let jV = 0,
-          ZV = 0;
-        const cV = IV,
-          bV = Math.trunc(tV.value + (pV + 7) / 8);
-        for (; tV.value < bV;) {
-          let pV = hV(jV, ZV, PV, tV);
-          for (jV = pV.c, ZV = pV.lc; ZV >= kV;) {
-            const IV = XV[jV >> ZV - kV & wV];
-            if (IV.len) {
-              ZV -= IV.len;
-              const VV = qV(IV.lit, fV, jV, ZV, PV, tV, SV, gV, cV);
-              VV && (jV = VV.c, ZV = VV.lc)
-            } else {
-              if (!IV.p) throw new Error("hufDecode issues");
-              let XV;
-              for (XV = 0; XV < IV.lit; XV++) {
-                const kV = NV(VV[IV.p[XV]]);
-                for (; ZV < kV && tV.value < bV;) pV = hV(jV, ZV, PV, tV), jV = pV.c, ZV = pV.lc;
-                if (ZV >= kV && RV(VV[IV.p[XV]]) == (jV >> ZV - kV & (1 << kV) - 1)) {
-                  ZV -= kV;
-                  const VV = qV(IV.p[XV], fV, jV, ZV, PV, tV, SV, gV, cV);
-                  VV && (jV = VV.c, ZV = VV.lc);
-                  break
-                }
-              }
-              if (XV == IV.lit) throw new Error("HufDecode issues")
-            }
-          }
-        }
-        const LV = 8 - pV & 7;
-        for (jV >>= LV, ZV -= LV; ZV > 0;) {
-          const VV = XV[jV << kV - ZV & wV];
-          if (!VV.len) throw new Error("HufDecode issues");
+            return yU.sort(((UU, oU) => oU.matchCount - UU.matchCount)), yU
+          }(HU)), [HU]),
+          cU = EU ? null !== (oU = null !== (yU = null === (VU = WU.find((UU => UU.doc.id === GU))) || void 0 === VU ? void 0 : VU.doc) && void 0 !== yU ? yU : null === (TU = WU[0]) || void 0 === TU ? void 0 : TU.doc) && void 0 !== oU ? oU : null : null !== (hU = RU.e.find((UU => UU.id === GU))) && void 0 !== hU ? hU : RU.e[0],
           {
-            ZV -= VV.len;
-            const XV = qV(VV.lit, fV, jV, ZV, PV, tV, SV, gV, cV);
-            XV && (jV = XV.c, ZV = XV.lc)
-          }
-        }
-      }(ZV, cV, VV, PV, jV, gV, fV, pV, {
-        value: 0
-      })
-    }
-
-    function AV(VV) {
-      return 65535 & VV
-    }
-
-    function yV(VV) {
-      const XV = AV(VV);
-      return XV > 32767 ? XV - 65536 : XV
-    }
-
-    function xV(VV, XV) {
-      const PV = yV(VV),
-        tV = yV(XV),
-        pV = PV + (1 & tV) + (tV >> 1);
-      return {
-        a: pV,
-        b: pV - tV
-      }
-    }
-
-    function HV(VV, XV) {
-      const PV = AV(VV),
-        tV = AV(XV),
-        pV = PV - (tV >> 1) & QV;
-      return {
-        a: tV + pV - BV & QV,
-        b: pV
-      }
-    }
-
-    function mV(VV, XV, PV, tV, pV, fV, IV) {
-      const SV = IV < 16384,
-        gV = PV > pV ? pV : PV;
-      let jV, ZV, cV = 1;
-      for (; cV <= gV;) cV <<= 1;
-      for (cV >>= 1, jV = cV, cV >>= 1; cV >= 1;) {
-        ZV = 0;
-        const IV = ZV + fV * (pV - jV),
-          gV = fV * cV,
-          bV = fV * jV,
-          kV = tV * cV,
-          LV = tV * jV;
-        let TV, wV, nV, eV;
-        for (; ZV <= IV; ZV += bV) {
-          let pV = ZV;
-          const fV = ZV + tV * (PV - jV);
-          for (; pV <= fV; pV += LV) {
-            const PV = pV + kV,
-              tV = pV + gV,
-              fV = tV + kV;
-            if (SV) {
-              let IV = xV(VV[pV + XV], VV[tV + XV]);
-              TV = IV.a, nV = IV.b, IV = xV(VV[PV + XV], VV[fV + XV]), wV = IV.a, eV = IV.b, IV = xV(TV, wV), VV[pV + XV] = IV.a, VV[PV + XV] = IV.b, IV = xV(nV, eV), VV[tV + XV] = IV.a, VV[fV + XV] = IV.b
-            } else {
-              let IV = HV(VV[pV + XV], VV[tV + XV]);
-              TV = IV.a, nV = IV.b, IV = HV(VV[PV + XV], VV[fV + XV]), wV = IV.a, eV = IV.b, IV = HV(TV, wV), VV[pV + XV] = IV.a, VV[PV + XV] = IV.b, IV = HV(nV, eV), VV[tV + XV] = IV.a, VV[fV + XV] = IV.b
-            }
-          }
-          if (PV & cV) {
-            const PV = pV + gV;
-            let tV;
-            tV = SV ? xV(VV[pV + XV], VV[PV + XV]) : HV(VV[pV + XV], VV[PV + XV]), TV = tV.a, VV[PV + XV] = tV.b, VV[pV + XV] = TV
-          }
-        }
-        if (pV & cV) {
-          let pV = ZV;
-          const fV = ZV + tV * (PV - jV);
-          for (; pV <= fV; pV += LV) {
-            const PV = pV + kV;
-            let tV;
-            tV = SV ? xV(VV[pV + XV], VV[PV + XV]) : HV(VV[pV + XV], VV[PV + XV]), TV = tV.a, VV[PV + XV] = tV.b, VV[pV + XV] = TV
-          }
-        }
-        jV = cV, cV >>= 1
-      }
-      return ZV
-    }
-
-    function VX(VV) {
-      return new DataView(VV.array.buffer, VV.offset.value, VV.size)
-    }
-
-    function XX(VV) {
-      const XV = VV.viewer.buffer.slice(VV.offset.value, VV.offset.value + VV.size),
-        PV = new Uint8Array(function(VV) {
-          let XV = VV.byteLength;
-          const PV = [];
-          let tV = 0;
-          const pV = new DataView(VV);
-          for (; XV > 0;) {
-            const VV = pV.getInt8(tV++);
-            if (VV < 0) {
-              const fV = -VV;
-              XV -= fV + 1;
-              for (let VV = 0; VV < fV; VV++) PV.push(pV.getUint8(tV++))
-            } else {
-              const fV = VV;
-              XV -= 2;
-              const IV = pV.getUint8(tV++);
-              for (let VV = 0; VV < fV + 1; VV++) PV.push(IV)
-            }
-          }
-          return PV
-        }(XV)),
-        tV = new Uint8Array(PV.length);
-      return zV(PV), uV(PV, tV), new DataView(tV.buffer)
-    }
-
-    function PX(VV) {
-      const XV = VV.array.slice(VV.offset.value, VV.offset.value + VV.size),
-        PV = fflate.unzlibSync(XV),
-        tV = new Uint8Array(PV.length);
-      return zV(PV), uV(PV, tV), new DataView(tV.buffer)
-    }
-
-    function tX(VV) {
-      const XV = VV.array.slice(VV.offset.value, VV.offset.value + VV.size),
-        PV = fflate.unzlibSync(XV),
-        tV = VV.lines * VV.channels * VV.width,
-        pV = 1 == VV.type ? new Uint16Array(tV) : new Uint32Array(tV);
-      let fV = 0,
-        IV = 0;
-      const SV = new Array(4);
-      for (let gV = 0; gV < VV.lines; gV++)
-        for (let XV = 0; XV < VV.channels; XV++) {
-          let XV = 0;
-          switch (VV.type) {
-            case 1:
-              SV[0] = fV, SV[1] = SV[0] + VV.width, fV = SV[1] + VV.width;
-              for (let tV = 0; tV < VV.width; ++tV) {
-                XV += PV[SV[0]++] << 8 | PV[SV[1]++], pV[IV] = XV, IV++
+            t: iU
+          } = (0, ZU.J)(),
+          fU = iU("codeEditor:copySnippet"),
+          Uo = (0, qU.useMemo)((() => cU ? function(UU, oU, yU, qU) {
+            let RU = oU;
+            RU = RU.replace(/\r\n/g, "\n");
+            const DU = [];
+            RU = RU.replace(/```(\w*)\n([\s\S]*?)```/g, ((UU, oU, qU) => {
+              const RU = DU.length;
+              let VU = pU(qU);
+              try {
+                VU = nU.e.highlight(qU.trimEnd(), {
+                  language: oU
+                }).value
+              } catch (kU) {
+                console.warn("Could not highlight documentation code block", kU)
               }
-              break;
-            case 2:
-              SV[0] = fV, SV[1] = SV[0] + VV.width, SV[2] = SV[1] + VV.width, fV = SV[2] + VV.width;
-              for (let tV = 0; tV < VV.width; ++tV) {
-                XV += PV[SV[0]++] << 24 | PV[SV[1]++] << 16 | PV[SV[2]++] << 8, pV[IV] = XV, IV++
+              return DU.push(`<div class="DocsCodeBlockRow"><pre class="DocsCodeBlock" data-lang="${oU}"><code>${VU}</code></pre>${mU(yU,"DocsCopyBlock")}</div>`), `\0PLACEHOLDER_${RU}\0`
+            })), RU = RU.replace(/(`{1,2})([^\n]+?)\1(?!`)/g, ((oU, qU, RU) => {
+              const VU = DU.length,
+                kU = 2 === qU.length ? RU.replace(/^ (.*) $/, "$1") : RU;
+              let MU = pU(kU);
+              try {
+                "apiReference" !== UU && "callbacks" !== UU || (MU = nU.e.highlight(kU.trimEnd().replaceAll("\\|", "|"), {
+                  language: "typescript"
+                }).value)
+              } catch (ZU) {
+                console.warn("Could not highlight documentation snippet", ZU)
               }
-          }
-        }
-      return new DataView(pV.buffer)
-    }
-
-    function pX(VV) {
-      const XV = VV.viewer,
-        PV = {
-          value: VV.offset.value
-        },
-        tV = new Uint16Array(VV.width * VV.scanlineBlockSize * (VV.channels * VV.type)),
-        pV = new Uint8Array(bV);
-      let fV = 0;
-      const IV = new Array(VV.channels);
-      for (let jV = 0; jV < VV.channels; jV++) IV[jV] = {}, IV[jV].start = fV, IV[jV].end = IV[jV].start, IV[jV].nx = VV.width, IV[jV].ny = VV.lines, IV[jV].size = VV.type, fV += IV[jV].nx * IV[jV].ny * IV[jV].size;
-      const SV = FV(XV, PV),
-        gV = FV(XV, PV);
-      if (gV >= bV) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
-      if (SV <= gV)
-        for (let jV = 0; jV < gV - SV + 1; jV++) pV[jV + SV] = OV(XV, PV);
-      const ZV = new Uint16Array(cV),
-        kV = function(VV, XV) {
-          let PV = 0;
-          for (let pV = 0; pV < cV; ++pV)(0 == pV || VV[pV >> 3] & 1 << (7 & pV)) && (XV[PV++] = pV);
-          const tV = PV - 1;
-          for (; PV < cV;) XV[PV++] = 0;
-          return tV
-        }(pV, ZV),
-        LV = EV(XV, PV);
-      MV(VV.array, XV, PV, LV, tV, fV);
-      for (let jV = 0; jV < VV.channels; ++jV) {
-        const VV = IV[jV];
-        for (let XV = 0; XV < IV[jV].size; ++XV) mV(tV, VV.start + XV, VV.nx, VV.size, VV.ny, VV.nx * VV.size, kV)
-      }! function(VV, XV, PV) {
-        for (let tV = 0; tV < PV; ++tV) XV[tV] = VV[XV[tV]]
-      }(ZV, tV, fV);
-      let TV = 0;
-      const wV = new Uint8Array(tV.buffer.byteLength);
-      for (let cV = 0; cV < VV.lines; cV++)
-        for (let XV = 0; XV < VV.channels; XV++) {
-          const VV = IV[XV],
-            PV = VV.nx * VV.size,
-            pV = new Uint8Array(tV.buffer, VV.end * jV, PV * jV);
-          wV.set(pV, TV), TV += PV * jV, VV.end += PV
-        }
-      return new DataView(wV.buffer)
-    }
-    var fX, IX = PV(43439);
-    ! function(VV) {
-      VV[VV.Float = 0] = "Float", VV[VV.HalfFloat = 1] = "HalfFloat"
-    }(fX || (fX = {}));
-    class SX {}
-    async function gX(VV, XV, PV, tV) {
-      const pV = {
-        size: 0,
-        viewer: XV,
-        array: new Uint8Array(XV.buffer),
-        offset: PV,
-        width: VV.dataWindow.xMax - VV.dataWindow.xMin + 1,
-        height: VV.dataWindow.yMax - VV.dataWindow.yMin + 1,
-        channels: VV.channels.length,
-        channelLineOffsets: {},
-        scanOrder: () => 0,
-        bytesPerLine: 0,
-        outLineWidth: 0,
-        lines: 0,
-        scanlineBlockSize: 0,
-        inputSize: null,
-        type: 0,
-        uncompress: null,
-        getter: () => 0,
-        format: 5,
-        outputChannels: 0,
-        decodeChannels: {},
-        blockCount: null,
-        byteArray: null,
-        linearSpace: !1,
-        textureType: 0
-      };
-      switch (VV.compression) {
-        case YV.NO_COMPRESSION:
-          pV.lines = 1, pV.uncompress = VX;
-          break;
-        case YV.RLE_COMPRESSION:
-          pV.lines = 1, pV.uncompress = XX;
-          break;
-        case YV.ZIPS_COMPRESSION:
-          pV.lines = 1, pV.uncompress = PX, await IX.i.LoadScriptAsync(SX.FFLATEUrl);
-          break;
-        case YV.ZIP_COMPRESSION:
-          pV.lines = 16, pV.uncompress = PX, await IX.i.LoadScriptAsync(SX.FFLATEUrl);
-          break;
-        case YV.PIZ_COMPRESSION:
-          pV.lines = 32, pV.uncompress = pX;
-          break;
-        case YV.PXR24_COMPRESSION:
-          pV.lines = 16, pV.uncompress = tX, await IX.i.LoadScriptAsync(SX.FFLATEUrl);
-          break;
-        default:
-          throw new Error(YV[VV.compression] + " is unsupported")
-      }
-      pV.scanlineBlockSize = pV.lines;
-      const fV = {};
-      for (const SV of VV.channels) switch (SV.name) {
-        case "R":
-        case "G":
-        case "B":
-        case "A":
-        case "Y":
-          fV[SV.name] = !0, pV.type = SV.pixelType
-      }
-      let IV = !1;
-      if (fV.R && fV.G && fV.B && fV.A) pV.outputChannels = 4, pV.decodeChannels = {
-        R: 0,
-        G: 1,
-        B: 2,
-        A: 3
-      };
-      else if (fV.R && fV.G && fV.B) IV = !0, pV.outputChannels = 4, pV.decodeChannels = {
-        R: 0,
-        G: 1,
-        B: 2,
-        A: 3
-      };
-      else if (fV.R && fV.G) pV.outputChannels = 2, pV.decodeChannels = {
-        R: 0,
-        G: 1
-      };
-      else if (fV.R) pV.outputChannels = 1, pV.decodeChannels = {
-        R: 0
-      };
-      else {
-        if (!fV.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
-        pV.outputChannels = 1, pV.decodeChannels = {
-          Y: 0
-        }
-      }
-      if (1 === pV.type) switch (tV) {
-        case fX.Float:
-          pV.getter = dV, pV.inputSize = jV;
-          break;
-        case fX.HalfFloat:
-          pV.getter = FV, pV.inputSize = jV
-      } else {
-        if (2 !== pV.type) throw new Error("Unsupported pixelType " + pV.type + " for " + VV.compression);
-        switch (tV) {
-          case fX.Float:
-            pV.getter = WV, pV.inputSize = SV;
-            break;
-          case fX.HalfFloat:
-            pV.getter = aV, pV.inputSize = SV
-        }
-      }
-      pV.blockCount = pV.height / pV.scanlineBlockSize;
-      for (let SV = 0; SV < pV.blockCount; SV++) rV(XV, PV);
-      const gV = pV.width * pV.height * pV.outputChannels;
-      switch (tV) {
-        case fX.Float:
-          pV.byteArray = new Float32Array(gV), pV.textureType = 1, IV && pV.byteArray.fill(1, 0, gV);
-          break;
-        case fX.HalfFloat:
-          pV.byteArray = new Uint16Array(gV), pV.textureType = 2, IV && pV.byteArray.fill(15360, 0, gV);
-          break;
-        default:
-          throw new Error("Unsupported type: " + tV)
-      }
-      let ZV = 0;
-      for (const SV of VV.channels) void 0 !== pV.decodeChannels[SV.name] && (pV.channelLineOffsets[SV.name] = ZV * pV.width), ZV += 2 * SV.pixelType;
-      return pV.bytesPerLine = pV.width * ZV, pV.outLineWidth = pV.width * pV.outputChannels, "INCREASING_Y" === VV.lineOrder ? pV.scanOrder = VV => VV : pV.scanOrder = VV => pV.height - 1 - VV, 4 == pV.outputChannels ? (pV.format = 5, pV.linearSpace = !0) : (pV.format = 6, pV.linearSpace = !1), pV
-    }
-
-    function jX(VV, XV, PV, tV) {
-      const pV = {
-        value: 0
-      };
-      for (let fV = 0; fV < VV.height / VV.scanlineBlockSize; fV++) {
-        const IV = lV(PV, tV) - XV.dataWindow.yMin;
-        VV.size = EV(PV, tV), VV.lines = IV + VV.scanlineBlockSize > VV.height ? VV.height - IV : VV.scanlineBlockSize;
-        const SV = VV.size < VV.lines * VV.bytesPerLine && VV.uncompress ? VV.uncompress(VV) : VX(VV);
-        tV.value += VV.size;
-        for (let PV = 0; PV < VV.scanlineBlockSize; PV++) {
-          const tV = fV * VV.scanlineBlockSize,
-            IV = PV + VV.scanOrder(tV);
-          if (IV >= VV.height) continue;
-          const gV = PV * VV.bytesPerLine,
-            jV = (VV.height - 1 - IV) * VV.outLineWidth;
-          for (let PV = 0; PV < VV.channels; PV++) {
-            const tV = XV.channels[PV].name,
-              fV = VV.channelLineOffsets[tV],
-              IV = VV.decodeChannels[tV];
-            if (void 0 !== IV) {
-              pV.value = gV + fV;
-              for (let XV = 0; XV < VV.width; XV++) {
-                const PV = jV + XV * VV.outputChannels + IV;
-                VV.byteArray && (VV.byteArray[PV] = VV.getter(SV, pV))
+              return DU.push(`<span class="DocsInlineCodeRow"><code class="DocsInlineCode">${MU}</code>${mU(yU,"DocsCopyInline")}</span>`), `\0PLACEHOLDER_${VU}\0`
+            })), RU = pU(RU), RU = RU.replace(/^#### (.+)$/gm, '<h4 class="DocsH4">$1</h4>'), RU = RU.replace(/^### (.+)$/gm, '<h3 class="DocsH3">$1</h3>'), RU = RU.replace(/^## (.+)$/gm, '<h2 class="DocsH2">$1</h2>'), RU = RU.replace(/^# (.+)$/gm, '<h1 class="DocsH1">$1</h1>'), RU = RU.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>"), RU = RU.replace(/\[([^\]]+)\]\(([^)]+)\)/g, ((UU, oU, yU) => yU.startsWith("#") ? `<a class="DocsAnchor" data-id="${yU}">${oU}</a>` : `<a href="${yU}" target="_blank" rel="noopener noreferrer">${oU}</a>`)), RU = RU.replace(/^(\|.+\|)\n(\|[\s:\-|]+\|)\n((?:\|.+\|\s*\r?\n?)*)/gm, ((UU, oU, yU, qU) => `<table class="DocsTable"><thead><tr>${oU.split("|").slice(1,-1).map((UU=>`<th>${UU.trim()}</th>`)).join("")}</tr></thead><tbody>${qU.trim().split("\n").map((UU=>`<tr>${UU.split("|").slice(1,-1).map((UU=>`<td>${UU.trim()}</td>`)).join("")}</tr>`)).join("")}</tbody></table>`)), RU = RU.replace(/(?:^[ \t]*([*-])[ \t]+.+(?:\n|$))+/gm, ((UU, oU) => function(UU, oU) {
+              const yU = "*" === oU,
+                qU = [];
+              for (const kU of UU.split("\n")) {
+                const UU = kU.match(/^([ \t]*)(?:[*-])[ \t]+(.+)$/);
+                UU && qU.push({
+                  indent: UU[1].replace(/\t/g, "  ").length,
+                  content: UU[2]
+                })
               }
+              let RU = "";
+              const DU = [],
+                VU = yU ? "ol" : "ul";
+              for (const {
+                  indent: kU,
+                  content: MU
+                }
+                of qU) {
+                for (; DU.length > 0 && kU < DU[DU.length - 1];) RU += `</${VU}></li>`, DU.pop();
+                (0 === DU.length || kU > DU[DU.length - 1]) && (DU.length > 0 && (RU = RU.replace(/<\/li>$/, "")), RU += `<${VU} class="DocsList">`, DU.push(kU)), RU += `<li class="DocsListItem">${MU}</li>`
+              }
+              for (; DU.length > 0;) RU += `</${VU}>`, DU.pop(), DU.length > 0 && (RU += "</li>");
+              return RU
+            }(UU, oU))), RU = RU.replace(/\n{2,}/g, "\n<br/>\n");
+            for (let VU = 0; VU < DU.length; VU++) RU = RU.replace(`\0PLACEHOLDER_${VU}\0`, DU[VU]);
+            if (qU) {
+              const UU = pU(qU).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"),
+                oU = new RegExp(UU, "gi");
+              RU = RU.replace(/([^<>]+)(?=<|$)/g, (UU => UU.replace(oU, (UU => `<mark class="DocsHighlight">${UU}</mark>`))))
             }
+            return RU
+          }(cU.id, cU.content, fU, EU ? HU : void 0) : ""), [cU, fU, EU, HU]);
+        (0, qU.useEffect)((() => {
+          const UU = AU.current;
+          if (!UU) return;
+          const oU = UU => {
+            var oU, yU, qU, RU, DU;
+            const VU = null === (oU = (yU = UU.target).closest) || void 0 === oU ? void 0 : oU.call(yU, ".DocsCopyButton");
+            if (!VU) return;
+            UU.preventDefault(), UU.stopPropagation();
+            const kU = null !== (qU = null === (RU = VU.parentElement) || void 0 === RU || null === (DU = RU.querySelector("code")) || void 0 === DU ? void 0 : DU.textContent) && void 0 !== qU ? qU : "";
+            navigator.clipboard.writeText(kU.trimEnd()).then((() => {
+              VU.classList.add("Copied"), setTimeout((() => {
+                VU.classList.remove("Copied")
+              }), 1500)
+            })).catch((UU => {
+              console.warn("Could not copy documentation code", UU)
+            }))
+          };
+          return UU.addEventListener("click", oU, !0), () => {
+            UU.removeEventListener("click", oU, !0)
           }
-        }
-      }
-    }
-    SX.DefaultOutputType = fX.HalfFloat, SX.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
-    class ZX {
-      constructor() {
-        this.supportCascades = !1
-      }
-      loadCubeData(VV, XV, PV, tV, pV) {
-        throw ".exr not supported in Cube."
-      }
-      loadData(VV, XV, PV) {
-        const pV = new DataView(VV.buffer),
-          fV = {
-            value: 0
-          },
-          IV = DV(pV, fV);
-        gX(IV, pV, fV, SX.DefaultOutputType).then((VV => {
-          jX(VV, IV, pV, fV);
-          const tV = IV.dataWindow.xMax - IV.dataWindow.xMin + 1,
-            SV = IV.dataWindow.yMax - IV.dataWindow.yMin + 1;
-          PV(tV, SV, XV.generateMipMaps, !1, (() => {
-            const PV = XV.QL();
-            XV.format = IV.format, XV.type = VV.textureType, XV.invertY = !1, XV._gammaSpace = !IV.linearSpace, VV.byteArray && PV._uploadDataToTextureDirectly(XV, VV.byteArray, 0, 0, void 0, !0)
+        }), []);
+        const [oo, yo] = (0, qU.useState)(0);
+        (0, qU.useEffect)((() => {
+          if (!EU || !AU.current) return void yo(0);
+          const UU = AU.current.querySelectorAll(".DocsHighlight").length;
+          yo(UU)
+        }), [EU, Uo]), (0, qU.useEffect)((() => {
+          if (null === zU || !AU.current) return;
+          vU(null);
+          const UU = AU.current.querySelectorAll(".DocsHighlight");
+          if (0 === UU.length) return;
+          const oU = Math.min(zU, UU.length - 1);
+          NU(oU), UU.forEach((UU => {
+            UU.classList.remove("DocsHighlightActive")
+          })), UU[oU].classList.add("DocsHighlightActive"), UU[oU].scrollIntoView({
+            block: "center",
+            behavior: "smooth"
+          })
+        }), [zU, Uo]);
+        const qo = (0, qU.useCallback)((UU => {
+            if (!AU.current) return;
+            const oU = AU.current.querySelectorAll(".DocsHighlight");
+            if (0 === oU.length) return;
+            const yU = (xU + UU + oU.length) % oU.length;
+            NU(yU), vU(yU)
+          }), [xU]),
+          Ro = (0, qU.useCallback)((UU => {
+            var oU;
+            const yU = null === (oU = lU[UU]) || void 0 === oU ? void 0 : oU.tabStep;
+            yU && yU === SU && (0, eU.e)(yU), UU !== GU ? (gU(!0), YU(UU), NU(0), AU.current && (AU.current.scrollTop = 0), EU && vU(0)) : gU(!tU)
+          }), [EU, GU, tU, SU]),
+          Do = (0, qU.useCallback)((UU => {
+            var oU;
+            const yU = Array.from((null === (oU = AU.current) || void 0 === oU ? void 0 : oU.querySelectorAll(".DocsH2, .DocsH3")) || []).find((oU => {
+              var yU;
+              return null === (yU = oU.textContent) || void 0 === yU ? void 0 : yU.includes(UU)
+            }));
+            yU && yU.scrollIntoView({
+              block: "start",
+              behavior: "smooth"
+            })
+          }), [AU]),
+          Vo = (0, qU.useCallback)((UU => {
+            var oU, yU;
+            const qU = null !== (oU = null === (yU = QU.current) || void 0 === yU ? void 0 : yU.clientWidth) && void 0 !== oU ? oU : window.innerWidth,
+              RU = Math.max(120, qU - 200);
+            return Math.min(Math.max(UU, 120), RU)
+          }), []),
+          ko = (0, qU.useCallback)((() => {
+            var UU;
+            BU.current && (BU.current = !1, null === (UU = QU.current) || void 0 === UU || UU.classList.remove("DocsSidebarResizing"))
+          }), []),
+          Mo = (0, qU.useCallback)((UU => {
+            var oU;
+            UU.preventDefault(), BU.current = !0, null === (oU = QU.current) || void 0 === oU || oU.classList.add("DocsSidebarResizing")
+          }), []);
+        (0, qU.useEffect)((() => {
+          const UU = QU.current,
+            oU = UU => {
+              if (!BU.current || !QU.current) return;
+              const oU = QU.current.getBoundingClientRect().left;
+              IU(Vo(UU.clientX - oU))
+            };
+          return window.addEventListener("mousemove", oU), window.addEventListener("mouseup", ko), () => {
+            window.removeEventListener("mousemove", oU), window.removeEventListener("mouseup", ko), null === UU || void 0 === UU || UU.classList.remove("DocsSidebarResizing")
+          }
+        }), [Vo, ko]);
+        const Zo = (0, qU.useCallback)((UU => {
+          if (UU) {
+            const [oU, yU] = UU.slice(1).split("-");
+            yU && (jU.current = {
+              docId: oU,
+              subsection: yU
+            }), oU && Ro(oU)
+          }
+        }), [Ro]);
+        (0, qU.useEffect)((() => {
+          const UU = jU.current;
+          UU && GU === UU.docId && (setTimeout((() => {
+            Do(UU.subsection)
+          }), 0), jU.current = null)
+        })), (0, qU.useEffect)((() => {
+          if (!AU.current) return;
+          AU.current.querySelectorAll("a.DocsAnchor").forEach((UU => {
+            UU.addEventListener("click", (oU => {
+              oU.preventDefault(), Zo(UU.dataset.id)
+            }))
           }))
-        })).catch((VV => {
-          tV.d.Error("Failed to load EXR texture: ", VV)
-        }))
-      }
-    }
-    async function cX(VV) {
-      const XV = new DataView(VV),
-        PV = {
-          value: 0
-        },
-        pV = DV(XV, PV);
-      try {
-        const VV = await gX(pV, XV, PV, fX.Float);
-        return jX(VV, pV, XV, PV), VV.byteArray ? {
-          width: pV.dataWindow.xMax - pV.dataWindow.xMin + 1,
-          height: pV.dataWindow.yMax - pV.dataWindow.yMin + 1,
-          data: new Float32Array(VV.byteArray)
-        } : (tV.d.Error("Failed to decode EXR data: No byte array available."), {
-          width: 0,
-          height: 0,
-          data: null
+        }), [GU, Zo]);
+        const no = Object.values(lU).find((UU => (null === UU || void 0 === UU ? void 0 : UU.pageStep) === SU));
+        return (0, PU.jsx)(FU.i, {
+          tutorial: "docsOverview",
+          step: null !== (sU = null === no || void 0 === no ? void 0 : no.pageStep) && void 0 !== sU ? sU : "docsPanel",
+          text: iU(null !== (rU = null === no || void 0 === no ? void 0 : no.pageText) && void 0 !== rU ? rU : "codeEditor:tutorialDocsPanel"),
+          enabled: JU,
+          placement: "left",
+          onPrevious: no ? void 0 : OU,
+          children: (0, PU.jsxs)("div", {
+            className: "DocsPanel",
+            ref: QU,
+            children: [(0, PU.jsx)("div", {
+              className: "DocsPanelHeader",
+              "data-panel-drag": !0,
+              children: (0, PU.jsx)("span", {
+                className: "DocsPanelTitle",
+                children: iU("general:docs")
+              })
+            }), (0, PU.jsxs)("div", {
+              className: "DocsPanelBody",
+              children: [(0, PU.jsxs)("div", {
+                className: "DocsSidebar",
+                style: {
+                  width: LU,
+                  minWidth: LU,
+                  maxWidth: LU
+                },
+                children: [(0, PU.jsx)(DU.d, {
+                  className: "DocsSearch",
+                  placeholderText: "\ud83d\udd0e Search docs...",
+                  onValueChange: UU => {
+                    bU(UU), NU(0), vU(0)
+                  }
+                }, dU), (0, PU.jsx)("div", {
+                  className: "DocsNavList",
+                  children: EU ? WU.map((UU => (0, PU.jsxs)("div", {
+                    className: kU()("DocsNavItem", "SearchResult", {
+                      Active: UU.doc.id === (null === cU || void 0 === cU ? void 0 : cU.id)
+                    }),
+                    "data-pad-focusable": !0,
+                    onClick: () => {
+                      Ro(UU.doc.id)
+                    },
+                    children: [(0, PU.jsxs)("div", {
+                      className: "SearchResultTitle",
+                      children: [UU.doc.title, (0, PU.jsx)("span", {
+                        className: "SearchResultCount",
+                        children: UU.matchCount
+                      })]
+                    }), (0, PU.jsx)("div", {
+                      className: "SearchResultSnippet",
+                      children: CU(UU.snippet, HU)
+                    })]
+                  }, UU.doc.id))) : RU.e.map((UU => {
+                    const oU = (0, PU.jsxs)("div", {
+                        className: kU()("DocsNavItem", {
+                          Active: UU.id === (null === cU || void 0 === cU ? void 0 : cU.id)
+                        }),
+                        "data-pad-focusable": !0,
+                        onClick: () => {
+                          Ro(UU.id)
+                        },
+                        children: [(0, PU.jsx)("span", {
+                          className: "DocsNavItemTitle",
+                          children: UU.title
+                        }), UU.subsections && UU.id === (null === cU || void 0 === cU ? void 0 : cU.id) && tU && (0, PU.jsx)("span", {
+                          className: "DocsNavItemSubsectionArrow",
+                          children: (0, PU.jsx)(wU.c, {
+                            name: "angle-down"
+                          })
+                        }), UU.subsections && (UU.id !== (null === cU || void 0 === cU ? void 0 : cU.id) || !tU) && (0, PU.jsx)("span", {
+                          className: "DocsNavItemSubsectionArrow",
+                          children: (0, PU.jsx)(wU.c, {
+                            name: "angle-up"
+                          })
+                        })]
+                      }),
+                      yU = lU[UU.id];
+                    return (0, PU.jsxs)(qU.Fragment, {
+                      children: [yU && (0, PU.jsx)(FU.i, {
+                        tutorial: "docsOverview",
+                        step: yU.tabStep,
+                        text: iU(yU.tabText),
+                        enabled: JU,
+                        placement: "left",
+                        waitForClick: !0,
+                        children: oU
+                      }), !yU && oU, tU && UU.subsections && UU.id === (null === cU || void 0 === cU ? void 0 : cU.id) && UU.subsections.map((UU => (0, PU.jsx)("div", {
+                        className: "DocsNavItem DocsSubsection",
+                        "data-pad-focusable": !0,
+                        onClick: () => {
+                          Do(UU)
+                        },
+                        children: UU
+                      }, UU)))]
+                    }, UU.id)
+                  }))
+                }), (0, PU.jsx)("div", {
+                  className: "DocsSidebarButtonContainer",
+                  children: (0, PU.jsx)(KU.h, {
+                    tooltipInner: iU("codeEditor:popOutDocsTooltip"),
+                    placement: "top",
+                    children: (0, PU.jsx)(MU.e, {
+                      className: "DocsSidebarButton",
+                      onClick: aU,
+                      children: iU("codeEditor:popOutDocs")
+                    })
+                  })
+                })]
+              }), (0, PU.jsx)("div", {
+                className: "DocsSidebarResizeHandle",
+                onMouseDown: Mo
+              }), (0, PU.jsxs)("div", {
+                className: "DocsContentWrapper",
+                children: [EU && oo > 0 && (0, PU.jsxs)("div", {
+                  className: "DocsMatchNav",
+                  children: [(0, PU.jsxs)("span", {
+                    className: "DocsMatchNavLabel",
+                    children: [xU + 1, " / ", oo]
+                  }), (0, PU.jsx)("button", {
+                    className: "DocsMatchNavButton",
+                    onClick: () => {
+                      qo(-1)
+                    },
+                    children: "\u25b2"
+                  }), (0, PU.jsx)("button", {
+                    className: "DocsMatchNavButton",
+                    onClick: () => {
+                      qo(1)
+                    },
+                    children: "\u25bc"
+                  })]
+                }), (0, PU.jsx)("div", {
+                  className: "DocsContent",
+                  ref: AU,
+                  dangerouslySetInnerHTML: {
+                    __html: Uo
+                  }
+                })]
+              })]
+            })]
+          })
         })
-      } catch (fV) {
-        tV.d.Error("Failed to load EXR data: ", fV)
-      }
-      return {
-        width: 0,
-        height: 0,
-        data: null
-      }
-    }
+      }))
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

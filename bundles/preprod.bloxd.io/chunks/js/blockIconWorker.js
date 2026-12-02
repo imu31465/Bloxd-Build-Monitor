@@ -1,329 +1,329 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var VV = __webpack_require__.u,
-        XV = __webpack_require__.e,
-        PV = {},
-        tV = {};
-      __webpack_require__.u = function(XV) {
-        return VV(XV) + (PV.hasOwnProperty(XV) ? "?" + PV[XV] : "")
-      }, __webpack_require__.e = function(pV) {
-        return XV(pV).catch((function(XV) {
-          var fV = tV.hasOwnProperty(pV) ? tV[pV] : 4;
-          if (fV < 1) {
-            var IV = VV(pV);
-            if (XV.message = "Loading chunk " + pV + " failed after 4 retries.\n(" + IV + ")", XV.request = IV, PV[pV] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete tV[pV]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === XV.code) {
-              var SV = __webpack_require__.miniCssF(pV);
-              XV.message = XV.message.replace("Loading chunk", "Loading CSS chunk").replace(IV, SV), XV.request = SV
+      var UU = __webpack_require__.u,
+        oU = __webpack_require__.e,
+        yU = {},
+        qU = {};
+      __webpack_require__.u = function(oU) {
+        return UU(oU) + (yU.hasOwnProperty(oU) ? "?" + yU[oU] : "")
+      }, __webpack_require__.e = function(RU) {
+        return oU(RU).catch((function(oU) {
+          var DU = qU.hasOwnProperty(RU) ? qU[RU] : 4;
+          if (DU < 1) {
+            var VU = UU(RU);
+            if (oU.message = "Loading chunk " + RU + " failed after 4 retries.\n(" + VU + ")", oU.request = VU, yU[RU] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete qU[RU]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === oU.code) {
+              var kU = __webpack_require__.miniCssF(RU);
+              oU.message = oU.message.replace("Loading chunk", "Loading CSS chunk").replace(VU, kU), oU.request = kU
             }
-            throw XV
+            throw oU
           }
-          return new Promise((function(VV) {
-            var XV = 4 - fV + 1;
+          return new Promise((function(UU) {
+            var oU = 4 - DU + 1;
             setTimeout((function() {
-              var XV = "cache-bust=" + Date.now();
-              PV[pV] = XV, tV[pV] = fV - 1, VV(__webpack_require__.e(pV))
-            }), function(VV) {
-              return 500 * Math.pow(2, VV)
-            }(XV))
+              var oU = "cache-bust=" + Date.now();
+              yU[RU] = oU, qU[RU] = DU - 1, UU(__webpack_require__.e(RU))
+            }), function(UU) {
+              return 500 * Math.pow(2, UU)
+            }(oU))
           }))
         }))
       }
     }
   })();
-  const VV = Math.SQRT1_2,
-    XV = Math.SQRT1_2 / 2,
-    PV = Math.sqrt(3) / 2,
-    tV = 2 * VV,
-    pV = 2 * XV + PV;
+  const UU = Math.SQRT1_2,
+    oU = Math.SQRT1_2 / 2,
+    yU = Math.sqrt(3) / 2,
+    qU = 2 * UU,
+    RU = 2 * oU + yU;
 
-  function fV(XV, PV) {
-    const tV = PV > 0 ? PV + 1 : 0,
-      fV = .6 * XV - PV / VV;
-    return Math.max(0, Math.min(fV, (XV - 2 * tV) / pV))
+  function DU(oU, yU) {
+    const qU = yU > 0 ? yU + 1 : 0,
+      DU = .6 * oU - yU / UU;
+    return Math.max(0, Math.min(DU, (oU - 2 * qU) / RU))
   }
-  const IV = [15, 15, 15],
-    SV = {
+  const VU = [15, 15, 15],
+    kU = {
       top: 1,
       left: .85,
       right: .7
     };
 
-  function gV(VV, XV, PV, IV) {
+  function MU(UU, oU, yU, VU) {
     const {
-      vertices: SV,
-      uvs: gV,
-      indices: jV,
-      shades: ZV
-    } = VV, bV = function(VV, XV) {
-      const PV = fV(VV, XV),
-        IV = tV * PV,
-        SV = pV * PV;
+      vertices: kU,
+      uvs: MU,
+      indices: ZU,
+      shades: nU
+    } = UU, hU = function(UU, oU) {
+      const yU = DU(UU, oU),
+        VU = qU * yU,
+        kU = RU * yU;
       return {
-        left: (VV - IV) / 2,
-        top: (VV - SV) / 2,
-        width: IV,
-        height: SV
+        left: (UU - VU) / 2,
+        top: (UU - kU) / 2,
+        width: VU,
+        height: kU
       }
-    }(PV, IV), kV = new Float32Array(SV.length);
-    for (let tV = 0; tV < SV.length; tV += 3) kV[tV] = bV.left + SV[tV] * bV.width, kV[tV + 1] = bV.top + SV[tV + 1] * bV.height, kV[tV + 2] = SV[tV + 2];
-    const LV = new Float32Array(PV * PV).fill(-1 / 0),
-      TV = new Uint8ClampedArray(PV * PV * 4),
-      wV = 255 * VV.alphaCutoff;
-    for (let tV = 0; tV < jV.length; tV += 3) {
-      const [VV, pV, fV] = [jV[tV], jV[tV + 1], jV[tV + 2]], [IV, SV, cV] = [3 * VV, 3 * pV, 3 * fV], [bV, nV, eV, sV, YV, UV] = [kV[IV], kV[IV + 1], kV[SV], kV[SV + 1], kV[cV], kV[cV + 1]], CV = (eV - bV) * (UV - nV) - (YV - bV) * (sV - nV);
-      if (Math.abs(CV) < 1e-9) continue;
-      const lV = ZV[tV / 3],
-        [EV, OV, FV, KV, rV, WV] = [gV[2 * VV], gV[2 * VV + 1], gV[2 * pV], gV[2 * pV + 1], gV[2 * fV], gV[2 * fV + 1]],
-        dV = Math.max(0, Math.floor(Math.min(bV, eV, YV))),
-        aV = Math.min(PV - 1, Math.ceil(Math.max(bV, eV, YV))),
-        iV = Math.max(0, Math.floor(Math.min(nV, sV, UV))),
-        zV = Math.min(PV - 1, Math.ceil(Math.max(nV, sV, UV)));
-      for (let tV = iV; tV <= zV; tV++)
-        for (let VV = dV; VV <= aV; VV++) {
-          const [pV, fV] = [VV + .5, tV + .5], gV = ((pV - bV) * (UV - nV) - (YV - bV) * (fV - nV)) / CV, jV = ((eV - bV) * (fV - nV) - (pV - bV) * (sV - nV)) / CV, ZV = 1 - gV - jV;
-          if (ZV < 0 || gV < 0 || jV < 0) continue;
-          const dV = ZV * kV[IV + 2] + gV * kV[SV + 2] + jV * kV[cV + 2],
-            aV = tV * PV + VV;
-          if (dV <= LV[aV]) continue;
-          const iV = Math.max(0, Math.min(XV.width - 1, Math.floor((ZV * EV + gV * FV + jV * rV) * XV.width))),
-            zV = 4 * (Math.max(0, Math.min(XV.height - 1, Math.floor((ZV * OV + gV * KV + jV * WV) * XV.height))) * XV.width + iV);
-          XV.pixels[zV + 3] < wV || (LV[aV] = dV, TV[4 * aV] = XV.pixels[zV] * lV, TV[4 * aV + 1] = XV.pixels[zV + 1] * lV, TV[4 * aV + 2] = XV.pixels[zV + 2] * lV, TV[4 * aV + 3] = 255)
+    }(yU, VU), PU = new Float32Array(kU.length);
+    for (let qU = 0; qU < kU.length; qU += 3) PU[qU] = hU.left + kU[qU] * hU.width, PU[qU + 1] = hU.top + kU[qU + 1] * hU.height, PU[qU + 2] = kU[qU + 2];
+    const pU = new Float32Array(yU * yU).fill(-1 / 0),
+      mU = new Uint8ClampedArray(yU * yU * 4),
+      CU = 255 * UU.alphaCutoff;
+    for (let qU = 0; qU < ZU.length; qU += 3) {
+      const [UU, RU, DU] = [ZU[qU], ZU[qU + 1], ZU[qU + 2]], [VU, kU, TU] = [3 * UU, 3 * RU, 3 * DU], [hU, wU, KU, FU, eU, lU] = [PU[VU], PU[VU + 1], PU[kU], PU[kU + 1], PU[TU], PU[TU + 1]], sU = (KU - hU) * (lU - wU) - (eU - hU) * (FU - wU);
+      if (Math.abs(sU) < 1e-9) continue;
+      const rU = nU[qU / 3],
+        [aU, OU, JU, GU, YU, QU] = [MU[2 * UU], MU[2 * UU + 1], MU[2 * RU], MU[2 * RU + 1], MU[2 * DU], MU[2 * DU + 1]],
+        AU = Math.max(0, Math.floor(Math.min(hU, KU, eU))),
+        HU = Math.min(yU - 1, Math.ceil(Math.max(hU, KU, eU))),
+        bU = Math.max(0, Math.floor(Math.min(wU, FU, lU))),
+        xU = Math.min(yU - 1, Math.ceil(Math.max(wU, FU, lU)));
+      for (let qU = bU; qU <= xU; qU++)
+        for (let UU = AU; UU <= HU; UU++) {
+          const [RU, DU] = [UU + .5, qU + .5], MU = ((RU - hU) * (lU - wU) - (eU - hU) * (DU - wU)) / sU, ZU = ((KU - hU) * (DU - wU) - (RU - hU) * (FU - wU)) / sU, nU = 1 - MU - ZU;
+          if (nU < 0 || MU < 0 || ZU < 0) continue;
+          const AU = nU * PU[VU + 2] + MU * PU[kU + 2] + ZU * PU[TU + 2],
+            HU = qU * yU + UU;
+          if (AU <= pU[HU]) continue;
+          const bU = Math.max(0, Math.min(oU.width - 1, Math.floor((nU * aU + MU * JU + ZU * YU) * oU.width))),
+            xU = 4 * (Math.max(0, Math.min(oU.height - 1, Math.floor((nU * OU + MU * GU + ZU * QU) * oU.height))) * oU.width + bU);
+          oU.pixels[xU + 3] < CU || (pU[HU] = AU, mU[4 * HU] = oU.pixels[xU] * rU, mU[4 * HU + 1] = oU.pixels[xU + 1] * rU, mU[4 * HU + 2] = oU.pixels[xU + 2] * rU, mU[4 * HU + 3] = 255)
         }
     }
-    return cV(TV, PV, IV), TV
+    return TU(mU, yU, VU), mU
   }
-  let jV = NaN,
-    ZV = new Int32Array(0);
+  let ZU = NaN,
+    nU = new Int32Array(0);
 
-  function cV(VV, XV, PV) {
-    let tV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : XV => 0 !== VV[4 * XV + 3];
-    const pV = new Uint8Array(XV * XV);
-    for (let IV = 0; IV < XV * XV; IV++) pV[IV] = tV(IV) ? 1 : 0;
-    const fV = (VV, PV) => VV >= 0 && PV >= 0 && VV < XV && PV < XV && 0 === pV[PV * XV + VV],
-      SV = new Float32Array(XV * XV).fill(1 / 0),
-      gV = function(VV) {
-        if (VV !== jV) {
-          const XV = Math.ceil(VV + 1),
-            PV = [];
-          for (let tV = -XV; tV <= XV; tV++)
-            for (let pV = -XV; pV <= XV; pV++) {
-              const XV = pV * pV + tV * tV;
-              XV > 0 && XV < (VV + 1) ** 2 && PV.push(pV, tV, XV)
+  function TU(UU, oU, yU) {
+    let qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : oU => 0 !== UU[4 * oU + 3];
+    const RU = new Uint8Array(oU * oU);
+    for (let VU = 0; VU < oU * oU; VU++) RU[VU] = qU(VU) ? 1 : 0;
+    const DU = (UU, yU) => UU >= 0 && yU >= 0 && UU < oU && yU < oU && 0 === RU[yU * oU + UU],
+      kU = new Float32Array(oU * oU).fill(1 / 0),
+      MU = function(UU) {
+        if (UU !== ZU) {
+          const oU = Math.ceil(UU + 1),
+            yU = [];
+          for (let qU = -oU; qU <= oU; qU++)
+            for (let RU = -oU; RU <= oU; RU++) {
+              const oU = RU * RU + qU * qU;
+              oU > 0 && oU < (UU + 1) ** 2 && yU.push(RU, qU, oU)
             }
-          jV = VV, ZV = Int32Array.from(PV)
+          ZU = UU, nU = Int32Array.from(yU)
         }
-        return ZV
-      }(PV);
-    for (let IV = 0; IV < XV; IV++)
-      for (let VV = 0; VV < XV; VV++) {
-        if (1 === pV[IV * XV + VV] && (fV(VV - 1, IV) || fV(VV + 1, IV) || fV(VV, IV - 1) || fV(VV, IV + 1)))
-          for (let PV = 0; PV < gV.length; PV += 3) {
-            const tV = VV + gV[PV],
-              pV = IV + gV[PV + 1];
-            if (tV >= 0 && pV >= 0 && tV < XV && pV < XV) {
-              const VV = pV * XV + tV;
-              SV[VV] = Math.min(SV[VV], gV[PV + 2])
+        return nU
+      }(yU);
+    for (let VU = 0; VU < oU; VU++)
+      for (let UU = 0; UU < oU; UU++) {
+        if (1 === RU[VU * oU + UU] && (DU(UU - 1, VU) || DU(UU + 1, VU) || DU(UU, VU - 1) || DU(UU, VU + 1)))
+          for (let yU = 0; yU < MU.length; yU += 3) {
+            const qU = UU + MU[yU],
+              RU = VU + MU[yU + 1];
+            if (qU >= 0 && RU >= 0 && qU < oU && RU < oU) {
+              const UU = RU * oU + qU;
+              kU[UU] = Math.min(kU[UU], MU[yU + 2])
             }
           }
       }
-    for (let jV = 0; jV < XV * XV; jV++) 1 !== pV[jV] && SV[jV] !== 1 / 0 && (VV.set(IV, 4 * jV), VV[4 * jV + 3] = Math.round(255 * Math.min(1, PV + 1 - Math.sqrt(SV[jV]))))
+    for (let ZU = 0; ZU < oU * oU; ZU++) 1 !== RU[ZU] && kU[ZU] !== 1 / 0 && (UU.set(VU, 4 * ZU), UU[4 * ZU + 3] = Math.round(255 * Math.min(1, yU + 1 - Math.sqrt(kU[ZU]))))
   }
-  const bV = {
+  const hU = {
       boxes: [
         [0, 0, 0, 1, 1, 1]
       ],
       cropFaces: !1
     },
-    kV = {
+    PU = {
       boxes: [
         [0, 0, 0, 1, .5, 1]
       ],
       cropFaces: !1
     },
-    LV = {
+    pU = {
       boxes: [
         [0, 0, 0, 1, .5, 1],
         [0, .5, 0, .5, 1, 1]
       ],
       cropFaces: !0
     };
-  const TV = 1e-6;
+  const mU = 1e-6;
 
-  function wV(VV, XV, PV, tV) {
+  function CU(UU, oU, yU, qU) {
     let {
-      origin: pV,
-      across: fV,
-      down: IV,
-      texture: SV,
-      rect: [gV, jV, ZV, cV],
-      shade: bV
-    } = tV;
-    const kV = fV.x * IV.y - fV.y * IV.x;
-    if (Math.abs(kV) < 1e-9) return;
-    const LV = [pV.x, pV.x + fV.x, pV.x + IV.x, pV.x + fV.x + IV.x],
-      wV = [pV.y, pV.y + fV.y, pV.y + IV.y, pV.y + fV.y + IV.y],
-      nV = Math.max(0, Math.floor(Math.min(...LV))),
-      eV = Math.min(PV - 1, Math.ceil(Math.max(...LV))),
-      sV = Math.max(0, Math.floor(Math.min(...wV))),
-      YV = Math.min(PV - 1, Math.ceil(Math.max(...wV)));
-    for (let UV = sV; UV <= YV; UV++)
-      for (let tV = nV; tV <= eV; tV++) {
-        const LV = tV + .5 - pV.x,
-          wV = UV + .5 - pV.y,
-          nV = (LV * IV.y - wV * IV.x) / kV,
-          eV = (fV.x * wV - fV.y * LV) / kV;
-        if (nV < -TV || nV > 1 + TV || eV < -TV || eV > 1 + TV) continue;
-        const sV = UV * PV + tV;
-        XV[sV] = 1;
-        const YV = gV + Math.min(Math.max(nV, 0), 1) * (ZV - gV),
-          CV = jV + Math.min(Math.max(eV, 0), 1) * (cV - jV),
-          lV = Math.min(SV.width - 1, Math.floor(YV * SV.width)),
-          EV = 4 * (Math.min(SV.height - 1, Math.floor(CV * SV.height)) * SV.width + lV),
-          OV = SV.pixels[EV + 3] / 255;
-        if (0 === OV) continue;
-        const FV = 4 * sV,
-          KV = VV[FV + 3] / 255 * (1 - OV),
-          rV = OV + KV;
-        for (let XV = 0; XV < 3; XV++) VV[FV + XV] = (SV.pixels[EV + XV] * bV * OV + VV[FV + XV] * KV) / rV;
-        VV[FV + 3] = 255 * rV
+      origin: RU,
+      across: DU,
+      down: VU,
+      texture: kU,
+      rect: [MU, ZU, nU, TU],
+      shade: hU
+    } = qU;
+    const PU = DU.x * VU.y - DU.y * VU.x;
+    if (Math.abs(PU) < 1e-9) return;
+    const pU = [RU.x, RU.x + DU.x, RU.x + VU.x, RU.x + DU.x + VU.x],
+      CU = [RU.y, RU.y + DU.y, RU.y + VU.y, RU.y + DU.y + VU.y],
+      wU = Math.max(0, Math.floor(Math.min(...pU))),
+      KU = Math.min(yU - 1, Math.ceil(Math.max(...pU))),
+      FU = Math.max(0, Math.floor(Math.min(...CU))),
+      eU = Math.min(yU - 1, Math.ceil(Math.max(...CU)));
+    for (let lU = FU; lU <= eU; lU++)
+      for (let qU = wU; qU <= KU; qU++) {
+        const pU = qU + .5 - RU.x,
+          CU = lU + .5 - RU.y,
+          wU = (pU * VU.y - CU * VU.x) / PU,
+          KU = (DU.x * CU - DU.y * pU) / PU;
+        if (wU < -mU || wU > 1 + mU || KU < -mU || KU > 1 + mU) continue;
+        const FU = lU * yU + qU;
+        oU[FU] = 1;
+        const eU = MU + Math.min(Math.max(wU, 0), 1) * (nU - MU),
+          sU = ZU + Math.min(Math.max(KU, 0), 1) * (TU - ZU),
+          rU = Math.min(kU.width - 1, Math.floor(eU * kU.width)),
+          aU = 4 * (Math.min(kU.height - 1, Math.floor(sU * kU.height)) * kU.width + rU),
+          OU = kU.pixels[aU + 3] / 255;
+        if (0 === OU) continue;
+        const JU = 4 * FU,
+          GU = UU[JU + 3] / 255 * (1 - OU),
+          YU = OU + GU;
+        for (let oU = 0; oU < 3; oU++) UU[JU + oU] = (kU.pixels[aU + oU] * hU * OU + UU[JU + oU] * GU) / YU;
+        UU[JU + 3] = 255 * YU
       }
   }
 
-  function nV(VV, XV, PV) {
-    const tV = VV.get(XV);
-    if (void 0 === tV) throw new Error(`no ${PV} was sent for ${XV.slice(0,100)}`);
-    return tV
+  function wU(UU, oU, yU) {
+    const qU = UU.get(oU);
+    if (void 0 === qU) throw new Error(`no ${yU} was sent for ${oU.slice(0,100)}`);
+    return qU
   }
-  const eV = {
-      pixelsOf(VV) {
-        const XV = new OffscreenCanvas(VV.width, VV.height),
-          PV = XV.getContext("2d");
-        if (!PV) throw new Error("no 2D context");
-        return PV.drawImage(VV, 0, 0), VV.close(), {
-          width: XV.width,
-          height: XV.height,
-          pixels: PV.getImageData(0, 0, XV.width, XV.height).data
+  const KU = {
+      pixelsOf(UU) {
+        const oU = new OffscreenCanvas(UU.width, UU.height),
+          yU = oU.getContext("2d");
+        if (!yU) throw new Error("no 2D context");
+        return yU.drawImage(UU, 0, 0), UU.close(), {
+          width: oU.width,
+          height: oU.height,
+          pixels: yU.getImageData(0, 0, oU.width, oU.height).data
         }
       },
-      async encode(VV, XV) {
-        const PV = new OffscreenCanvas(XV, XV),
-          tV = PV.getContext("2d");
-        if (!tV) throw new Error("no 2D context");
-        tV.putImageData(new ImageData(VV, XV, XV), 0, 0);
-        const pV = await PV.convertToBlob();
-        return new Promise(((VV, XV) => {
-          const PV = new FileReader;
-          PV.onload = () => {
-            VV(PV.result)
-          }, PV.onerror = () => {
-            var VV;
-            XV(null !== (VV = PV.error) && void 0 !== VV ? VV : new Error("the icon did not encode"))
-          }, PV.readAsDataURL(pV)
+      async encode(UU, oU) {
+        const yU = new OffscreenCanvas(oU, oU),
+          qU = yU.getContext("2d");
+        if (!qU) throw new Error("no 2D context");
+        qU.putImageData(new ImageData(UU, oU, oU), 0, 0);
+        const RU = await yU.convertToBlob();
+        return new Promise(((UU, oU) => {
+          const yU = new FileReader;
+          yU.onload = () => {
+            UU(yU.result)
+          }, yU.onerror = () => {
+            var UU;
+            oU(null !== (UU = yU.error) && void 0 !== UU ? UU : new Error("the icon did not encode"))
+          }, yU.readAsDataURL(RU)
         }))
       }
     },
-    sV = globalThis.WorkerGlobalScope;
-  void 0 !== sV && globalThis instanceof sV && function(tV, pV) {
-    const IV = new Map,
-      jV = new Map,
-      ZV = (VV, XV, PV) => {
+    FU = globalThis.WorkerGlobalScope;
+  void 0 !== FU && globalThis instanceof FU && function(qU, RU) {
+    const VU = new Map,
+      ZU = new Map,
+      nU = (UU, oU, yU) => {
         (async () => {
           try {
-            tV.postMessage({
+            qU.postMessage({
               type: "drawn",
-              id: VV,
-              url: await pV.encode(PV(), XV)
+              id: UU,
+              url: await RU.encode(yU(), oU)
             })
-          } catch (fV) {
-            tV.postMessage({
+          } catch (DU) {
+            qU.postMessage({
               type: "failed",
-              message: String(fV)
+              message: String(DU)
             })
           }
         })()
       };
-    tV.onmessage = tV => {
+    qU.onmessage = qU => {
       let {
-        data: TV
-      } = tV;
-      if ("texture" === TV.type) IV.set(TV.url, pV.pixelsOf(TV.bitmap));
-      else if ("model" === TV.type) jV.set(TV.name, {
-        geometry: TV.geometry,
-        texture: pV.pixelsOf(TV.bitmap)
+        data: mU
+      } = qU;
+      if ("texture" === mU.type) VU.set(mU.url, RU.pixelsOf(mU.bitmap));
+      else if ("model" === mU.type) ZU.set(mU.name, {
+        geometry: mU.geometry,
+        texture: RU.pixelsOf(mU.bitmap)
       });
-      else if ("draw" === TV.type) {
+      else if ("draw" === mU.type) {
         const {
-          id: tV,
-          top: pV,
-          left: gV,
-          right: jV,
-          itemType: eV,
-          size: sV,
-          outlineWidth: YV
-        } = TV;
-        ZV(tV, sV, (() => function(tV, pV, IV, gV) {
-          const jV = fV(IV, gV),
-            ZV = jV * VV,
-            bV = jV * XV,
-            kV = jV * PV,
-            LV = Math.max(...pV.boxes.map((VV => VV[4]))),
-            TV = IV / 2,
-            nV = bV + (IV - bV - bV - LV * kV) / 2,
-            eV = (VV, XV, PV) => ({
-              x: TV + (VV - PV) * ZV,
-              y: nV - bV + (VV + PV) * bV + (LV - XV) * kV
+          id: qU,
+          top: RU,
+          left: MU,
+          right: ZU,
+          itemType: KU,
+          size: FU,
+          outlineWidth: eU
+        } = mU;
+        nU(qU, FU, (() => function(qU, RU, VU, MU) {
+          const ZU = DU(VU, MU),
+            nU = ZU * UU,
+            hU = ZU * oU,
+            PU = ZU * yU,
+            pU = Math.max(...RU.boxes.map((UU => UU[4]))),
+            mU = VU / 2,
+            wU = hU + (VU - hU - hU - pU * PU) / 2,
+            KU = (UU, oU, yU) => ({
+              x: mU + (UU - yU) * nU,
+              y: wU - hU + (UU + yU) * hU + (pU - oU) * PU
             }),
-            sV = (VV, XV, PV, tV, fV, IV) => ({
-              origin: VV,
+            FU = (UU, oU, yU, qU, DU, VU) => ({
+              origin: UU,
               across: {
-                x: XV.x - VV.x,
-                y: XV.y - VV.y
+                x: oU.x - UU.x,
+                y: oU.y - UU.y
               },
               down: {
-                x: PV.x - VV.x,
-                y: PV.y - VV.y
+                x: yU.x - UU.x,
+                y: yU.y - UU.y
               },
-              texture: tV,
-              rect: pV.cropFaces ? fV : [0, 0, 1, 1],
-              shade: IV
+              texture: qU,
+              rect: RU.cropFaces ? DU : [0, 0, 1, 1],
+              shade: VU
             }),
-            YV = new Uint8ClampedArray(IV * IV * 4),
-            UV = new Uint8Array(IV * IV),
-            CV = SV;
-          for (const [VV, XV, PV, fV, SV, cV] of pV.boxes) {
-            const pV = sV(eV(fV, SV, cV), eV(fV, SV, PV), eV(fV, XV, cV), tV.right, [1 - cV, 1 - SV, 1 - PV, 1 - XV], CV.right),
-              gV = sV(eV(VV, SV, cV), eV(fV, SV, cV), eV(VV, XV, cV), tV.left, [VV, 1 - SV, fV, 1 - XV], CV.left),
-              jV = sV(eV(VV, SV, PV), eV(fV, SV, PV), eV(VV, SV, cV), tV.top, [VV, PV, fV, cV], CV.top);
-            for (const VV of [pV, gV, jV]) wV(YV, UV, IV, VV)
+            eU = new Uint8ClampedArray(VU * VU * 4),
+            lU = new Uint8Array(VU * VU),
+            sU = kU;
+          for (const [UU, oU, yU, DU, kU, TU] of RU.boxes) {
+            const RU = FU(KU(DU, kU, TU), KU(DU, kU, yU), KU(DU, oU, TU), qU.right, [1 - TU, 1 - kU, 1 - yU, 1 - oU], sU.right),
+              MU = FU(KU(UU, kU, TU), KU(DU, kU, TU), KU(UU, oU, TU), qU.left, [UU, 1 - kU, DU, 1 - oU], sU.left),
+              ZU = FU(KU(UU, kU, yU), KU(DU, kU, yU), KU(UU, kU, TU), qU.top, [UU, yU, DU, TU], sU.top);
+            for (const UU of [RU, MU, ZU]) CU(eU, lU, VU, UU)
           }
-          return cV(YV, IV, gV, (VV => 1 === UV[VV])), YV
+          return TU(eU, VU, MU, (UU => 1 === lU[UU])), eU
         }({
-          top: nV(IV, pV, "texture"),
-          left: nV(IV, gV, "texture"),
-          right: nV(IV, jV, "texture")
-        }, function(VV) {
-          return "SlabBlock" === VV ? kV : "StairsBlock" === VV ? LV : bV
-        }(eV), sV, YV)))
+          top: wU(VU, RU, "texture"),
+          left: wU(VU, MU, "texture"),
+          right: wU(VU, ZU, "texture")
+        }, function(UU) {
+          return "SlabBlock" === UU ? PU : "StairsBlock" === UU ? pU : hU
+        }(KU), FU, eU)))
       } else {
         const {
-          id: VV,
-          name: XV,
-          size: PV,
-          outlineWidth: tV
-        } = TV;
-        ZV(VV, PV, (() => {
+          id: UU,
+          name: oU,
+          size: yU,
+          outlineWidth: qU
+        } = mU;
+        nU(UU, yU, (() => {
           const {
-            geometry: VV,
-            texture: pV
-          } = nV(jV, XV, "model");
-          return gV(VV, pV, PV, tV)
+            geometry: UU,
+            texture: RU
+          } = wU(ZU, oU, "model");
+          return MU(UU, RU, yU, qU)
         }))
       }
-    }, tV.postMessage({
+    }, qU.postMessage({
       type: "started"
     })
-  }(globalThis, eV)
+  }(globalThis, KU)
 })();

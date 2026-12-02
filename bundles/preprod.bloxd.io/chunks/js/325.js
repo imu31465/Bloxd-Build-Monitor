@@ -1,632 +1,573 @@
 export const id = 325;
 export const ids = [325];
 export const modules = {
-  44199: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => sV,
-      h: () => iV,
-      i: () => wV,
-      l: () => nV,
-      m: () => bV,
-      n: () => TV,
-      p: () => LV,
-      s: () => kV
+  43849: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => rU,
+      i: () => lU,
+      m: () => FU,
+      q: () => eU,
+      u: () => KU,
+      x: () => wU
     });
-    var tV = PV(39969),
-      pV = PV(40089),
-      fV = PV(40003),
-      IV = PV(44205),
-      SV = PV(43549),
-      gV = PV(43355),
-      jV = PV(43386),
-      ZV = PV(43358),
-      cV = PV(40011);
-    const bV = Object.freeze(new tV.f(0, 0, 0, 0)),
-      kV = Object.freeze(tV.o.Zero()),
-      LV = Object.freeze(tV.n.Zero()),
-      TV = Object.freeze(gV.c.Zero()),
-      wV = Object.freeze(pV.d.Black()),
-      nV = Object.freeze(new pV.e(0, 0, 0, 0)),
-      eV = {
-        key: 0,
-        repeatCount: 0,
-        Af: 2
-      };
-    class sV {
-      static _PrepareAnimation(VV, XV, PV, fV, IV, SV, jV, ZV) {
-        let cV;
-        if (!isNaN(parseFloat(IV)) && isFinite(IV) ? cV = sV.ANIMATIONTYPE_FLOAT : IV instanceof tV.f ? cV = sV.ANIMATIONTYPE_QUATERNION : IV instanceof tV.o ? cV = sV.ANIMATIONTYPE_VECTOR3 : IV instanceof tV.n ? cV = sV.ANIMATIONTYPE_VECTOR2 : IV instanceof pV.d ? cV = sV.ANIMATIONTYPE_COLOR3 : IV instanceof pV.e ? cV = sV.ANIMATIONTYPE_COLOR4 : IV instanceof gV.c && (cV = sV.ANIMATIONTYPE_SIZE), void 0 == cV) return null;
-        const bV = new sV(VV, XV, PV, cV, jV),
-          kV = [{
-            frame: 0,
-            value: IV
-          }, {
-            frame: fV,
-            value: SV
-          }];
-        return bV.setKeys(kV), void 0 !== ZV && bV.setEasingFunction(ZV), bV
+    var qU = yU(43411),
+      RU = yU(43476),
+      DU = yU(39975),
+      VU = yU(43520),
+      kU = yU(43857),
+      MU = yU(43720),
+      ZU = yU(43440),
+      nU = yU(43713),
+      TU = yU(39996),
+      hU = yU(43704),
+      PU = yU(43699),
+      pU = yU(43736),
+      mU = yU(40021);
+    const CU = {
+      effect: null,
+      subMesh: null
+    };
+    class wU extends nU.b {
+      constructor(UU, oU, yU) {
+        let qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+        super(UU, oU, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4]), this._textures = {}, this._internalTextures = {}, this._textureArrays = {}, this._externalTextures = {}, this._floats = {}, this._ints = {}, this._uints = {}, this._floatsArrays = {}, this._colors3 = {}, this._colors3Arrays = {}, this._colors4 = {}, this._colors4Arrays = {}, this._vectors2 = {}, this._vectors3 = {}, this._vectors4 = {}, this._quaternions = {}, this._quaternionsArrays = {}, this._matrices = {}, this._matrixArrays = {}, this._matrices3x3 = {}, this._matrices2x2 = {}, this._vectors2Arrays = {}, this._vectors3Arrays = {}, this._vectors4Arrays = {}, this._uniformBuffers = {}, this._textureSamplers = {}, this._storageBuffers = {}, this._cachedWorldViewMatrix = new DU.e, this._cachedWorldViewProjectionMatrix = new DU.e, this._multiview = !1, this._vertexPullingMetadata = null, this._materialHelperNeedsPreviousMatrices = !1, this._shaderPath = yU, this._options = {
+          needAlphaBlending: !1,
+          needAlphaTesting: !1,
+          attributes: ["position", "normal", "uv"],
+          uniforms: ["worldViewProjection"],
+          uniformBuffers: [],
+          samplers: [],
+          externalTextures: [],
+          samplerObjects: [],
+          storageBuffers: [],
+          defines: [],
+          useClipPlane: !1,
+          ...qU
+        }
       }
-      get runtimeAnimations() {
-        return this._runtimeAnimations
+      get shaderPath() {
+        return this._shaderPath
       }
-      get hasRunningRuntimeAnimations() {
-        for (const VV of this._runtimeAnimations)
-          if (!VV.isStopped()) return !0;
+      set shaderPath(UU) {
+        this._shaderPath = UU
+      }
+      get options() {
+        return this._options
+      }
+      get isMultiview() {
+        return this._multiview
+      }
+      getClassName() {
+        return "ShaderMaterial"
+      }
+      needAlphaBlending() {
+        return this.alpha < 1 || this._options.needAlphaBlending
+      }
+      needAlphaTesting() {
+        return this._options.needAlphaTesting
+      }
+      _checkUniform(UU) {
+        -1 === this._options.uniforms.indexOf(UU) && this._options.uniforms.push(UU)
+      }
+      setTexture(UU, oU) {
+        return -1 === this._options.samplers.indexOf(UU) && this._options.samplers.push(UU), this._textures[UU] = oU, this
+      }
+      setInternalTexture(UU, oU) {
+        return -1 === this._options.samplers.indexOf(UU) && this._options.samplers.push(UU), this._internalTextures[UU] = oU, this
+      }
+      removeTexture(UU) {
+        delete this._textures[UU]
+      }
+      setTextureArray(UU, oU) {
+        return -1 === this._options.samplers.indexOf(UU) && this._options.samplers.push(UU), this._checkUniform(UU), this._textureArrays[UU] = oU, this
+      }
+      setExternalTexture(UU, oU) {
+        return -1 === this._options.externalTextures.indexOf(UU) && this._options.externalTextures.push(UU), this._externalTextures[UU] = oU, this
+      }
+      setFloat(UU, oU) {
+        return this._checkUniform(UU), this._floats[UU] = oU, this
+      }
+      setInt(UU, oU) {
+        return this._checkUniform(UU), this._ints[UU] = oU, this
+      }
+      setUInt(UU, oU) {
+        return this._checkUniform(UU), this._uints[UU] = oU, this
+      }
+      setFloats(UU, oU) {
+        return this._checkUniform(UU), this._floatsArrays[UU] = oU, this
+      }
+      setColor3(UU, oU) {
+        return this._checkUniform(UU), this._colors3[UU] = oU, this
+      }
+      setColor3Array(UU, oU) {
+        return this._checkUniform(UU), this._colors3Arrays[UU] = oU.reduce(((UU, oU) => (UU.push(oU.r, oU.g, oU.b), UU)), []), this
+      }
+      setColor4(UU, oU) {
+        return this._checkUniform(UU), this._colors4[UU] = oU, this
+      }
+      setColor4Array(UU, oU) {
+        return this._checkUniform(UU), this._colors4Arrays[UU] = oU.reduce(((UU, oU) => (UU.push(oU.r, oU.g, oU.b, oU.a), UU)), []), this
+      }
+      setVector2(UU, oU) {
+        return this._checkUniform(UU), this._vectors2[UU] = oU, this
+      }
+      setVector3(UU, oU) {
+        return this._checkUniform(UU), this._vectors3[UU] = oU, this
+      }
+      setVector4(UU, oU) {
+        return this._checkUniform(UU), this._vectors4[UU] = oU, this
+      }
+      setQuaternion(UU, oU) {
+        return this._checkUniform(UU), this._quaternions[UU] = oU, this
+      }
+      setQuaternionArray(UU, oU) {
+        return this._checkUniform(UU), this._quaternionsArrays[UU] = oU.reduce(((UU, oU) => (oU.toArray(UU, UU.length), UU)), []), this
+      }
+      setMatrix(UU, oU) {
+        return this._checkUniform(UU), this._matrices[UU] = oU, this
+      }
+      setMatrices(UU, oU) {
+        this._checkUniform(UU);
+        const yU = new Float32Array(16 * oU.length);
+        for (let qU = 0; qU < oU.length; qU++) {
+          oU[qU].copyToArray(yU, 16 * qU)
+        }
+        return this._matrixArrays[UU] = yU, this
+      }
+      setMatrix3x3(UU, oU) {
+        return this._checkUniform(UU), this._matrices3x3[UU] = oU, this
+      }
+      setMatrix2x2(UU, oU) {
+        return this._checkUniform(UU), this._matrices2x2[UU] = oU, this
+      }
+      setArray2(UU, oU) {
+        return this._checkUniform(UU), this._vectors2Arrays[UU] = oU, this
+      }
+      setArray3(UU, oU) {
+        return this._checkUniform(UU), this._vectors3Arrays[UU] = oU, this
+      }
+      setArray4(UU, oU) {
+        return this._checkUniform(UU), this._vectors4Arrays[UU] = oU, this
+      }
+      setUniformBuffer(UU, oU) {
+        return -1 === this._options.uniformBuffers.indexOf(UU) && this._options.uniformBuffers.push(UU), this._uniformBuffers[UU] = oU, this
+      }
+      setTextureSampler(UU, oU) {
+        return -1 === this._options.samplerObjects.indexOf(UU) && this._options.samplerObjects.push(UU), this._textureSamplers[UU] = oU, this
+      }
+      setStorageBuffer(UU, oU) {
+        return -1 === this._options.storageBuffers.indexOf(UU) && this._options.storageBuffers.push(UU), this._storageBuffers[UU] = oU, this
+      }
+      setDefine(UU, oU) {
+        const yU = UU.trimEnd() + " ",
+          qU = this.options.defines.findIndex((oU => oU === UU || oU.startsWith(yU)));
+        return qU >= 0 && this.options.defines.splice(qU, 1), ("boolean" !== typeof oU || oU) && this.options.defines.push(yU + oU), this
+      }
+      isReadyForSubMesh(UU, oU, yU) {
+        return this.isReady(UU, yU, oU)
+      }
+      isReady(UU, oU, yU) {
+        const qU = yU && this._storeEffectOnSubMeshes;
+        if (this.isFrozen) {
+          const UU = qU ? yU._drawWrapper : this._drawWrapper;
+          if (UU.effect && UU._wasPreviouslyReady && UU._wasPreviouslyUsingInstances === oU) return !0
+        }
+        const DU = this.iW(),
+          kU = DU.Ep(),
+          ZU = [],
+          nU = [];
+        let TU = null,
+          mU = this._shaderPath,
+          wU = this._options.uniforms,
+          KU = this._options.uniformBuffers,
+          FU = this._options.samplers;
+        kU.getCaps().multiview && DU.activeCamera && DU.activeCamera.outputRenderTarget && DU.activeCamera.outputRenderTarget.getViewCount() > 1 && (this._multiview = !0, ZU.push("#define MULTIVIEW"), -1 !== wU.indexOf("viewProjection") && -1 === wU.indexOf("viewProjectionR") && wU.push("viewProjectionR"));
+        for (let RU = 0; RU < this._options.defines.length; RU++) {
+          const UU = 0 === this._options.defines[RU].indexOf("#define") ? this._options.defines[RU] : `#define ${this._options.defines[RU]}`;
+          ZU.push(UU)
+        }
+        for (let RU = 0; RU < this._options.attributes.length; RU++) nU.push(this._options.attributes[RU]);
+        if (UU && UU.isVerticesDataPresent(VU.n.ColorKind) && (-1 === nU.indexOf(VU.n.ColorKind) && nU.push(VU.n.ColorKind), ZU.push("#define VERTEXCOLOR")), oU && (ZU.push("#define INSTANCES"), (0, PU.vb)(nU, this._materialHelperNeedsPreviousMatrices), UU?.hasThinInstances && (ZU.push("#define THIN_INSTANCES"), UU && UU.isVerticesDataPresent(VU.n.ColorInstanceKind) && (nU.push(VU.n.ColorInstanceKind), ZU.push("#define INSTANCESCOLOR")))), UU && UU.useBones && UU.computeBonesUsingShaders && UU.skeleton) {
+          nU.push(VU.n.MatricesIndicesKind), nU.push(VU.n.MatricesWeightsKind), UU.numBoneInfluencers > 4 && (nU.push(VU.n.MatricesIndicesExtraKind), nU.push(VU.n.MatricesWeightsExtraKind));
+          const oU = UU.skeleton;
+          ZU.push("#define NUM_BONE_INFLUENCERS " + UU.numBoneInfluencers), TU = new MU.e, TU.addCPUSkinningFallback(0, UU), oU.isUsingTextureForMatrices ? (ZU.push("#define BONETEXTURE"), -1 === wU.indexOf("boneTextureInfo") && wU.push("boneTextureInfo"), -1 === this._options.samplers.indexOf("boneSampler") && this._options.samplers.push("boneSampler")) : (ZU.push("#define BonesPerMesh " + (oU.bones.length + 1)), -1 === wU.indexOf("mBones") && wU.push("mBones"))
+        } else ZU.push("#define NUM_BONE_INFLUENCERS 0");
+        let eU = 0;
+        const lU = UU ? UU.morphTargetManager : null;
+        if (lU) {
+          const oU = -1 !== ZU.indexOf("#define UV1"),
+            yU = -1 !== ZU.indexOf("#define UV2"),
+            qU = -1 !== ZU.indexOf("#define TANGENT"),
+            RU = -1 !== ZU.indexOf("#define NORMAL"),
+            DU = -1 !== ZU.indexOf("#define VERTEXCOLOR");
+          eU = (0, PU.M)(lU, ZU, nU, UU, !0, RU, qU, oU, yU, DU), lU.isUsingTextureForTargets && (-1 === wU.indexOf("morphTargetTextureIndices") && wU.push("morphTargetTextureIndices"), -1 === this._options.samplers.indexOf("morphTargets") && this._options.samplers.push("morphTargets")), eU > 0 && (wU = wU.slice(), wU.push("morphTargetInfluences"), wU.push("morphTargetCount"), wU.push("morphTargetTextureInfo"), wU.push("morphTargetTextureIndices"))
+        } else ZU.push("#define NUM_MORPH_INFLUENCERS 0");
+        if (UU) {
+          const yU = UU.bakedVertexAnimationManager;
+          yU && yU.isEnabled && (ZU.push("#define BAKED_VERTEX_ANIMATION_TEXTURE"), -1 === wU.indexOf("bakedVertexAnimationSettings") && wU.push("bakedVertexAnimationSettings"), -1 === wU.indexOf("bakedVertexAnimationTextureSizeInverted") && wU.push("bakedVertexAnimationTextureSizeInverted"), -1 === wU.indexOf("bakedVertexAnimationTime") && wU.push("bakedVertexAnimationTime"), -1 === this._options.samplers.indexOf("bakedVertexAnimationTexture") && this._options.samplers.push("bakedVertexAnimationTexture"), oU && nU.push("bakedVertexAnimationSettingsInstanced"))
+        }
+        for (const RU in this._textures)
+          if (!this._textures[RU].isReady()) return !1;
+        for (const RU in this._internalTextures)
+          if (!this._internalTextures[RU].isReady) return !1;
+        UU && this.needAlphaTestingForMesh(UU) && ZU.push("#define ALPHATEST"), !1 !== this._options.useClipPlane && ((0, hU.e)(wU), (0, hU.p)(this, DU, ZU)), DU.fogEnabled && UU?.applyFog && DU.fogMode !== RU.i.FOGMODE_NONE && (ZU.push("#define FOG"), -1 === wU.indexOf("view") && wU.push("view"), -1 === wU.indexOf("vFogInfos") && wU.push("vFogInfos"), -1 === wU.indexOf("vFogColor") && wU.push("vFogColor")), this._useLogarithmicDepth && (ZU.push("#define LOGARITHMICDEPTH"), -1 === wU.indexOf("logarithmicDepthConstant") && wU.push("logarithmicDepthConstant"));
+        const sU = yU ? yU.getRenderingMesh() : UU;
+        if (sU && this.useVertexPulling) {
+          const UU = sU.geometry;
+          UU && (this._vertexPullingMetadata = (0, pU.f)(UU), this._vertexPullingMetadata && this._vertexPullingMetadata.forEach(((UU, oU) => {
+            wU.push(`vp_${oU}_info`)
+          }))), ZU.push("#define USE_VERTEX_PULLING");
+          const oU = sU.geometry?.getIndexBuffer();
+          oU && !sU.isUnIndexed && (ZU.push("#define VERTEX_PULLING_USE_INDEX_BUFFER"), oU.is32Bits && ZU.push("#define VERTEX_PULLING_INDEX_BUFFER_32BITS"))
+        }
+        this.customShaderNameResolve && (wU = wU.slice(), KU = KU.slice(), FU = FU.slice(), mU = this.customShaderNameResolve(this.name, wU, KU, FU, ZU, nU));
+        const rU = qU ? yU._getDrawWrapper(void 0, !0) : this._drawWrapper,
+          aU = rU?.effect ?? null,
+          OU = rU?.defines ?? null,
+          JU = ZU.join("\n");
+        let GU = aU;
+        return OU !== JU && (GU = kU.createEffect(mU, {
+          attributes: nU,
+          uniformsNames: wU,
+          uniformBuffersNames: KU,
+          samplers: FU,
+          defines: JU,
+          fallbacks: TU,
+          onCompiled: this.onCompiled,
+          onError: this.onError,
+          indexParameters: {
+            maxSimultaneousMorphTargets: eU
+          },
+          shaderLanguage: this._options.shaderLanguage,
+          extraInitializationsAsync: this._options.extraInitializationsAsync
+        }, kU), qU ? yU.setEffect(GU, JU, this._materialContext) : rU && rU.setEffect(GU, JU), this._onEffectCreatedObservable && (CU.effect = GU, CU.subMesh = yU ?? UU?.ZY[0] ?? null, this._onEffectCreatedObservable.notifyObservers(CU))), rU._wasPreviouslyUsingInstances = !!oU, !!GU?.isReady() && (aU !== GU && DU.resetCachedMaterial(), rU._wasPreviouslyReady = !0, !0)
+      }
+      bindOnlyWorldMatrix(UU, oU) {
+        const yU = oU ?? this.getEffect();
+        if (!yU) return;
+        const qU = this._options.uniforms; - 1 !== qU.indexOf("world") && yU.setMatrix("world", UU);
+        const RU = this.iW(); - 1 !== qU.indexOf("worldView") && (UU.multiplyToRef(RU.getViewMatrix(), this._cachedWorldViewMatrix), yU.setMatrix("worldView", this._cachedWorldViewMatrix)), -1 !== qU.indexOf("worldViewProjection") && (UU.multiplyToRef(RU.getTransformMatrix(), this._cachedWorldViewProjectionMatrix), yU.setMatrix("worldViewProjection", this._cachedWorldViewProjectionMatrix)), -1 !== qU.indexOf("view") && yU.setMatrix("view", RU.getViewMatrix())
+      }
+      bindForSubMesh(UU, oU, yU) {
+        this.bind(UU, oU, yU._drawWrapperOverride?.effect, yU)
+      }
+      bind(UU, oU, yU, qU) {
+        const RU = qU && this._storeEffectOnSubMeshes,
+          DU = yU ?? (RU ? qU.effect : this.getEffect());
+        if (!DU) return;
+        const VU = this.iW();
+        this._activeEffect = DU, this.bindOnlyWorldMatrix(UU, yU);
+        const kU = this._options.uniformBuffers;
+        let MU = !1;
+        if (DU && kU && kU.length > 0 && VU.Ep().supportsUniformBuffers)
+          for (let nU = 0; nU < kU.length; ++nU) {
+            switch (kU[nU]) {
+              case "Mesh":
+                oU && (oU.getMeshUniformBuffer().bindToEffect(DU, "Mesh"), oU.transferToEffect(UU));
+                break;
+              case "Scene":
+                (0, PU.x)(DU, VU.getSceneUniformBuffer()), VU.finalizeSceneUbo(), MU = !0
+            }
+          }
+        const ZU = oU && RU ? this._mustRebind(VU, DU, qU, oU.visibility) : VU.getCachedMaterial() !== this;
+        if (DU && ZU) {
+          let UU;
+          for (UU in MU || -1 === this._options.uniforms.indexOf("view") || DU.setMatrix("view", VU.getViewMatrix()), MU || -1 === this._options.uniforms.indexOf("projection") || DU.setMatrix("projection", VU.getProjectionMatrix()), MU || -1 === this._options.uniforms.indexOf("viewProjection") || (DU.setMatrix("viewProjection", VU.getTransformMatrix()), this._multiview && DU.setMatrix("viewProjectionR", VU._transformMatrixR)), VU.activeCamera && -1 !== this._options.uniforms.indexOf("cameraPosition") && DU.setVector3("cameraPosition", VU.activeCamera.globalPosition), (0, PU.f)(oU, DU), (0, hU.h)(DU, this, VU), this._vertexPullingMetadata && (0, pU.b)(DU, this._vertexPullingMetadata), this._useLogarithmicDepth && (0, PU.q)(RU ? qU.materialDefines : DU.defines, DU, VU), oU && (0, PU.g)(VU, oU, DU), this._textures) DU.setTexture(UU, this._textures[UU]);
+          for (UU in this._internalTextures) DU._bindTexture(UU, this._internalTextures[UU]);
+          for (UU in this._textureArrays) DU.setTextureArray(UU, this._textureArrays[UU]);
+          for (UU in this._ints) DU.setInt(UU, this._ints[UU]);
+          for (UU in this._uints) DU.setUInt(UU, this._uints[UU]);
+          for (UU in this._floats) DU.setFloat(UU, this._floats[UU]);
+          for (UU in this._floatsArrays) DU.setArray(UU, this._floatsArrays[UU]);
+          for (UU in this._colors3) DU.setColor3(UU, this._colors3[UU]);
+          for (UU in this._colors3Arrays) DU.setArray3(UU, this._colors3Arrays[UU]);
+          for (UU in this._colors4) {
+            const oU = this._colors4[UU];
+            DU.setFloat4(UU, oU.r, oU.g, oU.b, oU.a)
+          }
+          for (UU in this._colors4Arrays) DU.setArray4(UU, this._colors4Arrays[UU]);
+          for (UU in this._vectors2) DU.setVector2(UU, this._vectors2[UU]);
+          for (UU in this._vectors3) DU.setVector3(UU, this._vectors3[UU]);
+          for (UU in this._vectors4) DU.setVector4(UU, this._vectors4[UU]);
+          for (UU in this._quaternions) DU.setQuaternion(UU, this._quaternions[UU]);
+          for (UU in this._matrices) DU.setMatrix(UU, this._matrices[UU]);
+          for (UU in this._matrixArrays) DU.setMatrices(UU, this._matrixArrays[UU]);
+          for (UU in this._matrices3x3) DU.setMatrix3x3(UU, this._matrices3x3[UU]);
+          for (UU in this._matrices2x2) DU.setMatrix2x2(UU, this._matrices2x2[UU]);
+          for (UU in this._vectors2Arrays) DU.setArray2(UU, this._vectors2Arrays[UU]);
+          for (UU in this._vectors3Arrays) DU.setArray3(UU, this._vectors3Arrays[UU]);
+          for (UU in this._vectors4Arrays) DU.setArray4(UU, this._vectors4Arrays[UU]);
+          for (UU in this._quaternionsArrays) DU.setArray4(UU, this._quaternionsArrays[UU]);
+          for (UU in this._uniformBuffers) {
+            const oU = this._uniformBuffers[UU].getBuffer();
+            oU && DU.bindUniformBuffer(oU, UU)
+          }
+          const yU = VU.Ep(),
+            kU = yU.setExternalTexture;
+          if (kU)
+            for (UU in this._externalTextures) kU.call(yU, UU, this._externalTextures[UU]);
+          const ZU = yU.setTextureSampler;
+          if (ZU)
+            for (UU in this._textureSamplers) ZU.call(yU, UU, this._textureSamplers[UU]);
+          const nU = yU.setStorageBuffer;
+          if (nU)
+            for (UU in this._storageBuffers) nU.call(yU, UU, this._storageBuffers[UU])
+        }
+        if (DU && oU && (ZU || !this.isFrozen)) {
+          (0, PU.t)(oU, DU), oU.morphTargetManager && oU.morphTargetManager.isUsingTextureForTargets && oU.morphTargetManager._bind(DU);
+          const UU = oU.bakedVertexAnimationManager;
+          if (UU && UU.isEnabled) {
+            const UU = RU ? qU._drawWrapper : this._drawWrapper;
+            oU.bakedVertexAnimationManager?.bind(DU, !!UU._wasPreviouslyUsingInstances)
+          }
+        }
+        this._afterBind(oU, DU, qU)
+      }
+      getActiveTextures() {
+        const UU = super.getActiveTextures();
+        for (const oU in this._textures) UU.push(this._textures[oU]);
+        for (const oU in this._textureArrays) {
+          const yU = this._textureArrays[oU];
+          for (let oU = 0; oU < yU.length; oU++) UU.push(yU[oU])
+        }
+        return UU
+      }
+      hasTexture(UU) {
+        if (super.hasTexture(UU)) return !0;
+        for (const yU in this._textures)
+          if (this._textures[yU] === UU) return !0;
+        const oU = UU.getInternalTexture();
+        for (const yU in this._internalTextures)
+          if (this._internalTextures[yU] === oU) return !0;
+        for (const yU in this._textureArrays) {
+          const oU = this._textureArrays[yU];
+          for (let yU = 0; yU < oU.length; yU++)
+            if (oU[yU] === UU) return !0
+        }
         return !1
       }
-      constructor(VV, XV, PV, tV, pV, fV) {
-        this.name = VV, this.targetProperty = XV, this.framePerSecond = PV, this.dataType = tV, this.Af = pV, this.enableBlending = fV, this._easingFunction = null, this._runtimeAnimations = new Array, this._events = new Array, this.blendingSpeed = .01, this._ranges = {}, this._coreAnimation = null, this.targetPropertyPath = XV.split("."), this.dataType = tV, this.Af = void 0 === pV ? sV.ANIMATIONLOOPMODE_CYCLE : pV, this.uniqueId = sV._UniqueIdGenerator++
-      }
-      toString(VV) {
-        let XV = "Name: " + this.name + ", property: " + this.targetProperty;
-        if (XV += ", datatype: " + ["Float", "hL", "Quaternion", "Matrix", "Color3", "Vector2"][this.dataType], XV += ", nKeys: " + (this._keys ? this._keys.length : "none"), XV += ", nRanges: " + (this._ranges ? Object.keys(this._ranges).length : "none"), VV) {
-          XV += ", Ranges: {";
-          let VV = !0;
-          for (const PV in this._ranges) VV || (XV += ", "), VV = !1, XV += PV;
-          XV += "}"
-        }
-        return XV
-      }
-      addEvent(VV) {
-        this._events.push(VV), this._events.sort(((VV, XV) => VV.frame - XV.frame))
-      }
-      removeEvents(VV) {
-        for (let XV = 0; XV < this._events.length; XV++) this._events[XV].frame === VV && (this._events.splice(XV, 1), XV--)
-      }
-      getEvents() {
-        return this._events
-      }
-      createRange(VV, XV, PV) {
-        this._ranges[VV] || (this._ranges[VV] = new IV.e(VV, XV, PV))
-      }
-      deleteRange(VV) {
-        let XV = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        const PV = this._ranges[VV];
-        if (PV) {
-          if (XV) {
-            const VV = PV.from,
-              XV = PV.to;
-            for (let PV = this._keys.length - 1; PV >= 0; PV--) this._keys[PV].frame >= VV && this._keys[PV].frame <= XV && this._keys.splice(PV, 1)
-          }
-          this._ranges[VV] = null
-        }
-      }
-      getRange(VV) {
-        return this._ranges[VV]
-      }
-      getKeys() {
-        return this._keys
-      }
-      getHighestFrame() {
-        let VV = 0;
-        for (let XV = 0, PV = this._keys.length; XV < PV; XV++) VV < this._keys[XV].frame && (VV = this._keys[XV].frame);
-        return VV
-      }
-      getEasingFunction() {
-        return this._easingFunction
-      }
-      setEasingFunction(VV) {
-        this._easingFunction = VV
-      }
-      floatInterpolateFunction(VV, XV, PV) {
-        return (0, fV.Lerp)(VV, XV, PV)
-      }
-      floatInterpolateFunctionWithTangents(VV, XV, PV, tV, pV) {
-        return (0, fV.Hermite)(VV, XV, PV, tV, pV)
-      }
-      quaternionInterpolateFunction(VV, XV, PV) {
-        return tV.f.Slerp(VV, XV, PV)
-      }
-      quaternionInterpolateFunctionWithTangents(VV, XV, PV, pV, fV) {
-        return tV.f.Hermite(VV, XV, PV, pV, fV).normalize()
-      }
-      vector3InterpolateFunction(VV, XV, PV) {
-        return tV.o.Lerp(VV, XV, PV)
-      }
-      vector3InterpolateFunctionWithTangents(VV, XV, PV, pV, fV) {
-        return tV.o.Hermite(VV, XV, PV, pV, fV)
-      }
-      vector2InterpolateFunction(VV, XV, PV) {
-        return tV.n.Lerp(VV, XV, PV)
-      }
-      vector2InterpolateFunctionWithTangents(VV, XV, PV, pV, fV) {
-        return tV.n.Hermite(VV, XV, PV, pV, fV)
-      }
-      sizeInterpolateFunction(VV, XV, PV) {
-        return gV.c.Lerp(VV, XV, PV)
-      }
-      color3InterpolateFunction(VV, XV, PV) {
-        return pV.d.Lerp(VV, XV, PV)
-      }
-      color3InterpolateFunctionWithTangents(VV, XV, PV, tV, fV) {
-        return pV.d.Hermite(VV, XV, PV, tV, fV)
-      }
-      color4InterpolateFunction(VV, XV, PV) {
-        return pV.e.Lerp(VV, XV, PV)
-      }
-      color4InterpolateFunctionWithTangents(VV, XV, PV, tV, fV) {
-        return pV.e.Hermite(VV, XV, PV, tV, fV)
-      }
-      _getKeyValue(VV) {
-        return "function" === typeof VV ? VV() : VV
-      }
-      evaluate(VV) {
-        return eV.key = 0, this._interpolate(VV, eV)
-      }
-      _interpolate(VV, XV) {
-        let PV = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        if (XV.Af === sV.ANIMATIONLOOPMODE_CONSTANT && XV.repeatCount > 0) return XV.highLimitValue.clone ? XV.highLimitValue.clone() : XV.highLimitValue;
-        const tV = this._keys;
-        let pV;
-        if (this._coreAnimation) pV = this._coreAnimation._key;
-        else {
-          const fV = tV.length;
-          for (pV = XV.key; pV >= 0 && VV < tV[pV].frame;) --pV;
-          for (; pV + 1 <= fV - 1 && VV >= tV[pV + 1].frame;) ++pV;
-          if (XV.key = pV, pV < 0) return PV ? void 0 : this._getKeyValue(tV[0].value);
-          if (pV + 1 > fV - 1) return PV ? void 0 : this._getKeyValue(tV[fV - 1].value);
-          this._key = pV
-        }
-        const fV = tV[pV],
-          IV = tV[pV + 1];
-        if (PV && (VV === fV.frame || VV === IV.frame)) return;
-        const SV = this._getKeyValue(fV.value),
-          gV = this._getKeyValue(IV.value);
-        if (1 === fV.interpolation) return IV.frame > VV ? SV : gV;
-        const jV = void 0 !== fV.outTangent && void 0 !== IV.inTangent,
-          ZV = IV.frame - fV.frame;
-        let cV = (VV - fV.frame) / ZV;
-        const eV = fV.easingFunction || this.getEasingFunction();
-        switch (eV && (cV = eV.ease(cV)), this.dataType) {
-          case sV.ANIMATIONTYPE_FLOAT: {
-            const VV = jV ? this.floatInterpolateFunctionWithTangents(SV, fV.outTangent * ZV, gV, IV.inTangent * ZV, cV) : this.floatInterpolateFunction(SV, gV, cV);
-            switch (XV.Af) {
-              case sV.ANIMATIONLOOPMODE_CYCLE:
-              case sV.ANIMATIONLOOPMODE_CONSTANT:
-              case sV.ANIMATIONLOOPMODE_YOYO:
-                return VV;
-              case sV.ANIMATIONLOOPMODE_RELATIVE:
-              case sV.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return (XV.offsetValue ?? 0) * XV.repeatCount + VV
-            }
-            break
-          }
-          case sV.ANIMATIONTYPE_QUATERNION: {
-            const VV = jV ? this.quaternionInterpolateFunctionWithTangents(SV, fV.outTangent.scale(ZV), gV, IV.inTangent.scale(ZV), cV) : this.quaternionInterpolateFunction(SV, gV, cV);
-            switch (XV.Af) {
-              case sV.ANIMATIONLOOPMODE_CYCLE:
-              case sV.ANIMATIONLOOPMODE_CONSTANT:
-              case sV.ANIMATIONLOOPMODE_YOYO:
-                return VV;
-              case sV.ANIMATIONLOOPMODE_RELATIVE:
-              case sV.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return VV.addInPlace((XV.offsetValue || bV).scale(XV.repeatCount))
-            }
-            return VV
-          }
-          case sV.ANIMATIONTYPE_VECTOR3: {
-            const VV = jV ? this.vector3InterpolateFunctionWithTangents(SV, fV.outTangent.scale(ZV), gV, IV.inTangent.scale(ZV), cV) : this.vector3InterpolateFunction(SV, gV, cV);
-            switch (XV.Af) {
-              case sV.ANIMATIONLOOPMODE_CYCLE:
-              case sV.ANIMATIONLOOPMODE_CONSTANT:
-              case sV.ANIMATIONLOOPMODE_YOYO:
-                return VV;
-              case sV.ANIMATIONLOOPMODE_RELATIVE:
-              case sV.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return VV.add((XV.offsetValue || kV).scale(XV.repeatCount))
-            }
-            break
-          }
-          case sV.ANIMATIONTYPE_VECTOR2: {
-            const VV = jV ? this.vector2InterpolateFunctionWithTangents(SV, fV.outTangent.scale(ZV), gV, IV.inTangent.scale(ZV), cV) : this.vector2InterpolateFunction(SV, gV, cV);
-            switch (XV.Af) {
-              case sV.ANIMATIONLOOPMODE_CYCLE:
-              case sV.ANIMATIONLOOPMODE_CONSTANT:
-              case sV.ANIMATIONLOOPMODE_YOYO:
-                return VV;
-              case sV.ANIMATIONLOOPMODE_RELATIVE:
-              case sV.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return VV.add((XV.offsetValue || LV).scale(XV.repeatCount))
-            }
-            break
-          }
-          case sV.ANIMATIONTYPE_SIZE:
-            switch (XV.Af) {
-              case sV.ANIMATIONLOOPMODE_CYCLE:
-              case sV.ANIMATIONLOOPMODE_CONSTANT:
-              case sV.ANIMATIONLOOPMODE_YOYO:
-                return this.sizeInterpolateFunction(SV, gV, cV);
-              case sV.ANIMATIONLOOPMODE_RELATIVE:
-              case sV.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return this.sizeInterpolateFunction(SV, gV, cV).add((XV.offsetValue || TV).scale(XV.repeatCount))
-            }
-            break;
-          case sV.ANIMATIONTYPE_COLOR3: {
-            const VV = jV ? this.color3InterpolateFunctionWithTangents(SV, fV.outTangent.scale(ZV), gV, IV.inTangent.scale(ZV), cV) : this.color3InterpolateFunction(SV, gV, cV);
-            switch (XV.Af) {
-              case sV.ANIMATIONLOOPMODE_CYCLE:
-              case sV.ANIMATIONLOOPMODE_CONSTANT:
-              case sV.ANIMATIONLOOPMODE_YOYO:
-                return VV;
-              case sV.ANIMATIONLOOPMODE_RELATIVE:
-              case sV.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return VV.add((XV.offsetValue || wV).scale(XV.repeatCount))
-            }
-            break
-          }
-          case sV.ANIMATIONTYPE_COLOR4: {
-            const VV = jV ? this.color4InterpolateFunctionWithTangents(SV, fV.outTangent.scale(ZV), gV, IV.inTangent.scale(ZV), cV) : this.color4InterpolateFunction(SV, gV, cV);
-            switch (XV.Af) {
-              case sV.ANIMATIONLOOPMODE_CYCLE:
-              case sV.ANIMATIONLOOPMODE_CONSTANT:
-              case sV.ANIMATIONLOOPMODE_YOYO:
-                return VV;
-              case sV.ANIMATIONLOOPMODE_RELATIVE:
-              case sV.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return VV.add((XV.offsetValue || nV).scale(XV.repeatCount))
-            }
-            break
-          }
-          case sV.ANIMATIONTYPE_MATRIX:
-            switch (XV.Af) {
-              case sV.ANIMATIONLOOPMODE_CYCLE:
-              case sV.ANIMATIONLOOPMODE_CONSTANT:
-              case sV.ANIMATIONLOOPMODE_YOYO:
-                return sV.AllowMatricesInterpolation ? this.matrixInterpolateFunction(SV, gV, cV, XV.workValue) : SV;
-              case sV.ANIMATIONLOOPMODE_RELATIVE:
-              case sV.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return SV
-            }
-        }
-        return 0
-      }
-      matrixInterpolateFunction(VV, XV, PV, pV) {
-        return sV.AllowMatrixDecomposeForInterpolation ? pV ? (tV.b.DecomposeLerpToRef(VV, XV, PV, pV), pV) : tV.b.DecomposeLerp(VV, XV, PV) : pV ? (tV.b.LerpToRef(VV, XV, PV, pV), pV) : tV.b.Lerp(VV, XV, PV)
-      }
-      clone() {
-        let VV = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const XV = new sV(this.name, this.targetPropertyPath.join("."), this.framePerSecond, this.dataType, this.Af);
-        if (XV.enableBlending = this.enableBlending, XV.blendingSpeed = this.blendingSpeed, this._keys && XV.setKeys(this._keys, !1, VV), this._ranges) {
-          XV._ranges = {};
-          for (const VV in this._ranges) {
-            const PV = this._ranges[VV];
-            PV && (XV._ranges[VV] = PV.clone())
-          }
-        }
-        return XV
-      }
-      setKeys(VV) {
-        let XV = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        if (arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) this._keys = VV;
-        else if (this._keys = VV.slice(0), XV)
-          for (let PV = 0; PV < this._keys.length; PV++) {
-            const VV = this._keys[PV];
-            this._keys[PV] = {
-              frame: VV.frame,
-              value: VV.value.clone ? VV.value.clone() : VV.value,
-              inTangent: VV.inTangent && VV.inTangent.clone ? VV.inTangent.clone() : VV.inTangent,
-              outTangent: VV.outTangent && VV.outTangent.clone ? VV.outTangent.clone() : VV.outTangent,
-              interpolation: VV.interpolation,
-              lockedTangent: VV.lockedTangent,
-              easingFunction: VV.easingFunction
-            }
-          }
-      }
-      createKeyForFrame(VV) {
-        eV.key = 0;
-        const XV = this._interpolate(VV, eV, !0);
-        if (!XV) return this._keys[eV.key].frame === VV ? eV.key : eV.key + 1;
-        const PV = {
-          frame: VV,
-          value: XV.clone ? XV.clone() : XV
+      clone(UU) {
+        const oU = qU.c.Clone((() => new wU(UU, this.iW(), this._shaderPath, this._options, this._storeEffectOnSubMeshes)), this);
+        oU.name = UU, oU.id = UU, "object" === typeof oU._shaderPath && (oU._shaderPath = {
+          ...oU._shaderPath
+        }), this._options = {
+          ...this._options
         };
-        return this._keys.splice(eV.key + 1, 0, PV), eV.key + 1
+        const yU = Object.keys(this._options);
+        for (const qU of yU) {
+          const UU = this._options[qU];
+          Array.isArray(UU) && (this._options[qU] = UU.slice(0))
+        }
+        this.stencil.copyTo(oU.stencil);
+        for (const qU in this._textures) oU.setTexture(qU, this._textures[qU]);
+        for (const qU in this._internalTextures) oU.setInternalTexture(qU, this._internalTextures[qU]);
+        for (const qU in this._textureArrays) oU.setTextureArray(qU, this._textureArrays[qU]);
+        for (const qU in this._externalTextures) oU.setExternalTexture(qU, this._externalTextures[qU]);
+        for (const qU in this._ints) oU.setInt(qU, this._ints[qU]);
+        for (const qU in this._uints) oU.setUInt(qU, this._uints[qU]);
+        for (const qU in this._floats) oU.setFloat(qU, this._floats[qU]);
+        for (const qU in this._floatsArrays) oU.setFloats(qU, this._floatsArrays[qU]);
+        for (const qU in this._colors3) oU.setColor3(qU, this._colors3[qU]);
+        for (const qU in this._colors3Arrays) oU._colors3Arrays[qU] = this._colors3Arrays[qU];
+        for (const qU in this._colors4) oU.setColor4(qU, this._colors4[qU]);
+        for (const qU in this._colors4Arrays) oU._colors4Arrays[qU] = this._colors4Arrays[qU];
+        for (const qU in this._vectors2) oU.setVector2(qU, this._vectors2[qU]);
+        for (const qU in this._vectors3) oU.setVector3(qU, this._vectors3[qU]);
+        for (const qU in this._vectors4) oU.setVector4(qU, this._vectors4[qU]);
+        for (const qU in this._quaternions) oU.setQuaternion(qU, this._quaternions[qU]);
+        for (const qU in this._quaternionsArrays) oU._quaternionsArrays[qU] = this._quaternionsArrays[qU];
+        for (const qU in this._matrices) oU.setMatrix(qU, this._matrices[qU]);
+        for (const qU in this._matrixArrays) oU._matrixArrays[qU] = this._matrixArrays[qU].slice();
+        for (const qU in this._matrices3x3) oU.setMatrix3x3(qU, this._matrices3x3[qU]);
+        for (const qU in this._matrices2x2) oU.setMatrix2x2(qU, this._matrices2x2[qU]);
+        for (const qU in this._vectors2Arrays) oU.setArray2(qU, this._vectors2Arrays[qU]);
+        for (const qU in this._vectors3Arrays) oU.setArray3(qU, this._vectors3Arrays[qU]);
+        for (const qU in this._vectors4Arrays) oU.setArray4(qU, this._vectors4Arrays[qU]);
+        for (const qU in this._uniformBuffers) oU.setUniformBuffer(qU, this._uniformBuffers[qU]);
+        for (const qU in this._textureSamplers) oU.setTextureSampler(qU, this._textureSamplers[qU]);
+        for (const qU in this._storageBuffers) oU.setStorageBuffer(qU, this._storageBuffers[qU]);
+        return oU
+      }
+      dispose(UU, oU, yU) {
+        if (oU) {
+          let UU;
+          for (UU in this._textures) this._textures[UU].dispose();
+          for (UU in this._internalTextures) this._internalTextures[UU].dispose();
+          for (UU in this._textureArrays) {
+            const oU = this._textureArrays[UU];
+            for (let UU = 0; UU < oU.length; UU++) oU[UU].dispose()
+          }
+        }
+        this._textures = {}, this._internalTextures = {}, super.dispose(UU, oU, yU)
       }
       serialize() {
-        const VV = {};
-        VV.name = this.name, VV.property = this.targetProperty, VV.framePerSecond = this.framePerSecond, VV.dataType = this.dataType, VV.loopBehavior = this.Af, VV.enableBlending = this.enableBlending, VV.blendingSpeed = this.blendingSpeed;
-        const XV = this.dataType;
-        VV.keys = [];
-        const PV = this.getKeys();
-        for (let tV = 0; tV < PV.length; tV++) {
-          const pV = PV[tV],
-            fV = {};
-          switch (fV.frame = pV.frame, XV) {
-            case sV.ANIMATIONTYPE_FLOAT:
-              fV.values = [pV.value], void 0 !== pV.inTangent && fV.values.push(pV.inTangent), void 0 !== pV.outTangent && (void 0 === pV.inTangent && fV.values.push(void 0), fV.values.push(pV.outTangent)), void 0 !== pV.interpolation && (void 0 === pV.inTangent && fV.values.push(void 0), void 0 === pV.outTangent && fV.values.push(void 0), fV.values.push(pV.interpolation));
-              break;
-            case sV.ANIMATIONTYPE_QUATERNION:
-            case sV.ANIMATIONTYPE_MATRIX:
-            case sV.ANIMATIONTYPE_VECTOR3:
-            case sV.ANIMATIONTYPE_COLOR3:
-            case sV.ANIMATIONTYPE_COLOR4:
-              fV.values = pV.value.lfV(), void 0 != pV.inTangent && fV.values.push(pV.inTangent.lfV()), void 0 != pV.outTangent && (void 0 === pV.inTangent && fV.values.push(void 0), fV.values.push(pV.outTangent.lfV())), void 0 !== pV.interpolation && (void 0 === pV.inTangent && fV.values.push(void 0), void 0 === pV.outTangent && fV.values.push(void 0), fV.values.push(pV.interpolation))
-          }
-          VV.keys.push(fV)
+        const UU = qU.c.Serialize(this);
+        let oU;
+        for (oU in UU.customType = "BABYLON.ShaderMaterial", UU.uniqueId = this.uniqueId, UU.options = this._options, UU.shaderPath = this._shaderPath, UU.storeEffectOnSubMeshes = this._storeEffectOnSubMeshes, UU.stencil = this.stencil.serialize(), UU.textures = {}, this._textures) UU.textures[oU] = this._textures[oU].serialize();
+        for (oU in UU.textureArrays = {}, this._textureArrays) {
+          UU.textureArrays[oU] = [];
+          const yU = this._textureArrays[oU];
+          for (let qU = 0; qU < yU.length; qU++) UU.textureArrays[oU].push(yU[qU].serialize())
         }
-        VV.Lw = [];
-        for (const tV in this._ranges) {
-          const XV = this._ranges[tV];
-          if (!XV) continue;
-          const PV = {};
-          PV.name = tV, PV.from = XV.from, PV.to = XV.to, VV.Lw.push(PV)
+        for (oU in UU.ints = {}, this._ints) UU.ints[oU] = this._ints[oU];
+        for (oU in UU.uints = {}, this._uints) UU.uints[oU] = this._uints[oU];
+        for (oU in UU.floats = {}, this._floats) UU.floats[oU] = this._floats[oU];
+        for (oU in UU.floatsArrays = {}, this._floatsArrays) UU.floatsArrays[oU] = this._floatsArrays[oU];
+        for (oU in UU.colors3 = {}, this._colors3) {
+          const yU = this._colors3[oU];
+          UU.colors3[oU] = [yU.r, yU.g, yU.b]
         }
-        return VV
-      }
-      static _UniversalLerp(VV, XV, PV) {
-        const tV = VV.constructor;
-        return tV.Lerp ? tV.Lerp(VV, XV, PV) : tV.Slerp ? tV.Slerp(VV, XV, PV) : VV.toFixed ? VV * (1 - PV) + PV * XV : XV
-      }
-    }
-
-    function YV(VV, XV, PV) {
-      let pV;
-      pV = "object" === typeof XV ? XV : {
-        referenceFrame: XV ?? 0,
-        range: PV,
-        cloneOriginalAnimation: arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-        clonedAnimationName: arguments.length > 4 ? arguments[4] : void 0
-      };
-      let fV = VV;
-      pV.cloneOriginalAnimation && (fV = VV.clone(), fV.name = pV.clonedAnimationName || fV.name);
-      const IV = fV.getKeys();
-      if (!IV.length) return fV;
-      const SV = pV.referenceFrame && pV.referenceFrame >= 0 ? pV.referenceFrame : 0;
-      let gV = 0;
-      const jV = IV[0];
-      let ZV = IV.length - 1;
-      const cV = IV[ZV],
-        bV = {
-          referenceValue: jV.value,
-          referencePosition: tV.l.hL[0],
-          referenceQuaternion: tV.l.Quaternion[0],
-          referenceScaling: tV.l.hL[1],
-          keyPosition: tV.l.hL[2],
-          keyQuaternion: tV.l.Quaternion[1],
-          keyScaling: tV.l.hL[3]
-        };
-      let kV = jV.frame,
-        LV = cV.frame;
-      if (pV.range) {
-        const VV = fV.getRange(pV.range);
-        VV && (kV = VV.from, LV = VV.to)
-      } else kV = pV.fromFrame ?? kV, LV = pV.toFrame ?? LV;
-      kV !== jV.frame && (gV = fV.createKeyForFrame(kV)), LV !== cV.frame && (ZV = fV.createKeyForFrame(LV));
-      const TV = fV.getKeys();
-      if (1 === TV.length) {
-        const VV = fV._getKeyValue(TV[0].value);
-        bV.referenceValue = VV.clone ? VV.clone() : VV
-      } else if (SV <= jV.frame) {
-        const VV = fV._getKeyValue(jV.value);
-        bV.referenceValue = VV.clone ? VV.clone() : VV
-      } else if (SV >= cV.frame) {
-        const VV = fV._getKeyValue(cV.value);
-        bV.referenceValue = VV.clone ? VV.clone() : VV
-      } else {
-        eV.key = 0;
-        const VV = fV._interpolate(SV, eV);
-        bV.referenceValue = VV.clone ? VV.clone() : VV
-      }
-      fV.dataType === sV.ANIMATIONTYPE_QUATERNION ? bV.referenceValue.normalize().conjugateInPlace() : fV.dataType === sV.ANIMATIONTYPE_MATRIX && (bV.referenceValue.decompose(bV.referenceScaling, bV.referenceQuaternion, bV.referencePosition), bV.referenceQuaternion.normalize().conjugateInPlace());
-      let wV = Number.MAX_VALUE;
-      const nV = pV.clipKeys ? [] : null;
-      for (let eV = gV; eV <= ZV; eV++) {
-        let VV = TV[eV];
-        if ((nV || pV.cloneOriginalAnimation) && (VV = {
-            frame: VV.frame,
-            value: VV.value.clone ? VV.value.clone() : VV.value,
-            inTangent: VV.inTangent,
-            outTangent: VV.outTangent,
-            interpolation: VV.interpolation,
-            lockedTangent: VV.lockedTangent,
-            easingFunction: VV.easingFunction
-          }, nV && (wV === Number.MAX_VALUE && (wV = VV.frame), VV.frame -= wV, nV.push(VV))), !eV || fV.dataType === sV.ANIMATIONTYPE_FLOAT || VV.value !== jV.value) switch (fV.dataType) {
-          case sV.ANIMATIONTYPE_MATRIX:
-            VV.value.decompose(bV.keyScaling, bV.keyQuaternion, bV.keyPosition), bV.keyPosition.UgV(bV.referencePosition), bV.keyScaling.divideInPlace(bV.referenceScaling), bV.referenceQuaternion.multiplyToRef(bV.keyQuaternion, bV.keyQuaternion), tV.b.ComposeToRef(bV.keyScaling, bV.keyQuaternion, bV.keyPosition, VV.value);
-            break;
-          case sV.ANIMATIONTYPE_QUATERNION:
-            bV.referenceValue.multiplyToRef(VV.value, VV.value);
-            break;
-          case sV.ANIMATIONTYPE_VECTOR2:
-          case sV.ANIMATIONTYPE_VECTOR3:
-          case sV.ANIMATIONTYPE_COLOR3:
-          case sV.ANIMATIONTYPE_COLOR4:
-            VV.value.subtractToRef(bV.referenceValue, VV.value);
-            break;
-          case sV.ANIMATIONTYPE_SIZE:
-            VV.value.width -= bV.referenceValue.width, VV.value.height -= bV.referenceValue.height;
-            break;
-          default:
-            VV.value -= bV.referenceValue
+        for (oU in UU.colors3Arrays = {}, this._colors3Arrays) UU.colors3Arrays[oU] = this._colors3Arrays[oU];
+        for (oU in UU.colors4 = {}, this._colors4) {
+          const yU = this._colors4[oU];
+          UU.colors4[oU] = [yU.r, yU.g, yU.b, yU.a]
         }
-      }
-      return nV && fV.setKeys(nV, !0), fV
-    }
-
-    function UV(VV, XV, PV, tV) {
-      const pV = new sV(VV + "Animation", VV, PV, XV, sV.ANIMATIONLOOPMODE_CONSTANT);
-      return pV.setEasingFunction(tV), pV
-    }
-
-    function CV(VV, XV, PV, tV, pV, fV, IV, SV, gV, jV, ZV) {
-      const cV = sV._PrepareAnimation(VV, PV, tV, pV, fV, IV, SV, gV);
-      return cV ? (XV.xJ && (ZV = XV.xJ()), ZV ? ZV.beginDirectAnimation(XV, [cV], 0, pV, cV.Af !== sV.ANIMATIONLOOPMODE_CONSTANT, 1, jV) : null) : null
-    }
-
-    function lV(VV, XV, PV, tV, pV, fV, IV, SV, gV, jV, ZV) {
-      const cV = sV._PrepareAnimation(VV, tV, pV, fV, IV, SV, gV, jV);
-      if (!cV) return null;
-      return XV.xJ().beginDirectHierarchyAnimation(XV, PV, [cV], 0, fV, 1 === cV.Af, 1, ZV)
-    }
-
-    function EV(VV, XV, PV, tV, pV, fV, IV, SV, gV, jV) {
-      const ZV = sV._PrepareAnimation(VV, PV, tV, pV, fV, IV, SV, gV);
-      return ZV ? (XV.animations.push(ZV), XV.xJ().beginAnimation(XV, 0, pV, 1 === ZV.Af, 1, jV)) : null
-    }
-
-    function OV(VV, XV, PV, tV, pV, fV, IV) {
-      let SV = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-        gV = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
-        jV = arguments.length > 9 ? arguments[9] : void 0;
-      if (IV <= 0) return PV[VV] = XV, SV && SV(), null;
-      const ZV = pV * (IV / 1e3);
-      fV.setKeys(jV ?? [{
-        frame: 0,
-        value: PV[VV].clone ? PV[VV].clone() : PV[VV]
-      }, {
-        frame: ZV,
-        value: XV
-      }]), PV.animations || (PV.animations = []), PV.animations.push(fV);
-      return tV.beginAnimation(PV, 0, ZV, !1, 1, SV ?? void 0, void 0, gV)
-    }
-
-    function FV(VV, XV) {
-      ZV.b.AppendSerializedAnimations(VV, XV)
-    }
-
-    function KV(VV) {
-      const XV = new sV(VV.name, VV.property, VV.framePerSecond, VV.dataType, VV.loopBehavior),
-        PV = VV.dataType,
-        fV = [];
-      let IV, SV;
-      for (VV.enableBlending && (XV.enableBlending = VV.enableBlending), VV.blendingSpeed && (XV.blendingSpeed = VV.blendingSpeed), SV = 0; SV < VV.keys.length; SV++) {
-        const XV = VV.keys[SV];
-        let gV, jV, ZV;
-        switch (PV) {
-          case sV.ANIMATIONTYPE_FLOAT:
-            IV = XV.values[0], XV.values.length >= 2 && (gV = XV.values[1]), XV.values.length >= 3 && (jV = XV.values[2]), XV.values.length >= 4 && (ZV = XV.values[3]);
-            break;
-          case sV.ANIMATIONTYPE_QUATERNION:
-            if (IV = tV.f.FromArray(XV.values), XV.values.length >= 8) {
-              const VV = tV.f.FromArray(XV.values.slice(4, 8));
-              VV.equals(tV.f.Zero()) || (gV = VV)
-            }
-            if (XV.values.length >= 12) {
-              const VV = tV.f.FromArray(XV.values.slice(8, 12));
-              VV.equals(tV.f.Zero()) || (jV = VV)
-            }
-            XV.values.length >= 13 && (ZV = XV.values[12]);
-            break;
-          case sV.ANIMATIONTYPE_MATRIX:
-            IV = tV.b.FromArray(XV.values), XV.values.length >= 17 && (ZV = XV.values[16]);
-            break;
-          case sV.ANIMATIONTYPE_COLOR3:
-            IV = pV.d.FromArray(XV.values), XV.values[3] && (gV = pV.d.FromArray(XV.values[3])), XV.values[4] && (jV = pV.d.FromArray(XV.values[4])), XV.values[5] && (ZV = XV.values[5]);
-            break;
-          case sV.ANIMATIONTYPE_COLOR4:
-            IV = pV.e.FromArray(XV.values), XV.values[4] && (gV = pV.e.FromArray(XV.values[4])), XV.values[5] && (jV = pV.e.FromArray(XV.values[5])), XV.values[6] && (ZV = XV.values[6]);
-            break;
-          case sV.ANIMATIONTYPE_VECTOR3:
-          default:
-            IV = tV.o.FromArray(XV.values), XV.values[3] && (gV = tV.o.FromArray(XV.values[3])), XV.values[4] && (jV = tV.o.FromArray(XV.values[4])), XV.values[5] && (ZV = XV.values[5])
+        for (oU in UU.colors4Arrays = {}, this._colors4Arrays) UU.colors4Arrays[oU] = this._colors4Arrays[oU];
+        for (oU in UU.vectors2 = {}, this._vectors2) {
+          const yU = this._vectors2[oU];
+          UU.vectors2[oU] = [yU.x, yU.y]
         }
-        const cV = {};
-        cV.frame = XV.frame, cV.value = IV, void 0 != gV && (cV.inTangent = gV), void 0 != jV && (cV.outTangent = jV), void 0 != ZV && (cV.interpolation = ZV), fV.push(cV)
+        for (oU in UU.vectors3 = {}, this._vectors3) {
+          const yU = this._vectors3[oU];
+          UU.vectors3[oU] = [yU.x, yU.y, yU.z]
+        }
+        for (oU in UU.vectors4 = {}, this._vectors4) {
+          const yU = this._vectors4[oU];
+          UU.vectors4[oU] = [yU.x, yU.y, yU.z, yU.w]
+        }
+        for (oU in UU.quaternions = {}, this._quaternions) UU.quaternions[oU] = this._quaternions[oU].LVU();
+        for (oU in UU.matrices = {}, this._matrices) UU.matrices[oU] = this._matrices[oU].LVU();
+        for (oU in UU.matrixArray = {}, this._matrixArrays) UU.matrixArray[oU] = this._matrixArrays[oU];
+        for (oU in UU.matrices3x3 = {}, this._matrices3x3) UU.matrices3x3[oU] = this._matrices3x3[oU];
+        for (oU in UU.matrices2x2 = {}, this._matrices2x2) UU.matrices2x2[oU] = this._matrices2x2[oU];
+        for (oU in UU.vectors2Arrays = {}, this._vectors2Arrays) UU.vectors2Arrays[oU] = this._vectors2Arrays[oU];
+        for (oU in UU.vectors3Arrays = {}, this._vectors3Arrays) UU.vectors3Arrays[oU] = this._vectors3Arrays[oU];
+        for (oU in UU.vectors4Arrays = {}, this._vectors4Arrays) UU.vectors4Arrays[oU] = this._vectors4Arrays[oU];
+        for (oU in UU.quaternionsArrays = {}, this._quaternionsArrays) UU.quaternionsArrays[oU] = this._quaternionsArrays[oU];
+        return UU
       }
-      if (XV.setKeys(fV), VV.Lw)
-        for (SV = 0; SV < VV.Lw.length; SV++) IV = VV.Lw[SV], XV.createRange(IV.name, IV.from, IV.to);
-      return XV
     }
-    async function rV(VV, XV) {
-      return await new Promise(((PV, tV) => {
-        const pV = new jV.e;
-        pV.addEventListener("readystatechange", (() => {
-          if (4 == pV.readyState)
-            if (200 == pV.status) {
-              let XV = JSON.parse(pV.responseText);
-              if (XV.animations && (XV = XV.animations), XV.length) {
-                const VV = [];
-                for (const PV of XV) VV.push(KV(PV));
-                PV(VV)
-              } else {
-                const tV = KV(XV);
-                VV && (tV.name = VV), PV(tV)
-              }
-            } else tV("Unable to load the animation")
-        })), pV.open("GET", XV), pV.send()
+
+    function KU(UU, oU, yU) {
+      const RU = qU.c.Parse((() => new wU(UU.name, oU, UU.shaderPath, UU.options, UU.storeEffectOnSubMeshes)), UU, oU, yU);
+      let VU;
+      for (VU in UU.stencil && RU.stencil.parse(UU.stencil, oU, yU), UU.textures) RU.setTexture(VU, kU.f.Parse(UU.textures[VU], oU, yU));
+      for (VU in UU.textureArrays) {
+        const qU = UU.textureArrays[VU],
+          DU = [];
+        for (let UU = 0; UU < qU.length; UU++) DU.push(kU.f.Parse(qU[UU], oU, yU));
+        RU.setTextureArray(VU, DU)
+      }
+      for (VU in UU.ints) RU.setInt(VU, UU.ints[VU]);
+      for (VU in UU.uints) RU.setUInt(VU, UU.uints[VU]);
+      for (VU in UU.floats) RU.setFloat(VU, UU.floats[VU]);
+      for (VU in UU.floatsArrays) RU.setFloats(VU, UU.floatsArrays[VU]);
+      for (VU in UU.colors3) {
+        const oU = UU.colors3[VU];
+        RU.setColor3(VU, {
+          r: oU[0],
+          g: oU[1],
+          b: oU[2]
+        })
+      }
+      for (VU in UU.colors3Arrays) {
+        const oU = UU.colors3Arrays[VU].reduce(((UU, oU, yU) => (yU % 3 === 0 ? UU.push([oU]) : UU[UU.length - 1].push(oU), UU)), []).map((UU => ({
+          r: UU[0],
+          g: UU[1],
+          b: UU[2]
+        })));
+        RU.setColor3Array(VU, oU)
+      }
+      for (VU in UU.colors4) {
+        const oU = UU.colors4[VU];
+        RU.setColor4(VU, {
+          r: oU[0],
+          g: oU[1],
+          b: oU[2],
+          a: oU[3]
+        })
+      }
+      for (VU in UU.colors4Arrays) {
+        const oU = UU.colors4Arrays[VU].reduce(((UU, oU, yU) => (yU % 4 === 0 ? UU.push([oU]) : UU[UU.length - 1].push(oU), UU)), []).map((UU => ({
+          r: UU[0],
+          g: UU[1],
+          b: UU[2],
+          a: UU[3]
+        })));
+        RU.setColor4Array(VU, oU)
+      }
+      for (VU in UU.vectors2) {
+        const oU = UU.vectors2[VU];
+        RU.setVector2(VU, {
+          x: oU[0],
+          y: oU[1]
+        })
+      }
+      for (VU in UU.vectors3) {
+        const oU = UU.vectors3[VU];
+        RU.setVector3(VU, {
+          x: oU[0],
+          y: oU[1],
+          z: oU[2]
+        })
+      }
+      for (VU in UU.vectors4) {
+        const oU = UU.vectors4[VU];
+        RU.setVector4(VU, {
+          x: oU[0],
+          y: oU[1],
+          z: oU[2],
+          w: oU[3]
+        })
+      }
+      for (VU in UU.quaternions) RU.setQuaternion(VU, DU.h.FromArray(UU.quaternions[VU]));
+      for (VU in UU.matrices) RU.setMatrix(VU, DU.e.FromArray(UU.matrices[VU]));
+      const MU = RU;
+      for (VU in UU.matrixArray) MU._matrixArrays[VU] = new Float32Array(UU.matrixArray[VU]);
+      for (VU in UU.matrices3x3) RU.setMatrix3x3(VU, UU.matrices3x3[VU]);
+      for (VU in UU.matrices2x2) RU.setMatrix2x2(VU, UU.matrices2x2[VU]);
+      for (VU in UU.vectors2Arrays) RU.setArray2(VU, UU.vectors2Arrays[VU]);
+      for (VU in UU.vectors3Arrays) RU.setArray3(VU, UU.vectors3Arrays[VU]);
+      for (VU in UU.vectors4Arrays) RU.setArray4(VU, UU.vectors4Arrays[VU]);
+      for (VU in UU.quaternionsArrays) RU.setArray4(VU, UU.quaternionsArrays[VU]);
+      return RU
+    }
+    async function FU(UU, oU, yU) {
+      let qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "";
+      return await new Promise(((RU, DU) => {
+        const VU = new ZU.e;
+        VU.addEventListener("readystatechange", (() => {
+          if (4 == VU.readyState)
+            if (200 == VU.status) {
+              const oU = KU(JSON.parse(VU.responseText), yU || TU.c.LastCreatedScene, qU);
+              UU && (oU.name = UU), RU(oU)
+            } else DU("Unable to load the ShaderMaterial")
+        })), VU.open("GET", oU), VU.send()
       }))
     }
-    async function WV(VV) {
-      const XV = this?.SnippetUrl ?? sV.SnippetUrl;
-      return await new Promise(((PV, tV) => {
-        const pV = new jV.e;
-        pV.addEventListener("readystatechange", (() => {
-          if (4 == pV.readyState)
-            if (200 == pV.status) {
-              const XV = JSON.parse(JSON.parse(pV.responseText).jsonPayload);
-              if (XV.animations) {
-                const tV = JSON.parse(XV.animations),
-                  pV = [];
-                for (const XV of tV.animations) {
-                  const PV = KV(XV);
-                  PV.snippetId = VV, pV.push(PV)
-                }
-                PV(pV)
-              } else {
-                const tV = KV(JSON.parse(XV.animation));
-                tV.snippetId = VV, PV(tV)
-              }
-            } else tV("Unable to load the snippet " + VV)
-        })), pV.open("GET", XV + "/" + VV.replace(/#/g, "/")), pV.send()
+    async function eU(UU, oU) {
+      let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
+      const qU = this?.SnippetUrl ?? wU.SnippetUrl;
+      return await new Promise(((RU, DU) => {
+        const VU = new ZU.e;
+        VU.addEventListener("readystatechange", (() => {
+          if (4 == VU.readyState)
+            if (200 == VU.status) {
+              const qU = JSON.parse(JSON.parse(VU.responseText).jsonPayload),
+                DU = KU(JSON.parse(qU.shaderMaterial), oU || TU.c.LastCreatedScene, yU);
+              DU.snippetId = UU, RU(DU)
+            } else DU("Unable to load the snippet " + UU)
+        })), VU.open("GET", qU + "/" + UU.replace(/#/g, "/")), VU.send()
       }))
     }
-    sV._UniqueIdGenerator = 0, sV.AllowMatricesInterpolation = !1, sV.AllowMatrixDecomposeForInterpolation = !0, sV.InheritOriginalValueFromActiveAnimations = !1, sV.SnippetUrl = "https://snippet.babylonjs.com", sV.ANIMATIONTYPE_FLOAT = 0, sV.ANIMATIONTYPE_VECTOR3 = 1, sV.ANIMATIONTYPE_QUATERNION = 2, sV.ANIMATIONTYPE_MATRIX = 3, sV.ANIMATIONTYPE_COLOR3 = 4, sV.ANIMATIONTYPE_COLOR4 = 7, sV.ANIMATIONTYPE_VECTOR2 = 5, sV.ANIMATIONTYPE_SIZE = 6, sV.ANIMATIONLOOPMODE_RELATIVE = 0, sV.ANIMATIONLOOPMODE_CYCLE = 1, sV.ANIMATIONLOOPMODE_CONSTANT = 2, sV.ANIMATIONLOOPMODE_YOYO = 4, sV.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT = 5;
-    const dV = WV;
-    let aV = !1;
+    wU.SnippetUrl = "https://snippet.babylonjs.com";
+    const lU = eU;
+    let sU = !1;
 
-    function iV() {
-      aV || (aV = !0, sV.Parse = KV, sV.ParseFromFileAsync = rV, sV.ParseFromSnippetAsync = WV, sV.CreateFromSnippetAsync = dV, sV.CreateAnimation = UV, sV.CreateAndStartAnimation = CV, sV.CreateAndStartHierarchyAnimation = lV, sV.CreateMergeAndStartAnimation = EV, sV.MakeAnimationAdditive = YV, sV.TransitionTo = OV, sV.AppendSerializedAnimations = FV, (0, cV.g)("BABYLON.Animation", sV), SV.e._AnimationRangeFactory = (VV, XV, PV) => new IV.e(VV, XV, PV))
+    function rU() {
+      sU || (sU = !0, wU.Parse = KU, wU.ParseFromFileAsync = FU, wU.ParseFromSnippetAsync = eU, wU.CreateFromSnippetAsync = lU, (0, mU.e)("BABYLON.ShaderMaterial", wU))
     }
-  },
-  44205: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => tV
-    });
-    class tV {
-      constructor(VV, XV, PV) {
-        this.name = VV, this.from = XV, this.to = PV
-      }
-      clone() {
-        return new tV(this.name, this.from, this.to)
-      }
-    }
-  },
-  44255: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => tV.b,
-      e: () => tV.k
-    });
-    var tV = PV(43483);
-    (0, tV.f)()
-  },
-  44241: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => tV.g
-    });
-    var tV = PV(43789);
-    (0, tV.c)()
-  },
-  44225: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => tV.c
-    });
-    var tV = PV(43778);
-    (0, tV.f)()
-  },
-  44257: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => tV.e
-    });
-    var tV = PV(43717);
-    (0, tV.g)()
-  },
-  44214: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => tV.d
-    });
-    var tV = PV(43759);
-    (0, tV.b)()
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

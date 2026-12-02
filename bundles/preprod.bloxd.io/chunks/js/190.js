@@ -1,43 +1,89 @@
 export const id = 190;
 export const ids = [190];
 export const modules = {
-  10767: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      pageBody: () => tV
+  10742: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => RU,
+      f: () => VU
     });
-    const tV = {
-      whatIs: ["In Bloxd Skywars, everyone starts on their own island in the sky. Only one player is still there at the end. Loot your chests for weapons, armour and blocks, bridge over to your rivals and knock them into the void. It's free-for-all PvP for up to 12 players, and the last one standing takes the win."],
-      howToPlay: ["Each match starts with you in a glass cage on your own island. The cage opens after about 3 seconds, and you can't use items while you're stuck inside. Once you're out, loot your island's chests quickly, because your gear is split between them. Then build a bridge and go after everyone else.", "Chests refill every 2.5 minutes. When \"Chests replenished.\" pops up in chat, it's worth heading back for more loot. After 7 minutes, or as soon as only two players are left, everyone still alive gets a compass pointing at the nearest player. There's nowhere left to hide at that point. Fall into the void and you're out.", "You get Gold for every kill and 20 Gold for a win. Spend Gold and Gems in the shop on new Skywars kits and perks."],
-      features: ["Free-for-All Matches for Up to 12 Players", "Around 30 Kits, from Archer and Builder to Ghost, Sniper, Catapult and Salmon", "Killstreak Perks You Can Buy and Upgrade, like Bridger, Leech and Inferno", "Chests That Refill Every 2.5 Minutes", "A Compass That Tracks the Nearest Player After 7 Minutes or When Two Remain", "Match Modifiers like Lucky Mode, Lifesteal, Explosives Frenzy and Knockback Knockout", "10 Maps: Jungle, Castle, Ice, Bricks, Street, Chess, Food, Aqueduct, Mushroom Land and Warehouse", "Leaderboards"],
-      tips: ["Open every chest on your island before you leave, since your gear is spread across them", "Take your time bridging. One wrong step and you're in the void", "When the chests refill, try to get back to them before your rivals do", "Fight near the edges and use knockback to push enemies off the map", "More kills means more Gold, so you'll unlock new kits faster", "Try kits that suit how you play: Builder for bridging, Archer for range or Tank for armour", "Choose perks to match your style too, like Rusher for speed at the start or Leech for health after kills"],
-      similarGames: ["bedwars", "luckyTowers", "skyIslands"],
-      faq: [{
-        question: "What is Bloxd Skywars?",
-        answer: "It's a PvP mode on Bloxd.io where every player starts on a floating island. You loot chests, bridge across to your rivals and try to be the last one standing."
-      }, {
-        question: "How do you win in Skywars?",
-        answer: "Be the last player alive. Knock everyone else out, or push them off their islands into the void. Winning gets you 20 Gold."
-      }, {
-        question: "Can I play Skywars in my browser?",
-        answer: "Yep. Bloxd.io Skywars runs right in your browser, so you can jump into a match without installing anything."
-      }, {
-        question: "What are the best Skywars kits?",
-        answer: "Honestly, it depends how you like to play. Sniper has a one-shot crossbow and Catapult can knock enemies off the map. Ghost can turn invisible, and Builder starts with extra blocks for bridging. You unlock more kits with Gold and Gems."
-      }, {
-        question: "What do perks do in Bloxd Skywars?",
-        answer: "Perks give you bonuses while you play. Maniac gives you more damage after kills, Bridger gives you a chance to get placed blocks back and Leech heals you after kills. You can upgrade them to make them stronger."
-      }, {
-        question: "How do I get Gold in Skywars?",
-        answer: "Every kill earns Gold, and you get an extra 20 Gold for winning a match."
-      }, {
-        question: "How many players fit in one Skywars match?",
-        answer: "Up to 12 players fight it out in each free-for-all match."
-      }, {
-        question: "What does the compass do in Skywars?",
-        answer: "After 7 minutes, or once only two players are left, everyone still alive gets a compass that points to the nearest player."
-      }]
+    var qU = yU(213);
+    class RU {
+      constructor() {
+        this.marks = new Map, this.fromTap = !1
+      }
+      mark(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        this.marks.has(UU) || this.marks.set(UU, oU)
+      }
+      marked() {
+        return qU.L.flatMap((UU => {
+          var oU;
+          const yU = null !== (oU = this.marks.get(UU)) && void 0 !== oU ? oU : DU.marks.get(UU);
+          return void 0 === yU ? [] : [
+            [UU, yU]
+          ]
+        }))
+      }
+    }
+    const DU = new RU;
+
+    function VU(UU) {
+      DU.mark(UU)
+    }
+  },
+  10733: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      importClientLoad: () => TU,
+      loadWasmPlay: () => pU,
+      loadWasmPlayAhead: () => mU,
+      loadWasmPreviews: () => CU
+    });
+    var qU = yU(5001),
+      RU = yU(3403),
+      DU = yU(2708),
+      VU = yU(6039),
+      kU = yU(5414),
+      MU = yU(6078),
+      ZU = yU(10742);
+    let nU = null;
+
+    function TU() {
+      return Promise.all([yU.e(97), yU.e(114), yU.e(140), yU.e(264), yU.e(159), yU.e(158), yU.e(270), yU.e(76)]).then((() => yU(44042)))
+    }
+
+    function hU() {
+      return Promise.all([yU.e(93), yU.e(97), yU.e(114), yU.e(140), yU.e(264), yU.e(159), yU.e(158), yU.e(238), yU.e(186), yU.e(266), yU.e(112), yU.e(253), yU.e(270), yU.e(81)]).then((() => yU(44063)))
+    }
+
+    function PU() {
+      Promise.all([yU.e(90), yU.e(94), yU.e(91), yU.e(95), yU.e(92), yU.e(93), yU.e(114), yU.e(111), yU.e(332), yU.e(225), yU.e(305), yU.e(268), yU.e(253), yU.e(59)]).then((() => yU(44210))).catch((() => {}))
+    }
+
+    function pU() {
+      return VU.b.cancelDownloadForJoin(), (0, kU.e)(), (0, RU.e)(), (0, MU.e)(), (0, DU.j)(), PU(), TU().then((UU => {
+        let {
+          startJoinLoad: oU
+        } = UU;
+        oU()
+      }), (() => {})), nU ??= hU().then((UU => ((0, ZU.f)("phase_chunk"), UU.startWasmPlay(), (0, ZU.f)("phase_start"), UU.followPageUiPack((UU => {
+        qU.d.showGamePack(UU)
+      })), UU)), (UU => {
+        throw nU = null, UU
+      })), nU
+    }
+
+    function mU() {
+      return PU(), yU.e(133).then((() => yU(44258))).catch((() => {})), hU().then((() => {
+        (0, ZU.f)("phase_chunk")
+      }))
+    }
+
+    function CU() {
+      return hU().then((UU => {
+        UU.startWasmPreviews(), UU.prefetchWasmPreviews()
+      }))
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

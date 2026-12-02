@@ -1,301 +1,301 @@
 export const id = 5;
 export const ids = [5];
 export const modules = {
-  44938: (VV, XV, PV) => {
-    VV.exports = PV.p + "static/media/bloxd_wasm_anim_bg.f3120d34dff752a6e72b.wasm"
+  45220: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/bloxd_wasm_anim_bg.b033d9acfb975ca3699c.wasm"
   },
-  44929: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      BloxdAnimWasmError: () => uV,
-      compileAnimationPackInWasm: () => QV
+  45211: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      BloxdAnimWasmError: () => NU,
+      compileAnimationPackInWasm: () => gU
     });
-    var tV = {};
+    var qU = {};
 
-    function pV(VV, XV, PV, tV, pV, fV) {
-      const IV = eV(VV, KV.j239),
-        SV = rV,
-        gV = eV(XV, KV.j239),
-        jV = rV,
-        ZV = eV(PV, KV.j239),
-        cV = rV,
-        bV = eV(tV, KV.j239),
-        LV = rV,
-        TV = eV(pV, KV.j239),
-        wV = rV;
-      var sV = nV(fV) ? 0 : function(VV, XV) {
-          const PV = XV(1 * VV.length, 1) >>> 0;
-          return kV().set(VV, PV / 1), rV = VV.length, PV
-        }(fV, KV.j239),
-        UV = rV;
-      const CV = KV.KprK(IV, SV, gV, jV, ZV, cV, bV, LV, TV, wV, sV, UV);
-      if (CV[3]) throw YV(CV[2]);
-      var lV, EV, OV = (lV = CV[0], EV = CV[1], lV >>>= 0, kV().subarray(lV / 1, lV / 1 + EV)).slice();
-      return KV.Z1zE(CV[0], 1 * CV[1], 1), OV
+    function RU(UU, oU, yU, qU, RU, DU) {
+      const VU = KU(UU, GU.qILy),
+        kU = YU,
+        MU = KU(oU, GU.qILy),
+        ZU = YU,
+        nU = KU(yU, GU.qILy),
+        TU = YU,
+        hU = KU(qU, GU.qILy),
+        pU = YU,
+        mU = KU(RU, GU.qILy),
+        CU = YU;
+      var FU = wU(DU) ? 0 : function(UU, oU) {
+          const yU = oU(1 * UU.length, 1) >>> 0;
+          return PU().set(UU, yU / 1), YU = UU.length, yU
+        }(DU, GU.qILy),
+        lU = YU;
+      const sU = GU.fAUi(VU, kU, MU, ZU, nU, TU, hU, pU, mU, CU, FU, lU);
+      if (sU[3]) throw eU(sU[2]);
+      var rU, aU, OU = (rU = sU[0], aU = sU[1], rU >>>= 0, PU().subarray(rU / 1, rU / 1 + aU)).slice();
+      return GU.rZbD(sU[0], 1 * sU[1], 1), OU
     }
 
-    function fV(VV, XV) {
-      const PV = sV(VV, KV.j239, KV.dnHW),
-        tV = rV,
-        pV = KV.oOiM(PV, tV, XV);
-      if (pV[1]) throw YV(pV[0])
+    function DU(UU, oU) {
+      const yU = FU(UU, GU.qILy, GU.wp63),
+        qU = YU,
+        RU = GU.r3NZ(yU, qU, oU);
+      if (RU[1]) throw eU(RU[0])
     }
 
-    function IV() {
-      KV.HpQN()
+    function VU() {
+      GU.Dj0G()
     }
 
-    function SV() {
+    function kU() {
       return {
         __proto__: null,
-        aUi0: {
+        lPhj: {
           __proto__: null,
-          NgsV: function(VV, XV) {
-            return gV(Error(cV(VV, XV)))
+          On10: function(UU, oU) {
+            return MU(Error(TU(UU, oU)))
           },
-          s6Wr: function(VV, XV) {
-            const PV = LV(XV),
-              tV = "string" === typeof PV ? PV : void 0;
-            var pV = nV(tV) ? 0 : sV(tV, KV.j239, KV.dnHW),
-              fV = rV;
-            ZV().setInt32(VV + 4, fV, !0), ZV().setInt32(VV + 0, pV, !0)
+          nxUR: function(UU, oU) {
+            const yU = pU(oU),
+              qU = "string" === typeof yU ? yU : void 0;
+            var RU = wU(qU) ? 0 : FU(qU, GU.qILy, GU.wp63),
+              DU = YU;
+            nU().setInt32(UU + 4, DU, !0), nU().setInt32(UU + 0, RU, !0)
           },
-          onu3: function(VV, XV) {
-            throw new Error(cV(VV, XV))
+          pQSx: function(UU, oU) {
+            throw new Error(TU(UU, oU))
           },
-          KxAV: function(VV, XV) {
-            console.error(cV(VV, XV))
+          dyEE: function(UU, oU) {
+            console.error(TU(UU, oU))
           },
-          KHmv: function(VV) {
-            YV(VV)
+          aOt0: function(UU) {
+            eU(UU)
           }
         }
       }
     }
 
-    function gV(VV) {
-      wV === TV.length && TV.push(TV.length + 1);
-      const XV = wV;
-      return wV = TV[XV], TV[XV] = VV, XV
+    function MU(UU) {
+      CU === mU.length && mU.push(mU.length + 1);
+      const oU = CU;
+      return CU = mU[oU], mU[oU] = UU, oU
     }
-    PV.r(tV), PV.d(tV, {
-      dSV: () => pV,
-      eg: () => fV,
-      default: () => aV,
-      initSync: () => dV,
-      cc: () => IV
+    yU.r(qU), yU.d(qU, {
+      uMU: () => RU,
+      IT: () => DU,
+      default: () => HU,
+      initSync: () => AU,
+      BT: () => VU
     });
-    let jV = null;
+    let ZU = null;
 
-    function ZV() {
-      return null !== jV && jV.buffer === KV.memory.buffer || (jV = new DataView(KV.memory.buffer)), jV
+    function nU() {
+      return null !== ZU && ZU.buffer === GU.memory.buffer || (ZU = new DataView(GU.memory.buffer)), ZU
     }
 
-    function cV(VV, XV) {
-      return function(VV, XV) {
-        lV += XV, lV >= CV && (UV = new TextDecoder("utf-8", {
+    function TU(UU, oU) {
+      return function(UU, oU) {
+        rU += oU, rU >= sU && (lU = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), UV.decode(), lV = XV);
-        return UV.decode(kV().subarray(VV, VV + XV))
-      }(VV >>> 0, XV)
+        }), lU.decode(), rU = oU);
+        return lU.decode(PU().subarray(UU, UU + oU))
+      }(UU >>> 0, oU)
     }
-    let bV = null;
+    let hU = null;
 
-    function kV() {
-      return null !== bV && 0 !== bV.byteLength || (bV = new Uint8Array(KV.memory.buffer)), bV
-    }
-
-    function LV(VV) {
-      return TV[VV]
-    }
-    let TV = new Array(1024).fill(void 0);
-    TV.push(void 0, null, !0, !1);
-    let wV = TV.length;
-
-    function nV(VV) {
-      return void 0 === VV || null === VV
+    function PU() {
+      return null !== hU && 0 !== hU.byteLength || (hU = new Uint8Array(GU.memory.buffer)), hU
     }
 
-    function eV(VV, XV) {
-      const PV = XV(4 * VV.length, 4) >>> 0,
-        tV = ZV();
-      for (let pV = 0; pV < VV.length; pV++) tV.setUint32(PV + 4 * pV, gV(VV[pV]), !0);
-      return rV = VV.length, PV
+    function pU(UU) {
+      return mU[UU]
+    }
+    let mU = new Array(1024).fill(void 0);
+    mU.push(void 0, null, !0, !1);
+    let CU = mU.length;
+
+    function wU(UU) {
+      return void 0 === UU || null === UU
     }
 
-    function sV(VV, XV, PV) {
-      if (void 0 === PV) {
-        const PV = EV.encode(VV),
-          tV = XV(PV.length, 1) >>> 0;
-        return kV().subarray(tV, tV + PV.length).set(PV), rV = PV.length, tV
+    function KU(UU, oU) {
+      const yU = oU(4 * UU.length, 4) >>> 0,
+        qU = nU();
+      for (let RU = 0; RU < UU.length; RU++) qU.setUint32(yU + 4 * RU, MU(UU[RU]), !0);
+      return YU = UU.length, yU
+    }
+
+    function FU(UU, oU, yU) {
+      if (void 0 === yU) {
+        const yU = aU.encode(UU),
+          qU = oU(yU.length, 1) >>> 0;
+        return PU().subarray(qU, qU + yU.length).set(yU), YU = yU.length, qU
       }
-      let tV = VV.length,
-        pV = XV(tV, 1) >>> 0;
-      const fV = kV();
-      let IV = 0;
-      for (; IV < tV; IV++) {
-        const XV = VV.charCodeAt(IV);
-        if (XV > 127) break;
-        fV[pV + IV] = XV
+      let qU = UU.length,
+        RU = oU(qU, 1) >>> 0;
+      const DU = PU();
+      let VU = 0;
+      for (; VU < qU; VU++) {
+        const oU = UU.charCodeAt(VU);
+        if (oU > 127) break;
+        DU[RU + VU] = oU
       }
-      if (IV !== tV) {
-        0 !== IV && (VV = VV.slice(IV)), pV = PV(pV, tV, tV = IV + 3 * VV.length, 1) >>> 0;
-        const XV = kV().subarray(pV + IV, pV + tV);
-        IV += EV.encodeInto(VV, XV).written, pV = PV(pV, tV, IV, 1) >>> 0
+      if (VU !== qU) {
+        0 !== VU && (UU = UU.slice(VU)), RU = yU(RU, qU, qU = VU + 3 * UU.length, 1) >>> 0;
+        const oU = PU().subarray(RU + VU, RU + qU);
+        VU += aU.encodeInto(UU, oU).written, RU = yU(RU, qU, VU, 1) >>> 0
       }
-      return rV = IV, pV
+      return YU = VU, RU
     }
 
-    function YV(VV) {
-      const XV = LV(VV);
-      return function(VV) {
-        VV < 1028 || (TV[VV] = wV, wV = VV)
-      }(VV), XV
+    function eU(UU) {
+      const oU = pU(UU);
+      return function(UU) {
+        UU < 1028 || (mU[UU] = CU, CU = UU)
+      }(UU), oU
     }
-    let UV = new TextDecoder("utf-8", {
+    let lU = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    UV.decode();
-    const CV = 2146435072;
-    let lV = 0;
-    const EV = new TextEncoder;
-    "encodeInto" in EV || (EV.encodeInto = function(VV, XV) {
-      const PV = EV.encode(VV);
-      return XV.set(PV), {
-        read: VV.length,
-        written: PV.length
+    lU.decode();
+    const sU = 2146435072;
+    let rU = 0;
+    const aU = new TextEncoder;
+    "encodeInto" in aU || (aU.encodeInto = function(UU, oU) {
+      const yU = aU.encode(UU);
+      return oU.set(yU), {
+        read: UU.length,
+        written: yU.length
       }
     });
-    let OV, FV, KV, rV = 0;
+    let OU, JU, GU, YU = 0;
 
-    function WV(VV, XV) {
-      return FV = VV, KV = VV.exports, OV = XV, jV = null, bV = null, KV.DUn3(), KV
+    function QU(UU, oU) {
+      return JU = UU, GU = UU.exports, OU = oU, ZU = null, hU = null, GU.e82p(), GU
     }
 
-    function dV(VV) {
-      if (void 0 !== KV) return KV;
-      void 0 !== VV && (Object.getPrototypeOf(VV) === Object.prototype ? ({
-        module: VV
-      } = VV) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const XV = SV();
-      VV instanceof WebAssembly.Module || (VV = new WebAssembly.Module(VV));
-      return WV(new WebAssembly.Instance(VV, XV), VV)
+    function AU(UU) {
+      if (void 0 !== GU) return GU;
+      void 0 !== UU && (Object.getPrototypeOf(UU) === Object.prototype ? ({
+        module: UU
+      } = UU) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const oU = kU();
+      UU instanceof WebAssembly.Module || (UU = new WebAssembly.Module(UU));
+      return QU(new WebAssembly.Instance(UU, oU), UU)
     }
-    async function aV(VV) {
-      if (void 0 !== KV) return KV;
-      void 0 !== VV && (Object.getPrototypeOf(VV) === Object.prototype ? ({
-        module_or_path: VV
-      } = VV) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const XV = SV();
-      ("string" === typeof VV || "function" === typeof Request && VV instanceof Request || "function" === typeof URL && VV instanceof URL) && (VV = fetch(VV));
+    async function HU(UU) {
+      if (void 0 !== GU) return GU;
+      void 0 !== UU && (Object.getPrototypeOf(UU) === Object.prototype ? ({
+        module_or_path: UU
+      } = UU) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const oU = kU();
+      ("string" === typeof UU || "function" === typeof Request && UU instanceof Request || "function" === typeof URL && UU instanceof URL) && (UU = fetch(UU));
       const {
-        instance: PV,
-        module: tV
-      } = await async function(VV, XV) {
-        if ("function" === typeof Response && VV instanceof Response) {
-          if (!VV.ok) throw new Error(`failed to fetch Wasm: ${VV.status} ${VV.statusText} fetching '${VV.url}'`);
+        instance: yU,
+        module: qU
+      } = await async function(UU, oU) {
+        if ("function" === typeof Response && UU instanceof Response) {
+          if (!UU.ok) throw new Error(`failed to fetch Wasm: ${UU.status} ${UU.statusText} fetching '${UU.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(VV, XV)
-          } catch (PV) {
-            if (! function(VV) {
-                switch (VV) {
+            return await WebAssembly.instantiateStreaming(UU, oU)
+          } catch (yU) {
+            if (! function(UU) {
+                switch (UU) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(VV.type) || "application/wasm" === VV.headers.get("Content-Type")) throw PV;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", PV)
+              }(UU.type) || "application/wasm" === UU.headers.get("Content-Type")) throw yU;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", yU)
           }
-          const tV = await VV.arrayBuffer();
-          return await WebAssembly.instantiate(tV, XV)
+          const qU = await UU.arrayBuffer();
+          return await WebAssembly.instantiate(qU, oU)
         } {
-          const PV = await WebAssembly.instantiate(VV, XV);
-          return PV instanceof WebAssembly.Instance ? {
-            instance: PV,
-            module: VV
-          } : PV
+          const yU = await WebAssembly.instantiate(UU, oU);
+          return yU instanceof WebAssembly.Instance ? {
+            instance: yU,
+            module: UU
+          } : yU
         }
-      }(await VV, XV);
-      return WV(PV, tV)
+      }(await UU, oU);
+      return QU(yU, qU)
     }
-    var iV = PV(2741),
-      zV = PV(8108);
-    class uV extends Error {
+    var bU = yU(2817),
+      xU = yU(8121);
+    class NU extends Error {
       stage;
-      constructor(VV, XV) {
-        super((0, iV.w)(VV, XV), {
-          cause: XV
-        }), this.name = "BloxdAnimWasmError", this.stage = VV
+      constructor(UU, oU) {
+        super((0, bU.L)(UU, oU), {
+          cause: oU
+        }), this.name = "BloxdAnimWasmError", this.stage = UU
       }
     }
-    let vV = null,
-      DV = null;
+    let zU = null,
+      vU = null;
 
-    function BV() {
-      if (DV) throw DV
+    function tU() {
+      if (vU) throw vU
     }
-    async function QV(VV, XV, pV) {
-      BV();
-      const fV = await (vV ??= (async () => {
-        let VV;
+    async function gU(UU, oU, RU) {
+      tU();
+      const DU = await (zU ??= (async () => {
+        let UU;
         try {
-          VV = await (0, iV.y)(new PV.U(PV(44938)), (0, zV.c)("bloxd_wasm_anim"))
-        } catch (XV) {
-          throw new uV((0, iV.D)(XV), XV)
+          UU = await (0, bU.M)(new yU.U(yU(45220)), (0, xU.d)("bloxd_wasm_anim"))
+        } catch (oU) {
+          throw new NU((0, bU.Q)(oU), oU)
         }
         try {
-          await aV({
-            module_or_path: VV
+          await HU({
+            module_or_path: UU
           })
-        } catch (XV) {
-          throw new uV("instantiate", XV)
+        } catch (oU) {
+          throw new NU("instantiate", oU)
         }
-        return tV
-      })(), vV.catch((() => {
-        vV = null
-      })), vV);
-      BV();
+        return qU
+      })(), zU.catch((() => {
+        zU = null
+      })), zU);
+      tU();
       try {
-        return fV.dSV(Object.entries(VV).flat(), [...XV.mobTypes], [...XV.vehicleTypes], [...XV.mobAiStates], [...XV.playerPoses], "builtIns" in pV ? pV.builtIns : void 0)
-      } catch (IV) {
-        const VV = new uV("call", IV);
-        throw IV instanceof WebAssembly.RuntimeError && (DV = VV), VV
+        return DU.uMU(Object.entries(UU).flat(), [...oU.mobTypes], [...oU.vehicleTypes], [...oU.mobAiStates], [...oU.playerPoses], "builtIns" in RU ? RU.builtIns : void 0)
+      } catch (VU) {
+        const UU = new NU("call", VU);
+        throw VU instanceof WebAssembly.RuntimeError && (vU = UU), UU
       }
     }
   },
-  8108: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => IV
+  8121: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => VU
     });
-    var tV = PV(2741);
-    const pV = {
-      bloxd_wasm: () => "b6fb4d60eb768c74a4aff6623995128faa8249e2657347cca0bd3d9e27aac3af",
-      bloxd_wasm_client: () => "518998ad9c6c8725666b761a3665e47940659f6056430c8daaa6294f8e9ef698",
-      bloxd_wasm_workers: () => "0494b81f3d7b90da70292de1a1c052cc749ea567dc2d80264adf0dd18625a09f",
-      bloxd_wasm_models: () => "56f1634c04429eec9cce4d0cfd29e22206c3580b5c0b0348e908d64612a71e20",
-      bloxd_wasm_webgpu: () => "85a659a9d74209d3fa22f0e8ad42ad1a6bd63d9f6f3243376c227edb68f02339",
-      bloxd_wasm_webgl: () => "c1e636700dd7a6f2bf394d44626845cec1d6e389891b284cc7368f296a118ab2",
-      bloxd_wasm_webgl1: () => "d1c9f38844c53a79c52ae26d40b820e9609bc86d067f3f4ea580c48c25402837",
-      bloxd_wasm_replay: () => "ee6ca64c2040430be0cdcef895604d71f81a5659ab8b91c56697bdc0984ae021",
-      bloxd_wasm_recorder: () => "6ba6f3c1bd9b86112e5816810d05b1e1e61c909e747c33911fe8ca77d4255aac",
-      bloxd_wasm_anim: () => "278e206a60a3e742d65ea14eefd6c33c9c57430786f0944a5f2a03350d2377b5",
-      bloxd_wasm_textures: () => "0ed7bc3899d2098f292f7693bddd19ee59c1420752937dd8b5c8f5875142c5a6",
-      bloxd_wasm_shader_pack: () => "0066ecf5e369f8532291239c997407a95b2a5eaff77ee40e1c4f9cb4ac4c2241"
+    var qU = yU(2817);
+    const RU = {
+      bloxd_wasm: () => "82ebb9bd2bac0b55b10c3e048620639b3bd4469d95f7969eabd3e44ff91de2b3",
+      bloxd_wasm_client: () => "056967e16b10f070abd0079efa0350edf324c5336f7dcf0b26c0882a9b65d460",
+      bloxd_wasm_workers: () => "01e10eb318ab64e9a2b41ff4abd314d87b4ec47bae5418812a3a8a5c72575567",
+      bloxd_wasm_models: () => "6407ed0412f1cbf50b2abd667d2e13c825a004366e8bd4f22b6158aac02815b9",
+      bloxd_wasm_webgpu: () => "0bdc9ac733e80fc97bb5f0047a796a55164f7321fb5f8337424c8a3ab2edc602",
+      bloxd_wasm_webgl: () => "7409625b4f379e5cc17f5136bd39b25190635bd4a798bc8126888ce151b46748",
+      bloxd_wasm_webgl1: () => "103500be8cac0e57c96c18fea2b97822538b70ae0b8c88e543912004e53f915d",
+      bloxd_wasm_replay: () => "dcf096c2c413f1e85cdb4a10fb1b6a7dbd4a4acfc43cf99ba34f372331545639",
+      bloxd_wasm_recorder: () => "10d910446213292b91b2b0c1f8b9aef0320e51412f0e7a7d87e99b3b75a0e0f0",
+      bloxd_wasm_anim: () => "539886d4ec31b905c1e38e4299a8d168d10bac35419bf212bf6a1cdaa7f6f576",
+      bloxd_wasm_textures: () => "2c756176138a9c595927ec5d41fa18edeaaa259f31d9717dc04f6b3a064915e1",
+      bloxd_wasm_shader_pack: () => "3fdad93dc331cb8f1db7b94eedc921067064c7d2afb29dc53c84e3880a1e668c"
     };
-    var fV = PV(6085);
+    var DU = yU(6163);
 
-    function IV(VV) {
-      const XV = Object.prototype.hasOwnProperty.call(pV, VV) ? pV[VV]() : void 0;
-      if (void 0 !== XV) return {
-        sha256: XV,
-        onMismatch: fV.G
+    function VU(UU) {
+      const oU = Object.prototype.hasOwnProperty.call(RU, UU) ? RU[UU]() : void 0;
+      if (void 0 !== oU) return {
+        sha256: oU,
+        onMismatch: DU.D
       };
-      throw new tV.f(`${VV} has no release digest, so this build refuses it`)
+      throw new qU.k(`${UU} has no release digest, so this build refuses it`)
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

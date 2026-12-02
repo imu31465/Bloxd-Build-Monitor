@@ -1,35 +1,289 @@
 export const id = 660;
 export const ids = [660];
 export const modules = {
-  55655: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => IV
+  56233: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      _BasisTextureLoader: () => KU
     });
-    var tV = PV(43189);
-    const pV = "helperFunctions",
-      fV = "const float PI=3.1415926535897932384626433832795;const float TWO_PI=6.283185307179586;const float HALF_PI=1.5707963267948966;const float RECIPROCAL_PI=0.3183098861837907;const float RECIPROCAL_PI2=0.15915494309189535;const float RECIPROCAL_PI4=0.07957747154594767;const float HALF_MIN=5.96046448e-08; \nconst float LinearEncodePowerApprox=2.2;const float GammaEncodePowerApprox=1.0/LinearEncodePowerApprox;const vec3 LuminanceEncodeApprox=vec3(0.2126,0.7152,0.0722);const float Epsilon=0.0000001;\n#define saturate(x) clamp(x,0.0,1.0)\n#define absEps(x) abs(x)+Epsilon\n#define maxEps(x) max(x,Epsilon)\n#define saturateEps(x) clamp(x,Epsilon,1.0)\nmat3 transposeMat3(mat3 inMatrix) {vec3 i0=inMatrix[0];vec3 i1=inMatrix[1];vec3 i2=inMatrix[2];mat3 outMatrix=mat3(\nvec3(i0.x,i1.x,i2.x),\nvec3(i0.y,i1.y,i2.y),\nvec3(i0.z,i1.z,i2.z)\n);return outMatrix;}\nmat3 inverseMat3(mat3 inMatrix) {float a00=inMatrix[0][0],a01=inMatrix[0][1],a02=inMatrix[0][2];float a10=inMatrix[1][0],a11=inMatrix[1][1],a12=inMatrix[1][2];float a20=inMatrix[2][0],a21=inMatrix[2][1],a22=inMatrix[2][2];float b01=a22*a11-a12*a21;float b11=-a22*a10+a12*a20;float b21=a21*a10-a11*a20;float det=a00*b01+a01*b11+a02*b21;return mat3(b01,(-a22*a01+a02*a21),(a12*a01-a02*a11),\nb11,(a22*a00-a02*a20),(-a12*a00+a02*a10),\nb21,(-a21*a00+a01*a20),(a11*a00-a01*a10))/det;}\n#if USE_EXACT_SRGB_CONVERSIONS\nvec3 toLinearSpaceExact(vec3 color)\n{vec3 nearZeroSection=0.0773993808*color;vec3 remainingSection=pow(0.947867299*(color+vec3(0.055)),vec3(2.4));\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.04045)));\n#else\nreturn\nvec3(\ncolor.r<=0.04045 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.04045 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.04045 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\nvec3 toGammaSpaceExact(vec3 color)\n{vec3 nearZeroSection=12.92*color;vec3 remainingSection=1.055*pow(color,vec3(0.41666))-vec3(0.055);\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.0031308)));\n#else\nreturn\nvec3(\ncolor.r<=0.0031308 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.0031308 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.0031308 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\n#endif\nfloat toLinearSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=0.0773993808*color;float remainingSection=pow(0.947867299*(color+0.055),2.4);return color<=0.04045 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,LinearEncodePowerApprox);\n#endif\n}\nvec3 toLinearSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toLinearSpaceExact(color);\n#else\nreturn pow(color,vec3(LinearEncodePowerApprox));\n#endif\n}\nvec4 toLinearSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toLinearSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(LinearEncodePowerApprox)),color.a);\n#endif\n}\nfloat toGammaSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=12.92*color;float remainingSection=1.055*pow(color,0.41666)-0.055;return color<=0.0031308 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,GammaEncodePowerApprox);\n#endif\n}\nvec3 toGammaSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toGammaSpaceExact(color);\n#else\nreturn pow(color,vec3(GammaEncodePowerApprox));\n#endif\n}\nvec4 toGammaSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toGammaSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(GammaEncodePowerApprox)),color.a);\n#endif\n}\nfloat square(float value)\n{return value*value;}\nvec3 square(vec3 value)\n{return value*value;}\nfloat pow5(float value) {float sq=value*value;return sq*sq*value;}\nvec3 double_refract(vec3 I,vec3 N,float eta) {vec3 Tfront=refract(I,N,1.0/eta);vec3 Nback=normalize(reflect(N,Tfront));return refract(Tfront,-Nback,eta);}\nfloat getLuminanceUnclamped(vec3 color)\n{return dot(color,LuminanceEncodeApprox);}\nfloat getLuminance(vec3 color)\n{return saturate(getLuminanceUnclamped(color));}\nfloat getRand(vec2 seed) {return fract(sin(dot(seed.xy ,vec2(12.9898,78.233)))*43758.5453);}\nfloat dither(vec2 seed,float varianceAmount) {float rand=getRand(seed);float normVariance=varianceAmount/255.0;float dither=mix(-normVariance,normVariance,rand);return dither;}\nconst float rgbdMaxRange=255.;vec4 toRGBD(vec3 color) {float maxRGB=maxEps(max(color.r,max(color.g,color.b)));float D =max(rgbdMaxRange/maxRGB,1.);D =saturate(floor(D)/255.);vec3 rgb=color.rgb*D;rgb=toGammaSpace(rgb);return vec4(saturate(rgb),D);}\nvec3 fromRGBD(vec4 rgbd) {rgbd.rgb=toLinearSpace(rgbd.rgb);return rgbd.rgb/rgbd.a;}\nvec3 parallaxCorrectNormal( vec3 vertexPos,vec3 origVec,vec3 cubeSize,vec3 cubePos ) {vec3 invOrigVec=vec3(1.)/origVec;vec3 halfSize=cubeSize*0.5;vec3 intersecAtMaxPlane=(cubePos+halfSize-vertexPos)*invOrigVec;vec3 intersecAtMinPlane=(cubePos-halfSize-vertexPos)*invOrigVec;vec3 largestIntersec=max(intersecAtMaxPlane,intersecAtMinPlane);float distance=min(min(largestIntersec.x,largestIntersec.y),largestIntersec.z);vec3 intersectPositionWS=vertexPos+origVec*distance;return intersectPositionWS-cubePos;}\nvec3 equirectangularToCubemapDirection(vec2 uv) {float longitude=uv.x*TWO_PI-PI;float latitude=HALF_PI-uv.y*PI;vec3 direction;direction.x=cos(latitude)*sin(longitude);direction.y=sin(latitude);direction.z=cos(latitude)*cos(longitude);return direction;}\nfloat sqrtClamped(float value) {return sqrt(max(value,0.));}\nfloat avg(vec3 value) {return dot(value,vec3(0.333333333));}\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nprecision highp int;uint extractBits(uint value,int offset,int width) {return (value>>offset) & ((1u<<width)-1u);}\nint onlyBitPosition(uint value) {return (floatBitsToInt(float(value))>>23)-0x7f;}\nvec3 singleScatterToMultiScatterAlbedo(vec3 rho_ss) {vec3 s=sqrt(max(vec3(1.0)-rho_ss,vec3(0.0)));return (vec3(1.0)-s)*(vec3(1.0)-vec3(0.139)*s)/(vec3(1.0)+vec3(1.17)*s);}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return 1.0-s*s;}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms,float aniso) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return (1.0-s*s)/maxEps(1.0-aniso*s*s);}\nfloat min3(vec3 v) {return min(v.x,min(v.y,v.z));}\nfloat max3(vec3 v) {return max(v.x,max(v.y,v.z));}\nfloat uint2float(uint i) {return uintBitsToFloat(0x3F800000u | (i>>9u))-1.0;}\nvec2 plasticSequence(const uint rstate) {return vec2(uint2float(rstate*3242174889u),\nuint2float(rstate*2447445414u));}\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
-    }
-  },
-  66e3: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      rgbdDecodePixelShader: () => gV
-    });
-    var tV = PV(43189),
-      pV = PV(55655);
-    const fV = "rgbdDecodePixelShader",
-      IV = "varying vec2 vUV;uniform sampler2D textureSampler;\n#include<helperFunctions>\n#define CUSTOM_FRAGMENT_DEFINITIONS\nvoid main(void) \n{gl_FragColor=vec4(fromRGBD(texture2D(textureSampler,vUV)),1.0);}";
-    tV.d.ShadersStore[fV] || (tV.d.ShadersStore[fV] = IV);
-    const SV = [pV.d];
-    for (const jV of SV) tV.d.IncludesShadersStore[jV.name] || (tV.d.IncludesShadersStore[jV.name] = jV.shader);
-    const gV = {
-      name: fV,
-      shader: IV
+    var qU, RU = yU(43483),
+      DU = yU(41680),
+      VU = yU(43857),
+      kU = yU(43224);
+
+    function MU() {
+      const UU = 0,
+        oU = 1,
+        yU = 2,
+        qU = 3,
+        RU = 6,
+        DU = 8,
+        VU = 9,
+        kU = 10,
+        MU = 14;
+      let ZU = null;
+
+      function nU(UU, oU, yU, qU, RU) {
+        const DU = UU.getImageTranscodedSizeInBytes(oU, yU, qU);
+        let VU = new Uint8Array(DU);
+        if (!UU.transcodeImage(VU, oU, yU, qU, 1, 0)) return null;
+        if (RU) {
+          VU = function(UU, oU, yU, qU) {
+            const RU = new Uint16Array(4),
+              DU = new Uint16Array(yU * qU),
+              VU = yU / 4,
+              kU = qU / 4;
+            for (let MU = 0; MU < kU; MU++)
+              for (let qU = 0; qU < VU; qU++) {
+                const kU = oU + 8 * (MU * VU + qU);
+                RU[0] = UU[kU] | UU[kU + 1] << 8, RU[1] = UU[kU + 2] | UU[kU + 3] << 8, RU[2] = (2 * (31 & RU[0]) + 1 * (31 & RU[1])) / 3 | (2 * (2016 & RU[0]) + 1 * (2016 & RU[1])) / 3 & 2016 | (2 * (63488 & RU[0]) + 1 * (63488 & RU[1])) / 3 & 63488, RU[3] = (2 * (31 & RU[1]) + 1 * (31 & RU[0])) / 3 | (2 * (2016 & RU[1]) + 1 * (2016 & RU[0])) / 3 & 2016 | (2 * (63488 & RU[1]) + 1 * (63488 & RU[0])) / 3 & 63488;
+                for (let oU = 0; oU < 4; oU++) {
+                  const VU = UU[kU + 4 + oU];
+                  let ZU = (4 * MU + oU) * yU + 4 * qU;
+                  DU[ZU++] = RU[3 & VU], DU[ZU++] = RU[VU >> 2 & 3], DU[ZU++] = RU[VU >> 4 & 3], DU[ZU] = RU[VU >> 6 & 3]
+                }
+              }
+            return DU
+          }(VU, 0, UU.getImageWidth(oU, yU) + 3 & -4, UU.getImageHeight(oU, yU) + 3 & -4)
+        }
+        return VU
+      }
+      onmessage = TU => {
+        if ("init" === TU.data.action) {
+          if (TU.data.url) try {
+            importScripts(TU.data.url)
+          } catch (hU) {
+            postMessage({
+              action: "error",
+              error: hU
+            })
+          }
+          ZU || (ZU = BASIS({
+            wasmBinary: TU.data.wasmBinary
+          })), null !== ZU && ZU.then((UU => {
+            BASIS = UU, UU.initializeBasis(), postMessage({
+              action: "init"
+            })
+          }))
+        } else if ("transcode" === TU.data.action) {
+          const ZU = TU.data.config,
+            hU = TU.data.imageData,
+            PU = new BASIS.BasisFile(hU),
+            pU = function(UU) {
+              const oU = UU.getHasAlpha(),
+                yU = UU.getNumImages(),
+                qU = [];
+              for (let RU = 0; RU < yU; RU++) {
+                const oU = {
+                    levels: []
+                  },
+                  yU = UU.getNumLevels(RU);
+                for (let qU = 0; qU < yU; qU++) {
+                  const yU = {
+                    width: UU.getImageWidth(RU, qU),
+                    height: UU.getImageHeight(RU, qU)
+                  };
+                  oU.levels.push(yU)
+                }
+                qU.push(oU)
+              }
+              return {
+                hasAlpha: oU,
+                images: qU
+              }
+            }(PU);
+          let mU = TU.data.ignoreSupportedFormats ? null : function(ZU, nU) {
+              let TU = null;
+              ZU.supportedCompressionFormats && (TU = ZU.supportedCompressionFormats.astc ? kU : ZU.supportedCompressionFormats.bc7 ? RU : ZU.supportedCompressionFormats.s3tc ? nU.hasAlpha ? qU : yU : ZU.supportedCompressionFormats.pvrtc ? nU.hasAlpha ? VU : DU : ZU.supportedCompressionFormats.etc2 ? oU : ZU.supportedCompressionFormats.etc1 ? UU : MU);
+              return TU
+            }(TU.data.config, pU),
+            CU = !1;
+          null === mU && (CU = !0, mU = pU.hasAlpha ? qU : yU);
+          let wU = !0;
+          PU.startTranscoding() || (wU = !1);
+          const KU = [];
+          for (let UU = 0; UU < pU.images.length && wU; UU++) {
+            const oU = pU.images[UU];
+            if (void 0 === ZU.loadSingleImage || ZU.loadSingleImage === UU) {
+              let yU = oU.levels.length;
+              !1 === ZU.loadMipmapLevels && (yU = 1);
+              for (let qU = 0; qU < yU; qU++) {
+                const yU = oU.levels[qU],
+                  RU = nU(PU, UU, qU, mU, CU);
+                if (!RU) {
+                  wU = !1;
+                  break
+                }
+                yU.transcodedPixels = RU, KU.push(yU.transcodedPixels.buffer)
+              }
+            }
+          }
+          PU.close(), PU.delete(), CU && (mU = -1), wU ? postMessage({
+            action: "transcode",
+            success: wU,
+            id: TU.data.id,
+            fileInfo: pU,
+            format: mU
+          }, KU) : postMessage({
+            action: "transcode",
+            success: wU,
+            id: TU.data.id
+          })
+        }
+      }
+    }! function(UU) {
+      UU[UU.cTFETC1 = 0] = "cTFETC1", UU[UU.cTFETC2 = 1] = "cTFETC2", UU[UU.cTFBC1 = 2] = "cTFBC1", UU[UU.cTFBC3 = 3] = "cTFBC3", UU[UU.cTFBC4 = 4] = "cTFBC4", UU[UU.cTFBC5 = 5] = "cTFBC5", UU[UU.cTFBC7 = 6] = "cTFBC7", UU[UU.cTFPVRTC1_4_RGB = 8] = "cTFPVRTC1_4_RGB", UU[UU.cTFPVRTC1_4_RGBA = 9] = "cTFPVRTC1_4_RGBA", UU[UU.cTFASTC_4x4 = 10] = "cTFASTC_4x4", UU[UU.cTFATC_RGB = 11] = "cTFATC_RGB", UU[UU.cTFATC_RGBA_INTERPOLATED_ALPHA = 12] = "cTFATC_RGBA_INTERPOLATED_ALPHA", UU[UU.cTFRGBA32 = 13] = "cTFRGBA32", UU[UU.cTFRGB565 = 14] = "cTFRGB565", UU[UU.cTFBGR565 = 15] = "cTFBGR565", UU[UU.cTFRGBA4444 = 16] = "cTFRGBA4444", UU[UU.cTFFXT1_RGB = 17] = "cTFFXT1_RGB", UU[UU.cTFPVRTC2_4_RGB = 18] = "cTFPVRTC2_4_RGB", UU[UU.cTFPVRTC2_4_RGBA = 19] = "cTFPVRTC2_4_RGBA", UU[UU.cTFETC2_EAC_R11 = 20] = "cTFETC2_EAC_R11", UU[UU.cTFETC2_EAC_RG11 = 21] = "cTFETC2_EAC_RG11"
+    }(qU || (qU = {}));
+    const ZU = {
+      JSModuleURL: `${RU.m._DefaultCdnUrl}/basisTranscoder/1/basis_transcoder.js`,
+      WasmModuleURL: `${RU.m._DefaultCdnUrl}/basisTranscoder/1/basis_transcoder.wasm`
+    };
+    let nU = null,
+      TU = null,
+      hU = 0;
+    const PU = async () => (nU || (nU = new Promise(((UU, oU) => {
+      TU ? UU(TU) : RU.m.LoadFileAsync(RU.m.GetBabylonScriptURL(ZU.WasmModuleURL)).then((yU => {
+        if ("function" !== typeof URL) return oU("Basis transcoder requires an environment with a URL constructor");
+        const qU = URL.createObjectURL(new Blob([`(${MU})()`], {
+          type: "application/javascript"
+        }));
+        TU = new Worker(qU), async function(UU, oU, yU) {
+          return await new Promise(((qU, DU) => {
+            const VU = oU => {
+              "init" === oU.data.action ? (UU.removeEventListener("message", VU), qU(UU)) : "error" === oU.data.action && DU(oU.data.error || "error initializing worker")
+            };
+            UU.addEventListener("message", VU), UU.postMessage({
+              action: "init",
+              url: yU ? RU.m.GetBabylonScriptURL(yU) : void 0,
+              wasmBinary: oU
+            }, [oU])
+          }))
+        }(TU, yU, ZU.JSModuleURL).then(UU, oU)
+      })).catch(oU)
+    }))), await nU), pU = async (UU, oU) => {
+      const yU = UU instanceof ArrayBuffer ? new Uint8Array(UU) : UU;
+      return await new Promise(((UU, qU) => {
+        PU().then((() => {
+          const RU = hU++,
+            DU = oU => {
+              "transcode" === oU.data.action && oU.data.id === RU && (TU.removeEventListener("message", DU), oU.data.success ? UU(oU.data) : qU("Transcode is not supported on this device"))
+            };
+          TU.addEventListener("message", DU);
+          const VU = new Uint8Array(yU.byteLength);
+          VU.set(new Uint8Array(yU.buffer, yU.byteOffset, yU.byteLength)), TU.postMessage({
+            action: "transcode",
+            id: RU,
+            imageData: VU,
+            config: oU,
+            ignoreSupportedFormats: false
+          }, [VU.buffer])
+        }), (UU => {
+          qU(UU)
+        }))
+      }))
+    }, mU = (UU, oU) => {
+      let yU = oU._gl?.TEXTURE_2D;
+      UU.isCube && (yU = oU._gl?.TEXTURE_CUBE_MAP), oU._bindTextureDirectly(yU, UU, !0)
+    }, CU = (UU, oU) => {
+      const yU = UU.Ep();
+      for (let RU = 0; RU < oU.fileInfo.images.length; RU++) {
+        const MU = oU.fileInfo.images[RU].levels[0];
+        if (UU._invertVScale = UU.invertY, -1 === oU.format || oU.format === qU.cTFRGB565)
+          if (UU.type = 10, UU.format = 4, !yU._features.basisNeedsPOT || Math.log2(MU.width) % 1 === 0 && Math.log2(MU.height) % 1 === 0) UU._invertVScale = !UU.invertY, UU.width = MU.width + 3 & -4, UU.height = MU.height + 3 & -4, UU.samplingMode = 2, mU(UU, yU), yU._uploadDataToTextureDirectly(UU, new Uint16Array(MU.transcodedPixels.buffer), RU, 0, 4, !0);
+          else {
+            const oU = new kU.b(yU, 2);
+            UU._invertVScale = UU.invertY, oU.type = 10, oU.format = 4, oU.width = MU.width + 3 & -4, oU.height = MU.height + 3 & -4, mU(oU, yU), yU._uploadDataToTextureDirectly(oU, new Uint16Array(MU.transcodedPixels.buffer), RU, 0, 4, !0), yU._rescaleTexture(oU, UU, yU.scenes[0], yU._getInternalFormat(4), (() => {
+              yU._releaseTexture(oU), mU(UU, yU)
+            }))
+          }
+        else {
+          UU.width = MU.width, UU.height = MU.height, UU.generateMipMaps = oU.fileInfo.images[RU].levels.length > 1;
+          const qU = wU.GetInternalFormatFromBasisFormat(oU.format, yU);
+          UU.format = qU, mU(UU, yU);
+          const kU = oU.fileInfo.images[RU].levels;
+          for (let oU = 0; oU < kU.length; oU++) {
+            const DU = kU[oU];
+            yU._uploadCompressedDataToTextureDirectly(UU, qU, DU.width, DU.height, DU.transcodedPixels, RU, oU)
+          }!yU._features.basisNeedsPOT || Math.log2(UU.width) % 1 === 0 && Math.log2(UU.height) % 1 === 0 || (DU.d.Warn("Loaded .basis texture width and height are not a power of two. Texture wrapping will be set to Texture.CLAMP_ADDRESSMODE as other modes are not supported with non power of two dimensions in webGL 1."), UU._cachedWrapU = VU.f.CLAMP_ADDRESSMODE, UU._cachedWrapV = VU.f.CLAMP_ADDRESSMODE)
+        }
+      }
+    }, wU = {
+      JSModuleURL: ZU.JSModuleURL,
+      WasmModuleURL: ZU.WasmModuleURL,
+      GetInternalFormatFromBasisFormat: (UU, oU) => {
+        let yU;
+        switch (UU) {
+          case qU.cTFETC1:
+            yU = 36196;
+            break;
+          case qU.cTFBC1:
+            yU = 33776;
+            break;
+          case qU.cTFBC4:
+            yU = 33779;
+            break;
+          case qU.cTFASTC_4x4:
+            yU = 37808;
+            break;
+          case qU.cTFETC2:
+            yU = 37496;
+            break;
+          case qU.cTFBC7:
+            yU = 36492
+        }
+        if (void 0 === yU) throw "The chosen Basis transcoder format is not currently supported";
+        return yU
+      },
+      TranscodeAsync: pU,
+      LoadTextureFromTranscodeResult: CU
+    };
+    class KU {
+      constructor() {
+        this.supportCascades = !1
+      }
+      loadCubeData(UU, oU, yU, qU, DU) {
+        if (Array.isArray(UU)) return;
+        const VU = oU.Ep().getCaps(),
+          kU = {
+            supportedCompressionFormats: {
+              etc1: !!VU.etc1,
+              s3tc: !!VU.s3tc,
+              pvrtc: !!VU.pvrtc,
+              etc2: !!VU.etc2,
+              astc: !!VU.astc,
+              bc7: !!VU.bptc
+            }
+          };
+        pU(UU, kU).then((UU => {
+          const yU = UU.fileInfo.images[0].levels.length > 1 && oU.generateMipMaps;
+          CU(oU, UU), oU.Ep()._setCubeMapTextureParams(oU, yU), oU.isReady = !0, oU.onLoadedObservable.notifyObservers(oU), oU.onLoadedObservable.clear(), qU && qU()
+        })).catch((UU => {
+          RU.m.Warn("Failed to transcode Basis file, transcoding may not be supported on this device"), oU.isReady = !0, DU && DU(UU)
+        }))
+      }
+      loadData(UU, oU, yU) {
+        const qU = oU.Ep().getCaps(),
+          DU = {
+            supportedCompressionFormats: {
+              etc1: !!qU.etc1,
+              s3tc: !!qU.s3tc,
+              pvrtc: !!qU.pvrtc,
+              etc2: !!qU.etc2,
+              astc: !!qU.astc,
+              bc7: !!qU.bptc
+            }
+          };
+        pU(UU, DU).then((UU => {
+          const qU = UU.fileInfo.images[0].levels[0],
+            RU = UU.fileInfo.images[0].levels.length > 1 && oU.generateMipMaps;
+          yU(qU.width, qU.height, RU, -1 !== UU.format, (() => {
+            CU(oU, UU)
+          }))
+        })).catch((UU => {
+          RU.m.Warn("Failed to transcode Basis file, transcoding may not be supported on this device"), RU.m.Warn(`Failed to transcode Basis file: ${UU}`), yU(0, 0, !1, !1, (() => {}), !0)
+        }))
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

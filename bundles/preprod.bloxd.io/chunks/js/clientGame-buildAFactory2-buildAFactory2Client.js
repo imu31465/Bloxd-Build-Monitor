@@ -1,186 +1,865 @@
 export const id = 12;
 export const ids = [12];
 export const modules = {
-  39510: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => wV,
-      g: () => nV,
-      i: () => bV,
-      m: () => cV
+  39550: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => CU,
+      d: () => wU,
+      h: () => hU,
+      i: () => TU
     });
-    var tV = PV(36429),
-      pV = PV(3750),
-      fV = PV(3759),
-      IV = PV(10445),
-      SV = PV(1728),
-      gV = PV(70),
-      jV = PV(87),
-      ZV = PV(1452);
+    var qU = yU(36417),
+      RU = yU(3796),
+      DU = yU(3799),
+      VU = yU(10471),
+      kU = yU(1793),
+      MU = yU(68),
+      ZU = yU(76),
+      nU = yU(1548);
 
-    function cV() {
-      var VV;
-      return (0, SV.j)(pV.f, (0, pV.C)()), (0, ZV.jsx)(ZV.Fragment, {
-        children: null === (VV = (0, pV.C)()) || void 0 === VV ? void 0 : VV.content
+    function TU() {
+      var UU;
+      return (0, kU.l)(RU.f, (0, RU.D)()), (0, nU.jsx)(nU.Fragment, {
+        children: null === (UU = (0, RU.D)()) || void 0 === UU ? void 0 : UU.content
       })
     }
 
-    function bV(VV) {
-      var XV;
+    function hU(UU) {
+      var oU;
       let {
-        show: PV
-      } = VV;
-      (0, SV.j)(pV.f, (0, pV.C)());
-      const jV = null === (XV = (0, pV.C)()) || void 0 === XV ? void 0 : XV.menu;
-      return (0, gV.useEffect)((() => {
-        var VV;
-        PV || (null === jV || void 0 === jV || null === (VV = jV.onClose) || void 0 === VV || VV.call(jV), (0, fV.p)())
-      }), [PV, jV]), (0, gV.useEffect)((() => PV ? (0, IV.d)(fV.v, fV.g) : void 0), [PV]), (0, ZV.jsx)(tV.b, {
-        showing: PV,
+        show: yU
+      } = UU;
+      (0, kU.l)(RU.f, (0, RU.D)());
+      const ZU = null === (oU = (0, RU.D)()) || void 0 === oU ? void 0 : oU.menu;
+      return (0, MU.useEffect)((() => {
+        var UU;
+        yU || (null === ZU || void 0 === ZU || null === (UU = ZU.onClose) || void 0 === UU || UU.call(ZU), (0, DU.s)())
+      }), [yU, ZU]), (0, MU.useEffect)((() => yU ? (0, VU.f)(DU.C, DU.f) : void 0), [yU]), (0, nU.jsx)(qU.b, {
+        showing: yU,
         globallyUniqueKey: "clientGameMenu",
-        children: null === jV || void 0 === jV ? void 0 : jV.content
+        children: null === ZU || void 0 === ZU ? void 0 : ZU.content
       })
     }
-    const kV = new Map,
-      LV = new Set;
+    const PU = new Map,
+      pU = new Set;
 
-    function TV(VV, XV) {
-      XV ? kV.set(VV, XV) : kV.delete(VV);
-      for (const PV of LV) PV()
+    function mU(UU, oU) {
+      oU ? PU.set(UU, oU) : PU.delete(UU);
+      for (const yU of pU) yU()
     }
 
-    function wV(VV) {
+    function CU(UU) {
       let {
-        placement: XV = "bottom"
-      } = VV;
-      const PV = (0, gV.useRef)(null);
-      return (0, gV.useLayoutEffect)((() => {
-        const VV = PV.current;
-        return TV(XV, VV), () => {
-          kV.get(XV) === VV && TV(XV, null)
+        placement: oU = "bottom"
+      } = UU;
+      const yU = (0, MU.useRef)(null);
+      return (0, MU.useLayoutEffect)((() => {
+        const UU = yU.current;
+        return mU(oU, UU), () => {
+          PU.get(oU) === UU && mU(oU, null)
         }
-      }), [XV]), (0, ZV.jsx)("div", {
-        ref: PV,
-        id: `clientGameHud-${XV}`,
+      }), [oU]), (0, nU.jsx)("div", {
+        ref: yU,
+        id: `clientGameHud-${oU}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function nV(VV) {
+    function wU(UU) {
       let {
-        children: XV,
-        placement: PV = "bottom"
-      } = VV;
-      const [tV, pV] = (0, gV.useState)((() => {
-        var VV;
-        return null !== (VV = kV.get(PV)) && void 0 !== VV ? VV : null
+        children: oU,
+        placement: yU = "bottom"
+      } = UU;
+      const [qU, RU] = (0, MU.useState)((() => {
+        var UU;
+        return null !== (UU = PU.get(yU)) && void 0 !== UU ? UU : null
       }));
-      return (0, gV.useEffect)((() => {
-        const VV = () => {
-          var VV;
-          pV(null !== (VV = kV.get(PV)) && void 0 !== VV ? VV : null)
+      return (0, MU.useEffect)((() => {
+        const UU = () => {
+          var UU;
+          RU(null !== (UU = PU.get(yU)) && void 0 !== UU ? UU : null)
         };
-        return LV.add(VV), VV(), () => {
-          LV.delete(VV)
+        return pU.add(UU), UU(), () => {
+          pU.delete(UU)
         }
-      }), [PV]), tV ? (0, jV.createPortal)(XV, tV) : null
+      }), [yU]), qU ? (0, ZU.createPortal)(oU, qU) : null
     }
   },
-  36429: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => fV
+  36417: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => DU
     });
-    var tV = PV(5852),
-      pV = PV(5858);
+    var qU = yU(5905),
+      RU = yU(5910);
 
-    function fV(VV) {
+    function DU(UU) {
       let {
-        children: XV,
-        showing: PV,
-        globallyUniqueKey: fV,
-        alwaysMountChildren: IV = !1,
-        doGameplayStartStopOnShow: SV = !0,
-        keepsMovement: gV = !1
-      } = VV;
-      return (0, pV.b)(!0, PV, fV, gV), (0, tV.c)(SV, PV), PV || IV ? XV : null
+        children: oU,
+        showing: yU,
+        globallyUniqueKey: DU,
+        alwaysMountChildren: VU = !1,
+        doGameplayStartStopOnShow: kU = !0,
+        keepsMovement: MU = !1
+      } = UU;
+      return (0, RU.e)(!0, yU, DU, MU), (0, qU.e)(kU, yU), yU || VU ? oU : null
     }
   },
-  10445: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => fV,
-      d: () => pV
+  10471: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => DU,
+      f: () => RU
     });
-    let tV = null;
-    const pV = function(VV) {
-        const XV = {
-          cycle: VV,
+    let qU = null;
+    const RU = function(UU) {
+        const oU = {
+          cycle: UU,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return tV = XV, () => {
-          tV === XV && (tV = null)
+        return qU = oU, () => {
+          qU === oU && (qU = null)
         }
       },
-      fV = () => {
-        var VV;
-        return null !== (VV = tV) && void 0 !== VV && VV.canCycle() ? tV.cycle : null
+      DU = () => {
+        var UU;
+        return null !== (UU = qU) && void 0 !== UU && UU.canCycle() ? qU.cycle : null
       }
   },
-  39691: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => pV,
-      g: () => fV
+  39691: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => RU,
+      h: () => DU
     });
-    const tV = new Map;
+    const qU = new Map;
 
-    function pV(VV) {
-      var XV;
-      return null === VV ? null : null !== (XV = tV.get(VV)) && void 0 !== XV ? XV : null
+    function RU(UU) {
+      var oU;
+      return null === UU ? null : null !== (oU = qU.get(UU)) && void 0 !== oU ? oU : null
     }
 
-    function fV(VV, XV) {
-      return tV.set(VV, XV), () => {
-        tV.get(VV) === XV && tV.delete(VV)
+    function DU(UU, oU) {
+      return qU.set(UU, oU), () => {
+        qU.get(UU) === oU && qU.delete(UU)
       }
     }
   },
-  41347: (VV, XV, PV) => {
-    PV.d(XV, {
-      A: () => YV,
-      B: () => bV,
-      E: () => TV,
-      F: () => nV,
-      J: () => pV,
-      e: () => ZV,
-      f: () => gV,
-      g: () => sV,
-      j: () => jV,
-      n: () => SV,
-      p: () => IV,
-      r: () => fV,
-      t: () => kV,
-      v: () => CV,
-      w: () => lV,
-      y: () => UV
+  41434: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => VU
     });
-    var tV = PV(11123);
-
-    function pV(VV) {
-      return Math.floor(VV).toLocaleString("en-US")
+    var qU = yU(41439);
+    const RU = [0, 0, 0];
+    class DU {
+      constructor(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : RU;
+        this.pool = UU, this.origin = oU, this.count = 0, this.free = []
+      }
+      take() {
+        var UU;
+        const oU = null !== (UU = this.free.pop()) && void 0 !== UU ? UU : this.count++;
+        return oU >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, oU + 1)), this.hide(oU), oU
+      }
+      release(UU) {
+        this.hide(UU), this.free.push(UU)
+      }
+      write(UU, oU, yU, RU) {
+        const {
+          records: DU
+        } = this.pool, {
+          origin: VU
+        } = this, kU = UU * qU.c;
+        DU[kU] = oU - VU[0], DU[kU + 1] = yU - VU[1], DU[kU + 2] = RU - VU[2], DU[kU + qU.e] = 0, this.pool.markDirty(UU)
+      }
+      hide(UU) {
+        this.pool.records[UU * qU.c + qU.e] = 1, this.pool.markDirty(UU)
+      }
+      commit() {
+        this.pool.commit(this.count)
+      }
+      dispose() {
+        this.pool.dispose()
+      }
     }
-    const fV = 2e3,
-      IV = .005,
-      SV = .001,
-      gV = 2,
-      jV = "Fluid Tank",
-      ZV = "Coolant Mixer",
-      cV = 144;
-
-    function bV(VV) {
-      const XV = VV.split("|")[0];
-      return (0, tV.o)(XV) ? XV === tV.d ? "cryo" : "water" : null
+    class VU {
+      constructor(UU, oU, yU) {
+        this.api = UU, this.model = oU, this.initialCapacity = yU, this.kinds = new Map, this.origin = [0, 0, 0]
+      }
+      kindOf(UU) {
+        let oU = this.kinds.get(UU);
+        if (void 0 === oU) {
+          const yU = this.api.createInstancePool({
+            ...this.model,
+            item: UU
+          }, this.initialCapacity);
+          null === yU || void 0 === yU || yU.setOrigin(this.origin[0], this.origin[1], this.origin[2]), oU = yU && new DU(yU, this.origin), this.kinds.set(UU, oU)
+        }
+        return oU
+      }
+      follow(UU) {
+        const {
+          origin: oU
+        } = this;
+        if (Math.abs(UU[0] - oU[0]) <= 512 && Math.abs(UU[1] - oU[1]) <= 512 && Math.abs(UU[2] - oU[2]) <= 512) return !1;
+        oU[0] = Math.floor(UU[0]), oU[1] = Math.floor(UU[1]), oU[2] = Math.floor(UU[2]);
+        for (const yU of this.kinds.values()) null === yU || void 0 === yU || yU.pool.setOrigin(oU[0], oU[1], oU[2]);
+        return !0
+      }
+      commit() {
+        for (const UU of this.kinds.values()) null === UU || void 0 === UU || UU.commit()
+      }
+      dispose() {
+        for (const UU of this.kinds.values()) null === UU || void 0 === UU || UU.dispose();
+        this.kinds.clear()
+      }
     }
-    const kV = [
+  },
+  41396: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => pU
+    });
+    var qU = yU(224),
+      RU = yU(40554);
+    const DU = 1.2,
+      VU = {
+        poseRig: "golem",
+        physicsBodyDimensions: {
+          width: .5,
+          height: 2.5
+        },
+        hitBoxDimensions: {
+          width: 2.2,
+          height: 2.8
+        },
+        eyeHeight: 2.3,
+        rideHeight: 2.3,
+        KZ: .5,
+        uRU: !1
+      },
+      kU = {
+        physicsBodyDimensions: {
+          width: .5,
+          height: 2.5
+        },
+        hitBoxDimensions: {
+          width: 1.8,
+          height: 2.6
+        },
+        eyeHeight: 2.3,
+        rideHeight: 2.3,
+        KZ: .5,
+        uRU: !1
+      },
+      MU = {
+        physicsBodyDimensions: {
+          width: qU.f.ew,
+          height: qU.f.lw
+        },
+        hitBoxDimensions: {
+          width: qU.f.ew + .4,
+          height: qU.f.lw + .6
+        },
+        eyeHeight: qU.f.lw * qU.f.playerEyeToHeightRatio,
+        rideHeight: qU.f.lw - .3,
+        KZ: .5,
+        uRU: !1
+      },
+      ZU = {
+        physicsBodyDimensions: {
+          width: .5,
+          height: .95
+        },
+        hitBoxDimensions: {
+          width: 1.6,
+          height: 1.1
+        },
+        eyeHeight: .9,
+        rideHeight: .5,
+        KZ: .5,
+        uRU: !1
+      },
+      nU = {
+        physicsBodyDimensions: {
+          width: .5,
+          height: 1.8
+        },
+        hitBoxDimensions: {
+          width: 1.7,
+          height: 1.9
+        },
+        eyeHeight: 1.3,
+        rideHeight: 1.3,
+        KZ: .5,
+        uRU: !1
+      },
+      TU = {
+        physicsBodyDimensions: {
+          width: .5,
+          height: 1.9
+        },
+        hitBoxDimensions: {
+          width: 1.5,
+          height: 2.1
+        },
+        eyeHeight: 1.9,
+        rideHeight: 1,
+        KZ: .5,
+        uRU: !1
+      },
+      hU = {
+        physicsBodyDimensions: {
+          width: .5,
+          height: 1.9
+        },
+        hitBoxDimensions: {
+          width: 1.5,
+          height: 2.4
+        },
+        eyeHeight: 2,
+        rideHeight: 1.8,
+        KZ: .5,
+        uRU: !1
+      },
+      PU = {
+        Player: {
+          defaultName: "Player",
+          physicsBodyDimensions: {
+            width: qU.f.ew,
+            height: qU.f.lw
+          },
+          hitBoxDimensions: {
+            width: qU.f.ew + .4,
+            height: qU.f.lw + .6
+          },
+          eyeHeight: qU.f.lw * qU.f.playerEyeToHeightRatio,
+          rideHeight: qU.f.lw - .1,
+          KZ: RU.g.KZ,
+          uRU: !0
+        },
+        Pig: {
+          poseNameRise: {
+            sitting: 1.4
+          },
+          physicsBodyDimensions: {
+            width: .5,
+            height: .8
+          },
+          hitBoxDimensions: {
+            width: 1.5,
+            height: 1.2
+          },
+          eyeHeight: .8,
+          rideHeight: .5,
+          KZ: .5,
+          uRU: !1
+        },
+        Cow: {
+          physicsBodyDimensions: {
+            width: .5,
+            height: 1.1
+          },
+          hitBoxDimensions: {
+            width: 1.6,
+            height: 1.4
+          },
+          eyeHeight: 1.2,
+          rideHeight: 1,
+          KZ: .5,
+          uRU: !1
+        },
+        Sheep: {
+          physicsBodyDimensions: {
+            width: .5,
+            height: 1.1
+          },
+          hitBoxDimensions: {
+            width: 1.6,
+            height: 1.3
+          },
+          eyeHeight: 1.2,
+          rideHeight: .8,
+          KZ: .5,
+          uRU: !1
+        },
+        Horse: {
+          physicsBodyDimensions: {
+            width: .5,
+            height: 1.9
+          },
+          hitBoxDimensions: {
+            width: 1.5,
+            height: 2.1
+          },
+          eyeHeight: 1.9,
+          rideHeight: .9,
+          KZ: .5,
+          uRU: !1
+        },
+        Camel: {
+          modelScale: DU,
+          physicsBodyDimensions: {
+            width: .6,
+            height: 2.52
+          },
+          hitBoxDimensions: {
+            width: 1.92,
+            height: 2.76
+          },
+          eyeHeight: 2.52,
+          rideHeight: 1.7999999999999998,
+          KZ: .5,
+          uRU: !1
+        },
+        Slime: {
+          physicsBodyDimensions: {
+            width: .6,
+            height: .8
+          },
+          hitBoxDimensions: {
+            width: 1,
+            height: .9
+          },
+          eyeHeight: .5,
+          rideHeight: .5,
+          KZ: .5,
+          uRU: !1
+        },
+        "Cave Golem": VU,
+        "Draugr Zombie": {
+          ...MU,
+          defaultPose: "zombie"
+        },
+        "Draugr Skeleton": MU,
+        "Frost Golem": VU,
+        "Frost Zombie": {
+          ...MU,
+          defaultPose: "zombie"
+        },
+        "Frost Skeleton": MU,
+        "Draugr Knight": {
+          physicsBodyDimensions: {
+            width: qU.f.ew,
+            height: qU.f.lw
+          },
+          hitBoxDimensions: {
+            width: qU.f.ew + .4,
+            height: 2.8
+          },
+          eyeHeight: 1.9,
+          rideHeight: 1.8,
+          KZ: .5,
+          uRU: !1
+        },
+        Wolf: ZU,
+        Bear: nU,
+        Deer: {
+          physicsBodyDimensions: {
+            width: .5,
+            height: 1.9
+          },
+          hitBoxDimensions: {
+            width: 1.5,
+            height: 2.1
+          },
+          eyeHeight: 1.8,
+          rideHeight: .8,
+          KZ: .5,
+          uRU: !1
+        },
+        Stag: TU,
+        "Gold Watermelon Stag": {
+          physicsBodyDimensions: {
+            width: .5,
+            height: 1.9
+          },
+          hitBoxDimensions: {
+            width: 1.5,
+            height: 2.1
+          },
+          eyeHeight: 1.9,
+          rideHeight: 1,
+          KZ: .5,
+          uRU: !1
+        },
+        Gorilla: hU,
+        Wildcat: {
+          physicsBodyDimensions: {
+            width: .5,
+            height: .7
+          },
+          hitBoxDimensions: {
+            width: 1.5,
+            height: .7
+          },
+          eyeHeight: .55,
+          rideHeight: .4,
+          KZ: .5,
+          uRU: !1
+        },
+        "Draugr Huntress": MU,
+        "Magma Golem": VU,
+        "Spirit Golem": VU,
+        "Spirit Wolf": ZU,
+        "Spirit Bear": nU,
+        "Spirit Stag": TU,
+        "Spirit Gorilla": hU,
+        "Draugr Warper": {
+          physicsBodyDimensions: {
+            width: .5,
+            height: 2.5
+          },
+          hitBoxDimensions: {
+            width: .6,
+            height: 3
+          },
+          eyeHeight: 2.4,
+          rideHeight: 2.8,
+          KZ: .5,
+          uRU: !1
+        },
+        "Frost Wraith": {
+          poseRig: "wraith",
+          physicsBodyDimensions: {
+            width: .5,
+            height: 2.7
+          },
+          hitBoxDimensions: {
+            width: .6,
+            height: 2.8
+          },
+          eyeHeight: 2.3,
+          rideHeight: 2.6,
+          KZ: .5,
+          uRU: !1
+        },
+        "Draugr Reaver": {
+          physicsBodyDimensions: {
+            width: .5,
+            height: 2.6
+          },
+          hitBoxDimensions: {
+            width: .6,
+            height: 2.7
+          },
+          eyeHeight: 2.2,
+          rideHeight: 2.5,
+          KZ: .5,
+          uRU: !1
+        },
+        NPC: {
+          physicsBodyDimensions: {
+            width: qU.f.ew,
+            height: qU.f.lw
+          },
+          hitBoxDimensions: {
+            width: qU.f.ew + .4,
+            height: qU.f.lw + .6
+          },
+          eyeHeight: qU.f.lw * qU.f.playerEyeToHeightRatio,
+          rideHeight: qU.f.lw - .1,
+          KZ: .5,
+          uRU: !1
+        },
+        67: {
+          physicsBodyDimensions: {
+            width: .5,
+            height: 2.5
+          },
+          hitBoxDimensions: {
+            width: 3,
+            height: 2.5
+          },
+          eyeHeight: 1.9,
+          rideHeight: 2.5,
+          KZ: .5,
+          uRU: !1
+        },
+        "Bobino Musculino": {
+          physicsBodyDimensions: {
+            width: qU.f.ew,
+            height: qU.f.lw
+          },
+          hitBoxDimensions: {
+            width: qU.f.ew + .4,
+            height: qU.f.lw + .6
+          },
+          eyeHeight: qU.f.lw * qU.f.playerEyeToHeightRatio,
+          rideHeight: qU.f.lw - .1,
+          KZ: .5,
+          uRU: !1
+        },
+        "Capitano Explovissimo": {
+          physicsBodyDimensions: {
+            width: .5,
+            height: 1.8
+          },
+          hitBoxDimensions: {
+            width: .5,
+            height: 2.5
+          },
+          eyeHeight: 1.5,
+          rideHeight: 2,
+          KZ: .5,
+          uRU: !1
+        },
+        "Desert Fennec": {
+          physicsBodyDimensions: {
+            width: .4,
+            height: .8
+          },
+          hitBoxDimensions: {
+            width: .8,
+            height: .8
+          },
+          eyeHeight: .65,
+          rideHeight: .6,
+          KZ: .5,
+          uRU: !1
+        },
+        "Armour Collector": {
+          physicsBodyDimensions: {
+            width: 1,
+            height: 3.5
+          },
+          hitBoxDimensions: {
+            width: 2,
+            height: 3.7
+          },
+          eyeHeight: 3.1,
+          rideHeight: 3.6,
+          KZ: .5,
+          uRU: !1
+        },
+        "Furnace Knight": {
+          physicsBodyDimensions: {
+            width: .8,
+            height: 2.4
+          },
+          hitBoxDimensions: {
+            width: 1.6,
+            height: 2.5
+          },
+          eyeHeight: 2,
+          rideHeight: 2.45,
+          KZ: .5,
+          uRU: !1
+        },
+        "Lil Knight": {
+          physicsBodyDimensions: {
+            width: .8,
+            height: 2.4
+          },
+          hitBoxDimensions: {
+            width: 1.6,
+            height: 2.55
+          },
+          eyeHeight: 2,
+          rideHeight: 2.5,
+          KZ: .5,
+          uRU: !1
+        },
+        "Glass Gremlin": {
+          physicsBodyDimensions: {
+            width: .6,
+            height: 2.5
+          },
+          hitBoxDimensions: {
+            width: 1,
+            height: 2.6
+          },
+          eyeHeight: 2.2,
+          rideHeight: 2.55,
+          KZ: .5,
+          uRU: !1
+        },
+        "Glass Bro": {
+          physicsBodyDimensions: {
+            width: .8,
+            height: 2.1
+          },
+          hitBoxDimensions: {
+            width: 1.3,
+            height: 2.2
+          },
+          eyeHeight: 1.8,
+          rideHeight: 2.1,
+          KZ: .5,
+          uRU: !1
+        },
+        "Lord Vulcan": {
+          physicsBodyDimensions: {
+            width: 1.2,
+            height: 5.4
+          },
+          hitBoxDimensions: {
+            width: 2.4,
+            height: 5.4
+          },
+          eyeHeight: 4.1,
+          rideHeight: 5.4,
+          KZ: .5,
+          uRU: !1
+        },
+        Zombie: {
+          ...MU,
+          defaultPose: "zombie"
+        },
+        Skeleton: MU,
+        Mummy: {
+          ...MU,
+          defaultPose: "zombie"
+        },
+        Scorpion: {
+          physicsBodyDimensions: {
+            width: 1,
+            height: .9
+          },
+          hitBoxDimensions: {
+            width: 1.6,
+            height: 1.4
+          },
+          eyeHeight: .6,
+          rideHeight: .9,
+          KZ: .5,
+          uRU: !1
+        },
+        Vulcanite: {
+          physicsBodyDimensions: {
+            width: .8,
+            height: 2
+          },
+          hitBoxDimensions: {
+            width: 1.3,
+            height: 2.1
+          },
+          eyeHeight: 1.6,
+          rideHeight: 2.1,
+          KZ: .5,
+          uRU: !1
+        },
+        "Evil Tome": {
+          physicsBodyDimensions: {
+            width: .6,
+            height: .9
+          },
+          hitBoxDimensions: {
+            width: .9,
+            height: .95
+          },
+          eyeHeight: .6,
+          rideHeight: .95,
+          KZ: .5,
+          uRU: !1
+        },
+        "Magma Toad": {
+          physicsBodyDimensions: {
+            width: 1,
+            height: 1
+          },
+          hitBoxDimensions: {
+            width: 1.5,
+            height: 1.15
+          },
+          eyeHeight: 1,
+          rideHeight: 1.1,
+          KZ: .5,
+          uRU: !1
+        },
+        Stalker: {
+          physicsBodyDimensions: {
+            width: .5,
+            height: 2.6
+          },
+          hitBoxDimensions: {
+            width: .6,
+            height: 2.9
+          },
+          eyeHeight: 2.4,
+          rideHeight: 2.5,
+          KZ: .5,
+          uRU: !1
+        },
+        Crone: {
+          turnRate: 1.2,
+          physicsBodyDimensions: {
+            width: .6,
+            height: 2.9
+          },
+          hitBoxDimensions: {
+            width: .7,
+            height: 3.2
+          },
+          eyeHeight: 2.7,
+          rideHeight: 2.8,
+          KZ: .5,
+          uRU: !1
+        },
+        "Iron Guardian": kU,
+        "Gold Guardian": kU,
+        "Diamond Guardian": kU,
+        "Moonstone Guardian": kU,
+        "Iron Goofy Golem": kU,
+        "Gold Goofy Golem": kU,
+        "Diamond Goofy Golem": kU,
+        "Moonstone Goofy Golem": kU,
+        "Tiki Terror": {
+          poseRig: "tiki",
+          physicsBodyDimensions: {
+            width: 1,
+            height: 4.3
+          },
+          hitBoxDimensions: {
+            width: 2.4,
+            height: 4.5
+          },
+          eyeHeight: 3.9,
+          rideHeight: 4.3,
+          KZ: .5,
+          uRU: !1
+        }
+      };
+
+    function pU(UU) {
+      return PU[UU]
+    }
+  },
+  41364: (UU, oU, yU) => {
+    yU.d(oU, {
+      C: () => rU,
+      D: () => lU,
+      F: () => eU,
+      G: () => hU,
+      K: () => mU,
+      L: () => wU,
+      N: () => RU,
+      c: () => nU,
+      g: () => MU,
+      j: () => FU,
+      k: () => ZU,
+      o: () => kU,
+      p: () => VU,
+      t: () => DU,
+      x: () => PU,
+      z: () => sU
+    });
+    var qU = yU(11191);
+
+    function RU(UU) {
+      return Math.floor(UU).toLocaleString("en-US")
+    }
+    const DU = 2e3,
+      VU = .005,
+      kU = .001,
+      MU = 2,
+      ZU = "Fluid Tank",
+      nU = "Coolant Mixer",
+      TU = 144;
+
+    function hU(UU) {
+      const oU = UU.split("|")[0];
+      return (0, qU.k)(oU) ? oU === qU.d ? "cryo" : "water" : null
+    }
+    const PU = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 1, 0],
@@ -188,43 +867,43 @@ export const modules = {
         [0, 0, 1],
         [0, 0, -1]
       ],
-      LV = 63;
+      pU = 63;
 
-    function TV(VV) {
-      let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const PV = XV ? function(VV, XV, PV) {
-        const tV = kV.findIndex((tV => {
-          let [pV, fV, IV] = tV;
-          return pV === VV && fV === XV && IV === PV
+    function mU(UU) {
+      let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const yU = oU ? function(UU, oU, yU) {
+        const qU = PU.findIndex((qU => {
+          let [RU, DU, VU] = qU;
+          return RU === UU && DU === oU && VU === yU
         }));
-        return tV < 0 ? 0 : 1 << tV
-      }(XV[0], XV[1], XV[2]) : 0;
-      return "maker" === VV ? {
-        kind: VV,
-        faces: PV
-      } : "user" === VV ? {
-        kind: VV,
-        faces: LV & ~PV
+        return qU < 0 ? 0 : 1 << qU
+      }(oU[0], oU[1], oU[2]) : 0;
+      return "maker" === UU ? {
+        kind: UU,
+        faces: yU
+      } : "user" === UU ? {
+        kind: UU,
+        faces: pU & ~yU
       } : {
-        kind: VV,
-        faces: LV
+        kind: UU,
+        faces: pU
       }
     }
 
-    function wV(VV) {
-      return "pipe" === VV || "tank" === VV || "maker" === VV
+    function CU(UU) {
+      return "pipe" === UU || "tank" === UU || "maker" === UU
     }
 
-    function nV(VV, XV, PV) {
-      return 0 !== (VV.faces & 1 << PV) && 0 !== (XV.faces & 1 << (1 ^ PV)) && (wV(VV.kind) || wV(XV.kind))
+    function wU(UU, oU, yU) {
+      return 0 !== (UU.faces & 1 << yU) && 0 !== (oU.faces & 1 << (1 ^ yU)) && (CU(UU.kind) || CU(oU.kind))
     }
-    const eV = (VV, XV, PV, tV) => ({
-        input: VV,
-        inputAmount: tV,
-        output: XV,
-        outputAmount: PV
+    const KU = (UU, oU, yU, qU) => ({
+        input: UU,
+        inputAmount: qU,
+        output: oU,
+        outputAmount: yU
       }),
-      sV = {
+      FU = {
         Condenser: {
           kind: "Condenser",
           opMs: 2e3,
@@ -243,7 +922,7 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [1, 2, 3],
-          recipes: [eV("Uranium Grit", "Uranium Pellet", 1, 12), eV("Spent Pellet", "Plutonium Pellet", 1, 4)],
+          recipes: [KU("Uranium Grit", "Uranium Pellet", 1, 12), KU("Spent Pellet", "Plutonium Pellet", 1, 4)],
           powerPerOp: 600,
           waterPerOp: 24
         },
@@ -264,56 +943,220 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [],
-          recipes: [eV("Biomass", "", 0, 1)],
+          recipes: [KU("Biomass", "", 0, 1)],
           powerPerOp: 720,
           waterPerOp: 144,
-          cryoMade: cV,
+          cryoMade: TU,
           couplable: !0,
           couplerSlot: 1
         }
       };
 
-    function YV(VV, XV) {
-      return 1e3 * (null !== XV && void 0 !== XV ? XV : 0) / VV.opMs
+    function eU(UU, oU) {
+      return 1e3 * (null !== oU && void 0 !== oU ? oU : 0) / UU.opMs
     }
 
-    function UV(VV) {
-      let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const PV = YV(sV["Coolant Mixer"], cV) * XV;
-      return VV <= 0 ? 0 : Math.ceil(VV / PV - 1e-9)
+    function lU(UU) {
+      let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const yU = eU(FU["Coolant Mixer"], TU) * oU;
+      return UU <= 0 ? 0 : Math.ceil(UU / yU - 1e-9)
     }
-    const CV = "baf2Water",
-      lV = "baf2WaterRequest"
+    const sU = "baf2Water",
+      rU = "baf2WaterRequest"
   },
-  41345: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => OV,
-      h: () => YV,
-      k: () => sV
+  39933: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => qU
     });
-    var tV = PV(11060),
-      pV = PV(11082),
-      fV = PV(11123),
-      IV = PV(41347),
-      SV = PV(11119);
-    const gV = (0, IV.E)("pipe"),
-      jV = (0, IV.E)("tank"),
-      ZV = (0, IV.E)("port"),
-      cV = "Reactor Port";
-
-    function bV(VV, XV, PV) {
-      const tV = new Set([fV.h, fV.d, cV, ...XV, ...PV, ...VV ? [IV.j] : []]);
-      return {
-        makers: new Set(XV),
-        roots: tV
+    const qU = {
+      "skyblock:forged:astral-astral-astral": {
+        name: "Heart of the Cosmos",
+        lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
+        damageMultiplier: 1.8,
+        cooldownMultiplier: .8,
+        ability: "starfall"
+      },
+      "skyblock:forged:astral-moonstone-sanguine": {
+        name: "Eclipse Edge",
+        lore: "Moonlight over starlight over blood: the sky goes dark wherever it is drawn.",
+        damageMultiplier: 1.7,
+        cooldownMultiplier: .81,
+        ability: "eclipseField"
+      },
+      "skyblock:forged:astral-diamond-moonstone": {
+        name: "Starcutter",
+        lore: "A blade so sharp the Forge Mother swears it once cut a falling star in two.",
+        damageMultiplier: 1.65,
+        cooldownMultiplier: .83,
+        ability: "starfall"
+      },
+      "skyblock:forged:astral-sanguine-magmasteel": {
+        name: "Triune Flame",
+        lore: "Each of Lord Vulcan's three faces, bound into one burning edge.",
+        damageMultiplier: 1.65,
+        cooldownMultiplier: .83,
+        ability: "magmaWave"
+      },
+      "skyblock:forged:magmasteel-magmasteel-magmasteel": {
+        name: "Vulcan's Bane",
+        lore: "Forged in the heat of his own rift. It remembers the way down.",
+        damageMultiplier: 1.56,
+        cooldownMultiplier: .83,
+        ability: "magmaWave"
+      },
+      "skyblock:forged:magmasteel-astral-sanguine": {
+        name: "Comet's Wake",
+        lore: "It leaves a trail of fire through the air, like something falling from very far up.",
+        damageMultiplier: 1.56,
+        cooldownMultiplier: .83,
+        ability: "starfall"
+      },
+      "skyblock:forged:magmasteel-sanguine-astral": {
+        name: "Vulcan's Ruin",
+        lore: "The Forge Mother made only one, then sat down for a long while.",
+        damageMultiplier: 1.6,
+        cooldownMultiplier: .83,
+        ability: "warcry"
+      },
+      "skyblock:forged:magmasteel-iron-stone": {
+        name: "Forgehand",
+        lore: "A smith's sword: plain to look at, and it hits like a hammer.",
+        damageMultiplier: 1.4,
+        cooldownMultiplier: .9,
+        ability: "quake"
+      },
+      "skyblock:forged:sanguine-sanguine-sanguine": {
+        name: "Crimson Covenant",
+        lore: "It drinks, and so do you.",
+        damageMultiplier: 1.53,
+        cooldownMultiplier: .83,
+        ability: "bloodPact"
+      },
+      "skyblock:forged:sanguine-astral-moonstone": {
+        name: "Nightbloom",
+        lore: "A red flower that only opens after dark.",
+        damageMultiplier: 1.56,
+        cooldownMultiplier: .83,
+        ability: "eclipseField"
+      },
+      "skyblock:forged:sanguine-iron-wood": {
+        name: "Butcher's Oath",
+        lore: "Heavy, honest and always hungry.",
+        damageMultiplier: 1.35,
+        cooldownMultiplier: .95,
+        ability: "bloodPact"
+      },
+      "skyblock:forged:moonstone-moonstone-moonstone": {
+        name: "Lunar Requiem",
+        lore: "Swung, it leaves a pale arc that lingers like a second moon.",
+        damageMultiplier: 1.35,
+        cooldownMultiplier: .85,
+        ability: "moonDash"
+      },
+      "skyblock:forged:moonstone-astral-moonstone": {
+        name: "Silver Tide",
+        lore: "Pulled by the same moon that pulls the sea.",
+        damageMultiplier: 1.4,
+        cooldownMultiplier: .84,
+        ability: "moonDash"
+      },
+      "skyblock:forged:diamond-diamond-diamond": {
+        name: "Prism Fang",
+        lore: "Every facet catches a different light, and every strike finds a different weakness.",
+        damageMultiplier: 1.29,
+        cooldownMultiplier: .88,
+        ability: "gildedEdge",
+        traits: {
+          crit: 1.8
+        }
+      },
+      "skyblock:forged:diamond-moonstone-gold": {
+        name: "Jeweller's Pride",
+        lore: "Too pretty to fight with. Fight with it anyway.",
+        damageMultiplier: 1.24,
+        cooldownMultiplier: .91,
+        ability: "gildedEdge"
+      },
+      "skyblock:forged:gold-gold-gold": {
+        name: "King's Ransom",
+        lore: "Worth more than the treasure it guards.",
+        damageMultiplier: 1.18,
+        cooldownMultiplier: .91,
+        ability: "gildedEdge",
+        traits: {
+          coins: 2.5
+        }
+      },
+      "skyblock:forged:gold-moonstone-gold": {
+        name: "Midas Moon",
+        lore: "Mobs it fells seem to rattle with coins.",
+        damageMultiplier: 1.18,
+        cooldownMultiplier: .92,
+        ability: "gildedEdge",
+        traits: {
+          coins: 2,
+          bossBane: .6
+        }
+      },
+      "skyblock:forged:iron-iron-iron": {
+        name: "Old Faithful",
+        lore: "It has never let anyone down. It never will.",
+        damageMultiplier: 1.15,
+        cooldownMultiplier: .94,
+        ability: "warcry"
+      },
+      "skyblock:forged:iron-wood-wood": {
+        name: "Militia Blade",
+        lore: "Handed out at the outpost gate when the rift first opened.",
+        damageMultiplier: 1.09,
+        cooldownMultiplier: .97,
+        ability: "warcry"
+      },
+      "skyblock:forged:stone-stone-stone": {
+        name: "Quarryman's Cleaver",
+        lore: "Chipped from one block of stone, handle and all.",
+        damageMultiplier: 1.09,
+        cooldownMultiplier: .97,
+        ability: "quake"
+      },
+      "skyblock:forged:wood-wood-wood": {
+        name: "Lorenzo's Lesson",
+        lore: "Courage matters more than the blade. This one is mostly courage.",
+        damageMultiplier: 1.06,
+        cooldownMultiplier: .97,
+        ability: "warcry"
       }
     }
-    const kV = {
-        water: bV(!0, ["Condenser"], ["Centrifuge", "Synthesizer", IV.e]),
-        cryo: bV(!1, [IV.e], [])
+  },
+  41357: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => OU,
+      e: () => eU,
+      h: () => FU
+    });
+    var qU = yU(11120),
+      RU = yU(11146),
+      DU = yU(11191),
+      VU = yU(41364),
+      kU = yU(11189);
+    const MU = (0, VU.K)("pipe"),
+      ZU = (0, VU.K)("tank"),
+      nU = (0, VU.K)("port"),
+      TU = "Reactor Port";
+
+    function hU(UU, oU, yU) {
+      const qU = new Set([DU.e, DU.d, TU, ...oU, ...yU, ...UU ? [VU.k] : []]);
+      return {
+        makers: new Set(oU),
+        roots: qU
+      }
+    }
+    const PU = {
+        water: hU(!0, ["Condenser"], ["Centrifuge", "Synthesizer", VU.c]),
+        cryo: hU(!1, [VU.c], [])
       },
-      LV = new Set([...kV.water.roots, ...kV.cryo.roots]),
-      TV = {
+      pU = new Set([...PU.water.roots, ...PU.cryo.roots]),
+      mU = {
         nx: [-1, 0, 0],
         ny: [0, -1, 0],
         nz: [0, 0, -1],
@@ -321,120 +1164,120 @@ export const modules = {
         py: [0, 1, 0],
         pz: [0, 0, 1]
       },
-      wV = pV.g.map((VV => TV[VV])),
-      nV = wV.map((VV => {
-        let [XV, PV, tV] = VV;
-        return IV.t.findIndex((VV => {
-          let [pV, fV, IV] = VV;
-          return pV === XV && fV === PV && IV === tV
+      CU = RU.d.map((UU => mU[UU])),
+      wU = CU.map((UU => {
+        let [oU, yU, qU] = UU;
+        return VU.x.findIndex((UU => {
+          let [RU, DU, VU] = UU;
+          return RU === oU && DU === yU && VU === qU
         }))
       }));
 
-    function eV(VV) {
-      let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
-      const PV = tV.j[VV],
-        pV = null === PV || void 0 === PV ? void 0 : PV.meta.rootName,
-        bV = kV[XV];
-      if (!pV || !bV.roots.has(pV)) return null;
-      if ((0, fV.o)(pV)) return (0, IV.B)(PV.name) === XV ? gV : null;
-      if (pV === IV.j) return jV;
-      if (pV === cV) return PV.name.endsWith("|Water") ? ZV : null;
-      const [LV, TV] = SV.i[(PV.meta.rot || 1) - 1];
-      return (0, IV.E)(bV.makers.has(pV) ? "maker" : "user", [-LV, 0, -TV])
+    function KU(UU) {
+      let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
+      const yU = qU.i[UU],
+        RU = null === yU || void 0 === yU ? void 0 : yU.meta.rootName,
+        hU = PU[oU];
+      if (!RU || !hU.roots.has(RU)) return null;
+      if ((0, DU.k)(RU)) return (0, VU.G)(yU.name) === oU ? MU : null;
+      if (RU === VU.k) return ZU;
+      if (RU === TU) return yU.name.endsWith("|Water") ? nU : null;
+      const [pU, mU] = kU.i[(yU.meta.rot || 1) - 1];
+      return (0, VU.K)(hU.makers.has(RU) ? "maker" : "user", [-pU, 0, -mU])
     }
 
-    function sV(VV, XV, PV, pV) {
-      let fV = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
+    function FU(UU, oU, yU, RU) {
+      let DU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
       const {
-        makers: SV
-      } = kV[fV];
-      return wV.some(((jV, ZV) => {
-        var cV, bV;
-        let [kV, LV, TV] = jV;
-        const wV = VV(XV + kV, PV + LV, pV + TV),
-          sV = eV(wV, fV);
-        return null !== sV && SV.has(null !== (cV = null === (bV = tV.j[wV]) || void 0 === bV ? void 0 : bV.meta.rootName) && void 0 !== cV ? cV : "") && !(0, IV.F)(gV, sV, nV[ZV])
+        makers: kU
+      } = PU[DU];
+      return CU.some(((ZU, nU) => {
+        var TU, hU;
+        let [PU, pU, mU] = ZU;
+        const CU = UU(oU + PU, yU + pU, RU + mU),
+          FU = KU(CU, DU);
+        return null !== FU && kU.has(null !== (TU = null === (hU = qU.i[CU]) || void 0 === hU ? void 0 : hU.meta.rootName) && void 0 !== TU ? TU : "") && !(0, VU.L)(MU, FU, wU[nU])
       }))
     }
 
-    function YV(VV) {
-      const XV = tV.j[VV];
-      return XV ? (0, IV.B)(XV.name) : null
+    function eU(UU) {
+      const oU = qU.i[UU];
+      return oU ? (0, VU.G)(oU.name) : null
     }
-    let UV = null;
+    let lU = null;
 
-    function CV(VV) {
-      if (!UV) {
-        UV = new Map;
-        for (const VV of ["water", "cryo"])
-          for (let XV = 0; XV < 64; XV++)
-            for (const PV of [!1, !0]) UV.set((0, fV.s)(VV, XV, PV), {
-              Fk: VV,
-              mask: XV,
-              full: PV
+    function sU(UU) {
+      if (!lU) {
+        lU = new Map;
+        for (const UU of ["water", "cryo"])
+          for (let oU = 0; oU < 64; oU++)
+            for (const yU of [!1, !0]) lU.set((0, DU.m)(UU, oU, yU), {
+              bP: UU,
+              mask: oU,
+              full: yU
             })
       }
-      return UV.get(VV)
+      return lU.get(UU)
     }
-    const lV = new Map(Array.from({
-      length: fV.l + 1
-    }, ((VV, XV) => [(0, fV.u)(XV), XV])));
+    const rU = new Map(Array.from({
+      length: DU.i + 1
+    }, ((UU, oU) => [(0, DU.q)(oU), oU])));
 
-    function EV(VV, XV, PV, pV, fV, IV) {
-      return wV.some(((SV, gV) => {
-        var jV, ZV, cV;
-        let [bV, kV, LV] = SV;
-        if (0 === (IV >> gV & 1)) return !1;
-        const TV = null !== (jV = null === (ZV = tV.j[VV(XV + bV, PV + kV, pV + LV)]) || void 0 === ZV ? void 0 : ZV.name) && void 0 !== jV ? jV : "",
-          wV = CV(TV);
-        return wV ? wV.Fk === fV && wV.full : (null !== (cV = function(VV) {
-          var XV;
-          return null !== (XV = lV.get(VV)) && void 0 !== XV ? XV : null
-        }(TV)) && void 0 !== cV ? cV : 0) > 0
+    function aU(UU, oU, yU, RU, DU, VU) {
+      return CU.some(((kU, MU) => {
+        var ZU, nU, TU;
+        let [hU, PU, pU] = kU;
+        if (0 === (VU >> MU & 1)) return !1;
+        const mU = null !== (ZU = null === (nU = qU.i[UU(oU + hU, yU + PU, RU + pU)]) || void 0 === nU ? void 0 : nU.name) && void 0 !== ZU ? ZU : "",
+          CU = sU(mU);
+        return CU ? CU.bP === DU && CU.full : (null !== (TU = function(UU) {
+          var oU;
+          return null !== (oU = rU.get(UU)) && void 0 !== oU ? oU : null
+        }(mU)) && void 0 !== TU ? TU : 0) > 0
       }))
     }
-    class OV {
+    class OU {
       constructor() {
-        this.reshapeOffsets = wV
+        this.reshapeOffsets = CU
       }
-      handles(VV) {
-        return null !== YV(VV)
+      handles(UU) {
+        return null !== eU(UU)
       }
-      affects(VV) {
-        var XV, PV;
-        return LV.has(null !== (XV = null === (PV = tV.j[VV]) || void 0 === PV ? void 0 : PV.meta.rootName) && void 0 !== XV ? XV : "")
+      affects(UU) {
+        var oU, yU;
+        return pU.has(null !== (oU = null === (yU = qU.i[UU]) || void 0 === yU ? void 0 : yU.meta.rootName) && void 0 !== oU ? oU : "")
       }
-      placedBy(VV) {
-        var XV;
-        return (null === (XV = tV.j[VV]) || void 0 === XV ? void 0 : XV.meta.rootName) === fV.d ? fV.h : null
+      placedBy(UU) {
+        var oU;
+        return (null === (oU = qU.i[UU]) || void 0 === oU ? void 0 : oU.meta.rootName) === DU.d ? DU.e : null
       }
-      shape(VV, XV, PV, pV, SV, jV) {
-        var ZV, cV, bV;
-        const kV = null !== (ZV = null === (cV = tV.j[SV]) || void 0 === cV ? void 0 : cV.name) && void 0 !== ZV ? ZV : "",
-          LV = jV || kV !== fV.h ? null !== (bV = (0, IV.B)(kV)) && void 0 !== bV ? bV : "water" : function(VV, XV, PV, tV) {
-            return wV.some(((pV, fV) => {
-              let [SV, jV, ZV] = pV;
-              const cV = eV(VV(XV + SV, PV + jV, tV + ZV), "cryo");
-              return null !== cV && "port" !== cV.kind && (0, IV.F)(gV, cV, nV[fV])
+      shape(UU, oU, yU, RU, kU, ZU) {
+        var nU, TU, hU;
+        const PU = null !== (nU = null === (TU = qU.i[kU]) || void 0 === TU ? void 0 : TU.name) && void 0 !== nU ? nU : "",
+          pU = ZU || PU !== DU.e ? null !== (hU = (0, VU.G)(PU)) && void 0 !== hU ? hU : "water" : function(UU, oU, yU, qU) {
+            return CU.some(((RU, DU) => {
+              let [kU, ZU, nU] = RU;
+              const TU = KU(UU(oU + kU, yU + ZU, qU + nU), "cryo");
+              return null !== TU && "port" !== TU.kind && (0, VU.L)(MU, TU, wU[DU])
             })) ? "cryo" : "water"
-          }(VV, XV, PV, pV),
-          TV = function(VV, XV, PV, tV) {
-            let pV = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
-              fV = 0;
-            return wV.forEach(((SV, jV) => {
-              let [ZV, cV, bV] = SV;
-              const kV = eV(VV(XV + ZV, PV + cV, tV + bV), pV);
-              kV && (0, IV.F)(gV, kV, nV[jV]) && (fV |= 1 << jV)
-            })), fV
-          }(VV, XV, PV, pV, LV),
-          sV = jV ? function(VV) {
-            var XV;
-            return !0 === (null === (XV = CV(VV)) || void 0 === XV ? void 0 : XV.full)
-          }(kV) : EV(VV, XV, PV, pV, LV, TV);
-        return (0, tV.m)((0, fV.s)(LV, TV, sV))
+          }(UU, oU, yU, RU),
+          mU = function(UU, oU, yU, qU) {
+            let RU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
+              DU = 0;
+            return CU.forEach(((kU, ZU) => {
+              let [nU, TU, hU] = kU;
+              const PU = KU(UU(oU + nU, yU + TU, qU + hU), RU);
+              PU && (0, VU.L)(MU, PU, wU[ZU]) && (DU |= 1 << ZU)
+            })), DU
+          }(UU, oU, yU, RU, pU),
+          FU = ZU ? function(UU) {
+            var oU;
+            return !0 === (null === (oU = sU(UU)) || void 0 === oU ? void 0 : oU.full)
+          }(PU) : aU(UU, oU, yU, RU, pU, mU);
+        return (0, qU.j)((0, DU.m)(pU, mU, FU))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

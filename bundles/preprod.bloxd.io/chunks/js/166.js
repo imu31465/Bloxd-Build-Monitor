@@ -1,214 +1,277 @@
 export const id = 166;
 export const ids = [166];
 export const modules = {
-  8194: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      BloxdMsnAccountSdk: () => cV,
-      MsnSdkAdaptor: () => TV
+  8192: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      BloxdDiscordActivitySdk: () => FU
     });
-    var tV = PV(1553),
-      pV = PV(1319),
-      fV = PV(5314),
-      IV = PV(674),
-      SV = PV(2045);
-    const gV = "https://assets.msn.com/staticsb/statics/latest/msstart-games-sdk/msstart-v1.0.0-rc.23.min.js";
-    let jV = null;
-
-    function ZV() {
-      return jV ??= async function() {
-        await (0, pV.e)(gV, {}, !1);
-        for (let VV = 0; VV < 50 && !window.$msstart; VV++) await (0, IV.U)(100)
-      }(), jV
-    }
-    class cV {
-      constructor() {}
-      static async setup() {
-        if (null !== (0, SV.e)()) return new cV;
-        try {
-          await Promise.race([ZV(), (0, IV.U)(1e4).then((() => {
-            throw new Error("Not loaded after 10000ms")
-          }))])
-        } catch (VV) {
-          return console.error("MSN Play SDK failed to load, so MSN Play accounts are unavailable:", VV), null
-        }
-        return window.$msstart ? new cV : (console.error("MSN Play SDK script loaded but window.$msstart is missing, so MSN Play accounts are unavailable"), null)
-      }
-      async getSignedInUser() {
-        const VV = (0, SV.e)();
-        if (null !== VV) return VV;
-        try {
-          return await Promise.race([window.$msstart.getSignedInUserAsync(), (0, IV.U)(1e4).then((() => {
-            throw new Error("No answer after 10000ms")
-          }))])
-        } catch (XV) {
-          return "USER_NOT_CONSENTED" !== (null === XV || void 0 === XV ? void 0 : XV.code) && console.error("Failed to get the signed-in MSN Play player:", XV), null
-        }
-      }
-      async signIn() {
-        var VV;
-        return null !== (VV = (0, SV.e)()) && void 0 !== VV ? VV : await window.$msstart.signInAsync()
-      }
-    }
-    const bV = 20,
-      kV = {
-        top: [{
-          width: 970,
-          height: 250
-        }, {
-          width: 728,
-          height: 90
-        }, {
-          width: 320,
-          height: 50
-        }],
-        right: [{
-          width: 300,
-          height: 600
-        }, {
-          width: 160,
-          height: 600
-        }, {
-          width: 300,
-          height: 250
-        }, {
-          width: 320,
-          height: 50
-        }],
-        left: [{
-          width: 300,
-          height: 600
-        }, {
-          width: 160,
-          height: 600
-        }, {
-          width: 300,
-          height: 250
-        }, {
-          width: 320,
-          height: 50
-        }]
+    var qU = yU(8200),
+      RU = yU(1479),
+      DU = yU(1440),
+      VU = yU(734),
+      kU = yU(1510),
+      MU = yU(2105),
+      ZU = yU(1667),
+      nU = yU(996),
+      TU = yU(21),
+      hU = yU(1456),
+      PU = yU(3667),
+      pU = function(UU) {
+        return UU.APPLICATION_COMMANDS = "applications.commands", UU.IDENTIFY = "identify", UU.EMAIL = "email", UU.GUILDS = "guilds", UU.READ_DM_CHANNELS = "dm_channels.read", UU.WRITE_ACTIVITIES = "rpc.activities.write", UU
+      }(pU || {}),
+      mU = function(UU) {
+        return UU[UU.CLOSE_NORMAL = 1e3] = "CLOSE_NORMAL", UU[UU.CLOSE_UNSUPPORTED = 1003] = "CLOSE_UNSUPPORTED", UU[UU.CLOSE_ABNORMAL = 1006] = "CLOSE_ABNORMAL", UU[UU.INVALID_CLIENTID = 4e3] = "INVALID_CLIENTID", UU[UU.INVALID_ORIGIN = 4001] = "INVALID_ORIGIN", UU[UU.RATELIMITED = 4002] = "RATELIMITED", UU[UU.TOKEN_REVOKED = 4003] = "TOKEN_REVOKED", UU[UU.INVALID_VERSION = 4004] = "INVALID_VERSION", UU[UU.INVALID_ENCODING = 4005] = "INVALID_ENCODING", UU
+      }(mU || {}),
+      CU = function(UU) {
+        return UU[UU.PLAYING = 0] = "PLAYING", UU[UU.STREAMING = 1] = "STREAMING", UU[UU.LISTENING = 2] = "LISTENING", UU[UU.WATCHING = 3] = "WATCHING", UU[UU.CUSTOM = 4] = "CUSTOM", UU[UU.COMPETING = 5] = "COMPETING", UU
+      }(CU || {});
+    const wU = {
+        Minigames: "Playing",
+        Puzzle: "Solving",
+        Escape: "Escaping",
+        Parkour: "Parkouring",
+        "Cool Parkour": "Parkouring",
+        "Two Player Parkour": "Parkouring",
+        "Clutch Parkour": "Parkouring",
+        "Challenging Parkour": "Parkouring",
+        "Progressive Parkour": "Parkouring",
+        "Themed Parkour": "Parkouring",
+        Obby: "Parkouring",
+        Tower: "Climbing",
+        Roleplay: "Roleplaying",
+        Arena: "Battling",
+        Duels: "Duelling",
+        Shooting: "Shooting",
+        Survival: "Surviving",
+        Simulator: "Grinding",
+        Tycoon: "Building",
+        Clicker: "Clicking",
+        PvE: "Battling",
+        Building: "Building",
+        Horror: "Surviving",
+        "Lucky Block": "Battling",
+        Racing: "Racing",
+        Driving: "Driving",
+        "Cool Build": "Building",
+        Holiday: "Celebrating",
+        Adventure: "Adventuring",
+        Other: "Being mischievous"
       },
-      LV = {
-        leaderboard: {
-          1: ["right", "left"],
-          5: ["top", "left"]
-        },
-        square: {
-          1: []
-        },
-        skyscraper: {
-          2: []
-        }
+      KU = {
+        goalRush: "Playing",
+        heroesvbrainrots: "Battling",
+        hideseek: "Playing",
+        bingo: "Playing"
       };
-    class TV extends tV.e {
-      constructor() {
-        super(), this.name = "msn", this.currentlyShowingBannerPlacement = null, this.isCurrentlyClearingAllBanners = !1
+    class FU {
+      constructor(UU) {
+        this.discordSdk = UU, this.guildNameCache = {}, this.startTime = Date.now(), this.cachedAccessToken = null, this.activityUpdateId = 0
       }
       static async setup() {
-        return await ZV(), new TV
-      }
-      playVideoAd(VV, XV) {
-        this.playVideoOrRewarded("video", VV, VV)
-      }
-      playRewarded(VV, XV) {
-        this.playVideoOrRewarded("rewarded", VV, XV)
-      }
-      canShowBloxdAd(VV) {
-        for (const XV in LV)
-          if (VV.adId in LV[XV]) return !1;
-        return !0
-      }
-      async renderBanner(VV) {
-        if (null !== this.currentlyShowingBannerPlacement) return void console.log(`AD ${(0,fV.d)(VV)}: msn placement is already showing so not requesting`);
-        const XV = LV[VV.adType][VV.adId];
-        if ((0, IV.K)(XV)) return void console.warn(`AD ${(0,fV.d)(VV)}: no msn placement is configured for this bloxd placement so not showing any ad`);
-        const PV = [];
-        for (const tV of XV)
-          for (const VV of kV[tV])
-            if (VV.width <= window.innerWidth - 40 && VV.height <= window.innerHeight - 40) {
-              const XV = {
-                placement: tV,
-                width: VV.width,
-                height: VV.height
-              };
-              if (!PV.some((VV => nV(XV, VV)))) {
-                PV.push(XV);
-                break
-              }
-            } if (PV.length > 0) {
-          console.log(`AD ${(0,fV.d)(VV)}: Attempting to show msn units: `, PV);
-          const XV = PV.map((VV => `${VV.placement}:${VV.width}x${VV.height}`));
-          this.currentlyShowingBannerPlacement = {
-            placementId: (0, fV.d)(VV),
-            renderPromise: window.$msstart.showDisplayAdsAsync(XV).then((() => {
-              console.log(`AD ${(0,fV.d)(VV)}: Successfully request msn banner ad`)
-            })).catch((XV => {
-              console.log(`AD ${(0,fV.d)(VV)}: Error while requesting msn banner ad`, XV)
-            }))
-          }
-        } else console.warn(`AD ${(0,fV.d)(VV)}: couldn't find an msn unit that fit screen size`)
-      }
-      async clearBanner(VV) {
-        null !== this.currentlyShowingBannerPlacement && (0, fV.d)(VV) === this.currentlyShowingBannerPlacement.placementId && (console.log(`AD ${(0,fV.d)(VV)}: Attempting to clear msn banner ads for banner`, VV), await this.clearAllBannerAds())
-      }
-      async clearAllBannerAds() {
+        console.log("Setting up Discord SDK with client id", hU.b.discordClientID);
+        const UU = new qU.b(hU.b.discordClientID);
+        let oU = !1;
+        setTimeout((() => {
+          oU || (console.warn("Discord SDK took too long to initialize"), (0, MU.reloadBloxd)())
+        }), 15e3), await UU.ready(), oU = !0;
         try {
-          if (this.isCurrentlyClearingAllBanners) return;
-          this.isCurrentlyClearingAllBanners = !0, null !== this.currentlyShowingBannerPlacement && await this.currentlyShowingBannerPlacement.renderPromise, await window.$msstart.hideDisplayAdsAsync(), console.log("AD: Successfully cleared all msn banner ads")
-        } catch (VV) {
-          console.log("AD: Error while clearing all msn banner ads", VV)
-        } finally {
-          this.currentlyShowingBannerPlacement = null, this.isCurrentlyClearingAllBanners = !1
+          const {
+            enabled: oU
+          } = await UU.commands.encourageHardwareAcceleration();
+          oU || console.warn("Hardware acceleration not enabled in the Discord client")
+        } catch (RU) {
+          console.error("Failed to encourage hardware acceleration in the Discord client", RU)
+        }
+        const yU = new FU(UU);
+        return yU.isMobilePlatform() && (yU.applyDiscordSafeAreaNotch(), window.addEventListener("resize", (() => {
+          yU.applyDiscordSafeAreaNotch()
+        }))), yU
+      }
+      async updateActivityDescription(UU) {
+        const oU = ++this.activityUpdateId;
+        let yU, qU;
+        switch (UU) {
+          case "homePage":
+            yU = "Chilling in the Main Menu";
+            break;
+          case "inGame": {
+            const UU = await this.getInGameDescriptions();
+            yU = UU.primary, qU = UU.secondary;
+            break
+          }
+        }
+        oU === this.activityUpdateId && await this.discordSdk.commands.setActivity({
+          activity: {
+            type: CU.PLAYING,
+            details: yU,
+            state: qU,
+            assets: {
+              large_image: "icon",
+              large_text: yU
+            },
+            timestamps: {
+              start: this.startTime
+            }
+          }
+        }).catch((UU => {
+          console.error(`Failed to update Discord activity rich presence with description="${yU}":`, UU)
+        }))
+      }
+      async getInGameDescriptions() {
+        const UU = (0, ZU.d)(),
+          {
+            verb: oU,
+            title: yU
+          } = await this.getGameVerbAndTitle(UU.requestedGameNameWithVariation);
+        if ((0, ZU.g)(UU)) return {
+          primary: `${oU} in a Discord World`
+        };
+        const qU = `${oU} in ${yU}`;
+        return (0, VU.P)(UU.lobbyName) ? {
+          primary: qU
+        } : {
+          primary: qU,
+          secondary: `Lobby ${UU.lobbyName}`
         }
       }
-      playVideoOrRewarded(VV, XV, PV) {
-        const tV = XV => {
-          console.error(`AD: Error while playing MSN ${VV} ad: `, XV), document.getElementById("GenericVideoWrapper").style.display = "none", window.adCompleteSoResume(), PV()
+      async getGameVerbAndTitle(UU) {
+        var oU;
+        const yU = "Playing";
+        if ((0, VU.P)(UU)) return {
+          verb: yU,
+          title: "Bloxd"
         };
-        if (window.$msstart) {
-          console.log(`AD: Attempting to play MSN ${VV} ad`), document.getElementById("GenericVideoWrapper").style.display = "flex";
-          const PV = async () => {
-            try {
-              const PV = await window.$msstart.loadAdsAsync("rewarded" === VV),
-                tV = await window.$msstart.showAdsAsync(PV.instanceId);
-              this.clearAllBannerAds(), await tV.showAdsCompletedAsync, console.log(`AD: Successfully finished MSN ${VV} ad`), document.getElementById("GenericVideoWrapper").style.display = "none", window.adCompleteSoResume(), XV()
-            } catch (PV) {
-              tV(PV)
-            }
+        const qU = (0, nU.j)(UU);
+        var RU;
+        if (null !== qU) return {
+          verb: null !== (RU = KU[UU]) && void 0 !== RU ? RU : wU[qU.type],
+          title: await (0, DU.F)(kU.d.ENGLISH, qU.title)
+        };
+        const MU = await (0, PU.e)(UU);
+        return {
+          verb: null !== (oU = MU && wU[MU.gameCategory]) && void 0 !== oU ? oU : yU,
+          title: (null === MU || void 0 === MU ? void 0 : MU.name) || "a Custom World"
+        }
+      }
+      getCurrentChannelType() {
+        const {
+          channelId: UU,
+          guildId: oU
+        } = this.getCurrentChannelAndGuild();
+        return null !== oU ? RU.e.GUILD : null !== UU ? RU.e.DM : null
+      }
+      getRequiredScopeForCurrentChannel() {
+        const UU = this.getCurrentChannelType(),
+          oU = [pU.APPLICATION_COMMANDS, pU.IDENTIFY, pU.EMAIL, pU.GUILDS, pU.WRITE_ACTIVITIES];
+        switch (UU) {
+          case RU.e.DM:
+          case RU.e.GUILD:
+            return [...oU];
+          default:
+            throw new Error(`Unknown Discord channel type: ${UU}`)
+        }
+      }
+      getCurrentChannelAndGuild() {
+        const {
+          channelId: UU,
+          guildId: oU
+        } = this.discordSdk;
+        return {
+          channelId: null !== UU && void 0 !== UU ? UU : null,
+          guildId: null !== oU && void 0 !== oU ? oU : null
+        }
+      }
+      getInstanceId() {
+        return this.discordSdk.instanceId
+      }
+      async askDiscordUserForAuthorization() {
+        const UU = this.getRequiredScopeForCurrentChannel(),
+          {
+            code: oU
+          } = await this.discordSdk.commands.authorize({
+            client_id: hU.b.discordClientID,
+            response_type: "code",
+            state: "",
+            prompt: "none",
+            scope: UU
+          });
+        return oU
+      }
+      getCachedAccessToken() {
+        return this.cachedAccessToken
+      }
+      setCachedAccessToken(UU) {
+        this.cachedAccessToken = UU
+      }
+      registerGuild(UU, oU) {
+        this.guildNameCache[UU] = oU
+      }
+      async authenticate(UU) {
+        return this.discordSdk.commands.authenticate({
+          access_token: UU
+        }).then((UU => null !== UU))
+      }
+      async getUserLocale() {
+        try {
+          const {
+            locale: UU
+          } = await this.discordSdk.commands.userSettingsGetLocale();
+          return UU
+        } catch (UU) {
+          return console.error("Failed to get user locale from Discord:", UU.stack), null
+        }
+      }
+      async getChannelName(UU) {
+        return this.discordSdk.commands.getChannel({
+          channel_id: UU
+        }).then((UU => UU.name)).catch((UU => "Your Current Discord Chat"))
+      }
+      async getDiscordContextFromChannelId(UU) {
+        const oU = await this.getChannelName(UU);
+        return RU.g.from({
+          type: RU.e.DM,
+          channelId: UU,
+          channelName: oU
+        })
+      }
+      getDiscordContextFromGuildId(UU) {
+        const oU = this.guildNameCache[UU];
+        return (0, VU.P)(oU) ? null : RU.f.from({
+          type: RU.e.GUILD,
+          guildId: UU,
+          guildName: oU
+        })
+      }
+      async getCurrentDiscordContext() {
+        const {
+          channelId: UU,
+          guildId: oU
+        } = this.getCurrentChannelAndGuild();
+        return null !== oU ? this.getDiscordContextFromGuildId(oU) : null !== UU ? this.getDiscordContextFromChannelId(UU) : null
+      }
+      exit(UU) {
+        console.log("Exiting Discord Activity:", UU), this.discordSdk.close(mU.CLOSE_NORMAL, UU)
+      }
+      isMobilePlatform() {
+        return this.discordSdk.platform === qU.f.MOBILE
+      }
+      applyDiscordSafeAreaNotch() {
+        const UU = getComputedStyle(document.documentElement),
+          oU = (oU, yU) => {
+            const qU = parseFloat(UU.getPropertyValue(`--discord-safe-area-inset-${oU}`));
+            return isNaN(qU) || 0 === yU ? 0 : qU / yU * 100
           };
-          window.adStartSoPause(null, {
-            preventMovement: !0
-          }), PV()
-        } else tV(`AD: Can't play MSN ${VV} ad because sdk is not loaded`)
+        TU.e.set({
+          notchSize: {
+            top: oU("top", window.innerHeight),
+            right: Math.max(oU("right", window.innerWidth), 7),
+            bottom: 0,
+            left: oU("left", window.innerWidth)
+          }
+        })
       }
-    }
-
-    function wV(VV) {
-      let XV, PV;
-      switch (VV.placement) {
-        case "top":
-          XV = (window.innerWidth - VV.width) / 2, PV = bV;
-          break;
-        case "right":
-          XV = window.innerWidth - VV.width - bV, PV = window.innerHeight / 2 - VV.height / 2 - 10;
-          break;
-        case "left":
-          XV = bV, PV = window.innerHeight / 2 - VV.height / 2 - 10
-      }
-      return {
-        x1: XV,
-        y1: PV,
-        x2: XV + VV.width,
-        y2: PV + VV.height
-      }
-    }
-
-    function nV(VV, XV) {
-      const PV = wV(VV),
-        tV = wV(XV);
-      return !(PV.x2 <= tV.x1 || tV.x2 <= PV.x1 || PV.y2 <= tV.y1 || tV.y2 <= PV.y1)
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

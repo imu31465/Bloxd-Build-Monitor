@@ -1,246 +1,426 @@
 export const id = 130;
-export const ids = [130, 131];
+export const ids = [130, 135];
 export const modules = {
-  6433: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => IV,
-      d: () => fV
-    });
-    var tV = PV(1351),
-      pV = PV(1786);
-    async function fV(VV, XV) {
-      try {
-        return await pV.e.getGame(VV, XV, !0)
-      } catch (PV) {
-        if ((0, pV.g)(PV)) throw PV;
-        return console.error("Failed to get game, asking again", PV), await pV.e.getGame(VV, XV, !0)
-      }
-    }
-    async function IV(VV) {
-      const XV = await fetch(`${tV.clientSideServerUrls.s3Url}/${VV}`, {
-        headers: {
-          Accept: "application/json"
+  6454: (UU, oU, yU) => {
+    var qU = yU(6458);
+
+    function RU() {}
+
+    function DU() {}
+    DU.resetWarningCache = RU, UU.exports = function() {
+      function UU(UU, oU, yU, RU, DU, VU) {
+        if (VU !== qU) {
+          var kU = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw kU.name = "Invariant Violation", kU
         }
-      });
-      if (404 === XV.status || 403 === XV.status) return null;
-      if (!XV.ok) throw new Error(`Failed to download the texture pack (${XV.status})`);
-      return await XV.json()
-    }
-  },
-  10746: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => bV,
-      f: () => gV,
-      g: () => jV,
-      h: () => cV,
-      l: () => kV
-    });
-    var tV = PV(185),
-      pV = PV(1403),
-      fV = PV(2156);
-    const IV = 5e3;
-
-    function SV(VV) {
-      return VV.code !== tV.m.REQUEST_TO_MATCHMAKING || !0 === VV.debugResult.iV ? null : void 0 !== VV.debugResult.error ? (0, fV.d)(VV.debugResult.error) ? "unreachable" : null : VV.message === tV.o ? "noServer" : null
-    }
-
-    function gV(VV, XV) {
-      return pV.b.errorWithCode(VV, tV.m.REQUEST_TO_MATCHMAKING, {
-        severity: "low",
-        ...void 0 !== XV && Number.isFinite(XV) ? {
-          retryAfterMs: XV
-        } : {}
-      })
-    }
-
-    function jV(VV) {
-      return pV.b.errorWithCode(String(VV), tV.m.REQUEST_TO_MATCHMAKING, {
-        error: VV,
-        severity: "medium"
-      })
-    }
-    const ZV = new WeakSet;
-
-    function cV(VV) {
-      ZV.add(VV)
-    }
-    class bV {
-      constructor(VV, XV) {
-        this.joinSignal = VV, this.onWaiting = XV, this.deadline = null, this.transientDeadline = null, this.restartWaits = 0, this.transientWaits = 0, this.shownWaiting = !1, ZV.has(VV) && (this.deadline = performance.now(), this.transientDeadline = this.deadline)
       }
-      async waitToAskAgain(VV) {
-        let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        if (this.joinSignal.aborted) return "left";
-        const PV = function(VV, XV) {
-            let PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-            const tV = Math.min(Math.max(VV * 2 ** XV, 2e3), 15e3);
-            return Math.round(tV * (.75 + .5 * PV()))
-          }(VV, null === XV ? this.restartWaits : this.transientWaits),
-          tV = performance.now();
-        let pV;
-        return null === XV ? (this.deadline ??= tV + 18e4, pV = this.deadline) : (this.transientDeadline ??= XV + 6e4, pV = this.transientDeadline), tV + PV > pV ? "over" : (null === XV ? (this.restartWaits++, this.shownWaiting = !0, this.onWaiting(!0)) : this.transientWaits++, await
-          function(VV, XV) {
-            if (XV.aborted) return Promise.resolve(!1);
-            return new Promise((PV => {
-              const tV = () => {
-                  clearTimeout(pV), PV(!1)
-                },
-                pV = setTimeout((() => {
-                  XV.removeEventListener("abort", tV), PV(!0)
-                }), VV);
-              XV.addEventListener("abort", tV, {
-                once: !0
-              })
-            }))
-          }(PV, this.joinSignal) ? "again" : "left")
-      }
-      placed() {
-        this.shownWaiting && this.onWaiting(!1)
-      }
-    }
-    async function kV(VV, XV, PV) {
-      let tV = VV,
-        fV = !1;
-      for (;;) {
-        var gV;
-        if (!tV.result.isError()) return PV.placed(), tV;
-        const VV = tV.result.asError(),
-          {
-            retryAfterMs: jV,
-            ...ZV
-          } = VV.debugResult,
-          cV = void 0 === jV ? SV(VV) : null;
-        if (void 0 === jV && null === cV) return tV;
-        const bV = await PV.waitToAskAgain(null !== jV && void 0 !== jV ? jV : IV, null === cV ? null : null !== (gV = tV.askedAt) && void 0 !== gV ? gV : tV.at);
-        if ("left" === bV) return null;
-        if ("over" === bV) {
-          if (null !== cV && !fV) return tV;
-          return {
-            result: pV.b.errorWithCode(VV.message, VV.code, {
-              ...ZV,
-              serverWaitEnded: !0
-            }),
-            at: tV.at,
-            askedAt: tV.askedAt
-          }
-        }
-        fV ||= null !== cV, tV = await XV("unreachable" === cV)
-      }
-    }
-  },
-  44150: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      gamePackSource: () => pV
-    });
-    var tV = PV(6433);
 
-    function pV(VV) {
-      return {
-        packKey: async XV => (await (0, tV.d)(VV, XV)).customTexturePackKey,
-        fetchPack: tV.c
+      function oU() {
+        return UU
       }
-    }
-  },
-  56337: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      fetchGuestContext: () => LV,
-      guestJoinTarget: () => UV,
-      guestJoinWithPack: () => wV,
-      guestPackForGame: () => TV,
-      invalidateGuestTrafficCode: () => YV
-    });
-    var tV = PV(1403),
-      pV = PV(1351),
-      fV = PV(1786),
-      IV = PV(112),
-      SV = PV(39352),
-      gV = PV(10746),
-      jV = PV(1272),
-      ZV = PV(38995),
-      cV = PV(44150),
-      bV = PV(44e3);
-
-    function kV() {
-      if (IV.featureFlags.useTurnstile) throw new ZV.TurnstilePageError
-    }
-
-    function LV() {
-      return (0, jV.fetchAnonymousUserContext)(!0).catch((VV => (console.warn("the guest context didn't load", VV), null)))
-    }
-    async function TV(VV, XV, PV, tV) {
-      try {
-        const pV = await PV;
-        if (null === pV) return void console.warn(`the texture pack step for ${VV} has no guest context: the pack in play stays`);
-        await XV.packForGame(VV, (0, cV.gamePackSource)(pV), tV)
-      } catch (pV) {
-        console.warn(`the texture pack step for ${VV} failed: the pack in play stays`, pV)
-      }
-    }
-    async function wV(VV, XV, PV, tV) {
-      kV();
-      const pV = LV();
-      return await PV(((XV, PV) => TV(VV, XV, pV, PV))), UV(VV, XV, tV(), await pV)
-    }
-    let nV = null,
-      eV = null;
-    async function sV() {
-      if ((null === nV || nV.hasExpired()) && (eV ??= (0, jV.fetchAnonymousUserContext)(!0).then((VV => {
-          nV = VV
-        })).finally((() => {
-          eV = null
-        })), await eV), null === nV) throw new Error("no guest context to post as");
-      return nV.getMetricsCookies()
-    }
-    async function YV() {
-      var VV;
-      await (null === (VV = nV) || void 0 === VV ? void 0 : VV.invalidateTrafficCode())
-    }
-    async function UV(VV, XV, PV) {
-      let IV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-      kV();
-      const ZV = null !== IV && void 0 !== IV ? IV : await (0, jV.fetchAnonymousUserContext)(!0);
-      if (nV = ZV, ZV.isLoggedIn()) throw new Error("the shell's page joins as a guest only");
-      const cV = await async function(VV, XV, PV) {
-        const pV = async pV => {
-          const IV = performance.now();
-          let jV;
-          try {
-            const IV = await fV.e.matchmakePlayer(VV, XV, PV, (0, SV.c)(), pV);
-            jV = "gameServerHost" in IV ? tV.b.value(IV) : (0, gV.f)(IV.failReason)
-          } catch (cV) {
-            jV = (0, gV.g)(cV)
-          }
-          return {
-            result: jV,
-            at: performance.now(),
-            askedAt: IV
-          }
-        }, IV = new gV.b((new AbortController).signal, (() => {})), jV = await (0, gV.l)(await pV(!1), pV, IV);
-        if (!jV.result.isError()) return jV.result.getValue();
-        const ZV = jV.result.asError(),
-          {
-            error: cV
-          } = ZV.debugResult;
-        if (cV instanceof Error) throw cV;
-        if (void 0 !== cV) throw new Error(ZV.message);
-        throw new Error(`matchmaking refused: ${ZV.message}`)
-      }(ZV, XV, VV), LV = performance.now(), TV = pV.clientSideServerUrls.getServerWebSocketUrlFromServerUrl(cV.gameServerHost);
-      if (TV.isError()) throw new Error(`no socket URL for ${cV.gameServerHost}: ${TV.asError().message}`);
-      const wV = {
-        endpoint: TV.getValue(),
-        gameNameWithVariation: cV.gameNameWithVariation,
-        lobbyName: cV.lobbyName
+      UU.isRequired = UU;
+      var yU = {
+        array: UU,
+        bigint: UU,
+        bool: UU,
+        func: UU,
+        number: UU,
+        object: UU,
+        string: UU,
+        symbol: UU,
+        any: UU,
+        arrayOf: oU,
+        element: UU,
+        elementType: UU,
+        instanceOf: oU,
+        node: UU,
+        objectOf: oU,
+        oneOf: oU,
+        oneOfType: oU,
+        shape: oU,
+        exact: oU,
+        checkPropTypes: DU,
+        resetWarningCache: RU
       };
-      return {
-        target: {
-          ...await (0, bV.f)(ZV, wV, PV, !1),
-          postCookies: sV
-        },
-        matchedAt: LV,
-        freshMs: bV.e
+      return yU.PropTypes = yU, yU
+    }
+  },
+  6446: (UU, oU, yU) => {
+    UU.exports = yU(6454)()
+  },
+  6458: UU => {
+    UU.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  },
+  6527: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => nU,
+      e: () => ZU
+    });
+    var qU = yU(68),
+      RU = yU(1799),
+      DU = yU(1440),
+      VU = yU(99),
+      kU = yU(4972),
+      MU = yU(1548);
+
+    function ZU() {
+      return !(0, VU.isMobile)()
+    }
+
+    function nU(UU) {
+      let {
+        disabled: oU,
+        openFolderPicker: yU,
+        onFiles: VU
+      } = UU;
+      const {
+        t: nU
+      } = (0, DU.J)(), TU = (0, qU.useRef)(null);
+      return (0, MU.jsxs)("div", {
+        className: "PackPickButtons",
+        "data-pad-mouse-only": !0,
+        children: [(0, MU.jsx)("input", {
+          ref: TU,
+          type: "file",
+          accept: ".zip,application/zip",
+          hidden: !0,
+          onChange: function(UU) {
+            const oU = Array.from(UU.target.files);
+            UU.target.value = "", VU(oU)
+          }
+        }), ZU() && (0, MU.jsx)(RU.e, {
+          disabled: oU,
+          onClick: yU,
+          children: nU("general:chooseFolder")
+        }), (0, MU.jsx)(RU.e, {
+          disabled: oU,
+          onClick: () => {
+            (0, kU.f)(TU.current)
+          },
+          children: nU("general:chooseZip")
+        })]
+      })
+    }
+  },
+  6519: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => kU,
+      g: () => VU,
+      j: () => DU
+    });
+    var qU = yU(4459);
+    const RU = [UU => UU.strict ? "strict" : "nonStrict", UU => UU.program];
+
+    function DU(UU, oU) {
+      let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const qU = {};
+      for (const RU in yU) qU[RU] = `\0${RU}\0`;
+      return UU(oU, qU).replace(/\0(\w+)\0/g, ((UU, oU) => yU[oU]))
+    }
+
+    function VU(UU) {
+      return null === UU.file ? null : UU.line > 0 ? `${UU.file}:${UU.line}` : UU.file
+    }
+
+    function kU(UU) {
+      const oU = new Map(UU.map((UU => [MU(UU).join("."), UU])));
+      if (0 === oU.size) return [];
+      const yU = nU([...oU.values()]);
+      return 0 === yU[0].length ? [] : yU
+    }
+
+    function MU(UU) {
+      return RU.map((oU => oU(UU)))
+    }
+    const ZU = RU.map((UU => new Set(qU.g.map(UU)).size));
+
+    function nU(UU) {
+      const oU = RU.map((oU => new Set(UU.map(oU)))),
+        yU = oU.reduce(((UU, oU) => UU * oU.size), 1),
+        qU = oU.every(((UU, oU) => 1 === UU.size || UU.size === ZU[oU]));
+      if (yU === UU.length && qU) return [RU.filter(((UU, yU) => 1 === oU[yU].size)).map((oU => oU(UU[0])))];
+      let DU = null;
+      for (let VU = 0; VU < RU.length; VU++) {
+        if (1 === oU[VU].size) continue;
+        const yU = TU(UU, RU[VU]).flatMap(nU);
+        (null === DU || yU.length < DU.length) && (DU = yU)
       }
+      return DU
+    }
+
+    function TU(UU, oU) {
+      const yU = new Map;
+      for (const RU of UU) {
+        var qU;
+        const UU = oU(RU);
+        yU.set(UU, [...null !== (qU = yU.get(UU)) && void 0 !== qU ? qU : [], RU])
+      }
+      return [...yU.values()]
+    }
+  },
+  8089: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      ShaderPackPublishForm: () => FU
+    });
+    var qU = yU(68),
+      RU = yU(8060),
+      DU = yU(230),
+      VU = yU(4466),
+      kU = yU(1721),
+      MU = yU(1799),
+      ZU = yU(2028),
+      nU = yU(1369),
+      TU = yU(8095),
+      hU = yU(8102),
+      PU = yU(1860),
+      pU = yU(1440),
+      mU = yU(8114),
+      CU = yU(8146),
+      wU = yU(8055),
+      KU = yU(1548);
+
+    function FU(UU) {
+      var oU, yU, TU;
+      let {
+        existing: FU,
+        onPublished: lU
+      } = UU;
+      const {
+        t: rU
+      } = (0, pU.J)(), {
+        userContext: aU,
+        isUserContextUpdating: OU
+      } = (0, nU.c)(), [JU, GU] = (0, qU.useState)(null), [YU, QU] = (0, qU.useState)(0), [AU, HU] = (0, qU.useState)(null !== (oU = null === FU || void 0 === FU ? void 0 : FU.name) && void 0 !== oU ? oU : ""), bU = (0, qU.useRef)(AU), xU = (0, qU.useRef)(""), NU = UU => {
+        bU.current = UU, HU(UU)
+      }, [zU, vU] = (0, qU.useState)(null !== (yU = null === FU || void 0 === FU ? void 0 : FU.description) && void 0 !== yU ? yU : ""), tU = (0, qU.useRef)(zU), gU = (0, qU.useRef)(""), LU = UU => {
+        tU.current = UU, vU(UU)
+      }, [IU, BU] = (0, qU.useState)(!1), {
+        loading: jU,
+        error: SU,
+        setError: dU,
+        onFiles: uU
+      } = (0, hU.d)((async UU => {
+        const oU = await (0, mU.loadPageShaderPackCompiler)();
+        if (!oU) return void dU(rU("shaderPack:compilerUnavailable"));
+        const yU = await (0, CU.e)(oU, UU.files);
+        if (GU({
+            pack: UU,
+            validation: yU,
+            sourceBytes: (0, VU.B)(UU.files)
+          }), !FU) {
+          var qU;
+          if ("" !== bU.current.trim() && bU.current !== xU.current || (xU.current = (0, RU.X)(UU.manifest.name.trim(), RU.B), NU(xU.current)), "" === tU.current.trim() || tU.current === gU.current) gU.current = (0, RU.X)((null !== (qU = UU.manifest.description) && void 0 !== qU ? qU : "").trim(), RU.q), LU(gU.current);
+          QU((UU => UU + 1))
+        }
+      })), XU = !OU && !aU.isLoggedIn() && !DU.e.offlineMode, EU = AU.trim(), WU = EU.length < RU.E, cU = null !== JU && !1 !== (null === (TU = JU.validation) || void 0 === TU ? void 0 : TU.ok) && !jU && !WU && !XU && !OU;
+      return (0, KU.jsxs)("div", {
+        className: "ShaderPackPublishForm",
+        children: [(0, KU.jsx)("p", {
+          className: "ShaderPackPublishIntro",
+          children: FU ? rU("shaderPackListing:uploadIntro", {
+            minutes: String(RU.I / 6e4)
+          }) : rU("shaderPackListing:publishIntro")
+        }), (0, KU.jsx)(sU, {}), XU && (0, KU.jsx)("div", {
+          className: "ShaderPackPublishNote Warning",
+          children: rU("shaderPackListing:publishNeedsLogin")
+        }), (0, KU.jsx)(hU.b, {
+          busy: jU,
+          disabled: jU || IU,
+          onFiles: UU => {
+            GU(null), uU(UU)
+          }
+        }), JU && (0, KU.jsxs)("div", {
+          className: "ShaderPackPublishSummary",
+          children: [(0, KU.jsx)("div", {
+            className: "ShaderPackPublishPackName",
+            children: JU.pack.manifest.name
+          }), (0, KU.jsxs)("div", {
+            className: "ShaderPackPublishPackSize",
+            children: [rU("shaderPackListing:sizeValue", {
+              kilobytes: String((0, wU.M)(JU.sourceBytes))
+            }), " \xb7", " ", rU("shaderPackListing:filesValue", {
+              files: String(JU.pack.files.length)
+            })]
+          }), (0, KU.jsx)(eU, {
+            picked: JU
+          })]
+        }), !FU && (0, KU.jsxs)(KU.Fragment, {
+          children: [(0, KU.jsxs)("label", {
+            className: "ShaderPackPublishField",
+            children: [(0, KU.jsx)("span", {
+              children: rU("general:name")
+            }), (0, KU.jsx)(ZU.d, {
+              className: "ShaderPackPublishInput",
+              defaultValue: AU,
+              maxLength: RU.B,
+              onValueChange: NU
+            }, YU), JU && WU && (0, KU.jsx)("span", {
+              className: "ShaderPackPublishHint",
+              children: rU("shaderPackListing:nameTooShort", {
+                min: String(RU.E)
+              })
+            })]
+          }), (0, KU.jsxs)("label", {
+            className: "ShaderPackPublishField",
+            children: [(0, KU.jsx)("span", {
+              children: rU("general:description")
+            }), (0, KU.jsx)(ZU.d, {
+              className: "ShaderPackPublishInput ShaderPackPublishDescription",
+              defaultValue: zU,
+              maxLength: RU.q,
+              onValueChange: LU,
+              useTextarea: !0
+            }, YU)]
+          })]
+        }), SU && (0, KU.jsx)("div", {
+          className: "ShaderPackPublishNote Error",
+          children: SU
+        }), (0, KU.jsxs)(MU.l, {
+          className: "ShaderPackPublishButton",
+          disabled: !cU,
+          loading: IU,
+          onClick: () => {
+            !async function() {
+              var UU;
+              if (!JU) return;
+              const {
+                name: oU,
+                description: yU
+              } = null !== FU && void 0 !== FU ? FU : {
+                name: EU,
+                description: zU.trim()
+              }, qU = {
+                packId: null !== (UU = null === FU || void 0 === FU ? void 0 : FU.packId) && void 0 !== UU ? UU : null,
+                name: oU,
+                description: yU,
+                apiVersion: JU.pack.manifest.apiVersion,
+                files: (0, VU.A)(JU.pack.files),
+                keepCircleShadows: !0 === JU.pack.manifest.keepCircleShadows
+              };
+              if ((new TextEncoder).encode(JSON.stringify(qU)).byteLength > 1024 * RU.T) dU(rU("shaderPackListing:publishTooBig", {
+                kilobytes: String(RU.T)
+              }));
+              else {
+                BU(!0), dU(null);
+                try {
+                  lU(await PU.b.publishShaderPack(aU, qU))
+                } catch (DU) {
+                  console.error("Failed to publish the shader pack", DU), dU((0, wU.y)(DU, rU, "shaderPackListing:publishFailed"))
+                } finally {
+                  BU(!1)
+                }
+              }
+            }()
+          },
+          children: [(0, KU.jsx)(kU.c, {
+            name: "upload"
+          }), " ", rU(FU ? "shaderPackListing:uploadButton" : "shaderPackListing:publishButton")]
+        })]
+      })
+    }
+
+    function eU(UU) {
+      let {
+        picked: oU
+      } = UU;
+      const {
+        t: yU
+      } = (0, pU.J)(), {
+        validation: qU
+      } = oU;
+      return null === qU ? (0, KU.jsx)("div", {
+        className: "ShaderPackPublishNote",
+        children: yU("shaderPackListing:publishUnchecked")
+      }) : qU.ok ? (0, KU.jsxs)(KU.Fragment, {
+        children: [(0, KU.jsxs)("div", {
+          className: "ShaderPackPublishNote Ready",
+          children: [(0, KU.jsx)(kU.c, {
+            name: "circle-check"
+          }), " ", yU("shaderPackListing:publishReady")]
+        }), qU.offInStrict.length > 0 && (0, KU.jsxs)(KU.Fragment, {
+          children: [(0, KU.jsxs)("div", {
+            className: "ShaderPackPublishNote Warning",
+            children: [(0, KU.jsx)(kU.c, {
+              name: "triangle-exclamation"
+            }), " ", yU("shaderPack:offInStrict")]
+          }), (0, KU.jsx)(TU.c, {
+            diagnostics: qU.offInStrict,
+            t: yU
+          })]
+        })]
+      }) : (0, KU.jsxs)(KU.Fragment, {
+        children: [(0, KU.jsxs)("div", {
+          className: "ShaderPackPublishNote Error",
+          children: [(0, KU.jsx)(kU.c, {
+            name: "triangle-exclamation"
+          }), " ", yU("shaderPackListing:publishHasErrors")]
+        }), (0, KU.jsx)(TU.c, {
+          diagnostics: qU.errors,
+          more: qU.moreErrors,
+          t: yU
+        })]
+      })
+    }
+    const lU = "\0";
+
+    function sU() {
+      const {
+        t: UU
+      } = (0, pU.J)(), [oU, yU] = UU("shaderPackListing:bloxdhubHelp", {
+        site: lU
+      }).split(lU);
+      return (0, KU.jsxs)("p", {
+        className: "ShaderPackPublishIntro",
+        children: [oU, (0, KU.jsx)("a", {
+          className: "ShaderPackPublishLink",
+          href: RU.g,
+          target: "_blank",
+          rel: "noopener noreferrer",
+          children: RU.c
+        }), yU]
+      })
+    }
+  },
+  8085: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      default: () => nU
+    });
+    var qU = yU(1870),
+      RU = yU(1799),
+      DU = yU(1440),
+      VU = yU(8089),
+      kU = yU(8066),
+      MU = yU(8055),
+      ZU = yU(1548);
+
+    function nU() {
+      const {
+        t: UU
+      } = (0, DU.J)(), oU = (0, qU.useNavigatePreserveSearch)();
+      return (0, kU.e)(), (0, ZU.jsxs)("div", {
+        className: "ShaderPackPublishPage AnimFadeIn",
+        children: [(0, ZU.jsx)("div", {
+          className: "ShaderPackPublishBack",
+          children: (0, ZU.jsx)(RU.c, {
+            onClick: () => {
+              oU(MU.Q)
+            },
+            children: UU("shaderPackListing:backToPacks")
+          })
+        }), (0, ZU.jsx)("h1", {
+          className: "ShaderPackPublishTitle",
+          children: UU("shaderPackListing:publishTitle")
+        }), (0, ZU.jsx)(VU.ShaderPackPublishForm, {
+          existing: null,
+          onPublished: UU => {
+            oU((0, MU.W)(UU.packId), {
+              replace: !0
+            })
+          }
+        })]
+      })
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

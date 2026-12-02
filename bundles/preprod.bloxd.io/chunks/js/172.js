@@ -1,84 +1,109 @@
 export const id = 172;
 export const ids = [172];
 export const modules = {
-  8242: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      AditudeSdkAdaptor: () => IV
+  8226: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      AdinPlaySdkAdaptor: () => nU
     });
-    var tV = PV(1553),
-      pV = PV(1319);
-    const fV = {
-      video: "pb-slot-interstitial-video",
-      rewarded: "pb-slot-rewarded-video"
-    };
-    class IV extends tV.e {
+    var qU = yU(1659),
+      RU = yU(1421),
+      DU = yU(259),
+      VU = yU(4608),
+      kU = yU(4613);
+
+    function MU(UU) {
+      let oU = 0;
+      UU("addEventListener", 2, ((UU, yU) => {
+        if (!yU) return void console.warn("TCF CMP couldn't report a consent event, so our consent defaults stand");
+        !1 === UU.gdprApplies && (0, VU.noteNoGdprChoiceComing)();
+        const qU = function(UU) {
+          const oU = "useractioncomplete" === UU.eventStatus || "tcloaded" === UU.eventStatus && !!UU.tcString;
+          return UU.gdprApplies && oU ? kU.d.every((oU => !0 === UU.purpose.consents[oU])) : null
+        }(UU);
+        if (null === qU) return;
+        const RU = ++oU;
+        if (!qU) return void(0, VU.updateAnalyticsConsent)(!1);
+        const DU = window.__tcfapi;
+        DU ? DU("getNonIABVendorConsents", 2, ((UU, yU) => {
+          var qU;
+          RU === oU && (0, VU.updateAnalyticsConsent)(yU && !0 === (null === (qU = UU.nonIabVendorConsents) || void 0 === qU ? void 0 : qU[5]))
+        })) : console.warn("TCF CMP reported a choice but its __tcfapi is gone, so our consent defaults stand")
+      }))
+    }
+    const ZU = ["CN", "VN", "IN", "PK", "ID", "EG", "BD", "SV", "DZ", "EC", "VE", "UA", "MA", "LK", "NG", "BO", "KE", "TN", "RU", "NP", "IQ", "MM", "HN", "UY", "JO", "PY", "PS", "ET", "GH", "JM", "CM", "AS", "SY", "BY", "AO", "MN", "GY", "LB", "MV", "BW", "UG"];
+    class nU extends qU.d {
       constructor() {
-        super(), this.name = "aditude"
+        super(), this.name = "adinplay", this.bannerAutoRefresh = "disableable", this.noAdCountries = ZU
       }
       static async setup() {
-        return window.tude = window.tude || {
-          cmd: []
-        }, await (0, pV.e)("https://edge.aditude.io/site/bloxd-Jf9xJheMSn/bloxd-longform/bloxd.io/prod/load.js"), new IV
+        return (0, DU.canonicaliseZonesWhenIdle)(ZU), (0, VU.setUpGtag)({
+            tcfCmp: !0
+          }), await (0, RU.c)("https://api.adinplay.com/libs/aiptag/pub/RBN/bloxd.io/tag.min.js"),
+          function() {
+            if (window.__tcfapi) return void MU(window.__tcfapi);
+            let UU = 0;
+            const oU = window.setInterval((() => {
+              UU++;
+              const yU = window.__tcfapi;
+              yU ? (window.clearInterval(oU), MU(yU)) : UU >= 150 && window.clearInterval(oU)
+            }), 200)
+          }(), new nU
       }
-      playVideoAd(VV, XV) {
-        this.playVideoOrRewarded("video", VV, VV)
+      playRewarded(UU, oU) {
+        if ("undefined" !== typeof window.aiptag.adplayer) {
+          console.log("AD: Requesting AdInPlay preroll ad for rewarded placement");
+          const yU = "video_reward";
+          window.aiptag.cmd.player.push((function() {
+            window.aiptag.adplayer.startPreRoll({
+              alias: yU
+            })
+          })), window.adStartSoPause(UU, {
+            onFailCb: oU
+          })
+        } else console.log("AD: AIP ad lib not loaded, no rewarded ad playing"), oU()
       }
-      playRewarded(VV, XV) {
-        this.playVideoOrRewarded("rewarded", VV, XV)
+      playVideoAd(UU, oU) {
+        "undefined" !== typeof window.aiptag.adplayer ? (console.log("AD: Requesting AdInPlay video ad" + (oU ? ` (alias: ${oU})` : "")), window.aiptag.cmd.player.push((function() {
+          window.aiptag.adplayer.startPreRoll({
+            alias: oU
+          })
+        })), window.adStartSoPause(UU)) : (UU(), console.error("AIP ad lib not loaded, no ad playing"))
       }
-      renderBanner(VV) {
-        const XV = this.getBaseDivId(VV.adId, VV.width, VV.height);
-        window.tude.cmd.push((function() {
-          window.tude.refreshAdsViaDivMappings([{
-            divId: VV.divId,
-            baseDivId: XV
-          }])
+      willRequestBanner() {
+        return "undefined" !== typeof window.aiptag.adplayer
+      }
+      renderBanner(UU) {
+        if (!this.willRequestBanner()) return void console.log("AD: User has adblock, not requesting new banners");
+        const {
+          divId: oU,
+          alias: yU
+        } = UU;
+        window.aiptag.cmd.display.push((function() {
+          window.aipDisplayTag.display({
+            adUnitName: oU,
+            alias: yU
+          })
+        })), console.log("AD: Requested aip banner", document.getElementById(UU.divId), yU ? `(alias: ${yU})` : "")
+      }
+      clearBanner(UU) {
+        "undefined" !== typeof window.aiptag.adplayer ? (window.aiptag.cmd.display.push((function() {
+          window.aipDisplayTag.destroy(UU.divId)
+        })), console.log(`AD: Clearing aip banner ad ${UU.divId}`)) : console.log("AD: User has adblock, not requesting new banners")
+      }
+      setBannerAutoRefreshEnabled(UU, oU) {
+        window.aiptag.cmd.display.push((function() {
+          window.aipDisplayTag.setAutoRefresh(UU.divId, oU)
         }))
       }
-      getBaseDivId(VV, XV, PV) {
-        return `pb-slot-bloxdio-${XV}-${PV}${VV>1?`-${VV}`:""}`
-      }
-      playVideoOrRewarded(VV, XV, PV) {
-        var tV;
-        let pV = !1;
-        const IV = () => {
-            document.getElementById("GenericVideoWrapper").style.display = "none", pV = !0
-          },
-          SV = (VV, XV) => {
-            console.error(`AD: Error while playing Aditude video ad: ${VV}:`, XV), IV(), PV()
-          };
-        if (console.log(`AD: Requesting Aditude ${VV} ad`), void 0 === (null === (tV = window.tude) || void 0 === tV ? void 0 : tV.requestInstreamPlayer)) return console.log(`AD: Aditude ad lib not loaded, no ${VV} ad playing`), void SV("Aditude ad lib not loaded", null);
-        document.getElementById("GenericVideoWrapper").style.display = "flex", document.getElementById("GenericVideoInner").classList.add("AditudeVideo"), window.tude.cmd.push((function() {
-          console.log("AD: Inside Aditude window.tude.cmd.push");
-          try {
-            window.tude.requestInstreamPlayer({
-              code: fV[VV],
-              divId: "GenericVideoInner",
-              mode: "adOnly"
-            }).then((PV => {
-              console.log("AD: Inside Aditude window.tude.requestInstreamPlayer.then"), PV.on("playerClose", ((PV, tV) => {
-                console.log("AD: Inside Aditude player.on playerClose"), console.log(`AD: Successfully finished Aditude ${VV} ad`), IV(), XV()
-              })).on("adPrefetchError", ((VV, XV) => {
-                console.log("AD: Inside Aditude player.on adPrefetchError"), SV("Prefetch error", XV)
-              })).on("adError", ((VV, XV) => {
-                console.log("AD: Inside Aditude player.on adError"), SV("Generic error", XV)
-              }));
-              const tV = VV => {
-                setTimeout((() => {
-                  pV || PV.setVideoVolume(.5)
-                }), VV)
-              };
-              tV(500), tV(1e3), tV(1500), tV(2e3)
-            })).catch((VV => {
-              SV("Error occurred while requesting instream player", VV)
-            }))
-          } catch (PV) {
-            SV("Failed to request instream player", PV)
-          }
+      newPageSession() {
+        console.log("AD: Requesting new page session"), window.aiptag.cmd.display.push((function() {
+          window.__VM.push((function(UU, oU) {
+            oU.Instances.pageManager.newPageSession(!1)
+          }))
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

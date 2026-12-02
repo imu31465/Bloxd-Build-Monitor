@@ -1,105 +1,776 @@
 export const id = 665;
 export const ids = [665];
 export const modules = {
-  55789: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => IV
+  56305: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      ReadExrDataAsync: () => To,
+      _ExrTextureLoader: () => no
     });
-    var tV = PV(43189);
-    const pV = "clipPlaneVertex",
-      fV = "#ifdef CLIPPLANE\nfClipDistance=dot(worldPos,vClipPlane);\n#endif\n#ifdef CLIPPLANE2\nfClipDistance2=dot(worldPos,vClipPlane2);\n#endif\n#ifdef CLIPPLANE3\nfClipDistance3=dot(worldPos,vClipPlane3);\n#endif\n#ifdef CLIPPLANE4\nfClipDistance4=dot(worldPos,vClipPlane4);\n#endif\n#ifdef CLIPPLANE5\nfClipDistance5=dot(worldPos,vClipPlane5);\n#endif\n#ifdef CLIPPLANE6\nfClipDistance6=dot(worldPos,vClipPlane6);\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
+    var qU = yU(41680),
+      RU = yU(40012),
+      DU = yU(43452);
+    const VU = 4,
+      kU = 4,
+      MU = 1,
+      ZU = 2,
+      nU = 8,
+      TU = 65536,
+      hU = TU >> 3,
+      PU = 14,
+      pU = 65537,
+      mU = 1 << PU,
+      CU = mU - 1,
+      wU = 59,
+      KU = 63,
+      FU = 2 + KU - wU;
+    var eU, lU;
+
+    function sU(UU, oU) {
+      const yU = new Uint8Array(UU);
+      let qU = 0;
+      for (; 0 != yU[oU.value + qU];) qU += 1;
+      const RU = (new TextDecoder).decode(yU.slice(oU.value, oU.value + qU));
+      return oU.value = oU.value + qU + 1, RU
     }
-  },
-  55704: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => IV
-    });
-    var tV = PV(43189);
-    const pV = "clipPlaneVertexDeclaration",
-      fV = "#ifdef CLIPPLANE\nuniform vec4 vClipPlane;varying float fClipDistance;\n#endif\n#ifdef CLIPPLANE2\nuniform vec4 vClipPlane2;varying float fClipDistance2;\n#endif\n#ifdef CLIPPLANE3\nuniform vec4 vClipPlane3;varying float fClipDistance3;\n#endif\n#ifdef CLIPPLANE4\nuniform vec4 vClipPlane4;varying float fClipDistance4;\n#endif\n#ifdef CLIPPLANE5\nuniform vec4 vClipPlane5;varying float fClipDistance5;\n#endif\n#ifdef CLIPPLANE6\nuniform vec4 vClipPlane6;varying float fClipDistance6;\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
+
+    function rU(UU, oU) {
+      const yU = UU.getInt32(oU.value, !0);
+      return oU.value += VU, yU
     }
-  },
-  55797: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => IV
-    });
-    var tV = PV(43189);
-    const pV = "fogVertex",
-      fV = "#ifdef FOG\nvFogDistance=(view*worldPos).xyz;\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
+
+    function aU(UU, oU) {
+      const yU = UU.getUint32(oU.value, !0);
+      return oU.value += VU, yU
     }
-  },
-  55706: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => IV
-    });
-    var tV = PV(43189);
-    const pV = "fogVertexDeclaration",
-      fV = "#ifdef FOG\nvarying vec3 vFogDistance;\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
+
+    function OU(UU, oU) {
+      const yU = UU.getUint8(oU.value);
+      return oU.value += MU, yU
     }
-  },
-  55734: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => IV
-    });
-    var tV = PV(43189);
-    const pV = "logDepthDeclaration",
-      fV = "#ifdef LOGARITHMICDEPTH\nuniform float logarithmicDepthConstant;varying float vFragmentDepth;\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
+
+    function JU(UU, oU) {
+      const yU = UU.getUint16(oU.value, !0);
+      return oU.value += ZU, yU
     }
-  },
-  55812: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => IV
-    });
-    var tV = PV(43189);
-    const pV = "logDepthVertex",
-      fV = "#ifdef LOGARITHMICDEPTH\nvFragmentDepth=1.0+gl_Position.w;gl_Position.z=log2(max(0.000001,vFragmentDepth))*logarithmicDepthConstant;\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
+
+    function GU(UU, oU) {
+      const yU = UU[oU.value];
+      return oU.value += MU, yU
     }
-  },
-  65933: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      particlesVertexShader: () => kV
-    });
-    var tV = PV(43189),
-      pV = PV(55704),
-      fV = PV(55706),
-      IV = PV(55734),
-      SV = PV(55789),
-      gV = PV(55797),
-      jV = PV(55812);
-    const ZV = "particlesVertexShader",
-      cV = "attribute vec3 position;attribute vec4 color;attribute float angle;attribute vec2 size;\n#ifdef ANIMATESHEET\nattribute float cellIndex;\n#endif\n#ifndef BILLBOARD\nattribute vec3 direction;\n#endif\n#ifdef BILLBOARDSTRETCHED\nattribute vec3 direction;\n#endif\n#ifdef RAMPGRADIENT\nattribute vec4 remapData;\n#endif\nattribute vec2 offset;uniform mat4 view;uniform mat4 projection;uniform vec2 translationPivot;\n#ifdef PREPASS\nuniform vec2 cameraInfo;\n#if defined(LOCAL) && defined(PREPASS_LOCAL_POSITION)\nuniform mat4 inverseEmitterWM;uniform vec3 geometryWorldOffset;\n#endif\n#ifdef PREPASS_POSITION\nvarying vec3 vGeometryPositionW;\n#endif\n#ifdef PREPASS_WORLD_NORMAL\nvarying vec3 vGeometryNormalW;\n#endif\n#ifdef PREPASS_NORMAL\nvarying vec3 vGeometryNormalV;\n#endif\n#ifdef PREPASS_LOCAL_POSITION\nvarying vec3 vPosition;\n#endif\n#ifdef PREPASS_DEPTH\nvarying vec3 vViewPos;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvarying float vNormViewDepth;\n#endif\n#endif\n#ifdef ANIMATESHEET\nuniform vec3 particlesInfos; \n#endif\nvarying vec2 vUV;varying vec4 vColor;\n#ifdef POSITIONW_AS_VARYING\nvarying vec3 vPositionW;\n#endif\n#ifdef RAMPGRADIENT\nvarying vec4 remapRanges;\n#endif\n#if defined(BILLBOARD) && !defined(BILLBOARDY) && !defined(BILLBOARDSTRETCHED)\nuniform mat4 invView;\n#endif\n#include<clipPlaneVertexDeclaration>\n#include<fogVertexDeclaration>\n#include<logDepthDeclaration>\n#ifdef BILLBOARD\nuniform vec3 eyePosition;\n#endif\nvec3 rotate(vec3 yaxis,vec3 rotatedCorner) {vec3 xaxis=normalize(cross(vec3(0.,1.0,0.),yaxis));vec3 zaxis=normalize(cross(yaxis,xaxis));vec3 row0=vec3(xaxis.x,xaxis.y,xaxis.z);vec3 row1=vec3(yaxis.x,yaxis.y,yaxis.z);vec3 row2=vec3(zaxis.x,zaxis.y,zaxis.z);mat3 rotMatrix= mat3(row0,row1,row2);vec3 alignedCorner=rotMatrix*rotatedCorner;return position+alignedCorner;}\n#ifdef BILLBOARDSTRETCHED\nvec3 rotateAlign(vec3 toCamera,vec3 rotatedCorner) {vec3 normalizedToCamera=normalize(toCamera);vec3 normalizedCrossDirToCamera=normalize(cross(normalize(direction),normalizedToCamera));vec3 row0=vec3(normalizedCrossDirToCamera.x,normalizedCrossDirToCamera.y,normalizedCrossDirToCamera.z);vec3 row2=vec3(normalizedToCamera.x,normalizedToCamera.y,normalizedToCamera.z);\n#ifdef BILLBOARDSTRETCHED_LOCAL\nvec3 row1=normalize(direction);\n#else\nvec3 crossProduct=normalize(cross(normalizedToCamera,normalizedCrossDirToCamera));vec3 row1=vec3(crossProduct.x,crossProduct.y,crossProduct.z);\n#endif\nmat3 rotMatrix= mat3(row0,row1,row2);vec3 alignedCorner=rotMatrix*rotatedCorner;return position+alignedCorner;}\nvec3 stretchedNormal(vec3 toCamera,vec3 stretchDirection) {vec3 normalizedToCamera=normalize(toCamera);vec3 normalizedCrossDirToCamera=normalize(cross(normalize(stretchDirection),normalizedToCamera));\n#ifdef BILLBOARDSTRETCHED_LOCAL\nvec3 row1=normalize(stretchDirection);\n#else\nvec3 row1=normalize(cross(normalizedToCamera,normalizedCrossDirToCamera));\n#endif\nreturn normalize(cross(normalizedCrossDirToCamera,row1));}\n#endif\n#define CUSTOM_VERTEX_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvec2 cornerPos;\n#ifndef POSITIONW_AS_VARYING\nvec3 vPositionW;\n#endif\n#ifdef PREPASS\nvec3 geometryNormalW;\n#endif\ncornerPos=(vec2(offset.x-0.5,offset.y -0.5)-translationPivot)*size;\n#ifdef BILLBOARD\nvec3 rotatedCorner;\n#ifdef BILLBOARDY\nrotatedCorner.x=cornerPos.x*cos(angle)-cornerPos.y*sin(angle);rotatedCorner.z=cornerPos.x*sin(angle)+cornerPos.y*cos(angle);rotatedCorner.y=0.;rotatedCorner.xz+=translationPivot;vec3 yaxis=position-eyePosition;yaxis.y=0.;vPositionW=rotate(normalize(yaxis),rotatedCorner);\n#ifdef PREPASS\ngeometryNormalW=normalize(yaxis);\n#endif\nvec3 viewPos=(view*vec4(vPositionW,1.0)).xyz;\n#elif defined(BILLBOARDSTRETCHED)\nrotatedCorner.x=cornerPos.x*cos(angle)-cornerPos.y*sin(angle);rotatedCorner.y=cornerPos.x*sin(angle)+cornerPos.y*cos(angle);rotatedCorner.z=0.;rotatedCorner.xy+=translationPivot;vec3 toCamera=position-eyePosition;vPositionW=rotateAlign(toCamera,rotatedCorner);\n#ifdef PREPASS\ngeometryNormalW=stretchedNormal(toCamera,direction);\n#endif\nvec3 viewPos=(view*vec4(vPositionW,1.0)).xyz;\n#else\nrotatedCorner.x=cornerPos.x*cos(angle)-cornerPos.y*sin(angle);rotatedCorner.y=cornerPos.x*sin(angle)+cornerPos.y*cos(angle);rotatedCorner.z=0.;rotatedCorner.xy+=translationPivot;vec3 viewPos=(view*vec4(position,1.0)).xyz+rotatedCorner;vPositionW=(invView*vec4(viewPos,1)).xyz;\n#ifdef PREPASS\ngeometryNormalW=normalize((invView*vec4(0.0,0.0,1.0,0.0)).xyz);\n#endif\n#endif\n#ifdef RAMPGRADIENT\nremapRanges=remapData;\n#endif\ngl_Position=projection*vec4(viewPos,1.0);\n#else\nvec3 rotatedCorner;rotatedCorner.x=cornerPos.x*cos(angle)-cornerPos.y*sin(angle);rotatedCorner.z=cornerPos.x*sin(angle)+cornerPos.y*cos(angle);rotatedCorner.y=0.;rotatedCorner.xz+=translationPivot;vec3 yaxis=normalize(direction);vPositionW=rotate(yaxis,rotatedCorner);\n#ifdef PREPASS\ngeometryNormalW=yaxis;\n#endif\ngl_Position=projection*view*vec4(vPositionW,1.0);\n#endif\nvColor=color;\n#ifdef ANIMATESHEET\nfloat rowOffset=floor(cellIndex*particlesInfos.z);float columnOffset=cellIndex-rowOffset/particlesInfos.z;vec2 uvScale=particlesInfos.xy;vec2 uvOffset=vec2(offset.x ,1.0-offset.y);vUV=(uvOffset+vec2(columnOffset,rowOffset))*uvScale;\n#else\nvUV=offset;\n#endif\n#if defined(CLIPPLANE) || defined(CLIPPLANE2) || defined(CLIPPLANE3) || defined(CLIPPLANE4) || defined(CLIPPLANE5) || defined(CLIPPLANE6) || defined(FOG)\nvec4 worldPos=vec4(vPositionW,1.0);\n#endif\n#include<clipPlaneVertex>\n#include<fogVertex>\n#include<logDepthVertex>\n#ifdef PREPASS\nvec4 geometryViewPosition=view*vec4(vPositionW,1.0);\n#if defined(PREPASS_NORMAL) || defined(PREPASS_WORLD_NORMAL)\nvec3 geometryNormalV=normalize((view*vec4(geometryNormalW,0.0)).xyz);vec3 geometryViewDirection=projection[3][3]==0.0 ? geometryViewPosition.xyz : vec3(0.0,0.0,geometryViewPosition.z);if (dot(geometryNormalV,geometryViewDirection)>0.0) {geometryNormalV=-geometryNormalV;geometryNormalW=-geometryNormalW;}\n#endif\n#ifdef PREPASS_POSITION\nvGeometryPositionW=vPositionW;\n#endif\n#ifdef PREPASS_WORLD_NORMAL\nvGeometryNormalW=normalize(geometryNormalW);\n#endif\n#ifdef PREPASS_NORMAL\nvGeometryNormalV=geometryNormalV;\n#endif\n#ifdef PREPASS_LOCAL_POSITION\n#ifdef LOCAL\nvec3 geometryRenderPosition=vPositionW;\n#if defined(BILLBOARD) && !defined(BILLBOARDY) && !defined(BILLBOARDSTRETCHED)\ngeometryRenderPosition=position+(invView*vec4(rotatedCorner,0.0)).xyz;\n#endif\nvPosition=(inverseEmitterWM*vec4(geometryRenderPosition-geometryWorldOffset,1.0)).xyz;\n#else\nvPosition=vPositionW;\n#endif\n#endif\n#ifdef PREPASS_DEPTH\nvViewPos=geometryViewPosition.xyz;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvNormViewDepth=(geometryViewPosition.z-cameraInfo.x)/(cameraInfo.y-cameraInfo.x);\n#endif\n#endif\n#define CUSTOM_VERTEX_MAIN_END\n}";
-    tV.d.ShadersStore[ZV] || (tV.d.ShadersStore[ZV] = cV);
-    const bV = [pV.b, fV.b, IV.d, SV.c, gV.b, jV.b];
-    for (const LV of bV) tV.d.IncludesShadersStore[LV.name] || (tV.d.IncludesShadersStore[LV.name] = LV.shader);
-    const kV = {
-      name: ZV,
-      shader: cV
+
+    function YU(UU, oU) {
+      let yU;
+      return yU = "getBigInt64" in DataView.prototype ? Number(UU.getBigInt64(oU.value, !0)) : UU.getUint32(oU.value + 4, !0) + Number(UU.getUint32(oU.value, !0) << 32), oU.value += nU, yU
+    }
+
+    function QU(UU, oU) {
+      const yU = UU.getFloat32(oU.value, !0);
+      return oU.value += kU, yU
+    }
+
+    function AU(UU, oU) {
+      return (0, DU.b)(JU(UU, oU))
+    }
+
+    function HU(UU, oU) {
+      return (0, DU.g)((0, RU.Clamp)(QU(UU, oU), -DU.f, DU.f))
+    }
+
+    function bU(UU, oU, yU, qU) {
+      switch (yU) {
+        case "string":
+        case "stringvector":
+        case "iccProfile":
+          return function(UU, oU, yU) {
+            const qU = (new TextDecoder).decode(new Uint8Array(UU).slice(oU.value, oU.value + yU));
+            return oU.value = oU.value + yU, qU
+          }(UU.buffer, oU, qU);
+        case "chlist":
+          return function(UU, oU, yU) {
+            const qU = oU.value,
+              RU = [];
+            for (; oU.value < qU + yU - 1;) {
+              const yU = sU(UU.buffer, oU),
+                qU = rU(UU, oU),
+                DU = OU(UU, oU);
+              oU.value += 3;
+              const VU = rU(UU, oU),
+                kU = rU(UU, oU);
+              RU.push({
+                name: yU,
+                pixelType: qU,
+                pLinear: DU,
+                xSampling: VU,
+                ySampling: kU
+              })
+            }
+            return oU.value += 1, RU
+          }(UU, oU, qU);
+        case "chromaticities":
+          return function(UU, oU) {
+            return {
+              redX: QU(UU, oU),
+              redY: QU(UU, oU),
+              greenX: QU(UU, oU),
+              greenY: QU(UU, oU),
+              blueX: QU(UU, oU),
+              blueY: QU(UU, oU),
+              whiteX: QU(UU, oU),
+              whiteY: QU(UU, oU)
+            }
+          }(UU, oU);
+        case "compression":
+          return function(UU, oU) {
+            return OU(UU, oU)
+          }(UU, oU);
+        case "box2i":
+          return function(UU, oU) {
+            return {
+              xMin: rU(UU, oU),
+              yMin: rU(UU, oU),
+              xMax: rU(UU, oU),
+              yMax: rU(UU, oU)
+            }
+          }(UU, oU);
+        case "lineOrder":
+          return function(UU, oU) {
+            const yU = OU(UU, oU);
+            return lU[yU]
+          }(UU, oU);
+        case "float":
+          return QU(UU, oU);
+        case "v2f":
+          return function(UU, oU) {
+            return [QU(UU, oU), QU(UU, oU)]
+          }(UU, oU);
+        case "v3f":
+          return function(UU, oU) {
+            return [QU(UU, oU), QU(UU, oU), QU(UU, oU)]
+          }(UU, oU);
+        case "int":
+          return rU(UU, oU);
+        case "rational":
+          return function(UU, oU) {
+            return [rU(UU, oU), aU(UU, oU)]
+          }(UU, oU);
+        case "timecode":
+          return function(UU, oU) {
+            return [aU(UU, oU), aU(UU, oU)]
+          }(UU, oU);
+        case "preview":
+          return oU.value += qU, "skipped";
+        default:
+          return void(oU.value += qU)
+      }
+    }
+
+    function xU(UU) {
+      for (let oU = 1; oU < UU.length; oU++) {
+        const yU = UU[oU - 1] + UU[oU] - 128;
+        UU[oU] = yU
+      }
+    }
+
+    function NU(UU, oU) {
+      let yU = 0,
+        qU = Math.floor((UU.length + 1) / 2),
+        RU = 0;
+      const DU = UU.length - 1;
+      for (; !(RU > DU) && (oU[RU++] = UU[yU++], !(RU > DU));) oU[RU++] = UU[qU++]
+    }! function(UU) {
+      UU[UU.NO_COMPRESSION = 0] = "NO_COMPRESSION", UU[UU.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", UU[UU.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", UU[UU.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", UU[UU.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", UU[UU.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
+    }(eU || (eU = {})),
+    function(UU) {
+      UU[UU.INCREASING_Y = 0] = "INCREASING_Y", UU[UU.DECREASING_Y = 1] = "DECREASING_Y"
+    }(lU || (lU = {}));
+    const zU = 20000630;
+
+    function vU(UU, oU) {
+      if (UU.getUint32(0, !0) != zU) throw new Error("Incorrect OpenEXR format");
+      const yU = UU.getUint8(4),
+        RU = UU.getUint8(5),
+        DU = {
+          singleTile: !!(2 & RU),
+          longName: !!(4 & RU),
+          deepFormat: !!(8 & RU),
+          multiPart: !!(16 & RU)
+        };
+      oU.value = 8;
+      const VU = {};
+      let kU = !0;
+      for (; kU;) {
+        const yU = sU(UU.buffer, oU);
+        if (yU) {
+          const RU = sU(UU.buffer, oU),
+            DU = bU(UU, oU, RU, aU(UU, oU));
+          void 0 === DU ? qU.d.Warn(`Unknown header attribute type ${RU}'.`) : VU[yU] = DU
+        } else kU = !1
+      }
+      if (0 != (-5 & RU)) throw new Error("Unsupported file format");
+      return {
+        version: yU,
+        spec: DU,
+        ...VU
+      }
+    }
+    const tU = 32768,
+      gU = 65535;
+
+    function LU(UU, oU, yU, qU, RU) {
+      for (; yU < UU;) oU = oU << 8 | GU(qU, RU), yU += 8;
+      return {
+        l: oU >> (yU -= UU) & (1 << UU) - 1,
+        c: oU,
+        lc: yU
+      }
+    }
+
+    function IU(UU, oU, yU, qU) {
+      return {
+        c: UU = UU << 8 | GU(yU, qU),
+        lc: oU += 8
+      }
+    }
+
+    function BU(UU, oU, yU, qU, RU, DU, VU, kU, MU) {
+      if (UU == oU) {
+        if (qU < 8) {
+          const UU = IU(yU, qU, RU, DU);
+          yU = UU.c, qU = UU.lc
+        }
+        let UU = yU >> (qU -= 8);
+        if (UU = new Uint8Array([UU])[0], kU.value + UU > MU) return null;
+        const oU = VU[kU.value - 1];
+        for (; UU-- > 0;) VU[kU.value++] = oU
+      } else {
+        if (!(kU.value < MU)) return null;
+        VU[kU.value++] = UU
+      }
+      return {
+        c: yU,
+        lc: qU
+      }
+    }
+    const jU = new Array(59);
+
+    function SU(UU, oU, yU, qU, RU, DU) {
+      const VU = oU;
+      let kU = 0,
+        MU = 0;
+      for (; qU <= RU; qU++) {
+        if (VU.value - oU.value > yU) return;
+        let ZU = LU(6, kU, MU, UU, VU);
+        const nU = ZU.l;
+        if (kU = ZU.c, MU = ZU.lc, DU[qU] = nU, nU == KU) {
+          if (VU.value - oU.value > yU) throw new Error("Error in HufUnpackEncTable");
+          ZU = LU(8, kU, MU, UU, VU);
+          let nU = ZU.l + FU;
+          if (kU = ZU.c, MU = ZU.lc, qU + nU > RU + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; nU--;) DU[qU++] = 0;
+          qU--
+        } else if (nU >= wU) {
+          let UU = nU - wU + 2;
+          if (qU + UU > RU + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; UU--;) DU[qU++] = 0;
+          qU--
+        }
+      }! function(UU) {
+        for (let yU = 0; yU <= 58; ++yU) jU[yU] = 0;
+        for (let yU = 0; yU < pU; ++yU) jU[UU[yU]] += 1;
+        let oU = 0;
+        for (let yU = 58; yU > 0; --yU) {
+          const UU = oU + jU[yU] >> 1;
+          jU[yU] = oU, oU = UU
+        }
+        for (let yU = 0; yU < pU; ++yU) {
+          const oU = UU[yU];
+          oU > 0 && (UU[yU] = oU | jU[oU]++ << 6)
+        }
+      }(DU)
+    }
+
+    function dU(UU) {
+      return 63 & UU
+    }
+
+    function uU(UU) {
+      return UU >> 6
+    }
+
+    function XU(UU, oU, yU, qU, RU, DU) {
+      const VU = yU.value,
+        kU = aU(oU, yU),
+        MU = aU(oU, yU);
+      yU.value += 4;
+      const ZU = aU(oU, yU);
+      if (yU.value += 4, kU < 0 || kU >= pU || MU < 0 || MU >= pU) throw new Error("Wrong HUF_ENCSIZE");
+      const nU = new Array(pU),
+        TU = new Array(mU);
+      ! function(UU) {
+        for (let oU = 0; oU < mU; oU++) UU[oU] = {}, UU[oU].len = 0, UU[oU].lit = 0, UU[oU].p = null
+      }(TU);
+      if (SU(UU, yU, qU - (yU.value - VU), kU, MU, nU), ZU > 8 * (qU - (yU.value - VU))) throw new Error("Wrong hufUncompress");
+      ! function(UU, oU, yU, qU) {
+        for (; oU <= yU; oU++) {
+          const yU = uU(UU[oU]),
+            RU = dU(UU[oU]);
+          if (yU >> RU) throw new Error("Invalid table entry");
+          if (RU > PU) {
+            const UU = qU[yU >> RU - PU];
+            if (UU.len) throw new Error("Invalid table entry");
+            if (UU.lit++, UU.p) {
+              const oU = UU.p;
+              UU.p = new Array(UU.lit);
+              for (let yU = 0; yU < UU.lit - 1; ++yU) UU.p[yU] = oU[yU]
+            } else UU.p = new Array(1);
+            UU.p[UU.lit - 1] = oU
+          } else if (RU) {
+            let UU = 0;
+            for (let DU = 1 << PU - RU; DU > 0; DU--) {
+              const DU = qU[(yU << PU - RU) + UU];
+              if (DU.len || DU.p) throw new Error("Invalid table entry");
+              DU.len = RU, DU.lit = oU, UU++
+            }
+          }
+        }
+      }(nU, kU, MU, TU),
+      function(UU, oU, yU, qU, RU, DU, VU, kU, MU) {
+        let ZU = 0,
+          nU = 0;
+        const TU = VU,
+          hU = Math.trunc(qU.value + (RU + 7) / 8);
+        for (; qU.value < hU;) {
+          let RU = IU(ZU, nU, yU, qU);
+          for (ZU = RU.c, nU = RU.lc; nU >= PU;) {
+            const VU = oU[ZU >> nU - PU & CU];
+            if (VU.len) {
+              nU -= VU.len;
+              const UU = BU(VU.lit, DU, ZU, nU, yU, qU, kU, MU, TU);
+              UU && (ZU = UU.c, nU = UU.lc)
+            } else {
+              if (!VU.p) throw new Error("hufDecode issues");
+              let oU;
+              for (oU = 0; oU < VU.lit; oU++) {
+                const PU = dU(UU[VU.p[oU]]);
+                for (; nU < PU && qU.value < hU;) RU = IU(ZU, nU, yU, qU), ZU = RU.c, nU = RU.lc;
+                if (nU >= PU && uU(UU[VU.p[oU]]) == (ZU >> nU - PU & (1 << PU) - 1)) {
+                  nU -= PU;
+                  const UU = BU(VU.p[oU], DU, ZU, nU, yU, qU, kU, MU, TU);
+                  UU && (ZU = UU.c, nU = UU.lc);
+                  break
+                }
+              }
+              if (oU == VU.lit) throw new Error("HufDecode issues")
+            }
+          }
+        }
+        const pU = 8 - RU & 7;
+        for (ZU >>= pU, nU -= pU; nU > 0;) {
+          const UU = oU[ZU << PU - nU & CU];
+          if (!UU.len) throw new Error("HufDecode issues");
+          {
+            nU -= UU.len;
+            const oU = BU(UU.lit, DU, ZU, nU, yU, qU, kU, MU, TU);
+            oU && (ZU = oU.c, nU = oU.lc)
+          }
+        }
+      }(nU, TU, UU, yU, ZU, MU, DU, RU, {
+        value: 0
+      })
+    }
+
+    function EU(UU) {
+      return 65535 & UU
+    }
+
+    function WU(UU) {
+      const oU = EU(UU);
+      return oU > 32767 ? oU - 65536 : oU
+    }
+
+    function cU(UU, oU) {
+      const yU = WU(UU),
+        qU = WU(oU),
+        RU = yU + (1 & qU) + (qU >> 1);
+      return {
+        a: RU,
+        b: RU - qU
+      }
+    }
+
+    function iU(UU, oU) {
+      const yU = EU(UU),
+        qU = EU(oU),
+        RU = yU - (qU >> 1) & gU;
+      return {
+        a: qU + RU - tU & gU,
+        b: RU
+      }
+    }
+
+    function fU(UU, oU, yU, qU, RU, DU, VU) {
+      const kU = VU < 16384,
+        MU = yU > RU ? RU : yU;
+      let ZU, nU, TU = 1;
+      for (; TU <= MU;) TU <<= 1;
+      for (TU >>= 1, ZU = TU, TU >>= 1; TU >= 1;) {
+        nU = 0;
+        const VU = nU + DU * (RU - ZU),
+          MU = DU * TU,
+          hU = DU * ZU,
+          PU = qU * TU,
+          pU = qU * ZU;
+        let mU, CU, wU, KU;
+        for (; nU <= VU; nU += hU) {
+          let RU = nU;
+          const DU = nU + qU * (yU - ZU);
+          for (; RU <= DU; RU += pU) {
+            const yU = RU + PU,
+              qU = RU + MU,
+              DU = qU + PU;
+            if (kU) {
+              let VU = cU(UU[RU + oU], UU[qU + oU]);
+              mU = VU.a, wU = VU.b, VU = cU(UU[yU + oU], UU[DU + oU]), CU = VU.a, KU = VU.b, VU = cU(mU, CU), UU[RU + oU] = VU.a, UU[yU + oU] = VU.b, VU = cU(wU, KU), UU[qU + oU] = VU.a, UU[DU + oU] = VU.b
+            } else {
+              let VU = iU(UU[RU + oU], UU[qU + oU]);
+              mU = VU.a, wU = VU.b, VU = iU(UU[yU + oU], UU[DU + oU]), CU = VU.a, KU = VU.b, VU = iU(mU, CU), UU[RU + oU] = VU.a, UU[yU + oU] = VU.b, VU = iU(wU, KU), UU[qU + oU] = VU.a, UU[DU + oU] = VU.b
+            }
+          }
+          if (yU & TU) {
+            const yU = RU + MU;
+            let qU;
+            qU = kU ? cU(UU[RU + oU], UU[yU + oU]) : iU(UU[RU + oU], UU[yU + oU]), mU = qU.a, UU[yU + oU] = qU.b, UU[RU + oU] = mU
+          }
+        }
+        if (RU & TU) {
+          let RU = nU;
+          const DU = nU + qU * (yU - ZU);
+          for (; RU <= DU; RU += pU) {
+            const yU = RU + PU;
+            let qU;
+            qU = kU ? cU(UU[RU + oU], UU[yU + oU]) : iU(UU[RU + oU], UU[yU + oU]), mU = qU.a, UU[yU + oU] = qU.b, UU[RU + oU] = mU
+          }
+        }
+        ZU = TU, TU >>= 1
+      }
+      return nU
+    }
+
+    function Uo(UU) {
+      return new DataView(UU.array.buffer, UU.offset.value, UU.size)
+    }
+
+    function oo(UU) {
+      const oU = UU.viewer.buffer.slice(UU.offset.value, UU.offset.value + UU.size),
+        yU = new Uint8Array(function(UU) {
+          let oU = UU.byteLength;
+          const yU = [];
+          let qU = 0;
+          const RU = new DataView(UU);
+          for (; oU > 0;) {
+            const UU = RU.getInt8(qU++);
+            if (UU < 0) {
+              const DU = -UU;
+              oU -= DU + 1;
+              for (let UU = 0; UU < DU; UU++) yU.push(RU.getUint8(qU++))
+            } else {
+              const DU = UU;
+              oU -= 2;
+              const VU = RU.getUint8(qU++);
+              for (let UU = 0; UU < DU + 1; UU++) yU.push(VU)
+            }
+          }
+          return yU
+        }(oU)),
+        qU = new Uint8Array(yU.length);
+      return xU(yU), NU(yU, qU), new DataView(qU.buffer)
+    }
+
+    function yo(UU) {
+      const oU = UU.array.slice(UU.offset.value, UU.offset.value + UU.size),
+        yU = fflate.unzlibSync(oU),
+        qU = new Uint8Array(yU.length);
+      return xU(yU), NU(yU, qU), new DataView(qU.buffer)
+    }
+
+    function qo(UU) {
+      const oU = UU.array.slice(UU.offset.value, UU.offset.value + UU.size),
+        yU = fflate.unzlibSync(oU),
+        qU = UU.lines * UU.channels * UU.width,
+        RU = 1 == UU.type ? new Uint16Array(qU) : new Uint32Array(qU);
+      let DU = 0,
+        VU = 0;
+      const kU = new Array(4);
+      for (let MU = 0; MU < UU.lines; MU++)
+        for (let oU = 0; oU < UU.channels; oU++) {
+          let oU = 0;
+          switch (UU.type) {
+            case 1:
+              kU[0] = DU, kU[1] = kU[0] + UU.width, DU = kU[1] + UU.width;
+              for (let qU = 0; qU < UU.width; ++qU) {
+                oU += yU[kU[0]++] << 8 | yU[kU[1]++], RU[VU] = oU, VU++
+              }
+              break;
+            case 2:
+              kU[0] = DU, kU[1] = kU[0] + UU.width, kU[2] = kU[1] + UU.width, DU = kU[2] + UU.width;
+              for (let qU = 0; qU < UU.width; ++qU) {
+                oU += yU[kU[0]++] << 24 | yU[kU[1]++] << 16 | yU[kU[2]++] << 8, RU[VU] = oU, VU++
+              }
+          }
+        }
+      return new DataView(RU.buffer)
+    }
+
+    function Ro(UU) {
+      const oU = UU.viewer,
+        yU = {
+          value: UU.offset.value
+        },
+        qU = new Uint16Array(UU.width * UU.scanlineBlockSize * (UU.channels * UU.type)),
+        RU = new Uint8Array(hU);
+      let DU = 0;
+      const VU = new Array(UU.channels);
+      for (let ZU = 0; ZU < UU.channels; ZU++) VU[ZU] = {}, VU[ZU].start = DU, VU[ZU].end = VU[ZU].start, VU[ZU].nx = UU.width, VU[ZU].ny = UU.lines, VU[ZU].size = UU.type, DU += VU[ZU].nx * VU[ZU].ny * VU[ZU].size;
+      const kU = JU(oU, yU),
+        MU = JU(oU, yU);
+      if (MU >= hU) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
+      if (kU <= MU)
+        for (let ZU = 0; ZU < MU - kU + 1; ZU++) RU[ZU + kU] = OU(oU, yU);
+      const nU = new Uint16Array(TU),
+        PU = function(UU, oU) {
+          let yU = 0;
+          for (let RU = 0; RU < TU; ++RU)(0 == RU || UU[RU >> 3] & 1 << (7 & RU)) && (oU[yU++] = RU);
+          const qU = yU - 1;
+          for (; yU < TU;) oU[yU++] = 0;
+          return qU
+        }(RU, nU),
+        pU = aU(oU, yU);
+      XU(UU.array, oU, yU, pU, qU, DU);
+      for (let ZU = 0; ZU < UU.channels; ++ZU) {
+        const UU = VU[ZU];
+        for (let oU = 0; oU < VU[ZU].size; ++oU) fU(qU, UU.start + oU, UU.nx, UU.size, UU.ny, UU.nx * UU.size, PU)
+      }! function(UU, oU, yU) {
+        for (let qU = 0; qU < yU; ++qU) oU[qU] = UU[oU[qU]]
+      }(nU, qU, DU);
+      let mU = 0;
+      const CU = new Uint8Array(qU.buffer.byteLength);
+      for (let TU = 0; TU < UU.lines; TU++)
+        for (let oU = 0; oU < UU.channels; oU++) {
+          const UU = VU[oU],
+            yU = UU.nx * UU.size,
+            RU = new Uint8Array(qU.buffer, UU.end * ZU, yU * ZU);
+          CU.set(RU, mU), mU += yU * ZU, UU.end += yU
+        }
+      return new DataView(CU.buffer)
+    }
+    var Do, Vo = yU(43483);
+    ! function(UU) {
+      UU[UU.Float = 0] = "Float", UU[UU.HalfFloat = 1] = "HalfFloat"
+    }(Do || (Do = {}));
+    class ko {}
+    async function Mo(UU, oU, yU, qU) {
+      const RU = {
+        size: 0,
+        viewer: oU,
+        array: new Uint8Array(oU.buffer),
+        offset: yU,
+        width: UU.dataWindow.xMax - UU.dataWindow.xMin + 1,
+        height: UU.dataWindow.yMax - UU.dataWindow.yMin + 1,
+        channels: UU.channels.length,
+        channelLineOffsets: {},
+        scanOrder: () => 0,
+        bytesPerLine: 0,
+        outLineWidth: 0,
+        lines: 0,
+        scanlineBlockSize: 0,
+        inputSize: null,
+        type: 0,
+        uncompress: null,
+        getter: () => 0,
+        format: 5,
+        outputChannels: 0,
+        decodeChannels: {},
+        blockCount: null,
+        byteArray: null,
+        linearSpace: !1,
+        textureType: 0
+      };
+      switch (UU.compression) {
+        case eU.NO_COMPRESSION:
+          RU.lines = 1, RU.uncompress = Uo;
+          break;
+        case eU.RLE_COMPRESSION:
+          RU.lines = 1, RU.uncompress = oo;
+          break;
+        case eU.ZIPS_COMPRESSION:
+          RU.lines = 1, RU.uncompress = yo, await Vo.m.LoadScriptAsync(ko.FFLATEUrl);
+          break;
+        case eU.ZIP_COMPRESSION:
+          RU.lines = 16, RU.uncompress = yo, await Vo.m.LoadScriptAsync(ko.FFLATEUrl);
+          break;
+        case eU.PIZ_COMPRESSION:
+          RU.lines = 32, RU.uncompress = Ro;
+          break;
+        case eU.PXR24_COMPRESSION:
+          RU.lines = 16, RU.uncompress = qo, await Vo.m.LoadScriptAsync(ko.FFLATEUrl);
+          break;
+        default:
+          throw new Error(eU[UU.compression] + " is unsupported")
+      }
+      RU.scanlineBlockSize = RU.lines;
+      const DU = {};
+      for (const kU of UU.channels) switch (kU.name) {
+        case "R":
+        case "G":
+        case "B":
+        case "A":
+        case "Y":
+          DU[kU.name] = !0, RU.type = kU.pixelType
+      }
+      let VU = !1;
+      if (DU.R && DU.G && DU.B && DU.A) RU.outputChannels = 4, RU.decodeChannels = {
+        R: 0,
+        G: 1,
+        B: 2,
+        A: 3
+      };
+      else if (DU.R && DU.G && DU.B) VU = !0, RU.outputChannels = 4, RU.decodeChannels = {
+        R: 0,
+        G: 1,
+        B: 2,
+        A: 3
+      };
+      else if (DU.R && DU.G) RU.outputChannels = 2, RU.decodeChannels = {
+        R: 0,
+        G: 1
+      };
+      else if (DU.R) RU.outputChannels = 1, RU.decodeChannels = {
+        R: 0
+      };
+      else {
+        if (!DU.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
+        RU.outputChannels = 1, RU.decodeChannels = {
+          Y: 0
+        }
+      }
+      if (1 === RU.type) switch (qU) {
+        case Do.Float:
+          RU.getter = AU, RU.inputSize = ZU;
+          break;
+        case Do.HalfFloat:
+          RU.getter = JU, RU.inputSize = ZU
+      } else {
+        if (2 !== RU.type) throw new Error("Unsupported pixelType " + RU.type + " for " + UU.compression);
+        switch (qU) {
+          case Do.Float:
+            RU.getter = QU, RU.inputSize = kU;
+            break;
+          case Do.HalfFloat:
+            RU.getter = HU, RU.inputSize = kU
+        }
+      }
+      RU.blockCount = RU.height / RU.scanlineBlockSize;
+      for (let kU = 0; kU < RU.blockCount; kU++) YU(oU, yU);
+      const MU = RU.width * RU.height * RU.outputChannels;
+      switch (qU) {
+        case Do.Float:
+          RU.byteArray = new Float32Array(MU), RU.textureType = 1, VU && RU.byteArray.fill(1, 0, MU);
+          break;
+        case Do.HalfFloat:
+          RU.byteArray = new Uint16Array(MU), RU.textureType = 2, VU && RU.byteArray.fill(15360, 0, MU);
+          break;
+        default:
+          throw new Error("Unsupported type: " + qU)
+      }
+      let nU = 0;
+      for (const kU of UU.channels) void 0 !== RU.decodeChannels[kU.name] && (RU.channelLineOffsets[kU.name] = nU * RU.width), nU += 2 * kU.pixelType;
+      return RU.bytesPerLine = RU.width * nU, RU.outLineWidth = RU.width * RU.outputChannels, "INCREASING_Y" === UU.lineOrder ? RU.scanOrder = UU => UU : RU.scanOrder = UU => RU.height - 1 - UU, 4 == RU.outputChannels ? (RU.format = 5, RU.linearSpace = !0) : (RU.format = 6, RU.linearSpace = !1), RU
+    }
+
+    function Zo(UU, oU, yU, qU) {
+      const RU = {
+        value: 0
+      };
+      for (let DU = 0; DU < UU.height / UU.scanlineBlockSize; DU++) {
+        const VU = rU(yU, qU) - oU.dataWindow.yMin;
+        UU.size = aU(yU, qU), UU.lines = VU + UU.scanlineBlockSize > UU.height ? UU.height - VU : UU.scanlineBlockSize;
+        const kU = UU.size < UU.lines * UU.bytesPerLine && UU.uncompress ? UU.uncompress(UU) : Uo(UU);
+        qU.value += UU.size;
+        for (let yU = 0; yU < UU.scanlineBlockSize; yU++) {
+          const qU = DU * UU.scanlineBlockSize,
+            VU = yU + UU.scanOrder(qU);
+          if (VU >= UU.height) continue;
+          const MU = yU * UU.bytesPerLine,
+            ZU = (UU.height - 1 - VU) * UU.outLineWidth;
+          for (let yU = 0; yU < UU.channels; yU++) {
+            const qU = oU.channels[yU].name,
+              DU = UU.channelLineOffsets[qU],
+              VU = UU.decodeChannels[qU];
+            if (void 0 !== VU) {
+              RU.value = MU + DU;
+              for (let oU = 0; oU < UU.width; oU++) {
+                const yU = ZU + oU * UU.outputChannels + VU;
+                UU.byteArray && (UU.byteArray[yU] = UU.getter(kU, RU))
+              }
+            }
+          }
+        }
+      }
+    }
+    ko.DefaultOutputType = Do.HalfFloat, ko.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
+    class no {
+      constructor() {
+        this.supportCascades = !1
+      }
+      loadCubeData(UU, oU, yU, qU, RU) {
+        throw ".exr not supported in Cube."
+      }
+      loadData(UU, oU, yU) {
+        const RU = new DataView(UU.buffer),
+          DU = {
+            value: 0
+          },
+          VU = vU(RU, DU);
+        Mo(VU, RU, DU, ko.DefaultOutputType).then((UU => {
+          Zo(UU, VU, RU, DU);
+          const qU = VU.dataWindow.xMax - VU.dataWindow.xMin + 1,
+            kU = VU.dataWindow.yMax - VU.dataWindow.yMin + 1;
+          yU(qU, kU, oU.generateMipMaps, !1, (() => {
+            const yU = oU.Ep();
+            oU.format = VU.format, oU.type = UU.textureType, oU.invertY = !1, oU._gammaSpace = !VU.linearSpace, UU.byteArray && yU._uploadDataToTextureDirectly(oU, UU.byteArray, 0, 0, void 0, !0)
+          }))
+        })).catch((UU => {
+          qU.d.Error("Failed to load EXR texture: ", UU)
+        }))
+      }
+    }
+    async function To(UU) {
+      const oU = new DataView(UU),
+        yU = {
+          value: 0
+        },
+        RU = vU(oU, yU);
+      try {
+        const UU = await Mo(RU, oU, yU, Do.Float);
+        return Zo(UU, RU, oU, yU), UU.byteArray ? {
+          width: RU.dataWindow.xMax - RU.dataWindow.xMin + 1,
+          height: RU.dataWindow.yMax - RU.dataWindow.yMin + 1,
+          data: new Float32Array(UU.byteArray)
+        } : (qU.d.Error("Failed to decode EXR data: No byte array available."), {
+          width: 0,
+          height: 0,
+          data: null
+        })
+      } catch (DU) {
+        qU.d.Error("Failed to load EXR data: ", DU)
+      }
+      return {
+        width: 0,
+        height: 0,
+        data: null
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

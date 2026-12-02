@@ -1,573 +1,1512 @@
 export const id = 315;
 export const ids = [315];
 export const modules = {
-  43787: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => lV,
-      d: () => UV,
-      g: () => sV,
-      h: () => YV,
-      i: () => eV,
-      m: () => nV
+  43449: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => hU,
+      e: () => TU,
+      f: () => MU,
+      i: () => PU,
+      k: () => ZU,
+      l: () => kU,
+      p: () => nU
     });
-    var tV = PV(43358),
-      pV = PV(43431),
-      fV = PV(39969),
-      IV = PV(43483),
-      SV = PV(43789),
-      gV = PV(43669),
-      jV = PV(43386),
-      ZV = PV(43665),
-      cV = PV(39991),
-      bV = PV(43659),
-      kV = PV(43650),
-      LV = PV(43678),
-      TV = PV(40011);
-    const wV = {
-      effect: null,
-      subMesh: null
-    };
-    class nV extends ZV.b {
-      constructor(VV, XV, PV) {
-        let tV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-        super(VV, XV, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4]), this._textures = {}, this._internalTextures = {}, this._textureArrays = {}, this._externalTextures = {}, this._floats = {}, this._ints = {}, this._uints = {}, this._floatsArrays = {}, this._colors3 = {}, this._colors3Arrays = {}, this._colors4 = {}, this._colors4Arrays = {}, this._vectors2 = {}, this._vectors3 = {}, this._vectors4 = {}, this._quaternions = {}, this._quaternionsArrays = {}, this._matrices = {}, this._matrixArrays = {}, this._matrices3x3 = {}, this._matrices2x2 = {}, this._vectors2Arrays = {}, this._vectors3Arrays = {}, this._vectors4Arrays = {}, this._uniformBuffers = {}, this._textureSamplers = {}, this._storageBuffers = {}, this._cachedWorldViewMatrix = new fV.b, this._cachedWorldViewProjectionMatrix = new fV.b, this._multiview = !1, this._vertexPullingMetadata = null, this._materialHelperNeedsPreviousMatrices = !1, this._shaderPath = PV, this._options = {
-          needAlphaBlending: !1,
-          needAlphaTesting: !1,
-          attributes: ["position", "normal", "uv"],
-          uniforms: ["worldViewProjection"],
-          uniformBuffers: [],
-          samplers: [],
-          externalTextures: [],
-          samplerObjects: [],
-          storageBuffers: [],
-          defines: [],
-          useClipPlane: !1,
-          ...tV
+    var qU = yU(41680),
+      RU = yU(43452);
+
+    function DU(UU, oU, yU, qU) {
+      switch (oU) {
+        case 5120: {
+          let oU = UU.getInt8(yU);
+          return qU && (oU = Math.max(oU / 127, -1)), oU
+        }
+        case 5121: {
+          let oU = UU.getUint8(yU);
+          return qU && (oU /= 255), oU
+        }
+        case 5122: {
+          let oU = UU.getInt16(yU, !0);
+          return qU && (oU = Math.max(oU / 32767, -1)), oU
+        }
+        case 5123: {
+          let oU = UU.getUint16(yU, !0);
+          return qU && (oU /= 65535), oU
+        }
+        case 5131:
+          return (0, RU.b)(UU.getUint16(yU, !0));
+        case 5124:
+          return UU.getInt32(yU, !0);
+        case 5125:
+          return UU.getUint32(yU, !0);
+        case 5126:
+          return UU.getFloat32(yU, !0);
+        default:
+          throw new Error(`Invalid component type ${oU}`)
+      }
+    }
+
+    function VU(UU, oU, yU, qU, DU) {
+      switch (oU) {
+        case 5120:
+          qU && (DU = Math.round(127 * DU)), UU.setInt8(yU, DU);
+          break;
+        case 5121:
+          qU && (DU = Math.round(255 * DU)), UU.setUint8(yU, DU);
+          break;
+        case 5122:
+          qU && (DU = Math.round(32767 * DU)), UU.setInt16(yU, DU, !0);
+          break;
+        case 5123:
+          qU && (DU = Math.round(65535 * DU)), UU.setUint16(yU, DU, !0);
+          break;
+        case 5131:
+          UU.setUint16(yU, (0, RU.g)(DU), !0);
+          break;
+        case 5124:
+          UU.setInt32(yU, DU, !0);
+          break;
+        case 5125:
+          UU.setUint32(yU, DU, !0);
+          break;
+        case 5126:
+          UU.setFloat32(yU, DU, !0);
+          break;
+        default:
+          throw new Error(`Invalid component type ${oU}`)
+      }
+    }
+
+    function kU(UU) {
+      switch (UU) {
+        case 5120:
+        case 5121:
+          return 1;
+        case 5122:
+        case 5123:
+        case 5131:
+          return 2;
+        case 5124:
+        case 5125:
+        case 5126:
+          return 4;
+        default:
+          throw new Error(`Invalid type '${UU}'`)
+      }
+    }
+
+    function MU(UU, oU, yU, qU, RU, MU, ZU, nU) {
+      const TU = new Array(qU),
+        hU = new Array(qU);
+      if (UU instanceof Array) {
+        let RU = oU / 4;
+        const DU = yU / 4;
+        for (let oU = 0; oU < MU; oU += qU) {
+          for (let oU = 0; oU < qU; oU++) TU[oU] = hU[oU] = UU[RU + oU];
+          nU(hU, oU);
+          for (let oU = 0; oU < qU; oU++) TU[oU] !== hU[oU] && (UU[RU + oU] = hU[oU]);
+          RU += DU
+        }
+      } else {
+        const PU = ArrayBuffer.isView(UU) ? new DataView(UU.buffer, UU.byteOffset, UU.byteLength) : new DataView(UU),
+          pU = kU(RU);
+        for (let UU = 0; UU < MU; UU += qU) {
+          for (let UU = 0, yU = oU; UU < qU; UU++, yU += pU) TU[UU] = hU[UU] = DU(PU, RU, yU, ZU);
+          nU(hU, UU);
+          for (let UU = 0, yU = oU; UU < qU; UU++, yU += pU) TU[UU] !== hU[UU] && VU(PU, RU, yU, ZU, hU[UU]);
+          oU += yU
         }
       }
-      get shaderPath() {
-        return this._shaderPath
+    }
+
+    function ZU(UU, oU, yU, RU, DU, VU, ZU, nU) {
+      const TU = oU * kU(yU),
+        hU = ZU * oU;
+      if (5126 !== yU || DU !== TU) {
+        const qU = new Float32Array(hU);
+        return MU(UU, RU, DU, oU, yU, hU, VU, ((UU, yU) => {
+          for (let RU = 0; RU < oU; RU++) qU[yU + RU] = UU[RU]
+        })), qU
       }
-      set shaderPath(VV) {
-        this._shaderPath = VV
-      }
-      get options() {
-        return this._options
-      }
-      get isMultiview() {
-        return this._multiview
-      }
-      getClassName() {
-        return "ShaderMaterial"
-      }
-      needAlphaBlending() {
-        return this.alpha < 1 || this._options.needAlphaBlending
-      }
-      needAlphaTesting() {
-        return this._options.needAlphaTesting
-      }
-      _checkUniform(VV) {
-        -1 === this._options.uniforms.indexOf(VV) && this._options.uniforms.push(VV)
-      }
-      setTexture(VV, XV) {
-        return -1 === this._options.samplers.indexOf(VV) && this._options.samplers.push(VV), this._textures[VV] = XV, this
-      }
-      setInternalTexture(VV, XV) {
-        return -1 === this._options.samplers.indexOf(VV) && this._options.samplers.push(VV), this._internalTextures[VV] = XV, this
-      }
-      removeTexture(VV) {
-        delete this._textures[VV]
-      }
-      setTextureArray(VV, XV) {
-        return -1 === this._options.samplers.indexOf(VV) && this._options.samplers.push(VV), this._checkUniform(VV), this._textureArrays[VV] = XV, this
-      }
-      setExternalTexture(VV, XV) {
-        return -1 === this._options.externalTextures.indexOf(VV) && this._options.externalTextures.push(VV), this._externalTextures[VV] = XV, this
-      }
-      setFloat(VV, XV) {
-        return this._checkUniform(VV), this._floats[VV] = XV, this
-      }
-      setInt(VV, XV) {
-        return this._checkUniform(VV), this._ints[VV] = XV, this
-      }
-      setUInt(VV, XV) {
-        return this._checkUniform(VV), this._uints[VV] = XV, this
-      }
-      setFloats(VV, XV) {
-        return this._checkUniform(VV), this._floatsArrays[VV] = XV, this
-      }
-      setColor3(VV, XV) {
-        return this._checkUniform(VV), this._colors3[VV] = XV, this
-      }
-      setColor3Array(VV, XV) {
-        return this._checkUniform(VV), this._colors3Arrays[VV] = XV.reduce(((VV, XV) => (VV.push(XV.r, XV.g, XV.b), VV)), []), this
-      }
-      setColor4(VV, XV) {
-        return this._checkUniform(VV), this._colors4[VV] = XV, this
-      }
-      setColor4Array(VV, XV) {
-        return this._checkUniform(VV), this._colors4Arrays[VV] = XV.reduce(((VV, XV) => (VV.push(XV.r, XV.g, XV.b, XV.a), VV)), []), this
-      }
-      setVector2(VV, XV) {
-        return this._checkUniform(VV), this._vectors2[VV] = XV, this
-      }
-      setVector3(VV, XV) {
-        return this._checkUniform(VV), this._vectors3[VV] = XV, this
-      }
-      setVector4(VV, XV) {
-        return this._checkUniform(VV), this._vectors4[VV] = XV, this
-      }
-      setQuaternion(VV, XV) {
-        return this._checkUniform(VV), this._quaternions[VV] = XV, this
-      }
-      setQuaternionArray(VV, XV) {
-        return this._checkUniform(VV), this._quaternionsArrays[VV] = XV.reduce(((VV, XV) => (XV.toArray(VV, VV.length), VV)), []), this
-      }
-      setMatrix(VV, XV) {
-        return this._checkUniform(VV), this._matrices[VV] = XV, this
-      }
-      setMatrices(VV, XV) {
-        this._checkUniform(VV);
-        const PV = new Float32Array(16 * XV.length);
-        for (let tV = 0; tV < XV.length; tV++) {
-          XV[tV].copyToArray(PV, 16 * tV)
+      if (!(UU instanceof Array || UU instanceof Float32Array) || 0 !== RU || UU.length !== hU) {
+        if (UU instanceof Array) {
+          const oU = RU / 4;
+          return UU.slice(oU, oU + hU)
         }
-        return this._matrixArrays[VV] = PV, this
-      }
-      setMatrix3x3(VV, XV) {
-        return this._checkUniform(VV), this._matrices3x3[VV] = XV, this
-      }
-      setMatrix2x2(VV, XV) {
-        return this._checkUniform(VV), this._matrices2x2[VV] = XV, this
-      }
-      setArray2(VV, XV) {
-        return this._checkUniform(VV), this._vectors2Arrays[VV] = XV, this
-      }
-      setArray3(VV, XV) {
-        return this._checkUniform(VV), this._vectors3Arrays[VV] = XV, this
-      }
-      setArray4(VV, XV) {
-        return this._checkUniform(VV), this._vectors4Arrays[VV] = XV, this
-      }
-      setUniformBuffer(VV, XV) {
-        return -1 === this._options.uniformBuffers.indexOf(VV) && this._options.uniformBuffers.push(VV), this._uniformBuffers[VV] = XV, this
-      }
-      setTextureSampler(VV, XV) {
-        return -1 === this._options.samplerObjects.indexOf(VV) && this._options.samplerObjects.push(VV), this._textureSamplers[VV] = XV, this
-      }
-      setStorageBuffer(VV, XV) {
-        return -1 === this._options.storageBuffers.indexOf(VV) && this._options.storageBuffers.push(VV), this._storageBuffers[VV] = XV, this
-      }
-      setDefine(VV, XV) {
-        const PV = VV.trimEnd() + " ",
-          tV = this.options.defines.findIndex((XV => XV === VV || XV.startsWith(PV)));
-        return tV >= 0 && this.options.defines.splice(tV, 1), ("boolean" !== typeof XV || XV) && this.options.defines.push(PV + XV), this
-      }
-      isReadyForSubMesh(VV, XV, PV) {
-        return this.isReady(VV, PV, XV)
-      }
-      isReady(VV, XV, PV) {
-        const tV = PV && this._storeEffectOnSubMeshes;
-        if (this.isFrozen) {
-          const VV = tV ? PV._drawWrapper : this._drawWrapper;
-          if (VV.effect && VV._wasPreviouslyReady && VV._wasPreviouslyUsingInstances === XV) return !0
+        if (ArrayBuffer.isView(UU)) {
+          const oU = UU.byteOffset + RU;
+          return 0 !== (3 & oU) && (qU.d.Warn("Float array must be aligned to 4-bytes border"), nU = !0), nU ? new Float32Array(UU.buffer.slice(oU, oU + hU * Float32Array.BYTES_PER_ELEMENT)) : new Float32Array(UU.buffer, oU, hU)
         }
-        const fV = this.xJ(),
-          SV = fV.QL(),
-          jV = [],
-          ZV = [];
-        let cV = null,
-          TV = this._shaderPath,
-          nV = this._options.uniforms,
-          eV = this._options.uniformBuffers,
-          sV = this._options.samplers;
-        SV.getCaps().multiview && fV.activeCamera && fV.activeCamera.outputRenderTarget && fV.activeCamera.outputRenderTarget.getViewCount() > 1 && (this._multiview = !0, jV.push("#define MULTIVIEW"), -1 !== nV.indexOf("viewProjection") && -1 === nV.indexOf("viewProjectionR") && nV.push("viewProjectionR"));
-        for (let pV = 0; pV < this._options.defines.length; pV++) {
-          const VV = 0 === this._options.defines[pV].indexOf("#define") ? this._options.defines[pV] : `#define ${this._options.defines[pV]}`;
-          jV.push(VV)
-        }
-        for (let pV = 0; pV < this._options.attributes.length; pV++) ZV.push(this._options.attributes[pV]);
-        if (VV && VV.isVerticesDataPresent(IV.k.ColorKind) && (-1 === ZV.indexOf(IV.k.ColorKind) && ZV.push(IV.k.ColorKind), jV.push("#define VERTEXCOLOR")), XV && (jV.push("#define INSTANCES"), (0, kV.pb)(ZV, this._materialHelperNeedsPreviousMatrices), VV?.hasThinInstances && (jV.push("#define THIN_INSTANCES"), VV && VV.isVerticesDataPresent(IV.k.ColorInstanceKind) && (ZV.push(IV.k.ColorInstanceKind), jV.push("#define INSTANCESCOLOR")))), VV && VV.useBones && VV.computeBonesUsingShaders && VV.skeleton) {
-          ZV.push(IV.k.MatricesIndicesKind), ZV.push(IV.k.MatricesWeightsKind), VV.numBoneInfluencers > 4 && (ZV.push(IV.k.MatricesIndicesExtraKind), ZV.push(IV.k.MatricesWeightsExtraKind));
-          const XV = VV.skeleton;
-          jV.push("#define NUM_BONE_INFLUENCERS " + VV.numBoneInfluencers), cV = new gV.c, cV.addCPUSkinningFallback(0, VV), XV.isUsingTextureForMatrices ? (jV.push("#define BONETEXTURE"), -1 === nV.indexOf("boneTextureInfo") && nV.push("boneTextureInfo"), -1 === this._options.samplers.indexOf("boneSampler") && this._options.samplers.push("boneSampler")) : (jV.push("#define BonesPerMesh " + (XV.bones.length + 1)), -1 === nV.indexOf("mBones") && nV.push("mBones"))
-        } else jV.push("#define NUM_BONE_INFLUENCERS 0");
-        let YV = 0;
-        const UV = VV ? VV.morphTargetManager : null;
-        if (UV) {
-          const XV = -1 !== jV.indexOf("#define UV1"),
-            PV = -1 !== jV.indexOf("#define UV2"),
-            tV = -1 !== jV.indexOf("#define TANGENT"),
-            pV = -1 !== jV.indexOf("#define NORMAL"),
-            fV = -1 !== jV.indexOf("#define VERTEXCOLOR");
-          YV = (0, kV.L)(UV, jV, ZV, VV, !0, pV, tV, XV, PV, fV), UV.isUsingTextureForTargets && (-1 === nV.indexOf("morphTargetTextureIndices") && nV.push("morphTargetTextureIndices"), -1 === this._options.samplers.indexOf("morphTargets") && this._options.samplers.push("morphTargets")), YV > 0 && (nV = nV.slice(), nV.push("morphTargetInfluences"), nV.push("morphTargetCount"), nV.push("morphTargetTextureInfo"), nV.push("morphTargetTextureIndices"))
-        } else jV.push("#define NUM_MORPH_INFLUENCERS 0");
-        if (VV) {
-          const PV = VV.bakedVertexAnimationManager;
-          PV && PV.isEnabled && (jV.push("#define BAKED_VERTEX_ANIMATION_TEXTURE"), -1 === nV.indexOf("bakedVertexAnimationSettings") && nV.push("bakedVertexAnimationSettings"), -1 === nV.indexOf("bakedVertexAnimationTextureSizeInverted") && nV.push("bakedVertexAnimationTextureSizeInverted"), -1 === nV.indexOf("bakedVertexAnimationTime") && nV.push("bakedVertexAnimationTime"), -1 === this._options.samplers.indexOf("bakedVertexAnimationTexture") && this._options.samplers.push("bakedVertexAnimationTexture"), XV && ZV.push("bakedVertexAnimationSettingsInstanced"))
-        }
-        for (const pV in this._textures)
-          if (!this._textures[pV].isReady()) return !1;
-        for (const pV in this._internalTextures)
-          if (!this._internalTextures[pV].isReady) return !1;
-        VV && this.needAlphaTestingForMesh(VV) && jV.push("#define ALPHATEST"), !1 !== this._options.useClipPlane && ((0, bV.e)(nV), (0, bV.l)(this, fV, jV)), fV.fogEnabled && VV?.applyFog && fV.fogMode !== pV.f.FOGMODE_NONE && (jV.push("#define FOG"), -1 === nV.indexOf("view") && nV.push("view"), -1 === nV.indexOf("vFogInfos") && nV.push("vFogInfos"), -1 === nV.indexOf("vFogColor") && nV.push("vFogColor")), this._useLogarithmicDepth && (jV.push("#define LOGARITHMICDEPTH"), -1 === nV.indexOf("logarithmicDepthConstant") && nV.push("logarithmicDepthConstant"));
-        const CV = PV ? PV.getRenderingMesh() : VV;
-        if (CV && this.useVertexPulling) {
-          const VV = CV.geometry;
-          VV && (this._vertexPullingMetadata = (0, LV.e)(VV), this._vertexPullingMetadata && this._vertexPullingMetadata.forEach(((VV, XV) => {
-            nV.push(`vp_${XV}_info`)
-          }))), jV.push("#define USE_VERTEX_PULLING");
-          const XV = CV.geometry?.getIndexBuffer();
-          XV && !CV.isUnIndexed && (jV.push("#define VERTEX_PULLING_USE_INDEX_BUFFER"), XV.is32Bits && jV.push("#define VERTEX_PULLING_INDEX_BUFFER_32BITS"))
-        }
-        this.customShaderNameResolve && (nV = nV.slice(), eV = eV.slice(), sV = sV.slice(), TV = this.customShaderNameResolve(this.name, nV, eV, sV, jV, ZV));
-        const lV = tV ? PV._getDrawWrapper(void 0, !0) : this._drawWrapper,
-          EV = lV?.effect ?? null,
-          OV = lV?.defines ?? null,
-          FV = jV.join("\n");
-        let KV = EV;
-        return OV !== FV && (KV = SV.createEffect(TV, {
-          attributes: ZV,
-          uniformsNames: nV,
-          uniformBuffersNames: eV,
-          samplers: sV,
-          defines: FV,
-          fallbacks: cV,
-          onCompiled: this.onCompiled,
-          onError: this.onError,
-          indexParameters: {
-            maxSimultaneousMorphTargets: YV
-          },
-          shaderLanguage: this._options.shaderLanguage,
-          extraInitializationsAsync: this._options.extraInitializationsAsync
-        }, SV), tV ? PV.setEffect(KV, FV, this._materialContext) : lV && lV.setEffect(KV, FV), this._onEffectCreatedObservable && (wV.effect = KV, wV.subMesh = PV ?? VV?.YF[0] ?? null, this._onEffectCreatedObservable.notifyObservers(wV))), lV._wasPreviouslyUsingInstances = !!XV, !!KV?.isReady() && (EV !== KV && fV.resetCachedMaterial(), lV._wasPreviouslyReady = !0, !0)
+        return new Float32Array(UU, RU, hU)
       }
-      bindOnlyWorldMatrix(VV, XV) {
-        const PV = XV ?? this.getEffect();
-        if (!PV) return;
-        const tV = this._options.uniforms; - 1 !== tV.indexOf("world") && PV.setMatrix("world", VV);
-        const pV = this.xJ(); - 1 !== tV.indexOf("worldView") && (VV.multiplyToRef(pV.getViewMatrix(), this._cachedWorldViewMatrix), PV.setMatrix("worldView", this._cachedWorldViewMatrix)), -1 !== tV.indexOf("worldViewProjection") && (VV.multiplyToRef(pV.getTransformMatrix(), this._cachedWorldViewProjectionMatrix), PV.setMatrix("worldViewProjection", this._cachedWorldViewProjectionMatrix)), -1 !== tV.indexOf("view") && PV.setMatrix("view", pV.getViewMatrix())
-      }
-      bindForSubMesh(VV, XV, PV) {
-        this.bind(VV, XV, PV._drawWrapperOverride?.effect, PV)
-      }
-      bind(VV, XV, PV, tV) {
-        const pV = tV && this._storeEffectOnSubMeshes,
-          fV = PV ?? (pV ? tV.effect : this.getEffect());
-        if (!fV) return;
-        const IV = this.xJ();
-        this._activeEffect = fV, this.bindOnlyWorldMatrix(VV, PV);
-        const SV = this._options.uniformBuffers;
-        let gV = !1;
-        if (fV && SV && SV.length > 0 && IV.QL().supportsUniformBuffers)
-          for (let ZV = 0; ZV < SV.length; ++ZV) {
-            switch (SV[ZV]) {
-              case "Mesh":
-                XV && (XV.getMeshUniformBuffer().bindToEffect(fV, "Mesh"), XV.transferToEffect(VV));
-                break;
-              case "Scene":
-                (0, kV.v)(fV, IV.getSceneUniformBuffer()), IV.finalizeSceneUbo(), gV = !0
-            }
+      return nU ? UU.slice() : UU
+    }
+
+    function nU(UU, oU, yU, RU, DU, VU, ZU) {
+      const nU = kU(yU),
+        TU = function(UU) {
+          switch (UU) {
+            case 5120:
+              return Int8Array;
+            case 5121:
+              return Uint8Array;
+            case 5122:
+              return Int16Array;
+            case 5123:
+            case 5131:
+              return Uint16Array;
+            case 5124:
+              return Int32Array;
+            case 5125:
+              return Uint32Array;
+            case 5126:
+              return Float32Array;
+            default:
+              throw new Error(`Invalid component type '${UU}'`)
           }
-        const jV = XV && pV ? this._mustRebind(IV, fV, tV, XV.visibility) : IV.getCachedMaterial() !== this;
-        if (fV && jV) {
-          let VV;
-          for (VV in gV || -1 === this._options.uniforms.indexOf("view") || fV.setMatrix("view", IV.getViewMatrix()), gV || -1 === this._options.uniforms.indexOf("projection") || fV.setMatrix("projection", IV.getProjectionMatrix()), gV || -1 === this._options.uniforms.indexOf("viewProjection") || (fV.setMatrix("viewProjection", IV.getTransformMatrix()), this._multiview && fV.setMatrix("viewProjectionR", IV._transformMatrixR)), IV.activeCamera && -1 !== this._options.uniforms.indexOf("cameraPosition") && fV.setVector3("cameraPosition", IV.activeCamera.globalPosition), (0, kV.e)(XV, fV), (0, bV.i)(fV, this, IV), this._vertexPullingMetadata && (0, LV.c)(fV, this._vertexPullingMetadata), this._useLogarithmicDepth && (0, kV.o)(pV ? tV.materialDefines : fV.defines, fV, IV), XV && (0, kV.h)(IV, XV, fV), this._textures) fV.setTexture(VV, this._textures[VV]);
-          for (VV in this._internalTextures) fV._bindTexture(VV, this._internalTextures[VV]);
-          for (VV in this._textureArrays) fV.setTextureArray(VV, this._textureArrays[VV]);
-          for (VV in this._ints) fV.setInt(VV, this._ints[VV]);
-          for (VV in this._uints) fV.setUInt(VV, this._uints[VV]);
-          for (VV in this._floats) fV.setFloat(VV, this._floats[VV]);
-          for (VV in this._floatsArrays) fV.setArray(VV, this._floatsArrays[VV]);
-          for (VV in this._colors3) fV.setColor3(VV, this._colors3[VV]);
-          for (VV in this._colors3Arrays) fV.setArray3(VV, this._colors3Arrays[VV]);
-          for (VV in this._colors4) {
-            const XV = this._colors4[VV];
-            fV.setFloat4(VV, XV.r, XV.g, XV.b, XV.a)
-          }
-          for (VV in this._colors4Arrays) fV.setArray4(VV, this._colors4Arrays[VV]);
-          for (VV in this._vectors2) fV.setVector2(VV, this._vectors2[VV]);
-          for (VV in this._vectors3) fV.setVector3(VV, this._vectors3[VV]);
-          for (VV in this._vectors4) fV.setVector4(VV, this._vectors4[VV]);
-          for (VV in this._quaternions) fV.setQuaternion(VV, this._quaternions[VV]);
-          for (VV in this._matrices) fV.setMatrix(VV, this._matrices[VV]);
-          for (VV in this._matrixArrays) fV.setMatrices(VV, this._matrixArrays[VV]);
-          for (VV in this._matrices3x3) fV.setMatrix3x3(VV, this._matrices3x3[VV]);
-          for (VV in this._matrices2x2) fV.setMatrix2x2(VV, this._matrices2x2[VV]);
-          for (VV in this._vectors2Arrays) fV.setArray2(VV, this._vectors2Arrays[VV]);
-          for (VV in this._vectors3Arrays) fV.setArray3(VV, this._vectors3Arrays[VV]);
-          for (VV in this._vectors4Arrays) fV.setArray4(VV, this._vectors4Arrays[VV]);
-          for (VV in this._quaternionsArrays) fV.setArray4(VV, this._quaternionsArrays[VV]);
-          for (VV in this._uniformBuffers) {
-            const XV = this._uniformBuffers[VV].getBuffer();
-            XV && fV.bindUniformBuffer(XV, VV)
-          }
-          const PV = IV.QL(),
-            SV = PV.setExternalTexture;
-          if (SV)
-            for (VV in this._externalTextures) SV.call(PV, VV, this._externalTextures[VV]);
-          const jV = PV.setTextureSampler;
-          if (jV)
-            for (VV in this._textureSamplers) jV.call(PV, VV, this._textureSamplers[VV]);
-          const ZV = PV.setStorageBuffer;
-          if (ZV)
-            for (VV in this._storageBuffers) ZV.call(PV, VV, this._storageBuffers[VV])
+        }(yU),
+        hU = VU * oU;
+      if (Array.isArray(UU)) {
+        if (0 !== (3 & RU) || 0 !== (3 & DU)) throw new Error("byteOffset and byteStride must be a multiple of 4 for number[] data.");
+        const qU = RU / 4,
+          kU = DU / 4;
+        if (qU + (VU - 1) * kU + oU > UU.length) throw new Error("Last accessed index is out of bounds.");
+        if (kU < oU) throw new Error("Data stride cannot be smaller than the component size.");
+        if (kU !== oU) {
+          const qU = new TU(hU);
+          return MU(UU, RU, DU, oU, yU, hU, !1, ((UU, yU) => {
+            for (let RU = 0; RU < oU; RU++) qU[yU + RU] = UU[RU]
+          })), qU
         }
-        if (fV && XV && (jV || !this.isFrozen)) {
-          (0, kV.r)(XV, fV), XV.morphTargetManager && XV.morphTargetManager.isUsingTextureForTargets && XV.morphTargetManager._bind(fV);
-          const VV = XV.bakedVertexAnimationManager;
-          if (VV && VV.isEnabled) {
-            const VV = pV ? tV._drawWrapper : this._drawWrapper;
-            XV.bakedVertexAnimationManager?.bind(fV, !!VV._wasPreviouslyUsingInstances)
-          }
-        }
-        this._afterBind(XV, fV, tV)
+        return new TU(UU.slice(qU, qU + hU))
       }
-      getActiveTextures() {
-        const VV = super.getActiveTextures();
-        for (const XV in this._textures) VV.push(this._textures[XV]);
-        for (const XV in this._textureArrays) {
-          const PV = this._textureArrays[XV];
-          for (let XV = 0; XV < PV.length; XV++) VV.push(PV[XV])
-        }
-        return VV
+      let PU, pU = RU;
+      ArrayBuffer.isView(UU) ? (PU = UU.buffer, pU += UU.byteOffset) : PU = UU;
+      if (pU + (VU - 1) * DU + oU * nU > PU.byteLength) throw new Error("Last accessed byte is out of bounds.");
+      const mU = oU * nU;
+      if (DU < mU) throw new Error("Byte stride cannot be smaller than the component's byte size.");
+      if (DU !== mU) {
+        const UU = new TU(hU),
+          yU = new Uint8Array(PU, pU),
+          qU = new Uint8Array(UU.buffer),
+          RU = oU * nU;
+        for (let oU = 0, kU = 0, MU = 0; oU < VU; oU++, kU += DU, MU += RU) qU.set(yU.subarray(kU, kU + RU), MU);
+        return UU
       }
-      hasTexture(VV) {
-        if (super.hasTexture(VV)) return !0;
-        for (const PV in this._textures)
-          if (this._textures[PV] === VV) return !0;
-        const XV = VV.getInternalTexture();
-        for (const PV in this._internalTextures)
-          if (this._internalTextures[PV] === XV) return !0;
-        for (const PV in this._textureArrays) {
-          const XV = this._textureArrays[PV];
-          for (let PV = 0; PV < XV.length; PV++)
-            if (XV[PV] === VV) return !0
-        }
+      return 1 !== nU && 0 !== (pU & nU - 1) && (qU.d.Warn("Array must be aligned to border of element size. Data will be copied."), ZU = !0), ZU ? new TU(PU.slice(pU, pU + hU * nU)) : new TU(PU, pU, hU)
+    }
+
+    function TU(UU, oU, yU, RU, DU, VU, ZU, nU) {
+      const TU = oU * kU(yU),
+        hU = ZU * oU;
+      if (nU.length !== hU) throw new Error("Output length is not valid");
+      if (5126 === yU && DU === TU)
+        if (UU instanceof Array) {
+          const oU = RU / 4;
+          nU.set(UU, oU)
+        } else if (ArrayBuffer.isView(UU)) {
+        const oU = UU.byteOffset + RU;
+        if (0 !== (3 & oU)) return qU.d.Warn("Float array must be aligned to 4-bytes border"), void nU.set(new Float32Array(UU.buffer.slice(oU, oU + hU * Float32Array.BYTES_PER_ELEMENT)));
+        const yU = new Float32Array(UU.buffer, oU, hU);
+        nU.set(yU)
+      } else {
+        const oU = new Float32Array(UU, RU, hU);
+        nU.set(oU)
+      } else MU(UU, RU, DU, oU, yU, hU, VU, ((UU, yU) => {
+        for (let qU = 0; qU < oU; qU++) nU[yU + qU] = UU[qU]
+      }))
+    }
+
+    function hU(UU, oU) {
+      let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      if (Array.isArray(UU)) {
+        for (let RU = 0; RU < oU; RU++)
+          if (UU[yU + RU] - qU > 65535) return !0;
         return !1
       }
-      clone(VV) {
-        const XV = tV.b.Clone((() => new nV(VV, this.xJ(), this._shaderPath, this._options, this._storeEffectOnSubMeshes)), this);
-        XV.name = VV, XV.id = VV, "object" === typeof XV._shaderPath && (XV._shaderPath = {
-          ...XV._shaderPath
-        }), this._options = {
-          ...this._options
-        };
-        const PV = Object.keys(this._options);
-        for (const tV of PV) {
-          const VV = this._options[tV];
-          Array.isArray(VV) && (this._options[tV] = VV.slice(0))
-        }
-        this.stencil.copyTo(XV.stencil);
-        for (const tV in this._textures) XV.setTexture(tV, this._textures[tV]);
-        for (const tV in this._internalTextures) XV.setInternalTexture(tV, this._internalTextures[tV]);
-        for (const tV in this._textureArrays) XV.setTextureArray(tV, this._textureArrays[tV]);
-        for (const tV in this._externalTextures) XV.setExternalTexture(tV, this._externalTextures[tV]);
-        for (const tV in this._ints) XV.setInt(tV, this._ints[tV]);
-        for (const tV in this._uints) XV.setUInt(tV, this._uints[tV]);
-        for (const tV in this._floats) XV.setFloat(tV, this._floats[tV]);
-        for (const tV in this._floatsArrays) XV.setFloats(tV, this._floatsArrays[tV]);
-        for (const tV in this._colors3) XV.setColor3(tV, this._colors3[tV]);
-        for (const tV in this._colors3Arrays) XV._colors3Arrays[tV] = this._colors3Arrays[tV];
-        for (const tV in this._colors4) XV.setColor4(tV, this._colors4[tV]);
-        for (const tV in this._colors4Arrays) XV._colors4Arrays[tV] = this._colors4Arrays[tV];
-        for (const tV in this._vectors2) XV.setVector2(tV, this._vectors2[tV]);
-        for (const tV in this._vectors3) XV.setVector3(tV, this._vectors3[tV]);
-        for (const tV in this._vectors4) XV.setVector4(tV, this._vectors4[tV]);
-        for (const tV in this._quaternions) XV.setQuaternion(tV, this._quaternions[tV]);
-        for (const tV in this._quaternionsArrays) XV._quaternionsArrays[tV] = this._quaternionsArrays[tV];
-        for (const tV in this._matrices) XV.setMatrix(tV, this._matrices[tV]);
-        for (const tV in this._matrixArrays) XV._matrixArrays[tV] = this._matrixArrays[tV].slice();
-        for (const tV in this._matrices3x3) XV.setMatrix3x3(tV, this._matrices3x3[tV]);
-        for (const tV in this._matrices2x2) XV.setMatrix2x2(tV, this._matrices2x2[tV]);
-        for (const tV in this._vectors2Arrays) XV.setArray2(tV, this._vectors2Arrays[tV]);
-        for (const tV in this._vectors3Arrays) XV.setArray3(tV, this._vectors3Arrays[tV]);
-        for (const tV in this._vectors4Arrays) XV.setArray4(tV, this._vectors4Arrays[tV]);
-        for (const tV in this._uniformBuffers) XV.setUniformBuffer(tV, this._uniformBuffers[tV]);
-        for (const tV in this._textureSamplers) XV.setTextureSampler(tV, this._textureSamplers[tV]);
-        for (const tV in this._storageBuffers) XV.setStorageBuffer(tV, this._storageBuffers[tV]);
-        return XV
+      return 4 === UU.BYTES_PER_ELEMENT
+    }
+
+    function PU(UU) {
+      const oU = UU.buffer;
+      if (oU instanceof ArrayBuffer) return UU;
+      const yU = new ArrayBuffer(UU.byteLength);
+      return new Uint8Array(yU).set(new Uint8Array(oU, UU.byteOffset, UU.byteLength)), yU
+    }
+  },
+  43265: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => aU,
+      g: () => sU,
+      i: () => rU,
+      h: () => HU,
+      l: () => bU
+    });
+    class qU {
+      constructor() {
+        this.children = []
       }
-      dispose(VV, XV, PV) {
-        if (XV) {
-          let VV;
-          for (VV in this._textures) this._textures[VV].dispose();
-          for (VV in this._internalTextures) this._internalTextures[VV].dispose();
-          for (VV in this._textureArrays) {
-            const XV = this._textureArrays[VV];
-            for (let VV = 0; VV < XV.length; VV++) XV[VV].dispose()
+      isValid(UU) {
+        return !0
+      }
+      process(UU, oU, yU) {
+        let qU = "";
+        if (this.line) {
+          let yU = this.line;
+          const RU = oU.processor;
+          if (RU) {
+            RU.lineProcessor && (yU = RU.lineProcessor(yU, oU.isFragment, oU.processingContext));
+            const qU = oU.processor?.attributeKeywordName ?? "attribute",
+              DU = oU.isFragment && oU.processor?.varyingFragmentKeywordName ? oU.processor?.varyingFragmentKeywordName : !oU.isFragment && oU.processor?.varyingVertexKeywordName ? oU.processor?.varyingVertexKeywordName : "varying";
+            if (!oU.isFragment && RU.attributeProcessor && this.line.startsWith(qU)) yU = RU.attributeProcessor(this.line, UU, oU.processingContext);
+            else if (RU.varyingProcessor && (RU.varyingCheck?.(this.line, oU.isFragment) || !RU.varyingCheck && this.line.startsWith(DU))) yU = RU.varyingProcessor(this.line, oU.isFragment, UU, oU.processingContext);
+            else if (RU.uniformProcessor && RU.uniformRegexp && RU.uniformRegexp.test(this.line)) oU.lookForClosingBracketForUniformBuffer || (yU = RU.uniformProcessor(this.line, oU.isFragment, UU, oU.processingContext));
+            else if (RU.uniformBufferProcessor && RU.uniformBufferRegexp && RU.uniformBufferRegexp.test(this.line)) oU.lookForClosingBracketForUniformBuffer || (yU = RU.uniformBufferProcessor(this.line, oU.isFragment, oU.processingContext), oU.lookForClosingBracketForUniformBuffer = !0);
+            else if (RU.textureProcessor && RU.textureRegexp && RU.textureRegexp.test(this.line)) yU = RU.textureProcessor(this.line, oU.isFragment, UU, oU.processingContext);
+            else if ((RU.uniformProcessor || RU.uniformBufferProcessor) && this.line.startsWith("uniform") && !oU.lookForClosingBracketForUniformBuffer) {
+              /uniform\s+(?:(?:highp)?|(?:lowp)?)\s*(\S+)\s+(\S+)\s*;/.test(this.line) ? RU.uniformProcessor && (yU = RU.uniformProcessor(this.line, oU.isFragment, UU, oU.processingContext)) : RU.uniformBufferProcessor && (yU = RU.uniformBufferProcessor(this.line, oU.isFragment, oU.processingContext), oU.lookForClosingBracketForUniformBuffer = !0)
+            }
+            oU.lookForClosingBracketForUniformBuffer && -1 !== this.line.indexOf("}") && (oU.lookForClosingBracketForUniformBuffer = !1, RU.endOfUniformBufferProcessor && (yU = RU.endOfUniformBufferProcessor(this.line, oU.isFragment, oU.processingContext)))
+          }
+          qU += yU + "\n"
+        }
+        for (const RU of this.children) qU += RU.process(UU, oU, yU);
+        return this.additionalDefineKey && (UU[this.additionalDefineKey] = this.additionalDefineValue || "true", yU[this.additionalDefineKey] = UU[this.additionalDefineKey]), qU
+      }
+    }
+    class RU {
+      constructor() {
+        this._lines = []
+      }
+      get currentLine() {
+        return this._lines[this.lineIndex]
+      }
+      get canRead() {
+        return this.lineIndex < this._lines.length - 1
+      }
+      set lines(UU) {
+        this._lines.length = 0;
+        for (const oU of UU) {
+          if (!oU || "\r" === oU) continue;
+          if ("#" === oU[0]) {
+            this._lines.push(oU);
+            continue
+          }
+          const UU = oU.trim();
+          if (!UU) continue;
+          if (UU.startsWith("//")) {
+            this._lines.push(oU);
+            continue
+          }
+          const yU = UU.indexOf(";");
+          if (-1 === yU) this._lines.push(UU);
+          else if (yU === UU.length - 1) UU.length > 1 && this._lines.push(UU);
+          else {
+            const UU = oU.split(";");
+            for (let oU = 0; oU < UU.length; oU++) {
+              let yU = UU[oU];
+              yU && (yU = yU.trim(), yU && this._lines.push(yU + (oU !== UU.length - 1 ? ";" : "")))
+            }
           }
         }
-        this._textures = {}, this._internalTextures = {}, super.dispose(VV, XV, PV)
       }
-      serialize() {
-        const VV = tV.b.Serialize(this);
-        let XV;
-        for (XV in VV.customType = "BABYLON.ShaderMaterial", VV.uniqueId = this.uniqueId, VV.options = this._options, VV.shaderPath = this._shaderPath, VV.storeEffectOnSubMeshes = this._storeEffectOnSubMeshes, VV.stencil = this.stencil.serialize(), VV.textures = {}, this._textures) VV.textures[XV] = this._textures[XV].serialize();
-        for (XV in VV.textureArrays = {}, this._textureArrays) {
-          VV.textureArrays[XV] = [];
-          const PV = this._textureArrays[XV];
-          for (let tV = 0; tV < PV.length; tV++) VV.textureArrays[XV].push(PV[tV].serialize())
+    }
+    class DU extends qU {
+      process(UU, oU, yU) {
+        for (let qU = 0; qU < this.children.length; qU++) {
+          const RU = this.children[qU];
+          if (RU.isValid(UU)) return RU.process(UU, oU, yU)
         }
-        for (XV in VV.ints = {}, this._ints) VV.ints[XV] = this._ints[XV];
-        for (XV in VV.uints = {}, this._uints) VV.uints[XV] = this._uints[XV];
-        for (XV in VV.floats = {}, this._floats) VV.floats[XV] = this._floats[XV];
-        for (XV in VV.floatsArrays = {}, this._floatsArrays) VV.floatsArrays[XV] = this._floatsArrays[XV];
-        for (XV in VV.colors3 = {}, this._colors3) {
-          const PV = this._colors3[XV];
-          VV.colors3[XV] = [PV.r, PV.g, PV.b]
+        return ""
+      }
+    }
+    class VU extends qU {
+      isValid(UU) {
+        return this.testExpression.isTrue(UU)
+      }
+    }
+    class kU {
+      isTrue(UU) {
+        return !0
+      }
+      static postfixToInfix(UU) {
+        const oU = [];
+        for (const yU of UU)
+          if (void 0 === kU._OperatorPriority[yU]) oU.push(yU);
+          else {
+            const UU = oU[oU.length - 1],
+              qU = oU[oU.length - 2];
+            oU.length -= 2, oU.push(`(${qU}${yU}${UU})`)
+          } return oU[oU.length - 1]
+      }
+      static infixToPostfix(UU) {
+        const oU = kU._InfixToPostfixCache.get(UU);
+        if (oU) return oU.accessTime = Date.now(), oU.result;
+        if (!UU.includes("&&") && !UU.includes("||") && !UU.includes(")") && !UU.includes("(")) return [UU];
+        const yU = [];
+        let qU = -1;
+        const RU = () => {
+            nU = nU.trim(), "" !== nU && (yU.push(nU), nU = "")
+          },
+          DU = UU => {
+            qU < kU._Stack.length - 1 && (kU._Stack[++qU] = UU)
+          },
+          VU = () => kU._Stack[qU],
+          MU = () => -1 === qU ? "!!INVALID EXPRESSION!!" : kU._Stack[qU--];
+        let ZU = 0,
+          nU = "";
+        for (; ZU < UU.length;) {
+          const oU = UU.charAt(ZU),
+            TU = ZU < UU.length - 1 ? UU.substring(ZU, 2 + ZU) : "";
+          if ("(" === oU) nU = "", DU(oU);
+          else if (")" === oU) {
+            for (RU(); - 1 !== qU && "(" !== VU();) yU.push(MU());
+            MU()
+          } else if (kU._OperatorPriority[TU] > 1) {
+            for (RU(); - 1 !== qU && kU._OperatorPriority[VU()] >= kU._OperatorPriority[TU];) yU.push(MU());
+            DU(TU), ZU++
+          } else nU += oU;
+          ZU++
         }
-        for (XV in VV.colors3Arrays = {}, this._colors3Arrays) VV.colors3Arrays[XV] = this._colors3Arrays[XV];
-        for (XV in VV.colors4 = {}, this._colors4) {
-          const PV = this._colors4[XV];
-          VV.colors4[XV] = [PV.r, PV.g, PV.b, PV.a]
+        for (RU(); - 1 !== qU;) "(" === VU() ? MU() : yU.push(MU());
+        return kU._InfixToPostfixCache.size >= kU.InfixToPostfixCacheLimitSize && kU.ClearCache(), kU._InfixToPostfixCache.set(UU, {
+          result: yU,
+          accessTime: Date.now()
+        }), yU
+      }
+      static ClearCache() {
+        const UU = Array.from(kU._InfixToPostfixCache.entries()).sort(((UU, oU) => UU[1].accessTime - oU[1].accessTime));
+        for (let oU = 0; oU < kU.InfixToPostfixCacheCleanupSize; oU++) kU._InfixToPostfixCache.delete(UU[oU][0])
+      }
+    }
+    kU.InfixToPostfixCacheLimitSize = 5e4, kU.InfixToPostfixCacheCleanupSize = 25e3, kU._InfixToPostfixCache = new Map, kU._OperatorPriority = {
+      ")": 0,
+      "(": 1,
+      "||": 2,
+      "&&": 3
+    }, kU._Stack = ["", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""];
+    class MU extends kU {
+      constructor(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        super(), this.define = UU, this.not = oU
+      }
+      isTrue(UU) {
+        let oU = void 0 !== UU[this.define];
+        return this.not && (oU = !oU), oU
+      }
+    }
+    class ZU extends kU {
+      isTrue(UU) {
+        return this.leftOperand.isTrue(UU) || this.rightOperand.isTrue(UU)
+      }
+    }
+    class nU extends kU {
+      isTrue(UU) {
+        return this.leftOperand.isTrue(UU) && this.rightOperand.isTrue(UU)
+      }
+    }
+    class TU extends kU {
+      constructor(UU, oU, yU) {
+        super(), this.define = UU, this.operand = oU, this.testValue = yU
+      }
+      toString() {
+        return `${this.define} ${this.operand} ${this.testValue}`
+      }
+      isTrue(UU) {
+        let oU = !1;
+        const yU = parseInt(void 0 != UU[this.define] ? UU[this.define] : this.define),
+          qU = parseInt(void 0 != UU[this.testValue] ? UU[this.testValue] : this.testValue);
+        if (isNaN(yU) || isNaN(qU)) return !1;
+        switch (this.operand) {
+          case ">":
+            oU = yU > qU;
+            break;
+          case "<":
+            oU = yU < qU;
+            break;
+          case "<=":
+            oU = yU <= qU;
+            break;
+          case ">=":
+            oU = yU >= qU;
+            break;
+          case "==":
+            oU = yU === qU;
+            break;
+          case "!=":
+            oU = yU !== qU
         }
-        for (XV in VV.colors4Arrays = {}, this._colors4Arrays) VV.colors4Arrays[XV] = this._colors4Arrays[XV];
-        for (XV in VV.vectors2 = {}, this._vectors2) {
-          const PV = this._vectors2[XV];
-          VV.vectors2[XV] = [PV.x, PV.y]
-        }
-        for (XV in VV.vectors3 = {}, this._vectors3) {
-          const PV = this._vectors3[XV];
-          VV.vectors3[XV] = [PV.x, PV.y, PV.z]
-        }
-        for (XV in VV.vectors4 = {}, this._vectors4) {
-          const PV = this._vectors4[XV];
-          VV.vectors4[XV] = [PV.x, PV.y, PV.z, PV.w]
-        }
-        for (XV in VV.quaternions = {}, this._quaternions) VV.quaternions[XV] = this._quaternions[XV].lfV();
-        for (XV in VV.matrices = {}, this._matrices) VV.matrices[XV] = this._matrices[XV].lfV();
-        for (XV in VV.matrixArray = {}, this._matrixArrays) VV.matrixArray[XV] = this._matrixArrays[XV];
-        for (XV in VV.matrices3x3 = {}, this._matrices3x3) VV.matrices3x3[XV] = this._matrices3x3[XV];
-        for (XV in VV.matrices2x2 = {}, this._matrices2x2) VV.matrices2x2[XV] = this._matrices2x2[XV];
-        for (XV in VV.vectors2Arrays = {}, this._vectors2Arrays) VV.vectors2Arrays[XV] = this._vectors2Arrays[XV];
-        for (XV in VV.vectors3Arrays = {}, this._vectors3Arrays) VV.vectors3Arrays[XV] = this._vectors3Arrays[XV];
-        for (XV in VV.vectors4Arrays = {}, this._vectors4Arrays) VV.vectors4Arrays[XV] = this._vectors4Arrays[XV];
-        for (XV in VV.quaternionsArrays = {}, this._quaternionsArrays) VV.quaternionsArrays[XV] = this._quaternionsArrays[XV];
-        return VV
+        return oU
+      }
+    }
+    var hU = yU(43262),
+      PU = yU(43259);
+    const pU = /defined\s*?\((.+?)\)/g,
+      mU = /defined\s*?\[(.+?)\]/g,
+      CU = /#include\s?<(.+)>(\((.*)\))*(\[(.*)\])*/g,
+      wU = /__decl__/,
+      KU = /light\{X\}.(\w*)/g,
+      FU = /\{X\}/g,
+      eU = [],
+      lU = /(#ifdef)|(#else)|(#elif)|(#endif)|(#ifndef)|(#if)/;
+
+    function sU(UU) {
+      UU.processor && UU.processor.initializeShaders && UU.processor.initializeShaders(UU.processingContext)
+    }
+
+    function rU(UU, oU, yU, qU) {
+      oU.processor?.preProcessShaderCode && (UU = oU.processor.preProcessShaderCode(UU, oU.isFragment)), HU(UU, oU, (UU => {
+        oU.processCodeAfterIncludes && (UU = oU.processCodeAfterIncludes(oU.isFragment ? "fragment" : "vertex", UU, oU.defines));
+        const RU = function(UU, oU, yU) {
+          let qU = function(UU, oU) {
+            if (oU.processor?.noPrecision) return UU;
+            const yU = oU.shouldUseHighPrecisionShader; - 1 === UU.indexOf("precision highp float") ? UU = yU ? "precision highp float;\n" + UU : "precision mediump float;\n" + UU : yU || (UU = UU.replace("precision highp float", "precision mediump float"));
+            return UU
+          }(UU, oU);
+          if (!oU.processor) return qU;
+          if (0 === oU.processor.shaderLanguage && -1 !== qU.indexOf("#version 3") && (qU = qU.replace("#version 300 es", ""), !oU.processor.parseGLES3)) return qU;
+          const RU = oU.defines,
+            DU = AU(oU, yU);
+          oU.processor.preProcessor && (qU = oU.processor.preProcessor(qU, RU, DU, oU.isFragment, oU.processingContext));
+          const VU = {};
+          qU = QU(qU, DU, oU, VU), oU.processor.postProcessor && (qU = oU.processor.postProcessor(qU, RU, oU.isFragment, oU.processingContext, yU ? {
+            drawBuffersExtensionDisabled: !yU.getCaps().drawBuffersExtension
+          } : {}, DU, VU));
+          yU?._features.needShaderCodeInlining && (qU = yU.inlineShaderCode(qU));
+          return qU
+        }(UU, oU, qU);
+        yU(RU, UU)
+      }))
+    }
+
+    function aU(UU, oU, yU) {
+      return yU.processor && yU.processor.finalizeShaders ? yU.processor.finalizeShaders(UU, oU, yU.processingContext) : {
+        vertexCode: UU,
+        fragmentCode: oU
       }
     }
 
-    function eV(VV, XV, PV) {
-      const pV = tV.b.Parse((() => new nV(VV.name, XV, VV.shaderPath, VV.options, VV.storeEffectOnSubMeshes)), VV, XV, PV);
-      let IV;
-      for (IV in VV.stencil && pV.stencil.parse(VV.stencil, XV, PV), VV.textures) pV.setTexture(IV, SV.g.Parse(VV.textures[IV], XV, PV));
-      for (IV in VV.textureArrays) {
-        const tV = VV.textureArrays[IV],
-          fV = [];
-        for (let VV = 0; VV < tV.length; VV++) fV.push(SV.g.Parse(tV[VV], XV, PV));
-        pV.setTextureArray(IV, fV)
-      }
-      for (IV in VV.ints) pV.setInt(IV, VV.ints[IV]);
-      for (IV in VV.uints) pV.setUInt(IV, VV.uints[IV]);
-      for (IV in VV.floats) pV.setFloat(IV, VV.floats[IV]);
-      for (IV in VV.floatsArrays) pV.setFloats(IV, VV.floatsArrays[IV]);
-      for (IV in VV.colors3) {
-        const XV = VV.colors3[IV];
-        pV.setColor3(IV, {
-          r: XV[0],
-          g: XV[1],
-          b: XV[2]
-        })
-      }
-      for (IV in VV.colors3Arrays) {
-        const XV = VV.colors3Arrays[IV].reduce(((VV, XV, PV) => (PV % 3 === 0 ? VV.push([XV]) : VV[VV.length - 1].push(XV), VV)), []).map((VV => ({
-          r: VV[0],
-          g: VV[1],
-          b: VV[2]
-        })));
-        pV.setColor3Array(IV, XV)
-      }
-      for (IV in VV.colors4) {
-        const XV = VV.colors4[IV];
-        pV.setColor4(IV, {
-          r: XV[0],
-          g: XV[1],
-          b: XV[2],
-          a: XV[3]
-        })
-      }
-      for (IV in VV.colors4Arrays) {
-        const XV = VV.colors4Arrays[IV].reduce(((VV, XV, PV) => (PV % 4 === 0 ? VV.push([XV]) : VV[VV.length - 1].push(XV), VV)), []).map((VV => ({
-          r: VV[0],
-          g: VV[1],
-          b: VV[2],
-          a: VV[3]
-        })));
-        pV.setColor4Array(IV, XV)
-      }
-      for (IV in VV.vectors2) {
-        const XV = VV.vectors2[IV];
-        pV.setVector2(IV, {
-          x: XV[0],
-          y: XV[1]
-        })
-      }
-      for (IV in VV.vectors3) {
-        const XV = VV.vectors3[IV];
-        pV.setVector3(IV, {
-          x: XV[0],
-          y: XV[1],
-          z: XV[2]
-        })
-      }
-      for (IV in VV.vectors4) {
-        const XV = VV.vectors4[IV];
-        pV.setVector4(IV, {
-          x: XV[0],
-          y: XV[1],
-          z: XV[2],
-          w: XV[3]
-        })
-      }
-      for (IV in VV.quaternions) pV.setQuaternion(IV, fV.f.FromArray(VV.quaternions[IV]));
-      for (IV in VV.matrices) pV.setMatrix(IV, fV.b.FromArray(VV.matrices[IV]));
-      const gV = pV;
-      for (IV in VV.matrixArray) gV._matrixArrays[IV] = new Float32Array(VV.matrixArray[IV]);
-      for (IV in VV.matrices3x3) pV.setMatrix3x3(IV, VV.matrices3x3[IV]);
-      for (IV in VV.matrices2x2) pV.setMatrix2x2(IV, VV.matrices2x2[IV]);
-      for (IV in VV.vectors2Arrays) pV.setArray2(IV, VV.vectors2Arrays[IV]);
-      for (IV in VV.vectors3Arrays) pV.setArray3(IV, VV.vectors3Arrays[IV]);
-      for (IV in VV.vectors4Arrays) pV.setArray4(IV, VV.vectors4Arrays[IV]);
-      for (IV in VV.quaternionsArrays) pV.setArray4(IV, VV.quaternionsArrays[IV]);
-      return pV
+    function OU(UU) {
+      const oU = /defined\((.+)\)/.exec(UU);
+      if (oU && oU.length) return new MU(oU[1].trim(), "!" === UU[0]);
+      const yU = ["==", "!=", ">=", "<=", "<", ">"];
+      let qU = "",
+        RU = 0;
+      for (qU of yU)
+        if (RU = UU.indexOf(qU), RU > -1) break;
+      if (-1 === RU) return new MU(UU);
+      const DU = UU.substring(0, RU).trim(),
+        VU = UU.substring(RU + qU.length).trim();
+      return new TU(DU, qU, VU)
     }
-    async function sV(VV, XV, PV) {
-      let tV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "";
-      return await new Promise(((pV, fV) => {
-        const IV = new jV.e;
-        IV.addEventListener("readystatechange", (() => {
-          if (4 == IV.readyState)
-            if (200 == IV.status) {
-              const XV = eV(JSON.parse(IV.responseText), PV || cV.c.LastCreatedScene, tV);
-              VV && (XV.name = VV), pV(XV)
-            } else fV("Unable to load the ShaderMaterial")
-        })), IV.open("GET", XV), IV.send()
-      }))
-    }
-    async function YV(VV, XV) {
-      let PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-      const tV = this?.SnippetUrl ?? nV.SnippetUrl;
-      return await new Promise(((pV, fV) => {
-        const IV = new jV.e;
-        IV.addEventListener("readystatechange", (() => {
-          if (4 == IV.readyState)
-            if (200 == IV.status) {
-              const tV = JSON.parse(JSON.parse(IV.responseText).jsonPayload),
-                fV = eV(JSON.parse(tV.shaderMaterial), XV || cV.c.LastCreatedScene, PV);
-              fV.snippetId = VV, pV(fV)
-            } else fV("Unable to load the snippet " + VV)
-        })), IV.open("GET", tV + "/" + VV.replace(/#/g, "/")), IV.send()
-      }))
-    }
-    nV.SnippetUrl = "https://snippet.babylonjs.com";
-    const UV = YV;
-    let CV = !1;
 
-    function lV() {
-      CV || (CV = !0, nV.Parse = eV, nV.ParseFromFileAsync = sV, nV.ParseFromSnippetAsync = YV, nV.CreateFromSnippetAsync = UV, (0, TV.g)("BABYLON.ShaderMaterial", nV))
+    function JU(UU, oU) {
+      const yU = new VU,
+        qU = UU.substring(0, oU);
+      let RU = UU.substring(oU);
+      return RU = RU.substring(0, (RU.indexOf("//") + 1 || RU.length + 1) - 1).trim(), yU.testExpression = "#ifdef" === qU ? new MU(RU) : "#ifndef" === qU ? new MU(RU, !0) : function(UU) {
+        UU = UU.replace(pU, "defined[$1]");
+        const oU = kU.infixToPostfix(UU),
+          yU = [];
+        for (const RU of oU)
+          if ("||" !== RU && "&&" !== RU) yU.push(RU);
+          else if (yU.length >= 2) {
+          let UU = yU[yU.length - 1],
+            oU = yU[yU.length - 2];
+          yU.length -= 2;
+          const qU = "&&" == RU ? new nU : new ZU;
+          "string" === typeof UU && (UU = UU.replace(mU, "defined($1)")), "string" === typeof oU && (oU = oU.replace(mU, "defined($1)")), qU.leftOperand = "string" === typeof oU ? OU(oU) : oU, qU.rightOperand = "string" === typeof UU ? OU(UU) : UU, yU.push(qU)
+        }
+        let qU = yU[yU.length - 1];
+        return "string" === typeof qU && (qU = qU.replace(mU, "defined($1)")), "string" === typeof qU ? OU(qU) : qU
+      }(RU), yU
     }
+
+    function GU(UU, oU, yU, RU) {
+      let DU;
+      for (; YU(UU, yU, RU);) {
+        DU = UU.currentLine;
+        const VU = DU.substring(0, 5).toLowerCase();
+        if ("#else" === VU) {
+          const yU = new qU;
+          return oU.children.push(yU), void YU(UU, yU, RU)
+        }
+        if ("#elif" === VU) {
+          const UU = JU(DU, 5);
+          oU.children.push(UU), yU = UU
+        }
+      }
+    }
+
+    function YU(UU, oU, yU) {
+      for (; UU.canRead;) {
+        UU.lineIndex++;
+        const RU = UU.currentLine;
+        if (RU.indexOf("#") >= 0) {
+          const qU = lU.exec(RU);
+          if (qU && qU.length) {
+            switch (qU[0]) {
+              case "#ifdef": {
+                const qU = new DU;
+                oU.children.push(qU);
+                const VU = JU(RU, 6);
+                qU.children.push(VU), GU(UU, qU, VU, yU);
+                break
+              }
+              case "#else":
+              case "#elif":
+                return !0;
+              case "#endif":
+                return !1;
+              case "#ifndef": {
+                const qU = new DU;
+                oU.children.push(qU);
+                const VU = JU(RU, 7);
+                qU.children.push(VU), GU(UU, qU, VU, yU);
+                break
+              }
+              case "#if": {
+                const qU = new DU,
+                  VU = JU(RU, 3);
+                oU.children.push(qU), qU.children.push(VU), GU(UU, qU, VU, yU);
+                break
+              }
+            }
+            continue
+          }
+        }
+        const VU = new qU;
+        if (VU.line = RU, oU.children.push(VU), "#" === RU[0] && "d" === RU[1]) {
+          const UU = RU.replace(";", "").split(" ");
+          VU.additionalDefineKey = UU[1], 3 === UU.length && (VU.additionalDefineValue = UU[2])
+        }
+      }
+      return !1
+    }
+
+    function QU(UU, oU, yU, DU) {
+      const VU = new qU,
+        kU = new RU;
+      return kU.lineIndex = -1, kU.lines = UU.split("\n"), YU(kU, VU, DU), VU.process(oU, yU, DU)
+    }
+
+    function AU(UU, oU) {
+      const yU = UU.defines,
+        qU = {};
+      for (const RU of yU) {
+        const UU = RU.replace("#define", "").replace(";", "").trim().split(" ");
+        qU[UU[0]] = UU.length > 1 ? UU[1] : ""
+      }
+      return 0 === UU.processor?.shaderLanguage && (qU.GL_ES = "true"), qU.__VERSION__ = UU.version, qU[UU.platformName] = "true", (0, PU.g)(qU, oU?.isNDCHalfZRange, oU?.tVU, oU?.useExactSrgbConversions), qU
+    }
+
+    function HU(UU, oU, yU) {
+      let qU;
+      for (eU.length = 0; null !== (qU = CU.exec(UU));) eU.push(qU);
+      let RU = [UU],
+        DU = !1;
+      for (const kU of eU) {
+        let UU = kU[1];
+        if (-1 !== UU.indexOf("__decl__") && (UU = UU.replace(wU, ""), oU.supportsUniformBuffers && (UU = UU.replace("Vertex", "Ubo").replace("Fragment", "Ubo")), UU += "Declaration"), !oU.includesShadersStore[UU]) {
+          const qU = oU.shadersRepository + "ShadersInclude/" + UU + ".fx";
+          return void bU.loadFile(qU, (qU => {
+            oU.includesShadersStore[UU] = qU, HU(RU.join(""), oU, yU)
+          }))
+        } {
+          let yU = oU.includesShadersStore[UU];
+          if (kU[2]) {
+            const UU = kU[3].split(",");
+            for (let oU = 0; oU < UU.length; oU += 2) {
+              const qU = new RegExp(UU[oU], "g"),
+                RU = UU[oU + 1];
+              yU = yU.replace(qU, RU)
+            }
+          }
+          if (kU[4]) {
+            const UU = kU[5];
+            if (-1 !== UU.indexOf("..")) {
+              const qU = UU.split(".."),
+                RU = parseInt(qU[0]);
+              let DU = parseInt(qU[1]),
+                VU = yU.slice(0);
+              yU = "", isNaN(DU) && (DU = oU.indexParameters[qU[1]]);
+              for (let UU = RU; UU < DU; UU++) oU.supportsUniformBuffers || (VU = VU.replace(KU, ((UU, oU) => oU + "{X}"))), yU += VU.replace(FU, UU.toString()) + "\n"
+            } else oU.supportsUniformBuffers || (yU = yU.replace(KU, ((UU, oU) => oU + "{X}"))), yU = yU.replace(FU, UU)
+          }
+          const qU = [];
+          for (const UU of RU) {
+            const oU = UU.split(kU[0]);
+            for (let UU = 0; UU < oU.length - 1; UU++) qU.push(oU[UU]), qU.push(yU);
+            qU.push(oU[oU.length - 1])
+          }
+          RU = qU, DU = DU || yU.indexOf("#include<") >= 0 || yU.indexOf("#include <") >= 0
+        }
+      }
+      eU.length = 0;
+      const VU = RU.join("");
+      DU ? HU(VU.toString(), oU, yU) : yU(VU)
+    }
+    const bU = {
+      loadFile: (UU, oU, yU, qU, RU, DU) => {
+        throw (0, hU.k)("FileTools")
+      }
+    }
+  },
+  43259: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => RU,
+      c: () => DU,
+      g: () => kU,
+      j: () => VU,
+      l: () => MU
+    });
+    var qU = yU(43262);
+    const RU = {};
+
+    function DU(UU, oU) {
+      return (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "") + (oU ? oU + "\n" : "") + UU
+    }
+
+    function VU(UU, oU, yU, DU, VU, kU, MU) {
+      const ZU = MU || RU.loadFile;
+      if (!ZU) throw (0, qU.k)("FileTools");
+      return ZU(UU, oU, yU, DU, VU, kU)
+    }
+
+    function kU(UU, oU, yU, qU) {
+      if (UU) return oU ? UU.IS_NDC_HALF_ZRANGE = "" : delete UU.IS_NDC_HALF_ZRANGE, yU ? UU.USE_REVERSE_DEPTHBUFFER = "" : delete UU.USE_REVERSE_DEPTHBUFFER, void(qU ? UU.USE_EXACT_SRGB_CONVERSIONS = "" : delete UU.USE_EXACT_SRGB_CONVERSIONS);
+      {
+        let UU = "";
+        return oU && (UU += "#define IS_NDC_HALF_ZRANGE"), yU && (UU && (UU += "\n"), UU += "#define USE_REVERSE_DEPTHBUFFER"), qU && (UU && (UU += "\n"), UU += "#define USE_EXACT_SRGB_CONVERSIONS"), UU
+      }
+    }
+
+    function MU(UU, oU) {
+      let yU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        qU = arguments.length > 3 ? arguments[3] : void 0;
+      switch (UU) {
+        case 3: {
+          const UU = new Int8Array(oU);
+          return qU && UU.set(new Int8Array(qU)), UU
+        }
+        case 0: {
+          const UU = new Uint8Array(oU);
+          return qU && UU.set(new Uint8Array(qU)), UU
+        }
+        case 4: {
+          const UU = "number" !== typeof oU ? new Int16Array(oU) : new Int16Array(yU ? oU / 2 : oU);
+          return qU && UU.set(new Int16Array(qU)), UU
+        }
+        case 5:
+        case 8:
+        case 9:
+        case 10:
+        case 2: {
+          const UU = "number" !== typeof oU ? new Uint16Array(oU) : new Uint16Array(yU ? oU / 2 : oU);
+          return qU && UU.set(new Uint16Array(qU)), UU
+        }
+        case 6: {
+          const UU = "number" !== typeof oU ? new Int32Array(oU) : new Int32Array(yU ? oU / 4 : oU);
+          return qU && UU.set(new Int32Array(qU)), UU
+        }
+        case 7:
+        case 11:
+        case 12:
+        case 13:
+        case 14:
+        case 15: {
+          const UU = "number" !== typeof oU ? new Uint32Array(oU) : new Uint32Array(yU ? oU / 4 : oU);
+          return qU && UU.set(new Uint32Array(qU)), UU
+        }
+        case 1: {
+          const UU = "number" !== typeof oU ? new Float32Array(oU) : new Float32Array(yU ? oU / 4 : oU);
+          return qU && UU.set(new Float32Array(qU)), UU
+        }
+      }
+      const RU = new Uint8Array(oU);
+      return qU && RU.set(new Uint8Array(qU)), RU
+    }
+  },
+  43262: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => ZU,
+      d: () => nU,
+      h: () => MU,
+      k: () => RU
+    });
+    const qU = {};
+
+    function RU(UU) {
+      if (!(arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) || !qU[UU]) return qU[UU] = !0, `${UU} needs to be imported before as it contains a side-effect required by your code.`
+    }
+    const DU = {};
+    let VU = !1,
+      kU = 0;
+
+    function MU(UU, oU) {
+      let yU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const qU = function() {
+        if ((yU || VU) && 0 === kU) {
+          const yU = `${UU}.${oU}`;
+          DU[yU] || (DU[yU] = !0, console.warn(`[Babylon.js] ${yU}() requires a side-effect import. See: https://doc.babylonjs.com/setup/treeshaking`))
+        }
+      };
+      return qU.__isSideEffectStub = !0, qU
+    }
+
+    function ZU(UU) {
+      return !!UU && !UU.__isSideEffectStub
+    }
+
+    function nU(UU, oU) {
+      return {
+        get() {},
+        set(UU) {
+          Object.defineProperty(this, oU, {
+            value: UU,
+            writable: !0,
+            configurable: !0,
+            enumerable: !0
+          })
+        },
+        configurable: !0,
+        enumerable: !0
+      }
+    }
+  },
+  43250: (UU, oU, yU) => {
+    function qU() {
+      return "undefined" !== typeof window
+    }
+
+    function RU() {
+      return "undefined" !== typeof navigator
+    }
+
+    function DU() {
+      return "undefined" !== typeof document
+    }
+
+    function VU(UU) {
+      let oU = "",
+        yU = UU.firstChild;
+      for (; yU;) 3 === yU.nodeType && (oU += yU.textContent), yU = yU.nextSibling;
+      return oU
+    }
+    yU.d(oU, {
+      b: () => VU,
+      c: () => DU,
+      e: () => RU,
+      h: () => qU
+    })
+  },
+  43443: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => qU,
+      e: () => RU,
+      g: () => DU
+    });
+    class qU extends Error {}
+    qU._setPrototypeOf = Object.setPrototypeOf || ((UU, oU) => (UU.__proto__ = oU, UU));
+    const RU = {
+      MeshInvalidPositionsError: 0,
+      UnsupportedTextureError: 1e3,
+      GLTFLoaderUnexpectedMagicError: 2e3,
+      SceneLoaderError: 3e3,
+      LoadFileError: 4e3,
+      RequestFileError: 4001,
+      ReadFileError: 4002
+    };
+    class DU extends qU {
+      constructor(UU, oU, yU) {
+        super(UU), this.errorCode = oU, this.innerError = yU, this.name = "RuntimeError", qU._setPrototypeOf(this, DU.prototype)
+      }
+    }
+  },
+  43432: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => AU,
+      f: () => FU,
+      h: () => JU,
+      k: () => YU,
+      m: () => aU,
+      q: () => sU,
+      u: () => rU,
+      x: () => zU,
+      z: () => OU,
+      D: () => eU
+    });
+    var qU = yU(43440),
+      RU = yU(43250),
+      DU = yU(40003);
+    class VU {}
+    VU.FilesToLoad = {};
+    var kU = yU(43443),
+      MU = yU(43447),
+      ZU = yU(39996),
+      nU = yU(43259),
+      TU = yU(43265),
+      hU = yU(41680),
+      PU = yU(43272),
+      pU = yU(43449);
+    const mU = new RegExp(/^data:([^,]+\/[^,]+)?;base64,/i);
+    class CU extends kU.g {
+      constructor(UU, oU) {
+        super(UU, kU.e.LoadFileError), this.name = "LoadFileError", kU.b._setPrototypeOf(this, CU.prototype), oU instanceof qU.e ? this.request = oU : this.file = oU
+      }
+    }
+    class wU extends kU.g {
+      constructor(UU, oU) {
+        super(UU, kU.e.RequestFileError), this.request = oU, this.name = "RequestFileError", kU.b._setPrototypeOf(this, wU.prototype)
+      }
+    }
+    class KU extends kU.g {
+      constructor(UU, oU) {
+        super(UU, kU.e.ReadFileError), this.file = oU, this.name = "ReadFileError", kU.b._setPrototypeOf(this, KU.prototype)
+      }
+    }
+    const FU = {
+        DefaultRetryStrategy: class {
+          static ExponentialBackoff() {
+            let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 3,
+              oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 500;
+            return (yU, qU, RU) => 0 !== qU.status || RU >= UU || -1 !== yU.indexOf("file:") ? -1 : Math.pow(2, RU) * oU
+          }
+        }.ExponentialBackoff(),
+        BaseUrl: "",
+        CorsBehavior: "anonymous",
+        PreprocessUrl: UU => UU,
+        ScriptBaseUrl: "",
+        ScriptPreprocessUrl: UU => UU,
+        CleanUrl: UU => UU = UU.replace(/#/gm, "%23")
+      },
+      eU = (UU, oU) => {
+        if ((!UU || 0 !== UU.indexOf("data:")) && FU.CorsBehavior)
+          if ("string" === typeof FU.CorsBehavior || FU.CorsBehavior instanceof String) oU.crossOrigin = FU.CorsBehavior;
+          else {
+            const yU = FU.CorsBehavior(UU);
+            yU && (oU.crossOrigin = yU)
+          }
+      },
+      lU = {
+        getRequiredSize: null
+      },
+      sU = function(UU, oU, yU, RU) {
+        let DU, kU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "",
+          nU = arguments.length > 5 ? arguments[5] : void 0,
+          TU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : ZU.c.LastCreatedEngine;
+        if ("undefined" === typeof HTMLImageElement && !TU?._features.forceBitmapOverHTMLImageElement) return yU("LoadImage is only supported in web or BabylonNative environments."), null;
+        if (TU?._features.forceBitmapOverHTMLImageElement && "string" !== typeof UU && "undefined" !== typeof Blob) {
+          let qU;
+          if (UU instanceof Blob) qU = UU;
+          else {
+            const oU = UU instanceof ArrayBuffer ? UU : (0, pU.i)(UU);
+            qU = new Blob([oU], {
+              type: kU
+            })
+          }
+          return TU.createImageBitmap(qU, {
+            premultiplyAlpha: "none",
+            colorSpaceConversion: "none",
+            ...nU
+          }).then(oU).catch((oU => {
+            yU && yU("Error while trying to load image: " + UU, oU)
+          })), null
+        }
+        let hU = !1;
+        if (UU instanceof ArrayBuffer || ArrayBuffer.isView(UU))
+          if ("undefined" !== typeof Blob && "undefined" !== typeof URL) {
+            let oU;
+            oU = UU instanceof ArrayBuffer ? UU : (0, pU.i)(UU), DU = URL.createObjectURL(new Blob([oU], {
+              type: kU
+            })), hU = !0
+          } else DU = `data:${kU};base64,` + (0, MU.i)(UU);
+        else UU instanceof Blob ? (DU = URL.createObjectURL(UU), hU = !0) : (DU = FU.CleanUrl(UU), DU = FU.PreprocessUrl(DU));
+        const PU = oU => {
+          if (yU) {
+            const qU = DU || UU.toString();
+            yU(`Error while trying to load image: ${0===qU.indexOf("http")||qU.length<=128?qU:qU.slice(0,128)+"..."}`, oU)
+          }
+        };
+        if (TU?._features.forceBitmapOverHTMLImageElement) return aU(DU, (qU => {
+          TU.createImageBitmap(new Blob([qU], {
+            type: kU
+          }), {
+            premultiplyAlpha: "none",
+            colorSpaceConversion: "none",
+            ...nU
+          }).then((UU => {
+            oU(UU), hU && URL.revokeObjectURL(DU)
+          })).catch((oU => {
+            yU && yU("Error while trying to load image: " + UU, oU)
+          }))
+        }), void 0, RU || void 0, !0, ((UU, oU) => {
+          PU(oU)
+        })), null;
+        const mU = new Image;
+        if (lU.getRequiredSize) {
+          const oU = lU.getRequiredSize(UU);
+          oU.width && (mU.width = oU.width), oU.height && (mU.height = oU.height)
+        }
+        eU(DU, mU);
+        const CU = [],
+          wU = () => {
+            for (const UU of CU) UU.target.removeEventListener(UU.name, UU.handler);
+            CU.length = 0
+          };
+        CU.push({
+          target: mU,
+          name: "load",
+          handler: () => {
+            wU(), oU(mU), hU && mU.src && URL.revokeObjectURL(mU.src)
+          }
+        }), CU.push({
+          target: mU,
+          name: "error",
+          handler: UU => {
+            wU(), PU(UU), hU && mU.src && URL.revokeObjectURL(mU.src)
+          }
+        }), CU.push({
+          target: document,
+          name: "securitypolicyviolation",
+          handler: UU => {
+            if (UU.blockedURI !== mU.src || "CT" === UU.disposition) return;
+            wU();
+            const oU = new Error(`CSP violation of policy ${UU.effectiveDirective} ${UU.blockedURI}. Current policy is ${UU.originalPolicy}`);
+            ZU.c.UseFallbackTexture = !1, PU(oU), hU && mU.src && URL.revokeObjectURL(mU.src), mU.src = ""
+          }
+        }), (() => {
+          for (const UU of CU) UU.target.addEventListener(UU.name, UU.handler)
+        })();
+        const KU = "blob:" === DU.substring(0, 5),
+          sU = "data:" === DU.substring(0, 5),
+          rU = () => {
+            KU || sU || !qU.e.IsCustomRequestAvailable ? mU.src = DU : aU(DU, ((UU, oU, yU) => {
+              const qU = new Blob([UU], {
+                  type: !kU && yU ? yU : kU
+                }),
+                RU = URL.createObjectURL(qU);
+              hU = !0, mU.src = RU
+            }), void 0, RU || void 0, !0, ((UU, oU) => {
+              PU(oU)
+            }))
+          },
+          OU = () => {
+            RU && RU.loadImage(DU, mU)
+          };
+        if (!KU && !sU && RU && RU.enableTexturesOffline) RU.open(OU, rU);
+        else {
+          if (-1 !== DU.indexOf("file:")) {
+            const UU = decodeURIComponent(DU.substring(5).toLowerCase());
+            if (VU.FilesToLoad[UU] && "undefined" !== typeof URL) {
+              try {
+                let oU;
+                try {
+                  oU = URL.createObjectURL(VU.FilesToLoad[UU])
+                } catch (JU) {
+                  oU = URL.createObjectURL(VU.FilesToLoad[UU])
+                }
+                mU.src = oU, hU = !0
+              } catch (GU) {
+                mU.src = ""
+              }
+              return mU
+            }
+          }
+          rU()
+        }
+        return mU
+      },
+      rU = (UU, oU, yU, qU, RU) => {
+        const VU = new FileReader,
+          kU = {
+            onCompleteObservable: new DU.e,
+            abort: () => VU.abort()
+          };
+        return VU.onloadend = () => kU.onCompleteObservable.notifyObservers(kU), RU && (VU.onerror = () => {
+          RU(new KU(`Unable to read ${UU.name}`, UU))
+        }), VU.onload = UU => {
+          oU(UU.target.result)
+        }, yU && (VU.onprogress = yU), qU ? VU.readAsArrayBuffer(UU) : VU.readAsText(UU), kU
+      },
+      aU = (UU, oU, yU, qU, RU, MU, ZU) => {
+        if (UU.name) return rU(UU, oU, yU, RU, MU ? UU => {
+          MU(void 0, UU)
+        } : void 0);
+        const nU = UU;
+        if (-1 !== nU.indexOf("file:")) {
+          let UU = decodeURIComponent(nU.substring(5).toLowerCase());
+          0 === UU.indexOf("./") && (UU = UU.substring(2));
+          const qU = VU.FilesToLoad[UU];
+          if (qU) return rU(qU, oU, yU, RU, MU ? UU => MU(void 0, new CU(UU.message, UU.file)) : void 0)
+        }
+        const {
+          match: TU,
+          type: pU
+        } = QU(nU);
+        if (TU) {
+          const UU = {
+            onCompleteObservable: new DU.e,
+            abort: () => () => {}
+          };
+          try {
+            const UU = RU ? AU(nU) : HU(nU);
+            oU(UU, void 0, pU)
+          } catch (kU) {
+            MU ? MU(void 0, kU) : hU.d.Error(kU.message || "Failed to parse the Data URL")
+          }
+          return PU.b.SetImmediate((() => {
+            UU.onCompleteObservable.notifyObservers(UU)
+          })), UU
+        }
+        return OU(nU, ((UU, yU) => {
+          oU(UU, yU?.responseURL, yU?.getResponseHeader("content-type"))
+        }), yU, qU, RU, MU ? UU => {
+          MU(UU.request, new CU(UU.message, UU.request))
+        } : void 0, ZU)
+      },
+      OU = (UU, oU, yU, VU, kU, MU, nU) => {
+        null !== VU && (VU ?? (VU = ZU.c.LastCreatedScene?.offlineProvider)), UU = FU.CleanUrl(UU), UU = FU.PreprocessUrl(UU);
+        const TU = FU.BaseUrl + UU;
+        let PU = !1;
+        const pU = {
+            onCompleteObservable: new DU.e,
+            abort: () => PU = !0
+          },
+          mU = () => {
+            let UU, DU = new qU.e,
+              VU = null;
+            const ZU = () => {
+              DU && (yU && DU.removeEventListener("progress", yU), UU && DU.removeEventListener("readystatechange", UU), DU.removeEventListener("loadend", mU))
+            };
+            let mU = () => {
+              ZU(), pU.onCompleteObservable.notifyObservers(pU), pU.onCompleteObservable.clear(), yU = void 0, UU = null, mU = null, MU = void 0, nU = void 0, oU = void 0
+            };
+            pU.abort = () => {
+              PU = !0, mU && mU(), DU && DU.readyState !== (XMLHttpRequest.DONE || 4) && DU.abort(), null !== VU && (clearTimeout(VU), VU = null), DU = null
+            };
+            const CU = UU => {
+                const oU = UU.message || "Unknown error";
+                MU && DU ? MU(new wU(oU, DU)) : hU.d.Error(oU)
+              },
+              KU = hU => {
+                if (DU) {
+                  if (DU.open("GET", TU), nU) try {
+                    nU(DU)
+                  } catch (pU) {
+                    return void CU(pU)
+                  }
+                  kU && (DU.responseType = "arraybuffer"), yU && DU.addEventListener("progress", yU), mU && DU.addEventListener("loadend", mU), UU = () => {
+                    if (!PU && DU && DU.readyState === (XMLHttpRequest.DONE || 4)) {
+                      if (UU && DU.removeEventListener("readystatechange", UU), DU.status >= 200 && DU.status < 300 || 0 === DU.status && (!(0, RU.h)() || GU())) {
+                        const UU = kU ? DU.response : DU.responseText;
+                        if (null !== UU) {
+                          try {
+                            oU && oU(UU, DU)
+                          } catch (pU) {
+                            CU(pU)
+                          }
+                          return
+                        }
+                      }
+                      const yU = FU.DefaultRetryStrategy;
+                      if (yU) {
+                        const UU = yU(TU, DU, hU);
+                        if (-1 !== UU) return ZU(), DU = new qU.e, void(VU = setTimeout((() => KU(hU + 1)), UU))
+                      }
+                      const nU = new wU("Error status: " + DU.status + " " + DU.statusText + " - Unable to load " + TU, DU);
+                      MU && MU(nU)
+                    }
+                  }, DU.addEventListener("readystatechange", UU), DU.send()
+                }
+              };
+            KU(0)
+          };
+        if (VU && VU.enableSceneOffline && !UU.startsWith("blob:")) {
+          const qU = UU => {
+              UU && UU.status > 400 ? MU && MU(UU) : mU()
+            },
+            RU = () => {
+              VU && VU.loadFile(FU.BaseUrl + UU, (UU => {
+                !PU && oU && oU(UU), pU.onCompleteObservable.notifyObservers(pU)
+              }), yU ? UU => {
+                !PU && yU && yU(UU)
+              } : void 0, qU, kU)
+            };
+          VU.open(RU, qU)
+        } else mU();
+        return pU
+      },
+      JU = UU => {
+        const {
+          match: oU,
+          type: yU
+        } = QU(UU);
+        if (oU) return yU || void 0;
+        const qU = UU.lastIndexOf(".");
+        switch (UU.substring(qU + 1).toLowerCase()) {
+          case "glb":
+            return "model/gltf-binary";
+          case "bin":
+            return "application/octet-stream";
+          case "yE":
+            return "model/gltf+json";
+          case "jpg":
+          case "jpeg":
+            return "image/jpeg";
+          case "png":
+            return "image/png";
+          case "webp":
+            return "image/webp";
+          case "ktx":
+            return "image/ktx";
+          case "ktx2":
+            return "image/ktx2";
+          case "avif":
+            return "image/avif";
+          default:
+            return
+        }
+      },
+      GU = () => "undefined" !== typeof location && "file:" === location.protocol,
+      YU = UU => mU.test(UU),
+      QU = UU => {
+        const oU = mU.exec(UU);
+        if (null === oU || 0 === oU.length) return {
+          match: !1,
+          type: ""
+        };
+        return {
+          match: !0,
+          type: oU[0].replace("data:", "").replace(";base64,", "")
+        }
+      };
+
+    function AU(UU) {
+      return (0, MU.d)(UU.split(",")[1])
+    }
+    const HU = UU => (0, MU.e)(UU.split(",")[1]);
+    let bU;
+    const xU = (UU, oU, yU, qU, RU, DU, VU, kU, MU, ZU) => {
+      bU = {
+        DecodeBase64UrlToBinary: UU,
+        DecodeBase64UrlToString: oU,
+        DefaultRetryStrategy: yU.DefaultRetryStrategy,
+        BaseUrl: yU.BaseUrl,
+        CorsBehavior: yU.CorsBehavior,
+        PreprocessUrl: yU.PreprocessUrl,
+        IsBase64DataUrl: qU,
+        IsFileURL: RU,
+        LoadFile: DU,
+        LoadImage: VU,
+        ReadFile: kU,
+        RequestFile: MU,
+        SetCorsBehavior: ZU
+      }, Object.defineProperty(bU, "DefaultRetryStrategy", {
+        get: function() {
+          return yU.DefaultRetryStrategy
+        },
+        set: function(UU) {
+          yU.DefaultRetryStrategy = UU
+        }
+      }), Object.defineProperty(bU, "BaseUrl", {
+        get: function() {
+          return yU.BaseUrl
+        },
+        set: function(UU) {
+          yU.BaseUrl = UU
+        }
+      }), Object.defineProperty(bU, "PreprocessUrl", {
+        get: function() {
+          return yU.PreprocessUrl
+        },
+        set: function(UU) {
+          yU.PreprocessUrl = UU
+        }
+      }), Object.defineProperty(bU, "CorsBehavior", {
+        get: function() {
+          return yU.CorsBehavior
+        },
+        set: function(UU) {
+          yU.CorsBehavior = UU
+        }
+      })
+    };
+    let NU = !1;
+
+    function zU() {
+      NU || (NU = !0, xU(AU, HU, FU, YU, GU, aU, sU, rU, OU, eU), nU.b.loadFile = aU, nU.b.loadImage = sU, TU.l.loadFile = aU)
+    }
+  },
+  43452: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => kU,
+      f: () => DU,
+      g: () => VU
+    });
+    let qU = null;
+
+    function RU() {
+      if (qU) return qU;
+      const UU = new ArrayBuffer(4),
+        oU = new Float32Array(UU),
+        yU = new Uint32Array(UU),
+        RU = new Uint32Array(512),
+        DU = new Uint32Array(512);
+      for (let qU = 0; qU < 256; ++qU) {
+        const UU = qU - 127;
+        UU < -24 ? (RU[qU] = 0, RU[256 | qU] = 32768, DU[qU] = 24, DU[256 | qU] = 24) : UU < -14 ? (RU[qU] = 1024 >> -UU - 14, RU[256 | qU] = 1024 >> -UU - 14 | 32768, DU[qU] = -UU - 1, DU[256 | qU] = -UU - 1) : UU <= 15 ? (RU[qU] = UU + 15 << 10, RU[256 | qU] = UU + 15 << 10 | 32768, DU[qU] = 13, DU[256 | qU] = 13) : UU < 128 ? (RU[qU] = 31744, RU[256 | qU] = 64512, DU[qU] = 24, DU[256 | qU] = 24) : (RU[qU] = 31744, RU[256 | qU] = 64512, DU[qU] = 13, DU[256 | qU] = 13)
+      }
+      const VU = new Uint32Array(2048),
+        kU = new Uint32Array(64),
+        MU = new Uint32Array(64);
+      for (let qU = 1; qU < 1024; ++qU) {
+        let UU = qU << 13,
+          oU = 0;
+        for (; 0 === (8388608 & UU);) UU <<= 1, oU -= 8388608;
+        UU &= -8388609, oU += 947912704, VU[qU] = UU | oU
+      }
+      for (let qU = 1024; qU < 2048; ++qU) VU[qU] = 939524096 + (qU - 1024 << 13);
+      for (let qU = 1; qU < 31; ++qU) kU[qU] = qU << 23;
+      kU[31] = 1199570944, kU[32] = 2147483648;
+      for (let qU = 33; qU < 63; ++qU) kU[qU] = 2147483648 + (qU - 32 << 23);
+      kU[63] = 3347054592;
+      for (let qU = 1; qU < 64; ++qU) 32 !== qU && (MU[qU] = 1024);
+      return qU = {
+        floatView: oU,
+        uint32View: yU,
+        baseTable: RU,
+        shiftTable: DU,
+        mantissaTable: VU,
+        exponentTable: kU,
+        offsetTable: MU
+      }, qU
+    }
+    const DU = 65504;
+
+    function VU(UU) {
+      const oU = RU();
+      oU.floatView[0] = UU;
+      const yU = oU.uint32View[0],
+        qU = yU >> 23 & 511;
+      return oU.baseTable[qU] + ((8388607 & yU) >> oU.shiftTable[qU])
+    }
+
+    function kU(UU) {
+      const oU = RU();
+      return oU.uint32View[0] = oU.mantissaTable[oU.offsetTable[UU >> 10] + (1023 & UU)] + oU.exponentTable[UU >> 10], oU.floatView[0]
+    }
+  },
+  43447: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => DU,
+      e: () => RU,
+      i: () => qU
+    });
+    const qU = UU => {
+        const oU = ArrayBuffer.isView(UU) ? new Uint8Array(UU.buffer, UU.byteOffset, UU.byteLength) : new Uint8Array(UU);
+        return "function" === typeof oU.toBase64 ? oU.toBase64() : function(UU) {
+          const oU = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=";
+          let yU, qU, RU, DU, VU, kU, MU, ZU = "",
+            nU = 0;
+          for (; nU < UU.length;) yU = UU[nU++], qU = nU < UU.length ? UU[nU++] : Number.NaN, RU = nU < UU.length ? UU[nU++] : Number.NaN, DU = yU >> 2, VU = (3 & yU) << 4 | qU >> 4, kU = (15 & qU) << 2 | RU >> 6, MU = 63 & RU, isNaN(qU) ? kU = MU = 64 : isNaN(RU) && (MU = 64), ZU += oU.charAt(DU) + oU.charAt(VU) + oU.charAt(kU) + oU.charAt(MU);
+          return ZU
+        }(oU)
+      },
+      RU = UU => atob(UU),
+      DU = UU => "function" === typeof Uint8Array.fromBase64 ? Uint8Array.fromBase64(UU).buffer : function(UU) {
+        const oU = RU(UU),
+          yU = oU.length,
+          qU = new Uint8Array(new ArrayBuffer(yU));
+        for (let RU = 0; RU < yU; RU++) qU[RU] = oU.charCodeAt(RU);
+        return qU.buffer
+      }(UU)
+  },
+  43272: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => RU,
+      d: () => VU
+    });
+    let qU = [];
+    class RU {
+      static SetImmediate(UU) {
+        0 === qU.length && setTimeout((() => {
+          const UU = qU;
+          qU = [];
+          for (const oU of UU) oU()
+        }), 1), qU.push(UU)
+      }
+    }
+
+    function DU(UU, oU, yU) {
+      try {
+        if (UU()) return oU(), !0
+      } catch (qU) {
+        return yU?.(qU), !0
+      }
+      return !1
+    }
+    const VU = function(UU, oU, yU) {
+      let qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 16,
+        RU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3e4,
+        VU = arguments.length > 6 ? arguments[6] : void 0;
+      if ((!(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5]) && DU(UU, oU, yU)) return null;
+      const kU = setInterval((() => {
+        DU(UU, oU, yU) ? clearInterval(kU) : (RU -= qU, RU < 0 && (clearInterval(kU), yU?.(new Error("Operation timed out after maximum retries. " + (VU || "")), !0)))
+      }), qU);
+      return () => clearInterval(kU)
+    }
+  },
+  43440: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => qU
+    });
+    class qU {
+      constructor() {
+        this._xhr = "undefined" !== typeof _native && _native.XMLHttpRequest ? new _native.XMLHttpRequest : new XMLHttpRequest, this._requestURL = ""
+      }
+      static get IsCustomRequestAvailable() {
+        return Object.keys(qU.CustomRequestHeaders).length > 0 || qU.CustomRequestModifiers.length > 0
+      }
+      static _CleanUrl(UU) {
+        return UU = (UU = UU.replace("file:http:", "http:")).replace("file:https:", "https:")
+      }
+      static _ShouldSkipRequestModifications(UU) {
+        return qU.SkipRequestModificationForBabylonCDN && (UU.includes("preview.babylonjs.com") || UU.includes("cdn.babylonjs.com"))
+      }
+      static _CollectCustomizations(UU) {
+        const oU = {
+          ...arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}
+        };
+        if (qU._ShouldSkipRequestModifications(UU)) return {
+          url: UU,
+          headers: oU
+        };
+        for (const RU in qU.CustomRequestHeaders) {
+          const UU = qU.CustomRequestHeaders[RU];
+          UU && (oU[RU] = UU)
+        }
+        const yU = {
+          setRequestHeader: (UU, yU) => {
+            oU[UU] = yU
+          }
+        };
+        for (const RU of qU.CustomRequestModifiers) {
+          if (qU._ShouldSkipRequestModifications(UU)) break;
+          const oU = RU(yU, UU);
+          "string" === typeof oU && (UU = oU)
+        }
+        return {
+          url: UU,
+          headers: oU
+        }
+      }
+      static async FetchAsync(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        const yU = oU.method ?? "GET";
+        if ("undefined" !== typeof fetch) {
+          const {
+            url: RU,
+            headers: DU
+          } = qU._CollectCustomizations(qU._CleanUrl(UU), oU.headers ?? {});
+          return await fetch(RU, {
+            method: yU,
+            headers: DU,
+            body: oU.body ?? void 0
+          })
+        }
+        return await new Promise(((RU, DU) => {
+          const VU = new qU;
+          VU.responseType = "arraybuffer", VU.addEventListener("readystatechange", (() => {
+            if (4 === VU.readyState)
+              if (VU.status >= 200 && VU.status < 300) {
+                const UU = "undefined" !== typeof Headers ? new Headers : void 0,
+                  oU = VU.getResponseHeader("Content-Type");
+                oU && UU && UU.set("Content-Type", oU), "undefined" !== typeof Response ? RU(new Response(VU.response, {
+                  status: VU.status,
+                  statusText: VU.statusText,
+                  headers: UU
+                })) : RU({
+                  ok: !0,
+                  status: VU.status,
+                  statusText: VU.statusText,
+                  headers: {
+                    get: UU => VU.getResponseHeader(UU)
+                  },
+                  arrayBuffer: async () => await Promise.resolve(VU.response)
+                })
+              } else DU(new Error(`HTTP ${VU.status} loading '${VU.requestURL}': ${VU.statusText}`))
+          })), VU.open(yU, UU, oU.headers), VU.send(oU.body ?? null)
+        }))
+      }
+      get requestURL() {
+        return this._requestURL
+      }
+      get onprogress() {
+        return this._xhr.onprogress
+      }
+      set onprogress(UU) {
+        this._xhr.onprogress = UU
+      }
+      get readyState() {
+        return this._xhr.readyState
+      }
+      get status() {
+        return this._xhr.status
+      }
+      get statusText() {
+        return this._xhr.statusText
+      }
+      get response() {
+        return this._xhr.response
+      }
+      get responseURL() {
+        return this._xhr.responseURL
+      }
+      get responseText() {
+        return this._xhr.responseText
+      }
+      get responseType() {
+        return this._xhr.responseType
+      }
+      set responseType(UU) {
+        this._xhr.responseType = UU
+      }
+      get timeout() {
+        return this._xhr.timeout
+      }
+      set timeout(UU) {
+        this._xhr.timeout = UU
+      }
+      addEventListener(UU, oU, yU) {
+        this._xhr.addEventListener(UU, oU, yU)
+      }
+      removeEventListener(UU, oU, yU) {
+        this._xhr.removeEventListener(UU, oU, yU)
+      }
+      abort() {
+        this._xhr.abort()
+      }
+      send(UU) {
+        this._xhr.send(UU)
+      }
+      open(UU, oU, yU) {
+        const {
+          url: RU,
+          headers: DU
+        } = qU._CollectCustomizations(oU, yU);
+        this._requestURL = qU._CleanUrl(RU), this._xhr.open(UU, this._requestURL, !0);
+        for (const qU in DU) this._xhr.setRequestHeader(qU, DU[qU])
+      }
+      setRequestHeader(UU, oU) {
+        this._xhr.setRequestHeader(UU, oU)
+      }
+      getResponseHeader(UU) {
+        return this._xhr.getResponseHeader(UU)
+      }
+    }
+    qU.CustomRequestHeaders = {}, qU.CustomRequestModifiers = new Array, qU.SkipRequestModificationForBabylonCDN = !0
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

@@ -1,19 +1,68 @@
 export const id = 701;
 export const ids = [701];
 export const modules = {
-  66026: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      lodCubePixelShader: () => IV
+  56987: (UU, oU, yU) => {
+    function qU(UU) {
+      return Math.floor(UU / 8)
+    }
+
+    function RU(UU) {
+      return 1 << UU % 8
+    }
+    yU.d(oU, {
+      OptimizeIndices: () => VU
     });
-    var tV = PV(43189);
-    const pV = "lodCubePixelShader",
-      fV = "precision highp float;const float GammaEncodePowerApprox=1.0/2.2;varying vec2 vUV;uniform samplerCube textureSampler;uniform float lod;uniform int gamma;void main(void)\n{vec2 uv=vUV*2.0-1.0;\n#ifdef POSITIVEX\ngl_FragColor=textureCube(textureSampler,vec3(1.001,uv.y,uv.x),lod);\n#endif\n#ifdef NEGATIVEX\ngl_FragColor=textureCube(textureSampler,vec3(-1.001,uv.y,uv.x),lod);\n#endif\n#ifdef POSITIVEY\ngl_FragColor=textureCube(textureSampler,vec3(uv.y,1.001,uv.x),lod);\n#endif\n#ifdef NEGATIVEY\ngl_FragColor=textureCube(textureSampler,vec3(uv.y,-1.001,uv.x),lod);\n#endif\n#ifdef POSITIVEZ\ngl_FragColor=textureCube(textureSampler,vec3(uv,1.001),lod);\n#endif\n#ifdef NEGATIVEZ\ngl_FragColor=textureCube(textureSampler,vec3(uv,-1.001),lod);\n#endif\nif (gamma==0) {gl_FragColor.rgb=pow(gl_FragColor.rgb,vec3(GammaEncodePowerApprox));}}\n";
-    tV.d.ShadersStore[pV] || (tV.d.ShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
+    class DU {
+      constructor(UU) {
+        this.size = UU, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
+      }
+      get(UU) {
+        if (UU >= this.size) throw new RangeError("Bit index out of range");
+        const oU = qU(UU),
+          yU = RU(UU);
+        return 0 !== (this._byteArray[oU] & yU)
+      }
+      set(UU, oU) {
+        if (UU >= this.size) throw new RangeError("Bit index out of range");
+        const yU = qU(UU),
+          DU = RU(UU);
+        oU ? this._byteArray[yU] |= DU : this._byteArray[yU] &= ~DU
+      }
+    }
+
+    function VU(UU) {
+      const oU = [],
+        yU = UU.length / 3;
+      for (let DU = 0; DU < yU; DU++) oU.push([UU[3 * DU], UU[3 * DU + 1], UU[3 * DU + 2]]);
+      const qU = new Map;
+      for (let DU = 0; DU < oU.length; DU++) {
+        const UU = oU[DU];
+        for (const oU of UU) {
+          let UU = qU.get(oU);
+          UU || qU.set(oU, UU = []), UU.push(DU)
+        }
+      }
+      const RU = new DU(yU),
+        VU = [],
+        kU = UU => {
+          const yU = [UU];
+          for (; yU.length > 0;) {
+            const UU = yU.pop();
+            if (!RU.get(UU)) {
+              RU.set(UU, !0), VU.push(oU[UU]);
+              for (const DU of oU[UU]) {
+                const UU = qU.get(DU);
+                if (!UU) return;
+                for (const oU of UU) RU.get(oU) || yU.push(oU)
+              }
+            }
+          }
+        };
+      for (let DU = 0; DU < yU; DU++) RU.get(DU) || kU(DU);
+      let MU = 0;
+      for (const DU of VU) UU[MU++] = DU[0], UU[MU++] = DU[1], UU[MU++] = DU[2]
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

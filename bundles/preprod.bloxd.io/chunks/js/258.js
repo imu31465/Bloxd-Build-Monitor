@@ -1,905 +1,330 @@
 export const id = 258;
 export const ids = [258];
 export const modules = {
-  44087: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => IV,
-      e: () => fV
+  38575: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      WasmTextureWorker: () => KU
     });
-    var tV = PV(2637),
-      pV = PV(1232);
+    var qU = yU(727),
+      RU = yU(5038),
+      DU = yU(38577),
+      VU = yU.n(DU);
 
-    function fV(VV, XV) {
-      return null !== VV.gameSource && (0, tV.k)(XV, VV.gameSource)
+    function kU() {
+      return VU()('(()=>{var UU={d:(oU,yU)=>{for(var qU in yU)UU.o(yU,qU)&&!UU.o(oU,qU)&&Object.defineProperty(oU,qU,{enumerable:!0,get:yU[qU]})},o:(UU,oU)=>Object.prototype.hasOwnProperty.call(UU,oU),r:UU=>{"undefined"!==typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(UU,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(UU,"__esModule",{value:!0})}},oU={};UU.r(oU),UU.d(oU,{To:()=>yU,IT:()=>qU,default:()=>AU,initSync:()=>QU,BT:()=>RU});class yU{__destroy_into_raw(){const UU=this.__wbg_ptr;return this.__wbg_ptr=0,VU.unregister(this),UU}free(){const UU=this.__destroy_into_raw();JU.JEi4(UU,0)}So(UU){const oU=function(UU,oU){const yU=oU(1*UU.length,1)>>>0;return pU().set(UU,yU/1),GU=UU.length,yU}(UU,JU.nqxc),yU=GU;return JU.BQK0(this.__wbg_ptr,oU,yU)>>>0}do(){const UU=JU.Divi(this.__wbg_ptr);var oU=kU(UU[0],UU[1]).slice();return JU.VGu3(UU[0],4*UU[1],4),oU}io(){let UU,oU;try{const yU=JU.U8nY(this.__wbg_ptr);return UU=yU[0],oU=yU[1],nU(yU[0],yU[1])}finally{JU.VGu3(UU,oU,1)}}ID(){return JU.sEm4(this.__wbg_ptr)>>>0}On(){return JU.YXTv(this.__wbg_ptr)>>>0}In(){let UU,oU;try{const yU=JU.COg2(this.__wbg_ptr);return UU=yU[0],oU=yU[1],nU(yU[0],yU[1])}finally{JU.VGu3(UU,oU,1)}}wh(){const UU=JU.Bkk7(this.__wbg_ptr);var oU=kU(UU[0],UU[1]).slice();return JU.VGu3(UU[0],4*UU[1],4),oU}th(){const UU=JU.qbZw(this.__wbg_ptr);var oU,yU,qU=(oU=UU[0],yU=UU[1],oU>>>=0,ZU().subarray(oU/8,oU/8+yU)).slice();return JU.VGu3(UU[0],8*UU[1],8),qU}op(){return JU.aMeK(this.__wbg_ptr)>>>0}zC(UU){const oU=JU.LGEl(this.__wbg_ptr,UU);if(oU[1])throw FU(oU[0])}vC(){JU.OT72(this.__wbg_ptr)}gC(){JU.ugnT(this.__wbg_ptr)}NC(){const UU=JU.NuuN(this.__wbg_ptr);if(UU[1])throw FU(UU[0])}IC(){return JU.VHZY(this.__wbg_ptr)>>>0}tC(){const UU=JU.AljA(this.__wbg_ptr);if(UU[1])throw FU(UU[0])}BC(UU,oU){const yU=JU.nGUt(this.__wbg_ptr,UU,oU);if(yU[1])throw FU(yU[0])}jC(UU){let oU,yU;try{const DU=JU.lWnf(this.__wbg_ptr,UU);var qU=DU[0],RU=DU[1];if(DU[3])throw qU=0,RU=0,FU(DU[2]);return oU=qU,yU=RU,nU(qU,RU)}finally{JU.VGu3(oU,yU,1)}}SC(UU){return JU.hCXJ(this.__wbg_ptr,UU)>>>0}dC(UU){return JU.f1EC(this.__wbg_ptr,UU)>>>0}GC(){const UU=JU.Ca5F(this.__wbg_ptr);var oU=kU(UU[0],UU[1]).slice();return JU.VGu3(UU[0],4*UU[1],4),oU}uC(){return 0!==JU.A5Ny(this.__wbg_ptr)}constructor(UU,oU,yU,qU,RU,DU){const kU=KU(UU,JU.nqxc,JU.I5t1),MU=GU,nU=wU(oU,JU.nqxc),TU=GU,hU=function(UU,oU){const yU=oU(8*UU.length,8)>>>0;return ZU().set(UU,yU/8),GU=UU.length,yU}(yU,JU.nqxc),PU=GU,pU=wU(qU,JU.nqxc),mU=GU,CU=wU(RU,JU.nqxc),eU=GU,lU=JU.dupH(kU,MU,nU,TU,hU,PU,pU,mU,CU,eU,DU);if(lU[2])throw FU(lU[1]);return this.__wbg_ptr=lU[0],VU.register(this,this.__wbg_ptr,this),this}XC(){let UU,oU;try{const yU=JU.RlaP(this.__wbg_ptr);return UU=yU[0],oU=yU[1],nU(yU[0],yU[1])}finally{JU.VGu3(UU,oU,1)}}EC(UU,oU){const yU=KU(UU,JU.nqxc,JU.I5t1),qU=GU,RU=wU(oU,JU.nqxc),DU=GU,VU=JU.rS14(this.__wbg_ptr,yU,qU,RU,DU);if(VU[1])throw FU(VU[0])}WC(){return JU.Hqd4(this.__wbg_ptr)>>>0}cC(){return JU.we8O(this.__wbg_ptr)>>>0}LC(){return JU.ovBS(this.__wbg_ptr)>>>0}xC(){return JU.r78f(this.__wbg_ptr)>>>0}warnings(){let UU,oU;try{const yU=JU.wTa6(this.__wbg_ptr);return UU=yU[0],oU=yU[1],nU(yU[0],yU[1])}finally{JU.VGu3(UU,oU,1)}}}function qU(UU,oU){const yU=KU(UU,JU.nqxc,JU.I5t1),qU=GU,RU=JU.Xae6(yU,qU,oU);if(RU[1])throw FU(RU[0])}function RU(){JU.mFfr()}function DU(){return{__proto__:null,mQNz:{__proto__:null,uCjx:function(UU,oU){return function(UU){CU===mU.length&&mU.push(mU.length+1);const oU=CU;return CU=mU[oU],mU[oU]=UU,oU}(Error(nU(UU,oU)))},aFdu:function(UU,oU){throw new Error(nU(UU,oU))},ZFB6:function(UU,oU){console.error(nU(UU,oU))}}}}Symbol.dispose&&(yU.prototype[Symbol.dispose]=yU.prototype.free);const VU="undefined"===typeof FinalizationRegistry?{register:()=>{},unregister:()=>{}}:new FinalizationRegistry((UU=>JU.JEi4(UU,1)));function kU(UU,oU){return UU>>>=0,hU().subarray(UU/4,UU/4+oU)}let MU=null;function ZU(){return null!==MU&&0!==MU.byteLength||(MU=new Float64Array(JU.memory.buffer)),MU}function nU(UU,oU){return function(UU,oU){sU+=oU,sU>=lU&&(eU=new TextDecoder("utf-8",{ignoreBOM:!0,fatal:!0}),eU.decode(),sU=oU);return eU.decode(pU().subarray(UU,UU+oU))}(UU>>>0,oU)}let TU=null;function hU(){return null!==TU&&0!==TU.byteLength||(TU=new Uint32Array(JU.memory.buffer)),TU}let PU=null;function pU(){return null!==PU&&0!==PU.byteLength||(PU=new Uint8Array(JU.memory.buffer)),PU}let mU=new Array(1024).fill(void 0);mU.push(void 0,null,!0,!1);let CU=mU.length;function wU(UU,oU){const yU=oU(4*UU.length,4)>>>0;return hU().set(UU,yU/4),GU=UU.length,yU}function KU(UU,oU,yU){if(void 0===yU){const yU=rU.encode(UU),qU=oU(yU.length,1)>>>0;return pU().subarray(qU,qU+yU.length).set(yU),GU=yU.length,qU}let qU=UU.length,RU=oU(qU,1)>>>0;const DU=pU();let VU=0;for(;VU<qU;VU++){const oU=UU.charCodeAt(VU);if(oU>127)break;DU[RU+VU]=oU}if(VU!==qU){0!==VU&&(UU=UU.slice(VU)),RU=yU(RU,qU,qU=VU+3*UU.length,1)>>>0;const oU=pU().subarray(RU+VU,RU+qU);VU+=rU.encodeInto(UU,oU).written,RU=yU(RU,qU,VU,1)>>>0}return GU=VU,RU}function FU(UU){const oU=function(UU){return mU[UU]}(UU);return function(UU){UU<1028||(mU[UU]=CU,CU=UU)}(UU),oU}let eU=new TextDecoder("utf-8",{ignoreBOM:!0,fatal:!0});eU.decode();const lU=2146435072;let sU=0;const rU=new TextEncoder;"encodeInto"in rU||(rU.encodeInto=function(UU,oU){const yU=rU.encode(UU);return oU.set(yU),{read:UU.length,written:yU.length}});let aU,OU,JU,GU=0;function YU(UU,oU){return OU=UU,JU=UU.exports,aU=oU,MU=null,TU=null,PU=null,JU.T3kE(),JU}function QU(UU){if(void 0!==JU)return JU;void 0!==UU&&(Object.getPrototypeOf(UU)===Object.prototype?({module:UU}=UU):console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));const oU=DU();UU instanceof WebAssembly.Module||(UU=new WebAssembly.Module(UU));return YU(new WebAssembly.Instance(UU,oU),UU)}async function AU(UU){if(void 0!==JU)return JU;void 0!==UU&&(Object.getPrototypeOf(UU)===Object.prototype?({module_or_path:UU}=UU):console.warn("using deprecated parameters for the initialization function; pass a single object instead"));const oU=DU();("string"===typeof UU||"function"===typeof Request&&UU instanceof Request||"function"===typeof URL&&UU instanceof URL)&&(UU=fetch(UU));const{instance:yU,module:qU}=await async function(UU,oU){if("function"===typeof Response&&UU instanceof Response){if(!UU.ok)throw new Error(`failed to fetch Wasm: ${UU.status} ${UU.statusText} fetching \'${UU.url}\'`);if("function"===typeof WebAssembly.instantiateStreaming)try{return await WebAssembly.instantiateStreaming(UU,oU)}catch(yU){if(!function(UU){switch(UU){case"basic":case"cors":case"default":return!0}return!1}(UU.type)||"application/wasm"===UU.headers.get("Content-Type"))throw yU;console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\\n",yU)}const qU=await UU.arrayBuffer();return await WebAssembly.instantiate(qU,oU)}{const yU=await WebAssembly.instantiate(UU,oU);return yU instanceof WebAssembly.Instance?{instance:yU,module:UU}:yU}}(await UU,oU);return YU(yU,qU)}let HU=null,bU=null;function xU(UU){if(null!==bU)throw bU;if(null===HU)try{const{memory:yU}=QU({module:UU});HU={wasm:oU,memory:yU}}catch(yU){throw bU=function(UU,oU){return new Error(`${UU}: ${oU instanceof Error?`${oU.name}: ${oU.message}`:String(oU)}`,{cause:oU})}("instantiate",yU),bU}return HU}function NU(UU){return UU instanceof Error?UU.message:String(UU)}const zU=0,vU=1,tU=2,gU=3,LU=4;Error;function IU(UU){return`the texture module didn\'t load (${NU(UU)})`}function BU(UU){return""===UU?[]:UU.split("\\0")}const jU=self;let SU=null,dU=null,uU=zU,XU=0;function EU(UU){const oU=performance.now();var yU,qU;(UU!==uU||oU-XU>=1e3)&&(uU=UU,XU=oU,jU.postMessage({type:"progress",stage:UU,wasmBytes:null!==(yU=null===(qU=dU)||void 0===qU?void 0:qU.buffer.byteLength)&&void 0!==yU?yU:0}))}const{FileReaderSync:WU}=self;function cU(UU){return(new WU).readAsDataURL(new Blob([UU],{type:"image/png"}))}function iU(UU,oU){jU.postMessage({type:"sheet",sheet:UU,pixels:oU},[oU.buffer])}function fU(UU){let oU;EU(vU);try{oU=xU(UU.module)}catch(VU){return void jU.postMessage({type:"failed",reason:IU(VU),moduleLoad:!0})}dU=oU.memory,EU(tU);const{assets:yU,layerCap:qU,warnings:RU,generator:DU}=function(UU,oU,yU,qU,RU,DU,VU){var kU;const{wasm:MU,memory:ZU}=UU,{strings:nU,blocks:TU,numbers:hU,index:PU,armour:pU}=oU,mU=new MU.To(nU,TU,hU,PU,pU,yU),CU=qU.sources.map((UU=>(null===DU||void 0===DU||DU(tU),mU.So(UU)))),wU=new Uint32Array(2*qU.sourceOfName.length);for(const[GU,YU]of qU.sourceOfName.entries())wU[2*GU]=GU,wU[2*GU+1]=CU[YU];mU.EC(qU.names,wU),null===DU||void 0===DU||DU(gU),mU.BC(RU,null!==(kU=null===VU||void 0===VU?void 0:VU.layers)&&void 0!==kU?kU:0),null===DU||void 0===DU||DU(LU);const KU={};for(const[GU,YU]of BU(mU.XC()).entries())null===DU||void 0===DU||DU(LU),KU[YU]=mU.jC(GU);const FU={},eU=mU.do(),lU=new Map;for(const[GU,YU]of BU(mU.io()).entries()){const UU=eU[GU];lU.has(UU)||(null===DU||void 0===DU||DU(LU),lU.set(UU,mU.jC(UU))),FU[YU]=lU.get(UU)}mU.vC();const sU=Array.from(mU.GC()),rU=[],aU=[],OU=(UU,oU)=>new Uint8ClampedArray(ZU.buffer,UU,oU).slice();if(VU){for(let UU=0;UU<sU.length;UU++)null===DU||void 0===DU||DU(LU),mU.zC(UU),mU.NC(),rU.push(VU.dataUrl(new Uint8Array(ZU.buffer,mU.LC(),mU.cC()))),VU.onSheet(UU,OU(mU.xC(),mU.WC()));mU.gC()}const JU=mU.IC();for(let GU=JU;GU<JU+mU.On();GU++)null===DU||void 0===DU||DU(LU),rU.push(mU.jC(GU)),aU.push(OU(mU.dC(GU),mU.SC(GU)));return{assets:{rotatedBlockTextures:KU,animatedBlockTextures:FU,blockAtlasArr:rU,blockAtlasPixels:aU,armourAtlas:mU.jC(mU.ID()),imagesPerAtlas:sU,blockAtlasWidth:mU.op()},layerCap:mU.uC()?RU:0,warnings:mU.warnings(),generator:mU}}(oU,UU.inputs,UU.isDefaultPack,{sources:UU.sources,names:UU.names,sourceOfName:UU.sourceOfName},UU.maxLayerWidth,EU,UU.sheetLayers>0?{layers:UU.sheetLayers,onSheet:iU,dataUrl:cU}:void 0);SU=DU,jU.postMessage({type:"required",assets:yU,layerCap:qU,warnings:RU},yU.blockAtlasPixels.map((UU=>UU.buffer)))}self.onmessageerror=()=>{jU.postMessage({type:"failed",reason:"the request couldn\'t be deserialised"})},self.onmessage=UU=>{let{data:oU}=UU;try{"required"===oU.type?fU(oU):function(){if(!SU)throw new Error("No required assets to follow");const{colours:UU,warnings:oU}=function(UU){return UU.tC(),{colours:{blocks:UU.In(),counts:UU.wh(),values:UU.th()},warnings:UU.warnings()}}(SU);jU.postMessage({type:"optional",...UU,warnings:oU},[UU.counts.buffer,UU.values.buffer])}()}catch(yU){const UU=NU(yU),oU=yU instanceof WebAssembly.RuntimeError?`wasm trapped (${UU})`:UU;jU.postMessage({type:"failed",reason:oU,stack:yU instanceof Error?yU.stack:void 0})}}})();', "Worker", void 0, yU.p + "generation.worker.3192c526.worker.js")
+    }
+    var MU = yU(38584),
+      ZU = yU(5068),
+      nU = yU(5093),
+      TU = yU(5084),
+      hU = yU(5044);
+
+    function PU(UU) {
+      return "" === UU ? [] : UU.split("\0")
     }
 
-    function IV(VV, XV) {
-      if (null === VV.gameSource || "" === VV.gameSource || null === XV) return !0;
-      const PV = (0, pV.k)(XV) ? (0, pV.p)(XV) : null;
-      return null !== PV && fV(VV, PV)
+    function pU(UU) {
+      if ("" !== UU)
+        for (const oU of UU.split("\n")) console.error(oU)
     }
-  },
-  44064: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => SV
-    });
-    var tV = PV(670),
-      pV = PV(44069),
-      fV = PV(39108);
-    async function IV(VV) {
-      const XV = await (0, pV.g)({
-        Helmet: PV(40855),
-        Chestplate: PV(40864),
-        Gauntlets: PV(40887),
-        Leggings: PV(40872),
-        Boots: PV(40879)
-      } [tV.e[VV]]);
-      try {
-        return (0, fV.u)(XV)
-      } finally {
-        XV.close()
-      }
-    }
-    const SV = new class {
-      constructor() {
-        let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : IV,
-          XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pV.k;
-        this.decode = VV, this.register = XV, this.decoded = new Map
-      }
-      warm() {
-        for (let VV = 0; VV < tV.e.length; VV++) this.part(VV).catch((XV => {
-          console.warn(`The grayscale armour ${tV.e[VV]} image didn't decode ahead of use`, XV)
-        }))
-      }
-      async load(VV, XV) {
-        const {
-          width: PV,
-          height: fV,
-          pixels: IV
-        } = await this.part(VV), SV = new ImageData(function(VV, XV) {
-          const PV = new Uint8ClampedArray(VV.length);
-          for (let tV = 0; tV < VV.length; tV += 4) PV[tV] = Math.round(VV[tV] * XV[0] / 255), PV[tV + 1] = Math.round(VV[tV + 1] * XV[1] / 255), PV[tV + 2] = Math.round(VV[tV + 2] * XV[2] / 255), PV[tV + 3] = VV[tV + 3];
-          return PV
-        }(IV, function(VV) {
-          return [VV >>> 16 & 255, VV >>> 8 & 255, 255 & VV]
-        }(XV)), PV, fV);
-        let gV;
-        try {
-          gV = await createImageBitmap(SV, {
-            premultiplyAlpha: "none",
-            colorSpaceConversion: "none"
-          })
-        } catch (jV) {
-          throw new pV.d("decode", `grayscale armour ${tV.e[VV]}`, {
-            cause: jV
-          })
+
+    function mU(UU, oU) {
+      return async function(UU, oU) {
+        const yU = Object.keys(UU),
+          qU = [],
+          RU = new Map,
+          DU = new Uint32Array(yU.length);
+        for (const [VU, kU] of yU.entries()) {
+          const {
+            url: oU
+          } = UU[kU];
+          RU.has(oU) || (RU.set(oU, qU.length), qU.push(oU)), DU[VU] = RU.get(oU)
         }
         return {
-          id: this.register(gV),
-          width: PV,
-          height: fV
+          sources: await oU(qU),
+          names: yU.join("\0"),
+          sourceOfName: DU
         }
-      }
-      part(VV) {
-        const XV = this.decoded.get(VV);
-        if (void 0 !== XV) return XV;
-        const PV = this.decode(VV).catch((XV => {
-          throw this.decoded.delete(VV), XV instanceof pV.d ? XV : new pV.d("decode", `grayscale armour ${tV.e[VV]}`, {
-            cause: XV
-          })
-        }));
-        return this.decoded.set(VV, PV), PV
-      }
-    }
-  },
-  44061: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => IV,
-      f: () => wV,
-      g: () => ZV,
-      k: () => cV,
-      m: () => TV
-    });
-    var tV = PV(39094),
-      pV = PV(44064),
-      fV = PV(44069);
-    const IV = 396,
-      SV = 1,
-      gV = 2,
-      jV = 3,
-      ZV = {
-        Glb: 1,
-        LifeformAtlas: 2,
-        ArmourAtlas: 3,
-        Cape: 4,
-        GroupAtlas: 5,
-        Particle: 6,
-        AttachmentImage: 7,
-        BlockImage: 8,
-        GreyscaleArmour: 9
-      },
-      cV = {
-        File: 0,
-        Item: 1
-      },
-      bV = 0,
-      kV = 1,
-      LV = 2;
-
-    function TV(VV) {
-      const XV = (0, tV.m)();
-      XV.catch((() => {}));
-      let pV = null;
-      return {
-        glbUrl: VV,
-        lifeformAtlasUrl: async VV => (await XV).lifeformAtlasUrl(VV),
-        armourAtlasUrl: async () => (await PV.e(249).then((() => PV(36663)))).armourAtlasUrl,
-        capeUrl: async VV => (await XV).capeUrl(VV),
-        attachmentImageUrl: async VV => (await XV).attachmentImageUrl(VV),
-        blockImageUrl: async VV => (await XV).blockImageUrl(VV),
-        groupAtlasUrl: async VV => (await XV).groupAtlasUrl(VV),
-        particleTextureUrl: async VV => (await XV).particleTextureUrl(VV),
-        particleItemUrl: async VV => (pV ??= PV.e(48).then((() => PV(56415))).catch((VV => {
-          throw pV = null, VV
-        })), (await pV).particleItemUrl(VV))
-      }
-    }
-    class wV {
-      constructor(VV, XV) {
-        var PV, IV, SV, gV;
-        let jV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.sources = VV, this.onFailure = XV, this.loading = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.KL = !1, this.load = null !== (PV = jV.load) && void 0 !== PV ? PV : (VV, XV, PV) => (0, fV.i)(VV, jV.fetchImage, XV, PV), this.release = null !== (IV = jV.release) && void 0 !== IV ? IV : fV.o, this.fetchFile = null !== (SV = jV.fetchFile) && void 0 !== SV ? SV : VV => (0, tV.h)(VV), this.greyscaleArmour = null !== (gV = jV.greyscaleArmour) && void 0 !== gV ? gV : pV.c
-      }
-      get waiting() {
-        return this.ready.length
-      }
-      get inFlight() {
-        return this.loading.size
-      }
-      glbWritten(VV, XV) {
-        this.glbWrittenImages.set(VV, lV(XV))
-      }
-      glbTaken(VV, XV) {
-        const PV = this.glbWrittenImages.get(VV);
-        this.glbWrittenImages.delete(VV), XV && this.setGlbImages(VV, void 0 !== PV && PV.length > 0 ? PV : void 0)
-      }
-      setGlbImages(VV, XV) {
-        var PV;
-        this.glbTakenCount.set(VV, (null !== (PV = this.glbTakenCount.get(VV)) && void 0 !== PV ? PV : 0) + 1), void 0 === XV ? this.glbImages.delete(VV) : this.glbImages.set(VV, XV);
-        const tV = [];
-        for (const {
-            key: pV
-          }
-          of this.loading.values()) pV.kind === ZV.Glb && pV.word === VV && tV.push(pV);
-        for (let pV = this.ready.length - 1; pV >= 0; pV--) {
-          const {
-            key: XV,
-            id: PV
-          } = this.ready[pV];
-          XV.kind === ZV.Glb && XV.word === VV && (this.ready.splice(pV, 1), null !== PV && (this.answered.delete(PV), this.release(PV)), tV.push(XV))
-        }
-        this.loadAgain(tV)
-      }
-      onEvent(VV) {
-        if (this.KL) return;
-        const XV = new DataView(VV.buffer, VV.byteOffset, VV.byteLength);
-        for (let PV = 0; PV + 8 <= VV.byteLength; PV += 8) {
-          const VV = XV.getUint8(PV),
-            tV = XV.getUint32(PV + 4, !0);
-          if (VV === jV) {
-            this.answered.delete(tV), this.release(tV);
-            continue
-          }
-          const pV = {
-            kind: XV.getUint8(PV + 1),
-            index: XV.getUint8(PV + 2),
-            word: tV
-          };
-          VV === SV ? this.want(pV) : VV === gV && this.loading.delete(nV(pV))
-        }
-      }
-      reload(VV, XV) {
-        const PV = PV => VV.includes(PV.kind) && (void 0 === XV || XV(PV)),
-          tV = new Map;
-        for (const pV of this.answered.values()) PV(pV) && tV.set(nV(pV), pV);
-        for (const [pV, {
-            key: fV
-          }] of this.loading) PV(fV) && tV.set(pV, fV);
-        this.loadAgain(tV.values())
-      }
-      loadAgain(VV) {
-        for (const XV of VV) this.loading.delete(nV(XV)), this.want(XV)
-      }
-      drain(VV) {
-        if (null !== VV)
-          for (; this.ready.length > 0;) {
-            if (!VV(IV, 0, this.ready[0].record)) return;
-            this.ready.shift()
-          }
-      }
-      dispose() {
-        this.KL = !0, this.loading.clear(), this.ready.length = 0;
-        for (const VV of this.answered.keys()) this.release(VV);
-        this.answered.clear()
-      }
-      want(VV) {
-        const XV = nV(VV);
-        if (this.loading.has(XV)) return;
-        const PV = {
-          key: VV
-        };
-        this.loading.set(XV, PV), this.loadKey(VV).then((tV => {
-          this.KL || this.loading.get(XV) !== PV ? this.release(tV.id) : (this.loading.delete(XV), this.answered.set(tV.id, VV), this.ready.push({
-            record: sV(VV, bV, tV),
-            key: VV,
-            id: tV.id
-          }))
-        }), (tV => {
-          if (this.KL || this.loading.get(XV) !== PV) return;
-          this.loading.delete(XV), this.onFailure({
-            key: VV,
-            error: tV
-          });
-          const pV = tV instanceof fV.d && "decode" === tV.stage ? kV : LV;
-          this.ready.push({
-            record: sV(VV, pV, null),
-            key: VV,
-            id: null
-          })
-        }))
-      }
-      async loadKey(VV) {
-        switch (VV.kind) {
-          case ZV.Glb:
-            return this.load(await this.glbImage(VV), "none");
-          case ZV.LifeformAtlas:
-            return this.load(eV(await this.sources.lifeformAtlasUrl(VV.word), VV), "none", !0);
-          case ZV.ArmourAtlas:
-            return this.load(eV(await this.sources.armourAtlasUrl(), VV), "none");
-          case ZV.Cape:
-            return this.load(eV(await this.sources.capeUrl(VV.word), VV), "none");
-          case ZV.AttachmentImage:
-            return this.load(eV(await this.sources.attachmentImageUrl(VV.word), VV), "none");
-          case ZV.GroupAtlas:
-            return this.load(eV(await this.sources.groupAtlasUrl(VV.word), VV), "none");
-          case ZV.BlockImage:
-            return this.load(eV(await this.sources.blockImageUrl(VV.word), VV), "none");
-          case ZV.Particle: {
-            const XV = await (VV.index === cV.Item ? this.sources.particleItemUrl(VV.word) : this.sources.particleTextureUrl(VV.word));
-            return this.load(eV(XV, VV), "flipY")
-          }
-          case ZV.GreyscaleArmour:
-            return this.greyscaleArmour.load(VV.index, VV.word);
-          default:
-            throw new fV.d("fetch", `image kind ${VV.kind}`, {
-              cause: null
-            })
-        }
-      }
-      async glbImage(VV) {
-        var XV;
-        let PV = this.glbImages.get(VV.word);
-        if (void 0 === PV) {
-          const XV = this.glbTakenCount.get(VV.word),
-            tV = eV(await this.sources.glbUrl(VV.word), VV);
+      }(UU, (async UU => {
+        const yU = await async function(UU, oU) {
+          const yU = new AbortController,
+            qU = () => {
+              yU.abort()
+            };
+          oU.addEventListener("abort", qU);
           try {
-            PV = lV(await this.fetchFile(tV))
-          } catch (pV) {
-            throw new fV.d("fetch", tV, {
-              cause: pV
-            })
+            const oU = await Promise.all(UU.map((async UU => {
+              try {
+                const oU = await fetch(UU, {
+                  signal: yU.signal
+                });
+                if (!oU.ok) throw new Error(`HTTP ${oU.status}`);
+                return [UU, await oU.blob()]
+              } catch (oU) {
+                throw yU.abort(), new nU.m(nU.j.Fetch, `fetching ${UU} failed: ${(0,TU.c)(oU)}`)
+              }
+            })));
+            return new Map(oU)
+          } finally {
+            oU.removeEventListener("abort", qU)
           }
-          this.glbTakenCount.get(VV.word) === XV && this.glbImages.set(VV.word, PV)
-        }
-        const tV = null === (XV = PV) || void 0 === XV ? void 0 : XV[VV.index];
-        if (!tV) throw new fV.d("decode", `image ${VV.index} of file ${2147483647&VV.word}`, {
-          cause: null
-        });
-        return tV
-      }
-    }
-
-    function nV(VV) {
-      let {
-        kind: XV,
-        index: PV,
-        word: tV
-      } = VV;
-      return `${XV}:${PV}:${tV}`
-    }
-
-    function eV(VV, XV) {
-      if (null === VV) throw new fV.d("fetch", `no URL for image ${nV(XV)}`, {
-        cause: null
-      });
-      return VV
-    }
-
-    function sV(VV, XV, PV) {
-      var tV, pV, fV;
-      const IV = new Uint8Array(16),
-        SV = new DataView(IV.buffer);
-      return SV.setUint8(0, VV.kind), SV.setUint8(1, VV.index), SV.setUint8(2, XV), SV.setUint32(4, VV.word, !0), SV.setUint32(8, null !== (tV = null === PV || void 0 === PV ? void 0 : PV.id) && void 0 !== tV ? tV : 0, !0), SV.setUint16(12, Math.min(null !== (pV = null === PV || void 0 === PV ? void 0 : PV.width) && void 0 !== pV ? pV : 0, 65535), !0), SV.setUint16(14, Math.min(null !== (fV = null === PV || void 0 === PV ? void 0 : PV.height) && void 0 !== fV ? fV : 0, 65535), !0), IV
-    }
-    const YV = 1179937895,
-      UV = 1313821514,
-      CV = 5130562;
-
-    function lV(VV) {
-      var XV;
-      const PV = new DataView(VV.buffer, VV.byteOffset, VV.byteLength);
-      if (VV.byteLength < 20 || PV.getUint32(0, !0) !== YV || PV.getUint32(16, !0) !== UV) return [];
-      let tV, pV = 20 + PV.getUint32(12, !0);
-      try {
-        tV = JSON.parse((new TextDecoder).decode(VV.subarray(20, pV)))
-      } catch {
-        return []
-      }
-      for (; pV + 8 <= VV.byteLength && PV.getUint32(pV + 4, !0) !== CV;) pV += 8 + PV.getUint32(pV, !0);
-      const fV = null !== (XV = tV.images) && void 0 !== XV ? XV : [];
-      if (0 === fV.length || pV + 8 > VV.byteLength) return fV.map((() => null));
-      const IV = VV.subarray(pV + 8, Math.min(VV.byteLength, pV + 8 + PV.getUint32(pV, !0)));
-      return fV.map((VV => {
-        var XV, PV, pV;
-        const fV = void 0 === VV.bufferView || null === (XV = tV.bufferViews) || void 0 === XV ? void 0 : XV[VV.bufferView];
-        if (!fV || 0 !== (null !== (PV = fV.buffer) && void 0 !== PV ? PV : 0) || void 0 === fV.byteLength) return null;
-        const SV = null !== (pV = fV.byteOffset) && void 0 !== pV ? pV : 0,
-          gV = SV + fV.byteLength;
-        return gV <= IV.byteLength ? IV.slice(SV, gV) : null
-      }))
-    }
-  },
-  44078: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => ZV,
-      f: () => fV,
-      h: () => cV,
-      j: () => IV
-    });
-    var tV = PV(44061),
-      pV = PV(39094);
-    const fV = new class {
-      constructor() {
-        this.page = null, this.session = void 0, this.follower = null, this.isWanted = !1, this.listeners = new Set, this.pageListeners = new Set, this.wantedListeners = new Set
-      }
-      get current() {
-        return void 0 === this.session ? this.page : this.session
-      }
-      setPageFiles(VV) {
-        this.change((() => {
-          this.page = VV
-        }))
-      }
-      setSessionFiles(VV) {
-        const XV = void 0 !== this.session && void 0 === VV;
-        if (this.change((() => {
-            this.session = VV
-          })), XV)
-          for (const PV of [...this.pageListeners]) PV()
-      }
-      showsPage() {
-        return void 0 === this.session
-      }
-      onPageShown(VV) {
-        return this.pageListeners.add(VV), () => {
-          this.pageListeners.delete(VV)
-        }
-      }
-      setFollower(VV) {
-        this.follower = VV, this.startFollower()
-      }
-      wanted() {
-        this.isWanted = !0;
-        for (const VV of [...this.wantedListeners]) VV();
-        this.startFollower()
-      }
-      onWanted(VV) {
-        return this.wantedListeners.add(VV), () => {
-          this.wantedListeners.delete(VV)
-        }
-      }
-      onChange(VV) {
-        return this.listeners.add(VV), () => {
-          this.listeners.delete(VV)
-        }
-      }
-      startFollower() {
-        const VV = this.follower;
-        this.isWanted && null !== VV && (this.follower = null, VV((() => {
-          this.follower = VV
+        }(UU.filter((UU => !UU.startsWith("data:"))), oU);
+        return Promise.all(UU.map((UU => {
+          var oU;
+          return (0, hU.c)(null !== (oU = yU.get(UU)) && void 0 !== oU ? oU : UU)
         })))
-      }
-      change(VV) {
-        const XV = this.current;
-        if (VV(), this.current !== XV)
-          for (const PV of this.listeners) PV()
-      }
-    };
-
-    function IV(VV, XV) {
-      return {
-        ...VV,
-        armourAtlasUrl: () => {
-          var PV, tV;
-          return null !== (PV = null === (tV = XV()) || void 0 === tV ? void 0 : tV.armourAtlasUrl()) && void 0 !== PV ? PV : VV.armourAtlasUrl()
-        },
-        lifeformAtlasUrl: PV => gV(XV(), (VV => VV.LIFEFORM_ATLAS_PATHS[PV]), (() => VV.lifeformAtlasUrl(PV))),
-        groupAtlasUrl: PV => gV(XV(), (VV => VV.GROUP_ATLAS_PATHS[PV]), (() => VV.groupAtlasUrl(PV))),
-        particleItemUrl: tV => jV(XV(), (async () => {
-          const VV = await PV.e(48).then((() => PV(56415))).catch((() => null));
-          return (null === VV || void 0 === VV ? void 0 : VV.particleItemSprite(tV)) || null
-        }), (() => VV.particleItemUrl(tV))),
-        blockImageUrl: PV => jV(XV(), (async () => {
-          var VV, XV;
-          return null !== (VV = null === (XV = await SV()) || void 0 === XV ? void 0 : XV.blockImageName(PV)) && void 0 !== VV ? VV : null
-        }), (() => VV.blockImageUrl(PV)))
-      }
-    }
-
-    function SV() {
-      return (0, pV.m)().catch((() => null))
-    }
-
-    function gV(VV, XV, PV) {
-      return jV(VV, (async () => {
-        var VV;
-        const PV = await SV(),
-          tV = null === PV ? null : XV(PV),
-          pV = null !== (VV = null === tV || void 0 === tV ? void 0 : tV.slice(tV.lastIndexOf("/") + 1)) && void 0 !== VV ? VV : null;
-        return "Player_Atlas" === pV ? null : pV
-      }), PV)
-    }
-    async function jV(VV, XV, PV) {
-      if (null !== VV) {
-        const PV = await XV(),
-          tV = null === PV ? null : VV.textureUrl(PV);
-        if (null !== tV) return tV
-      }
-      return PV()
-    }
-    const ZV = 0;
-
-    function cV(VV) {
-      const XV = [tV.g.ArmourAtlas, tV.g.LifeformAtlas, tV.g.GroupAtlas, tV.g.BlockImage, tV.g.Particle];
-      VV.reload(XV, (VV => {
-        switch (VV.kind) {
-          case tV.g.Particle:
-            return VV.index === tV.k.Item;
-          case tV.g.LifeformAtlas:
-            return VV.word !== ZV;
-          default:
-            return !0
-        }
-      }))
-    }
-  },
-  44013: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => tV,
-      g: () => SV,
-      i: () => pV,
-      k: () => fV
-    });
-    const tV = 1e3;
-
-    function pV() {
-      gV((() => {
-        window.location.reload()
       }))
     }
 
-    function fV() {
-      return new Promise((() => {}))
+    function CU(UU, oU) {
+      const yU = nU.m.from(UU, oU ? nU.j.Optional : nU.j.Error);
+      return yU.code !== nU.j.Fetch && yU.code !== nU.j.Error && (0, ZU.f)(yU.message), yU
     }
 
-    function IV(VV) {
-      gV((() => {
-        window.location.replace(VV(window.location.href))
-      }))
+    function wU(UU) {
+      return UU.message ? new Error(`the texture worker failed: ${UU.message}`) : new nU.m(nU.j.Load, "the texture worker failed to start")
     }
-
-    function SV(VV) {
-      Promise.resolve().then((() => PV(121))).then((XV => {
-        let {
-          currentUrl: PV
-        } = XV;
-        IV((() => PV.mergeSearchParamsInto(VV)))
-      }), (() => {
-        IV((() => VV))
-      }))
-    }
-
-    function gV(VV) {
-      null !== window.onbeforeunload ? Promise.resolve().then((() => PV(2068))).then((XV => {
-        let {
-          prepareForUnloadWithoutConfirmation: PV
-        } = XV;
-        try {
-          PV()
-        } catch (tV) {
-          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", tV), window.onbeforeunload = null
-        }
-        VV()
-      }), (() => {
-        window.onbeforeunload = null, VV()
-      })) : VV()
-    }
-  },
-  43989: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => gV,
-      i: () => jV
-    });
-    var tV = PV(38746),
-      pV = PV(43974),
-      fV = PV(5661),
-      IV = PV(371),
-      SV = PV(38967);
-    async function gV(VV, XV) {
-      return await Promise.all([(0, fV.k)(void 0, !0), (0, IV.q)()]), (0, tV.k)(VV, pV.g, {
-        ...XV,
-        memoryMaximumBytes: (0, SV.p)()
-      })
-    }
-    async function jV() {
-      return await (0, fV.k)(void 0, !0), (0, tV.m)((0, SV.p)())
-    }
-  },
-  38764: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => wV,
-      f: () => ZV,
-      i: () => kV,
-      k: () => cV,
-      l: () => nV,
-      m: () => LV,
-      n: () => TV,
-      q: () => bV
-    });
-    const tV = 30,
-      pV = 4;
-    let fV = 0,
-      IV = !1,
-      SV = !1,
-      gV = Number.NEGATIVE_INFINITY,
-      jV = [];
-
-    function ZV() {
-      0 === fV && (IV = !1, SV = !1), fV++;
-      let VV = !1;
-      return () => {
-        VV || (VV = !0, fV--)
-      }
-    }
-
-    function cV(VV) {
-      VV && (SV = !0)
-    }
-
-    function bV() {
-      return SV
-    }
-
-    function kV(VV) {
-      IV = VV
-    }
-
-    function LV() {
-      return fV > 0
-    }
-
-    function TV(VV) {
-      return !(fV > 0 && (IV || VV - gV < 1e3 / tV - pV)) && (gV = VV, !0)
-    }
-
-    function wV(VV) {
-      return jV.push(VV), () => {
-        jV = jV.filter((XV => XV !== VV))
-      }
-    }
-
-    function nV() {
-      if (0 === jV.length) return;
-      const VV = jV;
-      jV = [];
-      for (const PV of VV) try {
-        PV()
-      } catch (XV) {
-        console.warn("[bloxd-previews] an after-draw callback threw", XV)
-      }
-    }
-  },
-  44022: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => CV,
-      g: () => bV,
-      h: () => sV,
-      i: () => UV,
-      m: () => YV,
-      n: () => lV
-    });
-    var tV = PV(196),
-      pV = PV(24),
-      fV = PV(32),
-      IV = PV(4535),
-      SV = PV(1470),
-      gV = PV(36353),
-      jV = PV(336),
-      ZV = PV(112),
-      cV = PV(193);
-
-    function bV() {
-      var VV;
-      const XV = (0, IV.L)(),
-        PV = function(VV, XV) {
-          return {
-            sampleCount: VV.antiAliasing ? 4 : 1,
-            n: (0, IV.B)(VV.pixelScale, XV),
-            pixelated: (0, IV.x)(VV.pixelSmoothing)
-          }
-        }(pV.b.get("clientEscMenuOptions"), XV);
-      return PV.sampleCount > 1 && (0, gV.b)() && (PV.sampleCount = 1), PV.n = null !== (VV = (0, gV.m)()) && void 0 !== VV ? VV : PV.n, tV.h.includes((0, ZV.getSoftwareRenderer)()) && (PV.sampleCount = 1, PV.n = Math.max(PV.n, (0, IV.B)(cV.t.pixelScale, XV))), PV
-    }
-    let kV = null,
-      LV = null;
-    const TV = new Set;
-    let wV = null;
-
-    function nV() {
-      for (const VV of TV) VV()
-    }
-
-    function eV() {
-      if (null === kV) {
-        const VV = document.createElement("div");
-        VV.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", VV.setAttribute("aria-hidden", "true"), document.body.append(VV), LV = VV, kV = new IV.c(VV, nV)
-      }
-      return kV
-    }
-
-    function sV(VV) {
-      const XV = (0, IV.o)(),
-        [PV, tV] = eV().size(XV);
-      return (0, IV.i)(PV, tV, XV, VV.n)
-    }
-
-    function YV(VV) {
-      var XV, PV, tV, pV;
-      const fV = (0, IV.o)(),
-        [gV, jV] = eV().size(fV);
-      if (gV <= 0 || jV <= 0) return null;
-      const ZV = (0, IV.i)(gV, jV, fV, bV().n);
-      return (0, IV.f)(VV, ZV), VV.style.left = `${null!==(XV=null===(PV=wV)||void 0===PV?void 0:PV.rect.left)&&void 0!==XV?XV:0}px`, VV.style.top = `${null!==(tV=null===(pV=wV)||void 0===pV?void 0:pV.rect.top)&&void 0!==tV?tV:0}px`, (0, SV.Z)(VV.style, wV), ZV
-    }
-
-    function UV(VV) {
-      wV = VV, eV(), (0, SV.Q)(LV.style, VV, ""), nV()
-    }
-
-    function CV(VV, XV) {
-      VV.style.imageRendering = (0, IV.P)(XV.pixelated)
-    }
-
-    function lV(VV, XV) {
-      const PV = (0, fV.n)("appManagerUpdated|clientEscMenuOptions", (() => {
-          CV(VV, bV()), XV()
-        })),
-        tV = (0, gV.z)(XV),
-        pV = (0, jV.o)(XV);
-      return eV(), TV.add(XV), () => {
-        PV(), tV(), pV(), TV.delete(XV)
-      }
-    }
-  },
-  44081: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => fV
-    });
-    var tV = PV(44087),
-      pV = PV(44078);
-    const fV = new class {
-      constructor(VV) {
-        this.pack = VV, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, VV.onWanted((() => {
-          this.release()
+    class KU {
+      constructor(UU) {
+        this.worker = UU, this.failure = void 0, this.abandonStep = null, UU.addEventListener("error", (UU => {
+          UU.preventDefault(), this.failure ??= wU(UU)
         }))
       }
-      setGame(VV) {
-        if (void 0 === VV && null !== this.hold) return void(this.endedWhileHeld = !0);
-        this.hold = null, this.endedWhileHeld = !1;
-        const XV = this.inGame();
-        if (this.game = VV, this.update(), this.inGame() !== XV)
-          for (const PV of this.gameListeners) PV()
-      }
-      inGame() {
-        return void 0 !== this.game
-      }
-      onGameChange(VV) {
-        return this.gameListeners.add(VV), () => {
-          this.gameListeners.delete(VV)
+      static async generateRequired(UU, oU, yU, DU) {
+        let VU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : nU.e,
+          ZU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
+        const hU = (0, MU.o)();
+        if (null !== hU) throw CU(new nU.m(nU.j.Load, hU), !1);
+        let PU;
+        const wU = new AbortController;
+        try {
+          PU = new KU(function() {
+            try {
+              return new kU
+            } catch (UU) {
+              throw new nU.m(nU.j.Load, `the texture worker failed to start: ${(0,TU.c)(UU)}`)
+            }
+          }());
+          const hU = (0, MU.e)().catch((UU => {
+              throw new nU.m(nU.j.Load, function(UU) {
+                return `the texture module didn't load (${(0,TU.c)(UU)})`
+              }(UU))
+            })),
+            CU = (async () => {
+              const DU = function(UU, oU, yU) {
+                const qU = [],
+                  RU = new Map,
+                  DU = UU => {
+                    let oU = RU.get(UU);
+                    return void 0 === oU && (oU = qU.length, qU.push(UU), RU.set(UU, oU)), oU
+                  },
+                  VU = [],
+                  kU = [],
+                  MU = new Map,
+                  ZU = (UU, oU) => {
+                    const yU = "object" === typeof UU && null !== UU && "animTextures" in UU ? UU.animTextures : void 0;
+                    if (!Array.isArray(yU) || !yU.every((UU => "string" === typeof UU))) throw new Error(`Block ${oU} has textureInfo the encoding doesn't cover`);
+                    VU.push(yU.length, ...yU.map(DU))
+                  };
+                let nU = 0;
+                for (const PU in UU) {
+                  const oU = UU[PU];
+                  VU.push(DU(PU));
+                  const yU = (oU.transTex ? 1 : 0) | (oU.bP ? 2 : 0) | (oU.particlesIgnoreBlack ? 4 : 0),
+                    qU = "string" === typeof oU.itemTexture ? DU(oU.itemTexture) : 4294967295,
+                    RU = `${yU},${qU}`,
+                    TU = oU.textureInfo,
+                    hU = MU.get(TU);
+                  if ((null === hU || void 0 === hU ? void 0 : hU.fields) !== RU)
+                    if (MU.set(TU, {
+                        entry: nU++,
+                        fields: RU
+                      }), VU.push(1, yU, qU), "string" === typeof TU) VU.push(1, DU(TU));
+                    else if (Array.isArray(TU)) {
+                    VU.push(3, TU.length);
+                    for (const UU of TU) "string" === typeof UU ? VU.push(0, DU(UU)) : "number" === typeof UU ? (VU.push(2, kU.length), kU.push(UU)) : (VU.push(1), ZU(UU, PU))
+                  } else TU ? (VU.push(2), ZU(TU, PU)) : VU.push(0);
+                  else VU.push(0, hU.entry), nU++
+                }
+                const TU = [];
+                for (const PU in oU) TU.push(DU(PU), oU[PU]);
+                const hU = new Uint32Array(yU.map(DU));
+                return {
+                  strings: qU.join("\0"),
+                  blocks: new Uint32Array(VU),
+                  numbers: new Float64Array(kU),
+                  index: new Uint32Array(TU),
+                  armour: hU
+                }
+              }(UU, oU, qU.e.map(RU.g));
+              return {
+                inputs: DU,
+                sources: await mU(yU, wU.signal)
+              }
+            })(),
+            [FU, {
+              inputs: eU,
+              sources: lU
+            }] = await Promise.all([hU, CU]),
+            sU = [eU.blocks.buffer, eU.numbers.buffer, eU.index.buffer, eU.armour.buffer, lU.sourceOfName.buffer];
+          for (const UU of lU.sources) sU.push(UU.buffer);
+          const rU = [],
+            {
+              assets: aU,
+              layerCap: OU,
+              warnings: JU
+            } = await PU.request({
+              type: "required",
+              module: FU,
+              inputs: eU,
+              isDefaultPack: DU,
+              maxLayerWidth: VU,
+              sheetLayers: ZU,
+              ...lU
+            }, sU, ((UU, oU) => {
+              rU[UU] = oU
+            }));
+          return ZU > 0 && (aU.blockAtlasPixels = function(UU, oU) {
+            const yU = [];
+            for (let qU = 0; qU < oU; qU++) {
+              const RU = UU[qU];
+              if (void 0 === RU) throw new Error(`the texture worker's sheet ${qU} of ${oU} didn't arrive`);
+              yU.push(RU)
+            }
+            return yU
+          }(rU, aU.imagesPerAtlas.length)), pU(JU), {
+            assets: aU,
+            layerCap: OU,
+            worker: PU
+          }
+        } catch (eU) {
+          var FU;
+          throw wU.abort(), null === (FU = PU) || void 0 === FU || FU.terminate(), CU(eU, !1)
         }
       }
-      unwantedLeave(VV) {
-        VV && void 0 !== this.game ? this.hold = {
-          game: this.game
-        } : this.release()
+      async generateOptional() {
+        let UU;
+        try {
+          UU = await this.request({
+            type: "optional"
+          }, [])
+        } catch (oU) {
+          throw CU(oU, !0)
+        } finally {
+          this.terminate()
+        }
+        return pU(UU.warnings),
+          function(UU) {
+            let {
+              blocks: oU,
+              counts: yU,
+              values: qU
+            } = UU;
+            const RU = {};
+            let DU = 0;
+            for (const [VU, kU] of PU(oU).entries()) {
+              const UU = [];
+              for (let oU = 0; oU < yU[VU]; oU++, DU += 3) UU.push([qU[DU], qU[DU + 1], qU[DU + 2]]);
+              RU[kU] = UU
+            }
+            return RU
+          }(UU)
       }
-      rejoinHold() {
-        return this.hold
+      terminate() {
+        var UU;
+        this.worker.terminate(), null === (UU = this.abandonStep) || void 0 === UU || UU.call(this)
       }
-      releaseHold(VV) {
-        null !== VV && VV === this.hold && this.release()
+      request(UU, oU, yU) {
+        return new Promise(((qU, RU) => {
+          if (void 0 !== this.failure) return void RU(this.failure);
+          let DU = nU.q.None,
+            VU = 0,
+            kU = null;
+          const MU = () => {
+            var UU;
+            null === (UU = kU) || void 0 === UU || UU.stop(), this.abandonStep = null, this.worker.onmessage = null, this.worker.onerror = null, this.worker.onmessageerror = null
+          };
+          this.abandonStep = () => {
+            MU(), RU(new Error("the texture worker was terminated"))
+          }, this.worker.onmessage = oU => {
+            let {
+              data: ZU
+            } = oU;
+            var TU;
+            if ("progress" === ZU.type) return DU = ZU.stage, VU = ZU.wasmBytes, void(null === (TU = kU) || void 0 === TU || TU.restart(DU === nU.q.Generating ? nU.h : nU.i));
+            "sheet" === ZU.type && yU ? yU(ZU.sheet, ZU.pixels) : (MU(), "failed" === ZU.type ? RU(ZU.moduleLoad ? new nU.m(nU.j.Load, ZU.reason) : function(UU, oU) {
+              let {
+                reason: yU,
+                stack: qU
+              } = UU;
+              const RU = new Error(FU(yU, oU));
+              void 0 !== qU && (RU.stack = qU);
+              return RU
+            }(ZU, VU)) : ZU.type !== UU.type ? RU(new Error(`the texture worker answered ${ZU.type} to ${UU.type}`)) : qU(ZU))
+          }, this.worker.onerror = UU => {
+            MU(), RU(wU(UU))
+          }, this.worker.onmessageerror = () => {
+            MU(), RU(new Error("the texture worker's answer couldn't be read"))
+          };
+          try {
+            this.worker.postMessage(UU, oU), kU = (0, nU.s)((() => {
+              MU();
+              const oU = new nU.m("required" === UU.type ? `${nU.j.Stalled}${DU}` : nU.j.Optional, FU("the texture worker stopped responding", VU));
+              RU(oU)
+            }))
+          } catch (ZU) {
+            MU(), RU(ZU)
+          }
+        }))
       }
-      release() {
-        if (null === this.hold) return;
-        const VV = this.endedWhileHeld;
-        this.hold = null, this.endedWhileHeld = !1, VV && this.setGame(void 0)
-      }
-      setSettled(VV) {
-        this.settle = VV, this.update()
-      }
-      update() {
-        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, tV.b)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
-      }
-    }(pV.f)
+    }
+
+    function FU(UU, oU) {
+      return oU > 0 ? `${UU}, its module's memory ${Math.round(oU/2**20)} MiB` : UU
+    }
   },
-  44069: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => SV,
-      f: () => TV,
-      g: () => gV,
-      i: () => YV,
-      k: () => sV,
-      o: () => UV
+  38595: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => qU,
+      g: () => RU,
+      i: () => DU,
+      m: () => VU
     });
-    var tV = PV(2741);
-    const pV = 8388608,
-      fV = 1e3,
-      IV = 3e4;
-    class SV extends Error {
-      constructor(VV, XV, PV) {
-        super(`${"fetch"===VV?"fetching":"decoding"} ${XV} failed`, PV), this.stage = VV, this.source = XV, this.name = "ShellImageError"
-      }
+    const qU = 1024,
+      RU = 1024 * qU;
+
+    function DU(UU) {
+      return 2 ** Math.floor(Math.log2(Math.max(1, UU / RU)))
     }
-    async function gV(VV) {
-      let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tV.z,
-        PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
-      return ZV(await jV(VV, XV), "string" === typeof VV ? VV : null, PV)
+
+    function VU(UU) {
+      return (UU / RU).toFixed(1)
     }
-    async function jV(VV, XV) {
-      if ("string" !== typeof VV) return VV;
+  },
+  38577: UU => {
+    UU.exports = function(UU, oU, yU, qU) {
+      var RU = self || window;
       try {
-        return await XV(VV)
-      } catch (PV) {
-        throw new SV("fetch", VV, {
-          cause: PV
-        })
-      }
-    }
-    async function ZV(VV, XV, PV) {
-      try {
-        const XV = new Blob([VV.slice()], {
-          type: "image/png"
-        });
-        return await createImageBitmap(XV, {
-          premultiplyAlpha: "none",
-          colorSpaceConversion: "none",
-          imageOrientation: PV
-        })
-      } catch (tV) {
-        throw new SV("decode", null !== XV && void 0 !== XV ? XV : `${VV.byteLength} bytes`, {
-          cause: tV
-        })
-      }
-    }
-    let cV = null;
-    const bV = new Map;
-    let kV = 1;
-    const LV = new Map;
-
-    function TV(VV) {
-      var XV;
-      if (cV = VV, null !== VV) {
-        null === (XV = VV.FfV) || void 0 === XV || XV.call(VV, eV);
-        for (const [XV, PV] of bV) wV(VV, XV, PV);
-        bV.clear()
-      }
-    }
-
-    function wV(VV, XV, PV) {
-      LV.has(XV) && void 0 !== VV.WfV ? VV.WfV(XV, PV) : VV.KfV(XV, PV)
-    }
-
-    function nV(VV, XV) {
-      cV ? wV(cV, VV, XV) : bV.set(VV, XV)
-    }
-
-    function eV(VV) {
-      const XV = LV.get(VV);
-      void 0 === XV || XV.decoding || (XV.decoding = !0, ZV(XV.bytes, XV.url, XV.orientation).then((PV => {
-        XV.decoding = !1, LV.get(VV) === XV ? (XV.failures = 0, nV(VV, PV)) : PV.close()
-      }), (PV => {
-        XV.decoding = !1, XV.failures++, 1 === XV.failures && console.warn(`shellImages: decoding image ${VV} again failed; trying again until it decodes`, PV), setTimeout((() => {
-          eV(VV)
-        }), Math.min(fV * 2 ** (XV.failures - 1), IV))
-      })))
-    }
-
-    function sV(VV) {
-      const XV = kV++;
-      return nV(XV, VV), XV
-    }
-    async function YV(VV) {
-      let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tV.z,
-        PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none",
-        fV = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const IV = "string" === typeof VV ? VV : null,
-        SV = await jV(VV, XV),
-        gV = await ZV(SV, IV, PV),
-        {
-          width: cV,
-          height: bV
-        } = gV,
-        TV = kV++;
-      return fV && cV * bV * 4 >= pV && LV.set(TV, {
-        bytes: SV.slice(),
-        url: IV,
-        orientation: PV,
-        decoding: !1,
-        failures: 0
-      }), nV(TV, gV), {
-        id: TV,
-        width: cV,
-        height: bV
-      }
-    }
-
-    function UV(VV) {
-      var XV;
-      LV.delete(VV);
-      const PV = bV.get(VV);
-      if (PV) return PV.close(), void bV.delete(VV);
-      null === (XV = cV) || void 0 === XV || XV.dfV(VV)
-    }
-  },
-  43982: (VV, XV, PV) => {
-    VV.exports = PV.p + "static/media/bloxd_wasm_models_bg.822ba7b01ba675c03840.wasm"
-  },
-  43980: (VV, XV, PV) => {
-    VV.exports = PV.p + "static/media/bloxd_wasm_workers_bg.ff1fee49a7ae4a0caaaf.wasm"
-  },
-  40879: VV => {
-    VV.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v+LFy8yvH//noGXl/ccuq8A/vQKd00yOdIAAAAASUVORK5CYII="
-  },
-  40864: VV => {
-    VV.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAALUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMnBzczN8/PjxHLLPAORwCnfkvOdNAAAAAElFTkSuQmCC"
-  },
-  40887: VV => {
-    VV.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
-  },
-  40855: VV => {
-    VV.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAANUlEQVQYGWM8CwQMeAATHjmw1JBQAHLp/wMHDvy/ePHi/4CAgP937tz5Ly6u+5/P3uw/KAgAgjwWhHm22JoAAAAASUVORK5CYII="
-  },
-  40872: VV => {
-    VV.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
-  },
-  43974: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => pV,
-      g: () => tV
-    });
-    const tV = {
-      name: "bloxd_wasm_workers",
-      url: function() {
-        return new PV.U(PV(43980))
-      }
-    };
-    const pV = {
-      name: "bloxd_wasm_models",
-      url: function() {
-        return new PV.U(PV(43982))
+        try {
+          var DU;
+          try {
+            DU = new RU.Blob([UU])
+          } catch (ZU) {
+            (DU = new(RU.BlobBuilder || RU.WebKitBlobBuilder || RU.MozBlobBuilder || RU.MSBlobBuilder)).append(UU), DU = DU.getBlob()
+          }
+          var VU = RU.URL || RU.webkitURL,
+            kU = VU.createObjectURL(DU),
+            MU = new RU[oU](kU, yU);
+          return VU.revokeObjectURL(kU), MU
+        } catch (ZU) {
+          return new RU[oU]("data:application/javascript,".concat(encodeURIComponent(UU)), yU)
+        }
+      } catch (ZU) {
+        if (!qU) throw Error("Inline worker is not supported");
+        return new RU[oU](qU, yU)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

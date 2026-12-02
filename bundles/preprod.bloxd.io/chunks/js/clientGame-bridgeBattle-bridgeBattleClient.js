@@ -1,22 +1,22 @@
 export const id = 11;
 export const ids = [11];
 export const modules = {
-  42312: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      default: () => tV
+  42342: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      default: () => qU
     });
-    const tV = function(VV, XV, PV) {
-      let tV;
+    const qU = function(UU, oU, yU) {
+      let qU;
       return {
-        onCreate: VV => {
-          tV = VV
+        onCreate: UU => {
+          qU = UU
         },
-        onPlayerAltAction: (VV, XV, PV, pV, fV, IV) => {
-          IV && "Mesh" === tV.getEntityType(IV) && ("Permanent Upgrades" === tV.getEntityName(IV) ? tV.openShop(VV, !1, "Upgrades") : "Items" === tV.getEntityName(IV) ? tV.openShop(VV, !1, "Items") : "Prestige" === tV.getEntityName(IV) && tV.openShop(VV, !1, "Prestige"))
+        onPlayerAltAction: (UU, oU, yU, RU, DU, VU) => {
+          VU && "Mesh" === qU.getEntityType(VU) && ("Permanent Upgrades" === qU.getEntityName(VU) ? qU.openShop(UU, !1, "Upgrades") : "Items" === qU.getEntityName(VU) ? qU.openShop(UU, !1, "Items") : "Prestige" === qU.getEntityName(VU) && qU.openShop(UU, !1, "Prestige"))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

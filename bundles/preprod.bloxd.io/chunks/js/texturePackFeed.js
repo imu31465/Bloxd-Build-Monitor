@@ -1,30 +1,30 @@
-export const id = 71;
-export const ids = [71];
+export const id = 72;
+export const ids = [72];
 export const modules = {
-  56386: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      startPageTexturePackFeed: () => IV
+  57058: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      startPageTexturePackFeed: () => VU
     });
-    var tV = PV(1351),
-      pV = PV(42),
-      fV = PV(56378);
+    var qU = yU(1449),
+      RU = yU(38),
+      DU = yU(57052);
 
-    function IV(VV, XV) {
-      const PV = new fV.e({
-        store: pV.i,
-        warn: VV,
-        oneShot: XV,
-        fetchLatest: async VV => {
-          const XV = await fetch(`${tV.clientSideServerUrls.texturePackUrl}/${VV}.json`, {
+    function VU(UU, oU) {
+      const yU = new DU.e({
+        store: RU.h,
+        warn: UU,
+        oneShot: oU,
+        fetchLatest: async UU => {
+          const oU = await fetch(`${qU.clientSideServerUrls.texturePackUrl}/${UU}.json`, {
             cache: "reload"
           });
-          if (!XV.ok) throw new Error(`fetching texture pack ${VV} answered HTTP ${XV.status}`);
-          return await XV.json()
+          if (!oU.ok) throw new Error(`fetching texture pack ${UU} answered HTTP ${oU.status}`);
+          return await oU.json()
         }
       });
-      return (0, fV.i)(PV), PV
+      return (0, DU.g)(yU), yU
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

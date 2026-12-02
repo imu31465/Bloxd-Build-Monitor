@@ -1,420 +1,509 @@
 export const id = 97;
 export const ids = [97];
 export const modules = {
-  6116: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => SV,
-      c: () => gV,
-      e: () => bV,
-      f: () => IV,
-      g: () => kV,
-      k: () => LV
+  6163: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => Bo,
+      h: () => Py,
+      i: () => fo,
+      k: () => qy,
+      m: () => Wo,
+      q: () => Uy,
+      t: () => to,
+      x: () => uo,
+      A: () => Qo,
+      D: () => hy,
+      F: () => Ty,
+      G: () => Xo,
+      H: () => vo
     });
-    var tV = PV(1559),
-      pV = PV(6122);
-    const fV = "skyblock_hub";
-
-    function IV() {
-      var VV;
-      const XV = (0, tV.d)();
-      return XV.gameNameWithVariation !== fV || null === XV.websocketUrl ? null : `${XV.websocketUrl} ${null!==(VV=XV.lobbyName)&&void 0!==VV?VV:""}`
-    }
-    const SV = new Map([
-        ["richest", "rich"],
-        ["skill_level_v2_foraging", "forag"],
-        ["skill_level_v2_combat", "combat"],
-        ["skill_level_v2_mining", "mining"],
-        ["skill_level_v2_farming", "farm"],
-        ["skill_level_v2_fishing", "fish"]
-      ]),
-      gV = "other",
-      jV = new Map;
-    let ZV = null,
-      cV = new Map;
-
-    function bV() {
-      jV.clear(), ZV = null
-    }
-
-    function kV(VV, XV, PV, tV) {
-      var fV, bV;
-      const kV = IV();
-      if (null === kV) return;
-      kV !== ZV && (jV.clear(), ZV = kV);
-      const LV = (0, pV.m)(VV, {}),
-        TV = "string" === typeof LV.opts ? LV.opts : null,
-        wV = "string" === typeof LV.top ? LV.top : null,
-        nV = JSON.stringify(null !== (fV = LV.around) && void 0 !== fV ? fV : null),
-        eV = function(VV) {
-          var XV;
-          const PV = null === (XV = (0, pV.m)(VV, null)) || void 0 === XV ? void 0 : XV.leaderboard;
-          return "string" === typeof PV ? PV : ""
-        }(TV),
-        sV = null !== (bV = SV.get(eV)) && void 0 !== bV ? bV : gV;
-      let YV = cV.get(sV);
-      void 0 === YV && (YV = {
-        rasters: 0,
-        first: 0,
-        same: 0,
-        top: 0,
-        around: 0,
-        opts: 0,
-        pixels: 0,
-        ms: 0
-      }, cV.set(sV, YV)), YV.rasters++, YV.pixels += XV * PV, YV.ms += tV;
-      const UV = jV.get(eV);
-      void 0 === UV ? YV.first++ : UV.text === VV ? YV.same++ : UV.top !== wV ? YV.top++ : UV.around !== nV ? YV.around++ : YV.opts++, jV.set(eV, {
-        text: VV,
-        top: wV,
-        around: nV
-      })
-    }
-
-    function LV() {
-      const VV = cV;
-      return cV = new Map, VV
-    }
-  },
-  38776: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => tV
-    });
-    const tV = {
-      Nametag: 1,
-      MultilineText: 2,
-      Board: 3,
-      Leaderboard: 4
-    }
-  },
-  38781: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => GV,
-      d: () => aV,
-      g: () => uV
-    });
-    var tV = PV(38882),
-      pV = PV(6116),
-      fV = PV(4265),
-      IV = PV(38789),
-      SV = PV(38795),
-      gV = PV(38804);
-
-    function jV(VV, XV, PV) {
-      const tV = "object" === typeof VV && null !== VV ? VV : {},
-        pV = function(VV, XV, PV) {
-          if (!Array.isArray(VV) || 0 === VV.length) return [];
-          const tV = [{
-            width: 0,
-            height: 0,
-            y: 0,
-            items: []
-          }];
-          for (const fV of (0, gV.h)(VV, gV.b.DEFAULT_FONT_SIZE, PV)) {
-            if ("text" !== fV.kind) {
-              tV[tV.length - 1].items.push({
-                content: fV,
-                chars: 1,
-                size: {
-                  x: 0,
-                  width: 0
-                }
-              });
-              continue
-            }
-            if (0 === fV.text.length) continue;
-            const VV = tV[tV.length - 1].items.reduce(((VV, XV) => VV + ("text" === XV.content.kind ? (0, SV.b)(XV.content.text) : XV.chars)), 0);
-            (0, SV.d)(fV.text, VV).forEach(((VV, XV) => {
-              XV > 0 && tV.push({
-                width: 0,
-                height: 0,
-                y: 0,
-                items: []
-              }), VV.length > 0 && tV[tV.length - 1].items.push({
-                content: {
-                  ...fV,
-                  text: VV
-                },
-                chars: VV.length,
-                size: {
-                  x: 0,
-                  width: 0
-                }
-              })
-            }))
-          }
-          let pV = gV.b.VERTICAL_PADDING / 2;
-          for (const fV of tV) {
-            if (0 === fV.items.length) continue;
-            const {
-              width: VV,
-              height: tV,
-              sizes: IV
-            } = (0, gV.f)(fV.items.map((VV => VV.content)), XV, PV);
-            fV.items.forEach(((VV, XV) => {
-              VV.size = IV[XV]
-            })), fV.width = VV, fV.height = tV, fV.y = pV, pV += tV + gV.b.LINE_SPACING
-          }
-          return tV
-        }(tV.content, XV, PV);
-      let fV = 0,
-        IV = gV.b.VERTICAL_PADDING,
-        jV = 0;
-      for (const SV of pV) {
-        fV = Math.max(fV, SV.width + 2 * gV.b.HORIZONTAL_PADDING), IV += SV.height + gV.b.LINE_SPACING;
-        for (const VV of SV.items) jV += VV.chars
-      }
-      const ZV = "string" === typeof tV.backgroundColor ? tV.backgroundColor : "#22283b";
-      return {
-        width: fV,
-        height: IV,
-        chars: jV,
-        draw: (VV, XV) => {
-          const tV = [];
-          if (VV.fillStyle = ZV, VV.fillRect(0, 0, fV, IV), null === XV)
-            for (const fV of pV) fV.items.length > 0 && (0, gV.r)(fV.items.map((VV => VV.content)), 0, fV.y, fV.height, VV, PV, tV);
-          else {
-            let fV = 0;
-            for (const IV of pV)
-              for (const pV of IV.items) {
-                if (fV >= XV) break;
-                const SV = "text" === pV.content.kind ? {
-                  ...pV.content,
-                  text: pV.content.text.substring(0, XV - fV)
-                } : pV.content;
-                (0, gV.n)(SV, pV.size.x, IV.y, IV.height, VV, PV, tV, pV.size.width), fV += pV.chars
-              }
-          }(0, gV.l)(tV, VV)
-        }
-      }
-    }
-    var ZV = PV(38815),
-      cV = PV(38873);
-    const bV = 256,
-      kV = 1024,
-      LV = {
-        width: 1,
-        height: 7 / 8
-      };
-    var TV = PV(6122);
-    const wV = {
-      leaderboard: ""
-    };
-    var nV = PV(38888),
-      eV = PV(38776);
-    const sV = 2048,
-      YV = 256,
-      UV = 10,
-      CV = 4,
-      lV = 65536,
-      EV = new TextDecoder;
-    let OV = nV.s,
-      FV = -1;
-    const KV = new Map,
-      rV = new Map;
-    let WV = 0;
-    const dV = new TextEncoder;
-
-    function aV(VV, XV) {
-      const PV = dV.encode(JSON.stringify(XV)),
-        tV = new Uint8Array(PV.length + 1);
-      return tV[0] = VV, tV.set(PV, 1), tV
-    }
-    const iV = {
-        name: "Ag",
-        info: null,
-        colour: "default",
-        ranks: [],
-        effects: [],
-        health: .5,
-        FI: null,
-        hideNameSeed: null
-      },
-      zV = [aV(eV.b.Nametag, iV), aV(eV.b.Nametag, {
-        ...iV,
-        info: {
-          content: [{
-            str: "Ag"
-          }],
-          subtitle: ["Ag"]
-        }
-      }), aV(eV.b.MultilineText, {
-        box: {
-          content: ["Ag"]
-        },
-        shown: null
-      }), ...tV.d.map(((VV, XV) => aV(eV.b.Board, {
-        shared: {
-          text: "Ag",
-          textSize: XV
-        },
-        w: 0,
-        h: 0
-      })))];
-
-    function uV(VV) {
-      nV.l.load().then((() => {
-        if (VV()) return;
-        const XV = (0, IV.d)(1, 1, {
-          willReadFrequently: !0
-        });
-        var PV;
-        XV && (PV = XV.canvas, zV.map((VV => GV(VV, PV))))
-      }))
-    }
-    let vV = nV.w;
-
-    function DV() {
-      KV.clear(), rV.clear()
-    }
-
-    function BV(VV, XV) {
-      const PV = VV.get(XV);
-      return void 0 !== PV && (VV.delete(XV), VV.set(XV, PV)), PV
-    }
-
-    function QV(VV, XV, PV) {
-      VV.set(XV, PV), VV.size > YV && VV.delete(VV.keys().next().value)
-    }
-
-    function oV(VV, XV, PV) {
-      if (VV === eV.b.Nametag) {
-        let VV = BV(KV, XV);
-        return void 0 === VV && (VV = (0, ZV.b)(JSON.parse(XV), PV, OV), QV(KV, XV, VV)), VV
-      }
-      if (VV === eV.b.MultilineText) {
-        var pV;
-        const VV = JSON.parse(XV),
-          tV = JSON.stringify(null !== (pV = VV.box) && void 0 !== pV ? pV : null),
-          fV = "number" === typeof VV.shown ? VV.shown : null;
-        let IV = BV(rV, tV);
-        void 0 === IV && (IV = jV(VV.box, PV, OV), QV(rV, tV, IV));
-        const SV = null === fV ? null : Math.min(Math.max(0, Math.floor(fV)), IV.chars),
-          gV = IV;
-        return {
-          width: gV.width,
-          height: gV.height,
-          draw: VV => {
-            gV.draw(VV, SV)
-          }
-        }
-      }
-      if (VV === eV.b.Board) return function(VV, XV) {
-        var PV;
-        if (!XV.canSeePlayerWrittenText) return null;
-        const {
-          shared: pV,
-          w: fV = 0,
-          h: IV = 0
-        } = VV, SV = !fV;
-        let gV;
-        if (SV) {
-          var jV, ZV;
-          gV = null !== (jV = null === pV || void 0 === pV || null === (ZV = pV.text) || void 0 === ZV ? void 0 : ZV.toString()) && void 0 !== jV ? jV : ""
-        } else {
-          if ("string" !== typeof(null === pV || void 0 === pV ? void 0 : pV.text)) return null;
-          gV = pV.text
-        }
-        if ("" === gV.trim()) return null;
-        const TV = null !== (PV = null === pV || void 0 === pV ? void 0 : pV.textSize) && void 0 !== PV ? PV : 0,
-          wV = tV.d[TV].ingameFontSize;
-        let nV = LV,
-          eV = bV;
-        SV || (gV = (0, tV.p)(gV, TV, fV, IV), nV = (0, tV.v)(fV, IV), eV = Math.min(bV, kV / Math.max(nV.width, nV.height)));
-        const sV = Math.round(eV * nV.width),
-          YV = Math.round(eV * nV.height),
-          UV = eV / bV;
-        return {
-          width: sV,
-          height: YV,
-          draw: VV => {
-            cV.e.fontSize = wV * UV, cV.e.fontWeight = "bold", cV.e.font = "'Jetbrains Mono', monospace", cV.e.drawText(VV, gV, 0, (-10 - 7 * TV) * UV, sV, YV)
-          }
-        }
-      }(JSON.parse(XV), OV);
-      if (VV === eV.b.Leaderboard) return function(VV, XV, PV) {
-        var tV;
-        const pV = (0, TV.m)(VV.opts, wV),
-          fV = (0, TV.g)(pV, PV),
-          IV = {
-            top: (0, TV.j)(pV, (0, TV.p)(VV.top)),
-            around: null !== (tV = VV.around) && void 0 !== tV ? tV : null,
-            showPlayerText: XV.canSeePlayerWrittenText,
-            localPlayerDbId: XV.localPlayerDbId
-          };
-        return {
-          width: fV.pixelWidth,
-          height: fV.pixelHeight,
-          draw: VV => {
-            const {
-              a: XV,
-              d: PV
-            } = VV.getTransform();
-            (0, TV.d)(VV, Math.round(fV.pixelWidth * XV), Math.round(fV.pixelHeight * PV), fV, pV, IV)
-          }
-        }
-      }(JSON.parse(XV), OV, sV);
-      throw new Error(`unknown text plane kind ${VV}`)
-    }
-
-    function hV(VV, XV) {
-      WV < UV && (WV++, console.warn(`[bloxd-wasm-client] ${VV}`, XV))
-    }
-    const qV = 2 ** Math.floor(Math.log2(sV));
-
-    function GV(VV, XV) {
-      let PV = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        tV = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+    var qU = yU(2814);
+    const RU = Function.prototype.toString,
+      DU = RegExp.prototype.exec,
+      VU = Reflect.apply,
+      kU = Function.prototype.call,
+      MU = Function.prototype.apply,
+      ZU = Function.prototype.bind,
+      nU = Object.defineProperty,
+      TU = Uint8Array;
+    let hU, PU;
+    try {
+      hU = globalThis.crypto, PU = void 0 === hU || null === hU ? void 0 : hU.getRandomValues
+    } catch {}
+    const pU = "bloxdBindApply";
+    let mU;
+    try {
+      const UU = kU;
+      nU(UU, pU, {
+        __proto__: null,
+        value: ZU,
+        configurable: !0
+      });
       try {
-        if (VV.length < 2) return [0, 0];
-        const gV = (0, IV.c)(XV);
-        if (!gV) return [0, 0];
-        const jV = vV();
-        jV !== FV && (FV = jV, DV());
-        const [ZV] = VV, cV = EV.decode(VV.subarray(1));
-        ZV !== eV.b.Board && ZV !== eV.b.Leaderboard || (OV.boardDrawn(cV, ZV === eV.b.Leaderboard), OV.canSeePlayerWrittenText && OV.glyphsShown(cV));
-        const bV = ZV === eV.b.Leaderboard && (0, fV.o)("boards") ? performance.now() : null;
-        let kV;
-        gV.save();
-        try {
-          kV = oV(ZV, cV, gV)
-        } finally {
-          gV.restore()
-        }
-        if (null === kV || !(kV.width > 0 && kV.height > 0)) return [0, 0];
-        const LV = Math.min(1, sV / kV.width, sV / kV.height),
-          TV = VV => tV ? function(VV) {
-            const XV = 2 ** Math.ceil(Math.log2(VV));
-            return Math.min(qV, XV - VV > VV - XV / 2 ? XV / 2 : XV)
-          }(VV) : Math.min(sV, Math.ceil(VV * LV)),
-          [wV, nV] = [TV(kV.width), TV(kV.height)];
-        ! function(VV, XV, PV, tV, pV) {
-          const fV = Math.max(VV.width, PV),
-            IV = Math.max(VV.height, tV),
-            SV = pV || fV * IV > Math.max(CV * PV * tV, lV),
-            [gV, jV] = SV ? [PV, tV] : [fV, IV];
-          gV === VV.width && jV === VV.height ? XV.clearRect(0, 0, gV, jV) : (VV.width = gV, VV.height = jV)
-        }(XV, gV, wV, nV, PV), gV.save();
-        try {
-          const [VV, XV] = tV ? [wV / kV.width, nV / kV.height] : [LV, LV];
-          1 === VV && 1 === XV || gV.scale(VV, XV), kV.draw(gV)
-        } finally {
-          gV.restore()
-        }
-        if (null !== bV) try {
-          (0, pV.g)(cV, wV, nV, performance.now() - bV)
-        } catch (SV) {
-          hV("could not count a leaderboard raster", SV)
-        }
-        return [wV, nV]
-      } catch (SV) {
-        hV("could not raster a text plane", SV);
-        try {
-          XV.width = 1
-        } catch {}
-        return [0, 0]
+        mU = UU[pU](MU)
+      } finally {
+        delete UU[pU]
       }
+    } catch {}
+    const CU = 16,
+      wU = 256,
+      KU = 0,
+      FU = 1,
+      eU = 2,
+      lU = 3;
+    let sU, rU = KU,
+      aU = VU,
+      OU = 0;
+
+    function JU(UU, oU) {
+      return UU === `function ${oU}() { [native code] }` || UU === `function ${oU}() {\n    [native code]\n}`
+    }
+    const GU = 0,
+      YU = 1,
+      QU = 2;
+    let AU = GU;
+
+    function HU(UU, oU, yU) {
+      if (AU === QU && rU === FU && ! function() {
+          const UU = sU;
+          return OU >= wU && (aU(PU, hU, [UU]), OU = 0), UU[OU++] < 256 / CU
+        }()) return function(UU, oU, yU) {
+        return aU(UU, oU, yU ?? 0)
+      }(...arguments);
+      if (AU === GU || rU === eU) return VU(UU, oU, yU);
+      let qU;
+      AU = GU;
+      try {
+        rU === KU && (rU = lU, rU = function() {
+          const UU = VU(RU, VU, []);
+          if (JU(UU, "apply")) return eU;
+          if (null === VU(DU, /\(\.\.\.arguments\)/, [UU]) && null === VU(DU, /^function\s*\(\.\.\.[\w$]+\)/, [UU])) return eU;
+          if ("function" !== typeof mU || "function" !== typeof kU || "function" !== typeof MU || "function" !== typeof ZU || "function" !== typeof nU || "function" !== typeof PU || "function" !== typeof TU || !JU(VU(RU, kU, []), "call") || !JU(VU(RU, MU, []), "apply") || !JU(VU(RU, ZU, []), "bind") || !JU(VU(RU, nU, []), "defineProperty") || !JU(VU(RU, PU, []), "getRandomValues") || !JU(VU(RU, TU, []), "Uint8Array")) return eU;
+          const oU = mU,
+            yU = {},
+            qU = function(UU) {
+              return this === yU && UU === yU
+            };
+          try {
+            if (!0 !== oU(qU, yU, [yU])) return eU;
+            const UU = new TU(wU);
+            oU(PU, hU, [UU]), sU = UU
+          } catch {
+            return eU
+          }
+          return aU = oU, FU
+        }()), qU = VU(UU, oU, yU)
+      } catch (pU) {
+        throw rU = eU, pU
+      }
+      return AU = QU, qU
+    }
+    let bU = VU;
+
+    function xU() {
+      return (bU === VU ? 0 : 3) + AU
+    }
+
+    function NU() {
+      const UU = xU();
+      return bU = VU, UU
+    }
+
+    function zU(UU) {
+      bU = UU >= 3 ? HU : VU, AU = UU % 3
+    }
+    const vU = Function.prototype.toString,
+      tU = Object.getOwnPropertyDescriptor,
+      gU = Object.prototype.hasOwnProperty,
+      LU = RegExp.prototype.exec,
+      IU = TextEncoder.prototype.encodeInto,
+      BU = String.prototype.startsWith,
+      jU = Number.prototype.toString,
+      SU = WeakMap.prototype.get,
+      dU = WeakMap.prototype.set,
+      uU = /^function ([\w$ ]*)\(\) \{\s*\[native code\]\s*\}$/,
+      XU = new TextEncoder,
+      EU = new Uint8Array(1024),
+      WU = 9999999,
+      cU = /^(wh:[^#]+)#[abnps]\d{1,7}\.[0-9a-z]{1,7}$/,
+      iU = new WeakMap;
+
+    function fU(UU) {
+      if ("function" !== typeof UU) return "#a0.0";
+      const oU = bU(SU, iU, [UU]);
+      if (void 0 !== oU) return oU;
+      const yU = bU(vU, UU, []),
+        qU = yU.length > WU ? WU : yU.length,
+        RU = `#${function(UU,oU){const yU=bU(LU,uU,[oU]);if(null===yU)return"s";const qU=yU[1];if("ProxyObject"===qU)return"p";if(""!==qU)return bU(BU,qU,["bound "])?"b":"n";try{const oU=tU(UU,"name"),yU=void 0!==oU&&bU(gU,oU,["value"])?oU.value:void 0;return"string"===typeof yU&&bU(BU,yU,["bound "])?"b":"p"}catch{return"p"}}(UU,yU)}${qU}.${function(UU){const{written:oU}=bU(IU,XU,[UU,EU]);let yU=2166136261;for(let qU=0;qU<oU;qU++)yU=(yU^EU[qU])>>>0,yU=yU+(yU<<1)+(yU<<4)+(yU<<7)+(yU<<8)+(yU<<24)>>>0;return bU(jU,yU,[36])}(yU)}`;
+      return bU(dU, iU, [UU, RU]), RU
+    }
+
+    function Uo(UU) {
+      const oU = bU(LU, cU, [UU]);
+      return null === oU ? UU : oU[1]
+    }
+    var oo = yU(2829);
+    const yo = Function.prototype.toString,
+      qo = Object.getOwnPropertyDescriptor,
+      Ro = RegExp.prototype.exec,
+      Do = Object.prototype.hasOwnProperty,
+      Vo = Set.prototype.has,
+      ko = WeakMap.prototype.get,
+      Mo = WeakMap.prototype.set,
+      Zo = Reflect.get,
+      no = Object.getPrototypeOf,
+      To = "undefined" === typeof WebAssembly ? void 0 : WebAssembly;
+
+    function ho(UU, oU, yU) {
+      return {
+        code: UU,
+        holder: oU,
+        key: yU,
+        ...arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {},
+        native: new RegExp(`^function (get )?${yU}\\(\\) \\{\\s*\\[native code\\]\\s*\\}$`)
+      }
+    }
+
+    function Po() {
+      return To
+    }
+    const po = To?.Instance.prototype,
+      mo = To?.Memory.prototype;
+
+    function Co() {
+      return mo
+    }
+    let wo, Ko;
+    try {
+      const UU = globalThis.crypto,
+        oU = UU?.subtle;
+      wo = UU ? no(UU) : void 0, Ko = oU ? no(oU) : void 0
+    } catch {}
+
+    function Fo(UU, oU) {
+      for (let yU = UU; void 0 !== yU && null !== yU; yU = no(yU)) {
+        const UU = qo(yU, oU);
+        if (UU) return UU
+      }
+    }
+    const eo = [ho("in", Po, "instantiate", {
+      tier: "weighted",
+      onNamespace: !0
+    }), ho("is", Po, "instantiateStreaming", {
+      tier: "weighted",
+      onNamespace: !0
+    }), ho("co", Po, "compile", {
+      tier: "weighted",
+      onNamespace: !0
+    }), ho("cs", Po, "compileStreaming", {
+      tier: "weighted",
+      onNamespace: !0
+    }), ho("mo", Po, "Module", {
+      isConstructor: !0,
+      tier: "punished",
+      onNamespace: !0
+    }), ho("it", Po, "Instance", {
+      isConstructor: !0,
+      tier: "punished",
+      onNamespace: !0
+    }), ho("me", Po, "Memory", {
+      isConstructor: !0,
+      tier: "punished",
+      onNamespace: !0
+    }), ho("ex", (function() {
+      return po
+    }), "exports", {
+      isGetter: !0,
+      tier: "punished"
+    }), ho("bu", Co, "buffer", {
+      isGetter: !0,
+      tier: "punished"
+    }), ho("gr", Co, "grow", {
+      tier: "punished"
+    }), ho("rc", (function() {
+      return "undefined" === typeof Response ? void 0 : Response.prototype
+    }), "clone"), ho("cr", (function() {
+      return globalThis
+    }), "crypto", {
+      isGetter: !0,
+      tier: "punished",
+      inSecureContext: !0
+    }), ho("su", (function() {
+      return wo
+    }), "subtle", {
+      isGetter: !0,
+      tier: "punished",
+      inSecureContext: !0
+    }), ho("dg", (function() {
+      return Ko
+    }), "digest", {
+      tier: "punished",
+      inSecureContext: !0
+    })];
+
+    function so(UU) {
+      let oU;
+      try {
+        const yU = Zo(globalThis, UU);
+        oU = "function" === typeof yU ? yU.prototype : void 0
+      } catch {}
+      return () => oU
+    }
+
+    function ro(UU, oU, yU) {
+      return yU.map((yU => ho(UU, oU, yU)))
+    }
+    const ao = ho("rx", so("HTMLCanvasElement"), "getContext"),
+      Oo = ["createShader", "shaderSource", "compileShader", "createProgram", "linkProgram", "useProgram", "drawArrays", "drawElements", "depthFunc", "depthMask", "enable", "disable", "blendFuncSeparate", "colorMask"],
+      Jo = {
+        webgpu: [...ro("gd", so("GPUDevice"), ["createShaderModule", "createRenderPipeline", "createCommandEncoder"]), ...ro("gq", so("GPUQueue"), ["submit", "writeBuffer"]), ...ro("ge", so("GPUCommandEncoder"), ["beginRenderPass", "finish"]), ...ro("gp", so("GPURenderPassEncoder"), ["setPipeline", "setBindGroup", "draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect", "executeBundles"]), ao],
+        webgl: [...ro("g2", so("WebGL2RenderingContext"), [...Oo, "drawArraysInstanced", "drawElementsInstanced"]), ao],
+        webgl1: [...ro("g1", so("WebGLRenderingContext"), Oo), ao]
+      };
+    let Go = [];
+    const Yo = new WeakMap;
+
+    function Qo(UU, oU) {
+      const yU = NU();
+      try {
+        bU(Mo, Yo, [UU, oU])
+      } finally {
+        zU(yU)
+      }
+    }
+
+    function Ao(UU) {
+      try {
+        const oU = Zy(UU),
+          yU = bU(ko, Yo, [oU]);
+        return yy(yU, UU) ? Ho(UU, !0) : `${Ho(UU,!1)}${fU(yU??oU)}`
+      } catch {
+        return `${Ho(UU,!1)}${fU(void 0)}`
+      }
+    }
+
+    function Ho(UU, oU) {
+      let {
+        code: yU,
+        key: qU
+      } = UU;
+      return `wh:${yU}${oU?"-dbg":""}:${qU}`
+    }
+
+    function bo(UU) {
+      return Object.values(Jo).flatMap((oU => oU.map((oU => Ho(oU, UU)))))
+    }
+    const xo = new Set(bo(!0)),
+      No = new Set([...bo(!1), ...xo]),
+      zo = Ho(ao, !1);
+
+    function vo(UU) {
+      Go = Jo[UU]
+    }
+
+    function to(UU) {
+      const oU = NU();
+      try {
+        return go(UU) || go(Uo(UU))
+      } finally {
+        zU(oU)
+      }
+    }
+
+    function go(UU) {
+      return bU(Vo, No, [UU])
+    }
+
+    function Lo(UU) {
+      return new Set(eo.filter((oU => oU.tier === UU)).map((UU => `wh:${UU.code}`)))
+    }
+    const Io = Lo("punished"),
+      Bo = !1,
+      jo = new Set(oo.e),
+      So = Lo("weighted");
+
+    function uo(UU) {
+      const oU = NU();
+      try {
+        return Eo(Uo(UU))
+      } finally {
+        zU(oU)
+      }
+    }
+
+    function Xo(UU) {
+      const oU = NU();
+      try {
+        return Uo(UU)
+      } finally {
+        zU(oU)
+      }
+    }
+
+    function Eo(UU) {
+      return bU(Vo, So, [UU])
+    }
+
+    function Wo(UU) {
+      const oU = NU();
+      try {
+        return co(UU)
+      } finally {
+        zU(oU)
+      }
+    }
+
+    function co(UU) {
+      return bU(Vo, jo, [UU])
+    }
+
+    function io(UU) {
+      return "wb" === UU || bU(Vo, Io, [UU])
+    }
+
+    function fo(UU) {
+      const oU = NU();
+      try {
+        return io(UU) || co(UU)
+      } finally {
+        zU(oU)
+      }
+    }
+
+    function Uy(UU) {
+      const oU = NU();
+      try {
+        return "wb" === UU || Bo && io(UU)
+      } finally {
+        zU(oU)
+      }
+    }
+
+    function oy(UU, oU) {
+      let {
+        isGetter: yU
+      } = oU;
+      const qU = qo(UU, yU ? "get" : "value");
+      return void 0 === qU ? void 0 : qU.value
+    }
+
+    function yy(UU, oU) {
+      let {
+        isConstructor: yU,
+        native: qU
+      } = oU;
+      return "function" === typeof UU && (!(!yU && bU(Do, UU, ["prototype"])) && null !== bU(Ro, qU, [bU(yo, UU, [])]))
+    }
+
+    function qy(UU, oU) {
+      return yy(UU, ho("", (() => {}), oU, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? {
+        isConstructor: !0
+      } : {}))
+    }
+    let Ry = null,
+      Dy = !1;
+
+    function Vy() {
+      try {
+        return globalThis.WebAssembly === To
+      } catch {
+        return !1
+      }
+    }
+
+    function ky(UU) {
+      try {
+        return function(UU) {
+          const {
+            holder: oU,
+            key: yU,
+            onNamespace: qU,
+            inSecureContext: RU
+          } = UU, DU = oU(), VU = Fo(DU, yU);
+          if (!VU) return !(RU && !0 === globalThis.isSecureContext);
+          const kU = oy(VU, UU);
+          if (!yy(kU, UU)) return !1;
+          if (qU) {
+            const oU = globalThis.WebAssembly;
+            if (oU !== DU && null !== oU && ("object" === typeof oU || "function" === typeof oU)) {
+              const qU = Zo(oU, yU);
+              return qU === kU || void 0 === qU || yy(qU, UU)
+            }
+          }
+          return !0
+        }(UU)
+      } catch {
+        return !1
+      }
+    }
+
+    function My(UU) {
+      const oU = `wh:${UU.code}`;
+      if ("punished" === UU.tier) return oU;
+      try {
+        return `${oU}${fU(Zy(UU))}`
+      } catch {
+        return `${oU}${fU(void 0)}`
+      }
+    }
+
+    function Zy(UU) {
+      const oU = Fo(UU.holder(), UU.key),
+        yU = void 0 === oU ? void 0 : oy(oU, UU);
+      return UU.onNamespace && !Vy() && yy(yU, UU) ? Zo(globalThis.WebAssembly, UU.key) : yU
+    }
+
+    function ny(UU) {
+      if (io(UU)) return 5;
+      const oU = Uo(UU);
+      return Eo(oU) ? 4 : co(UU) ? 3 : go(oU) ? function(UU) {
+        return bU(Vo, xo, [UU])
+      }(oU) ? -1 : oU === zo ? 0 : 1 : 2
+    }
+
+    function Ty() {
+      const UU = function() {
+        const UU = xU();
+        return rU === KU || rU === FU ? (bU = HU, AU = YU) : bU = VU, UU
+      }();
+      try {
+        if (null === Ry || !io(Ry)) {
+          const UU = function() {
+            if (void 0 === To) return null;
+            let UU = Vy() ? null : "wh:wa";
+            const oU = oU => {
+              null !== oU && (null === UU || ny(oU) > ny(UU)) && (UU = oU)
+            };
+            for (let yU = 0; yU < eo.length; yU++) {
+              const UU = eo[yU];
+              void 0 === UU || ky(UU) || oU(My(UU))
+            }
+            oU((0, oo.r)());
+            for (let yU = 0; yU < Go.length; yU++) {
+              const UU = Go[yU];
+              void 0 === UU || ky(UU) || oU(Ao(UU))
+            }
+            return UU
+          }();
+          (null === Ry || null !== UU && ny(UU) > ny(Ry)) && (Ry = UU)
+        }
+      } finally {
+        zU(UU)
+      }
+    }
+
+    function hy() {
+      Dy = !0
+    }
+
+    function Py() {
+      if (Dy) return "wb";
+      if ((!(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0]) && Ty(), null !== Ry) return Ry;
+      if (void 0 === To) return "wn:unsupported";
+      const UU = (0, qU.m)();
+      return null === UU ? null : `wn:${UU}`
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

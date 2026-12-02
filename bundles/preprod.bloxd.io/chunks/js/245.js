@@ -1,167 +1,302 @@
 export const id = 245;
 export const ids = [245];
 export const modules = {
-  36604: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => SV,
-      f: () => fV,
-      g: () => pV
+  55979: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      MobPreview: () => TU
     });
-    let tV = "/";
+    var qU = yU(68),
+      RU = yU(1350),
+      DU = yU.n(RU),
+      VU = yU(55772),
+      kU = yU(36501),
+      MU = yU(55768),
+      ZU = yU(1548);
 
-    function pV(VV) {
-      tV = VV
+    function nU(UU) {
+      return kU.f.openMob(UU)
     }
-
-    function fV() {
-      return tV
-    }
-    let IV = !1;
-    async function SV(VV, XV) {
-      if (!IV) {
-        IV = !0;
-        try {
-          const [{
-            reloadBloxd: tV
-          }, {
-            NotificationProvider: pV
-          }] = await Promise.all([Promise.resolve().then((() => PV(2068))), Promise.resolve().then((() => PV(1634)))]);
-          if (!VV || !0 === await pV.showPromptPopup({
-              title: "Unsaved changes",
-              subtitle: "Exit and lose your unsaved changes?",
-              confirmText: "Exit",
-              destructive: !0,
-              cancelText: "Cancel",
-              unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void tV(XV)
-        } catch (tV) {
-          console.error("Leaving the replay failed", tV)
-        }
-        IV = !1
-      }
-    }
-  },
-  44042: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => ZV,
-      i: () => IV,
-      m: () => gV,
-      o: () => fV,
-      s: () => SV,
-      t: () => jV
-    });
-    let tV = null,
-      pV = null;
-
-    function fV(VV, XV) {
-      return tV = VV, pV = null, SV(XV), () => {
-        tV === VV && (tV = null, pV = null)
-      }
-    }
-
-    function IV() {
-      return null === pV ? null : {
-        ...pV
-      }
-    }
-
-    function SV(VV) {
-      var XV;
-      null !== (XV = tV) && void 0 !== XV && XV(VV) && (pV = {
-        ...VV
+    const TU = (0, qU.memo)((function(UU) {
+      let {
+        mobType: oU,
+        variation: yU = null,
+        animation: RU = MU.g,
+        className: kU
+      } = UU;
+      const TU = (0, qU.useRef)(null),
+        hU = (0, qU.useMemo)((() => ({
+          mobType: oU,
+          variation: yU,
+          animation: RU
+        })), [oU, yU, RU]);
+      return (0, VU.c)(TU, nU, hU), (0, ZU.jsx)("div", {
+        className: DU()("MobPreview", kU),
+        ref: TU
       })
+    }))
+  },
+  55772: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => DU
+    });
+    var qU = yU(68),
+      RU = yU(4404);
+
+    function DU(UU, oU, yU) {
+      const DU = (0, qU.useRef)(null),
+        {
+          width: VU,
+          height: kU
+        } = (0, RU.e)(UU);
+      (0, qU.useEffect)((() => {
+        const yU = oU(UU.current);
+        return DU.current = yU, () => {
+          yU.close(), DU.current = null
+        }
+      }), [UU, oU]), (0, qU.useEffect)((() => {
+        VU <= 0 || kU <= 0 || DU.current.resize(VU, kU)
+      }), [VU, kU]), (0, qU.useEffect)((() => {
+        DU.current.show(yU)
+      }), [yU])
+    }
+  },
+  55768: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => hU,
+      f: () => TU,
+      g: () => MU
+    });
+    var qU = yU(40044),
+      RU = yU(41635);
+
+    function DU(UU, oU) {
+      let [yU, qU, RU] = UU;
+      return [0, .5, 1].map((UU => ({
+        timeFraction: UU,
+        rotation: {
+          Ro: "catmull-rom-spline",
+          point: [yU, qU, RU + (.5 === UU ? oU : 0)]
+        }
+      })))
     }
 
-    function gV() {
-      return "undefined" === typeof location ? null : function(VV) {
-        const XV = new URLSearchParams(VV).get("renderDistanceMax");
-        if (null === XV || !/^\d{1,2}$/.test(XV)) return null;
-        const PV = Number(XV);
-        return PV >= 1 && PV <= 64 ? PV : null
-      }(location.search)
-    }
-
-    function jV(VV, XV) {
-      return null === XV ? VV : {
-        horizontal: Math.min(VV.horizontal, XV),
-        vertical: VV.vertical
+    function VU(UU, oU, yU) {
+      return {
+        fU: 3200,
+        loop: !0,
+        oo: {
+          Root: {
+            timeline: [0, .5, 1].map((UU => ({
+              timeFraction: UU,
+              position: {
+                Ro: "catmull-rom-spline",
+                point: [0, .5 === UU ? .18 : 0, 0]
+              }
+            })))
+          },
+          HeadMesh: {
+            timeline: [0, .25, .75, 1].map((UU => ({
+              timeFraction: UU,
+              rotation: {
+                Ro: "catmull-rom-spline",
+                point: [0, .25 === UU ? .12 : .75 === UU ? -.12 : 0, 0]
+              }
+            })))
+          },
+          ArmLeftMesh: {
+            timeline: DU(UU, yU)
+          },
+          ArmRightMesh: {
+            timeline: DU(oU, -yU)
+          }
+        }
       }
     }
-
-    function ZV(VV, XV) {
-      return null === XV ? VV : jV(null !== VV && void 0 !== VV ? VV : {
-        horizontal: 1 / 0,
-        vertical: 1 / 0
-      }, XV)
-    }
+    const kU = VU([0, 0, 0], [0, 0, 0], .07),
+      MU = (0, RU.d)((0, qU.h)(kU), "mobIdle"),
+      ZU = VU([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      nU = VU([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      TU = (0, RU.d)((0, qU.h)(ZU), "gunReady"),
+      hU = (0, RU.d)((0, qU.h)(nU), "gunAimed")
   },
-  44056: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => pV,
-      i: () => fV
+  36505: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => kU,
+      d: () => RU,
+      e: () => TU
     });
-    let tV = null;
+    var qU = yU(1913);
 
-    function pV(VV, XV) {
-      tV = {
-        conn: VV,
-        reason: XV
+    function RU(UU) {
+      var oU;
+      return {
+        ...kU.store,
+        yaw: kU.store.yaw + (null !== (oU = qU.c[UU].previewYaw) && void 0 !== oU ? oU : 0)
       }
     }
+    const DU = {
+        yaw: .61 * Math.PI,
+        pitch: Math.PI / 2.05,
+        radius: 30,
+        target: [0, 0, 0]
+      },
+      VU = {
+        ...DU,
+        radius: 33,
+        target: [0, 3.9, 0]
+      },
+      kU = {
+        player: DU,
+        store: VU,
+        showcase: {
+          ...VU,
+          target: [0, 1.9, 0]
+        }
+      };
 
-    function fV(VV) {
-      var XV;
-      const PV = (null === (XV = tV) || void 0 === XV ? void 0 : XV.conn) === VV ? tV.reason : null;
-      return tV = null, PV
+    function MU(UU, oU) {
+      UU instanceof Promise ? UU.then(oU).catch((UU => {
+        console.error("Couldn't open the preview", UU)
+      })) : oU(UU)
+    }
+    class ZU {
+      constructor(UU) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, MU(UU, (UU => {
+          this.closed ? UU.close() : (this.opened = UU, null !== this.size && UU.resize(this.size.width, this.size.height), null !== this.view && UU.show(this.view))
+        }))
+      }
+      show(UU) {
+        var oU;
+        this.view = UU, null === (oU = this.opened) || void 0 === oU || oU.show(UU)
+      }
+      resize(UU, oU) {
+        var yU;
+        this.size = {
+          width: UU,
+          height: oU
+        }, null === (yU = this.opened) || void 0 === yU || yU.resize(UU, oU)
+      }
+      close() {
+        var UU;
+        this.closed = !0, null === (UU = this.opened) || void 0 === UU || UU.close(), this.opened = null
+      }
+    }
+    class nU {
+      constructor(UU) {
+        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(UU).then((UU => UU.ready)), MU(UU, (UU => {
+          this.closed ? UU.close() : (this.opened = UU, null !== this.size && UU.resize(...this.size))
+        }))
+      }
+      get dev() {
+        return this.opened.dev
+      }
+      isReady() {
+        var UU, oU;
+        return null !== (UU = null === (oU = this.opened) || void 0 === oU ? void 0 : oU.isReady()) && void 0 !== UU && UU
+      }
+      setCosmetic(UU, oU) {
+        var yU;
+        null === (yU = this.opened) || void 0 === yU || yU.setCosmetic(UU, oU)
+      }
+      setNametag(UU) {
+        var oU;
+        null === (oU = this.opened) || void 0 === oU || oU.setNametag(UU)
+      }
+      playEmote(UU) {
+        var oU;
+        null === (oU = this.opened) || void 0 === oU || oU.playEmote(UU)
+      }
+      setOrbit(UU) {
+        var oU;
+        null === (oU = this.opened) || void 0 === oU || oU.setOrbit(UU)
+      }
+      resetCamera() {
+        var UU;
+        null === (UU = this.opened) || void 0 === UU || UU.resetCamera()
+      }
+      async untilDrawn(UU) {
+        var oU;
+        await this.ready, await (null === (oU = this.opened) || void 0 === oU ? void 0 : oU.untilDrawn(UU))
+      }
+      resize() {
+        for (var UU, oU = arguments.length, yU = new Array(oU), qU = 0; qU < oU; qU++) yU[qU] = arguments[qU];
+        this.size = yU, null === (UU = this.opened) || void 0 === UU || UU.resize(...yU)
+      }
+      close() {
+        var UU;
+        this.closed = !0, null === (UU = this.opened) || void 0 === UU || UU.close(), this.opened = null
+      }
+    }
+    const TU = new class {
+      constructor() {
+        this.host = null, this.makeDefault = null
+      }
+      setHost(UU) {
+        this.host = UU
+      }
+      setDefaultHost(UU) {
+        this.makeDefault = UU
+      }
+      current() {
+        if (null === this.host) {
+          if (null === this.makeDefault) throw new Error("no preview host");
+          this.host = this.makeDefault()
+        }
+        return this.host
+      }
+      openMob(UU) {
+        return new ZU(this.current().openMob(UU))
+      }
+      openPet(UU) {
+        return new ZU(this.current().openPet(UU))
+      }
+      openMobLineup(UU) {
+        return new ZU(this.current().openMobLineup(UU))
+      }
+      sharesCharacter() {
+        return !0 === this.current().sharesCharacter
+      }
+      openCharacter(UU, oU) {
+        return new nU(this.current().openCharacter(UU, oU))
+      }
     }
   },
-  38892: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => ZV,
-      g: () => gV,
-      i: () => SV,
-      m: () => jV
+  36501: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => qU.c,
+      d: () => qU.d,
+      f: () => qU.e
     });
-    var tV = PV(2312);
-    let pV = null,
-      fV = 0;
-    const IV = new Set;
-
-    function SV() {
-      return pV
+    var qU = yU(36505);
+    class RU {
+      constructor(UU) {
+        this.load = UU, this.loaded = null, this.loading = null
+      }
+      run(UU) {
+        return null !== this.loaded ? UU(this.loaded) : (this.loading ??= this.load().then((UU => (this.loaded = UU, UU)), (UU => {
+          throw this.loading = null, UU
+        })), this.loading.then(UU))
+      }
     }
-
-    function gV() {
-      return fV
+    class DU {
+      constructor() {
+        this.sharesCharacter = !0, this.mobScene = new RU((() => Promise.all([yU.e(90), yU.e(290), yU.e(289), yU.e(315), yU.e(121), yU.e(316), yU.e(94), yU.e(91), yU.e(95), yU.e(313), yU.e(92), yU.e(93), yU.e(323), yU.e(317), yU.e(322), yU.e(320), yU.e(312), yU.e(338), yU.e(286), yU.e(302), yU.e(318), yU.e(321), yU.e(97), yU.e(280), yU.e(120), yU.e(292), yU.e(222), yU.e(138), yU.e(96), yU.e(185)]).then((() => yU(44437))))), this.characterScene = new RU((() => Promise.all([yU.e(90), yU.e(290), yU.e(289), yU.e(315), yU.e(121), yU.e(316), yU.e(94), yU.e(91), yU.e(95), yU.e(313), yU.e(92), yU.e(93), yU.e(323), yU.e(317), yU.e(322), yU.e(320), yU.e(312), yU.e(338), yU.e(176), yU.e(286), yU.e(302), yU.e(318), yU.e(321), yU.e(97), yU.e(239), yU.e(280), yU.e(120), yU.e(292), yU.e(222), yU.e(138), yU.e(267), yU.e(96), yU.e(303), yU.e(184)]).then((() => yU(44542)))))
+      }
+      openMob(UU) {
+        return this.mobScene.run((oU => oU.openMobPreview(UU)))
+      }
+      openPet(UU) {
+        return this.mobScene.run((oU => oU.openPetPreview(UU)))
+      }
+      openMobLineup(UU) {
+        return this.mobScene.run((oU => oU.openMobLineupPreview(UU)))
+      }
+      openCharacter(UU, oU) {
+        return this.characterScene.run((yU => yU.openCharacterPreview(UU, oU)))
+      }
     }
-
-    function jV(VV) {
-      pV = VV, fV++, (0, tV.d)();
-      for (const XV of IV) XV()
-    }
-
-    function ZV(VV) {
-      IV.add(VV)
-    }
-  },
-  44099: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => fV,
-      h: () => pV
-    });
-    let tV = {
-      fire: () => {},
-      close: () => {}
-    };
-
-    function pV(VV) {
-      tV = VV
-    }
-
-    function fV() {
-      return tV
-    }
+    qU.e.setDefaultHost((() => new DU))
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

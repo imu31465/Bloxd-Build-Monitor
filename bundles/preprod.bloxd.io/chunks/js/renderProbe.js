@@ -1,17 +1,17 @@
-export const id = 62;
-export const ids = [62];
+export const id = 63;
+export const ids = [63];
 export const modules = {
-  56360: (VV, XV, PV) => {
-    PV.d(XV, {
-      startRenderProbe: () => cV
+  57033: (UU, oU, yU) => {
+    yU.d(oU, {
+      startRenderProbe: () => TU
     });
-    var tV = PV(676),
-      pV = PV(5638),
-      fV = PV(4265),
-      IV = PV(5821);
-    const SV = 1e3,
-      gV = 36e5,
-      jV = [{
+    var qU = yU(741),
+      RU = yU(5718),
+      DU = yU(4308),
+      VU = yU(5879);
+    const kU = 1e3,
+      MU = 36e5,
+      ZU = [{
         field: "decodeProbe",
         name: "decode probe"
       }, {
@@ -19,32 +19,32 @@ export const modules = {
         name: "particle probe"
       }];
 
-    function ZV(VV, XV, PV) {
-      var pV, fV;
-      return `${VV}; ${PV?`os ${PV.os}, gpu ${null!==(pV=PV.gpuFamily)&&void 0!==pV?pV:"unknown"} ${null!==(fV=PV.gpuModel)&&void 0!==fV?fV:"unknown"}`:"device unknown"}, version ${tV.c}; ${XV}`
+    function nU(UU, oU, yU) {
+      var RU, DU;
+      return `${UU}; ${yU?`os ${yU.os}, gpu ${null!==(RU=yU.gpuFamily)&&void 0!==RU?RU:"unknown"} ${null!==(DU=yU.gpuModel)&&void 0!==DU?DU:"unknown"}`:"device unknown"}, version ${qU.d}; ${oU}`
     }
 
-    function cV(VV) {
-      var XV;
-      const PV = null !== (XV = null === VV || void 0 === VV ? void 0 : VV.backend) && void 0 !== XV ? XV : "none";
-      if ("webgl" !== PV) {
-        const VV = (0, IV.g)();
+    function TU(UU) {
+      var oU;
+      const yU = null !== (oU = null === UU || void 0 === UU ? void 0 : UU.backend) && void 0 !== oU ? oU : "none";
+      if ("webgl" !== yU) {
+        const UU = (0, VU.i)();
         for (const {
-            field: XV
+            field: oU
           }
-          of jV) delete VV[XV];
-        return void(0, fV.i)("renderprobe", `decode and particle probes not run: the renderer is ${PV}, and they read WebGL2's draws`)
+          of ZU) delete UU[oU];
+        return void(0, DU.j)("renderprobe", `decode and particle probes not run: the renderer is ${yU}, and they read WebGL2's draws`)
       }
-      const tV = (0, IV.g)();
+      const qU = (0, VU.i)();
       for (const {
-          field: cV,
-          name: bV
+          field: TU,
+          name: hU
         }
-        of jV)(0, IV.h)(tV, cV, ["1", "pending"], gV, SV).then((VV => {
-        void 0 !== VV && (0, fV.i)("renderprobe", ZV(bV, VV, (0, pV.e)(!1)))
+        of ZU)(0, VU.k)(qU, TU, ["1", "pending"], MU, kU).then((UU => {
+        void 0 !== UU && (0, DU.j)("renderprobe", nU(hU, UU, (0, RU.e)(!1)))
       }))
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

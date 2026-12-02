@@ -1,9 +1,1728 @@
 export const id = 103;
 export const ids = [103];
 export const modules = {
-  6167: VV => {
-    VV.exports = '# Block Names (1539 blocks)\n#\n# Each block name listed below is the ROOT block - use it exactly as shown (no suffix).\n# Some blocks also have meta variants, indicated by codes in brackets.\n#\n# ROOT BLOCK: Use the block name exactly as listed (e.g. "Maple Door", "Wheat", "Stone")\n#\n# META VARIANTS: If a block has codes in brackets, you can append suffixes to get variants:\n#   R  = rotation    -> BlockName|meta|rot1 through |meta|rot4\n#   O  = open/closed -> BlockName|meta|rot1|open or |closed (combine with R)\n#   H  = halfblockPlacement -> BlockName|meta|rot1|top or |bot or |side (combine with R; stairs have no |side)\n#   G  = growing     -> BlockName|Growing\n#   TB = treeBase    -> BlockName|TreeBase|<WoodType> (e.g. Maple Log|TreeBase|Maple)\n#   TC = treeCanopy  -> BlockName|TreeCanopy\n#   B  = books       -> BlockName|meta|rot1|books1 through |books6 (combine with R)\n#   FG = freshlyGrown -> BlockName|FreshlyGrown (harvestable crop state)\n#   RT = roots       -> BlockName|Roots (flower with roots for world gen)\n#   LV = lava        -> BlockName|Lava (lava-growing variant)\n#   TP = top         -> BlockName|Top (top half of tall plants)\n#   GR = grassRoots  -> BlockName|GrassRoots (dirt with grass roots)\n#   BK = breaking    -> BlockName|Breaking (breaking animation state)\n#   FL = flashing    -> BlockName|Flashing (flashing animation state)\n#   SC = stairsCorner -> BlockName|meta|rot1|bot|innerLeft, innerRight, outerLeft or outerRight (combine with R and H)\n#\n# Examples:\n#   Stone           -> Just use "Stone" (no brackets = no variants, root block only)\n#   Maple Door [O,R] -> Root: "Maple Door", Variants: "Maple Door|meta|rot2|open", etc.\n#   Wheat [FG]       -> Root: "Wheat", Variant: "Wheat|FreshlyGrown"\n#\nDirt [GR]\nMessy Dirt\nGrass Block\nSand\nClay\nGravel\nSnow\nMaple Log [TB]\nPine Log [TB]\nPlum Log [TB]\nCedar Log [TB]\nAspen Log [TB]\nJungle Log [TB]\nMaple Wood Planks\nAspen Wood Planks\nPlum Wood Planks\nJungle Wood Planks\nPine Wood Planks\nCedar Wood Planks\nBarkless Maple Log [TB]\nBarkless Aspen Log [TB]\nBarkless Plum Log [TB]\nBarkless Jungle Log [TB]\nBarkless Pine Log [TB]\nBarkless Cedar Log [TB]\nfree_placeholder2\nStone\nMessy Stone\nfree_placeholder\nSmooth Stone\nDiorite\nSmooth Diorite\nAndesite\nSmooth Andesite\nGranite\nSmooth Granite\nSandstone\nYellowstone\nCoal Ore\nIron Ore\nGold Ore\nLapis Lazuli Ore\nEmerald Ore\nDiamond Ore\nBlock of Coal\nBlock of Iron\nBlock of Gold\nBlock of Lapis Lazuli\nBlock of Emerald\nWhite Wool\nOrange Wool\nMagenta Wool\nLight Blue Wool\nYellow Wool\nLime Wool\nPink Wool\nGray Wool\nLight Gray Wool\nCyan Wool\nPurple Wool\nBlue Wool\nBrown Wool\nGreen Wool\nRed Wool\nBlack Wool\nBaked Clay\nWhite Baked Clay\nOrange Baked Clay\nMagenta Baked Clay\nLight Blue Baked Clay\nYellow Baked Clay\nLime Baked Clay\nPink Baked Clay\nGray Baked Clay\nLight Gray Baked Clay\nCyan Baked Clay\nPurple Baked Clay\nBlue Baked Clay\nBrown Baked Clay\nGreen Baked Clay\nRed Baked Clay\nBlack Baked Clay\nGray Concrete\nLight Gray Concrete\nBlack Concrete\nBlue Concrete\nBrown Concrete\nCyan Concrete\nLight Blue Concrete\nLime Concrete\nMagenta Concrete\nOrange Concrete\nPink Concrete\nPurple Concrete\nRed Concrete\nWhite Concrete\nGreen Concrete\nYellow Concrete\nPine Leaves [TC]\nAspen Leaves [TC]\nMaple Leaves [TC]\nJungle Leaves [TC]\nPumpkin_placeholder\nWatermelon\nGlass\nBlack Glass\nBlue Glass\nBrown Glass\nCyan Glass\nGray Glass\nLight Gray Glass\nGreen Glass\nLight Blue Glass\nLime Glass\nMagenta Glass\nOrange Glass\nPink Glass\nPurple Glass\nRed Glass\nWhite Glass\nYellow Glass\nUNUSED BLOCK TYPE\nDim Lamp On\nDim Lamp Off\nWater\nInvisible Solid\nBricks\nStone Bricks\nDark Red Brick\nDark Red Stone\nBlock of Quartz\nChiseled Block of Quartz\nEngraved Stone\nMossy Stone Bricks\nCracked Stone Bricks\nSmooth Sandstone\nEngraved Sandstone\nIce\nObsidian\nHay Bale\nSponge\nBeacon\ntemp\nGolden Decoration\nMoonstone Explosive\nBedrock\nSmooth Double Stone Slab\nCactus [G]\nGrass\nDandelion [RT]\nPoppy [RT]\nRed Tulip [RT]\nPink Tulip [RT]\nWhite Tulip [RT]\nOrange Tulip [RT]\nDaisy [RT]\nBluebell [RT]\nForget-me-not [RT]\nAllium [RT]\nAzure Bluet [RT]\nLily of the Valley [RT]\nShadow Rose [RT]\nFurnace [R]\nWorkbench [R]\nBlock of Diamond\nMaple Door [O,R]\n_Maple Door Top [O,R]\nMaple Trapdoor [O,R]\nAspen Sapling\nMaple Sapling\nJungle Sapling\nPlum Sapling\nPine Sapling\nCedar Sapling\nChest [R]\nProtector\nFat Cactus [G]\nDry Fat Cactus\nMaple Ladder [R]\nVines [G,R]\nIron Ladder [R]\nWhite Planks\nOrange Planks\nMagenta Planks\nLight Blue Planks\nYellow Planks\nLime Planks\nPink Planks\nGray Planks\nLight Gray Planks\nCyan Planks\nPurple Planks\nBlue Planks\nBrown Planks\nGreen Planks\nRed Planks\nBlack Planks\nArtisan Bench\nWhite Ceramic [R]\nOrange Ceramic [R]\nMagenta Ceramic [R]\nLight Blue Ceramic [R]\nYellow Ceramic [R]\nLime Ceramic [R]\nPink Ceramic [R]\nGray Ceramic [R]\nLight Gray Ceramic [R]\nCyan Ceramic [R]\nPurple Ceramic [R]\nBlue Ceramic [R]\nBrown Ceramic [R]\nGreen Ceramic [R]\nRed Ceramic [R]\nBlack Ceramic [R]\nWheat Seeds\nWheat_stage1\nWheat_stage2\nWheat_stage3\nWheat_stage4\nWheat_stage5\nWheat [FG]\nTilled Soil\nBread Block\nReservedBread BlockRotation1\nReservedBread BlockRotation2\nReservedBread BlockRotation3\nMossy Messy Stone\nWhite Bed [R]\n_White Bed Head [R]\nOrange Bed [R]\n_Orange Bed Head [R]\nMagenta Bed [R]\n_Magenta Bed Head [R]\nLight Blue Bed [R]\n_Light Blue Bed Head [R]\nYellow Bed [R]\n_Yellow Bed Head [R]\nLime Bed [R]\n_Lime Bed Head [R]\nPink Bed [R]\n_Pink Bed Head [R]\nGray Bed [R]\n_Gray Bed Head [R]\nLight Gray Bed [R]\n_Light Gray Bed Head [R]\nCyan Bed [R]\n_Cyan Bed Head [R]\nPurple Bed [R]\n_Purple Bed Head [R]\nBlue Bed [R]\n_Blue Bed Head [R]\nBrown Bed [R]\n_Brown Bed Head [R]\nGreen Bed [R]\n_Green Bed Head [R]\nRed Bed [R]\n_Red Bed Head [R]\nBlack Bed [R]\n_Black Bed Head [R]\nApple Block\nMoonstone Ore\nMoonstone Chest [R]\nBlock of Moonstone\nMagma\nUseless Soil\nMarked Sandstone\nRed Sandstone\nSmooth Red Sandstone\nEngraved Red Sandstone\nMarked Red Sandstone\nGreen Stone\nGreen Bricks\nDark Green Bricks\nSandstone Bricks\nEngraved Diorite\nDiorite Bricks\nEngraved Andesite\nAndesite Bricks\nEngraved Granite\nGranite Bricks\nIce Bricks\nPlaceholder Packed Ice\nPlaceholder Blue Ice\nPlum Leaves [TC]\nCedar Leaves [TC]\nPalm Leaves [TC]\nPalm Log [TB]\nPalm Wood Planks\nPalm Sapling\nPine Door [O,R]\n_Pine Door Top [O,R]\nPlum Door [O,R]\n_Plum Door Top [O,R]\nCedar Door [O,R]\n_Cedar Door Top [O,R]\nAspen Door [O,R]\n_Aspen Door Top [O,R]\nJungle Door [O,R]\n_Jungle Door Top [O,R]\nPalm Door [O,R]\n_Palm Door Top [O,R]\nPine Trapdoor [O,R]\nPlum Trapdoor [O,R]\nCedar Trapdoor [O,R]\nAspen Trapdoor [O,R]\nJungle Trapdoor [O,R]\nPalm Trapdoor [O,R]\nRed Sand\nRed Sandstone Bricks\nRocky Dirt\nAutumn Maple Leaves [TC]\nFallen Maple Leaves [H,R]\nMaple Slab [H,R]\nPine Slab [H,R]\nPlum Slab [H,R]\nCedar Slab [H,R]\nAspen Slab [H,R]\nJungle Slab [H,R]\nPalm Slab [H,R]\nDirt Slab [H,R]\nGrass Slab [H,R]\nMessy Stone Slab [H,R]\nStone Slab [H,R]\nSmooth Stone Slab [H,R]\nEngraved Stone Slab [H,R]\nStone Bricks Slab [H,R]\nMossy Stone Slab [H,R]\nMossy Stone Bricks Slab [H,R]\nAndesite Slab [H,R]\nSmooth Andesite Slab [H,R]\nEngraved Andesite Slab [H,R]\nAndesite Bricks Slab [H,R]\nDiorite Slab [H,R]\nSmooth Diorite Slab [H,R]\nEngraved Diorite Slab [H,R]\nDiorite Bricks Slab [H,R]\nGranite Slab [H,R]\nSmooth Granite Slab [H,R]\nEngraved Granite Slab [H,R]\nGranite Bricks Slab [H,R]\nSandstone Slab [H,R]\nSmooth Sandstone Slab [H,R]\nEngraved Sandstone Slab [H,R]\nMarked Sandstone Slab [H,R]\nSandstone Bricks Slab [H,R]\nRed Sandstone Slab [H,R]\nSmooth Red Sandstone Slab [H,R]\nEngraved Red Sandstone Slab [H,R]\nMarked Red Sandstone Slab [H,R]\nRed Sandstone Bricks Slab [H,R]\nBricks Slab [H,R]\nIce Bricks Slab [H,R]\nPlum Block\nCoconut Block\nPear Log [TB]\nPear Wood Planks\nPear Leaves [TC]\nPear Door [O,R]\n_Pear Door Top [O,R]\nPear Trapdoor [O,R]\nPear Sapling\nPear Slab [H,R]\nPear Block\nCompressed Messy Stone\nExtra Compressed Messy Stone\nSuper Compressed Messy Stone\nHyper Compressed Messy Stone\nUltra Compressed Messy Stone\nMega Compressed Messy Stone\nBoard [R]\nNet\nCobweb\nBrown Mushroom Block\nRed Mushroom Block\nMushroom Stem\nFireball Block\nIceball Block\nWatermelon Seeds [G]\nAttached Watermelon Stem [R]\nPumpkin Seeds [G]\nAttached Pumpkin Stem [R]\nPumpkin\nCarved Pumpkin [R]\nJack o\'Lantern [R]\nMelon Seeds [G]\nAttached Melon Stem [R]\nMelon\nIron Watermelon\nPatterned Black Glass\nPatterned Blue Glass\nPatterned Brown Glass\nPatterned Cyan Glass\nPatterned Gray Glass\nPatterned Light Gray Glass\nPatterned Green Glass\nPatterned Light Blue Glass\nPatterned Lime Glass\nPatterned Magenta Glass\nPatterned Orange Glass\nPatterned Pink Glass\nPatterned Purple Glass\nPatterned Red Glass\nPatterned White Glass\nPatterned Yellow Glass\nPotion Table [R]\nPine Ladder [R]\nPlum Ladder [R]\nCedar Ladder [R]\nAspen Ladder [R]\nJungle Ladder [R]\nPalm Ladder [R]\nPear Ladder [R]\nBlack Carpet\nBlue Carpet\nBrown Carpet\nCyan Carpet\nGray Carpet\nLight Gray Carpet\nGreen Carpet\nLight Blue Carpet\nLime Carpet\nMagenta Carpet\nOrange Carpet\nPink Carpet\nPurple Carpet\nRed Carpet\nWhite Carpet\nYellow Carpet\nBookshelf [B,R]\nEmpty Bookshelf [B,R]\nMailbox [R]\nRice [FG]\nRice_stage1\nRice_stage2\nRice_stage3\nRice_stage4\nRice_stage5\nCranberries\nCranberries_stage1\nCranberries_stage2\nRed Mushroom\nBrown Mushroom\nCotton Seeds\nCotton_stage1\nCotton_stage2\nCotton_stage3\nTribe Protector\nTall Grass [TP]\nFaction Protector\nBarkless Palm Log [TB]\nBarkless Pear Log [TB]\nMystery Block\nRocket\nSuper Rocket\nYellow Concrete Slab [H,R]\nWhite Concrete Slab [H,R]\nRed Concrete Slab [H,R]\nPurple Concrete Slab [H,R]\nPink Concrete Slab [H,R]\nOrange Concrete Slab [H,R]\nMagenta Concrete Slab [H,R]\nLime Concrete Slab [H,R]\nLight Gray Concrete Slab [H,R]\nLight Blue Concrete Slab [H,R]\nGreen Concrete Slab [H,R]\nGray Concrete Slab [H,R]\nCyan Concrete Slab [H,R]\nBrown Concrete Slab [H,R]\nBlue Concrete Slab [H,R]\nBlack Concrete Slab [H,R]\nGrenade\nCherry Log [TB]\nBarkless Cherry Log [TB]\nCherry Wood Planks\nCherry Leaves [TC]\nFallen Cherry Leaves [H,R]\nCherry Door [O,R]\n_Cherry Door Top [O,R]\nCherry Trapdoor [O,R]\nCherry Sapling\nCherry Slab [H,R]\nCherry Ladder [R]\nCherry Block\nBouncy Bomb Block\nObby Rocket\nWood Spikes\nStone Spikes\nIron Spikes\nGold Spikes\nDiamond Spikes\nKill Spikes\nCorn Block\nCorn Seeds [FG,G]\nCorn Seeds_stage1\nCorn Plant_stage1\nCorn Plant_stage2\nCorn Plant_stage3\nCorn Plant_stage4\nCorn Plant_stage5\nCorn Plant [FG]\nLoot Chest [R]\nMelting Ice [BK]\nYellow Paintball Explosive\nWhite Paintball Explosive\nRed Paintball Explosive\nPurple Paintball Explosive\nPink Paintball Explosive\nOrange Paintball Explosive\nMagenta Paintball Explosive\nLime Paintball Explosive\nLight Gray Paintball Explosive\nLight Blue Paintball Explosive\nGreen Paintball Explosive\nGray Paintball Explosive\nCyan Paintball Explosive\nBrown Paintball Explosive\nBlue Paintball Explosive\nBlack Paintball Explosive\nYellow Quick Paintball Explosive\nWhite Quick Paintball Explosive\nRed Quick Paintball Explosive\nPurple Quick Paintball Explosive\nPink Quick Paintball Explosive\nOrange Quick Paintball Explosive\nMagenta Quick Paintball Explosive\nLime Quick Paintball Explosive\nLight Gray Quick Paintball Explosive\nLight Blue Quick Paintball Explosive\nGreen Quick Paintball Explosive\nGray Quick Paintball Explosive\nCyan Quick Paintball Explosive\nBrown Quick Paintball Explosive\nBlue Quick Paintball Explosive\nBlack Quick Paintball Explosive\nYellow Seeking Paintball Explosive\nWhite Seeking Paintball Explosive\nRed Seeking Paintball Explosive\nPurple Seeking Paintball Explosive\nPink Seeking Paintball Explosive\nOrange Seeking Paintball Explosive\nMagenta Seeking Paintball Explosive\nLime Seeking Paintball Explosive\nLight Gray Seeking Paintball Explosive\nLight Blue Seeking Paintball Explosive\nGreen Seeking Paintball Explosive\nGray Seeking Paintball Explosive\nCyan Seeking Paintball Explosive\nBrown Seeking Paintball Explosive\nBlue Seeking Paintball Explosive\nBlack Seeking Paintball Explosive\nYellow Sticky Paintball Explosive\nWhite Sticky Paintball Explosive\nRed Sticky Paintball Explosive\nPurple Sticky Paintball Explosive\nPink Sticky Paintball Explosive\nOrange Sticky Paintball Explosive\nMagenta Sticky Paintball Explosive\nLime Sticky Paintball Explosive\nLight Gray Sticky Paintball Explosive\nLight Blue Sticky Paintball Explosive\nGreen Sticky Paintball Explosive\nGray Sticky Paintball Explosive\nCyan Sticky Paintball Explosive\nBrown Sticky Paintball Explosive\nBlue Sticky Paintball Explosive\nBlack Sticky Paintball Explosive\nWhite Strongbed [R]\n_White Strongbed Head [R]\nOrange Strongbed [R]\n_Orange Strongbed Head [R]\nMagenta Strongbed [R]\n_Magenta Strongbed Head [R]\nLight Blue Strongbed [R]\n_Light Blue Strongbed Head [R]\nYellow Strongbed [R]\n_Yellow Strongbed Head [R]\nLime Strongbed [R]\n_Lime Strongbed Head [R]\nPink Strongbed [R]\n_Pink Strongbed Head [R]\nGray Strongbed [R]\n_Gray Strongbed Head [R]\nLight Gray Strongbed [R]\n_Light Gray Strongbed Head [R]\nCyan Strongbed [R]\n_Cyan Strongbed Head [R]\nPurple Strongbed [R]\n_Purple Strongbed Head [R]\nBlue Strongbed [R]\n_Blue Strongbed Head [R]\nBrown Strongbed [R]\n_Brown Strongbed Head [R]\nGreen Strongbed [R]\n_Green Strongbed Head [R]\nRed Strongbed [R]\n_Red Strongbed Head [R]\nBlack Strongbed [R]\n_Black Strongbed Head [R]\nTimed Spike Bomb Block [FL]\nLava\nFat Brown Mushroom\nFat Red Mushroom\nChili Pepper Block\nChili Pepper Seeds [LV]\nChili Pepper Plant_stage1 [LV]\nChili Pepper Plant_stage2 [LV]\nChili Pepper Plant_stage3 [LV]\nChili Pepper Plant_stage4 [LV]\nChili Pepper Plant [FG,LV]\nChili Pepper Plant_stage5 [LV]\nCode Block\nToxin Ball Block\nSpawn Block (Yellow) [R]\nSpawn Block (White) [R]\nSpawn Block (Red) [R]\nSpawn Block (Purple) [R]\nSpawn Block (Pink) [R]\nSpawn Block (Orange) [R]\nSpawn Block (Magenta) [R]\nSpawn Block (Lime) [R]\nSpawn Block (Light Gray) [R]\nSpawn Block (Light Blue) [R]\nSpawn Block (Green) [R]\nSpawn Block (Gray) [R]\nSpawn Block (Cyan) [R]\nSpawn Block (Brown) [R]\nSpawn Block (Blue) [R]\nSpawn Block (Black) [R]\nCheckpoint Block [R]\nCustom Lobby Block [R]\nGenerator Spawn Block (Red)\nGenerator Spawn Block (Blue)\nGenerator Spawn Block (Lime)\nGenerator Spawn Block (Yellow)\nGenerator Spawn Block (Cyan)\nGenerator Spawn Block (White)\nGenerator Spawn Block (Pink)\nGenerator Spawn Block (Gray)\nTrader Shop Spawn Block [R]\nWizard Shop Spawn Block [R]\nGenerator Spawn Block (Diamond)\nGenerator Spawn Block (Moonstone)\nGenerator Spawn Block (Ore)\nGoal Block (Red)\nGoal Block (Blue)\nFinish Block\nDrop Location Block\nObby Death Block\nObby Absorb Block\nObby Absorb Death Block\nBone Block\nPig Spawner Block\nCow Spawner Block\nSheep Spawner Block\nCave Golem Spawner Block\nDraugr Zombie Spawner Block\nDraugr Skeleton Spawner Block\nEmpty Spawner Block\nFrost Golem Spawner Block\nFrost Zombie Spawner Block\nFrost Skeleton Spawner Block\nSnowy Messy Stone\nSnowy Stone Slab [H,R]\nDraugr Knight Spawner Block\nPacked Snow\nCarved Messy Stone\nSpectral Grass\nSpectral Log [TB]\nBarkless Spectral Log [TB]\nSpectral Wood Planks\nSpectral Leaves [TC]\nSpectral Door [O,R]\n_Spectral Door Top [O,R]\nSpectral Trapdoor [O,R]\nSpectral Sapling\nSpectral Slab [H,R]\nSpectral Ladder [R]\nWood Enchanting Table [R]\nStone Enchanting Table [R]\nIron Enchanting Table [R]\nGold Enchanting Table [R]\nDiamond Enchanting Table [R]\nPine Grass Block\nPine Grass Slab [H,R]\nPine Grass\nPine Fern\nFallen Pine Cone\nPine Cone Block\nWolf Spawner Block\nBear Spawner Block\nDeer Spawner Block\nStag Spawner Block\nBone Antlers [R]\nGold Antlers [R]\nGold Watermelon Stag Spawner Block\nSalvaging Table [R]\nChalk\nYellow Chalk\nWhite Chalk\nRed Chalk\nPurple Chalk\nPink Chalk\nOrange Chalk\nMagenta Chalk\nLime Chalk\nLight Gray Chalk\nLight Blue Chalk\nGreen Chalk\nGray Chalk\nCyan Chalk\nBrown Chalk\nBlue Chalk\nBlack Chalk\nYellow Chalk Bricks\nWhite Chalk Bricks\nRed Chalk Bricks\nPurple Chalk Bricks\nPink Chalk Bricks\nOrange Chalk Bricks\nMagenta Chalk Bricks\nLime Chalk Bricks\nLight Gray Chalk Bricks\nLight Blue Chalk Bricks\nGreen Chalk Bricks\nGray Chalk Bricks\nCyan Chalk Bricks\nBrown Chalk Bricks\nBlue Chalk Bricks\nBlack Chalk Bricks\nYellow Chalk Slab [H,R]\nWhite Chalk Slab [H,R]\nRed Chalk Slab [H,R]\nPurple Chalk Slab [H,R]\nPink Chalk Slab [H,R]\nOrange Chalk Slab [H,R]\nMagenta Chalk Slab [H,R]\nLime Chalk Slab [H,R]\nLight Gray Chalk Slab [H,R]\nLight Blue Chalk Slab [H,R]\nGreen Chalk Slab [H,R]\nGray Chalk Slab [H,R]\nCyan Chalk Slab [H,R]\nBrown Chalk Slab [H,R]\nBlue Chalk Slab [H,R]\nBlack Chalk Slab [H,R]\nYellow Chalk Bricks Slab [H,R]\nWhite Chalk Bricks Slab [H,R]\nRed Chalk Bricks Slab [H,R]\nPurple Chalk Bricks Slab [H,R]\nPink Chalk Bricks Slab [H,R]\nOrange Chalk Bricks Slab [H,R]\nMagenta Chalk Bricks Slab [H,R]\nLime Chalk Bricks Slab [H,R]\nLight Gray Chalk Bricks Slab [H,R]\nLight Blue Chalk Bricks Slab [H,R]\nGreen Chalk Bricks Slab [H,R]\nGray Chalk Bricks Slab [H,R]\nCyan Chalk Bricks Slab [H,R]\nBrown Chalk Bricks Slab [H,R]\nBlue Chalk Bricks Slab [H,R]\nBlack Chalk Bricks Slab [H,R]\nLeaf Bed [R]\n_Leaf Bed Head [R]\nJungle Grass Block\nJungle Grass Slab [H,R]\nJungle Tall Grass [TP]\nCatnip\nMango Log [TB]\nBarkless Mango Log [TB]\nMango Wood Planks\nMango Leaves [TC]\nMango Door [O,R]\n_Mango Door Top [O,R]\nMango Trapdoor [O,R]\nMango Sapling\nMango Slab [H,R]\nMango Ladder [R]\nMango Block\nBanana Block\nBanana Seeds [G]\nAttached Banana Stem [R]\nDangling Rope\nDangling Vine\nGorilla Spawner Block\nWildcat Spawner Block\nFruity Maple Leaves\nPine Cone Leaves\nFruity Plum Leaves\nFruity Palm Leaves\nFruity Pear Leaves\nFruity Cherry Leaves\nFruity Mango Leaves\nDraugr Huntress Spawner Block\nMagma Golem Spawner Block\nBlack Portal\nBlue Portal\nBrown Portal\nCyan Portal\nGray Portal\nGreen Portal\nGrey Portal\nLight Blue Portal\nLight Gray Portal\nLime Portal\nMagenta Portal\nOrange Portal\nPink Portal\nPurple Portal\nRed Portal\nWhite Portal\nYellow Portal\nLeather Block\nHorse Spawner Block\nTomato Plant [FG,TP]\nTomato Plant_stage1\nCarrot Plant [FG]\nCarrot Plant_stage1\nPotato Plant [FG]\nPotato Plant_stage1\nStrawberry Bush\nStrawberry Bush_stage1\nStrawberry Bush_stage2\nSugar Cane Plant [FG,TP]\nSugar Cane Plant_stage1\nLettuce Plant [FG]\nLettuce Plant_stage1\nCoffee Plant [FG]\nCoffee Plant_stage1\nCauliflower Plant [FG]\nCauliflower Plant_stage1\nParsnip Plant [FG]\nParsnip Plant_stage1\nBlueberry Bush\nBlueberry Bush_stage1\nBlueberry Bush_stage2\nRed Cabbage Plant [FG]\nRed Cabbage Plant_stage1\nBeetroot Plant [FG]\nBeetroot Plant_stage1\nAutumn Aspen Leaves [TC]\nAutumn Fern\nIron Chest [R]\nCrate\nCarrot Block\nCarrot Seeds\nPotato Block\nPotato Seeds\nBeetroot Block\nBeetroot Seeds\nWhite Banner [H,R]\n_White Banner Flag [H,R]\nOrange Banner [H,R]\n_Orange Banner Flag [H,R]\nMagenta Banner [H,R]\n_Magenta Banner Flag [H,R]\nLight Blue Banner [H,R]\n_Light Blue Banner Flag [H,R]\nYellow Banner [H,R]\n_Yellow Banner Flag [H,R]\nLime Banner [H,R]\n_Lime Banner Flag [H,R]\nPink Banner [H,R]\n_Pink Banner Flag [H,R]\nGray Banner [H,R]\n_Gray Banner Flag [H,R]\nLight Gray Banner [H,R]\n_Light Gray Banner Flag [H,R]\nCyan Banner [H,R]\n_Cyan Banner Flag [H,R]\nPurple Banner [H,R]\n_Purple Banner Flag [H,R]\nBlue Banner [H,R]\n_Blue Banner Flag [H,R]\nBrown Banner [H,R]\n_Brown Banner Flag [H,R]\nGreen Banner [H,R]\n_Green Banner Flag [H,R]\nRed Banner [H,R]\n_Red Banner Flag [H,R]\nBlack Banner [H,R]\n_Black Banner Flag [H,R]\nDraugr Banner [H,R]\n_Draugr Banner Flag [H,R]\nSpirit Golem Spawner Block\nSpirit Wolf Spawner Block\nSpirit Bear Spawner Block\nSpirit Stag Spawner Block\nSpirit Gorilla Spawner Block\nFertilised Soil\n_Grant Wool Top Left [R]\n_Grant Wool Top Right [R]\nGrant Wool [R]\n_Grant Wool Bottom Right [R]\n_Stampede Top Left [R]\n_Stampede Top Right [R]\nStampede [R]\n_Stampede Bottom Right [R]\n_Unforgotten Pig Top Left [R]\n_Unforgotten Pig Top Right [R]\nUnforgotten Pig [R]\n_Unforgotten Pig Bottom Right [R]\n_Sunbathed Gallope Top Left [R]\n_Sunbathed Gallope Top Right [R]\nSunbathed Gallope [R]\n_Sunbathed Gallope Bottom Right [R]\n_Dreaming Canine Top Left [R]\n_Dreaming Canine Top Right [R]\nDreaming Canine [R]\n_Dreaming Canine Bottom Right [R]\n_A Doe Through The Green Top Left [R]\n_A Doe Through The Green Top Right [R]\nA Doe Through The Green [R]\n_A Doe Through The Green Bottom Right [R]\n_Whiskers Top Left [R]\n_Whiskers Top Right [R]\nWhiskers [R]\n_Whiskers Bottom Right [R]\nHollow Crate\nDraugr Warper Spawner Block\nRadar [R]\n_Radar Back [R]\n_Radar Dish [R]\nInactive Radar [R]\n_Inactive Radar Back [R]\n_Inactive Radar Dish [R]\nActive Radar [R]\n_Active Radar Back [R]\n_Active Radar Dish [R]\nLucky Block\nUltra Lucky Block\nGold Trophy [R]\nSmall Magenta Pod\n_Small Magenta Pod Mid\n_Small Magenta Pod Top\nSmall Light Gray Pod\n_Small Light Gray Pod Mid\n_Small Light Gray Pod Top\nSmall Red Pod\n_Small Red Pod Mid\n_Small Red Pod Top\nINTERNAL_MESH_Gold Trophy\nFrost Wraith Spawner Block\nDraugr Reaver Spawner Block\nSmall White Pod\n_Small White Pod Mid\n_Small White Pod Top\nSmall Orange Pod\n_Small Orange Pod Mid\n_Small Orange Pod Top\nSmall Light Blue Pod\n_Small Light Blue Pod Mid\n_Small Light Blue Pod Top\nSmall Yellow Pod\n_Small Yellow Pod Mid\n_Small Yellow Pod Top\nSmall Lime Pod\n_Small Lime Pod Mid\n_Small Lime Pod Top\nSmall Pink Pod\n_Small Pink Pod Mid\n_Small Pink Pod Top\nSmall Gray Pod\n_Small Gray Pod Mid\n_Small Gray Pod Top\nSmall Cyan Pod\n_Small Cyan Pod Mid\n_Small Cyan Pod Top\nSmall Purple Pod\n_Small Purple Pod Mid\n_Small Purple Pod Top\nSmall Blue Pod\n_Small Blue Pod Mid\n_Small Blue Pod Top\nSmall Brown Pod\n_Small Brown Pod Mid\n_Small Brown Pod Top\nSmall Green Pod\n_Small Green Pod Mid\n_Small Green Pod Top\nSmall Black Pod\n_Small Black Pod Mid\n_Small Black Pod Top\nSkull Banner [H,R]\n_Skull Banner Flag [H,R]\nRainbow Banner [H,R]\n_Rainbow Banner Flag [H,R]\nDuo Blocchino Statue\nBebek Bebek Bebek Statue\nBobino Musculino Statue\nBobzilla Statue\nBrra Brra Pachim Statue\nCapitano Explovissimo Statue\nCappuccino Ninjino Statue\nChimpanzano Bananano Statue\nIl Wizardini Del Porko Statue\nLucchia Blocchi Statue\nMonsieur Bedwar Statue\nTwirlina Cappucina Statue\nWeapon Lucky Block\nBoiling Pot\nChopping Board\nFrying Pan\nHob Boiling\nHob Frying\nKitchen Worktop\nSlicing Board\nWood Trophy [R]\nINTERNAL_MESH_Wood Trophy\nStone Trophy [R]\nINTERNAL_MESH_Stone Trophy\nIron Trophy [R]\nINTERNAL_MESH_Iron Trophy\nDiamond Trophy [R]\nINTERNAL_MESH_Diamond Trophy\nMoonstone Trophy [R]\nINTERNAL_MESH_Moonstone Trophy\nBlack Wave\nBlue Wave\nBrown Wave\nCyan Wave\nGreen Wave\nGrey Wave\nLight Blue Wave\nLight Grey Wave\nLime Wave\nMagenta Wave\nOrange Wave\nPink Wave\nPurple Wave\nRed Wave\nWhite Wave\nYellow Wave\nWhite Directional Arrow [R]\nOrange Directional Arrow [R]\nMagenta Directional Arrow [R]\nLight Blue Directional Arrow [R]\nYellow Directional Arrow [R]\nLime Directional Arrow [R]\nPink Directional Arrow [R]\nGrey Directional Arrow [R]\nLight Grey Directional Arrow [R]\nCyan Directional Arrow [R]\nPurple Directional Arrow [R]\nBlue Directional Arrow [R]\nBrown Directional Arrow [R]\nGreen Directional Arrow [R]\nRed Directional Arrow [R]\nBlack Directional Arrow [R]\nBin\nVending Machine [R]\n_Vending Machine Top [R]\nJob Application Statue\nJohn Beef Statue\n67 Statue\nColoured Wheel\nUFO\nTorch [H,R]\nYellow Torch [H,R]\nWhite Torch [H,R]\nRed Torch [H,R]\nPurple Torch [H,R]\nPink Torch [H,R]\nOrange Torch [H,R]\nMagenta Torch [H,R]\nLime Torch [H,R]\nLight Gray Torch [H,R]\nLight Blue Torch [H,R]\nGreen Torch [H,R]\nGray Torch [H,R]\nCyan Torch [H,R]\nBrown Torch [H,R]\nBlue Torch [H,R]\nBlack Torch [H,R]\nYellow Neon\nWhite Neon\nRed Neon\nPurple Neon\nPink Neon\nOrange Neon\nMagenta Neon\nLime Neon\nLight Gray Neon\nLight Blue Neon\nGreen Neon\nGray Neon\nCyan Neon\nBrown Neon\nBlue Neon\nBlack Neon\nLanding Pad\nWeak Jump Pad\nJump Pad\nStrong Jump Pad\nSuper Jump Pad\nInvisible Yellow Light\nInvisible White Light\nInvisible Red Light\nInvisible Purple Light\nInvisible Pink Light\nInvisible Orange Light\nInvisible Magenta Light\nInvisible Lime Light\nInvisible Light Gray Light\nInvisible Light Blue Light\nInvisible Green Light\nInvisible Gray Light\nInvisible Cyan Light\nInvisible Brown Light\nInvisible Blue Light\nInvisible Black Light\nInvisible Sky Light\nGun Lucky Block\nGhost Chest\nGhost Lucky Block\nGhost Mystery Block\nFootball\nPet Lucky Block\nGlowing Mushroom [H,R]\nCrystal [H,R]\nSlime Trail [R]\nOvergrown Grass Block\nOvergrown Pine Grass Block\nOvergrown Jungle Grass Block\nSmoke Block\nPipe\nAuto Miner [R]\n_Auto Miner Drill Front [R]\n_Auto Miner Drill Back [R]\n_Auto Miner Foot Front [R]\n_Auto Miner Body [R]\nAuto Crafter\nRocket Ship\n_Rocket Ship Southwest L2\n_Rocket Ship Southwest L3\n_Rocket Ship Southwest L4\n_Rocket Ship Southwest L5\n_Rocket Ship Southeast L1\n_Rocket Ship Southeast L2\n_Rocket Ship Southeast L3\n_Rocket Ship Southeast L4\n_Rocket Ship Southeast L5\n_Rocket Ship Northwest L1\n_Rocket Ship Northwest L2\n_Rocket Ship Northwest L3\n_Rocket Ship Northwest L4\n_Rocket Ship Northwest L5\n_Rocket Ship Northeast L1\n_Rocket Ship Northeast L2\n_Rocket Ship Northeast L3\n_Rocket Ship Northeast L4\n_Rocket Ship Northeast L5\nRocket Ship S2\nRocket Ship S3\nRocket Ship S4\nRocket Ship S5\nINTERNAL_MESH_Rocket Ship Full\nExtractor Pipe\nSplitter Pipe\nSolar Panel [R]\n_Solar Panel SE [R]\n_Solar Panel NW [R]\n_Solar Panel NE [R]\nWire\nFilter Pipe\nMerger Pipe\nAuto Harvester\nStalker Spawner Block\nLunite Ore\nBlock of Lunite\nLunite Auto Miner [R]\n_Lunite Auto Miner Drill Front [R]\n_Lunite Auto Miner Drill Back [R]\n_Lunite Auto Miner Foot Front [R]\n_Lunite Auto Miner Body [R]\nLunite Auto Crafter\nLunite Auto Harvester\nBowling Alley Floor\nCrone Spawner Block\nSlime Spawner Block\nIron Guardian Spawner Block\nGold Guardian Spawner Block\nDiamond Guardian Spawner Block\nMoonstone Guardian Spawner Block\nDry Grass Block\nOvergrown Dry Grass Block\nDead Bush\nDry Grass Slab [H,R]\nLantern [H,R]\nLily Pad [R]\nCamel Spawner Block\n_Hump Day Top Left [R]\n_Hump Day Top Right [R]\nHump Day [R]\n_Hump Day Bottom Right [R]\nRare Lucky Block\nSuper Lucky Block\nRare Weapon Lucky Block\nSuper Weapon Lucky Block\nBuilding Lucky Block\nRare Building Lucky Block\nSuper Building Lucky Block\nArmour Lucky Block\nRare Armour Lucky Block\nSuper Armour Lucky Block\nTools Lucky Block\nRare Tools Lucky Block\nSuper Tools Lucky Block\nFood Lucky Block\nRare Food Lucky Block\nSuper Food Lucky Block\nPotion Lucky Block\nRare Potion Lucky Block\nSuper Potion Lucky Block\nBlock Destroyer TNT\nMaple Stairs [H,R,SC]\nPine Stairs [H,R,SC]\nPlum Stairs [H,R,SC]\nCedar Stairs [H,R,SC]\nAspen Stairs [H,R,SC]\nJungle Stairs [H,R,SC]\nPalm Stairs [H,R,SC]\nPear Stairs [H,R,SC]\nCherry Stairs [H,R,SC]\nSpectral Stairs [H,R,SC]\nMango Stairs [H,R,SC]\nMessy Stone Stairs [H,R,SC]\nStone Stairs [H,R,SC]\nSmooth Stone Stairs [H,R,SC]\nEngraved Stone Stairs [H,R,SC]\nStone Bricks Stairs [H,R,SC]\nMossy Stone Stairs [H,R,SC]\nMossy Stone Bricks Stairs [H,R,SC]\nAndesite Stairs [H,R,SC]\nSmooth Andesite Stairs [H,R,SC]\nEngraved Andesite Stairs [H,R,SC]\nAndesite Bricks Stairs [H,R,SC]\nDiorite Stairs [H,R,SC]\nSmooth Diorite Stairs [H,R,SC]\nEngraved Diorite Stairs [H,R,SC]\nDiorite Bricks Stairs [H,R,SC]\nGranite Stairs [H,R,SC]\nSmooth Granite Stairs [H,R,SC]\nEngraved Granite Stairs [H,R,SC]\nGranite Bricks Stairs [H,R,SC]\nSandstone Stairs [H,R,SC]\nSmooth Sandstone Stairs [H,R,SC]\nEngraved Sandstone Stairs [H,R,SC]\nMarked Sandstone Stairs [H,R,SC]\nSandstone Bricks Stairs [H,R,SC]\nRed Sandstone Stairs [H,R,SC]\nSmooth Red Sandstone Stairs [H,R,SC]\nEngraved Red Sandstone Stairs [H,R,SC]\nMarked Red Sandstone Stairs [H,R,SC]\nRed Sandstone Bricks Stairs [H,R,SC]\nBricks Stairs [H,R,SC]\nIce Bricks Stairs [H,R,SC]\nYellow Concrete Stairs [H,R,SC]\nWhite Concrete Stairs [H,R,SC]\nRed Concrete Stairs [H,R,SC]\nPurple Concrete Stairs [H,R,SC]\nPink Concrete Stairs [H,R,SC]\nOrange Concrete Stairs [H,R,SC]\nMagenta Concrete Stairs [H,R,SC]\nLime Concrete Stairs [H,R,SC]\nLight Gray Concrete Stairs [H,R,SC]\nLight Blue Concrete Stairs [H,R,SC]\nGreen Concrete Stairs [H,R,SC]\nGray Concrete Stairs [H,R,SC]\nCyan Concrete Stairs [H,R,SC]\nBrown Concrete Stairs [H,R,SC]\nBlue Concrete Stairs [H,R,SC]\nBlack Concrete Stairs [H,R,SC]\nYellow Chalk Stairs [H,R,SC]\nWhite Chalk Stairs [H,R,SC]\nRed Chalk Stairs [H,R,SC]\nPurple Chalk Stairs [H,R,SC]\nPink Chalk Stairs [H,R,SC]\nOrange Chalk Stairs [H,R,SC]\nMagenta Chalk Stairs [H,R,SC]\nLime Chalk Stairs [H,R,SC]\nLight Gray Chalk Stairs [H,R,SC]\nLight Blue Chalk Stairs [H,R,SC]\nGreen Chalk Stairs [H,R,SC]\nGray Chalk Stairs [H,R,SC]\nCyan Chalk Stairs [H,R,SC]\nBrown Chalk Stairs [H,R,SC]\nBlue Chalk Stairs [H,R,SC]\nBlack Chalk Stairs [H,R,SC]\nYellow Chalk Bricks Stairs [H,R,SC]\nWhite Chalk Bricks Stairs [H,R,SC]\nRed Chalk Bricks Stairs [H,R,SC]\nPurple Chalk Bricks Stairs [H,R,SC]\nPink Chalk Bricks Stairs [H,R,SC]\nOrange Chalk Bricks Stairs [H,R,SC]\nMagenta Chalk Bricks Stairs [H,R,SC]\nLime Chalk Bricks Stairs [H,R,SC]\nLight Gray Chalk Bricks Stairs [H,R,SC]\nLight Blue Chalk Bricks Stairs [H,R,SC]\nGreen Chalk Bricks Stairs [H,R,SC]\nGray Chalk Bricks Stairs [H,R,SC]\nCyan Chalk Bricks Stairs [H,R,SC]\nBrown Chalk Bricks Stairs [H,R,SC]\nBlue Chalk Bricks Stairs [H,R,SC]\nBlack Chalk Bricks Stairs [H,R,SC]\nToxic Waste Barrel\nToxic Waste\nAncient Maple Log\nEvil Lucky Block\nINTERNAL_MESH_Small Twin Icicle\nINTERNAL_MESH_Medium Icicle\nINTERNAL_MESH_Large Icicle\nINTERNAL_MESH_Large Twin Icicle\nNoticeboard Standing [R]\nNoticeboard Standing Top [R]\nNoticeboard Standing Bottom [R]\nNoticeboard Standing Left [R]\nNoticeboard Standing Right [R]\nNoticeboard Standing Top Left [R]\nNoticeboard Standing Top Right [R]\nNoticeboard Standing Bottom Left [R]\nNoticeboard Standing Bottom Right [R]\nNoticeboard Standing Leg [R]\nNoticeboard Wall [R]\nNoticeboard Wall Top [R]\nNoticeboard Wall Bottom [R]\nNoticeboard Wall Left [R]\nNoticeboard Wall Right [R]\nNoticeboard Wall Top Left [R]\nNoticeboard Wall Top Right [R]\nNoticeboard Wall Bottom Left [R]\nNoticeboard Wall Bottom Right [R]\nTiki Terror Spawner Block\nMaple Fence\n_Maple Fence Top\nPine Fence\n_Pine Fence Top\nPlum Fence\n_Plum Fence Top\nCedar Fence\n_Cedar Fence Top\nAspen Fence\n_Aspen Fence Top\nJungle Fence\n_Jungle Fence Top\nPalm Fence\n_Palm Fence Top\nPear Fence\n_Pear Fence Top\nCherry Fence\n_Cherry Fence Top\nSpectral Fence\n_Spectral Fence Top\nMango Fence\n_Mango Fence Top\nNoticeboard [R]\nStanding Noticeboard [R]\nPure Coal Ore\nPure Iron Ore\nPure Gold Ore\nPure Diamond Ore\nPure Moonstone Ore\nMaple Fence Gate [O,R]\n_Maple Fence Gate Top [O,R]\nPine Fence Gate [O,R]\n_Pine Fence Gate Top [O,R]\nPlum Fence Gate [O,R]\n_Plum Fence Gate Top [O,R]\nCedar Fence Gate [O,R]\n_Cedar Fence Gate Top [O,R]\nAspen Fence Gate [O,R]\n_Aspen Fence Gate Top [O,R]\nJungle Fence Gate [O,R]\n_Jungle Fence Gate Top [O,R]\nPalm Fence Gate [O,R]\n_Palm Fence Gate Top [O,R]\nPear Fence Gate [O,R]\n_Pear Fence Gate Top [O,R]\nCherry Fence Gate [O,R]\n_Cherry Fence Gate Top [O,R]\nSpectral Fence Gate [O,R]\n_Spectral Fence Gate Top [O,R]\nMango Fence Gate [O,R]\n_Mango Fence Gate Top [O,R]\nIron Goofy Golem Spawner Block\nGold Goofy Golem Spawner Block\nDiamond Goofy Golem Spawner Block\nMoonstone Goofy Golem Spawner Block\nCannon [R]\n_Cannon Bottom Front [R]\n_Cannon Barrel Back [R]\n_Cannon Barrel Front [R]\n_Cannon Top Back [R]\n_Cannon Top Front [R]\nCrystal Block\nRope Block\nAsh\nCoal Deposit\nIron Deposit\nStone Deposit\nCopper Deposit\nGold Deposit\nHomestead Core\nDrop Pad\nCopper Ore\nBurner Drill [R]\nCrusher [R]\nSmelter [R]\nGenerator [R]\nPress [R]\nWire Mill [R]\nConveyor Belt [R]\nSplitter [R]\nVoltite Ore\nAlloy Kiln [R]\nElectric Drill [R]\nAssembler [R]\nSorting Gate [R]\nBelt Loader [R]\nStorage Silo\nCharge Vault\nMachine Bench\nParts Bench\nTool Bench\n_Homestead Core Mid\n_Homestead Core Top\nTree Cutter [R]\nVoltite Deposit\nVolt Engine [R]\nDeep Drill [R]\nShatter Mill [R]\nSky Tap [R]\nFast Belt [R]\nCharging Pad\nCrystal Vat [R]\nStarframe\nForge Hopper\nComet Ore\nComet Heart\n_Starframe Spire\nRecycler [R]\nBelt Lift\nBelt Drop\nCrop Harvester [R]\nBelt Tunnel [R]\nPure Copper Ore\nPure Voltite Ore\nDarkstone\nDarkstone Bricks\nCracked Darkstone Bricks\nMolten Darkstone Bricks\nEngraved Darkstone\nSmooth Darkstone\nINTERNAL_MESH_Floor Quarters\nScorpion Eggs Block\nINTERNAL_MESH_Boss Target\nINTERNAL_MESH_Rune Sigil\nINTERNAL_MESH_Eclipse Dial\nINTERNAL_MESH_Beam Arm\nINTERNAL_MESH_Beam Arm Mirrored\nINTERNAL_MESH_Mortar\nTrading Terminal [R]\nStone Generator\nWheat Helper\nCarrot Helper\nMelon Helper\nShowcase\nPine Item Pedestal\nPlum Item Pedestal\nCedar Item Pedestal\nAspen Item Pedestal\nJungle Item Pedestal\nPalm Item Pedestal\nPear Item Pedestal\nCherry Item Pedestal\nSpectral Item Pedestal\nMango Item Pedestal\nUranium Ore\nUranium Deposit\nSky Spring\nAtomic Bench\nPump [R]\nCondenser [R]\nCentrifuge [R]\nSynthesizer [R]\nMob Farm [R]\nFluid Tank [R]\nReactor Controller [R]\nReactor Frame [R]\nReactor Casing\nReactor Glass [R]\nReactor Port [R]\nFuel Rod [R]\nGraphite Block\nCoolant Channel [R]\nReactor Slag\nAtomic Bomb\nBattery Controller [R]\nBattery Casing\nBattery Cell [R]\nCollider [R]\n_Collider Focus [R]\n_Collider Output [R]\nLaser [R]\nWireless Terminal [R]\nDense Silo\nExpress Belt [R]\nFast Loader [R]\nUranium Glass\nGlow Lamp\n_Jetpack Back\n_Atomic Spire\nIsotope Comet Ore\nIsotope Comet Heart\nFluid Pipe\nCoolant Mixer [R]\nCoolant Pipe\nScaffolding\nNova Trophy [R]\nUranium Block\nPure Uranium Ore\nCopper Block\nVoltite Block\nNova Bomb\nINTERNAL_MESH_White Directional Arrow\nINTERNAL_MESH_Light Grey Directional Arrow\nINTERNAL_MESH_Light Blue Directional Arrow\nINTERNAL_MESH_Cyan Directional Arrow\nINTERNAL_MESH_Green Directional Arrow\nINTERNAL_MESH_Lime Directional Arrow\nINTERNAL_MESH_Yellow Directional Arrow\nINTERNAL_MESH_Orange Directional Arrow\nINTERNAL_MESH_Magenta Directional Arrow\nINTERNAL_MESH_Red Directional Arrow\nPlaced Water\nPlaced Lava\nRed Present\nGreen Present\nBlue Present\nYellow Present\n'
+  6235: UU => {
+    function oU(UU) {
+      return UU instanceof Map ? UU.clear = UU.delete = UU.set = function() {
+        throw new Error("map is read-only")
+      } : UU instanceof Set && (UU.add = UU.clear = UU.delete = function() {
+        throw new Error("set is read-only")
+      }), Object.freeze(UU), Object.getOwnPropertyNames(UU).forEach((yU => {
+        const qU = UU[yU],
+          RU = typeof qU;
+        "object" !== RU && "function" !== RU || Object.isFrozen(qU) || oU(qU)
+      })), UU
+    }
+    class yU {
+      constructor(UU) {
+        void 0 === UU.data && (UU.data = {}), this.data = UU.data, this.isMatchIgnored = !1
+      }
+      ignoreMatch() {
+        this.isMatchIgnored = !0
+      }
+    }
+
+    function qU(UU) {
+      return UU.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;")
+    }
+
+    function RU(UU) {
+      const oU = Object.create(null);
+      for (const DU in UU) oU[DU] = UU[DU];
+      for (var yU = arguments.length, qU = new Array(yU > 1 ? yU - 1 : 0), RU = 1; RU < yU; RU++) qU[RU - 1] = arguments[RU];
+      return qU.forEach((function(UU) {
+        for (const yU in UU) oU[yU] = UU[yU]
+      })), oU
+    }
+    const DU = UU => !!UU.scope;
+    class VU {
+      constructor(UU, oU) {
+        this.buffer = "", this.classPrefix = oU.classPrefix, UU.walk(this)
+      }
+      addText(UU) {
+        this.buffer += qU(UU)
+      }
+      openNode(UU) {
+        if (!DU(UU)) return;
+        const oU = ((UU, oU) => {
+          let {
+            prefix: yU
+          } = oU;
+          if (UU.startsWith("language:")) return UU.replace("language:", "language-");
+          if (UU.includes(".")) {
+            const oU = UU.split(".");
+            return [`${yU}${oU.shift()}`, ...oU.map(((UU, oU) => `${UU}${"_".repeat(oU+1)}`))].join(" ")
+          }
+          return `${yU}${UU}`
+        })(UU.scope, {
+          prefix: this.classPrefix
+        });
+        this.span(oU)
+      }
+      closeNode(UU) {
+        DU(UU) && (this.buffer += "</span>")
+      }
+      value() {
+        return this.buffer
+      }
+      span(UU) {
+        this.buffer += `<span class="${UU}">`
+      }
+    }
+    const kU = function() {
+      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+      const oU = {
+        children: []
+      };
+      return Object.assign(oU, UU), oU
+    };
+    class MU {
+      constructor() {
+        this.jF = kU(), this.stack = [this.jF]
+      }
+      get top() {
+        return this.stack[this.stack.length - 1]
+      }
+      get root() {
+        return this.jF
+      }
+      add(UU) {
+        this.top.children.push(UU)
+      }
+      openNode(UU) {
+        const oU = kU({
+          scope: UU
+        });
+        this.add(oU), this.stack.push(oU)
+      }
+      closeNode() {
+        if (this.stack.length > 1) return this.stack.pop()
+      }
+      closeAllNodes() {
+        for (; this.closeNode(););
+      }
+      toJSON() {
+        return JSON.stringify(this.jF, null, 4)
+      }
+      walk(UU) {
+        return this.constructor._walk(UU, this.jF)
+      }
+      static _walk(UU, oU) {
+        return "string" === typeof oU ? UU.addText(oU) : oU.children && (UU.openNode(oU), oU.children.forEach((oU => this._walk(UU, oU))), UU.closeNode(oU)), UU
+      }
+      static _collapse(UU) {
+        "string" !== typeof UU && UU.children && (UU.children.every((UU => "string" === typeof UU)) ? UU.children = [UU.children.join("")] : UU.children.forEach((UU => {
+          MU._collapse(UU)
+        })))
+      }
+    }
+    class ZU extends MU {
+      constructor(UU) {
+        super(), this.options = UU
+      }
+      addText(UU) {
+        "" !== UU && this.add(UU)
+      }
+      startScope(UU) {
+        this.openNode(UU)
+      }
+      endScope() {
+        this.closeNode()
+      }
+      __addSublanguage(UU, oU) {
+        const yU = UU.root;
+        oU && (yU.scope = `language:${oU}`), this.add(yU)
+      }
+      toHTML() {
+        return new VU(this, this.options).value()
+      }
+      finalize() {
+        return this.closeAllNodes(), !0
+      }
+    }
+
+    function nU(UU) {
+      return UU ? "string" === typeof UU ? UU : UU.source : null
+    }
+
+    function TU(UU) {
+      return pU("(?=", UU, ")")
+    }
+
+    function hU(UU) {
+      return pU("(?:", UU, ")*")
+    }
+
+    function PU(UU) {
+      return pU("(?:", UU, ")?")
+    }
+
+    function pU() {
+      for (var UU = arguments.length, oU = new Array(UU), yU = 0; yU < UU; yU++) oU[yU] = arguments[yU];
+      return oU.map((UU => nU(UU))).join("")
+    }
+
+    function mU() {
+      for (var UU = arguments.length, oU = new Array(UU), yU = 0; yU < UU; yU++) oU[yU] = arguments[yU];
+      const qU = function(UU) {
+        const oU = UU[UU.length - 1];
+        return "object" === typeof oU && oU.constructor === Object ? (UU.splice(UU.length - 1, 1), oU) : {}
+      }(oU);
+      return "(" + (qU.capture ? "" : "?:") + oU.map((UU => nU(UU))).join("|") + ")"
+    }
+
+    function CU(UU) {
+      return new RegExp(UU.toString() + "|").exec("").length - 1
+    }
+    const wU = /\[(?:[^\\\]]|\\.)*\]|\(\??|\\([1-9][0-9]*)|\\./;
+
+    function KU(UU, oU) {
+      let {
+        joinWith: yU
+      } = oU, qU = 0;
+      return UU.map((UU => {
+        qU += 1;
+        const oU = qU;
+        let yU = nU(UU),
+          RU = "";
+        for (; yU.length > 0;) {
+          const UU = wU.exec(yU);
+          if (!UU) {
+            RU += yU;
+            break
+          }
+          RU += yU.substring(0, UU.index), yU = yU.substring(UU.index + UU[0].length), "\\" === UU[0][0] && UU[1] ? RU += "\\" + String(Number(UU[1]) + oU) : (RU += UU[0], "(" === UU[0] && qU++)
+        }
+        return RU
+      })).map((UU => `(${UU})`)).join(yU)
+    }
+    const FU = "[a-zA-Z]\\w*",
+      eU = "[a-zA-Z_]\\w*",
+      lU = "\\b\\d+(\\.\\d+)?",
+      sU = "(-?)(\\b0[xX][a-fA-F0-9]+|(\\b\\d+(\\.\\d*)?|\\.\\d+)([eE][-+]?\\d+)?)",
+      rU = "\\b(0b[01]+)",
+      aU = {
+        OT: "\\\\[\\s\\S]",
+        relevance: 0
+      },
+      OU = {
+        scope: "string",
+        OT: "'",
+        end: "'",
+        illegal: "\\n",
+        contains: [aU]
+      },
+      JU = {
+        scope: "string",
+        OT: '"',
+        end: '"',
+        illegal: "\\n",
+        contains: [aU]
+      },
+      GU = function(UU, oU) {
+        const yU = RU({
+          scope: "comment",
+          OT: UU,
+          end: oU,
+          contains: []
+        }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {});
+        yU.contains.push({
+          scope: "doctag",
+          OT: "[ ]*(?=(TODO|FIXME|NOTE|BUG|OPTIMIZE|HACK|XXX):)",
+          end: /(TODO|FIXME|NOTE|BUG|OPTIMIZE|HACK|XXX):/,
+          excludeBegin: !0,
+          relevance: 0
+        });
+        const qU = mU("I", "a", "is", "so", "us", "to", "at", "if", "in", "it", "on", /[A-Za-z]+['](d|ve|re|ll|t|s|n)/, /[A-Za-z]+[-][a-z]+/, /[A-Za-z][a-z]{2,}/);
+        return yU.contains.push({
+          OT: pU(/[ ]+/, "(", qU, /[.]?[:]?([.][ ]|[ ])/, "){3}")
+        }), yU
+      },
+      YU = GU("//", "$"),
+      QU = GU("/\\*", "\\*/"),
+      AU = GU("#", "$"),
+      HU = {
+        scope: "number",
+        OT: lU,
+        relevance: 0
+      },
+      bU = {
+        scope: "number",
+        OT: sU,
+        relevance: 0
+      },
+      xU = {
+        scope: "number",
+        OT: rU,
+        relevance: 0
+      },
+      NU = {
+        scope: "regexp",
+        OT: /\/(?=[^/\n]*\/)/,
+        end: /\/[gimuy]*/,
+        contains: [aU, {
+          OT: /\[/,
+          end: /\]/,
+          relevance: 0,
+          contains: [aU]
+        }]
+      },
+      zU = {
+        scope: "title",
+        OT: FU,
+        relevance: 0
+      },
+      vU = {
+        scope: "title",
+        OT: eU,
+        relevance: 0
+      },
+      tU = {
+        OT: "\\.\\s*" + eU,
+        relevance: 0
+      };
+    var gU = Object.freeze({
+      __proto__: null,
+      APOS_STRING_MODE: OU,
+      BACKSLASH_ESCAPE: aU,
+      BINARY_NUMBER_MODE: xU,
+      BINARY_NUMBER_RE: rU,
+      COMMENT: GU,
+      C_BLOCK_COMMENT_MODE: QU,
+      C_LINE_COMMENT_MODE: YU,
+      C_NUMBER_MODE: bU,
+      C_NUMBER_RE: sU,
+      END_SAME_AS_BEGIN: function(UU) {
+        return Object.assign(UU, {
+          "on:begin": (UU, oU) => {
+            oU.data._beginMatch = UU[1]
+          },
+          "on:end": (UU, oU) => {
+            oU.data._beginMatch !== UU[1] && oU.ignoreMatch()
+          }
+        })
+      },
+      HASH_COMMENT_MODE: AU,
+      IDENT_RE: FU,
+      MATCH_NOTHING_RE: /\b\B/,
+      METHOD_GUARD: tU,
+      NUMBER_MODE: HU,
+      NUMBER_RE: lU,
+      PHRASAL_WORDS_MODE: {
+        OT: /\b(a|an|the|are|I'm|isn't|don't|doesn't|won't|but|just|should|pretty|simply|enough|gonna|going|wtf|so|such|will|you|your|they|like|more)\b/
+      },
+      QUOTE_STRING_MODE: JU,
+      REGEXP_MODE: NU,
+      RE_STARTERS_RE: "!|!=|!==|%|%=|&|&&|&=|\\*|\\*=|\\+|\\+=|,|-|-=|/=|/|:|;|<<|<<=|<=|<|===|==|=|>>>=|>>=|>=|>>>|>>|>|\\?|\\[|\\{|\\(|\\^|\\^=|\\||\\|=|\\|\\||~",
+      SHEBANG: function() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        const oU = /^#![ ]*\//;
+        return UU.binary && (UU.OT = pU(oU, /.*\b/, UU.binary, /\b.*/)), RU({
+          scope: "meta",
+          OT: oU,
+          end: /$/,
+          relevance: 0,
+          "on:begin": (UU, oU) => {
+            0 !== UU.index && oU.ignoreMatch()
+          }
+        }, UU)
+      },
+      TITLE_MODE: zU,
+      UNDERSCORE_IDENT_RE: eU,
+      UNDERSCORE_TITLE_MODE: vU
+    });
+
+    function LU(UU, oU) {
+      "." === UU.input[UU.index - 1] && oU.ignoreMatch()
+    }
+
+    function IU(UU, oU) {
+      void 0 !== UU.className && (UU.scope = UU.className, delete UU.className)
+    }
+
+    function BU(UU, oU) {
+      oU && UU.beginKeywords && (UU.OT = "\\b(" + UU.beginKeywords.split(" ").join("|") + ")(?!\\.)(?=\\b|\\s)", UU.__beforeBegin = LU, UU.keywords = UU.keywords || UU.beginKeywords, delete UU.beginKeywords, void 0 === UU.relevance && (UU.relevance = 0))
+    }
+
+    function jU(UU, oU) {
+      Array.isArray(UU.illegal) && (UU.illegal = mU(...UU.illegal))
+    }
+
+    function SU(UU, oU) {
+      if (UU.match) {
+        if (UU.OT || UU.end) throw new Error("begin & end are not supported with match");
+        UU.OT = UU.match, delete UU.match
+      }
+    }
+
+    function dU(UU, oU) {
+      void 0 === UU.relevance && (UU.relevance = 1)
+    }
+    const uU = (UU, oU) => {
+        if (!UU.beforeMatch) return;
+        if (UU.starts) throw new Error("beforeMatch cannot be used with starts");
+        const yU = Object.assign({}, UU);
+        Object.keys(UU).forEach((oU => {
+          delete UU[oU]
+        })), UU.keywords = yU.keywords, UU.OT = pU(yU.beforeMatch, TU(yU.OT)), UU.starts = {
+          relevance: 0,
+          contains: [Object.assign(yU, {
+            endsParent: !0
+          })]
+        }, UU.relevance = 0, delete yU.beforeMatch
+      },
+      XU = ["of", "and", "for", "in", "not", "or", "if", "then", "parent", "list", "value"];
+
+    function EU(UU, oU) {
+      let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "keyword";
+      const qU = Object.create(null);
+      return "string" === typeof UU ? RU(yU, UU.split(" ")) : Array.isArray(UU) ? RU(yU, UU) : Object.keys(UU).forEach((function(yU) {
+        Object.assign(qU, EU(UU[yU], oU, yU))
+      })), qU;
+
+      function RU(UU, yU) {
+        oU && (yU = yU.map((UU => UU.toLowerCase()))), yU.forEach((function(oU) {
+          const yU = oU.split("|");
+          qU[yU[0]] = [UU, WU(yU[0], yU[1])]
+        }))
+      }
+    }
+
+    function WU(UU, oU) {
+      return oU ? Number(oU) : function(UU) {
+        return XU.includes(UU.toLowerCase())
+      }(UU) ? 0 : 1
+    }
+    const cU = {},
+      iU = UU => {
+        console.error(UU)
+      },
+      fU = function(UU) {
+        for (var oU = arguments.length, yU = new Array(oU > 1 ? oU - 1 : 0), qU = 1; qU < oU; qU++) yU[qU - 1] = arguments[qU];
+        console.log(`WARN: ${UU}`, ...yU)
+      },
+      Uo = (UU, oU) => {
+        cU[`${UU}/${oU}`] || (console.log(`Deprecated as of ${UU}. ${oU}`), cU[`${UU}/${oU}`] = !0)
+      },
+      oo = new Error;
+
+    function yo(UU, oU, yU) {
+      let {
+        key: qU
+      } = yU, RU = 0;
+      const DU = UU[qU],
+        VU = {},
+        kU = {};
+      for (let MU = 1; MU <= oU.length; MU++) kU[MU + RU] = DU[MU], VU[MU + RU] = !0, RU += CU(oU[MU - 1]);
+      UU[qU] = kU, UU[qU]._emit = VU, UU[qU]._multi = !0
+    }
+
+    function qo(UU) {
+      ! function(UU) {
+        UU.scope && "object" === typeof UU.scope && null !== UU.scope && (UU.beginScope = UU.scope, delete UU.scope)
+      }(UU), "string" === typeof UU.beginScope && (UU.beginScope = {
+          _wrap: UU.beginScope
+        }), "string" === typeof UU.endScope && (UU.endScope = {
+          _wrap: UU.endScope
+        }),
+        function(UU) {
+          if (Array.isArray(UU.OT)) {
+            if (UU.skip || UU.excludeBegin || UU.returnBegin) throw iU("skip, excludeBegin, returnBegin not compatible with beginScope: {}"), oo;
+            if ("object" !== typeof UU.beginScope || null === UU.beginScope) throw iU("beginScope must be object"), oo;
+            yo(UU, UU.OT, {
+              key: "beginScope"
+            }), UU.OT = KU(UU.OT, {
+              joinWith: ""
+            })
+          }
+        }(UU),
+        function(UU) {
+          if (Array.isArray(UU.end)) {
+            if (UU.skip || UU.excludeEnd || UU.returnEnd) throw iU("skip, excludeEnd, returnEnd not compatible with endScope: {}"), oo;
+            if ("object" !== typeof UU.endScope || null === UU.endScope) throw iU("endScope must be object"), oo;
+            yo(UU, UU.end, {
+              key: "endScope"
+            }), UU.end = KU(UU.end, {
+              joinWith: ""
+            })
+          }
+        }(UU)
+    }
+
+    function Ro(UU) {
+      function oU(oU, yU) {
+        return new RegExp(nU(oU), "m" + (UU.case_insensitive ? "i" : "") + (UU.unicodeRegex ? "u" : "") + (yU ? "g" : ""))
+      }
+      class yU {
+        constructor() {
+          this.matchIndexes = {}, this.regexes = [], this.matchAt = 1, this.position = 0
+        }
+        addRule(UU, oU) {
+          oU.position = this.position++, this.matchIndexes[this.matchAt] = oU, this.regexes.push([oU, UU]), this.matchAt += CU(UU) + 1
+        }
+        compile() {
+          0 === this.regexes.length && (this.exec = () => null);
+          const UU = this.regexes.map((UU => UU[1]));
+          this.matcherRe = oU(KU(UU, {
+            joinWith: "|"
+          }), !0), this.lastIndex = 0
+        }
+        exec(UU) {
+          this.matcherRe.lastIndex = this.lastIndex;
+          const oU = this.matcherRe.exec(UU);
+          if (!oU) return null;
+          const yU = oU.findIndex(((UU, oU) => oU > 0 && void 0 !== UU)),
+            qU = this.matchIndexes[yU];
+          return oU.splice(0, yU), Object.assign(oU, qU)
+        }
+      }
+      class qU {
+        constructor() {
+          this.rules = [], this.multiRegexes = [], this.count = 0, this.lastIndex = 0, this.regexIndex = 0
+        }
+        getMatcher(UU) {
+          if (this.multiRegexes[UU]) return this.multiRegexes[UU];
+          const oU = new yU;
+          return this.rules.slice(UU).forEach((UU => {
+            let [yU, qU] = UU;
+            return oU.addRule(yU, qU)
+          })), oU.compile(), this.multiRegexes[UU] = oU, oU
+        }
+        resumingScanAtSamePosition() {
+          return 0 !== this.regexIndex
+        }
+        considerAll() {
+          this.regexIndex = 0
+        }
+        addRule(UU, oU) {
+          this.rules.push([UU, oU]), "OT" === oU.type && this.count++
+        }
+        exec(UU) {
+          const oU = this.getMatcher(this.regexIndex);
+          oU.lastIndex = this.lastIndex;
+          let yU = oU.exec(UU);
+          if (this.resumingScanAtSamePosition())
+            if (yU && yU.index === this.lastIndex);
+            else {
+              const oU = this.getMatcher(0);
+              oU.lastIndex = this.lastIndex + 1, yU = oU.exec(UU)
+            } return yU && (this.regexIndex += yU.position + 1, this.regexIndex === this.count && this.considerAll()), yU
+        }
+      }
+      if (UU.compilerExtensions || (UU.compilerExtensions = []), UU.contains && UU.contains.includes("self")) throw new Error("ERR: contains `self` is not supported at the top-level of a language.  See documentation.");
+      return UU.classNameAliases = RU(UU.classNameAliases || {}),
+        function yU(DU, VU) {
+          const kU = DU;
+          if (DU.isCompiled) return kU;
+          [IU, SU, qo, uU].forEach((UU => UU(DU, VU))), UU.compilerExtensions.forEach((UU => UU(DU, VU))), DU.__beforeBegin = null, [BU, jU, dU].forEach((UU => UU(DU, VU))), DU.isCompiled = !0;
+          let MU = null;
+          return "object" === typeof DU.keywords && DU.keywords.$pattern && (DU.keywords = Object.assign({}, DU.keywords), MU = DU.keywords.$pattern, delete DU.keywords.$pattern), MU = MU || /\w+/, DU.keywords && (DU.keywords = EU(DU.keywords, UU.case_insensitive)), kU.keywordPatternRe = oU(MU, !0), VU && (DU.OT || (DU.OT = /\B|\b/), kU.beginRe = oU(kU.OT), DU.end || DU.endsWithParent || (DU.end = /\B|\b/), DU.end && (kU.endRe = oU(kU.end)), kU.terminatorEnd = nU(kU.end) || "", DU.endsWithParent && VU.terminatorEnd && (kU.terminatorEnd += (DU.end ? "|" : "") + VU.terminatorEnd)), DU.illegal && (kU.illegalRe = oU(DU.illegal)), DU.contains || (DU.contains = []), DU.contains = [].concat(...DU.contains.map((function(UU) {
+            return function(UU) {
+              UU.variants && !UU.cachedVariants && (UU.cachedVariants = UU.variants.map((function(oU) {
+                return RU(UU, {
+                  variants: null
+                }, oU)
+              })));
+              if (UU.cachedVariants) return UU.cachedVariants;
+              if (Do(UU)) return RU(UU, {
+                starts: UU.starts ? RU(UU.starts) : null
+              });
+              if (Object.isFrozen(UU)) return RU(UU);
+              return UU
+            }("self" === UU ? DU : UU)
+          }))), DU.contains.forEach((function(UU) {
+            yU(UU, kU)
+          })), DU.starts && yU(DU.starts, VU), kU.matcher = function(UU) {
+            const oU = new qU;
+            return UU.contains.forEach((UU => oU.addRule(UU.OT, {
+              rule: UU,
+              type: "OT"
+            }))), UU.terminatorEnd && oU.addRule(UU.terminatorEnd, {
+              type: "end"
+            }), UU.illegal && oU.addRule(UU.illegal, {
+              type: "illegal"
+            }), oU
+          }(kU), kU
+        }(UU)
+    }
+
+    function Do(UU) {
+      return !!UU && (UU.endsWithParent || Do(UU.starts))
+    }
+    class Vo extends Error {
+      constructor(UU, oU) {
+        super(UU), this.name = "HTMLInjectionError", this.html = oU
+      }
+    }
+    const ko = qU,
+      Mo = RU,
+      Zo = Symbol("nomatch"),
+      no = function(UU) {
+        const qU = Object.create(null),
+          RU = Object.create(null),
+          DU = [];
+        let VU = !0;
+        const kU = "Could not find the language '{}', did you forget to load/include a language module?",
+          MU = {
+            disableAutodetect: !0,
+            name: "Plain text",
+            contains: []
+          };
+        let nU = {
+          ignoreUnescapedHTML: !1,
+          throwUnescapedHTML: !1,
+          noHighlightRe: /^(no-?highlight)$/i,
+          languageDetectRe: /\blang(?:uage)?-([\w-]+)\b/i,
+          classPrefix: "hljs-",
+          cssSelector: "pre code",
+          languages: null,
+          __emitter: ZU
+        };
+
+        function CU(UU) {
+          return nU.noHighlightRe.test(UU)
+        }
+
+        function wU(UU, oU, yU) {
+          let qU = "",
+            RU = "";
+          "object" === typeof oU ? (qU = UU, yU = oU.ignoreIllegals, RU = oU.language) : (Uo("10.7.0", "highlight(lang, code, ...args) has been deprecated."), Uo("10.7.0", "Please use highlight(code, options) instead.\nhttps://github.com/highlightjs/highlight.js/issues/2277"), RU = UU, qU = oU), void 0 === yU && (yU = !0);
+          const DU = {
+            code: qU,
+            language: RU
+          };
+          JU("before:highlight", DU);
+          const VU = DU.result ? DU.result : KU(DU.language, DU.code, yU);
+          return VU.code = DU.code, JU("after:highlight", VU), VU
+        }
+
+        function KU(UU, oU, RU, DU) {
+          const MU = Object.create(null);
+
+          function ZU() {
+            if (!JU.keywords) return void YU.addText(QU);
+            let UU = 0;
+            JU.keywordPatternRe.lastIndex = 0;
+            let oU = JU.keywordPatternRe.exec(QU),
+              yU = "";
+            for (; oU;) {
+              yU += QU.substring(UU, oU.index);
+              const RU = sU.case_insensitive ? oU[0].toLowerCase() : oU[0],
+                DU = (qU = RU, JU.keywords[qU]);
+              if (DU) {
+                const [UU, qU] = DU;
+                if (YU.addText(yU), yU = "", MU[RU] = (MU[RU] || 0) + 1, MU[RU] <= 7 && (AU += qU), UU.startsWith("_")) yU += oU[0];
+                else {
+                  const yU = sU.classNameAliases[UU] || UU;
+                  hU(oU[0], yU)
+                }
+              } else yU += oU[0];
+              UU = JU.keywordPatternRe.lastIndex, oU = JU.keywordPatternRe.exec(QU)
+            }
+            var qU;
+            yU += QU.substring(UU), YU.addText(yU)
+          }
+
+          function TU() {
+            null != JU.subLanguage ? function() {
+              if ("" === QU) return;
+              let UU = null;
+              if ("string" === typeof JU.subLanguage) {
+                if (!qU[JU.subLanguage]) return void YU.addText(QU);
+                UU = KU(JU.subLanguage, QU, !0, GU[JU.subLanguage]), GU[JU.subLanguage] = UU._top
+              } else UU = FU(QU, JU.subLanguage.length ? JU.subLanguage : null);
+              JU.relevance > 0 && (AU += UU.relevance), YU.__addSublanguage(UU._emitter, UU.language)
+            }() : ZU(), QU = ""
+          }
+
+          function hU(UU, oU) {
+            "" !== UU && (YU.startScope(oU), YU.addText(UU), YU.endScope())
+          }
+
+          function PU(UU, oU) {
+            let yU = 1;
+            const qU = oU.length - 1;
+            for (; yU <= qU;) {
+              if (!UU._emit[yU]) {
+                yU++;
+                continue
+              }
+              const qU = sU.classNameAliases[UU[yU]] || UU[yU],
+                RU = oU[yU];
+              qU ? hU(RU, qU) : (QU = RU, ZU(), QU = ""), yU++
+            }
+          }
+
+          function pU(UU, oU) {
+            return UU.scope && "string" === typeof UU.scope && YU.openNode(sU.classNameAliases[UU.scope] || UU.scope), UU.beginScope && (UU.beginScope._wrap ? (hU(QU, sU.classNameAliases[UU.beginScope._wrap] || UU.beginScope._wrap), QU = "") : UU.beginScope._multi && (PU(UU.beginScope, oU), QU = "")), JU = Object.create(UU, {
+              parent: {
+                value: JU
+              }
+            }), JU
+          }
+
+          function mU(UU, oU, qU) {
+            let RU = function(UU, oU) {
+              const yU = UU && UU.exec(oU);
+              return yU && 0 === yU.index
+            }(UU.endRe, qU);
+            if (RU) {
+              if (UU["on:end"]) {
+                const qU = new yU(UU);
+                UU["on:end"](oU, qU), qU.isMatchIgnored && (RU = !1)
+              }
+              if (RU) {
+                for (; UU.endsParent && UU.parent;) UU = UU.parent;
+                return UU
+              }
+            }
+            if (UU.endsWithParent) return mU(UU.parent, oU, qU)
+          }
+
+          function CU(UU) {
+            return 0 === JU.matcher.regexIndex ? (QU += UU[0], 1) : (xU = !0, 0)
+          }
+
+          function wU(UU) {
+            const yU = UU[0],
+              qU = oU.substring(UU.index),
+              RU = mU(JU, UU, qU);
+            if (!RU) return Zo;
+            const DU = JU;
+            JU.endScope && JU.endScope._wrap ? (TU(), hU(yU, JU.endScope._wrap)) : JU.endScope && JU.endScope._multi ? (TU(), PU(JU.endScope, UU)) : DU.skip ? QU += yU : (DU.returnEnd || DU.excludeEnd || (QU += yU), TU(), DU.excludeEnd && (QU = yU));
+            do {
+              JU.scope && YU.closeNode(), JU.skip || JU.subLanguage || (AU += JU.relevance), JU = JU.parent
+            } while (JU !== RU.parent);
+            return RU.starts && pU(RU.starts, UU), DU.returnEnd ? 0 : yU.length
+          }
+          let eU = {};
+
+          function lU(qU, DU) {
+            const kU = DU && DU[0];
+            if (QU += qU, null == kU) return TU(), 0;
+            if ("OT" === eU.type && "end" === DU.type && eU.index === DU.index && "" === kU) {
+              if (QU += oU.slice(DU.index, DU.index + 1), !VU) {
+                const oU = new Error(`0 width match regex (${UU})`);
+                throw oU.languageName = UU, oU.badRule = eU.rule, oU
+              }
+              return 1
+            }
+            if (eU = DU, "OT" === DU.type) return function(UU) {
+              const oU = UU[0],
+                qU = UU.rule,
+                RU = new yU(qU),
+                DU = [qU.__beforeBegin, qU["on:begin"]];
+              for (const yU of DU)
+                if (yU && (yU(UU, RU), RU.isMatchIgnored)) return CU(oU);
+              return qU.skip ? QU += oU : (qU.excludeBegin && (QU += oU), TU(), qU.returnBegin || qU.excludeBegin || (QU = oU)), pU(qU, UU), qU.returnBegin ? 0 : oU.length
+            }(DU);
+            if ("illegal" === DU.type && !RU) {
+              const UU = new Error('Illegal lexeme "' + kU + '" for mode "' + (JU.scope || "<unnamed>") + '"');
+              throw UU.mode = JU, UU
+            }
+            if ("end" === DU.type) {
+              const UU = wU(DU);
+              if (UU !== Zo) return UU
+            }
+            if ("illegal" === DU.type && "" === kU) return QU += "\n", 1;
+            if (bU > 1e5 && bU > 3 * DU.index) {
+              throw new Error("potential infinite loop, way more iterations than matches")
+            }
+            return QU += kU, kU.length
+          }
+          const sU = rU(UU);
+          if (!sU) throw iU(kU.replace("{}", UU)), new Error('Unknown language: "' + UU + '"');
+          const aU = Ro(sU);
+          let OU = "",
+            JU = DU || aU;
+          const GU = {},
+            YU = new nU.__emitter(nU);
+          ! function() {
+            const UU = [];
+            for (let oU = JU; oU !== sU; oU = oU.parent) oU.scope && UU.unshift(oU.scope);
+            UU.forEach((UU => YU.openNode(UU)))
+          }();
+          let QU = "",
+            AU = 0,
+            HU = 0,
+            bU = 0,
+            xU = !1;
+          try {
+            if (sU.__emitTokens) sU.__emitTokens(oU, YU);
+            else {
+              for (JU.matcher.considerAll();;) {
+                bU++, xU ? xU = !1 : JU.matcher.considerAll(), JU.matcher.lastIndex = HU;
+                const UU = JU.matcher.exec(oU);
+                if (!UU) break;
+                const yU = lU(oU.substring(HU, UU.index), UU);
+                HU = UU.index + yU
+              }
+              lU(oU.substring(HU))
+            }
+            return YU.finalize(), OU = YU.toHTML(), {
+              language: UU,
+              value: OU,
+              relevance: AU,
+              illegal: !1,
+              _emitter: YU,
+              _top: JU
+            }
+          } catch (NU) {
+            if (NU.message && NU.message.includes("Illegal")) return {
+              language: UU,
+              value: ko(oU),
+              illegal: !0,
+              relevance: 0,
+              _illegalBy: {
+                message: NU.message,
+                index: HU,
+                context: oU.slice(HU - 100, HU + 100),
+                mode: NU.mode,
+                resultSoFar: OU
+              },
+              _emitter: YU
+            };
+            if (VU) return {
+              language: UU,
+              value: ko(oU),
+              illegal: !1,
+              relevance: 0,
+              errorRaised: NU,
+              _emitter: YU,
+              _top: JU
+            };
+            throw NU
+          }
+        }
+
+        function FU(UU, oU) {
+          oU = oU || nU.languages || Object.keys(qU);
+          const yU = function(UU) {
+              const oU = {
+                value: ko(UU),
+                illegal: !1,
+                relevance: 0,
+                _top: MU,
+                _emitter: new nU.__emitter(nU)
+              };
+              return oU._emitter.addText(UU), oU
+            }(UU),
+            RU = oU.filter(rU).filter(OU).map((oU => KU(oU, UU, !1)));
+          RU.unshift(yU);
+          const DU = RU.sort(((UU, oU) => {
+              if (UU.relevance !== oU.relevance) return oU.relevance - UU.relevance;
+              if (UU.language && oU.language) {
+                if (rU(UU.language).supersetOf === oU.language) return 1;
+                if (rU(oU.language).supersetOf === UU.language) return -1
+              }
+              return 0
+            })),
+            [VU, kU] = DU,
+            ZU = VU;
+          return ZU.secondBest = kU, ZU
+        }
+
+        function eU(UU) {
+          let oU = null;
+          const yU = function(UU) {
+            let oU = UU.className + " ";
+            oU += UU.parentNode ? UU.parentNode.className : "";
+            const yU = nU.languageDetectRe.exec(oU);
+            if (yU) {
+              const oU = rU(yU[1]);
+              return oU || (fU(kU.replace("{}", yU[1])), fU("Falling back to no-highlight mode for this block.", UU)), oU ? yU[1] : "no-highlight"
+            }
+            return oU.split(/\s+/).find((UU => CU(UU) || rU(UU)))
+          }(UU);
+          if (CU(yU)) return;
+          if (JU("before:highlightElement", {
+              el: UU,
+              language: yU
+            }), UU.dataset.highlighted) return void console.log("Element previously highlighted. To highlight again, first unset `dataset.highlighted`.", UU);
+          if (UU.children.length > 0 && (nU.ignoreUnescapedHTML || (console.warn("One of your code blocks includes unescaped HTML. This is a potentially serious security risk."), console.warn("https://github.com/highlightjs/highlight.js/wiki/security"), console.warn("The element with unescaped HTML:"), console.warn(UU)), nU.throwUnescapedHTML)) {
+            throw new Vo("One of your code blocks includes unescaped HTML.", UU.innerHTML)
+          }
+          oU = UU;
+          const qU = oU.textContent,
+            DU = yU ? wU(qU, {
+              language: yU,
+              ignoreIllegals: !0
+            }) : FU(qU);
+          UU.innerHTML = DU.value, UU.dataset.highlighted = "yes",
+            function(UU, oU, yU) {
+              const qU = oU && RU[oU] || yU;
+              UU.classList.add("hljs"), UU.classList.add(`language-${qU}`)
+            }(UU, yU, DU.language), UU.result = {
+              language: DU.language,
+              re: DU.relevance,
+              relevance: DU.relevance
+            }, DU.secondBest && (UU.secondBest = {
+              language: DU.secondBest.language,
+              relevance: DU.secondBest.relevance
+            }), JU("after:highlightElement", {
+              el: UU,
+              result: DU,
+              text: qU
+            })
+        }
+        let lU = !1;
+
+        function sU() {
+          if ("loading" === document.readyState) return lU || window.addEventListener("DOMContentLoaded", (function() {
+            sU()
+          }), !1), void(lU = !0);
+          document.querySelectorAll(nU.cssSelector).forEach(eU)
+        }
+
+        function rU(UU) {
+          return UU = (UU || "").toLowerCase(), qU[UU] || qU[RU[UU]]
+        }
+
+        function aU(UU, oU) {
+          let {
+            languageName: yU
+          } = oU;
+          "string" === typeof UU && (UU = [UU]), UU.forEach((UU => {
+            RU[UU.toLowerCase()] = yU
+          }))
+        }
+
+        function OU(UU) {
+          const oU = rU(UU);
+          return oU && !oU.disableAutodetect
+        }
+
+        function JU(UU, oU) {
+          const yU = UU;
+          DU.forEach((function(UU) {
+            UU[yU] && UU[yU](oU)
+          }))
+        }
+        Object.assign(UU, {
+          highlight: wU,
+          highlightAuto: FU,
+          highlightAll: sU,
+          highlightElement: eU,
+          highlightBlock: function(UU) {
+            return Uo("10.7.0", "highlightBlock will be removed entirely in v12.0"), Uo("10.7.0", "Please use highlightElement now."), eU(UU)
+          },
+          configure: function(UU) {
+            nU = Mo(nU, UU)
+          },
+          initHighlighting: () => {
+            sU(), Uo("10.6.0", "initHighlighting() deprecated.  Use highlightAll() now.")
+          },
+          initHighlightingOnLoad: function() {
+            sU(), Uo("10.6.0", "initHighlightingOnLoad() deprecated.  Use highlightAll() now.")
+          },
+          registerLanguage: function(oU, yU) {
+            let RU = null;
+            try {
+              RU = yU(UU)
+            } catch (DU) {
+              if (iU("Language definition for '{}' could not be registered.".replace("{}", oU)), !VU) throw DU;
+              iU(DU), RU = MU
+            }
+            RU.name || (RU.name = oU), qU[oU] = RU, RU.rawDefinition = yU.bind(null, UU), RU.aliases && aU(RU.aliases, {
+              languageName: oU
+            })
+          },
+          unregisterLanguage: function(UU) {
+            delete qU[UU];
+            for (const oU of Object.keys(RU)) RU[oU] === UU && delete RU[oU]
+          },
+          listLanguages: function() {
+            return Object.keys(qU)
+          },
+          getLanguage: rU,
+          registerAliases: aU,
+          autoDetection: OU,
+          inherit: Mo,
+          addPlugin: function(UU) {
+            ! function(UU) {
+              UU["before:highlightBlock"] && !UU["before:highlightElement"] && (UU["before:highlightElement"] = oU => {
+                UU["before:highlightBlock"](Object.assign({
+                  block: oU.el
+                }, oU))
+              }), UU["after:highlightBlock"] && !UU["after:highlightElement"] && (UU["after:highlightElement"] = oU => {
+                UU["after:highlightBlock"](Object.assign({
+                  block: oU.el
+                }, oU))
+              })
+            }(UU), DU.push(UU)
+          },
+          removePlugin: function(UU) {
+            const oU = DU.indexOf(UU); - 1 !== oU && DU.splice(oU, 1)
+          }
+        }), UU.debugMode = function() {
+          VU = !1
+        }, UU.safeMode = function() {
+          VU = !0
+        }, UU.versionString = "11.11.1", UU.regex = {
+          concat: pU,
+          lookahead: TU,
+          either: mU,
+          optional: PU,
+          anyNumberOfTimes: hU
+        };
+        for (const yU in gU) "object" === typeof gU[yU] && oU(gU[yU]);
+        return Object.assign(UU, gU), UU
+      },
+      To = no({});
+    To.newInstance = () => no({}), UU.exports = To, To.HighlightJS = To, To.default = To
+  },
+  6233: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => qU
+    });
+    const qU = yU(6235)
+  },
+  6238: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => TU
+    });
+    const qU = "[A-Za-z$_][0-9A-Za-z$_]*",
+      RU = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
+      DU = ["true", "false", "null", "undefined", "NaN", "Infinity"],
+      VU = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
+      kU = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
+      MU = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
+      ZU = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
+      nU = [].concat(MU, VU, kU);
+
+    function TU(UU) {
+      const oU = UU.regex,
+        yU = qU,
+        TU = "<>",
+        hU = "</>",
+        PU = {
+          OT: /<[A-Za-z0-9\\._:-]+/,
+          end: /\/[A-Za-z0-9\\._:-]+>|\/>/,
+          isTrulyOpeningTag: (UU, oU) => {
+            const yU = UU[0].length + UU.index,
+              qU = UU.input[yU];
+            if ("<" === qU || "," === qU) return void oU.ignoreMatch();
+            let RU;
+            ">" === qU && (((UU, oU) => {
+              let {
+                after: yU
+              } = oU;
+              const qU = "</" + UU[0].slice(1);
+              return -1 !== UU.input.indexOf(qU, yU)
+            })(UU, {
+              after: yU
+            }) || oU.ignoreMatch());
+            const DU = UU.input.substring(yU);
+            ((RU = DU.match(/^\s*=/)) || (RU = DU.match(/^\s+extends\s+/)) && 0 === RU.index) && oU.ignoreMatch()
+          }
+        },
+        pU = {
+          $pattern: qU,
+          keyword: RU,
+          literal: DU,
+          built_in: nU,
+          "variable.language": ZU
+        },
+        mU = "[0-9](_?[0-9])*",
+        CU = `\\.(${mU})`,
+        wU = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
+        KU = {
+          className: "number",
+          variants: [{
+            OT: `(\\b(${wU})((${CU})|\\.)?|(${CU}))[eE][+-]?(${mU})\\b`
+          }, {
+            OT: `\\b(${wU})\\b((${CU})\\b|\\.)?|(${CU})\\b`
+          }, {
+            OT: "\\b(0|[1-9](_?[0-9])*)n\\b"
+          }, {
+            OT: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
+          }, {
+            OT: "\\b0[bB][0-1](_?[0-1])*n?\\b"
+          }, {
+            OT: "\\b0[oO][0-7](_?[0-7])*n?\\b"
+          }, {
+            OT: "\\b0[0-7]+n?\\b"
+          }],
+          relevance: 0
+        },
+        FU = {
+          className: "subst",
+          OT: "\\$\\{",
+          end: "\\}",
+          keywords: pU,
+          contains: []
+        },
+        eU = {
+          OT: ".?html`",
+          end: "",
+          starts: {
+            end: "`",
+            returnEnd: !1,
+            contains: [UU.BACKSLASH_ESCAPE, FU],
+            subLanguage: "xml"
+          }
+        },
+        lU = {
+          OT: ".?css`",
+          end: "",
+          starts: {
+            end: "`",
+            returnEnd: !1,
+            contains: [UU.BACKSLASH_ESCAPE, FU],
+            subLanguage: "css"
+          }
+        },
+        sU = {
+          OT: ".?gql`",
+          end: "",
+          starts: {
+            end: "`",
+            returnEnd: !1,
+            contains: [UU.BACKSLASH_ESCAPE, FU],
+            subLanguage: "graphql"
+          }
+        },
+        rU = {
+          className: "string",
+          OT: "`",
+          end: "`",
+          contains: [UU.BACKSLASH_ESCAPE, FU]
+        },
+        aU = {
+          className: "comment",
+          variants: [UU.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
+            relevance: 0,
+            contains: [{
+              OT: "(?=@[A-Za-z]+)",
+              relevance: 0,
+              contains: [{
+                className: "doctag",
+                OT: "@[A-Za-z]+"
+              }, {
+                className: "type",
+                OT: "\\{",
+                end: "\\}",
+                excludeEnd: !0,
+                excludeBegin: !0,
+                relevance: 0
+              }, {
+                className: "variable",
+                OT: yU + "(?=\\s*(-)|$)",
+                endsParent: !0,
+                relevance: 0
+              }, {
+                OT: /(?=[^\n])\s/,
+                relevance: 0
+              }]
+            }]
+          }), UU.C_BLOCK_COMMENT_MODE, UU.C_LINE_COMMENT_MODE]
+        },
+        OU = [UU.APOS_STRING_MODE, UU.QUOTE_STRING_MODE, eU, lU, sU, rU, {
+          match: /\$\d+/
+        }, KU];
+      FU.contains = OU.concat({
+        OT: /\{/,
+        end: /\}/,
+        keywords: pU,
+        contains: ["self"].concat(OU)
+      });
+      const JU = [].concat(aU, FU.contains),
+        GU = JU.concat([{
+          OT: /(\s*)\(/,
+          end: /\)/,
+          keywords: pU,
+          contains: ["self"].concat(JU)
+        }]),
+        YU = {
+          className: "params",
+          OT: /(\s*)\(/,
+          end: /\)/,
+          excludeBegin: !0,
+          excludeEnd: !0,
+          keywords: pU,
+          contains: GU
+        },
+        QU = {
+          variants: [{
+            match: [/class/, /\s+/, yU, /\s+/, /extends/, /\s+/, oU.concat(yU, "(", oU.concat(/\./, yU), ")*")],
+            scope: {
+              1: "keyword",
+              3: "title.class",
+              5: "keyword",
+              7: "title.class.inherited"
+            }
+          }, {
+            match: [/class/, /\s+/, yU],
+            scope: {
+              1: "keyword",
+              3: "title.class"
+            }
+          }]
+        },
+        AU = {
+          relevance: 0,
+          match: oU.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
+          className: "title.class",
+          keywords: {
+            _: [...VU, ...kU]
+          }
+        },
+        HU = {
+          variants: [{
+            match: [/function/, /\s+/, yU, /(?=\s*\()/]
+          }, {
+            match: [/function/, /\s*(?=\()/]
+          }],
+          className: {
+            1: "keyword",
+            3: "title.function"
+          },
+          label: "func.def",
+          contains: [YU],
+          illegal: /%/
+        };
+      const bU = {
+        match: oU.concat(/\b/, (xU = [...MU, "super", "import"].map((UU => `${UU}\\s*\\(`)), oU.concat("(?!", xU.join("|"), ")")), yU, oU.lookahead(/\s*\(/)),
+        className: "title.function",
+        relevance: 0
+      };
+      var xU;
+      const NU = {
+          OT: oU.concat(/\./, oU.lookahead(oU.concat(yU, /(?![0-9A-Za-z$_(])/))),
+          end: yU,
+          excludeBegin: !0,
+          keywords: "prototype",
+          className: "property",
+          relevance: 0
+        },
+        zU = {
+          match: [/get|set/, /\s+/, yU, /(?=\()/],
+          className: {
+            1: "keyword",
+            3: "title.function"
+          },
+          contains: [{
+            OT: /\(\)/
+          }, YU]
+        },
+        vU = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + UU.UNDERSCORE_IDENT_RE + ")\\s*=>",
+        tU = {
+          match: [/const|var|let/, /\s+/, yU, /\s*/, /=\s*/, /(async\s*)?/, oU.lookahead(vU)],
+          keywords: "async",
+          className: {
+            1: "keyword",
+            3: "title.function"
+          },
+          contains: [YU]
+        };
+      return {
+        name: "JavaScript",
+        aliases: ["js", "jsx", "mjs", "cjs"],
+        keywords: pU,
+        exports: {
+          PARAMS_CONTAINS: GU,
+          CLASS_REFERENCE: AU
+        },
+        illegal: /#(?![$_A-z])/,
+        contains: [UU.SHEBANG({
+          label: "shebang",
+          binary: "node",
+          relevance: 5
+        }), {
+          label: "use_strict",
+          className: "meta",
+          relevance: 10,
+          OT: /^\s*['"]use (strict|asm)['"]/
+        }, UU.APOS_STRING_MODE, UU.QUOTE_STRING_MODE, eU, lU, sU, rU, aU, {
+          match: /\$\d+/
+        }, KU, AU, {
+          scope: "attr",
+          match: yU + oU.lookahead(":"),
+          relevance: 0
+        }, tU, {
+          OT: "(" + UU.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
+          keywords: "return throw case",
+          relevance: 0,
+          contains: [aU, UU.REGEXP_MODE, {
+            className: "function",
+            OT: vU,
+            returnBegin: !0,
+            end: "\\s*=>",
+            contains: [{
+              className: "params",
+              variants: [{
+                OT: UU.UNDERSCORE_IDENT_RE,
+                relevance: 0
+              }, {
+                className: null,
+                OT: /\(\s*\)/,
+                skip: !0
+              }, {
+                OT: /(\s*)\(/,
+                end: /\)/,
+                excludeBegin: !0,
+                excludeEnd: !0,
+                keywords: pU,
+                contains: GU
+              }]
+            }]
+          }, {
+            OT: /,/,
+            relevance: 0
+          }, {
+            match: /\s+/,
+            relevance: 0
+          }, {
+            variants: [{
+              OT: TU,
+              end: hU
+            }, {
+              match: /<[A-Za-z0-9\\._:-]+\s*\/>/
+            }, {
+              OT: PU.OT,
+              "on:begin": PU.isTrulyOpeningTag,
+              end: PU.end
+            }],
+            subLanguage: "xml",
+            contains: [{
+              OT: PU.OT,
+              end: PU.end,
+              skip: !0,
+              contains: ["self"]
+            }]
+          }]
+        }, HU, {
+          beginKeywords: "while if switch catch for"
+        }, {
+          OT: "\\b(?!function)" + UU.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
+          returnBegin: !0,
+          label: "func.def",
+          contains: [YU, UU.inherit(UU.TITLE_MODE, {
+            OT: yU,
+            className: "title.function"
+          })]
+        }, {
+          match: /\.\.\./,
+          relevance: 0
+        }, NU, {
+          match: "\\$" + yU,
+          relevance: 0
+        }, {
+          match: [/\bconstructor(?=\s*\()/],
+          className: {
+            1: "title.function"
+          },
+          contains: [YU]
+        }, bU, {
+          relevance: 0,
+          match: /\b[A-Z][A-Z_0-9]+\b/,
+          className: "variable.constant"
+        }, QU, zU, {
+          match: /\$[(.]/
+        }]
+      }
+    }
+  },
+  6240: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => hU
+    });
+    const qU = "[A-Za-z$_][0-9A-Za-z$_]*",
+      RU = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
+      DU = ["true", "false", "null", "undefined", "NaN", "Infinity"],
+      VU = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
+      kU = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
+      MU = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
+      ZU = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
+      nU = [].concat(MU, VU, kU);
+
+    function TU(UU) {
+      const oU = UU.regex,
+        yU = qU,
+        TU = "<>",
+        hU = "</>",
+        PU = {
+          OT: /<[A-Za-z0-9\\._:-]+/,
+          end: /\/[A-Za-z0-9\\._:-]+>|\/>/,
+          isTrulyOpeningTag: (UU, oU) => {
+            const yU = UU[0].length + UU.index,
+              qU = UU.input[yU];
+            if ("<" === qU || "," === qU) return void oU.ignoreMatch();
+            let RU;
+            ">" === qU && (((UU, oU) => {
+              let {
+                after: yU
+              } = oU;
+              const qU = "</" + UU[0].slice(1);
+              return -1 !== UU.input.indexOf(qU, yU)
+            })(UU, {
+              after: yU
+            }) || oU.ignoreMatch());
+            const DU = UU.input.substring(yU);
+            ((RU = DU.match(/^\s*=/)) || (RU = DU.match(/^\s+extends\s+/)) && 0 === RU.index) && oU.ignoreMatch()
+          }
+        },
+        pU = {
+          $pattern: qU,
+          keyword: RU,
+          literal: DU,
+          built_in: nU,
+          "variable.language": ZU
+        },
+        mU = "[0-9](_?[0-9])*",
+        CU = `\\.(${mU})`,
+        wU = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
+        KU = {
+          className: "number",
+          variants: [{
+            OT: `(\\b(${wU})((${CU})|\\.)?|(${CU}))[eE][+-]?(${mU})\\b`
+          }, {
+            OT: `\\b(${wU})\\b((${CU})\\b|\\.)?|(${CU})\\b`
+          }, {
+            OT: "\\b(0|[1-9](_?[0-9])*)n\\b"
+          }, {
+            OT: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
+          }, {
+            OT: "\\b0[bB][0-1](_?[0-1])*n?\\b"
+          }, {
+            OT: "\\b0[oO][0-7](_?[0-7])*n?\\b"
+          }, {
+            OT: "\\b0[0-7]+n?\\b"
+          }],
+          relevance: 0
+        },
+        FU = {
+          className: "subst",
+          OT: "\\$\\{",
+          end: "\\}",
+          keywords: pU,
+          contains: []
+        },
+        eU = {
+          OT: ".?html`",
+          end: "",
+          starts: {
+            end: "`",
+            returnEnd: !1,
+            contains: [UU.BACKSLASH_ESCAPE, FU],
+            subLanguage: "xml"
+          }
+        },
+        lU = {
+          OT: ".?css`",
+          end: "",
+          starts: {
+            end: "`",
+            returnEnd: !1,
+            contains: [UU.BACKSLASH_ESCAPE, FU],
+            subLanguage: "css"
+          }
+        },
+        sU = {
+          OT: ".?gql`",
+          end: "",
+          starts: {
+            end: "`",
+            returnEnd: !1,
+            contains: [UU.BACKSLASH_ESCAPE, FU],
+            subLanguage: "graphql"
+          }
+        },
+        rU = {
+          className: "string",
+          OT: "`",
+          end: "`",
+          contains: [UU.BACKSLASH_ESCAPE, FU]
+        },
+        aU = {
+          className: "comment",
+          variants: [UU.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
+            relevance: 0,
+            contains: [{
+              OT: "(?=@[A-Za-z]+)",
+              relevance: 0,
+              contains: [{
+                className: "doctag",
+                OT: "@[A-Za-z]+"
+              }, {
+                className: "type",
+                OT: "\\{",
+                end: "\\}",
+                excludeEnd: !0,
+                excludeBegin: !0,
+                relevance: 0
+              }, {
+                className: "variable",
+                OT: yU + "(?=\\s*(-)|$)",
+                endsParent: !0,
+                relevance: 0
+              }, {
+                OT: /(?=[^\n])\s/,
+                relevance: 0
+              }]
+            }]
+          }), UU.C_BLOCK_COMMENT_MODE, UU.C_LINE_COMMENT_MODE]
+        },
+        OU = [UU.APOS_STRING_MODE, UU.QUOTE_STRING_MODE, eU, lU, sU, rU, {
+          match: /\$\d+/
+        }, KU];
+      FU.contains = OU.concat({
+        OT: /\{/,
+        end: /\}/,
+        keywords: pU,
+        contains: ["self"].concat(OU)
+      });
+      const JU = [].concat(aU, FU.contains),
+        GU = JU.concat([{
+          OT: /(\s*)\(/,
+          end: /\)/,
+          keywords: pU,
+          contains: ["self"].concat(JU)
+        }]),
+        YU = {
+          className: "params",
+          OT: /(\s*)\(/,
+          end: /\)/,
+          excludeBegin: !0,
+          excludeEnd: !0,
+          keywords: pU,
+          contains: GU
+        },
+        QU = {
+          variants: [{
+            match: [/class/, /\s+/, yU, /\s+/, /extends/, /\s+/, oU.concat(yU, "(", oU.concat(/\./, yU), ")*")],
+            scope: {
+              1: "keyword",
+              3: "title.class",
+              5: "keyword",
+              7: "title.class.inherited"
+            }
+          }, {
+            match: [/class/, /\s+/, yU],
+            scope: {
+              1: "keyword",
+              3: "title.class"
+            }
+          }]
+        },
+        AU = {
+          relevance: 0,
+          match: oU.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
+          className: "title.class",
+          keywords: {
+            _: [...VU, ...kU]
+          }
+        },
+        HU = {
+          variants: [{
+            match: [/function/, /\s+/, yU, /(?=\s*\()/]
+          }, {
+            match: [/function/, /\s*(?=\()/]
+          }],
+          className: {
+            1: "keyword",
+            3: "title.function"
+          },
+          label: "func.def",
+          contains: [YU],
+          illegal: /%/
+        };
+      const bU = {
+        match: oU.concat(/\b/, (xU = [...MU, "super", "import"].map((UU => `${UU}\\s*\\(`)), oU.concat("(?!", xU.join("|"), ")")), yU, oU.lookahead(/\s*\(/)),
+        className: "title.function",
+        relevance: 0
+      };
+      var xU;
+      const NU = {
+          OT: oU.concat(/\./, oU.lookahead(oU.concat(yU, /(?![0-9A-Za-z$_(])/))),
+          end: yU,
+          excludeBegin: !0,
+          keywords: "prototype",
+          className: "property",
+          relevance: 0
+        },
+        zU = {
+          match: [/get|set/, /\s+/, yU, /(?=\()/],
+          className: {
+            1: "keyword",
+            3: "title.function"
+          },
+          contains: [{
+            OT: /\(\)/
+          }, YU]
+        },
+        vU = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + UU.UNDERSCORE_IDENT_RE + ")\\s*=>",
+        tU = {
+          match: [/const|var|let/, /\s+/, yU, /\s*/, /=\s*/, /(async\s*)?/, oU.lookahead(vU)],
+          keywords: "async",
+          className: {
+            1: "keyword",
+            3: "title.function"
+          },
+          contains: [YU]
+        };
+      return {
+        name: "JavaScript",
+        aliases: ["js", "jsx", "mjs", "cjs"],
+        keywords: pU,
+        exports: {
+          PARAMS_CONTAINS: GU,
+          CLASS_REFERENCE: AU
+        },
+        illegal: /#(?![$_A-z])/,
+        contains: [UU.SHEBANG({
+          label: "shebang",
+          binary: "node",
+          relevance: 5
+        }), {
+          label: "use_strict",
+          className: "meta",
+          relevance: 10,
+          OT: /^\s*['"]use (strict|asm)['"]/
+        }, UU.APOS_STRING_MODE, UU.QUOTE_STRING_MODE, eU, lU, sU, rU, aU, {
+          match: /\$\d+/
+        }, KU, AU, {
+          scope: "attr",
+          match: yU + oU.lookahead(":"),
+          relevance: 0
+        }, tU, {
+          OT: "(" + UU.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
+          keywords: "return throw case",
+          relevance: 0,
+          contains: [aU, UU.REGEXP_MODE, {
+            className: "function",
+            OT: vU,
+            returnBegin: !0,
+            end: "\\s*=>",
+            contains: [{
+              className: "params",
+              variants: [{
+                OT: UU.UNDERSCORE_IDENT_RE,
+                relevance: 0
+              }, {
+                className: null,
+                OT: /\(\s*\)/,
+                skip: !0
+              }, {
+                OT: /(\s*)\(/,
+                end: /\)/,
+                excludeBegin: !0,
+                excludeEnd: !0,
+                keywords: pU,
+                contains: GU
+              }]
+            }]
+          }, {
+            OT: /,/,
+            relevance: 0
+          }, {
+            match: /\s+/,
+            relevance: 0
+          }, {
+            variants: [{
+              OT: TU,
+              end: hU
+            }, {
+              match: /<[A-Za-z0-9\\._:-]+\s*\/>/
+            }, {
+              OT: PU.OT,
+              "on:begin": PU.isTrulyOpeningTag,
+              end: PU.end
+            }],
+            subLanguage: "xml",
+            contains: [{
+              OT: PU.OT,
+              end: PU.end,
+              skip: !0,
+              contains: ["self"]
+            }]
+          }]
+        }, HU, {
+          beginKeywords: "while if switch catch for"
+        }, {
+          OT: "\\b(?!function)" + UU.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
+          returnBegin: !0,
+          label: "func.def",
+          contains: [YU, UU.inherit(UU.TITLE_MODE, {
+            OT: yU,
+            className: "title.function"
+          })]
+        }, {
+          match: /\.\.\./,
+          relevance: 0
+        }, NU, {
+          match: "\\$" + yU,
+          relevance: 0
+        }, {
+          match: [/\bconstructor(?=\s*\()/],
+          className: {
+            1: "title.function"
+          },
+          contains: [YU]
+        }, bU, {
+          relevance: 0,
+          match: /\b[A-Z][A-Z_0-9]+\b/,
+          className: "variable.constant"
+        }, QU, zU, {
+          match: /\$[(.]/
+        }]
+      }
+    }
+
+    function hU(UU) {
+      const oU = UU.regex,
+        yU = TU(UU),
+        VU = qU,
+        kU = ["any", "void", "number", "boolean", "string", "object", "never", "symbol", "bigint", "unknown"],
+        MU = {
+          OT: [/namespace/, /\s+/, UU.IDENT_RE],
+          beginScope: {
+            1: "keyword",
+            3: "title.class"
+          }
+        },
+        hU = {
+          beginKeywords: "interface",
+          end: /\{/,
+          excludeEnd: !0,
+          keywords: {
+            keyword: "interface extends",
+            built_in: kU
+          },
+          contains: [yU.exports.CLASS_REFERENCE]
+        },
+        PU = {
+          $pattern: qU,
+          keyword: RU.concat(["type", "interface", "public", "private", "protected", "implements", "declare", "abstract", "readonly", "enum", "override", "satisfies"]),
+          literal: DU,
+          built_in: nU.concat(kU),
+          "variable.language": ZU
+        },
+        pU = {
+          className: "meta",
+          OT: "@" + VU
+        },
+        mU = (UU, oU, yU) => {
+          const qU = UU.contains.findIndex((UU => UU.label === oU));
+          if (-1 === qU) throw new Error("can not find mode to replace");
+          UU.contains.splice(qU, 1, yU)
+        };
+      Object.assign(yU.keywords, PU), yU.exports.PARAMS_CONTAINS.push(pU);
+      const CU = yU.contains.find((UU => "attr" === UU.scope)),
+        wU = Object.assign({}, CU, {
+          match: oU.concat(VU, oU.lookahead(/\s*\?:/))
+        });
+      yU.exports.PARAMS_CONTAINS.push([yU.exports.CLASS_REFERENCE, CU, wU]), yU.contains = yU.contains.concat([pU, MU, hU, wU]), mU(yU, "shebang", UU.SHEBANG()), mU(yU, "use_strict", {
+        className: "meta",
+        relevance: 10,
+        OT: /^\s*['"]use strict['"]/
+      });
+      return yU.contains.find((UU => "func.def" === UU.label)).relevance = 0, Object.assign(yU, {
+        name: "TypeScript",
+        aliases: ["ts", "tsx", "mts", "cts"]
+      }), yU
+    }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

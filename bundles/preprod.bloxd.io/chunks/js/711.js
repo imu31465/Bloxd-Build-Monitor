@@ -1,19 +1,79 @@
 export const id = 711;
 export const ids = [711];
 export const modules = {
-  66088: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      fxaaVertexShaderWGSL: () => IV
+  66890: (UU, oU, yU) => {
+    yU.d(oU, {
+      createShadowTask: () => DU
     });
-    var tV = PV(43189);
-    const pV = "fxaaVertexShader",
-      fV = "attribute position: vec2f;uniform texelSize: vec2f;varying vUV: vec2f;varying sampleCoordS: vec2f;varying sampleCoordE: vec2f;varying sampleCoordN: vec2f;varying sampleCoordW: vec2f;varying sampleCoordNW: vec2f;varying sampleCoordSE: vec2f;varying sampleCoordNE: vec2f;varying sampleCoordSW: vec2f;const madd: vec2f= vec2f(0.5,0.5);\n#define CUSTOM_VERTEX_DEFINITIONS\n@vertex\nfn main(input : VertexInputs)->FragmentInputs {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvertexOutputs.vUV=(vertexInputs.position*madd+madd);vertexOutputs.sampleCoordS=vertexOutputs.vUV+ vec2f( 0.0,1.0)*uniforms.texelSize;vertexOutputs.sampleCoordE=vertexOutputs.vUV+ vec2f( 1.0,0.0)*uniforms.texelSize;vertexOutputs.sampleCoordN=vertexOutputs.vUV+ vec2f( 0.0,-1.0)*uniforms.texelSize;vertexOutputs.sampleCoordW=vertexOutputs.vUV+ vec2f(-1.0,0.0)*uniforms.texelSize;vertexOutputs.sampleCoordNW=vertexOutputs.vUV+ vec2f(-1.0,-1.0)*uniforms.texelSize;vertexOutputs.sampleCoordSE=vertexOutputs.vUV+ vec2f( 1.0,1.0)*uniforms.texelSize;vertexOutputs.sampleCoordNE=vertexOutputs.vUV+ vec2f( 1.0,-1.0)*uniforms.texelSize;vertexOutputs.sampleCoordSW=vertexOutputs.vUV+ vec2f(-1.0,1.0)*uniforms.texelSize;vertexOutputs.position=vec4f(vertexInputs.position,0.0,1.0);\n#define CUSTOM_VERTEX_MAIN_END\n}";
-    tV.d.ShadersStoreWGSL[pV] || (tV.d.ShadersStoreWGSL[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
+    var qU = null;
+
+    function RU(UU) {
+      return qU?.get(UU)
+    }
+
+    function DU(UU, oU) {
+      const yU = new Set;
+      0;
+      const qU = {
+        name: "vT",
+        engine: UU,
+        kC: oU,
+        _passes: [],
+        async _preload() {
+          const UU = [];
+          for (const yU of oU.lights) {
+            const oU = yU.shadowGenerator,
+              qU = oU ? RU(oU) : null;
+            oU?._preloadShadowTask && qU && UU.push(VU(oU, qU))
+          }
+          await Promise.all(UU)
+        },
+        record() {
+          qU._passes.length = 0;
+          for (const qU of oU.lights) {
+            const DU = qU.shadowGenerator,
+              VU = DU ? RU(DU) : null;
+            if (DU?._ensureShadowTaskState && VU && !DU._preloadPending) {
+              yU.add(DU);
+              const qU = DU._ensureShadowTaskState(UU, oU, VU),
+                RU = oU._renderableVersion;
+              qU._task.record(), qU._recordedVersion = RU
+            }
+          }
+        },
+        execute() {
+          let qU = 0;
+          for (const DU of oU.lights) {
+            const VU = DU.shadowGenerator,
+              kU = VU ? RU(VU) : null;
+            if (VU?._ensureShadowTaskState && VU._renderShadowMap && kU && !VU._preloadPending) {
+              yU.add(VU);
+              const RU = VU._shadowTaskState ?? null,
+                DU = VU._ensureShadowTaskState(UU, oU, kU);
+              if (DU !== RU || DU._recordedVersion !== oU._renderableVersion) {
+                const UU = oU._renderableVersion;
+                DU._task.record(), DU._recordedVersion = UU
+              }
+              qU += VU._renderShadowMap(UU, DU)
+            }
+          }
+          return qU
+        },
+        dispose() {
+          qU._passes.length = 0;
+          for (const UU of yU) {
+            const oU = UU._shadowTaskState;
+            oU && (oU._task.dispose(), UU._shadowTaskState = void 0)
+          }
+          yU.clear()
+        }
+      };
+      return qU
+    }
+    async function VU(UU, oU) {
+      UU._preloadPending = oU, await (UU._preloadShadowTask?.(oU)), UU._preloadPending === oU && (UU._preloadPending = void 0)
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

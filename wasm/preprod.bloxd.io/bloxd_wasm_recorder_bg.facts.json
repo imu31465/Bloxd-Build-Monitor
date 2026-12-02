@@ -2,10 +2,10 @@
  "context": {
   "module": "bloxd_wasm_recorder_bg",
   "environment": "preprod.bloxd.io",
-  "build": "e4gpbt.0c8acc4d",
-  "url": "https://preprod.bloxd.io/static/media/bloxd_wasm_recorder_bg.6dc2721e3e25065c2017.wasm",
-  "sha256": "6ba6f3c1bd9b86112e5816810d05b1e1e61c909e747c33911fe8ca77d4255aac",
-  "analyzed_at": "2026-12-02T20:23:43+09:00",
+  "build": "rnibpp.06cc369f",
+  "url": "https://preprod.bloxd.io/static/media/bloxd_wasm_recorder_bg.4fdc72c6202173a2d064.wasm",
+  "sha256": "10d910446213292b91b2b0c1f8b9aef0320e51412f0e7a7d87e99b3b75a0e0f0",
+  "analyzed_at": "2026-12-03T00:32:56+09:00",
   "referenced_by": "wasmRecorder.js"
  },
  "facts": {
@@ -140,36 +140,36 @@
   },
   "imports": [
    {
-    "module": "SqVm",
-    "name": "FvTy",
+    "module": "YbB7",
+    "name": "Dgnz",
     "kind": "func",
     "index": 0,
     "type": "() -> (f64)"
    },
    {
-    "module": "SqVm",
-    "name": "zl0G",
+    "module": "YbB7",
+    "name": "JEvv",
     "kind": "func",
     "index": 1,
     "type": "(i32 i32) -> ()"
    },
    {
-    "module": "SqVm",
-    "name": "ARwA",
+    "module": "YbB7",
+    "name": "hR8U",
     "kind": "func",
     "index": 2,
     "type": "(i32 i32) -> ()"
    },
    {
-    "module": "SqVm",
-    "name": "zoLc",
+    "module": "YbB7",
+    "name": "WdxB",
     "kind": "func",
     "index": 3,
     "type": "(i32 i32) -> (i32)"
    },
    {
-    "module": "SqVm",
-    "name": "Re2k",
+    "module": "YbB7",
+    "name": "T9Kc",
     "kind": "func",
     "index": 4,
     "type": "() -> (i32)"
@@ -177,135 +177,147 @@
   ],
   "exports": [
    {
-    "name": "x2Cq",
-    "kind": "global",
-    "index": 1,
-    "type": ""
-   },
-   {
-    "name": "OdL0",
-    "kind": "func",
-    "index": 256,
-    "type": "(i32 i32) -> (i32)"
-   },
-   {
-    "name": "STnH",
-    "kind": "func",
-    "index": 423,
-    "type": "() -> ()"
-   },
-   {
-    "name": "kXlf",
-    "kind": "func",
-    "index": 416,
-    "type": "(i32) -> ()"
-   },
-   {
-    "name": "qVuZ",
+    "name": "FoAd",
     "kind": "func",
     "index": 421,
     "type": "(i32) -> (i32)"
    },
    {
-    "name": "CyHt",
+    "name": "yLuC",
     "kind": "func",
-    "index": 258,
-    "type": "() -> (i32)"
-   },
-   {
-    "name": "SmZn",
-    "kind": "func",
-    "index": 425,
-    "type": "() -> (i32)"
-   },
-   {
-    "name": "uTA4",
-    "kind": "func",
-    "index": 146,
-    "type": "(i32 i32 i32 i32) -> (i32)"
-   },
-   {
-    "name": "Xu1A",
-    "kind": "func",
-    "index": 329,
-    "type": "(i32 i32 i32 i32) -> (i32)"
-   },
-   {
-    "name": "Eqt9",
-    "kind": "func",
-    "index": 423,
-    "type": "() -> ()"
-   },
-   {
-    "name": "b5CZ",
-    "kind": "func",
-    "index": 422,
+    "index": 328,
     "type": "(i32) -> (i32)"
    },
    {
-    "name": "dtnu",
+    "name": "RQ7G",
     "kind": "func",
     "index": 189,
     "type": "(i32 i32 i32) -> (i32)"
    },
    {
-    "name": "NWbN",
+    "name": "V0pg",
     "kind": "func",
-    "index": 419,
+    "index": 423,
+    "type": "() -> ()"
+   },
+   {
+    "name": "CG5f",
+    "kind": "func",
+    "index": 258,
+    "type": "() -> (i32)"
+   },
+   {
+    "name": "cITG",
+    "kind": "func",
+    "index": 422,
     "type": "(i32) -> (i32)"
    },
    {
-    "name": "WuBv",
+    "name": "pOJz",
     "kind": "func",
-    "index": 415,
-    "type": "(i32) -> (i32)"
+    "index": 425,
+    "type": "() -> (i32)"
    },
    {
-    "name": "Mkpo",
+    "name": "dB3f",
     "kind": "func",
-    "index": 251,
-    "type": "(i32 i32) -> ()"
+    "index": 317,
+    "type": "(i32 i32) -> (i32)"
    },
    {
-    "name": "Wccq",
+    "name": "DHui",
     "kind": "func",
-    "index": 418,
-    "type": "(i32) -> (i32)"
+    "index": 256,
+    "type": "(i32 i32) -> (i32)"
    },
    {
-    "name": "Q86A",
+    "name": "Pj6C",
     "kind": "func",
     "index": 259,
     "type": "(i32 i32) -> (i32)"
    },
    {
-    "name": "eIzN",
-    "kind": "func",
-    "index": 257,
-    "type": "(i32 i32) -> (i32)"
-   },
-   {
-    "name": "PFcB",
-    "kind": "func",
-    "index": 420,
-    "type": "(i32) -> (i32)"
-   },
-   {
-    "name": "eg3o",
-    "kind": "global",
-    "index": 2,
-    "type": ""
-   },
-   {
-    "name": "N8nJ",
+    "name": "RD4o",
     "kind": "func",
     "index": 345,
     "type": "(i32 i32 i32) -> (i32 i32)"
    },
    {
-    "name": "n1sT",
+    "name": "Yfsk",
+    "kind": "global",
+    "index": 1,
+    "type": ""
+   },
+   {
+    "name": "uhCf",
     "kind": "func",
-    "index": 317,
+    "index": 418,
+    "type": "(i32) -> (i32)"
+   },
+   {
+    "name": "Edhe",
+    "kind": "func",
+    "index": 415,
+    "type": "(i32) -> (i32)"
+   },
+   {
+    "name": "FBTE",
+    "kind": "func",
+    "index": 416,
+    "type": "(i32) -> ()"
+   },
+   {
+    "name": "vIYK",
+    "kind": "func",
+    "index": 417,
+    "type": "(i32) -> (i32)"
+   },
+   {
+    "name": "jK7J",
+    "kind": "func",
+    "index": 420,
+    "type": "(i32) -> (i32)"
+   },
+   {
+    "name": "wElb",
+    "kind": "func",
+    "index": 424,
+    "type": "() -> (i32)"
+   },
+   {
+    "name": "qi7W",
+    "kind": "func",
+    "index": 146,
+    "type": "(i32 i32 i32 i32) -> (i32)"
+   },
+   {
+    "name": "XIle",
+    "kind": "func",
+    "index": 329,
+    "type": "(i32 i32 i32 i32) -> (i32)"
+   },
+   {
+    "name": "GL2q",
+    "kind": "func",
+    "index": 423,
+    "type": "() -> ()"
+   },
+   {
+    "name": "Pqtl",
+    "kind": "func",
+    "index": 251,
+    "type": "(i32 i32) -> ()"
+   },
+   {
+    "name": "Tk9R",
+    "kind": "global",
+    "index": 2,
+    "type": ""
+   },
+   {
+    "name": "iLR6",
+    "kind": "func",
+    "index": 257,
     "type": "(i32 i32) -> (i32)"
    },
    {
@@ -315,21 +327,9 @@
     "type": ""
    },
    {
-    "name": "SVTR",
+    "name": "CWR2",
     "kind": "func",
-    "index": 424,
-    "type": "() -> (i32)"
-   },
-   {
-    "name": "eNW4",
-    "kind": "func",
-    "index": 328,
-    "type": "(i32) -> (i32)"
-   },
-   {
-    "name": "px7L",
-    "kind": "func",
-    "index": 417,
+    "index": 419,
     "type": "(i32) -> (i32)"
    }
   ],
@@ -1306,7 +1306,7 @@
      "bytes": 24
     }
    ],
-   "module_name": "0f750b655e65e224.1078",
+   "module_name": "7ce4fbca4a719532.1078",
    "producers": {}
   },
   "strings": [
@@ -1556,15 +1556,6 @@
  },
  "history": [
   {
-   "build": "bbb6l5.0244a119",
-   "at": "2026-11-21T12:37:15+09:00",
-   "size": 193925,
-   "sha256": "166b4da1bfa19d1d",
-   "functions": 424,
-   "exports": 26,
-   "imports": 5
-  },
-  {
    "build": "w4ddu.56408518",
    "at": "2026-11-24T00:42:21+09:00",
    "size": 193653,
@@ -1659,6 +1650,15 @@
    "at": "2026-12-02T20:23:43+09:00",
    "size": 193582,
    "sha256": "6ba6f3c1bd9b8611",
+   "functions": 424,
+   "exports": 26,
+   "imports": 5
+  },
+  {
+   "build": "rnibpp.06cc369f",
+   "at": "2026-12-03T00:32:56+09:00",
+   "size": 193582,
+   "sha256": "10d910446213292b",
    "functions": 424,
    "exports": 26,
    "imports": 5

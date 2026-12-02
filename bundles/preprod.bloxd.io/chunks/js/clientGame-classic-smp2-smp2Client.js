@@ -1,17 +1,17 @@
-export const id = 14;
-export const ids = [14];
+export const id = 15;
+export const ids = [15];
 export const modules = {
-  42327: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => fV,
-      g: () => IV,
-      i: () => SV
+  42364: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => DU,
+      e: () => VU,
+      f: () => kU
     });
-    var tV = PV(42334),
-      pV = PV(32);
-    const fV = "smp2OnboardingView",
-      IV = 5e3;
-    class SV {
+    var qU = yU(42370),
+      RU = yU(28);
+    const DU = "smp2OnboardingView",
+      VU = 5e3;
+    class kU {
       constructor() {
         this.view = {
           path: null,
@@ -21,121 +21,121 @@ export const modules = {
       get() {
         return this.view
       }
-      receivePath(VV) {
-        let [XV, PV, pV] = VV;
-        const fV = tV.f[XV];
-        if (void 0 === fV) return;
+      receivePath(UU) {
+        let [oU, yU, RU] = UU;
+        const DU = qU.h[oU];
+        if (void 0 === DU) return;
         const {
-          title: IV,
-          steps: SV
-        } = tV.b[fV];
-        this.mZ({
+          title: VU,
+          steps: kU
+        } = qU.d[DU];
+        this.MT({
           ...this.view,
-          path: PV < SV.length ? {
-            title: IV,
-            steps: SV,
-            step: PV,
-            progress: pV
+          path: yU < kU.length ? {
+            title: VU,
+            steps: kU,
+            step: yU,
+            progress: RU
           } : null
         })
       }
-      receiveReward(VV) {
-        let [XV, PV] = VV;
-        const pV = tV.i[XV];
-        if (void 0 !== pV && !this.seenRewardIds.has(PV)) {
-          var fV;
-          if (this.seenRewardIds.add(PV), this.queued.push({
-              ...pV,
-              id: PV
-            }), null === this.view.reward) this.mZ({
+      receiveReward(UU) {
+        let [oU, yU] = UU;
+        const RU = qU.l[oU];
+        if (void 0 !== RU && !this.seenRewardIds.has(yU)) {
+          var DU;
+          if (this.seenRewardIds.add(yU), this.queued.push({
+              ...RU,
+              id: yU
+            }), null === this.view.reward) this.MT({
             ...this.view,
-            reward: null !== (fV = this.queued.shift()) && void 0 !== fV ? fV : null
+            reward: null !== (DU = this.queued.shift()) && void 0 !== DU ? DU : null
           });
           this.runTimers()
         }
       }
-      setShowing(VV) {
-        this.showing = VV, this.runTimers()
+      setShowing(UU) {
+        this.showing = UU, this.runTimers()
       }
       dispose() {
         this.clearTimers()
       }
       runTimers() {
         this.showing ? this.view.reward && null === this.rewardTimer && (this.rewardTimer = setTimeout((() => {
-          var VV;
-          this.rewardTimer = null, this.mZ({
+          var UU;
+          this.rewardTimer = null, this.MT({
             ...this.view,
-            reward: null !== (VV = this.queued.shift()) && void 0 !== VV ? VV : null
+            reward: null !== (UU = this.queued.shift()) && void 0 !== UU ? UU : null
           }), this.runTimers()
-        }), IV)) : this.clearTimers()
+        }), VU)) : this.clearTimers()
       }
       clearTimers() {
         null !== this.rewardTimer && (clearTimeout(this.rewardTimer), this.rewardTimer = null)
       }
-      mZ(VV) {
-        this.view = VV, pV.j.mZ(fV, VV)
+      MT(UU) {
+        this.view = UU, RU.m.MT(DU, UU)
       }
     }
   },
-  42319: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      makeSmp2ClientGame: () => cV
+  42355: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      makeSmp2ClientGame: () => TU
     });
-    var tV = PV(70);
-    const pV = "smp2FirstSpawn",
-      fV = "smp2Path",
-      IV = "smp2Reward";
-    var SV = PV(1968),
-      gV = PV(4067),
-      jV = PV(3750),
-      ZV = PV(42327);
+    var qU = yU(68);
+    const RU = "smp2FirstSpawn",
+      DU = "smp2Path",
+      VU = "smp2Reward";
+    var kU = yU(2011),
+      MU = yU(4118),
+      ZU = yU(3796),
+      nU = yU(42364);
 
-    function cV() {
-      let VV = !1,
-        XV = !1,
-        cV = "loading",
-        bV = !1;
-      const kV = () => {
-          !VV || XV || bV || "loading" === cV || (XV = !0, (0, SV.d)({
+    function TU() {
+      let UU = !1,
+        oU = !1,
+        TU = "loading",
+        hU = !1;
+      const PU = () => {
+          !UU || oU || hU || "loading" === TU || (oU = !0, (0, kU.e)({
             id: "smp2.first_spawn",
-            value: cV
+            value: TU
           }))
         },
-        LV = new ZV.i;
-      let TV = null;
+        pU = new nU.f;
+      let mU = null;
       return {
         onCreate: () => {
-          PV.e(179).then((() => PV(55507))).then((VV => {
+          yU.e(182).then((() => yU(56197))).then((UU => {
             let {
-              Smp2OnboardingUi: XV
-            } = VV;
-            bV || (TV = (0, jV.U)((0, tV.createElement)(XV, {
-              store: LV
-            })), cV = "cards")
-          })).catch((VV => {
-            bV || (cV = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, gV.e)(VV) ? " (chunk load failed)" : ""), VV))
-          })).finally(kV)
+              Smp2OnboardingUi: oU
+            } = UU;
+            hU || (mU = (0, ZU.T)((0, qU.createElement)(oU, {
+              store: pU
+            })), TU = "cards")
+          })).catch((UU => {
+            hU || (TU = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, MU.e)(UU) ? " (chunk load failed)" : ""), UU))
+          })).finally(PU)
         },
         onClose: () => {
-          var VV;
-          "loading" === cV && (cV = "no_cards"), kV(), bV = !0, null === (VV = TV) || void 0 === VV || VV(), LV.dispose()
+          var UU;
+          "loading" === TU && (TU = "no_cards"), PU(), hU = !0, null === (UU = mU) || void 0 === UU || UU(), pU.dispose()
         },
-        onReceivedMessageFromServer: (XV, PV) => {
-          XV === pV ? (VV = !0, kV()) : XV === fV ? LV.receivePath(PV) : XV === IV && LV.receiveReward(PV)
+        onReceivedMessageFromServer: (oU, yU) => {
+          oU === RU ? (UU = !0, PU()) : oU === DU ? pU.receivePath(yU) : oU === VU && pU.receiveReward(yU)
         }
       }
     }
   },
-  42334: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => fV,
-      f: () => tV,
-      i: () => SV,
-      m: () => IV
+  42370: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => DU,
+      h: () => qU,
+      l: () => kU,
+      p: () => VU
     });
-    const tV = ["starter_path", "portal_first"],
-      pV = "Iron Pickaxe",
-      fV = {
+    const qU = ["starter_path", "portal_first"],
+      RU = "Iron Pickaxe",
+      DU = {
         starter_path: {
           title: "Starter Path",
           steps: [{
@@ -185,10 +185,10 @@ export const modules = {
         }
       };
 
-    function IV(VV) {
-      return "logs" === VV.goal ? VV.amount : 1
+    function VU(UU) {
+      return "logs" === UU.goal ? UU.amount : 1
     }
-    const SV = [{
+    const kU = [{
       title: "Starter Path done!",
       text: "+100 gold. The world is yours.",
       icon: "Gold Coin"
@@ -198,19 +198,19 @@ export const modules = {
       icon: "Wood Pickaxe"
     }, {
       title: "Come back tomorrow",
-      text: `A free ${pV} is waiting for you`,
-      icon: pV
+      text: `A free ${RU} is waiting for you`,
+      icon: RU
     }, {
       title: "Welcome back!",
-      text: `Here's your ${pV}`,
-      icon: pV
+      text: `Here's your ${RU}`,
+      icon: RU
     }, {
       title: "Nice!",
       text: "Keep exploring: the hub's traders buy what you find",
       icon: "Maple Log"
     }];
-    tV.flatMap((VV => [...fV[VV].steps.map((XV => `${VV}:${XV.key}`)), `${VV}:done`]))
+    qU.flatMap((UU => [...DU[UU].steps.map((oU => `${UU}:${oU.key}`)), `${UU}:done`]))
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

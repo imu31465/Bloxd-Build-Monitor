@@ -1,240 +1,240 @@
-export const id = 57;
-export const ids = [57];
+export const id = 58;
+export const ids = [58];
 export const modules = {
-  56369: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      MAX_LAYER_WIDTH: () => ZV,
-      PackTextures: () => sV,
-      deviceMaxLayerWidth: () => cV,
-      layerWidthFor: () => LV,
-      packFileUrl: () => TV,
-      packFilesOf: () => eV,
-      packTerrainSources: () => wV,
-      webgl1GridColumns: () => bV,
-      webgl1LayerWidth: () => kV
+  57038: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      MAX_LAYER_WIDTH: () => nU,
+      PackTextures: () => FU,
+      deviceMaxLayerWidth: () => TU,
+      layerWidthFor: () => pU,
+      packFileUrl: () => mU,
+      packFilesOf: () => KU,
+      packTerrainSources: () => CU,
+      webgl1GridColumns: () => hU,
+      webgl1LayerWidth: () => PU
     });
-    var tV = PV(5650),
-      pV = PV(4261),
-      fV = PV(38941),
-      IV = PV(39111),
-      SV = PV(56372),
-      gV = PV(39108),
-      jV = PV(56378);
-    const ZV = {
+    var qU = yU(5728),
+      RU = yU(4306),
+      DU = yU(38825),
+      VU = yU(39021),
+      kU = yU(57043),
+      MU = yU(39012),
+      ZU = yU(57052);
+    const nU = {
       webgpu: 128,
       webgl: 128,
       webgl1: 64
     };
 
-    function cV(VV) {
-      return (0, pV.e)() || (0, tV.o)() ? Math.min(ZV[VV], 64) : ZV[VV]
+    function TU(UU) {
+      return (0, RU.e)() || (0, qU.j)() ? Math.min(nU[UU], 64) : nU[UU]
     }
 
-    function bV(VV) {
-      const XV = Math.ceil(Math.log2(Math.max(1, VV)));
-      return 2 ** Math.ceil(XV / 2)
+    function hU(UU) {
+      const oU = Math.ceil(Math.log2(Math.max(1, UU)));
+      return 2 ** Math.ceil(oU / 2)
     }
 
-    function kV(VV, XV, PV) {
-      const tV = null !== PV && PV > 0 ? PV : fV.c.limits.MAX_TEXTURE_SIZE;
-      return LV(Math.max(1, Math.floor(tV / bV(XV))), VV)
+    function PU(UU, oU, yU) {
+      const qU = null !== yU && yU > 0 ? yU : DU.d.limits.MAX_TEXTURE_SIZE;
+      return pU(Math.max(1, Math.floor(qU / hU(oU))), UU)
     }
 
-    function LV(VV, XV) {
-      let PV = 1;
-      for (; 2 * PV <= Math.min(VV, XV);) PV *= 2;
-      return PV
+    function pU(UU, oU) {
+      let yU = 1;
+      for (; 2 * yU <= Math.min(UU, oU);) yU *= 2;
+      return yU
     }
 
-    function TV(VV, XV) {
-      return "string" !== typeof VV || "" === VV ? null : "player" === XV || (0, SV.e)(VV) ? VV : null
+    function mU(UU, oU) {
+      return "string" !== typeof UU || "" === UU ? null : "player" === oU || (0, kU.b)(UU) ? UU : null
     }
-    async function wV(VV, XV, tV) {
-      const pV = await PV.e(249).then((() => PV(36663))),
+    async function CU(UU, oU, qU) {
+      const RU = await yU.e(257).then((() => yU(36643))),
         {
-          sheetLayout: fV,
-          sheetWidth: SV
-        } = VV;
-      if (SV > XV) throw new Error(`the pack's atlas is ${SV} px wide, not within ${XV} px`);
-      if (!(fV.length === pV.imagesPerAtlas.length && fV.every(((VV, XV) => VV === pV.imagesPerAtlas[XV])))) {
-        const VV = `the pack's atlas is sheets of ${fV.join(", ")} layers, the built atlas's ${pV.imagesPerAtlas.join(", ")}: run npm run buildAtlas`;
-        if (fV.length < pV.imagesPerAtlas.length) throw new Error(VV);
-        console.warn(VV)
+          sheetLayout: DU,
+          sheetWidth: kU
+        } = UU;
+      if (kU > oU) throw new Error(`the pack's atlas is ${kU} px wide, not within ${oU} px`);
+      if (!(DU.length === RU.imagesPerAtlas.length && DU.every(((UU, oU) => UU === RU.imagesPerAtlas[oU])))) {
+        const UU = `the pack's atlas is sheets of ${DU.join(", ")} layers, the built atlas's ${RU.imagesPerAtlas.join(", ")}: run npm run buildAtlas`;
+        if (DU.length < RU.imagesPerAtlas.length) throw new Error(UU);
+        console.warn(UU)
       }
       return {
         atlasSheets: [],
-        heldUntil: VV.heldUntil,
-        texture: XV => {
-          var PV, fV, SV;
-          return null !== (PV = null !== (fV = null !== (SV = TV(VV.terrain.texture(XV), tV)) && void 0 !== SV ? SV : pV.animatedBlockTextures[XV]) && void 0 !== fV ? fV : pV.rotatedBlockTextures[XV]) && void 0 !== PV ? PV : function(VV, XV, PV) {
-            var tV, pV;
-            const fV = null !== (tV = IV.d[VV]) && void 0 !== tV ? tV : null;
-            return null === fV ? null : null !== (pV = TV(XV.texture(VV), PV)) && void 0 !== pV ? pV : fV
-          }(XV, VV, tV)
+        heldUntil: UU.heldUntil,
+        texture: oU => {
+          var yU, DU, kU;
+          return null !== (yU = null !== (DU = null !== (kU = mU(UU.terrain.texture(oU), qU)) && void 0 !== kU ? kU : RU.animatedBlockTextures[oU]) && void 0 !== DU ? DU : RU.rotatedBlockTextures[oU]) && void 0 !== yU ? yU : function(UU, oU, yU) {
+            var qU, RU;
+            const DU = null !== (qU = VU.e[UU]) && void 0 !== qU ? qU : null;
+            return null === DU ? null : null !== (RU = mU(oU.texture(UU), yU)) && void 0 !== RU ? RU : DU
+          }(oU, UU, qU)
         },
-        decoded: XV => {
-          const PV = (0, gV.k)(XV);
-          return null === PV ? null : (async XV => {
-            const PV = VV.sheetPixels.at(XV);
-            if (PV) {
-              VV.sheetPixels[XV] = null;
-              const tV = SV > 0 ? PV.byteLength / (4 * SV) : 0;
+        decoded: oU => {
+          const yU = (0, MU.l)(oU);
+          return null === yU ? null : (async oU => {
+            const yU = UU.sheetPixels.at(oU);
+            if (yU) {
+              UU.sheetPixels[oU] = null;
+              const qU = kU > 0 ? yU.byteLength / (4 * kU) : 0;
               return {
-                width: SV,
-                height: tV,
-                pixels: new Uint8Array(PV.buffer, PV.byteOffset, PV.byteLength)
+                width: kU,
+                height: qU,
+                pixels: new Uint8Array(yU.buffer, yU.byteOffset, yU.byteLength)
               }
             }
-            const pV = VV.terrain.atlasSheets.at(XV);
-            if (void 0 === pV) throw new Error(`the pack has no atlas sheet ${XV}`);
-            const fV = TV(pV, tV);
-            if (null === fV) throw new Error(`the pack's atlas sheet ${XV} isn't a pack file`);
-            return (0, gV.s)(fV)
-          })(PV)
+            const RU = UU.terrain.atlasSheets.at(oU);
+            if (void 0 === RU) throw new Error(`the pack has no atlas sheet ${oU}`);
+            const DU = mU(RU, qU);
+            if (null === DU) throw new Error(`the pack's atlas sheet ${oU} isn't a pack file`);
+            return (0, MU.q)(DU)
+          })(yU)
         }
       }
     }
-    const nV = new WeakMap;
+    const wU = new WeakMap;
 
-    function eV(VV, XV) {
-      if (null === VV) return null;
-      let PV = nV.get(VV);
-      void 0 === PV && (PV = {}, nV.set(VV, PV));
-      const tV = PV[XV];
-      if (void 0 !== tV) return tV;
+    function KU(UU, oU) {
+      if (null === UU) return null;
+      let yU = wU.get(UU);
+      void 0 === yU && (yU = {}, wU.set(UU, yU));
+      const qU = yU[oU];
+      if (void 0 !== qU) return qU;
       const {
-        armourAtlasUrl: pV,
-        texture: fV,
-        model: IV
-      } = VV, SV = {
-        armourAtlasUrl: () => TV(pV, XV),
-        textureUrl: VV => TV(fV(VV), XV),
-        modelUrl: VV => TV(IV(VV), XV)
+        armourAtlasUrl: RU,
+        texture: DU,
+        model: VU
+      } = UU, kU = {
+        armourAtlasUrl: () => mU(RU, oU),
+        textureUrl: UU => mU(DU(UU), oU),
+        modelUrl: UU => mU(VU(UU), oU)
       };
-      return PV[XV] = SV, SV
+      return yU[oU] = kU, kU
     }
-    class sV {
-      constructor(VV) {
-        this.host = VV, this.assets = null, this.owner = "player", this.latest = 0, this.swapping = 0, this.ended = !1, this.maxWidth = null
+    class FU {
+      constructor(UU) {
+        this.host = UU, this.assets = null, this.owner = "player", this.latest = 0, this.swapping = 0, this.ended = !1, this.maxWidth = null
       }
       maxLayerWidth() {
-        return this.maxWidth ??= (async (VV, XV, tV) => {
+        return this.maxWidth ??= (async (UU, oU, qU) => {
           const {
-            backend: pV
-          } = this.host, fV = cV(pV);
-          if ("webgl1" !== pV) return fV;
-          const [IV, SV] = await Promise.all([PV.e(249).then((() => PV(36663))), null !== (VV = null === (XV = (tV = this.host).maxTextureSize) || void 0 === XV ? void 0 : XV.call(tV)) && void 0 !== VV ? VV : null]);
-          return kV(fV, IV.imagesPerAtlas.length * Math.max(0, ...IV.imagesPerAtlas), SV)
-        })().catch((VV => {
-          throw this.maxWidth = null, VV
+            backend: RU
+          } = this.host, DU = TU(RU);
+          if ("webgl1" !== RU) return DU;
+          const [VU, kU] = await Promise.all([yU.e(257).then((() => yU(36643))), null !== (UU = null === (oU = (qU = this.host).maxTextureSize) || void 0 === oU ? void 0 : oU.call(qU)) && void 0 !== UU ? UU : null]);
+          return PU(DU, VU.imagesPerAtlas.length * Math.max(0, ...VU.imagesPerAtlas), kU)
+        })().catch((UU => {
+          throw this.maxWidth = null, UU
         })), this.maxWidth
       }
       files() {
-        return eV(this.assets, this.owner)
+        return KU(this.assets, this.owner)
       }
       start() {
-        let VV = null;
-        const XV = this.host.feed.subscribe((XV => {
-          const PV = ++this.latest,
-            tV = null !== XV.gameSource ? "game" : null !== VV && null !== VV.gameSource ? "join" : "page";
-          VV = XV, this.host.settling(), this.assetsFor(XV).then((VV => this.apply(PV, VV, XV, tV).catch((VV => {
-            this.host.warn("the texture pack landed, but reloading what it overrides failed", VV)
-          }))), (VV => {
-            this.host.warn("the texture pack's atlas couldn't be generated: the textures in stay", VV), this.settled(PV, XV, null, {
-              error: VV,
-              source: tV
+        let UU = null;
+        const oU = this.host.feed.subscribe((oU => {
+          const yU = ++this.latest,
+            qU = null !== oU.gameSource ? "game" : null !== UU && null !== UU.gameSource ? "join" : "page";
+          UU = oU, this.host.settling(), this.assetsFor(oU).then((UU => this.apply(yU, UU, oU, qU).catch((UU => {
+            this.host.warn("the texture pack landed, but reloading what it overrides failed", UU)
+          }))), (UU => {
+            this.host.warn("the texture pack's atlas couldn't be generated: the textures in stay", UU), this.settled(yU, oU, null, {
+              error: UU,
+              source: qU
             })
           }))
         }));
         return () => {
-          XV(), this.latest++, this.ended = !0
+          oU(), this.latest++, this.ended = !0
         }
       }
-      async apply(VV, XV, PV, tV) {
+      async apply(UU, oU, yU, qU) {
         const {
-          host: pV
+          host: RU
         } = this;
-        if (VV !== this.latest || pV.stopped()) return;
-        const fV = (0, SV.m)(PV);
-        if (this.texturesIn(XV, fV) && 0 === this.swapping) return void this.settled(VV, PV, eV(XV, fV));
-        let IV;
+        if (UU !== this.latest || RU.stopped()) return;
+        const DU = (0, kU.h)(yU);
+        if (this.texturesIn(oU, DU) && 0 === this.swapping) return void this.settled(UU, yU, KU(oU, DU));
+        let VU;
         this.swapping++;
-        let jV = null;
+        let ZU = null;
         try {
-          IV = await pV.terrain.swap((VV => {
-            var XV;
-            pV.warn(`texture pack texture ${null!==(XV=VV.name)&&void 0!==XV?XV:"(all)"} failed`, VV.error), null !== VV.name && null === (0, gV.k)(VV.name) || (jV = VV.error)
-          }), (async () => pV.sourcesOf ? pV.sourcesOf(XV) : null === XV ? (0, gV.o)() : wV(XV, await this.maxLayerWidth(), fV)), {
-            wholeAtlas: null !== XV,
-            wanted: () => VV === this.latest
+          VU = await RU.terrain.swap((UU => {
+            var oU;
+            RU.warn(`texture pack texture ${null!==(oU=UU.name)&&void 0!==oU?oU:"(all)"} failed`, UU.error), null !== UU.name && null === (0, MU.l)(UU.name) || (ZU = UU.error)
+          }), (async () => RU.sourcesOf ? RU.sourcesOf(oU) : null === oU ? (0, MU.m)() : CU(oU, await this.maxLayerWidth(), DU)), {
+            wholeAtlas: null !== oU,
+            wanted: () => UU === this.latest
           })
-        } catch (ZV) {
-          return pV.warn("the texture pack's swap failed: the textures in stay", ZV), void this.settled(VV, PV, null, {
-            error: ZV,
-            source: tV
+        } catch (nU) {
+          return RU.warn("the texture pack's swap failed: the textures in stay", nU), void this.settled(UU, yU, null, {
+            error: nU,
+            source: qU
           })
         } finally {
           this.swapping--
         }
-        if (!0 !== IV || this.ended) this.settled(VV, PV, null, {
-          error: jV,
-          source: tV
+        if (!0 !== VU || this.ended) this.settled(UU, yU, null, {
+          error: ZU,
+          source: qU
         });
         else {
-          pV.landed(), this.assets = XV, this.owner = fV;
+          RU.landed(), this.assets = oU, this.owner = DU;
           try {
-            pV.packSwapped()
+            RU.packSwapped()
           } finally {
-            this.settled(VV, PV, this.files())
+            this.settled(UU, yU, this.files())
           }
         }
       }
-      async assetsFor(VV) {
-        var XV;
-        return (null !== (XV = this.host.assetsOf) && void 0 !== XV ? XV : jV.l)(VV, await this.maxLayerWidth())
+      async assetsFor(UU) {
+        var oU;
+        return (null !== (oU = this.host.assetsOf) && void 0 !== oU ? oU : ZU.j)(UU, await this.maxLayerWidth())
       }
-      texturesIn(VV, XV) {
-        return VV === this.assets && (null === VV || XV === this.owner)
+      texturesIn(UU, oU) {
+        return UU === this.assets && (null === UU || oU === this.owner)
       }
-      settled(VV, XV, PV) {
-        let tV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        VV !== this.latest || this.ended || this.host.stopped() || this.host.settled(XV, PV, tV)
+      settled(UU, oU, yU) {
+        let qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+        UU !== this.latest || this.ended || this.host.stopped() || this.host.settled(oU, yU, qU)
       }
     }
   },
-  56384: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      followPagePackFiles: () => fV
+  57055: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      followPagePackFiles: () => DU
     });
-    var tV = PV(56369),
-      pV = PV(56378);
+    var qU = yU(57038),
+      RU = yU(57052);
 
-    function fV(VV, XV, PV, fV, IV) {
-      let SV, gV = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : VV => (0, pV.l)(VV, (0, tV.deviceMaxLayerWidth)(PV)),
-        jV = 0,
-        ZV = null;
-      const cV = () => {
-          if (null === ZV || null !== ZV.gameSource && !XV.showsPage()) return;
-          const PV = null === ZV.gameSource ? ZV : VV.playerState();
-          if (PV.pack === SV) return;
-          SV = PV.pack;
-          const pV = ++jV;
-          gV(PV).then((VV => {
-            pV === jV && fV((0, tV.packFilesOf)(VV, "player"))
-          }), (VV => {
-            pV === jV && (SV = void 0), IV("the texture pack's files couldn't be had for the previews: the files in stay", VV)
+    function DU(UU, oU, yU, DU, VU) {
+      let kU, MU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : UU => (0, RU.j)(UU, (0, qU.deviceMaxLayerWidth)(yU)),
+        ZU = 0,
+        nU = null;
+      const TU = () => {
+          if (null === nU || null !== nU.gameSource && !oU.showsPage()) return;
+          const yU = null === nU.gameSource ? nU : UU.playerState();
+          if (yU.pack === kU) return;
+          kU = yU.pack;
+          const RU = ++ZU;
+          MU(yU).then((UU => {
+            RU === ZU && DU((0, qU.packFilesOf)(UU, "player"))
+          }), (UU => {
+            RU === ZU && (kU = void 0), VU("the texture pack's files couldn't be had for the previews: the files in stay", UU)
           }))
         },
-        bV = VV.subscribe((VV => {
-          ZV = VV, cV()
+        hU = UU.subscribe((UU => {
+          nU = UU, TU()
         })),
-        kV = VV.onPlayerPackChange(cV),
-        LV = XV.onPageShown(cV);
+        PU = UU.onPlayerPackChange(TU),
+        pU = oU.onPageShown(TU);
       return () => {
-        bV(), kV(), LV(), jV++
+        hU(), PU(), pU(), ZU++
       }
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

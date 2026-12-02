@@ -1,291 +1,291 @@
-export const id = 56;
-export const ids = [56, 247];
+export const id = 57;
+export const ids = [57, 255];
 export const modules = {
-  36653: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      packDisplayName: () => TV,
-      packModelMessage: () => wV,
-      packModelSummary: () => eV,
-      refusedPackModels: () => nV
+  36626: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      packDisplayName: () => mU,
+      packModelMessage: () => CU,
+      packModelSummary: () => KU,
+      refusedPackModels: () => wU
     });
-    var tV = PV(36655),
-      pV = PV(36659);
-    const fV = "DRACO",
-      IV = 0,
-      SV = 1,
-      gV = 0,
-      jV = 1,
-      ZV = 32768;
+    var qU = yU(36631),
+      RU = yU(36635);
+    const DU = "DRACO",
+      VU = 0,
+      kU = 1,
+      MU = 0,
+      ZU = 1,
+      nU = 32768;
 
-    function cV(VV) {
-      const XV = new DataView(VV.buffer, VV.byteOffset, VV.byteLength);
-      let PV = 0;
-      const tV = () => {
-          if (PV >= VV.byteLength) throw new RangeError("past the stream");
-          return VV[PV++]
+    function TU(UU) {
+      const oU = new DataView(UU.buffer, UU.byteOffset, UU.byteLength);
+      let yU = 0;
+      const qU = () => {
+          if (yU >= UU.byteLength) throw new RangeError("past the stream");
+          return UU[yU++]
         },
-        pV = () => {
-          if (PV + 4 > VV.byteLength) throw new RangeError("past the stream");
-          const tV = XV.getUint32(PV, !0);
-          return PV += 4, tV
+        RU = () => {
+          if (yU + 4 > UU.byteLength) throw new RangeError("past the stream");
+          const qU = oU.getUint32(yU, !0);
+          return yU += 4, qU
         },
-        cV = () => {
-          let VV = 0;
-          for (let XV = 0; XV < 35; XV += 7) {
-            const PV = tV();
-            if (VV += (127 & PV) * 2 ** XV, 0 === (128 & PV)) return VV
+        TU = () => {
+          let UU = 0;
+          for (let oU = 0; oU < 35; oU += 7) {
+            const yU = qU();
+            if (UU += (127 & yU) * 2 ** oU, 0 === (128 & yU)) return UU
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let VV = 0; VV < fV.length; VV++)
-          if (tV() !== fV.charCodeAt(VV)) return null;
-        const XV = tV(),
-          bV = tV(),
-          kV = tV(),
-          LV = tV(),
-          TV = tV() | tV() << 8;
-        if (2 !== XV) return null;
-        0 !== (TV & ZV) && function(VV, XV, PV) {
-          const tV = () => {
-              XV(PV())
+        for (let UU = 0; UU < DU.length; UU++)
+          if (qU() !== DU.charCodeAt(UU)) return null;
+        const oU = qU(),
+          hU = qU(),
+          PU = qU(),
+          pU = qU(),
+          mU = qU() | qU() << 8;
+        if (2 !== oU) return null;
+        0 !== (mU & nU) && function(UU, oU, yU) {
+          const qU = () => {
+              oU(yU())
             },
-            pV = () => {
-              let PV = 1,
-                pV = !0;
-              for (; PV > 0;) {
-                PV--, pV || tV(), pV = !1;
-                const fV = VV();
-                for (let PV = 0; PV < fV; PV++) tV(), XV(VV());
-                PV += VV()
+            RU = () => {
+              let yU = 1,
+                RU = !0;
+              for (; yU > 0;) {
+                yU--, RU || qU(), RU = !1;
+                const DU = UU();
+                for (let yU = 0; yU < DU; yU++) qU(), oU(UU());
+                yU += UU()
               }
             },
-            fV = VV();
-          for (let IV = 0; IV < fV; IV++) VV(), pV();
-          pV()
-        }(cV, (XV => {
-          if (PV + XV > VV.byteLength) throw new RangeError("past the stream");
-          PV += XV
-        }), tV);
-        const wV = bV < 2 ? pV : cV;
-        if (kV === IV) return {
+            DU = UU();
+          for (let VU = 0; VU < DU; VU++) UU(), RU();
+          RU()
+        }(TU, (oU => {
+          if (yU + oU > UU.byteLength) throw new RangeError("past the stream");
+          yU += oU
+        }), qU);
+        const CU = hU < 2 ? RU : TU;
+        if (PU === VU) return {
           faces: 0,
-          vertices: pV(),
-          minor: bV
+          vertices: RU(),
+          minor: hU
         };
-        if (kV !== SV) return null;
-        if (LV === gV) {
+        if (PU !== kU) return null;
+        if (pU === MU) {
           return {
-            faces: wV(),
-            vertices: wV(),
-            minor: bV
+            faces: CU(),
+            vertices: CU(),
+            minor: hU
           }
         }
-        if (LV !== jV) return null;
-        tV(), bV < 2 && cV();
-        const nV = cV();
+        if (pU !== ZU) return null;
+        qU(), hU < 2 && TU();
+        const wU = TU();
         return {
-          faces: cV(),
-          vertices: nV,
-          minor: bV
+          faces: TU(),
+          vertices: wU,
+          minor: hU
         }
       } catch {
         return null
       }
     }
 
-    function bV(VV, XV, PV) {
-      var tV, pV;
-      if (null === (tV = null === (pV = VV.extensionsUsed) || void 0 === pV ? void 0 : pV.includes("KHR_draco_mesh_compression")) || void 0 === tV || !tV) return null;
-      for (const TV of null !== (fV = VV.meshes) && void 0 !== fV ? fV : []) {
-        var fV;
-        for (const tV of TV.primitives) {
-          var IV, SV, gV, jV, ZV, bV;
-          const pV = null === (IV = tV.extensions) || void 0 === IV ? void 0 : IV.KHR_draco_mesh_compression;
-          if ("object" !== typeof pV || null === pV) continue;
-          const fV = null === (SV = VV.bufferViews) || void 0 === SV ? void 0 : SV[pV.bufferView];
-          if (null === XV || void 0 === fV) return kV;
-          const TV = null !== (gV = fV.byteOffset) && void 0 !== gV ? gV : 0,
-            wV = cV(XV.subarray(TV, TV + fV.byteLength));
-          if (null === wV && !PV) continue;
-          const nV = null !== (jV = VV.accessors) && void 0 !== jV ? jV : [],
-            eV = null === (ZV = nV[tV.attributes.POSITION]) || void 0 === ZV ? void 0 : ZV.count,
-            sV = void 0 === tV.indices ? 0 : null === (bV = nV[tV.indices]) || void 0 === bV ? void 0 : bV.count;
-          if (null === wV || void 0 === eV || void 0 === sV || 3 * wV.faces !== sV || wV.vertices > eV) return kV;
-          if (PV && wV.minor < 2) return LV
+    function hU(UU, oU, yU) {
+      var qU, RU;
+      if (null === (qU = null === (RU = UU.extensionsUsed) || void 0 === RU ? void 0 : RU.includes("KHR_draco_mesh_compression")) || void 0 === qU || !qU) return null;
+      for (const mU of null !== (DU = UU.meshes) && void 0 !== DU ? DU : []) {
+        var DU;
+        for (const qU of mU.primitives) {
+          var VU, kU, MU, ZU, nU, hU;
+          const RU = null === (VU = qU.extensions) || void 0 === VU ? void 0 : VU.KHR_draco_mesh_compression;
+          if ("object" !== typeof RU || null === RU) continue;
+          const DU = null === (kU = UU.bufferViews) || void 0 === kU ? void 0 : kU[RU.bufferView];
+          if (null === oU || void 0 === DU) return PU;
+          const mU = null !== (MU = DU.byteOffset) && void 0 !== MU ? MU : 0,
+            CU = TU(oU.subarray(mU, mU + DU.byteLength));
+          if (null === CU && !yU) continue;
+          const wU = null !== (ZU = UU.accessors) && void 0 !== ZU ? ZU : [],
+            KU = null === (nU = wU[qU.attributes.POSITION]) || void 0 === nU ? void 0 : nU.count,
+            FU = void 0 === qU.indices ? 0 : null === (hU = wU[qU.indices]) || void 0 === hU ? void 0 : hU.count;
+          if (null === CU || void 0 === KU || void 0 === FU || 3 * CU.faces !== FU || CU.vertices > KU) return PU;
+          if (yU && CU.minor < 2) return pU
         }
       }
       return null
     }
-    const kV = "has a Draco stream whose counts don't match its accessors",
-      LV = "has a Draco stream too old to decode: export it again";
+    const PU = "has a Draco stream whose counts don't match its accessors",
+      pU = "has a Draco stream too old to decode: export it again";
 
-    function TV(VV) {
-      var XV;
-      return null !== (XV = VV.name) && void 0 !== XV ? XV : VV.fromFolderName || VV.id
+    function mU(UU) {
+      var oU;
+      return null !== (oU = UU.name) && void 0 !== oU ? oU : UU.fromFolderName || UU.id
     }
 
-    function wV(VV, XV, PV) {
-      return `Texture pack "${VV}": model "${XV}" was not loaded because it ${PV}. The default model is used instead.`
+    function CU(UU, oU, yU) {
+      return `Texture pack "${UU}": model "${oU}" was not loaded because it ${yU}. The default model is used instead.`
     }
 
-    function nV(VV, XV, PV) {
+    function wU(UU, oU, yU) {
       let {
-        strictDraco: fV = !1
+        strictDraco: DU = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const IV = {};
-      for (const [SV, gV] of Object.entries(XV)) {
-        let XV;
-        if (gV.startsWith("data:")) try {
-          const VV = new Uint8Array((0, pV.r)(gV));
-          if (XV = (0, tV.d)(VV), null === XV) {
+      const VU = {};
+      for (const [kU, MU] of Object.entries(oU)) {
+        let oU;
+        if (MU.startsWith("data:")) try {
+          const UU = new Uint8Array((0, RU.y)(MU));
+          if (oU = (0, qU.b)(UU), null === oU) {
             const {
-              json: PV,
-              bin: tV
-            } = (0, pV.B)(VV);
-            XV = bV(PV, tV, fV)
+              json: yU,
+              bin: qU
+            } = (0, RU.J)(UU);
+            oU = hU(yU, qU, DU)
           }
         } catch {
-          XV = "is not a binary glTF 2.0 file"
-        } else XV = "loads data from outside the file";
-        XV && (IV[SV] = XV, PV && console.warn(wV(VV, SV, XV)))
+          oU = "is not a binary glTF 2.0 file"
+        } else oU = "loads data from outside the file";
+        oU && (VU[kU] = oU, yU && console.warn(CU(UU, kU, oU)))
       }
-      return IV
+      return VU
     }
 
-    function eV(VV, XV) {
-      const PV = Object.keys(XV);
-      if (0 === PV.length) return null;
-      if (1 === PV.length) return wV(VV, PV[0], XV[PV[0]]);
-      const tV = PV.map((VV => `"${VV}" ${XV[VV]}`)).join("; ");
-      return `Texture pack "${VV}": ${PV.length} models were not loaded (${tV}). The default models are used instead.`
+    function KU(UU, oU) {
+      const yU = Object.keys(oU);
+      if (0 === yU.length) return null;
+      if (1 === yU.length) return CU(UU, yU[0], oU[yU[0]]);
+      const qU = yU.map((UU => `"${UU}" ${oU[UU]}`)).join("; ");
+      return `Texture pack "${UU}": ${yU.length} models were not loaded (${qU}). The default models are used instead.`
     }
   },
-  66068: (VV, XV, PV) => {
-    PV.d(XV, {
-      packAssets: () => nV
+  66978: (UU, oU, yU) => {
+    yU.d(oU, {
+      packAssets: () => wU
     });
-    var tV = PV(2637),
-      pV = PV(2625),
-      fV = PV(36653),
-      IV = PV(5037),
-      SV = PV(5060);
+    var qU = yU(2720),
+      RU = yU(2708),
+      DU = yU(36626),
+      VU = yU(5055),
+      kU = yU(5093);
 
-    function gV(VV, XV, PV, tV) {
-      const pV = `${(0,IV.d)(VV,XV)}|sheets${PV}`;
-      return tV === SV.b ? pV : `${pV}|layers${tV}`
+    function MU(UU, oU, yU, qU) {
+      const RU = `${(0,VU.c)(UU,oU)}|sheets${yU}`;
+      return qU === kU.e ? RU : `${RU}|layers${qU}`
     }
-    var jV = PV(5065),
-      ZV = PV(5011),
-      cV = PV(5002),
-      bV = PV(5043);
-    var kV = PV(56372);
-    const LV = 256;
-    let TV = null,
-      wV = null;
+    var ZU = yU(5096),
+      nU = yU(5025),
+      TU = yU(5016),
+      hU = yU(5064);
+    var PU = yU(57043);
+    const pU = 256;
+    let mU = null,
+      CU = null;
 
-    function nV(VV) {
-      var XV;
-      let PV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : SV.b;
-      if ((null === (XV = TV) || void 0 === XV ? void 0 : XV.pack) === VV.pack && TV.maxLayerWidth === PV) return TV.assets;
-      const nV = (0, kV.h)(VV.pack, (0, kV.m)(VV));
-      if (null === nV || !(0, pV.f)(nV)) return Promise.resolve(null);
-      const sV = async function(VV, XV, PV) {
-        var kV;
-        const TV = null !== (kV = VV.textureOverrides) && void 0 !== kV ? kV : {},
+    function wU(UU) {
+      var oU;
+      let yU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kU.e;
+      if ((null === (oU = mU) || void 0 === oU ? void 0 : oU.pack) === UU.pack && mU.maxLayerWidth === yU) return mU.assets;
+      const wU = (0, PU.c)(UU.pack, (0, PU.h)(UU));
+      if (null === wU || !(0, RU.h)(wU)) return Promise.resolve(null);
+      const FU = async function(UU, oU, yU) {
+        var PU;
+        const mU = null !== (PU = UU.textureOverrides) && void 0 !== PU ? PU : {},
           {
-            id: nV,
-            version: sV
-          } = VV.metaData,
-          YV = XV && nV !== tV.o.CUSTOM,
-          UV = {};
-        YV && (wV = UV);
-        let CV, lV, EV = YV ? await async function(VV, XV, PV, tV) {
-          const pV = gV(VV, XV, PV, SV.b),
-            fV = gV(VV, XV, PV, tV),
-            jV = await (0, IV.h)((VV => VV === pV || VV === fV));
-          return null !== jV && (tV === SV.b || jV.blockAtlasWidth <= tV) ? jV : null
-        }(nV, sV, LV, PV): null;
-        if (null === EV) {
+            id: wU,
+            version: FU
+          } = UU.metaData,
+          eU = oU && wU !== qU.r.CUSTOM,
+          lU = {};
+        eU && (CU = lU);
+        let sU, rU, aU = eU ? await async function(UU, oU, yU, qU) {
+          const RU = MU(UU, oU, yU, kU.e),
+            DU = MU(UU, oU, yU, qU),
+            ZU = await (0, VU.j)((UU => UU === RU || UU === DU));
+          return null !== ZU && (qU === kU.e || ZU.blockAtlasWidth <= qU) ? ZU : null
+        }(wU, FU, pU, yU): null;
+        if (null === aU) {
           const {
-            blockMetadata: VV,
-            getDefaultTexture: XV,
-            textureNameToIndex: fV
-          } = await (0, pV.k)(), SV = (0, ZV.d)(VV, ((VV, PV) => ({
-            url: eV(TV, XV, VV, "block" === PV ? cV.h.BLOCK : cV.h.ITEM)
-          }))), jV = await
-          function(VV, XV, PV, tV, pV, fV) {
-            return (0, bV.d)((IV => IV.WasmTextureWorker.generateRequired(VV, XV, PV, tV, pV, fV)))
-          }(VV, fV, SV, nV === tV.b, PV, LV), kV = jV.assets;
-          EV = {
-            ...kV,
+            blockMetadata: UU,
+            getDefaultTexture: oU,
+            textureNameToIndex: DU
+          } = await (0, RU.k)(), kU = (0, nU.d)(UU, ((UU, yU) => ({
+            url: KU(mU, oU, UU, "block" === yU ? TU.i.BLOCK : TU.i.ITEM)
+          }))), ZU = await
+          function(UU, oU, yU, qU, RU, DU) {
+            return (0, hU.c)((VU => VU.WasmTextureWorker.generateRequired(UU, oU, yU, qU, RU, DU)))
+          }(UU, DU, kU, wU === qU.c, yU, pU), PU = ZU.assets;
+          aU = {
+            ...PU,
             averageColors: {}
-          }, CV = jV.averageColors(), YV && (lV = CV.then((async VV => {
-            null !== VV && wV === UV && await
-            function(VV, XV, PV, tV, pV) {
-              return (0, IV.j)(gV(VV, XV, tV, pV), PV)
-            }(nV, sV, {
-              ...kV,
-              averageColors: VV
-            }, LV, jV.layerCap)
+          }, sU = ZU.averageColors(), eU && (rU = sU.then((async UU => {
+            null !== UU && CU === lU && await
+            function(UU, oU, yU, qU, RU) {
+              return (0, VU.n)(MU(UU, oU, qU, RU), yU)
+            }(wU, FU, {
+              ...PU,
+              averageColors: UU
+            }, pU, ZU.layerCap)
           })))
         }
-        return function(VV, XV) {
-          var PV, tV;
-          let pV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((SV = VV.averageColors, 0 === Object.keys(null !== SV && void 0 !== SV ? SV : {}).length ? null : VV.averageColors)),
-            IV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
-          var SV;
-          const gV = null !== (PV = XV.textureOverrides) && void 0 !== PV ? PV : {},
-            ZV = null !== (tV = XV.modelOverrides) && void 0 !== tV ? tV : {},
-            cV = 0 === Object.keys(ZV).length ? {} : (0, fV.refusedPackModels)((0, fV.packDisplayName)(XV.metaData), ZV, !0, {
+        return function(UU, oU) {
+          var yU, qU;
+          let RU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((kU = UU.averageColors, 0 === Object.keys(null !== kU && void 0 !== kU ? kU : {}).length ? null : UU.averageColors)),
+            VU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
+          var kU;
+          const MU = null !== (yU = oU.textureOverrides) && void 0 !== yU ? yU : {},
+            nU = null !== (qU = oU.modelOverrides) && void 0 !== qU ? qU : {},
+            TU = 0 === Object.keys(nU).length ? {} : (0, DU.refusedPackModels)((0, DU.packDisplayName)(oU.metaData), nU, !0, {
               strictDraco: !0
             }),
             {
-              animatedBlockTextures: bV,
-              rotatedBlockTextures: kV
-            } = VV,
-            LV = VV => {
-              var XV, PV;
-              return null !== (XV = null !== (PV = bV[VV]) && void 0 !== PV ? PV : kV[VV]) && void 0 !== XV ? XV : null
+              animatedBlockTextures: hU,
+              rotatedBlockTextures: PU
+            } = UU,
+            pU = UU => {
+              var oU, yU;
+              return null !== (oU = null !== (yU = hU[UU]) && void 0 !== yU ? yU : PU[UU]) && void 0 !== oU ? oU : null
             };
           return {
             terrain: {
-              atlasSheets: VV.blockAtlasArr,
-              texture: LV
+              atlasSheets: UU.blockAtlasArr,
+              texture: pU
             },
-            sheetPixels: [...VV.blockAtlasPixels],
-            heldUntil: IV,
-            sheetLayout: VV.imagesPerAtlas,
-            sheetWidth: VV.blockAtlasWidth,
-            armourAtlasUrl: VV.armourAtlas,
-            texture: VV => {
-              var XV, PV;
-              return null !== (XV = null !== (PV = LV(VV)) && void 0 !== PV ? PV : (0, jV.e)(gV, VV)) && void 0 !== XV ? XV : null
+            sheetPixels: [...UU.blockAtlasPixels],
+            heldUntil: VU,
+            sheetLayout: UU.imagesPerAtlas,
+            sheetWidth: UU.blockAtlasWidth,
+            armourAtlasUrl: UU.armourAtlas,
+            texture: UU => {
+              var oU, yU;
+              return null !== (oU = null !== (yU = pU(UU)) && void 0 !== yU ? yU : (0, ZU.d)(MU, UU)) && void 0 !== oU ? oU : null
             },
-            model: VV => void 0 === cV[VV] && ZV[VV] || null,
-            averageColours: pV
+            model: UU => void 0 === TU[UU] && nU[UU] || null,
+            averageColours: RU
           }
-        }(EV, VV, CV, lV)
-      }(nV, null === VV.gameSource, PV), YV = {
-        pack: VV.pack,
-        maxLayerWidth: PV,
-        assets: sV
+        }(aU, UU, sU, rU)
+      }(wU, null === UU.gameSource, yU), eU = {
+        pack: UU.pack,
+        maxLayerWidth: yU,
+        assets: FU
       };
-      return TV = YV, sV.catch((() => {
-        TV === YV && (TV = null)
-      })), sV
+      return mU = eU, FU.catch((() => {
+        mU === eU && (mU = null)
+      })), FU
     }
 
-    function eV(VV, XV, tV, pV) {
-      const fV = (0, jV.e)(VV, tV);
-      if (fV) return fV;
+    function KU(UU, oU, qU, RU) {
+      const DU = (0, ZU.d)(UU, qU);
+      if (DU) return DU;
       try {
-        return XV(tV, pV).url
+        return oU(qU, RU).url
       } catch {
-        return PV(5121)
+        return yU(5157)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

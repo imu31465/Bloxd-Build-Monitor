@@ -1,78 +1,175 @@
 export const id = 300;
 export const ids = [300];
 export const modules = {
-  43135: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      playDocsSound: () => gV
+  55765: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      PostMatchWinners: () => pU
     });
-    var tV = PV(6303),
-      pV = PV(39215),
-      fV = PV(1351),
-      IV = PV(39218);
-    const SV = new Map;
+    var qU = yU(68),
+      RU = yU(1350),
+      DU = yU.n(RU),
+      VU = yU(36501),
+      kU = yU(55768),
+      MU = yU(55772),
+      ZU = yU(2385),
+      nU = yU(39561),
+      TU = yU(39568),
+      hU = yU(1548);
 
-    function gV(VV, XV, PV, gV, jV) {
-      let ZV, cV = 0;
-      if (XV) ZV = new tV.Howl({
-        src: [`${fV.clientSideServerUrls.staticUrl}/sounds/music/${VV}.mp3`],
-        html5: !0,
-        volume: PV
-      });
-      else {
-        const XV = (0, pV.y)(VV);
-        cV = XV.ms / 1e3, ZV = SV.get(VV), ZV || (ZV = new tV.Howl({
-          src: [...XV.src],
-          volume: 1
-        }), SV.set(VV, ZV))
-      }
-      const bV = XV ? ZV.play() : ZV.play(IV.e);
-      ZV.volume(PV, bV), gV > 0 && ZV.seek(gV, bV);
-      const kV = () => {
-        const VV = ZV.duration();
-        return XV || VV > 0 ? VV : cV
-      };
-      let LV = !1;
-      const TV = VV => {
-          LV || (LV = !0, ZV.off("play", wV, bV), ZV.off("end", nV, bV), ZV.off("loaderror", sV), ZV.off("playerror", eV, bV), XV && ZV.unload(), jV.onEnd(VV))
+    function PU(UU) {
+      return VU.f.openMobLineup(UU)
+    }
+    const pU = (0, qU.memo)((function(UU) {
+      var oU, yU;
+      let {
+        view: RU
+      } = UU;
+      const VU = (0, ZU.i)("players"),
+        pU = (0, qU.useRef)(null),
+        mU = RU.winners.slice(0, (0, nU.l)(RU)),
+        CU = RU.winners.length - mU.length,
+        wU = (0, qU.useMemo)((() => mU.map((UU => ({
+          cosmetics: (0, nU.e)(UU, VU.byId),
+          size: 1.15,
+          sG: null,
+          animation: kU.g
+        })))), [RU.CT]),
+        KU = (0, qU.useMemo)((() => ({
+          figures: wU,
+          shown: wU.map((() => !0))
+        })), [wU]);
+      return (0, MU.c)(pU, PU, KU), (0, hU.jsxs)("div", {
+        className: "PostMatchWinners",
+        style: {
+          "--figures": mU.length,
+          "--teamColour": null !== (oU = null === (yU = mU[0]) || void 0 === yU ? void 0 : yU.colour) && void 0 !== oU ? oU : void 0
         },
-        wV = () => {
-          jV.onPlay(kV())
-        },
-        nV = () => {
-          TV(!1)
-        },
-        eV = (XV, PV) => {
-          console.error(`Could not play docs sound ${VV}`, PV), TV(!0)
-        },
-        sV = (PV, tV) => {
-          XV || SV.get(VV) !== ZV || (SV.delete(VV), ZV.unload()), eV(PV, tV)
-        };
-      return ZV.on("play", wV, bV), ZV.once("end", nV, bV), ZV.once("loaderror", sV), ZV.once("playerror", eV, bV), {
-        pause: () => {
-          ZV.pause(bV)
-        },
-        resume: () => {
-          ZV.play(bV)
-        },
-        seek: VV => {
-          const XV = kV(),
-            PV = Math.max(VV, 0);
-          ZV.seek(XV > 0 ? Math.min(PV, XV) : PV, bV)
-        },
-        jU: () => {
-          const VV = ZV.seek(bV);
-          return "number" === typeof VV ? Math.max(0, VV) : 0
-        },
-        getDuration: kV,
-        setVolume: VV => {
-          ZV.volume(VV, bV)
-        },
-        stop: () => {
-          LV || (ZV.stop(bV), TV(!1))
+        children: [(0, hU.jsx)("div", {
+          className: "PostMatchWinnersStage",
+          children: (0, hU.jsx)("div", {
+            className: "PostMatchWinnersFigures MobPreview",
+            ref: pU
+          })
+        }), (0, hU.jsx)("div", {
+          className: "PostMatchWinnersNames",
+          children: mU.map((UU => (0, hU.jsxs)("div", {
+            className: DU()("PostMatchWinnersName", {
+              IsLocal: UU.isLocal
+            }),
+            children: [(0, hU.jsx)("span", {
+              className: "PostMatchWinnersNameText SmallTextBold",
+              children: UU.name
+            }), (0, hU.jsx)(TU.b, {
+              row: UU
+            })]
+          }, UU.index)))
+        }), CU > 0 && (0, hU.jsxs)("div", {
+          className: "PostMatchWinnersMore SmallTextBold",
+          children: ["+", CU]
+        })]
+      })
+    }))
+  },
+  55772: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => DU
+    });
+    var qU = yU(68),
+      RU = yU(4404);
+
+    function DU(UU, oU, yU) {
+      const DU = (0, qU.useRef)(null),
+        {
+          width: VU,
+          height: kU
+        } = (0, RU.e)(UU);
+      (0, qU.useEffect)((() => {
+        const yU = oU(UU.current);
+        return DU.current = yU, () => {
+          yU.close(), DU.current = null
+        }
+      }), [UU, oU]), (0, qU.useEffect)((() => {
+        VU <= 0 || kU <= 0 || DU.current.resize(VU, kU)
+      }), [VU, kU]), (0, qU.useEffect)((() => {
+        DU.current.show(yU)
+      }), [yU])
+    }
+  },
+  55768: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => hU,
+      f: () => TU,
+      g: () => MU
+    });
+    var qU = yU(40044),
+      RU = yU(41635);
+
+    function DU(UU, oU) {
+      let [yU, qU, RU] = UU;
+      return [0, .5, 1].map((UU => ({
+        timeFraction: UU,
+        rotation: {
+          Ro: "catmull-rom-spline",
+          point: [yU, qU, RU + (.5 === UU ? oU : 0)]
+        }
+      })))
+    }
+
+    function VU(UU, oU, yU) {
+      return {
+        fU: 3200,
+        loop: !0,
+        oo: {
+          Root: {
+            timeline: [0, .5, 1].map((UU => ({
+              timeFraction: UU,
+              position: {
+                Ro: "catmull-rom-spline",
+                point: [0, .5 === UU ? .18 : 0, 0]
+              }
+            })))
+          },
+          HeadMesh: {
+            timeline: [0, .25, .75, 1].map((UU => ({
+              timeFraction: UU,
+              rotation: {
+                Ro: "catmull-rom-spline",
+                point: [0, .25 === UU ? .12 : .75 === UU ? -.12 : 0, 0]
+              }
+            })))
+          },
+          ArmLeftMesh: {
+            timeline: DU(UU, yU)
+          },
+          ArmRightMesh: {
+            timeline: DU(oU, -yU)
+          }
         }
       }
+    }
+    const kU = VU([0, 0, 0], [0, 0, 0], .07),
+      MU = (0, RU.d)((0, qU.h)(kU), "mobIdle"),
+      ZU = VU([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      nU = VU([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      TU = (0, RU.d)((0, qU.h)(ZU), "gunReady"),
+      hU = (0, RU.d)((0, qU.h)(nU), "gunAimed")
+  },
+  41635: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => RU,
+      h: () => DU
+    });
+    const qU = new WeakMap;
+
+    function RU(UU, oU) {
+      return qU.set(UU, oU), UU
+    }
+
+    function DU(UU) {
+      var oU;
+      return null !== (oU = qU.get(UU)) && void 0 !== oU ? oU : null
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

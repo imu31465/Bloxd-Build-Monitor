@@ -1,13 +1,17 @@
 # WASM module: `bloxd_wasm_anim_bg`
 
-> environment **preprod.bloxd.io** · build `e4gpbt.0c8acc4d` · analyzed 2026-12-02T20:23:43+09:00
-> source: https://preprod.bloxd.io/static/media/bloxd_wasm_anim_bg.f3120d34dff752a6e72b.wasm
-> 415,630 bytes (405.9 KB) · sha256 `278e206a60a3e742…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
+> environment **preprod.bloxd.io** · build `rnibpp.06cc369f` · analyzed 2026-12-03T00:32:56+09:00
+> source: https://preprod.bloxd.io/static/media/bloxd_wasm_anim_bg.b033d9acfb975ca3699c.wasm
+> 429,190 bytes (419.1 KB) · sha256 `539886d4ec31b905…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
 
 ## Changes since the previous archived build
 
-- name-section module id `0f5bb6aedf2f96af.821` → `8aec2c5bb2149fb5.821` (numeric version suffix unchanged — same module version, re-randomized prefix)
+- size 415,630 → 429,190 bytes (+13,560)
+- data bytes 157,486 → 171,046
+- name-section module id `8aec2c5bb2149fb5.821` → `7ca042cebc1cd4b9.821` (numeric version suffix unchanged — same module version, re-randomized prefix)
 - export identifiers rotated by the obfuscator: 1/10 names kept (identifier names are randomly assigned per build; compare signatures instead)
+- new embedded strings: `not an animation file: name it <name>.animation.json or <nam`
+- removed embedded strings: `not an animation file: name it <name>.animation.json or <nam`
 
 ## Overview
 
@@ -18,10 +22,10 @@
 | Code bytes (function bodies) | 256,664 (250.6 KB) |
 | Total local variables | 1,816 |
 | Instructions (scanable bodies) | 122,044 |
-| Data segments / bytes | 23 / 157,486 |
+| Data segments / bytes | 23 / 171,046 |
 | Element segments / entries | 1 / 60 |
 | Memories / tables / globals | 1 / 1 / 3 |
-| name-section module id | `8aec2c5bb2149fb5.821` |
+| name-section module id | `7ca042cebc1cd4b9.821` |
 | Sections | 12 |
 
 ## Sections
@@ -38,7 +42,7 @@
 | 9 | element | 119 | 1 |
 | 12 | datacount | 1 | — |
 | 10 | code | 257,092 | 258 |
-| 11 | data | 157,683 | 23 |
+| 11 | data | 171,243 | 23 |
 | 0 | custom:name | 28 | — |
 
 ## Types
@@ -51,11 +55,11 @@
 
 | # | module.name | kind | type |
 |---:|---|---|---|
-| 0 | `aUi0.KxAV` | func | `(i32 i32) -> ()` |
-| 1 | `aUi0.KHmv` | func | `(i32) -> ()` |
-| 2 | `aUi0.onu3` | func | `(i32 i32) -> ()` |
-| 3 | `aUi0.NgsV` | func | `(i32 i32) -> (i32)` |
-| 4 | `aUi0.s6Wr` | func | `(i32 i32) -> ()` |
+| 0 | `lPhj.dyEE` | func | `(i32 i32) -> ()` |
+| 1 | `lPhj.aOt0` | func | `(i32) -> ()` |
+| 2 | `lPhj.pQSx` | func | `(i32 i32) -> ()` |
+| 3 | `lPhj.On10` | func | `(i32 i32) -> (i32)` |
+| 4 | `lPhj.nxUR` | func | `(i32 i32) -> ()` |
 
 ## Exports
 
@@ -63,16 +67,16 @@
 
 | name | kind | index | type |
 |---|---|---:|---|
-| `HpQN` | func | 261 | `() -> ()` |
-| `amJd` | global | 1 | `` |
-| `KprK` | func | 213 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
+| `r3NZ` | func | 228 | `(i32 i32 i32) -> (i32 i32)` |
+| `oXlP` | global | 2 | `` |
+| `Dj0G` | func | 261 | `() -> ()` |
 | `memory` | memory | 0 | `` |
-| `oOiM` | func | 228 | `(i32 i32 i32) -> (i32 i32)` |
-| `O8UJ` | global | 2 | `` |
-| `DUn3` | func | 261 | `() -> ()` |
-| `Z1zE` | func | 237 | `(i32 i32 i32) -> ()` |
-| `dnHW` | func | 223 | `(i32 i32 i32 i32) -> (i32)` |
-| `j239` | func | 222 | `(i32 i32) -> (i32)` |
+| `wp63` | func | 223 | `(i32 i32 i32 i32) -> (i32)` |
+| `qILy` | func | 222 | `(i32 i32) -> (i32)` |
+| `dH4K` | global | 1 | `` |
+| `rZbD` | func | 237 | `(i32 i32 i32) -> ()` |
+| `fAUi` | func | 213 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
+| `e82p` | func | 261 | `() -> ()` |
 
 > Note: export identifiers in Bloxd wasm builds are randomly re-assigned each build; use signatures and counts for comparisons.
 
@@ -80,7 +84,7 @@
 
 - memory 0: min 19 pages · max ∞ · shared=False
 - table 0: funcref · min 61 · max 61
-- globals: 3 (1 mutable); sample: `i32` = i32.const 1048576, `i32` = i32.const 1206528, `i32` = i32.const 1207012
+- globals: 3 (1 mutable); sample: `i32` = i32.const 1048576, `i32` = i32.const 1220088, `i32` = i32.const 1220572
 
 ## Functions
 
@@ -146,7 +150,7 @@ Largest functions:
 multiple statements are not supportedput a ?: inside the true branch of another ?: in parenthesesarrays are not supportedmaterial references are not supportedtexture references are not supportedgeomet
 target must be the name of a mob or vehicleBad Unicode escapeJSON nested too deeplyExpected ',' or ']' after array elementUnexpected end of JSON inputtruefalsenullUnexpected tokenNo number after minus
 called `Option::unwrap()` on a `None` value0001020304050607080910111213141516171819202122232425262728293031323334353637383940414243444546474849505152535455565758596061626364656667686970717273747576777
-not an animation file: name it <name>.animation.json or <name>.binding.jsonhas no target: set "target" to the mob or vehicle it animatesE!
+not an animation file: name it <name>.animation.json or <name>.binding.jsonhas no target: set "target" to the mob or vehicle it animates=V
 "spin": { "from": "groundSpeed", "gate": "occupied", "scale": 0.2, "min": 0, "max": 2, "rise": 2.5, "fall": 1.2 },
 { "name": "bit", "clip": "drill_spin", "rate": "spin", "bones": ["Drill", "Drill2", "Drill3", "Drill4"] },
 groundSpeedforwardSpeedintentSpeedverticalSpeedturnRateoccupiedonGroundinFluidcrouchingaiminghitAngle

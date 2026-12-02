@@ -1,1660 +1,1961 @@
 export const id = 240;
 export const ids = [240];
 export const modules = {
-  39206: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      GiftOpening: () => IX
-    });
-    var tV = PV(70),
-      pV = PV(1250),
-      fV = PV.n(pV),
-      IV = PV(1338),
-      SV = PV(24),
-      gV = PV(1763),
-      jV = PV(36497),
-      ZV = PV(5843),
-      cV = PV(1736),
-      bV = PV(1596),
-      kV = PV(3688),
-      LV = PV(4057),
-      TV = PV(3633),
-      wV = PV(1270),
-      nV = PV(4954),
-      eV = PV(1452);
-    const sV = {
-      festive: "\ud83c\udf84 \u26c4 \ud83c\udf81",
-      sweater: "\u2744"
+  42385: (UU, oU, yU) => {
+    var qU = {
+      "./breach-zero-uncaught.webp": 42388,
+      "./breach-zero.webp": 42395,
+      "./brood-father-uncaught.webp": 42403,
+      "./brood-father.webp": 42411,
+      "./carousel-uncaught.webp": 42419,
+      "./carousel.webp": 42426,
+      "./deadlock-uncaught.webp": 42433,
+      "./deadlock.webp": 42437,
+      "./doom-warlord-uncaught.webp": 42444,
+      "./doom-warlord.webp": 42449,
+      "./frost-revenant-uncaught.webp": 42451,
+      "./frost-revenant.webp": 42454,
+      "./hollow-choir-uncaught.webp": 42459,
+      "./hollow-choir.webp": 42467,
+      "./magma-warden-uncaught.webp": 42469,
+      "./magma-warden.webp": 42477,
+      "./patient-zero-uncaught.webp": 42480,
+      "./patient-zero.webp": 42489,
+      "./siege-engine-uncaught.webp": 42496,
+      "./siege-engine.webp": 42504,
+      "./warp-stalker-uncaught.webp": 42509,
+      "./warp-stalker.webp": 42511
     };
 
-    function YV(VV) {
+    function RU(UU) {
+      var oU = DU(UU);
+      return yU(oU)
+    }
+
+    function DU(UU) {
+      if (!yU.o(qU, UU)) {
+        var oU = new Error("Cannot find module '" + UU + "'");
+        throw oU.code = "MODULE_NOT_FOUND", oU
+      }
+      return qU[UU]
+    }
+    RU.keys = function() {
+      return Object.keys(qU)
+    }, RU.resolve = DU, UU.exports = RU, RU.id = 42385
+  },
+  36475: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => VU
+    });
+    var qU = yU(1350),
+      RU = yU.n(qU),
+      DU = yU(1548);
+
+    function VU(UU) {
       let {
-        wrap: XV,
-        className: PV,
-        rootRef: tV,
-        bodyRef: pV,
-        lidRef: IV,
-        seamRef: SV
-      } = VV;
-      const gV = sV[XV];
-      return (0, eV.jsxs)("div", {
-        className: fV()("GiftBox", `GiftBoxWrap_${XV}`, PV),
-        ref: tV,
-        children: [(0, eV.jsx)("div", {
-          className: "GiftBoxPlinth"
-        }), (0, eV.jsxs)("div", {
-          className: "GiftBoxBody",
-          ref: pV,
-          children: [(0, eV.jsxs)("div", {
-            className: "GiftBoxCube",
-            children: [(0, eV.jsxs)("div", {
-              className: "GiftBoxFace GiftBoxFront",
-              children: [gV && (0, eV.jsx)("span", {
-                className: "GiftBoxPrint",
-                children: gV
-              }), "blocks" === XV && (0, eV.jsxs)("svg", {
-                className: "GiftBoxCracks",
-                viewBox: "0 0 100 80",
-                "aria-hidden": !0,
-                children: [(0, eV.jsx)("polyline", {
-                  points: "50,0 44,18 56,30 47,48 58,62 52,80"
-                }), (0, eV.jsx)("polyline", {
-                  points: "44,18 24,26 14,44"
-                }), (0, eV.jsx)("polyline", {
-                  points: "56,30 78,36 90,58"
-                })]
-              })]
-            }), (0, eV.jsx)("div", {
-              className: "GiftBoxFace GiftBoxSide"
-            }), (0, eV.jsxs)("div", {
-              className: "GiftBoxLid",
-              ref: IV,
-              children: [(0, eV.jsx)("div", {
-                className: "GiftBoxFace GiftBoxLidFront"
-              }), (0, eV.jsx)("div", {
-                className: "GiftBoxFace GiftBoxLidSide"
-              }), (0, eV.jsx)("div", {
-                className: "GiftBoxFace GiftBoxLidTop"
-              }), (0, eV.jsxs)("div", {
-                className: "GiftBoxBow",
-                children: [(0, eV.jsx)("div", {
-                  className: "GiftBoxBowLoop GiftBoxBowLeft"
-                }), (0, eV.jsx)("div", {
-                  className: "GiftBoxBowLoop GiftBoxBowRight"
-                }), (0, eV.jsx)("div", {
-                  className: "GiftBoxBowKnot"
-                })]
-              })]
+        owned: oU,
+        total: yU
+      } = UU;
+      return yU <= 1 ? null : (0, DU.jsx)("span", {
+        className: "TierPips",
+        children: Array.from({
+          length: yU
+        }, ((UU, yU) => (0, DU.jsx)("span", {
+          className: RU()("TierPip", {
+            Filled: yU < oU
+          })
+        }, yU)))
+      })
+    }
+  },
+  42378: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      default: () => hy
+    });
+    var qU = yU(68);
+    var RU = yU(21),
+      DU = yU(2318),
+      VU = yU(28),
+      kU = yU(3796),
+      MU = yU(1350),
+      ZU = yU.n(MU),
+      nU = yU(1793),
+      TU = yU(1440),
+      hU = yU(5897),
+      PU = yU(1817),
+      pU = yU(1799),
+      mU = yU(2325),
+      CU = yU(1695),
+      wU = yU(2306),
+      KU = yU(2385),
+      FU = yU(236);
+    const eU = yU(42385),
+      lU = Object.fromEntries(eU.keys().map((UU => [UU.replace(/^\.\/(.*)\.webp$/, "$1"), eU(UU)]))),
+      sU = new Set;
+
+    function rU(UU, oU) {
+      const yU = oU ? UU : `${UU}-uncaught`,
+        qU = (0, FU.e)(lU, yU);
+      return void 0 !== qU || sU.has(yU) || (sU.add(yU), console.warn(`Containment Breach has no mugshot ${yU}: run tools/harnessCutouts/ContainmentMugshotCapture.ts`)), qU
+    }
+    var aU = yU(1548);
+    const OU = "containmentBreach",
+      JU = "Gold Coin";
+
+    function GU(UU) {
+      let {
+        open: oU,
+        onDismiss: yU,
+        title: qU,
+        className: RU,
+        decor: DU,
+        headerExtra: VU,
+        status: kU,
+        statusRefused: MU = !1,
+        children: nU
+      } = UU;
+      const TU = `${RU}Title`;
+      return (0, aU.jsx)(hU.e, {
+        show: oU,
+        close: yU,
+        togglePointerLock: !1,
+        className: "ContainmentBoardOverlay",
+        children: (0, aU.jsxs)("section", {
+          className: ZU()("ContainmentBoardPanel", RU),
+          role: "dialog",
+          "aria-modal": "true",
+          "aria-labelledby": TU,
+          children: [DU && (0, aU.jsx)("div", {
+            className: "BoardDecor",
+            "aria-hidden": "true",
+            children: DU
+          }), (0, aU.jsxs)("header", {
+            className: "BoardHeader",
+            children: [(0, aU.jsx)("h2", {
+              id: TU,
+              className: "VisuallyHidden",
+              children: qU
+            }), VU, (0, aU.jsx)(pU.i, {
+              onClick: yU
             })]
-          }), (0, eV.jsx)("div", {
-            className: "GiftBoxSeam",
-            ref: SV
+          }), (0, aU.jsx)("div", {
+            className: "BoardBody",
+            children: nU
+          }), void 0 !== kU && (0, aU.jsx)("footer", {
+            className: ZU()("BoardStatus", {
+              Refused: MU
+            }),
+            children: kU
+          })]
+        })
+      })
+    }
+
+    function YU(UU) {
+      let {
+        itemName: oU
+      } = UU;
+      return (0, aU.jsx)(mU.d, {
+        itemName: oU,
+        amount: 0
+      })
+    }
+
+    function QU(UU) {
+      let {
+        anomalyId: oU,
+        caught: yU
+      } = UU;
+      const RU = (0, qU.useRef)(null);
+      return (0, PU.b)(RU, !yU), (0, aU.jsx)("span", {
+        ref: RU,
+        className: ZU()("BoardMugshot", {
+          Uncaught: !yU
+        }),
+        children: (0, aU.jsx)("img", {
+          src: rU(oU, yU),
+          alt: "",
+          draggable: !1
+        })
+      })
+    }
+
+    function AU(UU) {
+      let {
+        itemName: oU,
+        amount: yU,
+        AZ: qU,
+        inTile: RU = !1
+      } = UU;
+      return (0, aU.jsx)(CU.h, {
+        delayShow: 200,
+        hoverOnly: RU,
+        placement: "top",
+        tooltipClassName: "BoardChipTooltipBox",
+        tooltipInner: (0, aU.jsx)(bU, {
+          itemName: oU,
+          amount: yU,
+          AZ: qU
+        }),
+        children: (0, aU.jsxs)("span", {
+          className: ZU()("BoardChip", {
+            Short: void 0 !== qU && qU < yU
+          }),
+          children: [(0, aU.jsx)("span", {
+            className: "BoardChipIcon",
+            children: (0, aU.jsx)(YU, {
+              itemName: oU
+            })
+          }), yU.toLocaleString()]
+        })
+      })
+    }
+    const HU = /^(.*?)\s*Salvaged from (?:an? )?(.+?)\.?$/;
+
+    function bU(UU) {
+      var oU;
+      let {
+        itemName: yU,
+        amount: qU,
+        AZ: RU
+      } = UU;
+      const {
+        t: DU
+      } = (0, TU.J)(), VU = (0, KU.g)("itemInfo", (UU => UU[yU])), {
+        lore: kU,
+        droppedBy: MU
+      } = function(UU) {
+        if ("string" !== typeof UU) return {
+          lore: UU,
+          droppedBy: null
+        };
+        const oU = HU.exec(UU);
+        return null === oU ? {
+          lore: UU,
+          droppedBy: null
+        } : {
+          lore: "" === oU[1] ? void 0 : oU[1],
+          droppedBy: oU[2]
+        }
+      }(null === VU || void 0 === VU ? void 0 : VU.description);
+      return (0, aU.jsxs)("div", {
+        className: "BoardChipTooltip",
+        children: [(0, aU.jsxs)("div", {
+          className: "BoardChipTooltipHeader",
+          children: [(0, aU.jsx)("span", {
+            className: "BoardChipTooltipIcon",
+            children: (0, aU.jsx)(YU, {
+              itemName: yU
+            })
+          }), (0, aU.jsx)(wU.c, {
+            text: null !== (oU = null === VU || void 0 === VU ? void 0 : VU.displayName) && void 0 !== oU ? oU : yU,
+            className: "BoardChipTooltipName"
+          })]
+        }), (void 0 !== kU || null !== MU) && (0, aU.jsxs)("div", {
+          className: "BoardChipTooltipBody",
+          children: [void 0 !== kU && (0, aU.jsx)(wU.c, {
+            text: kU,
+            className: "BoardChipTooltipDescription"
+          }), null !== MU && (0, aU.jsxs)("span", {
+            className: "BoardChipTooltipSource",
+            children: [(0, aU.jsx)("span", {
+              className: "BoardChipTooltipLabel",
+              children: DU(`${OU}:chipDroppedBy`)
+            }), MU]
+          })]
+        }), void 0 !== RU && (0, aU.jsxs)("div", {
+          className: ZU()("BoardChipTooltipHeld", {
+            Short: RU < qU
+          }),
+          children: [(0, aU.jsx)("span", {
+            className: "BoardChipTooltipLabel",
+            children: DU(`${OU}:chipYouHave`)
+          }), (0, aU.jsxs)("span", {
+            className: "BoardChipTooltipCount",
+            children: [(0, aU.jsx)("span", {
+              className: "BoardChipTooltipHeldAmount",
+              children: RU.toLocaleString()
+            }), ` / ${qU.toLocaleString()}`]
+          }), (0, aU.jsx)("span", {
+            className: "BoardChipTooltipMeter",
+            children: (0, aU.jsx)("span", {
+              style: {
+                width: (qU > 0 ? 100 * Math.min(1, RU / qU) : 100) + "%"
+              }
+            })
           })]
         })]
       })
     }
-    var UV = PV(5573),
-      CV = PV(4817),
-      lV = PV(3475);
 
-    function EV(VV, XV) {
-      const [PV] = XV.cosmeticPacks;
-      return void 0 !== PV ? (0, lV.i)(PV) : XV.superDays > 0 ? VV("paymentHistory:superRankDays", {
-        count: XV.superDays
-      }) : XV.hyperDays > 0 ? VV("paymentHistory:hyperRankDays", {
-        count: XV.hyperDays
-      }) : VV("paymentHistory:premiumCurrency", {
-        count: XV.premiumCurrency
-      })
-    }
-
-    function OV(VV) {
-      var XV, PV;
-      const {
-        t: tV
-      } = (0, IV.F)(), pV = CV.k.find((XV => XV.id === VV.message));
-      return {
-        message: void 0 === pV ? null : tV(pV.key, {
-          name: VV.recipientName,
-          level: null !== (XV = VV.senderLevel) && void 0 !== XV ? XV : 1,
-          tier: null !== (PV = VV.tierLabel) && void 0 !== PV ? PV : ""
+    function xU(UU) {
+      let {
+        icon: oU,
+        name: yU,
+        selected: qU,
+        locked: RU,
+        className: DU,
+        buttonRef: VU,
+        onSelect: kU,
+        children: MU
+      } = UU;
+      return (0, aU.jsxs)("button", {
+        ref: VU,
+        type: "button",
+        className: ZU()("BoardTile", DU, {
+          Selected: qU,
+          Locked: RU
         }),
-        level: null === VV.senderLevel || "levelFlex" === (null === pV || void 0 === pV ? void 0 : pV.kind) ? null : tV("giftOpening:gifterLevel", {
-          level: VV.senderLevel
-        })
-      }
+        onClick: kU,
+        children: [(0, aU.jsx)("span", {
+          className: "BoardTileIcon",
+          children: oU
+        }), (0, aU.jsx)("span", {
+          className: "BoardTileName",
+          children: yU
+        }), MU]
+      })
     }
 
-    function FV(VV) {
+    function NU(UU) {
       let {
-        gift: XV,
-        shown: PV
-      } = VV;
-      const {
-        t: tV
-      } = (0, IV.F)(), {
-        message: pV,
-        level: SV
-      } = OV(XV);
-      return (0, eV.jsxs)("div", {
-        className: fV()("GiftOpeningCard", {
-          GiftOpeningCardShown: PV
-        }),
-        children: [(0, eV.jsx)("div", {
-          className: "GiftOpeningItem SmallTextBold",
-          children: EV(tV, XV.items)
-        }), null !== pV && (0, eV.jsx)("div", {
-          className: "GiftOpeningCardMessage SmallTextLight",
-          children: pV
-        }), (0, eV.jsxs)("div", {
-          className: "GiftOpeningFrom SmallTextLight",
-          children: [XV.senderName, null !== SV && ` \xb7 ${SV}`]
+        icon: oU,
+        name: yU,
+        children: qU
+      } = UU;
+      return (0, aU.jsxs)("header", {
+        className: "BoardDetailHeader",
+        children: [(0, aU.jsx)("span", {
+          className: "BoardDetailIcon",
+          children: oU
+        }), (0, aU.jsxs)("div", {
+          className: "BoardDetailHeading",
+          children: [(0, aU.jsx)("h3", {
+            children: yU
+          }), (0, aU.jsx)("span", {
+            className: "BoardDetailStatus",
+            children: qU
+          })]
         })]
       })
     }
 
-    function KV(VV) {
+    function zU(UU) {
       let {
-        gift: XV
-      } = VV;
-      const {
-        message: PV,
-        level: tV
-      } = OV(XV);
-      return (0, eV.jsxs)(eV.Fragment, {
-        children: [null !== PV && (0, eV.jsx)("div", {
-          className: "GiftOpeningIntroMessage SmallTextLight",
-          children: `"${PV}"`
-        }), null !== tV && (0, eV.jsx)("div", {
-          className: "GiftOpeningIntroLevel SmallTextBold",
-          children: tV
-        })]
+        coins: oU,
+        children: yU
+      } = UU;
+      return (0, aU.jsxs)("div", {
+        className: "BoardWallet",
+        children: [(0, aU.jsx)(AU, {
+          itemName: JU,
+          amount: oU
+        }), yU]
       })
     }
-
-    function rV(VV) {
-      let {
-        gift: XV,
-        preview: PV,
-        analyticsValue: tV,
-        onReplay: pV,
-        onClose: fV
-      } = VV;
-      const {
-        t: jV
-      } = (0, IV.F)(), {
-        gameState: ZV
-      } = (0, SV.k)(["gameState"]), kV = !PV && XV.items.cosmeticPacks.length > 0 && !(0, SV.e)(ZV);
-      return (0, eV.jsxs)("div", {
-        className: "GiftOpeningButtons",
-        children: [PV && (0, eV.jsxs)(cV.d, {
-          className: "GiftOpeningButton",
-          touchPressOn: "pointerup",
-          onClick: pV,
-          children: [(0, eV.jsx)(bV.e, {
-            name: "rotate-right"
-          }), " ", jV("giftOpening:replay")]
-        }), kV && (0, eV.jsx)(cV.d, {
-          className: "GiftOpeningButton",
-          padDefaultFocus: !0,
-          touchPressOn: "pointerup",
-          onClick: () => {
-            (0, gV.reportAnalyticsClick)({
-              id: "gift.open_customise",
-              value: tV
-            }), (0, lV.m)(), fV()
-          },
-          children: jV("general:customize")
-        }), (0, eV.jsx)(cV.d, {
-          className: "GiftOpeningButton",
-          padDefaultFocus: !kV,
-          touchPressOn: "pointerup",
-          onClick: fV,
-          children: jV(PV ? "giftOpening:back" : "giftOpening:done")
-        })]
-      })
-    }
-    var WV = PV(39210);
-    const dV = {
-        1: "harp_pling",
-        2: "exp_levelup",
-        3: "trumpetFlare"
-      },
-      aV = {
-        wobble: "chestClose",
-        pop: "chestOpen",
-        sparkle: "exp_collect"
-      },
-      iV = {
-        wobble: .55,
-        pop: .8,
-        sparkle: .4,
-        sting: .7
-      };
-
-    function zV(VV, XV) {
-      return "sting" === VV ? dV[XV] : aV[VV]
-    }
-
-    function uV(VV, XV) {
-      let PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      try {
-        WV.c.play(zV(VV, XV), iV[VV]).rate(Math.pow(2, 2 * PV / 12))
-      } catch (tV) {
-        console.warn("[gift-opening] a sound failed to play", tV)
-      }
-    }
-    const vV = "cubic-bezier(0.22, 1, 0.36, 1)";
-    class DV {
-      constructor(VV, XV) {
-        this.parts = VV, this.options = XV, this.phase = "arrive", this.timers = [], this.animations = [], this.opened = !1, this.popped = !1
-      }
-      setPhase(VV) {
-        this.phase = VV, this.options.onPhase(VV)
-      }
-      at(VV, XV) {
-        this.timers.push(setTimeout(XV, VV))
-      }
-      animate(VV, XV, PV) {
-        this.animations.push(VV.animate(XV, {
-          fill: "forwards",
-          ...PV
-        }))
-      }
-      markOpened() {
-        this.opened || (this.opened = !0, this.options.onOpened())
-      }
-      arrive() {
-        const {
-          timeline: VV,
-          reducedMotion: XV
-        } = this.options, PV = XV ? [{
-          opacity: 0
-        }, {
-          opacity: 1
-        }] : [{
-          transform: "translateY(-140%) scale(0.9)",
-          opacity: 0,
-          easing: "cubic-bezier(0.55, 0, 1, 0.45)"
-        }, {
-          transform: "translateY(0) scale(1.14, 0.86)",
-          opacity: 1,
-          offset: .68
-        }, {
-          transform: "scale(0.95, 1.07)",
-          offset: .84
-        }, {
-          transform: "none"
-        }];
-        this.animate(this.parts.body, PV, {
-          duration: XV ? 200 : VV.arriveMs,
-          fill: "none"
-        }), this.at(XV ? 200 : VV.arriveMs, (() => {
-          this.setPhase("wait")
-        }))
-      }
-      tap() {
-        switch (this.phase) {
-          case "wait":
-            return void(this.options.reducedMotion ? this.openQuietly() : this.charge());
-          case "charge":
-            return this.clearTimers(), this.cancelAnimations(), void this.burst(this.options.timeline.burstAt);
-          case "reveal":
-          case "card":
-            return void this.skip()
+    var vU = yU(41478);
+    const tU = "containmentCodexView";
+    class gU extends vU.d {
+      constructor() {
+        super(...arguments), this.entries = [], this.selectedId = "", this.snapshot = this.buildSnapshot(), this.select = UU => {
+          this.selectedId = UU, this.emit()
         }
       }
-      openQuietly() {
-        this.setPhase("reveal"), this.markOpened(), this.animate(this.parts.body, [{
-          opacity: 1
-        }, {
-          opacity: 0
-        }], {
-          duration: 300
-        }), this.animate(this.parts.character, [{
-          opacity: 0,
-          transform: "scale(0.95)"
-        }, {
-          opacity: 1,
-          transform: "none"
-        }], {
-          duration: 300
-        }), uV("sting", this.options.tier), this.at(300, (() => {
-          this.setPhase("done")
-        }))
+      HT(UU) {
+        this.entries = UU.codexEntries, this.selectedId = this.entries[0].codexEntryId, this.showOrRefresh()
       }
-      charge() {
-        const {
-          timeline: VV,
-          tier: XV,
-          fx: PV
-        } = this.options;
-        this.setPhase("charge");
-        const tV = VV.wobbles,
-          pV = VV.burstAt,
-          fV = (VV.chargeMs - 80) / tV.length,
-          IV = [{
-            transform: "none",
-            offset: 0
-          }, {
-            transform: "scale(1.06, 0.92)",
-            offset: 80 / pV
-          }];
-        tV.forEach(((VV, PV) => {
-          const tV = 80 + PV * fV;
-          IV.push({
-            transform: `rotate(${VV}deg) translateX(${.3*VV}px)`,
-            offset: (tV + .3 * fV) / pV
-          }), IV.push({
-            transform: `rotate(${-VV}deg) translateX(${.3*-VV}px)`,
-            offset: (tV + .75 * fV) / pV
-          }), this.at(tV, (() => {
-            uV("wobble", XV, PV)
-          }))
-        })), IV.push({
-          transform: "rotate(0deg)",
-          offset: VV.chargeMs / pV
-        }), IV.push({
-          transform: "scale(1.12, 0.84)",
-          offset: (VV.chargeMs + 40) / pV
-        }), IV.push({
-          transform: "scale(1.12, 0.84)",
-          offset: 1
-        }), this.animate(this.parts.body, IV, {
-          duration: pV
-        });
-        const SV = [{
-          opacity: 0,
-          transform: "translate(-50%, -50%) scale(0.6)"
-        }];
-        tV.forEach(((VV, XV) => {
-          const PV = (XV + 1) / (tV.length + .5);
-          SV.push({
-            opacity: PV,
-            transform: `translate(-50%, -50%) scale(${.7+.5*PV})`,
-            offset: (80 + (XV + 1) * fV) / pV
-          })
-        })), SV.push({
-          opacity: 1,
-          transform: "translate(-50%, -50%) scale(1.3)"
-        }), this.animate(this.parts.seam, SV, {
-          duration: pV,
-          easing: "linear"
-        });
-        const gV = this.parts.box.querySelector(".GiftBoxCracks");
-        gV && this.animate(gV, [{
-          opacity: 0
-        }, {
-          opacity: 1
-        }], {
-          duration: pV,
-          easing: "steps(3, end)"
-        });
-        const {
-          x: jV,
-          y: ZV
-        } = this.boxCentre();
-        null === PV || void 0 === PV || PV.charge(jV, ZV, VV.chargeMs), this.at(pV, (() => {
-          this.burst(pV)
-        }))
-      }
-      boxCentre() {
-        const VV = this.parts.box.getBoundingClientRect();
+      buildSnapshot() {
         return {
-          x: VV.left + VV.width / 2,
-          y: VV.top + .45 * VV.height,
-          floorY: VV.bottom
+          open: this.open,
+          entries: this.entries,
+          selectedId: this.selectedId
         }
       }
-      burst(VV) {
-        const {
-          timeline: XV,
-          tier: PV,
-          fx: tV
-        } = this.options;
-        if (this.popped) return;
-        this.popped = !0, this.markOpened();
-        const pV = XV => Math.max(0, XV - VV),
-          fV = {
-            duration: 620,
-            easing: vV
-          };
-        this.animate(this.parts.lid, [{
-          transform: "translateY(-0.36em)"
-        }, {
-          transform: "translate(0.35em, -2.2em) rotateZ(26deg) rotateX(24deg)",
-          offset: .55
-        }, {
-          transform: "translate(0.6em, -3.2em) rotateZ(40deg) rotateX(40deg)"
-        }], fV);
-        for (const jV of this.parts.lid.querySelectorAll(":scope > *")) this.animate(jV, [{
-          opacity: 1
-        }, {
-          opacity: 1,
-          offset: .55
-        }, {
-          opacity: 0
-        }], fV);
-        if (this.animate(this.parts.body, [{
-            transform: "scale(1.12, 0.84)"
-          }, {
-            transform: "scale(0.94, 1.1)",
-            offset: .35
-          }, {
-            transform: "none"
-          }], {
-            duration: 260,
-            easing: "cubic-bezier(0.34, 1.56, 0.64, 1)"
-          }), this.animate(this.parts.seam, [{
-            opacity: 1,
-            transform: "translate(-50%, -50%) scale(1.3)"
-          }, {
-            opacity: 0,
-            transform: "translate(-50%, -50%) scale(3)"
-          }], {
-            duration: 380,
-            easing: vV
-          }), XV.flashAlpha > 0 && this.animate(this.parts.flash, [{
-            opacity: 0
-          }, {
-            opacity: XV.flashAlpha,
-            offset: .2
-          }, {
-            opacity: 0
-          }], {
-            duration: 320,
-            easing: "ease-out"
-          }), this.animate(this.parts.ring, [{
-            opacity: .9,
-            transform: "translate(-50%, -50%) scale(0.2)"
-          }, {
-            opacity: 0,
-            transform: "translate(-50%, -50%) scale(3.6)"
-          }], {
-            duration: 520,
-            easing: vV
-          }), this.animate(this.parts.beam, [{
-            opacity: 0,
-            transform: "translateX(-50%) scaleY(0)"
-          }, {
-            opacity: 1,
-            transform: "translateX(-50%) scaleY(1)",
-            offset: .25
-          }, {
-            opacity: 0,
-            transform: "translateX(-50%) scaleY(1) scaleX(0.3)"
-          }], {
-            duration: 900,
-            easing: vV
-          }), XV.kickPx > 0) {
-          const VV = XV.kickPx;
-          this.animate(this.parts.shake, [{
-            transform: "none"
-          }, {
-            transform: `translate(${VV}px, ${-VV}px)`
-          }, {
-            transform: `translate(${.7*-VV}px, ${.5*VV}px)`
-          }, {
-            transform: `translate(${.4*VV}px, ${.3*VV}px)`
-          }, {
-            transform: "none"
-          }], {
-            duration: 300,
-            easing: "linear",
-            fill: "none"
+    }
+    const LU = {
+        codexAnyDifficulty: `${OU}:codexNeedsAny`,
+        codexNormalOnly: `${OU}:codexNeedsNormal`,
+        codexHardOnly: `${OU}:codexNeedsHard`
+      },
+      IU = {
+        codexContained: "Contained",
+        codexEncountered: "Sighted",
+        codexUnidentified: "Unknown"
+      },
+      BU = {
+        codexContained: `${OU}:codexContainedBadge`,
+        codexEncountered: `${OU}:codexEncounteredBadge`,
+        codexUnidentified: `${OU}:codexUnidentifiedBadge`
+      },
+      jU = ["94%", "81%", "88%", "46%", "72%"];
+
+    function SU(UU) {
+      let {
+        entry: oU
+      } = UU;
+      const {
+        t: yU
+      } = (0, TU.J)();
+      return (0, aU.jsx)("span", {
+        className: ZU()("BoardBadge", IU[oU.codexEntryState]),
+        children: yU(BU[oU.codexEntryState])
+      })
+    }
+
+    function dU(UU) {
+      const {
+        t: oU
+      } = (0, TU.J)();
+      return "codexUnidentified" === UU.codexEntryState ? oU(`${OU}:codexUnidentifiedName`) : UU.codexEntryName
+    }
+
+    function uU(UU) {
+      let {
+        entry: oU
+      } = UU;
+      return "codexUnidentified" === oU.codexEntryState ? (0, aU.jsx)(YU, {
+        itemName: "Book"
+      }) : (0, aU.jsxs)("span", {
+        className: "CodexPhoto",
+        children: [(0, aU.jsx)(QU, {
+          anomalyId: oU.codexEntryId,
+          caught: "codexContained" === oU.codexEntryState
+        }), (0, aU.jsx)("img", {
+          className: "CodexPaperclip",
+          src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAMCAYAAACulacQAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGNggIIXb97/X7V57/+Wvtn/GZDBqs17UQTgClahScBATHrlf5ySeHWimo9NMbokCp9OkmD/oasGCaJLAAC5ZUIBS85GiAAAAABJRU5ErkJggg==",
+          alt: "",
+          draggable: !1
+        })]
+      })
+    }
+
+    function XU(UU) {
+      let {
+        entry: oU,
+        selected: yU,
+        onSelect: qU
+      } = UU;
+      const RU = "codexUnidentified" === oU.codexEntryState;
+      return (0, aU.jsxs)(xU, {
+        icon: (0, aU.jsx)(uU, {
+          entry: oU
+        }),
+        name: dU(oU),
+        selected: yU,
+        locked: RU,
+        className: ZU()("CodexFolder", IU[oU.codexEntryState]),
+        onSelect: () => {
+          qU(oU.codexEntryId)
+        },
+        children: [!RU && (0, aU.jsx)(SU, {
+          entry: oU
+        }), RU && (0, aU.jsx)("img", {
+          className: "CodexSeal",
+          src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAARElEQVR4nGNggIIGHp7/MAzjw+TAnMf+/mB8RkQEjOGKYZLIgsiK4AqQJZA1gBXAOHgVwCRQJJEdCVOEYj8yQPciTAEAz0hgyamUqskAAAAASUVORK5CYII=",
+          alt: "",
+          draggable: !1
+        })]
+      })
+    }
+
+    function EU(UU) {
+      let {
+        count: oU
+      } = UU;
+      const yU = [];
+      for (let qU = Math.min(oU, 25); qU > 0; qU -= 5) yU.push(Math.min(qU, 5));
+      return (0, aU.jsx)("span", {
+        className: "CodexTallyMarks",
+        "aria-hidden": "true",
+        children: yU.map(((UU, oU) => (0, aU.jsx)("span", {
+          className: ZU()("CodexTallyGroup", {
+            Gate: 5 === UU
+          }),
+          children: Array.from({
+            length: Math.min(UU, 4)
+          }, ((UU, oU) => (0, aU.jsx)("span", {
+            className: "CodexTallyMark"
+          }, oU)))
+        }, oU)))
+      })
+    }
+
+    function WU(UU) {
+      let {
+        contained: oU,
+        total: yU
+      } = UU;
+      const {
+        t: qU
+      } = (0, TU.J)();
+      return (0, aU.jsxs)("div", {
+        className: "CodexProgress",
+        children: [qU(`${OU}:codexProgress`, {
+          contained: String(oU),
+          total: String(yU)
+        }), (0, aU.jsx)("span", {
+          className: "CodexProgressMeter",
+          children: (0, aU.jsx)("span", {
+            style: {
+              width: oU / yU * 100 + "%"
+            }
           })
-        }
-        uV("pop", PV), uV("sparkle", PV, 2);
-        const {
-          x: IV,
-          y: SV,
-          floorY: gV
-        } = this.boxCentre();
-        null === tV || void 0 === tV || tV.burst(IV, SV, XV.burstParticles, gV), this.at(pV(XV.revealAt), (() => {
-          this.reveal()
-        })), this.at(pV(XV.cardAt), (() => {
-          this.setPhase("card")
-        })), this.at(pV(XV.buttonsAt), (() => {
-          this.setPhase("done")
+        })]
+      })
+    }
+
+    function cU(UU) {
+      let {
+        entry: oU,
+        fileNumber: yU
+      } = UU;
+      const {
+        t: qU
+      } = (0, TU.J)(), RU = "codexContained" === oU.codexEntryState;
+      return (0, aU.jsx)("section", {
+        className: "BoardDetail",
+        children: (0, aU.jsxs)("article", {
+          className: ZU()("CodexDossier", IU[oU.codexEntryState]),
+          children: [(0, aU.jsx)("span", {
+            className: "CodexFileNumber",
+            children: qU(`${OU}:codexFileNumber`, {
+              number: String(yU).padStart(3, "0")
+            })
+          }), (0, aU.jsx)(NU, {
+            icon: (0, aU.jsx)(uU, {
+              entry: oU
+            }),
+            name: dU(oU),
+            children: (0, aU.jsx)(SU, {
+              entry: oU
+            })
+          }), RU && (0, aU.jsxs)(aU.Fragment, {
+            children: [(0, aU.jsx)("p", {
+              className: "BoardDescription",
+              children: oU.codexEntryLore
+            }), (0, aU.jsxs)("p", {
+              className: "CodexTally",
+              children: [qU(`${OU}:codexContainments`, {
+                count: String(oU.codexEntryContainedCount)
+              }), (0, aU.jsx)(EU, {
+                count: oU.codexEntryContainedCount
+              })]
+            }), (0, aU.jsx)("span", {
+              className: "CodexClosedStamp",
+              "aria-hidden": "true",
+              children: qU(`${OU}:codexContainedBadge`)
+            })]
+          }), !RU && (0, aU.jsxs)(aU.Fragment, {
+            children: [(0, aU.jsxs)("div", {
+              className: "CodexRedaction",
+              children: [jU.map((UU => (0, aU.jsx)("span", {
+                className: "CodexRedactedLine",
+                style: {
+                  width: UU
+                }
+              }, UU))), (0, aU.jsx)("p", {
+                className: "CodexRedacted",
+                children: qU(`${OU}:codexRedacted`)
+              })]
+            }), "" !== oU.codexEntryHint && (0, aU.jsxs)("aside", {
+              className: "CodexNote",
+              children: [(0, aU.jsx)("h4", {
+                children: qU(`${OU}:codexHintLabel`)
+              }), (0, aU.jsx)("p", {
+                children: oU.codexEntryHint
+              })]
+            }), (0, aU.jsx)("p", {
+              className: "CodexClearance",
+              children: qU(LU[oU.codexEntryDifficulty])
+            })]
+          })]
+        })
+      })
+    }
+
+    function iU(UU) {
+      let {
+        controller: oU
+      } = UU;
+      const yU = (0, nU.l)(tU, oU.getSnapshot()),
+        {
+          t: qU
+        } = (0, TU.J)();
+      if (0 === yU.entries.length) return null;
+      const RU = yU.entries.find((UU => UU.codexEntryId === yU.selectedId)),
+        DU = yU.entries.filter((UU => "codexContained" === UU.codexEntryState)).length,
+        VU = yU.entries.map((UU => UU.codexEntryId)).sort().indexOf(RU.codexEntryId) + 1;
+      return (0, aU.jsxs)(GU, {
+        open: yU.open,
+        onDismiss: oU.dismiss,
+        title: qU(`${OU}:codexTitle`),
+        className: "ContainmentCodexPanel",
+        headerExtra: (0, aU.jsx)(WU, {
+          contained: DU,
+          total: yU.entries.length
+        }),
+        children: [(0, aU.jsx)("div", {
+          className: "BoardTiles",
+          children: yU.entries.map((UU => (0, aU.jsx)(XU, {
+            entry: UU,
+            selected: UU === RU,
+            onSelect: oU.select
+          }, UU.codexEntryId)))
+        }), (0, aU.jsx)(cU, {
+          entry: RU,
+          fileNumber: VU
+        })]
+      })
+    }
+    var fU = yU(411),
+      Uo = yU(36475);
+    class oo extends vU.d {
+      constructor(UU, oU, yU, qU, RU, DU) {
+        super(UU, oU, yU), this.requests = qU, this.toRequest = RU, this.predict = DU, this.board = null, this.confirmed = null, this.selectedId = "", this.notice = null, this.unsubscribeRequests = void 0, this.select = UU => {
+          this.selectedId = UU, this.emit()
+        }, this.act = (UU, oU) => {
+          if (!this.open || null === this.board || !this.requests.send(this.toRequest(UU, oU), this.rollBack)) return;
+          const yU = this.predict(this.board, UU, oU);
+          null !== yU && (this.board = yU.board, this.notice = yU.notice, this.emit())
+        }, this.rollBack = () => {
+          this.board !== this.confirmed && (this.board = this.confirmed, this.notice = null)
+        }, this.unsubscribeRequests = qU.subscribe((() => {
+          this.emit()
         }))
       }
-      reveal() {
-        const {
-          timeline: VV,
-          tier: XV,
-          fx: PV
-        } = this.options;
-        this.setPhase("reveal"), this.animate(this.parts.character, [{
-          opacity: 0,
-          transform: "translateY(30%) scale(0.5)"
-        }, {
-          opacity: 1,
-          transform: "translateY(-4%) scale(1.08)",
-          offset: .6
-        }, {
-          opacity: 1,
-          transform: "none"
-        }], {
-          duration: 520,
-          easing: vV
-        }), this.animate(this.parts.body, [{
-          opacity: 1,
-          transform: "none"
-        }, {
-          opacity: 0,
-          transform: "translateY(25%) scale(0.85)"
-        }], {
-          duration: 420,
-          delay: 120,
-          easing: "ease-in"
-        }), uV("sting", XV), null === PV || void 0 === PV || PV.linger(this.boxCentre().x, VV.buttonsAt - VV.revealAt + 1500, VV.rain)
-      }
-      skip() {
-        var VV;
-        (this.clearTimers(), this.cancelAnimations(), this.popped) || (null === (VV = this.options.fx) || void 0 === VV || VV.clear());
-        this.markOpened(), this.parts.body.style.opacity = "0", this.parts.character.style.opacity = "1", this.parts.character.style.transform = "none", this.setPhase("done")
-      }
-      cancelAnimations() {
-        for (const VV of this.animations) VV.cancel();
-        this.animations = []
-      }
-      clearTimers() {
-        for (const VV of this.timers) clearTimeout(VV);
-        this.timers = []
+      HT(UU) {
+        const oU = this.messageOpens(UU);
+        if (oU && this.open) return this.board === this.confirmed && (this.board = UU), this.confirmed = UU, void this.emit();
+        this.board = UU, this.confirmed = UU;
+        const yU = this.requests.settle();
+        if (oU) return this.notice = null, this.selectedId = this.openingSelection(UU), void this.show();
+        const qU = this.messageNotice(UU);
+        (null !== qU || yU) && (this.notice = qU), this.emit()
       }
       dispose() {
-        this.clearTimers(), this.cancelAnimations(), this.parts.body.style.removeProperty("opacity"), this.parts.character.style.removeProperty("opacity"), this.parts.character.style.removeProperty("transform")
+        this.unsubscribeRequests(), super.dispose()
+      }
+      onClosed() {
+        this.notice = null
       }
     }
-    const BV = {
-      2: 500,
-      3: 1200
-    };
-    const QV = {
-      1: {
-        arriveMs: 450,
-        wobbles: [5, 9],
-        chargeMs: 500,
-        hitStopMs: 80,
-        revealAt: 700,
-        cardAt: 1050,
-        buttonsAt: 2400,
-        burstParticles: 50,
-        flashAlpha: .25,
-        kickPx: 0,
-        rain: !1
-      },
-      2: {
-        arriveMs: 450,
-        wobbles: [4, 7, 11],
-        chargeMs: 720,
-        hitStopMs: 100,
-        revealAt: 950,
-        cardAt: 1300,
-        buttonsAt: 3e3,
-        burstParticles: 90,
-        flashAlpha: .35,
-        kickPx: 0,
-        rain: !1
-      },
-      3: {
-        arriveMs: 450,
-        wobbles: [4, 8, 13],
-        chargeMs: 780,
-        hitStopMs: 140,
-        revealAt: 1050,
-        cardAt: 1450,
-        buttonsAt: 3400,
-        burstParticles: 140,
-        flashAlpha: .4,
-        kickPx: 4,
-        rain: !0
-      }
-    };
 
-    function oV(VV) {
-      const XV = QV[VV];
+    function yo(UU, oU) {
+      return UU.loadoutCoins >= oU.loadoutCostCoins && oU.loadoutCostParts.every((oU => function(UU, oU) {
+        return qo(UU, oU).loadoutHeldPartAmount
+      }(UU, oU.loadoutPartCurrency) >= oU.loadoutPartAmount))
+    }
+
+    function qo(UU, oU) {
+      return UU.loadoutHeldParts.find((UU => UU.loadoutHeldPartCurrency === oU))
+    }
+
+    function Ro(UU, oU) {
+      return UU.loadoutSlots.find((UU => UU.loadoutSlotKind === oU))
+    }
+
+    function Do(UU) {
+      return UU.loadoutPerks.filter((UU => UU.loadoutPerkEquipped)).length >= UU.loadoutMaxPerks
+    }
+
+    function Vo(UU, oU, yU) {
+      for (const RU of UU.loadoutSlots) {
+        const qU = RU.loadoutSlotOptions.find((UU => UU.loadoutOptionId === yU));
+        if (qU) return "loadoutArmour" === RU.loadoutSlotKind ? Mo(UU, RU, qU, oU) : ko(UU, RU, qU, oU)
+      }
+      const qU = UU.loadoutPerks.find((UU => UU.loadoutPerkId === yU));
+      return qU ? function(UU, oU, yU) {
+        const qU = oU.loadoutPerkOwned,
+          RU = oU.loadoutPerkEquipped,
+          DU = oU.loadoutPerkName,
+          VU = Do(UU);
+        if ("loadoutUnlock" === yU) {
+          if (qU || !yo(UU, oU.loadoutPerkCost)) return null;
+          const yU = {
+            ...oU,
+            loadoutPerkOwned: !0,
+            loadoutPerkEquipped: !VU
+          };
+          return {
+            board: no(To(UU, oU.loadoutPerkCost), yU),
+            notice: ho(VU ? "loadoutNoticeUnlockedNoRoom" : "loadoutNoticeUnlocked", DU)
+          }
+        }
+        if ("loadoutUpgrade" === yU || !qU || "loadoutEquip" === yU === RU || !RU && VU) return null;
+        return {
+          board: no(UU, {
+            ...oU,
+            loadoutPerkEquipped: !RU
+          }),
+          notice: ho(RU ? "loadoutNoticeUnequipped" : "loadoutNoticeEquipped", DU)
+        }
+      }(UU, qU, oU) : null
+    }
+
+    function ko(UU, oU, yU, qU) {
+      const RU = yU.loadoutOptionOwnedTier,
+        DU = yU.loadoutOptionName;
+      if ("loadoutEquip" === qU) return 0 === RU ? null : {
+        board: Zo(UU, oU, yU.loadoutOptionId, null),
+        notice: ho("loadoutNoticeEquipped", DU)
+      };
+      const VU = "loadoutUnlock" === qU;
+      if (VU && 0 !== RU || "loadoutUpgrade" === qU && (0 === RU || RU >= yU.loadoutOptionTiers.length) || "loadoutUnequip" === qU) return null;
+      const kU = yU.loadoutOptionTiers[RU].loadoutTierCost;
+      if (!yo(UU, kU)) return null;
+      const MU = {
+          ...yU,
+          loadoutOptionOwnedTier: RU + 1
+        },
+        ZU = VU ? yU.loadoutOptionId : oU.loadoutSlotEquippedId;
       return {
-        ...XV,
-        burstAt: XV.chargeMs + XV.hitStopMs
-      }
-    }
-    const hV = {
-      1: "#5ab8ff",
-      2: "#b673ff",
-      3: "#ffc83d"
-    };
-
-    function qV(VV, XV, PV) {
-      const tV = document.createElement("canvas"),
-        pV = Math.ceil(VV * XV);
-      tV.width = pV, tV.height = pV;
-      const fV = tV.getContext("2d");
-      return fV && PV(fV, pV), {
-        image: tV
+        board: Zo(To(UU, kU), oU, ZU, MU),
+        notice: VU ? ho("loadoutNoticeUnlocked", DU) : ho("loadoutNoticeUpgraded", DU, RU + 1)
       }
     }
 
-    function GV(VV, XV) {
-      return qV(16, XV, ((XV, PV) => {
-        XV.fillStyle = VV, XV.fillRect(.3 * PV, 0, .4 * PV, PV)
-      }))
+    function Mo(UU, oU, yU, qU) {
+      const RU = yU.loadoutOptionOwnedTier > 0,
+        DU = yU.loadoutOptionName;
+      if ("loadoutEquip" === qU && RU) return {
+        board: Zo(UU, oU, yU.loadoutOptionId, null),
+        notice: ho("loadoutNoticeEquipped", DU)
+      };
+      const VU = yU.loadoutOptionTiers[0].loadoutTierCost;
+      return "loadoutUnlock" !== qU || RU || !yo(UU, VU) ? null : {
+        board: Zo(To(UU, VU), oU, yU.loadoutOptionId, {
+          ...yU,
+          loadoutOptionOwnedTier: 1
+        }),
+        notice: ho("loadoutNoticeUnlocked", DU)
+      }
     }
 
-    function JV(VV, XV, PV) {
-      return qV(14, PV, ((PV, tV) => {
-        PV.fillStyle = XV, PV.fillRect(0, 0, tV, tV), PV.fillStyle = VV, PV.fillRect(0, 0, tV, .35 * tV)
-      }))
+    function Zo(UU, oU, yU, qU) {
+      const RU = {
+        ...oU,
+        loadoutSlotEquippedId: yU,
+        loadoutSlotOptions: oU.loadoutSlotOptions.map((UU => null !== qU && UU.loadoutOptionId === qU.loadoutOptionId ? qU : UU))
+      };
+      return {
+        ...UU,
+        loadoutSlots: UU.loadoutSlots.map((UU => UU === oU ? RU : UU))
+      }
     }
 
-    function NV(VV, XV) {
-      return qV(18, XV, ((XV, PV) => {
-        XV.fillStyle = VV, XV.beginPath(), XV.moveTo(PV / 2, 0), XV.lineTo(.85 * PV, .55 * PV), XV.lineTo(PV / 2, PV), XV.lineTo(.2 * PV, .45 * PV), XV.closePath(), XV.fill(), XV.fillStyle = "rgba(255,255,255,0.55)", XV.beginPath(), XV.moveTo(PV / 2, 0), XV.lineTo(.6 * PV, .5 * PV), XV.lineTo(.2 * PV, .45 * PV), XV.closePath(), XV.fill()
-      }))
+    function no(UU, oU) {
+      return {
+        ...UU,
+        loadoutPerks: UU.loadoutPerks.map((UU => UU.loadoutPerkId === oU.loadoutPerkId ? oU : UU))
+      }
     }
 
-    function RV(VV, XV) {
-      return qV(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 20, XV, ((XV, PV) => {
-        const tV = PV / 2;
-        XV.fillStyle = VV, XV.beginPath();
-        for (let VV = 0; VV < 10; VV++) {
-          const PV = VV % 2 === 0 ? tV : .45 * tV,
-            pV = -Math.PI / 2 + VV * Math.PI / 5;
-          XV.lineTo(tV + Math.cos(pV) * PV, tV + Math.sin(pV) * PV)
-        }
-        XV.closePath(), XV.fill()
-      }))
-    }
-
-    function MV(VV, XV) {
-      return qV(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24, XV, ((XV, PV) => {
-        const tV = XV.createRadialGradient(PV / 2, PV / 2, 0, PV / 2, PV / 2, PV / 2);
-        tV.addColorStop(0, "rgba(255,255,255,1)"), tV.addColorStop(.25, VV), tV.addColorStop(1, "rgba(0,0,0,0)"), XV.fillStyle = tV, XV.fillRect(0, 0, PV, PV)
-      }))
-    }
-    const AV = {
-      classic: VV => [GV("#e63946", VV), GV("#ffffff", VV), GV("#ffd166", VV), GV("#2a9d8f", VV), RV("#ffd166", VV, 14)],
-      blocks: VV => [JV("#6abe30", "#8a5a33", VV), JV("#8a5a33", "#6d4426", VV), JV("#9da3a6", "#7b8083", VV), JV("#7ff3f0", "#3fb7c0", VV)],
-      gems: VV => [NV("#b673ff", VV), NV("#ff7ad9", VV), NV("#6fe0ff", VV), NV("#ffffff", VV)],
-      stars: VV => [RV("#fff6b0", VV), RV("#ffffff", VV, 14), RV("#9fd0ff", VV, 12), MV("#9fd0ff", VV, 16)],
-      legend: VV => [GV("#ffc83d", VV), GV("#ff5d8f", VV), GV("#5ab8ff", VV), GV("#7cf29a", VV), RV("#ffc83d", VV), RV("#fff4c2", VV, 14)],
-      sweater: VV => [MV("#ffffff", VV, 18), MV("#dff3ff", VV, 12), RV("#ffffff", VV, 12)],
-      festive: VV => ["\ud83c\udf84", "\u26c4", "\ud83c\udf81", "\u2744\ufe0f", "\u2b50"].map((XV => function(VV, XV) {
-        return qV(26, XV, ((XV, PV) => {
-          XV.font = `${Math.round(.8*PV)}px sans-serif`, XV.textAlign = "center", XV.textBaseline = "middle", XV.fillText(VV, PV / 2, PV / 2 + .05 * PV)
+    function To(UU, oU) {
+      return {
+        ...UU,
+        loadoutCoins: UU.loadoutCoins - oU.loadoutCostCoins,
+        loadoutHeldParts: UU.loadoutHeldParts.map((UU => {
+          const yU = oU.loadoutCostParts.find((oU => oU.loadoutPartCurrency === UU.loadoutHeldPartCurrency));
+          return yU ? {
+            ...UU,
+            loadoutHeldPartAmount: UU.loadoutHeldPartAmount - yU.loadoutPartAmount
+          } : UU
         }))
-      }(XV, VV)))
-    };
-    const yV = {
-      classic: {
-        gravity: 1e3,
-        speed: [380, 760],
-        lifeMs: [1e3, 1500],
-        drag: .35,
-        bounce: !1,
-        flutter: !0
-      },
-      blocks: {
-        gravity: 1500,
-        speed: [320, 700],
-        lifeMs: [1100, 1500],
-        drag: .6,
-        bounce: !0,
-        flutter: !1
-      },
-      gems: {
-        gravity: 900,
-        speed: [420, 820],
-        lifeMs: [800, 1200],
-        drag: .3,
-        bounce: !1,
-        flutter: !1
-      },
-      stars: {
-        gravity: 350,
-        speed: [260, 560],
-        lifeMs: [1100, 1600],
-        drag: .25,
-        bounce: !1,
-        flutter: !1
-      },
-      legend: {
-        gravity: 800,
-        speed: [420, 860],
-        lifeMs: [1100, 1600],
-        drag: .3,
-        bounce: !1,
-        flutter: !0
-      },
-      sweater: {
-        gravity: 260,
-        speed: [200, 480],
-        lifeMs: [1600, 2200],
-        drag: .2,
-        bounce: !1,
-        flutter: !1
-      },
-      festive: {
-        gravity: 900,
-        speed: [360, 700],
-        lifeMs: [1100, 1500],
-        drag: .35,
-        bounce: !1,
-        flutter: !1
       }
-    };
-
-    function xV(VV) {
-      let [XV, PV] = VV;
-      return XV + Math.random() * (PV - XV)
     }
 
-    function HV(VV) {
-      return VV[Math.floor(Math.random() * VV.length)]
+    function ho(UU, oU) {
+      return {
+        loadoutNoticeKey: UU,
+        loadoutNoticeRefused: !1,
+        loadoutNoticeName: oU,
+        loadoutNoticeTier: arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0
+      }
     }
-    class mV {
-      constructor(VV, XV) {
-        var PV, tV, pV;
-        this.canvas = VV, this.options = XV, this.context = void 0, this.sprites = void 0, this.particles = [], this.scale = void 0, this.frame = 0, this.lastAt = 0, this.embersUntil = 0, this.embersX = 0, this.rainUntil = 0, this.spawnCarry = 0, this.stopped = !1, this.frameMs = [], this.rc = VV => {
-          const XV = Math.min(VV - this.lastAt, 50);
-          this.lastAt = VV, this.spawnLingering(XV), this.step(XV), this.draw();
-          const PV = VV < this.embersUntil || VV < this.rainUntil;
-          this.frame = this.particles.length > 0 || PV ? requestAnimationFrame(this.rc) : 0, 0 === this.frame && (this.canvas.style.visibility = "hidden")
-        }, this.context = VV.getContext("2d"), this.scale = Math.min(window.devicePixelRatio || 1, XV.phone ? 1.5 : 2), this.sprites = (PV = XV.wrap, tV = hV[XV.tier], pV = this.scale, {
-          burst: AV[PV](pV),
-          spark: MV(tV, pV),
-          rain: [RV("#ffc83d", pV, 16), GV("#ffc83d", pV), GV("#fff1b8", pV)]
-        }), this.resize()
+    const Po = "containmentLoadoutView";
+    class po extends oo {
+      constructor(UU, oU, yU, qU) {
+        super(UU, oU, yU, qU, ((UU, oU) => ({
+          messageType: "containmentLoadoutAction",
+          data: {
+            loadoutAction: UU,
+            loadoutOptionId: oU
+          }
+        })), Vo), this.slot = "loadoutPrimary", this.snapshot = this.buildSnapshot(), this.selectSlot = UU => {
+          this.slot = UU, this.selectedId = mo(this.board, UU), this.emit()
+        }
       }
-      resize() {
+      messageOpens(UU) {
+        return UU.loadoutMessageOpens
+      }
+      messageNotice(UU) {
+        return UU.loadoutNotice
+      }
+      openingSelection(UU) {
+        return mo(UU, this.slot)
+      }
+      buildSnapshot() {
+        return {
+          open: this.open,
+          loadout: this.board,
+          slot: this.slot,
+          selectedId: this.selectedId,
+          pending: this.requests.isPending(),
+          notice: this.notice
+        }
+      }
+    }
+
+    function mo(UU, oU) {
+      if ("loadoutPerks" === oU) {
+        var yU;
+        const oU = UU.loadoutPerks;
+        return (null !== (yU = oU.find((UU => UU.loadoutPerkEquipped))) && void 0 !== yU ? yU : oU[0]).loadoutPerkId
+      }
+      return Ro(UU, oU).loadoutSlotEquippedId
+    }
+    const Co = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAY0lEQVR4nGNgIAP8x4FRwP/sFt3/EYU6YBqGIwp1MBSDBUH4/3nW//83csD5DOgKfeKNsWIMhV+///qvbOT7/87cMjCG8TEUgiSLqlpRMEgMQ+HJvgy4aTAMEsPqc2KChyAAAFxNbnylK5O6AAAAAElFTkSuQmCC";
+    var wo = yU(39795),
+      Ko = yU(1532);
+    const Fo = {
+        loadoutPrimary: `${OU}:loadoutSlotPrimary`,
+        loadoutSecondary: `${OU}:loadoutSlotSecondary`,
+        loadoutOffensive: `${OU}:loadoutSlotOffensive`,
+        loadoutSelfHelp: `${OU}:loadoutSlotSelfHelp`,
+        loadoutArmour: `${OU}:loadoutSlotArmour`,
+        loadoutPerks: `${OU}:loadoutSlotPerks`
+      },
+      eo = {
+        section: "right",
+        OP: "bottom",
+        act: "top"
+      },
+      so = (0, qU.createContext)({
+        step: null,
+        targetRef: () => {}
+      });
+
+    function ro() {
+      const {
+        step: UU,
+        targetRef: oU
+      } = (0, qU.useContext)(so);
+      return (yU, qU) => (null === UU || void 0 === UU ? void 0 : UU.kind) === yU && UU.id === qU ? oU : void 0
+    }
+
+    function ao(UU, oU) {
+      const yU = oU.loadoutTargetId;
+      if ("loadoutPerks" === oU.loadoutTargetSection) {
+        const oU = UU.loadoutPerks.find((UU => UU.loadoutPerkId === yU));
+        return {
+          name: oU.loadoutPerkName,
+          owned: oU.loadoutPerkOwned,
+          equipped: oU.loadoutPerkEquipped
+        }
+      }
+      const qU = Ro(UU, oU.loadoutTargetSection),
+        RU = qU.loadoutSlotOptions.find((UU => UU.loadoutOptionId === yU));
+      return {
+        name: RU.loadoutOptionName,
+        owned: RU.loadoutOptionOwnedTier > 0,
+        equipped: qU.loadoutSlotEquippedId === yU
+      }
+    }
+
+    function Oo(UU, oU, yU, qU) {
+      const [RU, DU] = UU(`${OU}:${oU}`, {
+        [yU]: "\x01"
+      }).split("\x01");
+      return (0, aU.jsxs)(aU.Fragment, {
+        children: [RU, (0, aU.jsx)("span", {
+          className: "LoadoutWalkthroughName",
+          children: qU
+        }), DU]
+      })
+    }
+
+    function Jo(UU) {
+      let {
+        view: oU,
+        onDismiss: yU,
+        children: RU
+      } = UU;
+      const {
+        t: DU
+      } = (0, TU.J)(), VU = oU.loadout, kU = oU.open ? VU.loadoutWalkthrough.map((UU => ({
+        target: UU,
+        info: ao(VU, UU)
+      }))).find((UU => {
+        let {
+          info: oU
+        } = UU;
+        return !oU.equipped
+      })) : void 0;
+      let MU = null,
+        ZU = null;
+      if (void 0 !== kU) {
         const {
-          clientWidth: VV,
-          clientHeight: XV
-        } = this.canvas;
-        this.canvas.width = Math.round(VV * this.scale), this.canvas.height = Math.round(XV * this.scale)
+          target: UU,
+          info: yU
+        } = kU;
+        oU.slot !== UU.loadoutTargetSection ? (MU = {
+          kind: "section",
+          id: UU.loadoutTargetSection
+        }, ZU = Oo(DU, "loadoutWalkthroughSection", "section", DU(Fo[UU.loadoutTargetSection]))) : oU.selectedId !== UU.loadoutTargetId ? (MU = {
+          kind: "OP",
+          id: UU.loadoutTargetId
+        }, ZU = Oo(DU, "loadoutWalkthroughPick", "name", yU.name)) : (MU = {
+          kind: "act",
+          id: UU.loadoutTargetId
+        }, ZU = Oo(DU, yU.owned ? "loadoutWalkthroughEquip" : "loadoutWalkthroughUnlock", "name", yU.name))
       }
-      count(VV) {
-        return Math.round(this.options.phone ? VV / 2 : VV)
-      }
-      add(VV) {
-        this.particles.push({
-          motion: "fall",
-          YG: 0,
-          nG: 0,
-          gravity: 0,
-          drag: 0,
-          rotation: Math.random() * Math.PI * 2,
-          spin: 0,
-          flutterSpeed: 0,
-          fromX: VV.x,
-          fromY: VV.y,
-          toX: VV.x,
-          toY: VV.y,
-          floorY: 1 / 0,
-          additive: !1,
-          ...VV,
-          flutter: Math.random() * Math.PI * 2,
-          ageMs: 0
-        }), this.wake()
-      }
-      charge(VV, XV, PV) {
-        for (let tV = 0; tV < this.count(18 + 8 * this.options.tier); tV++) {
-          const tV = Math.random() * Math.PI * 2,
-            pV = xV([120, 240]);
-          this.add({
-            sprite: this.sprites.spark,
-            motion: "converge",
-            x: VV,
-            y: XV,
-            fromX: VV + Math.cos(tV) * pV,
-            fromY: XV + Math.sin(tV) * pV,
-            size: xV([.5, 1]),
-            lifeMs: PV * xV([.55, 1]),
-            additive: !0
+      const nU = null === MU ? null : function(UU) {
+          return `${UU.kind}:${UU.id}`
+        }(MU),
+        [hU, PU] = (0, qU.useState)(null),
+        pU = (0, qU.useCallback)((UU => {
+          PU((oU => null !== UU ? {
+            key: nU,
+            node: UU
+          } : (null === oU || void 0 === oU ? void 0 : oU.key) === nU ? null : oU))
+        }), [nU]),
+        mU = null !== nU && (null === hU || void 0 === hU ? void 0 : hU.key) === nU ? hU.node : null;
+      return (0, aU.jsxs)(so.Provider, {
+        value: {
+          step: MU,
+          targetRef: pU
+        },
+        children: [RU, null !== MU && null !== mU && (0, aU.jsx)(Go, {
+          target: mU,
+          placement: eo[MU.kind],
+          onDismiss: yU,
+          children: ZU
+        }, nU)]
+      })
+    }
+
+    function Go(UU) {
+      let {
+        target: oU,
+        placement: yU,
+        onDismiss: RU,
+        children: DU
+      } = UU;
+      const {
+        t: VU
+      } = (0, TU.J)(), kU = (0, qU.useRef)(oU);
+      return kU.current = oU, (0, Ko.u)("popup", kU, RU), (0, aU.jsxs)(wo.g, {
+        target: oU,
+        placement: yU,
+        className: "LoadoutWalkthroughStep",
+        spotlightMargin: 10,
+        children: [(0, aU.jsxs)("div", {
+          className: "LoadoutWalkthroughHeader",
+          children: [(0, aU.jsx)("img", {
+            className: "LoadoutWalkthroughPortrait",
+            src: Co,
+            alt: "",
+            draggable: !1
+          }), (0, aU.jsx)("span", {
+            className: "LoadoutWalkthroughSpeaker",
+            children: VU(`${OU}:operatorName`)
+          }), (0, aU.jsx)(pU.i, {
+            onClick: RU,
+            ariaLabel: VU(`${OU}:loadoutWalkthroughClose`),
+            padIgnore: !0
+          })]
+        }), (0, aU.jsx)("p", {
+          className: "LoadoutWalkthroughText",
+          children: DU
+        })]
+      })
+    }
+    const Yo = new Set(["loadoutStatReload", "loadoutStatResupply"]);
+
+    function Qo(UU) {
+      let {
+        cost: oU,
+        loadout: yU
+      } = UU;
+      const {
+        t: qU
+      } = (0, TU.J)();
+      return oU.loadoutCostCoins <= 0 && 0 === oU.loadoutCostParts.length ? (0, aU.jsx)("span", {
+        className: "LoadoutCost",
+        children: qU(`${OU}:loadoutFree`)
+      }) : (0, aU.jsxs)("span", {
+        className: "LoadoutCost",
+        children: [oU.loadoutCostCoins > 0 && (0, aU.jsx)(AU, {
+          itemName: JU,
+          amount: oU.loadoutCostCoins,
+          AZ: yU.loadoutCoins
+        }), oU.loadoutCostParts.map((UU => {
+          const oU = qo(yU, UU.loadoutPartCurrency);
+          return (0, aU.jsx)(AU, {
+            itemName: oU.loadoutHeldPartItem,
+            amount: UU.loadoutPartAmount,
+            AZ: oU.loadoutHeldPartAmount
+          }, UU.loadoutPartCurrency)
+        }))]
+      })
+    }
+    const Ao = {
+      loadoutStatFireRate: `${OU}:loadoutUnitPerMinute`,
+      loadoutStatReload: `${OU}:loadoutUnitSeconds`,
+      loadoutStatResupply: `${OU}:loadoutUnitSeconds`
+    };
+
+    function Ho(UU) {
+      return "loadoutStatPotency" === UU.loadoutStatKind ? (0, fU.ab)(UU.loadoutStatValue) : String(UU.loadoutStatValue)
+    }
+
+    function bo(UU) {
+      var oU;
+      let {
+        option: yU
+      } = UU;
+      const {
+        t: qU
+      } = (0, TU.J)(), RU = yU.loadoutOptionTiers, DU = null === (oU = RU[0]) || void 0 === oU ? void 0 : oU.loadoutTierStats.map((UU => UU.loadoutStatKind));
+      if (!DU || 0 === DU.length) return null;
+      const VU = yU.loadoutOptionOwnedTier,
+        kU = (UU, oU) => {
+          var yU;
+          return null === (yU = RU[UU]) || void 0 === yU ? void 0 : yU.loadoutTierStats.find((UU => UU.loadoutStatKind === oU))
+        };
+      return (0, aU.jsxs)("table", {
+        className: "LoadoutTierTable",
+        children: [(0, aU.jsx)("thead", {
+          children: (0, aU.jsxs)("tr", {
+            children: [(0, aU.jsx)("th", {}), RU.map(((UU, oU) => (0, aU.jsx)("th", {
+              className: ZU()({
+                Current: oU + 1 === VU,
+                Next: oU === VU
+              }),
+              children: qU(`${OU}:loadoutTier`, {
+                tier: (0, fU.ab)(oU + 1)
+              })
+            }, oU)))]
           })
-        }
-      }
-      burst(VV, XV, PV, tV) {
-        const pV = yV[this.options.wrap];
-        for (let fV = 0; fV < this.count(PV); fV++) {
-          const PV = -Math.PI / 2 + (Math.random() - .5) * Math.PI * 1.5,
-            fV = xV(pV.speed);
-          this.add({
-            sprite: HV(this.sprites.burst),
-            x: VV + 30 * (Math.random() - .5),
-            y: XV,
-            YG: Math.cos(PV) * fV,
-            nG: Math.sin(PV) * fV,
-            gravity: pV.gravity,
-            drag: pV.drag,
-            spin: 14 * (Math.random() - .5),
-            flutterSpeed: pV.flutter ? xV([8, 16]) : 0,
-            size: xV([.7, 1.15]),
-            lifeMs: xV(pV.lifeMs),
-            floorY: pV.bounce ? tV : 1 / 0
+        }), (0, aU.jsx)("tbody", {
+          children: DU.map((UU => {
+            const oU = Ao[UU];
+            return (0, aU.jsxs)("tr", {
+              children: [(0, aU.jsxs)("th", {
+                scope: "row",
+                children: [qU(`${OU}:${UU}`), oU && (0, aU.jsx)("span", {
+                  className: "LoadoutStatUnit",
+                  children: qU(oU)
+                })]
+              }), RU.map(((oU, yU) => {
+                const qU = kU(yU, UU),
+                  RU = yU > 0 ? kU(yU - 1, UU) : void 0,
+                  DU = qU && RU ? qU.loadoutStatValue - RU.loadoutStatValue : 0,
+                  MU = Yo.has(UU) ? DU < 0 : DU > 0,
+                  nU = yU === VU;
+                return (0, aU.jsxs)("td", {
+                  className: ZU()({
+                    Current: yU + 1 === VU,
+                    Next: nU,
+                    Gain: MU,
+                    Owned: yU < VU
+                  }),
+                  children: [nU && MU && (0, aU.jsx)("span", {
+                    className: "LoadoutGainArrow",
+                    "aria-hidden": "true",
+                    children: DU < 0 ? "\u25bc" : "\u25b2"
+                  }), qU ? Ho(qU) : "-"]
+                }, yU)
+              }))]
+            }, UU)
+          }))
+        })]
+      })
+    }
+
+    function xo(UU) {
+      let {
+        view: oU,
+        controller: yU,
+        slot: qU,
+        option: RU
+      } = UU;
+      const {
+        t: DU
+      } = (0, TU.J)(), VU = oU.loadout, kU = RU.loadoutOptionOwnedTier, MU = RU.loadoutOptionTiers.length, ZU = qU.loadoutSlotEquippedId === RU.loadoutOptionId, nU = kU < MU ? RU.loadoutOptionTiers[kU].loadoutTierCost : null, hU = null !== nU && yo(VU, nU), PU = RU.loadoutOptionId, mU = ro();
+      return (0, aU.jsxs)(aU.Fragment, {
+        children: [(0, aU.jsx)(zo, {
+          icon: RU.loadoutOptionIcon,
+          name: RU.loadoutOptionName,
+          status: 0 === kU ? DU(`${OU}:loadoutLocked`) : MU > 1 ? DU(`${OU}:loadoutTier`, {
+            tier: (0, fU.ab)(kU)
+          }) : null,
+          locked: 0 === kU,
+          equipped: ZU
+        }), (0, aU.jsx)("p", {
+          className: "BoardDescription",
+          children: RU.loadoutOptionDescription
+        }), (0, aU.jsx)(bo, {
+          option: RU
+        }), (0, aU.jsxs)("div", {
+          ref: mU("act", PU),
+          className: "BoardActions",
+          children: [null !== nU && (0, aU.jsxs)("div", {
+            className: "LoadoutBuy",
+            children: [(0, aU.jsx)(Qo, {
+              cost: nU,
+              loadout: VU
+            }), (0, aU.jsx)(pU.l, {
+              disabled: !hU || oU.pending,
+              onClick: () => {
+                yU.act(0 === kU ? "loadoutUnlock" : "loadoutUpgrade", PU)
+              },
+              children: 0 === kU ? DU(`${OU}:loadoutUnlock`) : DU(`${OU}:loadoutUpgrade`, {
+                tier: (0, fU.ab)(kU + 1)
+              })
+            })]
+          }), null === nU && MU > 1 && (0, aU.jsx)("span", {
+            className: "BoardHint",
+            children: DU(`${OU}:loadoutMaxed`)
+          }), kU > 0 && !ZU && (0, aU.jsx)(pU.e, {
+            disabled: oU.pending,
+            onClick: () => {
+              yU.act("loadoutEquip", PU)
+            },
+            children: DU(`${OU}:loadoutEquip`)
+          })]
+        })]
+      })
+    }
+
+    function No(UU) {
+      let {
+        view: oU,
+        controller: yU,
+        perk: qU
+      } = UU;
+      const {
+        t: RU
+      } = (0, TU.J)(), DU = oU.loadout, VU = Do(DU), kU = qU.loadoutPerkId, MU = ro();
+      return (0, aU.jsxs)(aU.Fragment, {
+        children: [(0, aU.jsx)(zo, {
+          icon: qU.loadoutPerkIcon,
+          name: qU.loadoutPerkName,
+          status: qU.loadoutPerkOwned ? null : RU(`${OU}:loadoutLocked`),
+          locked: !qU.loadoutPerkOwned,
+          equipped: qU.loadoutPerkEquipped
+        }), (0, aU.jsx)("p", {
+          className: "BoardDescription",
+          children: qU.loadoutPerkDescription
+        }), (0, aU.jsxs)("div", {
+          ref: MU("act", kU),
+          className: "BoardActions",
+          children: [!qU.loadoutPerkOwned && (0, aU.jsxs)("div", {
+            className: "LoadoutBuy",
+            children: [(0, aU.jsx)(Qo, {
+              cost: qU.loadoutPerkCost,
+              loadout: DU
+            }), (0, aU.jsx)(pU.l, {
+              disabled: !yo(DU, qU.loadoutPerkCost) || oU.pending,
+              onClick: () => {
+                yU.act("loadoutUnlock", kU)
+              },
+              children: RU(`${OU}:loadoutUnlock`)
+            })]
+          }), qU.loadoutPerkOwned && !qU.loadoutPerkEquipped && (0, aU.jsx)(pU.e, {
+            disabled: VU || oU.pending,
+            onClick: () => {
+              yU.act("loadoutEquip", kU)
+            },
+            children: RU(`${OU}:loadoutEquip`)
+          }), qU.loadoutPerkOwned && !qU.loadoutPerkEquipped && VU && (0, aU.jsx)("span", {
+            className: "BoardHint",
+            children: RU(`${OU}:loadoutSocketsFullHint`)
+          }), qU.loadoutPerkEquipped && (0, aU.jsx)(pU.S, {
+            disabled: oU.pending,
+            onClick: () => {
+              yU.act("loadoutUnequip", kU)
+            },
+            children: RU(`${OU}:loadoutUnequip`)
+          })]
+        })]
+      })
+    }
+
+    function zo(UU) {
+      let {
+        icon: oU,
+        name: yU,
+        status: qU,
+        locked: RU,
+        equipped: DU
+      } = UU;
+      const {
+        t: VU
+      } = (0, TU.J)();
+      return (0, aU.jsxs)(NU, {
+        icon: (0, aU.jsx)(YU, {
+          itemName: oU
+        }),
+        name: yU,
+        children: [null !== qU && (0, aU.jsx)("span", {
+          className: ZU()("LoadoutStatusText", {
+            Locked: RU
+          }),
+          children: qU
+        }), DU && (0, aU.jsx)("span", {
+          className: "BoardBadge",
+          children: VU(`${OU}:loadoutEquippedBadge`)
+        })]
+      })
+    }
+
+    function vo(UU) {
+      let {
+        view: oU,
+        controller: yU
+      } = UU;
+      const qU = oU.loadout;
+      if ("loadoutPerks" === oU.slot) {
+        const UU = qU.loadoutPerks.find((UU => UU.loadoutPerkId === oU.selectedId));
+        return (0, aU.jsx)("section", {
+          className: "BoardDetail",
+          children: UU && (0, aU.jsx)(No, {
+            view: oU,
+            controller: yU,
+            perk: UU
           })
-        }
-        for (let fV = 0; fV < this.count(16 + 8 * this.options.tier); fV++) {
-          const PV = Math.random() * Math.PI * 2,
-            tV = xV([300, 900]);
-          this.add({
-            sprite: this.sprites.spark,
-            x: VV,
-            y: XV,
-            YG: Math.cos(PV) * tV,
-            nG: Math.sin(PV) * tV,
-            gravity: 200,
-            drag: .05,
-            size: xV([.4, .9]),
-            lifeMs: xV([350, 700]),
-            additive: !0
-          })
-        }
-      }
-      linger(VV, XV, PV) {
-        const tV = performance.now();
-        this.embersX = VV, this.embersUntil = tV + XV, this.rainUntil = PV ? tV + Math.min(XV, 1800) : 0, this.wake()
-      }
-      spawnLingering(VV) {
-        const {
-          clientWidth: XV,
-          clientHeight: PV
-        } = this.canvas, tV = performance.now(), pV = (tV < this.embersUntil ? this.count(14) : 0) + (tV < this.rainUntil ? this.count(50) : 0);
-        for (this.spawnCarry += pV * VV / 1e3; this.spawnCarry >= 1;) this.spawnCarry--, tV < this.rainUntil && Math.random() < .75 ? this.add({
-          sprite: HV(this.sprites.rain),
-          x: Math.random() * XV,
-          y: -20,
-          YG: 60 * (Math.random() - .5),
-          nG: xV([160, 320]),
-          gravity: 500,
-          drag: .2,
-          spin: 8 * (Math.random() - .5),
-          flutterSpeed: xV([6, 12]),
-          size: xV([.6, 1]),
-          lifeMs: 2200
-        }) : this.add({
-          sprite: this.sprites.spark,
-          motion: "float",
-          x: this.embersX + (Math.random() - .5) * Math.min(XV, 420),
-          y: PV * xV([.55, .8]),
-          YG: 20 * (Math.random() - .5),
-          nG: -xV([30, 70]),
-          drag: .6,
-          size: xV([.3, .6]),
-          lifeMs: xV([1200, 2e3]),
-          additive: !0
         })
       }
-      clear() {
-        var VV;
-        this.particles.length = 0, this.embersUntil = 0, this.rainUntil = 0, null === (VV = this.context) || void 0 === VV || VV.clearRect(0, 0, this.canvas.width, this.canvas.height)
-      }
-      stop() {
-        this.stopped = !0, cancelAnimationFrame(this.frame), this.frame = 0, this.clear(), this.canvas.style.visibility = "hidden"
-      }
-      wake() {
-        0 !== this.frame || this.stopped || (this.lastAt = performance.now(), this.frame = requestAnimationFrame(this.rc), this.canvas.style.visibility = "visible")
-      }
-      step(VV) {
-        const XV = VV / 1e3;
-        let PV = 0;
-        for (const tV of this.particles)
-          if (tV.ageMs += VV, !(tV.ageMs >= tV.lifeMs)) {
-            if ("converge" === tV.motion) {
-              const VV = tV.ageMs / tV.lifeMs,
-                XV = VV * VV * VV;
-              tV.x = tV.fromX + (tV.toX - tV.fromX) * XV, tV.y = tV.fromY + (tV.toY - tV.fromY) * XV
-            } else {
-              const VV = Math.pow(1 - tV.drag, XV);
-              tV.YG *= VV, tV.nG = tV.nG * VV + tV.gravity * XV, tV.x += tV.YG * XV, tV.y += tV.nG * XV, tV.y > tV.floorY && tV.nG > 0 && (tV.y = tV.floorY, tV.nG *= -.35, tV.YG *= .6, tV.floorY = 1 / 0)
-            }
-            tV.rotation += tV.spin * XV, tV.flutter += tV.flutterSpeed * XV, this.particles[PV++] = tV
-          } this.particles.length = PV
-      }
-      draw() {
-        const VV = this.context;
-        if (VV) {
-          VV.setTransform(1, 0, 0, 1, 0, 0), VV.clearRect(0, 0, this.canvas.width, this.canvas.height);
-          for (const XV of this.particles) {
-            const PV = XV.ageMs / XV.lifeMs,
-              tV = "converge" === XV.motion ? .35 + .65 * PV : Math.min(1, 4 * (1 - PV)),
-              pV = XV.size,
-              fV = Math.cos(XV.rotation) * pV,
-              IV = Math.sin(XV.rotation) * pV,
-              SV = 0 === XV.flutterSpeed ? 1 : Math.cos(XV.flutter);
-            VV.globalAlpha = tV, VV.globalCompositeOperation = XV.additive ? "lighter" : "source-over", VV.setTransform(fV * SV, IV * SV, -IV, fV, XV.x * this.scale, XV.y * this.scale);
-            const {
-              image: gV
-            } = XV.sprite;
-            VV.drawImage(gV, -gV.width / 2, -gV.height / 2)
-          }
-          VV.globalAlpha = 1, VV.globalCompositeOperation = "source-over"
-        }
-      }
+      const RU = Ro(qU, oU.slot),
+        DU = RU.loadoutSlotOptions.find((UU => UU.loadoutOptionId === oU.selectedId));
+      return (0, aU.jsx)("section", {
+        className: "BoardDetail",
+        children: DU && (0, aU.jsx)(xo, {
+          view: oU,
+          controller: yU,
+          slot: RU,
+          option: DU
+        })
+      })
     }
-    var VX = PV(3608),
-      XX = PV(1845),
-      PX = PV(1850),
-      tX = PV(3407);
-    var pX = PV(4910);
-    const fX = 5e3;
 
-    function IX(VV) {
+    function to(UU) {
       let {
-        request: XV
-      } = VV;
+        view: oU,
+        controller: yU
+      } = UU;
       const {
-        t: PV
-      } = (0, IV.F)(), {
-        userContext: pV
-      } = (0, wV.d)(), {
-        gift: sV,
-        preview: lV
-      } = XV, {
-        isTouchScreen: EV
-      } = (0, SV.k)(["isTouchScreen"]), OV = function(VV) {
-        var XV;
-        const PV = CV.l.find((XV => XV.id === VV));
-        return null !== (XV = null === PV || void 0 === PV ? void 0 : PV.id) && void 0 !== XV ? XV : "classic"
-      }(sV.wrap), dV = (aV = sV.gems) >= BV[3] ? 3 : aV >= BV[2] ? 2 : 1;
-      var aV;
-      const iV = `${OV}:t${dV}`,
-        [uV] = (0, tV.useState)((() => function(VV, XV) {
-          const [PV] = VV.cosmeticPacks;
-          let tV = null;
-          if ((0, VX.f)(VV) ? tV = "rank" : void 0 === PV && VV.premiumCurrency > 0 && (tV = "gems"), void 0 === PV) return {
-            cosmetics: XV,
-            badge: tV
-          };
-          const pV = (0, XX.h)(PV),
-            fV = void 0 === pV ? void 0 : PX.c[pV];
-          if (void 0 !== fV) return {
-            cosmetics: fV.cosmetics,
-            badge: tV
-          };
-          const IV = {
-              ...XV
-            },
-            SV = new Set;
-          for (const gV of (0, tX.i)(PV)) {
-            const [VV, XV] = gV.split("|");
-            SV.has(VV) || (SV.add(VV), IV[VV] = XV)
-          }
-          return {
-            cosmetics: IV,
-            badge: tV
-          }
-        }(sV.items, {
-          ...pV.getPlayerCosmetics()
-        }))),
-        [vV, QV] = (0, tV.useState)("arrive"),
-        [qV, GV] = (0, tV.useState)(0),
-        [JV, NV] = (0, tV.useState)(!1),
-        [RV, MV] = (0, tV.useState)(!1),
-        [AV, yV] = (0, tV.useState)(!1),
-        xV = (0, tV.useRef)(null),
-        HV = (0, tV.useRef)(null),
-        IX = {
-          box: (0, tV.useRef)(null),
-          body: (0, tV.useRef)(null),
-          lid: (0, tV.useRef)(null),
-          seam: (0, tV.useRef)(null),
-          character: (0, tV.useRef)(null),
-          ring: (0, tV.useRef)(null),
-          beam: (0, tV.useRef)(null),
-          flash: (0, tV.useRef)(null),
-          shake: (0, tV.useRef)(null),
-          canvas: (0, tV.useRef)(null)
-        };
-      (0, nV.d)("paused"), (0, tV.useEffect)((() => {
-        const VV = setTimeout((() => {
-          yV(!0)
-        }), fX);
-        return () => {
-          clearTimeout(VV)
-        }
-      }), []), (0, tV.useEffect)((() => {
-        const VV = (0, pX.b)(),
-          PV = IX.canvas.current,
-          tV = PV && !VV ? new mV(PV, {
-            wrap: OV,
-            tier: dV,
-            phone: EV
-          }) : null,
-          pV = () => {
-            null === tV || void 0 === tV || tV.resize()
-          };
-        window.addEventListener("resize", pV),
-          function(VV) {
-            for (const XV of ["wobble", "pop", "sparkle", "sting"]) WV.c.preload(zV(XV, VV))
-          }(dV), QV("arrive");
-        const fV = new DV({
-          box: IX.box.current,
-          body: IX.body.current,
-          lid: IX.lid.current,
-          seam: IX.seam.current,
-          character: IX.character.current,
-          ring: IX.ring.current,
-          beam: IX.beam.current,
-          flash: IX.flash.current,
-          shake: IX.shake.current
-        }, {
-          tier: dV,
-          timeline: oV(dV),
-          reducedMotion: VV,
-          fx: tV,
-          onPhase: QV,
-          onOpened: () => {
-            var VV;
-            lV || ((0, gV.reportAnalyticsClick)({
-              id: "gift.open_anim",
-              value: iV
-            }), null === (VV = XV.onOpened) || void 0 === VV || VV.call(XV))
-          }
-        });
-        return HV.current = fV, fV.arrive(), () => {
-          window.removeEventListener("resize", pV), fV.dispose(), tV && (! function(VV) {
-            if (VV.frameMs.length < 10) return;
-            const XV = [...VV.frameMs].sort(((VV, XV) => VV - XV)),
-              PV = {
-                frames: XV.length,
-                medianFps: Math.round(1e3 / Math.max(XV[Math.floor(XV.length / 2)], 1)),
-                p95FrameMs: Math.round(XV[Math.floor(.95 * XV.length)])
-              };
-            window.giftOpeningFrames = PV, console.info("[gift-opening] frames", PV)
-          }(tV), tV.stop())
-        }
-      }), [qV]);
-      const SX = () => {
-          (0, UV.c)(XV)
-        },
-        gX = () => {
-          var VV;
-          lV || (0, gV.reportAnalyticsClick)({
-            id: "gift.open_skip",
-            value: `${iV}:${vV}`
-          }), null === (VV = HV.current) || void 0 === VV || VV.skip()
-        },
-        jX = JV || RV || AV,
-        ZX = "arrive" === vV || "wait" === vV || "charge" === vV,
-        cX = "charge" === vV || "reveal" === vV || "card" === vV || "wait" === vV && jX,
-        bX = {
-          "--gift-tier": hV[dV]
-        };
-      return (0, eV.jsx)(ZV.c, {
-        className: "GiftOpeningScreen",
-        close: "done" === vV ? SX : cX ? gX : () => {},
-        togglePointerLock: !0,
-        forcePointerUnlock: !0,
-        globallyUniqueKey: "giftOpening",
-        closeOnPressBackground: !1,
-        children: (0, eV.jsxs)("div", {
-          className: fV()("GiftOpening", `GiftOpeningTier${dV}`, `GiftOpeningPhase_${vV}`, {
-            GiftOpeningDrawn: JV
-          }),
-          style: bX,
-          ref: IX.shake,
-          children: [(0, eV.jsx)("div", {
-            className: "GiftOpeningBackdrop"
-          }), (0, eV.jsx)("div", {
-            className: "GiftOpeningRays"
-          }), (0, eV.jsxs)("div", {
-            className: "GiftOpeningStage",
-            children: [(0, eV.jsx)("div", {
-              className: "GiftOpeningBeam",
-              ref: IX.beam
-            }), (0, eV.jsxs)("div", {
-              className: "GiftOpeningCharacter",
-              ref: IX.character,
-              children: [(0, eV.jsx)(tV.Suspense, {
-                fallback: null,
-                children: (0, eV.jsx)(LV.c, {
-                  ref: xV,
-                  framing: "store",
-                  owner: "other",
-                  turntableFromYaw: ZX ? null : jV.b.store.yaw,
-                  onNoWebGl: () => {
-                    MV(!0)
-                  },
-                  onReady: () => {
-                    var VV, XV;
-                    null === (VV = xV.current) || void 0 === VV || VV.resetCamera(), null === (XV = xV.current) || void 0 === XV || XV.setAllCosmetics(uV.cosmetics)
-                  },
-                  onDrawn: () => {
-                    NV(!0)
-                  }
-                })
-              }), (RV || !ZX && !JV) && (0, eV.jsx)("div", {
-                className: "GiftOpeningHead",
-                children: (0, eV.jsx)(TV.b, {
-                  cosmetics: uV.cosmetics
-                })
-              }), uV.badge && (0, eV.jsx)("div", {
-                className: "GiftOpeningBadge",
-                children: "gems" === uV.badge ? (0, eV.jsx)(kV.g, {}) : (0, eV.jsx)(bV.e, {
-                  name: "bolt"
-                })
-              })]
-            }), (0, eV.jsx)(YV, {
-              wrap: OV,
-              className: fV()("GiftOpeningBox", {
-                GiftOpeningBoxIdle: "wait" === vV
-              }),
-              rootRef: IX.box,
-              bodyRef: IX.body,
-              lidRef: IX.lid,
-              seamRef: IX.seam
-            }), (0, eV.jsx)("div", {
-              className: "GiftOpeningRing",
-              ref: IX.ring
-            })]
-          }), (0, eV.jsx)("canvas", {
-            className: "GiftOpeningFx",
-            ref: IX.canvas
-          }), (0, eV.jsx)("div", {
-            className: "GiftOpeningFlash",
-            ref: IX.flash
-          }), ZX && (0, eV.jsxs)("div", {
-            className: "GiftOpeningTitle",
-            children: [(0, eV.jsx)("div", {
-              className: "SmallTextBold",
-              children: PV("giftOpening:sentYou", {
-                name: sV.senderName
-              })
-            }), (0, eV.jsx)(KV, {
-              gift: sV
-            })]
-          }), "wait" === vV && jX && (0, eV.jsx)("div", {
-            className: "GiftOpeningHint SmallTextBold",
-            children: PV("giftOpening:tapToOpen")
-          }), (0, eV.jsx)(FV, {
-            gift: sV,
-            shown: "card" === vV || "done" === vV
-          }), "done" !== vV && (0, eV.jsx)("button", {
+        t: qU
+      } = (0, TU.J)(), RU = oU.loadout, DU = ro();
+      return (0, aU.jsxs)("nav", {
+        className: "LoadoutKit",
+        "aria-label": qU(`${OU}:loadoutKit`),
+        children: [RU.loadoutSlots.map((UU => {
+          const RU = UU.loadoutSlotOptions.find((oU => oU.loadoutOptionId === UU.loadoutSlotEquippedId));
+          return (0, aU.jsxs)("button", {
+            ref: DU("section", UU.loadoutSlotKind),
             type: "button",
-            className: "GiftOpeningTap",
-            "data-pad-default-focus": !0,
-            "aria-label": PV("giftOpening:tapToOpen"),
+            className: ZU()("LoadoutKitSlot", {
+              Selected: oU.slot === UU.loadoutSlotKind
+            }),
             onClick: () => {
-              var VV;
-              ("wait" !== vV || jX) && (null === (VV = HV.current) || void 0 === VV || VV.tap())
-            }
-          }), cX && (0, eV.jsxs)(cV.e, {
-            className: "GiftOpeningSkip",
-            onClick: gX,
-            children: [PV("giftOpening:skip"), " ", (0, eV.jsx)(bV.e, {
-              name: "arrow-right"
-            })]
-          }), "done" === vV && (0, eV.jsx)(rV, {
-            gift: sV,
-            preview: lV,
-            analyticsValue: iV,
-            onReplay: () => {
-              GV(qV + 1)
+              yU.selectSlot(UU.loadoutSlotKind)
             },
-            onClose: SX
+            children: [(0, aU.jsx)("span", {
+              className: "LoadoutKitIcon",
+              children: RU && (0, aU.jsx)(YU, {
+                itemName: RU.loadoutOptionIcon
+              })
+            }), (0, aU.jsxs)("span", {
+              className: "LoadoutKitText",
+              children: [(0, aU.jsxs)("span", {
+                className: "LoadoutKitTop",
+                children: [(0, aU.jsx)("span", {
+                  className: "LoadoutKitLabel",
+                  children: qU(Fo[UU.loadoutSlotKind])
+                }), RU && (0, aU.jsx)(Uo.d, {
+                  owned: RU.loadoutOptionOwnedTier,
+                  total: RU.loadoutOptionTiers.length
+                })]
+              }), (0, aU.jsx)("span", {
+                className: "LoadoutKitName",
+                children: null === RU || void 0 === RU ? void 0 : RU.loadoutOptionName
+              })]
+            })]
+          }, UU.loadoutSlotKind)
+        })), (0, aU.jsx)(go, {
+          view: oU,
+          controller: yU
+        })]
+      })
+    }
+
+    function go(UU) {
+      let {
+        view: oU,
+        controller: yU
+      } = UU;
+      const {
+        t: qU
+      } = (0, TU.J)(), RU = oU.loadout, DU = RU.loadoutPerks.filter((UU => UU.loadoutPerkEquipped)), VU = ro();
+      return (0, aU.jsxs)("button", {
+        ref: VU("section", "loadoutPerks"),
+        type: "button",
+        className: ZU()("LoadoutKitSlot", "LoadoutPerks", {
+          Selected: "loadoutPerks" === oU.slot
+        }),
+        onClick: () => {
+          yU.selectSlot("loadoutPerks")
+        },
+        children: [(0, aU.jsxs)("span", {
+          className: "LoadoutKitTop",
+          children: [(0, aU.jsx)("span", {
+            className: "LoadoutKitLabel",
+            children: qU(Fo.loadoutPerks)
+          }), (0, aU.jsx)("span", {
+            className: "LoadoutPerkCount",
+            children: qU(`${OU}:loadoutPerkCount`, {
+              equipped: String(DU.length),
+              max: String(RU.loadoutMaxPerks)
+            })
+          })]
+        }), (0, aU.jsx)("span", {
+          className: "LoadoutSockets",
+          children: Array.from({
+            length: RU.loadoutMaxPerks
+          }, ((UU, oU) => {
+            const yU = DU[oU];
+            return (0, aU.jsxs)("span", {
+              className: ZU()("LoadoutSocket", {
+                Filled: yU,
+                Empty: !yU
+              }),
+              children: [(0, aU.jsx)("span", {
+                className: "LoadoutSocketWell",
+                children: yU && (0, aU.jsx)(YU, {
+                  itemName: yU.loadoutPerkIcon
+                })
+              }), (0, aU.jsx)("span", {
+                className: "LoadoutSocketName",
+                children: yU ? yU.loadoutPerkName : qU(`${OU}:loadoutPerkSocketEmpty`)
+              })]
+            }, oU)
+          }))
+        })]
+      })
+    }
+
+    function Lo(UU) {
+      let {
+        icon: oU,
+        name: yU,
+        selected: qU,
+        equipped: RU,
+        locked: DU,
+        ownedTier: VU,
+        tiers: kU,
+        buttonRef: MU,
+        onSelect: ZU
+      } = UU;
+      const {
+        t: nU
+      } = (0, TU.J)();
+      return (0, aU.jsxs)(xU, {
+        icon: (0, aU.jsx)(YU, {
+          itemName: oU
+        }),
+        name: yU,
+        selected: qU,
+        locked: DU,
+        buttonRef: MU,
+        onSelect: ZU,
+        children: [RU && (0, aU.jsx)("span", {
+          className: "BoardBadge",
+          children: nU(`${OU}:loadoutEquippedBadge`)
+        }), DU && (0, aU.jsx)("span", {
+          className: "BoardBadge Muted",
+          children: nU(`${OU}:loadoutLocked`)
+        }), !DU && (0, aU.jsx)(Uo.d, {
+          owned: VU,
+          total: kU
+        })]
+      })
+    }
+
+    function Io(UU) {
+      let {
+        view: oU,
+        controller: yU
+      } = UU;
+      const qU = oU.loadout,
+        RU = ro();
+      if ("loadoutPerks" === oU.slot) return (0, aU.jsx)("div", {
+        className: "BoardTiles",
+        children: qU.loadoutPerks.map((UU => (0, aU.jsx)(Lo, {
+          icon: UU.loadoutPerkIcon,
+          name: UU.loadoutPerkName,
+          selected: oU.selectedId === UU.loadoutPerkId,
+          equipped: UU.loadoutPerkEquipped,
+          locked: !UU.loadoutPerkOwned,
+          ownedTier: 0,
+          tiers: 0,
+          buttonRef: RU("OP", UU.loadoutPerkId),
+          onSelect: () => {
+            yU.select(UU.loadoutPerkId)
+          }
+        }, UU.loadoutPerkId)))
+      });
+      const DU = Ro(qU, oU.slot);
+      return (0, aU.jsx)("div", {
+        className: "BoardTiles",
+        children: DU.loadoutSlotOptions.map((UU => (0, aU.jsx)(Lo, {
+          icon: UU.loadoutOptionIcon,
+          name: UU.loadoutOptionName,
+          selected: oU.selectedId === UU.loadoutOptionId,
+          equipped: DU.loadoutSlotEquippedId === UU.loadoutOptionId,
+          locked: 0 === UU.loadoutOptionOwnedTier,
+          ownedTier: UU.loadoutOptionOwnedTier,
+          tiers: UU.loadoutOptionTiers.length,
+          buttonRef: RU("OP", UU.loadoutOptionId),
+          onSelect: () => {
+            yU.select(UU.loadoutOptionId)
+          }
+        }, UU.loadoutOptionId)))
+      })
+    }
+
+    function Bo(UU) {
+      let {
+        loadout: oU
+      } = UU;
+      return (0, aU.jsx)(zU, {
+        coins: oU.loadoutCoins,
+        children: oU.loadoutHeldParts.filter((UU => UU.loadoutHeldPartAmount > 0)).map((UU => (0, aU.jsx)(AU, {
+          itemName: UU.loadoutHeldPartItem,
+          amount: UU.loadoutHeldPartAmount
+        }, UU.loadoutHeldPartCurrency)))
+      })
+    }
+
+    function jo(UU) {
+      let {
+        controller: oU
+      } = UU;
+      const yU = (0, nU.l)(Po, oU.getSnapshot()),
+        {
+          t: qU
+        } = (0, TU.J)();
+      if (null === yU.loadout) return null;
+      const RU = yU.notice;
+      return (0, aU.jsx)(Jo, {
+        view: yU,
+        onDismiss: oU.dismiss,
+        children: (0, aU.jsxs)(GU, {
+          open: yU.open,
+          onDismiss: oU.dismiss,
+          title: qU(`${OU}:loadoutTitle`),
+          className: "ContainmentLoadoutPanel",
+          headerExtra: (0, aU.jsx)(Bo, {
+            loadout: yU.loadout
+          }),
+          statusRefused: null === RU || void 0 === RU ? void 0 : RU.loadoutNoticeRefused,
+          status: (0, aU.jsxs)(aU.Fragment, {
+            children: [(0, aU.jsx)("span", {
+              className: "LoadoutRadioBadge",
+              children: qU(`${OU}:loadoutRadioBadge`)
+            }), null !== RU && qU(`${OU}:${RU.loadoutNoticeKey}`, {
+              name: RU.loadoutNoticeName,
+              tier: (0, fU.ab)(RU.loadoutNoticeTier),
+              max: String(yU.loadout.loadoutMaxPerks)
+            })]
+          }),
+          children: [(0, aU.jsx)(to, {
+            view: yU,
+            controller: oU
+          }), (0, aU.jsx)(Io, {
+            view: yU,
+            controller: oU
+          }), (0, aU.jsx)(vo, {
+            view: yU,
+            controller: oU
           })]
         })
       })
     }
-  },
-  36499: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => SV,
-      g: () => pV,
-      j: () => cV
-    });
-    var tV = PV(1850);
 
-    function pV(VV) {
-      var XV;
+    function So(UU, oU, yU) {
+      const qU = UU.locatorEntries.find((UU => UU.locatorEntryId === yU));
+      if (!qU) return null;
+      const RU = qU.locatorEntryName;
+      if ("locatorDisarm" === oU) return qU.locatorEntryArmed ? {
+        board: uo(UU, null),
+        notice: Xo("locatorNoticeDisarmed", RU)
+      } : null;
+      if ("locatorArm" === oU) return qU.locatorEntryOwned && !qU.locatorEntryArmed ? {
+        board: uo(UU, yU),
+        notice: Xo("locatorNoticeArmed", RU)
+      } : null;
+      if (qU.locatorEntryOwned || UU.locatorCoins < qU.locatorEntryPrice) return null;
+      const DU = uo({
+        ...UU,
+        locatorCoins: UU.locatorCoins - qU.locatorEntryPrice
+      }, yU);
       return {
-        ...SV.store,
-        yaw: SV.store.yaw + (null !== (XV = tV.c[VV].previewYaw) && void 0 !== XV ? XV : 0)
+        board: {
+          ...DU,
+          locatorEntries: DU.locatorEntries.map((UU => UU.locatorEntryId === yU ? {
+            ...UU,
+            locatorEntryOwned: !0
+          } : UU))
+        },
+        notice: Xo("locatorNoticeBought", RU)
       }
     }
-    const fV = {
-        yaw: .61 * Math.PI,
-        pitch: Math.PI / 2.05,
-        radius: 30,
-        target: [0, 0, 0]
-      },
-      IV = {
-        ...fV,
-        radius: 33,
-        target: [0, 3.9, 0]
-      },
-      SV = {
-        player: fV,
-        store: IV,
-        showcase: {
-          ...IV,
-          target: [0, 1.9, 0]
+
+    function uo(UU, oU) {
+      return {
+        ...UU,
+        locatorEntries: UU.locatorEntries.map((UU => {
+          const yU = UU.locatorEntryId === oU;
+          return UU.locatorEntryArmed === yU ? UU : {
+            ...UU,
+            locatorEntryArmed: yU
+          }
+        }))
+      }
+    }
+
+    function Xo(UU, oU) {
+      return {
+        locatorNoticeKey: UU,
+        locatorNoticeRefused: !1,
+        locatorNoticeName: oU
+      }
+    }
+    const Eo = "containmentLocatorView";
+    class Wo extends oo {
+      constructor(UU, oU, yU, qU) {
+        super(UU, oU, yU, qU, ((UU, oU) => ({
+          messageType: "containmentLocatorAction",
+          data: {
+            locatorAction: UU,
+            locatorAnomalyId: oU
+          }
+        })), So), this.snapshot = this.buildSnapshot()
+      }
+      messageOpens(UU) {
+        return UU.locatorMessageOpens
+      }
+      messageNotice(UU) {
+        return UU.locatorNotice
+      }
+      openingSelection(UU) {
+        var oU;
+        const yU = UU.locatorEntries;
+        return (null !== (oU = yU.find((UU => UU.locatorEntryArmed))) && void 0 !== oU ? oU : yU[0]).locatorEntryId
+      }
+      buildSnapshot() {
+        return {
+          open: this.open,
+          locators: this.board,
+          selectedId: this.selectedId,
+          pending: this.requests.isPending(),
+          notice: this.notice
         }
+      }
+    }
+    const co = {
+        locatorContained: `${OU}:locatorFlavourContained`,
+        locatorEncountered: `${OU}:locatorFlavourEncountered`,
+        locatorUnseen: `${OU}:locatorFlavourUnseen`
+      },
+      io = {
+        codexAnyDifficulty: null,
+        codexNormalOnly: `${OU}:locatorAttunedNormal`,
+        codexHardOnly: `${OU}:locatorAttunedHard`
       };
 
-    function gV(VV, XV) {
-      VV instanceof Promise ? VV.then(XV).catch((VV => {
-        console.error("Couldn't open the preview", VV)
-      })) : XV(VV)
+    function fo() {
+      return (0, aU.jsx)(aU.Fragment, {
+        children: Array.from({
+          length: 5
+        }, ((UU, oU) => (0, aU.jsx)("span", {
+          className: "LocatorFly",
+          children: (0, aU.jsx)("img", {
+            src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAICAYAAADwdn+XAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgoBboMlb5LyUjD8YgNtHyJ6/d+Q/CILa1lz9YAbo4DCDLYxjQv3gt3AYQG90AdHkUQ/qhkjAb0BURkgcDmAQMo7sSXR7deyiGoIvDvIOsGasB+ACyBmTNACS0go3ibhumAAAAAElFTkSuQmCC",
+            alt: "",
+            draggable: !1
+          })
+        }, oU)))
+      })
     }
-    class jV {
-      constructor(VV) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, gV(VV, (VV => {
-          this.closed ? VV.close() : (this.opened = VV, null !== this.size && VV.resize(this.size.width, this.size.height), null !== this.view && VV.show(this.view))
-        }))
-      }
-      show(VV) {
-        var XV;
-        this.view = VV, null === (XV = this.opened) || void 0 === XV || XV.show(VV)
-      }
-      resize(VV, XV) {
-        var PV;
-        this.size = {
-          width: VV,
-          height: XV
-        }, null === (PV = this.opened) || void 0 === PV || PV.resize(VV, XV)
-      }
-      close() {
-        var VV;
-        this.closed = !0, null === (VV = this.opened) || void 0 === VV || VV.close(), this.opened = null
-      }
+
+    function Uy(UU) {
+      let {
+        entry: oU
+      } = UU;
+      const {
+        t: yU
+      } = (0, TU.J)();
+      return oU.locatorEntryArmed ? (0, aU.jsx)("span", {
+        className: "BoardBadge Armed",
+        children: yU(`${OU}:locatorArmedBadge`)
+      }) : oU.locatorEntryOwned ? (0, aU.jsx)("span", {
+        className: "BoardBadge",
+        children: yU(`${OU}:locatorOwnedBadge`)
+      }) : null
     }
-    class ZV {
-      constructor(VV) {
-        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(VV).then((VV => VV.ready)), gV(VV, (VV => {
-          this.closed ? VV.close() : (this.opened = VV, null !== this.size && VV.resize(...this.size))
-        }))
-      }
-      get dev() {
-        return this.opened.dev
-      }
-      isReady() {
-        var VV, XV;
-        return null !== (VV = null === (XV = this.opened) || void 0 === XV ? void 0 : XV.isReady()) && void 0 !== VV && VV
-      }
-      setCosmetic(VV, XV) {
-        var PV;
-        null === (PV = this.opened) || void 0 === PV || PV.setCosmetic(VV, XV)
-      }
-      setNametag(VV) {
-        var XV;
-        null === (XV = this.opened) || void 0 === XV || XV.setNametag(VV)
-      }
-      playEmote(VV) {
-        var XV;
-        null === (XV = this.opened) || void 0 === XV || XV.playEmote(VV)
-      }
-      setOrbit(VV) {
-        var XV;
-        null === (XV = this.opened) || void 0 === XV || XV.setOrbit(VV)
-      }
-      resetCamera() {
-        var VV;
-        null === (VV = this.opened) || void 0 === VV || VV.resetCamera()
-      }
-      async untilDrawn(VV) {
-        var XV;
-        await this.ready, await (null === (XV = this.opened) || void 0 === XV ? void 0 : XV.untilDrawn(VV))
-      }
-      resize() {
-        for (var VV, XV = arguments.length, PV = new Array(XV), tV = 0; tV < XV; tV++) PV[tV] = arguments[tV];
-        this.size = PV, null === (VV = this.opened) || void 0 === VV || VV.resize(...PV)
-      }
-      close() {
-        var VV;
-        this.closed = !0, null === (VV = this.opened) || void 0 === VV || VV.close(), this.opened = null
-      }
+
+    function oy(UU) {
+      let {
+        entry: oU,
+        coins: yU,
+        inTile: qU = !1
+      } = UU;
+      return (0, aU.jsx)(AU, {
+        itemName: JU,
+        amount: oU.locatorEntryPrice,
+        AZ: yU,
+        inTile: qU
+      })
     }
-    const cV = new class {
-      constructor() {
-        this.host = null, this.makeDefault = null
+
+    function yy(UU) {
+      let {
+        view: oU,
+        controller: yU,
+        entry: qU
+      } = UU;
+      const {
+        t: RU
+      } = (0, TU.J)(), DU = qU.locatorEntryId, VU = oU.locators.locatorEntries.find((UU => UU.locatorEntryArmed && UU !== qU));
+      return (0, aU.jsxs)("div", {
+        className: "BoardActions",
+        children: [qU.locatorEntryArmed && (0, aU.jsx)(pU.S, {
+          disabled: oU.pending,
+          onClick: () => {
+            yU.act("locatorDisarm", DU)
+          },
+          children: RU(`${OU}:locatorDisarm`)
+        }), qU.locatorEntryOwned && !qU.locatorEntryArmed && (0, aU.jsx)(pU.e, {
+          disabled: oU.pending,
+          onClick: () => {
+            yU.act("locatorArm", DU)
+          },
+          children: RU(`${OU}:locatorArm`)
+        }), !qU.locatorEntryOwned && (0, aU.jsxs)("div", {
+          className: "LocatorBuy",
+          children: [(0, aU.jsx)(oy, {
+            entry: qU,
+            coins: oU.locators.locatorCoins
+          }), (0, aU.jsx)(pU.l, {
+            disabled: oU.locators.locatorCoins < qU.locatorEntryPrice || oU.pending,
+            onClick: () => {
+              yU.act("locatorBuy", DU)
+            },
+            children: RU(`${OU}:locatorBuy`)
+          })]
+        }), VU && !qU.locatorEntryArmed && (0, aU.jsx)("span", {
+          className: "BoardHint",
+          children: RU(`${OU}:locatorReplacesHint`, {
+            name: VU.locatorEntryName
+          })
+        })]
+      })
+    }
+
+    function qy(UU) {
+      let {
+        entry: oU
+      } = UU;
+      return "locatorUnseen" === oU.locatorEntryStanding ? (0, aU.jsx)(YU, {
+        itemName: "Compass"
+      }) : (0, aU.jsx)(QU, {
+        anomalyId: oU.locatorEntryId,
+        caught: "locatorContained" === oU.locatorEntryStanding
+      })
+    }
+
+    function Ry(UU) {
+      let {
+        view: oU,
+        controller: yU,
+        entry: qU
+      } = UU;
+      const {
+        t: RU
+      } = (0, TU.J)(), DU = io[qU.locatorEntryDifficulty];
+      return (0, aU.jsxs)("section", {
+        className: "BoardDetail",
+        children: [(0, aU.jsxs)("div", {
+          className: ZU()("LocatorLabel", {
+            Armed: qU.locatorEntryArmed
+          }),
+          children: [(0, aU.jsx)(NU, {
+            icon: (0, aU.jsx)(qy, {
+              entry: qU
+            }),
+            name: RU(`${OU}:locatorName`, {
+              name: qU.locatorEntryName
+            }),
+            children: (0, aU.jsx)(Uy, {
+              entry: qU
+            })
+          }), (0, aU.jsx)("p", {
+            className: "BoardDescription",
+            children: RU(qU.locatorEntryArmed ? `${OU}:locatorFlavourArmed` : co[qU.locatorEntryStanding])
+          }), null !== DU && (0, aU.jsx)("p", {
+            className: "LocatorAttuned",
+            children: RU(DU)
+          }), (0, aU.jsx)("p", {
+            className: "BoardDescription LocatorUsage",
+            children: RU(`${OU}:locatorUsage`)
+          })]
+        }), (0, aU.jsx)(yy, {
+          view: oU,
+          controller: yU,
+          entry: qU
+        })]
+      })
+    }
+
+    function Dy(UU) {
+      let {
+        controller: oU
+      } = UU;
+      const yU = (0, nU.l)(Eo, oU.getSnapshot()),
+        {
+          t: qU
+        } = (0, TU.J)(),
+        RU = yU.locators;
+      if (null === RU) return null;
+      const DU = RU.locatorEntries.find((UU => UU.locatorEntryId === yU.selectedId)),
+        VU = yU.notice;
+      return (0, aU.jsxs)(GU, {
+        open: yU.open,
+        onDismiss: oU.dismiss,
+        title: qU(`${OU}:locatorTitle`),
+        className: "ContainmentLocatorPanel",
+        decor: (0, aU.jsx)(fo, {}),
+        headerExtra: (0, aU.jsx)(zU, {
+          coins: RU.locatorCoins
+        }),
+        statusRefused: null === VU || void 0 === VU ? void 0 : VU.locatorNoticeRefused,
+        status: (0, aU.jsxs)(aU.Fragment, {
+          children: [(0, aU.jsx)("span", {
+            className: "LocatorKeeperBadge",
+            children: qU(`${OU}:locatorKeeperName`)
+          }), null !== VU && qU(`${OU}:${VU.locatorNoticeKey}`, {
+            name: VU.locatorNoticeName
+          })]
+        }),
+        children: [(0, aU.jsx)("div", {
+          className: "BoardTiles",
+          children: RU.locatorEntries.map((UU => (0, aU.jsxs)(xU, {
+            icon: (0, aU.jsx)(qy, {
+              entry: UU
+            }),
+            name: UU.locatorEntryName,
+            selected: UU === DU,
+            locked: !1,
+            className: ZU()("LocatorTag", {
+              Armed: UU.locatorEntryArmed
+            }),
+            onSelect: () => {
+              oU.select(UU.locatorEntryId)
+            },
+            children: [(0, aU.jsx)(Uy, {
+              entry: UU
+            }), !UU.locatorEntryOwned && (0, aU.jsx)(oy, {
+              entry: UU,
+              coins: RU.locatorCoins,
+              inTile: !0
+            })]
+          }, UU.locatorEntryId)))
+        }), (0, aU.jsx)(Ry, {
+          view: yU,
+          controller: oU,
+          entry: DU
+        })]
+      })
+    }
+
+    function Vy(UU) {
+      let {
+        loadout: oU,
+        codex: yU,
+        locator: qU
+      } = UU;
+      return (0, aU.jsxs)(aU.Fragment, {
+        children: [(0, aU.jsx)(jo, {
+          controller: oU
+        }), (0, aU.jsx)(iU, {
+          controller: yU
+        }), (0, aU.jsx)(Dy, {
+          controller: qU
+        })]
+      })
+    }
+    var ky = yU(41408);
+    class My {
+      constructor(UU) {
+        this.sendMessageToServer = UU, this.replyTimer = null, this.listeners = new Set
       }
-      setHost(VV) {
-        this.host = VV
+      isPending() {
+        return null !== this.replyTimer
       }
-      setDefaultHost(VV) {
-        this.makeDefault = VV
+      send(UU, oU) {
+        return !this.isPending() && (this.replyTimer = setTimeout((() => {
+          this.replyTimer = null, oU(), this.notify()
+        }), ky.b), this.sendMessageToServer(UU), this.notify(), !0)
       }
-      current() {
-        if (null === this.host) {
-          if (null === this.makeDefault) throw new Error("no preview host");
-          this.host = this.makeDefault()
+      settle() {
+        return null !== this.replyTimer && (clearTimeout(this.replyTimer), this.replyTimer = null, !0)
+      }
+      subscribe(UU) {
+        return this.listeners.add(UU), () => {
+          this.listeners.delete(UU)
         }
-        return this.host
       }
-      openMob(VV) {
-        return new jV(this.current().openMob(VV))
+      dispose() {
+        this.settle(), this.listeners.clear()
       }
-      openPet(VV) {
-        return new jV(this.current().openPet(VV))
-      }
-      openMobLineup(VV) {
-        return new jV(this.current().openMobLineup(VV))
-      }
-      sharesCharacter() {
-        return !0 === this.current().sharesCharacter
-      }
-      openCharacter(VV, XV) {
-        return new ZV(this.current().openCharacter(VV, XV))
+      notify() {
+        for (const UU of this.listeners) UU()
       }
     }
-  },
-  36497: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => tV.e,
-      f: () => tV.g,
-      h: () => tV.j
-    });
-    var tV = PV(36499);
-    class pV {
-      constructor(VV) {
-        this.load = VV, this.loaded = null, this.loading = null
-      }
-      run(VV) {
-        return null !== this.loaded ? VV(this.loaded) : (this.loading ??= this.load().then((VV => (this.loaded = VV, VV)), (VV => {
-          throw this.loading = null, VV
-        })), this.loading.then(VV))
-      }
-    }
-    class fV {
-      constructor() {
-        this.sharesCharacter = !0, this.mobScene = new pV((() => Promise.all([PV.e(89), PV.e(279), PV.e(278), PV.e(305), PV.e(119), PV.e(306), PV.e(93), PV.e(90), PV.e(303), PV.e(91), PV.e(92), PV.e(313), PV.e(307), PV.e(312), PV.e(310), PV.e(302), PV.e(325), PV.e(275), PV.e(292), PV.e(308), PV.e(311), PV.e(95), PV.e(268), PV.e(118), PV.e(281), PV.e(219), PV.e(272), PV.e(136), PV.e(94), PV.e(182)]).then((() => PV(44177))))), this.characterScene = new pV((() => Promise.all([PV.e(89), PV.e(279), PV.e(278), PV.e(305), PV.e(119), PV.e(306), PV.e(93), PV.e(90), PV.e(303), PV.e(91), PV.e(92), PV.e(313), PV.e(307), PV.e(312), PV.e(310), PV.e(302), PV.e(325), PV.e(174), PV.e(275), PV.e(292), PV.e(308), PV.e(311), PV.e(95), PV.e(236), PV.e(268), PV.e(118), PV.e(281), PV.e(219), PV.e(272), PV.e(136), PV.e(259), PV.e(94), PV.e(293), PV.e(181)]).then((() => PV(44277)))))
-      }
-      openMob(VV) {
-        return this.mobScene.run((XV => XV.openMobPreview(VV)))
-      }
-      openPet(VV) {
-        return this.mobScene.run((XV => XV.openPetPreview(VV)))
-      }
-      openMobLineup(VV) {
-        return this.mobScene.run((XV => XV.openMobLineupPreview(VV)))
-      }
-      openCharacter(VV, XV) {
-        return this.characterScene.run((PV => PV.openCharacterPreview(VV, XV)))
-      }
-    }
-    tV.j.setDefaultHost((() => new fV))
-  },
-  39230: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => fV,
-      f: () => jV,
-      i: () => IV,
-      j: () => SV
-    });
-    var tV = PV(674),
-      pV = PV(2718);
+    var Zy = yU(41506);
+    const ny = new Map([
+      ["npc_general", Co],
+      ["npc_tentacle_guy", Zy]
+    ]);
 
-    function fV(VV) {
-      return VV === (0, pV.f)().QJ ? (0, pV.f)().GJ : VV
+    function Ty(UU) {
+      const oU = ny.get(UU);
+      if (void 0 === oU) return null;
+      const yU = document.createElement("img");
+      return yU.src = oU, yU.alt = "", yU.draggable = !1, yU.style.imageRendering = "pixelated", yU
     }
-
-    function IV(VV, XV) {
-      const PV = fV(XV);
-      return String(PV) === String(VV.GJ) ? VV.GJ : PV
-    }
-
-    function SV(VV) {
-      return !(0, tV.K)(VV) && fV(VV) === (0, pV.f)().GJ
-    }
-    const gV = "gravity";
-
-    function jV() {
-      return (0, pV.f)().physics[gV][1]
-    }
-  },
-  39210: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => OV
-    });
-    var tV = PV(39215),
-      pV = PV(219),
-      fV = PV(6303),
-      IV = PV(39218),
-      SV = PV(39224),
-      gV = PV(39278),
-      jV = PV(39230),
-      ZV = PV(420),
-      cV = PV.n(ZV),
-      bV = PV(2718),
-      kV = PV(39269),
-      LV = PV(32),
-      TV = PV(24),
-      wV = PV(39232),
-      nV = PV(39238),
-      eV = PV(39244),
-      sV = PV(39248),
-      YV = PV(39254),
-      UV = PV(39261);
-    const CV = new Set(["note"]);
-    const lV = {
-      stop: () => lV,
-      fade: () => lV,
-      rate: () => lV,
-      stopsAtOnce: () => !1,
-      isAlive: () => !1,
-      getDurationMs: () => 0,
-      getVolume: () => 0,
-      getRelativeVolume: () => 0,
-      setRelativeVolume: () => lV,
-      setPannerAttr: () => lV,
-      setPosition: () => lV
-    };
-    class EV {
-      constructor(VV) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new gV.f, this._howl = (0, SV.countDecodesAs)(new fV.Howl({
-          src: [...(0, tV.y)(VV).src],
-          pool: 15
-        }), "sound"), this._howl.once("loaderror", (() => {
-          this._loadFailed = !0
-        }))
-      }
-      play() {
-        let VV = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const XV = this._howl.play(IV.e);
-        VV && this._howl.loop(!0, XV);
-        let PV = 1;
-        this._howl.volume(this._volumeMultiplier.getTotalMultipliedVal(), XV);
-        const tV = {
-          stop: () => {
-            var VV;
-            return null === (VV = this.liveHowl()) || void 0 === VV || VV.stop(XV), tV
-          },
-          fade: (VV, PV, pV) => {
-            var fV;
-            return null === (fV = this.liveHowl()) || void 0 === fV || fV.fade(VV, PV, pV, XV), tV
-          },
-          rate: VV => {
-            var PV;
-            return null === (PV = this.liveHowl()) || void 0 === PV || PV.rate(VV, XV), tV
-          },
-          stopsAtOnce: () => this._howl.playing(XV) && !this._howl._playLock,
-          isAlive: () => {
-            const VV = this._howl._soundById(XV);
-            return !this._loadFailed && !!VV && !VV._ended
-          },
-          getDurationMs: () => this._howl._soundById(XV) ? 1e3 * this._howl.duration(XV) / this._howl.rate(XV) : 0,
-          getVolume: () => PV * this._volumeMultiplier.getTotalMultipliedVal(),
-          getRelativeVolume: () => PV,
-          setRelativeVolume: VV => {
-            var pV;
-            if (VV > 1) throw new Error("Volume should be <= 1");
-            return PV = TV.b.get("soundOnFromAd") ? VV : 0, null === (pV = this.liveHowl()) || void 0 === pV || pV.volume(Math.min(1, PV * this._volumeMultiplier.getTotalMultipliedVal()), XV), tV
-          },
-          setPannerAttr: VV => {
-            let {
-              coneInnerAngle: PV,
-              coneOuterAngle: pV = 360,
-              coneOuterGain: fV,
-              distanceModel: IV,
-              maxDistance: SV,
-              panningModel: gV,
-              refDistance: jV,
-              rolloffFactor: ZV
-            } = VV;
-            return this._setPannerAttr({
-              id: XV,
-              coneInnerAngle: PV,
-              coneOuterAngle: pV,
-              coneOuterGain: fV,
-              distanceModel: IV,
-              maxDistance: SV,
-              panningModel: gV,
-              refDistance: jV,
-              rolloffFactor: ZV
-            }), tV
-          },
-          setPosition: VV => {
-            var PV;
-            return null === (PV = this.liveHowl()) || void 0 === PV || PV.pos(VV[2], VV[1], VV[0], XV), tV
-          }
-        };
-        return tV
-      }
-      liveHowl() {
-        return this._unloaded ? null : this._howl
-      }
-      loaded() {
-        return "loaded" === this._howl.state()
-      }
-      unloadOnceIdle() {
-        (0, IV.g)(this._howl, (() => {
-          this._unloaded = !0
-        }))
-      }
-      setGlobalVolume(VV) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", VV), this._howl.volume(VV)
-      }
-      _setPannerAttr(VV) {
-        let {
-          id: XV,
-          coneInnerAngle: PV = 360,
-          coneOuterAngle: tV = 360,
-          coneOuterGain: pV = 0,
-          distanceModel: fV = "inverse",
-          maxDistance: IV = 1e3,
-          panningModel: SV = "HRTF",
-          refDistance: gV = kV.i,
-          rolloffFactor: jV = 1
-        } = VV;
-        const ZV = this.liveHowl();
-        if (null === ZV) return;
-        ZV.pannerAttr({
-          coneOuterAngle: tV
-        }, XV);
-        const cV = {
-          coneInnerAngle: PV,
-          coneOuterAngle: tV,
-          coneOuterGain: pV,
-          distanceModel: fV,
-          maxDistance: IV,
-          panningModel: SV,
-          refDistance: gV,
-          rolloffFactor: jV
-        };
-        ZV.pannerAttr(cV, XV)
-      }
-    }
-    const OV = new class {
-      constructor() {
-        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new wV.c, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, LV.j.subscribe("appManagerUpdated|soundVolume", (VV => {
-          const XV = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
-          for (const PV of XV) PV.setGlobalVolume(VV)
-        }))
-      }
-      play(VV, XV) {
-        var PV;
-        let fV, IV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (PV = (0, bV.f)()) || void 0 === PV ? void 0 : PV.GJ,
-          SV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : kV.h,
-          gV = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : kV.i,
-          ZV = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        var LV;
-        (0, bV.f)() ? fV = !!Array.isArray(IV) || (0, jV.e)(IV) !== (null === (LV = (0, bV.f)()) || void 0 === LV ? void 0 : LV.GJ): fV = !1;
-        const TV = (0, tV.o)(VV),
-          nV = this.loadSound(fV ? this.spatialSounds : this.stereoSounds, VV);
-        if (!fV) {
-          const VV = nV.play(ZV);
-          return VV.setRelativeVolume(XV), VV
-        }
-        const eV = (0, bV.f)(),
-          sV = Array.isArray(IV) ? IV : eV.QE.jU(IV),
-          YV = eV.QE.jU(eV.GJ);
-        if (!sV || cV().sqrDist(sV, YV) > SV * SV) return lV;
-        let EV;
-        if (!ZV) {
-          if (!this.spatialVoices.admit({
-              group: CV.has(TV) ? null : (0, wV.i)(VV),
-              loudness: (0, wV.g)(XV, cV().FI(sV, YV), gV),
-              startMs: performance.now(),
-              getDurationMs: () => {
-                var VV, XV;
-                return null !== (VV = null === (XV = EV) || void 0 === XV ? void 0 : XV.getDurationMs()) && void 0 !== VV ? VV : 0
-              },
-              isAlive: () => {
-                var VV, XV;
-                return null !== (VV = null === (XV = EV) || void 0 === XV ? void 0 : XV.isAlive()) && void 0 !== VV && VV
-              },
-              canStop: () => {
-                var VV, XV;
-                return null !== (VV = null === (XV = EV) || void 0 === XV ? void 0 : XV.stopsAtOnce()) && void 0 !== VV && VV
-              },
-              stop: () => {
-                var VV;
-                null === (VV = EV) || void 0 === VV || VV.stop()
-              }
-            })) return lV
-        }
-        return EV = nV.play(ZV), EV.setRelativeVolume(XV), EV.setPannerAttr({
-          refDistance: gV
-        }), EV.setPosition([sV[0], sV[1] + pV.e.Ln * pV.e.playerEyeToHeightRatio, sV[2]]), !ZV && (0, UV.g)() && (0, UV.d)(TV, VV, sV[0] - YV[0], sV[2] - YV[2]), EV
-      }
-      preload(VV) {
-        const XV = (0, tV.t)(VV) ? [VV] : (0, tV.C)(VV);
-        if (0 === XV.length) throw new Error(`Invalid sound name ${VV} (no sound has it or starts with it)`);
-        for (const PV of XV) this.loadSound(this.stereoSounds, PV)
-      }
-      preloadAtIdle(VV) {
-        let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sV.d;
-        const PV = VV.filter((VV => !this.idlePreloads.has(VV)));
-        for (const pV of PV) this.idlePreloads.add(pV);
-        const tV = this.idlePreloadGeneration;
-        (0, eV.e)(PV, {
-          ...XV,
-          iV: () => tV !== this.idlePreloadGeneration,
-          fetchFile: VV => {
-            this.idlePreloads.delete(VV);
-            try {
-              return this.preload(VV), Promise.resolve()
-            } catch (XV) {
-              return Promise.reject(XV)
+    const hy = function() {
+      let UU, oU = !1,
+        yU = null,
+        MU = null;
+      const ZU = [],
+        nU = UU => {
+          for (const oU of ZU) oU !== UU && oU.close();
+          (0, kU.E)()
+        },
+        TU = UU => {
+          UU && (0, kU.r)()
+        },
+        hU = new My((oU => {
+          UU.sendMessageToServer(oU.messageType, oU.data)
+        })),
+        PU = new po((UU => {
+          VU.m.MT(Po, UU, !0)
+        }), nU, TU, hU),
+        pU = new gU((UU => {
+          VU.m.MT(tU, UU, !0)
+        }), nU, TU),
+        mU = new Wo((UU => {
+          VU.m.MT(Eo, UU, !0)
+        }), nU, TU, hU);
+      ZU.push(PU, pU, mU);
+      return {
+        onCreate: oU => {
+          UU = oU, yU = (0, kU.T)(null, {
+            content: (0, qU.createElement)(Vy, {
+              loadout: PU,
+              codex: pU,
+              locator: mU
+            }),
+            onClose: () => {
+              for (const UU of ZU) UU.close()
             }
-          }
-        })
-      }
-      loadSound(VV, XV) {
-        const PV = VV[XV];
-        if (PV) return PV;
-        const pV = this.makeSound(VV, XV);
-        for (const IV of null !== (fV = (0, tV.x)(XV)) && void 0 !== fV ? fV : []) {
-          var fV;
-          VV[IV] || this.makeSound(VV, IV)
+          }), MU = (0, DU.f)(Ty)
+        },
+        onReceivedMessageFromServer: (UU, oU) => {
+          "containmentLoadout" === UU ? PU.HT(oU) : "containmentLoadoutClose" === UU ? PU.isOpen() && (PU.close(), (0, kU.n)()) : "containmentCodex" === UU ? pU.HT(oU) : "containmentLocator" === UU && mU.HT(oU)
+        },
+        NT: () => {
+          oU || RU.e.get("loadingOverlayVisible") || (oU = !0, UU.sendMessageToServer("containmentEntered", null))
+        },
+        onClose: () => {
+          var UU, oU;
+          null === (UU = yU) || void 0 === UU || UU(), yU = null, null === (oU = MU) || void 0 === oU || oU(), MU = null;
+          for (const yU of ZU) yU.dispose();
+          hU.dispose()
         }
-        return pV
-      }
-      makeSound(VV, XV) {
-        (0, sV.e)(XV);
-        const PV = new EV(XV);
-        return PV.setGlobalVolume(TV.b.get("soundVolume")), VV[XV] = PV, PV
-      }
-      freeSoundsAfterGame() {
-        (0, YV.c)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
-      }
-      freeSounds() {
-        for (const VV of [this.stereoSounds, this.spatialSounds])
-          for (const [XV, PV] of Object.entries(VV)) !nV.c.has((0, tV.o)(XV)) && PV.loaded() && (PV.unloadOnceIdle(), delete VV[XV])
       }
     }
+  },
+  42388: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/breach-zero-uncaught.c7d4410f99269ac1ee2f.webp"
+  },
+  42395: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/breach-zero.ef5aacecf502228cd20b.webp"
+  },
+  42403: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/brood-father-uncaught.ee678432c71b7061fae1.webp"
+  },
+  42411: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/brood-father.e48391955a574c1155fa.webp"
+  },
+  42419: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/carousel-uncaught.a92757620f569f31d7d2.webp"
+  },
+  42426: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/carousel.5fc13db7958067d6e1a3.webp"
+  },
+  42433: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/deadlock-uncaught.feadbdbbf2d040dce5c0.webp"
+  },
+  42437: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/deadlock.2bcaeaa57376fd78ddcb.webp"
+  },
+  42444: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/doom-warlord-uncaught.b25b11d54326d386a901.webp"
+  },
+  42449: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/doom-warlord.d9ef07d4167ff931b0f0.webp"
+  },
+  42451: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/frost-revenant-uncaught.c0271636eeae988b1a40.webp"
+  },
+  42454: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/frost-revenant.fed6021646d7f0f81876.webp"
+  },
+  42459: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/hollow-choir-uncaught.7eaab76a15f82bd79558.webp"
+  },
+  42467: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/hollow-choir.05f9c51994aecece852a.webp"
+  },
+  42469: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/magma-warden-uncaught.5308736fbb8a503cdfc7.webp"
+  },
+  42477: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/magma-warden.cc4302a49a39ae962a31.webp"
+  },
+  42480: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/patient-zero-uncaught.1f9ec012a14c4dbdcc8f.webp"
+  },
+  42489: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/patient-zero.cc76984bb20e9f9ace76.webp"
+  },
+  42496: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/siege-engine-uncaught.88e0ad7fec37ba2b4a2e.webp"
+  },
+  42504: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/siege-engine.b2e2382e415f4ae470ac.webp"
+  },
+  42509: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/warp-stalker-uncaught.c3b1b82ecb18446b71b0.webp"
+  },
+  42511: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/warp-stalker.851972c629601b668aa7.webp"
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

@@ -1,167 +1,167 @@
-export const id = 49;
-export const ids = [49];
+export const id = 50;
+export const ids = [50];
 export const modules = {
-  6100: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      LEAVE_POINTER_MARGIN_PX: () => IV,
-      RECHECK_MS: () => fV,
-      iframeHost: () => ZV,
-      isNear: () => TV,
-      leaveCoverLine: () => bV,
-      overlaps: () => LV,
-      resetLeaveCoverDebugForTest: () => eV,
-      startLeaveCoverDebug: () => YV,
-      startLeaveCoverProbe: () => sV,
-      whereIs: () => cV
+  6176: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      LEAVE_POINTER_MARGIN_PX: () => VU,
+      RECHECK_MS: () => DU,
+      iframeHost: () => nU,
+      isNear: () => mU,
+      leaveCoverLine: () => hU,
+      overlaps: () => pU,
+      resetLeaveCoverDebugForTest: () => KU,
+      startLeaveCoverDebug: () => eU,
+      startLeaveCoverProbe: () => FU,
+      whereIs: () => TU
     });
-    var tV = PV(6108),
-      pV = PV(4265);
-    const fV = 2e3,
-      IV = 32,
-      SV = 80,
-      gV = ".EverythingMenuBannerDiv";
+    var qU = yU(6185),
+      RU = yU(4308);
+    const DU = 2e3,
+      VU = 32,
+      kU = 80,
+      MU = ".EverythingMenuBannerDiv";
 
-    function jV(VV) {
-      const XV = VV.trim().replace(/[\s=]+/g, ".").slice(0, SV);
-      return "" === XV ? "-" : XV
+    function ZU(UU) {
+      const oU = UU.trim().replace(/[\s=]+/g, ".").slice(0, kU);
+      return "" === oU ? "-" : oU
     }
 
-    function ZV(VV, XV) {
-      const PV = VV.getAttribute("src");
-      if (null === PV || "" === PV.trim()) return "none";
+    function nU(UU, oU) {
+      const yU = UU.getAttribute("src");
+      if (null === yU || "" === yU.trim()) return "none";
       try {
-        const VV = new URL(PV, XV);
-        return "http:" === VV.protocol || "https:" === VV.protocol ? VV.hostname : VV.protocol.replace(":", "")
+        const UU = new URL(yU, oU);
+        return "http:" === UU.protocol || "https:" === UU.protocol ? UU.hostname : UU.protocol.replace(":", "")
       } catch {
         return "invalid"
       }
     }
 
-    function cV(VV, XV) {
-      return null !== VV.closest(gV) ? "banner" : null !== XV && XV.contains(VV) ? "app" : "body"
+    function TU(UU, oU) {
+      return null !== UU.closest(MU) ? "banner" : null !== oU && oU.contains(UU) ? "app" : "body"
     }
 
-    function bV(VV, XV, PV, tV) {
-      var pV, fV, IV, SV;
-      if (null === VV || VV === XV || XV.contains(VV)) return null;
-      const gV = null === (pV = VV.ownerDocument.defaultView) || void 0 === pV ? void 0 : pV.getComputedStyle(VV),
-        bV = VV.getBoundingClientRect();
-      return `leave covered ${[["trigger",tV],["where",cV(VV,PV)],["tag",VV.tagName.toLowerCase()],["id",jV(VV.id)],["class",jV(null!==(fV=VV.getAttribute("class"))&&void 0!==fV?fV:"")],["z",jV(null!==(IV=null===gV||void 0===gV?void 0:gV.zIndex)&&void 0!==IV?IV:"")],["position",jV(null!==(SV=null===gV||void 0===gV?void 0:gV.position)&&void 0!==SV?SV:"")],["size",`${Math.round(bV.width)}x${Math.round(bV.height)}`],["iframe","IFRAME"===VV.tagName?jV(ZV(VV,VV.ownerDocument.baseURI)):"-"]].map((VV=>{let[XV,PV]=VV;return`${XV}=${PV}`})).join(" ")}`
+    function hU(UU, oU, yU, qU) {
+      var RU, DU, VU, kU;
+      if (null === UU || UU === oU || oU.contains(UU)) return null;
+      const MU = null === (RU = UU.ownerDocument.defaultView) || void 0 === RU ? void 0 : RU.getComputedStyle(UU),
+        hU = UU.getBoundingClientRect();
+      return `leave covered ${[["trigger",qU],["where",TU(UU,yU)],["tag",UU.tagName.toLowerCase()],["id",ZU(UU.id)],["class",ZU(null!==(DU=UU.getAttribute("class"))&&void 0!==DU?DU:"")],["z",ZU(null!==(VU=null===MU||void 0===MU?void 0:MU.zIndex)&&void 0!==VU?VU:"")],["position",ZU(null!==(kU=null===MU||void 0===MU?void 0:MU.position)&&void 0!==kU?kU:"")],["size",`${Math.round(hU.width)}x${Math.round(hU.height)}`],["iframe","IFRAME"===UU.tagName?ZU(nU(UU,UU.ownerDocument.baseURI)):"-"]].map((UU=>{let[oU,yU]=UU;return`${oU}=${yU}`})).join(" ")}`
     }
 
-    function kV(VV) {
-      const XV = VV.getBoundingClientRect();
-      return 0 === XV.width || 0 === XV.height ? null : {
-        x: XV.left + XV.width / 2,
-        y: XV.top + XV.height / 2
+    function PU(UU) {
+      const oU = UU.getBoundingClientRect();
+      return 0 === oU.width || 0 === oU.height ? null : {
+        x: oU.left + oU.width / 2,
+        y: oU.top + oU.height / 2
       }
     }
 
-    function LV(VV, XV) {
-      const PV = VV.getBoundingClientRect(),
-        tV = XV.getBoundingClientRect();
-      return Math.max(PV.left, tV.left) < Math.min(PV.right, tV.right) && Math.max(PV.top, tV.top) < Math.min(PV.bottom, tV.bottom)
+    function pU(UU, oU) {
+      const yU = UU.getBoundingClientRect(),
+        qU = oU.getBoundingClientRect();
+      return Math.max(yU.left, qU.left) < Math.min(yU.right, qU.right) && Math.max(yU.top, qU.top) < Math.min(yU.bottom, qU.bottom)
     }
 
-    function TV(VV, XV, PV, tV) {
-      const pV = VV.getBoundingClientRect();
-      return XV >= pV.left - tV && XV <= pV.right + tV && PV >= pV.top - tV && PV <= pV.bottom + tV
+    function mU(UU, oU, yU, qU) {
+      const RU = UU.getBoundingClientRect();
+      return oU >= RU.left - qU && oU <= RU.right + qU && yU >= RU.top - qU && yU <= RU.bottom + qU
     }
 
-    function wV(VV) {
-      (0, pV.i)("leavecover", VV)
+    function CU(UU) {
+      (0, RU.j)("leavecover", UU)
     }
-    const nV = new Set;
+    const wU = new Set;
 
-    function eV() {
-      nV.clear()
+    function KU() {
+      wU.clear()
     }
 
-    function sV(VV) {
-      let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : wV;
-      const PV = VV.ownerDocument,
-        tV = PV.defaultView;
-      if (null === tV) return () => {};
-      const pV = (VV, PV) => {
-          null === VV || nV.has(PV) || (nV.add(PV), XV(VV))
+    function FU(UU) {
+      let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : CU;
+      const yU = UU.ownerDocument,
+        qU = yU.defaultView;
+      if (null === qU) return () => {};
+      const RU = (UU, yU) => {
+          null === UU || wU.has(yU) || (wU.add(yU), oU(UU))
         },
-        SV = XV => {
-          const tV = VV.isConnected ? kV(VV) : null;
-          if (null === tV) return;
-          const fV = PV.elementFromPoint(tV.x, tV.y);
-          if (null !== fV) {
-            const tV = PV.getElementById("root");
-            pV(bV(fV, VV, tV, XV), cV(fV, tV))
+        kU = oU => {
+          const qU = UU.isConnected ? PU(UU) : null;
+          if (null === qU) return;
+          const DU = yU.elementFromPoint(qU.x, qU.y);
+          if (null !== DU) {
+            const qU = yU.getElementById("root");
+            RU(hU(DU, UU, qU, oU), TU(DU, qU))
           }
         };
-      let gV = null;
-      const jV = VV => {
-        gV = {
-          x: VV.clientX,
-          y: VV.clientY
+      let MU = null;
+      const ZU = UU => {
+        MU = {
+          x: UU.clientX,
+          y: UU.clientY
         }
       };
-      let ZV = null;
-      const eV = () => {
-          ZV = setTimeout((() => {
-            ZV = null;
-            const XV = PV.activeElement;
-            if ("IFRAME" !== (null === XV || void 0 === XV ? void 0 : XV.tagName) || !VV.isConnected) return;
-            const tV = kV(VV),
-              fV = null !== tV && TV(XV, tV.x, tV.y, 0),
-              SV = gV,
-              jV = null !== SV && TV(VV, SV.x, SV.y, IV);
-            if (LV(XV, VV) && (fV || jV)) {
-              const tV = PV.getElementById("root");
-              pV(bV(XV, VV, tV, "blurIframe"), cV(XV, tV))
+      let nU = null;
+      const KU = () => {
+          nU = setTimeout((() => {
+            nU = null;
+            const oU = yU.activeElement;
+            if ("IFRAME" !== (null === oU || void 0 === oU ? void 0 : oU.tagName) || !UU.isConnected) return;
+            const qU = PU(UU),
+              DU = null !== qU && mU(oU, qU.x, qU.y, 0),
+              kU = MU,
+              ZU = null !== kU && mU(UU, kU.x, kU.y, VU);
+            if (pU(oU, UU) && (DU || ZU)) {
+              const qU = yU.getElementById("root");
+              RU(hU(oU, UU, qU, "blurIframe"), TU(oU, qU))
             }
           }), 0)
         },
-        sV = tV.requestAnimationFrame((() => {
-          SV("open")
+        FU = qU.requestAnimationFrame((() => {
+          kU("open")
         })),
-        YV = setTimeout((() => {
-          SV("recheck")
-        }), fV);
-      return tV.addEventListener("pointermove", jV, {
+        eU = setTimeout((() => {
+          kU("recheck")
+        }), DU);
+      return qU.addEventListener("pointermove", ZU, {
         capture: !0,
         passive: !0
-      }), tV.addEventListener("pointerdown", jV, {
+      }), qU.addEventListener("pointerdown", ZU, {
         capture: !0,
         passive: !0
-      }), tV.addEventListener("blur", eV), () => {
-        tV.cancelAnimationFrame(sV), clearTimeout(YV), null !== ZV && clearTimeout(ZV), tV.removeEventListener("pointermove", jV, {
+      }), qU.addEventListener("blur", KU), () => {
+        qU.cancelAnimationFrame(FU), clearTimeout(eU), null !== nU && clearTimeout(nU), qU.removeEventListener("pointermove", ZU, {
           capture: !0
-        }), tV.removeEventListener("pointerdown", jV, {
+        }), qU.removeEventListener("pointerdown", ZU, {
           capture: !0
-        }), tV.removeEventListener("blur", eV)
+        }), qU.removeEventListener("blur", KU)
       }
     }
 
-    function YV() {
-      (0, tV.l)(sV)
+    function eU() {
+      (0, qU.i)(FU)
     }
   },
-  6108: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => IV,
-      h: () => fV,
-      l: () => pV
+  6185: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => VU,
+      f: () => DU,
+      i: () => RU
     });
-    let tV = null;
+    let qU = null;
 
-    function pV(VV) {
-      tV = VV
+    function RU(UU) {
+      qU = UU
     }
 
-    function fV() {
-      return tV
+    function DU() {
+      return qU
     }
 
-    function IV(VV) {
-      return "bloxd" === VV.site && !VV.isMobileApp && !VV.isTouchScreen
+    function VU(UU) {
+      return "bloxd" === UU.site && !UU.isMobileApp && !UU.isTouchScreen
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

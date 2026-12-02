@@ -1,793 +1,1119 @@
 export const id = 128;
-export const ids = [128, 133];
+export const ids = [128];
 export const modules = {
-  6412: (VV, XV, PV) => {
-    var tV = PV(6420);
+  6466: (UU, oU) => {
+    oU.d = function(UU, oU) {
+      if (UU && oU) {
+        var yU = Array.isArray(oU) ? oU : oU.split(","),
+          qU = UU.name || "",
+          RU = (UU.type || "").toLowerCase(),
+          DU = RU.replace(/\/.*$/, "");
+        return yU.some((function(UU) {
+          var oU = UU.trim().toLowerCase();
+          return "." === oU.charAt(0) ? qU.toLowerCase().endsWith(oU) : oU.endsWith("/*") ? DU === oU.replace(/\/.*$/, "") : RU === oU
+        }))
+      }
+      return !0
+    }
+  },
+  6440: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => Po
+    });
+    var qU = yU(68),
+      RU = yU(6446),
+      DU = yU.n(RU);
 
-    function pV() {}
-
-    function fV() {}
-    fV.resetWarningCache = pV, VV.exports = function() {
-      function VV(VV, XV, PV, pV, fV, IV) {
-        if (IV !== tV) {
-          var SV = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw SV.name = "Invariant Violation", SV
+    function VU(UU, oU, yU, qU) {
+      return new(yU || (yU = Promise))((function(RU, DU) {
+        function VU(UU) {
+          try {
+            MU(qU.next(UU))
+          } catch (oU) {
+            DU(oU)
+          }
         }
-      }
 
-      function XV() {
-        return VV
-      }
-      VV.isRequired = VV;
-      var PV = {
-        array: VV,
-        bigint: VV,
-        bool: VV,
-        func: VV,
-        number: VV,
-        object: VV,
-        string: VV,
-        symbol: VV,
-        any: VV,
-        arrayOf: XV,
-        element: VV,
-        elementType: VV,
-        instanceOf: XV,
-        node: VV,
-        objectOf: XV,
-        oneOf: XV,
-        oneOfType: XV,
-        shape: XV,
-        exact: XV,
-        checkPropTypes: fV,
-        resetWarningCache: pV
+        function kU(UU) {
+          try {
+            MU(qU.throw(UU))
+          } catch (oU) {
+            DU(oU)
+          }
+        }
+
+        function MU(UU) {
+          var oU;
+          UU.done ? RU(UU.value) : (oU = UU.value, oU instanceof yU ? oU : new yU((function(UU) {
+            UU(oU)
+          }))).then(VU, kU)
+        }
+        MU((qU = qU.apply(UU, oU || [])).next())
+      }))
+    }
+
+    function kU(UU, oU) {
+      var yU, qU, RU, DU, VU = {
+        label: 0,
+        sent: function() {
+          if (1 & RU[0]) throw RU[1];
+          return RU[1]
+        },
+        trys: [],
+        ops: []
       };
-      return PV.PropTypes = PV, PV
-    }
-  },
-  6410: (VV, XV, PV) => {
-    VV.exports = PV(6412)()
-  },
-  6420: VV => {
-    VV.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
-  },
-  6482: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => ZV,
-      g: () => jV
-    });
-    var tV = PV(70),
-      pV = PV(1736),
-      fV = PV(1338),
-      IV = PV(112),
-      SV = PV(4945),
-      gV = PV(1452);
+      return DU = {
+        next: kU(0),
+        throw: kU(1),
+        return: kU(2)
+      }, "function" === typeof Symbol && (DU[Symbol.iterator] = function() {
+        return this
+      }), DU;
 
-    function jV() {
-      return !(0, IV.isMobile)()
-    }
-
-    function ZV(VV) {
-      let {
-        disabled: XV,
-        openFolderPicker: PV,
-        onFiles: IV
-      } = VV;
-      const {
-        t: ZV
-      } = (0, fV.F)(), cV = (0, tV.useRef)(null);
-      return (0, gV.jsxs)("div", {
-        className: "PackPickButtons",
-        "data-pad-mouse-only": !0,
-        children: [(0, gV.jsx)("input", {
-          ref: cV,
-          type: "file",
-          accept: ".zip,application/zip",
-          hidden: !0,
-          onChange: function(VV) {
-            const XV = Array.from(VV.target.files);
-            VV.target.value = "", IV(XV)
-          }
-        }), jV() && (0, gV.jsx)(pV.d, {
-          disabled: XV,
-          onClick: PV,
-          children: ZV("general:chooseFolder")
-        }), (0, gV.jsx)(pV.d, {
-          disabled: XV,
-          onClick: () => {
-            (0, SV.g)(cV.current)
-          },
-          children: ZV("general:chooseZip")
-        })]
-      })
-    }
-  },
-  6476: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => SV,
-      f: () => IV,
-      i: () => fV
-    });
-    var tV = PV(4400);
-    const pV = [VV => VV.strict ? "strict" : "nonStrict", VV => VV.program];
-
-    function fV(VV, XV) {
-      let PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const tV = {};
-      for (const pV in PV) tV[pV] = `\0${pV}\0`;
-      return VV(XV, tV).replace(/\0(\w+)\0/g, ((VV, XV) => PV[XV]))
-    }
-
-    function IV(VV) {
-      return null === VV.file ? null : VV.line > 0 ? `${VV.file}:${VV.line}` : VV.file
-    }
-
-    function SV(VV) {
-      const XV = new Map(VV.map((VV => [gV(VV).join("."), VV])));
-      if (0 === XV.size) return [];
-      const PV = ZV([...XV.values()]);
-      return 0 === PV[0].length ? [] : PV
-    }
-
-    function gV(VV) {
-      return pV.map((XV => XV(VV)))
-    }
-    const jV = pV.map((VV => new Set(tV.d.map(VV)).size));
-
-    function ZV(VV) {
-      const XV = pV.map((XV => new Set(VV.map(XV)))),
-        PV = XV.reduce(((VV, XV) => VV * XV.size), 1),
-        tV = XV.every(((VV, XV) => 1 === VV.size || VV.size === jV[XV]));
-      if (PV === VV.length && tV) return [pV.filter(((VV, PV) => 1 === XV[PV].size)).map((XV => XV(VV[0])))];
-      let fV = null;
-      for (let IV = 0; IV < pV.length; IV++) {
-        if (1 === XV[IV].size) continue;
-        const PV = cV(VV, pV[IV]).flatMap(ZV);
-        (null === fV || PV.length < fV.length) && (fV = PV)
-      }
-      return fV
-    }
-
-    function cV(VV, XV) {
-      const PV = new Map;
-      for (const pV of VV) {
-        var tV;
-        const VV = XV(pV);
-        PV.set(VV, [...null !== (tV = PV.get(VV)) && void 0 !== tV ? tV : [], pV])
-      }
-      return [...PV.values()]
-    }
-  },
-  8076: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      ShaderPackPublishForm: () => sV
-    });
-    var tV = PV(70),
-      pV = PV(8046),
-      fV = PV(227),
-      IV = PV(4408),
-      SV = PV(1596),
-      gV = PV(1736),
-      jV = PV(1982),
-      ZV = PV(1270),
-      cV = PV(8082),
-      bV = PV(8087),
-      kV = PV(1786),
-      LV = PV(1338),
-      TV = PV(8105),
-      wV = PV(8123),
-      nV = PV(8043),
-      eV = PV(1452);
-
-    function sV(VV) {
-      var XV, PV, cV;
-      let {
-        existing: sV,
-        onPublished: UV
-      } = VV;
-      const {
-        t: lV
-      } = (0, LV.F)(), {
-        userContext: EV,
-        isUserContextUpdating: OV
-      } = (0, ZV.d)(), [FV, KV] = (0, tV.useState)(null), [rV, WV] = (0, tV.useState)(0), [dV, aV] = (0, tV.useState)(null !== (XV = null === sV || void 0 === sV ? void 0 : sV.name) && void 0 !== XV ? XV : ""), iV = (0, tV.useRef)(dV), zV = (0, tV.useRef)(""), uV = VV => {
-        iV.current = VV, aV(VV)
-      }, [vV, DV] = (0, tV.useState)(null !== (PV = null === sV || void 0 === sV ? void 0 : sV.description) && void 0 !== PV ? PV : ""), BV = (0, tV.useRef)(vV), QV = (0, tV.useRef)(""), oV = VV => {
-        BV.current = VV, DV(VV)
-      }, [hV, qV] = (0, tV.useState)(!1), {
-        loading: GV,
-        error: JV,
-        setError: NV,
-        onFiles: RV
-      } = (0, bV.g)((async VV => {
-        const XV = await (0, TV.loadPageShaderPackCompiler)();
-        if (!XV) return void NV(lV("shaderPack:compilerUnavailable"));
-        const PV = await (0, wV.h)(XV, VV.files);
-        if (KV({
-            pack: VV,
-            validation: PV,
-            sourceBytes: (0, IV.A)(VV.files)
-          }), !sV) {
-          var tV;
-          if ("" !== iV.current.trim() && iV.current !== zV.current || (zV.current = (0, pV.Y)(VV.manifest.name.trim(), pV.C), uV(zV.current)), "" === BV.current.trim() || BV.current === QV.current) QV.current = (0, pV.Y)((null !== (tV = VV.manifest.description) && void 0 !== tV ? tV : "").trim(), pV.q), oV(QV.current);
-          WV((VV => VV + 1))
-        }
-      })), MV = !OV && !EV.isLoggedIn() && !fV.b.offlineMode, AV = dV.trim(), yV = AV.length < pV.E, xV = null !== FV && !1 !== (null === (cV = FV.validation) || void 0 === cV ? void 0 : cV.ok) && !GV && !yV && !MV && !OV;
-      return (0, eV.jsxs)("div", {
-        className: "ShaderPackPublishForm",
-        children: [(0, eV.jsx)("p", {
-          className: "ShaderPackPublishIntro",
-          children: sV ? lV("shaderPackListing:uploadIntro", {
-            minutes: String(pV.J / 6e4)
-          }) : lV("shaderPackListing:publishIntro")
-        }), (0, eV.jsx)(CV, {}), MV && (0, eV.jsx)("div", {
-          className: "ShaderPackPublishNote Warning",
-          children: lV("shaderPackListing:publishNeedsLogin")
-        }), (0, eV.jsx)(bV.d, {
-          busy: GV,
-          disabled: GV || hV,
-          onFiles: VV => {
-            KV(null), RV(VV)
-          }
-        }), FV && (0, eV.jsxs)("div", {
-          className: "ShaderPackPublishSummary",
-          children: [(0, eV.jsx)("div", {
-            className: "ShaderPackPublishPackName",
-            children: FV.pack.manifest.name
-          }), (0, eV.jsxs)("div", {
-            className: "ShaderPackPublishPackSize",
-            children: [lV("shaderPackListing:sizeValue", {
-              kilobytes: String((0, nV.L)(FV.sourceBytes))
-            }), " \xb7", " ", lV("shaderPackListing:filesValue", {
-              files: String(FV.pack.files.length)
-            })]
-          }), (0, eV.jsx)(YV, {
-            picked: FV
-          })]
-        }), !sV && (0, eV.jsxs)(eV.Fragment, {
-          children: [(0, eV.jsxs)("label", {
-            className: "ShaderPackPublishField",
-            children: [(0, eV.jsx)("span", {
-              children: lV("general:name")
-            }), (0, eV.jsx)(jV.c, {
-              className: "ShaderPackPublishInput",
-              defaultValue: dV,
-              maxLength: pV.C,
-              onValueChange: uV
-            }, rV), FV && yV && (0, eV.jsx)("span", {
-              className: "ShaderPackPublishHint",
-              children: lV("shaderPackListing:nameTooShort", {
-                min: String(pV.E)
-              })
-            })]
-          }), (0, eV.jsxs)("label", {
-            className: "ShaderPackPublishField",
-            children: [(0, eV.jsx)("span", {
-              children: lV("general:description")
-            }), (0, eV.jsx)(jV.c, {
-              className: "ShaderPackPublishInput ShaderPackPublishDescription",
-              defaultValue: vV,
-              maxLength: pV.q,
-              onValueChange: oV,
-              useTextarea: !0
-            }, rV)]
-          })]
-        }), JV && (0, eV.jsx)("div", {
-          className: "ShaderPackPublishNote Error",
-          children: JV
-        }), (0, eV.jsxs)(gV.k, {
-          className: "ShaderPackPublishButton",
-          disabled: !xV,
-          loading: hV,
-          onClick: () => {
-            !async function() {
-              var VV;
-              if (!FV) return;
-              const {
-                name: XV,
-                description: PV
-              } = null !== sV && void 0 !== sV ? sV : {
-                name: AV,
-                description: vV.trim()
-              }, tV = {
-                packId: null !== (VV = null === sV || void 0 === sV ? void 0 : sV.packId) && void 0 !== VV ? VV : null,
-                name: XV,
-                description: PV,
-                apiVersion: FV.pack.manifest.apiVersion,
-                files: (0, IV.x)(FV.pack.files),
-                keepCircleShadows: !0 === FV.pack.manifest.keepCircleShadows
-              };
-              if ((new TextEncoder).encode(JSON.stringify(tV)).byteLength > 1024 * pV.U) NV(lV("shaderPackListing:publishTooBig", {
-                kilobytes: String(pV.U)
-              }));
-              else {
-                qV(!0), NV(null);
-                try {
-                  UV(await kV.e.publishShaderPack(EV, tV))
-                } catch (fV) {
-                  console.error("Failed to publish the shader pack", fV), NV((0, nV.v)(fV, lV, "shaderPackListing:publishFailed"))
-                } finally {
-                  qV(!1)
-                }
+      function kU(kU) {
+        return function(MU) {
+          return function(kU) {
+            if (yU) throw new TypeError("Generator is already executing.");
+            for (; DU && (DU = 0, kU[0] && (VU = 0)), VU;) try {
+              if (yU = 1, qU && (RU = 2 & kU[0] ? qU.return : kU[0] ? qU.throw || ((RU = qU.return) && RU.call(qU), 0) : qU.next) && !(RU = RU.call(qU, kU[1])).done) return RU;
+              switch (qU = 0, RU && (kU = [2 & kU[0], RU.value]), kU[0]) {
+                case 0:
+                case 1:
+                  RU = kU;
+                  break;
+                case 4:
+                  return VU.label++, {
+                    value: kU[1],
+                    done: !1
+                  };
+                case 5:
+                  VU.label++, qU = kU[1], kU = [0];
+                  continue;
+                case 7:
+                  kU = VU.ops.pop(), VU.trys.pop();
+                  continue;
+                default:
+                  if (!(RU = (RU = VU.trys).length > 0 && RU[RU.length - 1]) && (6 === kU[0] || 2 === kU[0])) {
+                    VU = 0;
+                    continue
+                  }
+                  if (3 === kU[0] && (!RU || kU[1] > RU[0] && kU[1] < RU[3])) {
+                    VU.label = kU[1];
+                    break
+                  }
+                  if (6 === kU[0] && VU.label < RU[1]) {
+                    VU.label = RU[1], RU = kU;
+                    break
+                  }
+                  if (RU && VU.label < RU[2]) {
+                    VU.label = RU[2], VU.ops.push(kU);
+                    break
+                  }
+                  RU[2] && VU.ops.pop(), VU.trys.pop();
+                  continue
               }
-            }()
-          },
-          children: [(0, eV.jsx)(SV.e, {
-            name: "upload"
-          }), " ", lV(sV ? "shaderPackListing:uploadButton" : "shaderPackListing:publishButton")]
-        })]
-      })
+              kU = oU.call(UU, VU)
+            } catch (MU) {
+              kU = [6, MU], qU = 0
+            } finally {
+              yU = RU = 0
+            }
+            if (5 & kU[0]) throw kU[1];
+            return {
+              value: kU[0] ? kU[1] : void 0,
+              done: !0
+            }
+          }([kU, MU])
+        }
+      }
+    }
+    Object.create;
+
+    function MU(UU, oU) {
+      var yU = "function" === typeof Symbol && UU[Symbol.iterator];
+      if (!yU) return UU;
+      var qU, RU, DU = yU.call(UU),
+        VU = [];
+      try {
+        for (;
+          (void 0 === oU || oU-- > 0) && !(qU = DU.next()).done;) VU.push(qU.value)
+      } catch (kU) {
+        RU = {
+          error: kU
+        }
+      } finally {
+        try {
+          qU && !qU.done && (yU = DU.return) && yU.call(DU)
+        } finally {
+          if (RU) throw RU.error
+        }
+      }
+      return VU
     }
 
-    function YV(VV) {
-      let {
-        picked: XV
-      } = VV;
-      const {
-        t: PV
-      } = (0, LV.F)(), {
-        validation: tV
-      } = XV;
-      return null === tV ? (0, eV.jsx)("div", {
-        className: "ShaderPackPublishNote",
-        children: PV("shaderPackListing:publishUnchecked")
-      }) : tV.ok ? (0, eV.jsxs)(eV.Fragment, {
-        children: [(0, eV.jsxs)("div", {
-          className: "ShaderPackPublishNote Ready",
-          children: [(0, eV.jsx)(SV.e, {
-            name: "circle-check"
-          }), " ", PV("shaderPackListing:publishReady")]
-        }), tV.offInStrict.length > 0 && (0, eV.jsxs)(eV.Fragment, {
-          children: [(0, eV.jsxs)("div", {
-            className: "ShaderPackPublishNote Warning",
-            children: [(0, eV.jsx)(SV.e, {
-              name: "triangle-exclamation"
-            }), " ", PV("shaderPack:offInStrict")]
-          }), (0, eV.jsx)(cV.e, {
-            diagnostics: tV.offInStrict,
-            t: PV
-          })]
-        })]
-      }) : (0, eV.jsxs)(eV.Fragment, {
-        children: [(0, eV.jsxs)("div", {
-          className: "ShaderPackPublishNote Error",
-          children: [(0, eV.jsx)(SV.e, {
-            name: "triangle-exclamation"
-          }), " ", PV("shaderPackListing:publishHasErrors")]
-        }), (0, eV.jsx)(cV.e, {
-          diagnostics: tV.errors,
-          more: tV.moreErrors,
-          t: PV
-        })]
-      })
+    function ZU(UU, oU, yU) {
+      if (yU || 2 === arguments.length)
+        for (var qU, RU = 0, DU = oU.length; RU < DU; RU++) !qU && RU in oU || (qU || (qU = Array.prototype.slice.call(oU, 0, RU)), qU[RU] = oU[RU]);
+      return UU.concat(qU || Array.prototype.slice.call(oU))
     }
-    const UV = "\0";
+    Object.create;
+    "function" === typeof SuppressedError && SuppressedError;
+    var nU = new Map([
+      ["aac", "audio/aac"],
+      ["abw", "application/x-abiword"],
+      ["arc", "application/x-freearc"],
+      ["avif", "image/avif"],
+      ["avi", "video/x-msvideo"],
+      ["azw", "application/vnd.amazon.ebook"],
+      ["bin", "application/octet-stream"],
+      ["bmp", "image/bmp"],
+      ["bz", "application/x-bzip"],
+      ["bz2", "application/x-bzip2"],
+      ["cda", "application/x-cdf"],
+      ["csh", "application/x-csh"],
+      ["css", "text/css"],
+      ["csv", "text/csv"],
+      ["doc", "application/msword"],
+      ["docx", "application/vnd.openxmlformats-officedocument.wordprocessingml.document"],
+      ["eot", "application/vnd.ms-fontobject"],
+      ["epub", "application/epub+zip"],
+      ["gz", "application/gzip"],
+      ["gif", "image/gif"],
+      ["heic", "image/heic"],
+      ["heif", "image/heif"],
+      ["htm", "text/html"],
+      ["html", "text/html"],
+      ["ico", "image/vnd.microsoft.icon"],
+      ["ics", "text/calendar"],
+      ["jar", "application/java-archive"],
+      ["jpeg", "image/jpeg"],
+      ["jpg", "image/jpeg"],
+      ["js", "text/javascript"],
+      ["json", "application/json"],
+      ["jsonld", "application/ld+json"],
+      ["mid", "audio/midi"],
+      ["midi", "audio/midi"],
+      ["mjs", "text/javascript"],
+      ["mp3", "audio/mpeg"],
+      ["mp4", "video/mp4"],
+      ["mpeg", "video/mpeg"],
+      ["mpkg", "application/vnd.apple.installer+xml"],
+      ["odp", "application/vnd.oasis.opendocument.presentation"],
+      ["ods", "application/vnd.oasis.opendocument.spreadsheet"],
+      ["odt", "application/vnd.oasis.opendocument.text"],
+      ["oga", "audio/ogg"],
+      ["ogv", "video/ogg"],
+      ["ogx", "application/ogg"],
+      ["opus", "audio/opus"],
+      ["otf", "font/otf"],
+      ["png", "image/png"],
+      ["pdf", "application/pdf"],
+      ["php", "application/x-httpd-php"],
+      ["ppt", "application/vnd.ms-powerpoint"],
+      ["pptx", "application/vnd.openxmlformats-officedocument.presentationml.presentation"],
+      ["rar", "application/vnd.rar"],
+      ["rtf", "application/rtf"],
+      ["sh", "application/x-sh"],
+      ["svg", "image/svg+xml"],
+      ["swf", "application/x-shockwave-flash"],
+      ["tar", "application/x-tar"],
+      ["tif", "image/tiff"],
+      ["tiff", "image/tiff"],
+      ["ts", "video/mp2t"],
+      ["ttf", "font/ttf"],
+      ["txt", "text/plain"],
+      ["vsd", "application/vnd.visio"],
+      ["wav", "audio/wav"],
+      ["weba", "audio/webm"],
+      ["webm", "video/webm"],
+      ["webp", "image/webp"],
+      ["woff", "font/woff"],
+      ["woff2", "font/woff2"],
+      ["xhtml", "application/xhtml+xml"],
+      ["xls", "application/vnd.ms-excel"],
+      ["xlsx", "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"],
+      ["xml", "application/xml"],
+      ["xul", "application/vnd.mozilla.xul+xml"],
+      ["zip", "application/zip"],
+      ["7z", "application/x-7z-compressed"],
+      ["mkv", "video/x-matroska"],
+      ["mov", "video/quicktime"],
+      ["fV", "application/vnd.ms-outlook"]
+    ]);
 
-    function CV() {
-      const {
-        t: VV
-      } = (0, LV.F)(), [XV, PV] = VV("shaderPackListing:bloxdhubHelp", {
-        site: UV
-      }).split(UV);
-      return (0, eV.jsxs)("p", {
-        className: "ShaderPackPublishIntro",
-        children: [XV, (0, eV.jsx)("a", {
-          className: "ShaderPackPublishLink",
-          href: pV.h,
-          target: "_blank",
-          rel: "noopener noreferrer",
-          children: pV.b
-        }), PV]
-      })
-    }
-  },
-  8070: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      default: () => ZV
-    });
-    var tV = PV(1799),
-      pV = PV(1736),
-      fV = PV(1338),
-      IV = PV(8076),
-      SV = PV(8060),
-      gV = PV(8043),
-      jV = PV(1452);
-
-    function ZV() {
-      const {
-        t: VV
-      } = (0, fV.F)(), XV = (0, tV.useNavigatePreserveSearch)();
-      return (0, SV.d)(), (0, jV.jsxs)("div", {
-        className: "ShaderPackPublishPage AnimFadeIn",
-        children: [(0, jV.jsx)("div", {
-          className: "ShaderPackPublishBack",
-          children: (0, jV.jsx)(pV.c, {
-            onClick: () => {
-              XV(gV.R)
-            },
-            children: VV("shaderPackListing:backToPacks")
+    function TU(UU, oU) {
+      var yU = function(UU) {
+        var oU = UU.name;
+        if (oU && -1 !== oU.lastIndexOf(".") && !UU.type) {
+          var yU = oU.split(".").pop().toLowerCase(),
+            qU = nU.get(yU);
+          qU && Object.defineProperty(UU, "type", {
+            value: qU,
+            writable: !1,
+            configurable: !1,
+            enumerable: !0
           })
-        }), (0, jV.jsx)("h1", {
-          className: "ShaderPackPublishTitle",
-          children: VV("shaderPackListing:publishTitle")
-        }), (0, jV.jsx)(IV.ShaderPackPublishForm, {
-          existing: null,
-          onPublished: VV => {
-            XV((0, gV.W)(VV.packId), {
-              replace: !0
-            })
+        }
+        return UU
+      }(UU);
+      if ("string" !== typeof yU.path) {
+        var qU = UU.webkitRelativePath;
+        Object.defineProperty(yU, "path", {
+          value: "string" === typeof oU ? oU : "string" === typeof qU && qU.length > 0 ? qU : UU.name,
+          writable: !1,
+          configurable: !1,
+          enumerable: !0
+        })
+      }
+      return yU
+    }
+    var hU = [".DS_Store", "Thumbs.db"];
+
+    function PU(UU) {
+      return "object" === typeof UU && null !== UU
+    }
+
+    function pU(UU) {
+      return KU(UU.target.files).map((function(UU) {
+        return TU(UU)
+      }))
+    }
+
+    function mU(UU) {
+      return VU(this, void 0, void 0, (function() {
+        return kU(this, (function(oU) {
+          switch (oU.label) {
+            case 0:
+              return [4, Promise.all(UU.map((function(UU) {
+                return UU.getFile()
+              })))];
+            case 1:
+              return [2, oU.sent().map((function(UU) {
+                return TU(UU)
+              }))]
           }
-        })]
-      })
-    }
-  },
-  8060: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => bV,
-      g: () => kV,
-      j: () => cV,
-      m: () => LV
-    });
-    var tV = PV(70),
-      pV = PV(8046),
-      fV = PV(1786),
-      IV = PV(8043),
-      SV = PV(8062),
-      gV = PV(1270);
-    const jV = "shaderPackListingView",
-      ZV = "shaderPackListingFilterOpen";
-
-    function cV() {
-      var VV;
-      const [XV, PV] = (0, SV.d)(jV, pV.F[0]);
-      return [null !== (VV = pV.F.find((VV => VV === XV))) && void 0 !== VV ? VV : pV.F[0], PV]
+        }))
+      }))
     }
 
-    function bV() {
-      (0, tV.useEffect)((() => () => {
-        window.location.pathname.startsWith(IV.R) || (0, IV.h)()
+    function CU(UU, oU) {
+      return VU(this, void 0, void 0, (function() {
+        var yU;
+        return kU(this, (function(qU) {
+          switch (qU.label) {
+            case 0:
+              return UU.items ? (yU = KU(UU.items).filter((function(UU) {
+                return "file" === UU.kind
+              })), "drop" !== oU ? [2, yU] : [4, Promise.all(yU.map(FU))]) : [3, 2];
+            case 1:
+              return [2, wU(eU(qU.sent()))];
+            case 2:
+              return [2, wU(KU(UU.files).map((function(UU) {
+                return TU(UU)
+              })))]
+          }
+        }))
+      }))
+    }
+
+    function wU(UU) {
+      return UU.filter((function(UU) {
+        return -1 === hU.indexOf(UU.name)
+      }))
+    }
+
+    function KU(UU) {
+      if (null === UU) return [];
+      for (var oU = [], yU = 0; yU < UU.length; yU++) {
+        var qU = UU[yU];
+        oU.push(qU)
+      }
+      return oU
+    }
+
+    function FU(UU) {
+      if ("function" !== typeof UU.webkitGetAsEntry) return lU(UU);
+      var oU = UU.webkitGetAsEntry();
+      return oU && oU.isDirectory ? rU(oU) : lU(UU)
+    }
+
+    function eU(UU) {
+      return UU.reduce((function(UU, oU) {
+        return ZU(ZU([], MU(UU), !1), MU(Array.isArray(oU) ? eU(oU) : [oU]), !1)
       }), [])
     }
 
-    function kV() {
-      return (0, SV.d)(ZV, !1)
+    function lU(UU) {
+      var oU = UU.getAsFile();
+      if (!oU) return Promise.reject("".concat(UU, " is not a File"));
+      var yU = TU(oU);
+      return Promise.resolve(yU)
     }
 
-    function LV() {
-      const {
-        userContext: VV,
-        isUserContextUpdating: XV
-      } = (0, gV.d)(), [PV, pV] = (0, tV.useState)(null), IV = (0, tV.useRef)(new Set);
+    function sU(UU) {
+      return VU(this, void 0, void 0, (function() {
+        return kU(this, (function(oU) {
+          return [2, UU.isDirectory ? rU(UU) : aU(UU)]
+        }))
+      }))
+    }
 
-      function SV(VV, XV) {
-        pV((PV => {
-          const tV = new Set(PV);
-          return XV ? tV.add(VV) : tV.delete(VV), tV
+    function rU(UU) {
+      var oU = UU.createReader();
+      return new Promise((function(UU, yU) {
+        var qU = [];
+        ! function RU() {
+          var DU = this;
+          oU.readEntries((function(oU) {
+            return VU(DU, void 0, void 0, (function() {
+              var DU, VU, MU;
+              return kU(this, (function(kU) {
+                switch (kU.label) {
+                  case 0:
+                    if (oU.length) return [3, 5];
+                    kU.label = 1;
+                  case 1:
+                    return kU.trys.push([1, 3, , 4]), [4, Promise.all(qU)];
+                  case 2:
+                    return DU = kU.sent(), UU(DU), [3, 4];
+                  case 3:
+                    return VU = kU.sent(), yU(VU), [3, 4];
+                  case 4:
+                    return [3, 6];
+                  case 5:
+                    MU = Promise.all(oU.map(sU)), qU.push(MU), RU(), kU.label = 6;
+                  case 6:
+                    return [2]
+                }
+              }))
+            }))
+          }), (function(UU) {
+            yU(UU)
+          }))
+        }()
+      }))
+    }
+
+    function aU(UU) {
+      return VU(this, void 0, void 0, (function() {
+        return kU(this, (function(oU) {
+          return [2, new Promise((function(oU, yU) {
+            UU.file((function(yU) {
+              var qU = TU(yU, UU.fullPath);
+              oU(qU)
+            }), (function(UU) {
+              yU(UU)
+            }))
+          }))]
+        }))
+      }))
+    }
+    var OU = yU(6466);
+
+    function JU(UU) {
+      return function(UU) {
+        if (Array.isArray(UU)) return bU(UU)
+      }(UU) || function(UU) {
+        if ("undefined" !== typeof Symbol && null != UU[Symbol.iterator] || null != UU["@@iterator"]) return Array.from(UU)
+      }(UU) || HU(UU) || function() {
+        throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
+      }()
+    }
+
+    function GU(UU, oU) {
+      var yU = Object.keys(UU);
+      if (Object.getOwnPropertySymbols) {
+        var qU = Object.getOwnPropertySymbols(UU);
+        oU && (qU = qU.filter((function(oU) {
+          return Object.getOwnPropertyDescriptor(UU, oU).enumerable
+        }))), yU.push.apply(yU, qU)
+      }
+      return yU
+    }
+
+    function YU(UU) {
+      for (var oU = 1; oU < arguments.length; oU++) {
+        var yU = null != arguments[oU] ? arguments[oU] : {};
+        oU % 2 ? GU(Object(yU), !0).forEach((function(oU) {
+          QU(UU, oU, yU[oU])
+        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(UU, Object.getOwnPropertyDescriptors(yU)) : GU(Object(yU)).forEach((function(oU) {
+          Object.defineProperty(UU, oU, Object.getOwnPropertyDescriptor(yU, oU))
         }))
       }
-      return (0, tV.useEffect)((() => {
-        if (XV) return;
-        let PV = !1;
-        return fV.e.getFavouriteShaderPacks(VV).then((VV => {
-          PV || pV(new Set(VV))
-        })).catch((VV => {
-          console.error("Failed to get favourite shader packs", VV), PV || pV(new Set)
-        })), () => {
-          PV = !0
+      return UU
+    }
+
+    function QU(UU, oU, yU) {
+      return oU in UU ? Object.defineProperty(UU, oU, {
+        value: yU,
+        enumerable: !0,
+        configurable: !0,
+        writable: !0
+      }) : UU[oU] = yU, UU
+    }
+
+    function AU(UU, oU) {
+      return function(UU) {
+        if (Array.isArray(UU)) return UU
+      }(UU) || function(UU, oU) {
+        var yU = null == UU ? null : "undefined" !== typeof Symbol && UU[Symbol.iterator] || UU["@@iterator"];
+        if (null == yU) return;
+        var qU, RU, DU = [],
+          VU = !0,
+          kU = !1;
+        try {
+          for (yU = yU.call(UU); !(VU = (qU = yU.next()).done) && (DU.push(qU.value), !oU || DU.length !== oU); VU = !0);
+        } catch (MU) {
+          kU = !0, RU = MU
+        } finally {
+          try {
+            VU || null == yU.return || yU.return()
+          } finally {
+            if (kU) throw RU
+          }
         }
-      }), [VV, XV]), {
-        isFavourite: VV => null === PV ? null : PV.has(VV),
-        toggle: function(XV) {
-          if (null === PV || IV.current.has(XV)) return;
-          IV.current.add(XV);
-          const tV = !PV.has(XV);
-          SV(XV, tV), (tV ? fV.e.favouriteShaderPack(VV, XV) : fV.e.unfavouriteShaderPack(VV, XV)).catch((VV => {
-            console.error("Failed to change a favourite shader pack", VV), SV(XV, !tV)
-          })).finally((() => {
-            IV.current.delete(XV)
+        return DU
+      }(UU, oU) || HU(UU, oU) || function() {
+        throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
+      }()
+    }
+
+    function HU(UU, oU) {
+      if (UU) {
+        if ("string" === typeof UU) return bU(UU, oU);
+        var yU = Object.prototype.toString.call(UU).slice(8, -1);
+        return "Object" === yU && UU.constructor && (yU = UU.constructor.name), "Map" === yU || "Set" === yU ? Array.from(UU) : "Arguments" === yU || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(yU) ? bU(UU, oU) : void 0
+      }
+    }
+
+    function bU(UU, oU) {
+      (null == oU || oU > UU.length) && (oU = UU.length);
+      for (var yU = 0, qU = new Array(oU); yU < oU; yU++) qU[yU] = UU[yU];
+      return qU
+    }
+    var xU = "file-invalid-type",
+      NU = "file-too-large",
+      zU = "file-too-small",
+      vU = "too-many-files",
+      tU = function(UU) {
+        UU = Array.isArray(UU) && 1 === UU.length ? UU[0] : UU;
+        var oU = Array.isArray(UU) ? "one of ".concat(UU.join(", ")) : UU;
+        return {
+          code: xU,
+          message: "File type must be ".concat(oU)
+        }
+      },
+      gU = function(UU) {
+        return {
+          code: NU,
+          message: "File is larger than ".concat(UU, " ").concat(1 === UU ? "byte" : "bytes")
+        }
+      },
+      LU = function(UU) {
+        return {
+          code: zU,
+          message: "File is smaller than ".concat(UU, " ").concat(1 === UU ? "byte" : "bytes")
+        }
+      },
+      IU = {
+        code: vU,
+        message: "Too many files"
+      };
+
+    function BU(UU, oU) {
+      var yU = "application/x-moz-file" === UU.type || (0, OU.d)(UU, oU);
+      return [yU, yU ? null : tU(oU)]
+    }
+
+    function jU(UU, oU, yU) {
+      if (SU(UU.size))
+        if (SU(oU) && SU(yU)) {
+          if (UU.size > yU) return [!1, gU(yU)];
+          if (UU.size < oU) return [!1, LU(oU)]
+        } else {
+          if (SU(oU) && UU.size < oU) return [!1, LU(oU)];
+          if (SU(yU) && UU.size > yU) return [!1, gU(yU)]
+        } return [!0, null]
+    }
+
+    function SU(UU) {
+      return void 0 !== UU && null !== UU
+    }
+
+    function dU(UU) {
+      return "function" === typeof UU.isPropagationStopped ? UU.isPropagationStopped() : "undefined" !== typeof UU.cancelBubble && UU.cancelBubble
+    }
+
+    function uU(UU) {
+      return UU.dataTransfer ? Array.prototype.some.call(UU.dataTransfer.types, (function(UU) {
+        return "Files" === UU || "application/x-moz-file" === UU
+      })) : !!UU.target && !!UU.target.files
+    }
+
+    function XU(UU) {
+      UU.preventDefault()
+    }
+
+    function EU() {
+      for (var UU = arguments.length, oU = new Array(UU), yU = 0; yU < UU; yU++) oU[yU] = arguments[yU];
+      return function(UU) {
+        for (var yU = arguments.length, qU = new Array(yU > 1 ? yU - 1 : 0), RU = 1; RU < yU; RU++) qU[RU - 1] = arguments[RU];
+        return oU.some((function(oU) {
+          return !dU(UU) && oU && oU.apply(void 0, [UU].concat(qU)), dU(UU)
+        }))
+      }
+    }
+
+    function WU(UU) {
+      return "audio/*" === UU || "video/*" === UU || "image/*" === UU || "text/*" === UU || /\w+\/[-+.\w]+/g.test(UU)
+    }
+
+    function cU(UU) {
+      return /^.*\.[\w]+$/.test(UU)
+    }
+    var iU = ["children"],
+      fU = ["open"],
+      Uo = ["refKey", "role", "onKeyDown", "onFocus", "onBlur", "onClick", "onDragEnter", "onDragOver", "onDragLeave", "onDrop"],
+      oo = ["refKey", "onChange", "onClick"];
+
+    function yo(UU) {
+      return function(UU) {
+        if (Array.isArray(UU)) return Do(UU)
+      }(UU) || function(UU) {
+        if ("undefined" !== typeof Symbol && null != UU[Symbol.iterator] || null != UU["@@iterator"]) return Array.from(UU)
+      }(UU) || Ro(UU) || function() {
+        throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
+      }()
+    }
+
+    function qo(UU, oU) {
+      return function(UU) {
+        if (Array.isArray(UU)) return UU
+      }(UU) || function(UU, oU) {
+        var yU = null == UU ? null : "undefined" !== typeof Symbol && UU[Symbol.iterator] || UU["@@iterator"];
+        if (null == yU) return;
+        var qU, RU, DU = [],
+          VU = !0,
+          kU = !1;
+        try {
+          for (yU = yU.call(UU); !(VU = (qU = yU.next()).done) && (DU.push(qU.value), !oU || DU.length !== oU); VU = !0);
+        } catch (MU) {
+          kU = !0, RU = MU
+        } finally {
+          try {
+            VU || null == yU.return || yU.return()
+          } finally {
+            if (kU) throw RU
+          }
+        }
+        return DU
+      }(UU, oU) || Ro(UU, oU) || function() {
+        throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
+      }()
+    }
+
+    function Ro(UU, oU) {
+      if (UU) {
+        if ("string" === typeof UU) return Do(UU, oU);
+        var yU = Object.prototype.toString.call(UU).slice(8, -1);
+        return "Object" === yU && UU.constructor && (yU = UU.constructor.name), "Map" === yU || "Set" === yU ? Array.from(UU) : "Arguments" === yU || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(yU) ? Do(UU, oU) : void 0
+      }
+    }
+
+    function Do(UU, oU) {
+      (null == oU || oU > UU.length) && (oU = UU.length);
+      for (var yU = 0, qU = new Array(oU); yU < oU; yU++) qU[yU] = UU[yU];
+      return qU
+    }
+
+    function Vo(UU, oU) {
+      var yU = Object.keys(UU);
+      if (Object.getOwnPropertySymbols) {
+        var qU = Object.getOwnPropertySymbols(UU);
+        oU && (qU = qU.filter((function(oU) {
+          return Object.getOwnPropertyDescriptor(UU, oU).enumerable
+        }))), yU.push.apply(yU, qU)
+      }
+      return yU
+    }
+
+    function ko(UU) {
+      for (var oU = 1; oU < arguments.length; oU++) {
+        var yU = null != arguments[oU] ? arguments[oU] : {};
+        oU % 2 ? Vo(Object(yU), !0).forEach((function(oU) {
+          Mo(UU, oU, yU[oU])
+        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(UU, Object.getOwnPropertyDescriptors(yU)) : Vo(Object(yU)).forEach((function(oU) {
+          Object.defineProperty(UU, oU, Object.getOwnPropertyDescriptor(yU, oU))
+        }))
+      }
+      return UU
+    }
+
+    function Mo(UU, oU, yU) {
+      return oU in UU ? Object.defineProperty(UU, oU, {
+        value: yU,
+        enumerable: !0,
+        configurable: !0,
+        writable: !0
+      }) : UU[oU] = yU, UU
+    }
+
+    function Zo(UU, oU) {
+      if (null == UU) return {};
+      var yU, qU, RU = function(UU, oU) {
+        if (null == UU) return {};
+        var yU, qU, RU = {},
+          DU = Object.keys(UU);
+        for (qU = 0; qU < DU.length; qU++) yU = DU[qU], oU.indexOf(yU) >= 0 || (RU[yU] = UU[yU]);
+        return RU
+      }(UU, oU);
+      if (Object.getOwnPropertySymbols) {
+        var DU = Object.getOwnPropertySymbols(UU);
+        for (qU = 0; qU < DU.length; qU++) yU = DU[qU], oU.indexOf(yU) >= 0 || Object.prototype.propertyIsEnumerable.call(UU, yU) && (RU[yU] = UU[yU])
+      }
+      return RU
+    }
+    var no = (0, qU.forwardRef)((function(UU, oU) {
+      var yU = UU.children,
+        RU = Po(Zo(UU, iU)),
+        DU = RU.open,
+        VU = Zo(RU, fU);
+      return (0, qU.useImperativeHandle)(oU, (function() {
+        return {
+          open: DU
+        }
+      }), [DU]), qU.createElement(qU.Fragment, null, yU(ko(ko({}, VU), {}, {
+        open: DU
+      })))
+    }));
+    no.displayName = "Dropzone";
+    var To = {
+      disabled: !1,
+      getFilesFromEvent: function(UU) {
+        return VU(this, void 0, void 0, (function() {
+          return kU(this, (function(oU) {
+            return PU(UU) && PU(UU.dataTransfer) ? [2, CU(UU.dataTransfer, UU.type)] : function(UU) {
+              return PU(UU) && PU(UU.target)
+            }(UU) ? [2, pU(UU)] : Array.isArray(UU) && UU.every((function(UU) {
+              return "getFile" in UU && "function" === typeof UU.getFile
+            })) ? [2, mU(UU)] : [2, []]
           }))
-        }
-      }
-    }
-  },
-  8043: (VV, XV, PV) => {
-    PV.d(XV, {
-      A: () => nV,
-      D: () => KV,
-      E: () => ZV,
-      F: () => WV,
-      I: () => TV,
-      L: () => BV,
-      P: () => vV,
-      R: () => IV,
-      S: () => DV,
-      W: () => gV,
-      Y: () => SV,
-      ab: () => zV,
-      db: () => uV,
-      e: () => eV,
-      f: () => OV,
-      fb: () => sV,
-      g: () => wV,
-      h: () => bV,
-      jb: () => rV,
-      l: () => cV,
-      n: () => dV,
-      q: () => kV,
-      t: () => aV,
-      v: () => QV,
-      y: () => LV
-    });
-    var tV = PV(8046),
-      pV = PV(185),
-      fV = PV(5878);
-    const IV = "/shader-packs",
-      SV = `${IV}/publish`;
-
-    function gV(VV) {
-      return `${IV}/${encodeURIComponent(VV)}`
-    }
-    let jV = null;
-
-    function ZV(VV) {
-      jV = VV
-    }
-
-    function cV() {
-      return jV
-    }
-
-    function bV() {
-      jV = null
-    }
-
-    function kV(VV) {
-      return VV.playerHasRank("developer") || VV.playerHasRank("admin")
-    }
-    const LV = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
-      TV = {
-        terrain: "shaderPackListing:filterTerrain",
-        water: "shaderPackListing:filterWater",
-        models: "shaderPackListing:filterModels",
-        sky: "shaderPackListing:filterSky",
-        sunShadows: "shaderPackListing:filterShadows",
-        strict: "shaderPackListing:filterAllGames"
-      };
-
-    function wV(VV, XV) {
-      return VV.withFeatures.includes(XV) ? "with" : VV.withoutFeatures.includes(XV) ? "without" : null
-    }
-
-    function nV(VV) {
-      return null === VV ? "with" : "with" === VV ? "without" : null
-    }
-
-    function eV(VV) {
-      return "with" === VV ? "only" : null === VV ? "include" : void 0
-    }
-
-    function sV(VV, XV) {
-      const PV = wV(VV, XV),
-        tV = VV => VV.filter((VV => VV !== XV));
-      return {
-        withFeatures: null === PV ? [...VV.withFeatures, XV] : tV(VV.withFeatures),
-        withoutFeatures: "with" === PV ? [...VV.withoutFeatures, XV] : tV(VV.withoutFeatures)
-      }
-    }
-    const YV = "section",
-      UV = "sort",
-      CV = "filters",
-      lV = "q",
-      EV = "banned",
-      OV = "popular",
-      FV = "strict";
-
-    function KV(VV) {
-      var XV, PV, pV;
-      const IV = VV.get(YV),
-        SV = (null !== (XV = VV.get(CV)) && void 0 !== XV ? XV : FV).split(","),
-        gV = VV.get(EV);
-      return {
-        section: "favourites" === IV || "mine" === IV ? IV : "explore",
-        sort: null !== (PV = tV.B.find((XV => XV === VV.get(UV)))) && void 0 !== PV ? PV : OV,
-        withFeatures: LV.filter((VV => SV.includes(VV) && !SV.includes(`-${VV}`))),
-        withoutFeatures: LV.filter((VV => SV.includes(`-${VV}`))),
-        searchQuery: (null === (pV = VV.get(lV)) || void 0 === pV ? void 0 : pV.slice(0, tV.N)) || null,
-        pageNumber: (0, fV.d)(VV.get(fV.b)),
-        banned: "only" === gV ? "with" : "include" === gV ? null : "without"
-      }
-    }
-
-    function rV(VV, XV) {
-      var PV;
-      const tV = iV(XV);
-      (0, fV.f)(VV, YV, "explore" === XV.section ? null : XV.section), (0, fV.f)(VV, UV, XV.sort === OV ? null : XV.sort), (0, fV.f)(VV, CV, tV === FV ? null : tV), (0, fV.f)(VV, lV, XV.searchQuery), (0, fV.f)(VV, EV, null !== (PV = eV(XV.banned)) && void 0 !== PV ? PV : null), (0, fV.g)(VV, XV.pageNumber)
-    }
-
-    function WV(VV) {
-      const XV = new URLSearchParams;
-      return rV(XV, {
-        section: "explore",
-        sort: OV,
-        withFeatures: "strict" === VV ? [VV] : [VV, "strict"],
-        withoutFeatures: [],
-        searchQuery: null,
-        pageNumber: 1,
-        banned: "without"
-      }), `${IV}?${XV.toString()}`
-    }
-
-    function dV(VV) {
-      return iV(VV) === FV
-    }
-
-    function aV(VV) {
-      return null !== VV.searchQuery || "with" === VV.banned || iV(VV) !== FV
-    }
-
-    function iV(VV) {
-      return LV.flatMap((XV => {
-        const PV = wV(VV, XV);
-        return "with" === PV ? [XV] : "without" === PV ? [`-${XV}`] : []
-      })).join(",")
-    }
-    const zV = {
-        popular: "shaderPackListing:sortPopular",
-        updated: "shaderPackListing:sortUpdated",
-        newest: "shaderPackListing:sortNewest"
+        }))
       },
-      uV = {
-        forest: "shaderPackListing:viewForest",
-        desert: "shaderPackListing:viewDesert",
-        water: "shaderPackListing:viewWater",
-        night: "shaderPackListing:viewNight",
-        cave: "shaderPackListing:viewCave"
-      };
+      maxSize: 1 / 0,
+      minSize: 0,
+      multiple: !0,
+      maxFiles: 0,
+      preventDropOnDocument: !0,
+      noClick: !1,
+      noKeyboard: !1,
+      noDrag: !1,
+      noDragEventsBubbling: !1,
+      validator: null,
+      useFsAccessApi: !0,
+      autoFocus: !1
+    };
+    no.defaultProps = To, no.propTypes = {
+      children: DU().func,
+      accept: DU().objectOf(DU().arrayOf(DU().string)),
+      multiple: DU().bool,
+      preventDropOnDocument: DU().bool,
+      noClick: DU().bool,
+      noKeyboard: DU().bool,
+      noDrag: DU().bool,
+      noDragEventsBubbling: DU().bool,
+      minSize: DU().number,
+      maxSize: DU().number,
+      maxFiles: DU().number,
+      disabled: DU().bool,
+      getFilesFromEvent: DU().func,
+      onFileDialogCancel: DU().func,
+      onFileDialogOpen: DU().func,
+      useFsAccessApi: DU().bool,
+      autoFocus: DU().bool,
+      onDragEnter: DU().func,
+      onDragLeave: DU().func,
+      onDragOver: DU().func,
+      onDrop: DU().func,
+      onDropAccepted: DU().func,
+      onDropRejected: DU().func,
+      onError: DU().func,
+      validator: DU().func
+    };
+    var ho = {
+      YB: !1,
+      isFileDialogActive: !1,
+      isDragActive: !1,
+      isDragAccept: !1,
+      isDragReject: !1,
+      acceptedFiles: [],
+      fileRejections: []
+    };
 
-    function vV(VV) {
-      return Math.round(100 * Math.max(0, 1 - 1 / VV))
+    function Po() {
+      var UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+        oU = ko(ko({}, To), UU),
+        yU = oU.accept,
+        RU = oU.disabled,
+        DU = oU.getFilesFromEvent,
+        VU = oU.maxSize,
+        kU = oU.minSize,
+        MU = oU.multiple,
+        ZU = oU.maxFiles,
+        nU = oU.onDragEnter,
+        TU = oU.onDragLeave,
+        hU = oU.onDragOver,
+        PU = oU.onDrop,
+        pU = oU.onDropAccepted,
+        mU = oU.onDropRejected,
+        CU = oU.onFileDialogCancel,
+        wU = oU.onFileDialogOpen,
+        KU = oU.useFsAccessApi,
+        FU = oU.autoFocus,
+        eU = oU.preventDropOnDocument,
+        lU = oU.noClick,
+        sU = oU.noKeyboard,
+        rU = oU.noDrag,
+        aU = oU.noDragEventsBubbling,
+        OU = oU.onError,
+        GU = oU.validator,
+        HU = (0, qU.useMemo)((function() {
+          return function(UU) {
+            if (SU(UU)) return Object.entries(UU).reduce((function(UU, oU) {
+              var yU = AU(oU, 2),
+                qU = yU[0],
+                RU = yU[1];
+              return [].concat(JU(UU), [qU], JU(RU))
+            }), []).filter((function(UU) {
+              return WU(UU) || cU(UU)
+            })).join(",")
+          }(yU)
+        }), [yU]),
+        bU = (0, qU.useMemo)((function() {
+          return function(UU) {
+            return SU(UU) ? [{
+              description: "Files",
+              accept: Object.entries(UU).filter((function(UU) {
+                var oU = AU(UU, 2),
+                  yU = oU[0],
+                  qU = oU[1],
+                  RU = !0;
+                return WU(yU) || (console.warn('Skipped "'.concat(yU, '" because it is not a valid MIME type. Check https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types/Common_types for a list of valid MIME types.')), RU = !1), Array.isArray(qU) && qU.every(cU) || (console.warn('Skipped "'.concat(yU, '" because an invalid file extension was provided.')), RU = !1), RU
+              })).reduce((function(UU, oU) {
+                var yU = AU(oU, 2),
+                  qU = yU[0],
+                  RU = yU[1];
+                return YU(YU({}, UU), {}, QU({}, qU, RU))
+              }), {})
+            }] : UU
+          }(yU)
+        }), [yU]),
+        xU = (0, qU.useMemo)((function() {
+          return "function" === typeof wU ? wU : mo
+        }), [wU]),
+        NU = (0, qU.useMemo)((function() {
+          return "function" === typeof CU ? CU : mo
+        }), [CU]),
+        zU = (0, qU.useRef)(null),
+        vU = (0, qU.useRef)(null),
+        tU = qo((0, qU.useReducer)(po, ho), 2),
+        gU = tU[0],
+        LU = tU[1],
+        iU = gU.YB,
+        fU = gU.isFileDialogActive,
+        Ro = (0, qU.useRef)("undefined" !== typeof window && window.isSecureContext && KU && "showOpenFilePicker" in window),
+        Do = function() {
+          !Ro.current && fU && setTimeout((function() {
+            vU.current && (vU.current.files.length || (LU({
+              type: "closeDialog"
+            }), NU()))
+          }), 300)
+        };
+      (0, qU.useEffect)((function() {
+        return window.addEventListener("focus", Do, !1),
+          function() {
+            window.removeEventListener("focus", Do, !1)
+          }
+      }), [vU, fU, NU, Ro]);
+      var Vo = (0, qU.useRef)([]),
+        no = function(UU) {
+          zU.current && zU.current.contains(UU.target) || (UU.preventDefault(), Vo.current = [])
+        };
+      (0, qU.useEffect)((function() {
+        return eU && (document.addEventListener("dragover", XU, !1), document.addEventListener("drop", no, !1)),
+          function() {
+            eU && (document.removeEventListener("dragover", XU), document.removeEventListener("drop", no))
+          }
+      }), [zU, eU]), (0, qU.useEffect)((function() {
+        return !RU && FU && zU.current && zU.current.focus(),
+          function() {}
+      }), [zU, FU, RU]);
+      var Po = (0, qU.useCallback)((function(UU) {
+          OU ? OU(UU) : console.error(UU)
+        }), [OU]),
+        Co = (0, qU.useCallback)((function(UU) {
+          UU.preventDefault(), UU.persist(), Ao(UU), Vo.current = [].concat(yo(Vo.current), [UU.target]), uU(UU) && Promise.resolve(DU(UU)).then((function(oU) {
+            if (!dU(UU) || aU) {
+              var yU = oU.length,
+                qU = yU > 0 && function(UU) {
+                  var oU = UU.files,
+                    yU = UU.accept,
+                    qU = UU.minSize,
+                    RU = UU.maxSize,
+                    DU = UU.multiple,
+                    VU = UU.maxFiles,
+                    kU = UU.validator;
+                  return !(!DU && oU.length > 1 || DU && VU >= 1 && oU.length > VU) && oU.every((function(UU) {
+                    var oU = AU(BU(UU, yU), 1)[0],
+                      DU = AU(jU(UU, qU, RU), 1)[0],
+                      VU = kU ? kU(UU) : null;
+                    return oU && DU && !VU
+                  }))
+                }({
+                  files: oU,
+                  accept: HU,
+                  minSize: kU,
+                  maxSize: VU,
+                  multiple: MU,
+                  maxFiles: ZU,
+                  validator: GU
+                });
+              LU({
+                isDragAccept: qU,
+                isDragReject: yU > 0 && !qU,
+                isDragActive: !0,
+                type: "setDraggedFiles"
+              }), nU && nU(UU)
+            }
+          })).catch((function(UU) {
+            return Po(UU)
+          }))
+        }), [DU, nU, Po, aU, HU, kU, VU, MU, ZU, GU]),
+        wo = (0, qU.useCallback)((function(UU) {
+          UU.preventDefault(), UU.persist(), Ao(UU);
+          var oU = uU(UU);
+          if (oU && UU.dataTransfer) try {
+            UU.dataTransfer.dropEffect = "copy"
+          } catch (yU) {}
+          return oU && hU && hU(UU), !1
+        }), [hU, aU]),
+        Ko = (0, qU.useCallback)((function(UU) {
+          UU.preventDefault(), UU.persist(), Ao(UU);
+          var oU = Vo.current.filter((function(UU) {
+              return zU.current && zU.current.contains(UU)
+            })),
+            yU = oU.indexOf(UU.target); - 1 !== yU && oU.splice(yU, 1), Vo.current = oU, oU.length > 0 || (LU({
+            type: "setDraggedFiles",
+            isDragActive: !1,
+            isDragAccept: !1,
+            isDragReject: !1
+          }), uU(UU) && TU && TU(UU))
+        }), [zU, TU, aU]),
+        Fo = (0, qU.useCallback)((function(UU, oU) {
+          var yU = [],
+            qU = [];
+          UU.forEach((function(UU) {
+            var oU = qo(BU(UU, HU), 2),
+              RU = oU[0],
+              DU = oU[1],
+              MU = qo(jU(UU, kU, VU), 2),
+              ZU = MU[0],
+              nU = MU[1],
+              TU = GU ? GU(UU) : null;
+            if (RU && ZU && !TU) yU.push(UU);
+            else {
+              var hU = [DU, nU];
+              TU && (hU = hU.concat(TU)), qU.push({
+                file: UU,
+                errors: hU.filter((function(UU) {
+                  return UU
+                }))
+              })
+            }
+          })), (!MU && yU.length > 1 || MU && ZU >= 1 && yU.length > ZU) && (yU.forEach((function(UU) {
+            qU.push({
+              file: UU,
+              errors: [IU]
+            })
+          })), yU.splice(0)), LU({
+            acceptedFiles: yU,
+            fileRejections: qU,
+            type: "setFiles"
+          }), PU && PU(yU, qU, oU), qU.length > 0 && mU && mU(qU, oU), yU.length > 0 && pU && pU(yU, oU)
+        }), [LU, MU, HU, kU, VU, ZU, PU, pU, mU, GU]),
+        eo = (0, qU.useCallback)((function(UU) {
+          UU.preventDefault(), UU.persist(), Ao(UU), Vo.current = [], uU(UU) && Promise.resolve(DU(UU)).then((function(oU) {
+            dU(UU) && !aU || Fo(oU, UU)
+          })).catch((function(UU) {
+            return Po(UU)
+          })), LU({
+            type: "reset"
+          })
+        }), [DU, Fo, Po, aU]),
+        so = (0, qU.useCallback)((function() {
+          if (Ro.current) {
+            LU({
+              type: "openDialog"
+            }), xU();
+            var UU = {
+              multiple: MU,
+              types: bU
+            };
+            window.showOpenFilePicker(UU).then((function(UU) {
+              return DU(UU)
+            })).then((function(UU) {
+              Fo(UU, null), LU({
+                type: "closeDialog"
+              })
+            })).catch((function(UU) {
+              var oU;
+              (oU = UU) instanceof DOMException && ("AbortError" === oU.name || oU.code === oU.ABORT_ERR) ? (NU(UU), LU({
+                type: "closeDialog"
+              })) : ! function(UU) {
+                return UU instanceof DOMException && ("SecurityError" === UU.name || UU.code === UU.SECURITY_ERR)
+              }(UU) ? Po(UU) : (Ro.current = !1, vU.current ? (vU.current.value = null, vU.current.click()) : Po(new Error("Cannot open the file picker because the https://developer.mozilla.org/en-US/docs/Web/API/File_System_Access_API is not supported and no <input> was provided.")))
+            }))
+          } else vU.current && (LU({
+            type: "openDialog"
+          }), xU(), vU.current.value = null, vU.current.click())
+        }), [LU, xU, NU, KU, Fo, Po, bU, MU]),
+        ro = (0, qU.useCallback)((function(UU) {
+          zU.current && zU.current.isEqualNode(UU.target) && (" " !== UU.key && "Enter" !== UU.key && 32 !== UU.keyCode && 13 !== UU.keyCode || (UU.preventDefault(), so()))
+        }), [zU, so]),
+        ao = (0, qU.useCallback)((function() {
+          LU({
+            type: "focus"
+          })
+        }), []),
+        Oo = (0, qU.useCallback)((function() {
+          LU({
+            type: "blur"
+          })
+        }), []),
+        Jo = (0, qU.useCallback)((function() {
+          lU || (! function() {
+            var UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window.navigator.userAgent;
+            return function(UU) {
+              return -1 !== UU.indexOf("MSIE") || -1 !== UU.indexOf("Trident/")
+            }(UU) || function(UU) {
+              return -1 !== UU.indexOf("Edge/")
+            }(UU)
+          }() ? so() : setTimeout(so, 0))
+        }), [lU, so]),
+        Go = function(UU) {
+          return RU ? null : UU
+        },
+        Yo = function(UU) {
+          return sU ? null : Go(UU)
+        },
+        Qo = function(UU) {
+          return rU ? null : Go(UU)
+        },
+        Ao = function(UU) {
+          aU && UU.stopPropagation()
+        },
+        Ho = (0, qU.useMemo)((function() {
+          return function() {
+            var UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+              oU = UU.refKey,
+              yU = void 0 === oU ? "ref" : oU,
+              qU = UU.role,
+              DU = UU.onKeyDown,
+              VU = UU.onFocus,
+              kU = UU.onBlur,
+              MU = UU.onClick,
+              ZU = UU.onDragEnter,
+              nU = UU.onDragOver,
+              TU = UU.onDragLeave,
+              hU = UU.onDrop,
+              PU = Zo(UU, Uo);
+            return ko(ko(Mo({
+              onKeyDown: Yo(EU(DU, ro)),
+              onFocus: Yo(EU(VU, ao)),
+              onBlur: Yo(EU(kU, Oo)),
+              onClick: Go(EU(MU, Jo)),
+              onDragEnter: Qo(EU(ZU, Co)),
+              onDragOver: Qo(EU(nU, wo)),
+              onDragLeave: Qo(EU(TU, Ko)),
+              onDrop: Qo(EU(hU, eo)),
+              role: "string" === typeof qU && "" !== qU ? qU : "presentation"
+            }, yU, zU), RU || sU ? {} : {
+              tabIndex: 0
+            }), PU)
+          }
+        }), [zU, ro, ao, Oo, Jo, Co, wo, Ko, eo, sU, rU, RU]),
+        bo = (0, qU.useCallback)((function(UU) {
+          UU.stopPropagation()
+        }), []),
+        xo = (0, qU.useMemo)((function() {
+          return function() {
+            var UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+              oU = UU.refKey,
+              yU = void 0 === oU ? "ref" : oU,
+              qU = UU.onChange,
+              RU = UU.onClick,
+              DU = Zo(UU, oo);
+            return ko(ko({}, Mo({
+              accept: HU,
+              multiple: MU,
+              type: "file",
+              style: {
+                display: "none"
+              },
+              onChange: Go(EU(qU, eo)),
+              onClick: Go(EU(RU, bo)),
+              tabIndex: -1
+            }, yU, vU)), DU)
+          }
+        }), [vU, yU, MU, eo, RU]);
+      return ko(ko({}, gU), {}, {
+        YB: iU && !RU,
+        getRootProps: Ho,
+        getInputProps: xo,
+        rootRef: zU,
+        inputRef: vU,
+        open: Go(so)
+      })
     }
 
-    function DV(VV, XV, PV, pV) {
-      const fV = [];
-      VV.isBanned && fV.push({
-        tone: "warning",
-        text: pV("shaderPackListing:ownerBanned"),
-        detail: null
-      });
-      const {
-        pending: IV
-      } = VV;
-      if (null === VV.brokenError || IV && !IV.error || fV.push({
-          tone: "warning",
-          text: pV("shaderPackListing:ownerBroken"),
-          detail: VV.brokenError
-        }), null !== IV && void 0 !== IV && IV.error) fV.push({
-        tone: "warning",
-        text: pV(XV ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
-        detail: (0, tV.m)(IV.error) ? null : IV.error
-      });
-      else if (IV) {
-        const VV = null === IV.renderNotBefore ? 0 : IV.renderNotBefore - PV,
-          tV = String(Math.ceil(VV / 6e4)),
-          SV = pV(XV ? VV > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : VV > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
-            minutes: tV
+    function po(UU, oU) {
+      switch (oU.type) {
+        case "focus":
+          return ko(ko({}, UU), {}, {
+            YB: !0
           });
-        fV.push({
-          tone: "info",
-          text: SV,
-          detail: null
-        })
+        case "blur":
+          return ko(ko({}, UU), {}, {
+            YB: !1
+          });
+        case "openDialog":
+          return ko(ko({}, ho), {}, {
+            isFileDialogActive: !0
+          });
+        case "closeDialog":
+          return ko(ko({}, UU), {}, {
+            isFileDialogActive: !1
+          });
+        case "setDraggedFiles":
+          return ko(ko({}, UU), {}, {
+            isDragActive: oU.isDragActive,
+            isDragAccept: oU.isDragAccept,
+            isDragReject: oU.isDragReject
+          });
+        case "setFiles":
+          return ko(ko({}, UU), {}, {
+            acceptedFiles: oU.acceptedFiles,
+            fileRejections: oU.fileRejections
+          });
+        case "reset":
+          return ko({}, ho);
+        default:
+          return UU
       }
-      return VV.listed || fV.push({
-        tone: "info",
-        text: pV("shaderPackListing:ownerUnlisted"),
-        detail: null
-      }), fV
     }
 
-    function BV(VV) {
-      return Math.max(1, Math.round(VV / 1024))
-    }
-
-    function QV(VV, XV, PV) {
-      return VV instanceof pV.e && VV.errorMessageForUser ? VV.errorMessageForUser : XV(PV)
-    }
-  },
-  8062: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => fV
-    });
-    var tV = PV(70),
-      pV = PV(42);
-
-    function fV(VV, XV) {
-      var PV;
-      const [fV, IV] = (0, tV.useState)(null !== (PV = pV.l.getItem(VV)) && void 0 !== PV ? PV : XV);
-      return [fV, XV => {
-        pV.l.setItem(VV, XV), IV(XV)
-      }]
-    }
-  },
-  8046: (VV, XV, PV) => {
-    PV.d(XV, {
-      B: () => fV,
-      C: () => SV,
-      E: () => IV,
-      F: () => tV,
-      J: () => bV,
-      N: () => ZV,
-      R: () => YV,
-      U: () => cV,
-      Y: () => jV,
-      b: () => LV,
-      f: () => wV,
-      h: () => TV,
-      i: () => kV,
-      m: () => sV,
-      o: () => CV,
-      q: () => gV,
-      u: () => pV,
-      x: () => UV
-    });
-    const tV = ["forest", "desert", "water", "night", "cave"];
-    const pV = {
-        full: {
-          width: 3840,
-          height: 2160
-        },
-        large: {
-          width: 1920,
-          height: 1080
-        },
-        thumb: {
-          width: 640,
-          height: 360
-        }
-      },
-      fV = ["popular", "updated", "newest"],
-      IV = 3,
-      SV = 32,
-      gV = 300;
-
-    function jV(VV, XV) {
-      return VV.slice(0, XV).replace(/[\uD800-\uDBFF]$/, "")
-    }
-    const ZV = 64,
-      cV = 512,
-      bV = 18e5;
-
-    function kV(VV) {
-      const XV = VV,
-        PV = null === XV || void 0 === XV ? void 0 : XV.files;
-      return "number" === typeof(null === XV || void 0 === XV ? void 0 : XV.apiVersion) && "string" === typeof XV.name && (null === XV.author || "string" === typeof XV.author) && (void 0 === XV.keepCircleShadows || "boolean" === typeof XV.keepCircleShadows) && "object" === typeof PV && null !== PV && Object.values(PV).every((VV => "string" === typeof VV))
-    }
-    const LV = "Bloxdhub",
-      TV = "https://bloxdhub.com/shaders";
-
-    function wV(VV) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(VV)}`
-    }
-    const nV = "Screenshot generation failed.",
-      eV = "Its screenshots couldn't be generated:";
-
-    function sV(VV) {
-      var XV;
-      return VV === nV || null !== (XV = null === VV || void 0 === VV ? void 0 : VV.startsWith(eV)) && void 0 !== XV && XV
-    }
-
-    function YV(VV, XV) {
-      return `shaderPacks/${VV}/${XV}.json`
-    }
-
-    function UV(VV, XV, PV, tV) {
-      return null === XV.renderId ? CV(VV, XV.baselineVersion, PV, tV) : `${VV}/${function(VV,XV,PV,tV){return`shaderPacks/${VV}/${XV}/${PV}-${tV}.webp`}(XV.packId,XV.renderId,PV,tV)}`
-    }
-
-    function CV(VV, XV, PV, tV) {
-      return `${VV}/${function(VV,XV,PV){return`shaderPacks/baseline/${VV}/${XV}-${PV}.webp`}(XV,PV,tV)}`
-    }
+    function mo() {}
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

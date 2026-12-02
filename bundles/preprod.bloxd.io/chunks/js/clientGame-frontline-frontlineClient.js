@@ -1,242 +1,242 @@
-export const id = 19;
-export const ids = [19, 33];
+export const id = 20;
+export const ids = [20, 34];
 export const modules = {
-  39510: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => wV,
-      g: () => nV,
-      i: () => bV,
-      m: () => cV
+  39550: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => CU,
+      d: () => wU,
+      h: () => hU,
+      i: () => TU
     });
-    var tV = PV(36429),
-      pV = PV(3750),
-      fV = PV(3759),
-      IV = PV(10445),
-      SV = PV(1728),
-      gV = PV(70),
-      jV = PV(87),
-      ZV = PV(1452);
+    var qU = yU(36417),
+      RU = yU(3796),
+      DU = yU(3799),
+      VU = yU(10471),
+      kU = yU(1793),
+      MU = yU(68),
+      ZU = yU(76),
+      nU = yU(1548);
 
-    function cV() {
-      var VV;
-      return (0, SV.j)(pV.f, (0, pV.C)()), (0, ZV.jsx)(ZV.Fragment, {
-        children: null === (VV = (0, pV.C)()) || void 0 === VV ? void 0 : VV.content
+    function TU() {
+      var UU;
+      return (0, kU.l)(RU.f, (0, RU.D)()), (0, nU.jsx)(nU.Fragment, {
+        children: null === (UU = (0, RU.D)()) || void 0 === UU ? void 0 : UU.content
       })
     }
 
-    function bV(VV) {
-      var XV;
+    function hU(UU) {
+      var oU;
       let {
-        show: PV
-      } = VV;
-      (0, SV.j)(pV.f, (0, pV.C)());
-      const jV = null === (XV = (0, pV.C)()) || void 0 === XV ? void 0 : XV.menu;
-      return (0, gV.useEffect)((() => {
-        var VV;
-        PV || (null === jV || void 0 === jV || null === (VV = jV.onClose) || void 0 === VV || VV.call(jV), (0, fV.p)())
-      }), [PV, jV]), (0, gV.useEffect)((() => PV ? (0, IV.d)(fV.v, fV.g) : void 0), [PV]), (0, ZV.jsx)(tV.b, {
-        showing: PV,
+        show: yU
+      } = UU;
+      (0, kU.l)(RU.f, (0, RU.D)());
+      const ZU = null === (oU = (0, RU.D)()) || void 0 === oU ? void 0 : oU.menu;
+      return (0, MU.useEffect)((() => {
+        var UU;
+        yU || (null === ZU || void 0 === ZU || null === (UU = ZU.onClose) || void 0 === UU || UU.call(ZU), (0, DU.s)())
+      }), [yU, ZU]), (0, MU.useEffect)((() => yU ? (0, VU.f)(DU.C, DU.f) : void 0), [yU]), (0, nU.jsx)(qU.b, {
+        showing: yU,
         globallyUniqueKey: "clientGameMenu",
-        children: null === jV || void 0 === jV ? void 0 : jV.content
+        children: null === ZU || void 0 === ZU ? void 0 : ZU.content
       })
     }
-    const kV = new Map,
-      LV = new Set;
+    const PU = new Map,
+      pU = new Set;
 
-    function TV(VV, XV) {
-      XV ? kV.set(VV, XV) : kV.delete(VV);
-      for (const PV of LV) PV()
+    function mU(UU, oU) {
+      oU ? PU.set(UU, oU) : PU.delete(UU);
+      for (const yU of pU) yU()
     }
 
-    function wV(VV) {
+    function CU(UU) {
       let {
-        placement: XV = "bottom"
-      } = VV;
-      const PV = (0, gV.useRef)(null);
-      return (0, gV.useLayoutEffect)((() => {
-        const VV = PV.current;
-        return TV(XV, VV), () => {
-          kV.get(XV) === VV && TV(XV, null)
+        placement: oU = "bottom"
+      } = UU;
+      const yU = (0, MU.useRef)(null);
+      return (0, MU.useLayoutEffect)((() => {
+        const UU = yU.current;
+        return mU(oU, UU), () => {
+          PU.get(oU) === UU && mU(oU, null)
         }
-      }), [XV]), (0, ZV.jsx)("div", {
-        ref: PV,
-        id: `clientGameHud-${XV}`,
+      }), [oU]), (0, nU.jsx)("div", {
+        ref: yU,
+        id: `clientGameHud-${oU}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function nV(VV) {
+    function wU(UU) {
       let {
-        children: XV,
-        placement: PV = "bottom"
-      } = VV;
-      const [tV, pV] = (0, gV.useState)((() => {
-        var VV;
-        return null !== (VV = kV.get(PV)) && void 0 !== VV ? VV : null
+        children: oU,
+        placement: yU = "bottom"
+      } = UU;
+      const [qU, RU] = (0, MU.useState)((() => {
+        var UU;
+        return null !== (UU = PU.get(yU)) && void 0 !== UU ? UU : null
       }));
-      return (0, gV.useEffect)((() => {
-        const VV = () => {
-          var VV;
-          pV(null !== (VV = kV.get(PV)) && void 0 !== VV ? VV : null)
+      return (0, MU.useEffect)((() => {
+        const UU = () => {
+          var UU;
+          RU(null !== (UU = PU.get(yU)) && void 0 !== UU ? UU : null)
         };
-        return LV.add(VV), VV(), () => {
-          LV.delete(VV)
+        return pU.add(UU), UU(), () => {
+          pU.delete(UU)
         }
-      }), [PV]), tV ? (0, jV.createPortal)(XV, tV) : null
+      }), [yU]), qU ? (0, ZU.createPortal)(oU, qU) : null
     }
   },
-  36429: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => fV
+  36417: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => DU
     });
-    var tV = PV(5852),
-      pV = PV(5858);
+    var qU = yU(5905),
+      RU = yU(5910);
 
-    function fV(VV) {
+    function DU(UU) {
       let {
-        children: XV,
-        showing: PV,
-        globallyUniqueKey: fV,
-        alwaysMountChildren: IV = !1,
-        doGameplayStartStopOnShow: SV = !0,
-        keepsMovement: gV = !1
-      } = VV;
-      return (0, pV.b)(!0, PV, fV, gV), (0, tV.c)(SV, PV), PV || IV ? XV : null
+        children: oU,
+        showing: yU,
+        globallyUniqueKey: DU,
+        alwaysMountChildren: VU = !1,
+        doGameplayStartStopOnShow: kU = !0,
+        keepsMovement: MU = !1
+      } = UU;
+      return (0, RU.e)(!0, yU, DU, MU), (0, qU.e)(kU, yU), yU || VU ? oU : null
     }
   },
-  36623: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => SV,
-      f: () => gV,
-      h: () => jV,
-      k: () => ZV,
-      n: () => LV
+  36608: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => kU,
+      e: () => MU,
+      h: () => ZU,
+      l: () => nU,
+      n: () => pU
     });
-    var tV = PV(70),
-      pV = PV(4906),
-      fV = PV(3860),
-      IV = PV(32);
-    const SV = 8,
-      gV = "InGameHeaderContainer",
-      jV = "TopRightElements";
+    var qU = yU(68),
+      RU = yU(4929),
+      DU = yU(3884),
+      VU = yU(28);
+    const kU = 8,
+      MU = "InGameHeaderContainer",
+      ZU = "TopRightElements";
 
-    function ZV(VV) {
-      const [XV] = (0, pV.b)(), [PV, fV] = (0, tV.useState)(!1);
-      return (0, tV.useLayoutEffect)((() => {
-        if (!VV) return;
-        const XV = document.querySelector(`.${gV}`),
-          PV = document.querySelector(`.${jV}`),
-          tV = () => {
-            const tV = VV.getBoundingClientRect(),
-              pV = XV ? XV.getBoundingClientRect().right : 0,
-              IV = PV ? PV.getBoundingClientRect().left : window.innerWidth,
-              gV = tV.left < pV + SV,
-              jV = tV.right > IV - SV;
-            fV(gV || jV)
+    function nU(UU) {
+      const [oU] = (0, RU.c)(), [yU, DU] = (0, qU.useState)(!1);
+      return (0, qU.useLayoutEffect)((() => {
+        if (!UU) return;
+        const oU = document.querySelector(`.${MU}`),
+          yU = document.querySelector(`.${ZU}`),
+          qU = () => {
+            const qU = UU.getBoundingClientRect(),
+              RU = oU ? oU.getBoundingClientRect().right : 0,
+              VU = yU ? yU.getBoundingClientRect().left : window.innerWidth,
+              MU = qU.left < RU + kU,
+              ZU = qU.right > VU - kU;
+            DU(MU || ZU)
           };
-        tV();
-        const pV = new ResizeObserver(tV);
-        return pV.observe(VV), XV && pV.observe(XV), PV && pV.observe(PV), () => {
-          pV.disconnect()
+        qU();
+        const RU = new ResizeObserver(qU);
+        return RU.observe(UU), oU && RU.observe(oU), yU && RU.observe(yU), () => {
+          RU.disconnect()
         }
-      }), [VV, XV]), PV
+      }), [UU, oU]), yU
     }
-    const cV = `.InGameUi .${gV}`,
-      bV = [cV, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      kV = 1e3;
+    const TU = `.InGameUi .${MU}`,
+      hU = [TU, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      PU = 1e3;
 
-    function LV(VV) {
-      let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : VV,
-        PV = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const [pV, gV] = (0, tV.useState)(null);
-      return (0, tV.useLayoutEffect)((() => {
-        if (!VV) return;
-        const tV = new ResizeObserver((() => {
-          jV()
+    function pU(UU) {
+      let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UU,
+        yU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const [RU, MU] = (0, qU.useState)(null);
+      return (0, qU.useLayoutEffect)((() => {
+        if (!UU) return;
+        const qU = new ResizeObserver((() => {
+          ZU()
         }));
-        tV.observe(VV), XV && XV !== VV && tV.observe(XV);
-        let pV = [];
+        qU.observe(UU), oU && oU !== UU && qU.observe(oU);
+        let RU = [];
 
-        function jV() {
-          var fV, IV, jV;
-          const ZV = VV.getBoundingClientRect(),
-            kV = function() {
-              const VV = bV.map((VV => document.querySelector(VV))).filter((VV => null !== VV));
-              for (const XV of VV) pV.includes(XV) || tV.observe(XV);
-              for (const XV of pV) VV.includes(XV) || tV.unobserve(XV);
-              return pV = VV, VV
+        function ZU() {
+          var DU, VU, ZU;
+          const nU = UU.getBoundingClientRect(),
+            PU = function() {
+              const UU = hU.map((UU => document.querySelector(UU))).filter((UU => null !== UU));
+              for (const oU of UU) RU.includes(oU) || qU.observe(oU);
+              for (const oU of RU) UU.includes(oU) || qU.unobserve(oU);
+              return RU = UU, UU
             }(),
-            LV = kV.filter((VV => {
-              const XV = VV.getBoundingClientRect();
-              return XV.width > 0 && XV.height > 0 && ZV.left < XV.right + SV && ZV.right > XV.left - SV
+            pU = PU.filter((UU => {
+              const oU = UU.getBoundingClientRect();
+              return oU.width > 0 && oU.height > 0 && nU.left < oU.right + kU && nU.right > oU.left - kU
             }));
-          if (0 === LV.length && !PV) return void gV(null);
-          const TV = kV.find((VV => VV.matches(cV))),
-            wV = Math.max(null !== (fV = null === TV || void 0 === TV ? void 0 : TV.getBoundingClientRect().bottom) && void 0 !== fV ? fV : 0, ...LV.map((VV => VV.getBoundingClientRect().bottom))),
-            nV = null !== (IV = null === XV || void 0 === XV || null === (jV = XV.offsetParent) || void 0 === jV ? void 0 : jV.getBoundingClientRect().top) && void 0 !== IV ? IV : 0;
-          gV(Math.ceil(wV + SV / 2) - Math.round(nV))
+          if (0 === pU.length && !yU) return void MU(null);
+          const mU = PU.find((UU => UU.matches(TU))),
+            CU = Math.max(null !== (DU = null === mU || void 0 === mU ? void 0 : mU.getBoundingClientRect().bottom) && void 0 !== DU ? DU : 0, ...pU.map((UU => UU.getBoundingClientRect().bottom))),
+            wU = null !== (VU = null === oU || void 0 === oU || null === (ZU = oU.offsetParent) || void 0 === ZU ? void 0 : ZU.getBoundingClientRect().top) && void 0 !== VU ? VU : 0;
+          MU(Math.ceil(CU + kU / 2) - Math.round(wU))
         }
-        const ZV = setInterval(jV, kV);
-        jV(), window.addEventListener("resize", jV);
-        const LV = (0, IV.n)(fV.g, jV);
+        const nU = setInterval(ZU, PU);
+        ZU(), window.addEventListener("resize", ZU);
+        const pU = (0, VU.o)(DU.h, ZU);
         return () => {
-          tV.disconnect(), clearInterval(ZV), window.removeEventListener("resize", jV), LV()
+          qU.disconnect(), clearInterval(nU), window.removeEventListener("resize", ZU), pU()
         }
-      }), [VV, XV, PV]), pV
+      }), [UU, oU, yU]), RU
     }
   },
-  39555: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => IV,
-      e: () => pV,
-      g: () => fV
+  39579: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => VU,
+      i: () => RU,
+      m: () => DU
     });
-    var tV = PV(70);
+    var qU = yU(68);
 
-    function pV(VV) {
-      return SV(VV, gV)
+    function RU(UU) {
+      return kU(UU, MU)
     }
 
-    function fV(VV) {
-      return SV(VV, jV)
+    function DU(UU) {
+      return kU(UU, ZU)
     }
 
-    function IV(VV) {
-      return `${Math.floor(VV/60)}:${String(VV%60).padStart(2,"0")}`
+    function VU(UU) {
+      return `${Math.floor(UU/60)}:${String(UU%60).padStart(2,"0")}`
     }
 
-    function SV(VV, XV) {
-      const [, PV] = (0, tV.useState)(null);
-      return (0, tV.useEffect)((() => {
-        if (0 === VV) return;
-        const tV = window.setInterval((() => {
-          const tV = XV(VV);
-          PV((XV => (null === XV || void 0 === XV ? void 0 : XV.endsAt) === VV && XV.value === tV ? XV : {
-            endsAt: VV,
-            value: tV
+    function kU(UU, oU) {
+      const [, yU] = (0, qU.useState)(null);
+      return (0, qU.useEffect)((() => {
+        if (0 === UU) return;
+        const qU = window.setInterval((() => {
+          const qU = oU(UU);
+          yU((oU => (null === oU || void 0 === oU ? void 0 : oU.endsAt) === UU && oU.value === qU ? oU : {
+            endsAt: UU,
+            value: qU
           }))
         }), 250);
         return () => {
-          window.clearInterval(tV)
+          window.clearInterval(qU)
         }
-      }), [VV, XV]), XV(VV)
+      }), [UU, oU]), oU(UU)
     }
 
-    function gV(VV) {
-      return (VV - performance.now()) / 1e3
+    function MU(UU) {
+      return (UU - performance.now()) / 1e3
     }
 
-    function jV(VV) {
-      return Math.max(0, Math.ceil(gV(VV)))
+    function ZU(UU) {
+      return Math.max(0, Math.ceil(MU(UU)))
     }
   },
-  39595: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => pV
+  39602: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => RU
     });
-    const tV = [{
+    const qU = [{
       maxDist: 30,
       timeBetweenSoftChecks: 1e3,
       softUpdateDist: 2,
@@ -253,148 +253,148 @@ export const modules = {
       hardUpdateDist: 100
     }];
 
-    function pV(VV, XV, PV) {
-      const pV = Math.abs(VV - XV),
-        fV = Date.now() - PV;
-      for (const IV of tV)
-        if (VV < IV.maxDist) return pV >= IV.hardUpdateDist || fV > IV.timeBetweenSoftChecks && pV >= IV.softUpdateDist;
+    function RU(UU, oU, yU) {
+      const RU = Math.abs(UU - oU),
+        DU = Date.now() - yU;
+      for (const VU of qU)
+        if (UU < VU.maxDist) return RU >= VU.hardUpdateDist || DU > VU.timeBetweenSoftChecks && RU >= VU.softUpdateDist;
       return !1
     }
   },
-  10445: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => fV,
-      d: () => pV
+  10471: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => DU,
+      f: () => RU
     });
-    let tV = null;
-    const pV = function(VV) {
-        const XV = {
-          cycle: VV,
+    let qU = null;
+    const RU = function(UU) {
+        const oU = {
+          cycle: UU,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return tV = XV, () => {
-          tV === XV && (tV = null)
+        return qU = oU, () => {
+          qU === oU && (qU = null)
         }
       },
-      fV = () => {
-        var VV;
-        return null !== (VV = tV) && void 0 !== VV && VV.canCycle() ? tV.cycle : null
+      DU = () => {
+        var UU;
+        return null !== (UU = qU) && void 0 !== UU && UU.canCycle() ? qU.cycle : null
       }
   },
-  41491: (VV, XV, PV) => {
-    function tV(VV, XV, PV) {
-      var tV;
+  41480: (UU, oU, yU) => {
+    function qU(UU, oU, yU) {
+      var qU;
       const {
-        width: pV,
-        height: fV
-      } = PV, IV = null !== (tV = VV.text) && void 0 !== tV ? tV : VV, SV = (IV.x / 100 - .5) * pV, gV = (IV.y / 100 - .5) * fV, jV = pV / 2 - XV.x;
-      if (null !== VV.text && Math.abs(SV) <= jV && gV >= XV.top - fV / 2 && gV <= fV / 2 - XV.bottom) return {
-        x: IV.x,
-        y: IV.y
+        width: RU,
+        height: DU
+      } = yU, VU = null !== (qU = UU.text) && void 0 !== qU ? qU : UU, kU = (VU.x / 100 - .5) * RU, MU = (VU.y / 100 - .5) * DU, ZU = RU / 2 - oU.x;
+      if (null !== UU.text && Math.abs(kU) <= ZU && MU >= oU.top - DU / 2 && MU <= DU / 2 - oU.bottom) return {
+        x: VU.x,
+        y: VU.y
       };
-      const ZV = Math.min(0 === SV ? 1 / 0 : jV / Math.abs(SV), gV > 0 ? (fV / 2 - XV.bottom) / gV : gV < 0 ? (XV.top - fV / 2) / gV : 1 / 0);
-      return !Number.isFinite(ZV) || ZV < 0 ? {
+      const nU = Math.min(0 === kU ? 1 / 0 : ZU / Math.abs(kU), MU > 0 ? (DU / 2 - oU.bottom) / MU : MU < 0 ? (oU.top - DU / 2) / MU : 1 / 0);
+      return !Number.isFinite(nU) || nU < 0 ? {
         x: 50,
         y: 50
       } : {
-        x: 50 + SV * ZV / pV * 100,
-        y: 50 + gV * ZV / fV * 100
+        x: 50 + kU * nU / RU * 100,
+        y: 50 + MU * nU / DU * 100
       }
     }
-    PV.d(XV, {
-      b: () => tV
+    yU.d(oU, {
+      e: () => qU
     })
   },
-  42261: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => pV
+  42283: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => RU
     });
-    const tV = 1e3;
+    const qU = 1e3;
 
-    function pV(VV, XV) {
-      const PV = performance.now() + VV;
-      return 0 !== XV && Math.abs(PV - XV) < tV ? XV : PV
+    function RU(UU, oU) {
+      const yU = performance.now() + UU;
+      return 0 !== oU && Math.abs(yU - oU) < qU ? oU : yU
     }
   },
-  42493: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => gV
+  42552: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => MU
     });
-    var tV = PV(39595),
-      pV = PV(1338),
-      fV = PV(1406),
-      IV = PV(41440),
-      SV = PV(41491);
-    class gV {
-      constructor(VV, XV) {
-        var PV;
-        this.classes = VV, this.distanceKey = XV, this.markers = new Map, this.refs = new Map, this.viewport = {
+    var qU = yU(39602),
+      RU = yU(1440),
+      DU = yU(1510),
+      VU = yU(41426),
+      kU = yU(41480);
+    class MU {
+      constructor(UU, oU) {
+        var yU;
+        this.classes = UU, this.distanceKey = oU, this.markers = new Map, this.refs = new Map, this.viewport = {
           width: window.innerWidth,
           height: window.innerHeight
-        }, this.render = null, this.KL = !1, this.AY = () => {
+        }, this.render = null, this.Np = !1, this.mF = () => {
           this.viewport = {
             width: window.innerWidth,
             height: window.innerHeight
           }
-        }, window.addEventListener("resize", this.AY), null === (PV = window.visualViewport) || void 0 === PV || PV.addEventListener("resize", this.AY)
+        }, window.addEventListener("resize", this.mF), null === (yU = window.visualViewport) || void 0 === yU || yU.addEventListener("resize", this.mF)
       }
-      bindMarker(VV) {
-        const XV = this.refs.get(VV);
-        if (XV) return XV;
-        const PV = XV => {
-          var tV;
-          null === (tV = this.markers.get(VV)) || void 0 === tV || tV.stopObserving(), this.markers.delete(VV), XV && !this.KL ? (this.markers.set(VV, this.mount(XV)), this.refs.set(VV, PV)) : this.refs.delete(VV)
+      bindMarker(UU) {
+        const oU = this.refs.get(UU);
+        if (oU) return oU;
+        const yU = oU => {
+          var qU;
+          null === (qU = this.markers.get(UU)) || void 0 === qU || qU.stopObserving(), this.markers.delete(UU), oU && !this.Np ? (this.markers.set(UU, this.mount(oU)), this.refs.set(UU, yU)) : this.refs.delete(UU)
         };
-        return this.refs.set(VV, PV), PV
+        return this.refs.set(UU, yU), yU
       }
       hasMarkers() {
         return this.markers.size > 0
       }
-      setRender(VV) {
-        this.render = VV
+      setRender(UU) {
+        this.render = UU
       }
-      update(VV, XV, PV, tV, pV) {
-        const fV = this.markers.get(VV);
-        fV && (fV.target ??= [0, 0, 0], fV.target[0] = XV, fV.target[1] = PV, fV.target[2] = tV, this.place(fV), this.Vf(fV, pV && Math.hypot(XV - pV[0], PV - pV[1], tV - pV[2])))
+      update(UU, oU, yU, qU, RU) {
+        const DU = this.markers.get(UU);
+        DU && (DU.target ??= [0, 0, 0], DU.target[0] = oU, DU.target[1] = yU, DU.target[2] = qU, this.place(DU), this.mo(DU, RU && Math.hypot(oU - RU[0], yU - RU[1], qU - RU[2])))
       }
       dispose() {
-        var VV;
-        this.KL = !0, window.removeEventListener("resize", this.AY), null === (VV = window.visualViewport) || void 0 === VV || VV.removeEventListener("resize", this.AY);
-        for (const XV of this.markers.values()) XV.stopObserving();
+        var UU;
+        this.Np = !0, window.removeEventListener("resize", this.mF), null === (UU = window.visualViewport) || void 0 === UU || UU.removeEventListener("resize", this.mF);
+        for (const oU of this.markers.values()) oU.stopObserving();
         this.markers.clear(), this.refs.clear(), this.render = null
       }
-      place(VV) {
+      place(UU) {
         const {
-          render: XV,
-          viewport: PV
+          render: oU,
+          viewport: yU
         } = this;
-        if (!XV || !VV.target) return;
-        const tV = (50 - XV.screenBandPct.y) / 100 * PV.height,
-          pV = {
-            x: VV.halfSize.width + 8,
-            top: VV.halfSize.height + 8,
-            bottom: VV.halfSize.height + VV.labelsBelow + tV
+        if (!oU || !UU.target) return;
+        const qU = (50 - oU.screenBandPct.y) / 100 * yU.height,
+          RU = {
+            x: UU.halfSize.width + 8,
+            top: UU.halfSize.height + 8,
+            bottom: UU.halfSize.height + UU.labelsBelow + qU
           },
-          fV = XV.projectWorldPosToViewport(VV.target),
-          gV = null !== fV && void 0 !== fV ? fV : XV.projectWorldPosToScreenPos(VV.target),
-          jV = (0, SV.b)({
-            x: gV.x,
-            y: gV.y,
-            text: fV
-          }, pV, PV);
-        (0, IV.e)(VV.root, Math.round(100 * jV.x) / 100, Math.round(100 * jV.y) / 100)
+          DU = oU.projectWorldPosToViewport(UU.target),
+          MU = null !== DU && void 0 !== DU ? DU : oU.projectWorldPosToScreenPos(UU.target),
+          ZU = (0, kU.e)({
+            x: MU.x,
+            y: MU.y,
+            text: DU
+          }, RU, yU);
+        (0, VU.c)(UU.root, Math.round(100 * ZU.x) / 100, Math.round(100 * ZU.y) / 100)
       }
-      Vf(VV, XV) {
-        if (null === XV) return void(null !== VV.metres && (VV.metres = null, VV.distance.textContent = ""));
-        const PV = Date.now();
-        (null === VV.metres || (0, tV.c)(XV, VV.metres, VV.metresShownAt)) && (VV.metres = Math.round(XV), VV.metresShownAt = PV, VV.distance.textContent = (0, pV.B)(fV.h.get().getCurrentLanguageCode(), this.distanceKey, {
-          distance: String(VV.metres)
+      mo(UU, oU) {
+        if (null === oU) return void(null !== UU.metres && (UU.metres = null, UU.distance.textContent = ""));
+        const yU = Date.now();
+        (null === UU.metres || (0, qU.e)(oU, UU.metres, UU.metresShownAt)) && (UU.metres = Math.round(oU), UU.metresShownAt = yU, UU.distance.textContent = (0, RU.B)(DU.e.get().getCurrentLanguageCode(), this.distanceKey, {
+          distance: String(UU.metres)
         }))
       }
-      mount(VV) {
-        const XV = {
-            root: VV,
-            distance: VV.querySelector(`.${this.classes.distance}`),
+      mount(UU) {
+        const oU = {
+            root: UU,
+            distance: UU.querySelector(`.${this.classes.distance}`),
             halfSize: {
               width: 0,
               height: 0
@@ -405,36 +405,36 @@ export const modules = {
             metresShownAt: 0,
             stopObserving: () => {}
           },
-          PV = VV.querySelector(`.${this.classes.labels}`),
-          tV = new ResizeObserver((() => {
-            XV.halfSize = {
-              width: Math.max(VV.offsetWidth, PV.offsetWidth) / 2,
-              height: VV.offsetHeight / 2
-            }, XV.labelsBelow = PV.offsetTop + PV.offsetHeight - VV.offsetHeight, this.place(XV)
+          yU = UU.querySelector(`.${this.classes.labels}`),
+          qU = new ResizeObserver((() => {
+            oU.halfSize = {
+              width: Math.max(UU.offsetWidth, yU.offsetWidth) / 2,
+              height: UU.offsetHeight / 2
+            }, oU.labelsBelow = yU.offsetTop + yU.offsetHeight - UU.offsetHeight, this.place(oU)
           }));
-        return tV.observe(VV, {
+        return qU.observe(UU, {
           box: "border-box"
-        }), tV.observe(PV, {
+        }), qU.observe(yU, {
           box: "border-box"
-        }), XV.stopObserving = () => {
-          tV.disconnect()
-        }, XV
+        }), oU.stopObserving = () => {
+          qU.disconnect()
+        }, oU
       }
     }
   },
-  42480: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      default: () => jX
+  42536: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      default: () => Zo
     });
-    const tV = ["skin", "head", "body", "legs", "shoes", "eyebrows", "eyes", "hat", "back", "hands"];
-    var pV = PV(70),
-      fV = PV(3750),
-      IV = PV(42487),
-      SV = PV(39921),
-      gV = PV(39564),
-      jV = PV(2068),
-      ZV = PV(32);
-    const cV = {
+    const qU = ["skin", "head", "body", "legs", "shoes", "eyebrows", "eyes", "hat", "back", "hands"];
+    var RU = yU(68),
+      DU = yU(3796),
+      VU = yU(42543),
+      kU = yU(39906),
+      MU = yU(39584),
+      ZU = yU(2105),
+      nU = yU(28);
+    const TU = {
       M1911: "pistol",
       Deagle: "pistol",
       "Block-19": "pistol",
@@ -460,187 +460,187 @@ export const modules = {
       "Splash Instant Healing Potion": "throwable",
       Snowdash: "throwable"
     };
-    const bV = 32;
+    const hU = 32;
 
-    function kV(VV, XV, PV, tV) {
+    function PU(UU, oU, yU, qU) {
       return {
         tag: "line",
         attrs: {
-          x1: VV,
-          y1: XV,
-          x2: PV,
-          y2: tV,
+          x1: UU,
+          y1: oU,
+          x2: yU,
+          y2: qU,
           "stroke-width": arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 2
         }
       }
     }
 
-    function LV(VV) {
+    function pU(UU) {
       return {
         tag: "circle",
         attrs: {
-          cx: bV,
-          cy: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bV,
-          r: VV,
+          cx: hU,
+          cy: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : hU,
+          r: UU,
           class: "Fill"
         }
       }
     }
 
-    function TV(VV, XV) {
+    function mU(UU, oU) {
       return {
         tag: "path",
         attrs: {
-          d: VV,
-          "stroke-width": XV
+          d: UU,
+          "stroke-width": oU
         }
       }
     }
 
-    function wV(VV, XV, PV) {
+    function CU(UU, oU, yU) {
       return {
         tag: "circle",
         attrs: {
-          cx: bV,
-          cy: bV,
-          r: VV,
-          "stroke-width": XV,
-          class: PV
+          cx: hU,
+          cy: hU,
+          r: UU,
+          "stroke-width": oU,
+          class: yU
         }
       }
     }
 
-    function nV(VV, XV, PV) {
+    function wU(UU, oU, yU) {
       return {
         tag: "text",
         attrs: {
-          x: VV,
-          y: XV,
+          x: UU,
+          y: oU,
           class: "Fill Label"
         },
-        text: PV
+        text: yU
       }
     }
-    const eV = {
-      pistol: VV => [kV(bV, bV - VV - 5, bV, bV - VV), kV(bV - VV - 5, bV, bV - VV, bV), kV(bV + VV, bV, bV + VV + 5, bV), LV(1.4)],
-      rifle: VV => [kV(bV, bV - VV - 8, bV, bV - VV), kV(bV, bV + VV, bV, bV + VV + 8), kV(bV - VV - 8, bV, bV - VV, bV), kV(bV + VV, bV, bV + VV + 8, bV), LV(1)],
-      smg: VV => {
-        const XV = Math.PI / 2,
-          PV = [];
-        for (let IV = 0; IV < 4; IV++) PV.push((pV = IV * XV + .35, fV = (IV + 1) * XV - .35, TV(`M${bV+(tV=6+VV)*Math.cos(pV)} ${bV+tV*Math.sin(pV)} A${tV} ${tV} 0 0 1 ${bV+tV*Math.cos(fV)} ${bV+tV*Math.sin(fV)}`, 2)));
-        var tV, pV, fV;
-        return [...PV, LV(1.4)]
+    const KU = {
+      pistol: UU => [PU(hU, hU - UU - 5, hU, hU - UU), PU(hU - UU - 5, hU, hU - UU, hU), PU(hU + UU, hU, hU + UU + 5, hU), pU(1.4)],
+      rifle: UU => [PU(hU, hU - UU - 8, hU, hU - UU), PU(hU, hU + UU, hU, hU + UU + 8), PU(hU - UU - 8, hU, hU - UU, hU), PU(hU + UU, hU, hU + UU + 8, hU), pU(1)],
+      smg: UU => {
+        const oU = Math.PI / 2,
+          yU = [];
+        for (let VU = 0; VU < 4; VU++) yU.push((RU = VU * oU + .35, DU = (VU + 1) * oU - .35, mU(`M${hU+(qU=6+UU)*Math.cos(RU)} ${hU+qU*Math.sin(RU)} A${qU} ${qU} 0 0 1 ${hU+qU*Math.cos(DU)} ${hU+qU*Math.sin(DU)}`, 2)));
+        var qU, RU, DU;
+        return [...yU, pU(1.4)]
       },
-      shotgun: VV => [wV(VV, 3, "Ring Outline"), wV(VV, 1.5, "Ring")],
-      marksman: VV => [TV(`M${26-VV/2} ${39+VV/2} L32 33 L${38+VV/2} ${39+VV/2}`, 2), kV(14 - VV, bV, 24 - VV, bV, 1.5), kV(40 + VV, bV, 50 + VV, bV, 1.5), kV(14 - VV, 30, 14 - VV, 34, 1.5), kV(50 + VV, 30, 50 + VV, 34, 1.5)],
-      machineGun: VV => {
-        const XV = 10 + VV,
-          PV = [];
-        for (const [tV, pV] of [
+      shotgun: UU => [CU(UU, 3, "Ring Outline"), CU(UU, 1.5, "Ring")],
+      marksman: UU => [mU(`M${26-UU/2} ${39+UU/2} L32 33 L${38+UU/2} ${39+UU/2}`, 2), PU(14 - UU, hU, 24 - UU, hU, 1.5), PU(40 + UU, hU, 50 + UU, hU, 1.5), PU(14 - UU, 30, 14 - UU, 34, 1.5), PU(50 + UU, 30, 50 + UU, 34, 1.5)],
+      machineGun: UU => {
+        const oU = 10 + UU,
+          yU = [];
+        for (const [qU, RU] of [
             [-1, -1],
             [1, -1],
             [-1, 1],
             [1, 1]
-          ]) PV.push(TV(`M${bV+tV*XV} ${bV+pV*(XV-5)} L${bV+tV*XV} ${bV+pV*XV} L${bV+tV*(XV-5)} ${bV+pV*XV}`, 2));
-        return [...PV, kV(bV, 28, bV, 36, 1.5), kV(28, bV, 36, bV, 1.5)]
+          ]) yU.push(mU(`M${hU+qU*oU} ${hU+RU*(oU-5)} L${hU+qU*oU} ${hU+RU*oU} L${hU+qU*(oU-5)} ${hU+RU*oU}`, 2));
+        return [...yU, PU(hU, 28, hU, 36, 1.5), PU(28, hU, 36, hU, 1.5)]
       },
-      launcher: () => [kV(14, 30, 50, 30, 1.5), kV(bV, 24, bV, 52, 1.5), kV(28, 38, 36, 38, 1.5), kV(29, 44, 35, 44, 1.5), kV(30, 50, 34, 50, 1.5), nV(38, 40, "100"), nV(37, 46, "200"), LV(1.4, 30)],
-      melee: () => [TV("M32 26 L38 32 L32 38 L26 32 Z", 1.5), LV(1.2)],
-      throwable: () => [LV(1.6)]
+      launcher: () => [PU(14, 30, 50, 30, 1.5), PU(hU, 24, hU, 52, 1.5), PU(28, 38, 36, 38, 1.5), PU(29, 44, 35, 44, 1.5), PU(30, 50, 34, 50, 1.5), wU(38, 40, "100"), wU(37, 46, "200"), pU(1.4, 30)],
+      melee: () => [mU("M32 26 L38 32 L32 38 L26 32 Z", 1.5), pU(1.2)],
+      throwable: () => [pU(1.6)]
     };
 
-    function sV(VV) {
+    function FU(UU) {
       let {
-        tag: XV,
-        attrs: PV,
-        text: tV
-      } = VV, pV = `<${XV}`;
-      for (const [fV, IV] of Object.entries(PV)) pV += ` ${fV}="${IV}"`;
-      return void 0 === tV ? `${pV}/>` : `${pV}>${tV}</${XV}>`
+        tag: oU,
+        attrs: yU,
+        text: qU
+      } = UU, RU = `<${oU}`;
+      for (const [DU, VU] of Object.entries(yU)) RU += ` ${DU}="${VU}"`;
+      return void 0 === qU ? `${RU}/>` : `${RU}>${qU}</${oU}>`
     }
-    class YV {
-      constructor(VV, XV) {
-        this.api = VV, this.localPlayerId = XV, this.element = null, this.drawnFamily = null, this.shapes = [], this.drawnGap = 0, this.coneDrawn = !1, this.drawnVisible = null, this.drawnPressed = null, this.shownRadius = 0, this.ownsCrosshair = !1, this.enabled = !0, this.sniperOverlay = !1, this.mouseDown = !1, this.gapPerVh = 0, this.tokens = void 0, this.bindElement = VV => {
-          this.element = VV, this.drawnFamily = null, this.drawnVisible = null, this.drawnPressed = null, VV && !this.enabled && (VV.style.display = "none")
+    class eU {
+      constructor(UU, oU) {
+        this.api = UU, this.localPlayerId = oU, this.element = null, this.drawnFamily = null, this.shapes = [], this.drawnGap = 0, this.coneDrawn = !1, this.drawnVisible = null, this.drawnPressed = null, this.shownRadius = 0, this.ownsCrosshair = !1, this.enabled = !0, this.sniperOverlay = !1, this.mouseDown = !1, this.gapPerVh = 0, this.tokens = void 0, this.bindElement = UU => {
+          this.element = UU, this.drawnFamily = null, this.drawnVisible = null, this.drawnPressed = null, UU && !this.enabled && (UU.style.display = "none")
         }, this.measure = () => {
-          this.gapPerVh = window.innerHeight / 100 * (64 / (4 * (0, jV.getRemInPx)()))
-        }, this.tokens = [ZV.j.subscribe("aimingOverlay", (VV => {
-          this.sniperOverlay = "sniper" === VV
-        })), ZV.j.subscribe("mouseState", (VV => {
+          this.gapPerVh = window.innerHeight / 100 * (64 / (4 * (0, ZU.getRemInPx)()))
+        }, this.tokens = [nU.m.subscribe("aimingOverlay", (UU => {
+          this.sniperOverlay = "sniper" === UU
+        })), nU.m.subscribe("mouseState", (UU => {
           let {
-            isDown: XV
-          } = VV;
-          this.mouseDown = XV
+            isDown: oU
+          } = UU;
+          this.mouseDown = oU
         }))], window.addEventListener("resize", this.measure), this.measure()
       }
-      bC(VV) {
-        VV !== this.enabled && (this.enabled = VV, this.drawnVisible = null, VV || (this.setOwnsCrosshair(!1), this.element && (this.element.style.display = "none")))
+      KJ(UU) {
+        UU !== this.enabled && (this.enabled = UU, this.drawnVisible = null, UU || (this.setOwnsCrosshair(!1), this.element && (this.element.style.display = "none")))
       }
-      frame(VV, XV) {
-        var PV, tV;
+      frame(UU, oU) {
+        var yU, qU;
         if (!this.enabled) return;
         const {
-          api: pV
-        } = this, fV = pV.isAlive(this.localPlayerId) && null !== (PV = null === (tV = pV.HtV(this.localPlayerId)) || void 0 === tV ? void 0 : tV.name) && void 0 !== PV ? PV : null, IV = (SV = fV) && cV[SV] || null;
-        var SV;
-        if (this.setOwnsCrosshair(null !== IV), !this.element) return;
-        const gV = pV.getHeldGunInaccuracy(),
-          jV = null !== gV,
-          ZV = null !== IV && !this.sniperOverlay && pV.isCrosshairShown();
-        if (ZV !== this.drawnVisible && (this.drawnVisible = ZV, this.element.style.display = ZV ? "block" : "none"), !ZV) return;
-        const bV = jV ? function(VV) {
-            return "launcher" === VV || "melee" === VV || "throwable" === VV ? "none" : "shotgun" === VV ? "cone" : "offset"
-          }(IV) : "none",
-          kV = null !== gV && void 0 !== gV ? gV : 0;
-        "cone" === bV ? this.drawCone(IV, this.coneRadiusVh(kV, XV) * this.gapPerVh, VV) : (this.coneDrawn = !1, this.draw(IV, "none" === bV ? 2 : this.offsetGap(kV)));
-        const LV = !jV && this.mouseDown;
-        LV !== this.drawnPressed && (this.drawnPressed = LV, this.element.classList.toggle("Pressed", LV))
+          api: RU
+        } = this, DU = RU.isAlive(this.localPlayerId) && null !== (yU = null === (qU = RU.PDU(this.localPlayerId)) || void 0 === qU ? void 0 : qU.name) && void 0 !== yU ? yU : null, VU = (kU = DU) && TU[kU] || null;
+        var kU;
+        if (this.setOwnsCrosshair(null !== VU), !this.element) return;
+        const MU = RU.getHeldGunInaccuracy(),
+          ZU = null !== MU,
+          nU = null !== VU && !this.sniperOverlay && RU.isCrosshairShown();
+        if (nU !== this.drawnVisible && (this.drawnVisible = nU, this.element.style.display = nU ? "block" : "none"), !nU) return;
+        const hU = ZU ? function(UU) {
+            return "launcher" === UU || "melee" === UU || "throwable" === UU ? "none" : "shotgun" === UU ? "cone" : "offset"
+          }(VU) : "none",
+          PU = null !== MU && void 0 !== MU ? MU : 0;
+        "cone" === hU ? this.drawCone(VU, this.coneRadiusVh(PU, oU) * this.gapPerVh, UU) : (this.coneDrawn = !1, this.draw(VU, "none" === hU ? 2 : this.offsetGap(PU)));
+        const pU = !ZU && this.mouseDown;
+        pU !== this.drawnPressed && (this.drawnPressed = pU, this.element.classList.toggle("Pressed", pU))
       }
       dispose() {
-        for (const VV of this.tokens) ZV.j.unsubscribe(VV);
+        for (const UU of this.tokens) nU.m.unsubscribe(UU);
         window.removeEventListener("resize", this.measure), this.setOwnsCrosshair(!1)
       }
-      draw(VV, XV) {
-        var PV, tV;
-        VV !== this.drawnFamily ? (this.drawnFamily = VV, this.drawnGap = XV, this.element.innerHTML = function(VV, XV) {
-          return `<svg viewBox="0 0 64 64">${eV[VV](XV).map(sV).join("")}</svg>`
-        }(VV, XV), this.shapes = Array.from(null !== (PV = null === (tV = this.element.firstElementChild) || void 0 === tV ? void 0 : tV.children) && void 0 !== PV ? PV : [])) : XV !== this.drawnGap && (this.drawnGap = XV, function(VV, XV, PV) {
-          const tV = eV[XV](PV);
-          for (let pV = 0; pV < tV.length; pV++)
-            for (const [XV, PV] of Object.entries(tV[pV].attrs)) {
-              const tV = String(PV);
-              VV[pV].getAttribute(XV) !== tV && VV[pV].setAttribute(XV, tV)
+      draw(UU, oU) {
+        var yU, qU;
+        UU !== this.drawnFamily ? (this.drawnFamily = UU, this.drawnGap = oU, this.element.innerHTML = function(UU, oU) {
+          return `<svg viewBox="0 0 64 64">${KU[UU](oU).map(FU).join("")}</svg>`
+        }(UU, oU), this.shapes = Array.from(null !== (yU = null === (qU = this.element.firstElementChild) || void 0 === qU ? void 0 : qU.children) && void 0 !== yU ? yU : [])) : oU !== this.drawnGap && (this.drawnGap = oU, function(UU, oU, yU) {
+          const qU = KU[oU](yU);
+          for (let RU = 0; RU < qU.length; RU++)
+            for (const [oU, yU] of Object.entries(qU[RU].attrs)) {
+              const qU = String(yU);
+              UU[RU].getAttribute(oU) !== qU && UU[RU].setAttribute(oU, qU)
             }
-        }(this.shapes, VV, XV))
+        }(this.shapes, UU, oU))
       }
-      drawCone(VV, XV, PV) {
-        VV === this.drawnFamily && this.coneDrawn ? this.shownRadius += (XV - this.shownRadius) * (1 - Math.exp(-PV / 80)) : this.shownRadius = XV, this.coneDrawn = !0, this.draw(VV, Math.round(4 * this.shownRadius) / 4)
+      drawCone(UU, oU, yU) {
+        UU === this.drawnFamily && this.coneDrawn ? this.shownRadius += (oU - this.shownRadius) * (1 - Math.exp(-yU / 80)) : this.shownRadius = oU, this.coneDrawn = !0, this.draw(UU, Math.round(4 * this.shownRadius) / 4)
       }
-      coneRadiusVh(VV, XV) {
-        if (!(XV > 0)) return 1;
-        const PV = VV * SV.j / 2;
-        return Math.max(50 * Math.tan(PV) / XV, 1)
+      coneRadiusVh(UU, oU) {
+        if (!(oU > 0)) return 1;
+        const yU = UU * kU.j / 2;
+        return Math.max(50 * Math.tan(yU) / oU, 1)
       }
-      offsetGap(VV) {
-        const XV = 2 + ((0, gV.d)(VV) - 1) * this.gapPerVh;
-        return Math.min(24, Math.round(2 * XV) / 2)
+      offsetGap(UU) {
+        const oU = 2 + ((0, MU.h)(UU) - 1) * this.gapPerVh;
+        return Math.min(24, Math.round(2 * oU) / 2)
       }
-      setOwnsCrosshair(VV) {
-        VV !== this.ownsCrosshair && (this.ownsCrosshair = VV, document.body.classList.toggle("FrontlineCustomCrosshair", VV))
+      setOwnsCrosshair(UU) {
+        UU !== this.ownsCrosshair && (this.ownsCrosshair = UU, document.body.classList.toggle("FrontlineCustomCrosshair", UU))
       }
     }
-    var UV = PV(1250),
-      CV = PV.n(UV),
-      lV = PV(39510),
-      EV = PV(36623),
-      OV = PV(1338),
-      FV = PV(1728),
-      KV = PV(39555),
-      rV = PV(42490),
-      WV = PV(42261);
-    const dV = "frontlineHudChanged",
-      aV = "frontlineScoreboardChanged";
-    class iV {
+    var lU = yU(1350),
+      sU = yU.n(lU),
+      rU = yU(39550),
+      aU = yU(36608),
+      OU = yU(1440),
+      JU = yU(1793),
+      GU = yU(39579),
+      YU = yU(42549),
+      QU = yU(42283);
+    const AU = "frontlineHudChanged",
+      HU = "frontlineScoreboardChanged";
+    class bU {
       constructor() {
         this.wire = ["none"], this.scoreboard = {
           wire: ["none"],
@@ -653,85 +653,85 @@ export const modules = {
       getScoreboard() {
         return this.scoreboard
       }
-      Oc(VV) {
-        this.wire = VV, ZV.j.mZ(dV, VV, !0)
+      HT(UU) {
+        this.wire = UU, nU.m.MT(AU, UU, !0)
       }
-      receiveScoreboard(VV) {
-        const XV = "scoreboard" === VV[0] ? (0, WV.b)(VV[5], this.scoreboard.endsAt) : 0;
+      receiveScoreboard(UU) {
+        const oU = "scoreboard" === UU[0] ? (0, QU.b)(UU[5], this.scoreboard.endsAt) : 0;
         this.scoreboard = {
-          wire: VV,
-          endsAt: XV
-        }, ZV.j.mZ(aV, this.scoreboard, !0)
+          wire: UU,
+          endsAt: oU
+        }, nU.m.MT(HU, this.scoreboard, !0)
       }
     }
-    var zV = PV(1452);
-    const uV = {
+    var xU = yU(1548);
+    const NU = {
       Red: "frontlineHud:teamRed",
       Blue: "frontlineHud:teamBlue"
     };
 
-    function vV(VV) {
+    function zU(UU) {
       let {
-        className: XV,
-        point: PV
-      } = VV;
-      const [tV, pV, fV, IV, SV, gV] = PV;
-      return (0, zV.jsxs)("div", {
-        className: CV()(XV, `Owner-${pV||"None"}`, `Leader-${IV||"None"}`, {
-          Contested: SV,
-          Here: gV
+        className: oU,
+        point: yU
+      } = UU;
+      const [qU, RU, DU, VU, kU, MU] = yU;
+      return (0, xU.jsxs)("div", {
+        className: sU()(oU, `Owner-${RU||"None"}`, `Leader-${VU||"None"}`, {
+          Contested: kU,
+          Here: MU
         }),
-        children: [(0, zV.jsx)("span", {
+        children: [(0, xU.jsx)("span", {
           className: "FrontlinePointLetter",
-          children: tV
-        }), (0, zV.jsx)("i", {
+          children: qU
+        }), (0, xU.jsx)("i", {
           className: "FrontlinePointFill",
           style: {
-            width: `${fV}%`
+            width: `${DU}%`
           }
         })]
       })
     }
-    const DV = (0, pV.memo)((function(VV) {
+    const vU = (0, RU.memo)((function(UU) {
         let {
-          points: XV,
-          markers: PV
-        } = VV;
+          points: oU,
+          markers: yU
+        } = UU;
         const {
-          t: tV
-        } = (0, OV.F)();
-        return XV ? (0, zV.jsx)("div", {
+          t: qU
+        } = (0, OU.J)();
+        return oU ? (0, xU.jsx)("div", {
           className: "FrontlinePointMarkers",
-          children: XV.map((VV => {
-            const [XV, , , , , , , pV] = VV;
-            return (0, zV.jsxs)("div", {
-              ref: PV.points.bindMarker(XV),
+          children: oU.map((UU => {
+            const [oU, , , , , , , RU] = UU;
+            return (0, xU.jsxs)("div", {
+              ref: yU.points.bindMarker(oU),
               className: "FrontlinePointMarker",
-              children: [(0, zV.jsx)(vV, {
+              children: [(0, xU.jsx)(zU, {
                 className: "FrontlinePointMarkerTile",
-                point: VV
-              }), (0, zV.jsxs)("div", {
+                point: UU
+              }), (0, xU.jsxs)("div", {
                 className: "FrontlinePointMarkerLabels",
-                children: [pV && (0, zV.jsx)("span", {
-                  className: CV()("FrontlinePointMarkerHomeTurf", `Team-${pV}`),
-                  children: tV("frontlineHud:homeTurf", {
-                    team: tV(uV[pV])
+                children: [RU && (0, xU.jsx)("span", {
+                  className: sU()("FrontlinePointMarkerHomeTurf", `Team-${RU}`),
+                  children: qU("frontlineHud:homeTurf", {
+                    team: qU(NU[RU])
                   })
-                }), (0, zV.jsx)("span", {
+                }), (0, xU.jsx)("span", {
                   className: "FrontlinePointMarkerDistance"
                 })]
               })]
-            }, XV)
+            }, oU)
           }))
         }) : null
       })),
-      BV = {
+      tU = {
         capturing: "frontlineHud:capturing",
         contesting: "frontlineHud:contesting",
         defending: "frontlineHud:defending",
         captured: "frontlineHud:captured"
       },
-      QV = {
+      gU = {
         captured: "frontlineHud:capturedTag",
         lost: "frontlineHud:lostTag",
         milestone: "frontlineHud:milestoneTag",
@@ -739,252 +739,252 @@ export const modules = {
         reinforcements: "frontlineHud:reinforcementsTag"
       };
 
-    function oV(VV) {
+    function LU(UU) {
       let {
-        hud: XV,
-        crosshair: PV,
-        damage: tV,
-        markers: pV
-      } = VV;
-      const fV = (0, FV.j)(dV, XV.getWire()),
-        IV = (0, FV.j)(aV, XV.getScoreboard());
-      return (0, zV.jsxs)(zV.Fragment, {
-        children: [(0, zV.jsx)(rV.d, {
-          controller: tV
-        }), (0, zV.jsx)(DV, {
-          points: "scoreboard" === IV.wire[0] ? IV.wire[6] : null,
-          markers: pV
-        }), (0, zV.jsx)(qV, {
-          view: IV
-        }), (0, zV.jsx)("div", {
+        hud: oU,
+        crosshair: yU,
+        damage: qU,
+        markers: RU
+      } = UU;
+      const DU = (0, JU.l)(AU, oU.getWire()),
+        VU = (0, JU.l)(HU, oU.getScoreboard());
+      return (0, xU.jsxs)(xU.Fragment, {
+        children: [(0, xU.jsx)(YU.d, {
+          controller: qU
+        }), (0, xU.jsx)(vU, {
+          points: "scoreboard" === VU.wire[0] ? VU.wire[6] : null,
+          markers: RU
+        }), (0, xU.jsx)(BU, {
+          view: VU
+        }), (0, xU.jsx)("div", {
           className: "FrontlineReticle",
-          ref: PV.bindElement
-        }), (0, zV.jsx)(lV.g, {
-          children: (0, zV.jsx)(hV, {
-            wire: fV
+          ref: yU.bindElement
+        }), (0, xU.jsx)(rU.d, {
+          children: (0, xU.jsx)(IU, {
+            wire: DU
           })
         })]
       })
     }
-    const hV = (0, pV.memo)((function(VV) {
+    const IU = (0, RU.memo)((function(UU) {
         let {
-          wire: XV
-        } = VV;
+          wire: oU
+        } = UU;
         const {
-          t: PV
-        } = (0, OV.F)();
-        if ("capture" === XV[0]) {
-          const [, VV, tV, pV, fV, IV, SV] = XV, gV = Math.round(pV / 100 * 24);
-          return (0, zV.jsxs)("div", {
-            className: CV()("FrontlinePlate", `Status-${tV}`, `Leader-${fV||"None"}`),
-            children: [(0, zV.jsx)(RV, {}), (0, zV.jsxs)("div", {
+          t: yU
+        } = (0, OU.J)();
+        if ("capture" === oU[0]) {
+          const [, UU, qU, RU, DU, VU, kU] = oU, MU = Math.round(RU / 100 * 24);
+          return (0, xU.jsxs)("div", {
+            className: sU()("FrontlinePlate", `Status-${qU}`, `Leader-${DU||"None"}`),
+            children: [(0, xU.jsx)(uU, {}), (0, xU.jsxs)("div", {
               className: "FrontlinePlateRow",
-              children: [(0, zV.jsx)("span", {
+              children: [(0, xU.jsx)("span", {
                 className: "FrontlineObjective",
-                children: VV
-              }), (0, zV.jsxs)("div", {
+                children: UU
+              }), (0, xU.jsxs)("div", {
                 className: "FrontlinePlateMiddle",
-                children: [(0, zV.jsx)("div", {
+                children: [(0, xU.jsx)("div", {
                   className: "FrontlinePlateMeta",
-                  children: PV("frontlineHud:objective", {
-                    point: VV,
-                    friendly: IV,
-                    enemy: SV
+                  children: yU("frontlineHud:objective", {
+                    point: UU,
+                    friendly: VU,
+                    enemy: kU
                   })
-                }), (0, zV.jsx)("div", {
+                }), (0, xU.jsx)("div", {
                   className: "FrontlinePlateStatus",
-                  children: PV(BV[tV])
+                  children: yU(tU[qU])
                 })]
-              }), (0, zV.jsxs)("span", {
+              }), (0, xU.jsxs)("span", {
                 className: "FrontlinePercent",
-                children: [String(pV).padStart(3, "0"), (0, zV.jsx)("small", {
+                children: [String(RU).padStart(3, "0"), (0, xU.jsx)("small", {
                   children: "%"
                 })]
               })]
-            }), (0, zV.jsx)(JV, {
+            }), (0, xU.jsx)(SU, {
               segments: 24,
-              lit: gV
+              lit: MU
             })]
           })
         }
-        if ("alert" === XV[0]) {
-          const [, VV, tV, pV] = XV;
-          return (0, zV.jsxs)("div", {
-            className: CV()("FrontlinePlate", "FrontlineAlert", `Tone-${pV}`),
-            children: [(0, zV.jsx)(RV, {}), (0, zV.jsx)("div", {
+        if ("alert" === oU[0]) {
+          const [, UU, qU, RU] = oU;
+          return (0, xU.jsxs)("div", {
+            className: sU()("FrontlinePlate", "FrontlineAlert", `Tone-${RU}`),
+            children: [(0, xU.jsx)(uU, {}), (0, xU.jsx)("div", {
               className: "FrontlinePlateMeta",
-              children: PV(QV[VV])
-            }), (0, zV.jsx)("div", {
+              children: yU(gU[UU])
+            }), (0, xU.jsx)("div", {
               className: "FrontlinePlateStatus",
-              children: tV
+              children: qU
             })]
           })
         }
         return null
       })),
-      qV = (0, pV.memo)((function(VV) {
+      BU = (0, RU.memo)((function(UU) {
         let {
-          view: XV
-        } = VV;
+          view: oU
+        } = UU;
         const {
-          t: PV
-        } = (0, OV.F)(), tV = (0, pV.useRef)(null), fV = function(VV, XV) {
-          const [PV, tV] = (0, pV.useState)(!1);
-          return (0, pV.useLayoutEffect)((() => {
-            const XV = VV.current;
-            if (!XV) return;
-            const PV = document.querySelector(`.${EV.f}`),
-              pV = document.querySelector(`.${EV.h}`),
-              fV = () => {
-                var VV;
-                const fV = XV.querySelector(".FrontlineTeamTrack"),
-                  IV = (0, jV.getRemInPx)(),
-                  SV = XV.getBoundingClientRect().width - 2 * (null !== (VV = null === fV || void 0 === fV ? void 0 : fV.getBoundingClientRect().width) && void 0 !== VV ? VV : 0),
-                  gV = window.innerWidth / 2,
-                  ZV = PV ? PV.getBoundingClientRect().right : 0,
-                  cV = pV ? pV.getBoundingClientRect().left : window.innerWidth,
-                  bV = Math.min(gV - ZV, cV - gV) - EV.b - SV / 2,
-                  kV = bV < 6 * IV,
-                  LV = kV ? (window.innerWidth - SV) / 2 - EV.b : bV;
-                XV.style.setProperty("--frontlineTrackWidth", `${Math.max(0,Math.floor(Math.min(LV,14*IV)))}px`), tV(kV)
+          t: yU
+        } = (0, OU.J)(), qU = (0, RU.useRef)(null), DU = function(UU, oU) {
+          const [yU, qU] = (0, RU.useState)(!1);
+          return (0, RU.useLayoutEffect)((() => {
+            const oU = UU.current;
+            if (!oU) return;
+            const yU = document.querySelector(`.${aU.e}`),
+              RU = document.querySelector(`.${aU.h}`),
+              DU = () => {
+                var UU;
+                const DU = oU.querySelector(".FrontlineTeamTrack"),
+                  VU = (0, ZU.getRemInPx)(),
+                  kU = oU.getBoundingClientRect().width - 2 * (null !== (UU = null === DU || void 0 === DU ? void 0 : DU.getBoundingClientRect().width) && void 0 !== UU ? UU : 0),
+                  MU = window.innerWidth / 2,
+                  nU = yU ? yU.getBoundingClientRect().right : 0,
+                  TU = RU ? RU.getBoundingClientRect().left : window.innerWidth,
+                  hU = Math.min(MU - nU, TU - MU) - aU.d - kU / 2,
+                  PU = hU < 6 * VU,
+                  pU = PU ? (window.innerWidth - kU) / 2 - aU.d : hU;
+                oU.style.setProperty("--frontlineTrackWidth", `${Math.max(0,Math.floor(Math.min(pU,14*VU)))}px`), qU(PU)
               };
-            fV();
-            const IV = new ResizeObserver(fV);
-            for (const VV of [XV, PV, pV]) VV && IV.observe(VV);
-            return window.addEventListener("resize", fV), () => {
-              IV.disconnect(), window.removeEventListener("resize", fV)
+            DU();
+            const VU = new ResizeObserver(DU);
+            for (const UU of [oU, yU, RU]) UU && VU.observe(UU);
+            return window.addEventListener("resize", DU), () => {
+              VU.disconnect(), window.removeEventListener("resize", DU)
             }
-          }), [VV, XV]), PV
-        }(tV, "scoreboard" === XV.wire[0]);
-        if ("scoreboard" !== XV.wire[0]) return null;
-        const [, IV, SV, gV, ZV, , cV] = XV.wire, bV = "Red" === IV ? "Blue" : "Red";
-        return (0, zV.jsxs)("div", {
-          className: CV()("FrontlineScoreboardContainer", {
-            Below: fV
+          }), [UU, oU]), yU
+        }(qU, "scoreboard" === oU.wire[0]);
+        if ("scoreboard" !== oU.wire[0]) return null;
+        const [, VU, kU, MU, nU, , TU] = oU.wire, hU = "Red" === VU ? "Blue" : "Red";
+        return (0, xU.jsxs)("div", {
+          className: sU()("FrontlineScoreboardContainer", {
+            Below: DU
           }),
-          children: [(0, zV.jsxs)("div", {
-            ref: tV,
+          children: [(0, xU.jsxs)("div", {
+            ref: qU,
             className: "FrontlineScoreboard",
-            children: [(0, zV.jsx)(RV, {}), (0, zV.jsx)(GV, {
-              team: IV,
-              tickets: SV,
-              goal: ZV,
+            children: [(0, xU.jsx)(uU, {}), (0, xU.jsx)(jU, {
+              team: VU,
+              tickets: kU,
+              goal: nU,
               side: "Friendly"
-            }), (0, zV.jsx)("div", {
+            }), (0, xU.jsx)("div", {
               className: "FrontlinePoints",
-              children: cV.map((VV => (0, zV.jsx)(vV, {
+              children: TU.map((UU => (0, xU.jsx)(zU, {
                 className: "FrontlinePoint",
-                point: VV
-              }, VV[0])))
-            }), (0, zV.jsx)(GV, {
-              team: bV,
-              tickets: gV,
-              goal: ZV,
+                point: UU
+              }, UU[0])))
+            }), (0, xU.jsx)(jU, {
+              team: hU,
+              tickets: MU,
+              goal: nU,
               side: "Enemy"
             })]
-          }), (0, zV.jsxs)("div", {
+          }), (0, xU.jsxs)("div", {
             className: "FrontlineClockTab",
-            children: [(0, zV.jsx)(NV, {
-              endsAt: XV.endsAt
-            }), (0, zV.jsx)("div", {
+            children: [(0, xU.jsx)(dU, {
+              endsAt: oU.endsAt
+            }), (0, xU.jsx)("div", {
               className: "FrontlinePlateMeta",
-              children: PV("frontlineHud:ticketGoal", {
-                goal: ZV
+              children: yU("frontlineHud:ticketGoal", {
+                goal: nU
               })
             })]
           })]
         })
       }));
 
-    function GV(VV) {
+    function jU(UU) {
       let {
-        team: XV,
-        tickets: PV,
-        goal: tV,
-        side: pV
-      } = VV;
+        team: oU,
+        tickets: yU,
+        goal: qU,
+        side: RU
+      } = UU;
       const {
-        t: fV
-      } = (0, OV.F)(), IV = String(PV).padStart(3, "0"), SV = IV.search(/[1-9]/), gV = -1 === SV ? IV : IV.slice(0, SV), jV = Math.min(20, Math.floor(PV / tV * 20));
-      return (0, zV.jsxs)("div", {
-        className: CV()("FrontlineTeamScore", pV, `Team-${XV}`),
-        children: [(0, zV.jsxs)("div", {
+        t: DU
+      } = (0, OU.J)(), VU = String(yU).padStart(3, "0"), kU = VU.search(/[1-9]/), MU = -1 === kU ? VU : VU.slice(0, kU), ZU = Math.min(20, Math.floor(yU / qU * 20));
+      return (0, xU.jsxs)("div", {
+        className: sU()("FrontlineTeamScore", RU, `Team-${oU}`),
+        children: [(0, xU.jsxs)("div", {
           className: "FrontlineTickets",
-          children: [(0, zV.jsx)("span", {
+          children: [(0, xU.jsx)("span", {
             className: "Lead",
-            children: gV
-          }), -1 !== SV && IV.slice(SV)]
-        }), (0, zV.jsxs)("div", {
+            children: MU
+          }), -1 !== kU && VU.slice(kU)]
+        }), (0, xU.jsxs)("div", {
           className: "FrontlineTeamTrack",
-          children: [(0, zV.jsx)("div", {
+          children: [(0, xU.jsx)("div", {
             className: "FrontlinePlateMeta",
-            children: fV(uV[XV])
-          }), (0, zV.jsx)(JV, {
+            children: DU(NU[oU])
+          }), (0, xU.jsx)(SU, {
             segments: 20,
-            lit: jV
+            lit: ZU
           })]
         })]
       })
     }
 
-    function JV(VV) {
+    function SU(UU) {
       let {
-        segments: XV,
-        lit: PV
-      } = VV;
-      return (0, zV.jsx)("div", {
+        segments: oU,
+        lit: yU
+      } = UU;
+      return (0, xU.jsx)("div", {
         className: "FrontlineBar",
         children: Array.from({
-          length: XV
-        }, ((VV, XV) => (0, zV.jsx)("i", {
-          className: CV()({
-            Lit: XV < PV
+          length: oU
+        }, ((UU, oU) => (0, xU.jsx)("i", {
+          className: sU()({
+            Lit: oU < yU
           })
-        }, XV)))
+        }, oU)))
       })
     }
 
-    function NV(VV) {
+    function dU(UU) {
       let {
-        endsAt: XV
-      } = VV;
-      const PV = (0, KV.g)(XV);
-      return (0, zV.jsx)("div", {
-        className: CV()("FrontlineClock", {
-          Urgent: PV <= 60
+        endsAt: oU
+      } = UU;
+      const yU = (0, GU.m)(oU);
+      return (0, xU.jsx)("div", {
+        className: sU()("FrontlineClock", {
+          Urgent: yU <= 60
         }),
-        children: (0, KV.c)(PV)
+        children: (0, GU.e)(yU)
       })
     }
 
-    function RV() {
-      return (0, zV.jsxs)(zV.Fragment, {
-        children: [(0, zV.jsx)("i", {
+    function uU() {
+      return (0, xU.jsxs)(xU.Fragment, {
+        children: [(0, xU.jsx)("i", {
           className: "FrontlineBracket TopRight"
-        }), (0, zV.jsx)("i", {
+        }), (0, xU.jsx)("i", {
           className: "FrontlineBracket BottomLeft"
         })]
       })
     }
-    var MV = PV(42493);
-    class AV {
-      constructor(VV) {
-        this.hud = VV, this.points = new MV.d({
+    var XU = yU(42552);
+    class EU {
+      constructor(UU) {
+        this.hud = UU, this.points = new XU.b({
           labels: "FrontlinePointMarkerLabels",
           distance: "FrontlinePointMarkerDistance"
         }, "frontlineHud:markerDistance")
       }
-      frame(VV, XV) {
-        this.points.setRender(VV);
-        const PV = this.hud.getScoreboard().wire;
-        if ("scoreboard" === PV[0] && this.points.hasMarkers())
-          for (const [tV, , , , , , pV] of PV[6]) pV && this.points.update(tV, pV[0], pV[1] + 2.5, pV[2], XV)
+      frame(UU, oU) {
+        this.points.setRender(UU);
+        const yU = this.hud.getScoreboard().wire;
+        if ("scoreboard" === yU[0] && this.points.hasMarkers())
+          for (const [qU, , , , , , RU] of yU[6]) RU && this.points.update(qU, RU[0], RU[1] + 2.5, RU[2], oU)
       }
     }
-    var yV = PV(7893),
-      xV = PV(4067);
-    const HV = "frontlineRoundEndChanged";
-    class mV {
+    var WU = yU(7911),
+      cU = yU(4118);
+    const iU = "frontlineRoundEndChanged";
+    class fU {
       constructor() {
         this.view = {
           wire: ["none"],
@@ -995,351 +995,351 @@ export const modules = {
       getView() {
         return this.view
       }
-      Oc(VV) {
-        const XV = "roundEnd" === VV[0] ? performance.now() + VV[5] : 0;
+      HT(UU) {
+        const oU = "roundEnd" === UU[0] ? performance.now() + UU[5] : 0;
         this.view = {
-          wire: VV,
+          wire: UU,
           key: this.view.key + 1,
-          endsAt: XV
-        }, ZV.j.mZ(HV, this.view, !0)
+          endsAt: oU
+        }, nU.m.MT(iU, this.view, !0)
       }
     }
-    var VX = PV(3468);
-    const XX = (0, pV.lazy)((() => (0, xV.c)(Promise.all([PV.e(281), PV.e(241)]).then((() => PV(55510))), (VV => VV.FrontlineMvpLineup)))),
-      PX = [4800, 4e3, 3200],
-      tX = [1, 0, 2],
-      pX = {
+    var Uo = yU(3513);
+    const oo = (0, RU.lazy)((() => (0, cU.b)(Promise.all([yU.e(292), yU.e(244)]).then((() => yU(56206))), (UU => UU.FrontlineMvpLineup)))),
+      yo = [4800, 4e3, 3200],
+      qo = [1, 0, 2],
+      Ro = {
         victory: "frontlineRoundEnd:victory",
         defeat: "frontlineRoundEnd:defeat",
         draw: "frontlineRoundEnd:draw"
       },
-      fX = ["frontlineRoundEnd:mvp", "frontlineRoundEnd:second", "frontlineRoundEnd:third"];
+      Do = ["frontlineRoundEnd:mvp", "frontlineRoundEnd:second", "frontlineRoundEnd:third"];
 
-    function IX(VV) {
+    function Vo(UU) {
       let {
-        controller: XV
-      } = VV;
-      const PV = (0, FV.j)(HV, XV.getView()),
-        tV = (0, KV.e)(PV.endsAt);
-      return "roundEnd" !== PV.wire[0] || 1e3 * tV < -2e3 ? null : (0, zV.jsx)(SX, {
-        wire: PV.wire,
-        secondsLeft: Math.max(0, Math.ceil(tV))
-      }, PV.key)
+        controller: oU
+      } = UU;
+      const yU = (0, JU.l)(iU, oU.getView()),
+        qU = (0, GU.i)(yU.endsAt);
+      return "roundEnd" !== yU.wire[0] || 1e3 * qU < -2e3 ? null : (0, xU.jsx)(ko, {
+        wire: yU.wire,
+        secondsLeft: Math.max(0, Math.ceil(qU))
+      }, yU.key)
     }
-    const SX = (0, pV.memo)((function(VV) {
+    const ko = (0, RU.memo)((function(UU) {
       let {
-        wire: XV,
-        secondsLeft: PV
-      } = VV;
+        wire: oU,
+        secondsLeft: yU
+      } = UU;
       const {
-        t: fV
-      } = (0, OV.F)();
-      (0, pV.useEffect)((() => (0, VX.h)()), []);
-      const [, IV, SV, gV, jV, , ZV, cV] = XV, bV = (0, pV.useMemo)((() => tX.filter((VV => VV < cV.length))), [cV]), kV = (0, pV.useMemo)((() => bV.map((VV => {
-        const [, , , , , XV, PV] = cV[VV];
+        t: DU
+      } = (0, OU.J)();
+      (0, RU.useEffect)((() => (0, Uo.e)()), []);
+      const [, VU, kU, MU, ZU, , nU, TU] = oU, hU = (0, RU.useMemo)((() => qo.filter((UU => UU < TU.length))), [TU]), PU = (0, RU.useMemo)((() => hU.map((UU => {
+        const [, , , , , oU, yU] = TU[UU];
         return {
-          cosmetics: tV.map(((VV, PV) => [VV, XV[PV]])),
-          size: 0 === VV ? 1.15 : .85,
+          cosmetics: qU.map(((UU, yU) => [UU, oU[yU]])),
+          size: 0 === UU ? 1.15 : .85,
           heldGun: {
-            name: PV,
-            aimed: 0 === VV
+            name: yU,
+            aimed: 0 === UU
           },
-          showAfterMs: PX[VV]
+          showAfterMs: yo[UU]
         }
-      }))), [cV, bV]);
-      return (0, zV.jsxs)("div", {
-        className: CV()("FrontlineRoundEnd", `Result-${IV}`),
+      }))), [TU, hU]);
+      return (0, xU.jsxs)("div", {
+        className: sU()("FrontlineRoundEnd", `Result-${VU}`),
         style: {
           "--titleRiseMs": "2600ms"
         },
-        children: [(0, zV.jsx)("div", {
+        children: [(0, xU.jsx)("div", {
           className: "FrontlineRoundEndVeil"
-        }), (0, zV.jsxs)("div", {
+        }), (0, xU.jsxs)("div", {
           className: "FrontlineRoundEndTitle",
-          children: [(0, zV.jsxs)("div", {
+          children: [(0, xU.jsxs)("div", {
             className: "FrontlineRoundEndResult",
-            children: [(0, zV.jsx)("i", {
+            children: [(0, xU.jsx)("i", {
               className: "FrontlineBracket TopLeft"
-            }), (0, zV.jsx)("i", {
+            }), (0, xU.jsx)("i", {
               className: "FrontlineBracket BottomRight"
-            }), (LV = fV(pX[IV]), /\p{Script=Arabic}/u.test(LV) ? [LV] : (0, yV.d)(LV)).map(((VV, XV) => (0, zV.jsx)("span", {
+            }), (pU = DU(Ro[VU]), /\p{Script=Arabic}/u.test(pU) ? [pU] : (0, WU.c)(pU)).map(((UU, oU) => (0, xU.jsx)("span", {
               style: {
-                "--letter": XV
+                "--letter": oU
               },
-              children: VV
-            }, XV)))]
-          }), (0, zV.jsxs)("div", {
+              children: UU
+            }, oU)))]
+          }), (0, xU.jsxs)("div", {
             className: "FrontlineRoundEndScore",
-            children: [SV && "victory" === IV && (0, zV.jsx)("span", {
+            children: [kU && "victory" === VU && (0, xU.jsx)("span", {
               className: "FrontlineRoundEndComeback",
-              children: fV("frontlineRoundEnd:comeback")
-            }), (0, zV.jsxs)("span", {
+              children: DU("frontlineRoundEnd:comeback")
+            }), (0, xU.jsxs)("span", {
               className: "FrontlineRoundEndTickets",
-              children: [(0, zV.jsx)("b", {
+              children: [(0, xU.jsx)("b", {
                 className: "Friendly",
-                children: gV
-              }), " \u2013 ", (0, zV.jsx)("b", {
+                children: MU
+              }), " \u2013 ", (0, xU.jsx)("b", {
                 className: "Enemy",
-                children: jV
+                children: ZU
               })]
             })]
           })]
-        }), bV.length > 0 && (0, zV.jsxs)("div", {
+        }), hU.length > 0 && (0, xU.jsxs)("div", {
           className: "FrontlineRoundEndMvps",
           style: {
-            "--columns": bV.length
+            "--columns": hU.length
           },
-          children: [(0, zV.jsx)(pV.Suspense, {
+          children: [(0, xU.jsx)(RU.Suspense, {
             fallback: null,
-            children: (0, zV.jsx)(XX, {
+            children: (0, xU.jsx)(oo, {
               className: "FrontlineRoundEndLineup",
-              players: kV
+              players: PU
             })
-          }), bV.map((VV => (0, zV.jsx)(gX, {
-            mvp: cV[VV],
-            place: VV
-          }, VV)))]
-        }), (0, zV.jsx)("div", {
+          }), hU.map((UU => (0, xU.jsx)(Mo, {
+            mvp: TU[UU],
+            place: UU
+          }, UU)))]
+        }), (0, xU.jsx)("div", {
           className: "FrontlineRoundEndNext",
-          children: fV("frontlineRoundEnd:nextFront", {
-            map: ZV,
-            seconds: String(PV)
+          children: DU("frontlineRoundEnd:nextFront", {
+            map: nU,
+            seconds: String(yU)
           })
         })]
       });
-      var LV
+      var pU
     }));
 
-    function gX(VV) {
+    function Mo(UU) {
       let {
-        mvp: XV,
-        place: PV
-      } = VV;
+        mvp: oU,
+        place: yU
+      } = UU;
       const {
-        t: tV
-      } = (0, OV.F)(), [pV, fV, IV, SV, gV] = XV, [jV, ZV] = tV(function(VV, XV) {
-        return 1 === XV && "damage" !== VV ? `frontlineRoundEnd:${VV}One` : `frontlineRoundEnd:${VV}`
-      }(IV, SV), {
+        t: qU
+      } = (0, OU.J)(), [RU, DU, VU, kU, MU] = oU, [ZU, nU] = qU(function(UU, oU) {
+        return 1 === oU && "damage" !== UU ? `frontlineRoundEnd:${UU}One` : `frontlineRoundEnd:${UU}`
+      }(VU, kU), {
         name: "\0",
-        count: SV.toLocaleString()
+        count: kU.toLocaleString()
       }).split("\0");
-      return (0, zV.jsxs)("div", {
-        className: CV()("FrontlineMvpCard", `Place-${PV+1}`, `Team-${fV}`),
+      return (0, xU.jsxs)("div", {
+        className: sU()("FrontlineMvpCard", `Place-${yU+1}`, `Team-${DU}`),
         style: {
-          "--revealMs": `${PX[PV]}ms`
+          "--revealMs": `${yo[yU]}ms`
         },
-        children: [(0, zV.jsx)("i", {
+        children: [(0, xU.jsx)("i", {
           className: "FrontlineBracket TopRight"
-        }), (0, zV.jsx)("i", {
+        }), (0, xU.jsx)("i", {
           className: "FrontlineBracket BottomLeft"
-        }), (0, zV.jsx)("div", {
+        }), (0, xU.jsx)("div", {
           className: "FrontlineMvpPlace",
-          children: tV(fX[PV])
-        }), (0, zV.jsxs)("div", {
+          children: qU(Do[yU])
+        }), (0, xU.jsxs)("div", {
           className: "FrontlineMvpLine",
-          children: [jV, (0, zV.jsx)("span", {
+          children: [ZU, (0, xU.jsx)("span", {
             className: "FrontlineMvpName",
-            children: pV
-          }), ZV]
-        }), (0, zV.jsx)("div", {
+            children: RU
+          }), nU]
+        }), (0, xU.jsx)("div", {
           className: "FrontlineMvpKit",
-          children: gV
+          children: MU
         })]
       })
     }
-    const jX = function(VV, XV, PV, tV) {
+    const Zo = function(UU, oU, yU, qU) {
       let {
-        localPlayerId: SV
-      } = tV;
-      const gV = new iV,
-        jV = new mV;
-      let ZV = null,
-        cV = null,
-        bV = null,
-        kV = null,
-        LV = null,
-        TV = [!1, !1];
-      const wV = () => {
-        var VV, XV;
-        const [PV, tV] = TV;
-        null === (VV = cV) || void 0 === VV || VV.bC(!PV), null === (XV = bV) || void 0 === XV || XV.bC(!tV)
+        localPlayerId: kU
+      } = qU;
+      const MU = new bU,
+        ZU = new fU;
+      let nU = null,
+        TU = null,
+        hU = null,
+        PU = null,
+        pU = null,
+        mU = [!1, !1];
+      const CU = () => {
+        var UU, oU;
+        const [yU, qU] = mU;
+        null === (UU = TU) || void 0 === UU || UU.KJ(!yU), null === (oU = hU) || void 0 === oU || oU.KJ(!qU)
       };
       return {
-        onCreate: VV => {
-          ZV = VV, cV = new YV(VV, SV), bV = new IV.b(VV, SV), kV = new AV(gV), wV(), LV = (0, fV.U)((0, pV.createElement)(pV.Fragment, null, (0, pV.createElement)(oV, {
-            hud: gV,
-            crosshair: cV,
-            damage: bV,
-            markers: kV
-          }), (0, pV.createElement)(IX, {
-            controller: jV
+        onCreate: UU => {
+          nU = UU, TU = new eU(UU, kU), hU = new VU.c(UU, kU), PU = new EU(MU), CU(), pU = (0, DU.T)((0, RU.createElement)(RU.Fragment, null, (0, RU.createElement)(LU, {
+            hud: MU,
+            crosshair: TU,
+            damage: hU,
+            markers: PU
+          }), (0, RU.createElement)(Vo, {
+            controller: ZU
           })))
         },
         onClose: () => {
-          var VV, XV, PV, tV;
-          null === (VV = LV) || void 0 === VV || VV(), null === (XV = cV) || void 0 === XV || XV.dispose(), cV = null, null === (PV = bV) || void 0 === PV || PV.dispose(), bV = null, null === (tV = kV) || void 0 === tV || tV.points.dispose(), kV = null, ZV = null
+          var UU, oU, yU, qU;
+          null === (UU = pU) || void 0 === UU || UU(), null === (oU = TU) || void 0 === oU || oU.dispose(), TU = null, null === (yU = hU) || void 0 === yU || yU.dispose(), hU = null, null === (qU = PU) || void 0 === qU || qU.points.dispose(), PU = null, nU = null
         },
-        onAfterRender: (VV, XV) => {
-          var PV, tV, pV, fV, IV;
-          null === (PV = cV) || void 0 === PV || PV.frame(VV, XV.tanHalfFovY), null === (tV = bV) || void 0 === tV || tV.frame(XV.cameraHeading), null === (pV = kV) || void 0 === pV || pV.frame(XV, null !== (fV = null === (IV = ZV) || void 0 === IV ? void 0 : IV.getPositionView(SV)) && void 0 !== fV ? fV : null)
+        onAfterRender: (UU, oU) => {
+          var yU, qU, RU, DU, VU;
+          null === (yU = TU) || void 0 === yU || yU.frame(UU, oU.tanHalfFovY), null === (qU = hU) || void 0 === qU || qU.frame(oU.cameraHeading), null === (RU = PU) || void 0 === RU || RU.frame(oU, null !== (DU = null === (VU = nU) || void 0 === VU ? void 0 : VU.getPositionView(kU)) && void 0 !== DU ? DU : null)
         },
-        onReceivedMessageFromServer: (VV, XV) => {
-          "frontlineHud" === VV ? gV.Oc(XV) : "frontlineScoreboard" === VV ? gV.receiveScoreboard(XV) : "frontlineRoundEnd" === VV ? jV.Oc(XV) : "frontlinePrefs" === VV && (TV = XV, wV())
+        onReceivedMessageFromServer: (UU, oU) => {
+          "frontlineHud" === UU ? MU.HT(oU) : "frontlineScoreboard" === UU ? MU.receiveScoreboard(oU) : "frontlineRoundEnd" === UU ? ZU.HT(oU) : "frontlinePrefs" === UU && (mU = oU, CU())
         }
       }
     }
   },
-  42490: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => fV
+  42549: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => DU
     });
-    var tV = PV(70),
-      pV = PV(1452);
-    const fV = (0, tV.memo)((function(VV) {
+    var qU = yU(68),
+      RU = yU(1548);
+    const DU = (0, qU.memo)((function(UU) {
       let {
-        controller: XV
-      } = VV;
-      return (0, pV.jsxs)("div", {
+        controller: oU
+      } = UU;
+      return (0, RU.jsxs)("div", {
         className: "DamageFeedback",
-        ref: XV.bindElement,
-        children: [(0, pV.jsx)("div", {
+        ref: oU.bindElement,
+        children: [(0, RU.jsx)("div", {
           className: "DamageFeedbackLow",
-          children: (0, pV.jsx)("div", {
+          children: (0, RU.jsx)("div", {
             className: "DamageFeedbackShade"
           })
-        }), (0, pV.jsx)("div", {
+        }), (0, RU.jsx)("div", {
           className: "DamageFeedbackArcs"
         })]
       })
     }))
   },
-  42487: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => SV
+  42543: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => kU
     });
-    var tV = PV(32);
-    const pV = "DamageFeedbackArcsShown",
-      fV = .45,
-      IV = .2;
-    class SV {
-      constructor(VV, XV) {
+    var qU = yU(28);
+    const RU = "DamageFeedbackArcsShown",
+      DU = .45,
+      VU = .2;
+    class kU {
+      constructor(UU, oU) {
         let {
-          arcs: PV = !0,
-          edgeGlow: pV = !0,
-          lowHealthShade: fV = !0,
-          enabled: IV = !0
+          arcs: yU = !0,
+          edgeGlow: RU = !0,
+          lowHealthShade: DU = !0,
+          enabled: VU = !0
         } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.api = VV, this.localPlayerId = XV, this.root = null, this.lowLayer = null, this.arcLayer = null, this.arcs = [], this.flashes = [], this.lastHealthPool = null, this.lastDrop = {
+        this.api = UU, this.localPlayerId = oU, this.root = null, this.lowLayer = null, this.arcLayer = null, this.arcs = [], this.flashes = [], this.lastHealthPool = null, this.lastDrop = {
           frac: 0,
           at: -1 / 0
-        }, this.maxHealth = null, this.rp = 1, this.dead = !1, this.enabled = void 0, this.parts = void 0, this.cameraHeading = 0, this.token = void 0, this.readHealth = NaN, this.readShield = NaN, this.readMaxHealth = NaN, this.bindElement = VV => {
-          var XV, PV;
-          this.clearHits(), this.root = VV, this.lowLayer = null !== (XV = null === VV || void 0 === VV ? void 0 : VV.querySelector(".DamageFeedbackLow")) && void 0 !== XV ? XV : null, this.arcLayer = null !== (PV = null === VV || void 0 === VV ? void 0 : VV.querySelector(".DamageFeedbackArcs")) && void 0 !== PV ? PV : null, this.showRoot(), this.drawLow()
+        }, this.maxHealth = null, this.Jq = 1, this.dead = !1, this.enabled = void 0, this.parts = void 0, this.cameraHeading = 0, this.token = void 0, this.readHealth = NaN, this.readShield = NaN, this.readMaxHealth = NaN, this.bindElement = UU => {
+          var oU, yU;
+          this.clearHits(), this.root = UU, this.lowLayer = null !== (oU = null === UU || void 0 === UU ? void 0 : UU.querySelector(".DamageFeedbackLow")) && void 0 !== oU ? oU : null, this.arcLayer = null !== (yU = null === UU || void 0 === UU ? void 0 : UU.querySelector(".DamageFeedbackArcs")) && void 0 !== yU ? yU : null, this.showRoot(), this.drawLow()
         }, this.parts = {
-          arcs: PV,
-          edgeGlow: pV,
-          lowHealthShade: fV
-        }, this.enabled = IV, this.token = tV.j.subscribe("damagedByOtherPlayer", (VV => {
+          arcs: yU,
+          edgeGlow: RU,
+          lowHealthShade: DU
+        }, this.enabled = VU, this.token = qU.m.subscribe("damagedByOtherPlayer", (UU => {
           let {
-            direction: XV,
-            Fp: PV
-          } = VV;
-          this.onHurt(XV, PV)
+            direction: oU,
+            aq: yU
+          } = UU;
+          this.onHurt(oU, yU)
         })), this.syncHealth(), this.showCustomDamage()
       }
-      bC(VV) {
-        VV !== this.enabled && (this.enabled = VV, this.showCustomDamage(), VV || this.clearHits(), this.showRoot())
+      KJ(UU) {
+        UU !== this.enabled && (this.enabled = UU, this.showCustomDamage(), UU || this.clearHits(), this.showRoot())
       }
-      frame(VV) {
-        this.syncHealth(), this.cameraHeading = VV;
-        for (const XV of this.arcs) this.drawArcAngle(XV)
+      frame(UU) {
+        this.syncHealth(), this.cameraHeading = UU;
+        for (const oU of this.arcs) this.drawArcAngle(oU)
       }
       dispose() {
-        tV.j.unsubscribe(this.token), this.clearHits(), document.body.classList.remove(pV)
+        qU.m.unsubscribe(this.token), this.clearHits(), document.body.classList.remove(RU)
       }
       showCustomDamage() {
-        document.body.classList.toggle(pV, this.enabled && this.parts.arcs)
+        document.body.classList.toggle(RU, this.enabled && this.parts.arcs)
       }
       showRoot() {
         this.root && (this.root.style.display = this.enabled ? "" : "none")
       }
       syncHealth() {
-        const VV = this.api.getClientOption(this.localPlayerId, "_health"),
-          XV = this.api.getClientOption(this.localPlayerId, "_shield"),
-          PV = this.api.getClientOption(this.localPlayerId, "_totalMaxHealth");
-        if (Object.is(VV, this.readHealth) && Object.is(XV, this.readShield) && Object.is(PV, this.readMaxHealth)) return;
-        if (this.readHealth = VV, this.readShield = XV, this.readMaxHealth = PV, null === VV || void 0 === VV || !PV) return this.lastHealthPool = null, this.maxHealth = null, this.rp = 1, this.dead = !1, void this.drawLow();
-        const tV = VV + (null !== XV && void 0 !== XV ? XV : 0);
-        if (null !== this.lastHealthPool && tV < this.lastHealthPool) {
-          const VV = performance.now(),
-            XV = (this.lastHealthPool - tV) / PV;
-          this.lastDrop = VV - this.lastDrop.at < 300 ? {
-            frac: this.lastDrop.frac + XV,
+        const UU = this.api.getClientOption(this.localPlayerId, "_health"),
+          oU = this.api.getClientOption(this.localPlayerId, "_shield"),
+          yU = this.api.getClientOption(this.localPlayerId, "_totalMaxHealth");
+        if (Object.is(UU, this.readHealth) && Object.is(oU, this.readShield) && Object.is(yU, this.readMaxHealth)) return;
+        if (this.readHealth = UU, this.readShield = oU, this.readMaxHealth = yU, null === UU || void 0 === UU || !yU) return this.lastHealthPool = null, this.maxHealth = null, this.Jq = 1, this.dead = !1, void this.drawLow();
+        const qU = UU + (null !== oU && void 0 !== oU ? oU : 0);
+        if (null !== this.lastHealthPool && qU < this.lastHealthPool) {
+          const UU = performance.now(),
+            oU = (this.lastHealthPool - qU) / yU;
+          this.lastDrop = UU - this.lastDrop.at < 300 ? {
+            frac: this.lastDrop.frac + oU,
             at: this.lastDrop.at
           } : {
-            frac: XV,
-            at: VV
+            frac: oU,
+            at: UU
           }
         }
-        this.dead = VV <= 0, this.dead && this.clearHits(), this.lastHealthPool = tV, this.maxHealth = PV, this.rp = VV > 0 ? VV / PV : 1, this.drawLow()
+        this.dead = UU <= 0, this.dead && this.clearHits(), this.lastHealthPool = qU, this.maxHealth = yU, this.Jq = UU > 0 ? UU / yU : 1, this.drawLow()
       }
-      onHurt(VV, XV) {
+      onHurt(UU, oU) {
         if (this.syncHealth(), this.dead || !this.enabled) return;
-        const PV = Math.min(1, this.takeDamageFrac(XV) / .3);
-        null !== VV && this.parts.arcs && this.showArc(VV, PV), this.parts.edgeGlow && this.flashEdge(null === VV ? null : VV - this.cameraHeading, .4 + .6 * PV)
+        const yU = Math.min(1, this.takeDamageFrac(oU) / .3);
+        null !== UU && this.parts.arcs && this.showArc(UU, yU), this.parts.edgeGlow && this.flashEdge(null === UU ? null : UU - this.cameraHeading, .4 + .6 * yU)
       }
-      takeDamageFrac(VV) {
-        if (void 0 !== VV && this.maxHealth) return VV / this.maxHealth;
+      takeDamageFrac(UU) {
+        if (void 0 !== UU && this.maxHealth) return UU / this.maxHealth;
         if (performance.now() - this.lastDrop.at >= 300) return .12;
         const {
-          frac: XV
+          frac: oU
         } = this.lastDrop;
         return this.lastDrop = {
           frac: 0,
           at: -1 / 0
-        }, XV
+        }, oU
       }
       drawLow() {
         if (!this.lowLayer || !this.parts.lowHealthShade) return;
-        const VV = jV((fV - this.rp) / .25),
-          XV = jV((IV - this.rp) / .15000000000000002),
-          PV = this.rp < fV;
-        this.lowLayer.classList.toggle("Active", PV), this.lowLayer.classList.toggle("Critical", this.rp < IV), this.lowLayer.style.opacity = String(PV ? .55 + .3 * VV + .15 * XV : 0)
+        const UU = ZU((DU - this.Jq) / .25),
+          oU = ZU((VU - this.Jq) / .15000000000000002),
+          yU = this.Jq < DU;
+        this.lowLayer.classList.toggle("Active", yU), this.lowLayer.classList.toggle("Critical", this.Jq < VU), this.lowLayer.style.opacity = String(yU ? .55 + .3 * UU + .15 * oU : 0)
       }
-      showArc(VV, XV) {
-        var PV, tV;
+      showArc(UU, oU) {
+        var yU, qU;
         if (!this.arcLayer) return;
-        let pV = this.arcs.find((XV => gV(XV.direction, VV) < .6));
-        if (!pV) {
-          const XV = document.createElement("div");
-          XV.className = "DamageFeedbackArc", XV.appendChild(document.createElement("div")).className = "DamageFeedbackArcBand", this.arcLayer.appendChild(XV), pV = {
-            element: XV,
-            direction: VV,
+        let RU = this.arcs.find((oU => MU(oU.direction, UU) < .6));
+        if (!RU) {
+          const oU = document.createElement("div");
+          oU.className = "DamageFeedbackArc", oU.appendChild(document.createElement("div")).className = "DamageFeedbackArcBand", this.arcLayer.appendChild(oU), RU = {
+            element: oU,
+            direction: UU,
             drawnAngle: null,
             fade: null,
             pop: null
-          }, this.arcs.push(pV)
+          }, this.arcs.push(RU)
         }
-        pV.direction = VV, this.drawArcAngle(pV);
-        const fV = pV.fade ? Number(getComputedStyle(pV.element).opacity) : 0;
-        null === (PV = pV.fade) || void 0 === PV || PV.cancel(), null === (tV = pV.pop) || void 0 === tV || tV.cancel(), pV.element.style.opacity = "1";
-        const IV = pV.element.animate([{
-          opacity: fV
+        RU.direction = UU, this.drawArcAngle(RU);
+        const DU = RU.fade ? Number(getComputedStyle(RU.element).opacity) : 0;
+        null === (yU = RU.fade) || void 0 === yU || yU.cancel(), null === (qU = RU.pop) || void 0 === qU || qU.cancel(), RU.element.style.opacity = "1";
+        const VU = RU.element.animate([{
+          opacity: DU
         }, {
           opacity: 1
         }], 144);
-        pV.fade = IV, pV.pop = pV.element.animate([{
-          scale: 1.1 + (1.16 - 1.1) * XV
+        RU.fade = VU, RU.pop = RU.element.animate([{
+          scale: 1.1 + (1.16 - 1.1) * oU
         }, {
           scale: 1
         }], {
           duration: 160,
           easing: "cubic-bezier(0.2, 0.7, 0.3, 1)"
         });
-        const SV = pV;
-        IV.onfinish = () => {
-          if (SV.fade !== IV) return;
-          const VV = SV.element.animate([{
+        const kU = RU;
+        VU.onfinish = () => {
+          if (kU.fade !== VU) return;
+          const UU = kU.element.animate([{
             opacity: 1
           }, {
             opacity: 0
@@ -1349,168 +1349,168 @@ export const modules = {
             easing: "cubic-bezier(0.4, 0, 0.7, 1)",
             fill: "forwards"
           });
-          VV.startTime = IV.startTime, SV.fade = VV, VV.onfinish = () => {
-            SV.fade === VV && (SV.element.remove(), ZV(this.arcs, SV))
+          UU.startTime = VU.startTime, kU.fade = UU, UU.onfinish = () => {
+            kU.fade === UU && (kU.element.remove(), nU(this.arcs, kU))
           }
         }
       }
-      drawArcAngle(VV) {
-        const XV = VV.direction - this.cameraHeading;
-        (null === VV.drawnAngle || Math.abs(XV - VV.drawnAngle) > .005) && (VV.drawnAngle = XV, VV.element.style.rotate = `${XV}rad`)
+      drawArcAngle(UU) {
+        const oU = UU.direction - this.cameraHeading;
+        (null === UU.drawnAngle || Math.abs(oU - UU.drawnAngle) > .005) && (UU.drawnAngle = oU, UU.element.style.rotate = `${oU}rad`)
       }
-      flashEdge(VV, XV) {
-        var PV, tV, pV;
+      flashEdge(UU, oU) {
+        var yU, qU, RU;
         if (!this.root) return;
-        let fV = this.flashes.find((XV => null === XV.angle || null === VV ? XV.angle === VV : gV(XV.angle, VV) < .5));
-        if (!fV) {
-          const XV = document.createElement("div");
-          XV.className = "DamageFeedbackFlash";
-          const PV = XV.appendChild(document.createElement("div"));
-          PV.className = "DamageFeedbackFlashGlow", this.root.insertBefore(XV, this.arcLayer), fV = {
-            element: XV,
-            glow: PV,
-            angle: VV,
+        let DU = this.flashes.find((oU => null === oU.angle || null === UU ? oU.angle === UU : MU(oU.angle, UU) < .5));
+        if (!DU) {
+          const oU = document.createElement("div");
+          oU.className = "DamageFeedbackFlash";
+          const yU = oU.appendChild(document.createElement("div"));
+          yU.className = "DamageFeedbackFlashGlow", this.root.insertBefore(oU, this.arcLayer), DU = {
+            element: oU,
+            glow: yU,
+            angle: UU,
             level: 0,
             animation: null
-          }, this.flashes.push(fV)
+          }, this.flashes.push(DU)
         }
-        const IV = null === (PV = fV.animation) || void 0 === PV || null === (tV = PV.effect) || void 0 === tV ? void 0 : tV.getComputedTiming().progress,
-          SV = null === IV || void 0 === IV ? 0 : fV.level * (1 - IV);
-        fV.level = Math.min(1, Math.max(XV, SV + .6 * XV)), fV.angle = VV;
+        const VU = null === (yU = DU.animation) || void 0 === yU || null === (qU = yU.effect) || void 0 === qU ? void 0 : qU.getComputedTiming().progress,
+          kU = null === VU || void 0 === VU ? 0 : DU.level * (1 - VU);
+        DU.level = Math.min(1, Math.max(oU, kU + .6 * oU)), DU.angle = UU;
         const {
-          x: jV,
-          y: cV,
-          rx: bV,
-          ry: kV
-        } = function(VV, XV) {
-          const PV = window.innerWidth,
-            tV = window.innerHeight;
-          if (null === VV) return {
-            x: PV / 2,
-            y: tV / 2,
+          x: ZU,
+          y: TU,
+          rx: hU,
+          ry: PU
+        } = function(UU, oU) {
+          const yU = window.innerWidth,
+            qU = window.innerHeight;
+          if (null === UU) return {
+            x: yU / 2,
+            y: qU / 2,
             rx: 0,
             ry: 0
           };
-          const pV = Math.sin(VV),
-            fV = -Math.cos(VV),
-            IV = PV / 2 / Math.max(1e-6, Math.abs(pV)),
-            SV = tV / 2 / Math.max(1e-6, Math.abs(fV)),
-            gV = Math.min(IV, SV),
-            jV = Math.round(PV / 2 + pV * gV),
-            ZV = Math.round(tV / 2 + fV * gV),
-            cV = tV / 100 * (.85 + .25 * XV),
-            bV = IV <= SV,
-            kV = Math.round((bV ? 30 : 74) * cV),
-            LV = Math.round((bV ? 58 : 26) * cV);
+          const RU = Math.sin(UU),
+            DU = -Math.cos(UU),
+            VU = yU / 2 / Math.max(1e-6, Math.abs(RU)),
+            kU = qU / 2 / Math.max(1e-6, Math.abs(DU)),
+            MU = Math.min(VU, kU),
+            ZU = Math.round(yU / 2 + RU * MU),
+            nU = Math.round(qU / 2 + DU * MU),
+            TU = qU / 100 * (.85 + .25 * oU),
+            hU = VU <= kU,
+            PU = Math.round((hU ? 30 : 74) * TU),
+            pU = Math.round((hU ? 58 : 26) * TU);
           return {
-            x: jV,
-            y: ZV,
-            rx: kV,
-            ry: LV
+            x: ZU,
+            y: nU,
+            rx: PU,
+            ry: pU
           }
-        }(VV, fV.level), {
-          style: LV
-        } = fV.glow;
-        fV.glow.classList.toggle("Everywhere", null === VV), LV.setProperty("--glowX", `${jV}px`), LV.setProperty("--glowY", `${cV}px`), LV.setProperty("--glowRx", `${bV}px`), LV.setProperty("--glowRy", `${kV}px`), fV.element.style.transformOrigin = `${jV}px ${cV}px`, null === (pV = fV.animation) || void 0 === pV || pV.cancel();
-        const TV = fV.element.animate([{
+        }(UU, DU.level), {
+          style: pU
+        } = DU.glow;
+        DU.glow.classList.toggle("Everywhere", null === UU), pU.setProperty("--glowX", `${ZU}px`), pU.setProperty("--glowY", `${TU}px`), pU.setProperty("--glowRx", `${hU}px`), pU.setProperty("--glowRy", `${PU}px`), DU.element.style.transformOrigin = `${ZU}px ${TU}px`, null === (RU = DU.animation) || void 0 === RU || RU.cancel();
+        const mU = DU.element.animate([{
           opacity: 0,
           scale: .82,
           easing: "cubic-bezier(0.2, 0.8, 0.3, 1)"
         }, {
-          opacity: fV.level,
+          opacity: DU.level,
           scale: 1,
           offset: .12,
           easing: "linear"
         }, {
-          opacity: .8 * fV.level,
+          opacity: .8 * DU.level,
           offset: .38,
           easing: "cubic-bezier(0.4, 0, 0.7, 1)"
         }, {
           opacity: 0,
           scale: .92
         }], {
-          duration: 520 + 180 * fV.level
+          duration: 520 + 180 * DU.level
         });
-        fV.animation = TV;
-        const wV = fV;
-        TV.onfinish = () => {
-          wV.animation === TV && (wV.element.remove(), ZV(this.flashes, wV))
+        DU.animation = mU;
+        const CU = DU;
+        mU.onfinish = () => {
+          CU.animation === mU && (CU.element.remove(), nU(this.flashes, CU))
         }
       }
       clearHits() {
-        for (const tV of this.arcs) {
-          var VV, XV;
-          null === (VV = tV.fade) || void 0 === VV || VV.cancel(), tV.fade = null, null === (XV = tV.pop) || void 0 === XV || XV.cancel(), tV.element.remove()
+        for (const qU of this.arcs) {
+          var UU, oU;
+          null === (UU = qU.fade) || void 0 === UU || UU.cancel(), qU.fade = null, null === (oU = qU.pop) || void 0 === oU || oU.cancel(), qU.element.remove()
         }
         this.arcs.length = 0;
-        for (const tV of this.flashes) {
-          var PV;
-          null === (PV = tV.animation) || void 0 === PV || PV.cancel(), tV.element.remove()
+        for (const qU of this.flashes) {
+          var yU;
+          null === (yU = qU.animation) || void 0 === yU || yU.cancel(), qU.element.remove()
         }
         this.flashes.length = 0
       }
     }
 
-    function gV(VV, XV) {
-      return Math.abs(Math.atan2(Math.sin(VV - XV), Math.cos(VV - XV)))
+    function MU(UU, oU) {
+      return Math.abs(Math.atan2(Math.sin(UU - oU), Math.cos(UU - oU)))
     }
 
-    function jV(VV) {
-      return Math.max(0, Math.min(1, VV))
+    function ZU(UU) {
+      return Math.max(0, Math.min(1, UU))
     }
 
-    function ZV(VV, XV) {
-      const PV = VV.indexOf(XV); - 1 !== PV && VV.splice(PV, 1)
+    function nU(UU, oU) {
+      const yU = UU.indexOf(oU); - 1 !== yU && UU.splice(yU, 1)
     }
   },
-  7893: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => pV
+  7911: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => RU
     });
-    const tV = "function" === typeof Intl.Segmenter ? new Intl.Segmenter(void 0, {
+    const qU = "function" === typeof Intl.Segmenter ? new Intl.Segmenter(void 0, {
       granularity: "grapheme"
     }) : null;
 
-    function pV(VV) {
-      return null === tV ? Array.from(VV) : Array.from(tV.segment(VV), (VV => {
+    function RU(UU) {
+      return null === qU ? Array.from(UU) : Array.from(qU.segment(UU), (UU => {
         let {
-          segment: XV
-        } = VV;
-        return XV
+          segment: oU
+        } = UU;
+        return oU
       }))
     }
   },
-  41440: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => IV,
-      f: () => fV
+  41426: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => VU,
+      d: () => DU
     });
-    const tV = new WeakMap;
+    const qU = new WeakMap;
 
-    function pV(VV) {
-      let XV = tV.get(VV);
-      return XV || (XV = {
-        hidden: VV.hidden,
+    function RU(UU) {
+      let oU = qU.get(UU);
+      return oU || (oU = {
+        hidden: UU.hidden,
         x: NaN,
         y: NaN
-      }, tV.set(VV, XV)), XV
+      }, qU.set(UU, oU)), oU
     }
 
-    function fV(VV, XV) {
-      const PV = pV(VV);
-      PV.hidden !== XV && (PV.hidden = XV, VV.hidden = XV)
+    function DU(UU, oU) {
+      const yU = RU(UU);
+      yU.hidden !== oU && (yU.hidden = oU, UU.hidden = oU)
     }
 
-    function IV(VV, XV, PV) {
-      const tV = pV(VV);
-      tV.x === XV && tV.y === PV || (tV.x = XV, tV.y = PV, VV.style.translate = `${XV}vw ${PV}vh`)
+    function VU(UU, oU, yU) {
+      const qU = RU(UU);
+      qU.x === oU && qU.y === yU || (qU.x = oU, qU.y = yU, UU.style.translate = `${oU}vw ${yU}vh`)
     }
   },
-  39948: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => tV
+  39933: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => qU
     });
-    const tV = {
+    const qU = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -1672,4 +1672,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

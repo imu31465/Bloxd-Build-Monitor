@@ -1,715 +1,608 @@
 export const id = 295;
 export const ids = [295];
 export const modules = {
-  44146: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => fV,
-      c: () => IV
+  44415: (UU, oU, yU) => {
+    yU.d(oU, {
+      noaDevTools: () => TU
     });
-    var tV = PV(2312);
-    let pV = !1;
+    var qU = yU(40350),
+      RU = yU(40334),
+      DU = yU(2794),
+      VU = yU(2105),
+      kU = yU(44177);
 
-    function fV() {
-      pV = !0
-    }
-
-    function IV() {
-      pV && (pV = !1, (0, tV.d)())
-    }
-  },
-  44018: (VV, XV, PV) => {
-    PV.d(XV, {
-      A: () => vV,
-      E: () => WV,
-      H: () => JV,
-      J: () => GV,
-      M: () => iV,
-      c: () => NV,
-      g: () => QV,
-      h: () => KV,
-      i: () => RV,
-      k: () => rV,
-      m: () => FV,
-      q: () => BV,
-      r: () => aV,
-      s: () => uV,
-      v: () => zV,
-      w: () => yV,
-      y: () => DV,
-      z: () => dV
-    });
-    var tV = PV(1669),
-      pV = PV(32),
-      fV = PV(1458),
-      IV = PV(3698),
-      SV = PV(6255),
-      gV = PV(6217),
-      jV = PV(5258);
-    let ZV, cV = !1,
-      bV = !1,
-      kV = !1,
-      LV = !1;
-    const TV = 1300,
-      wV = 3e3;
-    let nV = 0,
-      eV = !1,
-      sV = !1,
-      YV = 0;
-    const UV = 2;
-    let CV = !1,
-      lV = !1;
-    const EV = new Set,
-      OV = new Set;
-
-    function FV() {
-      return cV
-    }
-
-    function KV() {
-      return sV
-    }
-
-    function rV() {
-      return lV
-    }
-
-    function WV() {
-      return (0, fV.v)() && !lV
-    }
-
-    function dV(VV) {
-      let XV = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-      if (VV !== lV) {
-        lV = VV;
-        for (const VV of [...OV]) VV(lV);
-        XV && GV()
-      }
-    }
-
-    function aV(VV) {
-      return OV.add(VV), () => {
-        OV.delete(VV)
-      }
-    }
-
-    function iV() {
-      (0, SV.i)(IV.u.Menu, (0, fV.v)() ? 0 : IV.u.Menu)
-    }
-
-    function zV() {
-      sV = !1, YV = 0, iV(), GV()
-    }
-
-    function uV(VV) {
-      return EV.add(VV), () => {
-        EV.delete(VV)
-      }
-    }
-
-    function vV(VV) {
-      bV = !1, VV !== cV && (cV = VV, LV = !1, clearTimeout(ZV), kV = !cV && CV, cV ? (eV = !1, sV = !1, YV = 0) : WV() && !CV && (sV = !0), CV = !1, cV && !WV() && AV(), xV(), kV && GV())
-    }
-
-    function DV(VV) {
-      VV !== eV && (eV = VV, VV || GV())
-    }
-
-    function BV() {
-      bV = !1, LV || !0 !== (0, jV.m)() || (LV = !0, clearTimeout(ZV), ZV = setTimeout(oV, TV))
-    }
-
-    function QV() {
-      return (!bV || performance.now() - nV > wV) && (bV = (0, gV.I)().lockPointer(), nV = performance.now()), bV
-    }
-
-    function oV() {
-      hV() && qV() && QV()
-    }
-
-    function hV() {
-      return WV() && !cV && !eV && !(0, tV.i)()
-    }
-
-    function qV() {
-      return kV && (!navigator.userAgent.includes("Firefox/") || Boolean(document.fullscreenElement)) || (0, jV.e)()
-    }
-
-    function GV() {
-      WV() ? hV() && !sV && qV() && QV() : cV && !CV && AV()
-    }
-
-    function JV() {
-      sV ? (0, jV.i)() ? MV() : YV = UV : GV()
-    }
-
-    function NV() {
-      YV > 0 && 0 === --YV && MV()
-    }
-
-    function RV() {
-      YV = 0
-    }
-
-    function MV() {
-      hV() && !0 === (0, jV.m)() && QV()
-    }
-
-    function AV() {
-      CV = !0, (0, gV.I)().unlockPointer()
-    }
-
-    function yV() {
-      bV = !1, kV = !1, LV = !1, clearTimeout(ZV), eV = !1, sV = !1, YV = 0, CV = !1;
-      const VV = cV;
-      cV = !1, VV && xV()
-    }
-
-    function xV() {
-      for (const VV of [...EV]) VV(cV);
-      pV.j.mZ("pointerLockUpdate", cV)
-    }
-  },
-  43995: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => bV,
-      i: () => SV,
-      k: () => cV,
-      n: () => jV,
-      q: () => IV,
-      t: () => ZV,
-      u: () => gV
-    });
-    let tV = null,
-      pV = null,
-      fV = null;
-
-    function IV(VV) {
-      tV = VV
-    }
-
-    function SV() {
-      return tV
-    }
-
-    function gV(VV) {
-      pV = VV
-    }
-
-    function jV() {
-      return pV
-    }
-
-    function ZV(VV) {
-      fV = VV
-    }
-
-    function cV() {
-      return fV
-    }
-
-    function bV() {
-      var VV, XV;
-      return !0 === (null === (VV = pV) || void 0 === VV || null === (XV = VV.currentViewer) || void 0 === XV ? void 0 : XV.inPlayback)
-    }
-  },
-  44142: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => IV,
-      f: () => fV,
-      g: () => SV
-    });
-    var tV = PV(43896),
-      pV = PV(39051);
-
-    function fV(VV) {
-      if (VV.queries.drawCensus() < tV.Db.BYTES) return null;
-      const XV = VV.memoryData(VV.scratch(), tV.Db.BYTES, 4, "the draw census");
-      return null === XV ? null : {
-        terrainOpaque: tV.Db.terrainOpaque(XV, 0),
-        terrainTransparent: tV.Db.terrainTransparent(XV, 0),
-        terrainPack: tV.Db.terrainPack(XV, 0),
-        earthSky: tV.Db.earthSky(XV, 0),
-        skyMeshes: tV.Db.skyMeshes(XV, 0),
-        regular: tV.Db.regular(XV, 0),
-        thin: tV.Db.thin(XV, 0),
-        line: tV.Db.line(XV, 0),
-        text: tV.Db.text(XV, 0),
-        particles: tV.Db.particles(XV, 0),
-        terrainParts: tV.Db.terrainParts(XV, 0),
-        terrainCompiling: tV.Db.terrainCompiling(XV, 0),
-        ringCopiesMax: tV.Db.ringCopiesMax(XV, 0),
-        ringBusyWrites: tV.Db.ringBusyWrites(XV, 0),
-        glCalls: tV.Db.glCalls(XV, 0),
-        glDraws: tV.Db.glDraws(XV, 0),
-        glBufferBinds: tV.Db.glBufferBinds(XV, 0),
-        glRangeBinds: tV.Db.glRangeBinds(XV, 0),
-        glAttributes: tV.Db.glAttributes(XV, 0),
-        glUniforms: tV.Db.glUniforms(XV, 0),
-        glBufferWrites: tV.Db.glBufferWrites(XV, 0),
-        glBufferBytes: tV.Db.glBufferBytes(XV, 0),
-        glTextureUploads: tV.Db.glTextureUploads(XV, 0),
-        glTextureBytes: tV.Db.glTextureBytes(XV, 0),
-        glPrograms: tV.Db.glPrograms(XV, 0),
-        glTextureBinds: tV.Db.glTextureBinds(XV, 0)
-      }
-    }
-
-    function IV(VV) {
+    function MU(UU) {
       const {
-        terrainOpaque: XV,
-        terrainTransparent: PV,
-        earthSky: tV,
-        skyMeshes: pV,
-        regular: fV,
-        thin: IV,
-        line: SV,
-        text: gV,
-        particles: jV
-      } = VV;
-      return XV + PV + tV + pV + fV + IV + SV + gV + jV
+        bT: oU
+      } = UU, yU = oU.engine, qU = {
+        width: yU.getRenderWidth(),
+        height: yU.getRenderHeight()
+      };
+      return {
+        canvas: yU.getRenderingCanvas(),
+        maxTextureSize: yU.getCaps().maxTextureSize,
+        YT: () => !UU.xT,
+        resize: (UU, oU) => {
+          yU.setSize(UU, oU)
+        },
+        restoreSize: () => {
+          yU.setSize(qU.width, qU.height), oU.resize()
+        },
+        onFrameDrawn: yU => {
+          const qU = () => {
+            oU.VY && yU()
+          };
+          return UU.on("afterRender", qU), () => {
+            UU.off("afterRender", qU)
+          }
+        }
+      }
     }
+    var ZU = yU(36302);
 
-    function SV() {
-      const VV = (0, pV.g)();
-      return !0 === (null === VV || void 0 === VV ? void 0 : VV.isCoreRunning) ? function(VV) {
-        const XV = fV(VV);
-        if (null === XV) return [];
-        const {
-          terrainOpaque: PV,
-          terrainTransparent: tV,
-          terrainPack: pV,
-          earthSky: SV,
-          skyMeshes: gV,
-          regular: jV,
-          thin: ZV,
-          line: cV,
-          text: bV,
-          particles: kV
-        } = XV;
-        return [{
-          label: "Drawn",
-          value: `${IV(XV)}`
-        }, {
-          label: "Terrain",
-          value: `${PV} opaque / ${tV} transparent (${pV} shader pack)`
-        }, {
-          label: "Meshes / Thin bases",
-          value: `${jV} / ${ZV}`
-        }, {
-          label: "Text / Lines",
-          value: `${bV} / ${cV}`
-        }, {
-          label: "Sky / Particles",
-          value: `${SV+gV} / ${kV}`
-        }]
-      }(VV.api) : []
-    }
-  },
-  44125: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => LV,
-      c: () => bV,
-      f: () => kV
-    });
-    var tV = PV(2318),
-      pV = PV(1462),
-      fV = PV(39051),
-      IV = PV(43923),
-      SV = PV(43928),
-      gV = PV(43942);
-    const jV = new pV.e;
-    let ZV = !1;
+    function nU(UU, oU) {
+      let {
+        width: ZU,
+        height: nU,
+        colouring: TU
+      } = oU;
+      const hU = "normals" === TU,
+        PU = "depth" === TU;
+      return new Promise((oU => {
+        try {
+          const pU = (0, DU.g)();
+          if (pU.bT.wm) return "screenshot" !== UU || null !== TU ? (console.warn("GLB downloads and coloured screenshots need WebGPU off in Graphics settings"), void oU()) : void(0, kU.g)(MU(pU), ZU, nU).finally(oU);
+          const mU = pU.bT.engine,
+            CU = pU.bT.iW(),
+            wU = ZU,
+            KU = nU;
+          Promise.all([Promise.all([yU.e(315), yU.e(316), yU.e(291)]).then((() => yU(66761))), Promise.all([yU.e(290), yU.e(289), yU.e(315), yU.e(316), yU.e(313), yU.e(317), yU.e(320), yU.e(661), yU.e(296)]).then((() => yU(66763))), Promise.all([yU.e(290), yU.e(289), yU.e(315), yU.e(316), yU.e(313), yU.e(323), yU.e(317), yU.e(325), yU.e(298)]).then((() => yU(66768))), yU.e(702).then((() => yU(66772))), Promise.all([yU.e(289), yU.e(285)]).then((() => yU(39972))), yU.e(314).then((() => yU(66775))), yU.e(294).then((() => yU(66781)))]).then((DU => {
+            const {
+              CreateScreenshotUsingRenderTarget: kU
+            } = DU[1], {
+              ShaderMaterial: MU
+            } = DU[2], {
+              ShaderLanguage: ZU
+            } = DU[3], {
+              cp: nU
+            } = DU[4], {
+              registerDevtoolsShader: TU
+            } = DU[6], pU = ZU.GLSL, FU = new Map, eU = CU.meshes.filter((UU => UU.material));
+            let lU = !1,
+              sU = null;
 
-    function cV(VV) {
-      const XV = (0, fV.g)();
-      return null !== XV && +VV === XV.api.localId
-    }
-
-    function bV() {
-      ZV || (ZV = !0, (0, gV.k)(IV.g, (VV => {
-        var XV, PV;
-        const tV = (0, SV.f)(IV.g, VV);
-        if (!(0, SV.c)(tV)) return;
-        const pV = tV;
-        cV(pV.ZV) && kV(pV.cV, {
-          icon: pV.kV,
-          level: pV.TV,
-          displayName: null !== (XV = pV.bV) && void 0 !== XV ? XV : null,
-          durationMs: null !== (PV = pV.LV) && void 0 !== PV ? PV : null
-        })
-      })), (0, gV.k)(IV.H, (VV => {
-        const XV = (0, SV.f)(IV.H, VV);
-        if (!(0, SV.c)(XV)) return;
-        const PV = XV;
-        cV(PV.ZV) && tV.c.remove(PV.cV)
-      })), (0, gV.g)((() => {
-        tV.c.clear()
-      })))
-    }
-
-    function kV(VV, XV) {
-      tV.c.update(VV, XV), jV.forEach((XV => {
-        XV(VV)
+            function rU() {
+              var UU;
+              lU && (lU = !1, (0, qU.f)(CU.meshes, !1)), null === (UU = sU) || void 0 === UU || UU(), sU = null, eU.forEach((UU => {
+                const oU = FU.get(UU);
+                oU && (UU.material = oU)
+              }))
+            }
+            if (hU) {
+              const UU = [],
+                oU = [];
+              eU.forEach((yU => {
+                const qU = yU.name.toLowerCase(),
+                  RU = yU.n_().boundingBox.center,
+                  DU = CU.activeCamera.position.subtract(RU).length();
+                qU.includes("sky") || qU.includes("background") || qU.includes("environment") || DU > 1e3 ? oU.push(yU) : UU.push(yU)
+              })), TU("devtoolsNormal", pU);
+              const yU = new MU("normalMaterial", CU, "devtoolsNormal", {
+                attributes: ["position", "normal"],
+                uniforms: ["worldViewProjection", "world"],
+                shaderLanguage: pU
+              });
+              TU("devtoolsWhite", pU);
+              const qU = new MU("whiteMaterial", CU, "devtoolsWhite", {
+                attributes: ["position"],
+                uniforms: ["worldViewProjection"],
+                shaderLanguage: pU
+              });
+              UU.forEach((UU => {
+                FU.set(UU, UU.material), UU.material = yU
+              })), oU.forEach((UU => {
+                FU.set(UU, UU.material), UU.material = qU
+              }))
+            } else if (PU) {
+              TU("devtoolsDepth", pU);
+              const UU = CU.activeCamera.position;
+              let oU = 0,
+                yU = 1 / 0;
+              eU.forEach((qU => {
+                const RU = qU.name.toLowerCase();
+                if (RU.includes("sky") || RU.includes("background") || RU.includes("environment")) return;
+                const DU = qU.n_().boundingBox.center,
+                  VU = nU.TransformCoordinates(DU, qU.getWorldMatrix()),
+                  kU = UU.subtract(VU).length();
+                kU > 1e3 || (oU = Math.max(oU, kU), yU = Math.min(yU, kU))
+              }));
+              const qU = oU - yU;
+              oU += .1 * qU, yU = Math.max(0, yU - .1 * qU), console.log(`Depth range: min=${yU.toFixed(2)}, max=${oU.toFixed(2)}, range=${qU.toFixed(2)}`), qU < 1 && (oU = yU + 10);
+              const RU = new MU("depthMaterial", CU, "devtoolsDepth", {
+                attributes: ["position"],
+                uniforms: ["worldViewProjection", "world", "cameraPosition", "maxDepth", "minDepth"],
+                shaderLanguage: pU
+              });
+              RU.setVector3("cameraPosition", UU), RU.setFloat("maxDepth", oU), RU.setFloat("minDepth", yU), eU.forEach((UU => {
+                FU.set(UU, UU.material), UU.material = RU
+              }))
+            }
+            if ((0, qU.f)(CU.meshes, !0), lU = !0, "glb" === UU && (sU = (0, RU.c)(CU.meshes)), "screenshot" === UU) {
+              let UU = `bloxd-screenshot-${wU}x${KU}-${Date.now()}.png`;
+              hU ? UU = `bloxd-screenshot-normals-${wU}x${KU}-${Date.now()}.png` : PU && (UU = `bloxd-screenshot-depth-${wU}x${KU}-${Date.now()}.png`), kU(mU, CU.activeCamera, {
+                width: wU,
+                height: KU
+              }, (function(yU) {
+                rU(), fetch(yU).then((function(UU) {
+                  return UU.blob()
+                })).then((function(yU) {
+                  (0, VU.downloadBlob)(yU, UU), oU()
+                })).catch((function(UU) {
+                  console.error("Error processing screenshot:", UU), oU()
+                }))
+              }), "image/png", void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, (function() {
+                console.error("Screenshot timed out"), rU(), oU()
+              }))
+            } else {
+              let UU = "kC";
+              hU ? UU = "scene-normals" : PU && (UU = "scene-depth"), hU || PU ? setTimeout((() => {
+                (async function() {
+                  const {
+                    StandardMaterial: UU
+                  } = await Promise.all([yU.e(290), yU.e(289), yU.e(315), yU.e(316), yU.e(313), yU.e(323), yU.e(322), yU.e(297)]).then((() => yU(43636))), {
+                    Color3: oU
+                  } = await Promise.all([yU.e(290), yU.e(293)]).then((() => yU(40080))), qU = [], RU = [];
+                  if (eU.forEach((UU => {
+                      const oU = UU.name.toLowerCase(),
+                        yU = UU.n_().boundingBox.center,
+                        DU = CU.activeCamera.position.subtract(yU).length();
+                      oU.includes("sky") || oU.includes("background") || oU.includes("environment") || DU > 1e3 ? RU.push(UU) : qU.push(UU)
+                    })), hU) qU.forEach(((yU, qU) => {
+                    const RU = yU.getVerticesData("normal");
+                    if (RU) {
+                      const DU = [];
+                      for (let UU = 0; UU < RU.length; UU += 3) {
+                        const oU = Math.abs(RU[UU]),
+                          yU = Math.abs(RU[UU + 1]),
+                          qU = Math.abs(RU[UU + 2]);
+                        DU.push(oU, yU, qU, 1)
+                      }
+                      yU.setVerticesData("color", DU);
+                      const VU = new UU(`vertexColorMat_${qU}`, CU);
+                      VU.disableLighting = !0, VU.emissiveColor = new oU(1, 1, 1), VU.specularColor = new oU(0, 0, 0), yU.material = VU
+                    }
+                  })), RU.forEach(((yU, qU) => {
+                    const RU = yU.getVerticesData("position");
+                    if (RU) {
+                      const DU = [],
+                        VU = RU.length / 3;
+                      for (let UU = 0; UU < VU; UU++) DU.push(1, 1, 1, 1);
+                      yU.setVerticesData("color", DU);
+                      const kU = new UU(`whiteMat_${qU}`, CU);
+                      kU.disableLighting = !0, kU.emissiveColor = new oU(1, 1, 1), kU.specularColor = new oU(0, 0, 0), yU.material = kU
+                    }
+                  }));
+                  else if (PU) {
+                    const yU = CU.activeCamera.position;
+                    let RU = 0,
+                      DU = 1 / 0;
+                    qU.forEach((UU => {
+                      const oU = UU.n_().boundingBox.center,
+                        qU = nU.TransformCoordinates(oU, UU.getWorldMatrix()),
+                        VU = yU.subtract(qU).length();
+                      RU = Math.max(RU, VU), DU = Math.min(DU, VU)
+                    }));
+                    const VU = RU - DU;
+                    RU += .1 * VU, DU = Math.max(0, DU - .1 * VU), VU < 1 && (RU = DU + 10), eU.forEach(((qU, VU) => {
+                      const kU = qU.name.toLowerCase(),
+                        MU = qU.n_().boundingBox.center,
+                        ZU = nU.TransformCoordinates(MU, qU.getWorldMatrix()),
+                        TU = yU.subtract(ZU).length();
+                      if (!(kU.includes("sky") || kU.includes("background") || kU.includes("environment") || TU > 1e3)) {
+                        const yU = 1 - Math.min(Math.max((TU - DU) / (RU - DU), 0), 1),
+                          kU = new UU(`depthMat_${VU}`, CU);
+                        kU.diffuseColor = new oU(yU, yU, yU), kU.specularColor = new oU(0, 0, 0), qU.material = kU
+                      }
+                    }))
+                  }
+                })().then((() => Promise.all([yU.e(290), yU.e(289), yU.e(315), yU.e(316), yU.e(313), yU.e(323), yU.e(317), yU.e(322), yU.e(320), yU.e(312), yU.e(325), yU.e(338), yU.e(661), yU.e(302), yU.e(324), yU.e(288)]).then((() => yU(66783))))).then((oU => oU.GLTF2Export.GLBAsync(CU, UU))).then((UU => {
+                  rU(), UU.downloadFiles(), oU()
+                })).catch((UU => {
+                  console.error("Error exporting GLB:", UU), rU(), oU()
+                }))
+              }), 100) : Promise.all([yU.e(290), yU.e(289), yU.e(315), yU.e(316), yU.e(313), yU.e(323), yU.e(317), yU.e(322), yU.e(320), yU.e(312), yU.e(325), yU.e(338), yU.e(661), yU.e(302), yU.e(324), yU.e(288)]).then((() => yU(66783))).then((yU => {
+                yU.GLTF2Export.GLBAsync(CU, UU).then((UU => {
+                  rU(), UU.downloadFiles(), oU()
+                })).catch((UU => {
+                  console.error("Error exporting GLB:", UU), rU(), oU()
+                }))
+              })).catch((UU => {
+                console.error("Error importing serializers:", UU), rU(), oU()
+              }))
+            }
+          })).catch((UU => {
+            console.error("Error downloading the scene:", UU), oU()
+          }))
+        } catch (pU) {
+          console.error("Error taking screenshot:", pU), oU()
+        }
       }))
     }
-    const LV = {
-      localEffectUpdated: {
-        watch: VV => jV.add(VV)
+    const TU = new class {
+      constructor() {
+        this.tools = ZU.ALL_DEV_TOOLS
+      }
+      downloadScene(UU, oU) {
+        return nU(UU, oU)
+      }
+      async setAmbientLightIntensity(UU) {
+        const {
+          Color3: oU
+        } = await Promise.all([yU.e(290), yU.e(293)]).then((() => yU(40080)));
+        (0, DU.g)().bT.iW().ambientColor = oU.FromArray([UU, UU, UU])
+      }
+      capturePhoto(UU, oU, yU) {
+        return function(UU, oU, yU, qU) {
+          return (0, kU.d)(MU(UU), oU, yU, qU)
+        }((0, DU.g)(), UU, oU, yU)
+      }
+      snapshotNextFrame() {
+        return (0, kU.h)(MU((0, DU.g)()))
       }
     }
   },
-  44133: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => ZV
+  44177: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => kU,
+      g: () => ZU,
+      h: () => MU
     });
-    var tV = PV(6234),
-      pV = PV(6229),
-      fV = PV(43931),
-      IV = PV(43942);
-    const SV = new Set(tV.S),
-      gV = tV.S.map((VV => (new TextEncoder).encode(VV))),
-      jV = new Map;
+    var qU = yU(2111);
+    const RU = 33177600,
+      DU = 3e4;
+    let VU = !1;
 
-    function ZV(VV, XV) {
-      var PV;
-      return null === (PV = jV.get(VV)) || void 0 === PV ? void 0 : PV[XV]
-    }(0, IV.k)(tV.wc.NewOtherEntitySettings, (VV => {
-      VV.payloadKind === pV.yc.Msgpack && gV.some((XV => function(VV, XV) {
-        const PV = XV[0];
-        for (let tV = VV.indexOf(PV); - 1 !== tV && tV + XV.length <= VV.length; tV = VV.indexOf(PV, tV + 1)) {
-          let PV = 1;
-          for (; PV < XV.length && VV[tV + PV] === XV[PV];) PV++;
-          if (PV === XV.length) return !0
-        }
-        return !1
-      }(VV.payload, XV))) && function(VV) {
-        if (null === VV || "object" !== typeof VV || null === VV.settings || "object" !== typeof VV.settings) return;
-        const XV = String(VV.eId),
-          PV = VV.settings;
-        let tV = jV.get(XV);
-        for (const pV in PV) {
-          if (!SV.has(pV)) continue;
-          const VV = PV[pV];
-          null === VV || void 0 === VV ? tV && delete tV[pV] : (tV ??= {}, tV[pV] = VV)
-        }
-        tV && jV.set(XV, tV)
-      }((0, fV.e)(VV.payload))
-    })), (0, IV.g)((() => {
-      jV.clear()
-    }))
-  },
-  44118: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => kV,
-      e: () => jV,
-      i: () => cV
-    });
-    var tV = PV(41963),
-      pV = PV(2305),
-      fV = PV(1462),
-      IV = PV(43923),
-      SV = PV(43928),
-      gV = PV(43942);
-    const jV = new tV.e;
-    let ZV = {};
-
-    function cV(VV) {
-      return ZV[VV]
-    }
-    const bV = new fV.e;
-
-    function kV(VV) {
-      return bV.add(VV)
-    }
-
-    function LV(VV) {
-      bV.callEach(VV, "a roster listener")
-    }(0, gV.k)(IV.U, (VV => {
-      const XV = (0, SV.f)(IV.U, VV);
-      if (void 0 === XV) return;
-      const PV = XV.eV.some((VV => {
-          let {
-            sV: XV,
-            YV: PV
-          } = VV;
-          return null !== PV && jV.has(XV) && jV.getName(XV) !== PV
-        })),
-        {
-          added: tV,
-          removed: fV,
-          settingChanges: gV
-        } = jV.apply(XV),
-        ZV = new Set;
-      for (const pV of gV)
-        for (const VV in pV.settings) ZV.add(VV);
-      const cV = PV || tV.length > 0 || fV.length > 0;
-      (cV || ZV.has("hideNameSeed")) && function() {
-        const VV = new Map;
-        for (const XV of jV.ids()) {
-          const PV = jV.getName(XV),
-            tV = jV.getSetting(XV, "hideNameSeed");
-          void 0 !== PV && void 0 !== tV && null !== tV && VV.set(PV, tV)
-        }
-        pV.d.replaceAll(VV)
-      }(), LV({
-        kind: "roster",
-        members: cV,
-        settings: ZV
-      })
-    })), (0, gV.k)(IV.F, (VV => {
-      const XV = (0, SV.f)(IV.F, VV);
-      if (void 0 !== XV) {
-        for (const {
-            df: VV,
-            af: PV,
-            zf: tV
+    function kU(UU, oU, yU) {
+      let qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+      const {
+        scale: kU = 1,
+        type: MU = "image/png",
+        quality: ZU
+      } = qU;
+      return UU.YT() ? VU ? Promise.reject(new Error("A screenshot is already being taken")) : (VU = !0, new Promise(((qU, nU) => {
+        let TU, hU = 2,
+          PU = null;
+        const pU = () => {
+          var oU;
+          VU = !1, null === (oU = PU) || void 0 === oU || oU(), clearTimeout(TU);
+          try {
+            UU.restoreSize()
+          } catch (yU) {
+            console.error("A screenshot couldn't size the canvas back", yU)
           }
-          of XV) ZV[VV] = {
-          ...ZV[VV],
-          [PV]: tV
         };
-        LV({
-          kind: "cosmetics",
-          updates: XV
-        })
-      }
-    })), (0, gV.g)((() => {
-      jV.clear(), ZV = {}, pV.d.clear(), LV({
-        kind: "reset"
-      })
-    })), (0, gV.h)((() => {
-      jV.clear(), LV({
-        kind: "reset"
-      })
-    }))
-  },
-  44140: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => KV,
-      f: () => wV,
-      j: () => aV,
-      k: () => iV
-    });
-    var tV = PV(1427),
-      pV = PV(670),
-      fV = PV(112),
-      IV = PV(6234),
-      SV = PV(43896),
-      gV = PV(43918),
-      jV = PV(39051),
-      ZV = PV(44133),
-      cV = PV(44118),
-      bV = PV(43928),
-      kV = PV(43942);
-
-    function LV(VV) {
-      let {
-        deadEId: XV,
-        killerEId: PV,
-        killerLifeformType: tV,
-        withItem: pV,
-        killstreak: fV
-      } = VV;
-      return {
-        killer: YV({
-          eId: PV,
-          lifeformType: tV
-        }),
-        victim: YV({
-          eId: XV
-        }),
-        withItem: pV,
-        killstreak: fV
-      }
-    }
-
-    function TV(VV) {
-      let {
-        killer: XV,
-        victim: PV,
-        withItem: tV
-      } = VV;
-      return {
-        killer: YV(XV),
-        victim: YV(PV),
-        withItem: tV,
-        killstreak: 0
-      }
-    }
-
-    function wV(VV) {
-      EV && FV((() => "killed" === VV.kind ? LV(VV.body) : TV(VV.body)))
-    }
-    const nV = "#2727f1",
-      eV = "#912c2c";
-
-    function sV(VV, XV) {
-      var PV;
-      return cV.e.has(VV) ? null === (PV = cV.e.getSettings(VV)) || void 0 === PV ? void 0 : PV[XV] : (0, ZV.e)(VV, XV)
-    }
-
-    function YV(VV) {
-      var XV, PV, IV, SV, ZV;
-      let {
-        eId: bV,
-        name: kV,
-        colour: LV,
-        lifeformType: TV
-      } = VV;
-      if (void 0 === bV || null === bV || "" === bV) {
-        const VV = kV || null;
-        return {
-          id: null,
-          shownName: VV,
-          lifeformType: null === VV && null !== TV && void 0 !== TV ? TV : null,
-          colour: LV || null,
-          local: !1,
-          realName: null
+        TU = setTimeout((() => {
+          pU(), nU(new Error("No frame was drawn to capture"))
+        }), DU);
+        try {
+          const qU = function(UU, oU, yU) {
+            const qU = Math.max(1, UU),
+              DU = Math.max(1, oU),
+              VU = Math.min(1, yU / Math.max(qU, DU), Math.sqrt(RU / (qU * DU)));
+            return {
+              width: Math.max(1, Math.floor(qU * VU)),
+              height: Math.max(1, Math.floor(DU * VU))
+            }
+          }(oU, yU, UU.maxTextureSize);
+          UU.resize(qU.width, qU.height, kU * qU.width / Math.max(1, oU))
+        } catch (mU) {
+          return pU(), void nU(mU)
         }
-      }
-      const wV = String(bV),
-        YV = null === (XV = (0, jV.g)()) || void 0 === XV ? void 0 : XV.api,
-        UV = void 0 !== YV && String(YV.localId) === wV,
-        CV = null !== (PV = cV.e.getName(wV)) && void 0 !== PV ? PV : null,
-        lV = null !== (IV = sV(wV, "hideNameSeed")) && void 0 !== IV ? IV : null;
-      let EV = null === CV ? null : (0, tV.c)(CV, !fV.featureFlags.canSeeRealPlayerNames, lV) || null,
-        OV = null;
-      if (null === EV && void 0 !== YV) {
-        const VV = YV.getEntityType(wV);
-        "Player" !== VV && (EV = (0, gV.k)(YV, +wV) || null), OV = pV.o.includes(VV) ? VV : null
-      }
-      return {
-        id: wV,
-        shownName: EV,
-        lifeformType: null === EV && null !== (SV = null !== (ZV = OV) && void 0 !== ZV ? ZV : TV) && void 0 !== SV ? SV : null,
-        colour: LV || sV(wV, "killfeedColour") || (UV ? nV : eV),
-        local: UV,
-        realName: CV
-      }
+        PU = UU.onFrameDrawn((() => {
+          if (hU--, hU > 0) return;
+          const {
+            canvas: oU
+          } = UU, yU = {
+            width: oU.width,
+            height: oU.height
+          };
+          try {
+            "toBlob" in oU ? oU.toBlob((UU => {
+              UU ? qU({
+                blob: UU,
+                ...yU
+              }) : nU(new Error("The canvas gave no image"))
+            }), MU, ZU) : oU.convertToBlob({
+              type: MU,
+              quality: ZU
+            }).then((UU => {
+              qU({
+                blob: UU,
+                ...yU
+              })
+            }), nU)
+          } catch (mU) {
+            nU(mU)
+          } finally {
+            pU()
+          }
+        }))
+      }))) : Promise.reject(new Error("Screenshots need a game to be running"))
     }
-    const UV = 32;
-    let CV = [],
-      lV = null,
-      EV = !1,
-      OV = !1;
 
-    function FV(VV) {
-      null === lV ? (CV.length === UV && CV.shift(), CV.push(VV)) : lV(VV())
+    function MU(UU) {
+      return UU.YT() ? new Promise(((oU, yU) => {
+        let qU;
+        const RU = UU.onFrameDrawn((() => {
+          RU(), clearTimeout(qU), createImageBitmap(UU.canvas).then(oU, yU)
+        }));
+        qU = setTimeout((() => {
+          RU(), yU(new Error("No frame was drawn to take"))
+        }), DU)
+      })) : Promise.reject(new Error("No game is drawing"))
+    }
+    async function ZU(UU, oU, yU) {
+      try {
+        const RU = await kU(UU, oU, yU);
+        (0, qU.d)(RU.blob, `bloxd-screenshot-${RU.width}x${RU.height}-${Date.now()}.png`)
+      } catch (RU) {
+        console.error("Error taking screenshot:", RU)
+      }
+    }
+  },
+  40350: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => ZU,
+      f: () => kU,
+      h: () => VU
+    });
+    var qU = yU(40345),
+      RU = yU(40356);
+    let DU = 0;
+
+    function VU(UU, oU) {
+      const yU = UU;
+      yU._noaFaceGroups = null !== oU && void 0 !== oU ? oU : null, yU._noaFaceEpoch = -1, yU._noaFaceMask = -1, yU._noaFaceCount = -1, yU._noaFaceMaterial = null;
+      const qU = UU.ZY;
+      qU && 1 === qU.length && (qU[0].indexStart = 0, qU[0].indexCount = UU.getTotalIndices())
     }
 
-    function KV() {
-      OV || (OV = !0, (0, kV.k)(IV.wc.PlayerKilled, (VV => {
-        const XV = (0, bV.j)(VV);
-        (0, bV.c)(XV) && FV((() => LV(XV)))
-      })), (0, kV.k)(IV.wc.CustomKillfeed, (VV => {
-        const XV = (0, bV.j)(VV);
-        (0, bV.c)(XV) && (0, bV.c)(XV.killer) && (0, bV.c)(XV.victim) && FV((() => TV(XV)))
-      })), (0, kV.g)((() => {
-        CV = []
-      })))
+    function kU(UU, oU) {
+      if (oU) {
+        DU++;
+        for (const oU of UU) {
+          const UU = oU._noaFaceGroups;
+          UU && VU(oU, UU)
+        }
+      } else DU = Math.max(0, DU - 1)
     }
-    const rV = Object.freeze([0, 0, 0]),
-      WV = [0, 0, 0],
-      dV = [0, 0, 0],
-      aV = {
-        kill: {
-          watch(VV) {
-            if (EV = !0, 0 === CV.length) return lV = VV, () => {
-              EV = !1, lV = null
-            };
-            const XV = setTimeout((() => {
-              const XV = CV;
-              CV = [], lV = VV;
-              for (const tV of XV) try {
-                VV(tV())
-              } catch (PV) {
-                console.error("[bloxd-wasm-client] a kept kill couldn't be handed on", PV)
-              }
-            }), 0);
-            return () => {
-              clearTimeout(XV), EV = !1, lV = null
+
+    function MU(UU, oU, yU) {
+      let RU = -1,
+        DU = 0;
+      for (let VU = 0; VU < qU.f; VU++) {
+        const yU = UU[VU],
+          kU = UU[VU + 1];
+        kU > yU && oU & 1 << qU.b[VU] && (RU < 0 && (RU = yU), DU = kU)
+      }
+      return RU < 0 ? (yU[0] = 0, yU[1] = 0, 0) : (yU[0] = RU, yU[1] = DU - RU, DU - RU)
+    }
+    class ZU {
+      constructor(UU, oU) {
+        this.rT = UU, this.engine = oU, this.epoch = 0, this.eyeX = NaN, this.eyeY = NaN, this.eyeZ = NaN, this.focalPx = NaN, this.culling = !1, this.range = new Int32Array(2)
+      }
+      apply(UU, oU) {
+        if (!oU) return;
+        const yU = oU.getProjectionMatrix().m,
+          VU = 0 === DU && 0 === yU[15],
+          kU = oU.globalPosition,
+          {
+            engine: ZU
+          } = this,
+          nU = VU ? (0, RU.c)(yU, ZU.getRenderWidth(), ZU.getRenderHeight()) : 0;
+        kU.x === this.eyeX && kU.y === this.eyeY && kU.z === this.eyeZ && nU === this.focalPx && VU === this.culling || (this.epoch++, this.eyeX = kU.x, this.eyeY = kU.y, this.eyeZ = kU.z, this.focalPx = nU, this.culling = VU);
+        const {
+          epoch: TU,
+          range: hU
+        } = this, PU = this.rT / 2, pU = PU * Math.sqrt(3), mU = UU.data, CU = UU.length;
+        let wU = 0;
+        for (let DU = 0; DU < CU; DU++) {
+          const UU = mU[DU],
+            oU = UU._noaFaceGroups;
+          if (oU && (UU._noaFaceEpoch !== TU || UU._noaFaceMaterial !== UU.material)) {
+            UU._noaFaceEpoch = TU, UU._noaFaceMaterial = UU.material;
+            const yU = UU.ZY,
+              DU = yU && 1 === yU.length ? yU[0] : null;
+            let ZU = -1;
+            if (VU && DU && (0, qU.s)(UU.material)) {
+              const yU = UU.position,
+                qU = kU.x - yU.x,
+                DU = kU.y - yU.y,
+                VU = kU.z - yU.z,
+                MU = qU - PU,
+                TU = DU - PU,
+                hU = VU - PU,
+                mU = Math.sqrt(MU * MU + TU * TU + hU * hU) + pU;
+              ZU = (0, RU.k)(oU, qU, DU, VU, (0, RU.e)(mU, nU))
+            }
+            if (DU && ZU !== UU._noaFaceMask) {
+              UU._noaFaceMask = ZU;
+              let yU = 0,
+                RU = oU[qU.f]; - 1 !== ZU && (RU = MU(oU, ZU, hU), yU = hU[0]), UU._noaFaceCount = RU, DU.indexStart = 6 * yU, DU.indexCount = 6 * RU, DU.setBoundingInfo(UU.n_())
             }
           }
+          oU && 0 === UU._noaFaceCount || (mU[wU++] = UU)
         }
-      },
-      iV = {
-        localPos() {
-          const VV = (0, jV.g)();
-          if (null === VV) return rV;
-          const XV = VV.api.apiView;
-          for (let PV = 0; PV < 3; PV++) WV[PV] = SV.x.localPos(XV, 0, PV);
-          return WV
-        },
-        targetedBlockPos() {
-          const VV = (0, jV.g)();
-          if (null === VV || SV.x.targetBlockId(VV.api.apiView, 0) === SV.$c) return null;
-          for (let XV = 0; XV < 3; XV++) dV[XV] = SV.x.targetBlock(VV.api.apiView, 0, XV);
-          return dV
-        }
+        UU.length = wU
       }
+    }
   },
-  41963: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => tV
+  40334: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => MU,
+      f: () => kU
     });
-    class tV {
-      constructor() {
-        this.members = new Map
+    const qU = new WeakSet;
+    let RU = 0;
+    const DU = new Set;
+
+    function VU(UU, oU) {
+      UU._data = oU
+    }
+
+    function kU(UU) {
+      var oU, yU;
+      (null !== (oU = null === (yU = UU.getBuffer()) || void 0 === yU ? void 0 : yU.capacity) && void 0 !== oU ? oU : 0) > 0 && (qU.add(UU), 0 === RU ? VU(UU, null) : DU.add(UU))
+    }
+
+    function MU(UU) {
+      RU++;
+      for (const yU of function(UU) {
+          const oU = new Set;
+          for (const RU of UU) {
+            const UU = RU.geometry;
+            for (const RU of Object.values(null !== (yU = null === UU || void 0 === UU ? void 0 : UU.getVertexBuffers()) && void 0 !== yU ? yU : {})) {
+              var yU;
+              const UU = RU.getWrapperBuffer();
+              qU.has(UU) && oU.add(UU)
+            }
+          }
+          return oU
+        }(UU)) yU.getData() || ZU(yU), DU.add(yU);
+      let oU = !0;
+      return () => {
+        if (oU && (oU = !1, RU--, 0 === RU)) {
+          for (const UU of DU) VU(UU, null);
+          DU.clear()
+        }
       }
-      apply(VV) {
-        const XV = {
-          added: [],
-          removed: [],
-          settingChanges: []
-        };
-        for (const tV of VV.eV) {
-          let VV = this.members.get(tV.sV);
-          if (VV || (VV = {
-              name: null,
-              settings: {}
-            }, this.members.set(tV.sV, VV), XV.added.push(tV.sV)), null !== tV.YV && (VV.name = tV.YV), null !== tV.CV || tV.lV.length > 0) {
-            const PV = null === tV.CV ? {} : JSON.parse(tV.CV);
-            Object.assign(VV.settings, PV);
-            for (const XV of tV.lV) delete VV.settings[XV], PV[XV] = void 0;
-            XV.settingChanges.push({
-              playerId: tV.sV,
-              settings: PV
+    }
+
+    function ZU(UU) {
+      const oU = UU.getBuffer();
+      if (!oU || !(oU.capacity > 0)) return;
+      const yU = UU._engine,
+        qU = new Uint8Array(oU.capacity);
+      yU.bindArrayBuffer(oU), yU._gl.getBufferSubData(yU._gl.ARRAY_BUFFER, 0, qU), yU._resetVertexBufferBinding(), VU(UU, qU)
+    }
+  },
+  40345: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => VU,
+      f: () => DU,
+      i: () => MU,
+      k: () => qU,
+      n: () => kU,
+      q: () => RU,
+      s: () => ZU
+    });
+    const qU = 6,
+      RU = [0, 2, 4, 1, 3, 5, 0, 2],
+      DU = 6,
+      VU = [1, 0, 3, 2, 5, 4];
+    for (let nU = DU; nU < RU.length; nU++)
+      if (RU[nU] !== RU[nU - DU]) throw new Error("FACE_LAYOUT must repeat a prefix of its base groups");
+    const kU = RU.length + 1,
+      MU = (() => {
+        const UU = [];
+        for (let oU = 0; oU < DU; oU++) UU[RU[oU]] = oU;
+        return UU
+      })();
+
+    function ZU(UU) {
+      return !!UU && UU.backFaceCulling && (0 === UU.transparencyMode || 1 === UU.transparencyMode)
+    }
+  },
+  40356: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => kU,
+      e: () => MU,
+      h: () => nU,
+      k: () => ZU,
+      l: () => pU
+    });
+    var qU = yU(40345);
+    const RU = 1 / 16,
+      DU = 1 / 64,
+      VU = 2048;
+    qU.k;
+
+    function kU(UU, oU, yU) {
+      return Math.min(Math.abs(UU[0] * oU), Math.abs(UU[5] * yU)) / 2
+    }
+
+    function MU(UU, oU) {
+      return RU + DU * UU * UU / oU
+    }
+
+    function ZU(UU, oU, yU, RU, DU) {
+      const VU = qU.n;
+      return nU(UU[VU], UU[VU + 1], UU[VU + 2], UU[VU + 3], UU[VU + 4], UU[VU + 5], oU, yU, RU, DU)
+    }
+
+    function nU(UU, oU, yU, qU, RU, DU, VU, kU, MU, ZU) {
+      return (VU <= UU - ZU ? 0 : 1) | (VU >= oU + ZU ? 0 : 2) | (kU <= yU - ZU ? 0 : 4) | (kU >= qU + ZU ? 0 : 8) | (MU <= RU - ZU ? 0 : 16) | (MU >= DU + ZU ? 0 : 32)
+    }
+    const TU = (() => {
+        const UU = [];
+        for (let oU = 0; oU < qU.q.length; oU++) {
+          let yU = 0;
+          for (let RU = oU + 1; RU <= qU.q.length; RU++) {
+            const DU = 1 << qU.q[RU - 1];
+            if (yU & DU) break;
+            yU |= DU, UU.push({
+              start: oU,
+              end: RU,
+              eD: yU
             })
           }
         }
-        for (const tV of VV.EV) {
-          const VV = this.members.get(tV);
-          var PV;
-          if (VV) this.members.delete(tV), XV.removed.push({
-            playerId: tV,
-            name: null !== (PV = VV.name) && void 0 !== PV ? PV : void 0
-          })
-        }
-        return XV
+        return UU
+      })(),
+      hU = [];
+
+    function PU(UU, oU) {
+      const yU = qU.i[oU];
+      return UU[yU + 1] - UU[yU]
+    }
+
+    function pU(UU, oU, yU) {
+      let RU = 0;
+      for (let VU = 0; VU < qU.k; VU++) PU(UU, VU) > 0 && (RU |= 1 << VU);
+      if (0 === (oU &= RU)) return 0;
+      if (oU === RU) return yU[0] = 0, yU[1] = UU[qU.f], 1;
+      let DU = null,
+        kU = 1 / 0;
+      for (const ZU of function(UU) {
+          let oU = hU[UU];
+          if (oU) return oU;
+          const yU = new Map,
+            qU = (UU, oU) => {
+              const qU = 4 * UU + oU.length / 2;
+              yU.has(qU) || yU.set(qU, {
+                eD: UU,
+                windows: oU
+              })
+            };
+          for (const DU of TU)
+            if ((DU.eD & UU) === UU && qU(DU.eD, [DU.start, DU.end]), 0 !== (DU.eD & UU))
+              for (const oU of TU) oU.start < DU.end || 0 !== (DU.eD & oU.eD) || 0 === (oU.eD & UU) || ((DU.eD | oU.eD) & UU) !== UU || qU(DU.eD | oU.eD, [DU.start, DU.end, oU.start, oU.end]);
+          const RU = [...yU.values()];
+          return oU = RU.filter((UU => !RU.some((oU => oU !== UU && (oU.eD & UU.eD) === oU.eD && oU.windows.length <= UU.windows.length)))), hU[UU] = oU, oU
+        }(oU)) {
+        let yU = (ZU.windows.length / 2 - 1) * VU;
+        const MU = ZU.eD & ~oU & RU;
+        for (let oU = 0; oU < qU.k; oU++) MU & 1 << oU && (yU += PU(UU, oU));
+        yU < kU && (DU = ZU, kU = yU)
       }
-      has(VV) {
-        return this.members.has(VV)
+      const MU = DU.windows;
+      for (let qU = 0; qU < MU.length; qU += 2) {
+        const oU = UU[MU[qU]];
+        yU[qU] = oU, yU[qU + 1] = UU[MU[qU + 1]] - oU
       }
-      ids() {
-        return [...this.members.keys()]
-      }
-      getName(VV) {
-        var XV, PV;
-        return null !== (XV = null === (PV = this.members.get(VV)) || void 0 === PV ? void 0 : PV.name) && void 0 !== XV ? XV : void 0
-      }
-      getSettings(VV) {
-        var XV;
-        return null === (XV = this.members.get(VV)) || void 0 === XV ? void 0 : XV.settings
-      }
-      getSetting(VV, XV) {
-        var PV;
-        return null === (PV = this.members.get(VV)) || void 0 === PV ? void 0 : PV.settings[XV]
-      }
-      clear() {
-        this.members.clear()
-      }
+      return MU.length / 2
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

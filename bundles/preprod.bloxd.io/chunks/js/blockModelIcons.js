@@ -1,336 +1,336 @@
 export const id = 4;
 export const ids = [4];
 export const modules = {
-  39301: (VV, XV, PV) => {
-    var tV = {
-      "./67 Statue.json": [53351, 326],
-      "./A Doe Through The Green.json": [53357, 327],
-      "./Artisan Bench.json": [53364, 328],
-      "./Aspen Door.json": [53369, 329],
-      "./Aspen Item Pedestal.json": [53372, 330],
-      "./Aspen Ladder.json": [53379, 331],
-      "./Aspen Trapdoor.json": [53388, 332],
-      "./Auto Miner.json": [53391, 333],
-      "./Bebek Bebek Bebek Statue.json": [53397, 334],
-      "./Bin.json": [53401, 335],
-      "./Black Banner.json": [53408, 336],
-      "./Black Bed.json": [53416, 337],
-      "./Black Carpet.json": [53423, 338],
-      "./Black Directional Arrow.json": [53426, 339],
-      "./Black Strongbed.json": [53435, 340],
-      "./Black Torch.json": [53438, 341],
-      "./Black Wave.json": [53445, 342],
-      "./Blue Banner.json": [53451, 343],
-      "./Blue Bed.json": [53458, 344],
-      "./Blue Carpet.json": [53462, 345],
-      "./Blue Directional Arrow.json": [53470, 346],
-      "./Blue Present.json": [53473, 347],
-      "./Blue Strongbed.json": [53481, 348],
-      "./Blue Torch.json": [53483, 349],
-      "./Blue Wave.json": [53492, 350],
-      "./Board.json": [53495, 351],
-      "./Bobino Musculino Statue.json": [53499, 352],
-      "./Bobzilla Statue.json": [53501, 353],
-      "./Boiling Pot.json": [53507, 354],
-      "./Bone Antlers.json": [53511, 355],
-      "./Brown Banner.json": [53515, 356],
-      "./Brown Bed.json": [53520, 357],
-      "./Brown Carpet.json": [53523, 358],
-      "./Brown Directional Arrow.json": [53530, 359],
-      "./Brown Strongbed.json": [53532, 360],
-      "./Brown Torch.json": [53536, 361],
-      "./Brown Wave.json": [53543, 362],
-      "./Brra Brra Pachim Statue.json": [53546, 363],
-      "./Cannon.json": [53551, 364],
-      "./Capitano Explovissimo Statue.json": [53555, 365],
-      "./Cappuccino Ninjino Statue.json": [53563, 366],
-      "./Cedar Door.json": [53566, 367],
-      "./Cedar Item Pedestal.json": [53571, 368],
-      "./Cedar Ladder.json": [53574, 369],
-      "./Cedar Trapdoor.json": [53579, 370],
-      "./Cherry Door.json": [53588, 371],
-      "./Cherry Item Pedestal.json": [53597, 372],
-      "./Cherry Ladder.json": [53601, 373],
-      "./Cherry Trapdoor.json": [53604, 374],
-      "./Chili Pepper Plant.json": [53608, 375],
-      "./Chili Pepper Plant_stage1.json": [53610, 376],
-      "./Chili Pepper Plant_stage2.json": [53616, 377],
-      "./Chili Pepper Plant_stage3.json": [53620, 378],
-      "./Chili Pepper Plant_stage4.json": [53626, 379],
-      "./Chili Pepper Plant_stage5.json": [53634, 380],
-      "./Chimpanzano Bananano Statue.json": [53643, 381],
-      "./Chopping Board.json": [53647, 382],
-      "./Coloured Wheel.json": [53656, 383],
-      "./Coolant Pipe.json": [53661, 384],
-      "./Crystal.json": [53664, 385],
-      "./Cyan Banner.json": [53669, 386],
-      "./Cyan Bed.json": [53678, 387],
-      "./Cyan Carpet.json": [53685, 388],
-      "./Cyan Directional Arrow.json": [53693, 389],
-      "./Cyan Strongbed.json": [53701, 390],
-      "./Cyan Torch.json": [53710, 391],
-      "./Cyan Wave.json": [53716, 392],
-      "./Dangling Rope.json": [53724, 393],
-      "./Dangling Vine.json": [53730, 394],
-      "./Diamond Enchanting Table.json": [53735, 395],
-      "./Diamond Spikes.json": [53743, 396],
-      "./Diamond Trophy.json": [53750, 397],
-      "./Draugr Banner.json": [53756, 398],
-      "./Dreaming Canine.json": [53761, 399],
-      "./Duo Blocchino Statue.json": [53764, 400],
-      "./Extractor Pipe.json": [53771, 401],
-      "./Fat Brown Mushroom.json": [53779, 402],
-      "./Fat Red Mushroom.json": [53787, 403],
-      "./Filter Pipe.json": [53794, 404],
-      "./Fluid Pipe.json": [53803, 405],
-      "./Football.json": [53807, 406],
-      "./Frying Pan.json": [53812, 407],
-      "./Furnace.json": [53814, 408],
-      "./Glowing Mushroom.json": [53821, 409],
-      "./Gold Antlers.json": [53827, 410],
-      "./Gold Enchanting Table.json": [53832, 411],
-      "./Gold Spikes.json": [53834, 412],
-      "./Gold Trophy.json": [53838, 413],
-      "./Grant Wool.json": [53847, 414],
-      "./Gray Banner.json": [53849, 415],
-      "./Gray Bed.json": [53857, 416],
-      "./Gray Carpet.json": [53859, 417],
-      "./Gray Strongbed.json": [53865, 418],
-      "./Gray Torch.json": [53868, 419],
-      "./Green Banner.json": [53875, 420],
-      "./Green Bed.json": [53877, 421],
-      "./Green Carpet.json": [53882, 422],
-      "./Green Directional Arrow.json": [53884, 423],
-      "./Green Present.json": [53891, 424],
-      "./Green Strongbed.json": [53899, 425],
-      "./Green Torch.json": [53908, 426],
-      "./Green Wave.json": [53911, 427],
-      "./Grey Directional Arrow.json": [53919, 428],
-      "./Grey Wave.json": [53927, 429],
-      "./Hob Boiling.json": [53936, 430],
-      "./Hob Frying.json": [53943, 431],
-      "./Hump Day.json": [53949, 432],
-      "./Il Wizardini Del Porko Statue.json": [53957, 433],
-      "./Iron Enchanting Table.json": [53964, 434],
-      "./Iron Ladder.json": [53969, 435],
-      "./Iron Spikes.json": [53976, 436],
-      "./Iron Trophy.json": [53984, 437],
-      "./Job Application Statue.json": [53993, 438],
-      "./John Beef Statue.json": [54001, 439],
-      "./Jump Pad.json": [54005, 440],
-      "./Jungle Door.json": [54013, 441],
-      "./Jungle Item Pedestal.json": [54015, 442],
-      "./Jungle Ladder.json": [54024, 443],
-      "./Jungle Trapdoor.json": [54029, 444],
-      "./Kill Spikes.json": [54038, 445],
-      "./Kitchen Worktop.json": [54045, 446],
-      "./Landing Pad.json": [54053, 447],
-      "./Lantern.json": [54062, 448],
-      "./Leaf Bed.json": [54067, 449],
-      "./Light Blue Banner.json": [54075, 450],
-      "./Light Blue Bed.json": [54080, 451],
-      "./Light Blue Carpet.json": [54082, 452],
-      "./Light Blue Directional Arrow.json": [54090, 453],
-      "./Light Blue Strongbed.json": [54098, 454],
-      "./Light Blue Torch.json": [54105, 455],
-      "./Light Blue Wave.json": [54110, 456],
-      "./Light Gray Banner.json": [54119, 457],
-      "./Light Gray Bed.json": [54125, 458],
-      "./Light Gray Carpet.json": [54133, 459],
-      "./Light Gray Strongbed.json": [54139, 460],
-      "./Light Gray Torch.json": [54147, 461],
-      "./Light Grey Directional Arrow.json": [54153, 462],
-      "./Light Grey Wave.json": [54157, 463],
-      "./Lily Pad.json": [54165, 464],
-      "./Lime Banner.json": [54170, 465],
-      "./Lime Bed.json": [54175, 466],
-      "./Lime Carpet.json": [54178, 467],
-      "./Lime Directional Arrow.json": [54181, 468],
-      "./Lime Strongbed.json": [54190, 469],
-      "./Lime Torch.json": [54196, 470],
-      "./Lime Wave.json": [54199, 471],
-      "./Lucchia Blocchi Statue.json": [54203, 472],
-      "./Lunite Auto Miner.json": [54209, 473],
-      "./Magenta Banner.json": [54213, 474],
-      "./Magenta Bed.json": [54220, 475],
-      "./Magenta Carpet.json": [54225, 476],
-      "./Magenta Directional Arrow.json": [54234, 477],
-      "./Magenta Strongbed.json": [54242, 478],
-      "./Magenta Torch.json": [54246, 479],
-      "./Magenta Wave.json": [54255, 480],
-      "./Mango Door.json": [54260, 481],
-      "./Mango Item Pedestal.json": [54263, 482],
-      "./Mango Ladder.json": [54272, 483],
-      "./Mango Trapdoor.json": [54277, 484],
-      "./Maple Door.json": [54284, 485],
-      "./Maple Ladder.json": [54291, 486],
-      "./Maple Trapdoor.json": [54298, 487],
-      "./Merger Pipe.json": [54306, 488],
-      "./Monsieur Bedwar Statue.json": [54312, 489],
-      "./Moonstone Trophy.json": [54318, 490],
-      "./Noticeboard Standing Bottom Left.json": [54322, 491],
-      "./Noticeboard Standing Bottom Right.json": [54331, 492],
-      "./Noticeboard Standing Bottom.json": [54335, 493],
-      "./Noticeboard Standing Left.json": [54343, 494],
-      "./Noticeboard Standing Leg.json": [54345, 495],
-      "./Noticeboard Standing Right.json": [54353, 496],
-      "./Noticeboard Standing Top Left.json": [54358, 497],
-      "./Noticeboard Standing Top Right.json": [54362, 498],
-      "./Noticeboard Standing Top.json": [54364, 499],
-      "./Noticeboard Standing.json": [54366, 500],
-      "./Noticeboard Wall Bottom Left.json": [54374, 501],
-      "./Noticeboard Wall Bottom Right.json": [54382, 502],
-      "./Noticeboard Wall Bottom.json": [54389, 503],
-      "./Noticeboard Wall Left.json": [54398, 504],
-      "./Noticeboard Wall Right.json": [54402, 505],
-      "./Noticeboard Wall Top Left.json": [54406, 506],
-      "./Noticeboard Wall Top Right.json": [54411, 507],
-      "./Noticeboard Wall Top.json": [54420, 508],
-      "./Noticeboard Wall.json": [54425, 509],
-      "./Noticeboard.json": [54429, 510],
-      "./Nova Trophy.json": [54431, 511],
-      "./Orange Banner.json": [54434, 512],
-      "./Orange Bed.json": [54439, 513],
-      "./Orange Carpet.json": [54445, 514],
-      "./Orange Directional Arrow.json": [54454, 515],
-      "./Orange Strongbed.json": [54460, 516],
-      "./Orange Torch.json": [54467, 517],
-      "./Orange Wave.json": [54470, 518],
-      "./Palm Door.json": [54473, 519],
-      "./Palm Item Pedestal.json": [54475, 520],
-      "./Palm Ladder.json": [54477, 521],
-      "./Palm Trapdoor.json": [54482, 522],
-      "./Pear Door.json": [54490, 523],
-      "./Pear Item Pedestal.json": [54495, 524],
-      "./Pear Ladder.json": [54504, 525],
-      "./Pear Trapdoor.json": [54510, 526],
-      "./Pine Door.json": [54516, 527],
-      "./Pine Item Pedestal.json": [54519, 528],
-      "./Pine Ladder.json": [54526, 529],
-      "./Pine Trapdoor.json": [54530, 530],
-      "./Pink Banner.json": [54537, 531],
-      "./Pink Bed.json": [54544, 532],
-      "./Pink Carpet.json": [54553, 533],
-      "./Pink Directional Arrow.json": [54562, 534],
-      "./Pink Strongbed.json": [54566, 535],
-      "./Pink Torch.json": [54568, 536],
-      "./Pink Wave.json": [54576, 537],
-      "./Pipe.json": [54580, 538],
-      "./Plum Door.json": [54584, 539],
-      "./Plum Item Pedestal.json": [54587, 540],
-      "./Plum Ladder.json": [54595, 541],
-      "./Plum Trapdoor.json": [54603, 542],
-      "./Potion Table.json": [54607, 543],
-      "./Purple Banner.json": [54609, 544],
-      "./Purple Bed.json": [54615, 545],
-      "./Purple Carpet.json": [54618, 546],
-      "./Purple Directional Arrow.json": [54624, 547],
-      "./Purple Strongbed.json": [54627, 548],
-      "./Purple Torch.json": [54633, 549],
-      "./Purple Wave.json": [54639, 550],
-      "./Rainbow Banner.json": [54646, 551],
-      "./Red Banner.json": [54651, 552],
-      "./Red Bed.json": [54658, 553],
-      "./Red Carpet.json": [54665, 554],
-      "./Red Directional Arrow.json": [54673, 555],
-      "./Red Present.json": [54681, 556],
-      "./Red Strongbed.json": [54689, 557],
-      "./Red Torch.json": [54693, 558],
-      "./Red Wave.json": [54695, 559],
-      "./Rocket Ship S2.json": [54702, 560],
-      "./Rocket Ship S3.json": [54708, 561],
-      "./Rocket Ship S4.json": [54710, 562],
-      "./Rocket Ship S5.json": [54716, 563],
-      "./Rocket Ship.json": [54720, 564],
-      "./Salvaging Table.json": [54726, 565],
-      "./Showcase.json": [54730, 566],
-      "./Skull Banner.json": [54736, 567],
-      "./Slicing Board.json": [54742, 568],
-      "./Slime Trail.json": [54748, 569],
-      "./Small Black Pod.json": [54750, 570],
-      "./Small Blue Pod.json": [54757, 571],
-      "./Small Brown Pod.json": [54764, 572],
-      "./Small Cyan Pod.json": [54769, 573],
-      "./Small Gray Pod.json": [54772, 574],
-      "./Small Green Pod.json": [54774, 575],
-      "./Small Light Blue Pod.json": [54779, 576],
-      "./Small Light Gray Pod.json": [54783, 577],
-      "./Small Lime Pod.json": [54787, 578],
-      "./Small Magenta Pod.json": [54789, 579],
-      "./Small Orange Pod.json": [54794, 580],
-      "./Small Pink Pod.json": [54797, 581],
-      "./Small Purple Pod.json": [54805, 582],
-      "./Small Red Pod.json": [54814, 583],
-      "./Small White Pod.json": [54820, 584],
-      "./Small Yellow Pod.json": [54825, 585],
-      "./Spectral Door.json": [54834, 586],
-      "./Spectral Item Pedestal.json": [54840, 587],
-      "./Spectral Ladder.json": [54847, 588],
-      "./Spectral Trapdoor.json": [54850, 589],
-      "./Splitter Pipe.json": [54855, 590],
-      "./Stampede.json": [54863, 591],
-      "./Standing Noticeboard.json": [54866, 592],
-      "./Stone Enchanting Table.json": [54870, 593],
-      "./Stone Spikes.json": [54873, 594],
-      "./Stone Trophy.json": [54879, 595],
-      "./Strong Jump Pad.json": [54883, 596],
-      "./Sunbathed Gallope.json": [54889, 597],
-      "./Super Jump Pad.json": [54893, 598],
-      "./Timed Spike Bomb Block.json": [54899, 599],
-      "./Torch.json": [54903, 600],
-      "./Twirlina Cappucina Statue.json": [54905, 601],
-      "./UFO.json": [54907, 602],
-      "./Unforgotten Pig.json": [54916, 603],
-      "./Vending Machine.json": [54924, 604],
-      "./Vines.json": [54931, 605],
-      "./Weak Jump Pad.json": [54934, 606],
-      "./Whiskers.json": [54936, 607],
-      "./White Banner.json": [54945, 608],
-      "./White Bed.json": [54953, 609],
-      "./White Carpet.json": [54959, 610],
-      "./White Directional Arrow.json": [54963, 611],
-      "./White Strongbed.json": [54971, 612],
-      "./White Torch.json": [54978, 613],
-      "./White Wave.json": [54986, 614],
-      "./Wire.json": [54992, 615],
-      "./Wood Enchanting Table.json": [54995, 616],
-      "./Wood Spikes.json": [54999, 617],
-      "./Wood Trophy.json": [55003, 618],
-      "./Workbench.json": [55008, 619],
-      "./Yellow Banner.json": [55016, 620],
-      "./Yellow Bed.json": [55018, 621],
-      "./Yellow Carpet.json": [55023, 622],
-      "./Yellow Directional Arrow.json": [55027, 623],
-      "./Yellow Present.json": [55031, 624],
-      "./Yellow Strongbed.json": [55035, 625],
-      "./Yellow Torch.json": [55043, 626],
-      "./Yellow Wave.json": [55046, 627]
+  39341: (UU, oU, yU) => {
+    var qU = {
+      "./67 Statue.json": [54069, 340],
+      "./A Doe Through The Green.json": [54077, 341],
+      "./Artisan Bench.json": [54083, 342],
+      "./Aspen Door.json": [54091, 343],
+      "./Aspen Item Pedestal.json": [54100, 344],
+      "./Aspen Ladder.json": [54106, 345],
+      "./Aspen Trapdoor.json": [54108, 346],
+      "./Auto Miner.json": [54115, 347],
+      "./Bebek Bebek Bebek Statue.json": [54117, 348],
+      "./Bin.json": [54124, 349],
+      "./Black Banner.json": [54128, 350],
+      "./Black Bed.json": [54131, 351],
+      "./Black Carpet.json": [54140, 352],
+      "./Black Directional Arrow.json": [54146, 353],
+      "./Black Strongbed.json": [54148, 354],
+      "./Black Torch.json": [54156, 355],
+      "./Black Wave.json": [54164, 356],
+      "./Blue Banner.json": [54166, 357],
+      "./Blue Bed.json": [54170, 358],
+      "./Blue Carpet.json": [54172, 359],
+      "./Blue Directional Arrow.json": [54178, 360],
+      "./Blue Present.json": [54181, 361],
+      "./Blue Strongbed.json": [54189, 362],
+      "./Blue Torch.json": [54197, 363],
+      "./Blue Wave.json": [54205, 364],
+      "./Board.json": [54208, 365],
+      "./Bobino Musculino Statue.json": [54212, 366],
+      "./Bobzilla Statue.json": [54218, 367],
+      "./Boiling Pot.json": [54224, 368],
+      "./Bone Antlers.json": [54229, 369],
+      "./Brown Banner.json": [54234, 370],
+      "./Brown Bed.json": [54243, 371],
+      "./Brown Carpet.json": [54251, 372],
+      "./Brown Directional Arrow.json": [54253, 373],
+      "./Brown Strongbed.json": [54256, 374],
+      "./Brown Torch.json": [54259, 375],
+      "./Brown Wave.json": [54265, 376],
+      "./Brra Brra Pachim Statue.json": [54267, 377],
+      "./Cannon.json": [54276, 378],
+      "./Capitano Explovissimo Statue.json": [54279, 379],
+      "./Cappuccino Ninjino Statue.json": [54281, 380],
+      "./Cedar Door.json": [54287, 381],
+      "./Cedar Item Pedestal.json": [54295, 382],
+      "./Cedar Ladder.json": [54297, 383],
+      "./Cedar Trapdoor.json": [54306, 384],
+      "./Cherry Door.json": [54308, 385],
+      "./Cherry Item Pedestal.json": [54316, 386],
+      "./Cherry Ladder.json": [54325, 387],
+      "./Cherry Trapdoor.json": [54328, 388],
+      "./Chili Pepper Plant.json": [54333, 389],
+      "./Chili Pepper Plant_stage1.json": [54339, 390],
+      "./Chili Pepper Plant_stage2.json": [54343, 391],
+      "./Chili Pepper Plant_stage3.json": [54350, 392],
+      "./Chili Pepper Plant_stage4.json": [54354, 393],
+      "./Chili Pepper Plant_stage5.json": [54362, 394],
+      "./Chimpanzano Bananano Statue.json": [54366, 395],
+      "./Chopping Board.json": [54371, 396],
+      "./Coloured Wheel.json": [54376, 397],
+      "./Coolant Pipe.json": [54378, 398],
+      "./Crystal.json": [54381, 399],
+      "./Cyan Banner.json": [54387, 400],
+      "./Cyan Bed.json": [54394, 401],
+      "./Cyan Carpet.json": [54401, 402],
+      "./Cyan Directional Arrow.json": [54409, 403],
+      "./Cyan Strongbed.json": [54413, 404],
+      "./Cyan Torch.json": [54419, 405],
+      "./Cyan Wave.json": [54426, 406],
+      "./Dangling Rope.json": [54431, 407],
+      "./Dangling Vine.json": [54436, 408],
+      "./Diamond Enchanting Table.json": [54440, 409],
+      "./Diamond Spikes.json": [54444, 410],
+      "./Diamond Trophy.json": [54453, 411],
+      "./Draugr Banner.json": [54455, 412],
+      "./Dreaming Canine.json": [54460, 413],
+      "./Duo Blocchino Statue.json": [54462, 414],
+      "./Extractor Pipe.json": [54467, 415],
+      "./Fat Brown Mushroom.json": [54471, 416],
+      "./Fat Red Mushroom.json": [54475, 417],
+      "./Filter Pipe.json": [54478, 418],
+      "./Fluid Pipe.json": [54485, 419],
+      "./Football.json": [54492, 420],
+      "./Frying Pan.json": [54501, 421],
+      "./Furnace.json": [54505, 422],
+      "./Glowing Mushroom.json": [54508, 423],
+      "./Gold Antlers.json": [54517, 424],
+      "./Gold Enchanting Table.json": [54522, 425],
+      "./Gold Spikes.json": [54530, 426],
+      "./Gold Trophy.json": [54533, 427],
+      "./Grant Wool.json": [54537, 428],
+      "./Gray Banner.json": [54542, 429],
+      "./Gray Bed.json": [54546, 430],
+      "./Gray Carpet.json": [54555, 431],
+      "./Gray Strongbed.json": [54564, 432],
+      "./Gray Torch.json": [54568, 433],
+      "./Green Banner.json": [54574, 434],
+      "./Green Bed.json": [54578, 435],
+      "./Green Carpet.json": [54581, 436],
+      "./Green Directional Arrow.json": [54587, 437],
+      "./Green Present.json": [54591, 438],
+      "./Green Strongbed.json": [54600, 439],
+      "./Green Torch.json": [54608, 440],
+      "./Green Wave.json": [54611, 441],
+      "./Grey Directional Arrow.json": [54617, 442],
+      "./Grey Wave.json": [54626, 443],
+      "./Hob Boiling.json": [54630, 444],
+      "./Hob Frying.json": [54635, 445],
+      "./Hump Day.json": [54639, 446],
+      "./Il Wizardini Del Porko Statue.json": [54645, 447],
+      "./Iron Enchanting Table.json": [54650, 448],
+      "./Iron Ladder.json": [54654, 449],
+      "./Iron Spikes.json": [54662, 450],
+      "./Iron Trophy.json": [54668, 451],
+      "./Job Application Statue.json": [54671, 452],
+      "./John Beef Statue.json": [54678, 453],
+      "./Jump Pad.json": [54686, 454],
+      "./Jungle Door.json": [54691, 455],
+      "./Jungle Item Pedestal.json": [54694, 456],
+      "./Jungle Ladder.json": [54700, 457],
+      "./Jungle Trapdoor.json": [54706, 458],
+      "./Kill Spikes.json": [54710, 459],
+      "./Kitchen Worktop.json": [54716, 460],
+      "./Landing Pad.json": [54721, 461],
+      "./Lantern.json": [54726, 462],
+      "./Leaf Bed.json": [54732, 463],
+      "./Light Blue Banner.json": [54734, 464],
+      "./Light Blue Bed.json": [54742, 465],
+      "./Light Blue Carpet.json": [54750, 466],
+      "./Light Blue Directional Arrow.json": [54753, 467],
+      "./Light Blue Strongbed.json": [54757, 468],
+      "./Light Blue Torch.json": [54762, 469],
+      "./Light Blue Wave.json": [54769, 470],
+      "./Light Gray Banner.json": [54774, 471],
+      "./Light Gray Bed.json": [54779, 472],
+      "./Light Gray Carpet.json": [54784, 473],
+      "./Light Gray Strongbed.json": [54787, 474],
+      "./Light Gray Torch.json": [54789, 475],
+      "./Light Grey Directional Arrow.json": [54792, 476],
+      "./Light Grey Wave.json": [54797, 477],
+      "./Lily Pad.json": [54800, 478],
+      "./Lime Banner.json": [54807, 479],
+      "./Lime Bed.json": [54812, 480],
+      "./Lime Carpet.json": [54814, 481],
+      "./Lime Directional Arrow.json": [54822, 482],
+      "./Lime Strongbed.json": [54829, 483],
+      "./Lime Torch.json": [54836, 484],
+      "./Lime Wave.json": [54840, 485],
+      "./Lucchia Blocchi Statue.json": [54847, 486],
+      "./Lunite Auto Miner.json": [54855, 487],
+      "./Magenta Banner.json": [54860, 488],
+      "./Magenta Bed.json": [54867, 489],
+      "./Magenta Carpet.json": [54874, 490],
+      "./Magenta Directional Arrow.json": [54879, 491],
+      "./Magenta Strongbed.json": [54886, 492],
+      "./Magenta Torch.json": [54892, 493],
+      "./Magenta Wave.json": [54896, 494],
+      "./Mango Door.json": [54901, 495],
+      "./Mango Item Pedestal.json": [54907, 496],
+      "./Mango Ladder.json": [54916, 497],
+      "./Mango Trapdoor.json": [54920, 498],
+      "./Maple Door.json": [54924, 499],
+      "./Maple Ladder.json": [54932, 500],
+      "./Maple Trapdoor.json": [54937, 501],
+      "./Merger Pipe.json": [54942, 502],
+      "./Monsieur Bedwar Statue.json": [54944, 503],
+      "./Moonstone Trophy.json": [54948, 504],
+      "./Noticeboard Standing Bottom Left.json": [54953, 505],
+      "./Noticeboard Standing Bottom Right.json": [54959, 506],
+      "./Noticeboard Standing Bottom.json": [54963, 507],
+      "./Noticeboard Standing Left.json": [54968, 508],
+      "./Noticeboard Standing Leg.json": [54975, 509],
+      "./Noticeboard Standing Right.json": [54983, 510],
+      "./Noticeboard Standing Top Left.json": [54990, 511],
+      "./Noticeboard Standing Top Right.json": [54995, 512],
+      "./Noticeboard Standing Top.json": [54998, 513],
+      "./Noticeboard Standing.json": [55e3, 514],
+      "./Noticeboard Wall Bottom Left.json": [55009, 515],
+      "./Noticeboard Wall Bottom Right.json": [55016, 516],
+      "./Noticeboard Wall Bottom.json": [55023, 517],
+      "./Noticeboard Wall Left.json": [55027, 518],
+      "./Noticeboard Wall Right.json": [55029, 519],
+      "./Noticeboard Wall Top Left.json": [55036, 520],
+      "./Noticeboard Wall Top Right.json": [55038, 521],
+      "./Noticeboard Wall Top.json": [55041, 522],
+      "./Noticeboard Wall.json": [55046, 523],
+      "./Noticeboard.json": [55051, 524],
+      "./Nova Trophy.json": [55054, 525],
+      "./Orange Banner.json": [55058, 526],
+      "./Orange Bed.json": [55067, 527],
+      "./Orange Carpet.json": [55074, 528],
+      "./Orange Directional Arrow.json": [55077, 529],
+      "./Orange Strongbed.json": [55084, 530],
+      "./Orange Torch.json": [55092, 531],
+      "./Orange Wave.json": [55100, 532],
+      "./Palm Door.json": [55103, 533],
+      "./Palm Item Pedestal.json": [55107, 534],
+      "./Palm Ladder.json": [55113, 535],
+      "./Palm Trapdoor.json": [55122, 536],
+      "./Pear Door.json": [55124, 537],
+      "./Pear Item Pedestal.json": [55132, 538],
+      "./Pear Ladder.json": [55138, 539],
+      "./Pear Trapdoor.json": [55142, 540],
+      "./Pine Door.json": [55146, 541],
+      "./Pine Item Pedestal.json": [55153, 542],
+      "./Pine Ladder.json": [55159, 543],
+      "./Pine Trapdoor.json": [55165, 544],
+      "./Pink Banner.json": [55169, 545],
+      "./Pink Bed.json": [55178, 546],
+      "./Pink Carpet.json": [55184, 547],
+      "./Pink Directional Arrow.json": [55187, 548],
+      "./Pink Strongbed.json": [55194, 549],
+      "./Pink Torch.json": [55199, 550],
+      "./Pink Wave.json": [55201, 551],
+      "./Pipe.json": [55206, 552],
+      "./Plum Door.json": [55211, 553],
+      "./Plum Item Pedestal.json": [55214, 554],
+      "./Plum Ladder.json": [55222, 555],
+      "./Plum Trapdoor.json": [55228, 556],
+      "./Potion Table.json": [55237, 557],
+      "./Purple Banner.json": [55242, 558],
+      "./Purple Bed.json": [55251, 559],
+      "./Purple Carpet.json": [55258, 560],
+      "./Purple Directional Arrow.json": [55263, 561],
+      "./Purple Strongbed.json": [55268, 562],
+      "./Purple Torch.json": [55272, 563],
+      "./Purple Wave.json": [55275, 564],
+      "./Rainbow Banner.json": [55281, 565],
+      "./Red Banner.json": [55288, 566],
+      "./Red Bed.json": [55294, 567],
+      "./Red Carpet.json": [55303, 568],
+      "./Red Directional Arrow.json": [55312, 569],
+      "./Red Present.json": [55320, 570],
+      "./Red Strongbed.json": [55324, 571],
+      "./Red Torch.json": [55332, 572],
+      "./Red Wave.json": [55336, 573],
+      "./Rocket Ship S2.json": [55341, 574],
+      "./Rocket Ship S3.json": [55346, 575],
+      "./Rocket Ship S4.json": [55352, 576],
+      "./Rocket Ship S5.json": [55354, 577],
+      "./Rocket Ship.json": [55358, 578],
+      "./Salvaging Table.json": [55366, 579],
+      "./Showcase.json": [55375, 580],
+      "./Skull Banner.json": [55379, 581],
+      "./Slicing Board.json": [55388, 582],
+      "./Slime Trail.json": [55391, 583],
+      "./Small Black Pod.json": [55400, 584],
+      "./Small Blue Pod.json": [55409, 585],
+      "./Small Brown Pod.json": [55414, 586],
+      "./Small Cyan Pod.json": [55423, 587],
+      "./Small Gray Pod.json": [55428, 588],
+      "./Small Green Pod.json": [55432, 589],
+      "./Small Light Blue Pod.json": [55440, 590],
+      "./Small Light Gray Pod.json": [55447, 591],
+      "./Small Lime Pod.json": [55455, 592],
+      "./Small Magenta Pod.json": [55461, 593],
+      "./Small Orange Pod.json": [55463, 594],
+      "./Small Pink Pod.json": [55467, 595],
+      "./Small Purple Pod.json": [55473, 596],
+      "./Small Red Pod.json": [55482, 597],
+      "./Small White Pod.json": [55488, 598],
+      "./Small Yellow Pod.json": [55496, 599],
+      "./Spectral Door.json": [55500, 600],
+      "./Spectral Item Pedestal.json": [55507, 601],
+      "./Spectral Ladder.json": [55510, 602],
+      "./Spectral Trapdoor.json": [55517, 603],
+      "./Splitter Pipe.json": [55524, 604],
+      "./Stampede.json": [55531, 605],
+      "./Standing Noticeboard.json": [55537, 606],
+      "./Stone Enchanting Table.json": [55545, 607],
+      "./Stone Spikes.json": [55549, 608],
+      "./Stone Trophy.json": [55555, 609],
+      "./Strong Jump Pad.json": [55563, 610],
+      "./Sunbathed Gallope.json": [55566, 611],
+      "./Super Jump Pad.json": [55572, 612],
+      "./Timed Spike Bomb Block.json": [55581, 613],
+      "./Torch.json": [55583, 614],
+      "./Twirlina Cappucina Statue.json": [55589, 615],
+      "./UFO.json": [55593, 616],
+      "./Unforgotten Pig.json": [55596, 617],
+      "./Vending Machine.json": [55598, 618],
+      "./Vines.json": [55603, 619],
+      "./Weak Jump Pad.json": [55606, 620],
+      "./Whiskers.json": [55609, 621],
+      "./White Banner.json": [55616, 622],
+      "./White Bed.json": [55623, 623],
+      "./White Carpet.json": [55627, 624],
+      "./White Directional Arrow.json": [55634, 625],
+      "./White Strongbed.json": [55641, 626],
+      "./White Torch.json": [55647, 627],
+      "./White Wave.json": [55653, 628],
+      "./Wire.json": [55657, 629],
+      "./Wood Enchanting Table.json": [55666, 630],
+      "./Wood Spikes.json": [55675, 631],
+      "./Wood Trophy.json": [55677, 632],
+      "./Workbench.json": [55680, 633],
+      "./Yellow Banner.json": [55688, 634],
+      "./Yellow Bed.json": [55693, 635],
+      "./Yellow Carpet.json": [55696, 636],
+      "./Yellow Directional Arrow.json": [55701, 637],
+      "./Yellow Present.json": [55703, 638],
+      "./Yellow Strongbed.json": [55708, 639],
+      "./Yellow Torch.json": [55715, 640],
+      "./Yellow Wave.json": [55718, 641]
     };
 
-    function pV(VV) {
-      if (!PV.o(tV, VV)) return Promise.resolve().then((() => {
-        var XV = new Error("Cannot find module '" + VV + "'");
-        throw XV.code = "MODULE_NOT_FOUND", XV
+    function RU(UU) {
+      if (!yU.o(qU, UU)) return Promise.resolve().then((() => {
+        var oU = new Error("Cannot find module '" + UU + "'");
+        throw oU.code = "MODULE_NOT_FOUND", oU
       }));
-      var XV = tV[VV],
-        pV = XV[0];
-      return PV.e(XV[1]).then((() => PV(pV)))
+      var oU = qU[UU],
+        RU = oU[0];
+      return yU.e(oU[1]).then((() => yU(RU)))
     }
-    pV.keys = () => Object.keys(tV), pV.id = 39301, VV.exports = pV
+    RU.keys = () => Object.keys(qU), RU.id = 39341, UU.exports = RU
   },
-  36275: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => LV,
-      f: () => kV,
-      g: () => ZV,
-      j: () => cV,
-      k: () => gV,
-      n: () => jV,
-      p: () => SV
+  36286: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => pU,
+      d: () => PU,
+      e: () => nU,
+      h: () => TU,
+      i: () => MU,
+      k: () => ZU,
+      m: () => kU
     });
-    var tV = PV(4265),
-      pV = PV(32);
-    const fV = {
+    var qU = yU(4308),
+      RU = yU(28);
+    const DU = {
       pageDraws: 0,
       modelPageDraws: 0,
       textureMs: 0,
@@ -343,451 +343,451 @@ export const modules = {
       workerStartedMs: -1
     };
 
-    function IV() {
-      return (0, tV.o)("frame")
+    function VU() {
+      return (0, qU.n)("frame")
     }
 
-    function SV(VV, XV) {
-      if (!IV()) return XV();
-      const PV = performance.now();
+    function kU(UU, oU) {
+      if (!VU()) return oU();
+      const yU = performance.now();
       try {
-        return XV()
+        return oU()
       } finally {
-        const XV = performance.now() - PV;
-        fV[VV] += XV, fV.maxMs = Math.max(fV.maxMs, XV)
+        const oU = performance.now() - yU;
+        DU[UU] += oU, DU.maxMs = Math.max(DU.maxMs, oU)
       }
     }
 
-    function gV(VV) {
-      IV() && (VV ? fV.modelPageDraws++ : fV.pageDraws++)
+    function MU(UU) {
+      VU() && (UU ? DU.modelPageDraws++ : DU.pageDraws++)
     }
 
-    function jV() {
-      IV() && fV.workerDraws++
+    function ZU() {
+      VU() && DU.workerDraws++
     }
 
-    function ZV() {
-      IV() && fV.workerAskedMs < 0 && (fV.workerAskedMs = performance.now())
+    function nU() {
+      VU() && DU.workerAskedMs < 0 && (DU.workerAskedMs = performance.now())
     }
 
-    function cV() {
-      IV() && fV.workerStartedMs < 0 && (fV.workerStartedMs = performance.now())
+    function TU() {
+      VU() && DU.workerStartedMs < 0 && (DU.workerStartedMs = performance.now())
     }
-    let bV = null;
+    let hU = null;
 
-    function kV() {
-      return bV
+    function PU() {
+      return hU
     }
 
-    function LV() {
+    function pU() {
       return {
-        ...fV
+        ...DU
       }
     }
-    pV.j.subscribe("gameJoined", (() => {
-      IV() && (fV.maxMs = 0, bV = {
-        atJoin: LV(),
+    RU.m.subscribe("gameJoined", (() => {
+      VU() && (DU.maxMs = 0, hU = {
+        atJoin: pU(),
         joinedMs: performance.now()
       })
     }))
   },
-  39297: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => rV,
-      i: () => WV,
-      l: () => CV,
-      m: () => YV,
-      o: () => lV
+  39329: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => YU,
+      i: () => QU,
+      l: () => sU,
+      o: () => eU,
+      s: () => rU
     });
-    var tV = PV(306),
-      pV = PV(112);
-    const fV = new(PV(38920).b)(new URL(PV.p + PV.u(3), PV.b), {
+    var qU = yU(305),
+      RU = yU(99);
+    const DU = new(yU(38802).d)(new URL(yU.p + yU.u(3), yU.b), {
       name: "blockIconWorker",
       type: "module"
     });
-    var IV = PV(873),
-      SV = PV(2627),
-      gV = PV(36275);
-    const jV = 1e4,
-      ZV = 3e4;
-    let cV = null,
-      bV = null,
-      kV = null,
-      LV = !1,
-      TV = 0;
-    const wV = new Map;
-    let nV = null;
-    const eV = new Map,
-      sV = new Map;
+    var VU = yU(921),
+      kU = yU(2711),
+      MU = yU(36286);
+    const ZU = 1e4,
+      nU = 3e4;
+    let TU = null,
+      hU = null,
+      PU = null,
+      pU = !1,
+      mU = 0;
+    const CU = new Map;
+    let wU = null;
+    const KU = new Map,
+      FU = new Map;
 
-    function YV(VV) {
-      const XV = new Promise(((XV, PV) => {
-        const tV = new Image;
-        tV.crossOrigin = "anonymous", tV.fetchPriority = "high", tV.onload = () => {
-          XV(tV)
-        }, tV.onerror = () => {
-          PV(new Error(`A block icon's texture did not load: ${VV.slice(0,100)}`))
-        }, tV.src = VV
+    function eU(UU) {
+      const oU = new Promise(((oU, yU) => {
+        const qU = new Image;
+        qU.crossOrigin = "anonymous", qU.fetchPriority = "high", qU.onload = () => {
+          oU(qU)
+        }, qU.onerror = () => {
+          yU(new Error(`A block icon's texture did not load: ${UU.slice(0,100)}`))
+        }, qU.src = UU
       }));
-      return (0, SV.e)(XV)
+      return (0, kU.h)(oU)
     }
 
-    function UV(VV) {
-      var XV, PV;
-      LV || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${VV}`), LV = !0, null === (XV = cV) || void 0 === XV || XV.terminate(), cV = null, bV = null, eV.clear(), sV.clear();
-      for (const tV of wV.values()) tV(null);
-      wV.clear(), null === (PV = nV) || void 0 === PV || PV()
+    function lU(UU) {
+      var oU, yU;
+      pU || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${UU}`), pU = !0, null === (oU = TU) || void 0 === oU || oU.terminate(), TU = null, hU = null, KU.clear(), FU.clear();
+      for (const qU of CU.values()) qU(null);
+      CU.clear(), null === (yU = wU) || void 0 === yU || yU()
     }
 
-    function CV() {
-      return null !== bV
+    function sU() {
+      return null !== hU
     }
 
-    function lV() {
-      return (0, gV.g)(), kV ??= async function() {
+    function rU() {
+      return (0, MU.e)(), PU ??= async function() {
         if ("undefined" === typeof Worker || "undefined" === typeof OffscreenCanvas || "undefined" === typeof createImageBitmap) return;
-        if ("page" === tV.d.ios_icon_worker_v1 && (0, pV.isWebKit)()) return;
+        if ("page" === qU.b.ios_icon_worker_v1 && (0, RU.isWebKit)()) return;
         try {
-          cV = await async function() {
-            return await fV.ready(), fV.start()
+          TU = await async function() {
+            return await DU.ready(), DU.start()
           }()
-        } catch (SV) {
-          return void UV(`did not start (${String(SV)})`)
+        } catch (kU) {
+          return void lU(`did not start (${String(kU)})`)
         }
-        let VV = () => {};
-        const XV = new Promise((XV => {
-          VV = XV
+        let UU = () => {};
+        const oU = new Promise((oU => {
+          UU = oU
         }));
-        cV.onmessage = XV => {
+        TU.onmessage = oU => {
           let {
-            data: PV
-          } = XV;
-          if ("started" === PV.type) bV = cV, (0, gV.j)(), VV();
-          else if ("failed" === PV.type) UV(`failed a draw (${PV.message})`);
+            data: yU
+          } = oU;
+          if ("started" === yU.type) hU = TU, (0, MU.h)(), UU();
+          else if ("failed" === yU.type) lU(`failed a draw (${yU.message})`);
           else {
-            var tV;
-            const VV = wV.get(PV.id);
-            VV && ((0, gV.n)(), VV(PV.url), wV.delete(PV.id)), null === (tV = nV) || void 0 === tV || tV()
+            var qU;
+            const UU = CU.get(yU.id);
+            UU && ((0, MU.k)(), UU(yU.url), CU.delete(yU.id)), null === (qU = wU) || void 0 === qU || qU()
           }
-        }, cV.onerror = XV => {
-          XV.preventDefault(), UV(`stopped (${XV.message||"its script did not load or run"})`), VV()
+        }, TU.onerror = oU => {
+          oU.preventDefault(), lU(`stopped (${oU.message||"its script did not load or run"})`), UU()
         };
-        const PV = `did not start in ${ZV/1e3} s`;
-        await (0, IV.i)(XV, ZV, PV).catch((() => {
-          UV(PV)
+        const yU = `did not start in ${nU/1e3} s`;
+        await (0, VU.i)(oU, nU, yU).catch((() => {
+          lU(yU)
         }))
-      }(), kV
+      }(), PU
     }
 
-    function EV() {
-      if (null !== nV || 0 === wV.size) return;
-      const VV = new Promise((VV => {
-          nV = VV
+    function aU() {
+      if (null !== wU || 0 === CU.size) return;
+      const UU = new Promise((UU => {
+          wU = UU
         })),
-        XV = `did not answer in ${jV/1e3} s`;
-      (0, IV.i)(VV, jV, XV).then((() => {
-        nV = null, EV()
+        oU = `did not answer in ${ZU/1e3} s`;
+      (0, VU.i)(UU, ZU, oU).then((() => {
+        wU = null, aU()
       }), (() => {
-        nV = null, UV(XV)
+        wU = null, lU(oU)
       }))
     }
 
-    function OV(VV, XV) {
-      let PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      VV.postMessage(XV, PV)
+    function OU(UU, oU) {
+      let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      UU.postMessage(oU, yU)
     }
 
-    function FV(VV, XV, PV, tV) {
-      let pV = XV.get(PV);
-      return void 0 === pV && (pV = tV().then((async XV => {
+    function JU(UU, oU, yU, qU) {
+      let RU = oU.get(yU);
+      return void 0 === RU && (RU = qU().then((async oU => {
         let {
-          image: PV,
-          request: tV
-        } = XV;
+          image: yU,
+          request: qU
+        } = oU;
         try {
-          const XV = await createImageBitmap(PV);
-          OV(VV, tV(XV), [XV])
-        } catch (pV) {
-          UV(`could not take an image (${String(pV)})`)
+          const oU = await createImageBitmap(yU);
+          OU(UU, qU(oU), [oU])
+        } catch (RU) {
+          lU(`could not take an image (${String(RU)})`)
         }
-      })), pV.catch((() => {
-        XV.get(PV) === pV && XV.delete(PV)
-      })), XV.set(PV, pV)), pV
+      })), RU.catch((() => {
+        oU.get(yU) === RU && oU.delete(yU)
+      })), oU.set(yU, RU)), RU
     }
-    async function KV(VV, XV) {
-      lV();
-      const PV = bV;
-      if (null === PV) return null;
-      if (await VV(PV), bV !== PV) return null;
-      const tV = ++TV;
-      return new Promise((VV => {
-        wV.set(tV, VV), OV(PV, XV(tV)), EV()
+    async function GU(UU, oU) {
+      rU();
+      const yU = hU;
+      if (null === yU) return null;
+      if (await UU(yU), hU !== yU) return null;
+      const qU = ++mU;
+      return new Promise((UU => {
+        CU.set(qU, UU), OU(yU, oU(qU)), aU()
       }))
     }
 
-    function rV(VV, XV, PV) {
-      return KV((XV => Promise.all([VV.top, VV.left, VV.right].map((VV => function(VV, XV) {
-        return FV(VV, eV, XV, (async () => ({
-          image: await YV(XV),
-          request: VV => ({
+    function YU(UU, oU, yU) {
+      return GU((oU => Promise.all([UU.top, UU.left, UU.right].map((UU => function(UU, oU) {
+        return JU(UU, KU, oU, (async () => ({
+          image: await eU(oU),
+          request: UU => ({
             type: "texture",
-            url: XV,
-            bitmap: VV
+            url: oU,
+            bitmap: UU
           })
         })))
-      }(XV, VV))))), (tV => ({
+      }(oU, UU))))), (qU => ({
         type: "draw",
-        id: tV,
-        ...VV,
-        size: XV,
-        outlineWidth: PV
+        id: qU,
+        ...UU,
+        size: oU,
+        outlineWidth: yU
       })))
     }
 
-    function WV(VV, XV, PV, tV) {
-      return KV((PV => function(VV, XV, PV) {
-        return FV(VV, sV, XV, (async () => {
+    function QU(UU, oU, yU, qU) {
+      return GU((yU => function(UU, oU, yU) {
+        return JU(UU, FU, oU, (async () => {
           const {
-            texture: VV,
-            ...tV
-          } = await PV();
+            texture: UU,
+            ...qU
+          } = await yU();
           return {
-            image: await YV(VV),
-            request: VV => ({
+            image: await eU(UU),
+            request: UU => ({
               type: "model",
-              name: XV,
-              bitmap: VV,
-              geometry: tV
+              name: oU,
+              bitmap: UU,
+              geometry: qU
             })
           }
         }))
-      }(PV, VV, XV)), (XV => ({
+      }(yU, UU, oU)), (oU => ({
         type: "drawModel",
-        id: XV,
-        name: VV,
-        size: PV,
-        outlineWidth: tV
+        id: oU,
+        name: UU,
+        size: yU,
+        outlineWidth: qU
       })))
     }
   },
-  39299: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      blockModelIconModels: () => kV,
-      drawnBlockModelIconUrl: () => nV,
-      getBlockModelIconUrl: () => wV,
-      hasBlockModelIcon: () => bV
+  39334: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      blockModelIconModels: () => PU,
+      drawnBlockModelIconUrl: () => wU,
+      getBlockModelIconUrl: () => CU,
+      hasBlockModelIcon: () => hU
     });
-    var tV = PV(39297),
-      pV = PV(36275),
-      fV = PV(39291);
-    const IV = JSON.parse('{"67 Statue":["67"],"A Doe Through The Green":["_Deer Painting Bottom Left","_Deer Painting Bottom Right","_Deer Painting Top Left","_Deer Painting Top Right"],"Aspen Door":["Aspen Door","_Aspen Door Top"],"Auto Miner":["auto_miner_body","auto_miner_drill_back","auto_miner_drill_front","auto_miner_foot_back","auto_miner_foot_front"],"Bebek Bebek Bebek Statue":["bebek_bebek_bebek"],"Bin":["bin"],"Black Banner":["Black Banner","_Black Banner Flag"],"Black Bed":["Black Bed","_Black Bed Head"],"Black Carpet":["carpet_black_model"],"Black Strongbed":["Black Strongbed","_Black Strongbed Head"],"Black Torch":["torch_black"],"Black Wave":["wave_black"],"Blue Banner":["Blue Banner","_Blue Banner Flag"],"Blue Bed":["Blue Bed","_Blue Bed Head"],"Blue Carpet":["carpet_blue_model"],"Blue Strongbed":["Blue Strongbed","_Blue Strongbed Head"],"Blue Torch":["torch_blue"],"Blue Wave":["wave_blue"],"Bobino Musculino Statue":["bobino_musculino"],"Bobzilla Statue":["bobzilla"],"Boiling Pot":["boiling_pot"],"Bone Antlers":["bone_antlers_model"],"Brown Banner":["Brown Banner","_Brown Banner Flag"],"Brown Bed":["Brown Bed","_Brown Bed Head"],"Brown Carpet":["carpet_brown_model"],"Brown Strongbed":["Brown Strongbed","_Brown Strongbed Head"],"Brown Torch":["torch_brown"],"Brown Wave":["wave_brown"],"Brra Brra Pachim Statue":["brra_brra_pachim"],"Cannon":["cannon_barrel_back","cannon_barrel_front","cannon_bottom_back","cannon_bottom_front","cannon_top_back","cannon_top_front"],"Capitano Explovissimo Statue":["capitano_explovissimo"],"Cappuccino Ninjino Statue":["cappuccino_ninjino"],"Cedar Door":["Cedar Door","_Cedar Door Top"],"Cherry Door":["Cherry Door","_Cherry Door Top"],"Chili Pepper Plant":["chili_pepper_stage5_model"],"Chili Pepper Plant_stage1":["chili_pepper_stage1_model"],"Chili Pepper Plant_stage2":["chili_pepper_stage2_model"],"Chili Pepper Plant_stage3":["chili_pepper_stage3_model"],"Chili Pepper Plant_stage4":["chili_pepper_stage4_model"],"Chili Pepper Plant_stage5":["chili_pepper_stage5_model"],"Chimpanzano Bananano Statue":["chimpanzano_bananano"],"Chopping Board":["chopping_board"],"Coloured Wheel":["wheel"],"Coolant Pipe":["baf2_fluid_pipe_nz_pz"],"Crystal":["crystal"],"Cyan Banner":["Cyan Banner","_Cyan Banner Flag"],"Cyan Bed":["Cyan Bed","_Cyan Bed Head"],"Cyan Carpet":["carpet_cyan_model"],"Cyan Strongbed":["Cyan Strongbed","_Cyan Strongbed Head"],"Cyan Torch":["torch_cyan"],"Cyan Wave":["wave_cyan"],"Diamond Spikes":["Spikes_Diamond"],"Draugr Banner":["Draugr Banner","_Draugr Banner Flag"],"Dreaming Canine":["_Wolf Painting Bottom Left","_Wolf Painting Bottom Right","_Wolf Painting Top Left","_Wolf Painting Top Right"],"Duo Blocchino Statue":["2_block"],"Extractor Pipe":["extractor_pipe_straight_z"],"Filter Pipe":["filter_pipe_input_pz"],"Fluid Pipe":["baf2_fluid_pipe_nz_pz"],"Football":["football"],"Frying Pan":["frying_pan"],"Glowing Mushroom":["glowing_mushroom"],"Gold Antlers":["gold_antlers_model"],"Gold Spikes":["Spikes_Gold"],"Grant Wool":["_Sheep Painting Bottom Left","_Sheep Painting Bottom Right","_Sheep Painting Top Left","_Sheep Painting Top Right"],"Gray Banner":["Gray Banner","_Gray Banner Flag"],"Gray Bed":["Gray Bed","_Gray Bed Head"],"Gray Carpet":["carpet_gray_model"],"Gray Strongbed":["Gray Strongbed","_Gray Strongbed Head"],"Gray Torch":["torch_gray"],"Green Banner":["Green Banner","_Green Banner Flag"],"Green Bed":["Green Bed","_Green Bed Head"],"Green Carpet":["carpet_green_model"],"Green Strongbed":["Green Strongbed","_Green Strongbed Head"],"Green Torch":["torch_green"],"Green Wave":["wave_green"],"Grey Wave":["wave_grey"],"Hob Boiling":["hob_boiling"],"Hob Frying":["hob_frying"],"Hump Day":["_Camel Painting Bottom Left","_Camel Painting Bottom Right","_Camel Painting Top Left","_Camel Painting Top Right"],"Il Wizardini Del Porko Statue":["il_wizardini_del_porko"],"Iron Spikes":["Spikes_Iron"],"Job Application Statue":["job_application"],"John Beef Statue":["john_beef"],"Jump Pad":["jump_pad"],"Jungle Door":["Jungle Door","_Jungle Door Top"],"Kill Spikes":["Spikes_Kill"],"Kitchen Worktop":["kitchen_worktop"],"Landing Pad":["landing_pad"],"Lantern":["lantern"],"Light Blue Banner":["Light Blue Banner","_Light Blue Banner Flag"],"Light Blue Bed":["Light Blue Bed","_Light Blue Bed Head"],"Light Blue Carpet":["carpet_light_blue_model"],"Light Blue Strongbed":["Light Blue Strongbed","_Light Blue Strongbed Head"],"Light Blue Torch":["torch_light_blue"],"Light Blue Wave":["wave_light_blue"],"Light Gray Banner":["Light Gray Banner","_Light Gray Banner Flag"],"Light Gray Bed":["Light Gray Bed","_Light Gray Bed Head"],"Light Gray Carpet":["carpet_light_gray_model"],"Light Gray Strongbed":["Light Gray Strongbed","_Light Gray Strongbed Head"],"Light Gray Torch":["torch_light_gray"],"Light Grey Wave":["wave_light_grey"],"Lily Pad":["lily_pad_model"],"Lime Banner":["Lime Banner","_Lime Banner Flag"],"Lime Bed":["Lime Bed","_Lime Bed Head"],"Lime Carpet":["carpet_lime_model"],"Lime Strongbed":["Lime Strongbed","_Lime Strongbed Head"],"Lime Torch":["torch_lime"],"Lime Wave":["wave_lime"],"Lucchia Blocchi Statue":["lucchia_blocchi"],"Lunite Auto Miner":["auto_miner_lunite_body","auto_miner_lunite_drill_back","auto_miner_lunite_drill_front","auto_miner_lunite_foot_back","auto_miner_lunite_foot_front"],"Magenta Banner":["Magenta Banner","_Magenta Banner Flag"],"Magenta Bed":["Magenta Bed","_Magenta Bed Head"],"Magenta Carpet":["carpet_magenta_model"],"Magenta Strongbed":["Magenta Strongbed","_Magenta Strongbed Head"],"Magenta Torch":["torch_magenta"],"Magenta Wave":["wave_magenta"],"Mango Door":["Mango Door","_Mango Door Top"],"Maple Door":["Maple Door","_Maple Door Top"],"Merger Pipe":["merger_pipe_output_pz"],"Monsieur Bedwar Statue":["monsieur_bedwar"],"Noticeboard":["noticeboard_wall_single"],"Noticeboard Standing":["noticeboard_standing"],"Noticeboard Standing Bottom":["noticeboard_standing_bottom"],"Noticeboard Standing Bottom Left":["noticeboard_standing_bottom_left"],"Noticeboard Standing Bottom Right":["noticeboard_standing_bottom_right"],"Noticeboard Standing Left":["noticeboard_standing_left"],"Noticeboard Standing Leg":["noticeboard_standing_leg"],"Noticeboard Standing Right":["noticeboard_standing_right"],"Noticeboard Standing Top":["noticeboard_standing_top"],"Noticeboard Standing Top Left":["noticeboard_standing_top_left"],"Noticeboard Standing Top Right":["noticeboard_standing_top_right"],"Noticeboard Wall":["noticeboard_wall"],"Noticeboard Wall Bottom":["noticeboard_wall_bottom"],"Noticeboard Wall Bottom Left":["noticeboard_wall_bottom_left"],"Noticeboard Wall Bottom Right":["noticeboard_wall_bottom_right"],"Noticeboard Wall Left":["noticeboard_wall_left"],"Noticeboard Wall Right":["noticeboard_wall_right"],"Noticeboard Wall Top":["noticeboard_wall_top"],"Noticeboard Wall Top Left":["noticeboard_wall_top_left"],"Noticeboard Wall Top Right":["noticeboard_wall_top_right"],"Orange Banner":["Orange Banner","_Orange Banner Flag"],"Orange Bed":["Orange Bed","_Orange Bed Head"],"Orange Carpet":["carpet_orange_model"],"Orange Strongbed":["Orange Strongbed","_Orange Strongbed Head"],"Orange Torch":["torch_orange"],"Orange Wave":["wave_orange"],"Palm Door":["Palm Door","_Palm Door Top"],"Pear Door":["Pear Door","_Pear Door Top"],"Pine Door":["Pine Door","_Pine Door Top"],"Pink Banner":["Pink Banner","_Pink Banner Flag"],"Pink Bed":["Pink Bed","_Pink Bed Head"],"Pink Carpet":["carpet_pink_model"],"Pink Strongbed":["Pink Strongbed","_Pink Strongbed Head"],"Pink Torch":["torch_pink"],"Pink Wave":["wave_pink"],"Pipe":["pipe_straight_z"],"Plum Door":["Plum Door","_Plum Door Top"],"Purple Banner":["Purple Banner","_Purple Banner Flag"],"Purple Bed":["Purple Bed","_Purple Bed Head"],"Purple Carpet":["carpet_purple_model"],"Purple Strongbed":["Purple Strongbed","_Purple Strongbed Head"],"Purple Torch":["torch_purple"],"Purple Wave":["wave_purple"],"Rainbow Banner":["Rainbow Banner","_Rainbow Banner Flag"],"Red Banner":["Red Banner","_Red Banner Flag"],"Red Bed":["Red Bed","_Red Bed Head"],"Red Carpet":["carpet_red_model"],"Red Strongbed":["Red Strongbed","_Red Strongbed Head"],"Red Torch":["torch_red"],"Red Wave":["wave_red"],"Rocket Ship":["rocket_northeast_1","rocket_northwest_1","rocket_southeast_1","rocket_southwest_1"],"Rocket Ship S2":["rocket_northeast_1","rocket_northeast_2","rocket_northwest_1","rocket_northwest_2","rocket_southeast_1","rocket_southeast_2","rocket_southwest_1","rocket_southwest_2"],"Rocket Ship S3":["rocket_northeast_1","rocket_northeast_2","rocket_northeast_3","rocket_northwest_1","rocket_northwest_2","rocket_northwest_3","rocket_southeast_1","rocket_southeast_2","rocket_southeast_3","rocket_southwest_1","rocket_southwest_2","rocket_southwest_3"],"Rocket Ship S4":["rocket_northeast_1","rocket_northeast_2","rocket_northeast_3","rocket_northeast_4","rocket_northwest_1","rocket_northwest_2","rocket_northwest_3","rocket_northwest_4","rocket_southeast_1","rocket_southeast_2","rocket_southeast_3","rocket_southeast_4","rocket_southwest_1","rocket_southwest_2","rocket_southwest_3","rocket_southwest_4"],"Rocket Ship S5":["rocket_northeast_1","rocket_northeast_2","rocket_northeast_3","rocket_northeast_4","rocket_northeast_5","rocket_northwest_1","rocket_northwest_2","rocket_northwest_3","rocket_northwest_4","rocket_northwest_5","rocket_southeast_1","rocket_southeast_2","rocket_southeast_3","rocket_southeast_4","rocket_southeast_5","rocket_southwest_1","rocket_southwest_2","rocket_southwest_3","rocket_southwest_4","rocket_southwest_5"],"Skull Banner":["Skull Banner","_Skull Banner Flag"],"Slicing Board":["slicing_board"],"Slime Trail":["slime_trail"],"Small Black Pod":["Small Black Pod","_Small Black Pod Mid","_Small Black Pod Top"],"Small Blue Pod":["Small Blue Pod","_Small Blue Pod Mid","_Small Blue Pod Top"],"Small Brown Pod":["Small Brown Pod","_Small Brown Pod Mid","_Small Brown Pod Top"],"Small Cyan Pod":["Small Cyan Pod","_Small Cyan Pod Mid","_Small Cyan Pod Top"],"Small Gray Pod":["Small Gray Pod","_Small Gray Pod Mid","_Small Gray Pod Top"],"Small Green Pod":["Small Green Pod","_Small Green Pod Mid","_Small Green Pod Top"],"Small Light Blue Pod":["Small Light Blue Pod","_Small Light Blue Pod Mid","_Small Light Blue Pod Top"],"Small Light Gray Pod":["Small Light Gray Pod","_Small Light Gray Pod Mid","_Small Light Gray Pod Top"],"Small Lime Pod":["Small Lime Pod","_Small Lime Pod Mid","_Small Lime Pod Top"],"Small Magenta Pod":["Small Magenta Pod","_Small Magenta Pod Mid","_Small Magenta Pod Top"],"Small Orange Pod":["Small Orange Pod","_Small Orange Pod Mid","_Small Orange Pod Top"],"Small Pink Pod":["Small Pink Pod","_Small Pink Pod Mid","_Small Pink Pod Top"],"Small Purple Pod":["Small Purple Pod","_Small Purple Pod Mid","_Small Purple Pod Top"],"Small Red Pod":["Small Red Pod","_Small Red Pod Mid","_Small Red Pod Top"],"Small White Pod":["Small White Pod","_Small White Pod Mid","_Small White Pod Top"],"Small Yellow Pod":["Small Yellow Pod","_Small Yellow Pod Mid","_Small Yellow Pod Top"],"Spectral Door":["Spectral Door","_Spectral Door Top"],"Splitter Pipe":["splitter_pipe"],"Stampede":["_Cow Painting Bottom Left","_Cow Painting Bottom Right","_Cow Painting Top Left","_Cow Painting Top Right"],"Standing Noticeboard":["noticeboard_standing_single"],"Stone Spikes":["Spikes_Stone"],"Strong Jump Pad":["jump_pad_strong"],"Sunbathed Gallope":["_Horse Painting Bottom Left","_Horse Painting Bottom Right","_Horse Painting Top Left","_Horse Painting Top Right"],"Super Jump Pad":["jump_pad_super"],"Torch":["torch"],"Twirlina Cappucina Statue":["twirlina_cappucina"],"UFO":["ufo"],"Unforgotten Pig":["_Pig Painting Bottom Left","_Pig Painting Bottom Right","_Pig Painting Top Left","_Pig Painting Top Right"],"Vending Machine":["vending_machine_bottom","vending_machine_top"],"Weak Jump Pad":["jump_pad_weak"],"Whiskers":["_Wildcat Painting Bottom Left","_Wildcat Painting Bottom Right","_Wildcat Painting Top Left","_Wildcat Painting Top Right"],"White Banner":["White Banner","_White Banner Flag"],"White Bed":["White Bed","_White Bed Head"],"White Carpet":["carpet_white_model"],"White Strongbed":["White Strongbed","_White Strongbed Head"],"White Torch":["torch_white"],"White Wave":["wave_white"],"Wire":["wire_straight_z"],"Wood Spikes":["Spikes_Wood"],"Yellow Banner":["Yellow Banner","_Yellow Banner Flag"],"Yellow Bed":["Yellow Bed","_Yellow Bed Head"],"Yellow Carpet":["carpet_yellow_model"],"Yellow Strongbed":["Yellow Strongbed","_Yellow Strongbed Head"],"Yellow Torch":["torch_yellow"],"Yellow Wave":["wave_yellow"]}'),
-      SV = PV(39301),
-      gV = new Map(SV.keys().filter((VV => VV.startsWith("./"))).map((VV => [VV.slice(2, -5), VV]))),
-      jV = new Map,
-      ZV = new Map,
-      cV = new Map;
+    var qU = yU(39329),
+      RU = yU(36286),
+      DU = yU(39324);
+    const VU = JSON.parse('{"67 Statue":["67"],"A Doe Through The Green":["_Deer Painting Bottom Left","_Deer Painting Bottom Right","_Deer Painting Top Left","_Deer Painting Top Right"],"Aspen Door":["Aspen Door","_Aspen Door Top"],"Auto Miner":["auto_miner_body","auto_miner_drill_back","auto_miner_drill_front","auto_miner_foot_back","auto_miner_foot_front"],"Bebek Bebek Bebek Statue":["bebek_bebek_bebek"],"Bin":["bin"],"Black Banner":["Black Banner","_Black Banner Flag"],"Black Bed":["Black Bed","_Black Bed Head"],"Black Carpet":["carpet_black_model"],"Black Strongbed":["Black Strongbed","_Black Strongbed Head"],"Black Torch":["torch_black"],"Black Wave":["wave_black"],"Blue Banner":["Blue Banner","_Blue Banner Flag"],"Blue Bed":["Blue Bed","_Blue Bed Head"],"Blue Carpet":["carpet_blue_model"],"Blue Strongbed":["Blue Strongbed","_Blue Strongbed Head"],"Blue Torch":["torch_blue"],"Blue Wave":["wave_blue"],"Bobino Musculino Statue":["bobino_musculino"],"Bobzilla Statue":["bobzilla"],"Boiling Pot":["boiling_pot"],"Bone Antlers":["bone_antlers_model"],"Brown Banner":["Brown Banner","_Brown Banner Flag"],"Brown Bed":["Brown Bed","_Brown Bed Head"],"Brown Carpet":["carpet_brown_model"],"Brown Strongbed":["Brown Strongbed","_Brown Strongbed Head"],"Brown Torch":["torch_brown"],"Brown Wave":["wave_brown"],"Brra Brra Pachim Statue":["brra_brra_pachim"],"Cannon":["cannon_barrel_back","cannon_barrel_front","cannon_bottom_back","cannon_bottom_front","cannon_top_back","cannon_top_front"],"Capitano Explovissimo Statue":["capitano_explovissimo"],"Cappuccino Ninjino Statue":["cappuccino_ninjino"],"Cedar Door":["Cedar Door","_Cedar Door Top"],"Cherry Door":["Cherry Door","_Cherry Door Top"],"Chili Pepper Plant":["chili_pepper_stage5_model"],"Chili Pepper Plant_stage1":["chili_pepper_stage1_model"],"Chili Pepper Plant_stage2":["chili_pepper_stage2_model"],"Chili Pepper Plant_stage3":["chili_pepper_stage3_model"],"Chili Pepper Plant_stage4":["chili_pepper_stage4_model"],"Chili Pepper Plant_stage5":["chili_pepper_stage5_model"],"Chimpanzano Bananano Statue":["chimpanzano_bananano"],"Chopping Board":["chopping_board"],"Coloured Wheel":["wheel"],"Coolant Pipe":["baf2_fluid_pipe_nz_pz"],"Crystal":["crystal"],"Cyan Banner":["Cyan Banner","_Cyan Banner Flag"],"Cyan Bed":["Cyan Bed","_Cyan Bed Head"],"Cyan Carpet":["carpet_cyan_model"],"Cyan Strongbed":["Cyan Strongbed","_Cyan Strongbed Head"],"Cyan Torch":["torch_cyan"],"Cyan Wave":["wave_cyan"],"Diamond Spikes":["Spikes_Diamond"],"Draugr Banner":["Draugr Banner","_Draugr Banner Flag"],"Dreaming Canine":["_Wolf Painting Bottom Left","_Wolf Painting Bottom Right","_Wolf Painting Top Left","_Wolf Painting Top Right"],"Duo Blocchino Statue":["2_block"],"Extractor Pipe":["extractor_pipe_straight_z"],"Filter Pipe":["filter_pipe_input_pz"],"Fluid Pipe":["baf2_fluid_pipe_nz_pz"],"Football":["football"],"Frying Pan":["frying_pan"],"Glowing Mushroom":["glowing_mushroom"],"Gold Antlers":["gold_antlers_model"],"Gold Spikes":["Spikes_Gold"],"Grant Wool":["_Sheep Painting Bottom Left","_Sheep Painting Bottom Right","_Sheep Painting Top Left","_Sheep Painting Top Right"],"Gray Banner":["Gray Banner","_Gray Banner Flag"],"Gray Bed":["Gray Bed","_Gray Bed Head"],"Gray Carpet":["carpet_gray_model"],"Gray Strongbed":["Gray Strongbed","_Gray Strongbed Head"],"Gray Torch":["torch_gray"],"Green Banner":["Green Banner","_Green Banner Flag"],"Green Bed":["Green Bed","_Green Bed Head"],"Green Carpet":["carpet_green_model"],"Green Strongbed":["Green Strongbed","_Green Strongbed Head"],"Green Torch":["torch_green"],"Green Wave":["wave_green"],"Grey Wave":["wave_grey"],"Hob Boiling":["hob_boiling"],"Hob Frying":["hob_frying"],"Hump Day":["_Camel Painting Bottom Left","_Camel Painting Bottom Right","_Camel Painting Top Left","_Camel Painting Top Right"],"Il Wizardini Del Porko Statue":["il_wizardini_del_porko"],"Iron Spikes":["Spikes_Iron"],"Job Application Statue":["job_application"],"John Beef Statue":["john_beef"],"Jump Pad":["jump_pad"],"Jungle Door":["Jungle Door","_Jungle Door Top"],"Kill Spikes":["Spikes_Kill"],"Kitchen Worktop":["kitchen_worktop"],"Landing Pad":["landing_pad"],"Lantern":["lantern"],"Light Blue Banner":["Light Blue Banner","_Light Blue Banner Flag"],"Light Blue Bed":["Light Blue Bed","_Light Blue Bed Head"],"Light Blue Carpet":["carpet_light_blue_model"],"Light Blue Strongbed":["Light Blue Strongbed","_Light Blue Strongbed Head"],"Light Blue Torch":["torch_light_blue"],"Light Blue Wave":["wave_light_blue"],"Light Gray Banner":["Light Gray Banner","_Light Gray Banner Flag"],"Light Gray Bed":["Light Gray Bed","_Light Gray Bed Head"],"Light Gray Carpet":["carpet_light_gray_model"],"Light Gray Strongbed":["Light Gray Strongbed","_Light Gray Strongbed Head"],"Light Gray Torch":["torch_light_gray"],"Light Grey Wave":["wave_light_grey"],"Lily Pad":["lily_pad_model"],"Lime Banner":["Lime Banner","_Lime Banner Flag"],"Lime Bed":["Lime Bed","_Lime Bed Head"],"Lime Carpet":["carpet_lime_model"],"Lime Strongbed":["Lime Strongbed","_Lime Strongbed Head"],"Lime Torch":["torch_lime"],"Lime Wave":["wave_lime"],"Lucchia Blocchi Statue":["lucchia_blocchi"],"Lunite Auto Miner":["auto_miner_lunite_body","auto_miner_lunite_drill_back","auto_miner_lunite_drill_front","auto_miner_lunite_foot_back","auto_miner_lunite_foot_front"],"Magenta Banner":["Magenta Banner","_Magenta Banner Flag"],"Magenta Bed":["Magenta Bed","_Magenta Bed Head"],"Magenta Carpet":["carpet_magenta_model"],"Magenta Strongbed":["Magenta Strongbed","_Magenta Strongbed Head"],"Magenta Torch":["torch_magenta"],"Magenta Wave":["wave_magenta"],"Mango Door":["Mango Door","_Mango Door Top"],"Maple Door":["Maple Door","_Maple Door Top"],"Merger Pipe":["merger_pipe_output_pz"],"Monsieur Bedwar Statue":["monsieur_bedwar"],"Noticeboard":["noticeboard_wall_single"],"Noticeboard Standing":["noticeboard_standing"],"Noticeboard Standing Bottom":["noticeboard_standing_bottom"],"Noticeboard Standing Bottom Left":["noticeboard_standing_bottom_left"],"Noticeboard Standing Bottom Right":["noticeboard_standing_bottom_right"],"Noticeboard Standing Left":["noticeboard_standing_left"],"Noticeboard Standing Leg":["noticeboard_standing_leg"],"Noticeboard Standing Right":["noticeboard_standing_right"],"Noticeboard Standing Top":["noticeboard_standing_top"],"Noticeboard Standing Top Left":["noticeboard_standing_top_left"],"Noticeboard Standing Top Right":["noticeboard_standing_top_right"],"Noticeboard Wall":["noticeboard_wall"],"Noticeboard Wall Bottom":["noticeboard_wall_bottom"],"Noticeboard Wall Bottom Left":["noticeboard_wall_bottom_left"],"Noticeboard Wall Bottom Right":["noticeboard_wall_bottom_right"],"Noticeboard Wall Left":["noticeboard_wall_left"],"Noticeboard Wall Right":["noticeboard_wall_right"],"Noticeboard Wall Top":["noticeboard_wall_top"],"Noticeboard Wall Top Left":["noticeboard_wall_top_left"],"Noticeboard Wall Top Right":["noticeboard_wall_top_right"],"Orange Banner":["Orange Banner","_Orange Banner Flag"],"Orange Bed":["Orange Bed","_Orange Bed Head"],"Orange Carpet":["carpet_orange_model"],"Orange Strongbed":["Orange Strongbed","_Orange Strongbed Head"],"Orange Torch":["torch_orange"],"Orange Wave":["wave_orange"],"Palm Door":["Palm Door","_Palm Door Top"],"Pear Door":["Pear Door","_Pear Door Top"],"Pine Door":["Pine Door","_Pine Door Top"],"Pink Banner":["Pink Banner","_Pink Banner Flag"],"Pink Bed":["Pink Bed","_Pink Bed Head"],"Pink Carpet":["carpet_pink_model"],"Pink Strongbed":["Pink Strongbed","_Pink Strongbed Head"],"Pink Torch":["torch_pink"],"Pink Wave":["wave_pink"],"Pipe":["pipe_straight_z"],"Plum Door":["Plum Door","_Plum Door Top"],"Purple Banner":["Purple Banner","_Purple Banner Flag"],"Purple Bed":["Purple Bed","_Purple Bed Head"],"Purple Carpet":["carpet_purple_model"],"Purple Strongbed":["Purple Strongbed","_Purple Strongbed Head"],"Purple Torch":["torch_purple"],"Purple Wave":["wave_purple"],"Rainbow Banner":["Rainbow Banner","_Rainbow Banner Flag"],"Red Banner":["Red Banner","_Red Banner Flag"],"Red Bed":["Red Bed","_Red Bed Head"],"Red Carpet":["carpet_red_model"],"Red Strongbed":["Red Strongbed","_Red Strongbed Head"],"Red Torch":["torch_red"],"Red Wave":["wave_red"],"Rocket Ship":["rocket_northeast_1","rocket_northwest_1","rocket_southeast_1","rocket_southwest_1"],"Rocket Ship S2":["rocket_northeast_1","rocket_northeast_2","rocket_northwest_1","rocket_northwest_2","rocket_southeast_1","rocket_southeast_2","rocket_southwest_1","rocket_southwest_2"],"Rocket Ship S3":["rocket_northeast_1","rocket_northeast_2","rocket_northeast_3","rocket_northwest_1","rocket_northwest_2","rocket_northwest_3","rocket_southeast_1","rocket_southeast_2","rocket_southeast_3","rocket_southwest_1","rocket_southwest_2","rocket_southwest_3"],"Rocket Ship S4":["rocket_northeast_1","rocket_northeast_2","rocket_northeast_3","rocket_northeast_4","rocket_northwest_1","rocket_northwest_2","rocket_northwest_3","rocket_northwest_4","rocket_southeast_1","rocket_southeast_2","rocket_southeast_3","rocket_southeast_4","rocket_southwest_1","rocket_southwest_2","rocket_southwest_3","rocket_southwest_4"],"Rocket Ship S5":["rocket_northeast_1","rocket_northeast_2","rocket_northeast_3","rocket_northeast_4","rocket_northeast_5","rocket_northwest_1","rocket_northwest_2","rocket_northwest_3","rocket_northwest_4","rocket_northwest_5","rocket_southeast_1","rocket_southeast_2","rocket_southeast_3","rocket_southeast_4","rocket_southeast_5","rocket_southwest_1","rocket_southwest_2","rocket_southwest_3","rocket_southwest_4","rocket_southwest_5"],"Skull Banner":["Skull Banner","_Skull Banner Flag"],"Slicing Board":["slicing_board"],"Slime Trail":["slime_trail"],"Small Black Pod":["Small Black Pod","_Small Black Pod Mid","_Small Black Pod Top"],"Small Blue Pod":["Small Blue Pod","_Small Blue Pod Mid","_Small Blue Pod Top"],"Small Brown Pod":["Small Brown Pod","_Small Brown Pod Mid","_Small Brown Pod Top"],"Small Cyan Pod":["Small Cyan Pod","_Small Cyan Pod Mid","_Small Cyan Pod Top"],"Small Gray Pod":["Small Gray Pod","_Small Gray Pod Mid","_Small Gray Pod Top"],"Small Green Pod":["Small Green Pod","_Small Green Pod Mid","_Small Green Pod Top"],"Small Light Blue Pod":["Small Light Blue Pod","_Small Light Blue Pod Mid","_Small Light Blue Pod Top"],"Small Light Gray Pod":["Small Light Gray Pod","_Small Light Gray Pod Mid","_Small Light Gray Pod Top"],"Small Lime Pod":["Small Lime Pod","_Small Lime Pod Mid","_Small Lime Pod Top"],"Small Magenta Pod":["Small Magenta Pod","_Small Magenta Pod Mid","_Small Magenta Pod Top"],"Small Orange Pod":["Small Orange Pod","_Small Orange Pod Mid","_Small Orange Pod Top"],"Small Pink Pod":["Small Pink Pod","_Small Pink Pod Mid","_Small Pink Pod Top"],"Small Purple Pod":["Small Purple Pod","_Small Purple Pod Mid","_Small Purple Pod Top"],"Small Red Pod":["Small Red Pod","_Small Red Pod Mid","_Small Red Pod Top"],"Small White Pod":["Small White Pod","_Small White Pod Mid","_Small White Pod Top"],"Small Yellow Pod":["Small Yellow Pod","_Small Yellow Pod Mid","_Small Yellow Pod Top"],"Spectral Door":["Spectral Door","_Spectral Door Top"],"Splitter Pipe":["splitter_pipe"],"Stampede":["_Cow Painting Bottom Left","_Cow Painting Bottom Right","_Cow Painting Top Left","_Cow Painting Top Right"],"Standing Noticeboard":["noticeboard_standing_single"],"Stone Spikes":["Spikes_Stone"],"Strong Jump Pad":["jump_pad_strong"],"Sunbathed Gallope":["_Horse Painting Bottom Left","_Horse Painting Bottom Right","_Horse Painting Top Left","_Horse Painting Top Right"],"Super Jump Pad":["jump_pad_super"],"Torch":["torch"],"Twirlina Cappucina Statue":["twirlina_cappucina"],"UFO":["ufo"],"Unforgotten Pig":["_Pig Painting Bottom Left","_Pig Painting Bottom Right","_Pig Painting Top Left","_Pig Painting Top Right"],"Vending Machine":["vending_machine_bottom","vending_machine_top"],"Weak Jump Pad":["jump_pad_weak"],"Whiskers":["_Wildcat Painting Bottom Left","_Wildcat Painting Bottom Right","_Wildcat Painting Top Left","_Wildcat Painting Top Right"],"White Banner":["White Banner","_White Banner Flag"],"White Bed":["White Bed","_White Bed Head"],"White Carpet":["carpet_white_model"],"White Strongbed":["White Strongbed","_White Strongbed Head"],"White Torch":["torch_white"],"White Wave":["wave_white"],"Wire":["wire_straight_z"],"Wood Spikes":["Spikes_Wood"],"Yellow Banner":["Yellow Banner","_Yellow Banner Flag"],"Yellow Bed":["Yellow Bed","_Yellow Bed Head"],"Yellow Carpet":["carpet_yellow_model"],"Yellow Strongbed":["Yellow Strongbed","_Yellow Strongbed Head"],"Yellow Torch":["torch_yellow"],"Yellow Wave":["wave_yellow"]}'),
+      kU = yU(39341),
+      MU = new Map(kU.keys().filter((UU => UU.startsWith("./"))).map((UU => [UU.slice(2, -5), UU]))),
+      ZU = new Map,
+      nU = new Map,
+      TU = new Map;
 
-    function bV(VV) {
-      return gV.has(VV)
+    function hU(UU) {
+      return MU.has(UU)
     }
 
-    function kV(VV) {
-      var XV;
-      return null !== (XV = IV[VV]) && void 0 !== XV ? XV : [VV]
+    function PU(UU) {
+      var oU;
+      return null !== (oU = VU[UU]) && void 0 !== oU ? oU : [UU]
     }
 
-    function LV(VV) {
-      return SV(gV.get(VV))
+    function pU(UU) {
+      return kU(MU.get(UU))
     }
-    async function TV(VV, XV, PV) {
+    async function mU(UU, oU, yU) {
       const {
-        data: tV,
-        texture: IV
+        data: qU,
+        texture: VU
       } = await
-      function(VV) {
-        let XV = jV.get(VV);
-        return XV || (XV = LV(VV).then((async VV => {
-          const XV = new Image;
-          return XV.src = VV.texture, await XV.decode(), (0, pV.p)("modelMs", (() => {
-            const PV = document.createElement("canvas");
-            PV.width = XV.width, PV.height = XV.height;
-            const tV = PV.getContext("2d", {
+      function(UU) {
+        let oU = ZU.get(UU);
+        return oU || (oU = pU(UU).then((async UU => {
+          const oU = new Image;
+          return oU.src = UU.texture, await oU.decode(), (0, RU.m)("modelMs", (() => {
+            const yU = document.createElement("canvas");
+            yU.width = oU.width, yU.height = oU.height;
+            const qU = yU.getContext("2d", {
               willReadFrequently: !0
             });
-            return tV.drawImage(XV, 0, 0), {
-              data: VV,
+            return qU.drawImage(oU, 0, 0), {
+              data: UU,
               texture: {
-                width: XV.width,
-                height: XV.height,
-                pixels: tV.getImageData(0, 0, XV.width, XV.height).data
+                width: oU.width,
+                height: oU.height,
+                pixels: qU.getImageData(0, 0, oU.width, oU.height).data
               }
             }
           }))
-        })), XV.catch((() => {
-          jV.delete(VV)
-        })), jV.set(VV, XV)), XV
-      }(VV);
-      return (0, pV.k)(!0), (0, pV.p)("modelMs", (() => {
-        const VV = document.createElement("canvas");
-        return VV.width = XV, VV.height = XV, VV.getContext("2d", {
+        })), oU.catch((() => {
+          ZU.delete(UU)
+        })), ZU.set(UU, oU)), oU
+      }(UU);
+      return (0, RU.i)(!0), (0, RU.m)("modelMs", (() => {
+        const UU = document.createElement("canvas");
+        return UU.width = oU, UU.height = oU, UU.getContext("2d", {
           willReadFrequently: !0
-        }).putImageData(new ImageData((0, fV.r)(tV, IV, XV, PV), XV, XV), 0, 0), VV.toDataURL()
+        }).putImageData(new ImageData((0, DU.p)(qU, VU, oU, yU), oU, oU), 0, 0), UU.toDataURL()
       }))
     }
 
-    function wV(VV, XV, PV) {
-      const pV = `${XV}|${PV}|${VV}`;
-      let fV = ZV.get(pV);
-      return fV || (fV = (0, tV.i)(VV, (() => LV(VV)), XV, PV).then((tV => null !== tV && void 0 !== tV ? tV : TV(VV, XV, PV))), fV.then((PV => {
-        const tV = cV.get(VV);
-        PV && (void 0 === tV || tV.size < XV) && cV.set(VV, {
-          size: XV,
-          url: PV
+    function CU(UU, oU, yU) {
+      const RU = `${oU}|${yU}|${UU}`;
+      let DU = nU.get(RU);
+      return DU || (DU = (0, qU.i)(UU, (() => pU(UU)), oU, yU).then((qU => null !== qU && void 0 !== qU ? qU : mU(UU, oU, yU))), DU.then((yU => {
+        const qU = TU.get(UU);
+        yU && (void 0 === qU || qU.size < oU) && TU.set(UU, {
+          size: oU,
+          url: yU
         })
       }), (() => {
-        ZV.delete(pV)
-      })), ZV.set(pV, fV)), fV
+        nU.delete(RU)
+      })), nU.set(RU, DU)), DU
     }
 
-    function nV(VV) {
-      var XV, PV;
-      return null !== (XV = null === (PV = cV.get(VV)) || void 0 === PV ? void 0 : PV.url) && void 0 !== XV ? XV : null
+    function wU(UU) {
+      var oU, yU;
+      return null !== (oU = null === (yU = TU.get(UU)) || void 0 === yU ? void 0 : yU.url) && void 0 !== oU ? oU : null
     }
   },
-  39291: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => tV,
-      i: () => gV,
-      m: () => IV,
-      q: () => bV,
-      r: () => jV
+  39324: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => qU,
+      g: () => MU,
+      k: () => VU,
+      l: () => hU,
+      p: () => ZU
     });
-    const tV = {
+    const qU = {
         across: Math.SQRT1_2,
         down: Math.SQRT1_2 / 2,
         up: Math.sqrt(3) / 2
       },
-      pV = .6,
-      fV = {
-        width: 2 * tV.across,
-        height: 2 * tV.down + tV.up
+      RU = .6,
+      DU = {
+        width: 2 * qU.across,
+        height: 2 * qU.down + qU.up
       };
 
-    function IV(VV, XV) {
-      const PV = XV > 0 ? XV + 1 : 0,
-        IV = VV * pV - XV / tV.across;
-      return Math.max(0, Math.min(IV, (VV - 2 * PV) / fV.height))
+    function VU(UU, oU) {
+      const yU = oU > 0 ? oU + 1 : 0,
+        VU = UU * RU - oU / qU.across;
+      return Math.max(0, Math.min(VU, (UU - 2 * yU) / DU.height))
     }
-    const SV = [15, 15, 15],
-      gV = {
+    const kU = [15, 15, 15],
+      MU = {
         top: 1,
         left: .85,
         right: .7
       };
 
-    function jV(VV, XV, PV, tV) {
+    function ZU(UU, oU, yU, qU) {
       const {
-        vertices: pV,
-        uvs: SV,
-        indices: gV,
-        shades: jV
-      } = VV, ZV = function(VV, XV) {
-        const PV = IV(VV, XV),
-          tV = fV.width * PV,
-          pV = fV.height * PV;
+        vertices: RU,
+        uvs: kU,
+        indices: MU,
+        shades: ZU
+      } = UU, nU = function(UU, oU) {
+        const yU = VU(UU, oU),
+          qU = DU.width * yU,
+          RU = DU.height * yU;
         return {
-          left: (VV - tV) / 2,
-          top: (VV - pV) / 2,
-          width: tV,
-          height: pV
+          left: (UU - qU) / 2,
+          top: (UU - RU) / 2,
+          width: qU,
+          height: RU
         }
-      }(PV, tV), cV = new Float32Array(pV.length);
-      for (let fV = 0; fV < pV.length; fV += 3) cV[fV] = ZV.left + pV[fV] * ZV.width, cV[fV + 1] = ZV.top + pV[fV + 1] * ZV.height, cV[fV + 2] = pV[fV + 2];
-      const kV = new Float32Array(PV * PV).fill(-1 / 0),
-        LV = new Uint8ClampedArray(PV * PV * 4),
-        TV = 255 * VV.alphaCutoff;
-      for (let fV = 0; fV < gV.length; fV += 3) {
-        const [VV, tV, pV] = [gV[fV], gV[fV + 1], gV[fV + 2]], [IV, ZV, bV] = [3 * VV, 3 * tV, 3 * pV], [wV, nV, eV, sV, YV, UV] = [cV[IV], cV[IV + 1], cV[ZV], cV[ZV + 1], cV[bV], cV[bV + 1]], CV = (eV - wV) * (UV - nV) - (YV - wV) * (sV - nV);
-        if (Math.abs(CV) < 1e-9) continue;
-        const lV = jV[fV / 3],
-          [EV, OV, FV, KV, rV, WV] = [SV[2 * VV], SV[2 * VV + 1], SV[2 * tV], SV[2 * tV + 1], SV[2 * pV], SV[2 * pV + 1]],
-          dV = Math.max(0, Math.floor(Math.min(wV, eV, YV))),
-          aV = Math.min(PV - 1, Math.ceil(Math.max(wV, eV, YV))),
-          iV = Math.max(0, Math.floor(Math.min(nV, sV, UV))),
-          zV = Math.min(PV - 1, Math.ceil(Math.max(nV, sV, UV)));
-        for (let fV = iV; fV <= zV; fV++)
-          for (let VV = dV; VV <= aV; VV++) {
-            const [tV, pV] = [VV + .5, fV + .5], SV = ((tV - wV) * (UV - nV) - (YV - wV) * (pV - nV)) / CV, gV = ((eV - wV) * (pV - nV) - (tV - wV) * (sV - nV)) / CV, jV = 1 - SV - gV;
-            if (jV < 0 || SV < 0 || gV < 0) continue;
-            const dV = jV * cV[IV + 2] + SV * cV[ZV + 2] + gV * cV[bV + 2],
-              aV = fV * PV + VV;
-            if (dV <= kV[aV]) continue;
-            const iV = Math.max(0, Math.min(XV.width - 1, Math.floor((jV * EV + SV * FV + gV * rV) * XV.width))),
-              zV = 4 * (Math.max(0, Math.min(XV.height - 1, Math.floor((jV * OV + SV * KV + gV * WV) * XV.height))) * XV.width + iV);
-            XV.pixels[zV + 3] < TV || (kV[aV] = dV, LV[4 * aV] = XV.pixels[zV] * lV, LV[4 * aV + 1] = XV.pixels[zV + 1] * lV, LV[4 * aV + 2] = XV.pixels[zV + 2] * lV, LV[4 * aV + 3] = 255)
+      }(yU, qU), TU = new Float32Array(RU.length);
+      for (let DU = 0; DU < RU.length; DU += 3) TU[DU] = nU.left + RU[DU] * nU.width, TU[DU + 1] = nU.top + RU[DU + 1] * nU.height, TU[DU + 2] = RU[DU + 2];
+      const PU = new Float32Array(yU * yU).fill(-1 / 0),
+        pU = new Uint8ClampedArray(yU * yU * 4),
+        mU = 255 * UU.alphaCutoff;
+      for (let DU = 0; DU < MU.length; DU += 3) {
+        const [UU, qU, RU] = [MU[DU], MU[DU + 1], MU[DU + 2]], [VU, nU, hU] = [3 * UU, 3 * qU, 3 * RU], [CU, wU, KU, FU, eU, lU] = [TU[VU], TU[VU + 1], TU[nU], TU[nU + 1], TU[hU], TU[hU + 1]], sU = (KU - CU) * (lU - wU) - (eU - CU) * (FU - wU);
+        if (Math.abs(sU) < 1e-9) continue;
+        const rU = ZU[DU / 3],
+          [aU, OU, JU, GU, YU, QU] = [kU[2 * UU], kU[2 * UU + 1], kU[2 * qU], kU[2 * qU + 1], kU[2 * RU], kU[2 * RU + 1]],
+          AU = Math.max(0, Math.floor(Math.min(CU, KU, eU))),
+          HU = Math.min(yU - 1, Math.ceil(Math.max(CU, KU, eU))),
+          bU = Math.max(0, Math.floor(Math.min(wU, FU, lU))),
+          xU = Math.min(yU - 1, Math.ceil(Math.max(wU, FU, lU)));
+        for (let DU = bU; DU <= xU; DU++)
+          for (let UU = AU; UU <= HU; UU++) {
+            const [qU, RU] = [UU + .5, DU + .5], kU = ((qU - CU) * (lU - wU) - (eU - CU) * (RU - wU)) / sU, MU = ((KU - CU) * (RU - wU) - (qU - CU) * (FU - wU)) / sU, ZU = 1 - kU - MU;
+            if (ZU < 0 || kU < 0 || MU < 0) continue;
+            const AU = ZU * TU[VU + 2] + kU * TU[nU + 2] + MU * TU[hU + 2],
+              HU = DU * yU + UU;
+            if (AU <= PU[HU]) continue;
+            const bU = Math.max(0, Math.min(oU.width - 1, Math.floor((ZU * aU + kU * JU + MU * YU) * oU.width))),
+              xU = 4 * (Math.max(0, Math.min(oU.height - 1, Math.floor((ZU * OU + kU * GU + MU * QU) * oU.height))) * oU.width + bU);
+            oU.pixels[xU + 3] < mU || (PU[HU] = AU, pU[4 * HU] = oU.pixels[xU] * rU, pU[4 * HU + 1] = oU.pixels[xU + 1] * rU, pU[4 * HU + 2] = oU.pixels[xU + 2] * rU, pU[4 * HU + 3] = 255)
           }
       }
-      return bV(LV, PV, tV), LV
+      return hU(pU, yU, qU), pU
     }
-    let ZV = NaN,
-      cV = new Int32Array(0);
+    let nU = NaN,
+      TU = new Int32Array(0);
 
-    function bV(VV, XV, PV) {
-      let tV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : XV => 0 !== VV[4 * XV + 3];
-      const pV = new Uint8Array(XV * XV);
-      for (let SV = 0; SV < XV * XV; SV++) pV[SV] = tV(SV) ? 1 : 0;
-      const fV = (VV, PV) => VV >= 0 && PV >= 0 && VV < XV && PV < XV && 0 === pV[PV * XV + VV],
-        IV = new Float32Array(XV * XV).fill(1 / 0),
-        gV = function(VV) {
-          if (VV !== ZV) {
-            const XV = Math.ceil(VV + 1),
-              PV = [];
-            for (let tV = -XV; tV <= XV; tV++)
-              for (let pV = -XV; pV <= XV; pV++) {
-                const XV = pV * pV + tV * tV;
-                XV > 0 && XV < (VV + 1) ** 2 && PV.push(pV, tV, XV)
+    function hU(UU, oU, yU) {
+      let qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : oU => 0 !== UU[4 * oU + 3];
+      const RU = new Uint8Array(oU * oU);
+      for (let kU = 0; kU < oU * oU; kU++) RU[kU] = qU(kU) ? 1 : 0;
+      const DU = (UU, yU) => UU >= 0 && yU >= 0 && UU < oU && yU < oU && 0 === RU[yU * oU + UU],
+        VU = new Float32Array(oU * oU).fill(1 / 0),
+        MU = function(UU) {
+          if (UU !== nU) {
+            const oU = Math.ceil(UU + 1),
+              yU = [];
+            for (let qU = -oU; qU <= oU; qU++)
+              for (let RU = -oU; RU <= oU; RU++) {
+                const oU = RU * RU + qU * qU;
+                oU > 0 && oU < (UU + 1) ** 2 && yU.push(RU, qU, oU)
               }
-            ZV = VV, cV = Int32Array.from(PV)
+            nU = UU, TU = Int32Array.from(yU)
           }
-          return cV
-        }(PV);
-      for (let SV = 0; SV < XV; SV++)
-        for (let VV = 0; VV < XV; VV++) {
-          if (1 === pV[SV * XV + VV] && (fV(VV - 1, SV) || fV(VV + 1, SV) || fV(VV, SV - 1) || fV(VV, SV + 1)))
-            for (let PV = 0; PV < gV.length; PV += 3) {
-              const tV = VV + gV[PV],
-                pV = SV + gV[PV + 1];
-              if (tV >= 0 && pV >= 0 && tV < XV && pV < XV) {
-                const VV = pV * XV + tV;
-                IV[VV] = Math.min(IV[VV], gV[PV + 2])
+          return TU
+        }(yU);
+      for (let kU = 0; kU < oU; kU++)
+        for (let UU = 0; UU < oU; UU++) {
+          if (1 === RU[kU * oU + UU] && (DU(UU - 1, kU) || DU(UU + 1, kU) || DU(UU, kU - 1) || DU(UU, kU + 1)))
+            for (let yU = 0; yU < MU.length; yU += 3) {
+              const qU = UU + MU[yU],
+                RU = kU + MU[yU + 1];
+              if (qU >= 0 && RU >= 0 && qU < oU && RU < oU) {
+                const UU = RU * oU + qU;
+                VU[UU] = Math.min(VU[UU], MU[yU + 2])
               }
             }
         }
-      for (let jV = 0; jV < XV * XV; jV++) 1 !== pV[jV] && IV[jV] !== 1 / 0 && (VV.set(SV, 4 * jV), VV[4 * jV + 3] = Math.round(255 * Math.min(1, PV + 1 - Math.sqrt(IV[jV]))))
+      for (let ZU = 0; ZU < oU * oU; ZU++) 1 !== RU[ZU] && VU[ZU] !== 1 / 0 && (UU.set(kU, 4 * ZU), UU[4 * ZU + 3] = Math.round(255 * Math.min(1, yU + 1 - Math.sqrt(VU[ZU]))))
     }
   },
-  38920: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => pV
+  38802: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => RU
     });
-    const tV = {
-      wait: function(VV) {
-        return new Promise((XV => {
-          setTimeout(XV, VV)
+    const qU = {
+      wait: function(UU) {
+        return new Promise((oU => {
+          setTimeout(oU, UU)
         }))
       },
       stallMs: 2e4
     };
-    class pV {
-      constructor(VV) {
-        let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : tV;
-        this.url = VV, this.options = XV, this.timing = PV, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = VV
+    class RU {
+      constructor(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : qU;
+        this.url = UU, this.options = oU, this.timing = yU, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = UU
       }
       ready() {
         if (null === this.fetched) {
-          const VV = new AbortController;
-          this.fetchAbort = VV, this.fetched = this.fetchWithRetries(VV.signal).then((XV => (this.fetchAbort === VV && (this.fetchAbort = null), XV)))
+          const UU = new AbortController;
+          this.fetchAbort = UU, this.fetched = this.fetchWithRetries(UU.signal).then((oU => (this.fetchAbort === UU && (this.fetchAbort = null), oU)))
         }
         return this.fetched
       }
@@ -803,51 +803,51 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(VV) {
-        for (let XV = 0;; XV++) {
-          const PV = new URL(this.url);
-          if (XV > 0 && PV.searchParams.set("cache-bust", `${Date.now()}-${XV}`), await this.fetchWhole(PV, VV)) return this.scriptUrl = PV, !0;
-          if (XV >= 3 || VV.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** XV), VV.aborted) return !1
+      async fetchWithRetries(UU) {
+        for (let oU = 0;; oU++) {
+          const yU = new URL(this.url);
+          if (oU > 0 && yU.searchParams.set("cache-bust", `${Date.now()}-${oU}`), await this.fetchWhole(yU, UU)) return this.scriptUrl = yU, !0;
+          if (oU >= 3 || UU.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** oU), UU.aborted) return !1
         }
       }
-      async fetchWhole(VV, XV) {
-        const PV = new AbortController;
-        let tV;
-        const pV = () => {
-            clearTimeout(tV), tV = setTimeout((() => {
-              PV.abort()
+      async fetchWhole(UU, oU) {
+        const yU = new AbortController;
+        let qU;
+        const RU = () => {
+            clearTimeout(qU), qU = setTimeout((() => {
+              yU.abort()
             }), this.timing.stallMs)
           },
-          fV = () => {
-            PV.abort()
+          DU = () => {
+            yU.abort()
           };
-        XV.addEventListener("abort", fV, {
+        oU.addEventListener("abort", DU, {
           once: !0
-        }), pV();
+        }), RU();
         try {
-          var IV;
-          const XV = await fetch(VV, {
-            signal: PV.signal
+          var VU;
+          const oU = await fetch(UU, {
+            signal: yU.signal
           });
-          if (!XV.ok) return !1;
-          const tV = null === (IV = XV.body) || void 0 === IV ? void 0 : IV.getReader();
-          if (!tV) return !1;
+          if (!oU.ok) return !1;
+          const qU = null === (VU = oU.body) || void 0 === VU ? void 0 : VU.getReader();
+          if (!qU) return !1;
           for (;;) {
             const {
-              done: VV
-            } = await tV.read();
-            if (VV) return !0;
-            pV()
+              done: UU
+            } = await qU.read();
+            if (UU) return !0;
+            RU()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(tV), XV.removeEventListener("abort", fV)
+          clearTimeout(qU), oU.removeEventListener("abort", DU)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

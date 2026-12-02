@@ -1,95 +1,472 @@
 export const id = 657;
-export const ids = [657];
+export const ids = [656, 657];
 export const modules = {
-  55639: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => IV
+  56225: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      _DDSTextureLoader: () => DU
     });
-    var tV = PV(43189);
-    PV(55633), PV(55635);
-    const pV = "defaultUboDeclaration",
-      fV = "layout(std140,column_major) uniform;uniform Material\n{vec4 diffuseLeftColor;vec4 diffuseRightColor;vec4 opacityParts;vec4 reflectionLeftColor;vec4 reflectionRightColor;vec4 refractionLeftColor;vec4 refractionRightColor;vec4 emissiveLeftColor;vec4 emissiveRightColor;vec2 vDiffuseInfos;vec2 vAmbientInfos;vec2 vOpacityInfos;vec2 vEmissiveInfos;vec2 vLightmapInfos;vec2 vSpecularInfos;vec3 vBumpInfos;mat4 diffuseMatrix;mat4 ambientMatrix;mat4 opacityMatrix;mat4 emissiveMatrix;mat4 lightmapMatrix;mat4 specularMatrix;mat4 bumpMatrix;vec2 vTangentSpaceParams;float pointSize;float alphaCutOff;mat4 refractionMatrix;vec4 vRefractionInfos;vec3 vRefractionPosition;vec3 vRefractionSize;vec4 vSpecularColor;vec3 vEmissiveColor;vec4 vDiffuseColor;vec3 vAmbientColor;vec4 cameraInfo;vec4 vTextureRepetitionHexTilingParams;vec2 vReflectionInfos;mat4 reflectionMatrix;vec3 vReflectionPosition;vec3 vReflectionSize;\n#define ADDITIONAL_UBO_DECLARATION\n};\n#include<sceneUboDeclaration>\n#include<meshUboDeclaration>\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
+    var qU = yU(43371),
+      RU = yU(56209);
+    class DU {
+      constructor() {
+        this.supportCascades = !0
+      }
+      loadCubeData(UU, oU, yU, DU) {
+        const VU = oU.Ep();
+        let kU, MU = !1,
+          ZU = 1e3;
+        if (Array.isArray(UU))
+          for (let qU = 0; qU < UU.length; qU++) {
+            const yU = UU[qU];
+            kU = RU.DDSTools.GetDDSInfo(yU), oU.width = kU.width, oU.height = kU.height, MU = (kU.isRGB || kU.isLuminance || kU.mipmapCount > 1) && oU.generateMipMaps, VU._unpackFlipY(kU.isCompressed), RU.DDSTools.UploadDDSLevels(VU, oU, yU, kU, MU, 6, -1, qU), kU.isFourCC || 1 !== kU.mipmapCount ? ZU = kU.mipmapCount - 1 : VU.generateMipMapsForCubemap(oU)
+          } else {
+            const DU = UU;
+            kU = RU.DDSTools.GetDDSInfo(DU), oU.width = kU.width, oU.height = kU.height, yU && (kU.sphericalPolynomial = new qU.d), MU = (kU.isRGB || kU.isLuminance || kU.mipmapCount > 1) && oU.generateMipMaps, VU._unpackFlipY(kU.isCompressed), RU.DDSTools.UploadDDSLevels(VU, oU, DU, kU, MU, 6), kU.isFourCC || 1 !== kU.mipmapCount ? ZU = kU.mipmapCount - 1 : VU.generateMipMapsForCubemap(oU, !1)
+          }
+        VU._setCubeMapTextureParams(oU, MU, ZU), oU.isReady = !0, oU.onLoadedObservable.notifyObservers(oU), oU.onLoadedObservable.clear(), DU && DU({
+          isDDS: !0,
+          width: oU.width,
+          info: kU,
+          data: UU,
+          texture: oU
+        })
+      }
+      loadData(UU, oU, yU) {
+        const qU = RU.DDSTools.GetDDSInfo(UU),
+          DU = (qU.isRGB || qU.isLuminance || qU.mipmapCount > 1) && oU.generateMipMaps && Math.max(qU.width, qU.height) >> qU.mipmapCount - 1 === 1;
+        yU(qU.width, qU.height, DU, qU.isFourCC, (() => {
+          RU.DDSTools.UploadDDSLevels(oU.Ep(), oU, UU, qU, DU, 1)
+        }))
+      }
     }
   },
-  55816: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      defaultPixelShader: () => mV
+  56214: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => ZU
     });
-    var tV = PV(43189),
-      pV = PV(55819);
-    const fV = "defaultFragmentDeclaration",
-      IV = "uniform vec4 vEyePosition;uniform vec4 vDiffuseColor;uniform vec4 vSpecularColor;uniform vec3 vEmissiveColor;uniform vec3 vAmbientColor;uniform float visibility;\n#ifdef DIFFUSE\nuniform vec2 vDiffuseInfos;\n#endif\n#ifdef AMBIENT\nuniform vec2 vAmbientInfos;\n#endif\n#ifdef OPACITY \nuniform vec2 vOpacityInfos;\n#endif\n#ifdef EMISSIVE\nuniform vec2 vEmissiveInfos;\n#endif\n#ifdef LIGHTMAP\nuniform vec2 vLightmapInfos;\n#endif\n#ifdef BUMP\nuniform vec3 vBumpInfos;uniform vec2 vTangentSpaceParams;\n#endif\n#ifdef ALPHATEST\nuniform float alphaCutOff;\n#endif\n#if defined(REFLECTIONMAP_SPHERICAL) || defined(REFLECTIONMAP_PROJECTION) || defined(REFRACTION) || defined(PREPASS)\nuniform mat4 view;\n#endif\n#ifdef REFRACTION\nuniform vec4 vRefractionInfos;\n#ifndef REFRACTIONMAP_3D\nuniform mat4 refractionMatrix;\n#endif\n#ifdef REFRACTIONFRESNEL\nuniform vec4 refractionLeftColor;uniform vec4 refractionRightColor;\n#endif\n#if defined(USE_LOCAL_REFRACTIONMAP_CUBIC) && defined(REFRACTIONMAP_3D)\nuniform vec3 vRefractionPosition;uniform vec3 vRefractionSize; \n#endif\n#endif\n#if defined(SPECULAR) && defined(SPECULARTERM)\nuniform vec2 vSpecularInfos;\n#endif\n#ifdef DIFFUSEFRESNEL\nuniform vec4 diffuseLeftColor;uniform vec4 diffuseRightColor;\n#endif\n#ifdef OPACITYFRESNEL\nuniform vec4 opacityParts;\n#endif\n#ifdef EMISSIVEFRESNEL\nuniform vec4 emissiveLeftColor;uniform vec4 emissiveRightColor;\n#endif\n#if defined(REFLECTION) || (defined(AREALIGHTUSED) && defined(AREALIGHTSUPPORTED))\nuniform vec2 vReflectionInfos;\n#if defined(REFLECTIONMAP_PLANAR) || defined(REFLECTIONMAP_CUBIC) || defined(REFLECTIONMAP_PROJECTION) || defined(REFLECTIONMAP_EQUIRECTANGULAR) || defined(REFLECTIONMAP_SPHERICAL) || defined(REFLECTIONMAP_SKYBOX)\nuniform mat4 reflectionMatrix;\n#endif\n#ifndef REFLECTIONMAP_SKYBOX\n#if defined(USE_LOCAL_REFLECTIONMAP_CUBIC) && defined(REFLECTIONMAP_CUBIC)\nuniform vec3 vReflectionPosition;uniform vec3 vReflectionSize; \n#endif\n#endif\n#ifdef REFLECTIONFRESNEL\nuniform vec4 reflectionLeftColor;uniform vec4 reflectionRightColor;\n#endif\n#endif\n#ifdef DETAIL\nuniform vec4 vDetailInfos;\n#endif\n#include<decalFragmentDeclaration>\n#if TEXTURE_REPETITION_MODE>0\nuniform vec4 vTextureRepetitionHexTilingParams;\n#endif\n#define ADDITIONAL_FRAGMENT_DECLARATION\n";
-    tV.d.IncludesShadersStore[fV] || (tV.d.IncludesShadersStore[fV] = IV);
-    const SV = {
-      name: fV,
-      shader: IV
-    };
-    var gV = PV(55633),
-      jV = PV(55635),
-      ZV = PV(55639),
-      cV = PV(55824),
-      bV = PV(55829),
-      kV = PV(55836),
-      LV = PV(55686),
-      TV = PV(55655),
-      wV = PV(55840),
-      nV = PV(55842),
-      eV = PV(55846),
-      sV = PV(55850);
-    const YV = "lightsFragmentFunctions",
-      UV = "struct lightingInfo\n{vec3 diffuse;\n#ifdef SPECULARTERM\nvec3 specular;\n#endif\n#ifdef NDOTL\nfloat ndl;\n#endif\n};lightingInfo computeLighting(vec3 viewDirectionW,vec3 vNormal,vec4 lightData,vec3 diffuseColor,vec3 specularColor,float range,float glossiness) {lightingInfo result;vec3 lightVectorW;float attenuation=1.0;if (lightData.w==0.)\n{vec3 direction=lightData.xyz-vPositionW;attenuation=max(0.,1.0-length(direction)/range);lightVectorW=normalize(direction);}\nelse\n{lightVectorW=normalize(-lightData.xyz);}\nfloat ndl=max(0.,dot(vNormal,lightVectorW));\n#ifdef NDOTL\nresult.ndl=ndl;\n#endif\nresult.diffuse=ndl*diffuseColor*attenuation;\n#ifdef SPECULARTERM\nvec3 angleW=normalize(viewDirectionW+lightVectorW);float specComp=max(0.,dot(vNormal,angleW));specComp=pow(specComp,max(1.,glossiness));result.specular=specComp*specularColor*attenuation;\n#endif\nreturn result;}\nfloat getAttenuation(float cosAngle,float exponent) {return max(0.,pow(cosAngle,exponent));}\nfloat getIESAttenuation(float cosAngle,sampler2D iesLightSampler) {float angle=acos(cosAngle)/PI;return texture2D(iesLightSampler,vec2(angle,0.)).r;}\nlightingInfo basicSpotLighting(vec3 viewDirectionW,vec3 lightVectorW,vec3 vNormal,float attenuation,vec3 diffuseColor,vec3 specularColor,float glossiness) {lightingInfo result; \nfloat ndl=max(0.,dot(vNormal,lightVectorW));\n#ifdef NDOTL\nresult.ndl=ndl;\n#endif\nresult.diffuse=ndl*diffuseColor*attenuation;\n#ifdef SPECULARTERM\nvec3 angleW=normalize(viewDirectionW+lightVectorW);float specComp=max(0.,dot(vNormal,angleW));specComp=pow(specComp,max(1.,glossiness));result.specular=specComp*specularColor*attenuation;\n#endif\nreturn result;}\nlightingInfo computeIESSpotLighting(vec3 viewDirectionW,vec3 vNormal,vec4 lightData,vec4 lightDirection,vec3 diffuseColor,vec3 specularColor,float range,float glossiness,sampler2D iesLightSampler) { \nvec3 direction=lightData.xyz-vPositionW;vec3 lightVectorW=normalize(direction);float attenuation=max(0.,1.0-length(direction)/range);float dotProduct=dot(lightDirection.xyz,-lightVectorW);float cosAngle=max(0.,dotProduct);if (cosAngle>=lightDirection.w)\n{ \nattenuation*=getIESAttenuation(dotProduct,iesLightSampler);return basicSpotLighting(viewDirectionW,lightVectorW,vNormal,attenuation,diffuseColor,specularColor,glossiness);}\nlightingInfo result;result.diffuse=vec3(0.);\n#ifdef SPECULARTERM\nresult.specular=vec3(0.);\n#endif\n#ifdef NDOTL\nresult.ndl=0.;\n#endif\nreturn result;}\nlightingInfo computeSpotLighting(vec3 viewDirectionW,vec3 vNormal,vec4 lightData,vec4 lightDirection,vec3 diffuseColor,vec3 specularColor,float range,float glossiness) {vec3 direction=lightData.xyz-vPositionW;vec3 lightVectorW=normalize(direction);float attenuation=max(0.,1.0-length(direction)/range);float cosAngle=max(0.,dot(lightDirection.xyz,-lightVectorW));if (cosAngle>=lightDirection.w)\n{ \nattenuation*=getAttenuation(cosAngle,lightData.w);return basicSpotLighting(viewDirectionW,lightVectorW,vNormal,attenuation,diffuseColor,specularColor,glossiness);}\nlightingInfo result;result.diffuse=vec3(0.);\n#ifdef SPECULARTERM\nresult.specular=vec3(0.);\n#endif\n#ifdef NDOTL\nresult.ndl=0.;\n#endif\nreturn result;}\nlightingInfo computeHemisphericLighting(vec3 viewDirectionW,vec3 vNormal,vec4 lightData,vec3 diffuseColor,vec3 specularColor,vec3 groundColor,float glossiness) {lightingInfo result;float ndl=dot(vNormal,lightData.xyz)*0.5+0.5;\n#ifdef NDOTL\nresult.ndl=ndl;\n#endif\nresult.diffuse=mix(groundColor,diffuseColor,ndl);\n#ifdef SPECULARTERM\nvec3 angleW=normalize(viewDirectionW+lightData.xyz);float specComp=max(0.,dot(vNormal,angleW));specComp=pow(specComp,max(1.,glossiness));result.specular=specComp*specularColor;\n#endif\nreturn result;}\n#define inline\nvec3 computeProjectionTextureDiffuseLighting(sampler2D projectionLightSampler,mat4 textureProjectionMatrix,vec3 posW){vec4 strq=textureProjectionMatrix*vec4(posW,1.0);strq/=strq.w;vec3 textureColor=texture2D(projectionLightSampler,strq.xy).rgb;return textureColor;}\n#if defined(AREALIGHTUSED) && defined(AREALIGHTSUPPORTED)\n#include<ltcHelperFunctions>\nuniform sampler2D areaLightsLTC1Sampler;uniform sampler2D areaLightsLTC2Sampler;\n#define inline\nlightingInfo computeAreaLighting(sampler2D ltc1,sampler2D ltc2,vec3 viewDirectionW,vec3 vNormal,vec3 vPosition,vec3 lightPosition,vec3 halfWidth,vec3 halfHeight,vec3 diffuseColor,vec3 specularColor,float roughness) \n{lightingInfo result;areaLightData data=computeAreaLightSpecularDiffuseFresnel(ltc1,ltc2,viewDirectionW,vNormal,vPosition,lightPosition,halfWidth,halfHeight,roughness);\n#ifdef SPECULARTERM\nvec3 fresnel=( specularColor*data.Fresnel.x+( vec3( 1.0 )-specularColor )*data.Fresnel.y );result.specular+=specularColor*fresnel*data.Specular;\n#endif\nresult.diffuse+=diffuseColor*data.Diffuse;return result;}\nlightingInfo computeAreaLightingWithTexture(sampler2D ltc1,sampler2D ltc2,sampler2D emissionTexture,vec3 viewDirectionW,vec3 vNormal,vec3 vPosition,vec3 lightPosition,vec3 halfWidth,vec3 halfHeight,vec3 diffuseColor,vec3 specularColor,float roughness) \n{lightingInfo result;areaLightData data=computeAreaLightSpecularDiffuseFresnelWithEmission(ltc1,ltc2,emissionTexture,viewDirectionW,vNormal,vPosition,lightPosition,halfWidth,halfHeight,roughness);\n#ifdef SPECULARTERM\nvec3 fresnel=( specularColor*data.Fresnel.x+( vec3( 1.0 )-specularColor )*data.Fresnel.y );result.specular+=specularColor*fresnel*data.Specular;\n#endif\nresult.diffuse+=diffuseColor*data.Diffuse;return result;}\n#endif\n#if defined(CLUSTLIGHT_BATCH) && CLUSTLIGHT_BATCH>0\n#include<clusteredLightingFunctions>\n#define inline\nlightingInfo computeClusteredLighting(\nsampler2D lightDataTexture,\nsampler2D tileMaskTexture,\nvec3 viewDirectionW,\nvec3 vNormal,\nvec4 lightData,\nivec2 sliceRange,\nfloat glossiness\n) {lightingInfo result;ivec2 tilePosition=ivec2(gl_FragCoord.xy*lightData.xy);int maskHeight=int(lightData.z);tilePosition.y=min(tilePosition.y,maskHeight-1);ivec2 batchRange=sliceRange/CLUSTLIGHT_BATCH;int batchOffset=batchRange.x*CLUSTLIGHT_BATCH;tilePosition.y+=maskHeight*batchRange.x;for (int i=batchRange.x; i<=batchRange.y; i+=1) {uint mask=uint(texelFetch(tileMaskTexture,tilePosition,0).r);tilePosition.y+=maskHeight;int maskOffset=max(sliceRange.x-batchOffset,0);int maskWidth=min(sliceRange.y-batchOffset+1,CLUSTLIGHT_BATCH);mask=extractBits(mask,maskOffset,maskWidth);while (mask != 0u) {uint bit=mask & -mask;mask ^= bit;int position=onlyBitPosition(bit);ClusteredLight light=getClusteredLight(lightDataTexture,batchOffset+maskOffset+position);lightingInfo info;if (light.vLightDirection.w<0.0) {info=computeLighting(viewDirectionW,vNormal,light.vLightData,light.vLightDiffuse.rgb,light.vLightSpecular.rgb,light.vLightDiffuse.a,glossiness);} else {info=computeSpotLighting(viewDirectionW,vNormal,light.vLightData,light.vLightDirection,light.vLightDiffuse.rgb,light.vLightSpecular.rgb,light.vLightDiffuse.a,glossiness);}\nresult.diffuse+=info.diffuse;\n#ifdef SPECULARTERM\nresult.specular+=info.specular;\n#endif\n}\nbatchOffset+=CLUSTLIGHT_BATCH;}\nreturn result;}\n#endif\n";
-    tV.d.IncludesShadersStore[YV] || (tV.d.IncludesShadersStore[YV] = UV);
-    const CV = {
-      name: YV,
-      shader: UV
-    };
-    var lV = PV(55853),
-      EV = PV(55857);
-    const OV = "fresnelFunction",
-      FV = "#ifdef FRESNEL\nfloat computeFresnelTerm(vec3 viewDirection,vec3 worldNormal,float bias,float power)\n{float fresnelTerm=pow(bias+abs(dot(viewDirection,worldNormal)),power);return clamp(fresnelTerm,0.,1.);}\n#endif\n";
-    tV.d.IncludesShadersStore[OV] || (tV.d.IncludesShadersStore[OV] = FV);
-    const KV = {
-      name: OV,
-      shader: FV
-    };
-    var rV = PV(55864),
-      WV = PV(55866),
-      dV = PV(55871),
-      aV = PV(55877),
-      iV = PV(55883),
-      zV = PV(55891),
-      uV = PV(55894),
-      vV = PV(55734),
-      DV = PV(55897),
-      BV = PV(55899),
-      QV = PV(55904),
-      oV = PV(55908);
-    const hV = "defaultFragmentAlpha",
-      qV = "#ifdef OPACITY\nvec4 opacityMap=TEXRD(opacitySampler,vOpacityUV+uvOffset);\n#ifdef OPACITYRGB\nopacityMap.rgb=opacityMap.rgb*vec3(0.3,0.59,0.11);alpha*=(opacityMap.x+opacityMap.y+opacityMap.z)* vOpacityInfos.y;\n#else\nalpha*=opacityMap.a*vOpacityInfos.y;\n#endif\n#endif\n#if defined(VERTEXALPHA) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nalpha*=vColor.a;\n#endif\n#ifdef OPACITYFRESNEL\nfloat opacityFresnelTerm=computeFresnelTerm(viewDirectionW,normalW,opacityParts.z,opacityParts.w);alpha+=opacityParts.x*(1.0-opacityFresnelTerm)+opacityFresnelTerm*opacityParts.y;\n#endif\n#ifdef ALPHATEST\n#ifdef ALPHATEST_AFTERALLALPHACOMPUTATIONS\nif (alpha<alphaCutOff)\ndiscard;\n#endif\n#ifndef ALPHABLEND\nalpha=1.0;\n#endif\n#endif\n";
-    tV.d.IncludesShadersStore[hV] || (tV.d.IncludesShadersStore[hV] = qV);
-    const GV = {
-      name: hV,
-      shader: qV
-    };
-    var JV = PV(55913),
-      NV = PV(55918),
-      RV = PV(55925),
-      MV = PV(55932),
-      AV = PV(55937);
-    const yV = "defaultPixelShader",
-      xV = "#define CUSTOM_FRAGMENT_EXTENSION\n#include<__decl__defaultFragment>\n#if defined(BUMP) || !defined(NORMAL)\n#extension GL_OES_standard_derivatives : enable\n#endif\n#include<prePassDeclaration>[SCENE_MRT_COUNT]\n#include<oitDeclaration>\n#define CUSTOM_FRAGMENT_BEGIN\n#ifdef LOGARITHMICDEPTH\n#extension GL_EXT_frag_depth : enable\n#endif\nvarying vec3 vPositionW;\n#ifdef NORMAL\nvarying vec3 vNormalW;\n#endif\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvarying vec4 vColor;\n#endif\n#if defined(CLUSTLIGHT_BATCH) && CLUSTLIGHT_BATCH>0\nvarying float vViewDepth;\n#endif\n#include<mainUVVaryingDeclaration>[1..7]\n#include<helperFunctions>\n#include<__decl__lightFragment>[0..maxSimultaneousLights]\n#include<lightsFragmentFunctions>\n#include<shadowsFragmentFunctions>\n#include<samplerFragmentDeclaration>(_DEFINENAME_,DIFFUSE,_VARYINGNAME_,Diffuse,_SAMPLERNAME_,diffuse)\n#include<samplerFragmentDeclaration>(_DEFINENAME_,AMBIENT,_VARYINGNAME_,Ambient,_SAMPLERNAME_,ambient)\n#include<samplerFragmentDeclaration>(_DEFINENAME_,OPACITY,_VARYINGNAME_,Opacity,_SAMPLERNAME_,opacity)\n#include<samplerFragmentDeclaration>(_DEFINENAME_,EMISSIVE,_VARYINGNAME_,Emissive,_SAMPLERNAME_,emissive)\n#include<samplerFragmentDeclaration>(_DEFINENAME_,LIGHTMAP,_VARYINGNAME_,Lightmap,_SAMPLERNAME_,lightmap)\n#include<samplerFragmentDeclaration>(_DEFINENAME_,DECAL,_VARYINGNAME_,Decal,_SAMPLERNAME_,decal)\n#ifdef REFRACTION\n#ifdef REFRACTIONMAP_3D\nuniform samplerCube refractionCubeSampler;\n#else\nuniform sampler2D refraction2DSampler;\n#endif\n#endif\n#if defined(SPECULARTERM)\n#include<samplerFragmentDeclaration>(_DEFINENAME_,SPECULAR,_VARYINGNAME_,Specular,_SAMPLERNAME_,specular)\n#endif\n#include<fresnelFunction>\n#ifdef REFLECTION\n#ifdef REFLECTIONMAP_3D\nuniform samplerCube reflectionCubeSampler;\n#else\nuniform sampler2D reflection2DSampler;\n#endif\n#ifdef REFLECTIONMAP_SKYBOX\nvarying vec3 vPositionUVW;\n#else\n#if defined(REFLECTIONMAP_EQUIRECTANGULAR_FIXED) || defined(REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED)\nvarying vec3 vDirectionW;\n#endif\n#endif\n#include<reflectionFunction>\n#endif\n#include<imageProcessingDeclaration>\n#include<imageProcessingFunctions>\n#include<textureRepetitionFunctions>\n#include<bumpFragmentMainFunctions>\n#include<bumpFragmentFunctions>\n#include<clipPlaneFragmentDeclaration>\n#include<logDepthDeclaration>\n#include<fogFragmentDeclaration>\n#define CUSTOM_FRAGMENT_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_FRAGMENT_MAIN_BEGIN\n#include<clipPlaneFragment>\nvec3 viewDirectionW=normalize(vEyePosition.xyz-vPositionW);vec4 baseColor=vec4(1.,1.,1.,1.);vec3 diffuseColor=vDiffuseColor.rgb;float alpha=vDiffuseColor.a;\n#ifdef NORMAL\nvec3 normalW=normalize(vNormalW);\n#else\nvec3 normalW=normalize(cross(dFdx(vPositionW),dFdy(vPositionW)))*vEyePosition.w;\n#endif\n#include<bumpFragment>\n#ifdef TWOSIDEDLIGHTING\nnormalW=gl_FrontFacing ? normalW : -normalW;\n#endif\n#ifdef DIFFUSE\nbaseColor=TEXRD(diffuseSampler,vDiffuseUV+uvOffset);\n#if defined(ALPHATEST) && !defined(ALPHATEST_AFTERALLALPHACOMPUTATIONS)\nif (baseColor.a<alphaCutOff)\ndiscard;\n#endif\n#ifdef ALPHAFROMDIFFUSE\nalpha*=baseColor.a;\n#endif\n#define CUSTOM_FRAGMENT_UPDATE_ALPHA\nbaseColor.rgb*=vDiffuseInfos.y;\n#endif\n#if defined(DECAL) && !defined(DECAL_AFTER_DETAIL)\nvec4 decalColor=texture2D(decalSampler,vDecalUV+uvOffset);\n#include<decalFragment>(surfaceAlbedo,baseColor,GAMMADECAL,_GAMMADECAL_NOTUSED_)\n#endif\n#ifdef DEPTHPREPASS\n#include<defaultFragmentAlpha>\n#endif\n#include<depthPrePass>\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nbaseColor.rgb*=vColor.rgb;\n#endif\n#ifdef DETAIL\nbaseColor.rgb=baseColor.rgb*2.0*mix(0.5,detailColor.r,vDetailInfos.y);\n#endif\n#if defined(DECAL) && defined(DECAL_AFTER_DETAIL)\nvec4 decalColor=texture2D(decalSampler,vDecalUV+uvOffset);\n#include<decalFragment>(surfaceAlbedo,baseColor,GAMMADECAL,_GAMMADECAL_NOTUSED_)\n#endif\n#define CUSTOM_FRAGMENT_UPDATE_DIFFUSE\nvec3 baseAmbientColor=vec3(1.,1.,1.);\n#ifdef AMBIENT\nbaseAmbientColor=TEXRD(ambientSampler,vAmbientUV+uvOffset).rgb*vAmbientInfos.y;\n#endif\n#define CUSTOM_FRAGMENT_BEFORE_LIGHTS\nfloat glossiness=vSpecularColor.a;vec3 specularColor=vSpecularColor.rgb;\n#ifdef SPECULARTERM\n#ifdef SPECULAR\nvec4 specularMapColor=TEXRD(specularSampler,vSpecularUV+uvOffset);specularColor=specularMapColor.rgb;\n#ifdef GLOSSINESS\nglossiness=glossiness*specularMapColor.a;\n#endif\n#endif\n#endif\nvec3 diffuseBase=vec3(0.,0.,0.);lightingInfo info;\n#ifdef SPECULARTERM\nvec3 specularBase=vec3(0.,0.,0.);\n#endif\nfloat shadow=1.;float aggShadow=0.;float numLights=0.;\n#ifdef LIGHTMAP\nvec4 lightmapColor=TEXRD(lightmapSampler,vLightmapUV+uvOffset);\n#ifdef RGBDLIGHTMAP\nlightmapColor.rgb=fromRGBD(lightmapColor);\n#endif\nlightmapColor.rgb*=vLightmapInfos.y;\n#endif\n#include<lightFragment>[0..maxSimultaneousLights]\naggShadow=aggShadow/numLights;vec4 refractionColor=vec4(0.,0.,0.,1.);\n#ifdef REFRACTION\nvec3 refractionVector=normalize(refract(-viewDirectionW,normalW,vRefractionInfos.y));\n#ifdef REFRACTIONMAP_3D\n#ifdef USE_LOCAL_REFRACTIONMAP_CUBIC\nrefractionVector=parallaxCorrectNormal(vPositionW,refractionVector,vRefractionSize,vRefractionPosition);\n#endif\nrefractionVector.y=refractionVector.y*vRefractionInfos.w;vec4 refractionLookup=textureCube(refractionCubeSampler,refractionVector);if (dot(refractionVector,viewDirectionW)<1.0) {refractionColor=refractionLookup;}\n#else\nvec3 vRefractionUVW=vec3(refractionMatrix*(view*vec4(vPositionW+refractionVector*vRefractionInfos.z,1.0)));vec2 refractionCoords=vRefractionUVW.xy/vRefractionUVW.z;refractionCoords.y=1.0-refractionCoords.y;refractionColor=texture2D(refraction2DSampler,refractionCoords);\n#endif\n#ifdef RGBDREFRACTION\nrefractionColor.rgb=fromRGBD(refractionColor);\n#endif\n#ifdef IS_REFRACTION_LINEAR\nrefractionColor.rgb=toGammaSpace(refractionColor.rgb);\n#endif\nrefractionColor.rgb*=vRefractionInfos.x;\n#endif\nvec4 reflectionColor=vec4(0.,0.,0.,1.);\n#ifdef REFLECTION\nvec3 vReflectionUVW=computeReflectionCoords(vec4(vPositionW,1.0),normalW);\n#ifdef REFLECTIONMAP_OPPOSITEZ\nvReflectionUVW.z*=-1.0;\n#endif\n#ifdef REFLECTIONMAP_3D\n#ifdef ROUGHNESS\nfloat bias=vReflectionInfos.y;\n#ifdef SPECULARTERM\n#ifdef SPECULAR\n#ifdef GLOSSINESS\nbias*=(1.0-specularMapColor.a);\n#endif\n#endif\n#endif\nreflectionColor=textureCube(reflectionCubeSampler,vReflectionUVW,bias);\n#else\nreflectionColor=textureCube(reflectionCubeSampler,vReflectionUVW);\n#endif\n#else\nvec2 coords=vReflectionUVW.xy;\n#ifdef REFLECTIONMAP_PROJECTION\ncoords/=vReflectionUVW.z;\n#endif\ncoords.y=1.0-coords.y;reflectionColor=texture2D(reflection2DSampler,coords);\n#endif\n#ifdef RGBDREFLECTION\nreflectionColor.rgb=fromRGBD(reflectionColor);\n#endif\n#ifdef IS_REFLECTION_LINEAR\nreflectionColor.rgb=toGammaSpace(reflectionColor.rgb);\n#endif\nreflectionColor.rgb*=vReflectionInfos.x;\n#ifdef REFLECTIONFRESNEL\nfloat reflectionFresnelTerm=computeFresnelTerm(viewDirectionW,normalW,reflectionRightColor.a,reflectionLeftColor.a);\n#ifdef REFLECTIONFRESNELFROMSPECULAR\n#ifdef SPECULARTERM\nreflectionColor.rgb*=specularColor.rgb*(1.0-reflectionFresnelTerm)+reflectionFresnelTerm*reflectionRightColor.rgb;\n#else\nreflectionColor.rgb*=reflectionLeftColor.rgb*(1.0-reflectionFresnelTerm)+reflectionFresnelTerm*reflectionRightColor.rgb;\n#endif\n#else\nreflectionColor.rgb*=reflectionLeftColor.rgb*(1.0-reflectionFresnelTerm)+reflectionFresnelTerm*reflectionRightColor.rgb;\n#endif\n#endif\n#endif\n#ifdef REFRACTIONFRESNEL\nfloat refractionFresnelTerm=computeFresnelTerm(viewDirectionW,normalW,refractionRightColor.a,refractionLeftColor.a);refractionColor.rgb*=refractionLeftColor.rgb*(1.0-refractionFresnelTerm)+refractionFresnelTerm*refractionRightColor.rgb;\n#endif\n#ifndef DEPTHPREPASS\n#include<defaultFragmentAlpha>\n#endif\nvec3 emissiveColor=vEmissiveColor;\n#ifdef EMISSIVE\nemissiveColor+=TEXRD(emissiveSampler,vEmissiveUV+uvOffset).rgb*vEmissiveInfos.y;\n#endif\n#ifdef EMISSIVEFRESNEL\nfloat emissiveFresnelTerm=computeFresnelTerm(viewDirectionW,normalW,emissiveRightColor.a,emissiveLeftColor.a);emissiveColor*=emissiveLeftColor.rgb*(1.0-emissiveFresnelTerm)+emissiveFresnelTerm*emissiveRightColor.rgb;\n#endif\n#ifdef DIFFUSEFRESNEL\nfloat diffuseFresnelTerm=computeFresnelTerm(viewDirectionW,normalW,diffuseRightColor.a,diffuseLeftColor.a);diffuseBase*=diffuseLeftColor.rgb*(1.0-diffuseFresnelTerm)+diffuseFresnelTerm*diffuseRightColor.rgb;\n#endif\n#ifdef EMISSIVEASILLUMINATION\nvec3 finalDiffuse=clamp(diffuseBase*diffuseColor+vAmbientColor,0.0,1.0)*baseColor.rgb;\n#else\n#ifdef LINKEMISSIVEWITHDIFFUSE\nvec3 finalDiffuse=clamp((diffuseBase+emissiveColor)*diffuseColor+vAmbientColor,0.0,1.0)*baseColor.rgb;\n#else\nvec3 finalDiffuse=clamp(diffuseBase*diffuseColor+emissiveColor+vAmbientColor,0.0,1.0)*baseColor.rgb;\n#endif\n#endif\n#ifdef SPECULARTERM\nvec3 finalSpecular=specularBase*specularColor;\n#ifdef SPECULAROVERALPHA\nalpha=clamp(alpha+dot(finalSpecular,vec3(0.3,0.59,0.11)),0.,1.);\n#endif\n#else\nvec3 finalSpecular=vec3(0.0);\n#endif\n#ifdef REFLECTIONOVERALPHA\nalpha=clamp(alpha+dot(reflectionColor.rgb,vec3(0.3,0.59,0.11)),0.,1.);\n#endif\n#ifdef EMISSIVEASILLUMINATION\nvec4 color=vec4(clamp(finalDiffuse*baseAmbientColor+finalSpecular+reflectionColor.rgb+emissiveColor+refractionColor.rgb,0.0,1.0),alpha);\n#else\nvec4 color=vec4(finalDiffuse*baseAmbientColor+finalSpecular+reflectionColor.rgb+refractionColor.rgb,alpha);\n#endif\n#ifdef LIGHTMAP\n#ifndef LIGHTMAPEXCLUDED\n#ifdef USELIGHTMAPASSHADOWMAP\ncolor.rgb*=lightmapColor.rgb;\n#else\ncolor.rgb+=lightmapColor.rgb;\n#endif\n#endif\n#endif\n#define CUSTOM_FRAGMENT_BEFORE_FOG\ncolor.rgb=max(color.rgb,0.);\n#include<logDepthFragment>\n#include<fogFragment>\n#ifdef IMAGEPROCESSINGPOSTPROCESS\ncolor.rgb=toLinearSpace(color.rgb);\n#else\n#ifdef IMAGEPROCESSING\ncolor.rgb=toLinearSpace(color.rgb);color=applyImageProcessing(color);\n#endif\n#endif\ncolor.a*=visibility;\n#ifdef PREMULTIPLYALPHA\ncolor.rgb*=color.a;\n#endif\n#define CUSTOM_FRAGMENT_BEFORE_FRAGCOLOR\n#ifdef PREPASS\n#if SCENE_MRT_COUNT>0\n#ifdef ALPHATEST\nfloat writeGeometryInfo=1.0;\n#else\nfloat writeGeometryInfo=color.a>0.4 ? 1.0 : 0.0;\n#endif\n#ifdef PREPASS_COLOR\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_COLOR_INDEX,color); \n#endif\n#ifdef PREPASS_POSITION\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_POSITION_INDEX,vec4(vPositionW,writeGeometryInfo));\n#endif\n#ifdef PREPASS_OBJECT_ID\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_OBJECT_ID_INDEX,encodeObjectId(objectId)*writeGeometryInfo);\n#endif\n#ifdef PREPASS_MESH_BLEND_TAG\nmeshBlendTagOutput=writeGeometryInfo>0.0 ? uvec4(uint(meshBlendTag),0u,0u,0u) : uvec4(0u);\n#endif\n#ifdef PREPASS_LOCAL_POSITION\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_LOCAL_POSITION_INDEX,vec4(vPosition,writeGeometryInfo));\n#endif\n#if defined(PREPASS_VELOCITY)\nvec2 a=(vCurrentPosition.xy/vCurrentPosition.w)*0.5+0.5;vec2 b=(vPreviousPosition.xy/vPreviousPosition.w)*0.5+0.5;vec2 velocity=abs(a-b);velocity=vec2(pow(velocity.x,1.0/3.0),pow(velocity.y,1.0/3.0))*sign(a-b)*0.5+0.5;WRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_VELOCITY_INDEX,vec4(velocity,0.0,writeGeometryInfo));\n#elif defined(PREPASS_VELOCITY_LINEAR)\nvec2 velocity=vec2(0.5)*((vPreviousPosition.xy/vPreviousPosition.w)-(vCurrentPosition.xy/vCurrentPosition.w));WRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_VELOCITY_LINEAR_INDEX,vec4(velocity,0.0,writeGeometryInfo));\n#endif\n#ifdef PREPASS_IRRADIANCE\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_IRRADIANCE_INDEX,vec4(0.0,0.0,0.0,writeGeometryInfo)); \n#endif\n#ifdef PREPASS_DEPTH\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_DEPTH_INDEX,vec4(vViewPos.z,0.0,0.0,writeGeometryInfo)); \n#endif\n#ifdef PREPASS_SCREENSPACE_DEPTH\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_SCREENSPACE_DEPTH_INDEX,vec4(gl_FragCoord.z,0.0,0.0,writeGeometryInfo));\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_NORMALIZED_VIEW_DEPTH_INDEX,vec4(vNormViewDepth,0.0,0.0,writeGeometryInfo));\n#endif\n#ifdef PREPASS_NORMAL\n#ifdef PREPASS_NORMAL_WORLDSPACE\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_NORMAL_INDEX,vec4(normalW,writeGeometryInfo));\n#else\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_NORMAL_INDEX,vec4(normalize((view*vec4(normalW,0.0)).rgb),writeGeometryInfo));\n#endif\n#endif\n#ifdef PREPASS_WORLD_NORMAL\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_WORLD_NORMAL_INDEX,vec4(normalW*0.5+0.5,writeGeometryInfo));\n#endif\n#ifdef PREPASS_ALBEDO\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_ALBEDO_INDEX,vec4(baseColor.rgb,writeGeometryInfo));\n#endif\n#ifdef PREPASS_ALBEDO_SQRT\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_ALBEDO_SQRT_INDEX,vec4(sqrt(baseColor.rgb),writeGeometryInfo));\n#endif\n#ifdef PREPASS_REFLECTIVITY\n#if defined(SPECULAR)\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_REFLECTIVITY_INDEX,vec4(toLinearSpace(specularMapColor))*writeGeometryInfo); \n#else\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_REFLECTIVITY_INDEX,vec4(toLinearSpace(specularColor),1.0)*writeGeometryInfo);\n#endif\n#endif\n#endif\n#endif\n#if !defined(PREPASS) || defined(WEBGL2)\ngl_FragColor=color;\n#endif\n#include<oitFragment>\n#if ORDER_INDEPENDENT_TRANSPARENCY\nif (fragDepth==nearestDepth) {frontColor.rgb+=color.rgb*color.a*alphaMultiplier;frontColor.a=1.0-alphaMultiplier*(1.0-color.a);} else {backColor+=color;}\n#endif\n#define CUSTOM_FRAGMENT_MAIN_END\n}\n";
-    tV.d.ShadersStore[yV] || (tV.d.ShadersStore[yV] = xV);
-    const HV = [pV.d, SV, gV.b, jV.b, ZV.c, cV.c, bV.c, kV.b, LV.e, TV.d, wV.c, nV.e, eV.e, sV.c, CV, lV.e, EV.d, KV, rV.c, WV.d, dV.c, aV.e, iV.c, zV.c, uV.c, vV.d, DV.b, BV.d, QV.e, oV.e, GV, JV.c, NV.b, RV.b, MV.c, AV.e];
-    for (const VX of HV) tV.d.IncludesShadersStore[VX.name] || (tV.d.IncludesShadersStore[VX.name] = VX.shader);
-    const mV = {
-      name: yV,
-      shader: xV
+    var qU = yU(39975),
+      RU = yU(40012),
+      DU = yU(43371),
+      VU = yU(39979),
+      kU = yU(40088);
+    class MU {
+      constructor(UU, oU, yU, qU) {
+        this.name = UU, this.worldAxisForNormal = oU, this.worldAxisForFileX = yU, this.worldAxisForFileY = qU
+      }
     }
+    class ZU {
+      static _NearestPow2Floor(UU) {
+        return UU <= 1 ? 1 : 1 << Math.floor(Math.log2(UU))
+      }
+      static ConvertCubeMapTextureToSphericalPolynomial(UU) {
+        if (!UU.isCube) return null;
+        UU.iW()?.Ep().flushFramebuffer();
+        const oU = UU.getSize().width,
+          yU = UU._sphericalPolynomialTargetSize,
+          qU = yU > 0 ? this._NearestPow2Floor(yU) : 0,
+          RU = !UU.noMipmap && !0 === UU._texture?.generateMipMaps,
+          DU = qU > 0 && qU < oU && RU,
+          VU = DU ? Math.max(0, Math.round(Math.log2(oU / qU))) : 0,
+          kU = DU ? Math.max(1, Math.floor(oU / Math.pow(2, VU))) : oU,
+          MU = UU.readPixels(0, VU, void 0, !1),
+          ZU = UU.readPixels(1, VU, void 0, !1);
+        let nU, TU;
+        UU.isRenderTarget ? (nU = UU.readPixels(3, VU, void 0, !1), TU = UU.readPixels(2, VU, void 0, !1)) : (nU = UU.readPixels(2, VU, void 0, !1), TU = UU.readPixels(3, VU, void 0, !1));
+        const hU = UU.readPixels(4, VU, void 0, !1),
+          PU = UU.readPixels(5, VU, void 0, !1),
+          pU = UU.gammaSpace,
+          mU = qU > 0 && qU < oU && !DU;
+        return new Promise((UU => {
+          Promise.all([ZU, MU, nU, TU, hU, PU]).then((yU => {
+            let [RU, DU, VU, MU, ZU, nU] = yU, TU = kU;
+            if (mU) {
+              const UU = 4;
+              RU = this._DownsampleFace(RU, oU, qU, UU), DU = this._DownsampleFace(DU, oU, qU, UU), VU = this._DownsampleFace(VU, oU, qU, UU), MU = this._DownsampleFace(MU, oU, qU, UU), ZU = this._DownsampleFace(ZU, oU, qU, UU), nU = this._DownsampleFace(nU, oU, qU, UU), TU = qU
+            }
+            const hU = {
+              size: TU,
+              right: DU,
+              left: RU,
+              up: VU,
+              down: MU,
+              front: ZU,
+              back: nU,
+              format: 5,
+              type: RU instanceof Float32Array ? 1 : 0,
+              gammaSpace: pU
+            };
+            UU(this.ConvertCubeMapToSphericalPolynomial(hU))
+          }))
+        }))
+      }
+      static _AreaElement(UU, oU) {
+        return Math.atan2(UU * oU, Math.sqrt(UU * UU + oU * oU + 1))
+      }
+      static _DownsampleFace(UU, oU, yU, qU) {
+        const RU = UU instanceof Float32Array ? UU : Float32Array.from(UU),
+          DU = yU * yU * qU,
+          VU = new Float32Array(DU),
+          kU = oU / yU,
+          MU = 1 / (kU * kU);
+        for (let nU = 0; nU < yU; nU++) {
+          const UU = Math.floor(nU * kU),
+            DU = Math.floor((nU + 1) * kU);
+          for (let ZU = 0; ZU < yU; ZU++) {
+            const TU = Math.floor(ZU * kU),
+              hU = Math.floor((ZU + 1) * kU),
+              PU = (nU * yU + ZU) * qU;
+            for (let yU = 0; yU < qU; yU++) {
+              let kU = 0;
+              for (let VU = UU; VU < DU; VU++)
+                for (let UU = TU; UU < hU; UU++) kU += RU[(VU * oU + UU) * qU + yU];
+              VU[PU + yU] = kU * MU
+            }
+          }
+        }
+        if (UU instanceof Float32Array) return VU;
+        const ZU = new(0, UU.constructor)(DU);
+        for (let nU = 0; nU < DU; nU++) ZU[nU] = VU[nU] + .5 | 0;
+        return ZU
+      }
+      static ConvertCubeMapToSphericalPolynomial(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const yU = oU > 0 ? this._NearestPow2Floor(oU) : 0;
+        if (yU > 0 && UU.size > yU) {
+          const oU = 5 === UU.format ? 4 : 3,
+            qU = ["right", "left", "up", "down", "front", "back"],
+            RU = {};
+          for (const DU of qU) RU[DU] = this._DownsampleFace(UU[DU], UU.size, yU, oU);
+          UU = {
+            ...UU,
+            ...RU,
+            size: yU
+          }
+        }
+        const qU = new DU.c;
+        let MU = 0;
+        const ZU = 2 / UU.size,
+          nU = ZU,
+          TU = .5 * ZU,
+          hU = TU - 1;
+        for (let DU = 0; DU < 6; DU++) {
+          const oU = this._FileFaces[DU],
+            yU = UU[oU.name];
+          let PU = hU;
+          const pU = 5 === UU.format ? 4 : 3;
+          for (let DU = 0; DU < UU.size; DU++) {
+            let mU = hU;
+            for (let nU = 0; nU < UU.size; nU++) {
+              const hU = oU.worldAxisForFileX.scale(mU).add(oU.worldAxisForFileY.scale(PU)).add(oU.worldAxisForNormal);
+              hU.normalize();
+              const CU = this._AreaElement(mU - TU, PU - TU) - this._AreaElement(mU - TU, PU + TU) - this._AreaElement(mU + TU, PU - TU) + this._AreaElement(mU + TU, PU + TU);
+              let wU = yU[DU * UU.size * pU + nU * pU + 0],
+                KU = yU[DU * UU.size * pU + nU * pU + 1],
+                FU = yU[DU * UU.size * pU + nU * pU + 2];
+              isNaN(wU) && (wU = 0), isNaN(KU) && (KU = 0), isNaN(FU) && (FU = 0), 0 === UU.type && (wU /= 255, KU /= 255, FU /= 255), UU.gammaSpace && (wU = Math.pow((0, RU.Clamp)(wU), VU.h), KU = Math.pow((0, RU.Clamp)(KU), VU.h), FU = Math.pow((0, RU.Clamp)(FU), VU.h));
+              const eU = this.MAX_HDRI_VALUE;
+              if (this.PRESERVE_CLAMPED_COLORS) {
+                const UU = Math.max(wU, KU, FU);
+                if (UU > eU) {
+                  const oU = eU / UU;
+                  wU *= oU, KU *= oU, FU *= oU
+                }
+              } else wU = (0, RU.Clamp)(wU, 0, eU), KU = (0, RU.Clamp)(KU, 0, eU), FU = (0, RU.Clamp)(FU, 0, eU);
+              const lU = new kU.d(wU, KU, FU);
+              qU.addLight(hU, lU, CU), MU += CU, mU += ZU
+            }
+            PU += nU
+          }
+        }
+        const PU = 6 * (4 * Math.PI) / 6 / MU;
+        return qU.scaleInPlace(PU), qU.convertIncidentRadianceToIrradiance(), qU.convertIrradianceToLambertianRadiance(), DU.d.FromHarmonics(qU)
+      }
+    }
+    ZU._FileFaces = [new MU("right", new qU.q(1, 0, 0), new qU.q(0, 0, -1), new qU.q(0, -1, 0)), new MU("left", new qU.q(-1, 0, 0), new qU.q(0, 0, 1), new qU.q(0, -1, 0)), new MU("up", new qU.q(0, 1, 0), new qU.q(1, 0, 0), new qU.q(0, 0, 1)), new MU("down", new qU.q(0, -1, 0), new qU.q(1, 0, 0), new qU.q(0, 0, -1)), new MU("front", new qU.q(0, 0, 1), new qU.q(1, 0, 0), new qU.q(0, -1, 0)), new MU("back", new qU.q(0, 0, -1), new qU.q(-1, 0, 0), new qU.q(0, -1, 0))], ZU.MAX_HDRI_VALUE = 4096, ZU.PRESERVE_CLAMPED_COLORS = !1
+  },
+  56209: (UU, oU, yU) => {
+    yU.d(oU, {
+      DDSTools: () => pU
+    });
+    var qU = yU(40012),
+      RU = yU(41680),
+      DU = yU(56214),
+      VU = yU(43452);
+    const kU = 131072,
+      MU = 131072;
+
+    function ZU(UU) {
+      return UU.charCodeAt(0) + (UU.charCodeAt(1) << 8) + (UU.charCodeAt(2) << 16) + (UU.charCodeAt(3) << 24)
+    }
+    const nU = ZU("DXT1"),
+      TU = ZU("DXT3"),
+      hU = ZU("DXT5"),
+      PU = ZU("DX10");
+    class pU {
+      static GetDDSInfo(UU) {
+        const oU = new Int32Array(UU.buffer, UU.byteOffset, 31),
+          yU = new Int32Array(UU.buffer, UU.byteOffset, 35);
+        let qU = 1;
+        oU[2] & kU && (qU = Math.max(1, oU[7]));
+        const RU = oU[21],
+          DU = RU === PU ? yU[32] : 0;
+        let VU = 0;
+        switch (RU) {
+          case 113:
+            VU = 2;
+            break;
+          case 116:
+            VU = 1;
+            break;
+          case PU:
+            if (10 === DU) {
+              VU = 2;
+              break
+            }
+            if (2 === DU) {
+              VU = 1;
+              break
+            }
+        }
+        return {
+          width: oU[4],
+          height: oU[3],
+          mipmapCount: qU,
+          isFourCC: 4 === (4 & oU[20]),
+          isRGB: 64 === (64 & oU[20]),
+          isLuminance: (oU[20] & MU) === MU,
+          isCube: 512 === (512 & oU[28]),
+          isCompressed: RU === nU || RU === TU || RU === hU,
+          dxgiFormat: DU,
+          textureType: VU
+        }
+      }
+      static _GetHalfFloatAsFloatRGBAArrayBuffer(UU, oU, yU, qU, RU, DU) {
+        const kU = new Float32Array(qU),
+          MU = new Uint16Array(RU, yU);
+        let ZU = 0;
+        for (let nU = 0; nU < oU; nU++)
+          for (let oU = 0; oU < UU; oU++) {
+            const yU = 4 * (oU + nU * UU);
+            kU[ZU] = (0, VU.b)(MU[yU]), kU[ZU + 1] = (0, VU.b)(MU[yU + 1]), kU[ZU + 2] = (0, VU.b)(MU[yU + 2]), pU.StoreLODInAlphaChannel ? kU[ZU + 3] = DU : kU[ZU + 3] = (0, VU.b)(MU[yU + 3]), ZU += 4
+          }
+        return kU
+      }
+      static _GetHalfFloatRGBAArrayBuffer(UU, oU, yU, qU, RU, DU) {
+        if (pU.StoreLODInAlphaChannel) {
+          const kU = new Uint16Array(qU),
+            MU = new Uint16Array(RU, yU);
+          let ZU = 0;
+          for (let yU = 0; yU < oU; yU++)
+            for (let oU = 0; oU < UU; oU++) {
+              const qU = 4 * (oU + yU * UU);
+              kU[ZU] = MU[qU], kU[ZU + 1] = MU[qU + 1], kU[ZU + 2] = MU[qU + 2], kU[ZU + 3] = (0, VU.g)(DU), ZU += 4
+            }
+          return kU
+        }
+        return new Uint16Array(RU, yU, qU)
+      }
+      static _GetFloatRGBAArrayBuffer(UU, oU, yU, qU, RU, DU) {
+        if (pU.StoreLODInAlphaChannel) {
+          const VU = new Float32Array(qU),
+            kU = new Float32Array(RU, yU);
+          let MU = 0;
+          for (let yU = 0; yU < oU; yU++)
+            for (let oU = 0; oU < UU; oU++) {
+              const qU = 4 * (oU + yU * UU);
+              VU[MU] = kU[qU], VU[MU + 1] = kU[qU + 1], VU[MU + 2] = kU[qU + 2], VU[MU + 3] = DU, MU += 4
+            }
+          return VU
+        }
+        return new Float32Array(RU, yU, qU)
+      }
+      static _GetFloatAsHalfFloatRGBAArrayBuffer(UU, oU, yU, qU, RU, DU) {
+        const kU = new Uint16Array(qU),
+          MU = new Float32Array(RU, yU);
+        let ZU = 0;
+        for (let nU = 0; nU < oU; nU++)
+          for (let oU = 0; oU < UU; oU++) kU[ZU] = (0, VU.g)(MU[ZU]), kU[ZU + 1] = (0, VU.g)(MU[ZU + 1]), kU[ZU + 2] = (0, VU.g)(MU[ZU + 2]), pU.StoreLODInAlphaChannel ? kU[ZU + 3] = (0, VU.g)(DU) : kU[ZU + 3] = (0, VU.g)(MU[ZU + 3]), ZU += 4;
+        return kU
+      }
+      static _GetFloatAsUIntRGBAArrayBuffer(UU, oU, yU, RU, DU, VU) {
+        const kU = new Uint8Array(RU),
+          MU = new Float32Array(DU, yU);
+        let ZU = 0;
+        for (let nU = 0; nU < oU; nU++)
+          for (let oU = 0; oU < UU; oU++) {
+            const yU = 4 * (oU + nU * UU);
+            kU[ZU] = 255 * (0, qU.Clamp)(MU[yU]), kU[ZU + 1] = 255 * (0, qU.Clamp)(MU[yU + 1]), kU[ZU + 2] = 255 * (0, qU.Clamp)(MU[yU + 2]), pU.StoreLODInAlphaChannel ? kU[ZU + 3] = VU : kU[ZU + 3] = 255 * (0, qU.Clamp)(MU[yU + 3]), ZU += 4
+          }
+        return kU
+      }
+      static _GetHalfFloatAsUIntRGBAArrayBuffer(UU, oU, yU, RU, DU, kU) {
+        const MU = new Uint8Array(RU),
+          ZU = new Uint16Array(DU, yU);
+        let nU = 0;
+        for (let TU = 0; TU < oU; TU++)
+          for (let oU = 0; oU < UU; oU++) {
+            const yU = 4 * (oU + TU * UU);
+            MU[nU] = 255 * (0, qU.Clamp)((0, VU.b)(ZU[yU])), MU[nU + 1] = 255 * (0, qU.Clamp)((0, VU.b)(ZU[yU + 1])), MU[nU + 2] = 255 * (0, qU.Clamp)((0, VU.b)(ZU[yU + 2])), pU.StoreLODInAlphaChannel ? MU[nU + 3] = kU : MU[nU + 3] = 255 * (0, qU.Clamp)((0, VU.b)(ZU[yU + 3])), nU += 4
+          }
+        return MU
+      }
+      static _GetRGBAArrayBuffer(UU, oU, yU, qU, RU, DU, VU, kU, MU) {
+        const ZU = new Uint8Array(qU),
+          nU = new Uint8Array(RU, yU);
+        let TU = 0;
+        for (let hU = 0; hU < oU; hU++)
+          for (let oU = 0; oU < UU; oU++) {
+            const yU = 4 * (oU + hU * UU);
+            ZU[TU] = nU[yU + DU], ZU[TU + 1] = nU[yU + VU], ZU[TU + 2] = nU[yU + kU], ZU[TU + 3] = nU[yU + MU], TU += 4
+          }
+        return ZU
+      }
+      static _ExtractLongWordOrder(UU) {
+        return 0 === UU || 255 === UU || -16777216 === UU ? 0 : 1 + pU._ExtractLongWordOrder(UU >> 8)
+      }
+      static _GetRGBArrayBuffer(UU, oU, yU, qU, RU, DU, VU, kU) {
+        const MU = new Uint8Array(qU),
+          ZU = new Uint8Array(RU, yU);
+        let nU = 0;
+        for (let TU = 0; TU < oU; TU++)
+          for (let oU = 0; oU < UU; oU++) {
+            const yU = 3 * (oU + TU * UU);
+            MU[nU] = ZU[yU + DU], MU[nU + 1] = ZU[yU + VU], MU[nU + 2] = ZU[yU + kU], nU += 3
+          }
+        return MU
+      }
+      static _GetLuminanceArrayBuffer(UU, oU, yU, qU, RU) {
+        const DU = new Uint8Array(qU),
+          VU = new Uint8Array(RU, yU);
+        let kU = 0;
+        for (let MU = 0; MU < oU; MU++)
+          for (let oU = 0; oU < UU; oU++) {
+            const yU = oU + MU * UU;
+            DU[kU] = VU[yU], kU++
+          }
+        return DU
+      }
+      static UploadDDSLevels(UU, oU, yU, qU, VU, MU) {
+        let ZU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : -1,
+          mU = arguments.length > 7 ? arguments[7] : void 0,
+          CU = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
+          wU = null;
+        qU.sphericalPolynomial && (wU = []);
+        const KU = !!UU.getCaps().s3tc;
+        oU.generateMipMaps = VU;
+        const FU = new Int32Array(yU.buffer, yU.byteOffset, 31);
+        let eU, lU, sU, rU, aU, OU, JU, GU = 0,
+          YU = 0,
+          QU = 1;
+        if (542327876 !== FU[0]) return void RU.d.Error("Invalid magic number in DDS header");
+        if (!qU.isFourCC && !qU.isRGB && !qU.isLuminance) return void RU.d.Error("Unsupported format, must contain a FourCC, RGB or LUMINANCE code");
+        if (qU.isCompressed && !KU) return void RU.d.Error("Compressed textures are not supported on this platform.");
+        let AU = FU[22];
+        rU = FU[1] + 4;
+        let HU = !1;
+        if (qU.isFourCC) switch (eU = FU[21], eU) {
+          case nU:
+            QU = 8, YU = 33777;
+            break;
+          case TU:
+            QU = 16, YU = 33778;
+            break;
+          case hU:
+            QU = 16, YU = 33779;
+            break;
+          case 113:
+            HU = !0, AU = 64;
+            break;
+          case 116:
+            HU = !0, AU = 128;
+            break;
+          case PU: {
+            rU += 20;
+            let UU = !1;
+            switch (qU.dxgiFormat) {
+              case 10:
+                HU = !0, AU = 64, UU = !0;
+                break;
+              case 2:
+                HU = !0, AU = 128, UU = !0;
+                break;
+              case 88:
+                qU.isRGB = !0, qU.isFourCC = !1, AU = 32, UU = !0
+            }
+            if (UU) break
+          }
+          default:
+            return void RU.d.Error(["Unsupported FourCC code:", (bU = eU, String.fromCharCode(255 & bU, bU >> 8 & 255, bU >> 16 & 255, bU >> 24 & 255))])
+        }
+        var bU;
+        const xU = pU._ExtractLongWordOrder(FU[23]),
+          NU = pU._ExtractLongWordOrder(FU[24]),
+          zU = pU._ExtractLongWordOrder(FU[25]),
+          vU = pU._ExtractLongWordOrder(FU[26]);
+        HU && (YU = UU._getRGBABufferInternalSizedFormat(qU.textureType)), OU = 1, FU[2] & kU && !1 !== VU && (OU = Math.max(1, FU[7]));
+        const tU = mU || 0,
+          gU = UU.getCaps();
+        for (let RU = tU; RU < MU; RU++) {
+          for (lU = FU[4], sU = FU[3], JU = 0; JU < OU; ++JU) {
+            if (-1 === ZU || ZU === JU) {
+              const DU = -1 === ZU ? JU : 0;
+              if (!qU.isCompressed && qU.isFourCC) {
+                oU.format = 5, GU = lU * sU * 4;
+                let qU = null;
+                if (UU._badOS || UU._badDesktopOS || !gU.textureHalfFloat && !gU.textureFloat) 128 === AU ? (qU = pU._GetFloatAsUIntRGBAArrayBuffer(lU, sU, yU.byteOffset + rU, GU, yU.buffer, DU), wU && 0 == DU && wU.push(pU._GetFloatRGBAArrayBuffer(lU, sU, yU.byteOffset + rU, GU, yU.buffer, DU))) : 64 === AU && (qU = pU._GetHalfFloatAsUIntRGBAArrayBuffer(lU, sU, yU.byteOffset + rU, GU, yU.buffer, DU), wU && 0 == DU && wU.push(pU._GetHalfFloatAsFloatRGBAArrayBuffer(lU, sU, yU.byteOffset + rU, GU, yU.buffer, DU))), oU.type = 0;
+                else {
+                  const UU = gU.textureFloat && (CU && gU.textureFloatLinearFiltering || !CU),
+                    RU = gU.textureHalfFloat && (CU && gU.textureHalfFloatLinearFiltering || !CU),
+                    VU = (128 === AU || 64 === AU && !RU) && UU ? 1 : (64 === AU || 128 === AU && !UU) && RU ? 2 : 0;
+                  let kU, MU = null;
+                  if (128 === AU) switch (VU) {
+                    case 1:
+                      kU = pU._GetFloatRGBAArrayBuffer, MU = null;
+                      break;
+                    case 2:
+                      kU = pU._GetFloatAsHalfFloatRGBAArrayBuffer, MU = pU._GetFloatRGBAArrayBuffer;
+                      break;
+                    case 0:
+                      kU = pU._GetFloatAsUIntRGBAArrayBuffer, MU = pU._GetFloatRGBAArrayBuffer
+                  } else switch (VU) {
+                    case 1:
+                      kU = pU._GetHalfFloatAsFloatRGBAArrayBuffer, MU = null;
+                      break;
+                    case 2:
+                      kU = pU._GetHalfFloatRGBAArrayBuffer, MU = pU._GetHalfFloatAsFloatRGBAArrayBuffer;
+                      break;
+                    case 0:
+                      kU = pU._GetHalfFloatAsUIntRGBAArrayBuffer, MU = pU._GetHalfFloatAsFloatRGBAArrayBuffer
+                  }
+                  oU.type = VU, qU = kU(lU, sU, yU.byteOffset + rU, GU, yU.buffer, DU), wU && 0 == DU && wU.push(MU ? MU(lU, sU, yU.byteOffset + rU, GU, yU.buffer, DU) : qU)
+                }
+                qU && UU._uploadDataToTextureDirectly(oU, qU, RU, DU)
+              } else if (qU.isRGB) oU.type = 0, 24 === AU ? (oU.format = 4, GU = lU * sU * 3, aU = pU._GetRGBArrayBuffer(lU, sU, yU.byteOffset + rU, GU, yU.buffer, xU, NU, zU), UU._uploadDataToTextureDirectly(oU, aU, RU, DU)) : (oU.format = 5, GU = lU * sU * 4, aU = pU._GetRGBAArrayBuffer(lU, sU, yU.byteOffset + rU, GU, yU.buffer, xU, NU, zU, vU), UU._uploadDataToTextureDirectly(oU, aU, RU, DU));
+              else if (qU.isLuminance) {
+                const qU = UU._getUnpackAlignement(),
+                  VU = lU;
+                GU = Math.floor((lU + qU - 1) / qU) * qU * (sU - 1) + VU, aU = pU._GetLuminanceArrayBuffer(lU, sU, yU.byteOffset + rU, GU, yU.buffer), oU.format = 1, oU.type = 0, UU._uploadDataToTextureDirectly(oU, aU, RU, DU)
+              } else GU = Math.max(4, lU) / 4 * Math.max(4, sU) / 4 * QU, aU = new Uint8Array(yU.buffer, yU.byteOffset + rU, GU), oU.type = 0, UU._uploadCompressedDataToTextureDirectly(oU, YU, lU, sU, aU, RU, DU)
+            }
+            rU += AU ? lU * sU * (AU / 8) : GU, lU *= .5, sU *= .5, lU = Math.max(1, lU), sU = Math.max(1, sU)
+          }
+          if (void 0 !== mU) break
+        }
+        wU && wU.length > 0 ? qU.sphericalPolynomial = DU.e.ConvertCubeMapToSphericalPolynomial({
+          size: FU[4],
+          right: wU[0],
+          left: wU[1],
+          up: wU[2],
+          down: wU[3],
+          front: wU[4],
+          back: wU[5],
+          format: 5,
+          type: 1,
+          gammaSpace: !1
+        }) : qU.sphericalPolynomial = void 0
+      }
+    }
+    pU.StoreLODInAlphaChannel = !1
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

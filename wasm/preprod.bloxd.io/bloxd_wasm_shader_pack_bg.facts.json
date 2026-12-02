@@ -2,17 +2,17 @@
  "context": {
   "module": "bloxd_wasm_shader_pack_bg",
   "environment": "preprod.bloxd.io",
-  "build": "e4gpbt.0c8acc4d",
-  "url": "https://preprod.bloxd.io/static/media/bloxd_wasm_shader_pack_bg.0fc36b8a27cfce59f33b.wasm",
-  "sha256": "0066ecf5e369f8532291239c997407a95b2a5eaff77ee40e1c4f9cb4ac4c2241",
-  "analyzed_at": "2026-12-02T20:23:43+09:00",
-  "referenced_by": "155.js"
+  "build": "rnibpp.06cc369f",
+  "url": "https://preprod.bloxd.io/static/media/bloxd_wasm_shader_pack_bg.7aeae3c50cc416e2871d.wasm",
+  "sha256": "3fdad93dc331cb8f1db7b94eedc921067064c7d2afb29dc53c84e3880a1e668c",
+  "analyzed_at": "2026-12-03T00:32:56+09:00",
+  "referenced_by": "157.js"
  },
  "facts": {
   "schema": 1,
   "header": {
    "version": 1,
-   "size": 349759
+   "size": 344640
   },
   "sections": [
    {
@@ -71,13 +71,13 @@
    {
     "id": 10,
     "name": "code",
-    "bytes": 282632,
+    "bytes": 282593,
     "count": 269
    },
    {
     "id": 11,
     "name": "data",
-    "bytes": 65891,
+    "bytes": 60811,
     "count": 128
    },
    {
@@ -146,71 +146,71 @@
   },
   "imports": [
    {
-    "module": "d0dM",
-    "name": "hji2",
+    "module": "Q8XM",
+    "name": "u7DE",
     "kind": "func",
     "index": 0,
     "type": "(i32 i32) -> ()"
    },
    {
-    "module": "d0dM",
-    "name": "F2xb",
+    "module": "Q8XM",
+    "name": "Ayfz",
     "kind": "func",
     "index": 1,
     "type": "(i32) -> ()"
    },
    {
-    "module": "d0dM",
-    "name": "wdVR",
+    "module": "Q8XM",
+    "name": "TOir",
     "kind": "func",
     "index": 2,
     "type": "(i32) -> (i32)"
    },
    {
-    "module": "d0dM",
-    "name": "ab9s",
+    "module": "Q8XM",
+    "name": "ckQz",
     "kind": "func",
     "index": 3,
     "type": "(i32 i32) -> (f64)"
    },
    {
-    "module": "d0dM",
-    "name": "BCWh",
+    "module": "Q8XM",
+    "name": "D081",
     "kind": "func",
     "index": 4,
     "type": "(i32 i32) -> ()"
    },
    {
-    "module": "d0dM",
-    "name": "uUPU",
+    "module": "Q8XM",
+    "name": "qReG",
     "kind": "func",
     "index": 5,
     "type": "(i32) -> (i32)"
    },
    {
-    "module": "d0dM",
-    "name": "QXPg",
+    "module": "Q8XM",
+    "name": "t1RP",
     "kind": "func",
     "index": 6,
     "type": "(i32 i32) -> (i32)"
    },
    {
-    "module": "d0dM",
-    "name": "I4dP",
+    "module": "Q8XM",
+    "name": "kGu5",
     "kind": "func",
     "index": 7,
     "type": "(i32) -> (i32)"
    },
    {
-    "module": "d0dM",
-    "name": "d7NV",
+    "module": "Q8XM",
+    "name": "nkYY",
     "kind": "func",
     "index": 8,
     "type": "(i32 i32) -> ()"
    },
    {
-    "module": "d0dM",
-    "name": "liIl",
+    "module": "Q8XM",
+    "name": "tDZN",
     "kind": "func",
     "index": 9,
     "type": "(i32 i32) -> (i32)"
@@ -218,46 +218,58 @@
   ],
   "exports": [
    {
-    "name": "KLGs",
+    "name": "MENZ",
     "kind": "func",
-    "index": 274,
-    "type": "() -> ()"
+    "index": 198,
+    "type": "(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)"
    },
    {
-    "name": "mQQ7",
-    "kind": "func",
-    "index": 225,
-    "type": "(i32) -> (i32 i32)"
-   },
-   {
-    "name": "dBhL",
-    "kind": "func",
-    "index": 233,
-    "type": "() -> (i32 i32)"
-   },
-   {
-    "name": "bIOo",
+    "name": "YURZ",
     "kind": "global",
-    "index": 2,
+    "index": 1,
     "type": ""
    },
    {
-    "name": "DoZO",
+    "name": "PHbp",
     "kind": "func",
-    "index": 227,
-    "type": "(i32) -> (i32 i32)"
+    "index": 152,
+    "type": "(i32 i32) -> ()"
    },
    {
-    "name": "H8Fr",
+    "name": "dNHD",
     "kind": "func",
     "index": 206,
     "type": "(i32 i32 i32 i32) -> (i32 i32 i32 i32)"
    },
    {
-    "name": "u9xP",
+    "name": "xVd8",
     "kind": "func",
-    "index": 228,
-    "type": "(i32) -> (i32 i32)"
+    "index": 195,
+    "type": "(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32)"
+   },
+   {
+    "name": "Qubg",
+    "kind": "global",
+    "index": 2,
+    "type": ""
+   },
+   {
+    "name": "X76M",
+    "kind": "func",
+    "index": 277,
+    "type": "() -> (i32)"
+   },
+   {
+    "name": "fzEK",
+    "kind": "func",
+    "index": 274,
+    "type": "() -> ()"
+   },
+   {
+    "name": "gw8N",
+    "kind": "func",
+    "index": 249,
+    "type": "(i32 i32 i32) -> ()"
    },
    {
     "name": "memory",
@@ -266,130 +278,118 @@
     "type": ""
    },
    {
-    "name": "fkYh",
+    "name": "psFM",
     "kind": "func",
-    "index": 222,
-    "type": "(i32) -> (i32 i32)"
-   },
-   {
-    "name": "oOEG",
-    "kind": "func",
-    "index": 220,
-    "type": "(i32) -> (i32 i32)"
-   },
-   {
-    "name": "SC1Z",
-    "kind": "func",
-    "index": 203,
-    "type": "(i32 i32 f64 f64 i32 i32) -> (i32 i32 i32 i32)"
-   },
-   {
-    "name": "G2I5",
-    "kind": "func",
-    "index": 195,
-    "type": "(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32)"
-   },
-   {
-    "name": "Vf8r",
-    "kind": "func",
-    "index": 205,
-    "type": "(i32 i32) -> (i32)"
-   },
-   {
-    "name": "ZaEj",
-    "kind": "func",
-    "index": 214,
-    "type": "(i32) -> (i32 i32 i32 i32)"
-   },
-   {
-    "name": "C5wV",
-    "kind": "func",
-    "index": 274,
-    "type": "() -> ()"
-   },
-   {
-    "name": "jrkQ",
-    "kind": "func",
-    "index": 207,
-    "type": "(i32 i32 i32 i32) -> (i32)"
-   },
-   {
-    "name": "fRoD",
-    "kind": "func",
-    "index": 232,
+    "index": 230,
     "type": "() -> (i32 i32)"
    },
    {
-    "name": "CQor",
-    "kind": "func",
-    "index": 277,
-    "type": "() -> (i32)"
-   },
-   {
-    "name": "M7h6",
-    "kind": "func",
-    "index": 221,
-    "type": "(i32) -> (i32 i32)"
-   },
-   {
-    "name": "crgy",
-    "kind": "func",
-    "index": 231,
-    "type": "() -> (i32 i32)"
-   },
-   {
-    "name": "cGxR",
-    "kind": "func",
-    "index": 198,
-    "type": "(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)"
-   },
-   {
-    "name": "Ywi1",
-    "kind": "func",
-    "index": 226,
-    "type": "(i32) -> (i32 i32)"
-   },
-   {
-    "name": "Afvj",
-    "kind": "func",
-    "index": 213,
-    "type": "(i32) -> (i32 i32 i32 i32)"
-   },
-   {
-    "name": "N2qa",
-    "kind": "global",
-    "index": 1,
-    "type": ""
-   },
-   {
-    "name": "hss7",
-    "kind": "func",
-    "index": 152,
-    "type": "(i32 i32) -> ()"
-   },
-   {
-    "name": "eio3",
-    "kind": "func",
-    "index": 249,
-    "type": "(i32 i32 i32) -> ()"
-   },
-   {
-    "name": "gc6z",
-    "kind": "func",
-    "index": 224,
-    "type": "(i32) -> (i32 i32)"
-   },
-   {
-    "name": "qgIi",
+    "name": "rXMt",
     "kind": "func",
     "index": 223,
     "type": "(i32) -> (i32 i32)"
    },
    {
-    "name": "kpYo",
+    "name": "gtoG",
     "kind": "func",
-    "index": 230,
+    "index": 222,
+    "type": "(i32) -> (i32 i32)"
+   },
+   {
+    "name": "JpaA",
+    "kind": "func",
+    "index": 207,
+    "type": "(i32 i32 i32 i32) -> (i32)"
+   },
+   {
+    "name": "gzi8",
+    "kind": "func",
+    "index": 226,
+    "type": "(i32) -> (i32 i32)"
+   },
+   {
+    "name": "MisP",
+    "kind": "func",
+    "index": 203,
+    "type": "(i32 i32 f64 f64 i32 i32) -> (i32 i32 i32 i32)"
+   },
+   {
+    "name": "XiXh",
+    "kind": "func",
+    "index": 205,
+    "type": "(i32 i32) -> (i32)"
+   },
+   {
+    "name": "szLb",
+    "kind": "func",
+    "index": 274,
+    "type": "() -> ()"
+   },
+   {
+    "name": "M8iq",
+    "kind": "func",
+    "index": 227,
+    "type": "(i32) -> (i32 i32)"
+   },
+   {
+    "name": "zBmR",
+    "kind": "func",
+    "index": 221,
+    "type": "(i32) -> (i32 i32)"
+   },
+   {
+    "name": "eG5j",
+    "kind": "func",
+    "index": 231,
     "type": "() -> (i32 i32)"
+   },
+   {
+    "name": "TPtY",
+    "kind": "func",
+    "index": 228,
+    "type": "(i32) -> (i32 i32)"
+   },
+   {
+    "name": "GXAx",
+    "kind": "func",
+    "index": 225,
+    "type": "(i32) -> (i32 i32)"
+   },
+   {
+    "name": "APPW",
+    "kind": "func",
+    "index": 213,
+    "type": "(i32) -> (i32 i32 i32 i32)"
+   },
+   {
+    "name": "iNtj",
+    "kind": "func",
+    "index": 232,
+    "type": "() -> (i32 i32)"
+   },
+   {
+    "name": "ntzo",
+    "kind": "func",
+    "index": 220,
+    "type": "(i32) -> (i32 i32)"
+   },
+   {
+    "name": "wUIn",
+    "kind": "func",
+    "index": 214,
+    "type": "(i32) -> (i32 i32 i32 i32)"
+   },
+   {
+    "name": "YrVE",
+    "kind": "func",
+    "index": 233,
+    "type": "() -> (i32 i32)"
+   },
+   {
+    "name": "aQHp",
+    "kind": "func",
+    "index": 224,
+    "type": "(i32) -> (i32 i32)"
    }
   ],
   "globals": [
@@ -403,18 +403,18 @@
     "index": 1,
     "type": "i32",
     "mutable": false,
-    "init": "i32.const 1117760"
+    "init": "i32.const 1112704"
    },
    {
     "index": 2,
     "type": "i32",
     "mutable": false,
-    "init": "i32.const 1118340"
+    "init": "i32.const 1113284"
    }
   ],
   "memories": [
    {
-    "min": 18,
+    "min": 17,
     "max": null,
     "shared": false,
     "index64": false
@@ -439,106 +439,106 @@
   },
   "data": {
    "segments": 128,
-   "bytes": 64838,
+   "bytes": 59758,
    "details": [
     {
      "mode": 0,
      "offset": "i32.const 1048576",
-     "bytes": 6867
+     "bytes": 6819
     },
     {
      "mode": 0,
-     "offset": "i32.const 1055452",
+     "offset": "i32.const 1055404",
      "bytes": 143
     },
     {
      "mode": 0,
-     "offset": "i32.const 1055604",
+     "offset": "i32.const 1055556",
      "bytes": 271
     },
     {
      "mode": 0,
-     "offset": "i32.const 1055888",
-     "bytes": 38942
+     "offset": "i32.const 1055840",
+     "bytes": 33954
     },
     {
      "mode": 0,
-     "offset": "i32.const 1094840",
+     "offset": "i32.const 1089804",
      "bytes": 25
     },
     {
      "mode": 0,
-     "offset": "i32.const 1094876",
+     "offset": "i32.const 1089840",
      "bytes": 21
     },
     {
      "mode": 0,
-     "offset": "i32.const 1094912",
+     "offset": "i32.const 1089876",
      "bytes": 21
     },
     {
      "mode": 0,
-     "offset": "i32.const 1094948",
+     "offset": "i32.const 1089912",
      "bytes": 57
     },
     {
      "mode": 0,
-     "offset": "i32.const 1095020",
+     "offset": "i32.const 1089984",
      "bytes": 21
     },
     {
      "mode": 0,
-     "offset": "i32.const 1095056",
+     "offset": "i32.const 1090020",
      "bytes": 21
     },
     {
      "mode": 0,
-     "offset": "i32.const 1095092",
+     "offset": "i32.const 1090056",
      "bytes": 21
     },
     {
      "mode": 0,
-     "offset": "i32.const 1095128",
+     "offset": "i32.const 1090092",
      "bytes": 21
     },
     {
      "mode": 0,
-     "offset": "i32.const 1095164",
+     "offset": "i32.const 1090128",
      "bytes": 26
     },
     {
      "mode": 0,
-     "offset": "i32.const 1095200",
-     "bytes": 3087
+     "offset": "i32.const 1090164",
+     "bytes": 3039
     },
     {
      "mode": 0,
-     "offset": "i32.const 1098296",
+     "offset": "i32.const 1093212",
      "bytes": 3
     },
     {
      "mode": 0,
-     "offset": "i32.const 1098308",
-     "bytes": 856
+     "offset": "i32.const 1093224",
+     "bytes": 860
     },
     {
      "mode": 0,
-     "offset": "i32.const 1099180",
+     "offset": "i32.const 1094100",
      "bytes": 40
     },
     {
      "mode": 0,
-     "offset": "i32.const 1099232",
+     "offset": "i32.const 1094152",
      "bytes": 25
     },
     {
      "mode": 0,
-     "offset": "i32.const 1099271",
+     "offset": "i32.const 1094191",
      "bytes": 8
     },
     {
      "mode": 0,
-     "offset": "i32.const 1099290",
+     "offset": "i32.const 1094210",
      "bytes": 177
     }
    ],
@@ -547,11 +547,11 @@
   "functions": {
    "imported": 10,
    "defined": 269,
-   "code_bytes": 282183,
+   "code_bytes": 282144,
    "locals_total": 1955,
    "scan_ok": 269,
    "scan_degraded": 0,
-   "instruction_count": 139244,
+   "instruction_count": 139229,
    "simd_ops": 0,
    "named": 0,
    "size_histogram": {
@@ -769,7 +769,7 @@
      "name": null,
      "type": "(i32) -> (i32)",
      "locals": 10,
-     "body_bytes": 4929,
+     "body_bytes": 4927,
      "instructions": 2157,
      "top_opcodes": "local.get\u00d7505, i32.const\u00d7449, i32.store\u00d7204, local.tee\u00d7154, i32.load\u00d7105",
      "calls": [
@@ -1277,9 +1277,9 @@
      "name": null,
      "type": "() -> (i32 i32)",
      "locals": 39,
-     "body_bytes": 6225,
-     "instructions": 2760,
-     "top_opcodes": "local.get\u00d7762, i32.const\u00d7369, local.set\u00d7167, i32.add\u00d7152, end\u00d7139",
+     "body_bytes": 6188,
+     "instructions": 2745,
+     "top_opcodes": "local.get\u00d7761, i32.const\u00d7365, local.set\u00d7159, i32.add\u00d7152, end\u00d7139",
      "calls": [
       68,
       83,
@@ -1303,9 +1303,9 @@
    ]
   },
   "opcodes": {
-   "local.get": 36394,
-   "i32.const": 19844,
-   "local.set": 8444,
+   "local.get": 36393,
+   "i32.const": 19840,
+   "local.set": 8436,
    "local.tee": 7370,
    "i32.add": 6904,
    "end": 6763,
@@ -1313,14 +1313,14 @@
    "br_if": 4005,
    "i32.store": 3139,
    "block": 2916,
-   "i64.const": 2763,
+   "i64.const": 2762,
    "if": 2722,
    "call": 2503,
    "i32.and": 2312,
    "br": 2305,
    "i32.sub": 2068,
    "i32.shl": 1603,
-   "i64.store": 1478,
+   "i64.store": 1477,
    "i64.load": 1472,
    "i32.or": 1272,
    "i32.eqz": 1207,
@@ -1351,45 +1351,33 @@
      "bytes": 24
     }
    ],
-   "module_name": "a1eaf55fcca557a7.1201",
+   "module_name": "15fc2f255d979373.1201",
    "producers": {}
   },
   "strings": [
    {
-    "len": 821,
-    "text": "terrainmodelsundefinedDefined for liquids, enabling bloxdOpaqueBehind().Defined for liquids and non-strict games.Defined in strict games, which enforce visibility.bloxdFragmentBlockPositionbloxdShadow"
-   },
-   {
-    "len": 696,
+    "len": 697,
     "text": "Each textureId has a name: bloxdTextureId followed by its texture pack filename, e.g. bloxdTextureIdGrassTop for grass_top.png. For animated textures,skip the frame number, e.g. bloxdTextureIdLava for"
    },
    {
-    "len": 554,
-    "text": "The 3x3 texels around uv, whole texels apart at round(mipLevel): entry(dy + 1) * 3 + dx + 1 is bloxdTexel(textureId, uv + vec2f(dx, dy) /vec2f(bloxdTextureSize(mipLevel)), mipLevel), dx along u and dy"
+    "len": 550,
+    "text": "terrainmodelsundefinedDefined for liquids, enabling bloxdOpaqueBehind().Defined for liquids and non-strict games.Defined in strict games, which enforce visibility.bloxdFragmentBlockPositionbloxdShadow"
    },
    {
-    "len": 523,
-    "text": "The sky's colour in a direction, e.g. for reflections: what bloxdSkyLightreturns there, or bloxdDefaultSkyLight in a pack without it, or in gameswith a skybox, its colour. That includes the Earth sky'"
-   },
-   {
-    "len": 492,
+    "len": 493,
     "text": "Packs can't declare names starting with bloxd, other than the hook functions bloxd<Terrain|Liquid|Model><Vertex|Surface|Light>, bloxdSkyLight and bloxdCloudTexture.WGSL names can't start with two unde"
-   },
-   {
-    "len": 467,
-    "text": "BloxdOpaqueBehindThe mean of bloxdAirShadow((i + offset) / count) for i = 0 to count - 1, inone call: count taps evenly spaced from the camera to the fragment. offset isclamped 0-1 and moves every tap"
    },
    {
     "len": 430,
     "text": "A line starting with # must be #define, #ifdef, #ifndef, #else or #endif.defineifdefifndefelseendifThis #ifdef or #ifndef already has an #else.#define takes only a flag name; values use const.Names st"
    },
    {
-    "len": 390,
-    "text": "pack_var<private> bloxdValidationP: vec4f;    let p = bloxdValidationP;@vertexfn bloxdValidateVertex(@builtin(vertex_index) i: u32) -> @builtin(position) vec4f {    let p = vec4f(f32(i));    return ve"
+    "len": 392,
+    "text": "The sky's colour in a direction, e.g. for reflections: what bloxdSkyLightreturns, or the skybox's in games with one. It has the Earth sky's small sundisc, but not the sun, moon, stars or fog drawn ove"
    },
    {
-    "len": 350,
-    "text": "BloxdSkyInThe Earth sky's colour at sky.position, as the engine draws it: sunlightscattered by the air, by sky's settings from luminance to tint. Changethose to change it. It reads nothing else of sky"
+    "len": 390,
+    "text": "pack_var<private> bloxdValidationP: vec4f;    let p = bloxdValidationP;@vertexfn bloxdValidateVertex(@builtin(vertex_index) i: u32) -> @builtin(position) vec4f {    let p = vec4f(f32(i));    return ve"
    },
    {
     "len": 285,
@@ -1400,7 +1388,7 @@
     "text": "called `Option::unwrap()` on a `None` value0001020304050607080910111213141516171819202122232425262728293031323334353637383940414243444546474849505152535455565758596061626364656667686970717273747576777"
    },
    {
-    "len": 224,
+    "len": 226,
     "text": "bloxdTerrainVertexbloxdTerrainSurfacebloxdTerrainLightbloxdLiquidVertexbloxdLiquidSurfacebloxdLiquidLightbloxdModelVertexbloxdModelSurfacebloxdModelLightbloxdDefaultSurfacebloxdDefaultLightbloxdDefaul"
    },
    {
@@ -1408,7 +1396,11 @@
     "text": "Using a fragment's position and normal, identify the block's world position.Terrain looks half a block behind the face, and models 1/64 behind. Wherethat point is inside a placed block model's own blo"
    },
    {
-    "len": 220,
+    "len": 223,
+    "text": "The 3x3 texels around uv, as bloxdTexel reads them at round(mipLevel): entry(dy + 1) * 3 + dx + 1 is dx texels along u and dy along v, so [4] is uv's.Only valid in surface and light hooks, and in func"
+   },
+   {
+    "len": 221,
     "text": "BloxdSurfaceTexel width and height of the textures bloxdTexel reads for round(mipLevel):atlas textures, which all share the same size, or a face's own texture, e.g.one player's skin. 1 by 1 for faces "
    },
    {
@@ -1424,12 +1416,20 @@
     "text": "Sunlight or moonlight reaching this fragment, along bloxdShadowDirection():0 in shadow, 1 lit. Falls as the sun or moon sets, and as faces turn away.1 on flags.emissive faces."
    },
    {
+    "len": 174,
+    "text": "BloxdSkyInThe Earth sky's colour at sky.position, as the engine draws it from sky'ssettings (luminance to tint). For a sky of your own, start from it andoverwrite the colour."
+   },
+   {
     "len": 160,
     "text": ", BLOXD_LIGHTING was removed in apiVersion 5; test bloxdLit() in code instead.This conditional isn't closed with #endif before the end of the file.bloxdSkyLight"
    },
    {
-    "len": 152,
-    "text": "Like bloxdShadow, but at a point between the camera (t = 0) and the fragment(t = 1), t clamped. Blurred to whole blocks; players, mobs, items cast none."
+    "len": 153,
+    "text": "Like bloxdShadow, but at a point between the camera (t = 0) and the fragment(t = 1), t clamped. Blurred to whole blocks; players, mobs, items cast none.h"
+   },
+   {
+    "len": 151,
+    "text": "BloxdOpaqueBehindThe mean of bloxdAirShadow((i + offset) / count) for i = 0 to count - 1, inone call. offset is clamped to 0-1, and count to 1 to 2^24."
    },
    {
     "len": 150,
@@ -1448,12 +1448,12 @@
     "text": "bloxdValueNoise3dbloxdValueNoise2dSlopebloxdGradientNoise2dbloxdGradientNoise3dbloxdGradientNoise4dbloxdGradientNoise2dPeriodic"
    },
    {
-    "len": 121,
-    "text": "${SHADER_PACK_API_VERSION}${SHADER_PACK_INPUTS_VAR}// Smooth value noise: 4 independent channels, each 0-1, eased between"
-   },
-   {
     "len": 117,
     "text": "555555555555555555555555555555555555555555555555555555555555555555555555555555555551555555554555555555585555555555555"
+   },
+   {
+    "len": 116,
+    "text": "${SHADER_PACK_API_VERSION}${SHADER_PACK_INPUTS_VAR}// Smooth value noise: 4 independent channels, each 0-1, equal to"
    },
    {
     "len": 114,
@@ -1601,15 +1601,6 @@
  },
  "history": [
   {
-   "build": "bbb6l5.0244a119",
-   "at": "2026-11-21T12:37:15+09:00",
-   "size": 304132,
-   "sha256": "dfb97693642c8a1e",
-   "functions": 265,
-   "exports": 29,
-   "imports": 10
-  },
-  {
    "build": "w4ddu.56408518",
    "at": "2026-11-24T00:42:21+09:00",
    "size": 303820,
@@ -1704,6 +1695,15 @@
    "at": "2026-12-02T20:23:43+09:00",
    "size": 349759,
    "sha256": "0066ecf5e369f853",
+   "functions": 269,
+   "exports": 29,
+   "imports": 10
+  },
+  {
+   "build": "rnibpp.06cc369f",
+   "at": "2026-12-03T00:32:56+09:00",
+   "size": 344640,
+   "sha256": "3fdad93dc331cb8f",
    "functions": 269,
    "exports": 29,
    "imports": 10

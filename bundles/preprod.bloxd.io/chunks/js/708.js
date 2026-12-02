@@ -1,19 +1,27 @@
 export const id = 708;
 export const ids = [708];
 export const modules = {
-  66063: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      passCubePixelShaderWGSL: () => IV
-    });
-    var tV = PV(43189);
-    const pV = "passCubePixelShader",
-      fV = "varying vUV: vec2f;var textureSamplerSampler: sampler;var textureSampler: texture_cube<f32>;\n#define CUSTOM_FRAGMENT_DEFINITIONS\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {var uv: vec2f=input.vUV*2.0-1.0;\n#ifdef POSITIVEX\nfragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,vec3f(1.001,uv.y,uv.x));\n#endif\n#ifdef NEGATIVEX\nfragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,vec3f(-1.001,uv.y,uv.x));\n#endif\n#ifdef POSITIVEY\nfragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,vec3f(uv.y,1.001,uv.x));\n#endif\n#ifdef NEGATIVEY\nfragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,vec3f(uv.y,-1.001,uv.x));\n#endif\n#ifdef POSITIVEZ\nfragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,vec3f(uv,1.001));\n#endif\n#ifdef NEGATIVEZ\nfragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,vec3f(uv,-1.001));\n#endif\n}";
-    tV.d.ShadersStoreWGSL[pV] || (tV.d.ShadersStoreWGSL[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
+  66877: (UU, oU, yU) => {
+    function qU(UU, oU, yU, qU, RU, DU, VU) {
+      const kU = oU,
+        MU = qU,
+        ZU = yU;
+      UU[ZU + 0] = kU[MU + 0], UU[ZU + 1] = kU[MU + 1], UU[ZU + 2] = kU[MU + 2], UU[ZU + 3] = kU[MU + 3], UU[ZU + 4] = kU[MU + 4], UU[ZU + 5] = kU[MU + 5], UU[ZU + 6] = kU[MU + 6], UU[ZU + 7] = kU[MU + 7], UU[ZU + 8] = kU[MU + 8], UU[ZU + 9] = kU[MU + 9], UU[ZU + 10] = kU[MU + 10], UU[ZU + 11] = kU[MU + 11], UU[ZU + 12] = kU[MU + 12] - RU, UU[ZU + 13] = kU[MU + 13] - DU, UU[ZU + 14] = kU[MU + 14] - VU, UU[ZU + 15] = kU[MU + 15]
     }
+
+    function RU(UU) {
+      return (oU, yU, RU, DU) => {
+        const VU = UU.camera;
+        if (!VU) return void qU(oU, yU, RU, DU, 0, 0, 0);
+        const kU = VU.worldMatrix;
+        qU(oU, yU, RU, DU, kU[12], kU[13], kU[14])
+      }
+    }
+    yU.r(oU), yU.d(oU, {
+      makePackMeshWorld: () => RU,
+      packMat4IntoF32WithOffset: () => qU
+    })
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

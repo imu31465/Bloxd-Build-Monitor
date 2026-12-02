@@ -1,197 +1,37 @@
 export const id = 216;
 export const ids = [216];
 export const modules = {
-  11029: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      openRankBenefitPopup: () => QV
+  10936: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      pageBody: () => qU
     });
-    var tV = PV(1250),
-      pV = PV.n(tV),
-      fV = PV(70),
-      IV = PV(3601),
-      SV = PV(4753),
-      gV = PV(653),
-      jV = PV(1857),
-      ZV = PV(1763),
-      cV = PV(2421),
-      bV = PV(4834),
-      kV = PV(1458),
-      LV = PV(1338),
-      TV = PV(1634),
-      wV = PV(3997),
-      nV = PV(1639),
-      eV = PV(4694),
-      sV = PV(3688),
-      YV = PV(1736),
-      UV = PV(1270),
-      CV = PV(11033),
-      lV = PV(2419),
-      EV = PV(2448),
-      OV = PV(3357),
-      FV = PV(4872),
-      KV = PV(4877),
-      rV = PV(11054),
-      WV = PV(2323),
-      dV = PV(4198);
-    let aV = null;
-    var iV = PV(1452);
-    let zV = null;
-    const uV = 4,
-      vV = "rankBenefitBuy";
-    let DV = !1;
-
-    function BV(VV) {
-      var XV, PV;
-      let {
-        popup: tV,
-        closePopup: rV
-      } = VV;
-      const {
-        t: WV
-      } = (0, LV.F)(), {
-        userContext: dV
-      } = (0, UV.d)(), aV = (0, lV.g)(), zV = dV.getPlayerRanks().includes(gV.h.rank), BV = (0, fV.useRef)(zV), [QV, oV] = (0, fV.useState)(cV.subscriptionsSold), hV = aV && (0, cV.subscriptionsSold)() && QV, qV = null !== (XV = tV.noteKey) && void 0 !== XV ? XV : aV ? function(VV) {
-        return "homes" !== VV.benefit ? null : "rankBenefit:homeLockedTitle" === VV.titleKey ? "rankBenefit:homeLockedHint" : VV.lapsed ? "rankBenefit:homesOverHint" : "rankBenefit:homesHint"
-      }(tV) : null, GV = aV && (0, jV.h)(gV.h.id, Date.now()), JV = aV ? hV || !GV ? "cancel" : "content" : "confirm";
-      return (0, fV.useEffect)((() => {
-        zV && !BV.current && rV(), BV.current = zV
-      }), [zV, rV]), (0, iV.jsxs)(nV.i, {
-        className: "RankBenefitPopup",
-        title: tV.titleKey,
-        subtitle: aV ? tV.textKey : null !== (PV = tV.textKeyNoPurchase) && void 0 !== PV ? PV : tV.textKey,
-        textOpts: {
-          title: tV.params,
-          subtitle: tV.params
-        },
-        confirm: aV ? void 0 : {
-          text: "general:ok",
-          onClick: rV
-        },
-        padStartsOn: JV,
-        cancel: aV ? {
-          text: "rankBenefit:notNow",
-          onClick: rV
-        } : void 0,
-        footer: aV && (0, iV.jsx)("button", {
-          type: "button",
-          className: "RankBenefitPopupAllBenefits",
-          onClick: () => {
-            rV(), (0, OV.t)(tV.benefit, "rankBenefitPopup")
-          },
-          children: WV("rankBenefit:seeAllBenefits")
-        }),
-        children: [(0, iV.jsx)(EV.c, {
-          className: "RankBenefitPopupLogo"
-        }), tV.details && (0, iV.jsx)("ul", {
-          className: pV()("RankBenefitPopupDetails", {
-            RankBenefitPopupDetailsColumns: tV.details.length > uV
-          }),
-          children: tV.details.map((VV => (0, iV.jsx)("li", {
-            children: VV
-          }, VV)))
-        }), qV && (0, iV.jsx)("p", {
-          className: "RankBenefitPopupNote",
-          children: WV(qV, tV.params)
-        }), aV && (0, iV.jsxs)("div", {
-          className: "RankBenefitPopupSubscribe",
-          children: [(0, iV.jsx)(CV.b, {
-            onOfferedChange: oV,
-            labelKey: tV.lapsed ? "rankBenefit:resubscribe" : "payments:subscribeContinue",
-            gold: !0
-          }), GV && (0, iV.jsx)("div", {
-            className: "StoreCta RankBenefitPopupBuy",
-            children: (0, iV.jsxs)(YV.e, {
-              padDefaultFocus: "content" === JV,
-              touchPressOn: "pointerup",
-              analyticsClick: {
-                id: "store.buy",
-                value: "superRank"
-              },
-              onClick: function() {
-                DV ? rV() : ((0, kV.t)(vV), rV(), async function(VV) {
-                  DV = !0;
-                  try {
-                    const XV = IV.i.id,
-                      PV = await (0, eV.c)(XV, null, VV);
-                    if (!PV) return;
-                    const tV = await wV.i.purchase(XV, null, PV);
-                    if (null !== tV) return tV === SV.c.rankTierNotSold && (0, FV.e)(XV), void TV.NotificationProvider.showAlertPopup({
-                      title: tV,
-                      confirmText: "general:ok",
-                      unlockPointerKey: "rankBenefitBuyFailed"
-                    });
-                    (0, ZV.reportAnalyticsClick)({
-                      id: "store.purchase_done",
-                      value: "self:superRank"
-                    }), (0, KV.e)(XV)
-                  } finally {
-                    DV = !1, (0, kV.p)(vV)
-                  }
-                }(((VV, XV) => {
-                  (0, OV.t)(tV.benefit, "rankBenefitPopup"), (0, bV.f)(VV, XV)
-                })))
-              },
-              children: [(0, iV.jsx)("span", {
-                className: "StoreCtaLabel",
-                children: WV("store:buyDays", {
-                  days: IV.i.product.days
-                })
-              }), (0, iV.jsxs)("span", {
-                className: "StoreCtaPrice",
-                children: ["\xb7", (0, iV.jsx)(sV.e, {
-                  amount: IV.i.price
-                })]
-              })]
-            })
-          })]
-        })]
-      })
-    }
-
-    function QV(VV) {
-      const XV = function(VV, XV, PV) {
-        return null !== XV || VV.onlyWhereSold && !PV() ? void 0 !== VV.limitLine && XV !== VV.benefit ? {
-          kind: "line",
-          line: VV.limitLine
-        } : {
-          kind: "drop"
-        } : {
-          kind: "open"
-        }
-      }(VV, zV, lV.e);
-      if ("open" !== XV.kind) return void("line" === XV.kind && function(VV) {
-        var XV;
-        dV.e.addMessage({
-          content: [VV]
-        });
-        const PV = null !== (XV = WV.c.get("middleTextLower")) && void 0 !== XV ? XV : "";
-        let tV = PV;
-        null !== aV && (clearTimeout(aV.timer), PV === aV.line && (tV = aV.replaced)), WV.c.apply({
-          middleTextLower: VV
-        });
-        const pV = setTimeout((() => {
-          aV = null, WV.c.get("middleTextLower") === VV && WV.c.apply({
-            middleTextLower: tV
-          })
-        }), rV.f);
-        aV = {
-          line: VV,
-          replaced: tV,
-          timer: pV
-        }
-      }(XV.line));
-      zV = VV.benefit;
-      TV.NotificationProvider.showCustomPopup({
-        body: XV => (0, iV.jsx)(BV, {
-          popup: VV,
-          closePopup: XV
-        }),
-        unlockPointerKey: "rankBenefitPopup"
-      }).getResult().finally((() => {
-        zV = null
-      }))
+    const qU = {
+      whatIs: ["You might not be the only one checking in. Bloxd Horror Hotel sends you down an infinite hallway of hotel rooms, collecting items so you can level up and decorate a room of your own. Anyone can play for free, straight from a browser tab. Just be careful what's waiting behind the doors..."],
+      howToPlay: ["Your stay starts in a tiny room, so first things first: go and complain to the manager. The first upgrade is free. After that, upgrades cost items, beginning with a red bed you'll have to \"borrow\" from someone else's room. Head down the corridor to find what you need. Some doors open into bedrooms with strange guests. Others lead to forests, mines, mazes and buried treasure.", "Got the items? Use the home button on the left to fast travel back. You can keep upgrading all the way to level 22, change your room colours and invite friends round. You also get to decide whether PvP, visitors and editors are allowed in your room. Play nicely, though. Take down too many players in a row and the Angry Hotel Manager steps in, and you won't like what happens next. Oh, and if you hear a sudden spooky sound, there might be a skinwalker close by."],
+      features: ["An Infinite Hallway of Hotel Rooms to Explore", "Forest, Mining, Maze and Buried Treasure Rooms", "Quirky Guests Who Need Your Help", "Upgrade Your Room All the Way to Level 22", "Pick from a Range of Room Colours", "Invite Friends and Control PvP, Visitors and Editors", "A Creepy Skinwalker and a Secret Room to Find"],
+      tips: ["Talk to the manager first and grab your free room upgrade", "Check what your next upgrade costs, then go looking for those items in other rooms", "Help guests with their requests, like the thirsty guest in the desert room", "Use the home button on the left to fast travel back to your room", "Friends need a high enough room level before you can invite them", "Don't go on a streak of attacking other players, or the Angry Hotel Manager will definately step in", "Keep exploring. There's always another room further down the hall"],
+      similarGames: ["ninetyNineNights", "containmentBreach", "backrooms", "murderMystery"],
+      faq: [{
+        question: "What is Bloxd Horror Hotel?",
+        answer: "A spooky exploration game. You wander an endless hotel, collect items from other rooms and use them to upgrade and decorate your own."
+      }, {
+        question: "Does Horror Hotel really have infinite rooms?",
+        answer: "It does. The hallway just keeps going, with bedrooms, forests, mines, mazes and buried treasure rooms to find. There's even a secret room hidden somewhere."
+      }, {
+        question: "How do I upgrade my room in Horror Hotel?",
+        answer: "Talk to the manager. The first upgrade's free, then each level costs items you find around the hotel, starting with a red bed."
+      }, {
+        question: "What is the max room level in Horror Hotel?",
+        answer: "Level 22. Once you hit it, your room is maxed out."
+      }, {
+        question: "Can friends visit my hotel room?",
+        answer: "Yes, as long as their room level is high enough. You can also choose whether to allow visitors, editors and PvP."
+      }, {
+        question: "Is Horror Hotel scary?",
+        answer: "A bit! It's spooky, with odd guests, eerie sounds and a skinwalker lurking about. It's creepy rather than gory, and you can explore at your own pace."
+      }]
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

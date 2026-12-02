@@ -1,9 +1,156 @@
 export const id = 336;
 export const ids = [336];
 export const modules = {
-  53408: VV => {
-    VV.exports = JSON.parse('{"texture":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADEAAABCCAYAAAD+Kj5zAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAGTSURBVGiB7Zi9SsRAFIVPTNgF/wrFP0RtbAVhG30CC99kwcbaMm8g+CYp8gY2gmBroxa6xW7hH+ziEpsMZMYwE5OBGYbzdUnuzc6dM5ebPRE6srG5WwDAfP4DAJiMR5Eufm19qwCAOE5QzRMMT461v3dzey9dT8ajaKHd0v0i6fqCOI6Byo5u7+wXuvjZbFqb14UglNCe3yaInRc73JRerw8AuDwdaOPep9/a52mWsyesYNrpJlAJG6z2F6VrkzJqPKiEJdgTJc7nxNvrs7SGq/Mz7cRPs/zPmoNQgkX4AovwBRbhC84ntom6uaAShBLWJrbANLnFpBaoE7sNVKKKyeVQsaGAIAgliC9EeweH0lm+GBxpE67vHrTP/5v/8vTYuTc6v4CGsiVoKPuCc6OAhnKJ809xmmclzpWgoVziXAn2RInzOUFDuYRF+AKL8AUW4QvOJ7YJGspNoaFsCRrKhMgEYSgH0RPJ1+eHdMP0n1eNV+ma34YwlFhaXpFu1Pk6VdR49UynWW5zfY0IQgkWQSzyC4XEs/HSVnGlAAAAAElFTkSuQmCC","alphaCutoff":0.05000000074505806,"vertices":[0.63446,0.99999,0.4593,0.63446,0.99999,0.4593,0.63446,0.99999,0.4593,0.27593,0.83884,-0.1531,0.27593,0.83884,-0.1531,0.27593,0.83884,-0.1531,0.27593,0.44409,0.3469,0.27593,0.44409,0.3469,0.27593,0.44409,0.3469,0.27591,0.4441,0.3469,0.27591,0.4441,0.3469,0.27591,0.4441,0.3469,0.27591,0.83885,-0.1531,0.27591,0.83885,-0.1531,0.27591,0.83885,-0.1531,0.63444,0.60525,0.9593,0.63444,0.60525,0.9593,0.63444,0.60525,0.9593,0.63444,1,0.4593,0.63444,1,0.4593,0.63444,1,0.4593,0.63446,0.60524,0.9593,0.63446,0.60524,0.9593,0.63446,0.60524,0.9593,0.63446,0.87912,0,0.63446,0.87912,0,0.63446,0.87912,0,0.54483,0.83884,-0.1531,0.54483,0.83884,-0.1531,0.54483,0.83884,-0.1531,0.54483,0.44409,0.3469,0.54483,0.44409,0.3469,0.54483,0.44409,0.3469,0.4552,0.48438,0.5,0.4552,0.48438,0.5,0.4552,0.48438,0.5,0.4552,0.87913,0,0.4552,0.87913,0,0.4552,0.87913,0,0.54483,0.52467,0.6531,0.54483,0.52467,0.6531,0.54483,0.52467,0.6531,0.54483,0.91941,0.1531,0.54483,0.91941,0.1531,0.54483,0.91941,0.1531,0.63446,0.48438,0.5,0.63446,0.48438,0.5,0.63446,0.48438,0.5,0.72409,0.2689,1.1812,0.72409,0.2689,1.1812,0.72409,0.2689,1.1812,0.36556,0.10774,0.5688,0.36556,0.10774,0.5688,0.36556,0.10774,0.5688,0.36556,0.00906,0.6938,0.36556,0.00906,0.6938,0.36556,0.00906,0.6938,0.27593,0.04935,0.8469,0.27593,0.04935,0.8469,0.27593,0.04935,0.8469,0.27593,0.14803,0.7219,0.27593,0.14803,0.7219,0.27593,0.14803,0.7219,0.63446,0.2105,1.4593,0.63446,0.2105,1.4593,0.63446,0.2105,1.4593,0.63446,0.30918,1.3343,0.63446,0.30918,1.3343,0.63446,0.30918,1.3343,0.72409,0.17021,1.3062,0.72409,0.17021,1.3062,0.72409,0.17021,1.3062,0.63446,0.60524,0.9593,0.63446,0.60524,0.9593,0.63446,0.60524,0.9593,0.27593,0.44409,0.3469,0.27593,0.44409,0.3469,0.27593,0.44409,0.3469,0.27593,0.14803,0.7219,0.27593,0.14803,0.7219,0.27593,0.14803,0.7219,0.27591,0.14804,0.7219,0.27591,0.14804,0.7219,0.27591,0.14804,0.7219,0.27591,0.4441,0.3469,0.27591,0.4441,0.3469,0.27591,0.4441,0.3469,0.63444,0.30919,1.3343,0.63444,0.30919,1.3343,0.63444,0.30919,1.3343,0.63444,0.60525,0.9593,0.63444,0.60525,0.9593,0.63444,0.60525,0.9593,0.63446,0.30918,1.3343,0.63446,0.30918,1.3343,0.63446,0.30918,1.3343,0.63446,0.48438,0.5,0.63446,0.48438,0.5,0.63446,0.48438,0.5,0.54483,0.44409,0.3469,0.54483,0.44409,0.3469,0.54483,0.44409,0.3469,0.54483,0,0.9094,0.54483,0,0.9094,0.54483,0,0.9094,0.4552,0.04029,1.0625,0.4552,0.04029,1.0625,0.4552,0.04029,1.0625,0.4552,0.48438,0.5,0.4552,0.48438,0.5,0.4552,0.48438,0.5,0.54483,0.08058,1.2156,0.54483,0.08058,1.2156,0.54483,0.08058,1.2156,0.54483,0.52466,0.6531,0.54483,0.52466,0.6531,0.54483,0.52466,0.6531,0.63446,0.04029,1.0625,0.63446,0.04029,1.0625,0.63446,0.04029,1.0625],"uvs":[0.002564,0,0,0.422352,0.002564,0.422352,0,0.422352,0.323951,0,0.323951,0.422352,0.323951,0.001904,0.323951,0,0,0.001904,0,0.001904,0.323951,0,0.32908,0.183702,0.32908,0.422352,0.323951,0,0,0.422352,0.002564,0,0,0.001904,0.650526,0.183702,0.002564,0,0.650526,0.422352,0,0.422352,0.002564,0.001904,0,0.001904,0.002564,0,0.977041,0.119325,0.895397,0.301123,0.818882,0.301123,0.818882,0.301123,0.900526,0.119325,0.895397,0.301123,0.895397,0.062518,0.900526,0.062518,0.818882,0.062518,0.895397,0.062518,0.900526,0.119325,0.818882,0.062518,0.818882,0.301123,0.900526,0.062518,0.895397,0.301123,0.977041,0.119325,0.818882,0.062518,0.895397,0.062518,0.977041,0.062518,0.895397,0.301123,0.818882,0.301123,0.818882,0.062518,0.895397,0.062518,0.977041,0.062518,0.655595,0.498104,0.732169,0.558719,0.002564,0.92236,0.655595,0.619333,0.977041,0.498104,0.323951,0.92236,0.323951,0.865509,0.323951,0.982974,0.655595,0.562482,0.732169,0.562482,0.323951,0.926123,0.32908,0.865509,0.32908,0.92236,0.977041,0.441298,0.732169,0.619333,0.002564,0.926123,0.655595,0.501912,0.650526,0.865509,0.655595,0.441298,0.650526,0.92236,0.655595,0.558719,0.002564,0.865509,0.732169,0.501912,0.002564,0.982974,0.002564,0.439394,0,0.861746,0.002564,0.861746,0,0.861746,0.323951,0.439394,0.323951,0.861746,0.323951,0.441298,0.323951,0.439394,0,0.441298,0,0.441298,0.323951,0.439394,0.32908,0.441298,0.32908,0.619333,0.323951,0.439394,0,0.861746,0.002564,0.439394,0,0.441298,0.650526,0.441298,0.002564,0.439394,0.650526,0.619333,0,0.861746,0.002564,0.441298,0,0.441298,0.002564,0.439394,0.977041,0.558719,0.813753,0.770846,0.737239,0.770846,0.737239,0.770846,0.900526,0.558719,0.813753,0.770846,0.813753,0.501912,0.900526,0.562482,0.737239,0.501912,0.813753,0.501912,0.900526,0.619333,0.737239,0.501912,0.737239,0.770846,0.900526,0.501912,0.813753,0.770846,0.977041,0.619333,0.737239,0.501912,0.813753,0.501912,0.977041,0.501912,0.813753,0.770846,0.737239,0.770846,0.737239,0.501912,0.813753,0.501912,0.977041,0.562482],"indices":[2,5,6,8,3,9,3,14,9,11,12,17,17,12,19,13,4,18,4,0,18,20,1,22,2,6,21,7,10,23,10,15,23,26,29,30,32,27,33,27,38,33,35,36,41,41,36,43,37,28,42,28,24,42,44,25,46,26,30,45,31,34,47,34,39,47,44,46,40,20,22,16,50,53,54,56,51,57,51,62,57,59,60,65,65,60,67,61,52,66,52,48,66,68,49,70,50,54,69,55,58,71,58,63,71,74,77,78,80,75,81,75,86,81,83,84,89,89,84,91,85,76,90,76,72,90,92,73,94,74,78,93,79,82,95,82,87,95,98,101,102,104,99,105,99,110,105,107,108,113,113,108,115,109,100,114,100,96,114,116,97,118,98,102,117,103,106,119,106,111,119,116,118,112,92,94,88,68,70,64],"shades":[0.85,0.7,0.7,0.85,0.85,0.85,0.85,0.7,0.85,1,1,0.85,0.7,0.7,0.85,0.85,0.85,0.85,0.7,0.85,1,1,0.7,0.7,0.85,0.7,0.7,0.85,0.85,0.85,0.85,0.7,0.85,1,1,0.85,0.7,0.7,0.85,0.85,0.85,0.85,0.7,0.85,1,1,0.85,0.7,0.7,0.85,0.85,0.85,0.85,0.7,0.85,1,1,0.7,0.7,0.7]}')
+  44411: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      BloxdInformation: () => PU
+    });
+    var qU = yU(1440),
+      RU = yU(68),
+      DU = yU(99),
+      VU = yU(1799),
+      kU = yU(142),
+      MU = yU(1721),
+      ZU = yU(1548);
+    const nU = (0, RU.lazy)((() => Promise.all([yU.e(143), yU.e(743)]).then((() => yU(8028))))),
+      TU = (0, RU.lazy)((() => yU.e(146).then((() => yU(8038)))));
+
+    function hU() {
+      return (0, ZU.jsxs)("div", {
+        className: "LegalText",
+        children: [(0, ZU.jsx)("div", {
+          className: "BloxdInformationHeader FullyFancyText",
+          children: "Security Exploit Bounty Program"
+        }), (0, ZU.jsx)("p", {
+          children: "We have a program for reporting security exploits. Find an important security flaw in Bloxd? Report it through the process below. Please include steps to reproduce the exploit, including any relevant code if the exploit requires it. You will receive the reward if we verify and fix the exploit."
+        }), (0, ZU.jsx)("h3", {
+          children: "1. How to Report"
+        }), (0, ZU.jsxs)("p", {
+          children: ["Please follow the instructions on", " ", (0, ZU.jsx)("a", {
+            href: "https://forms.gle/wUL8WiH3LbGiJBzF7",
+            target: "_blank",
+            rel: "noreferrer",
+            children: "this form"
+          }), " ", "to report the exploit."]
+        }), (0, ZU.jsx)("h3", {
+          children: "2. Frequently Asked Questions"
+        }), (0, ZU.jsx)("p", {
+          children: (0, ZU.jsx)("b", {
+            children: "Q: When can I expect a response?"
+          })
+        }), (0, ZU.jsx)("p", {
+          children: "A: If you've left any contact details, you will typically receive a response within two to four weeks, but we will try to respond as soon as possible."
+        }), (0, ZU.jsx)("p", {
+          children: (0, ZU.jsx)("b", {
+            children: "Q: Can I remain anonymous?"
+          })
+        }), (0, ZU.jsx)("p", {
+          children: "A: Yes, but we will be unable to contact you for rewards if you do not leave any contact details."
+        }), (0, ZU.jsx)("p", {
+          children: (0, ZU.jsx)("b", {
+            children: "Q: What if multiple people report the same exploit, complete with repro steps?"
+          })
+        }), (0, ZU.jsx)("p", {
+          children: "A: Typically, only the first reporter will receive the reward."
+        }), (0, ZU.jsx)("p", {
+          children: (0, ZU.jsx)("b", {
+            children: "Q: What is out of scope?"
+          })
+        }), (0, ZU.jsxs)("p", {
+          children: ["A:", (0, ZU.jsxs)("ul", {
+            children: [(0, ZU.jsx)("li", {
+              children: "Social engineering / phishing"
+            }), (0, ZU.jsx)("li", {
+              children: "DDoS attacks. If an attack requires a large number of computers to hit our servers with packets, it is out of scope. However, if a single computer/script can execute the attack, it is in scope of this programme."
+            }), (0, ZU.jsx)("li", {
+              children: "Use of stolen credentials"
+            }), (0, ZU.jsx)("li", {
+              children: "Data that is already public or user-supplied (e.g. usernames, chat, etc)"
+            }), (0, ZU.jsx)("li", {
+              children: "Non-security related bugs - please report in #report-a-bug in our discord"
+            })]
+          })]
+        }), (0, ZU.jsx)("p", {
+          children: (0, ZU.jsx)("b", {
+            children: "Q: I'm banned in Bloxd, am I still eligible to submit exploits through this program?"
+          })
+        }), (0, ZU.jsx)("p", {
+          children: "A: Yes, as long as you follow the rules laid out with respect to the exploit you are reporting. I.e. don't abuse or share the exploit, etc."
+        })]
+      })
+    }
+
+    function PU() {
+      const {
+        t: UU
+      } = (0, qU.J)(), [oU, yU] = (0, RU.useState)("partnersAndCredits"), PU = {
+        partnersAndCredits: {
+          title: DU.featureFlags.usePartnerLinks ? UU("homePage:partnersAndCredits") : UU("homePage:credits"),
+          content: (0, ZU.jsxs)(ZU.Fragment, {
+            children: [(0, ZU.jsx)("div", {
+              className: "BloxdInformationHeader FullyFancyText",
+              children: DU.featureFlags.usePartnerLinks ? UU("homePage:partnersAndCredits") : UU("homePage:credits")
+            }), DU.featureFlags.usePartnerLinks && "\n\t\t\t\t\tPartners:\n\n\t\t\t\t\tcrazygames.com - https://www.crazygames.com/c/io\n\t\t\t\t\tnow.gg - https://now.gg/\n\t\t\t\t\tminijuegos.com - https://www.minijuegos.com/\n\t\t\t\t\tkevin.games - https://kevin.games/\n\t\t\t\t\tsilvergames.com - https://www.silvergames.com/\n\t\t\t\t\tplay123.com - https://play123.com/\n\n\t\t\t\t\t", "\n\t\t\t\t\t\tCool sites:\n\n\t\t\t\t\t\tBloxd Youtube Videos - https://www.youtube.com/ (duh)\n\n\t\t\t\t\t", '\n\t\t\t\t\tCredits:\n\n\t\t\t\t\tMusic:\n\t\t\t\t\tSignificant amount of music by Adigold on envato elements. Titles by Adigold:\n\t\t\t\t\tA Place to be Free\n\t\t\t\t\tButterfly Effect\n\t\t\t\t\tDreamless Sleep\n\t\t\t\t\tFrozen Pulse\n\t\t\t\t\tFrozen Skies\n\t\t\t\t\tHealing Thoughts\n\t\t\t\t\tHere Forever\n\t\t\t\t\tJust a Little Hope\n\t\t\t\t\tJust Like Heaven\n\t\t\t\t\tMemories Remain\n\t\t\t\t\tPlace to be\n\t\t\t\t\tThe Riverside\n\t\t\t\t\tThe Wonder\n\t\t\t\t\tVetrar\n\t\t\t\t\tFurther titles:\n\t\t\t\t\thighway-1-retro-gaming-version: Accessible on lonepeakmusic\'s bandcamp\n\t\t\t\t\theroic-demise-updated-version: Accessible on opengameart\n\t\t\t\t\thappy-arcade-tune: Accessible on opengameart\n\t\t\t\t\ttown-theme-rpg: Accessible on opengameart\n\t\t\t\t\t5-chiptunes-action: Accessible on opengameart\n\t\t\t\t\tslow-motion: Accessible on bensound - royalty free music section\n\t\t\t\t\tI Have Often Told You Stories (guitar instrumental) by Ivan Chew (c) copyright 2013 Licensed under a Creative Commons Attribution (3.0) license. Accessible on ccmixter under "ramblinglibrarian"\n\t\t\t\t\tReverie (small theme) by _ghost (c) copyright 2010 Licensed under a Creative Commons Attribution (3.0) license. Ft: Pitx. Accessible on ccmixter under "_ghost"\n\t\t\t\t\tSilence Await by Analog By Nature (c) copyright 2008 Licensed under a Creative Commons Attribution (3.0) license. Ft: oldDog. Accessible on ccmixter under "cdk"\n\t\t\t\t\tEthereal Space by Snowflake (c) copyright 2011 Licensed under a Creative Commons Attribution (3.0) license. Ft: Zep Hurme. Accessible on ccmixter under "snowflake"\n\t\t\t\t\tbuild-up-scenes-battle-ship: By Hot_Dope. Accessible on pixabay\n\t\t\t\t\tRaise The Sails: By SergePavkinMusic. Accessible on pixabay\n\t\t\t\t\tThe Epic Adventure: By The_Mountain. Accessible on pixabay\n\t\t\t\t\tCorsairs: By StudioKolomna. Accessible on uppbeat\n\t\t\t\t\tI am the Sea - Epic Pirate Battle Music. Supported by #TheROOMnoCopyRMusic\n\t\t\t\t\tPirates by Mojo Productions\n\t\t\t\t\tSneaky Jazz by Mojo Productions\n\t\t\t\t\tThe Sneaky by Mojo Productions\n\t\t\t\t\tThe Sneaky Jazz by Mojo Productions\n\t\t\t\t\tSpooky Scary Skeletons - 3mp1r3 Orchestral Cover (Instrumental): By 3MP-The-Rook (c) copyright 2021 Licensed under a Creative Commons Attribution (3.0) license. Accessible on newgrounds\n\n\n\t\t\t\t\tSkybox:\n\t\t\t\t\tspace-skyboxes-0. By StumpyStrust. Accessible on opengameart\n\t\t\t\t\tinterstellar-skybox. By Jockum Skoglund (hipshot). Accessible on opengameart\n\t\t\t\t\tgloomy-skybox. By Spiney. Accessible on opengameart\n\n\n\t\t\t\t\tMap builds:\n\t\t\t\t\tjar9 - Medieval Castle\n\t\t\t\t\tjar9 - Iron Man\'s Mansion\n\t\t\t\t\tjar9 - Hawaiian pineapple resort\n\t\t\t\t\tNot_Tred - Pyrage and The Century\n\t\t\t\t\tBubblesAndSuch - Hide and Seek Office map\n\t\t\t\t\tWeark - Dinosaur Murder Mystery map\n\t\t\t\t\tMavers - Jungle Theme Skywars map\n\t\t\t\t\tPigiama-Party-Crew - Skywars Castle map\n\t\t\t\t\tPigiama-Party-Crew - Skywars frozen map\n\t\t\t\t\tPartyFinger - Skywars Mushroom map\n\t\t\t\t\tSadClown - Skywars Simple Lego map\n\t\t\t\t\tP2H - Hide and Seek Western map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Double Trouble pirates map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Stowaway Seas pirates map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Woesome Waters pirates map (made for bloxd)\n\t\t\t\t\tLadyHaley - Capture the Flag\n\n\n\t\t\t\t\tHome Screen Builds:\n\t\t\t\t\taxchitectmc (arch): valley town\n\t\t\t\t\tbush_man_ (B0ZO): Reactor Island / Elver\n\t\t\t\t\titz_parkour_queen (!Kat)\n\t\t\t\t\tthe_ccccc_83959 (the_ccccc)\n\t\t\t\t\tsnapshot0378 (AspectOfEntity)\n\t\t\t\t\tbanshee_61108 (Banshee)\n\t\t\t\t\tcreativeartisan856888 (L16_F51620)\n\t\t\t\t\tblazingcharlie (BlazingCharlie)\n\t\t\t\t\tkentaki65501 (\ud835\ude10\ud835\ude15\ud835\ude10\ud835\ude1b\ud835\ude10\ud835\ude08\ud835\ude13"\ud835\ude12")\n\n\n\t\t\t\t\tCharacter model:\n\t\t\t\t\tkenney bundle accessible on itch\n\n\n\t\t\t\t\tTextures:\n\t\t\t\t\tDronyazka\n\t\t\t\t\t1qayesy\n\t\t\t\t\tBlocd\n\t\t\t\t\tJanuaryBoy\n\t\t\t\t\tvinivieira\n\t\t\t\t\thttps://doughnutdev.itch.io/\n\t\t\t\t\tDigs - digs-simple-pack\n\t\t\t\t\thttps://dafluffypotato.itch.io/pixel-country-flags\n\n\n\t\t\t\t\tPet Paintings:\n\t\t\t\t\tJanuaryBoy\n\n\n\t\t\t\t\tSounds:\n\t\t\t\t\tgamemasteraudio\n\t\t\t\t\tSn0wShepherd - snowsong-total-sound-and-music-resource-pack\n\t\t\t\t\tFrawzy - enhanced-audio pack - accessible on curseforge\n\t\t\t\t\tOreCruncher (and sub contributors) - accessible on github via the OreCruncher/DynamicSurroundings repo\n\t\t\t\t\tWistanSound - pig, cow & sheep sounds pack\n\t\t\t\t\tKenney - rpg-audio pack - accessible on kenney.nl\n\n\n\t\t\t\t\tTranslations:\n\t\t\t\t\tArabic: GoldWaterMelon, MemeYou, faresaliahmed1234, Bloxd Builder, Toast123, Exinvity, Bruhbro, Coffee\n\t\t\t\t\tGerman: random, 1qayesy, LordDarknessYT, BRELJIS, Black_White, FJGaming, Tabby bee, Cougaran, SUPERJERRY, DigitalDragon\n\t\t\t\t\tSpanish: locomoco330, perky.11, mash_the_idiot, kilmepls, cisaa, Patata, MrT3, Sameiflovi, Monty Mole, MisterCasino\n\t\t\t\t\tFrench: .frenchgamer., ImBoop, Bloxd Builder, Elforeve, JaClol, lews123, LeVraiZouzou, Kontroleuh, kilmepls, _LightningStrike_, the_ccccc, ga\xeb, M.K, BearsBoi\n\t\t\t\t\tHindi: F22 Raptor, ObiloxYT, MucknDuck, SHUSH XD, __DUCK__\n\t\t\t\t\tIndonesian: zash, bool bola, kevin143, fedortam, Image\'s_MxD, THESECONDONE, Mozzy\n\t\t\t\t\tItalian: Star_mario, NAME VIOLTION4, Trespasser, Gabriel, Cougaran\n\t\t\t\t\tJapanese: tomoru1741, httpsnet, namu_namu, aaa_second, another_sky, pockymouse, Interactive\n\t\t\t\t\tDutch: brickswizard, Ryobagyatt-bloxd, MONKE, Thijssiee, Zethal_\n\t\t\t\t\tPortuguese: Da59Gigas, kilmepls, coding.cannoli\n\t\t\t\t\tPortuguese (Brazil): vinivieira, Muffinscott, pompom, kilmepls, noselastic, icyrlq, tokachiri\n\t\t\t\t\tRussian: Ryno2024, FOG_Batman17_WM, Bush, imlaggingbad, NahBro, Riddle, timofeycacti\n\t\t\t\t\tTamil: heheboi420, Tridentify\n\t\t\t\t\tTurkish: 1qayesy, iharqv, FOG_Batman17_WM, aryosta\n\t\t\t\t\tVietnamese: andye_da_Grass, that_asian_guy, ckn, Bready, Appa\n\t\t\t\t\tChinese (Simplified): AQLI, KHROTU, G2Lighter, Always yxZ, Baklava, Ender_, \u03c4Sean\ud83c\udde8\ud83c\uddf3\u03c4, ACreativeGoddess\n\t\t\t\t\tChinese (Traditional): AQLI, hkxd123, Jas_Mine_, Axolotl_Fox, happygamer, immortal, Idolized, Huh?\n\t\t\t\t\tUkrainian: xnutella, Ryno2024, shadow cat, Riddle\n\t\t\t\t\tPolish: PKcomander, ashxlek, tokachiri, LSVJ, 3ndii1337\n\t\t\t\t\tKorean: bobuk, Interactive\n\n\n\t\t\t\t\tMisc:\n\t\t\t\t\tMonogram font - https://datagoblin.itch.io/monogram\n\t\t\t\t\tTreasure Chests - DanSevenStar.xyz - treasure-chest-pixel-art-animation - accessible on opengameart\n\t\t\t\t\tTouch scroll icon created by Those Icons - accessible on Flaticon in the free-icons category under the "scroll" name\n\t\t\t\t\tThis product makes use of GeoLite2 data created by MaxMind, available from https://www.maxmind.com\n\t\t\t\t\t']
+          })
+        },
+        bloxdIngameRules: {
+          title: UU("homePage:bloxdIngameRules"),
+          content: (0, ZU.jsxs)(ZU.Fragment, {
+            children: [(0, ZU.jsx)("div", {
+              className: "BloxdInformationHeader FullyFancyText",
+              children: UU("homePage:bloxdIngameRules")
+            }), "\n\t\t\t\t\t1. Be respectful of others.\n\n\t\t\t\t\t2. Don't harass or bully other players.\n\n\t\t\t\t\t3. Discriminatory jokes and hate speech (attacks on an individual or group based on their race, ethnicity, national origin, sex, gender, sexual orientation, religious affiliation, or disabilities) is not allowed.\n\n\t\t\t\t\t4. Cursing is not allowed, avoiding the swear filter is not allowed.\n\n\t\t\t\t\t5. Spamming is not allowed in any form.\n\n\t\t\t\t\t6. Don't post links.\n\n\t\t\t\t\t7. Don't do anything NSFW related or sexually suggestive.\n\n\t\t\t\t\t8. Online dating is not allowed.\n\n\t\t\t\t\t9. Don't use any offensive/inappropriate names.\n\n\t\t\t\t\t10. Don't impersonate staff or developers. This can include players if the player is clearly trying to impersonate you.\n\n\t\t\t\t\t11. No Hacking/Cheating/Autoclicking. Some clicking techniques such as drag clicking can be detected as autoclicking. Be careful using these techniques, if you are banned for autoclicking, you will not be unbanned.\n\n\t\t\t\t\t12. Creating, sharing, or using bloxd userscripts, extensions or other modifications is not allowed.\n\n\t\t\t\t\t13. Don't create boards/signs with inappropriate text.\n\n\t\t\t\t\t14. Don't create worlds lobbies for inappropriate purposes.\n\n\t\t\t\t\t15. Don't evade mutes or bans using alt accounts. Doing so will result in more action against your main account.\n\n\t\t\t\t\t16. Don't exploit duplication bugs. If you discover a serverside way to duplicate items, e.g.: the duped items stay when you leave and rejoin, then please carefully follow all the instructions in our Security Exploit Bounty Program.\n\n\t\t\t\t\t17. Don't trade ingame items for gift purchases (e.g. superrank).\n\t\t\t\t\t\n\t\t\t\t\t18. Advocating for or encouraging any of the above rule breaking is not allowed.\n\t\t\t\t"]
+          })
+        },
+        privacyPolicy: {
+          title: UU("homePage:privacyPolicy"),
+          content: (0, ZU.jsx)(RU.Suspense, {
+            fallback: null,
+            children: (0, ZU.jsx)(nU, {})
+          })
+        },
+        termsOfService: {
+          title: UU("homePage:termsOfService"),
+          content: (0, ZU.jsx)(RU.Suspense, {
+            fallback: null,
+            children: (0, ZU.jsx)(TU, {})
+          })
+        },
+        securityExploitBounties: {
+          title: UU("homePage:securityExploitBounties"),
+          content: (0, ZU.jsx)(hU, {})
+        }
+      };
+      return (0, ZU.jsxs)("div", {
+        className: "BloxdInformation",
+        children: [(0, ZU.jsxs)("div", {
+          className: "BloxdInformationSectionList",
+          children: [Object.keys(PU).map((qU => (0, ZU.jsx)(VU.S, {
+            active: oU === qU,
+            onClick: () => {
+              yU(qU)
+            },
+            children: UU(PU[qU].title)
+          }, qU))), DU.featureFlags.usePartnerLinks && (0, ZU.jsx)(ZU.Fragment, {
+            children: (0, ZU.jsxs)(VU.S, {
+              onClick: () => {
+                window.open("https://www.crazygames.com/c/io")
+              },
+              children: [(0, ZU.jsx)(MU.c, {
+                name: "arrow-up-right-from-square"
+              }), " Crazy Games"]
+            })
+          })]
+        }), (0, ZU.jsx)("div", {
+          className: "BloxdInformationContentWrapper",
+          children: PU[oU].content
+        }), (0, ZU.jsxs)("div", {
+          className: "BloxdInformationText",
+          children: ["SiteUsed: ", kU.siteUsed, " | SubSiteUsed: ", kU.subsiteUsed]
+        })]
+      })
+    }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

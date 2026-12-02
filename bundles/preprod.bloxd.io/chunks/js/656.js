@@ -1,245 +1,433 @@
 export const id = 656;
 export const ids = [656];
 export const modules = {
-  55760: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => IV
+  56214: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => ZU
     });
-    var tV = PV(43189);
-    const pV = "bakedVertexAnimation",
-      fV = "#ifdef BAKED_VERTEX_ANIMATION_TEXTURE\n{\n#ifdef INSTANCES\n#define BVASNAME bakedVertexAnimationSettingsInstanced\n#else\n#define BVASNAME bakedVertexAnimationSettings\n#endif\nfloat VATStartFrame=BVASNAME.x;float VATEndFrame=BVASNAME.y;float VATOffsetFrame=BVASNAME.z;float VATSpeed=BVASNAME.w;float totalFrames=VATEndFrame-VATStartFrame+1.0;float time=bakedVertexAnimationTime*VATSpeed/totalFrames;float frameCorrection=time<1.0 ? 0.0 : 1.0;float numOfFrames=totalFrames-frameCorrection;float VATFrameNum=fract(time)*numOfFrames;VATFrameNum=mod(VATFrameNum+VATOffsetFrame,numOfFrames);VATFrameNum=floor(VATFrameNum);VATFrameNum+=VATStartFrame+frameCorrection;mat4 VATInfluence;VATInfluence=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndices[0],VATFrameNum)*matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndices[1],VATFrameNum)*matricesWeights[1];\n#endif\n#if NUM_BONE_INFLUENCERS>2\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndices[2],VATFrameNum)*matricesWeights[2];\n#endif\n#if NUM_BONE_INFLUENCERS>3\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndices[3],VATFrameNum)*matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndicesExtra[0],VATFrameNum)*matricesWeightsExtra[0];\n#endif\n#if NUM_BONE_INFLUENCERS>5\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndicesExtra[1],VATFrameNum)*matricesWeightsExtra[1];\n#endif\n#if NUM_BONE_INFLUENCERS>6\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndicesExtra[2],VATFrameNum)*matricesWeightsExtra[2];\n#endif\n#if NUM_BONE_INFLUENCERS>7\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndicesExtra[3],VATFrameNum)*matricesWeightsExtra[3];\n#endif\nfinalWorld=finalWorld*VATInfluence;}\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
+    var qU = yU(39975),
+      RU = yU(40012),
+      DU = yU(43371),
+      VU = yU(39979),
+      kU = yU(40088);
+    class MU {
+      constructor(UU, oU, yU, qU) {
+        this.name = UU, this.worldAxisForNormal = oU, this.worldAxisForFileX = yU, this.worldAxisForFileY = qU
+      }
     }
+    class ZU {
+      static _NearestPow2Floor(UU) {
+        return UU <= 1 ? 1 : 1 << Math.floor(Math.log2(UU))
+      }
+      static ConvertCubeMapTextureToSphericalPolynomial(UU) {
+        if (!UU.isCube) return null;
+        UU.iW()?.Ep().flushFramebuffer();
+        const oU = UU.getSize().width,
+          yU = UU._sphericalPolynomialTargetSize,
+          qU = yU > 0 ? this._NearestPow2Floor(yU) : 0,
+          RU = !UU.noMipmap && !0 === UU._texture?.generateMipMaps,
+          DU = qU > 0 && qU < oU && RU,
+          VU = DU ? Math.max(0, Math.round(Math.log2(oU / qU))) : 0,
+          kU = DU ? Math.max(1, Math.floor(oU / Math.pow(2, VU))) : oU,
+          MU = UU.readPixels(0, VU, void 0, !1),
+          ZU = UU.readPixels(1, VU, void 0, !1);
+        let nU, TU;
+        UU.isRenderTarget ? (nU = UU.readPixels(3, VU, void 0, !1), TU = UU.readPixels(2, VU, void 0, !1)) : (nU = UU.readPixels(2, VU, void 0, !1), TU = UU.readPixels(3, VU, void 0, !1));
+        const hU = UU.readPixels(4, VU, void 0, !1),
+          PU = UU.readPixels(5, VU, void 0, !1),
+          pU = UU.gammaSpace,
+          mU = qU > 0 && qU < oU && !DU;
+        return new Promise((UU => {
+          Promise.all([ZU, MU, nU, TU, hU, PU]).then((yU => {
+            let [RU, DU, VU, MU, ZU, nU] = yU, TU = kU;
+            if (mU) {
+              const UU = 4;
+              RU = this._DownsampleFace(RU, oU, qU, UU), DU = this._DownsampleFace(DU, oU, qU, UU), VU = this._DownsampleFace(VU, oU, qU, UU), MU = this._DownsampleFace(MU, oU, qU, UU), ZU = this._DownsampleFace(ZU, oU, qU, UU), nU = this._DownsampleFace(nU, oU, qU, UU), TU = qU
+            }
+            const hU = {
+              size: TU,
+              right: DU,
+              left: RU,
+              up: VU,
+              down: MU,
+              front: ZU,
+              back: nU,
+              format: 5,
+              type: RU instanceof Float32Array ? 1 : 0,
+              gammaSpace: pU
+            };
+            UU(this.ConvertCubeMapToSphericalPolynomial(hU))
+          }))
+        }))
+      }
+      static _AreaElement(UU, oU) {
+        return Math.atan2(UU * oU, Math.sqrt(UU * UU + oU * oU + 1))
+      }
+      static _DownsampleFace(UU, oU, yU, qU) {
+        const RU = UU instanceof Float32Array ? UU : Float32Array.from(UU),
+          DU = yU * yU * qU,
+          VU = new Float32Array(DU),
+          kU = oU / yU,
+          MU = 1 / (kU * kU);
+        for (let nU = 0; nU < yU; nU++) {
+          const UU = Math.floor(nU * kU),
+            DU = Math.floor((nU + 1) * kU);
+          for (let ZU = 0; ZU < yU; ZU++) {
+            const TU = Math.floor(ZU * kU),
+              hU = Math.floor((ZU + 1) * kU),
+              PU = (nU * yU + ZU) * qU;
+            for (let yU = 0; yU < qU; yU++) {
+              let kU = 0;
+              for (let VU = UU; VU < DU; VU++)
+                for (let UU = TU; UU < hU; UU++) kU += RU[(VU * oU + UU) * qU + yU];
+              VU[PU + yU] = kU * MU
+            }
+          }
+        }
+        if (UU instanceof Float32Array) return VU;
+        const ZU = new(0, UU.constructor)(DU);
+        for (let nU = 0; nU < DU; nU++) ZU[nU] = VU[nU] + .5 | 0;
+        return ZU
+      }
+      static ConvertCubeMapToSphericalPolynomial(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const yU = oU > 0 ? this._NearestPow2Floor(oU) : 0;
+        if (yU > 0 && UU.size > yU) {
+          const oU = 5 === UU.format ? 4 : 3,
+            qU = ["right", "left", "up", "down", "front", "back"],
+            RU = {};
+          for (const DU of qU) RU[DU] = this._DownsampleFace(UU[DU], UU.size, yU, oU);
+          UU = {
+            ...UU,
+            ...RU,
+            size: yU
+          }
+        }
+        const qU = new DU.c;
+        let MU = 0;
+        const ZU = 2 / UU.size,
+          nU = ZU,
+          TU = .5 * ZU,
+          hU = TU - 1;
+        for (let DU = 0; DU < 6; DU++) {
+          const oU = this._FileFaces[DU],
+            yU = UU[oU.name];
+          let PU = hU;
+          const pU = 5 === UU.format ? 4 : 3;
+          for (let DU = 0; DU < UU.size; DU++) {
+            let mU = hU;
+            for (let nU = 0; nU < UU.size; nU++) {
+              const hU = oU.worldAxisForFileX.scale(mU).add(oU.worldAxisForFileY.scale(PU)).add(oU.worldAxisForNormal);
+              hU.normalize();
+              const CU = this._AreaElement(mU - TU, PU - TU) - this._AreaElement(mU - TU, PU + TU) - this._AreaElement(mU + TU, PU - TU) + this._AreaElement(mU + TU, PU + TU);
+              let wU = yU[DU * UU.size * pU + nU * pU + 0],
+                KU = yU[DU * UU.size * pU + nU * pU + 1],
+                FU = yU[DU * UU.size * pU + nU * pU + 2];
+              isNaN(wU) && (wU = 0), isNaN(KU) && (KU = 0), isNaN(FU) && (FU = 0), 0 === UU.type && (wU /= 255, KU /= 255, FU /= 255), UU.gammaSpace && (wU = Math.pow((0, RU.Clamp)(wU), VU.h), KU = Math.pow((0, RU.Clamp)(KU), VU.h), FU = Math.pow((0, RU.Clamp)(FU), VU.h));
+              const eU = this.MAX_HDRI_VALUE;
+              if (this.PRESERVE_CLAMPED_COLORS) {
+                const UU = Math.max(wU, KU, FU);
+                if (UU > eU) {
+                  const oU = eU / UU;
+                  wU *= oU, KU *= oU, FU *= oU
+                }
+              } else wU = (0, RU.Clamp)(wU, 0, eU), KU = (0, RU.Clamp)(KU, 0, eU), FU = (0, RU.Clamp)(FU, 0, eU);
+              const lU = new kU.d(wU, KU, FU);
+              qU.addLight(hU, lU, CU), MU += CU, mU += ZU
+            }
+            PU += nU
+          }
+        }
+        const PU = 6 * (4 * Math.PI) / 6 / MU;
+        return qU.scaleInPlace(PU), qU.convertIncidentRadianceToIrradiance(), qU.convertIrradianceToLambertianRadiance(), DU.d.FromHarmonics(qU)
+      }
+    }
+    ZU._FileFaces = [new MU("right", new qU.q(1, 0, 0), new qU.q(0, 0, -1), new qU.q(0, -1, 0)), new MU("left", new qU.q(-1, 0, 0), new qU.q(0, 0, 1), new qU.q(0, -1, 0)), new MU("up", new qU.q(0, 1, 0), new qU.q(1, 0, 0), new qU.q(0, 0, 1)), new MU("down", new qU.q(0, -1, 0), new qU.q(1, 0, 0), new qU.q(0, 0, -1)), new MU("front", new qU.q(0, 0, 1), new qU.q(1, 0, 0), new qU.q(0, -1, 0)), new MU("back", new qU.q(0, 0, -1), new qU.q(-1, 0, 0), new qU.q(0, -1, 0))], ZU.MAX_HDRI_VALUE = 4096, ZU.PRESERVE_CLAMPED_COLORS = !1
   },
-  55665: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => IV
+  56209: (UU, oU, yU) => {
+    yU.d(oU, {
+      DDSTools: () => pU
     });
-    var tV = PV(43189);
-    const pV = "bakedVertexAnimationDeclaration",
-      fV = "#ifdef BAKED_VERTEX_ANIMATION_TEXTURE\nuniform float bakedVertexAnimationTime;\n#if !defined(WEBGL2) && !defined(WEBGPU)\nuniform vec2 bakedVertexAnimationTextureSizeInverted;\n#endif\nuniform vec4 bakedVertexAnimationSettings;uniform sampler2D bakedVertexAnimationTexture;\n#ifdef INSTANCES\nattribute vec4 bakedVertexAnimationSettingsInstanced;\n#endif\n#define inline\nmat4 readMatrixFromRawSamplerVAT(sampler2D smp,float index,float frame)\n{\n#if defined(WEBGL2) || defined(WEBGPU)\nint offset=int(index)*4;int frameUV=int(frame);vec4 m0=texelFetch(smp,ivec2(offset+0,frameUV),0);vec4 m1=texelFetch(smp,ivec2(offset+1,frameUV),0);vec4 m2=texelFetch(smp,ivec2(offset+2,frameUV),0);vec4 m3=texelFetch(smp,ivec2(offset+3,frameUV),0);return mat4(m0,m1,m2,m3);\n#else\nfloat offset=index*4.0;float frameUV=(frame+0.5)*bakedVertexAnimationTextureSizeInverted.y;float dx=bakedVertexAnimationTextureSizeInverted.x;vec4 m0=texture2D(smp,vec2(dx*(offset+0.5),frameUV));vec4 m1=texture2D(smp,vec2(dx*(offset+1.5),frameUV));vec4 m2=texture2D(smp,vec2(dx*(offset+2.5),frameUV));vec4 m3=texture2D(smp,vec2(dx*(offset+3.5),frameUV));return mat4(m0,m1,m2,m3);\n#endif\n}\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
+    var qU = yU(40012),
+      RU = yU(41680),
+      DU = yU(56214),
+      VU = yU(43452);
+    const kU = 131072,
+      MU = 131072;
+
+    function ZU(UU) {
+      return UU.charCodeAt(0) + (UU.charCodeAt(1) << 8) + (UU.charCodeAt(2) << 16) + (UU.charCodeAt(3) << 24)
     }
-  },
-  55663: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => IV
-    });
-    var tV = PV(43189);
-    const pV = "bonesDeclaration",
-      fV = "#if NUM_BONE_INFLUENCERS>0\nattribute vec4 matricesIndices;attribute vec4 matricesWeights;\n#if NUM_BONE_INFLUENCERS>4\nattribute vec4 matricesIndicesExtra;attribute vec4 matricesWeightsExtra;\n#endif\n#ifndef BAKED_VERTEX_ANIMATION_TEXTURE\n#ifdef BONETEXTURE\nuniform highp sampler2D boneSampler;uniform vec2 boneTextureInfo;\n#else\nuniform mat4 mBones[BonesPerMesh];\n#endif\n#ifdef BONES_VELOCITY_ENABLED\nuniform mat4 mPreviousBones[BonesPerMesh];\n#endif\n#ifdef BONETEXTURE\n#define inline\nmat4 readMatrixFromRawSampler(sampler2D smp,float index)\n{\n#if defined(WEBGL2) || defined(WEBGPU)\nint offset=int(index)*4; \nint textureWidth=int(boneTextureInfo.x);int y=int(offset)/textureWidth;int x=int(offset) % textureWidth;vec4 m0=texelFetch(smp,ivec2(x+0,y),0);vec4 m1=texelFetch(smp,ivec2(x+1,y),0);vec4 m2=texelFetch(smp,ivec2(x+2,y),0);vec4 m3=texelFetch(smp,ivec2(x+3,y),0);return mat4(m0,m1,m2,m3);\n#else\nfloat offset=index*4.0;float y=floor(offset/boneTextureInfo.x);float x=offset-y*boneTextureInfo.x;float dy=1.0/boneTextureInfo.y;float dx=1.0/boneTextureInfo.x;vec4 m0=texture2D(smp,vec2(dx*(x+0.5),dy*(y+0.5)));vec4 m1=texture2D(smp,vec2(dx*(x+1.5),dy*(y+0.5)));vec4 m2=texture2D(smp,vec2(dx*(x+2.5),dy*(y+0.5)));vec4 m3=texture2D(smp,vec2(dx*(x+3.5),dy*(y+0.5))); \nreturn mat4(m0,m1,m2,m3);\n#endif\n}\n#endif\n#endif\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
+    const nU = ZU("DXT1"),
+      TU = ZU("DXT3"),
+      hU = ZU("DXT5"),
+      PU = ZU("DX10");
+    class pU {
+      static GetDDSInfo(UU) {
+        const oU = new Int32Array(UU.buffer, UU.byteOffset, 31),
+          yU = new Int32Array(UU.buffer, UU.byteOffset, 35);
+        let qU = 1;
+        oU[2] & kU && (qU = Math.max(1, oU[7]));
+        const RU = oU[21],
+          DU = RU === PU ? yU[32] : 0;
+        let VU = 0;
+        switch (RU) {
+          case 113:
+            VU = 2;
+            break;
+          case 116:
+            VU = 1;
+            break;
+          case PU:
+            if (10 === DU) {
+              VU = 2;
+              break
+            }
+            if (2 === DU) {
+              VU = 1;
+              break
+            }
+        }
+        return {
+          width: oU[4],
+          height: oU[3],
+          mipmapCount: qU,
+          isFourCC: 4 === (4 & oU[20]),
+          isRGB: 64 === (64 & oU[20]),
+          isLuminance: (oU[20] & MU) === MU,
+          isCube: 512 === (512 & oU[28]),
+          isCompressed: RU === nU || RU === TU || RU === hU,
+          dxgiFormat: DU,
+          textureType: VU
+        }
+      }
+      static _GetHalfFloatAsFloatRGBAArrayBuffer(UU, oU, yU, qU, RU, DU) {
+        const kU = new Float32Array(qU),
+          MU = new Uint16Array(RU, yU);
+        let ZU = 0;
+        for (let nU = 0; nU < oU; nU++)
+          for (let oU = 0; oU < UU; oU++) {
+            const yU = 4 * (oU + nU * UU);
+            kU[ZU] = (0, VU.b)(MU[yU]), kU[ZU + 1] = (0, VU.b)(MU[yU + 1]), kU[ZU + 2] = (0, VU.b)(MU[yU + 2]), pU.StoreLODInAlphaChannel ? kU[ZU + 3] = DU : kU[ZU + 3] = (0, VU.b)(MU[yU + 3]), ZU += 4
+          }
+        return kU
+      }
+      static _GetHalfFloatRGBAArrayBuffer(UU, oU, yU, qU, RU, DU) {
+        if (pU.StoreLODInAlphaChannel) {
+          const kU = new Uint16Array(qU),
+            MU = new Uint16Array(RU, yU);
+          let ZU = 0;
+          for (let yU = 0; yU < oU; yU++)
+            for (let oU = 0; oU < UU; oU++) {
+              const qU = 4 * (oU + yU * UU);
+              kU[ZU] = MU[qU], kU[ZU + 1] = MU[qU + 1], kU[ZU + 2] = MU[qU + 2], kU[ZU + 3] = (0, VU.g)(DU), ZU += 4
+            }
+          return kU
+        }
+        return new Uint16Array(RU, yU, qU)
+      }
+      static _GetFloatRGBAArrayBuffer(UU, oU, yU, qU, RU, DU) {
+        if (pU.StoreLODInAlphaChannel) {
+          const VU = new Float32Array(qU),
+            kU = new Float32Array(RU, yU);
+          let MU = 0;
+          for (let yU = 0; yU < oU; yU++)
+            for (let oU = 0; oU < UU; oU++) {
+              const qU = 4 * (oU + yU * UU);
+              VU[MU] = kU[qU], VU[MU + 1] = kU[qU + 1], VU[MU + 2] = kU[qU + 2], VU[MU + 3] = DU, MU += 4
+            }
+          return VU
+        }
+        return new Float32Array(RU, yU, qU)
+      }
+      static _GetFloatAsHalfFloatRGBAArrayBuffer(UU, oU, yU, qU, RU, DU) {
+        const kU = new Uint16Array(qU),
+          MU = new Float32Array(RU, yU);
+        let ZU = 0;
+        for (let nU = 0; nU < oU; nU++)
+          for (let oU = 0; oU < UU; oU++) kU[ZU] = (0, VU.g)(MU[ZU]), kU[ZU + 1] = (0, VU.g)(MU[ZU + 1]), kU[ZU + 2] = (0, VU.g)(MU[ZU + 2]), pU.StoreLODInAlphaChannel ? kU[ZU + 3] = (0, VU.g)(DU) : kU[ZU + 3] = (0, VU.g)(MU[ZU + 3]), ZU += 4;
+        return kU
+      }
+      static _GetFloatAsUIntRGBAArrayBuffer(UU, oU, yU, RU, DU, VU) {
+        const kU = new Uint8Array(RU),
+          MU = new Float32Array(DU, yU);
+        let ZU = 0;
+        for (let nU = 0; nU < oU; nU++)
+          for (let oU = 0; oU < UU; oU++) {
+            const yU = 4 * (oU + nU * UU);
+            kU[ZU] = 255 * (0, qU.Clamp)(MU[yU]), kU[ZU + 1] = 255 * (0, qU.Clamp)(MU[yU + 1]), kU[ZU + 2] = 255 * (0, qU.Clamp)(MU[yU + 2]), pU.StoreLODInAlphaChannel ? kU[ZU + 3] = VU : kU[ZU + 3] = 255 * (0, qU.Clamp)(MU[yU + 3]), ZU += 4
+          }
+        return kU
+      }
+      static _GetHalfFloatAsUIntRGBAArrayBuffer(UU, oU, yU, RU, DU, kU) {
+        const MU = new Uint8Array(RU),
+          ZU = new Uint16Array(DU, yU);
+        let nU = 0;
+        for (let TU = 0; TU < oU; TU++)
+          for (let oU = 0; oU < UU; oU++) {
+            const yU = 4 * (oU + TU * UU);
+            MU[nU] = 255 * (0, qU.Clamp)((0, VU.b)(ZU[yU])), MU[nU + 1] = 255 * (0, qU.Clamp)((0, VU.b)(ZU[yU + 1])), MU[nU + 2] = 255 * (0, qU.Clamp)((0, VU.b)(ZU[yU + 2])), pU.StoreLODInAlphaChannel ? MU[nU + 3] = kU : MU[nU + 3] = 255 * (0, qU.Clamp)((0, VU.b)(ZU[yU + 3])), nU += 4
+          }
+        return MU
+      }
+      static _GetRGBAArrayBuffer(UU, oU, yU, qU, RU, DU, VU, kU, MU) {
+        const ZU = new Uint8Array(qU),
+          nU = new Uint8Array(RU, yU);
+        let TU = 0;
+        for (let hU = 0; hU < oU; hU++)
+          for (let oU = 0; oU < UU; oU++) {
+            const yU = 4 * (oU + hU * UU);
+            ZU[TU] = nU[yU + DU], ZU[TU + 1] = nU[yU + VU], ZU[TU + 2] = nU[yU + kU], ZU[TU + 3] = nU[yU + MU], TU += 4
+          }
+        return ZU
+      }
+      static _ExtractLongWordOrder(UU) {
+        return 0 === UU || 255 === UU || -16777216 === UU ? 0 : 1 + pU._ExtractLongWordOrder(UU >> 8)
+      }
+      static _GetRGBArrayBuffer(UU, oU, yU, qU, RU, DU, VU, kU) {
+        const MU = new Uint8Array(qU),
+          ZU = new Uint8Array(RU, yU);
+        let nU = 0;
+        for (let TU = 0; TU < oU; TU++)
+          for (let oU = 0; oU < UU; oU++) {
+            const yU = 3 * (oU + TU * UU);
+            MU[nU] = ZU[yU + DU], MU[nU + 1] = ZU[yU + VU], MU[nU + 2] = ZU[yU + kU], nU += 3
+          }
+        return MU
+      }
+      static _GetLuminanceArrayBuffer(UU, oU, yU, qU, RU) {
+        const DU = new Uint8Array(qU),
+          VU = new Uint8Array(RU, yU);
+        let kU = 0;
+        for (let MU = 0; MU < oU; MU++)
+          for (let oU = 0; oU < UU; oU++) {
+            const yU = oU + MU * UU;
+            DU[kU] = VU[yU], kU++
+          }
+        return DU
+      }
+      static UploadDDSLevels(UU, oU, yU, qU, VU, MU) {
+        let ZU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : -1,
+          mU = arguments.length > 7 ? arguments[7] : void 0,
+          CU = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
+          wU = null;
+        qU.sphericalPolynomial && (wU = []);
+        const KU = !!UU.getCaps().s3tc;
+        oU.generateMipMaps = VU;
+        const FU = new Int32Array(yU.buffer, yU.byteOffset, 31);
+        let eU, lU, sU, rU, aU, OU, JU, GU = 0,
+          YU = 0,
+          QU = 1;
+        if (542327876 !== FU[0]) return void RU.d.Error("Invalid magic number in DDS header");
+        if (!qU.isFourCC && !qU.isRGB && !qU.isLuminance) return void RU.d.Error("Unsupported format, must contain a FourCC, RGB or LUMINANCE code");
+        if (qU.isCompressed && !KU) return void RU.d.Error("Compressed textures are not supported on this platform.");
+        let AU = FU[22];
+        rU = FU[1] + 4;
+        let HU = !1;
+        if (qU.isFourCC) switch (eU = FU[21], eU) {
+          case nU:
+            QU = 8, YU = 33777;
+            break;
+          case TU:
+            QU = 16, YU = 33778;
+            break;
+          case hU:
+            QU = 16, YU = 33779;
+            break;
+          case 113:
+            HU = !0, AU = 64;
+            break;
+          case 116:
+            HU = !0, AU = 128;
+            break;
+          case PU: {
+            rU += 20;
+            let UU = !1;
+            switch (qU.dxgiFormat) {
+              case 10:
+                HU = !0, AU = 64, UU = !0;
+                break;
+              case 2:
+                HU = !0, AU = 128, UU = !0;
+                break;
+              case 88:
+                qU.isRGB = !0, qU.isFourCC = !1, AU = 32, UU = !0
+            }
+            if (UU) break
+          }
+          default:
+            return void RU.d.Error(["Unsupported FourCC code:", (bU = eU, String.fromCharCode(255 & bU, bU >> 8 & 255, bU >> 16 & 255, bU >> 24 & 255))])
+        }
+        var bU;
+        const xU = pU._ExtractLongWordOrder(FU[23]),
+          NU = pU._ExtractLongWordOrder(FU[24]),
+          zU = pU._ExtractLongWordOrder(FU[25]),
+          vU = pU._ExtractLongWordOrder(FU[26]);
+        HU && (YU = UU._getRGBABufferInternalSizedFormat(qU.textureType)), OU = 1, FU[2] & kU && !1 !== VU && (OU = Math.max(1, FU[7]));
+        const tU = mU || 0,
+          gU = UU.getCaps();
+        for (let RU = tU; RU < MU; RU++) {
+          for (lU = FU[4], sU = FU[3], JU = 0; JU < OU; ++JU) {
+            if (-1 === ZU || ZU === JU) {
+              const DU = -1 === ZU ? JU : 0;
+              if (!qU.isCompressed && qU.isFourCC) {
+                oU.format = 5, GU = lU * sU * 4;
+                let qU = null;
+                if (UU._badOS || UU._badDesktopOS || !gU.textureHalfFloat && !gU.textureFloat) 128 === AU ? (qU = pU._GetFloatAsUIntRGBAArrayBuffer(lU, sU, yU.byteOffset + rU, GU, yU.buffer, DU), wU && 0 == DU && wU.push(pU._GetFloatRGBAArrayBuffer(lU, sU, yU.byteOffset + rU, GU, yU.buffer, DU))) : 64 === AU && (qU = pU._GetHalfFloatAsUIntRGBAArrayBuffer(lU, sU, yU.byteOffset + rU, GU, yU.buffer, DU), wU && 0 == DU && wU.push(pU._GetHalfFloatAsFloatRGBAArrayBuffer(lU, sU, yU.byteOffset + rU, GU, yU.buffer, DU))), oU.type = 0;
+                else {
+                  const UU = gU.textureFloat && (CU && gU.textureFloatLinearFiltering || !CU),
+                    RU = gU.textureHalfFloat && (CU && gU.textureHalfFloatLinearFiltering || !CU),
+                    VU = (128 === AU || 64 === AU && !RU) && UU ? 1 : (64 === AU || 128 === AU && !UU) && RU ? 2 : 0;
+                  let kU, MU = null;
+                  if (128 === AU) switch (VU) {
+                    case 1:
+                      kU = pU._GetFloatRGBAArrayBuffer, MU = null;
+                      break;
+                    case 2:
+                      kU = pU._GetFloatAsHalfFloatRGBAArrayBuffer, MU = pU._GetFloatRGBAArrayBuffer;
+                      break;
+                    case 0:
+                      kU = pU._GetFloatAsUIntRGBAArrayBuffer, MU = pU._GetFloatRGBAArrayBuffer
+                  } else switch (VU) {
+                    case 1:
+                      kU = pU._GetHalfFloatAsFloatRGBAArrayBuffer, MU = null;
+                      break;
+                    case 2:
+                      kU = pU._GetHalfFloatRGBAArrayBuffer, MU = pU._GetHalfFloatAsFloatRGBAArrayBuffer;
+                      break;
+                    case 0:
+                      kU = pU._GetHalfFloatAsUIntRGBAArrayBuffer, MU = pU._GetHalfFloatAsFloatRGBAArrayBuffer
+                  }
+                  oU.type = VU, qU = kU(lU, sU, yU.byteOffset + rU, GU, yU.buffer, DU), wU && 0 == DU && wU.push(MU ? MU(lU, sU, yU.byteOffset + rU, GU, yU.buffer, DU) : qU)
+                }
+                qU && UU._uploadDataToTextureDirectly(oU, qU, RU, DU)
+              } else if (qU.isRGB) oU.type = 0, 24 === AU ? (oU.format = 4, GU = lU * sU * 3, aU = pU._GetRGBArrayBuffer(lU, sU, yU.byteOffset + rU, GU, yU.buffer, xU, NU, zU), UU._uploadDataToTextureDirectly(oU, aU, RU, DU)) : (oU.format = 5, GU = lU * sU * 4, aU = pU._GetRGBAArrayBuffer(lU, sU, yU.byteOffset + rU, GU, yU.buffer, xU, NU, zU, vU), UU._uploadDataToTextureDirectly(oU, aU, RU, DU));
+              else if (qU.isLuminance) {
+                const qU = UU._getUnpackAlignement(),
+                  VU = lU;
+                GU = Math.floor((lU + qU - 1) / qU) * qU * (sU - 1) + VU, aU = pU._GetLuminanceArrayBuffer(lU, sU, yU.byteOffset + rU, GU, yU.buffer), oU.format = 1, oU.type = 0, UU._uploadDataToTextureDirectly(oU, aU, RU, DU)
+              } else GU = Math.max(4, lU) / 4 * Math.max(4, sU) / 4 * QU, aU = new Uint8Array(yU.buffer, yU.byteOffset + rU, GU), oU.type = 0, UU._uploadCompressedDataToTextureDirectly(oU, YU, lU, sU, aU, RU, DU)
+            }
+            rU += AU ? lU * sU * (AU / 8) : GU, lU *= .5, sU *= .5, lU = Math.max(1, lU), sU = Math.max(1, sU)
+          }
+          if (void 0 !== mU) break
+        }
+        wU && wU.length > 0 ? qU.sphericalPolynomial = DU.e.ConvertCubeMapToSphericalPolynomial({
+          size: FU[4],
+          right: wU[0],
+          left: wU[1],
+          up: wU[2],
+          down: wU[3],
+          front: wU[4],
+          back: wU[5],
+          format: 5,
+          type: 1,
+          gammaSpace: !1
+        }) : qU.sphericalPolynomial = void 0
+      }
     }
-  },
-  55753: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => IV
-    });
-    var tV = PV(43189);
-    const pV = "bonesVertex",
-      fV = "#ifndef BAKED_VERTEX_ANIMATION_TEXTURE\n#if NUM_BONE_INFLUENCERS>0\nmat4 influence;\n#ifdef BONETEXTURE\ninfluence=readMatrixFromRawSampler(boneSampler,matricesIndices[0])*matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndices[1])*matricesWeights[1];\n#endif\n#if NUM_BONE_INFLUENCERS>2\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndices[2])*matricesWeights[2];\n#endif\n#if NUM_BONE_INFLUENCERS>3\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndices[3])*matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndicesExtra[0])*matricesWeightsExtra[0];\n#endif\n#if NUM_BONE_INFLUENCERS>5\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndicesExtra[1])*matricesWeightsExtra[1];\n#endif\n#if NUM_BONE_INFLUENCERS>6\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndicesExtra[2])*matricesWeightsExtra[2];\n#endif\n#if NUM_BONE_INFLUENCERS>7\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndicesExtra[3])*matricesWeightsExtra[3];\n#endif\n#else\ninfluence=mBones[int(matricesIndices[0])]*matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\ninfluence+=mBones[int(matricesIndices[1])]*matricesWeights[1];\n#endif\n#if NUM_BONE_INFLUENCERS>2\ninfluence+=mBones[int(matricesIndices[2])]*matricesWeights[2];\n#endif\n#if NUM_BONE_INFLUENCERS>3\ninfluence+=mBones[int(matricesIndices[3])]*matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\ninfluence+=mBones[int(matricesIndicesExtra[0])]*matricesWeightsExtra[0];\n#endif\n#if NUM_BONE_INFLUENCERS>5\ninfluence+=mBones[int(matricesIndicesExtra[1])]*matricesWeightsExtra[1];\n#endif\n#if NUM_BONE_INFLUENCERS>6\ninfluence+=mBones[int(matricesIndicesExtra[2])]*matricesWeightsExtra[2];\n#endif\n#if NUM_BONE_INFLUENCERS>7\ninfluence+=mBones[int(matricesIndicesExtra[3])]*matricesWeightsExtra[3];\n#endif\n#endif\nfinalWorld=finalWorld*influence;\n#endif\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
-    }
-  },
-  55782: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => IV
-    });
-    var tV = PV(43189);
-    const pV = "bumpVertex",
-      fV = "#if defined(BUMP) || defined(PARALLAX) || defined(CLEARCOAT_BUMP) || defined(ANISOTROPIC)\n#if defined(TANGENT) && defined(NORMAL)\nvec3 tbnNormal=normalize(normalUpdated);vec3 tbnTangent=normalize(tangentUpdated.xyz);vec3 tbnBitangent=cross(tbnNormal,tbnTangent)*tangentUpdated.w;vTBN=mat3(finalWorld)*mat3(tbnTangent,tbnBitangent,tbnNormal);\n#endif\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
-    }
-  },
-  55789: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => IV
-    });
-    var tV = PV(43189);
-    const pV = "clipPlaneVertex",
-      fV = "#ifdef CLIPPLANE\nfClipDistance=dot(worldPos,vClipPlane);\n#endif\n#ifdef CLIPPLANE2\nfClipDistance2=dot(worldPos,vClipPlane2);\n#endif\n#ifdef CLIPPLANE3\nfClipDistance3=dot(worldPos,vClipPlane3);\n#endif\n#ifdef CLIPPLANE4\nfClipDistance4=dot(worldPos,vClipPlane4);\n#endif\n#ifdef CLIPPLANE5\nfClipDistance5=dot(worldPos,vClipPlane5);\n#endif\n#ifdef CLIPPLANE6\nfClipDistance6=dot(worldPos,vClipPlane6);\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
-    }
-  },
-  55704: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => IV
-    });
-    var tV = PV(43189);
-    const pV = "clipPlaneVertexDeclaration",
-      fV = "#ifdef CLIPPLANE\nuniform vec4 vClipPlane;varying float fClipDistance;\n#endif\n#ifdef CLIPPLANE2\nuniform vec4 vClipPlane2;varying float fClipDistance2;\n#endif\n#ifdef CLIPPLANE3\nuniform vec4 vClipPlane3;varying float fClipDistance3;\n#endif\n#ifdef CLIPPLANE4\nuniform vec4 vClipPlane4;varying float fClipDistance4;\n#endif\n#ifdef CLIPPLANE5\nuniform vec4 vClipPlane5;varying float fClipDistance5;\n#endif\n#ifdef CLIPPLANE6\nuniform vec4 vClipPlane6;varying float fClipDistance6;\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
-    }
-  },
-  66127: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => IV
-    });
-    var tV = PV(43189);
-    const pV = "harmonicsFunctions",
-      fV = "#ifdef USESPHERICALFROMREFLECTIONMAP\n#ifdef SPHERICAL_HARMONICS\nvec3 computeEnvironmentIrradiance(vec3 normal) {return vSphericalL00\n+ vSphericalL1_1*(normal.y)\n+ vSphericalL10*(normal.z)\n+ vSphericalL11*(normal.x)\n+ vSphericalL2_2*(normal.y*normal.x)\n+ vSphericalL2_1*(normal.y*normal.z)\n+ vSphericalL20*((3.0*normal.z*normal.z)-1.0)\n+ vSphericalL21*(normal.z*normal.x)\n+ vSphericalL22*(normal.x*normal.x-(normal.y*normal.y));}\n#else\nvec3 computeEnvironmentIrradiance(vec3 normal) {float Nx=normal.x;float Ny=normal.y;float Nz=normal.z;vec3 C1=vSphericalZZ.rgb;vec3 Cx=vSphericalX.rgb;vec3 Cy=vSphericalY.rgb;vec3 Cz=vSphericalZ.rgb;vec3 Cxx_zz=vSphericalXX_ZZ.rgb;vec3 Cyy_zz=vSphericalYY_ZZ.rgb;vec3 Cxy=vSphericalXY.rgb;vec3 Cyz=vSphericalYZ.rgb;vec3 Czx=vSphericalZX.rgb;vec3 a1=Cyy_zz*Ny+Cy;vec3 a2=Cyz*Nz+a1;vec3 b1=Czx*Nz+Cx;vec3 b2=Cxy*Ny+b1;vec3 b3=Cxx_zz*Nx+b2;vec3 t1=Cz *Nz+C1;vec3 t2=a2 *Ny+t1;vec3 t3=b3 *Nx+t2;return t3;}\n#endif\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
-    }
-  },
-  55672: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => IV
-    });
-    var tV = PV(43189);
-    const pV = "instancesDeclaration",
-      fV = "#ifdef INSTANCES\nattribute vec4 world0;attribute vec4 world1;attribute vec4 world2;attribute vec4 world3;\n#ifdef INSTANCESCOLOR\nattribute vec4 instanceColor;\n#endif\n#if defined(THIN_INSTANCES) && !defined(WORLD_UBO)\nuniform mat4 world;\n#endif\n#if defined(VELOCITY) || defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nattribute vec4 previousWorld0;attribute vec4 previousWorld1;attribute vec4 previousWorld2;attribute vec4 previousWorld3;\n#ifdef THIN_INSTANCES\nuniform mat4 previousWorld;\n#endif\n#endif\n#else\n#if !defined(WORLD_UBO)\nuniform mat4 world;\n#endif\n#if defined(VELOCITY) || defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nuniform mat4 previousWorld;\n#endif\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
-    }
-  },
-  55746: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => IV
-    });
-    var tV = PV(43189);
-    const pV = "instancesVertex",
-      fV = "#ifdef INSTANCES\nmat4 finalWorld=mat4(world0,world1,world2,world3);\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nmat4 finalPreviousWorld=mat4(previousWorld0,previousWorld1,\npreviousWorld2,previousWorld3);\n#endif\n#ifdef THIN_INSTANCES\nfinalWorld=world*finalWorld;\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nfinalPreviousWorld=previousWorld*finalPreviousWorld;\n#endif\n#endif\n#else\nmat4 finalWorld=world;\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nmat4 finalPreviousWorld=previousWorld;\n#endif\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
-    }
-  },
-  55742: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => IV
-    });
-    var tV = PV(43189);
-    const pV = "morphTargetsVertex",
-      fV = "#ifdef MORPHTARGETS\n#ifdef MORPHTARGETS_TEXTURE\n#if {X}==0\nfor (int i=0; i<NUM_MORPH_INFLUENCERS; i++) {if (float(i)>=morphTargetCount) break;vertexID=float(gl_VertexID)*morphTargetTextureInfo.x;\n#ifdef MORPHTARGETS_POSITION\npositionUpdated+=(readVector3FromRawSampler(i,vertexID)-position)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASPOSITIONS\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_NORMAL\nnormalUpdated+=(readVector3FromRawSampler(i,vertexID) -normal)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASNORMALS\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_UV\nuvUpdated+=(readVector3FromRawSampler(i,vertexID).xy-uv)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASUVS\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_TANGENT\ntangentUpdated.xyz+=(readVector3FromRawSampler(i,vertexID) -tangent.xyz)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASTANGENTS\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_UV2\nuv2Updated+=(readVector3FromRawSampler(i,vertexID).xy-uv2)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASUV2S\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_COLOR\ncolorUpdated+=(readVector4FromRawSampler(i,vertexID)-color)*morphTargetInfluences[i];\n#endif\n}\n#endif\n#else\n#ifdef MORPHTARGETS_POSITION\npositionUpdated+=(position{X}-position)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_NORMAL\nnormalUpdated+=(normal{X}-normal)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_TANGENT\ntangentUpdated.xyz+=(tangent{X}-tangent.xyz)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_UV\nuvUpdated+=(uv_{X}-uv)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_UV2\nuv2Updated+=(uv2_{X}-uv2)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_COLOR\ncolorUpdated+=(color{X}-color)*morphTargetInfluences[{X}];\n#endif\n#endif\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
-    }
-  },
-  55731: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => IV
-    });
-    var tV = PV(43189);
-    const pV = "morphTargetsVertexDeclaration",
-      fV = "#ifdef MORPHTARGETS\n#ifndef MORPHTARGETS_TEXTURE\n#ifdef MORPHTARGETS_POSITION\nattribute vec3 position{X};\n#endif\n#ifdef MORPHTARGETS_NORMAL\nattribute vec3 normal{X};\n#endif\n#ifdef MORPHTARGETS_TANGENT\nattribute vec3 tangent{X};\n#endif\n#ifdef MORPHTARGETS_UV\nattribute vec2 uv_{X};\n#endif\n#ifdef MORPHTARGETS_UV2\nattribute vec2 uv2_{X};\n#endif\n#ifdef MORPHTARGETS_COLOR\nattribute vec4 color{X};\n#endif\n#elif {X}==0\nuniform float morphTargetCount;\n#endif\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
-    }
-  },
-  55738: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => IV
-    });
-    var tV = PV(43189);
-    const pV = "morphTargetsVertexGlobal",
-      fV = "#ifdef MORPHTARGETS\n#ifdef MORPHTARGETS_TEXTURE\nfloat vertexID;\n#endif\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
-    }
-  },
-  55728: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => IV
-    });
-    var tV = PV(43189);
-    const pV = "morphTargetsVertexGlobalDeclaration",
-      fV = "#ifdef MORPHTARGETS\nuniform float morphTargetInfluences[NUM_MORPH_INFLUENCERS];\n#ifdef MORPHTARGETS_TEXTURE \nuniform float morphTargetTextureIndices[NUM_MORPH_INFLUENCERS];uniform vec3 morphTargetTextureInfo;uniform highp sampler2DArray morphTargets;vec3 readVector3FromRawSampler(int targetIndex,float vertexIndex)\n{ \n#if defined(WEBGL2) || defined(WEBGPU)\nint textureWidth=int(morphTargetTextureInfo.y);int y=int(vertexIndex)/textureWidth;int x=int(vertexIndex) % textureWidth;return texelFetch(morphTargets,ivec3(x,y,int(morphTargetTextureIndices[targetIndex])),0).xyz;\n#else\nfloat y=floor(vertexIndex/morphTargetTextureInfo.y);float x=vertexIndex-y*morphTargetTextureInfo.y;vec3 textureUV=vec3((x+0.5)/morphTargetTextureInfo.y,(y+0.5)/morphTargetTextureInfo.z,morphTargetTextureIndices[targetIndex]);return texture(morphTargets,textureUV).xyz;\n#endif\n}\nvec4 readVector4FromRawSampler(int targetIndex,float vertexIndex)\n{ \n#if defined(WEBGL2) || defined(WEBGPU)\nint textureWidth=int(morphTargetTextureInfo.y);int y=int(vertexIndex)/textureWidth;int x=int(vertexIndex) % textureWidth;return texelFetch(morphTargets,ivec3(x,y,int(morphTargetTextureIndices[targetIndex])),0);\n#else\nfloat y=floor(vertexIndex/morphTargetTextureInfo.y);float x=vertexIndex-y*morphTargetTextureInfo.y;vec3 textureUV=vec3((x+0.5)/morphTargetTextureInfo.y,(y+0.5)/morphTargetTextureInfo.z,morphTargetTextureIndices[targetIndex]);return texture(morphTargets,textureUV);\n#endif\n}\n#endif\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
-    }
-  },
-  55633: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => IV
-    });
-    var tV = PV(43189);
-    const pV = "sceneUboDeclaration",
-      fV = "layout(std140,column_major) uniform;uniform Scene {mat4 viewProjection;\n#ifdef MULTIVIEW\nmat4 viewProjectionR;\n#endif \nmat4 view;mat4 projection;vec4 vEyePosition;mat4 inverseProjection;};\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
-    }
-  },
-  66404: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      geometryVertexShader: () => rV
-    });
-    var tV = PV(43189),
-      pV = PV(55663),
-      fV = PV(55665),
-      IV = PV(55728),
-      SV = PV(55731),
-      gV = PV(55672);
-    const jV = "geometryVertexDeclaration",
-      ZV = "uniform mat4 viewProjection;uniform mat4 view;";
-    tV.d.IncludesShadersStore[jV] || (tV.d.IncludesShadersStore[jV] = ZV);
-    const cV = {
-      name: jV,
-      shader: ZV
-    };
-    var bV = PV(55633);
-    const kV = "geometryUboDeclaration",
-      LV = "#include<sceneUboDeclaration>\n";
-    tV.d.IncludesShadersStore[kV] || (tV.d.IncludesShadersStore[kV] = LV);
-    const TV = {
-      name: kV,
-      shader: LV
-    };
-    var wV = PV(55704),
-      nV = PV(66127),
-      eV = PV(55738),
-      sV = PV(55742),
-      YV = PV(55746),
-      UV = PV(55753),
-      CV = PV(55760),
-      lV = PV(55789),
-      EV = PV(55782);
-    const OV = "geometryVertexShader",
-      FV = "precision highp float;\n#include<bonesDeclaration>\n#include<bakedVertexAnimationDeclaration>\n#include<morphTargetsVertexGlobalDeclaration>\n#include<morphTargetsVertexDeclaration>[0..maxSimultaneousMorphTargets]\n#include<instancesDeclaration>\n#include<__decl__geometryVertex>\n#include<clipPlaneVertexDeclaration>\n#ifdef IRRADIANCE\n#ifdef REFLECTION\nuniform mat4 reflectionMatrix;uniform vec2 vReflectionInfos;uniform vec3 vReflectionColor;\n#ifdef USESPHERICALFROMREFLECTIONMAP\nvarying vec3 vEnvironmentIrradiance;\n#ifdef SPHERICAL_HARMONICS\nuniform vec3 vSphericalL00;uniform vec3 vSphericalL1_1;uniform vec3 vSphericalL10;uniform vec3 vSphericalL11;uniform vec3 vSphericalL2_2;uniform vec3 vSphericalL2_1;uniform vec3 vSphericalL20;uniform vec3 vSphericalL21;uniform vec3 vSphericalL22;\n#else\nuniform vec3 vSphericalX;uniform vec3 vSphericalY;uniform vec3 vSphericalZ;uniform vec3 vSphericalXX_ZZ;uniform vec3 vSphericalYY_ZZ;uniform vec3 vSphericalZZ;uniform vec3 vSphericalXY;uniform vec3 vSphericalYZ;uniform vec3 vSphericalZX;\n#endif\n#include<harmonicsFunctions>\n#endif\n#endif\n#endif\nattribute vec3 position;\n#ifdef HAS_NORMAL_ATTRIBUTE\nattribute vec3 normal;\n#endif\n#ifdef NEED_UV\nvarying vec2 vUV;\n#ifdef ALPHATEST\nuniform mat4 diffuseMatrix;\n#endif\n#ifdef BUMP\nuniform mat4 bumpMatrix;varying vec2 vBumpUV;\n#endif\n#ifdef REFLECTIVITY\nuniform mat4 reflectivityMatrix;uniform mat4 albedoMatrix;varying vec2 vReflectivityUV;varying vec2 vAlbedoUV;\n#endif\n#ifdef METALLIC_TEXTURE\nvarying vec2 vMetallicUV;uniform mat4 metallicMatrix;\n#endif\n#ifdef ROUGHNESS_TEXTURE\nvarying vec2 vRoughnessUV;uniform mat4 roughnessMatrix;\n#endif\n#ifdef SUBSURFACE_WEIGHT\nvarying vec2 vSubsurfaceWeightUV;uniform mat4 subsurfaceWeightMatrix;\n#endif\n#ifdef TRANSMISSION_WEIGHT\nvarying vec2 vTransmissionWeightUV;uniform mat4 transmissionWeightMatrix;\n#endif\n#ifdef UV1\nattribute vec2 uv;\n#endif\n#ifdef UV2\nattribute vec2 uv2;\n#endif\n#endif\n#ifdef BUMP\nvarying mat4 vWorldView;\n#endif\n#ifdef BUMP\nvarying vec3 vNormalW;\n#else\nvarying vec3 vNormalV;\n#endif\nvarying vec4 vViewPos;\n#if defined(POSITION) || defined(BUMP) || defined(IRRADIANCE)\nvarying vec3 vPositionW;\n#endif\n#if defined(VELOCITY) || defined(VELOCITY_LINEAR)\nuniform mat4 previousViewProjection;varying vec4 vCurrentPosition;varying vec4 vPreviousPosition;\n#endif\n#define CUSTOM_VERTEX_DEFINITIONS\nvoid main(void)\n{vec3 positionUpdated=position;\n#ifdef HAS_NORMAL_ATTRIBUTE\nvec3 normalUpdated=normal;\n#else\nvec3 normalUpdated=vec3(0.0,0.0,0.0);\n#endif\n#ifdef UV1\nvec2 uvUpdated=uv;\n#endif\n#ifdef UV2\nvec2 uv2Updated=uv2;\n#endif\n#include<morphTargetsVertexGlobal>\n#include<morphTargetsVertex>[0..maxSimultaneousMorphTargets]\n#include<instancesVertex>\n#if (defined(VELOCITY) || defined(VELOCITY_LINEAR)) && !defined(BONES_VELOCITY_ENABLED)\nvCurrentPosition=viewProjection*finalWorld*vec4(positionUpdated,1.0);vPreviousPosition=previousViewProjection*finalPreviousWorld*vec4(positionUpdated,1.0);\n#endif\n#include<bonesVertex>\n#include<bakedVertexAnimation>\nvec4 worldPos=vec4(finalWorld*vec4(positionUpdated,1.0));\n#ifdef BUMP\nvWorldView=view*finalWorld;mat3 normalWorld=mat3(finalWorld);vNormalW=normalize(normalWorld*normalUpdated);\n#else\n#ifdef NORMAL_WORLDSPACE\nvNormalV=normalize(vec3(finalWorld*vec4(normalUpdated,0.0)));\n#else\nvNormalV=normalize(vec3((view*finalWorld)*vec4(normalUpdated,0.0)));\n#endif\n#endif\nvViewPos=view*worldPos;\n#if (defined(VELOCITY) || defined(VELOCITY_LINEAR)) && defined(BONES_VELOCITY_ENABLED)\nvCurrentPosition=viewProjection*finalWorld*vec4(positionUpdated,1.0);\n#if NUM_BONE_INFLUENCERS>0\nmat4 previousInfluence;previousInfluence=mPreviousBones[int(matricesIndices[0])]*matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\npreviousInfluence+=mPreviousBones[int(matricesIndices[1])]*matricesWeights[1];\n#endif\n#if NUM_BONE_INFLUENCERS>2\npreviousInfluence+=mPreviousBones[int(matricesIndices[2])]*matricesWeights[2];\n#endif\n#if NUM_BONE_INFLUENCERS>3\npreviousInfluence+=mPreviousBones[int(matricesIndices[3])]*matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\npreviousInfluence+=mPreviousBones[int(matricesIndicesExtra[0])]*matricesWeightsExtra[0];\n#endif\n#if NUM_BONE_INFLUENCERS>5\npreviousInfluence+=mPreviousBones[int(matricesIndicesExtra[1])]*matricesWeightsExtra[1];\n#endif\n#if NUM_BONE_INFLUENCERS>6\npreviousInfluence+=mPreviousBones[int(matricesIndicesExtra[2])]*matricesWeightsExtra[2];\n#endif\n#if NUM_BONE_INFLUENCERS>7\npreviousInfluence+=mPreviousBones[int(matricesIndicesExtra[3])]*matricesWeightsExtra[3];\n#endif\nvPreviousPosition=previousViewProjection*finalPreviousWorld*previousInfluence*vec4(positionUpdated,1.0);\n#else\nvPreviousPosition=previousViewProjection*finalPreviousWorld*vec4(positionUpdated,1.0);\n#endif\n#endif\n#if defined(POSITION) || defined(BUMP) || defined(IRRADIANCE)\nvPositionW=worldPos.xyz/worldPos.w;\n#endif\ngl_Position=viewProjection*finalWorld*vec4(positionUpdated,1.0);\n#include<clipPlaneVertex>\n#ifdef NEED_UV\n#ifdef UV1\n#if defined(ALPHATEST) && defined(ALPHATEST_UV1)\nvUV=vec2(diffuseMatrix*vec4(uvUpdated,1.0,0.0));\n#else\nvUV=uvUpdated;\n#endif\n#ifdef BUMP_UV1\nvBumpUV=vec2(bumpMatrix*vec4(uvUpdated,1.0,0.0));\n#endif\n#ifdef REFLECTIVITY_UV1\nvReflectivityUV=vec2(reflectivityMatrix*vec4(uvUpdated,1.0,0.0));\n#else\n#ifdef METALLIC_UV1\nvMetallicUV=vec2(metallicMatrix*vec4(uvUpdated,1.0,0.0));\n#endif\n#ifdef ROUGHNESS_UV1\nvRoughnessUV=vec2(roughnessMatrix*vec4(uvUpdated,1.0,0.0));\n#endif\n#endif\n#ifdef ALBEDO_UV1\nvAlbedoUV=vec2(albedoMatrix*vec4(uvUpdated,1.0,0.0));\n#endif\n#ifdef SUBSURFACE_COLOR_UV1\nvSubsurfaceColorUV=vec2(subsurfaceColorMatrix*vec4(uvUpdated,1.0,0.0));\n#endif\n#ifdef SUBSURFACE_WEIGHT_UV1\nvSubsurfaceWeightUV=vec2(subsurfaceWeightMatrix*vec4(uvUpdated,1.0,0.0));\n#endif\n#endif\n#ifdef UV2\n#if defined(ALPHATEST) && defined(ALPHATEST_UV2)\nvUV=vec2(diffuseMatrix*vec4(uv2Updated,1.0,0.0));\n#else\nvUV=uv2Updated;\n#endif\n#ifdef BUMP_UV2\nvBumpUV=vec2(bumpMatrix*vec4(uv2Updated,1.0,0.0));\n#endif\n#ifdef REFLECTIVITY_UV2\nvReflectivityUV=vec2(reflectivityMatrix*vec4(uv2Updated,1.0,0.0));\n#else\n#ifdef METALLIC_UV2\nvMetallicUV=vec2(metallicMatrix*vec4(uv2Updated,1.0,0.0));\n#endif\n#ifdef ROUGHNESS_UV2\nvRoughnessUV=vec2(roughnessMatrix*vec4(uv2Updated,1.0,0.0));\n#endif\n#endif\n#ifdef ALBEDO_UV2\nvAlbedoUV=vec2(albedoMatrix*vec4(uv2Updated,1.0,0.0));\n#endif\n#ifdef SUBSURFACE_COLOR_UV2\nvSubsurfaceColorUV=vec2(subsurfaceColorMatrix*vec4(uv2Updated,1.0,0.0));\n#endif\n#ifdef SUBSURFACE_WEIGHT_UV2\nvSubsurfaceWeightUV=vec2(subsurfaceWeightMatrix*vec4(uv2Updated,1.0,0.0));\n#endif\n#endif\n#endif\n#include<bumpVertex>\n#ifdef IRRADIANCE\n#ifdef REFLECTION\n#ifdef USESPHERICALFROMREFLECTIONMAP\nvec3 reflectionVector=vec3(reflectionMatrix*vec4(normalUpdated,0.0)).xyz;\n#ifdef REFLECTIONMAP_OPPOSITEZ\nreflectionVector.z*=-1.0;\n#endif\nvEnvironmentIrradiance=computeEnvironmentIrradiance(reflectionVector)*vReflectionInfos.x;\n#endif\n#endif\n#endif\n}\n";
-    tV.d.ShadersStore[OV] || (tV.d.ShadersStore[OV] = FV);
-    const KV = [pV.d, fV.e, IV.d, SV.b, gV.b, cV, bV.b, TV, wV.b, nV.d, eV.e, sV.c, YV.e, UV.e, CV.b, lV.c, EV.c];
-    for (const WV of KV) tV.d.IncludesShadersStore[WV.name] || (tV.d.IncludesShadersStore[WV.name] = WV.shader);
-    const rV = {
-      name: OV,
-      shader: FV
-    }
+    pU.StoreLODInAlphaChannel = !1
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

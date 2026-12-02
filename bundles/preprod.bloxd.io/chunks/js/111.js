@@ -1,378 +1,556 @@
 export const id = 111;
 export const ids = [111];
 export const modules = {
-  43853: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      startWasmPadGameplay: () => QV
+  6277: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => eU,
+      g: () => wU
     });
-    PV(43859);
-    var tV = PV(43865),
-      pV = PV(43878),
-      fV = PV(2323),
-      IV = PV(43896),
-      SV = PV(6234),
-      gV = PV(6217),
-      jV = PV(43899),
-      ZV = PV(39051),
-      cV = PV(6251),
-      bV = PV(43963),
-      kV = PV(3707),
-      LV = PV(10599),
-      TV = PV(43868),
-      wV = PV(10585),
-      nV = PV(42053);
-    const eV = VV => {
-        const XV = cV.d.indexOf(VV);
-        if (XV < 0) throw new Error(`No core action "${VV}"`);
-        return XV
-      },
-      sV = eV("primary-fire"),
-      YV = eV("alt-fire"),
-      UV = eV("mid-fire"),
-      CV = eV("jump"),
-      lV = eV("ReloadGun"),
-      EV = eV("SwapCameraZoom"),
-      OV = eV("Zoom"),
-      FV = eV("TouchAction1"),
-      KV = {
-        SpecialAction1: eV("SpecialAction1"),
-        SpecialAction2: eV("SpecialAction2")
-      },
-      rV = (VV, XV) => {
-        (0, kV.x)(SV.O.PadAction, VV, 0, 0, (0, kV.t)(XV, performance.now()))
-      },
-      WV = VV => {
-        rV(VV, IV.wd.Down)
-      },
-      dV = VV => {
-        rV(VV, 0)
-      },
-      aV = VV => {
-        WV(VV), dV(VV)
-      },
-      iV = () => {
-        const VV = (0, ZV.g)();
-        return null !== VV && void 0 !== VV && VV.isCoreRunning ? VV : null
-      },
-      zV = VV => IV.x.playerFlags(VV.api.apiView, 0),
-      uV = VV => null !== VV && IV.x.targetBlockId(VV.api.apiView, 0) !== IV.$c,
-      vV = () => {
-        const VV = (0, LV.c)(),
-          XV = new TV.d;
-        let PV = !1;
-        const tV = (VV, XV) => {
-            (0, kV.x)(SV.O.PadLook, IV.Dd.Rate, VV, XV, 0)
-          },
-          pV = () => {
-            PV = !1, XV.reset(), tV(0, 0)
-          };
-        return {
-          update: (pV, fV, gV) => {
-            PV || (VV.discardPending(), PV = !0);
-            const jV = (0, TV.o)(XV, pV, fV, gV, performance.now());
-            tV(jV.yawRadPerSec, jV.pitchRadPerSec);
-            const ZV = VV.drainLookDelta();
-            0 === ZV.iG && 0 === ZV.vG || (0, kV.x)(SV.O.PadLook, IV.Dd.Gyro, ZV.iG, ZV.vG, 0)
-          },
-          release: pV,
-          uninstall: pV
+    var qU = yU(1644),
+      RU = yU(28);
+    var DU = yU(411);
+    var VU = yU(734);
+    var kU = yU(3725),
+      MU = yU(6282),
+      ZU = yU(6307),
+      nU = yU(6316);
+    class TU {
+      constructor(UU, oU, yU, qU, RU, DU) {
+        this.id = UU, this.type = oU, this.parameters = yU, this.tearDownNotification = qU, this.onDonePromise = RU, this.resolveRequest = DU
+      }
+    }
+    const hU = new Set(["primary-fire", "alt-fire", "TouchDig", "TouchInteract", "TouchBoost"]);
+    class PU {
+      constructor(UU, oU, yU, qU, RU, DU) {
+        this.id = UU, this.type = oU, this.parameters = yU, this.resolveRequest = qU, this.onDonePromise = RU, this.tearDownNotification = DU, this.mouseSub = null, this.stopInputActions = null, this.stopShellTicks = null, this.tickSub = null, this.implementation = void 0, this.isCompleted = !1;
+        const VU = wU[oU];
+        if (!VU) throw console.error(`No QTE implementation registered for type: ${oU}`), new Error(`No QTE implementation registered for type: ${oU}`);
+        this.implementation = new VU(yU, (UU => {
+          this.isCompleted = !0, this.resolveRequest(UU)
+        }), this.tearDownNotification), this.setupInputHandlers()
+      }
+      setupInputHandlers() {
+        this.mouseSub = RU.m.subscribe("QTEMouseState", (UU => {
+          let {
+            isDown: oU
+          } = UU;
+          this.isCompleted || this.implementation.handleMouseInput(oU)
+        })), this.stopInputActions = (0, ZU.g)((UU => {
+          this.isCompleted || !hU.has(UU.action) && !(0, ZU.e)(UU) || this.implementation.handleMouseInput(UU.down)
+        })), this.tickSub = RU.m.subscribe("noaTick", (UU => {
+          if (this.isCompleted) return;
+          const oU = UU / 1e3;
+          this.implementation.handleTick(oU)
+        })), this.stopShellTicks = (0, MU.w)((() => {
+          this.isCompleted || this.implementation.handleTick(kU.s / 1e3)
+        }))
+      }
+      cleanup() {
+        var UU, oU;
+        this.mouseSub && (RU.m.unsubscribe(this.mouseSub), this.mouseSub = null), null === (UU = this.stopInputActions) || void 0 === UU || UU.call(this), this.stopInputActions = null, null === (oU = this.stopShellTicks) || void 0 === oU || oU.call(this), this.stopShellTicks = null, this.tickSub && (RU.m.unsubscribe(this.tickSub), this.tickSub = null)
+      }
+      async waitUntilDone() {
+        await this.onDonePromise
+      }
+      getState() {
+        return this.implementation.getState()
+      }
+      tearDown() {
+        this.isCompleted = !0, this.cleanup(), this.implementation.tearDown()
+      }
+    }
+    const pU = new qU.b,
+      mU = new Map;
+    let CU = null;
+    const wU = {
+      progressBar: class {
+        constructor(UU, oU, yU) {
+          var qU, RU, DU, VU;
+          this.resolveRequest = oU, this.tearDownNotification = yU, this.progress = 0, this.bq = void 0, this.xq = void 0, this.Nq = void 0, this.isCompleted = !1, this.clickCount = 0, this.parameters = void 0, this.type = "progressBar";
+          const kU = UU;
+          this.bq = null !== (qU = kU.bq) && void 0 !== qU ? qU : .075, this.xq = null !== (RU = kU.xq) && void 0 !== RU ? RU : 1, this.progress = null !== (DU = kU.Hq) && void 0 !== DU ? DU : 30, this.Nq = null !== (VU = kU.Nq) && void 0 !== VU && VU, this.parameters = kU
         }
-      },
-      DV = () => {
-        const VV = iV();
-        return null !== VV && 0 !== (zV(VV) & IV.Hd.PadSneakToggled)
-      },
-      BV = () => {
-        const VV = (VV => {
-          const XV = VV => function() {
-            return (0, bV.b)(), VV(...arguments)
-          };
+        handleMouseInput(UU) {
+          UU && !this.isCompleted && (this.clickCount++, this.progress += this.xq, this.progress >= 100 && this.complete(!0))
+        }
+        handleTick() {
+          if (!this.isCompleted)
+            if (this.progress -= this.bq, this.Nq && this.progress <= 0) this.complete(!1);
+            else if (this.progress <= 0) this.progress = 0;
+          else if (this.progress >= 100) return void this.complete(!0)
+        }
+        complete(UU) {
+          this.isCompleted = !0, this.resolveRequest(UU)
+        }
+        getState() {
           return {
-            primaryFireDown: XV((VV => (rV(sV, IV.wd.Down | (VV ? IV.wd.Repeat : 0)), 0))),
-            primaryFireUp: XV((() => {
-              dV(sV)
-            })),
-            altFireDown: XV((() => (WV(YV), 0))),
-            altFireUp: XV((() => {
-              dV(YV)
-            })),
-            jumpDown: XV((() => {
-              aV(CV)
-            })),
-            specialActionDown: XV((VV => {
-              WV(KV[VV])
-            })),
-            specialActionUp: XV((VV => {
-              dV(KV[VV])
-            })),
-            reloadGun: XV((() => {
-              aV(lV)
-            })),
-            dropItem: XV((VV => {
-              rV(IV.yd.Drop, IV.wd.Down | (VV ? IV.wd.Stack : 0))
-            })),
-            swapCameraZoom: XV((() => {
-              aV(EV)
-            })),
-            zoom: XV((VV => {
-              VV ? WV(OV) : dV(OV)
-            })),
-            pickBlock: XV((() => (aV(UV), uV(VV()))))
-          }
-        })(iV);
-        let XV = !1,
-          PV = null;
-        const tV = () => {
-          var VV;
-          null === (VV = PV) || void 0 === VV || VV(), PV = null
-        };
-        return {
-          bodies: () => VV,
-          look: vV(),
-          move: (VV, PV) => {
-            var pV;
-            tV();
-            const {
-              bits: fV,
-              flips: SV
-            } = (VV => {
-              if (null === VV) return {
-                bits: IV.Bd.Peek,
-                flips: 0
-              };
-              const XV = VV.sneakHeld ? IV.Bd.SneakHeld : 0;
-              return "hold" === VV.mode ? {
-                bits: XV | IV.Bd.SneakHoldMode,
-                flips: VV.sneakTogglePressed ? 1 : 0
-              } : {
-                bits: XV,
-                flips: VV.sneakPressed || VV.sneakTogglePressed ? 1 : 0
-              }
-            })(PV);
-            null !== (pV = iV()) && void 0 !== pV && pV.padMove(VV.x, VV.y, VV.magnitude, VV.headingOffset, (VV => IV.Bd.Active | (VV.jumpHeld ? IV.Bd.JumpHeld : 0) | (VV.jumpPressed ? IV.Bd.JumpPressed : 0) | (VV.running ? IV.Bd.Running : 0) | (VV.sprintHeld ? IV.Bd.SprintHeld : 0))(VV) | fV, SV) && (XV = !0), (0, wV.g)(DV())
-          },
-          stopMoving: () => {
-            var VV;
-            XV && (XV = !(null !== (VV = iV()) && void 0 !== VV && VV.padMove(0, 0, 0, 0, 0, 0)), tV(), PV = (0, gV.x)((() => {
-              tV(), (0, wV.g)(DV())
-            })))
-          },
-          uninstall: tV,
-          deviceChanged: VV => {
-            var PV;
-            "touch" === VV ? ((0, wV.g)(!1), null !== (PV = iV()) && void 0 !== PV && PV.padMove(0, 0, 0, 0, IV.Bd.EndToggle, 0) && (XV = !1)) : "gamepad" === VV && (0, wV.g)(DV())
-          },
-          hasPlayer: () => null !== iV(),
-          isPlayerDead: () => {
-            var VV;
-            return !1 === (null === (VV = iV()) || void 0 === VV ? void 0 : VV.localPlayerAlive())
-          },
-          isReplayMode: () => {
-            const VV = iV();
-            return null !== VV && 0 !== (zV(VV) & IV.Hd.Replay)
-          },
-          isFreeCameraOn: () => {
-            const VV = iV();
-            return null !== VV && 0 !== (zV(VV) & IV.Hd.FreeCam)
-          },
-          targetsBlock: () => uV(iV()),
-          selectedSlotEmpty: () => {
-            var VV;
-            return !(null !== (VV = iV()) && void 0 !== VV && VV.items.Zg())
-          },
-          pickBlockAllowed: () => !!fV.c.get("creative") && !!fV.c.get("canPickBlocks"),
-          zoomAllowed: () => !!fV.c.get("canUseZoomKey"),
-          scrollHotbar: VV => {
-            rV(IV.yd.Hotbar, IV.wd.Down | (VV > 0 ? IV.wd.Next : 0))
-          },
-          hasFullInventory: jV.n,
-          hasLobbyTab: () => (0, nV.d)({
-            lobbyLeaderboardInfo: fV.c.get("lobbyLeaderboardInfo"),
-            lobbyManage: fV.c.get("lobbyManage")
-          }),
-          contextActionInputs: () => {
-            var VV, XV, PV, tV;
-            const pV = iV();
-            return {
-              holdingGun: !1 !== (null === pV || void 0 === pV ? void 0 : pV.localPlayerAlive()) && "Gun" === (null === pV || void 0 === pV || null === (VV = pV.items.Zg()) || void 0 === VV || null === (XV = VV.typeObj) || void 0 === XV ? void 0 : XV.type),
-              customButtons: null !== (PV = fV.c.get("customButtons")) && void 0 !== PV ? PV : null,
-              touchscreenActionButton: null !== (tV = fV.c.get("touchscreenActionButton")) && void 0 !== tV ? tV : null
-            }
-          },
-          pressTouchButton: VV => {
-            VV ? WV(FV) : dV(FV)
+            type: this.type,
+            parameters: this.parameters,
+            state: {
+              progress: this.progress,
+              clickCount: this.clickCount
+            },
+            isActive: !0
           }
         }
+        tearDown() {
+          this.tearDownNotification()
+        }
       },
-      QV = () => {
-        const VV = (0, pV.d)(BV()),
-          XV = (0, tV.c)(),
-          PV = null;
-        return () => {
-          VV(), XV(), null === PV || void 0 === PV || PV()
+      timedClick: class {
+        constructor(UU, oU, yU) {
+          var qU;
+          this.resolveRequest = oU, this.tearDownNotification = yU, this.startTime = void 0, this.timeWindowMs = void 0, this.isCompleted = !1, this.parameters = void 0, this.type = "timedClick", this.parameters = UU, this.timeWindowMs = null !== (qU = this.parameters.tq) && void 0 !== qU ? qU : 3e3, this.startTime = Date.now()
+        }
+        handleMouseInput(UU) {
+          if (!UU || this.isCompleted) return;
+          Date.now() - this.startTime <= this.timeWindowMs && this.complete(!0)
+        }
+        handleTick() {
+          if (this.isCompleted) return;
+          Date.now() - this.startTime > this.timeWindowMs && this.complete(!1)
+        }
+        complete(UU) {
+          this.isCompleted = !0, this.resolveRequest(UU)
+        }
+        getState() {
+          const UU = Date.now() - this.startTime,
+            oU = Math.max(0, this.timeWindowMs - UU);
+          return {
+            type: this.type,
+            parameters: this.parameters,
+            state: {
+              timeRemaining: oU,
+              tq: this.timeWindowMs
+            },
+            isActive: !0
+          }
+        }
+        tearDown() {
+          this.tearDownNotification()
+        }
+      },
+      gravityBar: class {
+        constructor(UU, oU, yU) {
+          var qU;
+          this.resolveRequest = oU, this.tearDownNotification = yU, this.parameters = void 0, this.type = "gravityBar", this.catchZonePosition = .5, this.catchZoneVelocity = 0, this.isMouseDown = !1, this.moverPosition = .5, this.moverTarget = Math.random(), this.ticksUntilDirectionChange = void 0, this.progress = void 0, this.isCompleted = !1;
+          const RU = UU;
+          this.parameters = {
+            ...RU,
+            Bq: DU.d.clamp(RU.Bq, .05, 1)
+          }, this.progress = null !== (qU = RU.Hq) && void 0 !== qU ? qU : 30, this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
+        }
+        handleMouseInput(UU) {
+          this.isMouseDown = UU
+        }
+        handleTick(UU) {
+          this.isCompleted || (this.updateMover(), this.updateCatchZone(), this.updateProgress(UU))
+        }
+        updateMover() {
+          this.ticksUntilDirectionChange--, (this.ticksUntilDirectionChange <= 0 || Math.abs(this.moverPosition - this.moverTarget) < .02) && this.pickNewMoverTarget();
+          const UU = Math.sign(this.moverTarget - this.moverPosition);
+          this.moverPosition += UU * this.parameters.jq * .004, this.moverPosition = Math.max(0, Math.min(1, this.moverPosition))
+        }
+        pickNewMoverTarget() {
+          this.moverTarget = Math.random(), this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
+        }
+        randomNumTicksUntilDirectionChange() {
+          const UU = DU.d.clamp(1 - .7 * this.parameters.Sq, 0, 1.4);
+          return Math.floor(60 * UU + 40 * Math.random())
+        }
+        updateCatchZone() {
+          this.isMouseDown ? this.catchZoneVelocity += .001 * this.parameters.dq : this.catchZoneVelocity -= .001 * this.parameters.gravity, this.catchZoneVelocity *= .92, this.catchZoneVelocity = DU.d.clampAbs(this.catchZoneVelocity, .03), this.catchZonePosition += this.catchZoneVelocity;
+          const UU = this.parameters.Bq / 2,
+            oU = UU,
+            yU = 1 - UU;
+          this.catchZonePosition <= oU ? (this.catchZonePosition = oU, this.catchZoneVelocity = 0) : this.catchZonePosition >= yU && (this.catchZonePosition = yU, this.catchZoneVelocity = 0)
+        }
+        isMoverInCatchZone() {
+          const UU = this.parameters.Bq / 2;
+          return this.moverPosition >= this.catchZonePosition - UU && this.moverPosition <= this.catchZonePosition + UU
+        }
+        updateProgress(UU) {
+          this.isMoverInCatchZone() ? this.progress += this.parameters.uq * UU : this.progress -= this.parameters.Xq * UU, this.progress >= 100 ? (this.progress = 100, this.complete(!0)) : this.parameters.Nq && this.progress <= 0 ? (this.progress = 0, this.complete(!1)) : this.progress < 0 && (this.progress = 0)
+        }
+        complete(UU) {
+          this.isCompleted = !0, this.resolveRequest(UU)
+        }
+        getState() {
+          return {
+            type: this.type,
+            parameters: this.parameters,
+            state: {
+              catchZonePosition: this.catchZonePosition,
+              Bq: this.parameters.Bq,
+              moverPosition: this.moverPosition,
+              progress: this.progress,
+              isCatching: this.isMoverInCatchZone()
+            },
+            isActive: !0
+          }
+        }
+        tearDown() {
+          this.tearDownNotification()
+        }
+      },
+      precisionBar: class {
+        constructor(UU, oU, yU) {
+          var qU, RU, VU, kU, MU;
+          this.resolveRequest = oU, this.tearDownNotification = yU, this.startTime = void 0, this.speed = void 0, this.Wq = void 0, this.isCompleted = !1, this.markerPosition = 0, this.parameters = void 0, this.type = "precisionBar";
+          const ZU = UU;
+          this.parameters = {
+            ...ZU,
+            speed: null !== (qU = ZU.speed) && void 0 !== qU ? qU : .5,
+            Wq: DU.d.clamp(ZU.Wq, .05, 1),
+            label: null !== (RU = ZU.label) && void 0 !== RU ? RU : [{
+              str: "Click when the marker is within the green zone."
+            }],
+            icon: null !== (VU = ZU.icon) && void 0 !== VU ? VU : null,
+            scale: null !== (kU = ZU.scale) && void 0 !== kU ? kU : 1,
+            rotation: null !== (MU = ZU.rotation) && void 0 !== MU ? MU : 0
+          }, this.speed = this.parameters.speed, this.Wq = this.parameters.Wq, this.startTime = Date.now()
+        }
+        handleMouseInput(UU) {
+          if (UU) {
+            this.updateMarkerPosition();
+            const UU = Math.abs(this.markerPosition - .5) <= this.Wq / 2;
+            this.complete(UU)
+          }
+        }
+        handleTick() {
+          this.isCompleted || this.updateMarkerPosition()
+        }
+        updateMarkerPosition() {
+          const UU = (Date.now() - this.startTime) / 1e3 * this.speed % 1;
+          this.markerPosition = UU <= .5 ? 2 * UU : 2 - 2 * UU
+        }
+        complete(UU) {
+          this.isCompleted = !0, this.resolveRequest(UU)
+        }
+        getState() {
+          return this.updateMarkerPosition(), {
+            type: this.type,
+            parameters: this.parameters,
+            state: {
+              markerPosition: this.markerPosition
+            },
+            isActive: !0
+          }
+        }
+        tearDown() {
+          this.tearDownNotification()
+        }
+      },
+      rhythmClick: class {
+        constructor(UU, oU, yU) {
+          this.resolveRequest = oU, this.tearDownNotification = yU, this.parameters = void 0, this.type = "rhythmClick", this.shrinkStartTime = void 0, this.isCompleted = !1, this.successes = 0, this.misses = 0, this.lastClickResult = null, this.parameters = UU, this.shrinkStartTime = Date.now()
+        }
+        handleMouseInput(UU) {
+          if (!UU || this.isCompleted) return;
+          const oU = this.getOuterCircleProgress();
+          if (oU <= this.parameters.UR && oU >= -this.parameters.UR) {
+            if (this.successes++, this.lastClickResult = !0, this.successes >= this.parameters.iq) return void this.complete(!0)
+          } else this.handleMiss();
+          this.shrinkStartTime = Date.now()
+        }
+        handleMiss() {
+          this.misses++, this.lastClickResult = !1, !(0, VU.P)(this.parameters.oR) && this.misses > this.parameters.oR ? this.complete(!1) : this.shrinkStartTime = Date.now()
+        }
+        handleTick() {
+          if (this.isCompleted) return;
+          this.getOuterCircleProgress() < -this.parameters.UR && this.handleMiss()
+        }
+        getOuterCircleProgress() {
+          return 1 - (Date.now() - this.shrinkStartTime) / this.parameters.fq
+        }
+        complete(UU) {
+          this.isCompleted = !0, this.resolveRequest(UU)
+        }
+        getState() {
+          return {
+            type: this.type,
+            parameters: this.parameters,
+            state: {
+              outerCircleProgress: this.getOuterCircleProgress(),
+              successes: this.successes,
+              iq: this.parameters.iq,
+              misses: this.misses,
+              lastClickResult: this.lastClickResult
+            },
+            isActive: !0
+          }
+        }
+        tearDown() {
+          this.tearDownNotification()
         }
       }
+    };
+
+    function KU() {
+      (0, nU.k)(kU.x.Qte, CU ? kU.x.Qte : 0), CU ? RU.m.MT("qteStateUpdated", CU.getState()) : RU.m.MT("qteStateUpdated", {
+        type: null,
+        typeSpecificParameters: null,
+        isActive: !1
+      })
+    }
+    class FU {
+      constructor(UU, oU) {
+        this.resultPromise = UU, this.tearDownQTE = oU
+      }
+      static create(UU, oU, yU) {
+        const qU = Promise.race([UU, oU]);
+        return new FU(qU, yU)
+      }
+      async getResult() {
+        return await this.resultPromise
+      }
+    }
+    class eU {
+      static queueQTE(UU, oU, yU) {
+        let qU, RU;
+        const DU = new Promise((UU => {
+            qU = UU
+          })),
+          VU = new Promise((UU => {
+            RU = () => {
+              UU("qteTornDown")
+            }
+          })),
+          kU = Promise.race([DU, VU]).then((() => {})),
+          MU = new TU(UU, oU, yU, RU, kU, qU);
+        return mU.set(UU, MU), pU.enqueue(MU), CU || this.processNextQTE(), FU.create(DU, VU, RU)
+      }
+      static async processNextQTE() {
+        if (CU || pU.JT()) return void(pU.JT() && CU && (CU = null, KU()));
+        const UU = await pU.dequeue();
+        if (!mU.has(UU.id)) return void await this.processNextQTE();
+        mU.delete(UU.id);
+        const oU = new PU(UU.id, UU.type, UU.parameters, UU.resolveRequest, UU.onDonePromise, UU.tearDownNotification);
+        CU = oU, KU();
+        try {
+          await oU.waitUntilDone()
+        } catch (yU) {
+          console.error("Error while waiting for QTE to resolve:", yU.stack)
+        }
+        CU === oU && (CU.cleanup(), CU = null, KU()), await this.processNextQTE()
+      }
+      static cancelQTE(UU) {
+        if (CU && CU.id === UU) return CU.tearDown(), CU = null, KU(), void this.processNextQTE();
+        const oU = mU.get(UU);
+        oU && (mU.delete(UU), oU.tearDownNotification())
+      }
+      static getCurrentState() {
+        return CU ? CU.getState() : {
+          type: null,
+          parameters: null,
+          state: null,
+          isActive: !1
+        }
+      }
+      static reset() {
+        CU && (CU.tearDown(), CU = null), mU.forEach(((UU, oU) => {
+          this.cancelQTE(oU)
+        })), pU.emptyQueue(), mU.clear(), KU()
+      }
+    }
   },
-  6217: (VV, XV, PV) => {
-    PV.d(XV, {
-      A: () => rV,
-      E: () => eV,
-      F: () => IV,
-      I: () => SV,
-      K: () => OV,
-      b: () => EV,
-      d: () => YV,
-      f: () => dV,
-      j: () => WV,
-      l: () => nV,
-      p: () => CV,
-      t: () => sV,
-      w: () => UV,
-      x: () => FV,
-      y: () => KV
+  6282: (UU, oU, yU) => {
+    yU.d(oU, {
+      A: () => YU,
+      E: () => KU,
+      H: () => VU,
+      I: () => kU,
+      J: () => OU,
+      d: () => aU,
+      e: () => eU,
+      i: () => AU,
+      m: () => QU,
+      o: () => wU,
+      q: () => sU,
+      s: () => FU,
+      u: () => lU,
+      w: () => JU,
+      x: () => GU
     });
-    var tV = PV(6225);
-    const pV = {
+    var qU = yU(6290);
+    const RU = {
       lockPointer: () => !1,
       unlockPointer: () => {},
       leaveGame: () => {}
     };
-    let fV = pV;
+    let DU = RU;
 
-    function IV(VV) {
-      fV = null !== VV && void 0 !== VV ? VV : pV
+    function VU(UU) {
+      DU = null !== UU && void 0 !== UU ? UU : RU
     }
 
-    function SV() {
-      return fV
+    function kU() {
+      return DU
     }
-    const gV = new Set,
-      jV = new Set;
-    let ZV = -1;
-    const cV = new Set,
-      bV = new Set;
-    let kV = 0,
-      LV = 0;
-    const TV = new Set,
-      wV = new Set;
+    const MU = new Set,
+      ZU = new Set;
+    let nU = -1;
+    const TU = new Set,
+      hU = new Set;
+    let PU = 0,
+      pU = 0;
+    const mU = new Set,
+      CU = new Set;
 
-    function nV(VV) {
-      return gV.add(VV), () => {
-        gV.delete(VV)
+    function wU(UU) {
+      return MU.add(UU), () => {
+        MU.delete(UU)
       }
     }
 
-    function eV(VV, XV) {
-      for (const tV of gV) try {
-        tV(VV)
-      } catch (PV) {
-        XV(PV)
+    function KU(UU, oU) {
+      for (const qU of MU) try {
+        qU(UU)
+      } catch (yU) {
+        oU(yU)
       }
     }
 
-    function sV(VV) {
-      return jV.add(VV), () => {
-        jV.delete(VV)
+    function FU(UU) {
+      return ZU.add(UU), () => {
+        ZU.delete(UU)
       }
     }
 
-    function YV(VV, XV) {
-      const PV = ZV < 0 ? 0 : VV - ZV;
-      ZV = VV;
-      for (const pV of jV) try {
-        pV(PV)
-      } catch (tV) {
-        XV(tV)
+    function eU(UU, oU) {
+      const yU = nU < 0 ? 0 : UU - nU;
+      nU = UU;
+      for (const RU of ZU) try {
+        RU(yU)
+      } catch (qU) {
+        oU(qU)
       }
     }
 
-    function UV(VV) {
-      return cV.add(VV), () => {
-        cV.delete(VV)
+    function lU(UU) {
+      return TU.add(UU), () => {
+        TU.delete(UU)
       }
     }
 
-    function CV(VV) {
-      return bV.add(VV), () => {
-        bV.delete(VV)
+    function sU(UU) {
+      return hU.add(UU), () => {
+        hU.delete(UU)
       }
     }
-    let lV = 0;
+    let rU = 0;
 
-    function EV(VV) {
-      lV += VV
+    function aU(UU) {
+      rU += UU
     }
 
-    function OV() {
-      const VV = lV;
-      return lV = 0, VV
+    function OU() {
+      const UU = rU;
+      return rU = 0, UU
     }
 
-    function FV(VV) {
-      return TV.add(VV), () => {
-        TV.delete(VV)
-      }
-    }
-
-    function KV(VV) {
-      return wV.add(VV), () => {
-        wV.delete(VV)
+    function JU(UU) {
+      return mU.add(UU), () => {
+        mU.delete(UU)
       }
     }
 
-    function rV() {
-      kV = 0, LV = 0, ZV = -1
+    function GU(UU) {
+      return CU.add(UU), () => {
+        CU.delete(UU)
+      }
     }
 
-    function WV(VV, XV) {
-      if ("paced" === VV) return LV += XV, null;
-      if ("drawn" !== VV && "skipped" !== VV) return null;
-      const PV = XV + LV;
-      return LV = 0, PV
+    function YU() {
+      PU = 0, pU = 0, nU = -1
     }
 
-    function dV(VV, XV, PV, pV) {
-      const fV = (0, tV.h)(XV),
-        IV = VV > 0 ? performance.now() : 0;
-      for (let tV = 0; tV < VV; tV++)
-        for (const VV of TV) try {
-          VV()
-        } catch (SV) {
-          pV(SV)
+    function QU(UU, oU) {
+      if ("paced" === UU) return pU += oU, null;
+      if ("drawn" !== UU && "skipped" !== UU) return null;
+      const yU = oU + pU;
+      return pU = 0, yU
+    }
+
+    function AU(UU, oU, yU, RU) {
+      const DU = (0, qU.h)(oU),
+        VU = UU > 0 ? performance.now() : 0;
+      for (let qU = 0; qU < UU; qU++)
+        for (const UU of mU) try {
+          UU()
+        } catch (kU) {
+          RU(kU)
         }
-      if (VV > 0 && EV(performance.now() - IV), null !== PV) {
-        for (const VV of cV) try {
-          VV(PV)
-        } catch (SV) {
-          pV(SV)
+      if (UU > 0 && aU(performance.now() - VU), null !== yU) {
+        for (const UU of TU) try {
+          UU(yU)
+        } catch (kU) {
+          RU(kU)
         }
-        kV += PV
+        PU += yU
       }
-      if ("drawn" === XV) {
-        const VV = kV;
-        kV = 0;
-        for (const XV of bV) try {
-          XV(VV)
-        } catch (SV) {
-          pV(SV)
+      if ("drawn" === oU) {
+        const UU = PU;
+        PU = 0;
+        for (const oU of hU) try {
+          oU(UU)
+        } catch (kU) {
+          RU(kU)
         }
       }
-      for (const tV of wV) try {
-        tV(VV, fV)
-      } catch (SV) {
-        pV(SV)
+      for (const qU of CU) try {
+        qU(UU, DU)
+      } catch (kU) {
+        RU(kU)
       }
     }
   },
-  6251: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => pV,
-      e: () => fV,
-      f: () => IV,
-      h: () => tV,
-      l: () => SV
+  6307: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => MU,
+      e: () => DU,
+      g: () => kU
     });
-    const tV = {
+    var qU = yU(3725),
+      RU = yU(6314);
+
+    function DU(UU) {
+      let {
+        action: oU,
+        flags: yU
+      } = UU;
+      return "mid-fire" === oU && 0 !== (yU & qU.b.AltLeftClick)
+    }
+    const VU = new Set;
+
+    function kU(UU) {
+      return VU.add(UU), () => {
+        VU.delete(UU)
+      }
+    }
+
+    function MU(UU) {
+      const oU = RU.d[255 & UU];
+      if (void 0 === oU) return;
+      const yU = UU >>> 8 & 255,
+        DU = {
+          action: oU,
+          down: 0 !== (yU & qU.b.Down),
+          flags: yU,
+          press: UU >>> 16
+        };
+      for (const qU of VU) qU(DU)
+    }
+  },
+  6314: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => RU,
+      h: () => DU,
+      l: () => VU,
+      n: () => qU,
+      o: () => kU
+    });
+    const qU = {
         Mouse1: 1,
         Mouse2: 2,
         Mouse3: 3,
@@ -570,8 +748,8 @@ export const modules = {
         TouchAttack: 195,
         TouchUse: 196
       },
-      pV = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
-      fV = {
+      RU = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
+      DU = {
         forward: [21, 46],
         backward: [31, 49],
         left: [30, 47],
@@ -634,7 +812,7 @@ export const modules = {
         replayRecordKeyframe: [24],
         replayExportVideo: [40]
       },
-      IV = {
+      VU = {
         jump: [188],
         crouch: [189],
         SwapCameraZoom: [190],
@@ -642,153 +820,56 @@ export const modules = {
         "primary-fire": [195],
         "alt-fire": [196]
       },
-      SV = [16]
+      kU = [16]
   },
-  43963: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => IV,
-      c: () => fV,
-      f: () => pV
+  6316: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => kU,
+      g: () => VU,
+      k: () => ZU
     });
-    let tV = null;
+    var qU = yU(3725),
+      RU = yU(3730);
+    const DU = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
 
-    function pV(VV) {
-      tV = VV
+    function VU(UU) {
+      return UU instanceof HTMLElement && (!!(UU.isContentEditable || UU instanceof HTMLTextAreaElement || UU instanceof HTMLSelectElement) || UU instanceof HTMLInputElement && !DU.has(UU.type))
     }
 
-    function fV(VV) {
-      tV === VV && (tV = null)
-    }
-
-    function IV() {
-      var VV;
-      null === (VV = tV) || void 0 === VV || VV()
-    }
-  },
-  6255: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => SV,
-      h: () => IV,
-      i: () => jV
-    });
-    var tV = PV(3698),
-      pV = PV(3707);
-    const fV = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
-
-    function IV(VV) {
-      return VV instanceof HTMLElement && (!!(VV.isContentEditable || VV instanceof HTMLTextAreaElement || VV instanceof HTMLSelectElement) || VV instanceof HTMLInputElement && !fV.has(VV.type))
-    }
-
-    function SV(VV) {
-      let XV = null;
-      const PV = PV => {
-          const pV = IV(PV);
-          pV !== XV && (XV = pV, VV(tV.g.UiCapture, tV.u.Keyboard, 0, 0, pV ? tV.u.Keyboard : 0))
+    function kU(UU) {
+      let oU = null;
+      const yU = yU => {
+          const RU = VU(yU);
+          RU !== oU && (oU = RU, UU(qU.h.UiCapture, qU.x.Keyboard, 0, 0, RU ? qU.x.Keyboard : 0))
         },
-        pV = VV => {
-          PV(VV.target)
+        RU = UU => {
+          yU(UU.target)
         },
-        fV = VV => {
-          PV(VV.relatedTarget)
+        DU = UU => {
+          yU(UU.relatedTarget)
         },
-        SV = () => {
-          PV(document.activeElement)
+        kU = () => {
+          yU(document.activeElement)
         },
-        gV = {
+        MU = {
           capture: !0,
           passive: !0
         };
-      return document.addEventListener("focusin", pV, gV), document.addEventListener("focusout", fV, gV), document.addEventListener("keydown", SV, gV), PV(document.activeElement), () => {
-        document.removeEventListener("focusin", pV, gV), document.removeEventListener("focusout", fV, gV), document.removeEventListener("keydown", SV, gV)
+      return document.addEventListener("focusin", RU, MU), document.addEventListener("focusout", DU, MU), document.addEventListener("keydown", kU, MU), yU(document.activeElement), () => {
+        document.removeEventListener("focusin", RU, MU), document.removeEventListener("focusout", DU, MU), document.removeEventListener("keydown", kU, MU)
       }
     }
-    const gV = new Map;
+    const MU = new Map;
 
-    function jV(VV, XV) {
-      var PV;
-      let tV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
-      gV.set(tV, (null !== (PV = gV.get(tV)) && void 0 !== PV ? PV : 0) & ~VV | XV & VV);
-      let fV = 0;
-      for (const pV of gV.values()) fV |= pV;
-      return (0, pV.E)(VV, fV & VV)
+    function ZU(UU, oU) {
+      var yU;
+      let qU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
+      MU.set(qU, (null !== (yU = MU.get(qU)) && void 0 !== yU ? yU : 0) & ~UU | oU & UU);
+      let DU = 0;
+      for (const RU of MU.values()) DU |= RU;
+      return (0, RU.x)(UU, DU & UU)
     }
-  },
-  39830: (VV, XV, PV) => {
-    function tV(VV) {
-      return VV.includes("Leaf Bed")
-    }
-
-    function pV(VV) {
-      return / Bed(?: Head)?(?:\||$)/.test(VV) && !tV(VV)
-    }
-
-    function fV(VV) {
-      return VV.includes(" Strongbed")
-    }
-
-    function IV(VV) {
-      return tV(VV) || pV(VV) || fV(VV)
-    }
-    PV.d(XV, {
-      e: () => IV,
-      i: () => tV,
-      m: () => fV,
-      q: () => pV
-    })
-  },
-  39828: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => jV
-    });
-    var tV = PV(39830),
-      pV = PV(11060);
-    const fV = [],
-      IV = [],
-      SV = [],
-      gV = [];
-    for (const ZV of Object.keys(pV.n))(0, tV.i)(ZV) ? fV.push(ZV) : (0, tV.q)(ZV) && IV.push(ZV), (0, tV.m)(ZV) && SV.push(ZV), (ZV.includes(" Bed Head") || ZV.includes(" Strongbed Head")) && gV.push(ZV);
-    const jV = {
-      leafBeds: fV,
-      woolBeds: IV,
-      strongBeds: SV,
-      beds: [...fV, ...IV, ...SV],
-      bedHeads: gV,
-      blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
-    }
-  },
-  7922: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => IV,
-      g: () => pV,
-      i: () => gV,
-      m: () => fV,
-      n: () => jV,
-      o: () => tV,
-      s: () => SV
-    });
-    let tV = function(VV) {
-        return VV[VV.DEFAULT = 0] = "DEFAULT", VV[VV.BOAT = 1] = "BOAT", VV[VV.GLIDER = 2] = "GLIDER", VV[VV.BALLOON = 3] = "BALLOON", VV[VV.SLEEPING = 4] = "SLEEPING", VV[VV.RIDING_MOB = 5] = "RIDING_MOB", VV[VV.CAR = 6] = "CAR", VV[VV.HOVERCRAFT = 7] = "HOVERCRAFT", VV
-      }({}),
-      pV = function(VV) {
-        return VV[VV.WOOD = 0] = "WOOD", VV[VV.OBSIDIAN = 1] = "OBSIDIAN", VV[VV.SPEED = 2] = "SPEED", VV
-      }({}),
-      fV = function(VV) {
-        return VV[VV.WOOD = 0] = "WOOD", VV[VV.IRON = 1] = "IRON", VV[VV.GOLD = 2] = "GOLD", VV[VV.DIAMOND = 3] = "DIAMOND", VV
-      }({}),
-      IV = function(VV) {
-        return VV[VV.YELLOW = 0] = "YELLOW", VV[VV.WHITE = 1] = "WHITE", VV[VV.RED = 2] = "RED", VV[VV.PURPLE = 3] = "PURPLE", VV[VV.PINK = 4] = "PINK", VV[VV.ORANGE = 5] = "ORANGE", VV[VV.MAGENTA = 6] = "MAGENTA", VV[VV.LIME = 7] = "LIME", VV[VV.LIGHT_GRAY = 8] = "LIGHT_GRAY", VV[VV.LIGHT_BLUE = 9] = "LIGHT_BLUE", VV[VV.GREEN = 10] = "GREEN", VV[VV.GRAY = 11] = "GRAY", VV[VV.CYAN = 12] = "CYAN", VV[VV.BROWN = 13] = "BROWN", VV[VV.BLUE = 14] = "BLUE", VV[VV.BLACK = 15] = "BLACK", VV
-      }({}),
-      SV = function(VV) {
-        return VV[VV.ROTATION_1 = 0] = "ROTATION_1", VV[VV.ROTATION_2 = 1] = "ROTATION_2", VV[VV.ROTATION_3 = 2] = "ROTATION_3", VV[VV.ROTATION_4 = 3] = "ROTATION_4", VV
-      }({}),
-      gV = function(VV) {
-        return VV[VV.KART = 0] = "KART", VV[VV.OFF_ROADER = 1] = "OFF_ROADER", VV[VV.CAR = 2] = "CAR", VV[VV.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", VV[VV.ARMORED_CAR = 4] = "ARMORED_CAR", VV[VV.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", VV[VV.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", VV[VV.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", VV
-      }({});
-    tV.DEFAULT, tV.BOAT, pV.SPEED, tV.GLIDER, fV.DIAMOND, tV.BALLOON, IV.BLACK, tV.SLEEPING, SV.ROTATION_4, tV.RIDING_MOB, tV.CAR, gV.MOONSTONE_MINING_DRILL, tV.HOVERCRAFT;
-    let jV = function(VV) {
-      return VV[VV.NORMAL = 0] = "NORMAL", VV[VV.GLIDING = 1] = "GLIDING", VV[VV.FLOATING = 2] = "FLOATING", VV
-    }({})
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

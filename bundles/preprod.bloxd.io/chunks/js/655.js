@@ -1,295 +1,1383 @@
 export const id = 655;
 export const ids = [655];
 export const modules = {
-  55904: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => IV
+  56169: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => DU
     });
-    var tV = PV(43189);
-    const pV = "bumpFragment",
-      fV = "vec2 uvOffset=vec2(0.0,0.0);\n#if defined(BUMP) || defined(PARALLAX) || defined(DETAIL)\n#ifdef NORMALXYSCALE\nfloat normalScale=1.0;\n#elif defined(BUMP)\nfloat normalScale=vBumpInfos.y;\n#else\nfloat normalScale=1.0;\n#endif\n#if defined(TANGENT) && defined(NORMAL)\nmat3 TBN=vTBN;\n#elif defined(BUMP)\nvec2 TBNUV=gl_FrontFacing ? vBumpUV : -vBumpUV;mat3 TBN=cotangent_frame(normalW*normalScale,vPositionW,TBNUV,vTangentSpaceParams);\n#else\nvec2 TBNUV=gl_FrontFacing ? vDetailUV : -vDetailUV;mat3 TBN=cotangent_frame(normalW*normalScale,vPositionW,TBNUV,vec2(1.,1.));\n#endif\n#elif defined(ANISOTROPIC)\n#if defined(TANGENT) && defined(NORMAL)\nmat3 TBN=vTBN;\n#else\nvec2 TBNUV=gl_FrontFacing ? vMainUV1 : -vMainUV1;mat3 TBN=cotangent_frame(normalW,vPositionW,TBNUV,vec2(1.,1.));\n#endif\n#endif\n#ifdef PARALLAX\nmat3 invTBN=transposeMat3(TBN);\n#ifdef PARALLAXOCCLUSION\nuvOffset=parallaxOcclusion(invTBN*-viewDirectionW,invTBN*normalW,vBumpUV,vBumpInfos.z);\n#else\nuvOffset=parallaxOffset(invTBN*viewDirectionW,vBumpInfos.z);\n#endif\n#endif\n#ifdef DETAIL\nvec4 detailColor=texture2D(detailSampler,vDetailUV+uvOffset);vec2 detailNormalRG=detailColor.wy*2.0-1.0;float detailNormalB=sqrt(1.-saturate(dot(detailNormalRG,detailNormalRG)));vec3 detailNormal=vec3(detailNormalRG,detailNormalB);\n#endif\n#ifdef BUMP\n#ifdef OBJECTSPACE_NORMALMAP\n#define CUSTOM_FRAGMENT_BUMP_FRAGMENT\nnormalW=normalize(TEXRD(bumpSampler,vBumpUV).xyz *2.0-1.0);normalW=normalize(mat3(normalMatrix)*normalW);\n#elif !defined(DETAIL)\nnormalW=perturbNormal(TBN,TEXRD(bumpSampler,vBumpUV+uvOffset).xyz,vBumpInfos.y);\n#else\nvec3 bumpNormal=TEXRD(bumpSampler,vBumpUV+uvOffset).xyz*2.0-1.0;\n#if DETAIL_NORMALBLENDMETHOD==0 \ndetailNormal.xy*=vDetailInfos.z;vec3 blendedNormal=normalize(vec3(bumpNormal.xy+detailNormal.xy,bumpNormal.z*detailNormal.z));\n#elif DETAIL_NORMALBLENDMETHOD==1 \ndetailNormal.xy*=vDetailInfos.z;bumpNormal+=vec3(0.0,0.0,1.0);detailNormal*=vec3(-1.0,-1.0,1.0);vec3 blendedNormal=bumpNormal*dot(bumpNormal,detailNormal)/bumpNormal.z-detailNormal;\n#endif\nnormalW=perturbNormalBase(TBN,blendedNormal,vBumpInfos.y);\n#endif\n#elif defined(DETAIL)\ndetailNormal.xy*=vDetailInfos.z;normalW=perturbNormalBase(TBN,detailNormal,vDetailInfos.z);\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
+    var qU = yU(56155),
+      RU = yU(56175);
+
+    function DU(UU) {
+      (0, RU.e)(UU), (0, qU.y)(UU);
+      const oU = UU._surfaces;
+      for (const yU of oU) yU._renderingContexts.length = 0, yU._ro?.disconnect(), yU._context.unconfigure();
+      oU.length = 0;
+      try {
+        UU._disposeManagedResources?.(), UU._disposeStorageBuffers?.()
+      } finally {
+        UU._device.destroy()
+      }
     }
   },
-  55891: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => IV
+  56155: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => hU,
+      i: () => wU,
+      m: () => PU,
+      o: () => pU,
+      s: () => eU,
+      u: () => KU,
+      y: () => FU
     });
-    var tV = PV(43189);
-    PV(55857);
-    const pV = "bumpFragmentFunctions",
-      fV = "#if defined(BUMP)\n#include<samplerFragmentDeclaration>(_DEFINENAME_,BUMP,_VARYINGNAME_,Bump,_SAMPLERNAME_,bump)\n#endif\n#if defined(DETAIL)\n#include<samplerFragmentDeclaration>(_DEFINENAME_,DETAIL,_VARYINGNAME_,Detail,_SAMPLERNAME_,detail)\n#endif\n#if defined(BUMP) && defined(PARALLAX)\nconst float minSamples=4.;const float maxSamples=15.;const int iMaxSamples=15;vec2 parallaxOcclusion(vec3 vViewDirCoT,vec3 vNormalCoT,vec2 texCoord,float parallaxScale) {float parallaxLimit=length(vViewDirCoT.xy)/vViewDirCoT.z;parallaxLimit*=parallaxScale;vec2 vOffsetDir=normalize(vViewDirCoT.xy);vec2 vMaxOffset=vOffsetDir*parallaxLimit;float numSamples=maxSamples+(dot(vViewDirCoT,vNormalCoT)*(minSamples-maxSamples));float stepSize=1.0/numSamples;float currRayHeight=1.0;vec2 vCurrOffset=vec2(0,0);vec2 vLastOffset=vec2(0,0);float lastSampledHeight=1.0;float currSampledHeight=1.0;bool keepWorking=true;for (int i=0; i<iMaxSamples; i++)\n{currSampledHeight=texture2D(bumpSampler,texCoord+vCurrOffset).w;if (!keepWorking)\n{}\nelse if (currSampledHeight>currRayHeight)\n{float delta1=currSampledHeight-currRayHeight;float delta2=(currRayHeight+stepSize)-lastSampledHeight;float ratio=delta1/(delta1+delta2);vCurrOffset=(ratio)* vLastOffset+(1.0-ratio)*vCurrOffset;keepWorking=false;}\nelse\n{currRayHeight-=stepSize;vLastOffset=vCurrOffset;\n#ifdef PARALLAX_RHS\nvCurrOffset-=stepSize*vMaxOffset;\n#else\nvCurrOffset+=stepSize*vMaxOffset;\n#endif\nlastSampledHeight=currSampledHeight;}}\nreturn vCurrOffset;}\nvec2 parallaxOffset(vec3 viewDir,float heightScale)\n{float height=texture2D(bumpSampler,vBumpUV).w;vec2 texCoordOffset=heightScale*viewDir.xy*height;\n#ifdef PARALLAX_RHS\nreturn texCoordOffset;\n#else\nreturn -texCoordOffset;\n#endif\n}\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
+    var qU = yU(56099);
+    var RU = "Babylon Lite v1.32.0",
+      DU = yU(56163);
+
+    function VU(UU) {
+      return "clientWidth" in UU
+    }
+    var kU = 1;
+
+    function MU(UU, oU, yU) {
+      const MU = oU.getContext("webgpu");
+      MU || (0, qU.c)(54), VU(oU) && oU.setAttribute("data-engine", RU);
+      const ZU = yU?.format ?? navigator.gpu.getPreferredCanvasFormat(),
+        nU = yU?.srgb ? (TU = ZU).endsWith("-srgb") ? TU : `${TU}-srgb` : ZU;
+      var TU;
+      const hU = yU?.alphaMode ?? "opaque";
+      MU.configure({
+        device: UU._device,
+        format: ZU,
+        alphaMode: hU,
+        viewFormats: [nU]
+      });
+      const PU = 1 === yU?.msaaSamples ? 1 : 4,
+        pU = (0, DU.e)({
+          lbl: "swapchain",
+          format: nU,
+          samples: 1,
+          size: {
+            width: 0,
+            height: 0
+          }
+        });
+      return pU._eager = !0, {
+        engine: UU,
+        canvas: oU,
+        format: nU,
+        msaaSamples: PU,
+        scRT: pU,
+        maxDevicePixelRatio: yU?.maxDevicePixelRatio ?? 1 / 0,
+        _uniqueId: kU++,
+        _context: MU,
+        _configureFormat: ZU,
+        _alphaMode: hU,
+        _renderingContexts: []
+      }
+    }
+
+    function ZU(UU) {
+      const oU = UU._context.getCurrentTexture(),
+        yU = UU.scRT;
+      yU._colorTexture = oU, yU._colorView = oU.createView({
+        format: UU.format
+      }), yU._width = oU.width, yU._height = oU.height
+    }
+
+    function nU(UU) {
+      const oU = UU.canvas;
+      if (!VU(oU)) return;
+      const yU = UU._w ?? oU.clientWidth,
+        qU = UU._h ?? oU.clientHeight;
+      if (!(yU > 0 && qU > 0)) return;
+      const RU = Math.min(globalThis.devicePixelRatio || 1, UU.maxDevicePixelRatio);
+      TU(UU, yU * RU | 0, qU * RU | 0)
+    }
+
+    function TU(UU, oU, yU) {
+      const qU = UU.canvas,
+        RU = 0 | oU,
+        DU = 0 | yU;
+      if (RU > 0 && DU > 0 && (RU !== qU.width || DU !== qU.height)) {
+        qU.width = RU, qU.height = DU, UU.scRT._width = RU, UU.scRT._height = DU;
+        for (const oU of UU._renderingContexts) oU._resize?.()
+      }
+    }
+    var hU = 0;
+
+    function PU(UU, oU) {
+      return -1 !== UU._renderingContexts.indexOf(oU)
+    }
+
+    function pU(UU, oU) {
+      return -1 === UU._renderingContexts.indexOf(oU) && (UU._renderingContexts.push(oU), !0)
+    }
+    var mU = null;
+    var CU = ["float32-filterable", "texture-compression-astc", "texture-compression-bc", "texture-compression-etc2", "texture-compression-unaligned", "timestamp-query", "primitive-index"];
+    async function wU(UU, oU) {
+      const DU = await navigator.gpu.requestAdapter({
+        powerPreference: "high-performance",
+        ...mU ? mU() : {}
+      });
+      DU || (0, qU.c)(47);
+      const VU = mU?.deviceFeatures?.(DU, oU) ?? function(UU) {
+          return CU.filter((oU => UU.features.has(oU)))
+        }(DU),
+        kU = await DU.requestDevice({
+          requiredFeatures: VU,
+          requiredLimits: oU?.requiredLimits
+        });
+      console.log(`${RU} - WebGPU engine`);
+      const TU = !!oU?.useHighPrecisionMatrix,
+        hU = !!oU?.useFloatingOrigin;
+      if (hU && !TU && (0, qU.c)(48), TU) {
+        const {
+          allocateF64Mat4: UU
+        } = await yU.e(706).then((() => yU(66866)));
+        0
+      }
+      let PU, pU, wU, KU;
+      if (hU) {
+        const [{
+          wrapRenderableForFO: UU,
+          lightFoVersion: oU,
+          applyLightFoOffset: qU
+        }, {
+          makePackMeshWorld: RU
+        }] = await Promise.all([yU.e(707).then((() => yU(66874))), yU.e(708).then((() => yU(66877)))]);
+        PU = UU, pU = RU, wU = oU, KU = qU
+      }
+      const FU = {
+          _device: kU
+        },
+        eU = [FU];
+      return Object.assign(FU, {
+        engine: FU,
+        surfaces: eU,
+        _surfaces: eU,
+        _device: kU,
+        _options: oU,
+        drawCallCount: 0,
+        gpuFrameTimeMs: 0,
+        useHighPrecisionMatrix: TU,
+        useFloatingOrigin: hU,
+        _animFrameId: 0,
+        _renderFn: null,
+        _currentEncoder: void 0,
+        _currentDelta: 0,
+        _cbs: [],
+        _wrapRenderableForFO: PU,
+        _makePackMeshWorld: pU,
+        _lightFoVersion: wU,
+        _applyLightFoOffset: KU
+      }, MU(FU, UU, oU)), nU(FU), ZU(FU), FU
+    }
+
+    function KU(UU, oU, yU) {
+      TU(UU, oU, yU)
+    }
+
+    function FU(UU) {
+      UU._animFrameId && cancelAnimationFrame(UU._animFrameId), UU._animFrameId = 0, UU._renderFn = null, UU._flushGpuRetirements?.(UU)
+    }
+
+    function eU(UU, oU) {
+      let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : UU.surfaces;
+      if (yU !== UU.surfaces)
+        for (let RU = yU.length; RU--;) yU[RU].engine !== UU && (0, qU.c)(49);
+      lU(UU, oU, yU)
+    }
+
+    function lU(UU, oU) {
+      let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : UU._surfaces,
+        qU = 0;
+      for (let DU = yU.length; DU--;) qU += yU[DU]._renderingContexts.length;
+      if (!qU) return UU.drawCallCount = 0, UU._flushGpuRetirements?.(UU);
+      const RU = UU._device.createCommandEncoder({
+        label: "frame"
+      });
+      UU._currentEncoder = RU, UU._currentDelta = oU;
+      try {
+        UU._gpuTimerBegin?.(RU), qU = 0;
+        for (let UU = 0; UU < yU.length; UU++) {
+          const oU = yU[UU];
+          oU._capturePreFrame?.(oU), ZU(oU);
+          const RU = oU._renderingContexts;
+          for (let UU = 0; UU < RU.length; UU++) {
+            const oU = RU[UU];
+            oU._update(), qU += oU._drawCallsPre + oU._record()
+          }
+        }
+        const oU = UU._currentEncoder;
+        for (let UU = 0; UU < yU.length; UU++) {
+          const qU = yU[UU];
+          qU._captureService?.(qU, oU)
+        }
+        UU._gpuTimerEnd?.(oU), UU._cbs[0] = oU.finish(), UU._device.queue.submit(UU._cbs), UU._flushGpuRetirements?.(UU), UU.drawCallCount = qU, UU._gpuTimerResolve?.()
+      } finally {
+        UU._currentEncoder = void 0
+      }
     }
   },
-  55883: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => IV
+  56107: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => RU,
+      h: () => DU,
+      l: () => qU
     });
-    var tV = PV(43189);
-    const pV = "bumpFragmentMainFunctions",
-      fV = "#ifndef TEXRD_DEFINED\n#define TEXRD(s,uv) texture2D(s,uv)\n#define TEXRD_DEFINED\n#endif\n#if defined(BUMP) || defined(CLEARCOAT_BUMP) || defined(ANISOTROPIC) || defined(DETAIL)\n#if defined(TANGENT) && defined(NORMAL) \nvarying mat3 vTBN;\n#endif\n#ifdef OBJECTSPACE_NORMALMAP\nuniform mat4 normalMatrix;\n#if defined(WEBGL2) || defined(WEBGPU)\nmat4 toNormalMatrix(mat4 wMatrix)\n{mat4 ret=inverse(wMatrix);ret=transpose(ret);ret[0][3]=0.;ret[1][3]=0.;ret[2][3]=0.;ret[3]=vec4(0.,0.,0.,1.);return ret;}\n#else\nmat4 toNormalMatrix(mat4 m)\n{float\na00=m[0][0],a01=m[0][1],a02=m[0][2],a03=m[0][3],\na10=m[1][0],a11=m[1][1],a12=m[1][2],a13=m[1][3],\na20=m[2][0],a21=m[2][1],a22=m[2][2],a23=m[2][3],\na30=m[3][0],a31=m[3][1],a32=m[3][2],a33=m[3][3],\nb00=a00*a11-a01*a10,\nb01=a00*a12-a02*a10,\nb02=a00*a13-a03*a10,\nb03=a01*a12-a02*a11,\nb04=a01*a13-a03*a11,\nb05=a02*a13-a03*a12,\nb06=a20*a31-a21*a30,\nb07=a20*a32-a22*a30,\nb08=a20*a33-a23*a30,\nb09=a21*a32-a22*a31,\nb10=a21*a33-a23*a31,\nb11=a22*a33-a23*a32,\ndet=b00*b11-b01*b10+b02*b09+b03*b08-b04*b07+b05*b06;mat4 mi=mat4(\na11*b11-a12*b10+a13*b09,\na02*b10-a01*b11-a03*b09,\na31*b05-a32*b04+a33*b03,\na22*b04-a21*b05-a23*b03,\na12*b08-a10*b11-a13*b07,\na00*b11-a02*b08+a03*b07,\na32*b02-a30*b05-a33*b01,\na20*b05-a22*b02+a23*b01,\na10*b10-a11*b08+a13*b06,\na01*b08-a00*b10-a03*b06,\na30*b04-a31*b02+a33*b00,\na21*b02-a20*b04-a23*b00,\na11*b07-a10*b09-a12*b06,\na00*b09-a01*b07+a02*b06,\na31*b01-a30*b03-a32*b00,\na20*b03-a21*b01+a22*b00)/det;return mat4(mi[0][0],mi[1][0],mi[2][0],mi[3][0],\nmi[0][1],mi[1][1],mi[2][1],mi[3][1],\nmi[0][2],mi[1][2],mi[2][2],mi[3][2],\nmi[0][3],mi[1][3],mi[2][3],mi[3][3]);}\n#endif\n#endif\nvec3 perturbNormalBase(mat3 cotangentFrame,vec3 normal,float scale)\n{\n#ifdef NORMALXYSCALE\nnormal=normalize(normal*vec3(scale,scale,1.0));\n#endif\nreturn normalize(cotangentFrame*normal);}\nvec3 perturbNormal(mat3 cotangentFrame,vec3 textureSample,float scale)\n{return perturbNormalBase(cotangentFrame,textureSample*2.0-1.0,scale);}\nmat3 cotangent_frame(vec3 normal,vec3 p,vec2 uv,vec2 tangentSpaceParams)\n{vec3 dp1=dFdx(p);vec3 dp2=dFdy(p);vec2 duv1=dFdx(uv);vec2 duv2=dFdy(uv);vec3 dp2perp=cross(dp2,normal);vec3 dp1perp=cross(normal,dp1);vec3 tangent=dp2perp*duv1.x+dp1perp*duv2.x;vec3 bitangent=dp2perp*duv1.y+dp1perp*duv2.y;tangent*=tangentSpaceParams.x;bitangent*=tangentSpaceParams.y;float det=max(dot(tangent,tangent),dot(bitangent,bitangent));float invmax=det==0.0 ? 0.0 : inversesqrt(det);return mat3(tangent*invmax,bitangent*invmax,normal);}\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
+    var qU = globalThis.GPUTextureUsage,
+      RU = globalThis.GPUBufferUsage,
+      DU = globalThis.GPUShaderStage;
+    globalThis.GPUColorWrite
+  },
+  56175: (UU, oU, yU) => {
+    function qU(UU) {
+      RU(UU.splice(0))
+    }
+
+    function RU(UU) {
+      for (const yU of UU) try {
+        yU()
+      } catch (oU) {
+        console.error("GPU resource retirement failed.", oU)
+      }
+    }
+
+    function DU(UU, oU) {
+      UU._flushGpuRetirements ??= VU, (UU._retirements ??= []).push(oU)
+    }
+
+    function VU(UU) {
+      const oU = UU._retirements;
+      if (!oU) return;
+      UU._retirements = null;
+      const yU = UU._retiring ??= new Set;
+      yU.add(oU), queueMicrotask((() => {
+        UU._device.queue.onSubmittedWorkDone().then((() => {
+          yU.delete(oU), qU(oU)
+        })).catch((() => {}))
+      }))
+    }
+
+    function kU(UU) {
+      const oU = UU._retirements,
+        yU = UU._retiring;
+      UU._retirements = null, UU._retiring = null, oU && qU(oU), yU?.forEach(qU)
+    }
+    yU.d(oU, {
+      e: () => kU,
+      h: () => DU
+    })
+  },
+  56163: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => DU,
+      g: () => VU,
+      j: () => kU
+    });
+    var qU = yU(56107);
+
+    function RU(UU) {
+      const oU = UU.size;
+      return "canvas" in oU ? oU.canvas : oU
+    }
+
+    function DU(UU) {
+      return {
+        _descriptor: UU,
+        _resolveSize: RU,
+        _colorTexture: null,
+        _colorView: null,
+        _depthTexture: null,
+        _depthView: null,
+        _width: 0,
+        _height: 0
+      }
+    }
+
+    function VU(UU, oU) {
+      if (UU._eager) return void UU._syncEager?.(oU);
+      kU(UU);
+      const yU = UU._descriptor,
+        {
+          width: DU,
+          height: VU
+        } = (UU._resolveSize ?? RU)(yU);
+      UU._width = DU, UU._height = VU;
+      const MU = oU._device;
+      yU.format && (UU._colorTexture = MU.createTexture({
+        label: yU.lbl,
+        size: {
+          width: DU,
+          height: VU
+        },
+        format: yU.format,
+        sampleCount: yU.samples,
+        usage: qU.l.RENDER_ATTACHMENT | qU.l.TEXTURE_BINDING | qU.l.COPY_SRC | qU.l.COPY_DST
+      }), UU._colorView = UU._colorTexture.createView()), yU.dFormat && (UU._depthTexture = MU.createTexture({
+        label: yU.lbl,
+        size: {
+          width: DU,
+          height: VU
+        },
+        format: yU.dFormat,
+        sampleCount: yU.samples,
+        usage: qU.l.RENDER_ATTACHMENT | qU.l.TEXTURE_BINDING
+      }), UU._depthView = UU._depthTexture.createView())
+    }
+
+    function kU(UU) {
+      if (!UU || UU._eager && !UU._disposeAttachments) return;
+      const oU = UU._colorTexture,
+        yU = UU._depthTexture;
+      if (UU._colorTexture = UU._depthTexture = null, UU._colorView = UU._depthView = null, UU._width = UU._height = 0, UU._disposeAttachments) UU._disposeAttachments(oU, yU);
+      else try {
+        oU?.destroy()
+      } finally {
+        !1 !== UU._ownsDepthTexture && yU?.destroy()
+      }
     }
   },
-  55899: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => IV
+  56184: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => qU,
+      g: () => RU,
+      j: () => DU
     });
-    var tV = PV(43189);
-    const pV = "clipPlaneFragment",
-      fV = "#if defined(CLIPPLANE) || defined(CLIPPLANE2) || defined(CLIPPLANE3) || defined(CLIPPLANE4) || defined(CLIPPLANE5) || defined(CLIPPLANE6)\nif (false) {}\n#endif\n#ifdef CLIPPLANE\nelse if (fClipDistance>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE2\nelse if (fClipDistance2>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE3\nelse if (fClipDistance3>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE4\nelse if (fClipDistance4>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE5\nelse if (fClipDistance5>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE6\nelse if (fClipDistance6>0.0)\n{discard;}\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
+    var qU = Float32Array,
+      RU = Float64Array,
+      DU = Uint32Array
+  },
+  56188: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => qU
+    });
+    var qU = 16
+  },
+  56099: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => RU
+    });
+    var qU = null;
+
+    function RU(UU) {
+      for (var oU = arguments.length, yU = new Array(oU > 1 ? oU - 1 : 0), RU = 1; RU < oU; RU++) yU[RU - 1] = arguments[RU];
+      const DU = new Error(qU?.(UU, yU) ?? `#${UU}`);
+      throw DU.lite = yU, DU
     }
   },
-  55894: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => IV
+  56139: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => RU
     });
-    var tV = PV(43189);
-    const pV = "clipPlaneFragmentDeclaration",
-      fV = "#ifdef CLIPPLANE\nvarying float fClipDistance;\n#endif\n#ifdef CLIPPLANE2\nvarying float fClipDistance2;\n#endif\n#ifdef CLIPPLANE3\nvarying float fClipDistance3;\n#endif\n#ifdef CLIPPLANE4\nvarying float fClipDistance4;\n#endif\n#ifdef CLIPPLANE5\nvarying float fClipDistance5;\n#endif\n#ifdef CLIPPLANE6\nvarying float fClipDistance6;\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
+    var qU = yU(56119);
+
+    function RU(UU) {
+      let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      const yU = oU.compare,
+        RU = oU.lodMinClamp ?? 0,
+        DU = oU.lodMaxClamp ?? 32,
+        VU = void 0 !== yU || 0 !== RU || 32 !== DU ? `${yU??""}:${RU}:${DU}` : "";
+      return (0, qU.e)(UU, oU, VU)
     }
   },
-  55655: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => IV
+  56115: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => DU
     });
-    var tV = PV(43189);
-    const pV = "helperFunctions",
-      fV = "const float PI=3.1415926535897932384626433832795;const float TWO_PI=6.283185307179586;const float HALF_PI=1.5707963267948966;const float RECIPROCAL_PI=0.3183098861837907;const float RECIPROCAL_PI2=0.15915494309189535;const float RECIPROCAL_PI4=0.07957747154594767;const float HALF_MIN=5.96046448e-08; \nconst float LinearEncodePowerApprox=2.2;const float GammaEncodePowerApprox=1.0/LinearEncodePowerApprox;const vec3 LuminanceEncodeApprox=vec3(0.2126,0.7152,0.0722);const float Epsilon=0.0000001;\n#define saturate(x) clamp(x,0.0,1.0)\n#define absEps(x) abs(x)+Epsilon\n#define maxEps(x) max(x,Epsilon)\n#define saturateEps(x) clamp(x,Epsilon,1.0)\nmat3 transposeMat3(mat3 inMatrix) {vec3 i0=inMatrix[0];vec3 i1=inMatrix[1];vec3 i2=inMatrix[2];mat3 outMatrix=mat3(\nvec3(i0.x,i1.x,i2.x),\nvec3(i0.y,i1.y,i2.y),\nvec3(i0.z,i1.z,i2.z)\n);return outMatrix;}\nmat3 inverseMat3(mat3 inMatrix) {float a00=inMatrix[0][0],a01=inMatrix[0][1],a02=inMatrix[0][2];float a10=inMatrix[1][0],a11=inMatrix[1][1],a12=inMatrix[1][2];float a20=inMatrix[2][0],a21=inMatrix[2][1],a22=inMatrix[2][2];float b01=a22*a11-a12*a21;float b11=-a22*a10+a12*a20;float b21=a21*a10-a11*a20;float det=a00*b01+a01*b11+a02*b21;return mat3(b01,(-a22*a01+a02*a21),(a12*a01-a02*a11),\nb11,(a22*a00-a02*a20),(-a12*a00+a02*a10),\nb21,(-a21*a00+a01*a20),(a11*a00-a01*a10))/det;}\n#if USE_EXACT_SRGB_CONVERSIONS\nvec3 toLinearSpaceExact(vec3 color)\n{vec3 nearZeroSection=0.0773993808*color;vec3 remainingSection=pow(0.947867299*(color+vec3(0.055)),vec3(2.4));\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.04045)));\n#else\nreturn\nvec3(\ncolor.r<=0.04045 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.04045 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.04045 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\nvec3 toGammaSpaceExact(vec3 color)\n{vec3 nearZeroSection=12.92*color;vec3 remainingSection=1.055*pow(color,vec3(0.41666))-vec3(0.055);\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.0031308)));\n#else\nreturn\nvec3(\ncolor.r<=0.0031308 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.0031308 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.0031308 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\n#endif\nfloat toLinearSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=0.0773993808*color;float remainingSection=pow(0.947867299*(color+0.055),2.4);return color<=0.04045 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,LinearEncodePowerApprox);\n#endif\n}\nvec3 toLinearSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toLinearSpaceExact(color);\n#else\nreturn pow(color,vec3(LinearEncodePowerApprox));\n#endif\n}\nvec4 toLinearSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toLinearSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(LinearEncodePowerApprox)),color.a);\n#endif\n}\nfloat toGammaSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=12.92*color;float remainingSection=1.055*pow(color,0.41666)-0.055;return color<=0.0031308 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,GammaEncodePowerApprox);\n#endif\n}\nvec3 toGammaSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toGammaSpaceExact(color);\n#else\nreturn pow(color,vec3(GammaEncodePowerApprox));\n#endif\n}\nvec4 toGammaSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toGammaSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(GammaEncodePowerApprox)),color.a);\n#endif\n}\nfloat square(float value)\n{return value*value;}\nvec3 square(vec3 value)\n{return value*value;}\nfloat pow5(float value) {float sq=value*value;return sq*sq*value;}\nvec3 double_refract(vec3 I,vec3 N,float eta) {vec3 Tfront=refract(I,N,1.0/eta);vec3 Nback=normalize(reflect(N,Tfront));return refract(Tfront,-Nback,eta);}\nfloat getLuminanceUnclamped(vec3 color)\n{return dot(color,LuminanceEncodeApprox);}\nfloat getLuminance(vec3 color)\n{return saturate(getLuminanceUnclamped(color));}\nfloat getRand(vec2 seed) {return fract(sin(dot(seed.xy ,vec2(12.9898,78.233)))*43758.5453);}\nfloat dither(vec2 seed,float varianceAmount) {float rand=getRand(seed);float normVariance=varianceAmount/255.0;float dither=mix(-normVariance,normVariance,rand);return dither;}\nconst float rgbdMaxRange=255.;vec4 toRGBD(vec3 color) {float maxRGB=maxEps(max(color.r,max(color.g,color.b)));float D =max(rgbdMaxRange/maxRGB,1.);D =saturate(floor(D)/255.);vec3 rgb=color.rgb*D;rgb=toGammaSpace(rgb);return vec4(saturate(rgb),D);}\nvec3 fromRGBD(vec4 rgbd) {rgbd.rgb=toLinearSpace(rgbd.rgb);return rgbd.rgb/rgbd.a;}\nvec3 parallaxCorrectNormal( vec3 vertexPos,vec3 origVec,vec3 cubeSize,vec3 cubePos ) {vec3 invOrigVec=vec3(1.)/origVec;vec3 halfSize=cubeSize*0.5;vec3 intersecAtMaxPlane=(cubePos+halfSize-vertexPos)*invOrigVec;vec3 intersecAtMinPlane=(cubePos-halfSize-vertexPos)*invOrigVec;vec3 largestIntersec=max(intersecAtMaxPlane,intersecAtMinPlane);float distance=min(min(largestIntersec.x,largestIntersec.y),largestIntersec.z);vec3 intersectPositionWS=vertexPos+origVec*distance;return intersectPositionWS-cubePos;}\nvec3 equirectangularToCubemapDirection(vec2 uv) {float longitude=uv.x*TWO_PI-PI;float latitude=HALF_PI-uv.y*PI;vec3 direction;direction.x=cos(latitude)*sin(longitude);direction.y=sin(latitude);direction.z=cos(latitude)*cos(longitude);return direction;}\nfloat sqrtClamped(float value) {return sqrt(max(value,0.));}\nfloat avg(vec3 value) {return dot(value,vec3(0.333333333));}\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nprecision highp int;uint extractBits(uint value,int offset,int width) {return (value>>offset) & ((1u<<width)-1u);}\nint onlyBitPosition(uint value) {return (floatBitsToInt(float(value))>>23)-0x7f;}\nvec3 singleScatterToMultiScatterAlbedo(vec3 rho_ss) {vec3 s=sqrt(max(vec3(1.0)-rho_ss,vec3(0.0)));return (vec3(1.0)-s)*(vec3(1.0)-vec3(0.139)*s)/(vec3(1.0)+vec3(1.17)*s);}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return 1.0-s*s;}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms,float aniso) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return (1.0-s*s)/maxEps(1.0-aniso*s*s);}\nfloat min3(vec3 v) {return min(v.x,min(v.y,v.z));}\nfloat max3(vec3 v) {return max(v.x,max(v.y,v.z));}\nfloat uint2float(uint i) {return uintBitsToFloat(0x3F800000u | (i>>9u))-1.0;}\nvec2 plasticSequence(const uint rstate) {return vec2(uint2float(rstate*3242174889u),\nuint2float(rstate*2447445414u));}\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
+    var qU = null;
+
+    function RU(UU) {
+      const oU = qU ??= new WeakMap;
+      oU.set(UU, (oU.get(UU) ?? 0) + 1)
+    }
+
+    function DU(UU) {
+      RU(UU.texture)
     }
   },
-  55824: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => IV
+  56119: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => kU
     });
-    var tV = PV(43189);
-    const pV = "objectIdFunctions",
-      fV = "highp vec4 encodeObjectId(highp float objectId) {\n#ifdef PREPASS_OBJECT_ID_R8\nreturn vec4(objectId/255.0,0.0,0.0,1.0);\n#else\nhighp float id=floor(objectId);highp vec3 encodedId=vec3(\nfloor(mod(id,16777216.0)/65536.0),\nfloor(mod(id,65536.0)/256.0),\nmod(id,256.0)\n)/255.0;return vec4(encodedId,step(0.5,id));\n#endif\n}\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
+    var qU = null,
+      RU = "nearest",
+      DU = "clamp-to-edge",
+      VU = {
+        minFilter: RU,
+        magFilter: RU,
+        mipmapFilter: RU,
+        addressModeU: DU,
+        addressModeV: DU,
+        addressModeW: DU,
+        maxAnisotropy: 1
+      };
+
+    function kU(UU) {
+      let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
+      const RU = UU._device,
+        DU = qU ??= new WeakMap;
+      let kU = DU.get(RU);
+      kU || DU.set(RU, kU = new Map);
+      let MU = yU;
+      for (const qU in VU) {
+        const UU = qU;
+        MU += `:${oU[UU]??VU[UU]}`
+      }
+      let ZU = kU.get(MU);
+      return ZU || kU.set(MU, ZU = RU.createSampler(oU)), ZU
     }
   },
-  66322: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => IV
+  56181: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => vU,
+      e: () => LU
     });
-    var tV = PV(43189);
-    const pV = "openpbrDielectricReflectance",
-      fV = "struct ReflectanceParams\n{float F0;float F90;vec3 coloredF0;vec3 coloredF90;};\n#define pbr_inline\nReflectanceParams dielectricReflectance(\nin float insideIOR,in float outsideIOR,in vec3 specularColor,in float specularWeight\n)\n{ReflectanceParams outParams;float dielectricF0=pow((insideIOR-outsideIOR)/(insideIOR+outsideIOR),2.0);float f90Scale=clamp(2.0*abs(insideIOR-outsideIOR),0.0,1.0);\n#if (DIELECTRIC_SPECULAR_MODEL==DIELECTRIC_SPECULAR_MODEL_OPENPBR)\nvec3 dielectricColorF90=specularColor.rgb*vec3(f90Scale);\n#else\nvec3 dielectricColorF90=vec3(f90Scale);\n#endif\n#if DIELECTRIC_SPECULAR_MODEL==DIELECTRIC_SPECULAR_MODEL_GLTF\nfloat maxF0=max(specularColor.r,max(specularColor.g,specularColor.b));outParams.F0=dielectricF0*specularWeight*maxF0;\n#else\noutParams.F0=dielectricF0*specularWeight;\n#endif\noutParams.F90=f90Scale*specularWeight;outParams.coloredF0=vec3(dielectricF0*specularWeight)*specularColor.rgb;outParams.coloredF90=dielectricColorF90*vec3(specularWeight);return outParams;}\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
+    var qU = yU(56163),
+      RU = yU(56155);
+
+    function DU(UU, oU) {
+      oU._passes.length = 0, UU._currentProcessedTask = oU;
+      try {
+        oU.record()
+      } finally {
+        UU._currentProcessedTask = null
+      }
+    }
+    var VU = yU(56184);
+
+    function kU(UU) {
+      const oU = UU.worldMatrixVersion;
+      if (UU._viewVer === oU) return UU._viewCache;
+      const yU = UU._viewCache,
+        qU = UU.worldMatrix,
+        RU = UU._useFloatingOrigin,
+        DU = RU ? 0 : qU[12],
+        VU = RU ? 0 : qU[13],
+        kU = RU ? 0 : qU[14];
+      return yU[0] = qU[0], yU[1] = qU[4], yU[2] = qU[8], yU[3] = 0, yU[4] = qU[1], yU[5] = qU[5], yU[6] = qU[9], yU[7] = 0, yU[8] = qU[2], yU[9] = qU[6], yU[10] = qU[10], yU[11] = 0, yU[12] = -(qU[0] * DU + qU[1] * VU + qU[2] * kU), yU[13] = -(qU[4] * DU + qU[5] * VU + qU[6] * kU), yU[14] = -(qU[8] * DU + qU[9] * VU + qU[10] * kU), yU[15] = 1, UU._viewVer = oU, yU
+    }
+    var MU = null;
+
+    function ZU(UU) {
+      return UU._projFov === UU.fov && UU._projNear === UU.nearPlane && UU._projFar === UU.farPlane || (UU._projFov = UU.fov, UU._projNear = UU.nearPlane, UU._projFar = UU.farPlane, UU._projRev = (UU._projRev ?? 0) + 1), UU.worldMatrixVersion + (UU._projRev ?? 0)
+    }
+
+    function nU(UU, oU) {
+      const yU = ZU(UU);
+      if (UU._projVer === yU && UU._projAspect === oU) return UU._projCache;
+      const qU = UU._projCache;
+      return null !== MU && UU.ortho ? MU(UU, oU, qU) : function(UU, oU, yU, qU, RU) {
+        const DU = 1 / Math.tan(.5 * oU),
+          VU = RU - qU;
+        UU[0] = DU / yU, UU[5] = DU, UU[10] = -qU / VU, UU[11] = 1, UU[14] = RU * qU / VU
+      }(qU, UU.fov, oU, UU.nearPlane, UU.farPlane), UU._projVer = yU, UU._projAspect = oU, qU
+    }
+    var TU = yU(56107);
+
+    function hU(UU, oU, yU) {
+      return UU._device.createBuffer({
+        label: yU,
+        size: (qU = oU, RU = 16, Math.ceil(qU / RU) * RU),
+        usage: TU.d.UNIFORM | TU.d.COPY_DST
+      });
+      var qU, RU
+    }
+    var PU = yU(56175),
+      pU = null;
+
+    function mU(UU) {
+      const oU = UU._device,
+        yU = pU ??= new WeakMap;
+      let qU = yU.get(oU);
+      return qU || (qU = oU.createBindGroupLayout({
+        label: "kC",
+        entries: [{
+          binding: 0,
+          visibility: TU.h.VERTEX | TU.h.FRAGMENT,
+          buffer: {
+            type: "uniform"
+          }
+        }, {
+          binding: 1,
+          visibility: TU.h.FRAGMENT,
+          buffer: {
+            type: "uniform"
+          }
+        }]
+      }), yU.set(oU, qU)), qU
+    }
+
+    function CU(UU, oU, yU) {
+      const qU = UU._device,
+        RU = hU(UU, oU.byteLength, yU);
+      try {
+        qU.queue.writeBuffer(RU, 0, oU.buffer, oU.byteOffset, oU.byteLength)
+      } catch (DU) {
+        throw RU.destroy(), DU
+      }
+      return RU
+    }
+    var wU = yU(56188),
+      KU = new VU.j(1),
+      FU = new VU.c(KU.buffer);
+
+    function eU(UU) {
+      let oU = 0;
+      for (const yU of UU) oU += yU._lightVersion ?? 0;
+      return oU
+    }
+
+    function lU(UU, oU) {
+      UU.fill(0);
+      let yU = 0;
+      for (const qU of oU) {
+        if (yU >= wU.b) break;
+        qU._writeLightUbo && (qU._writeLightUbo(UU, 4 + 16 * yU), yU++)
+      }
+      KU[0] = yU, UU[0] = FU[0]
+    }
+
+    function sU(UU, oU) {
+      let yU = oU._lightGpuState;
+      const qU = 16 + 16 * wU.b * 4;
+      if (yU && yU._byteSize === qU) return yU;
+      const RU = !yU;
+      yU?._buffer.destroy();
+      const DU = new VU.c(qU / 4);
+      return lU(DU, oU.lights), UU._applyLightFoOffset?.(DU, oU), yU = {
+        _buffer: CU(UU, DU),
+        _scratch: DU,
+        DUU: eU(oU.lights) + (UU._lightFoVersion?.(oU) ?? 0),
+        _listVersion: oU._lightListVersion ?? 0,
+        _lightCount: oU.lights.length,
+        _byteSize: qU
+      }, oU._lightGpuState = yU, RU && oU._disposables.push((() => {
+        oU._lightGpuState?._buffer.destroy(), oU._lightGpuState = void 0
+      })), yU
+    }
+
+    function rU(UU, oU) {
+      let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      const RU = oU;
+      if (0 === qU && 16 === RU.length) return void UU.set(RU, yU);
+      const DU = qU,
+        VU = yU;
+      UU[VU + 0] = RU[DU + 0], UU[VU + 1] = RU[DU + 1], UU[VU + 2] = RU[DU + 2], UU[VU + 3] = RU[DU + 3], UU[VU + 4] = RU[DU + 4], UU[VU + 5] = RU[DU + 5], UU[VU + 6] = RU[DU + 6], UU[VU + 7] = RU[DU + 7], UU[VU + 8] = RU[DU + 8], UU[VU + 9] = RU[DU + 9], UU[VU + 10] = RU[DU + 10], UU[VU + 11] = RU[DU + 11], UU[VU + 12] = RU[DU + 12], UU[VU + 13] = RU[DU + 13], UU[VU + 14] = RU[DU + 14], UU[VU + 15] = RU[DU + 15]
+    }
+
+    function aU(UU, oU, yU, qU, RU) {
+      UU.fill(0);
+      const DU = function(UU, oU) {
+          const yU = ZU(UU);
+          if (UU._vpVer === yU && UU._vpAspect === oU) return UU._vpCache;
+          const qU = UU._vpCache;
+          return function(UU, oU, yU, qU, RU, DU) {
+            const VU = yU[qU],
+              kU = yU[qU + 1],
+              MU = yU[qU + 2],
+              ZU = yU[qU + 3],
+              nU = yU[qU + 4],
+              TU = yU[qU + 5],
+              hU = yU[qU + 6],
+              PU = yU[qU + 7],
+              pU = yU[qU + 8],
+              mU = yU[qU + 9],
+              CU = yU[qU + 10],
+              wU = yU[qU + 11],
+              KU = yU[qU + 12],
+              FU = yU[qU + 13],
+              eU = yU[qU + 14],
+              lU = yU[qU + 15];
+            let sU = RU[DU],
+              rU = RU[DU + 1],
+              aU = RU[DU + 2],
+              OU = RU[DU + 3];
+            UU[oU] = VU * sU + nU * rU + pU * aU + KU * OU, UU[oU + 1] = kU * sU + TU * rU + mU * aU + FU * OU, UU[oU + 2] = MU * sU + hU * rU + CU * aU + eU * OU, UU[oU + 3] = ZU * sU + PU * rU + wU * aU + lU * OU, sU = RU[DU + 4], rU = RU[DU + 5], aU = RU[DU + 6], OU = RU[DU + 7], UU[oU + 4] = VU * sU + nU * rU + pU * aU + KU * OU, UU[oU + 5] = kU * sU + TU * rU + mU * aU + FU * OU, UU[oU + 6] = MU * sU + hU * rU + CU * aU + eU * OU, UU[oU + 7] = ZU * sU + PU * rU + wU * aU + lU * OU, sU = RU[DU + 8], rU = RU[DU + 9], aU = RU[DU + 10], OU = RU[DU + 11], UU[oU + 8] = VU * sU + nU * rU + pU * aU + KU * OU, UU[oU + 9] = kU * sU + TU * rU + mU * aU + FU * OU, UU[oU + 10] = MU * sU + hU * rU + CU * aU + eU * OU, UU[oU + 11] = ZU * sU + PU * rU + wU * aU + lU * OU, sU = RU[DU + 12], rU = RU[DU + 13], aU = RU[DU + 14], OU = RU[DU + 15], UU[oU + 12] = VU * sU + nU * rU + pU * aU + KU * OU, UU[oU + 13] = kU * sU + TU * rU + mU * aU + FU * OU, UU[oU + 14] = MU * sU + hU * rU + CU * aU + eU * OU, UU[oU + 15] = ZU * sU + PU * rU + wU * aU + lU * OU
+          }(qU, 0, nU(UU, oU), 0, kU(UU), 0), UU._vpVer = yU, UU._vpAspect = oU, qU
+        }(qU, RU),
+        VU = kU(qU),
+        MU = qU.worldMatrix;
+      rU(UU, DU, 0), rU(UU, VU, 16), oU.useFloatingOrigin ? (UU[32] = 0, UU[33] = 0, UU[34] = 0) : (UU[32] = MU[12], UU[33] = MU[13], UU[34] = MU[14]), UU[87] = oU.canvas.width;
+      const TU = yU.imageProcessing;
+      UU[76] = TU.exposure, UU[77] = TU.contrast, UU[78] = yU._envTextures?.lodGenerationScale ?? .8, UU[79] = +TU.toneMappingEnabled, UU[37] = oU.canvas.height
+    }
+
+    function OU(UU, oU) {
+      return {
+        _renderables: UU,
+        _opaqueBindings: [],
+        _directBindings: [],
+        _transparentBindings: [],
+        _ob: [],
+        _lastVersion: oU
+      }
+    }
+
+    function JU(UU, oU, yU) {
+      UU.clr ??= !0;
+      const RU = UU.rt._descriptor,
+        DU = UU.depth?._descriptor,
+        MU = {
+          _colorFormat: RU.format,
+          _depthStencilFormat: DU?.dFormat ?? RU.dFormat,
+          _depthCompare: RU.depthCompare ?? DU?.depthCompare,
+          _sampleCount: RU.samples
+        },
+        nU = {
+          loadOp: "clear",
+          storeOp: "store"
+        },
+        TU = {
+          ...OU([], -1),
+          name: UU.name,
+          _config: UU,
+          _ownsTargets: !UU.sharedRt,
+          engine: oU,
+          kC: yU,
+          _passes: [],
+          _renderPassDescriptor: {
+            colorAttachments: [nU]
+          },
+          _colorAttachment: nU,
+          _sceneUBO: hU(oU, 368),
+          _suData: new VU.c(92),
+          _sceneUboCacheKey: [],
+          _targetSignature: MU,
+          _updateContext: {
+            targetWidth: 0,
+            targetHeight: 0
+          },
+          record() {
+            if (TU._disposed) throw new Error("RenderTask has been disposed.");
+            TU._recordExplicit ? TU._recordExplicit(TU, !0) : QU(TU, !1 !== UU.autoMirror ? yU._renderables.slice() : TU._renderables, !0)
+          },
+          execute: () => function(UU, oU, yU) {
+            if (!1 === UU.enabled) return 0;
+            const qU = UU.kC;
+            ! function(UU, oU, yU) {
+              const qU = UU.kC;
+              !1 !== UU._config.autoMirror && UU._lastVersion !== qU._renderableVersion && QU(UU, qU._renderables.slice());
+              HU(UU, oU);
+              const RU = UU._updateContext,
+                DU = UU._config.cam ?? qU.camera;
+              yU._colorFormat && (UU._config._skipClusteredLights || qU._clusteredLightUpdater?.(DU, RU.targetWidth, RU.targetHeight), function(UU, oU) {
+                const yU = sU(UU, oU),
+                  qU = eU(oU.lights) + (UU._lightFoVersion?.(oU) ?? 0),
+                  RU = oU._lightListVersion ?? 0;
+                qU === yU.DUU && RU === yU._listVersion && oU.lights.length === yU._lightCount || (yU.DUU = qU, yU._listVersion = RU, yU._lightCount = oU.lights.length, lU(yU._scratch, oU.lights), UU._applyLightFoOffset?.(yU._scratch, oU), UU._device.queue.writeBuffer(yU._buffer, 0, yU._scratch)), yU._buffer
+              }(oU, qU));
+              (function(UU, oU, yU, qU) {
+                if (!qU) return;
+                const RU = qU.viewport,
+                  DU = UU._config.rt,
+                  VU = (UU._config.cs ? oU.canvas.width / oU.canvas.height : DU._width / DU._height) * (RU ? RU.width / RU.height : 1),
+                  kU = yU.fog,
+                  MU = yU.imageProcessing,
+                  nU = ZU(qU),
+                  TU = yU._envTextures,
+                  hU = UU._sceneUboCacheKey;
+                if (hU[0] === qU && hU[1] === kU && hU[2] === nU && hU[3] === VU && hU[4] === MU.exposure && hU[5] === MU.contrast && hU[6] === TU) return;
+                hU[0] = qU, hU[1] = kU, hU[2] = nU, hU[3] = VU, hU[4] = MU.exposure, hU[5] = MU.contrast, hU[6] = TU;
+                const PU = UU._suData;
+                aU(PU, oU, yU, qU, VU);
+                const pU = yU._sceneUboContributors;
+                if (pU)
+                  for (const ZU of pU) ZU(PU, yU);
+                oU._device.queue.writeBuffer(UU._sceneUBO, 0, PU)
+              })(UU, oU, qU, DU), RU.zoU = DU, UU._batchState?._reset(), bU(UU._opaqueBindings, RU), bU(UU._directBindings, RU), bU(UU._transparentBindings, RU), UU._batchState?._flush(oU),
+                function(UU, oU) {
+                  const yU = UU._transparentBindings;
+                  if (yU.length <= 1 || !oU) return;
+                  const qU = kU(oU);
+                  for (const RU of yU) {
+                    const UU = RU.renderable._worldCenter;
+                    RU._sortDistance = UU ? UU[0] * qU[2] + UU[1] * qU[6] + UU[2] * qU[10] + qU[14] : 0
+                  }
+                  yU.sort(GU)
+                }(UU, DU)
+            }(UU, oU, yU);
+            const RU = UU._colorAttachment,
+              DU = UU._config;
+            DU.rt._colorView && (DU.rt === qU.surface.scRT && (RU.view = DU.rt._colorView), RU.resolveTarget = DU.rst?._colorView ?? void 0, RU.clearValue = DU.clrColor ?? qU.clearColor, RU.loadOp = DU.clr ? "clear" : "load");
+            if (UU._executeWithTransmission) return UU._executeWithTransmission(yU._sampleCount);
+            const VU = oU._currentEncoder.beginRenderPass(UU._renderPassDescriptor),
+              MU = AU(UU, VU);
+            return VU.end(), MU
+          }(TU, oU, MU),
+          dispose() {
+            if (TU._disposed) return;
+            TU._disposed = !0;
+            const oU = TU._pendingMeshes;
+            oU && (oU.length = 0);
+            for (const UU of TU._renderables) TU._retireRenderable?.(TU.engine, UU);
+            TU._passes.length = TU._opaqueBindings.length = TU._directBindings.length = 0, TU._transparentBindings.length = TU._renderables.length = TU._ob.length = 0, TU._ownsTargets && ((0, qU.j)(UU.rt), (0, qU.j)(UU.rst)), UU.depth?._eager || (0, qU.j)(UU.depth);
+            const yU = TU._sceneUBO;
+            (0, PU.h)(TU.engine, (() => yU.destroy())), TU._batchState?._release(TU.engine), TU._batchState = void 0
+          }
+        };
+      return TU
+    }
+
+    function GU(UU, oU) {
+      return oU._sortDistance - UU._sortDistance || UU.renderable.order - oU.renderable.order
+    }
+
+    function YU(UU, oU) {
+      return UU.renderable.order - oU.renderable.order
+    }
+
+    function QU(UU) {
+      let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UU._renderables,
+        yU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        RU = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3],
+        DU = arguments.length > 4 ? arguments[4] : void 0;
+      const VU = UU._config,
+        kU = VU.rt,
+        MU = UU._batchState,
+        ZU = OU(oU, UU.kC._renderableVersion);
+      if (yU) {
+        const oU = (oU, yU) => {
+          oU && (yU || UU._ownsTargets || oU._eager) && (0, qU.g)(oU, UU.engine)
+        };
+        oU(kU), kU._descriptor.samples > 1 && oU(VU.rst), oU(VU.depth, !0)
+      }
+      const {
+        _opaqueBindings: nU,
+        _directBindings: TU,
+        _transparentBindings: hU
+      } = ZU;
+      try {
+        for (const yU of oU) {
+          const oU = yU.bind(UU.engine, UU._targetSignature);
+          ZU._batchState = UU._targetSignature._collectBatches?.(ZU._batchState, oU), yU.isTransparent || yU._transmissive ? hU.push(oU) : yU._direct ? TU.push(oU) : nU.push(oU)
+        }
+        nU.sort(YU), TU.sort(YU), yU && HU(UU, UU.engine, !1)
+      } catch (PU) {
+        throw ZU._batchState?._release(void 0, DU ?? [MU]), PU
+      }
+      return yU && (! function(UU, oU) {
+        const yU = UU._config,
+          qU = UU._colorAttachment;
+        qU.view = oU._colorView, UU._renderPassDescriptor.colorAttachments = oU._colorView ? [qU] : [];
+        const RU = yU.depth ?? oU,
+          DU = RU._depthView;
+        let VU;
+        if (DU) {
+          const UU = RU._descriptor,
+            oU = (yU.depth ? RU._eager : !1 === yU.depthClear) ? "load" : "clear";
+          VU = {
+            view: DU,
+            depthClearValue: UU.depthClearValue ?? 0,
+            depthLoadOp: oU,
+            depthStoreOp: "store"
+          }, UU.dFormat?.includes("stencil") && (VU.stencilClearValue = 0, VU.stencilLoadOp = oU, VU.stencilStoreOp = "store")
+        }
+        UU._renderPassDescriptor.depthStencilAttachment = VU
+      }(UU, kU), UU._updateContext.targetWidth = kU._width, UU._updateContext.targetHeight = kU._height), RU && (Object.assign(UU, ZU), MU?._release(UU.engine, [ZU._batchState])), ZU
+    }
+
+    function AU(UU, oU) {
+      const yU = UU.engine,
+        qU = UU._config,
+        DU = qU.rt,
+        VU = UU.kC,
+        kU = UU._opaqueBindings,
+        MU = UU._ob,
+        ZU = UU._sceneBG;
+      if (function(UU, oU, yU, qU) {
+          const RU = oU?.viewport;
+          if (!RU) return;
+          const DU = Math.floor(RU.x * yU),
+            VU = Math.floor((1 - RU.y - RU.height) * qU),
+            kU = Math.ceil((RU.x + RU.width) * yU) - DU,
+            MU = Math.ceil((1 - RU.y) * qU) - VU;
+          UU.setViewport(DU, VU, kU, MU, 0, 1), UU.setScissorRect(DU, VU, kU, MU)
+        }(oU, qU.cam ?? VU.camera, DU._width, DU._height), oU.setBindGroup(0, ZU), UU._lastVis !== RU.e || !MU.length) {
+        const oU = DU._descriptor,
+          qU = yU._device.createRenderBundleEncoder({
+            colorFormats: oU.format ? [oU.format] : [],
+            depthStencilFormat: UU._targetSignature._depthStencilFormat,
+            sampleCount: oU.samples
+          });
+        qU.setBindGroup(0, ZU), xU(qU, kU, yU), MU[0] = qU.finish(), UU._lastVis = RU.e
+      }
+      let nU = kU.length;
+      return oU.executeBundles(MU), oU.setBindGroup(0, ZU), nU += xU(oU, UU._directBindings, yU), nU += xU(oU, UU._transparentBindings, yU), nU
+    }
+
+    function HU(UU, oU) {
+      let yU = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+      const qU = sU(oU, UU.kC)._buffer;
+      if (qU === UU._lightsUBO) return;
+      const RU = oU._device.createBindGroup({
+        layout: mU(oU),
+        entries: [{
+          binding: 0,
+          resource: {
+            buffer: UU._sceneUBO
+          }
+        }, {
+          binding: 1,
+          resource: {
+            buffer: qU
+          }
+        }]
+      });
+      UU._lightsUBO = qU, UU._sceneBG = RU, yU && (UU._ob = [])
+    }
+
+    function bU(UU, oU) {
+      for (const yU of UU) yU.update?.(oU)
+    }
+
+    function xU(UU, oU, yU) {
+      let qU = null,
+        RU = 0;
+      for (const DU of oU) {
+        const oU = DU.renderable.mesh;
+        oU && !1 === oU.visible || (DU.pipeline !== qU && (UU.setPipeline(DU.pipeline), qU = DU.pipeline), RU += DU.draw(UU, yU))
+      }
+      return RU
+    }
+
+    function NU(UU) {
+      const oU = UU._materialSwapQueue;
+      if (!oU[0] || UU._runtimeBuilds?.w) return;
+      let qU, RU, DU;
+      const VU = UU._renderables;
+      for (const yU of oU) {
+        const oU = yU.material;
+        if (!oU) continue;
+        const kU = yU._runtimeThinBuild;
+        if (kU) {
+          RU = kU(UU, yU, RU);
+          continue
+        }
+        const MU = UU._groups.get(oU._buildGroup),
+          ZU = MU?.r;
+        if (!ZU) {
+          (DU ??= []).push(yU);
+          continue
+        }
+        if (MU._w?.(yU)) {
+          (DU ??= []).push([yU, oU]);
+          continue
+        }
+        const nU = UU._meshDisposables.get(yU);
+        nU && (UU._meshDisposables.delete(yU), (0, PU.h)(UU.surface.engine, (() => nU.forEach((UU => UU())))));
+        const TU = MU.o;
+        let hU;
+        for (let UU = VU.length; UU--;) VU[UU].mesh === yU && (hU = VU.splice(UU, 1)[0]);
+        oU._csmGen = -~oU._csmGen;
+        const pU = ZU(UU, yU);
+        if (TU) {
+          const UU = TU.indexOf(hU);
+          UU < 0 ? TU.push(pU) : TU[UU] = pU
+        }
+        qU = VU.push(pU)
+      }
+      if (qU && (VU.sort(((UU, oU) => UU.order - oU.order)), UU._renderableVersion++, UU._materialEpoch++), oU.length = 0, !DU) return RU;
+      const kU = DU;
+      return yU.e(712).then((() => yU(66892))).then((oU => {
+        let {
+          C: yU
+        } = oU;
+        return yU(UU, kU, RU)
+      }), (oU => {
+        const yU = UU._runtimeBuilds;
+        yU ? yU._x(oU) : console.error(oU)
+      }))
+    }
+    var zU = null;
+
+    function vU(UU, oU) {
+      const yU = UU.engine,
+        RU = {
+          _kind: "kC",
+          surface: UU,
+          clearColor: {
+            r: .2,
+            g: .2,
+            b: .3,
+            a: 1
+          },
+          camera: null,
+          lights: [],
+          meshes: [],
+          animationGroups: [],
+          fog: null,
+          clipPlane: null,
+          shadowGenerators: [],
+          imageProcessing: {
+            exposure: 1,
+            contrast: 1,
+            toneMappingEnabled: !1
+          },
+          _renderables: [],
+          _prePasses: [],
+          _pickSources: [],
+          _uniformUpdaters: [],
+          fixedDeltaMs: 0,
+          _beforeRender: [],
+          _deferredBuilders: [],
+          _groups: new Map,
+          _disposables: [],
+          _meshDisposables: new Map,
+          _materialSwapQueue: [],
+          _renderableVersion: 0,
+          _materialEpoch: 0,
+          _built: !1,
+          _drawCallsPre: 0,
+          _update() {
+            yU.useFloatingOrigin && RU.camera && !RU.camera._useFloatingOrigin && (RU.camera._useFloatingOrigin = !0, RU.camera._viewVer = -1, RU.camera._vpVer = -1);
+            const UU = RU.fixedDeltaMs > 0 ? RU.fixedDeltaMs : yU._currentDelta,
+              oU = yU._currentEncoder;
+            let qU = 0;
+            for (const yU of RU._beforeRender) yU(UU);
+            RU._materialSwapQueue.length && NU(RU);
+            for (const DU of RU._prePasses) qU += DU.execute(oU, yU);
+            for (const DU of RU._uniformUpdaters) DU.update(yU);
+            RU._drawCallsPre = qU
+          },
+          _record: () => RU._frameGraph.execute(),
+          _resize() {
+            RU._frameGraph.build()
+          }
+        },
+        VU = function() {
+          const UU = {
+            _tasks: [],
+            _currentProcessedTask: null,
+            build() {
+              for (let oU = 0; oU < UU._tasks.length; oU++) DU(UU, UU._tasks[oU]);
+              for (const oU of UU._tasks)
+                for (const UU of oU._passes) UU._initialize()
+            },
+            execute() {
+              let oU = 0;
+              for (const yU of UU._tasks)
+                if (!1 !== yU.executionEnabled)
+                  if (yU.execute) oU += yU.execute();
+                  else
+                    for (const UU of yU._passes) oU += UU._execute();
+              return oU
+            },
+            dispose() {
+              for (const oU of UU._tasks) oU.dispose();
+              UU._tasks.length = 0, UU._currentProcessedTask = null
+            }
+          };
+          return UU
+        }();
+      if (RU._frameGraph = VU, !1 !== oU?.defaultRenderTask) {
+        const oU = UU.msaaSamples > 1,
+          DU = oU ? (0, qU.e)({
+            lbl: "scene-color",
+            format: UU.format,
+            dFormat: "depth24plus-stencil8",
+            samples: UU.msaaSamples,
+            size: UU
+          }) : UU.scRT,
+          kU = oU ? void 0 : (0, qU.e)({
+            lbl: "scene-depth",
+            dFormat: "depth24plus-stencil8",
+            samples: 1,
+            size: UU
+          });
+        ! function(UU, oU) {
+          UU._tasks.push(oU)
+        }(VU, JU({
+          name: "kC",
+          rt: DU,
+          rst: oU ? UU.scRT : void 0,
+          depth: kU
+        }, yU, RU))
+      }
+      return RU._disposables.push((() => VU.dispose())), RU
+    }
+    async function tU(UU) {
+      const oU = UU;
+      for (oU._built || (oU._materialSwapQueue.length = 0); oU._deferredBuilders.length;) {
+        const UU = oU._deferredBuilders.splice(0);
+        await Promise.all(UU.map((UU => UU())))
+      }
+      await NU(oU), zU?.get(oU)?.() || (oU._runtimeBuilds?._e(), oU._renderableVersion++, oU._built = !0), await (oU._rebuildHook?.(oU))
+    }
+    var gU = null;
+    async function LU(UU) {
+      const oU = UU,
+        qU = oU.surface;
+      (0, RU.m)(qU, oU) || (await tU(UU), oU._renderables.sort(IU), await Promise.all(oU._frameGraph._tasks.map((UU => UU._preload?.()))), gU && await gU(oU), oU._frameGraph.build(), qU._renderingContexts[0] && (await yU.e(710).then((() => yU(66888)))).configureSwapchainOverlayScene(qU, oU), zU?.get(oU)?.() || (0, RU.o)(qU, oU))
+    }
+    var IU = (UU, oU) => UU.order - oU.order
+  },
+  56148: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => ZU,
+      f: () => nU
+    });
+    var qU = yU(56099),
+      RU = yU(56107),
+      DU = yU(56115),
+      VU = yU(56119),
+      kU = yU(56125),
+      MU = yU(56134);
+
+    function ZU(UU, oU, yU) {
+      let kU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+      (oU < 1 || yU < 1) && (0, qU.c)(676, oU, yU);
+      const ZU = UU._device,
+        nU = kU.mipMaps ?? !1,
+        TU = kU.srgb ? "rgba8unorm-srgb" : "rgba8unorm",
+        hU = nU ? (0, MU.d)(oU, yU) : 1,
+        PU = ZU.createTexture({
+          size: {
+            width: oU,
+            height: yU
+          },
+          format: TU,
+          mipLevelCount: hU,
+          usage: RU.l.TEXTURE_BINDING | RU.l.COPY_DST | RU.l.RENDER_ATTACHMENT
+        }),
+        pU = {
+          addressModeU: kU.addressModeU ?? "clamp-to-edge",
+          addressModeV: kU.addressModeV ?? "clamp-to-edge",
+          minFilter: kU.minFilter ?? "linear",
+          magFilter: kU.magFilter ?? "linear",
+          mipmapFilter: nU ? "linear" : "nearest"
+        },
+        mU = (0, VU.e)(UU, pU),
+        CU = {
+          texture: PU,
+          view: PU.createView(),
+          sampler: mU,
+          width: oU,
+          height: yU
+        };
+      return (0, DU.c)(CU), UU._dlr && UU._dlr.t(CU, {
+        kind: "dynamic",
+        width: oU,
+        height: yU,
+        format: TU,
+        levels: hU,
+        samplerDesc: pU,
+        source: null,
+        flipY: !0,
+        premultipliedAlpha: !1
+      }), CU
+    }
+
+    function nU(UU, oU, yU) {
+      let qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+      const RU = qU.invertY ?? !0,
+        DU = qU.premultiplyAlpha ?? !1;
+      UU._device.queue.copyExternalImageToTexture({
+        source: yU,
+        flipY: RU
+      }, {
+        texture: oU.texture,
+        premultipliedAlpha: DU
+      }, [oU.width, oU.height]);
+      const VU = oU._recoverySource;
+      VU && "dynamic" === VU.kind && (VU.source = yU, VU.flipY = RU, VU.premultipliedAlpha = DU), oU.texture.mipLevelCount > 1 && (0, kU.generateMipmaps)(UU, oU.texture)
     }
   },
-  66327: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => IV
+  56142: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => MU
     });
-    var tV = PV(43189);
-    const pV = "openpbrGeometryInfo",
-      fV = "struct geometryInfoOutParams\n{float NdotV;float NdotVUnclamped;vec3 environmentBrdf;float horizonOcclusion;};struct geometryInfoAnisoOutParams\n{float NdotV;float NdotVUnclamped;vec3 environmentBrdf;float horizonOcclusion;float anisotropy;vec3 anisotropicTangent;vec3 anisotropicBitangent;mat3 TBN;};\n#define pbr_inline\ngeometryInfoOutParams geometryInfo(\nin vec3 normalW,in vec3 viewDirectionW,in float roughness,in vec3 geometricNormalW\n)\n{geometryInfoOutParams outParams;outParams.NdotVUnclamped=dot(normalW,viewDirectionW);outParams.NdotV=absEps(outParams.NdotVUnclamped);\n#if defined(ENVIRONMENTBRDF)\noutParams.environmentBrdf=getBRDFLookup(outParams.NdotV,roughness);\n#else\noutParams.environmentBrdf=vec3(0.0);\n#endif\noutParams.horizonOcclusion=1.0;\n#if defined(ENVIRONMENTBRDF) && !defined(REFLECTIONMAP_SKYBOX)\n#ifdef HORIZONOCCLUSION\n#if defined(GEOMETRY_NORMAL) || defined(GEOMETRY_COAT_NORMAL)\n#ifdef REFLECTIONMAP_3D\noutParams.horizonOcclusion=environmentHorizonOcclusion(-viewDirectionW,normalW,geometricNormalW);\n#endif\n#endif\n#endif\n#endif\nreturn outParams;}\n#define pbr_inline\ngeometryInfoAnisoOutParams geometryInfoAniso(\nin vec3 normalW,in vec3 viewDirectionW,in float roughness,in vec3 geometricNormalW\n,in vec3 vAnisotropy,in mat3 TBN\n)\n{geometryInfoOutParams geoInfo=geometryInfo(normalW,viewDirectionW,roughness,geometricNormalW);geometryInfoAnisoOutParams outParams;outParams.NdotV=geoInfo.NdotV;outParams.NdotVUnclamped=geoInfo.NdotVUnclamped;outParams.environmentBrdf=geoInfo.environmentBrdf;outParams.horizonOcclusion=geoInfo.horizonOcclusion;outParams.anisotropy=vAnisotropy.b;vec3 anisotropyDirection=vec3(vAnisotropy.xy,0.);mat3 anisoTBN=mat3(normalize(TBN[0]),normalize(TBN[1]),normalize(TBN[2]));outParams.anisotropicTangent=normalize(anisoTBN*anisotropyDirection);outParams.anisotropicBitangent=normalize(cross(anisoTBN[2],outParams.anisotropicTangent));outParams.TBN=TBN;return outParams;}";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
+    var qU = yU(56099),
+      RU = yU(56107),
+      DU = yU(56115),
+      VU = yU(56119),
+      kU = yU(56134);
+    async function MU(UU, oU) {
+      let MU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const [ZU, nU] = function(UU) {
+        const oU = UU,
+          yU = [
+            [oU.displayWidth, oU.displayHeight],
+            [oU.videoWidth, oU.videoHeight],
+            [oU.naturalWidth, oU.naturalHeight],
+            [oU.width, oU.height]
+          ];
+        for (const [qU, RU] of yU)
+          if (void 0 !== qU && void 0 !== RU && Number.isInteger(qU) && Number.isInteger(RU) && qU > 0 && RU > 0) return [qU, RU];
+        throw new TypeError("createTexture2DFromExternalImage: source has no supported positive intrinsic dimensions")
+      }(oU), [TU, hU] = function(UU, oU, yU) {
+        if (void 0 === yU) return [UU, oU];
+        if (!Number.isInteger(yU) || yU < 1) throw new TypeError(`createTexture2DFromExternalImage: maxDimension must be a positive integer (got ${yU})`);
+        if (Math.max(UU, oU) <= yU) return [UU, oU];
+        const qU = yU / Math.max(UU, oU);
+        return UU >= oU ? [yU, Math.max(1, Math.round(oU * qU))] : [Math.max(1, Math.round(UU * qU)), yU]
+      }(ZU, nU, MU.maxDimension), PU = MU.mipMaps ?? !0, pU = MU.premultiplyAlpha ?? !1;
+      let mU = oU,
+        CU = null;
+      const wU = {
+        texture: null
+      };
+      try {
+        TU === ZU && hU === nU || (CU = await createImageBitmap(oU, {
+          resizeWidth: TU,
+          resizeHeight: hU,
+          resizeQuality: "high",
+          premultiplyAlpha: pU ? "premultiply" : "none",
+          colorSpaceConversion: "none"
+        }), mU = CU);
+        const KU = UU._device,
+          FU = MU.srgb ? "rgba8unorm-srgb" : "rgba8unorm",
+          eU = PU ? (0, kU.d)(TU, hU) : 1,
+          lU = eU > 1 ? (await Promise.resolve().then((() => yU(56125)))).generateMipmaps : null,
+          sU = {
+            addressModeU: MU.addressModeU ?? "repeat",
+            addressModeV: MU.addressModeV ?? "repeat",
+            minFilter: MU.minFilter ?? "linear",
+            magFilter: MU.magFilter ?? "linear",
+            mipmapFilter: PU ? "linear" : "nearest"
+          };
+        sU.maxAnisotropy = "linear" === sU.minFilter && "linear" === sU.magFilter && "linear" === sU.mipmapFilter ? 4 : 1;
+        const rU = MU.invertY ?? !0,
+          aU = async oU => {
+            let yU;
+            KU.pushErrorScope("validation"), KU.pushErrorScope("out-of-memory");
+            let DU = null;
+            try {
+              const yU = wU.texture = KU.createTexture({
+                size: {
+                  width: TU,
+                  height: hU
+                },
+                format: FU,
+                mipLevelCount: eU,
+                usage: RU.l.TEXTURE_BINDING | RU.l.COPY_DST | RU.l.RENDER_ATTACHMENT
+              });
+              KU.queue.copyExternalImageToTexture({
+                source: oU,
+                flipY: rU
+              }, {
+                texture: yU,
+                premultipliedAlpha: pU
+              }, {
+                width: TU,
+                height: hU
+              }), lU && lU(UU, yU), DU = (0, VU.e)(UU, sU)
+            } catch (PU) {
+              yU = PU
+            }
+            const [kU, MU] = await Promise.all([KU.popErrorScope(), KU.popErrorScope()]);
+            if (yU) throw yU;
+            const ZU = MU ?? kU;
+            if (ZU) throw new Error(`createTexture2DFromExternalImage: GPU upload failed: ${ZU.message}`, {
+              cause: ZU
+            });
+            const nU = wU.texture;
+            return nU && DU || (0, qU.c)(677), {
+              texture: nU,
+              view: nU.createView(),
+              sampler: DU,
+              width: TU,
+              height: hU
+            }
+          }, OU = await (UU._dlr?.x(mU, TU, hU, FU, eU, sU, rU, pU, aU)) ?? await aU(mU);
+        return (0, DU.c)(OU), OU
+      } catch (KU) {
+        throw wU.texture?.destroy(), KU
+      } finally {
+        CU?.close()
+      }
     }
   },
-  66331: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => IV
+  56125: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      generateMipmaps: () => PU,
+      recordMipmaps: () => pU
     });
-    var tV = PV(43189);
-    const pV = "openpbrIblFunctions",
-      fV = "#ifdef REFLECTION\nvec3 sampleIrradiance(\nin vec3 surfaceNormal\n#if defined(NORMAL) && defined(USESPHERICALINVERTEX)\n,in vec3 vEnvironmentIrradianceSH\n#endif\n#if (defined(USESPHERICALFROMREFLECTIONMAP) && (!defined(NORMAL) || !defined(USESPHERICALINVERTEX))) || (defined(USEIRRADIANCEMAP) && defined(REFLECTIONMAP_3D))\n,in mat4 iblMatrix\n#endif\n#ifdef USEIRRADIANCEMAP\n#ifdef REFLECTIONMAP_3D\n,in samplerCube irradianceSampler\n#else\n,in sampler2D irradianceSampler\n#endif\n#ifdef USE_IRRADIANCE_DOMINANT_DIRECTION\n,in vec3 reflectionDominantDirection\n#endif\n#endif\n#ifdef REALTIME_FILTERING\n,in vec2 vReflectionFilteringInfo\n#ifdef IBL_CDF_FILTERING\n,in sampler2D icdfSampler\n#endif\n#endif\n,in vec2 vReflectionInfos\n,in vec3 viewDirectionW\n,in float diffuseRoughness\n,in vec3 surfaceAlbedo\n) {vec3 environmentIrradiance=vec3(0.,0.,0.);\n#if (defined(USESPHERICALFROMREFLECTIONMAP) && (!defined(NORMAL) || !defined(USESPHERICALINVERTEX))) || (defined(USEIRRADIANCEMAP) && defined(REFLECTIONMAP_3D))\nvec3 irradianceVector=(iblMatrix*vec4(surfaceNormal,0)).xyz;vec3 irradianceView=(iblMatrix*vec4(viewDirectionW,0)).xyz;\n#if !defined(USE_IRRADIANCE_DOMINANT_DIRECTION) && !defined(REALTIME_FILTERING)\n#if BASE_DIFFUSE_MODEL != BRDF_DIFFUSE_MODEL_LAMBERT && BASE_DIFFUSE_MODEL != BRDF_DIFFUSE_MODEL_LEGACY\n{float NdotV=max(dot(surfaceNormal,viewDirectionW),0.0);irradianceVector=mix(irradianceVector,irradianceView,(0.5*(1.0-NdotV))*diffuseRoughness);}\n#endif\n#endif\n#ifdef REFLECTIONMAP_OPPOSITEZ\nirradianceVector.z*=-1.0;irradianceView.z*=-1.0;\n#endif\n#ifdef INVERTCUBICMAP\nirradianceVector.y*=-1.0;irradianceView.y*=-1.0;\n#endif\n#endif\n#ifdef USESPHERICALFROMREFLECTIONMAP\n#if defined(NORMAL) && defined(USESPHERICALINVERTEX)\nenvironmentIrradiance=vEnvironmentIrradianceSH;\n#else\n#if defined(REALTIME_FILTERING)\nenvironmentIrradiance=irradiance(reflectionSampler,irradianceVector,vReflectionFilteringInfo,diffuseRoughness,surfaceAlbedo,irradianceView\n#ifdef IBL_CDF_FILTERING\n,icdfSampler\n#endif\n);\n#else\nenvironmentIrradiance=computeEnvironmentIrradiance(irradianceVector);\n#endif\n#endif\n#elif defined(USEIRRADIANCEMAP)\n#ifdef REFLECTIONMAP_3D\nvec4 environmentIrradianceFromTexture=sampleReflection(irradianceSampler,irradianceVector);\n#else\nvec4 environmentIrradianceFromTexture=sampleReflection(irradianceSampler,reflectionCoords);\n#endif\nenvironmentIrradiance=environmentIrradianceFromTexture.rgb;\n#ifdef RGBDREFLECTION\nenvironmentIrradiance.rgb=fromRGBD(environmentIrradianceFromTexture);\n#endif\n#ifdef GAMMAREFLECTION\nenvironmentIrradiance.rgb=toLinearSpace(environmentIrradiance.rgb);\n#endif\n#ifdef USE_IRRADIANCE_DOMINANT_DIRECTION\nvec3 Ls=normalize(reflectionDominantDirection);float NoL=dot(irradianceVector,Ls);float NoV=dot(irradianceVector,irradianceView);vec3 diffuseRoughnessTerm=vec3(1.0);\n#if BASE_DIFFUSE_MODEL==BRDF_DIFFUSE_MODEL_EON\nfloat LoV=dot (Ls,irradianceView);float mag=length(reflectionDominantDirection)*2.0;vec3 clampedAlbedo=clamp(surfaceAlbedo,vec3(0.1),vec3(1.0));diffuseRoughnessTerm=diffuseBRDF_EON(clampedAlbedo,diffuseRoughness,NoL,NoV,LoV)*PI;diffuseRoughnessTerm=diffuseRoughnessTerm/clampedAlbedo;diffuseRoughnessTerm=mix(vec3(1.0),diffuseRoughnessTerm,sqrt(clamp(mag*NoV,0.0,1.0)));\n#elif BASE_DIFFUSE_MODEL==BRDF_DIFFUSE_MODEL_BURLEY\nvec3 H=(irradianceView+Ls)*0.5;float VoH=dot(irradianceView,H);diffuseRoughnessTerm=vec3(diffuseBRDF_Burley(NoL,NoV,VoH,diffuseRoughness)*PI);\n#endif\nenvironmentIrradiance=environmentIrradiance.rgb*diffuseRoughnessTerm;\n#endif\n#endif\nenvironmentIrradiance*=vReflectionInfos.x;return environmentIrradiance;}\n#define pbr_inline\n#ifdef REFLECTIONMAP_3D\nvec3 createReflectionCoords(\n#else\nvec2 createReflectionCoords(\n#endif\nin vec3 vPositionW\n,in vec3 normalW\n)\n{vec3 reflectionVector=computeReflectionCoords(vec4(vPositionW,1.0),normalW);\n#ifdef REFLECTIONMAP_OPPOSITEZ\nreflectionVector.z*=-1.0;\n#endif\n#ifdef REFLECTIONMAP_3D\nvec3 reflectionCoords=reflectionVector;\n#else\nvec2 reflectionCoords=reflectionVector.xy;\n#ifdef REFLECTIONMAP_PROJECTION\nreflectionCoords/=reflectionVector.z;\n#endif\nreflectionCoords.y=1.0-reflectionCoords.y;\n#endif\nreturn reflectionCoords;}\n#define pbr_inline\n#define inline\nvec3 sampleRadiance(\nin float alphaG\n,in vec3 vReflectionMicrosurfaceInfos\n,in vec2 vReflectionInfos\n,in geometryInfoOutParams geoInfo\n#ifdef REFLECTIONMAP_3D\n,in samplerCube reflectionSampler\n,const vec3 reflectionCoords\n#else\n,in sampler2D reflectionSampler\n,const vec2 reflectionCoords\n#endif\n#ifdef REALTIME_FILTERING\n,in vec2 vReflectionFilteringInfo\n#endif\n)\n{vec4 environmentRadiance=vec4(0.,0.,0.,0.);\n#if defined(LODINREFLECTIONALPHA) && !defined(REFLECTIONMAP_SKYBOX)\nfloat reflectionLOD=getLodFromAlphaG(vReflectionMicrosurfaceInfos.x,alphaG,geoInfo.NdotVUnclamped);\n#elif defined(LINEARSPECULARREFLECTION)\nfloat reflectionLOD=getLinearLodFromRoughness(vReflectionMicrosurfaceInfos.x,roughness);\n#else\nfloat reflectionLOD=getLodFromAlphaG(vReflectionMicrosurfaceInfos.x,alphaG);\n#endif\nreflectionLOD=reflectionLOD*vReflectionMicrosurfaceInfos.y+vReflectionMicrosurfaceInfos.z;\n#ifdef REALTIME_FILTERING\nenvironmentRadiance=vec4(radiance(alphaG,reflectionSampler,reflectionCoords,vReflectionFilteringInfo),1.0);\n#else\nenvironmentRadiance=sampleReflectionLod(reflectionSampler,reflectionCoords,reflectionLOD);\n#endif\n#ifdef RGBDREFLECTION\nenvironmentRadiance.rgb=fromRGBD(environmentRadiance);\n#endif\n#ifdef GAMMAREFLECTION\nenvironmentRadiance.rgb=toLinearSpace(environmentRadiance.rgb);\n#endif\nenvironmentRadiance.rgb*=vec3(vReflectionInfos.x);return environmentRadiance.rgb;}\n#if defined(ANISOTROPIC)\n#define pbr_inline\n#define inline\nvec3 sampleRadianceAnisotropic(\nin float alphaG\n,in vec3 vReflectionMicrosurfaceInfos\n,in vec2 vReflectionInfos\n,in geometryInfoAnisoOutParams geoInfo\n,const vec3 normalW\n,const vec3 viewDirectionW\n,const vec3 positionW\n,const vec3 noise\n,bool isRefraction\n,float ior\n#ifdef REFLECTIONMAP_3D\n,in samplerCube reflectionSampler\n#else\n,in sampler2D reflectionSampler\n#endif\n#ifdef REALTIME_FILTERING\n,in vec2 vReflectionFilteringInfo\n#endif\n)\n{vec4 environmentRadiance=vec4(0.,0.,0.,0.);float alphaT=alphaG*sqrt(2.0/(1.0+(1.0-geoInfo.anisotropy)*(1.0-geoInfo.anisotropy)));float alphaB=(1.0-geoInfo.anisotropy)*alphaT;alphaG=alphaB;\n#if defined(LODINREFLECTIONALPHA) && !defined(REFLECTIONMAP_SKYBOX)\nfloat reflectionLOD=getLodFromAlphaG(vReflectionMicrosurfaceInfos.x,alphaG,geoInfo.NdotVUnclamped);\n#elif defined(LINEARSPECULARREFLECTION)\nfloat reflectionLOD=getLinearLodFromRoughness(vReflectionMicrosurfaceInfos.x,roughness);\n#else\nfloat reflectionLOD=getLodFromAlphaG(vReflectionMicrosurfaceInfos.x,alphaG);\n#endif\nreflectionLOD=reflectionLOD*vReflectionMicrosurfaceInfos.y+vReflectionMicrosurfaceInfos.z;\n#ifdef REALTIME_FILTERING\nvec3 view=(reflectionMatrix*vec4(viewDirectionW,0.0)).xyz;vec3 tangent=(reflectionMatrix*vec4(geoInfo.anisotropicTangent,0.0)).xyz;vec3 bitangent=(reflectionMatrix*vec4(geoInfo.anisotropicBitangent,0.0)).xyz;vec3 normal=(reflectionMatrix*vec4(normalW,0.0)).xyz;\n#ifdef REFLECTIONMAP_OPPOSITEZ\nview.z*=-1.0;tangent.z*=-1.0;bitangent.z*=-1.0;normal.z*=-1.0;\n#endif\nenvironmentRadiance=vec4(radianceAnisotropic(alphaT,alphaB,reflectionSampler,view,tangent,bitangent,normal,vReflectionFilteringInfo,noise.xy,isRefraction,ior),1.0);\n#else\nconst int samples=16;vec4 radianceSample=vec4(0.0);float sample_weight=0.0;float total_weight=0.0;float step=1.0/float(max(samples-1,1));for (int i=0; i<samples; ++i) {float t=mix(-1.0,1.0,float(i)*step);t+=step*2.0*noise.x;sample_weight=max(1.0-abs(t),0.001);sample_weight*=sample_weight;t*=min(4.0*alphaT*geoInfo.anisotropy,1.0);vec3 bentNormal;if (t<0.0) {float blend=t+1.0;bentNormal=normalize(mix(-geoInfo.anisotropicTangent,normalW,blend));} else if (t>0.0) {float blend=t;bentNormal=normalize(mix(normalW,geoInfo.anisotropicTangent,blend));} else {bentNormal=normalW;}\n#ifdef REFLECTIONMAP_3D\nvec3 reflectionCoords;if (isRefraction) {reflectionCoords=double_refract(-viewDirectionW,bentNormal,ior);} else {reflectionCoords=reflect(-viewDirectionW,bentNormal);}\nreflectionCoords=vec3(reflectionMatrix*vec4(reflectionCoords,0));\n#ifdef REFLECTIONMAP_OPPOSITEZ\nreflectionCoords.z*=-1.0;\n#endif\n#else\nvec3 sampleDirection;if (isRefraction) {sampleDirection=double_refract(-viewDirectionW,bentNormal,ior);} else {sampleDirection=reflect(-viewDirectionW,bentNormal);}\nvec3 originalViewDirectionW=normalize(vEyePosition.xyz-positionW);vec3 mappingNormalCandidate=originalViewDirectionW+sampleDirection;vec3 mappingNormal;if (dot(mappingNormalCandidate,mappingNormalCandidate)>Epsilon) {mappingNormal=normalize(mappingNormalCandidate);} else {vec3 perpendicularAxis=abs(originalViewDirectionW.x)<0.9 ? vec3(1.0,0.0,0.0) : vec3(0.0,1.0,0.0);mappingNormal=normalize(cross(originalViewDirectionW,perpendicularAxis));}\nvec2 reflectionCoords=createReflectionCoords(positionW,mappingNormal);\n#endif\nradianceSample=sampleReflectionLod(reflectionSampler,reflectionCoords,reflectionLOD);\n#ifdef RGBDREFLECTION\nenvironmentRadiance.rgb+=sample_weight*fromRGBD(radianceSample);\n#elif defined(GAMMAREFLECTION)\nenvironmentRadiance.rgb+=sample_weight*toLinearSpace(radianceSample.rgb);\n#else\nenvironmentRadiance.rgb+=sample_weight*radianceSample.rgb;\n#endif\ntotal_weight+=sample_weight;}\nenvironmentRadiance=vec4(environmentRadiance.xyz/float(total_weight),1.0);\n#endif\nenvironmentRadiance.rgb*=vec3(vReflectionInfos.x);return environmentRadiance.rgb;}\n#endif\n#endif\n#if defined(ENVIRONMENTBRDF)\n#define pbr_inline\nfloat computeDielectricIblFresnel(in ReflectanceParams reflectance,in vec3 environmentBrdf)\n{float dielectricIblFresnel=getReflectanceFromBRDFLookup(vec3(reflectance.F0),vec3(reflectance.F90),environmentBrdf).r;float dielectricECF=1.0+reflectance.F0*(1.0/environmentBrdf.y-1.0);return clamp(dielectricIblFresnel*dielectricECF,0.0,1.0);}\n#define pbr_inline\nvec3 computeConductorIblFresnel(in ReflectanceParams reflectance,in vec3 environmentBrdf)\n{\n#if (CONDUCTOR_SPECULAR_MODEL==CONDUCTOR_SPECULAR_MODEL_OPENPBR) && defined(ENVIRONMENTBRDF)\nvec3 openPBRBrdf=vec3(environmentBrdf.xy,environmentBrdf.z/BRDF_Z_SCALE);vec3 b =getF82B(reflectance.coloredF0,reflectance.coloredF90);vec3 E_F82=getF82DirectionalAlbedo(reflectance.coloredF0,vec3(1.0),b,openPBRBrdf);vec3 F_avg=getF82AverageFresnel(reflectance.coloredF0,b);vec3 ECF =vec3(1.0)+F_avg*(vec3(1.0)/openPBRBrdf.y-vec3(1.0));return clamp(E_F82*ECF,vec3(0.0),vec3(1.0));\n#else\nreturn getReflectanceFromBRDFLookup(reflectance.coloredF0,reflectance.coloredF90,environmentBrdf);\n#endif\n}\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
+    var qU = yU(56107),
+      RU = yU(56119),
+      DU = {
+        magFilter: "linear",
+        minFilter: "linear"
+      };
+    var VU = "@group(0)@binding(0)var t:texture_2d<f32>;@group(0)@binding(1)var s:sampler;struct V{@builtin(position)p:vec4f,@location(0)u:vec2f};@vertex fn vs(@builtin(vertex_index)i:u32)->V{let p=array<vec2f,3>(vec2f(-1,-1),vec2f(3,-1),vec2f(-1,3))[i];return V(vec4f(p,0,1),p*vec2f(.5,-.5)+.5);}@fragment fn fs(v:V)->@location(0)vec4f{return textureSample(t,s,v.u);}",
+      kU = null,
+      MU = null,
+      ZU = null,
+      nU = null,
+      TU = null;
+
+    function hU(UU) {
+      const oU = UU._device;
+      oU !== TU && (kU?.clear(), kU = null, MU = null, ZU = null, nU = null, TU = null, TU = oU), MU ??= oU.createShaderModule({
+        code: VU
+      }), ZU ??= function(UU) {
+        return (0, RU.e)(UU, DU)
+      }(UU), nU ??= oU.createBindGroupLayout({
+        entries: [{
+          binding: 0,
+          visibility: qU.h.FRAGMENT,
+          texture: {
+            sampleType: "float"
+          }
+        }, {
+          binding: 1,
+          visibility: qU.h.FRAGMENT,
+          sampler: {}
+        }]
+      })
+    }
+
+    function PU(UU, oU, yU) {
+      const qU = UU._device,
+        RU = qU.createCommandEncoder();
+      pU(UU, oU, RU, yU), qU.queue.submit([RU.finish()])
+    }
+
+    function pU(UU, oU, yU, qU) {
+      if (oU.mipLevelCount <= 1) return;
+      const RU = UU._device,
+        DU = function(UU, oU) {
+          const yU = UU._device;
+          hU(UU), kU ??= new Map;
+          let qU = kU.get(oU);
+          return qU || (qU = yU.createRenderPipeline({
+            layout: yU.createPipelineLayout({
+              bindGroupLayouts: [nU]
+            }),
+            vertex: {
+              module: MU,
+              entryPoint: "vs"
+            },
+            fragment: {
+              module: MU,
+              entryPoint: "fs",
+              targets: [{
+                format: oU
+              }]
+            },
+            primitive: {
+              topology: "triangle-list"
+            }
+          }), kU.set(oU, qU)), qU
+        }(UU, oU.format),
+        VU = null != qU ? {
+          dimension: "2d",
+          baseArrayLayer: qU,
+          arrayLayerCount: 1
+        } : {};
+      for (let kU = 1; kU < oU.mipLevelCount; kU++) {
+        const UU = oU.createView({
+            baseMipLevel: kU - 1,
+            mipLevelCount: 1,
+            ...VU
+          }),
+          qU = oU.createView({
+            baseMipLevel: kU,
+            mipLevelCount: 1,
+            ...VU
+          }),
+          MU = RU.createBindGroup({
+            layout: nU,
+            entries: [{
+              binding: 0,
+              resource: UU
+            }, {
+              binding: 1,
+              resource: ZU
+            }]
+          }),
+          TU = yU.beginRenderPass({
+            colorAttachments: [{
+              view: qU,
+              loadOp: "clear",
+              storeOp: "store",
+              clearValue: {
+                r: 0,
+                g: 0,
+                b: 0,
+                a: 0
+              }
+            }]
+          });
+        TU.setPipeline(DU), TU.setBindGroup(0, MU), TU.draw(3), TU.end()
+      }
     }
   },
-  66341: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => IV
-    });
-    var tV = PV(43189);
-    const pV = "openpbrSubsurfaceLayerData",
-      fV = "float subsurface_weight=vSubsurfaceWeight;vec3 subsurface_color=vSubsurfaceColor.rgb;float subsurface_radius=vSubsurfaceRadius;vec3 subsurface_radius_scale=vSubsurfaceRadiusScale;float subsurface_scatter_anisotropy=clamp(vSubsurfaceScatterAnisotropy,-0.9999,0.9999);\n#ifdef SUBSURFACE_WEIGHT\nvec4 subsurfaceWeightFromTexture=TEXRD(subsurfaceWeightSampler,vSubsurfaceWeightUV+uvOffset);\n#endif\n#ifdef SUBSURFACE_COLOR\nvec4 subsurfaceColorFromTexture=TEXRD(subsurfaceColorSampler,vSubsurfaceColorUV+uvOffset);\n#endif\n#ifdef SUBSURFACE_RADIUS_SCALE\nvec4 subsurfaceRadiusScaleFromTexture=TEXRD(subsurfaceRadiusScaleSampler,vSubsurfaceRadiusScaleUV+uvOffset);\n#endif\n#ifdef SUBSURFACE_WEIGHT\n#ifdef SUBSURFACE_WEIGHT_FROM_TEXTURE_ALPHA\nsubsurface_weight*=subsurfaceWeightFromTexture.a;\n#else\nsubsurface_weight*=subsurfaceWeightFromTexture.r;\n#endif\n#endif\n#ifdef SUBSURFACE_COLOR\n#ifdef SUBSURFACE_COLOR_GAMMA\nsubsurface_color*=toLinearSpace(subsurfaceColorFromTexture.rgb);\n#else\nsubsurface_color*=subsurfaceColorFromTexture.rgb;\n#endif\nsubsurface_color*=vSubsurfaceColorInfos.y;\n#endif\n#ifdef SUBSURFACE_RADIUS_SCALE\nsubsurface_radius_scale*=subsurfaceRadiusScaleFromTexture.rgb;\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
+  56134: (UU, oU, yU) => {
+    function qU(UU, oU) {
+      return Math.floor(Math.log2(Math.max(UU, oU))) + 1
     }
+    yU.d(oU, {
+      d: () => qU
+    })
   },
-  66334: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => IV
+  56092: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => ZU,
+      g: () => nU
     });
-    var tV = PV(43189);
-    const pV = "openpbrTransmissionLayerData",
-      fV = "float transmission_weight=vTransmissionWeight;vec3 transmission_color=vTransmissionColor.rgb;float transmission_depth=vTransmissionDepth;vec3 transmission_scatter=vTransmissionScatter.rgb;float transmission_scatter_anisotropy=clamp(vTransmissionScatterAnisotropy,-0.9999,0.9999);float transmission_dispersion_scale=vTransmissionDispersionScale;float transmission_dispersion_abbe_number=vTransmissionDispersionAbbeNumber;\n#ifdef TRANSMISSION_WEIGHT\nvec4 transmissionWeightFromTexture=TEXRD(transmissionWeightSampler,vTransmissionWeightUV+uvOffset);\n#endif\n#ifdef TRANSMISSION_COLOR\nvec4 transmissionColorFromTexture=TEXRD(transmissionColorSampler,vTransmissionColorUV+uvOffset);\n#endif\n#ifdef TRANSMISSION_DEPTH\nvec4 transmissionDepthFromTexture=TEXRD(transmissionDepthSampler,vTransmissionDepthUV+uvOffset);\n#endif\n#ifdef TRANSMISSION_SCATTER\nvec4 transmissionScatterFromTexture=TEXRD(transmissionScatterSampler,vTransmissionScatterUV+uvOffset);\n#endif\n#ifdef TRANSMISSION_DISPERSION_SCALE\nvec4 transmissionDispersionScaleFromTexture=TEXRD(transmissionDispersionScaleSampler,vTransmissionDispersionScaleUV+uvOffset);\n#endif\n#ifdef TRANSMISSION_WEIGHT\ntransmission_weight*=transmissionWeightFromTexture.r;\n#endif\n#ifdef TRANSMISSION_COLOR\n#ifdef TRANSMISSION_COLOR_GAMMA\ntransmission_color*=toLinearSpace(transmissionColorFromTexture.rgb);\n#else\ntransmission_color*=transmissionColorFromTexture.rgb;\n#endif\ntransmission_color*=vTransmissionColorInfos.y;\n#endif\n#ifdef TRANSMISSION_DEPTH\ntransmission_depth*=transmissionDepthFromTexture.r;\n#endif\n#ifdef TRANSMISSION_SCATTER\ntransmission_scatter*=transmissionScatterFromTexture.rgb;\n#endif\n#ifdef TRANSMISSION_DISPERSION_SCALE\ntransmission_dispersion_scale*=transmissionDispersionScaleFromTexture.r;\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
+    var qU = yU(56099),
+      RU = yU(56107),
+      DU = yU(56115),
+      VU = yU(56119),
+      kU = yU(56125),
+      MU = yU(56134);
+
+    function ZU(UU, oU, yU, kU) {
+      let ZU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+      (oU < 1 || yU < 1 || kU < 1) && (0, qU.c)(722, oU, yU, kU);
+      const nU = UU._device,
+        TU = ZU.mipMaps ?? !0,
+        hU = ZU.srgb ? "rgba8unorm-srgb" : "rgba8unorm",
+        PU = nU.createTexture({
+          size: {
+            width: oU,
+            height: yU,
+            depthOrArrayLayers: kU
+          },
+          dimension: "2d",
+          format: hU,
+          mipLevelCount: TU ? (0, MU.d)(oU, yU) : 1,
+          usage: RU.l.TEXTURE_BINDING | RU.l.COPY_DST | RU.l.RENDER_ATTACHMENT
+        }),
+        pU = (0, VU.e)(UU, {
+          addressModeU: ZU.addressModeU ?? "repeat",
+          addressModeV: ZU.addressModeV ?? "repeat",
+          minFilter: ZU.minFilter ?? "linear",
+          magFilter: ZU.magFilter ?? "linear",
+          mipmapFilter: TU ? "linear" : "nearest"
+        }),
+        mU = {
+          texture: PU,
+          view: PU.createView({
+            dimension: "2d-array"
+          }),
+          sampler: pU,
+          width: oU,
+          height: yU,
+          layers: kU
+        };
+      return (0, DU.c)(mU), mU
     }
-  },
-  66118: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => IV
-    });
-    var tV = PV(43189);
-    const pV = "pbrBRDFFunctions",
-      fV = "#define FRESNEL_MAXIMUM_ON_ROUGH 0.25\n#define BRDF_DIFFUSE_MODEL_EON 0\n#define BRDF_DIFFUSE_MODEL_BURLEY 1\n#define BRDF_DIFFUSE_MODEL_LAMBERT 2\n#define BRDF_DIFFUSE_MODEL_LEGACY 3\n#define DIELECTRIC_SPECULAR_MODEL_GLTF 0\n#define DIELECTRIC_SPECULAR_MODEL_OPENPBR 1\n#define CONDUCTOR_SPECULAR_MODEL_GLTF 0\n#define CONDUCTOR_SPECULAR_MODEL_OPENPBR 1\n#if !defined(PBR_VERTEX_SHADER) && !defined(OPENPBR_VERTEX_SHADER)\n#ifdef MS_BRDF_ENERGY_CONSERVATION\nvec3 getEnergyConservationFactor(const vec3 specularEnvironmentR0,const vec3 environmentBrdf) {return 1.0+specularEnvironmentR0*(1.0/environmentBrdf.y-1.0);}\n#endif\n#if CONDUCTOR_SPECULAR_MODEL==CONDUCTOR_SPECULAR_MODEL_OPENPBR\n#define F82_COS_THETA_MAX 0.142857143\n#define F82_ONE_MINUS_CTM_POW5 0.462664366 \n#define F82_ONE_MINUS_CTM_POW6 0.396569457 \n#define F82_B_DENOMINATOR_RECIP 17.6512785 \n#define BRDF_Z_SCALE 16.0\nvec3 getF82Specular(float NdotV,vec3 F0,vec3 edgeTint,float roughness) {vec3 white_minus_F0=vec3(1.0)-F0;vec3 b=(F0+white_minus_F0*F82_ONE_MINUS_CTM_POW5)*(vec3(1.0)-edgeTint)*F82_B_DENOMINATOR_RECIP;float cos_theta=max(roughness,NdotV);float one_minus_cos_theta=1.0-cos_theta;vec3 offset_from_F0=(white_minus_F0-b*cos_theta*one_minus_cos_theta)*pow(one_minus_cos_theta,5.0);return clamp(F0+offset_from_F0,0.0,1.0);}\nvec3 getF82B(vec3 F0,vec3 edgeTint) {return (F0+(vec3(1.0)-F0)*F82_ONE_MINUS_CTM_POW5)*(vec3(1.0)-edgeTint)*F82_B_DENOMINATOR_RECIP;}\nvec3 getF82DirectionalAlbedo(vec3 F0,vec3 F90,vec3 b,vec3 environmentBrdf) {return (F90-F0)*environmentBrdf.x+F0*environmentBrdf.y-b*environmentBrdf.z;}\nvec3 getF82AverageFresnel(vec3 F0,vec3 b) {return F0+(vec3(1.0)-F0)/21.0-b/126.0;}\n#endif\n#ifdef FUZZENVIRONMENTBRDF\nvec3 getFuzzBRDFLookup(float NdotV,float perceptualRoughness) {vec2 UV=vec2(perceptualRoughness,NdotV);vec4 brdfLookup=texture2D(environmentFuzzBrdfSampler,UV);const vec2 RiRange=vec2(0.0,0.75);const vec2 ARange =vec2(0.005,0.88);const vec2 BRange =vec2(-0.18,0.002);brdfLookup.r=mix(ARange.x, ARange.y, brdfLookup.r);brdfLookup.g=mix(BRange.x, BRange.y, brdfLookup.g);brdfLookup.b=mix(RiRange.x,RiRange.y,brdfLookup.b);return brdfLookup.rgb;}\n#endif\n#ifdef ENVIRONMENTBRDF\nvec3 getBRDFLookup(float NdotV,float perceptualRoughness) {vec2 UV=vec2(NdotV,perceptualRoughness);vec4 brdfLookup=texture2D(environmentBrdfSampler,UV);\n#ifdef ENVIRONMENTBRDF_RGBD\nbrdfLookup.rgb=fromRGBD(brdfLookup.rgba);\n#endif\nreturn brdfLookup.rgb;}\nvec3 getReflectanceFromBRDFLookup(const vec3 specularEnvironmentR0,const vec3 specularEnvironmentR90,const vec3 environmentBrdf) {\n#ifdef BRDF_V_HEIGHT_CORRELATED\nvec3 reflectance=(specularEnvironmentR90-specularEnvironmentR0)*environmentBrdf.x+specularEnvironmentR0*environmentBrdf.y;\n#else\nvec3 reflectance=specularEnvironmentR0*environmentBrdf.x+specularEnvironmentR90*environmentBrdf.y;\n#endif\nreturn reflectance;}\nvec3 getReflectanceFromBRDFLookup(const vec3 specularEnvironmentR0,const vec3 environmentBrdf) {\n#ifdef BRDF_V_HEIGHT_CORRELATED\nvec3 reflectance=mix(environmentBrdf.xxx,environmentBrdf.yyy,specularEnvironmentR0);\n#else\nvec3 reflectance=specularEnvironmentR0*environmentBrdf.x+environmentBrdf.y;\n#endif\nreturn reflectance;}\n#endif\n/* NOT USED\n#if defined(SHEEN) && defined(SHEEN_SOFTER)\nfloat getBRDFLookupCharlieSheen(float NdotV,float perceptualRoughness)\n{float c=1.0-NdotV;float c3=c*c*c;return 0.65584461*c3+1.0/(4.16526551+exp(-7.97291361*perceptualRoughness+6.33516894));}\n#endif\n*/\n#if !defined(ENVIRONMENTBRDF) || defined(REFLECTIONMAP_SKYBOX) || defined(ALPHAFRESNEL)\nvec3 getReflectanceFromAnalyticalBRDFLookup_Jones(float VdotN,vec3 reflectance0,vec3 reflectance90,float smoothness)\n{float weight=mix(FRESNEL_MAXIMUM_ON_ROUGH,1.0,smoothness);return reflectance0+weight*(reflectance90-reflectance0)*pow5(saturate(1.0-VdotN));}\n#endif\n#if defined(SHEEN) && defined(ENVIRONMENTBRDF)\n/**\n* The sheen BRDF not containing F can be easily stored in the blue channel of the BRDF texture.\n* The blue channel contains DCharlie*VAshikhmin*NdotL as a lokkup table\n*/\nvec3 getSheenReflectanceFromBRDFLookup(const vec3 reflectance0,const vec3 environmentBrdf) {vec3 sheenEnvironmentReflectance=reflectance0*environmentBrdf.b;return sheenEnvironmentReflectance;}\n#endif\nvec3 fresnelSchlickGGX(float VdotH,vec3 reflectance0,vec3 reflectance90)\n{return reflectance0+(reflectance90-reflectance0)*pow5(1.0-VdotH);}\nfloat fresnelSchlickGGX(float VdotH,float reflectance0,float reflectance90)\n{return reflectance0+(reflectance90-reflectance0)*pow5(1.0-VdotH);}\n#ifdef CLEARCOAT\nvec3 getR0RemappedForClearCoat(vec3 f0) {\n#ifdef CLEARCOAT_DEFAULTIOR\n#ifdef MOBILE\nreturn saturate(f0*(f0*0.526868+0.529324)-0.0482256);\n#else\nreturn saturate(f0*(f0*(0.941892-0.263008*f0)+0.346479)-0.0285998);\n#endif\n#else\nvec3 s=sqrt(f0);vec3 t=(vClearCoatRefractionParams.z+vClearCoatRefractionParams.w*s)/(vClearCoatRefractionParams.w+vClearCoatRefractionParams.z*s);return square(t);\n#endif\n}\n#endif\n#ifdef IRIDESCENCE\nconst mat3 XYZ_TO_REC709=mat3(\n3.2404542,-0.9692660, 0.0556434,\n-1.5371385, 1.8760108,-0.2040259,\n-0.4985314, 0.0415560, 1.0572252\n);vec3 getIORTfromAirToSurfaceR0(vec3 f0) {vec3 sqrtF0=sqrt(f0);return (1.+sqrtF0)/(1.-sqrtF0);}\nvec3 getR0fromIORs(vec3 iorT,float iorI) {return square((iorT-vec3(iorI))/(iorT+vec3(iorI)));}\nfloat getR0fromIORs(float iorT,float iorI) {return square((iorT-iorI)/(iorT+iorI));}\nvec3 evalSensitivity(float opd,vec3 shift) {float phase=2.0*PI*opd*1.0e-9;const vec3 val=vec3(5.4856e-13,4.4201e-13,5.2481e-13);const vec3 pos=vec3(1.6810e+06,1.7953e+06,2.2084e+06);const vec3 var=vec3(4.3278e+09,9.3046e+09,6.6121e+09);vec3 xyz=val*sqrt(2.0*PI*var)*cos(pos*phase+shift)*exp(-square(phase)*var);xyz.x+=9.7470e-14*sqrt(2.0*PI*4.5282e+09)*cos(2.2399e+06*phase+shift[0])*exp(-4.5282e+09*square(phase));xyz/=1.0685e-7;vec3 srgb=XYZ_TO_REC709*xyz;return srgb;}\nvec3 evalIridescence(float outsideIOR,float eta2,float cosTheta1,float thinFilmThickness,vec3 baseF0) {vec3 I=vec3(1.0);float iridescenceIOR=mix(outsideIOR,eta2,smoothstep(0.0,0.03,thinFilmThickness));float sinTheta2Sq=square(outsideIOR/iridescenceIOR)*(1.0-square(cosTheta1));float cosTheta2Sq=1.0-sinTheta2Sq;if (cosTheta2Sq<0.0) {return I;}\nfloat cosTheta2=sqrt(cosTheta2Sq);float R0=getR0fromIORs(iridescenceIOR,outsideIOR);float R12=fresnelSchlickGGX(cosTheta1,R0,1.);float R21=R12;float T121=1.0-R12;float phi12=0.0;if (iridescenceIOR<outsideIOR) phi12=PI;float phi21=PI-phi12;vec3 baseIOR=getIORTfromAirToSurfaceR0(clamp(baseF0,0.0,0.9999)); \nvec3 R1=getR0fromIORs(baseIOR,iridescenceIOR);float maxR1=max(R1.r,max(R1.g,R1.b));if (maxR1<1e-6) {return max(vec3(R12),vec3(0.0));}\nvec3 R23=fresnelSchlickGGX(cosTheta2,R1,vec3(1.));vec3 phi23=vec3(0.0);if (baseIOR[0]<iridescenceIOR) phi23[0]=PI;if (baseIOR[1]<iridescenceIOR) phi23[1]=PI;if (baseIOR[2]<iridescenceIOR) phi23[2]=PI;float opd=2.0*iridescenceIOR*thinFilmThickness*cosTheta2;vec3 phi=vec3(phi21)+phi23;vec3 R123=clamp(R12*R23,1e-5,0.9999);vec3 r123=sqrt(R123);vec3 Rs=square(T121)*R23/(vec3(1.0)-R123);vec3 C0=R12+Rs;I=C0;vec3 Cm=Rs-T121;for (int m=1; m<=2; ++m)\n{Cm*=r123;vec3 Sm=2.0*evalSensitivity(float(m)*opd,float(m)*phi);I+=Cm*Sm;}\nreturn max(I,vec3(0.0));}\n#endif\nfloat normalDistributionFunction_TrowbridgeReitzGGX(float NdotH,float alphaG)\n{float a2=square(alphaG);float d=NdotH*NdotH*(a2-1.0)+1.0;return a2/(PI*d*d);}\n#ifdef SHEEN\nfloat normalDistributionFunction_CharlieSheen(float NdotH,float alphaG)\n{float invR=1./alphaG;float cos2h=NdotH*NdotH;float sin2h=1.-cos2h;return (2.+invR)*pow(sin2h,invR*.5)/(2.*PI);}\n#endif\n#ifdef ANISOTROPIC\nfloat normalDistributionFunction_BurleyGGX_Anisotropic(float NdotH,float TdotH,float BdotH,const vec2 alphaTB) {float a2=alphaTB.x*alphaTB.y;vec3 v=vec3(alphaTB.y*TdotH,alphaTB.x *BdotH,a2*NdotH);float v2=dot(v,v);float w2=a2/v2;return a2*w2*w2*RECIPROCAL_PI;}\n#endif\n#ifdef BRDF_V_HEIGHT_CORRELATED\nfloat smithVisibility_GGXCorrelated(float NdotL,float NdotV,float alphaG) {\n#ifdef MOBILE\nfloat GGXV=NdotL*(NdotV*(1.0-alphaG)+alphaG);float GGXL=NdotV*(NdotL*(1.0-alphaG)+alphaG);return 0.5/(GGXV+GGXL);\n#else\nfloat a2=alphaG*alphaG;float GGXV=NdotL*sqrt(NdotV*(NdotV-a2*NdotV)+a2);float GGXL=NdotV*sqrt(NdotL*(NdotL-a2*NdotL)+a2);return 0.5/(GGXV+GGXL);\n#endif\n}\n#else\nfloat smithVisibilityG1_TrowbridgeReitzGGXFast(float dot,float alphaG)\n{\n#ifdef MOBILE\nreturn 1.0/(dot+alphaG+(1.0-alphaG)*dot ));\n#else\nfloat alphaSquared=alphaG*alphaG;return 1.0/(dot+sqrt(alphaSquared+(1.0-alphaSquared)*dot*dot));\n#endif\n}\nfloat smithVisibility_TrowbridgeReitzGGXFast(float NdotL,float NdotV,float alphaG)\n{float visibility=smithVisibilityG1_TrowbridgeReitzGGXFast(NdotL,alphaG)*smithVisibilityG1_TrowbridgeReitzGGXFast(NdotV,alphaG);return visibility;}\n#endif\n#ifdef ANISOTROPIC\nfloat smithVisibility_GGXCorrelated_Anisotropic(float NdotL,float NdotV,float TdotV,float BdotV,float TdotL,float BdotL,const vec2 alphaTB) {float lambdaV=NdotL*length(vec3(alphaTB.x*TdotV,alphaTB.y*BdotV,NdotV));float lambdaL=NdotV*length(vec3(alphaTB.x*TdotL,alphaTB.y*BdotL,NdotL));float v=0.5/(lambdaV+lambdaL);return v;}\n#endif\n#ifdef CLEARCOAT\nfloat visibility_Kelemen(float VdotH) {return 0.25/(VdotH*VdotH); }\n#endif\n#ifdef SHEEN\nfloat visibility_Ashikhmin(float NdotL,float NdotV)\n{return 1./(4.*(NdotL+NdotV-NdotL*NdotV));}\n/* NOT USED\n#ifdef SHEEN_SOFTER\nfloat l(float x,float alphaG)\n{float oneMinusAlphaSq=(1.0-alphaG)*(1.0-alphaG);float a=mix(21.5473,25.3245,oneMinusAlphaSq);float b=mix(3.82987,3.32435,oneMinusAlphaSq);float c=mix(0.19823,0.16801,oneMinusAlphaSq);float d=mix(-1.97760,-1.27393,oneMinusAlphaSq);float e=mix(-4.32054,-4.85967,oneMinusAlphaSq);return a/(1.0+b*pow(x,c))+d*x+e;}\nfloat lambdaSheen(float cosTheta,float alphaG)\n{return abs(cosTheta)<0.5 ? exp(l(cosTheta,alphaG)) : exp(2.0*l(0.5,alphaG)-l(1.0-cosTheta,alphaG));}\nfloat visibility_CharlieSheen(float NdotL,float NdotV,float alphaG)\n{float G=1.0/(1.0+lambdaSheen(NdotV,alphaG)+lambdaSheen(NdotL,alphaG));return G/(4.0*NdotV*NdotL);}\n#endif\n*/\n#endif\nfloat diffuseBRDF_Burley(float NdotL,float NdotV,float VdotH,float roughness) {float diffuseFresnelNV=pow5(saturateEps(1.0-NdotL));float diffuseFresnelNL=pow5(saturateEps(1.0-NdotV));float diffuseFresnel90=0.5+2.0*VdotH*VdotH*roughness;float fresnel =\n(1.0+(diffuseFresnel90-1.0)*diffuseFresnelNL) *\n(1.0+(diffuseFresnel90-1.0)*diffuseFresnelNV);return fresnel/PI;}\nconst float constant1_FON=0.5-2.0/(3.0*PI);const float constant2_FON=2.0/3.0-28.0/(15.0*PI);float E_FON_approx(float mu,float roughness)\n{float sigma=roughness; \nfloat mucomp=1.0-mu;float mucomp2=mucomp*mucomp;const mat2 Gcoeffs=mat2(0.0571085289,-0.332181442,\n0.491881867,0.0714429953);float GoverPi=dot(Gcoeffs*vec2(mucomp,mucomp2),vec2(1.0,mucomp2));return (1.0+sigma*GoverPi)/(1.0+constant1_FON*sigma);}\nvec3 diffuseBRDF_EON(vec3 albedo,float roughness,float NdotL,float NdotV,float LdotV)\n{vec3 rho=albedo;float sigma=roughness; \nfloat mu_i=NdotL; \nfloat mu_o=NdotV; \nfloat s=LdotV-mu_i*mu_o; \nfloat sovertF=s>0.0 ? s/max(mu_i,mu_o) : s; \nfloat AF=1.0/(1.0+constant1_FON*sigma); \nvec3 f_ss=(rho*RECIPROCAL_PI)*AF*(1.0+sigma*sovertF); \nfloat EFo=E_FON_approx(mu_o,sigma); \nfloat EFi=E_FON_approx(mu_i,sigma); \nfloat avgEF=AF*(1.0+constant2_FON*sigma); \nvec3 rho_ms=(rho*rho)*avgEF/(vec3(1.0)-rho*(1.0-avgEF));const float eps=1.0e-7;vec3 f_ms=(rho_ms*RECIPROCAL_PI)*max(eps,1.0-EFo) \n* max(eps,1.0-EFi)\n/ max(eps,1.0-avgEF);return (f_ss+f_ms);}\n#ifdef SS_TRANSLUCENCY\nvec3 transmittanceBRDF_Burley(const vec3 tintColor,const vec3 diffusionDistance,float thickness) {vec3 S=1./maxEps(diffusionDistance);vec3 temp=exp((-0.333333333*thickness)*S);return tintColor.rgb*0.25*(temp*temp*temp+3.0*temp);}\nfloat computeWrappedDiffuseNdotL(float NdotL,float w) {float t=1.0+w;float invt2=1.0/square(t);return saturate((NdotL+w)*invt2);}\n#endif\n#endif \n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
-    }
-  },
-  66151: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => IV
-    });
-    var tV = PV(43189);
-    const pV = "pbrFragmentReflectionDeclaration",
-      fV = "#ifdef REFLECTION\n#ifdef REFLECTIONMAP_3D\n#define sampleReflection(s,c) textureCube(s,c)\nuniform samplerCube reflectionSampler;\n#ifdef LODBASEDMICROSFURACE\n#define sampleReflectionLod(s,c,l) textureCubeLodEXT(s,c,l)\n#else\nuniform samplerCube reflectionSamplerLow;uniform samplerCube reflectionSamplerHigh;\n#endif\n#ifdef USEIRRADIANCEMAP\nuniform samplerCube irradianceSampler;\n#endif\n#else\n#define sampleReflection(s,c) texture2D(s,c)\nuniform sampler2D reflectionSampler;\n#ifdef LODBASEDMICROSFURACE\n#define sampleReflectionLod(s,c,l) texture2DLodEXT(s,c,l)\n#else\nuniform sampler2D reflectionSamplerLow;uniform sampler2D reflectionSamplerHigh;\n#endif\n#ifdef USEIRRADIANCEMAP\nuniform sampler2D irradianceSampler;\n#endif\n#endif\n#ifdef REFLECTIONMAP_SKYBOX\nvarying vec3 vPositionUVW;\n#else\n#if defined(REFLECTIONMAP_EQUIRECTANGULAR_FIXED) || defined(REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED)\nvarying vec3 vDirectionW;\n#endif\n#endif\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
-    }
-  },
-  66197: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => IV
-    });
-    var tV = PV(43189);
-    const pV = "pbrIBLFunctions",
-      fV = "#if defined(REFLECTION) || defined(SS_REFRACTION)\nfloat getLodFromAlphaG(float cubeMapDimensionPixels,float microsurfaceAverageSlope) {float microsurfaceAverageSlopeTexels=cubeMapDimensionPixels*microsurfaceAverageSlope;float lod=log2(microsurfaceAverageSlopeTexels);return lod;}\nfloat getLinearLodFromRoughness(float cubeMapDimensionPixels,float roughness) {float lod=log2(cubeMapDimensionPixels)*roughness;return lod;}\n#endif\n#if defined(ENVIRONMENTBRDF) && defined(RADIANCEOCCLUSION)\nfloat environmentRadianceOcclusion(float ambientOcclusion,float NdotVUnclamped) {float temp=NdotVUnclamped+ambientOcclusion;return saturate(square(temp)-1.0+ambientOcclusion);}\n#endif\n#if defined(ENVIRONMENTBRDF) && defined(HORIZONOCCLUSION)\nfloat environmentHorizonOcclusion(vec3 view,vec3 normal,vec3 geometricNormal) {vec3 reflection=reflect(view,normal);float temp=saturate(1.0+1.1*dot(reflection,geometricNormal));return square(temp);}\n#endif\n#if defined(LODINREFLECTIONALPHA) || defined(SS_LODINREFRACTIONALPHA)\n#define UNPACK_LOD(x) (1.0-x)*255.0\nfloat getLodFromAlphaG(float cubeMapDimensionPixels,float alphaG,float NdotV) {float microsurfaceAverageSlope=alphaG;microsurfaceAverageSlope*=sqrt(abs(NdotV));return getLodFromAlphaG(cubeMapDimensionPixels,microsurfaceAverageSlope);}\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
-    }
-  },
-  55864: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => IV
-    });
-    var tV = PV(43189);
-    const pV = "reflectionFunction",
-      fV = "vec3 computeFixedEquirectangularCoords(vec4 worldPos,vec3 worldNormal,vec3 direction)\n{float lon=atan(direction.z,direction.x);float lat=acos(direction.y);vec2 sphereCoords=vec2(lon,lat)*RECIPROCAL_PI2*2.0;float s=sphereCoords.x*0.5+0.5;float t=sphereCoords.y;return vec3(s,t,0); }\nvec3 computeMirroredFixedEquirectangularCoords(vec4 worldPos,vec3 worldNormal,vec3 direction)\n{float lon=atan(direction.z,direction.x);float lat=acos(direction.y);vec2 sphereCoords=vec2(lon,lat)*RECIPROCAL_PI2*2.0;float s=sphereCoords.x*0.5+0.5;float t=sphereCoords.y;return vec3(1.0-s,t,0); }\nvec3 computeEquirectangularCoords(vec4 worldPos,vec3 worldNormal,vec3 eyePosition,mat4 reflectionMatrix)\n{vec3 cameraToVertex=normalize(worldPos.xyz-eyePosition);vec3 r=normalize(reflect(cameraToVertex,worldNormal));r=vec3(reflectionMatrix*vec4(r,0));float lon=atan(r.z,r.x);float lat=acos(r.y);vec2 sphereCoords=vec2(lon,lat)*RECIPROCAL_PI2*2.0;float s=sphereCoords.x*0.5+0.5;float t=sphereCoords.y;return vec3(s,t,0);}\nvec3 computeSphericalCoords(vec4 worldPos,vec3 worldNormal,mat4 view,mat4 reflectionMatrix)\n{vec3 viewDir=normalize(vec3(view*worldPos));vec3 viewNormal=normalize(vec3(view*vec4(worldNormal,0.0)));vec3 r=reflect(viewDir,viewNormal);r=vec3(reflectionMatrix*vec4(r,0));r.z=r.z-1.0;float m=2.0*length(r);return vec3(r.x/m+0.5,1.0-r.y/m-0.5,0);}\nvec3 computePlanarCoords(vec4 worldPos,vec3 worldNormal,vec3 eyePosition,mat4 reflectionMatrix)\n{vec3 viewDir=worldPos.xyz-eyePosition;vec3 coords=normalize(reflect(viewDir,worldNormal));return vec3(reflectionMatrix*vec4(coords,1));}\nvec3 computeCubicCoords(vec4 worldPos,vec3 worldNormal,vec3 eyePosition,mat4 reflectionMatrix)\n{vec3 viewDir=normalize(worldPos.xyz-eyePosition);vec3 coords=reflect(viewDir,worldNormal);coords=vec3(reflectionMatrix*vec4(coords,0));\n#ifdef INVERTCUBICMAP\ncoords.y*=-1.0;\n#endif\nreturn coords;}\nvec3 computeCubicLocalCoords(vec4 worldPos,vec3 worldNormal,vec3 eyePosition,mat4 reflectionMatrix,vec3 reflectionSize,vec3 reflectionPosition)\n{vec3 viewDir=normalize(worldPos.xyz-eyePosition);vec3 coords=reflect(viewDir,worldNormal);coords=parallaxCorrectNormal(worldPos.xyz,coords,reflectionSize,reflectionPosition);coords=vec3(reflectionMatrix*vec4(coords,0));\n#ifdef INVERTCUBICMAP\ncoords.y*=-1.0;\n#endif\nreturn coords;}\nvec3 computeProjectionCoords(vec4 worldPos,mat4 view,mat4 reflectionMatrix)\n{return vec3(reflectionMatrix*(view*worldPos));}\nvec3 computeSkyBoxCoords(vec3 positionW,mat4 reflectionMatrix)\n{return vec3(reflectionMatrix*vec4(positionW,1.));}\n#ifdef REFLECTION\nvec3 computeReflectionCoords(vec4 worldPos,vec3 worldNormal)\n{\n#ifdef REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED\nvec3 direction=normalize(vDirectionW);return computeMirroredFixedEquirectangularCoords(worldPos,worldNormal,direction);\n#endif\n#ifdef REFLECTIONMAP_EQUIRECTANGULAR_FIXED\nvec3 direction=normalize(vDirectionW);return computeFixedEquirectangularCoords(worldPos,worldNormal,direction);\n#endif\n#ifdef REFLECTIONMAP_EQUIRECTANGULAR\nreturn computeEquirectangularCoords(worldPos,worldNormal,vEyePosition.xyz,reflectionMatrix);\n#endif\n#ifdef REFLECTIONMAP_SPHERICAL\nreturn computeSphericalCoords(worldPos,worldNormal,view,reflectionMatrix);\n#endif\n#ifdef REFLECTIONMAP_PLANAR\nreturn computePlanarCoords(worldPos,worldNormal,vEyePosition.xyz,reflectionMatrix);\n#endif\n#ifdef REFLECTIONMAP_CUBIC\n#ifdef USE_LOCAL_REFLECTIONMAP_CUBIC\nreturn computeCubicLocalCoords(worldPos,worldNormal,vEyePosition.xyz,reflectionMatrix,vReflectionSize,vReflectionPosition);\n#else\nreturn computeCubicCoords(worldPos,worldNormal,vEyePosition.xyz,reflectionMatrix);\n#endif\n#endif\n#ifdef REFLECTIONMAP_PROJECTION\nreturn computeProjectionCoords(worldPos,view,reflectionMatrix);\n#endif\n#ifdef REFLECTIONMAP_SKYBOX\nreturn computeSkyBoxCoords(vPositionUVW,reflectionMatrix);\n#endif\n#ifdef REFLECTIONMAP_EXPLICIT\nreturn vec3(0,0,0);\n#endif\n}\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
-    }
-  },
-  55857: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => IV
-    });
-    var tV = PV(43189);
-    const pV = "samplerFragmentDeclaration",
-      fV = "#ifdef _DEFINENAME_\n#if _DEFINENAME_DIRECTUV==1\n#define v_VARYINGNAME_UV vMainUV1\n#elif _DEFINENAME_DIRECTUV==2\n#define v_VARYINGNAME_UV vMainUV2\n#elif _DEFINENAME_DIRECTUV==3\n#define v_VARYINGNAME_UV vMainUV3\n#elif _DEFINENAME_DIRECTUV==4\n#define v_VARYINGNAME_UV vMainUV4\n#elif _DEFINENAME_DIRECTUV==5\n#define v_VARYINGNAME_UV vMainUV5\n#elif _DEFINENAME_DIRECTUV==6\n#define v_VARYINGNAME_UV vMainUV6\n#else\nvarying vec2 v_VARYINGNAME_UV;\n#endif\nuniform sampler2D _SAMPLERNAME_Sampler;\n#endif\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
-    }
-  },
-  66313: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => IV
-    });
-    var tV = PV(43189);
-    const pV = "sceneFragmentDeclaration",
-      fV = "uniform mat4 viewProjection;\n#ifdef MULTIVIEW\nuniform mat4 viewProjectionR;\n#endif\nuniform mat4 view;uniform mat4 projection;uniform vec4 vEyePosition;uniform mat4 inverseProjection;\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
-    }
-  },
-  55633: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => IV
-    });
-    var tV = PV(43189);
-    const pV = "sceneUboDeclaration",
-      fV = "layout(std140,column_major) uniform;uniform Scene {mat4 viewProjection;\n#ifdef MULTIVIEW\nmat4 viewProjectionR;\n#endif \nmat4 view;mat4 projection;vec4 vEyePosition;mat4 inverseProjection;};\n";
-    tV.d.IncludesShadersStore[pV] || (tV.d.IncludesShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
-    }
-  },
-  66412: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      geometryPixelShader: () => WV
-    });
-    var tV = PV(43189),
-      pV = PV(55824),
-      fV = PV(55894);
-    const IV = "mrtFragmentDeclaration",
-      SV = "#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\n#ifdef MESH_BLEND_TAG\n#if {X}>0\n#if MESH_BLEND_TAG_INDEX==0\nlayout(location=0) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=0) out highp vec4 glFragData0;\n#endif\n#endif\n#if {X}>1\n#if MESH_BLEND_TAG_INDEX==1\nlayout(location=1) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=1) out highp vec4 glFragData1;\n#endif\n#endif\n#if {X}>2\n#if MESH_BLEND_TAG_INDEX==2\nlayout(location=2) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=2) out highp vec4 glFragData2;\n#endif\n#endif\n#if {X}>3\n#if MESH_BLEND_TAG_INDEX==3\nlayout(location=3) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=3) out highp vec4 glFragData3;\n#endif\n#endif\n#if {X}>4\n#if MESH_BLEND_TAG_INDEX==4\nlayout(location=4) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=4) out highp vec4 glFragData4;\n#endif\n#endif\n#if {X}>5\n#if MESH_BLEND_TAG_INDEX==5\nlayout(location=5) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=5) out highp vec4 glFragData5;\n#endif\n#endif\n#if {X}>6\n#if MESH_BLEND_TAG_INDEX==6\nlayout(location=6) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=6) out highp vec4 glFragData6;\n#endif\n#endif\n#if {X}>7\n#if MESH_BLEND_TAG_INDEX==7\nlayout(location=7) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=7) out highp vec4 glFragData7;\n#endif\n#endif\nvoid writeGeometryFragmentOutput(highp int index,highp vec4 value) {\n#if {X}>0 && MESH_BLEND_TAG_INDEX != 0\nif (index==0) { glFragData0=value; }\n#endif\n#if {X}>1 && MESH_BLEND_TAG_INDEX != 1\nif (index==1) { glFragData1=value; }\n#endif\n#if {X}>2 && MESH_BLEND_TAG_INDEX != 2\nif (index==2) { glFragData2=value; }\n#endif\n#if {X}>3 && MESH_BLEND_TAG_INDEX != 3\nif (index==3) { glFragData3=value; }\n#endif\n#if {X}>4 && MESH_BLEND_TAG_INDEX != 4\nif (index==4) { glFragData4=value; }\n#endif\n#if {X}>5 && MESH_BLEND_TAG_INDEX != 5\nif (index==5) { glFragData5=value; }\n#endif\n#if {X}>6 && MESH_BLEND_TAG_INDEX != 6\nif (index==6) { glFragData6=value; }\n#endif\n#if {X}>7 && MESH_BLEND_TAG_INDEX != 7\nif (index==7) { glFragData7=value; }\n#endif\n}\n#define WRITE_GEOMETRY_FRAGMENT_OUTPUT(INDEX,VALUE) writeGeometryFragmentOutput(INDEX,VALUE)\n#else\nlayout(location=0) out vec4 glFragData[{X}];\n#define WRITE_GEOMETRY_FRAGMENT_OUTPUT(INDEX,VALUE) gl_FragData[INDEX]=VALUE\n#endif\n#else\n#define WRITE_GEOMETRY_FRAGMENT_OUTPUT(INDEX,VALUE) gl_FragData[INDEX]=VALUE\n#endif\n";
-    tV.d.IncludesShadersStore[IV] || (tV.d.IncludesShadersStore[IV] = SV);
-    const gV = {
-      name: IV,
-      shader: SV
-    };
-    var jV = PV(55883),
-      ZV = PV(55857),
-      cV = PV(55891),
-      bV = PV(55655),
-      kV = PV(66151),
-      LV = PV(66313),
-      TV = PV(55633),
-      wV = PV(66118),
-      nV = PV(66322),
-      eV = PV(66197),
-      sV = PV(55864),
-      YV = PV(66327),
-      UV = PV(66331),
-      CV = PV(55899),
-      lV = PV(55904),
-      EV = PV(66341),
-      OV = PV(66334);
-    const FV = "geometryPixelShader",
-      KV = "#extension GL_EXT_draw_buffers : require\n#if defined(BUMP) || !defined(NORMAL)\n#extension GL_OES_standard_derivatives : enable\n#endif\nprecision highp float;\n#ifdef BUMP\nvarying mat4 vWorldView;varying vec3 vNormalW;\n#else\nvarying vec3 vNormalV;\n#endif\nvarying vec4 vViewPos;\n#if defined(POSITION) || defined(BUMP) || defined(IRRADIANCE)\nvarying vec3 vPositionW;\n#endif\n#if defined(VELOCITY) || defined(VELOCITY_LINEAR)\nvarying vec4 vCurrentPosition;varying vec4 vPreviousPosition;\n#endif\n#ifdef NEED_UV\nvarying vec2 vUV;\n#endif\n#ifdef BUMP\nuniform vec3 vBumpInfos;uniform vec2 vTangentSpaceParams;\n#endif\n#if defined(REFLECTIVITY)\n#if defined(ORMTEXTURE) || defined(SPECULARGLOSSINESSTEXTURE) || defined(REFLECTIVITYTEXTURE)\nuniform sampler2D reflectivitySampler;varying vec2 vReflectivityUV;\n#else\n#ifdef METALLIC_TEXTURE\nuniform sampler2D metallicSampler;varying vec2 vMetallicUV;\n#endif\n#ifdef ROUGHNESS_TEXTURE\nuniform sampler2D roughnessSampler;varying vec2 vRoughnessUV;\n#endif\n#endif\n#ifdef ALBEDOTEXTURE\nvarying vec2 vAlbedoUV;uniform sampler2D albedoSampler;\n#endif\n#ifdef REFLECTIVITYCOLOR\nuniform vec3 reflectivityColor;\n#endif\n#ifdef ALBEDOCOLOR\nuniform vec3 albedoColor;\n#endif\n#ifdef METALLIC\nuniform float metallic;\n#endif\n#if defined(ROUGHNESS) || defined(GLOSSINESS)\nuniform float glossiness;\n#endif\n#endif\n#if defined(ALPHATEST) && defined(NEED_UV)\nuniform sampler2D diffuseSampler;uniform float alphaCutOff;\n#endif\n#ifdef OBJECT_ID\nuniform float objectId;\n#include<objectIdFunctions>\n#endif\n#ifdef MESH_BLEND_TAG\nuniform int meshBlendTag;\n#endif\n#include<clipPlaneFragmentDeclaration>\n#include<mrtFragmentDeclaration>[SCENE_MRT_COUNT]\n#include<bumpFragmentMainFunctions>\n#include<bumpFragmentFunctions>\n#include<helperFunctions>\n#ifdef IRRADIANCE\n#include<pbrFragmentReflectionDeclaration>\n#ifdef REFLECTION\n#ifdef USEIRRADIANCEMAP\n#include<__decl__sceneFragment>\nuniform mat4 reflectionMatrix;uniform vec2 vReflectionInfos;uniform vec3 vReflectionDominantDirection;\n#include<pbrBRDFFunctions>\n#include<openpbrDielectricReflectance>\n#include<pbrIBLFunctions>\n#include<reflectionFunction>\n#include<openpbrGeometryInfo>\n#include<openpbrIblFunctions>\n#elif defined(USESPHERICALFROMREFLECTIONMAP)\nvarying vec3 vEnvironmentIrradiance;\n#endif\n#ifdef IBL_SHADOW_TEXTURE\nuniform sampler2D iblShadowSampler;uniform vec2 shadowTextureSize;\n#endif\n#ifdef IRRADIANCE_SCATTER_MASK\nuniform float vSubsurfaceWeight;\n#include<samplerFragmentDeclaration>(_DEFINENAME_,SUBSURFACE_WEIGHT,_VARYINGNAME_,SubsurfaceWeight,_SAMPLERNAME_,subsurfaceWeight)\nuniform float vSubsurfaceScatterAnisotropy;uniform float vTransmissionWeight;\n#include<samplerFragmentDeclaration>(_DEFINENAME_,TRANSMISSION_WEIGHT,_VARYINGNAME_,TransmissionWeight,_SAMPLERNAME_,transmissionWeight)\nuniform float vTransmissionScatterAnisotropy;\n#endif\n#endif\n#endif\nvoid main() {\n#include<clipPlaneFragment>\n#ifdef ALPHATEST\nif (texture2D(diffuseSampler,vUV).a<alphaCutOff)\ndiscard;\n#endif\nvec3 normalOutput;\n#ifdef BUMP\nvec3 normalW=normalize(vNormalW);\n#include<bumpFragment>\n#ifdef NORMAL_WORLDSPACE\nnormalOutput=normalW;\n#else\nnormalOutput=normalize(vec3(vWorldView*vec4(normalW,0.0)));\n#endif\n#elif defined(HAS_NORMAL_ATTRIBUTE)\nnormalOutput=normalize(vNormalV);\n#elif defined(POSITION)\nnormalOutput=normalize(-cross(dFdx(vPositionW),dFdy(vPositionW)));\n#endif\n#ifdef ENCODE_NORMAL\nnormalOutput=normalOutput*0.5+0.5;\n#endif\n#ifdef DEPTH\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(DEPTH_INDEX,vec4(vViewPos.z/vViewPos.w,0.0,0.0,1.0));\n#endif\n#ifdef NORMAL\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(NORMAL_INDEX,vec4(normalOutput,1.0));\n#endif\n#ifdef SCREENSPACE_DEPTH\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(SCREENSPACE_DEPTH_INDEX,vec4(gl_FragCoord.z,0.0,0.0,1.0));\n#endif\n#ifdef POSITION\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(POSITION_INDEX,vec4(vPositionW,1.0));\n#endif\n#ifdef OBJECT_ID\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(OBJECT_ID_INDEX,encodeObjectId(objectId));\n#endif\n#ifdef MESH_BLEND_TAG\nmeshBlendTagOutput=uvec4(uint(meshBlendTag),0u,0u,0u);\n#endif\n#ifdef VELOCITY\nvec2 a=(vCurrentPosition.xy/vCurrentPosition.w)*0.5+0.5;vec2 b=(vPreviousPosition.xy/vPreviousPosition.w)*0.5+0.5;vec2 velocity=abs(a-b);velocity=vec2(pow(velocity.x,1.0/3.0),pow(velocity.y,1.0/3.0))*sign(a-b)*0.5+0.5;WRITE_GEOMETRY_FRAGMENT_OUTPUT(VELOCITY_INDEX,vec4(velocity,0.0,1.0));\n#endif\n#ifdef VELOCITY_LINEAR\nvec2 velocity=vec2(0.5)*((vPreviousPosition.xy/vPreviousPosition.w) -\n(vCurrentPosition.xy/vCurrentPosition.w));WRITE_GEOMETRY_FRAGMENT_OUTPUT(VELOCITY_LINEAR_INDEX,vec4(velocity,0.0,1.0));\n#endif\n#ifdef REFLECTIVITY\nvec4 reflectivity=vec4(0.0,0.0,0.0,1.0);\n#ifdef METALLICWORKFLOW\nfloat metal=1.0;float roughness=1.0;\n#ifdef ORMTEXTURE\nmetal*=texture2D(reflectivitySampler,vReflectivityUV).b;roughness*=texture2D(reflectivitySampler,vReflectivityUV).g;\n#else\n#ifdef METALLIC_TEXTURE\nmetal*=texture2D(metallicSampler,vMetallicUV).r;\n#endif\n#ifdef ROUGHNESS_TEXTURE\nroughness*=texture2D(roughnessSampler,vRoughnessUV).r;\n#endif\n#endif\n#ifdef METALLIC\nmetal*=metallic;\n#endif\n#ifdef ROUGHNESS\nroughness*=(1.0-glossiness); \n#endif\nreflectivity.a-=roughness;vec3 color=vec3(1.0);\n#ifdef ALBEDOTEXTURE\ncolor=texture2D(albedoSampler,vAlbedoUV).rgb;\n#ifdef GAMMAALBEDO\ncolor=toLinearSpace(color);\n#endif\n#endif\n#ifdef ALBEDOCOLOR\ncolor*=albedoColor.xyz;\n#endif\nreflectivity.rgb=mix(vec3(0.04),color,metal);\n#else\n#if defined(SPECULARGLOSSINESSTEXTURE) || defined(REFLECTIVITYTEXTURE)\nreflectivity=texture2D(reflectivitySampler,vReflectivityUV);\n#ifdef GAMMAREFLECTIVITYTEXTURE\nreflectivity.rgb=toLinearSpace(reflectivity.rgb);\n#endif\n#else \n#ifdef REFLECTIVITYCOLOR\nreflectivity.rgb=toLinearSpace(reflectivityColor.xyz);reflectivity.a=1.0;\n#endif\n#endif\n#ifdef GLOSSINESSS\nreflectivity.a*=glossiness; \n#endif\n#endif\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(REFLECTIVITY_INDEX,reflectivity);\n#endif\n#ifdef IRRADIANCE\nvec3 irradiance=vec3(0.0);float irradiance_alpha=1.0;\n#ifdef REFLECTION\n#ifdef IRRADIANCE_SCATTER_MASK\n#ifndef BUMP\nvec2 uvOffset=vec2(0.0);\n#endif\nvec3 vSubsurfaceColor=vec3(1.0);float vSubsurfaceRadius=0.0;vec3 vSubsurfaceRadiusScale=vec3(1.0);\n#include<openpbrSubsurfaceLayerData>\nfloat vTransmissionDepth=1.0;vec3 vTransmissionColor=vec3(1.0);vec3 vTransmissionScatter=vec3(0.0);float vTransmissionDispersionScale=0.0;float vTransmissionDispersionAbbeNumber=0.0;\n#include<openpbrTransmissionLayerData>\n#endif\n#ifdef IBL_SHADOW_TEXTURE\n#ifdef COLORED_IBL_SHADOWS\nvec3 iblShadowValue=texture(iblShadowSampler,gl_FragCoord.xy/shadowTextureSize).rgb;\n#else\nvec3 iblShadowValue=vec3(texture(iblShadowSampler,gl_FragCoord.xy/shadowTextureSize).r);\n#endif\n#endif\n#if defined(USEIRRADIANCEMAP)\n#ifdef IRRADIANCE_SCATTER_MASK\nfloat bendAmount=subsurface_weight*-min(subsurface_scatter_anisotropy,0.0);bendAmount=mix(bendAmount,-min(transmission_scatter_anisotropy,0.0),transmission_weight);vec3 viewVector=normalize(vEyePosition.xyz-vPositionW.xyz);vec3 bentNormal=mix(normalOutput,viewVector,bendAmount*dot(normalOutput,viewVector));\n#else\nvec3 bentNormal=normalOutput;\n#endif\nirradiance=sampleIrradiance(\nbentNormal\n#if defined(NORMAL) && defined(USESPHERICALINVERTEX)\n,vEnvironmentIrradiance\n#endif\n#if (defined(USESPHERICALFROMREFLECTIONMAP) && (!defined(NORMAL) || !defined(USESPHERICALINVERTEX))) || (defined(USEIRRADIANCEMAP) && defined(REFLECTIONMAP_3D))\n,reflectionMatrix\n#endif\n#ifdef USEIRRADIANCEMAP\n,irradianceSampler\n#ifdef USE_IRRADIANCE_DOMINANT_DIRECTION\n,vReflectionDominantDirection\n#endif\n#endif\n#ifdef REALTIME_FILTERING\n,vReflectionFilteringInfo\n#ifdef IBL_CDF_FILTERING\n,icdfSampler\n#endif\n#endif\n,vReflectionInfos\n,vViewPos.xyz\n,1.0\n,vec3(1.0)\n);\n#elif defined(USESPHERICALFROMREFLECTIONMAP)\nirradiance=vEnvironmentIrradiance;\n#endif\n#ifdef IBL_SHADOW_TEXTURE\nirradiance*=iblShadowValue;\n#endif\n#ifdef IRRADIANCE_SCATTER_MASK\nirradiance_alpha=min(subsurface_weight+transmission_weight,1.0);\n#endif\n#endif\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(IRRADIANCE_INDEX,vec4(irradiance,irradiance_alpha));\n#endif\n}\n";
-    tV.d.ShadersStore[FV] || (tV.d.ShadersStore[FV] = KV);
-    const rV = [pV.c, fV.c, gV, jV.c, ZV.d, cV.c, bV.d, kV.c, LV.e, TV.b, wV.c, nV.d, eV.c, sV.c, YV.c, UV.c, CV.d, lV.e, EV.b, OV.d];
-    for (const dV of rV) tV.d.IncludesShadersStore[dV.name] || (tV.d.IncludesShadersStore[dV.name] = dV.shader);
-    const WV = {
-      name: FV,
-      shader: KV
+
+    function nU(UU, oU, yU, RU) {
+      let DU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+      (yU < 0 || yU >= oU.layers || (0 | yU) !== yU) && (0, qU.c)(723, oU.layers, yU);
+      const VU = DU.invertY ?? !0,
+        MU = DU.premultiplyAlpha ?? !1;
+      UU._device.queue.copyExternalImageToTexture({
+        source: RU,
+        flipY: VU
+      }, {
+        texture: oU.texture,
+        origin: [0, 0, yU],
+        premultipliedAlpha: MU
+      }, [oU.width, oU.height, 1]), oU.texture.mipLevelCount > 1 && (0, kU.generateMipmaps)(UU, oU.texture, yU)
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

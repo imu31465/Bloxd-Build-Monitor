@@ -1,477 +1,477 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var VV = __webpack_require__.u,
-        XV = __webpack_require__.e,
-        PV = {},
-        tV = {};
-      __webpack_require__.u = function(XV) {
-        return VV(XV) + (PV.hasOwnProperty(XV) ? "?" + PV[XV] : "")
-      }, __webpack_require__.e = function(pV) {
-        return XV(pV).catch((function(XV) {
-          var fV = tV.hasOwnProperty(pV) ? tV[pV] : 4;
-          if (fV < 1) {
-            var IV = VV(pV);
-            if (XV.message = "Loading chunk " + pV + " failed after 4 retries.\n(" + IV + ")", XV.request = IV, PV[pV] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete tV[pV]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === XV.code) {
-              var SV = __webpack_require__.miniCssF(pV);
-              XV.message = XV.message.replace("Loading chunk", "Loading CSS chunk").replace(IV, SV), XV.request = SV
+      var UU = __webpack_require__.u,
+        oU = __webpack_require__.e,
+        yU = {},
+        qU = {};
+      __webpack_require__.u = function(oU) {
+        return UU(oU) + (yU.hasOwnProperty(oU) ? "?" + yU[oU] : "")
+      }, __webpack_require__.e = function(RU) {
+        return oU(RU).catch((function(oU) {
+          var DU = qU.hasOwnProperty(RU) ? qU[RU] : 4;
+          if (DU < 1) {
+            var VU = UU(RU);
+            if (oU.message = "Loading chunk " + RU + " failed after 4 retries.\n(" + VU + ")", oU.request = VU, yU[RU] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete qU[RU]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === oU.code) {
+              var kU = __webpack_require__.miniCssF(RU);
+              oU.message = oU.message.replace("Loading chunk", "Loading CSS chunk").replace(VU, kU), oU.request = kU
             }
-            throw XV
+            throw oU
           }
-          return new Promise((function(VV) {
-            var XV = 4 - fV + 1;
+          return new Promise((function(UU) {
+            var oU = 4 - DU + 1;
             setTimeout((function() {
-              var XV = "cache-bust=" + Date.now();
-              PV[pV] = XV, tV[pV] = fV - 1, VV(__webpack_require__.e(pV))
-            }), function(VV) {
-              return 500 * Math.pow(2, VV)
-            }(XV))
+              var oU = "cache-bust=" + Date.now();
+              yU[RU] = oU, qU[RU] = DU - 1, UU(__webpack_require__.e(RU))
+            }), function(UU) {
+              return 500 * Math.pow(2, UU)
+            }(oU))
           }))
         }))
       }
     }
   })();
 
-  function VV(VV) {
-    return VV instanceof Error ? VV.message : String(VV)
+  function UU(UU) {
+    return UU instanceof Error ? UU.message : String(UU)
   }
-  const XV = ArrayBuffer,
-    PV = Uint8Array,
-    tV = Uint16Array,
-    pV = Int16Array,
-    fV = Int32Array,
-    IV = (VV, XV, tV) => {
-      if (PV.prototype.slice) return PV.prototype.slice.call(VV, XV, tV);
-      (null == XV || XV < 0) && (XV = 0), (null == tV || tV > VV.length) && (tV = VV.length);
-      const pV = new PV(tV - XV);
-      return pV.set(VV.subarray(XV, tV)), pV
+  const oU = ArrayBuffer,
+    yU = Uint8Array,
+    qU = Uint16Array,
+    RU = Int16Array,
+    DU = Int32Array,
+    VU = (UU, oU, qU) => {
+      if (yU.prototype.slice) return yU.prototype.slice.call(UU, oU, qU);
+      (null == oU || oU < 0) && (oU = 0), (null == qU || qU > UU.length) && (qU = UU.length);
+      const RU = new yU(qU - oU);
+      return RU.set(UU.subarray(oU, qU)), RU
     },
-    SV = (VV, XV, tV, pV) => {
-      if (PV.prototype.fill) return PV.prototype.fill.call(VV, XV, tV, pV);
-      for ((null == tV || tV < 0) && (tV = 0), (null == pV || pV > VV.length) && (pV = VV.length); tV < pV; ++tV) VV[tV] = XV;
-      return VV
+    kU = (UU, oU, qU, RU) => {
+      if (yU.prototype.fill) return yU.prototype.fill.call(UU, oU, qU, RU);
+      for ((null == qU || qU < 0) && (qU = 0), (null == RU || RU > UU.length) && (RU = UU.length); qU < RU; ++qU) UU[qU] = oU;
+      return UU
     },
-    gV = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
-    jV = (VV, XV, PV) => {
-      const tV = new Error(XV || gV[VV]);
-      if (tV.code = VV, Error.captureStackTrace && Error.captureStackTrace(tV, jV), !PV) throw tV;
-      return tV
+    MU = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
+    ZU = (UU, oU, yU) => {
+      const qU = new Error(oU || MU[UU]);
+      if (qU.code = UU, Error.captureStackTrace && Error.captureStackTrace(qU, ZU), !yU) throw qU;
+      return qU
     },
-    ZV = (VV, XV, PV) => {
-      let tV = 0,
-        pV = 0;
-      for (; tV < PV; ++tV) pV |= VV[XV++] << (tV << 3);
-      return pV
+    nU = (UU, oU, yU) => {
+      let qU = 0,
+        RU = 0;
+      for (; qU < yU; ++qU) RU |= UU[oU++] << (qU << 3);
+      return RU
     },
-    cV = (VV, XV) => {
-      const tV = VV[0] | VV[1] << 8 | VV[2] << 16;
-      if (3126568 == tV && 253 == VV[3]) {
-        const tV = VV[4],
-          pV = tV >> 5 & 1,
-          IV = tV >> 2 & 1,
-          SV = 3 & tV,
-          gV = tV >> 6;
-        8 & tV && jV(0);
-        let cV = 6 - pV;
-        const bV = 3 == SV ? 4 : SV,
-          kV = ZV(VV, cV, bV);
-        cV += bV;
-        const LV = gV ? 1 << gV : pV,
-          TV = ZV(VV, cV, LV) + (1 == gV && 256);
-        let wV = TV;
-        if (!pV) {
-          const XV = 1 << 10 + (VV[5] >> 3);
-          wV = XV + (XV >> 3) * (7 & VV[5])
+    TU = (UU, oU) => {
+      const qU = UU[0] | UU[1] << 8 | UU[2] << 16;
+      if (3126568 == qU && 253 == UU[3]) {
+        const qU = UU[4],
+          RU = qU >> 5 & 1,
+          VU = qU >> 2 & 1,
+          kU = 3 & qU,
+          MU = qU >> 6;
+        8 & qU && ZU(0);
+        let TU = 6 - RU;
+        const hU = 3 == kU ? 4 : kU,
+          PU = nU(UU, TU, hU);
+        TU += hU;
+        const pU = MU ? 1 << MU : RU,
+          mU = nU(UU, TU, pU) + (1 == MU && 256);
+        let CU = mU;
+        if (!RU) {
+          const oU = 1 << 10 + (UU[5] >> 3);
+          CU = oU + (oU >> 3) * (7 & UU[5])
         }
-        wV > 2145386496 && jV(1);
-        const nV = new PV((1 == XV ? TV || wV : XV ? 0 : wV) + 12);
-        return nV[0] = 1, nV[4] = 4, nV[8] = 8, {
-          b: cV + LV,
+        CU > 2145386496 && ZU(1);
+        const wU = new yU((1 == oU ? mU || CU : oU ? 0 : CU) + 12);
+        return wU[0] = 1, wU[4] = 4, wU[8] = 8, {
+          b: TU + pU,
           y: 0,
           l: 0,
-          d: kV,
-          w: XV && 1 != XV ? XV : nV.subarray(12),
-          e: wV,
-          o: new fV(nV.buffer, 0, 3),
-          u: TV,
-          c: IV,
-          m: Math.min(131072, wV)
+          d: PU,
+          w: oU && 1 != oU ? oU : wU.subarray(12),
+          e: CU,
+          o: new DU(wU.buffer, 0, 3),
+          u: mU,
+          c: VU,
+          m: Math.min(131072, CU)
         }
       }
-      if (25481893 == (tV >> 4 | VV[3] << 20)) return 8 + (((pV = VV)[IV = 4] | pV[IV + 1] << 8 | pV[IV + 2] << 16 | pV[IV + 3] << 24) >>> 0);
-      var pV, IV;
-      jV(0)
+      if (25481893 == (qU >> 4 | UU[3] << 20)) return 8 + (((RU = UU)[VU = 4] | RU[VU + 1] << 8 | RU[VU + 2] << 16 | RU[VU + 3] << 24) >>> 0);
+      var RU, VU;
+      ZU(0)
     },
-    bV = VV => {
-      let XV = 0;
-      for (; 1 << XV <= VV; ++XV);
-      return XV - 1
+    hU = UU => {
+      let oU = 0;
+      for (; 1 << oU <= UU; ++oU);
+      return oU - 1
     },
-    kV = (VV, fV, IV) => {
-      let SV = 4 + (fV << 3);
-      const gV = 5 + (15 & VV[fV]);
-      gV > IV && jV(3);
-      const ZV = 1 << gV;
-      let cV = ZV,
-        kV = -1,
-        LV = -1,
-        TV = -1,
-        wV = ZV;
-      const nV = new XV(512 + (ZV << 2)),
-        eV = new pV(nV, 0, 256),
-        sV = new tV(nV, 0, 256),
-        YV = new tV(nV, 512, ZV),
-        UV = 512 + (ZV << 1),
-        CV = new PV(nV, UV, ZV),
-        lV = new PV(nV, UV + ZV);
-      for (; kV < 255 && cV > 0;) {
-        const XV = bV(cV + 1),
-          PV = SV >> 3,
-          tV = (1 << XV + 1) - 1;
-        let pV = (VV[PV] | VV[PV + 1] << 8 | VV[PV + 2] << 16) >> (7 & SV) & tV;
-        const fV = (1 << XV) - 1,
-          IV = tV - cV - 1,
-          gV = pV & fV;
-        if (gV < IV ? (SV += XV, pV = gV) : (SV += XV + 1, pV > fV && (pV -= IV)), eV[++kV] = --pV, -1 == pV ? (cV += pV, CV[--wV] = kV) : cV -= pV, !pV)
+    PU = (UU, DU, VU) => {
+      let kU = 4 + (DU << 3);
+      const MU = 5 + (15 & UU[DU]);
+      MU > VU && ZU(3);
+      const nU = 1 << MU;
+      let TU = nU,
+        PU = -1,
+        pU = -1,
+        mU = -1,
+        CU = nU;
+      const wU = new oU(512 + (nU << 2)),
+        KU = new RU(wU, 0, 256),
+        FU = new qU(wU, 0, 256),
+        eU = new qU(wU, 512, nU),
+        lU = 512 + (nU << 1),
+        sU = new yU(wU, lU, nU),
+        rU = new yU(wU, lU + nU);
+      for (; PU < 255 && TU > 0;) {
+        const oU = hU(TU + 1),
+          yU = kU >> 3,
+          qU = (1 << oU + 1) - 1;
+        let RU = (UU[yU] | UU[yU + 1] << 8 | UU[yU + 2] << 16) >> (7 & kU) & qU;
+        const DU = (1 << oU) - 1,
+          VU = qU - TU - 1,
+          MU = RU & DU;
+        if (MU < VU ? (kU += oU, RU = MU) : (kU += oU + 1, RU > DU && (RU -= VU)), KU[++PU] = --RU, -1 == RU ? (TU += RU, sU[--CU] = PU) : TU -= RU, !RU)
           do {
-            const XV = SV >> 3;
-            LV = (VV[XV] | VV[XV + 1] << 8) >> (7 & SV) & 3, SV += 2, kV += LV
-          } while (3 == LV)
-      }(kV > 255 || cV) && jV(0);
-      let EV = 0;
-      const OV = (ZV >> 1) + (ZV >> 3) + 3,
-        FV = ZV - 1;
-      for (let XV = 0; XV <= kV; ++XV) {
-        const VV = eV[XV];
-        if (VV < 1) sV[XV] = -VV;
+            const oU = kU >> 3;
+            pU = (UU[oU] | UU[oU + 1] << 8) >> (7 & kU) & 3, kU += 2, PU += pU
+          } while (3 == pU)
+      }(PU > 255 || TU) && ZU(0);
+      let aU = 0;
+      const OU = (nU >> 1) + (nU >> 3) + 3,
+        JU = nU - 1;
+      for (let oU = 0; oU <= PU; ++oU) {
+        const UU = KU[oU];
+        if (UU < 1) FU[oU] = -UU;
         else
-          for (TV = 0; TV < VV; ++TV) {
-            CV[EV] = XV;
+          for (mU = 0; mU < UU; ++mU) {
+            sU[aU] = oU;
             do {
-              EV = EV + OV & FV
-            } while (EV >= wV)
+              aU = aU + OU & JU
+            } while (aU >= CU)
           }
       }
-      for (EV && jV(0), TV = 0; TV < ZV; ++TV) {
-        const VV = sV[CV[TV]]++,
-          XV = lV[TV] = gV - bV(VV);
-        YV[TV] = (VV << XV) - ZV
+      for (aU && ZU(0), mU = 0; mU < nU; ++mU) {
+        const UU = FU[sU[mU]]++,
+          oU = rU[mU] = MU - hU(UU);
+        eU[mU] = (UU << oU) - nU
       }
-      return [SV + 7 >> 3, {
-        b: gV,
-        s: CV,
-        n: lV,
-        t: YV
+      return [kU + 7 >> 3, {
+        b: MU,
+        s: sU,
+        n: rU,
+        t: eU
       }]
     },
-    LV = kV(new PV([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
-    TV = kV(new PV([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
-    wV = kV(new PV([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
-    nV = (VV, XV) => {
-      const PV = VV.length,
-        tV = new fV(PV);
-      for (let pV = 0; pV < PV; ++pV) tV[pV] = XV, XV += 1 << VV[pV];
-      return tV
+    pU = PU(new yU([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
+    mU = PU(new yU([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
+    CU = PU(new yU([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
+    wU = (UU, oU) => {
+      const yU = UU.length,
+        qU = new DU(yU);
+      for (let RU = 0; RU < yU; ++RU) qU[RU] = oU, oU += 1 << UU[RU];
+      return qU
     },
-    eV = new PV(new fV([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
-    sV = nV(eV, 0),
-    YV = new PV(new fV([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
-    UV = nV(YV, 3),
-    CV = (VV, XV, PV) => {
-      const tV = VV.length,
-        pV = XV.length,
-        fV = VV[tV - 1],
-        IV = (1 << PV.b) - 1,
-        SV = -PV.b;
-      fV || jV(0);
-      let gV = 0,
-        ZV = PV.b,
-        cV = (tV << 3) - 8 + bV(fV) - ZV,
-        kV = -1;
-      for (; cV > SV && kV < pV;) {
-        const tV = cV >> 3;
-        gV = (gV << ZV | (VV[tV] | VV[tV + 1] << 8 | VV[tV + 2] << 16) >> (7 & cV)) & IV, XV[++kV] = PV.s[gV], cV -= ZV = PV.n[gV]
+    KU = new yU(new DU([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
+    FU = wU(KU, 0),
+    eU = new yU(new DU([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
+    lU = wU(eU, 3),
+    sU = (UU, oU, yU) => {
+      const qU = UU.length,
+        RU = oU.length,
+        DU = UU[qU - 1],
+        VU = (1 << yU.b) - 1,
+        kU = -yU.b;
+      DU || ZU(0);
+      let MU = 0,
+        nU = yU.b,
+        TU = (qU << 3) - 8 + hU(DU) - nU,
+        PU = -1;
+      for (; TU > kU && PU < RU;) {
+        const qU = TU >> 3;
+        MU = (MU << nU | (UU[qU] | UU[qU + 1] << 8 | UU[qU + 2] << 16) >> (7 & TU)) & VU, oU[++PU] = yU.s[MU], TU -= nU = yU.n[MU]
       }
-      cV == SV && kV + 1 == pV || jV(0)
+      TU == kU && PU + 1 == RU || ZU(0)
     },
-    lV = (VV, XV, PV) => {
-      let tV = 6;
-      const pV = XV.length + 3 >> 2,
-        fV = pV << 1,
-        IV = pV + fV;
-      CV(VV.subarray(tV, tV += VV[0] | VV[1] << 8), XV.subarray(0, pV), PV), CV(VV.subarray(tV, tV += VV[2] | VV[3] << 8), XV.subarray(pV, fV), PV), CV(VV.subarray(tV, tV += VV[4] | VV[5] << 8), XV.subarray(fV, IV), PV), CV(VV.subarray(tV), XV.subarray(IV), PV)
+    rU = (UU, oU, yU) => {
+      let qU = 6;
+      const RU = oU.length + 3 >> 2,
+        DU = RU << 1,
+        VU = RU + DU;
+      sU(UU.subarray(qU, qU += UU[0] | UU[1] << 8), oU.subarray(0, RU), yU), sU(UU.subarray(qU, qU += UU[2] | UU[3] << 8), oU.subarray(RU, DU), yU), sU(UU.subarray(qU, qU += UU[4] | UU[5] << 8), oU.subarray(DU, VU), yU), sU(UU.subarray(qU), oU.subarray(VU), yU)
     },
-    EV = (VV, XV, pV) => {
-      let fV = XV.b;
-      const gV = VV[fV],
-        ZV = gV >> 1 & 3;
-      XV.l = 1 & gV;
-      const cV = gV >> 3 | VV[fV + 1] << 5 | VV[fV + 2] << 13,
-        nV = (fV += 3) + cV;
-      if (1 == ZV) {
-        if (fV >= VV.length) return;
-        return XV.b = fV + 1, pV ? (SV(pV, VV[fV], XV.y, XV.y += cV), pV) : SV(new PV(cV), VV[fV])
+    aU = (UU, oU, RU) => {
+      let DU = oU.b;
+      const MU = UU[DU],
+        nU = MU >> 1 & 3;
+      oU.l = 1 & MU;
+      const TU = MU >> 3 | UU[DU + 1] << 5 | UU[DU + 2] << 13,
+        wU = (DU += 3) + TU;
+      if (1 == nU) {
+        if (DU >= UU.length) return;
+        return oU.b = DU + 1, RU ? (kU(RU, UU[DU], oU.y, oU.y += TU), RU) : kU(new yU(TU), UU[DU])
       }
-      if (!(nV > VV.length)) {
-        if (0 == ZV) return XV.b = nV, pV ? (pV.set(VV.subarray(fV, nV), XV.y), XV.y += cV, pV) : IV(VV, fV, nV);
-        if (2 == ZV) {
-          const gV = VV[fV],
-            ZV = 3 & gV,
-            cV = gV >> 2 & 3;
-          let EV = gV >> 4,
-            OV = 0,
-            FV = 0;
-          ZV < 2 ? 1 & cV ? EV |= VV[++fV] << 4 | (2 & cV && VV[++fV] << 12) : EV = gV >> 3 : (FV = cV, cV < 2 ? (EV |= (63 & VV[++fV]) << 4, OV = VV[fV] >> 6 | VV[++fV] << 2) : 2 == cV ? (EV |= VV[++fV] << 4 | (3 & VV[++fV]) << 12, OV = VV[fV] >> 2 | VV[++fV] << 6) : (EV |= VV[++fV] << 4 | (63 & VV[++fV]) << 12, OV = VV[fV] >> 6 | VV[++fV] << 2 | VV[++fV] << 10)), ++fV;
-          let KV = pV ? pV.subarray(XV.y, XV.y + XV.m) : new PV(XV.m),
-            rV = KV.length - EV;
-          if (rV < 0 && jV(0), 0 == ZV) KV.set(VV.subarray(fV, fV += EV), rV);
-          else if (1 == ZV) SV(KV, VV[fV++], rV);
+      if (!(wU > UU.length)) {
+        if (0 == nU) return oU.b = wU, RU ? (RU.set(UU.subarray(DU, wU), oU.y), oU.y += TU, RU) : VU(UU, DU, wU);
+        if (2 == nU) {
+          const MU = UU[DU],
+            nU = 3 & MU,
+            TU = MU >> 2 & 3;
+          let aU = MU >> 4,
+            OU = 0,
+            JU = 0;
+          nU < 2 ? 1 & TU ? aU |= UU[++DU] << 4 | (2 & TU && UU[++DU] << 12) : aU = MU >> 3 : (JU = TU, TU < 2 ? (aU |= (63 & UU[++DU]) << 4, OU = UU[DU] >> 6 | UU[++DU] << 2) : 2 == TU ? (aU |= UU[++DU] << 4 | (3 & UU[++DU]) << 12, OU = UU[DU] >> 2 | UU[++DU] << 6) : (aU |= UU[++DU] << 4 | (63 & UU[++DU]) << 12, OU = UU[DU] >> 6 | UU[++DU] << 2 | UU[++DU] << 10)), ++DU;
+          let GU = RU ? RU.subarray(oU.y, oU.y + oU.m) : new yU(oU.m),
+            YU = GU.length - aU;
+          if (YU < 0 && ZU(0), 0 == nU) GU.set(UU.subarray(DU, DU += aU), YU);
+          else if (1 == nU) kU(GU, UU[DU++], YU);
           else {
-            let pV = XV.h;
-            if (2 == ZV) {
-              const IV = ((VV, XV) => {
-                let pV = 0,
-                  fV = -1;
-                const IV = new PV(292),
-                  gV = VV[XV],
-                  ZV = IV.subarray(0, 256),
-                  cV = IV.subarray(256, 268),
-                  LV = new tV(IV.buffer, 268);
-                if (gV < 128) {
-                  const [PV, tV] = kV(VV, XV + 1, 6), pV = PV << 3, IV = VV[XV += gV];
-                  IV || jV(0);
-                  let SV = 0,
-                    cV = 0,
-                    LV = tV.b,
-                    TV = LV,
-                    wV = (++XV << 3) - 8 + bV(IV);
-                  for (; fV > 254 && jV(0), wV -= LV, !(wV < pV);) {
-                    let XV = wV >> 3;
-                    if (SV += (VV[XV] | VV[XV + 1] << 8) >> (7 & wV) & (1 << LV) - 1, ZV[++fV] = tV.s[SV], wV -= TV, wV < pV) break;
-                    XV = wV >> 3, cV += (VV[XV] | VV[XV + 1] << 8) >> (7 & wV) & (1 << TV) - 1, ZV[++fV] = tV.s[cV], LV = tV.n[SV], SV = tV.t[SV], TV = tV.n[cV], cV = tV.t[cV]
-                  }++fV > 255 && jV(0)
+            let RU = oU.h;
+            if (2 == nU) {
+              const VU = ((UU, oU) => {
+                let RU = 0,
+                  DU = -1;
+                const VU = new yU(292),
+                  MU = UU[oU],
+                  nU = VU.subarray(0, 256),
+                  TU = VU.subarray(256, 268),
+                  pU = new qU(VU.buffer, 268);
+                if (MU < 128) {
+                  const [yU, qU] = PU(UU, oU + 1, 6), RU = yU << 3, VU = UU[oU += MU];
+                  VU || ZU(0);
+                  let kU = 0,
+                    TU = 0,
+                    pU = qU.b,
+                    mU = pU,
+                    CU = (++oU << 3) - 8 + hU(VU);
+                  for (; DU > 254 && ZU(0), CU -= pU, !(CU < RU);) {
+                    let oU = CU >> 3;
+                    if (kU += (UU[oU] | UU[oU + 1] << 8) >> (7 & CU) & (1 << pU) - 1, nU[++DU] = qU.s[kU], CU -= mU, CU < RU) break;
+                    oU = CU >> 3, TU += (UU[oU] | UU[oU + 1] << 8) >> (7 & CU) & (1 << mU) - 1, nU[++DU] = qU.s[TU], pU = qU.n[kU], kU = qU.t[kU], mU = qU.n[TU], TU = qU.t[TU]
+                  }++DU > 255 && ZU(0)
                 } else {
-                  for (fV = gV - 127; pV < fV; pV += 2) {
-                    const PV = VV[++XV];
-                    ZV[pV] = PV >> 4, ZV[pV + 1] = 15 & PV
-                  }++XV
+                  for (DU = MU - 127; RU < DU; RU += 2) {
+                    const yU = UU[++oU];
+                    nU[RU] = yU >> 4, nU[RU + 1] = 15 & yU
+                  }++oU
                 }
-                let TV = 0;
-                for (pV = 0; pV < fV; ++pV) {
-                  const VV = ZV[pV];
-                  VV > 11 && jV(0), TV += VV && 1 << VV - 1
+                let mU = 0;
+                for (RU = 0; RU < DU; ++RU) {
+                  const UU = nU[RU];
+                  UU > 11 && ZU(0), mU += UU && 1 << UU - 1
                 }
-                const wV = bV(TV) + 1,
-                  nV = 1 << wV,
-                  eV = nV - TV;
-                for (eV & eV - 1 && jV(0), ZV[fV++] = bV(eV) + 1, pV = 0; pV < fV; ++pV) {
-                  const VV = ZV[pV];
-                  ++cV[ZV[pV] = VV && wV + 1 - VV]
+                const CU = hU(mU) + 1,
+                  wU = 1 << CU,
+                  KU = wU - mU;
+                for (KU & KU - 1 && ZU(0), nU[DU++] = hU(KU) + 1, RU = 0; RU < DU; ++RU) {
+                  const UU = nU[RU];
+                  ++TU[nU[RU] = UU && CU + 1 - UU]
                 }
-                const sV = new PV(nV << 1),
-                  YV = sV.subarray(0, nV),
-                  UV = sV.subarray(nV);
-                for (LV[wV] = 0, pV = wV; pV > 0; --pV) {
-                  const VV = LV[pV];
-                  SV(UV, pV, VV, LV[pV - 1] = VV + cV[pV] * (1 << wV - pV))
+                const FU = new yU(wU << 1),
+                  eU = FU.subarray(0, wU),
+                  lU = FU.subarray(wU);
+                for (pU[CU] = 0, RU = CU; RU > 0; --RU) {
+                  const UU = pU[RU];
+                  kU(lU, RU, UU, pU[RU - 1] = UU + TU[RU] * (1 << CU - RU))
                 }
-                for (LV[0] != nV && jV(0), pV = 0; pV < fV; ++pV) {
-                  const VV = ZV[pV];
-                  if (VV) {
-                    const XV = LV[VV];
-                    SV(YV, pV, XV, LV[VV] = XV + (1 << wV - VV))
+                for (pU[0] != wU && ZU(0), RU = 0; RU < DU; ++RU) {
+                  const UU = nU[RU];
+                  if (UU) {
+                    const oU = pU[UU];
+                    kU(eU, RU, oU, pU[UU] = oU + (1 << CU - UU))
                   }
                 }
-                return [XV, {
-                  n: UV,
-                  b: wV,
-                  s: YV
+                return [oU, {
+                  n: lU,
+                  b: CU,
+                  s: eU
                 }]
-              })(VV, fV);
-              OV += fV - (fV = IV[0]), XV.h = pV = IV[1]
-            } else pV || jV(0);
-            (FV ? lV : CV)(VV.subarray(fV, fV += OV), KV.subarray(rV), pV)
+              })(UU, DU);
+              OU += DU - (DU = VU[0]), oU.h = RU = VU[1]
+            } else RU || ZU(0);
+            (JU ? rU : sU)(UU.subarray(DU, DU += OU), GU.subarray(YU), RU)
           }
-          let WV = VV[fV++];
-          if (WV) {
-            255 == WV ? WV = 32512 + (VV[fV++] | VV[fV++] << 8) : WV > 127 && (WV = WV - 128 << 8 | VV[fV++]);
-            const SV = VV[fV++];
-            3 & SV && jV(0);
-            const gV = [TV, wV, LV];
-            for (let pV = 2; pV > -1; --pV) {
-              const IV = SV >> 2 + (pV << 1) & 3;
-              if (1 == IV) {
-                const XV = new PV([0, 0, VV[fV++]]);
-                gV[pV] = {
-                  s: XV.subarray(2, 3),
-                  n: XV.subarray(0, 1),
-                  t: new tV(XV.buffer, 0, 1),
+          let QU = UU[DU++];
+          if (QU) {
+            255 == QU ? QU = 32512 + (UU[DU++] | UU[DU++] << 8) : QU > 127 && (QU = QU - 128 << 8 | UU[DU++]);
+            const kU = UU[DU++];
+            3 & kU && ZU(0);
+            const MU = [mU, CU, pU];
+            for (let RU = 2; RU > -1; --RU) {
+              const VU = kU >> 2 + (RU << 1) & 3;
+              if (1 == VU) {
+                const oU = new yU([0, 0, UU[DU++]]);
+                MU[RU] = {
+                  s: oU.subarray(2, 3),
+                  n: oU.subarray(0, 1),
+                  t: new qU(oU.buffer, 0, 1),
                   b: 0
                 }
-              } else 2 == IV ? [fV, gV[pV]] = kV(VV, fV, 9 - (1 & pV)) : 3 == IV && (XV.t || jV(0), gV[pV] = XV.t[pV])
+              } else 2 == VU ? [DU, MU[RU]] = PU(UU, DU, 9 - (1 & RU)) : 3 == VU && (oU.t || ZU(0), MU[RU] = oU.t[RU])
             }
-            const [ZV, cV, CV] = XV.t = gV, lV = VV[nV - 1];
-            lV || jV(0);
-            let EV = (nV << 3) - 8 + bV(lV) - CV.b,
-              OV = EV >> 3,
-              FV = 0,
-              dV = (VV[OV] | VV[OV + 1] << 8) >> (7 & EV) & (1 << CV.b) - 1;
-            OV = (EV -= cV.b) >> 3;
-            let aV = (VV[OV] | VV[OV + 1] << 8) >> (7 & EV) & (1 << cV.b) - 1;
-            OV = (EV -= ZV.b) >> 3;
-            let iV = (VV[OV] | VV[OV + 1] << 8) >> (7 & EV) & (1 << ZV.b) - 1;
-            for (++WV; --WV;) {
-              const PV = CV.s[dV],
-                tV = CV.n[dV],
-                pV = ZV.s[iV],
-                fV = ZV.n[iV],
-                IV = cV.s[aV],
-                SV = cV.n[aV];
-              OV = (EV -= IV) >> 3;
-              const gV = 1 << IV;
-              let bV = gV + ((VV[OV] | VV[OV + 1] << 8 | VV[OV + 2] << 16 | VV[OV + 3] << 24) >>> (7 & EV) & gV - 1);
-              OV = (EV -= YV[pV]) >> 3;
-              let kV = UV[pV] + ((VV[OV] | VV[OV + 1] << 8 | VV[OV + 2] << 16) >> (7 & EV) & (1 << YV[pV]) - 1);
-              OV = (EV -= eV[PV]) >> 3;
-              const LV = sV[PV] + ((VV[OV] | VV[OV + 1] << 8 | VV[OV + 2] << 16) >> (7 & EV) & (1 << eV[PV]) - 1);
-              if ((EV < 0 || rV + LV > KV.length || FV + LV + kV > KV.length) && jV(0), OV = (EV -= tV) >> 3, dV = CV.t[dV] + ((VV[OV] | VV[OV + 1] << 8) >> (7 & EV) & (1 << tV) - 1), OV = (EV -= fV) >> 3, iV = ZV.t[iV] + ((VV[OV] | VV[OV + 1] << 8) >> (7 & EV) & (1 << fV) - 1), OV = (EV -= SV) >> 3, aV = cV.t[aV] + ((VV[OV] | VV[OV + 1] << 8) >> (7 & EV) & (1 << SV) - 1), bV > 3) XV.o[2] = XV.o[1], XV.o[1] = XV.o[0], XV.o[0] = bV -= 3;
+            const [nU, TU, sU] = oU.t = MU, rU = UU[wU - 1];
+            rU || ZU(0);
+            let aU = (wU << 3) - 8 + hU(rU) - sU.b,
+              OU = aU >> 3,
+              JU = 0,
+              AU = (UU[OU] | UU[OU + 1] << 8) >> (7 & aU) & (1 << sU.b) - 1;
+            OU = (aU -= TU.b) >> 3;
+            let HU = (UU[OU] | UU[OU + 1] << 8) >> (7 & aU) & (1 << TU.b) - 1;
+            OU = (aU -= nU.b) >> 3;
+            let bU = (UU[OU] | UU[OU + 1] << 8) >> (7 & aU) & (1 << nU.b) - 1;
+            for (++QU; --QU;) {
+              const yU = sU.s[AU],
+                qU = sU.n[AU],
+                RU = nU.s[bU],
+                DU = nU.n[bU],
+                VU = TU.s[HU],
+                kU = TU.n[HU];
+              OU = (aU -= VU) >> 3;
+              const MU = 1 << VU;
+              let hU = MU + ((UU[OU] | UU[OU + 1] << 8 | UU[OU + 2] << 16 | UU[OU + 3] << 24) >>> (7 & aU) & MU - 1);
+              OU = (aU -= eU[RU]) >> 3;
+              let PU = lU[RU] + ((UU[OU] | UU[OU + 1] << 8 | UU[OU + 2] << 16) >> (7 & aU) & (1 << eU[RU]) - 1);
+              OU = (aU -= KU[yU]) >> 3;
+              const pU = FU[yU] + ((UU[OU] | UU[OU + 1] << 8 | UU[OU + 2] << 16) >> (7 & aU) & (1 << KU[yU]) - 1);
+              if ((aU < 0 || YU + pU > GU.length || JU + pU + PU > GU.length) && ZU(0), OU = (aU -= qU) >> 3, AU = sU.t[AU] + ((UU[OU] | UU[OU + 1] << 8) >> (7 & aU) & (1 << qU) - 1), OU = (aU -= DU) >> 3, bU = nU.t[bU] + ((UU[OU] | UU[OU + 1] << 8) >> (7 & aU) & (1 << DU) - 1), OU = (aU -= kU) >> 3, HU = TU.t[HU] + ((UU[OU] | UU[OU + 1] << 8) >> (7 & aU) & (1 << kU) - 1), hU > 3) oU.o[2] = oU.o[1], oU.o[1] = oU.o[0], oU.o[0] = hU -= 3;
               else {
-                const VV = bV - (0 != LV);
-                VV ? (bV = 3 == VV ? XV.o[0] - 1 : XV.o[VV], VV > 1 && (XV.o[2] = XV.o[1]), XV.o[1] = XV.o[0], XV.o[0] = bV) : bV = XV.o[0]
+                const UU = hU - (0 != pU);
+                UU ? (hU = 3 == UU ? oU.o[0] - 1 : oU.o[UU], UU > 1 && (oU.o[2] = oU.o[1]), oU.o[1] = oU.o[0], oU.o[0] = hU) : hU = oU.o[0]
               }
-              for (let VV = 0; VV < LV; ++VV) KV[FV + VV] = KV[rV + VV];
-              FV += LV, rV += LV;
-              let TV = FV - bV;
-              if (TV < 0) {
-                let VV = -TV;
-                const PV = XV.e + TV;
-                PV < 0 && jV(4), VV > kV && (VV = kV);
-                for (let tV = 0; tV < VV; ++tV) KV[FV + tV] = XV.w[PV + tV];
-                FV += VV, kV -= VV, TV = 0
+              for (let UU = 0; UU < pU; ++UU) GU[JU + UU] = GU[YU + UU];
+              JU += pU, YU += pU;
+              let mU = JU - hU;
+              if (mU < 0) {
+                let UU = -mU;
+                const yU = oU.e + mU;
+                yU < 0 && ZU(4), UU > PU && (UU = PU);
+                for (let qU = 0; qU < UU; ++qU) GU[JU + qU] = oU.w[yU + qU];
+                JU += UU, PU -= UU, mU = 0
               }
-              for (let VV = 0; VV < kV; ++VV) KV[FV + VV] = KV[TV + VV];
-              FV += kV
+              for (let UU = 0; UU < PU; ++UU) GU[JU + UU] = GU[mU + UU];
+              JU += PU
             }
-            if (FV != rV)
-              for (; rV < KV.length;) KV[FV++] = KV[rV++];
-            else FV = KV.length;
-            pV ? XV.y += FV : KV = IV(KV, 0, FV)
-          } else if (pV) {
-            if (XV.y += EV, rV)
-              for (let VV = 0; VV < EV; ++VV) KV[VV] = KV[rV + VV]
-          } else rV && (KV = IV(KV, rV));
-          return XV.b = nV, KV
+            if (JU != YU)
+              for (; YU < GU.length;) GU[JU++] = GU[YU++];
+            else JU = GU.length;
+            RU ? oU.y += JU : GU = VU(GU, 0, JU)
+          } else if (RU) {
+            if (oU.y += aU, YU)
+              for (let UU = 0; UU < aU; ++UU) GU[UU] = GU[YU + UU]
+          } else YU && (GU = VU(GU, YU));
+          return oU.b = wU, GU
         }
-        jV(2)
+        ZU(2)
       }
     };
-  class OV {
+  class OU {
     output = null;
     decoded = 0;
     done = !1;
     st = null;
     parts = [];
-    Zg = 0;
+    AZ = 0;
     needed = 18;
     size;
-    constructor(VV) {
-      this.size = VV
+    constructor(UU) {
+      this.size = UU
     }
-    push(VV) {
+    push(UU) {
       if (this.done) return;
-      if (this.parts.push(VV), this.Zg += VV.length, this.Zg < this.needed) return;
-      const XV = ((VV, XV) => {
-        if (1 == VV.length) return VV[0];
-        const tV = new PV(XV);
-        for (let PV = 0, pV = 0; PV < VV.length; ++PV) {
-          const XV = VV[PV];
-          tV.set(XV, pV), pV += XV.length
+      if (this.parts.push(UU), this.AZ += UU.length, this.AZ < this.needed) return;
+      const oU = ((UU, oU) => {
+        if (1 == UU.length) return UU[0];
+        const qU = new yU(oU);
+        for (let yU = 0, RU = 0; yU < UU.length; ++yU) {
+          const oU = UU[yU];
+          qU.set(oU, RU), RU += oU.length
         }
-        return tV
-      })(this.parts, this.Zg);
-      let tV = this.st;
-      if (!tV) {
-        const VV = cV(XV, new PV(0));
-        "number" != typeof VV && VV.u === this.size || jV(0, `not a zstd frame of ${this.size} bytes`), tV = this.st = cV(XV, 1), tV.e = 0, this.output = tV.w
+        return qU
+      })(this.parts, this.AZ);
+      let qU = this.st;
+      if (!qU) {
+        const UU = TU(oU, new yU(0));
+        "number" != typeof UU && UU.u === this.size || ZU(0, `not a zstd frame of ${this.size} bytes`), qU = this.st = TU(oU, 1), qU.e = 0, this.output = qU.w
       }
       for (;;) {
-        const VV = XV.length - tV.b;
-        if (VV < 3) {
+        const UU = oU.length - qU.b;
+        if (UU < 3) {
           this.needed = 3;
           break
         }
-        const PV = XV[tV.b],
-          pV = PV >> 1 & 3;
-        3 == pV && jV(2);
-        const fV = PV >> 3 | XV[tV.b + 1] << 5 | XV[tV.b + 2] << 13;
-        fV > tV.m && jV(0), 0 == pV && tV.y + fV > tV.u && jV(0);
-        const IV = 1 == pV ? 4 : 3 + fV;
-        if (VV < IV) {
-          this.needed = IV;
+        const yU = oU[qU.b],
+          RU = yU >> 1 & 3;
+        3 == RU && ZU(2);
+        const DU = yU >> 3 | oU[qU.b + 1] << 5 | oU[qU.b + 2] << 13;
+        DU > qU.m && ZU(0), 0 == RU && qU.y + DU > qU.u && ZU(0);
+        const VU = 1 == RU ? 4 : 3 + DU;
+        if (UU < VU) {
+          this.needed = VU;
           break
         }
-        if (EV(XV, tV, tV.w) || jV(5), tV.e = tV.y, (tV.y > tV.u || tV.l && tV.y != tV.u) && jV(0), tV.l) {
+        if (aU(oU, qU, qU.w) || ZU(5), qU.e = qU.y, (qU.y > qU.u || qU.l && qU.y != qU.u) && ZU(0), qU.l) {
           this.done = !0;
           break
         }
       }
-      this.decoded = tV.y;
-      const pV = XV.subarray(tV.b);
-      this.parts = pV.length ? [pV] : [], this.Zg = pV.length, tV.b = 0
+      this.decoded = qU.y;
+      const RU = oU.subarray(qU.b);
+      this.parts = RU.length ? [RU] : [], this.AZ = RU.length, qU.b = 0
     }
   }
-  class FV {
+  class JU {
     post;
     href = "";
-    jc = null;
+    wT = null;
     given = 0;
     stopped = !1;
-    constructor(VV) {
-      this.post = VV
+    constructor(UU) {
+      this.post = UU
     }
-    take(XV) {
+    take(oU) {
       if (!this.stopped) try {
-        this.answer(XV)
-      } catch (PV) {
-        this.stop(PV instanceof RangeError ? `out of memory decoding ${this.href}: ${VV(PV)}` : `${this.href} did not decode: ${VV(PV)}`)
+        this.answer(oU)
+      } catch (yU) {
+        this.stop(yU instanceof RangeError ? `out of memory decoding ${this.href}: ${UU(yU)}` : `${this.href} did not decode: ${UU(yU)}`)
       }
     }
-    answer(VV) {
-      if (null === this.jc) {
-        const [XV, PV] = VV;
-        return this.href = XV, void(this.jc = new OV(PV))
+    answer(UU) {
+      if (null === this.wT) {
+        const [oU, yU] = UU;
+        return this.href = oU, void(this.wT = new OU(yU))
       }
-      if (null === VV) return void this.stop(`${this.href} ended before its module did`);
-      const XV = this.jc;
-      XV.push(VV);
+      if (null === UU) return void this.stop(`${this.href} ended before its module did`);
+      const oU = this.wT;
+      oU.push(UU);
       const {
-        output: PV,
-        decoded: tV
-      } = XV;
-      if (null !== PV && tV > this.given) {
-        const VV = PV.slice(this.given, tV).buffer;
-        this.given = tV, this.post(VV, [VV])
+        output: yU,
+        decoded: qU
+      } = oU;
+      if (null !== yU && qU > this.given) {
+        const UU = yU.slice(this.given, qU).buffer;
+        this.given = qU, this.post(UU, [UU])
       }
-      XV.done && this.stop(!0)
+      oU.done && this.stop(!0)
     }
-    stop(VV) {
-      this.stopped = !0, this.post(VV)
+    stop(UU) {
+      this.stopped = !0, this.post(UU)
     }
   }
-  const KV = globalThis.WorkerGlobalScope;
-  if (void 0 !== KV && globalThis instanceof KV) {
-    const VV = globalThis,
-      XV = new FV((function(XV) {
-        let PV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-        VV.postMessage(XV, PV)
+  const GU = globalThis.WorkerGlobalScope;
+  if (void 0 !== GU && globalThis instanceof GU) {
+    const UU = globalThis,
+      oU = new JU((function(oU) {
+        let yU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+        UU.postMessage(oU, yU)
       }));
-    VV.addEventListener("message", (VV => {
+    UU.addEventListener("message", (UU => {
       let {
-        data: PV
-      } = VV;
-      XV.take(PV)
+        data: yU
+      } = UU;
+      oU.take(yU)
     }))
   }
 })();

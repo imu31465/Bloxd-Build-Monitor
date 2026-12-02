@@ -1,1237 +1,1037 @@
-/*! For license information please see e4gpbt.319.ac5e0277.chunk.js.LICENSE.txt */
 export const id = 319;
 export const ids = [319];
 export const modules = {
-  43829: (VV, XV, PV) => {
-    PV.d(XV, {
-      A: () => FV,
-      C: () => dV,
-      E: () => cV,
-      H: () => ZV,
-      K: () => bV,
-      L: () => oV,
-      O: () => LV,
-      Q: () => wV,
-      T: () => OV,
-      W: () => eV,
-      _: () => sV,
-      bb: () => TV,
-      e: () => kV,
-      eb: () => nV,
-      i: () => lV,
-      ib: () => WV,
-      j: () => CV,
-      jb: () => rV,
-      m: () => UV,
-      mb: () => YV,
-      n: () => SV,
-      q: () => IV,
-      u: () => QV,
-      y: () => aV
+  43575: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => JU
     });
-    const tV = function(VV) {
-        const XV = [];
-        let PV = 0;
-        for (let tV = 0; tV < VV.length; tV++) {
-          let pV = VV.charCodeAt(tV);
-          pV < 128 ? XV[PV++] = pV : pV < 2048 ? (XV[PV++] = pV >> 6 | 192, XV[PV++] = 63 & pV | 128) : 55296 === (64512 & pV) && tV + 1 < VV.length && 56320 === (64512 & VV.charCodeAt(tV + 1)) ? (pV = 65536 + ((1023 & pV) << 10) + (1023 & VV.charCodeAt(++tV)), XV[PV++] = pV >> 18 | 240, XV[PV++] = pV >> 12 & 63 | 128, XV[PV++] = pV >> 6 & 63 | 128, XV[PV++] = 63 & pV | 128) : (XV[PV++] = pV >> 12 | 224, XV[PV++] = pV >> 6 & 63 | 128, XV[PV++] = 63 & pV | 128)
+    var qU = yU(43384),
+      RU = yU(43388),
+      DU = yU(39975),
+      VU = yU(43584),
+      kU = yU(43621),
+      MU = yU(43562),
+      ZU = yU(43483);
+    let nU = (() => {
+      var UU;
+      let oU, yU, VU, kU, nU, TU, hU, PU, pU, mU, CU, wU = [],
+        KU = [],
+        FU = [],
+        eU = [],
+        lU = [],
+        sU = [],
+        rU = [],
+        aU = [],
+        OU = [],
+        JU = [],
+        GU = [],
+        YU = [],
+        QU = [],
+        AU = [],
+        HU = [],
+        bU = [],
+        xU = [],
+        NU = [],
+        zU = [],
+        vU = [],
+        tU = [],
+        gU = [];
+      return UU = class {
+        constructor() {
+          this.keysUp = (0, qU.j)(this, wU, [38]), this.keysUpward = ((0, qU.j)(this, KU), (0, qU.j)(this, FU, [33])), this.keysDown = ((0, qU.j)(this, eU), (0, qU.j)(this, lU, [40])), this.keysDownward = ((0, qU.j)(this, sU), (0, qU.j)(this, rU, [34])), this.keysLeft = ((0, qU.j)(this, aU), (0, qU.j)(this, OU, [37])), this.keysRight = ((0, qU.j)(this, JU), (0, qU.j)(this, GU, [39])), this.rotationSpeed = ((0, qU.j)(this, YU), (0, qU.j)(this, QU, .5)), this.keysRotateLeft = ((0, qU.j)(this, AU), (0, qU.j)(this, HU, [])), this.keysRotateRight = ((0, qU.j)(this, bU), (0, qU.j)(this, xU, [])), this.keysRotateUp = ((0, qU.j)(this, NU), (0, qU.j)(this, zU, [])), this.keysRotateDown = ((0, qU.j)(this, vU), (0, qU.j)(this, tU, [])), this._keys = ((0, qU.j)(this, gU), new Array)
         }
-        return XV
-      },
-      pV = {
-        byteToCharMap_: null,
-        charToByteMap_: null,
-        byteToCharMapWebSafe_: null,
-        charToByteMapWebSafe_: null,
-        ENCODED_VALS_BASE: "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789",
-        get ENCODED_VALS() {
-          return this.ENCODED_VALS_BASE + "+/="
-        },
-        get ENCODED_VALS_WEBSAFE() {
-          return this.ENCODED_VALS_BASE + "-_."
-        },
-        HAS_NATIVE_SUPPORT: "function" === typeof atob,
-        encodeByteArray(VV, XV) {
-          if (!Array.isArray(VV)) throw Error("encodeByteArray takes an array as a parameter");
-          this.init_();
-          const PV = XV ? this.byteToCharMapWebSafe_ : this.byteToCharMap_,
-            tV = [];
-          for (let pV = 0; pV < VV.length; pV += 3) {
-            const XV = VV[pV],
-              fV = pV + 1 < VV.length,
-              IV = fV ? VV[pV + 1] : 0,
-              SV = pV + 2 < VV.length,
-              gV = SV ? VV[pV + 2] : 0,
-              jV = XV >> 2,
-              ZV = (3 & XV) << 4 | IV >> 4;
-            let cV = (15 & IV) << 2 | gV >> 6,
-              bV = 63 & gV;
-            SV || (bV = 64, fV || (cV = 64)), tV.push(PV[jV], PV[ZV], PV[cV], PV[bV])
-          }
-          return tV.join("")
-        },
-        encodeString(VV, XV) {
-          return this.HAS_NATIVE_SUPPORT && !XV ? btoa(VV) : this.encodeByteArray(tV(VV), XV)
-        },
-        decodeString(VV, XV) {
-          return this.HAS_NATIVE_SUPPORT && !XV ? atob(VV) : function(VV) {
-            const XV = [];
-            let PV = 0,
-              tV = 0;
-            for (; PV < VV.length;) {
-              const pV = VV[PV++];
-              if (pV < 128) XV[tV++] = String.fromCharCode(pV);
-              else if (pV > 191 && pV < 224) {
-                const fV = VV[PV++];
-                XV[tV++] = String.fromCharCode((31 & pV) << 6 | 63 & fV)
-              } else if (pV > 239 && pV < 365) {
-                const fV = ((7 & pV) << 18 | (63 & VV[PV++]) << 12 | (63 & VV[PV++]) << 6 | 63 & VV[PV++]) - 65536;
-                XV[tV++] = String.fromCharCode(55296 + (fV >> 10)), XV[tV++] = String.fromCharCode(56320 + (1023 & fV))
-              } else {
-                const fV = VV[PV++],
-                  IV = VV[PV++];
-                XV[tV++] = String.fromCharCode((15 & pV) << 12 | (63 & fV) << 6 | 63 & IV)
-              }
-            }
-            return XV.join("")
-          }(this.decodeStringToByteArray(VV, XV))
-        },
-        decodeStringToByteArray(VV, XV) {
-          this.init_();
-          const PV = XV ? this.charToByteMapWebSafe_ : this.charToByteMap_,
-            tV = [];
-          for (let pV = 0; pV < VV.length;) {
-            const XV = PV[VV.charAt(pV++)],
-              IV = pV < VV.length ? PV[VV.charAt(pV)] : 0;
-            ++pV;
-            const SV = pV < VV.length ? PV[VV.charAt(pV)] : 64;
-            ++pV;
-            const gV = pV < VV.length ? PV[VV.charAt(pV)] : 64;
-            if (++pV, null == XV || null == IV || null == SV || null == gV) throw new fV;
-            const jV = XV << 2 | IV >> 4;
-            if (tV.push(jV), 64 !== SV) {
-              const VV = IV << 4 & 240 | SV >> 2;
-              if (tV.push(VV), 64 !== gV) {
-                const VV = SV << 6 & 192 | gV;
-                tV.push(VV)
-              }
-            }
-          }
-          return tV
-        },
-        init_() {
-          if (!this.byteToCharMap_) {
-            this.byteToCharMap_ = {}, this.charToByteMap_ = {}, this.byteToCharMapWebSafe_ = {}, this.charToByteMapWebSafe_ = {};
-            for (let VV = 0; VV < this.ENCODED_VALS.length; VV++) this.byteToCharMap_[VV] = this.ENCODED_VALS.charAt(VV), this.charToByteMap_[this.byteToCharMap_[VV]] = VV, this.byteToCharMapWebSafe_[VV] = this.ENCODED_VALS_WEBSAFE.charAt(VV), this.charToByteMapWebSafe_[this.byteToCharMapWebSafe_[VV]] = VV, VV >= this.ENCODED_VALS_BASE.length && (this.charToByteMap_[this.ENCODED_VALS_WEBSAFE.charAt(VV)] = VV, this.charToByteMapWebSafe_[this.ENCODED_VALS.charAt(VV)] = VV)
-          }
-        }
-      };
-    class fV extends Error {
-      constructor() {
-        super(...arguments), this.name = "DecodeBase64StringError"
-      }
-    }
-    const IV = function(VV) {
-        return function(VV) {
-          const XV = tV(VV);
-          return pV.encodeByteArray(XV, !0)
-        }(VV).replace(/\./g, "")
-      },
-      SV = function(VV) {
-        try {
-          return pV.decodeString(VV, !0)
-        } catch (XV) {
-          console.error("base64Decode failed: ", XV)
-        }
-        return null
-      };
-    const gV = () => function() {
-        if ("undefined" !== typeof self) return self;
-        if ("undefined" !== typeof window) return window;
-        if ("undefined" !== typeof PV.g) return PV.g;
-        throw new Error("Unable to locate global object.")
-      }().__FIREBASE_DEFAULTS__,
-      jV = () => {
-        try {
-          return gV() || (() => {
-            if ("undefined" === typeof process) return
-          })() || (() => {
-            if ("undefined" === typeof document) return;
-            let VV;
-            try {
-              VV = document.cookie.match(/__FIREBASE_DEFAULTS__=([^;]+)/)
-            } catch (PV) {
-              return
-            }
-            const XV = VV && SV(VV[1]);
-            return XV && JSON.parse(XV)
-          })()
-        } catch (VV) {
-          return void console.info(`Unable to get __FIREBASE_DEFAULTS__ due to: ${VV}`)
-        }
-      },
-      ZV = VV => {
-        var XV, PV;
-        return null === (PV = null === (XV = jV()) || void 0 === XV ? void 0 : XV.emulatorHosts) || void 0 === PV ? void 0 : PV[VV]
-      },
-      cV = () => {
-        var VV;
-        return null === (VV = jV()) || void 0 === VV ? void 0 : VV.config
-      },
-      bV = VV => {
-        var XV;
-        return null === (XV = jV()) || void 0 === XV ? void 0 : XV[`_${VV}`]
-      };
-    class kV {
-      constructor() {
-        this.reject = () => {}, this.resolve = () => {}, this.promise = new Promise(((VV, XV) => {
-          this.resolve = VV, this.reject = XV
-        }))
-      }
-      wrapCallback(VV) {
-        return (XV, PV) => {
-          XV ? this.reject(XV) : this.resolve(PV), "function" === typeof VV && (this.promise.catch((() => {})), 1 === VV.length ? VV(XV) : VV(XV, PV))
-        }
-      }
-    }
-
-    function LV() {
-      return "undefined" !== typeof navigator && "string" === typeof navigator.userAgent ? navigator.userAgent : ""
-    }
-
-    function TV() {
-      return "undefined" !== typeof window && !!(window.cordova || window.phonegap || window.PhoneGap) && /ios|iphone|ipod|ipad|android|blackberry|iemobile/i.test(LV())
-    }
-
-    function wV() {
-      const VV = "object" === typeof chrome ? chrome.runtime : "object" === typeof browser ? browser.runtime : void 0;
-      return "object" === typeof VV && void 0 !== VV.id
-    }
-
-    function nV() {
-      return "object" === typeof navigator && "ReactNative" === navigator.product
-    }
-
-    function eV() {
-      const VV = LV();
-      return VV.indexOf("MSIE ") >= 0 || VV.indexOf("Trident/") >= 0
-    }
-
-    function sV() {
-      try {
-        return "object" === typeof indexedDB
-      } catch (VV) {
-        return !1
-      }
-    }
-
-    function YV() {
-      return new Promise(((VV, XV) => {
-        try {
-          let PV = !0;
-          const tV = "validate-browser-context-for-indexeddb-analytics-module",
-            pV = self.indexedDB.open(tV);
-          pV.onsuccess = () => {
-            pV.result.close(), PV || self.indexedDB.deleteDatabase(tV), VV(!0)
-          }, pV.onupgradeneeded = () => {
-            PV = !1
-          }, pV.onerror = () => {
-            var VV;
-            XV((null === (VV = pV.error) || void 0 === VV ? void 0 : VV.message) || "")
-          }
-        } catch (PV) {
-          XV(PV)
-        }
-      }))
-    }
-
-    function UV() {
-      return !("undefined" === typeof navigator || !navigator.cookieEnabled)
-    }
-    class CV extends Error {
-      constructor(VV, XV, PV) {
-        super(XV), this.code = VV, this.customData = PV, this.name = "FirebaseError", Object.setPrototypeOf(this, CV.prototype), Error.captureStackTrace && Error.captureStackTrace(this, lV.prototype.create)
-      }
-    }
-    class lV {
-      constructor(VV, XV, PV) {
-        this.service = VV, this.serviceName = XV, this.errors = PV
-      }
-      create(VV) {
-        const XV = (arguments.length <= 1 ? void 0 : arguments[1]) || {},
-          PV = `${this.service}/${VV}`,
-          tV = this.errors[VV],
-          pV = tV ? function(VV, XV) {
-            return VV.replace(EV, ((VV, PV) => {
-              const tV = XV[PV];
-              return null != tV ? String(tV) : `<${PV}?>`
-            }))
-          }(tV, XV) : "Error",
-          fV = `${this.serviceName}: ${pV} (${PV}).`;
-        return new CV(PV, fV, XV)
-      }
-    }
-    const EV = /\{\$([^}]+)}/g;
-
-    function OV(VV) {
-      for (const XV in VV)
-        if (Object.prototype.hasOwnProperty.call(VV, XV)) return !1;
-      return !0
-    }
-
-    function FV(VV, XV) {
-      if (VV === XV) return !0;
-      const PV = Object.keys(VV),
-        tV = Object.keys(XV);
-      for (const pV of PV) {
-        if (!tV.includes(pV)) return !1;
-        const PV = VV[pV],
-          fV = XV[pV];
-        if (KV(PV) && KV(fV)) {
-          if (!FV(PV, fV)) return !1
-        } else if (PV !== fV) return !1
-      }
-      for (const pV of tV)
-        if (!PV.includes(pV)) return !1;
-      return !0
-    }
-
-    function KV(VV) {
-      return null !== VV && "object" === typeof VV
-    }
-
-    function rV(VV) {
-      const XV = [];
-      for (const [PV, tV] of Object.entries(VV)) Array.isArray(tV) ? tV.forEach((VV => {
-        XV.push(encodeURIComponent(PV) + "=" + encodeURIComponent(VV))
-      })) : XV.push(encodeURIComponent(PV) + "=" + encodeURIComponent(tV));
-      return XV.length ? "&" + XV.join("&") : ""
-    }
-
-    function WV(VV) {
-      const XV = {};
-      return VV.replace(/^\?/, "").split("&").forEach((VV => {
-        if (VV) {
-          const [PV, tV] = VV.split("=");
-          XV[decodeURIComponent(PV)] = decodeURIComponent(tV)
-        }
-      })), XV
-    }
-
-    function dV(VV) {
-      const XV = VV.indexOf("?");
-      if (!XV) return "";
-      const PV = VV.indexOf("#", XV);
-      return VV.substring(XV, PV > 0 ? PV : void 0)
-    }
-
-    function aV(VV, XV) {
-      const PV = new iV(VV, XV);
-      return PV.subscribe.bind(PV)
-    }
-    class iV {
-      constructor(VV, XV) {
-        this.observers = [], this.unsubscribes = [], this.observerCount = 0, this.task = Promise.resolve(), this.finalized = !1, this.onNoObservers = XV, this.task.then((() => {
-          VV(this)
-        })).catch((VV => {
-          this.error(VV)
-        }))
-      }
-      next(VV) {
-        this.forEachObserver((XV => {
-          XV.next(VV)
-        }))
-      }
-      error(VV) {
-        this.forEachObserver((XV => {
-          XV.error(VV)
-        })), this.close(VV)
-      }
-      complete() {
-        this.forEachObserver((VV => {
-          VV.complete()
-        })), this.close()
-      }
-      subscribe(VV, XV, PV) {
-        let tV;
-        if (void 0 === VV && void 0 === XV && void 0 === PV) throw new Error("Missing Observer.");
-        tV = function(VV, XV) {
-          if ("object" !== typeof VV || null === VV) return !1;
-          for (const PV of XV)
-            if (PV in VV && "function" === typeof VV[PV]) return !0;
-          return !1
-        }(VV, ["next", "error", "complete"]) ? VV : {
-          next: VV,
-          error: XV,
-          complete: PV
-        }, void 0 === tV.next && (tV.next = zV), void 0 === tV.error && (tV.error = zV), void 0 === tV.complete && (tV.complete = zV);
-        const pV = this.unsubscribeOne.bind(this, this.observers.length);
-        return this.finalized && this.task.then((() => {
-          try {
-            this.finalError ? tV.error(this.finalError) : tV.complete()
-          } catch (VV) {}
-        })), this.observers.push(tV), pV
-      }
-      unsubscribeOne(VV) {
-        void 0 !== this.observers && void 0 !== this.observers[VV] && (delete this.observers[VV], this.observerCount -= 1, 0 === this.observerCount && void 0 !== this.onNoObservers && this.onNoObservers(this))
-      }
-      forEachObserver(VV) {
-        if (!this.finalized)
-          for (let XV = 0; XV < this.observers.length; XV++) this.sendOne(XV, VV)
-      }
-      sendOne(VV, XV) {
-        this.task.then((() => {
-          if (void 0 !== this.observers && void 0 !== this.observers[VV]) try {
-            XV(this.observers[VV])
-          } catch (PV) {
-            "undefined" !== typeof console && console.error && console.error(PV)
-          }
-        }))
-      }
-      close(VV) {
-        this.finalized || (this.finalized = !0, void 0 !== VV && (this.finalError = VV), this.task.then((() => {
-          this.observers = void 0, this.onNoObservers = void 0
-        })))
-      }
-    }
-
-    function zV() {}
-    const uV = 1e3,
-      vV = 2,
-      DV = 144e5,
-      BV = .5;
-
-    function QV(VV) {
-      let XV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : vV;
-      const PV = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : uV) * Math.pow(XV, VV),
-        tV = Math.round(BV * PV * (Math.random() - .5) * 2);
-      return Math.min(DV, PV + tV)
-    }
-
-    function oV(VV) {
-      return VV && VV._delegate ? VV._delegate : VV
-    }
-  },
-  43821: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => fV.j,
-      e: () => cX,
-      f: () => HV,
-      g: () => PX,
-      k: () => tX,
-      n: () => VX,
-      p: () => SX,
-      s: () => XX,
-      t: () => fX,
-      w: () => pX,
-      x: () => IX,
-      B: () => TX,
-      D: () => kX,
-      C: () => LX,
-      H: () => bX,
-      J: () => nX,
-      K: () => wX,
-      O: () => eX
-    });
-    var tV = PV(43825),
-      pV = PV(43836),
-      fV = PV(43829);
-    let IV, SV;
-    const gV = new WeakMap,
-      jV = new WeakMap,
-      ZV = new WeakMap,
-      cV = new WeakMap,
-      bV = new WeakMap;
-    let kV = {
-      get(VV, XV, PV) {
-        if (VV instanceof IDBTransaction) {
-          if ("done" === XV) return jV.get(VV);
-          if ("objectStoreNames" === XV) return VV.objectStoreNames || ZV.get(VV);
-          if ("store" === XV) return PV.objectStoreNames[1] ? void 0 : PV.objectStore(PV.objectStoreNames[0])
-        }
-        return wV(VV[XV])
-      },
-      set: (VV, XV, PV) => (VV[XV] = PV, !0),
-      has: (VV, XV) => VV instanceof IDBTransaction && ("done" === XV || "store" === XV) || XV in VV
-    };
-
-    function LV(VV) {
-      return VV !== IDBDatabase.prototype.transaction || "objectStoreNames" in IDBTransaction.prototype ? (SV || (SV = [IDBCursor.prototype.advance, IDBCursor.prototype.continue, IDBCursor.prototype.continuePrimaryKey])).includes(VV) ? function() {
-        for (var XV = arguments.length, PV = new Array(XV), tV = 0; tV < XV; tV++) PV[tV] = arguments[tV];
-        return VV.apply(nV(this), PV), wV(gV.get(this))
-      } : function() {
-        for (var XV = arguments.length, PV = new Array(XV), tV = 0; tV < XV; tV++) PV[tV] = arguments[tV];
-        return wV(VV.apply(nV(this), PV))
-      } : function(XV) {
-        for (var PV = arguments.length, tV = new Array(PV > 1 ? PV - 1 : 0), pV = 1; pV < PV; pV++) tV[pV - 1] = arguments[pV];
-        const fV = VV.call(nV(this), XV, ...tV);
-        return ZV.set(fV, XV.sort ? XV.sort() : [XV]), wV(fV)
-      }
-    }
-
-    function TV(VV) {
-      return "function" === typeof VV ? LV(VV) : (VV instanceof IDBTransaction && function(VV) {
-        if (jV.has(VV)) return;
-        const XV = new Promise(((XV, PV) => {
-          const tV = () => {
-              VV.removeEventListener("complete", pV), VV.removeEventListener("error", fV), VV.removeEventListener("abort", fV)
-            },
-            pV = () => {
-              XV(), tV()
-            },
-            fV = () => {
-              PV(VV.error || new DOMException("AbortError", "AbortError")), tV()
-            };
-          VV.addEventListener("complete", pV), VV.addEventListener("error", fV), VV.addEventListener("abort", fV)
-        }));
-        jV.set(VV, XV)
-      }(VV), XV = VV, (IV || (IV = [IDBDatabase, IDBObjectStore, IDBIndex, IDBCursor, IDBTransaction])).some((VV => XV instanceof VV)) ? new Proxy(VV, kV) : VV);
-      var XV
-    }
-
-    function wV(VV) {
-      if (VV instanceof IDBRequest) return function(VV) {
-        const XV = new Promise(((XV, PV) => {
-          const tV = () => {
-              VV.removeEventListener("success", pV), VV.removeEventListener("error", fV)
-            },
-            pV = () => {
-              XV(wV(VV.result)), tV()
-            },
-            fV = () => {
-              PV(VV.error), tV()
-            };
-          VV.addEventListener("success", pV), VV.addEventListener("error", fV)
-        }));
-        return XV.then((XV => {
-          XV instanceof IDBCursor && gV.set(XV, VV)
-        })).catch((() => {})), bV.set(XV, VV), XV
-      }(VV);
-      if (cV.has(VV)) return cV.get(VV);
-      const XV = TV(VV);
-      return XV !== VV && (cV.set(VV, XV), bV.set(XV, VV)), XV
-    }
-    const nV = VV => bV.get(VV);
-    const eV = ["get", "getKey", "getAll", "getAllKeys", "count"],
-      sV = ["put", "add", "delete", "clear"],
-      YV = new Map;
-
-    function UV(VV, XV) {
-      if (!(VV instanceof IDBDatabase) || XV in VV || "string" !== typeof XV) return;
-      if (YV.get(XV)) return YV.get(XV);
-      const PV = XV.replace(/FromIndex$/, ""),
-        tV = XV !== PV,
-        pV = sV.includes(PV);
-      if (!(PV in (tV ? IDBIndex : IDBObjectStore).prototype) || !pV && !eV.includes(PV)) return;
-      const fV = async function(VV) {
-        const XV = this.transaction(VV, pV ? "readwrite" : "readonly");
-        let fV = XV.store;
-        for (var IV = arguments.length, SV = new Array(IV > 1 ? IV - 1 : 0), gV = 1; gV < IV; gV++) SV[gV - 1] = arguments[gV];
-        return tV && (fV = fV.index(SV.shift())), (await Promise.all([fV[PV](...SV), pV && XV.done]))[0]
-      };
-      return YV.set(XV, fV), fV
-    }
-    kV = (VV => ({
-      ...VV,
-      get: (XV, PV, tV) => UV(XV, PV) || VV.get(XV, PV, tV),
-      has: (XV, PV) => !!UV(XV, PV) || VV.has(XV, PV)
-    }))(kV);
-    class CV {
-      constructor(VV) {
-        this.container = VV
-      }
-      getPlatformInfoString() {
-        return this.container.getProviders().map((VV => {
-          if (function(VV) {
-              const XV = VV.getComponent();
-              return "VERSION" === (null === XV || void 0 === XV ? void 0 : XV.type)
-            }(VV)) {
-            const XV = VV.getImmediate();
-            return `${XV.library}/${XV.version}`
-          }
-          return null
-        })).filter((VV => VV)).join(" ")
-      }
-    }
-    const lV = "@firebase/app",
-      EV = "0.9.13",
-      OV = new pV.f("@firebase/app"),
-      FV = "@firebase/app-compat",
-      KV = "@firebase/analytics-compat",
-      rV = "@firebase/analytics",
-      WV = "@firebase/app-check-compat",
-      dV = "@firebase/app-check",
-      aV = "@firebase/auth",
-      iV = "@firebase/auth-compat",
-      zV = "@firebase/database",
-      uV = "@firebase/database-compat",
-      vV = "@firebase/functions",
-      DV = "@firebase/functions-compat",
-      BV = "@firebase/installations",
-      QV = "@firebase/installations-compat",
-      oV = "@firebase/messaging",
-      hV = "@firebase/messaging-compat",
-      qV = "@firebase/performance",
-      GV = "@firebase/performance-compat",
-      JV = "@firebase/remote-config",
-      NV = "@firebase/remote-config-compat",
-      RV = "@firebase/storage",
-      MV = "@firebase/storage-compat",
-      AV = "@firebase/firestore",
-      yV = "@firebase/firestore-compat",
-      xV = "firebase",
-      HV = "[DEFAULT]",
-      mV = {
-        [lV]: "fire-core",
-        [FV]: "fire-core-compat",
-        [rV]: "fire-analytics",
-        [KV]: "fire-analytics-compat",
-        [dV]: "fire-app-check",
-        [WV]: "fire-app-check-compat",
-        [aV]: "fire-auth",
-        [iV]: "fire-auth-compat",
-        [zV]: "fire-rtdb",
-        [uV]: "fire-rtdb-compat",
-        [vV]: "fire-fn",
-        [DV]: "fire-fn-compat",
-        [BV]: "fire-iid",
-        [QV]: "fire-iid-compat",
-        [oV]: "fire-fcm",
-        [hV]: "fire-fcm-compat",
-        [qV]: "fire-perf",
-        [GV]: "fire-perf-compat",
-        [JV]: "fire-rc",
-        [NV]: "fire-rc-compat",
-        [RV]: "fire-gcs",
-        [MV]: "fire-gcs-compat",
-        [AV]: "fire-fst",
-        [yV]: "fire-fst-compat",
-        "fire-js": "fire-js",
-        [xV]: "fire-js-all"
-      },
-      VX = new Map,
-      XX = new Map;
-
-    function PX(VV, XV) {
-      try {
-        VV.container.mN(XV)
-      } catch (PV) {
-        OV.debug(`Component ${XV.name} failed to register with FirebaseApp ${VV.name}`, PV)
-      }
-    }
-
-    function tX(VV, XV) {
-      VV.container.addOrOverwriteComponent(XV)
-    }
-
-    function pX(VV) {
-      const XV = VV.name;
-      if (XX.has(XV)) return OV.debug(`There were multiple attempts to register component ${XV}.`), !1;
-      XX.set(XV, VV);
-      for (const PV of VX.values()) PX(PV, VV);
-      return !0
-    }
-
-    function fX(VV, XV) {
-      const PV = VV.container.getProvider("heartbeat").getImmediate({
-        optional: !0
-      });
-      return PV && PV.triggerHeartbeat(), VV.container.getProvider(XV)
-    }
-
-    function IX(VV, XV) {
-      let PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : HV;
-      fX(VV, XV).clearInstance(PV)
-    }
-
-    function SX() {
-      XX.clear()
-    }
-    const gX = {
-        "no-app": "No Firebase App '{$appName}' has been created - call initializeApp() first",
-        "bad-app-name": "Illegal App name: '{$appName}",
-        "duplicate-app": "Firebase App named '{$appName}' already exists with different options or config",
-        "app-deleted": "Firebase App named '{$appName}' already deleted",
-        "no-options": "Need to provide options, when not being deployed to hosting via source.",
-        "invalid-app-argument": "firebase.{$appName}() takes either no argument or a Firebase App instance.",
-        "invalid-log-argument": "First argument to `onLog` must be null or a function.",
-        "idb-open": "Error thrown when opening IndexedDB. Original error: {$originalErrorMessage}.",
-        "idb-get": "Error thrown when reading from IndexedDB. Original error: {$originalErrorMessage}.",
-        "idb-set": "Error thrown when writing to IndexedDB. Original error: {$originalErrorMessage}.",
-        "idb-delete": "Error thrown when deleting from IndexedDB. Original error: {$originalErrorMessage}."
-      },
-      jX = new fV.i("app", "Firebase", gX);
-    class ZX {
-      constructor(VV, XV, PV) {
-        this._isDeleted = !1, this._options = Object.assign({}, VV), this._config = Object.assign({}, XV), this._name = XV.name, this._automaticDataCollectionEnabled = XV.automaticDataCollectionEnabled, this._container = PV, this.container.mN(new tV.f("app", (() => this), "PUBLIC"))
-      }
-      get automaticDataCollectionEnabled() {
-        return this.checkDestroyed(), this._automaticDataCollectionEnabled
-      }
-      set automaticDataCollectionEnabled(VV) {
-        this.checkDestroyed(), this._automaticDataCollectionEnabled = VV
-      }
-      get name() {
-        return this.checkDestroyed(), this._name
-      }
-      get options() {
-        return this.checkDestroyed(), this._options
-      }
-      get config() {
-        return this.checkDestroyed(), this._config
-      }
-      get container() {
-        return this._container
-      }
-      get isDeleted() {
-        return this._isDeleted
-      }
-      set isDeleted(VV) {
-        this._isDeleted = VV
-      }
-      checkDestroyed() {
-        if (this.isDeleted) throw jX.create("app-deleted", {
-          appName: this._name
-        })
-      }
-    }
-    const cX = "9.23.0";
-
-    function bX(VV) {
-      let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        PV = VV;
-      if ("object" !== typeof XV) {
-        XV = {
-          name: XV
-        }
-      }
-      const pV = Object.assign({
-          name: HV,
-          automaticDataCollectionEnabled: !1
-        }, XV),
-        IV = pV.name;
-      if ("string" !== typeof IV || !IV) throw jX.create("bad-app-name", {
-        appName: String(IV)
-      });
-      if (PV || (PV = (0, fV.E)()), !PV) throw jX.create("no-options");
-      const SV = VX.get(IV);
-      if (SV) {
-        if ((0, fV.A)(PV, SV.options) && (0, fV.A)(pV, SV.config)) return SV;
-        throw jX.create("duplicate-app", {
-          appName: IV
-        })
-      }
-      const gV = new tV.e(IV);
-      for (const tV of XX.values()) gV.mN(tV);
-      const jV = new ZX(PV, pV, gV);
-      return VX.set(IV, jV), jV
-    }
-
-    function kX() {
-      let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : HV;
-      const XV = VX.get(VV);
-      if (!XV && VV === HV && (0, fV.E)()) return bX();
-      if (!XV) throw jX.create("no-app", {
-        appName: VV
-      });
-      return XV
-    }
-
-    function LX() {
-      return Array.from(VX.values())
-    }
-    async function TX(VV) {
-      const XV = VV.name;
-      VX.has(XV) && (VX.delete(XV), await Promise.all(VV.container.getProviders().map((VV => VV.delete()))), VV.isDeleted = !0)
-    }
-
-    function wX(VV, XV, PV) {
-      var pV;
-      let fV = null !== (pV = mV[VV]) && void 0 !== pV ? pV : VV;
-      PV && (fV += `-${PV}`);
-      const IV = fV.match(/\s|\//),
-        SV = XV.match(/\s|\//);
-      if (IV || SV) {
-        const VV = [`Unable to register library "${fV}" with version "${XV}":`];
-        return IV && VV.push(`library name "${fV}" contains illegal characters (whitespace or "/")`), IV && SV && VV.push("and"), SV && VV.push(`version name "${XV}" contains illegal characters (whitespace or "/")`), void OV.warn(VV.join(" "))
-      }
-      pX(new tV.f(`${fV}-version`, (() => ({
-        library: fV,
-        version: XV
-      })), "VERSION"))
-    }
-
-    function nX(VV, XV) {
-      if (null !== VV && "function" !== typeof VV) throw jX.create("invalid-log-argument");
-      (0, pV.k)(VV, XV)
-    }
-
-    function eX(VV) {
-      (0, pV.h)(VV)
-    }
-    const sX = "firebase-heartbeat-store";
-    let YX = null;
-
-    function UX() {
-      return YX || (YX = function(VV, XV) {
-        let {
-          blocked: PV,
-          upgrade: tV,
-          blocking: pV,
-          terminated: fV
-        } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        const IV = indexedDB.open(VV, XV),
-          SV = wV(IV);
-        return tV && IV.addEventListener("upgradeneeded", (VV => {
-          tV(wV(IV.result), VV.oldVersion, VV.newVersion, wV(IV.transaction), VV)
-        })), PV && IV.addEventListener("blocked", (VV => PV(VV.oldVersion, VV.newVersion, VV))), SV.then((VV => {
-          fV && VV.addEventListener("close", (() => fV())), pV && VV.addEventListener("versionchange", (VV => pV(VV.oldVersion, VV.newVersion, VV)))
-        })).catch((() => {})), SV
-      }("firebase-heartbeat-database", 1, {
-        upgrade: (VV, XV) => {
-          if (0 === XV) VV.createObjectStore(sX)
-        }
-      }).catch((VV => {
-        throw jX.create("idb-open", {
-          originalErrorMessage: VV.message
-        })
-      }))), YX
-    }
-    async function CX(VV, XV) {
-      try {
-        const PV = (await UX()).transaction(sX, "readwrite"),
-          tV = PV.objectStore(sX);
-        await tV.put(XV, lX(VV)), await PV.done
-      } catch (PV) {
-        if (PV instanceof fV.j) OV.warn(PV.message);
-        else {
-          const VV = jX.create("idb-set", {
-            originalErrorMessage: null === PV || void 0 === PV ? void 0 : PV.message
-          });
-          OV.warn(VV.message)
-        }
-      }
-    }
-
-    function lX(VV) {
-      return `${VV.name}!${VV.options.appId}`
-    }
-    class EX {
-      constructor(VV) {
-        this.container = VV, this._heartbeatsCache = null;
-        const XV = this.container.getProvider("app").getImmediate();
-        this.ET = new FX(XV), this._heartbeatsCachePromise = this.ET.read().then((VV => (this._heartbeatsCache = VV, VV)))
-      }
-      async triggerHeartbeat() {
-        const VV = this.container.getProvider("platform-logger").getImmediate().getPlatformInfoString(),
-          XV = OX();
-        if (null === this._heartbeatsCache && (this._heartbeatsCache = await this._heartbeatsCachePromise), this._heartbeatsCache.lastSentHeartbeatDate !== XV && !this._heartbeatsCache.heartbeats.some((VV => VV.date === XV))) return this._heartbeatsCache.heartbeats.push({
-          date: XV,
-          agent: VV
-        }), this._heartbeatsCache.heartbeats = this._heartbeatsCache.heartbeats.filter((VV => {
-          const XV = new Date(VV.date).valueOf();
-          return Date.now() - XV <= 2592e6
-        })), this.ET.overwrite(this._heartbeatsCache)
-      }
-      async getHeartbeatsHeader() {
-        if (null === this._heartbeatsCache && await this._heartbeatsCachePromise, null === this._heartbeatsCache || 0 === this._heartbeatsCache.heartbeats.length) return "";
-        const VV = OX(),
-          {
-            heartbeatsToSend: XV,
-            unsentEntries: PV
-          } = function(VV) {
-            let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1024;
-            const PV = [];
-            let tV = VV.slice();
-            for (const pV of VV) {
-              const VV = PV.find((VV => VV.agent === pV.agent));
-              if (VV) {
-                if (VV.dates.push(pV.date), KX(PV) > XV) {
-                  VV.dates.pop();
-                  break
+        attachControl(UU) {
+          UU = ZU.m.BackCompatCameraNoPreventDefault(arguments), this._onCanvasBlurObserver || (this._scene = this.camera.iW(), this._engine = this._scene.Ep(), this._onCanvasBlurObserver = this._engine.onCanvasBlurObservable.add((() => {
+            this._keys.length = 0
+          })), this._onKeyboardObserver = this._scene.onKeyboardObservable.add((oU => {
+            const yU = oU.event;
+            if (!yU.metaKey)
+              if (oU.type === MU.e.KEYDOWN) {
+                if (-1 !== this.keysUp.indexOf(yU.keyCode) || -1 !== this.keysDown.indexOf(yU.keyCode) || -1 !== this.keysLeft.indexOf(yU.keyCode) || -1 !== this.keysRight.indexOf(yU.keyCode) || -1 !== this.keysUpward.indexOf(yU.keyCode) || -1 !== this.keysDownward.indexOf(yU.keyCode) || -1 !== this.keysRotateLeft.indexOf(yU.keyCode) || -1 !== this.keysRotateRight.indexOf(yU.keyCode) || -1 !== this.keysRotateUp.indexOf(yU.keyCode) || -1 !== this.keysRotateDown.indexOf(yU.keyCode)) {
+                  -1 === this._keys.indexOf(yU.keyCode) && this._keys.push(yU.keyCode), UU || yU.preventDefault()
                 }
-              } else if (PV.push({
-                  agent: pV.agent,
-                  dates: [pV.date]
-                }), KX(PV) > XV) {
-                PV.pop();
-                break
-              }
-              tV = tV.slice(1)
+              } else if (-1 !== this.keysUp.indexOf(yU.keyCode) || -1 !== this.keysDown.indexOf(yU.keyCode) || -1 !== this.keysLeft.indexOf(yU.keyCode) || -1 !== this.keysRight.indexOf(yU.keyCode) || -1 !== this.keysUpward.indexOf(yU.keyCode) || -1 !== this.keysDownward.indexOf(yU.keyCode) || -1 !== this.keysRotateLeft.indexOf(yU.keyCode) || -1 !== this.keysRotateRight.indexOf(yU.keyCode) || -1 !== this.keysRotateUp.indexOf(yU.keyCode) || -1 !== this.keysRotateDown.indexOf(yU.keyCode)) {
+              const oU = this._keys.indexOf(yU.keyCode);
+              oU >= 0 && this._keys.splice(oU, 1), UU || yU.preventDefault()
             }
-            return {
-              heartbeatsToSend: PV,
-              unsentEntries: tV
+          })))
+        }
+        detachControl() {
+          this._scene && (this._onKeyboardObserver && this._scene.onKeyboardObservable.remove(this._onKeyboardObserver), this._onCanvasBlurObserver && this._engine.onCanvasBlurObservable.remove(this._onCanvasBlurObserver), this._onKeyboardObserver = null, this._onCanvasBlurObserver = null), this._keys.length = 0
+        }
+        checkInputs() {
+          if (this._onKeyboardObserver) {
+            const UU = this.camera,
+              oU = UU.movement.input,
+              yU = oU.getEntry("keyboard", "translate"),
+              qU = oU.getEntry("keyboard", "rotate"),
+              RU = qU?.sensitivity ?? 1,
+              VU = UU._localDirection.KqU(0, 0, 0);
+            for (let DU = 0; DU < this._keys.length; DU++) {
+              const oU = this._keys[DU]; - 1 !== this.keysLeft.indexOf(oU) ? VU.x -= 1 : -1 !== this.keysUp.indexOf(oU) ? VU.z += 1 : -1 !== this.keysRight.indexOf(oU) ? VU.x += 1 : -1 !== this.keysDown.indexOf(oU) ? VU.z -= 1 : -1 !== this.keysUpward.indexOf(oU) ? VU.y += 1 : -1 !== this.keysDownward.indexOf(oU) ? VU.y -= 1 : -1 !== this.keysRotateLeft.indexOf(oU) ? qU && (UU.cameraRotation.y -= this._getLocalRotation() * RU) : -1 !== this.keysRotateRight.indexOf(oU) ? qU && (UU.cameraRotation.y += this._getLocalRotation() * RU) : -1 !== this.keysRotateUp.indexOf(oU) ? qU && (UU.cameraRotation.x -= this._getLocalRotation() * RU) : -1 !== this.keysRotateDown.indexOf(oU) && qU && (UU.cameraRotation.x += this._getLocalRotation() * RU)
             }
-          }(this._heartbeatsCache.heartbeats),
-          tV = (0, fV.q)(JSON.stringify({
-            version: 2,
-            heartbeats: XV
-          }));
-        return this._heartbeatsCache.lastSentHeartbeatDate = VV, PV.length > 0 ? (this._heartbeatsCache.heartbeats = PV, await this.ET.overwrite(this._heartbeatsCache)) : (this._heartbeatsCache.heartbeats = [], this.ET.overwrite(this._heartbeatsCache)), tV
-      }
-    }
-
-    function OX() {
-      return (new Date).toISOString().substring(0, 10)
-    }
-    class FX {
-      constructor(VV) {
-        this.app = VV, this._canUseIndexedDBPromise = this.runIndexedDBEnvironmentCheck()
-      }
-      async runIndexedDBEnvironmentCheck() {
-        return !!(0, fV._)() && (0, fV.mb)().then((() => !0)).catch((() => !1))
-      }
-      async read() {
-        if (await this._canUseIndexedDBPromise) {
-          return await async function(VV) {
-            try {
-              const XV = await UX();
-              return await XV.transaction(sX).objectStore(sX).get(lX(VV))
-            } catch (XV) {
-              if (XV instanceof fV.j) OV.warn(XV.message);
-              else {
-                const VV = jX.create("idb-get", {
-                  originalErrorMessage: null === XV || void 0 === XV ? void 0 : XV.message
-                });
-                OV.warn(VV.message)
-              }
+            if (yU && (0 !== VU.x || 0 !== VU.y || 0 !== VU.z)) {
+              const oU = UU._computeLocalCameraSpeed() * (yU.sensitivity ?? 1);
+              VU.normalize().scaleInPlace(oU), UU.iW().useRightHandedSystem && (VU.z *= -1), UU.getViewMatrix().invertToRef(UU._cameraTransformMatrix), DU.q.TransformNormalToRef(VU, UU._cameraTransformMatrix, UU._transformedDirection), UU.cameraDirection.addInPlace(UU._transformedDirection)
             }
-          }(this.app) || {
-            heartbeats: []
           }
         }
-        return {
-          heartbeats: []
+        getClassName() {
+          return "FreeCameraKeyboardMoveInput"
         }
-      }
-      async overwrite(VV) {
-        var XV;
-        if (await this._canUseIndexedDBPromise) {
-          const PV = await this.read();
-          return CX(this.app, {
-            lastSentHeartbeatDate: null !== (XV = VV.lastSentHeartbeatDate) && void 0 !== XV ? XV : PV.lastSentHeartbeatDate,
-            heartbeats: VV.heartbeats
-          })
+        _onLostFocus() {
+          this._keys.length = 0
         }
-      }
-      async add(VV) {
-        var XV;
-        if (await this._canUseIndexedDBPromise) {
-          const PV = await this.read();
-          return CX(this.app, {
-            lastSentHeartbeatDate: null !== (XV = VV.lastSentHeartbeatDate) && void 0 !== XV ? XV : PV.lastSentHeartbeatDate,
-            heartbeats: [...PV.heartbeats, ...VV.heartbeats]
-          })
+        getSimpleName() {
+          return "keyboard"
         }
-      }
-    }
-
-    function KX(VV) {
-      return (0, fV.q)(JSON.stringify({
-        version: 2,
-        heartbeats: VV
-      })).length
-    }
-    var rX;
-    rX = "", pX(new tV.f("platform-logger", (VV => new CV(VV)), "PRIVATE")), pX(new tV.f("heartbeat", (VV => new EX(VV)), "PRIVATE")), wX(lV, EV, rX), wX(lV, EV, "esm2017"), wX("fire-js", "")
-  },
-  43825: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => SV,
-      f: () => pV
-    });
-    var tV = PV(43829);
-    class pV {
-      constructor(VV, XV, PV) {
-        this.name = VV, this.instanceFactory = XV, this.type = PV, this.multipleInstances = !1, this.serviceProps = {}, this.instantiationMode = "LAZY", this.onInstanceCreated = null
-      }
-      setInstantiationMode(VV) {
-        return this.instantiationMode = VV, this
-      }
-      setMultipleInstances(VV) {
-        return this.multipleInstances = VV, this
-      }
-      setServiceProps(VV) {
-        return this.serviceProps = VV, this
-      }
-      setInstanceCreatedCallback(VV) {
-        return this.onInstanceCreated = VV, this
-      }
-    }
-    const fV = "[DEFAULT]";
-    class IV {
-      constructor(VV, XV) {
-        this.name = VV, this.container = XV, this.component = null, this.instances = new Map, this.instancesDeferred = new Map, this.instancesOptions = new Map, this.onInitCallbacks = new Map
-      }
-      get(VV) {
-        const XV = this.normalizeInstanceIdentifier(VV);
-        if (!this.instancesDeferred.has(XV)) {
-          const VV = new tV.e;
-          if (this.instancesDeferred.set(XV, VV), this.isInitialized(XV) || this.shouldAutoInitialize()) try {
-            const PV = this.getOrInitializeService({
-              instanceIdentifier: XV
-            });
-            PV && VV.resolve(PV)
-          } catch (PV) {}
+        _getLocalRotation() {
+          const UU = this.camera._calculateHandednessMultiplier();
+          return this.rotationSpeed * this._engine.getDeltaTime() / 1e3 * UU
         }
-        return this.instancesDeferred.get(XV).promise
-      }
-      getImmediate(VV) {
-        var XV;
-        const PV = this.normalizeInstanceIdentifier(null === VV || void 0 === VV ? void 0 : VV.identifier),
-          tV = null !== (XV = null === VV || void 0 === VV ? void 0 : VV.optional) && void 0 !== XV && XV;
-        if (!this.isInitialized(PV) && !this.shouldAutoInitialize()) {
-          if (tV) return null;
-          throw Error(`Service ${this.name} is not available`)
+      }, (() => {
+        const DU = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        oU = [(0, RU.L)()], yU = [(0, RU.L)()], VU = [(0, RU.L)()], kU = [(0, RU.L)()], nU = [(0, RU.L)()], TU = [(0, RU.L)()], hU = [(0, RU.L)()], PU = [(0, RU.L)()], pU = [(0, RU.L)()], mU = [(0, RU.L)()], CU = [(0, RU.L)()], (0, qU.g)(null, null, oU, {
+          kind: "field",
+          name: "keysUp",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "keysUp" in UU,
+            get: UU => UU.keysUp,
+            set: (UU, oU) => {
+              UU.keysUp = oU
+            }
+          },
+          metadata: DU
+        }, wU, KU), (0, qU.g)(null, null, yU, {
+          kind: "field",
+          name: "keysUpward",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "keysUpward" in UU,
+            get: UU => UU.keysUpward,
+            set: (UU, oU) => {
+              UU.keysUpward = oU
+            }
+          },
+          metadata: DU
+        }, FU, eU), (0, qU.g)(null, null, VU, {
+          kind: "field",
+          name: "keysDown",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "keysDown" in UU,
+            get: UU => UU.keysDown,
+            set: (UU, oU) => {
+              UU.keysDown = oU
+            }
+          },
+          metadata: DU
+        }, lU, sU), (0, qU.g)(null, null, kU, {
+          kind: "field",
+          name: "keysDownward",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "keysDownward" in UU,
+            get: UU => UU.keysDownward,
+            set: (UU, oU) => {
+              UU.keysDownward = oU
+            }
+          },
+          metadata: DU
+        }, rU, aU), (0, qU.g)(null, null, nU, {
+          kind: "field",
+          name: "keysLeft",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "keysLeft" in UU,
+            get: UU => UU.keysLeft,
+            set: (UU, oU) => {
+              UU.keysLeft = oU
+            }
+          },
+          metadata: DU
+        }, OU, JU), (0, qU.g)(null, null, TU, {
+          kind: "field",
+          name: "keysRight",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "keysRight" in UU,
+            get: UU => UU.keysRight,
+            set: (UU, oU) => {
+              UU.keysRight = oU
+            }
+          },
+          metadata: DU
+        }, GU, YU), (0, qU.g)(null, null, hU, {
+          kind: "field",
+          name: "rotationSpeed",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "rotationSpeed" in UU,
+            get: UU => UU.rotationSpeed,
+            set: (UU, oU) => {
+              UU.rotationSpeed = oU
+            }
+          },
+          metadata: DU
+        }, QU, AU), (0, qU.g)(null, null, PU, {
+          kind: "field",
+          name: "keysRotateLeft",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "keysRotateLeft" in UU,
+            get: UU => UU.keysRotateLeft,
+            set: (UU, oU) => {
+              UU.keysRotateLeft = oU
+            }
+          },
+          metadata: DU
+        }, HU, bU), (0, qU.g)(null, null, pU, {
+          kind: "field",
+          name: "keysRotateRight",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "keysRotateRight" in UU,
+            get: UU => UU.keysRotateRight,
+            set: (UU, oU) => {
+              UU.keysRotateRight = oU
+            }
+          },
+          metadata: DU
+        }, xU, NU), (0, qU.g)(null, null, mU, {
+          kind: "field",
+          name: "keysRotateUp",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "keysRotateUp" in UU,
+            get: UU => UU.keysRotateUp,
+            set: (UU, oU) => {
+              UU.keysRotateUp = oU
+            }
+          },
+          metadata: DU
+        }, zU, vU), (0, qU.g)(null, null, CU, {
+          kind: "field",
+          name: "keysRotateDown",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "keysRotateDown" in UU,
+            get: UU => UU.keysRotateDown,
+            set: (UU, oU) => {
+              UU.keysRotateDown = oU
+            }
+          },
+          metadata: DU
+        }, tU, gU), DU && Object.defineProperty(UU, Symbol.metadata, {
+          enumerable: !0,
+          configurable: !0,
+          writable: !0,
+          value: DU
+        })
+      })(), UU
+    })();
+    kU.b.FreeCameraKeyboardMoveInput = nU;
+    var TU = yU(40003),
+      hU = yU(43555);
+    let PU = (() => {
+      var UU;
+      let oU, yU, DU = [],
+        VU = [],
+        kU = [],
+        MU = [];
+      return UU = class {
+        _applyPointerRotation(UU, oU) {
+          this._pointerConditions.button = this._currentActiveButton;
+          const yU = this.camera.movement.input.resolveInteraction("pointer", this._pointerConditions);
+          if (!yU || "rotate" !== yU.interaction) return;
+          const qU = yU.dUU ?? yU.sensitivity ?? 1 / this.angularSensibility,
+            RU = yU.uUU ?? yU.sensitivity ?? 1 / this.angularSensibility;
+          this.camera.cameraRotation.y += UU * qU, this.camera.cameraRotation.x += oU * RU
         }
-        try {
-          return this.getOrInitializeService({
-            instanceIdentifier: PV
-          })
-        } catch (pV) {
-          if (tV) return null;
-          throw pV
+        constructor() {
+          let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+          this.touchEnabled = UU, this.buttons = (0, qU.j)(this, DU, [0, 1, 2]), this.angularSensibility = ((0, qU.j)(this, VU), (0, qU.j)(this, kU, 2e3)), this._pointerInput = (0, qU.j)(this, MU), this._previousPosition = null, this.onPointerMovedObservable = new TU.e, this._allowCameraRotation = !0, this._currentActiveButton = -1, this._activePointerId = -1, this._pointerConditions = {}
         }
-      }
-      getComponent() {
-        return this.component
-      }
-      setComponent(VV) {
-        if (VV.name !== this.name) throw Error(`Mismatching Component ${VV.name} for Provider ${this.name}.`);
-        if (this.component) throw Error(`Component for ${this.name} has already been provided`);
-        if (this.component = VV, this.shouldAutoInitialize()) {
-          if (function(VV) {
-              return "EAGER" === VV.instantiationMode
-            }(VV)) try {
-            this.getOrInitializeService({
-              instanceIdentifier: fV
-            })
-          } catch (XV) {}
-          for (const [VV, PV] of this.instancesDeferred.entries()) {
-            const tV = this.normalizeInstanceIdentifier(VV);
-            try {
-              const VV = this.getOrInitializeService({
-                instanceIdentifier: tV
-              });
-              PV.resolve(VV)
-            } catch (XV) {}
+        attachControl(UU) {
+          UU = ZU.m.BackCompatCameraNoPreventDefault(arguments);
+          const oU = this.camera.Ep(),
+            yU = oU.getInputElement();
+          this._pointerInput || (this._pointerInput = qU => {
+            const RU = qU.event,
+              DU = "touch" === RU.pointerType;
+            if (!this.touchEnabled && DU) return;
+            if (qU.type !== hU.b.POINTERMOVE && -1 === this.buttons.indexOf(RU.button)) return;
+            const VU = RU.target;
+            if (qU.type === hU.b.POINTERDOWN) {
+              if (DU && -1 !== this._activePointerId || !DU && -1 !== this._currentActiveButton) return;
+              this._activePointerId = RU.pointerId;
+              try {
+                VU?.setPointerCapture(RU.pointerId)
+              } catch (kU) {} - 1 === this._currentActiveButton && (this._currentActiveButton = RU.button), this._previousPosition = {
+                x: RU.clientX,
+                y: RU.clientY
+              }, UU || (RU.preventDefault(), yU && yU.focus()), oU.isPointerLock && this._onMouseMove && this._onMouseMove(qU.event)
+            } else if (qU.type === hU.b.POINTERUP) {
+              if (DU && this._activePointerId !== RU.pointerId || !DU && this._currentActiveButton !== RU.button) return;
+              try {
+                VU?.releasePointerCapture(RU.pointerId)
+              } catch (kU) {}
+              this._currentActiveButton = -1, this._previousPosition = null, UU || RU.preventDefault(), this._activePointerId = -1
+            } else if (qU.type === hU.b.POINTERMOVE && (this._activePointerId === RU.pointerId || !DU))
+              if (oU.isPointerLock && this._onMouseMove) this._onMouseMove(qU.event);
+              else if (this._previousPosition) {
+              const oU = this.camera._calculateHandednessMultiplier(),
+                yU = (RU.clientX - this._previousPosition.x) * oU,
+                qU = (RU.clientY - this._previousPosition.y) * oU;
+              this._allowCameraRotation && this._applyPointerRotation(yU, qU), this.onPointerMovedObservable.notifyObservers({
+                offsetX: yU,
+                offsetY: qU
+              }), this._previousPosition = {
+                x: RU.clientX,
+                y: RU.clientY
+              }, UU || RU.preventDefault()
+            }
+          }), this._onMouseMove = yU => {
+            if (!oU.isPointerLock) return;
+            const qU = this.camera._calculateHandednessMultiplier();
+            this._applyPointerRotation(yU.movementX * qU, yU.movementY * qU), this._previousPosition = null, UU || yU.preventDefault()
+          }, this._observer = this.camera.iW()._inputManager._addCameraPointerObserver(this._pointerInput, hU.b.POINTERDOWN | hU.b.POINTERUP | hU.b.POINTERMOVE), yU && (this._contextMenuBind = UU => this.onContextMenu(UU), yU.addEventListener("contextmenu", this._contextMenuBind, !1))
+        }
+        onContextMenu(UU) {
+          UU.preventDefault()
+        }
+        detachControl() {
+          if (this._observer) {
+            if (this.camera.iW()._inputManager._removeCameraPointerObserver(this._observer), this._contextMenuBind) {
+              const UU = this.camera.Ep().getInputElement();
+              UU && UU.removeEventListener("contextmenu", this._contextMenuBind)
+            }
+            this.onPointerMovedObservable && this.onPointerMovedObservable.clear(), this._observer = null, this._onMouseMove = null, this._previousPosition = null
+          }
+          this._activePointerId = -1, this._currentActiveButton = -1
+        }
+        getClassName() {
+          return "FreeCameraMouseInput"
+        }
+        getSimpleName() {
+          return "mouse"
+        }
+      }, (() => {
+        const ZU = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        oU = [(0, RU.L)()], yU = [(0, RU.L)()], (0, qU.g)(null, null, oU, {
+          kind: "field",
+          name: "buttons",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "buttons" in UU,
+            get: UU => UU.buttons,
+            set: (UU, oU) => {
+              UU.buttons = oU
+            }
+          },
+          metadata: ZU
+        }, DU, VU), (0, qU.g)(null, null, yU, {
+          kind: "field",
+          name: "angularSensibility",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "angularSensibility" in UU,
+            get: UU => UU.angularSensibility,
+            set: (UU, oU) => {
+              UU.angularSensibility = oU
+            }
+          },
+          metadata: ZU
+        }, kU, MU), ZU && Object.defineProperty(UU, Symbol.metadata, {
+          enumerable: !0,
+          configurable: !0,
+          writable: !0,
+          value: ZU
+        })
+      })(), UU
+    })();
+    kU.b.FreeCameraMouseInput = PU;
+    var pU = yU(43565);
+    let mU = (() => {
+      var UU;
+      let oU, yU, DU, VU = [],
+        kU = [],
+        MU = [],
+        nU = [],
+        PU = [],
+        mU = [];
+      return UU = class {
+        constructor() {
+          this.wheelPrecisionX = (0, qU.j)(this, VU, 3), this.wheelPrecisionY = ((0, qU.j)(this, kU), (0, qU.j)(this, MU, 3)), this.wheelPrecisionZ = ((0, qU.j)(this, nU), (0, qU.j)(this, PU, 3)), this.onChangedObservable = ((0, qU.j)(this, mU), new TU.e), this._wheelDeltaX = 0, this._wheelDeltaY = 0, this._wheelDeltaZ = 0, this._ffMultiplier = 12, this._normalize = 120
+        }
+        attachControl(UU) {
+          UU = ZU.m.BackCompatCameraNoPreventDefault(arguments), this._wheel = oU => {
+            if (oU.type !== hU.b.POINTERWHEEL) return;
+            const yU = oU.event,
+              qU = yU.deltaMode === pU.e.DOM_DELTA_LINE ? this._ffMultiplier : 1;
+            this._wheelDeltaX += this.wheelPrecisionX * qU * yU.deltaX / this._normalize, this._wheelDeltaY -= this.wheelPrecisionY * qU * yU.deltaY / this._normalize, this._wheelDeltaZ += this.wheelPrecisionZ * qU * yU.deltaZ / this._normalize, yU.preventDefault && (UU || yU.preventDefault())
+          }, this._observer = this.camera.iW()._inputManager._addCameraPointerObserver(this._wheel, hU.b.POINTERWHEEL)
+        }
+        detachControl() {
+          this._observer && (this.camera.iW()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._wheel = null), this.onChangedObservable && this.onChangedObservable.clear()
+        }
+        checkInputs() {
+          this.onChangedObservable.notifyObservers({
+            wheelDeltaX: this._wheelDeltaX,
+            wheelDeltaY: this._wheelDeltaY,
+            wheelDeltaZ: this._wheelDeltaZ
+          }), this._wheelDeltaX = 0, this._wheelDeltaY = 0, this._wheelDeltaZ = 0
+        }
+        getClassName() {
+          return "BaseCameraMouseWheelInput"
+        }
+        getSimpleName() {
+          return "mousewheel"
+        }
+      }, (() => {
+        const ZU = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        oU = [(0, RU.L)()], yU = [(0, RU.L)()], DU = [(0, RU.L)()], (0, qU.g)(null, null, oU, {
+          kind: "field",
+          name: "wheelPrecisionX",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "wheelPrecisionX" in UU,
+            get: UU => UU.wheelPrecisionX,
+            set: (UU, oU) => {
+              UU.wheelPrecisionX = oU
+            }
+          },
+          metadata: ZU
+        }, VU, kU), (0, qU.g)(null, null, yU, {
+          kind: "field",
+          name: "wheelPrecisionY",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "wheelPrecisionY" in UU,
+            get: UU => UU.wheelPrecisionY,
+            set: (UU, oU) => {
+              UU.wheelPrecisionY = oU
+            }
+          },
+          metadata: ZU
+        }, MU, nU), (0, qU.g)(null, null, DU, {
+          kind: "field",
+          name: "wheelPrecisionZ",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "wheelPrecisionZ" in UU,
+            get: UU => UU.wheelPrecisionZ,
+            set: (UU, oU) => {
+              UU.wheelPrecisionZ = oU
+            }
+          },
+          metadata: ZU
+        }, PU, mU), ZU && Object.defineProperty(UU, Symbol.metadata, {
+          enumerable: !0,
+          configurable: !0,
+          writable: !0,
+          value: ZU
+        })
+      })(), UU
+    })();
+    var CU;
+    ! function(UU) {
+      UU[UU.MoveRelative = 0] = "MoveRelative", UU[UU.RotateRelative = 1] = "RotateRelative", UU[UU.MoveScene = 2] = "MoveScene"
+    }(CU || (CU = {}));
+    let wU = (() => {
+      var UU;
+      let oU, yU, VU, kU, MU, ZU, nU, TU, hU, PU = mU,
+        pU = [];
+      return UU = class extends PU {
+        constructor() {
+          super(...arguments), this.camera = (0, qU.j)(this, pU), this._moveRelative = DU.q.Zero(), this._rotateRelative = DU.q.Zero(), this._moveScene = DU.q.Zero(), this._wheelXAction = CU.MoveRelative, this._wheelXActionCoordinate = 0, this._wheelYAction = CU.MoveRelative, this._wheelYActionCoordinate = 2, this._wheelZAction = null, this._wheelZActionCoordinate = null
+        }
+        getClassName() {
+          return "FreeCameraMouseWheelInput"
+        }
+        set wheelXMoveRelative(UU) {
+          null === UU && this._wheelXAction !== CU.MoveRelative || (this._wheelXAction = CU.MoveRelative, this._wheelXActionCoordinate = UU)
+        }
+        get wheelXMoveRelative() {
+          return this._wheelXAction !== CU.MoveRelative ? null : this._wheelXActionCoordinate
+        }
+        set wheelYMoveRelative(UU) {
+          null === UU && this._wheelYAction !== CU.MoveRelative || (this._wheelYAction = CU.MoveRelative, this._wheelYActionCoordinate = UU)
+        }
+        get wheelYMoveRelative() {
+          return this._wheelYAction !== CU.MoveRelative ? null : this._wheelYActionCoordinate
+        }
+        set wheelZMoveRelative(UU) {
+          null === UU && this._wheelZAction !== CU.MoveRelative || (this._wheelZAction = CU.MoveRelative, this._wheelZActionCoordinate = UU)
+        }
+        get wheelZMoveRelative() {
+          return this._wheelZAction !== CU.MoveRelative ? null : this._wheelZActionCoordinate
+        }
+        set wheelXRotateRelative(UU) {
+          null === UU && this._wheelXAction !== CU.RotateRelative || (this._wheelXAction = CU.RotateRelative, this._wheelXActionCoordinate = UU)
+        }
+        get wheelXRotateRelative() {
+          return this._wheelXAction !== CU.RotateRelative ? null : this._wheelXActionCoordinate
+        }
+        set wheelYRotateRelative(UU) {
+          null === UU && this._wheelYAction !== CU.RotateRelative || (this._wheelYAction = CU.RotateRelative, this._wheelYActionCoordinate = UU)
+        }
+        get wheelYRotateRelative() {
+          return this._wheelYAction !== CU.RotateRelative ? null : this._wheelYActionCoordinate
+        }
+        set wheelZRotateRelative(UU) {
+          null === UU && this._wheelZAction !== CU.RotateRelative || (this._wheelZAction = CU.RotateRelative, this._wheelZActionCoordinate = UU)
+        }
+        get wheelZRotateRelative() {
+          return this._wheelZAction !== CU.RotateRelative ? null : this._wheelZActionCoordinate
+        }
+        set wheelXMoveScene(UU) {
+          null === UU && this._wheelXAction !== CU.MoveScene || (this._wheelXAction = CU.MoveScene, this._wheelXActionCoordinate = UU)
+        }
+        get wheelXMoveScene() {
+          return this._wheelXAction !== CU.MoveScene ? null : this._wheelXActionCoordinate
+        }
+        set wheelYMoveScene(UU) {
+          null === UU && this._wheelYAction !== CU.MoveScene || (this._wheelYAction = CU.MoveScene, this._wheelYActionCoordinate = UU)
+        }
+        get wheelYMoveScene() {
+          return this._wheelYAction !== CU.MoveScene ? null : this._wheelYActionCoordinate
+        }
+        set wheelZMoveScene(UU) {
+          null === UU && this._wheelZAction !== CU.MoveScene || (this._wheelZAction = CU.MoveScene, this._wheelZActionCoordinate = UU)
+        }
+        get wheelZMoveScene() {
+          return this._wheelZAction !== CU.MoveScene ? null : this._wheelZActionCoordinate
+        }
+        checkInputs() {
+          if (0 === this._wheelDeltaX && 0 === this._wheelDeltaY && 0 == this._wheelDeltaZ) return;
+          this._moveRelative.jyU(0), this._rotateRelative.jyU(0), this._moveScene.jyU(0), this._updateCamera(), this.camera.iW().useRightHandedSystem && (this._moveRelative.z *= -1);
+          const UU = DU.e.Zero();
+          this.camera.getViewMatrix().invertToRef(UU);
+          const oU = DU.q.Zero();
+          DU.q.TransformNormalToRef(this._moveRelative, UU, oU), this.camera.cameraRotation.x += this._rotateRelative.x / 200, this.camera.cameraRotation.y += this._rotateRelative.y / 200, this.camera.cameraDirection.addInPlace(oU), this.camera.cameraDirection.addInPlace(this._moveScene), super.checkInputs()
+        }
+        _updateCamera() {
+          this._updateCameraProperty(this._wheelDeltaX, this._wheelXAction, this._wheelXActionCoordinate), this._updateCameraProperty(this._wheelDeltaY, this._wheelYAction, this._wheelYActionCoordinate), this._updateCameraProperty(this._wheelDeltaZ, this._wheelZAction, this._wheelZActionCoordinate)
+        }
+        _updateCameraProperty(UU, oU, yU) {
+          if (0 === UU) return;
+          if (null === oU || null === yU) return;
+          let qU = null;
+          switch (oU) {
+            case CU.MoveRelative:
+              qU = this._moveRelative;
+              break;
+            case CU.RotateRelative:
+              qU = this._rotateRelative;
+              break;
+            case CU.MoveScene:
+              qU = this._moveScene
+          }
+          switch (yU) {
+            case 0:
+              qU.set(UU, 0, 0);
+              break;
+            case 1:
+              qU.set(0, UU, 0);
+              break;
+            case 2:
+              qU.set(0, 0, UU)
           }
         }
-      }
-      clearInstance() {
-        let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : fV;
-        this.instancesDeferred.delete(VV), this.instancesOptions.delete(VV), this.instances.delete(VV)
-      }
-      async delete() {
-        const VV = Array.from(this.instances.values());
-        await Promise.all([...VV.filter((VV => "INTERNAL" in VV)).map((VV => VV.INTERNAL.delete())), ...VV.filter((VV => "_delete" in VV)).map((VV => VV._delete()))])
-      }
-      isComponentSet() {
-        return null != this.component
-      }
-      isInitialized() {
-        let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : fV;
-        return this.instances.has(VV)
-      }
-      getOptions() {
-        let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : fV;
-        return this.instancesOptions.get(VV) || {}
-      }
-      initialize() {
-        let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        const {
-          options: XV = {}
-        } = VV, PV = this.normalizeInstanceIdentifier(VV.instanceIdentifier);
-        if (this.isInitialized(PV)) throw Error(`${this.name}(${PV}) has already been initialized`);
-        if (!this.isComponentSet()) throw Error(`Component ${this.name} has not been registered yet`);
-        const tV = this.getOrInitializeService({
-          instanceIdentifier: PV,
-          options: XV
-        });
-        for (const [pV, fV] of this.instancesDeferred.entries()) {
-          PV === this.normalizeInstanceIdentifier(pV) && fV.resolve(tV)
-        }
-        return tV
-      }
-      zc(VV, XV) {
-        var PV;
-        const tV = this.normalizeInstanceIdentifier(XV),
-          pV = null !== (PV = this.onInitCallbacks.get(tV)) && void 0 !== PV ? PV : new Set;
-        pV.add(VV), this.onInitCallbacks.set(tV, pV);
-        const fV = this.instances.get(tV);
-        return fV && VV(fV, tV), () => {
-          pV.delete(VV)
-        }
-      }
-      invokeOnInitCallbacks(VV, XV) {
-        const PV = this.onInitCallbacks.get(XV);
-        if (PV)
-          for (const pV of PV) try {
-            pV(VV, XV)
-          } catch (tV) {}
-      }
-      getOrInitializeService(VV) {
-        let {
-          instanceIdentifier: XV,
-          options: PV = {}
-        } = VV, tV = this.instances.get(XV);
-        if (!tV && this.component && (tV = this.component.instanceFactory(this.container, {
-            instanceIdentifier: (pV = XV, pV === fV ? void 0 : pV),
-            options: PV
-          }), this.instances.set(XV, tV), this.instancesOptions.set(XV, PV), this.invokeOnInitCallbacks(tV, XV), this.component.onInstanceCreated)) try {
-          this.component.onInstanceCreated(this.container, XV, tV)
-        } catch (IV) {}
-        var pV;
-        return tV || null
-      }
-      normalizeInstanceIdentifier() {
-        let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : fV;
-        return this.component ? this.component.multipleInstances ? VV : fV : VV
-      }
-      shouldAutoInitialize() {
-        return !!this.component && "EXPLICIT" !== this.component.instantiationMode
-      }
-    }
-    class SV {
-      constructor(VV) {
-        this.name = VV, this.providers = new Map
-      }
-      mN(VV) {
-        const XV = this.getProvider(VV.name);
-        if (XV.isComponentSet()) throw new Error(`Component ${VV.name} has already been registered with ${this.name}`);
-        XV.setComponent(VV)
-      }
-      addOrOverwriteComponent(VV) {
-        this.getProvider(VV.name).isComponentSet() && this.providers.delete(VV.name), this.mN(VV)
-      }
-      getProvider(VV) {
-        if (this.providers.has(VV)) return this.providers.get(VV);
-        const XV = new IV(VV, this);
-        return this.providers.set(VV, XV), XV
-      }
-      getProviders() {
-        return Array.from(this.providers.values())
-      }
-    }
-  },
-  43836: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => pV,
-      f: () => jV,
-      h: () => ZV,
-      k: () => cV
-    });
-    const tV = [];
-    var pV;
-    ! function(VV) {
-      VV[VV.DEBUG = 0] = "DEBUG", VV[VV.VERBOSE = 1] = "VERBOSE", VV[VV.INFO = 2] = "INFO", VV[VV.WARN = 3] = "WARN", VV[VV.ERROR = 4] = "ERROR", VV[VV.SILENT = 5] = "SILENT"
-    }(pV || (pV = {}));
-    const fV = {
-        debug: pV.DEBUG,
-        verbose: pV.VERBOSE,
-        info: pV.INFO,
-        warn: pV.WARN,
-        error: pV.ERROR,
-        silent: pV.SILENT
-      },
-      IV = pV.INFO,
-      SV = {
-        [pV.DEBUG]: "log",
-        [pV.VERBOSE]: "log",
-        [pV.INFO]: "info",
-        [pV.WARN]: "warn",
-        [pV.ERROR]: "error"
-      },
-      gV = function(VV, XV) {
-        if (XV < VV.logLevel) return;
-        const PV = (new Date).toISOString(),
-          tV = SV[XV];
-        if (!tV) throw new Error(`Attempted to log a message with an invalid logType (value: ${XV})`);
-        for (var pV = arguments.length, fV = new Array(pV > 2 ? pV - 2 : 0), IV = 2; IV < pV; IV++) fV[IV - 2] = arguments[IV];
-        console[tV](`[${PV}]  ${VV.name}:`, ...fV)
-      };
-    class jV {
-      constructor(VV) {
-        this.name = VV, this._logLevel = IV, this._logHandler = gV, this._userLogHandler = null, tV.push(this)
-      }
-      get logLevel() {
-        return this._logLevel
-      }
-      set logLevel(VV) {
-        if (!(VV in pV)) throw new TypeError(`Invalid value "${VV}" assigned to \`logLevel\``);
-        this._logLevel = VV
-      }
-      setLogLevel(VV) {
-        this._logLevel = "string" === typeof VV ? fV[VV] : VV
-      }
-      get logHandler() {
-        return this._logHandler
-      }
-      set logHandler(VV) {
-        if ("function" !== typeof VV) throw new TypeError("Value assigned to `logHandler` must be a function");
-        this._logHandler = VV
-      }
-      get userLogHandler() {
-        return this._userLogHandler
-      }
-      set userLogHandler(VV) {
-        this._userLogHandler = VV
-      }
-      debug() {
-        for (var VV = arguments.length, XV = new Array(VV), PV = 0; PV < VV; PV++) XV[PV] = arguments[PV];
-        this._userLogHandler && this._userLogHandler(this, pV.DEBUG, ...XV), this._logHandler(this, pV.DEBUG, ...XV)
-      }
-      log() {
-        for (var VV = arguments.length, XV = new Array(VV), PV = 0; PV < VV; PV++) XV[PV] = arguments[PV];
-        this._userLogHandler && this._userLogHandler(this, pV.VERBOSE, ...XV), this._logHandler(this, pV.VERBOSE, ...XV)
-      }
-      info() {
-        for (var VV = arguments.length, XV = new Array(VV), PV = 0; PV < VV; PV++) XV[PV] = arguments[PV];
-        this._userLogHandler && this._userLogHandler(this, pV.INFO, ...XV), this._logHandler(this, pV.INFO, ...XV)
-      }
-      warn() {
-        for (var VV = arguments.length, XV = new Array(VV), PV = 0; PV < VV; PV++) XV[PV] = arguments[PV];
-        this._userLogHandler && this._userLogHandler(this, pV.WARN, ...XV), this._logHandler(this, pV.WARN, ...XV)
-      }
-      error() {
-        for (var VV = arguments.length, XV = new Array(VV), PV = 0; PV < VV; PV++) XV[PV] = arguments[PV];
-        this._userLogHandler && this._userLogHandler(this, pV.ERROR, ...XV), this._logHandler(this, pV.ERROR, ...XV)
-      }
-    }
-
-    function ZV(VV) {
-      tV.forEach((XV => {
-        XV.setLogLevel(VV)
-      }))
-    }
-
-    function cV(VV, XV) {
-      for (const PV of tV) {
-        let tV = null;
-        XV && XV.level && (tV = fV[XV.level]), PV.userLogHandler = null === VV ? null : function(XV, PV) {
-          for (var fV = arguments.length, IV = new Array(fV > 2 ? fV - 2 : 0), SV = 2; SV < fV; SV++) IV[SV - 2] = arguments[SV];
-          const gV = IV.map((VV => {
-            if (null == VV) return null;
-            if ("string" === typeof VV) return VV;
-            if ("number" === typeof VV || "boolean" === typeof VV) return VV.toString();
-            if (VV instanceof Error) return VV.message;
-            try {
-              return JSON.stringify(VV)
-            } catch (XV) {
-              return null
+      }, (() => {
+        const DU = "function" === typeof Symbol && Symbol.metadata ? Object.create(PU[Symbol.metadata] ?? null) : void 0;
+        oU = [(0, RU.L)()], yU = [(0, RU.L)()], VU = [(0, RU.L)()], kU = [(0, RU.L)()], MU = [(0, RU.L)()], ZU = [(0, RU.L)()], nU = [(0, RU.L)()], TU = [(0, RU.L)()], hU = [(0, RU.L)()], (0, qU.g)(UU, null, oU, {
+          kind: "setter",
+          name: "wheelXMoveRelative",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "wheelXMoveRelative" in UU,
+            set: (UU, oU) => {
+              UU.wheelXMoveRelative = oU
             }
-          })).filter((VV => VV)).join(" ");
-          PV >= (null !== tV && void 0 !== tV ? tV : XV.logLevel) && VV({
-            level: pV[PV].toLowerCase(),
-            message: gV,
-            args: IV,
-            type: XV.name
-          })
+          },
+          metadata: DU
+        }, null, pU), (0, qU.g)(UU, null, yU, {
+          kind: "setter",
+          name: "wheelYMoveRelative",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "wheelYMoveRelative" in UU,
+            set: (UU, oU) => {
+              UU.wheelYMoveRelative = oU
+            }
+          },
+          metadata: DU
+        }, null, pU), (0, qU.g)(UU, null, VU, {
+          kind: "setter",
+          name: "wheelZMoveRelative",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "wheelZMoveRelative" in UU,
+            set: (UU, oU) => {
+              UU.wheelZMoveRelative = oU
+            }
+          },
+          metadata: DU
+        }, null, pU), (0, qU.g)(UU, null, kU, {
+          kind: "setter",
+          name: "wheelXRotateRelative",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "wheelXRotateRelative" in UU,
+            set: (UU, oU) => {
+              UU.wheelXRotateRelative = oU
+            }
+          },
+          metadata: DU
+        }, null, pU), (0, qU.g)(UU, null, MU, {
+          kind: "setter",
+          name: "wheelYRotateRelative",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "wheelYRotateRelative" in UU,
+            set: (UU, oU) => {
+              UU.wheelYRotateRelative = oU
+            }
+          },
+          metadata: DU
+        }, null, pU), (0, qU.g)(UU, null, ZU, {
+          kind: "setter",
+          name: "wheelZRotateRelative",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "wheelZRotateRelative" in UU,
+            set: (UU, oU) => {
+              UU.wheelZRotateRelative = oU
+            }
+          },
+          metadata: DU
+        }, null, pU), (0, qU.g)(UU, null, nU, {
+          kind: "setter",
+          name: "wheelXMoveScene",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "wheelXMoveScene" in UU,
+            set: (UU, oU) => {
+              UU.wheelXMoveScene = oU
+            }
+          },
+          metadata: DU
+        }, null, pU), (0, qU.g)(UU, null, TU, {
+          kind: "setter",
+          name: "wheelYMoveScene",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "wheelYMoveScene" in UU,
+            set: (UU, oU) => {
+              UU.wheelYMoveScene = oU
+            }
+          },
+          metadata: DU
+        }, null, pU), (0, qU.g)(UU, null, hU, {
+          kind: "setter",
+          name: "wheelZMoveScene",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "wheelZMoveScene" in UU,
+            set: (UU, oU) => {
+              UU.wheelZMoveScene = oU
+            }
+          },
+          metadata: DU
+        }, null, pU), DU && Object.defineProperty(UU, Symbol.metadata, {
+          enumerable: !0,
+          configurable: !0,
+          writable: !0,
+          value: DU
+        })
+      })(), UU
+    })();
+    kU.b.FreeCameraMouseWheelInput = wU;
+    let KU = (() => {
+      var UU;
+      let oU, yU, VU = [],
+        kU = [],
+        MU = [],
+        nU = [];
+      return UU = class {
+        constructor() {
+          let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          this.allowMouse = UU, this.touchAngularSensibility = (0, qU.j)(this, VU, 2e5), this.touchMoveSensibility = ((0, qU.j)(this, kU), (0, qU.j)(this, MU, 250)), this.singleFingerRotate = ((0, qU.j)(this, nU), !1), this._offsetX = null, this._offsetY = null, this._pointerPressed = new Array, this._isSafari = ZU.m.IsSafari()
         }
+        attachControl(UU) {
+          UU = ZU.m.BackCompatCameraNoPreventDefault(arguments);
+          let oU = null;
+          if (void 0 === this._pointerInput && (this._onLostFocus = () => {
+              this._offsetX = null, this._offsetY = null
+            }, this._pointerInput = yU => {
+              const qU = yU.event,
+                RU = "mouse" === qU.pointerType || this._isSafari && "undefined" === typeof qU.pointerType;
+              if (this.allowMouse || !RU)
+                if (yU.type === hU.b.POINTERDOWN) {
+                  if (UU || qU.preventDefault(), this._pointerPressed.push(qU.pointerId), 1 !== this._pointerPressed.length) return;
+                  oU = {
+                    x: qU.clientX,
+                    y: qU.clientY
+                  }
+                } else if (yU.type === hU.b.POINTERUP) {
+                UU || qU.preventDefault();
+                const yU = this._pointerPressed.indexOf(qU.pointerId);
+                if (-1 === yU) return;
+                if (this._pointerPressed.splice(yU, 1), 0 != yU) return;
+                oU = null, this._offsetX = null, this._offsetY = null
+              } else if (yU.type === hU.b.POINTERMOVE) {
+                if (UU || qU.preventDefault(), !oU) return;
+                if (0 != this._pointerPressed.indexOf(qU.pointerId)) return;
+                this._offsetX = qU.clientX - oU.x, this._offsetY = -(qU.clientY - oU.y)
+              }
+            }), this._observer = this.camera.iW()._inputManager._addCameraPointerObserver(this._pointerInput, hU.b.POINTERDOWN | hU.b.POINTERUP | hU.b.POINTERMOVE), this._onLostFocus) {
+            const UU = this.camera.Ep().getInputElement();
+            UU && UU.addEventListener("blur", this._onLostFocus)
+          }
+        }
+        detachControl() {
+          if (this._pointerInput) {
+            if (this._observer && (this.camera.iW()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null), this._onLostFocus) {
+              const UU = this.camera.Ep().getInputElement();
+              UU && UU.removeEventListener("blur", this._onLostFocus), this._onLostFocus = null
+            }
+            this._pointerPressed.length = 0, this._offsetX = null, this._offsetY = null
+          }
+        }
+        checkInputs() {
+          if (null === this._offsetX || null === this._offsetY) return;
+          if (0 === this._offsetX && 0 === this._offsetY) return;
+          const UU = this.camera,
+            oU = UU.movement.input,
+            yU = oU.getEntry("touch", "rotate"),
+            qU = oU.getEntry("touch", "translate"),
+            RU = UU._calculateHandednessMultiplier(),
+            VU = this.singleFingerRotate && 1 === this._pointerPressed.length || !this.singleFingerRotate && this._pointerPressed.length > 1;
+          if (yU) {
+            const oU = yU.sensitivity ?? 1 / this.touchAngularSensibility;
+            UU.cameraRotation.y = this._offsetX * RU * oU, VU && (UU.cameraRotation.x = -this._offsetY * RU * oU)
+          }
+          if (!VU && qU) {
+            const oU = UU._computeLocalCameraSpeed(),
+              yU = qU.sensitivity ?? (0 !== this.touchMoveSensibility ? 1 / this.touchMoveSensibility : 0),
+              RU = DU.l.cp[0];
+            RU.KqU(0, 0, oU * this._offsetY * yU), DU.e.RotationYawPitchRollToRef(UU.rotation.y, UU.rotation.x, 0, UU._cameraRotationMatrix), DU.q.TransformCoordinatesToRef(RU, UU._cameraRotationMatrix, RU), UU.cameraDirection.addInPlace(RU)
+          }
+        }
+        getClassName() {
+          return "FreeCameraTouchInput"
+        }
+        getSimpleName() {
+          return "touch"
+        }
+      }, (() => {
+        const DU = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        oU = [(0, RU.L)()], yU = [(0, RU.L)()], (0, qU.g)(null, null, oU, {
+          kind: "field",
+          name: "touchAngularSensibility",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "touchAngularSensibility" in UU,
+            get: UU => UU.touchAngularSensibility,
+            set: (UU, oU) => {
+              UU.touchAngularSensibility = oU
+            }
+          },
+          metadata: DU
+        }, VU, kU), (0, qU.g)(null, null, yU, {
+          kind: "field",
+          name: "touchMoveSensibility",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "touchMoveSensibility" in UU,
+            get: UU => UU.touchMoveSensibility,
+            set: (UU, oU) => {
+              UU.touchMoveSensibility = oU
+            }
+          },
+          metadata: DU
+        }, MU, nU), DU && Object.defineProperty(UU, Symbol.metadata, {
+          enumerable: !0,
+          configurable: !0,
+          writable: !0,
+          value: DU
+        })
+      })(), UU
+    })();
+    kU.b.FreeCameraTouchInput = KU;
+    var FU, eU, lU, sU = yU(43262);
+    class rU extends kU.d {
+      constructor(UU) {
+        super(UU), this._mouseInput = null, this._mouseWheelInput = null
       }
-    }
+      addKeyboard() {
+        return this.add(new nU), this
+      }
+      addMouse() {
+        let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        return this._mouseInput || (this._mouseInput = new PU(UU), this.add(this._mouseInput)), this
+      }
+      removeMouse() {
+        return this._mouseInput && this.remove(this._mouseInput), this
+      }
+      addMouseWheel() {
+        return this._mouseWheelInput || (this._mouseWheelInput = new wU, this.add(this._mouseWheelInput)), this
+      }
+      removeMouseWheel() {
+        return this._mouseWheelInput && this.remove(this._mouseWheelInput), this
+      }
+      addTouch() {
+        return this.add(new KU), this
+      }
+      clear() {
+        super.clear(), this._mouseInput = null
+      }
+    }(FU = rU.prototype).addDeviceOrientation ?? (FU.addDeviceOrientation = (0, sU.h)("FreeCameraInputsManager", "addDeviceOrientation")), (eU = rU.prototype).addVirtualJoystick ?? (eU.addVirtualJoystick = (0, sU.h)("FreeCameraInputsManager", "addVirtualJoystick")), (lU = rU.prototype).addGamepad ?? (lU.addGamepad = (0, sU.h)("FreeCameraInputsManager", "addGamepad"));
+    var aU = yU(43281),
+      OU = yU(40021);
+    let JU = (() => {
+        var UU;
+        let oU, yU, kU, MU, nU = VU.f,
+          TU = [],
+          hU = [],
+          PU = [],
+          pU = [],
+          mU = [],
+          CU = [],
+          wU = [],
+          KU = [];
+        return UU = class extends nU {
+          get angularSensibility() {
+            const UU = this.inputs.attached.mouse;
+            return UU ? UU.angularSensibility : 0
+          }
+          set angularSensibility(UU) {
+            const oU = this.inputs.attached.mouse;
+            oU && (oU.angularSensibility = UU)
+          }
+          get keysUp() {
+            const UU = this.inputs.attached.keyboard;
+            return UU ? UU.keysUp : []
+          }
+          set keysUp(UU) {
+            const oU = this.inputs.attached.keyboard;
+            oU && (oU.keysUp = UU)
+          }
+          get keysUpward() {
+            const UU = this.inputs.attached.keyboard;
+            return UU ? UU.keysUpward : []
+          }
+          set keysUpward(UU) {
+            const oU = this.inputs.attached.keyboard;
+            oU && (oU.keysUpward = UU)
+          }
+          get keysDown() {
+            const UU = this.inputs.attached.keyboard;
+            return UU ? UU.keysDown : []
+          }
+          set keysDown(UU) {
+            const oU = this.inputs.attached.keyboard;
+            oU && (oU.keysDown = UU)
+          }
+          get keysDownward() {
+            const UU = this.inputs.attached.keyboard;
+            return UU ? UU.keysDownward : []
+          }
+          set keysDownward(UU) {
+            const oU = this.inputs.attached.keyboard;
+            oU && (oU.keysDownward = UU)
+          }
+          get keysLeft() {
+            const UU = this.inputs.attached.keyboard;
+            return UU ? UU.keysLeft : []
+          }
+          set keysLeft(UU) {
+            const oU = this.inputs.attached.keyboard;
+            oU && (oU.keysLeft = UU)
+          }
+          get keysRight() {
+            const UU = this.inputs.attached.keyboard;
+            return UU ? UU.keysRight : []
+          }
+          set keysRight(UU) {
+            const oU = this.inputs.attached.keyboard;
+            oU && (oU.keysRight = UU)
+          }
+          get keysRotateLeft() {
+            const UU = this.inputs.attached.keyboard;
+            return UU ? UU.keysRotateLeft : []
+          }
+          set keysRotateLeft(UU) {
+            const oU = this.inputs.attached.keyboard;
+            oU && (oU.keysRotateLeft = UU)
+          }
+          get keysRotateRight() {
+            const UU = this.inputs.attached.keyboard;
+            return UU ? UU.keysRotateRight : []
+          }
+          set keysRotateRight(UU) {
+            const oU = this.inputs.attached.keyboard;
+            oU && (oU.keysRotateRight = UU)
+          }
+          get keysRotateUp() {
+            const UU = this.inputs.attached.keyboard;
+            return UU ? UU.keysRotateUp : []
+          }
+          set keysRotateUp(UU) {
+            const oU = this.inputs.attached.keyboard;
+            oU && (oU.keysRotateUp = UU)
+          }
+          get keysRotateDown() {
+            const UU = this.inputs.attached.keyboard;
+            return UU ? UU.keysRotateDown : []
+          }
+          set keysRotateDown(UU) {
+            const oU = this.inputs.attached.keyboard;
+            oU && (oU.keysRotateDown = UU)
+          }
+          constructor(UU, oU, yU) {
+            var RU;
+            super(UU, oU, yU, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3]), RU = this, this.ellipsoid = (0, qU.j)(this, TU, new DU.q(.5, 1, .5)), this.ellipsoidOffset = ((0, qU.j)(this, hU), (0, qU.j)(this, PU, new DU.q(0, 0, 0))), this.checkCollisions = ((0, qU.j)(this, pU), (0, qU.j)(this, mU, !1)), this.applyGravity = ((0, qU.j)(this, CU), (0, qU.j)(this, wU, !1)), this.inputs = (0, qU.j)(this, KU), this._needMoveForGravity = !1, this._oldPosition = DU.q.Zero(), this._diffPosition = DU.q.Zero(), this._newPosition = DU.q.Zero(), this._collisionMask = -1, this._onCollisionPositionChange = function(UU, oU) {
+              let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+              RU._newPosition.Av(oU), RU._newPosition.subtractToRef(RU._oldPosition, RU._diffPosition), RU._diffPosition.length() > aU.d.CollisionsEpsilon && (RU.position.addToRef(RU._diffPosition, RU._deferredPositionUpdate), RU._deferOnly ? RU._deferredUpdated = !0 : RU.position.Av(RU._deferredPositionUpdate), RU.dh && yU && RU.dh(yU))
+            }, this.inputs = new rU(this), this.inputs.addKeyboard().addMouse()
+          }
+          attachControl(UU, oU) {
+            oU = ZU.m.BackCompatCameraNoPreventDefault(arguments), this.inputs.attachElement(oU)
+          }
+          detachControl() {
+            this.inputs.detachElement(), this.cameraDirection = new DU.q(0, 0, 0), this.cameraRotation = new DU.p(0, 0)
+          }
+          get collisionMask() {
+            return this._collisionMask
+          }
+          set collisionMask(UU) {
+            this._collisionMask = isNaN(UU) ? -1 : UU
+          }
+          _collideWithWorld(UU) {
+            let oU;
+            oU = this.parent ? DU.q.TransformCoordinates(this.position, this.parent.getWorldMatrix()) : this.position, oU.subtractFromFloatsToRef(0, this.ellipsoid.y, 0, this._oldPosition), this._oldPosition.addInPlace(this.ellipsoidOffset);
+            const yU = this.iW().collisionCoordinator;
+            this._collider || (this._collider = yU.createCollider()), this._collider._radius = this.ellipsoid, this._collider.collisionMask = this._collisionMask;
+            let qU = UU;
+            this.applyGravity && (qU = UU.add(this.iW().gravity)), yU.getNewPosition(this._oldPosition, qU, this._collider, 3, null, this._onCollisionPositionChange, this.uniqueId)
+          }
+          _checkInputs() {
+            this._localDirection || (this._localDirection = DU.q.Zero(), this._transformedDirection = DU.q.Zero()), this.inputs.checkInputs(), super._checkInputs()
+          }
+          set needMoveForGravity(UU) {
+            this._needMoveForGravity = UU
+          }
+          get needMoveForGravity() {
+            return this._needMoveForGravity
+          }
+          _decideIfNeedsToMove() {
+            return this._needMoveForGravity || Math.abs(this.cameraDirection.x) > 0 || Math.abs(this.cameraDirection.y) > 0 || Math.abs(this.cameraDirection.z) > 0
+          }
+          _updatePosition() {
+            this.checkCollisions && this.iW().collisionsEnabled ? this._collideWithWorld(this.cameraDirection) : super._updatePosition()
+          }
+          dispose() {
+            this.inputs.clear(), super.dispose()
+          }
+          getClassName() {
+            return "FreeCamera"
+          }
+        }, (() => {
+          const DU = "function" === typeof Symbol && Symbol.metadata ? Object.create(nU[Symbol.metadata] ?? null) : void 0;
+          oU = [(0, RU.J)()], yU = [(0, RU.J)()], kU = [(0, RU.L)()], MU = [(0, RU.L)()], (0, qU.g)(null, null, oU, {
+            kind: "field",
+            name: "ellipsoid",
+            static: !1,
+            private: !1,
+            access: {
+              has: UU => "ellipsoid" in UU,
+              get: UU => UU.ellipsoid,
+              set: (UU, oU) => {
+                UU.ellipsoid = oU
+              }
+            },
+            metadata: DU
+          }, TU, hU), (0, qU.g)(null, null, yU, {
+            kind: "field",
+            name: "ellipsoidOffset",
+            static: !1,
+            private: !1,
+            access: {
+              has: UU => "ellipsoidOffset" in UU,
+              get: UU => UU.ellipsoidOffset,
+              set: (UU, oU) => {
+                UU.ellipsoidOffset = oU
+              }
+            },
+            metadata: DU
+          }, PU, pU), (0, qU.g)(null, null, kU, {
+            kind: "field",
+            name: "checkCollisions",
+            static: !1,
+            private: !1,
+            access: {
+              has: UU => "checkCollisions" in UU,
+              get: UU => UU.checkCollisions,
+              set: (UU, oU) => {
+                UU.checkCollisions = oU
+              }
+            },
+            metadata: DU
+          }, mU, CU), (0, qU.g)(null, null, MU, {
+            kind: "field",
+            name: "applyGravity",
+            static: !1,
+            private: !1,
+            access: {
+              has: UU => "applyGravity" in UU,
+              get: UU => UU.applyGravity,
+              set: (UU, oU) => {
+                UU.applyGravity = oU
+              }
+            },
+            metadata: DU
+          }, wU, KU), DU && Object.defineProperty(UU, Symbol.metadata, {
+            enumerable: !0,
+            configurable: !0,
+            writable: !0,
+            value: DU
+          })
+        })(), UU
+      })(),
+      GU = !1;
+    GU || (GU = !0, (0, OU.e)("BABYLON.FreeCamera", JU))
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

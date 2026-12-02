@@ -1,1294 +1,1710 @@
 export const id = 307;
 export const ids = [307];
 export const modules = {
-  43751: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => tV
+  42728: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      default: () => so
     });
-    let tV = !1
-  },
-  43328: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => LV
-    });
-    var tV = PV(43335),
-      pV = PV(43343),
-      fV = PV(39997),
-      IV = PV(39969),
-      SV = PV(39991),
-      gV = PV(40790),
-      jV = PV(43355);
-    class ZV {
-      get wrapU() {
-        return this._wrapU
-      }
-      set wrapU(VV) {
-        this._wrapU = VV
-      }
-      get wrapV() {
-        return this._wrapV
-      }
-      set wrapV(VV) {
-        this._wrapV = VV
-      }
-      get coordinatesMode() {
-        return 0
-      }
-      get isCube() {
-        return !!this._texture && this._texture.isCube
-      }
-      set isCube(VV) {
-        this._texture && (this._texture.isCube = VV)
-      }
-      get is3D() {
-        return !!this._texture && this._texture.is3D
-      }
-      set is3D(VV) {
-        this._texture && (this._texture.is3D = VV)
-      }
-      get is2DArray() {
-        return !!this._texture && this._texture.is2DArray
-      }
-      set is2DArray(VV) {
-        this._texture && (this._texture.is2DArray = VV)
-      }
-      getClassName() {
-        return "ThinTexture"
-      }
-      static _IsRenderTargetWrapper(VV) {
-        return void 0 !== VV?.shareDepth
-      }
-      constructor(VV) {
-        this._wrapU = 1, this._wrapV = 1, this.wrapR = 1, this.anisotropicFilteringLevel = 4, this.delayLoadState = 0, this._texture = null, this._engine = null, this._cachedSize = jV.c.Zero(), this._cachedBaseSize = jV.c.Zero(), this._initialSamplingMode = 2, this._texture = ZV._IsRenderTargetWrapper(VV) ? VV.texture : VV, this._texture && (this._engine = this._texture.QL(), this.wrapU = this._texture._cachedWrapU ?? this.wrapU, this.wrapV = this._texture._cachedWrapV ?? this.wrapV, this.wrapR = this._texture._cachedWrapR ?? this.wrapR)
-      }
-      isReady() {
-        return 4 === this.delayLoadState ? (this.delayLoad(), !1) : !!this._texture && this._texture.isReady
-      }
-      delayLoad() {}
-      getInternalTexture() {
-        return this._texture
-      }
-      getSize() {
-        if (this._texture) {
-          if (this._texture.width) return this._cachedSize.width = this._texture.width, this._cachedSize.height = this._texture.height, this._cachedSize;
-          if (this._texture._size) return this._cachedSize.width = this._texture._size, this._cachedSize.height = this._texture._size, this._cachedSize
+    const qU = 2.5,
+      RU = 1500,
+      DU = {
+        jingle: 3,
+        scatter: 2,
+        reindeer: 0,
+        mistletoe: 0
+      };
+    var VU = yU(68),
+      kU = yU(3796),
+      MU = yU(1350),
+      ZU = yU.n(MU),
+      nU = yU(39550),
+      TU = yU(1440),
+      hU = yU(1793);
+
+    function PU(UU, oU) {
+      (0, VU.useLayoutEffect)((() => {
+        if (!oU) return;
+        const yU = document.documentElement.classList;
+        return yU.add(UU), () => {
+          yU.remove(UU)
         }
-        return this._cachedSize
+      }), [UU, oU])
+    }
+    var pU = yU(39579),
+      mU = yU(28);
+    const CU = "fortsRoundChanged",
+      wU = "fortsSelfChanged",
+      KU = "fortsToastChanged",
+      FU = "fortsMarkersChanged",
+      eU = "fortsRoundEndChanged",
+      lU = "fortsFrozenByChanged",
+      sU = "fortsItemChanged",
+      rU = "fortsBoardChanged";
+    class aU {
+      constructor() {
+        this.round = {
+          wire: ["none"],
+          endsAt: 0
+        }, this.self = {
+          reloadEndsAt: 0,
+          reloadMs: 1,
+          frozenEndsAt: 0,
+          frozenMs: 1,
+          thawing: !1,
+          protectedEndsAt: 0,
+          frost: 0,
+          frostMax: 1
+        }, this.toasts = {
+          plate: null,
+          big: null,
+          intro: null
+        }, this.markers = [], this.markersAt = 0, this.roundEnd = {
+          wire: ["none"],
+          key: 0,
+          nextAt: 0
+        }, this.frozenBy = ["", 0, 0], this.item = {
+          item: "",
+          charges: 0,
+          endsAt: 0,
+          ms: 1
+        }, this.board = ["", []], this.toastKey = 0
       }
-      getBaseSize() {
-        return this.isReady() && this._texture ? this._texture._size ? (this._cachedBaseSize.width = this._texture._size, this._cachedBaseSize.height = this._texture._size, this._cachedBaseSize) : (this._cachedBaseSize.width = this._texture.baseWidth, this._cachedBaseSize.height = this._texture.baseHeight, this._cachedBaseSize) : (this._cachedBaseSize.width = 0, this._cachedBaseSize.height = 0, this._cachedBaseSize)
+      receiveRound(UU) {
+        let oU = "round" === UU[0] && "starting" !== UU[5] ? performance.now() + UU[4] : 0;
+        const yU = this.round.endsAt;
+        0 !== oU && 0 !== yU && Math.abs(oU - yU) < 1e3 && (oU = yU), this.round = {
+          wire: UU,
+          endsAt: oU
+        }, "round" === UU[0] && "none" !== this.roundEnd.wire[0] && this.receiveRoundEnd(["none"]), mU.m.MT(CU, this.round, !0)
       }
-      get samplingMode() {
-        return this._texture ? this._texture.samplingMode : this._initialSamplingMode
+      receiveSelf(UU) {
+        let [oU, yU, qU, RU, DU, VU, kU] = UU;
+        const MU = performance.now(),
+          ZU = this.self.frozenEndsAt > MU;
+        this.self = {
+          reloadEndsAt: MU + oU,
+          reloadMs: Math.max(1, yU),
+          frozenEndsAt: qU > 0 ? MU + qU : 0,
+          frozenMs: qU > 0 ? ZU ? this.self.frozenMs : qU : 1,
+          thawing: RU,
+          protectedEndsAt: DU > 0 ? MU + DU : 0,
+          frost: VU,
+          frostMax: Math.max(1, kU)
+        }, mU.m.MT(wU, this.self, !0)
       }
-      updateSamplingMode(VV) {
-        let XV = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        this._texture && this._engine && this._engine.updateTextureSamplingMode(VV, this._texture, this._texture.generateMipMaps && XV)
+      receiveToast(UU) {
+        this.toasts = {
+          ...this.toasts,
+          [UU[0]]: {
+            wire: UU,
+            key: ++this.toastKey,
+            until: performance.now() + UU[4]
+          }
+        }, mU.m.MT(KU, this.toasts, !0)
       }
-      releaseInternalTexture() {
-        this._texture && (this._texture.dispose(), this._texture = null)
+      receiveMarkers(UU) {
+        this.markers = UU, this.markersAt = performance.now(), mU.m.MT(FU, this.markers, !0)
+      }
+      receiveRoundEnd(UU) {
+        const oU = "roundEnd" === UU[0] ? performance.now() + UU[6] : 0;
+        this.roundEnd = {
+          wire: UU,
+          key: this.roundEnd.key + 1,
+          nextAt: oU
+        }, mU.m.MT(eU, this.roundEnd, !0)
+      }
+      receiveItem(UU) {
+        let [oU, yU, qU, RU] = UU;
+        this.item = {
+          item: oU,
+          charges: yU,
+          endsAt: performance.now() + qU,
+          ms: Math.max(1, RU)
+        }, mU.m.MT(sU, this.item, !0)
+      }
+      receiveBoard(UU) {
+        this.board = UU, mU.m.MT(rU, this.board, !0)
+      }
+      receiveFrozenBy(UU) {
+        this.frozenBy = UU, mU.m.MT(lU, this.frozenBy, !0)
+      }
+    }
+    var OU = yU(1548);
+
+    function JU(UU) {
+      let {
+        className: oU
+      } = UU;
+      return (0, OU.jsx)("svg", {
+        className: oU,
+        viewBox: "-12 -12 24 24",
+        "aria-hidden": !0,
+        children: (0, OU.jsx)("g", {
+          stroke: "currentColor",
+          strokeWidth: "2.2",
+          strokeLinecap: "round",
+          fill: "none",
+          children: [0, 60, 120].map((UU => (0, OU.jsxs)("g", {
+            transform: `rotate(${UU})`,
+            children: [(0, OU.jsx)("line", {
+              x1: "0",
+              y1: "-10",
+              x2: "0",
+              y2: "10"
+            }), (0, OU.jsx)("polyline", {
+              points: "-3,-8 0,-5 3,-8"
+            }), (0, OU.jsx)("polyline", {
+              points: "-3,8 0,5 3,8"
+            })]
+          }, UU)))
+        })
+      })
+    }
+
+    function GU(UU) {
+      let {
+        className: oU
+      } = UU;
+      return (0, OU.jsxs)("svg", {
+        className: oU,
+        viewBox: "0 0 24 28",
+        "aria-hidden": !0,
+        children: [(0, OU.jsx)("circle", {
+          cx: "12",
+          cy: "19",
+          r: "7.5",
+          fill: "currentColor"
+        }), (0, OU.jsx)("circle", {
+          cx: "12",
+          cy: "8.5",
+          r: "5",
+          fill: "currentColor"
+        }), (0, OU.jsx)("rect", {
+          x: "7",
+          y: "1",
+          width: "10",
+          height: "3",
+          fill: "#2b2f3a"
+        }), (0, OU.jsx)("circle", {
+          cx: "10.2",
+          cy: "8",
+          r: "0.9",
+          fill: "#2b2f3a"
+        }), (0, OU.jsx)("circle", {
+          cx: "13.8",
+          cy: "8",
+          r: "0.9",
+          fill: "#2b2f3a"
+        }), (0, OU.jsx)("path", {
+          d: "M12 9.5 L16.5 10.6 L12 11.1 Z",
+          fill: "#f08a24"
+        }), (0, OU.jsx)("rect", {
+          x: "6.5",
+          y: "12.6",
+          width: "11",
+          height: "2.2",
+          fill: "#d7263d"
+        })]
+      })
+    }
+
+    function YU(UU) {
+      let {
+        className: oU
+      } = UU;
+      return (0, OU.jsxs)("svg", {
+        className: oU,
+        viewBox: "0 0 24 24",
+        "aria-hidden": !0,
+        children: [(0, OU.jsx)("rect", {
+          x: "3",
+          y: "9",
+          width: "18",
+          height: "13",
+          fill: "#d7263d"
+        }), (0, OU.jsx)("rect", {
+          x: "2",
+          y: "6",
+          width: "20",
+          height: "4.5",
+          fill: "#e63b50"
+        }), (0, OU.jsx)("rect", {
+          x: "10.5",
+          y: "6",
+          width: "3",
+          height: "16",
+          fill: "#ffd34d"
+        }), (0, OU.jsx)("path", {
+          d: "M12 6 C9 1 4.5 3 7 6 Z M12 6 C15 1 19.5 3 17 6 Z",
+          fill: "#ffd34d"
+        })]
+      })
+    }
+
+    function QU(UU) {
+      let {
+        className: oU
+      } = UU;
+      return (0, OU.jsx)("svg", {
+        className: oU,
+        viewBox: "0 0 24 24",
+        "aria-hidden": !0,
+        children: (0, OU.jsx)("path", {
+          d: "M12 2 L14.9 8.6 L22 9.3 L16.6 14 L18.2 21 L12 17.3 L5.8 21 L7.4 14 L2 9.3 L9.1 8.6 Z",
+          fill: "#ffd23f",
+          stroke: "#12202e",
+          strokeWidth: "1.4",
+          strokeLinejoin: "round"
+        })
+      })
+    }
+    const AU = {
+      gift: {
+        Icon: YU,
+        fill: "Gold"
+      },
+      crate: {
+        Icon: function(UU) {
+          let {
+            className: oU
+          } = UU;
+          return (0, OU.jsxs)("svg", {
+            className: oU,
+            viewBox: "0 0 24 24",
+            "aria-hidden": !0,
+            children: [(0, OU.jsx)("rect", {
+              x: "3",
+              y: "4",
+              width: "18",
+              height: "16",
+              fill: "#c98a4b",
+              stroke: "#12202e",
+              strokeWidth: "1.4"
+            }), (0, OU.jsx)("path", {
+              d: "M3 4 L21 20 M21 4 L3 20",
+              stroke: "#8a5428",
+              strokeWidth: "2"
+            }), (0, OU.jsx)("rect", {
+              x: "3",
+              y: "4",
+              width: "18",
+              height: "16",
+              fill: "none",
+              stroke: "#8a5428",
+              strokeWidth: "2.6",
+              transform: "scale(0.86) translate(1.95 1.95)"
+            }), (0, OU.jsx)("rect", {
+              x: "10.5",
+              y: "4",
+              width: "3",
+              height: "16",
+              fill: "#c8102e"
+            })]
+          })
+        },
+        fill: "Gold"
+      },
+      jingle: {
+        Icon: function(UU) {
+          let {
+            className: oU
+          } = UU;
+          return (0, OU.jsxs)("svg", {
+            className: oU,
+            viewBox: "0 0 24 24",
+            "aria-hidden": !0,
+            children: [(0, OU.jsx)("path", {
+              d: "M12 3 C7.5 3 6.5 7 6.5 11 L6 15.5 L4 18 L20 18 L18 15.5 L17.5 11 C17.5 7 16.5 3 12 3 Z",
+              fill: "#ffcc4d",
+              stroke: "#12202e",
+              strokeWidth: "1.4",
+              strokeLinejoin: "round"
+            }), (0, OU.jsx)("path", {
+              d: "M9 6.5 C8.4 8 8.3 10 8.3 12",
+              stroke: "#fff3c4",
+              strokeWidth: "1.4",
+              strokeLinecap: "round",
+              fill: "none"
+            }), (0, OU.jsx)("circle", {
+              cx: "12",
+              cy: "20",
+              r: "2",
+              fill: "#c8102e",
+              stroke: "#12202e",
+              strokeWidth: "1.2"
+            }), (0, OU.jsx)("path", {
+              d: "M8.5 3.5 L12 1.5 L15.5 3.5",
+              stroke: "#c8102e",
+              strokeWidth: "2",
+              strokeLinecap: "round",
+              fill: "none"
+            })]
+          })
+        },
+        fill: "Berry"
+      },
+      scatter: {
+        Icon: function(UU) {
+          let {
+            className: oU
+          } = UU;
+          return (0, OU.jsxs)("svg", {
+            className: oU,
+            viewBox: "0 0 24 24",
+            "aria-hidden": !0,
+            children: [(0, OU.jsx)("path", {
+              d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
+              stroke: "#12202e",
+              strokeWidth: "5.6",
+              strokeLinecap: "round",
+              fill: "none"
+            }), (0, OU.jsx)("path", {
+              d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
+              stroke: "#ffffff",
+              strokeWidth: "3.4",
+              strokeLinecap: "round",
+              fill: "none"
+            }), (0, OU.jsx)("path", {
+              d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
+              stroke: "#c8102e",
+              strokeWidth: "3.4",
+              strokeDasharray: "2.2 2.2",
+              fill: "none"
+            })]
+          })
+        },
+        fill: "Candy"
+      },
+      reindeer: {
+        Icon: function(UU) {
+          let {
+            className: oU
+          } = UU;
+          return (0, OU.jsxs)("svg", {
+            className: oU,
+            viewBox: "0 0 24 24",
+            "aria-hidden": !0,
+            children: [(0, OU.jsxs)("g", {
+              stroke: "#b9773e",
+              strokeWidth: "2.2",
+              strokeLinecap: "round",
+              fill: "none",
+              children: [(0, OU.jsx)("path", {
+                d: "M9 13 C7 10 5 8 4 3 M6.2 8.5 L2.5 7.5 M7.8 10.8 L4.5 11.5"
+              }), (0, OU.jsx)("path", {
+                d: "M15 13 C17 10 19 8 20 3 M17.8 8.5 L21.5 7.5 M16.2 10.8 L19.5 11.5"
+              })]
+            }), (0, OU.jsx)("ellipse", {
+              cx: "12",
+              cy: "16",
+              rx: "4.2",
+              ry: "5",
+              fill: "#9b5f2e",
+              stroke: "#12202e",
+              strokeWidth: "1.2"
+            }), (0, OU.jsx)("circle", {
+              cx: "12",
+              cy: "19.6",
+              r: "2.1",
+              fill: "#e0334d",
+              stroke: "#12202e",
+              strokeWidth: "1"
+            }), (0, OU.jsx)("circle", {
+              cx: "10.3",
+              cy: "14.8",
+              r: "0.9",
+              fill: "#12202e"
+            }), (0, OU.jsx)("circle", {
+              cx: "13.7",
+              cy: "14.8",
+              r: "0.9",
+              fill: "#12202e"
+            })]
+          })
+        },
+        fill: "Brown"
+      },
+      mistletoe: {
+        Icon: function(UU) {
+          let {
+            className: oU
+          } = UU;
+          return (0, OU.jsxs)("svg", {
+            className: oU,
+            viewBox: "0 0 24 24",
+            "aria-hidden": !0,
+            children: [(0, OU.jsx)("path", {
+              d: "M12 2 L12 8",
+              stroke: "#c8102e",
+              strokeWidth: "2",
+              strokeLinecap: "round"
+            }), (0, OU.jsx)("path", {
+              d: "M12 9 C7 6 3 8 2.5 12 C6.5 13 10 12 12 9 Z",
+              fill: "#3fae5a",
+              stroke: "#12202e",
+              strokeWidth: "1.2",
+              strokeLinejoin: "round"
+            }), (0, OU.jsx)("path", {
+              d: "M12 9 C17 6 21 8 21.5 12 C17.5 13 14 12 12 9 Z",
+              fill: "#2c8a4f",
+              stroke: "#12202e",
+              strokeWidth: "1.2",
+              strokeLinejoin: "round"
+            }), (0, OU.jsx)("path", {
+              d: "M12 10 C9 13 9 17 11 20 C13.5 17 14 13 12 10 Z",
+              fill: "#3fae5a",
+              stroke: "#12202e",
+              strokeWidth: "1.2",
+              strokeLinejoin: "round"
+            }), (0, OU.jsx)("circle", {
+              cx: "9.5",
+              cy: "12.8",
+              r: "1.7",
+              fill: "#ffffff",
+              stroke: "#12202e",
+              strokeWidth: "1"
+            }), (0, OU.jsx)("circle", {
+              cx: "14.5",
+              cy: "12.8",
+              r: "1.7",
+              fill: "#ffffff",
+              stroke: "#12202e",
+              strokeWidth: "1"
+            })]
+          })
+        },
+        fill: "Pine"
+      },
+      warm: {
+        Icon: function(UU) {
+          let {
+            className: oU
+          } = UU;
+          return (0, OU.jsxs)("svg", {
+            className: oU,
+            viewBox: "0 0 24 24",
+            "aria-hidden": !0,
+            children: [(0, OU.jsx)("path", {
+              d: "M12 2 C13 6 18 8 18 14 C18 18.5 15.3 22 12 22 C8.7 22 6 18.5 6 14 C6 11 7.5 9.5 8.5 8.5 C8.7 10.5 9.5 11.5 10.5 12 C10.5 8 11 5 12 2 Z",
+              fill: "#ff7a1a",
+              stroke: "#12202e",
+              strokeWidth: "1.4",
+              strokeLinejoin: "round"
+            }), (0, OU.jsx)("path", {
+              d: "M12 11 C13 13 15 14.5 15 17 C15 19 13.7 20.5 12 20.5 C10.3 20.5 9 19 9 17 C9 15 11 13.5 12 11 Z",
+              fill: "#ffd23f"
+            })]
+          })
+        },
+        fill: "Berry"
+      },
+      snowflake: {
+        Icon: JU,
+        fill: "Ice"
+      },
+      snowman: {
+        Icon: GU,
+        fill: "Ice"
+      },
+      star: {
+        Icon: QU,
+        fill: "Pine"
+      },
+      wall: {
+        Icon: function(UU) {
+          let {
+            className: oU
+          } = UU;
+          return (0, OU.jsxs)("svg", {
+            className: oU,
+            viewBox: "0 0 24 24",
+            "aria-hidden": !0,
+            children: [(0, OU.jsx)("rect", {
+              x: "2",
+              y: "5",
+              width: "20",
+              height: "15",
+              fill: "#ffffff",
+              stroke: "#12202e",
+              strokeWidth: "1.4"
+            }), (0, OU.jsx)("path", {
+              d: "M2 10 H22 M2 15 H22 M9 5 V10 M16 5 V10 M5.5 10 V15 M12.5 10 V15 M19 10 V15 M9 15 V20 M16 15 V20",
+              stroke: "#8fb4d6",
+              strokeWidth: "1.4"
+            })]
+          })
+        },
+        fill: "Ice"
+      }
+    };
+
+    function HU(UU) {
+      let {
+        icon: oU,
+        className: yU
+      } = UU;
+      if (!oU || !(oU in AU)) return null;
+      const {
+        Icon: qU,
+        fill: RU
+      } = AU[oU];
+      return (0, OU.jsx)("div", {
+        className: `FortsBadge Fill-${RU}${yU?` ${yU}`:""}`,
+        children: (0, OU.jsx)(qU, {})
+      })
+    }
+    var bU = yU(36608);
+
+    function xU(UU) {
+      const [oU, yU] = (0, VU.useState)(null);
+      return (0, VU.useLayoutEffect)((() => {
+        if (!UU) return;
+        const oU = [bU.e, bU.h].map((UU => document.querySelector(`.${UU}`))).filter((UU => null !== UU)),
+          qU = () => {
+            const qU = UU.getBoundingClientRect();
+            let RU = null;
+            for (const UU of oU) {
+              const oU = UU.getBoundingClientRect();
+              var DU;
+              if (oU.width > 0 && qU.left < oU.right + bU.d && qU.right > oU.left - bU.d) RU = Math.max(null !== (DU = RU) && void 0 !== DU ? DU : 0, Math.ceil(oU.bottom) + bU.d / 2)
+            }
+            yU(RU)
+          };
+        qU();
+        const RU = new ResizeObserver(qU);
+        RU.observe(UU);
+        for (const UU of oU) RU.observe(UU);
+        return window.addEventListener("resize", qU), () => {
+          RU.disconnect(), window.removeEventListener("resize", qU)
+        }
+      }), [UU]), oU
+    }
+    const NU = {
+        victory: "snowballFortsHud:victory",
+        defeat: "snowballFortsHud:defeat",
+        draw: "snowballFortsHud:draw"
+      },
+      zU = {
+        freezer: {
+          title: "snowballFortsHud:topFreezer",
+          count: "snowballFortsHud:freezes"
+        },
+        thawer: {
+          title: "snowballFortsHud:bestFriend",
+          count: "snowballFortsHud:thaws"
+        }
+      };
+
+    function vU(UU) {
+      let {
+        toast: oU,
+        team: yU
+      } = UU;
+      const {
+        t: qU
+      } = (0, TU.J)(), RU = function(UU) {
+        const [, oU] = (0, VU.useState)(0);
+        return (0, VU.useEffect)((() => {
+          const yU = UU ? UU.until - performance.now() : 0;
+          if (yU <= 0) return;
+          const qU = window.setTimeout((() => {
+            oU((UU => UU + 1))
+          }), yU);
+          return () => {
+            window.clearTimeout(qU)
+          }
+        }), [UU]), null !== UU && UU.until > performance.now()
+      }(oU), [DU, kU] = (0, VU.useState)(null), MU = xU(DU), nU = Boolean(RU && oU);
+      return PU("FortsStateIntro", nU), nU && oU ? (0, OU.jsxs)("div", {
+        ref: kU,
+        className: ZU()("FortsIntro", `Team-${yU}`),
+        style: null === MU ? void 0 : {
+          top: MU
+        },
+        children: [oU.wire[1] && (0, OU.jsx)("div", {
+          className: "FortsIntroMap",
+          children: oU.wire[1]
+        }), (0, OU.jsx)("div", {
+          className: "FortsIntroLead",
+          children: qU("snowballFortsHud:youreOn")
+        }), (0, OU.jsxs)("div", {
+          className: "FortsIntroTeam",
+          children: ["Ice" === yU ? (0, OU.jsx)(JU, {
+            className: "FortsIntroCrest"
+          }) : (0, OU.jsx)(GU, {
+            className: "FortsIntroCrest"
+          }), qU(uU[yU])]
+        }), (0, OU.jsx)("div", {
+          className: "FortsIntroGoal",
+          children: oU.wire[2]
+        }), (0, OU.jsxs)("div", {
+          className: "FortsIntroSteps",
+          children: [(0, OU.jsx)(tU, {
+            icon: "snowflake",
+            text: qU("snowballFortsHud:stepThrow")
+          }), (0, OU.jsx)(tU, {
+            icon: "wall",
+            text: qU("snowballFortsHud:stepBuild")
+          }), (0, OU.jsx)(tU, {
+            icon: "snowman",
+            text: qU("snowballFortsHud:stepThaw")
+          })]
+        })]
+      }, oU.key) : null
+    }
+
+    function tU(UU) {
+      let {
+        icon: oU,
+        text: yU
+      } = UU;
+      return (0, OU.jsxs)("div", {
+        className: "FortsStep",
+        children: [(0, OU.jsx)(HU, {
+          icon: oU,
+          className: "FortsStepBadge"
+        }), (0, OU.jsx)("span", {
+          children: yU
+        })]
+      })
+    }
+    const gU = (0, VU.memo)((function(UU) {
+      let {
+        store: oU
+      } = UU;
+      const {
+        t: yU
+      } = (0, TU.J)(), qU = (0, hU.l)(eU, oU.roundEnd), RU = Math.max(0, Math.ceil((0, pU.i)(qU.nextAt))), DU = "roundEnd" === qU.wire[0];
+      if (PU("FortsStateRoundOver", DU), !DU) return null;
+      const [, VU, kU, MU, nU, mU, , CU] = qU.wire;
+      return (0, OU.jsxs)("div", {
+        className: ZU()("FortsRoundEnd", `Result-${VU}`, kU && `Winner-${kU}`),
+        children: [(0, OU.jsx)("div", {
+          className: "FortsRibbonWrap",
+          children: (0, OU.jsx)("div", {
+            className: "FortsRibbon",
+            children: (0, OU.jsx)("span", {
+              children: yU(NU[VU])
+            })
+          })
+        }), kU && (0, OU.jsx)("div", {
+          className: "FortsRoundEndSub",
+          children: yU("snowballFortsHud:teamWins", {
+            team: yU(uU[kU])
+          })
+        }), (0, OU.jsxs)("div", {
+          className: "FortsRoundEndLine",
+          children: [(0, OU.jsx)(JU, {
+            className: "FortsRoundEndCrest Ice"
+          }), (0, OU.jsxs)("div", {
+            className: "FortsRoundEndTrack",
+            children: [(0, OU.jsx)("i", {
+              style: {
+                width: MU / nU * 100 + "%"
+              }
+            }), (0, OU.jsx)("b", {
+              style: {
+                left: MU / nU * 100 + "%"
+              }
+            })]
+          }), (0, OU.jsx)(GU, {
+            className: "FortsRoundEndCrest Snow"
+          })]
+        }), mU.length > 0 && (0, OU.jsx)("div", {
+          className: "FortsAwards",
+          children: mU.map((UU => {
+            let [oU, qU, RU, DU] = UU;
+            return (0, OU.jsxs)("div", {
+              className: ZU()("FortsAward", `Team-${DU}`),
+              children: [(0, OU.jsx)("div", {
+                className: "FortsAwardTitle",
+                children: yU(zU[oU].title)
+              }), (0, OU.jsx)("div", {
+                className: ZU()("FortsAwardName", {
+                  Long: qU.length > 14
+                }),
+                children: qU
+              }), (0, OU.jsx)("div", {
+                className: "FortsAwardValue",
+                children: yU(zU[oU].count, {
+                  count: RU
+                })
+              })]
+            }, oU)
+          }))
+        }), (0, OU.jsxs)("div", {
+          className: "FortsNextRound",
+          children: [yU("snowballFortsHud:nextRound", {
+            seconds: RU
+          }), CU && (0, OU.jsx)("b", {
+            children: yU("snowballFortsHud:nextMap", {
+              map: CU
+            })
+          })]
+        })]
+      }, qU.key)
+    }));
+
+    function LU(UU) {
+      let {
+        store: oU
+      } = UU;
+      const {
+        t: yU
+      } = (0, TU.J)(), [qU, RU] = (0, hU.l)(rU, oU.board);
+      return qU || 0 !== RU.length ? (0, OU.jsxs)("div", {
+        className: "FortsStarBoard",
+        children: [qU && (0, OU.jsxs)("div", {
+          className: "FortsStarBoardNext",
+          children: [yU("snowballFortsHud:nextMapLabel"), (0, OU.jsx)("b", {
+            children: qU
+          })]
+        }), RU.length > 0 && (0, OU.jsxs)("div", {
+          className: "FortsStarBoardTitle",
+          children: [(0, OU.jsx)(QU, {
+            className: "FortsStarBoardIcon"
+          }), yU("snowballFortsHud:starBoard")]
+        }), RU.map(((UU, oU) => {
+          let [yU, qU] = UU;
+          return (0, OU.jsxs)("div", {
+            className: "FortsStarBoardRow",
+            children: [(0, OU.jsx)("b", {
+              children: oU + 1
+            }), (0, OU.jsx)("span", {
+              children: yU
+            }), (0, OU.jsxs)("em", {
+              children: ["\u2b50 ", qU]
+            })]
+          }, yU)
+        })), RU.length > 0 && (0, OU.jsx)("div", {
+          className: "FortsStarBoardHint",
+          children: yU("snowballFortsHud:starBoardHint")
+        })]
+      }) : null
+    }
+    const IU = {
+        jingle: "snowballFortsHud:itemJingle",
+        reindeer: "snowballFortsHud:itemReindeer",
+        mistletoe: "snowballFortsHud:itemMistletoe",
+        scatter: "snowballFortsHud:itemScatter"
+      },
+      BU = {
+        jingle: "snowballFortsHud:itemJingleHint",
+        reindeer: "snowballFortsHud:itemReindeerHint",
+        mistletoe: "snowballFortsHud:itemMistletoeHint",
+        scatter: "snowballFortsHud:itemScatterHint"
+      };
+
+    function jU(UU) {
+      let {
+        store: oU
+      } = UU;
+      const {
+        t: yU
+      } = (0, TU.J)(), qU = (0, hU.l)(sU, oU.item), RU = (0, pU.i)(qU.endsAt);
+      if (!qU.item || RU <= 0) return null;
+      const VU = DU[qU.item];
+      return (0, OU.jsxs)("div", {
+        className: ZU()("FortsItemChip", `Item-${qU.item}`),
+        children: [(0, OU.jsx)(HU, {
+          icon: qU.item,
+          className: "FortsItemBadge"
+        }), (0, OU.jsxs)("div", {
+          className: "FortsItemBody",
+          children: [(0, OU.jsxs)("div", {
+            className: "FortsItemName",
+            children: [yU(IU[qU.item]), VU > 0 && (0, OU.jsx)("span", {
+              className: "FortsItemPips",
+              children: Array.from({
+                length: VU
+              }, ((UU, oU) => (0, OU.jsx)("i", {
+                className: ZU()({
+                  Spent: oU >= qU.charges
+                })
+              }, oU)))
+            })]
+          }), (0, OU.jsx)("div", {
+            className: "FortsItemHint",
+            children: yU(BU[qU.item])
+          }), (0, OU.jsx)("div", {
+            className: "FortsItemTimer",
+            children: (0, OU.jsx)("i", {
+              style: {
+                animationDuration: `${qU.ms}ms`,
+                animationDelay: `${Math.round(1e3*RU-qU.ms)}ms`
+              }
+            })
+          })]
+        })]
+      }, `${qU.item}${qU.endsAt}`)
+    }
+    const SU = (0, VU.forwardRef)((function(UU, oU) {
+        let {
+          item: yU
+        } = UU;
+        const {
+          t: qU
+        } = (0, TU.J)(), {
+          Icon: RU,
+          fill: DU
+        } = AU[yU && yU in AU ? yU : "crate"];
+        return (0, OU.jsxs)("div", {
+          ref: oU,
+          className: "FortsMarker Kind-crate",
+          children: [(0, OU.jsx)("div", {
+            className: `FortsCrateBadge Fill-${DU}`,
+            children: (0, OU.jsx)(RU, {
+              className: "FortsMarkerIcon"
+            })
+          }), (0, OU.jsx)("span", {
+            children: qU(yU && yU in IU ? IU[yU] : "snowballFortsHud:grab")
+          })]
+        })
+      })),
+      dU = 2 * Math.PI * 15,
+      uU = {
+        Ice: "snowballFortsHud:teamIce",
+        Snow: "snowballFortsHud:teamSnow"
+      };
+
+    function XU(UU) {
+      let {
+        store: oU,
+        reticle: yU,
+        markers: qU
+      } = UU;
+      const RU = (0, hU.l)(CU, oU.round),
+        DU = (0, hU.l)(wU, oU.self),
+        VU = (0, hU.l)(KU, oU.toasts),
+        kU = (0, hU.l)(FU, oU.markers),
+        MU = (0, hU.l)(lU, oU.frozenBy),
+        ZU = "roundEnd" === (0, hU.l)(eU, oU.roundEnd).wire[0],
+        TU = "round" === RU.wire[0] ? RU.wire[1] : null;
+      return (0, OU.jsxs)(OU.Fragment, {
+        children: [(0, OU.jsx)(Uo, {
+          wire: kU,
+          markers: qU
+        }), (0, OU.jsx)(fU, {
+          self: DU,
+          frozenByName: MU[0],
+          markers: qU
+        }), !ZU && (0, OU.jsx)(EU, {
+          round: RU,
+          markers: qU
+        }), (0, OU.jsx)(cU, {
+          reticle: yU
+        }), (0, OU.jsx)(iU, {
+          self: DU
+        }), (0, OU.jsx)(yo, {
+          toast: VU.big,
+          className: "FortsBig"
+        }), TU && (0, OU.jsx)(vU, {
+          toast: VU.intro,
+          team: TU
+        }), (0, OU.jsx)(gU, {
+          store: oU
+        }), !TU && !ZU && (0, OU.jsx)(LU, {
+          store: oU
+        }), (0, OU.jsxs)(nU.d, {
+          children: [(0, OU.jsx)(jU, {
+            store: oU
+          }), (0, OU.jsx)(yo, {
+            toast: VU.plate,
+            className: "FortsPlate"
+          })]
+        })]
+      })
+    }
+    const EU = (0, VU.memo)((function(UU) {
+      let {
+        round: oU,
+        markers: yU
+      } = UU;
+      const {
+        t: qU
+      } = (0, TU.J)(), [RU, DU] = (0, VU.useState)(null), kU = xU(RU), MU = "round" === oU.wire[0] ? oU.wire[5] : null;
+      if ((0, VU.useLayoutEffect)((() => {
+          if (!RU) return;
+          const UU = RU.querySelector(".FortsClock"),
+            oU = () => {
+              yU.setTopBarBottom((null !== UU && void 0 !== UU ? UU : RU).getBoundingClientRect().bottom), yU.refreshRootFont()
+            };
+          oU();
+          const qU = new ResizeObserver(oU);
+          return qU.observe(RU), UU && qU.observe(UU), () => {
+            qU.disconnect(), yU.setTopBarBottom(0)
+          }
+        }), [RU, kU, MU, yU]), "round" !== oU.wire[0]) return null;
+      const [, nU, hU, PU, , pU] = oU.wire, mU = hU / PU * 100;
+      return (0, OU.jsxs)("div", {
+        ref: DU,
+        className: ZU()("FortsTopBar", `You-${nU}`, `Phase-${pU}`),
+        style: null === kU ? void 0 : {
+          top: kU
+        },
+        children: [(0, OU.jsxs)("div", {
+          className: "FortsCrest Ice",
+          children: [(0, OU.jsx)(JU, {
+            className: "FortsCrestIcon"
+          }), (0, OU.jsx)("span", {
+            children: qU("snowballFortsHud:ice")
+          }), "Ice" === nU && (0, OU.jsx)("em", {
+            children: qU("snowballFortsHud:you")
+          })]
+        }), (0, OU.jsxs)("div", {
+          className: "FortsTrack",
+          children: [(0, OU.jsx)("div", {
+            className: "FortsTrackIce",
+            style: {
+              width: `${mU}%`
+            }
+          }), (0, OU.jsx)("div", {
+            className: "FortsTrackLine",
+            style: {
+              left: `${mU}%`
+            }
+          }, hU)]
+        }), (0, OU.jsxs)("div", {
+          className: "FortsCrest Snow",
+          children: [(0, OU.jsx)(GU, {
+            className: "FortsCrestIcon"
+          }), (0, OU.jsx)("span", {
+            children: qU("snowballFortsHud:snow")
+          }), "Snow" === nU && (0, OU.jsx)("em", {
+            children: qU("snowballFortsHud:you")
+          })]
+        }), (0, OU.jsx)(WU, {
+          round: oU
+        })]
+      })
+    }));
+
+    function WU(UU) {
+      let {
+        round: oU
+      } = UU;
+      const {
+        t: yU
+      } = (0, TU.J)(), qU = Math.max(0, Math.ceil((0, pU.i)(oU.endsAt)));
+      if ("round" !== oU.wire[0]) return null;
+      const RU = oU.wire[5],
+        DU = "starting" === RU ? Math.ceil(oU.wire[4] / 1e3) : qU;
+      return (0, OU.jsxs)("div", {
+        className: ZU()("FortsClock", {
+          Urgent: "starting" !== RU && qU <= 10
+        }),
+        children: ["blizzard" === RU && (0, OU.jsx)("span", {
+          className: "FortsClockTag",
+          children: yU("snowballFortsHud:blizzard")
+        }), "suddenDeath" === RU && (0, OU.jsx)("span", {
+          className: "FortsClockTag",
+          children: yU("snowballFortsHud:suddenDeath")
+        }), (0, OU.jsxs)("span", {
+          className: "FortsClockTime",
+          children: [Math.floor(DU / 60), ":", String(DU % 60).padStart(2, "0")]
+        })]
+      })
+    }
+    const cU = (0, VU.memo)((function(UU) {
+      let {
+        reticle: oU
+      } = UU;
+      return (0, OU.jsxs)("div", {
+        className: "FortsReticle",
+        ref: oU.bindElement,
+        children: [(0, OU.jsxs)("svg", {
+          viewBox: "-20 -20 40 40",
+          children: [(0, OU.jsx)("circle", {
+            className: "FortsReticleTrack",
+            r: 15
+          }), (0, OU.jsx)("circle", {
+            className: "FortsReticleFill",
+            r: 15,
+            style: {
+              strokeDasharray: dU
+            }
+          }), (0, OU.jsx)("circle", {
+            className: "FortsReticleDot",
+            r: "2.6"
+          }), (0, OU.jsx)("path", {
+            className: "FortsReticleTicks",
+            d: "M13 13 L20 20 M-13 13 L-20 20 M13 -13 L20 -20 M-13 -13 L-20 -20"
+          })]
+        }), (0, OU.jsx)(JU, {
+          className: "FortsReticleHit"
+        }), (0, OU.jsx)("div", {
+          className: "FortsReticleFrost",
+          ref: oU.bindFrost
+        })]
+      })
+    }));
+
+    function iU(UU) {
+      let {
+        self: oU
+      } = UU;
+      const {
+        frost: yU,
+        frostMax: qU,
+        frozenEndsAt: RU
+      } = oU;
+      return yU <= 0 || 0 !== RU ? null : (0, OU.jsxs)(OU.Fragment, {
+        children: [(0, OU.jsx)("div", {
+          className: "FortsChill",
+          style: {
+            opacity: yU / qU
+          }
+        }), (0, OU.jsx)("div", {
+          className: ZU()("FortsFrostBar", {
+            Danger: yU >= qU - 1
+          }),
+          children: Array.from({
+            length: qU
+          }, ((UU, oU) => (0, OU.jsx)("span", {
+            className: ZU()({
+              Filled: oU < yU
+            })
+          }, oU)))
+        })]
+      })
+    }
+
+    function fU(UU) {
+      let {
+        self: oU,
+        frozenByName: yU,
+        markers: qU
+      } = UU;
+      const {
+        t: RU
+      } = (0, TU.J)(), DU = (0, pU.i)(oU.frozenEndsAt), VU = 0 !== oU.frozenEndsAt && DU > 0, kU = (0, pU.i)(oU.protectedEndsAt) > 0 && 0 !== oU.protectedEndsAt;
+      return PU("FortsStateFrozen", VU), VU ? (0, OU.jsxs)("div", {
+        className: ZU()("FortsFrozen", {
+          Thawing: oU.thawing
+        }),
+        children: [(0, OU.jsx)("div", {
+          className: "FortsFrost"
+        }), (0, OU.jsxs)("div", {
+          className: "FortsFrozenCard",
+          children: [(0, OU.jsxs)("div", {
+            className: "FortsFrozenTitle",
+            children: [(0, OU.jsx)(JU, {
+              className: "FortsFrozenIcon"
+            }), RU("snowballFortsHud:frozen")]
+          }), yU && (0, OU.jsxs)("div", {
+            className: "FortsFrozenBy",
+            children: [(0, OU.jsx)("span", {
+              className: "FortsFrozenArrow",
+              ref: qU.bindArrow,
+              children: "\u25b2"
+            }), RU("snowballFortsHud:frozenBy", {
+              name: yU
+            })]
+          }), (0, OU.jsxs)("div", {
+            className: "FortsFrozenMeterRow",
+            children: [(0, OU.jsx)("div", {
+              className: "FortsFrozenMeter",
+              children: (0, OU.jsx)("i", {
+                style: {
+                  animationDuration: `${oU.frozenMs}ms`,
+                  animationDelay: `${Math.round(1e3*DU-oU.frozenMs)}ms`
+                }
+              }, oU.frozenEndsAt)
+            }), (0, OU.jsx)("b", {
+              className: "FortsFrozenSeconds",
+              children: Math.ceil(DU)
+            })]
+          }), (0, OU.jsx)("div", {
+            className: "FortsFrozenHint",
+            children: oU.thawing ? RU("snowballFortsHud:thawing") : RU("snowballFortsHud:friendCanThawFaster")
+          })]
+        })]
+      }) : kU ? (0, OU.jsx)("div", {
+        className: "FortsSafe",
+        children: RU("snowballFortsHud:safe")
+      }) : null
+    }
+    const Uo = (0, VU.memo)((function(UU) {
+        let {
+          wire: oU,
+          markers: yU
+        } = UU;
+        const {
+          t: qU
+        } = (0, TU.J)();
+        return (0, OU.jsxs)("div", {
+          ref: yU.bindRoot,
+          className: "FortsMarkers",
+          children: [(0, OU.jsxs)("div", {
+            ref: yU.bindThawBar,
+            className: "FortsThawBar",
+            children: [(0, OU.jsx)("span", {
+              children: qU("snowballFortsHud:thawingFriend")
+            }), (0, OU.jsx)("div", {
+              className: "FortsThawBarTrack",
+              children: (0, OU.jsx)("div", {
+                className: "FortsThawBarFill"
+              })
+            }), (0, OU.jsx)("b", {
+              className: "FortsThawBarSeconds"
+            })]
+          }), (0, OU.jsx)("svg", {
+            className: "FortsThawRings",
+            viewBox: "0 0 100 100",
+            preserveAspectRatio: "none",
+            children: oU.map(((UU, oU) => {
+              let [qU] = UU;
+              return "frozenFriend" === qU ? (0, OU.jsxs)("g", {
+                ref: yU.bindRing(oU),
+                children: [(0, OU.jsx)("path", {
+                  className: "FortsRingShade",
+                  vectorEffect: "non-scaling-stroke"
+                }), (0, OU.jsx)("path", {
+                  className: "FortsRingLine",
+                  vectorEffect: "non-scaling-stroke"
+                })]
+              }, `${qU}${oU}`) : null
+            }))
+          }), oU.map(((UU, oU) => {
+            let [RU, , , , DU, , VU] = UU;
+            return "streak" === RU ? (0, OU.jsxs)("div", {
+              ref: yU.bindMarker(oU),
+              className: "FortsMarker Kind-streak",
+              children: [(0, OU.jsx)(QU, {
+                className: "FortsMarkerIcon"
+              }), (0, OU.jsx)("span", {
+                children: qU("snowballFortsHud:streak", {
+                  count: DU
+                })
+              })]
+            }, `${RU}${oU}`) : "crate" === RU ? (0, OU.jsx)(SU, {
+              ref: yU.bindMarker(oU),
+              item: null !== VU && void 0 !== VU ? VU : ""
+            }, `${RU}${oU}`) : "present" === RU ? (0, OU.jsxs)("div", {
+              ref: yU.bindMarker(oU),
+              className: "FortsMarker Kind-present",
+              children: [(0, OU.jsx)(YU, {
+                className: "FortsMarkerIcon"
+              }), (0, OU.jsx)("span", {
+                children: qU("snowballFortsHud:grab")
+              })]
+            }, `${RU}${oU}`) : (0, OU.jsxs)("div", {
+              ref: yU.bindMarker(oU),
+              className: "FortsMarker Kind-frozenFriend",
+              children: [(0, OU.jsxs)("div", {
+                className: "FortsThawIcon",
+                children: [(0, OU.jsx)(JU, {
+                  className: "FortsMarkerIcon"
+                }), (0, OU.jsx)("svg", {
+                  className: "FortsThawMeter",
+                  viewBox: "0 0 40 40",
+                  children: (0, OU.jsx)("circle", {
+                    className: "FortsThawMeterFill",
+                    cx: "20",
+                    cy: "20",
+                    r: "18",
+                    pathLength: 100
+                  })
+                })]
+              }), (0, OU.jsx)("span", {
+                className: "FortsThawOut",
+                children: qU("snowballFortsHud:thaw")
+              }), (0, OU.jsx)("span", {
+                className: "FortsThawBlocked",
+                children: qU("snowballFortsHud:thawBlocked")
+              }), (0, OU.jsxs)("span", {
+                className: "FortsThawIn",
+                children: [qU("snowballFortsHud:thawStay"), " ", (0, OU.jsx)("b", {
+                  className: "FortsThawSeconds"
+                })]
+              })]
+            }, `${RU}${oU}`)
+          }))]
+        })
+      })),
+      oo = 180;
+
+    function yo(UU) {
+      let {
+        toast: oU,
+        className: yU
+      } = UU;
+      const qU = function(UU) {
+        const [, oU] = (0, VU.useState)(0);
+        (0, VU.useEffect)((() => {
+          if (!UU) return;
+          const yU = [UU.until, UU.until + oo].map((UU => window.setTimeout((() => {
+            oU((UU => UU + 1))
+          }), Math.max(0, UU - performance.now()))));
+          return () => {
+            for (const UU of yU) window.clearTimeout(UU)
+          }
+        }), [UU]);
+        const yU = performance.now();
+        if (!UU || yU >= UU.until + oo) return "hidden";
+        return yU >= UU.until ? "leaving" : "shown"
+      }(oU);
+      if ("hidden" === qU || !oU) return null;
+      const [, RU, DU, kU, , MU] = oU.wire, nU = (0, OU.jsxs)("div", {
+        className: ZU()(yU, `Tone-${kU}`, {
+          Leaving: "leaving" === qU,
+          HasIcon: !!MU
+        }),
+        children: [(0, OU.jsx)(HU, {
+          icon: MU,
+          className: `${yU}Badge`
+        }), (0, OU.jsxs)("div", {
+          className: `${yU}Text`,
+          children: [(0, OU.jsx)("div", {
+            className: `${yU}Title`,
+            children: RU
+          }), DU && (0, OU.jsx)("div", {
+            className: `${yU}Detail`,
+            children: DU
+          })]
+        })]
+      }, oU.key);
+      return "FortsPlate" === yU ? (0, OU.jsx)("div", {
+        className: ZU()("FortsPlateWrap", {
+          Leaving: "leaving" === qU
+        }),
+        children: nU
+      }, oU.key) : nU
+    }
+    var qo = yU(41426),
+      Ro = yU(41480);
+    const Do = {
+      frozenFriend: 0,
+      crate: 1,
+      present: 2,
+      streak: 3
+    };
+    class Vo {
+      constructor(UU, oU, yU) {
+        this.api = UU, this.localPlayerId = oU, this.store = yU, this.markers = new Map, this.rings = new Map, this.refs = new Map, this.ringRefs = new Map, this.thaw = new Map, this.arrow = null, this.root = null, this.shownSelfFrozen = !1, this.bar = null, this.barShownPct = -1, this.barSeconds = "", this.shownArrowDeg = NaN, this.viewport = {
+          width: window.innerWidth,
+          height: window.innerHeight
+        }, this.target = [0, 0, 0], this.shownMarkers = null, this.shownCount = 0, this.shownFlags = new Map, this.topBarBottom = 0, this.rootFontPx = ko(), this.touch = window.matchMedia("(pointer: coarse)").matches, this.bindThawBar = UU => {
+          this.bar = UU ? {
+            root: UU,
+            fill: UU.querySelector(".FortsThawBarFill"),
+            seconds: UU.querySelector(".FortsThawBarSeconds")
+          } : null, this.barShownPct = -1
+        }, this.bindRoot = UU => {
+          this.root = UU, this.shownSelfFrozen = !1
+        }, this.bindArrow = UU => {
+          this.arrow = UU, this.shownArrowDeg = NaN
+        }, this.shownMarkerEls = new Map, this.shownEdgeDeg = new Map, this.edgePlaced = [], this.screenPlaced = [], this.mF = () => {
+          this.viewport = {
+            width: window.innerWidth,
+            height: window.innerHeight
+          }, this.rootFontPx = ko()
+        }, window.addEventListener("resize", this.mF)
+      }
+      bindMarker(UU) {
+        let oU = this.refs.get(UU);
+        return oU || (oU = oU => {
+          this.shownFlags.delete(UU), this.shownEdgeDeg.delete(UU), oU ? this.markers.set(UU, {
+            marker: oU,
+            meter: oU.querySelector(".FortsThawMeterFill"),
+            seconds: oU.querySelector(".FortsThawSeconds")
+          }) : this.markers.delete(UU)
+        }, this.refs.set(UU, oU)), oU
+      }
+      bindRing(UU) {
+        let oU = this.ringRefs.get(UU);
+        return oU || (oU = oU => {
+          oU ? this.rings.set(UU, {
+            group: oU,
+            paths: [...oU.querySelectorAll("path")]
+          }) : this.rings.delete(UU)
+        }, this.ringRefs.set(UU, oU)), oU
+      }
+      setTopBarBottom(UU) {
+        this.topBarBottom = UU
+      }
+      refreshRootFont() {
+        this.rootFontPx = ko()
+      }
+      frame(UU) {
+        const oU = (50 - UU.screenBandPct.y) / 100 * this.viewport.height,
+          yU = {
+            x: 30,
+            top: Math.max(30, this.topBarBottom + 22),
+            bottom: 22 + oU
+          },
+          RU = this.api.checkValid(this.localPlayerId) ? this.api.SF(this.localPlayerId) : null,
+          DU = performance.now(),
+          VU = this.store.self.frozenEndsAt > DU;
+        this.root && VU !== this.shownSelfFrozen && (this.shownSelfFrozen = VU, this.root.classList.toggle("SelfFrozen", VU)), this.shownMarkers !== this.store.markers && (this.shownMarkers = this.store.markers, this.keepThawFor(this.store.markers.filter((UU => {
+          let [oU] = UU;
+          return "frozenFriend" === oU
+        })).length));
+        let kU = -1;
+        this.edgePlaced.length = 0, this.screenPlaced.length = 0;
+        const MU = (this.touch ? 3 : 2.5) * this.rootFontPx,
+          ZU = this.store.markers.map(((UU, oU) => oU)).sort(((UU, oU) => {
+            var yU, qU;
+            return (null !== (yU = Do[this.store.markers[UU][0]]) && void 0 !== yU ? yU : 9) - (null !== (qU = Do[this.store.markers[oU][0]]) && void 0 !== qU ? qU : 9)
+          }));
+        for (const nU of ZU) {
+          const [oU, ZU, TU, hU, PU, pU] = this.store.markers[nU], mU = this.markers.get(nU);
+          if (!mU) continue;
+          this.target[0] = ZU, this.target[1] = TU + 3.3, this.target[2] = hU;
+          const CU = UU.projectWorldPosToViewport(this.target),
+            wU = null !== CU && void 0 !== CU ? CU : UU.projectWorldPosToScreenPos(this.target),
+            KU = (0, Ro.e)({
+              x: wU.x,
+              y: wU.y,
+              text: CU
+            }, yU, this.viewport),
+            FU = !CU || KU.x !== wU.x || KU.y !== wU.y;
+          if (FU && this.touch && KU.y > 55 && (KU.x = Math.min(KU.x, 78)), FU) {
+            this.spreadOnEdge(KU);
+            const UU = Math.round(180 * Math.atan2((KU.y - 50) / 100 * this.viewport.height, (KU.x - 50) / 100 * this.viewport.width) / Math.PI / 5);
+            this.shownEdgeDeg.get(nU) !== UU && (this.shownEdgeDeg.set(nU, UU), mU.marker.style.setProperty("--edgeDeg", 5 * UU + "deg"))
+          }
+          FU || this.spreadOnScreen(KU);
+          const eU = !FU && Math.hypot((KU.x - 50) / 100 * this.viewport.width, (KU.y - 50) / 100 * this.viewport.height) < MU;
+          if (this.showFlags(nU, mU.marker, FU, eU), (0, qo.c)(mU.marker, Math.round(100 * KU.x) / 100, Math.round(100 * KU.y) / 100), "frozenFriend" === oU) {
+            const oU = RU && !VU ? Math.hypot(RU[0] - ZU, RU[2] - hU) : 1 / 0,
+              yU = this.runThaw(nU, mU, oU <= qU, PU, pU, DU);
+            oU <= qU && (kU = Math.max(kU, yU)), this.drawRing(nU, UU, ZU, TU, hU, oU)
+          }
+        }
+        this.showBar(kU), this.turnArrow(UU.cameraHeading)
       }
       dispose() {
-        this._texture && (this.releaseInternalTexture(), this._engine = null)
+        window.removeEventListener("resize", this.mF), this.markers.clear(), this.rings.clear(), this.refs.clear(), this.ringRefs.clear(), this.thaw.clear(), this.shownFlags.clear(), this.shownMarkerEls.clear(), this.shownEdgeDeg.clear(), this.arrow = null, this.root = null, this.bar = null
       }
-    }
-    var cV, bV = PV(43358),
-      kV = PV(43221);
-    let LV = (() => {
-      var VV;
-      let XV, PV, jV, cV, kV, LV, TV, wV, nV, eV, sV, YV, UV, CV, lV, EV, OV, FV, KV, rV, WV, dV, aV, iV, zV, uV = ZV,
-        vV = [],
-        DV = [],
-        BV = [],
-        QV = [],
-        oV = [],
-        hV = [],
-        qV = [],
-        GV = [],
-        JV = [],
-        NV = [],
-        RV = [],
-        MV = [],
-        AV = [],
-        yV = [],
-        xV = [],
-        HV = [],
-        mV = [],
-        VX = [],
-        XX = [],
-        PX = [],
-        tX = [],
-        pX = [],
-        fX = [],
-        IX = [],
-        SX = [],
-        gX = [],
-        jX = [],
-        ZX = [],
-        cX = [],
-        bX = [],
-        kX = [];
-      return VV = class extends uV {
-        set hasAlpha(VV) {
-          this._hasAlpha = VV
+      runThaw(UU, oU, yU, qU, DU, VU) {
+        let kU = this.thaw.get(UU);
+        kU || (kU = {
+          shownPct: 0,
+          enteredAt: 0,
+          inRange: !1,
+          seconds: ""
+        }, this.thaw.set(UU, kU)), yU && !kU.inRange && (kU.enteredAt = VU);
+        let MU = 0;
+        var ZU;
+        (DU && (MU = qU + (VU - this.store.markersAt) / RU * 100), yU && (MU = Math.max(MU, (VU - kU.enteredAt) / RU * 100)), MU = yU || DU ? Math.min(100, Math.max(MU, kU.shownPct)) : 0, yU !== kU.inRange && (kU.inRange = yU, oU.marker.classList.toggle("InRange", yU)), Math.round(MU) !== Math.round(kU.shownPct)) && (null === (ZU = oU.meter) || void 0 === ZU || ZU.style.setProperty("stroke-dashoffset", String(100 - Math.round(MU))));
+        kU.shownPct = MU;
+        const nU = Mo(MU);
+        return oU.seconds && nU !== kU.seconds && (kU.seconds = nU, oU.seconds.textContent = nU), MU
+      }
+      showFlags(UU, oU, yU, qU) {
+        const RU = (yU ? 1 : 0) | (qU ? 2 : 0);
+        this.shownFlags.get(UU) === RU && this.shownMarkerEls.get(UU) === oU || (this.shownFlags.set(UU, RU), this.shownMarkerEls.set(UU, oU), oU.classList.toggle("AtEdge", yU), oU.classList.toggle("NearCentre", qU))
+      }
+      spreadOnScreen(UU) {
+        const {
+          width: oU,
+          height: yU
+        } = this.viewport;
+        for (let qU = 0; qU < 4; qU++) {
+          const qU = this.screenPlaced.find((qU => Math.hypot((qU.x - UU.x) / 100 * oU, (qU.y - UU.y) / 100 * yU) < 52));
+          if (!qU) break;
+          const RU = UU.x >= qU.x ? 1 : -1;
+          UU.x = Math.max(2, Math.min(98, qU.x + RU * (60 / oU) * 100))
         }
-        get hasAlpha() {
-          return this._hasAlpha
-        }
-        set getAlphaFromRGB(VV) {
-          this._getAlphaFromRGB !== VV && (this._getAlphaFromRGB = VV, this._scene && this._scene.markAllMaterialsAsDirty(1, (VV => VV.hasTexture(this))))
-        }
-        get getAlphaFromRGB() {
-          return this._getAlphaFromRGB
-        }
-        set coordinatesIndex(VV) {
-          this._coordinatesIndex !== VV && (this._coordinatesIndex = VV, this._scene && this._scene.markAllMaterialsAsDirty(1, (VV => VV.hasTexture(this))))
-        }
-        get coordinatesIndex() {
-          return this._coordinatesIndex
-        }
-        set coordinatesMode(VV) {
-          this._coordinatesMode !== VV && (this._coordinatesMode = VV, this._scene && this._scene.markAllMaterialsAsDirty(1, (VV => VV.hasTexture(this))))
-        }
-        get coordinatesMode() {
-          return this._coordinatesMode
-        }
-        get wrapU() {
-          return this._wrapU
-        }
-        set wrapU(VV) {
-          this._wrapU = VV
-        }
-        get wrapV() {
-          return this._wrapV
-        }
-        set wrapV(VV) {
-          this._wrapV = VV
-        }
-        get isCube() {
-          return this._texture ? this._texture.isCube : this._isCube
-        }
-        set isCube(VV) {
-          this._texture ? this._texture.isCube = VV : this._isCube = VV
-        }
-        get is3D() {
-          return !!this._texture && this._texture.is3D
-        }
-        set is3D(VV) {
-          this._texture && (this._texture.is3D = VV)
-        }
-        get is2DArray() {
-          return !!this._texture && this._texture.is2DArray
-        }
-        set is2DArray(VV) {
-          this._texture && (this._texture.is2DArray = VV)
-        }
-        get gammaSpace() {
-          return this._texture ? (null === this._texture._gammaSpace && (this._texture._gammaSpace = this._gammaSpace), this._texture._gammaSpace && !this._texture._useSRGBBuffer) : this._gammaSpace
-        }
-        set gammaSpace(VV) {
-          if (this._texture) {
-            if (this._texture._gammaSpace === VV) return;
-            this._texture._gammaSpace = VV
-          } else {
-            if (this._gammaSpace === VV) return;
-            this._gammaSpace = VV
-          }
-          this.xJ()?.markAllMaterialsAsDirty(1, (VV => VV.hasTexture(this)))
-        }
-        get isRGBD() {
-          return null != this._texture && this._texture._isRGBD
-        }
-        set isRGBD(VV) {
-          VV !== this.isRGBD && (this._texture && (this._texture._isRGBD = VV), this.xJ()?.markAllMaterialsAsDirty(1, (VV => VV.hasTexture(this))))
-        }
-        get noMipmap() {
-          return !1
-        }
-        get lodGenerationOffset() {
-          return this._texture ? this._texture._lodGenerationOffset : 0
-        }
-        set lodGenerationOffset(VV) {
-          this._texture && (this._texture._lodGenerationOffset = VV)
-        }
-        get lodGenerationScale() {
-          return this._texture ? this._texture._lodGenerationScale : 0
-        }
-        set lodGenerationScale(VV) {
-          this._texture && (this._texture._lodGenerationScale = VV)
-        }
-        get linearSpecularLOD() {
-          return !!this._texture && this._texture._linearSpecularLOD
-        }
-        set linearSpecularLOD(VV) {
-          this._texture && (this._texture._linearSpecularLOD = VV)
-        }
-        get irradianceTexture() {
-          return this._texture ? this._texture._irradianceTexture : null
-        }
-        set irradianceTexture(VV) {
-          this._texture && (this._texture._irradianceTexture = VV)
-        }
-        get uid() {
-          return this._uid || (this._uid = (0, gV.b)()), this._uid
-        }
-        toString() {
-          return this.name
-        }
-        getClassName() {
-          return "BaseTexture"
-        }
-        set onDispose(VV) {
-          this._onDisposeObserver && this.HJ.remove(this._onDisposeObserver), this._onDisposeObserver = this.HJ.add(VV)
-        }
-        get isBlocking() {
-          return !0
-        }
-        get loadingError() {
-          return this._loadingError
-        }
-        get errorObject() {
-          return this._errorObject
-        }
-        constructor(XV) {
-          let PV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-          super(null), this.uniqueId = ((0, tV.k)(this, vV), (0, tV.k)(this, DV, void 0)), this.name = ((0, tV.k)(this, BV), (0, tV.k)(this, QV, void 0)), this.displayName = ((0, tV.k)(this, oV), (0, tV.k)(this, hV, void 0)), this.metadata = ((0, tV.k)(this, qV), (0, tV.k)(this, GV, null)), this._internalMetadata = (0, tV.k)(this, JV), this.reservedDataStore = null, this._hasAlpha = (0, tV.k)(this, NV, !1), this._getAlphaFromRGB = ((0, tV.k)(this, RV), (0, tV.k)(this, MV, !1)), this.level = ((0, tV.k)(this, AV), (0, tV.k)(this, yV, 1)), this._coordinatesIndex = ((0, tV.k)(this, xV), (0, tV.k)(this, HV, 0)), this.optimizeUVAllocation = ((0, tV.k)(this, mV), (0, tV.k)(this, VX, !0)), this._coordinatesMode = ((0, tV.k)(this, XX), (0, tV.k)(this, PX, 0)), this.wrapR = ((0, tV.k)(this, tX), (0, tV.k)(this, pX, 1)), this.anisotropicFilteringLevel = ((0, tV.k)(this, fX), (0, tV.k)(this, IX, VV.DEFAULT_ANISOTROPIC_FILTERING_LEVEL)), this._isCube = ((0, tV.k)(this, SX), !1), this._gammaSpace = !0, this.invertZ = (0, tV.k)(this, gX, !1), this.lodLevelInAlpha = ((0, tV.k)(this, jX), (0, tV.k)(this, ZX, !1)), this._dominantDirection = ((0, tV.k)(this, cX), null), this.isRenderTarget = (0, tV.k)(this, bX, !1), this._prefiltered = ((0, tV.k)(this, kX), !1), this._forceSerialize = !1, this.animations = [], this.HJ = new fV.b, this._onDisposeObserver = null, this._scene = null, this._uid = null, this._parentContainer = null, this._loadingError = !1, XV ? VV._IsScene(XV) ? this._scene = XV : this._engine = XV : this._scene = SV.c.LastCreatedScene, this._scene && (this.uniqueId = this._scene.getUniqueId(), this._scene.addTexture(this), this._engine = this._scene.QL()), this._texture = PV, this._uid = null
-        }
-        xJ() {
-          return this._scene
-        }
-        _getEngine() {
-          return this._engine
-        }
-        getTextureMatrix() {
-          return IV.b.IdentityReadOnly
-        }
-        getReflectionTextureMatrix() {
-          return IV.b.IdentityReadOnly
-        }
-        getRefractionTextureMatrix() {
-          return this.getReflectionTextureMatrix()
-        }
-        isReadyOrNotBlocking() {
-          return !this.isBlocking || this.isReady() || this.loadingError
-        }
-        scale(VV) {}
-        get canRescale() {
-          return !1
-        }
-        _getFromCache(VV, XV, PV, tV, pV, fV) {
-          const IV = this._getEngine();
-          if (!IV) return null;
-          const SV = IV._getUseSRGBBuffer(!!pV, XV),
-            gV = IV.getLoadedTexturesCache();
-          for (let jV = 0; jV < gV.length; jV++) {
-            const IV = gV[jV];
-            if ((void 0 === pV || SV === IV._useSRGBBuffer) && (void 0 === tV || tV === IV.invertY) && IV.url === VV && IV.generateMipMaps === !XV && (!PV || PV === IV.samplingMode) && (void 0 === fV || fV === IV.isCube)) return IV.incrementReferences(), IV
-          }
-          return null
-        }
-        _rebuild() {}
-        clone() {
-          return null
-        }
-        get textureType() {
-          return this._texture && void 0 !== this._texture.type ? this._texture.type : 0
-        }
-        get textureFormat() {
-          return this._texture && void 0 !== this._texture.format ? this._texture.format : 5
-        }
-        _markAllSubMeshesAsTexturesDirty() {
-          const VV = this.xJ();
-          VV && VV.markAllMaterialsAsDirty(1)
-        }
-        readPixels() {
-          let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-            XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-            PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-            tV = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3],
-            pV = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-            fV = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
-            IV = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0,
-            SV = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : Number.MAX_VALUE,
-            gV = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : Number.MAX_VALUE;
-          if (!this._texture) return null;
-          const jV = this._getEngine();
-          if (!jV) return null;
-          const ZV = this.getSize();
-          let cV = ZV.width,
-            bV = ZV.height;
-          0 !== XV && (cV /= Math.pow(2, XV), bV /= Math.pow(2, XV), cV = Math.round(cV), bV = Math.round(bV)), SV = Math.min(cV, SV), gV = Math.min(bV, gV);
-          try {
-            return this._texture.isCube || this._texture.is2DArray ? jV._readTexturePixels(this._texture, SV, gV, VV, XV, PV, tV, pV, fV, IV) : jV._readTexturePixels(this._texture, SV, gV, -1, XV, PV, tV, pV, fV, IV)
-          } catch (kV) {
-            return null
-          }
-        }
-        _readPixelsSync() {
-          let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-            XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-            PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-            tV = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3],
-            pV = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-          if (!this._texture) return null;
-          const fV = this.getSize();
-          let IV = fV.width,
-            SV = fV.height;
-          const gV = this._getEngine();
-          if (!gV) return null;
-          0 != XV && (IV /= Math.pow(2, XV), SV /= Math.pow(2, XV), IV = Math.round(IV), SV = Math.round(SV));
-          try {
-            return this._texture.isCube ? gV._readTexturePixelsSync(this._texture, IV, SV, VV, XV, PV, tV, pV) : gV._readTexturePixelsSync(this._texture, IV, SV, -1, XV, PV, tV, pV)
-          } catch (jV) {
-            return null
-          }
-        }
-        get _lodTextureHigh() {
-          return this._texture ? this._texture._lodTextureHigh : null
-        }
-        get _lodTextureMid() {
-          return this._texture ? this._texture._lodTextureMid : null
-        }
-        get _lodTextureLow() {
-          return this._texture ? this._texture._lodTextureLow : null
-        }
-        dispose() {
-          if (this._scene) {
-            this._scene.stopAnimation && this._scene.stopAnimation(this), this._scene.removePendingData(this);
-            const VV = this._scene.textures.indexOf(this);
-            if (VV >= 0 && this._scene.textures.splice(VV, 1), this._scene.onTextureRemovedObservable.notifyObservers(this), this._scene = null, this._parentContainer) {
-              const VV = this._parentContainer.textures.indexOf(this);
-              VV > -1 && this._parentContainer.textures.splice(VV, 1), this._parentContainer = null
-            }
-          }
-          this.HJ.notifyObservers(this), this.HJ.clear(), this.metadata = null, super.dispose()
-        }
-        serialize() {
-          let VV = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          if (!this.name && !VV) return null;
-          const XV = bV.b.Serialize(this);
-          return bV.b.AppendSerializedAnimations(this, XV), XV
-        }
-        static WhenAllReady(VV, XV) {
-          let PV = VV.length;
-          if (0 !== PV)
-            for (let tV = 0; tV < VV.length; tV++) {
-              const pV = VV[tV];
-              if (pV.isReady()) 0 === --PV && XV();
-              else {
-                const VV = pV.onLoadObservable;
-                VV ? VV.addOnce((() => {
-                  0 === --PV && XV()
-                })) : 0 === --PV && XV()
-              }
-            } else XV()
-        }
-        static _IsScene(VV) {
-          return "Scene" === VV.getClassName()
-        }
-      }, (() => {
-        const fV = "function" === typeof Symbol && Symbol.metadata ? Object.create(uV[Symbol.metadata] ?? null) : void 0;
-        XV = [(0, pV.K)()], PV = [(0, pV.K)()], jV = [(0, pV.K)()], cV = [(0, pV.K)()], kV = [(0, pV.K)("hasAlpha")], LV = [(0, pV.K)("getAlphaFromRGB")], TV = [(0, pV.K)()], wV = [(0, pV.K)("coordinatesIndex")], nV = [(0, pV.K)()], eV = [(0, pV.K)("coordinatesMode")], sV = [(0, pV.K)()], YV = [(0, pV.K)()], UV = [(0, pV.K)()], CV = [(0, pV.K)()], lV = [(0, pV.K)()], EV = [(0, pV.K)()], OV = [(0, pV.K)()], FV = [(0, pV.K)()], KV = [(0, pV.K)()], rV = [(0, pV.K)()], WV = [(0, pV.K)()], dV = [(0, pV.K)()], aV = [(0, pV.K)()], iV = [(0, pV.C)()], zV = [(0, pV.K)()], (0, tV.j)(VV, null, sV, {
-          kind: "getter",
-          name: "wrapU",
-          static: !1,
-          private: !1,
-          access: {
-            has: VV => "wrapU" in VV,
-            get: VV => VV.wrapU
-          },
-          metadata: fV
-        }, null, vV), (0, tV.j)(VV, null, YV, {
-          kind: "getter",
-          name: "wrapV",
-          static: !1,
-          private: !1,
-          access: {
-            has: VV => "wrapV" in VV,
-            get: VV => VV.wrapV
-          },
-          metadata: fV
-        }, null, vV), (0, tV.j)(VV, null, lV, {
-          kind: "getter",
-          name: "isCube",
-          static: !1,
-          private: !1,
-          access: {
-            has: VV => "isCube" in VV,
-            get: VV => VV.isCube
-          },
-          metadata: fV
-        }, null, vV), (0, tV.j)(VV, null, EV, {
-          kind: "getter",
-          name: "is3D",
-          static: !1,
-          private: !1,
-          access: {
-            has: VV => "is3D" in VV,
-            get: VV => VV.is3D
-          },
-          metadata: fV
-        }, null, vV), (0, tV.j)(VV, null, OV, {
-          kind: "getter",
-          name: "is2DArray",
-          static: !1,
-          private: !1,
-          access: {
-            has: VV => "is2DArray" in VV,
-            get: VV => VV.is2DArray
-          },
-          metadata: fV
-        }, null, vV), (0, tV.j)(VV, null, FV, {
-          kind: "getter",
-          name: "gammaSpace",
-          static: !1,
-          private: !1,
-          access: {
-            has: VV => "gammaSpace" in VV,
-            get: VV => VV.gammaSpace
-          },
-          metadata: fV
-        }, null, vV), (0, tV.j)(VV, null, WV, {
-          kind: "getter",
-          name: "lodGenerationOffset",
-          static: !1,
-          private: !1,
-          access: {
-            has: VV => "lodGenerationOffset" in VV,
-            get: VV => VV.lodGenerationOffset
-          },
-          metadata: fV
-        }, null, vV), (0, tV.j)(VV, null, dV, {
-          kind: "getter",
-          name: "lodGenerationScale",
-          static: !1,
-          private: !1,
-          access: {
-            has: VV => "lodGenerationScale" in VV,
-            get: VV => VV.lodGenerationScale
-          },
-          metadata: fV
-        }, null, vV), (0, tV.j)(VV, null, aV, {
-          kind: "getter",
-          name: "linearSpecularLOD",
-          static: !1,
-          private: !1,
-          access: {
-            has: VV => "linearSpecularLOD" in VV,
-            get: VV => VV.linearSpecularLOD
-          },
-          metadata: fV
-        }, null, vV), (0, tV.j)(VV, null, iV, {
-          kind: "getter",
-          name: "irradianceTexture",
-          static: !1,
-          private: !1,
-          access: {
-            has: VV => "irradianceTexture" in VV,
-            get: VV => VV.irradianceTexture
-          },
-          metadata: fV
-        }, null, vV), (0, tV.j)(null, null, XV, {
-          kind: "field",
-          name: "uniqueId",
-          static: !1,
-          private: !1,
-          access: {
-            has: VV => "uniqueId" in VV,
-            get: VV => VV.uniqueId,
-            set: (VV, XV) => {
-              VV.uniqueId = XV
-            }
-          },
-          metadata: fV
-        }, DV, BV), (0, tV.j)(null, null, PV, {
-          kind: "field",
-          name: "name",
-          static: !1,
-          private: !1,
-          access: {
-            has: VV => "name" in VV,
-            get: VV => VV.name,
-            set: (VV, XV) => {
-              VV.name = XV
-            }
-          },
-          metadata: fV
-        }, QV, oV), (0, tV.j)(null, null, jV, {
-          kind: "field",
-          name: "displayName",
-          static: !1,
-          private: !1,
-          access: {
-            has: VV => "displayName" in VV,
-            get: VV => VV.displayName,
-            set: (VV, XV) => {
-              VV.displayName = XV
-            }
-          },
-          metadata: fV
-        }, hV, qV), (0, tV.j)(null, null, cV, {
-          kind: "field",
-          name: "metadata",
-          static: !1,
-          private: !1,
-          access: {
-            has: VV => "metadata" in VV,
-            get: VV => VV.metadata,
-            set: (VV, XV) => {
-              VV.metadata = XV
-            }
-          },
-          metadata: fV
-        }, GV, JV), (0, tV.j)(null, null, kV, {
-          kind: "field",
-          name: "_hasAlpha",
-          static: !1,
-          private: !1,
-          access: {
-            has: VV => "_hasAlpha" in VV,
-            get: VV => VV._hasAlpha,
-            set: (VV, XV) => {
-              VV._hasAlpha = XV
-            }
-          },
-          metadata: fV
-        }, NV, RV), (0, tV.j)(null, null, LV, {
-          kind: "field",
-          name: "_getAlphaFromRGB",
-          static: !1,
-          private: !1,
-          access: {
-            has: VV => "_getAlphaFromRGB" in VV,
-            get: VV => VV._getAlphaFromRGB,
-            set: (VV, XV) => {
-              VV._getAlphaFromRGB = XV
-            }
-          },
-          metadata: fV
-        }, MV, AV), (0, tV.j)(null, null, TV, {
-          kind: "field",
-          name: "level",
-          static: !1,
-          private: !1,
-          access: {
-            has: VV => "level" in VV,
-            get: VV => VV.level,
-            set: (VV, XV) => {
-              VV.level = XV
-            }
-          },
-          metadata: fV
-        }, yV, xV), (0, tV.j)(null, null, wV, {
-          kind: "field",
-          name: "_coordinatesIndex",
-          static: !1,
-          private: !1,
-          access: {
-            has: VV => "_coordinatesIndex" in VV,
-            get: VV => VV._coordinatesIndex,
-            set: (VV, XV) => {
-              VV._coordinatesIndex = XV
-            }
-          },
-          metadata: fV
-        }, HV, mV), (0, tV.j)(null, null, nV, {
-          kind: "field",
-          name: "optimizeUVAllocation",
-          static: !1,
-          private: !1,
-          access: {
-            has: VV => "optimizeUVAllocation" in VV,
-            get: VV => VV.optimizeUVAllocation,
-            set: (VV, XV) => {
-              VV.optimizeUVAllocation = XV
-            }
-          },
-          metadata: fV
-        }, VX, XX), (0, tV.j)(null, null, eV, {
-          kind: "field",
-          name: "_coordinatesMode",
-          static: !1,
-          private: !1,
-          access: {
-            has: VV => "_coordinatesMode" in VV,
-            get: VV => VV._coordinatesMode,
-            set: (VV, XV) => {
-              VV._coordinatesMode = XV
-            }
-          },
-          metadata: fV
-        }, PX, tX), (0, tV.j)(null, null, UV, {
-          kind: "field",
-          name: "wrapR",
-          static: !1,
-          private: !1,
-          access: {
-            has: VV => "wrapR" in VV,
-            get: VV => VV.wrapR,
-            set: (VV, XV) => {
-              VV.wrapR = XV
-            }
-          },
-          metadata: fV
-        }, pX, fX), (0, tV.j)(null, null, CV, {
-          kind: "field",
-          name: "anisotropicFilteringLevel",
-          static: !1,
-          private: !1,
-          access: {
-            has: VV => "anisotropicFilteringLevel" in VV,
-            get: VV => VV.anisotropicFilteringLevel,
-            set: (VV, XV) => {
-              VV.anisotropicFilteringLevel = XV
-            }
-          },
-          metadata: fV
-        }, IX, SX), (0, tV.j)(null, null, KV, {
-          kind: "field",
-          name: "invertZ",
-          static: !1,
-          private: !1,
-          access: {
-            has: VV => "invertZ" in VV,
-            get: VV => VV.invertZ,
-            set: (VV, XV) => {
-              VV.invertZ = XV
-            }
-          },
-          metadata: fV
-        }, gX, jX), (0, tV.j)(null, null, rV, {
-          kind: "field",
-          name: "lodLevelInAlpha",
-          static: !1,
-          private: !1,
-          access: {
-            has: VV => "lodLevelInAlpha" in VV,
-            get: VV => VV.lodLevelInAlpha,
-            set: (VV, XV) => {
-              VV.lodLevelInAlpha = XV
-            }
-          },
-          metadata: fV
-        }, ZX, cX), (0, tV.j)(null, null, zV, {
-          kind: "field",
-          name: "isRenderTarget",
-          static: !1,
-          private: !1,
-          access: {
-            has: VV => "isRenderTarget" in VV,
-            get: VV => VV.isRenderTarget,
-            set: (VV, XV) => {
-              VV.isRenderTarget = XV
-            }
-          },
-          metadata: fV
-        }, bX, kX), fV && Object.defineProperty(VV, Symbol.metadata, {
-          enumerable: !0,
-          configurable: !0,
-          writable: !0,
-          value: fV
+        this.screenPlaced.push({
+          x: UU.x,
+          y: UU.y
         })
-      })(), VV.DEFAULT_ANISOTROPIC_FILTERING_LEVEL = 4, VV
-    })();
-    (cV = LV.prototype).forceSphericalPolynomialsRecompute ?? (cV.forceSphericalPolynomialsRecompute = (0, kV.j)("BaseTexture", "forceSphericalPolynomialsRecompute")), Object.getOwnPropertyDescriptor(LV.prototype, "sphericalPolynomial") || Object.defineProperty(LV.prototype, "sphericalPolynomial", (0, kV.g)("BaseTexture", "sphericalPolynomial"))
-  },
-  43789: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => UV,
-      g: () => sV
-    });
-    var tV = PV(43335),
-      pV = PV(43343),
-      fV = PV(39997),
-      IV = PV(39969),
-      SV = PV(43328),
-      gV = PV(40011),
-      jV = PV(43221),
-      ZV = PV(43232),
-      cV = PV(43446),
-      bV = PV(40651),
-      kV = PV(43399);
-
-    function LV(VV, XV) {
-      let PV = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const tV = XV.width,
-        pV = XV.height;
-      if (VV instanceof Float32Array) {
-        let XV = VV.byteLength / VV.BYTES_PER_ELEMENT;
-        const PV = new Uint8Array(XV);
-        for (; --XV >= 0;) {
-          let tV = VV[XV];
-          tV < 0 ? tV = 0 : tV > 1 && (tV = 1), PV[XV] = 255 * tV
+      }
+      spreadOnEdge(UU) {
+        const {
+          width: oU,
+          height: yU
+        } = this.viewport, qU = Math.abs(UU.x - 50) / 100 >= Math.abs(UU.y - 50) / 100 - .001 && (UU.x < 10 || UU.x > 90);
+        for (let RU = 0; RU < 6; RU++) {
+          if (!this.edgePlaced.some((qU => Math.hypot((qU.x - UU.x) / 100 * oU, (qU.y - UU.y) / 100 * yU) < 48))) break;
+          qU ? UU.y = Math.min(90, UU.y + 48 / yU * 100) : UU.x = Math.min(90, UU.x + 48 / oU * 100)
         }
-        VV = PV
+        this.edgePlaced.push({
+          x: UU.x,
+          y: UU.y
+        })
       }
-      const fV = document.createElement("canvas");
-      fV.width = tV, fV.height = pV;
-      const IV = fV.getContext("2d");
-      if (!IV) return null;
-      const SV = IV.createImageData(tV, pV);
-      if (SV.data.set(VV), IV.putImageData(SV, 0, 0), PV) {
-        const VV = document.createElement("canvas");
-        VV.width = tV, VV.height = pV;
-        const XV = VV.getContext("2d");
-        return XV ? (XV.translate(0, pV), XV.scale(1, -1), XV.drawImage(fV, 0, 0), VV.toDataURL("image/png")) : null
+      showBar(UU) {
+        var oU;
+        if (!this.bar) return;
+        const yU = Math.round(UU);
+        if (yU === this.barShownPct) return;
+        const qU = yU >= 0;
+        if (qU !== this.barShownPct >= 0 && this.bar.root.classList.toggle("Shown", qU), this.barShownPct = yU, yU < 0) return;
+        null === (oU = this.bar.fill) || void 0 === oU || oU.style.setProperty("transform", `scaleX(${yU/100})`);
+        const RU = Mo(UU);
+        this.bar.seconds && RU !== this.barSeconds && (this.barSeconds = RU, this.bar.seconds.textContent = RU)
       }
-      return fV.toDataURL("image/png")
+      keepThawFor(UU) {
+        UU !== this.shownCount && (this.shownCount = UU, this.thaw.clear())
+      }
+      drawRing(UU, oU, yU, RU, DU, VU) {
+        var kU;
+        const MU = this.rings.get(UU);
+        if (!MU) return;
+        const ZU = VU <= qU;
+        MU.group.classList.contains("InRange") !== ZU && MU.group.classList.toggle("InRange", ZU);
+        let nU = "";
+        if (VU <= 24) {
+          let UU = !1;
+          for (let VU = 0; VU <= 40; VU++) {
+            const kU = VU / 40 * Math.PI * 2;
+            this.target[0] = yU + Math.cos(kU) * qU, this.target[1] = RU + .06, this.target[2] = DU + Math.sin(kU) * qU;
+            const MU = oU.projectWorldPosToViewport(this.target);
+            MU ? (nU += `${UU?"L":"M"}${MU.x.toFixed(2)} ${MU.y.toFixed(2)}`, UU = !0) : UU = !1
+          }
+        }
+        if ((null === (kU = MU.paths[0]) || void 0 === kU ? void 0 : kU.getAttribute("d")) !== nU)
+          for (const qU of MU.paths) qU.setAttribute("d", nU)
+      }
+      turnArrow(UU) {
+        const [oU, yU, qU] = this.store.frozenBy;
+        if (!this.arrow || !oU || !this.api.checkValid(this.localPlayerId)) return;
+        const RU = this.api.SF(this.localPlayerId),
+          DU = Math.round(180 * (Math.atan2(yU - RU[0], qU - RU[2]) - UU) / Math.PI);
+        DU !== this.shownArrowDeg && (this.shownArrowDeg = DU, this.arrow.style.transform = `rotate(${DU}deg)`)
+      }
     }
-
-    function TV(VV) {
-      let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      const tV = VV.getInternalTexture();
-      if (!tV) return null;
-      const pV = VV._readPixelsSync(XV, PV);
-      return pV ? LV(pV, VV.getSize(), tV.invertY) : null
+    const ko = () => parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
+      Mo = UU => `${Math.max(0,(100-UU)/100*1.5).toFixed(1)}s`,
+      Zo = "FortsHudActive";
+    class no {
+      constructor(UU, oU, yU) {
+        this.api = UU, this.localPlayerId = oU, this.store = yU, this.element = null, this.frostElement = null, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.timers = new Map, this.bindElement = UU => {
+          this.element = UU, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null
+        }, this.bindFrost = UU => {
+          this.frostElement = UU
+        }, document.body.classList.add(Zo)
+      }
+      frame() {
+        const UU = this.element;
+        if (!UU) return;
+        const oU = performance.now(),
+          {
+            reloadEndsAt: yU,
+            reloadMs: qU,
+            frozenEndsAt: RU
+          } = this.store.self,
+          DU = RU > oU,
+          VU = Math.max(0, yU - oU),
+          kU = Math.round(48 * (1 - Math.min(1, VU / qU))) / 48;
+        kU !== this.shownFill && (this.shownFill = kU, UU.style.setProperty("--fortsReload", String(kU)));
+        const MU = 0 === VU;
+        MU !== this.shownReady && (MU && !1 === this.shownReady && !DU && this.api.playSound(this.localPlayerId, "pickUp", .45, 1.6), this.shownReady = MU, UU.classList.toggle("Ready", MU)), DU !== this.shownFrozen && (this.shownFrozen = DU, UU.classList.toggle("Frozen", DU))
+      }
+      hit(UU) {
+        let [, oU, yU, qU] = UU;
+        if (this.flash("Chip", 250), oU) return this.flash("Hit", 450), void this.showTargetFrost(qU, qU);
+        this.api.playSound(this.localPlayerId, "exp_collect", .7, .9 + .3 * yU), this.showTargetFrost(yU, qU)
+      }
+      showTargetFrost(UU, oU) {
+        const yU = this.frostElement;
+        yU && (yU.replaceChildren(...Array.from({
+          length: oU
+        }, ((oU, yU) => {
+          const qU = document.createElement("span");
+          return qU.className = yU < UU ? "Filled" : "", qU
+        }))), yU.classList.toggle("Full", UU >= oU), this.flash("ShowFrost", 1200))
+      }
+      tapped() {
+        const {
+          reloadEndsAt: UU,
+          frozenEndsAt: oU
+        } = this.store.self, yU = performance.now();
+        UU <= yU || oU > yU || "round" !== this.store.round.wire[0] || (this.flash("Denied", 300), this.api.playSound(this.localPlayerId, "step_snow1", .5, .7))
+      }
+      dispose() {
+        for (const UU of this.timers.values()) window.clearTimeout(UU);
+        document.body.classList.remove(Zo), this.element = null
+      }
+      flash(UU, oU) {
+        const yU = this.element;
+        yU && (yU.classList.remove(UU), yU.offsetWidth, yU.classList.add(UU), window.clearTimeout(this.timers.get(UU)), this.timers.set(UU, window.setTimeout((() => {
+          yU.classList.remove(UU)
+        }), oU)))
+      }
     }
-    async function wV(VV) {
-      let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      const tV = VV.getInternalTexture();
-      if (!tV) return null;
-      const pV = await VV.readPixels(XV, PV);
-      return pV ? LV(pV, VV.getSize(), tV.invertY) : null
+    var To = yU(3363),
+      ho = yU(99);
+    const Po = [22, 7, 22],
+      po = [6, 8],
+      mo = .35,
+      Co = 1 / .6,
+      wo = {
+        light: 30,
+        heavy: 120
+      },
+      Ko = {
+        light: 12,
+        heavy: 50
+      };
+    class Fo {
+      constructor(UU) {
+        this.store = UU, this.tier = (0, ho.isMobile)() ? Ko : wo, this.system = null, this.budget = 0, this.lastMs = 0, this.at = [0, 0, 0]
+      }
+      onAfterRender(UU, oU) {
+        var yU;
+        const qU = performance.now(),
+          RU = 0 === this.lastMs ? 0 : Math.min(qU - this.lastMs, 250) / 1e3;
+        this.lastMs = qU;
+        const DU = this.perS();
+        if (DU <= 0 || !UU.particlesEnabled()) return void(this.budget = 0);
+        this.budget = Math.min(this.budget + DU * RU, DU / 4);
+        const VU = Math.floor(this.budget);
+        if (VU < 1) return;
+        this.budget -= VU, this.at[0] = oU[0], this.at[1] = oU[1] + 10, this.at[2] = oU[2];
+        const kU = null !== (yU = this.system) && void 0 !== yU ? yU : this.create(UU);
+        kU.moveTo(this.at, Po), kU.emit(VU)
+      }
+      dispose() {
+        var UU;
+        null === (UU = this.system) || void 0 === UU || UU.dispose(), this.system = null
+      }
+      perS() {
+        const UU = this.store.round.wire;
+        return "round" !== UU[0] ? 0 : "blizzard" === UU[5] || "suddenDeath" === UU[5] ? this.tier.heavy : this.tier.light
+      }
+      create(UU) {
+        return this.system = UU.createParticles({
+          texture: "square_particle",
+          capacity: Math.ceil(this.tier.heavy * po[1]),
+          minLifeTime: po[0] / Co,
+          maxLifeTime: po[1] / Co,
+          minEmitPower: 2 * Co,
+          maxEmitPower: 2 * Co * 1.3,
+          minSize: .07,
+          maxSize: .15,
+          emitRate: 0,
+          gravity: [0, 0, 0],
+          dir1: [-.35, -1, -.35],
+          dir2: [mo, -1, mo],
+          colorGradients: [{
+            timeFraction: 0,
+            minColor: [255, 255, 255, 0]
+          }, {
+            timeFraction: .15,
+            minColor: [255, 255, 255, .9]
+          }, {
+            timeFraction: .85,
+            minColor: [255, 255, 255, .9]
+          }, {
+            timeFraction: 1,
+            minColor: [255, 255, 255, 0]
+          }],
+          blendMode: To.f.Standard
+        }, {
+          pos: this.at,
+          half: Po
+        }), this.system
+      }
     }
-    var nV = PV(43751),
-      eV = PV(43358);
-    let sV = (() => {
-        var VV;
-        let XV, PV, LV, sV, YV, UV, CV, lV, EV, OV, FV, KV, rV, WV = SV.b,
-          dV = [],
-          aV = [],
-          iV = [],
-          zV = [],
-          uV = [],
-          vV = [],
-          DV = [],
-          BV = [],
-          QV = [],
-          oV = [],
-          hV = [],
-          qV = [],
-          GV = [],
-          JV = [],
-          NV = [],
-          RV = [],
-          MV = [],
-          AV = [],
-          yV = [],
-          xV = [],
-          HV = [],
-          mV = [],
-          VX = [],
-          XX = [],
-          PX = [];
-        return VV = class extends WV {
-          static _CreateVideoTexture(XV, PV, tV) {
-            arguments.length > 5 && void 0 !== arguments[5] || VV.TRILINEAR_SAMPLINGMODE;
-            throw (0, jV.l)("VideoTexture")
-          }
-          get noMipmap() {
-            return this._noMipmap
-          }
-          get mimeType() {
-            return this._mimeType
-          }
-          set isBlocking(VV) {
-            this._isBlocking = VV
-          }
-          get isBlocking() {
-            return this._isBlocking
-          }
-          get invertY() {
-            return this._invertY
-          }
-          constructor(XV, PV, pV, IV) {
-            let SV, gV = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : VV.TRILINEAR_SAMPLINGMODE,
-              jV = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-              cV = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
-              bV = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-              kV = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
-              LV = arguments.length > 9 ? arguments[9] : void 0,
-              TV = arguments.length > 10 ? arguments[10] : void 0,
-              wV = arguments.length > 11 ? arguments[11] : void 0,
-              eV = arguments.length > 12 ? arguments[12] : void 0,
-              sV = arguments.length > 13 ? arguments[13] : void 0;
-            super(PV), this.url = ((0, tV.k)(this, dV), (0, tV.k)(this, aV, null)), this.uOffset = ((0, tV.k)(this, iV), (0, tV.k)(this, zV, 0)), this.vOffset = ((0, tV.k)(this, uV), (0, tV.k)(this, vV, 0)), this.uScale = ((0, tV.k)(this, DV), (0, tV.k)(this, BV, 1)), this.vScale = ((0, tV.k)(this, QV), (0, tV.k)(this, oV, 1)), this.uAng = ((0, tV.k)(this, hV), (0, tV.k)(this, qV, 0)), this.vAng = ((0, tV.k)(this, GV), (0, tV.k)(this, JV, 0)), this.wAng = ((0, tV.k)(this, NV), (0, tV.k)(this, RV, 0)), this.uRotationCenter = ((0, tV.k)(this, MV), (0, tV.k)(this, AV, .5)), this.vRotationCenter = ((0, tV.k)(this, yV), (0, tV.k)(this, xV, .5)), this.wRotationCenter = ((0, tV.k)(this, HV), (0, tV.k)(this, mV, .5)), this.homogeneousRotationInUVTransform = ((0, tV.k)(this, VX), (0, tV.k)(this, XX, !1)), this.inspectableCustomProperties = ((0, tV.k)(this, PX), null), this._noMipmap = !1, this._invertY = !1, this._rowGenerationMatrix = null, this._cachedTextureMatrix = null, this._projectionModeMatrix = null, this._t0 = null, this._t1 = null, this._t2 = null, this._cachedUOffset = -1, this._cachedVOffset = -1, this._cachedUScale = 0, this._cachedVScale = 0, this._cachedUAng = -1, this._cachedVAng = -1, this._cachedWAng = -1, this._cachedReflectionProjectionMatrixId = -1, this._cachedURotationCenter = -1, this._cachedVRotationCenter = -1, this._cachedWRotationCenter = -1, this._cachedHomogeneousRotationInUVTransform = !1, this._cachedIdentity3x2 = !0, this._cachedReflectionTextureMatrix = null, this._cachedReflectionUOffset = -1, this._cachedReflectionVOffset = -1, this._cachedReflectionUScale = 0, this._cachedReflectionVScale = 0, this._cachedReflectionCoordinatesMode = -1, this._buffer = null, this._deleteBuffer = !1, this._format = null, this._delayedOnLoad = null, this._delayedOnError = null, this.onLoadObservable = new fV.b, this._isBlocking = !0, this.name = XV || "", this.url = XV;
-            let YV = !1,
-              UV = null,
-              CV = !0;
-            "object" === typeof pV && null !== pV ? (SV = pV.noMipmap ?? !1, IV = pV.invertY ?? !nV.c, gV = pV.samplingMode ?? VV.TRILINEAR_SAMPLINGMODE, jV = pV.onLoad ?? null, cV = pV.onError ?? null, bV = pV.buffer ?? null, kV = pV.deleteBuffer ?? !1, LV = pV.format, TV = pV.mimeType, wV = pV.loaderOptions, eV = pV.creationFlags, YV = pV.useSRGBBuffer ?? !1, UV = pV.internalTexture ?? null, CV = pV.gammaSpace ?? CV, sV = pV.forcedExtension ?? sV) : SV = !!pV, this._gammaSpace = CV, this._noMipmap = SV, this._invertY = void 0 === IV ? !nV.c : IV, this._initialSamplingMode = gV, this._buffer = bV, this._deleteBuffer = kV, this._mimeType = TV, this._loaderOptions = wV, this._creationFlags = eV, this._useSRGBBuffer = YV, this._forcedExtension = sV, void 0 !== LV && (this._format = LV);
-            const lV = this.xJ(),
-              EV = this._getEngine();
-            if (!EV) return;
-            EV.onBeforeTextureInitObservable.notifyObservers(this);
-            const OV = () => {
-                this._texture && (this._texture._invertVScale && (this.vScale *= -1, this.vOffset += 1), null !== this._texture._cachedWrapU && (this.wrapU = this._texture._cachedWrapU, this._texture._cachedWrapU = null), null !== this._texture._cachedWrapV && (this.wrapV = this._texture._cachedWrapV, this._texture._cachedWrapV = null), null !== this._texture._cachedWrapR && (this.wrapR = this._texture._cachedWrapR, this._texture._cachedWrapR = null)), this.onLoadObservable.hasObservers() && this.onLoadObservable.notifyObservers(this), jV && jV(), !this.isBlocking && lV && lV.resetCachedMaterial()
-              },
-              FV = (XV, PV) => {
-                this._loadingError = !0, this._errorObject = {
-                  message: XV,
-                  exception: PV
-                }, cV && cV(XV, PV), VV.OnTextureLoadErrorObservable.notifyObservers(this)
-              };
-            if (!this.url && !UV) return this._delayedOnLoad = OV, void(this._delayedOnError = FV);
-            if (this._texture = UV ?? this._getFromCache(this.url, SV, gV, this._invertY, YV, this.isCube), this._texture)
-              if (this._texture.isReady) ZV.b.SetImmediate((() => OV()));
-              else {
-                const VV = this._texture.onLoadedObservable.add(OV);
-                this._texture.onErrorObservable.add((XV => {
-                  FV(XV.message, XV.exception), this._texture?.onLoadedObservable.remove(VV)
-                }))
-              }
-            else if (lV && lV.useDelayedTextureLoading) this.delayLoadState = 4, this._delayedOnLoad = OV, this._delayedOnError = FV;
-            else {
-              try {
-                this._texture = EV.createTexture(this.url, SV, this._invertY, lV, gV, OV, FV, this._buffer, void 0, this._format, this._forcedExtension, TV, wV, eV, YV)
-              } catch (KV) {
-                throw FV("error loading", KV), KV
-              }
-              kV && (this._buffer = null)
-            }
-          }
-          updateURL(VV) {
-            let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-              PV = arguments.length > 2 ? arguments[2] : void 0,
-              tV = arguments.length > 3 ? arguments[3] : void 0;
-            this.url && (this.releaseInternalTexture(), this.xJ().markAllMaterialsAsDirty(1, (VV => VV.hasTexture(this)))), this.name && !this.name.startsWith("data:") || (this.name = VV), this.url = VV, this._buffer = XV, this._forcedExtension = tV, this.delayLoadState = 4;
-            const pV = this._delayedOnLoad;
-            this._delayedOnLoad = () => {
-              pV ? pV() : this.onLoadObservable.hasObservers() && this.onLoadObservable.notifyObservers(this), PV && PV()
-            }, this.delayLoad()
-          }
-          delayLoad() {
-            if (4 !== this.delayLoadState) return;
-            const VV = this.xJ();
-            if (!VV) return;
-            let XV = this.url;
-            !XV && (this.name.indexOf("://") > 0 || this.name.startsWith("data:")) && (XV = this.name), this.delayLoadState = 1, this._texture = this._getFromCache(XV, this._noMipmap, this.samplingMode, this._invertY, this._useSRGBBuffer, this.isCube), this._texture ? this._delayedOnLoad && (this._texture.isReady ? ZV.b.SetImmediate(this._delayedOnLoad) : this._texture.onLoadedObservable.add(this._delayedOnLoad)) : (this._texture = VV.QL().createTexture(XV, this._noMipmap, this._invertY, VV, this.samplingMode, this._delayedOnLoad, this._delayedOnError, this._buffer, null, this._format, this._forcedExtension, this._mimeType, this._loaderOptions, this._creationFlags, this._useSRGBBuffer), this._deleteBuffer && (this._buffer = null)), this._delayedOnLoad = null, this._delayedOnError = null
-          }
-          _prepareRowForTextureGeneration(VV, XV, PV, tV) {
-            VV *= this._cachedUScale, XV *= this._cachedVScale, VV -= this.uRotationCenter * this._cachedUScale, XV -= this.vRotationCenter * this._cachedVScale, PV -= this.wRotationCenter, IV.o.TransformCoordinatesFromFloatsToRef(VV, XV, PV, this._rowGenerationMatrix, tV), tV.x += this.uRotationCenter * this._cachedUScale + this._cachedUOffset, tV.y += this.vRotationCenter * this._cachedVScale + this._cachedVOffset, tV.z += this.wRotationCenter
-          }
-          getTextureMatrix() {
-            let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
-            if (this.uOffset === this._cachedUOffset && this.vOffset === this._cachedVOffset && this.uScale * VV === this._cachedUScale && this.vScale === this._cachedVScale && this.uAng === this._cachedUAng && this.vAng === this._cachedVAng && this.wAng === this._cachedWAng && this.uRotationCenter === this._cachedURotationCenter && this.vRotationCenter === this._cachedVRotationCenter && this.wRotationCenter === this._cachedWRotationCenter && this.homogeneousRotationInUVTransform === this._cachedHomogeneousRotationInUVTransform) return this._cachedTextureMatrix;
-            this._cachedUOffset = this.uOffset, this._cachedVOffset = this.vOffset, this._cachedUScale = this.uScale * VV, this._cachedVScale = this.vScale, this._cachedUAng = this.uAng, this._cachedVAng = this.vAng, this._cachedWAng = this.wAng, this._cachedURotationCenter = this.uRotationCenter, this._cachedVRotationCenter = this.vRotationCenter, this._cachedWRotationCenter = this.wRotationCenter, this._cachedHomogeneousRotationInUVTransform = this.homogeneousRotationInUVTransform, this._cachedTextureMatrix && this._rowGenerationMatrix || (this._cachedTextureMatrix = IV.b.Zero(), this._rowGenerationMatrix = new IV.b, this._t0 = IV.o.Zero(), this._t1 = IV.o.Zero(), this._t2 = IV.o.Zero()), IV.b.RotationYawPitchRollToRef(this.vAng, this.uAng, this.wAng, this._rowGenerationMatrix), this.homogeneousRotationInUVTransform ? (IV.b.TranslationToRef(-this._cachedURotationCenter, -this._cachedVRotationCenter, -this._cachedWRotationCenter, IV.l.Matrix[0]), IV.b.TranslationToRef(this._cachedURotationCenter, this._cachedVRotationCenter, this._cachedWRotationCenter, IV.l.Matrix[1]), IV.b.ScalingToRef(this._cachedUScale, this._cachedVScale, 0, IV.l.Matrix[2]), IV.b.TranslationToRef(this._cachedUOffset, this._cachedVOffset, 0, IV.l.Matrix[3]), IV.l.Matrix[0].multiplyToRef(this._rowGenerationMatrix, this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(IV.l.Matrix[1], this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(IV.l.Matrix[2], this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(IV.l.Matrix[3], this._cachedTextureMatrix), this._cachedTextureMatrix.setRowFromFloats(2, this._cachedTextureMatrix.m[12], this._cachedTextureMatrix.m[13], this._cachedTextureMatrix.m[14], 1)) : (this._prepareRowForTextureGeneration(0, 0, 0, this._t0), this._prepareRowForTextureGeneration(1, 0, 0, this._t1), this._prepareRowForTextureGeneration(0, 1, 0, this._t2), this._t1.UgV(this._t0), this._t2.UgV(this._t0), IV.b.FromValuesToRef(this._t1.x, this._t1.y, this._t1.z, 0, this._t2.x, this._t2.y, this._t2.z, 0, this._t0.x, this._t0.y, this._t0.z, 0, 0, 0, 0, 1, this._cachedTextureMatrix));
-            const XV = this.xJ();
-            if (!XV) return this._cachedTextureMatrix;
-            const PV = this._cachedIdentity3x2;
-            return this._cachedIdentity3x2 = this._cachedTextureMatrix.isIdentityAs3x2(), this.optimizeUVAllocation && PV !== this._cachedIdentity3x2 && XV.markAllMaterialsAsDirty(1, (VV => VV.hasTexture(this))), this._cachedTextureMatrix
-          }
-          getReflectionTextureMatrix() {
-            const XV = this.xJ();
-            if (!XV) return this._cachedReflectionTextureMatrix;
-            if (this.uOffset === this._cachedReflectionUOffset && this.vOffset === this._cachedReflectionVOffset && this.uScale === this._cachedReflectionUScale && this.vScale === this._cachedReflectionVScale && this.coordinatesMode === this._cachedReflectionCoordinatesMode) {
-              if (this.coordinatesMode !== VV.PROJECTION_MODE) return this._cachedReflectionTextureMatrix;
-              if (this._cachedReflectionProjectionMatrixId === XV.getProjectionMatrix().updateFlag) return this._cachedReflectionTextureMatrix
-            }
-            this._cachedReflectionTextureMatrix || (this._cachedReflectionTextureMatrix = IV.b.Zero()), this._projectionModeMatrix || (this._projectionModeMatrix = IV.b.Zero());
-            const PV = this._cachedReflectionCoordinatesMode !== this.coordinatesMode;
-            switch (this._cachedReflectionUOffset = this.uOffset, this._cachedReflectionVOffset = this.vOffset, this._cachedReflectionUScale = this.uScale, this._cachedReflectionVScale = this.vScale, this._cachedReflectionCoordinatesMode = this.coordinatesMode, this.coordinatesMode) {
-              case VV.PLANAR_MODE:
-                IV.b.IdentityToRef(this._cachedReflectionTextureMatrix), this._cachedReflectionTextureMatrix[0] = this.uScale, this._cachedReflectionTextureMatrix[5] = this.vScale, this._cachedReflectionTextureMatrix[12] = this.uOffset, this._cachedReflectionTextureMatrix[13] = this.vOffset;
-                break;
-              case VV.PROJECTION_MODE: {
-                IV.b.FromValuesToRef(.5, 0, 0, 0, 0, -.5, 0, 0, 0, 0, 0, 0, .5, .5, 1, 1, this._projectionModeMatrix);
-                const VV = XV.getProjectionMatrix();
-                this._cachedReflectionProjectionMatrixId = VV.updateFlag, VV.multiplyToRef(this._projectionModeMatrix, this._cachedReflectionTextureMatrix);
-                break
-              }
-              default:
-                IV.b.IdentityToRef(this._cachedReflectionTextureMatrix)
-            }
-            return PV && XV.markAllMaterialsAsDirty(1, (VV => VV.hasTexture(this))), this._cachedReflectionTextureMatrix
-          }
-          clone() {
-            const XV = {
-              noMipmap: this._noMipmap,
-              invertY: this._invertY,
-              samplingMode: this.samplingMode,
-              onLoad: void 0,
-              onError: void 0,
-              buffer: this._texture ? this._texture._buffer : void 0,
-              deleteBuffer: this._deleteBuffer,
-              format: this.textureFormat,
-              mimeType: this.mimeType,
-              loaderOptions: this._loaderOptions,
-              creationFlags: this._creationFlags,
-              useSRGBBuffer: this._useSRGBBuffer
-            };
-            return eV.b.Clone((() => new VV(this._texture ? this._texture.url : null, this.xJ(), XV)), this)
-          }
-          serialize() {
-            const XV = this.name;
-            VV.SerializeBuffers || this.name.startsWith("data:") && (this.name = ""), this.name.startsWith("data:") && this.url === this.name && (this.url = "");
-            const PV = super.serialize(VV._SerializeInternalTextureUniqueId);
-            if (!PV) return null;
-            if (VV.SerializeBuffers || VV.ForceSerializeBuffers)
-              if ("string" === typeof this._buffer && this._buffer.startsWith("data:")) PV.base64String = this._buffer, PV.name = PV.name.replace("data:", "");
-              else if (this.url && this.url.startsWith("data:") && this._buffer instanceof Uint8Array) {
-              const VV = this.mimeType || "image/png";
-              PV.base64String = `data:${VV};base64,${(0,kV.g)(this._buffer)}`
-            } else(VV.ForceSerializeBuffers || this.url && this.url.startsWith("blob:") || this._forceSerialize) && (PV.base64String = !this._engine || this._engine._features.supportSyncTextureRead ? TV(this) : wV(this));
-            return PV.invertY = this._invertY, PV.samplingMode = this.samplingMode, PV._creationFlags = this._creationFlags, PV._useSRGBBuffer = this._useSRGBBuffer, VV._SerializeInternalTextureUniqueId && (PV.internalTextureUniqueId = this._texture?.uniqueId), PV.internalTextureLabel = this._texture?.label, PV.noMipmap = this._noMipmap, this.name = XV, PV
-          }
-          getClassName() {
-            return "Texture"
-          }
-          dispose() {
-            super.dispose(), this.onLoadObservable.clear(), this._delayedOnLoad = null, this._delayedOnError = null, this._buffer = null
-          }
-          static Parse(XV, PV, tV) {
-            if (XV.customType) {
-              const VV = cV.e.Instantiate(XV.customType).Parse(XV, PV, tV);
-              return XV.samplingMode && VV.updateSamplingMode && VV._samplingMode && VV._samplingMode !== XV.samplingMode && VV.updateSamplingMode(XV.samplingMode), VV
-            }
-            if (XV.isCube && !XV.isRenderTarget) return VV._CubeTextureParser(XV, PV, tV);
-            const pV = void 0 !== XV.internalTextureUniqueId;
-            if (!XV.name && !XV.isRenderTarget && !pV) return null;
-            let fV;
-            if (pV) {
-              const VV = PV.QL().getLoadedTexturesCache();
-              for (const PV of VV)
-                if (PV.uniqueId === XV.internalTextureUniqueId) {
-                  fV = PV;
-                  break
-                }
-            }
-            const IV = VV => {
-              if (VV && VV._texture && (VV._texture._cachedWrapU = null, VV._texture._cachedWrapV = null, VV._texture._cachedWrapR = null), XV.samplingMode) {
-                const PV = XV.samplingMode;
-                VV && VV.samplingMode !== PV && VV.updateSamplingMode(PV)
-              }
-              if (VV && XV.animations)
-                for (let PV = 0; PV < XV.animations.length; PV++) {
-                  const tV = XV.animations[PV],
-                    pV = (0, gV.d)("BABYLON.Animation");
-                  pV && VV.animations.push(pV.Parse(tV))
-                }
-              VV && VV._texture && (pV && !fV && VV._texture._setUniqueId(XV.internalTextureUniqueId), VV._texture.label = XV.internalTextureLabel)
-            };
-            return eV.b.Parse((() => {
-              let pV = !0;
-              if (XV.noMipmap && (pV = !1), XV.mirrorPlane) {
-                const tV = VV._CreateMirror(XV.name, XV.renderTargetSize, PV, pV);
-                return tV._waitingRenderList = XV.renderList, tV.mirrorPlane = bV.d.FromArray(XV.mirrorPlane), IV(tV), tV
-              }
-              if (XV.isRenderTarget && !XV.base64String) {
-                let tV = null;
-                if (XV.isCube) {
-                  if (PV.reflectionProbes)
-                    for (let VV = 0; VV < PV.reflectionProbes.length; VV++) {
-                      const tV = PV.reflectionProbes[VV];
-                      if (tV.name === XV.name) return tV.cubeTexture
-                    }
-                } else tV = VV._CreateRenderTargetTexture(XV.name, XV.renderTargetSize, PV, pV, XV._creationFlags ?? 0), tV._waitingRenderList = XV.renderList;
-                return IV(tV), tV
-              }
-              if (XV.isVideo) {
-                const fV = VV._CreateVideoTexture(tV + (XV.url || XV.name), tV + (XV.src || XV.url), PV, pV, XV.invertY, XV.samplingMode, XV.settings || {});
-                return IV(fV), fV
-              } {
-                let SV;
-                if ("string" === typeof XV.base64String && XV.base64String && !fV) {
-                  const tV = {
-                      buffer: XV.base64String,
-                      noMipmap: !pV,
-                      invertY: XV.invertY,
-                      samplingMode: XV.samplingMode,
-                      useSRGBBuffer: XV._useSRGBBuffer ?? !1,
-                      creationFlags: XV._creationFlags ?? 0,
-                      onLoad: () => {
-                        IV(SV)
-                      }
-                    },
-                    fV = XV.base64String,
-                    gV = fV.startsWith("data:") ? fV.substring(5) : fV;
-                  SV = VV.CreateFromBase64String("", gV, PV, tV), SV.name = XV.name
-                } else {
-                  let gV;
-                  gV = XV.name && (XV.name.indexOf("://") > 0 || XV.name.startsWith("data:")) ? XV.name : tV + XV.name, XV.url && (XV.url.startsWith("data:") || VV.UseSerializedUrlIfAny) && (gV = XV.url);
-                  const jV = {
-                    noMipmap: !pV,
-                    invertY: XV.invertY,
-                    samplingMode: XV.samplingMode,
-                    useSRGBBuffer: XV._useSRGBBuffer ?? !1,
-                    creationFlags: XV._creationFlags ?? 0,
-                    onLoad: () => {
-                      IV(SV)
-                    },
-                    internalTexture: fV
-                  };
-                  SV = new VV(gV, PV, jV)
-                }
-                return SV
-              }
-            }), XV, PV)
-          }
-          static CreateFromBase64String(XV, PV, tV, pV, fV) {
-            let IV = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : VV.TRILINEAR_SAMPLINGMODE;
-            return new VV("data:" + PV, tV, pV, fV, IV, arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null, XV, !1, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 5, void 0, void 0, arguments.length > 9 ? arguments[9] : void 0, arguments.length > 10 ? arguments[10] : void 0)
-          }
-          static LoadFromDataString(XV, PV, tV) {
-            let pV = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-              fV = arguments.length > 4 ? arguments[4] : void 0,
-              IV = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-              SV = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : VV.TRILINEAR_SAMPLINGMODE,
-              gV = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-              jV = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null,
-              ZV = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 5,
-              cV = arguments.length > 10 ? arguments[10] : void 0,
-              bV = arguments.length > 11 ? arguments[11] : void 0;
-            return "data:" !== XV.substring(0, 5) && (XV = "data:" + XV), new VV(XV, tV, fV, IV, SV, gV, jV, PV, pV, ZV, void 0, void 0, cV, bV)
-          }
-        }, (() => {
-          const fV = "function" === typeof Symbol && Symbol.metadata ? Object.create(WV[Symbol.metadata] ?? null) : void 0;
-          XV = [(0, pV.K)()], PV = [(0, pV.K)()], LV = [(0, pV.K)()], sV = [(0, pV.K)()], YV = [(0, pV.K)()], UV = [(0, pV.K)()], CV = [(0, pV.K)()], lV = [(0, pV.K)()], EV = [(0, pV.K)()], OV = [(0, pV.K)()], FV = [(0, pV.K)()], KV = [(0, pV.K)()], rV = [(0, pV.K)()], (0, tV.j)(VV, null, rV, {
-            kind: "getter",
-            name: "isBlocking",
-            static: !1,
-            private: !1,
-            access: {
-              has: VV => "isBlocking" in VV,
-              get: VV => VV.isBlocking
-            },
-            metadata: fV
-          }, null, dV), (0, tV.j)(null, null, XV, {
-            kind: "field",
-            name: "url",
-            static: !1,
-            private: !1,
-            access: {
-              has: VV => "url" in VV,
-              get: VV => VV.url,
-              set: (VV, XV) => {
-                VV.url = XV
-              }
-            },
-            metadata: fV
-          }, aV, iV), (0, tV.j)(null, null, PV, {
-            kind: "field",
-            name: "uOffset",
-            static: !1,
-            private: !1,
-            access: {
-              has: VV => "uOffset" in VV,
-              get: VV => VV.uOffset,
-              set: (VV, XV) => {
-                VV.uOffset = XV
-              }
-            },
-            metadata: fV
-          }, zV, uV), (0, tV.j)(null, null, LV, {
-            kind: "field",
-            name: "vOffset",
-            static: !1,
-            private: !1,
-            access: {
-              has: VV => "vOffset" in VV,
-              get: VV => VV.vOffset,
-              set: (VV, XV) => {
-                VV.vOffset = XV
-              }
-            },
-            metadata: fV
-          }, vV, DV), (0, tV.j)(null, null, sV, {
-            kind: "field",
-            name: "uScale",
-            static: !1,
-            private: !1,
-            access: {
-              has: VV => "uScale" in VV,
-              get: VV => VV.uScale,
-              set: (VV, XV) => {
-                VV.uScale = XV
-              }
-            },
-            metadata: fV
-          }, BV, QV), (0, tV.j)(null, null, YV, {
-            kind: "field",
-            name: "vScale",
-            static: !1,
-            private: !1,
-            access: {
-              has: VV => "vScale" in VV,
-              get: VV => VV.vScale,
-              set: (VV, XV) => {
-                VV.vScale = XV
-              }
-            },
-            metadata: fV
-          }, oV, hV), (0, tV.j)(null, null, UV, {
-            kind: "field",
-            name: "uAng",
-            static: !1,
-            private: !1,
-            access: {
-              has: VV => "uAng" in VV,
-              get: VV => VV.uAng,
-              set: (VV, XV) => {
-                VV.uAng = XV
-              }
-            },
-            metadata: fV
-          }, qV, GV), (0, tV.j)(null, null, CV, {
-            kind: "field",
-            name: "vAng",
-            static: !1,
-            private: !1,
-            access: {
-              has: VV => "vAng" in VV,
-              get: VV => VV.vAng,
-              set: (VV, XV) => {
-                VV.vAng = XV
-              }
-            },
-            metadata: fV
-          }, JV, NV), (0, tV.j)(null, null, lV, {
-            kind: "field",
-            name: "wAng",
-            static: !1,
-            private: !1,
-            access: {
-              has: VV => "wAng" in VV,
-              get: VV => VV.wAng,
-              set: (VV, XV) => {
-                VV.wAng = XV
-              }
-            },
-            metadata: fV
-          }, RV, MV), (0, tV.j)(null, null, EV, {
-            kind: "field",
-            name: "uRotationCenter",
-            static: !1,
-            private: !1,
-            access: {
-              has: VV => "uRotationCenter" in VV,
-              get: VV => VV.uRotationCenter,
-              set: (VV, XV) => {
-                VV.uRotationCenter = XV
-              }
-            },
-            metadata: fV
-          }, AV, yV), (0, tV.j)(null, null, OV, {
-            kind: "field",
-            name: "vRotationCenter",
-            static: !1,
-            private: !1,
-            access: {
-              has: VV => "vRotationCenter" in VV,
-              get: VV => VV.vRotationCenter,
-              set: (VV, XV) => {
-                VV.vRotationCenter = XV
-              }
-            },
-            metadata: fV
-          }, xV, HV), (0, tV.j)(null, null, FV, {
-            kind: "field",
-            name: "wRotationCenter",
-            static: !1,
-            private: !1,
-            access: {
-              has: VV => "wRotationCenter" in VV,
-              get: VV => VV.wRotationCenter,
-              set: (VV, XV) => {
-                VV.wRotationCenter = XV
-              }
-            },
-            metadata: fV
-          }, mV, VX), (0, tV.j)(null, null, KV, {
-            kind: "field",
-            name: "homogeneousRotationInUVTransform",
-            static: !1,
-            private: !1,
-            access: {
-              has: VV => "homogeneousRotationInUVTransform" in VV,
-              get: VV => VV.homogeneousRotationInUVTransform,
-              set: (VV, XV) => {
-                VV.homogeneousRotationInUVTransform = XV
-              }
-            },
-            metadata: fV
-          }, XX, PX), fV && Object.defineProperty(VV, Symbol.metadata, {
-            enumerable: !0,
-            configurable: !0,
-            writable: !0,
-            value: fV
-          })
-        })(), VV.SerializeBuffers = !0, VV.ForceSerializeBuffers = !1, VV.OnTextureLoadErrorObservable = new fV.b, VV._SerializeInternalTextureUniqueId = !1, VV._CubeTextureParser = (VV, XV, PV) => {
-          throw (0, jV.l)("CubeTexture")
-        }, VV._CreateMirror = (VV, XV, PV, tV) => {
-          throw (0, jV.l)("MirrorTexture")
-        }, VV._CreateRenderTargetTexture = (VV, XV, PV, tV, pV) => {
-          throw (0, jV.l)("RenderTargetTexture")
-        }, VV.NEAREST_SAMPLINGMODE = 1, VV.NEAREST_NEAREST_MIPLINEAR = 8, VV.BILINEAR_SAMPLINGMODE = 2, VV.LINEAR_LINEAR_MIPNEAREST = 11, VV.TRILINEAR_SAMPLINGMODE = 3, VV.LINEAR_LINEAR_MIPLINEAR = 3, VV.NEAREST_NEAREST_MIPNEAREST = 4, VV.NEAREST_LINEAR_MIPNEAREST = 5, VV.NEAREST_LINEAR_MIPLINEAR = 6, VV.NEAREST_LINEAR = 7, VV.NEAREST_NEAREST = 1, VV.LINEAR_NEAREST_MIPNEAREST = 9, VV.LINEAR_NEAREST_MIPLINEAR = 10, VV.LINEAR_LINEAR = 2, VV.LINEAR_NEAREST = 12, VV.EXPLICIT_MODE = 0, VV.SPHERICAL_MODE = 1, VV.PLANAR_MODE = 2, VV.CUBIC_MODE = 3, VV.PROJECTION_MODE = 4, VV.SKYBOX_MODE = 5, VV.INVCUBIC_MODE = 6, VV.EQUIRECTANGULAR_MODE = 7, VV.FIXED_EQUIRECTANGULAR_MODE = 8, VV.FIXED_EQUIRECTANGULAR_MIRRORED_MODE = 9, VV.CLAMP_ADDRESSMODE = 0, VV.WRAP_ADDRESSMODE = 1, VV.MIRROR_ADDRESSMODE = 2, VV.UseSerializedUrlIfAny = !1, VV
-      })(),
-      YV = !1;
-
-    function UV() {
-      YV || (YV = !0, (0, gV.g)("BABYLON.Texture", sV), eV.b._TextureParser = sV.Parse)
+    class eo {
+      constructor(UU) {
+        this.api = UU, this.root = document.createElement("div"), this.splats = [], this.target = [0, 0, 0], this.root.className = "FortsSplats", document.body.append(this.root)
+      }
+      add(UU, oU, yU) {
+        const qU = document.createElement("div");
+        qU.className = yU ? "FortsSplat Froze" : "FortsSplat", qU.hidden = !0;
+        for (let RU = 0; RU < 8; RU++) {
+          const UU = document.createElement("i");
+          UU.style.rotate = 45 * RU + "deg", qU.append(UU)
+        }
+        if (yU) {
+          const UU = document.createElement("b");
+          UU.textContent = "FROZEN!", qU.append(UU)
+        }
+        this.root.append(qU), this.splats.push({
+          element: qU,
+          victimId: UU,
+          feet: oU,
+          until: performance.now() + (yU ? 800 : 450)
+        })
+      }
+      frame(UU) {
+        if (0 === this.splats.length) return;
+        const oU = performance.now();
+        this.splats = this.splats.filter((yU => {
+          var qU;
+          if (oU >= yU.until) return yU.element.remove(), !1;
+          const RU = null !== (qU = this.api.getPositionView(yU.victimId)) && void 0 !== qU ? qU : yU.feet;
+          this.target[0] = RU[0], this.target[1] = RU[1] + 1.1, this.target[2] = RU[2];
+          const DU = UU.projectWorldPosToViewport(this.target);
+          return (0, qo.d)(yU.element, !DU), DU && (0, qo.c)(yU.element, DU.x, DU.y), !0
+        }))
+      }
+      dispose() {
+        this.root.remove(), this.splats = []
+      }
     }
-  },
-  43355: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => tV
-    });
-    class tV {
-      constructor(VV, XV) {
-        this.width = VV, this.height = XV
-      }
-      toString() {
-        return `{W: ${this.width}, H: ${this.height}}`
-      }
-      getClassName() {
-        return "Size"
-      }
-      getHashCode() {
-        let VV = 0 | this.width;
-        return VV = 397 * VV ^ this.height, VV
-      }
-      oB(VV) {
-        this.width = VV.width, this.height = VV.height
-      }
-      IPV(VV, XV) {
-        return this.width = VV, this.height = XV, this
-      }
-      set(VV, XV) {
-        return this.IPV(VV, XV)
-      }
-      multiplyByFloats(VV, XV) {
-        return new tV(this.width * VV, this.height * XV)
-      }
-      clone() {
-        return new tV(this.width, this.height)
-      }
-      equals(VV) {
-        return !!VV && (this.width === VV.width && this.height === VV.height)
-      }
-      get surface() {
-        return this.width * this.height
-      }
-      static Zero() {
-        return new tV(0, 0)
-      }
-      add(VV) {
-        return new tV(this.width + VV.width, this.height + VV.height)
-      }
-      subtract(VV) {
-        return new tV(this.width - VV.width, this.height - VV.height)
-      }
-      scale(VV) {
-        return new tV(this.width * VV, this.height * VV)
-      }
-      static Lerp(VV, XV, PV) {
-        const pV = VV.width + (XV.width - VV.width) * PV,
-          fV = VV.height + (XV.height - VV.height) * PV;
-        return new tV(pV, fV)
+    const so = function(UU, oU, yU, qU) {
+      let {
+        localPlayerId: RU
+      } = qU;
+      const DU = new aU;
+      let MU = null,
+        ZU = null,
+        nU = null;
+      const TU = new Fo(DU);
+      let hU = null,
+        PU = null;
+      return {
+        onCreate: UU => {
+          hU = UU, MU = new no(UU, RU, DU), ZU = new Vo(UU, RU, DU), nU = new eo(UU), PU = (0, kU.T)((0, VU.createElement)(XU, {
+            store: DU,
+            reticle: MU,
+            markers: ZU
+          }))
+        },
+        onClose: () => {
+          var UU, oU, yU, qU;
+          null === (UU = PU) || void 0 === UU || UU(), null === (oU = MU) || void 0 === oU || oU.dispose(), MU = null, null === (yU = ZU) || void 0 === yU || yU.dispose(), ZU = null, null === (qU = nU) || void 0 === qU || qU.dispose(), nU = null, TU.dispose(), hU = null
+        },
+        onAfterRender: (UU, oU) => {
+          var yU, qU, DU;
+          null === (yU = MU) || void 0 === yU || yU.frame(), null === (qU = ZU) || void 0 === qU || qU.frame(oU), null === (DU = nU) || void 0 === DU || DU.frame(oU), hU && TU.onAfterRender(hU, hU.getPositionView(RU))
+        },
+        onPlayerClick: UU => {
+          var oU;
+          UU === RU && (null === (oU = MU) || void 0 === oU || oU.tapped())
+        },
+        onReceivedMessageFromServer: (UU, oU) => {
+          switch (UU) {
+            case "fortsRound":
+              DU.receiveRound(oU);
+              break;
+            case "fortsSelf":
+              DU.receiveSelf(oU);
+              break;
+            case "fortsToast":
+              DU.receiveToast(oU);
+              break;
+            case "fortsHit": {
+              var yU, qU;
+              const UU = oU;
+              null === (yU = MU) || void 0 === yU || yU.hit(UU), null === (qU = nU) || void 0 === qU || qU.add(UU[4], [UU[5], UU[6], UU[7]], UU[1]);
+              break
+            }
+            case "fortsFrozenBy":
+              DU.receiveFrozenBy(oU);
+              break;
+            case "fortsMarkers":
+              DU.receiveMarkers(oU);
+              break;
+            case "fortsBoard":
+              DU.receiveBoard(oU);
+              break;
+            case "fortsItem":
+              DU.receiveItem(oU);
+              break;
+            case "fortsRoundEnd":
+              DU.receiveRoundEnd(oU)
+          }
+        }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

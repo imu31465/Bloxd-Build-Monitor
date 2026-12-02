@@ -1,19 +1,62 @@
 export const id = 707;
 export const ids = [707];
 export const modules = {
-  66061: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      passPixelShader: () => IV
+  66874: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      applyLightFoOffset: () => VU,
+      getFloatingOriginOffset: () => RU,
+      lightFoVersion: () => DU,
+      wrapRenderableForFO: () => kU
     });
-    var tV = PV(43189);
-    const pV = "passPixelShader",
-      fV = "varying vec2 vUV;uniform sampler2D textureSampler;\n#define CUSTOM_FRAGMENT_DEFINITIONS\nvoid main(void) \n{gl_FragColor=texture2D(textureSampler,vUV);}";
-    tV.d.ShadersStore[pV] || (tV.d.ShadersStore[pV] = fV);
-    const IV = {
-      name: pV,
-      shader: fV
+    var qU = yU(56188);
+
+    function RU(UU) {
+      const oU = UU.camera;
+      if (!oU) return {
+        x: 0,
+        y: 0,
+        z: 0
+      };
+      const yU = oU.worldMatrix;
+      return {
+        x: yU[12],
+        y: yU[13],
+        z: yU[14]
+      }
+    }
+
+    function DU(UU) {
+      return UU.camera ? UU.camera.worldMatrixVersion : 0
+    }
+
+    function VU(UU, oU) {
+      const yU = oU.camera?.worldMatrix;
+      if (!yU) return;
+      const RU = yU[12],
+        DU = yU[13],
+        VU = yU[14];
+      let kU = 0;
+      for (const MU of oU.lights) {
+        if (kU >= qU.b) break;
+        if (!MU._writeLightUbo) continue;
+        const oU = 4 + 16 * kU,
+          yU = UU[oU + 3];
+        if (0 === yU || 2 === yU) {
+          const yU = MU.worldMatrix;
+          UU[oU] = yU[12] - RU, UU[oU + 1] = yU[13] - DU, UU[oU + 2] = yU[14] - VU
+        }
+        kU++
+      }
+    }
+
+    function kU(UU, oU, yU) {
+      let qU = -1;
+      return () => {
+        const RU = oU.camera ? oU.camera.worldMatrixVersion : -1;
+        RU !== qU && (yU(), qU = RU), UU()
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

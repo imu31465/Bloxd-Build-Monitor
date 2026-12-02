@@ -1,46 +1,91 @@
 export const id = 145;
-export const ids = [145];
+export const ids = [144, 145, 743];
 export const modules = {
-  8036: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      default: () => bV
+  8036: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => RU
     });
-    var tV = PV(1593),
-      pV = PV(70),
-      fV = PV(121),
-      IV = PV(1807),
-      SV = PV(1382),
-      gV = PV(396),
-      jV = PV(701);
-    const ZV = new URL(SV.q[gV.d.PRODUCTION]).origin;
-    var cV = PV(1452);
+    var qU = yU(1548);
 
-    function bV() {
-      const VV = (0, IV.x)();
-      return (0, pV.useEffect)((() => {
-        const XV = fV.currentUrl.getSearchParam("code");
-        fV.currentUrl.removeSearchParam("code"), null === XV && (console.error("No authorization code found in the URL"), window.close());
-        const PV = {
-          type: `oauth_authentication_${VV.providerName}`,
-          code: XV
-        };
-        for (const VV of (pV = window.location.origin) === ZV ? [pV, `https://${jV.d}`] : [pV]) {
-          var tV;
-          null === (tV = window.opener) || void 0 === tV || tV.postMessage(PV, VV)
-        }
-        var pV;
-        setTimeout((() => {
-          window.close()
-        }), 1e3)
-      })), (0, cV.jsx)("div", {
-        className: "AuthCallback",
-        children: (0, cV.jsx)(tV.d, {
-          showFace: !0,
-          loading: !0
-        })
+    function RU(UU) {
+      let {
+        href: oU,
+        children: yU
+      } = UU;
+      return (0, qU.jsxs)("a", {
+        className: "WorldCodeAiExternalLink",
+        href: oU,
+        target: "_blank",
+        rel: "noreferrer noopener",
+        children: [yU, " ", (0, qU.jsx)("span", {
+          "aria-hidden": "true",
+          children: "\u2197"
+        })]
+      })
+    }
+  },
+  8034: (UU, oU, yU) => {
+    yU.d(oU, {
+      WorldCodeAiChatGptNotice: () => PU,
+      WorldCodeAiDeepSeekNotice: () => hU,
+      WorldCodeAiMistralNotice: () => TU,
+      b: () => VU,
+      f: () => nU,
+      j: () => ZU,
+      l: () => MU,
+      n: () => kU
+    });
+    var qU = yU(1440),
+      RU = yU(8036),
+      DU = yU(1548);
+    const VU = "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
+      kU = "https://openai.com/policies/terms-of-use/",
+      MU = "https://openai.com/policies/privacy-policy/",
+      ZU = "https://openai.com/enterprise-privacy/",
+      nU = "https://legal.mistral.ai/terms/privacy-policy";
+
+    function TU() {
+      const {
+        t: UU
+      } = (0, qU.J)();
+      return (0, DU.jsxs)(DU.Fragment, {
+        children: [UU("aiHelperSafetyCheck:notice"), " ", (0, DU.jsx)(RU.b, {
+          href: ZU,
+          children: UU("aiHelperSafetyCheck:openAiPrivacy")
+        }), " ", (0, DU.jsx)(RU.b, {
+          href: nU,
+          children: UU("aiHelperSafetyCheck:privacyPolicy")
+        })]
+      })
+    }
+
+    function hU() {
+      const {
+        t: UU
+      } = (0, qU.J)();
+      return (0, DU.jsxs)(DU.Fragment, {
+        children: [UU("superBotXd:deepSeekNotice"), " ", (0, DU.jsx)(RU.b, {
+          href: VU,
+          children: UU("superBotXd:deepSeekPrivacyPolicy")
+        })]
+      })
+    }
+
+    function PU() {
+      const {
+        t: UU
+      } = (0, qU.J)();
+      return (0, DU.jsxs)(DU.Fragment, {
+        children: [UU("aiHelperChatGpt:notice"), " ", (0, DU.jsx)(RU.b, {
+          href: kU,
+          children: UU("aiHelperChatGpt:terms")
+        }), " ", (0, DU.jsx)(RU.b, {
+          href: MU,
+          children: UU("aiHelperChatGpt:privacyPolicy")
+        })]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

@@ -1,786 +1,948 @@
 export const id = 178;
 export const ids = [178];
 export const modules = {
-  39510: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => wV,
-      g: () => nV,
-      i: () => bV,
-      m: () => cV
-    });
-    var tV = PV(36429),
-      pV = PV(3750),
-      fV = PV(3759),
-      IV = PV(10445),
-      SV = PV(1728),
-      gV = PV(70),
-      jV = PV(87),
-      ZV = PV(1452);
+  9570: (UU, oU) => {
+    var yU = "trophy",
+      qU = [127942],
+      RU = "f091",
+      DU = "M144.3 0l224 0c26.5 0 48.1 21.8 47.1 48.2-.2 5.3-.4 10.6-.7 15.8l49.6 0c26.1 0 49.1 21.6 47.1 49.8-7.5 103.7-60.5 160.7-118 190.5-15.8 8.2-31.9 14.3-47.2 18.8-20.2 28.6-41.2 43.7-57.9 51.8l0 73.1 64 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-192 0c-17.7 0-32-14.3-32-32s14.3-32 32-32l64 0 0-73.1c-16-7.7-35.9-22-55.3-48.3-18.4-4.8-38.4-12.1-57.9-23.1-54.1-30.3-102.9-87.4-109.9-189.9-1.9-28.1 21-49.7 47.1-49.7l49.6 0c-.3-5.2-.5-10.4-.7-15.8-1-26.5 20.6-48.2 47.1-48.2zM101.5 112l-52.4 0c6.2 84.7 45.1 127.1 85.2 149.6-14.4-37.3-26.3-86-32.8-149.6zM380 256.8c40.5-23.8 77.1-66.1 83.3-144.8L411 112c-6.2 60.9-17.4 108.2-31 144.8z";
+    oU.e = {
+      prefix: "fas",
+      iconName: yU,
+      icon: [512, 512, qU, RU, DU]
+    }, oU.g = oU.e
+  },
+  42744: (UU, oU, yU) => {
+    UU.exports = RU;
+    var qU = yU(422);
 
-    function cV() {
-      var VV;
-      return (0, SV.j)(pV.f, (0, pV.C)()), (0, ZV.jsx)(ZV.Fragment, {
-        children: null === (VV = (0, pV.C)()) || void 0 === VV ? void 0 : VV.content
-      })
+    function RU(UU, oU) {
+      if (!(this instanceof RU)) return new RU(UU, oU);
+      var yU = qU.create();
+      qU.add(yU, UU, oU), this.base = qU.min(qU.create(), UU, yU), this.vec = qU.clone(oU), this.max = qU.max(qU.create(), UU, yU), this.mag = qU.length(this.vec)
     }
-
-    function bV(VV) {
-      var XV;
-      let {
-        show: PV
-      } = VV;
-      (0, SV.j)(pV.f, (0, pV.C)());
-      const jV = null === (XV = (0, pV.C)()) || void 0 === XV ? void 0 : XV.menu;
-      return (0, gV.useEffect)((() => {
-        var VV;
-        PV || (null === jV || void 0 === jV || null === (VV = jV.onClose) || void 0 === VV || VV.call(jV), (0, fV.p)())
-      }), [PV, jV]), (0, gV.useEffect)((() => PV ? (0, IV.d)(fV.v, fV.g) : void 0), [PV]), (0, ZV.jsx)(tV.b, {
-        showing: PV,
-        globallyUniqueKey: "clientGameMenu",
-        children: null === jV || void 0 === jV ? void 0 : jV.content
-      })
-    }
-    const kV = new Map,
-      LV = new Set;
-
-    function TV(VV, XV) {
-      XV ? kV.set(VV, XV) : kV.delete(VV);
-      for (const PV of LV) PV()
-    }
-
-    function wV(VV) {
-      let {
-        placement: XV = "bottom"
-      } = VV;
-      const PV = (0, gV.useRef)(null);
-      return (0, gV.useLayoutEffect)((() => {
-        const VV = PV.current;
-        return TV(XV, VV), () => {
-          kV.get(XV) === VV && TV(XV, null)
-        }
-      }), [XV]), (0, ZV.jsx)("div", {
-        ref: PV,
-        id: `clientGameHud-${XV}`,
-        style: {
-          display: "contents"
-        }
-      })
-    }
-
-    function nV(VV) {
-      let {
-        children: XV,
-        placement: PV = "bottom"
-      } = VV;
-      const [tV, pV] = (0, gV.useState)((() => {
-        var VV;
-        return null !== (VV = kV.get(PV)) && void 0 !== VV ? VV : null
-      }));
-      return (0, gV.useEffect)((() => {
-        const VV = () => {
-          var VV;
-          pV(null !== (VV = kV.get(PV)) && void 0 !== VV ? VV : null)
-        };
-        return LV.add(VV), VV(), () => {
-          LV.delete(VV)
-        }
-      }), [PV]), tV ? (0, jV.createPortal)(XV, tV) : null
+    var DU = RU.prototype;
+    DU.width = function() {
+      return this.vec[0]
+    }, DU.height = function() {
+      return this.vec[1]
+    }, DU.depth = function() {
+      return this.vec[2]
+    }, DU.x0 = function() {
+      return this.base[0]
+    }, DU.y0 = function() {
+      return this.base[1]
+    }, DU.z0 = function() {
+      return this.base[2]
+    }, DU.x1 = function() {
+      return this.max[0]
+    }, DU.y1 = function() {
+      return this.max[1]
+    }, DU.z1 = function() {
+      return this.max[2]
+    }, DU.translate = function(UU) {
+      return qU.add(this.max, this.max, UU), qU.add(this.base, this.base, UU), this
+    }, DU.setPosition = function(UU) {
+      return qU.add(this.max, UU, this.vec), qU.copy(this.base, UU), this
+    }, DU.expand = function(UU) {
+      var oU = qU.create(),
+        yU = qU.create();
+      return qU.max(oU, UU.max, this.max), qU.min(yU, UU.base, this.base), qU.subtract(oU, oU, yU), new RU(yU, oU)
+    }, DU.intersects = function(UU) {
+      return !(UU.base[0] > this.max[0]) && (!(UU.base[1] > this.max[1]) && (!(UU.base[2] > this.max[2]) && (!(UU.max[0] < this.base[0]) && (!(UU.max[1] < this.base[1]) && !(UU.max[2] < this.base[2])))))
+    }, DU.touches = function(UU) {
+      var oU = this.union(UU);
+      return null !== oU && (0 == oU.width() || 0 == oU.height() || 0 == oU.depth())
+    }, DU.union = function(UU) {
+      if (!this.intersects(UU)) return null;
+      var oU = Math.max(UU.base[0], this.base[0]),
+        yU = Math.max(UU.base[1], this.base[1]),
+        qU = Math.max(UU.base[2], this.base[2]);
+      return new RU([oU, yU, qU], [Math.min(UU.max[0], this.max[0]) - oU, Math.min(UU.max[1], this.max[1]) - yU, Math.min(UU.max[2], this.max[2]) - qU])
     }
   },
-  10445: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => fV,
-      d: () => pV
+  42083: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => kU,
+      e: () => DU
     });
-    let tV = null;
-    const pV = function(VV) {
-        const XV = {
-          cycle: VV,
-          canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
-        };
-        return tV = XV, () => {
-          tV === XV && (tV = null)
-        }
-      },
-      fV = () => {
-        var VV;
-        return null !== (VV = tV) && void 0 !== VV && VV.canCycle() ? tV.cycle : null
+    var qU = yU(3203);
+    let RU = null;
+
+    function DU(UU) {
+      return null !== RU && UU === RU
+    }
+
+    function VU() {
+      this.QUU = !1, this.stopPropagation = !1, this.AUU = !1, this.disabled = !1
+    }
+    class kU {
+      constructor(UU, oU) {
+        this.version = "0.7.0";
+        var yU = Object.assign({}, new VU, oU || {});
+        this.element = UU || document, this.QUU = !!yU.QUU, this.stopPropagation = !!yU.stopPropagation, this.AUU = !!yU.AUU, this.disabled = !!yU.disabled, this.filterEvents = (UU, oU) => !0, this.ignoreEvent = UU => !1, this.down = new qU.EventEmitter, this.up = new qU.EventEmitter, this.state = {}, this.HUU = {
+          dx: 0,
+          dy: 0,
+          JRU: 0,
+          GRU: 0,
+          YRU: 0
+        }, this.pressCount = {}, this.releaseCount = {}, this._keyBindmap = {}, this._keyStates = {}, this._bindPressCount = {}, this._touches = {
+          lastX: 0,
+          lastY: 0,
+          currID: null
+        }, "loading" !== document.readyState ? ZU(this) : document.addEventListener("DOMContentLoaded", (UU => {
+          ZU(this)
+        }), {
+          once: !0
+        })
       }
-  },
-  41632: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => IV
-    });
-    var tV = PV(41625),
-      pV = PV(1452);
-    const fV = 1.5;
-
-    function IV(VV) {
-      let {
-        zoom: XV,
-        zoomInLabel: PV,
-        zoomOutLabel: IV
-      } = VV;
-      return (0, pV.jsxs)("div", {
-        className: "ClientGameMapZoomControls",
-        children: [(0, pV.jsx)("button", {
-          type: "button",
-          "aria-label": PV,
-          disabled: XV.view.zoom >= tV.b,
-          onClick: () => {
-            XV.zoomBy(fV)
-          },
-          children: "+"
-        }), (0, pV.jsx)("button", {
-          type: "button",
-          "aria-label": IV,
-          disabled: XV.view.zoom <= 1,
-          onClick: () => {
-            XV.zoomBy(1 / fV)
-          },
-          children: "\u2212"
-        })]
-      })
+      bind(UU) {
+        for (var oU = arguments.length, yU = new Array(oU > 1 ? oU - 1 : 0), qU = 1; qU < oU; qU++) yU[qU - 1] = arguments[qU];
+        yU.forEach((oU => {
+          var yU = this._keyBindmap[oU] || [];
+          yU.includes(UU) || (yU.push(UU), this._keyBindmap[oU] = yU)
+        })), this.state[UU] = !!this.state[UU], this.pressCount[UU] = this.pressCount[UU] || 0, this.releaseCount[UU] = this.releaseCount[UU] || 0
+      }
+      unbind(UU) {
+        for (var oU in this._keyBindmap) {
+          var yU = this._keyBindmap[oU],
+            qU = yU.indexOf(UU);
+          qU > -1 && yU.splice(qU, 1)
+        }
+      }
+      getBindings() {
+        var UU = {};
+        for (var oU in this._keyBindmap) {
+          this._keyBindmap[oU].forEach((yU => {
+            UU[yU] = UU[yU] || [], UU[yU].push(oU)
+          }))
+        }
+        return UU
+      }
+      NT() {
+        MU(this.HUU), MU(this.pressCount), MU(this.releaseCount)
+      }
     }
-  },
-  41491: (VV, XV, PV) => {
-    function tV(VV, XV, PV) {
-      var tV;
-      const {
-        width: pV,
-        height: fV
-      } = PV, IV = null !== (tV = VV.text) && void 0 !== tV ? tV : VV, SV = (IV.x / 100 - .5) * pV, gV = (IV.y / 100 - .5) * fV, jV = pV / 2 - XV.x;
-      if (null !== VV.text && Math.abs(SV) <= jV && gV >= XV.top - fV / 2 && gV <= fV / 2 - XV.bottom) return {
-        x: IV.x,
-        y: IV.y
+
+    function MU(UU) {
+      for (var oU in UU) UU[oU] = 0
+    }
+
+    function ZU(UU) {
+      window.addEventListener("keydown", CU.bind(null, UU, !0), !1), window.addEventListener("keyup", CU.bind(null, UU, !1), !1);
+      var oU = {
+        passive: !0
       };
-      const ZV = Math.min(0 === SV ? 1 / 0 : jV / Math.abs(SV), gV > 0 ? (fV / 2 - XV.bottom) / gV : gV < 0 ? (XV.top - fV / 2) / gV : 1 / 0);
-      return !Number.isFinite(ZV) || ZV < 0 ? {
-        x: 50,
-        y: 50
-      } : {
-        x: 50 + SV * ZV / pV * 100,
-        y: 50 + gV * ZV / fV * 100
-      }
+      UU.element.addEventListener("touchstart", PU.bind(void 0, UU), {
+        passive: !1
+      }), UU.element.addEventListener("touchend", mU.bind(void 0, UU), oU), UU.element.addEventListener("mousedown", wU.bind(null, UU, !0), oU), window.document.addEventListener("mouseup", wU.bind(null, UU, !1), oU), UU.element.addEventListener("touchmove", KU.bind(null, UU), oU), UU.element.addEventListener("mousemove", KU.bind(null, UU), oU), window.PointerEvent, UU.element.addEventListener("wheel", FU.bind(null, UU), oU), UU.element.addEventListener("contextmenu", eU.bind(null, UU), !1), window.addEventListener("blur", rU.bind(null, UU), !1)
     }
-    PV.d(XV, {
-      b: () => tV
-    })
-  },
-  41625: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => pV,
-      d: () => tV,
-      h: () => gV,
-      j: () => ZV,
-      l: () => bV,
-      m: () => cV
-    });
-    const tV = {
-        zoom: 1,
-        x: 0,
-        y: 0
-      },
-      pV = 12,
-      fV = {
-        x0: 0,
-        y0: 0,
-        x1: 1,
-        y1: 1
-      },
-      IV = .45;
+    var nU = 0,
+      TU = 0,
+      hU = null;
 
-    function SV(VV, XV, PV) {
-      return Math.min(PV, Math.max(XV, VV))
+    function PU(UU, oU) {
+      oU.preventDefault(), pU(oU)
     }
 
-    function gV(VV, XV, PV) {
-      const tV = Math.min(1, PV * XV / VV),
-        pV = Math.min(1, VV / (PV * XV));
-      return {
-        x0: (1 - tV) / 2,
-        y0: (1 - pV) / 2,
-        x1: (1 + tV) / 2,
-        y1: (1 + pV) / 2
+    function pU(UU) {
+      let oU = !1;
+      for (let yU = 0; yU < UU.touches.length; ++yU)
+        if (UU.touches[yU].identifier === hU) {
+          oU = !0;
+          break
+        } if (!oU) {
+        const oU = UU.changedTouches[0];
+        nU = oU.clientX, TU = oU.clientY, hU = oU.identifier
       }
     }
 
-    function jV(VV, XV, PV, tV) {
-      const pV = XV * (tV - PV);
-      if (pV <= 1) return .5 - XV * (PV + tV) / 2;
-      const fV = IV * Math.min(1, pV - 1);
-      return SV(VV, 1 - XV * tV - fV, fV - XV * PV)
+    function mU(UU, oU) {
+      for (var yU = oU.changedTouches, qU = 0; qU < yU.length; ++qU) yU[qU].identifier === hU && (hU = null)
     }
 
-    function ZV(VV, XV) {
-      const PV = SV(VV.zoom, 1, pV);
-      return {
-        zoom: PV,
-        x: jV(VV.x, PV, XV.x0, XV.x1),
-        y: jV(VV.y, PV, XV.y0, XV.y1)
+    function CU(UU, oU, yU) {
+      if (!UU.ignoreEvent(yU)) try {
+        aU(UU, yU), oU && yU.isTrusted && !yU.repeat && UU._keyStates[yU.code] && OU(UU, yU.code)
+      } finally {
+        JU(yU.code, oU, UU, yU)
       }
     }
 
-    function cV(VV, XV, PV, tV) {
-      let IV = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : fV;
-      const gV = SV(VV.zoom * XV, 1, pV),
-        jV = gV / VV.zoom;
-      return ZV({
-        zoom: gV,
-        x: PV - (PV - VV.x) * jV,
-        y: tV - (tV - VV.y) * jV
-      }, IV)
+    function wU(UU, oU, yU) {
+      if (!UU.ignoreEvent(yU)) try {
+        aU(UU, yU)
+      } finally {
+        ! function(UU, oU, yU) {
+          if ("pointerId" in yU)
+            if (oU) {
+              if (null !== UU._touches.currID) return;
+              UU._touches.currID = yU.pointerId
+            } else {
+              if (UU._touches.currID !== yU.pointerId) return;
+              UU._touches.currID = null
+            } var qU = "button" in yU ? yU.button + 1 : 1;
+          JU("Mouse" + qU, oU, UU, yU)
+        }(UU, oU, yU)
+      }
     }
 
-    function bV(VV, XV, PV) {
-      let tV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : fV;
-      return ZV({
-        zoom: VV.zoom,
-        x: VV.x + XV,
-        y: VV.y + PV
-      }, tV)
+    function KU(UU, oU) {
+      var yU = oU.movementX || oU.mozMovementX || 0,
+        qU = oU.movementY || oU.mozMovementY || 0;
+      if (oU.touches && 0 === (yU | qU)) {
+        var RU = function(UU) {
+          pU(UU);
+          for (let oU = 0; oU < UU.changedTouches.length; ++oU)
+            if (UU.changedTouches[oU].identifier == hU) {
+              const yU = UU.changedTouches[oU],
+                qU = [yU.clientX - nU, yU.clientY - TU];
+              return nU = yU.clientX, TU = yU.clientY, qU
+            } return console.error(`Did not find touch id ${hU}`), [0, 0]
+        }(oU);
+        yU = RU[0], qU = RU[1]
+      }
+      UU.HUU.dx += yU, UU.HUU.dy += qU
     }
-  },
-  41524: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => IV
-    });
-    var tV = PV(70),
-      pV = PV(41496),
-      fV = PV(1452);
 
-    function IV(VV) {
-      let {
-        icon: XV
-      } = VV;
-      const PV = (0, tV.useCallback)((VV => {
-        null === VV || void 0 === VV || VV.replaceChildren((0, pV.b)(XV))
-      }), [XV]);
-      return (0, fV.jsx)("span", {
-        className: "SkyblockMapIconSlot",
-        ref: PV
-      })
+    function FU(UU, oU) {
+      aU(UU, oU);
+      var yU = 1;
+      switch (oU.deltaMode) {
+        case 0:
+          yU = 1;
+          break;
+        case 1:
+          yU = 12;
+          break;
+        case 2:
+          yU = UU.element.clientHeight || window.innerHeight
+      }
+      UU.HUU.JRU += (oU.deltaX || 0) * yU, UU.HUU.GRU += (oU.deltaY || 0) * yU, UU.HUU.YRU += (oU.deltaZ || 0) * yU
     }
-  },
-  41496: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => lV,
-      e: () => CV
-    });
-    const tV = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgoAD8h2L8Cqz6T4IxLsVwyZwTb+CYAZ9imCI5Gx+cisEK73/7jYLRFcKtxqcIwzPE+BymgXwAABikVOyJwpyoAAAAAElFTkSuQmCC",
-      pV = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUUlEQVR4nGNgIAP8x4FRwH8w+OqOim+LYyiGSLzQR8G/DipgKgy2Vvqfc+INmEZm4zQRphCniTA3wRXeFseuECQIwlfbmMEYxsfqc2KChyAAANDbei83hMJpAAAAAElFTkSuQmCC",
-      fV = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIAP8x4FRwH8QePfuFQq+dO44hmKwxOMHN1Hw4b3bMRW6unv/zznxBkwjs3GaCFOI00SYm2AKQWysCkGCILxm6TwwhvGx+pyY4CEIAG45h2BiJfmeAAAAAElFTkSuQmCC";
-    var IV = PV(41504);
-    const SV = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIAP8J0bs//M750GCKPg5Qgyh8OT2Vf870vxR8MntqzAVysnL/wcBmCIQAIlhVQjCMIUwPobCjAC7/+XZSSgYJIZVoZGWKlwRiI1NISwosGHSAAAPvV+9cOwRMQAAAABJRU5ErkJggg==";
-    var gV = PV(41508);
-    var jV = PV(41511);
-    var ZV = PV(41516);
-    const cV = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAf0lEQVR4nO3VsQkEIRCG0ek/MbwWbMXk4u1kOBi4bWANhA0U3oM/9zOZCAAAAAAm8lf/Nza+1+NiNym4BKfgEjxOCR6Th7ZPX9rsI2I3Q/AluAnugvOU4Fw8M6vnKnaTgkvwEFyC8/TgtniWZovdpOAS3AR3we2UYAAAAIDYxQ2IeNNWBgNQ/AAAAABJRU5ErkJggg==";
-    PV(70);
-    const bV = PV.p + "static/media/quest_search.b4f00072d5f134fdf189ecb8a48edc99.svg";
-    const kV = PV.p + "static/media/quest_talk.7d2326c7bdb6bc060cc0cde294f4fa89.svg",
-      LV = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAANklEQVR4nGNgIBP8R8NYwX8QuH7nGRwzYFEMVwQzDcSetXgHdsXEKIIrJkYRusn4FVHdRJwAALfWRnO5uwepAAAAAElFTkSuQmCC";
-    var TV = PV(20396),
-      wV = PV(22460),
-      nV = PV(24846),
-      eV = PV(26417),
-      sV = PV(28148);
-    const YV = {
-      ashen_fort: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIAP8R6PR2RCBzRu2/kemQbirvQ/GRlUIwyAFIJyUkIFbobyUHhjjVAiSgCmM1p9HWCFI0YKYD/gVgjDMapAibAphQYENkwYAeH1pEdiBhHAAAAAASUVORK5CYII=",
-      auction: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgoAD8h2K84P+kApf/vw4qEFT8H6SoJsr8/5quIMKKg62VwIrxmfx/apEbWBKkCOQMbArhimB8YhThBUQpIggAQqYxE90Y9BMAAAAASUVORK5CYII=",
-      bank: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgIBP8R8NYwX8w+OoOwbfFcSr+/+ugAhi/X8zz/0gVD1aFCNNui6Ow0RWDBWGmIbPJVwhzFwgjs7G6EwcmDQAAuONyKxIgH/AAAAAASUVORK5CYII=",
-      carrot: TV,
-      castle: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgoAD8R8I4wf+pRW7/n2nrgzEDDsX/YQrxmfr/yIHdYAkQDWNP6uvDUAxXAMIgBSCcm5mJqRAkAVIUbK0ExgQV1kSZgzEuhXDPYMGkAQC0sV3YpEV43gAAAABJRU5ErkJggg==",
-      cinderfall: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATUlEQVR4nGNgoAD8h2K84P//N/5gjE/x/78dLHCFIDYuxWDJxqys/362tjgVwhXBFOJS/P+yCROKImNNbbAYhkJ000AKQRir9TgwaQAA9pxTDDdv+r4AAAAASUVORK5CYII=",
-      combat_1: wV,
-      cow: SV,
-      craft: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAPklEQVR4nGNgIAH8JxIz/L+2JA2Mp6VZYGUzwBSCBPFhBphCYq0GKy7w0kARwCGGIgjHhBTiNxHdLTjECAMAZEReU1MzQpcAAAAASUVORK5CYII=",
-      dungeons: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQUlEQVR4nGNgIBP8R8NYwf++KbPhOKewHKtiuAJ5KT0wBinEphis6L+1AVwhiA0Sw6oQpgiGKVdIjBvBinFg0gAAOOVdfOFyr7kAAAAASUVORK5CYII=",
-      emberwatch: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATElEQVR4nGNgoAD8h2L8Cv6/8f//t4PlPy4N/48c2A2WACm6bMIEZk/q68NQDFYIwyAFIJybmYnbVJCJ+BTBFRIyjSSFcJ8TE0Q4AQDqiVfWwMcDkgAAAABJRU5ErkJggg==",
-      enemy: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAU0lEQVR4nGNgIBP8R8NYwf///W3/n3r4wjEDFsUYikB4s4o2hmKwhDY3L1wRiI1ToQgLK1whiI1TIQjnCYqBMUgRNoVgxSAJmCIQjdfnxAQPXgAAraZYPXKBMfkAAAAASUVORK5CYII=",
-      farm: PV(28163),
-      farming_1: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgoAD8h2K84P+nbP//87SU8Cr+D1J0w1H///9LXjgV/4cpQsbYFIMlPjw+hILxKqyJMv8fbK1EuUKwYhyYNAAAbaVgzAUMTa8AAAAASUVORK5CYII=",
-      fishing: tV,
-      fishing_1: tV,
-      forest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8R8NYwf+c/TZgbN+jA8YMWBRjKAJhg3JlDMUoikAKQFgxWgi7qcQogiuuiTL/H2ythFcRSQrBiolRhBMAAJ9tQRoOB1rEAAAAAElFTkSuQmCC",
-      guardian_gold: pV,
-      guardian_iron: fV,
-      hub: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWElEQVR4nGNgoAL4T5SirGUf/uNTDJa0r78GxjpRK7Aq/v8p2x8s8eHxIThGVwhWdMNR//88LSWwgv+XvLArhJlwcnMXfhNBgjVR5nCFIDY2hXCPYMGkAQDGNGSEX91FFwAAAABJRU5ErkJggg==",
-      island: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgoAD8h2K84L//OlcwxqcYrECvyQKOGXAohkn870pxgLMxFC17FgfGOfut4Ni7Xwe74u60ADDO8rIC03jdCVIEwkT5nBhFOAEAI1k9HXZqyYAAAAAASUVORK5CYII=",
-      melon: nV,
-      mines: eV,
-      mining_1: eV,
-      npc: IV,
-      npc_beaver_lumberjack: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASUlEQVR4nGNgIAP8h2JcfDD4XxQVCMYwBSB2nJsbhmKwhJKyMlwDiI1TYUVyMFgBCIPYeBX+/3zt/6vbJ6moEBljUwhWjAOTBgAZSmJ9XCb2zAAAAABJRU5ErkJggg==",
-      npc_chef: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIBP8R8NYwf+v33/B8f1nH7AqRlEEU3gfi+L/RVGB/y/feQlXAGKDxLAqlJDX//9pfycYg9g4FYIUxLm5gfHJvgz8Cl9vaQFjkEIQxuohHJg0AACncHuimGgHPgAAAABJRU5ErkJggg==",
-      npc_cow: SV,
-      npc_draugr_warper: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAb0lEQVR4nGNgIBIwIrH/41PDCFPU+/IzVlXF4rxgdSwwgUV33oFpXh42MP35yy+sVv///x9is8GxR2D6gpUcRAEjxGYmZF2nvv/BygYBuNUwk0BASoKHIe38M+wKQZLIAMa/iOZGsDuxehtVDWEAAHwCHXf9ctZjAAAAAElFTkSuQmCC",
-      npc_dwarf_blue_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwf//51lRMAMWxf/TM0r+/z/AjoLTM0owFENMeSCBirGY+l+r/SpY8OGmBjBGFkNR6DD9FVwRDIPEyFYIVowDkwYAEBZzAwnUgyIAAAAASUVORK5CYII=",
-      npc_dwarf_braided_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8R8NYwX9deRUUzIBFMYYiXIr/h5rqYMUYCr9+/wUWjLE2AGNkMRSF6Q6mcEUwDBLDUIiuCNlkDA/hwKQBAPnYUUW1+JaKAAAAAElFTkSuQmCC",
-      npc_dwarf_child: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATklEQVR4nGNgIBP8R8NYwX8lZeX/6hoaYAxiY1P8f1trHlbMgKb4/5qGDKwYQ+HX77/+q0jKwxWA2CAxDIVEW32gqwRDEUgMq4dwYNIAAP19arcJQ+nsAAAAAElFTkSuQmCC",
-      npc_dwarf_forked_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwX91DQ0UzIBFMVhick4EXBGMja74f1tKAFaMofDr91//VSTlwSaBMIgNEsOqEN2NWBWCTFFSVkbBIDGsHsKBSQMAnGRas5Ev2yIAAAAASUVORK5CYII=",
-      npc_dwarf_ginger_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgIBP8R8NYwf//B9hRMAMWxf//n2f9//+BBCo+z4qh+P/dFd0YGKvCr99//WfQ8/z/dNMUMAaxwWLoCt/umPn/ZaMLCgaJYSgEmfK4wgEFg03G5iEcmDQAAGl2d4woNRHRAAAAAElFTkSuQmCC",
-      npc_dwarf_grey_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQklEQVR4nGNgIBP8R8NYwX8vUxsUzIBFMYYiXIr/O+mbYcUYCr9+//VfRVIebhKIDRLDUJiSkoIVk60QrBgHJg0AAIrsWQuZyZ2qAAAAAElFTkSuQmCC",
-      npc_dwarf_hair_buns: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVklEQVR4nGNgIBP8R8NYwX8tRXkUzIBF8X81OZn/ilKSYBqZzYCmGCw4JTsarhDGxlD49fsvsOC8omQwRhZDUbisLBOuCIZBYhgK0RUhm4zhIRyYNAAAK2NaB/Me8/sAAAAASUVORK5CYII=",
-      npc_dwarf_purple_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgIBP8R8NYwX8bw8D/LqYRYAxiY1P8/+TEQqyYAU3x/z2tWVgxhsKv33+BBZFNgomhKIS5DR2TrRCsGAcmDQAAxtNi2UvD/ZAAAAAASUVORK5CYII=",
-      npc_dwarf_red_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXUlEQVR4nGNgIBP8R8NYwf//DyT+/3cqhOAHElgV/y8urv///zwrCi4ursdQDJEEmYiMz7NiKpxiZvXfUEnr/7npBWAMYoPEsCqEKQLhDdUR/5uNTchXCFaMA5MGAHoVbT+3iic1AAAAAElFTkSuQmCC",
-      npc_dwarf_short_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATklEQVR4nGNgIBP8R8NYwX91DQ0UzIBF8f9trXlYMQOa4v9rGjKwYgyFX7//AgsimwQTQ1F4oKsEw40gMQyFIFOUlJVRMDY3ghXjwKQBAAoPYHs6ybo9AAAAAElFTkSuQmCC",
-      npc_farmer_gill: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWUlEQVR4nGNgIBP8R8NYwf+bW0v+b53gD8cMOBT/X2cfgYIZsChEMQmfqf/PXrr1X0Je///rLS1gDGKDxLAq/LS/E67wZF/G/2XrdmFXCFOETyFYMQ5MGgAAx9NujhmsqqEAAAAASUVORK5CYII=",
-      npc_fire_mage: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwf8jtqZwvNJMH6tiFEX4FP//v5EDK8ZQ+PX7r/8WQuz/1+YFgjGIDRLDULi9LAKuCIZBYhgKJ+nJYcVYPYQDkwYAY/ZlGR1JAIkAAAAASUVORK5CYII=",
-      npc_forge_mother: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8x4FRwP+vzy+AJSKd7MEYWQxF4avbJ8EYphDGx1D49fsvTBOhYigKfS0s/l9dPAsFg8SwKpyYkAVXBGLjVPj/POv//x+0Ifg8K1aFYMXEBA9BAACWKnGnkFHGrQAAAABJRU5ErkJggg==",
-      npc_goblin_goggles: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR4nGNkQAX/0fiMGAyQIhMPGxRVZ3YcgathwqUIBKBi/2Gq//tMzWDw4HBkwAZ2/NjPsCV7Btzq/1+//2LQ1dFkSMgoBQssmNHNcPnKdQZuTjawgXCFTd0zsJpYV5oBVsgCEzj+7wRWhTAA8wwcPNt2A4zRAUrw4DAMWQ1hAADlHCXxWLGl2AAAAABJRU5ErkJggg==",
-      npc_goblin_mad_scientist: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAV0lEQVR4nGNgIBP8R8NYwX/PzoT/qpZGYAxiY1P8//8DCayYAU3x/7OXboEFkRXAxFAUfv3+67+SsvL//+dZwRjEBolhKIQpQMcYCkGOx4axeggHJg0AAFKzbFf/ov6kAAAAAElFTkSuQmCC",
-      npc_gold_guardian: pV,
-      npc_gold_watermelon_stag: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWElEQVR4nGNgIAP8R6KR2Sjg/5sH4f9hNDKbAZ9ifIoYQIKfV6nAFSKxURVt8jH7f1+R9//ZVH8wBrFBYuiKwZIgiS27w8AYxAaJ4TQVWSEuN4IVo2HSAQCFHFiN1+WGFAAAAABJRU5ErkJggg==",
-      npc_head_8_0: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAdElEQVR4nGNgIBIwIrH/41PDCFO06sIzMMNbQ5Jh643ncFVhBlJgdXCFSnJqDBJiMgwvXj1BMe7eo1tghSzIgrPqMlAU+eXUwNlMyBINs7gYZJTkwBjERgYoCud0iGBlYygEgStrdoAxVq/DPIQhi6mGMAAAMzccpadovTMAAAAASUVORK5CYII=",
-      npc_human_archer: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAc0lEQVR4nGNkQID/DNgBI5wAKTqwtAOrKofoCrA6FmTBvinLUBQV5UTB2SgKf//5i8N2BoTVX7//YuC2VmfwZOYCC2z/+43h69GbDNycbGB1cIWHXBywmmS35wBYIRNOu9AA3I1ffnzFqxBmNdh6ItQQBgAsaRzpv2C9aQAAAABJRU5ErkJggg==",
-      npc_human_desert_guard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAfklEQVR4nGNkQID/DNgBI5wAKfpxdztWVRzKnmB1LDCBdReZGUSEhVAUvXn7Ds6GKwSB23MnoigUDIiFs5lgDH9PB4Zll+7DJUBskBiKQ0FunBoXy/D9xw8UEzk5OBiyFy1GdSPHpTMM+rw8KApvfv6CaTUhALMabD0RaggDACCpH2oXfV//AAAAAElFTkSuQmCC",
-      npc_human_sentry: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYUlEQVR4nGNgIBIwIrH/41PDCFOkqamJVdX169fB6liQBXNMTVAUTTl9BkPj/6/ff4Gs/j81LhaMkcVQrO4JC2Xg5OBA0f39xw+GklWrUa2edvYcTh+DABNeWSRAdPAQDQAzViKkGPwLjwAAAABJRU5ErkJggg==",
-      npc_iron_guardian: fV,
-      npc_jackal_priest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAdklEQVR4nGNgQID/UIyVzwQT1NTUZBAWFoYrALFBYjDFjDCF/zdyMGADjP4/wBQLTODVVXkGh8UwCyDgQOw/BgaGmyhWg8GZcxexsjEUmhjpM3z79g2MQWxkALcaBP79/cvAwc4OZyO8gGYiPoDQghqGuNQQBgAoCCX1U3QMRQAAAABJRU5ErkJggg==",
-      npc_minotaur: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAaklEQVR4nGNgIAP8R6KR2Sjg/9fnF8AKMgJ8wBhZDEXhq9snwRimEMbHUPj1+6//DBYBCBMtAiBi6ApBkhMTsv5fXTwLjEHsODc37Ar/n2eFKwSxcSp8sGHO//8ftMEYxMamEKwYByYNAABmXHNFjN9ucgAAAABJRU5ErkJggg==",
-      npc_minotaur_elder: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAg0lEQVR4nGNgIBIwIrH/41PDBFP09fkFMKMuJxWMQQAq9h9ZIcPXLz8ZXt0+CTcGxAaJwQBcIbeMIYOYqjlcAsQGiaG78X9ZajxDvJ01iuMWHjrK0DV7IVgd3EQQ2LMX4k50NgiwIHPy8mczMCiqgdlaOrcYyqdFYVgN9x0WgKyGMAAArq0oYNR0jFIAAAAASUVORK5CYII=",
-      npc_minotaur_warrior: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAjUlEQVR4nGNkQAX/0fiMGAyQooWVjiiq4tv3o6th+P/q9sn//z9oo+BXt0/+h9nCgmLE/VuoFvMgmHCF3DKGDIycvxmq3XzA/G137jHwcediKuwLDme4ungWXCKKgYFh3fLtDAcvQ/hMyDbt2XsBKxtF4Y8/vxn8A4wYuHmZwBjEBolhDR5Un2BVQxgAAJW+Nj/Gsfy4AAAAAElFTkSuQmCC",
-      npc_monster_hunter_lorenzo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIAP8x4FRwH9NLa3/ru5eYBoZM6AphkvsrU0BY5wKv37/9d/awAauEMQGiWEoPNmaDVcEw7PigjAVIlsHw3gVIrsRm0KwYmKChyAAAIfVZAdaM2LxAAAAAElFTkSuQmCC",
-      npc_npc_pig_head: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8h2JcfDD4/3Lyjv9fe3bCJMHsl5N3YCj+/3/HfQjecAWOX2JVuOHKfwZ1U7giEBunQpB1yBinwkJta7giEBurwrOXbv3/+v0XCgaJYfU5DkwaAADzDIUDTIstKgAAAABJRU5ErkJggg==",
-      npc_painter_spencer: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR42mNgIBIwovH/45JHVvj/XZc7w+/vfxme3GViYGBgYDBetAuuBqbw/+MKB6xWynYcYGBgYGCEK/z6/ReDsoYpg5OsMAMDAwPDvsdvGe7eOM3AzcmGqjDFyZPh26+fKKZ9+/mDYcPpYwwMDAyMTMT6Gq4Q3TR8wfOfyCDEDwAFFSX0ZxYXtAAAAABJRU5ErkJggg==",
-      npc_pig: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAARklEQVR4nGNgIAP8x4FRwP/3x87A8ds9R+CYAU0xiiQMP1y0FlOhu7YJhkKQGFYTQSYgY5xWg0yAKYKxyXYjWDExwUMQAABoKIoUBfmEPAAAAABJRU5ErkJggg==",
-      npc_pig_napoleon: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgoAD8h2K84L++ofF/V3dvvIr/gxRtszH9//X7LzCbAYvi///Ps/6Xk5dHwSAxdMX//2+48p9B3RRMw9gvJ+/ArvBrz04UjFNhobY1XBGIjU0hWDEOTBoAAIrnYG/Xae9eAAAAAElFTkSuQmCC",
-      npc_pig_worker: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgIAP8R8NYwf/YhDQ4dnb1xKnhP0gSHesbGmMo/v9/w5X/DOqmYBrGfjl5B3aFhdrW/7/27ARjEBunQpAEOsZQGGLn+L8oKvD/1++/wBjEBolh9RAOTBoAAGcEbivle0KRAAAAAElFTkSuQmCC",
-      npc_piggy_banker: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXElEQVR4nGNgIBP8R8NYwX9Xd+//2jq6cMyAQ/F/OXn5//8fSPz/f54VzGbAohAsgQ2jK/7/f8OV/wzqpmAaxn45eQd2hV97dqJgnAoLta3hikBsbArBinFg0gAAgophxWZsQvAAAAAASUVORK5CYII=",
-      npc_portal_mage: gV,
-      npc_rabbit_aristocrat: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8h2JcfDD4P3fB+v/3csphkmB2S/tUDMX/+yYuIE7h3AXrwYqRMU4TlZSV4YpAbJwKYe4EYRC7prYLU6GLocX/ODe3/1+//wJjEBskhtXnODBpAAD3lm2BX81XrwAAAABJRU5ErkJggg==",
-      npc_smuglyn: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAASklEQVR42mNgIAP8x4FRFWlqamLF6IrBgj1hoSgYq8Kv33/9txBi/z81LhaMQWyQGIbC5VmZcEUwDBLDUIiuCIRB1pOtkOjgIQgAhutlSTAZTWcAAAAASUVORK5CYII=",
-      npc_tentacle_boy: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAiElEQVR4nGNkQID/DNgBI5wAKXJw8Wb48vkjhqozJ4+A1bHABKI0arEad+akBdzY/ybmNgw/f/3CqpCdjQ1sKthEM4scHM5DsZ7hf23T3v9fv//6z8srAmaj80FqmGC6JMSkUExB54Ot1ubgYSgoXQkWuHXrKpiG8UFyMAA3HkbjEIMoRqMxxABOskezGUlSqQAAAABJRU5ErkJggg==",
-      npc_tentacle_girl: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR4nGNgwA3+QzEYMOGQ/H9viS7Dp4N+MDEGFmRFO8PqGYTFRBjevnrDwMCwjuHN4/twSRZsikD07U1BUKnLKArBQExYAIxh7OvX78DlUNzoMbEWKxtDYb11MFY2htXPPr5nOH7mApiW4hdECxAkX/fbJIGDYqV3MYwND0eiAQAf4TQGGrZ+tQAAAABJRU5ErkJggg==",
-      npc_tentacle_guy: jV,
-      npc_tentacle_guy_fisherman: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIBP8R8NYwX9XD7//JuY2cMyARTFcUtfQDIxxKf4fHFaFgRPjWzAVVpXP/K+krAymYWycCrMzeuEKQWycCmE0jI1NIVgxEo3MJg0AAIJsWIj/ilEbAAAAAElFTkSuQmCC",
-      npc_wolf_in_suit: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgIAP8h2JcfDD47+0X/N/a1gEmCWY7u3piKAYrRMfOuBQqKSvDFYHYOBV+/f4LbCUIg9g4FYIUgEwCYbxu/P/5GtxEEBubQrBiHJg0AAB07Vx5G7sqWQAAAABJRU5ErkJggg==",
-      npc_wolf_security: ZV,
-      player: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQElEQVR4nGNgoAD8h2K84D8M4FP8/9HLz3CFIDYuxUQpBEugK8SmGCy4cttpmASYjVUhkiJ8YhAJbO7GGT64AACb2mXTEt92cwAAAABJRU5ErkJggg==",
-      portal: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAU0lEQVR4nGNgIAP8x4FRwP9YmzYwtlOJAWMYG10xWOL7zz9wfPLcDdwKQZL901eAMUixrowDpkKQbphJMFPxKoSZCMI4FYIkQBiZjdXnxAQPQQAAOtFywhRvXJwAAAAASUVORK5CYII=",
-      portal_orange: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgIAP8x4FRwP9YmzYwtlOJAWMYG10xWOLzJAs4/tSkglshSPJjldT/D4UCYMW6Mg6YCkG6YSbBTMWrEGQiDONUCJIAYWQ2Vp8TEzwEAQAA6GVEbqZ9DwAAAABJRU5ErkJggg==",
-      quest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAMElEQVR4nGNgoAD8h2K84P//Xwf+/35tSFDxf+or/P3a8P/nVSrEuZMoRVQ3EScAAIINMAfVJxmxAAAAAElFTkSuQmCC",
-      quest_search: bV,
-      quest_talk: kV,
-      scorched_flats: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUUlEQVR4nGNgIBP8R8NYwf8HT+6jYAYsisES/vIicEUg9t4TuzAUY5gGUoRNIVwxSBJGY1W0wF0LjKuMFcAYxsewGiYJchtMAzaFYMU4MGkAADMzb36mUd86AAAAAElFTkSuQmCC",
-      scorp_pit: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgoAD8R8I4wf//l6rA+MUCG5yK/z/T1kc27T8uxeiCWBXCrUQ2cUOCHHYTQRIgU2BuxKYQxUSYApwmIgmi08QDAPP+Ttl2n8EbAAAAAElFTkSuQmCC",
-      shooting_gallery: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8x4IxwP9n2vpw/P+SFxijK4ZIIoGaKHP8CkE0WNH///83q2jjVwhj41WIDLAphCsGScIwLl+DFRMKGoIAAPFdcuGHeG5wAAAAAElFTkSuQmCC",
-      smelt: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgIBH8J4DB4P+8efPwYgaoYjCnoKAAK56HTSG6lXgV/n5t+P9zhQphhSBFeBUS4xmwYmKChygAADFjjqm4UTd5AAAAAElFTkSuQmCC",
-      talk: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAANElEQVR4nGNgIBH8x4Ph4D8+wICkGC6Ai2Yg2cRdx67hxBjuhGnA5xkUk3FJYphKSBFBAACXuoGa4rCq3AAAAABJRU5ErkJggg==",
-      tower_of_doom: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAPUlEQVR4nGNgIAP8J0bsf1VBG0gQBduaucHYmAr/X/L6/9/aAKdCBpjiqKAkMMaliPoKwYrQFeJUjAOTBgBhWEzjnMiaVwAAAABJRU5ErkJggg==",
-      unknown: LV,
-      watermelon: sV
+
+    function eU(UU, oU) {
+      if (!UU.AUU) return oU.preventDefault(), !1
+    }
+    var lU = {
+      AltLeft: "altKey",
+      AltRight: "altKey",
+      ControlLeft: "ctrlKey",
+      ControlRight: "ctrlKey",
+      ShiftLeft: "shiftKey",
+      ShiftRight: "shiftKey",
+      MetaLeft: "metaKey",
+      MetaRight: "metaKey"
     };
 
-    function UV(VV, XV) {
-      const PV = document.createElement("img");
-      return PV.className = XV, PV.src = VV, PV.alt = "", PV.draggable = !1, PV
+    function sU(UU, oU) {
+      return !!UU[lU[oU]] || ("AltRight" === oU || "ControlLeft" === oU) && "function" === typeof UU.getModifierState && !0 === UU.getModifierState("AltGraph")
     }
 
-    function CV(VV) {
-      return Object.hasOwn(YV, VV) || VV.startsWith("npc_")
+    function rU(UU, oU) {
+      for (var yU in UU._modifiersHeldThroughBlur = {}, lU) UU._keyStates[yU] && (UU._modifiersHeldThroughBlur[yU] = !0);
+      oU && oU.isTrusted && function() {
+        try {
+          return window.self !== window.top
+        } catch (UU) {
+          return !0
+        }
+      }() && (clearTimeout(UU._blurRelease), UU._blurRelease = setTimeout((function() {
+        if (!document.hasFocus())
+          for (var oU in UU._modifiersHeldThroughBlur = {}, UU._keyStates) UU._keyStates[oU] && !/^Mouse\d/.test(oU) && OU(UU, oU)
+      }), 0))
     }
 
-    function lV(VV) {
-      var XV;
-      const PV = null !== (XV = YV[VV]) && void 0 !== XV ? XV : VV.startsWith("npc_") ? IV : LV;
-      if ("portal" !== VV) return UV(PV, "SkyblockMapIcon");
-      const tV = document.createElement("span");
-      tV.className = "SkyblockMapIcon Portal";
-      const pV = document.createElement("span");
-      return pV.className = "SkyblockMapIconTint", pV.style.maskImage = pV.style.webkitMaskImage = `url("${cV}")`, tV.append(UV(PV, "SkyblockMapIconLayer"), pV, UV(cV, "SkyblockMapIconLayer SkyblockMapIconShade")), tV
+    function aU(UU, oU) {
+      var yU = UU._modifiersHeldThroughBlur;
+      if (yU && oU.isTrusted && document.hasFocus())
+        for (var qU in yU) delete yU[qU], UU._keyStates[qU] && qU !== oU.code && (sU(oU, qU) || OU(UU, qU))
+    }
+
+    function OU(UU, oU) {
+      const yU = {
+          code: oU,
+          preventDefault: () => {},
+          stopPropagation: () => {}
+        },
+        qU = RU;
+      RU = yU;
+      try {
+        JU(oU, !1, UU, yU)
+      } finally {
+        RU = qU
+      }
+    }
+
+    function JU(UU, oU, yU, qU) {
+      var RU = yU._keyBindmap[UU];
+      RU && (GU(yU._keyStates[UU], oU) && (yU._keyStates[UU] = oU, RU.forEach((UU => {
+        (!yU.filterEvents || yU.filterEvents(qU, UU)) && function(UU, oU, yU, qU) {
+          var RU = oU ? yU.pressCount : yU.releaseCount;
+          RU[UU] = (RU[UU] || 0) + 1;
+          var DU = yU._bindPressCount[UU] || 0;
+          (DU += oU ? 1 : -1) < 0 && (DU = 0);
+          yU._bindPressCount[UU] = DU;
+          var VU = yU.state[UU];
+          if (GU(VU, DU)) {
+            yU.state[UU] = DU > 0;
+            var kU = oU ? yU.down : yU.up;
+            yU.disabled || kU.emit(UU, qU)
+          }
+        }(UU, oU, yU, qU)
+      }))), "button" in qU || (yU.QUU && !qU.defaultPrevented && qU.preventDefault(), yU.stopPropagation && qU.stopPropagation()))
+    }
+
+    function GU(UU, oU) {
+      return UU ? !oU : oU
     }
   },
-  41639: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => fV
+  42735: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => qU
     });
-    var tV = PV(4349),
-      pV = PV(1338);
+    class qU {
+      constructor() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+          oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 10;
+        this.v_ = !1, this.L_ = !1, this.yw = 30, this.J_ = 0, this.B_ = 100, this.Cw = !1, this.fullscreen = !1, this.YF = function(UU) {}, this.j_ = function(UU, oU, yU) {}, this.tT = function() {}, this.mF = function() {}, this.S_ = function() {}, this.onFullscreenChanged = function() {}, this.onPointerLockError = function(UU) {}, this._data = new RU(oU),
+          function(UU) {
+            if ("loading" === document.readyState) {
+              var oU = () => {
+                document.removeEventListener("readystatechange", oU), UU()
+              };
+              document.addEventListener("readystatechange", oU)
+            } else setTimeout(UU, 0)
+          }((() => {
+            ! function(UU) {
+              var oU = UU._data,
+                yU = oU.nowObject.now();
+              oU.lastTickStarted = yU, oU.lastFrameStarted = yU, oU.lastRenderStarted = yU, oU.frameCB = () => function(UU) {
+                var oU = UU._data;
+                requestAnimationFrame(oU.frameCB), kU(UU);
+                var yU = oU.nowObject.now(),
+                  qU = yU - oU.lastFrameStarted;
+                if (oU.lastFrameStarted = yU, UU.J_ > 0) {
+                  oU.renderAccum += qU;
+                  var RU = 1e3 / UU.J_;
+                  if (oU.renderAccum < RU) return;
+                  oU.renderAccum -= RU, oU.renderAccum > RU && (oU.renderAccum = RU)
+                }
+                var DU = yU - oU.lastRenderStarted;
+                oU.lastRenderStarted = yU;
+                var VU = 1e3 / UU.yw,
+                  MU = (yU - oU.lastTickStarted) / VU;
+                MU < 0 && (MU = 0);
+                UU.j_(DU, MU, VU), setTimeout(kU, 0, UU, !0)
+              }(UU), oU.intervalCB = () => kU(UU), requestAnimationFrame(oU.frameCB), oU.pollTime > 0 && (oU.intervalID = setInterval(oU.intervalCB, Math.max(oU.pollTime, 1e3 / UU.yw / 2)))
+            }(this),
+            function(UU, oU) {
+              if (!oU) return;
+              var yU = !1,
+                qU = !1,
+                RU = UU => {
+                  if (!!UU !== (yU = oU === document.pointerLockElement))
+                    if (UU) {
+                      var qU = oU.requestPointerLock();
+                      qU && qU.catch && qU.catch((UU => {}))
+                    } else document.exitPointerLock()
+                },
+                DU = UU => {
+                  !!UU !== (qU = oU === document.fullscreenElement) && (UU ? oU.requestFullscreen ? oU.requestFullscreen() : oU.webkitRequestFullscreen && oU.webkitRequestFullscreen() : document.exitFullscreen ? document.exitFullscreen() : document.webkitExitFullscreen && document.webkitExitFullscreen())
+                };
+              document.addEventListener("pointerlockchange", (qU => {
+                yU = oU === document.pointerLockElement, UU.S_(yU)
+              })), document.addEventListener("fullscreenchange", (yU => {
+                qU = oU === document.fullscreenElement, UU.onFullscreenChanged(qU)
+              })), document.addEventListener("pointerlockerror", (qU => {
+                yU = oU === document.pointerLockElement, UU.onPointerLockError(qU)
+              })), Object.defineProperty(UU, "Cw", {
+                get: () => yU,
+                set: RU
+              }), Object.defineProperty(UU, "fullscreen", {
+                get: () => qU,
+                set: DU
+              }), oU.addEventListener("click", (oU => {
+                UU.v_ && RU(!0), UU.L_ && DU(!0)
+              }));
+              var VU = () => UU.mF();
+              if (window.ResizeObserver) {
+                new ResizeObserver(VU).observe(oU)
+              } else window.addEventListener("resize", VU)
+            }(this, UU), this.tT()
+          }))
+      }
+    }
 
-    function fV(VV, XV, PV) {
-      const {
-        t: fV
-      } = (0, pV.F)();
-      (0, tV.b)(15e3, PV);
-      const IV = Math.ceil((XV - Date.now()) / 6e4);
-      return IV <= 0 ? fV(VV.rotatesSoon) : IV < 60 ? fV(VV.rotatesMinutes, {
-        minutes: String(IV)
-      }) : fV(VV.rotatesHours, {
-        hours: String(Math.floor(IV / 60)),
-        minutes: String(IV % 60)
+    function RU() {
+      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 10;
+      this.nowObject = performance || Date, this.pollTime = UU, this.renderAccum = 0, this.lastTickStarted = 0, this.lastFrameStarted = 0, this.lastRenderStarted = 0, this.avgTickTime = 2, this.frameCB = null, this.intervalCB = null, this.intervalID = -1
+    }
+    var DU = 3,
+      VU = 20;
+
+    function kU(UU) {
+      for (var oU = UU._data, yU = 1e3 / UU.yw, qU = oU.nowObject.now() + VU, RU = 0; oU.nowObject.now() >= oU.lastTickStarted + yU && oU.nowObject.now() < qU && ++RU <= DU;) UU.YF(yU), oU.lastTickStarted += yU;
+      var kU = 5 * (yU + 5),
+        MU = oU.nowObject.now();
+      if (MU - oU.lastTickStarted > kU)
+        for (; MU >= oU.lastTickStarted + yU;) oU.lastTickStarted += yU
+    }
+  },
+  41985: (UU, oU, yU) => {
+    function qU(UU, oU, yU, qU, RU) {
+      var DU = {};
+      return Object.keys(qU).forEach((function(UU) {
+        DU[UU] = qU[UU]
+      })), DU.enumerable = !!DU.enumerable, DU.configurable = !!DU.configurable, ("value" in DU || DU.initializer) && (DU.writable = !0), DU = yU.slice().reverse().reduce((function(yU, qU) {
+        return qU(UU, oU, yU) || yU
+      }), DU), RU && void 0 !== DU.initializer && (DU.value = DU.initializer ? DU.initializer.call(RU) : void 0, DU.initializer = void 0), void 0 === DU.initializer && (Object.defineProperty(UU, oU, DU), DU = null), DU
+    }
+    yU.d(oU, {
+      b: () => qU
+    })
+  },
+  41977: (UU, oU, yU) => {
+    function qU(UU, oU, yU, qU) {
+      yU && Object.defineProperty(UU, oU, {
+        enumerable: yU.enumerable,
+        configurable: yU.configurable,
+        writable: yU.writable,
+        value: yU.initializer ? yU.initializer.call(qU) : void 0
       })
     }
+    yU.d(oU, {
+      d: () => qU
+    })
   },
-  41641: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => pV
+  41678: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => DU
     });
-    var tV = PV(39215);
-
-    function pV(VV, XV) {
-      VV.playSound(XV, (0, tV.g)("rpgHandleSmallLeather"), 1, 1), VV.playSound(XV, "chestOpen", .6, 1)
+    var qU = yU(41680);
+    const RU = (UU, oU, yU) => UU ? UU.getClassName && "Mesh" === UU.getClassName() ? null : !UU.getClassName || "SubMesh" !== UU.getClassName() && "PhysicsBody" !== UU.getClassName() ? UU.clone ? UU.clone() : Array.isArray(UU) ? UU.slice() : yU && "object" === typeof UU ? {
+      ...UU
+    } : null : UU.clone(oU) : null;
+    class DU {
+      static DeepCopy(UU, oU, yU, DU) {
+        let VU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const kU = function(UU) {
+          const oU = [];
+          do {
+            const yU = Object.getOwnPropertyNames(UU);
+            for (const UU of yU) - 1 === oU.indexOf(UU) && oU.push(UU)
+          } while (UU = Object.getPrototypeOf(UU));
+          return oU
+        }(UU);
+        for (const ZU of kU) {
+          if ("_" === ZU[0] && (!DU || -1 === DU.indexOf(ZU))) continue;
+          if (ZU.endsWith("Observable")) continue;
+          if (yU && -1 !== yU.indexOf(ZU)) continue;
+          const kU = UU[ZU],
+            nU = typeof kU;
+          if ("function" !== nU) try {
+            if ("object" === nU)
+              if (kU instanceof Uint8Array) oU[ZU] = Uint8Array.from(kU);
+              else if (kU instanceof Array) {
+              if (oU[ZU] = [], kU.length > 0)
+                if ("object" == typeof kU[0])
+                  for (let UU = 0; UU < kU.length; UU++) {
+                    const yU = RU(kU[UU], oU, VU); - 1 === oU[ZU].indexOf(yU) && oU[ZU].push(yU)
+                  } else oU[ZU] = kU.slice(0)
+            } else oU[ZU] = RU(kU, oU, VU);
+            else oU[ZU] = kU
+          } catch (MU) {
+            qU.d.Warn(MU.message)
+          }
+        }
+      }
     }
   },
-  41617: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => SV
+  41710: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => RU,
+      e: () => DU,
+      h: () => VU,
+      i: () => kU
     });
-    var tV = PV(70),
-      pV = PV(41625);
-    const fV = 4,
-      IV = .0015;
-
-    function SV(VV, XV, PV, SV) {
-      const [gV, jV] = (0, tV.useState)(pV.d);
-      (0, tV.useEffect)((() => {
-        jV(pV.d)
-      }), [PV]), (0, tV.useEffect)((() => {
-        const PV = VV.current;
-        if (!XV || !PV) return;
-        const tV = () => (0, pV.h)(PV.clientWidth, PV.clientHeight, SV),
-          gV = VV => {
-            const XV = PV.getBoundingClientRect();
-            return {
-              x: (VV.clientX - XV.left) / XV.width,
-              y: (VV.clientY - XV.top) / XV.height
-            }
-          },
-          ZV = new Map;
-        let cV = {
-            x: 0,
-            y: 0
-          },
-          bV = !1,
-          kV = 0;
-        const LV = VV => {
-            VV.preventDefault();
-            const XV = VV.deltaMode === WheelEvent.DOM_DELTA_LINE ? 16 * VV.deltaY : VV.deltaY,
-              PV = gV(VV);
-            jV((VV => (0, pV.m)(VV, Math.exp(-XV * IV), PV.x, PV.y, tV())))
-          },
-          TV = VV => {
-            "mouse" === VV.pointerType && 0 !== VV.button || (ZV.set(VV.pointerId, gV(VV)), 1 === ZV.size && (cV = {
-              x: VV.clientX,
-              y: VV.clientY
-            }, bV = !1), kV = 0)
-          },
-          wV = VV => {
-            const XV = ZV.get(VV.pointerId);
-            if (!XV) return;
-            const IV = gV(VV);
-            if (ZV.set(VV.pointerId, IV), 2 === ZV.size) {
-              const [VV, XV] = [...ZV.values()], PV = Math.hypot(VV.x - XV.x, VV.y - XV.y);
-              if (kV > 0) {
-                const fV = PV / kV;
-                jV((PV => (0, pV.m)(PV, fV, (VV.x + XV.x) / 2, (VV.y + XV.y) / 2, tV())))
+    var qU = yU(40088);
+    class RU {
+      constructor(UU, oU, yU) {
+        this.gradient = UU, this.color1 = oU, this.color2 = yU
+      }
+      getColorToRef(UU) {
+        this.color2 ? qU.e.LerpToRef(this.color1, this.color2, Math.random(), UU) : UU.Av(this.color1)
+      }
+    }
+    class DU {
+      constructor(UU, oU) {
+        this.gradient = UU, this.color = oU
+      }
+    }
+    class VU {
+      constructor(UU, oU, yU) {
+        this.gradient = UU, this.factor1 = oU, this.factor2 = yU
+      }
+      getFactor() {
+        return void 0 === this.factor2 || this.factor2 === this.factor1 ? this.factor1 : this.factor1 + (this.factor2 - this.factor1) * Math.random()
+      }
+    }
+    class kU {
+      static GetCurrentGradient(UU, oU, yU) {
+        if (oU[0].gradient > UU) return void yU(oU[0], oU[0], 1);
+        for (let RU = 0; RU < oU.length - 1; RU++) {
+          const qU = oU[RU],
+            DU = oU[RU + 1];
+          if (UU >= qU.gradient && UU <= DU.gradient) {
+            return void yU(qU, DU, (UU - qU.gradient) / (DU.gradient - qU.gradient))
+          }
+        }
+        const qU = oU.length - 1;
+        yU(oU[qU], oU[qU], 1)
+      }
+    }
+  },
+  41680: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => qU
+    });
+    class qU {
+      static _CheckLimit(UU, oU) {
+        let yU = qU._LogLimitOutputs[UU];
+        return yU ? yU.current++ : (yU = {
+          limit: oU,
+          current: 1
+        }, qU._LogLimitOutputs[UU] = yU), yU.current <= yU.limit
+      }
+      static _GenerateLimitMessage(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const yU = qU._LogLimitOutputs[UU];
+        if (!yU || !qU.MessageLimitReached) return;
+        const RU = this._Levels[oU];
+        yU.current === yU.limit && qU[RU.name](qU.MessageLimitReached.replace(/%LIMIT%/g, "" + yU.limit).replace(/%TYPE%/g, RU.name ?? ""))
+      }
+      static _AddLogEntry(UU) {
+        qU._LogCache = UU + qU._LogCache, qU.OnNewCacheEntry && qU.OnNewCacheEntry(UU)
+      }
+      static _FormatMessage(UU) {
+        const oU = UU => UU < 10 ? "0" + UU : "" + UU,
+          yU = new Date;
+        return "[" + oU(yU.getHours()) + ":" + oU(yU.getMinutes()) + ":" + oU(yU.getSeconds()) + "]: " + UU
+      }
+      static _LogDisabled(UU, oU) {}
+      static _LogEnabled() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          oU = arguments.length > 1 ? arguments[1] : void 0,
+          yU = arguments.length > 2 ? arguments[2] : void 0;
+        const RU = Array.isArray(oU) ? oU[0] : oU;
+        if (void 0 !== yU && !qU._CheckLimit(RU, yU)) return;
+        const DU = qU._FormatMessage(RU),
+          VU = this._Levels[UU],
+          kU = Array.isArray(oU) ? oU.slice(1) : [];
+        VU.logFunc && VU.logFunc("BJS - " + DU, ...kU);
+        const MU = `<div style='color:${VU.color}'>${DU}</div><br>`;
+        qU._AddLogEntry(MU), qU._GenerateLimitMessage(RU, UU)
+      }
+      static get LogCache() {
+        return qU._LogCache
+      }
+      static ClearLogCache() {
+        qU._LogCache = "", qU._LogLimitOutputs = {}, qU.errorsCount = 0
+      }
+      static set LogLevels(UU) {
+        qU.Log = qU._LogDisabled, qU.Warn = qU._LogDisabled, qU.Error = qU._LogDisabled;
+        const oU = [qU.MessageLogLevel, qU.WarningLogLevel, qU.ErrorLogLevel];
+        for (const yU of oU)
+          if ((UU & yU) === yU) {
+            const UU = this._Levels[yU];
+            qU[UU.name] = qU._LogEnabled.bind(qU, yU)
+          }
+      }
+    }
+    qU.NoneLogLevel = 0, qU.MessageLogLevel = 1, qU.WarningLogLevel = 2, qU.ErrorLogLevel = 4, qU.AllLogLevel = 7, qU.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", qU._LogCache = "", qU._LogLimitOutputs = {}, qU._Levels = [{}, {
+      color: "white",
+      logFunc: console.log,
+      name: "Log"
+    }, {
+      color: "orange",
+      logFunc: console.warn,
+      name: "Warn"
+    }, {}, {
+      color: "red",
+      logFunc: console.error,
+      name: "Error"
+    }], qU.errorsCount = 0, qU.Log = qU._LogEnabled.bind(qU, qU.MessageLogLevel), qU.Warn = qU._LogEnabled.bind(qU, qU.WarningLogLevel), qU.Error = qU._LogEnabled.bind(qU, qU.ErrorLogLevel)
+  },
+  41715: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => VU
+    });
+    var qU = yU(39975),
+      RU = yU(40012),
+      DU = yU(41678);
+    class VU {
+      constructor() {
+        this.direction1 = new qU.q(0, 1, 0), this.direction2 = new qU.q(0, 1, 0), this.minEmitBox = new qU.q(-.5, -.5, -.5), this.maxEmitBox = new qU.q(.5, .5, .5)
+      }
+      startDirectionFunction(UU, oU, yU, DU) {
+        const VU = (0, RU.RandomRange)(this.direction1.x, this.direction2.x),
+          kU = (0, RU.RandomRange)(this.direction1.y, this.direction2.y),
+          MU = (0, RU.RandomRange)(this.direction1.z, this.direction2.z);
+        if (DU) return oU.x = VU, oU.y = kU, void(oU.z = MU);
+        qU.q.TransformNormalFromFloatsToRef(VU, kU, MU, UU, oU)
+      }
+      startPositionFunction(UU, oU, yU, DU) {
+        const VU = (0, RU.RandomRange)(this.minEmitBox.x, this.maxEmitBox.x),
+          kU = (0, RU.RandomRange)(this.minEmitBox.y, this.maxEmitBox.y),
+          MU = (0, RU.RandomRange)(this.minEmitBox.z, this.maxEmitBox.z);
+        if (DU) return oU.x = VU, oU.y = kU, void(oU.z = MU);
+        qU.q.TransformCoordinatesFromFloatsToRef(VU, kU, MU, UU, oU)
+      }
+      clone() {
+        const UU = new VU;
+        return DU.e.DeepCopy(this, UU), UU
+      }
+      applyToShader(UU) {
+        UU.setVector3("direction1", this.direction1), UU.setVector3("direction2", this.direction2), UU.setVector3("minEmitBox", this.minEmitBox), UU.setVector3("maxEmitBox", this.maxEmitBox)
+      }
+      buildUniformLayout(UU) {
+        UU.addUniform("direction1", 3), UU.addUniform("direction2", 3), UU.addUniform("minEmitBox", 3), UU.addUniform("maxEmitBox", 3)
+      }
+      getEffectDefines() {
+        return "#define BOXEMITTER"
+      }
+      getClassName() {
+        return "BoxParticleEmitter"
+      }
+      serialize() {
+        const UU = {};
+        return UU.type = this.getClassName(), UU.direction1 = this.direction1.LVU(), UU.direction2 = this.direction2.LVU(), UU.minEmitBox = this.minEmitBox.LVU(), UU.maxEmitBox = this.maxEmitBox.LVU(), UU
+      }
+      parse(UU) {
+        qU.q.FromArrayToRef(UU.direction1, 0, this.direction1), qU.q.FromArrayToRef(UU.direction2, 0, this.direction2), qU.q.FromArrayToRef(UU.minEmitBox, 0, this.minEmitBox), qU.q.FromArrayToRef(UU.maxEmitBox, 0, this.maxEmitBox)
+      }
+    }
+  },
+  41669: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => kU,
+      e: () => VU
+    });
+    var qU = yU(39975),
+      RU = yU(40012),
+      DU = yU(41678);
+    class VU {
+      constructor() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+          RU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this.radius = UU, this.height = oU, this.radiusRange = yU, this.directionRandomizer = RU, this._tempVector = qU.q.Zero()
+      }
+      startDirectionFunction(UU, oU, yU, DU, VU) {
+        yU.position.subtractToRef(UU.getTranslation(), this._tempVector), this._tempVector.normalize(), qU.q.TransformNormalToRef(this._tempVector, VU, this._tempVector);
+        const kU = (0, RU.RandomRange)(-this.directionRandomizer / 2, this.directionRandomizer / 2);
+        let MU = Math.atan2(this._tempVector.x, this._tempVector.z);
+        MU += (0, RU.RandomRange)(-Math.PI / 2, Math.PI / 2) * this.directionRandomizer, this._tempVector.y = kU, this._tempVector.x = Math.sin(MU), this._tempVector.z = Math.cos(MU), this._tempVector.normalize(), DU ? oU.Av(this._tempVector) : qU.q.TransformNormalFromFloatsToRef(this._tempVector.x, this._tempVector.y, this._tempVector.z, UU, oU)
+      }
+      startPositionFunction(UU, oU, yU, DU) {
+        const VU = (0, RU.RandomRange)(-this.height / 2, this.height / 2),
+          kU = (0, RU.RandomRange)(0, 2 * Math.PI),
+          MU = (0, RU.RandomRange)((1 - this.radiusRange) * (1 - this.radiusRange), 1),
+          ZU = Math.sqrt(MU) * this.radius,
+          nU = ZU * Math.cos(kU),
+          TU = ZU * Math.sin(kU);
+        DU ? oU.KqU(nU, VU, TU) : qU.q.TransformCoordinatesFromFloatsToRef(nU, VU, TU, UU, oU)
+      }
+      clone() {
+        const UU = new VU(this.radius, this.directionRandomizer);
+        return DU.e.DeepCopy(this, UU), UU
+      }
+      applyToShader(UU) {
+        UU.setFloat("radius", this.radius), UU.setFloat("height", this.height), UU.setFloat("radiusRange", this.radiusRange), UU.setFloat("directionRandomizer", this.directionRandomizer)
+      }
+      buildUniformLayout(UU) {
+        UU.addUniform("radius", 1), UU.addUniform("height", 1), UU.addUniform("radiusRange", 1), UU.addUniform("directionRandomizer", 1)
+      }
+      getEffectDefines() {
+        return "#define CYLINDEREMITTER"
+      }
+      getClassName() {
+        return "CylinderParticleEmitter"
+      }
+      serialize() {
+        const UU = {};
+        return UU.type = this.getClassName(), UU.radius = this.radius, UU.height = this.height, UU.radiusRange = this.radiusRange, UU.directionRandomizer = this.directionRandomizer, UU
+      }
+      parse(UU) {
+        this.radius = UU.radius, this.height = UU.height, this.radiusRange = UU.radiusRange, this.directionRandomizer = UU.directionRandomizer
+      }
+    }
+    class kU extends VU {
+      constructor() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+          RU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new qU.q(0, 1, 0),
+          DU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new qU.q(0, 1, 0);
+        super(UU, oU, yU), this.direction1 = RU, this.direction2 = DU
+      }
+      startDirectionFunction(UU, oU, yU, DU) {
+        const VU = (0, RU.RandomRange)(this.direction1.x, this.direction2.x),
+          kU = (0, RU.RandomRange)(this.direction1.y, this.direction2.y),
+          MU = (0, RU.RandomRange)(this.direction1.z, this.direction2.z);
+        DU ? oU.KqU(VU, kU, MU) : qU.q.TransformNormalFromFloatsToRef(VU, kU, MU, UU, oU)
+      }
+      clone() {
+        const UU = new kU(this.radius, this.height, this.radiusRange, this.direction1, this.direction2);
+        return DU.e.DeepCopy(this, UU), UU
+      }
+      applyToShader(UU) {
+        UU.setFloat("radius", this.radius), UU.setFloat("height", this.height), UU.setFloat("radiusRange", this.radiusRange), UU.setVector3("direction1", this.direction1), UU.setVector3("direction2", this.direction2)
+      }
+      buildUniformLayout(UU) {
+        UU.addUniform("radius", 1), UU.addUniform("height", 1), UU.addUniform("radiusRange", 1), UU.addUniform("direction1", 3), UU.addUniform("direction2", 3)
+      }
+      getEffectDefines() {
+        return "#define CYLINDEREMITTER\n#define DIRECTEDCYLINDEREMITTER"
+      }
+      getClassName() {
+        return "CylinderDirectedParticleEmitter"
+      }
+      serialize() {
+        const UU = super.serialize();
+        return UU.direction1 = this.direction1.LVU(), UU.direction2 = this.direction2.LVU(), UU
+      }
+      parse(UU) {
+        super.parse(UU), qU.q.FromArrayToRef(UU.direction1, 0, this.direction1), qU.q.FromArrayToRef(UU.direction2, 0, this.direction2)
+      }
+    }
+  },
+  41799: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => TU
+    });
+    const qU = .5 * (Math.sqrt(3) - 1),
+      RU = (3 - Math.sqrt(3)) / 6,
+      DU = 1 / 3,
+      VU = 1 / 6,
+      kU = (Math.sqrt(5) - 1) / 4,
+      MU = (5 - Math.sqrt(5)) / 20,
+      ZU = new Float32Array([1, 1, 0, -1, 1, 0, 1, -1, 0, -1, -1, 0, 1, 0, 1, -1, 0, 1, 1, 0, -1, -1, 0, -1, 0, 1, 1, 0, -1, 1, 0, 1, -1, 0, -1, -1]),
+      nU = new Float32Array([0, 1, 1, 1, 0, 1, 1, -1, 0, 1, -1, 1, 0, 1, -1, -1, 0, -1, 1, 1, 0, -1, 1, -1, 0, -1, -1, 1, 0, -1, -1, -1, 1, 0, 1, 1, 1, 0, 1, -1, 1, 0, -1, 1, 1, 0, -1, -1, -1, 0, 1, 1, -1, 0, 1, -1, -1, 0, -1, 1, -1, 0, -1, -1, 1, 1, 0, 1, 1, 1, 0, -1, 1, -1, 0, 1, 1, -1, 0, -1, -1, 1, 0, 1, -1, 1, 0, -1, -1, -1, 0, 1, -1, -1, 0, -1, 1, 1, 1, 0, 1, 1, -1, 0, 1, -1, 1, 0, 1, -1, -1, 0, -1, 1, 1, 0, -1, 1, -1, 0, -1, -1, 1, 0, -1, -1, -1, 0]);
+    const TU = class {
+      constructor() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        const oU = "function" == typeof UU ? UU : function(UU) {
+          let oU = 0,
+            yU = 0,
+            qU = 0,
+            RU = 1;
+          const DU = function() {
+            let UU = 4022871197;
+            return function(oU) {
+              oU = oU.toString();
+              for (let yU = 0; yU < oU.length; yU++) {
+                UU += oU.charCodeAt(yU);
+                let qU = .02519603282416938 * UU;
+                UU = qU >>> 0, qU -= UU, qU *= UU, UU = qU >>> 0, qU -= UU, UU += 4294967296 * qU
               }
-              return kV = PV, void(bV = !0)
-            }!bV && Math.hypot(VV.clientX - cV.x, VV.clientY - cV.y) < fV || (bV || (bV = !0, PV.setPointerCapture(VV.pointerId)), jV((VV => (0, pV.l)(VV, IV.x - XV.x, IV.y - XV.y, tV()))))
-          },
-          nV = VV => {
-            ZV.delete(VV.pointerId), kV = 0
-          },
-          eV = VV => {
-            bV && (VV.stopPropagation(), VV.preventDefault(), bV = !1)
-          },
-          sV = new ResizeObserver((() => {
-            jV((VV => (0, pV.j)(VV, tV())))
-          }));
-        return sV.observe(PV), PV.addEventListener("wheel", LV, {
-          passive: !1
-        }), PV.addEventListener("pointerdown", TV), PV.addEventListener("pointermove", wV), PV.addEventListener("pointerup", nV), PV.addEventListener("pointercancel", nV), PV.addEventListener("click", eV, !0), () => {
-          sV.disconnect(), PV.removeEventListener("wheel", LV), PV.removeEventListener("pointerdown", TV), PV.removeEventListener("pointermove", wV), PV.removeEventListener("pointerup", nV), PV.removeEventListener("pointercancel", nV), PV.removeEventListener("click", eV, !0)
+              return 2.3283064365386963e-10 * (UU >>> 0)
+            }
+          }();
+          oU = DU(" "), yU = DU(" "), qU = DU(" "), oU -= DU(UU), oU < 0 && (oU += 1);
+          yU -= DU(UU), yU < 0 && (yU += 1);
+          qU -= DU(UU), qU < 0 && (qU += 1);
+          return function() {
+            const UU = 2091639 * oU + 2.3283064365386963e-10 * RU;
+            return oU = yU, yU = qU, qU = UU - (RU = 0 | UU)
+          }
+        }(UU);
+        this.p = function(UU) {
+          const oU = new Uint8Array(256);
+          for (let yU = 0; yU < 256; yU++) oU[yU] = yU;
+          for (let yU = 0; yU < 255; yU++) {
+            const qU = yU + ~~(UU() * (256 - yU)),
+              RU = oU[yU];
+            oU[yU] = oU[qU], oU[qU] = RU
+          }
+          return oU
+        }(oU), this.perm = new Uint8Array(512), this.permMod12 = new Uint8Array(512);
+        for (let yU = 0; yU < 512; yU++) this.perm[yU] = this.p[255 & yU], this.permMod12[yU] = this.perm[yU] % 12
+      }
+      noise2D(UU, oU) {
+        const yU = this.permMod12,
+          DU = this.perm;
+        let VU = 0,
+          kU = 0,
+          MU = 0;
+        const nU = (UU + oU) * qU,
+          TU = Math.floor(UU + nU),
+          hU = Math.floor(oU + nU),
+          PU = (TU + hU) * RU,
+          pU = UU - (TU - PU),
+          mU = oU - (hU - PU);
+        let CU, wU;
+        pU > mU ? (CU = 1, wU = 0) : (CU = 0, wU = 1);
+        const KU = pU - CU + RU,
+          FU = mU - wU + RU,
+          eU = pU - 1 + 2 * RU,
+          lU = mU - 1 + 2 * RU,
+          sU = 255 & TU,
+          rU = 255 & hU;
+        let aU = .5 - pU * pU - mU * mU;
+        if (aU >= 0) {
+          const UU = 3 * yU[sU + DU[rU]];
+          aU *= aU, VU = aU * aU * (ZU[UU] * pU + ZU[UU + 1] * mU)
         }
-      }), [VV, XV, PV, SV]);
-      return {
-        view: gV,
-        zoomBy: XV => {
-          const PV = VV.current;
-          PV && jV((VV => (0, pV.m)(VV, XV, .5, .5, (0, pV.h)(PV.clientWidth, PV.clientHeight, SV))))
+        let OU = .5 - KU * KU - FU * FU;
+        if (OU >= 0) {
+          const UU = 3 * yU[sU + CU + DU[rU + wU]];
+          OU *= OU, kU = OU * OU * (ZU[UU] * KU + ZU[UU + 1] * FU)
         }
+        let JU = .5 - eU * eU - lU * lU;
+        if (JU >= 0) {
+          const UU = 3 * yU[sU + 1 + DU[rU + 1]];
+          JU *= JU, MU = JU * JU * (ZU[UU] * eU + ZU[UU + 1] * lU)
+        }
+        return 70 * (VU + kU + MU)
+      }
+      noise3D(UU, oU, yU) {
+        const qU = this.permMod12,
+          RU = this.perm;
+        let kU, MU, nU, TU;
+        const hU = (UU + oU + yU) * DU,
+          PU = Math.floor(UU + hU),
+          pU = Math.floor(oU + hU),
+          mU = Math.floor(yU + hU),
+          CU = (PU + pU + mU) * VU,
+          wU = UU - (PU - CU),
+          KU = oU - (pU - CU),
+          FU = yU - (mU - CU);
+        let eU, lU, sU, rU, aU, OU;
+        wU >= KU ? KU >= FU ? (eU = 1, lU = 0, sU = 0, rU = 1, aU = 1, OU = 0) : wU >= FU ? (eU = 1, lU = 0, sU = 0, rU = 1, aU = 0, OU = 1) : (eU = 0, lU = 0, sU = 1, rU = 1, aU = 0, OU = 1) : KU < FU ? (eU = 0, lU = 0, sU = 1, rU = 0, aU = 1, OU = 1) : wU < FU ? (eU = 0, lU = 1, sU = 0, rU = 0, aU = 1, OU = 1) : (eU = 0, lU = 1, sU = 0, rU = 1, aU = 1, OU = 0);
+        const JU = wU - eU + VU,
+          GU = KU - lU + VU,
+          YU = FU - sU + VU,
+          QU = wU - rU + 2 * VU,
+          AU = KU - aU + 2 * VU,
+          HU = FU - OU + 2 * VU,
+          bU = wU - 1 + .5,
+          xU = KU - 1 + .5,
+          NU = FU - 1 + .5,
+          zU = 255 & PU,
+          vU = 255 & pU,
+          tU = 255 & mU;
+        let gU = .6 - wU * wU - KU * KU - FU * FU;
+        if (gU < 0) kU = 0;
+        else {
+          const UU = 3 * qU[zU + RU[vU + RU[tU]]];
+          gU *= gU, kU = gU * gU * (ZU[UU] * wU + ZU[UU + 1] * KU + ZU[UU + 2] * FU)
+        }
+        let LU = .6 - JU * JU - GU * GU - YU * YU;
+        if (LU < 0) MU = 0;
+        else {
+          const UU = 3 * qU[zU + eU + RU[vU + lU + RU[tU + sU]]];
+          LU *= LU, MU = LU * LU * (ZU[UU] * JU + ZU[UU + 1] * GU + ZU[UU + 2] * YU)
+        }
+        let IU = .6 - QU * QU - AU * AU - HU * HU;
+        if (IU < 0) nU = 0;
+        else {
+          const UU = 3 * qU[zU + rU + RU[vU + aU + RU[tU + OU]]];
+          IU *= IU, nU = IU * IU * (ZU[UU] * QU + ZU[UU + 1] * AU + ZU[UU + 2] * HU)
+        }
+        let BU = .6 - bU * bU - xU * xU - NU * NU;
+        if (BU < 0) TU = 0;
+        else {
+          const UU = 3 * qU[zU + 1 + RU[vU + 1 + RU[tU + 1]]];
+          BU *= BU, TU = BU * BU * (ZU[UU] * bU + ZU[UU + 1] * xU + ZU[UU + 2] * NU)
+        }
+        return 32 * (kU + MU + nU + TU)
+      }
+      noise4D(UU, oU, yU, qU) {
+        const RU = this.perm;
+        let DU, VU, ZU, TU, hU;
+        const PU = (UU + oU + yU + qU) * kU,
+          pU = Math.floor(UU + PU),
+          mU = Math.floor(oU + PU),
+          CU = Math.floor(yU + PU),
+          wU = Math.floor(qU + PU),
+          KU = (pU + mU + CU + wU) * MU,
+          FU = UU - (pU - KU),
+          eU = oU - (mU - KU),
+          lU = yU - (CU - KU),
+          sU = qU - (wU - KU);
+        let rU = 0,
+          aU = 0,
+          OU = 0,
+          JU = 0;
+        FU > eU ? rU++ : aU++, FU > lU ? rU++ : OU++, FU > sU ? rU++ : JU++, eU > lU ? aU++ : OU++, eU > sU ? aU++ : JU++, lU > sU ? OU++ : JU++;
+        const GU = rU >= 3 ? 1 : 0,
+          YU = aU >= 3 ? 1 : 0,
+          QU = OU >= 3 ? 1 : 0,
+          AU = JU >= 3 ? 1 : 0,
+          HU = rU >= 2 ? 1 : 0,
+          bU = aU >= 2 ? 1 : 0,
+          xU = OU >= 2 ? 1 : 0,
+          NU = JU >= 2 ? 1 : 0,
+          zU = rU >= 1 ? 1 : 0,
+          vU = aU >= 1 ? 1 : 0,
+          tU = OU >= 1 ? 1 : 0,
+          gU = JU >= 1 ? 1 : 0,
+          LU = FU - GU + MU,
+          IU = eU - YU + MU,
+          BU = lU - QU + MU,
+          jU = sU - AU + MU,
+          SU = FU - HU + 2 * MU,
+          dU = eU - bU + 2 * MU,
+          uU = lU - xU + 2 * MU,
+          XU = sU - NU + 2 * MU,
+          EU = FU - zU + 3 * MU,
+          WU = eU - vU + 3 * MU,
+          cU = lU - tU + 3 * MU,
+          iU = sU - gU + 3 * MU,
+          fU = FU - 1 + 4 * MU,
+          Uo = eU - 1 + 4 * MU,
+          oo = lU - 1 + 4 * MU,
+          yo = sU - 1 + 4 * MU,
+          qo = 255 & pU,
+          Ro = 255 & mU,
+          Do = 255 & CU,
+          Vo = 255 & wU;
+        let ko = .6 - FU * FU - eU * eU - lU * lU - sU * sU;
+        if (ko < 0) DU = 0;
+        else {
+          const UU = RU[qo + RU[Ro + RU[Do + RU[Vo]]]] % 32 * 4;
+          ko *= ko, DU = ko * ko * (nU[UU] * FU + nU[UU + 1] * eU + nU[UU + 2] * lU + nU[UU + 3] * sU)
+        }
+        let Mo = .6 - LU * LU - IU * IU - BU * BU - jU * jU;
+        if (Mo < 0) VU = 0;
+        else {
+          const UU = RU[qo + GU + RU[Ro + YU + RU[Do + QU + RU[Vo + AU]]]] % 32 * 4;
+          Mo *= Mo, VU = Mo * Mo * (nU[UU] * LU + nU[UU + 1] * IU + nU[UU + 2] * BU + nU[UU + 3] * jU)
+        }
+        let Zo = .6 - SU * SU - dU * dU - uU * uU - XU * XU;
+        if (Zo < 0) ZU = 0;
+        else {
+          const UU = RU[qo + HU + RU[Ro + bU + RU[Do + xU + RU[Vo + NU]]]] % 32 * 4;
+          Zo *= Zo, ZU = Zo * Zo * (nU[UU] * SU + nU[UU + 1] * dU + nU[UU + 2] * uU + nU[UU + 3] * XU)
+        }
+        let no = .6 - EU * EU - WU * WU - cU * cU - iU * iU;
+        if (no < 0) TU = 0;
+        else {
+          const UU = RU[qo + zU + RU[Ro + vU + RU[Do + tU + RU[Vo + gU]]]] % 32 * 4;
+          no *= no, TU = no * no * (nU[UU] * EU + nU[UU + 1] * WU + nU[UU + 2] * cU + nU[UU + 3] * iU)
+        }
+        let To = .6 - fU * fU - Uo * Uo - oo * oo - yo * yo;
+        if (To < 0) hU = 0;
+        else {
+          const UU = RU[qo + 1 + RU[Ro + 1 + RU[Do + 1 + RU[Vo + 1]]]] % 32 * 4;
+          To *= To, hU = To * To * (nU[UU] * fU + nU[UU + 1] * Uo + nU[UU + 2] * oo + nU[UU + 3] * yo)
+        }
+        return 27 * (DU + VU + ZU + TU + hU)
       }
     }
-  },
-  36489: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => pV,
-      c: () => IV
-    });
-    const tV = [{
-      threshold: 10n ** 180n,
-      suffix: "NoQig"
-    }, {
-      threshold: 10n ** 177n,
-      suffix: "OcQig"
-    }, {
-      threshold: 10n ** 174n,
-      suffix: "SpQig"
-    }, {
-      threshold: 10n ** 171n,
-      suffix: "SQig"
-    }, {
-      threshold: 10n ** 168n,
-      suffix: "QiQig"
-    }, {
-      threshold: 10n ** 165n,
-      suffix: "QaQig"
-    }, {
-      threshold: 10n ** 162n,
-      suffix: "TQig"
-    }, {
-      threshold: 10n ** 159n,
-      suffix: "DQig"
-    }, {
-      threshold: 10n ** 156n,
-      suffix: "UQig"
-    }, {
-      threshold: 10n ** 153n,
-      suffix: "Qig"
-    }, {
-      threshold: 10n ** 150n,
-      suffix: "NoQag"
-    }, {
-      threshold: 10n ** 147n,
-      suffix: "OcQag"
-    }, {
-      threshold: 10n ** 144n,
-      suffix: "SpQag"
-    }, {
-      threshold: 10n ** 141n,
-      suffix: "SQag"
-    }, {
-      threshold: 10n ** 138n,
-      suffix: "QiQag"
-    }, {
-      threshold: 10n ** 135n,
-      suffix: "QaQag"
-    }, {
-      threshold: 10n ** 132n,
-      suffix: "TQag"
-    }, {
-      threshold: 10n ** 129n,
-      suffix: "DQag"
-    }, {
-      threshold: 10n ** 126n,
-      suffix: "UQag"
-    }, {
-      threshold: 10n ** 123n,
-      suffix: "Qag"
-    }, {
-      threshold: 10n ** 120n,
-      suffix: "NoTg"
-    }, {
-      threshold: 10n ** 117n,
-      suffix: "OcTg"
-    }, {
-      threshold: 10n ** 114n,
-      suffix: "SpTg"
-    }, {
-      threshold: 10n ** 111n,
-      suffix: "STg"
-    }, {
-      threshold: 10n ** 108n,
-      suffix: "QiTg"
-    }, {
-      threshold: 10n ** 105n,
-      suffix: "QaTg"
-    }, {
-      threshold: 10n ** 102n,
-      suffix: "TTg"
-    }, {
-      threshold: 10n ** 99n,
-      suffix: "DTg"
-    }, {
-      threshold: 10n ** 96n,
-      suffix: "UTg"
-    }, {
-      threshold: 10n ** 93n,
-      suffix: "Tg"
-    }, {
-      threshold: 10n ** 90n,
-      suffix: "NoVg"
-    }, {
-      threshold: 10n ** 87n,
-      suffix: "OcVg"
-    }, {
-      threshold: 10n ** 84n,
-      suffix: "SpVg"
-    }, {
-      threshold: 10n ** 81n,
-      suffix: "SVg"
-    }, {
-      threshold: 10n ** 78n,
-      suffix: "QiVg"
-    }, {
-      threshold: 10n ** 75n,
-      suffix: "QaVg"
-    }, {
-      threshold: 10n ** 72n,
-      suffix: "TVg"
-    }, {
-      threshold: 10n ** 69n,
-      suffix: "DVg"
-    }, {
-      threshold: 10n ** 66n,
-      suffix: "UVg"
-    }, {
-      threshold: 10n ** 63n,
-      suffix: "Vg"
-    }, {
-      threshold: 10n ** 60n,
-      suffix: "NoD"
-    }, {
-      threshold: 10n ** 57n,
-      suffix: "OcD"
-    }, {
-      threshold: 10n ** 54n,
-      suffix: "SpD"
-    }, {
-      threshold: 10n ** 51n,
-      suffix: "SD"
-    }, {
-      threshold: 10n ** 48n,
-      suffix: "QiD"
-    }, {
-      threshold: 10n ** 45n,
-      suffix: "QaD"
-    }, {
-      threshold: 10n ** 42n,
-      suffix: "TD"
-    }, {
-      threshold: 10n ** 39n,
-      suffix: "DD"
-    }, {
-      threshold: 10n ** 36n,
-      suffix: "UD"
-    }, {
-      threshold: 10n ** 33n,
-      suffix: "D"
-    }, {
-      threshold: 10n ** 30n,
-      suffix: "No"
-    }, {
-      threshold: 10n ** 27n,
-      suffix: "Oc"
-    }, {
-      threshold: 10n ** 24n,
-      suffix: "Sep"
-    }, {
-      threshold: 10n ** 21n,
-      suffix: "S"
-    }, {
-      threshold: 10n ** 18n,
-      suffix: "Qi"
-    }, {
-      threshold: 10n ** 15n,
-      suffix: "Qa"
-    }, {
-      threshold: 10n ** 12n,
-      suffix: "T"
-    }, {
-      threshold: 10n ** 9n,
-      suffix: "B"
-    }, {
-      threshold: 10n ** 6n,
-      suffix: "M"
-    }, {
-      threshold: 1000n,
-      suffix: "K"
-    }];
-
-    function pV(VV) {
-      let XV, PV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof VV) {
-        if (!Number.isFinite(VV)) return "0";
-        if (Math.abs(VV) < 100) {
-          const XV = VV < 0 ? "-" : "",
-            PV = Math.abs(VV);
-          return PV >= 10 ? `${XV}${PV.toFixed(1).replace(/\.0$/,"")}` : `${XV}${PV.toFixed(2).replace(/\.?0+$/,"")}`
-        }
-        XV = BigInt(Math.floor(VV))
-      } else XV = VV;
-      const pV = XV < 0n ? -XV : XV,
-        fV = XV < 0n ? "-" : "",
-        IV = pV.toString();
-      if (IV.length <= PV) return `${fV}${IV}`;
-      const SV = 3 * Math.floor((IV.length - 1) / 3);
-      if (SV < 3) return `${fV}${IV}`;
-      if (SV > 3 * tV.length) {
-        const VV = IV[0],
-          XV = IV.slice(1, 3).replace(/0+$/, "");
-        return `${fV}${XV?`${VV}.${XV}`:VV}e${IV.length-1}`
-      }
-      const {
-        threshold: gV,
-        suffix: jV
-      } = tV[tV.length - SV / 3], ZV = pV / gV, cV = Number(1000n * (pV % gV) / gV), bV = Number(ZV) + cV / 1e3;
-      let kV;
-      return kV = bV >= 100 ? Math.floor(bV).toString() : bV >= 10 ? bV.toFixed(1).replace(/\.0$/, "") : bV.toFixed(2).replace(/\.?0+$/, ""), `${fV}${kV}${jV}`
-    }
-    const fV = tV.map((VV => {
-      let {
-        threshold: XV,
-        suffix: PV
-      } = VV;
-      return {
-        threshold: Number(XV),
-        suffix: PV
-      }
-    })).filter((VV => {
-      let {
-        threshold: XV
-      } = VV;
-      return Number.isFinite(XV)
-    }));
-
-    function IV(VV) {
-      const XV = Math.abs(VV),
-        PV = VV < 0 ? "-" : "";
-      for (const {
-          threshold: tV,
-          suffix: pV
-        }
-        of fV)
-        if (XV >= tV) {
-          const VV = XV / tV;
-          if (VV >= 1e3) return `${PV}${XV.toExponential(2).replace("e+","e")}`;
-          let fV;
-          return fV = VV >= 100 ? Math.floor(VV).toString() : VV >= 10 ? VV.toFixed(1).replace(/\.0$/, "") : VV.toFixed(2).replace(/\.?0+$/, ""), `${PV}${fV}${pV}`
-        } return `${PV}${XV}`
-    }
-  },
-  20396: VV => {
-    VV.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAFT2lUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4KPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS41LjAiPgogPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4KICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIgogICAgeG1sbnM6ZXhpZj0iaHR0cDovL25zLmFkb2JlLmNvbS9leGlmLzEuMC8iCiAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyIKICAgIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIKICAgIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIKICAgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIgogICAgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIKICAgZXhpZjpQaXhlbFhEaW1lbnNpb249IjEwIgogICBleGlmOlBpeGVsWURpbWVuc2lvbj0iMTAiCiAgIGV4aWY6Q29sb3JTcGFjZT0iMSIKICAgdGlmZjpJbWFnZVdpZHRoPSIxMCIKICAgdGlmZjpJbWFnZUxlbmd0aD0iMTAiCiAgIHRpZmY6UmVzb2x1dGlvblVuaXQ9IjIiCiAgIHRpZmY6WFJlc29sdXRpb249IjcyLzEiCiAgIHRpZmY6WVJlc29sdXRpb249IjcyLzEiCiAgIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiCiAgIHBob3Rvc2hvcDpJQ0NQcm9maWxlPSJzUkdCIElFQzYxOTY2LTIuMSIKICAgeG1wOk1vZGlmeURhdGU9IjIwMjUtMDktMTFUMDY6MDg6MTMtMDQ6MDAiCiAgIHhtcDpNZXRhZGF0YURhdGU9IjIwMjUtMDktMTFUMDY6MDg6MTMtMDQ6MDAiPgogICA8ZGM6dGl0bGU+CiAgICA8cmRmOkFsdD4KICAgICA8cmRmOmxpIHhtbDpsYW5nPSJ4LWRlZmF1bHQiPlBsYW5rczwvcmRmOmxpPgogICAgPC9yZGY6QWx0PgogICA8L2RjOnRpdGxlPgogICA8eG1wTU06SGlzdG9yeT4KICAgIDxyZGY6U2VxPgogICAgIDxyZGY6bGkKICAgICAgc3RFdnQ6YWN0aW9uPSJwcm9kdWNlZCIKICAgICAgc3RFdnQ6c29mdHdhcmVBZ2VudD0iQWZmaW5pdHkgRGVzaWduZXIgMS4xMC42IgogICAgICBzdEV2dDp3aGVuPSIyMDI1LTA5LTExVDA2OjA4OjEzLTA0OjAwIi8+CiAgICA8L3JkZjpTZXE+CiAgIDwveG1wTU06SGlzdG9yeT4KICA8L3JkZjpEZXNjcmlwdGlvbj4KIDwvcmRmOlJERj4KPC94OnhtcG1ldGE+Cjw/eHBhY2tldCBlbmQ9InIiPz5RDOytAAABgWlDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kbtLA0EQhz9PxTcRtLAQDKJWKlEhaGOR4AvUIp7gq0kul0RI4nEXkWAr2AoKoo2vQv8CbQVrQVAUQay1VbTRcM7lAhExs8zOt7/dGXZnQVGTWsqq8EEqnTFDYwHv3PyCt+qVGuqoRaEtrFnG1MyoSkn7vKfMibc9Tq3S5/61uqhuaVBWLTysGWZGeFx4ci1jOLwj3KwlwlHhM+FuUy4ofOfoEZdfHI67/O2wqYaCoDQKe+O/OPKLtYSZEpaX05FKrmqF+zgvqdfTszMS28VbsQgxRgAvE4wQxE8fQzL76aGfXllRIt+Xz59mRXI1mQ2ymCwTJ0GGblFXpbouMSa6LiNJ1un/375asYF+t3p9ACqfbfu9E6q2Ibdl219Htp07hvInuEwX81cOYfBD9K2i1nEAng04vypqkV242ISWRyNshvNSubgSi8HbKTTMQ9MN1C66PSvsc/IA6rp81TXs7UOXnPcs/QAlUWfIbV2y+QAAAAlwSFlzAAALEwAACxMBAJqcGAAAAG9JREFUGJVjYKAQ/IdiOGDEpqh6jiYDAwMDQ2vKdbgaJnzG5nSqwEzHUPj/1WJThpZPDxg+vv2N212vFpv+/9/H+f9yFi/MjXB3wtz4/38fJwMDAwPDlTssDLrTPmO4nwXGuHIHwsSmCMVELGLkAQBi0iUZsdoC/wAAAABJRU5ErkJggg=="
-  },
-  22460: VV => {
-    VV.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAABgWlDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kc8rRFEUxz9miMYIsbCweGlYDflREymLmRgKizHKYPPmmTejZsbrvZFkq2wVJTZ+LfgL2CprpYiUbFkTG/ScZ6Zmkjm3c8/nfu89p3vPBVc0rWWsym7IZHNmJBxUZmKzSvUzNbTSyCAeVbOMiamRKGXt444KJ950OrXKn/vXahcSlgYVNcJDmmHmhEeFx1dyhsPbws1aSl0QPhX2m3JB4VtHj+f5xeFknr8cNqORELgahJVkCcdLWEuZGWF5Ob5Melkr3Md5iTeRnZ6S2CbeikWEMEEUxhgmRIAeBmQO0EkvXbKiTH73b/4kS5KryWywiskiSVLk8Iu6LNUTEnXREzLSrDr9/9tXS+/rzVf3BqHqybbf2qF6C743bfvz0La/j8D9CBfZYv7SAfS/i75Z1Hz7UL8OZ5dFLb4D5xvQ8mCopvorucVdug6vJ1AXg6Zr8Mzle1bY5/geomvyVVewuwcdcr5+/gejEmgBy3n7uAAAAGRJREFUGJWVkDEOgCAMRZ+Eu5iQeBtu6MpRnNkYuUZhULQwKP7lN+n7bVOY1HJ5+eJsq8q+AiA5ARCDALAdpxsdk5yIQYhBcL5rPWCDmka4j73oBscJzptug9UpDWsIfrxn9kQqJZUnE6phAjUAAAAASUVORK5CYII="
-  },
-  24846: VV => {
-    VV.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGtJREFUGJVjYKAC+A/FDAwMDAxMuBR9fr6D4esduAasCv9/fr6D4cX7yyiC6Ar/f36+g4GBgYFBQlAXp0K4InTTGBgYGBjRrYOZxPTVg4FbBUUNROHXO6iYgYHhv3eYEHafImMXfz6siggCADC+M1RlDaxOAAAAAElFTkSuQmCC"
-  },
-  26417: VV => {
-    VV.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAE9JREFUGJVjYCASMKLx/+OSR1b4/z9PMqqqL3OxGcbwHxl3MXj9/8+T/B+LLQgNNVHm/6E24FT4f2qRG9xUXAqRFTHgUoiuCNnNWD1COQAAFWcvZJ927BwAAAAASUVORK5CYII="
-  },
-  28148: VV => {
-    VV.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAH1JREFUGJVjYKAC+A/FDAwMDAxMuBSdyDdkWLzBGKYBq8L/J+wNGR4se4IiiK7w/wl7QwYGBgYGBS0ZnArhih5cQzUNWeH/E/mGcAUKWjIMtwuZGGIDzjIwMDAwwgkGBob/UIfDQWzAWQbvMCHGraveYXoCGbv482HxJxEAAJssJtLET2YfAAAAAElFTkSuQmCC"
-  },
-  28163: VV => {
-    VV.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAItJREFUGJVjYKAA/Ifh3nJb/Arv7E79X+Mp+p+BgeH/1EYX7Ir299n8v7M79f/+PhuYyQwMDAwMTOgqZXU1GR5fvs4gq6vJcGd3KswpDCzoCmGKHl++zrB3901UybBACwYGBob/NZ6icLfBMFSOgRHJbQwMDAwMjkVHGMICLRiRDVq1/gTCE+gmkA0A4Aw5D/wQUU0AAAAASUVORK5CYII="
-  },
-  41504: VV => {
-    VV.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIAP8x4FRwP9sF+X/XVEGKDjbRRlDMVjww44uFHyyKw5TIUjC2n4BXBGIjVMh0SaSpHBBkC0Y41IIVkxM8BAEAGLKe3rsiWx2AAAAAElFTkSuQmCC"
-  },
-  41508: VV => {
-    VV.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
-  },
-  41511: VV => {
-    VV.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
-  },
-  41516: VV => {
-    VV.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAT0lEQVR4nGNgIAP8h2JcfDD4X2lg/D9RRhQmCWbnq6piKAYrRMf52BSCTHAU54QrArGRbEA18ev3X3CFIDZOq2GmwkzDqxAdY/U5DkwaAACgalVtqFSm5wAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

@@ -1,286 +1,286 @@
-export const id = 16;
-export const ids = [16];
+export const id = 17;
+export const ids = [17];
 export const modules = {
-  39783: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => EV,
-      d: () => CV,
-      h: () => lV,
-      l: () => LV
+  39795: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => aU,
+      g: () => sU,
+      i: () => rU,
+      j: () => pU
     });
-    var tV = PV(1250),
-      pV = PV.n(tV),
-      fV = PV(70),
-      IV = PV(87),
-      SV = PV(1651),
-      gV = PV(1736),
-      jV = PV(1646),
-      ZV = PV(1439),
-      cV = PV(1338),
-      bV = PV(39791),
-      kV = PV(1452);
+    var qU = yU(1350),
+      RU = yU.n(qU),
+      DU = yU(68),
+      VU = yU(76),
+      kU = yU(1697),
+      MU = yU(1799),
+      ZU = yU(1695),
+      nU = yU(1532),
+      TU = yU(1440),
+      hU = yU(39804),
+      PU = yU(1548);
 
-    function LV(VV) {
-      const [XV, PV] = (0, fV.useState)((() => (0, bV.q)(VV)));
-      return (0, fV.useEffect)((() => (PV((0, bV.q)(VV)), (0, bV.P)((() => {
-        PV((0, bV.q)(VV))
-      })))), [VV]), XV
+    function pU(UU) {
+      const [oU, yU] = (0, DU.useState)((() => (0, hU.l)(UU)));
+      return (0, DU.useEffect)((() => (yU((0, hU.l)(UU)), (0, hU.F)((() => {
+        yU((0, hU.l)(UU))
+      })))), [UU]), oU
     }
 
-    function TV(VV, XV) {
-      "function" === typeof VV ? VV(XV) : VV && (VV.current = XV)
+    function mU(UU, oU) {
+      "function" === typeof UU ? UU(oU) : UU && (UU.current = oU)
     }
 
-    function wV(VV) {
+    function CU(UU) {
       let {
-        tutorial: XV,
-        step: PV,
-        enabled: tV = !0
-      } = VV;
-      const pV = LV(XV);
-      return tV && pV === PV
+        tutorial: oU,
+        step: yU,
+        enabled: qU = !0
+      } = UU;
+      const RU = pU(oU);
+      return qU && RU === yU
     }
 
-    function nV(VV, XV) {
-      const PV = (0, bV.s)(VV),
-        tV = PV.indexOf(XV);
-      return !PV.slice(tV + 1).some((XV => (0, bV.A)(VV, XV)))
+    function wU(UU, oU) {
+      const yU = (0, hU.m)(UU),
+        qU = yU.indexOf(oU);
+      return !yU.slice(qU + 1).some((oU => (0, hU.t)(UU, oU)))
     }
 
-    function eV(VV, XV, PV, tV) {
+    function KU(UU, oU, yU, qU) {
       let {
-        tutorial: pV,
-        step: fV,
-        waitForClick: IV = !1,
-        onPrevious: SV
-      } = VV;
-      const gV = XV && (0, bV.x)(pV, fV),
-        jV = XV && !nV(pV, fV),
-        cV = IV ? tV : PV;
-      let kV = null;
-      gV ? kV = () => {
-        null === SV || void 0 === SV || SV(), (0, bV.u)(pV, fV)
-      } : jV && (kV = () => {
-        (0, bV.m)(pV)
-      }), (0, ZV.l)("popup", null !== cV && void 0 !== cV ? cV : PV, kV, XV && null !== cV, null, gV ? void 0 : "controller:menusSkipTutorial")
+        tutorial: RU,
+        step: DU,
+        waitForClick: VU = !1,
+        onPrevious: kU
+      } = UU;
+      const MU = oU && (0, hU.r)(RU, DU),
+        ZU = oU && !wU(RU, DU),
+        TU = VU ? qU : yU;
+      let PU = null;
+      MU ? PU = () => {
+        null === kU || void 0 === kU || kU(), (0, hU.n)(RU, DU)
+      } : ZU && (PU = () => {
+        (0, hU.j)(RU)
+      }), (0, nU.u)("popup", null !== TU && void 0 !== TU ? TU : yU, PU, oU && null !== TU, null, MU ? void 0 : "controller:menusSkipTutorial")
     }
 
-    function sV(VV) {
+    function FU(UU) {
       let {
-        tutorial: XV,
-        step: PV,
-        text: tV,
-        waitForClick: pV = !1,
-        onPrevious: fV
-      } = VV;
+        tutorial: oU,
+        step: yU,
+        text: qU,
+        waitForClick: RU = !1,
+        onPrevious: DU
+      } = UU;
       const {
-        t: IV
-      } = (0, cV.F)(), SV = nV(XV, PV);
-      return (0, kV.jsxs)(kV.Fragment, {
-        children: [(0, kV.jsx)("div", {
+        t: VU
+      } = (0, TU.J)(), kU = wU(oU, yU);
+      return (0, PU.jsxs)(PU.Fragment, {
+        children: [(0, PU.jsx)("div", {
           className: "TutorialStepText",
-          children: tV
-        }), (0, kV.jsxs)("div", {
+          children: qU
+        }), (0, PU.jsxs)("div", {
           className: "TutorialStepButtons",
-          children: [(0, bV.x)(XV, PV) && (0, kV.jsx)(gV.e, {
+          children: [(0, hU.r)(oU, yU) && (0, PU.jsx)(MU.g, {
             className: "TutorialStepButton",
             onClick: () => {
-              null === fV || void 0 === fV || fV(), (0, bV.u)(XV, PV)
+              null === DU || void 0 === DU || DU(), (0, hU.n)(oU, yU)
             },
-            children: IV("tutorial:back")
-          }), !pV && (0, kV.jsx)(gV.d, {
+            children: VU("tutorial:back")
+          }), !RU && (0, PU.jsx)(MU.e, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, bV.f)(PV)
+              (0, hU.e)(yU)
             },
             padDefaultFocus: !0,
-            children: IV(SV ? "tutorial:done" : "tutorial:next")
-          }), !SV && (0, kV.jsx)(gV.e, {
+            children: VU(kU ? "tutorial:done" : "tutorial:next")
+          }), !kU && (0, PU.jsx)(MU.g, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, bV.m)(XV)
+              (0, hU.j)(oU)
             },
-            children: IV("tutorial:skip")
+            children: VU("tutorial:skip")
           })]
         })]
       })
     }
-    const YV = 6;
+    const eU = 6;
 
-    function UV(VV) {
+    function lU(UU) {
       let {
-        rect: XV,
-        margin: PV
-      } = VV;
-      const tV = Math.max(0, XV.top - PV),
-        pV = XV.bottom + PV,
-        fV = Math.max(0, XV.left - PV),
-        IV = XV.right + PV;
-      return (0, kV.jsxs)(kV.Fragment, {
-        children: [(0, kV.jsx)("div", {
+        rect: oU,
+        margin: yU
+      } = UU;
+      const qU = Math.max(0, oU.top - yU),
+        RU = oU.bottom + yU,
+        DU = Math.max(0, oU.left - yU),
+        VU = oU.right + yU;
+      return (0, PU.jsxs)(PU.Fragment, {
+        children: [(0, PU.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
             top: 0,
             left: 0,
             right: 0,
-            height: tV
+            height: qU
           }
-        }), (0, kV.jsx)("div", {
+        }), (0, PU.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: pV,
+            top: RU,
             left: 0,
             right: 0,
             bottom: 0
           }
-        }), (0, kV.jsx)("div", {
+        }), (0, PU.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: tV,
+            top: qU,
             left: 0,
-            width: fV,
-            height: pV - tV
+            width: DU,
+            height: RU - qU
           }
-        }), (0, kV.jsx)("div", {
+        }), (0, PU.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: tV,
-            left: IV,
+            top: qU,
+            left: VU,
             right: 0,
-            height: pV - tV
+            height: RU - qU
           }
         })]
       })
     }
 
-    function CV(VV) {
+    function sU(UU) {
       let {
-        target: XV,
-        placement: PV,
-        boxRef: tV,
-        className: gV,
-        spotlight: ZV = !0,
-        spotlightMargin: cV = YV,
-        children: bV
-      } = VV;
+        target: oU,
+        placement: yU,
+        boxRef: qU,
+        className: MU,
+        spotlight: nU = !0,
+        spotlightMargin: TU = eU,
+        children: hU
+      } = UU;
       const {
-        getArrowProps: LV,
-        getTooltipProps: TV,
-        setTooltipRef: wV,
-        setTriggerRef: nV,
-        update: eV
-      } = (0, SV.b)({
-        placement: PV,
+        getArrowProps: pU,
+        getTooltipProps: mU,
+        setTooltipRef: CU,
+        setTriggerRef: wU,
+        update: KU
+      } = (0, kU.e)({
+        placement: yU,
         trigger: null,
         visible: !0,
         interactive: !0,
         closeOnOutsideClick: !1,
-        offset: [0, cV]
+        offset: [0, TU]
       });
-      (0, fV.useLayoutEffect)((() => {
-        nV(XV)
-      }), [XV, nV]);
-      const sV = function(VV, XV) {
-        const [PV, tV] = (0, fV.useState)(null);
-        return (0, fV.useEffect)((() => {
-          if (!XV || !VV) return void tV(null);
-          let PV = 0,
-            pV = null;
-          const fV = () => {
-            const XV = VV.getBoundingClientRect();
-            pV && XV.left === pV.left && XV.top === pV.top && XV.width === pV.width && XV.height === pV.height || (pV = XV, tV(XV)), PV = requestAnimationFrame(fV)
+      (0, DU.useLayoutEffect)((() => {
+        wU(oU)
+      }), [oU, wU]);
+      const FU = function(UU, oU) {
+        const [yU, qU] = (0, DU.useState)(null);
+        return (0, DU.useEffect)((() => {
+          if (!oU || !UU) return void qU(null);
+          let yU = 0,
+            RU = null;
+          const DU = () => {
+            const oU = UU.getBoundingClientRect();
+            RU && oU.left === RU.left && oU.top === RU.top && oU.width === RU.width && oU.height === RU.height || (RU = oU, qU(oU)), yU = requestAnimationFrame(DU)
           };
-          return fV(), () => {
-            cancelAnimationFrame(PV)
+          return DU(), () => {
+            cancelAnimationFrame(yU)
           }
-        }), [VV, XV]), PV
-      }(XV, ZV);
-      (0, fV.useEffect)((() => {
-        null === eV || void 0 === eV || eV()
-      }), [sV, eV]), (0, fV.useEffect)((() => {
-        if (ZV || !XV || !eV) return;
-        const VV = new ResizeObserver((() => {
-          eV()
+        }), [UU, oU]), yU
+      }(oU, nU);
+      (0, DU.useEffect)((() => {
+        null === KU || void 0 === KU || KU()
+      }), [FU, KU]), (0, DU.useEffect)((() => {
+        if (nU || !oU || !KU) return;
+        const UU = new ResizeObserver((() => {
+          KU()
         }));
-        return VV.observe(XV), XV.parentElement && VV.observe(XV.parentElement), () => {
-          VV.disconnect()
+        return UU.observe(oU), oU.parentElement && UU.observe(oU.parentElement), () => {
+          UU.disconnect()
         }
-      }), [XV, ZV, eV]), (0, fV.useEffect)((() => {
-        ZV && (null === XV || void 0 === XV || XV.scrollIntoView({
+      }), [oU, nU, KU]), (0, DU.useEffect)((() => {
+        nU && (null === oU || void 0 === oU || oU.scrollIntoView({
           block: "nearest",
           inline: "nearest"
         }))
-      }), [XV, ZV]);
-      const CV = (0, fV.useCallback)((VV => {
-        wV(VV), tV && (tV.current = VV)
-      }), [wV, tV]);
-      return (0, IV.createPortal)((0, kV.jsxs)(kV.Fragment, {
-        children: [sV && (0, kV.jsx)(UV, {
-          rect: sV,
-          margin: cV
-        }), (0, kV.jsxs)("div", {
-          ref: CV,
-          ...TV({
-            className: pV()("tooltip-container SmallTextLight TutorialStep", gV)
+      }), [oU, nU]);
+      const sU = (0, DU.useCallback)((UU => {
+        CU(UU), qU && (qU.current = UU)
+      }), [CU, qU]);
+      return (0, VU.createPortal)((0, PU.jsxs)(PU.Fragment, {
+        children: [FU && (0, PU.jsx)(lU, {
+          rect: FU,
+          margin: TU
+        }), (0, PU.jsxs)("div", {
+          ref: sU,
+          ...mU({
+            className: RU()("tooltip-container SmallTextLight TutorialStep", MU)
           }),
-          children: [bV, (0, kV.jsx)("div", {
-            ...LV({
+          children: [hU, (0, PU.jsx)("div", {
+            ...pU({
               className: "tooltip-arrow"
             })
           })]
         })]
-      }), (0, jV.k)())
+      }), (0, ZU.o)())
     }
-    const lV = (0, fV.forwardRef)((function(VV, XV) {
+    const rU = (0, DU.forwardRef)((function(UU, oU) {
       let {
-        placement: PV = "right",
-        children: tV,
-        ...pV
-      } = VV;
-      const IV = wV(pV),
-        SV = (0, fV.useRef)(null),
-        gV = (0, fV.useRef)(null);
-      eV(pV, IV, SV, gV);
-      const [jV, ZV] = (0, fV.useState)(null), cV = tV.ref, bV = (0, fV.useCallback)((VV => {
-        gV.current = VV, ZV(VV), TV(XV, VV), TV(cV, VV)
-      }), [XV, cV]);
-      return (0, kV.jsxs)(kV.Fragment, {
-        children: [(0, fV.cloneElement)(tV, {
-          ref: bV
-        }), IV && (0, kV.jsx)(CV, {
-          target: jV,
-          placement: PV,
-          boxRef: SV,
-          children: (0, kV.jsx)(sV, {
-            ...pV
+        placement: yU = "right",
+        children: qU,
+        ...RU
+      } = UU;
+      const VU = CU(RU),
+        kU = (0, DU.useRef)(null),
+        MU = (0, DU.useRef)(null);
+      KU(RU, VU, kU, MU);
+      const [ZU, nU] = (0, DU.useState)(null), TU = qU.ref, hU = (0, DU.useCallback)((UU => {
+        MU.current = UU, nU(UU), mU(oU, UU), mU(TU, UU)
+      }), [oU, TU]);
+      return (0, PU.jsxs)(PU.Fragment, {
+        children: [(0, DU.cloneElement)(qU, {
+          ref: hU
+        }), VU && (0, PU.jsx)(sU, {
+          target: ZU,
+          placement: yU,
+          boxRef: kU,
+          children: (0, PU.jsx)(FU, {
+            ...RU
           })
         })]
       })
     }));
 
-    function EV(VV) {
-      const XV = wV(VV),
-        PV = (0, fV.useRef)(null);
-      return eV(VV, XV, PV, null), XV ? (0, IV.createPortal)((0, kV.jsx)("div", {
+    function aU(UU) {
+      const oU = CU(UU),
+        yU = (0, DU.useRef)(null);
+      return KU(UU, oU, yU, null), oU ? (0, VU.createPortal)((0, PU.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, kV.jsx)("div", {
-          ref: PV,
+        children: (0, PU.jsx)("div", {
+          ref: yU,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, kV.jsx)(sV, {
-            ...VV
+          children: (0, PU.jsx)(FU, {
+            ...UU
           })
         })
-      }), (0, jV.k)()) : null
+      }), (0, ZU.o)()) : null
     }
   },
-  41482: (VV, XV, PV) => {
-    PV.d(XV, {
-      c: () => tV
+  41478: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => qU
     });
-    class tV {
-      constructor(VV, XV, PV) {
-        this.mZ = VV, this.beforeOpen = XV, this.afterClose = PV, this.open = !1, this.KL = !1, this.snapshot = void 0, this.getSnapshot = () => this.snapshot, this.show = () => {
-          this.isEnabled() && !this.KL && (this.open = !0, this.beforeOpen(this), this.emit())
+    class qU {
+      constructor(UU, oU, yU) {
+        this.MT = UU, this.beforeOpen = oU, this.afterClose = yU, this.open = !1, this.Np = !1, this.snapshot = void 0, this.getSnapshot = () => this.snapshot, this.show = () => {
+          this.isEnabled() && !this.Np && (this.open = !0, this.beforeOpen(this), this.emit())
         }, this.close = () => {
           this.closePanel(!1)
         }, this.dismiss = () => {
@@ -293,187 +293,187 @@ export const modules = {
       showOrRefresh() {
         this.open ? this.emit() : this.show()
       }
-      closePanel(VV) {
-        this.open = !1, this.onClosed(), this.emit(), this.afterClose(VV)
+      closePanel(UU) {
+        this.open = !1, this.onClosed(), this.emit(), this.afterClose(UU)
       }
       onClosed() {}
       dispose() {
-        this.open = !1, this.emit(), this.KL = !0
+        this.open = !1, this.emit(), this.Np = !0
       }
       isEnabled() {
         return !0
       }
       emit() {
-        this.KL || (this.snapshot = this.buildSnapshot(), this.mZ(this.snapshot))
+        this.Np || (this.snapshot = this.buildSnapshot(), this.MT(this.snapshot))
       }
     }
   },
-  39791: (VV, XV, PV) => {
-    PV.d(XV, {
-      A: () => OV,
-      D: () => uV,
-      H: () => vV,
-      J: () => DV,
-      M: () => zV,
-      P: () => BV,
-      d: () => gV,
-      f: () => rV,
-      i: () => SV,
-      m: () => iV,
-      q: () => FV,
-      s: () => CV,
-      u: () => aV,
-      x: () => dV
+  39804: (UU, oU, yU) => {
+    yU.d(oU, {
+      A: () => vU,
+      E: () => xU,
+      F: () => tU,
+      b: () => MU,
+      e: () => YU,
+      g: () => kU,
+      j: () => bU,
+      l: () => JU,
+      m: () => sU,
+      n: () => HU,
+      r: () => AU,
+      t: () => OU,
+      x: () => NU,
+      z: () => zU
     });
-    var tV = PV(42);
-    const pV = {
+    var qU = yU(38);
+    const RU = {
         codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
         worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
       },
-      fV = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      IV = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      SV = fV.filter((VV => "docsButton" !== VV)),
-      gV = IV.filter((VV => "aiHelperButton" !== VV)),
-      jV = "codeEditorTutorials",
-      ZV = {
+      DU = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      VU = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      kU = DU.filter((UU => "docsButton" !== UU)),
+      MU = VU.filter((UU => "aiHelperButton" !== UU)),
+      ZU = "codeEditorTutorials",
+      nU = {
         codeBlockIntro: "codeBlockIntroShown",
         worldCodeIntro: "worldCodeIntroShown"
       },
-      cV = {
+      TU = {
         welcome: "welcomeComplete",
         docsOverview: "docsOverviewComplete",
         aiHelperOverview: "aiHelperOverviewComplete"
       };
-    let bV = null,
-      kV = null;
-    const LV = new Set,
-      TV = new Set;
-    let wV = null;
-    const nV = new Set,
-      eV = new Set;
+    let hU = null,
+      PU = null;
+    const pU = new Set,
+      mU = new Set;
+    let CU = null;
+    const wU = new Set,
+      KU = new Set;
 
-    function sV() {
-      eV.forEach((VV => {
-        VV()
+    function FU() {
+      KU.forEach((UU => {
+        UU()
       }))
     }
 
-    function YV() {
-      if (!bV) {
-        const VV = tV.l.getItem(jV);
-        bV = {
+    function eU() {
+      if (!hU) {
+        const UU = qU.k.getItem(ZU);
+        hU = {
           codeBlockIntroShown: !1,
           worldCodeIntroShown: !1,
           welcomeComplete: !1,
           docsOverviewComplete: !1,
           aiHelperOverviewComplete: !1,
-          ..."object" === typeof VV && null !== VV ? VV : {}
+          ..."object" === typeof UU && null !== UU ? UU : {}
         }
       }
-      return bV
+      return hU
     }
 
-    function UV(VV) {
-      const XV = YV();
-      XV[VV] || (bV = {
-        ...XV,
-        [VV]: !0
-      }, tV.l.setItem(jV, bV))
+    function lU(UU) {
+      const oU = eU();
+      oU[UU] || (hU = {
+        ...oU,
+        [UU]: !0
+      }, qU.k.setItem(ZU, hU))
     }
 
-    function CV(VV) {
-      return "docsOverview" === VV ? fV : "aiHelperOverview" === VV ? IV : kV ? pV[kV] : []
+    function sU(UU) {
+      return "docsOverview" === UU ? DU : "aiHelperOverview" === UU ? VU : PU ? RU[PU] : []
     }
 
-    function lV(VV) {
-      return ("worldCodeButton" !== VV || !YV().worldCodeIntroShown) && !nV.has(VV)
+    function rU(UU) {
+      return ("worldCodeButton" !== UU || !eU().worldCodeIntroShown) && !wU.has(UU)
     }
 
-    function EV(VV) {
-      var XV;
-      return (null === (XV = wV) || void 0 === XV ? void 0 : XV.name) === VV ? wV.stepsDone : LV
+    function aU(UU) {
+      var oU;
+      return (null === (oU = CU) || void 0 === oU ? void 0 : oU.name) === UU ? CU.stepsDone : pU
     }
 
-    function OV(VV, XV) {
-      if (! function(VV) {
-          return wV ? wV.name === VV : "welcome" === VV
-        }(VV) || !lV(XV) || EV(VV).has(XV)) return !1;
-      if (wV) return !0;
-      const PV = ZV[XV];
-      return PV ? !YV()[PV] || TV.has(XV) : !YV()[cV[VV]]
+    function OU(UU, oU) {
+      if (! function(UU) {
+          return CU ? CU.name === UU : "welcome" === UU
+        }(UU) || !rU(oU) || aU(UU).has(oU)) return !1;
+      if (CU) return !0;
+      const yU = nU[oU];
+      return yU ? !eU()[yU] || mU.has(oU) : !eU()[TU[UU]]
     }
 
-    function FV(VV) {
-      var XV;
-      return null !== (XV = CV(VV).find((XV => OV(VV, XV)))) && void 0 !== XV ? XV : null
+    function JU(UU) {
+      var oU;
+      return null !== (oU = sU(UU).find((oU => OU(UU, oU)))) && void 0 !== oU ? oU : null
     }
 
-    function KV(VV) {
-      var XV;
-      UV(cV[VV]), (null === (XV = wV) || void 0 === XV ? void 0 : XV.name) === VV && (wV = null)
+    function GU(UU) {
+      var oU;
+      lU(TU[UU]), (null === (oU = CU) || void 0 === oU ? void 0 : oU.name) === UU && (CU = null)
     }
 
-    function rV(VV) {
-      const XV = (wV ? [wV.name] : ["welcome", "docsOverview"]).find((XV => FV(XV) === VV));
-      if (!XV) return;
-      EV(XV).add(VV);
-      const PV = ZV[VV];
-      PV && (UV(PV), wV || TV.add(VV)), null === FV(XV) && KV(XV), sV()
+    function YU(UU) {
+      const oU = (CU ? [CU.name] : ["welcome", "docsOverview"]).find((oU => JU(oU) === UU));
+      if (!oU) return;
+      aU(oU).add(UU);
+      const yU = nU[UU];
+      yU && (lU(yU), CU || mU.add(UU)), null === JU(oU) && GU(oU), FU()
     }
 
-    function WV(VV, XV) {
-      const PV = CV(VV),
-        tV = EV(VV);
-      for (let pV = PV.indexOf(XV) - 1; pV >= 0; pV--)
-        if (tV.has(PV[pV]) && lV(PV[pV])) return PV[pV];
+    function QU(UU, oU) {
+      const yU = sU(UU),
+        qU = aU(UU);
+      for (let RU = yU.indexOf(oU) - 1; RU >= 0; RU--)
+        if (qU.has(yU[RU]) && rU(yU[RU])) return yU[RU];
       return null
     }
 
-    function dV(VV, XV) {
-      return null !== WV(VV, XV)
+    function AU(UU, oU) {
+      return null !== QU(UU, oU)
     }
 
-    function aV(VV, XV) {
-      const PV = WV(VV, XV);
-      PV && (EV(VV).delete(PV), sV())
+    function HU(UU, oU) {
+      const yU = QU(UU, oU);
+      yU && (aU(UU).delete(yU), FU())
     }
 
-    function iV(VV) {
-      KV(VV), "welcome" === VV && CV("welcome").forEach((VV => {
-        const XV = ZV[VV];
-        XV && UV(XV)
-      })), sV()
+    function bU(UU) {
+      GU(UU), "welcome" === UU && sU("welcome").forEach((UU => {
+        const oU = nU[UU];
+        oU && lU(oU)
+      })), FU()
     }
 
-    function zV(VV) {
-      wV = {
-        name: VV,
+    function xU(UU) {
+      CU = {
+        name: UU,
         stepsDone: new Set
-      }, sV()
+      }, FU()
     }
 
-    function uV() {
-      (wV || 0 !== LV.size || 0 !== TV.size) && (wV = null, LV.clear(), TV.clear(), sV())
+    function NU() {
+      (CU || 0 !== pU.size || 0 !== mU.size) && (CU = null, pU.clear(), mU.clear(), FU())
     }
 
-    function vV(VV, XV) {
-      const PV = XV ? VV : kV === VV ? null : kV;
-      PV !== kV && (kV = PV, sV())
+    function zU(UU, oU) {
+      const yU = oU ? UU : PU === UU ? null : PU;
+      yU !== PU && (PU = yU, FU())
     }
 
-    function DV(VV, XV) {
-      nV.has(VV) === XV && (XV ? nV.delete(VV) : nV.add(VV), sV())
+    function vU(UU, oU) {
+      wU.has(UU) === oU && (oU ? wU.delete(UU) : wU.add(UU), FU())
     }
 
-    function BV(VV) {
-      return eV.add(VV), () => {
-        eV.delete(VV)
+    function tU(UU) {
+      return KU.add(UU), () => {
+        KU.delete(UU)
       }
     }
   },
-  41511: VV => {
-    VV.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
+  41506: UU => {
+    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

@@ -1,116 +1,116 @@
-export const id = 34;
-export const ids = [34];
+export const id = 35;
+export const ids = [35];
 export const modules = {
-  42687: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      default: () => SV
+  42732: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      default: () => kU
     });
-    var tV = PV(36489);
-    const pV = 1e3 / 3;
+    var qU = yU(36495);
+    const RU = 1e3 / 3;
 
-    function fV(VV, XV, PV) {
-      if ("parenthetical-seconds" === XV) return ` (${VV}s)`;
-      const tV = `${Math.floor(VV/60)}:${(VV%60).toString().padStart(2,"0")}`;
-      return PV ? `${PV}${tV}` : tV
+    function DU(UU, oU, yU) {
+      if ("parenthetical-seconds" === oU) return ` (${UU}s)`;
+      const qU = `${Math.floor(UU/60)}:${(UU%60).toString().padStart(2,"0")}`;
+      return yU ? `${yU}${qU}` : qU
     }
 
-    function IV(VV, XV, PV, pV, fV) {
-      var IV;
-      const SV = {
-        ...pV.baseNametag
+    function VU(UU, oU, yU, RU, DU) {
+      var VU;
+      const kU = {
+        ...RU.baseNametag
       };
-      SV.content = [...null !== (IV = pV.baseNametag.content) && void 0 !== IV ? IV : [], {
+      kU.content = [...null !== (VU = RU.baseNametag.content) && void 0 !== VU ? VU : [], {
         str: " "
       }, {
         icon: "Gold Coin"
       }, {
-        str: `: ${(0,tV.b)(fV)}`
-      }], VV.setOtherEntitySetting(XV, PV, "nameTagInfo", SV)
+        str: `: ${(0,qU.c)(DU)}`
+      }], UU.setOtherEntitySetting(oU, yU, "nameTagInfo", kU)
     }
-    const SV = function(VV, XV, PV, tV) {
-      let SV, {
-        localPlayerId: gV
-      } = tV;
-      const jV = new Map,
-        ZV = new Map;
-      let cV = 0,
-        bV = 0;
+    const kU = function(UU, oU, yU, qU) {
+      let kU, {
+        localPlayerId: MU
+      } = qU;
+      const ZU = new Map,
+        nU = new Map;
+      let TU = 0,
+        hU = 0;
       return {
-        onCreate: VV => {
-          SV = VV
+        onCreate: UU => {
+          kU = UU
         },
-        rc: VV => {
-          const XV = Date.now();
-          for (const [tV, pV] of jV) {
-            const VV = Math.floor((XV - pV.startTime) / 1e3),
-              IV = Math.max(0, pV.remainingSeconds - VV);
-            if (IV === pV.lastRenderedSecond) continue;
-            pV.lastRenderedSecond = IV;
-            const ZV = {
-                str: fV(IV, pV.format, pV.prefix),
-                style: pV.style
+        NT: UU => {
+          const oU = Date.now();
+          for (const [qU, RU] of ZU) {
+            const UU = Math.floor((oU - RU.startTime) / 1e3),
+              VU = Math.max(0, RU.remainingSeconds - UU);
+            if (VU === RU.lastRenderedSecond) continue;
+            RU.lastRenderedSecond = VU;
+            const nU = {
+                str: DU(VU, RU.format, RU.prefix),
+                style: RU.style
               },
-              cV = {
-                ...pV.baseNametag
+              TU = {
+                ...RU.baseNametag
               };
-            var PV;
-            if ("content" === pV.location) cV.content = [...null !== (PV = pV.baseNametag.content) && void 0 !== PV ? PV : [], ZV];
-            else cV.subtitle = [ZV];
-            SV.setOtherEntitySetting(gV, tV, "nameTagInfo", cV), IV <= 0 && jV.delete(tV)
+            var yU;
+            if ("content" === RU.location) TU.content = [...null !== (yU = RU.baseNametag.content) && void 0 !== yU ? yU : [], nU];
+            else TU.subtitle = [nU];
+            kU.setOtherEntitySetting(MU, qU, "nameTagInfo", TU), VU <= 0 && ZU.delete(qU)
           }
-          if (ZV.size > 0 && XV - cV >= pV) {
-            cV = XV, bV = (bV + 1) % 3;
-            let VV = 0;
-            for (const [PV, tV] of ZV) {
-              if (VV++ % 3 !== bV) continue;
-              const pV = Math.floor((XV - tV.startTime) / 1e3);
-              if (pV === tV.lastRenderedSecond) continue;
-              tV.lastRenderedSecond = pV;
-              const fV = tV.accumulatedIncome + tV.incomePerSecond * BigInt(pV);
-              IV(SV, gV, PV, tV, fV)
+          if (nU.size > 0 && oU - TU >= RU) {
+            TU = oU, hU = (hU + 1) % 3;
+            let UU = 0;
+            for (const [yU, qU] of nU) {
+              if (UU++ % 3 !== hU) continue;
+              const RU = Math.floor((oU - qU.startTime) / 1e3);
+              if (RU === qU.lastRenderedSecond) continue;
+              qU.lastRenderedSecond = RU;
+              const DU = qU.accumulatedIncome + qU.incomePerSecond * BigInt(RU);
+              VU(kU, MU, yU, qU, DU)
             }
           }
         },
-        onReceivedMessageFromServer: (VV, XV) => {
-          if ("startCountdown" === VV) jV.set(XV.eId, {
-            baseNametag: XV.baseNametag,
-            remainingSeconds: XV.remainingSeconds,
+        onReceivedMessageFromServer: (UU, oU) => {
+          if ("startCountdown" === UU) ZU.set(oU.eId, {
+            baseNametag: oU.baseNametag,
+            remainingSeconds: oU.remainingSeconds,
             startTime: Date.now(),
-            format: XV.format,
-            location: XV.location,
-            prefix: XV.prefix,
-            style: XV.style,
+            format: oU.format,
+            location: oU.location,
+            prefix: oU.prefix,
+            style: oU.style,
             lastRenderedSecond: -1
           });
-          else if ("stopCountdown" === VV) jV.delete(XV.eId);
-          else if ("startIncomeTicking" === VV) {
-            const VV = {
-              baseNametag: XV.baseNametag,
-              accumulatedIncome: BigInt(XV.accumulatedIncome),
-              incomePerSecond: BigInt(XV.incomePerSecond),
+          else if ("stopCountdown" === UU) ZU.delete(oU.eId);
+          else if ("startIncomeTicking" === UU) {
+            const UU = {
+              baseNametag: oU.baseNametag,
+              accumulatedIncome: BigInt(oU.accumulatedIncome),
+              incomePerSecond: BigInt(oU.incomePerSecond),
               startTime: Date.now(),
               lastRenderedSecond: -1
             };
-            ZV.set(XV.eId, VV), IV(SV, gV, XV.eId, VV, VV.accumulatedIncome)
-          } else "stopIncomeTicking" === VV && ZV.delete(XV.eId) && SV.setOtherEntitySetting(gV, XV.eId, "nameTagInfo", {
+            nU.set(oU.eId, UU), VU(kU, MU, oU.eId, UU, UU.accumulatedIncome)
+          } else "stopIncomeTicking" === UU && nU.delete(oU.eId) && kU.setOtherEntitySetting(MU, oU.eId, "nameTagInfo", {
             content: []
           })
         },
-        onPlayerAltAction: (VV, XV, PV, tV, pV, fV) => {
-          if (fV && "Mesh" === SV.getEntityType(fV)) {
-            const XV = SV.getEntityName(fV);
-            "Upgrades" === XV ? SV.openShop(VV, !1, "Upgrades") : "Items" === XV ? SV.openShop(VV, !1, "Items") : "Prestige" === XV ? SV.openShop(VV, !1, "Prestige") : "Collections" === XV ? SV.openShop(VV, !1, "Collections") : "Base Skins" === XV ? SV.openShop(VV, !1, "Base Skins") : "Gauntlet" === XV ? SV.openShop(VV, !1, "Gauntlet") : "Diamond Shop" === XV && SV.openShop(VV, !1, "Diamond Shop")
+        onPlayerAltAction: (UU, oU, yU, qU, RU, DU) => {
+          if (DU && "Mesh" === kU.getEntityType(DU)) {
+            const oU = kU.getEntityName(DU);
+            "Upgrades" === oU ? kU.openShop(UU, !1, "Upgrades") : "Items" === oU ? kU.openShop(UU, !1, "Items") : "Prestige" === oU ? kU.openShop(UU, !1, "Prestige") : "Collections" === oU ? kU.openShop(UU, !1, "Collections") : "Base Skins" === oU ? kU.openShop(UU, !1, "Base Skins") : "Gauntlet" === oU ? kU.openShop(UU, !1, "Gauntlet") : "Diamond Shop" === oU && kU.openShop(UU, !1, "Diamond Shop")
           }
         }
       }
     }
   },
-  36489: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => pV,
-      c: () => IV
+  36495: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => RU,
+      g: () => VU
     });
-    const tV = [{
+    const qU = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -292,67 +292,67 @@ export const modules = {
       suffix: "K"
     }];
 
-    function pV(VV) {
-      let XV, PV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof VV) {
-        if (!Number.isFinite(VV)) return "0";
-        if (Math.abs(VV) < 100) {
-          const XV = VV < 0 ? "-" : "",
-            PV = Math.abs(VV);
-          return PV >= 10 ? `${XV}${PV.toFixed(1).replace(/\.0$/,"")}` : `${XV}${PV.toFixed(2).replace(/\.?0+$/,"")}`
+    function RU(UU) {
+      let oU, yU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof UU) {
+        if (!Number.isFinite(UU)) return "0";
+        if (Math.abs(UU) < 100) {
+          const oU = UU < 0 ? "-" : "",
+            yU = Math.abs(UU);
+          return yU >= 10 ? `${oU}${yU.toFixed(1).replace(/\.0$/,"")}` : `${oU}${yU.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        XV = BigInt(Math.floor(VV))
-      } else XV = VV;
-      const pV = XV < 0n ? -XV : XV,
-        fV = XV < 0n ? "-" : "",
-        IV = pV.toString();
-      if (IV.length <= PV) return `${fV}${IV}`;
-      const SV = 3 * Math.floor((IV.length - 1) / 3);
-      if (SV < 3) return `${fV}${IV}`;
-      if (SV > 3 * tV.length) {
-        const VV = IV[0],
-          XV = IV.slice(1, 3).replace(/0+$/, "");
-        return `${fV}${XV?`${VV}.${XV}`:VV}e${IV.length-1}`
+        oU = BigInt(Math.floor(UU))
+      } else oU = UU;
+      const RU = oU < 0n ? -oU : oU,
+        DU = oU < 0n ? "-" : "",
+        VU = RU.toString();
+      if (VU.length <= yU) return `${DU}${VU}`;
+      const kU = 3 * Math.floor((VU.length - 1) / 3);
+      if (kU < 3) return `${DU}${VU}`;
+      if (kU > 3 * qU.length) {
+        const UU = VU[0],
+          oU = VU.slice(1, 3).replace(/0+$/, "");
+        return `${DU}${oU?`${UU}.${oU}`:UU}e${VU.length-1}`
       }
       const {
-        threshold: gV,
-        suffix: jV
-      } = tV[tV.length - SV / 3], ZV = pV / gV, cV = Number(1000n * (pV % gV) / gV), bV = Number(ZV) + cV / 1e3;
-      let kV;
-      return kV = bV >= 100 ? Math.floor(bV).toString() : bV >= 10 ? bV.toFixed(1).replace(/\.0$/, "") : bV.toFixed(2).replace(/\.?0+$/, ""), `${fV}${kV}${jV}`
+        threshold: MU,
+        suffix: ZU
+      } = qU[qU.length - kU / 3], nU = RU / MU, TU = Number(1000n * (RU % MU) / MU), hU = Number(nU) + TU / 1e3;
+      let PU;
+      return PU = hU >= 100 ? Math.floor(hU).toString() : hU >= 10 ? hU.toFixed(1).replace(/\.0$/, "") : hU.toFixed(2).replace(/\.?0+$/, ""), `${DU}${PU}${ZU}`
     }
-    const fV = tV.map((VV => {
+    const DU = qU.map((UU => {
       let {
-        threshold: XV,
-        suffix: PV
-      } = VV;
+        threshold: oU,
+        suffix: yU
+      } = UU;
       return {
-        threshold: Number(XV),
-        suffix: PV
+        threshold: Number(oU),
+        suffix: yU
       }
-    })).filter((VV => {
+    })).filter((UU => {
       let {
-        threshold: XV
-      } = VV;
-      return Number.isFinite(XV)
+        threshold: oU
+      } = UU;
+      return Number.isFinite(oU)
     }));
 
-    function IV(VV) {
-      const XV = Math.abs(VV),
-        PV = VV < 0 ? "-" : "";
+    function VU(UU) {
+      const oU = Math.abs(UU),
+        yU = UU < 0 ? "-" : "";
       for (const {
-          threshold: tV,
-          suffix: pV
+          threshold: qU,
+          suffix: RU
         }
-        of fV)
-        if (XV >= tV) {
-          const VV = XV / tV;
-          if (VV >= 1e3) return `${PV}${XV.toExponential(2).replace("e+","e")}`;
-          let fV;
-          return fV = VV >= 100 ? Math.floor(VV).toString() : VV >= 10 ? VV.toFixed(1).replace(/\.0$/, "") : VV.toFixed(2).replace(/\.?0+$/, ""), `${PV}${fV}${pV}`
-        } return `${PV}${XV}`
+        of DU)
+        if (oU >= qU) {
+          const UU = oU / qU;
+          if (UU >= 1e3) return `${yU}${oU.toExponential(2).replace("e+","e")}`;
+          let DU;
+          return DU = UU >= 100 ? Math.floor(UU).toString() : UU >= 10 ? UU.toFixed(1).replace(/\.0$/, "") : UU.toFixed(2).replace(/\.?0+$/, ""), `${yU}${DU}${RU}`
+        } return `${yU}${oU}`
     }
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);

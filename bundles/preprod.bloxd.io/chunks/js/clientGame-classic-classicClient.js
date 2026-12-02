@@ -1,35 +1,35 @@
-export const id = 13;
-export const ids = [13, 14];
+export const id = 14;
+export const ids = [14, 15];
 export const modules = {
-  41450: (VV, XV, PV) => {
-    PV.d(XV, {
-      e: () => IV
+  41434: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => VU
     });
-    var tV = PV(41454);
-    const pV = [0, 0, 0];
-    class fV {
-      constructor(VV) {
-        let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pV;
-        this.pool = VV, this.origin = XV, this.count = 0, this.free = []
+    var qU = yU(41439);
+    const RU = [0, 0, 0];
+    class DU {
+      constructor(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : RU;
+        this.pool = UU, this.origin = oU, this.count = 0, this.free = []
       }
       take() {
-        var VV;
-        const XV = null !== (VV = this.free.pop()) && void 0 !== VV ? VV : this.count++;
-        return XV >= this.pool.yc && this.pool.grow(Math.max(2 * this.pool.yc, XV + 1)), this.hide(XV), XV
+        var UU;
+        const oU = null !== (UU = this.free.pop()) && void 0 !== UU ? UU : this.count++;
+        return oU >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, oU + 1)), this.hide(oU), oU
       }
-      release(VV) {
-        this.hide(VV), this.free.push(VV)
+      release(UU) {
+        this.hide(UU), this.free.push(UU)
       }
-      write(VV, XV, PV, pV) {
+      write(UU, oU, yU, RU) {
         const {
-          records: fV
+          records: DU
         } = this.pool, {
-          origin: IV
-        } = this, SV = VV * tV.e;
-        fV[SV] = XV - IV[0], fV[SV + 1] = PV - IV[1], fV[SV + 2] = pV - IV[2], fV[SV + tV.i] = 0, this.pool.markDirty(VV)
+          origin: VU
+        } = this, kU = UU * qU.c;
+        DU[kU] = oU - VU[0], DU[kU + 1] = yU - VU[1], DU[kU + 2] = RU - VU[2], DU[kU + qU.e] = 0, this.pool.markDirty(UU)
       }
-      hide(VV) {
-        this.pool.records[VV * tV.e + tV.i] = 1, this.pool.markDirty(VV)
+      hide(UU) {
+        this.pool.records[UU * qU.c + qU.e] = 1, this.pool.markDirty(UU)
       }
       commit() {
         this.pool.commit(this.count)
@@ -38,172 +38,172 @@ export const modules = {
         this.pool.dispose()
       }
     }
-    class IV {
-      constructor(VV, XV, PV) {
-        this.api = VV, this.model = XV, this.initialCapacity = PV, this.kinds = new Map, this.origin = [0, 0, 0]
+    class VU {
+      constructor(UU, oU, yU) {
+        this.api = UU, this.model = oU, this.initialCapacity = yU, this.kinds = new Map, this.origin = [0, 0, 0]
       }
-      kindOf(VV) {
-        let XV = this.kinds.get(VV);
-        if (void 0 === XV) {
-          const PV = this.api.createInstancePool({
+      kindOf(UU) {
+        let oU = this.kinds.get(UU);
+        if (void 0 === oU) {
+          const yU = this.api.createInstancePool({
             ...this.model,
-            item: VV
+            item: UU
           }, this.initialCapacity);
-          null === PV || void 0 === PV || PV.setOrigin(this.origin[0], this.origin[1], this.origin[2]), XV = PV && new fV(PV, this.origin), this.kinds.set(VV, XV)
+          null === yU || void 0 === yU || yU.setOrigin(this.origin[0], this.origin[1], this.origin[2]), oU = yU && new DU(yU, this.origin), this.kinds.set(UU, oU)
         }
-        return XV
+        return oU
       }
-      follow(VV) {
+      follow(UU) {
         const {
-          origin: XV
+          origin: oU
         } = this;
-        if (Math.abs(VV[0] - XV[0]) <= 512 && Math.abs(VV[1] - XV[1]) <= 512 && Math.abs(VV[2] - XV[2]) <= 512) return !1;
-        XV[0] = Math.floor(VV[0]), XV[1] = Math.floor(VV[1]), XV[2] = Math.floor(VV[2]);
-        for (const PV of this.kinds.values()) null === PV || void 0 === PV || PV.pool.setOrigin(XV[0], XV[1], XV[2]);
+        if (Math.abs(UU[0] - oU[0]) <= 512 && Math.abs(UU[1] - oU[1]) <= 512 && Math.abs(UU[2] - oU[2]) <= 512) return !1;
+        oU[0] = Math.floor(UU[0]), oU[1] = Math.floor(UU[1]), oU[2] = Math.floor(UU[2]);
+        for (const yU of this.kinds.values()) null === yU || void 0 === yU || yU.pool.setOrigin(oU[0], oU[1], oU[2]);
         return !0
       }
       commit() {
-        for (const VV of this.kinds.values()) null === VV || void 0 === VV || VV.commit()
+        for (const UU of this.kinds.values()) null === UU || void 0 === UU || UU.commit()
       }
       dispose() {
-        for (const VV of this.kinds.values()) null === VV || void 0 === VV || VV.dispose();
+        for (const UU of this.kinds.values()) null === UU || void 0 === UU || UU.dispose();
         this.kinds.clear()
       }
     }
   },
-  42314: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      default: () => bV
+  42352: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      default: () => hU
     });
-    const tV = "Pipe",
-      pV = "Extractor Pipe",
-      fV = (new Set([tV, pV]), new Set([tV, pV, "Splitter Pipe", "Filter Pipe", "Merger Pipe", "Wire"]));
-    var IV = PV(41450);
-    class SV {
-      constructor(VV) {
-        this.api = VV, this.items = new Map, this.unshown = new Set, this.kinds = void 0, this.kinds = new IV.e(VV, {
+    const qU = "Pipe",
+      RU = "Extractor Pipe",
+      DU = (new Set([qU, RU]), new Set([qU, RU, "Splitter Pipe", "Filter Pipe", "Merger Pipe", "Wire"]));
+    var VU = yU(41434);
+    class kU {
+      constructor(UU) {
+        this.api = UU, this.items = new Map, this.unshown = new Set, this.kinds = void 0, this.kinds = new VU.d(UU, {
           scale: .3,
           yaw: 0
         }, 16)
       }
-      onSpawn(VV) {
-        if (VV.waypoints.length < 2) return void console.warn(`[PipeItemVisualizer] Ignoring pipe item ${VV.id} with < 2 waypoints`);
-        const XV = this.kinds.kindOf(VV.itemName);
-        if (!XV) return void(this.unshown.has(VV.itemName) || (this.unshown.add(VV.itemName), console.warn(`[PipeItemVisualizer] No model for pipe item "${VV.itemName}"`)));
-        this.remove(VV.id);
-        const PV = function(VV) {
-          return (VV.waypoints.length - 1) / 2 * 1e3
-        }(VV);
-        if (Date.now() - VV.startTimeMs > PV + 2e3) return;
-        const tV = XV.take();
-        this.items.set(VV.id, {
-          kind: XV,
-          slot: tV,
-          waypoints: VV.waypoints,
-          startTimeMs: VV.startTimeMs,
-          durationMs: PV
+      onSpawn(UU) {
+        if (UU.waypoints.length < 2) return void console.warn(`[PipeItemVisualizer] Ignoring pipe item ${UU.id} with < 2 waypoints`);
+        const oU = this.kinds.kindOf(UU.itemName);
+        if (!oU) return void(this.unshown.has(UU.itemName) || (this.unshown.add(UU.itemName), console.warn(`[PipeItemVisualizer] No model for pipe item "${UU.itemName}"`)));
+        this.remove(UU.id);
+        const yU = function(UU) {
+          return (UU.waypoints.length - 1) / 2 * 1e3
+        }(UU);
+        if (Date.now() - UU.startTimeMs > yU + 2e3) return;
+        const qU = oU.take();
+        this.items.set(UU.id, {
+          kind: oU,
+          slot: qU,
+          waypoints: UU.waypoints,
+          startTimeMs: UU.startTimeMs,
+          durationMs: yU
         })
       }
-      onEnd(VV) {
-        this.remove(VV.id)
+      onEnd(UU) {
+        this.remove(UU.id)
       }
-      PU() {
+      YF() {
         if (0 === this.items.size) return void this.kinds.commit();
-        const VV = Date.now();
+        const UU = Date.now();
         this.kinds.follow(this.api.getCameraPosition());
-        for (const [XV, PV] of this.items) VV - PV.startTimeMs > PV.durationMs + 2e3 ? this.remove(XV) : this.write(PV, VV);
+        for (const [oU, yU] of this.items) UU - yU.startTimeMs > yU.durationMs + 2e3 ? this.remove(oU) : this.write(yU, UU);
         this.kinds.commit()
       }
       dispose() {
         this.kinds.dispose(), this.items.clear()
       }
-      remove(VV) {
-        const XV = this.items.get(VV);
-        XV && (XV.kind.release(XV.slot), this.items.delete(VV))
+      remove(UU) {
+        const oU = this.items.get(UU);
+        oU && (oU.kind.release(oU.slot), this.items.delete(UU))
       }
-      write(VV, XV) {
-        const PV = VV.waypoints.length - 1;
-        let tV = (XV - VV.startTimeMs) / VV.durationMs;
-        tV < 0 ? tV = 0 : tV > 1 && (tV = 1);
-        const pV = tV * PV;
-        let fV = Math.floor(pV);
-        fV >= PV && (fV = PV - 1);
-        const IV = pV - fV,
-          [SV, gV, jV] = VV.waypoints[fV],
-          [ZV, cV, bV] = VV.waypoints[fV + 1];
-        VV.kind.write(VV.slot, SV + (ZV - SV) * IV + .5, gV + (cV - gV) * IV + .5, jV + (bV - jV) * IV + .5)
+      write(UU, oU) {
+        const yU = UU.waypoints.length - 1;
+        let qU = (oU - UU.startTimeMs) / UU.durationMs;
+        qU < 0 ? qU = 0 : qU > 1 && (qU = 1);
+        const RU = qU * yU;
+        let DU = Math.floor(RU);
+        DU >= yU && (DU = yU - 1);
+        const VU = RU - DU,
+          [kU, MU, ZU] = UU.waypoints[DU],
+          [nU, TU, hU] = UU.waypoints[DU + 1];
+        UU.kind.write(UU.slot, kU + (nU - kU) * VU + .5, MU + (TU - MU) * VU + .5, ZU + (hU - ZU) * VU + .5)
       }
     }
-    const gV = ["Auto Crafter", "Lunite Auto Crafter", "Auto Harvester", "Lunite Auto Harvester", "Filter Pipe", "Merger Pipe", "Auto Miner", "_Auto Miner Body", "_Auto Miner Drill Front", "_Auto Miner Drill Back", "_Auto Miner Foot Front", "Lunite Auto Miner", "_Lunite Auto Miner Body", "_Lunite Auto Miner Drill Front", "_Lunite Auto Miner Drill Back", "_Lunite Auto Miner Foot Front"],
-      jV = new Set(gV);
-    class ZV {
+    const MU = ["Auto Crafter", "Lunite Auto Crafter", "Auto Harvester", "Lunite Auto Harvester", "Filter Pipe", "Merger Pipe", "Auto Miner", "_Auto Miner Body", "_Auto Miner Drill Front", "_Auto Miner Drill Back", "_Auto Miner Foot Front", "Lunite Auto Miner", "_Lunite Auto Miner Body", "_Lunite Auto Miner Drill Front", "_Lunite Auto Miner Drill Back", "_Lunite Auto Miner Foot Front"],
+      ZU = new Set(MU);
+    class nU {
       constructor() {
         this.pipeVisualizer = null, this.api = void 0
       }
-      onCreate(VV) {
-        this.api = VV, this.pipeVisualizer = new SV(VV)
+      onCreate(UU) {
+        this.api = UU, this.pipeVisualizer = new kU(UU)
       }
       onClose() {
-        var VV;
-        null === (VV = this.pipeVisualizer) || void 0 === VV || VV.dispose(), this.pipeVisualizer = null
+        var UU;
+        null === (UU = this.pipeVisualizer) || void 0 === UU || UU.dispose(), this.pipeVisualizer = null
       }
-      onReceivedMessageFromServer(VV, XV) {
+      onReceivedMessageFromServer(UU, oU) {
         const {
-          pipeVisualizer: PV
+          pipeVisualizer: yU
         } = this;
-        if (PV)
-          if ("pipeItemSpawnBatch" === VV)
-            for (const tV of XV.items) PV.onSpawn(tV);
-          else if ("pipeItemEndBatch" === VV)
-          for (const tV of XV.items) PV.onEnd(tV)
+        if (yU)
+          if ("pipeItemSpawnBatch" === UU)
+            for (const qU of oU.items) yU.onSpawn(qU);
+          else if ("pipeItemEndBatch" === UU)
+          for (const qU of oU.items) yU.onEnd(qU)
       }
-      PU() {
-        var VV;
-        null === (VV = this.pipeVisualizer) || void 0 === VV || VV.PU()
+      YF() {
+        var UU;
+        null === (UU = this.pipeVisualizer) || void 0 === UU || UU.YF()
       }
-      onPlayerAttemptAltAction(VV, XV, PV, tV, pV, IV) {
-        var SV;
-        if (!jV.has(this.api.getMetaInfo(pV).rootName)) return;
-        const gV = null === (SV = this.api.HtV(VV)) || void 0 === SV ? void 0 : SV.name;
-        return void 0 !== gV && fV.has(gV) ? "preventAction" : void 0
+      onPlayerAttemptAltAction(UU, oU, yU, qU, RU, VU) {
+        var kU;
+        if (!ZU.has(this.api.getMetaInfo(RU).rootName)) return;
+        const MU = null === (kU = this.api.PDU(UU)) || void 0 === kU ? void 0 : kU.name;
+        return void 0 !== MU && DU.has(MU) ? "preventAction" : void 0
       }
     }
-    var cV = PV(42319);
-    const bV = function(VV, XV, PV) {
-      if ("smp2" === PV) return (0, cV.makeSmp2ClientGame)();
-      if ("survivalFactory" !== PV && "survivalFactoryPersistent" !== PV) {
+    var TU = yU(42355);
+    const hU = function(UU, oU, yU) {
+      if ("smp2" === yU) return (0, TU.makeSmp2ClientGame)();
+      if ("survivalFactory" !== yU && "survivalFactoryPersistent" !== yU) {
         return {}
       }
-      const tV = new ZV;
+      const qU = new nU;
       return {
-        onCreate: VV => {
-          tV.onCreate(VV)
+        onCreate: UU => {
+          qU.onCreate(UU)
         },
         onClose: () => {
-          tV.onClose()
+          qU.onClose()
         },
-        onReceivedMessageFromServer: (VV, XV) => {
-          tV.onReceivedMessageFromServer(VV, XV)
+        onReceivedMessageFromServer: (UU, oU) => {
+          qU.onReceivedMessageFromServer(UU, oU)
         },
-        rc: () => {
-          tV.PU()
+        NT: () => {
+          qU.YF()
         },
-        altVetoBlocks: gV,
-        onPlayerAttemptAltAction: (VV, XV, PV, pV, fV, IV) => tV.onPlayerAttemptAltAction(VV, XV, PV, pV, fV, IV)
+        altVetoBlocks: MU,
+        onPlayerAttemptAltAction: (UU, oU, yU, RU, DU, VU) => qU.onPlayerAttemptAltAction(UU, oU, yU, RU, DU, VU)
       }
     }
   },
-  42327: (VV, XV, PV) => {
-    PV.d(XV, {
-      d: () => fV,
-      g: () => IV,
-      i: () => SV
+  42364: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => DU,
+      e: () => VU,
+      f: () => kU
     });
-    var tV = PV(42334),
-      pV = PV(32);
-    const fV = "smp2OnboardingView",
-      IV = 5e3;
-    class SV {
+    var qU = yU(42370),
+      RU = yU(28);
+    const DU = "smp2OnboardingView",
+      VU = 5e3;
+    class kU {
       constructor() {
         this.view = {
           path: null,
@@ -213,121 +213,121 @@ export const modules = {
       get() {
         return this.view
       }
-      receivePath(VV) {
-        let [XV, PV, pV] = VV;
-        const fV = tV.f[XV];
-        if (void 0 === fV) return;
+      receivePath(UU) {
+        let [oU, yU, RU] = UU;
+        const DU = qU.h[oU];
+        if (void 0 === DU) return;
         const {
-          title: IV,
-          steps: SV
-        } = tV.b[fV];
-        this.mZ({
+          title: VU,
+          steps: kU
+        } = qU.d[DU];
+        this.MT({
           ...this.view,
-          path: PV < SV.length ? {
-            title: IV,
-            steps: SV,
-            step: PV,
-            progress: pV
+          path: yU < kU.length ? {
+            title: VU,
+            steps: kU,
+            step: yU,
+            progress: RU
           } : null
         })
       }
-      receiveReward(VV) {
-        let [XV, PV] = VV;
-        const pV = tV.i[XV];
-        if (void 0 !== pV && !this.seenRewardIds.has(PV)) {
-          var fV;
-          if (this.seenRewardIds.add(PV), this.queued.push({
-              ...pV,
-              id: PV
-            }), null === this.view.reward) this.mZ({
+      receiveReward(UU) {
+        let [oU, yU] = UU;
+        const RU = qU.l[oU];
+        if (void 0 !== RU && !this.seenRewardIds.has(yU)) {
+          var DU;
+          if (this.seenRewardIds.add(yU), this.queued.push({
+              ...RU,
+              id: yU
+            }), null === this.view.reward) this.MT({
             ...this.view,
-            reward: null !== (fV = this.queued.shift()) && void 0 !== fV ? fV : null
+            reward: null !== (DU = this.queued.shift()) && void 0 !== DU ? DU : null
           });
           this.runTimers()
         }
       }
-      setShowing(VV) {
-        this.showing = VV, this.runTimers()
+      setShowing(UU) {
+        this.showing = UU, this.runTimers()
       }
       dispose() {
         this.clearTimers()
       }
       runTimers() {
         this.showing ? this.view.reward && null === this.rewardTimer && (this.rewardTimer = setTimeout((() => {
-          var VV;
-          this.rewardTimer = null, this.mZ({
+          var UU;
+          this.rewardTimer = null, this.MT({
             ...this.view,
-            reward: null !== (VV = this.queued.shift()) && void 0 !== VV ? VV : null
+            reward: null !== (UU = this.queued.shift()) && void 0 !== UU ? UU : null
           }), this.runTimers()
-        }), IV)) : this.clearTimers()
+        }), VU)) : this.clearTimers()
       }
       clearTimers() {
         null !== this.rewardTimer && (clearTimeout(this.rewardTimer), this.rewardTimer = null)
       }
-      mZ(VV) {
-        this.view = VV, pV.j.mZ(fV, VV)
+      MT(UU) {
+        this.view = UU, RU.m.MT(DU, UU)
       }
     }
   },
-  42319: (VV, XV, PV) => {
-    PV.r(XV), PV.d(XV, {
-      makeSmp2ClientGame: () => cV
+  42355: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      makeSmp2ClientGame: () => TU
     });
-    var tV = PV(70);
-    const pV = "smp2FirstSpawn",
-      fV = "smp2Path",
-      IV = "smp2Reward";
-    var SV = PV(1968),
-      gV = PV(4067),
-      jV = PV(3750),
-      ZV = PV(42327);
+    var qU = yU(68);
+    const RU = "smp2FirstSpawn",
+      DU = "smp2Path",
+      VU = "smp2Reward";
+    var kU = yU(2011),
+      MU = yU(4118),
+      ZU = yU(3796),
+      nU = yU(42364);
 
-    function cV() {
-      let VV = !1,
-        XV = !1,
-        cV = "loading",
-        bV = !1;
-      const kV = () => {
-          !VV || XV || bV || "loading" === cV || (XV = !0, (0, SV.d)({
+    function TU() {
+      let UU = !1,
+        oU = !1,
+        TU = "loading",
+        hU = !1;
+      const PU = () => {
+          !UU || oU || hU || "loading" === TU || (oU = !0, (0, kU.e)({
             id: "smp2.first_spawn",
-            value: cV
+            value: TU
           }))
         },
-        LV = new ZV.i;
-      let TV = null;
+        pU = new nU.f;
+      let mU = null;
       return {
         onCreate: () => {
-          PV.e(179).then((() => PV(55507))).then((VV => {
+          yU.e(182).then((() => yU(56197))).then((UU => {
             let {
-              Smp2OnboardingUi: XV
-            } = VV;
-            bV || (TV = (0, jV.U)((0, tV.createElement)(XV, {
-              store: LV
-            })), cV = "cards")
-          })).catch((VV => {
-            bV || (cV = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, gV.e)(VV) ? " (chunk load failed)" : ""), VV))
-          })).finally(kV)
+              Smp2OnboardingUi: oU
+            } = UU;
+            hU || (mU = (0, ZU.T)((0, qU.createElement)(oU, {
+              store: pU
+            })), TU = "cards")
+          })).catch((UU => {
+            hU || (TU = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, MU.e)(UU) ? " (chunk load failed)" : ""), UU))
+          })).finally(PU)
         },
         onClose: () => {
-          var VV;
-          "loading" === cV && (cV = "no_cards"), kV(), bV = !0, null === (VV = TV) || void 0 === VV || VV(), LV.dispose()
+          var UU;
+          "loading" === TU && (TU = "no_cards"), PU(), hU = !0, null === (UU = mU) || void 0 === UU || UU(), pU.dispose()
         },
-        onReceivedMessageFromServer: (XV, PV) => {
-          XV === pV ? (VV = !0, kV()) : XV === fV ? LV.receivePath(PV) : XV === IV && LV.receiveReward(PV)
+        onReceivedMessageFromServer: (oU, yU) => {
+          oU === RU ? (UU = !0, PU()) : oU === DU ? pU.receivePath(yU) : oU === VU && pU.receiveReward(yU)
         }
       }
     }
   },
-  42334: (VV, XV, PV) => {
-    PV.d(XV, {
-      b: () => fV,
-      f: () => tV,
-      i: () => SV,
-      m: () => IV
+  42370: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => DU,
+      h: () => qU,
+      l: () => kU,
+      p: () => VU
     });
-    const tV = ["starter_path", "portal_first"],
-      pV = "Iron Pickaxe",
-      fV = {
+    const qU = ["starter_path", "portal_first"],
+      RU = "Iron Pickaxe",
+      DU = {
         starter_path: {
           title: "Starter Path",
           steps: [{
@@ -377,10 +377,10 @@ export const modules = {
         }
       };
 
-    function IV(VV) {
-      return "logs" === VV.goal ? VV.amount : 1
+    function VU(UU) {
+      return "logs" === UU.goal ? UU.amount : 1
     }
-    const SV = [{
+    const kU = [{
       title: "Starter Path done!",
       text: "+100 gold. The world is yours.",
       icon: "Gold Coin"
@@ -390,19 +390,19 @@ export const modules = {
       icon: "Wood Pickaxe"
     }, {
       title: "Come back tomorrow",
-      text: `A free ${pV} is waiting for you`,
-      icon: pV
+      text: `A free ${RU} is waiting for you`,
+      icon: RU
     }, {
       title: "Welcome back!",
-      text: `Here's your ${pV}`,
-      icon: pV
+      text: `Here's your ${RU}`,
+      icon: RU
     }, {
       title: "Nice!",
       text: "Keep exploring: the hub's traders buy what you find",
       icon: "Maple Log"
     }];
-    tV.flatMap((VV => [...fV[VV].steps.map((XV => `${VV}:${XV.key}`)), `${VV}:done`]))
+    qU.flatMap((UU => [...DU[UU].steps.map((oU => `${UU}:${oU.key}`)), `${UU}:done`]))
   }
 };
 Object.freeze(modules);
-for (const VV in modules) Object.freeze(modules[VV]);
+for (const UU in modules) Object.freeze(modules[UU]);
